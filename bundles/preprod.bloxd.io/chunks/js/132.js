@@ -1,80 +1,468 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  10657: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Oh,
-      d: () => oh,
-      e: () => fh,
-      f: () => Wh,
-      i: () => vh,
-      l: () => Rh,
-      n: () => nh,
-      q: () => Th,
-      u: () => Xh,
-      y: () => th
+  10837: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Vm,
+      i: () => Dm,
+      l: () => tm,
+      p: () => bm,
+      q: () => um
     });
-    var xh = Bh(133),
-      Vh = Bh(7659);
-    const kh = 4;
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(1469),
+      nm = Qm(2762),
+      gm = Qm(1835),
+      Ym = Qm(3758),
+      cm = Qm(2653),
+      Km = Qm(10845),
+      ym = Qm(10848),
+      em = Qm(10850),
+      Fm = Qm(1375);
 
-    function Oh(hh) {
-      return Math.min(hh.winners.length, kh)
+    function bm(mm) {
+      var xm;
+      let {
+        report: Qm,
+        group: am
+      } = mm;
+      const Xm = null === (xm = Qm.teamLabels) || void 0 === xm ? void 0 : xm[am.team];
+      return (0, Fm.jsxs)("span", {
+        className: "PostMatchTeamName SmallTextBold",
+        style: {
+          "--teamColour": null === am.colour ? void 0 : (0, em.e)(am.colour)
+        },
+        children: [void 0 !== Xm && (0, Fm.jsx)(cm.b, {
+          text: Xm
+        }), void 0 === Xm && am.team]
+      })
     }
 
-    function vh(hh, bh) {
-      var Bh;
-      let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const kh = new Set(hh.winnerIndices),
-        Oh = new Set(hh.svpIndices),
-        vh = hh.players.map(((Bh, vh) => {
-          var Zh;
+    function Vm(mm) {
+      let {
+        row: xm
+      } = mm;
+      const {
+        t: Qm
+      } = (0, Om.A)();
+      return xm.isMvp || xm.isSvp ? (0, Fm.jsx)("span", {
+        className: Xm()("PostMatchTag", xm.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: Qm(xm.isMvp ? "postMatch:mvp" : "postMatch:svp")
+      }) : null
+    }
+
+    function Dm(mm) {
+      let {
+        row: xm
+      } = mm;
+      const {
+        t: Qm
+      } = (0, Om.A)();
+      return !0 !== xm.left ? null : (0, Fm.jsx)("span", {
+        className: "PostMatchTag Tag-left",
+        children: Qm("postMatch:left")
+      })
+    }
+
+    function um(mm) {
+      let {
+        row: xm
+      } = mm;
+      const {
+        t: Qm
+      } = (0, Om.A)();
+      return xm.isViewer ? (0, Fm.jsx)("span", {
+        className: "PostMatchTag Tag-you",
+        children: Qm("postMatch:you")
+      }) : null
+    }
+    const Pm = 6;
+
+    function tm(mm) {
+      let {
+        view: xm,
+        lobbyOutfits: Qm
+      } = mm;
+      const am = xm.groups.flatMap((mm => {
+        if (xm.report.teams || mm.rows.length <= Pm) return [{
+          key: mm.team,
+          group: mm
+        }];
+        const Qm = Math.ceil(mm.rows.length / 2);
+        return [{
+          key: `${mm.team}-1`,
+          group: {
+            ...mm,
+            rows: mm.rows.slice(0, Qm)
+          }
+        }, {
+          key: `${mm.team}-2`,
+          group: {
+            ...mm,
+            rows: mm.rows.slice(Qm)
+          }
+        }]
+      }));
+      return (0, Fm.jsx)("div", {
+        className: Xm()("PostMatchScoreboard", {
+          SingleTable: 1 === am.length
+        }),
+        children: am.map((mm => (0, Fm.jsx)(Jm, {
+          view: xm,
+          group: mm.group,
+          lobbyOutfits: Qm
+        }, mm.key)))
+      })
+    }
+
+    function Jm(mm) {
+      var xm;
+      let {
+        view: Qm,
+        group: am,
+        lobbyOutfits: cm
+      } = mm;
+      const {
+        t: em
+      } = (0, Om.A)(), Pm = (0, nm.f)("players", Km.c), tm = cm ? Pm : Km.c, {
+        columns: Jm
+      } = Qm.report, Am = !Qm.report.teams;
+      return (0, Fm.jsxs)("table", {
+        className: Xm()("PostMatchTable", {
+          Won: am.won
+        }),
+        style: {
+          "--teamColour": null !== (xm = am.colour) && void 0 !== xm ? xm : void 0
+        },
+        children: [(0, Fm.jsx)("thead", {
+          children: (0, Fm.jsxs)("tr", {
+            children: [(0, Fm.jsxs)("th", {
+              className: "PostMatchTableName",
+              children: [Am && em("postMatch:player"), !Am && (0, Fm.jsxs)("span", {
+                className: "PostMatchTableTeam",
+                children: [(0, Fm.jsx)(bm, {
+                  report: Qm.report,
+                  group: am
+                }), am.won && (0, Fm.jsx)(gm.d, {
+                  name: "trophy"
+                })]
+              })]
+            }), Jm.map((mm => (0, Fm.jsx)("th", {
+              children: (0, Fm.jsx)(ym.d, {
+                column: mm
+              })
+            }, mm.key)))]
+          })
+        }), (0, Fm.jsx)("tbody", {
+          children: am.rows.map((mm => {
+            const xm = (0, Km.r)(mm, tm.byId);
+            return (0, Fm.jsxs)("tr", {
+              className: Xm()({
+                IsLocal: mm.isLocal,
+                Won: mm.won,
+                Left: !0 === mm.left
+              }),
+              children: [(0, Fm.jsx)("td", {
+                className: "PostMatchTableName",
+                children: (0, Fm.jsxs)("div", {
+                  className: "PostMatchTablePlayer",
+                  children: [Am && (0, Fm.jsx)("span", {
+                    className: "PostMatchTablePlace",
+                    children: (0, Km.n)(mm)
+                  }), (0, Fm.jsx)("span", {
+                    className: "PostMatchTableAvatar",
+                    children: xm && (0, Fm.jsx)(Ym.d, {
+                      cosmetics: xm
+                    })
+                  }), (0, Fm.jsx)("span", {
+                    className: "PostMatchTablePlayerName",
+                    children: mm.name
+                  }), (0, Fm.jsx)(um, {
+                    row: mm
+                  }), (0, Fm.jsx)(Vm, {
+                    row: mm
+                  }), (0, Fm.jsx)(Dm, {
+                    row: mm
+                  })]
+                })
+              }), Jm.map((xm => {
+                var Qm;
+                return (0, Fm.jsx)("td", {
+                  children: null !== (Qm = mm.stats[xm.key]) && void 0 !== Qm ? Qm : 0
+                }, xm.key)
+              }))]
+            }, mm.index)
+          }))
+        })]
+      })
+    }
+  },
+  10848: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Ym
+    });
+    var am = Qm(1835),
+      Xm = Qm(2873),
+      Om = Qm(2653),
+      nm = Qm(1375);
+
+    function gm(mm) {
+      let {
+        column: xm
+      } = mm;
+      const Qm = xm.icon;
+      return void 0 === Qm ? null : "item" in Qm ? (0, nm.jsx)("span", {
+        className: "PostMatchStatIcon PostMatchItemIcon",
+        children: (0, nm.jsx)(Xm.d, {
+          itemName: Qm.item,
+          amount: 0
+        })
+      }) : (0, nm.jsx)(am.d, {
+        className: "PostMatchStatIcon",
+        name: Qm.icon
+      })
+    }
+
+    function Ym(mm) {
+      let {
+        column: xm
+      } = mm;
+      return (0, nm.jsxs)("span", {
+        className: "PostMatchStatLabel",
+        children: [(0, nm.jsx)(gm, {
+          column: xm
+        }), (0, nm.jsx)("span", {
+          className: "PostMatchStatName",
+          children: (0, nm.jsx)(Om.b, {
+            text: xm.label
+          })
+        })]
+      })
+    }
+  },
+  10828: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Dm,
+      f: () => um
+    });
+    var am = Qm(10837),
+      Xm = Qm(54),
+      Om = Qm(1349),
+      nm = Qm.n(Om),
+      gm = Qm(2762),
+      Ym = Qm(1835),
+      cm = Qm(3758),
+      Km = Qm(2653),
+      ym = Qm(10845),
+      em = Qm(10848),
+      Fm = Qm(2325),
+      bm = Qm(1375);
+
+    function Vm(mm) {
+      let {
+        view: xm,
+        lobbyOutfits: Qm
+      } = mm;
+      const Om = (0, gm.f)("players", ym.c),
+        Vm = Qm ? Om : ym.c,
+        Dm = xm.advanced,
+        [um, Pm] = (0, Xm.useState)((() => new Set)),
+        tm = xm.groups.flatMap((mm => mm.rows)),
+        Jm = (0, Xm.useRef)(null),
+        {
+          after: Am
+        } = (0, Fm.i)(Jm, "x");
+      return (0, bm.jsx)("div", {
+        ref: Jm,
+        className: nm()("PostMatchAdvanced", {
+          MoreRight: Am
+        }),
+        children: (0, bm.jsxs)("table", {
+          className: "PostMatchAdvancedTable",
+          children: [(0, bm.jsx)("thead", {
+            children: (0, bm.jsxs)("tr", {
+              children: [(0, bm.jsx)("th", {
+                className: "PostMatchAdvancedCorner"
+              }), tm.map((mm => {
+                var xm;
+                const Qm = (0, ym.r)(mm, Vm.byId);
+                return (0, bm.jsxs)("th", {
+                  className: nm()("PostMatchAdvancedPlayer", {
+                    IsLocal: mm.isLocal,
+                    Left: !0 === mm.left
+                  }),
+                  style: {
+                    "--teamColour": null !== (xm = mm.colour) && void 0 !== xm ? xm : void 0
+                  },
+                  children: [(0, bm.jsx)("span", {
+                    className: "PostMatchAdvancedAvatar",
+                    children: Qm && (0, bm.jsx)(cm.d, {
+                      cosmetics: Qm
+                    })
+                  }), (0, bm.jsx)("span", {
+                    className: "PostMatchAdvancedName",
+                    children: mm.name
+                  }), (0, bm.jsx)(am.q, {
+                    row: mm
+                  }), (0, bm.jsx)(am.e, {
+                    row: mm
+                  }), (0, bm.jsx)(am.i, {
+                    row: mm
+                  })]
+                }, mm.index)
+              }))]
+            })
+          }), (0, bm.jsx)("tbody", {
+            children: Dm.map((mm => {
+              const xm = um.has(mm.key);
+              return (0, bm.jsxs)(Xm.Fragment, {
+                children: [(0, bm.jsx)("tr", {
+                  className: "PostMatchAdvancedSection",
+                  children: (0, bm.jsx)("th", {
+                    colSpan: tm.length + 1,
+                    children: (0, bm.jsxs)("button", {
+                      type: "button",
+                      className: "PostMatchAdvancedSectionToggle SmallTextBold",
+                      "aria-expanded": !xm,
+                      onClick: () => {
+                        const Qm = new Set(um);
+                        xm ? Qm.delete(mm.key) : Qm.add(mm.key), Pm(Qm)
+                      },
+                      children: [(0, bm.jsx)(Ym.d, {
+                        name: "angle-down",
+                        className: nm()("PostMatchAdvancedChevron", {
+                          Folded: xm
+                        })
+                      }), (0, bm.jsx)(Km.b, {
+                        text: mm.label
+                      })]
+                    })
+                  })
+                }), !xm && mm.columns.map((mm => (0, bm.jsxs)("tr", {
+                  children: [(0, bm.jsx)("th", {
+                    className: "PostMatchAdvancedStat",
+                    children: (0, bm.jsx)(em.d, {
+                      column: mm
+                    })
+                  }), tm.map((xm => {
+                    var Qm;
+                    return (0, bm.jsx)("td", {
+                      className: nm()({
+                        IsLocal: xm.isLocal,
+                        Left: !0 === xm.left
+                      }),
+                      children: (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0).toLocaleString()
+                    }, xm.index)
+                  }))]
+                }, mm.key)))]
+              }, mm.key)
+            }))
+          })]
+        })
+      })
+    }
+    const Dm = {
+      victory: "postMatch:victory",
+      defeat: "postMatch:defeat",
+      draw: "postMatch:draw",
+      coop: "postMatch:gameOver",
+      over: "postMatch:matchOver"
+    };
+
+    function um(mm) {
+      let {
+        report: xm,
+        view: Qm,
+        advancedOpen: Xm,
+        lobbyOutfits: Om = !0
+      } = mm;
+      return (0, bm.jsxs)("div", {
+        className: "PostMatchBody",
+        children: [Xm && (0, bm.jsx)(Vm, {
+          view: Qm,
+          lobbyOutfits: Om
+        }), !Xm && xm.columns.length > 0 && (0, bm.jsx)(am.l, {
+          view: Qm,
+          lobbyOutfits: Om
+        })]
+      })
+    }
+  },
+  10845: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => ym,
+      e: () => Dm,
+      i: () => em,
+      k: () => gm,
+      l: () => cm,
+      n: () => Km,
+      r: () => Fm,
+      s: () => um,
+      v: () => Vm,
+      w: () => nm
+    });
+    var am = Qm(135),
+      Xm = Qm(7844);
+    const Om = 4;
+
+    function nm(mm) {
+      return Math.min(mm.winners.length, Om)
+    }
+
+    function gm(mm, xm) {
+      var Qm;
+      let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Om = new Set(mm.winnerIndices),
+        nm = new Set(mm.svpIndices),
+        gm = mm.players.map(((Qm, gm) => {
+          var Ym;
           return {
-            ...Bh,
-            index: vh,
-            isLocal: null !== bh && Bh.id === bh,
-            isViewer: null !== Vh && Vh !== bh && Bh.id === Vh,
-            won: kh.has(vh),
-            isMvp: hh.mvpIndex === vh,
-            isSvp: Oh.has(vh),
-            colour: hh.teams && null !== Bh.team && null !== (Zh = (0, xh.db)(Bh.team)) && void 0 !== Zh ? Zh : null
+            ...Qm,
+            index: gm,
+            isLocal: null !== xm && Qm.id === xm,
+            isViewer: null !== Xm && Xm !== xm && Qm.id === Xm,
+            won: Om.has(gm),
+            isMvp: mm.mvpIndex === gm,
+            isSvp: nm.has(gm),
+            colour: mm.teams && null !== Qm.team && null !== (Ym = (0, am.Z)(Qm.team)) && void 0 !== Ym ? Ym : null
           }
         })),
-        Rh = null !== (Bh = vh.find((hh => hh.isLocal))) && void 0 !== Bh ? Bh : null,
-        nh = hh.teams ? function(hh) {
-          const bh = new Map;
-          for (const xh of hh) {
-            var Bh;
-            const hh = null !== (Bh = xh.team) && void 0 !== Bh ? Bh : "";
-            let Vh = bh.get(hh);
-            void 0 === Vh && (Vh = {
-              team: hh,
-              colour: xh.colour,
+        cm = null !== (Qm = gm.find((mm => mm.isLocal))) && void 0 !== Qm ? Qm : null,
+        Km = mm.teams ? function(mm) {
+          const xm = new Map;
+          for (const am of mm) {
+            var Qm;
+            const mm = null !== (Qm = am.team) && void 0 !== Qm ? Qm : "";
+            let Xm = xm.get(mm);
+            void 0 === Xm && (Xm = {
+              team: mm,
+              colour: am.colour,
               won: !1,
               rows: []
-            }, bh.set(hh, Vh)), Vh.won ||= xh.won, Vh.rows.push(xh)
+            }, xm.set(mm, Xm)), Xm.won ||= am.won, Xm.rows.push(am)
           }
-          return [...bh.values()]
-        }(vh) : [{
+          return [...xm.values()]
+        }(gm) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: vh
+          rows: gm
         }];
       return {
-        report: hh,
-        result: Zh(hh, Rh),
-        rows: vh,
-        local: Rh,
-        groups: nh,
-        winners: vh.filter((hh => hh.won && !0 !== hh.left)),
-        winningGroup: hh.teams ? nh.find((hh => hh.won)) : void 0,
-        advanced: Hh(hh, vh)
+        report: mm,
+        result: Ym(mm, cm),
+        rows: gm,
+        local: cm,
+        groups: Km,
+        winners: gm.filter((mm => mm.won && !0 !== mm.left)),
+        winningGroup: mm.teams ? Km.find((mm => mm.won)) : void 0,
+        advanced: bm(mm, gm)
       }
     }
 
-    function Zh(hh, bh) {
-      switch (hh.outcome) {
+    function Ym(mm, xm) {
+      switch (mm.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,514 +470,134 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === bh ? "over" : bh.won ? "victory" : "defeat"
+          return null === xm ? "over" : xm.won ? "victory" : "defeat"
       }
     }
 
-    function Rh(hh) {
-      return hh.players.some((hh => null !== hh.place))
+    function cm(mm) {
+      return mm.players.some((mm => null !== mm.place))
     }
 
-    function nh(hh) {
-      var bh;
-      return !0 === hh.left ? hh.index + 1 : null !== (bh = hh.place) && void 0 !== bh ? bh : hh.index + 1
+    function Km(mm) {
+      var xm;
+      return !0 === mm.left ? mm.index + 1 : null !== (xm = mm.place) && void 0 !== xm ? xm : mm.index + 1
     }
-    const oh = {
+    const ym = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Wh(hh, bh) {
-      var Bh, xh;
-      const kh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return kh ? Object.entries((0, Vh.m)(kh)) : null !== (xh = hh.cosmetics) && void 0 !== xh ? xh : []
+    function em(mm, xm) {
+      var Qm, am;
+      const Om = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
+      return Om ? Object.entries((0, Xm.m)(Om)) : null !== (am = mm.cosmetics) && void 0 !== am ? am : []
     }
 
-    function Th(hh, bh) {
-      var Bh;
-      const xh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return xh || (void 0 !== hh.cosmetics ? Object.fromEntries(hh.cosmetics) : void 0)
+    function Fm(mm, xm) {
+      var Qm;
+      const am = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
+      return am || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
     }
 
-    function Hh(hh, bh) {
-      return hh.advanced.map((hh => ({
-        ...hh,
-        columns: hh.columns.filter((hh => bh.some((bh => {
-          var Bh;
-          return 0 !== (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0)
+    function bm(mm, xm) {
+      return mm.advanced.map((mm => ({
+        ...mm,
+        columns: mm.columns.filter((mm => xm.some((xm => {
+          var Qm;
+          return 0 !== (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0)
         }))))
-      }))).filter((hh => hh.columns.length > 0))
+      }))).filter((mm => mm.columns.length > 0))
     }
 
-    function th(hh) {
-      var bh;
-      const Bh = null === (bh = hh.winningGroup) || void 0 === bh ? void 0 : bh.rows;
-      return hh.groups.every((hh => 1 === hh.rows.length)) && 1 === (null === Bh || void 0 === Bh ? void 0 : Bh.length) && !0 !== Bh[0].left ? Bh[0] : void 0
+    function Vm(mm) {
+      var xm;
+      const Qm = null === (xm = mm.winningGroup) || void 0 === xm ? void 0 : xm.rows;
+      return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Qm || void 0 === Qm ? void 0 : Qm.length) && !0 !== Qm[0].left ? Qm[0] : void 0
     }
-    const fh = 3e3;
+    const Dm = 3e3;
 
-    function Xh(hh) {
-      return "coop" !== hh.outcome
+    function um(mm) {
+      return "coop" !== mm.outcome
     }
   },
-  10673: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      f: () => Rh
+  10850: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Ym,
+      g: () => cm
     });
-    var xh = Bh(8428);
-    const Vh = "#35436e",
-      kh = 3,
-      Oh = "#35436e",
-      vh = 4.5;
+    var am = Qm(8563);
+    const Xm = "#35436e",
+      Om = 3,
+      nm = "#35436e",
+      gm = 4.5;
 
-    function Zh(hh) {
-      return nh(hh, Vh, kh)
+    function Ym(mm) {
+      return Km(mm, Xm, Om)
     }
 
-    function Rh(hh) {
-      return nh(hh, Oh, vh)
+    function cm(mm) {
+      return Km(mm, nm, gm)
     }
 
-    function nh(hh, bh, Bh) {
-      const Vh = oh((0, xh.e)(bh)),
-        kh = hh => {
-          return bh = oh(hh), xh = Vh, (Math.max(bh, xh) + .05) / (Math.min(bh, xh) + .05) >= Bh;
-          var bh, xh
+    function Km(mm, xm, Qm) {
+      const Xm = ym((0, am.e)(xm)),
+        Om = mm => {
+          return xm = ym(mm), am = Xm, (Math.max(xm, am) + .05) / (Math.min(xm, am) + .05) >= Qm;
+          var xm, am
         },
-        Oh = (0, xh.e)(hh);
-      if (kh(Oh)) return hh;
-      for (let vh = 5; vh < 100; vh += 5) {
-        const hh = (0, xh.e)((0, xh.f)(Oh.map((hh => hh + (255 - hh) * vh / 100))));
-        if (kh(hh)) return (0, xh.f)(hh)
+        nm = (0, am.e)(mm);
+      if (Om(nm)) return mm;
+      for (let gm = 5; gm < 100; gm += 5) {
+        const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
+        if (Om(mm)) return (0, am.g)(mm)
       }
       return "#ffffff"
     }
 
-    function oh(hh) {
-      const [bh, Bh, xh] = hh.map((hh => {
-        const bh = hh / 255;
-        return bh <= .03928 ? bh / 12.92 : ((bh + .055) / 1.055) ** 2.4
+    function ym(mm) {
+      const [xm, Qm, am] = mm.map((mm => {
+        const xm = mm / 255;
+        return xm <= .03928 ? xm / 12.92 : ((xm + .055) / 1.055) ** 2.4
       }));
-      return .2126 * bh + .7152 * Bh + .0722 * xh
+      return .2126 * xm + .7152 * Qm + .0722 * am
     }
   },
-  10770: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      f: () => oh,
-      e: () => Wh
+  10882: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      g: () => Om
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(7724),
-      Oh = Bh(7726),
-      vh = Bh(1467),
-      Zh = Bh(1924),
-      Rh = Bh(7526),
-      nh = Bh(1364);
+    var am = Qm(10867);
+    let Xm = {
+      open: async () => {
+        throw new Error(am.d.viewerLoadFailed.text)
+      },
+      replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
+      encode: async () => null,
+      fileHandle: () => null,
+      markSaved: () => {}
+    };
 
-    function oh(hh) {
-      let {
-        title: bh,
-        owner: Bh,
-        goBack: xh,
-        children: oh
-      } = hh;
-      const {
-        t: Wh
-      } = (0, vh.D)();
-      return (0, Rh.c)(xh), (0, nh.jsxs)("div", {
-        className: Vh()("MatchListPage", (0, kh.o)()),
-        children: [(0, nh.jsx)("div", {
-          className: "MatchListPageBackground",
-          children: (0, nh.jsx)("div", {
-            className: "MatchListPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${Oh})`
-            }
-          })
-        }), (0, nh.jsx)("div", {
-          className: "MatchListPageHeader",
-          children: (0, nh.jsx)(Zh.b, {
-            onClick: xh,
-            children: Wh("general:back")
-          })
-        }), (0, nh.jsxs)("div", {
-          className: "MatchListPageBody",
-          children: [(0, nh.jsxs)("h1", {
-            className: "MatchListPageTitle FullyFancyText",
-            children: [bh, null !== Bh && (0, nh.jsx)("span", {
-              className: "MatchListPageOwner SmallTextLight",
-              children: Bh
-            })]
-          }), oh]
-        })]
-      })
+    function Om(mm) {
+      Xm = mm
     }
 
-    function Wh(hh) {
-      let {
-        children: bh
-      } = hh;
-      return (0, nh.jsx)("div", {
-        className: "MatchListPageMessage",
-        children: bh
-      })
+    function nm() {
+      return Xm
     }
   },
-  10782: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Th,
-      h: () => th,
-      l: () => Hh
+  10867: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      h: () => cm,
+      l: () => Km,
+      o: () => Ym
     });
-    Bh(10645);
-    var xh = Bh(52),
-      Vh = Bh(10764),
-      kh = Bh(1467),
-      Oh = Bh(1804),
-      vh = Bh(1950),
-      Zh = Bh(1924),
-      Rh = Bh(1835),
-      nh = Bh(10744),
-      oh = Bh(10738),
-      Wh = Bh(1364);
-
-    function Th(hh) {
-      let {
-        clips: bh,
-        saver: Bh,
-        goTo: Oh,
-        openFullList: Zh
-      } = hh;
-      const {
-        t: Rh
-      } = (0, kh.D)(), [nh, oh] = (0, xh.useState)(!1), Th = Hh(bh);
-      if (0 === Th.length) return null;
-      const fh = Th.length > Vh.e && !nh;
-      return (0, Wh.jsxs)("div", {
-        className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, Wh.jsx)("div", {
-          className: "ProfileMatchListTitle SmallTextBold",
-          children: Rh("matchHistory:savedMatches")
-        }), (0, Wh.jsx)(th, {
-          clips: fh ? Th.slice(0, Vh.e) : Th,
-          saver: Bh,
-          goTo: Oh
-        }), fh && (0, Wh.jsx)("button", {
-          type: "button",
-          className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: () => {
-            null === Zh ? oh(!0) : Zh()
-          },
-          ...(0, vh.getAnalyticsClickAttributes)({
-            id: "profile.saved_matches_see_more"
-          }),
-          children: Rh("matchHistory:seeMore")
-        })]
-      })
-    }
-
-    function Hh(hh) {
-      const {
-        removed: bh
-      } = (0, nh.n)();
-      return hh.filter((hh => !bh.has(hh.key)))
-    }
-
-    function th(hh) {
-      let {
-        clips: bh,
-        saver: Bh,
-        goTo: Vh
-      } = hh;
-      const {
-        t: Th,
-        selectedLanguage: Hh
-      } = (0, kh.D)(), [th, fh] = (0, xh.useState)(new Set), [Xh] = (0, xh.useState)(Date.now), Kh = (0, kh.p)(Hh.code, "homePage:profileTimeAgo");
-      return (0, Wh.jsx)("div", {
-        className: "MatchHistoryRows",
-        children: bh.map((hh => {
-          const bh = (0, oh.u)(hh.game);
-          return (0, Wh.jsxs)("div", {
-            className: "SavedMatchRow",
-            children: [(0, Wh.jsxs)("button", {
-              type: "button",
-              className: "MatchHistoryRow Result-none",
-              onClick: () => {
-                Vh((0, oh.D)(hh.key, hh.game))
-              },
-              ...(0, vh.getAnalyticsClickAttributes)({
-                id: "profile.watch_saved_match",
-                value: hh.game
-              }),
-              children: [(0, Wh.jsx)(Rh.b, {
-                name: "play",
-                className: "SavedMatchRowPlay"
-              }), (0, Wh.jsxs)("span", {
-                className: "MatchHistoryRowMain",
-                children: [(0, Wh.jsx)("span", {
-                  className: "MatchHistoryRowTop",
-                  children: null === bh ? hh.game : Th(bh)
-                }), (0, Wh.jsx)("span", {
-                  className: "MatchHistoryRowInfo SmallTextLight",
-                  children: Th("homePage:profileTimeAgo", {
-                    time: (0, oh.F)(Kh, hh.at, Xh)
-                  })
-                })]
-              }), (0, Wh.jsx)("span", {
-                className: "VisuallyHidden",
-                children: Th("matchHistory:watch")
-              })]
-            }), null !== Bh && (0, Wh.jsx)(Zh.R, {
-              className: "SavedMatchRowRemove",
-              ariaLabel: Th("matchHistory:removeSaved"),
-              title: Th("matchHistory:removeSaved"),
-              padDestructive: !0,
-              loading: th.has(hh.clipId),
-              onClick: () => {
-                !async function(hh, bh) {
-                  const {
-                    clipId: Bh
-                  } = bh;
-                  if (!0 !== await Oh.NotificationProvider.showPromptPopup({
-                      title: "matchHistory:removeSavedConfirm",
-                      confirmText: "matchHistory:removeSaved",
-                      cancelText: "general:cancel",
-                      tone: "destructive"
-                    }).getResult()) return;
-                  fh((hh => new Set([...hh, Bh])));
-                  const xh = await hh.remove(Bh);
-                  fh((hh => {
-                    const bh = new Set(hh);
-                    return bh.delete(Bh), bh
-                  })), xh ? (0, nh.e)(bh.key) : Oh.NotificationProvider.showAlertPopup({
-                    title: "matchHistory:removeSavedFailed",
-                    confirmText: "general:ok"
-                  })
-                }(Bh, hh)
-              },
-              analyticsClick: {
-                id: "profile.remove_saved_match",
-                value: hh.game
-              },
-              children: (0, Wh.jsx)(Rh.b, {
-                name: "trash-can"
-              })
-            })]
-          }, hh.clipId)
-        }))
-      })
-    }
-  },
-  10780: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Ch
-    });
-    Bh(10645);
-    var xh = Bh(52),
-      Vh = Bh(1986),
-      kh = Bh(10744),
-      Oh = Bh(2639),
-      vh = Bh(1334),
-      Zh = Bh(1467),
-      Rh = Bh(1835),
-      nh = Bh(1937),
-      oh = Bh(1974),
-      Wh = Bh(1924),
-      Th = Bh(7792),
-      Hh = Bh(1388),
-      th = Bh(3701),
-      fh = Bh(10770),
-      Xh = Bh(7789),
-      Kh = Bh(10773),
-      mh = Bh(10738),
-      wh = Bh(10782),
-      lh = Bh(1364);
-
-    function Ch() {
-      var hh;
-      const {
-        t: bh
-      } = (0, Zh.D)(), Bh = (0, oh.useNavigatePreserveSearch)(), Ch = (0, Vh.q)(), {
-        urlId: ih = ""
-      } = (0, Vh.t)(), {
-        userContext: Yh,
-        isUserContextUpdating: Qh
-      } = (0, Hh.e)(), [Lh, ph] = (0, xh.useState)({
-        status: "loading"
-      }), [dh, Ih] = (0, xh.useState)(0), Jh = (0, kh.n)().version, Sh = (0, xh.useRef)(null);
-      (0, xh.useEffect)((() => {
-        Oh.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), vh.f.close({
-          gameState: "landingPage"
-        })
-      }), [Ch.key]), (0, xh.useEffect)((() => {
-        if (Qh) return void(Sh.current = null);
-        let hh = !1;
-        const bh = Sh.current,
-          Bh = null !== bh && bh.urlId === ih && bh.userContext === Yh && bh.attempt === dh;
-        return Sh.current = {
-          urlId: ih,
-          userContext: Yh,
-          attempt: dh
-        }, ph((hh => Bh && "loaded" === hh.status ? hh : {
-          status: "loading"
-        })), Jh > 0 && th.d.invalidate({
-          urlId: ih
-        }), th.d.get(Yh, {
-          urlId: ih
-        }).then((bh => {
-          hh || ph({
-            status: "loaded",
-            profile: bh
-          })
-        }), (bh => {
-          console.warn("Failed to load the profile of a Saved matches page", bh), hh || ph((hh => Bh && "loaded" === hh.status ? hh : {
-            status: "failed"
-          }))
-        })), () => {
-          hh = !0
-        }
-      }), [ih, Yh, Qh, dh, Jh]);
-      const ah = "loaded" !== Lh.status || Qh ? null : Lh.profile,
-        Nh = null !== (hh = null === ah || void 0 === ah ? void 0 : ah.player.name) && void 0 !== hh ? hh : null,
-        gh = null !== Nh && Yh.getPlayerName().toLowerCase() === Nh.toLowerCase(),
-        {
-          clips: Fh,
-          saver: sh,
-          sample: qh
-        } = (0, Kh.e)(gh, null === ah ? null : (0, mh.L)(ah)),
-        zh = (0, wh.l)(null !== Fh && void 0 !== Fh ? Fh : []),
-        ch = (0, Xh.i)(Ch.pathname),
-        Dh = (0, Th.g)(ch);
-      return (0, lh.jsxs)(fh.f, {
-        title: bh("matchHistory:savedMatches"),
-        owner: null === Nh || gh ? null : Nh,
-        goBack: Dh,
-        children: ["failed" === Lh.status && (0, lh.jsxs)(fh.e, {
-          children: [(0, lh.jsx)(Rh.b, {
-            name: "face-dizzy"
-          }), (0, lh.jsx)("div", {
-            children: bh("matchHistory:loadFailed")
-          }), (0, lh.jsx)(Wh.c, {
-            onClick: () => {
-              Ih(dh + 1)
-            },
-            children: bh("general:tryAgain")
-          })]
-        }), "failed" !== Lh.status && null === ah && (0, lh.jsx)(fh.e, {
-          children: (0, lh.jsx)(nh.c, {})
-        }), null !== ah && !qh && !0 === ah.savedMatchesHidden && (0, lh.jsx)("div", {
-          className: "MatchHistoryNote SmallTextLight",
-          children: bh("matchHistory:hidden", {
-            name: ah.player.name
-          })
-        }), null !== ah && (qh ? null !== Fh : !0 !== ah.savedMatchesHidden) && 0 === zh.length && (0, lh.jsx)("div", {
-          className: "MatchHistoryNote SmallTextLight",
-          children: bh("matchHistory:savedEmpty")
-        }), zh.length > 0 && (0, lh.jsx)(wh.h, {
-          clips: zh,
-          saver: sh,
-          goTo: Bh
-        }, `${ih}:${String(gh)}:${String(qh)}`)]
-      })
-    }
-  },
-  10686: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => th,
-      e: () => Hh,
-      h: () => Th,
-      l: () => oh,
-      o: () => Wh
-    });
-    var xh = Bh(10690),
-      Vh = Bh(395),
-      kh = Bh(1965),
-      Oh = Bh(93),
-      vh = Bh(1391),
-      Zh = Bh(10688);
-    const Rh = "~potg",
-      nh = "~start";
-
-    function oh(hh, bh) {
-      const {
-        from: Bh,
-        followEntityId: Vh
-      } = bh, kh = null !== Vh && xh.e.test(Vh) ? `~${Vh}` : "";
-      return "start" === Bh ? "" === kh ? hh : `${hh}${nh}${kh}` : `${hh}${Rh}${kh}`
-    }
-
-    function Wh() {
-      const hh = Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM);
-      return null === hh ? null : (Oh.currentUrl.removeSearchParam(Oh.MATCH_REPLAY_PARAM), function(hh) {
-        const bh = hh.includes(nh),
-          Bh = bh ? nh : Rh,
-          Vh = hh.indexOf(Bh),
-          kh = Vh < 0 ? hh : hh.slice(0, Vh);
-        if (!(0, xh.k)(kh)) return null;
-        if (Vh < 0) return {
-          key: kh,
-          start: {
-            from: "start",
-            followEntityId: null
-          }
-        };
-        const Oh = hh.slice(Vh + Bh.length);
-        return "" === Oh || Oh.startsWith("~") ? {
-          key: kh,
-          start: {
-            from: bh ? "start" : "playOfTheGame",
-            followEntityId: xh.e.test(Oh.slice(1)) ? Oh.slice(1) : null
-          }
-        } : null
-      }(hh))
-    }
-
-    function Th() {
-      return Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM)
-    }
-
-    function Hh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Th();
-      if (null === bh) return hh;
-      const Bh = new URL(hh, window.location.origin);
-      return Bh.searchParams.set(Oh.MATCH_REPLAY_PARAM, bh), Bh.pathname + Bh.search + Bh.hash
-    }
-    async function th(hh) {
-      (0, Zh.j)(Zh.d.matchDownloading);
-      try {
-        return {
-          bytes: await kh.c.getMatchReplay(await vh.userContextManager.getCurrentUserContext(), hh),
-          source: {
-            fileName: hh.slice(hh.lastIndexOf("/") + 1),
-            matchKey: hh
-          }
-        }
-      } catch (bh) {
-        const hh = bh instanceof Vh.d && 435 === bh.httpCode && (0, xh.j)(bh.responseBody) ? Zh.d.matchNotKept : Zh.d.matchDownloadFailed;
-        throw new Error(hh.text, {
-          cause: bh
-        })
-      } finally {
-        (0, Zh.h)(Zh.d.matchDownloading)
-      }
-    }
-  },
-  10688: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => Rh,
-      j: () => nh,
-      l: () => Zh
-    });
-    var xh = Bh(23);
-    const Vh = 1500,
-      kh = 1e3,
-      Oh = {
+    var am = Qm(23);
+    const Xm = 1500,
+      Om = 1e3,
+      nm = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -698,71 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      vh = new Set(Object.values(Oh).filter((hh => "Error" === hh.type)).map((hh => hh.text)));
+      gm = new Set(Object.values(nm).filter((mm => "Error" === mm.type)).map((mm => mm.text)));
 
-    function Zh(hh) {
-      return hh instanceof Error && vh.has(hh.message) ? hh.message : void 0
+    function Ym(mm) {
+      return mm instanceof Error && gm.has(mm.message) ? mm.message : void 0
     }
 
-    function Rh(hh) {
-      xh.i.OW("hideBottomMessage", hh.text)
+    function cm(mm) {
+      am.k.LK("hideBottomMessage", mm.text)
     }
 
-    function nh(hh) {
-      var bh;
-      const Bh = null !== (bh = hh.timeoutMs) && void 0 !== bh ? bh : "Error" === hh.type ? Vh : kh;
-      xh.i.OW("showBottomMessage", {
-        message: hh.text,
-        timeoutLength: Bh,
-        type: hh.type
+    function Km(mm) {
+      var xm;
+      const Qm = null !== (xm = mm.timeoutMs) && void 0 !== xm ? xm : "Error" === mm.type ? Xm : Om;
+      am.k.LK("showBottomMessage", {
+        message: mm.text,
+        timeoutLength: Qm,
+        type: mm.type
       })
     }
   },
-  8428: (hh, bh, Bh) => {
-    function xh(hh) {
-      return `#${[0,1,2].map((bh=>Math.round(Math.min(255,Math.max(0,hh[bh]))).toString(16).padStart(2,"0"))).join("")}`
+  8563: (mm, xm, Qm) => {
+    function am(mm) {
+      return `#${[0,1,2].map((xm=>Math.round(Math.min(255,Math.max(0,mm[xm]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Vh(hh) {
-      return [parseInt(hh.slice(1, 3), 16), parseInt(hh.slice(3, 5), 16), parseInt(hh.slice(5, 7), 16)]
+    function Xm(mm) {
+      return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
     }
-    Bh.d(bh, {
-      e: () => Vh,
-      f: () => xh
+    Qm.d(xm, {
+      e: () => Xm,
+      g: () => am
     })
-  },
-  10690: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh,
-      g: () => Oh,
-      j: () => Vh,
-      k: () => Wh
-    });
-    const xh = {
-      reason: "matchNotKept"
-    };
-
-    function Vh(hh) {
-      return "object" === typeof hh && null !== hh && hh.reason === xh.reason
-    }
-    const kh = "replays/m/",
-      Oh = 7776e6,
-      vh = "A-Za-z0-9_",
-      Zh = new RegExp(`^${kh.replace(/\//g,"\\/")}\\d{8}\\/[${vh}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-
-    function Rh(hh) {
-      return "string" === typeof hh && Zh.test(hh)
-    }
-    const nh = /^[0-9A-Za-z_-]{1,24}$/;
-    const oh = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Zh.source})|(${oh.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
-
-    function Wh(hh) {
-      return Rh(hh) || function(hh) {
-        return "string" === typeof hh && oh.test(hh)
-      }(hh)
-    }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,842 +1,812 @@
 export const id = 321;
-export const ids = [320, 321];
+export const ids = [321];
 export const modules = {
-  44911: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Zh,
-      f: () => vh
+  42440: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Km,
+      g: () => em,
+      j: () => ym
     });
-    var xh = Bh(5052),
-      Vh = Bh(1467),
-      kh = Bh(42561),
-      Oh = Bh(1364);
+    var am = Qm(5268);
 
-    function vh(hh) {
-      return `AchievementDifficulty-${hh}`
+    function Xm(mm) {
+      return Number.isInteger(mm) && mm > 0 && mm <= am.q
     }
 
-    function Zh(hh) {
-      let {
-        difficulty: bh,
-        labelShown: Bh = !0
-      } = hh;
-      const {
-        t: Zh
-      } = (0, Vh.D)(), Rh = xh.g.indexOf(bh) + 1;
-      return (0, Oh.jsxs)("span", {
-        className: `AchievementDifficultyPips ${vh(bh)}`,
-        children: [(0, Oh.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: xh.g.map(((hh, bh) => (0, Oh.jsx)("span", {
-            className: bh < Rh ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, hh)))
-        }), (0, Oh.jsx)("span", {
-          className: Bh ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, kh.j)(Zh, bh)
-        })]
-      })
+    function Om(mm, xm, Qm, Om) {
+      const Ym = (0, am.fb)(xm);
+      return void 0 === xm.reward || Om && Xm(xm.reward) || Ym.push(`reward must be an integer 1-${am.q}, in a set with a reward`), (0, am.db)(mm) || Ym.push(`id must match ${am.h} and not be a prototype key`), xm.progress && (Object.hasOwn(Qm, xm.progress.counter) || Ym.push(`progress counter "${xm.progress.counter}" is not declared`), (0, am.eb)(xm.progress.target, am.A) || Ym.push(`progress target must be an integer ${am.A}-${am.p}`)), void 0 === xm.xp || Number.isInteger(xm.xp) && xm.xp > 0 && xm.xp <= am.u || Ym.push(`xp must be an integer 1-${am.u}`), void 0 === xm.category || am.d.includes(xm.category) || Ym.push(`category must be one of ${am.d.join(", ")}`), void 0 !== xm.addedAt && Number.isNaN(Date.parse(xm.addedAt)) && Ym.push("addedAt must be an ISO date"), gm(xm.retiresAt) || Ym.push(nm), Ym.map((xm => `${mm}: ${xm}`))
     }
-  },
-  44902: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh
-    });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1467),
-      Oh = Bh(1364);
+    const nm = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function vh(hh) {
-      let {
-        value: bh,
-        target: Bh,
-        compact: xh = !1
-      } = hh;
-      const {
-        t: vh,
-        selectedLanguage: Zh
-      } = (0, kh.D)(), Rh = vh("achievements:progress", {
-        value: bh.toLocaleString(Zh.code),
-        target: Bh.toLocaleString(Zh.code)
-      });
-      return (0, Oh.jsxs)("div", {
-        className: Vh()("AchievementProgress", {
-          Compact: xh
-        }),
-        children: [(0, Oh.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": Bh,
-          "aria-valuenow": bh,
-          "aria-valuetext": Rh,
-          children: (0, Oh.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*bh/Bh)}%`
+    function gm(mm) {
+      return void 0 === mm || /(Z|[+-]\d\d:\d\d)$/.test(mm) && !Number.isNaN(Date.parse(mm))
+    }
+
+    function Ym(mm, xm) {
+      return void 0 === xm || void 0 !== mm.retiresAt && Date.parse(mm.retiresAt) <= Date.parse(xm) ? mm : {
+        ...mm,
+        retiresAt: xm
+      }
+    }
+    const cm = function(mm) {
+        var xm, Qm, cm, Km, ym;
+        const em = null !== (xm = mm.counters) && void 0 !== xm ? xm : {},
+          Fm = function(mm) {
+            const xm = [],
+              Qm = mm.scope === am._;
+            (0, am.db)(mm.scope) || xm.push(`scope must match ${am.h} and not be a prototype key`), Qm !== (mm.games === am.v) ? xm.push(`games is "${am.v}" exactly for the ${am._} set`) : 0 === mm.games.length && xm.push("games must list at least one analytics id"), Number.isNaN(Date.parse(mm.launchedAt)) && xm.push("launchedAt must be an ISO date"), gm(mm.retiresAt) || xm.push(nm), void 0 === mm.killsPerVictim || Number.isInteger(mm.killsPerVictim) && mm.killsPerVictim > 0 || xm.push("killsPerVictim must be a positive integer");
+            const {
+              seedVersion: Xm = null
+            } = mm;
+            null === Xm || Number.isInteger(Xm) && Xm > 0 || xm.push("seedVersion must be a positive integer");
+            for (const Om in mm.counters) {
+              (0, am.db)(Om) || xm.push(`counter ${Om} must match ${am.h} and not be a prototype key`);
+              const {
+                kind: Xm = "sum",
+                mirrorsStat: nm,
+                mirrorsMatch: gm,
+                maxPerMinute: Ym,
+                burstMinutes: cm,
+                counts: Km,
+                skipsCreative: ym,
+                showsMaxPerMinute: em
+              } = mm.counters[Om];
+              ym && !Qm && xm.push(`counter ${Om}: only the ${am._} set's counters skip creative (achievementsPlugin)`), "derived" !== Xm || Qm && am.x.includes(Om) || xm.push(`counter ${Om}: only the ${am._} set has derived counters, named ${am.x.join(", ")}`), void 0 === nm || !Qm && "derived" !== Xm && 0 !== nm.length || xm.push(`counter ${Om}: only a game set's stored counters mirror a stat`), void 0 === gm || !Qm && "sum" === Xm && "won" === gm === ("matchResults" === Km) || xm.push(`counter ${Om}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Ym ? Qm && "sum" === Xm : "sum" !== Xm || !(Number.isInteger(Ym) && Ym > 0)) && xm.push(`counter ${Om}: the ${am._} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === cm || void 0 !== Ym && Number.isInteger(cm) && cm >= 1 || xm.push(`counter ${Om}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), em && void 0 === Ym && xm.push(`counter ${Om}: only a counter with a maxPerMinute shows it`), void 0 !== Km && "sum" !== Xm && xm.push(`counter ${Om}: only a "sum" counter counts events`)
             }
-          })
-        }), (0, Oh.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: Rh
-        })]
-      })
-    }
-  },
-  44928: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Rh
-    });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1467),
-      Oh = Bh(1835),
-      vh = Bh(42561),
-      Zh = Bh(1364);
-
-    function Rh(hh) {
-      let {
-        rarity: bh,
-        className: Bh
-      } = hh;
-      const {
-        t: xh,
-        selectedLanguage: Rh
-      } = (0, kh.D)();
-      return (0, Zh.jsxs)("span", {
-        className: Vh()("AchievementRarityLabel", `AchievementRarity-${bh.tier}`, Bh),
-        children: [(0, Zh.jsx)(Oh.b, {
-          name: "gem"
-        }), (0, vh.s)(xh, Rh.code, bh)]
-      })
-    }
-  },
-  44920: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      B: () => nh,
-      c: () => Th,
-      g: () => oh,
-      k: () => fh,
-      n: () => vh,
-      q: () => Wh,
-      r: () => Xh,
-      t: () => Kh,
-      v: () => th,
-      y: () => Rh,
-      z: () => Hh
-    });
-    var xh = Bh(5052),
-      Vh = Bh(44892),
-      kh = Bh(44923);
-
-    function Oh(hh) {
-      var bh, Bh;
-      const xh = hh.filter((hh => null !== hh.unlockedAt)),
-        Vh = null !== (bh = xh.at(-1)) && void 0 !== bh ? bh : hh[0],
-        kh = null !== (Bh = hh.slice(null === Vh.unlockedAt ? 0 : hh.indexOf(Vh) + 1).find((hh => null === hh.unlockedAt))) && void 0 !== Bh ? Bh : null,
-        Oh = xh.filter((hh => hh.toClaim));
-      return {
-        key: hh[0].key,
-        tiers: hh,
-        face: Vh,
-        next: kh,
-        toClaim: Oh
-      }
-    }
-
-    function vh(hh) {
-      if (0 === hh.toClaim.length) return null;
-      const bh = hh.toClaim.filter((hh => hh.claimableHere)),
-        Bh = bh.length > 0 ? bh : hh.toClaim;
-      let xh = 0;
-      for (const Vh of Bh) xh += Vh.xp;
-      return {
-        keys: bh.map((hh => hh.key)),
-        xp: xh,
-        rewards: (0, Vh.i)(Bh.map((hh => hh.reward))),
-        here: bh.length > 0
-      }
-    }
-
-    function Zh(hh) {
-      let bh = null;
-      for (const Bh of hh.toClaim) Bh.claimableHere && (null === bh || Bh.unlockedAt > bh) && (bh = Bh.unlockedAt);
-      return bh
-    }
-
-    function Rh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return oh((0, kh.o)(hh, bh, Bh).filter((hh => !(0, xh.ub)(hh.definition, Bh))), (0, xh.ib)(bh))
-    }
-
-    function nh(hh, bh) {
-      return (0, xh.ob)(hh, bh).length > 0
-    }
-
-    function oh(hh, bh) {
-      const Bh = new Map(hh.map((hh => [hh.id, hh]))),
-        xh = new Map;
-      for (const kh of bh) {
-        const hh = kh.ids.flatMap((hh => {
-          var bh;
-          return null !== (bh = Bh.get(hh)) && void 0 !== bh ? bh : []
-        }));
-        for (const bh of kh.ids) xh.set(bh, hh)
-      }
-      const Vh = [];
-      for (const kh of hh) {
-        const hh = xh.get(kh.id);
-        hh ? hh[0] === kh && Vh.push(Oh(hh)) : Vh.push(Oh([kh]))
-      }
-      return Vh
-    }
-
-    function Wh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Bh = hh.scopes.filter((hh => hh !== xh.qb)),
-        Vh = hh => {
-          if (hh.scope === xh.qb) return Bh.length;
-          const bh = Bh.indexOf(hh.scope);
-          return -1 === bh ? Bh.length + 1 : bh
-        };
-      return hh.shown.sets.filter((hh => nh(hh, bh))).sort(((hh, bh) => Vh(hh) - Vh(bh)))
-    }
-
-    function Th(hh, bh) {
-      return hh.tiers.some((hh => hh.key === bh))
-    }
-
-    function Hh(hh, bh) {
-      var Bh;
-      return null !== (Bh = hh.tiers.find((hh => hh.key === bh))) && void 0 !== Bh ? Bh : hh.face
-    }
-
-    function th(hh, bh) {
-      return hh.tiers.filter((hh => hh !== bh))
-    }
-
-    function fh(hh, bh) {
-      var Bh;
-      return null !== (Bh = hh.find((hh => Th(hh, bh)))) && void 0 !== Bh ? Bh : null
-    }
-
-    function Xh(hh) {
-      var bh, Bh;
-      let xh = null;
-      for (const Oh of hh) {
-        var Vh;
-        const {
-          next: hh
-        } = Oh;
-        if (!hh || !(0, kh.w)(hh)) continue;
-        const bh = null === (Vh = xh) || void 0 === Vh ? void 0 : Vh.next;
-        (!bh || (0, kh.f)(hh, bh) < 0) && (xh = Oh)
-      }
-      return null !== (bh = null === (Bh = xh) || void 0 === Bh ? void 0 : Bh.key) && void 0 !== bh ? bh : null
-    }
-
-    function Kh(hh, bh) {
-      var Bh, xh, Vh, Oh, vh;
-      let Rh = null;
-      for (const kh of bh) {
-        const hh = Zh(kh);
-        null !== hh && (null === Rh || hh > Rh.at) && (Rh = {
-          key: kh.key,
-          at: hh
-        })
-      }
-      if (Rh) return Rh.key;
-      const nh = null === (Bh = bh[0]) || void 0 === Bh ? void 0 : Bh.face.scope,
-        oh = void 0 !== nh && hh.scopes.includes(nh) ? Xh(bh) : null;
-      if (null !== oh) return oh;
-      const Wh = null !== (xh = null !== (Vh = null !== (Oh = bh.find((hh => {
-        let {
-          next: bh
-        } = hh;
-        return null !== bh && (0, kh.w)(bh)
-      }))) && void 0 !== Oh ? Oh : bh.find((hh => {
-        let {
-          next: bh
-        } = hh;
-        return null !== bh && !bh.hidden
-      }))) && void 0 !== Vh ? Vh : bh.find((hh => {
-        let {
-          next: bh
-        } = hh;
-        return null !== bh
-      }))) && void 0 !== xh ? xh : bh[0];
-      return null !== (vh = null === Wh || void 0 === Wh ? void 0 : Wh.key) && void 0 !== vh ? vh : null
-    }
-  },
-  44888: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => oh,
-      d: () => Rh,
-      g: () => Th
-    });
-    var xh = Bh(52),
-      Vh = Bh(44890);
-
-    function kh(hh) {
-      let {
-        achRarities: bh
-      } = hh;
-      return new Map(Object.entries(bh).map((hh => {
-        let [bh, {
-          achPercent: Bh,
-          achTier: xh
-        }] = hh;
-        return [bh, {
-          percent: Bh,
-          tier: xh
-        }]
-      })))
-    }
-    var Oh = Bh(1965),
-      vh = Bh(1391),
-      Zh = Bh(19);
-
-    function Rh() {
-      const [hh, bh] = (0, xh.useState)((() => Vh.achievementClientState.getSnapshot()));
-      return (0, xh.useEffect)((() => (bh(Vh.achievementClientState.getSnapshot()), Vh.achievementClientState.subscribe((() => {
-        bh(Vh.achievementClientState.getSnapshot())
-      })))), []), hh
-    }
-    const nh = new class {
-      constructor(hh) {
-        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = hh, this.now = bh, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(hh) {
-        return this.listeners.add(hh), () => {
-          this.listeners.delete(hh)
+            return xm
+          }(mm),
+          bm = null !== (Qm = mm.reward) && void 0 !== Qm ? Qm : null,
+          Vm = bm && function(mm, xm) {
+            return !xm && am.t.includes(mm.currency) && am.g.every((xm => {
+              var Qm;
+              return Xm(null === (Qm = mm.byDifficulty) || void 0 === Qm ? void 0 : Qm[xm])
+            }))
+          }(bm, mm.scope === am._) ? bm : null;
+        null !== bm && null === Vm && Fm.push(`reward: only a game set pays one, in a known currency, an integer 1-${am.q} for each difficulty`);
+        const Dm = gm(mm.retiresAt) ? mm.retiresAt : void 0,
+          um = {};
+        for (const am in mm.achievements) {
+          const xm = Om(am, mm.achievements[am], em, null !== bm);
+          0 === xm.length && (um[am] = Ym(mm.achievements[am], Dm)), Fm.push(...xm)
         }
-      }
-      load() {
-        const hh = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && hh - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = hh, this.fetchRarities().then((hh => {
-          this.mocked || this.set(kh(hh))
-        }), (hh => {
-          console.error("Failed to load achievement rarities", hh)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(hh) {
-        this.mocked = !0, this.set(kh(hh))
-      }
-      set(hh) {
-        this.rarities = hh;
-        for (const bh of this.listeners) bh()
-      }
-    }((async () => Oh.c.makeSocialApiRequest("/social/get-achievement-rarity", await vh.userContextManager.getCurrentUserContext())));
-
-    function oh() {
-      const [hh, bh] = (0, xh.useState)((() => nh.get()));
-      return (0, xh.useEffect)((() => (nh.load(), bh(nh.get()), nh.subscribe((() => {
-        bh(nh.get())
-      })))), []), hh
-    }
-    const Wh = (0, xh.createContext)(null);
-
-    function Th() {
-      const hh = (0, xh.useContext)(Wh),
-        {
-          gameState: bh
-        } = (0, Zh.m)(["gameState"]),
-        {
-          hasRecord: Bh
-        } = Rh();
-      return null !== hh && void 0 !== hh ? hh : "inGame" === bh && Bh
-    }
-  },
-  44915: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => oh,
-      h: () => th,
-      k: () => wh,
-      l: () => Kh,
-      p: () => Xh,
-      q: () => fh,
-      u: () => lh
-    });
-    var xh = Bh(52),
-      Vh = Bh(5052),
-      kh = Bh(44920),
-      Oh = Bh(42561),
-      vh = Bh(44923);
-    const Zh = 6e4,
-      Rh = 60 * Zh,
-      nh = 24 * Rh;
-
-    function oh(hh, bh) {
-      const Bh = hh - bh;
-      return Bh <= 0 ? null : Bh >= nh ? {
-        unit: "days",
-        count: Math.floor(Bh / nh)
-      } : Bh >= Rh ? {
-        unit: "hours",
-        count: Math.floor(Bh / Rh)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(Bh / Zh))
-      }
-    }
-
-    function Wh(hh) {
-      let {
-        retiresAt: bh
-      } = hh;
-      return void 0 === bh ? null : Date.parse(bh)
-    }
-
-    function Th(hh) {
-      return hh.hidesCountdown ? null : Wh(hh)
-    }
-
-    function Hh(hh, bh) {
-      return (0, Vh.ub)(hh, bh) ? null : Th(hh)
-    }
-
-    function th(hh, bh) {
-      let Bh = null;
-      for (const xh of hh.tiers) {
-        const hh = null === xh.unlockedAt ? Hh(xh.definition, bh) : null;
-        null !== hh && (null === Bh || hh < Bh) && (Bh = hh)
-      }
-      return Bh
-    }
-
-    function fh(hh) {
-      const bh = Object.values(hh.achievements).map((hh => {
-        var bh;
-        return null !== (bh = Th(hh)) && void 0 !== bh ? bh : Number.NaN
-      }));
-      return bh.length > 0 && !Number.isNaN(bh[0]) && bh.every((hh => hh === bh[0])) ? bh[0] : null
-    }
-
-    function Xh(hh) {
-      if (void 0 === hh.retiresAt) return null;
-      const bh = void 0 === hh.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(hh.addedAt);
-      return Math.max(bh, Date.parse(hh.retiresAt) - nh)
-    }
-
-    function Kh(hh, bh, Bh, xh) {
-      let {
-        definition: kh,
-        unlockedAt: vh
-      } = Bh;
-      const Zh = null === vh ? Hh(kh, xh) : null,
-        Rh = null === Zh ? null : oh(Zh, xh);
-      if (null !== Rh) return (0, Oh.n)(hh, bh, Rh);
-      if (!(0, Vh.ub)(kh, xh)) return null;
-      const nh = Xh(kh);
-      return null === nh ? hh("achievements:limitedTime") : hh("achievements:limitedTimeOn", {
-        date: (0, Oh.f)(bh, nh)
-      })
-    }
-
-    function mh(hh, bh, Bh) {
-      const xh = Object.keys(bh.achievements).filter((hh => (0, Vh.ub)(bh.achievements[hh], Bh))).map((Bh => (0, vh.l)(hh, bh, Bh))).filter((hh => null !== hh.unlockedAt)),
-        Oh = Object.keys(bh.counters).map((hh => ({
-          counter: hh,
-          ids: (0, Vh.T)(bh, hh)
-        })));
-      return (0, kh.g)(xh, Oh)
-    }
-
-    function wh(hh, bh) {
-      const Bh = [],
-        xh = [];
-      for (const Vh of hh.shown.sets) {
-        const Oh = mh(hh, Vh, bh);
-        0 !== Oh.length && ((0, kh.B)(Vh, bh) ? Bh.push(...Oh) : xh.push({
-          set: Vh,
-          badges: Oh
-        }))
-      }
-      return Bh.length > 0 ? [{
-        set: null,
-        badges: Bh
-      }, ...xh] : xh
-    }
-
-    function lh(hh) {
-      const [bh, Bh] = (0, xh.useState)(Date.now);
-      let kh = Number.POSITIVE_INFINITY;
-      for (const xh of hh)
-        for (const hh of Object.values(xh.achievements)) {
-          const Bh = (0, Vh.ub)(hh, bh) ? null : Wh(hh);
-          kh = Math.min(kh, null !== Bh && void 0 !== Bh ? Bh : Number.POSITIVE_INFINITY)
+        if (Fm.length > 0) {
+          const xm = `Invalid achievement set "${mm.scope}":\n${Fm.join("\n")}`;
+          0, console.error(xm)
         }
-      return (0, xh.useEffect)((() => {
-        if (kh === Number.POSITIVE_INFINITY) return;
-        const hh = setTimeout((() => {
-          Bh(Date.now())
-        }), Math.min(Zh, kh - bh));
-        return () => {
-          clearTimeout(hh)
+        return {
+          scope: mm.scope,
+          games: mm.games,
+          earnIn: null !== (cm = mm.earnIn) && void 0 !== cm ? cm : "publicLobbies",
+          seedVersion: null !== (Km = mm.seedVersion) && void 0 !== Km ? Km : null,
+          killsPerVictim: null !== (ym = mm.killsPerVictim) && void 0 !== ym ? ym : 3,
+          reward: Vm,
+          launchedAt: mm.launchedAt,
+          counters: em,
+          achievements: um
         }
-      }), [bh, kh]), bh
-    }
-  },
-  44923: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Qh,
-      c: () => Hh,
-      f: () => ih,
-      j: () => Xh,
-      l: () => Th,
-      m: () => fh,
-      o: () => mh,
-      s: () => th,
-      w: () => Ch,
-      y: () => wh
-    });
-    var xh = Bh(119),
-      Vh = Bh(5052),
-      kh = Bh(5049),
-      Oh = Bh(42542),
-      vh = Bh(44872),
-      Zh = Bh(42090),
-      Rh = Bh(5034);
-    const nh = new Map;
-
-    function oh(hh) {
-      let bh = nh.get(hh);
-      if (!bh) {
-        bh = new Map;
-        for (const Bh of (0, Vh.ib)(hh)) Bh.ids.forEach(((hh, xh) => {
-          bh.set(hh, {
-            index: xh + 1,
-            count: Bh.ids.length
-          })
-        }));
-        nh.set(hh, bh)
-      }
-      return bh
-    }
-
-    function Wh(hh, bh) {
-      var Bh;
-      const xh = null === (Bh = bh.progress) || void 0 === Bh ? void 0 : Bh.counter;
-      return hh.scope === Vh.qb && void 0 !== xh && Vh.J.includes(xh)
-    }
-
-    function Th(hh, bh, Bh) {
-      var vh, Zh, Rh, nh;
-      const Th = bh.achievements[Bh],
-        Hh = (0, kh.i)(bh.scope, Bh),
-        th = Object.hasOwn(hh.unlocks, Hh) ? hh.unlocks[Hh] : null,
-        fh = hh.unclaimed.includes(Hh),
-        Xh = null !== (vh = null === (Zh = Th.progress) || void 0 === Zh ? void 0 : Zh.target) && void 0 !== vh ? vh : 0,
-        Kh = Th.progress && (0, kh.i)(bh.scope, Th.progress.counter),
-        mh = Kh && Object.hasOwn(hh.counters, Kh) ? hh.counters[Kh] : 0,
-        wh = void 0 !== hh.otherPlayer,
-        lh = !wh && null === th && void 0 !== Th.progress && Xh > 1;
-      return {
-        key: Hh,
-        scope: bh.scope,
-        id: Bh,
-        definition: Th,
-        difficulty: (0, Vh.R)(Th),
-        xp: (0, Vh.mb)(Th),
-        unlockedAt: th,
-        undated: wh && null !== th,
-        toClaim: fh,
-        claimableHere: fh && Oh.e.isClaimableIn(Hh, hh.rewardScopes),
-        reward: Oh.e.getReward(Hh),
-        progress: lh ? {
-          value: Math.min(mh, Xh),
-          target: Xh
-        } : null,
-        tier: null !== (Rh = oh(bh).get(Bh)) && void 0 !== Rh ? Rh : null,
-        hidden: null === th && !0 === Th.secret,
-        meta: Wh(bh, Th),
-        progressLimit: (0, Vh.W)(bh, Th),
-        companion: null === th ? null : null !== (nh = (0, xh.c)(hh.companions, Hh)) && void 0 !== nh ? nh : null,
-        countsIn: (0, Vh.P)(bh, Bh),
-        countsInMaxPerMinute: (0, Vh._)(bh, Th)
-      }
-    }
-
-    function Hh(hh, bh, Bh) {
-      var Vh, kh;
-      const Rh = (0, xh.f)();
-      for (const xh of bh.achUnlocked) Rh[xh] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: Bh,
-        shown: (0, vh.c)(Oh.e, Bh).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: Rh,
-        claims: Rh,
-        counters: (0, xh.f)(),
-        xp: null !== (Vh = hh.achXp) && void 0 !== Vh ? Vh : 0,
-        level: (0, Zh.j)(null !== (kh = hh.achXp) && void 0 !== kh ? kh : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: hh.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, xh.f)(),
-        otherPlayer: {
-          secrets: bh.achSecrets
-        }
-      }
-    }
-
-    function th(hh, bh) {
-      var Bh, Vh, kh;
-      return null !== (Bh = (0, xh.c)(null !== (Vh = null === (kh = hh.otherPlayer) || void 0 === kh ? void 0 : kh.secrets) && void 0 !== Vh ? Vh : {}, bh)) && void 0 !== Bh ? Bh : 0
-    }
-
-    function fh(hh) {
-      const bh = new Map;
-      for (const {
-          definition: xh
-        }
-        of hh) {
-        var Bh;
-        if (xh.hint) bh.set(xh.hint, (null !== (Bh = bh.get(xh.hint)) && void 0 !== Bh ? Bh : 0) + 1)
-      }
-      return [...bh]
-    }
-
-    function Xh(hh, bh) {
-      const Bh = (0, kh.q)(bh),
-        xh = Bh && hh.shown.getAchievementSet(Bh.scope);
-      return xh && Object.hasOwn(xh.achievements, Bh.name) ? Th(hh, xh, Bh.name) : null
-    }
-
-    function Kh(hh, bh) {
-      return (0, Rh.f)(bh) || Object.hasOwn(hh.unlocks, bh)
-    }
-
-    function mh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(bh.achievements).map((Bh => Th(hh, bh, Bh))).filter((bh => Kh(hh, bh.key) && (!(0, Vh.ub)(bh.definition, Bh) || null !== bh.unlockedAt)))
-    }
-
-    function wh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        xh = 0,
-        Oh = 0,
-        vh = 0;
-      const Zh = [];
-      for (const Rh of (0, Vh.ob)(bh, Bh)) {
-        const Bh = (0, kh.i)(bh.scope, Rh);
-        if (!Kh(hh, Bh)) continue;
-        Zh.push(Rh);
-        const nh = (0, Vh.mb)(bh.achievements[Rh]);
-        vh += nh, Object.hasOwn(hh.unlocks, Bh) && (xh++, Oh += Object.hasOwn(hh.claims, Bh) ? nh : 0)
-      }
-      return xh = Math.min(Zh.length, xh + th(hh, bh.scope)), {
-        scope: bh.scope,
-        unlocked: xh,
-        total: Zh.length,
-        toClaim: hh.unclaimed.filter((hh => {
-          const Bh = (0, kh.q)(hh);
-          return (null === Bh || void 0 === Bh ? void 0 : Bh.scope) === bh.scope && Zh.includes(Bh.name)
-        })).length,
-        earnedXp: Oh,
-        totalXp: vh,
-        fraction: 0 === Zh.length ? 0 : xh / Zh.length,
-        mastered: Zh.length > 0 && xh === Zh.length
-      }
-    }
-
-    function lh(hh) {
-      return null === hh.progress ? 0 : hh.progress.value / hh.progress.target
-    }
-
-    function Ch(hh) {
-      return null === hh.unlockedAt && !hh.hidden && !(0, Vh.ub)(hh.definition) && null !== hh.progress && hh.progress.value > 0
-    }
-
-    function ih(hh, bh) {
-      return lh(bh) - lh(hh) || hh.xp - bh.xp
-    }
-    const Yh = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function Qh(hh) {
-      let bh = hh,
-        Bh = "";
-      for (const [xh, Vh] of Yh)
-        for (; bh >= xh;) Bh += Vh, bh -= xh;
-      return Bh
-    }
-  },
-  42568: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      getPlayerAchievementsRequest: () => lh,
-      invalidatePlayerAchievements: () => th,
-      prefetchPlayerAchievements: () => Ch,
-      usePlayerAchievements: () => ih
-    });
-    var xh = Bh(52),
-      Vh = Bh(2185),
-      kh = Bh.n(Vh),
-      Oh = Bh(395),
-      vh = Bh(419),
-      Zh = Bh(2419),
-      Rh = Bh(1965),
-      nh = Bh(2198),
-      oh = Bh(2192),
-      Wh = Bh(1388);
-    const Th = new(kh())({
-        ttl: 6e4,
-        max: 100
-      }),
-      Hh = new Set;
-
-    function th() {
-      Th.clear();
-      for (const hh of Hh) hh()
-    }
-
-    function fh(hh) {
-      var bh, Bh, xh;
-      return `${null!==(bh=hh.playerUrlId)&&void 0!==bh?bh:""}|${null!==(Bh=hh.playerLowerCaseName)&&void 0!==Bh?Bh:""}|${null!==(xh=hh.achScope)&&void 0!==xh?xh:""}|${!0===hh.achAll}`
-    }
-    const Xh = new Set([420, 435]),
-      Kh = new WeakSet;
-    const mh = 1500;
-
-    function wh(hh, bh) {
-      const Bh = fh(bh),
-        xh = Th.get(Bh);
-      if ((null === xh || void 0 === xh ? void 0 : xh.userContext) === hh) return xh.response;
-      const Vh = async function(hh, bh) {
-        try {
-          return await hh()
-        } catch (xh) {
-          var Bh;
-          if (!(xh instanceof Oh.d) || 429 !== xh.httpCode) throw xh;
-          if (await (0, vh.P)((0, nh.g)(Math.max(mh, null !== (Bh = xh.retryAfterMs) && void 0 !== Bh ? Bh : 0))), !bh()) throw Kh.add(xh), xh;
-          return hh()
-        }
-      }((() => Rh.c.makeSocialApiRequest("/social/get-player-achievements", hh, bh)), (() => {
-        var hh;
-        return (null === (hh = Th.get(Bh)) || void 0 === hh ? void 0 : hh.response) === Vh
-      })).then((hh => function(hh) {
-        var bh, Bh;
-        return null === hh.achView ? hh : {
-          ...hh,
-          achReleasedScopes: null !== (bh = hh.achReleasedScopes) && void 0 !== bh ? bh : [],
-          achOwnAll: null !== (Bh = hh.achOwnAll) && void 0 !== Bh ? Bh : null
-        }
-      }(hh)));
-      return Th.set(Bh, {
-        userContext: hh,
-        response: Vh
-      }), Vh.catch((hh => {
-        var bh;
-        ! function(hh) {
-          hh instanceof Oh.d && Xh.has(hh.httpCode) || hh instanceof Error && Kh.has(hh) || (0, Zh.reportClientError)("uncaught", hh, `achievements_${(0,oh.g)(hh)}`)
-        }(hh), (null === (bh = Th.get(Bh)) || void 0 === bh ? void 0 : bh.response) === Vh && Th.delete(Bh)
-      })), Vh
-    }
-
-    function lh(hh) {
-      return hh.urlId ? {
-        playerUrlId: hh.urlId
-      } : {
-        playerLowerCaseName: hh.name.toLowerCase()
-      }
-    }
-
-    function Ch(hh, bh) {
-      wh(hh, lh(bh))
-    }
-
-    function ih(hh) {
-      const {
-        userContext: bh,
-        isUserContextUpdating: Bh
-      } = (0, Wh.e)(), Vh = null === hh || void 0 === hh ? void 0 : hh.playerUrlId, kh = null === hh || void 0 === hh ? void 0 : hh.playerLowerCaseName, Oh = null === hh || void 0 === hh ? void 0 : hh.achScope, vh = null === hh || void 0 === hh ? void 0 : hh.achAll, Zh = hh && fh(hh), [Rh, nh] = (0, xh.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [oh, Th] = (0, xh.useState)(0);
-      return (0, xh.useEffect)((() => {
-        const hh = () => {
-          Th((hh => hh + 1))
-        };
-        return Hh.add(hh), () => {
-          Hh.delete(hh)
-        }
-      }), []), (0, xh.useEffect)((() => {
-        if (null === Zh || Bh) return;
-        let hh = !0;
-        return nh((hh => hh.key === Zh && hh.userContext === bh && "loaded" === hh.state.status ? hh : {
-          key: Zh,
-          userContext: bh,
-          state: {
-            status: "loading"
+      }({
+        scope: am._,
+        games: am.v,
+        launchedAt: "2026-11-12",
+        seedVersion: 3,
+        counters: {
+          games_played: {
+            maxPerMinute: 5,
+            publicOnly: !0
+          },
+          wins: {
+            maxPerMinute: 5,
+            counts: "matchResults"
+          },
+          losses: {
+            maxPerMinute: 5,
+            counts: "matchResults"
+          },
+          play_minutes: {
+            maxPerMinute: 5
+          },
+          blocks_placed: {
+            maxPerMinute: 600,
+            publicOnly: !0,
+            skipsCreative: !0
+          },
+          blocks_broken: {
+            maxPerMinute: 600,
+            publicOnly: !0,
+            skipsCreative: !0
+          },
+          player_kills: {
+            maxPerMinute: 30,
+            counts: "playerKills",
+            publicOnly: !0
+          },
+          mob_kills: {
+            maxPerMinute: 120,
+            publicOnly: !0
+          },
+          items_crafted: {
+            maxPerMinute: 100,
+            burstMinutes: 1440,
+            publicOnly: !0,
+            showsMaxPerMinute: !0
+          },
+          fish_caught: {
+            maxPerMinute: 20,
+            publicOnly: !0
+          },
+          chests_opened: {
+            maxPerMinute: 20,
+            publicOnly: !0
+          },
+          emotes_played: {
+            maxPerMinute: 6,
+            publicOnly: !0
+          },
+          jumps: {
+            maxPerMinute: 400,
+            publicOnly: !0
+          },
+          modes_played: {
+            kind: "derived",
+            publicOnly: !0
           }
-        })), wh(bh, {
-          playerUrlId: Vh,
-          playerLowerCaseName: kh,
-          achScope: Oh,
-          achAll: vh
-        }).then((Bh => {
-          hh && nh({
-            key: Zh,
-            userContext: bh,
-            state: {
-              status: "loaded",
-              response: Bh
+        },
+        achievements: {
+          welcome: {
+            title: "Welcome to Bloxd",
+            description: "Join your first game",
+            category: "general"
+          },
+          games_10: {
+            title: "Regular",
+            description: "Play 10 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 10
             }
-          })
-        })).catch((Bh => {
-          console.error("Failed to load player achievements", Bh), hh && nh({
-            key: Zh,
-            userContext: bh,
-            state: {
-              status: "failed"
+          },
+          games_25: {
+            title: "Back for More",
+            description: "Play 25 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 25
+            },
+            addedAt: "2026-12-04"
+          },
+          games_100: {
+            title: "Seasoned Player",
+            description: "Play 100 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 100
+            },
+            difficulty: "medium"
+          },
+          games_1000: {
+            title: "Bloxd Veteran",
+            description: "Play 1,000 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 1e3
+            },
+            difficulty: "hard"
+          },
+          play_hour: {
+            title: "Settling In",
+            description: "Play for an hour in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 60
             }
-          })
-        })), () => {
-          hh = !1
+          },
+          play_3_hours: {
+            title: "Getting Comfy",
+            description: "Play for 3 hours in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 180
+            },
+            addedAt: "2026-12-04"
+          },
+          play_10_hours: {
+            title: "Time Flies",
+            description: "Play for 10 hours in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 600
+            },
+            difficulty: "hard"
+          },
+          first_win: {
+            title: "Winner Winner",
+            description: "Win a game",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 1
+            }
+          },
+          wins_25: {
+            title: "On a Roll",
+            description: "Win 25 games",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 25
+            },
+            difficulty: "medium"
+          },
+          wins_250: {
+            title: "Champion",
+            description: "Win 250 games",
+            category: "mastery",
+            progress: {
+              counter: "wins",
+              target: 250
+            },
+            difficulty: "hard"
+          },
+          try_again: {
+            title: "Try, Try Again",
+            description: "Play on through 10 lost matches. Every loss is practice!",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 10
+            },
+            secret: !0,
+            hint: "Keep going, even when it doesn't go your way",
+            addedAt: "2026-11-12"
+          },
+          losses_100: {
+            title: "Never Give Up",
+            description: "Play on through 100 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Get back up, again and again",
+            addedAt: "2026-12-04"
+          },
+          losses_1000: {
+            title: "Unbreakable",
+            description: "Play on through 1,000 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Nothing keeps you down for long",
+            addedAt: "2026-12-04"
+          },
+          blocks_placed_100: {
+            title: "Builder",
+            description: "Place 100 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 100
+            }
+          },
+          blocks_placed_10000: {
+            title: "Master Builder",
+            description: "Place 10,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 1e4
+            },
+            difficulty: "medium"
+          },
+          blocks_placed_100000: {
+            title: "Grand Architect",
+            description: "Place 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          blocks_broken_100: {
+            title: "Breaking Ground",
+            description: "Break 100 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 100
+            }
+          },
+          blocks_broken_10000: {
+            title: "Demolition Expert",
+            description: "Break 10,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 1e4
+            },
+            difficulty: "medium"
+          },
+          blocks_broken_100000: {
+            title: "Wrecking Ball",
+            description: "Break 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          items_crafted_50: {
+            title: "Crafty",
+            description: "Craft 50 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 50
+            }
+          },
+          items_crafted_1000: {
+            title: "Artisan",
+            description: "Craft 1,000 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          items_crafted_10000: {
+            title: "Crafting Legend",
+            description: "Craft 10,000 times",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          first_player_kill: {
+            title: "Worthy Opponent",
+            description: "Defeat another player",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 1
+            }
+          },
+          player_kills_50: {
+            title: "Contender",
+            description: "Defeat 50 players",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 50
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          player_kills_500: {
+            title: "Battle Hardened",
+            description: "Defeat 500 players",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 500
+            },
+            difficulty: "hard"
+          },
+          mob_kills_10: {
+            title: "Mob Swatter",
+            description: "Defeat 10 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 10
+            },
+            addedAt: "2026-12-04"
+          },
+          mob_kills_100: {
+            title: "Monster Hunter",
+            description: "Defeat 100 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 100
+            },
+            difficulty: "medium"
+          },
+          mob_kills_1000: {
+            title: "Monster Slayer",
+            description: "Defeat 1,000 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          fish_10: {
+            title: "Gone Fishing",
+            description: "Catch 10 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 10
+            }
+          },
+          fish_100: {
+            title: "Catch of the Day",
+            description: "Catch 100 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 100
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          fish_1000: {
+            title: "Master Angler",
+            description: "Catch 1,000 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          chests_10: {
+            title: "Sneak Peek",
+            description: "Open 10 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 10
+            },
+            secret: !0,
+            hint: "Some boxes are worth a look",
+            addedAt: "2026-12-04"
+          },
+          chests_100: {
+            title: "Treasure Seeker",
+            description: "Open 100 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "What could be inside all those boxes?"
+          },
+          chests_1000: {
+            title: "Treasure Hoarder",
+            description: "Open 1,000 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Leave no lid unlifted",
+            addedAt: "2026-12-04"
+          },
+          jumps_1000: {
+            title: "Bouncy",
+            description: "Jump 1,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 1e3
+            }
+          },
+          jumps_25000: {
+            title: "Spring Loaded",
+            description: "Jump 25,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          jumps_250000: {
+            title: "Defying Gravity",
+            description: "Jump 250,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          first_emote: {
+            title: "Express Yourself",
+            description: "Play an emote",
+            category: "social",
+            progress: {
+              counter: "emotes_played",
+              target: 1
+            },
+            secret: !0,
+            hint: "Show everyone how you feel"
+          },
+          emotes_100: {
+            title: "Showstopper",
+            description: "Play 100 emotes",
+            category: "social",
+            progress: {
+              counter: "emotes_played",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Keep the show going",
+            addedAt: "2026-12-04"
+          },
+          modes_2: {
+            title: "Day Tripper",
+            description: "Play 2 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 2
+            },
+            addedAt: "2026-12-04"
+          },
+          explorer: {
+            title: "Explorer",
+            description: "Play 5 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 5
+            },
+            difficulty: "medium"
+          },
+          globetrotter: {
+            title: "Globetrotter",
+            description: "Play 15 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 15
+            },
+            difficulty: "hard"
+          },
+          logged_in: {
+            title: "Making It Official",
+            description: "Log in to your Bloxd account",
+            category: "general",
+            addedAt: "2026-11-17"
+          },
+          mobile_app: {
+            title: "On the Go",
+            description: "Play on the Bloxd mobile app",
+            category: "general",
+            addedAt: "2026-11-17"
+          },
+          own_world: {
+            title: "Worldbuilder",
+            description: "Create a world of your own",
+            category: "building",
+            addedAt: "2026-11-17"
+          },
+          create_party: {
+            title: "Party Starter",
+            description: "Create a party",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          party_game: {
+            title: "Better Together",
+            description: "Join a game with a member of your party",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          met_developer: {
+            title: "Meet the Makers",
+            description: "Play in the same game as a Bloxd developer",
+            category: "social",
+            secret: !0,
+            hint: "Keep an eye out for someone with a wrench",
+            addedAt: "2026-11-17"
+          },
+          defeat_founder: {
+            title: "Kingslayer",
+            description: "Defeat Arthur, the founder of Bloxd",
+            category: "combat",
+            difficulty: "medium",
+            secret: !0,
+            hint: "Even the one who built Bloxd can be beaten",
+            addedAt: "2026-11-17",
+            retired: !0,
+            retiresAt: "2026-12-04T12:00:00Z"
+          },
+          defeat_slushie: {
+            title: "Brain Freeze",
+            description: "Defeat slushiegoose, a Bloxd developer",
+            category: "combat",
+            difficulty: "medium",
+            addedAt: "2026-12-04",
+            retiresAt: "2026-12-11T17:00:00Z",
+            hidesCountdown: !0
+          },
+          add_friend: {
+            title: "Friendly Face",
+            description: "Become friends with another player",
+            category: "social",
+            addedAt: "2026-11-17"
+          },
+          publish_game: {
+            title: "Game Maker",
+            description: "Publish a custom game",
+            category: "building",
+            difficulty: "medium",
+            addedAt: "2026-11-17"
+          },
+          youtube_visit: {
+            title: "Tuned In",
+            description: "Open our YouTube link from the Bloxd home page",
+            category: "social",
+            xp: 50,
+            addedAt: "2026-11-17"
+          },
+          discord_visit: {
+            title: "Come Say Hi",
+            description: "Open our Discord link from the Bloxd home page",
+            category: "social",
+            xp: 50,
+            addedAt: "2026-11-17"
+          }
         }
-      }), [Zh, Bh, bh, oh]), Rh.key === Zh ? Rh.state : {
-        status: "loading"
+      }),
+      Km = [{
+        set: cm
+      }],
+      ym = Km.map((mm => {
+        let {
+          set: xm
+        } = mm;
+        return xm.scope
+      }));
+
+    function em(mm, xm) {
+      var Qm;
+      let am = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const Xm = null === (Qm = Km.find((xm => xm.set.scope === mm))) || void 0 === Qm ? void 0 : Qm.set;
+      return void 0 !== Xm && Object.hasOwn("achievement" === am ? Xm.achievements : Xm.counters, xm)
+    }
+  },
+  42447: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => gm,
+      f: () => nm,
+      h: () => Ym,
+      j: () => Om
+    });
+    var am = Qm(2067),
+      Xm = Qm(5268);
+
+    function Om(mm) {
+      return null !== function(mm) {
+        return (0, am.f)(mm)
+      }(mm)
+    }
+
+    function nm(mm, xm) {
+      return Om(xm) ? (0, Xm.X)(mm) : 0
+    }
+
+    function gm(mm, xm, Qm) {
+      return null !== xm || nm(mm, Qm) > 0
+    }
+
+    function Ym(mm) {
+      let xm = null;
+      for (const {
+          startsAtMs: Qm,
+          endsAtMs: Xm
+        }
+        of am.k)
+        for (const am of [Qm, Xm]) am > mm && (null === xm || am < xm) && (xm = am);
+      return xm
+    }
+  },
+  42432: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => gm,
+      f: () => Ym
+    });
+    var am = Qm(5261),
+      Xm = Qm(5268),
+      Om = Qm(42440),
+      nm = Qm(42447);
+    class gm {
+      constructor(mm) {
+        this.sets = mm, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const xm = mm.filter((mm => mm.games === Xm.v));
+        if (1 !== xm.length) throw new Error(`Expected one global achievement set, got ${xm.length}`);
+        this.globalSet = xm[0];
+        for (const Qm of mm) this.add(Qm);
+        for (const Qm of this.setsByGame.values()) Qm.sort(((mm, xm) => mm.games.length - xm.games.length))
+      }
+      add(mm) {
+        if (this.setByScope.has(mm.scope) || (0, am.j)(mm.scope)) throw new Error(`Achievement set scope ${mm.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(mm.scope, mm), mm.games !== Xm.v)
+          for (const Qm of mm.games) {
+            var xm;
+            const am = null !== (xm = this.setsByGame.get(Qm)) && void 0 !== xm ? xm : [];
+            am.push(mm), this.setsByGame.set(Qm, am)
+          }
+      }
+      getAchievementSet(mm) {
+        var xm;
+        return null !== (xm = this.setByScope.get(mm)) && void 0 !== xm ? xm : null
+      }
+      getAchievementSetsForGame(mm) {
+        var xm;
+        return null !== (xm = this.setsByGame.get(mm)) && void 0 !== xm ? xm : []
+      }
+      getModeKey(mm) {
+        var xm, Qm;
+        return null !== (xm = null === (Qm = this.getAchievementSetsForGame(mm)[0]) || void 0 === Qm ? void 0 : Qm.scope) && void 0 !== xm ? xm : mm
+      }
+      getDefinition(mm) {
+        const xm = (0, am.m)(mm),
+          Qm = xm && this.getAchievementSet(xm.scope);
+        return Qm && Object.hasOwn(Qm.achievements, xm.name) ? Qm.achievements[xm.name] : null
+      }
+      getReward(mm) {
+        const xm = (0, am.m)(mm),
+          Qm = xm && this.getAchievementSet(xm.scope);
+        return Qm ? (0, Xm.R)(Qm, xm.name) : null
+      }
+      givesClaimAt(mm, xm) {
+        const Qm = this.getDefinition(mm);
+        return null !== Qm && (0, nm.c)(Qm, this.getReward(mm), xm)
+      }
+      isClaimableIn(mm, xm) {
+        var Qm;
+        if (null === this.getReward(mm)) return !0;
+        const Xm = null === (Qm = (0, am.m)(mm)) || void 0 === Qm ? void 0 : Qm.scope;
+        return void 0 !== Xm && xm.includes(Xm)
+      }
+      getKnownKeys(mm) {
+        return mm.filter((mm => null !== this.getDefinition(mm)))
       }
     }
-  },
-  42963: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      f: () => xh,
-      g: () => vh
-    });
-    const xh = "Plugin|Achievements",
-      Vh = 8,
-      kh = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function Oh(hh) {
-      return "object" === typeof hh && null !== hh && !Array.isArray(hh)
-    }
-
-    function vh(hh) {
-      return Oh(hh) && kh.includes(hh.achKind) ? hh : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  44905: () => {}
+    const Ym = new gm(Om.d.map((mm => {
+      let {
+        set: xm
+      } = mm;
+      return xm
+    })).sort(((mm, xm) => Number(xm.games === Xm.v) - Number(mm.games === Xm.v) || (mm.scope < xm.scope ? -1 : mm.scope > xm.scope ? 1 : 0))))
+  }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

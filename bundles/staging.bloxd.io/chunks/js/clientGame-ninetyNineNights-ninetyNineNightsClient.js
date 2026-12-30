@@ -1,19 +1,19 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  66544: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => xm
+  66310: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Xm
     });
-    var dm = Um(1321);
-    const xm = function(mm, Hm, Um) {
-      let xm;
+    var am = Qm(1351);
+    const Xm = function(mm, xm, Qm) {
+      let Xm;
       return {
         onCreate: mm => {
-          xm = mm
+          Xm = mm
         },
-        onPlayerClick: (mm, Hm, Um, Am, Dm, Bm) => {
-          Hm || "Workbench" !== xm.getMetaInfo(Bm).rootName || dm.d.toggleDialog("inventory", "Workbench")
+        onPlayerClick: (mm, xm, Qm, Om, nm, gm) => {
+          xm || "Workbench" !== Xm.getMetaInfo(gm).rootName || am.d.toggleDialog("inventory", "Workbench")
         }
       }
     }

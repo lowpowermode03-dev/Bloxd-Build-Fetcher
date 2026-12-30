@@ -1,773 +1,453 @@
 export const id = 382;
 export const ids = [382];
 export const modules = {
-  55852: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      ReadExrDataAsync: () => bH,
-      _ExrTextureLoader: () => hH
+  55559: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      _KTXTextureLoader: () => Vm
     });
-    var dm = Um(44114),
-      xm = Um(44246),
-      Am = Um(44311);
-    const Dm = 4,
-      Bm = 4,
-      Pm = 1,
-      Lm = 2,
-      Fm = 8,
-      hm = 65536,
-      bm = hm >> 3,
-      am = 14,
-      km = 65537,
-      Rm = 1 << am,
-      lm = Rm - 1,
-      Im = 59,
-      Nm = 63,
-      sm = 2 + Nm - Im;
-    var pm, Mm;
-
-    function Km(mm, Hm) {
-      const Um = new Uint8Array(mm);
-      let dm = 0;
-      for (; 0 != Um[Hm.value + dm];) dm += 1;
-      const xm = (new TextDecoder).decode(Um.slice(Hm.value, Hm.value + dm));
-      return Hm.value = Hm.value + dm + 1, xm
-    }
-
-    function Qm(mm, Hm) {
-      const Um = mm.getInt32(Hm.value, !0);
-      return Hm.value += Dm, Um
-    }
-
-    function qm(mm, Hm) {
-      const Um = mm.getUint32(Hm.value, !0);
-      return Hm.value += Dm, Um
-    }
-
-    function cm(mm, Hm) {
-      const Um = mm.getUint8(Hm.value);
-      return Hm.value += Pm, Um
-    }
-
-    function Xm(mm, Hm) {
-      const Um = mm.getUint16(Hm.value, !0);
-      return Hm.value += Lm, Um
-    }
-
-    function tm(mm, Hm) {
-      const Um = mm[Hm.value];
-      return Hm.value += Pm, Um
-    }
-
-    function jm(mm, Hm) {
-      let Um;
-      return Um = "getBigInt64" in DataView.prototype ? Number(mm.getBigInt64(Hm.value, !0)) : mm.getUint32(Hm.value + 4, !0) + Number(mm.getUint32(Hm.value, !0) << 32), Hm.value += Fm, Um
-    }
-
-    function Zm(mm, Hm) {
-      const Um = mm.getFloat32(Hm.value, !0);
-      return Hm.value += Bm, Um
-    }
-
-    function Cm(mm, Hm) {
-      return (0, Am.d)(Xm(mm, Hm))
-    }
-
-    function nm(mm, Hm) {
-      return (0, Am.g)((0, xm.c)(Zm(mm, Hm), -Am.f, Am.f))
-    }
-
-    function om(mm, Hm, Um, dm) {
-      switch (Um) {
-        case "string":
-        case "stringvector":
-        case "iccProfile":
-          return function(mm, Hm, Um) {
-            const dm = (new TextDecoder).decode(new Uint8Array(mm).slice(Hm.value, Hm.value + Um));
-            return Hm.value = Hm.value + Um, dm
-          }(mm.buffer, Hm, dm);
-        case "chlist":
-          return function(mm, Hm, Um) {
-            const dm = Hm.value,
-              xm = [];
-            for (; Hm.value < dm + Um - 1;) {
-              const Um = Km(mm.buffer, Hm),
-                dm = Qm(mm, Hm),
-                Am = cm(mm, Hm);
-              Hm.value += 3;
-              const Dm = Qm(mm, Hm),
-                Bm = Qm(mm, Hm);
-              xm.push({
-                name: Um,
-                pixelType: dm,
-                pLinear: Am,
-                xSampling: Dm,
-                ySampling: Bm
-              })
-            }
-            return Hm.value += 1, xm
-          }(mm, Hm, dm);
-        case "chromaticities":
-          return function(mm, Hm) {
-            return {
-              redX: Zm(mm, Hm),
-              redY: Zm(mm, Hm),
-              greenX: Zm(mm, Hm),
-              greenY: Zm(mm, Hm),
-              blueX: Zm(mm, Hm),
-              blueY: Zm(mm, Hm),
-              whiteX: Zm(mm, Hm),
-              whiteY: Zm(mm, Hm)
-            }
-          }(mm, Hm);
-        case "compression":
-          return function(mm, Hm) {
-            return cm(mm, Hm)
-          }(mm, Hm);
-        case "box2i":
-          return function(mm, Hm) {
-            return {
-              xMin: Qm(mm, Hm),
-              yMin: Qm(mm, Hm),
-              xMax: Qm(mm, Hm),
-              yMax: Qm(mm, Hm)
-            }
-          }(mm, Hm);
-        case "lineOrder":
-          return function(mm, Hm) {
-            const Um = cm(mm, Hm);
-            return Mm[Um]
-          }(mm, Hm);
-        case "float":
-          return Zm(mm, Hm);
-        case "v2f":
-          return function(mm, Hm) {
-            return [Zm(mm, Hm), Zm(mm, Hm)]
-          }(mm, Hm);
-        case "v3f":
-          return function(mm, Hm) {
-            return [Zm(mm, Hm), Zm(mm, Hm), Zm(mm, Hm)]
-          }(mm, Hm);
-        case "int":
-          return Qm(mm, Hm);
-        case "rational":
-          return function(mm, Hm) {
-            return [Qm(mm, Hm), qm(mm, Hm)]
-          }(mm, Hm);
-        case "timecode":
-          return function(mm, Hm) {
-            return [qm(mm, Hm), qm(mm, Hm)]
-          }(mm, Hm);
-        case "preview":
-          return Hm.value += dm, "skipped";
-        default:
-          return void(Hm.value += dm)
+    var am = Qm(43756);
+    class Xm {
+      constructor(mm, xm) {
+        if (this.data = mm, this.isInvalid = !1, !Xm.IsValid(mm)) return this.isInvalid = !0, void am.c.Error("texture missing KTX identifier");
+        const Qm = Uint32Array.BYTES_PER_ELEMENT,
+          Om = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * Qm),
+          nm = 67305985 === Om.getUint32(0, !0);
+        return this.glType = Om.getUint32(1 * Qm, nm), this.glTypeSize = Om.getUint32(2 * Qm, nm), this.glFormat = Om.getUint32(3 * Qm, nm), this.glInternalFormat = Om.getUint32(4 * Qm, nm), this.glBaseInternalFormat = Om.getUint32(5 * Qm, nm), this.pixelWidth = Om.getUint32(6 * Qm, nm), this.pixelHeight = Om.getUint32(7 * Qm, nm), this.pixelDepth = Om.getUint32(8 * Qm, nm), this.numberOfArrayElements = Om.getUint32(9 * Qm, nm), this.numberOfFaces = Om.getUint32(10 * Qm, nm), this.numberOfMipmapLevels = Om.getUint32(11 * Qm, nm), this.bytesOfKeyValueData = Om.getUint32(12 * Qm, nm), 0 !== this.glType ? (am.c.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (am.c.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (am.c.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== xm ? (am.c.Error("number of faces expected" + xm + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = Xm.COMPRESSED_2D))
       }
-    }
-
-    function zm(mm) {
-      for (let Hm = 1; Hm < mm.length; Hm++) {
-        const Um = mm[Hm - 1] + mm[Hm] - 128;
-        mm[Hm] = Um
-      }
-    }
-
-    function Jm(mm, Hm) {
-      let Um = 0,
-        dm = Math.floor((mm.length + 1) / 2),
-        xm = 0;
-      const Am = mm.length - 1;
-      for (; !(xm > Am) && (Hm[xm++] = mm[Um++], !(xm > Am));) Hm[xm++] = mm[dm++]
-    }! function(mm) {
-      mm[mm.NO_COMPRESSION = 0] = "NO_COMPRESSION", mm[mm.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", mm[mm.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", mm[mm.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", mm[mm.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", mm[mm.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(pm || (pm = {})),
-    function(mm) {
-      mm[mm.INCREASING_Y = 0] = "INCREASING_Y", mm[mm.DECREASING_Y = 1] = "DECREASING_Y"
-    }(Mm || (Mm = {}));
-    const um = 20000630;
-
-    function Tm(mm, Hm) {
-      if (mm.getUint32(0, !0) != um) throw new Error("Incorrect OpenEXR format");
-      const Um = mm.getUint8(4),
-        xm = mm.getUint8(5),
-        Am = {
-          singleTile: !!(2 & xm),
-          longName: !!(4 & xm),
-          deepFormat: !!(8 & xm),
-          multiPart: !!(16 & xm)
-        };
-      Hm.value = 8;
-      const Dm = {};
-      let Bm = !0;
-      for (; Bm;) {
-        const Um = Km(mm.buffer, Hm);
-        if (Um) {
-          const xm = Km(mm.buffer, Hm),
-            Am = om(mm, Hm, xm, qm(mm, Hm));
-          void 0 === Am ? dm.c.Warn(`Unknown header attribute type ${xm}'.`) : Dm[Um] = Am
-        } else Bm = !1
-      }
-      if (0 != (-5 & xm)) throw new Error("Unsupported file format");
-      return {
-        version: Um,
-        spec: Am,
-        ...Dm
-      }
-    }
-    const em = 32768,
-      Sm = 65535;
-
-    function rm(mm, Hm, Um, dm, xm) {
-      for (; Um < mm;) Hm = Hm << 8 | tm(dm, xm), Um += 8;
-      return {
-        l: Hm >> (Um -= mm) & (1 << mm) - 1,
-        c: Hm,
-        lc: Um
-      }
-    }
-
-    function gm(mm, Hm, Um, dm) {
-      return {
-        c: mm = mm << 8 | tm(Um, dm),
-        lc: Hm += 8
-      }
-    }
-
-    function ym(mm, Hm, Um, dm, xm, Am, Dm, Bm, Pm) {
-      if (mm == Hm) {
-        if (dm < 8) {
-          const mm = gm(Um, dm, xm, Am);
-          Um = mm.c, dm = mm.lc
+      uploadLevels(mm, xm) {
+        switch (this.loadType) {
+          case Xm.COMPRESSED_2D:
+            this._upload2DCompressedLevels(mm, xm);
+          case Xm.TEX_2D:
+          case Xm.COMPRESSED_3D:
+          case Xm.TEX_3D:
         }
-        let mm = Um >> (dm -= 8);
-        if (mm = new Uint8Array([mm])[0], Bm.value + mm > Pm) return null;
-        const Hm = Dm[Bm.value - 1];
-        for (; mm-- > 0;) Dm[Bm.value++] = Hm
-      } else {
-        if (!(Bm.value < Pm)) return null;
-        Dm[Bm.value++] = mm
       }
-      return {
-        c: Um,
-        lc: dm
-      }
-    }
-    const Em = new Array(59);
-
-    function Vm(mm, Hm, Um, dm, xm, Am) {
-      const Dm = Hm;
-      let Bm = 0,
-        Pm = 0;
-      for (; dm <= xm; dm++) {
-        if (Dm.value - Hm.value > Um) return;
-        let Lm = rm(6, Bm, Pm, mm, Dm);
-        const Fm = Lm.l;
-        if (Bm = Lm.c, Pm = Lm.lc, Am[dm] = Fm, Fm == Nm) {
-          if (Dm.value - Hm.value > Um) throw new Error("Error in HufUnpackEncTable");
-          Lm = rm(8, Bm, Pm, mm, Dm);
-          let Fm = Lm.l + sm;
-          if (Bm = Lm.c, Pm = Lm.lc, dm + Fm > xm + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Fm--;) Am[dm++] = 0;
-          dm--
-        } else if (Fm >= Im) {
-          let mm = Fm - Im + 2;
-          if (dm + mm > xm + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; mm--;) Am[dm++] = 0;
-          dm--
-        }
-      }! function(mm) {
-        for (let Um = 0; Um <= 58; ++Um) Em[Um] = 0;
-        for (let Um = 0; Um < km; ++Um) Em[mm[Um]] += 1;
-        let Hm = 0;
-        for (let Um = 58; Um > 0; --Um) {
-          const mm = Hm + Em[Um] >> 1;
-          Em[Um] = Hm, Hm = mm
-        }
-        for (let Um = 0; Um < km; ++Um) {
-          const Hm = mm[Um];
-          Hm > 0 && (mm[Um] = Hm | Em[Hm]++ << 6)
-        }
-      }(Am)
-    }
-
-    function Wm(mm) {
-      return 63 & mm
-    }
-
-    function Om(mm) {
-      return mm >> 6
-    }
-
-    function fm(mm, Hm, Um, dm, xm, Am) {
-      const Dm = Um.value,
-        Bm = qm(Hm, Um),
-        Pm = qm(Hm, Um);
-      Um.value += 4;
-      const Lm = qm(Hm, Um);
-      if (Um.value += 4, Bm < 0 || Bm >= km || Pm < 0 || Pm >= km) throw new Error("Wrong HUF_ENCSIZE");
-      const Fm = new Array(km),
-        hm = new Array(Rm);
-      ! function(mm) {
-        for (let Hm = 0; Hm < Rm; Hm++) mm[Hm] = {}, mm[Hm].len = 0, mm[Hm].lit = 0, mm[Hm].p = null
-      }(hm);
-      if (Vm(mm, Um, dm - (Um.value - Dm), Bm, Pm, Fm), Lm > 8 * (dm - (Um.value - Dm))) throw new Error("Wrong hufUncompress");
-      ! function(mm, Hm, Um, dm) {
-        for (; Hm <= Um; Hm++) {
-          const Um = Om(mm[Hm]),
-            xm = Wm(mm[Hm]);
-          if (Um >> xm) throw new Error("Invalid table entry");
-          if (xm > am) {
-            const mm = dm[Um >> xm - am];
-            if (mm.len) throw new Error("Invalid table entry");
-            if (mm.lit++, mm.p) {
-              const Hm = mm.p;
-              mm.p = new Array(mm.lit);
-              for (let Um = 0; Um < mm.lit - 1; ++Um) mm.p[Um] = Hm[Um]
-            } else mm.p = new Array(1);
-            mm.p[mm.lit - 1] = Hm
-          } else if (xm) {
-            let mm = 0;
-            for (let Am = 1 << am - xm; Am > 0; Am--) {
-              const Am = dm[(Um << am - xm) + mm];
-              if (Am.len || Am.p) throw new Error("Invalid table entry");
-              Am.len = xm, Am.lit = Hm, mm++
-            }
+      _upload2DCompressedLevels(mm, xm) {
+        let Qm = Xm.HEADER_LEN + this.bytesOfKeyValueData,
+          am = this.pixelWidth,
+          Om = this.pixelHeight;
+        const nm = xm ? this.numberOfMipmapLevels : 1;
+        for (let Xm = 0; Xm < nm; Xm++) {
+          const xm = new Int32Array(this.data.buffer, this.data.byteOffset + Qm, 1)[0];
+          Qm += 4;
+          for (let nm = 0; nm < this.numberOfFaces; nm++) {
+            const gm = new Uint8Array(this.data.buffer, this.data.byteOffset + Qm, xm);
+            mm.mD()._uploadCompressedDataToTextureDirectly(mm, mm.format, am, Om, gm, nm, Xm), Qm += xm, Qm += 3 - (xm + 3) % 4
           }
-        }
-      }(Fm, Bm, Pm, hm),
-      function(mm, Hm, Um, dm, xm, Am, Dm, Bm, Pm) {
-        let Lm = 0,
-          Fm = 0;
-        const hm = Dm,
-          bm = Math.trunc(dm.value + (xm + 7) / 8);
-        for (; dm.value < bm;) {
-          let xm = gm(Lm, Fm, Um, dm);
-          for (Lm = xm.c, Fm = xm.lc; Fm >= am;) {
-            const Dm = Hm[Lm >> Fm - am & lm];
-            if (Dm.len) {
-              Fm -= Dm.len;
-              const mm = ym(Dm.lit, Am, Lm, Fm, Um, dm, Bm, Pm, hm);
-              mm && (Lm = mm.c, Fm = mm.lc)
-            } else {
-              if (!Dm.p) throw new Error("hufDecode issues");
-              let Hm;
-              for (Hm = 0; Hm < Dm.lit; Hm++) {
-                const am = Wm(mm[Dm.p[Hm]]);
-                for (; Fm < am && dm.value < bm;) xm = gm(Lm, Fm, Um, dm), Lm = xm.c, Fm = xm.lc;
-                if (Fm >= am && Om(mm[Dm.p[Hm]]) == (Lm >> Fm - am & (1 << am) - 1)) {
-                  Fm -= am;
-                  const mm = ym(Dm.p[Hm], Am, Lm, Fm, Um, dm, Bm, Pm, hm);
-                  mm && (Lm = mm.c, Fm = mm.lc);
-                  break
-                }
-              }
-              if (Hm == Dm.lit) throw new Error("HufDecode issues")
-            }
-          }
-        }
-        const km = 8 - xm & 7;
-        for (Lm >>= km, Fm -= km; Fm > 0;) {
-          const mm = Hm[Lm << am - Fm & lm];
-          if (!mm.len) throw new Error("HufDecode issues");
-          {
-            Fm -= mm.len;
-            const Hm = ym(mm.lit, Am, Lm, Fm, Um, dm, Bm, Pm, hm);
-            Hm && (Lm = Hm.c, Fm = Hm.lc)
-          }
-        }
-      }(Fm, hm, mm, Um, Lm, Pm, Am, xm, {
-        value: 0
-      })
-    }
-
-    function Gm(mm) {
-      return 65535 & mm
-    }
-
-    function wm(mm) {
-      const Hm = Gm(mm);
-      return Hm > 32767 ? Hm - 65536 : Hm
-    }
-
-    function Ym(mm, Hm) {
-      const Um = wm(mm),
-        dm = wm(Hm),
-        xm = Um + (1 & dm) + (dm >> 1);
-      return {
-        a: xm,
-        b: xm - dm
-      }
-    }
-
-    function im(mm, Hm) {
-      const Um = Gm(mm),
-        dm = Gm(Hm),
-        xm = Um - (dm >> 1) & Sm;
-      return {
-        a: dm + xm - em & Sm,
-        b: xm
-      }
-    }
-
-    function mH(mm, Hm, Um, dm, xm, Am, Dm) {
-      const Bm = Dm < 16384,
-        Pm = Um > xm ? xm : Um;
-      let Lm, Fm, hm = 1;
-      for (; hm <= Pm;) hm <<= 1;
-      for (hm >>= 1, Lm = hm, hm >>= 1; hm >= 1;) {
-        Fm = 0;
-        const Dm = Fm + Am * (xm - Lm),
-          Pm = Am * hm,
-          bm = Am * Lm,
-          am = dm * hm,
-          km = dm * Lm;
-        let Rm, lm, Im, Nm;
-        for (; Fm <= Dm; Fm += bm) {
-          let xm = Fm;
-          const Am = Fm + dm * (Um - Lm);
-          for (; xm <= Am; xm += km) {
-            const Um = xm + am,
-              dm = xm + Pm,
-              Am = dm + am;
-            if (Bm) {
-              let Dm = Ym(mm[xm + Hm], mm[dm + Hm]);
-              Rm = Dm.a, Im = Dm.b, Dm = Ym(mm[Um + Hm], mm[Am + Hm]), lm = Dm.a, Nm = Dm.b, Dm = Ym(Rm, lm), mm[xm + Hm] = Dm.a, mm[Um + Hm] = Dm.b, Dm = Ym(Im, Nm), mm[dm + Hm] = Dm.a, mm[Am + Hm] = Dm.b
-            } else {
-              let Dm = im(mm[xm + Hm], mm[dm + Hm]);
-              Rm = Dm.a, Im = Dm.b, Dm = im(mm[Um + Hm], mm[Am + Hm]), lm = Dm.a, Nm = Dm.b, Dm = im(Rm, lm), mm[xm + Hm] = Dm.a, mm[Um + Hm] = Dm.b, Dm = im(Im, Nm), mm[dm + Hm] = Dm.a, mm[Am + Hm] = Dm.b
-            }
-          }
-          if (Um & hm) {
-            const Um = xm + Pm;
-            let dm;
-            dm = Bm ? Ym(mm[xm + Hm], mm[Um + Hm]) : im(mm[xm + Hm], mm[Um + Hm]), Rm = dm.a, mm[Um + Hm] = dm.b, mm[xm + Hm] = Rm
-          }
-        }
-        if (xm & hm) {
-          let xm = Fm;
-          const Am = Fm + dm * (Um - Lm);
-          for (; xm <= Am; xm += km) {
-            const Um = xm + am;
-            let dm;
-            dm = Bm ? Ym(mm[xm + Hm], mm[Um + Hm]) : im(mm[xm + Hm], mm[Um + Hm]), Rm = dm.a, mm[Um + Hm] = dm.b, mm[xm + Hm] = Rm
-          }
-        }
-        Lm = hm, hm >>= 1
-      }
-      return Fm
-    }
-
-    function HH(mm) {
-      return new DataView(mm.array.buffer, mm.offset.value, mm.size)
-    }
-
-    function UH(mm) {
-      const Hm = mm.viewer.buffer.slice(mm.offset.value, mm.offset.value + mm.size),
-        Um = new Uint8Array(function(mm) {
-          let Hm = mm.byteLength;
-          const Um = [];
-          let dm = 0;
-          const xm = new DataView(mm);
-          for (; Hm > 0;) {
-            const mm = xm.getInt8(dm++);
-            if (mm < 0) {
-              const Am = -mm;
-              Hm -= Am + 1;
-              for (let mm = 0; mm < Am; mm++) Um.push(xm.getUint8(dm++))
-            } else {
-              const Am = mm;
-              Hm -= 2;
-              const Dm = xm.getUint8(dm++);
-              for (let mm = 0; mm < Am + 1; mm++) Um.push(Dm)
-            }
-          }
-          return Um
-        }(Hm)),
-        dm = new Uint8Array(Um.length);
-      return zm(Um), Jm(Um, dm), new DataView(dm.buffer)
-    }
-
-    function dH(mm) {
-      const Hm = mm.array.slice(mm.offset.value, mm.offset.value + mm.size),
-        Um = fflate.unzlibSync(Hm),
-        dm = new Uint8Array(Um.length);
-      return zm(Um), Jm(Um, dm), new DataView(dm.buffer)
-    }
-
-    function xH(mm) {
-      const Hm = mm.array.slice(mm.offset.value, mm.offset.value + mm.size),
-        Um = fflate.unzlibSync(Hm),
-        dm = mm.lines * mm.channels * mm.width,
-        xm = 1 == mm.type ? new Uint16Array(dm) : new Uint32Array(dm);
-      let Am = 0,
-        Dm = 0;
-      const Bm = new Array(4);
-      for (let Pm = 0; Pm < mm.lines; Pm++)
-        for (let Hm = 0; Hm < mm.channels; Hm++) {
-          let Hm = 0;
-          switch (mm.type) {
-            case 1:
-              Bm[0] = Am, Bm[1] = Bm[0] + mm.width, Am = Bm[1] + mm.width;
-              for (let dm = 0; dm < mm.width; ++dm) {
-                Hm += Um[Bm[0]++] << 8 | Um[Bm[1]++], xm[Dm] = Hm, Dm++
-              }
-              break;
-            case 2:
-              Bm[0] = Am, Bm[1] = Bm[0] + mm.width, Bm[2] = Bm[1] + mm.width, Am = Bm[2] + mm.width;
-              for (let dm = 0; dm < mm.width; ++dm) {
-                Hm += Um[Bm[0]++] << 24 | Um[Bm[1]++] << 16 | Um[Bm[2]++] << 8, xm[Dm] = Hm, Dm++
-              }
-          }
-        }
-      return new DataView(xm.buffer)
-    }
-
-    function AH(mm) {
-      const Hm = mm.viewer,
-        Um = {
-          value: mm.offset.value
-        },
-        dm = new Uint16Array(mm.width * mm.scanlineBlockSize * (mm.channels * mm.type)),
-        xm = new Uint8Array(bm);
-      let Am = 0;
-      const Dm = new Array(mm.channels);
-      for (let Lm = 0; Lm < mm.channels; Lm++) Dm[Lm] = {}, Dm[Lm].start = Am, Dm[Lm].end = Dm[Lm].start, Dm[Lm].nx = mm.width, Dm[Lm].ny = mm.lines, Dm[Lm].size = mm.type, Am += Dm[Lm].nx * Dm[Lm].ny * Dm[Lm].size;
-      const Bm = Xm(Hm, Um),
-        Pm = Xm(Hm, Um);
-      if (Pm >= bm) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (Bm <= Pm)
-        for (let Lm = 0; Lm < Pm - Bm + 1; Lm++) xm[Lm + Bm] = cm(Hm, Um);
-      const Fm = new Uint16Array(hm),
-        am = function(mm, Hm) {
-          let Um = 0;
-          for (let xm = 0; xm < hm; ++xm)(0 == xm || mm[xm >> 3] & 1 << (7 & xm)) && (Hm[Um++] = xm);
-          const dm = Um - 1;
-          for (; Um < hm;) Hm[Um++] = 0;
-          return dm
-        }(xm, Fm),
-        km = qm(Hm, Um);
-      fm(mm.array, Hm, Um, km, dm, Am);
-      for (let Lm = 0; Lm < mm.channels; ++Lm) {
-        const mm = Dm[Lm];
-        for (let Hm = 0; Hm < Dm[Lm].size; ++Hm) mH(dm, mm.start + Hm, mm.nx, mm.size, mm.ny, mm.nx * mm.size, am)
-      }! function(mm, Hm, Um) {
-        for (let dm = 0; dm < Um; ++dm) Hm[dm] = mm[Hm[dm]]
-      }(Fm, dm, Am);
-      let Rm = 0;
-      const lm = new Uint8Array(dm.buffer.byteLength);
-      for (let hm = 0; hm < mm.lines; hm++)
-        for (let Hm = 0; Hm < mm.channels; Hm++) {
-          const mm = Dm[Hm],
-            Um = mm.nx * mm.size,
-            xm = new Uint8Array(dm.buffer, mm.end * Lm, Um * Lm);
-          lm.set(xm, Rm), Rm += Um * Lm, mm.end += Um
-        }
-      return new DataView(lm.buffer)
-    }
-    var DH, BH = Um(44330);
-    ! function(mm) {
-      mm[mm.Float = 0] = "Float", mm[mm.HalfFloat = 1] = "HalfFloat"
-    }(DH || (DH = {}));
-    class PH {}
-    async function LH(mm, Hm, Um, dm) {
-      const xm = {
-        size: 0,
-        viewer: Hm,
-        array: new Uint8Array(Hm.buffer),
-        offset: Um,
-        width: mm.dataWindow.xMax - mm.dataWindow.xMin + 1,
-        height: mm.dataWindow.yMax - mm.dataWindow.yMin + 1,
-        channels: mm.channels.length,
-        channelLineOffsets: {},
-        scanOrder: () => 0,
-        bytesPerLine: 0,
-        outLineWidth: 0,
-        lines: 0,
-        scanlineBlockSize: 0,
-        inputSize: null,
-        type: 0,
-        uncompress: null,
-        getter: () => 0,
-        format: 5,
-        outputChannels: 0,
-        decodeChannels: {},
-        blockCount: null,
-        byteArray: null,
-        linearSpace: !1,
-        textureType: 0
-      };
-      switch (mm.compression) {
-        case pm.NO_COMPRESSION:
-          xm.lines = 1, xm.uncompress = HH;
-          break;
-        case pm.RLE_COMPRESSION:
-          xm.lines = 1, xm.uncompress = UH;
-          break;
-        case pm.ZIPS_COMPRESSION:
-          xm.lines = 1, xm.uncompress = dH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
-          break;
-        case pm.ZIP_COMPRESSION:
-          xm.lines = 16, xm.uncompress = dH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
-          break;
-        case pm.PIZ_COMPRESSION:
-          xm.lines = 32, xm.uncompress = AH;
-          break;
-        case pm.PXR24_COMPRESSION:
-          xm.lines = 16, xm.uncompress = xH, await BH.g.LoadScriptAsync(PH.FFLATEUrl);
-          break;
-        default:
-          throw new Error(pm[mm.compression] + " is unsupported")
-      }
-      xm.scanlineBlockSize = xm.lines;
-      const Am = {};
-      for (const Bm of mm.channels) switch (Bm.name) {
-        case "R":
-        case "G":
-        case "B":
-        case "A":
-        case "Y":
-          Am[Bm.name] = !0, xm.type = Bm.pixelType
-      }
-      let Dm = !1;
-      if (Am.R && Am.G && Am.B && Am.A) xm.outputChannels = 4, xm.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (Am.R && Am.G && Am.B) Dm = !0, xm.outputChannels = 4, xm.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (Am.R && Am.G) xm.outputChannels = 2, xm.decodeChannels = {
-        R: 0,
-        G: 1
-      };
-      else if (Am.R) xm.outputChannels = 1, xm.decodeChannels = {
-        R: 0
-      };
-      else {
-        if (!Am.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        xm.outputChannels = 1, xm.decodeChannels = {
-          Y: 0
+          am = Math.max(1, .5 * am), Om = Math.max(1, .5 * Om)
         }
       }
-      if (1 === xm.type) switch (dm) {
-        case DH.Float:
-          xm.getter = Cm, xm.inputSize = Lm;
-          break;
-        case DH.HalfFloat:
-          xm.getter = Xm, xm.inputSize = Lm
-      } else {
-        if (2 !== xm.type) throw new Error("Unsupported pixelType " + xm.type + " for " + mm.compression);
-        switch (dm) {
-          case DH.Float:
-            xm.getter = Zm, xm.inputSize = Bm;
-            break;
-          case DH.HalfFloat:
-            xm.getter = nm, xm.inputSize = Bm
+      static IsValid(mm) {
+        if (mm.byteLength >= 12) {
+          const xm = new Uint8Array(mm.buffer, mm.byteOffset, 12);
+          if (171 === xm[0] && 75 === xm[1] && 84 === xm[2] && 88 === xm[3] && 32 === xm[4] && 49 === xm[5] && 49 === xm[6] && 187 === xm[7] && 13 === xm[8] && 10 === xm[9] && 26 === xm[10] && 10 === xm[11]) return !0
         }
-      }
-      xm.blockCount = xm.height / xm.scanlineBlockSize;
-      for (let Bm = 0; Bm < xm.blockCount; Bm++) jm(Hm, Um);
-      const Pm = xm.width * xm.height * xm.outputChannels;
-      switch (dm) {
-        case DH.Float:
-          xm.byteArray = new Float32Array(Pm), xm.textureType = 1, Dm && xm.byteArray.fill(1, 0, Pm);
-          break;
-        case DH.HalfFloat:
-          xm.byteArray = new Uint16Array(Pm), xm.textureType = 2, Dm && xm.byteArray.fill(15360, 0, Pm);
-          break;
-        default:
-          throw new Error("Unsupported type: " + dm)
-      }
-      let Fm = 0;
-      for (const Bm of mm.channels) void 0 !== xm.decodeChannels[Bm.name] && (xm.channelLineOffsets[Bm.name] = Fm * xm.width), Fm += 2 * Bm.pixelType;
-      return xm.bytesPerLine = xm.width * Fm, xm.outLineWidth = xm.width * xm.outputChannels, "INCREASING_Y" === mm.lineOrder ? xm.scanOrder = mm => mm : xm.scanOrder = mm => xm.height - 1 - mm, 4 == xm.outputChannels ? (xm.format = 5, xm.linearSpace = !0) : (xm.format = 6, xm.linearSpace = !1), xm
-    }
-
-    function FH(mm, Hm, Um, dm) {
-      const xm = {
-        value: 0
-      };
-      for (let Am = 0; Am < mm.height / mm.scanlineBlockSize; Am++) {
-        const Dm = Qm(Um, dm) - Hm.dataWindow.yMin;
-        mm.size = qm(Um, dm), mm.lines = Dm + mm.scanlineBlockSize > mm.height ? mm.height - Dm : mm.scanlineBlockSize;
-        const Bm = mm.size < mm.lines * mm.bytesPerLine && mm.uncompress ? mm.uncompress(mm) : HH(mm);
-        dm.value += mm.size;
-        for (let Um = 0; Um < mm.scanlineBlockSize; Um++) {
-          const dm = Am * mm.scanlineBlockSize,
-            Dm = Um + mm.scanOrder(dm);
-          if (Dm >= mm.height) continue;
-          const Pm = Um * mm.bytesPerLine,
-            Lm = (mm.height - 1 - Dm) * mm.outLineWidth;
-          for (let Um = 0; Um < mm.channels; Um++) {
-            const dm = Hm.channels[Um].name,
-              Am = mm.channelLineOffsets[dm],
-              Dm = mm.decodeChannels[dm];
-            if (void 0 !== Dm) {
-              xm.value = Pm + Am;
-              for (let Hm = 0; Hm < mm.width; Hm++) {
-                const Um = Lm + Hm * mm.outputChannels + Dm;
-                mm.byteArray && (mm.byteArray[Um] = mm.getter(Bm, xm))
-              }
-            }
-          }
-        }
+        return !1
       }
     }
-    PH.DefaultOutputType = DH.HalfFloat, PH.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class hH {
-      constructor() {
-        this.supportCascades = !1
+    Xm.HEADER_LEN = 64, Xm.COMPRESSED_2D = 0, Xm.COMPRESSED_3D = 1, Xm.TEX_2D = 2, Xm.TEX_3D = 3;
+    class Om {
+      constructor(mm) {
+        this._pendingActions = new Array, this._workerInfos = mm.map((mm => ({
+          workerPromise: Promise.resolve(mm),
+          idle: !0
+        })))
       }
-      loadCubeData(mm, Hm, Um, dm, xm) {
-        throw ".exr not supported in Cube."
+      dispose() {
+        for (const mm of this._workerInfos) mm.workerPromise.then((mm => {
+          mm.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
       }
-      loadData(mm, Hm, Um) {
-        const xm = new DataView(mm.buffer),
-          Am = {
-            value: 0
-          },
-          Dm = Tm(xm, Am);
-        LH(Dm, xm, Am, PH.DefaultOutputType).then((mm => {
-          FH(mm, Dm, xm, Am);
-          const dm = Dm.dataWindow.xMax - Dm.dataWindow.xMin + 1,
-            Bm = Dm.dataWindow.yMax - Dm.dataWindow.yMin + 1;
-          Um(dm, Bm, Hm.generateMipMaps, !1, (() => {
-            const Um = Hm.JR();
-            Hm.format = Dm.format, Hm.type = mm.textureType, Hm.invertY = !1, Hm._gammaSpace = !Dm.linearSpace, mm.byteArray && Um._uploadDataToTextureDirectly(Hm, mm.byteArray, 0, 0, void 0, !0)
+      push(mm) {
+        this._executeOnIdleWorker(mm) || this._pendingActions.push(mm)
+      }
+      _executeOnIdleWorker(mm) {
+        for (const xm of this._workerInfos)
+          if (xm.idle) return this._execute(xm, mm), !0;
+        return !1
+      }
+      _execute(mm, xm) {
+        mm.idle = !1, mm.workerPromise.then((Qm => {
+          xm(Qm, (() => {
+            const xm = this._pendingActions.shift();
+            xm ? this._execute(mm, xm) : mm.idle = !0
           }))
-        })).catch((mm => {
-          dm.c.Error("Failed to load EXR texture: ", mm)
         }))
       }
     }
-    async function bH(mm) {
-      const Hm = new DataView(mm),
-        Um = {
-          value: 0
-        },
-        xm = Tm(Hm, Um);
-      try {
-        const mm = await LH(xm, Hm, Um, DH.Float);
-        return FH(mm, xm, Hm, Um), mm.byteArray ? {
-          width: xm.dataWindow.xMax - xm.dataWindow.xMin + 1,
-          height: xm.dataWindow.yMax - xm.dataWindow.yMin + 1,
-          data: new Float32Array(mm.byteArray)
-        } : (dm.c.Error("Failed to decode EXR data: No byte array available."), {
-          width: 0,
-          height: 0,
-          data: null
-        })
-      } catch (Am) {
-        dm.c.Error("Failed to load EXR data: ", Am)
+    class nm extends Om {
+      constructor(mm, xm) {
+        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : nm.DefaultOptions;
+        super([]), this._maxWorkers = mm, this._createWorkerAsync = xm, this._options = Qm
       }
-      return {
-        width: 0,
-        height: 0,
-        data: null
+      push(mm) {
+        if (!this._executeOnIdleWorker(mm))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const xm = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(xm), this._execute(xm, mm)
+          } else this._pendingActions.push(mm)
+      }
+      _execute(mm, xm) {
+        mm.timeoutId && (clearTimeout(mm.timeoutId), delete mm.timeoutId), super._execute(mm, ((Qm, am) => {
+          xm(Qm, (() => {
+            am(), mm.idle && (mm.timeoutId = setTimeout((() => {
+              mm.workerPromise.then((mm => {
+                mm.terminate()
+              }));
+              const xm = this._workerInfos.indexOf(mm); - 1 !== xm && this._workerInfos.splice(xm, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
+    }
+    nm.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
+    };
+    var gm, Ym, cm, Km = Qm(44001);
+
+    function ym(mm, xm) {
+      const Qm = xm?.jsDecoderModule || KTX2DECODER;
+      mm && (mm.wasmBaseUrl && (Qm.Transcoder.WasmBaseUrl = mm.wasmBaseUrl), mm.wasmUASTCToASTC && (Qm.LiteTranscoder_UASTC_ASTC.WasmModuleURL = mm.wasmUASTCToASTC), mm.wasmUASTCToBC7 && (Qm.LiteTranscoder_UASTC_BC7.WasmModuleURL = mm.wasmUASTCToBC7), mm.wasmUASTCToRGBA_UNORM && (Qm.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = mm.wasmUASTCToRGBA_UNORM), mm.wasmUASTCToRGBA_SRGB && (Qm.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = mm.wasmUASTCToRGBA_SRGB), mm.wasmUASTCToR8_UNORM && (Qm.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = mm.wasmUASTCToR8_UNORM), mm.wasmUASTCToRG8_UNORM && (Qm.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = mm.wasmUASTCToRG8_UNORM), mm.jsMSCTranscoder && (Qm.MSCTranscoder.JSModuleURL = mm.jsMSCTranscoder), mm.wasmMSCTranscoder && (Qm.MSCTranscoder.WasmModuleURL = mm.wasmMSCTranscoder), mm.wasmZSTDDecoder && (Qm.ZSTDDecoder.WasmModuleURL = mm.wasmZSTDDecoder)), xm && (xm.wasmUASTCToASTC && (Qm.LiteTranscoder_UASTC_ASTC.WasmBinary = xm.wasmUASTCToASTC), xm.wasmUASTCToBC7 && (Qm.LiteTranscoder_UASTC_BC7.WasmBinary = xm.wasmUASTCToBC7), xm.wasmUASTCToRGBA_UNORM && (Qm.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = xm.wasmUASTCToRGBA_UNORM), xm.wasmUASTCToRGBA_SRGB && (Qm.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = xm.wasmUASTCToRGBA_SRGB), xm.wasmUASTCToR8_UNORM && (Qm.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = xm.wasmUASTCToR8_UNORM), xm.wasmUASTCToRG8_UNORM && (Qm.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = xm.wasmUASTCToRG8_UNORM), xm.jsMSCTranscoder && (Qm.MSCTranscoder.JSModule = xm.jsMSCTranscoder), xm.wasmMSCTranscoder && (Qm.MSCTranscoder.WasmBinary = xm.wasmMSCTranscoder), xm.wasmZSTDDecoder && (Qm.ZSTDDecoder.WasmBinary = xm.wasmZSTDDecoder))
+    }
+
+    function em(mm) {
+      let xm;
+      "undefined" === typeof mm && "undefined" !== typeof KTX2DECODER && (mm = KTX2DECODER), onmessage = Qm => {
+        if (Qm.data) switch (Qm.data.action) {
+          case "init": {
+            const am = Qm.data.urls;
+            am && (am.jsDecoderModule && "undefined" === typeof mm && (importScripts(am.jsDecoderModule), mm = KTX2DECODER), ym(am)), Qm.data.wasmBinaries && ym(void 0, {
+              ...Qm.data.wasmBinaries,
+              jsDecoderModule: mm
+            }), xm = new mm.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
+          }
+          case "setDefaultDecoderOptions":
+            mm.KTX2Decoder.DefaultDecoderOptions = Qm.data.options;
+            break;
+          case "decode":
+            xm.decode(Qm.data.data, Qm.data.caps, Qm.data.options).then((mm => {
+              const xm = [];
+              for (let Qm = 0; Qm < mm.mipmaps.length; ++Qm) {
+                const am = mm.mipmaps[Qm];
+                am && am.data && xm.push(am.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: mm
+              }, xm)
+            })).catch((mm => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                DK: mm
+              })
+            }))
+        }
+      }
+    }! function(mm) {
+      mm[mm.ETC1S = 0] = "ETC1S", mm[mm.UASTC4x4 = 1] = "UASTC4x4", mm[mm.RGBA32 = 2] = "RGBA32"
+    }(gm || (gm = {})),
+    function(mm) {
+      mm[mm.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", mm[mm.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", mm[mm.BC7_RGBA = 1] = "BC7_RGBA", mm[mm.BC3_RGBA = 2] = "BC3_RGBA", mm[mm.BC1_RGB = 3] = "BC1_RGB", mm[mm.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", mm[mm.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", mm[mm.ETC2_RGBA = 6] = "ETC2_RGBA", mm[mm.ETC1_RGB = 7] = "ETC1_RGB", mm[mm.RGBA32 = 8] = "RGBA32", mm[mm.R8 = 9] = "R8", mm[mm.RG8 = 10] = "RG8"
+    }(Ym || (Ym = {})),
+    function(mm) {
+      mm[mm.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", mm[mm.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", mm[mm.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", mm[mm.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", mm[mm.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", mm[mm.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", mm[mm.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", mm[mm.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", mm[mm.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", mm[mm.RGBA8Format = 32856] = "RGBA8Format", mm[mm.R8Format = 33321] = "R8Format", mm[mm.RG8Format = 33323] = "RG8Format"
+    }(cm || (cm = {}));
+    class Fm {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+      }
+      static _Initialize(mm) {
+        if (Fm._WorkerPoolPromise || Fm._DecoderModulePromise) return;
+        const xm = {
+          wasmBaseUrl: Km.f.ScriptBaseUrl,
+          jsDecoderModule: Km.f.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: Km.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: Km.f.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: Km.f.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: Km.f.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        mm && "function" === typeof Worker && "undefined" !== typeof URL ? Fm._WorkerPoolPromise = new Promise((Qm => {
+          const am = `${ym}(${em})()`,
+            Xm = URL.createObjectURL(new Blob([am], {
+              type: "application/javascript"
+            }));
+          Qm(new nm(mm, (async () => await async function(mm, xm, Qm) {
+            return await new Promise(((am, Xm) => {
+              const Om = xm => {
+                  mm.removeEventListener("error", Om), mm.removeEventListener("message", nm), Xm(xm)
+                },
+                nm = xm => {
+                  "init" === xm.data.action && (mm.removeEventListener("error", Om), mm.removeEventListener("message", nm), am(mm))
+                };
+              mm.addEventListener("error", Om), mm.addEventListener("message", nm), mm.postMessage({
+                action: "init",
+                urls: Qm,
+                wasmBinaries: xm
+              })
+            }))
+          }(new Worker(Xm), void 0, xm))))
+        })) : "undefined" === typeof Fm._KTX2DecoderModule ? Fm._DecoderModulePromise = Km.f.LoadBabylonScriptAsync(xm.jsDecoderModule).then((() => (Fm._KTX2DecoderModule = KTX2DECODER, Fm._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Fm._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, ym(xm, Fm._KTX2DecoderModule), new Fm._KTX2DecoderModule.KTX2Decoder))) : (Fm._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Fm._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Fm._DecoderModulePromise = Promise.resolve(new Fm._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(mm) {
+        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fm.DefaultNumWorkers;
+        this._engine = mm;
+        const Qm = "object" === typeof xm && xm.workerPool || Fm.WorkerPool;
+        if (Qm) Fm._WorkerPoolPromise = Promise.resolve(Qm);
+        else {
+          "object" === typeof xm ? Fm._KTX2DecoderModule = xm?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (Fm._KTX2DecoderModule = KTX2DECODER);
+          const mm = "number" === typeof xm ? xm : xm.numWorkers ?? Fm.DefaultNumWorkers;
+          Fm._Initialize(mm)
+        }
+      }
+      async _uploadAsync(mm, xm, Qm) {
+        const am = await this._decodeAsync(mm, Qm);
+        this._createTexture(am, xm, Qm)
+      }
+      async _decodeAsync(mm, xm) {
+        const Qm = this._engine.getCaps(),
+          am = {
+            astc: !!Qm.astc,
+            bptc: !!Qm.bptc,
+            s3tc: !!Qm.s3tc,
+            pvrtc: !!Qm.pvrtc,
+            etc2: !!Qm.etc2,
+            etc1: !!Qm.etc1
+          };
+        if (Fm._WorkerPoolPromise) {
+          const Qm = await Fm._WorkerPoolPromise;
+          return await new Promise(((Xm, Om) => {
+            Qm.push(((Qm, nm) => {
+              const gm = mm => {
+                  Qm.removeEventListener("error", gm), Qm.removeEventListener("message", Ym), Om(mm), nm()
+                },
+                Ym = mm => {
+                  "decoded" === mm.data.action && (Qm.removeEventListener("error", gm), Qm.removeEventListener("message", Ym), mm.data.success ? Xm(mm.data.decodedData) : Om({
+                    message: mm.data.DK
+                  }), nm())
+                };
+              Qm.addEventListener("error", gm), Qm.addEventListener("message", Ym), Qm.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: Fm.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const cm = new Uint8Array(mm.byteLength);
+              cm.set(new Uint8Array(mm.buffer, mm.byteOffset, mm.byteLength)), Qm.postMessage({
+                action: "decode",
+                data: cm,
+                caps: am,
+                options: xm
+              }, [cm.buffer])
+            }))
+          }))
+        }
+        if (Fm._DecoderModulePromise) {
+          const am = await Fm._DecoderModulePromise;
+          return Fm.DefaultDecoderOptions.isDirty && (Fm._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = Fm.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((Xm, Om) => {
+            am.decode(mm, Qm, xm).then((mm => {
+              Xm(mm)
+            })).catch((mm => {
+              Om({
+                message: mm
+              })
+            }))
+          }))
+        }
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(mm, xm, Qm) {
+        if ((mm.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, xm), Qm && (Qm.transcodedFormat = mm.transcodedFormat, Qm.isInGammaSpace = mm.isInGammaSpace, Qm.hasAlpha = mm.hasAlpha, Qm.transcoderName = mm.transcoderName);
+        let am = !0;
+        switch (mm.transcodedFormat) {
+          case 32856:
+            xm.type = 0, xm.format = 5;
+            break;
+          case 33321:
+            xm.type = 0, xm.format = 6;
+            break;
+          case 33323:
+            xm.type = 0, xm.format = 7;
+            break;
+          default:
+            xm.format = mm.transcodedFormat, am = !1
+        }
+        if (xm._gammaSpace = mm.isInGammaSpace, xm.generateMipMaps = mm.mipmaps.length > 1, xm.width = mm.mipmaps[0].width, xm.height = mm.mipmaps[0].height, mm.errors) throw new Error("KTX2 container - could not transcode the data. " + mm.errors);
+        for (let Xm = 0; Xm < mm.mipmaps.length; ++Xm) {
+          const Qm = mm.mipmaps[Xm];
+          if (!Qm || !Qm.data) throw new Error("KTX2 container - could not transcode one of the image");
+          am ? (xm.width = Qm.width, xm.height = Qm.height, this._engine._uploadDataToTextureDirectly(xm, Qm.data, 0, Xm, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(xm, mm.transcodedFormat, Qm.width, Qm.height, Qm.data, 0, Xm)
+        }
+        xm._extension = ".ktx2", xm.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(mm) {
+        if (mm.byteLength >= 12) {
+          const xm = new Uint8Array(mm.buffer, mm.byteOffset, 12);
+          if (171 === xm[0] && 75 === xm[1] && 84 === xm[2] && 88 === xm[3] && 32 === xm[4] && 50 === xm[5] && 48 === xm[6] && 187 === xm[7] && 13 === xm[8] && 10 === xm[9] && 26 === xm[10] && 10 === xm[11]) return !0
+        }
+        return !1
+      }
+    }
+
+    function bm(mm) {
+      switch (mm) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
+      }
+      return null
+    }
+    Fm.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, Fm.DefaultNumWorkers = Fm.GetDefaultNumWorkers(), Fm.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(mm) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== mm && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = mm, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(mm) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== mm && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = mm, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(mm) {
+        this._forceRGBA !== mm && (this._forceRGBA = mm, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(mm) {
+        this._forceR8 !== mm && (this._forceR8 = mm, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(mm) {
+        this._forceRG8 !== mm && (this._forceRG8 = mm, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(mm) {
+        this._bypassTranscoders !== mm && (this._bypassTranscoders = mm, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const mm = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (mm.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (mm.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (mm.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (mm.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (mm.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (mm.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [Ym.BC1_RGB, Ym.BC3_RGBA],
+            yes: {
+              transcodeFormat: Ym.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
+            }
+          }
+        }), this._ktx2DecoderOptions = mm, mm
+      }
+    };
+    class Vm {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(mm, xm, Qm, am) {
+        if (Array.isArray(mm)) return;
+        xm._invertVScale = !xm.invertY;
+        const Om = xm.mD(),
+          nm = new Xm(mm, 6),
+          gm = bm(nm.glInternalFormat);
+        null !== gm ? (xm.format = gm, xm._useSRGBBuffer = Om._getUseSRGBBuffer(!0, !xm.generateMipMaps), xm._gammaSpace = !0) : xm.format = nm.glInternalFormat;
+        const Ym = nm.numberOfMipmapLevels > 1 && xm.generateMipMaps;
+        Om._unpackFlipY(!0), nm.uploadLevels(xm, xm.generateMipMaps), xm.width = nm.pixelWidth, xm.height = nm.pixelHeight, Om._setCubeMapTextureParams(xm, Ym, nm.numberOfMipmapLevels - 1), xm.isReady = !0, xm.onLoadedObservable.notifyObservers(xm), xm.onLoadedObservable.clear(), am && am()
+      }
+      loadData(mm, xm, Qm, Om) {
+        if (Xm.IsValid(mm)) {
+          xm._invertVScale = !xm.invertY;
+          const am = new Xm(mm, 1),
+            Om = bm(am.glInternalFormat);
+          null !== Om ? (xm.format = Om, xm._useSRGBBuffer = xm.mD()._getUseSRGBBuffer(!0, !xm.generateMipMaps), xm._gammaSpace = !0) : xm.format = am.glInternalFormat, Qm(am.pixelWidth, am.pixelHeight, xm.generateMipMaps, !0, (() => {
+            am.uploadLevels(xm, xm.generateMipMaps)
+          }), am.isInvalid)
+        } else if (Fm.IsValid(mm)) {
+          new Fm(xm.mD())._uploadAsync(mm, xm, Om).then((() => {
+            Qm(xm.width, xm.height, xm.generateMipMaps, !0, (() => {}), !1)
+          }), (mm => {
+            am.c.Warn(`Failed to load KTX2 texture data: ${mm.message}`), Qm(0, 0, !1, !1, (() => {}), !0)
+          }))
+        } else am.c.Error("texture missing KTX identifier"), Qm(0, 0, !1, !1, (() => {}), !0)
       }
     }
   }

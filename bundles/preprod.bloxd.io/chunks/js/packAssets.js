@@ -1,293 +1,293 @@
 export const id = 63;
-export const ids = [63, 301];
+export const ids = [63, 303];
 export const modules = {
-  40019: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      packDisplayName: () => th,
-      packModelMessage: () => fh,
-      packModelSummary: () => Kh,
-      refusedPackModels: () => Xh
+  39997: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      packDisplayName: () => Vm,
+      packModelMessage: () => Dm,
+      packModelSummary: () => Pm,
+      refusedPackModels: () => um
     });
-    var xh = Bh(6697),
-      Vh = Bh(6705);
-    const kh = "DRACO",
-      Oh = 0,
-      vh = 1,
-      Zh = 0,
-      Rh = 1,
-      nh = 32768;
+    var am = Qm(6857),
+      Xm = Qm(6863);
+    const Om = "DRACO",
+      nm = 0,
+      gm = 1,
+      Ym = 0,
+      cm = 1,
+      Km = 32768;
 
-    function oh(hh) {
-      const bh = new DataView(hh.buffer, hh.byteOffset, hh.byteLength);
-      let Bh = 0;
-      const xh = () => {
-          if (Bh >= hh.byteLength) throw new RangeError("past the stream");
-          return hh[Bh++]
+    function ym(mm) {
+      const xm = new DataView(mm.buffer, mm.byteOffset, mm.byteLength);
+      let Qm = 0;
+      const am = () => {
+          if (Qm >= mm.byteLength) throw new RangeError("past the stream");
+          return mm[Qm++]
         },
-        Vh = () => {
-          if (Bh + 4 > hh.byteLength) throw new RangeError("past the stream");
-          const xh = bh.getUint32(Bh, !0);
-          return Bh += 4, xh
+        Xm = () => {
+          if (Qm + 4 > mm.byteLength) throw new RangeError("past the stream");
+          const am = xm.getUint32(Qm, !0);
+          return Qm += 4, am
         },
-        oh = () => {
-          let hh = 0;
-          for (let bh = 0; bh < 35; bh += 7) {
-            const Bh = xh();
-            if (hh += (127 & Bh) * 2 ** bh, 0 === (128 & Bh)) return hh
+        ym = () => {
+          let mm = 0;
+          for (let xm = 0; xm < 35; xm += 7) {
+            const Qm = am();
+            if (mm += (127 & Qm) * 2 ** xm, 0 === (128 & Qm)) return mm
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let hh = 0; hh < kh.length; hh++)
-          if (xh() !== kh.charCodeAt(hh)) return null;
-        const bh = xh(),
-          Wh = xh(),
-          Th = xh(),
-          Hh = xh(),
-          th = xh() | xh() << 8;
-        if (2 !== bh) return null;
-        0 !== (th & nh) && function(hh, bh, Bh) {
-          const xh = () => {
-              bh(Bh())
+        for (let mm = 0; mm < Om.length; mm++)
+          if (am() !== Om.charCodeAt(mm)) return null;
+        const xm = am(),
+          em = am(),
+          Fm = am(),
+          bm = am(),
+          Vm = am() | am() << 8;
+        if (2 !== xm) return null;
+        0 !== (Vm & Km) && function(mm, xm, Qm) {
+          const am = () => {
+              xm(Qm())
             },
-            Vh = () => {
-              let Bh = 1,
-                Vh = !0;
-              for (; Bh > 0;) {
-                Bh--, Vh || xh(), Vh = !1;
-                const kh = hh();
-                for (let Bh = 0; Bh < kh; Bh++) xh(), bh(hh());
-                Bh += hh()
+            Xm = () => {
+              let Qm = 1,
+                Xm = !0;
+              for (; Qm > 0;) {
+                Qm--, Xm || am(), Xm = !1;
+                const Om = mm();
+                for (let Qm = 0; Qm < Om; Qm++) am(), xm(mm());
+                Qm += mm()
               }
             },
-            kh = hh();
-          for (let Oh = 0; Oh < kh; Oh++) hh(), Vh();
-          Vh()
-        }(oh, (bh => {
-          if (Bh + bh > hh.byteLength) throw new RangeError("past the stream");
-          Bh += bh
-        }), xh);
-        const fh = Wh < 2 ? Vh : oh;
-        if (Th === Oh) return {
+            Om = mm();
+          for (let nm = 0; nm < Om; nm++) mm(), Xm();
+          Xm()
+        }(ym, (xm => {
+          if (Qm + xm > mm.byteLength) throw new RangeError("past the stream");
+          Qm += xm
+        }), am);
+        const Dm = em < 2 ? Xm : ym;
+        if (Fm === nm) return {
           faces: 0,
-          vertices: Vh(),
-          minor: Wh
+          vertices: Xm(),
+          minor: em
         };
-        if (Th !== vh) return null;
-        if (Hh === Zh) {
+        if (Fm !== gm) return null;
+        if (bm === Ym) {
           return {
-            faces: fh(),
-            vertices: fh(),
-            minor: Wh
+            faces: Dm(),
+            vertices: Dm(),
+            minor: em
           }
         }
-        if (Hh !== Rh) return null;
-        xh(), Wh < 2 && oh();
-        const Xh = oh();
+        if (bm !== cm) return null;
+        am(), em < 2 && ym();
+        const um = ym();
         return {
-          faces: oh(),
-          vertices: Xh,
-          minor: Wh
+          faces: ym(),
+          vertices: um,
+          minor: em
         }
       } catch {
         return null
       }
     }
 
-    function Wh(hh, bh, Bh) {
-      var xh, Vh;
-      if (null === (xh = null === (Vh = hh.extensionsUsed) || void 0 === Vh ? void 0 : Vh.includes("KHR_draco_mesh_compression")) || void 0 === xh || !xh) return null;
-      for (const th of null !== (kh = hh.meshes) && void 0 !== kh ? kh : []) {
-        var kh;
-        for (const xh of th.primitives) {
-          var Oh, vh, Zh, Rh, nh, Wh;
-          const Vh = null === (Oh = xh.extensions) || void 0 === Oh ? void 0 : Oh.KHR_draco_mesh_compression;
-          if ("object" !== typeof Vh || null === Vh) continue;
-          const kh = null === (vh = hh.bufferViews) || void 0 === vh ? void 0 : vh[Vh.bufferView];
-          if (null === bh || void 0 === kh) return Th;
-          const th = null !== (Zh = kh.byteOffset) && void 0 !== Zh ? Zh : 0,
-            fh = oh(bh.subarray(th, th + kh.byteLength));
-          if (null === fh && !Bh) continue;
-          const Xh = null !== (Rh = hh.accessors) && void 0 !== Rh ? Rh : [],
-            Kh = null === (nh = Xh[xh.attributes.POSITION]) || void 0 === nh ? void 0 : nh.count,
-            mh = void 0 === xh.indices ? 0 : null === (Wh = Xh[xh.indices]) || void 0 === Wh ? void 0 : Wh.count;
-          if (null === fh || void 0 === Kh || void 0 === mh || 3 * fh.faces !== mh || fh.vertices > Kh) return Th;
-          if (Bh && fh.minor < 2) return Hh
+    function em(mm, xm, Qm) {
+      var am, Xm;
+      if (null === (am = null === (Xm = mm.extensionsUsed) || void 0 === Xm ? void 0 : Xm.includes("KHR_draco_mesh_compression")) || void 0 === am || !am) return null;
+      for (const Vm of null !== (Om = mm.meshes) && void 0 !== Om ? Om : []) {
+        var Om;
+        for (const am of Vm.primitives) {
+          var nm, gm, Ym, cm, Km, em;
+          const Xm = null === (nm = am.extensions) || void 0 === nm ? void 0 : nm.KHR_draco_mesh_compression;
+          if ("object" !== typeof Xm || null === Xm) continue;
+          const Om = null === (gm = mm.bufferViews) || void 0 === gm ? void 0 : gm[Xm.bufferView];
+          if (null === xm || void 0 === Om) return Fm;
+          const Vm = null !== (Ym = Om.byteOffset) && void 0 !== Ym ? Ym : 0,
+            Dm = ym(xm.subarray(Vm, Vm + Om.byteLength));
+          if (null === Dm && !Qm) continue;
+          const um = null !== (cm = mm.accessors) && void 0 !== cm ? cm : [],
+            Pm = null === (Km = um[am.attributes.POSITION]) || void 0 === Km ? void 0 : Km.count,
+            tm = void 0 === am.indices ? 0 : null === (em = um[am.indices]) || void 0 === em ? void 0 : em.count;
+          if (null === Dm || void 0 === Pm || void 0 === tm || 3 * Dm.faces !== tm || Dm.vertices > Pm) return Fm;
+          if (Qm && Dm.minor < 2) return bm
         }
       }
       return null
     }
-    const Th = "has a Draco stream whose counts don't match its accessors",
-      Hh = "has a Draco stream too old to decode: export it again";
+    const Fm = "has a Draco stream whose counts don't match its accessors",
+      bm = "has a Draco stream too old to decode: export it again";
 
-    function th(hh) {
-      var bh;
-      return null !== (bh = hh.name) && void 0 !== bh ? bh : hh.fromFolderName || hh.id
+    function Vm(mm) {
+      var xm;
+      return null !== (xm = mm.name) && void 0 !== xm ? xm : mm.fromFolderName || mm.id
     }
 
-    function fh(hh, bh, Bh) {
-      return `Texture pack "${hh}": model "${bh}" was not loaded because it ${Bh}. The default model is used instead.`
+    function Dm(mm, xm, Qm) {
+      return `Texture pack "${mm}": model "${xm}" was not loaded because it ${Qm}. The default model is used instead.`
     }
 
-    function Xh(hh, bh, Bh) {
+    function um(mm, xm, Qm) {
       let {
-        strictDraco: kh = !1
+        strictDraco: Om = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Oh = {};
-      for (const [vh, Zh] of Object.entries(bh)) {
-        let bh;
-        if (Zh.startsWith("data:")) try {
-          const hh = new Uint8Array((0, Vh.l)(Zh));
-          if (bh = (0, xh.c)(hh), null === bh) {
+      const nm = {};
+      for (const [gm, Ym] of Object.entries(xm)) {
+        let xm;
+        if (Ym.startsWith("data:")) try {
+          const mm = new Uint8Array((0, Xm.r)(Ym));
+          if (xm = (0, am.d)(mm), null === xm) {
             const {
-              json: Bh,
-              bin: xh
-            } = (0, Vh.p)(hh);
-            bh = Wh(Bh, xh, kh)
+              json: Qm,
+              bin: am
+            } = (0, Xm.z)(mm);
+            xm = em(Qm, am, Om)
           }
         } catch {
-          bh = "is not a binary glTF 2.0 file"
-        } else bh = "loads data from outside the file";
-        bh && (Oh[vh] = bh, Bh && console.warn(fh(hh, vh, bh)))
+          xm = "is not a binary glTF 2.0 file"
+        } else xm = "loads data from outside the file";
+        xm && (nm[gm] = xm, Qm && console.warn(Dm(mm, gm, xm)))
       }
-      return Oh
+      return nm
     }
 
-    function Kh(hh, bh) {
-      const Bh = Object.keys(bh);
-      if (0 === Bh.length) return null;
-      if (1 === Bh.length) return fh(hh, Bh[0], bh[Bh[0]]);
-      const xh = Bh.map((hh => `"${hh}" ${bh[hh]}`)).join("; ");
-      return `Texture pack "${hh}": ${Bh.length} models were not loaded (${xh}). The default models are used instead.`
+    function Pm(mm, xm) {
+      const Qm = Object.keys(xm);
+      if (0 === Qm.length) return null;
+      if (1 === Qm.length) return Dm(mm, Qm[0], xm[Qm[0]]);
+      const am = Qm.map((mm => `"${mm}" ${xm[mm]}`)).join("; ");
+      return `Texture pack "${mm}": ${Qm.length} models were not loaded (${am}). The default models are used instead.`
     }
   },
-  67069: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      packAssets: () => Kh
+  66814: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      packAssets: () => Pm
     });
-    var xh = Bh(3065),
-      Vh = Bh(3052),
-      kh = Bh(6691),
-      Oh = Bh(40019),
-      vh = Bh(6735),
-      Zh = Bh(6757);
+    var am = Qm(3154),
+      Xm = Qm(3132),
+      Om = Qm(6850),
+      nm = Qm(39997),
+      gm = Qm(6884),
+      Ym = Qm(6919);
 
-    function Rh(hh, bh, Bh, xh) {
-      const Vh = `${(0,vh.b)(hh,bh)}|sheets${Bh}`;
-      return xh === Zh.b ? Vh : `${Vh}|layers${xh}`
+    function cm(mm, xm, Qm, am) {
+      const Xm = `${(0,gm.d)(mm,xm)}|sheets${Qm}`;
+      return am === Ym.c ? Xm : `${Xm}|layers${am}`
     }
-    var nh = Bh(6763),
-      oh = Bh(6679),
-      Wh = Bh(6669),
-      Th = Bh(6739);
-    var Hh = Bh(56081);
-    const th = 256;
-    let fh = null,
-      Xh = null;
+    var Km = Qm(6923),
+      ym = Qm(6828),
+      em = Qm(6818),
+      Fm = Qm(6889);
+    var bm = Qm(55936);
+    const Vm = 256;
+    let Dm = null,
+      um = null;
 
-    function Kh(hh) {
-      var bh;
-      let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zh.b;
-      if ((null === (bh = fh) || void 0 === bh ? void 0 : bh.pack) === hh.pack && fh.maxLayerWidth === Bh) return fh.assets;
-      const Kh = (0, Hh.d)(hh.pack, (0, Hh.i)(hh));
-      if (null === Kh || !(0, Vh.g)(Kh)) return Promise.resolve(null);
-      const wh = async function(hh, bh, Bh) {
-        var Hh;
-        const fh = null !== (Hh = hh.textureOverrides) && void 0 !== Hh ? Hh : {},
+    function Pm(mm) {
+      var xm;
+      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ym.c;
+      if ((null === (xm = Dm) || void 0 === xm ? void 0 : xm.pack) === mm.pack && Dm.maxLayerWidth === Qm) return Dm.assets;
+      const Pm = (0, bm.e)(mm.pack, (0, bm.g)(mm));
+      if (null === Pm || !(0, Xm.g)(Pm)) return Promise.resolve(null);
+      const Jm = async function(mm, xm, Qm) {
+        var bm;
+        const Dm = null !== (bm = mm.textureOverrides) && void 0 !== bm ? bm : {},
           {
-            id: Kh,
-            version: wh
-          } = hh.metaData,
-          lh = bh && Kh !== xh.n.CUSTOM,
-          Ch = {};
-        lh && (Xh = Ch);
-        let ih, Yh, Qh = lh ? await async function(hh, bh, Bh, xh) {
-          const Vh = Rh(hh, bh, Bh, Zh.b),
-            kh = Rh(hh, bh, Bh, xh),
-            Oh = await (0, vh.e)((hh => hh === Vh || hh === kh));
-          return null !== Oh && (xh === Zh.b || Oh.blockAtlasWidth <= xh) ? Oh : null
-        }(Kh, wh, th, Bh): null;
-        if (null === Qh) {
+            id: Pm,
+            version: Jm
+          } = mm.metaData,
+          Am = xm && Pm !== am.r.CUSTOM,
+          Zm = {};
+        Am && (um = Zm);
+        let km, om, Sm = Am ? await async function(mm, xm, Qm, am) {
+          const Xm = cm(mm, xm, Qm, Ym.c),
+            Om = cm(mm, xm, Qm, am),
+            nm = await (0, gm.i)((mm => mm === Xm || mm === Om));
+          return null !== nm && (am === Ym.c || nm.blockAtlasWidth <= am) ? nm : null
+        }(Pm, Jm, Vm, Qm): null;
+        if (null === Sm) {
           const {
-            blockMetadata: hh,
-            getDefaultTexture: bh,
-            textureNameToIndex: kh
-          } = await (0, Vh.i)(), Oh = (0, oh.d)(hh, ((hh, Bh) => ({
-            url: mh(fh, bh, hh, "block" === Bh ? Wh.f.BLOCK : Wh.f.ITEM)
-          }))), Zh = await
-          function(hh, bh, Bh, xh, Vh, kh) {
-            return (0, Th.d)((Oh => Oh.WasmTextureWorker.generateRequired(hh, bh, Bh, xh, Vh, kh)))
-          }(hh, kh, Oh, Kh === xh.e, Bh, th), nh = Zh.assets;
-          Qh = {
-            ...nh,
+            blockMetadata: mm,
+            getDefaultTexture: xm,
+            textureNameToIndex: Om
+          } = await (0, Xm.l)(), nm = (0, ym.c)(mm, ((mm, Qm) => ({
+            url: tm(Dm, xm, mm, "block" === Qm ? em.g.BLOCK : em.g.ITEM)
+          }))), Ym = await
+          function(mm, xm, Qm, am, Xm, Om) {
+            return (0, Fm.e)((nm => nm.WasmTextureWorker.generateRequired(mm, xm, Qm, am, Xm, Om)))
+          }(mm, Om, nm, Pm === am.e, Qm, Vm), Km = Ym.assets;
+          Sm = {
+            ...Km,
             averageColors: {}
-          }, ih = Zh.averageColors(), lh && (Yh = ih.then((async hh => {
-            null !== hh && Xh === Ch && await
-            function(hh, bh, Bh, xh, Vh) {
-              return (0, vh.k)(Rh(hh, bh, xh, Vh), Bh)
-            }(Kh, wh, {
-              ...nh,
-              averageColors: hh
-            }, th, Zh.layerCap)
+          }, km = Ym.averageColors(), Am && (om = km.then((async mm => {
+            null !== mm && um === Zm && await
+            function(mm, xm, Qm, am, Xm) {
+              return (0, gm.o)(cm(mm, xm, am, Xm), Qm)
+            }(Pm, Jm, {
+              ...Km,
+              averageColors: mm
+            }, Vm, Ym.layerCap)
           })))
         }
-        return function(hh, bh) {
-          var Bh, xh;
-          let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Zh = hh.averageColors, 0 === Object.keys(null !== Zh && void 0 !== Zh ? Zh : {}).length ? null : hh.averageColors)),
-            vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Zh;
-          const Rh = null !== (Bh = bh.textureOverrides) && void 0 !== Bh ? Bh : {},
-            oh = null !== (xh = bh.modelOverrides) && void 0 !== xh ? xh : {},
-            Wh = 0 === Object.keys(oh).length ? {} : (0, Oh.refusedPackModels)((0, Oh.packDisplayName)(bh.metaData), oh, !0, {
+        return function(mm, xm) {
+          var Qm, am;
+          let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ym = mm.averageColors, 0 === Object.keys(null !== Ym && void 0 !== Ym ? Ym : {}).length ? null : mm.averageColors)),
+            gm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Ym;
+          const cm = null !== (Qm = xm.textureOverrides) && void 0 !== Qm ? Qm : {},
+            ym = null !== (am = xm.modelOverrides) && void 0 !== am ? am : {},
+            em = 0 === Object.keys(ym).length ? {} : (0, nm.refusedPackModels)((0, nm.packDisplayName)(xm.metaData), ym, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Th,
-              rotatedBlockTextures: Hh
-            } = hh,
-            th = (0, kh.e)((hh => void 0 === Wh[hh] && oh[hh] || null)),
-            fh = hh => {
-              var bh, Bh;
-              return null !== (bh = null !== (Bh = Th[hh]) && void 0 !== Bh ? Bh : Hh[hh]) && void 0 !== bh ? bh : null
+              animatedBlockTextures: Fm,
+              rotatedBlockTextures: bm
+            } = mm,
+            Vm = (0, Om.b)((mm => void 0 === em[mm] && ym[mm] || null)),
+            Dm = mm => {
+              var xm, Qm;
+              return null !== (xm = null !== (Qm = Fm[mm]) && void 0 !== Qm ? Qm : bm[mm]) && void 0 !== xm ? xm : null
             };
           return {
             terrain: {
-              atlasSheets: hh.blockAtlasArr,
-              texture: fh
+              atlasSheets: mm.blockAtlasArr,
+              texture: Dm
             },
-            sheetPixels: [...hh.blockAtlasPixels],
-            heldUntil: vh,
-            sheetLayout: hh.imagesPerAtlas,
-            sheetWidth: hh.blockAtlasWidth,
-            armourAtlasUrl: hh.armourAtlas,
-            texture: hh => {
-              var bh, Bh;
-              return null !== (bh = null !== (Bh = fh(hh)) && void 0 !== Bh ? Bh : (0, nh.g)(Rh, hh)) && void 0 !== bh ? bh : null
+            sheetPixels: [...mm.blockAtlasPixels],
+            heldUntil: gm,
+            sheetLayout: mm.imagesPerAtlas,
+            sheetWidth: mm.blockAtlasWidth,
+            armourAtlasUrl: mm.armourAtlas,
+            texture: mm => {
+              var xm, Qm;
+              return null !== (xm = null !== (Qm = Dm(mm)) && void 0 !== Qm ? Qm : (0, Km.f)(cm, mm)) && void 0 !== xm ? xm : null
             },
-            model: th,
-            averageColours: Vh
+            model: Vm,
+            averageColours: Xm
           }
-        }(Qh, hh, ih, Yh)
-      }(Kh, null === hh.gameSource, Bh), lh = {
-        pack: hh.pack,
-        maxLayerWidth: Bh,
-        assets: wh
+        }(Sm, mm, km, om)
+      }(Pm, null === mm.gameSource, Qm), Am = {
+        pack: mm.pack,
+        maxLayerWidth: Qm,
+        assets: Jm
       };
-      return fh = lh, wh.catch((() => {
-        fh === lh && (fh = null)
-      })), wh
+      return Dm = Am, Jm.catch((() => {
+        Dm === Am && (Dm = null)
+      })), Jm
     }
 
-    function mh(hh, bh, xh, Vh) {
-      const kh = (0, nh.d)(hh, xh);
-      if (kh) return kh;
+    function tm(mm, xm, am, Xm) {
+      const Om = (0, Km.d)(mm, am);
+      if (Om) return Om;
       try {
-        return bh(xh, Vh).url
+        return xm(am, Xm).url
       } catch {
-        return Bh(6823)
+        return Qm(6974)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,72 +1,72 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  8393: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      $: () => nb,
-      B: () => Kh,
-      Cb: () => jh,
-      Cc: () => qh,
-      D: () => Xh,
-      Eb: () => Gh,
-      Ec: () => zh,
-      F: () => Sh,
-      G: () => vb,
-      Hc: () => kb,
-      Ib: () => yh,
-      Ic: () => Vh,
-      J: () => Hh,
-      K: () => sh,
-      Kb: () => eh,
-      Lb: () => Ph,
-      M: () => Ob,
-      Mc: () => Rb,
-      N: () => fh,
-      Ob: () => Vb,
-      Q: () => Fh,
-      R: () => gh,
-      Rb: () => Bb,
-      Ub: () => uh,
-      V: () => Oh,
-      W: () => vh,
-      Wb: () => rh,
-      Y: () => xh,
-      Z: () => kh,
-      Zb: () => Mh,
-      _: () => ah,
-      bc: () => Uh,
-      cb: () => Wh,
-      d: () => Yh,
-      eb: () => Th,
-      ec: () => ph,
-      fb: () => oh,
-      g: () => ih,
-      ic: () => dh,
-      jb: () => nh,
-      k: () => lh,
-      l: () => Ch,
-      lb: () => Zh,
-      mc: () => Dh,
-      n: () => mh,
-      nc: () => ch,
-      o: () => wh,
-      pb: () => Nh,
-      pc: () => Ah,
-      q: () => th,
-      t: () => Jh,
-      tb: () => Rh,
-      tc: () => xb,
-      v: () => Ih,
-      vb: () => Lh,
-      wc: () => Eh,
-      xc: () => hb,
-      y: () => Zb,
-      yb: () => Qh,
-      yc: () => bb
+  8532: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      $: () => nm,
+      B: () => um,
+      Bb: () => Um,
+      Cc: () => Hm,
+      Db: () => cm,
+      F: () => fm,
+      Fc: () => xx,
+      Hb: () => Tm,
+      I: () => Yx,
+      Jc: () => Qx,
+      Kc: () => Em,
+      L: () => bm,
+      Lb: () => Sm,
+      N: () => Im,
+      Nb: () => Mm,
+      Nc: () => Bm,
+      P: () => gx,
+      Qb: () => Wm,
+      R: () => Dm,
+      Rc: () => nx,
+      Sb: () => jm,
+      Tc: () => Xm,
+      V: () => wm,
+      Vb: () => im,
+      Wc: () => cx,
+      Yb: () => qm,
+      Z: () => Nm,
+      ac: () => Ox,
+      b: () => om,
+      bb: () => gm,
+      bc: () => ax,
+      e: () => km,
+      eb: () => am,
+      fc: () => mx,
+      gb: () => Om,
+      gc: () => zm,
+      h: () => Am,
+      i: () => Zm,
+      ic: () => Rm,
+      jc: () => Lm,
+      kb: () => hm,
+      m: () => tm,
+      mb: () => Kx,
+      mc: () => rm,
+      n: () => Jm,
+      nb: () => em,
+      nc: () => dm,
+      o: () => Vm,
+      oc: () => lm,
+      rb: () => Fm,
+      rc: () => pm,
+      s: () => Gm,
+      t: () => sm,
+      ub: () => ym,
+      v: () => vx,
+      vc: () => Cm,
+      wb: () => Km,
+      x: () => Pm,
+      yb: () => Ym,
+      zc: () => Xx
     });
-    const xh = 42,
-      Vh = 33.333333333333336,
-      kh = {
+    const am = 42,
+      Xm = 33.333333333333336,
+      Om = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      Oh = {
+      nm = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      vh = {
+      gm = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Zh = {
+      Ym = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Rh = {
+      cm = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      nh = {
+      Km = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      oh = {
+      ym = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      Wh = 22,
-      Th = {
+      em = 22,
+      Fm = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      Hh = {
+      bm = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      th = {
+      Vm = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      fh = {
+      Dm = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      Xh = {
+      um = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Kh = {
+      Pm = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      mh = {
+      tm = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      wh = {
+      Jm = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      lh = {
+      Am = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      Ch = 16,
-      ih = 524288,
-      Yh = 1048576,
-      Qh = 8,
-      Lh = 1,
-      ph = {
+      Zm = 16,
+      km = 524288,
+      om = 1048576,
+      Sm = 8,
+      Tm = 1,
+      rm = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      dh = {
+      dm = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      Ih = 6,
-      Jh = 1,
-      Sh = {
+      sm = 6,
+      Gm = 1,
+      fm = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      ah = {
+      hm = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Nh = {
+      Um = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      gh = {
+      Nm = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Fh = {
+      wm = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      sh = 4,
-      qh = 4,
-      zh = 65535,
-      ch = {
+      Im = 4,
+      Em = 4,
+      Bm = 65535,
+      pm = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Dh = {
+      lm = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      jh = 88,
-      eh = 0,
-      Gh = 24,
-      yh = 48,
-      Ph = 80,
-      rh = {
+      Mm = 88,
+      im = 0,
+      Wm = 24,
+      jm = 48,
+      qm = 80,
+      zm = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Uh = {
+      Lm = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Ah = {
+      Cm = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Mh = {
+      Rm = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Eh = {
+      Hm = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      uh = 65535,
-      hb = {
+      mx = 65535,
+      xx = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      bb = {
+      Qx = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Bb = 2,
-      xb = {
+      ax = 2,
+      Xx = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Vb = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      kb = {
+      Ox = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      nx = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Ob = {
+      gx = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vb = {
+      Yx = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      Zb = 8,
-      Rb = {
+      vx = 8,
+      cx = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,669 +688,120 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      nb = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Kx = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  44396: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => th,
-      f: () => mh,
-      g: () => Kh,
-      k: () => fh
+  39642: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => cm,
+      g: () => Km,
+      j: () => nm
     });
-    var xh = Bh(23),
-      Vh = Bh(44404),
-      kh = Bh(42390),
-      Oh = Bh(44411),
-      vh = Bh(44393),
-      Zh = Bh(44414),
-      Rh = Bh(44431);
+    var am = Qm(89),
+      Xm = Qm(785),
+      Om = Qm(6702);
 
-    function nh(hh) {
-      var bh, Bh;
-      const xh = (0, kh.h)();
-      return xh ? null === (bh = (0, Vh.c)(xh.api, hh[0], hh[1], hh[2])) || void 0 === bh || null === (Bh = bh.persisted) || void 0 === Bh ? void 0 : Bh.shared : void 0
-    }
-
-    function oh(hh) {
-      return `${hh[0]},${hh[1]},${hh[2]}`
-    }
-    const Wh = new Map;
-    let Th = null,
-      Hh = 0;
-
-    function th() {
-      return Hh
-    }
-
-    function fh(hh) {
-      const bh = null !== Th && Th.key === oh(hh.pos) ? Th.type : null;
-      if (null === bh) return hh;
-      let Bh = null;
-      if ("Iron" === bh) {
-        const {
-          cachedPasskey: bh,
-          ...xh
-        } = Xh(hh.pos);
-        Bh = {
-          fZ: null !== bh && void 0 !== bh ? bh : [0, 0, 0, 0],
-          ...xh
-        }
-      }
-      return {
-        ...hh,
-        type: bh,
-        ironChest: Bh
-      }
-    }
-
-    function Xh(hh) {
-      const bh = nh(hh),
-        Bh = null === bh || void 0 === bh ? void 0 : bh.ownerDbId,
-        xh = function(hh) {
-          var bh;
-          let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nh(hh);
-          const xh = oh(hh),
-            Vh = Wh.get(xh);
-          return Vh ? Vh.lastOpened < (null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.passkeyLastUpdated) && void 0 !== bh ? bh : 0) ? (Wh.delete(xh), null) : [...Vh.fZ] : null
-        }(hh, bh);
-      return void 0 === Bh ? {
-        cachedPasskey: xh
-      } : {
-        ownerDbId: Bh,
-        cachedPasskey: xh
-      }
-    }(0, Rh.f)(Oh.e, (hh => {
-      const bh = (0, Zh.c)(Oh.e, hh);
-      if (!(0, Zh.b)(bh) || bh.rk) return;
-      if (Hh++, !bh.jk || null === bh.yk) return void(Th = null);
-      const Bh = oh(bh.yk);
-      Th = {
-        key: Bh,
-        type: bh.Gk
-      }, null !== bh.Pk && Wh.set(Bh, {
-        fZ: [...bh.Pk],
-        lastOpened: Date.now()
-      })
-    })), (0, Rh.d)((() => {
-      Wh.clear(), Th = null, Hh++
-    })), (0, Rh.e)((() => {
-      xh.i.OW("gameConnectionResumed"), null !== Th && (Th = null, Hh++, xh.i.OW("chestToggleFromServer", !1, !0))
-    }));
-    const Kh = {
-        boardEditRequested: {
-          watch: hh => (0, xh.m)("EditBoard", (bh => {
-            let {
-              pos: Bh
-            } = bh;
-            if (null === Bh) return void hh(null);
-            const xh = (0, kh.h)(),
-              Vh = (0, kh.q)();
-            xh && Vh && hh(Vh.readBoardToEdit(xh.api, xh.chunks, Bh))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: hh => (0, xh.m)("OpenIronChest", (bh => {
-            let {
-              pos: Bh
-            } = bh;
-            hh(function(hh) {
-              return {
-                pos: hh,
-                ...Xh(hh)
-              }
-            }(Bh))
-          }))
-        }
-      },
-      mh = {
-        writeOnBoard(hh) {
-          var bh;
-          let {
-            pos: Bh,
-            text: xh,
-            GZ: Vh,
-            textSize: Oh
-          } = hh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateBoard, (0, vh.cb)({
-            jZ: Bh,
-            eZ: xh,
-            GZ: Vh,
-            yZ: Oh
-          }))
-        },
-        writeBook(hh) {
-          var bh;
-          let {
-            pages: Bh,
-            title: xh,
-            published: Vh
-          } = hh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateBook, (0, vh.gb)({
-            Zv: Bh,
-            Rv: xh,
-            nv: Vh
-          }))
-        },
-        writeNameTag(hh) {
-          var bh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateNameTag, hh)
-        },
-        setCustomLobbyBlock(hh) {
-          let {
-            pos: bh,
-            blockName: Bh
-          } = hh;
-          const xh = (0, kh.q)(),
-            Vh = (0, kh.h)();
-          xh && Vh && Vh.send(vh.c.SetCustomLobbyBlock, (0, vh.Q)({
-            iZ: xh.blockIdOf(Bh),
-            CZ: bh
-          }))
-        }
-      }
-  },
-  44438: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => oh,
-      e: () => Oh,
-      f: () => nh
-    });
-    var xh = Bh(44382),
-      Vh = Bh(8378),
-      kh = Bh(42390);
-
-    function Oh() {
-      var hh;
-      const bh = null === (hh = (0, kh.h)()) || void 0 === hh ? void 0 : hh.api.localId;
-      return void 0 === bh || bh === xh.dd ? null : String(bh)
-    }
-    const vh = new Set;
-    let Zh = null;
-
-    function Rh() {
-      const hh = (0, kh.h)();
-      if (null === hh) return;
-      let bh = null;
-      for (const xh of vh) try {
-        xh.follow(hh)
-      } catch (Bh) {
-        bh ??= {
-          error: Bh
-        }
-      }
-      if (null !== bh) throw bh.error
-    }
-
-    function nh(hh) {
-      let bh = null,
-        Bh = null,
-        xh = !1;
-      const Oh = {
-        follow(Vh) {
-          if (xh || Vh === bh) return;
-          const kh = Bh;
-          if (bh = Vh, Bh = null, null === kh || void 0 === kh || kh(), xh) return;
-          const Oh = hh(Vh);
-          xh ? Oh() : Bh = Oh
-        }
-      };
-      vh.add(Oh), Zh ??= (0, Vh.p)(Rh);
-      const nh = () => {
-          var hh;
-          (xh = !0, vh.delete(Oh), 0 === vh.size) && (null === (hh = Zh) || void 0 === hh || hh(), Zh = null);
-          const Vh = Bh;
-          bh = null, Bh = null, null === Vh || void 0 === Vh || Vh()
-        },
-        oh = (0, kh.h)();
-      if (null !== oh) try {
-        Oh.follow(oh)
-      } catch (Wh) {
-        throw nh(), Wh
-      }
-      return nh
-    }
-
-    function oh(hh, bh, Bh) {
-      return {
-        current: () => {
-          const Bh = (0, kh.h)();
-          return null === Bh ? bh : hh(Bh)()
-        },
-        watch: bh => nh((xh => {
-          const Vh = hh(xh);
-          let kh = Vh();
-          return bh(kh), Bh((() => {
-            const hh = Vh();
-            hh !== kh && (kh = hh, bh(hh))
-          }))
-        }))
-      }
-    }
-  },
-  44435: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Rh
-    });
-    var xh = Bh(42390),
-      Vh = Bh(44438),
-      kh = Bh(44440);
-
-    function Oh() {
-      var hh, bh;
-      return null !== (hh = null === (bh = (0, xh.h)()) || void 0 === bh ? void 0 : bh.itemBridgeSources) && void 0 !== hh ? hh : kh.e
-    }
-
-    function vh(hh) {
-      return {
-        current: () => Oh().states[hh].current(),
-        watch: bh => (0, Vh.f)((Bh => {
-          const xh = Bh.itemBridgeSources.states[hh];
-          return bh(xh.current()), xh.watch(bh)
-        }))
-      }
-    }
-
-    function Zh(hh) {
-      return {
-        watch: bh => (0, Vh.f)((Bh => Bh.itemBridgeSources.events[hh].watch(bh)))
-      }
-    }
-    const Rh = {
-      states: {
-        inventory: vh("inventory"),
-        hotbar: vh("hotbar"),
-        crafting: vh("crafting"),
-        heldItemAim: vh("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: Zh("hotbarSlotRequested"),
-        hotbarScrolled: Zh("hotbarScrolled"),
-        numberKeyPressed: Zh("numberKeyPressed"),
-        inventoryDropRequested: Zh("inventoryDropRequested"),
-        chestToggled: Zh("chestToggled"),
-        chestRefreshed: Zh("chestRefreshed"),
-        inventorySynced: Zh("inventorySynced"),
-        enchantingTableOpened: Zh("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: hh => Oh().commands.selectHotbarSlot(hh),
-        removeInventoryItem: hh => Oh().commands.removeInventoryItem(hh),
-        swapInventorySlots: hh => Oh().commands.swapInventorySlots(hh),
-        moveInventoryItem: hh => Oh().commands.moveInventoryItem(hh),
-        quickMoveInventoryItem: hh => Oh().commands.quickMoveInventoryItem(hh),
-        closeChest: hh => Oh().commands.closeChest(hh),
-        focusCrafting: hh => Oh().commands.focusCrafting(hh),
-        craftRecipe: hh => Oh().commands.craftRecipe(hh),
-        salvageItem: hh => Oh().commands.salvageItem(hh),
-        enchantItem: hh => Oh().commands.enchantItem(hh)
-      },
-      queries: {
-        enchantingOffer: hh => Oh().queries.enchantingOffer(hh)
-      }
-    }
-  },
-  44385: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Qh,
-      g: () => Yh,
-      j: () => Lh,
-      k: () => ih,
-      l: () => lh
-    });
-    var xh = Bh(44450),
-      Vh = Bh(734),
-      kh = Bh(2678),
-      Oh = Bh(2692),
-      vh = Bh(6797),
-      Zh = Bh(42925),
-      Rh = Bh(1748),
-      nh = Bh(42390),
-      oh = Bh(8185),
-      Wh = Bh(4835),
-      Th = Bh(44393),
-      Hh = Bh(44396),
-      th = Bh(44435);
-    let fh = null;
-
-    function Xh(hh) {
-      const bh = new Map,
-        Bh = Bh => {
-          if ("string" !== typeof Bh) return;
-          let xh = bh.get(Bh);
-          return void 0 === xh && (xh = hh(Bh), void 0 !== xh && bh.set(Bh, xh)), xh
-        };
-      return new Proxy({}, {
-        get: (hh, bh) => Bh(bh),
-        has: (hh, bh) => void 0 !== Bh(bh)
-      })
-    }
-
-    function Kh(hh) {
-      const bh = (0, vh.b)(hh);
-      return void 0 !== bh && (0, vh.d)(bh) === hh
-    }
-
-    function mh(hh) {
-      var bh;
-      const Bh = null === (bh = (0, nh.h)()) || void 0 === bh ? void 0 : bh.tables;
-      if (void 0 === Bh || !Kh(hh)) return;
-      const xh = {
-          displayName: Bh.getDisplayName(hh)
-        },
-        Vh = Bh.getItemStat(hh, "description");
-      void 0 !== Vh && null !== Vh && (xh.description = Vh);
-      const {
-        rootName: kh
-      } = Bh.getMetaInfo(hh);
-      kh !== hh && (xh.rootName = kh);
-      const Oh = Bh.getItemStat(hh, "armourReduction");
-      return void 0 !== Oh && null !== Oh && (xh.armourReduction = Oh), xh
-    }(0, nh.u)((hh => {
-      fh = hh
-    }));
-    const wh = (0, Oh.d)("DisplayName", "Description");
-
-    function lh() {
-      return Boolean(kh.c.get("useInventory") && kh.c.get("useFullInventory"))
-    }
-    let Ch = null;
-    const ih = {
-        inventory: function() {
-          const hh = th.b.states.inventory;
-          let bh = null;
-          const Bh = hh => {
-            var Bh;
-            return null === hh.chest ? hh : ((null === (Bh = bh) || void 0 === Bh ? void 0 : Bh.from) === hh && bh.chestVersion === (0, Hh.e)() || (bh = {
-              from: hh,
-              chestVersion: (0, Hh.e)(),
-              view: {
-                ...hh,
-                chest: (0, Hh.k)(hh.chest)
-              }
-            }), bh.view)
-          };
-          return {
-            current: () => Bh(hh.current()),
-            watch: bh => hh.watch((hh => {
-              bh(Bh(hh))
-            }))
-          }
-        }(),
-        crafting: th.b.states.crafting,
-        stationItems: {
-          current() {
-            var hh;
-            return (null === (hh = Ch) || void 0 === hh ? void 0 : hh.namesVersion) !== (0, vh.e)() && (Ch = {
-              namesVersion: (0, vh.e)(),
-              items: {
-                enchantable: Xh((hh => {
-                  const bh = (0, vh.b)(hh);
-                  return void 0 !== bh && null !== fh && fh.enchantmentPerksOf(bh).length > 0 || void 0
-                })),
-                salvageable: Xh((hh => !(!Kh(hh) || null === (0, Zh.c)(hh)) || void 0))
-              }
-            }), Ch.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let hh = null;
-          const bh = () => {
-            var bh;
-            return (null === (bh = hh) || void 0 === bh ? void 0 : bh.namesVersion) !== (0, vh.e)() && (hh = {
-              namesVersion: (0, vh.e)(),
-              infos: Xh(mh)
-            }), hh.infos
-          };
-          return {
-            current: bh,
-            watch: Bh => (0, Oh.o)((xh => {
-              xh.some(wh) && (hh = null, Bh(bh()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Oh.h)((function() {
-          const hh = {};
-          for (const Vh of null !== (bh = null === (Bh = fh) || void 0 === Bh ? void 0 : Bh.creativeItemIds()) && void 0 !== bh ? bh : []) {
-            var bh, Bh, Oh, Zh;
-            const Rh = (0, vh.d)(Vh);
-            if (void 0 === Rh) continue;
-            const nh = null !== (Oh = kh.c.get((0, xh.e)(Rh, "showInCreativeInven"))) && void 0 !== Oh ? Oh : null === (Zh = fh) || void 0 === Zh ? void 0 : Zh.showInCreativeInvenOf(Vh);
-            "boolean" === typeof nh && (hh[Rh] = nh)
-          }
-          return {
-            publicLobby: (0, Vh.t)((0, Rh.c)().lobbyName),
-            shownInGame: hh
-          }
-        }), ["connectedGameChanged"], (0, Oh.d)("ShowInCreativeInven")),
-        fullInventory: (0, Oh.h)(lh, [], (0, Oh.f)("useInventory", "useFullInventory"))
-      },
-      Yh = {
-        inventoryDropRequested: th.b.events.inventoryDropRequested,
-        chestToggled: th.b.events.chestToggled,
-        chestRefreshed: th.b.events.chestRefreshed,
-        inventorySynced: th.b.events.inventorySynced,
-        enchantingTableOpened: th.b.events.enchantingTableOpened
-      },
-      Qh = {
-        removeInventoryItem: th.b.commands.removeInventoryItem,
-        swapInventorySlots: th.b.commands.swapInventorySlots,
-        moveInventoryItem: th.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: th.b.commands.quickMoveInventoryItem,
-        closeChest: th.b.commands.closeChest,
-        setInventoryOpen(hh) {
-          (0, oh.e)(Wh.z.InventoryOpen, hh ? Wh.z.InventoryOpen : 0)
-        },
-        focusCrafting: th.b.commands.focusCrafting,
-        craftRecipe: th.b.commands.craftRecipe,
-        salvageItem: th.b.commands.salvageItem,
-        enchantItem: th.b.commands.enchantItem,
-        changeIronChestPasskey(hh) {
-          var bh;
-          let {
-            pos: Bh,
-            fZ: xh
-          } = hh;
-          null === (bh = (0, nh.h)()) || void 0 === bh || bh.send(Th.c.ChangeIronChestPasskey, (0, Th.j)({
-            yk: Bh,
-            fZ: xh
-          }))
-        },
-        openIronChest(hh) {
-          var bh;
-          let {
-            pos: Bh,
-            fZ: xh
-          } = hh;
-          null === (bh = (0, nh.h)()) || void 0 === bh || bh.send(Th.c.OpenIronChest, (0, Th.I)({
-            yk: Bh,
-            fZ: xh
-          }))
-        }
-      },
-      Lh = {
-        enchantingOffer: th.b.queries.enchantingOffer
-      }
-  },
-  44404: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Rh,
-      f: () => Zh,
-      h: () => vh
-    });
-    var xh = Bh(1535),
-      Vh = Bh(44382);
-    const kh = new TextDecoder,
-      Oh = new TextEncoder;
-
-    function vh(hh, bh) {
-      const Bh = hh.queries.entityName(bh);
-      if (Bh === Vh.Hc) return;
-      const Oh = hh.memoryData(hh.scratch(), 4 + Bh, 4, "entity_name's answer");
-      if (!Oh) return;
-      const vh = Oh.getUint32(0, !0),
-        Zh = kh.decode(new Uint8Array(Oh.buffer, Oh.byteOffset + 4, Bh));
-      return (0, xh.c)(Zh, !1, vh === Vh.Vd ? null : vh)
-    }
-
-    function Zh(hh, bh, Bh) {
-      const xh = Oh.encode(Bh);
-      if (xh.length > Vh.ub) return !1;
-      const kh = hh.memoryView(Uint8Array, hh.scratch(), xh.length, "has_effect's name");
-      return !!kh && (kh.set(xh), 1 === hh.queries.hasEffect(bh, xh.length))
-    }
-
-    function Rh(hh, bh, Bh, xh) {
-      const Oh = hh.queries.blockData(bh, Bh, xh);
-      if (Oh === Vh.Hc) return;
-      const vh = hh.memoryView(Uint8Array, hh.scratch(), Oh, "block_data's answer");
-      return vh ? JSON.parse(kh.decode(vh)) : void 0
-    }
-  },
-  42340: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh,
-      f: () => nh,
-      g: () => Oh,
-      k: () => Vh,
-      m: () => vh,
-      q: () => Rh
-    });
-    class xh extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
-    }
-
-    function Vh(hh) {
-      return hh instanceof RangeError && /call stack/i.test(hh.message) || hh instanceof Error && "InternalError" === hh.name && /recursion/i.test(hh.message)
-    }
-    const kh = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Oh(hh) {
-      var bh;
-      return hh instanceof WebAssembly.RuntimeError || hh instanceof xh || Vh(hh) && kh.test(null !== (bh = hh.stack) && void 0 !== bh ? bh : "")
-    }
-
-    function vh(hh, bh) {
-      if (Oh(hh)) throw hh;
-      console.error(bh, hh)
-    }
-
-    function Zh(hh, bh, Bh, Vh, kh) {
-      if (bh % Vh !== 0 || bh + Bh > hh.byteLength) throw new xh(`${kh}: ${Bh} bytes at ${bh}, ${Vh}-aligned, outside ${hh.byteLength} bytes of memory`)
-    }
-
-    function Rh(hh, bh, Bh, xh, Vh) {
-      return 0 === Bh ? null : (Zh(bh, Bh, xh * hh.BYTES_PER_ELEMENT, hh.BYTES_PER_ELEMENT, Vh), new hh(bh, Bh, xh))
-    }
-
-    function nh(hh, bh, Bh, xh, Vh) {
-      return 0 === bh ? null : (Zh(hh, bh, Bh, xh, Vh), new DataView(hh, bh, Bh))
-    }
-  },
-  42390: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => xh,
-      f: () => Xh,
-      h: () => th,
-      j: () => fh,
-      m: () => Wh,
-      n: () => Th,
-      q: () => nh,
-      u: () => oh,
-      w: () => Hh
-    });
-    class xh extends Error {
-      constructor(hh) {
-        super(`the join's code did not load: ${hh instanceof Error?hh.message:String(hh)}`, {
-          cause: hh
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === hh || void 0 === hh ? void 0 : hh.request
-      }
-    }
-    let Vh = null,
-      kh = null,
-      Oh = null;
-    const vh = [];
-    let Zh = null;
-
-    function Rh(hh, bh) {
+    function nm(mm, xm, Qm) {
+      if ("webgpu" === mm) return Qm ? ((0, am.seedGpuVendor)(Qm), {
+        vendor: Qm,
+        renderer: ""
+      }) : null;
       try {
-        hh(bh)
-      } catch (Bh) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Bh)
-      }
+        const Qm = ym(mm, xm);
+        "webgl" === mm && Qm && (0, Xm.C)(Qm);
+        const nm = null === Qm || void 0 === Qm ? void 0 : Qm.getExtension("WEBGL_debug_renderer_info");
+        if (Qm && nm) {
+          const mm = String(Qm.getParameter(nm.UNMASKED_VENDOR_WEBGL)),
+            xm = String(Qm.getParameter(nm.UNMASKED_RENDERER_WEBGL));
+          return (0, am.seedGpuVendor)(mm), (0, Xm.F)(mm, xm), (0, Om.m)(xm), {
+            vendor: mm,
+            renderer: xm
+          }
+        }
+        Qm && (0, Xm.F)(String(Qm.getParameter(Qm.VENDOR)), String(Qm.getParameter(Qm.RENDERER)))
+      } catch {}
+      return (0, Om.x)(), null
     }
+    const gm = !0;
+    let Ym = !1;
 
-    function nh() {
-      return Zh
-    }
-
-    function oh(hh) {
-      null === Zh ? vh.push(hh) : Rh(hh, Zh)
-    }
-
-    function Wh(hh) {
-      return Vh ??= Promise.all([Bh.e(102), Bh.e(139), Bh.e(227), Bh.e(106), Bh.e(265), Bh.e(308), Bh.e(166), Bh.e(291), Bh.e(136), Bh.e(347), Bh.e(348), Bh.e(312), Bh.e(111), Bh.e(113), Bh.e(290), Bh.e(170), Bh.e(269), Bh.e(60), Bh.e(127), Bh.e(349), Bh.e(335), Bh.e(322), Bh.e(307), Bh.e(82)]).then((() => Bh(45768))).then((bh => {
-        bh.loadAudio(hh), Zh = bh;
-        for (const hh of vh.splice(0)) Rh(hh, bh);
-        return bh
-      })).catch((hh => {
-        throw Vh = null, hh
-      })), Vh
-    }
-    async function Th(hh, bh) {
+    function cm(mm) {
+      const xm = [];
       try {
-        const Bh = await Wh(hh);
-        await Bh.loadClientGame(bh)
-      } catch (Bh) {
-        throw new xh(Bh)
-      }
+        const Qm = ym("webgl", mm);
+        if (Qm) {
+          const mm = Qm.getExtension("WEBGL_debug_renderer_info"),
+            am = [Qm.VENDOR, Qm.RENDERER, ...mm ? [mm.UNMASKED_VENDOR_WEBGL, mm.UNMASKED_RENDERER_WEBGL] : []];
+          xm.push(...am.map((mm => String(Qm.getParameter(mm)))))
+        }
+      } catch {}
+      const Qm = xm.join(" ");
+      Ym = gm && /PowerVR|Imagination/.test(Qm) && Qm.includes("ANGLE"), Ym && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
     }
 
-    function Hh(hh, bh) {
-      kh = {
-        running: hh,
-        shell: bh
-      }
+    function Km() {
+      return Ym
     }
 
-    function th() {
-      return Oh
-    }
-    async function fh(hh) {
-      const bh = kh;
-      if ((null === bh || void 0 === bh ? void 0 : bh.running) !== hh) throw new Error("the core's session has ended");
-      const Bh = await Wh(bh.shell.audio).catch((hh => {
-        throw new xh(hh)
-      }));
-      if (null !== Oh) return Oh;
-      if (kh !== bh || hh.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Oh = Bh.startGameHost(hh, bh.shell), null === Oh) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Oh
-    }
-
-    function Xh() {
-      null !== Oh && (null !== Zh ? Zh.endGameHost(Oh) : Oh.closeGame()), Oh = null, kh = null
+    function ym(mm, xm) {
+      return "transferControlToOffscreen" in xm ? "webgl" === mm ? xm.getContext("webgl2") : xm.getContext("webgl") : xm.getContext("webgl2")
     }
   },
-  44450: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => kh,
-      e: () => vh
+  39655: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => cm,
+      d: () => em,
+      f: () => ym
     });
-    var xh = Bh(133),
-      Vh = Bh(10368);
-    const kh = new Set(Vh.h),
-      Oh = new Map;
+    var am = Qm(941),
+      Xm = Qm(6586),
+      Om = Qm(89),
+      nm = Qm(779),
+      gm = Qm(1036);
+    const Ym = new Set;
 
-    function vh(hh, bh) {
-      let Bh = Oh.get(bh);
-      void 0 === Bh && (Bh = new Map, Oh.set(bh, Bh));
-      let Vh = Bh.get(hh);
-      return void 0 === Vh && (Vh = `${hh}${(0,xh.m)(bh)}`, Bh.set(hh, Vh)), Vh
+    function cm() {
+      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ym;
+      if (gm.e) return;
+      const xm = (0, Om.pageOperatingSystem)();
+      if ("android" !== xm && "windows" !== xm) return;
+      if ("windows" === xm) {
+        if ((0, gm.c)("webgl_default")) return;
+        return mm => "qualcomm" === (0, Om.normaliseGpuVendor)((0, nm.b)(mm).vendor)
+      }
+      const Qm = (0, am.u)();
+      return null !== Qm && mm.has(Qm) ? mm => (0, am.q)((0, nm.b)(mm).vendor, Qm) : "compat" === (0, Xm.h)() ? function(mm) {
+        if (null !== mm && Xm.e.has(mm)) return;
+        return xm => {
+          const {
+            vendor: Qm,
+            architecture: gm
+          } = (0, nm.b)(xm);
+          return null !== mm ? function(mm, xm) {
+            return (0, am.q)(mm, xm) || (0, am.j)(mm, "") === xm
+          }(Qm, mm) : !Km.has((0, Om.normaliseGpuVendor)(Qm)) && !Xm.e.has((0, am.j)(Qm, gm))
+        }
+      }(Qm) : void 0
+    }
+    const Km = new Set(["arm", "powervr"]);
+
+    function ym(mm, xm) {
+      return "override" === mm ? () => !0 : xm()
+    }
+    async function em() {
+      try {
+        const mm = cm(),
+          xm = navigator.gpu;
+        if (void 0 === mm || void 0 === xm) return !1;
+        const Qm = await (0, nm.p)(xm, {
+          seed: !1,
+          compatibility: mm
+        });
+        return "string" !== typeof Qm && Qm.compatibility && !(0, nm.i)(Qm.adapter)
+      } catch (mm) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", mm), !1
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

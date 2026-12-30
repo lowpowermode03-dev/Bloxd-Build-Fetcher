@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  66769: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => vh
+  66517: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => gm
     });
-    var xh = Bh(10503);
-    const Vh = 1e3 / 3;
+    var am = Qm(10667);
+    const Xm = 1e3 / 3;
 
-    function kh(hh, bh, Bh) {
-      if ("parenthetical-seconds" === bh) return ` (${hh}s)`;
-      const xh = `${Math.floor(hh/60)}:${(hh%60).toString().padStart(2,"0")}`;
-      return Bh ? `${Bh}${xh}` : xh
+    function Om(mm, xm, Qm) {
+      if ("parenthetical-seconds" === xm) return ` (${mm}s)`;
+      const am = `${Math.floor(mm/60)}:${(mm%60).toString().padStart(2,"0")}`;
+      return Qm ? `${Qm}${am}` : am
     }
 
-    function Oh(hh, bh, Bh, Vh, kh) {
-      var Oh;
-      const vh = {
-        ...Vh.baseNametag
+    function nm(mm, xm, Qm, Xm, Om) {
+      var nm;
+      const gm = {
+        ...Xm.baseNametag
       };
-      vh.content = [...null !== (Oh = Vh.baseNametag.content) && void 0 !== Oh ? Oh : [], {
+      gm.content = [...null !== (nm = Xm.baseNametag.content) && void 0 !== nm ? nm : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,xh.d)(kh)}`
-      }], hh.setOtherEntitySetting(bh, Bh, "nameTagInfo", vh)
+        str: `: ${(0,am.d)(Om)}`
+      }], mm.setOtherEntitySetting(xm, Qm, "nameTagInfo", gm)
     }
-    const vh = function(hh, bh, Bh, xh) {
-      let vh, {
-        localPlayerId: Zh
-      } = xh;
-      const Rh = new Map,
-        nh = new Map;
-      let oh = 0,
-        Wh = 0;
+    const gm = function(mm, xm, Qm, am) {
+      let gm, {
+        localPlayerId: Ym
+      } = am;
+      const cm = new Map,
+        Km = new Map;
+      let ym = 0,
+        em = 0;
       return {
-        onCreate: hh => {
-          vh = hh
+        onCreate: mm => {
+          gm = mm
         },
-        pW: hh => {
-          const bh = Date.now();
-          for (const [xh, Vh] of Rh) {
-            const hh = Math.floor((bh - Vh.startTime) / 1e3),
-              Oh = Math.max(0, Vh.remainingSeconds - hh);
-            if (Oh === Vh.lastRenderedSecond) continue;
-            Vh.lastRenderedSecond = Oh;
-            const nh = {
-                str: kh(Oh, Vh.format, Vh.prefix),
-                style: Vh.style
+        Py: mm => {
+          const xm = Date.now();
+          for (const [am, Xm] of cm) {
+            const mm = Math.floor((xm - Xm.startTime) / 1e3),
+              nm = Math.max(0, Xm.remainingSeconds - mm);
+            if (nm === Xm.lastRenderedSecond) continue;
+            Xm.lastRenderedSecond = nm;
+            const Km = {
+                str: Om(nm, Xm.format, Xm.prefix),
+                style: Xm.style
               },
-              oh = {
-                ...Vh.baseNametag
+              ym = {
+                ...Xm.baseNametag
               };
-            var Bh;
-            if ("content" === Vh.location) oh.content = [...null !== (Bh = Vh.baseNametag.content) && void 0 !== Bh ? Bh : [], nh];
-            else oh.subtitle = [nh];
-            vh.setOtherEntitySetting(Zh, xh, "nameTagInfo", oh), Oh <= 0 && Rh.delete(xh)
+            var Qm;
+            if ("content" === Xm.location) ym.content = [...null !== (Qm = Xm.baseNametag.content) && void 0 !== Qm ? Qm : [], Km];
+            else ym.subtitle = [Km];
+            gm.setOtherEntitySetting(Ym, am, "nameTagInfo", ym), nm <= 0 && cm.delete(am)
           }
-          if (nh.size > 0 && bh - oh >= Vh) {
-            oh = bh, Wh = (Wh + 1) % 3;
-            let hh = 0;
-            for (const [Bh, xh] of nh) {
-              if (hh++ % 3 !== Wh) continue;
-              const Vh = Math.floor((bh - xh.startTime) / 1e3);
-              if (Vh === xh.lastRenderedSecond) continue;
-              xh.lastRenderedSecond = Vh;
-              const kh = xh.accumulatedIncome + xh.incomePerSecond * BigInt(Vh);
-              Oh(vh, Zh, Bh, xh, kh)
+          if (Km.size > 0 && xm - ym >= Xm) {
+            ym = xm, em = (em + 1) % 3;
+            let mm = 0;
+            for (const [Qm, am] of Km) {
+              if (mm++ % 3 !== em) continue;
+              const Xm = Math.floor((xm - am.startTime) / 1e3);
+              if (Xm === am.lastRenderedSecond) continue;
+              am.lastRenderedSecond = Xm;
+              const Om = am.accumulatedIncome + am.incomePerSecond * BigInt(Xm);
+              nm(gm, Ym, Qm, am, Om)
             }
           }
         },
-        onReceivedMessageFromServer: (hh, bh) => {
-          if ("startCountdown" === hh) Rh.set(bh.eId, {
-            baseNametag: bh.baseNametag,
-            remainingSeconds: bh.remainingSeconds,
+        onReceivedMessageFromServer: (mm, xm) => {
+          if ("startCountdown" === mm) cm.set(xm.eId, {
+            baseNametag: xm.baseNametag,
+            remainingSeconds: xm.remainingSeconds,
             startTime: Date.now(),
-            format: bh.format,
-            location: bh.location,
-            prefix: bh.prefix,
-            style: bh.style,
+            format: xm.format,
+            location: xm.location,
+            prefix: xm.prefix,
+            style: xm.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === hh) Rh.delete(bh.eId);
-          else if ("startIncomeTicking" === hh) {
-            const hh = {
-              baseNametag: bh.baseNametag,
-              accumulatedIncome: BigInt(bh.accumulatedIncome),
-              incomePerSecond: BigInt(bh.incomePerSecond),
+          else if ("stopCountdown" === mm) cm.delete(xm.eId);
+          else if ("startIncomeTicking" === mm) {
+            const mm = {
+              baseNametag: xm.baseNametag,
+              accumulatedIncome: BigInt(xm.accumulatedIncome),
+              incomePerSecond: BigInt(xm.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            nh.set(bh.eId, hh), Oh(vh, Zh, bh.eId, hh, hh.accumulatedIncome)
-          } else "stopIncomeTicking" === hh && nh.delete(bh.eId) && vh.setOtherEntitySetting(Zh, bh.eId, "nameTagInfo", {
+            Km.set(xm.eId, mm), nm(gm, Ym, xm.eId, mm, mm.accumulatedIncome)
+          } else "stopIncomeTicking" === mm && Km.delete(xm.eId) && gm.setOtherEntitySetting(Ym, xm.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (hh, bh, Bh, xh, Vh, kh) => {
-          if (kh && "Mesh" === vh.getEntityType(kh)) {
-            const bh = vh.getEntityName(kh);
-            "Upgrades" === bh ? vh.openShop(hh, !1, "Upgrades") : "Items" === bh ? vh.openShop(hh, !1, "Items") : "Prestige" === bh ? vh.openShop(hh, !1, "Prestige") : "Collections" === bh ? vh.openShop(hh, !1, "Collections") : "Base Skins" === bh ? vh.openShop(hh, !1, "Base Skins") : "Gauntlet" === bh ? vh.openShop(hh, !1, "Gauntlet") : "Diamond Shop" === bh && vh.openShop(hh, !1, "Diamond Shop")
+        onPlayerAltAction: (mm, xm, Qm, am, Xm, Om) => {
+          if (Om && "Mesh" === gm.getEntityType(Om)) {
+            const xm = gm.getEntityName(Om);
+            "Upgrades" === xm ? gm.openShop(mm, !1, "Upgrades") : "Items" === xm ? gm.openShop(mm, !1, "Items") : "Prestige" === xm ? gm.openShop(mm, !1, "Prestige") : "Collections" === xm ? gm.openShop(mm, !1, "Collections") : "Base Skins" === xm ? gm.openShop(mm, !1, "Base Skins") : "Gauntlet" === xm ? gm.openShop(mm, !1, "Gauntlet") : "Diamond Shop" === xm && gm.openShop(mm, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  10503: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      h: () => Oh
+  10667: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Xm,
+      f: () => nm
     });
-    const xh = [{
+    const am = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Vh(hh) {
-      let bh, Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof hh) {
-        if (!Number.isFinite(hh)) return "0";
-        if (Math.abs(hh) < 100) {
-          const bh = hh < 0 ? "-" : "",
-            Bh = Math.abs(hh);
-          return Bh >= 10 ? `${bh}${Bh.toFixed(1).replace(/\.0$/,"")}` : `${bh}${Bh.toFixed(2).replace(/\.?0+$/,"")}`
+    function Xm(mm) {
+      let xm, Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof mm) {
+        if (!Number.isFinite(mm)) return "0";
+        if (Math.abs(mm) < 100) {
+          const xm = mm < 0 ? "-" : "",
+            Qm = Math.abs(mm);
+          return Qm >= 10 ? `${xm}${Qm.toFixed(1).replace(/\.0$/,"")}` : `${xm}${Qm.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        bh = BigInt(Math.floor(hh))
-      } else bh = hh;
-      const Vh = bh < 0n ? -bh : bh,
-        kh = bh < 0n ? "-" : "",
-        Oh = Vh.toString();
-      if (Oh.length <= Bh) return `${kh}${Oh}`;
-      const vh = 3 * Math.floor((Oh.length - 1) / 3);
-      if (vh < 3) return `${kh}${Oh}`;
-      if (vh > 3 * xh.length) {
-        const hh = Oh[0],
-          bh = Oh.slice(1, 3).replace(/0+$/, "");
-        return `${kh}${bh?`${hh}.${bh}`:hh}e${Oh.length-1}`
+        xm = BigInt(Math.floor(mm))
+      } else xm = mm;
+      const Xm = xm < 0n ? -xm : xm,
+        Om = xm < 0n ? "-" : "",
+        nm = Xm.toString();
+      if (nm.length <= Qm) return `${Om}${nm}`;
+      const gm = 3 * Math.floor((nm.length - 1) / 3);
+      if (gm < 3) return `${Om}${nm}`;
+      if (gm > 3 * am.length) {
+        const mm = nm[0],
+          xm = nm.slice(1, 3).replace(/0+$/, "");
+        return `${Om}${xm?`${mm}.${xm}`:mm}e${nm.length-1}`
       }
       const {
-        threshold: Zh,
-        suffix: Rh
-      } = xh[xh.length - vh / 3], nh = Vh / Zh, oh = Number(1000n * (Vh % Zh) / Zh), Wh = Number(nh) + oh / 1e3;
-      let Th;
-      return Th = Wh >= 100 ? Math.floor(Wh).toString() : Wh >= 10 ? Wh.toFixed(1).replace(/\.0$/, "") : Wh.toFixed(2).replace(/\.?0+$/, ""), `${kh}${Th}${Rh}`
+        threshold: Ym,
+        suffix: cm
+      } = am[am.length - gm / 3], Km = Xm / Ym, ym = Number(1000n * (Xm % Ym) / Ym), em = Number(Km) + ym / 1e3;
+      let Fm;
+      return Fm = em >= 100 ? Math.floor(em).toString() : em >= 10 ? em.toFixed(1).replace(/\.0$/, "") : em.toFixed(2).replace(/\.?0+$/, ""), `${Om}${Fm}${cm}`
     }
-    const kh = xh.map((hh => {
+    const Om = am.map((mm => {
       let {
-        threshold: bh,
-        suffix: Bh
-      } = hh;
+        threshold: xm,
+        suffix: Qm
+      } = mm;
       return {
-        threshold: Number(bh),
-        suffix: Bh
+        threshold: Number(xm),
+        suffix: Qm
       }
-    })).filter((hh => {
+    })).filter((mm => {
       let {
-        threshold: bh
-      } = hh;
-      return Number.isFinite(bh)
+        threshold: xm
+      } = mm;
+      return Number.isFinite(xm)
     }));
 
-    function Oh(hh) {
-      const bh = Math.abs(hh),
-        Bh = hh < 0 ? "-" : "";
+    function nm(mm) {
+      const xm = Math.abs(mm),
+        Qm = mm < 0 ? "-" : "";
       for (const {
-          threshold: xh,
-          suffix: Vh
+          threshold: am,
+          suffix: Xm
         }
-        of kh)
-        if (bh >= xh) {
-          const hh = bh / xh;
-          if (hh >= 1e3) return `${Bh}${bh.toExponential(2).replace("e+","e")}`;
-          let kh;
-          return kh = hh >= 100 ? Math.floor(hh).toString() : hh >= 10 ? hh.toFixed(1).replace(/\.0$/, "") : hh.toFixed(2).replace(/\.?0+$/, ""), `${Bh}${kh}${Vh}`
-        } return `${Bh}${bh}`
+        of Om)
+        if (xm >= am) {
+          const mm = xm / am;
+          if (mm >= 1e3) return `${Qm}${xm.toExponential(2).replace("e+","e")}`;
+          let Om;
+          return Om = mm >= 100 ? Math.floor(mm).toString() : mm >= 10 ? mm.toFixed(1).replace(/\.0$/, "") : mm.toFixed(2).replace(/\.?0+$/, ""), `${Qm}${Om}${Xm}`
+        } return `${Qm}${xm}`
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

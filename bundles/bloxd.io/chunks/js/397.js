@@ -1,70 +1,68 @@
 export const id = 397;
 export const ids = [397];
 export const modules = {
-  66778: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      WorldCodeAiNotEnoughGems: () => bm
-    });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(1471),
-      Dm = Um(5352),
-      Bm = Um(1946),
-      Pm = Um(1820),
-      Lm = Um(4911),
-      Fm = (Um(66774), Um(1361));
-    const hm = "\0";
-
-    function bm(mm) {
-      let {
-        gems: Hm,
-        onCancel: Um,
-        onGetGems: dm
-      } = mm;
-      const {
-        t: bm
-      } = (0, Am.I)(), am = (0, Dm.usePremiumCurrencyBalance)(), km = bm("superBotXdTopUp:notEnoughCost", {
-        cost: `${hm}cost${hm}`,
-        balance: `${hm}balance${hm}`
-      });
-      return (0, Fm.jsx)(Pm.m, {
-        className: "WorldCodeAiNotEnoughGems",
-        title: "homePage:premiumCurrencyNotEnough",
-        subtitle: (0, Fm.jsx)(Fm.Fragment, {
-          children: km.split(hm).map(((mm, Um) => Um % 2 === 0 ? mm : (0, Fm.jsx)(Lm.d, {
-            className: "WorldCodeAiGemAmount",
-            amount: "cost" === mm ? Hm : am
-          }, mm)))
-        }),
-        footer: (0, Fm.jsxs)("div", {
-          className: xm()("WorldCodeAiNotEnoughGemsButtons", null === dm && "WorldCodeAiNotEnoughGemsButtons-single"),
-          children: [null === dm && (0, Fm.jsx)(Bm.d, {
-            padBack: !0,
-            padDefaultFocus: !0,
-            onClick: Um,
-            children: bm("general:ok")
-          }), null !== dm && (0, Fm.jsxs)(Fm.Fragment, {
-            children: [(0, Fm.jsx)(Bm.N, {
-              padBack: !0,
-              onClick: Um,
-              children: bm("general:cancel")
-            }), (0, Fm.jsx)(Bm.h, {
-              padDefaultFocus: !0,
-              analyticsClick: {
-                id: "ai_helper.super_bot_get_super_gems"
-              },
-              onClick: dm,
-              children: (0, Fm.jsxs)("span", {
-                className: "WorldCodeAiNotEnoughGemsGet",
-                children: [(0, Fm.jsx)(Lm.g, {}), " ", bm("homePage:getPremiumCurrency")]
-              })
-            })]
-          })]
-        })
-      })
+  55855: (mm, xm, Qm) => {
+    function am(mm) {
+      return Math.floor(mm / 8)
     }
-  },
-  66774: () => {}
+
+    function Xm(mm) {
+      return 1 << mm % 8
+    }
+    Qm.d(xm, {
+      OptimizeIndices: () => nm
+    });
+    class Om {
+      constructor(mm) {
+        this.size = mm, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(mm) {
+        if (mm >= this.size) throw new RangeError("Bit index out of range");
+        const xm = am(mm),
+          Qm = Xm(mm);
+        return 0 !== (this._byteArray[xm] & Qm)
+      }
+      set(mm, xm) {
+        if (mm >= this.size) throw new RangeError("Bit index out of range");
+        const Qm = am(mm),
+          Om = Xm(mm);
+        xm ? this._byteArray[Qm] |= Om : this._byteArray[Qm] &= ~Om
+      }
+    }
+
+    function nm(mm) {
+      const xm = [],
+        Qm = mm.length / 3;
+      for (let Om = 0; Om < Qm; Om++) xm.push([mm[3 * Om], mm[3 * Om + 1], mm[3 * Om + 2]]);
+      const am = new Map;
+      for (let Om = 0; Om < xm.length; Om++) {
+        const mm = xm[Om];
+        for (const xm of mm) {
+          let mm = am.get(xm);
+          mm || am.set(xm, mm = []), mm.push(Om)
+        }
+      }
+      const Xm = new Om(Qm),
+        nm = [],
+        gm = mm => {
+          const Qm = [mm];
+          for (; Qm.length > 0;) {
+            const mm = Qm.pop();
+            if (!Xm.get(mm)) {
+              Xm.set(mm, !0), nm.push(xm[mm]);
+              for (const Om of xm[mm]) {
+                const mm = am.get(Om);
+                if (!mm) return;
+                for (const xm of mm) Xm.get(xm) || Qm.push(xm)
+              }
+            }
+          }
+        };
+      for (let Om = 0; Om < Qm; Om++) Xm.get(Om) || gm(Om);
+      let Ym = 0;
+      for (const Om of nm) mm[Ym++] = Om[0], mm[Ym++] = Om[1], mm[Ym++] = Om[2]
+    }
+  }
 };
 Object.freeze(modules);
 for (const mm in modules) Object.freeze(modules[mm]);

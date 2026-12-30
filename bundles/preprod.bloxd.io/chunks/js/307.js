@@ -1,642 +1,313 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  44839: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => kh,
-      d: () => Oh
+  41929: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => am,
+      h: () => Xm,
+      l: () => Om
     });
-    var xh = Bh(2653);
-    let Vh = !1;
+    const am = 1024,
+      Xm = 1024 * am;
 
-    function kh() {
-      Vh = !0
-    }
-
-    function Oh() {
-      Vh && (Vh = !1, (0, xh.e)())
+    function Om(mm) {
+      return (mm / Xm).toFixed(1)
     }
   },
-  42727: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => kh,
-      e: () => Oh,
-      g: () => vh
+  42204: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => dm,
+      g: () => qm,
+      j: () => jm,
+      m: () => Wm,
+      o: () => Im,
+      p: () => im,
+      s: () => lm
     });
-    let xh = !1;
-    const Vh = [];
+    var am = Qm(898),
+      Xm = Qm(89),
+      Om = Qm(822),
+      nm = Qm(950),
+      gm = Qm(6602),
+      Ym = Qm(7523),
+      cm = Qm(1186),
+      Km = Qm(1610),
+      ym = Qm(7526),
+      em = Qm(3265),
+      Fm = Qm(7528),
+      bm = Qm(42212),
+      Vm = Qm(42219),
+      Dm = Qm(42221);
+    const um = 1048576,
+      Pm = 1024 * um,
+      tm = 400 * um,
+      Jm = 147456,
+      Am = .5,
+      Zm = 1.5 * Pm,
+      km = 768 * um,
+      om = 560 * um;
 
-    function kh() {
-      return xh
-    }
-
-    function Oh(hh) {
-      if (xh === hh) return !1;
-      xh = hh;
-      for (const bh of Vh) bh();
-      return !0
-    }
-
-    function vh(hh) {
-      Vh.push(hh)
-    }
-  },
-  44836: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      g: () => kh,
-      h: () => vh
-    });
-    var xh = Bh(44382),
-      Vh = Bh(42390);
-    new Set(Object.keys({
-      glCalls: !0,
-      glDraws: !0,
-      glBufferBinds: !0,
-      glRangeBinds: !0,
-      glAttributes: !0,
-      glUniforms: !0,
-      glBufferWrites: !0,
-      glBufferBytes: !0,
-      glTextureUploads: !0,
-      glTextureBytes: !0,
-      glPrograms: !0,
-      glTextureBinds: !0
-    }));
-
-    function kh(hh) {
-      if (hh.queries.drawCensus() < xh.qb.BYTES) return null;
-      const bh = hh.memoryData(hh.scratch(), xh.qb.BYTES, 4, "the draw census");
-      return null === bh ? null : {
-        terrainOpaque: xh.qb.terrainOpaque(bh, 0),
-        terrainTransparent: xh.qb.terrainTransparent(bh, 0),
-        terrainPack: xh.qb.terrainPack(bh, 0),
-        earthSky: xh.qb.earthSky(bh, 0),
-        skyMeshes: xh.qb.skyMeshes(bh, 0),
-        regular: xh.qb.regular(bh, 0),
-        thin: xh.qb.thin(bh, 0),
-        line: xh.qb.line(bh, 0),
-        text: xh.qb.text(bh, 0),
-        particles: xh.qb.particles(bh, 0),
-        terrainParts: xh.qb.terrainParts(bh, 0),
-        terrainCompiling: xh.qb.terrainCompiling(bh, 0),
-        ringCopiesMax: xh.qb.ringCopiesMax(bh, 0),
-        ringBusyWrites: xh.qb.ringBusyWrites(bh, 0),
-        glCalls: xh.qb.glCalls(bh, 0),
-        glDraws: xh.qb.glDraws(bh, 0),
-        glBufferBinds: xh.qb.glBufferBinds(bh, 0),
-        glRangeBinds: xh.qb.glRangeBinds(bh, 0),
-        glAttributes: xh.qb.glAttributes(bh, 0),
-        glUniforms: xh.qb.glUniforms(bh, 0),
-        glBufferWrites: xh.qb.glBufferWrites(bh, 0),
-        glBufferBytes: xh.qb.glBufferBytes(bh, 0),
-        glTextureUploads: xh.qb.glTextureUploads(bh, 0),
-        glTextureBytes: xh.qb.glTextureBytes(bh, 0),
-        glPrograms: xh.qb.glPrograms(bh, 0),
-        glTextureBinds: xh.qb.glTextureBinds(bh, 0)
-      }
-    }
-
-    function Oh(hh) {
+    function Sm(mm, xm) {
       const {
-        terrainOpaque: bh,
-        terrainTransparent: Bh,
-        earthSky: xh,
-        skyMeshes: Vh,
-        regular: kh,
-        thin: Oh,
-        line: vh,
-        text: Zh,
-        particles: Rh
-      } = hh;
-      return bh + Bh + xh + Vh + kh + Oh + vh + Zh + Rh
-    }
-
-    function vh() {
-      const hh = (0, Vh.h)();
-      return !0 === (null === hh || void 0 === hh ? void 0 : hh.isCoreRunning) ? function(hh) {
-        const bh = kh(hh);
-        if (null === bh) return [];
-        const {
-          terrainOpaque: Bh,
-          terrainTransparent: xh,
-          terrainPack: Vh,
-          earthSky: vh,
-          skyMeshes: Zh,
-          regular: Rh,
-          thin: nh,
-          line: oh,
-          text: Wh,
-          particles: Th
-        } = bh;
-        return [{
-          label: "Drawn",
-          value: `${Oh(bh)}`
-        }, {
-          label: "Terrain",
-          value: `${Bh} opaque / ${xh} transparent (${Vh} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${Rh} / ${nh}`
-        }, {
-          label: "Text / Lines",
-          value: `${Wh} / ${oh}`
-        }, {
-          label: "Sky / Particles",
-          value: `${vh+Zh} / ${Th}`
-        }]
-      }(hh.api) : []
-    }
-  },
-  44801: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Hh,
-      h: () => Wh,
-      l: () => Th
-    });
-    var xh = Bh(2662),
-      Vh = Bh(13467),
-      kh = Bh(1587),
-      Oh = Bh(44411),
-      vh = Bh(44810),
-      Zh = Bh(44414),
-      Rh = Bh(44431);
-    const nh = new kh.b;
-    let oh = !1;
-
-    function Wh() {
-      oh || (oh = !0, (0, Rh.f)(Oh.k, (hh => {
-        var bh, Bh;
-        const xh = (0, Zh.c)(Oh.k, hh);
-        if (!(0, Zh.b)(xh)) return;
-        const kh = xh;
-        (0, Vh.h)(kh.WB, vh.c) && Th(kh.TB, {
-          icon: kh.tB,
-          level: kh.XB,
-          displayName: null !== (bh = kh.HB) && void 0 !== bh ? bh : null,
-          durationMs: null !== (Bh = kh.fB) && void 0 !== Bh ? Bh : null
-        })
-      })), (0, Rh.f)(Oh.P, (hh => {
-        const bh = (0, Zh.c)(Oh.P, hh);
-        if (!(0, Zh.b)(bh)) return;
-        const Bh = bh;
-        (0, Vh.h)(Bh.WB, vh.c) && xh.d.remove(Bh.TB)
-      })), (0, Rh.d)((() => {
-        xh.d.clear()
-      })), (0, Vh.s)((() => {
-        xh.d.clear()
-      })))
-    }
-
-    function Th(hh, bh) {
-      xh.d.update(hh, bh), nh.forEach((bh => {
-        bh(hh)
-      }))
-    }
-    const Hh = {
-      localEffectUpdated: {
-        watch: hh => nh.add(hh)
-      }
-    }
-  },
-  44816: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => nh
-    });
-    var xh = Bh(8393),
-      Vh = Bh(8389),
-      kh = Bh(44417),
-      Oh = Bh(44431);
-    const vh = new Set(xh.$),
-      Zh = xh.$.map((hh => (new TextEncoder).encode(hh))),
-      Rh = new Map;
-
-    function nh(hh, bh) {
-      var Bh;
-      return null === (Bh = Rh.get(hh)) || void 0 === Bh ? void 0 : Bh[bh]
-    }(0, Oh.f)(xh.Mc.NewOtherEntitySettings, (hh => {
-      hh.payloadKind === Vh.Bc.Msgpack && Zh.some((bh => function(hh, bh) {
-        const Bh = bh[0];
-        for (let xh = hh.indexOf(Bh); - 1 !== xh && xh + bh.length <= hh.length; xh = hh.indexOf(Bh, xh + 1)) {
-          let Bh = 1;
-          for (; Bh < bh.length && hh[xh + Bh] === bh[Bh];) Bh++;
-          if (Bh === bh.length) return !0
-        }
-        return !1
-      }(hh.payload, bh))) && function(hh) {
-        if (null === hh || "object" !== typeof hh || null === hh.settings || "object" !== typeof hh.settings) return;
-        const bh = String(hh.eId),
-          Bh = hh.settings;
-        let xh = Rh.get(bh);
-        for (const Vh in Bh) {
-          if (!vh.has(Vh)) continue;
-          const hh = Bh[Vh];
-          null === hh || void 0 === hh ? xh && delete xh[Vh] : (xh ??= {}, xh[Vh] = hh)
-        }
-        xh && Rh.set(bh, xh)
-      }((0, kh.e)(hh.payload))
-    })), (0, Oh.d)((() => {
-      Rh.clear()
-    }))
-  },
-  44810: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Vh
-    });
-    var xh = Bh(42390);
-
-    function Vh(hh) {
-      const bh = (0, xh.h)();
-      return null !== bh && String(hh) === String(bh.api.localId)
-    }
-  },
-  44799: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Wh,
-      f: () => Zh,
-      h: () => nh
-    });
-    var xh = Bh(2647),
-      Vh = Bh(1587),
-      kh = Bh(44411),
-      Oh = Bh(44414),
-      vh = Bh(44431);
-    const Zh = new class {
-      constructor() {
-        this.members = new Map
-      }
-      apply(hh) {
-        const bh = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const xh of hh.WO) {
-          let hh = this.members.get(xh.HO);
-          if (hh || (hh = {
-              name: null,
-              settings: {}
-            }, this.members.set(xh.HO, hh), bh.added.push(xh.HO)), null !== xh.tO && (hh.name = xh.tO), null !== xh.fO || xh.XO.length > 0) {
-            const Bh = null === xh.fO ? {} : JSON.parse(xh.fO);
-            Object.assign(hh.settings, Bh);
-            for (const bh of xh.XO) delete hh.settings[bh], Bh[bh] = void 0;
-            bh.settingChanges.push({
-              playerId: xh.HO,
-              settings: Bh
-            })
-          }
-        }
-        for (const xh of hh.KO) {
-          const hh = this.members.get(xh);
-          var Bh;
-          if (hh) this.members.delete(xh), bh.removed.push({
-            playerId: xh,
-            name: null !== (Bh = hh.name) && void 0 !== Bh ? Bh : void 0
-          })
-        }
-        return bh
-      }
-      has(hh) {
-        return this.members.has(hh)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(hh) {
-        var bh, Bh;
-        return null !== (bh = null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : void 0
-      }
-      getSettings(hh) {
-        var bh;
-        return null === (bh = this.members.get(hh)) || void 0 === bh ? void 0 : bh.settings
-      }
-      getSetting(hh, bh) {
-        var Bh;
-        return null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.settings[bh]
-      }
-      clear() {
-        this.members.clear()
-      }
-    };
-    let Rh = {};
-
-    function nh(hh) {
-      return Rh[hh]
-    }
-    const oh = new Vh.b;
-
-    function Wh(hh) {
-      return oh.add(hh)
-    }
-
-    function Th(hh) {
-      oh.callEach(hh, "a roster listener")
-    }(0, vh.f)(kh.bb, (hh => {
-      const bh = (0, Oh.c)(kh.bb, hh);
-      if (void 0 === bh) return;
-      const Bh = bh.WO.some((hh => {
-          let {
-            HO: bh,
-            tO: Bh
-          } = hh;
-          return null !== Bh && Zh.has(bh) && Zh.getName(bh) !== Bh
-        })),
-        {
-          added: Vh,
-          removed: vh,
-          settingChanges: Rh
-        } = Zh.apply(bh),
-        nh = new Set;
-      for (const xh of Rh)
-        for (const hh in xh.settings) nh.add(hh);
-      const oh = Bh || Vh.length > 0 || vh.length > 0;
-      (oh || nh.has("hideNameSeed")) && function() {
-        const hh = new Map;
-        for (const bh of Zh.ids()) {
-          const Bh = Zh.getName(bh),
-            xh = Zh.getSetting(bh, "hideNameSeed");
-          void 0 !== Bh && void 0 !== xh && null !== xh && hh.set(Bh, xh)
-        }
-        xh.e.replaceAll(hh)
-      }(), Th({
-        kind: "roster",
-        members: oh,
-        settings: nh
-      })
-    })), (0, vh.f)(kh.N, (hh => {
-      const bh = (0, Oh.c)(kh.N, hh);
-      if (void 0 !== bh) {
-        for (const {
-            ZV: hh,
-            RV: Bh,
-            nV: xh
-          }
-          of bh) Rh[hh] = {
-          ...Rh[hh],
-          [Bh]: xh
-        };
-        Th({
-          kind: "cosmetics",
-          updates: bh
-        })
-      }
-    })), (0, vh.d)((() => {
-      Zh.clear(), Rh = {}, xh.e.clear(), Th({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, vh.e)((() => {
-      Zh.clear(), Th({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  44833: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => dh,
-      e: () => Xh,
-      g: () => ah,
-      j: () => Nh
-    });
-    var xh = Bh(1535),
-      Vh = Bh(402),
-      kh = Bh(87),
-      Oh = Bh(8393),
-      vh = Bh(44382),
-      Zh = Bh(44404),
-      Rh = Bh(42390),
-      nh = Bh(44816),
-      oh = Bh(44810),
-      Wh = Bh(44799),
-      Th = Bh(44414),
-      Hh = Bh(44431);
-
-    function th(hh) {
-      let {
-        deadEId: bh,
-        killerEId: Bh,
-        killerLifeformType: xh,
-        withItem: Vh,
-        killstreak: kh
-      } = hh;
-      return {
-        killer: lh({
-          eId: Bh,
-          lifeformType: xh
-        }),
-        victim: lh({
-          eId: bh
-        }),
-        withItem: Vh,
-        killstreak: kh
-      }
-    }
-
-    function fh(hh) {
-      let {
-        killer: bh,
-        victim: Bh,
-        withItem: xh
-      } = hh;
-      return {
-        killer: lh(bh),
-        victim: lh(Bh),
-        withItem: xh,
-        killstreak: 0
-      }
-    }
-
-    function Xh(hh) {
-      Qh && ph((() => "killed" === hh.kind ? th(hh.body) : fh(hh.body)))
-    }
-    const Kh = "#2727f1",
-      mh = "#912c2c";
-
-    function wh(hh, bh) {
-      var Bh;
-      return Wh.f.has(hh) ? null === (Bh = Wh.f.getSettings(hh)) || void 0 === Bh ? void 0 : Bh[bh] : (0, nh.d)(hh, bh)
-    }
-
-    function lh(hh) {
-      var bh, Bh, Oh, vh, nh;
-      let {
-        eId: Th,
-        name: Hh,
-        colour: th,
-        lifeformType: fh
-      } = hh;
-      if (void 0 === Th || null === Th || "" === Th) {
-        const hh = Hh || null;
-        return {
-          id: null,
-          shownName: hh,
-          lifeformType: null === hh && null !== fh && void 0 !== fh ? fh : null,
-          colour: th || null,
-          local: !1,
-          realName: null
-        }
-      }
-      const Xh = String(Th),
-        lh = null === (bh = (0, Rh.h)()) || void 0 === bh ? void 0 : bh.api,
-        Ch = (0, oh.c)(Xh),
-        ih = null !== (Bh = Wh.f.getName(Xh)) && void 0 !== Bh ? Bh : null,
-        Yh = null !== (Oh = wh(Xh, "hideNameSeed")) && void 0 !== Oh ? Oh : null;
-      let Qh = null === ih ? null : (0, xh.c)(ih, !kh.featureFlags.canSeeRealPlayerNames, Yh) || null,
-        Lh = null;
-      if (null === Qh && void 0 !== lh) {
-        const hh = lh.getEntityType(Xh);
-        "Player" !== hh && (Qh = (0, Zh.h)(lh, +Xh) || null), Lh = Vh.h.includes(hh) ? hh : null
-      }
-      return {
-        id: Xh,
-        shownName: Qh,
-        lifeformType: null === Qh && null !== (vh = null !== (nh = Lh) && void 0 !== nh ? nh : fh) && void 0 !== vh ? vh : null,
-        colour: th || wh(Xh, "killfeedColour") || (Ch ? Kh : mh),
-        local: Ch,
-        realName: ih
-      }
-    }
-    const Ch = 32;
-    let ih = [],
-      Yh = null,
-      Qh = !1,
-      Lh = !1;
-
-    function ph(hh) {
-      null === Yh ? (ih.length === Ch && ih.shift(), ih.push(hh)) : Yh(hh())
-    }
-
-    function dh() {
-      Lh || (Lh = !0, (0, Hh.f)(Oh.Mc.PlayerKilled, (hh => {
-        const bh = (0, Th.f)(hh);
-        (0, Th.b)(bh) && ph((() => th(bh)))
-      })), (0, Hh.f)(Oh.Mc.CustomKillfeed, (hh => {
-        const bh = (0, Th.f)(hh);
-        (0, Th.b)(bh) && (0, Th.b)(bh.killer) && (0, Th.b)(bh.victim) && ph((() => fh(bh)))
-      })), (0, Hh.d)((() => {
-        ih = []
-      })))
-    }
-    const Ih = Object.freeze([0, 0, 0]),
-      Jh = [0, 0, 0],
-      Sh = [0, 0, 0],
-      ah = {
-        kill: {
-          watch(hh) {
-            if (Qh = !0, 0 === ih.length) return Yh = hh, () => {
-              Qh = !1, Yh = null
-            };
-            const bh = setTimeout((() => {
-              const bh = ih;
-              ih = [], Yh = hh;
-              for (const xh of bh) try {
-                hh(xh())
-              } catch (Bh) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Bh)
-              }
-            }), 0);
-            return () => {
-              clearTimeout(bh), Qh = !1, Yh = null
-            }
-          }
-        }
-      },
-      Nh = {
-        localPos() {
-          const hh = (0, Rh.h)();
-          if (null === hh) return Ih;
-          const bh = hh.api.apiView;
-          for (let Bh = 0; Bh < 3; Bh++) Jh[Bh] = vh.r.localPos(bh, 0, Bh);
-          return Jh
-        },
-        targetedBlockPos() {
-          const hh = (0, Rh.h)();
-          if (null === hh || vh.r.targetBlockId(hh.api.apiView, 0) === vh.ed) return null;
-          for (let bh = 0; bh < 3; bh++) Sh[bh] = vh.r.targetBlock(hh.api.apiView, 0, bh);
-          return Sh
-        }
-      }
-  },
-  41996: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => xh,
-      c: () => Vh,
-      f: () => kh
-    });
-    const xh = 1024,
-      Vh = 1024 * xh;
-
-    function kh(hh) {
-      return (hh / Vh).toFixed(1)
-    }
-  },
-  44824: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => vh,
-      e: () => Vh,
-      i: () => Oh
-    });
-    var xh = Bh(44587);
-    const Vh = {
-      reason: "none",
-      blurToHideMs: NaN,
-      lockLossToHideMs: NaN
-    };
-    let kh = 0;
-
-    function Oh() {
-      kh++
-    }
-    class vh {
-      constructor() {
-        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => kh;
-        this.menus = hh, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = hh()
-      }
-      blurred(hh) {
-        this.blurAtMs = hh
-      }
-      focused(hh) {
-        this.focusAtMs = hh
-      }
-      lockChanged(hh, bh, Bh) {
-        this.lockLostAtMs = !hh && bh ? Bh : -1, hh && (this.menusSeen = this.menus())
-      }
-      shown(hh) {
-        this.lastShowMs = hh, this.menusSeen = this.menus()
-      }
-      causeAt(hh) {
-        const bh = bh => bh >= 0 && bh >= this.lastShowMs && hh - bh <= 3e3 ? hh - bh : NaN,
-          Bh = this.focusAtMs > this.blurAtMs && this.focusAtMs <= hh ? NaN : bh(this.blurAtMs),
-          xh = bh(this.lockLostAtMs);
-        let Vh = "none";
-        return Number.isNaN(xh) || this.menus() === this.menusSeen ? !Number.isNaN(xh) && (Number.isNaN(Bh) || this.lockLostAtMs <= this.blurAtMs) ? Vh = "lock_loss_first" : Number.isNaN(Bh) || (Vh = "blur") : Vh = "lock_loss_menu", {
-          reason: Vh,
-          blurToHideMs: Bh,
-          lockLossToHideMs: xh
-        }
-      }
-      listen() {
-        const hh = hh => {
-            this.blurred(hh.timeStamp)
-          },
-          bh = hh => {
-            this.focused(hh.timeStamp)
+        os: Qm,
+        deviceMemory: am
+      } = mm;
+      if (mm.oldIosLowMem) return {
+        footprintBytes: om,
+        basis: "ios-old",
+        namesLimit: !0
+      };
+      if ("ios" === Qm) switch ((0, nm.e)(mm)) {
+        case "ipad_m":
+          return {
+            footprintBytes: rm(bm.e, xm), basis: "ipad-m", namesLimit: !1
           };
-        window.addEventListener("blur", hh), window.addEventListener("focus", bh);
-        const Bh = (0, xh.C)(((hh, bh) => {
-          this.lockChanged(hh, (0, xh.f)(), bh)
-        }));
-        this.unlisten = () => {
-          window.removeEventListener("blur", hh), window.removeEventListener("focus", bh), Bh()
+        case "ipad":
+          return {
+            footprintBytes: km, basis: "ipad", namesLimit: !0
+          };
+        case "iphone_6gb":
+          return {
+            footprintBytes: Zm, basis: "iphone-6gb", namesLimit: !0
+          };
+        case "iphone":
+          return {
+            footprintBytes: km, basis: "iphone", namesLimit: !0
+          }
+      }
+      return "number" === typeof am && Number.isFinite(am) && am > 0 ? {
+        footprintBytes: am * Pm * Am,
+        basis: `memory-${am}`,
+        namesLimit: !0
+      } : "android" === Qm ? {
+        footprintBytes: km,
+        basis: "android",
+        namesLimit: !0
+      } : {
+        footprintBytes: rm(bm.j, xm),
+        basis: "unreported",
+        namesLimit: !1
+      }
+    }
+
+    function Tm(mm) {
+      var xm;
+      return tm + (0, Vm.g)(null !== (xm = mm.jsFloor) && void 0 !== xm ? xm : null) - Vm.f
+    }
+
+    function rm(mm) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tm) + mm * Jm
+    }
+
+    function dm() {
+      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Nm(),
+        xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Om.siteUsed;
+      if ("android" !== mm.os || "mobileAndroid" === xm) return !0;
+      const {
+        footprintBytes: Qm,
+        basis: am
+      } = Sm(mm, Tm(mm));
+      return "android" === am || Qm > 2 * Pm
+    }
+
+    function sm(mm, xm) {
+      const Qm = Math.min(mm, rm(bm.e, xm));
+      return xm + Math.max(0, Qm - xm) / 2
+    }
+
+    function Gm(mm, xm, Qm) {
+      var Xm, Om, nm, Ym;
+      let cm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Km = Tm(mm);
+      let {
+        footprintBytes: em,
+        basis: Vm,
+        namesLimit: Dm
+      } = Sm(mm, Km);
+      Qm && (em = sm(em, Km), Vm += "+killed", Dm = !0), null !== xm && rm(xm, Km) < em && (em = rm(xm, Km), Vm += "+learned", Dm = !0), Vm += (mm.x32 ? `+${Fm.c}` : "") + (0, ym.h)(null !== (Xm = mm.lowRam) && void 0 !== Xm ? Xm : null) + (0, gm.e)(null !== (Om = mm.jsFloor) && void 0 !== Om ? Om : null), cm && (em = sm(em, Km), Vm += "+refused", Dm = !0);
+      const um = function(mm) {
+          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tm;
+          const Qm = Math.floor((mm - xm) / Jm);
+          return Math.min(bm.e, Math.max(bm.i, Qm))
+        }(em, Km),
+        Pm = Dm && um < bm.e ? Math.min(um, bm.f) : um,
+        Am = (0, bm.q)(Pm);
+      return {
+        footprintBytes: em,
+        shedFootprintBytes: Dm ? Math.max(em, rm(Pm, Km)) : null,
+        chunkCap: Pm,
+        maxHorizDistance: null !== (nm = null === Am || void 0 === Am ? void 0 : Am.horizontal) && void 0 !== nm ? nm : am.g.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (Ym = null === Am || void 0 === Am ? void 0 : Am.vertical) && void 0 !== Ym ? Ym : am.g.maxChunkVertAddDistance,
+        basis: Vm
+      }
+    }
+    let fm = null,
+      hm = null,
+      Um = null;
+
+    function Nm() {
+      var mm, xm;
+      return fm ??= {
+        os: (0, Xm.getOperatingSystem)(),
+        deviceMemory: navigator.deviceMemory,
+        ...(0, nm.f)(),
+        oldIosLowMem: (0, em.i)()
+      }, {
+        ...fm,
+        x32: (0, Fm.m)(),
+        lowRam: null !== (mm = (0, ym.d)()) && void 0 !== mm ? mm : void 0,
+        jsFloor: null !== (xm = (0, gm.b)()) && void 0 !== xm ? xm : void 0
+      }
+    }
+
+    function wm() {
+      return Gm(Nm(), (0, Ym.h)(), (0, cm.X)("wasm").length > 0, lm())
+    }
+
+    function Im() {
+      return Um ??= (0, Dm.g)(Gm(Nm(), null, !1, lm()).chunkCap), Um
+    }
+    const Em = "wasmMemoryRecord",
+      Bm = {
+        halvedAt: null,
+        reloadSpent: !1
+      };
+
+    function pm() {
+      let mm = null;
+      try {
+        var xm;
+        mm = JSON.parse(null !== (xm = (0, Km.o)((0, Km.u)(), Em)) && void 0 !== xm ? xm : "null")
+      } catch {
+        return Bm
+      }
+      if ("object" !== typeof mm || null === mm) return Bm;
+      const {
+        halvedAt: Qm,
+        reloadSpent: am
+      } = mm;
+      return {
+        halvedAt: "number" === typeof Qm && Number.isFinite(Qm) ? Qm : null,
+        reloadSpent: !0 === am
+      }
+    }
+
+    function lm() {
+      return null !== pm().halvedAt
+    }
+
+    function Mm(mm) {
+      const xm = (0, Km.u)(),
+        Qm = JSON.stringify(mm);
+      try {
+        null === xm || void 0 === xm || xm.setItem(Em, Qm)
+      } catch {
+        return !1
+      }
+      return (0, Km.o)(xm, Em) === Qm
+    }
+
+    function im() {
+      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Qm = pm();
+      return null === Qm.halvedAt ? Mm({
+        halvedAt: mm,
+        reloadSpent: xm
+      }) ? (Um = null, hm = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Qm.reloadSpent ? "spent" : Mm({
+        ...Qm,
+        reloadSpent: !0
+      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
+    }
+
+    function Wm() {
+      return hm ??= wm(), hm
+    }
+
+    function jm() {
+      var mm;
+      return (null !== (mm = hm) && void 0 !== mm ? mm : wm()).basis
+    }
+
+    function qm(mm, xm) {
+      return mm.setChunkCap(xm.chunkCap)
+    }
+  },
+  42219: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => ym,
+      f: () => nm,
+      g: () => Km,
+      k: () => cm
+    });
+    var am = Qm(41929);
+    const Xm = 216 * am.h,
+      Om = 92 * am.d,
+      nm = 64 * am.h,
+      gm = 136 * am.h,
+      Ym = 16 * am.h;
+
+    function cm() {
+      var mm, xm;
+      return null !== (mm = null === (xm = performance.memory) || void 0 === xm ? void 0 : xm.iD) && void 0 !== mm ? mm : null
+    }
+
+    function Km(mm) {
+      return "floor" === mm ? gm : nm
+    }
+    class ym {
+      constructor(mm, xm) {
+        this.budgetBytes = mm, this.reads = xm, this.estimate = null, this.shedAt = null
+      }
+      read(mm) {
+        var xm;
+        const Qm = this.reads.storedChunks(),
+          am = this.reads.gpuBytes(),
+          nm = Math.max(null !== (xm = this.reads.jsHeapBytes()) && void 0 !== xm ? xm : 0, this.reads.jsHeapFloorBytes),
+          gm = Xm + mm + nm + am + Qm * Om;
+        this.estimate = {
+          wasmBytes: mm,
+          jsHeapBytes: nm,
+          gpuBytes: am,
+          storedChunks: Qm,
+          totalBytes: gm
         }
       }
-      stop() {
-        var hh;
-        null === (hh = this.unlisten) || void 0 === hh || hh.call(this), this.unlisten = null
+      last() {
+        return this.estimate
+      }
+      takeShed() {
+        const {
+          estimate: mm,
+          budgetBytes: xm,
+          shedAt: Qm
+        } = this;
+        return !(null === mm || null === xm || mm.totalBytes < xm || null !== Qm && mm.totalBytes < Qm + Ym) && (this.shedAt = mm.totalBytes, !0)
+      }
+      describe() {
+        const {
+          estimate: mm,
+          budgetBytes: xm
+        } = this;
+        return null === mm ? null : `estimate ${(0,am.l)(mm.totalBytes)} MiB of budget ${null===xm?"none":(0,am.l)(xm)}: wasm ${(0,am.l)(mm.wasmBytes)} js ${(0,am.l)(mm.jsHeapBytes)} gpu ${(0,am.l)(mm.gpuBytes)} chunks ${mm.storedChunks}`
+      }
+      snapshot() {
+        const {
+          estimate: mm,
+          budgetBytes: xm
+        } = this;
+        return {
+          ...null === mm ? {} : {
+            footprintMiB: Number((0, am.l)(mm.totalBytes)),
+            footprintJsMiB: Number((0, am.l)(mm.jsHeapBytes)),
+            gpuMiB: Number((0, am.l)(mm.gpuBytes)),
+            storedChunks: mm.storedChunks
+          },
+          footprintBudgetMiB: null === xm ? -1 : Number((0, am.l)(xm))
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

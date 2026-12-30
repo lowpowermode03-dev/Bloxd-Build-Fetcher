@@ -1,425 +1,555 @@
 export const id = 275;
-export const ids = [275];
+export const ids = [274, 275];
 export const modules = {
-  39717: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      encode: () => Jm
+  54996: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      CharacterPreview: () => Zm
     });
-    var dm = (mm => (mm[mm.Border = -1] = "Border", mm[mm.Data = 0] = "Data", mm[mm.Function = 1] = "Function", mm[mm.Position = 2] = "Position", mm[mm.Timing = 3] = "Timing", mm[mm.Alignment = 4] = "Alignment", mm))(dm || {});
-    const xm = [1, 0],
-      Am = [2, 3],
-      Dm = [3, 2],
-      Bm = {
-        L: [0, 1],
-        M: xm,
-        Q: Am,
-        H: Dm
-      },
-      Pm = /^\d*$/,
-      Lm = /^[A-Z0-9 $%*+./:-]*$/,
-      Fm = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      hm = 1,
-      bm = 40,
-      am = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      km = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Rm {
-      constructor(mm, Hm, Um, dm) {
-        if (this.version = mm, this.ecc = Hm, mm < hm || mm > bm) throw new RangeError("Version value out of range");
-        if (dm < -1 || dm > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * mm + 17;
-        const xm = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let Dm = 0; Dm < this.size; Dm++) this.modules.push(xm.slice()), this.types.push(xm.map((() => 0)));
-        this.drawFunctionPatterns();
-        const Am = this.addEccAndInterleave(Um);
-        if (this.drawCodewords(Am), -1 === dm) {
-          let mm = 1e9;
-          for (let Hm = 0; Hm < 8; Hm++) {
-            this.applyMask(Hm), this.drawFormatBits(Hm);
-            const Um = this.getPenaltyScore();
-            Um < mm && (dm = Hm, mm = Um), this.applyMask(Hm)
-          }
-        }
-        this.mask = dm, this.applyMask(dm), this.drawFormatBits(dm)
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(54),
+      nm = Qm(6397),
+      gm = Qm(729),
+      Ym = Qm(5470),
+      cm = Qm(3804),
+      Km = Qm(39832),
+      ym = Qm(6358),
+      em = Qm(89),
+      Fm = Qm(41964),
+      bm = Qm(3821),
+      Vm = Qm(1595),
+      Dm = Qm(3796),
+      um = Qm(3807),
+      Pm = Qm(39396),
+      tm = Qm(1375);
+
+    function Jm(mm, xm, Qm, am) {
+      let {
+        framing: Xm,
+        owner: Om
+      } = Qm;
+      try {
+        (0, Vm.logClientErrorFromEveryPage)(xm, {
+          site: "characterPreview",
+          step: mm,
+          framing: Xm,
+          owner: Om,
+          client: Km.f.client(),
+          ...null === am || void 0 === am ? void 0 : am()
+        })
+      } catch (nm) {
+        console.warn("Failed to log the character preview's failure", nm)
       }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(mm, Hm) {
-        return mm >= 0 && mm < this.size && Hm >= 0 && Hm < this.size && this.modules[Hm][mm]
-      }
-      drawFunctionPatterns() {
-        for (let Um = 0; Um < this.size; Um++) this.setFunctionModule(6, Um, Um % 2 === 0, dm.Timing), this.setFunctionModule(Um, 6, Um % 2 === 0, dm.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const mm = this.getAlignmentPatternPositions(),
-          Hm = mm.length;
-        for (let Um = 0; Um < Hm; Um++)
-          for (let dm = 0; dm < Hm; dm++) 0 === Um && 0 === dm || 0 === Um && dm === Hm - 1 || Um === Hm - 1 && 0 === dm || this.drawAlignmentPattern(mm[Um], mm[dm]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(mm) {
-        const Hm = this.ecc[1] << 3 | mm;
-        let Um = Hm;
-        for (let xm = 0; xm < 10; xm++) Um = Um << 1 ^ 1335 * (Um >>> 9);
-        const dm = 21522 ^ (Hm << 10 | Um);
-        for (let xm = 0; xm <= 5; xm++) this.setFunctionModule(8, xm, Im(dm, xm));
-        this.setFunctionModule(8, 7, Im(dm, 6)), this.setFunctionModule(8, 8, Im(dm, 7)), this.setFunctionModule(7, 8, Im(dm, 8));
-        for (let xm = 9; xm < 15; xm++) this.setFunctionModule(14 - xm, 8, Im(dm, xm));
-        for (let xm = 0; xm < 8; xm++) this.setFunctionModule(this.size - 1 - xm, 8, Im(dm, xm));
-        for (let xm = 8; xm < 15; xm++) this.setFunctionModule(8, this.size - 15 + xm, Im(dm, xm));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let mm = this.version;
-        for (let Um = 0; Um < 12; Um++) mm = mm << 1 ^ 7973 * (mm >>> 11);
-        const Hm = this.version << 12 | mm;
-        for (let Um = 0; Um < 18; Um++) {
-          const mm = Im(Hm, Um),
-            dm = this.size - 11 + Um % 3,
-            xm = Math.floor(Um / 3);
-          this.setFunctionModule(dm, xm, mm), this.setFunctionModule(xm, dm, mm)
-        }
-      }
-      drawFinderPattern(mm, Hm) {
-        for (let Um = -4; Um <= 4; Um++)
-          for (let xm = -4; xm <= 4; xm++) {
-            const Am = Math.max(Math.abs(xm), Math.abs(Um)),
-              Dm = mm + xm,
-              Bm = Hm + Um;
-            Dm >= 0 && Dm < this.size && Bm >= 0 && Bm < this.size && this.setFunctionModule(Dm, Bm, 2 !== Am && 4 !== Am, dm.Position)
-          }
-      }
-      drawAlignmentPattern(mm, Hm) {
-        for (let Um = -2; Um <= 2; Um++)
-          for (let xm = -2; xm <= 2; xm++) this.setFunctionModule(mm + xm, Hm + Um, 1 !== Math.max(Math.abs(xm), Math.abs(Um)), dm.Alignment)
-      }
-      setFunctionModule(mm, Hm, Um) {
-        let xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : dm.Function;
-        this.modules[Hm][mm] = Um, this.types[Hm][mm] = xm
-      }
-      addEccAndInterleave(mm) {
-        const Hm = this.version,
-          Um = this.ecc;
-        if (mm.length !== nm(Hm, Um)) throw new RangeError("Invalid argument");
-        const dm = km[Um[0]][Hm],
-          xm = am[Um[0]][Hm],
-          Am = Math.floor(Cm(Hm) / 8),
-          Dm = dm - Am % dm,
-          Bm = Math.floor(Am / dm),
-          Pm = [],
-          Lm = function(mm) {
-            if (mm < 1 || mm > 255) throw new RangeError("Degree out of range");
-            const Hm = [];
-            for (let dm = 0; dm < mm - 1; dm++) Hm.push(0);
-            Hm.push(1);
-            let Um = 1;
-            for (let dm = 0; dm < mm; dm++) {
-              for (let mm = 0; mm < Hm.length; mm++) Hm[mm] = zm(Hm[mm], Um), mm + 1 < Hm.length && (Hm[mm] ^= Hm[mm + 1]);
-              Um = zm(Um, 2)
-            }
-            return Hm
-          }(xm);
-        for (let hm = 0, bm = 0; hm < dm; hm++) {
-          const Hm = mm.slice(bm, bm + Bm - xm + (hm < Dm ? 0 : 1));
-          bm += Hm.length;
-          const Um = om(Hm, Lm);
-          hm < Dm && Hm.push(0), Pm.push(Hm.concat(Um))
-        }
-        const Fm = [];
-        for (let hm = 0; hm < Pm[0].length; hm++) Pm.forEach(((mm, Hm) => {
-          (hm !== Bm - xm || Hm >= Dm) && Fm.push(mm[hm])
-        }));
-        return Fm
-      }
-      drawCodewords(mm) {
-        if (mm.length !== Math.floor(Cm(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Hm = 0;
-        for (let Um = this.size - 1; Um >= 1; Um -= 2) {
-          6 === Um && (Um = 5);
-          for (let dm = 0; dm < this.size; dm++)
-            for (let xm = 0; xm < 2; xm++) {
-              const Am = Um - xm,
-                Dm = 0 === (Um + 1 & 2) ? this.size - 1 - dm : dm;
-              !this.types[Dm][Am] && Hm < 8 * mm.length && (this.modules[Dm][Am] = Im(mm[Hm >>> 3], 7 - (7 & Hm)), Hm++)
-            }
-        }
-      }
-      applyMask(mm) {
-        if (mm < 0 || mm > 7) throw new RangeError("Mask value out of range");
-        for (let Hm = 0; Hm < this.size; Hm++)
-          for (let Um = 0; Um < this.size; Um++) {
-            let dm;
-            switch (mm) {
-              case 0:
-                dm = (Um + Hm) % 2 === 0;
-                break;
-              case 1:
-                dm = Hm % 2 === 0;
-                break;
-              case 2:
-                dm = Um % 3 === 0;
-                break;
-              case 3:
-                dm = (Um + Hm) % 3 === 0;
-                break;
-              case 4:
-                dm = (Math.floor(Um / 3) + Math.floor(Hm / 2)) % 2 === 0;
-                break;
-              case 5:
-                dm = Um * Hm % 2 + Um * Hm % 3 === 0;
-                break;
-              case 6:
-                dm = (Um * Hm % 2 + Um * Hm % 3) % 2 === 0;
-                break;
-              case 7:
-                dm = ((Um + Hm) % 2 + Um * Hm % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[Hm][Um] && dm && (this.modules[Hm][Um] = !this.modules[Hm][Um])
-          }
-      }
-      getPenaltyScore() {
-        let mm = 0;
-        for (let dm = 0; dm < this.size; dm++) {
-          let Hm = !1,
-            Um = 0;
-          const xm = [0, 0, 0, 0, 0, 0, 0];
-          for (let Am = 0; Am < this.size; Am++) this.modules[dm][Am] === Hm ? (Um++, 5 === Um ? mm += 3 : Um > 5 && mm++) : (this.finderPenaltyAddHistory(Um, xm), Hm || (mm += 40 * this.finderPenaltyCountPatterns(xm)), Hm = this.modules[dm][Am], Um = 1);
-          mm += 40 * this.finderPenaltyTerminateAndCount(Hm, Um, xm)
-        }
-        for (let dm = 0; dm < this.size; dm++) {
-          let Hm = !1,
-            Um = 0;
-          const xm = [0, 0, 0, 0, 0, 0, 0];
-          for (let Am = 0; Am < this.size; Am++) this.modules[Am][dm] === Hm ? (Um++, 5 === Um ? mm += 3 : Um > 5 && mm++) : (this.finderPenaltyAddHistory(Um, xm), Hm || (mm += 40 * this.finderPenaltyCountPatterns(xm)), Hm = this.modules[Am][dm], Um = 1);
-          mm += 40 * this.finderPenaltyTerminateAndCount(Hm, Um, xm)
-        }
-        for (let dm = 0; dm < this.size - 1; dm++)
-          for (let Hm = 0; Hm < this.size - 1; Hm++) {
-            const Um = this.modules[dm][Hm];
-            Um === this.modules[dm][Hm + 1] && Um === this.modules[dm + 1][Hm] && Um === this.modules[dm + 1][Hm + 1] && (mm += 3)
-          }
-        let Hm = 0;
-        for (const dm of this.modules) Hm = dm.reduce(((mm, Hm) => mm + (Hm ? 1 : 0)), Hm);
-        const Um = this.size * this.size;
-        return mm += 10 * (Math.ceil(Math.abs(20 * Hm - 10 * Um) / Um) - 1), mm
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
+    }
+    const Am = new Set;
+    const Zm = (0, Om.memo)((0, Om.forwardRef)((function(mm, xm) {
+      let {
+        onReady: Qm,
+        onDrawn: am,
+        onLateDrawn: Vm,
+        onSetupFailed: Zm,
+        owner: km = "other",
+        framing: om = "player",
+        forcedCosmetics: Sm,
+        tY: Tm,
+        emotePlaySeq: rm,
+        turntableFromYaw: dm = null,
+        openingTurn: sm = 0,
+        nametag: Gm,
+        loadingCover: fm = !0,
+        loadingOutfit: hm,
+        zoom: Um,
+        still: Nm = !1,
+        xx: wm = !1
+      } = mm;
+      const Im = (0, Om.useRef)(null),
         {
-          const mm = Math.floor(this.version / 7) + 2,
-            Hm = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * mm - 2)),
-            Um = [6];
-          for (let dm = this.size - 7; Um.length < mm; dm -= Hm) Um.splice(1, 0, dm);
-          return Um
-        }
-      }
-      finderPenaltyCountPatterns(mm) {
-        const Hm = mm[1],
-          Um = Hm > 0 && mm[2] === Hm && mm[3] === 3 * Hm && mm[4] === Hm && mm[5] === Hm;
-        return (Um && mm[0] >= 4 * Hm && mm[6] >= Hm ? 1 : 0) + (Um && mm[6] >= 4 * Hm && mm[0] >= Hm ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(mm, Hm, Um) {
-        return mm && (this.finderPenaltyAddHistory(Hm, Um), Hm = 0), Hm += this.size, this.finderPenaltyAddHistory(Hm, Um), this.finderPenaltyCountPatterns(Um)
-      }
-      finderPenaltyAddHistory(mm, Hm) {
-        0 === Hm[0] && (mm += this.size), Hm.pop(), Hm.unshift(mm)
-      }
-    }
-
-    function lm(mm, Hm, Um) {
-      if (Hm < 0 || Hm > 31 || mm >>> Hm !== 0) throw new RangeError("Value out of range");
-      for (let dm = Hm - 1; dm >= 0; dm--) Um.push(mm >>> dm & 1)
-    }
-
-    function Im(mm, Hm) {
-      return 0 !== (mm >>> Hm & 1)
-    }
-    class Nm {
-      constructor(mm, Hm, Um) {
-        if (this.mode = mm, this.numChars = Hm, this.bitData = Um, Hm < 0) throw new RangeError("Invalid argument");
-        this.bitData = Um.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const sm = [1, 10, 12, 14],
-      pm = [2, 9, 11, 13],
-      Mm = [4, 8, 16, 16];
-
-    function Km(mm, Hm) {
-      return mm[Math.floor((Hm + 7) / 17) + 1]
-    }
-
-    function Qm(mm) {
-      const Hm = [];
-      for (const Um of mm) lm(Um, 8, Hm);
-      return new Nm(Mm, mm.length, Hm)
-    }
-
-    function qm(mm) {
-      if (!Xm(mm)) throw new RangeError("String contains non-numeric characters");
-      const Hm = [];
-      for (let Um = 0; Um < mm.length;) {
-        const dm = Math.min(mm.length - Um, 3);
-        lm(Number.parseInt(mm.substring(Um, Um + dm), 10), 3 * dm + 1, Hm), Um += dm
-      }
-      return new Nm(sm, mm.length, Hm)
-    }
-
-    function cm(mm) {
-      if (!tm(mm)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Hm = [];
-      let Um;
-      for (Um = 0; Um + 2 <= mm.length; Um += 2) {
-        let dm = 45 * Fm.indexOf(mm.charAt(Um));
-        dm += Fm.indexOf(mm.charAt(Um + 1)), lm(dm, 11, Hm)
-      }
-      return Um < mm.length && lm(Fm.indexOf(mm.charAt(Um)), 6, Hm), new Nm(pm, mm.length, Hm)
-    }
-
-    function Xm(mm) {
-      return Pm.test(mm)
-    }
-
-    function tm(mm) {
-      return Lm.test(mm)
-    }
-
-    function jm(mm, Hm) {
-      let Um = 0;
-      for (const dm of mm) {
-        const mm = Km(dm.mode, Hm);
-        if (dm.numChars >= 1 << mm) return Number.POSITIVE_INFINITY;
-        Um += 4 + mm + dm.bitData.length
-      }
-      return Um
-    }
-
-    function Zm(mm) {
-      mm = encodeURI(mm);
-      const Hm = [];
-      for (let Um = 0; Um < mm.length; Um++) "%" !== mm.charAt(Um) ? Hm.push(mm.charCodeAt(Um)) : (Hm.push(Number.parseInt(mm.substring(Um + 1, Um + 3), 16)), Um += 2);
-      return Hm
-    }
-
-    function Cm(mm) {
-      if (mm < hm || mm > bm) throw new RangeError("Version number out of range");
-      let Hm = (16 * mm + 128) * mm + 64;
-      if (mm >= 2) {
-        const Um = Math.floor(mm / 7) + 2;
-        Hm -= (25 * Um - 10) * Um - 55, mm >= 7 && (Hm -= 36)
-      }
-      return Hm
-    }
-
-    function nm(mm, Hm) {
-      return Math.floor(Cm(mm) / 8) - am[Hm[0]][mm] * km[Hm[0]][mm]
-    }
-
-    function om(mm, Hm) {
-      const Um = Hm.map((mm => 0));
-      for (const dm of mm) {
-        const mm = dm ^ Um.shift();
-        Um.push(0), Hm.forEach(((Hm, dm) => Um[dm] ^= zm(Hm, mm)))
-      }
-      return Um
-    }
-
-    function zm(mm, Hm) {
-      if (mm >>> 8 !== 0 || Hm >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Um = 0;
-      for (let dm = 7; dm >= 0; dm--) Um = Um << 1 ^ 285 * (Um >>> 7), Um ^= (Hm >>> dm & 1) * mm;
-      return Um
-    }
-
-    function Jm(mm, Hm) {
-      const {
-        ecc: Um = "L",
-        boostEcc: Pm = !1,
-        minVersion: Lm = 1,
-        maxVersion: Fm = 40,
-        maskPattern: am = -1,
-        border: km = 1
-      } = Hm || {}, Im = "string" === typeof mm ? "" === (Nm = mm) ? [] : Xm(Nm) ? [qm(Nm)] : tm(Nm) ? [cm(Nm)] : [Qm(Zm(Nm))] : Array.isArray(mm) ? [Qm(mm)] : void 0;
-      var Nm;
-      if (!Im) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof mm);
-      const sm = function(mm, Hm) {
-          let Um, dm, Bm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Pm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Lm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Fm = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(hm <= Bm && Bm <= Pm && Pm <= bm) || Lm < -1 || Lm > 7) throw new RangeError("Invalid value");
-          for (Um = Bm;; Um++) {
-            const xm = 8 * nm(Um, Hm),
-              Am = jm(mm, Um);
-            if (Am <= xm) {
-              dm = Am;
-              break
+          width: Em,
+          height: Bm
+        } = (0, nm.d)(Im),
+        pm = wm && !(0, em.isMobile)() && "desktop" === (0, em.getPlatformType)() ? Fm.g : void 0,
+        lm = (0, Om.useRef)(null),
+        Mm = (0, Om.useRef)({}),
+        im = (0, Om.useRef)({}),
+        [Wm, jm] = (0, Om.useState)(0),
+        qm = (0, Om.useRef)(0),
+        zm = Wm > 0,
+        Lm = (0, Om.useRef)(Qm);
+      Lm.current = Qm;
+      const Cm = (0, Om.useRef)(am);
+      Cm.current = am;
+      const Rm = (0, Om.useRef)(Vm);
+      Rm.current = Vm;
+      const Hm = (0, Om.useRef)(Zm);
+      Hm.current = Zm;
+      const mx = (0, Om.useRef)(null),
+        xx = (0, Om.useRef)(!1),
+        Qx = (0, Om.useRef)(Gm);
+      Qx.current = Gm;
+      const ax = (0, Om.useRef)(sm),
+        Xx = (0, Om.useRef)(Um);
+      Xx.current = Um;
+      const Ox = (0, Om.useRef)(Um),
+        nx = (0, Om.useRef)(0),
+        gx = (0, Om.useRef)(!1),
+        [Yx, vx] = (0, Om.useState)(!0),
+        cx = (0, Om.useRef)(!0),
+        Kx = (0, Om.useCallback)((mm => {
+          cx.current = mm, vx(mm)
+        }), []),
+        yx = fm && Yx,
+        [ex, Fx] = (0, Om.useState)(yx),
+        [bx, Vx] = (0, Om.useState)(!1);
+      ex !== yx && (Fx(yx), Vx(!yx && fm));
+      const Dx = (0, Om.useCallback)((() => {
+          Vx(!1)
+        }), []),
+        [ux, Px] = (0, Om.useState)(),
+        tx = Object.keys(Mm.current).length > 0 ? Mm.current : null !== hm && void 0 !== hm ? hm : {},
+        Jx = null !== ux && void 0 !== ux ? ux : (0, um.w)(tx, Sm),
+        Ax = (0, Om.useRef)({
+          framing: om,
+          owner: km
+        }),
+        Zx = (0, Om.useCallback)((() => {
+          const mm = lm.current,
+            xm = Boolean(Cm.current) && !xx.current,
+            Qm = cx.current;
+          if (!mm || !xm && !Qm || !gx.current) return;
+          const am = {};
+          mx.current = am, queueMicrotask((() => {
+            if (mx.current !== am) return;
+            Qm && lm.current === mm && Px((0, um.w)(Mm.current, im.current));
+            const Xm = Promise.all(gm.n.map((xm => mm.untilDrawn(xm)))),
+              Om = Xm.then((() => function(mm) {
+                var xm;
+                const Qm = null === (xm = mm.untilShown) || void 0 === xm ? void 0 : xm.call(mm);
+                return Qm ? new Promise((mm => {
+                  const xm = setTimeout(mm, 1e4);
+                  Qm.finally((() => {
+                    clearTimeout(xm), mm()
+                  }))
+                })) : Promise.resolve()
+              }(mm))).then((() => {
+                var xm;
+                return !(null !== (xm = mm.cantDraw) && void 0 !== xm && xm.call(mm))
+              }), (xm => (console.error("Failed to draw the character preview", xm), lm.current === mm && mx.current === am && mm.isReady() && Jm("draw", xm, Ax.current), !1))),
+              nm = new Promise((mm => {
+                setTimeout((() => {
+                  mm("capped")
+                }), 1e4)
+              })),
+              Ym = Xm.then((() => "ended"), (() => "ended"));
+            Promise.race([Ym, nm]).then((mm => "capped" === mm ? mm : Om)).then((Xm => {
+              if (lm.current !== mm || mx.current !== am) return;
+              Qm && cx.current && Kx(!1);
+              const nm = Cm.current;
+              xm && !xx.current && nm && (xx.current = !0, "capped" === Xm ? function(mm, xm, Qm, am, Xm) {
+                Am.has(Qm.owner) || (Am.add(Qm.owner), Jm("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Qm, (() => {
+                  var xm;
+                  return {
+                    ...null === (xm = mm.drawWaitState) || void 0 === xm ? void 0 : xm.call(mm),
+                    ...(0, Pm.deviceLogFields)()
+                  }
+                }))), am(!1), xm.then((mm => {
+                  mm && Xm()
+                }))
+              }(mm, Om, Ax.current, nm, (() => {
+                var xm;
+                lm.current === mm && mx.current === am && mm.isReady() && (null === (xm = Rm.current) || void 0 === xm || xm.call(Rm))
+              })) : nm(Xm))
+            }))
+          }))
+        }), [Kx]);
+      return (0, Om.useImperativeHandle)(xm, (() => {
+        const mm = (mm, xm) => {
+          var Qm;
+          (Mm.current[mm] = xm, null !== Sm && void 0 !== Sm && Sm[mm]) || (null === (Qm = lm.current) || void 0 === Qm || Qm.setCosmetic(mm, xm), Zx())
+        };
+        return {
+          updateCosmetic: mm,
+          setAllCosmetics(xm) {
+            for (const am of gm.n) {
+              var Qm;
+              mm(am, null !== (Qm = xm[am]) && void 0 !== Qm ? Qm : (0, Ym.b)(am))
             }
-            if (Um >= Pm) throw new RangeError("Data too long")
+          },
+          isReady() {
+            var mm, xm;
+            return null !== (mm = null === (xm = lm.current) || void 0 === xm ? void 0 : xm.isReady()) && void 0 !== mm && mm
+          },
+          resetCamera() {
+            var mm;
+            null === (mm = lm.current) || void 0 === mm || mm.resetCamera()
+          },
+          setOrbit(mm) {
+            var xm;
+            null === (xm = lm.current) || void 0 === xm || xm.setOrbit(mm)
+          },
+          turnCamera(mm) {
+            var xm;
+            const Qm = cm.c[om];
+            null === (xm = lm.current) || void 0 === xm || xm.setOrbit({
+              ...Qm,
+              yaw: Qm.yaw + mm
+            })
+          },
+          async ensureReadyForCapture(mm) {
+            var xm;
+            await (null === (xm = lm.current) || void 0 === xm ? void 0 : xm.untilDrawn(mm))
+          },
+          getDevTools() {
+            var mm;
+            return null !== (mm = lm.current) && void 0 !== mm && mm.isReady() ? lm.current.dev : null
+          },
+          hideNametag() {
+            var mm;
+            return nx.current++, null === (mm = lm.current) || void 0 === mm || mm.setNametag(null), () => {
+              var mm, xm;
+              (nx.current--, 0 === nx.current) && (null === (mm = lm.current) || void 0 === mm || mm.setNametag(null !== (xm = Qx.current) && void 0 !== xm ? xm : null))
+            }
           }
-          for (const hm of [xm, Am, Dm]) Fm && dm <= 8 * nm(Um, hm) && (Hm = hm);
-          const am = [];
-          for (const xm of mm) {
-            lm(xm.mode[0], 4, am), lm(xm.numChars, Km(xm.mode, Um), am);
-            for (const mm of xm.getData()) am.push(mm)
+        }
+      }), [Sm, om, Zx]), (0, Om.useEffect)((() => {
+        const mm = ym.d.register(km);
+        let xm = !0;
+        return (() => {
+          const mm = Km.f.openCharacter(Im.current, om);
+          lm.current = mm, im.current = {}, jm(0), mm.ready.then((() => {
+            if (xm && lm.current === mm) {
+              if (qm.current++, jm(qm.current), Ox.current = Xx.current, void 0 !== Xx.current && mm.setZoom(Xx.current), 0 !== ax.current) {
+                const xm = cm.c[om];
+                mm.setOrbit({
+                  ...xm,
+                  yaw: xm.yaw + ax.current
+                })
+              }
+              Lm.current()
+            }
+          })).catch((Qm => {
+            var am;
+            (console.error("Failed to set up the character preview", Qm), xm && lm.current === mm) && (Kx(!1), Jm("setup", Qm, Ax.current), null === (am = Hm.current) || void 0 === am || am.call(Hm))
+          }))
+        })(), () => {
+          xm = !1, mm();
+          lm.current.close(), lm.current = null
+        }
+      }), []), (0, Om.useEffect)((() => {
+        lm.current.setStill(Nm)
+      }), [Nm]), (0, Om.useEffect)((() => {
+        Em <= 0 || Bm <= 0 || lm.current.resize(Em, Bm, pm)
+      }), [Em, Bm, pm]), (0, Om.useEffect)((() => {
+        if (!zm || Ox.current === Um) return;
+        Ox.current = Um;
+        const mm = lm.current;
+        void 0 === Um ? (mm.resetCamera(), mm.setOrbit(cm.c[om])) : mm.setZoom(Um)
+      }), [Um, zm, om]), (0, Om.useEffect)((() => {
+        if (0 === Wm) return;
+        const mm = im.current;
+        for (const xm of gm.n) {
+          const Qm = null === Sm || void 0 === Sm ? void 0 : Sm[xm],
+            am = mm[xm];
+          Qm && Qm !== am ? lm.current.setCosmetic(xm, Qm) : !Qm && am && Mm.current[xm] && lm.current.setCosmetic(xm, Mm.current[xm])
+        }
+        im.current = {
+          ...Sm
+        }, gx.current = !0, Zx()
+      }), [Sm, Wm, Zx]), (0, Om.useEffect)((() => {
+        zm && lm.current.playEmote(null !== Tm && void 0 !== Tm ? Tm : null)
+      }), [Tm, rm, zm]), (0, Om.useEffect)((() => {
+        zm && lm.current.showScene(wm)
+      }), [wm, zm]), (0, Om.useEffect)((() => {
+        zm && 0 === nx.current && lm.current.setNametag(null !== Gm && void 0 !== Gm ? Gm : null)
+      }), [Gm, zm]), (0, Om.useEffect)((() => {
+        if (!bx) return;
+        const mm = window.setTimeout(Dx, 500);
+        return () => {
+          window.clearTimeout(mm)
+        }
+      }), [bx, Dx]), (0, Om.useEffect)((() => {
+        if (!zm || null === dm || yx) return;
+        const mm = lm.current,
+          {
+            pitch: xm,
+            radius: Qm
+          } = cm.c[om];
+        if (mm.setOrbit({
+            yaw: (0, um.p)(dm),
+            pitch: xm,
+            radius: Qm
+          }), (0, bm.d)()) return () => {
+          lm.current === mm && mm.resetCamera()
+        };
+        const am = performance.now();
+        let Xm = 0;
+        const Om = nm => {
+          lm.current === mm && (mm.setOrbit({
+            yaw: dm + (nm - am) / 6e3 * 2 * Math.PI,
+            pitch: xm,
+            radius: Qm
+          }), Xm = requestAnimationFrame(Om))
+        };
+        return Xm = requestAnimationFrame(Om), () => {
+          cancelAnimationFrame(Xm), lm.current === mm && mm.resetCamera()
+        }
+      }), [zm, dm, yx]), (0, tm.jsx)("div", {
+        className: Xm()("CharCustomisationPreview", {
+          CharCustomisationPreviewLoading: yx
+        }),
+        ref: Im,
+        children: (yx || bx) && (0, tm.jsx)(Dm.f, {
+          framing: om,
+          xx: wm,
+          turntableFromYaw: dm,
+          openingTurn: ax.current,
+          zoom: Um,
+          outfit: Jx,
+          leaving: !yx,
+          onGone: Dx
+        })
+      })
+    })))
+  },
+  39396: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      deviceLogFields: () => nm
+    });
+    var am = Qm(3256),
+      Xm = Qm(941);
+
+    function Om(mm) {
+      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? String(mm) : "unknown"
+    }
+
+    function nm() {
+      var mm;
+      return {
+        gpu: null !== (mm = (0, Xm.C)()) && void 0 !== mm ? mm : "unknown",
+        deviceMemory: Om((0, am.y)()),
+        cores: Om(navigator.hardwareConcurrency)
+      }
+    }
+  },
+  39837: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      i: () => cm
+    });
+    var am = Qm(2059),
+      Xm = Qm(3804);
+
+    function Om(mm) {
+      var xm;
+      return {
+        ...Xm.c.store,
+        yaw: Xm.c.store.yaw + (null !== (xm = am.d[mm].previewYaw) && void 0 !== xm ? xm : 0)
+      }
+    }
+
+    function nm(mm, xm) {
+      mm instanceof Promise ? mm.then(xm).catch((mm => {
+        console.error("Couldn't open the preview", mm)
+      })) : xm(mm)
+    }
+    class gm {
+      constructor(mm) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, nm(mm, (mm => {
+          this.closed ? mm.close() : (this.opened = mm, null !== this.size && mm.resize(this.size.width, this.size.height), null !== this.view && mm.show(this.view))
+        }))
+      }
+      show(mm) {
+        var xm;
+        this.view = mm, null === (xm = this.opened) || void 0 === xm || xm.show(mm)
+      }
+      resize(mm, xm) {
+        var Qm;
+        this.size = {
+          width: mm,
+          height: xm
+        }, null === (Qm = this.opened) || void 0 === Qm || Qm.resize(mm, xm)
+      }
+      close() {
+        var mm;
+        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+      }
+    }
+    class Ym {
+      constructor(mm) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(mm).then((mm => mm.ready)), nm(mm, (mm => {
+          if (this.closed) mm.close();
+          else {
+            this.opened = mm, null !== this.size && mm.resize(...this.size);
+            for (const [xm, Qm] of this.cosmetics) mm.setCosmetic(xm, Qm);
+            null !== this.armour && mm.setArmour(this.armour), this.still && mm.setStill(!0), this.sceneShown && mm.showScene(!0), this.parked && mm.setParked(!0)
           }
-          const km = 8 * nm(Um, Hm);
-          lm(0, Math.min(4, km - am.length), am), lm(0, (8 - am.length % 8) % 8, am);
-          for (let xm = 236; am.length < km; xm ^= 253) lm(xm, 8, am);
-          const Im = Array.from({
-            length: Math.ceil(am.length / 8)
-          }, (() => 0));
-          return am.forEach(((mm, Hm) => Im[Hm >>> 3] |= mm << 7 - (7 & Hm))), new Rm(Um, Hm, Im, Lm)
-        }(Im, Bm[Um], Lm, Fm, am, Pm),
-        pm = function(mm) {
-          let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Hm) return mm;
-          const {
-            size: Um
-          } = mm, xm = Um + 2 * Hm;
-          mm.size = xm, mm.data.forEach((mm => {
-            for (let Um = 0; Um < Hm; Um++) mm.unshift(!1), mm.push(!1)
-          }));
-          for (let dm = 0; dm < Hm; dm++) mm.data.unshift(Array.from({
-            length: xm
-          }, (mm => !1))), mm.data.push(Array.from({
-            length: xm
-          }, (mm => !1)));
-          const Am = dm.Border;
-          mm.types.forEach((mm => {
-            for (let Um = 0; Um < Hm; Um++) mm.unshift(Am), mm.push(Am)
-          }));
-          for (let dm = 0; dm < Hm; dm++) mm.types.unshift(Array.from({
-            length: xm
-          }, (mm => Am))), mm.types.push(Array.from({
-            length: xm
-          }, (mm => Am)));
-          return mm
-        }({
-          version: sm.version,
-          maskPattern: sm.mask,
-          size: sm.size,
-          data: sm.modules,
-          types: sm.types
-        }, km);
-      return Hm?.invert && (pm.data = pm.data.map((mm => mm.map((mm => !mm))))), Hm?.onEncoded?.(pm), pm
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var mm, xm;
+        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.isReady()) && void 0 !== mm && mm
+      }
+      setCosmetic(mm, xm) {
+        var Qm;
+        this.cosmetics.set(mm, xm), null === (Qm = this.opened) || void 0 === Qm || Qm.setCosmetic(mm, xm)
+      }
+      setNametag(mm) {
+        var xm;
+        null === (xm = this.opened) || void 0 === xm || xm.setNametag(mm)
+      }
+      playEmote(mm) {
+        var xm;
+        null === (xm = this.opened) || void 0 === xm || xm.playEmote(mm)
+      }
+      setArmour(mm) {
+        var xm;
+        this.armour = mm, null === (xm = this.opened) || void 0 === xm || xm.setArmour(mm)
+      }
+      showScene(mm) {
+        var xm;
+        this.sceneShown = mm, null === (xm = this.opened) || void 0 === xm || xm.showScene(mm)
+      }
+      setParked(mm) {
+        var xm;
+        this.parked = mm, null === (xm = this.opened) || void 0 === xm || xm.setParked(mm)
+      }
+      setStill(mm) {
+        var xm;
+        this.still = mm, null === (xm = this.opened) || void 0 === xm || xm.setStill(mm)
+      }
+      setOrbit(mm) {
+        var xm;
+        null === (xm = this.opened) || void 0 === xm || xm.setOrbit(mm)
+      }
+      resetCamera() {
+        var mm;
+        null === (mm = this.opened) || void 0 === mm || mm.resetCamera()
+      }
+      setZoom(mm) {
+        var xm;
+        null === (xm = this.opened) || void 0 === xm || xm.setZoom(mm)
+      }
+      async untilDrawn(mm) {
+        var xm;
+        await this.ready, await (null === (xm = this.opened) || void 0 === xm ? void 0 : xm.untilDrawn(mm))
+      }
+      async untilShown() {
+        var mm, xm;
+        await this.ready, await (null === (mm = this.opened) || void 0 === mm || null === (xm = mm.untilShown) || void 0 === xm ? void 0 : xm.call(mm))
+      }
+      lastShown() {
+        var mm, xm;
+        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.lastShown()) && void 0 !== mm ? mm : null
+      }
+      drawWaitState() {
+        var mm, xm, Qm;
+        return null === this.opened ? {
+          opened: "false"
+        } : null !== (mm = null === (xm = (Qm = this.opened).drawWaitState) || void 0 === xm ? void 0 : xm.call(Qm)) && void 0 !== mm ? mm : {}
+      }
+      cantDraw() {
+        var mm, xm, Qm;
+        return null !== (mm = null === (xm = this.opened) || void 0 === xm || null === (Qm = xm.cantDraw) || void 0 === Qm ? void 0 : Qm.call(xm)) && void 0 !== mm && mm
+      }
+      resize() {
+        for (var mm, xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
+        this.size = Qm, null === (mm = this.opened) || void 0 === mm || mm.resize(...Qm)
+      }
+      close() {
+        var mm;
+        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+      }
+    }
+    const cm = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(mm) {
+        this.host = mm
+      }
+      setDefaultHost(mm) {
+        this.makeDefault = mm
+      }
+      hostNow() {
+        return this.current()
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(mm) {
+        return new gm(this.current().openMob(mm))
+      }
+      openPet(mm) {
+        return new gm(this.current().openPet(mm))
+      }
+      openMobLineup(mm) {
+        return new gm(this.current().openMobLineup(mm))
+      }
+      client() {
+        return this.current().client
+      }
+      openCharacter(mm, xm) {
+        return new Ym(this.current().openCharacter(mm, xm))
+      }
+    }
+  },
+  39832: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => am.e,
+      d: () => Om,
+      f: () => am.i
+    });
+    var am = Qm(39837);
+    class Xm {
+      constructor() {
+        this.client = "wasm"
+      }
+      open(mm) {
+        return Qm.e(235).then((() => Qm(13729))).then((mm => mm.loadWasmPreviews())).then((() => {
+          const xm = am.i.hostNow();
+          if (xm === this) throw new Error("the wasm client's previews set no host");
+          return mm(xm)
+        }))
+      }
+      openMob(mm) {
+        return this.open((xm => xm.openMob(mm)))
+      }
+      openPet(mm) {
+        return this.open((xm => xm.openPet(mm)))
+      }
+      openMobLineup(mm) {
+        return this.open((xm => xm.openMobLineup(mm)))
+      }
+      openCharacter(mm, xm) {
+        return this.open((Qm => Qm.openCharacter(mm, xm)))
+      }
+    }
+
+    function Om(mm) {
+      return am.i.openMobLineup(mm)
+    }
+    am.i.setDefaultHost((() => new Xm))
+  },
+  41964: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => am,
+      g: () => Xm,
+      i: () => nm
+    });
+    const am = 4e5,
+      Xm = 16e5,
+      Om = 2;
+
+    function nm(mm, xm, Qm) {
+      let [Xm, nm] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [mm, xm], gm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : am, Ym = Math.min(Number.isFinite(Qm) && Qm > 0 ? Qm : 1, Om);
+      const cm = Math.max(0, Xm, mm) * Math.max(0, nm, xm) * Ym * Ym;
+      return cm > gm && (Ym *= Math.sqrt(gm / cm)), [Math.max(1, Math.floor(Math.max(0, mm) * Ym)), Math.max(1, Math.floor(Math.max(0, xm) * Ym))]
     }
   }
 };

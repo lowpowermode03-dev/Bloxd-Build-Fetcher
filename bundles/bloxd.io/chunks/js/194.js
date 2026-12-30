@@ -1,86 +1,63 @@
 export const id = 194;
-export const ids = [193, 194, 712];
+export const ids = [194];
 export const modules = {
-  10997: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => xm
+  10979: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      WorldCodeAiChatGptNotice: () => Fm,
+      WorldCodeAiDeepSeekNotice: () => em,
+      WorldCodeAiMistralNotice: () => ym,
+      c: () => nm,
+      d: () => Km,
+      g: () => cm,
+      j: () => Ym,
+      k: () => gm
     });
-    var dm = Um(1361);
+    var am = Qm(1469),
+      Xm = Qm(10986),
+      Om = Qm(1375);
+    const nm = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      gm = "https://openai.com/policies/terms-of-use/",
+      Ym = "https://openai.com/policies/privacy-policy/",
+      cm = "https://openai.com/enterprise-privacy/",
+      Km = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function xm(mm) {
-      let {
-        href: Hm,
-        children: Um
-      } = mm;
-      return (0, dm.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: Hm,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [Um, " ", (0, dm.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
-    }
-  },
-  10992: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      WorldCodeAiChatGptNotice: () => am,
-      WorldCodeAiDeepSeekNotice: () => bm,
-      WorldCodeAiMistralNotice: () => hm,
-      b: () => Dm,
-      e: () => Fm,
-      f: () => Lm,
-      j: () => Pm,
-      m: () => Bm
-    });
-    var dm = Um(1471),
-      xm = Um(10997),
-      Am = Um(1361);
-    const Dm = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Bm = "https://openai.com/policies/terms-of-use/",
-      Pm = "https://openai.com/policies/privacy-policy/",
-      Lm = "https://openai.com/enterprise-privacy/",
-      Fm = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function hm() {
+    function ym() {
       const {
         t: mm
-      } = (0, dm.I)();
-      return (0, Am.jsxs)(Am.Fragment, {
-        children: [mm("aiHelperSafetyCheck:notice"), " ", (0, Am.jsx)(xm.d, {
-          href: Lm,
+      } = (0, am.A)();
+      return (0, Om.jsxs)(Om.Fragment, {
+        children: [mm("aiHelperSafetyCheck:notice"), " ", (0, Om.jsx)(Xm.e, {
+          href: cm,
           children: mm("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, Am.jsx)(xm.d, {
-          href: Fm,
+        }), " ", (0, Om.jsx)(Xm.e, {
+          href: Km,
           children: mm("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function bm() {
+    function em() {
       const {
         t: mm
-      } = (0, dm.I)();
-      return (0, Am.jsxs)(Am.Fragment, {
-        children: [mm("superBotXd:deepSeekNotice"), " ", (0, Am.jsx)(xm.d, {
-          href: Dm,
+      } = (0, am.A)();
+      return (0, Om.jsxs)(Om.Fragment, {
+        children: [mm("superBotXd:deepSeekNotice"), " ", (0, Om.jsx)(Xm.e, {
+          href: nm,
           children: mm("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function am() {
+    function Fm() {
       const {
         t: mm
-      } = (0, dm.I)();
-      return (0, Am.jsxs)(Am.Fragment, {
-        children: [mm("aiHelperChatGpt:notice"), " ", (0, Am.jsx)(xm.d, {
-          href: Bm,
+      } = (0, am.A)();
+      return (0, Om.jsxs)(Om.Fragment, {
+        children: [mm("aiHelperChatGpt:notice"), " ", (0, Om.jsx)(Xm.e, {
+          href: gm,
           children: mm("aiHelperChatGpt:terms")
-        }), " ", (0, Am.jsx)(xm.d, {
-          href: Pm,
+        }), " ", (0, Om.jsx)(Xm.e, {
+          href: Ym,
           children: mm("aiHelperChatGpt:privacyPolicy")
         })]
       })

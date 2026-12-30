@@ -1,110 +1,89 @@
 export const id = 372;
 export const ids = [372];
 export const modules = {
-  55766: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      ensureLocalBloxdTypes: () => Im
+  55457: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      handleLobbyPromoMessage: () => Pm
     });
-    var dm = Um(8532),
-      xm = Um(55447),
-      Am = Um(55441),
-      Dm = Um(43302),
-      Bm = Um(43312),
-      Pm = Um(43327);
-    const Lm = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
+    var am = Qm(1567),
+      Xm = Qm(42914),
+      Om = Qm(941),
+      nm = Qm(2798),
+      gm = Qm(2695),
+      Ym = Qm(1700),
+      cm = Qm(1753),
+      Km = Qm(5653),
+      ym = Qm(798);
+    let em = null;
 
-    function Fm(mm) {
-      return mm.replace(/^\//, "")
+    function Fm() {
+      var mm;
+      null === (mm = em) || void 0 === mm || mm(), em = null
     }
+    const bm = 6e5,
+      Vm = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function hm(mm) {
-      return Fm((0, Bm.x)(mm.name, "")).replace(/\/$/, "")
-    }
-
-    function bm(mm) {
-      return mm.typesVfsPath.slice(mm.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function am(mm) {
-      return JSON.stringify({
-        name: mm.specifier,
-        types: bm(mm)
-      }, null, "\t") + "\n"
-    }
-    async function km(mm) {
-      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const Um = [];
-      for await (const [dm, xm] of mm.entries()) {
-        const mm = Hm ? `${Hm}/${dm}` : dm;
-        "directory" !== xm.kind ? Um.push(mm) : Um.push(...await km(xm, mm))
-      }
-      return Um
-    }
-    async function Rm(mm, Hm, Um) {
-      const dm = hm(Hm),
-        xm = await (0, Pm.p)(mm, dm);
-      if (!xm) return;
-      const Am = new Set([bm(Hm), "package.json"]);
-      if (Um)
-        for (const Pm of Object.keys(Hm.files)) Am.add(Pm);
-      const Dm = await km(xm),
-        Bm = new Set;
-      for (const hm of Dm) {
-        if (Am.has(hm)) continue;
-        await (0, Pm.G)(mm, `${dm}/${hm}`);
-        const Hm = hm.split("/");
-        for (let mm = 1; mm < Hm.length; mm++) Bm.add(Hm.slice(0, mm).join("/"))
-      }
-      const Lm = [...Bm].sort(((mm, Hm) => Hm.split("/").length - mm.split("/").length));
-      for (const hm of Lm) try {
-        await (0, Pm.G)(mm, `${dm}/${hm}`)
-      } catch (Fm) {
-        if (Fm instanceof DOMException && "InvalidModificationError" === Fm.name) continue;
-        throw Fm
-      }
-    }
-
-    function lm(mm) {
-      const Hm = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
-      };
-      for (const dm of Object.values(Dm.g)) Hm[dm.specifier] = [`.${dm.typesVfsPath}`];
-      const Um = [];
-      for (const dm of mm)
-        for (const mm of Object.keys(dm.files)) Um.push(Fm((0, Bm.x)(dm.name, mm)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: Hm
-        },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...Um]
-      }, null, "\t") + "\n"
-    }
-    async function Im(mm) {
-      let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const Um = new Set(Hm.map((mm => mm.name))),
-        bm = Object.values(Dm.g).flatMap((Hm => {
-          const dm = Fm(Hm.typesVfsPath),
-            xm = `${hm(Hm)}/package.json`;
-          return [...Um.has(Hm.name) ? Object.entries(Hm.files).map((Um => {
-            let [dm, xm] = Um;
-            return (0, Pm.N)(mm, Fm((0, Bm.x)(Hm.name, dm)), xm)
-          })) : [], (0, Pm.N)(mm, dm, Hm.types), (0, Pm.N)(mm, xm, am(Hm))]
+    function Dm(mm) {
+      if (null === (0, Xm.i)(mm)) return;
+      const xm = function() {
+        Fm();
+        let mm = !1,
+          xm = null;
+        const {
+          websocketUrl: Qm,
+          lobbyName: am
+        } = gm.gameBridge.latest("connectedGame"), Xm = gm.gameBridge.subscribe("connectedGame", (mm => {
+          mm.websocketUrl === Qm && mm.lobbyName === am || Om()
         }));
-      await Promise.all([(0, Pm.N)(mm, "node_modules/@bloxd/index.d.ts", dm.default), (0, Pm.N)(mm, "node_modules/@bloxd/globals.d.ts", Am.d), (0, Pm.N)(mm, "node_modules/@bloxd/lib.d.ts", xm.e), (0, Pm.N)(mm, "node_modules/@bloxd/package.json", Lm), (0, Pm.N)(mm, "tsconfig.json", lm(Hm)), ...bm]), await Promise.all(Object.values(Dm.g).map((Hm => Rm(mm, Hm, Um.has(Hm.name)))))
+
+        function Om() {
+          var Qm;
+          mm = !0, null === (Qm = xm) || void 0 === Qm || Qm(), Xm()
+        }
+        return em = Om, () => {
+          if (mm) return;
+          (0, ym.n)("lobby_promo_v1"), (0, Km.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+          const Qm = performance.now();
+          xm = (0, cm.t)((mm => {
+            let {
+              fps: xm,
+              startMs: am
+            } = mm;
+            am >= Qm && (Om(), (0, Km.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", xm.toFixed(1)))
+          }))
+        }
+      }();
+      (0, Ym.t)(am.T, {
+        maxAgeMs: bm
+      }).catch((() => null)).then((mm => {
+        if (null === mm) return;
+        const Qm = (0, Om.y)(),
+          am = null !== Qm && Vm.has(Qm),
+          Xm = mm && (0, nm.purchasesAllowed)() && !am;
+        gm.gameBridge.send("setLobbyPromoShown", Xm && "display" === ym.e.lobby_promo_v1), Xm && xm()
+      }))
+    }
+    let um = !1;
+
+    function Pm(mm, xm) {
+      mm === Xm.d ? Dm(xm) : mm === Xm.g ? function(mm) {
+        const xm = (0, Xm.i)(mm);
+        null !== xm && (um = !0, Qm.e(270).then((() => Qm(66542))).then((mm => {
+          let {
+            openLobbyPromoPopup: Qm
+          } = mm;
+          Qm(xm.pack)
+        })).catch((mm => {
+          console.error("Lobby promo popup failed to load", mm)
+        })))
+      }(xm) : mm === Xm.c && (Fm(), um && Qm.e(270).then((() => Qm(66542))).then((mm => {
+        let {
+          closeLobbyPromoPopup: xm
+        } = mm;
+        xm()
+      })).catch((mm => {
+        console.error("Lobby promo popup failed to load", mm)
+      })))
     }
   }
 };

@@ -1,331 +1,253 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  42804: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh,
-      f: () => th,
-      g: () => nh,
-      j: () => vh,
-      n: () => oh,
-      p: () => Hh,
-      t: () => Oh,
-      u: () => Th
+  14153: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      openRankBenefitPopup: () => Nm
     });
-    var xh = Bh(7411);
-    let Vh = !1;
-    const kh = new Set;
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(54),
+      nm = Qm(414),
+      gm = Qm(2062),
+      Ym = Qm(4953),
+      cm = Qm(5591),
+      Km = Qm(1969),
+      ym = Qm(2798),
+      em = Qm(5811),
+      Fm = Qm(1469),
+      bm = Qm(1805),
+      Vm = Qm(1807),
+      Dm = Qm(4998),
+      um = Qm(1934),
+      Pm = Qm(1394),
+      tm = Qm(6151),
+      Jm = Qm(6077),
+      Am = Qm(2791),
+      Zm = Qm(2895),
+      km = Qm(4841),
+      om = Qm(5799),
+      Sm = Qm(14155),
+      Tm = Qm(14159),
+      rm = Qm(2724),
+      dm = Qm(3898);
+    let sm = null;
+    var Gm = Qm(1375);
+    let fm = null;
+    const hm = 4;
 
-    function Oh(hh) {
-      if (hh !== Vh) {
-        Vh = hh;
-        for (const hh of kh) hh()
-      }
-    }
-
-    function vh(hh) {
-      return kh.add(hh), () => {
-        kh.delete(hh)
-      }
-    }
-
-    function Zh() {
-      return Vh
-    }
-    const Rh = new Set;
-
-    function nh() {
-      for (const hh of Rh) hh()
-    }
-
-    function oh(hh) {
-      return Rh.add(hh), () => {
-        Rh.delete(hh)
-      }
-    }
-    let Wh = null;
-
-    function Th(hh) {
-      Wh = hh
-    }
-
-    function Hh() {
-      null !== Wh ? Wh() : console.warn("Chat button tapped with no chat box mounted")
-    }
-
-    function th() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Vh || (0, xh.j)(hh)
-    }
-  },
-  42746: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Vh,
-      d: () => kh
-    });
-    let xh = [];
-
-    function Vh(hh) {
-      xh.push(hh)
-    }
-
-    function kh() {
-      for (let bh = 0; bh < xh.length; bh++) try {
-        xh[bh]()
-      } catch (hh) {
-        console.error("Error in a game reset callback:", hh)
-      }
-      xh = []
-    }
-  },
-  42950: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => mh,
-      e: () => Kh,
-      i: () => fh,
-      j: () => Xh
-    });
-    var xh = Bh(42957),
-      Vh = Bh(42960);
-    const kh = "Plugin|SeasonPass|RewardsCredited",
-      Oh = 40;
-    const vh = "Plugin|CreatorPurchases";
-    var Zh = Bh(14198),
-      Rh = Bh(42963),
-      nh = Bh(5060),
-      oh = Bh(2639),
-      Wh = Bh(1748),
-      Th = Bh(42746),
-      Hh = Bh(23);
-    let th = null;
-
-    function fh(hh) {
-      th = hh
-    }
-
-    function Xh() {
-      const hh = th;
-      return th = null, hh
-    }
-
-    function Kh(hh) {
-      return "refetchCode" === hh || hh === xh.f || hh === xh.e || "devDownloadJson" === hh || hh.startsWith("Plugin")
-    }
-
-    function mh(hh, bh) {
-      if ("refetchCode" !== hh)
-        if (hh !== xh.f)
-          if (hh !== xh.e)
-            if ("Plugin|WorldBuilder|WorldLinked" !== hh)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== hh)
-                if (hh !== Vh.d && hh !== Vh.e && hh !== Vh.b)
-                  if (hh !== Rh.f)
-                    if (hh !== kh) {
-                      if (hh === vh) {
-                        if (null === (0, Wh.c)().websocketUrl) return;
-                        let xh = !1;
-                        return (0, Th.b)((() => {
-                          xh = !0
-                        })), void Promise.all([Bh.e(104), Bh.e(103), Bh.e(105), Bh.e(101), Bh.e(176)]).then((() => Bh(55619))).then((hh => {
-                          let {
-                            onCreatorPurchaseGameMessage: Bh
-                          } = hh;
-                          xh || Bh(bh)
-                        })).catch((Bh => {
-                          console.error(`Game message ${hh} failed`, Bh);
-                          const Vh = bh;
-                          xh || "prompt" !== Vh.cpMsg || oh.gameBridge.send("answerCreatorPurchase", {
-                            Sv: Vh.cpPromptId,
-                            accepted: !1,
-                            av: 0
-                          })
-                        }))
-                      }
-                      if (hh !== Zh.i) Promise.all([Bh.e(155), Bh.e(148), Bh.e(146)]).then((() => Bh(55627))).then((Bh => {
-                        let {
-                          runClientGameMessage: xh
-                        } = Bh;
-                        xh(hh, bh)
-                      })).catch((bh => {
-                        console.error(`Game message ${hh} failed`, bh)
-                      }));
-                      else {
-                        const xh = (0, Zh.e)(bh);
-                        if (null === xh) return;
-                        Bh.e(267).then((() => Bh(14192))).then((hh => {
-                          let {
-                            openRankBenefitPopup: bh
-                          } = hh;
-                          bh(xh)
-                        })).catch((bh => {
-                          console.error(`Game message ${hh} failed`, bh)
-                        }))
-                      }
-                    } else {
-                      const xh = function(hh) {
-                        if (!Array.isArray(hh)) return null;
-                        const bh = hh.filter((hh => "string" === typeof(null === hh || void 0 === hh ? void 0 : hh.name) && "number" === typeof(null === hh || void 0 === hh ? void 0 : hh.amount))).slice(0, Oh).map((hh => {
-                          let {
-                            name: bh,
-                            amount: Bh
-                          } = hh;
-                          return {
-                            name: bh,
-                            amount: Bh
-                          }
-                        }));
-                        return bh.length > 0 ? bh : null
-                      }(bh);
-                      if (null === xh) return;
-                      Bh.e(371).then((() => Bh(55612))).then((hh => {
-                        let {
-                          openSeasonPassRewardsCreditedPopup: bh
-                        } = hh;
-                        bh(xh)
-                      })).catch((bh => {
-                        console.error(`Game message ${hh} failed`, bh)
-                      }))
-                    }
-      else(0, nh.c)() && Promise.all([Bh.e(319), Bh.e(314), Bh.e(296)]).then((() => Bh(44890))).then((hh => {
-        let {
-          achievementClientState: Bh
-        } = hh;
-        Bh.applyServerMessage(bh)
-      })).catch((hh => {
-        console.error("Achievements message failed", hh)
-      }));
-      else Bh.e(370).then((() => Bh(55607))).then((Bh => {
-        let {
-          handleLobbyPromoMessage: xh
-        } = Bh;
-        xh(hh, bh)
-      })).catch((bh => {
-        console.error(`Game message ${hh} failed`, bh)
-      }));
-      else Hh.i.OW("showPetUi", bh);
-      else Hh.i.OW("WorldLinkedSchematic", bh);
-      else Hh.i.OW("codeBlockRun", bh);
-      else Hh.i.OW("worldCodeCallbackActivity", bh);
-      else Hh.i.OW("refetchCode")
-    }
-  },
-  42960: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh,
-      d: () => Vh,
-      e: () => kh,
-      g: () => vh,
-      i: () => Zh
-    });
-    var xh = Bh(747);
-    const Vh = "Plugin|LobbyPromo|Offer",
-      kh = "Plugin|LobbyPromo|Open",
-      Oh = "Plugin|LobbyPromo|Close",
-      vh = "lobbyPromoShown";
-
-    function Zh(hh) {
-      if (null === hh || "object" !== typeof hh) return null;
-      const bh = hh.pack;
-      return (0, xh.I)(bh) ? {
-        pack: bh
-      } : null
-    }
-  },
-  42963: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      f: () => xh,
-      g: () => vh
-    });
-    const xh = "Plugin|Achievements",
-      Vh = 8,
-      kh = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function Oh(hh) {
-      return "object" === typeof hh && null !== hh && !Array.isArray(hh)
-    }
-
-    function vh(hh) {
-      return Oh(hh) && kh.includes(hh.achKind) ? hh : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  14198: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      h: () => Oh,
-      i: () => xh
-    });
-    const xh = "Plugin|RankBenefits|Popup",
-      Vh = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      kh = 32,
-      Oh = 4e3,
-      vh = 200;
-
-    function Zh(hh) {
-      if ("object" !== typeof hh || null === hh) return null;
+    function Um(mm) {
+      var xm, Qm;
+      let {
+        popup: am,
+        placement: Km,
+        closePopup: bm
+      } = mm;
       const {
-        benefit: bh,
-        titleKey: Bh,
-        textKey: xh,
-        params: Oh,
-        lapsed: Zh,
-        textKeyNoPurchase: Rh,
-        details: nh,
-        noteKey: oh,
-        onlyWhereSold: Wh,
-        limitLine: Th
-      } = hh;
-      if (Hh = bh, !Vh.includes(Hh) || "string" !== typeof Bh || "string" !== typeof xh || "boolean" !== typeof Zh) return null;
-      var Hh;
-      const th = {};
-      if ("object" === typeof Oh && null !== Oh)
-        for (const [Vh, kh] of Object.entries(Oh)) "string" !== typeof kh && "number" !== typeof kh || (th[Vh] = kh);
-      const fh = Array.isArray(nh) ? nh.filter((hh => "string" === typeof hh)).slice(0, kh) : [];
-      return {
-        benefit: bh,
-        titleKey: Bh,
-        textKey: xh,
-        params: th,
-        lapsed: Zh,
-        ..."string" === typeof Rh ? {
-          textKeyNoPurchase: Rh
-        } : {},
-        ...fh.length > 0 ? {
-          details: fh
-        } : {},
-        ..."string" === typeof oh ? {
-          noteKey: oh
-        } : {},
-        ...!0 === Wh ? {
-          onlyWhereSold: Wh
-        } : {},
-        ..."string" === typeof Th && "" !== Th ? {
-          limitLine: Th.slice(0, vh)
-        } : {}
+        t: Tm
+      } = (0, Fm.A)(), {
+        userContext: rm
+      } = (0, Pm.d)(), dm = (0, Am.f)(), sm = rm.getPlayerRanks().includes(nm.g.rank), fm = (0, Om.useRef)(sm), [Um, Nm] = (0, Om.useState)(ym.subscriptionsSold), wm = dm && (0, ym.subscriptionsSold)() && Um, Im = null !== (xm = am.noteKey) && void 0 !== xm ? xm : dm ? function(mm) {
+        return "homes" !== mm.benefit ? null : "rankBenefit:homeLockedTitle" === mm.titleKey ? "rankBenefit:homeLockedHint" : mm.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(am) : null, Em = dm && (0, gm.d)(nm.g.id, Date.now()), Bm = (0, Jm.j)(Em && wm), pm = (0, Jm.f)(dm), lm = function(mm, xm) {
+        return null === xm ? `rankBenefitPopup:${mm}` : `rankBenefitPopup:${mm}:${xm}`
+      }(am.benefit, Km), Mm = dm ? wm || !Em ? "cancel" : "content" : "confirm";
+
+      function im() {
+        const mm = Ym.i.id;
+        (0, Sm.d)(bm, {
+          productId: mm,
+          logIn: (mm, xm) => {
+            (0, km.v)(am.benefit, lm), (0, em.e)(mm, xm)
+          },
+          source: lm,
+          doneValue: "self:superRank",
+          pointerKey: "rankBenefitBuy",
+          failedPointerKey: "rankBenefitBuyFailed",
+          onRefused: xm => {
+            xm === cm.h.rankTierNotSold && (0, om.e)(mm)
+          }
+        })
       }
+      return (0, Om.useEffect)((() => {
+        sm && !fm.current && bm(), fm.current = sm
+      }), [sm, bm]), (0, Gm.jsxs)(Vm.j, {
+        className: "RankBenefitPopup",
+        title: am.titleKey,
+        subtitle: dm ? am.textKey : null !== (Qm = am.textKeyNoPurchase) && void 0 !== Qm ? Qm : am.textKey,
+        textOpts: {
+          title: am.params,
+          subtitle: am.params
+        },
+        confirm: dm ? void 0 : {
+          text: "general:ok",
+          onClick: bm
+        },
+        padStartsOn: Mm,
+        cancel: dm ? {
+          text: "rankBenefit:notNow",
+          onClick: bm
+        } : void 0,
+        footer: dm && (0, Gm.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            bm(), (0, km.v)(am.benefit, lm)
+          },
+          children: Tm("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, Gm.jsx)(Zm.c, {
+          className: "RankBenefitPopupLogo"
+        }), am.details && (0, Gm.jsx)("ul", {
+          className: Xm()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: am.details.length > hm
+          }),
+          children: am.details.map((mm => (0, Gm.jsx)("li", {
+            children: mm
+          }, mm)))
+        }), Im && (0, Gm.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: Tm(Im, am.params)
+        }), dm && (0, Gm.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, Gm.jsx)(tm.b, {
+            onOfferedChange: Nm,
+            gold: !0,
+            source: lm,
+            inPopup: !0,
+            lapsed: am.lapsed,
+            prefetch: !0
+          }), Bm && (0, Gm.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, Gm.jsx)(Jm.b, {
+              days: Ym.i.product.days,
+              price: Ym.i.price,
+              onClick: im
+            })
+          }), Em && !Bm && (0, Gm.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, Gm.jsxs)(um.g, {
+              className: Xm()({
+                GemSalientB: pm
+              }),
+              padDefaultFocus: "content" === Mm,
+              touchPressOn: "pointerup",
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
+              },
+              onClick: im,
+              children: [(0, Gm.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: Tm("store:buyDays", {
+                  days: Ym.i.product.days
+                })
+              }), (0, Gm.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, Gm.jsx)(Dm.j, {
+                  amount: Ym.i.price
+                })]
+              })]
+            })
+          })]
+        })]
+      })
+    }
+
+    function Nm(mm) {
+      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const Qm = function(mm, xm, Qm) {
+        return null !== xm || mm.onlyWhereSold && !Qm() ? void 0 !== mm.limitLine && xm !== mm.benefit ? {
+          kind: "line",
+          line: mm.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
+        }
+      }(mm, fm, Am.b);
+      if ("open" !== Qm.kind) return void("line" === Qm.kind && function(mm) {
+        var xm;
+        dm.b.addMessage({
+          content: [mm]
+        });
+        const Qm = null !== (xm = rm.d.get("middleTextLower")) && void 0 !== xm ? xm : "";
+        let am = Qm;
+        null !== sm && (clearTimeout(sm.timer), Qm === sm.line && (am = sm.replaced)), rm.d.apply({
+          middleTextLower: mm
+        });
+        const Xm = setTimeout((() => {
+          sm = null, rm.d.get("middleTextLower") === mm && rm.d.apply({
+            middleTextLower: am
+          })
+        }), Tm.d);
+        sm = {
+          line: mm,
+          replaced: am,
+          timer: Xm
+        }
+      }(Qm.line));
+      fm = mm.benefit, (0, Km.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: mm.benefit
+      });
+      bm.NotificationProvider.showCustomPopup({
+        body: Qm => (0, Gm.jsx)(Um, {
+          popup: mm,
+          placement: xm,
+          closePopup: Qm
+        }),
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
+        disableExitButton: !0,
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        fm = null
+      }))
     }
   },
-  42957: (hh, bh, Bh) => {
-    function xh(hh) {
-      return "error" === hh || "notStarted" === hh
-    }
-    Bh.d(bh, {
-      e: () => Zh,
-      f: () => vh,
-      h: () => kh,
-      j: () => Oh,
-      k: () => xh,
-      m: () => Vh
+  14155: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Km
     });
-    const Vh = {
-        logs: "worldCodeLogsInChat",
-        errors: "worldCodeErrorsInChat"
-      },
-      kh = "init";
-    const Oh = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      vh = "worldCodeCallbackActivity",
-      Zh = "codeBlockRun"
+    var am = Qm(1969),
+      Xm = Qm(1582),
+      Om = Qm(1805),
+      nm = Qm(5522),
+      gm = Qm(5597),
+      Ym = Qm(5803);
+    let cm = !1;
+
+    function Km(mm, xm) {
+      cm ? mm() : ((0, Xm.D)(xm.pointerKey), mm(), async function(mm) {
+        let {
+          productId: xm,
+          logIn: Qm,
+          source: Km,
+          doneValue: ym,
+          pointerKey: em,
+          failedPointerKey: Fm,
+          onRefused: bm
+        } = mm;
+        cm = !0;
+        try {
+          const mm = await (0, gm.l)(xm, null, Qm, Km);
+          if (!mm) return;
+          const Xm = await nm.premiumCurrencyWalletStore.purchase(xm, null, mm, Km);
+          if (null !== Xm) return null === bm || void 0 === bm || bm(Xm), void Om.NotificationProvider.showAlertPopup({
+            title: Xm,
+            confirmText: "general:ok",
+            unlockPointerKey: Fm
+          });
+          (0, am.reportAnalyticsClick)({
+            id: "store.purchase_done",
+            value: ym
+          }), (0, Ym.c)(xm)
+        } finally {
+          cm = !1, (0, Xm.B)(em)
+        }
+      }(xm))
+    }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

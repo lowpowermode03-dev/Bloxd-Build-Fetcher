@@ -1,84 +1,155 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  42681: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      settleGuestBackupConflict: () => Th
+  55065: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      PostMatchWinners: () => Fm
     });
-    var xh = Bh(1167),
-      Vh = Bh(2576),
-      kh = Bh(1600),
-      Oh = Bh(2324),
-      vh = Bh(19),
-      Zh = Bh(2996),
-      Rh = Bh(1473),
-      nh = Bh(1086),
-      oh = Bh(1391),
-      Wh = Bh(3014);
-    async function Th() {
-      try {
-        await Oh.b;
-        const bh = await oh.userContextManager.getCurrentUserContext(),
-          Bh = nh.e.heldConflict();
-        if (null === Bh) return;
-        if (!Hh(bh, Bh)) return void th("held", Bh);
-        let xh;
-        try {
-          xh = await (0, oh.postJsonWithMetricsCookiesAndJsonResponse)(`${Rh.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
-            token: Bh.backup.token,
-            unread: Bh.unread
-          }, {
-            retries: 2
-          }, bh.getMetricsCookies())
-        } catch (hh) {
-          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", hh), void th("held", Bh)
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(39832),
+      gm = Qm(42546),
+      Ym = Qm(42559),
+      cm = Qm(2762),
+      Km = Qm(10845),
+      ym = Qm(10837),
+      em = Qm(1375);
+    const Fm = (0, am.memo)((function(mm) {
+      var xm, Qm;
+      let {
+        view: Xm
+      } = mm;
+      const Fm = (0, cm.k)("players"),
+        bm = (0, am.useRef)(null),
+        Vm = Xm.winners.slice(0, (0, Km.w)(Xm)),
+        Dm = Xm.winners.length - Vm.length,
+        um = (0, am.useMemo)((() => Vm.map((mm => ({
+          cosmetics: (0, Km.i)(mm, Fm.byId),
+          size: 1.15,
+          nG: null,
+          animation: gm.h
+        })))), [Xm.report]),
+        Pm = (0, am.useMemo)((() => ({
+          figures: um,
+          shown: um.map((() => !0))
+        })), [um]);
+      return (0, Ym.b)(bm, nm.d, Pm), (0, em.jsxs)("div", {
+        className: "PostMatchWinners",
+        style: {
+          "--figures": Vm.length,
+          "--teamColour": null !== (xm = null === (Qm = Vm[0]) || void 0 === Qm ? void 0 : Qm.colour) && void 0 !== xm ? xm : void 0
+        },
+        children: [(0, em.jsx)("div", {
+          className: "PostMatchWinnersStage",
+          children: (0, em.jsx)("div", {
+            className: "PostMatchWinnersFigures MobPreview",
+            ref: bm
+          })
+        }), (0, em.jsx)("div", {
+          className: "PostMatchWinnersNames",
+          children: Vm.map((mm => (0, em.jsxs)("div", {
+            className: Om()("PostMatchWinnersName", {
+              IsLocal: mm.isLocal
+            }),
+            children: [(0, em.jsx)("span", {
+              className: "PostMatchWinnersNameText SmallTextBold",
+              children: mm.name
+            }), (0, em.jsx)(ym.e, {
+              row: mm
+            })]
+          }, mm.index)))
+        }), Dm > 0 && (0, em.jsxs)("div", {
+          className: "PostMatchWinnersMore SmallTextBold",
+          children: ["+", Dm]
+        })]
+      })
+    }))
+  },
+  42559: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Om
+    });
+    var am = Qm(54),
+      Xm = Qm(6397);
+
+    function Om(mm, xm, Qm) {
+      const Om = (0, am.useRef)(null),
+        {
+          width: nm,
+          height: gm
+        } = (0, Xm.d)(mm);
+      (0, am.useEffect)((() => {
+        const Qm = xm(mm.current);
+        return Om.current = Qm, () => {
+          Qm.close(), Om.current = null
         }
-        await async function(hh, bh) {
-          if ("reason" in bh) {
-            var Bh;
-            return "hasProgress" === bh.reason && (null === (Bh = nh.e.heldConflict()) || void 0 === Bh ? void 0 : Bh.pageAccountId) !== hh.pageAccountId ? void th("held", hh) : (await nh.e.settle(), void th("hasProgress" === bh.reason ? "ZW" : bh.reason, hh))
+      }), [mm, xm]), (0, am.useEffect)((() => {
+        nm <= 0 || gm <= 0 || Om.current.resize(nm, gm)
+      }), [nm, gm]), (0, am.useEffect)((() => {
+        Om.current.show(Qm)
+      }), [Qm])
+    }
+  },
+  42546: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => em,
+      f: () => ym,
+      h: () => Ym
+    });
+    var am = Qm(42556),
+      Xm = Qm(42552);
+
+    function Om(mm, xm) {
+      let [Qm, am, Xm] = mm;
+      return [0, .5, 1].map((mm => ({
+        timeFraction: mm,
+        rotation: {
+          Bm: "catmull-rom-spline",
+          point: [Qm, am, Xm + (.5 === mm ? xm : 0)]
+        }
+      })))
+    }
+
+    function nm(mm, xm, Qm) {
+      return {
+        Um: 3200,
+        loop: !0,
+        wm: {
+          Root: {
+            timeline: [0, .5, 1].map((mm => ({
+              timeFraction: mm,
+              position: {
+                Bm: "catmull-rom-spline",
+                point: [0, .5 === mm ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((mm => ({
+              timeFraction: mm,
+              rotation: {
+                Bm: "catmull-rom-spline",
+                point: [0, .25 === mm ? .12 : .75 === mm ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: Om(mm, Qm)
+          },
+          ArmRightMesh: {
+            timeline: Om(xm, -Qm)
           }
-          if (!Hh(await oh.userContextManager.getCurrentUserContext(), hh)) return void th("held", hh);
-          const {
-            backup: xh
-          } = hh;
-          th("yielded", hh);
-          const {
-            gameAccountReleased: Vh
-          } = bh, kh = await (0, Wh.f)(xh, {
-            leftKeepsGameAccount: !Vh,
-            gameAccountReleased: Vh
-          });
-          if (kh !== xh.accountId) return void console.error(`The app's guest backup gave the device ${xh.accountId}, but it signed in as ${kh}`);
-          (0, Zh.e)(await oh.userContextManager.getCurrentUserContext(), "welcomeBack")
-        }(Bh, xh)
-      } catch (hh) {
-        console.error("Failed to settle the app's guest backup's conflict:", hh)
+        }
       }
     }
-
-    function Hh(hh, bh) {
-      let {
-        whamm: Bh,
-        type: kh
-      } = hh;
-      return Bh === bh.pageAccountId && null !== kh && (kh === xh.c.ANONYMOUS || (0, Vh.c)(kh)) && !(0, vh.f)(vh.d.get("gameState"))
-    }
-
-    function th(hh, bh) {
-      let {
-        unread: Bh,
-        pageAccountId: xh,
-        backup: Vh
-      } = bh;
-      (0, kh.logClientLineFromEveryPage)("guest_backup_conflict", {
-        outcome: hh,
-        unread: Bh ? "1" : "0",
-        page: xh,
-        backup: Vh.accountId
-      })
-    }
+    const gm = nm([0, 0, 0], [0, 0, 0], .07),
+      Ym = (0, Xm.e)((0, am.b)(gm), "mobIdle"),
+      cm = nm([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Km = nm([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      ym = (0, Xm.e)((0, am.b)(cm), "gunReady"),
+      em = (0, Xm.e)((0, am.b)(Km), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,244 +1,321 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  14125: (hh, bh, Bh) => {
-    async function xh(hh) {
-      const bh = await fetch(hh, {
-        priority: "low"
-      });
-      if (!bh.ok) throw new Error(`Fetching ${hh} failed: HTTP ${bh.status}`);
-      const Bh = bh.body.getReader();
-      for (; !(await Bh.read()).done;);
+  44782: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Om,
+      e: () => nm
+    });
+    var am = Qm(2705);
+    let Xm = !1;
+
+    function Om() {
+      Xm = !0
     }
-    Bh.d(bh, {
-      c: () => xh
-    })
+
+    function nm() {
+      Xm && (Xm = !1, (0, am.e)())
+    }
   },
-  14156: (hh, bh, Bh) => {
-    function xh(hh, bh) {
+  44544: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Xm
+    });
+    let am = null;
+
+    function Xm() {
+      return am ??= Qm.e(78).then((() => Qm(55979))).then((mm => {
+        let {
+          TEXTURE_NAMES: xm
+        } = mm;
+        return xm
+      }), (mm => {
+        throw am = null, mm
+      })), am
+    }
+  },
+  44659: (mm, xm, Qm) => {
+    function am(mm) {
+      return "string" === typeof mm ? mm : mm.key
+    }
+    Qm.d(xm, {
+      c: () => Xm,
+      e: () => am
+    });
+    class Xm {
+      constructor(mm, xm) {
+        this.layout = xm, this.layers = new Map;
+        const Qm = mm.split("\n"),
+          am = xm.imagesPerAtlas.reduce(((mm, xm) => mm + xm), 0);
+        Qm.length === am && xm.blockAtlasUrls.length === xm.imagesPerAtlas.length ? Qm.forEach(((mm, xm) => {
+          this.layers.set(mm, xm)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${Qm.length} texture names for the built atlas's ${am} layers`)
+      }
+      cell(mm, xm) {
+        const Qm = this.layers.get(mm);
+        if (void 0 === Qm) return null;
+        const {
+          blockAtlasUrls: am,
+          imagesPerAtlas: Xm,
+          blockAtlasWidth: Om
+        } = this.layout;
+        let nm = 0,
+          gm = Qm;
+        for (; gm >= Xm[nm];) gm -= Xm[nm], nm++;
+        return {
+          key: `atlas:${Qm}`,
+          sheetUrl: am[nm],
+          top: gm * Om,
+          size: Om,
+          fileUrl: xm
+        }
+      }
+    }
+  },
+  13911: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om
+    });
+    let am = null,
+      Xm = null;
+
+    function Om() {
+      return am ??= Promise.all([Qm.e(314), Qm.e(1)]).then((() => Qm(44898))).then((mm => (Xm = mm, mm)), (mm => {
+        throw am = null, mm
+      })), am
+    }
+  },
+  44779: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => wm,
+      c: () => qm,
+      wasmIconQueries: () => jm
+    });
+    var am = Qm(10431),
+      Xm = Qm(10546),
+      Om = Qm(8568);
+    const nm = "particle-",
+      gm = new Set(Om.c);
+
+    function Ym(mm) {
+      return gm.has(mm)
+    }
+    var cm = Qm(44782),
+      Km = Qm(2705),
+      ym = Qm(2695),
+      em = Qm(42094),
+      Fm = Qm(6955),
+      bm = Qm(6953),
+      Vm = Qm(13911);
+    let Dm = null,
+      um = null;
+
+    function Pm(mm) {
+      var xm, Qm;
+      return null !== (xm = null === (Qm = um) || void 0 === Qm ? void 0 : Qm.drawnBlockModelIconUrl(mm)) && void 0 !== xm ? xm : null
+    }
+    var tm = Qm(44544),
+      Jm = Qm(44659);
+    let Am = null,
+      Zm = !1,
+      km = null,
+      om = null,
+      Sm = null;
+
+    function Tm() {
+      return Am ??= Qm.e(9).then((() => Qm(40004))).then((mm => (Zm && (Zm = !1, (0, Km.e)()), {
+        rotated: mm.rotatedBlockTextures,
+        animated: mm.animatedBlockTextures,
+        layout: mm
+      })), (mm => (Am = null, Zm = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", mm), null))), Am
+    }
+    async function rm() {
+      if (null === km) {
+        om ??= async function() {
+          try {
+            const [mm, xm] = await Promise.all([Tm(), (0, tm.e)()]);
+            null !== mm && (km = new Jm.c(xm, mm.layout))
+          } catch (mm) {
+            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", mm)
+          }
+        }();
+        const mm = om;
+        Sm ??= new Promise((xm => {
+          const Qm = setTimeout(xm, 250);
+          mm.then((() => {
+            clearTimeout(Qm), xm()
+          }))
+        })), await Sm
+      }
+      return km
+    }
+    var dm = Qm(42097),
+      sm = Qm(42114);
+    const Gm = "item:";
+    let fm = null,
+      hm = null,
+      Um = null,
+      Nm = !1;
+
+    function wm() {
+      return Nm || (Nm = !0, (Dm ??= Promise.all([Qm.e(314), Qm.e(3)]).then((() => Qm(65722))).then((mm => (um = mm, !0)), (mm => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", mm), !1))), Dm).then((mm => {
+        mm && (0, Km.e)()
+      }))), Um ??= Promise.all([(0, bm.e)(), (0, em.d)(), (0, sm.c)(), Qm.e(293).then((() => Qm(39771)))]).then((mm => {
+        let [, , xm, Qm] = mm;
+        xm.followBundledTextures(), fm = xm, hm = Qm, (0, Km.e)()
+      }), (mm => {
+        Um = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", mm)
+      })), Um
+    }
+
+    function Im(mm) {
+      var xm, Qm;
+      return null !== (xm = null === (Qm = (0, dm.h)()) || void 0 === Qm ? void 0 : Qm.textureUrl(mm)) && void 0 !== xm ? xm : fm.itemSpriteUrl(mm)
+    }
+
+    function Em(mm) {
+      var xm, Qm;
+      return null !== (xm = null === (Qm = (0, dm.h)()) || void 0 === Qm ? void 0 : Qm.textureUrl(mm)) && void 0 !== xm ? xm : null
+    }
+
+    function Bm(mm) {
+      var xm;
+      return null !== (xm = Em(mm)) && void 0 !== xm ? xm : fm.blockTextureUrl(mm)
+    }
+
+    function pm(mm) {
+      var xm;
+      return null !== (xm = (0, bm.d)(mm)) && void 0 !== xm ? xm : mm
+    }
+
+    function lm(mm) {
+      const xm = (0, dm.h)();
+      return null !== xm && (null !== xm.textureUrl(pm(mm)) || function(mm) {
+        var xm, Qm;
+        return null !== (xm = null === (Qm = um) || void 0 === Qm ? void 0 : Qm.blockModelIconModels(mm)) && void 0 !== xm ? xm : [mm]
+      }(mm).some((mm => null !== xm.modelUrl(mm))))
+    }
+
+    function Mm(mm) {
+      return void 0 !== (0, Fm.e)(mm) ? mm : /^[1-9][0-9]*$/.test(mm) ? (0, Fm.f)(Number(mm)) : void 0
+    }
+
+    function im(mm) {
+      var xm;
+      if (mm.startsWith(Gm)) {
+        var Qm;
+        const xm = (0, bm.d)(mm.slice(5));
+        return null !== (Qm = void 0 === xm ? null : Im(xm)) && void 0 !== Qm ? Qm : fm.notFoundUrl()
+      }
+      return null !== (xm = fm.particleUrl(mm)) && void 0 !== xm ? xm : fm.notFoundUrl()
+    }
+
+    function Wm(mm, xm, Qm) {
       let {
-        afterJoin: Bh,
-        joining: xh,
-        idle: Vh,
-        fetchFile: kh,
-        Zh: Oh = () => !1
-      } = bh;
-      const vh = bh => {
-        bh >= hh.length || Oh() || Bh((() => {
-          Vh((() => {
-            Oh() || (xh() ? vh(bh) : kh(hh[bh]).catch((() => {})).finally((() => {
-              vh(bh + 1)
-            })))
-          }))
-        }))
-      };
-      vh(0)
+        half: am,
+        pane: Om
+      } = Qm;
+      return Om ? (0, Xm.eb)(mm) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === xm ? xm : am ? "SlabBlock" : "CubeBlock"
     }
-    Bh.d(bh, {
-      e: () => xh
-    })
-  },
-  14167: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      d: () => Oh,
-      h: () => kh,
-      k: () => Vh
-    });
-    class xh {
-      constructor(hh) {
-        this.maxMs = hh, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
-      }
-      get settled() {
-        return "settled" === this.phase
-      }
-      entered() {
-        "out" === this.phase && this.start()
-      }
-      chunkArrived() {
-        "settling" === this.phase && (this.lastChunkAt = performance.now())
-      }
-      worldReset() {
-        "out" !== this.phase && this.start()
-      }
-      left() {
-        return this.phase = "out", clearTimeout(this.timer), this.timer = void 0, this.waiters.splice(0)
-      }
-      whenSettled(hh) {
-        this.entered(), "settled" === this.phase ? hh() : this.waiters.push(hh)
-      }
-      start() {
-        clearTimeout(this.timer), this.phase = "settling", this.enteredAt = performance.now(), this.lastChunkAt = this.enteredAt, this.arm()
-      }
-      arm() {
-        const hh = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
-        if (hh > 0) this.timer = setTimeout((() => {
-          this.timer = void 0, this.arm()
-        }), hh);
-        else {
-          this.phase = "settled";
-          for (const hh of this.waiters.splice(0)) try {
-            hh()
-          } catch (bh) {
-            console.error("A wait for the join's chunks failed", bh)
-          }
+    const jm = {
+        async blockIcon(mm) {
+          var xm;
+          let {
+            name: Qm,
+            size: am,
+            lineWidth: Xm
+          } = mm;
+          await wm();
+          const Om = null !== (xm = Mm(Qm)) && void 0 !== xm ? xm : Qm,
+            nm = function(mm, xm, Qm) {
+              return null !== um && um.hasBlockModelIcon(mm) ? um.getBlockModelIconUrl(mm, xm, Qm) : null
+            }(Om, am, Xm);
+          if (null !== nm) return nm;
+          const gm = (0, em.b)(Om),
+            Ym = (0, Fm.e)(Om),
+            cm = void 0 === Ym || null === hm ? void 0 : hm.itemTypeNameOf(Ym);
+          if (null === fm || void 0 === gm) return "";
+          const Km = await rm(),
+            ym = [gm.top, gm.left, gm.right].some((mm => null === Bm(mm))),
+            bm = ym ? await Tm() : null;
+          if (ym && null === bm) return "";
+          const Dm = mm => {
+              var xm;
+              const Qm = Em(mm);
+              if (null !== Qm) return Qm;
+              const am = function(mm, xm) {
+                var Qm, am, Xm;
+                return null !== (Qm = null !== (am = null !== (Xm = Bm(mm)) && void 0 !== Xm ? Xm : null === xm || void 0 === xm ? void 0 : xm.rotated[mm]) && void 0 !== am ? am : null === xm || void 0 === xm ? void 0 : xm.animated[mm]) && void 0 !== Qm ? Qm : fm.notFoundUrl()
+              }(mm, bm);
+              return null !== (xm = null === Km || void 0 === Km ? void 0 : Km.cell(mm, am)) && void 0 !== xm ? xm : am
+            },
+            Pm = {
+              top: Dm(gm.top),
+              left: Dm(gm.left),
+              right: Dm(gm.right),
+              itemType: Wm(Om, cm, gm)
+            },
+            tm = (0, dm.f)(),
+            Jm = 0 === tm ? Om : `${Om}#${tm}`;
+          return (await (0, Vm.e)()).drawBlockIconUrl(Jm, am, Xm, (() => Pm))
         }
-      }
-    }
-    const Vh = new xh(8e3),
-      kh = new xh(6e4);
-
-    function Oh() {
-      Vh.chunkArrived(), kh.chunkArrived()
-    }
-
-    function vh() {
-      Vh.worldReset(), kh.worldReset()
-    }
-  },
-  14162: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Wh,
-      c: () => Th,
-      f: () => Hh
-    });
-    var xh = Bh(19),
-      Vh = Bh(1230),
-      kh = Bh(14167),
-      Oh = Bh(23),
-      vh = Bh(913);
-
-    function Zh(hh, bh, Bh) {
-      const xh = Bh => {
-          (0, Vh.e)(bh(), (() => {
-            "inGame" === bh() ? hh.whenSettled(Bh) : Bh()
-          }))
-        },
-        kh = Oh.i.subscribe("appManagerUpdated|gameState", (bh => {
-          if ("inGame" !== bh)
-            for (const Bh of hh.left()) xh(Bh);
-          else hh.entered()
-        }));
-      return {
-        wait: {
-          afterJoin: xh,
-          joining: () => {
-            const Bh = bh();
-            return (0, Vh.h)(Bh) || "inGame" === Bh && !hh.settled
-          },
-          idle: Bh
-        },
-        settledIdle: (hh, bh) => {
-          let Vh = null,
-            kh = !1;
-          return xh((() => {
-            kh || (Vh = Bh(hh, bh))
-          })), () => {
-            var hh;
-            kh = !0, null === (hh = Vh) || void 0 === hh || hh()
+      },
+      qm = {
+        itemIcon: function(mm) {
+          var xm, Qm, Xm, Om;
+          if (null === fm) return wm(), ym.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(mm);
+          if (Ym(mm)) return {
+            kind: "icon",
+            url: null !== (Qm = null !== (Xm = null === (Om = (0, dm.h)()) || void 0 === Om ? void 0 : Om.textureUrl(mm)) && void 0 !== Xm ? Xm : fm.ingameIconUrl(mm)) && void 0 !== Qm ? Qm : fm.notFoundUrl()
+          };
+          if (mm.startsWith(nm)) return {
+            kind: "icon",
+            url: im(mm.slice(9))
+          };
+          if (0 === (0, Fm.j)()) return (0, cm.c)(), ym.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(mm);
+          const gm = null !== (xm = Mm(mm)) && void 0 !== xm ? xm : mm,
+            Km = (0, Fm.e)(gm),
+            bm = void 0 === Km ? void 0 : hm.itemTypeNameOf(Km);
+          if (void 0 !== (0, em.b)(gm)) return {
+            kind: "drawnBlock"
+          };
+          const Vm = function(mm) {
+            var xm;
+            return null !== (xm = Im(pm(mm))) && void 0 !== xm ? xm : fm.notFoundUrl()
+          }(gm);
+          if (function(mm) {
+              return null !== um && um.hasBlockModelIcon(mm)
+            }(gm) && !lm(gm)) return {
+            kind: "model",
+            url: Vm,
+            drawn: Pm(gm)
+          };
+          if ("Gun" === bm) return {
+            kind: "gun",
+            url: Vm
+          };
+          if (void 0 !== Km && "GrayscaleArmour" === hm.itemTypeOf(Km) || Object.hasOwn(am.e, gm)) {
+            var Dm;
+            const xm = null !== (Dm = (0, am.f)(mm)) && void 0 !== Dm ? Dm : (0, am.f)(gm);
+            if (xm) return {
+              kind: "item",
+              url: Vm,
+              tint: xm
+            }
+          }
+          return {
+            kind: "item",
+            url: Vm
           }
         },
-        stop: () => {
-          Oh.i.unsubscribe(kh)
+        hasIcon: function(mm) {
+          return void 0 !== Mm(mm) || Ym(mm) || mm.startsWith(nm)
+        },
+        isItemName: function(mm) {
+          return void 0 !== Mm(mm)
         }
       }
-    }
-    const Rh = () => xh.d.get("gameState"),
-      nh = Zh(kh.h, Rh, vh.h),
-      oh = Zh(kh.k, Rh, vh.h),
-      Wh = nh.wait,
-      Th = oh.wait,
-      Hh = oh.settledIdle
-  },
-  14142: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => vh,
-      e: () => Zh
-    });
-    var xh = Bh(14148),
-      Vh = Bh(14125),
-      kh = Bh(8465),
-      Oh = Bh(14156);
-
-    function vh(hh, bh) {
-      return hh.find((hh => {
-        var Bh;
-        const xh = null === (Bh = /\.([^.]+)$/.exec(hh.split("?", 1)[0])) || void 0 === Bh ? void 0 : Bh[1];
-        return void 0 !== xh && bh(xh.toLowerCase())
-      }))
-    }
-    const Zh = function(hh) {
-      const bh = new Set,
-        Bh = new Set,
-        Vh = bh => bh.flatMap((bh => {
-          const Bh = vh((0, xh.r)(bh).src, hh.canPlay);
-          return void 0 === Bh ? [] : [Bh]
-        }));
-      return kh => {
-        var vh;
-        const Zh = (0, xh.h)(kh),
-          Rh = [];
-        bh.has(Zh) || (bh.add(Zh), Rh.push(...Vh((0, xh.l)(Zh).filter((hh => hh !== kh)))));
-        const [nh, oh] = null !== (vh = [...xh.b].find((hh => {
-          let [, bh] = hh;
-          return bh.includes(Zh)
-        }))) && void 0 !== vh ? vh : [void 0, []];
-        if (void 0 !== nh && !Bh.has(nh)) {
-          Bh.add(nh);
-          for (const hh of oh) bh.has(hh) || (bh.add(hh), Rh.push(...Vh((0, xh.l)(hh))))
-        }
-        Rh.length > 0 && (0, Oh.e)(Rh, hh)
-      }
-    }({
-      ...Bh(14162).b,
-      fetchFile: Vh.c,
-      canPlay: hh => !!kh.Howler.codecs(hh)
-    })
-  },
-  14119: (hh, bh, Bh) => {
-    Bh.r(bh);
-    var xh = Bh(1123),
-      Vh = Bh(14125),
-      kh = Bh(8465),
-      Oh = Bh(14134),
-      vh = Bh(913),
-      Zh = Bh(14142),
-      Rh = Bh(7675),
-      nh = Bh(14148),
-      oh = Bh(2234);
-    let Wh = null,
-      Th = null,
-      Hh = null,
-      th = 0;
-
-    function fh(hh, bh, Bh) {
-      if ("loaded" !== hh.state()) return void(Th = {
-        volume: bh,
-        inputAt: Bh
-      });
-      if (Th = null, (0, oh.d)(Bh)) return;
-      const xh = null !== Hh && hh._playLock ? Hh : hh.play(Oh.c);
-      (0, Oh.f)(hh, .5 * bh, xh), th = Bh, hh._playLock && xh !== Hh && hh.once("resume", (() => {
-        (0, oh.d)(th) && (0, Oh.f)(hh, 0, xh)
-      })), Hh = hh._playLock ? xh : null
-    }(0, oh.j)(((hh, bh) => {
-      var Bh;
-      const Vh = Wh ??= function() {
-        const hh = new kh.Howl({
-          src: [...(0, nh.r)("uiClick").src]
-        });
-        return hh.once("load", (() => {
-          Th && fh(hh, Th.volume, Th.inputAt)
-        })), hh
-      }();
-      (0, Rh.g)() && "running" !== (null === (Bh = kh.howlerOutput.ctx) || void 0 === Bh ? void 0 : Bh.state) ? (0, xh.c)(performance.now(), (() => {
-        fh(Vh, hh, bh)
-      })) : fh(Vh, hh, bh)
-    })), (0, vh.h)((() => {
-      const hh = (0, Zh.c)((0, nh.r)("uiClick").src, (hh => !!kh.Howler.codecs(hh)));
-      void 0 === hh || Wh || (0, Vh.c)(hh).catch((() => {}))
-    }))
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,70 +1,70 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  55333: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      fetchAndDecode: () => Bm,
-      gunzipped: () => Dm,
-      moduleBuild: () => Am,
-      reportDataLoadFailureLater: () => Pm
+  55005: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      harnessPackFiles: () => nm,
+      harnessPresetPack: () => gm
     });
-    var dm = Um(478);
-    const xm = "[bloxd-wasm-client]";
+    const am = "fn bloxdTerrainSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    out.colour = out.colour.bgr;\n    return out;\n}\n";
+    async function Xm(mm) {
+      return [{
+        path: "pack.wgsl",
+        source: (await mm).default
+      }]
+    }
+    const Om = {
+      water: () => Xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/water/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
+      }))),
+      sway: () => Xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/sway/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
+      }))),
+      crack: () => Xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/crack/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
+      }))),
+      vivid: () => Xm(Promise.resolve().then((function() {
+        var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/vivid/pack.wgsl?raw'");
+        throw mm.code = "MODULE_NOT_FOUND", mm
+      }))),
+      clouds: async () => {
+        const [mm, xm] = await Promise.all([Promise.resolve().then((function() {
+          var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/pack.wgsl?raw'");
+          throw mm.code = "MODULE_NOT_FOUND", mm
+        })), Promise.resolve().then((function() {
+          var mm = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/clouds.wgsl?raw'");
+          throw mm.code = "MODULE_NOT_FOUND", mm
+        }))]);
+        return [{
+          path: "clouds.wgsl",
+          source: xm.default
+        }, {
+          path: "pack.wgsl",
+          source: mm.default
+        }, {
+          path: "water.wgsl",
+          source: "#define WATER_CLOUDS\n"
+        }]
+      }
+    };
 
-    function Am(mm) {
-      const Hm = {
-        wasm: "unknown",
-        client: String(dm.d)
-      };
-      try {
-        var Um;
-        Hm.wasm = null !== (Um = null === mm || void 0 === mm ? void 0 : mm.Ha()) && void 0 !== Um ? Um : Hm.wasm
-      } catch {}
-      return Hm
+    function nm(mm) {
+      return "swizzle" === mm ? Promise.resolve([{
+        path: "surface.wgsl",
+        source: am
+      }]) : Om[mm]()
     }
-    async function Dm(mm) {
-      if (mm.length < 2 || 31 !== mm[0] || 139 !== mm[1]) return mm;
-      if ("undefined" === typeof DecompressionStream) {
-        const {
-          ungzip: Hm
-        } = await Um.e(332).then((() => Um(43448)));
-        return Hm(mm)
-      }
-      const Hm = new Blob([mm]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(Hm).arrayBuffer())
-    }
-    async function Bm(mm, Hm) {
-      let Um;
-      try {
-        Um = await mm()
-      } catch (dm) {
-        return {
-          stage: "fetch",
-          error: dm
-        }
-      }
-      try {
-        return Hm(Um) ? null : {
-          stage: "decode",
-          error: null
-        }
-      } catch (dm) {
-        return {
-          stage: "decode",
-          error: dm
-        }
-      }
-    }
-
-    function Pm(mm, Hm, dm, Am) {
-      Promise.all([Um.e(106), Um.e(308), Um.e(152), Um.e(172)]).then((() => Um(42636))).then((Um => {
-        let {
-          reportDataLoadFailure: xm
-        } = Um;
-        xm(mm, Hm, dm, Am)
-      }), (Hm => {
-        console.warn(`${xm} ${mm} didn't load, and the report couldn't be sent`, dm.error, Hm)
-      }))
+    async function gm() {
+      const [{
+        checkShaderPackPreset: mm
+      }, {
+        loadShaderPackPreset: xm,
+        toStoredPreset: am
+      }] = await Promise.all([Qm.e(362).then((() => Qm(55009))), Qm.e(203).then((() => Qm(11086)))]);
+      return mm(new URLSearchParams(location.search)), am(await xm("low"), null, "low")
     }
   }
 };

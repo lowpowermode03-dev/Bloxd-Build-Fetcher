@@ -1,70 +1,51 @@
 export const id = 221;
 export const ids = [221];
 export const modules = {
-  11051: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      GameDistributionSdkAdaptor: () => kh
+  11226: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      EmptyBannerSdkAdaptor: () => Om,
+      UnusedBannerSdkAdaptor: () => nm
     });
-    var xh = Bh(1746),
-      Vh = Bh(1436);
-    class kh extends xh.d {
-      constructor(hh) {
-        super(), this.setOnEndCb = hh, this.name = "gamedistribution"
+    var am = Qm(2389),
+      Xm = Qm(1741);
+    class Om extends Xm.e {
+      constructor(mm) {
+        super(), this.wrapperDepth = mm, this.name = "emptybanners", this.slots = new WeakMap
       }
-      static async setup() {
-        let hh;
-        let bh;
-        return window.GD_OPTIONS = {
-          gameId: "b35b336d21654aa5a378480d13ed7225",
-          onEvent: Bh => {
-            const xh = () => {
-              bh && (window.adCompleteSoResume(), bh = !1), hh && (hh(), hh = null)
-            };
-            switch (Bh.name) {
-              case "SDK_GAME_START":
-                console.log("Gamedis SDK_GAME_START"), bh = !1, hh ? (hh(), hh = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
-                break;
-              case "SDK_GAME_PAUSE":
-                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
-                  preventMovement: !0
-                }), bh = !0;
-                break;
-              case "SDK_ERROR":
-                console.error("Gamedis SDK_ERROR fired"), xh();
-                break;
-              case "SDK_GDPR_TRACKING":
-              case "SDK_GDPR_TARGETING":
-              default:
-                break;
-              case "AD_ERROR":
-                console.error("Gamedis AD_ERROR fired"), xh();
-                break;
-              case "AD_IS_ALREADY_RUNNING":
-                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), xh();
-                break;
-              case "DISPLAYAD_ERROR":
-                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(Bh)
-            }
+      renderBanner(mm) {
+        var xm;
+        const Qm = document.getElementById(mm.divId);
+        if (null === Qm) return void console.warn(`AD ${mm.divId}: no slot for the empty box`);
+        this.slots.set(mm, Qm);
+        ! function(mm, xm, Qm) {
+          let {
+            width: am,
+            height: Xm
+          } = xm, Om = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          const nm = document.createElement("iframe");
+          nm.style.cssText = `display:block;width:${am}px;height:${Xm}px;border:0`, Qm(nm);
+          let gm = document.createElement("div");
+          gm.append(nm);
+          for (let Ym = 0; Ym < Om; Ym++) {
+            const mm = document.createElement("div");
+            mm.append(gm), gm = mm
           }
-        }, await (0, Vh.c)("https://html5.api.gamedistribution.com/main.min.js", {
-          id: "gamedistribution-jssdk"
-        }), new kh((bh => {
-          hh = bh
-        }))
+          mm.replaceChildren(gm)
+        }(Qm, null !== (xm = "responsive" === mm.dims ? (0, am.h)(mm.width, mm.height) : null) && void 0 !== xm ? xm : mm, (mm => {
+          mm.title = "Empty ad place", mm.tabIndex = -1, mm.style.pointerEvents = "none", mm.style.background = "rgba(128, 128, 128, 0.35)"
+        }), this.wrapperDepth)
       }
-      playVideoAd(hh, bh) {
-        this.setOnEndCb(hh), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
+      clearBanner(mm) {
+        var xm;
+        null === (xm = this.slots.get(mm)) || void 0 === xm || xm.replaceChildren()
       }
-      willRequestBanner() {
-        return void 0 !== window.gdsdk.AdType.Display
-      }
-      renderBanner(hh) {
-        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(hh.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, hh.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
-          containerId: hh.divId
-        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((hh => console.info(hh)))) : console.error("window.gdsdk.AdType.Display is undefined")
+    }
+    class nm extends Xm.e {
+      canShowBloxdAd() {
+        return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

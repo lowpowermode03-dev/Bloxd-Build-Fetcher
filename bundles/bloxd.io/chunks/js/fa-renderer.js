@@ -1,128 +1,128 @@
-/*! For license information please see sc9uua.fa-renderer.d655210f.chunk.js.LICENSE.txt */
+/*! For license information please see f61kqq.fa-renderer.4a610b1c.chunk.js.LICENSE.txt */
 export const id = 42;
 export const ids = [42];
 export const modules = {
-  11281: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      FontAwesomeIcon: () => qm
+  11270: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      FontAwesomeIcon: () => om
     });
-    var dm = Um(11276),
-      xm = Um(8775),
-      Am = Um.n(xm),
-      Dm = Um(50);
+    var am = Qm(11264),
+      Xm = Qm(8714),
+      Om = Qm.n(Xm),
+      nm = Qm(54);
 
-    function Bm(mm, Hm) {
-      (null == Hm || Hm > mm.length) && (Hm = mm.length);
-      for (var Um = 0, dm = Array(Hm); Um < Hm; Um++) dm[Um] = mm[Um];
-      return dm
+    function gm(mm, xm) {
+      (null == xm || xm > mm.length) && (xm = mm.length);
+      for (var Qm = 0, am = Array(xm); Qm < xm; Qm++) am[Qm] = mm[Qm];
+      return am
     }
 
-    function Pm(mm, Hm, Um) {
-      return (Hm = function(mm) {
-        var Hm = function(mm, Hm) {
+    function Ym(mm, xm, Qm) {
+      return (xm = function(mm) {
+        var xm = function(mm, xm) {
           if ("object" != typeof mm || !mm) return mm;
-          var Um = mm[Symbol.toPrimitive];
-          if (void 0 !== Um) {
-            var dm = Um.call(mm, Hm || "default");
-            if ("object" != typeof dm) return dm;
+          var Qm = mm[Symbol.toPrimitive];
+          if (void 0 !== Qm) {
+            var am = Qm.call(mm, xm || "default");
+            if ("object" != typeof am) return am;
             throw new TypeError("@@toPrimitive must return a primitive value.")
           }
-          return ("string" === Hm ? String : Number)(mm)
+          return ("string" === xm ? String : Number)(mm)
         }(mm, "string");
-        return "symbol" == typeof Hm ? Hm : Hm + ""
-      }(Hm)) in mm ? Object.defineProperty(mm, Hm, {
-        value: Um,
+        return "symbol" == typeof xm ? xm : xm + ""
+      }(xm)) in mm ? Object.defineProperty(mm, xm, {
+        value: Qm,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : mm[Hm] = Um, mm
+      }) : mm[xm] = Qm, mm
     }
 
-    function Lm(mm, Hm) {
-      var Um = Object.keys(mm);
+    function cm(mm, xm) {
+      var Qm = Object.keys(mm);
       if (Object.getOwnPropertySymbols) {
-        var dm = Object.getOwnPropertySymbols(mm);
-        Hm && (dm = dm.filter((function(Hm) {
-          return Object.getOwnPropertyDescriptor(mm, Hm).enumerable
-        }))), Um.push.apply(Um, dm)
+        var am = Object.getOwnPropertySymbols(mm);
+        xm && (am = am.filter((function(xm) {
+          return Object.getOwnPropertyDescriptor(mm, xm).enumerable
+        }))), Qm.push.apply(Qm, am)
       }
-      return Um
+      return Qm
     }
 
-    function Fm(mm) {
-      for (var Hm = 1; Hm < arguments.length; Hm++) {
-        var Um = null != arguments[Hm] ? arguments[Hm] : {};
-        Hm % 2 ? Lm(Object(Um), !0).forEach((function(Hm) {
-          Pm(mm, Hm, Um[Hm])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(mm, Object.getOwnPropertyDescriptors(Um)) : Lm(Object(Um)).forEach((function(Hm) {
-          Object.defineProperty(mm, Hm, Object.getOwnPropertyDescriptor(Um, Hm))
+    function Km(mm) {
+      for (var xm = 1; xm < arguments.length; xm++) {
+        var Qm = null != arguments[xm] ? arguments[xm] : {};
+        xm % 2 ? cm(Object(Qm), !0).forEach((function(xm) {
+          Ym(mm, xm, Qm[xm])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(mm, Object.getOwnPropertyDescriptors(Qm)) : cm(Object(Qm)).forEach((function(xm) {
+          Object.defineProperty(mm, xm, Object.getOwnPropertyDescriptor(Qm, xm))
         }))
       }
       return mm
     }
 
-    function hm(mm, Hm) {
+    function ym(mm, xm) {
       return function(mm) {
         if (Array.isArray(mm)) return mm
-      }(mm) || function(mm, Hm) {
-        var Um = null == mm ? null : "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
-        if (null != Um) {
-          var dm, xm, Am, Dm, Bm = [],
-            Pm = !0,
-            Lm = !1;
+      }(mm) || function(mm, xm) {
+        var Qm = null == mm ? null : "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
+        if (null != Qm) {
+          var am, Xm, Om, nm, gm = [],
+            Ym = !0,
+            cm = !1;
           try {
-            if (Am = (Um = Um.call(mm)).next, 0 === Hm) {
-              if (Object(Um) !== Um) return;
-              Pm = !1
+            if (Om = (Qm = Qm.call(mm)).next, 0 === xm) {
+              if (Object(Qm) !== Qm) return;
+              Ym = !1
             } else
-              for (; !(Pm = (dm = Am.call(Um)).done) && (Bm.push(dm.value), Bm.length !== Hm); Pm = !0);
+              for (; !(Ym = (am = Om.call(Qm)).done) && (gm.push(am.value), gm.length !== xm); Ym = !0);
           } catch (mm) {
-            Lm = !0, xm = mm
+            cm = !0, Xm = mm
           } finally {
             try {
-              if (!Pm && null != Um.return && (Dm = Um.return(), Object(Dm) !== Dm)) return
+              if (!Ym && null != Qm.return && (nm = Qm.return(), Object(nm) !== nm)) return
             } finally {
-              if (Lm) throw xm
+              if (cm) throw Xm
             }
           }
-          return Bm
+          return gm
         }
-      }(mm, Hm) || km(mm, Hm) || function() {
+      }(mm, xm) || bm(mm, xm) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function bm(mm) {
+    function em(mm) {
       return function(mm) {
-        if (Array.isArray(mm)) return Bm(mm)
+        if (Array.isArray(mm)) return gm(mm)
       }(mm) || function(mm) {
         if ("undefined" != typeof Symbol && null != mm[Symbol.iterator] || null != mm["@@iterator"]) return Array.from(mm)
-      }(mm) || km(mm) || function() {
+      }(mm) || bm(mm) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function am(mm) {
-      return am = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(mm) {
+    function Fm(mm) {
+      return Fm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(mm) {
         return typeof mm
       } : function(mm) {
         return mm && "function" == typeof Symbol && mm.constructor === Symbol && mm !== Symbol.prototype ? "symbol" : typeof mm
-      }, am(mm)
+      }, Fm(mm)
     }
 
-    function km(mm, Hm) {
+    function bm(mm, xm) {
       if (mm) {
-        if ("string" == typeof mm) return Bm(mm, Hm);
-        var Um = {}.toString.call(mm).slice(8, -1);
-        return "Object" === Um && mm.constructor && (Um = mm.constructor.name), "Map" === Um || "Set" === Um ? Array.from(mm) : "Arguments" === Um || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Um) ? Bm(mm, Hm) : void 0
+        if ("string" == typeof mm) return gm(mm, xm);
+        var Qm = {}.toString.call(mm).slice(8, -1);
+        return "Object" === Qm && mm.constructor && (Qm = mm.constructor.name), "Map" === Qm || "Set" === Qm ? Array.from(mm) : "Arguments" === Qm || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Qm) ? gm(mm, xm) : void 0
       }
     }
-    var Rm;
+    var Vm;
     try {
-      var lm = Um(11289);
-      Rm = lm.version
-    } catch (Xm) {
-      Rm = "undefined" !== typeof process && {
+      var Dm = Qm(11273);
+      Vm = Dm.version
+    } catch (Tm) {
+      Vm = "undefined" !== typeof process && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -133,83 +133,83 @@ export const modules = {
       }.FA_VERSION || "7.0.0"
     }
 
-    function Im(mm) {
-      var Hm = mm.beat,
-        Um = mm.fade,
-        dm = mm.beatFade,
-        xm = mm.bounce,
-        Am = mm.shake,
-        Dm = mm.flash,
-        Bm = mm.spin,
-        Lm = mm.spinPulse,
-        Fm = mm.spinReverse,
-        bm = mm.pulse,
-        am = mm.fixedWidth,
-        km = mm.inverse,
-        lm = mm.border,
-        Im = mm.listItem,
-        Nm = mm.flip,
-        sm = mm.size,
-        pm = mm.rotation,
-        Mm = mm.pull,
-        Km = mm.swapOpacity,
-        Qm = mm.rotateBy,
-        qm = mm.widthAuto,
-        cm = function(mm, Hm) {
-          for (var Um = hm(mm.split("-"), 2), dm = Um[0], xm = Um[1], Am = hm(Hm.split("-"), 2), Dm = Am[0], Bm = Am[1], Pm = dm.split("."), Lm = Dm.split("."), Fm = 0; Fm < Math.max(Pm.length, Lm.length); Fm++) {
-            var bm = Pm[Fm] || "0",
-              am = Lm[Fm] || "0",
-              km = parseInt(bm, 10),
-              Rm = parseInt(am, 10);
-            if (km !== Rm) return km > Rm
+    function um(mm) {
+      var xm = mm.beat,
+        Qm = mm.fade,
+        am = mm.beatFade,
+        Xm = mm.bounce,
+        Om = mm.shake,
+        nm = mm.flash,
+        gm = mm.spin,
+        cm = mm.spinPulse,
+        Km = mm.spinReverse,
+        em = mm.pulse,
+        Fm = mm.fixedWidth,
+        bm = mm.inverse,
+        Dm = mm.border,
+        um = mm.listItem,
+        Pm = mm.flip,
+        tm = mm.size,
+        Jm = mm.rotation,
+        Am = mm.pull,
+        Zm = mm.swapOpacity,
+        km = mm.rotateBy,
+        om = mm.widthAuto,
+        Sm = function(mm, xm) {
+          for (var Qm = ym(mm.split("-"), 2), am = Qm[0], Xm = Qm[1], Om = ym(xm.split("-"), 2), nm = Om[0], gm = Om[1], Ym = am.split("."), cm = nm.split("."), Km = 0; Km < Math.max(Ym.length, cm.length); Km++) {
+            var em = Ym[Km] || "0",
+              Fm = cm[Km] || "0",
+              bm = parseInt(em, 10),
+              Vm = parseInt(Fm, 10);
+            if (bm !== Vm) return bm > Vm
           }
-          for (var lm = 0; lm < Math.max(Pm.length, Lm.length); lm++) {
-            var Im = Pm[lm] || "0",
-              Nm = Lm[lm] || "0";
-            if (Im !== Nm && Im.length !== Nm.length) return Im.length < Nm.length
+          for (var Dm = 0; Dm < Math.max(Ym.length, cm.length); Dm++) {
+            var um = Ym[Dm] || "0",
+              Pm = cm[Dm] || "0";
+            if (um !== Pm && um.length !== Pm.length) return um.length < Pm.length
           }
-          return !(xm && !Bm)
-        }(Rm, "7.0.0"),
-        Xm = Pm(Pm(Pm(Pm(Pm(Pm({
-          "fa-beat": Hm,
-          "fa-fade": Um,
-          "fa-beat-fade": dm,
-          "fa-bounce": xm,
-          "fa-shake": Am,
-          "fa-flash": Dm,
-          "fa-spin": Bm,
-          "fa-spin-reverse": Fm,
-          "fa-spin-pulse": Lm,
-          "fa-pulse": bm,
-          "fa-fw": am,
-          "fa-inverse": km,
-          "fa-border": lm,
-          "fa-li": Im,
-          "fa-flip": !0 === Nm,
-          "fa-flip-horizontal": "horizontal" === Nm || "both" === Nm,
-          "fa-flip-vertical": "vertical" === Nm || "both" === Nm
-        }, "fa-".concat(sm), "undefined" !== typeof sm && null !== sm), "fa-rotate-".concat(pm), "undefined" !== typeof pm && null !== pm && 0 !== pm), "fa-pull-".concat(Mm), "undefined" !== typeof Mm && null !== Mm), "fa-swap-opacity", Km), "fa-rotate-by", cm && Qm), "fa-width-auto", cm && qm);
-      return Object.keys(Xm).map((function(mm) {
-        return Xm[mm] ? mm : null
+          return !(Xm && !gm)
+        }(Vm, "7.0.0"),
+        Tm = Ym(Ym(Ym(Ym(Ym(Ym({
+          "fa-beat": xm,
+          "fa-fade": Qm,
+          "fa-beat-fade": am,
+          "fa-bounce": Xm,
+          "fa-shake": Om,
+          "fa-flash": nm,
+          "fa-spin": gm,
+          "fa-spin-reverse": Km,
+          "fa-spin-pulse": cm,
+          "fa-pulse": em,
+          "fa-fw": Fm,
+          "fa-inverse": bm,
+          "fa-border": Dm,
+          "fa-li": um,
+          "fa-flip": !0 === Pm,
+          "fa-flip-horizontal": "horizontal" === Pm || "both" === Pm,
+          "fa-flip-vertical": "vertical" === Pm || "both" === Pm
+        }, "fa-".concat(tm), "undefined" !== typeof tm && null !== tm), "fa-rotate-".concat(Jm), "undefined" !== typeof Jm && null !== Jm && 0 !== Jm), "fa-pull-".concat(Am), "undefined" !== typeof Am && null !== Am), "fa-swap-opacity", Zm), "fa-rotate-by", Sm && km), "fa-width-auto", Sm && om);
+      return Object.keys(Tm).map((function(mm) {
+        return Tm[mm] ? mm : null
       })).filter((function(mm) {
         return mm
       }))
     }
 
-    function Nm(mm) {
-      return Hm = mm, (Hm -= 0) === Hm ? mm : (mm = mm.replace(/[\-_\s]+(.)?/g, (function(mm, Hm) {
-        return Hm ? Hm.toUpperCase() : ""
+    function Pm(mm) {
+      return xm = mm, (xm -= 0) === xm ? mm : (mm = mm.replace(/[\-_\s]+(.)?/g, (function(mm, xm) {
+        return xm ? xm.toUpperCase() : ""
       }))).substr(0, 1).toLowerCase() + mm.substr(1);
-      var Hm
+      var xm
     }
-    var sm = ["style"];
-    var pm = !1;
+    var tm = ["style"];
+    var Jm = !1;
     try {
-      pm = !0
-    } catch (Xm) {}
+      Jm = !0
+    } catch (Tm) {}
 
-    function Mm(mm) {
-      return mm && "object" === am(mm) && mm.prefix && mm.iconName && mm.icon ? mm : dm.parse.icon ? dm.parse.icon(mm) : null === mm ? null : mm && "object" === am(mm) && mm.prefix && mm.iconName ? mm : Array.isArray(mm) && 2 === mm.length ? {
+    function Am(mm) {
+      return mm && "object" === Fm(mm) && mm.prefix && mm.iconName && mm.icon ? mm : am.parse.icon ? am.parse.icon(mm) : null === mm ? null : mm && "object" === Fm(mm) && mm.prefix && mm.iconName ? mm : Array.isArray(mm) && 2 === mm.length ? {
         prefix: mm[0],
         iconName: mm[1]
       } : "string" === typeof mm ? {
@@ -218,10 +218,10 @@ export const modules = {
       } : void 0
     }
 
-    function Km(mm, Hm) {
-      return Array.isArray(Hm) && Hm.length > 0 || !Array.isArray(Hm) && Hm ? Pm({}, mm, Hm) : {}
+    function Zm(mm, xm) {
+      return Array.isArray(xm) && xm.length > 0 || !Array.isArray(xm) && xm ? Ym({}, mm, xm) : {}
     }
-    var Qm = {
+    var km = {
         border: !1,
         className: "",
         mask: null,
@@ -251,140 +251,140 @@ export const modules = {
         swapOpacity: !1,
         widthAuto: !1
       },
-      qm = Dm.forwardRef((function(mm, Hm) {
-        var Um = Fm(Fm({}, Qm), mm),
-          xm = Um.icon,
-          Am = Um.mask,
-          Dm = Um.symbol,
-          Bm = Um.className,
-          Pm = Um.title,
-          Lm = Um.titleId,
-          hm = Um.maskId,
-          am = Mm(xm),
-          km = Km("classes", [].concat(bm(Im(Um)), bm((Bm || "").split(" ")))),
-          Rm = Km("transform", "string" === typeof Um.transform ? dm.parse.transform(Um.transform) : Um.transform),
-          lm = Km("mask", Mm(Am)),
-          Nm = (0, dm.icon)(am, Fm(Fm(Fm(Fm({}, km), Rm), lm), {}, {
-            symbol: Dm,
-            title: Pm,
-            titleId: Lm,
-            maskId: hm
+      om = nm.forwardRef((function(mm, xm) {
+        var Qm = Km(Km({}, km), mm),
+          Xm = Qm.icon,
+          Om = Qm.mask,
+          nm = Qm.symbol,
+          gm = Qm.className,
+          Ym = Qm.title,
+          cm = Qm.titleId,
+          ym = Qm.maskId,
+          Fm = Am(Xm),
+          bm = Zm("classes", [].concat(em(um(Qm)), em((gm || "").split(" ")))),
+          Vm = Zm("transform", "string" === typeof Qm.transform ? am.parse.transform(Qm.transform) : Qm.transform),
+          Dm = Zm("mask", Am(Om)),
+          Pm = (0, am.icon)(Fm, Km(Km(Km(Km({}, bm), Vm), Dm), {}, {
+            symbol: nm,
+            title: Ym,
+            titleId: cm,
+            maskId: ym
           }));
-        if (!Nm) return function() {
+        if (!Pm) return function() {
           var mm;
-          !pm && console && "function" === typeof console.error && (mm = console).error.apply(mm, arguments)
-        }("Could not find icon", am), null;
-        var sm = Nm.abstract,
-          qm = {
-            ref: Hm
+          !Jm && console && "function" === typeof console.error && (mm = console).error.apply(mm, arguments)
+        }("Could not find icon", Fm), null;
+        var tm = Pm.abstract,
+          om = {
+            ref: xm
           };
-        return Object.keys(Um).forEach((function(mm) {
-          Qm.hasOwnProperty(mm) || (qm[mm] = Um[mm])
-        })), cm(sm[0], qm)
+        return Object.keys(Qm).forEach((function(mm) {
+          km.hasOwnProperty(mm) || (om[mm] = Qm[mm])
+        })), Sm(tm[0], om)
       }));
-    qm.displayName = "FontAwesomeIcon", qm.propTypes = {
-      beat: Am().bool,
-      border: Am().bool,
-      beatFade: Am().bool,
-      bounce: Am().bool,
-      className: Am().string,
-      fade: Am().bool,
-      flash: Am().bool,
-      mask: Am().oneOfType([Am().object, Am().array, Am().string]),
-      maskId: Am().string,
-      fixedWidth: Am().bool,
-      inverse: Am().bool,
-      flip: Am().oneOf([!0, !1, "horizontal", "vertical", "both"]),
-      icon: Am().oneOfType([Am().object, Am().array, Am().string]),
-      listItem: Am().bool,
-      pull: Am().oneOf(["right", "left"]),
-      pulse: Am().bool,
-      rotation: Am().oneOf([0, 90, 180, 270]),
-      rotateBy: Am().bool,
-      shake: Am().bool,
-      size: Am().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
-      spin: Am().bool,
-      spinPulse: Am().bool,
-      spinReverse: Am().bool,
-      symbol: Am().oneOfType([Am().bool, Am().string]),
-      title: Am().string,
-      titleId: Am().string,
-      transform: Am().oneOfType([Am().string, Am().object]),
-      swapOpacity: Am().bool,
-      widthAuto: Am().bool
+    om.displayName = "FontAwesomeIcon", om.propTypes = {
+      beat: Om().bool,
+      border: Om().bool,
+      beatFade: Om().bool,
+      bounce: Om().bool,
+      className: Om().string,
+      fade: Om().bool,
+      flash: Om().bool,
+      mask: Om().oneOfType([Om().object, Om().array, Om().string]),
+      maskId: Om().string,
+      fixedWidth: Om().bool,
+      inverse: Om().bool,
+      flip: Om().oneOf([!0, !1, "horizontal", "vertical", "both"]),
+      icon: Om().oneOfType([Om().object, Om().array, Om().string]),
+      listItem: Om().bool,
+      pull: Om().oneOf(["right", "left"]),
+      pulse: Om().bool,
+      rotation: Om().oneOf([0, 90, 180, 270]),
+      rotateBy: Om().bool,
+      shake: Om().bool,
+      size: Om().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
+      spin: Om().bool,
+      spinPulse: Om().bool,
+      spinReverse: Om().bool,
+      symbol: Om().oneOfType([Om().bool, Om().string]),
+      title: Om().string,
+      titleId: Om().string,
+      transform: Om().oneOfType([Om().string, Om().object]),
+      swapOpacity: Om().bool,
+      widthAuto: Om().bool
     };
-    var cm = function mm(Hm, Um) {
-      var dm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      if ("string" === typeof Um) return Um;
-      var xm = (Um.children || []).map((function(Um) {
-          return mm(Hm, Um)
+    var Sm = function mm(xm, Qm) {
+      var am = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      if ("string" === typeof Qm) return Qm;
+      var Xm = (Qm.children || []).map((function(Qm) {
+          return mm(xm, Qm)
         })),
-        Am = Object.keys(Um.attributes || {}).reduce((function(mm, Hm) {
-          var dm = Um.attributes[Hm];
-          switch (Hm) {
+        Om = Object.keys(Qm.attributes || {}).reduce((function(mm, xm) {
+          var am = Qm.attributes[xm];
+          switch (xm) {
             case "class":
-              mm.attrs.className = dm, delete Um.attributes.class;
+              mm.attrs.className = am, delete Qm.attributes.class;
               break;
             case "style":
-              mm.attrs.style = dm.split(";").map((function(mm) {
+              mm.attrs.style = am.split(";").map((function(mm) {
                 return mm.trim()
               })).filter((function(mm) {
                 return mm
-              })).reduce((function(mm, Hm) {
-                var Um, dm = Hm.indexOf(":"),
-                  xm = Nm(Hm.slice(0, dm)),
-                  Am = Hm.slice(dm + 1).trim();
-                return xm.startsWith("webkit") ? mm[(Um = xm, Um.charAt(0).toUpperCase() + Um.slice(1))] = Am : mm[xm] = Am, mm
+              })).reduce((function(mm, xm) {
+                var Qm, am = xm.indexOf(":"),
+                  Xm = Pm(xm.slice(0, am)),
+                  Om = xm.slice(am + 1).trim();
+                return Xm.startsWith("webkit") ? mm[(Qm = Xm, Qm.charAt(0).toUpperCase() + Qm.slice(1))] = Om : mm[Xm] = Om, mm
               }), {});
               break;
             default:
-              0 === Hm.indexOf("aria-") || 0 === Hm.indexOf("data-") ? mm.attrs[Hm.toLowerCase()] = dm : mm.attrs[Nm(Hm)] = dm
+              0 === xm.indexOf("aria-") || 0 === xm.indexOf("data-") ? mm.attrs[xm.toLowerCase()] = am : mm.attrs[Pm(xm)] = am
           }
           return mm
         }), {
           attrs: {}
         }),
-        Dm = dm.style,
-        Bm = void 0 === Dm ? {} : Dm,
-        Pm = function(mm, Hm) {
+        nm = am.style,
+        gm = void 0 === nm ? {} : nm,
+        Ym = function(mm, xm) {
           if (null == mm) return {};
-          var Um, dm, xm = function(mm, Hm) {
+          var Qm, am, Xm = function(mm, xm) {
             if (null == mm) return {};
-            var Um = {};
-            for (var dm in mm)
-              if ({}.hasOwnProperty.call(mm, dm)) {
-                if (-1 !== Hm.indexOf(dm)) continue;
-                Um[dm] = mm[dm]
-              } return Um
-          }(mm, Hm);
+            var Qm = {};
+            for (var am in mm)
+              if ({}.hasOwnProperty.call(mm, am)) {
+                if (-1 !== xm.indexOf(am)) continue;
+                Qm[am] = mm[am]
+              } return Qm
+          }(mm, xm);
           if (Object.getOwnPropertySymbols) {
-            var Am = Object.getOwnPropertySymbols(mm);
-            for (dm = 0; dm < Am.length; dm++) Um = Am[dm], -1 === Hm.indexOf(Um) && {}.propertyIsEnumerable.call(mm, Um) && (xm[Um] = mm[Um])
+            var Om = Object.getOwnPropertySymbols(mm);
+            for (am = 0; am < Om.length; am++) Qm = Om[am], -1 === xm.indexOf(Qm) && {}.propertyIsEnumerable.call(mm, Qm) && (Xm[Qm] = mm[Qm])
           }
-          return xm
-        }(dm, sm);
-      return Am.attrs.style = Fm(Fm({}, Am.attrs.style), Bm), Hm.apply(void 0, [Um.tag, Fm(Fm({}, Am.attrs), Pm)].concat(bm(xm)))
-    }.bind(null, Dm.createElement)
+          return Xm
+        }(am, tm);
+      return Om.attrs.style = Km(Km({}, Om.attrs.style), gm), xm.apply(void 0, [Qm.tag, Km(Km({}, Om.attrs), Ym)].concat(em(Xm)))
+    }.bind(null, nm.createElement)
   },
-  8784: (mm, Hm, Um) => {
-    var dm = Um(8787);
+  8720: (mm, xm, Qm) => {
+    var am = Qm(8728);
 
-    function xm() {}
+    function Xm() {}
 
-    function Am() {}
-    Am.resetWarningCache = xm, mm.exports = function() {
-      function mm(mm, Hm, Um, xm, Am, Dm) {
-        if (Dm !== dm) {
-          var Bm = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Bm.name = "Invariant Violation", Bm
+    function Om() {}
+    Om.resetWarningCache = Xm, mm.exports = function() {
+      function mm(mm, xm, Qm, Xm, Om, nm) {
+        if (nm !== am) {
+          var gm = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw gm.name = "Invariant Violation", gm
         }
       }
 
-      function Hm() {
+      function xm() {
         return mm
       }
       mm.isRequired = mm;
-      var Um = {
+      var Qm = {
         array: mm,
         bigint: mm,
         bool: mm,
@@ -394,226 +394,226 @@ export const modules = {
         string: mm,
         symbol: mm,
         any: mm,
-        arrayOf: Hm,
+        arrayOf: xm,
         element: mm,
         elementType: mm,
-        instanceOf: Hm,
+        instanceOf: xm,
         node: mm,
-        objectOf: Hm,
-        oneOf: Hm,
-        oneOfType: Hm,
-        shape: Hm,
-        exact: Hm,
-        checkPropTypes: Am,
-        resetWarningCache: xm
+        objectOf: xm,
+        oneOf: xm,
+        oneOfType: xm,
+        shape: xm,
+        exact: xm,
+        checkPropTypes: Om,
+        resetWarningCache: Xm
       };
-      return Um.PropTypes = Um, Um
+      return Qm.PropTypes = Qm, Qm
     }
   },
-  8775: (mm, Hm, Um) => {
-    mm.exports = Um(8784)()
+  8714: (mm, xm, Qm) => {
+    mm.exports = Qm(8720)()
   },
-  8787: mm => {
+  8728: mm => {
     mm.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  11276: (mm, Hm, Um) => {
-    function dm(mm, Hm) {
-      (null == Hm || Hm > mm.length) && (Hm = mm.length);
-      for (var Um = 0, dm = Array(Hm); Um < Hm; Um++) dm[Um] = mm[Um];
-      return dm
+  11264: (mm, xm, Qm) => {
+    function am(mm, xm) {
+      (null == xm || xm > mm.length) && (xm = mm.length);
+      for (var Qm = 0, am = Array(xm); Qm < xm; Qm++) am[Qm] = mm[Qm];
+      return am
     }
 
-    function xm(mm, Hm) {
-      for (var Um = 0; Um < Hm.length; Um++) {
-        var dm = Hm[Um];
-        dm.enumerable = dm.enumerable || !1, dm.configurable = !0, "value" in dm && (dm.writable = !0), Object.defineProperty(mm, hm(dm.key), dm)
+    function Xm(mm, xm) {
+      for (var Qm = 0; Qm < xm.length; Qm++) {
+        var am = xm[Qm];
+        am.enumerable = am.enumerable || !1, am.configurable = !0, "value" in am && (am.writable = !0), Object.defineProperty(mm, ym(am.key), am)
       }
     }
 
-    function Am(mm, Hm) {
-      var Um = "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
-      if (!Um) {
-        if (Array.isArray(mm) || (Um = am(mm)) || Hm && mm && "number" == typeof mm.length) {
-          Um && (mm = Um);
-          var dm = 0,
-            xm = function() {};
+    function Om(mm, xm) {
+      var Qm = "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
+      if (!Qm) {
+        if (Array.isArray(mm) || (Qm = Fm(mm)) || xm && mm && "number" == typeof mm.length) {
+          Qm && (mm = Qm);
+          var am = 0,
+            Xm = function() {};
           return {
-            s: xm,
+            s: Xm,
             n: function() {
-              return dm >= mm.length ? {
+              return am >= mm.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: mm[dm++]
+                value: mm[am++]
               }
             },
             e: function(mm) {
               throw mm
             },
-            f: xm
+            f: Xm
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var Am, Dm = !0,
-        Bm = !1;
+      var Om, nm = !0,
+        gm = !1;
       return {
         s: function() {
-          Um = Um.call(mm)
+          Qm = Qm.call(mm)
         },
         n: function() {
-          var mm = Um.next();
-          return Dm = mm.done, mm
+          var mm = Qm.next();
+          return nm = mm.done, mm
         },
         e: function(mm) {
-          Bm = !0, Am = mm
+          gm = !0, Om = mm
         },
         f: function() {
           try {
-            Dm || null == Um.return || Um.return()
+            nm || null == Qm.return || Qm.return()
           } finally {
-            if (Bm) throw Am
+            if (gm) throw Om
           }
         }
       }
     }
 
-    function Dm(mm, Hm, Um) {
-      return (Hm = hm(Hm)) in mm ? Object.defineProperty(mm, Hm, {
-        value: Um,
+    function nm(mm, xm, Qm) {
+      return (xm = ym(xm)) in mm ? Object.defineProperty(mm, xm, {
+        value: Qm,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : mm[Hm] = Um, mm
+      }) : mm[xm] = Qm, mm
     }
 
-    function Bm(mm, Hm) {
-      var Um = Object.keys(mm);
+    function gm(mm, xm) {
+      var Qm = Object.keys(mm);
       if (Object.getOwnPropertySymbols) {
-        var dm = Object.getOwnPropertySymbols(mm);
-        Hm && (dm = dm.filter((function(Hm) {
-          return Object.getOwnPropertyDescriptor(mm, Hm).enumerable
-        }))), Um.push.apply(Um, dm)
+        var am = Object.getOwnPropertySymbols(mm);
+        xm && (am = am.filter((function(xm) {
+          return Object.getOwnPropertyDescriptor(mm, xm).enumerable
+        }))), Qm.push.apply(Qm, am)
       }
-      return Um
+      return Qm
     }
 
-    function Pm(mm) {
-      for (var Hm = 1; Hm < arguments.length; Hm++) {
-        var Um = null != arguments[Hm] ? arguments[Hm] : {};
-        Hm % 2 ? Bm(Object(Um), !0).forEach((function(Hm) {
-          Dm(mm, Hm, Um[Hm])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(mm, Object.getOwnPropertyDescriptors(Um)) : Bm(Object(Um)).forEach((function(Hm) {
-          Object.defineProperty(mm, Hm, Object.getOwnPropertyDescriptor(Um, Hm))
+    function Ym(mm) {
+      for (var xm = 1; xm < arguments.length; xm++) {
+        var Qm = null != arguments[xm] ? arguments[xm] : {};
+        xm % 2 ? gm(Object(Qm), !0).forEach((function(xm) {
+          nm(mm, xm, Qm[xm])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(mm, Object.getOwnPropertyDescriptors(Qm)) : gm(Object(Qm)).forEach((function(xm) {
+          Object.defineProperty(mm, xm, Object.getOwnPropertyDescriptor(Qm, xm))
         }))
       }
       return mm
     }
 
-    function Lm(mm, Hm) {
+    function cm(mm, xm) {
       return function(mm) {
         if (Array.isArray(mm)) return mm
-      }(mm) || function(mm, Hm) {
-        var Um = null == mm ? null : "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
-        if (null != Um) {
-          var dm, xm, Am, Dm, Bm = [],
-            Pm = !0,
-            Lm = !1;
+      }(mm) || function(mm, xm) {
+        var Qm = null == mm ? null : "undefined" != typeof Symbol && mm[Symbol.iterator] || mm["@@iterator"];
+        if (null != Qm) {
+          var am, Xm, Om, nm, gm = [],
+            Ym = !0,
+            cm = !1;
           try {
-            if (Am = (Um = Um.call(mm)).next, 0 === Hm) {
-              if (Object(Um) !== Um) return;
-              Pm = !1
+            if (Om = (Qm = Qm.call(mm)).next, 0 === xm) {
+              if (Object(Qm) !== Qm) return;
+              Ym = !1
             } else
-              for (; !(Pm = (dm = Am.call(Um)).done) && (Bm.push(dm.value), Bm.length !== Hm); Pm = !0);
+              for (; !(Ym = (am = Om.call(Qm)).done) && (gm.push(am.value), gm.length !== xm); Ym = !0);
           } catch (mm) {
-            Lm = !0, xm = mm
+            cm = !0, Xm = mm
           } finally {
             try {
-              if (!Pm && null != Um.return && (Dm = Um.return(), Object(Dm) !== Dm)) return
+              if (!Ym && null != Qm.return && (nm = Qm.return(), Object(nm) !== nm)) return
             } finally {
-              if (Lm) throw xm
+              if (cm) throw Xm
             }
           }
-          return Bm
+          return gm
         }
-      }(mm, Hm) || am(mm, Hm) || function() {
+      }(mm, xm) || Fm(mm, xm) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function Fm(mm) {
+    function Km(mm) {
       return function(mm) {
-        if (Array.isArray(mm)) return dm(mm)
+        if (Array.isArray(mm)) return am(mm)
       }(mm) || function(mm) {
         if ("undefined" != typeof Symbol && null != mm[Symbol.iterator] || null != mm["@@iterator"]) return Array.from(mm)
-      }(mm) || am(mm) || function() {
+      }(mm) || Fm(mm) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function hm(mm) {
-      var Hm = function(mm, Hm) {
+    function ym(mm) {
+      var xm = function(mm, xm) {
         if ("object" != typeof mm || !mm) return mm;
-        var Um = mm[Symbol.toPrimitive];
-        if (void 0 !== Um) {
-          var dm = Um.call(mm, Hm || "default");
-          if ("object" != typeof dm) return dm;
+        var Qm = mm[Symbol.toPrimitive];
+        if (void 0 !== Qm) {
+          var am = Qm.call(mm, xm || "default");
+          if ("object" != typeof am) return am;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === Hm ? String : Number)(mm)
+        return ("string" === xm ? String : Number)(mm)
       }(mm, "string");
-      return "symbol" == typeof Hm ? Hm : Hm + ""
+      return "symbol" == typeof xm ? xm : xm + ""
     }
 
-    function bm(mm) {
-      return bm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(mm) {
+    function em(mm) {
+      return em = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(mm) {
         return typeof mm
       } : function(mm) {
         return mm && "function" == typeof Symbol && mm.constructor === Symbol && mm !== Symbol.prototype ? "symbol" : typeof mm
-      }, bm(mm)
+      }, em(mm)
     }
 
-    function am(mm, Hm) {
+    function Fm(mm, xm) {
       if (mm) {
-        if ("string" == typeof mm) return dm(mm, Hm);
-        var Um = {}.toString.call(mm).slice(8, -1);
-        return "Object" === Um && mm.constructor && (Um = mm.constructor.name), "Map" === Um || "Set" === Um ? Array.from(mm) : "Arguments" === Um || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Um) ? dm(mm, Hm) : void 0
+        if ("string" == typeof mm) return am(mm, xm);
+        var Qm = {}.toString.call(mm).slice(8, -1);
+        return "Object" === Qm && mm.constructor && (Qm = mm.constructor.name), "Map" === Qm || "Set" === Qm ? Array.from(mm) : "Arguments" === Qm || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Qm) ? am(mm, xm) : void 0
       }
     }
-    Um.r(Hm), Um.d(Hm, {
-      api: () => wU,
-      config: () => Ax,
-      counter: () => kx,
-      dom: () => Bx,
-      findIconDefinition: () => Lx,
-      icon: () => hx,
-      layer: () => bx,
-      library: () => Dx,
-      noAuto: () => xx,
-      parse: () => Px,
-      text: () => ax,
-      toHtml: () => Fx
+    Qm.r(xm), Qm.d(xm, {
+      api: () => CQ,
+      config: () => aX,
+      counter: () => yX,
+      dom: () => OX,
+      findIconDefinition: () => gX,
+      icon: () => vX,
+      layer: () => cX,
+      library: () => XX,
+      noAuto: () => QX,
+      parse: () => nX,
+      text: () => KX,
+      toHtml: () => YX
     });
-    var km = function() {},
-      Rm = {},
-      lm = {},
-      Im = null,
-      Nm = {
-        mark: km,
-        measure: km
+    var bm = function() {},
+      Vm = {},
+      Dm = {},
+      um = null,
+      Pm = {
+        mark: bm,
+        measure: bm
       };
     try {
-      "undefined" !== typeof window && (Rm = window), "undefined" !== typeof document && (lm = document), "undefined" !== typeof MutationObserver && (Im = MutationObserver), "undefined" !== typeof performance && (Nm = performance)
-    } catch (Em) {}
-    var sm, pm, Mm = (Rm.navigator || {}).userAgent,
-      Km = void 0 === Mm ? "" : Mm,
-      Qm = Rm,
-      qm = lm,
-      cm = Im,
-      Xm = Nm,
-      tm = (Qm.document, !!qm.documentElement && !!qm.head && "function" === typeof qm.addEventListener && "function" === typeof qm.createElement),
-      jm = ~Km.indexOf("MSIE") || ~Km.indexOf("Trident/"),
-      Zm = {
+      "undefined" !== typeof window && (Vm = window), "undefined" !== typeof document && (Dm = document), "undefined" !== typeof MutationObserver && (um = MutationObserver), "undefined" !== typeof performance && (Pm = performance)
+    } catch (im) {}
+    var tm, Jm, Am = (Vm.navigator || {}).userAgent,
+      Zm = void 0 === Am ? "" : Am,
+      km = Vm,
+      om = Dm,
+      Sm = um,
+      Tm = Pm,
+      rm = (km.document, !!om.documentElement && !!om.head && "function" === typeof om.addEventListener && "function" === typeof om.createElement),
+      dm = ~Zm.indexOf("MSIE") || ~Zm.indexOf("Trident/"),
+      sm = {
         classic: {
           fa: "solid",
           fas: "solid",
@@ -722,28 +722,28 @@ export const modules = {
           faufsb: "semibold"
         }
       },
-      Cm = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
-      nm = "classic",
-      om = "duotone",
-      zm = "sharp",
-      Jm = "sharp-duotone",
-      um = "chisel",
-      Tm = "etch",
-      em = "graphite",
-      Sm = "jelly",
-      rm = "jelly-duo",
-      gm = "jelly-fill",
-      ym = "notdog",
-      Em = "notdog-duo",
-      Vm = "slab",
-      Wm = "slab-press",
-      Om = "thumbprint",
-      fm = "utility",
-      Gm = "utility-duo",
-      wm = "utility-fill",
-      Ym = "whiteboard",
-      im = [nm, om, zm, Jm, um, Tm, em, Sm, rm, gm, ym, Em, Vm, Wm, Om, fm, Gm, wm, Ym],
-      mH = (Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(sm = {}, nm, "Classic"), om, "Duotone"), zm, "Sharp"), Jm, "Sharp Duotone"), um, "Chisel"), Tm, "Etch"), em, "Graphite"), Sm, "Jelly"), rm, "Jelly Duo"), gm, "Jelly Fill"), Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(sm, ym, "Notdog"), Em, "Notdog Duo"), Vm, "Slab"), Wm, "Slab Press"), Om, "Thumbprint"), fm, "Utility"), Gm, "Utility Duo"), wm, "Utility Fill"), Ym, "Whiteboard"), new Map([
+      Gm = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
+      fm = "classic",
+      hm = "duotone",
+      Um = "sharp",
+      Nm = "sharp-duotone",
+      wm = "chisel",
+      Im = "etch",
+      Em = "graphite",
+      Bm = "jelly",
+      pm = "jelly-duo",
+      lm = "jelly-fill",
+      Mm = "notdog",
+      im = "notdog-duo",
+      Wm = "slab",
+      jm = "slab-press",
+      qm = "thumbprint",
+      zm = "utility",
+      Lm = "utility-duo",
+      Cm = "utility-fill",
+      Rm = "whiteboard",
+      Hm = [fm, hm, Um, Nm, wm, Im, Em, Bm, pm, lm, Mm, im, Wm, jm, qm, zm, Lm, Cm, Rm],
+      mx = (nm(nm(nm(nm(nm(nm(nm(nm(nm(nm(tm = {}, fm, "Classic"), hm, "Duotone"), Um, "Sharp"), Nm, "Sharp Duotone"), wm, "Chisel"), Im, "Etch"), Em, "Graphite"), Bm, "Jelly"), pm, "Jelly Duo"), lm, "Jelly Fill"), nm(nm(nm(nm(nm(nm(nm(nm(nm(tm, Mm, "Notdog"), im, "Notdog Duo"), Wm, "Slab"), jm, "Slab Press"), qm, "Thumbprint"), zm, "Utility"), Lm, "Utility Duo"), Cm, "Utility Fill"), Rm, "Whiteboard"), new Map([
         ["classic", {
           defaultShortPrefixId: "fas",
           defaultStyleId: "solid",
@@ -878,26 +878,26 @@ export const modules = {
           defaultFontWeight: 600
         }]
       ])),
-      HH = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
-      UH = {
+      xx = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
+      Qx = {
         fak: "kit",
         "fa-kit": "kit"
       },
-      dH = {
+      ax = {
         fakd: "kit-duotone",
         "fa-kit-duotone": "kit-duotone"
       },
-      xH = (Dm(Dm({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      Xx = (nm(nm({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         kit: "fak"
       }),
-      AH = {
+      Ox = {
         "kit-duotone": "fakd"
       },
-      DH = "duotone-group",
-      BH = "swap-opacity",
-      PH = "primary",
-      LH = "secondary",
-      FH = (Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(pm = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(Dm(pm, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), Dm(Dm({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      nx = "duotone-group",
+      gx = "swap-opacity",
+      Yx = "primary",
+      vx = "secondary",
+      cx = (nm(nm(nm(nm(nm(nm(nm(nm(nm(nm(Jm = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), nm(nm(nm(nm(nm(nm(nm(nm(nm(Jm, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), nm(nm({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         classic: {
           fab: "fa-brands",
           fad: "fa-duotone",
@@ -969,10 +969,10 @@ export const modules = {
           faufsb: "fa-semibold"
         }
       }),
-      hH = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
-      bH = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-      aH = bH.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
-      kH = [].concat(Fm(Object.keys({
+      Kx = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
+      yx = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      ex = yx.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+      Fx = [].concat(Km(Object.keys({
         classic: ["fas", "far", "fal", "fat", "fad"],
         duotone: ["fadr", "fadl", "fadt"],
         sharp: ["fass", "fasr", "fasl", "fast"],
@@ -992,21 +992,21 @@ export const modules = {
         utility: ["fausb"],
         "utility-duo": ["faudsb"],
         "utility-fill": ["faufsb"]
-      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", DH, BH, PH, LH]).concat(bH.map((function(mm) {
+      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", nx, gx, Yx, vx]).concat(yx.map((function(mm) {
         return "".concat(mm, "x")
-      }))).concat(aH.map((function(mm) {
+      }))).concat(ex.map((function(mm) {
         return "w-".concat(mm)
       }))),
-      RH = "___FONT_AWESOME___",
-      lH = "svg-inline--fa",
-      IH = "data-fa-i2svg",
-      NH = "data-fa-pseudo-element",
-      sH = "data-prefix",
-      pH = "data-icon",
-      MH = "fontawesome-i2svg",
-      KH = ["HTML", "HEAD", "STYLE", "SCRIPT"],
-      QH = ["::before", "::after", ":before", ":after"],
-      qH = function() {
+      bx = "___FONT_AWESOME___",
+      Vx = "svg-inline--fa",
+      Dx = "data-fa-i2svg",
+      ux = "data-fa-pseudo-element",
+      Px = "data-prefix",
+      tx = "data-icon",
+      Jx = "fontawesome-i2svg",
+      Ax = ["HTML", "HEAD", "STYLE", "SCRIPT"],
+      Zx = ["::before", "::after", ":before", ":after"],
+      kx = function() {
         try {
           return !0
         } catch (mm) {
@@ -1014,19 +1014,19 @@ export const modules = {
         }
       }();
 
-    function cH(mm) {
+    function ox(mm) {
       return new Proxy(mm, {
-        get: function(mm, Hm) {
-          return Hm in mm ? mm[Hm] : mm[nm]
+        get: function(mm, xm) {
+          return xm in mm ? mm[xm] : mm[fm]
         }
       })
     }
-    var vH = Pm({}, Zm);
-    vH[nm] = Pm(Pm(Pm(Pm({}, {
+    var Sx = Ym({}, sm);
+    Sx[fm] = Ym(Ym(Ym(Ym({}, {
       "fa-duotone": "duotone"
-    }), Zm[nm]), UH), dH);
-    var XH = cH(vH),
-      tH = Pm({}, {
+    }), sm[fm]), Qx), ax);
+    var Tx = ox(Sx),
+      rx = Ym({}, {
         chisel: {
           regular: "facr"
         },
@@ -1098,16 +1098,16 @@ export const modules = {
           semibold: "fawsb"
         }
       });
-    tH[nm] = Pm(Pm(Pm(Pm({}, {
+    rx[fm] = Ym(Ym(Ym(Ym({}, {
       duotone: "fad"
-    }), tH[nm]), xH), AH);
-    var jH = cH(tH),
-      ZH = Pm({}, FH);
-    ZH[nm] = Pm(Pm({}, ZH[nm]), {
+    }), rx[fm]), Xx), Ox);
+    var dx = ox(rx),
+      sx = Ym({}, cx);
+    sx[fm] = Ym(Ym({}, sx[fm]), {
       fak: "fa-kit"
     });
-    var CH = cH(ZH),
-      nH = Pm({}, {
+    var Gx = ox(sx),
+      fx = Ym({}, {
         classic: {
           "fa-brands": "fab",
           "fa-duotone": "fad",
@@ -1179,14 +1179,14 @@ export const modules = {
           "fa-semibold": "faufsb"
         }
       });
-    nH[nm] = Pm(Pm({}, nH[nm]), {
+    fx[fm] = Ym(Ym({}, fx[fm]), {
       "fa-kit": "fak"
     });
-    cH(nH);
-    var oH = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
-      zH = "fa-layers-text",
-      JH = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
-      uH = (cH(Pm({}, {
+    ox(fx);
+    var hx = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
+      Ux = "fa-layers-text",
+      Nx = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
+      wx = (ox(Ym({}, {
         classic: {
           900: "fas",
           400: "far",
@@ -1258,15 +1258,15 @@ export const modules = {
           600: "faufsb"
         }
       })), ["class", "data-prefix", "data-icon", "data-fa-transform", "data-fa-mask"]),
-      TH = {
+      Ix = {
         GROUP: "duotone-group",
         SWAP_OPACITY: "swap-opacity",
         PRIMARY: "primary",
         SECONDARY: "secondary"
       },
-      eH = [].concat(Fm(["kit"]), Fm(kH)),
-      SH = Qm.FontAwesomeConfig || {};
-    if (qm && "function" === typeof qm.querySelector) {
+      Ex = [].concat(Km(["kit"]), Km(Fx)),
+      Bx = km.FontAwesomeConfig || {};
+    if (om && "function" === typeof om.querySelector) {
       [
         ["data-family-prefix", "familyPrefix"],
         ["data-css-prefix", "cssPrefix"],
@@ -1284,23 +1284,23 @@ export const modules = {
         ["data-measure-performance", "measurePerformance"],
         ["data-show-missing-icons", "showMissingIcons"]
       ].forEach((function(mm) {
-        var Hm = Lm(mm, 2),
-          Um = Hm[0],
-          dm = Hm[1],
-          xm = function(mm) {
+        var xm = cm(mm, 2),
+          Qm = xm[0],
+          am = xm[1],
+          Xm = function(mm) {
             return "" === mm || "false" !== mm && ("true" === mm || mm)
           }(function(mm) {
-            var Hm = qm.querySelector("script[" + mm + "]");
-            if (Hm) return Hm.getAttribute(mm)
-          }(Um));
-        void 0 !== xm && null !== xm && (SH[dm] = xm)
+            var xm = om.querySelector("script[" + mm + "]");
+            if (xm) return xm.getAttribute(mm)
+          }(Qm));
+        void 0 !== Xm && null !== Xm && (Bx[am] = Xm)
       }))
     }
-    var rH = {
+    var px = {
       styleDefault: "solid",
-      familyDefault: nm,
+      familyDefault: fm,
       cssPrefix: "fa",
-      replacementClass: lH,
+      replacementClass: Vx,
       autoReplaceSvg: !0,
       autoAddCss: !0,
       searchPseudoElements: !1,
@@ -1312,36 +1312,36 @@ export const modules = {
       measurePerformance: !1,
       showMissingIcons: !0
     };
-    SH.familyPrefix && (SH.cssPrefix = SH.familyPrefix);
-    var gH = Pm(Pm({}, rH), SH);
-    gH.autoReplaceSvg || (gH.observeMutations = !1);
-    var yH = {};
-    Object.keys(rH).forEach((function(mm) {
-      Object.defineProperty(yH, mm, {
+    Bx.familyPrefix && (Bx.cssPrefix = Bx.familyPrefix);
+    var lx = Ym(Ym({}, px), Bx);
+    lx.autoReplaceSvg || (lx.observeMutations = !1);
+    var Mx = {};
+    Object.keys(px).forEach((function(mm) {
+      Object.defineProperty(Mx, mm, {
         enumerable: !0,
-        set: function(Hm) {
-          gH[mm] = Hm, EH.forEach((function(mm) {
-            return mm(yH)
+        set: function(xm) {
+          lx[mm] = xm, ix.forEach((function(mm) {
+            return mm(Mx)
           }))
         },
         get: function() {
-          return gH[mm]
+          return lx[mm]
         }
       })
-    })), Object.defineProperty(yH, "familyPrefix", {
+    })), Object.defineProperty(Mx, "familyPrefix", {
       enumerable: !0,
       set: function(mm) {
-        gH.cssPrefix = mm, EH.forEach((function(mm) {
-          return mm(yH)
+        lx.cssPrefix = mm, ix.forEach((function(mm) {
+          return mm(Mx)
         }))
       },
       get: function() {
-        return gH.cssPrefix
+        return lx.cssPrefix
       }
-    }), Qm.FontAwesomeConfig = yH;
-    var EH = [];
-    var VH = 16,
-      WH = {
+    }), km.FontAwesomeConfig = Mx;
+    var ix = [];
+    var Wx = 16,
+      jx = {
         size: 16,
         x: 0,
         y: 0,
@@ -1350,369 +1350,369 @@ export const modules = {
         flipY: !1
       };
 
-    function OH() {
-      for (var mm = 12, Hm = ""; mm-- > 0;) Hm += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
-      return Hm
+    function qx() {
+      for (var mm = 12, xm = ""; mm-- > 0;) xm += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
+      return xm
     }
 
-    function fH(mm) {
-      for (var Hm = [], Um = (mm || []).length >>> 0; Um--;) Hm[Um] = mm[Um];
-      return Hm
+    function zx(mm) {
+      for (var xm = [], Qm = (mm || []).length >>> 0; Qm--;) xm[Qm] = mm[Qm];
+      return xm
     }
 
-    function GH(mm) {
-      return mm.classList ? fH(mm.classList) : (mm.getAttribute("class") || "").split(" ").filter((function(mm) {
+    function Lx(mm) {
+      return mm.classList ? zx(mm.classList) : (mm.getAttribute("class") || "").split(" ").filter((function(mm) {
         return mm
       }))
     }
 
-    function wH(mm) {
+    function Cx(mm) {
       return "".concat(mm).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
 
-    function YH(mm) {
-      return Object.keys(mm || {}).reduce((function(Hm, Um) {
-        return Hm + "".concat(Um, ": ").concat(mm[Um].trim(), ";")
+    function Rx(mm) {
+      return Object.keys(mm || {}).reduce((function(xm, Qm) {
+        return xm + "".concat(Qm, ": ").concat(mm[Qm].trim(), ";")
       }), "")
     }
 
-    function iH(mm) {
-      return mm.size !== WH.size || mm.x !== WH.x || mm.y !== WH.y || mm.rotate !== WH.rotate || mm.flipX || mm.flipY
+    function Hx(mm) {
+      return mm.size !== jx.size || mm.x !== jx.x || mm.y !== jx.y || mm.rotate !== jx.rotate || mm.flipX || mm.flipY
     }
 
-    function mU() {
+    function mQ() {
       var mm = "fa",
-        Hm = lH,
-        Um = yH.cssPrefix,
-        dm = yH.replacementClass,
-        xm = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
-      if (Um !== mm || dm !== Hm) {
-        var Am = new RegExp("\\.".concat(mm, "\\-"), "g"),
-          Dm = new RegExp("\\--".concat(mm, "\\-"), "g"),
-          Bm = new RegExp("\\.".concat(Hm), "g");
-        xm = xm.replace(Am, ".".concat(Um, "-")).replace(Dm, "--".concat(Um, "-")).replace(Bm, ".".concat(dm))
+        xm = Vx,
+        Qm = Mx.cssPrefix,
+        am = Mx.replacementClass,
+        Xm = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
+      if (Qm !== mm || am !== xm) {
+        var Om = new RegExp("\\.".concat(mm, "\\-"), "g"),
+          nm = new RegExp("\\--".concat(mm, "\\-"), "g"),
+          gm = new RegExp("\\.".concat(xm), "g");
+        Xm = Xm.replace(Om, ".".concat(Qm, "-")).replace(nm, "--".concat(Qm, "-")).replace(gm, ".".concat(am))
       }
-      return xm
+      return Xm
     }
-    var HU = !1;
+    var xQ = !1;
 
-    function UU() {
-      yH.autoAddCss && !HU && (! function(mm) {
-        if (mm && tm) {
-          var Hm = qm.createElement("style");
-          Hm.setAttribute("type", "text/css"), Hm.innerHTML = mm;
-          for (var Um = qm.head.childNodes, dm = null, xm = Um.length - 1; xm > -1; xm--) {
-            var Am = Um[xm],
-              Dm = (Am.tagName || "").toUpperCase();
-            ["STYLE", "LINK"].indexOf(Dm) > -1 && (dm = Am)
+    function QQ() {
+      Mx.autoAddCss && !xQ && (! function(mm) {
+        if (mm && rm) {
+          var xm = om.createElement("style");
+          xm.setAttribute("type", "text/css"), xm.innerHTML = mm;
+          for (var Qm = om.head.childNodes, am = null, Xm = Qm.length - 1; Xm > -1; Xm--) {
+            var Om = Qm[Xm],
+              nm = (Om.tagName || "").toUpperCase();
+            ["STYLE", "LINK"].indexOf(nm) > -1 && (am = Om)
           }
-          qm.head.insertBefore(Hm, dm)
+          om.head.insertBefore(xm, am)
         }
-      }(mU()), HU = !0)
+      }(mQ()), xQ = !0)
     }
-    var dU = {
+    var aQ = {
         mixout: function() {
           return {
             dom: {
-              css: mU,
-              insertCss: UU
+              css: mQ,
+              insertCss: QQ
             }
           }
         },
         hooks: function() {
           return {
             beforeDOMElementCreation: function() {
-              UU()
+              QQ()
             },
             beforeI2svg: function() {
-              UU()
+              QQ()
             }
           }
         }
       },
-      xU = Qm || {};
-    xU[RH] || (xU[RH] = {}), xU[RH].styles || (xU[RH].styles = {}), xU[RH].hooks || (xU[RH].hooks = {}), xU[RH].shims || (xU[RH].shims = []);
-    var AU = xU[RH],
-      DU = [],
-      BU = function() {
-        qm.removeEventListener("DOMContentLoaded", BU), PU = 1, DU.map((function(mm) {
+      XQ = km || {};
+    XQ[bx] || (XQ[bx] = {}), XQ[bx].styles || (XQ[bx].styles = {}), XQ[bx].hooks || (XQ[bx].hooks = {}), XQ[bx].shims || (XQ[bx].shims = []);
+    var OQ = XQ[bx],
+      nQ = [],
+      gQ = function() {
+        om.removeEventListener("DOMContentLoaded", gQ), YQ = 1, nQ.map((function(mm) {
           return mm()
         }))
       },
-      PU = !1;
+      YQ = !1;
 
-    function LU(mm) {
-      var Hm = mm.tag,
-        Um = mm.attributes,
-        dm = void 0 === Um ? {} : Um,
-        xm = mm.children,
-        Am = void 0 === xm ? [] : xm;
-      return "string" === typeof mm ? wH(mm) : "<".concat(Hm, " ").concat(function(mm) {
-        return Object.keys(mm || {}).reduce((function(Hm, Um) {
-          return Hm + "".concat(Um, '="').concat(wH(mm[Um]), '" ')
+    function vQ(mm) {
+      var xm = mm.tag,
+        Qm = mm.attributes,
+        am = void 0 === Qm ? {} : Qm,
+        Xm = mm.children,
+        Om = void 0 === Xm ? [] : Xm;
+      return "string" === typeof mm ? Cx(mm) : "<".concat(xm, " ").concat(function(mm) {
+        return Object.keys(mm || {}).reduce((function(xm, Qm) {
+          return xm + "".concat(Qm, '="').concat(Cx(mm[Qm]), '" ')
         }), "").trim()
-      }(dm), ">").concat(Am.map(LU).join(""), "</").concat(Hm, ">")
+      }(am), ">").concat(Om.map(vQ).join(""), "</").concat(xm, ">")
     }
 
-    function FU(mm, Hm, Um) {
-      if (mm && mm[Hm] && mm[Hm][Um]) return {
-        prefix: Hm,
-        iconName: Um,
-        icon: mm[Hm][Um]
+    function cQ(mm, xm, Qm) {
+      if (mm && mm[xm] && mm[xm][Qm]) return {
+        prefix: xm,
+        iconName: Qm,
+        icon: mm[xm][Qm]
       }
     }
-    tm && ((PU = (qm.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(qm.readyState)) || qm.addEventListener("DOMContentLoaded", BU));
-    var hU = function(mm, Hm, Um, dm) {
-      var xm, Am, Dm, Bm = Object.keys(mm),
-        Pm = Bm.length,
-        Lm = void 0 !== dm ? function(mm, Hm) {
-          return function(Um, dm, xm, Am) {
-            return mm.call(Hm, Um, dm, xm, Am)
+    rm && ((YQ = (om.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(om.readyState)) || om.addEventListener("DOMContentLoaded", gQ));
+    var KQ = function(mm, xm, Qm, am) {
+      var Xm, Om, nm, gm = Object.keys(mm),
+        Ym = gm.length,
+        cm = void 0 !== am ? function(mm, xm) {
+          return function(Qm, am, Xm, Om) {
+            return mm.call(xm, Qm, am, Xm, Om)
           }
-        }(Hm, dm) : Hm;
-      for (void 0 === Um ? (xm = 1, Dm = mm[Bm[0]]) : (xm = 0, Dm = Um); xm < Pm; xm++) Dm = Lm(Dm, mm[Am = Bm[xm]], Am, mm);
-      return Dm
+        }(xm, am) : xm;
+      for (void 0 === Qm ? (Xm = 1, nm = mm[gm[0]]) : (Xm = 0, nm = Qm); Xm < Ym; Xm++) nm = cm(nm, mm[Om = gm[Xm]], Om, mm);
+      return nm
     };
 
-    function bU(mm) {
-      return 1 !== Fm(mm).length ? null : mm.codePointAt(0).toString(16)
+    function yQ(mm) {
+      return 1 !== Km(mm).length ? null : mm.codePointAt(0).toString(16)
     }
 
-    function aU(mm) {
-      return Object.keys(mm).reduce((function(Hm, Um) {
-        var dm = mm[Um];
-        return !!dm.icon ? Hm[dm.iconName] = dm.icon : Hm[Um] = dm, Hm
+    function eQ(mm) {
+      return Object.keys(mm).reduce((function(xm, Qm) {
+        var am = mm[Qm];
+        return !!am.icon ? xm[am.iconName] = am.icon : xm[Qm] = am, xm
       }), {})
     }
 
-    function kU(mm, Hm) {
-      var Um = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
-        dm = void 0 !== Um && Um,
-        xm = aU(Hm);
-      "function" !== typeof AU.hooks.addPack || dm ? AU.styles[mm] = Pm(Pm({}, AU.styles[mm] || {}), xm) : AU.hooks.addPack(mm, aU(Hm)), "fas" === mm && kU("fa", Hm)
+    function FQ(mm, xm) {
+      var Qm = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
+        am = void 0 !== Qm && Qm,
+        Xm = eQ(xm);
+      "function" !== typeof OQ.hooks.addPack || am ? OQ.styles[mm] = Ym(Ym({}, OQ.styles[mm] || {}), Xm) : OQ.hooks.addPack(mm, eQ(xm)), "fas" === mm && FQ("fa", xm)
     }
-    var RU = AU.styles,
-      lU = AU.shims,
-      IU = Object.keys(CH),
-      NU = IU.reduce((function(mm, Hm) {
-        return mm[Hm] = Object.keys(CH[Hm]), mm
+    var bQ = OQ.styles,
+      VQ = OQ.shims,
+      DQ = Object.keys(Gx),
+      uQ = DQ.reduce((function(mm, xm) {
+        return mm[xm] = Object.keys(Gx[xm]), mm
       }), {}),
-      sU = null,
-      pU = {},
-      MU = {},
-      KU = {},
-      QU = {},
-      qU = {};
+      PQ = null,
+      tQ = {},
+      JQ = {},
+      AQ = {},
+      ZQ = {},
+      kQ = {};
 
-    function cU(mm, Hm) {
-      var Um, dm = Hm.split("-"),
-        xm = dm[0],
-        Am = dm.slice(1).join("-");
-      return xm !== mm || "" === Am || (Um = Am, ~eH.indexOf(Um)) ? null : Am
+    function oQ(mm, xm) {
+      var Qm, am = xm.split("-"),
+        Xm = am[0],
+        Om = am.slice(1).join("-");
+      return Xm !== mm || "" === Om || (Qm = Om, ~Ex.indexOf(Qm)) ? null : Om
     }
-    var vU, XU = function() {
+    var SQ, TQ = function() {
       var mm = function(mm) {
-        return hU(RU, (function(Hm, Um, dm) {
-          return Hm[dm] = hU(Um, mm, {}), Hm
+        return KQ(bQ, (function(xm, Qm, am) {
+          return xm[am] = KQ(Qm, mm, {}), xm
         }), {})
       };
-      pU = mm((function(mm, Hm, Um) {
-        (Hm[3] && (mm[Hm[3]] = Um), Hm[2]) && Hm[2].filter((function(mm) {
+      tQ = mm((function(mm, xm, Qm) {
+        (xm[3] && (mm[xm[3]] = Qm), xm[2]) && xm[2].filter((function(mm) {
           return "number" === typeof mm
-        })).forEach((function(Hm) {
-          mm[Hm.toString(16)] = Um
+        })).forEach((function(xm) {
+          mm[xm.toString(16)] = Qm
         }));
         return mm
-      })), MU = mm((function(mm, Hm, Um) {
-        (mm[Um] = Um, Hm[2]) && Hm[2].filter((function(mm) {
+      })), JQ = mm((function(mm, xm, Qm) {
+        (mm[Qm] = Qm, xm[2]) && xm[2].filter((function(mm) {
           return "string" === typeof mm
-        })).forEach((function(Hm) {
-          mm[Hm] = Um
+        })).forEach((function(xm) {
+          mm[xm] = Qm
         }));
         return mm
-      })), qU = mm((function(mm, Hm, Um) {
-        var dm = Hm[2];
-        return mm[Um] = Um, dm.forEach((function(Hm) {
-          mm[Hm] = Um
+      })), kQ = mm((function(mm, xm, Qm) {
+        var am = xm[2];
+        return mm[Qm] = Qm, am.forEach((function(xm) {
+          mm[xm] = Qm
         })), mm
       }));
-      var Hm = "far" in RU || yH.autoFetchSvg,
-        Um = hU(lU, (function(mm, Um) {
-          var dm = Um[0],
-            xm = Um[1],
-            Am = Um[2];
-          return "far" !== xm || Hm || (xm = "fas"), "string" === typeof dm && (mm.names[dm] = {
-            prefix: xm,
-            iconName: Am
-          }), "number" === typeof dm && (mm.unicodes[dm.toString(16)] = {
-            prefix: xm,
-            iconName: Am
+      var xm = "far" in bQ || Mx.autoFetchSvg,
+        Qm = KQ(VQ, (function(mm, Qm) {
+          var am = Qm[0],
+            Xm = Qm[1],
+            Om = Qm[2];
+          return "far" !== Xm || xm || (Xm = "fas"), "string" === typeof am && (mm.names[am] = {
+            prefix: Xm,
+            iconName: Om
+          }), "number" === typeof am && (mm.unicodes[am.toString(16)] = {
+            prefix: Xm,
+            iconName: Om
           }), mm
         }), {
           names: {},
           unicodes: {}
         });
-      KU = Um.names, QU = Um.unicodes, sU = nU(yH.styleDefault, {
-        family: yH.familyDefault
+      AQ = Qm.names, ZQ = Qm.unicodes, PQ = fQ(Mx.styleDefault, {
+        family: Mx.familyDefault
       })
     };
 
-    function tU(mm, Hm) {
-      return (pU[mm] || {})[Hm]
+    function rQ(mm, xm) {
+      return (tQ[mm] || {})[xm]
     }
 
-    function jU(mm, Hm) {
-      return (qU[mm] || {})[Hm]
+    function dQ(mm, xm) {
+      return (kQ[mm] || {})[xm]
     }
 
-    function ZU(mm) {
-      return KU[mm] || {
+    function sQ(mm) {
+      return AQ[mm] || {
         prefix: null,
         iconName: null
       }
     }
 
-    function CU() {
-      return sU
+    function GQ() {
+      return PQ
     }
-    vU = function(mm) {
-      sU = nU(mm.styleDefault, {
-        family: yH.familyDefault
+    SQ = function(mm) {
+      PQ = fQ(mm.styleDefault, {
+        family: Mx.familyDefault
       })
-    }, EH.push(vU), XU();
+    }, ix.push(SQ), TQ();
 
-    function nU(mm) {
-      var Hm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
-        Um = void 0 === Hm ? nm : Hm,
-        dm = XH[Um][mm];
-      if (Um === om && !mm) return "fad";
-      var xm = jH[Um][mm] || jH[Um][dm],
-        Am = mm in AU.styles ? mm : null;
-      return xm || Am || null
+    function fQ(mm) {
+      var xm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
+        Qm = void 0 === xm ? fm : xm,
+        am = Tx[Qm][mm];
+      if (Qm === hm && !mm) return "fad";
+      var Xm = dx[Qm][mm] || dx[Qm][am],
+        Om = mm in OQ.styles ? mm : null;
+      return Xm || Om || null
     }
 
-    function oU(mm) {
-      return mm.sort().filter((function(mm, Hm, Um) {
-        return Um.indexOf(mm) === Hm
+    function hQ(mm) {
+      return mm.sort().filter((function(mm, xm, Qm) {
+        return Qm.indexOf(mm) === xm
       }))
     }
-    var zU = hH.concat(HH);
+    var UQ = Kx.concat(xx);
 
-    function JU(mm) {
-      var Hm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
-        Um = void 0 !== Hm && Hm,
-        dm = null,
-        xm = oU(mm.filter((function(mm) {
-          return zU.includes(mm)
+    function NQ(mm) {
+      var xm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
+        Qm = void 0 !== xm && xm,
+        am = null,
+        Xm = hQ(mm.filter((function(mm) {
+          return UQ.includes(mm)
         }))),
-        Am = oU(mm.filter((function(mm) {
-          return !zU.includes(mm)
+        Om = hQ(mm.filter((function(mm) {
+          return !UQ.includes(mm)
         }))),
-        Dm = Lm(xm.filter((function(mm) {
-          return dm = mm, !Cm.includes(mm)
+        nm = cm(Xm.filter((function(mm) {
+          return am = mm, !Gm.includes(mm)
         })), 1)[0],
-        Bm = void 0 === Dm ? null : Dm,
-        Fm = function(mm) {
-          var Hm = nm,
-            Um = IU.reduce((function(mm, Hm) {
-              return mm[Hm] = "".concat(yH.cssPrefix, "-").concat(Hm), mm
+        gm = void 0 === nm ? null : nm,
+        Km = function(mm) {
+          var xm = fm,
+            Qm = DQ.reduce((function(mm, xm) {
+              return mm[xm] = "".concat(Mx.cssPrefix, "-").concat(xm), mm
             }), {});
-          return im.forEach((function(dm) {
-            (mm.includes(Um[dm]) || mm.some((function(mm) {
-              return NU[dm].includes(mm)
-            }))) && (Hm = dm)
-          })), Hm
-        }(xm),
-        hm = Pm(Pm({}, function(mm) {
-          var Hm = [],
-            Um = null;
+          return Hm.forEach((function(am) {
+            (mm.includes(Qm[am]) || mm.some((function(mm) {
+              return uQ[am].includes(mm)
+            }))) && (xm = am)
+          })), xm
+        }(Xm),
+        ym = Ym(Ym({}, function(mm) {
+          var xm = [],
+            Qm = null;
           return mm.forEach((function(mm) {
-            var dm = cU(yH.cssPrefix, mm);
-            dm ? Um = dm : mm && Hm.push(mm)
+            var am = oQ(Mx.cssPrefix, mm);
+            am ? Qm = am : mm && xm.push(mm)
           })), {
-            iconName: Um,
-            rest: Hm
+            iconName: Qm,
+            rest: xm
           }
-        }(Am)), {}, {
-          prefix: nU(Bm, {
-            family: Fm
+        }(Om)), {}, {
+          prefix: fQ(gm, {
+            family: Km
           })
         });
-      return Pm(Pm(Pm({}, hm), function(mm) {
-        var Hm = mm.values,
-          Um = mm.family,
-          dm = mm.canonical,
-          xm = mm.givenPrefix,
-          Am = void 0 === xm ? "" : xm,
-          Dm = mm.styles,
-          Bm = void 0 === Dm ? {} : Dm,
-          Pm = mm.config,
-          Lm = void 0 === Pm ? {} : Pm,
-          Fm = Um === om,
-          hm = Hm.includes("fa-duotone") || Hm.includes("fad"),
-          bm = "duotone" === Lm.familyDefault,
-          am = "fad" === dm.prefix || "fa-duotone" === dm.prefix;
-        !Fm && (hm || bm || am) && (dm.prefix = "fad");
-        (Hm.includes("fa-brands") || Hm.includes("fab")) && (dm.prefix = "fab");
-        if (!dm.prefix && uU.includes(Um)) {
-          if (Object.keys(Bm).find((function(mm) {
-              return TU.includes(mm)
-            })) || Lm.autoFetchSvg) {
-            var km = mH.get(Um).defaultShortPrefixId;
-            dm.prefix = km, dm.iconName = jU(dm.prefix, dm.iconName) || dm.iconName
+      return Ym(Ym(Ym({}, ym), function(mm) {
+        var xm = mm.values,
+          Qm = mm.family,
+          am = mm.canonical,
+          Xm = mm.givenPrefix,
+          Om = void 0 === Xm ? "" : Xm,
+          nm = mm.styles,
+          gm = void 0 === nm ? {} : nm,
+          Ym = mm.config,
+          cm = void 0 === Ym ? {} : Ym,
+          Km = Qm === hm,
+          ym = xm.includes("fa-duotone") || xm.includes("fad"),
+          em = "duotone" === cm.familyDefault,
+          Fm = "fad" === am.prefix || "fa-duotone" === am.prefix;
+        !Km && (ym || em || Fm) && (am.prefix = "fad");
+        (xm.includes("fa-brands") || xm.includes("fab")) && (am.prefix = "fab");
+        if (!am.prefix && wQ.includes(Qm)) {
+          if (Object.keys(gm).find((function(mm) {
+              return IQ.includes(mm)
+            })) || cm.autoFetchSvg) {
+            var bm = mx.get(Qm).defaultShortPrefixId;
+            am.prefix = bm, am.iconName = dQ(am.prefix, am.iconName) || am.iconName
           }
         }
-        "fa" !== dm.prefix && "fa" !== Am || (dm.prefix = CU() || "fas");
-        return dm
+        "fa" !== am.prefix && "fa" !== Om || (am.prefix = GQ() || "fas");
+        return am
       }({
         values: mm,
-        family: Fm,
-        styles: RU,
-        config: yH,
-        canonical: hm,
-        givenPrefix: dm
-      })), function(mm, Hm, Um) {
-        var dm = Um.prefix,
-          xm = Um.iconName;
-        if (mm || !dm || !xm) return {
-          prefix: dm,
-          iconName: xm
+        family: Km,
+        styles: bQ,
+        config: Mx,
+        canonical: ym,
+        givenPrefix: am
+      })), function(mm, xm, Qm) {
+        var am = Qm.prefix,
+          Xm = Qm.iconName;
+        if (mm || !am || !Xm) return {
+          prefix: am,
+          iconName: Xm
         };
-        var Am = "fa" === Hm ? ZU(xm) : {},
-          Dm = jU(dm, xm);
-        xm = Am.iconName || Dm || xm, "far" !== (dm = Am.prefix || dm) || RU.far || !RU.fas || yH.autoFetchSvg || (dm = "fas");
+        var Om = "fa" === xm ? sQ(Xm) : {},
+          nm = dQ(am, Xm);
+        Xm = Om.iconName || nm || Xm, "far" !== (am = Om.prefix || am) || bQ.far || !bQ.fas || Mx.autoFetchSvg || (am = "fas");
         return {
-          prefix: dm,
-          iconName: xm
+          prefix: am,
+          iconName: Xm
         }
-      }(Um, dm, hm))
+      }(Qm, am, ym))
     }
-    var uU = im.filter((function(mm) {
-        return mm !== nm || mm !== om
+    var wQ = Hm.filter((function(mm) {
+        return mm !== fm || mm !== hm
       })),
-      TU = Object.keys(FH).filter((function(mm) {
-        return mm !== nm
+      IQ = Object.keys(cx).filter((function(mm) {
+        return mm !== fm
       })).map((function(mm) {
-        return Object.keys(FH[mm])
+        return Object.keys(cx[mm])
       })).flat();
-    var eU = function() {
-        return function(mm, Hm, Um) {
-          return Hm && xm(mm.prototype, Hm), Um && xm(mm, Um), Object.defineProperty(mm, "prototype", {
+    var EQ = function() {
+        return function(mm, xm, Qm) {
+          return xm && Xm(mm.prototype, xm), Qm && Xm(mm, Qm), Object.defineProperty(mm, "prototype", {
             writable: !1
           }), mm
         }((function mm() {
-          ! function(mm, Hm) {
-            if (!(mm instanceof Hm)) throw new TypeError("Cannot call a class as a function")
+          ! function(mm, xm) {
+            if (!(mm instanceof xm)) throw new TypeError("Cannot call a class as a function")
           }(this, mm), this.definitions = {}
         }), [{
           key: "add",
           value: function() {
-            for (var mm = this, Hm = arguments.length, Um = new Array(Hm), dm = 0; dm < Hm; dm++) Um[dm] = arguments[dm];
-            var xm = Um.reduce(this._pullDefinitions, {});
-            Object.keys(xm).forEach((function(Hm) {
-              mm.definitions[Hm] = Pm(Pm({}, mm.definitions[Hm] || {}), xm[Hm]), kU(Hm, xm[Hm]);
-              var Um = CH[nm][Hm];
-              Um && kU(Um, xm[Hm]), XU()
+            for (var mm = this, xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
+            var Xm = Qm.reduce(this._pullDefinitions, {});
+            Object.keys(Xm).forEach((function(xm) {
+              mm.definitions[xm] = Ym(Ym({}, mm.definitions[xm] || {}), Xm[xm]), FQ(xm, Xm[xm]);
+              var Qm = Gx[fm][xm];
+              Qm && FQ(Qm, Xm[xm]), TQ()
             }))
           }
         }, {
@@ -1722,201 +1722,201 @@ export const modules = {
           }
         }, {
           key: "_pullDefinitions",
-          value: function(mm, Hm) {
-            var Um = Hm.prefix && Hm.iconName && Hm.icon ? {
-              0: Hm
-            } : Hm;
-            return Object.keys(Um).map((function(Hm) {
-              var dm = Um[Hm],
-                xm = dm.prefix,
-                Am = dm.iconName,
-                Dm = dm.icon,
-                Bm = Dm[2];
-              mm[xm] || (mm[xm] = {}), Bm.length > 0 && Bm.forEach((function(Hm) {
-                "string" === typeof Hm && (mm[xm][Hm] = Dm)
-              })), mm[xm][Am] = Dm
+          value: function(mm, xm) {
+            var Qm = xm.prefix && xm.iconName && xm.icon ? {
+              0: xm
+            } : xm;
+            return Object.keys(Qm).map((function(xm) {
+              var am = Qm[xm],
+                Xm = am.prefix,
+                Om = am.iconName,
+                nm = am.icon,
+                gm = nm[2];
+              mm[Xm] || (mm[Xm] = {}), gm.length > 0 && gm.forEach((function(xm) {
+                "string" === typeof xm && (mm[Xm][xm] = nm)
+              })), mm[Xm][Om] = nm
             })), mm
           }
         }])
       }(),
-      SU = [],
-      rU = {},
-      gU = {},
-      yU = Object.keys(gU);
+      BQ = [],
+      pQ = {},
+      lQ = {},
+      MQ = Object.keys(lQ);
 
-    function EU(mm, Hm) {
-      for (var Um = arguments.length, dm = new Array(Um > 2 ? Um - 2 : 0), xm = 2; xm < Um; xm++) dm[xm - 2] = arguments[xm];
-      return (rU[mm] || []).forEach((function(mm) {
-        Hm = mm.apply(null, [Hm].concat(dm))
-      })), Hm
+    function iQ(mm, xm) {
+      for (var Qm = arguments.length, am = new Array(Qm > 2 ? Qm - 2 : 0), Xm = 2; Xm < Qm; Xm++) am[Xm - 2] = arguments[Xm];
+      return (pQ[mm] || []).forEach((function(mm) {
+        xm = mm.apply(null, [xm].concat(am))
+      })), xm
     }
 
-    function VU(mm) {
-      for (var Hm = arguments.length, Um = new Array(Hm > 1 ? Hm - 1 : 0), dm = 1; dm < Hm; dm++) Um[dm - 1] = arguments[dm];
-      (rU[mm] || []).forEach((function(mm) {
-        mm.apply(null, Um)
+    function WQ(mm) {
+      for (var xm = arguments.length, Qm = new Array(xm > 1 ? xm - 1 : 0), am = 1; am < xm; am++) Qm[am - 1] = arguments[am];
+      (pQ[mm] || []).forEach((function(mm) {
+        mm.apply(null, Qm)
       }))
     }
 
-    function WU() {
+    function jQ() {
       var mm = arguments[0],
-        Hm = Array.prototype.slice.call(arguments, 1);
-      return gU[mm] ? gU[mm].apply(null, Hm) : void 0
+        xm = Array.prototype.slice.call(arguments, 1);
+      return lQ[mm] ? lQ[mm].apply(null, xm) : void 0
     }
 
-    function OU(mm) {
+    function qQ(mm) {
       "fa" === mm.prefix && (mm.prefix = "fas");
-      var Hm = mm.iconName,
-        Um = mm.prefix || CU();
-      if (Hm) return Hm = jU(Um, Hm) || Hm, FU(fU.definitions, Um, Hm) || FU(AU.styles, Um, Hm)
+      var xm = mm.iconName,
+        Qm = mm.prefix || GQ();
+      if (xm) return xm = dQ(Qm, xm) || xm, cQ(zQ.definitions, Qm, xm) || cQ(OQ.styles, Qm, xm)
     }
-    var fU = new eU,
-      GU = {
+    var zQ = new EQ,
+      LQ = {
         i2svg: function() {
           var mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return tm ? (VU("beforeI2svg", mm), WU("pseudoElements2svg", mm), WU("i2svg", mm)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
+          return rm ? (WQ("beforeI2svg", mm), jQ("pseudoElements2svg", mm), jQ("i2svg", mm)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
         },
         watch: function() {
-          var mm, Hm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Um = Hm.autoReplaceSvgRoot;
-          !1 === yH.autoReplaceSvg && (yH.autoReplaceSvg = !0), yH.observeMutations = !0, mm = function() {
-            YU({
-              autoReplaceSvgRoot: Um
-            }), VU("watch", Hm)
-          }, tm && (PU ? setTimeout(mm, 0) : DU.push(mm))
+          var mm, xm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Qm = xm.autoReplaceSvgRoot;
+          !1 === Mx.autoReplaceSvg && (Mx.autoReplaceSvg = !0), Mx.observeMutations = !0, mm = function() {
+            RQ({
+              autoReplaceSvgRoot: Qm
+            }), WQ("watch", xm)
+          }, rm && (YQ ? setTimeout(mm, 0) : nQ.push(mm))
         }
       },
-      wU = {
+      CQ = {
         noAuto: function() {
-          yH.autoReplaceSvg = !1, yH.observeMutations = !1, VU("noAuto")
+          Mx.autoReplaceSvg = !1, Mx.observeMutations = !1, WQ("noAuto")
         },
-        config: yH,
-        dom: GU,
+        config: Mx,
+        dom: LQ,
         parse: {
           icon: function(mm) {
             if (null === mm) return null;
-            if ("object" === bm(mm) && mm.prefix && mm.iconName) return {
+            if ("object" === em(mm) && mm.prefix && mm.iconName) return {
               prefix: mm.prefix,
-              iconName: jU(mm.prefix, mm.iconName) || mm.iconName
+              iconName: dQ(mm.prefix, mm.iconName) || mm.iconName
             };
             if (Array.isArray(mm) && 2 === mm.length) {
-              var Hm = 0 === mm[1].indexOf("fa-") ? mm[1].slice(3) : mm[1],
-                Um = nU(mm[0]);
+              var xm = 0 === mm[1].indexOf("fa-") ? mm[1].slice(3) : mm[1],
+                Qm = fQ(mm[0]);
               return {
-                prefix: Um,
-                iconName: jU(Um, Hm) || Hm
+                prefix: Qm,
+                iconName: dQ(Qm, xm) || xm
               }
             }
-            if ("string" === typeof mm && (mm.indexOf("".concat(yH.cssPrefix, "-")) > -1 || mm.match(oH))) {
-              var dm = JU(mm.split(" "), {
+            if ("string" === typeof mm && (mm.indexOf("".concat(Mx.cssPrefix, "-")) > -1 || mm.match(hx))) {
+              var am = NQ(mm.split(" "), {
                 skipLookups: !0
               });
               return {
-                prefix: dm.prefix || CU(),
-                iconName: jU(dm.prefix, dm.iconName) || dm.iconName
+                prefix: am.prefix || GQ(),
+                iconName: dQ(am.prefix, am.iconName) || am.iconName
               }
             }
             if ("string" === typeof mm) {
-              var xm = CU();
+              var Xm = GQ();
               return {
-                prefix: xm,
-                iconName: jU(xm, mm) || mm
+                prefix: Xm,
+                iconName: dQ(Xm, mm) || mm
               }
             }
           }
         },
-        library: fU,
-        findIconDefinition: OU,
-        toHtml: LU
+        library: zQ,
+        findIconDefinition: qQ,
+        toHtml: vQ
       },
-      YU = function() {
+      RQ = function() {
         var mm = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).autoReplaceSvgRoot,
-          Hm = void 0 === mm ? qm : mm;
-        (Object.keys(AU.styles).length > 0 || yH.autoFetchSvg) && tm && yH.autoReplaceSvg && wU.dom.i2svg({
-          node: Hm
+          xm = void 0 === mm ? om : mm;
+        (Object.keys(OQ.styles).length > 0 || Mx.autoFetchSvg) && rm && Mx.autoReplaceSvg && CQ.dom.i2svg({
+          node: xm
         })
       };
 
-    function iU(mm, Hm) {
+    function HQ(mm, xm) {
       return Object.defineProperty(mm, "abstract", {
-        get: Hm
+        get: xm
       }), Object.defineProperty(mm, "html", {
         get: function() {
           return mm.abstract.map((function(mm) {
-            return LU(mm)
+            return vQ(mm)
           }))
         }
       }), Object.defineProperty(mm, "node", {
         get: function() {
-          if (tm) {
-            var Hm = qm.createElement("div");
-            return Hm.innerHTML = mm.html, Hm.children
+          if (rm) {
+            var xm = om.createElement("div");
+            return xm.innerHTML = mm.html, xm.children
           }
         }
       }), mm
     }
 
-    function md(mm) {
-      var Hm = mm.icons,
-        Um = Hm.main,
-        dm = Hm.mask,
-        xm = mm.prefix,
-        Am = mm.iconName,
-        Dm = mm.transform,
-        Bm = mm.symbol,
-        Lm = mm.maskId,
-        Fm = mm.extra,
-        hm = mm.watchable,
-        bm = void 0 !== hm && hm,
-        am = dm.found ? dm : Um,
-        km = am.width,
-        Rm = am.height,
-        lm = [yH.replacementClass, Am ? "".concat(yH.cssPrefix, "-").concat(Am) : ""].filter((function(mm) {
-          return -1 === Fm.classes.indexOf(mm)
+    function ma(mm) {
+      var xm = mm.icons,
+        Qm = xm.main,
+        am = xm.mask,
+        Xm = mm.prefix,
+        Om = mm.iconName,
+        nm = mm.transform,
+        gm = mm.symbol,
+        cm = mm.maskId,
+        Km = mm.extra,
+        ym = mm.watchable,
+        em = void 0 !== ym && ym,
+        Fm = am.found ? am : Qm,
+        bm = Fm.width,
+        Vm = Fm.height,
+        Dm = [Mx.replacementClass, Om ? "".concat(Mx.cssPrefix, "-").concat(Om) : ""].filter((function(mm) {
+          return -1 === Km.classes.indexOf(mm)
         })).filter((function(mm) {
           return "" !== mm || !!mm
-        })).concat(Fm.classes).join(" "),
-        Im = {
+        })).concat(Km.classes).join(" "),
+        um = {
           children: [],
-          attributes: Pm(Pm({}, Fm.attributes), {}, {
-            "data-prefix": xm,
-            "data-icon": Am,
-            class: lm,
-            role: Fm.attributes.role || "img",
-            viewBox: "0 0 ".concat(km, " ").concat(Rm)
+          attributes: Ym(Ym({}, Km.attributes), {}, {
+            "data-prefix": Xm,
+            "data-icon": Om,
+            class: Dm,
+            role: Km.attributes.role || "img",
+            viewBox: "0 0 ".concat(bm, " ").concat(Vm)
           })
         };
       (function(mm) {
-        return ["aria-label", "aria-labelledby", "title", "role"].some((function(Hm) {
-          return Hm in mm
+        return ["aria-label", "aria-labelledby", "title", "role"].some((function(xm) {
+          return xm in mm
         }))
-      })(Fm.attributes) || Fm.attributes["aria-hidden"] || (Im.attributes["aria-hidden"] = "true"), bm && (Im.attributes[IH] = "");
-      var Nm = Pm(Pm({}, Im), {}, {
-          prefix: xm,
-          iconName: Am,
-          main: Um,
-          mask: dm,
-          maskId: Lm,
-          transform: Dm,
-          symbol: Bm,
-          styles: Pm({}, Fm.styles)
+      })(Km.attributes) || Km.attributes["aria-hidden"] || (um.attributes["aria-hidden"] = "true"), em && (um.attributes[Dx] = "");
+      var Pm = Ym(Ym({}, um), {}, {
+          prefix: Xm,
+          iconName: Om,
+          main: Qm,
+          mask: am,
+          maskId: cm,
+          transform: nm,
+          symbol: gm,
+          styles: Ym({}, Km.styles)
         }),
-        sm = dm.found && Um.found ? WU("generateAbstractMask", Nm) || {
+        tm = am.found && Qm.found ? jQ("generateAbstractMask", Pm) || {
           children: [],
           attributes: {}
-        } : WU("generateAbstractIcon", Nm) || {
+        } : jQ("generateAbstractIcon", Pm) || {
           children: [],
           attributes: {}
         },
-        pm = sm.children,
-        Mm = sm.attributes;
-      return Nm.children = pm, Nm.attributes = Mm, Bm ? function(mm) {
-        var Hm = mm.prefix,
-          Um = mm.iconName,
-          dm = mm.children,
-          xm = mm.attributes,
-          Am = mm.symbol,
-          Dm = !0 === Am ? "".concat(Hm, "-").concat(yH.cssPrefix, "-").concat(Um) : Am;
+        Jm = tm.children,
+        Am = tm.attributes;
+      return Pm.children = Jm, Pm.attributes = Am, gm ? function(mm) {
+        var xm = mm.prefix,
+          Qm = mm.iconName,
+          am = mm.children,
+          Xm = mm.attributes,
+          Om = mm.symbol,
+          nm = !0 === Om ? "".concat(xm, "-").concat(Mx.cssPrefix, "-").concat(Qm) : Om;
         return [{
           tag: "svg",
           attributes: {
@@ -1924,267 +1924,267 @@ export const modules = {
           },
           children: [{
             tag: "symbol",
-            attributes: Pm(Pm({}, xm), {}, {
-              id: Dm
+            attributes: Ym(Ym({}, Xm), {}, {
+              id: nm
             }),
-            children: dm
+            children: am
           }]
         }]
-      }(Nm) : function(mm) {
-        var Hm = mm.children,
-          Um = mm.main,
-          dm = mm.mask,
-          xm = mm.attributes,
-          Am = mm.styles,
-          Dm = mm.transform;
-        if (iH(Dm) && Um.found && !dm.found) {
-          var Bm = {
-            x: Um.width / Um.height / 2,
+      }(Pm) : function(mm) {
+        var xm = mm.children,
+          Qm = mm.main,
+          am = mm.mask,
+          Xm = mm.attributes,
+          Om = mm.styles,
+          nm = mm.transform;
+        if (Hx(nm) && Qm.found && !am.found) {
+          var gm = {
+            x: Qm.width / Qm.height / 2,
             y: .5
           };
-          xm.style = YH(Pm(Pm({}, Am), {}, {
-            "transform-origin": "".concat(Bm.x + Dm.x / 16, "em ").concat(Bm.y + Dm.y / 16, "em")
+          Xm.style = Rx(Ym(Ym({}, Om), {}, {
+            "transform-origin": "".concat(gm.x + nm.x / 16, "em ").concat(gm.y + nm.y / 16, "em")
           }))
         }
         return [{
           tag: "svg",
-          attributes: xm,
-          children: Hm
+          attributes: Xm,
+          children: xm
         }]
-      }(Nm)
+      }(Pm)
     }
 
-    function Hd(mm) {
-      var Hm = mm.content,
-        Um = mm.width,
-        dm = mm.height,
-        xm = mm.transform,
-        Am = mm.extra,
-        Dm = mm.watchable,
-        Bm = void 0 !== Dm && Dm,
-        Lm = Pm(Pm({}, Am.attributes), {}, {
-          class: Am.classes.join(" ")
+    function xa(mm) {
+      var xm = mm.content,
+        Qm = mm.width,
+        am = mm.height,
+        Xm = mm.transform,
+        Om = mm.extra,
+        nm = mm.watchable,
+        gm = void 0 !== nm && nm,
+        cm = Ym(Ym({}, Om.attributes), {}, {
+          class: Om.classes.join(" ")
         });
-      Bm && (Lm[IH] = "");
-      var Fm = Pm({}, Am.styles);
-      iH(xm) && (Fm.transform = function(mm) {
-        var Hm = mm.transform,
-          Um = mm.width,
-          dm = void 0 === Um ? 16 : Um,
-          xm = mm.height,
-          Am = void 0 === xm ? 16 : xm,
-          Dm = mm.startCentered,
-          Bm = void 0 !== Dm && Dm,
-          Pm = "";
-        return Pm += Bm && jm ? "translate(".concat(Hm.x / VH - dm / 2, "em, ").concat(Hm.y / VH - Am / 2, "em) ") : Bm ? "translate(calc(-50% + ".concat(Hm.x / VH, "em), calc(-50% + ").concat(Hm.y / VH, "em)) ") : "translate(".concat(Hm.x / VH, "em, ").concat(Hm.y / VH, "em) "), Pm += "scale(".concat(Hm.size / VH * (Hm.flipX ? -1 : 1), ", ").concat(Hm.size / VH * (Hm.flipY ? -1 : 1), ") "), Pm + "rotate(".concat(Hm.rotate, "deg) ")
+      gm && (cm[Dx] = "");
+      var Km = Ym({}, Om.styles);
+      Hx(Xm) && (Km.transform = function(mm) {
+        var xm = mm.transform,
+          Qm = mm.width,
+          am = void 0 === Qm ? 16 : Qm,
+          Xm = mm.height,
+          Om = void 0 === Xm ? 16 : Xm,
+          nm = mm.startCentered,
+          gm = void 0 !== nm && nm,
+          Ym = "";
+        return Ym += gm && dm ? "translate(".concat(xm.x / Wx - am / 2, "em, ").concat(xm.y / Wx - Om / 2, "em) ") : gm ? "translate(calc(-50% + ".concat(xm.x / Wx, "em), calc(-50% + ").concat(xm.y / Wx, "em)) ") : "translate(".concat(xm.x / Wx, "em, ").concat(xm.y / Wx, "em) "), Ym += "scale(".concat(xm.size / Wx * (xm.flipX ? -1 : 1), ", ").concat(xm.size / Wx * (xm.flipY ? -1 : 1), ") "), Ym + "rotate(".concat(xm.rotate, "deg) ")
       }({
-        transform: xm,
+        transform: Xm,
         startCentered: !0,
-        width: Um,
-        height: dm
-      }), Fm["-webkit-transform"] = Fm.transform);
-      var hm = YH(Fm);
-      hm.length > 0 && (Lm.style = hm);
-      var bm = [];
-      return bm.push({
+        width: Qm,
+        height: am
+      }), Km["-webkit-transform"] = Km.transform);
+      var ym = Rx(Km);
+      ym.length > 0 && (cm.style = ym);
+      var em = [];
+      return em.push({
         tag: "span",
-        attributes: Lm,
-        children: [Hm]
-      }), bm
+        attributes: cm,
+        children: [xm]
+      }), em
     }
-    var Ud = AU.styles;
+    var Qa = OQ.styles;
 
-    function dd(mm) {
-      var Hm = mm[0],
-        Um = mm[1],
-        dm = Lm(mm.slice(4), 1)[0];
+    function aa(mm) {
+      var xm = mm[0],
+        Qm = mm[1],
+        am = cm(mm.slice(4), 1)[0];
       return {
         found: !0,
-        width: Hm,
-        height: Um,
-        icon: Array.isArray(dm) ? {
+        width: xm,
+        height: Qm,
+        icon: Array.isArray(am) ? {
           tag: "g",
           attributes: {
-            class: "".concat(yH.cssPrefix, "-").concat(TH.GROUP)
+            class: "".concat(Mx.cssPrefix, "-").concat(Ix.GROUP)
           },
           children: [{
             tag: "path",
             attributes: {
-              class: "".concat(yH.cssPrefix, "-").concat(TH.SECONDARY),
+              class: "".concat(Mx.cssPrefix, "-").concat(Ix.SECONDARY),
               fill: "currentColor",
-              d: dm[0]
+              d: am[0]
             }
           }, {
             tag: "path",
             attributes: {
-              class: "".concat(yH.cssPrefix, "-").concat(TH.PRIMARY),
+              class: "".concat(Mx.cssPrefix, "-").concat(Ix.PRIMARY),
               fill: "currentColor",
-              d: dm[1]
+              d: am[1]
             }
           }]
         } : {
           tag: "path",
           attributes: {
             fill: "currentColor",
-            d: dm
+            d: am
           }
         }
       }
     }
-    var xd = {
+    var Xa = {
       found: !1,
       width: 512,
       height: 512
     };
 
-    function Ad(mm, Hm) {
-      var Um = Hm;
-      return "fa" === Hm && null !== yH.styleDefault && (Hm = CU()), new Promise((function(dm, xm) {
-        if ("fa" === Um) {
-          var Am = ZU(mm) || {};
-          mm = Am.iconName || mm, Hm = Am.prefix || Hm
+    function Oa(mm, xm) {
+      var Qm = xm;
+      return "fa" === xm && null !== Mx.styleDefault && (xm = GQ()), new Promise((function(am, Xm) {
+        if ("fa" === Qm) {
+          var Om = sQ(mm) || {};
+          mm = Om.iconName || mm, xm = Om.prefix || xm
         }
-        if (mm && Hm && Ud[Hm] && Ud[Hm][mm]) return dm(dd(Ud[Hm][mm]));
-        ! function(mm, Hm) {
-          qH || yH.showMissingIcons || !mm || console.error('Icon with name "'.concat(mm, '" and prefix "').concat(Hm, '" is missing.'))
-        }(mm, Hm), dm(Pm(Pm({}, xd), {}, {
-          icon: yH.showMissingIcons && mm && WU("missingIconAbstract") || {}
+        if (mm && xm && Qa[xm] && Qa[xm][mm]) return am(aa(Qa[xm][mm]));
+        ! function(mm, xm) {
+          kx || Mx.showMissingIcons || !mm || console.error('Icon with name "'.concat(mm, '" and prefix "').concat(xm, '" is missing.'))
+        }(mm, xm), am(Ym(Ym({}, Xa), {}, {
+          icon: Mx.showMissingIcons && mm && jQ("missingIconAbstract") || {}
         }))
       }))
     }
-    var Dd = function() {},
-      Bd = yH.measurePerformance && Xm && Xm.mark && Xm.measure ? Xm : {
-        mark: Dd,
-        measure: Dd
+    var na = function() {},
+      ga = Mx.measurePerformance && Tm && Tm.mark && Tm.measure ? Tm : {
+        mark: na,
+        measure: na
       },
-      Pd = 'FA "7.2.0"',
-      Ld = function(mm) {
-        Bd.mark("".concat(Pd, " ").concat(mm, " ends")), Bd.measure("".concat(Pd, " ").concat(mm), "".concat(Pd, " ").concat(mm, " begins"), "".concat(Pd, " ").concat(mm, " ends"))
+      Ya = 'FA "7.2.0"',
+      va = function(mm) {
+        ga.mark("".concat(Ya, " ").concat(mm, " ends")), ga.measure("".concat(Ya, " ").concat(mm), "".concat(Ya, " ").concat(mm, " begins"), "".concat(Ya, " ").concat(mm, " ends"))
       },
-      Fd = function(mm) {
-        return Bd.mark("".concat(Pd, " ").concat(mm, " begins")),
+      ca = function(mm) {
+        return ga.mark("".concat(Ya, " ").concat(mm, " begins")),
           function() {
-            return Ld(mm)
+            return va(mm)
           }
       },
-      hd = function() {};
+      Ka = function() {};
 
-    function bd(mm) {
-      return "string" === typeof(mm.getAttribute ? mm.getAttribute(IH) : null)
+    function ya(mm) {
+      return "string" === typeof(mm.getAttribute ? mm.getAttribute(Dx) : null)
     }
 
-    function kd(mm) {
-      return qm.createElementNS("http://www.w3.org/2000/svg", mm)
+    function ea(mm) {
+      return om.createElementNS("http://www.w3.org/2000/svg", mm)
     }
 
-    function Rd(mm) {
-      return qm.createElement(mm)
+    function Fa(mm) {
+      return om.createElement(mm)
     }
 
-    function ld(mm) {
-      var Hm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
-        Um = void 0 === Hm ? "svg" === mm.tag ? kd : Rd : Hm;
-      if ("string" === typeof mm) return qm.createTextNode(mm);
-      var dm = Um(mm.tag);
-      return Object.keys(mm.attributes || []).forEach((function(Hm) {
-        dm.setAttribute(Hm, mm.attributes[Hm])
+    function ba(mm) {
+      var xm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
+        Qm = void 0 === xm ? "svg" === mm.tag ? ea : Fa : xm;
+      if ("string" === typeof mm) return om.createTextNode(mm);
+      var am = Qm(mm.tag);
+      return Object.keys(mm.attributes || []).forEach((function(xm) {
+        am.setAttribute(xm, mm.attributes[xm])
       })), (mm.children || []).forEach((function(mm) {
-        dm.appendChild(ld(mm, {
-          ceFn: Um
+        am.appendChild(ba(mm, {
+          ceFn: Qm
         }))
-      })), dm
+      })), am
     }
-    var Id = {
+    var Va = {
       replace: function(mm) {
-        var Hm = mm[0];
-        if (Hm.parentNode)
+        var xm = mm[0];
+        if (xm.parentNode)
           if (mm[1].forEach((function(mm) {
-              Hm.parentNode.insertBefore(ld(mm), Hm)
-            })), null === Hm.getAttribute(IH) && yH.keepOriginalSource) {
-            var Um = qm.createComment(function(mm) {
-              var Hm = " ".concat(mm.outerHTML, " ");
-              return "".concat(Hm, "Font Awesome fontawesome.com ")
-            }(Hm));
-            Hm.parentNode.replaceChild(Um, Hm)
-          } else Hm.remove()
+              xm.parentNode.insertBefore(ba(mm), xm)
+            })), null === xm.getAttribute(Dx) && Mx.keepOriginalSource) {
+            var Qm = om.createComment(function(mm) {
+              var xm = " ".concat(mm.outerHTML, " ");
+              return "".concat(xm, "Font Awesome fontawesome.com ")
+            }(xm));
+            xm.parentNode.replaceChild(Qm, xm)
+          } else xm.remove()
       },
       nest: function(mm) {
-        var Hm = mm[0],
-          Um = mm[1];
-        if (~GH(Hm).indexOf(yH.replacementClass)) return Id.replace(mm);
-        var dm = new RegExp("".concat(yH.cssPrefix, "-.*"));
-        if (delete Um[0].attributes.id, Um[0].attributes.class) {
-          var xm = Um[0].attributes.class.split(" ").reduce((function(mm, Hm) {
-            return Hm === yH.replacementClass || Hm.match(dm) ? mm.toSvg.push(Hm) : mm.toNode.push(Hm), mm
+        var xm = mm[0],
+          Qm = mm[1];
+        if (~Lx(xm).indexOf(Mx.replacementClass)) return Va.replace(mm);
+        var am = new RegExp("".concat(Mx.cssPrefix, "-.*"));
+        if (delete Qm[0].attributes.id, Qm[0].attributes.class) {
+          var Xm = Qm[0].attributes.class.split(" ").reduce((function(mm, xm) {
+            return xm === Mx.replacementClass || xm.match(am) ? mm.toSvg.push(xm) : mm.toNode.push(xm), mm
           }), {
             toNode: [],
             toSvg: []
           });
-          Um[0].attributes.class = xm.toSvg.join(" "), 0 === xm.toNode.length ? Hm.removeAttribute("class") : Hm.setAttribute("class", xm.toNode.join(" "))
+          Qm[0].attributes.class = Xm.toSvg.join(" "), 0 === Xm.toNode.length ? xm.removeAttribute("class") : xm.setAttribute("class", Xm.toNode.join(" "))
         }
-        var Am = Um.map((function(mm) {
-          return LU(mm)
+        var Om = Qm.map((function(mm) {
+          return vQ(mm)
         })).join("\n");
-        Hm.setAttribute(IH, ""), Hm.innerHTML = Am
+        xm.setAttribute(Dx, ""), xm.innerHTML = Om
       }
     };
 
-    function Nd(mm) {
+    function Da(mm) {
       mm()
     }
 
-    function sd(mm, Hm) {
-      var Um = "function" === typeof Hm ? Hm : hd;
-      if (0 === mm.length) Um();
+    function ua(mm, xm) {
+      var Qm = "function" === typeof xm ? xm : Ka;
+      if (0 === mm.length) Qm();
       else {
-        var dm = Nd;
-        "async" === yH.mutateApproach && (dm = Qm.requestAnimationFrame || Nd), dm((function() {
-          var Hm = !0 === yH.autoReplaceSvg ? Id.replace : Id[yH.autoReplaceSvg] || Id.replace,
-            dm = Fd("mutate");
-          mm.map(Hm), dm(), Um()
+        var am = Da;
+        "async" === Mx.mutateApproach && (am = km.requestAnimationFrame || Da), am((function() {
+          var xm = !0 === Mx.autoReplaceSvg ? Va.replace : Va[Mx.autoReplaceSvg] || Va.replace,
+            am = ca("mutate");
+          mm.map(xm), am(), Qm()
         }))
       }
     }
-    var pd = !1;
+    var Pa = !1;
 
-    function Md() {
-      pd = !0
+    function ta() {
+      Pa = !0
     }
 
-    function Kd() {
-      pd = !1
+    function Ja() {
+      Pa = !1
     }
-    var Qd = null;
+    var Aa = null;
 
-    function qd(mm) {
-      if (cm && yH.observeMutations) {
-        var Hm = mm.treeCallback,
-          Um = void 0 === Hm ? hd : Hm,
-          dm = mm.nodeCallback,
-          xm = void 0 === dm ? hd : dm,
-          Am = mm.pseudoElementsCallback,
-          Dm = void 0 === Am ? hd : Am,
-          Bm = mm.observeMutationsRoot,
-          Pm = void 0 === Bm ? qm : Bm;
-        Qd = new cm((function(mm) {
-          if (!pd) {
-            var Hm = CU();
-            fH(mm).forEach((function(mm) {
-              if ("childList" === mm.type && mm.addedNodes.length > 0 && !bd(mm.addedNodes[0]) && (yH.searchPseudoElements && Dm(mm.target), Um(mm.target)), "attributes" === mm.type && mm.target.parentNode && yH.searchPseudoElements && Dm([mm.target], !0), "attributes" === mm.type && bd(mm.target) && ~uH.indexOf(mm.attributeName))
+    function Za(mm) {
+      if (Sm && Mx.observeMutations) {
+        var xm = mm.treeCallback,
+          Qm = void 0 === xm ? Ka : xm,
+          am = mm.nodeCallback,
+          Xm = void 0 === am ? Ka : am,
+          Om = mm.pseudoElementsCallback,
+          nm = void 0 === Om ? Ka : Om,
+          gm = mm.observeMutationsRoot,
+          Ym = void 0 === gm ? om : gm;
+        Aa = new Sm((function(mm) {
+          if (!Pa) {
+            var xm = GQ();
+            zx(mm).forEach((function(mm) {
+              if ("childList" === mm.type && mm.addedNodes.length > 0 && !ya(mm.addedNodes[0]) && (Mx.searchPseudoElements && nm(mm.target), Qm(mm.target)), "attributes" === mm.type && mm.target.parentNode && Mx.searchPseudoElements && nm([mm.target], !0), "attributes" === mm.type && ya(mm.target) && ~wx.indexOf(mm.attributeName))
                 if ("class" === mm.attributeName && function(mm) {
-                    var Hm = mm.getAttribute ? mm.getAttribute(sH) : null,
-                      Um = mm.getAttribute ? mm.getAttribute(pH) : null;
-                    return Hm && Um
+                    var xm = mm.getAttribute ? mm.getAttribute(Px) : null,
+                      Qm = mm.getAttribute ? mm.getAttribute(tx) : null;
+                    return xm && Qm
                   }(mm.target)) {
-                  var dm = JU(GH(mm.target)),
-                    Am = dm.prefix,
-                    Bm = dm.iconName;
-                  mm.target.setAttribute(sH, Am || Hm), Bm && mm.target.setAttribute(pH, Bm)
-                } else(Pm = mm.target) && Pm.classList && Pm.classList.contains && Pm.classList.contains(yH.replacementClass) && xm(mm.target);
-              var Pm
+                  var am = NQ(Lx(mm.target)),
+                    Om = am.prefix,
+                    gm = am.iconName;
+                  mm.target.setAttribute(Px, Om || xm), gm && mm.target.setAttribute(tx, gm)
+                } else(Ym = mm.target) && Ym.classList && Ym.classList.contains && Ym.classList.contains(Mx.replacementClass) && Xm(mm.target);
+              var Ym
             }))
           }
-        })), tm && Qd.observe(Pm, {
+        })), rm && Aa.observe(Ym, {
           childList: !0,
           attributes: !0,
           characterData: !0,
@@ -2193,42 +2193,42 @@ export const modules = {
       }
     }
 
-    function cd(mm) {
-      var Hm, Um, dm = mm.getAttribute("data-prefix"),
-        xm = mm.getAttribute("data-icon"),
-        Am = void 0 !== mm.innerText ? mm.innerText.trim() : "",
-        Dm = JU(GH(mm));
-      return Dm.prefix || (Dm.prefix = CU()), dm && xm && (Dm.prefix = dm, Dm.iconName = xm), Dm.iconName && Dm.prefix || (Dm.prefix && Am.length > 0 && (Dm.iconName = (Hm = Dm.prefix, Um = mm.innerText, (MU[Hm] || {})[Um] || tU(Dm.prefix, bU(mm.innerText)))), !Dm.iconName && yH.autoFetchSvg && mm.firstChild && mm.firstChild.nodeType === Node.TEXT_NODE && (Dm.iconName = mm.firstChild.data)), Dm
+    function ka(mm) {
+      var xm, Qm, am = mm.getAttribute("data-prefix"),
+        Xm = mm.getAttribute("data-icon"),
+        Om = void 0 !== mm.innerText ? mm.innerText.trim() : "",
+        nm = NQ(Lx(mm));
+      return nm.prefix || (nm.prefix = GQ()), am && Xm && (nm.prefix = am, nm.iconName = Xm), nm.iconName && nm.prefix || (nm.prefix && Om.length > 0 && (nm.iconName = (xm = nm.prefix, Qm = mm.innerText, (JQ[xm] || {})[Qm] || rQ(nm.prefix, yQ(mm.innerText)))), !nm.iconName && Mx.autoFetchSvg && mm.firstChild && mm.firstChild.nodeType === Node.TEXT_NODE && (nm.iconName = mm.firstChild.data)), nm
     }
 
-    function vd(mm) {
-      var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function oa(mm) {
+      var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           styleParser: !0
         },
-        Um = cd(mm),
-        dm = Um.iconName,
-        xm = Um.prefix,
-        Am = Um.rest,
-        Dm = function(mm) {
-          return fH(mm.attributes).reduce((function(mm, Hm) {
-            return "class" !== mm.name && "style" !== mm.name && (mm[Hm.name] = Hm.value), mm
+        Qm = ka(mm),
+        am = Qm.iconName,
+        Xm = Qm.prefix,
+        Om = Qm.rest,
+        nm = function(mm) {
+          return zx(mm.attributes).reduce((function(mm, xm) {
+            return "class" !== mm.name && "style" !== mm.name && (mm[xm.name] = xm.value), mm
           }), {})
         }(mm),
-        Bm = EU("parseNodeAttributes", {}, mm),
-        Lm = Hm.styleParser ? function(mm) {
-          var Hm = mm.getAttribute("style"),
-            Um = [];
-          return Hm && (Um = Hm.split(";").reduce((function(mm, Hm) {
-            var Um = Hm.split(":"),
-              dm = Um[0],
-              xm = Um.slice(1);
-            return dm && xm.length > 0 && (mm[dm] = xm.join(":").trim()), mm
-          }), {})), Um
+        gm = iQ("parseNodeAttributes", {}, mm),
+        cm = xm.styleParser ? function(mm) {
+          var xm = mm.getAttribute("style"),
+            Qm = [];
+          return xm && (Qm = xm.split(";").reduce((function(mm, xm) {
+            var Qm = xm.split(":"),
+              am = Qm[0],
+              Xm = Qm.slice(1);
+            return am && Xm.length > 0 && (mm[am] = Xm.join(":").trim()), mm
+          }), {})), Qm
         }(mm) : [];
-      return Pm({
-        iconName: dm,
-        prefix: xm,
-        transform: WH,
+      return Ym({
+        iconName: am,
+        prefix: Xm,
+        transform: jx,
         mask: {
           iconName: null,
           prefix: null,
@@ -2237,129 +2237,129 @@ export const modules = {
         maskId: null,
         symbol: !1,
         extra: {
-          classes: Am,
-          styles: Lm,
-          attributes: Dm
+          classes: Om,
+          styles: cm,
+          attributes: nm
         }
-      }, Bm)
+      }, gm)
     }
-    var Xd = AU.styles;
+    var Sa = OQ.styles;
 
-    function td(mm) {
-      var Hm = "nest" === yH.autoReplaceSvg ? vd(mm, {
+    function Ta(mm) {
+      var xm = "nest" === Mx.autoReplaceSvg ? oa(mm, {
         styleParser: !1
-      }) : vd(mm);
-      return ~Hm.extra.classes.indexOf(zH) ? WU("generateLayersText", mm, Hm) : WU("generateSvgReplacementMutation", mm, Hm)
+      }) : oa(mm);
+      return ~xm.extra.classes.indexOf(Ux) ? jQ("generateLayersText", mm, xm) : jQ("generateSvgReplacementMutation", mm, xm)
     }
 
-    function jd(mm) {
-      var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (!tm) return Promise.resolve();
-      var Um = qm.documentElement.classList,
-        dm = function(mm) {
-          return Um.add("".concat(MH, "-").concat(mm))
+    function ra(mm) {
+      var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (!rm) return Promise.resolve();
+      var Qm = om.documentElement.classList,
+        am = function(mm) {
+          return Qm.add("".concat(Jx, "-").concat(mm))
         },
-        xm = function(mm) {
-          return Um.remove("".concat(MH, "-").concat(mm))
+        Xm = function(mm) {
+          return Qm.remove("".concat(Jx, "-").concat(mm))
         },
-        Am = yH.autoFetchSvg ? [].concat(Fm(HH), Fm(hH)) : Cm.concat(Object.keys(Xd));
-      Am.includes("fa") || Am.push("fa");
-      var Dm = [".".concat(zH, ":not([").concat(IH, "])")].concat(Am.map((function(mm) {
-        return ".".concat(mm, ":not([").concat(IH, "])")
+        Om = Mx.autoFetchSvg ? [].concat(Km(xx), Km(Kx)) : Gm.concat(Object.keys(Sa));
+      Om.includes("fa") || Om.push("fa");
+      var nm = [".".concat(Ux, ":not([").concat(Dx, "])")].concat(Om.map((function(mm) {
+        return ".".concat(mm, ":not([").concat(Dx, "])")
       }))).join(", ");
-      if (0 === Dm.length) return Promise.resolve();
-      var Bm = [];
+      if (0 === nm.length) return Promise.resolve();
+      var gm = [];
       try {
-        Bm = fH(mm.querySelectorAll(Dm))
-      } catch (hm) {}
-      if (!(Bm.length > 0)) return Promise.resolve();
-      dm("pending"), xm("complete");
-      var Pm = Fd("onTree"),
-        Lm = Bm.reduce((function(mm, Hm) {
+        gm = zx(mm.querySelectorAll(nm))
+      } catch (ym) {}
+      if (!(gm.length > 0)) return Promise.resolve();
+      am("pending"), Xm("complete");
+      var Ym = ca("onTree"),
+        cm = gm.reduce((function(mm, xm) {
           try {
-            var Um = td(Hm);
-            Um && mm.push(Um)
-          } catch (hm) {
-            qH || "MissingIcon" === hm.name && console.error(hm)
+            var Qm = Ta(xm);
+            Qm && mm.push(Qm)
+          } catch (ym) {
+            kx || "MissingIcon" === ym.name && console.error(ym)
           }
           return mm
         }), []);
-      return new Promise((function(mm, Um) {
-        Promise.all(Lm).then((function(Um) {
-          sd(Um, (function() {
-            dm("active"), dm("complete"), xm("pending"), "function" === typeof Hm && Hm(), Pm(), mm()
+      return new Promise((function(mm, Qm) {
+        Promise.all(cm).then((function(Qm) {
+          ua(Qm, (function() {
+            am("active"), am("complete"), Xm("pending"), "function" === typeof xm && xm(), Ym(), mm()
           }))
         })).catch((function(mm) {
-          Pm(), Um(mm)
+          Ym(), Qm(mm)
         }))
       }))
     }
 
-    function Zd(mm) {
-      var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      td(mm).then((function(mm) {
-        mm && sd([mm], Hm)
+    function da(mm) {
+      var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      Ta(mm).then((function(mm) {
+        mm && ua([mm], xm)
       }))
     }
-    var Cd = function(mm) {
-        var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Um = Hm.transform,
-          dm = void 0 === Um ? WH : Um,
-          xm = Hm.symbol,
-          Am = void 0 !== xm && xm,
-          Dm = Hm.mask,
-          Bm = void 0 === Dm ? null : Dm,
-          Lm = Hm.maskId,
-          Fm = void 0 === Lm ? null : Lm,
-          hm = Hm.classes,
-          bm = void 0 === hm ? [] : hm,
-          am = Hm.attributes,
-          km = void 0 === am ? {} : am,
-          Rm = Hm.styles,
-          lm = void 0 === Rm ? {} : Rm;
+    var sa = function(mm) {
+        var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Qm = xm.transform,
+          am = void 0 === Qm ? jx : Qm,
+          Xm = xm.symbol,
+          Om = void 0 !== Xm && Xm,
+          nm = xm.mask,
+          gm = void 0 === nm ? null : nm,
+          cm = xm.maskId,
+          Km = void 0 === cm ? null : cm,
+          ym = xm.classes,
+          em = void 0 === ym ? [] : ym,
+          Fm = xm.attributes,
+          bm = void 0 === Fm ? {} : Fm,
+          Vm = xm.styles,
+          Dm = void 0 === Vm ? {} : Vm;
         if (mm) {
-          var Im = mm.prefix,
-            Nm = mm.iconName,
-            sm = mm.icon;
-          return iU(Pm({
+          var um = mm.prefix,
+            Pm = mm.iconName,
+            tm = mm.icon;
+          return HQ(Ym({
             type: "icon"
           }, mm), (function() {
-            return VU("beforeDOMElementCreation", {
+            return WQ("beforeDOMElementCreation", {
               iconDefinition: mm,
-              params: Hm
-            }), md({
+              params: xm
+            }), ma({
               icons: {
-                main: dd(sm),
-                mask: Bm ? dd(Bm.icon) : {
+                main: aa(tm),
+                mask: gm ? aa(gm.icon) : {
                   found: !1,
                   width: null,
                   height: null,
                   icon: {}
                 }
               },
-              prefix: Im,
-              iconName: Nm,
-              transform: Pm(Pm({}, WH), dm),
-              symbol: Am,
-              maskId: Fm,
+              prefix: um,
+              iconName: Pm,
+              transform: Ym(Ym({}, jx), am),
+              symbol: Om,
+              maskId: Km,
               extra: {
-                attributes: km,
-                styles: lm,
-                classes: bm
+                attributes: bm,
+                styles: Dm,
+                classes: em
               }
             })
           }))
         }
       },
-      nd = {
+      Ga = {
         mixout: function() {
           return {
-            icon: (mm = Cd, function(Hm) {
-              var Um = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                dm = (Hm || {}).icon ? Hm : OU(Hm || {}),
-                xm = Um.mask;
-              return xm && (xm = (xm || {}).icon ? xm : OU(xm || {})), mm(dm, Pm(Pm({}, Um), {}, {
-                mask: xm
+            icon: (mm = sa, function(xm) {
+              var Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                am = (xm || {}).icon ? xm : qQ(xm || {}),
+                Xm = Qm.mask;
+              return Xm && (Xm = (Xm || {}).icon ? Xm : qQ(Xm || {})), mm(am, Ym(Ym({}, Qm), {}, {
+                mask: Xm
               }))
             })
           };
@@ -2368,140 +2368,140 @@ export const modules = {
         hooks: function() {
           return {
             mutationObserverCallbacks: function(mm) {
-              return mm.treeCallback = jd, mm.nodeCallback = Zd, mm
+              return mm.treeCallback = ra, mm.nodeCallback = da, mm
             }
           }
         },
         provides: function(mm) {
           mm.i2svg = function(mm) {
-            var Hm = mm.node,
-              Um = void 0 === Hm ? qm : Hm,
-              dm = mm.callback;
-            return jd(Um, void 0 === dm ? function() {} : dm)
-          }, mm.generateSvgReplacementMutation = function(mm, Hm) {
-            var Um = Hm.iconName,
-              dm = Hm.prefix,
-              xm = Hm.transform,
-              Am = Hm.symbol,
-              Dm = Hm.mask,
-              Bm = Hm.maskId,
-              Pm = Hm.extra;
-            return new Promise((function(Hm, Fm) {
-              Promise.all([Ad(Um, dm), Dm.iconName ? Ad(Dm.iconName, Dm.prefix) : Promise.resolve({
+            var xm = mm.node,
+              Qm = void 0 === xm ? om : xm,
+              am = mm.callback;
+            return ra(Qm, void 0 === am ? function() {} : am)
+          }, mm.generateSvgReplacementMutation = function(mm, xm) {
+            var Qm = xm.iconName,
+              am = xm.prefix,
+              Xm = xm.transform,
+              Om = xm.symbol,
+              nm = xm.mask,
+              gm = xm.maskId,
+              Ym = xm.extra;
+            return new Promise((function(xm, Km) {
+              Promise.all([Oa(Qm, am), nm.iconName ? Oa(nm.iconName, nm.prefix) : Promise.resolve({
                 found: !1,
                 width: 512,
                 height: 512,
                 icon: {}
-              })]).then((function(Dm) {
-                var Fm = Lm(Dm, 2),
-                  hm = Fm[0],
-                  bm = Fm[1];
-                Hm([mm, md({
+              })]).then((function(nm) {
+                var Km = cm(nm, 2),
+                  ym = Km[0],
+                  em = Km[1];
+                xm([mm, ma({
                   icons: {
-                    main: hm,
-                    mask: bm
+                    main: ym,
+                    mask: em
                   },
-                  prefix: dm,
-                  iconName: Um,
-                  transform: xm,
-                  symbol: Am,
-                  maskId: Bm,
-                  extra: Pm,
+                  prefix: am,
+                  iconName: Qm,
+                  transform: Xm,
+                  symbol: Om,
+                  maskId: gm,
+                  extra: Ym,
                   watchable: !0
                 })])
-              })).catch(Fm)
+              })).catch(Km)
             }))
           }, mm.generateAbstractIcon = function(mm) {
-            var Hm, Um = mm.children,
-              dm = mm.attributes,
-              xm = mm.main,
-              Am = mm.transform,
-              Dm = YH(mm.styles);
-            return Dm.length > 0 && (dm.style = Dm), iH(Am) && (Hm = WU("generateAbstractTransformGrouping", {
-              main: xm,
-              transform: Am,
-              containerWidth: xm.width,
-              iconWidth: xm.width
-            })), Um.push(Hm || xm.icon), {
-              children: Um,
-              attributes: dm
+            var xm, Qm = mm.children,
+              am = mm.attributes,
+              Xm = mm.main,
+              Om = mm.transform,
+              nm = Rx(mm.styles);
+            return nm.length > 0 && (am.style = nm), Hx(Om) && (xm = jQ("generateAbstractTransformGrouping", {
+              main: Xm,
+              transform: Om,
+              containerWidth: Xm.width,
+              iconWidth: Xm.width
+            })), Qm.push(xm || Xm.icon), {
+              children: Qm,
+              attributes: am
             }
           }
         }
       },
-      od = {
+      fa = {
         mixout: function() {
           return {
             layer: function(mm) {
-              var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                Um = Hm.classes,
-                dm = void 0 === Um ? [] : Um;
-              return iU({
+              var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                Qm = xm.classes,
+                am = void 0 === Qm ? [] : Qm;
+              return HQ({
                 type: "layer"
               }, (function() {
-                VU("beforeDOMElementCreation", {
+                WQ("beforeDOMElementCreation", {
                   assembler: mm,
-                  params: Hm
+                  params: xm
                 });
-                var Um = [];
+                var Qm = [];
                 return mm((function(mm) {
                   Array.isArray(mm) ? mm.map((function(mm) {
-                    Um = Um.concat(mm.abstract)
-                  })) : Um = Um.concat(mm.abstract)
+                    Qm = Qm.concat(mm.abstract)
+                  })) : Qm = Qm.concat(mm.abstract)
                 })), [{
                   tag: "span",
                   attributes: {
-                    class: ["".concat(yH.cssPrefix, "-layers")].concat(Fm(dm)).join(" ")
+                    class: ["".concat(Mx.cssPrefix, "-layers")].concat(Km(am)).join(" ")
                   },
-                  children: Um
+                  children: Qm
                 }]
               }))
             }
           }
         }
       },
-      zd = {
+      ha = {
         mixout: function() {
           return {
             counter: function(mm) {
-              var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                Um = Hm.title,
-                dm = void 0 === Um ? null : Um,
-                xm = Hm.classes,
-                Am = void 0 === xm ? [] : xm,
-                Dm = Hm.attributes,
-                Bm = void 0 === Dm ? {} : Dm,
-                Lm = Hm.styles,
-                hm = void 0 === Lm ? {} : Lm;
-              return iU({
+              var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                Qm = xm.title,
+                am = void 0 === Qm ? null : Qm,
+                Xm = xm.classes,
+                Om = void 0 === Xm ? [] : Xm,
+                nm = xm.attributes,
+                gm = void 0 === nm ? {} : nm,
+                cm = xm.styles,
+                ym = void 0 === cm ? {} : cm;
+              return HQ({
                 type: "counter",
                 content: mm
               }, (function() {
-                return VU("beforeDOMElementCreation", {
+                return WQ("beforeDOMElementCreation", {
                     content: mm,
-                    params: Hm
+                    params: xm
                   }),
                   function(mm) {
-                    var Hm = mm.content,
-                      Um = mm.extra,
-                      dm = Pm(Pm({}, Um.attributes), {}, {
-                        class: Um.classes.join(" ")
+                    var xm = mm.content,
+                      Qm = mm.extra,
+                      am = Ym(Ym({}, Qm.attributes), {}, {
+                        class: Qm.classes.join(" ")
                       }),
-                      xm = YH(Um.styles);
-                    xm.length > 0 && (dm.style = xm);
-                    var Am = [];
-                    return Am.push({
+                      Xm = Rx(Qm.styles);
+                    Xm.length > 0 && (am.style = Xm);
+                    var Om = [];
+                    return Om.push({
                       tag: "span",
-                      attributes: dm,
-                      children: [Hm]
-                    }), Am
+                      attributes: am,
+                      children: [xm]
+                    }), Om
                   }({
                     content: mm.toString(),
-                    title: dm,
+                    title: am,
                     extra: {
-                      attributes: Bm,
-                      styles: hm,
-                      classes: ["".concat(yH.cssPrefix, "-layers-counter")].concat(Fm(Am))
+                      attributes: gm,
+                      styles: ym,
+                      classes: ["".concat(Mx.cssPrefix, "-layers-counter")].concat(Km(Om))
                     }
                   })
               }))
@@ -2509,33 +2509,33 @@ export const modules = {
           }
         }
       },
-      Jd = {
+      Ua = {
         mixout: function() {
           return {
             text: function(mm) {
-              var Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                Um = Hm.transform,
-                dm = void 0 === Um ? WH : Um,
-                xm = Hm.classes,
-                Am = void 0 === xm ? [] : xm,
-                Dm = Hm.attributes,
-                Bm = void 0 === Dm ? {} : Dm,
-                Lm = Hm.styles,
-                hm = void 0 === Lm ? {} : Lm;
-              return iU({
+              var xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                Qm = xm.transform,
+                am = void 0 === Qm ? jx : Qm,
+                Xm = xm.classes,
+                Om = void 0 === Xm ? [] : Xm,
+                nm = xm.attributes,
+                gm = void 0 === nm ? {} : nm,
+                cm = xm.styles,
+                ym = void 0 === cm ? {} : cm;
+              return HQ({
                 type: "text",
                 content: mm
               }, (function() {
-                return VU("beforeDOMElementCreation", {
+                return WQ("beforeDOMElementCreation", {
                   content: mm,
-                  params: Hm
-                }), Hd({
+                  params: xm
+                }), xa({
                   content: mm,
-                  transform: Pm(Pm({}, WH), dm),
+                  transform: Ym(Ym({}, jx), am),
                   extra: {
-                    attributes: Bm,
-                    styles: hm,
-                    classes: ["".concat(yH.cssPrefix, "-layers-text")].concat(Fm(Am))
+                    attributes: gm,
+                    styles: ym,
+                    classes: ["".concat(Mx.cssPrefix, "-layers-text")].concat(Km(Om))
                   }
                 })
               }))
@@ -2543,30 +2543,30 @@ export const modules = {
           }
         },
         provides: function(mm) {
-          mm.generateLayersText = function(mm, Hm) {
-            var Um = Hm.transform,
-              dm = Hm.extra,
-              xm = null,
-              Am = null;
-            if (jm) {
-              var Dm = parseInt(getComputedStyle(mm).fontSize, 10),
-                Bm = mm.getBoundingClientRect();
-              xm = Bm.width / Dm, Am = Bm.height / Dm
+          mm.generateLayersText = function(mm, xm) {
+            var Qm = xm.transform,
+              am = xm.extra,
+              Xm = null,
+              Om = null;
+            if (dm) {
+              var nm = parseInt(getComputedStyle(mm).fontSize, 10),
+                gm = mm.getBoundingClientRect();
+              Xm = gm.width / nm, Om = gm.height / nm
             }
-            return Promise.resolve([mm, Hd({
+            return Promise.resolve([mm, xa({
               content: mm.innerHTML,
-              width: xm,
-              height: Am,
-              transform: Um,
-              extra: dm,
+              width: Xm,
+              height: Om,
+              transform: Qm,
+              extra: am,
               watchable: !0
             })])
           }
         }
       },
-      ud = new RegExp('"', "ug"),
-      Td = [1105920, 1112319],
-      ed = Pm(Pm(Pm(Pm({}, {
+      Na = new RegExp('"', "ug"),
+      wa = [1105920, 1112319],
+      Ia = Ym(Ym(Ym(Ym({}, {
         FontAwesome: {
           normal: "fas",
           400: "fas"
@@ -2696,70 +2696,70 @@ export const modules = {
           normal: "fakd"
         }
       }),
-      Sd = Object.keys(ed).reduce((function(mm, Hm) {
-        return mm[Hm.toLowerCase()] = ed[Hm], mm
+      Ea = Object.keys(Ia).reduce((function(mm, xm) {
+        return mm[xm.toLowerCase()] = Ia[xm], mm
       }), {}),
-      rd = Object.keys(Sd).reduce((function(mm, Hm) {
-        var Um = Sd[Hm];
-        return mm[Hm] = Um[900] || Fm(Object.entries(Um))[0][1], mm
+      Ba = Object.keys(Ea).reduce((function(mm, xm) {
+        var Qm = Ea[xm];
+        return mm[xm] = Qm[900] || Km(Object.entries(Qm))[0][1], mm
       }), {});
 
-    function gd(mm, Hm) {
-      var Um = "".concat("data-fa-pseudo-element-pending").concat(Hm.replace(":", "-"));
-      return new Promise((function(dm, xm) {
-        if (null !== mm.getAttribute(Um)) return dm();
-        var Am = fH(mm.children).filter((function(mm) {
-            return mm.getAttribute(NH) === Hm
+    function pa(mm, xm) {
+      var Qm = "".concat("data-fa-pseudo-element-pending").concat(xm.replace(":", "-"));
+      return new Promise((function(am, Xm) {
+        if (null !== mm.getAttribute(Qm)) return am();
+        var Om = zx(mm.children).filter((function(mm) {
+            return mm.getAttribute(ux) === xm
           }))[0],
-          Dm = Qm.getComputedStyle(mm, Hm),
-          Bm = Dm.getPropertyValue("font-family"),
-          Lm = Bm.match(JH),
-          hm = Dm.getPropertyValue("font-weight"),
-          bm = Dm.getPropertyValue("content");
-        if (Am && !Lm) return mm.removeChild(Am), dm();
-        if (Lm && "none" !== bm && "" !== bm) {
-          var am = Dm.getPropertyValue("content"),
-            km = function(mm, Hm) {
-              var Um = mm.replace(/^['"]|['"]$/g, "").toLowerCase(),
-                dm = parseInt(Hm),
-                xm = isNaN(dm) ? "normal" : dm;
-              return (Sd[Um] || {})[xm] || rd[Um]
-            }(Bm, hm),
-            Rm = function(mm) {
-              return bU(Fm(mm.replace(ud, ""))[0] || "")
-            }(am),
-            lm = Lm[0].startsWith("FontAwesome"),
-            Im = function(mm) {
-              var Hm = mm.getPropertyValue("font-feature-settings").includes("ss01"),
-                Um = mm.getPropertyValue("content").replace(ud, ""),
-                dm = Um.codePointAt(0),
-                xm = dm >= Td[0] && dm <= Td[1],
-                Am = 2 === Um.length && Um[0] === Um[1];
-              return xm || Am || Hm
-            }(Dm),
-            Nm = tU(km, Rm),
-            sm = Nm;
-          if (lm) {
-            var pm = function(mm) {
-              var Hm = QU[mm],
-                Um = tU("fas", mm);
-              return Hm || (Um ? {
+          nm = km.getComputedStyle(mm, xm),
+          gm = nm.getPropertyValue("font-family"),
+          cm = gm.match(Nx),
+          ym = nm.getPropertyValue("font-weight"),
+          em = nm.getPropertyValue("content");
+        if (Om && !cm) return mm.removeChild(Om), am();
+        if (cm && "none" !== em && "" !== em) {
+          var Fm = nm.getPropertyValue("content"),
+            bm = function(mm, xm) {
+              var Qm = mm.replace(/^['"]|['"]$/g, "").toLowerCase(),
+                am = parseInt(xm),
+                Xm = isNaN(am) ? "normal" : am;
+              return (Ea[Qm] || {})[Xm] || Ba[Qm]
+            }(gm, ym),
+            Vm = function(mm) {
+              return yQ(Km(mm.replace(Na, ""))[0] || "")
+            }(Fm),
+            Dm = cm[0].startsWith("FontAwesome"),
+            um = function(mm) {
+              var xm = mm.getPropertyValue("font-feature-settings").includes("ss01"),
+                Qm = mm.getPropertyValue("content").replace(Na, ""),
+                am = Qm.codePointAt(0),
+                Xm = am >= wa[0] && am <= wa[1],
+                Om = 2 === Qm.length && Qm[0] === Qm[1];
+              return Xm || Om || xm
+            }(nm),
+            Pm = rQ(bm, Vm),
+            tm = Pm;
+          if (Dm) {
+            var Jm = function(mm) {
+              var xm = ZQ[mm],
+                Qm = rQ("fas", mm);
+              return xm || (Qm ? {
                 prefix: "fas",
-                iconName: Um
+                iconName: Qm
               } : null) || {
                 prefix: null,
                 iconName: null
               }
-            }(Rm);
-            pm.iconName && pm.prefix && (Nm = pm.iconName, km = pm.prefix)
+            }(Vm);
+            Jm.iconName && Jm.prefix && (Pm = Jm.iconName, bm = Jm.prefix)
           }
-          if (!Nm || Im || Am && Am.getAttribute(sH) === km && Am.getAttribute(pH) === sm) dm();
+          if (!Pm || um || Om && Om.getAttribute(Px) === bm && Om.getAttribute(tx) === tm) am();
           else {
-            mm.setAttribute(Um, sm), Am && mm.removeChild(Am);
-            var Mm = {
+            mm.setAttribute(Qm, tm), Om && mm.removeChild(Om);
+            var Am = {
                 iconName: null,
                 prefix: null,
-                transform: WH,
+                transform: jx,
                 symbol: !1,
                 mask: {
                   iconName: null,
@@ -2773,179 +2773,179 @@ export const modules = {
                   attributes: {}
                 }
               },
-              Km = Mm.extra;
-            Km.attributes[NH] = Hm, Ad(Nm, km).then((function(xm) {
-              var Am = md(Pm(Pm({}, Mm), {}, {
+              Zm = Am.extra;
+            Zm.attributes[ux] = xm, Oa(Pm, bm).then((function(Xm) {
+              var Om = ma(Ym(Ym({}, Am), {}, {
                   icons: {
-                    main: xm,
+                    main: Xm,
                     mask: {
                       prefix: null,
                       iconName: null,
                       rest: []
                     }
                   },
-                  prefix: km,
-                  iconName: sm,
-                  extra: Km,
+                  prefix: bm,
+                  iconName: tm,
+                  extra: Zm,
                   watchable: !0
                 })),
-                Dm = qm.createElementNS("http://www.w3.org/2000/svg", "svg");
-              "::before" === Hm ? mm.insertBefore(Dm, mm.firstChild) : mm.appendChild(Dm), Dm.outerHTML = Am.map((function(mm) {
-                return LU(mm)
-              })).join("\n"), mm.removeAttribute(Um), dm()
-            })).catch(xm)
+                nm = om.createElementNS("http://www.w3.org/2000/svg", "svg");
+              "::before" === xm ? mm.insertBefore(nm, mm.firstChild) : mm.appendChild(nm), nm.outerHTML = Om.map((function(mm) {
+                return vQ(mm)
+              })).join("\n"), mm.removeAttribute(Qm), am()
+            })).catch(Xm)
           }
-        } else dm()
+        } else am()
       }))
     }
 
-    function yd(mm) {
-      return Promise.all([gd(mm, "::before"), gd(mm, "::after")])
+    function la(mm) {
+      return Promise.all([pa(mm, "::before"), pa(mm, "::after")])
     }
 
-    function Ed(mm) {
-      return mm.parentNode !== document.head && !~KH.indexOf(mm.tagName.toUpperCase()) && !mm.getAttribute(NH) && (!mm.parentNode || "svg" !== mm.parentNode.tagName)
+    function Ma(mm) {
+      return mm.parentNode !== document.head && !~Ax.indexOf(mm.tagName.toUpperCase()) && !mm.getAttribute(ux) && (!mm.parentNode || "svg" !== mm.parentNode.tagName)
     }
-    var Vd = function(mm) {
-        return !!mm && QH.some((function(Hm) {
-          return mm.includes(Hm)
+    var ia = function(mm) {
+        return !!mm && Zx.some((function(xm) {
+          return mm.includes(xm)
         }))
       },
-      Wd = function(mm) {
+      Wa = function(mm) {
         if (!mm) return [];
-        var Hm = new Set,
-          Um = mm.split(/,(?![^()]*\))/).map((function(mm) {
+        var xm = new Set,
+          Qm = mm.split(/,(?![^()]*\))/).map((function(mm) {
             return mm.trim()
           }));
-        Um = Um.flatMap((function(mm) {
+        Qm = Qm.flatMap((function(mm) {
           return mm.includes("(") ? mm : mm.split(",").map((function(mm) {
             return mm.trim()
           }))
         }));
-        var dm, xm = Am(Um);
+        var am, Xm = Om(Qm);
         try {
-          for (xm.s(); !(dm = xm.n()).done;) {
-            var Dm = dm.value;
-            if (Vd(Dm)) {
-              var Bm = QH.reduce((function(mm, Hm) {
-                return mm.replace(Hm, "")
-              }), Dm);
-              "" !== Bm && "*" !== Bm && Hm.add(Bm)
+          for (Xm.s(); !(am = Xm.n()).done;) {
+            var nm = am.value;
+            if (ia(nm)) {
+              var gm = Zx.reduce((function(mm, xm) {
+                return mm.replace(xm, "")
+              }), nm);
+              "" !== gm && "*" !== gm && xm.add(gm)
             }
           }
-        } catch (Pm) {
-          xm.e(Pm)
+        } catch (Ym) {
+          Xm.e(Ym)
         } finally {
-          xm.f()
+          Xm.f()
         }
-        return Hm
+        return xm
       };
 
-    function Od(mm) {
-      if (tm) {
-        var Hm;
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) Hm = mm;
-        else if (yH.searchPseudoElementsFullScan) Hm = mm.querySelectorAll("*");
+    function ja(mm) {
+      if (rm) {
+        var xm;
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) xm = mm;
+        else if (Mx.searchPseudoElementsFullScan) xm = mm.querySelectorAll("*");
         else {
-          var Um, dm = new Set,
-            xm = Am(document.styleSheets);
+          var Qm, am = new Set,
+            Xm = Om(document.styleSheets);
           try {
-            for (xm.s(); !(Um = xm.n()).done;) {
-              var Dm = Um.value;
+            for (Xm.s(); !(Qm = Xm.n()).done;) {
+              var nm = Qm.value;
               try {
-                var Bm, Pm = Am(Dm.cssRules);
+                var gm, Ym = Om(nm.cssRules);
                 try {
-                  for (Pm.s(); !(Bm = Pm.n()).done;) {
-                    var Lm, Fm = Bm.value,
-                      hm = Am(Wd(Fm.selectorText));
+                  for (Ym.s(); !(gm = Ym.n()).done;) {
+                    var cm, Km = gm.value,
+                      ym = Om(Wa(Km.selectorText));
                     try {
-                      for (hm.s(); !(Lm = hm.n()).done;) {
-                        var bm = Lm.value;
-                        dm.add(bm)
+                      for (ym.s(); !(cm = ym.n()).done;) {
+                        var em = cm.value;
+                        am.add(em)
                       }
-                    } catch (km) {
-                      hm.e(km)
+                    } catch (bm) {
+                      ym.e(bm)
                     } finally {
-                      hm.f()
+                      ym.f()
                     }
                   }
-                } catch (km) {
-                  Pm.e(km)
+                } catch (bm) {
+                  Ym.e(bm)
                 } finally {
-                  Pm.f()
+                  Ym.f()
                 }
-              } catch (Rm) {
-                yH.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(Dm.href, " (").concat(Rm.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
+              } catch (Vm) {
+                Mx.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(nm.href, " (").concat(Vm.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
               }
             }
-          } catch (km) {
-            xm.e(km)
+          } catch (bm) {
+            Xm.e(bm)
           } finally {
-            xm.f()
+            Xm.f()
           }
-          if (!dm.size) return;
-          var am = Array.from(dm).join(", ");
+          if (!am.size) return;
+          var Fm = Array.from(am).join(", ");
           try {
-            Hm = mm.querySelectorAll(am)
-          } catch (lm) {}
+            xm = mm.querySelectorAll(Fm)
+          } catch (Dm) {}
         }
-        return new Promise((function(mm, Um) {
-          var dm = fH(Hm).filter(Ed).map(yd),
-            xm = Fd("searchPseudoElements");
-          Md(), Promise.all(dm).then((function() {
-            xm(), Kd(), mm()
+        return new Promise((function(mm, Qm) {
+          var am = zx(xm).filter(Ma).map(la),
+            Xm = ca("searchPseudoElements");
+          ta(), Promise.all(am).then((function() {
+            Xm(), Ja(), mm()
           })).catch((function() {
-            xm(), Kd(), Um()
+            Xm(), Ja(), Qm()
           }))
         }))
       }
     }
-    var fd = {
+    var qa = {
         hooks: function() {
           return {
             mutationObserverCallbacks: function(mm) {
-              return mm.pseudoElementsCallback = Od, mm
+              return mm.pseudoElementsCallback = ja, mm
             }
           }
         },
         provides: function(mm) {
           mm.pseudoElements2svg = function(mm) {
-            var Hm = mm.node,
-              Um = void 0 === Hm ? qm : Hm;
-            yH.searchPseudoElements && Od(Um)
+            var xm = mm.node,
+              Qm = void 0 === xm ? om : xm;
+            Mx.searchPseudoElements && ja(Qm)
           }
         }
       },
-      Gd = !1,
-      wd = function(mm) {
-        return mm.toLowerCase().split(" ").reduce((function(mm, Hm) {
-          var Um = Hm.toLowerCase().split("-"),
-            dm = Um[0],
-            xm = Um.slice(1).join("-");
-          if (dm && "h" === xm) return mm.flipX = !0, mm;
-          if (dm && "v" === xm) return mm.flipY = !0, mm;
-          if (xm = parseFloat(xm), isNaN(xm)) return mm;
-          switch (dm) {
+      za = !1,
+      La = function(mm) {
+        return mm.toLowerCase().split(" ").reduce((function(mm, xm) {
+          var Qm = xm.toLowerCase().split("-"),
+            am = Qm[0],
+            Xm = Qm.slice(1).join("-");
+          if (am && "h" === Xm) return mm.flipX = !0, mm;
+          if (am && "v" === Xm) return mm.flipY = !0, mm;
+          if (Xm = parseFloat(Xm), isNaN(Xm)) return mm;
+          switch (am) {
             case "grow":
-              mm.size = mm.size + xm;
+              mm.size = mm.size + Xm;
               break;
             case "shrink":
-              mm.size = mm.size - xm;
+              mm.size = mm.size - Xm;
               break;
             case "left":
-              mm.x = mm.x - xm;
+              mm.x = mm.x - Xm;
               break;
             case "right":
-              mm.x = mm.x + xm;
+              mm.x = mm.x + Xm;
               break;
             case "up":
-              mm.y = mm.y - xm;
+              mm.y = mm.y - Xm;
               break;
             case "down":
-              mm.y = mm.y + xm;
+              mm.y = mm.y + Xm;
               break;
             case "rotate":
-              mm.rotate = mm.rotate + xm
+              mm.rotate = mm.rotate + Xm
           }
           return mm
         }), {
@@ -2957,244 +2957,244 @@ export const modules = {
           rotate: 0
         })
       },
-      Yd = {
+      Ca = {
         mixout: function() {
           return {
             parse: {
               transform: function(mm) {
-                return wd(mm)
+                return La(mm)
               }
             }
           }
         },
         hooks: function() {
           return {
-            parseNodeAttributes: function(mm, Hm) {
-              var Um = Hm.getAttribute("data-fa-transform");
-              return Um && (mm.transform = wd(Um)), mm
+            parseNodeAttributes: function(mm, xm) {
+              var Qm = xm.getAttribute("data-fa-transform");
+              return Qm && (mm.transform = La(Qm)), mm
             }
           }
         },
         provides: function(mm) {
           mm.generateAbstractTransformGrouping = function(mm) {
-            var Hm = mm.main,
-              Um = mm.transform,
-              dm = mm.containerWidth,
-              xm = mm.iconWidth,
-              Am = {
-                transform: "translate(".concat(dm / 2, " 256)")
+            var xm = mm.main,
+              Qm = mm.transform,
+              am = mm.containerWidth,
+              Xm = mm.iconWidth,
+              Om = {
+                transform: "translate(".concat(am / 2, " 256)")
               },
-              Dm = "translate(".concat(32 * Um.x, ", ").concat(32 * Um.y, ") "),
-              Bm = "scale(".concat(Um.size / 16 * (Um.flipX ? -1 : 1), ", ").concat(Um.size / 16 * (Um.flipY ? -1 : 1), ") "),
-              Lm = "rotate(".concat(Um.rotate, " 0 0)"),
-              Fm = {
-                outer: Am,
+              nm = "translate(".concat(32 * Qm.x, ", ").concat(32 * Qm.y, ") "),
+              gm = "scale(".concat(Qm.size / 16 * (Qm.flipX ? -1 : 1), ", ").concat(Qm.size / 16 * (Qm.flipY ? -1 : 1), ") "),
+              cm = "rotate(".concat(Qm.rotate, " 0 0)"),
+              Km = {
+                outer: Om,
                 inner: {
-                  transform: "".concat(Dm, " ").concat(Bm, " ").concat(Lm)
+                  transform: "".concat(nm, " ").concat(gm, " ").concat(cm)
                 },
                 path: {
-                  transform: "translate(".concat(xm / 2 * -1, " -256)")
+                  transform: "translate(".concat(Xm / 2 * -1, " -256)")
                 }
               };
             return {
               tag: "g",
-              attributes: Pm({}, Fm.outer),
+              attributes: Ym({}, Km.outer),
               children: [{
                 tag: "g",
-                attributes: Pm({}, Fm.inner),
+                attributes: Ym({}, Km.inner),
                 children: [{
-                  tag: Hm.icon.tag,
-                  children: Hm.icon.children,
-                  attributes: Pm(Pm({}, Hm.icon.attributes), Fm.path)
+                  tag: xm.icon.tag,
+                  children: xm.icon.children,
+                  attributes: Ym(Ym({}, xm.icon.attributes), Km.path)
                 }]
               }]
             }
           }
         }
       },
-      mx = {
+      Ra = {
         x: 0,
         y: 0,
         width: "100%",
         height: "100%"
       };
 
-    function Hx(mm) {
-      var Hm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      return mm.attributes && (mm.attributes.fill || Hm) && (mm.attributes.fill = "black"), mm
+    function Ha(mm) {
+      var xm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      return mm.attributes && (mm.attributes.fill || xm) && (mm.attributes.fill = "black"), mm
     }
-    var Ux = {
+    var mX = {
         hooks: function() {
           return {
-            parseNodeAttributes: function(mm, Hm) {
-              var Um = Hm.getAttribute("data-fa-mask"),
-                dm = Um ? JU(Um.split(" ").map((function(mm) {
+            parseNodeAttributes: function(mm, xm) {
+              var Qm = xm.getAttribute("data-fa-mask"),
+                am = Qm ? NQ(Qm.split(" ").map((function(mm) {
                   return mm.trim()
                 }))) : {
                   prefix: null,
                   iconName: null,
                   rest: []
                 };
-              return dm.prefix || (dm.prefix = CU()), mm.mask = dm, mm.maskId = Hm.getAttribute("data-fa-mask-id"), mm
+              return am.prefix || (am.prefix = GQ()), mm.mask = am, mm.maskId = xm.getAttribute("data-fa-mask-id"), mm
             }
           }
         },
         provides: function(mm) {
           mm.generateAbstractMask = function(mm) {
-            var Hm, Um = mm.children,
-              dm = mm.attributes,
-              xm = mm.main,
-              Am = mm.mask,
-              Dm = mm.maskId,
-              Bm = mm.transform,
-              Lm = xm.width,
-              Fm = xm.icon,
-              hm = Am.width,
-              bm = Am.icon,
-              am = function(mm) {
-                var Hm = mm.transform,
-                  Um = mm.containerWidth,
-                  dm = mm.iconWidth,
-                  xm = {
-                    transform: "translate(".concat(Um / 2, " 256)")
+            var xm, Qm = mm.children,
+              am = mm.attributes,
+              Xm = mm.main,
+              Om = mm.mask,
+              nm = mm.maskId,
+              gm = mm.transform,
+              cm = Xm.width,
+              Km = Xm.icon,
+              ym = Om.width,
+              em = Om.icon,
+              Fm = function(mm) {
+                var xm = mm.transform,
+                  Qm = mm.containerWidth,
+                  am = mm.iconWidth,
+                  Xm = {
+                    transform: "translate(".concat(Qm / 2, " 256)")
                   },
-                  Am = "translate(".concat(32 * Hm.x, ", ").concat(32 * Hm.y, ") "),
-                  Dm = "scale(".concat(Hm.size / 16 * (Hm.flipX ? -1 : 1), ", ").concat(Hm.size / 16 * (Hm.flipY ? -1 : 1), ") "),
-                  Bm = "rotate(".concat(Hm.rotate, " 0 0)");
+                  Om = "translate(".concat(32 * xm.x, ", ").concat(32 * xm.y, ") "),
+                  nm = "scale(".concat(xm.size / 16 * (xm.flipX ? -1 : 1), ", ").concat(xm.size / 16 * (xm.flipY ? -1 : 1), ") "),
+                  gm = "rotate(".concat(xm.rotate, " 0 0)");
                 return {
-                  outer: xm,
+                  outer: Xm,
                   inner: {
-                    transform: "".concat(Am, " ").concat(Dm, " ").concat(Bm)
+                    transform: "".concat(Om, " ").concat(nm, " ").concat(gm)
                   },
                   path: {
-                    transform: "translate(".concat(dm / 2 * -1, " -256)")
+                    transform: "translate(".concat(am / 2 * -1, " -256)")
                   }
                 }
               }({
-                transform: Bm,
-                containerWidth: hm,
-                iconWidth: Lm
+                transform: gm,
+                containerWidth: ym,
+                iconWidth: cm
               }),
-              km = {
+              bm = {
                 tag: "rect",
-                attributes: Pm(Pm({}, mx), {}, {
+                attributes: Ym(Ym({}, Ra), {}, {
                   fill: "white"
                 })
               },
-              Rm = Fm.children ? {
-                children: Fm.children.map(Hx)
+              Vm = Km.children ? {
+                children: Km.children.map(Ha)
               } : {},
-              lm = {
+              Dm = {
                 tag: "g",
-                attributes: Pm({}, am.inner),
-                children: [Hx(Pm({
-                  tag: Fm.tag,
-                  attributes: Pm(Pm({}, Fm.attributes), am.path)
-                }, Rm))]
+                attributes: Ym({}, Fm.inner),
+                children: [Ha(Ym({
+                  tag: Km.tag,
+                  attributes: Ym(Ym({}, Km.attributes), Fm.path)
+                }, Vm))]
               },
-              Im = {
+              um = {
                 tag: "g",
-                attributes: Pm({}, am.outer),
-                children: [lm]
+                attributes: Ym({}, Fm.outer),
+                children: [Dm]
               },
-              Nm = "mask-".concat(Dm || OH()),
-              sm = "clip-".concat(Dm || OH()),
-              pm = {
+              Pm = "mask-".concat(nm || qx()),
+              tm = "clip-".concat(nm || qx()),
+              Jm = {
                 tag: "mask",
-                attributes: Pm(Pm({}, mx), {}, {
-                  id: Nm,
+                attributes: Ym(Ym({}, Ra), {}, {
+                  id: Pm,
                   maskUnits: "userSpaceOnUse",
                   maskContentUnits: "userSpaceOnUse"
                 }),
-                children: [km, Im]
+                children: [bm, um]
               },
-              Mm = {
+              Am = {
                 tag: "defs",
                 children: [{
                   tag: "clipPath",
                   attributes: {
-                    id: sm
+                    id: tm
                   },
-                  children: (Hm = bm, "g" === Hm.tag ? Hm.children : [Hm])
-                }, pm]
+                  children: (xm = em, "g" === xm.tag ? xm.children : [xm])
+                }, Jm]
               };
-            return Um.push(Mm, {
+            return Qm.push(Am, {
               tag: "rect",
-              attributes: Pm({
+              attributes: Ym({
                 fill: "currentColor",
-                "clip-path": "url(#".concat(sm, ")"),
-                mask: "url(#".concat(Nm, ")")
-              }, mx)
+                "clip-path": "url(#".concat(tm, ")"),
+                mask: "url(#".concat(Pm, ")")
+              }, Ra)
             }), {
-              children: Um,
-              attributes: dm
+              children: Qm,
+              attributes: am
             }
           }
         }
       },
-      dx = {
+      xX = {
         provides: function(mm) {
-          var Hm = !1;
-          Qm.matchMedia && (Hm = Qm.matchMedia("(prefers-reduced-motion: reduce)").matches), mm.missingIconAbstract = function() {
+          var xm = !1;
+          km.matchMedia && (xm = km.matchMedia("(prefers-reduced-motion: reduce)").matches), mm.missingIconAbstract = function() {
             var mm = [],
-              Um = {
+              Qm = {
                 fill: "currentColor"
               },
-              dm = {
+              am = {
                 attributeType: "XML",
                 repeatCount: "indefinite",
                 dur: "2s"
               };
             mm.push({
               tag: "path",
-              attributes: Pm(Pm({}, Um), {}, {
+              attributes: Ym(Ym({}, Qm), {}, {
                 d: "M156.5,447.7l-12.6,29.5c-18.7-9.5-35.9-21.2-51.5-34.9l22.7-22.7C127.6,430.5,141.5,440,156.5,447.7z M40.6,272H8.5 c1.4,21.2,5.4,41.7,11.7,61.1L50,321.2C45.1,305.5,41.8,289,40.6,272z M40.6,240c1.4-18.8,5.2-37,11.1-54.1l-29.5-12.6 C14.7,194.3,10,216.7,8.5,240H40.6z M64.3,156.5c7.8-14.9,17.2-28.8,28.1-41.5L69.7,92.3c-13.7,15.6-25.5,32.8-34.9,51.5 L64.3,156.5z M397,419.6c-13.9,12-29.4,22.3-46.1,30.4l11.9,29.8c20.7-9.9,39.8-22.6,56.9-37.6L397,419.6z M115,92.4 c13.9-12,29.4-22.3,46.1-30.4l-11.9-29.8c-20.7,9.9-39.8,22.6-56.8,37.6L115,92.4z M447.7,355.5c-7.8,14.9-17.2,28.8-28.1,41.5 l22.7,22.7c13.7-15.6,25.5-32.9,34.9-51.5L447.7,355.5z M471.4,272c-1.4,18.8-5.2,37-11.1,54.1l29.5,12.6 c7.5-21.1,12.2-43.5,13.6-66.8H471.4z M321.2,462c-15.7,5-32.2,8.2-49.2,9.4v32.1c21.2-1.4,41.7-5.4,61.1-11.7L321.2,462z M240,471.4c-18.8-1.4-37-5.2-54.1-11.1l-12.6,29.5c21.1,7.5,43.5,12.2,66.8,13.6V471.4z M462,190.8c5,15.7,8.2,32.2,9.4,49.2h32.1 c-1.4-21.2-5.4-41.7-11.7-61.1L462,190.8z M92.4,397c-12-13.9-22.3-29.4-30.4-46.1l-29.8,11.9c9.9,20.7,22.6,39.8,37.6,56.9 L92.4,397z M272,40.6c18.8,1.4,36.9,5.2,54.1,11.1l12.6-29.5C317.7,14.7,295.3,10,272,8.5V40.6z M190.8,50 c15.7-5,32.2-8.2,49.2-9.4V8.5c-21.2,1.4-41.7,5.4-61.1,11.7L190.8,50z M442.3,92.3L419.6,115c12,13.9,22.3,29.4,30.5,46.1 l29.8-11.9C470,128.5,457.3,109.4,442.3,92.3z M397,92.4l22.7-22.7c-15.6-13.7-32.8-25.5-51.5-34.9l-12.6,29.5 C370.4,72.1,384.4,81.5,397,92.4z"
               })
             });
-            var xm = Pm(Pm({}, dm), {}, {
+            var Xm = Ym(Ym({}, am), {}, {
                 attributeName: "opacity"
               }),
-              Am = {
+              Om = {
                 tag: "circle",
-                attributes: Pm(Pm({}, Um), {}, {
+                attributes: Ym(Ym({}, Qm), {}, {
                   cx: "256",
                   cy: "364",
                   r: "28"
                 }),
                 children: []
               };
-            return Hm || Am.children.push({
+            return xm || Om.children.push({
               tag: "animate",
-              attributes: Pm(Pm({}, dm), {}, {
+              attributes: Ym(Ym({}, am), {}, {
                 attributeName: "r",
                 values: "28;14;28;28;14;28;"
               })
             }, {
               tag: "animate",
-              attributes: Pm(Pm({}, xm), {}, {
+              attributes: Ym(Ym({}, Xm), {}, {
                 values: "1;0;1;1;0;1;"
               })
-            }), mm.push(Am), mm.push({
+            }), mm.push(Om), mm.push({
               tag: "path",
-              attributes: Pm(Pm({}, Um), {}, {
+              attributes: Ym(Ym({}, Qm), {}, {
                 opacity: "1",
                 d: "M263.7,312h-16c-6.6,0-12-5.4-12-12c0-71,77.4-63.9,77.4-107.8c0-20-17.8-40.2-57.4-40.2c-29.1,0-44.3,9.6-59.2,28.7 c-3.9,5-11.1,6-16.2,2.4l-13.1-9.2c-5.6-3.9-6.9-11.8-2.6-17.2c21.2-27.2,46.4-44.7,91.2-44.7c52.3,0,97.4,29.8,97.4,80.2 c0,67.6-77.4,63.5-77.4,107.8C275.7,306.6,270.3,312,263.7,312z"
               }),
-              children: Hm ? [] : [{
+              children: xm ? [] : [{
                 tag: "animate",
-                attributes: Pm(Pm({}, xm), {}, {
+                attributes: Ym(Ym({}, Xm), {}, {
                   values: "1;0;0;0;0;1;"
                 })
               }]
-            }), Hm || mm.push({
+            }), xm || mm.push({
               tag: "path",
-              attributes: Pm(Pm({}, Um), {}, {
+              attributes: Ym(Ym({}, Qm), {}, {
                 opacity: "0",
                 d: "M232.5,134.5l7,168c0.3,6.4,5.6,11.5,12,11.5h9c6.4,0,11.7-5.1,12-11.5l7-168c0.3-6.8-5.2-12.5-12-12.5h-23 C237.7,122,232.2,127.7,232.5,134.5z"
               }),
               children: [{
                 tag: "animate",
-                attributes: Pm(Pm({}, xm), {}, {
+                attributes: Ym(Ym({}, Xm), {}, {
                   values: "0;0;1;1;0;0;"
                 })
               }]
@@ -3208,30 +3208,30 @@ export const modules = {
           }
         }
       };
-    ! function(mm, Hm) {
-      var Um = Hm.mixoutsTo;
-      SU = mm, rU = {}, Object.keys(gU).forEach((function(mm) {
-        -1 === yU.indexOf(mm) && delete gU[mm]
-      })), SU.forEach((function(mm) {
-        var Hm = mm.mixout ? mm.mixout() : {};
-        if (Object.keys(Hm).forEach((function(mm) {
-            "function" === typeof Hm[mm] && (Um[mm] = Hm[mm]), "object" === bm(Hm[mm]) && Object.keys(Hm[mm]).forEach((function(dm) {
-              Um[mm] || (Um[mm] = {}), Um[mm][dm] = Hm[mm][dm]
+    ! function(mm, xm) {
+      var Qm = xm.mixoutsTo;
+      BQ = mm, pQ = {}, Object.keys(lQ).forEach((function(mm) {
+        -1 === MQ.indexOf(mm) && delete lQ[mm]
+      })), BQ.forEach((function(mm) {
+        var xm = mm.mixout ? mm.mixout() : {};
+        if (Object.keys(xm).forEach((function(mm) {
+            "function" === typeof xm[mm] && (Qm[mm] = xm[mm]), "object" === em(xm[mm]) && Object.keys(xm[mm]).forEach((function(am) {
+              Qm[mm] || (Qm[mm] = {}), Qm[mm][am] = xm[mm][am]
             }))
           })), mm.hooks) {
-          var dm = mm.hooks();
-          Object.keys(dm).forEach((function(mm) {
-            rU[mm] || (rU[mm] = []), rU[mm].push(dm[mm])
+          var am = mm.hooks();
+          Object.keys(am).forEach((function(mm) {
+            pQ[mm] || (pQ[mm] = []), pQ[mm].push(am[mm])
           }))
         }
-        mm.provides && mm.provides(gU)
+        mm.provides && mm.provides(lQ)
       }))
-    }([dU, nd, od, zd, Jd, fd, {
+    }([aQ, Ga, fa, ha, Ua, qa, {
       mixout: function() {
         return {
           dom: {
             unwatch: function() {
-              Md(), Gd = !0
+              ta(), za = !0
             }
           }
         }
@@ -3239,45 +3239,45 @@ export const modules = {
       hooks: function() {
         return {
           bootstrap: function() {
-            qd(EU("mutationObserverCallbacks", {}))
+            Za(iQ("mutationObserverCallbacks", {}))
           },
           noAuto: function() {
-            Qd && Qd.disconnect()
+            Aa && Aa.disconnect()
           },
           watch: function(mm) {
-            var Hm = mm.observeMutationsRoot;
-            Gd ? Kd() : qd(EU("mutationObserverCallbacks", {
-              observeMutationsRoot: Hm
+            var xm = mm.observeMutationsRoot;
+            za ? Ja() : Za(iQ("mutationObserverCallbacks", {
+              observeMutationsRoot: xm
             }))
           }
         }
       }
-    }, Yd, Ux, dx, {
+    }, Ca, mX, xX, {
       hooks: function() {
         return {
-          parseNodeAttributes: function(mm, Hm) {
-            var Um = Hm.getAttribute("data-fa-symbol"),
-              dm = null !== Um && ("" === Um || Um);
-            return mm.symbol = dm, mm
+          parseNodeAttributes: function(mm, xm) {
+            var Qm = xm.getAttribute("data-fa-symbol"),
+              am = null !== Qm && ("" === Qm || Qm);
+            return mm.symbol = am, mm
           }
         }
       }
     }], {
-      mixoutsTo: wU
+      mixoutsTo: CQ
     });
-    var xx = wU.noAuto,
-      Ax = wU.config,
-      Dx = wU.library,
-      Bx = wU.dom,
-      Px = wU.parse,
-      Lx = wU.findIconDefinition,
-      Fx = wU.toHtml,
-      hx = wU.icon,
-      bx = wU.layer,
-      ax = wU.text,
-      kx = wU.counter
+    var QX = CQ.noAuto,
+      aX = CQ.config,
+      XX = CQ.library,
+      OX = CQ.dom,
+      nX = CQ.parse,
+      gX = CQ.findIconDefinition,
+      YX = CQ.toHtml,
+      vX = CQ.icon,
+      cX = CQ.layer,
+      KX = CQ.text,
+      yX = CQ.counter
   },
-  11289: mm => {
+  11273: mm => {
     mm.exports = JSON.parse('{"description":"The iconic font, CSS, and SVG framework","keywords":["font","awesome","fontawesome","icon","svg","bootstrap"],"homepage":"https://fontawesome.com","bugs":{"url":"https://github.com/FortAwesome/Font-Awesome/issues"},"author":"The Font Awesome Team (https://github.com/orgs/FortAwesome/people)","repository":{"type":"git","url":"https://github.com/FortAwesome/Font-Awesome"},"engines":{"node":">=6"},"dependencies":{"@fortawesome/fontawesome-common-types":"7.2.0"},"version":"7.2.0","name":"@fortawesome/fontawesome-svg-core","main":"index.js","module":"index.mjs","jsnext:main":"index.mjs","style":"styles.css","license":"MIT","types":"./index.d.ts","exports":{".":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","style":"./styles.css","default":"./index.js"},"./index":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./index.js":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./plugins":{"types":"./index.d.ts","module":"./plugins.mjs","import":"./plugins.mjs","default":"./plugins.mjs"},"./import.macro":"./import.macro.js","./import.macro.js":"./import.macro.js","./styles":"./styles.css","./styles.css":"./styles.css","./package.json":"./package.json"},"sideEffects":["./index.js","./index.mjs","./styles.css"]}')
   }
 };

@@ -1,1012 +1,690 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  10771: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Im
+  39501: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      MetaInventoryTutorial: () => hm
     });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(50),
-      Dm = Um(2838),
-      Bm = Um(144),
-      Pm = Um(2036),
-      Lm = Um(10725),
-      Fm = Um(1471),
-      hm = Um(1814),
-      bm = Um(1997),
-      am = Um(8672),
-      km = Um(1946),
-      Rm = Um(10775),
-      lm = Um(1361);
-    const Im = (0, Am.memo)((function(mm) {
-      var Hm;
-      let {
-        delegation: Um,
-        endsAt: dm,
-        compact: Im = !1
-      } = mm;
-      const {
-        t: Nm,
-        selectedLanguage: sm
-      } = (0, Fm.I)(), [pm, Mm] = (0, Am.useState)(!1), [Km, Qm] = (0, Am.useState)(null), {
-        delegationId: qm,
-        game: cm,
-        membershipName: Xm,
-        cores: tm,
-        lockedUntil: jm,
-        unlocked: Zm
-      } = Um, Cm = null !== (Hm = null === cm || void 0 === cm ? void 0 : cm.name) && void 0 !== Hm ? Hm : Nm("memberCores:unavailableGame"), nm = (0, Dm.N)(tm), om = Zm || Date.now() >= jm, zm = mm => Nm("memberCores:lockedUntil", {
-        date: (0, Rm.e)(sm.code, "memberCores:lockedUntil", mm)
-      });
-      let Jm = null;
-      null !== dm ? Jm = Nm("memberCores:endsOn", {
-        date: (0, Rm.e)(sm.code, "memberCores:endsOn", dm)
-      }) : om || (Jm = zm(jm));
-      const um = async () => {
-        var mm;
-        if (await async function(mm, Hm, Um) {
-            return !0 === await hm.NotificationProvider.showPromptPopup({
-              title: null === Hm ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: mm,
-                  game: Hm
-                },
-                subtitle: {
-                  cores: Um
-                },
-                cancelText: {
-                  membership: mm
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(Xm, null !== (mm = null === cm || void 0 === cm ? void 0 : cm.name) && void 0 !== mm ? mm : null, nm)) {
-          Mm(!0), Qm(null);
-          try {
-            const mm = await Lm.d.end(qm);
-            "locked" === mm.outcome && Qm(zm(mm.lockedUntil))
-          } catch (Hm) {
-            console.error("MemberCores: ending a delegation failed:", Hm), Qm(Nm("memberCores:endFailed"))
-          } finally {
-            Mm(!1)
-          }
-        }
-      };
-      return (0, lm.jsxs)("div", {
-        className: xm()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: Im
-        }),
-        children: [!Im && null !== cm && (0, lm.jsx)(bm.LinkPreserveSearch, {
-          "aria-label": cm.name,
-          to: (0, Pm.z)((0, Bm.x)(cm.schematicId), null === cm.urlId ? null : {
-            urlId: cm.urlId,
-            name: cm.name
-          }),
-          children: (0, lm.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, lm.jsx)(am.c, {
-              game: cm
-            })
-          })
-        }), !Im && null === cm && (0, lm.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, lm.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, lm.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: Xm
-          }), (0, lm.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: Cm
-          }), (0, lm.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: null === Jm ? nm : `${nm} \xb7 ${Jm}`
-          }), null !== Km && (0, lm.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: Km
-          })]
-        }), (0, lm.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [om && (0, lm.jsx)(km.N, {
-            className: "MemberCoreDelegationButton",
-            loading: pm,
-            padDestructive: !0,
-            onClick: () => {
-              um()
-            },
-            children: Nm("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  10786: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Nm,
-      e: () => pm,
-      h: () => Im
-    });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(50),
-      Dm = Um(2838),
-      Bm = Um(5790),
-      Pm = Um(10733),
-      Lm = Um(1471),
-      Fm = Um(5708),
-      hm = Um(5738),
-      bm = Um(4911),
-      am = Um(6017),
-      km = Um(1946),
-      Rm = Um(6020),
-      lm = Um(1361);
+    Qm(10682);
+    var am = Qm(54),
+      Xm = Qm(63),
+      Om = Qm(2014),
+      nm = Qm(16),
+      gm = Qm(13495),
+      Ym = Qm(1469),
+      cm = Qm(1934),
+      Km = Qm(1809),
+      ym = Qm(39508),
+      em = Qm(1394),
+      Fm = Qm(7333),
+      bm = Qm(454),
+      Vm = Qm(1351),
+      Dm = Qm(1361),
+      um = Qm(1805),
+      Pm = Qm(5425);
 
-    function Im(mm, Hm) {
-      var Um, dm, xm;
-      let Am = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return null === mm ? null : null !== (Um = null !== (dm = null !== (xm = mm.find((mm => mm.cores === Hm))) && void 0 !== xm ? xm : (0, Pm.r)(mm, Am)) && void 0 !== dm ? dm : mm.at(-1)) && void 0 !== Um ? Um : null
+    function tm() {
+      const mm = (0, Vm.m)();
+      if (function() {
+          const [mm, xm] = (0, am.useState)((() => um.NotificationProvider.hasPopup()));
+          return (0, am.useEffect)((() => {
+            const mm = () => {
+              xm(um.NotificationProvider.hasPopup())
+            };
+            return mm(), um.NotificationProvider.subscribePopupChanges(mm)
+          }), []), mm
+        }()) return "other";
+      if (0 === mm.length) return null;
+      if ((0, Dm.u)(mm)) return "hub";
+      const xm = (0, Dm.C)(mm);
+      return xm === bm.r.SETTINGS ? "settings" : xm === bm.r.SEASON_PASS && (0, Pm.y)() ? "blockPass" : "other"
     }
-
-    function Nm(mm) {
-      var Hm;
-      let {
-        plans: Um,
-        loadingLevels: dm = Dm.H,
-        actionLabel: xm,
-        busy: Pm,
-        paymentPending: bm = !1,
-        notice: Nm,
-        closed: pm = !1,
-        analyticsClick: Mm,
-        quiet: Km = !1,
-        startOnCores: Qm = 0,
-        Mk: qm,
-        onChoose: cm
-      } = mm;
-      const {
-        t: Xm
-      } = (0, Lm.I)(), tm = Km ? km.d : km.h, [jm, Zm] = (0, Am.useState)(null), Cm = void 0 === qm ? jm : qm.cores, nm = Im(Um, Cm, Qm), om = null === nm ? "\u2026" : (0, Bm.e)(Xm, nm.pkg, "short"), zm = null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.map((mm => ({
-        cores: mm.cores,
-        pkg: mm.pkg
-      })))) && void 0 !== Hm ? Hm : dm.map((mm => ({
-        cores: mm,
-        pkg: null
-      })));
-      return (0, lm.jsxs)(lm.Fragment, {
-        children: [(0, lm.jsx)("div", {
-          className: "MemberCorePlans",
-          children: zm.map((mm => {
-            let {
-              cores: Hm,
-              pkg: dm
-            } = mm;
-            return (0, lm.jsx)(sm, {
-              cores: Hm,
-              pkg: dm,
-              picked: !pm && Hm === (null === nm || void 0 === nm ? void 0 : nm.cores),
-              off: pm,
-              disabled: null === Um || Pm || bm || pm,
-              onPick: void 0 === qm ? Zm : qm.set
-            }, Hm)
-          }))
-        }), (0, lm.jsx)(tm, {
-          className: "MemberCoresButton MemberCorePlanAction",
-          disabled: null === nm || bm || pm,
-          loading: Pm,
-          onClick: () => {
-            const mm = nm;
-            Zm(mm.cores), cm(mm)
-          },
-          analyticsClick: Mm,
-          children: (0, lm.jsxs)("span", {
-            className: "MemberCorePlanActionLabel",
-            children: [(0, lm.jsx)("span", {
-              children: (0, lm.jsx)(Rm.e, {
-                label: xm(om),
-                price: null === nm ? om : (0, Fm.e)(nm.pkg)
-              })
-            }), (0, lm.jsx)("span", {
-              className: "MemberCorePlanRecurring",
-              children: Xm("payments:recurring")
-            })]
-          })
-        }), (0, lm.jsx)(hm.b, {
-          notice: Nm,
-          className: "SmallTextBold MemberCorePlansNotice"
-        }), (null === Nm || void 0 === Nm ? void 0 : Nm.offersRestore) && (0, lm.jsx)(am.g, {})]
-      })
-    }
-    const sm = (0, Am.memo)((function(mm) {
-      let {
-        cores: Hm,
-        pkg: Um,
-        picked: dm,
-        off: Am,
-        disabled: Pm,
-        onPick: hm
-      } = mm;
-      const {
-        t: am
-      } = (0, Lm.I)(), km = null === Um ? null : {
-        price: (0, Fm.e)(Um),
-        label: (0, Bm.e)(am, Um, "short")
-      };
-      return (0, lm.jsxs)("button", {
-        type: "button",
-        className: xm()("MemberCorePlan", {
-          Selected: dm,
-          Off: Am
-        }),
-        "aria-pressed": dm,
-        "aria-label": null === km ? (0, Dm.N)(Hm) : `${(0,Dm.N)(Hm)}, ${km.label}`,
-        disabled: Pm,
-        onClick: () => {
-          hm(Hm)
-        },
-        children: [(0, lm.jsx)(bm.b, {
-          amount: Hm,
-          className: "MemberCorePlanCount"
-        }), (0, lm.jsxs)("span", {
-          className: "MemberCorePlanPrice",
-          children: [null === km && "\u2026", null !== km && (0, lm.jsx)(Rm.e, {
-            ...km
-          })]
-        })]
-      })
-    }));
-
-    function pm(mm) {
-      let {
-        retry: Hm
-      } = mm;
-      return (0, lm.jsx)("section", {
-        className: "MemberCoresSection",
-        children: (0, lm.jsx)(hm.d, {
-          messageKey: "memberCores:plansLoadFailed",
-          retry: Hm,
-          unwrapped: !0,
-          noticeClassName: "MemberCoresError",
-          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
-        })
-      })
-    }
-  },
-  10797: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => hm
-    });
-    var dm = Um(2803),
-      xm = Um(10733),
-      Am = Um(5530),
-      Dm = Um(5626),
-      Bm = Um(10738),
-      Pm = Um(1471),
-      Lm = Um(10786),
-      Fm = Um(1361);
-
-    function hm(mm) {
-      let {
-        upgrading: Hm,
-        quiet: Um = !1,
-        Mk: hm,
-        startOnCores: bm = 0,
-        saysWhyClosed: am = !0
-      } = mm;
-      const {
-        t: km
-      } = (0, Pm.I)(), {
-        plans: Rm,
-        loadFailed: lm,
-        retry: Im,
-        purchaseUnderWay: Nm,
-        subscribeHeld: sm,
-        notice: pm,
-        changePlan: Mm
-      } = (0, Bm.c)(Dm.e), Km = null === Rm ? null : (0, xm.h)(Rm, Hm.levels), Qm = Hm.subscription.actions.planChangedToday;
-      return lm ? (0, Fm.jsx)(Lm.e, {
-        retry: Im
-      }) : 0 === (null === Km || void 0 === Km ? void 0 : Km.length) ? null : (0, Fm.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [(0, Fm.jsx)("h2", {
-          className: "MemberCoresSectionTitle",
-          children: km("memberCores:biggerPlans")
-        }), (0, Fm.jsx)("div", {
-          className: "MemberCoresNote",
-          children: km((qm = (0, dm.getBillingStore)(), "googlePlay" === qm ? "memberCores:upgradeKeepsRenewalDate" : "appStore" === qm ? "memberCores:upgradeRefundsUnused" : "memberCores:upgradeStartsToday"))
-        }), (0, Fm.jsx)(Lm.c, {
-          plans: Km,
-          loadingLevels: Hm.levels,
-          quiet: Um,
-          Mk: hm,
-          startOnCores: !0 === (null === Km || void 0 === Km ? void 0 : Km.some((mm => mm.cores >= bm))) ? bm : 0,
-          actionLabel: mm => km("payments:upgrade", {
-            price: mm
-          }),
-          busy: Nm,
-          paymentPending: sm,
-          notice: null !== pm && void 0 !== pm ? pm : Qm && am ? {
-            kind: "info",
-            key: Am.g
-          } : null,
-          closed: Qm,
-          analyticsClick: {
-            id: "store.buy",
-            value: "memberCores_upgrade"
-          },
-          onChoose: mm => {
-            Mm(Hm, mm, "memberCores").then((mm => {
-              "failed" === (null === mm || void 0 === mm ? void 0 : mm.kind) && mm.errorKey === Am.c && Hm.reload()
-            }))
-          }
-        })]
-      });
-      var qm
-    }
-  },
-  10778: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      b: () => Dm
-    });
-    var dm = Um(1471),
-      xm = Um(4911),
-      Am = Um(1361);
-
-    function Dm(mm) {
-      let {
-        mine: Hm,
-        amountClassName: Um
-      } = mm;
-      const {
-        t: Dm
-      } = (0, dm.I)();
-      return (0, Am.jsxs)(Am.Fragment, {
-        children: [(0, Am.jsx)(xm.b, {
-          amount: Hm.freeCores,
-          className: Um
-        }), Dm(1 === Hm.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
-          owned: String(Hm.ownedCores)
-        })]
-      })
-    }
-  },
-  10747: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => hm
-    });
-    var dm = Um(2838),
-      xm = Um(2803),
-      Am = Um(1471),
-      Dm = Um(5826),
-      Bm = Um(1361);
-    const Pm = {
-        keepsUntil: "memberCores:cancelKeepsUntil",
-        endsNow: "memberCores:cancelEndsNow"
+    var Jm = Qm(8233),
+      Am = Qm(1375);
+    const Zm = {
+        giftVoucher: "metaInventory:tutorialVoucher",
+        xpBoost: "metaInventory:tutorialBoost",
+        gameGold: "metaInventory:tutorialGold"
       },
-      Lm = {
-        appStore: {
-          manage: "memberCores:changeOrCancelInStore"
-        },
-        googlePlay: {
-          renewingNote: "memberCores:newPlanAfterCancel"
-        }
-      };
+      km = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      om = ".PauseMenuHub .PauseMenuSettings",
+      Sm = ".EverythingMenuCloseButton",
+      Tm = ".AccountSettingsViewProfile",
+      rm = '[data-menu-tab="account"]',
+      dm = ".MenuBarTabsDropdown",
+      sm = "[data-meta-inventory-row]";
+    let Gm = !1;
 
-    function Fm(mm) {
-      let {
-        subscription: Hm
-      } = mm;
-      if ("googlePlay" !== (0, xm.getBillingStore)() || null === Hm || 0 === Hm.actions.changeTo.length || !(0, xm.storeChangesPlansHere)()) return Lm;
-      const Um = (0, dm.O)(Hm.info.productId) === dm.H[0];
-      return {
-        ...Lm,
-        googlePlay: Um ? {} : {
-          renewingNote: "memberCores:smallerPlanAfterCancel"
-        }
+    function fm(mm) {
+      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const Qm of document.querySelectorAll(mm)) {
+        const mm = Qm.getBoundingClientRect(),
+          am = mm.width > 0 && mm.height > 0 && (xm || mm.bottom > 0 && mm.right > 0 && mm.top < window.innerHeight && mm.left < window.innerWidth),
+          Xm = "function" !== typeof Qm.checkVisibility || Qm.checkVisibility({
+            opacityProperty: !0,
+            visibilityProperty: !0
+          });
+        if (am && Xm) return Qm
       }
+      return null
     }
-
-    function hm(mm) {
-      let {
-        management: Hm,
-        backsMemberships: Um
-      } = mm;
-      const {
-        t: dm
-      } = (0, Am.I)();
-      return (0, Bm.jsx)(Dm.f, {
-        management: Hm,
-        name: dm("memberCores:planName"),
-        cancelSubtitleKeys: Um ? Pm : void 0,
-        storePageKeys: Fm(Hm)
-      })
-    }
-  },
-  10775: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => xm
-    });
-    var dm = Um(1471);
-
-    function xm(mm, Hm, Um) {
-      return (0, dm.h)(mm, Hm, function(mm) {
-        return 6e4 * Math.ceil(mm / 6e4)
-      }(Um), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  10756: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => km
-    });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(50),
-      Dm = Um(144),
-      Bm = Um(2036),
-      Pm = Um(1972),
-      Lm = Um(1997),
-      Fm = Um(8672),
-      hm = Um(5661),
-      bm = Um(1361);
-    const am = (0, Am.memo)((function(mm) {
-      let {
-        entry: {
-          game: Hm
-        },
-        lit: Um,
-        analyticsValue: dm,
-        onClick: am
-      } = mm;
-      const {
-        schematicId: km,
-        name: Rm
-      } = Hm, lm = (0, Am.useRef)(null), Im = (0, hm.d)(lm);
-      return (0, bm.jsx)("li", {
-        ref: lm,
-        className: xm()("MemberCoresGameTile", {
-          MemberCoresGameTileLit: Um
-        }),
-        children: (0, bm.jsxs)(Lm.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, Bm.z)((0, Dm.x)(km), Hm),
-          showPress: !0,
-          title: Rm,
-          ...(0, Pm.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: dm
-          }),
-          onClick: am,
-          children: [(0, bm.jsx)("span", {
-            className: "MemberCoresGameTileImage",
-            children: (0, bm.jsx)(Fm.c, {
-              game: Hm,
-              defer: !Im
-            })
-          }), (0, bm.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: Rm
-          })]
-        })
-      })
-    }));
-
-    function km(mm) {
-      let {
-        games: Hm,
-        layout: Um,
-        joinable: dm,
-        analyticsValue: Am,
-        onClick: Dm
-      } = mm;
-      return (0, bm.jsx)("ul", {
-        className: xm()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === Um,
-          MemberCoresGameTilesFew: "card" === Um && Hm.length <= 3
-        }),
-        children: Hm.map((mm => {
-          var Hm;
-          return (0, bm.jsx)(am, {
-            entry: mm,
-            lit: null !== (Hm = null === dm || void 0 === dm ? void 0 : dm(mm)) && void 0 !== Hm && Hm,
-            analyticsValue: Am,
-            onClick: Dm
-          }, mm.game.schematicId)
-        }))
-      })
-    }
-  },
-  10765: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => km,
-      g: () => Im,
-      i: () => lm
-    });
-    var dm = Um(50),
-      xm = Um(2838),
-      Am = Um(2803),
-      Dm = Um(10725),
-      Bm = Um(10733),
-      Pm = Um(5438),
-      Lm = Um(1988),
-      Fm = Um(1385),
-      hm = Um(2829);
-
-    function bm(mm, Hm) {
-      var Um;
-      const dm = null !== (Um = mm.settledGames) && void 0 !== Um ? Um : null;
-      if (null === dm) return null;
-      if (!Hm) return mm.gamesOnly ??= {
-        games: dm,
-        plans: []
-      }, mm.gamesOnly;
-      const xm = mm.settledPlans;
-      return void 0 === xm ? null : (mm.withPlans ??= {
-        games: dm,
-        plans: xm
-      }, mm.withPlans)
-    }
-    const am = new class {
-      constructor(mm, Hm) {
-        let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = mm, this.fetchPlans = Hm, this.now = Um, this.current = null
-      }
-      peek(mm) {
-        const Hm = this.fresh();
-        return null === Hm ? null : bm(Hm, mm)
-      }
-      async load(mm) {
-        var Hm;
-        const Um = null !== (Hm = this.fresh()) && void 0 !== Hm ? Hm : this.start();
-        return mm && (Um.plans ??= this.fetchPlans().then((mm => (Um.settledPlans = mm, mm)))), await Promise.all([Um.games, mm ? Um.plans : null]), bm(Um, mm)
-      }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const mm = {
-          staleAt: this.now() + hm.e,
-          games: this.fetchGames().then((Hm => {
-            let {
-              games: Um
-            } = Hm;
-            return mm.settledGames = Um, Um
-          }), (Hm => (console.error("MemberCores: loading the games to spend MemberCores in failed:", Hm), mm.settledGames = null, mm.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = mm, mm
-      }
-    }((async () => await Lm.d.makeSocialApiRequest("/social/membercore-games", await Fm.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, Bm.l)(await (0, Pm.l)(xm.R))));
-
-    function km() {
-      if (!(0, Am.memberCorePlansSold)()) return;
-      am.load(!0);
-      const {
-        data: mm,
-        failed: Hm
-      } = Dm.d.getState();
-      null !== mm || Hm || Dm.d.refreshUnlessFetching()
-    }
-
-    function Rm(mm, Hm) {
-      const [Um, xm] = (0, dm.useState)((() => mm ? am.peek(Hm) : null));
-      return (0, dm.useEffect)((() => {
-        if (!mm) return;
-        let Um = !1;
-        return am.load(Hm).then((mm => {
-          Um || xm(mm)
-        })), () => {
-          Um = !0
-        }
-      }), [mm, Hm]), mm ? Um : null
-    }
-
-    function lm() {
-      let mm = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const Hm = (0, Am.useMemberCorePlansSold)(),
-        Um = Rm(mm && Hm, !0);
-      return (0, dm.useMemo)((() => null === Um ? null : function(mm, Hm) {
-        const [Um] = Hm;
-        return void 0 === Um ? null : {
-          games: mm,
-          levels: Hm.map((mm => {
-            let {
-              cores: Hm
-            } = mm;
-            return Hm
-          })),
-          smallestPlan: Um.pkg
-        }
-      }(Um.games, Um.plans)), [Um])
-    }
-
-    function Im() {
-      var mm, Hm;
-      return null !== (mm = null === (Hm = Rm(!0, !1)) || void 0 === Hm ? void 0 : Hm.games) && void 0 !== mm ? mm : null
-    }
-  },
-  10725: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => Fm,
-      e: () => bm,
-      g: () => hm
-    });
-    var dm = Um(50),
-      xm = Um(3393),
-      Am = Um(1988),
-      Dm = Um(2191),
-      Bm = Um(1376),
-      Pm = Um(1385);
-    class Lm extends xm.c {
-      constructor() {
-        super("MemberCore delegations", ((mm, Hm) => Am.d.makeSocialApiRequest("/social/membercores/mine", mm, {}, {
-          retries: Hm ? 0 : 1,
-          minTimeout: 3e3
-        })))
-      }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(Dm.d, "memberships")
-      }
-      async end(mm) {
-        const Hm = {
-            delegationId: mm
-          },
-          Um = await this.send("/social/membercores/end", Hm);
-        return "ended" === Um.outcome && this.refresh(), Um
-      }
-      async endLockNow(mm) {
-        const Hm = {
-          delegationId: mm
-        };
-        await this.send("/social/membercores/end-lock-now", Hm), this.refresh()
-      }
-      async send(mm, Hm) {
-        return await Am.d.makeSocialApiRequest(mm, await Pm.userContextManager.getCurrentUserContext(), Hm, {
-          retries: 0,
-          minTimeout: 3e3
-        })
-      }
-    }
-    const Fm = new Lm;
 
     function hm() {
+      var mm;
       const {
-        userContext: mm
-      } = (0, Bm.e)();
-      (0, dm.useEffect)((() => Fm.refetchWhileShown()), []);
-      const Hm = (0, xm.f)(Fm, !0);
-      return Hm.accountId === mm.whamm ? Hm : {
-        ...Hm,
-        data: null
-      }
-    }
-
-    function bm(mm, Hm) {
-      return null !== mm && 0 === mm.ownedCores && Hm.loaded && null === Hm.subscription
+        t: xm
+      } = (0, Ym.A)(), {
+        userContext: Qm
+      } = (0, em.d)(), bm = (0, Pm.x)(Qm), {
+        pathname: Vm
+      } = (0, Om.s)(), {
+        gameState: Dm
+      } = (0, nm.s)(["gameState"]), um = tm(), [hm, Um] = (0, am.useState)(null), [Nm, wm] = (0, am.useState)(!1), Im = (0, am.useRef)(null), [Em, Bm] = (0, am.useState)(Gm), pm = null !== (mm = null === bm || void 0 === bm ? void 0 : bm.items[bm.items.length - 1]) && void 0 !== mm ? mm : null, lm = !Em && null !== bm && !bm.tutorialSeen && null !== pm && "landingPage" === Dm && Vm !== Jm.c && "other" !== um;
+      (0, am.useEffect)((() => {
+        if (Um(null), wm(!1), !lm) return;
+        let mm = 0;
+        const xm = () => {
+          const xm = function(mm) {
+            var xm;
+            if ("blockPass" === mm) {
+              const mm = fm(Sm, !0);
+              return mm && {
+                element: mm,
+                step: "blockPassExit"
+              }
+            }
+            if ("hub" === mm) {
+              const mm = fm(om, !0);
+              return mm && {
+                element: mm,
+                step: "hubSettings"
+              }
+            }
+            if ("settings" === mm) {
+              var Qm;
+              const mm = fm(Tm, !0);
+              if (mm) return {
+                element: mm,
+                step: "viewProfile"
+              };
+              const xm = null !== (Qm = fm(rm, !0)) && void 0 !== Qm ? Qm : fm(dm, !0);
+              return xm && {
+                element: xm,
+                step: "accountTab"
+              }
+            }
+            const am = fm(sm, !0);
+            if (am) return {
+              element: am,
+              step: "row"
+            };
+            const Xm = fm(km);
+            return Xm && {
+              element: null !== (xm = Xm.closest("[data-pad-reticle-box]")) && void 0 !== xm ? xm : Xm,
+              step: "opener"
+            }
+          }(um);
+          Um((mm => null !== mm && null !== xm && mm.element === xm.element && mm.step === xm.step ? mm : xm)), mm++, null === xm && mm >= 6 && wm(!0)
+        };
+        xm();
+        const Qm = setInterval(xm, 500);
+        return () => {
+          clearInterval(Qm)
+        }
+      }), [lm, um, Vm]);
+      const Mm = lm && null !== pm && (null !== hm || null === hm && Nm && null === um),
+        im = null === hm || "row" === hm.step,
+        Wm = im ? () => {
+          (0, Pm.j)(Qm, !0)
+        } : () => {
+          Gm = !0, Bm(!0)
+        },
+        jm = null !== hm && "blockPassExit" === hm.step;
+      if ((0, gm.o)("popup", Im, Wm, Mm && !jm), !Mm) return null;
+      let qm;
+      qm = null === hm ? `${xm(Zm[pm.kind])} ${xm("metaInventory:tutorialWhere")}` : "opener" === hm.step ? `${xm(Zm[pm.kind])} ${xm("metaInventory:tutorialOpener")}` : "blockPassExit" === hm.step ? `${xm(Zm.xpBoost)} ${xm("metaInventory:tutorialOpener")}` : "hubSettings" === hm.step ? xm("metaInventory:tutorialOpener") : "accountTab" === hm.step ? xm("metaInventory:tutorialAccount") : "viewProfile" === hm.step ? xm("metaInventory:tutorialViewProfile") : xm("metaInventory:tutorialRow");
+      const zm = (0, Am.jsxs)(Am.Fragment, {
+        children: [(0, Am.jsxs)("div", {
+          className: "TutorialStepText MetaInventoryTutorialText",
+          children: [null !== hm && (0, Am.jsx)(Fm.d, {}), (0, Am.jsx)("span", {
+            children: qm
+          })]
+        }), (0, Am.jsx)("div", {
+          className: "TutorialStepButtons",
+          children: (0, Am.jsx)(cm.g, {
+            className: "TutorialStepButton",
+            padDefaultFocus: !0,
+            onClick: Wm,
+            children: xm(im ? "tutorial:done" : "metaInventory:later")
+          })
+        })]
+      });
+      return null === hm ? (0, Xm.createPortal)((0, Am.jsx)("div", {
+        className: "TutorialCentreBackdrop",
+        children: (0, Am.jsxs)("div", {
+          ref: Im,
+          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
+          children: [(0, Am.jsx)(Fm.d, {
+            className: "MetaInventoryTutorialIcon"
+          }), zm]
+        })
+      }), (0, Km.o)()) : (0, Am.jsx)(ym.f, {
+        target: hm.element,
+        placement: "row" === hm.step ? "top" : "accountTab" === hm.step ? "bottom-start" : "bottom",
+        boxRef: Im,
+        spotlight: !jm,
+        children: zm
+      })
     }
   },
-  10733: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Pm,
-      h: () => Lm,
-      l: () => Dm,
-      n: () => Fm,
-      p: () => Bm,
-      r: () => Am
+  39508: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => om,
+      f: () => Zm,
+      i: () => km,
+      m: () => bm
     });
-    var dm = Um(2838),
-      xm = Um(10736);
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(54),
+      nm = Qm(63),
+      gm = Qm(1811),
+      Ym = Qm(1934),
+      cm = Qm(1809),
+      Km = Qm(1541),
+      ym = Qm(1469),
+      em = Qm(39515),
+      Fm = Qm(1375);
 
-    function Am(mm, Hm) {
-      var Um;
-      return null !== (Um = mm.find((mm => mm.cores >= Hm))) && void 0 !== Um ? Um : null
+    function bm(mm) {
+      const [xm, Qm] = (0, Om.useState)((() => (0, em.q)(mm)));
+      return (0, Om.useEffect)((() => (Qm((0, em.q)(mm)), (0, em.H)((() => {
+        Qm((0, em.q)(mm))
+      })))), [mm]), xm
+    }
+
+    function Vm(mm, xm) {
+      "function" === typeof mm ? mm(xm) : mm && (mm.current = xm)
     }
 
     function Dm(mm) {
-      return mm.flatMap((mm => {
-        const Hm = (0, dm.O)(mm.productId);
-        return null === Hm ? (console.warn(`Billing: the MemberCores placement sells ${mm.productId}, which is no MemberCore plan`), []) : [{
-          cores: Hm,
-          pkg: mm
-        }]
-      })).sort(((mm, Hm) => mm.cores - Hm.cores))
+      let {
+        tutorial: xm,
+        step: Qm,
+        enabled: am = !0
+      } = mm;
+      const Xm = bm(xm);
+      return am && Xm === Qm
     }
-    const Bm = {
-      entitlementId: dm.L,
-      placementId: dm.R
-    };
 
-    function Pm(mm) {
-      return mm.flatMap((mm => {
-        const Hm = (0, dm.O)(mm);
-        return null === Hm ? (console.warn(`Billing: a MemberCore subscription can change to ${mm}, which is no MemberCore plan`), []) : [Hm]
+    function um(mm, xm) {
+      const Qm = (0, em.s)(mm),
+        am = Qm.indexOf(xm);
+      return !Qm.slice(am + 1).some((xm => (0, em.z)(mm, xm)))
+    }
+
+    function Pm(mm, xm, Qm, am) {
+      let {
+        tutorial: Xm,
+        step: Om,
+        waitForClick: nm = !1,
+        onPrevious: gm
+      } = mm;
+      const Ym = xm && (0, em.y)(Xm, Om),
+        cm = xm && !um(Xm, Om),
+        ym = nm ? am : Qm;
+      let Fm = null;
+      Ym ? Fm = () => {
+        null === gm || void 0 === gm || gm(), (0, em.w)(Xm, Om)
+      } : cm && (Fm = () => {
+        (0, em.m)(Xm)
+      }), (0, Km.w)("popup", null !== ym && void 0 !== ym ? ym : Qm, Fm, xm && null !== ym, null, Ym ? void 0 : "controller:menusSkipTutorial")
+    }
+
+    function tm(mm) {
+      let {
+        tutorial: xm,
+        step: Qm,
+        text: am,
+        waitForClick: Xm = !1,
+        onPrevious: Om
+      } = mm;
+      const {
+        t: nm
+      } = (0, ym.A)(), gm = um(xm, Qm);
+      return (0, Fm.jsxs)(Fm.Fragment, {
+        children: [(0, Fm.jsx)("div", {
+          className: "TutorialStepText",
+          children: am
+        }), (0, Fm.jsxs)("div", {
+          className: "TutorialStepButtons",
+          children: [(0, em.y)(xm, Qm) && (0, Fm.jsx)(Ym.g, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              null === Om || void 0 === Om || Om(), (0, em.w)(xm, Qm)
+            },
+            children: nm("tutorial:back")
+          }), !Xm && (0, Fm.jsx)(Ym.f, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, em.f)(Qm)
+            },
+            padDefaultFocus: !0,
+            children: nm(gm ? "tutorial:done" : "tutorial:next")
+          }), !gm && (0, Fm.jsx)(Ym.g, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, em.m)(xm)
+            },
+            children: nm("tutorial:skip")
+          })]
+        })]
+      })
+    }
+    const Jm = 6;
+
+    function Am(mm) {
+      let {
+        rect: xm,
+        margin: Qm
+      } = mm;
+      const am = Math.max(0, xm.top - Qm),
+        Xm = xm.bottom + Qm,
+        Om = Math.max(0, xm.left - Qm),
+        nm = xm.right + Qm;
+      return (0, Fm.jsxs)(Fm.Fragment, {
+        children: [(0, Fm.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: 0,
+            left: 0,
+            right: 0,
+            height: am
+          }
+        }), (0, Fm.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: Xm,
+            left: 0,
+            right: 0,
+            bottom: 0
+          }
+        }), (0, Fm.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: am,
+            left: 0,
+            width: Om,
+            height: Xm - am
+          }
+        }), (0, Fm.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: am,
+            left: nm,
+            right: 0,
+            height: Xm - am
+          }
+        })]
+      })
+    }
+
+    function Zm(mm) {
+      let {
+        target: xm,
+        placement: Qm,
+        boxRef: am,
+        className: Ym,
+        spotlight: Km = !0,
+        spotlightMargin: ym = Jm,
+        children: em
+      } = mm;
+      const {
+        getArrowProps: bm,
+        getTooltipProps: Vm,
+        setTooltipRef: Dm,
+        setTriggerRef: um,
+        update: Pm
+      } = (0, gm.d)({
+        placement: Qm,
+        trigger: null,
+        visible: !0,
+        interactive: !0,
+        closeOnOutsideClick: !1,
+        offset: [0, ym]
+      });
+      (0, Om.useLayoutEffect)((() => {
+        um(xm)
+      }), [xm, um]);
+      const tm = function(mm, xm) {
+        const [Qm, am] = (0, Om.useState)(null);
+        return (0, Om.useEffect)((() => {
+          if (!xm || !mm) return void am(null);
+          let Qm = 0,
+            Xm = null;
+          const Om = () => {
+            const xm = mm.getBoundingClientRect();
+            Xm && xm.left === Xm.left && xm.top === Xm.top && xm.width === Xm.width && xm.height === Xm.height || (Xm = xm, am(xm)), Qm = requestAnimationFrame(Om)
+          };
+          return Om(), () => {
+            cancelAnimationFrame(Qm)
+          }
+        }), [mm, xm]), Qm
+      }(xm, Km);
+      (0, Om.useEffect)((() => {
+        null === Pm || void 0 === Pm || Pm()
+      }), [tm, Pm]), (0, Om.useEffect)((() => {
+        if (Km || !xm || !Pm) return;
+        const mm = new ResizeObserver((() => {
+          Pm()
+        }));
+        return mm.observe(xm), xm.parentElement && mm.observe(xm.parentElement), () => {
+          mm.disconnect()
+        }
+      }), [xm, Km, Pm]), (0, Om.useEffect)((() => {
+        Km && (null === xm || void 0 === xm || xm.scrollIntoView({
+          block: "nearest",
+          inline: "nearest"
+        }))
+      }), [xm, Km]);
+      const Zm = (0, Om.useCallback)((mm => {
+        Dm(mm), am && (am.current = mm)
+      }), [Dm, am]);
+      return (0, nm.createPortal)((0, Fm.jsxs)(Fm.Fragment, {
+        children: [tm && (0, Fm.jsx)(Am, {
+          rect: tm,
+          margin: ym
+        }), (0, Fm.jsxs)("div", {
+          ref: Zm,
+          ...Vm({
+            className: Xm()("tooltip-container SmallTextLight TutorialStep", Ym)
+          }),
+          children: [em, (0, Fm.jsx)("div", {
+            ...bm({
+              className: "tooltip-arrow"
+            })
+          })]
+        })]
+      }), (0, cm.o)())
+    }
+    const km = (0, Om.forwardRef)((function(mm, xm) {
+      let {
+        placement: Qm = "right",
+        children: am,
+        ...Xm
+      } = mm;
+      const nm = Dm(Xm),
+        gm = (0, Om.useRef)(null),
+        Ym = (0, Om.useRef)(null);
+      Pm(Xm, nm, gm, Ym);
+      const [cm, Km] = (0, Om.useState)(null), ym = am.ref, em = (0, Om.useCallback)((mm => {
+        Ym.current = mm, Km(mm), Vm(xm, mm), Vm(ym, mm)
+      }), [xm, ym]);
+      return (0, Fm.jsxs)(Fm.Fragment, {
+        children: [(0, Om.cloneElement)(am, {
+          ref: em
+        }), nm && (0, Fm.jsx)(Zm, {
+          target: cm,
+          placement: Qm,
+          boxRef: gm,
+          children: (0, Fm.jsx)(tm, {
+            ...Xm
+          })
+        })]
+      })
+    }));
+
+    function om(mm) {
+      const xm = Dm(mm),
+        Qm = (0, Om.useRef)(null);
+      return Pm(mm, xm, Qm, null), xm ? (0, nm.createPortal)((0, Fm.jsx)("div", {
+        className: "TutorialCentreBackdrop",
+        children: (0, Fm.jsx)("div", {
+          ref: Qm,
+          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
+          children: (0, Fm.jsx)(tm, {
+            ...mm
+          })
+        })
+      }), (0, cm.o)()) : null
+    }
+  },
+  13495: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Fm,
+      f: () => em,
+      g: () => Xm.m,
+      j: () => Xm.o,
+      k: () => Xm.s,
+      o: () => Xm.w
+    });
+    var am = Qm(3300),
+      Xm = Qm(1541);
+    const Om = mm => {
+        const xm = [];
+        let Qm = mm;
+        for (; Qm && Qm !== document.body;) {
+          const mm = getComputedStyle(Qm).zIndex;
+          "auto" !== mm && xm.push(Number(mm) || 0), Qm = Qm.parentElement
+        }
+        return xm.reverse()
+      },
+      nm = (mm, xm) => {
+        const Qm = ((mm, xm) => {
+          const Qm = Math.max(mm.length, xm.length);
+          for (let Om = 0; Om < Qm; Om++) {
+            var am, Xm;
+            const Qm = (null !== (am = mm[Om]) && void 0 !== am ? am : 0) - (null !== (Xm = xm[Om]) && void 0 !== Xm ? Xm : 0);
+            if (0 !== Qm) return Qm
+          }
+          return 0
+        })(Om(mm), Om(xm));
+        if (0 !== Qm) return Qm > 0;
+        if (mm.contains(xm)) return !1;
+        if (xm.contains(mm)) return !0;
+        const am = mm.compareDocumentPosition(xm);
+        return !!(am & Node.DOCUMENT_POSITION_PRECEDING) || !(am & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      },
+      gm = (mm, xm) => {
+        var Qm;
+        return null !== (Qm = nm(mm.root, xm.root)) && void 0 !== Qm ? Qm : mm.order > xm.order
+      },
+      Ym = (mm, xm) => xm.some((xm => !xm.contains(mm) && !mm.contains(xm) && !0 === nm(xm, mm)));
+    let cm = null,
+      Km = null,
+      ym = -1;
+    const em = () => {
+        var mm;
+        const xm = null === (mm = document.timeline) || void 0 === mm ? void 0 : mm.currentTime,
+          Qm = "number" === typeof xm ? xm : null;
+        if (null !== Qm && Qm === Km && ym === (0, Xm.e)()) return cm;
+        let Om = null;
+        const nm = [],
+          em = [...document.querySelectorAll("[data-pad-covers]")].filter(am.q);
+        for (const cm of (0, Xm.h)()) {
+          const mm = cm.getRoot(),
+            xm = !!mm && (0, am.q)(mm) && !Ym(mm, em);
+          if (cm.shown && !xm && nm.push(cm), cm.shown = xm, !mm || !xm) continue;
+          const Qm = {
+            layer: cm,
+            root: mm,
+            order: cm.order
+          };
+          Om && !gm(Qm, Om) || (Om = Qm)
+        }
+        cm = Om, Km = Qm, ym = (0, Xm.e)();
+        for (const am of nm)(0, Xm.j)(am);
+        return cm
+      },
+      Fm = () => {
+        const mm = em();
+        return !(null === mm || void 0 === mm || !mm.layer.close) && (mm.layer.close(), Km = null, !0)
+      }
+  },
+  39515: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      B: () => Nm,
+      D: () => wm,
+      E: () => Im,
+      G: () => Um,
+      H: () => Em,
+      e: () => Ym,
+      f: () => dm,
+      i: () => gm,
+      m: () => hm,
+      q: () => Tm,
+      s: () => Zm,
+      w: () => fm,
+      y: () => Gm,
+      z: () => Sm
+    });
+    var am = Qm(32);
+    const Xm = {
+        codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
+        worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
+      },
+      Om = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      nm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      gm = Om.filter((mm => "docsButton" !== mm)),
+      Ym = nm.filter((mm => "aiHelperButton" !== mm)),
+      cm = "codeEditorTutorials",
+      Km = {
+        codeBlockIntro: "codeBlockIntroShown",
+        worldCodeIntro: "worldCodeIntroShown"
+      },
+      ym = {
+        welcome: "welcomeComplete",
+        docsOverview: "docsOverviewComplete",
+        aiHelperOverview: "aiHelperOverviewComplete"
+      };
+    let em = null,
+      Fm = null;
+    const bm = new Set,
+      Vm = new Set;
+    let Dm = null;
+    const um = new Set,
+      Pm = new Set;
+
+    function tm() {
+      Pm.forEach((mm => {
+        mm()
       }))
     }
 
-    function Lm(mm, Hm) {
-      return mm.filter((mm => Hm.includes(mm.cores)))
+    function Jm() {
+      if (!em) {
+        const mm = am.f.getItem(cm);
+        em = {
+          codeBlockIntroShown: !1,
+          worldCodeIntroShown: !1,
+          welcomeComplete: !1,
+          docsOverviewComplete: !1,
+          aiHelperOverviewComplete: !1,
+          ..."object" === typeof mm && null !== mm ? mm : {}
+        }
+      }
+      return em
     }
 
-    function Fm(mm, Hm, Um) {
-      if (null === mm) return new Map;
-      let dm = [];
-      return mm.date.renews ? null !== Hm && (dm = (0, xm.b)(Um, Hm)) : dm = Um, new Map(dm.map((Hm => {
-        let {
-          delegationId: Um
-        } = Hm;
-        return [Um, mm.date.at]
-      })))
+    function Am(mm) {
+      const xm = Jm();
+      xm[mm] || (em = {
+        ...xm,
+        [mm]: !0
+      }, am.f.setItem(cm, em))
     }
-  },
-  10738: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Rm,
-      g: () => am,
-      h: () => bm
-    });
-    var dm = Um(50),
-      xm = Um(2838),
-      Am = Um(5787),
-      Dm = Um(2803),
-      Bm = Um(10725),
-      Pm = Um(10733),
-      Lm = Um(6012);
 
-    function Fm(mm) {
-      return null !== mm && mm.info.store === (0, Dm.getBillingStore)()
+    function Zm(mm) {
+      return "docsOverview" === mm ? Om : "aiHelperOverview" === mm ? nm : Fm ? Xm[Fm] : []
+    }
+
+    function km(mm) {
+      return ("worldCodeButton" !== mm || !Jm().worldCodeIntroShown) && !um.has(mm)
+    }
+
+    function om(mm) {
+      var xm;
+      return (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm ? Dm.stepsDone : bm
+    }
+
+    function Sm(mm, xm) {
+      if (! function(mm) {
+          return Dm ? Dm.name === mm : "welcome" === mm
+        }(mm) || !km(xm) || om(mm).has(xm)) return !1;
+      if (Dm) return !0;
+      const Qm = Km[xm];
+      return Qm ? !Jm()[Qm] || Vm.has(xm) : !Jm()[ym[mm]]
+    }
+
+    function Tm(mm) {
+      var xm;
+      return null !== (xm = Zm(mm).find((xm => Sm(mm, xm)))) && void 0 !== xm ? xm : null
+    }
+
+    function rm(mm) {
+      var xm;
+      Am(ym[mm]), (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm && (Dm = null)
+    }
+
+    function dm(mm) {
+      const xm = (Dm ? [Dm.name] : ["welcome", "docsOverview"]).find((xm => Tm(xm) === mm));
+      if (!xm) return;
+      om(xm).add(mm);
+      const Qm = Km[mm];
+      Qm && (Am(Qm), Dm || Vm.add(mm)), null === Tm(xm) && rm(xm), tm()
+    }
+
+    function sm(mm, xm) {
+      const Qm = Zm(mm),
+        am = om(mm);
+      for (let Xm = Qm.indexOf(xm) - 1; Xm >= 0; Xm--)
+        if (am.has(Qm[Xm]) && km(Qm[Xm])) return Qm[Xm];
+      return null
+    }
+
+    function Gm(mm, xm) {
+      return null !== sm(mm, xm)
+    }
+
+    function fm(mm, xm) {
+      const Qm = sm(mm, xm);
+      Qm && (om(mm).delete(Qm), tm())
     }
 
     function hm(mm) {
-      return (0, dm.useMemo)((() => null === mm ? [] : (0, Pm.e)(mm)), [mm])
+      rm(mm), "welcome" === mm && Zm("welcome").forEach((mm => {
+        const xm = Km[mm];
+        xm && Am(xm)
+      })), tm()
     }
 
-    function bm(mm) {
-      let {
-        subscription: Hm,
-        reload: Um
-      } = mm;
-      const dm = hm(Fm(Hm) && (0, Dm.storeChangesPlansHere)() ? Hm.actions.changeTo : null);
-      return null === Hm || 0 === dm.length ? null : {
-        subscription: Hm,
-        levels: dm,
-        reload: Um
-      }
+    function Um(mm) {
+      Dm = {
+        name: mm,
+        stepsDone: new Set
+      }, tm()
     }
 
-    function am(mm) {
-      let {
-        subscription: Hm
-      } = mm;
-      const Um = Fm(Hm),
-        dm = hm(Um ? Hm.actions.changeAtRenewalTo : null),
-        Am = Um ? Hm.info.pendingProductId : null,
-        Dm = null === Am ? null : (0, xm.O)(Am);
-      return null === Hm || 0 === dm.length && null === Dm ? null : {
-        subscription: Hm,
-        levels: dm,
-        movingTo: Dm
-      }
+    function Nm() {
+      (Dm || 0 !== bm.size || 0 !== Vm.size) && (Dm = null, bm.clear(), Vm.clear(), tm())
     }
-    const km = {
-      placementId: xm.R,
-      plan: {
-        item: xm.R
-      },
-      loadPreview: null
-    };
 
-    function Rm(mm) {
-      let {
-        inPopup: Hm = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Um = (0, Dm.useMemberCorePlansSold)(),
-        {
-          offer: Fm,
-          purchaseUnderWay: hm,
-          notice: bm,
-          subscribeHeld: am,
-          mountedRef: Rm,
-          checkOut: lm,
-          retry: Im
-        } = (0, Lm.e)(km, mm),
-        [Nm, sm] = (0, dm.useState)(!1);
-      let pm = null;
-      async function Mm(mm) {
-        if (!(0, Am.d)() || Hm) return !0;
-        sm(!0);
-        const Um = await (0, Am.g)((0, xm.N)(mm.cores), mm.pkg);
-        return Rm.current && sm(!1), Um && Rm.current
-      }
-      return Um && "unavailable" !== (null === Fm || void 0 === Fm ? void 0 : Fm.kind) ? "loaded" === (null === Fm || void 0 === Fm ? void 0 : Fm.kind) && (pm = (0, Pm.l)(Fm.packages)) : pm = [], {
-        plans: pm,
-        loadFailed: Um && "loadFailed" === (null === Fm || void 0 === Fm ? void 0 : Fm.kind),
-        retry: Im,
-        purchaseUnderWay: hm || Nm,
-        subscribeHeld: am,
-        notice: bm,
-        subscribePlan: async function(mm, Hm) {
-          if (!await Mm(mm)) return null;
-          const Um = await lm(mm.pkg, Hm);
-          return "completed" === (null === Um || void 0 === Um ? void 0 : Um.kind) && Bm.d.refresh(), Um
-        },
-        changePlan: async function(mm, Hm, Um) {
-          if (!await Mm(Hm)) return null;
-          const dm = await lm(Hm.pkg, Um, mm.subscription.key);
-          return "completed" === (null === dm || void 0 === dm ? void 0 : dm.kind) && (Bm.d.refresh(), Rm.current && mm.reload()), dm
-        }
+    function wm(mm, xm) {
+      const Qm = xm ? mm : Fm === mm ? null : Fm;
+      Qm !== Fm && (Fm = Qm, tm())
+    }
+
+    function Im(mm, xm) {
+      um.has(mm) === xm && (xm ? um.delete(mm) : um.add(mm), tm())
+    }
+
+    function Em(mm) {
+      return Pm.add(mm), () => {
+        Pm.delete(mm)
       }
     }
   },
-  10740: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Im,
-      g: () => Nm
-    });
-    var dm = Um(50),
-      xm = Um(5467),
-      Am = Um(5462),
-      Dm = Um(135),
-      Bm = Um(1376),
-      Pm = Um(2191),
-      Lm = Um(2803),
-      Fm = Um(5514),
-      hm = Um(5815),
-      bm = Um(5824),
-      am = Um(5803),
-      km = Um(5438),
-      Rm = Um(5447);
-
-    function lm(mm, Hm) {
-      let {
-        customerInfo: Um
-      } = mm;
-      const dm = (0, Dm.c)(Um.entitlements, Hm);
-      if (void 0 !== dm) return Object.entries(Um.subscriptions).find((mm => {
-        let [, Hm] = mm;
-        return Hm.productId === dm.productId && Hm.store === dm.store && !(0, xm.n)(Hm.status)
-      }))
-    }
-
-    function Im(mm) {
-      var Hm;
-      return null !== (Hm = mm.pendingProductId) && void 0 !== Hm ? Hm : mm.productId
-    }
-
-    function Nm(mm, Hm) {
-      var Um;
-      const {
-        userContext: xm
-      } = (0, Bm.e)(), Nm = (0, Lm.usePurchasesAllowed)(), sm = Hm && Nm, pm = null !== (Um = null === mm || void 0 === mm ? void 0 : mm.placementId) && void 0 !== Um ? Um : null, Mm = (0, dm.useRef)(mm);
-      Mm.current = mm;
-      const [Km, Qm] = (0, dm.useState)(null), [qm, cm] = (0, dm.useState)(!1), [Xm, tm] = (0, dm.useState)(!1), [jm, Zm] = (0, dm.useState)(null), [Cm, nm] = (0, dm.useState)(0);
-      (0, dm.useEffect)((() => {
-        if (!sm) return;
-        let mm = !1;
-        const Hm = () => {
-          (async function(mm) {
-            var Hm, Um;
-            const [dm, xm] = await Promise.all([(0, Rm.getBillingClient)().getSubscriptions(), null === mm ? [] : (0, km.l)(mm.placementId)]), Am = void 0 === (null === mm || void 0 === mm ? void 0 : mm.renewalPlacementIdOf) ? void 0 : lm(dm, mm.entitlementId), Dm = void 0 === Am ? null : null !== (Hm = null === mm || void 0 === mm || null === (Um = mm.renewalPlacementIdOf) || void 0 === Um ? void 0 : Um.call(mm, Im(Am[1]))) && void 0 !== Hm ? Hm : null;
-            return [dm, null === Dm ? xm : await (0, km.l)(Dm)]
-          })(Mm.current).then((Hm => {
-            let [Um, dm] = Hm;
-            mm || (Qm({
-              for: xm,
-              answer: Um,
-              packages: dm
-            }), cm(!1))
-          }), (Hm => {
-            console.error("Billing: loading the player's subscriptions failed:", Hm), mm || cm(!0)
-          }))
-        };
-        Hm();
-        const Um = Pm.d.addRefetchListener("billing", Hm);
-        return () => {
-          mm = !0, Um()
-        }
-      }), [sm, xm, pm, Cm]);
-      const om = sm && null !== mm && null !== Km && Km.for === xm,
-        zm = om ? function(mm, Hm, Um, dm) {
-          var xm, Bm;
-          const Pm = (0, am.b)(mm.customerInfo, Hm, dm),
-            Fm = null === Pm ? void 0 : lm(mm, Hm);
-          if (null === Pm || void 0 === Fm) return null;
-          const [bm, km] = Fm, Rm = (0, Lm.getBillingStore)(), Nm = (0, Lm.getBillingSurface)(), sm = Im(km), pm = km.store === Rm && null !== (xm = Um.find((mm => mm.productId === sm))) && void 0 !== xm ? xm : null;
-          return {
-            key: bm,
-            info: km,
-            actions: (0, hm.j)(null !== (Bm = (0, Dm.c)(mm.actions, bm)) && void 0 !== Bm ? Bm : Am.t, km, Nm),
-            date: Pm,
-            pkg: pm,
-            storePage: (0, hm.f)(km, Nm)
-          }
-        }(Km.answer, mm.entitlementId, Km.packages, Date.now()) : null;
-      const Jm = sm && null !== mm && qm;
-      return {
-        subscription: zm,
-        loaded: om,
-        loading: sm && null !== mm && !om && !Jm,
-        loadFailed: Jm,
-        busy: Xm,
-        errorKey: jm,
-        change: async function(mm, Hm) {
-          if (null === zm || Xm || (0, bm.d)(xm)) return !1;
-          if (void 0 !== Hm && !await Hm()) return !1;
-          tm(!0), Zm(null);
-          try {
-            const Hm = await
-            function(mm, Hm) {
-              const Um = (0, Rm.getBillingClient)();
-              switch (Hm) {
-                case "cancel":
-                  return Um.cancelSubscription(mm);
-                case "resume":
-                  return Um.resumeSubscription(mm);
-                default:
-                  return Um.changeSubscriptionAtRenewal(mm, Hm.changeAtRenewalTo)
-              }
-            }(zm.key, mm);
-            return Qm((mm => null === mm ? null : {
-              ...mm,
-              for: xm,
-              answer: Hm
-            })), (0, Fm.f)(), !1
-          } catch (Um) {
-            return (0, bm.g)(Um, Zm), !0
-          } finally {
-            tm(!1)
-          }
-        },
-        openManagePage: async function() {
-          if (null !== zm && !Xm && !(0, bm.d)(xm)) {
-            tm(!0), Zm(null);
-            try {
-              await (0, bm.e)(zm.key)
-            } catch (mm) {
-              (0, bm.g)(mm, Zm)
-            } finally {
-              tm(!1)
-            }
-          }
-        },
-        reload: function() {
-          cm(!1), nm((mm => mm + 1))
-        }
-      }
-    }
-  },
-  10736: (mm, Hm, Um) => {
-    function dm(mm, Hm) {
-      let Um = function(mm) {
-        let Hm = 0;
-        for (const {
-            cores: Um
-          }
-          of mm) Hm += Um;
-        return Hm
-      }(mm);
-      const dm = [],
-        xm = [...mm].sort(((mm, Hm) => Hm.startedAt - mm.startedAt));
-      for (const Am of xm) {
-        if (Um <= Hm) break;
-        dm.push(Am), Um -= Am.cores
-      }
-      return dm
-    }
-    Um.d(Hm, {
-      b: () => dm
-    })
-  }
+  10682: () => {}
 };
 Object.freeze(modules);
 for (const mm in modules) Object.freeze(modules[mm]);

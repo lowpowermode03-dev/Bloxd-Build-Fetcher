@@ -1,358 +1,358 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  8137: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      HOTBAR_SELECTOR: () => Yh,
-      POINTER_MARGIN_PX: () => Ch,
-      RECHECK_MS: () => lh,
-      iframeHost: () => Lh,
-      isNear: () => ah,
-      leaveCoverLine: () => Ih,
-      overlaps: () => Sh,
-      resetLeaveCoverDebugForTest: () => Fh,
-      startLeaveCoverDebug: () => qh,
-      startLeaveCoverProbe: () => sh,
-      whereIs: () => dh
+  8283: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      HOTBAR_SELECTOR: () => om,
+      POINTER_MARGIN_PX: () => Zm,
+      RECHECK_MS: () => Am,
+      iframeHost: () => Tm,
+      isNear: () => hm,
+      leaveCoverLine: () => sm,
+      overlaps: () => fm,
+      resetLeaveCoverDebugForTest: () => wm,
+      startLeaveCoverDebug: () => Em,
+      startLeaveCoverProbe: () => Im,
+      whereIs: () => dm
     });
-    var xh = Bh(8143),
-      Vh = Bh(2275),
-      kh = Bh(8152),
-      Oh = Bh(2333);
-    const vh = 80;
+    var am = Qm(8287),
+      Xm = Qm(2338),
+      Om = Qm(8293),
+      nm = Qm(2369);
+    const gm = 80;
 
-    function Zh(hh) {
-      const bh = hh.trim().replace(/[\s=]+/g, ".").slice(0, vh);
-      return "" === bh ? "-" : bh
+    function Ym(mm) {
+      const xm = mm.trim().replace(/[\s=]+/g, ".").slice(0, gm);
+      return "" === xm ? "-" : xm
     }
 
-    function Rh(hh) {
-      const bh = Number.parseFloat(hh.opacity);
-      return Number.isNaN(bh) ? 1 : bh
+    function cm(mm) {
+      const xm = Number.parseFloat(mm.opacity);
+      return Number.isNaN(xm) ? 1 : xm
     }
 
-    function nh(hh, bh) {
-      return String(Number(hh.toFixed(bh)))
+    function Km(mm, xm) {
+      return String(Number(mm.toFixed(xm)))
     }
-    const oh = {
+    const ym = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Wh(hh, bh) {
-      const Bh = bh.getComputedStyle(hh);
-      let xh = Rh(Bh);
-      for (let Vh = hh.parentElement; null !== Vh; Vh = Vh.parentElement) xh *= Rh(bh.getComputedStyle(Vh));
+    function em(mm, xm) {
+      const Qm = xm.getComputedStyle(mm);
+      let am = cm(Qm);
+      for (let Xm = mm.parentElement; null !== Xm; Xm = Xm.parentElement) am *= cm(xm.getComputedStyle(Xm));
       return {
-        opacity: `${Zh(Bh.opacity)}/${nh(xh,2)}`,
-        visibility: Zh(Bh.visibility),
-        display: Zh(Bh.display)
+        opacity: `${Ym(Qm.opacity)}/${Km(am,2)}`,
+        visibility: Ym(Qm.visibility),
+        display: Ym(Qm.display)
       }
     }
 
-    function Th(hh) {
-      const bh = hh.getBoundingClientRect();
-      return `${Math.round(bh.width)}x${Math.round(bh.height)}`
+    function Fm(mm) {
+      const xm = mm.getBoundingClientRect();
+      return `${Math.round(xm.width)}x${Math.round(xm.height)}`
     }
 
-    function Hh() {
-      if ((0, Oh.f)()) return "showing";
-      const hh = (0, Oh.d)();
-      return null === hh ? "-" : fh(hh.endedAt)
+    function bm() {
+      if ((0, nm.g)()) return "showing";
+      const mm = (0, nm.d)();
+      return null === mm ? "-" : Dm(mm.endedAt)
     }
 
-    function th() {
-      const hh = (0, Oh.u)();
-      return null === hh ? "-" : nh(hh / 1e3, 1)
+    function Vm() {
+      const mm = (0, nm.u)();
+      return null === mm ? "-" : Km(mm / 1e3, 1)
     }
 
-    function fh(hh) {
-      return nh(Math.max(0, performance.now() - hh) / 1e3, 1)
+    function Dm(mm) {
+      return Km(Math.max(0, performance.now() - mm) / 1e3, 1)
     }
 
-    function Xh() {
+    function um() {
       const {
-        waiting: hh,
-        newest: bh
-      } = (0, kh.d)();
-      if (hh) return "waiting";
-      if (null === bh || null === bh.opened) return "-";
-      const Bh = `${bh.opened.why}.${fh(bh.opened.at)}`;
-      return null === bh.shown ? Bh : `${Bh}>${bh.shown.why}.${fh(bh.shown.at)}`
+        waiting: mm,
+        newest: xm
+      } = (0, Om.e)();
+      if (mm) return "waiting";
+      if (null === xm || null === xm.opened) return "-";
+      const Qm = `${xm.opened.why}.${Dm(xm.opened.at)}`;
+      return null === xm.shown ? Qm : `${Qm}>${xm.shown.why}.${Dm(xm.shown.at)}`
     }
-    const Kh = 3;
+    const Pm = 3;
 
-    function mh() {
-      const hh = (0, kh.i)();
-      if (null === hh) return "-";
-      if (0 === hh.length) return "none";
-      const bh = hh.slice(0, Kh).map((hh => `${hh.width}x${hh.height}.${hh.state}.${nh(hh.playedS,1)}`)),
-        Bh = hh.length - bh.length;
-      return bh.join("+") + (Bh > 0 ? `+${Bh}more` : "")
+    function tm() {
+      const mm = (0, Om.h)();
+      if (null === mm) return "-";
+      if (0 === mm.length) return "none";
+      const xm = mm.slice(0, Pm).map((mm => `${mm.width}x${mm.height}.${mm.state}.${Km(mm.playedS,1)}`)),
+        Qm = mm.length - xm.length;
+      return xm.join("+") + (Qm > 0 ? `+${Qm}more` : "")
     }
 
-    function wh(hh) {
-      const bh = hh.getElementById(kh.h),
-        Bh = hh.defaultView;
-      if (null === bh || null === Bh) return "-";
-      const xh = Wh(bh, Bh),
-        Vh = Zh(Bh.getComputedStyle(bh).pointerEvents || "auto"),
-        Oh = bh.hasAttribute(kh.k) ? ".waiting" : "";
-      return `${Th(bh)}.${xh.display}.${xh.visibility}.${xh.opacity}.${Vh}${Oh}`
+    function Jm(mm) {
+      const xm = mm.getElementById(Om.g),
+        Qm = mm.defaultView;
+      if (null === xm || null === Qm) return "-";
+      const am = em(xm, Qm),
+        Xm = Ym(Qm.getComputedStyle(xm).pointerEvents || "auto"),
+        nm = xm.hasAttribute(Om.k) ? ".waiting" : "";
+      return `${Fm(xm)}.${am.display}.${am.visibility}.${am.opacity}.${Xm}${nm}`
     }
-    const lh = 2e3,
-      Ch = 32,
-      ih = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      Yh = ".HotBarContainer",
-      Qh = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const Am = 2e3,
+      Zm = 32,
+      km = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      om = ".HotBarContainer",
+      Sm = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function Lh(hh, bh) {
-      const Bh = hh.getAttribute("src");
-      if (null === Bh || "" === Bh.trim()) return "none";
+    function Tm(mm, xm) {
+      const Qm = mm.getAttribute("src");
+      if (null === Qm || "" === Qm.trim()) return "none";
       try {
-        const hh = new URL(Bh, bh);
-        return "http:" === hh.protocol || "https:" === hh.protocol ? hh.hostname : hh.protocol.replace(":", "")
+        const mm = new URL(Qm, xm);
+        return "http:" === mm.protocol || "https:" === mm.protocol ? mm.hostname : mm.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function ph(hh) {
-      const bh = hh.closest(`#${kh.h}`);
-      return null === bh ? "no" : bh === hh ? "self" : "inside"
+    function rm(mm) {
+      const xm = mm.closest(`#${Om.g}`);
+      return null === xm ? "no" : xm === mm ? "self" : "inside"
     }
 
-    function dh(hh, bh) {
-      return null !== hh.closest(ih) ? "banner" : null !== bh && bh.contains(hh) ? "app" : "body"
+    function dm(mm, xm) {
+      return null !== mm.closest(km) ? "banner" : null !== xm && xm.contains(mm) ? "app" : "body"
     }
 
-    function Ih(hh, bh, Bh, xh, Vh) {
-      var kh, Oh, vh;
-      if (null === hh || function(hh, bh, Bh) {
-          return hh === bh || bh.contains(hh) || "hotbar" === Bh && null !== hh.closest(Qh)
-        }(hh, bh, Vh)) return null;
-      const Rh = hh.ownerDocument.defaultView,
-        nh = null === Rh || void 0 === Rh ? void 0 : Rh.getComputedStyle(hh),
-        fh = null === Rh ? oh : Wh(hh, Rh),
-        Kh = "IFRAME" === hh.tagName ? hh : hh.contains(bh) ? null : hh.querySelector("iframe"),
-        lh = null === Kh || null === Rh ? oh : Wh(Kh, Rh);
-      var Ch;
-      return `${Vh} covered ${[["trigger",xh],["where",dh(hh,Bh)],["tag",hh.tagName.toLowerCase()],["id",Zh(hh.id)],["class",Zh(null!==(kh=hh.getAttribute("class"))&&void 0!==kh?kh:"")],["z",Zh(null!==(Oh=null===nh||void 0===nh?void 0:nh.zIndex)&&void 0!==Oh?Oh:"")],["position",Zh(null!==(vh=null===nh||void 0===nh?void 0:nh.position)&&void 0!==vh?vh:"")],["size",Th(hh)],["iframe",null===Kh?"-":Zh(Lh(Kh,hh.ownerDocument.baseURI))],["preroll",ph(hh)],["opacity",fh.opacity],["visibility",fh.visibility],["display",fh.display],["frameSize",null===Kh?"-":Th(Kh)],["frameOpacity",lh.opacity],["frameVisibility",lh.visibility],["frameDisplay",lh.display],...(Ch=hh.ownerDocument,[["adEndedAgo",Hh()],["adRequestedAgo",th()],["gate",Xh()],["adVideo",mh()],["prerollLayer",wh(Ch)]])].map((hh=>{let[bh,Bh]=hh;return`${bh}=${Bh}`})).join(" ")}`
+    function sm(mm, xm, Qm, am, Xm) {
+      var Om, nm, gm;
+      if (null === mm || function(mm, xm, Qm) {
+          return mm === xm || xm.contains(mm) || "hotbar" === Qm && null !== mm.closest(Sm)
+        }(mm, xm, Xm)) return null;
+      const cm = mm.ownerDocument.defaultView,
+        Km = null === cm || void 0 === cm ? void 0 : cm.getComputedStyle(mm),
+        Dm = null === cm ? ym : em(mm, cm),
+        Pm = "IFRAME" === mm.tagName ? mm : mm.contains(xm) ? null : mm.querySelector("iframe"),
+        Am = null === Pm || null === cm ? ym : em(Pm, cm);
+      var Zm;
+      return `${Xm} covered ${[["trigger",am],["where",dm(mm,Qm)],["tag",mm.tagName.toLowerCase()],["id",Ym(mm.id)],["class",Ym(null!==(Om=mm.getAttribute("class"))&&void 0!==Om?Om:"")],["z",Ym(null!==(nm=null===Km||void 0===Km?void 0:Km.zIndex)&&void 0!==nm?nm:"")],["position",Ym(null!==(gm=null===Km||void 0===Km?void 0:Km.position)&&void 0!==gm?gm:"")],["size",Fm(mm)],["iframe",null===Pm?"-":Ym(Tm(Pm,mm.ownerDocument.baseURI))],["preroll",rm(mm)],["opacity",Dm.opacity],["visibility",Dm.visibility],["display",Dm.display],["frameSize",null===Pm?"-":Fm(Pm)],["frameOpacity",Am.opacity],["frameVisibility",Am.visibility],["frameDisplay",Am.display],...(Zm=mm.ownerDocument,[["adEndedAgo",bm()],["adRequestedAgo",Vm()],["gate",um()],["adVideo",tm()],["prerollLayer",Jm(Zm)]])].map((mm=>{let[xm,Qm]=mm;return`${xm}=${Qm}`})).join(" ")}`
     }
 
-    function Jh(hh) {
-      const bh = hh.getBoundingClientRect();
-      return 0 === bh.width || 0 === bh.height ? null : {
-        x: bh.left + bh.width / 2,
-        y: bh.top + bh.height / 2
+    function Gm(mm) {
+      const xm = mm.getBoundingClientRect();
+      return 0 === xm.width || 0 === xm.height ? null : {
+        x: xm.left + xm.width / 2,
+        y: xm.top + xm.height / 2
       }
     }
 
-    function Sh(hh, bh) {
-      const Bh = hh.getBoundingClientRect(),
-        xh = bh.getBoundingClientRect();
-      return Math.max(Bh.left, xh.left) < Math.min(Bh.right, xh.right) && Math.max(Bh.top, xh.top) < Math.min(Bh.bottom, xh.bottom)
+    function fm(mm, xm) {
+      const Qm = mm.getBoundingClientRect(),
+        am = xm.getBoundingClientRect();
+      return Math.max(Qm.left, am.left) < Math.min(Qm.right, am.right) && Math.max(Qm.top, am.top) < Math.min(Qm.bottom, am.bottom)
     }
 
-    function ah(hh, bh, Bh, xh) {
-      const Vh = hh.getBoundingClientRect();
-      return bh >= Vh.left - xh && bh <= Vh.right + xh && Bh >= Vh.top - xh && Bh <= Vh.bottom + xh
+    function hm(mm, xm, Qm, am) {
+      const Xm = mm.getBoundingClientRect();
+      return xm >= Xm.left - am && xm <= Xm.right + am && Qm >= Xm.top - am && Qm <= Xm.bottom + am
     }
 
-    function Nh(hh) {
-      (0, Vh.h)("leavecover", hh)
+    function Um(mm) {
+      (0, Xm.j)("leavecover", mm)
     }
-    const gh = new Set;
+    const Nm = new Set;
 
-    function Fh() {
-      gh.clear()
+    function wm() {
+      Nm.clear()
     }
 
-    function sh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nh;
-      const xh = hh.ownerDocument,
-        Vh = xh.defaultView;
-      if (null === Vh) return () => {};
-      const kh = (hh, bh, Vh, kh) => {
-          if (null === hh) return;
-          const Oh = xh.getElementById("root"),
-            vh = `${kh}.${dh(hh,Oh)}`,
-            Zh = Ih(hh, bh, Oh, Vh, kh);
-          null === Zh || gh.has(vh) || (gh.add(vh), Bh(Zh))
+    function Im(mm, xm) {
+      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Um;
+      const am = mm.ownerDocument,
+        Xm = am.defaultView;
+      if (null === Xm) return () => {};
+      const Om = (mm, xm, Xm, Om) => {
+          if (null === mm) return;
+          const nm = am.getElementById("root"),
+            gm = `${Om}.${dm(mm,nm)}`,
+            Ym = sm(mm, xm, nm, Xm, Om);
+          null === Ym || Nm.has(gm) || (Nm.add(gm), Qm(Ym))
         },
-        Oh = Bh => {
-          const Vh = hh.isConnected ? Jh(hh) : null;
-          null !== Vh && kh(xh.elementFromPoint(Vh.x, Vh.y), hh, Bh, bh)
+        nm = Qm => {
+          const Xm = mm.isConnected ? Gm(mm) : null;
+          null !== Xm && Om(am.elementFromPoint(Xm.x, Xm.y), mm, Qm, xm)
         };
-      let vh = null;
-      const Zh = hh => {
-          vh = {
-            x: hh.clientX,
-            y: hh.clientY
+      let gm = null;
+      const Ym = mm => {
+          gm = {
+            x: mm.clientX,
+            y: mm.clientY
           }
         },
-        Rh = "inventory" === bh || "chest" === bh,
-        nh = (hh, bh, Bh) => {
-          const xh = Jh(bh),
-            Vh = null !== xh && ah(hh, xh.x, xh.y, 0),
-            Oh = vh,
-            Zh = null !== Oh && ah(bh, Oh.x, Oh.y, Ch);
-          Sh(hh, bh) && (Vh || Zh) && kh(hh, bh, "blurIframe", Bh)
+        cm = "inventory" === xm || "chest" === xm,
+        Km = (mm, xm, Qm) => {
+          const am = Gm(xm),
+            Xm = null !== am && hm(mm, am.x, am.y, 0),
+            nm = gm,
+            Ym = null !== nm && hm(xm, nm.x, nm.y, Zm);
+          fm(mm, xm) && (Xm || Ym) && Om(mm, xm, "blurIframe", Qm)
         };
-      let oh = null;
-      const Wh = () => {
-          oh = setTimeout((() => {
-            oh = null;
-            const Bh = xh.activeElement;
-            if ("IFRAME" !== (null === Bh || void 0 === Bh ? void 0 : Bh.tagName) || !hh.isConnected) return;
-            nh(Bh, hh, bh);
-            const Vh = Rh ? xh.querySelector(Yh) : null;
-            null !== Vh && nh(Bh, Vh, "hotbar")
+      let ym = null;
+      const em = () => {
+          ym = setTimeout((() => {
+            ym = null;
+            const Qm = am.activeElement;
+            if ("IFRAME" !== (null === Qm || void 0 === Qm ? void 0 : Qm.tagName) || !mm.isConnected) return;
+            Km(Qm, mm, xm);
+            const Xm = cm ? am.querySelector(om) : null;
+            null !== Xm && Km(Qm, Xm, "hotbar")
           }), 0)
         },
-        Th = Vh.requestAnimationFrame((() => {
-          Oh("open")
+        Fm = Xm.requestAnimationFrame((() => {
+          nm("open")
         })),
-        Hh = setTimeout((() => {
-          Oh("recheck")
-        }), lh),
-        th = Rh ? hh => {
-          Zh(hh);
-          const bh = xh.querySelector(Yh);
-          null !== bh && ah(bh, hh.clientX, hh.clientY, 0) && kh(xh.elementFromPoint(hh.clientX, hh.clientY), bh, "pointerup" === hh.type ? "pointerup" : "pointerdown", "hotbar")
-        } : Zh;
-      return Vh.addEventListener("pointermove", Zh, {
+        bm = setTimeout((() => {
+          nm("recheck")
+        }), Am),
+        Vm = cm ? mm => {
+          Ym(mm);
+          const xm = am.querySelector(om);
+          null !== xm && hm(xm, mm.clientX, mm.clientY, 0) && Om(am.elementFromPoint(mm.clientX, mm.clientY), xm, "pointerup" === mm.type ? "pointerup" : "pointerdown", "hotbar")
+        } : Ym;
+      return Xm.addEventListener("pointermove", Ym, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("pointerdown", th, {
+      }), Xm.addEventListener("pointerdown", Vm, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("pointerup", th, {
+      }), Xm.addEventListener("pointerup", Vm, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("blur", Wh), () => {
-        Vh.cancelAnimationFrame(Th), clearTimeout(Hh), null !== oh && clearTimeout(oh), Vh.removeEventListener("pointermove", Zh, {
+      }), Xm.addEventListener("blur", em), () => {
+        Xm.cancelAnimationFrame(Fm), clearTimeout(bm), null !== ym && clearTimeout(ym), Xm.removeEventListener("pointermove", Ym, {
           capture: !0
-        }), Vh.removeEventListener("pointerdown", th, {
+        }), Xm.removeEventListener("pointerdown", Vm, {
           capture: !0
-        }), Vh.removeEventListener("pointerup", th, {
+        }), Xm.removeEventListener("pointerup", Vm, {
           capture: !0
-        }), Vh.removeEventListener("blur", Wh)
+        }), Xm.removeEventListener("blur", em)
       }
     }
 
-    function qh() {
-      (0, xh.i)(((hh, bh) => sh(hh, bh)))
+    function Em() {
+      (0, am.f)(((mm, xm) => Im(mm, xm)))
     }
   },
-  8143: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => kh,
-      i: () => Vh
+  8287: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Om,
+      f: () => Xm
     });
-    let xh = null;
+    let am = null;
 
-    function Vh(hh) {
-      xh = hh
+    function Xm(mm) {
+      am = mm
     }
 
-    function kh() {
-      return xh
+    function Om() {
+      return am
     }
   },
-  8152: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => mh,
-      d: () => oh,
-      h: () => Vh,
-      i: () => Wh,
-      k: () => kh,
-      n: () => fh
+  8293: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => tm,
+      e: () => ym,
+      g: () => Xm,
+      h: () => em,
+      k: () => Om,
+      l: () => Dm
     });
-    var xh = Bh(8155);
-    const Vh = "preroll",
-      kh = "data-preroll-waiting",
-      Oh = 1e4,
-      vh = /click the play icon/i,
-      Zh = 200;
-    let Rh = 0,
-      nh = null;
+    var am = Qm(8298);
+    const Xm = "preroll",
+      Om = "data-preroll-waiting",
+      nm = 1e4,
+      gm = /click the play icon/i,
+      Ym = 200;
+    let cm = 0,
+      Km = null;
 
-    function oh() {
+    function ym() {
       return {
-        waiting: Rh > 0,
-        newest: nh
+        waiting: cm > 0,
+        newest: Km
       }
     }
 
-    function Wh() {
-      const hh = document.getElementById(Vh);
-      return null === hh ? null : Th(hh).filter(Hh).map((hh => ({
-        width: hh.clientWidth,
-        height: hh.clientHeight,
-        state: hh.ended ? "ended" : th(hh) ? "playing" : "paused",
-        playedS: hh.currentTime
+    function em() {
+      const mm = document.getElementById(Xm);
+      return null === mm ? null : Fm(mm).filter(bm).map((mm => ({
+        width: mm.clientWidth,
+        height: mm.clientHeight,
+        state: mm.ended ? "ended" : Vm(mm) ? "playing" : "paused",
+        playedS: mm.currentTime
       })))
     }
 
-    function Th(hh) {
-      const bh = [...hh.querySelectorAll("video")];
-      for (const Bh of hh.querySelectorAll("iframe")) {
-        let hh = null;
+    function Fm(mm) {
+      const xm = [...mm.querySelectorAll("video")];
+      for (const Qm of mm.querySelectorAll("iframe")) {
+        let mm = null;
         try {
-          hh = Bh.contentDocument
+          mm = Qm.contentDocument
         } catch {}
-        null !== hh && bh.push(...Th(hh))
+        null !== mm && xm.push(...Fm(mm))
       }
-      return bh
+      return xm
     }
 
-    function Hh(hh) {
-      return hh.clientWidth > 1 && hh.clientHeight > 1
+    function bm(mm) {
+      return mm.clientWidth > 1 && mm.clientHeight > 1
     }
 
-    function th(hh) {
-      return !hh.paused && hh.currentTime > 0
+    function Vm(mm) {
+      return !mm.paused && mm.currentTime > 0
     }
-    const fh = 6e4,
-      Xh = 1e3,
-      Kh = 5e3;
+    const Dm = 6e4,
+      um = 1e3,
+      Pm = 5e3;
 
-    function mh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Oh,
-        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fh;
-      const oh = document.getElementById(Vh);
-      if (null === oh) return hh(!0), () => {};
-      const Wh = {
+    function tm(mm) {
+      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nm,
+        Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Dm;
+      const ym = document.getElementById(Xm);
+      if (null === ym) return mm(!0), () => {};
+      const em = {
         opened: null,
         shown: null
       };
-      nh = Wh;
-      let mh = !1;
-      const wh = hh => {
-        mh || (mh = !0, Wh.opened = {
-          why: hh,
+      Km = em;
+      let tm = !1;
+      const Jm = mm => {
+        tm || (tm = !0, em.opened = {
+          why: mm,
           at: performance.now()
-        }, clearTimeout(ch), Rh--, 0 === Rh && oh.removeAttribute(kh))
+        }, clearTimeout(pm), cm--, 0 === cm && ym.removeAttribute(Om))
       };
-      let lh = !1;
-      const Ch = bh => {
-          if (lh) return;
-          lh = !0, clearInterval(ah), clearTimeout(Dh), Sh.disconnect(), Qh.clear();
-          for (const hh of Fh) hh.removeEventListener("resize", gh);
-          window.removeEventListener("orientationchange", gh), dh.abort();
-          const Bh = mh;
-          wh(bh), "ended" !== bh && (Bh && (Wh.shown = {
-            why: bh,
+      let Am = !1;
+      const Zm = xm => {
+          if (Am) return;
+          Am = !0, clearInterval(hm), clearTimeout(lm), fm.disconnect(), Sm.clear();
+          for (const mm of wm) mm.removeEventListener("resize", Nm);
+          window.removeEventListener("orientationchange", Nm), dm.abort();
+          const Qm = tm;
+          Jm(xm), "ended" !== xm && (Qm && (em.shown = {
+            why: xm,
             at: performance.now()
-          }), hh(!0))
+          }), mm(!0))
         },
-        ih = new WeakSet,
-        Yh = new WeakSet,
-        Qh = new Set,
-        Lh = hh => {
-          Sh.observe(hh, {
+        km = new WeakSet,
+        om = new WeakSet,
+        Sm = new Set,
+        Tm = mm => {
+          fm.observe(mm, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        ph = new WeakSet,
-        dh = new AbortController,
-        Ih = hh => {
-          if (lh) return;
-          ph.has(hh) || (ph.add(hh), hh.addEventListener("load", (() => {
-            Ih(hh)
+        rm = new WeakSet,
+        dm = new AbortController,
+        sm = mm => {
+          if (Am) return;
+          rm.has(mm) || (rm.add(mm), mm.addEventListener("load", (() => {
+            sm(mm)
           }), {
-            signal: dh.signal
+            signal: dm.signal
           }));
-          let bh = null;
+          let xm = null;
           try {
-            bh = hh.contentDocument
+            xm = mm.contentDocument
           } catch {}
-          if (null !== bh && !Qh.has(bh)) {
-            Qh.add(bh), Lh(bh);
-            for (const hh of bh.querySelectorAll("iframe")) Ih(hh)
+          if (null !== xm && !Sm.has(xm)) {
+            Sm.add(xm), Tm(xm);
+            for (const mm of xm.querySelectorAll("iframe")) sm(mm)
           }
         },
-        Jh = hh => {
-          let bh = !1;
-          for (const Vh of hh) {
-            var Bh;
-            "characterData" === Vh.type && vh.test(null !== (Bh = Vh.target.textContent) && void 0 !== Bh ? Bh : "") && (bh = !0), "attributes" === Vh.type && (null === Vh.oldValue || Vh.target.hasAttribute("autoplay") || ih.add(Vh.target));
-            for (const hh of Vh.addedNodes) {
-              var xh;
-              if (vh.test(null !== (xh = hh.textContent) && void 0 !== xh ? xh : "") && (bh = !0), "IFRAME" === hh.nodeName) Ih(hh);
-              else if (hh.nodeType === Node.ELEMENT_NODE)
-                for (const bh of hh.querySelectorAll("iframe")) Ih(bh)
+        Gm = mm => {
+          let xm = !1;
+          for (const Xm of mm) {
+            var Qm;
+            "characterData" === Xm.type && gm.test(null !== (Qm = Xm.target.textContent) && void 0 !== Qm ? Qm : "") && (xm = !0), "attributes" === Xm.type && (null === Xm.oldValue || Xm.target.hasAttribute("autoplay") || km.add(Xm.target));
+            for (const mm of Xm.addedNodes) {
+              var am;
+              if (gm.test(null !== (am = mm.textContent) && void 0 !== am ? am : "") && (xm = !0), "IFRAME" === mm.nodeName) sm(mm);
+              else if (mm.nodeType === Node.ELEMENT_NODE)
+                for (const xm of mm.querySelectorAll("iframe")) sm(xm)
             }
           }
-          bh && Ch("clickToPlay")
+          xm && Zm("clickToPlay")
         },
-        Sh = new MutationObserver(Jh);
-      Lh(oh);
-      for (const xh of oh.querySelectorAll("iframe")) Ih(xh);
-      Rh++, oh.setAttribute(kh, "");
-      const ah = setInterval((() => {
-        if (Jh(Sh.takeRecords()), !lh) {
-          for (const hh of oh.querySelectorAll("iframe")) Ih(hh);
-          if ((0, xh.e)(oh)) Ch("frame");
+        fm = new MutationObserver(Gm);
+      Tm(ym);
+      for (const am of ym.querySelectorAll("iframe")) sm(am);
+      cm++, ym.setAttribute(Om, "");
+      const hm = setInterval((() => {
+        if (Gm(fm.takeRecords()), !Am) {
+          for (const mm of ym.querySelectorAll("iframe")) sm(mm);
+          if ((0, am.b)(ym)) Zm("frame");
           else
-            for (const hh of Th(oh))
-              if (hh.autoplay ? Yh.add(hh) : Yh.has(hh) && ih.add(hh), Hh(hh) && (th(hh) || ih.has(hh) && !hh.autoplay)) return void Ch("video")
+            for (const mm of Fm(ym))
+              if (mm.autoplay ? om.add(mm) : om.has(mm) && km.add(mm), bm(mm) && (Vm(mm) || km.has(mm) && !mm.autoplay)) return void Zm("video")
         }
-      }), Zh);
-      let Nh = -1 / 0;
-      const gh = () => {
-          Nh = Date.now()
+      }), Ym);
+      let Um = -1 / 0;
+      const Nm = () => {
+          Um = Date.now()
         },
-        Fh = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const xh of Fh) xh.addEventListener("resize", gh);
-      window.addEventListener("orientationchange", gh);
-      const sh = Date.now(),
-        qh = sh + bh + Kh,
-        zh = () => {
-          const bh = Nh + Xh - Date.now();
-          bh > 0 && Date.now() < qh ? ch = setTimeout(zh, Math.min(bh, qh - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-sh)/1e3}s, letting it take clicks`), wh("bound"), hh(!1))
+        wm = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const am of wm) am.addEventListener("resize", Nm);
+      window.addEventListener("orientationchange", Nm);
+      const Im = Date.now(),
+        Em = Im + xm + Pm,
+        Bm = () => {
+          const xm = Um + um - Date.now();
+          xm > 0 && Date.now() < Em ? pm = setTimeout(Bm, Math.min(xm, Em - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-Im)/1e3}s, letting it take clicks`), Jm("bound"), mm(!1))
         };
-      let ch = setTimeout(zh, bh);
-      const Dh = setTimeout((() => {
-        Ch("ended")
-      }), Math.max(bh, Bh));
+      let pm = setTimeout(Bm, xm);
+      const lm = setTimeout((() => {
+        Zm("ended")
+      }), Math.max(xm, Qm));
       return () => {
-        Ch("ended")
+        Zm("ended")
       }
     }
   },
-  8155: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh,
-      h: () => kh,
-      l: () => xh
+  8298: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => gm,
+      d: () => Om,
+      h: () => am
     });
-    const xh = .05,
-      Vh = .25;
+    const am = .05,
+      Xm = .25;
 
-    function kh(hh, bh) {
-      const Bh = Number.parseFloat(bh.getComputedStyle(hh).opacity);
-      return Number.isNaN(Bh) ? 1 : Bh
+    function Om(mm, xm) {
+      const Qm = Number.parseFloat(xm.getComputedStyle(mm).opacity);
+      return Number.isNaN(Qm) ? 1 : Qm
     }
 
-    function Oh(hh, bh, Bh) {
-      let xh = 1,
-        Vh = hh;
-      for (; null !== Vh;) xh *= kh(Vh, Bh), Vh = Vh === bh ? null : Vh.parentElement;
-      return xh
+    function nm(mm, xm, Qm) {
+      let am = 1,
+        Xm = mm;
+      for (; null !== Xm;) am *= Om(Xm, Qm), Xm = Xm === xm ? null : Xm.parentElement;
+      return am
     }
 
-    function vh(hh) {
-      const bh = hh.ownerDocument.defaultView;
-      if (null === bh) return !1;
-      const Bh = bh.innerWidth * bh.innerHeight * Vh;
-      for (const Vh of hh.querySelectorAll("iframe")) {
-        var kh;
-        if (!(Vh.clientWidth * Vh.clientHeight < Bh || !1 === (null === (kh = Vh.checkVisibility) || void 0 === kh ? void 0 : kh.call(Vh, {
+    function gm(mm) {
+      const xm = mm.ownerDocument.defaultView;
+      if (null === xm) return !1;
+      const Qm = xm.innerWidth * xm.innerHeight * Xm;
+      for (const Xm of mm.querySelectorAll("iframe")) {
+        var Om;
+        if (!(Xm.clientWidth * Xm.clientHeight < Qm || !1 === (null === (Om = Xm.checkVisibility) || void 0 === Om ? void 0 : Om.call(Xm, {
             visibilityProperty: !0
-          }))) && Oh(Vh, hh, bh) >= xh) return !0
+          }))) && nm(Xm, mm, xm) >= am) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

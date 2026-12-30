@@ -1,146 +1,191 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  42568: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      getPlayerAchievementsRequest: () => lh,
-      invalidatePlayerAchievements: () => th,
-      prefetchPlayerAchievements: () => Ch,
-      usePlayerAchievements: () => ih
+  42416: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Vm
     });
-    var xh = Bh(52),
-      Vh = Bh(2185),
-      kh = Bh.n(Vh),
-      Oh = Bh(395),
-      vh = Bh(419),
-      Zh = Bh(2419),
-      Rh = Bh(1965),
-      nh = Bh(2198),
-      oh = Bh(2192),
-      Wh = Bh(1388);
-    const Th = new(kh())({
-        ttl: 6e4,
-        max: 100
-      }),
-      Hh = new Set;
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(42432),
+      gm = Qm(5261),
+      Ym = Qm(42423),
+      cm = Qm(1835),
+      Km = Qm(1375);
+    const ym = new Map;
+    const em = 128;
+    let Fm = 0;
 
-    function th() {
-      Th.clear();
-      for (const hh of Hh) hh()
-    }
-
-    function fh(hh) {
-      var bh, Bh, xh;
-      return `${null!==(bh=hh.playerUrlId)&&void 0!==bh?bh:""}|${null!==(Bh=hh.playerLowerCaseName)&&void 0!==Bh?Bh:""}|${null!==(xh=hh.achScope)&&void 0!==xh?xh:""}|${!0===hh.achAll}`
-    }
-    const Xh = new Set([420, 435]),
-      Kh = new WeakSet;
-    const mh = 1500;
-
-    function wh(hh, bh) {
-      const Bh = fh(bh),
-        xh = Th.get(Bh);
-      if ((null === xh || void 0 === xh ? void 0 : xh.userContext) === hh) return xh.response;
-      const Vh = async function(hh, bh) {
-        try {
-          return await hh()
-        } catch (xh) {
-          var Bh;
-          if (!(xh instanceof Oh.d) || 429 !== xh.httpCode) throw xh;
-          if (await (0, vh.P)((0, nh.g)(Math.max(mh, null !== (Bh = xh.retryAfterMs) && void 0 !== Bh ? Bh : 0))), !bh()) throw Kh.add(xh), xh;
-          return hh()
-        }
-      }((() => Rh.c.makeSocialApiRequest("/social/get-player-achievements", hh, bh)), (() => {
-        var hh;
-        return (null === (hh = Th.get(Bh)) || void 0 === hh ? void 0 : hh.response) === Vh
-      })).then((hh => function(hh) {
-        var bh, Bh;
-        return null === hh.achView ? hh : {
-          ...hh,
-          achReleasedScopes: null !== (bh = hh.achReleasedScopes) && void 0 !== bh ? bh : [],
-          achOwnAll: null !== (Bh = hh.achOwnAll) && void 0 !== Bh ? Bh : null
-        }
-      }(hh)));
-      return Th.set(Bh, {
-        userContext: hh,
-        response: Vh
-      }), Vh.catch((hh => {
-        var bh;
-        ! function(hh) {
-          hh instanceof Oh.d && Xh.has(hh.httpCode) || hh instanceof Error && Kh.has(hh) || (0, Zh.reportClientError)("uncaught", hh, `achievements_${(0,oh.g)(hh)}`)
-        }(hh), (null === (bh = Th.get(Bh)) || void 0 === bh ? void 0 : bh.response) === Vh && Th.delete(Bh)
-      })), Vh
-    }
-
-    function lh(hh) {
-      return hh.urlId ? {
-        playerUrlId: hh.urlId
-      } : {
-        playerLowerCaseName: hh.name.toLowerCase()
-      }
-    }
-
-    function Ch(hh, bh) {
-      wh(hh, lh(bh))
-    }
-
-    function ih(hh) {
-      const {
-        userContext: bh,
-        isUserContextUpdating: Bh
-      } = (0, Wh.e)(), Vh = null === hh || void 0 === hh ? void 0 : hh.playerUrlId, kh = null === hh || void 0 === hh ? void 0 : hh.playerLowerCaseName, Oh = null === hh || void 0 === hh ? void 0 : hh.achScope, vh = null === hh || void 0 === hh ? void 0 : hh.achAll, Zh = hh && fh(hh), [Rh, nh] = (0, xh.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [oh, Th] = (0, xh.useState)(0);
-      return (0, xh.useEffect)((() => {
-        const hh = () => {
-          Th((hh => hh + 1))
-        };
-        return Hh.add(hh), () => {
-          Hh.delete(hh)
-        }
-      }), []), (0, xh.useEffect)((() => {
-        if (null === Zh || Bh) return;
-        let hh = !0;
-        return nh((hh => hh.key === Zh && hh.userContext === bh && "loaded" === hh.state.status ? hh : {
-          key: Zh,
-          userContext: bh,
-          state: {
-            status: "loading"
+    function bm(mm) {
+      let {
+        src: xm,
+        silhouette: Qm
+      } = mm;
+      const [Xm] = (0, am.useState)((() => Fm++)), [Om, nm] = (0, am.useState)(!1);
+      if (Om) return null;
+      const gm = `AchievementArtOutline${Xm}${Qm?"Silhouette":""}`;
+      return (0, Km.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, Km.jsxs)("filter", {
+          id: gm,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, Km.jsx)("feComponentTransfer", {
+            in: Qm ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, Km.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, Km.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), Qm ? (0, Km.jsxs)(Km.Fragment, {
+            children: [(0, Km.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, Km.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, Km.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, Km.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, Km.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, gm), (0, Km.jsx)("image", {
+          href: xm,
+          width: em,
+          height: em,
+          filter: `url(#${gm})`,
+          onError: () => {
+            nm(!0)
           }
-        })), wh(bh, {
-          playerUrlId: Vh,
-          playerLowerCaseName: kh,
-          achScope: Oh,
-          achAll: vh
-        }).then((Bh => {
-          hh && nh({
-            key: Zh,
-            userContext: bh,
-            state: {
-              status: "loaded",
-              response: Bh
+        })]
+      })
+    }
+    const Vm = (0, am.memo)((function(mm) {
+      let {
+        scope: xm,
+        id: Qm,
+        locked: Xm,
+        hidden: em = !1,
+        lockBadge: Fm = !0,
+        className: Vm
+      } = mm;
+      const Dm = function(mm) {
+          var xm;
+          const [Qm, Xm] = (0, am.useState)(null);
+          return (0, am.useEffect)((() => {
+            if (null === mm || ym.has(mm) || !(0, Ym.b)(mm)) return;
+            let xm = !0;
+            return (0, Ym.c)(mm).then((Qm => {
+              null !== Qm && (ym.set(mm, Qm), xm && Xm({
+                scope: mm,
+                art: Qm
+              }))
+            })), () => {
+              xm = !1
             }
+          }), [mm]), null === mm ? null : (null === Qm || void 0 === Qm ? void 0 : Qm.scope) === mm ? Qm.art : null !== (xm = ym.get(mm)) && void 0 !== xm ? xm : null
+        }(em ? null : xm),
+        um = Dm && Object.hasOwn(Dm, Qm) ? Dm[Qm] : null,
+        Pm = em ? null : function(mm, xm) {
+          var Qm, am;
+          return null !== (Qm = null === (am = nm.f.getDefinition((0, gm.h)(mm, xm))) || void 0 === am ? void 0 : am.category) && void 0 !== Qm ? Qm : null
+        }(xm, Qm);
+      return (0, Km.jsxs)("span", {
+        className: Om()("AchievementIcon", Pm && `AchievementTile-${Pm}`, Vm, {
+          AchievementIconLocked: Xm
+        }),
+        "aria-hidden": "true",
+        children: [(0, Km.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [em && (0, Km.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== um && (0, Km.jsx)(bm, {
+            src: um,
+            silhouette: Xm
+          }, um)]
+        }), Xm && Fm && (0, Km.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, Km.jsx)(cm.d, {
+            name: "lock"
           })
-        })).catch((Bh => {
-          console.error("Failed to load player achievements", Bh), hh && nh({
-            key: Zh,
-            userContext: bh,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          hh = !1
-        }
-      }), [Zh, Bh, bh, oh]), Rh.key === Zh ? Rh.state : {
-        status: "loading"
-      }
+        })]
+      })
+    }))
+  },
+  42423: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Om,
+      c: () => nm
+    });
+    var am = Qm(5268);
+    const Xm = new Map([
+      [am._, () => Qm.e(360).then((() => Qm(54682))).then((mm => mm.default))]
+    ]);
+
+    function Om(mm) {
+      return Xm.has(mm)
+    }
+    async function nm(mm) {
+      const xm = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm).get(mm);
+      return xm ? xm().catch((xm => (console.error(`Failed to load achievement art for ${mm}`, xm), null))) : null
+    }
+  },
+  55884: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      FriendsFeedAchievementIcon: () => ym,
+      getFriendsFeedAchievementDescription: () => cm,
+      getFriendsFeedAchievementTitle: () => Ym,
+      hasFriendsFeedAchievementIcon: () => Km
+    });
+    var am = Qm(42432),
+      Xm = Qm(5261),
+      Om = Qm(42416),
+      nm = Qm(42423),
+      gm = Qm(1375);
+
+    function Ym(mm) {
+      var xm, Qm;
+      return null !== (xm = null === (Qm = am.f.getDefinition(mm)) || void 0 === Qm ? void 0 : Qm.title) && void 0 !== xm ? xm : null
+    }
+
+    function cm(mm) {
+      var xm, Qm;
+      return null !== (xm = null === (Qm = am.f.getDefinition(mm)) || void 0 === Qm ? void 0 : Qm.description) && void 0 !== xm ? xm : null
+    }
+
+    function Km(mm) {
+      const xm = (0, Xm.m)(mm);
+      return null !== xm && void 0 !== am.f.getDefinition(mm) && (0, nm.b)(xm.scope)
+    }
+
+    function ym(mm) {
+      let {
+        achievementKey: xm
+      } = mm;
+      const Qm = (0, Xm.m)(xm);
+      return Qm && am.f.getDefinition(xm) ? (0, gm.jsx)(Om.e, {
+        scope: Qm.scope,
+        id: Qm.name,
+        locked: !1
+      }) : null
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

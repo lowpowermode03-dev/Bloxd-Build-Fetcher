@@ -1,41 +1,41 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  56100: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      createWorldgenWorker: () => nh,
-      prefetchWorldgenWorker: () => vh,
-      stopWorldgenWorkerPrefetch: () => Zh,
-      worldgenWorkerReady: () => Oh,
-      worldgenWorkerScriptUrl: () => Rh
+  55956: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      createWorldgenWorker: () => Km,
+      prefetchWorldgenWorker: () => gm,
+      stopWorldgenWorkerPrefetch: () => Ym,
+      worldgenWorkerReady: () => nm,
+      worldgenWorkerScriptUrl: () => cm
     });
-    const xh = new(Bh(42054).b)(new URL(Bh.p + Bh.u(98), Bh.b), {
+    const am = new(Qm(41985).b)(new URL(Qm.p + Qm.u(98), Qm.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let Vh = !1,
-      kh = !1;
+    let Xm = !1,
+      Om = !1;
 
-    function Oh() {
-      return Vh = !0, xh.ready()
+    function nm() {
+      return Xm = !0, am.ready()
     }
 
-    function vh() {
-      xh.ready()
+    function gm() {
+      am.ready()
     }
 
-    function Zh() {
-      Vh || kh || (kh = !0, xh.cancel())
+    function Ym() {
+      Xm || Om || (Om = !0, am.cancel())
     }
 
-    function Rh() {
-      return xh.href
+    function cm() {
+      return am.href
     }
 
-    function nh() {
-      return xh.start()
+    function Km() {
+      return am.start()
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

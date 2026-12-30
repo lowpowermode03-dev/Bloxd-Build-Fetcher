@@ -1,11 +1,11 @@
 export const id = 25;
 export const ids = [25];
 export const modules = {
-  66529: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => xh
+  66305: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => am
     });
-    const xh = () => ({
+    const am = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

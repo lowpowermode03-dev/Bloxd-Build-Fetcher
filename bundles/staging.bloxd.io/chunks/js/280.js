@@ -1,1311 +1,559 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  40217: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => pm,
-      f: () => Mm,
-      h: () => sm
+  42496: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      isMoreOptionsInFooter: () => lm,
+      isOnboardingShort: () => Mm,
+      showOnboardingPopup: () => im
     });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(2068),
-      Dm = Um(436),
-      Bm = Um(4859),
-      Pm = Um(1471),
-      Lm = Um(2803),
-      Fm = Um(1946),
-      hm = Um(2923),
-      bm = Um(4052),
-      am = Um(4119),
-      km = Um(5383),
-      Rm = Um(4771),
-      lm = Um(5610),
-      Im = Um(6038),
-      Nm = Um(1361);
-
-    function sm(mm, Hm) {
-      (0, Lm.usePurchasesAllowed)(), (0, lm.i)();
-      const Um = Hm && (0, Am.h)(Dm.d.id, Date.now());
-      return (0, Rm.m)() && (!mm || Um)
-    }
-
-    function pm(mm) {
-      let {
-        waitingCount: Hm,
-        hasHyperRank: Um,
-        accruing: dm
-      } = mm;
-      const {
-        t: Lm
-      } = (0, Pm.I)(), bm = sm(Um, dm), Rm = dm && (0, Am.h)(Dm.d.id, Date.now()), lm = (0, Im.d)(bm && Rm);
-      if (!bm) return null;
-      const pm = () => {
-          (0, km.b)({
-            productId: Bm.f.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        Km = xm()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: lm
-        });
-      return Um ? (0, Nm.jsxs)("div", {
-        className: Km,
-        children: [(0, Nm.jsxs)(Fm.o, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: pm,
-          children: [am.e, " ", Lm("homePage:giftHyperRank")]
-        }), lm && (0, Nm.jsx)(Im.c, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, Nm.jsxs)("div", {
-        className: Km,
-        children: [Hm > 0 && (0, Nm.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === Hm ? Lm("seasonPass:hyperRewardWaiting") : Lm("seasonPass:hyperRewardsWaiting", {
-            count: Hm
-          })
-        }), (0, Nm.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, Nm.jsxs)(Fm.o, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              Mm("seasonPass")
-            },
-            children: [(0, Nm.jsx)(hm.b, {}), " ", Lm("homePage:getHyperRank")]
-          }), Hm > 0 && (0, Nm.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: Hm
-          })]
-        }), Rm && (0, Nm.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, Nm.jsxs)(Fm.X, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: Lm("homePage:giftHyperRank"),
-            onClick: pm,
-            children: [am.e, lm ? (0, Nm.jsxs)(Nm.Fragment, {
-              children: [(0, Nm.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", Lm("homePage:giftHyperRank")]
-              }), (0, Nm.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", Lm("general:gift")]
-              })]
-            }) : (0, Nm.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", Lm("general:gift")]
-            })]
-          }), lm && (0, Nm.jsx)(Im.c, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
-      })
-    }
-
-    function Mm(mm) {
-      (0, Am.h)(Dm.d.id, Date.now()) ? (0, km.b)({
-        productId: Bm.f.id,
-        start: "me",
-        source: mm
-      }) : (0, bm.r)({
-        mode: "self",
-        source: mm,
-        openItem: "superRank"
-      })
-    }
-  },
-  40207: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => RH,
-      f: () => FH,
-      i: () => LH,
-      k: () => PH
-    });
-    var dm = Um(50),
-      xm = Um(1319),
-      Am = Um.n(xm),
-      Dm = Um(5261),
-      Bm = Um(3784),
-      Pm = Um(451);
-    var Lm = Um(1471),
-      Fm = Um(1814),
-      hm = Um(5846),
-      bm = Um(5226),
-      am = Um(5218),
-      km = Um(5891),
-      Rm = Um(1844),
-      lm = Um(1585),
-      Im = Um(3772),
-      Nm = Um(5635),
-      sm = Um(1376),
-      pm = Um(5648),
-      Mm = Um(2923);
-    const Km = {
-      "Tier 1": 1,
-      "Tier 2": 2,
-      "Tier 3": 3,
-      "Tier 4": 4,
-      "Tier 5": 5
-    };
-    var Qm = Um(40021);
-    const qm = 10,
-      cm = 20,
-      Xm = 45,
-      tm = 60,
-      jm = 80,
-      Zm = {
-        common: [{
-          item: "Cooked Porkchop",
-          amount: 32
-        }, {
-          item: "Steak",
-          amount: 32
-        }, {
-          item: "Block of Coal",
-          amount: 8
-        }, {
-          item: "Iron Bar",
-          amount: 8
-        }, {
-          item: "Block of Iron",
-          amount: 1
-        }, {
-          item: "Firecracker",
-          amount: 16
-        }, {
-          item: "Aura XP Orb",
-          amount: 8
-        }, {
-          item: "Iron Helmet",
-          amount: 1
-        }, {
-          item: "Iron Chestplate",
-          amount: 1
-        }, {
-          item: "Iron Leggings",
-          amount: 1
-        }, {
-          item: "Iron Boots",
-          amount: 1
-        }, {
-          item: "Iron Gauntlets",
-          amount: 1
-        }, {
-          item: "Spiked Boots",
-          amount: 1
-        }, {
-          item: "Iron Pickaxe",
-          amount: 1
-        }, {
-          item: "Iron Axe",
-          amount: 1
-        }, {
-          item: "Iron Spade",
-          amount: 1
-        }, {
-          item: "Iron Sword",
-          amount: 1
-        }, {
-          item: "Iron Hoe",
-          amount: 1
-        }, {
-          item: "Iron Spikes",
-          amount: 4
-        }, {
-          item: "Iron Bow",
-          amount: 1
-        }, {
-          item: "Iron Crossbow",
-          amount: 1
-        }, {
-          item: "Iron Enchanting Table",
-          amount: 1
-        }, {
-          item: "Iron Hang Glider",
-          amount: 1
-        }, {
-          item: "Iron Helmet",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Chestplate",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Leggings",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Boots",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Gauntlets",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Spiked Boots",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Pickaxe",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Axe",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Spade",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Sword",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Hoe",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Bow",
-          amount: 1,
-          enchantAtLevel: qm
-        }, {
-          item: "Iron Crossbow",
-          amount: 1,
-          enchantAtLevel: qm
-        }],
-        uncommon: [{
-          item: "Iron Spear",
-          amount: 1
-        }, {
-          item: "Iron Dagger",
-          amount: 1
-        }, {
-          item: "Iron Club",
-          amount: 1
-        }, {
-          item: "Iron Whip",
-          amount: 1
-        }, {
-          item: "Iron Boomerang",
-          amount: 1
-        }, {
-          item: "Gold Helmet",
-          amount: 1
-        }, {
-          item: "Gold Chestplate",
-          amount: 1
-        }, {
-          item: "Gold Leggings",
-          amount: 1
-        }, {
-          item: "Gold Boots",
-          amount: 1
-        }, {
-          item: "Gold Gauntlets",
-          amount: 1
-        }, {
-          item: "Gold Pickaxe",
-          amount: 1
-        }, {
-          item: "Gold Axe",
-          amount: 1
-        }, {
-          item: "Gold Spade",
-          amount: 1
-        }, {
-          item: "Gold Sword",
-          amount: 1
-        }, {
-          item: "Gold Hoe",
-          amount: 1
-        }, {
-          item: "Gold Spikes",
-          amount: 4
-        }, {
-          item: "Gold Bow",
-          amount: 1
-        }, {
-          item: "Gold Crossbow",
-          amount: 1
-        }, {
-          item: "Gold Enchanting Table",
-          amount: 1
-        }, {
-          item: "Gold Hang Glider",
-          amount: 1
-        }, {
-          item: "Gold Bar",
-          amount: 8
-        }, {
-          item: "Block of Gold",
-          amount: 1
-        }, {
-          item: "Aura XP Orb",
-          amount: 16
-        }, {
-          item: "Gold Watermelon Slice",
-          amount: 16
-        }, {
-          item: "Gold Melon Slice",
-          amount: 16
-        }, {
-          item: "Gold Helmet",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Chestplate",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Leggings",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Boots",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Gauntlets",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Pickaxe",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Axe",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Spade",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Sword",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Hoe",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Bow",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Gold Crossbow",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Iron Spear",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Iron Dagger",
-          amount: 1,
-          enchantAtLevel: cm
-        }, {
-          item: "Iron Whip",
-          amount: 1,
-          enchantAtLevel: cm
-        }],
-        rare: [{
-          item: "Gold Spear",
-          amount: 1
-        }, {
-          item: "Gold Dagger",
-          amount: 1
-        }, {
-          item: "Gold Mace",
-          amount: 1
-        }, {
-          item: "Gold Club",
-          amount: 1
-        }, {
-          item: "Gold Whip",
-          amount: 1
-        }, {
-          item: "Gold Boomerang",
-          amount: 1
-        }, {
-          item: "Diamond Helmet",
-          amount: 1
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1
-        }, {
-          item: "Diamond Leggings",
-          amount: 1
-        }, {
-          item: "Diamond Boots",
-          amount: 1
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1
-        }, {
-          item: "Diamond Axe",
-          amount: 1
-        }, {
-          item: "Diamond Spade",
-          amount: 1
-        }, {
-          item: "Diamond Sword",
-          amount: 1
-        }, {
-          item: "Diamond Hoe",
-          amount: 1
-        }, {
-          item: "Diamond Spikes",
-          amount: 4
-        }, {
-          item: "Diamond Bow",
-          amount: 1
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1
-        }, {
-          item: "Diamond Enchanting Table",
-          amount: 1
-        }, {
-          item: "Diamond Hang Glider",
-          amount: 1
-        }, {
-          item: "Diamond",
-          amount: 8
-        }, {
-          item: "Block of Diamond",
-          amount: 1
-        }, {
-          item: "Aura XP Orb",
-          amount: 32
-        }, {
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Axe",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Spade",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Sword",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Hoe",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Bow",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Gold Spear",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Gold Dagger",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Gold Mace",
-          amount: 1,
-          enchantAtLevel: Xm
-        }, {
-          item: "Gold Whip",
-          amount: 1,
-          enchantAtLevel: Xm
-        }],
-        epic: [{
-          item: "Diamond Spear",
-          amount: 1
-        }, {
-          item: "Diamond Dagger",
-          amount: 1
-        }, {
-          item: "Diamond Club",
-          amount: 1
-        }, {
-          item: "Diamond Mace",
-          amount: 1
-        }, {
-          item: "Diamond Whip",
-          amount: 1
-        }, {
-          item: "Diamond Boomerang",
-          amount: 1
-        }, {
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Axe",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Spade",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Sword",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Hoe",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Bow",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Spear",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Dagger",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Mace",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Diamond Whip",
-          amount: 1,
-          enchantAtLevel: tm
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1
-        }, {
-          item: "Moonstone Axe",
-          amount: 1
-        }, {
-          item: "Iron Watermelon",
-          amount: 1
-        }],
-        legendary: [{
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1
-        }, {
-          item: "Moonstone Axe",
-          amount: 1
-        }, {
-          item: "Moonstone Spear",
-          amount: 1
-        }, {
-          item: "Moonstone Dagger",
-          amount: 1
-        }, {
-          item: "Moonstone Boomerang",
-          amount: 1
-        }, {
-          item: "Moonstone Club",
-          amount: 1
-        }, {
-          item: "Moonstone Mace",
-          amount: 1
-        }, {
-          item: "Moonstone Whip",
-          amount: 1
-        }, {
-          item: "Knight Sword",
-          amount: 1
-        }, {
-          item: "Moonstone",
-          amount: 8
-        }, {
-          item: "Block of Moonstone",
-          amount: 1
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Axe",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Spear",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Dagger",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Mace",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Moonstone Whip",
-          amount: 1,
-          enchantAtLevel: jm
-        }, {
-          item: "Knight Sword",
-          amount: 1,
-          enchantAtLevel: jm
-        }]
-      };
-
-    function Cm(mm) {
-      const Hm = Zm[mm];
-      return Hm.map((mm => ({
-        loot: mm,
-        probability: 1 / Hm.length
-      })))
-    }
-    var nm = Um(5667),
-      om = Um(1511),
-      zm = Um(7834),
-      Jm = Um(3097),
-      um = Um(1361);
-    const Tm = new Intl.NumberFormat(om.d.ENGLISH, {
-      style: "percent",
-      maximumFractionDigits: 1
-    });
-
-    function em(mm) {
-      return mm > 0 && mm < .001 ? `<${Tm.format(.001)}` : Tm.format(mm)
-    }
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(1469),
+      gm = Qm(1546),
+      Ym = Qm(1805),
+      cm = Qm(1934),
+      Km = Qm(1577),
+      ym = Qm(1136),
+      em = Qm(7385),
+      Fm = Qm(2059),
+      bm = Qm(135),
+      Vm = Qm(2052),
+      Dm = Qm(3765),
+      um = Qm(1397),
+      Pm = Qm(39441),
+      tm = Qm(3758),
+      Jm = Qm(3112),
+      Am = Qm(1394),
+      Zm = Qm(1835),
+      km = Qm(1375);
+    const om = "OnboardingMorePanel";
 
     function Sm(mm) {
       let {
-        open: Hm,
-        onToggle: Um
+        open: xm,
+        onToggle: Qm
       } = mm;
       const {
-        t: dm
-      } = (0, Lm.I)();
-      return (0, um.jsx)(Jm.b, {
-        className: "ItemOddsToggle",
-        onClick: Um,
-        children: dm(Hm ? "itemOdds:hideOdds" : "itemOdds:seeOdds")
+        t: am
+      } = (0, nm.A)();
+      return (0, km.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": xm,
+        "aria-controls": xm ? om : void 0,
+        onClick: () => {
+          xm || (0, em.e)("more"), Qm()
+        },
+        children: [am("homePage:onboardingMoreOptions"), (0, km.jsx)(Zm.d, {
+          name: xm ? "caret-up" : "caret-down"
+        })]
       })
     }
-    const rm = (0, dm.memo)((function(mm) {
-      let {
-        note: Hm,
-        groups: Um
-      } = mm;
-      const {
-        t: dm
-      } = (0, Lm.I)(), xm = (0, zm.e)();
-      return (0, um.jsxs)("div", {
-        className: "ItemOdds",
-        role: "region",
-        "aria-label": dm("itemOdds:title"),
-        tabIndex: 0,
-        children: [(0, um.jsx)("p", {
-          className: "ItemOddsNote",
-          children: Hm
-        }), (xm ? Um : Um.slice(0, 1)).map((mm => (0, um.jsxs)("section", {
-          children: [(0, um.jsx)("h3", {
-            className: "ItemOddsRarity",
-            children: (0, um.jsx)(nm.e, {
-              tier: mm.rarity
-            })
-          }), void 0 !== mm.note && (0, um.jsx)("p", {
-            className: "ItemOddsNote",
-            children: mm.note
-          }), (0, um.jsx)("ul", {
-            className: "ItemOddsItems",
-            children: mm.items.map(((mm, Hm) => {
-              let {
-                name: Um,
-                probability: dm
-              } = mm;
-              return (0, um.jsxs)("li", {
-                children: [(0, um.jsx)("span", {
-                  children: Um
-                }), (0, um.jsx)("span", {
-                  className: "ItemOddsChance",
-                  children: em(dm)
-                })]
-              }, Hm)
-            }))
-          })]
-        }, mm.rarity)))]
-      })
+    const Tm = Object.entries(Fm.d).filter((mm => {
+      let [, xm] = mm;
+      return "default" === xm.cosmeticPack
     }));
 
-    function gm(mm) {
-      let {
-        tickets: Hm,
-        oddsOpen: Um,
-        onToggleOdds: dm
-      } = mm;
-      return (0, um.jsxs)("div", {
-        className: "SeasonPassLotteryTickets",
-        children: [(0, um.jsx)("div", {
-          className: "SeasonPassLotteryTicketCounts",
-          children: Hm.map((mm => {
-            let [Hm, Um] = mm;
-            return (0, um.jsxs)("span", {
-              className: "SeasonPassLotteryTicketCount SmallTextBold",
-              children: [Um, " ", (0, um.jsx)(nm.e, {
-                tier: Hm
-              })]
-            }, Hm)
-          }))
-        }), (0, um.jsx)(Sm, {
-          open: Um,
-          onToggle: dm
-        })]
-      })
-    }
-
-    function ym(mm) {
-      let {
-        tickets: Hm
-      } = mm;
-      const {
-        t: Um
-      } = (0, Lm.I)(), xm = (0, dm.useMemo)((() => Hm.map((mm => {
-        let [Hm] = mm;
-        const dm = function(mm) {
-          const {
-            enchantAtLevel: Hm
-          } = Zm[mm].find((mm => void 0 !== mm.enchantAtLevel));
-          return (0, Qm.j)(Hm).flatMap((mm => {
-            let {
-              item: Hm,
-              weight: Um
-            } = mm;
-            return Um > 0 ? [{
-              levels: Km[Hm],
-              probability: Um
-            }] : []
-          }))
-        }(Hm).map((mm => {
-          let {
-            levels: Hm,
-            probability: Um
-          } = mm;
-          return `${Hm}\xa0(${em(Um)})`
-        }));
+    function rm(mm) {
+      return Vm.e.default.colourGroups[mm].colours.map(((mm, xm) => {
+        let {
+          rbg: Qm,
+          order: am
+        } = mm;
         return {
-          rarity: Hm,
-          note: Um("seasonPassCurrencies:smpLotteryEnchantmentOdds", {
-            odds: dm.join(", ")
-          }),
-          items: Cm(Hm).map((mm => {
-            let {
-              loot: {
-                item: Hm,
-                amount: dm,
-                enchantAtLevel: xm
-              },
-              probability: Am
-            } = mm;
-            const Dm = void 0 === xm ? Hm : Um("seasonPassCurrencies:smpLotteryEnchantedItem", {
-              item: Hm
-            });
-            return {
-              name: 1 === dm ? Dm : Um("seasonPassCurrencies:smpLotteryItemAmount", {
-                item: Dm,
-                amount: dm
-              }),
-              probability: Am
-            }
-          }))
+          rbg: Qm,
+          order: am,
+          index: xm
         }
-      }))), [Hm, Um]);
-      return (0, um.jsx)(rm, {
-        note: Um("seasonPassCurrencies:smpLotteryOddsNote"),
-        groups: xm
-      })
+      })).sort(((mm, xm) => mm.order - xm.order))
     }
-    var Em = Um(5878),
-      Vm = Um(2803),
-      Wm = Um(2202),
-      Om = Um(4911),
-      fm = Um(1946),
-      Gm = Um(7291),
-      wm = Um(39739),
-      Ym = Um(5273),
-      im = Um(4741);
+    const dm = rm("eyes"),
+      sm = rm("skin");
 
-    function mH(mm) {
-      let {
-        reward: Hm
-      } = mm;
-      const {
-        t: Um
-      } = (0, Lm.I)(), {
-        userContext: dm
-      } = (0, sm.e)(), xm = (0, im.e)(), Am = dm.getOwnedCosmeticPacks(), Dm = (0, hm.z)(Hm);
-      if ("cosmetic" !== Hm.kind || null === Hm.pack || !Am.includes(Hm.pack) || null === Dm) return null;
-      const Bm = function(mm, Hm, Um) {
-        if (0 === Object.keys(Um.cosmetics).length) return null === Um.emote ? null : (0, Ym.A)(mm).includes(Um.emote) ? [] : [
-          ["emote", (0, Ym.n)(mm, Um.emote)]
-        ];
-        return (0, Ym.w)(mm, Um.cosmetics, Hm)
-      }(dm, Am, Dm);
-      if (null === Bm) return null;
-      const Pm = 0 === Bm.length;
-      return (0, um.jsxs)(fm.d, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: Pm,
-        onClick: () => {
-          (0, wm.b)(dm, Bm), xm()
-        },
-        children: [Pm && (0, um.jsx)(Rm.d, {
-          name: "check"
-        }), Um(Pm ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
-    }
-    var HH = Um(40214),
-      UH = Um(40217),
-      dH = Um(5884);
-
-    function xH(mm) {
-      let {
-        reward: Hm,
-        rewardKey: Um,
-        tileState: xm,
-        claiming: Am,
-        hasHyperRank: Dm,
-        skipPrice: Bm,
-        confirmedSkipPrice: Pm,
-        boostChoice: Fm,
-        onClaim: hm,
-        closePreview: bm,
-        reopenPreview: am
-      } = mm;
-      const {
-        t: km,
-        selectedLanguage: lm
-      } = (0, Lm.I)(), Im = (0, Vm.usePurchasesAllowed)(), [Nm, sm] = (0, dm.useState)(!1), [pm, Km] = (0, dm.useState)(null), Qm = (0, dm.useRef)(!1), qm = (0, dm.useRef)(!0), cm = (0, dm.useRef)(Um);
-      cm.current = Um;
-      const {
-        tier: Xm
-      } = Um, tm = (0, dH.c)(Hm);
-      (0, dm.useEffect)((() => (qm.current = !0, () => {
-        qm.current = !1
-      })), []), (0, dm.useEffect)((() => {
-        null === Pm || Qm.current || (Qm.current = !0, sm(!0), (0, HH.h)(Xm, Pm).then((mm => {
-          qm.current ? (sm(!1), Km(mm)) : null !== mm && Wm.h.showMessage({
-            translationKey: mm
-          })
-        })))
-      }), [Pm, Xm]);
-      return (0, um.jsxs)(um.Fragment, {
-        children: [(0, um.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === xm && (0, um.jsx)(mH, {
-            reward: Hm
-          }), "claimable" === xm && (0, um.jsx)(fm.h, {
-            loading: Am,
-            padDefaultFocus: !0,
-            onClick: () => {
-              hm(Fm ? "use" : void 0)
-            },
-            children: km(Fm ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== Bm || Nm) && (0, um.jsx)(fm.h, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: Nm,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== Bm && (async mm => {
-                bm();
-                const Um = await (0, HH.e)(km, lm.code, Hm, Xm, mm);
-                am(Um ? mm : null)
-              })(Bm)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${Xm}:${Bm}`
-            },
-            children: (0, um.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [km("seasonPass:skipToTier", {
-                tier: Xm
-              }), (0, um.jsx)("span", {
-                children: "\xb7"
-              }), (0, um.jsx)(Om.d, {
-                amount: null !== Bm && void 0 !== Bm ? Bm : Pm
-              })]
-            })
-          }), !Dm && Im && (0, um.jsxs)(fm.o, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              bm(), (0, UH.f)(`seasonPassLocked:${tm}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: tm
-            },
-            children: [(0, um.jsx)(Mm.b, {}), " ", km("homePage:getHyperRank")]
-          })]
-        }), "claimable" === xm && Fm && (0, um.jsxs)(Jm.b, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: Am,
-          onClick: () => {
-            const mm = Um;
-            hm("save").then((Hm => {
-              const Um = cm.current;
-              Hm && qm.current && Um.tier === mm.tier && Um.track === mm.track && bm()
-            }))
-          },
-          children: [(0, um.jsx)(Gm.d, {}), km("seasonPass:saveForLater")]
-        }), null !== pm && (0, um.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, um.jsx)(Rm.d, {
-            name: "triangle-exclamation"
-          }), " ", km(pm)]
-        })]
-      })
-    }
-    var AH = Um(5265),
-      DH = Um(5576);
-    let BH = null;
-
-    function PH(mm, Hm) {
-      let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      LH((0, um.jsx)(bH, {
-        reward: mm,
-        rewardKey: Hm,
-        confirmedSkipPrice: Um
-      }))
+    function Gm(mm, xm) {
+      var Qm;
+      if (void 0 === xm || "default" !== (null === (Qm = (0, Dm.f)(mm, xm)) || void 0 === Qm ? void 0 : Qm.cosmeticPack)) return null;
+      const am = (0, Dm.d)(xm);
+      return am && [am[0], Number(am[1])]
     }
 
-    function LH(mm) {
-      const Hm = Fm.NotificationProvider.showCustomPopup({
-        body: mm
-      });
-      BH = Hm, Hm.getResult().finally((() => {
-        BH === Hm && (BH = null)
-      }))
+    function fm(mm, xm, Qm) {
+      return `${mm}_${xm}_${Qm}`
     }
-
-    function FH() {
-      var mm;
-      null === (mm = BH) || void 0 === mm || mm.tearDownNotification()
-    }
-    const hH = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function bH(mm) {
-      var Hm;
-      let {
-        reward: Um,
-        rewardKey: xm,
-        confirmedSkipPrice: Bm
-      } = mm;
-      const {
-        t: Pm,
-        selectedLanguage: Fm
-      } = (0, Lm.I)(), {
-        userContext: Im
-      } = (0, sm.e)(), pm = (0, am.k)("listen"), Km = "loaded" === pm.status ? pm.view : null, Qm = (0, hm.F)(Um), qm = (0, dm.useMemo)((() => null === Qm ? (0, hm.z)(Um) : null), [Um, Qm]), {
-        tier: cm,
-        track: Xm
-      } = xm, tm = null !== Km && cm === Km.config.tierCount, jm = null !== (Hm = null === Km || void 0 === Km ? void 0 : Km.tileState(xm)) && void 0 !== Hm ? Hm : null, Zm = (0, km.e)((0, hm.q)(Um)), Cm = (0, AH.x)(), nm = (0, dm.useMemo)((() => (0, hm.x)(Um)), [Um]), [om, zm] = (0, dm.useState)(!1), Jm = om ? nm : null, Tm = "superGemBonus" === Um.kind && "claimed" === jm ? Um.bundleSku : null, {
-        bonuses: em,
-        loading: Sm
-      } = (0, DH.c)(null !== Tm), rm = null === Tm ? void 0 : em.get(Tm), Vm = (null === rm || void 0 === rm ? void 0 : rm.track) === Xm ? "held" : jm;
-      return (0, um.jsxs)("div", {
-        className: Am()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${Xm}`, {
-          SeasonPassRewardPreviewFinal: tm,
-          SeasonPassRewardPreviewLottery: null !== nm
-        }),
-        children: [(0, um.jsx)(lm.b, {
-          children: (0, hm.m)(Um, Pm, Fm.code)
-        }), (0, um.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, um.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: Pm("seasonPass:previewTier", {
-              tier: cm
-            })
-          }), (0, um.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === Xm ? (0, um.jsx)(Mm.b, {}) : (0, um.jsx)(Rm.d, {
-              name: "star"
-            }), Pm("hyper" === Xm ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), tm && (0, um.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: Pm("seasonPass:finalReward")
-          })]
-        }), (0, um.jsxs)("div", {
-          className: Am()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== Zm.src
-          }),
-          style: null !== Zm.src ? {
-            "--previewGameArt": `url("${Zm.src}")`
-          } : void 0,
-          children: [null !== Qm && (0, um.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, um.jsx)(Nm.e, {
-              profileEffect: Qm,
-              name: Im.getPlayerName(),
-              cosmetics: Im.getPlayerCosmetics()
-            })
-          }), null !== qm && (0, um.jsx)(RH, {
-            outfit: qm
-          }), null !== Jm && (0, um.jsx)(ym, {
-            tickets: Jm
-          }), null === Qm && null === qm && null === Jm && (0, um.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, um.jsx)(Em.c, {
-              reward: Um
-            })
-          })]
-        }), null !== nm && (0, um.jsx)(gm, {
-          tickets: nm,
-          oddsOpen: om,
-          onToggleOdds: () => {
-            zm(!om)
-          }
-        }), null !== Km && null !== jm && "empty" !== jm && (0, um.jsxs)(um.Fragment, {
-          children: [!Sm && null !== Vm && "empty" !== Vm && (0, um.jsxs)("div", {
-            className: Am()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${Vm}`),
-            children: [(0, um.jsx)(Rm.d, {
-              name: hH[Vm]
-            }), aH(Pm, Km, xm, Vm, Um)]
-          }), (0, um.jsx)(xH, {
-            reward: Um,
-            rewardKey: xm,
-            tileState: jm,
-            claiming: "loaded" === pm.status && pm.claimingKeys.has((0, bm.r)(xm)),
-            hasHyperRank: Km.state.hasHyperRank,
-            skipPrice: (0, bm.o)(Km) && ("free" === Xm || Km.state.hasHyperRank) ? (0, Dm.g)(Km.config, Km.state.xp, cm) : null,
-            confirmedSkipPrice: Bm,
-            boostChoice: (0, bm.p)(Um, Km, Cm),
-            onClaim: mm => am.c.claim(xm, mm),
-            closePreview: FH,
-            reopenPreview: mm => {
-              PH(Um, xm, mm)
-            }
-          })]
-        })]
-      })
-    }
-
-    function aH(mm, Hm, Um, dm, xm) {
-      let {
-        tier: Am,
-        track: Dm
-      } = Um;
-      const Bm = "hyper" === Dm && !Hm.state.hasHyperRank;
-      switch (dm) {
-        case "held":
-          return "superGemBonus" === xm.kind ? mm("superGemBonuses:previewHeld", {
-            bonus: xm.bonusGems.toLocaleString()
-          }) : mm("seasonPass:claimed");
-        case "claimed":
-          return mm("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === xm.kind ? mm("superGemBonuses:previewClaimable") : mm("seasonPass:previewClaimable");
-        case "needsHyper":
-          return mm("seasonPass:previewNeedsHyper");
-        default:
-          return (0, bm.o)(Hm) ? mm(Bm ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: Am
-          }) : mm("seasonPass:seasonOver")
-      }
-    }
-
-    function kH(mm) {
-      return void 0 !== mm && !((Hm = mm).endsWith("_none") || Hm === Pm.i);
-      var Hm
-    }
-
-    function RH(mm) {
-      let {
-        outfit: Hm,
-        fallback: Um
-      } = mm;
-      const {
-        userContext: xm
-      } = (0, sm.e)(), Am = (0, dm.useRef)(null), {
-        previewEmote: Dm,
-        playEmote: Pm
-      } = (0, pm.g)(), [Lm, Fm] = (0, dm.useState)(!1), hm = Hm.emote, bm = kH(Hm.cosmetics.cape) || kH(Hm.cosmetics.back) ? Bm.c.showcase.yaw : null;
-      return Lm && void 0 !== Um ? Um : (0, um.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, um.jsx)(Im.e, {
-          ref: Am,
-          framing: "showcase",
-          forcedCosmetics: Hm.cosmetics,
-          turntableFromYaw: bm,
-          dL: Dm.id,
-          emotePlaySeq: Dm.seq,
-          onReady: () => {
-            var mm, Hm;
-            null === (mm = Am.current) || void 0 === mm || mm.resetCamera(), null === (Hm = Am.current) || void 0 === Hm || Hm.setAllCosmetics(xm.getPlayerCosmetics())
-          },
-          onDrawn: () => {
-            null !== hm && Pm(hm)
-          },
-          onSetupFailed: () => {
-            Fm(!0)
-          }
-        })
-      })
-    }
-  },
-  40214: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => bm,
-      h: () => am
-    });
-    Um(6044);
-    var dm = Um(50),
-      xm = Um(1972),
-      Am = Um(5352),
-      Dm = Um(5846),
-      Bm = Um(5218),
-      Pm = Um(5423),
-      Lm = Um(5878),
-      Fm = Um(1361);
 
     function hm(mm) {
       let {
-        cancel: Hm
+        label: xm,
+        colours: Qm,
+        picked: am,
+        onPick: Xm
       } = mm;
-      const Um = null === (0, Bm.e)();
-      return (0, dm.useEffect)((() => {
-        Um && Hm()
-      }), [Um]), null
+      const {
+        t: gm
+      } = (0, nm.A)();
+      return (0, km.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, km.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: xm
+        }), (0, km.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": xm,
+          children: Qm.map(((mm, xm) => {
+            let {
+              rbg: Qm,
+              index: nm
+            } = mm;
+            return (0, km.jsx)("button", {
+              type: "button",
+              className: Om()("OnboardingSwatch", {
+                OnboardingSwatchSelected: nm === am
+              }),
+              style: {
+                backgroundColor: `rgb(${Qm.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": nm === am,
+              "aria-label": gm("homePage:onboardingColour", {
+                number: xm + 1
+              }),
+              onClick: () => {
+                Xm(nm)
+              }
+            }, nm)
+          }))
+        })]
+      })
     }
 
-    function bm(mm, Hm, Um, dm, xm) {
-      return (0, Pm.j)(mm("seasonPass:skipTitle"), (xm => (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, Fm.jsx)(Lm.c, {
-            reward: Um
-          })
-        }), (0, Fm.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, Fm.jsx)("b", {
-            children: mm("seasonPass:skipCardTitle", {
-              tier: dm
+    function Um(mm) {
+      let {
+        moreOptions: xm,
+        onToggleMoreOptions: Qm,
+        moreOptionsBelowPresets: Xm
+      } = mm;
+      const {
+        t: gm
+      } = (0, nm.A)(), {
+        userContext: Ym,
+        isUserContextUpdating: cm
+      } = (0, Am.d)(), [, Km] = (0, am.useReducer)((mm => mm + 1), 0), ym = (0, am.useRef)({}), Fm = (0, am.useRef)(null), Vm = (0, am.useRef)({}), Dm = (0, Jm.d)(), Zm = {
+        ...Ym.getPlayerCosmetics(),
+        ...Fm.current
+      }, rm = (0, am.useRef)(null);
+      (0, am.useEffect)((() => {
+        var mm;
+        xm && (null === (mm = rm.current) || void 0 === mm || mm.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [xm]);
+      const Um = (mm, xm) => {
+          (0, Pm.e)(mm, Object.entries(xm)), Dm.current ? Km() : mm.publishUpdateIfCurrent()
+        },
+        Nm = function(mm) {
+          let {
+            isDefault: xm = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const Qm = {
+            ...!cm && Ym.isLoggedIn() ? Vm.current : Fm.current,
+            ...mm
+          };
+          if (!cm) return Fm.current = null, Vm.current = {}, void Um(Ym, Qm);
+          Fm.current = Qm, xm || (Vm.current = {
+            ...Vm.current,
+            ...mm
+          }), Km(), um.userContextManager.getCurrentUserContext().then((mm => {
+            if (Fm.current !== Qm) return;
+            Fm.current = null;
+            const xm = Vm.current;
+            Vm.current = {};
+            const am = mm.isLoggedIn() ? xm : Qm;
+            0 !== Object.keys(am).length ? Um(mm, am) : Dm.current && Km()
+          })).catch((mm => {
+            console.warn("Couldn't put on the onboarding look held for the account", mm), Fm.current === Qm && (Fm.current = null, Vm.current = {}, Dm.current && Km())
+          }))
+        },
+        wm = (0, am.useRef)(!1);
+      (0, am.useEffect)((() => {
+        wm.current || (wm.current = !0, !cm && Ym.isLoggedIn() || Nm((0, bm.Jb)(Tm)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, am.useEffect)((() => () => {
+        Ym.publishUpdateIfCurrent()
+      }), [Ym]);
+      const Im = Gm("eyes", Zm.eyes),
+        Em = Gm("skin", Zm.skin);
+      return (0, km.jsxs)(km.Fragment, {
+        children: [(0, km.jsx)("div", {
+          className: "OnboardingPresets",
+          children: Tm.map(((mm, xm) => {
+            let [Qm, {
+              cosmetics: am
+            }] = mm;
+            const Xm = function(mm, xm) {
+              return Object.entries(xm).every((xm => {
+                let [Qm, am] = xm;
+                return "skin" === Qm || ("eyes" === Qm ? (null === (Xm = Gm("eyes", mm.eyes)) || void 0 === Xm ? void 0 : Xm[0]) === (null === (Om = Gm("eyes", am)) || void 0 === Om ? void 0 : Om[0]) : mm[Qm] === am);
+                var Xm, Om
+              }))
+            }(Zm, am);
+            return (0, km.jsx)("button", {
+              type: "button",
+              className: Om()("OnboardingPreset", {
+                OnboardingPresetSelected: Xm
+              }),
+              "aria-label": gm("homePage:onboardingPreset", {
+                number: xm + 1
+              }),
+              "aria-pressed": Xm,
+              onClick: () => {
+                (0, em.e)(`preset.${Qm}`);
+                const {
+                  eyes: mm,
+                  skin: xm
+                } = ym.current;
+                Nm({
+                  ...am,
+                  ...void 0 !== mm && {
+                    eyes: fm("eyes", Gm("eyes", am.eyes)[0], mm)
+                  },
+                  ...void 0 !== xm && {
+                    skin: fm("skin", "0", xm)
+                  }
+                })
+              },
+              children: (0, km.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Qm}_preview.png)`
+                }
+              })
+            }, Qm)
+          }))
+        }), Xm && (0, km.jsx)(Sm, {
+          open: xm,
+          onToggle: Qm
+        }), xm && (0, km.jsxs)("div", {
+          ref: rm,
+          id: om,
+          className: "OnboardingMore",
+          children: [(0, km.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, km.jsx)(tm.d, {
+              cosmetics: Zm
             })
-          }), (0, Fm.jsx)("span", {
-            children: mm("seasonPass:skipCardDetail", {
-              reward: (0, Dm.m)(Um, mm, Hm)
-            })
+          }), (0, km.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, km.jsx)(hm, {
+              label: gm("homePage:onboardingEyeColour"),
+              colours: dm,
+              picked: null === Im || void 0 === Im ? void 0 : Im[1],
+              onPick: mm => {
+                var xm;
+                (0, em.e)("eyes"), ym.current.eyes = mm, Nm({
+                  eyes: fm("eyes", null !== (xm = null === Im || void 0 === Im ? void 0 : Im[0]) && void 0 !== xm ? xm : "0", mm)
+                })
+              }
+            }), (0, km.jsx)(hm, {
+              label: gm("homePage:onboardingSkinColour"),
+              colours: sm,
+              picked: null === Em || void 0 === Em ? void 0 : Em[1],
+              onPick: mm => {
+                (0, em.e)("skin"), ym.current.skin = mm, Nm({
+                  skin: fm("skin", "0", mm)
+                })
+              }
+            })]
           })]
-        }), (0, Fm.jsx)(hm, {
-          cancel: xm
         })]
-      })), xm, "seasonPassSkip")
+      })
     }
-    async function am(mm, Hm) {
-      const Um = await Bm.c.skipToTier(mm, Hm);
-      return Am.premiumCurrencyWalletStore.refresh(), null === Um && (0, xm.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${mm}:${Hm}`
-      }), Um
+    var Nm = Qm(1518),
+      wm = Qm(16),
+      Im = Qm(39436),
+      Em = Qm(1949),
+      Bm = Qm(2307);
+
+    function pm(mm) {
+      const {
+        t: xm
+      } = (0, nm.A)(), {
+        userContext: Qm,
+        isUserContextUpdating: Xm
+      } = (0, Am.d)(), Om = Xm ? null : Qm.getPlayerName(), gm = (0, am.useRef)(null), [Ym, Km] = (0, am.useState)((() => null === Om ? (0, Nm.f)() : null)), [ym, Fm] = (0, am.useState)(null), [bm, Vm] = (0, am.useState)(!1), [Dm, um] = (0, am.useState)(!1), Pm = (0, am.useRef)("RK"), tm = (0, Jm.d)(), om = (0, am.useRef)(null !== Ym), Sm = (0, am.useRef)(!1), Tm = (0, am.useRef)(null), rm = null !== Ym && void 0 !== Ym ? Ym : Om, dm = (0, am.useRef)(null), sm = mm => {
+        gm.current && (gm.current.value = mm), Km(mm)
+      }, Gm = (0, am.useRef)(!1);
+      (0, am.useEffect)((() => {
+        var mm, xm;
+        !Dm && Gm.current && (Gm.current = !1, null === (mm = gm.current) || void 0 === mm || mm.focus(), null === (xm = gm.current) || void 0 === xm || xm.select())
+      }), [Dm]);
+      const fm = (0, am.useRef)(null);
+      (0, am.useEffect)((() => {
+        var mm;
+        null !== ym && (null === (mm = fm.current) || void 0 === mm || mm.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [ym]);
+      const hm = (mm, xm) => {
+        const Qm = document.activeElement === gm.current || Gm.current;
+        um(!0), Fm(null), mm.then((mm => {
+          tm.current && (um(!1), Gm.current = Qm, xm(mm))
+        }))
+      };
+      (0, am.useEffect)((() => {
+        var mm, xm;
+        wm.e.get("isTouchScreen") || (null === (mm = gm.current) || void 0 === mm || mm.focus(), null === (xm = gm.current) || void 0 === xm || xm.select())
+      }), []);
+      const Um = () => {
+          (0, em.i)(Pm.current), mm()
+        },
+        pm = (mm, xm) => {
+          var Qm, am;
+          if (Tm.current === mm) return Pm.current = null !== (Qm = null === (am = dm.current) || void 0 === am ? void 0 : am.outcome) && void 0 !== Qm ? Qm : "RK", void Um();
+          Tm.current = mm, Fm(xm)
+        },
+        lm = mm => "refused" === mm.outcome ? mm.message : xm((0, Im.e)(mm.failure)),
+        Mm = mm => !(mm.length >= Nm.j) && (Fm({
+          kind: "error",
+          message: xm("homePage:changeNameMinLengthError", {
+            length: Nm.j
+          })
+        }), !0),
+        im = mm => {
+          var am, Xm, nm;
+          mm.toLowerCase() !== (null === (am = null !== (Xm = null === (nm = dm.current) || void 0 === nm ? void 0 : nm.name) && void 0 !== Xm ? Xm : Om) || void 0 === am ? void 0 : am.toLowerCase()) ? Mm(mm) || hm((0, Im.c)(Qm, mm), (Qm => {
+            "taken" !== Qm.outcome ? "refused" !== Qm.outcome && "failed" !== Qm.outcome ? Qm.name !== mm ? (Pm.current = "suffixed", dm.current = {
+              name: Qm.name,
+              outcome: Pm.current
+            }, sm(Qm.name), Fm({
+              kind: "suffixed",
+              taken: mm,
+              name: Qm.name
+            })) : Um() : pm(mm, {
+              kind: "error",
+              message: lm(Qm)
+            }) : pm(mm, {
+              kind: "error",
+              message: xm("homePage:onboardingNameAllTaken")
+            })
+          })) : Um()
+        };
+      (0, am.useEffect)((() => {
+        if (!Dm || null !== Om || !Sm.current) return;
+        const mm = setTimeout((() => {
+          Sm.current = !1, um(!1), pm(rm, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(mm)
+        }
+      }), [Dm, Om]), (0, am.useEffect)((() => {
+        if (null === Om) return;
+        const mm = om.current && "RK" === Pm.current && Qm.isLoggedIn();
+        om.current = !1, Tm.current = null, "noAccount" === (null === ym || void 0 === ym ? void 0 : ym.kind) && Fm(null), mm && sm(Om), Sm.current && (Sm.current = !1, um(!1), im(mm ? Om : rm))
+      }), [Om]);
+      const Wm = "error" === (null === ym || void 0 === ym ? void 0 : ym.kind) ? ym.message : "noAccount" === (null === ym || void 0 === ym ? void 0 : ym.kind) ? xm("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, km.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: fm,
+          onFocus: mm => {
+            mm.target === gm.current && Vm(!0)
+          },
+          children: [(0, km.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: xm("general:name")
+          }), null === rm && (0, km.jsx)(Em.c, {}), null !== rm && (0, km.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, km.jsx)(Bm.b, {
+              className: "OnboardingNameInput",
+              ariaLabel: xm("general:name"),
+              maxLength: Nm.g,
+              defaultValue: rm,
+              domRef: gm,
+              forcedText: Dm ? rm : null,
+              onEnter: () => {
+                var mm;
+                null === (mm = gm.current) || void 0 === mm || mm.blur()
+              },
+              onValueChange: mm => {
+                const Qm = (0, Nm.o)(mm);
+                Qm !== mm && gm.current && (gm.current.value = Qm), Fm(Qm !== mm ? {
+                  kind: "error",
+                  message: xm("homePage:nameCharacters")
+                } : null), Qm !== rm && (Pm.current = "changed"), Km(Qm)
+              }
+            }), (0, km.jsx)(cm.f, {
+              className: "OnboardingRandomName",
+              ariaLabel: xm("homePage:onboardingRandomName"),
+              disabled: Dm,
+              onClick: () => {
+                (() => {
+                  if (Fm(null), null === Om || Qm.isLoggedIn()) return sm((0, Nm.f)()), void(Pm.current = "rolled");
+                  hm((0, Im.j)(Qm), (mm => {
+                    var xm, am;
+                    if ("refused" === mm.outcome || "failed" === mm.outcome) return sm(Qm.getPlayerName()), Pm.current = null !== (xm = null === (am = dm.current) || void 0 === am ? void 0 : am.outcome) && void 0 !== xm ? xm : "RK", void Fm({
+                      kind: "error",
+                      message: lm(mm)
+                    });
+                    Pm.current = "rolled", dm.current = {
+                      name: mm.name,
+                      outcome: "rolled"
+                    }, sm(mm.name)
+                  }))
+                })()
+              },
+              children: (0, km.jsx)(Zm.d, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === ym || void 0 === ym ? void 0 : ym.kind) && (0, km.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: xm("homePage:onboardingNameSuffixed", {
+              taken: ym.taken,
+              name: ym.name
+            })
+          }), null !== Wm && (0, km.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: Wm
+          })]
+        }),
+        submit: () => {
+          if (!Dm && null !== rm) {
+            if (null === Om) {
+              if (Mm(rm)) return;
+              return Gm.current = document.activeElement === gm.current, Sm.current = !0, um(!0), void Fm(null)
+            }
+            im(rm)
+          }
+        },
+        busy: Dm,
+        ready: null !== rm,
+        hadFocus: bm
+      }
+    }
+
+    function lm(mm) {
+      return mm < 500
+    }
+
+    function Mm(mm) {
+      return mm < 320
+    }
+
+    function im() {
+      const mm = {
+          finished: !1
+        },
+        xm = {
+          press: null
+        };
+      return Ym.NotificationProvider.showCustomPopup({
+        body: Qm => (0, km.jsx)(Wm, {
+          onFinish: () => {
+            mm.finished || ((0, em.d)(), mm.finished = !0, Qm())
+          },
+          doneRef: xm
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var mm;
+          null === (mm = xm.press) || void 0 === mm || mm.call(xm)
+        },
+        onClose: () => {
+          mm.finished || (0, em.c)()
+        }
+      })
+    }
+
+    function Wm(mm) {
+      let {
+        onFinish: xm,
+        doneRef: Qm
+      } = mm;
+      const {
+        t: Xm
+      } = (0, nm.A)(), Ym = pm(xm), Fm = Ym.ready && !Ym.busy ? Ym.submit : null;
+      (0, am.useEffect)((() => (Qm.press = Fm, () => {
+        Qm.press = null
+      })));
+      const [bm, Vm] = (0, am.useState)(!1), Dm = function(mm) {
+        const [xm, Qm] = (0, am.useState)(!1);
+        return (0, am.useLayoutEffect)((() => {
+          if (mm) return (0, gm.b)((mm => {
+            let {
+              height: xm
+            } = mm;
+            Qm(Mm(xm))
+          }))
+        }), [mm]), mm && xm
+      }(Ym.hadFocus), um = (0, am.useRef)(null);
+      (0, am.useLayoutEffect)((() => {
+        Dm && um.current && (um.current.scrollTop = 0)
+      }), [Dm]);
+      const Pm = (0, ym.k)(((mm, xm) => lm(xm))) || Dm,
+        tm = () => {
+          Vm(!bm)
+        };
+      return (0, am.useEffect)((() => {
+        (0, em.l)()
+      }), []), (0, km.jsxs)("div", {
+        className: Om()("Onboarding", {
+          OnboardingShort: Dm
+        }),
+        children: [(0, km.jsx)(Km.c, {
+          children: Xm("homePage:onboardingTitle")
+        }), (0, km.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: um,
+          children: [Ym.field, (0, km.jsx)(Um, {
+            moreOptions: bm,
+            onToggleMoreOptions: tm,
+            moreOptionsBelowPresets: !Pm
+          })]
+        }), (0, km.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [Pm && (0, km.jsx)(Sm, {
+            open: bm,
+            onToggle: tm
+          }), (0, km.jsx)(cm.l, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            loading: Ym.busy,
+            disabled: !Ym.ready,
+            onClick: Ym.submit,
+            children: Xm("homePage:onboardingDone")
+          })]
+        })]
+      })
     }
   },
-  39739: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      b: () => Bm,
-      e: () => Dm
+  39441: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => gm,
+      f: () => nm
     });
-    var dm = Um(2704),
-      xm = Um(1988);
-    const Am = new class {
+    var am = Qm(2695),
+      Xm = Qm(1994);
+    const Om = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(mm, Hm) {
+      save(mm, xm) {
         mm !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = mm;
-        for (const [dm, xm] of Hm) this.pending.set(dm, xm);
+        for (const [am, Xm] of xm) this.pending.set(am, Xm);
         if (null !== this.timer) return;
-        const Um = this.lastSentAt + 1100 - Date.now();
-        Um <= 0 ? this.send(mm) : (this.timer = setTimeout((() => {
+        const Qm = this.lastSentAt + 1100 - Date.now();
+        Qm <= 0 ? this.send(mm) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Um), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Qm), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
@@ -1313,41 +561,41 @@ export const modules = {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
       send(mm) {
-        const Hm = Array.from(this.pending, (mm => {
-          let [Hm, Um] = mm;
+        const xm = Array.from(this.pending, (mm => {
+          let [xm, Qm] = mm;
           return {
-            Hx: Hm,
-            Ux: Um
+            CQ: xm,
+            RQ: Qm
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Um = ++this.sends;
+        const Qm = ++this.sends;
         for (const {
-            Hx: xm
+            CQ: Xm
           }
-          of Hm) this.latestSend.set(xm, Um);
-        const dm = mm => {
+          of xm) this.latestSend.set(Xm, Qm);
+        const am = mm => {
             for (const {
-                Hx: dm
+                CQ: am
               }
-              of Hm) this.latestSend.get(dm) === Um && (mm ? this.unsaved.delete(dm) : this.unsaved.set(dm, Um))
+              of xm) this.latestSend.get(am) === Qm && (mm ? this.unsaved.delete(am) : this.unsaved.set(am, Qm))
           },
-          Am = this.heldWaiters;
+          Om = this.heldWaiters;
         this.heldWaiters = [];
-        const Dm = xm.d.updateCosmetics(mm, Hm).then((() => (dm(!0), !0)), (mm => (console.error("Failed to update cosmetics", mm), dm(!1), !1))),
-          Bm = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([Bm, Dm]).then((mm => {
-          let [Hm, Um] = mm;
-          return this.sendsInFlight--, Hm && Um
+        const nm = Xm.b.updateCosmetics(mm, xm).then((() => (am(!0), !0)), (mm => (console.error("Failed to update cosmetics", mm), am(!1), !1))),
+          gm = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([gm, nm]).then((mm => {
+          let [xm, Qm] = mm;
+          return this.sendsInFlight--, xm && Qm
         })), this.inFlight.then((mm => {
-          for (const Hm of Am) Hm(mm)
+          for (const xm of Om) xm(mm)
         }))
       }
       get sendCount() {
         return this.sends
       }
       failedSince(mm) {
-        return [...this.unsaved.values()].some((Hm => Hm > mm))
+        return [...this.unsaved.values()].some((xm => xm > mm))
       }
       whenSaved() {
         return null === this.timer ? this.inFlight : new Promise((mm => {
@@ -1356,248 +604,111 @@ export const modules = {
       }
     };
 
-    function Dm() {
-      const mm = Am.sendCount;
+    function nm() {
+      const mm = Om.sendCount;
       return {
         whenSaved: async () => {
-          const Hm = await Am.whenSaved();
-          return Am.failedSince(mm) ? "failed" : Hm ? "saved" : "unsaved"
+          const xm = await Om.whenSaved();
+          return Om.failedSince(mm) ? "failed" : xm ? "saved" : "unsaved"
         }
       }
     }
 
-    function Bm(mm, Hm) {
-      for (const [Um, dm] of Hm) mm.setPlayerCosmetics(Um, dm);
-      if (null === dm.gameBridge.latest("connectedGame").websocketUrl) Am.save(mm, Hm);
+    function gm(mm, xm) {
+      for (const [Qm, am] of xm) mm.setPlayerCosmetics(Qm, am);
+      if (null === am.gameBridge.latest("connectedGame").websocketUrl) Om.save(mm, xm);
       else
-        for (const [Um, xm] of Hm) dm.gameBridge.send("updateMyCosmetic", {
-          Hx: Um,
-          Ux: xm
+        for (const [Qm, Xm] of xm) am.gameBridge.send("updateMyCosmetic", {
+          CQ: Qm,
+          RQ: Xm
         })
     }
   },
-  40021: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => bm,
-      h: () => Dm,
-      j: () => hm,
-      n: () => Lm,
-      r: () => Pm
+  39436: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Pm,
+      e: () => cm,
+      h: () => Vm,
+      j: () => bm
     });
-    var dm = Um(151);
-    const xm = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      Am = {
-        Damage: {
-          translationKey: "enchantments:damageDescription"
-        },
-        "Attack Speed": {
-          translationKey: "enchantments:attackSpeedDescription"
-        },
-        "Critical Damage": {
-          translationKey: "enchantments:criticalDamageDescription"
-        },
-        Protection: {
-          translationKey: "enchantments:protectionDescription"
-        },
-        Health: {
-          translationKey: "enchantments:healthDescription"
-        },
-        "Health Regen": {
-          translationKey: "enchantments:healthRegenDescription"
-        },
-        "Stomp Damage": {
-          translationKey: "enchantments:stompDamageDescription"
-        },
-        "Knockback Resist": {
-          translationKey: "enchantments:knockbackResistDescription"
-        },
-        "Arrow Speed": {
-          translationKey: "enchantments:arrowSpeedDescription"
-        },
-        "Arrow Damage": {
-          translationKey: "enchantments:arrowDamageDescription"
-        },
-        "Quick Charge": {
-          translationKey: "enchantments:quickChargeDescription"
-        },
-        "Break Speed": {
-          translationKey: "enchantments:breakSpeedDescription"
-        },
-        Momentum: {
-          translationKey: "enchantments:momentumDescription"
-        },
-        "Mining Yield": {
-          translationKey: "enchantments:miningYieldDescription"
-        },
-        "Farming Yield": {
-          translationKey: "enchantments:farmingYieldDescription"
-        },
-        "Mining Aura": {
-          translationKey: "enchantments:miningAuraDescription"
-        },
-        "Digging Aura": {
-          translationKey: "enchantments:diggingAuraDescription"
-        },
-        "Lumber Aura": {
-          translationKey: "enchantments:lumberAuraDescription"
-        },
-        "Farming Aura": {
-          translationKey: "enchantments:farmingAuraDescription"
-        },
-        "Horizontal Knockback": {
-          translationKey: "enchantments:horizontalKnockbackDescription"
-        },
-        "Vertical Knockback": {
-          translationKey: "enchantments:verticalKnockbackDescription"
-        },
-        "Firecracker Cooldown": {
-          translationKey: "enchantments:firecrackerCooldownDescription"
-        },
-        "Firecracker Boost": {
-          translationKey: "enchantments:firecrackerBoostDescription"
-        },
-        "Gliding Speed": {
-          translationKey: "enchantments:glidingSpeedDescription"
-        }
-      };
-
-    function Dm(mm) {
-      var Hm;
-      return null !== (Hm = Am[mm]) && void 0 !== Hm ? Hm : {
-        translationKey: ""
-      }
-    }
-    const Bm = {
-      "Wood Enchanting Table": [{
-        min: 1,
-        max: 2
-      }, {
-        min: 3,
-        max: 4
-      }, {
-        min: 5,
-        max: 6
-      }],
-      "Stone Enchanting Table": [{
-        min: 2,
-        max: 4
-      }, {
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 15
-      }],
-      "Iron Enchanting Table": [{
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 20
-      }, {
-        min: 21,
-        max: 30
-      }],
-      "Gold Enchanting Table": [{
-        min: 20,
-        max: 30
-      }, {
-        min: 31,
-        max: 40
-      }, {
-        min: 41,
-        max: 50
-      }],
-      "Diamond Enchanting Table": [{
-        min: 40,
-        max: 50
-      }, {
-        min: 50,
-        max: 70
-      }, {
-        min: 71,
-        max: 80
-      }]
+    var am = Qm(433),
+      Xm = Qm(1518),
+      Om = Qm(1485),
+      nm = Qm(1397),
+      gm = Qm(2397);
+    const Ym = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
     };
 
-    function Pm(mm) {
-      return xm.includes(mm)
+    function cm(mm) {
+      return Ym[mm]
     }
 
-    function Lm(mm) {
-      var Hm;
-      return !0 === (null === mm || void 0 === mm || null === (Hm = mm.customAttributes) || void 0 === Hm ? void 0 : Hm.cannotEnchant)
+    function Km(mm) {
+      return (0, gm.d)(mm) ? "outdated" : mm instanceof am.d ? 429 === mm.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function ym(mm, xm, Qm) {
+      return (0, nm.postJsonWithMetricsCookiesAndJsonResponse)(`${Om.clientSideServerUrls.indexUrl}${xm}`, Qm, {
+        retries: 3
+      }, mm.getMetricsCookies()).catch((mm => (console.error("Bad response from the server when trying to change name:", xm, mm), {
+        outcome: "failed",
+        failure: Km(mm)
+      })))
+    }
+
+    function em(mm) {
+      return "outcome" in mm && "failed" === mm.outcome
     }
 
     function Fm(mm) {
-      const Hm = Math.sin(mm / 80),
-        Um = mm => {
-          if (mm <= 0) return 0;
-          if (mm > 1) return 1;
-          let Hm = 0;
-          const Um = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let dm = 0; dm < Um.length; dm++) {
-            Hm += (dm % 2 === 0 ? 1 : -1) * Um[dm] * Math.pow(mm, 2 + dm) / (2 + dm)
-          }
-          return 72 * Hm
-        },
-        dm = .3 - .78 * Hm,
-        xm = .5 - .78 * Hm,
-        Am = .6 - .7 * Hm,
-        Dm = .8 - .6 * Hm;
-      let Bm = Um(dm),
-        Pm = Um(xm) - Bm,
-        Lm = Um(Am) - Pm - Bm,
-        Fm = Um(Dm) - Lm - Pm - Bm;
-      dm < .041 && (Pm /= 1 - Bm, Lm /= 1 - Bm, Fm /= 1 - Bm, Bm = 0), xm < .041 && (Bm /= 1 - Pm, Lm /= 1 - Pm, Fm /= 1 - Pm, Pm = 0), Am < .041 && (Bm /= 1 - Lm, Pm /= 1 - Lm, Fm /= 1 - Lm, Lm = 0), Dm < .041 && (Bm /= 1 - Fm, Pm /= 1 - Fm, Lm /= 1 - Fm, Fm = 0);
-      return {
-        commonProb: Bm,
-        uncommonProb: Pm,
-        rareProb: Lm,
-        epicProb: Fm,
-        legendaryProb: 1 - (Fm + Lm + Pm + Bm)
+      return console.error("Error when trying to get with new name from DB", mm), {
+        outcome: "refused",
+        message: mm
       }
     }
-
-    function hm(mm) {
-      const {
-        commonProb: Hm,
-        uncommonProb: Um,
-        rareProb: dm,
-        epicProb: xm,
-        legendaryProb: Am
-      } = Fm(mm);
-      return [{
-        item: "Tier 1",
-        weight: Hm
-      }, {
-        item: "Tier 2",
-        weight: Um
-      }, {
-        item: "Tier 3",
-        weight: dm
-      }, {
-        item: "Tier 4",
-        weight: xm
-      }, {
-        item: "Tier 5",
-        weight: Am
-      }]
+    async function bm(mm) {
+      const xm = await ym(mm, "/index/name/random", {});
+      return em(xm) ? xm : "err" in xm ? Fm(xm.err) : (mm.setPlayerName(xm.name), {
+        outcome: "changed",
+        name: xm.name
+      })
+    }
+    async function Vm(mm, xm) {
+      const Qm = await ym(mm, "/index/name/update", {
+        name: xm
+      });
+      return em(Qm) ? Qm : "err" in Qm ? Fm(Qm.err) : Qm.nameExists ? {
+        outcome: "taken"
+      } : (mm.setPlayerName(xm), {
+        outcome: "changed",
+        name: xm
+      })
     }
 
-    function bm(mm, Hm) {
-      const {
-        min: Um,
-        max: xm
-      } = Bm[mm][Hm], Am = dm.d.sampleUniformIntDistribution(Um, xm, "includeMax");
+    function Dm(mm, xm) {
+      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const am = 1 === xm ? 1 : 10 ** (xm - 1),
+        Om = String(am + Math.floor(Qm() * (10 ** xm - am)));
+      return `${mm.slice(0,Xm.g-xm)}${Om}`
+    }
+    const um = [1, 2, 3, 4];
+    async function Pm(mm, xm) {
+      const Qm = await Vm(mm, xm);
+      if ("taken" !== Qm.outcome) return Qm;
+      for (const am of um) {
+        const Qm = Dm(xm, am),
+          Xm = await Vm(mm, Qm);
+        if ("taken" !== Xm.outcome) return Xm
+      }
       return {
-        ...Fm(Am),
-        level: Am
+        outcome: "taken"
       }
     }
-  },
-  40227: () => {},
-  40233: () => {}
+  }
 };
 Object.freeze(modules);
 for (const mm in modules) Object.freeze(modules[mm]);

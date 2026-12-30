@@ -1,303 +1,303 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  8157: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      startTouchAudit: () => Yh
+  8306: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      startTouchAudit: () => om
     });
-    var xh = Bh(19),
-      Vh = Bh(1578),
-      kh = Bh(8162);
+    var am = Qm(16),
+      Xm = Qm(1582),
+      Om = Qm(8308);
 
-    function Oh(hh, bh) {
+    function nm(mm, xm) {
       return {
-        x: Math.round(.3 * hh),
-        y: Math.round(.2 * bh),
-        w: Math.round(.4 * hh),
-        h: Math.round(.55 * bh)
+        x: Math.round(.3 * mm),
+        y: Math.round(.2 * xm),
+        w: Math.round(.4 * mm),
+        h: Math.round(.55 * xm)
       }
     }
 
-    function vh(hh, bh) {
-      const Bh = Math.max(hh.x - (bh.x + bh.w), bh.x - (hh.x + hh.w), 0),
-        xh = Math.max(hh.y - (bh.y + bh.h), bh.y - (hh.y + hh.h), 0);
-      return Math.hypot(Bh, xh)
+    function gm(mm, xm) {
+      const Qm = Math.max(mm.x - (xm.x + xm.w), xm.x - (mm.x + mm.w), 0),
+        am = Math.max(mm.y - (xm.y + xm.h), xm.y - (mm.y + mm.h), 0);
+      return Math.hypot(Qm, am)
     }
 
-    function Zh(hh, bh) {
-      const Bh = Math.min(hh.x + hh.w, bh.x + bh.w) - Math.max(hh.x, bh.x),
-        xh = Math.min(hh.y + hh.h, bh.y + bh.h) - Math.max(hh.y, bh.y);
-      return Bh > 0 && xh > 0 ? Bh * xh : 0
+    function Ym(mm, xm) {
+      const Qm = Math.min(mm.x + mm.w, xm.x + xm.w) - Math.max(mm.x, xm.x),
+        am = Math.min(mm.y + mm.h, xm.y + xm.h) - Math.max(mm.y, xm.y);
+      return Qm > 0 && am > 0 ? Qm * am : 0
     }
 
-    function Rh(hh, bh) {
-      let Bh = "ok";
-      for (const xh of bh)
-        if (xh.id === hh) {
-          if ("error" === xh.severity) return "error";
-          Bh = "warn"
-        } return Bh
+    function cm(mm, xm) {
+      let Qm = "ok";
+      for (const am of xm)
+        if (am.id === mm) {
+          if ("error" === am.severity) return "error";
+          Qm = "warn"
+        } return Qm
     }
-    var nh = Bh(2811);
-    const oh = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      Wh = ".TouchKeyHit.CanvasZone",
-      Th = ".JumpKey, .CrouchKey, .TouchActionKey",
-      Hh = "touchAuditLayer",
-      th = `#${Hh}, .HudPreviewInGameUi`;
+    var Km = Qm(2884);
+    const ym = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      em = ".TouchKeyHit.CanvasZone",
+      Fm = ".JumpKey, .CrouchKey, .TouchActionKey",
+      bm = "touchAuditLayer",
+      Vm = `#${bm}, .HudPreviewInGameUi`;
 
-    function fh(hh) {
-      var bh, Bh;
-      const xh = [...hh.classList].slice(0, 2).map((hh => `.${hh}`)).join(""),
-        Vh = (null !== (bh = null !== (Bh = hh.getAttribute("aria-label")) && void 0 !== Bh ? Bh : hh.textContent) && void 0 !== bh ? bh : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${hh.tagName.toLowerCase()}${xh}${Vh?` "${Vh}"`:""}`
+    function Dm(mm) {
+      var xm, Qm;
+      const am = [...mm.classList].slice(0, 2).map((mm => `.${mm}`)).join(""),
+        Xm = (null !== (xm = null !== (Qm = mm.getAttribute("aria-label")) && void 0 !== Qm ? Qm : mm.textContent) && void 0 !== xm ? xm : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${mm.tagName.toLowerCase()}${am}${Xm?` "${Xm}"`:""}`
     }
 
-    function Xh(hh) {
-      const bh = Math.round(hh.left),
-        Bh = Math.round(hh.top);
+    function um(mm) {
+      const xm = Math.round(mm.left),
+        Qm = Math.round(mm.top);
       return {
-        x: bh,
-        y: Bh,
-        w: Math.round(hh.right) - bh,
-        h: Math.round(hh.bottom) - Bh
+        x: xm,
+        y: Qm,
+        w: Math.round(mm.right) - xm,
+        h: Math.round(mm.bottom) - Qm
       }
     }
 
-    function Kh(hh, bh, Bh) {
-      if (!(0, nh.c)(hh)) return null;
-      const xh = hh.getBoundingClientRect(),
-        Vh = xh.right <= 0 || xh.bottom <= 0 || xh.left >= bh || xh.top >= Bh;
-      return xh.width < 1 || xh.height < 1 || Vh ? null : function(hh, bh) {
-        const Bh = {
-          left: bh.left,
-          top: bh.top,
-          right: bh.right,
-          bottom: bh.bottom
+    function Pm(mm, xm, Qm) {
+      if (!(0, Km.d)(mm)) return null;
+      const am = mm.getBoundingClientRect(),
+        Xm = am.right <= 0 || am.bottom <= 0 || am.left >= xm || am.top >= Qm;
+      return am.width < 1 || am.height < 1 || Xm ? null : function(mm, xm) {
+        const Qm = {
+          left: xm.left,
+          top: xm.top,
+          right: xm.right,
+          bottom: xm.bottom
         };
-        for (let xh = hh.parentElement; xh && xh !== document.body; xh = xh.parentElement) {
-          const hh = getComputedStyle(xh);
-          if ("visible" === hh.overflowX && "visible" === hh.overflowY) continue;
-          const Vh = xh.getBoundingClientRect();
-          if ("auto" !== hh.overflowX && "scroll" !== hh.overflowX && "auto" !== hh.overflowY && "scroll" !== hh.overflowY) {
-            if (Bh.left = Math.max(Bh.left, Vh.left), Bh.top = Math.max(Bh.top, Vh.top), Bh.right = Math.min(Bh.right, Vh.right), Bh.bottom = Math.min(Bh.bottom, Vh.bottom), Bh.right - Bh.left < 1 || Bh.bottom - Bh.top < 1) return null
-          } else if (bh.left < Vh.left - 1 || bh.top < Vh.top - 1 || bh.right > Vh.right + 1 || bh.bottom > Vh.bottom + 1) return null
+        for (let am = mm.parentElement; am && am !== document.body; am = am.parentElement) {
+          const mm = getComputedStyle(am);
+          if ("visible" === mm.overflowX && "visible" === mm.overflowY) continue;
+          const Xm = am.getBoundingClientRect();
+          if ("auto" !== mm.overflowX && "scroll" !== mm.overflowX && "auto" !== mm.overflowY && "scroll" !== mm.overflowY) {
+            if (Qm.left = Math.max(Qm.left, Xm.left), Qm.top = Math.max(Qm.top, Xm.top), Qm.right = Math.min(Qm.right, Xm.right), Qm.bottom = Math.min(Qm.bottom, Xm.bottom), Qm.right - Qm.left < 1 || Qm.bottom - Qm.top < 1) return null
+          } else if (xm.left < Xm.left - 1 || xm.top < Xm.top - 1 || xm.right > Xm.right + 1 || xm.bottom > Xm.bottom + 1) return null
         }
-        return Bh
-      }(hh, xh)
+        return Qm
+      }(mm, am)
     }
 
-    function mh(hh, bh, Bh) {
-      return document.elementFromPoint(Math.min(bh - 1, Math.max(0, hh.x + hh.w / 2)), Math.min(Bh - 1, Math.max(0, hh.y + hh.h / 2)))
+    function tm(mm, xm, Qm) {
+      return document.elementFromPoint(Math.min(xm - 1, Math.max(0, mm.x + mm.w / 2)), Math.min(Qm - 1, Math.max(0, mm.y + mm.h / 2)))
     }
 
-    function wh(hh, bh, Bh, xh) {
-      for (let Vh = hh; Vh && !Vh.contains(bh); Vh = Vh.parentElement) {
-        if ("none" === getComputedStyle(Vh).pointerEvents) continue;
-        const hh = Vh.getBoundingClientRect();
-        if (hh.width * hh.height > Bh * xh * .5) return !0
+    function Jm(mm, xm, Qm, am) {
+      for (let Xm = mm; Xm && !Xm.contains(xm); Xm = Xm.parentElement) {
+        if ("none" === getComputedStyle(Xm).pointerEvents) continue;
+        const mm = Xm.getBoundingClientRect();
+        if (mm.width * mm.height > Qm * am * .5) return !0
       }
       return !1
     }
 
-    function lh(hh) {
-      const bh = document.createRange(),
-        Bh = [];
-      for (const Vh of hh.childNodes) {
-        var xh;
-        if (Vh.nodeType === Node.TEXT_NODE && null !== (xh = Vh.textContent) && void 0 !== xh && xh.trim()) {
-          bh.selectNodeContents(Vh);
-          for (const hh of bh.getClientRects()) hh.width >= 1 && hh.height >= 1 && Bh.push(Xh(hh))
+    function Am(mm) {
+      const xm = document.createRange(),
+        Qm = [];
+      for (const Xm of mm.childNodes) {
+        var am;
+        if (Xm.nodeType === Node.TEXT_NODE && null !== (am = Xm.textContent) && void 0 !== am && am.trim()) {
+          xm.selectNodeContents(Xm);
+          for (const mm of xm.getClientRects()) mm.width >= 1 && mm.height >= 1 && Qm.push(um(mm))
         }
       }
-      return Bh
+      return Qm
     }
-    var Ch = Bh(2275);
-    const ih = {
+    var Zm = Qm(2338);
+    const km = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function Yh() {
-      const hh = document.createElement("div");
-      hh.id = Hh, hh.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const bh = document.createElement("div"),
-        Bh = document.createElement("pre");
-      Bh.id = "touchAuditReport", Bh.style.cssText = "position:fixed;left:-10000px;top:0", hh.append(bh, Bh), document.body.append(hh);
-      let nh = "";
-      (0, Ch.f)("touch", (() => Bh.textContent));
-      const Yh = () => {
-        const hh = !(0, Vh.E)(),
-          Hh = function(hh) {
-            const bh = window.innerWidth,
-              Bh = window.innerHeight,
-              xh = new Set(document.querySelectorAll(oh)),
-              Vh = [],
-              kh = [];
-            for (const oh of document.body.querySelectorAll("*")) {
-              if (oh.closest(th)) continue;
-              if ([...oh.childNodes].some((hh => {
-                  var bh;
-                  return hh.nodeType === Node.TEXT_NODE && (null === (bh = hh.textContent) || void 0 === bh ? void 0 : bh.trim())
-                })) && !oh.closest("input, textarea, select") && kh.push(oh), oh.matches(Wh)) {
-                Vh.push(oh);
+    function om() {
+      const mm = document.createElement("div");
+      mm.id = bm, mm.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const xm = document.createElement("div"),
+        Qm = document.createElement("pre");
+      Qm.id = "touchAuditReport", Qm.style.cssText = "position:fixed;left:-10000px;top:0", mm.append(xm, Qm), document.body.append(mm);
+      let Km = "";
+      (0, Zm.h)("touch", (() => Qm.textContent));
+      const om = () => {
+        const mm = !(0, Xm.H)(),
+          bm = function(mm) {
+            const xm = window.innerWidth,
+              Qm = window.innerHeight,
+              am = new Set(document.querySelectorAll(ym)),
+              Xm = [],
+              Om = [];
+            for (const ym of document.body.querySelectorAll("*")) {
+              if (ym.closest(Vm)) continue;
+              if ([...ym.childNodes].some((mm => {
+                  var xm;
+                  return mm.nodeType === Node.TEXT_NODE && (null === (xm = mm.textContent) || void 0 === xm ? void 0 : xm.trim())
+                })) && !ym.closest("input, textarea, select") && Om.push(ym), ym.matches(em)) {
+                Xm.push(ym);
                 continue
               }
-              const hh = getComputedStyle(oh);
-              if ("none" === hh.pointerEvents) continue;
-              const bh = "pointer" === hh.cursor && (null === oh.parentElement || "pointer" !== getComputedStyle(oh.parentElement).cursor);
-              (xh.has(oh) || bh) && Vh.push(oh)
+              const mm = getComputedStyle(ym);
+              if ("none" === mm.pointerEvents) continue;
+              const xm = "pointer" === mm.cursor && (null === ym.parentElement || "pointer" !== getComputedStyle(ym.parentElement).cursor);
+              (am.has(ym) || xm) && Xm.push(ym)
             }
-            const Oh = [],
-              vh = [],
-              Zh = new Map,
-              Rh = new Map;
-            for (const oh of Vh) {
-              const xh = Kh(oh, bh, Bh);
-              if (!xh) continue;
-              const kh = Xh(xh),
-                nh = mh(kh, bh, Bh);
-              let Hh = null;
-              const th = oh.matches(Wh) && nh instanceof HTMLCanvasElement;
-              if (nh && !oh.contains(nh) && !th) {
-                const xh = Vh.find((hh => hh !== oh && hh.contains(nh) && !hh.contains(oh)));
-                if (hh && !xh || wh(nh, oh, bh, Bh)) {
-                  vh.push(`${fh(oh)} under ${fh(nh)}`);
+            const nm = [],
+              gm = [],
+              Ym = new Map,
+              cm = new Map;
+            for (const ym of Xm) {
+              const am = Pm(ym, xm, Qm);
+              if (!am) continue;
+              const Om = um(am),
+                Km = tm(Om, xm, Qm);
+              let bm = null;
+              const Vm = ym.matches(em) && Km instanceof HTMLCanvasElement;
+              if (Km && !ym.contains(Km) && !Vm) {
+                const am = Xm.find((mm => mm !== ym && mm.contains(Km) && !mm.contains(ym)));
+                if (mm && !am || Jm(Km, ym, xm, Qm)) {
+                  gm.push(`${Dm(ym)} under ${Dm(Km)}`);
                   continue
                 }
-                Hh = fh(null !== xh && void 0 !== xh ? xh : nh)
+                bm = Dm(null !== am && void 0 !== am ? am : Km)
               }
-              let lh = Rh.get(oh.parentElement);
-              void 0 === lh && (lh = Rh.size, Rh.set(oh.parentElement, lh)), Zh.set(oh, Oh.length), Oh.push({
-                id: Oh.length,
-                label: fh(oh),
-                ...kh,
-                frequent: oh.matches(Th),
-                parent: lh,
+              let Am = cm.get(ym.parentElement);
+              void 0 === Am && (Am = cm.size, cm.set(ym.parentElement, Am)), Ym.set(ym, nm.length), nm.push({
+                id: nm.length,
+                label: Dm(ym),
+                ...Om,
+                frequent: ym.matches(Fm),
+                parent: Am,
                 ancestors: [],
-                coveredBy: Hh
+                coveredBy: bm
               })
             }
-            for (const [oh, Wh] of Zh)
-              for (let hh = oh.parentElement; hh; hh = hh.parentElement) {
-                const bh = Zh.get(hh);
-                void 0 !== bh && Oh[Wh].ancestors.push(bh)
+            for (const [ym, em] of Ym)
+              for (let mm = ym.parentElement; mm; mm = mm.parentElement) {
+                const xm = Ym.get(mm);
+                void 0 !== xm && nm[em].ancestors.push(xm)
               }
-            const nh = [];
-            for (const oh of kh) {
-              if (!Kh(oh, bh, Bh)) continue;
-              const hh = lh(oh);
-              if (0 === hh.length) continue;
-              const xh = mh(hh[0], bh, Bh);
-              if (xh && !oh.contains(xh) && !(xh instanceof HTMLCanvasElement) && wh(xh, oh, bh, Bh)) continue;
-              const Vh = [];
-              for (let bh = oh; bh; bh = bh.parentElement) {
-                const hh = Zh.get(bh);
-                void 0 !== hh && Vh.push(hh)
+            const Km = [];
+            for (const ym of Om) {
+              if (!Pm(ym, xm, Qm)) continue;
+              const mm = Am(ym);
+              if (0 === mm.length) continue;
+              const am = tm(mm[0], xm, Qm);
+              if (am && !ym.contains(am) && !(am instanceof HTMLCanvasElement) && Jm(am, ym, xm, Qm)) continue;
+              const Xm = [];
+              for (let xm = ym; xm; xm = xm.parentElement) {
+                const mm = Ym.get(xm);
+                void 0 !== mm && Xm.push(mm)
               }
-              const kh = "currentCSSZoom" in oh ? oh.currentCSSZoom : 1,
-                Oh = Math.round(parseFloat(getComputedStyle(oh).fontSize) * kh * 10) / 10;
-              nh.push({
-                label: fh(oh),
-                size: Oh,
-                lines: hh,
-                within: Vh
+              const Om = "currentCSSZoom" in ym ? ym.currentCSSZoom : 1,
+                nm = Math.round(parseFloat(getComputedStyle(ym).fontSize) * Om * 10) / 10;
+              Km.push({
+                label: Dm(ym),
+                size: nm,
+                lines: mm,
+                within: Xm
               })
             }
             return {
-              vw: bh,
-              vh: Bh,
-              targets: Oh,
-              texts: nh,
-              underOverlay: vh
+              vw: xm,
+              vh: Qm,
+              targets: nm,
+              texts: Km,
+              underOverlay: gm
             }
-          }(hh),
+          }(mm),
           {
-            vw: Yh,
-            vh: Qh,
-            targets: Lh
-          } = Hh,
-          ph = "inGame" === xh.d.get("gameState") && !hh && Yh > Qh,
-          dh = function(hh, bh) {
+            vw: om,
+            vh: Sm,
+            targets: Tm
+          } = bm,
+          rm = "inGame" === am.e.get("gameState") && !mm && om > Sm,
+          dm = function(mm, xm) {
             let {
-              vw: Bh,
-              vh: xh,
-              targets: Vh,
-              texts: Rh
-            } = hh;
-            const nh = [],
-              oh = (hh, bh, Bh, xh) => {
-                nh.push({
-                  rule: hh,
-                  severity: bh,
-                  label: Bh.label,
-                  id: Bh.id,
-                  detail: xh
+              vw: Qm,
+              vh: am,
+              targets: Xm,
+              texts: cm
+            } = mm;
+            const Km = [],
+              ym = (mm, xm, Qm, am) => {
+                Km.push({
+                  rule: mm,
+                  severity: xm,
+                  label: Qm.label,
+                  id: Qm.id,
+                  detail: am
                 })
               },
-              Wh = Oh(Bh, xh);
-            for (const Oh of Vh) {
-              const hh = Math.min(Oh.w, Oh.h);
-              if ((Oh.x < -1 || Oh.y < -1 || Oh.x + Oh.w > Bh + 1 || Oh.y + Oh.h > xh + 1) && oh("off-screen", "error", Oh, `${Oh.w}\xd7${Oh.h} at ${Oh.x},${Oh.y} runs off the ${Bh}\xd7${xh} screen`), null !== Oh.coveredBy && oh("covered", "error", Oh, `a tap on its centre lands on ${Oh.coveredBy}`), hh < kh.d.minTarget ? oh("too-small", Oh.ancestors.length > 0 ? "warn" : "error", Oh, `${Oh.w}\xd7${Oh.h}, under ${kh.d.minTarget} px`) : Oh.frequent && hh < kh.d.minFrequent && oh("small-frequent", "warn", Oh, `pressed constantly but ${Oh.w}\xd7${Oh.h}, under ${kh.d.minFrequent} px`), bh && Oh.frequent) {
-                const hh = Oh.x + Oh.w / 2,
-                  bh = Oh.y + Oh.h / 2,
-                  Vh = Math.min(Math.hypot(hh, xh - bh), Math.hypot(Bh - hh, xh - bh));
-                Vh > kh.d.reachPx && oh("out-of-reach", "warn", Oh, `centre ${Math.round(Vh)} px from the nearer thumb, beyond ${kh.d.reachPx} px`)
+              em = nm(Qm, am);
+            for (const nm of Xm) {
+              const mm = Math.min(nm.w, nm.h);
+              if ((nm.x < -1 || nm.y < -1 || nm.x + nm.w > Qm + 1 || nm.y + nm.h > am + 1) && ym("off-screen", "error", nm, `${nm.w}\xd7${nm.h} at ${nm.x},${nm.y} runs off the ${Qm}\xd7${am} screen`), null !== nm.coveredBy && ym("covered", "error", nm, `a tap on its centre lands on ${nm.coveredBy}`), mm < Om.b.minTarget ? ym("too-small", nm.ancestors.length > 0 ? "warn" : "error", nm, `${nm.w}\xd7${nm.h}, under ${Om.b.minTarget} px`) : nm.frequent && mm < Om.b.minFrequent && ym("small-frequent", "warn", nm, `pressed constantly but ${nm.w}\xd7${nm.h}, under ${Om.b.minFrequent} px`), xm && nm.frequent) {
+                const mm = nm.x + nm.w / 2,
+                  xm = nm.y + nm.h / 2,
+                  Xm = Math.min(Math.hypot(mm, am - xm), Math.hypot(Qm - mm, am - xm));
+                Xm > Om.b.reachPx && ym("out-of-reach", "warn", nm, `centre ${Math.round(Xm)} px from the nearer thumb, beyond ${Om.b.reachPx} px`)
               }
-              bh && Zh(Oh, Wh) > 0 && oh("in-play-area", "warn", Oh, "in the middle of the screen, where players look and tap to play")
+              xm && Ym(nm, em) > 0 && ym("in-play-area", "warn", nm, "in the middle of the screen, where players look and tap to play")
             }
-            for (let Oh = 0; Oh < Vh.length; Oh++)
-              for (let hh = Oh + 1; hh < Vh.length; hh++) {
-                const bh = Vh[Oh],
-                  Bh = Vh[hh];
-                if (bh.ancestors.includes(Bh.id) || Bh.ancestors.includes(bh.id)) continue;
-                const xh = Math.round(vh(bh, Bh)),
-                  Rh = bh.parent === Bh.parent && (0 === xh || bh.w === Bh.w && bh.h === Bh.h);
-                Zh(bh, Bh) > 1 ? (oh("overlap", "error", bh, `overlaps ${Bh.label}: a tap there is ambiguous`), oh("overlap", "error", Bh, `overlaps ${bh.label}: a tap there is ambiguous`)) : !Rh && xh < kh.d.minGap && (oh("crowded", "warn", bh, `${xh} px from ${Bh.label}, under ${kh.d.minGap} px`), oh("crowded", "warn", Bh, `${xh} px from ${bh.label}, under ${kh.d.minGap} px`))
+            for (let nm = 0; nm < Xm.length; nm++)
+              for (let mm = nm + 1; mm < Xm.length; mm++) {
+                const xm = Xm[nm],
+                  Qm = Xm[mm];
+                if (xm.ancestors.includes(Qm.id) || Qm.ancestors.includes(xm.id)) continue;
+                const am = Math.round(gm(xm, Qm)),
+                  cm = xm.parent === Qm.parent && (0 === am || xm.w === Qm.w && xm.h === Qm.h);
+                Ym(xm, Qm) > 1 ? (ym("overlap", "error", xm, `overlaps ${Qm.label}: a tap there is ambiguous`), ym("overlap", "error", Qm, `overlaps ${xm.label}: a tap there is ambiguous`)) : !cm && am < Om.b.minGap && (ym("crowded", "warn", xm, `${am} px from ${Qm.label}, under ${Om.b.minGap} px`), ym("crowded", "warn", Qm, `${am} px from ${xm.label}, under ${Om.b.minGap} px`))
               }
-            for (const Oh of Rh) {
-              Oh.size < kh.d.minText && nh.push({
+            for (const nm of cm) {
+              nm.size < Om.b.minText && Km.push({
                 rule: "small-text",
                 severity: "warn",
-                label: Oh.label,
+                label: nm.label,
                 id: null,
-                detail: `${Oh.size} px text, under ${kh.d.minText} px`
+                detail: `${nm.size} px text, under ${Om.b.minText} px`
               });
-              for (const hh of Vh) {
-                const bh = Oh.lines.some((bh => Zh(bh, hh) > 1));
-                !Oh.within.includes(hh.id) && bh && oh("text-over-target", "warn", hh, `${Oh.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const mm of Xm) {
+                const xm = nm.lines.some((xm => Ym(xm, mm) > 1));
+                !nm.within.includes(mm.id) && xm && ym("text-over-target", "warn", mm, `${nm.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return nh
-          }(Hh, ph);
-        let Ih = `<svg width="${Yh}" height="${Qh}" style="position:absolute;inset:0">`;
-        if (ph) {
-          for (const bh of [0, Yh]) Ih += `<circle cx="${bh}" cy="${Qh}" r="${kh.d.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const hh = Oh(Yh, Qh);
-          Ih += `<rect x="${hh.x}" y="${hh.y}" width="${hh.w}" height="${hh.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return Km
+          }(bm, rm);
+        let sm = `<svg width="${om}" height="${Sm}" style="position:absolute;inset:0">`;
+        if (rm) {
+          for (const xm of [0, om]) sm += `<circle cx="${xm}" cy="${Sm}" r="${Om.b.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const mm = nm(om, Sm);
+          sm += `<rect x="${mm.x}" y="${mm.y}" width="${mm.w}" height="${mm.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        bh.innerHTML = `${Ih}</svg>`;
-        for (const Bh of Lh) {
-          const hh = ih[Rh(Bh.id, dh)],
-            xh = document.createElement("div");
-          xh.style.cssText = `position:absolute;left:${Bh.x}px;top:${Bh.y}px;width:${Bh.w}px;height:${Bh.h}px;box-sizing:border-box;border:2px solid ${hh}`;
-          const Vh = document.createElement("span");
-          Vh.textContent = `${Bh.w}\xd7${Bh.h}`, Vh.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${hh};color:#000`, xh.append(Vh), bh.append(xh)
+        xm.innerHTML = `${sm}</svg>`;
+        for (const Qm of Tm) {
+          const mm = km[cm(Qm.id, dm)],
+            am = document.createElement("div");
+          am.style.cssText = `position:absolute;left:${Qm.x}px;top:${Qm.y}px;width:${Qm.w}px;height:${Qm.h}px;box-sizing:border-box;border:2px solid ${mm}`;
+          const Xm = document.createElement("span");
+          Xm.textContent = `${Qm.w}\xd7${Qm.h}`, Xm.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${mm};color:#000`, am.append(Xm), xm.append(am)
         }
-        const Jh = dh.filter((hh => "error" === hh.severity)),
-          Sh = dh.filter((hh => "warn" === hh.severity)),
-          ah = Lh.map((hh => Math.min(hh.w, hh.h))),
-          Nh = `touch audit ${Yh}\xd7${Qh}${ph?", game HUD":""}: ${Lh.length} targets${ah.length>0?`, smallest ${Math.min(...ah)} px`:""}, ${Jh.length} errors, ${Sh.length} warnings`;
-        Bh.textContent = [Nh, ...[...Jh, ...Sh].map((hh => `${hh.severity} ${hh.rule}: ${hh.label}: ${hh.detail}`)), ...Hh.underOverlay.map((hh => `left out: ${hh}`)), "targets:", ...Lh.map((hh => `${hh.label} ${hh.w}\xd7${hh.h} at ${hh.x},${hh.y}${hh.frequent?" (frequent)":""}`))].join("\n"), Nh !== nh && (nh = Nh, (0, Ch.h)("touch", Nh))
+        const Gm = dm.filter((mm => "error" === mm.severity)),
+          fm = dm.filter((mm => "warn" === mm.severity)),
+          hm = Tm.map((mm => Math.min(mm.w, mm.h))),
+          Um = `touch audit ${om}\xd7${Sm}${rm?", game HUD":""}: ${Tm.length} targets${hm.length>0?`, smallest ${Math.min(...hm)} px`:""}, ${Gm.length} errors, ${fm.length} warnings`;
+        Qm.textContent = [Um, ...[...Gm, ...fm].map((mm => `${mm.severity} ${mm.rule}: ${mm.label}: ${mm.detail}`)), ...bm.underOverlay.map((mm => `left out: ${mm}`)), "targets:", ...Tm.map((mm => `${mm.label} ${mm.w}\xd7${mm.h} at ${mm.x},${mm.y}${mm.frequent?" (frequent)":""}`))].join("\n"), Um !== Km && (Km = Um, (0, Zm.j)("touch", Um))
       };
-      Yh(), setInterval(Yh, 2e3)
+      om(), setInterval(om, 2e3)
     }
   },
-  8162: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => xh
+  8308: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => am
     });
-    const xh = {
+    const am = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -307,4 +307,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -50,7 +50,7 @@
   right: var(--notchRight);
   row-gap: .5rem;
   text-align: left;
-  top: calc(var(--notchTop) + var(--skyblock-hud-inset));
+  top: max(var(--notchTop) + var(--skyblock-hud-inset), var(--menu-icons-end, 0px));
   white-space: normal;
   width: min(16rem, 33.6vw);
   z-index: 6
@@ -67,15 +67,52 @@
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   grid-row: 2;
+  margin-left: var(--touch-keys-loose-extra, 0);
   min-height: 0;
   overflow-y: auto;
   padding: .85rem;
   pointer-events: auto
 }
 
+.SkyblockRightHud .SkyblockRightHudCard[data-narrowed] {
+  padding-inline: .4rem;
+  scrollbar-width: none
+}
+
+.SkyblockRightHud .SkyblockRightHudCard[data-narrowed]::-webkit-scrollbar {
+  display: none
+}
+
+.SkyblockRightHud .SkyblockRightHudCard[data-narrowed] .SkyblockQuestStep {
+  gap: .25rem
+}
+
 .SkyblockRightHud.TouchScreen .SkyblockMinimap,
 .SkyblockRightHud.TouchScreen .SkyblockRightHudCard {
   pointer-events: none
+}
+
+.SkyblockRightHud.TouchScreen .SkyblockQuestTracker,
+.SkyblockRightHud.TouchScreen .SkyblockRightHudCard {
+  display: flex;
+  flex-direction: column
+}
+
+.SkyblockRightHud.TouchScreen .SkyblockQuestTracker,
+.SkyblockRightHud.TouchScreen .SkyblockQuestTrackerBody {
+  flex-shrink: 1;
+  min-height: 0
+}
+
+.SkyblockRightHud.TouchScreen .SkyblockQuestChecklist {
+  margin: .45rem -.4rem;
+  overflow: hidden;
+  padding: .2rem .4rem calc(.2rem + var(--steps-spare, 0px))
+}
+
+.SkyblockRightHud.TouchScreen [data-tight=clock] .SkyblockHudClock,
+.SkyblockRightHud.TouchScreen [data-tight] .SkyblockHudAddress {
+  display: none
 }
 
 .SkyblockRightHud .SkyblockHudStatus {
@@ -7101,7 +7138,7 @@
 }
 
 .SkyblockDailyReward .SkyblockDailyRewardCoins .SkyblockDailyRewardCoin>div {
-  animation: SkyblockDailyRewardCoinSpin .42s linear infinite;
+  animation: SkyblockDailyRewardCoinSpin var(--coin-spin) linear var(--coin-spins);
   animation-delay: calc(var(--coin-delay)*-1);
   height: 100%;
   width: 100%

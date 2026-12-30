@@ -1,11 +1,11 @@
 export const id = 25;
 export const ids = [25];
 export const modules = {
-  66542: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => dm
+  66305: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => am
     });
-    const dm = () => ({
+    const am = () => ({
       plugins: {
         cosmeticCompanions: null
       }

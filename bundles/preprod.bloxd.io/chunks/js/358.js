@@ -1,68 +1,160 @@
 export const id = 358;
 export const ids = [358];
 export const modules = {
-  54835: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => xh
+  45620: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      RESET_AFTER_PICK_MS: () => km,
+      WEBGPU_OFF_RESET_SKIP_VALUES: () => Dm,
+      chromiumMajorOf: () => tm,
+      pageGpuClass: () => Jm,
+      resetStaleWebGpuOff: () => Zm,
+      scheduleWebGpuOffReset: () => Sm,
+      webGpuOffResetSkip: () => Pm
     });
-    const xh = {
-      welcome: Bh.p + "static/media/welcome.be414805a7c783d387a7.svg",
-      games_10: Bh.p + "static/media/games_10.dec8738350e8ca033dfd.svg",
-      games_25: Bh.p + "static/media/games_25.ee8d0b5789e37a993e67.svg",
-      games_100: Bh.p + "static/media/games_100.7c5a5363be5ad161affa.svg",
-      games_1000: Bh.p + "static/media/games_1000.0fe023ec367e2a894903.svg",
-      play_hour: Bh.p + "static/media/play_hour.e5c21282e59766955a85.svg",
-      play_3_hours: Bh.p + "static/media/play_3_hours.e1ad1717a53c198adf24.svg",
-      play_10_hours: Bh.p + "static/media/play_10_hours.6e77a3d24a27474ed76e.svg",
-      first_win: Bh.p + "static/media/first_win.61235402b633372c130b.svg",
-      wins_25: Bh.p + "static/media/wins_25.18a43f30215d6a26c84d.svg",
-      wins_250: Bh.p + "static/media/wins_250.ddee71edf476f3b4f320.svg",
-      try_again: Bh.p + "static/media/try_again.cc21320de2af593b8f51.svg",
-      losses_100: Bh.p + "static/media/losses_100.f8513593a160579d325e.svg",
-      losses_1000: Bh.p + "static/media/losses_1000.fdb33ec214bdc4028bcc.svg",
-      blocks_placed_100: Bh.p + "static/media/blocks_placed_100.51ed3e3a13f9cbc7af1d.svg",
-      blocks_placed_10000: Bh.p + "static/media/blocks_placed_10000.25722531aa0a3c7771a1.svg",
-      blocks_placed_100000: Bh.p + "static/media/blocks_placed_100000.829cf36d13715ce86a82.svg",
-      blocks_broken_100: Bh.p + "static/media/blocks_broken_100.67609902c89727f2d1b9.svg",
-      blocks_broken_10000: Bh.p + "static/media/blocks_broken_10000.c223224b9f4135fa98d7.svg",
-      blocks_broken_100000: Bh.p + "static/media/blocks_broken_100000.a3af8265e2b6ae086176.svg",
-      items_crafted_50: Bh.p + "static/media/items_crafted_50.260acf199ebc90330cde.svg",
-      items_crafted_1000: Bh.p + "static/media/items_crafted_1000.77df6f05c2a4ab7c6d62.svg",
-      items_crafted_10000: Bh.p + "static/media/items_crafted_10000.aabc077dec977334d031.svg",
-      first_player_kill: Bh.p + "static/media/first_player_kill.593c147ac61f82c6ad6b.svg",
-      player_kills_50: Bh.p + "static/media/player_kills_50.1c5b92a998d50ac7bb72.svg",
-      player_kills_500: Bh.p + "static/media/player_kills_500.6552bd9457d6c50dd8a9.svg",
-      mob_kills_10: Bh.p + "static/media/mob_kills_10.f011f3a6869c1a4e0c6f.svg",
-      mob_kills_100: Bh.p + "static/media/mob_kills_100.01d535b808780bfe697c.svg",
-      mob_kills_1000: Bh.p + "static/media/mob_kills_1000.25fefa641895a995fc4b.svg",
-      fish_10: Bh.p + "static/media/fish_10.2eea38882c1145e0de02.svg",
-      fish_100: Bh.p + "static/media/fish_100.f5bbddc45dbee27edd22.svg",
-      fish_1000: Bh.p + "static/media/fish_1000.accbc187a23d5e9d8a60.svg",
-      chests_10: Bh.p + "static/media/chests_10.4f1f40e23ad15d3675e4.svg",
-      chests_100: Bh.p + "static/media/chests_100.344a7b671f74c00ab43a.svg",
-      chests_1000: Bh.p + "static/media/chests_1000.f7be606baccdfe1424f5.svg",
-      jumps_1000: Bh.p + "static/media/jumps_1000.f1cb36fbada51ee59ebf.svg",
-      jumps_25000: Bh.p + "static/media/jumps_25000.4b83d5d1ac6ed6084e95.svg",
-      jumps_250000: Bh.p + "static/media/jumps_250000.d354b8bd68f90dabdc32.svg",
-      first_emote: Bh.p + "static/media/first_emote.57cd0eaeea0433ed6f6e.svg",
-      emotes_100: Bh.p + "static/media/emotes_100.210b7019e4f10c36f036.svg",
-      modes_2: Bh.p + "static/media/modes_2.6d055f4f5217c2384aed.svg",
-      explorer: Bh.p + "static/media/explorer.a28e3883f3853cd03199.svg",
-      globetrotter: Bh.p + "static/media/globetrotter.813bd77bf01d55e1fbd4.svg",
-      logged_in: Bh.p + "static/media/logged_in.80042bef1ccdfe377067.svg",
-      mobile_app: Bh.p + "static/media/mobile_app.6233b3456250085ce385.svg",
-      own_world: Bh.p + "static/media/own_world.1918ff2f185185c1bc61.svg",
-      party_game: Bh.p + "static/media/party_game.07104669e18ad044c2d9.svg",
-      met_developer: Bh.p + "static/media/met_developer.96923ec9807edf1bde09.svg",
-      defeat_founder: Bh.p + "static/media/defeat_founder.decbf9e575954805a6c4.svg",
-      defeat_slushie: Bh.p + "static/media/defeat_slushie.06b1acbbd08bad8033f6.svg",
-      create_party: Bh.p + "static/media/create_party.192ad1529d898dcb1478.svg",
-      add_friend: Bh.p + "static/media/add_friend.b63296fb5fdba9fef6fa.svg",
-      publish_game: Bh.p + "static/media/publish_game.5d616e7be31f48a69c47.svg",
-      youtube_visit: Bh.p + "static/media/youtube_visit.085ee85f211b35a307ef.svg",
-      discord_visit: Bh.p + "static/media/discord_visit.4c449e9dcf239c66a558.svg"
+    var am = Qm(454),
+      Xm = Qm(2278),
+      Om = Qm(936),
+      nm = Qm(89),
+      gm = Qm(822),
+      Ym = Qm(785),
+      cm = Qm(790),
+      Km = Qm(32),
+      ym = Qm(774),
+      em = Qm(6702),
+      Fm = Qm(1036),
+      bm = Qm(1027),
+      Vm = Qm(42137);
+    const Dm = {
+        override: "skip:override",
+        webgl_holdback: "skip:webgl_holdback",
+        ios: "skip:ios",
+        win_old_chromium: "skip:win_old_chromium",
+        intel_gen9: "skip:intel_gen9",
+        old_intel: "skip:old_intel",
+        gpu_class_verdict: "skip:gpu_class_verdict",
+        webgl_family: "skip:webgl_family",
+        Zc: "skip:gpu_class",
+        windows_intel_unprobed: "skip:windows_intel_unprobed",
+        windows_qualcomm: "skip:windows_qualcomm",
+        vega_igpu: "skip:vega_igpu",
+        unread: "skip:unread"
+      },
+      um = 134;
+
+    function Pm(mm) {
+      if (mm.override()) return "override";
+      if (mm.heldBack()) return "webgl_holdback";
+      const xm = mm.os();
+      if ("ios" === xm) return "ios";
+      if ("windows" === xm) {
+        const xm = mm.chromiumMajor();
+        if (null !== xm && xm <= um) return "win_old_chromium"
+      }
+      if (!0 === mm.stored(ym.V)) return "intel_gen9";
+      const Qm = mm.stored(ym.W);
+      if (!0 === Qm || mm.oldIntelSeen()) return "old_intel";
+      const am = mm.stored(ym.U);
+      if ("string" === typeof am || !0 === am) return "gpu_class_verdict";
+      if (!0 === mm.stored(ym.Z)) return "webgl_family";
+      const Xm = mm.gpuClass();
+      if (null === Xm) return "unknown";
+      if (Vm.c.has(Xm) || "android_qualcomm" === Xm && mm.androidApp()) return "Zc";
+      if ("windows_intel_unknown" === Xm && !1 !== Qm) return "windows_intel_unprobed";
+      if ("windows" === xm && ("other" === Xm || "windows_amd" === Xm)) {
+        const xm = mm.gpuNames();
+        if (null === xm) return "unknown";
+        if ("other" === Xm && "qualcomm" === (0, nm.normaliseGpuVendor)(xm.vendor)) return "windows_qualcomm";
+        const Qm = (0, Om.r)(xm.renderer);
+        if ("windows_amd" === Xm && void 0 !== Qm && em.b.has(Qm)) return "vega_igpu"
+      }
+      return null
+    }
+
+    function tm(mm, xm) {
+      const Qm = null === xm || void 0 === xm ? void 0 : xm.find((mm => {
+        let {
+          brand: xm
+        } = mm;
+        return "Chromium" === xm
+      }));
+      if (void 0 !== Qm) {
+        const mm = Number.parseInt(Qm.version, 10);
+        return Number.isFinite(mm) ? mm : null
+      }
+      if (/\b(Firefox|FxiOS|Edge)\//.test(mm)) return null;
+      const am = /\bChrome\/(\d+)/.exec(mm);
+      return null === am ? null : Number.parseInt(am[1], 10)
+    }
+
+    function Jm() {
+      var mm;
+      const xm = (0, Ym.m)();
+      return "windows" === (0, nm.getOperatingSystem)() ? null === xm ? null : (0, Om.w)(xm) : (0, Om.u)(null !== (mm = null === xm || void 0 === xm ? void 0 : xm.vendor) && void 0 !== mm ? mm : "")
+    }
+    const Am = 2592e6;
+
+    function Zm() {
+      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          override: () => null !== (0, Vm.R)(),
+          heldBack: () => Fm.e,
+          os: nm.getOperatingSystem,
+          chromiumMajor: () => {
+            var mm;
+            const xm = null === (mm = navigator.userAgentData) || void 0 === mm ? void 0 : mm.brands;
+            return tm(navigator.userAgent, xm)
+          },
+          stored: mm => Km.f.getItem(mm),
+          oldIntelSeen: cm.r,
+          gpuClass: Jm,
+          androidApp: () => "mobileAndroid" === gm.siteUsed,
+          gpuNames: Ym.m
+        },
+        xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const Qm = Km.f.getItem(am._c);
+      if (null !== Qm) return function(mm, xm) {
+        if ("object" !== typeof mm || null === mm) return null;
+        const {
+          at: Qm,
+          reset: am
+        } = mm;
+        if (!0 !== am || "number" !== typeof Qm || !Number.isFinite(Qm) || xm - Qm >= Am) return null;
+        return `after:${(0,bm.g)(xm-Qm)}`
+      }(Qm, xm);
+      const Xm = !1 === Km.f.getItem(am.Uc) && "nostamp" === (0, bm.i)(!1, xm);
+      if (Xm) {
+        let xm;
+        try {
+          xm = Pm(mm)
+        } catch {
+          xm = "unread"
+        }
+        if ("unknown" === xm) return xm;
+        if (null !== xm) return Dm[xm];
+        Km.f.removeItem(am.Uc), (0, bm.b)()
+      }
+      const Om = {
+        at: xm,
+        reset: Xm
+      };
+      return Km.f.setItem(am._c, Om), Xm ? "reset" : null
+    }
+    const km = 2e4;
+    let om = !1;
+
+    function Sm() {
+      om || (om = !0, setTimeout((() => {
+        try {
+          const mm = Zm();
+          null !== mm && (0, Xm.d)({
+            id: "device.webgpu_off_reset",
+            value: mm
+          })
+        } catch (mm) {
+          console.error("The WebGPU setting's off reset failed", mm)
+        }
+      }), km))
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

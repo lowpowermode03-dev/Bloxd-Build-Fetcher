@@ -1,213 +1,285 @@
 export const id = 138;
-export const ids = [134, 138];
+export const ids = [135, 138];
 export const modules = {
-  42673: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      recoverAudio: () => vh
+  39471: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      countDecodesAs: () => em,
+      decodedAudio: () => Fm
     });
-    var xh = Bh(1123),
-      Vh = Bh(8465),
-      kh = Bh(7675);
-    let Oh = null;
+    var am = Qm(6644),
+      Xm = Qm(1117),
+      Om = Qm(8598);
+    const nm = Om.Howler,
+      gm = new Map;
+    let Ym = 0;
+    const cm = {
+        song: 0,
+        sound: 0
+      },
+      Km = new WeakMap,
+      ym = new WeakSet;
 
-    function vh(hh) {
-      var bh;
-      const Bh = Vh.howlerOutput.ctx;
-      if (!Bh) return;
-      if (null === (bh = Oh) || void 0 === bh || bh.abort(), Oh = null, "hidden" !== document.visibilityState && ("running" === Bh.state ? (0, Vh.howlerResumed)() : (0, Vh.resumeHowler)(), hh()), "running" === Bh.state) return;
-      const vh = new AbortController;
-      Oh = vh;
-      const Zh = hh => {
-        "running" !== Bh.state ? (0, xh.c)(hh.timeStamp, Vh.resumeHowler) : vh.abort()
-      };
-      for (const xh of kh.c) document.addEventListener(xh, Zh, {
-        capture: !0,
-        signal: vh.signal
-      });
-      Bh.addEventListener("statechange", (() => {
-        "running" === Bh.state && vh.abort()
-      }), {
-        signal: vh.signal
-      })
+    function em(mm, xm) {
+      return Km.set(mm, xm), mm
+    }
+
+    function Fm() {
+      return {
+        bytes: Ym,
+        songsDecoded: cm.song,
+        soundsDecoded: cm.sound
+      }
+    }
+
+    function bm(mm) {
+      if (ym.has(mm)) return;
+      ym.add(mm);
+      const xm = 1 === mm.decodeAudioData.length,
+        Qm = mm.decodeAudioData.bind(mm);
+      mm.decodeAudioData = (mm, am, Xm) => {
+        const Om = mm => {
+          const xm = nm._howls.filter((mm => "loaded" !== mm._state));
+          try {
+            null === am || void 0 === am || am(mm)
+          } finally {
+            const Qm = xm.find((mm => "loaded" === mm._state));
+            void 0 !== Qm && "string" === typeof Qm._src && function(mm, xm, Qm) {
+              var am, Xm;
+              const Om = Qm.length * Qm.numberOfChannels * Float32Array.BYTES_PER_ELEMENT,
+                nm = Km.get(mm);
+              Ym += Om - (null !== (am = null === (Xm = gm.get(xm)) || void 0 === Xm ? void 0 : Xm.bytes) && void 0 !== am ? am : 0), gm.set(xm, {
+                bytes: Om,
+                songBuffer: Vm(mm) ? Qm : null
+              }), void 0 !== nm && cm[nm]++
+            }(Qm, Qm._src, mm)
+          }
+          return mm
+        };
+        if (!xm) return Qm(mm, Om, Xm);
+        const ym = Qm(mm).then(Om);
+        return ym.catch((mm => {
+          null === Xm || void 0 === Xm || Xm(mm)
+        })), ym
+      }
+    }
+
+    function Vm(mm) {
+      return "song" === Km.get(mm) && (0, Xm.i)("userAgentData" in navigator, navigator.userAgent)
+    }(0, am.g)(Fm);
+    const Dm = Om.Howl.prototype,
+      um = Dm.init;
+    Dm.init = function(mm) {
+      return Om.Howler.volume(), nm.ctx && bm(nm.ctx), um.call(this, mm)
+    };
+    const Pm = Dm.unload;
+    Dm.unload = function() {
+      const mm = this._src,
+        xm = Pm.call(this);
+      if ("string" !== typeof mm) return xm;
+      const Qm = gm.get(mm);
+      return void 0 !== Qm && function(mm) {
+        return !nm._howls.some((xm => xm._src === mm || "string" === typeof xm._src && mm.indexOf(xm._src) >= 0))
+      }(mm) && (gm.delete(mm), Ym -= Qm.bytes, null !== Qm.songBuffer && function(mm) {
+        const {
+          port1: xm,
+          port2: Qm
+        } = new MessageChannel;
+        try {
+          for (let Qm = 0; Qm < mm.numberOfChannels; Qm++) {
+            const am = mm.getChannelData(Qm).buffer;
+            xm.postMessage(am, [am])
+          }
+        } catch (am) {
+          console.warn("A stopped song's memory waits for the garbage collector:", am)
+        } finally {
+          xm.close(), Qm.close()
+        }
+      }(Qm.songBuffer)), xm
+    };
+    const tm = Dm._cleanBuffer;
+    Dm._cleanBuffer = function(mm) {
+      const xm = mm.bufferSource,
+        Qm = tm.call(this, mm);
+      return xm && Vm(this) && (xm.buffer = null), Qm
     }
   },
-  8465: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      Howl: () => Vh.Howl,
-      Howler: () => Vh.Howler,
-      howlerOutput: () => Zh,
-      howlerResumed: () => ih,
-      musicOutput: () => wh,
-      readyAudioContext: () => Qh,
-      resumeHowler: () => Ch,
-      whenAudioOutput: () => fh
+  8598: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      Howl: () => Xm.Howl,
+      Howler: () => Xm.Howler,
+      howlerOutput: () => Ym,
+      howlerResumed: () => km,
+      musicOutput: () => Jm,
+      readyAudioContext: () => Sm,
+      resumeHowler: () => Zm,
+      whenAudioOutput: () => Dm
     });
-    var xh, Vh = Bh(8467),
-      kh = Bh(1123),
-      Oh = Bh(7675);
-    const vh = Vh.Howler,
-      Zh = vh;
+    var am, Xm = Qm(8603),
+      Om = Qm(1139),
+      nm = Qm(7856);
+    const gm = Xm.Howler,
+      Ym = gm;
 
-    function Rh() {
-      var hh, bh;
-      if (vh.ctx || !vh.usingWebAudio || "undefined" === typeof AudioContext || !(0, Oh.g)()) return;
-      const Bh = navigator.audioSession;
-      let xh;
-      "auto" === (null === Bh || void 0 === Bh ? void 0 : Bh.type) && (Bh.type = "ambient");
+    function cm() {
+      var mm, xm;
+      if (gm.ctx || !gm.usingWebAudio || "undefined" === typeof AudioContext || !(0, nm.h)()) return;
+      const Qm = navigator.audioSession;
+      let am;
+      "auto" === (null === Qm || void 0 === Qm ? void 0 : Qm.type) && (Qm.type = "ambient");
       try {
-        xh = new AudioContext({
+        am = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const Vh = xh.createGain();
-      Vh.gain.setValueAtTime(vh._muted ? 0 : null !== (hh = vh._volume) && void 0 !== hh ? hh : 1, xh.currentTime), Vh.connect(xh.destination), vh.ctx = xh, vh.masterGain = Vh, null === (bh = vh._setup) || void 0 === bh || bh.call(vh)
+      const Xm = am.createGain();
+      Xm.gain.setValueAtTime(gm._muted ? 0 : null !== (mm = gm._volume) && void 0 !== mm ? mm : 1, am.currentTime), Xm.connect(am.destination), gm.ctx = am, gm.masterGain = Xm, null === (xm = gm._setup) || void 0 === xm || xm.call(gm)
     }
-    vh._mobileUnloaded = !0;
-    const nh = vh.volume.bind(Vh.Howler);
-    vh.volume = function() {
-      return Rh(), nh(...arguments)
+    gm._mobileUnloaded = !0;
+    const Km = gm.volume.bind(Xm.Howler);
+    gm.volume = function() {
+      return cm(), Km(...arguments)
     };
-    const oh = vh.mute.bind(Vh.Howler);
-    vh.mute = hh => (Rh(), oh(hh));
-    const Wh = Vh.Howl.prototype,
-      Th = Wh.init;
-    Wh.init = function(hh) {
-      return Rh(), Th.call(this, hh)
+    const ym = gm.mute.bind(Xm.Howler);
+    gm.mute = mm => (cm(), ym(mm));
+    const em = Xm.Howl.prototype,
+      Fm = em.init;
+    em.init = function(mm) {
+      return cm(), Fm.call(this, mm)
     };
-    let Hh = [];
-    const th = vh._setup;
+    let bm = [];
+    const Vm = gm._setup;
 
-    function fh(hh) {
-      vh.ctx && vh.masterGain ? hh() : Hh.push(hh)
+    function Dm(mm) {
+      gm.ctx && gm.masterGain ? mm() : bm.push(mm)
     }
 
-    function Xh() {
-      for (; vh._html5AudioPool.length < vh.html5PoolSize;) {
-        const hh = new Audio;
-        hh._unlocked = !0, vh._releaseHtml5Audio(hh)
+    function um() {
+      for (; gm._html5AudioPool.length < gm.html5PoolSize;) {
+        const mm = new Audio;
+        mm._unlocked = !0, gm._releaseHtml5Audio(mm)
       }
-      for (const bh of vh._howls)
-        if (!bh._webAudio)
-          for (const Bh of bh._getSoundIds()) {
-            var hh;
-            const xh = null === (hh = bh._soundById(Bh)) || void 0 === hh ? void 0 : hh._node;
-            xh && !xh._unlocked && (xh._unlocked = !0, xh.load())
+      for (const xm of gm._howls)
+        if (!xm._webAudio)
+          for (const Qm of xm._getSoundIds()) {
+            var mm;
+            const am = null === (mm = xm._soundById(Qm)) || void 0 === mm ? void 0 : mm._node;
+            am && !am._unlocked && (am._unlocked = !0, am.load())
           }
     }
-    vh._setup = function() {
-      if (null === th || void 0 === th || th.call(this), vh.ctx && vh.masterGain && Hh.length > 0) {
-        const bh = Hh;
-        Hh = [];
-        for (const Bh of bh) try {
-          Bh()
-        } catch (hh) {
-          console.error("Audio output waiter failed", hh)
+    gm._setup = function() {
+      if (null === Vm || void 0 === Vm || Vm.call(this), gm.ctx && gm.masterGain && bm.length > 0) {
+        const xm = bm;
+        bm = [];
+        for (const Qm of xm) try {
+          Qm()
+        } catch (mm) {
+          console.error("Audio output waiter failed", mm)
         }
       }
-    }, (0, Oh.g)() && (vh._unlockAudio = () => {
-      const hh = vh.ctx;
-      if (vh._audioUnlocked || !hh) return;
-      vh.autoUnlock = !1;
-      const bh = hh.createBuffer(1, 1, 22050);
-      vh._scratchBuffer = bh;
-      const Bh = new AbortController;
-      let xh = "afterPaint";
-      const Vh = () => {
-          var xh;
-          if (vh._audioUnlocked) return;
-          null === (xh = vh._autoResume) || void 0 === xh || xh.call(vh);
-          const Vh = hh.createBufferSource();
-          Vh.buffer = bh, Vh.connect(hh.destination), Vh.start(0), hh.resume().catch((() => {})), Vh.onended = () => {
-            Vh.disconnect(0), vh._audioUnlocked = !0, Bh.abort();
-            for (const hh of vh._howls) hh._emit("unlock")
+    }, (0, nm.h)() && (gm._unlockAudio = () => {
+      const mm = gm.ctx;
+      if (gm._audioUnlocked || !mm) return;
+      gm.autoUnlock = !1;
+      const xm = mm.createBuffer(1, 1, 22050);
+      gm._scratchBuffer = xm;
+      const Qm = new AbortController;
+      let am = "afterPaint";
+      const Xm = () => {
+          var am;
+          if (gm._audioUnlocked) return;
+          null === (am = gm._autoResume) || void 0 === am || am.call(gm);
+          const Xm = mm.createBufferSource();
+          Xm.buffer = xm, Xm.connect(mm.destination), Xm.start(0), mm.resume().catch((() => {})), Xm.onended = () => {
+            Xm.disconnect(0), gm._audioUnlocked = !0, Qm.abort();
+            for (const mm of gm._howls) mm._emit("unlock")
           }
         },
-        Zh = () => {
-          Xh(), Vh()
+        Ym = () => {
+          um(), Xm()
         },
-        Rh = bh => {
-          if (Xh(), "inTap" === xh) {
-            if ("running" === hh.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Vh()
-          } else "afterPaint" === xh && (xh = "queued", (0, kh.c)(bh.timeStamp, (() => {
-            xh = "inTap", Vh()
+        cm = xm => {
+          if (um(), "inTap" === am) {
+            if ("running" === mm.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Xm()
+          } else "afterPaint" === am && (am = "queued", (0, Om.b)(xm.timeStamp, (() => {
+            am = "inTap", Xm()
           })))
         };
-      for (const kh of ["touchstart", "touchend"]) document.addEventListener(kh, Zh, {
+      for (const Om of ["touchstart", "touchend"]) document.addEventListener(Om, Ym, {
         capture: !0,
-        signal: Bh.signal
+        signal: Qm.signal
       });
-      for (const kh of Oh.b) document.addEventListener(kh, Rh, {
+      for (const Om of nm.b) document.addEventListener(Om, cm, {
         capture: !0,
-        signal: Bh.signal
+        signal: Qm.signal
       })
     });
-    let Kh = 0;
-    const mh = null === (xh = vh._autoSuspend) || void 0 === xh ? void 0 : xh.bind(Vh.Howler);
+    let Pm = 0;
+    const tm = null === (am = gm._autoSuspend) || void 0 === am ? void 0 : am.bind(Xm.Howler);
 
-    function wh() {
-      Qh();
+    function Jm() {
+      Sm();
       const {
-        ctx: hh,
-        masterGain: bh
-      } = vh;
-      return hh && bh ? {
-        ctx: hh,
-        destination: bh,
-        holdAwake: hh => {
-          var bh, Bh;
-          (Kh += hh ? 1 : -1, hh) ? null === (bh = vh._autoResume) || void 0 === bh || bh.call(vh): null === (Bh = vh._autoSuspend) || void 0 === Bh || Bh.call(vh)
+        ctx: mm,
+        masterGain: xm
+      } = gm;
+      return mm && xm ? {
+        ctx: mm,
+        destination: xm,
+        holdAwake: mm => {
+          var xm, Qm;
+          (Pm += mm ? 1 : -1, mm) ? null === (xm = gm._autoResume) || void 0 === xm || xm.call(gm): null === (Qm = gm._autoSuspend) || void 0 === Qm || Qm.call(gm)
         },
         sleep: () => {
-          var bh;
-          if (Kh > 0 || "suspending" === vh.state || "running" !== hh.state) return;
-          lh(), null === (bh = vh._autoSuspend) || void 0 === bh || bh.call(vh);
-          const Bh = vh._suspendTimer;
-          if (null === Bh || void 0 === Bh) return;
-          clearTimeout(Bh), vh._suspendTimer = null, vh.state = "suspending";
-          const xh = () => {
-            var hh, bh;
-            (vh.state = "suspended", vh._resumeAfterSuspend) && (delete vh._resumeAfterSuspend, null === (hh = vh._autoResume) || void 0 === hh || hh.call(vh), null === (bh = vh._autoSuspend) || void 0 === bh || bh.call(vh))
+          var xm;
+          if (Pm > 0 || "suspending" === gm.state || "running" !== mm.state) return;
+          Am(), null === (xm = gm._autoSuspend) || void 0 === xm || xm.call(gm);
+          const Qm = gm._suspendTimer;
+          if (null === Qm || void 0 === Qm) return;
+          clearTimeout(Qm), gm._suspendTimer = null, gm.state = "suspending";
+          const am = () => {
+            var mm, xm;
+            (gm.state = "suspended", gm._resumeAfterSuspend) && (delete gm._resumeAfterSuspend, null === (mm = gm._autoResume) || void 0 === mm || mm.call(gm), null === (xm = gm._autoSuspend) || void 0 === xm || xm.call(gm))
           };
-          hh.suspend().then(xh, xh)
+          mm.suspend().then(am, am)
         },
-        wake: Ch
+        wake: Zm
       } : null
     }
 
-    function lh() {
-      vh._suspendTimer && (clearTimeout(vh._suspendTimer), vh._suspendTimer = null)
+    function Am() {
+      gm._suspendTimer && (clearTimeout(gm._suspendTimer), gm._suspendTimer = null)
     }
 
-    function Ch() {
-      const hh = vh.ctx;
-      if (hh && "running" !== hh.state) {
-        if ("suspending" === vh.state) return vh._resumeAfterSuspend = !0, void hh.resume().catch((() => {}));
-        lh(), hh.resume().then(Yh, (() => {}))
+    function Zm() {
+      const mm = gm.ctx;
+      if (mm && "running" !== mm.state) {
+        if ("suspending" === gm.state) return gm._resumeAfterSuspend = !0, void mm.resume().catch((() => {}));
+        Am(), mm.resume().then(om, (() => {}))
       }
     }
 
-    function ih() {
-      "suspending" !== vh.state ? Yh() : vh._resumeAfterSuspend = !0
+    function km() {
+      "suspending" !== gm.state ? om() : gm._resumeAfterSuspend = !0
     }
 
-    function Yh() {
-      var hh;
-      vh.state = "running";
-      for (const bh of vh._howls) bh._emit("resume");
-      null === (hh = vh._autoSuspend) || void 0 === hh || hh.call(vh)
+    function om() {
+      var mm;
+      gm.state = "running";
+      for (const xm of gm._howls) xm._emit("resume");
+      null === (mm = gm._autoSuspend) || void 0 === mm || mm.call(gm)
     }
 
-    function Qh() {
-      var hh;
-      (vh.volume(), vh.ctx && vh.autoUnlock) && (null === (hh = vh._unlockAudio) || void 0 === hh || hh.call(vh))
+    function Sm() {
+      var mm;
+      (gm.volume(), gm.ctx && gm.autoUnlock) && (null === (mm = gm._unlockAudio) || void 0 === mm || mm.call(gm))
     }
-    mh && (vh._autoSuspend = () => Kh > 0 ? Vh.Howler : mh()), Promise.all([Bh.e(265), Bh.e(264)]).then((() => Bh(14119))).catch((hh => {
-      console.error("Button click sound failed to load", hh)
+    tm && (gm._autoSuspend = () => Pm > 0 ? Xm.Howler : tm()), Promise.all([Qm.e(267), Qm.e(266)]).then((() => Qm(14093))).catch((mm => {
+      console.error("Button click sound failed to load", mm)
     }))
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

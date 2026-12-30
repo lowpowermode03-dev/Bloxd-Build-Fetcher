@@ -1,4 +1,4 @@
-Bloxd build update — 2026-12-30T21:02 JST (bloxd.io=sc9uua.5741bbec, staging.bloxd.io=sc9uua.5741bbec)
+Bloxd build update — 2026-12-31T01:33 JST (bloxd.io=f61kqq.249dffbe, preprod.bloxd.io=f61kqq.249dffbe, staging.bloxd.io=f61kqq.249dffbe)
 
 Bundle files use stable Webpack paths; original CDN names and hashes remain in .monitor-state.json.
 Fixed reports: [Added](changes/added.md) · [Removed](changes/removed.md) · [Changed](changes/changed.md) · [Build History](HISTORY.md)
@@ -7,48 +7,77 @@ Readable per-file diff: [changes/changed.md](changes/changed.md)
 
 | Environment | Previous Build | Current Build | Added | Removed | Changed | Size Delta | GitHub Diff |
 |---|---|---|---:|---:|---:|---:|---|
-| bloxd.io | `damc28.c01b215b` | `sc9uua.5741bbec` | [232](changes/added.md) | [250](changes/removed.md) | [58762](changes/changed.md) | -18.31 KB | [Compare](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/91c3d96f2826ecad4eed5eb341457d773bb44d01...build/bloxd.io/sc9uua.5741bbec) · [Snapshot](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/tree/build/bloxd.io/sc9uua.5741bbec) |
-| staging.bloxd.io | `damc28.c01b215b` | `sc9uua.5741bbec` | [232](changes/added.md) | [250](changes/removed.md) | [58762](changes/changed.md) | -18.31 KB | [Compare](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/91c3d96f2826ecad4eed5eb341457d773bb44d01...build/staging.bloxd.io/sc9uua.5741bbec) · [Snapshot](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/tree/build/staging.bloxd.io/sc9uua.5741bbec) |
+| bloxd.io | `sc9uua.5741bbec` | `f61kqq.249dffbe` | [873](changes/added.md) | [874](changes/removed.md) | [32270](changes/changed.md) | -7.10 MB | [Compare](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe) · [Snapshot](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/tree/build/bloxd.io/f61kqq.249dffbe) |
+| preprod.bloxd.io | `vzkonn.8dead62b` | `f61kqq.249dffbe` | [867](changes/added.md) | [854](changes/removed.md) | [33457](changes/changed.md) | -7.06 MB | [Compare](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/preprod.bloxd.io/f61kqq.249dffbe) · [Snapshot](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/tree/build/preprod.bloxd.io/f61kqq.249dffbe) |
+| staging.bloxd.io | `sc9uua.5741bbec` | `f61kqq.249dffbe` | [873](changes/added.md) | [874](changes/removed.md) | [32270](changes/changed.md) | -7.10 MB | [Compare](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/staging.bloxd.io/f61kqq.249dffbe) · [Snapshot](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/tree/build/staging.bloxd.io/f61kqq.249dffbe) |
 
-## bloxd.io — damc28.c01b215b → sc9uua.5741bbec
+## bloxd.io — sc9uua.5741bbec → f61kqq.249dffbe
 
 ```diff
 - Files: 797 files
-+ Files: 797 files (changed 711, added 0, removed 0, unchanged 86)
-- Total size: 61.04 MB
-+ Total size: 61.03 MB (-18.31 KB)
-+ Diff items (2-char JS identifiers filtered): Added 232, Removed 250, Changed 58762
++ Files: 799 files (changed 744, added 43, removed 41, unchanged 12)
+- Total size: 61.03 MB
++ Total size: 53.92 MB (-7.10 MB)
++ Diff items (2-char JS identifiers filtered): Added 873, Removed 874, Changed 32270
 + Largest changes:
-- chunks/js/112.js decreased 57.11 KB (ca2421a6 → 5078a48c)
-+ main.js increased 42.07 KB (c01b215b → 5741bbec)
-- chunks/js/303.js decreased 16.02 KB (59188bde → 40d4a1a7)
-+ chunks/js/wasmPlay.js increased 12.90 KB (8d0bea12 → 1211d444)
-+ chunks/js/156.js increased 53 B (b4eea5d8 → 7cfa7378)
-+ chunks/js/129.js increased 27 B (c7cad68d → 122eacd3)
-- chunks/js/controller.js decreased 25 B (b1b030a4 → 2472cec6)
-- chunks/js/wasmClientGame.js decreased 23 B (3c93dcca → c9c96c06)
-- chunks/js/302.js decreased 16 B (37d79fe6 → 18a7b9ab)
-- chunks/js/152.js decreased 12 B (4401370b → 99f7c9c9)
+- chunks/js/modelCatalogue.js decreased 5.58 MB (7f5e39f5 → b7dfeb5c)
++ chunks/js/369.js increased 5.41 MB (183fc57a → dc0440f3)
+- chunks/js/367.js decreased 5.11 MB (ce46a536 → 1b72e6c7)
+- chunks/js/119.js decreased 1.52 MB (c50fcf8d → 53d4a47c)
++ chunks/js/120.js increased 1.34 MB (ef974a99 → e72728ea)
++ chunks/js/340.js increased 1.13 MB (9073cf1a → f08bac03)
+- chunks/js/338.js decreased 1006.42 KB (acc79e07 → 5be92c63)
+- chunks/js/129.js decreased 995.47 KB (122eacd3 → 9273fd84)
++ chunks/js/130.js increased 983.35 KB (eac26a1e → 249df78a)
+- chunks/js/itemSprites.js decreased 958.69 KB (26daba61 → 8fb99445)
++ Added files: chunks/css/108.css, chunks/css/111.css, chunks/css/113.css, chunks/css/120.css, chunks/css/131.css, chunks/css/133.css, chunks/css/150.css, chunks/css/155.css (+35 more)
+- Removed files: chunks/css/107.css, chunks/css/110.css, chunks/css/112.css, chunks/css/119.css, chunks/css/128.css, chunks/css/132.css, chunks/css/142.css, chunks/css/153.css (+33 more)
 ```
 
 
-## staging.bloxd.io — damc28.c01b215b → sc9uua.5741bbec
+## preprod.bloxd.io — vzkonn.8dead62b → f61kqq.249dffbe
 
 ```diff
 - Files: 797 files
-+ Files: 797 files (changed 711, added 0, removed 0, unchanged 86)
-- Total size: 61.04 MB
-+ Total size: 61.03 MB (-18.31 KB)
-+ Diff items (2-char JS identifiers filtered): Added 232, Removed 250, Changed 58762
++ Files: 799 files (changed 744, added 43, removed 41, unchanged 12)
+- Total size: 60.98 MB
++ Total size: 53.92 MB (-7.06 MB)
++ Diff items (2-char JS identifiers filtered): Added 867, Removed 854, Changed 33457
 + Largest changes:
-- chunks/js/112.js decreased 57.11 KB (ca2421a6 → 5078a48c)
-+ main.js increased 42.07 KB (c01b215b → 5741bbec)
-- chunks/js/303.js decreased 16.02 KB (59188bde → 40d4a1a7)
-+ chunks/js/wasmPlay.js increased 12.90 KB (8d0bea12 → 1211d444)
-+ chunks/js/156.js increased 53 B (b4eea5d8 → 7cfa7378)
-+ chunks/js/129.js increased 27 B (c7cad68d → 122eacd3)
-- chunks/js/controller.js decreased 25 B (b1b030a4 → 2472cec6)
-- chunks/js/wasmClientGame.js decreased 23 B (3c93dcca → c9c96c06)
-- chunks/js/302.js decreased 16 B (37d79fe6 → 18a7b9ab)
-- chunks/js/152.js decreased 12 B (4401370b → 99f7c9c9)
+- chunks/js/modelCatalogue.js decreased 5.58 MB (1f8388b2 → b7dfeb5c)
++ chunks/js/369.js increased 5.41 MB (2a085814 → dc0440f3)
+- chunks/js/367.js decreased 5.11 MB (0eae8edf → 1b72e6c7)
+- chunks/js/119.js decreased 1.52 MB (cd03cddb → 53d4a47c)
++ chunks/js/120.js increased 1.34 MB (832cffcf → e72728ea)
++ chunks/js/340.js increased 1.13 MB (43cf295e → f08bac03)
+- chunks/js/338.js decreased 1006.39 KB (1eb87048 → 5be92c63)
+- chunks/js/129.js decreased 995.44 KB (f7363672 → 9273fd84)
++ chunks/js/130.js increased 983.35 KB (d8837317 → 249df78a)
+- chunks/js/itemSprites.js decreased 958.69 KB (5b32dd47 → 8fb99445)
++ Added files: chunks/css/108.css, chunks/css/111.css, chunks/css/113.css, chunks/css/120.css, chunks/css/131.css, chunks/css/133.css, chunks/css/150.css, chunks/css/155.css (+35 more)
+- Removed files: chunks/css/107.css, chunks/css/110.css, chunks/css/112.css, chunks/css/119.css, chunks/css/128.css, chunks/css/132.css, chunks/css/142.css, chunks/css/153.css (+33 more)
+```
+
+
+## staging.bloxd.io — sc9uua.5741bbec → f61kqq.249dffbe
+
+```diff
+- Files: 797 files
++ Files: 799 files (changed 744, added 43, removed 41, unchanged 12)
+- Total size: 61.03 MB
++ Total size: 53.92 MB (-7.10 MB)
++ Diff items (2-char JS identifiers filtered): Added 873, Removed 874, Changed 32270
++ Largest changes:
+- chunks/js/modelCatalogue.js decreased 5.58 MB (7f5e39f5 → b7dfeb5c)
++ chunks/js/369.js increased 5.41 MB (183fc57a → dc0440f3)
+- chunks/js/367.js decreased 5.11 MB (ce46a536 → 1b72e6c7)
+- chunks/js/119.js decreased 1.52 MB (c50fcf8d → 53d4a47c)
++ chunks/js/120.js increased 1.34 MB (ef974a99 → e72728ea)
++ chunks/js/340.js increased 1.13 MB (9073cf1a → f08bac03)
+- chunks/js/338.js decreased 1006.42 KB (acc79e07 → 5be92c63)
+- chunks/js/129.js decreased 995.47 KB (122eacd3 → 9273fd84)
++ chunks/js/130.js increased 983.35 KB (eac26a1e → 249df78a)
+- chunks/js/itemSprites.js decreased 958.69 KB (26daba61 → 8fb99445)
++ Added files: chunks/css/108.css, chunks/css/111.css, chunks/css/113.css, chunks/css/120.css, chunks/css/131.css, chunks/css/133.css, chunks/css/150.css, chunks/css/155.css (+35 more)
+- Removed files: chunks/css/107.css, chunks/css/110.css, chunks/css/112.css, chunks/css/119.css, chunks/css/128.css, chunks/css/132.css, chunks/css/142.css, chunks/css/153.css (+33 more)
 ```

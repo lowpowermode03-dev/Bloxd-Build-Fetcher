@@ -1,608 +1,1198 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  43162: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      b: () => lm,
-      c: () => Nm,
-      d: () => am,
-      f: () => pm,
-      j: () => bm,
-      m: () => sm,
-      p: () => Im
+  13578: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => um,
+      f: () => Vm,
+      g: () => Dm,
+      k: () => bm,
+      o: () => Fm,
+      s: () => em
     });
-    var dm = Um(40010),
-      xm = Um(5e3),
-      Am = Um(5002),
-      Dm = Um(13587),
-      Bm = Um(1934),
-      Pm = Um(7287),
-      Lm = Um(50),
-      Fm = Um(65),
-      hm = Um(1361);
+    Qm(54);
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(729),
+      nm = Qm(3771),
+      gm = Qm(1469),
+      Ym = Qm(5862),
+      cm = Qm(13581),
+      Km = Qm(1375);
 
-    function bm() {
-      var mm;
-      return (0, Bm.h)(xm.c, (0, xm.D)()), (0, hm.jsx)(hm.Fragment, {
-        children: null === (mm = (0, xm.D)()) || void 0 === mm ? void 0 : mm.content
-      })
+    function ym(mm) {
+      return (0, cm.y)(mm, Om.j, cm.h, cm.k, cm.n)
     }
 
-    function am(mm) {
-      var Hm;
-      let {
-        show: Um
-      } = mm;
-      (0, Bm.h)(xm.c, (0, xm.D)());
-      const Pm = null === (Hm = (0, xm.D)()) || void 0 === Hm ? void 0 : Hm.menu;
-      return (0, Lm.useEffect)((() => {
-        var mm;
-        Um || (null === Pm || void 0 === Pm || null === (mm = Pm.onClose) || void 0 === mm || mm.call(Pm), (0, Am.s)())
-      }), [Um, Pm]), (0, Lm.useEffect)((() => Um ? (0, Dm.f)(Am.A, Am.g) : void 0), [Um]), (0, hm.jsx)(dm.b, {
-        showing: Um,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === Pm || void 0 === Pm ? void 0 : Pm.content
-      })
-    }
-    const km = new Map;
-
-    function Rm(mm) {
-      let Hm = km.get(mm);
-      return Hm || (Hm = new Pm.c, km.set(mm, Hm)), Hm
-    }
-
-    function lm(mm) {
-      let {
-        placement: Hm = "bottom"
-      } = mm;
-      const Um = (0, Lm.useRef)(null);
-      return (0, Lm.useLayoutEffect)((() => Rm(Hm).claim(Um.current)), [Hm]), (0, hm.jsx)("div", {
-        ref: Um,
-        id: `clientGameHud-${Hm}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function Im(mm) {
-      return (0, Pm.d)(Rm(mm))
-    }
-
-    function Nm(mm) {
-      let {
-        children: Hm,
-        placement: Um = "bottom"
-      } = mm;
-      const dm = Im(Um);
-      return dm ? (0, Fm.createPortal)(Hm, dm) : null
-    }
-    const sm = new Pm.c;
-
-    function pm() {
-      const mm = (0, Pm.d)(sm);
-      return (0, hm.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === mm ? void 0 : {
-          "--top-hud-floor": `${mm}px`
-        },
-        children: (0, hm.jsx)(lm, {
-          placement: "topCentre"
-        })
-      })
-    }
-  },
-  40010: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      b: () => Am
-    });
-    var dm = Um(7644),
-      xm = Um(7636);
-
-    function Am(mm) {
-      let {
-        children: Hm,
-        showing: Um,
-        globallyUniqueKey: Am,
-        alwaysMountChildren: Dm = !1,
-        doGameplayStartStopOnShow: Bm = !0,
-        keepsMovement: Pm = !1
-      } = mm;
-      return (0, xm.c)(!0, Um, Am, Pm), (0, dm.e)(Bm, Um), Um || Dm ? Hm : null
-    }
-  },
-  43173: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Dm,
-      g: () => xm,
-      k: () => Am
-    });
-    var dm = Um(50);
-
-    function xm(mm) {
-      return Bm(mm, Pm)
-    }
-
-    function Am(mm) {
-      return Bm(mm, Lm)
-    }
-
-    function Dm(mm) {
-      return `${Math.floor(mm/60)}:${String(mm%60).padStart(2,"0")}`
-    }
-
-    function Bm(mm, Hm) {
-      const [, Um] = (0, dm.useState)(null);
-      return (0, dm.useEffect)((() => {
-        if (0 === mm) return;
-        const dm = window.setInterval((() => {
-          const dm = Hm(mm);
-          Um((Hm => (null === Hm || void 0 === Hm ? void 0 : Hm.endsAt) === mm && Hm.value === dm ? Hm : {
-            endsAt: mm,
-            value: dm
-          }))
-        }), 250);
-        return () => {
-          window.clearInterval(dm)
-        }
-      }), [mm, Hm]), Hm(mm)
-    }
-
-    function Pm(mm) {
-      return (mm - performance.now()) / 1e3
-    }
-
-    function Lm(mm) {
-      return Math.max(0, Math.ceil(Pm(mm)))
-    }
-  },
-  13587: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => Am,
-      f: () => xm
-    });
-    let dm = null;
-    const xm = function(mm) {
-        const Hm = {
-          cycle: mm,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return dm = Hm, () => {
-          dm === Hm && (dm = null)
-        }
-      },
-      Am = () => {
-        var mm;
-        return null !== (mm = dm) && void 0 !== mm && mm.canCycle() ? dm.cycle : null
+    function em(mm) {
+      const xm = [];
+      for (let am = 0; am < Om.j; am++) {
+        var Qm;
+        xm.push(null !== (Qm = mm[am]) && void 0 !== Qm ? Qm : null)
       }
-  },
-  66143: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => xm
-    });
-    const dm = 1e3;
-
-    function xm(mm, Hm) {
-      const Um = performance.now() + mm;
-      return 0 !== Hm && Math.abs(Um - Hm) < dm ? Hm : Um
-    }
-  },
-  66149: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Dm
-    });
-    var dm = Um(2755),
-      xm = Um(66132),
-      Am = Um(1361);
-
-    function Dm(mm) {
-      let {
-        status: Hm,
-        cards: Um
-      } = mm;
-      const Dm = (0, dm.h)("localPlayerAlive");
-      return (0, xm.l)() ? null : (0, Am.jsxs)(Am.Fragment, {
-        children: [Hm, Dm && Um]
-      })
-    }
-  },
-  66155: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Mm,
-      f: () => Qm,
-      i: () => sm,
-      l: () => Km
-    });
-    var dm = Um(50),
-      xm = Um(1319),
-      Am = Um.n(xm),
-      Dm = Um(1844),
-      Bm = Um(1544),
-      Pm = Um(7279),
-      Lm = Um(1373),
-      Fm = Um(43173),
-      hm = Um(1140),
-      bm = Um(14),
-      am = Um(1471),
-      km = Um(17),
-      Rm = Um(66162),
-      lm = Um(66173),
-      Im = Um(1361);
-    const Nm = 10;
-
-    function sm(mm) {
-      let {
-        waiting: Hm,
-        waitingFor: Um,
-        startsAt: xm,
-        lead: Am,
-        children: Dm
-      } = mm;
-      const [Fm, am] = (0, dm.useState)(null), [Nm, sm] = (0, dm.useState)(null), {
-        isTouchScreen: Mm
-      } = (0, bm.l)(["isTouchScreen"]), Km = (0, hm.l)(Lm.t) && Mm, {
-        top: Qm,
-        belowToasts: qm
-      } = (0, Pm.T)(Fm, Nm, !1, Km);
-      (0, Rm.c)(Km ? null : Fm, Qm);
-      const cm = null === qm ? Qm : Math.max(null !== Qm && void 0 !== Qm ? Qm : 0, qm);
-      return (0, dm.useLayoutEffect)((() => {
-        km.l.Oh(lm.e)
-      }), [cm]), (0, Im.jsx)("div", {
-        ref: sm,
-        className: "LobbyStatusContainer",
-        style: null === cm ? void 0 : {
-          top: cm
-        },
-        children: (0, Im.jsxs)("div", {
-          ref: am,
-          className: "LobbyStatus",
-          children: [(0, Im.jsx)(pm, {
-            waiting: Hm,
-            waitingFor: Um,
-            startsAt: xm,
-            lead: Am
-          }), void 0 !== Dm && (0, Im.jsx)(Bm.d, {
-            level: 3,
-            surface: "hud",
-            className: "LobbyStatusRow",
-            children: Dm
-          })]
-        })
-      })
+      return xm
     }
 
-    function pm(mm) {
-      let {
-        waiting: Hm,
-        waitingFor: Um,
-        startsAt: dm,
-        lead: xm
-      } = mm;
-      const {
-        t: Dm
-      } = (0, am.I)(), Pm = (0, Fm.k)(Hm ? 0 : dm);
-      return (0, Im.jsxs)(Bm.d, {
-        level: 3,
-        surface: "hud",
-        className: "LobbyCountdown",
-        children: [void 0 !== xm && (0, Im.jsx)("span", {
-          className: "LobbyCountdownLead",
-          children: xm
-        }), Hm && (0, Im.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: void 0 === Um ? Dm("clientGameLobby:waiting") : Dm(1 === Um ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: Um
-          })
-        }), !Hm && (0, Im.jsxs)(Im.Fragment, {
-          children: [(0, Im.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: Dm("clientGameLobby:startingIn")
-          }), (0, Im.jsx)("span", {
-            className: Am()("LobbyCountdownTime", {
-              Soon: Pm < Nm
-            }),
-            children: (0, Fm.e)(Pm)
-          })]
-        })]
-      })
-    }
-
-    function Mm(mm) {
-      let {
-        count: Hm,
-        cap: Um,
-        mine: dm,
-        style: xm,
-        label: Dm,
-        className: Bm,
-        title: Pm
-      } = mm;
-      const {
-        t: Lm
-      } = (0, am.I)();
-      return (0, Im.jsxs)("span", {
-        className: Am()("LobbyPad", Bm, {
-          Mine: dm,
-          Full: Hm >= Um
-        }),
-        style: xm,
-        title: Pm,
-        children: [Dm, (0, Im.jsx)("span", {
-          className: "LobbyPadCount",
-          children: Lm("clientGameLobby:teamCount", {
-            count: Hm,
-            cap: Um
-          })
-        })]
-      })
-    }
-
-    function Km(mm) {
-      let {
-        onPad: Hm
-      } = mm;
-      const {
-        t: Um
-      } = (0, am.I)(), {
-        isTouchScreen: dm
-      } = (0, bm.l)(["isTouchScreen"]);
-      return (0, Im.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: Um(dm ? "clientGameLobby:teamHintTouch" : Hm ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function Qm(mm) {
-      let {
-        count: Hm,
-        max: Um
-      } = mm;
-      const {
-        t: dm
-      } = (0, am.I)();
-      return (0, Im.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, Im.jsx)(Dm.d, {
-          name: "user-group"
-        }), dm("clientGameLobby:players", {
-          count: Hm,
-          max: Um
-        })]
-      })
-    }
-  },
-  66173: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Fm,
-      h: () => Nm
-    });
-    var dm = Um(50),
-      xm = Um(5096),
-      Am = Um(2911),
-      Dm = Um(7033),
-      Bm = Um(7279),
-      Pm = Um(1373),
-      Lm = Um(17);
-    const Fm = "lobbyStatusMoved",
-      hm = 4,
-      bm = 1e3,
-      am = [".LobbyStatus"],
-      km = [...am, ".ChatIconWrapper", ".ChatInputWrapper"],
-      Rm = [...km, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      lm = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      Im = [...lm, ".HotBarContainer.Touch .TouchInventoryKey"];
-
-    function Nm(mm, Hm) {
-      const [Um, Nm] = (0, dm.useState)(null), sm = (0, dm.useRef)(!1);
-      sm.current = null !== Um;
-      const pm = (0, dm.useRef)(null);
-      return (0, dm.useLayoutEffect)((() => {
-        if (!mm) return;
-        let Um = !1;
-        const dm = () => {
-          const Hm = document.querySelector(Bm.m);
-          return sm.current && null !== Hm && (0, Bm.L)(Hm, mm.getBoundingClientRect(), hm)
-        };
-        let Mm = [];
-        const Km = () => {
-          var xm;
-          Mm = (0, Bm.C)(cm, Mm, [...document.querySelectorAll(`${Bm.k}, ${Bm.m}`)]);
-          const Dm = mm.getBoundingClientRect(),
-            Lm = mm => [...document.querySelectorAll(mm.join(","))].flatMap((mm => {
-              const Hm = mm.getBoundingClientRect(),
-                Um = (Hm.left + Hm.right) / 2,
-                dm = (0, Am.c)(mm) && !mm.closest(".HudPreviewStage");
-              return Hm.width > 0 && Hm.height > 0 && Um > Dm.left && Um < Dm.right && dm ? [Hm] : []
-            })),
-            Fm = Hm && matchMedia("(orientation: portrait)").matches,
-            bm = Hm && ((0, Pm.t)(window.innerWidth, window.innerHeight) || matchMedia(Pm.c).matches);
-          let sm = Fm ? km : am;
-          bm && (sm = Rm);
-          let pm = null !== (xm = (() => {
-            const mm = document.querySelector(Bm.m),
-              Hm = mm && (0, Bm.H)(mm);
-            return Um = null !== Hm && (Um || dm()), Um ? Hm : null
-          })()) && void 0 !== xm ? xm : 0;
-          for (const mm of Lm(sm)) pm = Math.max(pm, mm.bottom);
-          let Km = Fm && !bm ? window.innerHeight / 2 : window.innerHeight;
-          for (const mm of Lm(bm ? lm : Im)) Km = Math.min(Km, mm.top);
-          const Qm = {
-            top: pm + hm,
-            bottom: Math.max(pm + hm, Km - hm)
-          };
-          Nm((mm => (null === mm || void 0 === mm ? void 0 : mm.top) === Qm.top && mm.bottom === Qm.bottom ? mm : Qm))
-        };
-        let Qm = 0;
-        const qm = () => {
-            cancelAnimationFrame(Qm), Qm = requestAnimationFrame(Km)
-          },
-          cm = new ResizeObserver(qm);
-        Km(), pm.current = () => {
-          !Um && dm() && Km()
-        };
-        const Xm = setInterval(Km, bm);
-        window.addEventListener("resize", qm);
-        const tm = [(0, Lm.p)(xm.f, qm), (0, Lm.p)(Dm.e, qm), (0, Lm.p)(Fm, qm), (0, Lm.p)(Bm.f, qm)];
-        return () => {
-          pm.current = null, cm.disconnect(), clearInterval(Xm), cancelAnimationFrame(Qm), window.removeEventListener("resize", qm);
-          for (const mm of tm) mm()
-        }
-      }), [mm, Hm]), (0, dm.useLayoutEffect)((() => {
-        var mm;
-        null === (mm = pm.current) || void 0 === mm || mm.call(pm)
-      }), [Um]), Um
-    }
-  },
-  66132: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => bm,
-      h: () => lm,
-      j: () => Rm,
-      k: () => am,
-      l: () => km,
-      p: () => hm
-    });
-    var dm = Um(50),
-      xm = Um(1319),
-      Am = Um.n(xm),
-      Dm = Um(2755),
-      Bm = Um(3734),
-      Pm = Um(1544),
-      Lm = Um(1526),
-      Fm = Um(1361);
-
-    function hm() {
-      const mm = (0, Dm.h)("hiddenPlayerNames");
-      return (0, dm.useCallback)((Hm => "" === Hm ? "" : (0, Lm.f)(Hm, mm)), [mm])
+    function Fm(mm) {
+      return mm.findIndex((mm => null !== mm))
     }
 
     function bm(mm) {
-      var Hm;
       let {
-        playerId: Um
+        closed: xm,
+        closedDrawing: Qm,
+        closedHighlight: am,
+        pad: Om = !1
       } = mm;
-      const dm = null === (Hm = (0, Dm.h)("players").byId[Um]) || void 0 === Hm ? void 0 : Hm.cosmetics;
-      return (0, Fm.jsx)(Bm.c, {
-        cosmetics: null !== dm && void 0 !== dm ? dm : {}
+      return Xm()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: Om,
+        EmoteWheelOverlayClosed: xm,
+        EmoteWheelOverlayClosedDrawing: xm && Qm,
+        EmoteWheelOverlayClosedHighlight: xm && am
       })
     }
 
-    function am() {
-      return (0, Dm.g)("players", (mm => mm.localId))
+    function Vm(mm) {
+      return mm.flatMap((mm => {
+        const xm = null !== mm ? (0, Ym.e)("emote", mm) : null;
+        return null !== xm ? [xm] : []
+      }))
     }
 
-    function km() {
-      return (0, Dm.g)("connectedGame", (mm => mm.replay))
+    function Dm(mm, xm, Qm) {
+      const am = null !== xm ? mm[xm] : null;
+      return null !== am ? (0, nm.h)(am).displayName : Qm("emotes:pickEmote")
     }
 
-    function Rm(mm) {
+    function um(mm) {
       let {
-        icon: Hm,
-        value: Um,
-        label: dm,
-        gold: xm = !1,
-        surface: Dm
+        slots: xm,
+        highlightedSlotIdx: Qm,
+        centreLabel: am,
+        onSelect: em
       } = mm;
-      return (0, Fm.jsxs)(Pm.d, {
-        level: 2,
-        surface: Dm,
-        className: "MatchStat",
-        children: [(0, Fm.jsxs)("b", {
-          className: Am()("FullyFancyText", {
-            Gold: xm
-          }),
-          children: [Hm, Um]
-        }), (0, Fm.jsx)("span", {
-          className: "SmallTextBold",
-          children: dm
+      const {
+        t: Fm
+      } = (0, gm.A)();
+      return (0, Km.jsxs)("div", {
+        className: "EmoteWheel",
+        style: {
+          width: 2 * cm.x + "rem",
+          height: 2 * cm.x + "rem"
+        },
+        children: [(0, Km.jsxs)("svg", {
+          className: "EmoteWheelSvg",
+          viewBox: `0 0 ${cm.p} ${cm.p}`,
+          children: [xm.map(((mm, xm) => (0, Km.jsx)("path", {
+            d: ym(xm),
+            "data-click-sound": em && null !== mm ? "on" : void 0,
+            className: Xm()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: xm === Qm,
+              EmoteWheelWedgeDisabled: null === mm
+            }),
+            onClick: xm => {
+              xm.stopPropagation(), null !== mm && (null === em || void 0 === em || em(mm))
+            },
+            "aria-label": null !== mm ? (0, nm.h)(mm).displayName : Fm("emotes:emptySlot")
+          }, xm))), (0, Km.jsx)("circle", {
+            className: "EmoteWheelOuterRing",
+            cx: cm.h,
+            cy: cm.h,
+            r: cm.n
+          }), (0, Km.jsx)("circle", {
+            className: "EmoteWheelInnerRing",
+            cx: cm.h,
+            cy: cm.h,
+            r: cm.k
+          }), null !== Qm && (0, Km.jsx)("path", {
+            className: "EmoteWheelWedgeOutline",
+            d: ym(Qm)
+          })]
+        }), xm.map(((mm, xm) => {
+          const am = (0, cm.A)(xm, Om.j),
+            nm = cm.e * Math.cos(am),
+            gm = cm.e * Math.sin(am);
+          return (0, Km.jsx)("div", {
+            className: Xm()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: xm === Qm,
+              EmoteWheelSlotIconDisabled: null === mm
+            }),
+            style: {
+              left: `calc(50% + ${nm}rem)`,
+              top: `calc(50% + ${gm}rem)`,
+              backgroundImage: null !== mm ? `url(${(0,Ym.e)("emote",mm)})` : void 0
+            },
+            "aria-hidden": !0
+          }, xm)
+        })), (0, Km.jsx)("div", {
+          className: "EmoteWheelHint SmallTextBold",
+          children: am
         })]
       })
     }
-
-    function lm(mm) {
-      let {
-        children: Hm
-      } = mm;
-      return (0, Fm.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: Hm
-      })
-    }
   },
-  66165: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => Bm
+  13570: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => sm,
+      d: () => Tm,
+      f: () => rm
     });
-    var dm = Um(50),
-      xm = Um(7279),
-      Am = Um(17),
-      Dm = Um(2438);
+    var am = Qm(54),
+      Xm = Qm(7656),
+      Om = Qm(1394),
+      nm = Qm(1920),
+      gm = Qm(23),
+      Ym = Qm(7078),
+      cm = Qm(3771),
+      Km = Qm(729),
+      ym = Qm(2695),
+      em = Qm(2762),
+      Fm = Qm(1469),
+      bm = Qm(16),
+      Vm = Qm(2162),
+      Dm = Qm(13578),
+      um = Qm(13583),
+      Pm = Qm(13581),
+      tm = Qm(13587),
+      Jm = Qm(13477),
+      Am = Qm(13593),
+      Zm = Qm(5440),
+      km = Qm(13598),
+      om = (Qm(13631), Qm(1375));
+    let Sm = null;
 
-    function Bm(mm, Hm, Um, Bm) {
-      const Pm = (0, dm.useRef)(Bm);
-      Pm.current = Bm, (0, dm.useLayoutEffect)((() => {
-        if (!mm) return;
-        const {
-          offsetVar: Hm,
-          gapRem: dm,
-          find: Bm,
-          watch: Lm
-        } = Um, Fm = mm => {
-          const Um = null === mm ? "" : `${mm}px`;
-          document.body.style.getPropertyValue(Hm) !== Um && (document.body.style.setProperty(Hm, Um), Am.l.Oh(xm.f))
-        }, hm = new ResizeObserver((() => {
-          am()
-        }));
-        hm.observe(mm);
-        let bm = [];
-        const am = () => {
-          var Hm;
-          (() => {
-            const mm = [xm.k, ...void 0 === Lm ? [] : [Lm]].map((mm => document.querySelector(mm))).filter((mm => null !== mm));
-            bm = (0, xm.C)(hm, bm, mm)
-          })();
-          const Um = mm.getBoundingClientRect(),
-            Am = Bm(Um);
-          if (null === (Hm = Pm.current) || void 0 === Hm || Hm.call(Pm, Am ? {
-              part: Am,
-              rect: Um
-            } : null), !Am) return void Fm(null);
-          const am = dm * (0, Dm.getRemInPx)(),
-            km = Am.getBoundingClientRect().top - parseFloat(getComputedStyle(Am).marginTop);
-          Fm(Math.max(Math.ceil(am), Math.ceil(Um.bottom + xm.s - km)))
+    function Tm() {
+      return null !== Sm
+    }
+
+    function rm() {
+      return "pad" === Sm
+    }
+
+    function dm() {
+      return "inGame" === bm.e.get("gameState") && !(0, Vm.s)()
+    }
+    const sm = (0, am.memo)((function() {
+      const {
+        t: mm
+      } = (0, Fm.A)(), {
+        userContext: xm
+      } = (0, Om.d)(), [Qm, bm] = (0, am.useState)(null), [rm, sm] = (0, am.useState)(null), Gm = (0, am.useRef)(null), fm = (0, am.useCallback)((mm => {
+        Gm.current = mm, sm(mm)
+      }), []), hm = (0, am.useRef)(0), Um = (0, am.useRef)(null), Nm = (0, am.useRef)({
+        x: 0,
+        y: 0
+      }), wm = (0, am.useRef)(null), [Im, Em] = (0, am.useState)(0), Bm = (0, am.useMemo)((() => {
+        const mm = (0, Zm.v)(xm);
+        return (0, Dm.s)(mm)
+      }), [xm, Im, xm.getOwnedCosmeticPacks(), xm.dailyDrop]), {
+        keptInPlace: pm,
+        closedDrawing: lm,
+        closedHighlightSlotIdx: Mm,
+        faceKey: im,
+        noteOpen: Wm,
+        noteClose: jm
+      } = (0, km.j)(Bm, Tm);
+      (0, em.c)("cosmeticsUpdated", (mm => {
+        mm.some((mm => mm.local && "emote" === mm.CQ)) && Em((mm => mm + 1))
+      }));
+      const qm = (0, am.useRef)(!1),
+        zm = (0, am.useCallback)((function(mm) {
+          let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === mm && (0, tm.h)(), qm.current = xm, Wm(mm), Nm.current = {
+            x: 0,
+            y: 0
+          }, fm(null), bm(mm)
+        }), [fm, Wm]),
+        Lm = (0, am.useCallback)((() => {
+          jm(), bm(null), fm(null), Nm.current = {
+            x: 0,
+            y: 0
+          }
+        }), [fm, jm]),
+        Cm = (0, am.useCallback)((mm => {
+          if (Date.now() < hm.current) return;
+          const xm = (0, cm.h)(mm),
+            Qm = !!xm.holdUntilMove,
+            am = Qm ? 600 : Math.ceil(1e3 * xm.animation.animation_length / cm.b) + 200;
+          hm.current = Date.now() + am, Um.current = mm, ym.gameBridge.send("playEmote", mm), ym.gameBridge.send("applyTemporaryThirdPerson", Qm ? {} : {
+            durationMs: am
+          })
+        }), []);
+      (0, nm.d)("requestToggleEmoteWheel", (() => {
+        null === Qm ? dm() && zm("click") : Lm()
+      })), (0, nm.d)("requestEmoteWheelHoldOpen", (() => {
+        null === Qm && dm() && zm((0, um.e)() ? "hold" : "click")
+      })), (0, nm.d)("requestEmoteWheelPadOpen", (mm => {
+        null !== Qm || !dm() || (0, Jm.c)() || (0, Am.t)() || zm("pad", mm)
+      })), (0, nm.d)("requestEmoteRepeatLast", (() => {
+        if (null !== Qm || !dm() || (0, Jm.c)() || (0, Am.t)()) return;
+        const mm = Um.current;
+        null !== mm && Bm.includes(mm) ? Cm(mm) : zm("pad", !0)
+      }));
+      const Rm = () => {
+        const mm = Gm.current,
+          xm = null !== mm ? Bm[mm] : null;
+        null !== xm && "pad" === Qm && Date.now() < hm.current || (Lm(), null !== xm && Cm(xm))
+      };
+      (0, nm.d)("emoteWheelPadAim", (mm => {
+        if ("pad" !== Qm) return;
+        const xm = (0, Pm.G)(mm, Km.j, Gm.current);
+        fm(null !== xm && null !== Bm[xm] ? xm : null)
+      })), (0, nm.d)("requestEmoteWheelPadCommit", (mm => {
+        "pad" !== Qm || mm && qm.current || Rm()
+      })), (0, nm.d)("appManagerUpdated|activeInputDevice", (mm => {
+        null !== Qm && "pad" === Qm !== ("gamepad" === mm) && Lm()
+      })), (0, am.useLayoutEffect)((() => (Sm = Qm, (0, Ym.w)("emoteWheel", "pad" === Qm), gm.k.LK(Ym.m), () => {
+        Sm = null, (0, Ym.w)("emoteWheel", !1), gm.k.LK(Ym.m)
+      })), [Qm]), (0, nm.d)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === Qm && Rm()
+      })), (0, nm.d)("requestEmoteWheelClose", (() => {
+        null !== Qm && Lm()
+      })), (0, nm.d)("appManagerUpdated|gameState", (mm => {
+        "inGame" !== mm && Lm()
+      })), (0, nm.d)("appManagerUpdated|menuStack", (() => {
+        (0, Vm.s)() && Lm()
+      })), (0, nm.d)("pointerLockUpdate", (mm => {
+        mm || "hold" !== Qm || Lm()
+      })), (0, am.useEffect)((() => {
+        if (null === Qm) return;
+        const mm = mm => {
+          "Escape" === mm.key && (mm.stopImmediatePropagation(), mm.preventDefault(), Lm())
         };
-        am(), window.addEventListener("resize", am);
-        const km = setInterval(am, xm.b);
-        return () => {
-          var mm;
-          clearInterval(km), hm.disconnect(), window.removeEventListener("resize", am), Fm(null), null === (mm = Pm.current) || void 0 === mm || mm.call(Pm, null)
+        return document.addEventListener("keydown", mm, !0), () => {
+          document.removeEventListener("keydown", mm, !0)
         }
-      }), [mm, Hm, Um])
+      }), [Qm, Lm]), (0, Xm.e)(!0, "click" === Qm, "EmoteWheelOverlay"), (0, am.useEffect)((() => {
+        if ("hold" === Qm) return ym.gameBridge.send("holdEmoteWheel", !0), () => {
+          ym.gameBridge.send("holdEmoteWheel", !1)
+        }
+      }), [Qm]), (0, am.useEffect)((() => {
+        if ("hold" !== Qm) return;
+        const mm = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          xm = Pm.x * mm,
+          am = Pm.t * mm,
+          Xm = mm => {
+            let Qm = Nm.current.x + mm.movementX,
+              Xm = Nm.current.y + mm.movementY;
+            const Om = Math.hypot(Qm, Xm);
+            if (Om > xm) {
+              const mm = xm / Om;
+              Qm *= mm, Xm *= mm
+            }
+            Nm.current = {
+              x: Qm,
+              y: Xm
+            }, fm(function(mm, xm, Qm, am) {
+              if (Math.hypot(mm, xm) < Qm) return null;
+              const Xm = (0, Pm.z)(mm, xm, Km.j);
+              return null === am[Xm] ? null : Xm
+            }(Qm, Xm, am, Bm))
+          };
+        return document.addEventListener("mousemove", Xm), () => {
+          document.removeEventListener("mousemove", Xm)
+        }
+      }), [Qm, Bm, fm]);
+      const Hm = null === Qm,
+        mx = !Hm || pm;
+      if ((0, am.useLayoutEffect)((() => {
+          var mm;
+          null === (mm = wm.current) || void 0 === mm || mm.toggleAttribute("inert", Hm)
+        }), [Hm, mx]), !mx) return null;
+      const xx = Hm ? Mm : "hold" === Qm || "pad" === Qm ? rm : null,
+        Qx = (0, Dm.g)(Bm, Hm ? Mm : rm, mm);
+      return (0, om.jsx)("div", {
+        ref: wm,
+        className: (0, Dm.k)({
+          closed: Hm,
+          closedDrawing: lm,
+          closedHighlight: null !== Mm,
+          pad: "pad" === Qm
+        }),
+        "aria-hidden": !!Hm || void 0,
+        onMouseDown: Hm ? void 0 : mm => {
+          mm.target === mm.currentTarget && Lm()
+        },
+        children: (0, om.jsx)(Dm.c, {
+          slots: Bm,
+          highlightedSlotIdx: xx,
+          centreLabel: Qx,
+          onSelect: Hm ? void 0 : mm => {
+            Lm(), Cm(mm)
+          }
+        }, im)
+      })
+    }))
+  },
+  13519: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      f: () => Om
+    });
+    var am = Qm(2670);
+    const Xm = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Om = mm => "string" === typeof mm.icon && "" !== mm.icon && "string" === typeof mm.keycode && Xm.test(mm.keycode),
+      nm = mm => "Space" === mm ? "_" : am.l[mm]
+  },
+  13583: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Xm
+    });
+    var am = Qm(16);
+
+    function Xm() {
+      return !am.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  66162: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Dm
+  13607: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => ym,
+      e: () => Vm,
+      g: () => bm,
+      k: () => tm,
+      n: () => Dm,
+      o: () => Pm,
+      p: () => um
     });
-    var dm = Um(7279),
-      xm = Um(66165);
-    const Am = {
-      offsetVar: "--clientGameToastsOffset",
-      gapRem: .6,
-      find: mm => {
-        const Hm = document.querySelector(dm.m);
-        return Hm && (0, dm.F)(Hm, mm) ? Hm : null
-      },
-      watch: dm.m
-    };
+    var am = Qm(54),
+      Xm = Qm(5072),
+      Om = Qm(23),
+      nm = Qm(16),
+      gm = Qm(13611),
+      Ym = Qm(13601),
+      cm = Qm(922),
+      Km = Qm(5820);
+    const ym = 2e3,
+      em = 2,
+      Fm = 8;
 
-    function Dm(mm, Hm, Um) {
-      (0, xm.d)(mm, Hm, Am, Um && (mm => {
-        Um(null !== mm && (0, dm.O)(mm.part, mm.rect))
+    function bm(mm, xm) {
+      let {
+        lowPriority: Qm = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const am = mm.map((mm => {
+        const xm = new Image;
+        return Qm && (xm.fetchPriority = "low"), xm.src = mm, xm.decode().catch((() => {}))
+      }));
+      return new Promise((mm => {
+        const Qm = setTimeout((() => {
+          mm("timed out")
+        }), xm);
+        Promise.all(am).then((() => {
+          clearTimeout(Qm), mm("decoded")
+        }))
       }))
     }
-  }
+
+    function Vm(mm) {
+      let xm = 0,
+        Qm = 0;
+      const am = () => {
+        xm++, xm > em ? mm() : Qm = requestAnimationFrame(am)
+      };
+      return Qm = requestAnimationFrame(am), () => {
+        cancelAnimationFrame(Qm)
+      }
+    }
+
+    function Dm(mm) {
+      let xm = () => {};
+      const Qm = () => {
+        xm = (0, cm.d)((xm => {
+          xm.timeRemaining() < Fm ? Qm() : mm()
+        }))
+      };
+      return Qm(), () => {
+        xm()
+      }
+    }
+
+    function um(mm, xm) {
+      let Qm = () => {},
+        am = null;
+      const Xm = () => {
+        Qm = mm((() => {
+          const mm = (0, Km.e)();
+          null !== mm ? (am = mm, xm(mm)) : Qm = (0, Km.u)(Xm)
+        }))
+      };
+      return Xm(), () => {
+        var mm;
+        Qm(), null === (mm = am) || void 0 === mm || mm()
+      }
+    }
+
+    function Pm(mm, xm) {
+      return um((xm => function(mm, xm) {
+        let Qm, am = !1,
+          Xm = () => {};
+        const Om = () => {
+          if (am) return;
+          const nm = mm.pollMsUntilIdle();
+          nm > 0 ? Qm = setTimeout(Om, nm) : Xm = (0, cm.d)((Qm => {
+            am || (Qm.timeRemaining() < Fm || mm.pollMsUntilIdle() > 0 ? Om() : xm())
+          }))
+        };
+        return Om(), () => {
+          am = !0, clearTimeout(Qm), Xm()
+        }
+      }(mm, xm)), xm)
+    }
+
+    function tm(mm, xm) {
+      let {
+        drawsOnShow: Qm = !1,
+        keepsWatching: cm = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Km = Qm || cm,
+        ym = (0, Xm.h)(),
+        [em, Fm] = (0, am.useState)((() => ym.shown || !Km && nm.e.get("isAppSkipped"))),
+        [bm, Dm] = (0, am.useState)(!1);
+      return (0, am.useEffect)((() => {
+        if (em) return;
+        let Qm, am = !1,
+          Xm = () => {},
+          bm = performance.now(),
+          um = () => {},
+          tm = !Km,
+          Jm = null,
+          Am = null,
+          Zm = !1,
+          km = null,
+          om = () => {};
+        const Sm = () => {
+            var mm;
+            om(), null === (mm = km) || void 0 === mm || mm.stop(), km = null
+          },
+          Tm = xm => {
+            am || (am = !0, Sm(), Fm(!0), (0, gm.F)(mm, xm, performance.now() - bm))
+          },
+          rm = Km ? () => {} : ym.whenShown((() => {
+            Tm("cut short as the in-game UI showed")
+          })),
+          dm = Om.k.subscribe("appManagerUpdated|isAppSkipped", (xm => {
+            if (xm && tm && cm && null !== Am) Qm = Am, tm = !1, Zm = !0, Xm(), Xm = () => {}, Sm(), om = () => {}, Dm(!0), Jm = Qm, (0, gm.F)(mm, "paused by a full-screen prompt", performance.now() - bm);
+            else if (xm && tm) Tm("cut short by a full-screen prompt");
+            else if (!xm && null !== Jm) {
+              const mm = Jm;
+              Jm = null, mm()
+            }
+            var Qm
+          }));
+        return tm && nm.e.get("isAppSkipped") && Tm("cut short by a full-screen prompt"), am || xm({
+          over: () => am,
+          paused: () => Zm,
+          afterFrames: mm => {
+            Zm || (Xm = Vm((() => {
+              am || Zm || mm()
+            })))
+          },
+          whenShown: mm => {
+            const xm = () => {
+              am || (tm = !0, Zm ? (Zm = !1, mm(), Dm(!1)) : (bm = performance.now(), mm()))
+            };
+            cm && (Am = xm), um = ym.whenShown((() => {
+              nm.e.get("isAppSkipped") ? Jm = xm : xm()
+            }))
+          },
+          whenIdle: mm => {
+            Zm || (om = Pm(km ??= (0, Ym.e)(), (xm => {
+              am || Zm ? xm() : mm(xm)
+            })))
+          },
+          after: (mm, xm) => {
+            Qm = setTimeout((() => {
+              am || xm()
+            }), mm)
+          },
+          finish: Tm
+        }), () => {
+          am = !0, clearTimeout(Qm), Xm(), Sm(), rm(), um(), Om.k.unsubscribe(dm)
+        }
+      }), []), !em && !bm
+    }
+  },
+  13581: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      A: () => Km,
+      E: () => em,
+      G: () => Fm,
+      e: () => Om,
+      h: () => gm,
+      k: () => cm,
+      n: () => Ym,
+      p: () => nm,
+      t: () => Xm,
+      x: () => am,
+      y: () => bm,
+      z: () => ym
+    });
+    const am = 14,
+      Xm = 6,
+      Om = (am + Xm) / 2,
+      nm = 200,
+      gm = nm / 2,
+      Ym = nm / 2 - 1,
+      cm = Xm / am * (nm / 2),
+      Km = (mm, xm) => -Math.PI / 2 + 2 * mm * Math.PI / xm,
+      ym = (mm, xm, Qm) => {
+        const am = 2 * Math.PI / Qm;
+        return (Math.round((Math.atan2(xm, mm) + Math.PI / 2) / am) % Qm + Qm) % Qm
+      },
+      em = .5,
+      Fm = (mm, xm, Qm) => Math.hypot(mm.x, mm.y) < em ? Qm : ym(mm.x, mm.y, xm),
+      bm = (mm, xm, Qm, am, Xm) => {
+        const Om = Math.PI / xm,
+          nm = Km(mm, xm),
+          gm = nm - Om,
+          Ym = nm + Om,
+          cm = (mm, xm) => `${Qm+mm*Math.cos(xm)} ${Qm+mm*Math.sin(xm)}`;
+        return [`M ${cm(am,gm)}`, `L ${cm(Xm,gm)}`, `A ${Xm} ${Xm} 0 0 1 ${cm(Xm,Ym)}`, `L ${cm(am,Ym)}`, `A ${am} ${am} 0 0 0 ${cm(am,gm)}`, "Z"].join(" ")
+      }
+  },
+  13598: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => ym,
+      f: () => Fm,
+      j: () => bm
+    });
+    var am = Qm(54),
+      Xm = Qm(16),
+      Om = Qm(13601),
+      nm = Qm(13607),
+      gm = Qm(5820),
+      Ym = Qm(13578),
+      cm = Qm(13611),
+      Km = Qm(2338);
+    const ym = 150,
+      em = 1e3;
+
+    function Fm() {
+      const mm = (0, Km.k)("wheelClosedDraw");
+      return "zero" === mm || "off" === mm ? mm : "nearZero"
+    }
+
+    function bm(mm, xm) {
+      const [Qm, Km] = (0, am.useState)(!1), [bm, Vm] = (0, am.useState)(!1), [Dm, um] = (0, am.useState)(null), [Pm, tm] = (0, am.useState)(0), Jm = (0, am.useRef)(null), Am = (0, am.useRef)(mm);
+      Am.current = mm;
+      const Zm = (0, am.useRef)(xm);
+      Zm.current = xm;
+      const km = (0, am.useRef)(!1),
+        om = (0, am.useCallback)((() => {
+          km.current && (km.current = !1, (0, cm.o)(Am.current))
+        }), []);
+      (0, am.useEffect)((() => om), [om]);
+      const Sm = (0, am.useCallback)((mm => {
+        const xm = Jm.current;
+        km.current = !0, (0, cm.z)(mm, Am.current, null !== xm), null !== xm && (xm(), tm((mm => mm + 1))), Km(!0)
+      }), []);
+      return (0, am.useEffect)((() => {
+        const mm = Fm();
+        if ("off" === mm) return void(0, cm.k)();
+        const xm = "nearZero" === mm,
+          Qm = xm ? "closed draw" : "closed raster at opacity 0",
+          am = (0, Om.e)(),
+          bm = performance.now();
+        let Dm, Pm = !1,
+          tm = () => {},
+          km = () => {};
+        const om = () => {
+            tm(), km(), clearTimeout(Dm)
+          },
+          Sm = mm => {
+            Pm = !0, am.stop(), (0, cm.r)(mm, performance.now() - bm, xm ? .004 : 0)
+          },
+          Tm = mm => {
+            tm = (0, nm.o)(am, (xm => {
+              if (Zm.current() || Xm.e.get("isAppSkipped")) return xm(), void(Dm = setTimeout((() => {
+                Tm(mm)
+              }), em));
+              mm(xm)
+            }))
+          },
+          rm = () => {
+            Tm((mm => {
+              if ((0, gm.p)("emote wheel highlight")) return mm(), void Sm("its highlight drawn in the join's waits");
+              const am = (0, Ym.o)(Am.current);
+              if (am < 0) return mm(), void Sm("with no emote to highlight");
+              const Xm = () => {
+                Jm.current = null, um(null), Vm(!1)
+              };
+              Jm.current = () => {
+                om(), Xm(), rm()
+              }, Vm(xm), um(am);
+              const Om = (0, gm.r)("emote wheel highlight");
+              km = (0, nm.e)((() => {
+                Dm = setTimeout((() => {
+                  Xm(), (0, cm.v)(Qm, Am.current), xm && Om(), mm(), Sm("with its highlight")
+                }), ym)
+              }))
+            }))
+          };
+        return Tm((mm => {
+          Km(!0), Vm(xm);
+          const am = (0, gm.r)("emote wheel closed");
+          km = (0, nm.e)((() => {
+            Vm(!1), (0, cm.v)(Qm, Am.current), xm && am(), mm(), (0, gm.p)("emote wheel highlight") ? Sm("its highlight drawn in the join's waits") : (0, nm.g)((0, Ym.f)(Am.current), nm.d).then((() => {
+              Pm || rm()
+            }))
+          }))
+        })), () => {
+          Pm = !0, om(), am.stop(), Jm.current = null
+        }
+      }), []), {
+        keptInPlace: Qm,
+        closedDrawing: bm,
+        closedHighlightSlotIdx: Dm,
+        faceKey: Pm,
+        noteOpen: Sm,
+        noteClose: om
+      }
+    }
+  },
+  13651: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => nm
+    });
+    var am = Qm(54),
+      Xm = Qm(13546),
+      Om = Qm(5067);
+
+    function nm() {
+      const mm = (0, Om.j)("shopInfo"),
+        [, xm] = (0, am.useState)((() => (0, Xm.c)(mm)));
+      return (0, Om.h)("shopInfo", (mm => {
+        xm((0, Xm.c)(mm))
+      })), !(0, Xm.c)(mm)
+    }
+  },
+  13514: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      i: () => nm,
+      k: () => gm,
+      m: () => Xm
+    });
+    var am = Qm(13519);
+    const Xm = mm => {
+        const xm = [];
+        mm.holdingGun && xm.push({
+          kind: "reload"
+        }), mm.touchscreenActionButton && xm.push({
+          kind: "touchButton",
+          label: mm.touchscreenActionButton
+        });
+        for (const Om of null !== (Qm = null === (Xm = mm.customButtons) || void 0 === Xm ? void 0 : Xm.filter(am.f)) && void 0 !== Qm ? Qm : []) {
+          var Qm, Xm;
+          xm.push({
+            kind: "customButton",
+            id: Om.id,
+            icon: Om.icon,
+            description: Om.description
+          })
+        }
+        return xm
+      },
+      Om = mm => mm.length >= 2,
+      nm = mm => "specialAction" !== mm.kind,
+      gm = (mm, xm) => {
+        if (null === mm || null === xm) return mm === xm;
+        if (mm.kind !== xm.kind) return !1;
+        switch (mm.kind) {
+          case "reload":
+            return !0;
+          case "specialAction":
+            return mm.action === xm.action;
+          case "customButton":
+            return mm.id === xm.id && mm.icon === xm.icon;
+          case "touchButton":
+            return mm.label === xm.label
+        }
+      }
+  },
+  13507: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Km,
+      f: () => Fm,
+      h: () => ym,
+      i: () => bm
+    });
+    var am = Qm(54),
+      Xm = Qm(23),
+      Om = Qm(1920),
+      nm = Qm(13514),
+      gm = Qm(13523);
+    let Ym = null;
+    const cm = () => Ym,
+      Km = mm => {
+        (0, nm.k)(Ym, mm) || (Ym = mm, Xm.k.LK(gm.g, Ym))
+      },
+      ym = () => {
+        const [mm, xm] = (0, am.useState)(cm);
+        return (0, Om.d)(gm.g, xm), mm
+      };
+    let em = !1;
+    const Fm = mm => {
+        mm !== em && (em = mm, Xm.k.LK(gm.h, mm))
+      },
+      bm = () => {
+        const [mm, xm] = (0, am.useState)(em);
+        return (0, Om.d)(gm.h, xm), mm
+      }
+  },
+  13523: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Om,
+      g: () => am,
+      h: () => Xm,
+      k: () => gm,
+      m: () => Ym,
+      p: () => cm,
+      s: () => nm
+    });
+    const am = "controllerActionHintChanged",
+      Xm = "controllerActionWheelHintChanged",
+      Om = "controllerOpenChat",
+      nm = "controllerSneakToggledChanged",
+      gm = "controllerAttackLatchedChanged",
+      Ym = "controllerDropStackHoldChanged",
+      cm = "controllerPickBlockHintChanged"
+  },
+  13448: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => nm,
+      g: () => Om,
+      k: () => Ym,
+      o: () => gm
+    });
+    var am = Qm(1920),
+      Xm = Qm(1872);
+    const Om = "controllerInventoryCursorChanged",
+      nm = {
+        showing: !1,
+        kind: null,
+        holding: !1,
+        slotHasItem: !1,
+        pressHints: null,
+        hasCategories: !1,
+        hasList: !1,
+        openButtonCloses: !1,
+        steppingSlots: !1,
+        quickMoveToHotbar: !1,
+        dropStackHold: null,
+        hotbarPicking: !1
+      },
+      gm = () => {
+        var mm, xm;
+        return (0, am.h)(Om, null !== (mm = null === (xm = (0, Xm.d)()) || void 0 === xm ? void 0 : xm.getInventoryCursorState()) && void 0 !== mm ? mm : nm)
+      },
+      Ym = () => {
+        var mm, xm;
+        return null !== (mm = null === (xm = (0, Xm.d)()) || void 0 === xm ? void 0 : xm.isPadSteppingSlots()) && void 0 !== mm && mm
+      }
+  },
+  13442: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => em,
+      e: () => gm,
+      f: () => Ym,
+      g: () => nm,
+      h: () => Om,
+      i: () => Km,
+      j: () => ym
+    });
+    let am = null;
+    const Xm = new Set,
+      Om = mm => (am = mm, () => {
+        if (am === mm) {
+          am = null;
+          for (const mm of Xm) mm()
+        }
+      }),
+      nm = mm => (Xm.add(mm), () => {
+        Xm.delete(mm)
+      }),
+      gm = () => am,
+      Ym = () => null !== am;
+    let cm = null;
+    const Km = mm => {
+        cm = mm
+      },
+      ym = () => {
+        const mm = cm;
+        return cm = null, mm
+      },
+      em = (mm, xm) => {
+        var Qm, am;
+        return null !== (Qm = null !== (am = mm.find((mm => mm.element === xm))) && void 0 !== am ? am : mm.find((mm => mm.element.contains(xm)))) && void 0 !== Qm ? Qm : null
+      }
+  },
+  13452: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      g: () => nm
+    });
+    var am = Qm(54);
+    const Xm = new WeakMap,
+      Om = mm => {
+        var xm, Qm;
+        return null !== (xm = null === (Qm = Xm.get(mm)) || void 0 === Qm ? void 0 : Qm.current) && void 0 !== xm ? xm : null
+      },
+      nm = (mm, xm) => {
+        const Qm = (0, am.useRef)(xm);
+        Qm.current = xm;
+        const Om = (0, am.useRef)(null);
+        (0, am.useEffect)((() => {
+          const xm = mm.current,
+            am = Om.current;
+          xm !== am && (am && Xm.get(am) === Qm && Xm.delete(am), Om.current = xm, xm && Xm.set(xm, Qm))
+        })), (0, am.useEffect)((() => () => {
+          const mm = Om.current;
+          mm && Xm.get(mm) === Qm && Xm.delete(mm), Om.current = null
+        }), [])
+      }
+  },
+  13638: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => nm,
+      e: () => Ym,
+      i: () => gm
+    });
+    Qm(23);
+    var am = Qm(2686),
+      Xm = Qm(1872),
+      Om = Qm(1851);
+    const nm = mm => {
+        var xm, Qm;
+        return (0, Om.k)() && null !== (xm = null === (Qm = (0, Xm.d)()) || void 0 === Qm ? void 0 : Qm.getGlyphForNoaAction(mm)) && void 0 !== xm ? xm : null
+      },
+      gm = "controllerGlyph:",
+      Ym = mm => mm.startsWith(gm);
+    Om.d, am.f, am.d
+  },
+  12922: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => nm,
+      g: () => Ym,
+      j: () => Om
+    });
+    const am = (mm, xm) => {
+        var Qm, am;
+        return null !== (Qm = mm && (null === (am = Object.getOwnPropertyDescriptor(mm, xm)) || void 0 === am ? void 0 : am.get)) && void 0 !== Qm ? Qm : null
+      },
+      Xm = mm => {
+        const xm = mm.vendorName;
+        return "string" === typeof xm ? xm : void 0
+      },
+      Om = mm => {
+        const xm = mm;
+        return {
+          index: xm.index,
+          id: xm.id,
+          connected: xm.connected,
+          mapping: xm.mapping,
+          buttons: Array.from(xm.buttons, (mm => ({
+            pressed: mm.pressed,
+            value: mm.value
+          }))),
+          axes: Array.from(xm.axes),
+          vendorName: Xm(mm)
+        }
+      },
+      nm = ((mm, xm) => {
+        const Qm = am(mm, "index"),
+          Om = am(mm, "id"),
+          nm = am(mm, "connected"),
+          gm = am(mm, "mapping"),
+          Ym = am(mm, "buttons"),
+          cm = am(mm, "axes"),
+          Km = am(xm, "pressed"),
+          ym = am(xm, "value");
+        return Qm && Om && nm && gm && Ym && cm && Km && ym ? mm => {
+          const xm = Ym.call(mm),
+            am = cm.call(mm),
+            em = {
+              index: Number(Qm.call(mm)),
+              id: String(Om.call(mm)),
+              connected: !0 === nm.call(mm),
+              mapping: String(gm.call(mm)),
+              buttons: [],
+              axes: [],
+              vendorName: Xm(mm)
+            };
+          for (let Qm = 0; Qm < xm.length; Qm++) em.buttons.push({
+            pressed: !0 === Km.call(xm[Qm]),
+            value: Number(ym.call(xm[Qm]))
+          });
+          for (let Qm = 0; Qm < am.length; Qm++) em.axes.push(Number(am[Qm]));
+          return em
+        } : null
+      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
+      gm = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      Ym = () => gm ? gm.call(navigator) : []
+  },
+  12920: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      h: () => am,
+      i: () => Om,
+      l: () => Xm
+    });
+    const am = {
+        min: .1,
+        max: .3
+      },
+      Xm = 1e3,
+      Om = 100;
+    class nm {
+      constructor() {
+        this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
+      }
+      observe(mm, xm) {
+        const Qm = null === this.lastMs ? 0 : Math.min(Math.max(0, xm - this.lastMs), Om);
+        this.lastMs = xm;
+        const nm = Math.hypot(mm.x, mm.y);
+        if (nm >= am.max) return this.anchor = null, void(this.returning = !0);
+        nm >= am.min || (this.returning = !1);
+        const gm = this.anchor;
+        if (!gm || Math.hypot(mm.x - gm.x, mm.y - gm.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: mm.x,
+          y: mm.y
+        }, this.steadyMs = 0, void(this.anchorLearned = !1);
+        if (this.steadyMs += Qm, this.steadyMs < Xm) return;
+        const Ym = Math.max(nm, Math.hypot(gm.x, gm.y));
+        Ym < am.min ? this.deadzone = 0 : this.returning && (this.deadzone = Ym + .05, this.anchorLearned = !0)
+      }
+      getDeadzone() {
+        return this.deadzone
+      }
+      apply(mm) {
+        return Math.hypot(mm.x, mm.y) < this.deadzone ? {
+          x: 0,
+          y: 0
+        } : mm
+      }
+    }
+  },
+  12928: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Xm
+    });
+    const am = mm => ({
+        pressed: mm,
+        value: mm ? 1 : 0
+      }),
+      Xm = mm => {
+        const xm = xm => {
+            var Qm;
+            return null !== (Qm = mm.buttons[xm]) && void 0 !== Qm ? Qm : am(!1)
+          },
+          Qm = xm => {
+            var Qm;
+            return null !== (Qm = mm.axes[xm]) && void 0 !== Qm ? Qm : 0
+          },
+          Xm = mm.axes.length > 9,
+          Om = Xm ? (mm => {
+            const xm = 0 !== mm;
+            return {
+              up: xm && (mm >= -1 && mm < -.7 || mm >= .95 && mm <= 1),
+              right: xm && mm >= -.75 && mm < -.1,
+              down: xm && mm >= -.2 && mm < .45,
+              left: xm && mm >= .4 && mm <= 1
+            }
+          })(Qm(9)) : {
+            up: Qm(5) < -.5,
+            down: Qm(5) > .5,
+            left: Qm(4) < -.5,
+            right: Qm(4) > .5
+          };
+        return {
+          ...mm,
+          mapping: "standard",
+          buttons: [xm(1), xm(2), xm(0), xm(3), xm(4), xm(5), xm(6), xm(7), xm(8), xm(9), xm(10), xm(11), am(Om.up), am(Om.down), am(Om.left), am(Om.right), xm(12)],
+          axes: [Qm(0), Qm(1), Qm(2), Qm(Xm ? 5 : 3)]
+        }
+      }
+  },
+  13482: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      i: () => Xm
+    });
+    let am = null;
+    const Xm = function(mm) {
+        const xm = {
+          cycle: mm,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return am = xm, () => {
+          am === xm && (am = null)
+        }
+      },
+      Om = () => {
+        var mm;
+        return null !== (mm = am) && void 0 !== mm && mm.canCycle() ? am.cycle : null
+      }
+  },
+  13593: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Xm,
+      h: () => nm,
+      k: () => Om,
+      m: () => am,
+      q: () => gm,
+      t: () => cm,
+      w: () => Km
+    });
+    const am = "controllerActionWheelOpen",
+      Xm = "controllerActionWheelAim",
+      Om = "controllerActionWheelCommit",
+      nm = "controllerActionWheelClose",
+      gm = "controllerActionWheelPick";
+    let Ym = !1;
+    const cm = () => Ym,
+      Km = mm => {
+        Ym = mm
+      }
+  },
+  13587: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      h: () => Xm
+    });
+    let am = 0;
+    const Xm = () => {
+        am++
+      },
+      Om = () => am
+  },
+  13477: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Ym,
+      f: () => Xm,
+      g: () => nm,
+      h: () => Om,
+      l: () => am,
+      m: () => cm
+    });
+    const am = "controllerQuickChatWheelOpen",
+      Xm = "controllerQuickChatWheelAim",
+      Om = "controllerQuickChatWheelCommit",
+      nm = "controllerQuickChatWheelClose";
+    let gm = !1;
+    const Ym = () => gm,
+      cm = mm => {
+        gm = mm
+      }
+  },
+  13601: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Dm
+    });
+    var am = Qm(1582),
+      Xm = Qm(1557),
+      Om = Qm(12922),
+      nm = Qm(1878),
+      gm = Qm(12920),
+      Ym = Qm(1885),
+      cm = Qm(12928),
+      Km = Qm(1203);
+    const ym = 2e3,
+      em = 300,
+      Fm = .25,
+      bm = ["keydown", "keyup", "pointerdown", "pointerup", "pointercancel", "touchstart", "wheel"],
+      Vm = ["pointermove", "touchmove"];
+
+    function Dm() {
+      let mm = performance.now();
+      const xm = function(mm) {
+          const xm = new Map,
+            Qm = (Qm, am, Xm) => {
+              var Om;
+              if ("standard" === Qm.mapping) return Qm.axes.slice(0, 4);
+              if (!(0, nm.e)(Qm, mm)) return [];
+              const Ym = `${am}:${Qm.id}`,
+                cm = null !== (Om = xm.get(Ym)) && void 0 !== Om ? Om : {
+                  sinceMs: [null, null, null, null],
+                  counts: [!1, !1, !1, !1]
+                };
+              return xm.set(Ym, cm), Qm.axes.slice(0, 4).map(((mm, xm) => {
+                if (!cm.counts[xm]) {
+                  var Qm;
+                  const am = Math.abs(mm) <= Fm ? null !== (Qm = cm.sinceMs[xm]) && void 0 !== Qm ? Qm : Xm : null;
+                  cm.sinceMs[xm] = am, cm.counts[xm] = null !== am && Xm - am >= gm.l
+                }
+                return cm.counts[xm] ? mm : 0
+              }))
+            };
+          return () => function(mm) {
+            let xm = [];
+            try {
+              xm = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+            } catch {
+              return !1
+            }
+            const Qm = performance.now();
+            for (const [am, Xm] of Array.from(xm).entries()) {
+              if (!Xm) continue;
+              const xm = (0, Om.j)(Xm),
+                nm = (0, Ym.h)(xm) ? (0, cm.c)(xm) : xm,
+                gm = mm(nm, am, Qm);
+              if (nm.buttons.some((mm => mm.pressed)) || gm.some((mm => Math.abs(mm) > Fm))) return !0
+            }
+            return !1
+          }(Qm)
+        }((0, nm.g)()),
+        Qm = new Set,
+        Dm = new Set,
+        um = xm => {
+          mm = performance.now(), xm instanceof KeyboardEvent ? "keyup" === xm.type ? ("Meta" === xm.key && Qm.clear(), Qm.delete(xm.code)) : xm.metaKey || Qm.add(xm.code) : "pointerdown" === xm.type ? Dm.add(xm.pointerId) : "pointerup" !== xm.type && "pointercancel" !== xm.type || Dm.delete(xm.pointerId)
+        },
+        Pm = () => {
+          Qm.clear(), Dm.clear()
+        };
+      for (const am of bm) window.addEventListener(am, um, {
+        capture: !0,
+        passive: !0
+      });
+      const tm = Vm.map((mm => (0, Km.e)(mm, um)));
+      return window.addEventListener("blur", Pm), {
+        pollMsUntilIdle: () => {
+          const Om = performance.now();
+          return (Qm.size > 0 || Dm.size > 0 || "visible" !== document.visibilityState || (0, Xm.f)(document.activeElement) || xm()) && (mm = Om), Math.max(0, mm + ((0, am.m)() ? em : ym) - Om)
+        },
+        stop: () => {
+          for (const mm of bm) window.removeEventListener(mm, um, {
+            capture: !0
+          });
+          for (const mm of tm) mm();
+          window.removeEventListener("blur", Pm)
+        }
+      }
+    }
+  },
+  13546: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => nm
+    });
+    var am = Qm(13551),
+      Xm = Qm(447),
+      Om = Qm(822);
+
+    function nm(mm) {
+      var xm, Qm;
+      if ((0, Xm.F)(mm)) return !0;
+      const nm = null !== (xm = null === (Qm = Om.siteUsedData[Om.siteUsed]) || void 0 === Qm ? void 0 : Qm.adConfig.showRewardedAds) && void 0 !== xm && xm;
+      for (const Xm in mm) {
+        const xm = mm[Xm];
+        if (null !== xm && void 0 !== xm && xm.items)
+          for (const mm in xm.items)
+            if ((0, am.n)(xm.items[mm], nm)) return !1
+      }
+      return !0
+    }
+  },
+  13631: () => {}
 };
 Object.freeze(modules);
 for (const mm in modules) Object.freeze(modules[mm]);

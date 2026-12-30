@@ -1,28 +1,28 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  56199: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      startPageTexturePackFeed: () => Dm
+  55951: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      startPageTexturePackFeed: () => nm
     });
-    var dm = Um(1478),
-      xm = Um(25),
-      Am = Um(56190);
+    var am = Qm(1485),
+      Xm = Qm(32),
+      Om = Qm(55940);
 
-    function Dm(mm, Hm) {
-      const Um = new Am.d({
-        store: xm.e,
+    function nm(mm, xm) {
+      const Qm = new Om.d({
+        store: Xm.e,
         warn: mm,
-        oneShot: Hm,
+        oneShot: xm,
         fetchLatest: async mm => {
-          const Hm = await fetch(`${dm.clientSideServerUrls.texturePackUrl}/${mm}.json`, {
+          const xm = await fetch(`${am.clientSideServerUrls.texturePackUrl}/${mm}.json`, {
             cache: "reload"
           });
-          if (!Hm.ok) throw new Error(`fetching texture pack ${mm} answered HTTP ${Hm.status}`);
-          return await Hm.json()
+          if (!xm.ok) throw new Error(`fetching texture pack ${mm} answered HTTP ${xm.status}`);
+          return await xm.json()
         }
       });
-      return (0, Am.g)(Um), Um
+      return (0, Om.h)(Qm), Qm
     }
   }
 };

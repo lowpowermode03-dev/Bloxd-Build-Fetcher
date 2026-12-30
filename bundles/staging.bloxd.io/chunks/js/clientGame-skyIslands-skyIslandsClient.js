@@ -1,20 +1,20 @@
 export const id = 32;
 export const ids = [32];
 export const modules = {
-  66670: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => dm
+  66418: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => am
     });
-    const dm = function() {
+    const am = function() {
       let mm;
       return {
-        onCreate: Hm => {
-          mm = Hm
+        onCreate: xm => {
+          mm = xm
         },
-        onPlayerAltAction: (Hm, Um, dm, xm, Am, Dm) => {
-          if (!Dm || "Mesh" !== mm.getEntityType(Dm)) return;
-          const Bm = mm.getEntityName(Dm);
-          "Perks" === Bm ? mm.openShop(Hm, !1, "Perks") : "Returning Bonus" === Bm && mm.openShop(Hm, !1, "Returning Player Bonus")
+        onPlayerAltAction: (xm, Qm, am, Xm, Om, nm) => {
+          if (!nm || "Mesh" !== mm.getEntityType(nm)) return;
+          const gm = mm.getEntityName(nm);
+          "Perks" === gm ? mm.openShop(xm, !1, "Perks") : "Returning Bonus" === gm && mm.openShop(xm, !1, "Returning Player Bonus")
         }
       }
     }

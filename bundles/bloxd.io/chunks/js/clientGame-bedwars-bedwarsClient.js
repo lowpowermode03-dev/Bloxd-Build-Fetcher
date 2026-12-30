@@ -1,40 +1,40 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  66099: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => Am
+  65818: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Om
     });
-    var dm = Um(66106),
-      xm = Um(66113);
-    const Am = function(mm, Hm, Um) {
-      let Am;
-      const Dm = new xm.b({
+    var am = Qm(65822),
+      Xm = Qm(65831);
+    const Om = function(mm, xm, Qm) {
+      let Om;
+      const nm = new Xm.d({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==Um&&void 0!==Um?Um:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==Qm&&void 0!==Qm?Qm:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, dm.b)()
+          placeAgainstBeds: (0, am.c)()
         },
         onCreate: mm => {
-          Am = mm, Dm.open(Am)
+          Om = mm, nm.open(Om)
         },
         onClose: () => {
-          Dm.close()
+          nm.close()
         },
-        onReceivedMessageFromServer: (mm, Hm) => {
-          Dm.ab(mm, Hm)
+        onReceivedMessageFromServer: (mm, xm) => {
+          nm.Dy(mm, xm)
         },
-        onPlayerAltAction: (mm, Hm, Um, dm, xm, Dm) => {
-          ((mm, Hm) => {
-            if (!Hm || "Mesh" !== Am.getEntityType(Hm)) return;
-            const Um = Am.getEntityName(Hm);
-            "Upgrades" === Um ? Am.openShop(mm, !1, "Upgrades") : "Items" === Um && Am.openShop(mm, !1, "Recommended")
-          })(mm, Dm)
+        onPlayerAltAction: (mm, xm, Qm, am, Xm, nm) => {
+          ((mm, xm) => {
+            if (!xm || "Mesh" !== Om.getEntityType(xm)) return;
+            const Qm = Om.getEntityName(xm);
+            "Upgrades" === Qm ? Om.openShop(mm, !1, "Upgrades") : "Items" === Qm && Om.openShop(mm, !1, "Recommended")
+          })(mm, nm)
         }
       }
     }

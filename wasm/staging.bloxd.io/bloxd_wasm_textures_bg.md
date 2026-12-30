@@ -1,17 +1,17 @@
 # WASM module: `bloxd_wasm_textures_bg`
 
-> environment **staging.bloxd.io** · build `sc9uua.5741bbec` · analyzed 2026-12-30T21:02:10+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_textures_bg.11cb8ca62cf940581d29.wasm
-> 228,118 bytes (222.8 KB) · sha256 `d055afce806e31ec…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `f61kqq.249dffbe` · analyzed 2026-12-31T01:33:30+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_textures_bg.a0abd7b53707c2dc16d8.wasm
+> 227,990 bytes (222.6 KB) · sha256 `0c46d9a17a7f7b36…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 227,990 → 228,118 bytes (+128)
-- data bytes 20,775 → 20,903
-- name-section module id `092411691b697c56.1152` → `eb3bd77d14cf7d10.1152` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 228,118 → 227,990 bytes (-128)
+- data bytes 20,903 → 20,775
+- name-section module id `eb3bd77d14cf7d10.1152` → `796f89ed46d8efcf.1152` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/39 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `assertion failed: discard_size <= self.availableT`; `assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8)|`; `assertion failed: self.subframe.current_interlace_info.is_no`; `cannot modify the panic hook from a panicking threadm`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
-- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: discard_size <= self.available`
+- new embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: discard_size <= self.available`
+- removed embedded strings: `assertion failed: discard_size <= self.availableT`; `assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8)|`; `assertion failed: self.subframe.current_interlace_info.is_no`; `cannot modify the panic hook from a panicking threadm`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -22,10 +22,10 @@
 | Code bytes (function bodies) | 205,356 (200.5 KB) |
 | Total local variables | 1,722 |
 | Instructions (scanable bodies) | 99,728 |
-| Data segments / bytes | 23 / 20,903 |
+| Data segments / bytes | 23 / 20,775 |
 | Element segments / entries | 1 / 113 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `eb3bd77d14cf7d10.1152` |
+| name-section module id | `796f89ed46d8efcf.1152` |
 | Sections | 12 |
 
 ## Sections
@@ -42,7 +42,7 @@
 | 9 | element | 212 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 205,833 | 296 |
-| 11 | data | 21,098 | 23 |
+| 11 | data | 20,970 | 23 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -55,9 +55,9 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `S1iH.kOqR` | func | `(i32 i32) -> ()` |
-| 1 | `S1iH.NUGX` | func | `(i32 i32) -> ()` |
-| 2 | `S1iH.I7QL` | func | `(i32 i32) -> (i32)` |
+| 0 | `oTFk.cdiz` | func | `(i32 i32) -> ()` |
+| 1 | `oTFk.g1aR` | func | `(i32 i32) -> ()` |
+| 2 | `oTFk.Y8U9` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -65,45 +65,45 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `pwFS` | func | 235 | `(i32) -> (i32 i32)` |
-| `G2Aa` | func | 199 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `jVuA` | func | 232 | `(i32) -> (i32 i32)` |
-| `UDFO` | func | 255 | `(i32 i32 i32) -> ()` |
+| `ymw6` | func | 158 | `(i32) -> (i32)` |
+| `VsBy` | func | 229 | `(i32 i32) -> (i32 i32)` |
+| `oeDh` | func | 209 | `(i32 i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `yaZa` | func | 184 | `(i32) -> (i32)` |
-| `zpXn` | func | 240 | `(i32) -> (i32 i32)` |
-| `XgPE` | func | 209 | `(i32 i32) -> (i32)` |
-| `QxUa` | func | 220 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `S45R` | func | 231 | `(i32) -> (i32 i32)` |
-| `yKra` | func | 137 | `(i32 i32) -> ()` |
-| `ocD7` | func | 294 | `() -> ()` |
-| `a0DI` | func | 111 | `(i32) -> ()` |
-| `YZBh` | func | 129 | `(i32 i32 i32) -> (i32)` |
-| `n5MS` | func | 130 | `(i32 i32) -> (i32)` |
-| `taz7` | func | 131 | `(i32 i32) -> (i32)` |
-| `iz4r` | func | 294 | `() -> ()` |
-| `jsks` | func | 238 | `(i32) -> (i32 i32)` |
-| `D0Os` | func | 96 | `(i32) -> ()` |
-| `Zgam` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
-| `W6S9` | func | 186 | `(i32) -> (i32)` |
-| `Scnk` | func | 212 | `(i32 i32 i32 i32) -> (i32)` |
-| `bOho` | func | 234 | `(i32) -> (i32 i32)` |
-| `BAZ3` | func | 227 | `(i32 i32 i32) -> (i32 i32)` |
-| `ukSm` | func | 239 | `(i32) -> (i32 i32)` |
-| `LNZ0` | func | 169 | `(i32) -> (i32)` |
-| `wQAT` | func | 185 | `(i32) -> (i32)` |
-| `lmer` | func | 183 | `(i32) -> (i32)` |
-| `iZU8` | func | 168 | `(i32) -> (i32)` |
-| `X2TI` | func | 229 | `(i32 i32) -> (i32 i32)` |
-| `nuBL` | global | 2 | `` |
-| `bAex` | func | 158 | `(i32) -> (i32)` |
-| `Ua1a` | func | 160 | `(i32) -> (i32)` |
-| `Oz5m` | func | 237 | `(i32) -> (i32 i32)` |
-| `dSdq` | func | 153 | `(i32) -> (i32)` |
-| `MgFD` | func | 236 | `(i32) -> (i32 i32)` |
-| `bgbu` | func | 216 | `(i32 i32) -> (i32 i32 i32 i32)` |
-| `e731` | func | 233 | `(i32) -> (i32 i32)` |
-| `vaRU` | global | 1 | `` |
+| `c67D` | func | 96 | `(i32) -> ()` |
+| `eUgI` | func | 169 | `(i32) -> (i32)` |
+| `Q42O` | func | 220 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `xPBp` | func | 185 | `(i32) -> (i32)` |
+| `lhn4` | func | 130 | `(i32 i32) -> (i32)` |
+| `iw23` | func | 294 | `() -> ()` |
+| `kpWH` | func | 237 | `(i32) -> (i32 i32)` |
+| `pX2P` | func | 239 | `(i32) -> (i32 i32)` |
+| `EfXx` | func | 233 | `(i32) -> (i32 i32)` |
+| `cAQw` | func | 153 | `(i32) -> (i32)` |
+| `TBrp` | global | 2 | `` |
+| `LLTB` | func | 240 | `(i32) -> (i32 i32)` |
+| `KzOI` | func | 232 | `(i32) -> (i32 i32)` |
+| `D260` | func | 234 | `(i32) -> (i32 i32)` |
+| `pswv` | func | 216 | `(i32 i32) -> (i32 i32 i32 i32)` |
+| `CAda` | func | 184 | `(i32) -> (i32)` |
+| `LjNs` | func | 183 | `(i32) -> (i32)` |
+| `TTXA` | func | 160 | `(i32) -> (i32)` |
+| `l9UU` | func | 236 | `(i32) -> (i32 i32)` |
+| `YHer` | func | 168 | `(i32) -> (i32)` |
+| `IMc9` | func | 129 | `(i32 i32 i32) -> (i32)` |
+| `OGXc` | func | 255 | `(i32 i32 i32) -> ()` |
+| `jZ4M` | func | 294 | `() -> ()` |
+| `fRK1` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `Sa6r` | func | 212 | `(i32 i32 i32 i32) -> (i32)` |
+| `zOej` | func | 238 | `(i32) -> (i32 i32)` |
+| `jRNB` | func | 137 | `(i32 i32) -> ()` |
+| `jF0H` | func | 227 | `(i32 i32 i32) -> (i32 i32)` |
+| `Zumd` | func | 111 | `(i32) -> ()` |
+| `X6QR` | func | 231 | `(i32) -> (i32 i32)` |
+| `pDSt` | global | 1 | `` |
+| `WMo3` | func | 186 | `(i32) -> (i32)` |
+| `IHIj` | func | 131 | `(i32 i32) -> (i32)` |
+| `qpX5` | func | 235 | `(i32) -> (i32 i32)` |
+| `BE0p` | func | 199 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -111,7 +111,7 @@
 
 - memory 0: min 17 pages · max ∞ · shared=False
 - table 0: funcref · min 114 · max 114
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1069932, `i32` = i32.const 1070420
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1069804, `i32` = i32.const 1070292
 
 ## Functions
 
@@ -178,20 +178,20 @@ chest_double_front_lochest_frontchest_double_front_hichest_double_top_1_lochest_
 Errornull pointer passed to rustrecursive use of an object detected which would lead to unsafe aliasing in rustchunk size must be non-zeroassertion failed: self.filled >= old_filled
 Utf8Errorvalid_up_toerror_lenNoneSomeEnd of image has been reachedA fatal decoding error has been encounted earlierGrayscaleRgbIndexedGrayscaleAlphaRgbaOneTwoFourEightSixteen
 resources aren't name and source pairsdata:image/png;base64,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/iter/adapters/step_by.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/str.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs
 some block atlas indices are missingthere are no block atlas texturesOneTwoFourEightSixteen
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/iter/adapters/step_by.rs
 a formatting trait implementation returned an error when the underlying stream did not
 assertion failed: (8 / bit_depth as usize * channels).saturating_mul(input.len()) >=
 internal error: entered unreachable code: Not a possible byte rounded pixel width
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
 d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/unfiltering_buffer.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/iter.rs
 d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/string.rs
+d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/read_decoder.rs
 ```
 
 ## Opcode histogram (aggregated)

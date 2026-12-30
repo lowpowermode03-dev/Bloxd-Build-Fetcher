@@ -1,416 +1,650 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10738: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Ih,
-      B: () => dh,
-      D: () => Jh,
-      F: () => mh,
-      H: () => Ch,
-      K: () => ih,
-      L: () => Sh,
-      O: () => Yh,
-      c: () => Kh,
-      f: () => Hh,
-      j: () => Qh,
-      l: () => th,
-      m: () => lh,
-      o: () => Xh,
-      p: () => fh,
-      t: () => ph,
-      u: () => wh,
-      w: () => Lh
+  10819: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => rm,
+      g: () => dm
     });
-    var xh = Bh(133),
-      Vh = Bh(119),
-      kh = Bh(395),
-      Oh = Bh(10690),
-      vh = Bh(101),
-      Zh = Bh(104),
-      Rh = Bh(10686),
-      nh = Bh(10657),
-      oh = Bh(10673);
-    const Wh = {
-        win: "matchHistory:win",
-        loss: "matchHistory:loss",
-        draw: "matchHistory:draw"
-      },
-      Th = {
-        finalKills: {
-          icon: "skull",
-          labelKey: "postMatch:finalKills",
-          shortLabelKey: "matchHistory:finalsShort"
-        },
-        bedKills: {
-          icon: "bed",
-          labelKey: "postMatch:bedsBroken",
-          shortLabelKey: "matchHistory:bedsShort"
-        }
-      };
+    Qm(10823);
+    var am = Qm(54),
+      Xm = Qm(1469),
+      Om = Qm(1805),
+      nm = Qm(1577),
+      gm = Qm(1349),
+      Ym = Qm.n(gm),
+      cm = Qm(1934),
+      Km = Qm(1835),
+      ym = Qm(1949),
+      em = Qm(10828),
+      Fm = Qm(10855),
+      bm = Qm(10923),
+      Vm = Qm(10926),
+      Dm = Qm(1809),
+      um = Qm(1375);
 
-    function Hh(hh) {
-      const bh = null === hh.team ? void 0 : (0, xh.db)(hh.team),
-        Bh = void 0 === bh ? null : (0, oh.e)(bh);
-      return {
-        result: hh.result,
-        resultKey: null === hh.result ? null : Wh[hh.result],
-        teamColour: Bh,
-        teamName: null === Bh ? null : hh.team,
-        place: hh.left ? null : hh.place,
-        kd: (kh = hh.kills, Oh = hh.deaths, null === kh || null === Oh ? null : {
-          kills: kh,
-          deaths: Oh,
-          ratio: 0 === Oh ? 0 === kh ? "0.00" : null : (kh / Oh).toFixed(2)
+    function Pm(mm) {
+      let {
+        className: xm
+      } = mm;
+      const {
+        t: Qm
+      } = (0, Xm.A)();
+      return (0, um.jsx)(Dm.g, {
+        delayShow: 0,
+        tapToggles: !0,
+        tooltipInner: (0, um.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: Qm("matchHistory:potgMeaning")
         }),
-        stats: hh.stats.flatMap((hh => {
-          const bh = (0, Vh.c)(Th, hh.key);
-          return void 0 === bh ? [] : [{
-            key: hh.key,
-            value: hh.value,
-            ...bh
-          }]
-        })),
-        award: hh.award,
-        potg: null !== hh.potgEntityId,
-        saved: hh.saved,
-        left: hh.left
-      };
-      var kh, Oh
+        children: (0, um.jsx)("button", {
+          type: "button",
+          className: Ym()("PotgTerm", xm),
+          "aria-label": Qm("matchHistory:potgMeaning"),
+          children: Qm("matchHistory:potg")
+        })
+      })
+    }
+    var tm = Qm(10931);
+
+    function Jm(mm) {
+      let {
+        save: xm,
+        game: Qm,
+        className: am
+      } = mm;
+      const {
+        t: Om
+      } = (0, Xm.A)(), {
+        view: nm
+      } = xm;
+      return (0, um.jsxs)(cm.g, {
+        className: Ym()("SaveMatchButton", am, {
+          Saved: nm.saved
+        }),
+        disabled: nm.disabled,
+        loading: nm.loading,
+        onClick: xm.save,
+        analyticsClick: {
+          id: "match_history.save",
+          value: Qm
+        },
+        children: [(0, um.jsx)(Km.d, {
+          name: "bookmark"
+        }), " ", Om(nm.saved ? "matchHistory:saved" : "matchHistory:save")]
+      })
     }
 
-    function th(hh) {
-      return Array.isArray(null === hh || void 0 === hh ? void 0 : hh.entries)
-    }
-
-    function fh(hh) {
-      const bh = hh,
-        Bh = null === bh || void 0 === bh ? void 0 : bh.report;
-      return void 0 !== (null === bh || void 0 === bh ? void 0 : bh.potg) && [null === Bh || void 0 === Bh ? void 0 : Bh.players, null === Bh || void 0 === Bh ? void 0 : Bh.winnerIndices, null === Bh || void 0 === Bh ? void 0 : Bh.svpIndices, null === Bh || void 0 === Bh ? void 0 : Bh.columns, null === Bh || void 0 === Bh ? void 0 : Bh.advanced].every((hh => Array.isArray(hh)))
-    }
-
-    function Xh(hh) {
-      return hh instanceof kh.d && 435 === hh.httpCode && (0, Oh.j)(hh.responseBody)
-    }
-
-    function Kh(hh) {
-      const bh = Math.max(0, Math.round(hh / 1e3)),
-        Bh = Math.floor(bh / 3600),
-        xh = Math.floor(bh % 3600 / 60),
-        Vh = String(bh % 60).padStart(2, "0");
-      return Bh > 0 ? `${Bh}:${String(xh).padStart(2,"0")}:${Vh}` : `${xh}:${Vh}`
-    }
-
-    function mh(hh, bh, Bh) {
-      return (0, xh.R)(hh, bh, Bh)
-    }
-
-    function wh(hh) {
-      var bh, Bh;
-      const xh = Zh.e,
-        kh = null !== (bh = (0, Vh.c)(xh, hh)) && void 0 !== bh ? bh : (0, Vh.c)(xh, hh.split("_")[0]);
-      return null !== (Bh = null === kh || void 0 === kh ? void 0 : kh.title) && void 0 !== Bh ? Bh : null
-    }
-
-    function lh(hh, bh, Bh) {
-      return !bh && hh + Oh.g < Bh
-    }
-
-    function Ch(hh, bh) {
-      return null !== bh && void 0 !== bh ? bh : hh
-    }
-
-    function ih(hh, bh, Bh) {
-      var xh;
-      const Vh = null !== (xh = Bh.saved.get(hh)) && void 0 !== xh ? xh : bh;
-      return null !== Vh && Bh.removed.has(Vh) ? null : Vh
-    }
-
-    function Yh(hh, bh) {
-      const Bh = ih(hh.key, hh.savedKey, bh),
-        xh = null !== Bh;
-      return xh === hh.saved && Bh === hh.savedKey ? hh : {
-        ...hh,
-        saved: xh,
-        savedKey: Bh
-      }
-    }
-
-    function Qh(hh) {
-      var bh;
-      const Bh = null === hh.viewerIndex || hh.viewerIndex === hh.ownerIndex ? void 0 : hh.report.players[hh.viewerIndex];
-      return (0, nh.i)(hh.report, Lh(hh), null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.id) && void 0 !== bh ? bh : null)
-    }
-
-    function Lh(hh) {
-      var bh, Bh;
-      return null === hh.ownerIndex ? null : null !== (bh = null === (Bh = hh.report.players[hh.ownerIndex]) || void 0 === Bh ? void 0 : Bh.id) && void 0 !== bh ? bh : null
-    }
-
-    function ph(hh) {
-      return null !== hh.potg && null !== hh.potg.playerIndex && hh.potg.playerIndex === hh.viewerIndex
-    }
-
-    function dh(hh) {
-      var bh, Bh, xh, Vh;
-      const kh = null !== (bh = null === (Bh = hh.potg) || void 0 === Bh ? void 0 : Bh.playerIndex) && void 0 !== bh ? bh : null;
-      return null === kh ? null : null !== (xh = null === (Vh = hh.report.players[kh]) || void 0 === Vh ? void 0 : Vh.name) && void 0 !== xh ? xh : null
-    }
-
-    function Ih(hh) {
-      var bh;
-      return null === hh.potg ? null : null !== (bh = Reflect.get(hh.potg, "entityId")) && void 0 !== bh ? bh : null
-    }
-
-    function Jh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
-        from: "start",
-        followEntityId: null
-      };
-      return (0, Rh.e)((0, vh.d)(bh), (0, Rh.l)(hh, Bh))
-    }
-
-    function Sh(hh) {
-      return void 0 === hh.highlights || !0 === hh.savedMatchesHidden ? null : hh.highlights
-    }
-  },
-  10773: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => th,
-      e: () => fh
-    });
-    var xh = Bh(52),
-      Vh = Bh(3800),
-      kh = Bh(10744),
-      Oh = Bh(1965),
-      vh = Bh(10738),
-      Zh = Bh(10750);
-    const Rh = {
-      save: kh.j,
-      remove: kh.g
-    };
-
-    function nh(hh) {
-      const bh = new Error(`Social answered with no ${hh}`);
-      return console.error(bh), bh
-    }
-
-    function oh() {
-      return Promise.reject(new Error("No sample data in player builds"))
-    }
-    const Wh = [];
-
-    function Th(hh) {
-      return "ok" in hh && hh.ok && Wh.unshift(hh.clip), hh
-    }
-    const Hh = {
-      save: hh => oh().then((bh => bh.labMatchSaver().save(hh))).then(Th),
-      remove: hh => oh().then((bh => bh.labMatchSaver().remove(hh))).then((bh => {
-        const Bh = Wh.findIndex((bh => bh.clipId === hh));
-        return bh && Bh >= 0 && Wh.splice(Bh, 1), bh
-      }))
-    };
-
-    function th(hh, bh, Bh, xh) {
-      return Bh && xh ? function() {
-        const hh = Date.now();
-        let bh = null;
-        const Bh = () => (bh ??= oh().then((bh => bh.labMatchHistorySource("matches", hh))), bh);
-        return {
-          getPage: (hh, bh) => Bh().then((Bh => Bh.getPage(hh, bh))),
-          getReport: hh => Bh().then((bh => bh.getReport(hh))),
-          saver: Hh
-        }
-      }() : function(hh, bh, Bh) {
-        return {
-          async getPage(Bh, xh) {
-            const Vh = await Oh.c.getMatchHistory(hh, bh, Bh, xh);
-            if (!(0, vh.l)(Vh)) throw nh("match history page");
-            return Vh
-          },
-          async getReport(xh) {
-            const Vh = await Oh.c.getMatchReport(hh, xh, Bh ? null : bh);
-            if (!(0, vh.p)(Vh)) throw nh("match report");
-            return Vh
-          },
-          saver: Bh && (0, Zh.e)(hh.type) ? Rh : null
-        }
-      }(hh, bh, Bh)
-    }
-
-    function fh(hh, bh) {
-      const Bh = (0, Vh.d)("matchHistory") && hh,
-        [Oh, vh] = (0, xh.useState)(null),
-        Zh = (0, kh.n)().version;
-      return (0, xh.useEffect)((() => {
-        if (!Bh) return;
-        let hh = !1;
-        return oh().then((bh => {
-          hh || vh([...Wh, ...bh.labSavedClips(Date.now())])
-        }), (hh => {
-          console.warn("Failed to load sample saved matches", hh)
+    function Am(mm) {
+      let {
+        source: xm,
+        matchKey: Qm,
+        entry: Om,
+        now: nm,
+        goTo: gm
+      } = mm;
+      const {
+        t: Ym
+      } = (0, Xm.A)(), [Km, em] = (0, am.useState)({
+        status: "loading"
+      }), [Fm, Vm] = (0, am.useState)(0);
+      return (0, am.useEffect)((() => {
+        let mm = !1;
+        return em({
+          status: "loading"
+        }), xm.getReport(Qm).then((xm => {
+          mm || em({
+            status: "loaded",
+            view: xm
+          })
+        }), (xm => {
+          mm || em({
+            status: (0, bm.n)(xm) ? "gone" : "failed"
+          })
         })), () => {
-          hh = !0
+          mm = !0
         }
-      }), [Bh, Zh]), Bh ? {
-        clips: Oh,
-        saver: Hh,
-        sample: Bh
-      } : {
-        clips: bh,
-        saver: hh ? Rh : null,
-        sample: Bh
-      }
+      }), [xm, Qm, Fm]), (0, um.jsxs)("div", {
+        className: "MatchReportScreen",
+        children: ["loading" === Km.status && (0, um.jsx)("div", {
+          className: "MatchReportCentred",
+          children: (0, um.jsx)(ym.c, {})
+        }), "gone" === Km.status && (0, um.jsx)("div", {
+          className: "MatchReportCentred SmallTextLight",
+          children: Ym("matchHistory:matchGone")
+        }), "failed" === Km.status && (0, um.jsxs)("div", {
+          className: "MatchReportCentred SmallTextLight",
+          children: [Ym("matchHistory:reportFailed"), (0, um.jsx)(cm.g, {
+            onClick: () => {
+              Vm(Fm + 1)
+            },
+            children: Ym("matchHistory:tryAgain")
+          })]
+        }), "loaded" === Km.status && (0, um.jsx)(Zm, {
+          view: Km.view,
+          entry: Om,
+          now: nm,
+          goTo: gm,
+          saver: xm.saver
+        })]
+      })
     }
-  },
-  10750: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Vh,
-      g: () => kh
-    });
-    var xh = Bh(1167);
 
-    function Vh(hh) {
-      return null !== hh && hh !== xh.c.ANONYMOUS
-    }
-
-    function kh(hh) {
-      switch (hh) {
-        case "saved":
-          return {
-            saved: !0, disabled: !0, loading: !1, note: null
-          };
-        case "saving":
-          return {
-            saved: !1, disabled: !1, loading: !0, note: null
-          };
-        case "full":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: {
-              key: "matchHistory:savedFull"
-            }
-          };
-        case "notKept":
-          return {
-            saved: !1, disabled: !0, loading: !1, note: {
-              key: "matchHistory:saveNotKept"
-            }
-          };
-        case "dailyLimit":
-          return {
-            saved: !1, disabled: !0, loading: !1, note: {
-              key: "matchHistory:saveDailyLimit"
-            }
-          };
-        case "failed":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: {
-              key: "matchHistory:saveFailed"
-            }
-          };
-        case "idle":
-          return {
-            saved: !1, disabled: !1, loading: !1, note: null
-          }
-      }
-    }
-  },
-  10744: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh,
-      e: () => oh,
-      g: () => Zh,
-      j: () => vh,
-      n: () => Wh
-    });
-    var xh = Bh(1965),
-      Vh = Bh(1391),
-      kh = Bh(52),
-      Oh = Bh(1587);
-    async function vh(hh) {
-      try {
-        return await xh.c.saveMatchHighlight(await Vh.userContextManager.getCurrentUserContext(), hh)
-      } catch (bh) {
-        return console.warn("Couldn't save the match", bh), {
-          error: "failed"
-        }
-      }
-    }
-    async function Zh(hh) {
-      try {
-        return await xh.c.removeMatchHighlight(await Vh.userContextManager.getCurrentUserContext(), hh), !0
-      } catch (bh) {
-        return console.warn("Couldn't remove the saved match", bh), !1
-      }
-    }
-    const Rh = new class {
-      constructor(hh) {
-        this.value = hh, this.listeners = new Oh.b
-      }
-      get() {
-        return this.value
-      }
-      set(hh) {
-        this.value = hh, this.listeners.forEach((hh => {
-          hh()
+    function Zm(mm) {
+      var xm;
+      let {
+        view: Qm,
+        entry: Om,
+        now: nm,
+        goTo: gm,
+        saver: ym
+      } = mm;
+      const {
+        t: Dm,
+        selectedLanguage: tm
+      } = (0, Xm.A)(), Jm = (0, am.useMemo)((() => (0, bm.h)(Qm)), [Qm]), [Am, Zm] = (0, am.useState)(!1), [om, Sm] = (0, am.useState)(!1), [Tm, rm] = (0, am.useState)(null), dm = (0, bm.O)(Qm.key, null !== (xm = null === Om || void 0 === Om ? void 0 : Om.savedKey) && void 0 !== xm ? xm : null, (0, Vm.o)()), sm = (0, bm.K)(Qm.key, dm), Gm = (0, bm.l)(Qm.endedAt, null !== dm, nm) || (0, Fm.g)(sm), fm = null !== ym ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", hm = (0, bm.u)(Qm.game), Um = [null === hm ? Qm.game : Dm(hm), (0, Xm.f)(tm.code, "matchHistory:title", Qm.endedAt, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      }), (0, bm.c)(Qm.lengthMs)].join(" \xb7 "), Nm = Jm.advanced.length > 0, wm = (0, bm.C)(Qm), Im = (0, bm.r)(Qm) ? cm.l : cm.g, Em = mm => {
+        Gm ? Sm(!0) : gm((0, bm.E)(sm, Qm.game, null === mm ? {
+          from: "start",
+          followEntityId: (0, bm.w)(Qm)
+        } : {
+          from: "playOfTheGame",
+          followEntityId: mm
         }))
-      }
-      subscribe(hh) {
-        return this.listeners.add(hh)
-      }
-    }({
-      saved: new Map,
-      removed: new Set,
-      version: 0
-    });
-
-    function nh(hh, bh) {
-      const {
-        saved: Bh,
-        removed: xh,
-        version: Vh
-      } = Rh.get(), kh = new Set(xh);
-      kh.delete(bh), Rh.set({
-        saved: new Map(Bh).set(hh, bh),
-        removed: kh,
-        version: Vh + 1
+      };
+      return (0, um.jsxs)(um.Fragment, {
+        children: [(0, um.jsxs)("div", {
+          className: Ym()("MatchReportHeader", `Result-${Jm.result}`),
+          children: [(0, um.jsxs)("div", {
+            className: "MatchReportTitle",
+            children: [(0, um.jsx)("div", {
+              className: "MatchReportResult FullyFancyText",
+              children: Dm(em.d[Jm.result])
+            }), (0, um.jsx)("div", {
+              className: "MatchReportInfo SmallTextLight",
+              children: Um
+            }), null !== wm && (0, um.jsxs)("div", {
+              className: "MatchReportPotg SmallTextLight",
+              children: [(0, um.jsx)(Km.d, {
+                name: "trophy",
+                className: "MatchReportPotgIcon"
+              }), (0, um.jsx)(Pm, {}), (0, um.jsx)("span", {
+                className: "MatchReportPotgName",
+                children: wm
+              })]
+            })]
+          }), (0, um.jsxs)("div", {
+            className: "MatchReportActions",
+            children: [(0, um.jsxs)(cm.g, {
+              className: Ym()("MatchReportAction", {
+                Expired: Gm
+              }),
+              onClick: () => {
+                Em(null)
+              },
+              title: Gm ? Dm(fm) : void 0,
+              analyticsClick: {
+                id: "match_history.watch",
+                value: Gm ? "expired" : Qm.game
+              },
+              children: [(0, um.jsx)(Km.d, {
+                name: "play"
+              }), " ", Dm("matchHistory:watch")]
+            }), null !== Qm.potg && (0, um.jsxs)(Im, {
+              className: Ym()("MatchReportAction", {
+                Expired: Gm
+              }),
+              onClick: () => {
+                Em((0, bm.z)(Qm))
+              },
+              title: Dm(Gm ? fm : "matchHistory:viewPotg"),
+              ariaLabel: Dm("matchHistory:viewPotg"),
+              analyticsClick: {
+                id: "match_history.watch_potg",
+                value: Gm ? "expired" : Qm.game
+              },
+              children: [(0, um.jsx)(Km.d, {
+                name: "trophy"
+              }), " ", Dm("matchHistory:potg")]
+            }), null !== ym && (null !== dm || !Gm) && (0, um.jsx)(km, {
+              saver: ym,
+              matchKey: Qm.key,
+              game: Qm.game,
+              saved: null !== dm,
+              onNote: rm
+            }), Nm && (0, um.jsxs)(cm.g, {
+              className: "MatchReportAction",
+              onClick: () => {
+                Zm(!Am)
+              },
+              analyticsClick: {
+                id: "match_history.advanced",
+                value: Am ? "close" : "open"
+              },
+              children: [(0, um.jsx)(Km.d, {
+                name: Am ? "arrow-left" : "list"
+              }), " ", Dm(Am ? "postMatch:backToResults" : "postMatch:advancedStats")]
+            })]
+          }), null !== Tm && (0, um.jsx)("div", {
+            className: "MatchReportExpiredNote SmallTextLight",
+            role: "status",
+            children: Tm
+          }), Gm && om && (0, um.jsx)("div", {
+            className: "MatchReportExpiredNote SmallTextLight",
+            role: "status",
+            children: Dm(fm)
+          })]
+        }), (0, um.jsx)(em.f, {
+          report: Qm.report,
+          view: Jm,
+          advancedOpen: Am,
+          lobbyOutfits: !1
+        })]
       })
     }
 
-    function oh(hh) {
+    function km(mm) {
+      let {
+        saver: xm,
+        matchKey: Qm,
+        game: Om,
+        saved: nm,
+        onNote: gm
+      } = mm;
+      const Ym = function(mm, xm, Qm) {
+        const {
+          t: Om
+        } = (0, Xm.A)(), [nm, gm] = (0, am.useState)(Qm ? "saved" : "idle");
+        (0, am.useEffect)((() => {
+          gm(Qm ? "saved" : "idle")
+        }), [Qm]);
+        const Ym = (0, tm.f)(nm);
+        return {
+          view: Ym,
+          note: null === Ym.note ? null : Om(Ym.note.key),
+          save: () => {
+            gm("saving"), mm.save(xm).then((mm => {
+              "ok" in mm ? (gm("saved"), (0, Vm.d)(xm, mm.clip.key)) : "notPlayed" === mm.error ? gm("failed") : gm(mm.error)
+            }))
+          }
+        }
+      }(xm, Qm, nm);
+      return (0, am.useEffect)((() => {
+        gm(Ym.note)
+      }), [Ym.note, gm]), (0, um.jsx)(Jm, {
+        save: Ym,
+        game: Om,
+        className: "MatchReportAction"
+      })
+    }
+    var om = Qm(10935);
+    const Sm = "MatchHistoryPopup";
+
+    function Tm(mm) {
+      let {
+        name: xm,
+        isOwnProfile: Qm,
+        source: Om,
+        start: gm,
+        goTo: Ym,
+        close: cm,
+        back: Km
+      } = mm;
       const {
-        saved: bh,
-        removed: Bh,
-        version: xh
-      } = Rh.get();
-      Rh.set({
-        saved: bh,
-        removed: new Set(Bh).add(hh),
-        version: xh + 1
+        t: ym
+      } = (0, Xm.A)(), [em, Fm] = (0, am.useState)("match" === gm.kind ? gm.entry : null), [bm] = (0, am.useState)(Date.now), Vm = "list" === gm.kind, Dm = (0, am.useRef)(null), Pm = (0, am.useRef)(0);
+      (0, am.useLayoutEffect)((() => {
+        null !== Dm.current && (Dm.current.scrollTop = null === em ? Pm.current : 0)
+      }), [em]), Km.current = () => !(!Vm || null === em) && (Fm(null), !0);
+      return (0, um.jsxs)(um.Fragment, {
+        children: [Vm && null === em && (0, um.jsx)(nm.c, {
+          children: ym("matchHistory:title")
+        }), (0, um.jsxs)("div", {
+          ref: Dm,
+          className: "MatchHistoryOverlay",
+          children: [Vm && (0, um.jsx)("div", {
+            hidden: null !== em,
+            children: (0, um.jsx)(om.e, {
+              texts: rm(ym, xm, Qm),
+              source: Om,
+              now: bm,
+              onOpen: mm => {
+                var xm, Qm;
+                Pm.current = null !== (xm = null === (Qm = Dm.current) || void 0 === Qm ? void 0 : Qm.scrollTop) && void 0 !== xm ? xm : 0, Fm(mm)
+              }
+            })
+          }), null !== em && (0, um.jsx)(Am, {
+            source: Om,
+            matchKey: em.key,
+            entry: em,
+            now: bm,
+            goTo: mm => {
+              cm(), Ym(mm)
+            }
+          }, em.key)]
+        })]
       })
     }
 
-    function Wh() {
-      return function(hh) {
-        const [bh, Bh] = (0, kh.useState)((() => hh.get()));
-        return (0, kh.useEffect)((() => {
-          const bh = () => {
-            Bh((() => hh.get()))
-          };
-          return bh(), hh.subscribe(bh)
-        }), [hh]), bh
-      }(Rh)
+    function rm(mm, xm, Qm) {
+      return {
+        hidden: mm("matchHistory:hidden", {
+          name: xm
+        }),
+        empty: mm(Qm ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+      }
+    }
+
+    function dm(mm) {
+      const xm = {
+        current: () => !1
+      };
+      let Qm = () => {};
+      const am = () => {
+        xm.current() || Qm()
+      };
+      Om.NotificationProvider.showCustomPopup({
+        body: am => (Qm = am, (0, um.jsx)(Tm, {
+          ...mm,
+          close: am,
+          back: xm
+        })),
+        middleScreenPopupClassName: Sm,
+        onExitButton: am,
+        dismiss: am
+      })
     }
   },
-  10764: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Vh,
-      e: () => xh
+  10935: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Dm,
+      i: () => Vm
     });
-    const xh = 3,
-      Vh = 20
-  },
-  10645: () => {}
+    Qm(10823);
+    var am = Qm(54),
+      Xm = Qm(10940),
+      Om = Qm(1469),
+      nm = Qm(1969),
+      gm = Qm(1934),
+      Ym = Qm(1349),
+      cm = Qm.n(Ym),
+      Km = Qm(1835),
+      ym = Qm(10923),
+      em = Qm(10926),
+      Fm = Qm(1375);
+
+    function bm(mm) {
+      var xm, Qm, am;
+      let {
+        entry: Xm,
+        now: gm,
+        onOpen: Ym
+      } = mm;
+      const {
+        t: bm,
+        selectedLanguage: Vm
+      } = (0, Om.A)(), Dm = (0, ym.U)(Xm, (0, em.o)()), um = (0, ym.e)(Dm), Pm = (0, Om.n)(Vm.code, "homePage:profileTimeAgo"), tm = (0, ym.u)(Dm.game), Jm = [null === tm ? Dm.game : bm(tm), bm("homePage:profileTimeAgo", {
+        time: (0, ym.H)(Pm, Dm.endedAt, gm)
+      }), (0, ym.c)(Dm.lengthMs)].join(" \xb7 ");
+      return (0, Fm.jsxs)("button", {
+        type: "button",
+        className: cm()("MatchHistoryRow", `Result-${null!==(xm=um.result)&&void 0!==xm?xm:"none"}`),
+        onClick: () => {
+          Ym(Dm)
+        },
+        ...(0, nm.getAnalyticsClickAttributes)({
+          id: "profile.match_history_open",
+          value: Dm.game
+        }),
+        children: [(0, Fm.jsxs)("span", {
+          className: "MatchHistoryRowMain",
+          children: [(0, Fm.jsxs)("span", {
+            className: "MatchHistoryRowTop",
+            children: [null !== um.resultKey && (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowResult",
+              children: bm(um.resultKey)
+            }), null !== um.place && (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowPlace",
+              children: bm("matchHistory:place", {
+                place: um.place
+              })
+            }), null !== um.teamColour && (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowTeam",
+              style: {
+                "--teamColour": um.teamColour
+              },
+              title: null !== (Qm = um.teamName) && void 0 !== Qm ? Qm : void 0,
+              children: (0, Fm.jsx)("span", {
+                className: "VisuallyHidden",
+                children: bm("matchHistory:teamName", {
+                  team: um.teamName
+                })
+              })
+            }), null !== um.award && (0, Fm.jsx)("span", {
+              className: cm()("PostMatchTag", `Tag-${um.award}`),
+              children: bm("mvp" === um.award ? "postMatch:mvp" : "postMatch:svp")
+            }), um.potg && (0, Fm.jsxs)("span", {
+              className: "MatchHistoryRowPotg",
+              title: bm("matchHistory:potgMeaning"),
+              children: [(0, Fm.jsx)(Km.d, {
+                name: "trophy"
+              }), " ", bm("matchHistory:potg")]
+            }), um.left && (0, Fm.jsx)("span", {
+              className: "PostMatchTag Tag-left",
+              children: bm("postMatch:left")
+            }), um.saved && (0, Fm.jsxs)("span", {
+              className: "MatchHistoryRowSaved",
+              title: bm("matchHistory:saved"),
+              children: [(0, Fm.jsx)(Km.d, {
+                name: "bookmark"
+              }), (0, Fm.jsx)("span", {
+                className: "VisuallyHidden",
+                children: bm("matchHistory:saved")
+              })]
+            })]
+          }), (0, Fm.jsx)("span", {
+            className: "MatchHistoryRowInfo SmallTextLight",
+            children: Jm
+          })]
+        }), null !== um.kd && (0, Fm.jsxs)("span", {
+          className: "MatchHistoryRowKd",
+          children: [(0, Fm.jsxs)("span", {
+            className: "MatchHistoryRowKdValue",
+            children: [um.kd.kills, " / ", um.kd.deaths]
+          }), (0, Fm.jsxs)("span", {
+            className: "MatchHistoryRowKdRatio SmallTextLight",
+            children: [null !== (am = um.kd.ratio) && void 0 !== am ? am : bm("matchHistory:perfectKd"), " ", bm("matchHistory:kd")]
+          })]
+        }), um.stats.length > 0 && (0, Fm.jsx)("span", {
+          className: "MatchHistoryRowStats",
+          children: um.stats.map((mm => (0, Fm.jsxs)("span", {
+            className: "MatchHistoryRowStat",
+            title: bm(mm.labelKey),
+            children: [(0, Fm.jsx)(Km.d, {
+              name: mm.icon,
+              className: "MatchHistoryRowStatIcon"
+            }), (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowStatValue",
+              children: mm.value
+            }), (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowStatName SmallTextLight",
+              children: bm(mm.labelKey)
+            }), (0, Fm.jsx)("span", {
+              className: "MatchHistoryRowStatShortName SmallTextLight",
+              "aria-hidden": !0,
+              children: bm(mm.shortLabelKey)
+            })]
+          }, mm.key)))
+        })]
+      })
+    }
+
+    function Vm(mm) {
+      let {
+        className: xm,
+        title: Qm,
+        texts: Ym,
+        source: cm,
+        onOpen: Km,
+        onSeeMore: ym,
+        seeMoreAnalytics: em
+      } = mm;
+      const {
+        t: Vm
+      } = (0, Om.A)(), [Dm, Pm] = (0, am.useState)({
+        status: "loading"
+      }), [tm, Jm] = (0, am.useState)(0), [Am, Zm] = (0, am.useState)(Date.now);
+      (0, am.useEffect)((() => {
+        let mm = !1;
+        return Pm({
+          status: "loading"
+        }), cm.getPage(null, Xm.d).then((xm => {
+          mm || (Zm(Date.now()), Pm({
+            status: "loaded",
+            page: xm
+          }))
+        }), (xm => {
+          console.warn(`Failed to load ${Qm}`, xm), mm || Pm({
+            status: "failed"
+          })
+        })), () => {
+          mm = !0
+        }
+      }), [cm, tm, Qm]);
+      const km = "loaded" === Dm.status ? Dm.page : null;
+      return (0, Fm.jsxs)("div", {
+        className: `ProfileMatchList ${xm}`,
+        children: [(0, Fm.jsx)("div", {
+          className: "ProfileMatchListTitle SmallTextBold",
+          children: Qm
+        }), !0 === (null === km || void 0 === km ? void 0 : km.hidden) && (0, Fm.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: Ym.hidden
+        }), null !== km && !km.hidden && 0 === km.entries.length && (0, Fm.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: Ym.empty
+        }), "failed" === Dm.status && (0, Fm.jsxs)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: [Vm("matchHistory:loadFailed"), (0, Fm.jsx)(gm.g, {
+            onClick: () => {
+              Jm(tm + 1)
+            },
+            children: Vm("matchHistory:tryAgain")
+          })]
+        }), ("loading" === Dm.status || null !== km && km.entries.length > 0) && (0, Fm.jsxs)("div", {
+          className: "MatchHistoryRows",
+          children: ["loading" === Dm.status && (0, Fm.jsx)(um, {
+            count: Xm.d
+          }), null === km || void 0 === km ? void 0 : km.entries.slice(0, Xm.d).map((mm => (0, Fm.jsx)(bm, {
+            entry: mm,
+            now: Am,
+            onOpen: Km
+          }, mm.key)))]
+        }), null !== km && null !== km.cursor && km.entries.length > 0 && (0, Fm.jsx)("button", {
+          type: "button",
+          className: "ProfileMatchListSeeMore SmallTextBold",
+          onClick: ym,
+          ...(0, nm.getAnalyticsClickAttributes)(em),
+          children: Vm("matchHistory:seeMore")
+        })]
+      })
+    }
+
+    function Dm(mm) {
+      let {
+        texts: xm,
+        source: Qm,
+        now: nm,
+        onOpen: Ym
+      } = mm;
+      const {
+        t: cm
+      } = (0, Om.A)(), [Km, ym] = (0, am.useState)({
+        entries: [],
+        cursor: null,
+        status: "loading",
+        hidden: !1
+      }), [em, Vm] = (0, am.useState)({
+        cursor: null,
+        n: 0
+      });
+      return (0, am.useEffect)((() => {
+        let mm = !1;
+        return ym((mm => ({
+          ...mm,
+          status: "loading"
+        }))), Qm.getPage(em.cursor, Xm.b).then((xm => {
+          mm || ym((mm => ({
+            entries: null === em.cursor ? xm.entries : [...mm.entries, ...xm.entries],
+            cursor: xm.cursor,
+            status: "loaded",
+            hidden: xm.hidden
+          })))
+        }), (() => {
+          mm || ym((mm => ({
+            ...mm,
+            status: "failed"
+          })))
+        })), () => {
+          mm = !0
+        }
+      }), [Qm, em]), (0, Fm.jsxs)("div", {
+        className: "MatchListPaged",
+        children: [Km.hidden && (0, Fm.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: xm.hidden
+        }), !Km.hidden && "loaded" === Km.status && 0 === Km.entries.length && (0, Fm.jsx)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: xm.empty
+        }), (0, Fm.jsxs)("div", {
+          className: "MatchHistoryRows",
+          children: [Km.entries.map((mm => (0, Fm.jsx)(bm, {
+            entry: mm,
+            now: nm,
+            onOpen: Ym
+          }, mm.key))), "loading" === Km.status && (0, Fm.jsx)(um, {
+            count: 0 === Km.entries.length ? 5 : 2
+          })]
+        }), "failed" === Km.status && (0, Fm.jsxs)("div", {
+          className: "MatchHistoryNote SmallTextLight",
+          children: [cm("matchHistory:loadFailed"), (0, Fm.jsx)(gm.g, {
+            onClick: () => {
+              Vm({
+                cursor: em.cursor,
+                n: em.n + 1
+              })
+            },
+            children: cm("matchHistory:tryAgain")
+          })]
+        }), "loaded" === Km.status && null !== Km.cursor && (0, Fm.jsx)(gm.g, {
+          className: "MatchHistoryShowMore",
+          onClick: () => {
+            Vm({
+              cursor: Km.cursor,
+              n: em.n + 1
+            })
+          },
+          children: cm("matchHistory:loadMore")
+        })]
+      })
+    }
+
+    function um(mm) {
+      let {
+        count: xm
+      } = mm;
+      return (0, Fm.jsx)(Fm.Fragment, {
+        children: Array.from({
+          length: xm
+        }, ((mm, xm) => (0, Fm.jsx)("div", {
+          className: "MatchHistoryRow Placeholder",
+          "aria-hidden": !0
+        }, xm)))
+      })
+    }
+  }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

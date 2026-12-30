@@ -1,22 +1,22 @@
 export const id = 89;
 export const ids = [89];
 export const modules = {
-  43492: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      InGameUi: () => xm.d,
-      JoinWaitPrewarm: () => Am.e,
-      LobbyLeaderboard: () => Dm.c,
-      loadCharacterCustomisationUI: () => dm.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => dm.loadCharacterPreview,
-      loadGameAheadOfCode: () => dm.loadGameAheadOfCode,
-      matchmakeAndPlay: () => dm.matchmakeAndPlay,
-      matchmakeForAhead: () => dm.matchmakeForAhead,
-      setUpGame: () => dm.setUpGame
+  43139: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      InGameUi: () => Xm.b,
+      JoinWaitPrewarm: () => Om.b,
+      LobbyLeaderboard: () => nm.b,
+      loadCharacterCustomisationUI: () => am.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => am.loadCharacterPreview,
+      loadGameAheadOfCode: () => am.loadGameAheadOfCode,
+      matchmakeAndPlay: () => am.matchmakeAndPlay,
+      matchmakeForAhead: () => am.matchmakeForAhead,
+      setUpGame: () => am.setUpGame
     });
-    var dm = Um(43011),
-      xm = Um(43062),
-      Am = Um(43489),
-      Dm = Um(43473)
+    var am = Qm(42569),
+      Xm = Qm(42647),
+      Om = Qm(43133),
+      nm = Qm(43106)
   }
 };
 Object.freeze(modules);

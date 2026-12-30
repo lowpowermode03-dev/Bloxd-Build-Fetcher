@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var hh = __webpack_require__.u,
-        bh = __webpack_require__.e,
-        Bh = {},
-        xh = {};
-      __webpack_require__.u = function(bh) {
-        return hh(bh) + (Bh.hasOwnProperty(bh) ? "?" + Bh[bh] : "")
-      }, __webpack_require__.e = function(Vh) {
-        return bh(Vh).catch((function(bh) {
-          var kh = xh.hasOwnProperty(Vh) ? xh[Vh] : 4;
-          if (kh < 1) {
-            var Oh = hh(Vh);
-            if (bh.message = "Loading chunk " + Vh + " failed after 4 retries.\n(" + Oh + ")", bh.request = Oh, Bh[Vh] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete xh[Vh]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === bh.code) {
-              var vh = __webpack_require__.miniCssF(Vh);
-              bh.message = bh.message.replace("Loading chunk", "Loading CSS chunk").replace(Oh, vh), bh.request = vh, "function" === typeof reportError ? reportError(bh) : console.error(bh);
-              var Zh = [];
-              return __webpack_require__.f.j(Vh, Zh), Promise.all(Zh)
+      var mm = __webpack_require__.u,
+        xm = __webpack_require__.e,
+        Qm = {},
+        am = {};
+      __webpack_require__.u = function(xm) {
+        return mm(xm) + (Qm.hasOwnProperty(xm) ? "?" + Qm[xm] : "")
+      }, __webpack_require__.e = function(Xm) {
+        return xm(Xm).catch((function(xm) {
+          var Om = am.hasOwnProperty(Xm) ? am[Xm] : 4;
+          if (Om < 1) {
+            var nm = mm(Xm);
+            if (xm.message = "Loading chunk " + Xm + " failed after 4 retries.\n(" + nm + ")", xm.request = nm, Qm[Xm] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete am[Xm]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === xm.code) {
+              var gm = __webpack_require__.miniCssF(Xm);
+              xm.message = xm.message.replace("Loading chunk", "Loading CSS chunk").replace(nm, gm), xm.request = gm, "function" === typeof reportError ? reportError(xm) : console.error(xm);
+              var Ym = [];
+              return __webpack_require__.f.j(Xm, Ym), Promise.all(Ym)
             }
-            throw bh
+            throw xm
           }
-          return new Promise((function(hh) {
-            var bh = 4 - kh + 1;
+          return new Promise((function(mm) {
+            var xm = 4 - Om + 1;
             setTimeout((function() {
-              var bh = "cache-bust=" + Date.now();
-              Bh[Vh] = bh, xh[Vh] = kh - 1, hh(__webpack_require__.e(Vh))
-            }), function(hh) {
-              return 500 * Math.pow(2, hh)
-            }(bh))
+              var xm = "cache-bust=" + Date.now();
+              Qm[Xm] = xm, am[Xm] = Om - 1, mm(__webpack_require__.e(Xm))
+            }), function(mm) {
+              return 500 * Math.pow(2, mm)
+            }(xm))
           }))
         }))
       }
     }
   })();
-  const hh = {
-      draw(hh, bh, Bh, xh) {
-        const Vh = new OffscreenCanvas(Bh, xh),
-          kh = Vh.getContext("2d", {
+  const mm = {
+      draw(mm, xm, Qm, am) {
+        const Xm = new OffscreenCanvas(Qm, am),
+          Om = Xm.getContext("2d", {
             willReadFrequently: !0
           });
-        return kh ? (kh.drawImage(hh, bh.x, 0, bh.width, hh.height, 0, 0, Bh, xh), {
-          pixels: kh.getImageData(0, 0, Bh, xh).data,
+        return Om ? (Om.drawImage(mm, xm.x, 0, xm.width, mm.height, 0, 0, Qm, am), {
+          pixels: Om.getImageData(0, 0, Qm, am).data,
           encode: async () => {
-            const hh = await Vh.convertToBlob({
+            const mm = await Xm.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((bh, Bh) => {
-              const xh = new FileReader;
-              xh.onload = () => {
-                bh(xh.result)
-              }, xh.onerror = () => {
-                var hh;
-                Bh(null !== (hh = xh.error) && void 0 !== hh ? hh : new Error("the picture did not encode"))
-              }, xh.readAsDataURL(hh)
+            return new Promise(((xm, Qm) => {
+              const am = new FileReader;
+              am.onload = () => {
+                xm(am.result)
+              }, am.onerror = () => {
+                var mm;
+                Qm(null !== (mm = am.error) && void 0 !== mm ? mm : new Error("the picture did not encode"))
+              }, am.readAsDataURL(mm)
             }))
           }
         }) : null
       }
     },
-    bh = globalThis.WorkerGlobalScope;
-  void 0 !== bh && globalThis instanceof bh && function(hh, bh) {
-    let Bh = Promise.resolve();
-    hh.onmessage = xh => {
+    xm = globalThis.WorkerGlobalScope;
+  void 0 !== xm && globalThis instanceof xm && function(mm, xm) {
+    let Qm = Promise.resolve();
+    mm.onmessage = am => {
       let {
-        data: Vh
-      } = xh;
-      Bh = Bh.then((async () => {
+        data: Xm
+      } = am;
+      Qm = Qm.then((async () => {
         const {
-          id: Bh,
-          bitmap: xh,
-          crop: kh,
-          width: Oh,
-          height: vh
-        } = Vh;
+          id: Qm,
+          bitmap: am,
+          crop: Om,
+          width: nm,
+          height: gm
+        } = Xm;
         try {
-          const Vh = bh.draw(xh, kh, Oh, vh),
-            Zh = null !== Vh && function(hh) {
-              for (let bh = 3; bh < hh.length; bh += 4)
-                if (0 !== hh[bh]) return !0;
+          const Xm = xm.draw(am, Om, nm, gm),
+            Ym = null !== Xm && function(mm) {
+              for (let xm = 3; xm < mm.length; xm += 4)
+                if (0 !== mm[xm]) return !0;
               return !1
-            }(Vh.pixels) ? await Vh.encode() : null;
-          hh.postMessage({
+            }(Xm.pixels) ? await Xm.encode() : null;
+          mm.postMessage({
             type: "pictured",
-            id: Bh,
-            url: Zh
+            id: Qm,
+            url: Ym
           })
-        } catch (Zh) {
-          hh.postMessage({
+        } catch (Ym) {
+          mm.postMessage({
             type: "failed",
-            message: String(Zh)
+            message: String(Ym)
           })
         } finally {
-          xh.close()
+          am.close()
         }
       }))
-    }, hh.postMessage({
+    }, mm.postMessage({
       type: "started"
     })
-  }(globalThis, hh)
+  }(globalThis, mm)
 })();

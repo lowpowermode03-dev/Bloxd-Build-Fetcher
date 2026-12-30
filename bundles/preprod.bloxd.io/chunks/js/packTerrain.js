@@ -1,240 +1,240 @@
 export const id = 64;
 export const ids = [64];
 export const modules = {
-  56078: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      MAX_LAYER_WIDTH: () => nh,
-      PackTextures: () => mh,
-      deviceMaxLayerWidth: () => oh,
-      layerWidthFor: () => Hh,
-      packFileUrl: () => th,
-      packFilesOf: () => Kh,
-      packTerrainSources: () => fh,
-      webgl1GridColumns: () => Wh,
-      webgl1LayerWidth: () => Th
+  55934: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      MAX_LAYER_WIDTH: () => Km,
+      PackTextures: () => tm,
+      deviceMaxLayerWidth: () => ym,
+      layerWidthFor: () => bm,
+      packFileUrl: () => Vm,
+      packFilesOf: () => Pm,
+      packTerrainSources: () => Dm,
+      webgl1GridColumns: () => em,
+      webgl1LayerWidth: () => Fm
     });
-    var xh = Bh(7345),
-      Vh = Bh(3166),
-      kh = Bh(42217),
-      Oh = Bh(42461),
-      vh = Bh(56081),
-      Zh = Bh(42454),
-      Rh = Bh(56090);
-    const nh = {
+    var am = Qm(7526),
+      Xm = Qm(3256),
+      Om = Qm(42142),
+      nm = Qm(42373),
+      gm = Qm(55936),
+      Ym = Qm(42371),
+      cm = Qm(55940);
+    const Km = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function oh(hh) {
-      return (0, Vh.b)() || (0, xh.l)() ? Math.min(nh[hh], 64) : nh[hh]
+    function ym(mm) {
+      return (0, Xm.e)() || (0, am.l)() ? Math.min(Km[mm], 64) : Km[mm]
     }
 
-    function Wh(hh) {
-      const bh = Math.ceil(Math.log2(Math.max(1, hh)));
-      return 2 ** Math.ceil(bh / 2)
+    function em(mm) {
+      const xm = Math.ceil(Math.log2(Math.max(1, mm)));
+      return 2 ** Math.ceil(xm / 2)
     }
 
-    function Th(hh, bh, Bh) {
-      const xh = null !== Bh && Bh > 0 ? Bh : kh.d.limits.MAX_TEXTURE_SIZE;
-      return Hh(Math.max(1, Math.floor(xh / Wh(bh))), hh)
+    function Fm(mm, xm, Qm) {
+      const am = null !== Qm && Qm > 0 ? Qm : Om.b.limits.MAX_TEXTURE_SIZE;
+      return bm(Math.max(1, Math.floor(am / em(xm))), mm)
     }
 
-    function Hh(hh, bh) {
-      let Bh = 1;
-      for (; 2 * Bh <= Math.min(hh, bh);) Bh *= 2;
-      return Bh
+    function bm(mm, xm) {
+      let Qm = 1;
+      for (; 2 * Qm <= Math.min(mm, xm);) Qm *= 2;
+      return Qm
     }
 
-    function th(hh, bh) {
-      return "string" !== typeof hh || "" === hh ? null : "player" === bh || (0, vh.b)(hh) ? hh : null
+    function Vm(mm, xm) {
+      return "string" !== typeof mm || "" === mm ? null : "player" === xm || (0, gm.c)(mm) ? mm : null
     }
-    async function fh(hh, bh, xh) {
-      const Vh = await Bh.e(9).then((() => Bh(40021))),
+    async function Dm(mm, xm, am) {
+      const Xm = await Qm.e(9).then((() => Qm(40004))),
         {
-          sheetLayout: kh,
-          sheetWidth: vh
-        } = hh;
-      if (vh > bh) throw new Error(`the pack's atlas is ${vh} px wide, not within ${bh} px`);
-      if (!(kh.length === Vh.imagesPerAtlas.length && kh.every(((hh, bh) => hh === Vh.imagesPerAtlas[bh])))) {
-        const hh = `the pack's atlas is sheets of ${kh.join(", ")} layers, the built atlas's ${Vh.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (kh.length < Vh.imagesPerAtlas.length) throw new Error(hh);
-        console.warn(hh)
+          sheetLayout: Om,
+          sheetWidth: gm
+        } = mm;
+      if (gm > xm) throw new Error(`the pack's atlas is ${gm} px wide, not within ${xm} px`);
+      if (!(Om.length === Xm.imagesPerAtlas.length && Om.every(((mm, xm) => mm === Xm.imagesPerAtlas[xm])))) {
+        const mm = `the pack's atlas is sheets of ${Om.join(", ")} layers, the built atlas's ${Xm.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (Om.length < Xm.imagesPerAtlas.length) throw new Error(mm);
+        console.warn(mm)
       }
       return {
         atlasSheets: [],
-        heldUntil: hh.heldUntil,
-        texture: bh => {
-          var Bh, kh, vh;
-          return null !== (Bh = null !== (kh = null !== (vh = th(hh.terrain.texture(bh), xh)) && void 0 !== vh ? vh : Vh.animatedBlockTextures[bh]) && void 0 !== kh ? kh : Vh.rotatedBlockTextures[bh]) && void 0 !== Bh ? Bh : function(hh, bh, Bh) {
-            var xh, Vh;
-            const kh = null !== (xh = Oh.b[hh]) && void 0 !== xh ? xh : null;
-            return null === kh ? null : null !== (Vh = th(bh.texture(hh), Bh)) && void 0 !== Vh ? Vh : kh
-          }(bh, hh, xh)
+        heldUntil: mm.heldUntil,
+        texture: xm => {
+          var Qm, Om, gm;
+          return null !== (Qm = null !== (Om = null !== (gm = Vm(mm.terrain.texture(xm), am)) && void 0 !== gm ? gm : Xm.animatedBlockTextures[xm]) && void 0 !== Om ? Om : Xm.rotatedBlockTextures[xm]) && void 0 !== Qm ? Qm : function(mm, xm, Qm) {
+            var am, Xm;
+            const Om = null !== (am = nm.b[mm]) && void 0 !== am ? am : null;
+            return null === Om ? null : null !== (Xm = Vm(xm.texture(mm), Qm)) && void 0 !== Xm ? Xm : Om
+          }(xm, mm, am)
         },
-        decoded: bh => {
-          const Bh = (0, Zh.l)(bh);
-          return null === Bh ? null : (async bh => {
-            const Bh = hh.sheetPixels.at(bh);
-            if (Bh) {
-              hh.sheetPixels[bh] = null;
-              const xh = vh > 0 ? Bh.byteLength / (4 * vh) : 0;
+        decoded: xm => {
+          const Qm = (0, Ym.f)(xm);
+          return null === Qm ? null : (async xm => {
+            const Qm = mm.sheetPixels.at(xm);
+            if (Qm) {
+              mm.sheetPixels[xm] = null;
+              const am = gm > 0 ? Qm.byteLength / (4 * gm) : 0;
               return {
-                width: vh,
-                height: xh,
-                pixels: new Uint8Array(Bh.buffer, Bh.byteOffset, Bh.byteLength)
+                width: gm,
+                height: am,
+                pixels: new Uint8Array(Qm.buffer, Qm.byteOffset, Qm.byteLength)
               }
             }
-            const Vh = hh.terrain.atlasSheets.at(bh);
-            if (void 0 === Vh) throw new Error(`the pack has no atlas sheet ${bh}`);
-            const kh = th(Vh, xh);
-            if (null === kh) throw new Error(`the pack's atlas sheet ${bh} isn't a pack file`);
-            return (0, Zh.r)(kh)
-          })(Bh)
+            const Xm = mm.terrain.atlasSheets.at(xm);
+            if (void 0 === Xm) throw new Error(`the pack has no atlas sheet ${xm}`);
+            const Om = Vm(Xm, am);
+            if (null === Om) throw new Error(`the pack's atlas sheet ${xm} isn't a pack file`);
+            return (0, Ym.l)(Om)
+          })(Qm)
         }
       }
     }
-    const Xh = new WeakMap;
+    const um = new WeakMap;
 
-    function Kh(hh, bh) {
-      if (null === hh) return null;
-      let Bh = Xh.get(hh);
-      void 0 === Bh && (Bh = {}, Xh.set(hh, Bh));
-      const xh = Bh[bh];
-      if (void 0 !== xh) return xh;
+    function Pm(mm, xm) {
+      if (null === mm) return null;
+      let Qm = um.get(mm);
+      void 0 === Qm && (Qm = {}, um.set(mm, Qm));
+      const am = Qm[xm];
+      if (void 0 !== am) return am;
       const {
-        armourAtlasUrl: Vh,
-        texture: kh,
-        model: Oh
-      } = hh, vh = {
-        armourAtlasUrl: () => th(Vh, bh),
-        textureUrl: hh => th(kh(hh), bh),
-        modelUrl: hh => th(Oh(hh), bh)
+        armourAtlasUrl: Xm,
+        texture: Om,
+        model: nm
+      } = mm, gm = {
+        armourAtlasUrl: () => Vm(Xm, xm),
+        textureUrl: mm => Vm(Om(mm), xm),
+        modelUrl: mm => Vm(nm(mm), xm)
       };
-      return Bh[bh] = vh, vh
+      return Qm[xm] = gm, gm
     }
-    class mh {
-      constructor(hh) {
-        this.host = hh, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    class tm {
+      constructor(mm) {
+        this.host = mm, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (hh, bh, xh) => {
+        return this.maxWidth ??= (async (mm, xm, am) => {
           const {
-            backend: Vh
-          } = this.host, kh = oh(Vh);
-          if ("webgl1" !== Vh) return kh;
-          const [Oh, vh] = await Promise.all([Bh.e(9).then((() => Bh(40021))), null !== (hh = null === (bh = (xh = this.host).maxTextureSize) || void 0 === bh ? void 0 : bh.call(xh)) && void 0 !== hh ? hh : null]);
-          return Th(kh, Oh.imagesPerAtlas.length * Math.max(0, ...Oh.imagesPerAtlas), vh)
-        })().catch((hh => {
-          throw this.maxWidth = null, hh
+            backend: Xm
+          } = this.host, Om = ym(Xm);
+          if ("webgl1" !== Xm) return Om;
+          const [nm, gm] = await Promise.all([Qm.e(9).then((() => Qm(40004))), null !== (mm = null === (xm = (am = this.host).maxTextureSize) || void 0 === xm ? void 0 : xm.call(am)) && void 0 !== mm ? mm : null]);
+          return Fm(Om, nm.imagesPerAtlas.length * Math.max(0, ...nm.imagesPerAtlas), gm)
+        })().catch((mm => {
+          throw this.maxWidth = null, mm
         })), this.maxWidth
       }
       files() {
-        return Kh(this.assets, this.owner)
+        return Pm(this.assets, this.owner)
       }
       start() {
-        let hh = null;
-        const bh = this.host.feed.subscribe((bh => {
-          const Bh = ++this.latest,
-            xh = null !== bh.gameSource ? "game" : null !== hh && null !== hh.gameSource ? "join" : "page";
-          hh = bh, this.host.settling(), this.assetsFor(bh).then((hh => this.apply(Bh, hh, bh, xh).catch((hh => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", hh)
-          }))), (hh => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", hh), this.settled(Bh, bh, null, {
-              error: hh,
-              source: xh
+        let mm = null;
+        const xm = this.host.feed.subscribe((xm => {
+          const Qm = ++this.latest,
+            am = null !== xm.gameSource ? "game" : null !== mm && null !== mm.gameSource ? "join" : "page";
+          mm = xm, this.host.settling(), this.assetsFor(xm).then((mm => this.apply(Qm, mm, xm, am).catch((mm => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", mm)
+          }))), (mm => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", mm), this.settled(Qm, xm, null, {
+              error: mm,
+              source: am
             })
           }))
         }));
         return () => {
-          bh(), this.latest++, this.ended = !0
+          xm(), this.latest++, this.ended = !0
         }
       }
-      async apply(hh, bh, Bh, xh) {
+      async apply(mm, xm, Qm, am) {
         const {
-          host: Vh
+          host: Xm
         } = this;
-        if (hh !== this.latest || Vh.stopped()) return;
-        const kh = (0, vh.i)(Bh);
-        if (this.texturesIn(bh, kh) && 0 === this.swapping) return void this.settled(hh, Bh, Kh(bh, kh));
-        let Oh;
+        if (mm !== this.latest || Xm.stopped()) return;
+        const Om = (0, gm.g)(Qm);
+        if (this.texturesIn(xm, Om) && 0 === this.swapping) return void this.settled(mm, Qm, Pm(xm, Om));
+        let nm;
         this.swapping++;
-        let Rh = null;
+        let cm = null;
         try {
-          Oh = await Vh.terrain.swap((hh => {
-            var bh;
-            Vh.warn(`texture pack texture ${null!==(bh=hh.name)&&void 0!==bh?bh:"(all)"} failed`, hh.error), null !== hh.name && null === (0, Zh.l)(hh.name) || (Rh = hh.error)
-          }), (async () => Vh.sourcesOf ? Vh.sourcesOf(bh) : null === bh ? (0, Zh.n)() : fh(bh, await this.maxLayerWidth(), kh)), {
-            wholeAtlas: null !== bh,
-            wanted: () => hh === this.latest
+          nm = await Xm.terrain.swap((mm => {
+            var xm;
+            Xm.warn(`texture pack texture ${null!==(xm=mm.name)&&void 0!==xm?xm:"(all)"} failed`, mm.error), null !== mm.name && null === (0, Ym.f)(mm.name) || (cm = mm.error)
+          }), (async () => Xm.sourcesOf ? Xm.sourcesOf(xm) : null === xm ? (0, Ym.h)() : Dm(xm, await this.maxLayerWidth(), Om)), {
+            wholeAtlas: null !== xm,
+            wanted: () => mm === this.latest
           })
-        } catch (nh) {
-          return Vh.warn("the texture pack's swap failed: the textures in stay", nh), void this.settled(hh, Bh, null, {
-            error: nh,
-            source: xh
+        } catch (Km) {
+          return Xm.warn("the texture pack's swap failed: the textures in stay", Km), void this.settled(mm, Qm, null, {
+            error: Km,
+            source: am
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== Oh || this.ended) this.settled(hh, Bh, null, {
-          error: Rh,
-          source: xh
+        if (!0 !== nm || this.ended) this.settled(mm, Qm, null, {
+          error: cm,
+          source: am
         });
         else {
-          Vh.landed(), this.assets = bh, this.owner = kh;
+          Xm.landed(), this.assets = xm, this.owner = Om;
           try {
-            Vh.packSwapped()
+            Xm.packSwapped()
           } finally {
-            this.settled(hh, Bh, this.files())
+            this.settled(mm, Qm, this.files())
           }
         }
       }
-      async assetsFor(hh) {
-        var bh;
-        return (null !== (bh = this.host.assetsOf) && void 0 !== bh ? bh : Rh.e)(hh, await this.maxLayerWidth())
+      async assetsFor(mm) {
+        var xm;
+        return (null !== (xm = this.host.assetsOf) && void 0 !== xm ? xm : cm.j)(mm, await this.maxLayerWidth())
       }
-      texturesIn(hh, bh) {
-        return hh === this.assets && (null === hh || bh === this.owner)
+      texturesIn(mm, xm) {
+        return mm === this.assets && (null === mm || xm === this.owner)
       }
-      settled(hh, bh, Bh) {
-        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        hh !== this.latest || this.ended || this.host.stopped() || this.host.settled(bh, Bh, xh)
+      settled(mm, xm, Qm) {
+        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        mm !== this.latest || this.ended || this.host.stopped() || this.host.settled(xm, Qm, am)
       }
     }
   },
-  56093: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      followPagePackFiles: () => kh
+  55947: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      followPagePackFiles: () => Om
     });
-    var xh = Bh(56078),
-      Vh = Bh(56090);
+    var am = Qm(55934),
+      Xm = Qm(55940);
 
-    function kh(hh, bh, Bh, kh, Oh) {
-      let vh, Zh = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : hh => (0, Vh.e)(hh, (0, xh.deviceMaxLayerWidth)(Bh)),
-        Rh = 0,
-        nh = null;
-      const oh = () => {
-          if (null === nh || null !== nh.gameSource && !bh.showsPage()) return;
-          const Bh = null === nh.gameSource ? nh : hh.playerState();
-          if (Bh.pack === vh) return;
-          vh = Bh.pack;
-          const Vh = ++Rh;
-          Zh(Bh).then((hh => {
-            Vh === Rh && kh((0, xh.packFilesOf)(hh, "player"))
-          }), (hh => {
-            Vh === Rh && (vh = void 0), Oh("the texture pack's files couldn't be had for the previews: the files in stay", hh)
+    function Om(mm, xm, Qm, Om, nm) {
+      let gm, Ym = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : mm => (0, Xm.j)(mm, (0, am.deviceMaxLayerWidth)(Qm)),
+        cm = 0,
+        Km = null;
+      const ym = () => {
+          if (null === Km || null !== Km.gameSource && !xm.showsPage()) return;
+          const Qm = null === Km.gameSource ? Km : mm.playerState();
+          if (Qm.pack === gm) return;
+          gm = Qm.pack;
+          const Xm = ++cm;
+          Ym(Qm).then((mm => {
+            Xm === cm && Om((0, am.packFilesOf)(mm, "player"))
+          }), (mm => {
+            Xm === cm && (gm = void 0), nm("the texture pack's files couldn't be had for the previews: the files in stay", mm)
           }))
         },
-        Wh = hh.subscribe((hh => {
-          nh = hh, oh()
+        em = mm.subscribe((mm => {
+          Km = mm, ym()
         })),
-        Th = hh.onPlayerPackChange(oh),
-        Hh = bh.onPageShown(oh);
+        Fm = mm.onPlayerPackChange(ym),
+        bm = xm.onPageShown(ym);
       return () => {
-        Wh(), Th(), Hh(), Rh++
+        em(), Fm(), bm(), cm++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

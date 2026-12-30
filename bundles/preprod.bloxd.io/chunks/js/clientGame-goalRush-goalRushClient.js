@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  66429: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Vh
+  66207: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Xm
     });
-    const xh = .4,
-      Vh = function(hh, bh, Bh, Vh) {
-        let kh, {
-            localPlayerId: Oh
-          } = Vh,
-          vh = !1,
-          Zh = null,
-          Rh = null,
-          nh = null,
-          oh = 1,
-          Wh = null,
-          Th = 0,
-          Hh = 0;
+    const am = .4,
+      Xm = function(mm, xm, Qm, Xm) {
+        let Om, {
+            localPlayerId: nm
+          } = Xm,
+          gm = !1,
+          Ym = null,
+          cm = null,
+          Km = null,
+          ym = 1,
+          em = null,
+          Fm = 0,
+          bm = 0;
 
-        function th() {
-          if (Wh) {
-            const hh = Wh;
-            hh.fade(hh.getVolume(), 0, 500), setTimeout((() => {
-              hh.stop()
-            }), 500), Wh = null
+        function Vm() {
+          if (em) {
+            const mm = em;
+            mm.fade(mm.getVolume(), 0, 500), setTimeout((() => {
+              mm.stop()
+            }), 500), em = null
           }
-          Hh = 0
+          bm = 0
         }
 
-        function fh(hh) {
-          var bh;
-          if (!Zh || vh || null === Rh) return void(Wh && th());
-          const Bh = Date.now();
-          if (!Wh || Bh - Th > 54e3) {
-            if (Wh) {
-              const hh = Wh;
-              hh.fade(hh.getVolume(), 0, 2e3), setTimeout((() => {
-                hh.stop()
+        function Dm(mm) {
+          var xm;
+          if (!Ym || gm || null === cm) return void(em && Vm());
+          const Qm = Date.now();
+          if (!em || Qm - Fm > 54e3) {
+            if (em) {
+              const mm = em;
+              mm.fade(mm.getVolume(), 0, 2e3), setTimeout((() => {
+                mm.stop()
               }), 2e3)
             }
-            Wh = kh.playSound(Oh, "crowdAmbience", xh, 1), Th = Bh, Hh = xh
+            em = Om.playSound(nm, "crowdAmbience", am, 1), Fm = Qm, bm = am
           }
-          const Vh = function() {
-              if (null === Rh || null === nh || !Zh) return 0;
-              const hh = kh.getPositionView(Zh);
-              if (!hh) return 0;
-              const bh = Math.abs(hh[2] - Rh),
-                Bh = Math.abs(hh[2] - nh),
-                xh = Math.min(bh, Bh);
-              return Math.max(0, 1 - xh / oh)
+          const Xm = function() {
+              if (null === cm || null === Km || !Ym) return 0;
+              const mm = Om.getPositionView(Ym);
+              if (!mm) return 0;
+              const xm = Math.abs(mm[2] - cm),
+                Qm = Math.abs(mm[2] - Km),
+                am = Math.min(xm, Qm);
+              return Math.max(0, 1 - am / ym)
             }(),
-            fh = hh / 1e3;
-          Hh += (xh + .6 * Vh - Hh) * Math.min(1, 2 * fh), null === (bh = Wh) || void 0 === bh || bh.setRelativeVolume(Hh)
+            Dm = mm / 1e3;
+          bm += (am + .6 * Xm - bm) * Math.min(1, 2 * Dm), null === (xm = em) || void 0 === xm || xm.setRelativeVolume(bm)
         }
         return {
-          onCreate: hh => {
-            kh = hh
+          onCreate: mm => {
+            Om = mm
           },
-          onReceivedMessageFromServer: (hh, bh) => {
-            var Bh;
-            "ballState" === hh ? (Zh = null !== (Bh = bh.eId) && void 0 !== Bh ? Bh : null, Zh || th()) : "frozen" === hh ? vh = bh.frozen : "pitchInfo" === hh && (Rh = bh.goalZRed, nh = bh.goalZBlue, oh = Math.abs(nh - Rh) / 2)
+          onReceivedMessageFromServer: (mm, xm) => {
+            var Qm;
+            "ballState" === mm ? (Ym = null !== (Qm = xm.eId) && void 0 !== Qm ? Qm : null, Ym || Vm()) : "frozen" === mm ? gm = xm.frozen : "pitchInfo" === mm && (cm = xm.goalZRed, Km = xm.goalZBlue, ym = Math.abs(Km - cm) / 2)
           },
-          pW: hh => {
-            fh(hh)
+          Py: mm => {
+            Dm(mm)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

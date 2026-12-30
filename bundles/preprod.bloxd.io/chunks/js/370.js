@@ -1,91 +1,82 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55607: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      handleLobbyPromoMessage: () => Kh
+  55477: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      collectImportedWorldCodePluginNames: () => cm
     });
-    var xh = Bh(1736),
-      Vh = Bh(42960),
-      kh = Bh(933),
-      Oh = Bh(2748),
-      vh = Bh(2639),
-      Zh = Bh(1710),
-      Rh = Bh(1757),
-      nh = Bh(4009),
-      oh = Bh(790);
-    let Wh = null;
+    var am = Qm(5061),
+      Xm = Qm(42942),
+      Om = Qm(55175),
+      nm = Qm.n(Om);
 
-    function Th() {
-      var hh;
-      null === (hh = Wh) || void 0 === hh || hh(), Wh = null
+    function gm(mm) {
+      return nm().isImportDeclaration(mm) && nm().isStringLiteral(mm.moduleSpecifier) && function(mm) {
+        const xm = mm.importClause;
+        if (!xm) return !0;
+        if (xm.isTypeOnly) return !1;
+        const Qm = xm.namedBindings;
+        return !(Qm && !nm().isNamespaceImport(Qm)) || !!xm.name || Qm.elements.some((mm => !mm.isTypeOnly))
+      }(mm) || nm().isExportDeclaration(mm) && mm.moduleSpecifier && nm().isStringLiteral(mm.moduleSpecifier) && function(mm) {
+        return !mm.isTypeOnly && (!mm.exportClause || !nm().isNamedExports(mm.exportClause) || 0 === mm.exportClause.elements.length || mm.exportClause.elements.some((mm => !mm.isTypeOnly)))
+      }(mm) ? mm.moduleSpecifier.text : nm().isImportEqualsDeclaration(mm) && !mm.isTypeOnly && nm().isExternalModuleReference(mm.moduleReference) && mm.moduleReference.expression && nm().isStringLiteral(mm.moduleReference.expression) ? mm.moduleReference.expression.text : nm().isCallExpression(mm) && nm().isIdentifier(mm.expression) && "require" === mm.expression.text && 1 === mm.arguments.length && nm().isStringLiteral(mm.arguments[0]) ? mm.arguments[0].text : void 0
     }
-    const Hh = 6e5,
-      th = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function fh(hh) {
-      if (null === (0, Vh.i)(hh)) return;
-      const bh = function() {
-        Th();
-        let hh = !1,
-          bh = null;
-        const {
-          websocketUrl: Bh,
-          lobbyName: xh
-        } = vh.gameBridge.latest("connectedGame"), Vh = vh.gameBridge.subscribe("connectedGame", (hh => {
-          hh.websocketUrl === Bh && hh.lobbyName === xh || kh()
-        }));
-
-        function kh() {
-          var Bh;
-          hh = !0, null === (Bh = bh) || void 0 === Bh || Bh(), Vh()
-        }
-        return Wh = kh, () => {
-          if (hh) return;
-          (0, oh.h)("lobby_promo_v1"), (0, nh.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const Bh = performance.now();
-          bh = (0, Rh.u)((hh => {
-            let {
-              fps: bh,
-              startMs: xh
-            } = hh;
-            xh >= Bh && (kh(), (0, nh.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", bh.toFixed(1)))
-          }))
-        }
-      }();
-      (0, Zh.A)(xh.M, {
-        maxAgeMs: Hh
-      }).catch((() => null)).then((hh => {
-        if (null === hh) return;
-        const Bh = (0, kh.x)(),
-          xh = null !== Bh && th.has(Bh),
-          Vh = hh && (0, Oh.purchasesAllowed)() && !xh;
-        vh.gameBridge.send("setLobbyPromoShown", Vh && "display" === oh.d.lobby_promo_v1), Vh && bh()
-      }))
+    function Ym(mm, xm, Qm) {
+      if (!xm.startsWith("./") && !xm.startsWith("../")) return;
+      const Xm = ((mm.includes("/") ? mm.slice(0, mm.lastIndexOf("/") + 1) : "") + xm).split("/"),
+        Om = [];
+      for (const am of Xm)
+        if ("" !== am && "." !== am)
+          if (".." !== am) Om.push(am);
+          else {
+            if (0 === Om.length) return;
+            Om.pop()
+          } const nm = Om.join("/");
+      for (const gm of [nm, `${nm}.ts`, `${nm}.js`])
+        if (gm in Qm && !(0, am.m)(gm)) return gm
     }
-    let Xh = !1;
 
-    function Kh(hh, bh) {
-      hh === Vh.d ? fh(bh) : hh === Vh.e ? function(hh) {
-        const bh = (0, Vh.i)(hh);
-        null !== bh && (Xh = !0, Bh.e(268).then((() => Bh(66791))).then((hh => {
-          let {
-            openLobbyPromoPopup: Bh
-          } = hh;
-          Bh(bh.pack)
-        })).catch((hh => {
-          console.error("Lobby promo popup failed to load", hh)
-        })))
-      }(bh) : hh === Vh.b && (Th(), Xh && Bh.e(268).then((() => Bh(66791))).then((hh => {
-        let {
-          closeLobbyPromoPopup: bh
-        } = hh;
-        bh()
-      })).catch((hh => {
-        console.error("Lobby promo popup failed to load", hh)
-      })))
+    function cm(mm) {
+      const xm = new Set,
+        Qm = (0, Xm.d)(mm);
+      if (!Qm) return [];
+      const am = [Qm],
+        Om = new Set;
+      for (; am.length > 0;) {
+        const Qm = am.pop();
+        if (!Qm || Om.has(Qm)) continue;
+        Om.add(Qm);
+        const cm = nm().createSourceFile(Qm, mm[Qm], nm().ScriptTarget.Latest, !1),
+          Km = cm => {
+            const ym = gm(cm),
+              em = ym ? (0, Xm.r)(ym) : null;
+            if (em) xm.add(em);
+            else if (ym) {
+              const xm = Ym(Qm, ym, mm);
+              xm && !Om.has(xm) && am.push(xm)
+            }
+            nm().forEachChild(cm, Km)
+          };
+        Km(cm)
+      }
+      return [...xm].sort()
     }
-  }
+  },
+  55213: mm => {
+    function xm(mm) {
+      var xm = new Error("Cannot find module '" + mm + "'");
+      throw xm.code = "MODULE_NOT_FOUND", xm
+    }
+    xm.keys = () => [], xm.resolve = xm, xm.id = 55213, mm.exports = xm
+  },
+  55205: () => {},
+  55184: () => {},
+  55215: () => {},
+  55198: () => {},
+  55193: () => {},
+  55177: () => {},
+  55211: () => {}
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

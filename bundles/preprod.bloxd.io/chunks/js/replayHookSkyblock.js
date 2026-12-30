@@ -1,52 +1,52 @@
 export const id = 70;
 export const ids = [70];
 export const modules = {
-  66040: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      SkyblockEntityFacing: () => vh,
-      needsSkyblockEntityFacing: () => Oh
+  65804: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      SkyblockEntityFacing: () => gm,
+      needsSkyblockEntityFacing: () => nm
     });
-    var xh = Bh(410),
-      Vh = Bh(4609),
-      kh = Bh(54807);
+    var am = Qm(438),
+      Xm = Qm(4797),
+      Om = Qm(54650);
 
-    function Oh(hh, bh) {
-      if (hh.metaInfo === xh.e || "Iron Guardian" === hh.type || "Gold Guardian" === hh.type) return !0;
-      if ("Pig" === hh.type) return "sitting" === hh.pose;
-      if ("Person" !== hh.meshKind || void 0 === hh.meshOpts) return !1;
-      let Bh = null === bh || void 0 === bh ? void 0 : bh.get(hh.meshOpts);
-      if (void 0 === Bh) {
-        var kh, Oh;
-        const xh = (0, Vh.d)(hh);
-        Bh = !1, "pig_napoleon" === (null === xh || void 0 === xh || null === (kh = xh.opts.textures) || void 0 === kh ? void 0 : kh.head) ? Bh = !0 : "npc_pig_head" === (null === xh || void 0 === xh || null === (Oh = xh.opts.textures) || void 0 === Oh ? void 0 : Oh.head) && (Bh = "sitting" === xh.opts.pose || "sitting"), bh && (bh.size >= 256 && bh.clear(), bh.set(hh.meshOpts, Bh))
+    function nm(mm, xm) {
+      if (mm.metaInfo === am.b || "Iron Guardian" === mm.type || "Gold Guardian" === mm.type) return !0;
+      if ("Pig" === mm.type) return "sitting" === mm.pose;
+      if ("Person" !== mm.meshKind || void 0 === mm.meshOpts) return !1;
+      let Qm = null === xm || void 0 === xm ? void 0 : xm.get(mm.meshOpts);
+      if (void 0 === Qm) {
+        var Om, nm;
+        const am = (0, Xm.e)(mm);
+        Qm = !1, "pig_napoleon" === (null === am || void 0 === am || null === (Om = am.opts.textures) || void 0 === Om ? void 0 : Om.head) ? Qm = !0 : "npc_pig_head" === (null === am || void 0 === am || null === (nm = am.opts.textures) || void 0 === nm ? void 0 : nm.head) && (Qm = "sitting" === am.opts.pose || "sitting"), xm && (xm.size >= 256 && xm.clear(), xm.set(mm.meshOpts, Qm))
       }
-      return "sitting" === Bh ? "sitting" === hh.pose : Bh
-    }(0, kh.f)("skyblock", ((hh, bh) => {
-      bh.setFacingTolerance(Oh(hh) ? 0 : null)
+      return "sitting" === Qm ? "sitting" === mm.pose : Qm
+    }(0, Om.f)("skyblock", ((mm, xm) => {
+      xm.setFacingTolerance(nm(mm) ? 0 : null)
     }));
-    class vh {
-      constructor(hh) {
-        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = hh, this.alsoVisit = bh, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = hh => {
-          var bh;
-          const Bh = this.api.getEntityInfo(hh);
-          Bh && (Oh(Bh, this.meshFacingCache) && (this.api.setFacingTolerance(hh, 0), this.nextFacing.add(hh)), null === (bh = this.alsoVisit) || void 0 === bh || bh.call(this, hh, Bh))
+    class gm {
+      constructor(mm) {
+        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = mm, this.alsoVisit = xm, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = mm => {
+          var xm;
+          const Qm = this.api.getEntityInfo(mm);
+          Qm && (nm(Qm, this.meshFacingCache) && (this.api.setFacingTolerance(mm, 0), this.nextFacing.add(mm)), null === (xm = this.alsoVisit) || void 0 === xm || xm.call(this, mm, Qm))
         }
       }
-      pW() {
+      Py() {
         const {
-          api: hh
-        } = this, bh = this.nextFacing;
-        hh.forEachEntity(this.visit);
-        for (const Bh of this.facing) bh.has(Bh) || hh.setFacingTolerance(Bh, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = bh
+          api: mm
+        } = this, xm = this.nextFacing;
+        mm.forEachEntity(this.visit);
+        for (const Qm of this.facing) xm.has(Qm) || mm.setFacingTolerance(Qm, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = xm
       }
       dispose() {
-        for (const hh of this.facing) this.api.setFacingTolerance(hh, null);
+        for (const mm of this.facing) this.api.setFacingTolerance(mm, null);
         this.facing.clear(), this.meshFacingCache.clear()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

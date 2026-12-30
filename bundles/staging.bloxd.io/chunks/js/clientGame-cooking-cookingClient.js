@@ -1,22 +1,22 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  66426: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => xm
+  66169: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Xm
     });
-    const dm = [
+    const am = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      xm = function(mm, Hm, Um) {
-        let xm;
+      Xm = function(mm, xm, Qm) {
+        let Xm;
         return {
           onCreate: mm => {
-            xm = mm
+            Xm = mm
           },
-          onPlayerAltAction: (mm, Hm, Um, Am, Dm, Bm) => {
-            dm.some((mm => mm[0] === Hm && mm[2] === Am)) && xm.openShop(mm, !1)
+          onPlayerAltAction: (mm, xm, Qm, Om, nm, gm) => {
+            am.some((mm => mm[0] === xm && mm[2] === Om)) && Xm.openShop(mm, !1)
           }
         }
       }

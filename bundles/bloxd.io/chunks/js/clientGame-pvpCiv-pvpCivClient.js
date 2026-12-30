@@ -1,18 +1,18 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  66638: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => dm
+  66398: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => am
     });
-    const dm = function(mm, Hm, Um) {
-      let dm;
+    const am = function(mm, xm, Qm) {
+      let am;
       return {
         onCreate: mm => {
-          dm = mm
+          am = mm
         },
-        onPlayerAltAction: (mm, Hm, Um, xm, Am, Dm) => {
-          null !== Dm && "Mesh" === dm.getEntityType(Dm) && "Weaponmaster" === dm.getEntityName(Dm) && dm.openShop(mm, !1, "PvpCivWeapon")
+        onPlayerAltAction: (mm, xm, Qm, Xm, Om, nm) => {
+          null !== nm && "Mesh" === am.getEntityType(nm) && "Weaponmaster" === am.getEntityName(nm) && am.openShop(mm, !1, "PvpCivWeapon")
         }
       }
     }

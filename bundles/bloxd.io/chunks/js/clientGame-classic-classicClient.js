@@ -1,35 +1,35 @@
 export const id = 14;
 export const ids = [14, 15];
 export const modules = {
-  66252: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Dm
+  65974: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm
     });
-    var dm = Um(46124);
-    const xm = [0, 0, 0];
-    class Am {
+    var am = Qm(45687);
+    const Xm = [0, 0, 0];
+    class Om {
       constructor(mm) {
-        let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xm;
-        this.pool = mm, this.origin = Hm, this.count = 0, this.free = []
+        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm;
+        this.pool = mm, this.origin = xm, this.count = 0, this.free = []
       }
       take() {
         var mm;
-        const Hm = null !== (mm = this.free.pop()) && void 0 !== mm ? mm : this.count++;
-        return Hm >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Hm + 1)), this.hide(Hm), Hm
+        const xm = null !== (mm = this.free.pop()) && void 0 !== mm ? mm : this.count++;
+        return xm >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, xm + 1)), this.hide(xm), xm
       }
       release(mm) {
         this.hide(mm), this.free.push(mm)
       }
-      write(mm, Hm, Um, xm) {
+      write(mm, xm, Qm, Xm) {
         const {
-          records: Am
+          records: Om
         } = this.pool, {
-          origin: Dm
-        } = this, Bm = mm * dm.c;
-        Am[Bm] = Hm - Dm[0], Am[Bm + 1] = Um - Dm[1], Am[Bm + 2] = xm - Dm[2], Am[Bm + dm.g] = 0, this.pool.markDirty(mm)
+          origin: nm
+        } = this, gm = mm * am.e;
+        Om[gm] = xm - nm[0], Om[gm + 1] = Qm - nm[1], Om[gm + 2] = Xm - nm[2], Om[gm + am.i] = 0, this.pool.markDirty(mm)
       }
       hide(mm) {
-        this.pool.records[mm * dm.c + dm.g] = 1, this.pool.markDirty(mm)
+        this.pool.records[mm * am.e + am.i] = 1, this.pool.markDirty(mm)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,28 +38,28 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class Dm {
-      constructor(mm, Hm, Um) {
-        this.api = mm, this.model = Hm, this.initialCapacity = Um, this.kinds = new Map, this.origin = [0, 0, 0]
+    class nm {
+      constructor(mm, xm, Qm) {
+        this.api = mm, this.model = xm, this.initialCapacity = Qm, this.kinds = new Map, this.origin = [0, 0, 0]
       }
       kindOf(mm) {
-        let Hm = this.kinds.get(mm);
-        if (void 0 === Hm) {
-          const Um = this.api.createInstancePool({
+        let xm = this.kinds.get(mm);
+        if (void 0 === xm) {
+          const Qm = this.api.createInstancePool({
             ...this.model,
             item: mm
           }, this.initialCapacity);
-          null === Um || void 0 === Um || Um.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Hm = Um && new Am(Um, this.origin), this.kinds.set(mm, Hm)
+          null === Qm || void 0 === Qm || Qm.setOrigin(this.origin[0], this.origin[1], this.origin[2]), xm = Qm && new Om(Qm, this.origin), this.kinds.set(mm, xm)
         }
-        return Hm
+        return xm
       }
       follow(mm) {
         const {
-          origin: Hm
+          origin: xm
         } = this;
-        if (Math.abs(mm[0] - Hm[0]) <= 512 && Math.abs(mm[1] - Hm[1]) <= 512 && Math.abs(mm[2] - Hm[2]) <= 512) return !1;
-        Hm[0] = Math.floor(mm[0]), Hm[1] = Math.floor(mm[1]), Hm[2] = Math.floor(mm[2]);
-        for (const Um of this.kinds.values()) null === Um || void 0 === Um || Um.pool.setOrigin(Hm[0], Hm[1], Hm[2]);
+        if (Math.abs(mm[0] - xm[0]) <= 512 && Math.abs(mm[1] - xm[1]) <= 512 && Math.abs(mm[2] - xm[2]) <= 512) return !1;
+        xm[0] = Math.floor(mm[0]), xm[1] = Math.floor(mm[1]), xm[2] = Math.floor(mm[2]);
+        for (const Qm of this.kinds.values()) null === Qm || void 0 === Qm || Qm.pool.setOrigin(xm[0], xm[1], xm[2]);
         return !0
       }
       commit() {
@@ -71,137 +71,137 @@ export const modules = {
       }
     }
   },
-  66272: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => am
+  66001: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Fm
     });
-    const dm = "Pipe",
-      xm = "Extractor Pipe",
-      Am = (new Set([dm, xm]), new Set([dm, xm, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var Dm = Um(66252);
+    const am = "Pipe",
+      Xm = "Extractor Pipe",
+      Om = (new Set([am, Xm]), new Set([am, Xm, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var nm = Qm(65974);
 
-    function Bm(mm) {
+    function gm(mm) {
       return (mm.waypoints.length - 1) / 2 * 1e3
     }
-    class Pm {
+    class Ym {
       constructor(mm) {
-        this.api = mm, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new Dm.e(mm, {
+        this.api = mm, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new nm.d(mm, {
           scale: .3,
           yaw: 0
         }, 16)
       }
       onSpawn(mm) {
         if (mm.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${mm.id} with < 2 waypoints`);
-        const Hm = this.kinds.kindOf(mm.itemName);
-        if (!Hm) return void(this.unshown.has(mm.itemName) || (this.unshown.add(mm.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${mm.itemName}"`)));
+        const xm = this.kinds.kindOf(mm.itemName);
+        if (!xm) return void(this.unshown.has(mm.itemName) || (this.unshown.add(mm.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${mm.itemName}"`)));
         this.remove(mm.id);
-        const Um = Hm.take();
+        const Qm = xm.take();
         this.items.set(mm.id, {
-          kind: Hm,
-          slot: Um,
+          kind: xm,
+          slot: Qm,
           waypoints: mm.waypoints,
           arrivedAtMs: performance.now(),
-          durationMs: Bm(mm)
+          durationMs: gm(mm)
         })
       }
       onEnd(mm) {
         this.remove(mm.id)
       }
-      qN() {
+      qP() {
         if (0 === this.items.size) return void this.kinds.commit();
         const mm = performance.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [Hm, Um] of this.items) mm - Um.arrivedAtMs > Um.durationMs + 2e3 ? this.remove(Hm) : this.write(Um, mm);
+        for (const [xm, Qm] of this.items) mm - Qm.arrivedAtMs > Qm.durationMs + 2e3 ? this.remove(xm) : this.write(Qm, mm);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
       remove(mm) {
-        const Hm = this.items.get(mm);
-        Hm && (Hm.kind.release(Hm.slot), this.items.delete(mm))
+        const xm = this.items.get(mm);
+        xm && (xm.kind.release(xm.slot), this.items.delete(mm))
       }
-      write(mm, Hm) {
-        const Um = mm.waypoints.length - 1,
-          dm = Math.min(1, (Hm - mm.arrivedAtMs) / mm.durationMs) * Um;
-        let xm = Math.floor(dm);
-        xm >= Um && (xm = Um - 1);
-        const Am = dm - xm,
-          [Dm, Bm, Pm] = mm.waypoints[xm],
-          [Lm, Fm, hm] = mm.waypoints[xm + 1];
-        mm.kind.write(mm.slot, Dm + (Lm - Dm) * Am + .5, Bm + (Fm - Bm) * Am + .5, Pm + (hm - Pm) * Am + .5)
+      write(mm, xm) {
+        const Qm = mm.waypoints.length - 1,
+          am = Math.min(1, (xm - mm.arrivedAtMs) / mm.durationMs) * Qm;
+        let Xm = Math.floor(am);
+        Xm >= Qm && (Xm = Qm - 1);
+        const Om = am - Xm,
+          [nm, gm, Ym] = mm.waypoints[Xm],
+          [cm, Km, ym] = mm.waypoints[Xm + 1];
+        mm.kind.write(mm.slot, nm + (cm - nm) * Om + .5, gm + (Km - gm) * Om + .5, Ym + (ym - Ym) * Om + .5)
       }
     }
-    const Lm = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      Fm = new Set(Lm);
-    class hm {
+    const cm = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      Km = new Set(cm);
+    class ym {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
       onCreate(mm) {
-        this.api = mm, this.pipeVisualizer = new Pm(mm)
+        this.api = mm, this.pipeVisualizer = new Ym(mm)
       }
       onClose() {
         var mm;
         null === (mm = this.pipeVisualizer) || void 0 === mm || mm.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(mm, Hm) {
+      onReceivedMessageFromServer(mm, xm) {
         const {
-          pipeVisualizer: Um
+          pipeVisualizer: Qm
         } = this;
-        if (Um)
+        if (Qm)
           if ("pipeItemSpawnBatch" === mm)
-            for (const dm of Hm.items) Um.onSpawn(dm);
+            for (const am of xm.items) Qm.onSpawn(am);
           else if ("pipeItemEndBatch" === mm)
-          for (const dm of Hm.items) Um.onEnd(dm)
+          for (const am of xm.items) Qm.onEnd(am)
       }
-      qN() {
+      qP() {
         var mm;
-        null === (mm = this.pipeVisualizer) || void 0 === mm || mm.qN()
+        null === (mm = this.pipeVisualizer) || void 0 === mm || mm.qP()
       }
-      onPlayerAttemptAltAction(mm, Hm, Um, dm, xm, Dm) {
-        var Bm;
-        if (!Fm.has(this.api.getMetaInfo(xm).rootName)) return;
-        const Pm = null === (Bm = this.api.uE(mm)) || void 0 === Bm ? void 0 : Bm.name;
-        return void 0 !== Pm && Am.has(Pm) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(mm, xm, Qm, am, Xm, nm) {
+        var gm;
+        if (!Km.has(this.api.getMetaInfo(Xm).rootName)) return;
+        const Ym = null === (gm = this.api.yI(mm)) || void 0 === gm ? void 0 : gm.name;
+        return void 0 !== Ym && Om.has(Ym) ? "preventAction" : void 0
       }
     }
-    var bm = Um(66280);
-    const am = function(mm, Hm, Um) {
-      if ("smp2" === Um) return (0, bm.makeSmp2ClientGame)();
-      if ("survivalFactory" !== Um && "survivalFactoryPersistent" !== Um) {
+    var em = Qm(66007);
+    const Fm = function(mm, xm, Qm) {
+      if ("smp2" === Qm) return (0, em.makeSmp2ClientGame)();
+      if ("survivalFactory" !== Qm && "survivalFactoryPersistent" !== Qm) {
         return {}
       }
-      const dm = new hm;
+      const am = new ym;
       return {
         onCreate: mm => {
-          dm.onCreate(mm)
+          am.onCreate(mm)
         },
         onClose: () => {
-          dm.onClose()
+          am.onClose()
         },
-        onReceivedMessageFromServer: (mm, Hm) => {
-          dm.onReceivedMessageFromServer(mm, Hm)
+        onReceivedMessageFromServer: (mm, xm) => {
+          am.onReceivedMessageFromServer(mm, xm)
         },
-        Rb: () => {
-          dm.qN()
+        Py: () => {
+          am.qP()
         },
-        altVetoBlocks: Lm,
-        onPlayerAttemptAltAction: (mm, Hm, Um, xm, Am, Dm) => dm.onPlayerAttemptAltAction(mm, Hm, Um, xm, Am, Dm)
+        altVetoBlocks: cm,
+        onPlayerAttemptAltAction: (mm, xm, Qm, Xm, Om, nm) => am.onPlayerAttemptAltAction(mm, xm, Qm, Xm, Om, nm)
       }
     }
   },
-  66284: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      e: () => Am,
-      h: () => Dm,
-      i: () => Bm
+  66015: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Om,
+      f: () => nm,
+      g: () => gm
     });
-    var dm = Um(66291),
-      xm = Um(17);
-    const Am = "smp2OnboardingView",
-      Dm = 5e3;
-    class Bm {
+    var am = Qm(66022),
+      Xm = Qm(23);
+    const Om = "smp2OnboardingView",
+      nm = 5e3;
+    class gm {
       constructor() {
         this.view = {
           path: null,
@@ -212,34 +212,34 @@ export const modules = {
         return this.view
       }
       receivePath(mm) {
-        let [Hm, Um, xm] = mm;
-        const Am = dm.f[Hm];
-        if (void 0 === Am) return;
+        let [xm, Qm, Xm] = mm;
+        const Om = am.d[xm];
+        if (void 0 === Om) return;
         const {
-          title: Dm,
-          steps: Bm
-        } = dm.c[Am];
-        this.Oh({
+          title: nm,
+          steps: gm
+        } = am.b[Om];
+        this.LK({
           ...this.view,
-          path: Um < Bm.length ? {
-            title: Dm,
-            steps: Bm,
-            step: Um,
-            progress: xm
+          path: Qm < gm.length ? {
+            title: nm,
+            steps: gm,
+            step: Qm,
+            progress: Xm
           } : null
         })
       }
       receiveReward(mm) {
-        let [Hm, Um] = mm;
-        const xm = dm.i[Hm];
-        if (void 0 !== xm && !this.seenRewardIds.has(Um)) {
-          var Am;
-          if (this.seenRewardIds.add(Um), this.queued.push({
-              ...xm,
-              id: Um
-            }), null === this.view.reward) this.Oh({
+        let [xm, Qm] = mm;
+        const Xm = am.h[xm];
+        if (void 0 !== Xm && !this.seenRewardIds.has(Qm)) {
+          var Om;
+          if (this.seenRewardIds.add(Qm), this.queued.push({
+              ...Xm,
+              id: Qm
+            }), null === this.view.reward) this.LK({
             ...this.view,
-            reward: null !== (Am = this.queued.shift()) && void 0 !== Am ? Am : null
+            reward: null !== (Om = this.queued.shift()) && void 0 !== Om ? Om : null
           });
           this.runTimers()
         }
@@ -253,79 +253,79 @@ export const modules = {
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
           var mm;
-          this.rewardTimer = null, this.Oh({
+          this.rewardTimer = null, this.LK({
             ...this.view,
             reward: null !== (mm = this.queued.shift()) && void 0 !== mm ? mm : null
           }), this.runTimers()
-        }), Dm)) : this.clearTimers()
+        }), nm)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Oh(mm) {
-        this.view = mm, xm.l.Oh(Am, mm)
+      LK(mm) {
+        this.view = mm, Xm.k.LK(Om, mm)
       }
     }
   },
-  66280: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      makeSmp2ClientGame: () => hm
+  66007: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      makeSmp2ClientGame: () => ym
     });
-    var dm = Um(50);
-    const xm = "smp2FirstSpawn",
-      Am = "smp2Path",
-      Dm = "smp2Reward";
-    var Bm = Um(2291),
-      Pm = Um(1801),
-      Lm = Um(5e3),
-      Fm = Um(66284);
+    var am = Qm(54);
+    const Xm = "smp2FirstSpawn",
+      Om = "smp2Path",
+      nm = "smp2Reward";
+    var gm = Qm(2278),
+      Ym = Qm(1794),
+      cm = Qm(5094),
+      Km = Qm(66015);
 
-    function hm() {
+    function ym() {
       let mm = !1,
-        Hm = !1,
-        hm = "loading",
-        bm = !1;
-      const am = () => {
-          !mm || Hm || bm || "loading" === hm || (Hm = !0, (0, Bm.e)({
+        xm = !1,
+        ym = "loading",
+        em = !1;
+      const Fm = () => {
+          !mm || xm || em || "loading" === ym || (xm = !0, (0, gm.d)({
             id: "smp2.first_spawn",
-            value: hm
+            value: ym
           }))
         },
-        km = new Fm.i;
-      let Rm = null;
+        bm = new Km.g;
+      let Vm = null;
       return {
         onCreate: () => {
-          Um.e(231).then((() => Um(68746))).then((mm => {
+          Qm.e(232).then((() => Qm(68525))).then((mm => {
             let {
-              Smp2OnboardingUi: Hm
+              Smp2OnboardingUi: xm
             } = mm;
-            bm || (Rm = (0, Lm.R)((0, dm.createElement)(Hm, {
-              store: km
-            })), hm = "cards")
+            em || (Vm = (0, cm.P)((0, am.createElement)(xm, {
+              store: bm
+            })), ym = "cards")
           })).catch((mm => {
-            bm || (hm = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Pm.g)(mm) ? " (chunk load failed)" : ""), mm))
-          })).finally(am)
+            em || (ym = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Ym.g)(mm) ? " (chunk load failed)" : ""), mm))
+          })).finally(Fm)
         },
         onClose: () => {
           var mm;
-          "loading" === hm && (hm = "no_cards"), am(), bm = !0, null === (mm = Rm) || void 0 === mm || mm(), km.dispose()
+          "loading" === ym && (ym = "no_cards"), Fm(), em = !0, null === (mm = Vm) || void 0 === mm || mm(), bm.dispose()
         },
-        onReceivedMessageFromServer: (Hm, Um) => {
-          Hm === xm ? (mm = !0, am()) : Hm === Am ? km.receivePath(Um) : Hm === Dm && km.receiveReward(Um)
+        onReceivedMessageFromServer: (xm, Qm) => {
+          xm === Xm ? (mm = !0, Fm()) : xm === Om ? bm.receivePath(Qm) : xm === nm && bm.receiveReward(Qm)
         }
       }
     }
   },
-  66291: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => Am,
-      f: () => dm,
-      i: () => Bm,
-      j: () => Dm
+  66022: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Om,
+      d: () => am,
+      h: () => gm,
+      l: () => nm
     });
-    const dm = ["starter_path", "portal_first"],
-      xm = "Iron Pickaxe",
-      Am = {
+    const am = ["starter_path", "portal_first"],
+      Xm = "Iron Pickaxe",
+      Om = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -375,10 +375,10 @@ export const modules = {
         }
       };
 
-    function Dm(mm) {
+    function nm(mm) {
       return "logs" === mm.goal ? mm.amount : 1
     }
-    const Bm = [{
+    const gm = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -388,18 +388,18 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${xm} is waiting for you`,
-      icon: xm
+      text: `A free ${Xm} is waiting for you`,
+      icon: Xm
     }, {
       title: "Welcome back!",
-      text: `Here's your ${xm}`,
-      icon: xm
+      text: `Here's your ${Xm}`,
+      icon: Xm
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    dm.flatMap((mm => [...Am[mm].steps.map((Hm => `${mm}:${Hm.key}`)), `${mm}:done`]))
+    am.flatMap((mm => [...Om[mm].steps.map((xm => `${mm}:${xm.key}`)), `${mm}:done`]))
   }
 };
 Object.freeze(modules);

@@ -1,173 +1,288 @@
 export const id = 209;
 export const ids = [209];
 export const modules = {
-  55296: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      compilePagePack: () => Fm,
-      prefetchCompiler: () => Pm,
-      reconcileHint: () => Lm
+  11078: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => dm,
+      f: () => sm,
+      i: () => Sm,
+      j: () => om
     });
-    var dm = Um(11061),
-      xm = Um(11107),
-      Am = Um(11078),
-      Dm = Um(11093),
-      Bm = Um(11102);
+    var am = Qm(6538);
+    const Xm = 8,
+      Om = 3,
+      nm = 1,
+      gm = 2,
+      Ym = 4,
+      cm = 8,
+      Km = 16,
+      ym = 32,
+      em = 64,
+      Fm = 128,
+      bm = 256,
+      Vm = 512,
+      Dm = 1024,
+      um = 2048,
+      Pm = 4096,
+      tm = 16384,
+      Jm = 32768,
+      Am = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", am.i, am.h];
 
-    function Pm() {
-      (0, dm.loadPageShaderPackCompiler)()
+    function Zm(mm) {
+      if (!mm) return 0;
+      const xm = Am.indexOf(mm);
+      if (xm <= 0) throw new Error(`"${mm}" is not a shader pack hook function`);
+      return xm
     }
-    async function Lm() {
-      const mm = await (0, dm.loadPageShaderPackCompiler)();
-      await (mm ? (0, xm.reconcileStoredShaderPackHint)(mm) : (0, xm.forgetShaderPackActiveHint)())
+
+    function km(mm) {
+      if (0 === mm) return null;
+      const xm = Am[mm];
+      if (void 0 === xm) throw new Error(`${mm} is not a shader pack hook function id`);
+      return xm
     }
-    async function Fm(mm) {
-      var Hm;
-      const Um = await (0, dm.loadPageShaderPackCompiler)();
-      if (!Um) return {
-        status: "none"
-      };
-      const Pm = await (0, Bm.withCurrentPreset)(mm, Um);
-      let Lm = null;
-      const Fm = () => Lm ??= Um.GV((0, xm.storedShaderPackFiles)(Pm), (0, Am.shaderPackTextures)()),
-        hm = await (0, Dm.f)(Pm, Um, Fm),
-        bm = (0, xm.storedPackOutcome)(hm, Um);
-      if ("none" === bm.kind || void 0 !== (null === (Hm = mm.validation) || void 0 === Hm ? void 0 : Hm.failedInGame)) return {
-        status: "none"
-      };
-      const am = Fm();
-      if ("blocked" === bm.kind) return {
-        status: "blocked",
-        messageKey: bm.messageKey,
-        variants: 0 === am.errors.length ? am.variants : null
-      };
-      if (am.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", am.errors), {
-        status: "none"
-      };
-      const {
-        name: km,
-        keepCircleShadows: Rm
-      } = hm.manifest, lm = (0, Bm.shippedPresetOf)(hm);
+
+    function om(mm) {
+      const xm = am.d.length;
       return {
-        status: "active",
-        pack: {
-          name: km,
-          variants: am.variants,
-          keepCircleShadows: !0 === Rm,
-          ...lm && {
-            preset: lm,
-            presetCopy: hm
-          }
-        }
+        strict: mm >= xm,
+        program: am.d[mm % xm]
       }
+    }
+
+    function Sm(mm) {
+      return Number(mm.strict) * am.d.length + am.d.indexOf(mm.program)
+    }
+
+    function Tm(mm) {
+      return "" === mm ? [] : mm.split(" ")
+    }
+
+    function rm(mm) {
+      if (null === mm) return 0;
+      if (mm === am.i) return bm;
+      if (mm === am.h) return Vm;
+      throw new Error(`"${mm}" is not what bloxdSky calls`)
+    }
+
+    function dm(mm) {
+      const xm = {
+        variantFlags: new Uint16Array(Xm),
+        hooks: new Uint8Array(Xm * Om),
+        moduleCodes: Array(Xm).fill(""),
+        reads: Array(2 * Xm).fill("")
+      };
+      for (const Qm of mm) {
+        const mm = Sm(Qm.key),
+          am = (mm, xm) => null === Qm.hooks.surface || Qm.reads.fragment.includes(mm) ? 0 : xm;
+        xm.variantFlags[mm] = (Qm.sceneDepth ? nm : 0) | (Qm.movesVertices ? gm : 0) | (Qm.sunShadow ? Ym : 0) | (Qm.airShadow ? cm : 0) | (Qm.discards ? Km : 0) | am("localPosition", ym) | am("enchantSpeed", em) | am("enchantTier", Fm) | rm(Qm.sky) | (Qm.noise ? Dm : 0) | (Qm.stars ? um : 0) | (Qm.fogsLast ? Pm : 0) | (Qm.texel ? tm : 0) | (Qm.skyCells ? Jm : 0), xm.hooks[mm * Om] = Zm(Qm.hooks.vertex), xm.hooks[mm * Om + 1] = Zm(Qm.hooks.surface), xm.hooks[mm * Om + 2] = Zm(Qm.hooks.light), xm.moduleCodes[mm] = Qm.moduleCode, xm.reads[2 * mm] = Qm.reads.vertex.join(" "), xm.reads[2 * mm + 1] = Qm.reads.fragment.join(" ")
+      }
+      if (mm.some((mm => void 0 !== mm.retryModuleCode))) {
+        const Qm = Array(Xm).fill("");
+        for (const xm of mm) Qm[Sm(xm.key)] = xm.retryModuleCode ?? "";
+        xm.moduleCodes.push(...Qm)
+      }
+      return xm
+    }
+
+    function sm(mm) {
+      const {
+        hooks: xm,
+        moduleCodes: Qm,
+        reads: ym
+      } = mm;
+      return Array.from(mm.variantFlags, ((mm, em) => {
+        const Fm = em * Om,
+          Am = Qm[Xm + em];
+        return {
+          key: om(em),
+          hooks: {
+            vertex: km(xm[Fm]),
+            surface: km(xm[Fm + 1]),
+            light: km(xm[Fm + 2])
+          },
+          moduleCode: Qm[em],
+          sceneDepth: 0 !== (mm & nm),
+          sunShadow: 0 !== (mm & Ym),
+          airShadow: 0 !== (mm & cm),
+          movesVertices: 0 !== (mm & gm),
+          discards: 0 !== (mm & Km),
+          sky: 0 !== (mm & bm) ? am.i : 0 !== (mm & Vm) ? am.h : null,
+          noise: 0 !== (mm & Dm),
+          stars: 0 !== (mm & um),
+          fogsLast: 0 !== (mm & Pm),
+          texel: 0 !== (mm & tm),
+          skyCells: 0 !== (mm & Jm),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Qm[em]),
+          reads: {
+            vertex: Tm(ym[2 * em]),
+            fragment: Tm(ym[2 * em + 1])
+          },
+          ...Am ? {
+            retryModuleCode: Am
+          } : {}
+        }
+      }))
     }
   },
-  11093: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      b: () => Fm,
-      f: () => am,
-      i: () => hm
+  42342: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      A: () => Ym,
+      B: () => nm,
+      D: () => tm,
+      H: () => Dm,
+      I: () => um,
+      L: () => Pm,
+      e: () => Xm,
+      i: () => am,
+      m: () => Vm,
+      n: () => Fm,
+      o: () => Jm,
+      r: () => Km,
+      s: () => ym,
+      u: () => Om,
+      v: () => cm,
+      x: () => gm
     });
-    var dm = Um(6435),
-      xm = Um(11102),
-      Am = Um(11107),
-      Dm = Um(11078),
-      Bm = Um(807);
-    const Pm = 100,
-      Lm = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    const am = 3,
+      Xm = 0,
+      Om = 1,
+      nm = 2,
+      gm = {
+        uniform: 3,
+        xF: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      Ym = 10,
+      cm = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      Km = {
+        texture: 14,
+        sampler: 15
+      },
+      ym = 256,
+      em = "BloxdPackInputs",
+      Fm = "bloxdPackInputs",
+      bm = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      Vm = 80;
 
-    function Fm(mm) {
-      var Hm;
-      const Um = null !== (Hm = mm.warnings) && void 0 !== Hm ? Hm : [],
-        dm = mm.errors.length > 0 && 0 === mm.moreErrors && mm.errors.every((mm => null !== mm.file && Lm.some((Hm => mm.message.includes(Hm))) && Um.some((Hm => Hm.file === mm.file && Hm.line === mm.line))));
-      return dm ? {
-        forWarnings: dm,
-        errors: Um,
-        warnings: []
-      } : {
-        forWarnings: dm,
-        errors: mm.errors,
-        warnings: Um
-      }
-    }
-
-    function hm(mm, Hm, Um) {
-      let dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Bm.y)();
-      return bm(mm, mm.GV(Hm, (0, Dm.shaderPackTextures)()), Um, dm)
-    }
-    async function bm(mm, Hm, Um, xm) {
-      if (Hm.errors.length > 0) return km(mm, Hm.errors, Hm);
-      const Am = await
-      function(mm) {
-        return (0, Bm.b)(mm, "validate the shader pack")
-      }(xm);
-      if (!Am) return null;
-      if (void 0 !== Um && (0, dm.s)(Um)) return km(mm, [], Hm);
-      const Dm = await async function(mm) {
-        try {
-          return await mm.requestDevice()
-        } catch (Hm) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Hm), null
-        }
-      }(Am);
-      if (!Dm) return null;
-      let Pm = !1;
-      Dm.lost.then((() => {
-        Pm = !0
-      }));
-      try {
-        const Um = await Promise.all(Hm.validationModules.map((Hm => async function(mm, Hm, Um) {
-          Hm.pushErrorScope("validation");
-          const dm = Hm.createShaderModule({
-              code: Um.code
-            }),
-            xm = Hm.popErrorScope(),
-            {
-              messages: Am
-            } = await dm.getCompilationInfo(),
-            Dm = Am.filter((mm => "error" === mm.type)).map((Hm => mm.mapValidationMessage(Um, Hm))),
-            Bm = await xm;
-          Bm && 0 === Dm.length && Dm.push({
-            file: null,
-            line: 0,
-            message: Bm.message,
-            variants: [Um.key]
-          });
-          return Dm
-        }(mm, Dm, Hm))));
-        return Pm ? null : km(mm, mm.YV(Um.flat()), Hm)
-      } catch (Lm) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Lm), null
-      } finally {
-        Dm.destroy()
-      }
-    }
-    async function am(mm, Hm) {
-      var Um, dm;
-      let Pm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Hm.GV((0, Am.storedShaderPackFiles)(mm), (0, Dm.shaderPackTextures)());
-      if (!(0, Am.shaderPackNeedsCheck)(mm, Hm) || (0, Am.isOtherApiVersion)(mm) || null !== (Um = mm.validation) && void 0 !== Um && Um.failedInGame) return mm;
-      const Lm = await bm(Hm, Pm(), (0, xm.shippedPresetOf)(mm), (0, Bm.y)());
-      if (!Lm) return mm;
-      const Fm = !1 === (null === (dm = mm.validation) || void 0 === dm ? void 0 : dm.ok) && !mm.validation.fromRecheck,
-        hm = {
-          ...mm,
-          validation: Fm ? Lm : {
-            ...Lm,
-            fromRecheck: !0
-          }
-        };
-      return await (0, Am.replaceShaderPack)(mm, hm, Hm) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), hm
+    function Dm() {
+      const mm = bm.map((mm => {
+          let {
+            name: xm,
+            type: Qm
+          } = mm;
+          return `    ${xm}: ${Qm},\n`
+        })).join(""),
+        xm = `@group(${am})`,
+        Qm = Km;
+      return `struct ${em} {\n${mm}}\n${xm} @binding(${Xm}) var<uniform> ${Fm}: ${em};\n${xm} @binding(${Qm.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${xm} @binding(${Qm.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function km(mm, Hm, Um) {
-      return {
-        headerVersion: (0, Am.pageShaderPackValidationVersion)(mm),
-        ok: 0 === Hm.length,
-        errors: Hm.slice(0, Pm),
-        moreErrors: Math.max(0, Hm.length - Pm),
-        offInStrict: Um.offInStrict,
-        warnings: Um.warnings
+    function um() {
+      const mm = new Uint8Array(ym * ym * 4);
+      for (let xm = 0; xm < mm.length; xm++) {
+        let Qm = xm ^ xm >>> 16;
+        Qm = Math.imul(Qm, 2146121005), Qm ^= Qm >>> 15, Qm = Math.imul(Qm, 2221713035), mm[xm] = (Qm ^ Qm >>> 16) >>> 24
       }
+      return mm
     }
+
+    function Pm(mm, xm) {
+      const Qm = new DataView(mm, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Vm),
+        [am, Xm, Om, nm, gm, Ym] = bm;
+      Qm.setFloat32(am.offset, xm.seconds, !0), Qm.setUint32(Xm.offset, xm.lit ? 1 : 0, !0);
+      for (let cm = 0; cm < 3; cm++) Qm.setInt32(Om.offset + 4 * cm, xm.renderOffset[cm], !0), Qm.setFloat32(nm.offset + 4 * cm, xm.sunDirection[cm], !0), Qm.setFloat32(gm.offset + 4 * cm, xm.eyePosition[cm], !0), Qm.setFloat32(Ym.offset + 4 * cm, xm.shadowDirection[cm], !0)
+    }
+
+    function tm(mm) {
+      const xm = new Uint32Array(Math.max(1, mm.length));
+      return mm.forEach(((mm, Qm) => {
+        let {
+          id: am,
+          rotation: Xm
+        } = mm;
+        xm[Qm] = 65535 & am | (3 & Xm) << 16
+      })), xm
+    }
+    const Jm = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  54987: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => Xm.d,
+      SHADER_PACK_INPUTS_BINDING: () => nm.e,
+      SHADER_PACK_INPUTS_GROUP: () => nm.i,
+      SHADER_PACK_INPUTS_SIZE: () => nm.m,
+      SHADER_PACK_INPUTS_VAR: () => nm.n,
+      SHADER_PACK_MODES: () => nm.o,
+      SHADER_PACK_NOISE_BINDINGS: () => nm.r,
+      SHADER_PACK_NOISE_SIZE: () => nm.s,
+      SHADER_PACK_PROGRAMS: () => am.d,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => nm.u,
+      SHADER_PACK_SKY_BINDINGS: () => nm.v,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => nm.x,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => nm.A,
+      SHADER_PACK_TEXTURES_BINDING: () => nm.B,
+      SKY_ACCESSOR: () => am.e,
+      SKY_DEFAULT_ACCESSOR: () => am.h,
+      SKY_HOOK: () => am.i,
+      builtInPresetId: () => Xm.h,
+      builtInPresetLevers: () => Xm.i,
+      builtInPresetRunsIn: () => Xm.j,
+      encodeTextureLayers: () => nm.D,
+      flattenVariants: () => Om.b,
+      hasPlantlessTwin: () => Xm.n,
+      isBuiltInPreset: () => Xm.r,
+      isVariantOff: () => am.l,
+      packRunsIn: () => am.p,
+      pagePackRunsIn: () => Xm.v,
+      shaderPackInputsWgsl: () => nm.H,
+      shaderPackNoiseTexels: () => nm.I,
+      shaderPackVariantKeys: () => am.r,
+      variantKeyId: () => am.v,
+      writeShaderPackInputs: () => nm.L
+    });
+    var am = Qm(6538),
+      Xm = Qm(6531),
+      Om = Qm(11078),
+      nm = Qm(42342)
   }
 };
 Object.freeze(modules);

@@ -1,370 +1,414 @@
 export const id = 166;
-export const ids = [166, 167, 206];
+export const ids = [166, 168, 207, 208, 211];
 export const modules = {
-  8612: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh.g,
-      i: () => Vh,
-      k: () => xh.n
+  8753: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => am.j,
+      f: () => Xm,
+      j: () => am.o
     });
-    var xh = Bh(8616);
-    const Vh = [!1, !0].flatMap((hh => ["terrain", "liquid", "model", "sky"].map((bh => ({
-      strict: hh,
-      program: bh
+    var am = Qm(8762);
+    const Xm = [!1, !0].flatMap((mm => ["terrain", "liquid", "model", "sky"].map((xm => ({
+      strict: mm,
+      program: xm
     })))))
   },
-  42699: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      ShaderPackPage: () => Th,
-      harnessShaderPackMode: () => Xh,
-      setHarnessUrlShaderPack: () => fh,
-      shaderPackPage: () => th
+  11093: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      forgetOwnShaderPack: () => Am,
+      forgetShaderPackActiveHint: () => Um,
+      isOtherApiVersion: () => sm,
+      isShaderPackActive: () => rm,
+      loadOwnShaderPack: () => Jm,
+      pageShaderPackValidationVersion: () => Gm,
+      reconcileStoredShaderPackHint: () => hm,
+      removeShaderPack: () => Sm,
+      removeShaderPackIf: () => Tm,
+      replaceShaderPack: () => Zm,
+      restoreOwnShaderPack: () => tm,
+      saveShaderPack: () => um,
+      shaderPackNeedsCheck: () => fm,
+      storedPackOutcome: () => dm,
+      storedShaderPackFiles: () => bm,
+      switchShaderPack: () => Pm,
+      toStoredShaderPack: () => Fm
     });
-    var xh = Bh(87),
-      Vh = (Bh(6290), Bh(6306)),
-      kh = Bh(6292),
-      Oh = (Bh(8612), Bh(6288)),
-      vh = Bh(1052),
-      Zh = Bh(10922),
-      Rh = Bh(6275),
-      nh = Bh(6304);
-    Bh(10894);
-    const oh = {
-        status: "active",
-        pack: {
-          name: "Low Preset",
-          builtIn: "low",
-          preset: "low",
-          fromTestArm: !0
+    var am = Qm(8762),
+      Xm = Qm(8753),
+      Om = Qm(32),
+      nm = Qm(6520),
+      gm = Qm(1067),
+      Ym = Qm(6464),
+      cm = Qm(11097),
+      Km = Qm(11074);
+    const ym = "shaderPackOwn";
+    let em = null;
+
+    function Fm(mm, xm, Qm) {
+      return {
+        manifest: mm.manifest,
+        files: (0, am.v)(mm.files),
+        validation: xm,
+        ...Qm && {
+          listing: Qm
         }
-      },
-      Wh = {
-        status: "none"
+      }
+    }
+
+    function bm(mm) {
+      return Object.keys(mm.files).map((xm => ({
+        path: xm,
+        source: mm.files[xm]
+      })))
+    }
+    let Vm = Promise.resolve();
+
+    function Dm(mm) {
+      const xm = Vm.then(mm);
+      return Vm = xm.catch((() => {})), xm
+    }
+
+    function um(mm, xm) {
+      return Dm((async () => {
+        const Qm = await km(mm, xm);
+        return Qm && void 0 === mm.preset && await Om.e.removeItem(ym), Qm
+      }))
+    }
+
+    function Pm(mm, xm) {
+      return Dm((async () => {
+        const Qm = await (0, cm.d)(!0);
+        return !(null !== Qm && void 0 === Qm.preset && !await Om.e.setItem(ym, Qm)) && (null === mm ? (await om(), !0) : km(mm, xm))
+      }))
+    }
+
+    function tm(mm) {
+      return Dm((async () => {
+        var xm;
+        const Qm = null !== (xm = await Om.e.getItem(ym)) && void 0 !== xm ? xm : null;
+        return null !== Qm && await km(Qm, mm) ? (await Om.e.removeItem(ym), Qm) : null
+      }))
+    }
+    async function Jm() {
+      var mm;
+      return null !== (mm = await Om.e.getItem(ym)) && void 0 !== mm ? mm : null
+    }
+
+    function Am() {
+      return Dm((async () => {
+        await Om.e.removeItem(ym)
+      }))
+    }
+
+    function Zm(mm, xm, Qm) {
+      return Dm((async () => JSON.stringify(await (0, cm.d)()) === JSON.stringify(mm) && (null === xm ? (await om(), !0) : km(xm, Qm))))
+    }
+    async function km(mm, xm) {
+      const Qm = await Om.e.setItem(cm.b, mm);
+      return Qm && Nm(mm, xm), Qm
+    }
+    async function om() {
+      await Om.e.removeItem(cm.b), (0, gm.k)(null)
+    }
+
+    function Sm() {
+      return Dm(om)
+    }
+
+    function Tm(mm) {
+      return Dm((async () => {
+        const xm = await (0, cm.d)(!0);
+        return !(null === xm || !mm(xm)) && (await om(), !0)
+      }))
+    }
+
+    function rm(mm, xm) {
+      return "active" === dm(mm, xm).kind
+    }
+
+    function dm(mm, xm) {
+      var Qm;
+      if (null === mm) return {
+        kind: "none",
+        reason: "nothingStored"
       };
-    class Th {
-      constructor() {
-        this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
-      }
-      preload() {
-        if (null === this.stored) {
-          if ((0, Oh.k)(xh.featureFlags.settings.canUseShaderPacks) && !(0, nh.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), Hh().then((hh => {
-            hh && (0, vh.j)(null)
-          })), this.stored;
-          this.prefetchHint() && !(0, vh.g)() && this.compiler().catch((() => {})), this.stored = this.readStored()
-        }
-        return this.stored
-      }
-      prefetchHint() {
-        return (0, Oh.i)(xh.featureFlags.settings.canUseShaderPacks)
-      }
-      async loadActivePreset() {
-        const hh = await this.load();
-        return "active" === hh.status ? hh.pack : null
-      }
-      loadAhead() {
-        return this.loadOnce()
-      }
-      load() {
-        return !this.taken && (0, kh.c)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((hh => "active" === hh.status && (0, Rh.shaderPackPresetTestDroppedHere)(hh.pack) ? Wh : hh))
-      }
-      hasNone() {
-        var hh;
-        return "none" === (null === (hh = this.resolved) || void 0 === hh ? void 0 : hh.status)
-      }
-      presetLabel(hh) {
-        var bh, Bh;
-        return hh && "active" === (null === (bh = this.resolved) || void 0 === bh ? void 0 : bh.status) ? null !== (Bh = this.resolved.pack.preset) && void 0 !== Bh ? Bh : "custom" : "none"
-      }
-      block(hh) {
-        this.resolved = {
-          status: "blocked",
-          messageKey: hh,
-          variants: null
-        }, this.pagePack = Promise.resolve(this.resolved)
-      }
-      loadOnce() {
-        if (null === this.pagePack) {
-          const hh = this.read().catch((hh => (console.error("Failed to load the shader pack", hh), Wh))).then((bh => (this.pagePack === hh && (this.resolved = bh), bh)));
-          this.pagePack = hh
-        }
-        return this.pagePack
-      }
-      compiler() {
-        return this.compiling ??= Promise.all([Bh.e(106), Bh.e(202), Bh.e(203), Bh.e(209)]).then((() => Bh(55163))).then((hh => (hh.prefetchCompiler(), hh))), this.compiling
-      }
-      async readStored() {
-        const hh = await Hh();
-        if (!hh) return hh;
-        const bh = null !== (0, Vh.o)(hh);
-        void 0 === hh.preset || bh || Bh.e(341).then((() => Bh(44324))).catch((() => {}));
-        return (bh ? Bh.e(210).then((() => Bh(10913))).then((hh => {
-          let {
-            reconcileStoredShaderPackHint: bh
-          } = hh;
-          return () => bh(null)
-        })) : this.compiler().then((hh => hh.reconcileHint))).then((async hh => (await this.pagePack, hh()))).catch((hh => {
-          console.error("Failed to correct the shader pack hint", hh)
-        })), hh
-      }
-      async read() {
-        const hh = await this.preload();
-        if (!hh) return (0, nh.shaderPackPresetV2LowHere)() ? oh : null !== null ? null : Wh;
-        const bh = (0, Vh.o)(hh);
-        if (null === bh) return (await this.compiler()).compilePagePack(hh);
-        if (!await (0, Vh.q)(hh)) return Wh;
-        const {
-          name: Bh
-        } = hh.manifest;
-        return {
-          status: "active",
-          pack: {
-            name: Bh,
-            builtIn: bh,
-            ...hh.preset && {
-              preset: hh.preset,
-              presetCopy: hh
-            }
-          }
-        }
+      if ((0, nm.j)(mm)) return {
+        kind: "active"
+      };
+      if (sm(mm)) return {
+        kind: "none",
+        reason: "otherApiVersion"
+      };
+      if (!1 === (null === (Qm = mm.validation) || void 0 === Qm ? void 0 : Qm.ok) && (mm.validation.failedInGame || !mm.validation.fromRecheck)) return {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      };
+      if (null === xm) return {
+        kind: "none",
+        reason: "noCompiler"
+      };
+      const am = fm(mm, xm);
+      return !am && mm.validation.ok ? {
+        kind: "active"
+      } : void 0 !== mm.preset ? {
+        kind: "none",
+        reason: "presetOff"
+      } : {
+        kind: "blocked",
+        messageKey: am ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
-    async function Hh() {
-      if (!(0, Oh.n)(xh.featureFlags.settings.canUseShaderPacks)) return null;
-      try {
-        const hh = await (0, Zh.e)(!0);
-        return hh || (0, vh.j)("none"), await (0, nh.startShaderPackPresetV2)(hh), hh
-      } catch (hh) {
-        return console.error("Failed to read the stored shader pack", hh), (0, vh.j)(null), null
-      }
+
+    function sm(mm) {
+      return !(0, Xm.j)(mm.manifest.apiVersion)
     }
-    const th = new Th;
 
-    function fh(hh, bh) {}
+    function Gm(mm) {
+      return em ??= mm.oN((0, Km.shaderPackTextures)()), em
+    }
 
-    function Xh() {
-      return null
+    function fm(mm, xm) {
+      var Qm;
+      return (null === (Qm = mm.validation) || void 0 === Qm ? void 0 : Qm.headerVersion) !== Gm(xm)
+    }
+
+    function hm(mm) {
+      return Dm((async () => {
+        const xm = await (0, cm.d)(!0);
+        (null !== mm || null !== xm && null !== (0, nm.n)(xm)) && Nm(xm, mm)
+      }))
+    }
+
+    function Um() {
+      return Dm((async () => {
+        (0, gm.k)(null)
+      }))
+    }
+
+    function Nm(mm, xm) {
+      null !== mm && rm(mm, xm) && !(0, Ym.shaderPackPresetTestStopsForcing)(mm) ? (0, gm.k)(null !== (0, nm.n)(mm) ? "builtIn" : "active") : (0, gm.k)(null)
     }
   },
-  10922: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      e: () => kh
+  11097: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Xm,
+      d: () => Om
     });
-    var xh = Bh(34);
-    const Vh = "shaderPack";
-    async function kh() {
-      var hh;
-      let bh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (hh = await xh.c.getItem(Vh, bh)) && void 0 !== hh ? hh : null
+    var am = Qm(32);
+    const Xm = "shaderPack";
+    async function Om() {
+      var mm;
+      let xm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (mm = await am.e.getItem(Xm, xm)) && void 0 !== mm ? mm : null
     }
   },
-  10894: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      shaderPackTextures: () => vh
+  11074: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => nm,
+      shaderPackTextures: () => gm
     });
-    var xh = Bh(8616);
-    let Vh = null,
-      kh = null;
+    var am = Qm(8762);
+    let Xm = null,
+      Om = null;
 
-    function Oh() {
-      return kh ??= Promise.all([Bh.e(102), Bh.e(178)]).then((() => Bh(44317))).then((hh => {
+    function nm() {
+      return Om ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(179)]).then((() => Qm(44299))).then((mm => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: bh,
-          textureNameToIndex: Bh,
-          textureAnimationData: kh
-        } = hh;
-        return Vh ??= (0, xh.h)(Bh, kh, bh), Vh
-      })), kh
+          FORMER_BLOCK_IMAGE_NAMES: xm,
+          textureNameToIndex: Qm,
+          textureAnimationData: Om
+        } = mm;
+        return Xm ??= (0, am.l)(Qm, Om, xm), Xm
+      })), Om
     }
 
-    function vh() {
-      if (null === Vh) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Vh
+    function gm() {
+      if (null === Xm) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Xm
     }
   },
-  8616: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      d: () => Oh,
-      g: () => xh,
-      h: () => th,
-      k: () => oh,
-      n: () => Vh,
-      o: () => kh,
-      s: () => Rh,
-      t: () => nh,
-      x: () => Wh
+  8762: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => gm,
+      h: () => nm,
+      j: () => am,
+      l: () => Vm,
+      n: () => ym,
+      o: () => Xm,
+      q: () => Om,
+      r: () => cm,
+      v: () => Km,
+      x: () => em
     });
-    const xh = 5;
+    const am = 5;
 
-    function Vh(hh) {
-      return hh === xh
+    function Xm(mm) {
+      return mm === am
     }
 
-    function kh(hh) {
-      return [...hh.features]
+    function Om(mm) {
+      return [...mm.features]
     }
-    const Oh = 262144,
-      vh = 256,
-      Zh = 256;
+    const nm = 262144,
+      gm = 256,
+      Ym = 256;
 
-    function Rh(hh) {
-      if ("object" !== typeof hh || null === hh || Array.isArray(hh)) return "The pack has no files.";
-      const bh = [];
-      for (const [Bh, xh] of Object.entries(hh)) {
-        if ("string" !== typeof xh) return `${Bh} isn't text.`;
-        bh.push({
-          path: Bh,
-          source: xh
+    function cm(mm) {
+      if ("object" !== typeof mm || null === mm || Array.isArray(mm)) return "The pack has no files.";
+      const xm = [];
+      for (const [Qm, am] of Object.entries(mm)) {
+        if ("string" !== typeof am) return `${Qm} isn't text.`;
+        xm.push({
+          path: Qm,
+          source: am
         })
       }
-      return bh.sort(((hh, bh) => oh(hh.path, bh.path))),
-        function(hh) {
-          if (0 === hh.length) return "The pack has no .wgsl files.";
-          if (hh.length > vh) return `The pack has more than ${vh} .wgsl files.`;
-          const bh = new Set;
+      return xm.sort(((mm, xm) => ym(mm.path, xm.path))),
+        function(mm) {
+          if (0 === mm.length) return "The pack has no .wgsl files.";
+          if (mm.length > gm) return `The pack has more than ${gm} .wgsl files.`;
+          const xm = new Set;
           for (const {
-              path: Bh
+              path: Qm
             }
-            of hh) {
-            const hh = Th(Bh);
-            if (null !== hh) return hh;
-            if (bh.has(Bh)) return `The pack has two files at ${Bh}.`;
-            bh.add(Bh)
+            of mm) {
+            const mm = Fm(Qm);
+            if (null !== mm) return mm;
+            if (xm.has(Qm)) return `The pack has two files at ${Qm}.`;
+            xm.add(Qm)
           }
-          return Wh(hh) > Oh ? `The pack's .wgsl files are over ${Oh/1024} KB in total.` : null
-        }(bh) ?? bh
+          return em(mm) > nm ? `The pack's .wgsl files are over ${nm/1024} KB in total.` : null
+        }(xm) ?? xm
     }
 
-    function nh(hh) {
-      const bh = {};
-      for (const Bh of hh) bh[Bh.path] = Bh.source;
-      return bh
+    function Km(mm) {
+      const xm = {};
+      for (const Qm of mm) xm[Qm.path] = Qm.source;
+      return xm
     }
 
-    function oh(hh, bh) {
-      return hh < bh ? -1 : hh > bh ? 1 : 0
+    function ym(mm, xm) {
+      return mm < xm ? -1 : mm > xm ? 1 : 0
     }
 
-    function Wh(hh) {
-      const bh = new TextEncoder;
-      let Bh = 0;
+    function em(mm) {
+      const xm = new TextEncoder;
+      let Qm = 0;
       for (const {
-          source: xh
+          source: am
         }
-        of hh) Bh += bh.encode(xh).byteLength;
-      return Bh
+        of mm) Qm += xm.encode(am).byteLength;
+      return Qm
     }
 
-    function Th(hh) {
-      if (!hh.toLowerCase().endsWith(".wgsl")) return `${hh} isn't a .wgsl file.`;
-      if (hh.length > Zh) return `A file path is over ${Zh} characters.`;
-      if (hh.includes("\\") || /[\u0000-\u001f]/.test(hh)) return `${hh} isn't a valid file path.`;
-      return hh.split("/").some((hh => "" === hh || "." === hh || ".." === hh)) ? `${hh} isn't a valid file path.` : null
+    function Fm(mm) {
+      if (!mm.toLowerCase().endsWith(".wgsl")) return `${mm} isn't a .wgsl file.`;
+      if (mm.length > Ym) return `A file path is over ${Ym} characters.`;
+      if (mm.includes("\\") || /[\u0000-\u001f]/.test(mm)) return `${mm} isn't a valid file path.`;
+      return mm.split("/").some((mm => "" === mm || "." === mm || ".." === mm)) ? `${mm} isn't a valid file path.` : null
     }
-    const Hh = /^(.*)\[rot\[([1-4])$/;
+    const bm = /^(.*)\[rot\[([1-4])$/;
 
-    function th(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const xh = new Map;
-      bh.forEach(((hh, bh) => {
+    function Vm(mm, xm) {
+      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const am = new Map;
+      xm.forEach(((mm, xm) => {
         let {
-          numAnimStates: Bh,
-          animStartIdx: Vh
-        } = hh;
-        for (let kh = 1; kh < Bh; kh++) xh.set(Vh + kh - 1, bh)
+          numAnimStates: Qm,
+          animStartIdx: Xm
+        } = mm;
+        for (let Om = 1; Om < Qm; Om++) am.set(Xm + Om - 1, xm)
       }));
-      const Vh = Object.entries(hh),
-        kh = new Map;
-      for (const [th, fh] of Vh) {
-        const hh = Hh.exec(th);
-        "1" === hh?.[2] && kh.set(hh[1], fh + 1)
+      const Xm = Object.entries(mm),
+        Om = new Map;
+      for (const [Vm, Dm] of Xm) {
+        const mm = bm.exec(Vm);
+        "1" === mm?.[2] && Om.set(mm[1], Dm + 1)
       }
-      const Oh = hh => {
-          const bh = Hh.exec(hh);
-          return bh && kh.has(bh[1]) ? {
-            root: bh[1],
-            rotation: Number(bh[2]) - 1
+      const nm = mm => {
+          const xm = bm.exec(mm);
+          return xm && Om.has(xm[1]) ? {
+            root: xm[1],
+            rotation: Number(xm[2]) - 1
           } : null
         },
-        vh = new Set(Vh.map((hh => {
-          let [bh] = hh;
-          return Oh(bh)?.root ?? bh
+        gm = new Set(Xm.map((mm => {
+          let [xm] = mm;
+          return nm(xm)?.root ?? xm
         }))),
-        Zh = (hh, Bh) => {
-          const xh = hh.replace(/_?0$/, "");
-          return (bh[Bh]?.numAnimStates ?? 0) > 1 && !vh.has(xh) ? xh : hh
+        Ym = (mm, Qm) => {
+          const am = mm.replace(/_?0$/, "");
+          return (xm[Qm]?.numAnimStates ?? 0) > 1 && !gm.has(am) ? am : mm
         },
-        Rh = new Map;
-      for (const [Hh, th] of Vh) Rh.set(th, Zh(Oh(Hh)?.root ?? Hh, th));
-      const nh = Vh.reduce(((hh, bh) => {
-          let [, Bh] = bh;
-          return Math.max(hh, Bh + 1)
+        cm = new Map;
+      for (const [bm, Vm] of Xm) cm.set(Vm, Ym(nm(bm)?.root ?? bm, Vm));
+      const Km = Xm.reduce(((mm, xm) => {
+          let [, Qm] = xm;
+          return Math.max(mm, Qm + 1)
         }), 0),
-        oh = Array.from({
-          length: nh
-        }, ((hh, bh) => ({
-          id: bh + 1,
+        ym = Array.from({
+          length: Km
+        }, ((mm, xm) => ({
+          id: xm + 1,
           rotation: 0
         }))),
-        Wh = new Map,
-        Th = new Map;
-      for (const [Hh, th] of Vh) {
-        const hh = Oh(Hh),
-          bh = xh.get(th);
-        if (void 0 !== bh) {
-          const Bh = Rh.get(bh);
-          Th.set(Hh, {
-            name: Hh,
-            texture: Bh,
+        em = new Map,
+        Fm = new Map;
+      for (const [bm, Vm] of Xm) {
+        const mm = nm(bm),
+          xm = am.get(Vm);
+        if (void 0 !== xm) {
+          const Qm = cm.get(xm);
+          Fm.set(bm, {
+            name: bm,
+            texture: Qm,
             kind: "frame"
-          }), hh && !Th.has(hh.root) && Th.set(hh.root, {
-            name: hh.root,
-            texture: Bh,
+          }), mm && !Fm.has(mm.root) && Fm.set(mm.root, {
+            name: mm.root,
+            texture: Qm,
             kind: "frame"
           });
           continue
         }
-        const Bh = Rh.get(th),
-          Vh = hh?.root ?? Hh;
-        if (Bh !== Vh && Th.set(Vh, {
-            name: Vh,
-            texture: Bh,
+        const Qm = cm.get(Vm),
+          Xm = mm?.root ?? bm;
+        if (Qm !== Xm && Fm.set(Xm, {
+            name: Xm,
+            texture: Qm,
             kind: "frame"
-          }), hh) {
-          const bh = kh.get(hh.root);
-          oh[th] = {
-            id: bh,
-            rotation: hh.rotation
-          }, Wh.set(Bh, bh), Th.set(Hh, {
-            name: Hh,
-            texture: Bh,
+          }), mm) {
+          const xm = Om.get(mm.root);
+          ym[Vm] = {
+            id: xm,
+            rotation: mm.rotation
+          }, em.set(Qm, xm), Fm.set(bm, {
+            name: bm,
+            texture: Qm,
             kind: "rotation"
           })
-        } else Wh.set(Bh, th + 1)
+        } else em.set(Qm, Vm + 1)
       }
-      for (const Hh of Wh.keys()) Th.delete(Hh);
-      for (const [Hh, th] of Bh) {
-        const hh = Wh.get(th);
-        void 0 === hh || Wh.has(Hh) || (Wh.set(Hh, hh), Th.delete(Hh))
+      for (const bm of em.keys()) Fm.delete(bm);
+      for (const [bm, Vm] of Qm) {
+        const mm = em.get(Vm);
+        void 0 === mm || em.has(bm) || (em.set(bm, mm), Fm.delete(bm))
       }
       return {
-        named: [...Wh].sort(((hh, bh) => {
-          let [Bh] = hh, [xh] = bh;
-          return Bh < xh ? -1 : Bh > xh ? 1 : 0
-        })).map((hh => {
-          let [bh, Bh] = hh;
+        named: [...em].sort(((mm, xm) => {
+          let [Qm] = mm, [am] = xm;
+          return Qm < am ? -1 : Qm > am ? 1 : 0
+        })).map((mm => {
+          let [xm, Qm] = mm;
           return {
-            name: bh,
-            id: Bh
+            name: xm,
+            id: Qm
           }
         })),
-        aliases: [...Th.values()],
-        layers: oh
+        aliases: [...Fm.values()],
+        layers: ym
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

@@ -1,1507 +1,1232 @@
 export const id = 145;
-export const ids = [145, 150];
+export const ids = [145];
 export const modules = {
-  39392: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      CreateCustomLobby: () => Sh
+  8632: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => em
     });
-    var xh = Bh(1546),
-      Vh = (Bh(39396), Bh(8533)),
-      kh = Bh(52),
-      Oh = Bh(2240),
-      vh = Bh(1326),
-      Zh = Bh.n(vh),
-      Rh = Bh(5858),
-      nh = Bh(1391),
-      oh = Bh(1473),
-      Wh = Bh(3127),
-      Th = Bh(1924),
-      Hh = Bh(39404),
-      th = Bh(1467),
-      fh = Bh(101),
-      Xh = Bh(1974),
-      Kh = Bh(19),
-      mh = Bh(1931),
-      wh = Bh(419),
-      lh = Bh(8523),
-      Ch = Bh(104),
-      ih = Bh(747),
-      Yh = Bh(734),
-      Qh = Bh(8530),
-      Lh = Bh(1835),
-      ph = Bh(39413),
-      dh = Bh(39416),
-      Ih = Bh(1569),
-      Jh = Bh(1364);
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(1835),
+      nm = Qm(1949),
+      gm = Qm(6055),
+      Ym = Qm(822),
+      cm = Qm(6025),
+      Km = Qm(7164),
+      ym = Qm(1375);
 
-    function Sh(hh) {
-      var bh, Bh, vh, Sh;
+    function em(mm) {
       let {
-        gameNameWithVariation: ah,
-        close: Nh,
-        initialDefaultGamemode: gh
-      } = hh;
-      const {
-        t: Fh
-      } = (0, th.D)(), sh = (0, Xh.useNavigatePreserveSearch)(), [qh, zh] = (0, kh.useState)("Enter"), [ch, Dh] = (0, kh.useState)(""), jh = kh.useRef(null), eh = null === (bh = Ch.e[ah]) || void 0 === bh ? void 0 : bh.showWorldsInsteadOfCustomLobbies, Gh = eh ? 1 : null === (Bh = Ch.e[ah]) || void 0 === Bh ? void 0 : Bh.customLobbyCustomSchematicLimit, [yh, Ph] = (0, kh.useState)(!eh);
-      gh || (gh = "classic_creative" === ah || "classic_creativeFlat" === ah ? "creative" : "classic" === ah ? "peaceful" : "survival");
-      const rh = {
-        baseOptions: {
-          gameNameWithVariation: eh ? "classic" : ah,
-          name: "",
-          visibility: "unlisted"
-        },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
-        },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === ah ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
-      };
-      eh && (rh.worldOptions = {
-        defaultGamemode: gh,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        disableReplays: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [Uh, Ah] = (0, kh.useState)(rh), [Mh, Eh] = (0, kh.useState)(null);
-
-      function uh(hh, bh) {
-        Ah({
-          ...Uh,
-          baseOptions: {
-            ...Uh.baseOptions,
-            [hh]: bh
-          }
-        })
-      }
-
-      function hb(hh, bh) {
-        Ah({
-          ...Uh,
-          listedOptions: {
-            ...Uh.listedOptions,
-            [hh]: bh
-          }
-        })
-      }
-
-      function bb(hh, bh) {
-        Ah({
-          ...Uh,
-          worldOptions: {
-            ...Uh.worldOptions,
-            [hh]: bh
-          }
-        })
-      }
-
-      function Bb(hh) {
-        Ah({
-          ...Uh,
-          mapOptions: {
-            ...Uh.mapOptions,
-            ...hh
-          }
-        })
-      }(0, kh.useEffect)((() => {
-        Wh.e.getNewStarterName().then((hh => {
-          Ah((bh => "" !== bh.baseOptions.name ? bh : {
-            ...bh,
-            baseOptions: {
-              ...bh.baseOptions,
-              name: hh
-            }
-          }))
-        })).catch((hh => {
-          console.error("Error getting new starter name:", hh)
-        }))
-      }), []), (0, kh.useEffect)((() => {
-        "customSchematic" === Uh.mapOptions.mapType && null === Mh && (0, nh.postJsonWithMetricsCookiesAndJsonResponse)(`${oh.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((hh => {
-          Eh(hh)
-        }))
-      }), [Uh.mapOptions.mapType, Mh]);
-      const xb = {
-          tpRequests: {
-            isEnabled: () => !Uh.worldOptions.disableTpRequests,
-            vI: hh => {
-              bb("disableTpRequests", !hh)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => Uh.worldOptions.spawnProtection,
-            vI: hh => {
-              bb("spawnProtection", hh)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => Uh.worldOptions.enableSpawnReset,
-            vI: hh => {
-              bb("enableSpawnReset", hh)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => Uh.worldOptions.enableSmpMarketplace,
-            vI: hh => {
-              bb("enableSmpMarketplace", hh)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => Uh.worldOptions.enableSurvivalGuns,
-            vI: hh => {
-              bb("enableSurvivalGuns", hh)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !Uh.worldOptions.disableFallDamage,
-            vI: hh => {
-              bb("disableFallDamage", !hh)
-            }
-          },
-          dayNight: {
-            isEnabled: () => Uh.worldOptions.enableDayNight,
-            vI: hh => {
-              bb("enableDayNight", hh)
-            }
-          }
-        },
-        Vb = "Enter" !== qh,
-        kb = (0, Jh.jsx)(lh.e, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== qh,
-          children: (0, Jh.jsx)(Oh.b, {
-            domRef: jh,
-            onValueChange: (hh, bh) => {
-              const Bh = (0, Yh._)(hh);
-              uh("name", Bh), jh.current.value = Bh
-            },
-            maxLength: Yh.z,
-            defaultValue: Uh.baseOptions.name
-          })
-        });
-      return (0, Jh.jsxs)("div", {
-        className: Zh()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === qh,
-          AdvancedMode: yh
+        game: xm,
+        defer: Qm = !1
+      } = mm;
+      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        em = (0, cm.f)(xm, am),
+        Fm = (0, gm.c)(em, {
+          defer: Qm
         }),
-        children: [(0, Jh.jsx)(Ih.e, {
-          children: Fh(eh ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === qh && (0, Jh.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, Jh.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, Jh.jsx)(Lh.b, {
-              name: "check"
-            }), (0, Jh.jsx)(mh.d, {})]
-          }), (0, Jh.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, Jh.jsx)(Th.l, {
-              padDefaultFocus: !0,
-              onClick: () => {
-                (0, Kh.l)("worldCreation"), sh((0, fh.d)(ah, Uh.baseOptions.name))
-              },
-              children: Fh("homePage:joinLobbyName", {
-                lobbyName: Uh.baseOptions.name
-              })
-            })
-          })]
-        }), (0, Jh.jsx)(dh.d, {
-          locked: Vb,
-          children: (0, Jh.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!yh && kb, yh && (0, Jh.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Jh.jsx)("div", {
-                className: "SectionTitle",
-                children: Fh("customLobby:generalOptions")
-              }), (0, Jh.jsxs)(xh.c, {
-                level: 2,
-                className: "SectionBody",
-                children: [kb, (0, Jh.jsx)(lh.e, {
-                  label: "customLobby:visibility",
-                  circleInfoText: Fh("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(Rh.e, {
-                    options: Vh.u.map((hh => ({
-                      value: hh,
-                      label: Vh.f[hh]
-                    }))),
-                    value: Uh.baseOptions.visibility,
-                    onChange: hh => {
-                      uh("visibility", hh.value)
-                    }
-                  })
-                })]
-              })]
-            }), eh && (0, Jh.jsx)(ph.b, {
-              value: Uh.worldOptions.defaultGamemode,
-              onChange: hh => {
-                bb("defaultGamemode", hh)
-              },
-              showAll: yh,
-              disabled: Vb
-            }), (eh || !(0, wh.K)(Gh) && Gh > 0) && (0, Jh.jsx)(ph.f, {
-              mapTypes: eh ? Vh.H : Vh.q,
-              value: Uh.mapOptions.mapType,
-              onChange: hh => {
-                const bh = {
-                  mapType: hh
-                };
-                "customSchematic" !== hh && (bh.schematicIdList = []), Bb(bh)
-              },
-              showAll: yh,
-              disabled: Vb,
-              children: "customSchematic" === Uh.mapOptions.mapType && (0, Jh.jsxs)(Jh.Fragment, {
-                children: [(0, Jh.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [eh && Fh("customLobby:selectWorldSchematic"), !eh && Fh("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: Gh
-                  })]
-                }), (0, Jh.jsx)("div", {
-                  className: Zh()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== qh
-                  }),
-                  children: (0, Jh.jsx)(Hh.e, {
-                    loading: null === Mh,
-                    schematics: null !== Mh && void 0 !== Mh ? Mh : [],
-                    onSchematicPicked: function(hh) {
-                      const bh = Uh.mapOptions.schematicIdList;
-                      if (bh.includes(hh.schematicId)) Bb({
-                        schematicIdList: bh.filter((bh => bh !== hh.schematicId))
-                      });
-                      else {
-                        if (Gh && Uh.mapOptions.schematicIdList.length >= Gh) return;
-                        Bb({
-                          schematicIdList: [...Uh.mapOptions.schematicIdList, hh.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: Uh.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), yh && (0, Jh.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Jh.jsx)("div", {
-                className: "SectionTitle",
-                children: Fh("customLobby:listedOptions")
-              }), (0, Jh.jsxs)(xh.c, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, Jh.jsx)(lh.e, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(Oh.b, {
-                    onValueChange: (hh, bh) => {
-                      hb("description", hh)
-                    },
-                    maxLength: 100,
-                    defaultValue: Uh.listedOptions.description
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(xh.c, {
-                    level: 2,
-                    surface: "panel",
-                    className: "OtherInput",
-                    children: (0, Jh.jsx)("input", {
-                      type: "color",
-                      value: Uh.listedOptions.color,
-                      onChange: hh => {
-                        hb("color", hh.target.value)
-                      }
-                    })
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(Oh.b, {
-                    onValueChange: (hh, bh) => {
-                      hb("emojis", hh)
-                    },
-                    maxLength: 6,
-                    defaultValue: Uh.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), yh && eh && (0, Jh.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Jh.jsx)("div", {
-                className: "SectionTitle",
-                children: Fh("customLobby:advancedOptions")
-              }), (0, Jh.jsxs)(xh.c, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, Jh.jsx)(lh.e, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(Oh.b, {
-                    onValueChange: (hh, bh) => {
-                      bb("worldGenSeed", hh)
-                    },
-                    maxLength: Yh.z
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(lh.d, {
-                    checked: Uh.worldOptions.disableProtectors,
-                    setChecked: hh => {
-                      bb("disableProtectors", hh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(lh.d, {
-                    checked: Uh.worldOptions.disableTribeCreation,
-                    setChecked: hh => {
-                      bb("disableTribeCreation", hh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)("input", {
-                    type: "number",
-                    max: ih.O,
-                    value: null !== (vh = Uh.worldOptions.voidDeathHeight) && void 0 !== vh ? vh : "",
-                    onChange: hh => {
-                      const bh = parseInt(hh.target.value);
-                      bb("voidDeathHeight", isNaN(bh) ? null : bh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(lh.d, {
-                    checked: Uh.worldOptions.disableLobbySpawn,
-                    setChecked: hh => {
-                      bb("disableLobbySpawn", hh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)("input", {
-                    type: "number",
-                    min: ih.V,
-                    max: ih.R,
-                    value: null !== (Sh = Uh.worldOptions.worldBorder) && void 0 !== Sh ? Sh : "",
-                    onChange: hh => {
-                      const bh = parseInt(hh.target.value);
-                      bb("worldBorder", isNaN(bh) ? null : bh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(lh.d, {
-                    checked: Uh.worldOptions.disableMobs,
-                    setChecked: hh => {
-                      bb("disableMobs", hh)
-                    }
-                  })
-                }), (0, Jh.jsx)(lh.e, {
-                  label: "classic:disableReplays",
-                  circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== qh,
-                  children: (0, Jh.jsx)(lh.d, {
-                    checked: !0 === Uh.worldOptions.disableReplays,
-                    setChecked: hh => {
-                      bb("disableReplays", hh)
-                    }
-                  })
-                })]
-              })]
-            }), eh && (0, Jh.jsx)(Qh.b, {
-              callbacks: xb,
-              disabled: "Enter" !== qh,
-              advancedMode: yh
-            })]
-          })
-        }), (0, Jh.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, Jh.jsx)(Th.l, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== qh,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === qh) {
-                  zh("Loading"), Dh("");
-                  try {
-                    await Wh.e.createCustomLobby(Uh), zh("Success")
-                  } catch (hh) {
-                    Dh(hh.message), console.error(hh.message), zh("Enter")
-                  }
-                }
-              }()
-            },
-            children: Fh("general:create")
-          }), eh && (0, Jh.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": Vb || void 0,
-            children: (0, Jh.jsx)(lh.e, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: Vb,
-              onLabelClick: () => {
-                Ph(!yh)
-              },
-              children: (0, Jh.jsx)(lh.d, {
-                checked: yh,
-                setChecked: Ph
-              })
-            })
-          }), ch && (0, Jh.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: ch
-          })]
-        })]
-      })
-    }
-  },
-  39416: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Zh
-    });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(52),
-      Oh = Bh(2260),
-      vh = Bh(1364);
-
-    function Zh(hh) {
-      let {
-        locked: bh,
-        children: Bh
-      } = hh;
-      const xh = (0, kh.useRef)(null),
-        Zh = (0, Oh.k)(xh, "y");
-      return (0, vh.jsx)("div", {
-        ref: xh,
-        className: Vh()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Zh.before,
-          CreateCustomLobbyBodyMoreBelow: Zh.after
-        }),
-        "data-pad-ignore": bh || void 0,
-        children: Bh
-      })
-    }
-  },
-  39404: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Wh,
-      h: () => Hh
-    });
-    var xh = Bh(52),
-      Vh = Bh(1804),
-      kh = Bh(1467),
-      Oh = Bh(1937),
-      vh = Bh(6975),
-      Zh = Bh(8513),
-      Rh = Bh(1546),
-      nh = Bh(1569),
-      oh = Bh(1364);
-
-    function Wh(hh) {
-      let {
-        loading: bh,
-        schematics: Bh,
-        onSchematicPicked: xh,
-        selectedSchematicIdList: Vh = [],
-        disableAutoExport: Zh
-      } = hh;
-      const {
-        t: Rh
-      } = (0, kh.D)();
-      return (0, oh.jsxs)("div", {
-        className: "SchematicList",
-        children: [bh && (0, oh.jsx)(Oh.c, {}), !bh && 0 === Bh.length && (0, oh.jsx)("div", {
-          className: "NoSchematicsText",
-          children: Rh("worldBuilder:noSavedSchematic")
-        }), !bh && Bh.map((hh => (0, oh.jsx)(vh.g, {
-          source: {
-            type: "schematic",
-            schematic: hh
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            xh(hh)
-          },
-          isSelected: Vh.includes(hh.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: hh.isAutoExported && Zh,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, hh.schematicId)))]
-      })
-    }
-
-    function Th(hh) {
-      let {
-        ownedSchematics: bh,
-        currentWorldSchematicId: Bh,
-        onClose: Vh
-      } = hh;
-      const {
-        t: Oh
-      } = (0, kh.D)(), [vh, Th] = (0, xh.useState)(null);
-      return (0, oh.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === vh && (0, oh.jsxs)(oh.Fragment, {
-          children: [(0, oh.jsx)(nh.e, {
-            role: "heading",
-            "aria-level": 1,
-            children: Oh("worldBuilder:schematicList")
-          }), (0, oh.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, oh.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: Oh("worldBuilder:clickSchematicForOptions")
-            }), (0, oh.jsx)(Rh.c, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, oh.jsx)(Wh, {
-                loading: !1,
-                schematics: bh,
-                onSchematicPicked: hh => {
-                  Th(hh)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== vh && (0, oh.jsx)(Zh.g, {
-          schematic: vh,
-          inSourceWorld: vh.schematicId === Bh,
-          onSchematicUpdate: hh => {
-            Th(hh)
-          },
-          onClose: () => {
-            Th(null), Vh()
-          }
-        })]
-      })
-    }
-
-    function Hh(hh) {
-      let {
-        ownedSchematics: bh,
-        currentWorldSchematicId: Bh,
-        onClose: xh
-      } = hh;
-      Vh.NotificationProvider.showCustomPopup({
-        body: hh => (0, oh.jsx)(Th, {
-          ownedSchematics: bh,
-          currentWorldSchematicId: Bh,
-          onClose: hh
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: xh,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  8484: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh
-    });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1835),
-      Oh = Bh(1937),
-      vh = Bh(5793),
-      Zh = Bh(810),
-      Rh = Bh(5768),
-      nh = Bh(7014),
-      oh = Bh(1364);
-
-    function Wh(hh) {
-      let {
-        game: bh,
-        defer: Bh = !1
-      } = hh;
-      const xh = (0, Zh.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Wh = (0, Rh.e)(bh, xh),
-        Th = (0, vh.f)(Wh, {
-          defer: Bh
-        }),
-        Hh = void 0 !== Th.blurhash;
-      return (0, oh.jsxs)("div", {
+        bm = void 0 !== Fm.blurhash;
+      return (0, ym.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Th.isLoading && !Hh && (0, oh.jsx)(Oh.c, {
+        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
           loaderType: "Secondary"
-        }), !Th.failed && (null !== Th.src || Hh) && (0, oh.jsx)("div", {
-          className: Vh()("SchematicImage", nh.e, {
-            SchematicImageFadeIn: Th.fadeIn && !Hh
+        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
+          className: Xm()("SchematicImage", Km.j, {
+            SchematicImageFadeIn: Fm.fadeIn && !bm
           }),
-          style: (0, nh.d)(Th),
-          children: (0, oh.jsx)(nh.b, {
-            image: Th
+          style: (0, Km.g)(Fm),
+          children: (0, ym.jsx)(Km.c, {
+            image: Fm
           })
-        }), Th.failed && (0, oh.jsx)("div", {
+        }), Fm.failed && (0, ym.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, oh.jsx)(kh.b, {
+          children: (0, ym.jsx)(Om.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8599: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => fh
+  39758: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => em
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(8563),
-      vh = Bh(1937),
-      Zh = Bh(1467),
-      Rh = Bh(6658),
-      nh = Bh(6811),
-      oh = Bh(1835),
-      Wh = Bh(6666),
-      Th = Bh(8606),
-      Hh = Bh(8624),
-      th = Bh(1364);
+    var am = Qm(1523),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(1969),
+      gm = Qm(1963),
+      Ym = Qm(2895),
+      cm = Qm(2653),
+      Km = Qm(1375);
 
-    function fh(hh) {
-      let {
-        folderName: bh,
-        onTexturePackUpdated: Vh,
-        disabled: fh = !1,
-        maxFileSizeMb: Xh,
-        packOwner: Kh
-      } = hh;
-      const {
-        t: mh
-      } = (0, Zh.D)(), [wh, lh] = (0, xh.useState)(!1), [Ch, ih] = (0, xh.useState)(null), [Yh, Qh] = (0, xh.useState)([]), Lh = (0, xh.useRef)(null);
-      async function ph(hh) {
-        lh(!0), Qh([]), Lh.current = null;
-        try {
-          const {
-            texturePackJson: bh,
-            warnings: xh
-          } = await (0, Rh.r)(hh);
-          if ("customGame" === Kh && (0, nh.i)(bh)) return void ih(mh(nh.c));
-          if (void 0 !== Xh) {
-            const hh = JSON.stringify(bh).length / 1048576;
-            if (hh > Xh) return void ih(mh("customTexturePack:packTooBig", {
-              size: hh.toFixed(1),
-              max: Xh
-            }))
-          }
-          ih(null);
-          const kh = xh.map((hh => {
-            let {
-              translationKey: bh,
-              params: Bh
-            } = hh;
-            return (0, Th.e)(mh, bh, Bh)
-          }));
-          Qh(kh), Vh(bh), Lh.current = bh,
-            function(hh, bh) {
-              const xh = hh.modelOverrides;
-              xh && Bh.e(301).then((() => Bh(40019))).then((Bh => {
-                let {
-                  packDisplayName: Vh,
-                  refusedPackModels: kh,
-                  packModelSummary: Oh
-                } = Bh;
-                const vh = Vh(hh.metaData),
-                  Zh = Oh(vh, kh(vh, xh, !1));
-                Zh && bh(Zh)
-              })).catch((hh => {
-                console.error("Checking the texture pack's models failed:", hh)
-              }))
-            }(bh, (hh => {
-              Lh.current === bh && Qh([...kh, hh])
-            }))
-        } catch (bh) {
-          if (bh instanceof Wh.e) {
-            const hh = "customTexturePack:invalidPack" !== bh.translationKey || (0, Hh.f)() ? bh.translationKey : "customTexturePack:invalidPackZip";
-            ih((0, Th.e)(mh, hh, bh.params))
-          } else console.error("Couldn't read the texture pack", bh), ih(mh("customTexturePack:errorTitle"))
-        } finally {
-          lh(!1)
+    function ym(mm) {
+      return Array.isArray(mm) ? mm.map((mm => "object" === typeof mm && "style" in mm && mm.style ? {
+        ...mm,
+        style: {
+          ...mm.style,
+          colour: void 0,
+          color: void 0
         }
-      }
-      const {
-        getRootProps: dh,
-        getInputProps: Ih,
-        isDragActive: Jh,
-        open: Sh
-      } = (0, Oh.b)({
-        onDrop: ph,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: fh
-      });
-      return (0, th.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, th.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [mh("settingsMenu:customTextureWarning"), ".", (0, th.jsx)("br", {}), mh("settingsMenu:viewDocumentation"), ":", " ", (0, th.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), Ch && (0, th.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [mh("general:error"), ": ", Ch]
-        }), Yh.length > 0 && (0, th.jsxs)("div", {
-          className: "CustomTexturePackWarnings",
-          children: [(0, th.jsx)("div", {
-            children: mh("customTexturePack:loadedWithSkips")
-          }), Yh.map((hh => (0, th.jsx)("div", {
-            children: hh
-          }, hh)))]
-        }), (0, th.jsxs)("div", {
-          ...dh({
-            className: kh()("CustomTextureFolderUpload", {
-              ActiveDrag: Jh,
-              Disabled: fh
-            })
-          }),
-          children: [(0, th.jsx)("input", {
-            ...Ih({
-              webkitdirectory: "true"
-            })
-          }), wh && (0, th.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, th.jsx)(vh.c, {})
-          }), !wh && !Jh && bh && (0, th.jsxs)(th.Fragment, {
-            children: [(0, th.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, th.jsx)(oh.b, {
-                name: "folder-image"
-              })
-            }), (0, th.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: bh
-            })]
-          }), !wh && (Jh || !bh) && (0, th.jsxs)(th.Fragment, {
-            children: [(0, th.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, th.jsx)(oh.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, th.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: mh((0, Hh.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !wh && (0, th.jsx)(Hh.d, {
-            disabled: fh,
-            openFolderPicker: Sh,
-            onFiles: hh => {
-              ph(hh)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8624: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => nh,
-      f: () => Rh
-    });
-    var xh = Bh(52),
-      Vh = Bh(1924),
-      kh = Bh(1467),
-      Oh = Bh(87),
-      vh = Bh(6586),
-      Zh = Bh(1364);
-
-    function Rh() {
-      return !(0, Oh.isMobile)()
+      } : mm)) : mm
     }
 
-    function nh(hh) {
+    function em(mm) {
+      var xm, Qm;
       let {
-        disabled: bh,
-        openFolderPicker: Bh,
-        onFiles: Oh
-      } = hh;
-      const {
-        t: nh
-      } = (0, kh.D)(), oh = (0, xh.useRef)(null);
-      return (0, Zh.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, Zh.jsx)("input", {
-          ref: oh,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(hh) {
-            const bh = Array.from(hh.target.files);
-            hh.target.value = "", Oh(bh)
-          }
-        }), Rh() && (0, Zh.jsx)(Vh.c, {
-          disabled: bh,
-          onClick: Bh,
-          children: nh("general:chooseFolder")
-        }), (0, Zh.jsx)(Vh.c, {
-          disabled: bh,
-          onClick: () => {
-            (0, vh.g)(oh.current)
-          },
-          children: nh("general:chooseZip")
-        })]
-      })
-    }
-  },
-  8594: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => th,
-      g: () => fh
-    });
-    var xh = Bh(6658),
-      Vh = Bh(3065),
-      kh = Bh(52),
-      Oh = Bh(1326),
-      vh = Bh.n(Oh),
-      Zh = Bh(1546),
-      Rh = Bh(1937),
-      nh = Bh(6654),
-      oh = Bh(1804),
-      Wh = Bh(8599),
-      Th = Bh(8630),
-      Hh = Bh(1364);
-
-    function th() {
-      var hh;
-      const [, bh] = (0, kh.useReducer)((hh => hh + 1), 0);
-
-      function Bh(hh) {
-        nh.c.setFromJson(hh, "player");
-        const Bh = nh.c.saveTexturePack(),
-          xh = nh.c.toJson();
-        Bh.then((hh => {
-          hh && (0, Th.d)(xh)
-        })), bh()
-      }
-      async function Oh(hh) {
-        if (nh.c.getId() !== hh.metaData.id) {
-          if (nh.c.getId() === Vh.n.CUSTOM && nh.c.getFromFolderName()) {
-            const hh = oh.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              tone: "destructive",
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await hh.getResult()) return
-          }
-          Bh(hh)
-        }
-      }
-      const vh = xh.e,
-        Zh = [vh, ...Object.values(Vh.n).filter((hh => hh !== vh))];
-      return (0, Hh.jsx)(Hh.Fragment, {
-        children: (0, Hh.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, Hh.jsx)("div", {
-            className: "TexturePackList",
-            children: Zh.map((hh => (0, Hh.jsx)(fh, {
-              id: hh,
-              isSelected: hh === nh.c.getId(),
-              setSelected: Oh
-            }, hh)))
-          }), nh.c.getId() === Vh.n.CUSTOM && (0, Hh.jsx)(Wh.e, {
-            folderName: null !== (hh = nh.c.getFromFolderName()) && void 0 !== hh ? hh : null,
-            onTexturePackUpdated: function(hh) {
-              Bh(hh)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function fh(hh) {
-      let {
-        id: bh,
-        isSelected: Bh,
-        setSelected: Oh,
-        disabled: nh = !1
-      } = hh;
-      const [oh, Wh] = (0, kh.useState)(!0), [Th, th] = (0, kh.useState)(""), [fh, Xh] = (0, kh.useState)(""), [Kh, mh] = (0, kh.useState)(""), wh = (0, kh.useRef)({});
-      return (0, kh.useEffect)((() => {
-        (0, xh.o)(bh).then((hh => {
-          var bh;
-          hh && (wh.current = hh, Wh(!1), th(wh.current.metaData.name), Xh(wh.current.metaData.author), mh(null !== (bh = wh.current.metaData.previewImage) && void 0 !== bh ? bh : ""))
-        })).catch((hh => {
-          console.warn(`Failed to fetch texture pack ${bh}`, hh)
-        }))
-      }), [bh]), (0, Hh.jsxs)(Zh.c, {
-        level: 3,
+        title: Xm,
+        buttonText: em,
+        onClick: Fm,
+        analyticsClick: bm,
+        touchPressOn: Vm,
+        compact: Dm = !1
+      } = mm;
+      return (0, Km.jsxs)(am.e, {
+        level: 2,
+        className: Om()("ShopHyperOffer", {
+          Compact: Dm
+        }),
         "data-pad-focusable": !0,
-        "aria-disabled": nh || void 0,
-        className: vh()("TexturePack", {
-          Selected: Bh,
-          Custom: bh === Vh.n.CUSTOM,
-          Disabled: nh
-        }),
-        onClick: () => {
-          oh || nh || Oh(wh.current)
+        ...(0, nm.getAnalyticsClickAttributes)(bm),
+        ...Vm ? (0, gm.e)(Fm, Vm) : {
+          onClick: Fm
         },
-        children: [(0, Hh.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: Kh ? `url(${Kh})` : void 0
-          }
-        }), oh && (0, Hh.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, Hh.jsx)(Rh.c, {})
-        }), !oh && Th && (0, Hh.jsx)("div", {
-          className: "TexturePackName",
-          children: Th
-        }), !oh && fh && (0, Hh.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: fh
-        })]
-      })
-    }
-  },
-  8606: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      c: () => Oh,
-      e: () => kh
-    });
-    var xh = Bh(8612);
-    const Vh = [hh => hh.strict ? "strict" : "nonStrict", hh => hh.program];
-
-    function kh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const xh = {};
-      for (const Vh in Bh) xh[Vh] = `\0${Vh}\0`;
-      return hh(bh, xh).replace(/\0(\w+)\0/g, ((hh, bh) => Bh[bh]))
-    }
-
-    function Oh(hh) {
-      return null === hh.file ? null : hh.line > 0 ? `${hh.file}:${hh.line}` : hh.file
-    }
-
-    function vh(hh) {
-      const bh = new Map(hh.map((hh => [Zh(hh).join("."), hh])));
-      if (0 === bh.size) return [];
-      const Bh = nh([...bh.values()]);
-      return 0 === Bh[0].length ? [] : Bh
-    }
-
-    function Zh(hh) {
-      return Vh.map((bh => bh(hh)))
-    }
-    const Rh = Vh.map((hh => new Set(xh.i.map(hh)).size));
-
-    function nh(hh) {
-      const bh = Vh.map((bh => new Set(hh.map(bh)))),
-        Bh = bh.reduce(((hh, bh) => hh * bh.size), 1),
-        xh = bh.every(((hh, bh) => 1 === hh.size || hh.size === Rh[bh]));
-      if (Bh === hh.length && xh) return [Vh.filter(((hh, Bh) => 1 === bh[Bh].size)).map((bh => bh(hh[0])))];
-      let kh = null;
-      for (let Oh = 0; Oh < Vh.length; Oh++) {
-        if (1 === bh[Oh].size) continue;
-        const Bh = oh(hh, Vh[Oh]).flatMap(nh);
-        (null === kh || Bh.length < kh.length) && (kh = Bh)
-      }
-      return kh
-    }
-
-    function oh(hh, bh) {
-      const Bh = new Map;
-      for (const Vh of hh) {
-        var xh;
-        const hh = bh(Vh);
-        Bh.set(hh, [...null !== (xh = Bh.get(hh)) && void 0 !== xh ? xh : [], Vh])
-      }
-      return [...Bh.values()]
-    }
-  },
-  39413: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh,
-      f: () => oh
-    });
-    var xh = Bh(1546),
-      Vh = (Bh(52), Bh(1326)),
-      kh = Bh.n(Vh),
-      Oh = Bh(8533),
-      vh = Bh(429),
-      Zh = Bh(1467),
-      Rh = Bh(1364);
-
-    function nh(hh) {
-      let {
-        value: bh,
-        onChange: Bh,
-        showAll: Vh,
-        disabled: nh = !1
-      } = hh;
-      const {
-        t: oh
-      } = (0, Zh.D)();
-      return (0, Rh.jsxs)("div", {
-        className: kh()("BloxdForm GamemodeForm", {
-          BasicOptions: !Vh
-        }),
-        children: [(0, Rh.jsx)("div", {
-          className: "SectionTitle",
-          children: oh("classic:defaultGamemode")
-        }), (0, Rh.jsx)(xh.c, {
-          level: 2,
-          className: "SectionBody",
-          children: Oh.E.map((hh => Vh || (0, Oh.B)(hh) ? (0, Rh.jsx)("button", {
-            type: "button",
-            className: kh()("WorldGamemode", {
-              Selected: bh === hh
-            }),
-            disabled: nh,
-            onClick: () => {
-              Bh(hh)
-            },
-            style: {
-              "--background-image": `url(${vh.E[hh]})`
-            },
-            children: vh.A[hh]
-          }, hh) : null))
-        })]
-      })
-    }
-
-    function oh(hh) {
-      let {
-        mapTypes: bh,
-        value: Bh,
-        onChange: Vh,
-        showAll: nh,
-        disabled: oh = !1,
-        children: Wh
-      } = hh;
-      const {
-        t: Th
-      } = (0, Zh.D)();
-      return (0, Rh.jsxs)("div", {
-        className: kh()("BloxdForm MapTypeForm", {
-          BasicOptions: !nh
-        }),
-        children: [(0, Rh.jsx)("div", {
-          className: "SectionTitle",
-          children: Th("customLobby:mapType")
-        }), (0, Rh.jsx)(xh.c, {
-          level: 2,
-          className: "SectionBody",
-          children: bh.map((hh => nh || (0, Oh.C)(hh) ? (0, Rh.jsx)("button", {
-            type: "button",
-            className: kh()("MapType", {
-              Selected: Bh === hh
-            }),
-            disabled: oh,
-            onClick: () => {
-              Vh(hh)
-            },
-            style: {
-              "--background-image": `url(${vh.m[hh]})`
-            },
-            children: vh.l[hh]
-          }, hh) : null))
-        }), Wh]
-      })
-    }
-  },
-  8612: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh.g,
-      i: () => Vh,
-      k: () => xh.n
-    });
-    var xh = Bh(8616);
-    const Vh = [!1, !0].flatMap((hh => ["terrain", "liquid", "model", "sky"].map((bh => ({
-      strict: hh,
-      program: bh
-    })))))
-  },
-  8634: (hh, bh, Bh) => {
-    function xh(hh, bh) {
-      return Oh(hh, bh)
-    }
-
-    function Vh(hh, bh) {
-      return Oh(kh(hh), kh(bh))
-    }
-
-    function kh(hh) {
-      var bh, Bh, xh, Vh, kh;
-      return {
-        textureOverrides: null !== (bh = hh.textureOverrides) && void 0 !== bh ? bh : {},
-        modelOverrides: null !== (Bh = hh.modelOverrides) && void 0 !== Bh ? Bh : {},
-        skyBoxes: null !== (xh = hh.skyBoxes) && void 0 !== xh ? xh : {},
-        customCss: null !== (Vh = hh.customCss) && void 0 !== Vh ? Vh : {
-          fontFaces: [],
-          classStyles: {}
-        },
-        animations: null !== (kh = hh.animations) && void 0 !== kh ? kh : {}
-      }
-    }
-
-    function Oh(hh, bh) {
-      if (hh === bh) return !0;
-      if ("object" !== typeof hh || "object" !== typeof bh || null === hh || null === bh || Array.isArray(hh) !== Array.isArray(bh)) return !1;
-      const Bh = hh,
-        xh = bh,
-        Vh = Object.keys(Bh);
-      return Vh.length === Object.keys(xh).length && Vh.every((hh => Object.prototype.hasOwnProperty.call(xh, hh) && Oh(Bh[hh], xh[hh])))
-    }
-    Bh.d(bh, {
-      c: () => Vh,
-      g: () => xh
-    })
-  },
-  8630: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => vh
-    });
-    var xh = Bh(3065),
-      Vh = Bh(8634);
-    let kh = null;
-
-    function Oh(hh) {
-      kh = {
-        pack: hh.metaData.id === xh.e ? null : hh
-      }
-    }
-
-    function vh(hh) {
-      return !(null === kh || !(0, Vh.g)(kh.pack, hh)) && (kh = null, !0)
-    }
-  },
-  8533: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      B: () => Hh,
-      C: () => th,
-      D: () => kh,
-      E: () => vh,
-      H: () => Rh,
-      b: () => Oh,
-      f: () => Vh,
-      j: () => oh,
-      l: () => Wh,
-      p: () => fh,
-      q: () => Zh,
-      u: () => xh,
-      y: () => Th
-    });
-    const xh = ["public", "unlisted", "private"],
-      Vh = {
-        public: "Public",
-        unlisted: "Unlisted",
-        private: "Private"
-      },
-      kh = 20,
-      Oh = {
-        adminLocked: "Lobby was locked by a Bloxd admin.",
-        banned: "Banned from lobby.",
-        private: "Lobby was locked by owner.",
-        notWhitelisted: "Only players on this world's whitelist can join."
-      },
-      vh = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Zh = ["default", "customSchematic"],
-      Rh = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      nh = ["survival", "peaceful", "creative"],
-      oh = ["default", "flat", "twoDimensions", "skyGrid"],
-      Wh = ["dayNight", "fallDamage", "survivalGuns"],
-      Th = {
-        defaultGamemode: "survival",
-        mapType: "default",
-        plugins: {
-          dayNight: !0,
-          fallDamage: !1,
-          survivalGuns: !1
-        }
-      };
-
-    function Hh(hh) {
-      return nh.includes(hh)
-    }
-
-    function th(hh) {
-      return oh.includes(hh)
-    }
-    const fh = ["global", "perLobby", "none"]
-  },
-  8573: (hh, bh, Bh) => {
-    var xh = Bh(8578);
-
-    function Vh() {}
-
-    function kh() {}
-    kh.resetWarningCache = Vh, hh.exports = function() {
-      function hh(hh, bh, Bh, Vh, kh, Oh) {
-        if (Oh !== xh) {
-          var vh = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw vh.name = "Invariant Violation", vh
-        }
-      }
-
-      function bh() {
-        return hh
-      }
-      hh.isRequired = hh;
-      var Bh = {
-        array: hh,
-        bigint: hh,
-        bool: hh,
-        func: hh,
-        number: hh,
-        object: hh,
-        string: hh,
-        symbol: hh,
-        any: hh,
-        arrayOf: bh,
-        element: hh,
-        elementType: hh,
-        instanceOf: bh,
-        node: hh,
-        objectOf: bh,
-        oneOf: bh,
-        oneOfType: bh,
-        shape: bh,
-        exact: bh,
-        checkPropTypes: kh,
-        resetWarningCache: Vh
-      };
-      return Bh.PropTypes = Bh, Bh
-    }
-  },
-  8568: (hh, bh, Bh) => {
-    hh.exports = Bh(8573)()
-  },
-  8578: hh => {
-    hh.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  39396: () => {},
-  8616: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      d: () => Oh,
-      g: () => xh,
-      h: () => th,
-      k: () => oh,
-      n: () => Vh,
-      o: () => kh,
-      s: () => Rh,
-      t: () => nh,
-      x: () => Wh
-    });
-    const xh = 5;
-
-    function Vh(hh) {
-      return hh === xh
-    }
-
-    function kh(hh) {
-      return [...hh.features]
-    }
-    const Oh = 262144,
-      vh = 256,
-      Zh = 256;
-
-    function Rh(hh) {
-      if ("object" !== typeof hh || null === hh || Array.isArray(hh)) return "The pack has no files.";
-      const bh = [];
-      for (const [Bh, xh] of Object.entries(hh)) {
-        if ("string" !== typeof xh) return `${Bh} isn't text.`;
-        bh.push({
-          path: Bh,
-          source: xh
-        })
-      }
-      return bh.sort(((hh, bh) => oh(hh.path, bh.path))),
-        function(hh) {
-          if (0 === hh.length) return "The pack has no .wgsl files.";
-          if (hh.length > vh) return `The pack has more than ${vh} .wgsl files.`;
-          const bh = new Set;
-          for (const {
-              path: Bh
-            }
-            of hh) {
-            const hh = Th(Bh);
-            if (null !== hh) return hh;
-            if (bh.has(Bh)) return `The pack has two files at ${Bh}.`;
-            bh.add(Bh)
-          }
-          return Wh(hh) > Oh ? `The pack's .wgsl files are over ${Oh/1024} KB in total.` : null
-        }(bh) ?? bh
-    }
-
-    function nh(hh) {
-      const bh = {};
-      for (const Bh of hh) bh[Bh.path] = Bh.source;
-      return bh
-    }
-
-    function oh(hh, bh) {
-      return hh < bh ? -1 : hh > bh ? 1 : 0
-    }
-
-    function Wh(hh) {
-      const bh = new TextEncoder;
-      let Bh = 0;
-      for (const {
-          source: xh
-        }
-        of hh) Bh += bh.encode(xh).byteLength;
-      return Bh
-    }
-
-    function Th(hh) {
-      if (!hh.toLowerCase().endsWith(".wgsl")) return `${hh} isn't a .wgsl file.`;
-      if (hh.length > Zh) return `A file path is over ${Zh} characters.`;
-      if (hh.includes("\\") || /[\u0000-\u001f]/.test(hh)) return `${hh} isn't a valid file path.`;
-      return hh.split("/").some((hh => "" === hh || "." === hh || ".." === hh)) ? `${hh} isn't a valid file path.` : null
-    }
-    const Hh = /^(.*)\[rot\[([1-4])$/;
-
-    function th(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const xh = new Map;
-      bh.forEach(((hh, bh) => {
-        let {
-          numAnimStates: Bh,
-          animStartIdx: Vh
-        } = hh;
-        for (let kh = 1; kh < Bh; kh++) xh.set(Vh + kh - 1, bh)
-      }));
-      const Vh = Object.entries(hh),
-        kh = new Map;
-      for (const [th, fh] of Vh) {
-        const hh = Hh.exec(th);
-        "1" === hh?.[2] && kh.set(hh[1], fh + 1)
-      }
-      const Oh = hh => {
-          const bh = Hh.exec(hh);
-          return bh && kh.has(bh[1]) ? {
-            root: bh[1],
-            rotation: Number(bh[2]) - 1
-          } : null
-        },
-        vh = new Set(Vh.map((hh => {
-          let [bh] = hh;
-          return Oh(bh)?.root ?? bh
-        }))),
-        Zh = (hh, Bh) => {
-          const xh = hh.replace(/_?0$/, "");
-          return (bh[Bh]?.numAnimStates ?? 0) > 1 && !vh.has(xh) ? xh : hh
-        },
-        Rh = new Map;
-      for (const [Hh, th] of Vh) Rh.set(th, Zh(Oh(Hh)?.root ?? Hh, th));
-      const nh = Vh.reduce(((hh, bh) => {
-          let [, Bh] = bh;
-          return Math.max(hh, Bh + 1)
-        }), 0),
-        oh = Array.from({
-          length: nh
-        }, ((hh, bh) => ({
-          id: bh + 1,
-          rotation: 0
-        }))),
-        Wh = new Map,
-        Th = new Map;
-      for (const [Hh, th] of Vh) {
-        const hh = Oh(Hh),
-          bh = xh.get(th);
-        if (void 0 !== bh) {
-          const Bh = Rh.get(bh);
-          Th.set(Hh, {
-            name: Hh,
-            texture: Bh,
-            kind: "frame"
-          }), hh && !Th.has(hh.root) && Th.set(hh.root, {
-            name: hh.root,
-            texture: Bh,
-            kind: "frame"
-          });
-          continue
-        }
-        const Bh = Rh.get(th),
-          Vh = hh?.root ?? Hh;
-        if (Bh !== Vh && Th.set(Vh, {
-            name: Vh,
-            texture: Bh,
-            kind: "frame"
-          }), hh) {
-          const bh = kh.get(hh.root);
-          oh[th] = {
-            id: bh,
-            rotation: hh.rotation
-          }, Wh.set(Bh, bh), Th.set(Hh, {
-            name: Hh,
-            texture: Bh,
-            kind: "rotation"
+        children: [(0, Km.jsx)(Ym.c, {
+          className: "ShopHyperOfferLogo"
+        }), (0, Km.jsx)("div", {
+          className: "ShopHyperOfferTitle",
+          children: (0, Km.jsx)(cm.b, {
+            text: null !== (xm = ym(Xm)) && void 0 !== xm ? xm : ""
           })
-        } else Wh.set(Bh, th + 1)
-      }
-      for (const Hh of Wh.keys()) Th.delete(Hh);
-      for (const [Hh, th] of Bh) {
-        const hh = Wh.get(th);
-        void 0 === hh || Wh.has(Hh) || (Wh.set(Hh, hh), Th.delete(Hh))
-      }
-      return {
-        named: [...Wh].sort(((hh, bh) => {
-          let [Bh] = hh, [xh] = bh;
-          return Bh < xh ? -1 : Bh > xh ? 1 : 0
-        })).map((hh => {
-          let [bh, Bh] = hh;
-          return {
-            name: bh,
-            id: Bh
-          }
-        })),
-        aliases: [...Th.values()],
-        layers: oh
+        }), !Dm && void 0 !== em && (0, Km.jsx)("div", {
+          className: "ShopHyperOfferButton",
+          children: (0, Km.jsx)(cm.b, {
+            text: null !== (Qm = ym(em)) && void 0 !== Qm ? Qm : ""
+          })
+        })]
+      })
+    }
+  },
+  8636: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => gm
+    });
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(1375);
+
+    function gm(mm) {
+      let {
+        columns: xm,
+        rows: Qm,
+        getRowKey: Xm,
+        renderRow: gm,
+        className: Ym,
+        style: cm
+      } = mm;
+      return (0, nm.jsxs)("table", {
+        className: Om()("Table", Ym),
+        style: cm,
+        children: [(0, nm.jsx)("thead", {
+          children: (0, nm.jsx)("tr", {
+            children: xm.map((mm => (0, nm.jsx)("th", {
+              children: mm.header
+            }, mm.key)))
+          })
+        }), (0, nm.jsx)("tbody", {
+          children: Qm.map(((mm, xm) => (0, nm.jsx)(am.Fragment, {
+            children: gm(mm, xm)
+          }, Xm(mm))))
+        })]
+      })
+    }
+  },
+  42688: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      A: () => Fm,
+      d: () => Km,
+      e: () => bm,
+      i: () => Om,
+      m: () => Dm,
+      p: () => gm,
+      q: () => em,
+      s: () => Ym,
+      v: () => um,
+      y: () => cm
+    });
+    var am = Qm(23),
+      Xm = Qm(1747);
+    const Om = "clientGameKillfeedChanged";
+    let nm = null;
+
+    function gm() {
+      return (0, Xm.g)() ? null : nm
+    }
+
+    function Ym() {
+      am.k.LK(Om)
+    }
+
+    function cm(mm) {
+      return nm = mm, Ym(), () => {
+        nm === mm && (nm = null, Ym())
       }
     }
+    const Km = "clientGameBesideCornerChanged";
+    let ym = !1;
+
+    function em() {
+      return !(0, Xm.g)() && ym
+    }
+
+    function Fm() {
+      return ym = !0, am.k.LK(Km), () => {
+        ym = !1, am.k.LK(Km)
+      }
+    }
+    const bm = "clientGameHeldItemLabelChanged";
+    let Vm = null;
+
+    function Dm() {
+      return (0, Xm.g)() ? null : Vm
+    }
+
+    function um(mm) {
+      return Vm = mm, am.k.LK(bm), () => {
+        Vm === mm && (Vm = null, am.k.LK(bm))
+      }
+    }
+  },
+  65858: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      f: () => nm
+    });
+    var am = Qm(23),
+      Xm = Qm(1858);
+    class Om {
+      constructor(mm, xm) {
+        this.sliceEvent = mm, this.slices = xm, this.seq = 0
+      }
+      get(mm) {
+        return this.slices[mm]
+      }
+      set(mm, xm) {
+        this.slices[mm] = xm, am.k.LK(this.sliceEvent(mm), xm, !0)
+      }
+      entry(mm) {
+        return {
+          seq: ++this.seq,
+          at: performance.now(),
+          wire: mm
+        }
+      }
+    }
+
+    function nm(mm, xm) {
+      return (0, Xm.d)(mm.sliceEvent(xm), (() => mm.get(xm)))
+    }
+  },
+  65902: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => gm
+    });
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(42764),
+      nm = Qm(1375);
+
+    function gm(mm) {
+      let {
+        place: xm,
+        hidden: Qm = !1,
+        children: am
+      } = mm;
+      return "OverHotbar" !== xm ? (0, nm.jsx)("div", {
+        className: Xm()("ClientGameCentreSlot", xm, {
+          Hidden: Qm
+        }),
+        children: am
+      }) : (0, nm.jsx)(Om.c, {
+        children: (0, nm.jsx)("div", {
+          className: "ClientGameOverHotbar",
+          children: (0, nm.jsx)("div", {
+            className: "ClientGameCentreSlot OverHotbar",
+            children: am
+          })
+        })
+      })
+    }
+  },
+  65836: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      g: () => Ym
+    });
+    var am = Qm(65843),
+      Xm = Qm(45703),
+      Om = Qm(23);
+    const nm = "clientGame:mapVote";
+    class gm {
+      constructor(mm, xm) {
+        this.LK = mm, this.api = xm, this.view = {
+          hidden: !1,
+          pending: null
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = mm => {
+          this.unsent = !0, this.set({
+            hidden: !0,
+            pending: mm
+          }), this.flush()
+        }, this.addMap = (mm, xm) => {
+          this.api.sendMessageToServer(am.i, {
+            lobbyMapKey: mm,
+            shownPrice: xm
+          })
+        }, this.showAddMap = mm => {
+          this.api.sendMessageToServer(am.k, {
+            shown: mm
+          })
+        }, this.setHidden = mm => {
+          this.set({
+            ...this.view,
+            hidden: mm
+          })
+        }
+      }
+      getView() {
+        return this.view
+      }
+      onCards(mm) {
+        const xm = mm.map((mm => mm[0])).join("\n");
+        if (xm !== this.cardsKey) return this.cardsKey = xm, this.unsent = !1, void this.set({
+          hidden: !1,
+          pending: null
+        });
+        const Qm = this.view.pending;
+        if (null === Qm) return;
+        const am = mm.find((mm => mm[0] === Qm));
+        (!am || am[6] && !this.unsent) && (this.unsent = !1, this.set({
+          ...this.view,
+          pending: null
+        }))
+      }
+      dispose() {
+        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+      }
+      flush() {
+        const mm = this.view.pending;
+        this.unsent && null !== mm && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(am.m, {
+          lobbyMapKey: mm
+        }), this.spacingTimer = setTimeout((() => {
+          this.spacingTimer = null, this.flush()
+        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
+          this.pendingTimer = null, this.unsent || this.view.pending !== mm || this.set({
+            ...this.view,
+            pending: null
+          })
+        }), Xm.e))
+      }
+      clearPendingTimer() {
+        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
+      }
+      set(mm) {
+        this.view = mm, this.LK(mm)
+      }
+    }
+
+    function Ym(mm) {
+      return new gm((mm => {
+        Om.k.LK(nm, mm, !0)
+      }), mm)
+    }
+  },
+  65892: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Xx
+    });
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(65843),
+      gm = Qm(42764),
+      Ym = Qm(1835),
+      cm = Qm(39758),
+      Km = Qm(2791),
+      ym = Qm(2781),
+      em = Qm(8632),
+      Fm = Qm(1523),
+      bm = Qm(3758),
+      Vm = Qm(2659),
+      Dm = Qm(7656),
+      um = Qm(6199),
+      Pm = Qm(1920),
+      tm = Qm(1582),
+      Jm = Qm(1588),
+      Am = Qm(16),
+      Zm = Qm(1351),
+      km = Qm(2762),
+      om = Qm(1469),
+      Sm = Qm(1963),
+      Tm = Qm(65836),
+      rm = Qm(1567),
+      dm = Qm(123);
+    const sm = {
+      [nm.e]: {
+        price: 150,
+        games: ["bedwars", "shooting"],
+        liveFlag: rm._
+      }
+    };
+    new RegExp("^[A-Za-z0-9_-]{1,64}$");
+
+    function Gm(mm) {
+      var xm;
+      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sm;
+      return null !== (xm = (0, dm.b)(Qm, mm)) && void 0 !== xm ? xm : null
+    }
+    var fm = Qm(45703),
+      hm = Qm(2278),
+      Um = Qm(5597);
+    var Nm = Qm(4998),
+      wm = Qm(2695),
+      Im = Qm(1700),
+      Em = Qm(1513),
+      Bm = Qm(5522),
+      pm = Qm(1375);
+    const lm = 1e4,
+      Mm = 6e4;
+    let im = null;
+
+    function Wm() {
+      var mm, xm;
+      return null !== (mm = null === (xm = Gm(nm.e)) || void 0 === xm ? void 0 : xm.price) && void 0 !== mm ? mm : null
+    }
+
+    function jm(mm, xm, Qm, Xm) {
+      const {
+        t: Om
+      } = (0, om.A)(), [gm, Ym] = (0, am.useState)(!1), [cm, Km] = (0, am.useState)(!1), ym = Xm && "open" === (null === mm || void 0 === mm ? void 0 : mm[0]) ? mm[1] : null, em = Xm && "pending" === (null === mm || void 0 === mm ? void 0 : mm[0]);
+      (0, am.useEffect)((() => {
+        if (!Xm) return;
+        xm.showAddMap(!0);
+        const mm = setInterval((() => {
+          xm.showAddMap(!0)
+        }), lm);
+        return () => {
+          clearInterval(mm), xm.showAddMap(!1)
+        }
+      }), [Xm, xm]), (0, am.useEffect)((() => {
+        if (!cm) return;
+        const mm = setTimeout((() => {
+          Km(!1)
+        }), fm.e);
+        return () => {
+          clearTimeout(mm)
+        }
+      }), [cm, mm]);
+      const Fm = em || void 0 !== mm && null !== mm && "open" !== mm[0];
+      (0, am.useEffect)((() => {
+        Fm && cm && Km(!1)
+      }), [Fm, cm]), (0, am.useEffect)((() => {
+        null === ym && Ym(!1)
+      }), [ym]);
+      return {
+        maps: ym,
+        adding: em || cm,
+        pickerOpen: gm && null !== ym,
+        pressAdd: () => {
+          (0, hm.d)({
+            id: "map_vote.add_map"
+          }), Ym(!0)
+        },
+        pressBack: () => {
+          (0, hm.d)({
+            id: "map_vote.add_map_back"
+          }), Ym(!1)
+        },
+        buy: mm => {
+          const [am, Xm, gm] = mm;
+          (0, hm.d)({
+            id: "map_vote.add_map_pick",
+            value: am
+          });
+          const cm = function() {
+            var mm, xm;
+            const Qm = null !== (mm = null === (xm = Bm.premiumCurrencyWalletStore.getState().data) || void 0 === xm ? void 0 : xm.balance) && void 0 !== mm ? mm : null,
+              am = Wm();
+            if (null === Qm || null === am) return null;
+            return Qm < am ? "short" : "decline"
+          }();
+          (async function(mm, xm, Qm) {
+            const am = Gm(mm);
+            return null === am ? null : await (0, Um.m)(xm, Qm, am.price, `inGameItem:${mm}`) ? am.price : null
+          })(nm.e, Om("mapPick:confirmTitle", {
+            map: Xm
+          }), (0, pm.jsx)(qm, {
+            name: Xm,
+            src: `/textures/games/${Qm}/${gm}`
+          })).then((mm => {
+            (0, hm.d)({
+              id: "map_vote.add_map_confirm",
+              value: null !== mm ? "buy" : null !== cm && void 0 !== cm ? cm : "unknown"
+            }), null !== mm && (Ym(!1), Km(!0), xm.addMap(am, mm))
+          }))
+        }
+      }
+    }
+
+    function qm(mm) {
+      let {
+        name: xm,
+        src: Qm
+      } = mm;
+      const {
+        t: am
+      } = (0, om.A)();
+      return (0, pm.jsxs)("div", {
+        className: "MapAddConfirmCard",
+        children: [(0, pm.jsx)("img", {
+          alt: "",
+          src: Qm
+        }), (0, pm.jsx)("div", {
+          className: "MapAddConfirmName",
+          children: xm
+        }), (0, pm.jsx)("div", {
+          className: "MapAddConfirmText",
+          children: am("mapPick:confirmText")
+        })]
+      })
+    }
+
+    function zm(mm) {
+      let {
+        price: xm
+      } = mm;
+      return (0, pm.jsxs)("span", {
+        className: "MapAddPrice",
+        children: [(0, pm.jsx)(Nm.l, {}), xm]
+      })
+    }
+
+    function Lm(mm) {
+      let {
+        adding: xm,
+        price: Qm,
+        onOpen: am
+      } = mm;
+      const {
+        t: Xm
+      } = (0, om.A)();
+      return (0, pm.jsxs)("button", {
+        type: "button",
+        className: "MapAddHeaderButton",
+        disabled: xm,
+        ...(0, Sm.e)(am, "pointerup"),
+        children: [(0, pm.jsx)(Ym.d, {
+          name: "plus"
+        }), Xm(xm ? "mapPick:adding" : "mapPick:addMapShort"), !xm && (0, pm.jsx)(zm, {
+          price: Qm
+        })]
+      })
+    }
+
+    function Cm(mm) {
+      let {
+        maps: xm,
+        imageDir: Qm,
+        onPick: am,
+        onBack: Xm
+      } = mm;
+      const {
+        t: Om
+      } = (0, om.A)();
+      return (0, pm.jsxs)("div", {
+        className: "MapAddPicker",
+        children: [(0, pm.jsxs)("div", {
+          className: "MapVoteHeader MapAddPickerHeader",
+          children: [(0, pm.jsx)("span", {
+            className: "MapVoteTitle",
+            children: Om("mapPick:pickTitle")
+          }), (0, pm.jsxs)("button", {
+            type: "button",
+            className: "MapVoteHide",
+            ...(0, Sm.e)(Xm, "pointerup"),
+            children: [(0, pm.jsx)(Ym.d, {
+              name: "arrow-left"
+            }), Om("mapPick:back")]
+          })]
+        }), (0, pm.jsx)("div", {
+          className: "MapAddPickerMaps",
+          children: xm.map((mm => {
+            const [xm, Xm, Om] = mm;
+            return (0, pm.jsx)(Rm, {
+              name: Xm,
+              src: `/textures/games/${Qm}/${Om}`,
+              onPick: () => {
+                am(mm)
+              }
+            }, xm)
+          }))
+        })]
+      })
+    }
+
+    function Rm(mm) {
+      let {
+        name: xm,
+        src: Qm,
+        onPick: Xm
+      } = mm;
+      const [Om, nm] = (0, am.useState)(!1);
+      return (0, pm.jsxs)(Fm.e, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: "MapAddPickerMap",
+        ...(0, Sm.e)(Xm, "pointerup"),
+        children: [(0, pm.jsx)("span", {
+          className: "MapAddPickerMapImage",
+          children: !Om && (0, pm.jsx)("img", {
+            alt: "",
+            src: Qm,
+            onError: () => {
+              nm(!0)
+            }
+          })
+        }), (0, pm.jsx)("span", {
+          className: "MapAddPickerMapName",
+          children: xm
+        })]
+      })
+    }
+
+    function Hm(mm) {
+      var xm;
+      let {
+        addedBy: Qm
+      } = mm;
+      const {
+        t: am
+      } = (0, om.A)(), Xm = null === (xm = (0, km.k)("players").byId[Qm]) || void 0 === xm ? void 0 : xm.name, Om = Xm ? am("mapPick:addedBy", {
+        player: (0, Em.h)(Xm, wm.gameBridge.latest("hiddenPlayerNames"))
+      }) : am("mapPick:addedTag");
+      return (0, pm.jsxs)("span", {
+        className: "MapVoteCardAdded",
+        children: [(0, pm.jsx)(Ym.d, {
+          name: "plus"
+        }), (0, pm.jsx)("span", {
+          className: "MapVoteCardAddedText",
+          children: Om
+        })]
+      })
+    }
+    var mx = Qm(65885);
+    const xx = "mapVoteStrip",
+      Qx = 8;
+
+    function ax() {
+      const mm = (0, tm.x)();
+      return 1 === mm.length && mm[0] === xx && ((0, tm.B)(xx), !0)
+    }
+
+    function Xx(mm) {
+      var xm, Qm, Xm, em, bm;
+      let {
+        maps: tm,
+        myVoteWeight: km,
+        votes: dm,
+        imageDir: sm,
+        mutationLabel: Gm,
+        className: fm,
+        mapAdd: Um
+      } = mm;
+      const {
+        t: Nm
+      } = (0, om.A)(), wm = km > 1, Em = (0, Km.f)(), Bm = !wm && Em, [lm, qm] = (0, am.useState)(null), zm = (0, Pm.h)(Tm.d, dm.getView()), {
+        isTouchScreen: Rm,
+        loadingOverlayVisible: Hm
+      } = (0, Am.s)(["isTouchScreen", "loadingOverlayVisible"]), Qx = (0, Zm.m)().length > 0, Xx = (0, mx.d)(lm, Rm), nx = function() {
+        const mm = !1,
+          [xm, Qm] = (0, am.useState)(!0 === im);
+        return (0, am.useEffect)((() => {
+          let mm = !0;
+          return (0, Im.o)(rm._, {
+            maxAgeMs: Mm
+          }).catch((() => null)).then((xm => {
+            im = null !== xm && void 0 !== xm ? xm : im, mm && Qm(!0 === im)
+          })), () => {
+            mm = !1
+          }
+        }), [mm]), xm
+      }(), gx = jm(Um, dm, sm, nx), Yx = Wm(), vx = nx && null !== Yx && (null !== gx.maps || gx.adding);
+      ! function(mm) {
+        const xm = (0, am.useRef)(!1);
+        (0, am.useEffect)((() => {
+          mm && !xm.current && (xm.current = !0, (0, hm.d)({
+            id: "map_vote.add_map_shown"
+          }))
+        }), [mm])
+      }(vx && !gx.adding && !zm.hidden && !Hm && !Qx);
+      const cx = (0, um.b)(),
+        Kx = !Rm && !zm.hidden && !Qx && !cx;
+      (0, Dm.e)(!0, Kx, xx, !0);
+      const yx = Kx && !Hm;
+      (0, am.useEffect)((() => {
+        if (!yx) return;
+        const mm = mm => {
+          var xm;
+          mm.isTrusted && "mouse" === mm.pointerType && mm.target === (null === (xm = (0, Jm.vb)().gameRender()) || void 0 === xm ? void 0 : xm.canvas) && ax() && dm.setHidden(!0)
+        };
+        return window.addEventListener("pointerdown", mm, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("pointerdown", mm, {
+            capture: !0
+          })
+        }
+      }), [yx, dm]);
+      const ex = Bm && !Hm;
+      (0, am.useEffect)((() => {
+        ex && (0, ym.e)()
+      }), [ex]);
+      const Fx = null !== (xm = null !== (Qm = zm.pending) && void 0 !== Qm ? Qm : null === (Xm = tm.find((mm => mm[6]))) || void 0 === Xm ? void 0 : Xm[0]) && void 0 !== xm ? xm : null,
+        bx = null !== (em = null === (bm = tm.find((mm => mm[0] === Fx))) || void 0 === bm ? void 0 : bm[1]) && void 0 !== em ? em : null;
+      return Hm ? null : zm.hidden ? (0, pm.jsx)(gm.c, {
+        children: (0, pm.jsxs)(Fm.e, {
+          as: "button",
+          level: 3,
+          surface: "hud",
+          type: "button",
+          className: "MapVoteChip",
+          "data-over-keys": "",
+          ...(0, Sm.e)((() => {
+            dm.setHidden(!1)
+          }), "pointerup"),
+          children: [(0, pm.jsx)("span", {
+            className: "MapVoteChipLabel",
+            children: Nm("clientGameLobby:mapVote")
+          }), (0, pm.jsx)("span", {
+            className: "MapVoteChipVote",
+            children: null !== bx && void 0 !== bx ? bx : Nm("clientGameLobby:notVoted")
+          }), !Rm && (0, pm.jsxs)("span", {
+            className: "MapVoteChipShop",
+            children: [Nm("clientGameLobby:voteInShop"), (0, pm.jsx)(Vm.d, {
+              noaAction: "OpenShop",
+              padHidesKey: !0
+            })]
+          }), (0, pm.jsx)(Ym.d, {
+            name: "angle-up"
+          })]
+        })
+      }) : (0, pm.jsx)("div", {
+        className: Om()("MapVoteOverlay", {
+          Touch: Rm
+        }),
+        style: null === Xx ? void 0 : {
+          top: Xx.top,
+          height: Xx.bottom - Xx.top
+        },
+        children: (0, pm.jsxs)(Fm.e, {
+          level: 3,
+          surface: "hud",
+          ref: qm,
+          className: Om()("MapVoteStrip", fm, {
+            Touch: Rm
+          }),
+          children: [(0, pm.jsxs)("div", {
+            className: "MapVoteHeader",
+            children: [(0, pm.jsx)("span", {
+              className: "MapVoteTitle",
+              children: Nm("clientGameLobby:voteTitle")
+            }), (0, pm.jsx)("span", {
+              className: "MapVoteHint",
+              children: Nm("clientGameLobby:voteHint")
+            }), Bm && (0, pm.jsx)(cm.b, {
+              title: Nm("hyperMapVote:popupTitle"),
+              compact: !0,
+              analyticsClick: {
+                id: "map_vote.get_hyper",
+                value: "strip"
+              },
+              touchPressOn: "pointerup",
+              onClick: () => {
+                (0, ym.c)("voteStrip")
+              }
+            }), vx && (0, pm.jsx)(Lm, {
+              adding: gx.adding,
+              price: Yx,
+              onOpen: () => {
+                gx.adding || gx.pressAdd()
+              }
+            }), (0, pm.jsxs)("button", {
+              type: "button",
+              className: "MapVoteHide",
+              ...(0, Sm.e)((() => {
+                dm.setHidden(!0)
+              }), "pointerup"),
+              children: [Nm("clientGameLobby:hide"), (0, pm.jsx)(Ym.d, {
+                name: "angle-down"
+              })]
+            })]
+          }), wm && (0, pm.jsx)("div", {
+            className: "MapVoteHyperLine",
+            children: Nm("hyperMapVote:yourVoteCounts")
+          }), gx.pickerOpen && null !== gx.maps && (0, pm.jsx)(Cm, {
+            maps: gx.maps,
+            imageDir: sm,
+            onPick: gx.buy,
+            onBack: gx.pressBack
+          }), (0, pm.jsx)("div", {
+            className: "MapVoteCards",
+            hidden: gx.pickerOpen,
+            style: {
+              "--map-cards": tm.length
+            },
+            children: tm.map(((mm, xm) => (0, pm.jsx)(Ox, {
+              map: mm,
+              chance: (0, nm.n)(tm, xm),
+              mine: Fx === mm[0],
+              onVote: mm => {
+                dm.vote(mm), ax()
+              },
+              showHeads: !Rm,
+              imageDir: sm,
+              mutationLabel: Gm(mm[3]),
+              addShown: nx
+            }, mm[0])))
+          })]
+        })
+      })
+    }
+
+    function Ox(mm) {
+      let {
+        map: xm,
+        chance: Qm,
+        mine: Xm,
+        onVote: nm,
+        showHeads: gm,
+        imageDir: cm,
+        mutationLabel: Km,
+        addShown: ym
+      } = mm;
+      const {
+        t: bm
+      } = (0, om.A)(), [Vm, Dm, um, , Pm, , , tm, Jm, Am] = xm, [Zm, km] = (0, am.useState)(!1);
+      return (0, pm.jsxs)(Fm.e, {
+        as: "button",
+        level: 2,
+        surface: "tint",
+        type: "button",
+        className: Om()("MapVoteCard", {
+          Mine: Xm
+        }),
+        "aria-pressed": Xm,
+        ...(0, Sm.e)((() => {
+          Xm || nm(Vm)
+        }), "pointerup"),
+        children: [(0, pm.jsxs)("div", {
+          className: "MapVoteCardImage",
+          children: [null !== Jm && (0, pm.jsx)(em.c, {
+            game: {
+              schematicId: Jm
+            }
+          }), null === Jm && !Zm && (0, pm.jsx)("img", {
+            alt: "",
+            src: `/textures/games/${cm}/${um}`,
+            onError: () => {
+              km(!0)
+            }
+          }), Pm && (0, pm.jsx)("span", {
+            className: "MapVoteCardNew",
+            children: bm("clientGameLobby:new")
+          }), Am && ym && (0, pm.jsx)(Hm, {
+            addedBy: Am
+          }), null !== Km && (0, pm.jsx)("span", {
+            className: "MapVoteCardMutation",
+            children: Km
+          }), !Xm && (0, pm.jsx)("span", {
+            className: "MapVoteCardVoteLabel",
+            children: bm("clientGameLobby:vote")
+          }), Xm && (0, pm.jsx)("span", {
+            className: "MapVoteCardCheck",
+            children: (0, pm.jsx)(Ym.d, {
+              name: "check"
+            })
+          })]
+        }), (0, pm.jsxs)("div", {
+          className: "MapVoteCardInfo",
+          children: [(0, pm.jsx)("span", {
+            className: "MapVoteCardName",
+            children: Dm
+          }), (0, pm.jsxs)("span", {
+            className: "MapVoteCardVotes",
+            children: [tm.length, (0, pm.jsx)(Ym.d, {
+              name: "user"
+            })]
+          })]
+        }), (0, pm.jsx)("div", {
+          className: "MapVoteCardBar",
+          children: (0, pm.jsx)("i", {
+            style: {
+              width: `${Qm}%`
+            }
+          })
+        }), (0, pm.jsxs)("div", {
+          className: "MapVoteCardFooter",
+          children: [gm && (0, pm.jsx)(nx, {
+            voters: tm
+          }), (0, pm.jsx)("span", {
+            className: "MapVoteCardChance",
+            children: bm("clientGameLobby:chance", {
+              percent: Qm
+            })
+          })]
+        })]
+      })
+    }
+
+    function nx(mm) {
+      let {
+        voters: xm
+      } = mm;
+      const Qm = (0, km.k)("players");
+      return (0, pm.jsx)("span", {
+        className: "MapVoteCardHeads",
+        children: xm.slice(0, Qx).map((mm => {
+          var xm;
+          const am = null === (xm = Qm.byId[mm]) || void 0 === xm ? void 0 : xm.cosmetics;
+          return am && (0, pm.jsx)(bm.d, {
+            cosmetics: am
+          }, mm)
+        }))
+      })
+    }
+  },
+  65849: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      h: () => Fm,
+      c: () => Vm,
+      g: () => bm
+    });
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(1835),
+      nm = Qm(1523),
+      gm = Qm(1934),
+      Ym = Qm(7663),
+      cm = Qm(8636),
+      Km = Qm(5094),
+      ym = Qm(65855),
+      em = Qm(1375);
+
+    function Fm(mm) {
+      let {
+        titleId: xm,
+        title: Qm,
+        meta: am,
+        leading: cm,
+        className: ym,
+        children: Fm,
+        footer: bm
+      } = mm;
+      return (0, em.jsx)(Ym.e, {
+        close: Km.s,
+        togglePointerLock: !1,
+        className: "MatchBoardOverlay",
+        children: (0, em.jsxs)(nm.e, {
+          as: "section",
+          level: 3,
+          surface: "page",
+          className: Xm()("MatchBoard", ym),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": xm,
+          children: [(0, em.jsxs)("header", {
+            className: "MatchBoardHeader",
+            children: [cm, (0, em.jsxs)("h2", {
+              id: xm,
+              className: "SmallTextBold",
+              children: [(0, em.jsx)(Om.d, {
+                name: "list"
+              }), Qm]
+            }), (0, em.jsx)("div", {
+              className: "MatchBoardMeta SmallTextBold",
+              children: am
+            }), (0, em.jsx)(gm.h, {
+              className: "MatchBoardClose",
+              onClick: Km.s
+            })]
+          }), (0, em.jsx)("div", {
+            className: "MatchBoardColumns",
+            children: Fm
+          }), bm && (0, em.jsx)("footer", {
+            className: "MatchBoardFooter SmallTextBold",
+            children: bm
+          })]
+        })
+      })
+    }
+
+    function bm(mm) {
+      let {
+        columns: xm,
+        teamStyle: Qm,
+        rows: am,
+        getRowKey: Om,
+        renderRow: gm,
+        className: Ym,
+        card: Km = !1
+      } = mm;
+      const ym = (0, em.jsx)(cm.c, {
+        className: Xm()("MatchBoardTable", {
+          Team: void 0 !== Qm
+        }),
+        columns: xm,
+        rows: am,
+        getRowKey: Om,
+        renderRow: gm
+      });
+      return Km ? (0, em.jsx)(nm.e, {
+        level: 2,
+        surface: "content",
+        className: Xm()("MatchBoardColumn", Ym),
+        style: Qm,
+        children: ym
+      }) : (0, em.jsx)("div", {
+        className: Xm()("MatchBoardColumn", Ym),
+        style: Qm,
+        children: ym
+      })
+    }
+
+    function Vm(mm) {
+      let {
+        playerId: xm,
+        name: Qm,
+        mine: am,
+        dead: Om,
+        values: nm,
+        lead: gm,
+        note: Ym,
+        style: cm
+      } = mm;
+      return (0, em.jsxs)("tr", {
+        className: Xm()({
+          Mine: am,
+          Dead: Om
+        }),
+        style: cm,
+        children: [(0, em.jsx)("td", {
+          children: (0, em.jsxs)("span", {
+            className: "MatchBoardName",
+            children: [gm, (0, em.jsx)(ym.b, {
+              playerId: xm
+            }), (0, em.jsx)("span", {
+              className: "MatchBoardNameText",
+              children: Qm
+            }), Ym && (0, em.jsx)("small", {
+              className: "MatchBoardNote",
+              children: Ym
+            })]
+          })
+        }), nm.map(((mm, xm) => (0, em.jsx)("td", {
+          children: mm
+        }, xm)))]
+      })
+    }
+  },
+  65933: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => cm
+    });
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(1835),
+      nm = Qm(1375);
+    const gm = 19,
+      Ym = 2 * Math.PI * gm;
+
+    function cm(mm) {
+      let {
+        secondsLeft: xm,
+        totalSeconds: Qm,
+        done: am,
+        className: cm
+      } = mm;
+      const Km = Qm > 0 ? Math.min(1, xm / Qm) : 0;
+      return (0, nm.jsxs)("div", {
+        className: Xm()("MatchCountdownRing", cm),
+        children: [(0, nm.jsxs)("svg", {
+          viewBox: "0 0 44 44",
+          children: [(0, nm.jsx)("circle", {
+            className: "MatchCountdownRingTrack",
+            cx: "22",
+            cy: "22",
+            r: gm
+          }), (0, nm.jsx)("circle", {
+            className: "MatchCountdownRingFill",
+            cx: "22",
+            cy: "22",
+            r: gm,
+            strokeDasharray: Ym,
+            strokeDashoffset: Ym * (1 - (am ? 0 : Km))
+          })]
+        }), (0, nm.jsxs)("b", {
+          className: "FullyFancyText",
+          children: [am && (0, nm.jsx)(Om.d, {
+            name: "check"
+          }), !am && xm]
+        })]
+      })
+    }
+  },
+  65926: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Ym
+    });
+    var am = Qm(1835),
+      Xm = Qm(1523),
+      Om = Qm(65933),
+      nm = Qm(65855),
+      gm = Qm(1375);
+
+    function Ym(mm) {
+      let {
+        killerId: xm,
+        eyebrow: Qm,
+        title: Ym,
+        detail: cm,
+        state: Km
+      } = mm;
+      return (0, gm.jsxs)(Xm.e, {
+        level: 3,
+        surface: "panel",
+        className: "MatchDeathKiller",
+        children: [null !== xm && (0, gm.jsx)("div", {
+          className: "MatchDeathHead",
+          children: (0, gm.jsx)(nm.b, {
+            playerId: xm
+          })
+        }), null === xm && (0, gm.jsx)("div", {
+          className: "MatchDeathHead MatchDeathSkull",
+          children: (0, gm.jsx)(am.d, {
+            name: "skull"
+          })
+        }), (0, gm.jsxs)("div", {
+          className: "MatchDeathWho",
+          children: [Qm && (0, gm.jsx)("div", {
+            className: "MatchDeathEyebrow SmallTextBold",
+            children: Qm
+          }), (0, gm.jsx)("div", {
+            className: "MatchDeathName FullyFancyText",
+            children: Ym
+          }), cm && (0, gm.jsx)("div", {
+            className: "MatchDeathDetail SmallTextBold",
+            children: cm
+          })]
+        }), (0, gm.jsx)(Om.e, {
+          secondsLeft: Km.secondsLeft,
+          totalSeconds: Km.totalSeconds,
+          done: Km.alive || Km.secondsLeft <= 0
+        })]
+      })
+    }
+  },
+  65924: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om
+    });
+    var am = Qm(54),
+      Xm = Qm(5094);
+
+    function Om(mm) {
+      (0, am.useEffect)((() => {
+        if (!mm) return;
+        const xm = (0, Xm.K)(Xm.G);
+        return () => {
+          xm(), (0, Xm.p)()
+        }
+      }), [mm])
+    }
+  },
+  65916: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Om,
+      h: () => nm
+    });
+    var am = Qm(54);
+    const Xm = 3e3;
+
+    function Om(mm, xm) {
+      return mm >= xm - Xm
+    }
+
+    function nm(mm, xm) {
+      var Qm;
+      const Xm = (0, am.useRef)(performance.now()),
+        nm = (0, am.useRef)(xm);
+      !xm && nm.current && (Xm.current = performance.now()), nm.current = xm;
+      const gm = (0, am.useRef)(null);
+      return mm && Om(mm.at, Xm.current) && (gm.current = {
+        diedAt: Xm.current,
+        wire: mm.wire
+      }), (null === (Qm = gm.current) || void 0 === Qm ? void 0 : Qm.diedAt) === Xm.current ? gm.current.wire : null
+    }
+  },
+  65899: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Om
+    });
+    var am = Qm(65879);
+    const Xm = {
+      offsetVar: "--clientGameKillfeedOffset",
+      gapRem: .3,
+      find: () => document.querySelector(".InGameUi .Killfeed")
+    };
+
+    function Om(mm, xm) {
+      (0, am.c)(null === xm ? null : mm, xm, Xm)
+    }
+  },
+  65911: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Xm
+    });
+    var am = Qm(54);
+
+    function Xm(mm) {
+      const [xm, Qm] = (0, am.useReducer)((mm => mm + 1), 0);
+      (0, am.useEffect)((() => {
+        const xm = mm - performance.now();
+        if (0 === mm || xm <= 0) return;
+        const am = window.setTimeout(Qm, Math.ceil(xm));
+        return () => {
+          window.clearTimeout(am)
+        }
+      }), [mm, xm])
+    }
+  },
+  65843: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => gm,
+      i: () => Om,
+      k: () => nm,
+      m: () => am,
+      n: () => Xm
+    });
+    const am = "lobbyMapVote";
+
+    function Xm(mm, xm) {
+      const Qm = mm.reduce(((mm, xm) => mm + xm[5]), 0);
+      return 0 === Qm ? 0 === mm.length ? 0 : Math.round(100 / mm.length) : Math.round(mm[xm][5] / Qm * 100)
+    }
+    const Om = "lobbyMapAdd",
+      nm = "lobbyMapAddShown",
+      gm = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

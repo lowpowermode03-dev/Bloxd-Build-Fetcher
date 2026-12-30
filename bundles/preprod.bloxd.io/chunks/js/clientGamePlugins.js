@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  42832: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh,
-      i: () => Zh
+  42761: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => gm,
+      g: () => Ym
     });
-    var xh = Bh(52),
-      Vh = Bh(23),
-      kh = Bh(1910);
-    const Oh = "crouchKeyHint";
+    var am = Qm(54),
+      Xm = Qm(23),
+      Om = Qm(1920);
+    const nm = "crouchKeyHint";
 
-    function vh(hh) {
-      Vh.i.OW(Oh, hh)
+    function gm(mm) {
+      Xm.k.LK(nm, mm)
     }
 
-    function Zh() {
-      const [hh, bh] = (0, xh.useState)(!1), Bh = (0, xh.useRef)(null);
-      return (0, kh.h)("crouchKeyHint", (hh => {
-        null !== Bh.current && clearTimeout(Bh.current), bh(hh > 0), Bh.current = hh > 0 ? setTimeout((() => {
-          bh(!1)
-        }), hh) : null
-      })), (0, xh.useEffect)((() => () => {
-        null !== Bh.current && clearTimeout(Bh.current)
-      }), []), hh
+    function Ym() {
+      const [mm, xm] = (0, am.useState)(!1), Qm = (0, am.useRef)(null);
+      return (0, Om.d)("crouchKeyHint", (mm => {
+        null !== Qm.current && clearTimeout(Qm.current), xm(mm > 0), Qm.current = mm > 0 ? setTimeout((() => {
+          xm(!1)
+        }), mm) : null
+      })), (0, am.useEffect)((() => () => {
+        null !== Qm.current && clearTimeout(Qm.current)
+      }), []), mm
     }
   },
-  65999: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Rh,
-      f: () => xh,
-      j: () => vh,
-      l: () => Vh,
-      p: () => Oh
+  65780: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => cm,
+      f: () => am,
+      h: () => gm,
+      i: () => Xm,
+      m: () => nm
     });
-    const xh = 1.001,
-      Vh = .501,
-      kh = .025,
-      Oh = .75;
-    const vh = .08,
-      Zh = 4;
+    const am = 1.001,
+      Xm = .501,
+      Om = .025,
+      nm = .75;
+    const gm = .08,
+      Ym = 4;
 
-    function Rh() {
-      const hh = Vh,
-        bh = kh,
-        Bh = hh - bh / 2,
-        xh = (2 * hh - 2 * bh) / (2 * Zh - 1),
-        Oh = [];
-      for (const Vh of [-Bh, Bh])
-        for (const kh of [-Bh, Bh])
-          for (let Bh = 0; Bh < Zh; Bh++) {
-            const vh = -hh + bh + xh * (2 * Bh + .5);
-            Oh.push([xh, bh, bh, vh, Vh, kh]), Oh.push([bh, xh, bh, Vh, vh, kh]), Oh.push([bh, bh, xh, Vh, kh, vh])
+    function cm() {
+      const mm = Xm,
+        xm = Om,
+        Qm = mm - xm / 2,
+        am = (2 * mm - 2 * xm) / (2 * Ym - 1),
+        nm = [];
+      for (const Xm of [-Qm, Qm])
+        for (const Om of [-Qm, Qm])
+          for (let Qm = 0; Qm < Ym; Qm++) {
+            const gm = -mm + xm + am * (2 * Qm + .5);
+            nm.push([am, xm, xm, gm, Xm, Om]), nm.push([xm, am, xm, Xm, gm, Om]), nm.push([xm, xm, am, Xm, Om, gm])
           }
-      for (const Vh of [-Bh, Bh])
-        for (const hh of [-Bh, Bh])
-          for (const xh of [-Bh, Bh]) Oh.push([bh, bh, bh, Vh, hh, xh]);
-      return Oh
+      for (const Xm of [-Qm, Qm])
+        for (const mm of [-Qm, Qm])
+          for (const am of [-Qm, Qm]) nm.push([xm, xm, xm, Xm, mm, am]);
+      return nm
     }
   },
-  55222: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => kh,
-      h: () => Oh
+  55053: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Om,
+      g: () => nm
     });
-    var xh = Bh(4609);
+    var am = Qm(4797);
 
-    function Vh(hh) {
-      return void 0 === hh ? void 0 : [hh[0], hh[1], hh[2]]
+    function Xm(mm) {
+      return void 0 === mm ? void 0 : [mm[0], mm[1], mm[2]]
     }
 
-    function kh(hh) {
-      const bh = hh.particles;
+    function Om(mm) {
+      const xm = mm.particles;
       return {
         opts: {
-          texture: bh.texture,
-          capacity: bh.capacity,
-          minLifeTime: bh.minLifeTime,
-          maxLifeTime: bh.maxLifeTime,
-          minSize: bh.minSize,
-          maxSize: bh.maxSize,
-          minEmitPower: bh.minEmitPower,
-          maxEmitPower: bh.maxEmitPower,
-          emitRate: bh.emitRate,
-          gravity: Vh(bh.gravity),
-          dir1: Vh(bh.dir1),
-          dir2: Vh(bh.dir2),
-          colorGradients: bh.colorGradients,
-          blendMode: bh.blendMode
+          texture: xm.texture,
+          capacity: xm.capacity,
+          minLifeTime: xm.minLifeTime,
+          maxLifeTime: xm.maxLifeTime,
+          minSize: xm.minSize,
+          maxSize: xm.maxSize,
+          minEmitPower: xm.minEmitPower,
+          maxEmitPower: xm.maxEmitPower,
+          emitRate: xm.emitRate,
+          gravity: Xm(xm.gravity),
+          dir1: Xm(xm.dir1),
+          dir2: Xm(xm.dir2),
+          colorGradients: xm.colorGradients,
+          blendMode: xm.blendMode
         },
-        half: [bh.width / 2, bh.height / 2, bh.depth / 2]
+        half: [xm.width / 2, xm.height / 2, xm.depth / 2]
       }
     }
 
-    function Oh(hh, bh) {
-      const Bh = Bh => {
-        switch (hh.blendMode) {
-          case xh.b.OneOne:
-            return [Bh[0] * bh, Bh[1] * bh, Bh[2] * bh, Bh[3]];
-          case xh.b.Multiply:
-            return [255 - (255 - Bh[0]) * bh, 255 - (255 - Bh[1]) * bh, 255 - (255 - Bh[2]) * bh, Bh[3]];
+    function nm(mm, xm) {
+      const Qm = Qm => {
+        switch (mm.blendMode) {
+          case am.d.OneOne:
+            return [Qm[0] * xm, Qm[1] * xm, Qm[2] * xm, Qm[3]];
+          case am.d.Multiply:
+            return [255 - (255 - Qm[0]) * xm, 255 - (255 - Qm[1]) * xm, 255 - (255 - Qm[2]) * xm, Qm[3]];
           default:
-            return [Bh[0], Bh[1], Bh[2], Bh[3] * bh]
+            return [Qm[0], Qm[1], Qm[2], Qm[3] * xm]
         }
       };
       return {
-        ...hh,
-        colorGradients: hh.colorGradients.map((hh => ({
-          ...hh,
-          minColor: Bh(hh.minColor),
-          ...hh.maxColor && {
-            maxColor: Bh(hh.maxColor)
+        ...mm,
+        colorGradients: mm.colorGradients.map((mm => ({
+          ...mm,
+          minColor: Qm(mm.minColor),
+          ...mm.maxColor && {
+            maxColor: Qm(mm.maxColor)
           }
         })))
       }
     }
   },
-  8463: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => nh,
-      f: () => oh
+  8594: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Km,
+      h: () => ym
     });
-    var xh = Bh(8465),
-      Vh = Bh(19);
-    const kh = .25,
-      Oh = .85,
-      vh = .02,
-      Zh = .01;
+    var am = Qm(8598),
+      Xm = Qm(16);
+    const Om = .25,
+      nm = .85,
+      gm = .02,
+      Ym = .01;
 
-    function Rh(hh, bh, Bh, xh, Vh, kh, vh) {
+    function cm(mm, xm, Qm, am, Xm, Om, gm) {
       const {
-        waveform: Zh,
-        pitchHz: Rh,
-        attackMs: nh,
-        releaseMs: oh,
-        lowpassHz: Wh
-      } = Bh, Th = Vh + xh.durationMs / 1e3, Hh = Rh * 2 ** (xh.semitones / 12), th = hh.createOscillator();
-      th.type = Zh, th.frequency.setValueAtTime(Hh, Vh), th.frequency.exponentialRampToValueAtTime(Hh * 2 ** (xh.glideSemitones / 12), Th);
-      const fh = Vh + Math.min(nh, xh.durationMs) / 1e3,
-        Xh = hh.createGain();
-      Xh.gain.setValueAtTime(0, Vh), Xh.gain.linearRampToValueAtTime(kh, fh), Xh.gain.linearRampToValueAtTime(kh * Oh, Math.max(fh, Th - oh / 1e3)), Xh.gain.linearRampToValueAtTime(0, Th);
-      const Kh = [th];
-      if (null !== Wh) {
-        const bh = hh.createBiquadFilter();
-        bh.type = "lowpass", bh.frequency.value = Wh, Kh.push(bh)
+        waveform: Ym,
+        pitchHz: cm,
+        attackMs: Km,
+        releaseMs: ym,
+        lowpassHz: em
+      } = Qm, Fm = Xm + am.durationMs / 1e3, bm = cm * 2 ** (am.semitones / 12), Vm = mm.createOscillator();
+      Vm.type = Ym, Vm.frequency.setValueAtTime(bm, Xm), Vm.frequency.exponentialRampToValueAtTime(bm * 2 ** (am.glideSemitones / 12), Fm);
+      const Dm = Xm + Math.min(Km, am.durationMs) / 1e3,
+        um = mm.createGain();
+      um.gain.setValueAtTime(0, Xm), um.gain.linearRampToValueAtTime(Om, Dm), um.gain.linearRampToValueAtTime(Om * nm, Math.max(Dm, Fm - ym / 1e3)), um.gain.linearRampToValueAtTime(0, Fm);
+      const Pm = [Vm];
+      if (null !== em) {
+        const xm = mm.createBiquadFilter();
+        xm.type = "lowpass", xm.frequency.value = em, Pm.push(xm)
       }
-      Kh.push(Xh, bh);
-      for (let Oh = 1; Oh < Kh.length; Oh++) Kh[Oh - 1].connect(Kh[Oh]);
-      return th.onended = () => {
-        for (const hh of Kh.slice(0, -1)) hh.disconnect();
-        vh()
-      }, th.start(Vh), th.stop(Th), th
+      Pm.push(um, xm);
+      for (let nm = 1; nm < Pm.length; nm++) Pm[nm - 1].connect(Pm[nm]);
+      return Vm.onended = () => {
+        for (const mm of Pm.slice(0, -1)) mm.disconnect();
+        gm()
+      }, Vm.start(Xm), Vm.stop(Fm), Vm
     }
 
-    function nh(hh, bh, Bh, xh, Vh, Oh) {
-      if (0 === xh.length) return Oh(), () => {};
-      const nh = kh * Bh.volume * Vh,
-        oh = hh.createGain();
-      oh.connect(bh);
-      const Wh = hh.currentTime + vh,
-        Th = new Set;
-      for (const kh of xh) {
-        const bh = Rh(hh, oh, Bh, kh, Wh + kh.atMs / 1e3, nh * kh.level, (() => {
-          Th.delete(bh), 0 === Th.size && (oh.disconnect(), Oh())
+    function Km(mm, xm, Qm, am, Xm, nm) {
+      if (0 === am.length) return nm(), () => {};
+      const Km = Om * Qm.volume * Xm,
+        ym = mm.createGain();
+      ym.connect(xm);
+      const em = mm.currentTime + gm,
+        Fm = new Set;
+      for (const Om of am) {
+        const xm = cm(mm, ym, Qm, Om, em + Om.atMs / 1e3, Km * Om.level, (() => {
+          Fm.delete(xm), 0 === Fm.size && (ym.disconnect(), nm())
         }));
-        Th.add(bh)
+        Fm.add(xm)
       }
       return () => {
-        const bh = hh.currentTime;
-        oh.gain.setTargetAtTime(0, bh, Zh);
-        for (const hh of Th) try {
-          hh.stop(bh + 5 * Zh)
+        const xm = mm.currentTime;
+        ym.gain.setTargetAtTime(0, xm, Ym);
+        for (const mm of Fm) try {
+          mm.stop(xm + 5 * Ym)
         } catch {}
       }
     }
 
-    function oh(hh, bh) {
-      var Bh;
-      const kh = xh.Howler.ctx,
-        Oh = xh.Howler.masterGain;
-      if (!kh || !Oh || !Vh.d.get("soundOnFromAd")) return () => {};
-      const vh = xh.Howler;
-      return null === (Bh = vh._autoResume) || void 0 === Bh || Bh.call(vh), nh(kh, Oh, hh, bh, Vh.d.get("soundVolume"), (() => {
-        var hh;
-        null === (hh = vh._autoSuspend) || void 0 === hh || hh.call(vh)
+    function ym(mm, xm) {
+      var Qm;
+      const Om = am.Howler.ctx,
+        nm = am.Howler.masterGain;
+      if (!Om || !nm || !Xm.e.get("soundOnFromAd")) return () => {};
+      const gm = am.Howler;
+      return null === (Qm = gm._autoResume) || void 0 === Qm || Qm.call(gm), Km(Om, nm, mm, xm, Xm.e.get("soundVolume"), (() => {
+        var mm;
+        null === (mm = gm._autoSuspend) || void 0 === mm || mm.call(gm)
       }))
     }
   },
-  65981: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      closeClientGame: () => XB,
-      createDefaultClientPlugins: () => fB
+  65738: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      closeClientGame: () => nQ,
+      createDefaultClientPlugins: () => OQ
     });
-    var xh = Bh(133);
+    var am = Qm(135);
 
-    function Vh() {
-      let hh;
+    function Xm() {
+      let mm;
       return {
-        onCreate(bh) {
-          hh = bh
+        onCreate(xm) {
+          mm = xm
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(bh, Bh, Vh, kh, Oh, vh) {
-          var Zh, Rh;
-          if ("Iron Chest" !== hh.getMetaInfo(Oh).rootName) return;
-          if (!hh.hasEffect(bh, "Thief")) return;
-          const nh = hh.getBlockData(Bh, Vh, kh);
-          return hh.getPlayerDbId(bh) !== (null === nh || void 0 === nh || null === (Zh = nh.persisted) || void 0 === Zh || null === (Rh = Zh.shared) || void 0 === Rh ? void 0 : Rh.ownerDbId) ? (hh.sendMessage(bh, [{
+        onPlayerAttemptAltAction(xm, Qm, Xm, Om, nm, gm) {
+          var Ym, cm;
+          if ("Iron Chest" !== mm.getMetaInfo(nm).rootName) return;
+          if (!mm.hasEffect(xm, "Thief")) return;
+          const Km = mm.getBlockData(Qm, Xm, Om);
+          return mm.getPlayerDbId(xm) !== (null === Km || void 0 === Km || null === (Ym = Km.persisted) || void 0 === Ym || null === (cm = Ym.shared) || void 0 === cm ? void 0 : cm.ownerDbId) ? (mm.sendMessage(xm, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: xh.q.redUiText
+              color: am.s.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var kh = Bh(4609),
-      Oh = Bh(747);
-    const vh = 8.4,
-      Zh = 1e-4,
-      Rh = .15,
-      nh = .04,
-      oh = [.12, .04, .12],
-      Wh = 26,
-      Th = {
+    var Om = Qm(4797),
+      nm = Qm(729);
+    const gm = 8.4,
+      Ym = 1e-4,
+      cm = .15,
+      Km = .04,
+      ym = [.12, .04, .12],
+      em = 26,
+      Fm = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: Zh,
-        maxLifeTime: Zh,
+        minLifeTime: Ym,
+        maxLifeTime: Ym,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: kh.b.Standard
+        blendMode: Om.d.Standard
       },
-      Hh = {
+      bm = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: Wh,
+        emitRate: em,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: kh.b.Standard
+        blendMode: Om.d.Standard
       },
-      th = [0, 0, 0],
-      fh = [0, 0, 0];
+      Vm = [0, 0, 0],
+      Dm = [0, 0, 0];
 
-    function Xh(hh) {
-      const bh = new Map;
-      let Bh = null;
+    function um(mm) {
+      const xm = new Map;
+      let Qm = null;
 
-      function xh(hh) {
-        var bh, Bh;
-        null === (bh = hh.bubbles) || void 0 === bh || bh.stop(), null === (Bh = hh.fish) || void 0 === Bh || Bh.stop()
+      function am(mm) {
+        var xm, Qm;
+        null === (xm = mm.bubbles) || void 0 === xm || xm.stop(), null === (Qm = mm.fish) || void 0 === Qm || Qm.stop()
       }
 
-      function Vh(Bh) {
-        if (!Bh.readDrawnPosition(hh, fh)) {
-          for (const hh of bh.values()) {
-            var xh;
-            null === (xh = hh.bubbles) || void 0 === xh || xh.setEmitRate(0)
+      function Xm(Qm) {
+        if (!Qm.readDrawnPosition(mm, Dm)) {
+          for (const mm of xm.values()) {
+            var am;
+            null === (am = mm.bubbles) || void 0 === am || am.setEmitRate(0)
           }
           return
         }
-        const Vh = performance.now();
-        for (const [hh, Oh] of bh) {
-          var kh;
-          if (null === (kh = Oh.bubbles) || void 0 === kh || kh.setEmitRate(0), !Bh.readDrawnPosition(hh, th)) continue;
-          if (!((th[0] - fh[0]) ** 2 + (th[1] - fh[1]) ** 2 + (th[2] - fh[2]) ** 2 < 900)) continue;
-          const bh = Math.max(0, Oh.biteAt - Vh),
-            xh = Oh.approachDurationMs > 0 ? Math.min(1, 1 - bh / Oh.approachDurationMs) : 1,
-            Zh = (Oh.approachDurationMs - bh) / 1e3,
-            Xh = Oh.phase + .25 * Math.sin(1.7 * Zh + Oh.phase),
-            Kh = Math.min(Oh.approachDurationMs / 3e3 * 2.8, vh) * (1 - xh) * (1 + .15 * Math.sin(2.1 * Zh + Oh.phase)),
-            mh = Math.min(1, 4 * (1 - xh)),
-            wh = (.45 * Math.sin(4.1 * Zh + Oh.phase) + .18 * Math.sin(9.7 * Zh + 2 * Oh.phase)) * mh,
-            lh = th[0] + Math.cos(Xh) * Kh - Math.sin(Xh) * wh,
-            Ch = Math.ceil(Oh.surfaceY),
-            ih = th[2] + Math.sin(Xh) * Kh + Math.cos(Xh) * wh,
+        const Xm = performance.now();
+        for (const [mm, nm] of xm) {
+          var Om;
+          if (null === (Om = nm.bubbles) || void 0 === Om || Om.setEmitRate(0), !Qm.readDrawnPosition(mm, Vm)) continue;
+          if (!((Vm[0] - Dm[0]) ** 2 + (Vm[1] - Dm[1]) ** 2 + (Vm[2] - Dm[2]) ** 2 < 900)) continue;
+          const xm = Math.max(0, nm.biteAt - Xm),
+            am = nm.approachDurationMs > 0 ? Math.min(1, 1 - xm / nm.approachDurationMs) : 1,
+            Ym = (nm.approachDurationMs - xm) / 1e3,
+            um = nm.phase + .25 * Math.sin(1.7 * Ym + nm.phase),
+            Pm = Math.min(nm.approachDurationMs / 3e3 * 2.8, gm) * (1 - am) * (1 + .15 * Math.sin(2.1 * Ym + nm.phase)),
+            tm = Math.min(1, 4 * (1 - am)),
+            Jm = (.45 * Math.sin(4.1 * Ym + nm.phase) + .18 * Math.sin(9.7 * Ym + 2 * nm.phase)) * tm,
+            Am = Vm[0] + Math.cos(um) * Pm - Math.sin(um) * Jm,
+            Zm = Math.ceil(nm.surfaceY),
+            km = Vm[2] + Math.sin(um) * Pm + Math.cos(um) * Jm,
             {
-              fishAt: Yh,
-              bubblesAt: Qh
-            } = Oh;
-          Yh[0] = Qh[0] = lh, Yh[1] = Ch + Rh, Qh[1] = Ch + nh, Yh[2] = Qh[2] = ih, Oh.fish ??= Bh.createParticles(Th, {
-            pos: Yh
-          }), Oh.fish.moveTo(Yh), Oh.fish.emit(1), Oh.bubbles ??= Bh.createParticles(Hh, {
-            pos: Qh,
-            half: oh
-          }), Oh.bubbles.moveTo(Qh), Oh.bubbles.setEmitRate(Wh + 32 * (.5 + .5 * Math.sin(9 * Zh + Oh.phase)) ** 4 + 13 * xh)
+              fishAt: om,
+              bubblesAt: Sm
+            } = nm;
+          om[0] = Sm[0] = Am, om[1] = Zm + cm, Sm[1] = Zm + Km, om[2] = Sm[2] = km, nm.fish ??= Qm.createParticles(Fm, {
+            pos: om
+          }), nm.fish.moveTo(om), nm.fish.emit(1), nm.bubbles ??= Qm.createParticles(bm, {
+            pos: Sm,
+            half: ym
+          }), nm.bubbles.moveTo(Sm), nm.bubbles.setEmitRate(em + 32 * (.5 + .5 * Math.sin(9 * Ym + nm.phase)) ** 4 + 13 * am)
         }
       }
       return {
-        onCreate(hh) {
-          Bh = hh
+        onCreate(mm) {
+          Qm = mm
         },
         onAfterRender() {
-          Bh && Vh(Bh)
+          Qm && Xm(Qm)
         },
         onClose() {
-          for (const hh of bh.values()) xh(hh);
-          bh.clear(), Bh = null
+          for (const mm of xm.values()) am(mm);
+          xm.clear(), Qm = null
         },
-        onReceivedMessageFromServer(hh, Bh) {
-          if (hh !== Oh.C) return;
+        onReceivedMessageFromServer(mm, Qm) {
+          if (mm !== nm.s) return;
           const {
-            hookId: Vh,
-            waiting: kh
-          } = Bh;
-          if (kh) bh.has(Vh) || bh.set(Vh, {
+            hookId: Xm,
+            waiting: Om
+          } = Qm;
+          if (Om) xm.has(Xm) || xm.set(Xm, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + kh.remainingMs,
-            approachDurationMs: kh.durationMs,
-            surfaceY: kh.surfaceY,
+            biteAt: performance.now() + Om.remainingMs,
+            approachDurationMs: Om.durationMs,
+            surfaceY: Om.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const hh = bh.get(Vh);
-            hh && xh(hh), bh.delete(Vh)
+            const mm = xm.get(Xm);
+            mm && am(mm), xm.delete(Xm)
           }
         }
       }
     }
-    var Kh = Bh(8463),
-      mh = Bh(8451);
+    var Pm = Qm(8594),
+      tm = Qm(8583);
 
-    function wh(hh) {
-      let bh, Bh = null,
-        xh = null;
-      const Vh = () => {
-        var hh;
-        null === (hh = xh) || void 0 === hh || hh(), xh = null
+    function Jm(mm) {
+      let xm, Qm = null,
+        am = null;
+      const Xm = () => {
+        var mm;
+        null === (mm = am) || void 0 === mm || mm(), am = null
       };
       return {
-        onCreate(xh) {
-          bh = xh, Bh = bh.getClientOption(hh, "dialogue")
+        onCreate(am) {
+          xm = am, Qm = xm.getClientOption(mm, "dialogue")
         },
         onAfterRender() {
-          if (!bh) return;
-          const kh = bh.getClientOption(hh, "dialogue");
-          if (kh === Bh) return;
-          if (Bh = kh, Vh(), !kh || !1 === kh.animateIn) return;
+          if (!xm) return;
+          const Om = xm.getClientOption(mm, "dialogue");
+          if (Om === Qm) return;
+          if (Qm = Om, Xm(), !Om || !1 === Om.animateIn) return;
           const {
-            plan: Oh,
-            synth: vh
-          } = (0, mh.e)(kh);
-          vh && (xh = (0, Kh.f)(vh, Oh.blips))
+            plan: nm,
+            synth: gm
+          } = (0, tm.i)(Om);
+          gm && (am = (0, Pm.h)(gm, nm.blips))
         },
-        onClose: Vh
+        onClose: Xm
       }
     }
-    var lh = Bh(10404),
-      Ch = Bh(65985);
-    const ih = [
+    var Am = Qm(10562),
+      Zm = Qm(65747);
+    const km = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      Yh = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      Qh = [0, 1, 2, 0, 2, 3];
+      om = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      Sm = [0, 1, 2, 0, 2, 3];
 
-    function Lh(hh, bh, Bh) {
-      var xh;
-      let [Vh, kh, Oh] = bh;
-      if (hh.hasPackModel("Furnace")) return null;
-      const vh = ((null !== (xh = hh.getMetaInfo(Bh).rot) && void 0 !== xh ? xh : 1) - 1) * Math.PI / 2,
-        Zh = Math.PI + vh,
-        Rh = Math.cos(Zh),
-        nh = Math.sin(Zh),
-        oh = [];
-      for (const [Hh, th] of ih) oh.push(Hh * Rh, th, -Hh * nh);
-      const Wh = {
-          positions: oh,
-          indices: Qh,
-          uvs: Yh
+    function Tm(mm, xm, Qm) {
+      var am;
+      let [Xm, Om, nm] = xm;
+      if (mm.hasPackModel("Furnace")) return null;
+      const gm = ((null !== (am = mm.getMetaInfo(Qm).rot) && void 0 !== am ? am : 1) - 1) * Math.PI / 2,
+        Ym = Math.PI + gm,
+        cm = Math.cos(Ym),
+        Km = Math.sin(Ym),
+        ym = [];
+      for (const [bm, Vm] of km) ym.push(bm * cm, Vm, -bm * Km);
+      const em = {
+          positions: ym,
+          indices: Sm,
+          uvs: om
         },
-        Th = [Vh + .5 + .51 * Math.sin(vh), kh + .375, Oh + .5 + .51 * Math.cos(vh)];
-      return hh.createGameMesh(Wh, {
+        Fm = [Xm + .5 + .51 * Math.sin(gm), Om + .375, nm + .5 + .51 * Math.cos(gm)];
+      return mm.createGameMesh(em, {
         kind: "furnaceFire"
-      }, Th)
+      }, Fm)
     }
 
-    function ph(hh) {
-      return Math.floor(hh / 200) % 3
+    function rm(mm) {
+      return Math.floor(mm / 200) % 3
     }
 
-    function dh(hh, bh, Bh) {
-      hh.setGameMesh(bh, {
-        uvOffset: [0, Bh / 3]
+    function dm(mm, xm, Qm) {
+      mm.setGameMesh(xm, {
+        uvOffset: [0, Qm / 3]
       })
     }
-    const Ih = [.12, .025, .12],
-      Jh = lh.c,
-      Sh = [{
+    const sm = [.12, .025, .12],
+      Gm = Am.d,
+      fm = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: kh.b.Standard,
+          blendMode: Om.d.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: kh.b.Add,
+          blendMode: Om.d.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function ah(hh, bh) {
-      var Bh;
-      const xh = hh.getMetaInfo(bh);
-      return "Furnace" === xh.rootName ? null !== (Bh = xh.rot) && void 0 !== Bh ? Bh : 1 : null
+    function hm(mm, xm) {
+      var Qm;
+      const am = mm.getMetaInfo(xm);
+      return "Furnace" === am.rootName ? null !== (Qm = am.rot) && void 0 !== Qm ? Qm : 1 : null
     }
-    class Nh {
+    class Um {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(hh, bh) {
-        const Bh = hh.getBlockId(bh[0], bh[1], bh[2]),
-          xh = ah(hh, Bh);
-        if (null === xh) return;
-        const Vh = performance.now();
-        let kh = this.smokes.find((hh => hh.pos[0] === bh[0] && hh.pos[1] === bh[1] && hh.pos[2] === bh[2] && hh.rot === xh));
-        if (kh || (kh = {
-            pos: [bh[0], bh[1], bh[2]],
-            rot: xh,
-            endMs: Vh,
+      start(mm, xm) {
+        const Qm = mm.getBlockId(xm[0], xm[1], xm[2]),
+          am = hm(mm, Qm);
+        if (null === am) return;
+        const Xm = performance.now();
+        let Om = this.smokes.find((mm => mm.pos[0] === xm[0] && mm.pos[1] === xm[1] && mm.pos[2] === xm[2] && mm.rot === am));
+        if (Om || (Om = {
+            pos: [xm[0], xm[1], xm[2]],
+            rot: am,
+            endMs: Xm,
             lastBurstMs: -1 / 0,
-            pending: new Array(Sh.length).fill(0),
-            fire: Lh(hh, bh, Bh)
-          }, this.smokes.push(kh), null !== kh.fire && (dh(hh, kh.fire, ph(Vh)), this.shownFireFrame = -1)), kh.endMs = Vh + Jh, this.smokes.length > 4) {
-          const bh = this.smokes.reduce(((hh, bh) => bh.endMs < hh.endMs ? bh : hh));
-          gh(hh, bh), this.smokes.splice(this.smokes.indexOf(bh), 1)
+            pending: new Array(fm.length).fill(0),
+            fire: Tm(mm, xm, Qm)
+          }, this.smokes.push(Om), null !== Om.fire && (dm(mm, Om.fire, rm(Xm)), this.shownFireFrame = -1)), Om.endMs = Xm + Gm, this.smokes.length > 4) {
+          const xm = this.smokes.reduce(((mm, xm) => xm.endMs < mm.endMs ? xm : mm));
+          Nm(mm, xm), this.smokes.splice(this.smokes.indexOf(xm), 1)
         }
-        Vh - kh.lastBurstMs >= 300 && (kh.lastBurstMs = Vh, Sh.forEach(((hh, bh) => {
-          kh.pending[bh] += hh.style.count
+        Xm - Om.lastBurstMs >= 300 && (Om.lastBurstMs = Xm, fm.forEach(((mm, xm) => {
+          Om.pending[xm] += mm.style.count
         })))
       }
-      onAfterRender(hh, bh) {
+      onAfterRender(mm, xm) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const Bh = performance.now();
-        this.smokes = this.smokes.filter((bh => {
-          const [xh, Vh, kh] = bh.pos, Oh = Bh < bh.endMs && ah(hh, hh.getBlockId(xh, Vh, kh)) === bh.rot;
-          return Oh || gh(hh, bh), Oh
+        const Qm = performance.now();
+        this.smokes = this.smokes.filter((xm => {
+          const [am, Xm, Om] = xm.pos, nm = Qm < xm.endMs && hm(mm, mm.getBlockId(am, Xm, Om)) === xm.rot;
+          return nm || Nm(mm, xm), nm
         }));
-        const xh = ph(Bh);
-        if (xh !== this.shownFireFrame) {
-          this.shownFireFrame = xh;
-          for (const bh of this.smokes) null !== bh.fire && dh(hh, bh.fire, xh)
+        const am = rm(Qm);
+        if (am !== this.shownFireFrame) {
+          this.shownFireFrame = am;
+          for (const xm of this.smokes) null !== xm.fire && dm(mm, xm.fire, am)
         }
-        if (!hh.particlesEnabled()) {
-          for (const hh of this.smokes) hh.pending.fill(0);
+        if (!mm.particlesEnabled()) {
+          for (const mm of this.smokes) mm.pending.fill(0);
           return
         }
-        const Vh = Math.min(bh, 250) / 1e3;
-        for (const kh of this.smokes) {
-          const [bh, xh, Oh] = kh.pos;
-          if (0 !== hh.getBlockId(bh, xh + 1, Oh)) {
-            kh.pending.fill(0);
+        const Xm = Math.min(xm, 250) / 1e3;
+        for (const Om of this.smokes) {
+          const [xm, am, nm] = Om.pos;
+          if (0 !== mm.getBlockId(xm, am + 1, nm)) {
+            Om.pending.fill(0);
             continue
           }
-          const vh = (kh.endMs - Bh) / Jh,
-            Zh = this.centre;
-          Zh[0] = bh + .5, Zh[1] = xh + 1.275, Zh[2] = Oh + .5, Sh.forEach(((bh, Bh) => {
-            kh.pending[Bh] += bh.perSecond * vh * Vh;
-            const xh = Math.floor(kh.pending[Bh]);
-            xh > 0 && this.emit(hh, Bh, Zh, xh) && (kh.pending[Bh] -= xh)
+          const gm = (Om.endMs - Qm) / Gm,
+            Ym = this.centre;
+          Ym[0] = xm + .5, Ym[1] = am + 1.275, Ym[2] = nm + .5, fm.forEach(((xm, Qm) => {
+            Om.pending[Qm] += xm.perSecond * gm * Xm;
+            const am = Math.floor(Om.pending[Qm]);
+            am > 0 && this.emit(mm, Qm, Ym, am) && (Om.pending[Qm] -= am)
           }))
         }
       }
-      dispose(hh) {
-        for (const Bh of this.smokes) gh(hh, Bh);
+      dispose(mm) {
+        for (const Qm of this.smokes) Nm(mm, Qm);
         this.smokes = [];
-        for (const Bh of null !== (bh = this.puffers) && void 0 !== bh ? bh : []) {
-          var bh;
-          Bh.dispose()
+        for (const Qm of null !== (xm = this.puffers) && void 0 !== xm ? xm : []) {
+          var xm;
+          Qm.dispose()
         }
         this.puffers = null
       }
-      emit(hh, bh, Bh, xh) {
-        return this.puffers ??= Sh.map((hh => {
+      emit(mm, xm, Qm, am) {
+        return this.puffers ??= fm.map((mm => {
           let {
-            style: bh,
-            perSecond: Bh
-          } = hh;
-          const xh = (bh.count / .3 + Bh) * bh.life[1];
-          return new Ch.i(bh, Math.ceil(4 * xh), Ih)
-        })), this.puffers[bh].emit(hh, Bh, this.renderFrame, xh)
+            style: xm,
+            perSecond: Qm
+          } = mm;
+          const am = (xm.count / .3 + Qm) * xm.life[1];
+          return new Zm.g(xm, Math.ceil(4 * am), sm)
+        })), this.puffers[xm].emit(mm, Qm, this.renderFrame, am)
       }
     }
 
-    function gh(hh, bh) {
-      null !== bh.fire && (hh.disposeGameMesh(bh.fire), bh.fire = null)
+    function Nm(mm, xm) {
+      null !== xm.fire && (mm.disposeGameMesh(xm.fire), xm.fire = null)
     }
 
-    function Fh() {
-      let hh;
-      const bh = new Nh;
+    function wm() {
+      let mm;
+      const xm = new Um;
       return {
-        onCreate(bh) {
-          hh = bh
+        onCreate(xm) {
+          mm = xm
         },
-        onReceivedMessageFromServer(Bh, xh) {
-          Bh === Oh.G && bh.start(hh, xh)
+        onReceivedMessageFromServer(Qm, am) {
+          Qm === nm.v && xm.start(mm, am)
         },
-        onAfterRender(Bh) {
-          bh.onAfterRender(hh, Bh)
+        onAfterRender(Qm) {
+          xm.onAfterRender(mm, Qm)
         },
         onClose() {
-          bh.dispose(hh)
+          xm.dispose(mm)
         }
       }
     }
-    var sh = Bh(889),
-      qh = Bh(54817),
-      zh = Bh(39837),
-      ch = Bh(119),
-      Dh = Bh(3643),
-      jh = Bh(3685);
-    const eh = {
+    var Im = Qm(898),
+      Em = Qm(54662),
+      Bm = Qm(39816),
+      pm = Qm(123),
+      lm = Qm(3765),
+      Mm = Qm(3816);
+    const im = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,136 +695,136 @@ export const modules = {
           head_21_4: 131
         }
       },
-      Gh = ["hat", "head"];
-    class yh {
+      Wm = ["hat", "head"];
+    class jm {
       constructor() {
-        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = hh, this.pose = {
+        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = mm, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.gJ = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.uG = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(hh) {
-        var bh;
+      step(mm) {
+        var xm;
         const {
-          feet: Bh,
-          heading: xh,
-          tuning: Vh
-        } = hh, kh = Math.min(Math.max(hh.dt, 0), .1), {
-          pose: Oh,
-          gJ: vh,
-          target: Zh
+          feet: Qm,
+          heading: am,
+          tuning: Xm
+        } = mm, Om = Math.min(Math.max(mm.dt, 0), .1), {
+          pose: nm,
+          uG: gm,
+          target: Ym
         } = this;
-        if (this.started && kh > 0) {
-          const hh = Math.hypot(Bh[0] - this.lastFeet[0], Bh[1] - this.lastFeet[1], Bh[2] - this.lastFeet[2]);
-          this.speed += (hh / kh - this.speed) * Math.min(kh / .15, 1)
+        if (this.started && Om > 0) {
+          const mm = Math.hypot(Qm[0] - this.lastFeet[0], Qm[1] - this.lastFeet[1], Qm[2] - this.lastFeet[2]);
+          this.speed += (mm / Om - this.speed) * Math.min(Om / .15, 1)
         }
-        this.lastFeet[0] = Bh[0], this.lastFeet[1] = Bh[1], this.lastFeet[2] = Bh[2];
-        const Rh = this.speed > .3;
-        this.stillS = Rh ? 0 : this.stillS + kh;
-        const nh = this.stillS >= .6 && !this.tricking(Vh) ? "perched" : "flying";
-        "flying" === nh && "perched" === Oh.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += kh, this.stepTrick(Vh, "flying" === nh && Rh && this.sinceTakeOffS >= .4, kh), Oh.mode = nh, Oh.moving = Rh;
-        const oh = Math.sin(xh),
-          Wh = Math.cos(xh);
-        "perched" === nh ? (Uh(Zh, Bh, Vh.perchOffset, oh, Wh), Zh[1] += hh.headTopY - Bh[1]) : (Uh(Zh, Bh, Vh.followOffset, oh, Wh), Zh[1] += function(hh, bh) {
-          return hh.bobAmplitude * Math.sin(2 * Math.PI * hh.bobHz * bh)
-        }(Vh, hh.timeS));
+        this.lastFeet[0] = Qm[0], this.lastFeet[1] = Qm[1], this.lastFeet[2] = Qm[2];
+        const cm = this.speed > .3;
+        this.stillS = cm ? 0 : this.stillS + Om;
+        const Km = this.stillS >= .6 && !this.tricking(Xm) ? "perched" : "flying";
+        "flying" === Km && "perched" === nm.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Om, this.stepTrick(Xm, "flying" === Km && cm && this.sinceTakeOffS >= .4, Om), nm.mode = Km, nm.moving = cm;
+        const ym = Math.sin(am),
+          em = Math.cos(am);
+        "perched" === Km ? (Lm(Ym, Qm, Xm.perchOffset, ym, em), Ym[1] += mm.headTopY - Qm[1]) : (Lm(Ym, Qm, Xm.followOffset, ym, em), Ym[1] += function(mm, xm) {
+          return mm.bobAmplitude * Math.sin(2 * Math.PI * mm.bobHz * xm)
+        }(Xm, mm.timeS));
         const {
-          pos: Th
-        } = Oh, Hh = Math.hypot(Zh[0] - Th[0], Zh[1] - Th[1], Zh[2] - Th[2]);
-        if (!this.started || Hh > 8 || "perched" === nh && (this.perchLocked || Hh < .05)) this.perchLocked = this.started && "perched" === nh, Th[0] = Zh[0], Th[1] = Zh[1], Th[2] = Zh[2], vh[0] = vh[1] = vh[2] = 0;
+          pos: Fm
+        } = nm, bm = Math.hypot(Ym[0] - Fm[0], Ym[1] - Fm[1], Ym[2] - Fm[2]);
+        if (!this.started || bm > 8 || "perched" === Km && (this.perchLocked || bm < .05)) this.perchLocked = this.started && "perched" === Km, Fm[0] = Ym[0], Fm[1] = Ym[1], Fm[2] = Ym[2], gm[0] = gm[1] = gm[2] = 0;
         else {
-          const hh = Vh.followStiffness;
-          for (let bh = 0; bh < 3; bh++) vh[bh] += (hh * hh * (Zh[bh] - Th[bh]) - 2 * hh * vh[bh]) * kh, Th[bh] += vh[bh] * kh
+          const mm = Xm.followStiffness;
+          for (let xm = 0; xm < 3; xm++) gm[xm] += (mm * mm * (Ym[xm] - Fm[xm]) - 2 * mm * gm[xm]) * Om, Fm[xm] += gm[xm] * Om
         }
-        const th = xh + Vh.yawOffset;
-        var fh;
-        return this.started ? Oh.yaw += ((fh = th - Oh.yaw) - 2 * Math.PI * Math.round(fh / (2 * Math.PI))) * Math.min(8 * kh, 1) : Oh.yaw = th, this.started = !0, Oh.seated = "perched" === nh && this.perchLocked, Oh.clip = null === (bh = Vh.clips) || void 0 === bh ? void 0 : bh[this.Nx(nh, Vh)], Oh
+        const Vm = am + Xm.yawOffset;
+        var Dm;
+        return this.started ? nm.yaw += ((Dm = Vm - nm.yaw) - 2 * Math.PI * Math.round(Dm / (2 * Math.PI))) * Math.min(8 * Om, 1) : nm.yaw = Vm, this.started = !0, nm.seated = "perched" === Km && this.perchLocked, nm.clip = null === (xm = Xm.clips) || void 0 === xm ? void 0 : xm[this.Gm(Km, Xm)], nm
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(hh) {
-        return void 0 !== hh.trick && this.trickS < hh.trick.lengthS
+      tricking(mm) {
+        return void 0 !== mm.trick && this.trickS < mm.trick.lengthS
       }
-      stepTrick(hh, bh, Bh) {
-        var xh;
-        this.trickS += Bh;
+      stepTrick(mm, xm, Qm) {
+        var am;
+        this.trickS += Qm;
         const {
-          trick: Vh
-        } = hh;
-        Vh && void 0 !== (null === (xh = hh.clips) || void 0 === xh ? void 0 : xh.trick) && bh && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Vh)), this.untilTrickS -= Bh, this.untilTrickS <= 0 && !this.tricking(hh) && (this.trickS = 0, this.untilTrickS = this.trickGap(Vh)))
+          trick: Xm
+        } = mm;
+        Xm && void 0 !== (null === (am = mm.clips) || void 0 === am ? void 0 : am.trick) && xm && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Xm)), this.untilTrickS -= Qm, this.untilTrickS <= 0 && !this.tricking(mm) && (this.trickS = 0, this.untilTrickS = this.trickGap(Xm)))
       }
-      trickGap(hh) {
+      trickGap(mm) {
         let {
-          minGapS: bh,
-          maxGapS: Bh
-        } = hh;
-        return bh + (Bh - bh) * this.random()
+          minGapS: xm,
+          maxGapS: Qm
+        } = mm;
+        return xm + (Qm - xm) * this.random()
       }
-      Nx(hh, bh) {
-        return "perched" === hh ? this.perchLocked ? "perch" : "land" : this.tricking(bh) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Gm(mm, xm) {
+        return "perched" === mm ? this.perchLocked ? "perch" : "land" : this.tricking(xm) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Ph(hh, bh) {
-      let Bh = jh.d;
-      for (const xh of Gh) {
-        const Vh = hh[xh];
-        if (void 0 === Vh) continue;
-        const kh = (0, ch.c)(eh[xh], Vh);
-        void 0 !== kh && kh > Bh && !rh((0, ch.c)(Dh.c[xh], Vh), bh) && (Bh = kh)
+    function qm(mm, xm) {
+      let Qm = Mm.h;
+      for (const am of Wm) {
+        const Xm = mm[am];
+        if (void 0 === Xm) continue;
+        const Om = (0, pm.b)(im[am], Xm);
+        void 0 !== Om && Om > Qm && !zm((0, pm.b)(lm.b[am], Xm), xm) && (Qm = Om)
       }
-      return (Bh - jh.d) / 64
+      return (Qm - Mm.h) / 64
     }
 
-    function rh(hh, bh) {
-      var Bh;
-      const xh = null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.attachments) && void 0 !== Bh ? Bh : [];
-      return xh.length > 0 && xh.every((hh => {
-        var Bh, xh;
-        return null !== (Bh = null === (xh = hh.hideOnArmourPartsEquip) || void 0 === xh ? void 0 : xh.some(bh)) && void 0 !== Bh && Bh
+    function zm(mm, xm) {
+      var Qm;
+      const am = null !== (Qm = null === mm || void 0 === mm ? void 0 : mm.attachments) && void 0 !== Qm ? Qm : [];
+      return am.length > 0 && am.every((mm => {
+        var Qm, am;
+        return null !== (Qm = null === (am = mm.hideOnArmourPartsEquip) || void 0 === am ? void 0 : am.some(xm)) && void 0 !== Qm && Qm
       }))
     }
 
-    function Uh(hh, bh, Bh, xh, Vh) {
-      const [kh, Oh, vh] = Bh;
-      hh[0] = bh[0] + kh * Vh + vh * xh, hh[1] = bh[1] + Oh, hh[2] = bh[2] - kh * xh + vh * Vh
+    function Lm(mm, xm, Qm, am, Xm) {
+      const [Om, nm, gm] = Qm;
+      mm[0] = xm[0] + Om * Xm + gm * am, mm[1] = xm[1] + nm, mm[2] = xm[2] - Om * am + gm * Xm
     }
-    var Ah = Bh(55222);
-    class Mh {
-      constructor(hh, bh, Bh) {
-        this.api = hh, this.wearer = bh, this.name = Bh, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new yh, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new hb(hh, {
+    var Cm = Qm(55053);
+    class Rm {
+      constructor(mm, xm, Qm) {
+        this.api = mm, this.wearer = xm, this.name = Qm, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new jm, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new xx(mm, {
           local: !1
         })
       }
-      update(hh) {
-        var bh;
-        const Bh = (0, zh.h)(this.name);
-        if (!Bh) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === Bh.model && this.madeFrom.scale === Bh.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Bh.model, Bh.scale), this.madeFrom = Bh, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(hh.opacity), !hh.petShown) return this.trail.update(this.trailOf(Bh, hh.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const xh = this.motion.step({
-          dt: hh.dt,
-          feet: hh.feet,
-          heading: hh.heading,
-          headTopY: hh.headTopY + this.rise,
-          tuning: Bh,
-          timeS: hh.timeS
+      update(mm) {
+        var xm;
+        const Qm = (0, Bm.l)(this.name);
+        if (!Qm) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === Qm.model && this.madeFrom.scale === Qm.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Qm.model, Qm.scale), this.madeFrom = Qm, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(mm.opacity), !mm.petShown) return this.trail.update(this.trailOf(Qm, mm.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const am = this.motion.step({
+          dt: mm.dt,
+          feet: mm.feet,
+          heading: mm.heading,
+          headTopY: mm.headTopY + this.rise,
+          tuning: Qm,
+          timeS: mm.timeS
         });
-        this.model.setPose(xh.pos, xh.yaw + Math.PI), this.model.setClip(null !== (bh = xh.clip) && void 0 !== bh ? bh : null);
-        const Vh = xh.seated && hh.onDrawnHead ? Bh : null;
-        Vh !== this.perchedWith && (this.perchedWith = Vh, this.setPerch()), this.setShown(!0), this.raiseNametag(Bh.nametagRaise + this.rise), this.trail.update(this.trailOf(Bh, hh.opacity), "flying" === xh.mode && xh.moving ? xh.pos : null, xh.yaw)
+        this.model.setPose(am.pos, am.yaw + Math.PI), this.model.setClip(null !== (xm = am.clip) && void 0 !== xm ? xm : null);
+        const Xm = am.seated && mm.onDrawnHead ? Qm : null;
+        Xm !== this.perchedWith && (this.perchedWith = Xm, this.setPerch()), this.setShown(!0), this.raiseNametag(Qm.nametagRaise + this.rise), this.trail.update(this.trailOf(Qm, mm.opacity), "flying" === am.mode && am.moving ? am.pos : null, am.yaw)
       }
-      allowTrail(hh) {
-        this.trailAllowed = hh
+      allowTrail(mm) {
+        this.trailAllowed = mm
       }
-      wearOver(hh) {
-        hh !== this.rise && (this.rise = hh, this.setPerch())
+      wearOver(mm) {
+        mm !== this.rise && (this.rise = mm, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -832,115 +832,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(hh, bh) {
-        return this.trailAllowed && hh.trail ? uh(hh.trail, bh) : null
+      trailOf(mm, xm) {
+        return this.trailAllowed && mm.trail ? mx(mm.trail, xm) : null
       }
-      raiseNametag(hh) {
-        hh !== this.raised && (this.raised = hh, this.api.setNametagOffset(this.wearer, hh))
+      raiseNametag(mm) {
+        mm !== this.raised && (this.raised = mm, this.api.setNametagOffset(this.wearer, mm))
       }
       freeModel() {
-        var hh;
-        null === (hh = this.model) || void 0 === hh || hh.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var mm;
+        null === (mm = this.model) || void 0 === mm || mm.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var hh;
-        const bh = this.perchedWith;
-        var Bh;
-        if (!bh) return void(null === (Bh = this.model) || void 0 === Bh || Bh.setPerch(null));
-        const [xh, Vh, kh] = bh.perchOffset;
-        null === (hh = this.model) || void 0 === hh || hh.setPerch({
-          Lx: this.wearer,
-          offset: [xh, Vh + this.rise, kh],
-          yaw: bh.yawOffset
+        var mm;
+        const xm = this.perchedWith;
+        var Qm;
+        if (!xm) return void(null === (Qm = this.model) || void 0 === Qm || Qm.setPerch(null));
+        const [am, Xm, Om] = xm.perchOffset;
+        null === (mm = this.model) || void 0 === mm || mm.setPerch({
+          Tm: this.wearer,
+          offset: [am, Xm + this.rise, Om],
+          yaw: xm.yawOffset
         })
       }
-      setShown(hh) {
-        this.model && hh !== this.shown && (this.shown = hh, this.model.setVisible(hh))
+      setShown(mm) {
+        this.model && mm !== this.shown && (this.shown = mm, this.model.setVisible(mm))
       }
     }
-    const Eh = new WeakMap;
+    const Hm = new WeakMap;
 
-    function uh(hh, bh) {
-      if (bh >= 1) return hh;
-      let Bh = Eh.get(hh);
-      Bh || (Bh = new Map, Eh.set(hh, Bh));
-      let xh = Bh.get(bh);
-      return xh || (xh = {
-        particles: (0, Ah.h)(hh.particles, bh),
-        offset: hh.offset
-      }, Bh.set(bh, xh)), xh
+    function mx(mm, xm) {
+      if (xm >= 1) return mm;
+      let Qm = Hm.get(mm);
+      Qm || (Qm = new Map, Hm.set(mm, Qm));
+      let am = Qm.get(xm);
+      return am || (am = {
+        particles: (0, Cm.g)(mm.particles, xm),
+        offset: mm.offset
+      }, Qm.set(xm, am)), am
     }
-    class hb {
-      constructor(hh, bh) {
-        this.api = hh, this.opts = bh, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class xx {
+      constructor(mm, xm) {
+        this.api = mm, this.opts = xm, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(hh, bh, Bh) {
-        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== bh;
-        if (hh !== this.madeFrom && this.stop(), !hh) return;
-        const Vh = xh && null !== bh;
-        if (bh) {
+      update(mm, xm, Qm) {
+        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== xm;
+        if (mm !== this.madeFrom && this.stop(), !mm) return;
+        const Xm = am && null !== xm;
+        if (xm) {
           const {
-            centre: xh
+            centre: am
           } = this;
-          if (Uh(xh, bh, hh.offset, Math.sin(Bh), Math.cos(Bh)), this.particles) this.particles.moveTo(xh, this.half);
-          else if (Vh) {
-            const bh = (0, Ah.e)(hh);
-            this.half = bh.half, this.particles = this.api.createParticles({
-              ...bh.opts,
+          if (Lm(am, xm, mm.offset, Math.sin(Qm), Math.cos(Qm)), this.particles) this.particles.moveTo(am, this.half);
+          else if (Xm) {
+            const xm = (0, Cm.d)(mm);
+            this.half = xm.half, this.particles = this.api.createParticles({
+              ...xm.opts,
               isLocal: this.opts.local
             }, {
-              pos: xh,
-              half: bh.half
-            }), this.madeFrom = hh, this.emitting = !0
+              pos: am,
+              half: xm.half
+            }), this.madeFrom = mm, this.emitting = !0
           }
         }
-        this.particles && Vh !== this.emitting && (this.emitting = Vh, this.particles.setEmitRate(Vh ? hh.particles.emitRate : 0))
+        this.particles && Xm !== this.emitting && (this.emitting = Xm, this.particles.setEmitRate(Xm ? mm.particles.emitRate : 0))
       }
       stop() {
-        var hh;
-        null === (hh = this.particles) || void 0 === hh || hh.stop(), this.particles = null, this.madeFrom = null
+        var mm;
+        null === (mm = this.particles) || void 0 === mm || mm.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class bb {
-      constructor(hh, bh) {
-        this.name = bh, this.particles = void 0, this.particles = new hb(hh, {
+    class Qx {
+      constructor(mm, xm) {
+        this.name = xm, this.particles = void 0, this.particles = new xx(mm, {
           local: !0
         })
       }
-      update(hh) {
-        const bh = (0, zh.g)(this.name),
-          Bh = null !== bh && hh.auraShown;
-        this.particles.update(bh && uh(bh, hh.opacity), hh.placed ? hh.feet : null, hh.heading, Bh)
+      update(mm) {
+        const xm = (0, Bm.i)(this.name),
+          Qm = null !== xm && mm.auraShown;
+        this.particles.update(xm && mx(xm, mm.opacity), mm.placed ? mm.feet : null, mm.heading, Qm)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Bb = .25,
-      xb = 48,
-      Vb = 4,
-      kb = 24,
-      Ob = 12,
-      vb = 12,
-      Zb = .6,
-      Rb = 1 / sh.l.playerEyeToHeightRatio;
+    const ax = .25,
+      Xx = 48,
+      Ox = 4,
+      nx = 24,
+      gx = 12,
+      Yx = 12,
+      vx = .6,
+      cx = 1 / Im.g.playerEyeToHeightRatio;
 
-    function nb(hh, bh, Bh) {
-      const xh = hh.filter((hh => hh[bh] <= xb));
-      return xh.sort(((hh, Bh) => hh[bh] - Bh[bh])), new Set(xh.slice(0, Bh).map((hh => hh.id)))
+    function Kx(mm, xm, Qm) {
+      const am = mm.filter((mm => mm[xm] <= Xx));
+      return am.sort(((mm, Qm) => mm[xm] - Qm[xm])), new Set(am.slice(0, Qm).map((mm => mm.id)))
     }
 
-    function ob() {
-      let hh;
-      const bh = new Map;
-      let Bh = 0,
-        xh = 0;
-      const Vh = [0, 0, 0],
-        kh = (0, qh.f)();
-      let Oh = !1,
-        vh = 0;
-      const Zh = {
-        feet: Vh,
+    function yx() {
+      let mm;
+      const xm = new Map;
+      let Qm = 0,
+        am = 0;
+      const Xm = [0, 0, 0],
+        Om = (0, Em.f)();
+      let nm = !1,
+        gm = 0;
+      const Ym = {
+        feet: Xm,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -952,709 +952,576 @@ export const modules = {
         timeS: 0
       };
 
-      function Rh(hh) {
-        var bh, Bh;
-        null === (bh = hh.pet) || void 0 === bh || bh.dispose(), null === (Bh = hh.aura) || void 0 === Bh || Bh.stop()
+      function cm(mm) {
+        var xm, Qm;
+        null === (xm = mm.pet) || void 0 === xm || xm.dispose(), null === (Qm = mm.aura) || void 0 === Qm || Qm.stop()
       }
 
-      function nh(bh, Bh) {
-        var xh, kh;
+      function Km(xm, Qm) {
+        var am, Om;
         const {
-          id: Oh
-        } = bh, Rh = hh.readDrawnPosition(Oh, Vh) ? hh.getDrawnHeading(Oh) : null, nh = null === Rh ? null : hh.getDrawnEyeHeight(Oh);
-        Zh.placed = null !== Rh && null !== nh, Zh.petShown = !1, Zh.auraShown = !1;
-        let oh = !1;
-        if (null !== Rh && null !== nh) {
-          const xh = Bh.cameraPosition;
-          Zh.heading = Rh, Zh.headTopY = Vh[1] + nh * Rb;
-          const kh = hh.isAlive(Oh);
-          if (oh = kh && hh.isLocalPlayer(Oh) && Math.hypot(xh[0] - Vh[0], xh[1] - Vh[1] - nh, xh[2] - Vh[2]) < Zb, Zh.onDrawnHead = !oh, oh) Zh.heading = Bh.cameraHeading, Zh.petShown = null !== bh.pet && hh.showOwnInFirstPerson(bh.pet.name), Zh.auraShown = null !== bh.aura && hh.showOwnInFirstPerson(bh.aura.name);
+          id: nm
+        } = xm, cm = mm.readDrawnPosition(nm, Xm) ? mm.getDrawnHeading(nm) : null, Km = null === cm ? null : mm.getDrawnEyeHeight(nm);
+        Ym.placed = null !== cm && null !== Km, Ym.petShown = !1, Ym.auraShown = !1;
+        let ym = !1;
+        if (null !== cm && null !== Km) {
+          const am = Qm.cameraPosition;
+          Ym.heading = cm, Ym.headTopY = Xm[1] + Km * cx;
+          const Om = mm.isAlive(nm);
+          if (ym = Om && mm.isLocalPlayer(nm) && Math.hypot(am[0] - Xm[0], am[1] - Xm[1] - Km, am[2] - Xm[2]) < vx, Ym.onDrawnHead = !ym, ym) Ym.heading = Qm.cameraHeading, Ym.petShown = null !== xm.pet && mm.showOwnInFirstPerson(xm.pet.name), Ym.auraShown = null !== xm.aura && mm.showOwnInFirstPerson(xm.aura.name);
           else {
-            const Bh = kh && hh.isEntityDrawn(Oh);
-            Zh.petShown = Bh, Zh.auraShown = Bh, Bh && (bh.opacity = hh.getServerOpacity(Oh))
+            const Qm = Om && mm.isEntityDrawn(nm);
+            Ym.petShown = Qm, Ym.auraShown = Qm, Qm && (xm.opacity = mm.getServerOpacity(nm))
           }
         }
-        Zh.opacity = oh ? 1 : bh.opacity, null === (xh = bh.pet) || void 0 === xh || xh.update(Zh), null === (kh = bh.aura) || void 0 === kh || kh.update(Zh), vh += (bh.pet && Zh.petShown ? 1 : 0) + (bh.aura && Zh.auraShown ? 1 : 0)
+        Ym.opacity = ym ? 1 : xm.opacity, null === (am = xm.pet) || void 0 === am || am.update(Ym), null === (Om = xm.aura) || void 0 === Om || Om.update(Ym), gm += (xm.pet && Ym.petShown ? 1 : 0) + (xm.aura && Ym.auraShown ? 1 : 0)
       }
       return {
-        onCreate(bh) {
-          hh = bh
+        onCreate(xm) {
+          mm = xm
         },
-        onAfterRender(oh, Wh) {
-          const Th = oh / 1e3;
-          xh += Th, Bh -= Th, Bh <= 0 && (Bh = Bb, function(Bh) {
-            const xh = [];
-            (0, qh.c)(kh);
-            for (const Oh of hh.getPlayerIds()) {
-              const vh = hh.getPlayerCosmetics(Oh);
-              if (!vh || !hh.readDrawnPosition(Oh, Vh)) continue;
-              const Zh = (0, zh.e)(vh, "pet"),
-                Rh = (0, zh.e)(vh, "aura"),
-                nh = Math.hypot(Vh[0] - Bh[0], Vh[1] - Bh[1], Vh[2] - Bh[2]);
-              if (nh <= xb && hh.isAlive(Oh) && (hh.isLocalPlayer(Oh) || hh.isEntityDrawn(Oh)) && (0, qh.n)(kh, vh, null !== Rh, null !== Zh), null === Zh && null === Rh) continue;
-              const oh = bh.get(Oh);
-              xh.push({
-                id: Oh,
-                pet: Zh,
-                aura: Rh,
-                rise: null === Zh ? 0 : Ph(vh, (bh => hh.isArmourPartWorn(Oh, bh))),
-                petDist: null === Zh ? 1 / 0 : nh - (null !== oh && void 0 !== oh && oh.pet ? Vb : 0),
-                auraDist: null === Rh ? 1 / 0 : nh - (null !== oh && void 0 !== oh && oh.aura ? Vb : 0)
+        onAfterRender(ym, em) {
+          const Fm = ym / 1e3;
+          am += Fm, Qm -= Fm, Qm <= 0 && (Qm = ax, function(Qm) {
+            const am = [];
+            (0, Em.e)(Om);
+            for (const nm of mm.getPlayerIds()) {
+              const gm = mm.getPlayerCosmetics(nm);
+              if (!gm || !mm.readDrawnPosition(nm, Xm)) continue;
+              const Ym = (0, Bm.e)(gm, "pet"),
+                cm = (0, Bm.e)(gm, "aura"),
+                Km = Math.hypot(Xm[0] - Qm[0], Xm[1] - Qm[1], Xm[2] - Qm[2]);
+              if (Km <= Xx && mm.isAlive(nm) && (mm.isLocalPlayer(nm) || mm.isEntityDrawn(nm)) && (0, Em.m)(Om, gm, null !== cm, null !== Ym), null === Ym && null === cm) continue;
+              const ym = xm.get(nm);
+              am.push({
+                id: nm,
+                pet: Ym,
+                aura: cm,
+                rise: null === Ym ? 0 : qm(gm, (xm => mm.isArmourPartWorn(nm, xm))),
+                petDist: null === Ym ? 1 / 0 : Km - (null !== ym && void 0 !== ym && ym.pet ? Ox : 0),
+                auraDist: null === cm ? 1 / 0 : Km - (null !== ym && void 0 !== ym && ym.aura ? Ox : 0)
               })
             }
-            const vh = nb(xh, "petDist", kb),
-              Zh = hh.particlesEnabled(),
-              nh = Zh ? nb(xh, "auraDist", Ob) : new Set,
-              oh = Zh ? nb(xh.filter((hh => {
-                var bh;
-                return null !== hh.pet && vh.has(hh.id) && void 0 !== (null === (bh = (0, zh.h)(hh.pet)) || void 0 === bh ? void 0 : bh.trail)
-              })), "petDist", vb) : new Set,
-              Wh = new Set;
+            const gm = Kx(am, "petDist", nx),
+              Ym = mm.particlesEnabled(),
+              Km = Ym ? Kx(am, "auraDist", gx) : new Set,
+              ym = Ym ? Kx(am.filter((mm => {
+                var xm;
+                return null !== mm.pet && gm.has(mm.id) && void 0 !== (null === (xm = (0, Bm.l)(mm.pet)) || void 0 === xm ? void 0 : xm.trail)
+              })), "petDist", Yx) : new Set,
+              em = new Set;
             for (const {
-                id: Vh,
-                pet: kh,
-                aura: Oh,
-                rise: Rh
+                id: Xm,
+                pet: Om,
+                aura: nm,
+                rise: cm
               }
-              of xh) {
-              var Th, Hh, th, fh, Xh;
-              const Bh = null !== (Th = bh.get(Vh)) && void 0 !== Th ? Th : {
-                  id: Vh,
+              of am) {
+              var Fm, bm, Vm, Dm, um;
+              const Qm = null !== (Fm = xm.get(Xm)) && void 0 !== Fm ? Fm : {
+                  id: Xm,
                   pet: null,
                   aura: null,
                   opacity: 1
                 },
-                xh = vh.has(Vh) ? kh : null,
-                Zh = nh.has(Vh) ? Oh : null;
-              var Kh, mh, wh;
-              (null === (Hh = Bh.pet) || void 0 === Hh ? void 0 : Hh.name) !== xh ? (null === (Kh = Bh.pet) || void 0 === Kh || Kh.dispose(), Bh.pet = null === xh ? null : new Mh(hh, Vh, xh)) : null === (mh = Bh.pet) || void 0 === mh || mh.refreshNametag(), null === (th = Bh.pet) || void 0 === th || th.wearOver(Rh), null === (fh = Bh.pet) || void 0 === fh || fh.allowTrail(oh.has(Vh)), (null === (Xh = Bh.aura) || void 0 === Xh ? void 0 : Xh.name) !== Zh && (null === (wh = Bh.aura) || void 0 === wh || wh.stop(), Bh.aura = null === Zh ? null : new bb(hh, Zh)), (Bh.pet || Bh.aura) && (bh.set(Vh, Bh), Wh.add(Vh))
+                am = gm.has(Xm) ? Om : null,
+                Ym = Km.has(Xm) ? nm : null;
+              var Pm, tm, Jm;
+              (null === (bm = Qm.pet) || void 0 === bm ? void 0 : bm.name) !== am ? (null === (Pm = Qm.pet) || void 0 === Pm || Pm.dispose(), Qm.pet = null === am ? null : new Rm(mm, Xm, am)) : null === (tm = Qm.pet) || void 0 === tm || tm.refreshNametag(), null === (Vm = Qm.pet) || void 0 === Vm || Vm.wearOver(cm), null === (Dm = Qm.pet) || void 0 === Dm || Dm.allowTrail(ym.has(Xm)), (null === (um = Qm.aura) || void 0 === um ? void 0 : um.name) !== Ym && (null === (Jm = Qm.aura) || void 0 === Jm || Jm.stop(), Qm.aura = null === Ym ? null : new Qx(mm, Ym)), (Qm.pet || Qm.aura) && (xm.set(Xm, Qm), em.add(Xm))
             }
-            for (const [hh, Vh] of bh) Wh.has(hh) || (Rh(Vh), bh.delete(hh));
-            Oh = !0
-          }(Wh.cameraPosition)), Zh.dt = Th, Zh.timeS = xh, vh = 0;
-          for (const hh of bh.values()) nh(hh, Wh);
-          Oh && (Oh = !1, (0, qh.j)(kh, vh))
+            for (const [mm, Xm] of xm) em.has(mm) || (cm(Xm), xm.delete(mm));
+            nm = !0
+          }(em.cameraPosition)), Ym.dt = Fm, Ym.timeS = am, gm = 0;
+          for (const mm of xm.values()) Km(mm, em);
+          nm && (nm = !1, (0, Em.j)(Om, gm))
         },
         onClose() {
-          for (const hh of bh.values()) Rh(hh);
-          bh.clear()
+          for (const mm of xm.values()) cm(mm);
+          xm.clear()
         }
       }
     }
-    var Wb = Bh(13471),
-      Tb = Bh(10287),
-      Hb = Bh(65987),
-      tb = Bh(10384),
-      fb = Bh(1736),
-      Xb = Bh(2613),
-      Kb = Bh(19),
-      mb = Bh(2678),
-      wb = Bh(1851),
-      lb = Bh(42832),
-      Cb = Bh(2610),
-      ib = Bh(1710),
-      Yb = Bh(23),
-      Qb = Bh(34);
-    const Lb = 10,
-      pb = "glassJoinCount",
-      db = "glassCrouchTipSeen",
-      Ib = 5e3,
-      Jb = 2e3,
-      Sb = 3,
-      ab = 3e5;
-    let Nb = !1,
-      gb = null,
-      Fb = !1,
-      sb = 0;
+    var ex = Qm(13504),
+      Fx = Qm(10442),
+      bx = Qm(65755),
+      Vx = Qm(10542),
+      Dx = Qm(1567),
+      ux = Qm(2670),
+      Px = Qm(16),
+      tx = Qm(2724),
+      Jx = Qm(1851),
+      Ax = Qm(42761),
+      Zx = Qm(2662),
+      kx = Qm(1700),
+      ox = Qm(23),
+      Sx = Qm(32);
+    const Tx = 10,
+      rx = "glassJoinCount",
+      dx = "glassCrouchTipSeen",
+      sx = 5e3,
+      Gx = 2e3,
+      fx = 3,
+      hx = 3e5;
+    let Ux = !1,
+      Nx = null,
+      wx = !1,
+      Ix = 0;
 
-    function qb() {
-      return Nb || !0 !== Qb.e.getItem(db) || (Nb = !0), Nb
+    function Ex() {
+      return Ux || !0 !== Sx.f.getItem(dx) || (Ux = !0), Ux
     }
 
-    function zb() {
-      Nb = !0, Qb.e.setItem(db, !0)
+    function Bx() {
+      Ux = !0, Sx.f.setItem(dx, !0)
     }
 
-    function cb(hh) {
-      qb() || ("separate" !== hh ? (gb ??= Number(Qb.e.getItem(pb)) || 0, gb < Lb && (gb++, Qb.e.setItem(pb, gb)), gb < Lb || Fb || !1 === mb.c.values.canCrouch || Db() || (Fb = !0, (0, ib.p)(fb.y, {
-        maxAgeMs: ab
-      }).then((hh => {
-        !0 !== hh || qb() || Db() ? Fb = !1 : function() {
+    function px(mm) {
+      Ex() || ("separate" !== mm ? (Nx ??= Number(Sx.f.getItem(rx)) || 0, Nx < Tx && (Nx++, Sx.f.setItem(rx, Nx)), Nx < Tx || wx || !1 === tx.d.values.canCrouch || lx() || (wx = !0, (0, kx.o)(Dx.D, {
+        maxAgeMs: hx
+      }).then((mm => {
+        !0 !== mm || Ex() || lx() ? wx = !1 : function() {
           if (function() {
-              if (Kb.d.get("isTouchScreen")) return Yb.i.OW("showBottomMessage", {
+              if (Px.e.get("isTouchScreen")) return ox.k.LK("showBottomMessage", {
                 message: [{
                   translationKey: "glassTip:crouchTouch"
                 }],
-                timeoutLength: Ib,
+                timeoutLength: sx,
                 type: "Warning",
                 raised: !0
-              }), (0, lb.e)(Ib), !0;
-              const hh = function() {
-                var hh;
-                if ((0, wb.i)()) return "";
-                const bh = null === (hh = Cb.A.crouch) || void 0 === hh ? void 0 : hh.find((hh => !(0, Xb.e)(hh) && "ControlLeft" !== hh && "ControlRight" !== hh));
-                return (0, Cb.n)(null !== bh && void 0 !== bh ? bh : (0, Cb.r)("crouch"))
+              }), (0, Ax.c)(sx), !0;
+              const mm = function() {
+                var mm;
+                if ((0, Jx.k)()) return "";
+                const xm = null === (mm = Zx.t.crouch) || void 0 === mm ? void 0 : mm.find((mm => !(0, ux.h)(mm) && "ControlLeft" !== mm && "ControlRight" !== mm));
+                return (0, Zx.k)(null !== xm && void 0 !== xm ? xm : (0, Zx.m)("crouch"))
               }();
-              return Yb.i.OW("showBottomMessage", {
-                message: [hh ? {
+              return ox.k.LK("showBottomMessage", {
+                message: [mm ? {
                   translationKey: "glassTip:crouchKey",
                   params: {
-                    key: hh
+                    key: mm
                   }
                 } : {
                   translationKey: "glassTip:crouch"
                 }],
-                timeoutLength: Ib,
+                timeoutLength: sx,
                 type: "Warning"
               }), !1
             }()) {
-            const hh = (0, Yb.m)("showBottomMessage", (() => {
-                clearTimeout(bh), hh(), (0, lb.e)(0)
+            const mm = (0, ox.n)("showBottomMessage", (() => {
+                clearTimeout(xm), mm(), (0, Ax.c)(0)
               })),
-              bh = setTimeout(hh, Ib)
+              xm = setTimeout(mm, sx)
           }
-          const hh = (0, Yb.m)("showBottomMessage", (() => {
-              clearTimeout(bh), hh(), sb++, sb >= Sb && zb(), Fb = !1
+          const mm = (0, ox.n)("showBottomMessage", (() => {
+              clearTimeout(xm), mm(), Ix++, Ix >= fx && Bx(), wx = !1
             })),
-            bh = setTimeout((() => {
-              hh(), Db() || zb(), Fb = !1
-            }), Jb)
+            xm = setTimeout((() => {
+              mm(), lx() || Bx(), wx = !1
+            }), Gx)
         }()
-      })))) : zb())
+      })))) : Bx())
     }
 
-    function Db() {
-      return Kb.d.get("isUiHiddenByCamera") || Kb.d.get("isUiHiddenByPostMatch")
+    function lx() {
+      return Px.e.get("isUiHiddenByCamera") || Px.e.get("isUiHiddenByPostMatch")
     }
 
-    function jb(hh) {
-      let bh;
+    function Mx(mm) {
+      let xm;
       return {
-        onCreate(hh) {
-          bh = hh
+        onCreate(mm) {
+          xm = mm
         },
-        onPlayerChangeBlock(Bh, xh, Vh, kh, Oh, vh) {
-          if (Bh !== hh || !(vh in Tb.l)) return;
-          const Zh = (0, Tb.o)(vh);
-          if (void 0 === (0, Hb.u)(Zh) || 0 !== (0, Hb.l)(Zh)) return;
-          const Rh = (0, Hb.g)(Zh),
-            nh = (0, Hb.k)(Zh);
-          if (0 === (Rh & nh)) return void cb("separate");
-          tb.g.some(((hh, Bh) => {
-            let [Oh, vh, oh] = hh;
-            const Wh = bh.getBlockId(xh + Oh, Vh + vh, kh + oh);
-            return 0 !== (Rh & nh & 1 << Bh) && (0, Hb.y)(Zh, Wh) && 0 !== ((0, Hb.g)(Wh) & 1 << (0, tb.o)(Bh))
-          })) && cb("joined")
+        onPlayerChangeBlock(Qm, am, Xm, Om, nm, gm) {
+          if (Qm !== mm || !(gm in Fx.k)) return;
+          const Ym = (0, Fx.l)(gm);
+          if (void 0 === (0, bx.u)(Ym) || 0 !== (0, bx.h)(Ym)) return;
+          const cm = (0, bx.c)(Ym),
+            Km = (0, bx.g)(Ym);
+          if (0 === (cm & Km)) return void px("separate");
+          Vx.h.some(((mm, Qm) => {
+            let [nm, gm, ym] = mm;
+            const em = xm.getBlockId(am + nm, Xm + gm, Om + ym);
+            return 0 !== (cm & Km & 1 << Qm) && (0, bx.y)(Ym, em) && 0 !== ((0, bx.c)(em) & 1 << (0, Vx.l)(Qm))
+          })) && px("joined")
         }
       }
     }
-    const eb = "skyblockLoot",
-      Gb = "autoPickupClick";
-    var yb = Bh(2218);
-
-    function Pb(hh, bh) {
-      return [{
-        timeFraction: 0,
-        minColor: [255 * hh[0], 255 * hh[1], 255 * hh[2], 1],
-        maxColor: [255 * bh[0], 255 * bh[1], 255 * bh[2], 1]
-      }, {
-        timeFraction: 1,
-        minColor: [0, 0, 0, 1]
-      }]
-    }
-    const rb = [0, 0, 0],
-      Ub = {
-        texture: "glint",
-        mipmaps: !1,
-        capacity: 24,
-        minLifeTime: .18,
-        maxLifeTime: .35,
-        minSize: .07,
-        maxSize: .14,
-        minEmitPower: 0,
-        maxEmitPower: 0,
-        emitRate: 12,
-        dir1: rb,
-        dir2: rb,
-        blendMode: kh.b.OneOne
-      },
-      Ab = {
-        ...Ub,
-        colorGradients: Pb([1, .88, .38], [1, .65, .15])
-      },
-      Mb = {
-        ...Ub,
-        colorGradients: Pb([.55, .95, 1], [.9, 1, 1])
-      },
-      Eb = [.5, .5, .5],
-      ub = {
-        texture: "glint",
-        mipmaps: !1,
-        capacity: 24,
-        minLifeTime: .2,
-        maxLifeTime: .4,
-        minSize: .12,
-        maxSize: .22,
-        minEmitPower: .5,
-        maxEmitPower: 1.5,
-        emitRate: 0,
-        colorGradients: Pb([1, .12, .12], [1, .35, .2]),
-        blendMode: kh.b.OneOne
-      };
-    class hB {
-      constructor() {
-        this.drops = new Map
-      }
-      QW(hh, bh) {
-        if ("overflowFlash" === bh.kind) {
-          const [Bh, xh, Vh] = bh.position, kh = hh.createParticles(ub, {
-            pos: [Bh, xh, Vh],
-            half: Eb
-          });
-          return kh.emit(18), void kh.stop()
-        }
-        this.drops.has(bh.itemId) || this.drops.set(bh.itemId, {
-          owner: bh.owner,
-          cosmetic: bh.cosmetic,
-          pickupDelayCleared: !1,
-          seen: !1,
-          markedAt: performance.now(),
-          lastMovingAt: 0,
-          lastPosition: [0, 0, 0],
-          particles: null
-        })
-      }
-      pW(hh) {
-        if (0 === this.drops.size) return;
-        const bh = performance.now(),
-          Bh = hh.getCameraPosition();
-        let xh = 0;
-        for (const kh of this.drops.values()) null !== kh.particles && xh++;
-        for (const [kh, Oh] of this.drops) {
-          const vh = hh.getPositionView(kh);
-          if (null === vh) {
-            var Vh;
-            if (Oh.seen || bh - Oh.markedAt > 5e3) null !== Oh.particles && xh--, null === (Vh = Oh.particles) || void 0 === Vh || Vh.stop(), this.drops.delete(kh);
-            continue
-          }
-          Oh.cosmetic || !hh.isLocalPlayer(Oh.owner) || Oh.pickupDelayCleared || (hh.clearPickupDelay(kh), Oh.pickupDelayCleared = !0);
-          const Zh = Oh.lastPosition,
-            Rh = Oh.seen && (vh[0] - Zh[0]) ** 2 + (vh[1] - Zh[1]) ** 2 + (vh[2] - Zh[2]) ** 2 > 4e-4,
-            nh = (vh[0] - Bh[0]) ** 2 + (vh[1] - Bh[1]) ** 2 + (vh[2] - Bh[2]) ** 2 < 2025;
-          Oh.seen = !0, Zh[0] = vh[0], Zh[1] = vh[1], Zh[2] = vh[2], Rh && (Oh.lastMovingAt = bh), null !== Oh.particles && (!nh || bh - Oh.lastMovingAt > 500) && (Oh.particles.stop(), Oh.particles = null, xh--), Rh && nh && null === Oh.particles && xh < 32 && (Oh.particles = hh.createParticles(Oh.cosmetic ? Mb : Ab, {
-            pos: vh
-          }), xh++), null !== Oh.particles && (Oh.particles.moveTo(vh), Oh.particles.setEmitRate(Rh ? 12 : 0)), !Rh && null === Oh.particles && bh - Math.max(Oh.lastMovingAt, Oh.markedAt) > 2e3 && this.drops.delete(kh)
-        }
-      }
-      dispose() {
-        for (const bh of this.drops.values()) {
-          var hh;
-          null === (hh = bh.particles) || void 0 === hh || hh.stop()
-        }
-        this.drops.clear()
-      }
-    }
-    const bB = new Set;
-
-    function BB() {
-      let hh;
-      const bh = new hB;
-      return {
-        onCreate(bh) {
-          hh = bh
-        },
-        onReceivedMessageFromServer(Bh, xh) {
-          if (Bh === eb) bh.QW(hh, xh);
-          else if (Bh === Gb) {
-            const hh = xh,
-              bh = `${hh.id}|${hh.value}`;
-            bB.has(bh) || (bB.add(bh), (0, yb.h)({
-              id: hh.id,
-              value: hh.value
-            }))
-          }
-        },
-        pW() {
-          bh.pW(hh)
-        },
-        onClose() {
-          bh.dispose()
-        }
-      }
-    }
-    var xB = Bh(65989),
-      VB = Bh(43039);
-    const kB = "worldBuilderSelection";
-    var OB = Bh(65999),
-      vB = Bh(66008);
-    const ZB = .06,
-      RB = .02,
-      nB = {
+    var ix = Qm(65763),
+      Wx = Qm(65767),
+      jx = Qm(42992);
+    const qx = "worldBuilderSelection";
+    var zx = Qm(65780),
+      Lx = Qm(65784);
+    const Cx = .06,
+      Rx = .02,
+      Hx = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      oB = {
+      mQ = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      WB = (OB.l + RB) / OB.l,
-      TB = (0, OB.e)().map((hh => {
-        let [bh, Bh, xh, Vh, kh, Oh] = hh;
-        return [bh * WB, Bh * WB, xh * WB, Vh * WB, kh * WB, Oh * WB]
+      xQ = (zx.i + Rx) / zx.i,
+      QQ = (0, zx.c)().map((mm => {
+        let [xm, Qm, am, Xm, Om, nm] = mm;
+        return [xm * xQ, Qm * xQ, am * xQ, Xm * xQ, Om * xQ, nm * xQ]
       })),
-      HB = [{
+      aQ = [{
         rgb: [1, .45, .35],
-        alpha: OB.p
+        alpha: zx.m
       }, {
         rgb: [.35, .65, 1],
-        alpha: OB.p
+        alpha: zx.m
       }];
 
-    function tB() {
-      let hh, bh = [];
-      const Bh = [null, null];
+    function XQ() {
+      let mm, xm = [];
+      const Qm = [null, null];
 
-      function Vh(bh, xh) {
-        const Vh = Bh[bh];
-        null !== Vh ? hh.setGameMesh(Vh, xh ? {
-          anchor: xh,
+      function Xm(xm, am) {
+        const Xm = Qm[xm];
+        null !== Xm ? mm.setGameMesh(Xm, am ? {
+          anchor: am,
           visible: !0
         } : {
           visible: !1
-        }) : xh && (Bh[bh] = (0, vB.p)(hh, TB, HB[bh], xh))
+        }) : am && (Qm[xm] = (0, Lx.s)(mm, QQ, aQ[xm], am))
       }
       return {
-        onCreate(bh) {
-          hh = bh
+        onCreate(xm) {
+          mm = xm
         },
-        onReceivedMessageFromServer(Bh, kh) {
-          Bh === kB && function(Bh) {
-            let [kh, Oh] = Bh;
-            for (const xh of bh) hh.disposeGameMesh(xh);
-            if (bh = [], kh && Oh) {
+        onReceivedMessageFromServer(Qm, Om) {
+          Qm === qx && function(Qm) {
+            let [Om, nm] = Qm;
+            for (const am of xm) mm.disposeGameMesh(am);
+            if (xm = [], Om && nm) {
               const {
-                low: Bh,
-                high: Vh
-              } = (0, xh.Ab)(kh, Oh), vh = [Vh[0] + 1, Vh[1] + 1, Vh[2] + 1], Zh = [(Bh[0] + vh[0]) / 2, (Bh[1] + vh[1]) / 2, (Bh[2] + vh[2]) / 2], Rh = [vh[0] - Bh[0] + 2 * RB, vh[1] - Bh[1] + 2 * RB, vh[2] - Bh[2] + 2 * RB];
-              bh = [(0, vB.l)(hh, [
-                [Zh, Rh]
-              ], oB), (0, vB.l)(hh, (0, vB.t)(Bh, vh, ZB), nB)]
+                low: Qm,
+                high: Xm
+              } = (0, am.xb)(Om, nm), gm = [Xm[0] + 1, Xm[1] + 1, Xm[2] + 1], Ym = [(Qm[0] + gm[0]) / 2, (Qm[1] + gm[1]) / 2, (Qm[2] + gm[2]) / 2], cm = [gm[0] - Qm[0] + 2 * Rx, gm[1] - Qm[1] + 2 * Rx, gm[2] - Qm[2] + 2 * Rx];
+              xm = [(0, Lx.r)(mm, [
+                [Ym, cm]
+              ], mQ), (0, Lx.r)(mm, (0, Lx.u)(Qm, gm, Cx), Hx)]
             }
-            Vh(0, kh), Vh(1, (0, VB.i)(kh, Oh) ? null : Oh)
-          }(kh)
+            Xm(0, Om), Xm(1, (0, jx.e)(Om, nm) ? null : nm)
+          }(Om)
         }
       }
     }
 
-    function fB(hh, bh, Bh, xh) {
+    function OQ(mm, xm, Qm, am) {
       return {
-        cosmeticCompanions: ob(),
-        dialogue: wh(xh.localPlayerId),
-        fishing: Xh(xh.localPlayerId),
-        furnaceSmoke: Fh(),
-        glassCrouchTip: jb(xh.localPlayerId),
-        ironChest: Vh(),
-        lavaParticles: (0, xB.c)(xh.localPlayerId),
-        localBlockBroken: (0, Wb.c)(),
-        magnetLoot: BB(),
-        worldBuilderSelection: tB()
+        cosmeticCompanions: yx(),
+        dialogue: Jm(am.localPlayerId),
+        fishing: um(am.localPlayerId),
+        furnaceSmoke: wm(),
+        glassCrouchTip: Mx(am.localPlayerId),
+        ironChest: Xm(),
+        lavaParticles: (0, Wx.d)(am.localPlayerId),
+        localBlockBroken: (0, ex.d)(),
+        magnetLoot: (0, ix.c)(),
+        worldBuilderSelection: XQ()
       }
     }
 
-    function XB(hh, bh) {
-      for (const Vh of [hh, ...null !== bh && void 0 !== bh ? bh : []]) try {
-        var Bh;
-        null === Vh || void 0 === Vh || null === (Bh = Vh.onClose) || void 0 === Bh || Bh.call(Vh)
-      } catch (xh) {
-        console.error("Error in client onClose callback", xh)
+    function nQ(mm, xm) {
+      for (const Xm of [mm, ...null !== xm && void 0 !== xm ? xm : []]) try {
+        var Qm;
+        null === Xm || void 0 === Xm || null === (Qm = Xm.onClose) || void 0 === Qm || Qm.call(Xm)
+      } catch (am) {
+        console.error("Error in client onClose callback", am)
       }
     }
   },
-  66008: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Zh,
-      d: () => Oh,
-      f: () => vh,
-      i: () => Rh,
-      l: () => oh,
-      p: () => Wh,
-      t: () => nh
+  65784: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Ym,
+      i: () => nm,
+      k: () => gm,
+      o: () => cm,
+      r: () => ym,
+      s: () => em,
+      u: () => Km
     });
-    const xh = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Vh = [0, 1, 2, 0, 2, 3],
-      kh = [4, 5];
+    const am = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Xm = [0, 1, 2, 0, 2, 3],
+      Om = [4, 5];
 
-    function Oh(hh, bh, Bh, xh, Vh) {
-      for (let Oh = 0; Oh < 6; Oh++) kh.includes(Oh) === Vh && Th(hh, bh, Bh, xh, Oh)
+    function nm(mm, xm, Qm, am, Xm) {
+      for (let nm = 0; nm < 6; nm++) Om.includes(nm) === Xm && Fm(mm, xm, Qm, am, nm)
     }
 
-    function vh(hh, bh, Bh, xh) {
-      for (let Vh = 0; Vh < 6; Vh++) Th(hh, bh, Bh, xh, Vh)
+    function gm(mm, xm, Qm, am) {
+      for (let Xm = 0; Xm < 6; Xm++) Fm(mm, xm, Qm, am, Xm)
     }
 
-    function Zh(hh, bh, Bh, xh, Vh) {
-      for (let kh = 0; kh < 3; kh++) {
-        const [Oh, Zh] = [(kh + 1) % 3, (kh + 2) % 3];
-        for (const Rh of [-1, 1])
-          for (const nh of [-1, 1]) {
-            const oh = [Bh[0], Bh[1], Bh[2]];
-            oh[Oh] += Rh * xh[Oh] / 2, oh[Zh] += nh * xh[Zh] / 2;
-            const Wh = [Vh, Vh, Vh];
-            Wh[kh] = xh[kh] + Vh, vh(hh, bh, oh, Wh)
+    function Ym(mm, xm, Qm, am, Xm) {
+      for (let Om = 0; Om < 3; Om++) {
+        const [nm, Ym] = [(Om + 1) % 3, (Om + 2) % 3];
+        for (const cm of [-1, 1])
+          for (const Km of [-1, 1]) {
+            const ym = [Qm[0], Qm[1], Qm[2]];
+            ym[nm] += cm * am[nm] / 2, ym[Ym] += Km * am[Ym] / 2;
+            const em = [Xm, Xm, Xm];
+            em[Om] = am[Om] + Xm, gm(mm, xm, ym, em)
           }
       }
     }
 
-    function Rh(hh, bh, Bh, kh, Oh) {
-      for (let vh = 0; vh < 6; vh++)
-        for (const Zh of [0, 1]) {
-          const [Rh, nh, oh] = [Zh + 2, Zh + 1, (Zh + 3) % 4], Wh = hh.length / 3;
-          for (const [bh, Vh] of [
-              [Zh, nh],
-              [Rh, nh],
-              [Rh, oh],
-              [Zh, oh]
+    function cm(mm, xm, Qm, Om, nm) {
+      for (let gm = 0; gm < 6; gm++)
+        for (const Ym of [0, 1]) {
+          const [cm, Km, ym] = [Ym + 2, Ym + 1, (Ym + 3) % 4], em = mm.length / 3;
+          for (const [xm, Xm] of [
+              [Ym, Km],
+              [cm, Km],
+              [cm, ym],
+              [Ym, ym]
             ])
-            for (let Zh = 0; Zh < 3; Zh++) {
-              const Rh = xh[3 * (4 * vh + bh) + Zh],
-                nh = xh[3 * (4 * vh + Vh) + Zh];
-              hh.push((Rh + (nh - Rh) * Oh) * kh / 2 + Bh[Zh])
+            for (let Ym = 0; Ym < 3; Ym++) {
+              const cm = am[3 * (4 * gm + xm) + Ym],
+                Km = am[3 * (4 * gm + Xm) + Ym];
+              mm.push((cm + (Km - cm) * nm) * Om / 2 + Qm[Ym])
             }
-          for (const hh of Vh) bh.push(Wh + hh)
+          for (const mm of Xm) xm.push(em + mm)
         }
     }
 
-    function nh(hh, bh, Bh) {
-      const xh = [bh[0] - hh[0], bh[1] - hh[1], bh[2] - hh[2]],
-        Vh = [(hh[0] + bh[0]) / 2, (hh[1] + bh[1]) / 2, (hh[2] + bh[2]) / 2],
-        kh = [];
-      for (let Oh = 0; Oh < 3; Oh++) {
-        const vh = (Oh + 1) % 3,
-          Zh = (Oh + 2) % 3;
-        for (const Rh of [hh[vh], bh[vh]])
-          for (const nh of [hh[Zh], bh[Zh]]) {
-            const hh = [0, 0, 0],
-              bh = [Bh, Bh, Bh];
-            hh[Oh] = Vh[Oh], bh[Oh] = xh[Oh] + Bh, hh[vh] = Rh, hh[Zh] = nh, kh.push([hh, bh])
+    function Km(mm, xm, Qm) {
+      const am = [xm[0] - mm[0], xm[1] - mm[1], xm[2] - mm[2]],
+        Xm = [(mm[0] + xm[0]) / 2, (mm[1] + xm[1]) / 2, (mm[2] + xm[2]) / 2],
+        Om = [];
+      for (let nm = 0; nm < 3; nm++) {
+        const gm = (nm + 1) % 3,
+          Ym = (nm + 2) % 3;
+        for (const cm of [mm[gm], xm[gm]])
+          for (const Km of [mm[Ym], xm[Ym]]) {
+            const mm = [0, 0, 0],
+              xm = [Qm, Qm, Qm];
+            mm[nm] = Xm[nm], xm[nm] = am[nm] + Qm, mm[gm] = cm, mm[Ym] = Km, Om.push([mm, xm])
           }
       }
-      return kh
+      return Om
     }
 
-    function oh(hh, bh, Bh) {
-      const xh = bh[0][0],
-        Vh = [],
-        kh = [];
-      for (const [Oh, Zh] of bh) vh(Vh, kh, [Oh[0] - xh[0], Oh[1] - xh[1], Oh[2] - xh[2]], Zh);
-      return hh.createGameMesh({
-        positions: Vh,
-        indices: kh
-      }, Bh, xh)
+    function ym(mm, xm, Qm) {
+      const am = xm[0][0],
+        Xm = [],
+        Om = [];
+      for (const [nm, Ym] of xm) gm(Xm, Om, [nm[0] - am[0], nm[1] - am[1], nm[2] - am[2]], Ym);
+      return mm.createGameMesh({
+        positions: Xm,
+        indices: Om
+      }, Qm, am)
     }
 
-    function Wh(hh, bh, Bh, xh) {
-      const Vh = [],
-        kh = [];
-      for (const [Oh, Zh, Rh, nh, oh, Wh] of bh) vh(Vh, kh, [nh + .5, oh + .5, Wh + .5], [Oh, Zh, Rh]);
-      return hh.createGameMesh({
-        positions: Vh,
-        indices: kh
-      }, Bh, xh)
+    function em(mm, xm, Qm, am) {
+      const Xm = [],
+        Om = [];
+      for (const [nm, Ym, cm, Km, ym, em] of xm) gm(Xm, Om, [Km + .5, ym + .5, em + .5], [nm, Ym, cm]);
+      return mm.createGameMesh({
+        positions: Xm,
+        indices: Om
+      }, Qm, am)
     }
 
-    function Th(hh, bh, Bh, kh, Oh) {
-      let [vh, Zh, Rh] = Bh, [nh, oh, Wh] = kh;
-      const Th = hh.length / 3;
-      for (let Vh = 4 * Oh; Vh < 4 * Oh + 4; Vh++) hh.push(xh[3 * Vh] * nh / 2 + vh, xh[3 * Vh + 1] * oh / 2 + Zh, xh[3 * Vh + 2] * Wh / 2 + Rh);
-      for (const xh of Vh) bh.push(Th + xh)
+    function Fm(mm, xm, Qm, Om, nm) {
+      let [gm, Ym, cm] = Qm, [Km, ym, em] = Om;
+      const Fm = mm.length / 3;
+      for (let Xm = 4 * nm; Xm < 4 * nm + 4; Xm++) mm.push(am[3 * Xm] * Km / 2 + gm, am[3 * Xm + 1] * ym / 2 + Ym, am[3 * Xm + 2] * em / 2 + cm);
+      for (const am of Xm) xm.push(Fm + am)
     }
   },
-  13471: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => kh,
-      d: () => Vh
+  13504: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => Om,
+      e: () => Xm
     });
-    var xh = Bh(23);
-    const Vh = "localBlockBroken";
+    var am = Qm(23);
+    const Xm = "localBlockBroken";
 
-    function kh() {
+    function Om() {
       return {
-        onPlayerChangeBlock(hh, bh, Bh, kh, Oh, vh) {
-          "Air" === vh && xh.i.OW(Vh)
+        onPlayerChangeBlock(mm, xm, Qm, Om, nm, gm) {
+          "Air" === gm && am.k.LK(Xm)
         }
       }
     }
   },
-  43039: (hh, bh, Bh) => {
-    function xh(hh, bh) {
-      return null === hh || null === bh ? hh === bh : hh[0] === bh[0] && hh[1] === bh[1] && hh[2] === bh[2]
+  42992: (mm, xm, Qm) => {
+    function am(mm, xm) {
+      return null === mm || null === xm ? mm === xm : mm[0] === xm[0] && mm[1] === xm[1] && mm[2] === xm[2]
     }
 
-    function Vh(hh) {
-      return [hh[0] + .5, hh[1] + .5, hh[2] + .5]
+    function Xm(mm) {
+      return [mm[0] + .5, mm[1] + .5, mm[2] + .5]
     }
-    Bh.d(bh, {
-      e: () => Vh,
-      i: () => xh
+    Qm.d(xm, {
+      c: () => Xm,
+      e: () => am
     })
   },
-  65987: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Th,
-      g: () => oh,
-      k: () => Wh,
-      l: () => Hh,
-      m: () => fh,
-      n: () => th,
-      q: () => Xh,
-      s: () => Kh,
-      u: () => nh,
-      v: () => mh,
-      y: () => wh
+  65755: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Fm,
+      c: () => ym,
+      g: () => em,
+      h: () => bm,
+      k: () => Dm,
+      o: () => Vm,
+      q: () => um,
+      s: () => Pm,
+      u: () => Km,
+      v: () => tm,
+      y: () => Jm
     });
-    var xh = Bh(10287),
-      Vh = Bh(10384),
-      kh = Bh(10393),
-      Oh = Bh(10399);
-    let vh;
+    var am = Qm(10442),
+      Xm = Qm(10542),
+      Om = Qm(10546),
+      nm = Qm(10555);
+    let gm;
 
-    function Zh(hh, bh, Bh) {
-      return 64 * (hh - 1 + Number(hh === kh.j && void 0 !== Bh && (0, kh.bb)(bh, Bh))) + bh
+    function Ym(mm, xm, Qm) {
+      return 64 * (mm - 1 + Number(mm === Om.n && void 0 !== Qm && (0, Om._)(xm, Qm))) + xm
     }
 
-    function Rh() {
-      if (vh) return vh;
-      let hh = 0;
-      for (const Vh of Object.keys(xh.l)) hh = Math.max(hh, xh.l[Vh].id);
-      const bh = {
-          rootOf: new Uint16Array(hh + 1),
-          maskOf: new Int8Array(hh + 1).fill(-1),
+    function cm() {
+      if (gm) return gm;
+      let mm = 0;
+      for (const Xm of Object.keys(am.k)) mm = Math.max(mm, am.k[Xm].id);
+      const xm = {
+          rootOf: new Uint16Array(mm + 1),
+          maskOf: new Int8Array(mm + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(hh + 1),
-          fixedOf: new Uint8Array(hh + 1),
-          paneAxisOf: new Uint8Array(hh + 1),
-          paneRootOf: new Uint16Array(hh + 1),
-          paneArmsOf: new Uint8Array(hh + 1),
-          paneSheetOf: new Uint8Array(hh + 1),
+          joinableOf: new Uint8Array(mm + 1),
+          fixedOf: new Uint8Array(mm + 1),
+          paneAxisOf: new Uint8Array(mm + 1),
+          paneRootOf: new Uint16Array(mm + 1),
+          paneArmsOf: new Uint8Array(mm + 1),
+          paneSheetOf: new Uint8Array(mm + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(hh + 1)
+          lookOf: new Uint16Array(mm + 1)
         },
-        Bh = (hh, Bh, Vh, Oh, vh, Rh, nh) => {
-          const oh = (0, xh.o)(vh);
-          bh.paneAxisOf[oh] = Vh, bh.paneRootOf[oh] = hh, Vh === kh.j && (bh.paneArmsOf[oh] = Oh & kh.d), bh.paneSheetOf[oh] = null !== nh && void 0 !== nh ? nh : 0, bh.lookOf[oh] = Bh, Rh && (bh.rootOf[oh] = hh, bh.maskOf[oh] = Oh, bh.joinableOf[oh] = Vh === kh.j ? 0 : (0, kh.N)(Vh));
-          let Wh = bh.paneVariants.get(hh);
-          Wh || (Wh = [], bh.paneVariants.set(hh, Wh)), Wh[Zh(Vh, Oh, nh)] = oh
+        Qm = (mm, Qm, Xm, nm, gm, cm, Km) => {
+          const ym = (0, am.l)(gm);
+          xm.paneAxisOf[ym] = Xm, xm.paneRootOf[ym] = mm, Xm === Om.n && (xm.paneArmsOf[ym] = nm & Om.b), xm.paneSheetOf[ym] = null !== Km && void 0 !== Km ? Km : 0, xm.lookOf[ym] = Qm, cm && (xm.rootOf[ym] = mm, xm.maskOf[ym] = nm, xm.joinableOf[ym] = Xm === Om.n ? 0 : (0, Om.N)(Xm));
+          let em = xm.paneVariants.get(mm);
+          em || (em = [], xm.paneVariants.set(mm, em)), em[Ym(Xm, nm, Km)] = ym
         },
-        Rh = (hh, bh, xh, Vh, Oh) => {
-          const vh = (0, kh.O)(xh);
-          for (const Zh of (0, kh.cb)(xh) ? [vh, (0, kh.kb)(vh)] : [(0, kh.K)(xh)]) Bh(hh, bh, kh.j, xh, (0, kh.$)(Vh, kh.j, xh, Zh), Oh, Zh)
+        cm = (mm, xm, am, Xm, nm) => {
+          const gm = (0, Om.Q)(am);
+          for (const Ym of (0, Om.$)(am) ? [gm, (0, Om.hb)(gm)] : [(0, Om.L)(am)]) Qm(mm, xm, Om.n, am, (0, Om.Y)(Xm, Om.n, am, Ym), nm, Ym)
         };
-      for (const Oh of Object.keys(xh.l)) {
-        const hh = xh.l[Oh];
-        if (Number.isNaN(Number(Oh)) && "" === hh.meta.metaStr)
-          if ((0, Vh.t)(Oh, xh.l)) {
-            const vh = [];
-            for (let Bh = 0; Bh <= Vh.c; Bh++) {
-              const kh = (0, xh.o)((0, Vh.s)(Oh, Bh));
-              vh.push(kh), bh.rootOf[kh] = hh.id, bh.maskOf[kh] = Bh, bh.joinableOf[kh] = Vh.c, kh !== hh.id && 0 !== Bh && (bh.lookOf[kh] = hh.id)
+      for (const nm of Object.keys(am.k)) {
+        const mm = am.k[nm];
+        if (Number.isNaN(Number(nm)) && "" === mm.meta.metaStr)
+          if ((0, Xm.s)(nm, am.k)) {
+            const gm = [];
+            for (let Qm = 0; Qm <= Xm.b; Qm++) {
+              const Om = (0, am.l)((0, Xm.o)(nm, Qm));
+              gm.push(Om), xm.rootOf[Om] = mm.id, xm.maskOf[Om] = Qm, xm.joinableOf[Om] = Xm.b, Om !== mm.id && 0 !== Qm && (xm.lookOf[Om] = mm.id)
             }
-            bh.variants.set(hh.id, vh);
-            const Zh = (0, xh.o)((0, kh.W)(Oh), !0);
-            if (null !== Zh) {
-              for (const bh of [kh.g, kh.e])
-                for (const xh of (0, kh.S)(bh)) Bh(Zh, hh.id, bh, xh, (0, kh.$)((0, kh.W)(Oh), bh, xh), !0, bh);
-              for (const bh of kh.i)
-                for (const Bh of kh.r) Rh(Zh, hh.id, bh | Bh, (0, kh.W)(Oh), !0)
+            xm.variants.set(mm.id, gm);
+            const Ym = (0, am.l)((0, Om.U)(nm), !0);
+            if (null !== Ym) {
+              for (const xm of [Om.i, Om.f])
+                for (const am of (0, Om.T)(xm)) Qm(Ym, mm.id, xm, am, (0, Om.Y)((0, Om.U)(nm), xm, am), !0, xm);
+              for (const xm of Om.l)
+                for (const Qm of Om.r) cm(Ym, mm.id, xm | Qm, (0, Om.U)(nm), !0)
             }
-          } else if ((0, kh.gb)(Oh)) {
-          const bh = (0, kh.W)(Oh),
-            Vh = (0, xh.o)(bh, !0);
-          if (null !== Vh) {
-            for (const xh of [kh.g, kh.e]) Bh(Vh, hh.id, xh, 0, (0, kh.lb)(bh, xh), !1, xh);
-            for (const Bh of kh.i) Rh(Vh, hh.id, Bh, bh, !1)
+          } else if ((0, Om.bb)(nm)) {
+          const xm = (0, Om.U)(nm),
+            Xm = (0, am.l)(xm, !0);
+          if (null !== Xm) {
+            for (const am of [Om.i, Om.f]) Qm(Xm, mm.id, am, 0, (0, Om.kb)(xm, am), !1, am);
+            for (const Qm of Om.l) cm(Xm, mm.id, Qm, xm, !1)
           }
         }
       }
-      for (const kh of Object.keys(xh.l)) {
-        var nh;
-        const hh = xh.l[kh];
-        if (!Number.isNaN(Number(kh)) || !0 !== hh.connectedTexture || !((0, Oh.q)(kh) in xh.l)) continue;
-        const Bh = (0, Oh.j)(null !== (nh = hh.texturePerSide) && void 0 !== nh ? nh : []),
-          vh = [];
-        for (let Zh = 0; Zh < 16; Zh++) {
-          const Rh = (0, Oh.m)(Bh, Zh),
-            nh = (0, xh.o)((0, Oh.u)(kh, Rh, Bh));
-          vh[Rh] = nh, bh.rootOf[nh] = hh.id, bh.maskOf[nh] = Rh, bh.joinableOf[nh] = Vh.c & ~Bh, bh.fixedOf[nh] = Bh
+      for (const Om of Object.keys(am.k)) {
+        var Km;
+        const mm = am.k[Om];
+        if (!Number.isNaN(Number(Om)) || !0 !== mm.connectedTexture || !((0, nm.o)(Om) in am.k)) continue;
+        const Qm = (0, nm.m)(null !== (Km = mm.texturePerSide) && void 0 !== Km ? Km : []),
+          gm = [];
+        for (let Ym = 0; Ym < 16; Ym++) {
+          const cm = (0, nm.n)(Qm, Ym),
+            Km = (0, am.l)((0, nm.p)(Om, cm, Qm));
+          gm[cm] = Km, xm.rootOf[Km] = mm.id, xm.maskOf[Km] = cm, xm.joinableOf[Km] = Xm.b & ~Qm, xm.fixedOf[Km] = Qm
         }
-        bh.variants.set(hh.id, vh)
+        xm.variants.set(mm.id, gm)
       }
-      return vh = bh, bh
+      return gm = xm, xm
     }
 
-    function nh(hh) {
-      return Rh().rootOf[hh] || void 0
+    function Km(mm) {
+      return cm().rootOf[mm] || void 0
     }
 
-    function oh(hh) {
-      var bh;
-      return null !== (bh = Rh().maskOf[hh]) && void 0 !== bh ? bh : -1
+    function ym(mm) {
+      var xm;
+      return null !== (xm = cm().maskOf[mm]) && void 0 !== xm ? xm : -1
     }
 
-    function Wh(hh) {
-      var bh;
-      return null !== (bh = Rh().joinableOf[hh]) && void 0 !== bh ? bh : 0
+    function em(mm) {
+      var xm;
+      return null !== (xm = cm().joinableOf[mm]) && void 0 !== xm ? xm : 0
     }
 
-    function Th(hh) {
-      var bh;
-      return null !== (bh = Rh().fixedOf[hh]) && void 0 !== bh ? bh : 0
+    function Fm(mm) {
+      var xm;
+      return null !== (xm = cm().fixedOf[mm]) && void 0 !== xm ? xm : 0
     }
 
-    function Hh(hh) {
-      var bh;
-      return null !== (bh = Rh().paneAxisOf[hh]) && void 0 !== bh ? bh : 0
+    function bm(mm) {
+      var xm;
+      return null !== (xm = cm().paneAxisOf[mm]) && void 0 !== xm ? xm : 0
     }
 
-    function th(hh) {
-      return Rh().paneRootOf[hh] || void 0
+    function Vm(mm) {
+      return cm().paneRootOf[mm] || void 0
     }
 
-    function fh(hh) {
-      var bh;
-      return null !== (bh = Rh().paneArmsOf[hh]) && void 0 !== bh ? bh : 0
+    function Dm(mm) {
+      var xm;
+      return null !== (xm = cm().paneArmsOf[mm]) && void 0 !== xm ? xm : 0
     }
 
-    function Xh(hh) {
-      return Rh().paneSheetOf[hh] || void 0
+    function um(mm) {
+      return cm().paneSheetOf[mm] || void 0
     }
 
-    function Kh(hh, bh, Bh, xh) {
-      var Vh;
-      if (bh === kh.j && (0, kh.cb)(Bh) && void 0 === xh) throw new Error(`The L of ${hh} with joins ${Bh} needs its sheet`);
-      const Oh = 0 === (Bh & ~(bh === kh.j ? 63 : (0, kh.N)(bh))) ? null === (Vh = Rh().paneVariants.get(hh)) || void 0 === Vh ? void 0 : Vh[Zh(bh, Bh, xh)] : void 0;
-      if (void 0 === Oh) throw new Error(`No glass pane variant of ${hh} across ${bh} with joins ${Bh}`);
-      return Oh
+    function Pm(mm, xm, Qm, am) {
+      var Xm;
+      if (xm === Om.n && (0, Om.$)(Qm) && void 0 === am) throw new Error(`The L of ${mm} with joins ${Qm} needs its sheet`);
+      const nm = 0 === (Qm & ~(xm === Om.n ? 63 : (0, Om.N)(xm))) ? null === (Xm = cm().paneVariants.get(mm)) || void 0 === Xm ? void 0 : Xm[Ym(xm, Qm, am)] : void 0;
+      if (void 0 === nm) throw new Error(`No glass pane variant of ${mm} across ${xm} with joins ${Qm}`);
+      return nm
     }
 
-    function mh(hh, bh) {
-      const Bh = nh(hh),
-        xh = Hh(hh);
-      if (void 0 === Bh) throw new Error(`${hh} is no connected glass`);
-      return 0 === xh ? function(hh, bh) {
-        var Bh;
-        const xh = null === (Bh = Rh().variants.get(hh)) || void 0 === Bh ? void 0 : Bh[bh];
-        if (void 0 === xh) throw new Error(`No connected glass variant of ${hh} with joins ${bh}`);
-        return xh
-      }(Bh, bh) : Kh(Bh, xh, bh, Xh(hh))
+    function tm(mm, xm) {
+      const Qm = Km(mm),
+        am = bm(mm);
+      if (void 0 === Qm) throw new Error(`${mm} is no connected glass`);
+      return 0 === am ? function(mm, xm) {
+        var Qm;
+        const am = null === (Qm = cm().variants.get(mm)) || void 0 === Qm ? void 0 : Qm[xm];
+        if (void 0 === am) throw new Error(`No connected glass variant of ${mm} with joins ${xm}`);
+        return am
+      }(Qm, xm) : Pm(Qm, am, xm, um(mm))
     }
 
-    function wh(hh, bh) {
-      const Bh = nh(hh),
-        xh = Hh(hh);
-      return void 0 !== Bh && xh !== kh.j && nh(bh) === Bh && Hh(bh) === xh
+    function Jm(mm, xm) {
+      const Qm = Km(mm),
+        am = bm(mm);
+      return void 0 !== Qm && am !== Om.n && Km(xm) === Qm && bm(xm) === am
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

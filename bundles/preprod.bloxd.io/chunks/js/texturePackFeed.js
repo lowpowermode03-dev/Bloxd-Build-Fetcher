@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  56095: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      startPageTexturePackFeed: () => Oh
+  55951: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      startPageTexturePackFeed: () => nm
     });
-    var xh = Bh(1473),
-      Vh = Bh(34),
-      kh = Bh(56090);
+    var am = Qm(1485),
+      Xm = Qm(32),
+      Om = Qm(55940);
 
-    function Oh(hh, bh) {
-      const Bh = new kh.b({
-        store: Vh.c,
-        warn: hh,
-        oneShot: bh,
-        fetchLatest: async hh => {
-          const bh = await fetch(`${xh.clientSideServerUrls.texturePackUrl}/${hh}.json`, {
+    function nm(mm, xm) {
+      const Qm = new Om.d({
+        store: Xm.e,
+        warn: mm,
+        oneShot: xm,
+        fetchLatest: async mm => {
+          const xm = await fetch(`${am.clientSideServerUrls.texturePackUrl}/${mm}.json`, {
             cache: "reload"
           });
-          if (!bh.ok) throw new Error(`fetching texture pack ${hh} answered HTTP ${bh.status}`);
-          return await bh.json()
+          if (!xm.ok) throw new Error(`fetching texture pack ${mm} answered HTTP ${xm.status}`);
+          return await xm.json()
         }
       });
-      return (0, kh.d)(Bh), Bh
+      return (0, Om.h)(Qm), Qm
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

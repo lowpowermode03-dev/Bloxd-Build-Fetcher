@@ -1,503 +1,1218 @@
 export const id = 147;
-export const ids = [147];
+export const ids = [147, 151];
 export const modules = {
-  10760: (mm, Hm, Um) => {
-    function dm(mm, Hm) {
-      return mm.active.reduce(((mm, Hm) => mm + Hm.cores), Hm)
-    }
+  8720: (mm, xm, Qm) => {
+    var am = Qm(8728);
 
-    function xm(mm, Hm, Um) {
-      const xm = Hm - mm.freeCores;
-      if (xm <= 0) return null;
-      const Am = dm(mm, Hm);
-      if (mm.ownedCores < Hm) return {
-        shortBy: xm,
-        kind: "ownTooFew",
-        owned: mm.ownedCores,
-        delegated: Am - Hm,
-        upgradeTo: Am
+    function Xm() {}
+
+    function Om() {}
+    Om.resetWarningCache = Xm, mm.exports = function() {
+      function mm(mm, xm, Qm, Xm, Om, nm) {
+        if (nm !== am) {
+          var gm = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw gm.name = "Invariant Violation", gm
+        }
+      }
+
+      function xm() {
+        return mm
+      }
+      mm.isRequired = mm;
+      var Qm = {
+        array: mm,
+        bigint: mm,
+        bool: mm,
+        func: mm,
+        number: mm,
+        object: mm,
+        string: mm,
+        symbol: mm,
+        any: mm,
+        arrayOf: xm,
+        element: mm,
+        elementType: mm,
+        instanceOf: xm,
+        node: mm,
+        objectOf: xm,
+        oneOf: xm,
+        oneOfType: xm,
+        shape: xm,
+        exact: xm,
+        checkPropTypes: Om,
+        resetWarningCache: Xm
       };
-      const Dm = Am - mm.ownedCores;
-      let Bm = 0;
-      const Pm = [],
-        Lm = [];
-      for (const dm of mm.active) dm.unlocked || dm.lockedUntil <= Um ? (Bm += dm.cores, Pm.push(dm)) : Lm.push(dm);
-      if (Bm >= Dm) return {
-        shortBy: xm,
-        kind: "freeable",
-        upgradeTo: Am
-      };
-      Lm.sort(((mm, Hm) => mm.lockedUntil - Hm.lockedUntil));
-      let Fm = Um;
-      for (const dm of Lm) {
-        if (Bm >= Dm && dm.lockedUntil > Fm) break;
-        Fm = dm.lockedUntil, Pm.push(dm), Bm += dm.cores
-      }
-      Pm.sort(((mm, Hm) => Hm.cores - mm.cores));
-      const hm = [];
-      let bm = 0,
-        am = 0;
-      for (const [dm, lm] of Pm.entries()) {
-        if (bm >= Dm) break;
-        hm.push(lm), bm += lm.cores, am = dm
-      }
-      const km = hm[hm.length - 1],
-        Rm = Pm.findLast(((mm, Hm) => Hm > am && bm - km.cores + mm.cores >= Dm));
-      return void 0 !== Rm && (hm[hm.length - 1] = Rm), {
-        shortBy: xm,
-        kind: "locked",
-        until: Fm,
-        toEnd: hm,
-        upgradeTo: Am
-      }
+      return Qm.PropTypes = Qm, Qm
     }
-
-    function Am(mm, Hm) {
-      return Hm && "ownTooFew" === (null === mm || void 0 === mm ? void 0 : mm.kind) && 0 === mm.owned && 0 === mm.delegated
-    }
-
-    function Dm(mm) {
-      return "ownTooFew" === mm.kind && 0 === mm.owned && mm.delegated > 0
-    }
-    Um.d(Hm, {
-      b: () => xm,
-      f: () => Dm,
-      j: () => dm,
-      k: () => Am
-    })
   },
-  10723: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => gm
+  8714: (mm, xm, Qm) => {
+    mm.exports = Qm(8720)()
+  },
+  8728: mm => {
+    mm.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  39372: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => em,
+      i: () => bm
     });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(7897),
-      Dm = Um(50),
-      Bm = Um(10725),
-      Pm = Um(10733),
-      Lm = Um(10738),
-      Fm = Um(10740),
-      hm = Um(7903),
-      bm = Um(1471),
-      am = Um(1844),
-      km = Um(1957),
-      Rm = Um(10747),
-      lm = Um(1946),
-      Im = Um(7958),
-      Nm = Um(1376),
-      sm = Um(5530),
-      pm = Um(10756),
-      Mm = Um(10760),
-      Km = Um(10765),
-      Qm = Um(10771),
-      qm = Um(10778),
-      cm = Um(5626),
-      Xm = Um(10786),
-      tm = Um(1361);
+    var am = Qm(54),
+      Xm = Qm(1805),
+      Om = Qm(1469),
+      nm = Qm(1949),
+      gm = Qm(7145),
+      Ym = Qm(8655),
+      cm = Qm(1523),
+      Km = Qm(1577),
+      ym = Qm(1375);
 
-    function jm(mm) {
+    function em(mm) {
       let {
-        noneSold: Hm,
-        startOnCores: Um,
-        loadingLevels: dm
+        loading: xm,
+        schematics: Qm,
+        onSchematicPicked: am,
+        selectedSchematicIdList: Xm = [],
+        disableAutoExport: Ym
       } = mm;
       const {
-        t: xm
-      } = (0, bm.I)(), {
-        plans: Am,
-        loadFailed: Dm,
-        retry: Bm,
-        purchaseUnderWay: Pm,
-        subscribeHeld: Fm,
-        notice: hm,
-        subscribePlan: am
-      } = (0, Lm.c)(cm.e);
-      return Dm ? (0, tm.jsx)(Xm.e, {
-        retry: Bm
-      }) : 0 === (null === Am || void 0 === Am ? void 0 : Am.length) ? Hm : null === Am && 0 === dm.length ? null === Hm ? null : (0, tm.jsx)("div", {
-        className: "MemberCoresPageMessage",
-        children: (0, tm.jsx)(km.e, {})
-      }) : (0, tm.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [(0, tm.jsx)("div", {
-          className: "MemberCoresNote",
-          children: xm("memberCores:getNote")
-        }), (0, tm.jsx)(Xm.c, {
-          plans: Am,
-          loadingLevels: dm,
-          actionLabel: mm => xm("payments:subscribe", {
-            price: mm
-          }),
-          busy: Pm,
-          paymentPending: Fm,
-          notice: hm,
-          analyticsClick: {
-            id: "store.buy",
-            value: "memberCores"
+        t: cm
+      } = (0, Om.A)();
+      return (0, ym.jsxs)("div", {
+        className: "SchematicList",
+        children: [xm && (0, ym.jsx)(nm.c, {}), !xm && 0 === Qm.length && (0, ym.jsx)("div", {
+          className: "NoSchematicsText",
+          children: cm("worldBuilder:noSavedSchematic")
+        }), !xm && Qm.map((mm => (0, ym.jsx)(gm.f, {
+          source: {
+            type: "schematic",
+            schematic: mm
           },
-          startOnCores: Um,
-          onChoose: mm => {
-            am(mm, "memberCores")
-          }
-        })]
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            am(mm)
+          },
+          isSelected: Xm.includes(mm.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: mm.isAutoExported && Ym,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, mm.schematicId)))]
       })
     }
-    var Zm = Um(2838),
-      Cm = Um(10736),
-      nm = Um(5790),
-      om = Um(1814),
-      zm = Um(3097),
-      Jm = Um(10775),
-      um = Um(10792);
 
-    function Tm(mm) {
+    function Fm(mm) {
       let {
-        management: Hm,
-        renewalMoves: Um,
-        ownedCores: dm,
-        delegations: xm
+        ownedSchematics: xm,
+        currentWorldSchematicId: Qm,
+        onClose: Xm
       } = mm;
       const {
-        t: Am,
-        selectedLanguage: Bm
-      } = (0, bm.I)(), [Fm, hm] = (0, Dm.useState)(!1), {
-        plans: am,
-        loadFailed: km,
-        retry: Rm
-      } = (0, Lm.c)(cm.e), {
-        subscription: lm,
-        levels: Im,
-        movingTo: Nm
-      } = Um, {
-        busy: sm,
-        change: pm
-      } = Hm, Mm = mm => (0, Jm.e)(Bm.code, mm, lm.info.currentPeriodEnd), Km = null === am ? null : (0, Pm.h)(am, Im), Qm = Im.every((mm => mm < dm)), qm = lm.actions.planChangedToday;
-      return (0, tm.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [null !== Nm && (0, tm.jsxs)("div", {
-          className: "MemberCoresNote",
-          children: [Am("memberCores:movingTo", {
-            cores: (0, Zm.N)(Nm),
-            date: Mm("memberCores:movingTo")
-          }), lm.actions.cancelChangeAtRenewal && (0, tm.jsxs)(tm.Fragment, {
-            children: [" ", (0, tm.jsx)(zm.b, {
-              disabled: sm,
-              analyticsClick: {
-                id: "store.member_cores_renewal",
-                value: "keep"
-              },
-              onClick: () => {
-                pm({
-                  changeAtRenewalTo: null
-                })
-              },
-              children: Am("memberCores:keepPlan", {
-                cores: (0, Zm.N)(dm)
+        t: nm
+      } = (0, Om.A)(), [gm, Fm] = (0, am.useState)(null);
+      return (0, ym.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === gm && (0, ym.jsxs)(ym.Fragment, {
+          children: [(0, ym.jsx)(Km.c, {
+            role: "heading",
+            "aria-level": 1,
+            children: nm("worldBuilder:schematicList")
+          }), (0, ym.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, ym.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: nm("worldBuilder:clickSchematicForOptions")
+            }), (0, ym.jsx)(cm.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, ym.jsx)(em, {
+                loading: !1,
+                schematics: xm,
+                onSchematicPicked: mm => {
+                  Fm(mm)
+                },
+                disableAutoExport: !1
               })
             })]
           })]
-        }), !Fm && Im.length > 0 && 0 !== (null === Km || void 0 === Km ? void 0 : Km.length) && (0, tm.jsx)(zm.b, {
-          className: "MemberCoresRenewalLink",
-          disabled: sm || qm,
-          onClick: () => {
-            hm(!0)
+        }), null !== gm && (0, ym.jsx)(Ym.g, {
+          schematic: gm,
+          inSourceWorld: gm.schematicId === Qm,
+          onSchematicUpdate: mm => {
+            Fm(mm)
           },
-          children: Qm ? Am("memberCores:moveDown") : Am("memberCores:changeAtRenewal", {
-            date: Mm("memberCores:changeAtRenewal")
-          })
-        }), Fm && km && (0, tm.jsx)(Xm.e, {
-          retry: Rm
-        }), Fm && !km && (0, tm.jsx)(Xm.c, {
-          plans: Km,
-          loadingLevels: Im,
-          actionLabel: () => Am("memberCores:moveOn", {
-            date: Mm("memberCores:moveOn")
-          }),
-          busy: sm,
-          notice: null,
-          closed: qm,
-          analyticsClick: {
-            id: "store.member_cores_renewal",
-            value: "move"
-          },
-          quiet: !0,
-          startOnCores: Math.max(...Im),
-          onChoose: mm => {
-            pm({
-              changeAtRenewalTo: mm.pkg.productId
-            }, (() => async function(mm, Hm, Um, dm, xm) {
-              const Am = (0, Zm.N)(mm.cores),
-                Dm = (0, Zm.N)(Hm),
-                Bm = Um.length > 0,
-                Pm = 1 === Um.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
-                Lm = (0, nm.e)(((mm, Hm) => (0, bm.F)(dm, mm, Hm)), mm.pkg, "long");
-              return !0 === await om.NotificationProvider.showPromptPopup({
-                title: "memberCores:moveTitle",
-                subtitle: Bm ? Pm : "memberCores:moveKeeps",
-                textOpts: {
-                  title: {
-                    cores: Am,
-                    date: (0, Jm.e)(dm, "memberCores:moveTitle", xm)
-                  },
-                  subtitle: Bm ? {
-                    owned: Dm,
-                    cores: Am,
-                    price: Lm,
-                    memberships: (0, um.d)(dm, Pm, Um)
-                  } : {
-                    owned: Dm,
-                    cores: Am,
-                    price: Lm
-                  },
-                  confirmText: {
-                    cores: Am
-                  },
-                  cancelText: {
-                    cores: Dm
-                  }
-                },
-                confirmText: "memberCores:moveConfirm",
-                confirmTooltip: "",
-                cancelText: "memberCores:keepPlan",
-                cancelTooltip: "",
-                tone: Bm ? "destructive" : "neutral",
-                unlockPointerKey: "memberCoresRenewalMove"
-              }).getResult()
-            }(mm, dm, (0, Cm.b)(xm, mm.cores), Bm.code, lm.info.currentPeriodEnd))).then((mm => {
-              hm(mm)
-            }))
+          onClose: () => {
+            Fm(null), Xm()
           }
         })]
       })
     }
-    var em = Um(10797),
-      Sm = Um(6234);
-
-    function rm(mm) {
-      var Hm;
-      let {
-        whereToLook: Um
-      } = mm;
-      const {
-        t: dm
-      } = (0, bm.I)(), xm = null !== (Hm = (0, Km.g)()) && void 0 !== Hm ? Hm : [];
-      return 0 !== xm.length || Um ? (0, tm.jsxs)("section", {
-        className: "MemberCoresSection",
-        children: [0 === xm.length && (0, tm.jsx)("div", {
-          className: "MemberCoresNote",
-          children: dm("memberCores:emptyNote")
-        }), xm.length > 0 && (0, tm.jsxs)(tm.Fragment, {
-          children: [(0, tm.jsx)("h2", {
-            className: "MemberCoresSectionTitle",
-            children: dm("memberCores:storePitch")
-          }), (0, tm.jsx)(pm.e, {
-            games: xm,
-            layout: "page",
-            analyticsValue: "page_game"
-          })]
-        })]
-      }) : null
-    }
-
-    function gm() {
-      var mm, Hm, Um, dm, pm;
-      const {
-        t: cm
-      } = (0, bm.I)(), {
-        isUserContextUpdating: Xm
-      } = (0, Nm.e)(), {
-        data: Zm,
-        failed: Cm
-      } = (0, Bm.g)(), nm = (0, Fm.g)(Pm.p, !0), om = (0, Lm.h)(nm), zm = (0, Lm.g)(nm), Jm = (0, Sm.g)(), um = (0, Im.h)(null !== (mm = null === Jm || void 0 === Jm ? void 0 : Jm.gamePath) && void 0 !== mm ? mm : null), [gm, ym] = (0, Dm.useState)(!1), Em = null !== (Hm = null === Zm || void 0 === Zm ? void 0 : Zm.active) && void 0 !== Hm ? Hm : [], Vm = (0, Pm.n)(nm.subscription, null !== (Um = null === zm || void 0 === zm ? void 0 : zm.movingTo) && void 0 !== Um ? Um : null, Em), Wm = nm.loaded && null === nm.subscription, Om = (0, Km.i)(Wm), fm = (0, Bm.e)(Zm, nm), Gm = null === Zm && (!Cm || Xm), wm = null !== Zm && 0 === Zm.ownedCores && 0 === Em.length, Ym = null !== Jm && null !== Zm && Zm.freeCores >= Jm.cores, im = null === Jm || null === Zm ? 0 : (0, Mm.j)(Zm, Jm.cores), mH = (0, tm.jsx)("div", {
-        className: "MemberCoresPageMessage",
-        children: (0, tm.jsx)("div", {
-          className: "MemberCoresPageMessageText",
-          children: cm("memberCores:noCores")
-        })
-      });
-      return (0, tm.jsxs)("div", {
-        className: xm()("MemberCoresPage", (0, Am.k)()),
-        children: [(0, tm.jsx)("div", {
-          className: "MemberCoresPageBackground",
-          children: (0, tm.jsx)("div", {
-            className: "MemberCoresPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${hm})`
-            }
-          })
-        }), (0, tm.jsx)("div", {
-          className: "MemberCoresPageHeader",
-          children: (0, tm.jsx)(lm.b, {
-            onClick: um,
-            children: (0, Sm.e)()
-          })
-        }), (0, tm.jsxs)("div", {
-          className: "MemberCoresPageBody",
-          children: [(0, tm.jsx)("h1", {
-            className: "MemberCoresPageTitle FullyFancyText",
-            children: cm("memberCores:title")
-          }), Gm && (0, tm.jsx)("div", {
-            className: "MemberCoresPageMessage",
-            children: (0, tm.jsx)(km.e, {})
-          }), null === Zm && !Gm && (0, tm.jsxs)("div", {
-            className: "MemberCoresPageMessage",
-            children: [(0, tm.jsx)(am.d, {
-              name: "face-dizzy"
-            }), (0, tm.jsx)("div", {
-              className: "MemberCoresPageMessageText",
-              children: cm("memberCores:loadFailed")
-            }), (0, tm.jsx)(lm.d, {
-              className: "MemberCoresButton",
-              loading: gm,
-              onClick: () => {
-                ym(!0), Bm.d.refresh().finally((() => {
-                  ym(!1)
-                }))
-              },
-              children: cm("general:tryAgain")
-            })]
-          }), null !== Zm && (0, tm.jsxs)(tm.Fragment, {
-            children: [(Zm.ownedCores > 0 || null !== nm.subscription || nm.loadFailed) && (0, tm.jsxs)("section", {
-              className: "MemberCoresSummary",
-              children: [Zm.ownedCores > 0 && (0, tm.jsx)("div", {
-                className: "MemberCoresCount",
-                children: (0, tm.jsx)(qm.b, {
-                  mine: Zm,
-                  amountClassName: "MemberCoresCountFree"
-                })
-              }), (0, tm.jsx)(Rm.e, {
-                management: nm,
-                backsMemberships: Em.length > 0
-              }), (null === (dm = null !== zm && void 0 !== zm ? zm : om) || void 0 === dm ? void 0 : dm.subscription.actions.planChangedToday) && (0, tm.jsx)("div", {
-                className: "MemberCoresNote",
-                children: cm(sm.g)
-              })]
-            }), Ym && (0, tm.jsxs)("div", {
-              className: "MemberCoresReturn",
-              children: [(0, tm.jsx)(lm.h, {
-                className: "MemberCoresButton MemberCoresReturnToJoin",
-                analyticsClick: {
-                  id: "creator_purchase.back_to_join",
-                  value: Jm.sku
-                },
-                onClick: um,
-                children: cm("memberCores:backToGame", {
-                  game: Jm.gameName
-                })
-              }), (0, tm.jsx)("div", {
-                className: "MemberCoresNote",
-                children: cm("memberCores:joinOnReturn", {
-                  membership: Jm.membership
-                })
-              })]
-            }), null !== zm && (0, tm.jsx)(Tm, {
-              management: nm,
-              renewalMoves: zm,
-              ownedCores: Zm.ownedCores,
-              delegations: Em
-            }), Em.length > 0 && (0, tm.jsxs)("section", {
-              className: "MemberCoresSection",
-              children: [(0, tm.jsx)("h2", {
-                className: "MemberCoresSectionTitle",
-                children: cm("memberCores:memberships")
-              }), fm && (0, tm.jsx)("div", {
-                className: "MemberCoresNote",
-                children: cm("memberCores:coresEnded")
-              }), (0, tm.jsx)("div", {
-                className: "MemberCoresList",
-                children: Em.map((mm => {
-                  var Hm;
-                  return (0, tm.jsx)(Qm.c, {
-                    delegation: mm,
-                    endsAt: null !== (Hm = Vm.get(mm.delegationId)) && void 0 !== Hm ? Hm : null
-                  }, mm.delegationId)
-                }))
-              })]
-            }), null !== om && (0, tm.jsx)(em.e, {
-              upgrading: om,
-              startOnCores: im,
-              saysWhyClosed: !1
-            }), Wm && (0, tm.jsx)(jm, {
-              noneSold: wm ? mH : null,
-              startOnCores: im,
-              loadingLevels: null !== (pm = null === Om || void 0 === Om ? void 0 : Om.levels) && void 0 !== pm ? pm : []
-            }), wm && !Wm && mH, (Om || Zm.freeCores > 0) && !Ym && (0, tm.jsx)(rm, {
-              whereToLook: Zm.freeCores > 0
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  10792: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      d: () => xm
-    });
-    var dm = Um(1471);
-
-    function xm(mm, Hm, Um) {
-      const xm = (0, dm.s)(mm, Hm),
-        Am = Um.map((mm => {
-          let {
-            membershipName: Hm,
-            game: Um
-          } = mm;
-          return null === Um ? Hm : (0, dm.F)(xm, "memberCores:membershipInGame", {
-            membership: Hm,
-            game: Um.name
-          })
-        }));
-      return new Intl.ListFormat(xm, {
-        type: "conjunction"
-      }).format(Am)
-    }
-  },
-  8672: (mm, Hm, Um) => {
-    Um.d(Hm, {
-      c: () => bm
-    });
-    var dm = Um(1319),
-      xm = Um.n(dm),
-      Am = Um(1844),
-      Dm = Um(1957),
-      Bm = Um(5891),
-      Pm = Um(843),
-      Lm = Um(5862),
-      Fm = Um(7144),
-      hm = Um(1361);
 
     function bm(mm) {
       let {
-        game: Hm,
-        defer: Um = !1
+        ownedSchematics: xm,
+        currentWorldSchematicId: Qm,
+        onClose: am
       } = mm;
-      const dm = (0, Pm.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        bm = (0, Lm.g)(Hm, dm),
-        am = (0, Bm.e)(bm, {
-          defer: Um
+      Xm.NotificationProvider.showCustomPopup({
+        body: mm => (0, ym.jsx)(Fm, {
+          ownedSchematics: xm,
+          currentWorldSchematicId: Qm,
+          onClose: mm
         }),
-        km = void 0 !== am.blurhash;
-      return (0, hm.jsxs)("div", {
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: am,
+        unlockPointerKey: "schematicListPopup"
+      })
+    }
+  },
+  8632: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => em
+    });
+    var am = Qm(1349),
+      Xm = Qm.n(am),
+      Om = Qm(1835),
+      nm = Qm(1949),
+      gm = Qm(6055),
+      Ym = Qm(822),
+      cm = Qm(6025),
+      Km = Qm(7164),
+      ym = Qm(1375);
+
+    function em(mm) {
+      let {
+        game: xm,
+        defer: Qm = !1
+      } = mm;
+      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        em = (0, cm.f)(xm, am),
+        Fm = (0, gm.c)(em, {
+          defer: Qm
+        }),
+        bm = void 0 !== Fm.blurhash;
+      return (0, ym.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [am.isLoading && !km && (0, hm.jsx)(Dm.e, {
+        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
           loaderType: "Secondary"
-        }), !am.failed && (null !== am.src || km) && (0, hm.jsx)("div", {
-          className: xm()("SchematicImage", Fm.k, {
-            SchematicImageFadeIn: am.fadeIn && !km
+        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
+          className: Xm()("SchematicImage", Km.j, {
+            SchematicImageFadeIn: Fm.fadeIn && !bm
           }),
-          style: (0, Fm.g)(am),
-          children: (0, hm.jsx)(Fm.e, {
-            image: am
+          style: (0, Km.g)(Fm),
+          children: (0, ym.jsx)(Km.c, {
+            image: Fm
           })
-        }), am.failed && (0, hm.jsx)("div", {
+        }), Fm.failed && (0, ym.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, hm.jsx)(Am.d, {
+          children: (0, ym.jsx)(Om.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
+  },
+  8744: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Dm
+    });
+    var am = Qm(54),
+      Xm = Qm(1349),
+      Om = Qm.n(Xm),
+      nm = Qm(8710),
+      gm = Qm(1949),
+      Ym = Qm(1469),
+      cm = Qm(6807),
+      Km = Qm(6967),
+      ym = Qm(1835),
+      em = Qm(6811),
+      Fm = Qm(8750),
+      bm = Qm(8767),
+      Vm = Qm(1375);
+
+    function Dm(mm) {
+      let {
+        folderName: xm,
+        onTexturePackUpdated: Xm,
+        disabled: Dm = !1,
+        maxFileSizeMb: um,
+        packOwner: Pm
+      } = mm;
+      const {
+        t: tm
+      } = (0, Ym.A)(), [Jm, Am] = (0, am.useState)(!1), [Zm, km] = (0, am.useState)(null), [om, Sm] = (0, am.useState)([]), Tm = (0, am.useRef)(null);
+      async function rm(mm) {
+        Am(!0), Sm([]), Tm.current = null;
+        try {
+          const {
+            texturePackJson: xm,
+            warnings: am
+          } = await (0, cm.o)(mm);
+          if ("customGame" === Pm && (0, Km.l)(xm)) return void km(tm(Km.c));
+          if (void 0 !== um) {
+            const mm = JSON.stringify(xm).length / 1048576;
+            if (mm > um) return void km(tm("customTexturePack:packTooBig", {
+              size: mm.toFixed(1),
+              max: um
+            }))
+          }
+          km(null);
+          const Om = am.map((mm => {
+            let {
+              translationKey: xm,
+              params: Qm
+            } = mm;
+            return (0, Fm.i)(tm, xm, Qm)
+          }));
+          Sm(Om), Xm(xm), Tm.current = xm,
+            function(mm, xm) {
+              const am = mm.modelOverrides;
+              am && Qm.e(303).then((() => Qm(39997))).then((Qm => {
+                let {
+                  packDisplayName: Xm,
+                  refusedPackModels: Om,
+                  packModelSummary: nm
+                } = Qm;
+                const gm = Xm(mm.metaData),
+                  Ym = nm(gm, Om(gm, am, !1));
+                Ym && xm(Ym)
+              })).catch((mm => {
+                console.error("Checking the texture pack's models failed:", mm)
+              }))
+            }(xm, (mm => {
+              Tm.current === xm && Sm([...Om, mm])
+            }))
+        } catch (xm) {
+          if (xm instanceof em.c) {
+            const mm = "customTexturePack:invalidPack" !== xm.translationKey || (0, bm.f)() ? xm.translationKey : "customTexturePack:invalidPackZip";
+            km((0, Fm.i)(tm, mm, xm.params))
+          } else console.error("Couldn't read the texture pack", xm), km(tm("customTexturePack:errorTitle"))
+        } finally {
+          Am(!1)
+        }
+      }
+      const {
+        getRootProps: dm,
+        getInputProps: sm,
+        isDragActive: Gm,
+        open: fm
+      } = (0, nm.c)({
+        onDrop: rm,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: Dm
+      });
+      return (0, Vm.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, Vm.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [tm("settingsMenu:customTextureWarning"), ".", (0, Vm.jsx)("br", {}), tm("settingsMenu:viewDocumentation"), ":", " ", (0, Vm.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), Zm && (0, Vm.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [tm("general:error"), ": ", Zm]
+        }), om.length > 0 && (0, Vm.jsxs)("div", {
+          className: "CustomTexturePackWarnings",
+          children: [(0, Vm.jsx)("div", {
+            children: tm("customTexturePack:loadedWithSkips")
+          }), om.map((mm => (0, Vm.jsx)("div", {
+            children: mm
+          }, mm)))]
+        }), (0, Vm.jsxs)("div", {
+          ...dm({
+            className: Om()("CustomTextureFolderUpload", {
+              ActiveDrag: Gm,
+              Disabled: Dm
+            })
+          }),
+          children: [(0, Vm.jsx)("input", {
+            ...sm({
+              webkitdirectory: "true"
+            })
+          }), Jm && (0, Vm.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, Vm.jsx)(gm.c, {})
+          }), !Jm && !Gm && xm && (0, Vm.jsxs)(Vm.Fragment, {
+            children: [(0, Vm.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, Vm.jsx)(ym.d, {
+                name: "folder-image"
+              })
+            }), (0, Vm.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: xm
+            })]
+          }), !Jm && (Gm || !xm) && (0, Vm.jsxs)(Vm.Fragment, {
+            children: [(0, Vm.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, Vm.jsx)(ym.d, {
+                name: "up-from-bracket"
+              })
+            }), (0, Vm.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: tm((0, bm.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !Jm && (0, Vm.jsx)(bm.c, {
+            disabled: Dm,
+            openFolderPicker: fm,
+            onFiles: mm => {
+              rm(mm)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  8767: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Km,
+      f: () => cm
+    });
+    var am = Qm(54),
+      Xm = Qm(1934),
+      Om = Qm(1469),
+      nm = Qm(89),
+      gm = Qm(6744),
+      Ym = Qm(1375);
+
+    function cm() {
+      return !(0, nm.isMobile)()
+    }
+
+    function Km(mm) {
+      let {
+        disabled: xm,
+        openFolderPicker: Qm,
+        onFiles: nm
+      } = mm;
+      const {
+        t: Km
+      } = (0, Om.A)(), ym = (0, am.useRef)(null);
+      return (0, Ym.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, Ym.jsx)("input", {
+          ref: ym,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(mm) {
+            const xm = Array.from(mm.target.files);
+            mm.target.value = "", nm(xm)
+          }
+        }), cm() && (0, Ym.jsx)(Xm.f, {
+          disabled: xm,
+          onClick: Qm,
+          children: Km("general:chooseFolder")
+        }), (0, Ym.jsx)(Xm.f, {
+          disabled: xm,
+          onClick: () => {
+            (0, gm.i)(ym.current)
+          },
+          children: Km("general:chooseZip")
+        })]
+      })
+    }
+  },
+  8736: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Vm,
+      f: () => Dm
+    });
+    var am = Qm(6807),
+      Xm = Qm(3154),
+      Om = Qm(54),
+      nm = Qm(1349),
+      gm = Qm.n(nm),
+      Ym = Qm(1523),
+      cm = Qm(1949),
+      Km = Qm(6803),
+      ym = Qm(1805),
+      em = Qm(8744),
+      Fm = Qm(8774),
+      bm = Qm(1375);
+
+    function Vm() {
+      var mm;
+      const [, xm] = (0, Om.useReducer)((mm => mm + 1), 0);
+
+      function Qm(mm) {
+        Km.b.setFromJson(mm, "player");
+        const Qm = Km.b.saveTexturePack(),
+          am = Km.b.toJson();
+        Qm.then((mm => {
+          mm && (0, Fm.b)(am)
+        })), xm()
+      }
+      async function nm(mm) {
+        if (Km.b.getId() !== mm.metaData.id) {
+          if (Km.b.getId() === Xm.r.CUSTOM && Km.b.getFromFolderName()) {
+            const mm = ym.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              tone: "destructive",
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await mm.getResult()) return
+          }
+          Qm(mm)
+        }
+      }
+      const gm = am.e,
+        Ym = [gm, ...Object.values(Xm.r).filter((mm => mm !== gm))];
+      return (0, bm.jsx)(bm.Fragment, {
+        children: (0, bm.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, bm.jsx)("div", {
+            className: "TexturePackList",
+            children: Ym.map((mm => (0, bm.jsx)(Dm, {
+              id: mm,
+              isSelected: mm === Km.b.getId(),
+              setSelected: nm
+            }, mm)))
+          }), Km.b.getId() === Xm.r.CUSTOM && (0, bm.jsx)(em.c, {
+            folderName: null !== (mm = Km.b.getFromFolderName()) && void 0 !== mm ? mm : null,
+            onTexturePackUpdated: function(mm) {
+              Qm(mm)
+            },
+            packOwner: "player"
+          })]
+        })
+      })
+    }
+
+    function Dm(mm) {
+      let {
+        id: xm,
+        isSelected: Qm,
+        setSelected: nm,
+        disabled: Km = !1
+      } = mm;
+      const [ym, em] = (0, Om.useState)(!0), [Fm, Vm] = (0, Om.useState)(""), [Dm, um] = (0, Om.useState)(""), [Pm, tm] = (0, Om.useState)(""), Jm = (0, Om.useRef)({});
+      return (0, Om.useEffect)((() => {
+        (0, am.n)(xm).then((mm => {
+          var xm;
+          mm && (Jm.current = mm, em(!1), Vm(Jm.current.metaData.name), um(Jm.current.metaData.author), tm(null !== (xm = Jm.current.metaData.previewImage) && void 0 !== xm ? xm : ""))
+        })).catch((mm => {
+          console.warn(`Failed to fetch texture pack ${xm}`, mm)
+        }))
+      }), [xm]), (0, bm.jsxs)(Ym.e, {
+        level: 3,
+        "data-pad-focusable": !0,
+        "aria-disabled": Km || void 0,
+        className: gm()("TexturePack", {
+          Selected: Qm,
+          Custom: xm === Xm.r.CUSTOM,
+          Disabled: Km
+        }),
+        onClick: () => {
+          ym || Km || nm(Jm.current)
+        },
+        children: [(0, bm.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: Pm ? `url(${Pm})` : void 0
+          }
+        }), ym && (0, bm.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, bm.jsx)(cm.c, {})
+        }), !ym && Fm && (0, bm.jsx)("div", {
+          className: "TexturePackName",
+          children: Fm
+        }), !ym && Dm && (0, bm.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: Dm
+        })]
+      })
+    }
+  },
+  8750: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => gm,
+      f: () => nm,
+      i: () => Om
+    });
+    var am = Qm(8753);
+    const Xm = [mm => mm.strict ? "strict" : "nonStrict", mm => mm.program];
+
+    function Om(mm, xm) {
+      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const am = {};
+      for (const Xm in Qm) am[Xm] = `\0${Xm}\0`;
+      return mm(xm, am).replace(/\0(\w+)\0/g, ((mm, xm) => Qm[xm]))
+    }
+
+    function nm(mm) {
+      return null === mm.file ? null : mm.line > 0 ? `${mm.file}:${mm.line}` : mm.file
+    }
+
+    function gm(mm) {
+      const xm = new Map(mm.map((mm => [Ym(mm).join("."), mm])));
+      if (0 === xm.size) return [];
+      const Qm = Km([...xm.values()]);
+      return 0 === Qm[0].length ? [] : Qm
+    }
+
+    function Ym(mm) {
+      return Xm.map((xm => xm(mm)))
+    }
+    const cm = Xm.map((mm => new Set(am.f.map(mm)).size));
+
+    function Km(mm) {
+      const xm = Xm.map((xm => new Set(mm.map(xm)))),
+        Qm = xm.reduce(((mm, xm) => mm * xm.size), 1),
+        am = xm.every(((mm, xm) => 1 === mm.size || mm.size === cm[xm]));
+      if (Qm === mm.length && am) return [Xm.filter(((mm, Qm) => 1 === xm[Qm].size)).map((xm => xm(mm[0])))];
+      let Om = null;
+      for (let nm = 0; nm < Xm.length; nm++) {
+        if (1 === xm[nm].size) continue;
+        const Qm = ym(mm, Xm[nm]).flatMap(Km);
+        (null === Om || Qm.length < Om.length) && (Om = Qm)
+      }
+      return Om
+    }
+
+    function ym(mm, xm) {
+      const Qm = new Map;
+      for (const Xm of mm) {
+        var am;
+        const mm = xm(Xm);
+        Qm.set(mm, [...null !== (am = Qm.get(mm)) && void 0 !== am ? am : [], Xm])
+      }
+      return [...Qm.values()]
+    }
+  },
+  55474: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      runClientGameMessage: () => Bm
+    });
+    var am = Qm(4201),
+      Xm = Qm(127),
+      Om = Qm(4226),
+      nm = Qm(1747),
+      gm = Qm(39372),
+      Ym = Qm(8710),
+      cm = Qm(1349),
+      Km = Qm.n(cm),
+      ym = Qm(54),
+      em = Qm(1805),
+      Fm = Qm(1934),
+      bm = Qm(135),
+      Vm = Qm(1469),
+      Dm = Qm(1835),
+      um = Qm(1523),
+      Pm = Qm(1577),
+      tm = Qm(1375);
+
+    function Jm(mm) {
+      let {
+        onFilePicked: xm
+      } = mm;
+      const {
+        t: Qm
+      } = (0, Vm.A)(), [am, Xm] = (0, ym.useState)(null), {
+        getRootProps: Om,
+        getInputProps: nm,
+        isDragActive: gm
+      } = (0, Ym.c)({
+        onDrop: mm => {
+          mm.length > 0 && Xm(mm[0])
+        },
+        useFsAccessApi: !1
+      }), cm = am && am.size > 1024 * bm.yc;
+      return (0, tm.jsxs)("div", {
+        className: "SchematicUploadContainer",
+        children: [(0, tm.jsxs)("div", {
+          ...Om({
+            className: Km()("SchematicUpload", {
+              ActiveDrag: gm
+            })
+          }),
+          children: [(0, tm.jsx)("input", {
+            ...nm({
+              accept: ".bloxdschem"
+            })
+          }), !gm && am ? (0, tm.jsxs)(tm.Fragment, {
+            children: [(0, tm.jsx)("div", {
+              className: Km()("SchematicUploadIcon", "Active", {
+                TooBig: cm
+              }),
+              children: (0, tm.jsx)(Dm.d, {
+                name: "file-lines"
+              })
+            }), (0, tm.jsx)("div", {
+              className: "SchematicUploadInstructions Active",
+              children: am.name
+            })]
+          }) : (0, tm.jsxs)(tm.Fragment, {
+            children: [(0, tm.jsx)("div", {
+              className: "SchematicUploadIcon",
+              children: (0, tm.jsx)(Dm.d, {
+                name: "up-from-bracket"
+              })
+            }), (0, tm.jsx)("div", {
+              className: "SchematicUploadInstructions",
+              children: Qm("worldBuilder:dragAFileHere")
+            })]
+          })]
+        }), (0, tm.jsx)(Fm.l, {
+          disabled: cm || !am,
+          className: "SchematicUploadButton",
+          onClick: () => {
+            !cm && am && xm(am)
+          },
+          children: cm ? Qm("worldBuilder:fileTooBig", {
+            maxSizeKb: bm.yc
+          }) : Qm("worldBuilder:upload")
+        })]
+      })
+    }
+
+    function Am(mm) {
+      let {
+        ownedSchematics: xm,
+        onClose: Qm,
+        onChosenPreset: am,
+        onChosenFile: Xm
+      } = mm;
+      const {
+        t: Om
+      } = (0, Vm.A)();
+      return (0, tm.jsxs)(tm.Fragment, {
+        children: [(0, tm.jsx)(Pm.c, {
+          role: "heading",
+          "aria-level": 1,
+          children: Om("worldBuilder:loadSchematic")
+        }), (0, tm.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: [(0, tm.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: Om("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, tm.jsx)(um.e, {
+            level: 2,
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, tm.jsx)(gm.e, {
+              schematics: xm,
+              onSchematicPicked: mm => {
+                am(mm.schematicId), Qm()
+              },
+              loading: !1,
+              disableAutoExport: !0
+            })
+          }), (0, tm.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: Om("worldBuilder:uploadNewSchematic")
+          }), (0, tm.jsx)(Jm, {
+            onFilePicked: async mm => {
+              try {
+                await Xm(mm)
+              } catch (xm) {
+                console.warn("Schematic upload failed", xm)
+              } finally {
+                Qm()
+              }
+            }
+          })]
+        })]
+      })
+    }
+    var Zm = Qm(8655),
+      km = Qm(2307),
+      om = Qm(7469),
+      Sm = Qm(715);
+
+    function Tm(mm) {
+      var xm;
+      let {
+        ownedSchematics: Qm,
+        onClose: am,
+        onChosenEdit: Xm,
+        onChosenNew: Om,
+        onChosenDownload: nm
+      } = mm;
+      const {
+        t: Ym
+      } = (0, Vm.A)(), [cm, Km] = (0, ym.useState)("choose"), [em, bm] = (0, ym.useState)(null), [Dm, Jm] = (0, ym.useState)(null);
+      return (0, tm.jsxs)(tm.Fragment, {
+        children: [(0, tm.jsx)(Pm.c, {
+          role: "heading",
+          "aria-level": 1,
+          children: Ym("worldBuilder:saveSchematic")
+        }), (0, tm.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: ["choose" === cm && (0, tm.jsxs)(tm.Fragment, {
+            children: [(0, tm.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: Ym("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, tm.jsx)(um.e, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, tm.jsx)(gm.e, {
+                schematics: Qm,
+                onSchematicPicked: mm => {
+                  bm(mm.schematicId), Jm("existing"), Km("save")
+                },
+                loading: !1,
+                disableAutoExport: !1
+              })
+            }), (0, tm.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: Ym("general:otherOptions")
+            }), (0, tm.jsxs)("div", {
+              className: "OtherOptions",
+              children: [(0, tm.jsx)(Fm.l, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  Jm("new"), Km("save")
+                },
+                children: Ym("worldBuilder:saveAsNewSchematic")
+              }), (0, tm.jsx)(Fm.f, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  Jm("file"), Km("save")
+                },
+                children: Ym("worldBuilder:downloadSchematic")
+              })]
+            })]
+          }), "choose" !== cm && (0, tm.jsx)(rm, {
+            type: Dm,
+            ownedSchematics: Qm,
+            onSubmit: (mm, xm, Qm) => {
+              "file" === Dm ? nm(xm, mm) : "new" === Dm ? Om(xm, Qm, mm) : Xm(em, xm, Qm, mm), am()
+            },
+            onBack: () => {
+              Km("choose")
+            },
+            prepopName: "existing" === Dm ? null === (xm = Qm.find((mm => mm.schematicId === em))) || void 0 === xm ? void 0 : xm.name : null
+          })]
+        })]
+      })
+    }
+
+    function rm(mm) {
+      let {
+        type: xm,
+        prepopName: Qm,
+        ownedSchematics: am,
+        onSubmit: Xm,
+        onBack: Om
+      } = mm;
+      const {
+        t: nm
+      } = (0, Vm.A)(), [gm, Ym] = (0, ym.useState)(""), [cm, em] = (0, ym.useState)(""), [bm, Dm] = (0, ym.useState)(null), [um, Pm] = (0, ym.useState)(!0), Jm = mm => {
+        var Xm;
+        mm = null !== (Xm = mm) && void 0 !== Xm ? Xm : gm;
+        const Om = (0, Sm.ib)(mm, "new" === xm || "existing" === xm && mm !== Qm);
+        return Om ? (Dm(nm(Om.translationKey, Om.params)), !1) : "new" === xm && am.find((xm => xm.name === mm)) ? (Dm(nm("worldBuilder:schematicAlreadyExists")), !1) : (Dm(null), !0)
+      };
+      return (0, tm.jsxs)("div", {
+        className: "SaveSchematicWindow",
+        children: [(0, tm.jsx)("h2", {
+          className: "SchematicPopupSubtitle",
+          children: nm("general:name")
+        }), (0, tm.jsx)(km.b, {
+          className: Km()("SaveSchematicName", {
+            Error: bm
+          }),
+          forcedText: Qm,
+          onValueChange: mm => {
+            Ym(mm), Jm(mm)
+          },
+          placeholderText: nm("worldBuilder:schematicNamePlaceholder"),
+          maxLength: Sm.Y
+        }), (0, tm.jsx)("h2", {
+          className: Km()("SaveSchematicError", {
+            Hidden: !bm
+          }),
+          children: bm
+        }), (0, tm.jsx)("h2", {
+          className: Km()("SchematicPopupSubtitle", {
+            Hidden: "file" === xm
+          }),
+          children: nm("general:description")
+        }), (0, tm.jsx)(km.b, {
+          className: Km()("SaveSchematicDescription", {
+            Hidden: "file" === xm
+          }),
+          onValueChange: em,
+          placeholderText: nm("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: Sm.X,
+          useTextarea: !0
+        }), (0, tm.jsxs)("div", {
+          className: Km()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === xm
+          }),
+          children: [(0, tm.jsx)(om.c, {
+            checked: um,
+            onChange: mm => {
+              Pm(mm.target.checked)
+            },
+            disabled: !1,
+            className: "SaveSchematicCheckbox"
+          }), (0, tm.jsx)("h1", {
+            className: "SchematicPopupSubtitle",
+            children: nm("existing" === xm ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+          })]
+        }), "existing" === xm && (0, tm.jsx)("div", {
+          className: "SaveSchematicLobbyCodeWarning",
+          children: nm("worldBuilder:lobbyCodeWarning")
+        }), (0, tm.jsxs)("div", {
+          className: "SaveSchematicButtons",
+          children: [(0, tm.jsx)(Fm.l, {
+            className: "SaveSchematicButton",
+            onClick: () => {
+              Jm() && Xm(um, gm, cm)
+            },
+            children: nm("file" === xm ? "general:download" : "general:save")
+          }), (0, tm.jsx)(Fm.T, {
+            className: "SaveSchematicButton",
+            onClick: Om,
+            children: nm("general:cancel")
+          })]
+        })]
+      })
+    }
+    var dm = Qm(1994),
+      sm = Qm(1501),
+      Gm = Qm(1397);
+    async function fm(mm) {
+      var xm;
+      let Qm;
+      try {
+        const xm = await Gm.userContextManager.getCurrentUserContext();
+        Qm = await dm.b.makeSocialApiRequest("/social/get-custom-game-live-counts", xm, {
+          schematicId: mm
+        })
+      } catch (Om) {
+        return console.warn("Couldn't count a custom game's players before saving over it", Om), !0
+      }
+      if (!((null === (xm = Qm) || void 0 === xm ? void 0 : xm.players) >= 1)) return !0;
+      const am = function(mm) {
+          let {
+            lobbies: xm,
+            players: Qm
+          } = mm;
+          return xm > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : Qm > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(Qm),
+        Xm = (0, Vm.n)(sm.g.get().getCurrentLanguageCode(), am);
+      return !0 === await em.NotificationProvider.showPromptPopup({
+        icon: "rocket-launch",
+        title: am,
+        textOpts: {
+          title: {
+            lobbies: Qm.lobbies.toLocaleString(Xm),
+            players: Qm.players.toLocaleString(Xm)
+          }
+        },
+        confirmText: "general:save",
+        cancelText: "general:cancel",
+        tone: "destructive",
+        unlockPointerKey: "gameUpdatePrompt",
+        middleScreenPopupContainerClassName: "GameUpdatePrompt"
+      }).getResult()
+    }
+    var hm = Qm(2695),
+      Um = Qm(1485),
+      Nm = Qm(2403),
+      wm = Qm(42900);
+    let Im = null;
+
+    function Em(mm) {
+      hm.gameBridge.send("sendChatMessage", {
+        DK: `//export ${mm}`,
+        channelName: null
+      })
+    }
+
+    function Bm(mm, xm) {
+      if ("devDownloadJson" !== mm) ! function(mm, xm) {
+        const Qm = Um.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, nm.e)().websocketUrl);
+        let Ym = !1;
+        const cm = async (mm, xm) => {
+          if (Ym) return;
+          Ym = !0;
+          const {
+            gameNameWithVariation: am,
+            lobbyName: Xm
+          } = (0, nm.e)(), gm = {
+            gameNameWithVariation: am,
+            lobbyName: Xm
+          };
+          return await (0, Gm.postJsonWithMetricsCookiesAndJsonResponse)(`${Qm}/schematic/${mm}`, Om.n[mm].toBuffer({
+            ...gm,
+            ...xm
+          }), {
+            retries: 1
+          })
+        };
+        if ("Plugin|WorldBuilder|SaveSchematic" === mm) {
+          let mm = !1;
+          ! function(mm) {
+            let {
+              ownedSchematics: xm,
+              onChosenDownload: Qm,
+              onChosenEdit: am,
+              onChosenNew: Xm,
+              onClose: Om
+            } = mm;
+            em.NotificationProvider.showCustomPopup({
+              body: mm => (0, tm.jsx)(Tm, {
+                ownedSchematics: xm,
+                onChosenDownload: Qm,
+                onChosenEdit: am,
+                onChosenNew: Xm,
+                onClose: mm
+              }),
+              middleScreenPopupClassName: "SchematicPopup",
+              onClose: Om,
+              unlockPointerKey: "schematicSaverPopup"
+            })
+          }({
+            ownedSchematics: xm,
+            onChosenDownload: (mm, xm) => {
+              cm("download-schematic", {
+                name: mm,
+                includeLobbyCode: xm
+              }).then((xm => {
+                let {
+                  buffer: {
+                    data: Qm
+                  }
+                } = xm;
+                const Xm = am.CK.from(Qm);
+                (0, Nm.downloadBlob)(new Blob([Xm], {
+                  type: "application/octet-stream"
+                }), `${mm}.bloxdschem`)
+              }))
+            },
+            onClose: () => {
+              if (mm) return;
+              cm("cancel", {})
+            },
+            onChosenEdit: (xm, Qm, am, Xm) => {
+              const Om = {
+                schematicId: xm,
+                name: Qm,
+                description: am,
+                includeLobbyCode: Xm
+              };
+              mm = !0, fm(xm).then((mm => {
+                if (mm) cm("save-to-profile", Om);
+                else {
+                  cm("cancel", {})
+                }
+              }))
+            },
+            onChosenNew: (mm, xm, Qm) => {
+              cm("save-to-profile", {
+                schematicId: null,
+                name: mm,
+                description: xm,
+                includeLobbyCode: Qm
+              })
+            }
+          })
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === mm) ! function(mm) {
+          let {
+            ownedSchematics: xm,
+            onChosenFile: Qm,
+            onChosenPreset: am,
+            onClose: Xm
+          } = mm;
+          em.NotificationProvider.showCustomPopup({
+            body: mm => (0, tm.jsx)(Am, {
+              ownedSchematics: xm,
+              onChosenFile: Qm,
+              onChosenPreset: am,
+              onClose: mm
+            }),
+            middleScreenPopupClassName: "SchematicPopup",
+            onClose: Xm,
+            unlockPointerKey: "schematicLoaderPopup"
+          })
+        }({
+          ownedSchematics: xm,
+          onChosenFile: async mm => {
+            const xm = am.CK.from(await mm.arrayBuffer()),
+              {
+                gameNameWithVariation: Xm,
+                lobbyName: gm
+              } = (0, nm.e)();
+            await (0, Gm.postBinaryWithMetricsCookiesAndCustomResponse)(`${Qm}/schematic/upload-schematic`, Om.n["upload-schematic"].toBuffer({
+              gameNameWithVariation: Xm,
+              lobbyName: gm,
+              schematic: xm
+            }), {
+              retries: 1
+            }, Gm.HttpPayloadType.json)
+          },
+          onChosenPreset: mm => {
+            cm("load-from-profile", {
+              schematicId: mm
+            })
+          },
+          onClose: () => {
+            cm("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ListSchematics" === mm)(0, gm.i)({
+          ownedSchematics: Array.isArray(xm) ? xm : xm.schematics,
+          currentWorldSchematicId: Array.isArray(xm) ? null : xm.currentWorldSchematicId,
+          onClose: () => {
+            cm("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ExportWorld" === mm) {
+          var Km;
+          const mm = null !== (Km = xm.schematic) && void 0 !== Km ? Km : xm;
+          (0, Zm.k)({
+            schematic: mm,
+            inSourceWorld: mm.schematicId === xm.currentWorldSchematicId,
+            presetGameCategory: (0, wm.k)(),
+            onClose: () => {
+              cm("cancel", {})
+            }
+          })
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === mm) {
+          var ym;
+          if (!Array.isArray(xm) || "string" !== typeof xm[0] || "string" !== typeof xm[1]) return;
+          const [mm, Qm] = xm;
+          if ((null === (ym = Im) || void 0 === ym ? void 0 : ym.token) === Qm) return void(null !== Im.answer && Em(Im.answer));
+          const am = {
+            token: Qm,
+            answer: null
+          };
+          Im = am, fm(mm).then((mm => {
+            am.answer = `${mm?Xm.j:Xm.i}${Qm}`, Em(am.answer)
+          }))
+        } else console.error(`Unknown plugin message type ${mm}`)
+      }(mm, xm);
+      else {
+        const mm = JSON.stringify(xm.data, null, 2);
+        (0, Nm.downloadBlob)(new Blob([mm], {
+          type: "application/json"
+        }), xm.filename)
+      }
+    }
+  },
+  8780: (mm, xm, Qm) => {
+    function am(mm, xm) {
+      return nm(mm, xm)
+    }
+
+    function Xm(mm, xm) {
+      return nm(Om(mm), Om(xm))
+    }
+
+    function Om(mm) {
+      var xm, Qm, am, Xm, Om;
+      return {
+        textureOverrides: null !== (xm = mm.textureOverrides) && void 0 !== xm ? xm : {},
+        modelOverrides: null !== (Qm = mm.modelOverrides) && void 0 !== Qm ? Qm : {},
+        skyBoxes: null !== (am = mm.skyBoxes) && void 0 !== am ? am : {},
+        customCss: null !== (Xm = mm.customCss) && void 0 !== Xm ? Xm : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (Om = mm.animations) && void 0 !== Om ? Om : {}
+      }
+    }
+
+    function nm(mm, xm) {
+      if (mm === xm) return !0;
+      if ("object" !== typeof mm || "object" !== typeof xm || null === mm || null === xm || Array.isArray(mm) !== Array.isArray(xm)) return !1;
+      const Qm = mm,
+        am = xm,
+        Xm = Object.keys(Qm);
+      return Xm.length === Object.keys(am).length && Xm.every((mm => Object.prototype.hasOwnProperty.call(am, mm) && nm(Qm[mm], am[mm])))
+    }
+    Qm.d(xm, {
+      e: () => Xm,
+      g: () => am
+    })
+  },
+  8774: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => nm,
+      e: () => gm
+    });
+    var am = Qm(3154),
+      Xm = Qm(8780);
+    let Om = null;
+
+    function nm(mm) {
+      Om = {
+        pack: mm.metaData.id === am.e ? null : mm
+      }
+    }
+
+    function gm(mm) {
+      return !(null === Om || !(0, Xm.g)(Om.pack, mm)) && (Om = null, !0)
+    }
+  },
+  8682: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      C: () => Vm,
+      E: () => Om,
+      H: () => gm,
+      L: () => cm,
+      e: () => nm,
+      f: () => Xm,
+      j: () => ym,
+      m: () => em,
+      q: () => Dm,
+      s: () => Ym,
+      t: () => am,
+      x: () => Fm,
+      y: () => bm
+    });
+    const am = ["public", "unlisted", "private"],
+      Xm = {
+        public: "Public",
+        unlisted: "Unlisted",
+        private: "Private"
+      },
+      Om = 20,
+      nm = {
+        adminLocked: "Lobby was locked by a Bloxd admin.",
+        banned: "Banned from lobby.",
+        private: "Lobby was locked by owner.",
+        notWhitelisted: "Only players on this world's whitelist can join."
+      },
+      gm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Ym = ["default", "customSchematic"],
+      cm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Km = ["survival", "peaceful", "creative"],
+      ym = ["default", "flat", "twoDimensions", "skyGrid"],
+      em = ["dayNight", "fallDamage", "survivalGuns"],
+      Fm = {
+        defaultGamemode: "survival",
+        mapType: "default",
+        plugins: {
+          dayNight: !0,
+          fallDamage: !1,
+          survivalGuns: !1
+        }
+      };
+
+    function bm(mm) {
+      return Km.includes(mm)
+    }
+
+    function Vm(mm) {
+      return ym.includes(mm)
+    }
+    const Dm = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);

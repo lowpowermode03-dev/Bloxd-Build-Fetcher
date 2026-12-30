@@ -1,39 +1,39 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  56205: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      createWorldgenWorker: () => Fm,
-      prefetchWorldgenWorker: () => Bm,
-      stopWorldgenWorkerPrefetch: () => Pm,
-      worldgenWorkerReady: () => Dm,
-      worldgenWorkerScriptUrl: () => Lm
+  55956: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      createWorldgenWorker: () => Km,
+      prefetchWorldgenWorker: () => gm,
+      stopWorldgenWorkerPrefetch: () => Ym,
+      worldgenWorkerReady: () => nm,
+      worldgenWorkerScriptUrl: () => cm
     });
-    const dm = new(Um(42378).d)(new URL(Um.p + Um.u(98), Um.b), {
+    const am = new(Qm(41985).b)(new URL(Qm.p + Qm.u(98), Qm.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let xm = !1,
-      Am = !1;
+    let Xm = !1,
+      Om = !1;
 
-    function Dm() {
-      return xm = !0, dm.ready()
+    function nm() {
+      return Xm = !0, am.ready()
     }
 
-    function Bm() {
-      dm.ready()
+    function gm() {
+      am.ready()
     }
 
-    function Pm() {
-      xm || Am || (Am = !0, dm.cancel())
+    function Ym() {
+      Xm || Om || (Om = !0, am.cancel())
     }
 
-    function Lm() {
-      return dm.href
+    function cm() {
+      return am.href
     }
 
-    function Fm() {
-      return dm.start()
+    function Km() {
+      return am.start()
     }
   }
 };

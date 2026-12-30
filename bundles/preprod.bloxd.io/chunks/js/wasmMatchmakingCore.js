@@ -1,46 +1,46 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  42716: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      d: () => Oh,
-      f: () => Zh,
-      h: () => Rh
+  42609: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => gm,
+      e: () => nm,
+      f: () => Ym,
+      h: () => cm
     });
-    let xh = 0;
-    const Vh = new Set;
+    let am = 0;
+    const Xm = new Set;
 
-    function kh() {
-      for (const hh of [...Vh]) hh()
+    function Om() {
+      for (const mm of [...Xm]) mm()
     }
 
-    function Oh(hh) {
-      let bh = !0;
-      xh++, 1 === xh && kh();
-      const Bh = () => {
-        bh && (bh = !1, null === hh || void 0 === hh || hh.removeEventListener("abort", Bh), xh--, 0 === xh && kh())
+    function nm(mm) {
+      let xm = !0;
+      am++, 1 === am && Om();
+      const Qm = () => {
+        xm && (xm = !1, null === mm || void 0 === mm || mm.removeEventListener("abort", Qm), am--, 0 === am && Om())
       };
-      return null !== hh && void 0 !== hh && hh.aborted ? Bh() : null === hh || void 0 === hh || hh.addEventListener("abort", Bh, {
+      return null !== mm && void 0 !== mm && mm.aborted ? Qm() : null === mm || void 0 === mm || mm.addEventListener("abort", Qm, {
         once: !0
-      }), Bh
+      }), Qm
     }
 
-    function vh(hh, bh) {
-      const Bh = Oh(bh);
-      return hh.then(Bh, Bh), hh
+    function gm(mm, xm) {
+      const Qm = nm(xm);
+      return mm.then(Qm, Qm), mm
     }
 
-    function Zh() {
-      return xh > 0
+    function Ym() {
+      return am > 0
     }
 
-    function Rh(hh) {
-      return Vh.add(hh), () => {
-        Vh.delete(hh)
+    function cm(mm) {
+      return Xm.add(mm), () => {
+        Xm.delete(mm)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

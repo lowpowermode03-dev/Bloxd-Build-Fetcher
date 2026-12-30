@@ -2,17 +2,17 @@
  "context": {
   "module": "bloxd_wasm_models_bg",
   "environment": "bloxd.io",
-  "build": "sc9uua.5741bbec",
-  "url": "https://bloxd.io/static/media/bloxd_wasm_models_bg.786be39a8fad1b8d5434.wasm",
-  "sha256": "37ce4953d6d0fb69e239b3eceb58f54ec8a2a27bce1ebc2cbb8f6f9befbccb0f",
-  "analyzed_at": "2026-12-30T21:02:05+09:00",
-  "referenced_by": "205.js"
+  "build": "f61kqq.249dffbe",
+  "url": "https://bloxd.io/static/media/bloxd_wasm_models_bg.cee4d6e73210392de78a.wasm",
+  "sha256": "1ec358e5f84606ca5d427b4ef51fbccf6c64d5b312cbbe9b4f0de44d06da9bdc",
+  "analyzed_at": "2026-12-31T01:33:19+09:00",
+  "referenced_by": "206.js"
  },
  "facts": {
   "schema": 1,
   "header": {
    "version": 1,
-   "size": 482299
+   "size": 482059
   },
   "sections": [
    {
@@ -77,7 +77,7 @@
    {
     "id": 11,
     "name": "data",
-    "bytes": 80585,
+    "bytes": 80345,
     "count": 197
    },
    {
@@ -137,36 +137,36 @@
   },
   "imports": [
    {
-    "module": "I5vq",
-    "name": "u2xN",
+    "module": "bIw6",
+    "name": "Bnat",
     "kind": "func",
     "index": 0,
     "type": "(i32) -> ()"
    },
    {
-    "module": "I5vq",
-    "name": "vo5s",
+    "module": "bIw6",
+    "name": "HexZ",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "I5vq",
-    "name": "BiVI",
+    "module": "bIw6",
+    "name": "Gaku",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "I5vq",
-    "name": "mcsq",
+    "module": "bIw6",
+    "name": "PqUx",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "I5vq",
-    "name": "w426",
+    "module": "bIw6",
+    "name": "Hbgh",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -174,124 +174,46 @@
   ],
   "exports": [
    {
-    "name": "HRaD",
-    "kind": "func",
-    "index": 221,
-    "type": "(i32) -> ()"
-   },
-   {
-    "name": "S5tg",
-    "kind": "func",
-    "index": 138,
-    "type": "(i32 i32) -> ()"
-   },
-   {
-    "name": "XmWk",
-    "kind": "func",
-    "index": 74,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "XyNC",
-    "kind": "func",
-    "index": 214,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "wnnm",
-    "kind": "func",
-    "index": 246,
-    "type": "() -> ()"
-   },
-   {
-    "name": "gE6b",
+    "name": "Eb4D",
     "kind": "func",
     "index": 153,
     "type": "() -> (i32)"
    },
    {
-    "name": "sZZB",
-    "kind": "func",
-    "index": 268,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "CPwL",
-    "kind": "func",
-    "index": 274,
-    "type": "(i32 i32 i32) -> ()"
-   },
-   {
-    "name": "UxAV",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "Mr9d",
-    "kind": "func",
-    "index": 49,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "hTQW",
-    "kind": "func",
-    "index": 291,
-    "type": "(i32) -> (i32)"
-   },
-   {
-    "name": "kZAv",
-    "kind": "func",
-    "index": 247,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "xdLn",
-    "kind": "func",
-    "index": 246,
-    "type": "() -> ()"
-   },
-   {
-    "name": "MFyD",
-    "kind": "func",
-    "index": 292,
-    "type": "(i32) -> ()"
-   },
-   {
-    "name": "gKPH",
-    "kind": "func",
-    "index": 294,
-    "type": "() -> (i32)"
-   },
-   {
-    "name": "Uao4",
+    "name": "vWpX",
     "kind": "func",
     "index": 259,
     "type": "() -> (i32 i32)"
    },
    {
-    "name": "Y1jD",
+    "name": "kiXL",
     "kind": "func",
-    "index": 249,
-    "type": "(i32 i32 i32 i32) -> (i32)"
+    "index": 274,
+    "type": "(i32 i32 i32) -> ()"
    },
    {
-    "name": "O5M3",
+    "name": "J7xe",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "yWKT",
     "kind": "func",
-    "index": 93,
+    "index": 294,
     "type": "() -> (i32)"
    },
    {
-    "name": "WTb8",
+    "name": "HhQs",
     "kind": "func",
-    "index": 253,
-    "type": "(i32 i32 i32 i32) -> (i32 i32)"
+    "index": 291,
+    "type": "(i32) -> (i32)"
    },
    {
-    "name": "qmzw",
-    "kind": "global",
-    "index": 1,
-    "type": ""
+    "name": "dsOA",
+    "kind": "func",
+    "index": 246,
+    "type": "() -> ()"
    },
    {
     "name": "memory",
@@ -300,10 +222,88 @@
     "type": ""
    },
    {
-    "name": "QB2l",
+    "name": "jrYt",
+    "kind": "func",
+    "index": 246,
+    "type": "() -> ()"
+   },
+   {
+    "name": "NpDQ",
+    "kind": "func",
+    "index": 292,
+    "type": "(i32) -> ()"
+   },
+   {
+    "name": "hv5I",
     "kind": "func",
     "index": 257,
     "type": "(i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "gKKP",
+    "kind": "func",
+    "index": 214,
+    "type": "(i32) -> (i32)"
+   },
+   {
+    "name": "tOrf",
+    "kind": "func",
+    "index": 249,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "x98v",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "gteb",
+    "kind": "func",
+    "index": 247,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "obdR",
+    "kind": "func",
+    "index": 138,
+    "type": "(i32 i32) -> ()"
+   },
+   {
+    "name": "mcdh",
+    "kind": "func",
+    "index": 221,
+    "type": "(i32) -> ()"
+   },
+   {
+    "name": "bYM7",
+    "kind": "func",
+    "index": 268,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "uwDc",
+    "kind": "func",
+    "index": 253,
+    "type": "(i32 i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "SrDZ",
+    "kind": "func",
+    "index": 74,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "xfly",
+    "kind": "func",
+    "index": 49,
+    "type": "() -> (i32)"
+   },
+   {
+    "name": "k7XZ",
+    "kind": "func",
+    "index": 93,
+    "type": "() -> (i32)"
    }
   ],
   "globals": [
@@ -317,13 +317,13 @@
     "index": 1,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1133504"
+    "init": "i32.const 1133264"
    },
    {
     "index": 2,
     "type": "i32",
     "mutable": false,
-    "init": "i32.const 1133724"
+    "init": "i32.const 1133484"
    }
   ],
   "memories": [
@@ -353,106 +353,106 @@
   },
   "data": {
    "segments": 197,
-   "bytes": 78979,
+   "bytes": 78739,
    "details": [
     {
      "mode": 0,
      "offset": "i32.const 1048576",
-     "bytes": 9197
+     "bytes": 8965
     },
     {
      "mode": 0,
-     "offset": "i32.const 1057784",
+     "offset": "i32.const 1057552",
      "bytes": 285
     },
     {
      "mode": 0,
-     "offset": "i32.const 1058080",
+     "offset": "i32.const 1057848",
      "bytes": 253
     },
     {
      "mode": 0,
-     "offset": "i32.const 1058344",
+     "offset": "i32.const 1058112",
      "bytes": 379
     },
     {
      "mode": 0,
-     "offset": "i32.const 1058789",
+     "offset": "i32.const 1058557",
      "bytes": 51
     },
     {
      "mode": 0,
-     "offset": "i32.const 1058851",
+     "offset": "i32.const 1058619",
      "bytes": 9686
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068550",
-     "bytes": 187
+     "offset": "i32.const 1068318",
+     "bytes": 179
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068752",
+     "offset": "i32.const 1068512",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068768",
+     "offset": "i32.const 1068528",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068784",
+     "offset": "i32.const 1068544",
      "bytes": 1
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068800",
+     "offset": "i32.const 1068560",
      "bytes": 2
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068816",
+     "offset": "i32.const 1068576",
      "bytes": 2
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068832",
+     "offset": "i32.const 1068592",
      "bytes": 2
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068848",
+     "offset": "i32.const 1068608",
      "bytes": 3
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068864",
+     "offset": "i32.const 1068624",
      "bytes": 3
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068880",
+     "offset": "i32.const 1068640",
      "bytes": 3
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068896",
+     "offset": "i32.const 1068656",
      "bytes": 3
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068912",
+     "offset": "i32.const 1068672",
      "bytes": 4
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068928",
+     "offset": "i32.const 1068688",
      "bytes": 4
     },
     {
      "mode": 0,
-     "offset": "i32.const 1068944",
+     "offset": "i32.const 1068704",
      "bytes": 4
     }
    ],
@@ -1256,7 +1256,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "4b233f2c18cb9225.894",
+   "module_name": "f124ee5935baa7af.894",
    "producers": {}
   },
   "strings": [
@@ -1277,7 +1277,7 @@
     "text": "Unexpected number of faces at endstart face configInvalid left_most_corner for vert_xMore faces than expected in start face configUnexpected number of vertices after first passTOPOLOGY_CDegenerate fac"
    },
    {
-    "len": 765,
+    "len": 764,
     "text": "Failed to allocate corner tableAttribute byte range overflowFailed to allocate mesh facesMetadata entry data size too largeStream ends before the prediction transform typeFailed to decode the entropy-"
    },
    {
@@ -1373,22 +1373,6 @@
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_normal_octahedron_canonicalized_decoding_transform.rs"
    },
    {
-    "len": 121,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/sort/stable/quicksort.rs"
-   },
-   {
-    "len": 121,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/navigate.rs"
-   },
-   {
-    "len": 117,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/node.rs"
-   },
-   {
-    "len": 115,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/iter/adapters/step_by.rs"
-   },
-   {
     "len": 108,
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_constrained_multi_parallelogram.rs"
    },
@@ -1413,16 +1397,8 @@
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_traversal_valence_decoder.rs"
    },
    {
-    "len": 101,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs"
-   },
-   {
     "len": 100,
     "text": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWWXYZ[\\]^_`abcdeeffgghhijklmnopqrstuvwxyz{|}~"
-   },
-   {
-    "len": 99,
-    "text": "h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/sync.rs"
    },
    {
     "len": 97,
@@ -1438,11 +1414,19 @@
    },
    {
     "len": 95,
+    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/stable/quicksort.rs"
+   },
+   {
+    "len": 95,
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_integer_attribute_decoder.rs"
    },
    {
     "len": 95,
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_generic_attribute_decoder.rs"
+   },
+   {
+    "len": 95,
+    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/collections/btree/navigate.rs"
    },
    {
     "len": 95,
@@ -1473,12 +1457,20 @@
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/attribute_quantization_transform.rs"
    },
    {
+    "len": 91,
+    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/collections/btree/node.rs"
+   },
+   {
     "len": 90,
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_parallelogram.rs"
    },
    {
     "len": 90,
     "text": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefgmnopqrstuvwxyz{|}~"
+   },
+   {
+    "len": 89,
+    "text": "/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/iter/adapters/step_by.rs"
    },
    {
     "len": 89,
@@ -1499,21 +1491,20 @@
    {
     "len": 83,
     "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_decoder.rs"
+   },
+   {
+    "len": 82,
+    "text": "d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_delta.rs"
+   },
+   {
+    "len": 82,
+    "text": "Predictor was selected but not initializedassertion failed: src.len() == dst.len()"
    }
   ],
   "parse_errors": [],
   "function_names": {}
  },
  "history": [
-  {
-   "build": "6mv4m.1f885a5a",
-   "at": "2026-12-22T06:32:48+09:00",
-   "size": 479536,
-   "sha256": "aa8ab38b7c41ed62",
-   "functions": 290,
-   "exports": 22,
-   "imports": 5
-  },
   {
    "build": "n07lhx.7a0e17e6",
    "at": "2026-12-23T01:01:56+09:00",
@@ -1609,6 +1600,15 @@
    "at": "2026-12-30T21:02:05+09:00",
    "size": 482299,
    "sha256": "37ce4953d6d0fb69",
+   "functions": 291,
+   "exports": 22,
+   "imports": 5
+  },
+  {
+   "build": "f61kqq.249dffbe",
+   "at": "2026-12-31T01:33:19+09:00",
+   "size": 482059,
+   "sha256": "1ec358e5f84606ca",
    "functions": 291,
    "exports": 22,
    "imports": 5

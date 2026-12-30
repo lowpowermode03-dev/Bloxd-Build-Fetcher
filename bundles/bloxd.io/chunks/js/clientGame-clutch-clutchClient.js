@@ -1,18 +1,18 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  66300: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => dm
+  66025: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => am
     });
-    const dm = function(mm, Hm, Um) {
-      let dm;
+    const am = function(mm, xm, Qm) {
+      let am;
       return {
         onCreate: mm => {
-          dm = mm
+          am = mm
         },
-        onPlayerAltAction: (mm, Hm, Um, xm, Am, Dm) => {
-          Dm && "Mesh" === dm.getEntityType(Dm) && "Quartermaster" === dm.getEntityName(Dm) && dm.openShop(mm, !1, "Armoury")
+        onPlayerAltAction: (mm, xm, Qm, Xm, Om, nm) => {
+          nm && "Mesh" === am.getEntityType(nm) && "Quartermaster" === am.getEntityName(nm) && am.openShop(mm, !1, "Armoury")
         }
       }
     }

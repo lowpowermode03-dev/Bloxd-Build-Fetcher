@@ -7555,6 +7555,26 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+@container (max-height: 8em) {
+  .CandyCanePackBackground.PackBackgroundSimple.PackBackgroundLight .CandyCanePackBackgroundInner .CandyCaneWrap .CandyCane {
+    filter: none
+  }
+
+  .CandyCanePackBackground.PackBackgroundSimple.PackBackgroundLight .CandyCanePackBackgroundInner .CandyCanePeppermint {
+    background: #fff7f8;
+    box-shadow: 0 0 0 .08em #ac293d;
+    opacity: 1
+  }
+
+  .CandyCanePackBackground.PackBackgroundSimple.PackBackgroundLight .CandyCanePackBackgroundInner .CandyCanePeppermint:after {
+    background: url(data:image/webp;base64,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) 50%/100% 100% no-repeat;
+    content: "";
+    image-rendering: pixelated;
+    inset: 0;
+    position: absolute
+  }
+}
+
 .CandyCanePackBackground.PackBackgroundSimple.CandyCaneBaked.ChatMessageBackground .CandyCanePackBackgroundInner:before {
   background: url(/static/media/candy-cane-speckles.2569b1bb3cdfaab97c8b.svg) 0 0/100% 100% no-repeat
 }
@@ -7703,6 +7723,15 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 @media(pointer:coarse) {
   .JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
     background-image: url(/static/media/jingle-bell.153bb0ff49b858efd591.webp)
+  }
+}
+
+@container (max-height: 8em) {
+
+  .JingleBellsPackBackground.PackBackgroundSimple.PackBackgroundLight .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell,
+  .JingleBellsPackBackground.PackBackgroundSimple.PackBackgroundLight .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagGarland,
+  .JingleBellsPackBackground.PackBackgroundSimple.PackBackgroundLight .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleSwagHang.JingleMistletoe {
+    filter: none
   }
 }
 
@@ -7926,6 +7955,33 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 @media(pointer:coarse) {
   .SnowflakesPackBackground.PackBackgroundSimple .SnowflakesPackBackgroundInner .SnowflakesCrystal .SnowflakesCrystalSpin {
     background-image: url(/static/media/snowflakes-crystal.c143892bc1a0e1fdea4c.webp)
+  }
+}
+
+@container (max-height: 8em) {
+  .SnowflakesPackBackground.PackBackgroundSimple.PackBackgroundLight .SnowflakesPackBackgroundInner .SnowflakesCrystal .SnowflakesCrystalSpin {
+    filter: none
+  }
+
+  .SnowflakesPackBackground.PackBackgroundSimple.PackBackgroundLight .SnowflakesPackBackgroundInner .SnowflakesSnowLayer {
+    background: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27><g fill=%27%23ffffff%27><g fill-opacity=%270.24%27><circle cx=%27-1%25%27 cy=%2745%25%27 r=%271.75%27/><circle cx=%27-1%25%27 cy=%2795%25%27 r=%271.75%27/><circle cx=%274.4%25%27 cy=%2729%25%27 r=%271.75%27/><circle cx=%274.4%25%27 cy=%2779%25%27 r=%271.75%27/><circle cx=%2714%25%27 cy=%2715%25%27 r=%271.75%27/><circle cx=%2714%25%27 cy=%2765%25%27 r=%271.75%27/><circle cx=%2724.2%25%27 cy=%2741%25%27 r=%271.75%27/><circle cx=%2724.2%25%27 cy=%2791%25%27 r=%271.75%27/><circle cx=%2728.4%25%27 cy=%2723%25%27 r=%271.75%27/><circle cx=%2728.4%25%27 cy=%2773%25%27 r=%271.75%27/><circle cx=%2733.2%25%27 cy=%279%25%27 r=%271.75%27/><circle cx=%2733.2%25%27 cy=%2759%25%27 r=%271.75%27/><circle cx=%2733.2%25%27 cy=%27109%25%27 r=%271.75%27/><circle cx=%2742.8%25%27 cy=%2732%25%27 r=%271.75%27/><circle cx=%2742.8%25%27 cy=%2782%25%27 r=%271.75%27/><circle cx=%2754.8%25%27 cy=%276%25%27 r=%271.75%27/><circle cx=%2754.8%25%27 cy=%2756%25%27 r=%271.75%27/><circle cx=%2754.8%25%27 cy=%27106%25%27 r=%271.75%27/><circle cx=%2759%25%27 cy=%2745%25%27 r=%271.75%27/><circle cx=%2759%25%27 cy=%2795%25%27 r=%271.75%27/><circle cx=%2764.4%25%27 cy=%2729%25%27 r=%271.75%27/><circle cx=%2764.4%25%27 cy=%2779%25%27 r=%271.75%27/><circle cx=%2774%25%27 cy=%2715%25%27 r=%271.75%27/><circle cx=%2774%25%27 cy=%2765%25%27 r=%271.75%27/><circle cx=%2784.2%25%27 cy=%2741%25%27 r=%271.75%27/><circle cx=%2784.2%25%27 cy=%2791%25%27 r=%271.75%27/><circle cx=%2788.4%25%27 cy=%2723%25%27 r=%271.75%27/><circle cx=%2788.4%25%27 cy=%2773%25%27 r=%271.75%27/><circle cx=%2793.2%25%27 cy=%279%25%27 r=%271.75%27/><circle cx=%2793.2%25%27 cy=%2759%25%27 r=%271.75%27/><circle cx=%2793.2%25%27 cy=%27109%25%27 r=%271.75%27/><circle cx=%27102.8%25%27 cy=%2732%25%27 r=%271.75%27/><circle cx=%27102.8%25%27 cy=%2782%25%27 r=%271.75%27/></g><g fill-opacity=%270.62%27><circle cx=%27-1%25%27 cy=%2745%25%27 r=%271.25%27/><circle cx=%27-1%25%27 cy=%2795%25%27 r=%271.25%27/><circle cx=%274.4%25%27 cy=%2729%25%27 r=%271.25%27/><circle cx=%274.4%25%27 cy=%2779%25%27 r=%271.25%27/><circle cx=%2714%25%27 cy=%2715%25%27 r=%271.25%27/><circle cx=%2714%25%27 cy=%2765%25%27 r=%271.25%27/><circle cx=%2724.2%25%27 cy=%2741%25%27 r=%271.25%27/><circle cx=%2724.2%25%27 cy=%2791%25%27 r=%271.25%27/><circle cx=%2728.4%25%27 cy=%2723%25%27 r=%271.25%27/><circle cx=%2728.4%25%27 cy=%2773%25%27 r=%271.25%27/><circle cx=%2733.2%25%27 cy=%279%25%27 r=%271.25%27/><circle cx=%2733.2%25%27 cy=%2759%25%27 r=%271.25%27/><circle cx=%2733.2%25%27 cy=%27109%25%27 r=%271.25%27/><circle cx=%2742.8%25%27 cy=%2732%25%27 r=%271.25%27/><circle cx=%2742.8%25%27 cy=%2782%25%27 r=%271.25%27/><circle cx=%2754.8%25%27 cy=%276%25%27 r=%271.25%27/><circle cx=%2754.8%25%27 cy=%2756%25%27 r=%271.25%27/><circle cx=%2754.8%25%27 cy=%27106%25%27 r=%271.25%27/><circle cx=%2759%25%27 cy=%2745%25%27 r=%271.25%27/><circle cx=%2759%25%27 cy=%2795%25%27 r=%271.25%27/><circle cx=%2764.4%25%27 cy=%2729%25%27 r=%271.25%27/><circle cx=%2764.4%25%27 cy=%2779%25%27 r=%271.25%27/><circle cx=%2774%25%27 cy=%2715%25%27 r=%271.25%27/><circle cx=%2774%25%27 cy=%2765%25%27 r=%271.25%27/><circle cx=%2784.2%25%27 cy=%2741%25%27 r=%271.25%27/><circle cx=%2784.2%25%27 cy=%2791%25%27 r=%271.25%27/><circle cx=%2788.4%25%27 cy=%2723%25%27 r=%271.25%27/><circle cx=%2788.4%25%27 cy=%2773%25%27 r=%271.25%27/><circle cx=%2793.2%25%27 cy=%279%25%27 r=%271.25%27/><circle cx=%2793.2%25%27 cy=%2759%25%27 r=%271.25%27/><circle cx=%2793.2%25%27 cy=%27109%25%27 r=%271.25%27/><circle cx=%27102.8%25%27 cy=%2732%25%27 r=%271.25%27/><circle cx=%27102.8%25%27 cy=%2782%25%27 r=%271.25%27/></g></g></svg>") 0 0/100% 100% no-repeat;
+    height: 100%;
+    left: 0;
+    width: 100%
+  }
+
+  .SnowflakesPackBackground.PackBackgroundSimple.PackBackgroundLight .SnowflakesPackBackgroundInner .SnowflakesSnowLayer.SnowflakesSnowMid {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27><g fill=%27%23ffffff%27><g fill-opacity=%270.16%27><circle cx=%27-2.8%25%27 cy=%2710%25%27 r=%272.43%27/><circle cx=%27-2.8%25%27 cy=%2760%25%27 r=%272.43%27/><circle cx=%27-2.8%25%27 cy=%27110%25%27 r=%272.43%27/><circle cx=%278%25%27 cy=%274%25%27 r=%272.43%27/><circle cx=%278%25%27 cy=%2754%25%27 r=%272.43%27/><circle cx=%278%25%27 cy=%27104%25%27 r=%272.43%27/><circle cx=%2712.8%25%27 cy=%2735%25%27 r=%272.43%27/><circle cx=%2712.8%25%27 cy=%2785%25%27 r=%272.43%27/><circle cx=%2727.2%25%27 cy=%2717%25%27 r=%272.43%27/><circle cx=%2727.2%25%27 cy=%2767%25%27 r=%272.43%27/><circle cx=%2740.4%25%27 cy=%2743%25%27 r=%272.43%27/><circle cx=%2740.4%25%27 cy=%2793%25%27 r=%272.43%27/><circle cx=%2757.2%25%27 cy=%2710%25%27 r=%272.43%27/><circle cx=%2757.2%25%27 cy=%2760%25%27 r=%272.43%27/><circle cx=%2757.2%25%27 cy=%27110%25%27 r=%272.43%27/><circle cx=%2768%25%27 cy=%274%25%27 r=%272.43%27/><circle cx=%2768%25%27 cy=%2754%25%27 r=%272.43%27/><circle cx=%2768%25%27 cy=%27104%25%27 r=%272.43%27/><circle cx=%2772.8%25%27 cy=%2735%25%27 r=%272.43%27/><circle cx=%2772.8%25%27 cy=%2785%25%27 r=%272.43%27/><circle cx=%2787.2%25%27 cy=%2717%25%27 r=%272.43%27/><circle cx=%2787.2%25%27 cy=%2767%25%27 r=%272.43%27/><circle cx=%27100.4%25%27 cy=%2743%25%27 r=%272.43%27/><circle cx=%27100.4%25%27 cy=%2793%25%27 r=%272.43%27/></g><g fill-opacity=%270.38%27><circle cx=%27-2.8%25%27 cy=%2710%25%27 r=%272.1%27/><circle cx=%27-2.8%25%27 cy=%2760%25%27 r=%272.1%27/><circle cx=%27-2.8%25%27 cy=%27110%25%27 r=%272.1%27/><circle cx=%278%25%27 cy=%274%25%27 r=%272.1%27/><circle cx=%278%25%27 cy=%2754%25%27 r=%272.1%27/><circle cx=%278%25%27 cy=%27104%25%27 r=%272.1%27/><circle cx=%2712.8%25%27 cy=%2735%25%27 r=%272.1%27/><circle cx=%2712.8%25%27 cy=%2785%25%27 r=%272.1%27/><circle cx=%2727.2%25%27 cy=%2717%25%27 r=%272.1%27/><circle cx=%2727.2%25%27 cy=%2767%25%27 r=%272.1%27/><circle cx=%2740.4%25%27 cy=%2743%25%27 r=%272.1%27/><circle cx=%2740.4%25%27 cy=%2793%25%27 r=%272.1%27/><circle cx=%2757.2%25%27 cy=%2710%25%27 r=%272.1%27/><circle cx=%2757.2%25%27 cy=%2760%25%27 r=%272.1%27/><circle cx=%2757.2%25%27 cy=%27110%25%27 r=%272.1%27/><circle cx=%2768%25%27 cy=%274%25%27 r=%272.1%27/><circle cx=%2768%25%27 cy=%2754%25%27 r=%272.1%27/><circle cx=%2768%25%27 cy=%27104%25%27 r=%272.1%27/><circle cx=%2772.8%25%27 cy=%2735%25%27 r=%272.1%27/><circle cx=%2772.8%25%27 cy=%2785%25%27 r=%272.1%27/><circle cx=%2787.2%25%27 cy=%2717%25%27 r=%272.1%27/><circle cx=%2787.2%25%27 cy=%2767%25%27 r=%272.1%27/><circle cx=%27100.4%25%27 cy=%2743%25%27 r=%272.1%27/><circle cx=%27100.4%25%27 cy=%2793%25%27 r=%272.1%27/></g><g fill-opacity=%270.9%27><circle cx=%27-2.8%25%27 cy=%2710%25%27 r=%271.77%27/><circle cx=%27-2.8%25%27 cy=%2760%25%27 r=%271.77%27/><circle cx=%27-2.8%25%27 cy=%27110%25%27 r=%271.77%27/><circle cx=%278%25%27 cy=%274%25%27 r=%271.77%27/><circle cx=%278%25%27 cy=%2754%25%27 r=%271.77%27/><circle cx=%278%25%27 cy=%27104%25%27 r=%271.77%27/><circle cx=%2712.8%25%27 cy=%2735%25%27 r=%271.77%27/><circle cx=%2712.8%25%27 cy=%2785%25%27 r=%271.77%27/><circle cx=%2727.2%25%27 cy=%2717%25%27 r=%271.77%27/><circle cx=%2727.2%25%27 cy=%2767%25%27 r=%271.77%27/><circle cx=%2740.4%25%27 cy=%2743%25%27 r=%271.77%27/><circle cx=%2740.4%25%27 cy=%2793%25%27 r=%271.77%27/><circle cx=%2757.2%25%27 cy=%2710%25%27 r=%271.77%27/><circle cx=%2757.2%25%27 cy=%2760%25%27 r=%271.77%27/><circle cx=%2757.2%25%27 cy=%27110%25%27 r=%271.77%27/><circle cx=%2768%25%27 cy=%274%25%27 r=%271.77%27/><circle cx=%2768%25%27 cy=%2754%25%27 r=%271.77%27/><circle cx=%2768%25%27 cy=%27104%25%27 r=%271.77%27/><circle cx=%2772.8%25%27 cy=%2735%25%27 r=%271.77%27/><circle cx=%2772.8%25%27 cy=%2785%25%27 r=%271.77%27/><circle cx=%2787.2%25%27 cy=%2717%25%27 r=%271.77%27/><circle cx=%2787.2%25%27 cy=%2767%25%27 r=%271.77%27/><circle cx=%27100.4%25%27 cy=%2743%25%27 r=%271.77%27/><circle cx=%27100.4%25%27 cy=%2793%25%27 r=%271.77%27/></g></g></svg>")
+  }
+
+  .SnowflakesPackBackground.PackBackgroundSimple.PackBackgroundLight .SnowflakesPackBackgroundInner .SnowflakesSnowLayer.SnowflakesSnowNear {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27><g fill=%27%23ffffff%27><g fill-opacity=%270.08%27><circle cx=%27-2%25%27 cy=%2715%25%27 r=%274%27/><circle cx=%27-2%25%27 cy=%2765%25%27 r=%274%27/><circle cx=%2710.8%25%27 cy=%275%25%27 r=%274%27/><circle cx=%2710.8%25%27 cy=%2755%25%27 r=%274%27/><circle cx=%2710.8%25%27 cy=%27105%25%27 r=%274%27/><circle cx=%2718%25%27 cy=%2737.5%25%27 r=%274%27/><circle cx=%2718%25%27 cy=%2787.5%25%27 r=%274%27/><circle cx=%2738%25%27 cy=%2715%25%27 r=%274%27/><circle cx=%2738%25%27 cy=%2765%25%27 r=%274%27/><circle cx=%2750.8%25%27 cy=%275%25%27 r=%274%27/><circle cx=%2750.8%25%27 cy=%2755%25%27 r=%274%27/><circle cx=%2750.8%25%27 cy=%27105%25%27 r=%274%27/><circle cx=%2758%25%27 cy=%2737.5%25%27 r=%274%27/><circle cx=%2758%25%27 cy=%2787.5%25%27 r=%274%27/><circle cx=%2778%25%27 cy=%2715%25%27 r=%274%27/><circle cx=%2778%25%27 cy=%2765%25%27 r=%274%27/><circle cx=%2790.8%25%27 cy=%275%25%27 r=%274%27/><circle cx=%2790.8%25%27 cy=%2755%25%27 r=%274%27/><circle cx=%2790.8%25%27 cy=%27105%25%27 r=%274%27/><circle cx=%2798%25%27 cy=%2737.5%25%27 r=%274%27/><circle cx=%2798%25%27 cy=%2787.5%25%27 r=%274%27/></g><g fill-opacity=%270.16%27><circle cx=%27-2%25%27 cy=%2715%25%27 r=%273.6%27/><circle cx=%27-2%25%27 cy=%2765%25%27 r=%273.6%27/><circle cx=%2710.8%25%27 cy=%275%25%27 r=%273.6%27/><circle cx=%2710.8%25%27 cy=%2755%25%27 r=%273.6%27/><circle cx=%2710.8%25%27 cy=%27105%25%27 r=%273.6%27/><circle cx=%2718%25%27 cy=%2737.5%25%27 r=%273.6%27/><circle cx=%2718%25%27 cy=%2787.5%25%27 r=%273.6%27/><circle cx=%2738%25%27 cy=%2715%25%27 r=%273.6%27/><circle cx=%2738%25%27 cy=%2765%25%27 r=%273.6%27/><circle cx=%2750.8%25%27 cy=%275%25%27 r=%273.6%27/><circle cx=%2750.8%25%27 cy=%2755%25%27 r=%273.6%27/><circle cx=%2750.8%25%27 cy=%27105%25%27 r=%273.6%27/><circle cx=%2758%25%27 cy=%2737.5%25%27 r=%273.6%27/><circle cx=%2758%25%27 cy=%2787.5%25%27 r=%273.6%27/><circle cx=%2778%25%27 cy=%2715%25%27 r=%273.6%27/><circle cx=%2778%25%27 cy=%2765%25%27 r=%273.6%27/><circle cx=%2790.8%25%27 cy=%275%25%27 r=%273.6%27/><circle cx=%2790.8%25%27 cy=%2755%25%27 r=%273.6%27/><circle cx=%2790.8%25%27 cy=%27105%25%27 r=%273.6%27/><circle cx=%2798%25%27 cy=%2737.5%25%27 r=%273.6%27/><circle cx=%2798%25%27 cy=%2787.5%25%27 r=%273.6%27/></g><g fill-opacity=%270.29%27><circle cx=%27-2%25%27 cy=%2715%25%27 r=%273.2%27/><circle cx=%27-2%25%27 cy=%2765%25%27 r=%273.2%27/><circle cx=%2710.8%25%27 cy=%275%25%27 r=%273.2%27/><circle cx=%2710.8%25%27 cy=%2755%25%27 r=%273.2%27/><circle cx=%2710.8%25%27 cy=%27105%25%27 r=%273.2%27/><circle cx=%2718%25%27 cy=%2737.5%25%27 r=%273.2%27/><circle cx=%2718%25%27 cy=%2787.5%25%27 r=%273.2%27/><circle cx=%2738%25%27 cy=%2715%25%27 r=%273.2%27/><circle cx=%2738%25%27 cy=%2765%25%27 r=%273.2%27/><circle cx=%2750.8%25%27 cy=%275%25%27 r=%273.2%27/><circle cx=%2750.8%25%27 cy=%2755%25%27 r=%273.2%27/><circle cx=%2750.8%25%27 cy=%27105%25%27 r=%273.2%27/><circle cx=%2758%25%27 cy=%2737.5%25%27 r=%273.2%27/><circle cx=%2758%25%27 cy=%2787.5%25%27 r=%273.2%27/><circle cx=%2778%25%27 cy=%2715%25%27 r=%273.2%27/><circle cx=%2778%25%27 cy=%2765%25%27 r=%273.2%27/><circle cx=%2790.8%25%27 cy=%275%25%27 r=%273.2%27/><circle cx=%2790.8%25%27 cy=%2755%25%27 r=%273.2%27/><circle cx=%2790.8%25%27 cy=%27105%25%27 r=%273.2%27/><circle cx=%2798%25%27 cy=%2737.5%25%27 r=%273.2%27/><circle cx=%2798%25%27 cy=%2787.5%25%27 r=%273.2%27/></g><g fill-opacity=%270.45%27><circle cx=%27-2%25%27 cy=%2715%25%27 r=%272.8%27/><circle cx=%27-2%25%27 cy=%2765%25%27 r=%272.8%27/><circle cx=%2710.8%25%27 cy=%275%25%27 r=%272.8%27/><circle cx=%2710.8%25%27 cy=%2755%25%27 r=%272.8%27/><circle cx=%2710.8%25%27 cy=%27105%25%27 r=%272.8%27/><circle cx=%2718%25%27 cy=%2737.5%25%27 r=%272.8%27/><circle cx=%2718%25%27 cy=%2787.5%25%27 r=%272.8%27/><circle cx=%2738%25%27 cy=%2715%25%27 r=%272.8%27/><circle cx=%2738%25%27 cy=%2765%25%27 r=%272.8%27/><circle cx=%2750.8%25%27 cy=%275%25%27 r=%272.8%27/><circle cx=%2750.8%25%27 cy=%2755%25%27 r=%272.8%27/><circle cx=%2750.8%25%27 cy=%27105%25%27 r=%272.8%27/><circle cx=%2758%25%27 cy=%2737.5%25%27 r=%272.8%27/><circle cx=%2758%25%27 cy=%2787.5%25%27 r=%272.8%27/><circle cx=%2778%25%27 cy=%2715%25%27 r=%272.8%27/><circle cx=%2778%25%27 cy=%2765%25%27 r=%272.8%27/><circle cx=%2790.8%25%27 cy=%275%25%27 r=%272.8%27/><circle cx=%2790.8%25%27 cy=%2755%25%27 r=%272.8%27/><circle cx=%2790.8%25%27 cy=%27105%25%27 r=%272.8%27/><circle cx=%2798%25%27 cy=%2737.5%25%27 r=%272.8%27/><circle cx=%2798%25%27 cy=%2787.5%25%27 r=%272.8%27/></g><g fill-opacity=%270.83%27><circle cx=%27-2%25%27 cy=%2715%25%27 r=%272.3%27/><circle cx=%27-2%25%27 cy=%2765%25%27 r=%272.3%27/><circle cx=%2710.8%25%27 cy=%275%25%27 r=%272.3%27/><circle cx=%2710.8%25%27 cy=%2755%25%27 r=%272.3%27/><circle cx=%2710.8%25%27 cy=%27105%25%27 r=%272.3%27/><circle cx=%2718%25%27 cy=%2737.5%25%27 r=%272.3%27/><circle cx=%2718%25%27 cy=%2787.5%25%27 r=%272.3%27/><circle cx=%2738%25%27 cy=%2715%25%27 r=%272.3%27/><circle cx=%2738%25%27 cy=%2765%25%27 r=%272.3%27/><circle cx=%2750.8%25%27 cy=%275%25%27 r=%272.3%27/><circle cx=%2750.8%25%27 cy=%2755%25%27 r=%272.3%27/><circle cx=%2750.8%25%27 cy=%27105%25%27 r=%272.3%27/><circle cx=%2758%25%27 cy=%2737.5%25%27 r=%272.3%27/><circle cx=%2758%25%27 cy=%2787.5%25%27 r=%272.3%27/><circle cx=%2778%25%27 cy=%2715%25%27 r=%272.3%27/><circle cx=%2778%25%27 cy=%2765%25%27 r=%272.3%27/><circle cx=%2790.8%25%27 cy=%275%25%27 r=%272.3%27/><circle cx=%2790.8%25%27 cy=%2755%25%27 r=%272.3%27/><circle cx=%2790.8%25%27 cy=%27105%25%27 r=%272.3%27/><circle cx=%2798%25%27 cy=%2737.5%25%27 r=%272.3%27/><circle cx=%2798%25%27 cy=%2787.5%25%27 r=%272.3%27/></g></g></svg>");
+    filter: none
+  }
+
+  .SnowflakesPackBackground.PackBackgroundSimple.PackBackgroundLight .SnowflakesPackBackgroundInner .SnowflakesGlint {
+    background: url(data:image/webp;base64,UklGRp4AAABXRUJQVlA4TJEAAAAvF8AFEDU4aCPJkZY/aV/40BC6I5jW1taGOdKL+hfBNs0eaRpWSY9mjzSFY49vAvqrZA3jTemasi0lLKSFNUPAiIwJ1owZZs64Yf0LMZzLD9vq4hj0QUmzvAh/imVppQTX2YR/BFtxyWFvLWEyu181mwjtYf/6YT0s6oK5MhysGWZrBsFQpuIa5ptil6KXUvYnAA==) 50%/100% 100% no-repeat;
+    clip-path: none
   }
 }
 
@@ -8190,6 +8246,57 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 @media(pointer:coarse) {
   .AuroraPackBackground.PackBackgroundSimple .AuroraPackBackgroundInner .AuroraRidge {
     background-image: url(/static/media/aurora-ridge.62531d23a76c9b009506.webp)
+  }
+}
+
+@container (max-height: 8em) {
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner:before {
+    background: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27><g fill=%27%23ffffff%27><circle cx=%274%25%27 cy=%2722%25%27 r=%27.75%27 fill-opacity=%270.5%27/><circle cx=%2712%25%27 cy=%276%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2726%25%27 cy=%2716%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2738%25%27 cy=%2740%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2744%25%27 cy=%274%25%27 r=%27.75%27 fill-opacity=%270.5%27/><circle cx=%2758%25%27 cy=%2732%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2764%25%27 cy=%2712%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2778%25%27 cy=%2736%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2782%25%27 cy=%274%25%27 r=%27.75%27 fill-opacity=%270.5%27/><circle cx=%2792%25%27 cy=%2718%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%278%25%27 cy=%2746%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2717%25%27 cy=%2712%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2731%25%27 cy=%2728%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2749%25%27 cy=%2750%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2753%25%27 cy=%2722%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2770%25%27 cy=%2744%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2774%25%27 cy=%2726%25%27 r=%27.75%27 fill-opacity=%270.4%27/><circle cx=%2787%25%27 cy=%2752%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2797%25%27 cy=%2730%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%273%25%27 cy=%2764%25%27 r=%27.75%27 fill-opacity=%270.4%27/><circle cx=%279%25%27 cy=%2776%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2715%25%27 cy=%2760%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2721%25%27 cy=%2770%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2727%25%27 cy=%2756%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2734%25%27 cy=%2766%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2740%25%27 cy=%2774%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2746%25%27 cy=%2762%25%27 r=%27.75%27 fill-opacity=%270.4%27/><circle cx=%2752%25%27 cy=%2772%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2757%25%27 cy=%2758%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2763%25%27 cy=%2768%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2769%25%27 cy=%2776%25%27 r=%27.75%27 fill-opacity=%270.4%27/><circle cx=%2775%25%27 cy=%2762%25%27 r=%27.75%27 fill-opacity=%270.35%27/><circle cx=%2781%25%27 cy=%2772%25%27 r=%27.75%27 fill-opacity=%270.45%27/><circle cx=%2788%25%27 cy=%2764%25%27 r=%27.75%27 fill-opacity=%270.3%27/><circle cx=%2794%25%27 cy=%2774%25%27 r=%27.75%27 fill-opacity=%270.4%27/><circle cx=%2798%25%27 cy=%2760%25%27 r=%27.75%27 fill-opacity=%270.35%27/></g></svg>") 0 0/100% 100% no-repeat
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner .AuroraStar:before {
+    background: url(data:image/webp;base64,UklGRswBAABXRUJQVlA4TMABAAAvH8AHEAfDoJEkRXXsX+7jPJhg3LaNJGaO/nvd/47m321s26qyv+IpQ6SxO/0X4MQMFbjbOUoCBEAisgSkAQL8kZWXEBB++j/8YPwCSCQWhAQPggch4LkIcBncGYrLkTE6NiC4pGhrFYDgpISgLi7X3xLgL+WAUUVcEYxKQtLwI8wF3GDIsanskwMMJbt7OyX/BUaca7t9mqLyaZcnQnBicT3GCBEYXyMqY2YIhiAjAwiybadtftCSJVcOMzMzMydlCPP+F5L07yCi/xMAz643gHzcYl2uWOEQUtTv/8JJuD1JnIzTlcMZ9e0TFK1VtVtQPoQQ4h1j3lN6vSVGhTPGqhhNJjPW+Cf9albrUkIIoZ3abKV/SBNLFwc20eOMEkkiMuM9YR4W0jENAKz394DP7eyrL5xRYtQZjIQyLlS70+0N3ve/6/0p6Pe4HHbR44xIhk9JlnlPqA6Xxx887dcAoImliwOTUBgjklGSCOWKMA9K6ZgGHtWvZvWuLBNCWbc+W+nhf1uUUtoGxDLnnE8xFgpXlCXGqxBCvGGARVUtgDp2OCY4WaczjxP3eFI4Ea//GwdCIUA+37B2B6y/n6cA) 50%/100% 100% no-repeat;
+    clip-path: none
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner .AuroraStar:after {
+    background: url(data:image/webp;base64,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) 50%/100% 100% no-repeat;
+    border-radius: 0
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner .AuroraSparkle {
+    background: url(data:image/webp;base64,UklGRt4BAABXRUJQVlA4TNIBAAAvI8AIEN/CoG0kR579zuH5I3sQ/ZeGq0iSFCvn9vMx2Xn+nTwDx/CaQSNJiur5Lb1/SYyzbiTZVpU5933BHUKPWSBL/hbhdm+AThkKnCCjvvigutmklIkJlFJCygimlDrPjvYvNdzhXGwJWjsqAoareCEQOihrMYAwgPlD0KDgwP9HbYlAp9Df/H9kfK/4IYREVCfXvzX+iA8imQNd9ashDUnU//ujxq+JpEH7N6Wzx5/8plW8/d9sYGtlelttd6dRfmD14zpp/y4/L8nZHDr3q5g/80WhQADXmAFiALBpm5SZxlu5dajM4zIz4/+XDKULpIj+T4D09zkTwhFjGPQwdFoYGk0Mz68YihUEqxwT3DbLNjirzna4K52dcD5ZDcCFNI7APQmOgRmSgpNQxuv98cQm4z+tdxa3/z4u9nTYE3P8zu927NY/zMbddr1WzWV1VmTBp+OFeE9CVklP56tv9XZ/vJxyv12vFfJZnVVN8J6OzCQ0VvVUNl94/zKVvl/vLB5/MCFOxy8UD/rdlt1a+l+jWeyJbowScHIvzhL4A8uPcGGZonC3KnnhXKruhLPrKTvcJpO2wa3ytIKjcokQvnxg+GxgaDGGQQ/DaIhhsvgH) 50%/100% 100% no-repeat;
+    clip-path: none;
+    filter: none;
+    opacity: 1
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner .AuroraCurtain,
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner .AuroraRidge {
+    display: none
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner:after {
+    background-image: url(/static/media/aurora-lights.61a01bfce58e439f3966.webp);
+    content: "";
+    inset: 0;
+    position: absolute
+  }
+
+  @supports(-webkit-touch-callout:none) {
+    .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner:after {
+      background-image: url(/static/media/aurora-lights.41e35a3d36b498e13147.webp)
+    }
+  }
+
+  @media(pointer:coarse) {
+    .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner:after {
+      background-image: url(/static/media/aurora-lights.41e35a3d36b498e13147.webp)
+    }
+  }
+
+  .AuroraPackBackground.PackBackgroundSimple.PackBackgroundLight .AuroraPackBackgroundInner:after {
+    background-size: 100% 100%
   }
 }
 
@@ -9440,101 +9547,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transition-delay: .2s
 }
 
-.SaveProgressPopup .SaveProgressValue .SaveProgressHeader {
-  display: flex;
-  justify-content: center
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBadge {
-  align-items: center;
-  background-color: rgba(255, 185, 20, .15);
-  color: #ffb914;
-  display: flex;
-  font-size: 2.6rem;
-  height: 5rem;
-  justify-content: center;
-  position: relative;
-  width: 5rem
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBadge .SaveProgressBadgeCheck {
-  align-items: center;
-  background-color: rgba(255, 185, 20, .15);
-  background-color: #2e3a66;
-  bottom: -.6rem;
-  color: #ffb914;
-  color: #1dd06d;
-  display: flex;
-  font-size: 1.1rem;
-  height: 2rem;
-  justify-content: center;
-  position: absolute;
-  right: -.6rem;
-  width: 2rem
-}
-
-.SaveProgressPopup .SaveProgressValue .SaveProgressBody {
-  color: #d2d2d2;
-  font-size: 1.05rem;
-  line-height: 1.4;
-  text-align: center
-}
-
-.SaveProgressChip {
-  align-items: stretch;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeInScaleUp;
-  display: flex;
-  gap: .3rem;
-  isolation: isolate;
-  justify-content: flex-end;
-  margin-top: .4rem;
-  pointer-events: auto
-}
-
-.SaveProgressChip .SaveProgressChipSave {
-  font-size: 1rem;
-  gap: .4rem;
-  padding: .3rem .8rem
-}
-
-@media(pointer:coarse) {
-  .SaveProgressChip .SaveProgressChipSave {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.SaveProgressChip .SaveProgressChipClose {
-  padding: .3rem .6rem
-}
-
-@media(pointer:coarse) {
-  .SaveProgressChip .SaveProgressChipClose {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.SaveProgressChip.SaveProgressChipOverMenu {
-  position: fixed;
-  right: calc(.6rem + env(safe-area-inset-right, 0px));
-  top: calc(4.5rem + env(safe-area-inset-top, 0px));
-  z-index: 21
-}
-
-.InGamePromptLuckySkinBlock {
-  font-size: 1.3rem
-}
-
-.InGamePromptHint {
-  color: #d2d2d2
-}
-
 .CosmeticPackGrantedIcon {
   font-size: 1rem;
   height: 3.9rem;
@@ -10549,6 +10561,16 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   position: relative;
   scroll-padding-bottom: var(--notchBottom);
   width: 100%
+}
+
+@supports not (-moz-orient:inline) {
+  @media(hover:hover)and (-webkit-max-device-pixel-ratio:1.489795918367347), (hover:hover)and (max-resolution:1.49dppx) {
+    html.EverythingMenuCoversPage .Store:not(.StoreGift) .StoreScroller:not(.StoreDailyDropOnly) {
+      background-attachment: local;
+      background-color: #222c4d;
+      will-change: scroll-position
+    }
+  }
 }
 
 .Store .StoreSubscribe {
@@ -17273,33 +17295,34 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .OwnProfilePreview .OwnProfilePreviewTop {
-  align-items: stretch;
-  display: flex;
-  min-width: 0
+  position: relative
 }
 
 .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
-  align-items: stretch;
+  align-items: flex-start;
   display: flex;
-  flex: 1 1 auto;
-  min-width: 0
+  isolation: isolate;
+  padding-inline-end: calc(max(1.6rem, 24px) + .8rem - (max(1.6rem, 24px) - 1.1rem)/2);
+  position: relative
 }
 
 .OwnProfilePreview .OwnProfilePreviewEditColumn {
-  display: flex;
   flex: none;
-  flex-direction: column;
+  height: max(1.6rem, 24px);
+  margin-top: calc((3.24rem - max(1.6rem, 24px))/2);
+  position: relative;
   width: max(1.6rem, 24px)
 }
 
 .OwnProfilePreview .OwnProfilePreviewEditSlot {
   align-items: center;
   display: flex;
-  height: 3.24rem;
+  height: 100%;
   justify-content: center
 }
 
-.OwnProfilePreview .OwnProfilePreviewEdit {
+.OwnProfilePreview .OwnProfilePreviewEdit,
+.OwnProfilePreview .OwnProfilePreviewSettingsButton {
   background: none;
   border: none;
   box-sizing: content-box;
@@ -17319,78 +17342,65 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 @media(hover:hover) {
-  .OwnProfilePreview .OwnProfilePreviewEdit:hover {
-    background-color: rgba(57, 73, 128, .6);
-    color: #fff
-  }
-}
 
-.OwnProfilePreview .OwnProfilePreviewEdit.pad-focused {
-  background-color: rgba(57, 73, 128, .6);
-  color: #fff
-}
-
-@media(hover:none) {
-  .OwnProfilePreview .OwnProfilePreviewEdit:active {
-    background-color: rgba(57, 73, 128, .6);
-    color: #fff
-  }
-}
-
-.OwnProfilePreview .OwnProfilePreviewEdit[data-pressing] {
-  background-color: #3c4b68;
-  color: #ffb914;
-  transition: none
-}
-
-.OwnProfilePreview .OwnProfilePreviewSettingsButton {
-  align-items: center;
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  box-sizing: border-box;
-  color: inherit;
-  color: #adadad;
-  cursor: pointer;
-  display: flex;
-  flex: none;
-  font: inherit;
-  font-size: 1.1rem;
-  justify-content: flex-end;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0 .55rem 0 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
-  transition: color .2s, background-color .2s;
-  width: calc(max(1.6rem, 24px) + .55rem)
-}
-
-@media(hover:hover) {
+  .OwnProfilePreview .OwnProfilePreviewEdit:hover,
   .OwnProfilePreview .OwnProfilePreviewSettingsButton:hover {
     background-color: rgba(57, 73, 128, .6);
-    color: #f6f6f6
+    color: var(--iconHover, #fff)
   }
 }
 
+.OwnProfilePreview .OwnProfilePreviewEdit.pad-focused,
 .OwnProfilePreview .OwnProfilePreviewSettingsButton.pad-focused {
   background-color: rgba(57, 73, 128, .6);
-  color: #f6f6f6
+  color: var(--iconHover, #fff)
 }
 
 @media(hover:none) {
+
+  .OwnProfilePreview .OwnProfilePreviewEdit:active,
   .OwnProfilePreview .OwnProfilePreviewSettingsButton:active {
     background-color: rgba(57, 73, 128, .6);
-    color: #f6f6f6
+    color: var(--iconHover, #fff)
   }
 }
 
+.OwnProfilePreview .OwnProfilePreviewEdit[data-pressing],
 .OwnProfilePreview .OwnProfilePreviewSettingsButton[data-pressing] {
   background-color: #3c4b68;
   color: #ffb914;
   transition: none
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit:before,
+.OwnProfilePreview .OwnProfilePreviewSettingsButton:before {
+  content: "";
+  inset-block: calc((3.24rem - max(1.6rem, 24px))/2*-1);
+  inset-inline: 0;
+  position: absolute
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit {
+  margin-top: calc((3.24rem - max(1.6rem, 24px))/2)
+}
+
+.OwnProfilePreview .OwnProfilePreviewEdit:before {
+  inset-inline-start: min(0px, 100% - 28px)
+}
+
+.OwnProfilePreview .OwnProfilePreviewSettingsButton {
+  align-items: center;
+  display: flex;
+  height: max(1.6rem, 24px);
+  inset-block-start: calc((3.24rem - max(1.6rem, 24px))/2);
+  inset-inline-end: calc(.8rem - (max(1.6rem, 24px) - 1.1rem)/2);
+  justify-content: center;
+  position: absolute;
+  width: max(1.6rem, 24px)
+}
+
+.OwnProfilePreview .OwnProfilePreviewSettingsButton:before {
+  inset-inline-end: calc(-.8rem - (max(1.6rem, 24px) - 1.1rem)/2*-1)
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard {
@@ -17400,29 +17410,54 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   display: flex;
   flex: 1 1 auto;
   flex-direction: column;
-  min-width: 0;
-  transition: background-color .2s
+  min-width: 0
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard:before {
+  content: "";
+  inset: 0;
+  position: absolute;
+  transition: background-color .2s;
+  z-index: -1
 }
 
 @media(hover:hover) {
-  .OwnProfilePreview .OwnProfilePreviewCard:hover {
+  .OwnProfilePreview .OwnProfilePreviewCard:hover:before {
     background-color: rgba(57, 73, 128, .6)
   }
 }
 
-.OwnProfilePreview .OwnProfilePreviewCard.pad-focused {
+.OwnProfilePreview .OwnProfilePreviewCard.pad-focused:before {
   background-color: rgba(57, 73, 128, .6)
 }
 
 @media(hover:none) {
-  .OwnProfilePreview .OwnProfilePreviewCard:active {
+  .OwnProfilePreview .OwnProfilePreviewCard:active:before {
     background-color: rgba(57, 73, 128, .6)
   }
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard[data-pressing] {
+  transition: none
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard[data-pressing]:before {
   background-color: #3c4b68;
   transition: none
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard:focus-visible {
+  outline: none
+}
+
+.OwnProfilePreview .OwnProfilePreviewCard:focus-visible:after {
+  content: "";
+  inset: 0;
+  outline: 1px auto;
+  outline: 1px auto -webkit-focus-ring-color;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview {
@@ -17491,24 +17526,33 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   align-items: center;
   background-color: rgba(255, 185, 20, .3);
   display: flex;
+  margin-inline-end: calc((max(1.6rem, 24px) + max(1.6rem, 24px) + .8rem - (max(1.6rem, 24px) - 1.1rem)/2)*-1);
   min-width: 0
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningIcon {
   align-items: center;
+  box-sizing: border-box;
   color: #ffd572;
   display: flex;
   flex-shrink: 0;
   font-size: 1.1rem;
-  justify-content: center;
-  padding: .4rem .6rem
+  justify-content: flex-start;
+  padding-block: .4rem;
+  padding-inline: .6rem 0;
+  width: 3.24rem
 }
 
 .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningText {
   font-size: 1rem;
   line-height: 1.2;
   min-width: 0;
-  padding: .4rem .6rem .4rem 0
+  padding-block: .4rem;
+  padding-inline: .42rem .6rem
+}
+
+.OwnProfilePreview.OwnProfilePreviewNoPen .OwnProfilePreviewLoginWarning {
+  margin-inline-end: calc(max(1.6rem, 24px)*-1 + -.8rem - (max(1.6rem, 24px) - 1.1rem)/2*-1)
 }
 
 .OwnProfilePreview .SocialBarWallet {
@@ -17617,73 +17661,13 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 
   .OwnProfilePreview .OwnProfilePreviewCardWithEdit {
-    align-items: flex-start;
     grid-area: 1/1/2/-1;
-    isolation: isolate;
     margin-inline: -1px;
-    position: relative
+    padding: 0
   }
 
   .OwnProfilePreview .OwnProfilePreviewCard:before {
-    content: "";
-    inset: 0;
-    position: absolute;
-    z-index: -1
-  }
-}
-
-@media(pointer:coarse)and (hover:hover) {
-  .OwnProfilePreview .OwnProfilePreviewCard:hover {
-    background-color: transparent
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:hover:before {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused {
-    background-color: transparent
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard.pad-focused:before {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-@media(pointer:coarse)and (hover:none) {
-  .OwnProfilePreview .OwnProfilePreviewCard:active {
-    background-color: transparent
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:active:before {
-    background-color: rgba(57, 73, 128, .6)
-  }
-}
-
-@media(pointer:coarse) {
-  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing] {
-    background-color: transparent;
     transition: none
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard[data-pressing]:before {
-    background-color: #3c4b68
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible {
-    outline: none
-  }
-
-  .OwnProfilePreview .OwnProfilePreviewCard:focus-visible:after {
-    content: "";
-    inset: 0;
-    outline: 1px auto;
-    outline: 1px auto -webkit-focus-ring-color;
-    pointer-events: none;
-    position: absolute;
-    z-index: 1
   }
 
   .OwnProfilePreview .OwnProfilePreviewCard .ProfilePreview {
@@ -17825,8 +17809,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 
   .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning .OwnProfilePreviewLoginWarningIcon {
-    box-sizing: border-box;
     font-size: 1.05rem;
+    justify-content: center;
     padding: 0;
     padding-inline-start: calc(.45rem - 1px);
     width: calc(3.3rem - 1px)
@@ -17842,12 +17826,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
     --gearReach: clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px);
     align-items: center;
     box-sizing: border-box;
-    flex-direction: row;
+    display: flex;
     font-size: max(1.05rem, 9px);
     height: calc(max(3.6rem, 41px) - var(--gearReach));
+    margin: 0;
     padding-block: var(--gearReach) 0;
     padding-inline: .4rem 0;
-    position: relative;
     width: calc(max(1.05rem, 9px) + .4rem + 2.6px);
     z-index: 1
   }
@@ -17921,11 +17905,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 
   .OwnProfilePreview .OwnProfilePreviewSettingsButton {
+    --iconHover: #f6f6f6;
     border-inline-start: 1px solid hsla(0, 0%, 96%, .3);
     font-size: max(1.15rem, 10px);
     grid-column: 2;
-    justify-content: center;
-    padding: 0;
+    inset: auto;
     position: relative;
     width: auto
   }
@@ -18038,10 +18022,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   }
 
   .OwnProfilePreview .OwnProfilePreviewSettingsButton:before {
-    content: "";
     inset: calc(-1px - clamp(0px, 44px - 3px - clamp(32px, 4rem, 44px), 4px)) 0 calc(-1px + var(--boxStripDepth)*-1 + var(--boxEdgeWidth)*-1);
-    inset-inline-end: calc(-1px - var(--boxEdgeWidth));
-    position: absolute
+    inset-inline-end: calc(-1px - var(--boxEdgeWidth))
   }
 
   .OwnProfilePreview.OwnProfilePreviewGuest .OwnProfilePreviewSettingsButton:before {
@@ -21395,14 +21377,14 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   padding-top: calc(20dvh + var(--notchTop))
 }
 
-.ForceRotatePromptEntering>* {
-  visibility: hidden
-}
-
-.ForceRotatePromptOpaque {
+.ForceRotatePromptEntering {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
   background-color: #22283b
+}
+
+.ForceRotatePromptEntering>* {
+  visibility: hidden
 }
 
 .ForceRotateGameStill {
@@ -24028,6 +24010,14 @@ html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
 
 .NotificationToasts .NotificationToast .NotificationToastButtons .KeyboardButtonRepresentation {
   font-size: .8rem
+}
+
+.InGamePromptLuckySkinBlock {
+  font-size: 1.3rem
+}
+
+.InGamePromptHint {
+  color: #d2d2d2
 }
 
 @keyframes purchasedToastIn {
@@ -27254,61 +27244,6 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 }
 
-.CgSaveProgressBody {
-  align-items: center;
-  display: flex;
-  gap: 1rem
-}
-
-.CgSaveProgressBody .CgSaveProgressText {
-  flex: 1 1 auto;
-  min-width: 0
-}
-
-.CgSaveProgressBody .CgSaveProgressSubtitle {
-  color: #f6f6f6;
-  font-size: 1rem;
-  line-height: 1.3
-}
-
-.CgSaveProgressBody .CgSaveProgressLogin {
-  flex: 0 0 auto;
-  min-width: 13rem
-}
-
-.CgSaveProgressCard {
-  align-items: flex-start;
-  box-sizing: border-box;
-  display: flex;
-  gap: .75rem;
-  margin: .5rem 0 1rem;
-  padding: .75rem .75rem .75rem 1rem;
-  width: 100%
-}
-
-.CgSaveProgressCard .CgSaveProgressBody {
-  align-self: center;
-  flex: 1 1 auto
-}
-
-@media(max-width:600px) {
-  .CgSaveProgressCard .CgSaveProgressBody {
-    align-items: stretch;
-    flex-direction: column
-  }
-}
-
-.CgSaveProgressPopup {
-  max-width: calc(100vw - 2rem);
-  width: 30rem
-}
-
-.CgSaveProgressPopup .CgSaveProgressBody {
-  align-items: stretch;
-  flex-direction: column;
-  text-align: center
-}
-
 .LoginAskBanner {
   align-items: center;
   box-sizing: border-box;
@@ -29157,6 +29092,13 @@ html[data-app-covered] .WholeAppWrapper .StudioLayout .StudioLayoutRight .Studio
   overflow: auto;
   padding: var(--studio-content-padding-top) 2rem 0 2rem;
   scrollbar-gutter: stable
+}
+
+@media(-webkit-max-device-pixel-ratio:1.489795918367347), (max-resolution:1.49dppx) {
+  .StudioLayout .StudioLayoutRight .StudioBottom .StudioContent {
+    background: #222c4d local;
+    will-change: scroll-position
+  }
 }
 
 .StudioLayout .StudioLayoutRight .StudioBottom .StudioContent>.CentredLoader {

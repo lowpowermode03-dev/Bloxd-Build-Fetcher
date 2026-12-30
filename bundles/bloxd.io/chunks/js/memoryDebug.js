@@ -1,165 +1,165 @@
 export const id = 57;
 export const ids = [57];
 export const modules = {
-  8440: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      startMemoryDebug: () => Qm
+  8427: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      startMemoryDebug: () => km
     });
-    var dm = Um(4159),
-      xm = Um(2342);
-    const Am = 6e4,
-      Dm = 5,
-      Bm = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const Pm = 900,
-      Lm = 30;
-    const Fm = 2e3,
-      hm = 20,
-      bm = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class am {
+    var am = Qm(4168),
+      Xm = Qm(2338);
+    const Om = 6e4,
+      nm = 5,
+      gm = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const Ym = 900,
+      cm = 30;
+    const Km = 2e3,
+      ym = 20,
+      em = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class Fm {
       constructor(mm) {
         this.startMs = mm, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
       sample(mm) {
         this.samples++;
-        for (const Um of bm) {
-          const dm = km(mm[Um]);
-          var Hm;
-          if (null !== dm) this.peak.set(Um, Math.max(null !== (Hm = this.peak.get(Um)) && void 0 !== Hm ? Hm : dm, dm))
+        for (const Qm of em) {
+          const am = bm(mm[Qm]);
+          var xm;
+          if (null !== am) this.peak.set(Qm, Math.max(null !== (xm = this.peak.get(Qm)) && void 0 !== xm ? xm : am, am))
         }
       }
-      inGame(mm, Hm) {
-        this.sample(Hm), null === this.inGameMs && (this.inGameMs = mm, this.inGameFootprintMiB = km(Hm.footprintMiB), this.inGameGpuMiB = km(Hm.gpuMiB))
+      inGame(mm, xm) {
+        this.sample(xm), null === this.inGameMs && (this.inGameMs = mm, this.inGameFootprintMiB = bm(xm.footprintMiB), this.inGameGpuMiB = bm(xm.gpuMiB))
       }
       due(mm) {
         return null !== this.inGameMs ? mm - this.inGameMs >= 6e4 ? "settled" : null : mm - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(mm, Hm) {
-        const Um = [`join peak (${mm}): joinS=${Rm(Hm-this.startMs)}`];
-        null !== this.inGameMs && Um.push(`inGameS=${Rm(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Um.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Um.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Um.push(`samples=${this.samples}`);
-        for (const dm of bm) {
-          const mm = this.peak.get(dm);
-          void 0 !== mm && Um.push(`${dm}=${mm}`)
+      line(mm, xm) {
+        const Qm = [`join peak (${mm}): joinS=${Vm(xm-this.startMs)}`];
+        null !== this.inGameMs && Qm.push(`inGameS=${Vm(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Qm.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Qm.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Qm.push(`samples=${this.samples}`);
+        for (const am of em) {
+          const mm = this.peak.get(am);
+          void 0 !== mm && Qm.push(`${am}=${mm}`)
         }
-        return Um.join(" ")
+        return Qm.join(" ")
       }
     }
 
-    function km(mm) {
+    function bm(mm) {
       return "number" === typeof mm && Number.isFinite(mm) ? mm : null
     }
 
-    function Rm(mm) {
+    function Vm(mm) {
       return Math.round(mm / 100) / 10
     }
-    var lm = Um(14),
-      Im = Um(1191),
-      Nm = Um(17);
-    const sm = [];
-    let pm = 0,
-      Mm = null,
-      Km = 0;
+    var Dm = Qm(16),
+      um = Qm(1186),
+      Pm = Qm(23);
+    const tm = [];
+    let Jm = 0,
+      Am = null,
+      Zm = 0;
 
-    function Qm() {
-      (0, xm.s)() && (0, xm.C)(Xm), cm(), setInterval(cm, Am),
+    function km() {
+      (0, Xm.q)() && (0, Xm.x)(Tm), Sm(), setInterval(Sm, Om),
         function() {
-          let mm = lm.d.get("gameState");
-          (0, lm.i)(mm) && jm();
-          Nm.l.subscribe("appManagerUpdated|gameState", (Hm => {
-            const Um = function(mm, Hm, Um, dm) {
-              return dm.loading(Hm) && !dm.loading(mm) ? Um ? "restart" : "start" : Um ? dm.inGame(Hm) ? "inGame" : dm.loading(Hm) ? null : "end" : null
-            }(mm, Hm, null !== Mm, tm);
-            if (mm = Hm, "restart" !== Um && "end" !== Um || Zm("left"), "start" === Um || "restart" === Um) jm();
-            else if ("inGame" === Um) {
-              var dm;
-              null === (dm = Mm) || void 0 === dm || dm.peak.inGame(performance.now(), qm().snapshot)
+          let mm = Dm.e.get("gameState");
+          (0, Dm.k)(mm) && dm();
+          Pm.k.subscribe("appManagerUpdated|gameState", (xm => {
+            const Qm = function(mm, xm, Qm, am) {
+              return am.loading(xm) && !am.loading(mm) ? Qm ? "restart" : "start" : Qm ? am.inGame(xm) ? "inGame" : am.loading(xm) ? null : "end" : null
+            }(mm, xm, null !== Am, rm);
+            if (mm = xm, "restart" !== Qm && "end" !== Qm || sm("left"), "start" === Qm || "restart" === Qm) dm();
+            else if ("inGame" === Qm) {
+              var am;
+              null === (am = Am) || void 0 === am || am.peak.inGame(performance.now(), om().snapshot)
             }
           }))
         }()
     }
 
-    function qm() {
+    function om() {
       var mm;
       const {
-        client: Hm,
-        playedS: Um,
-        snapshot: xm
-      } = (0, Im.A)(), Am = null !== (mm = xm.wasmMainMiB) && void 0 !== mm ? mm : function() {
+        client: xm,
+        playedS: Qm,
+        snapshot: Xm
+      } = (0, um.v)(), Om = null !== (mm = Xm.wasmMainMiB) && void 0 !== mm ? mm : function() {
         try {
-          return (0, Im.bb)((0, dm.s)().buffer.byteLength)
+          return (0, um.ab)((0, am.t)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: Hm,
-        playedS: Um,
+        client: xm,
+        playedS: Qm,
         hidden: document.hidden,
         snapshot: {
-          ...xm,
-          wasmMainMiB: Am
+          ...Xm,
+          wasmMainMiB: Om
         }
       }
     }
 
-    function cm() {
-      const mm = qm(),
-        Hm = function(mm) {
+    function Sm() {
+      const mm = om(),
+        xm = function(mm) {
           let {
-            client: Hm,
-            playedS: Um,
-            hidden: dm,
-            snapshot: xm
+            client: xm,
+            playedS: Qm,
+            hidden: am,
+            snapshot: Xm
           } = mm;
-          const Am = [`client=${null!==Hm&&void 0!==Hm?Hm:"none"}`];
-          null !== Um && Am.push(`playedS=${Um}`);
-          const Dm = xm.pageAgeS;
-          "number" === typeof Dm && Am.push(`pageAgeS=${Dm}`), Am.push("hidden=" + (dm ? 1 : 0));
-          for (const Lm of Bm) {
-            const mm = xm[Lm];
-            "number" === typeof mm && Number.isFinite(mm) && Am.push(`${Lm}=${mm}`)
+          const Om = [`client=${null!==xm&&void 0!==xm?xm:"none"}`];
+          null !== Qm && Om.push(`playedS=${Qm}`);
+          const nm = Xm.pageAgeS;
+          "number" === typeof nm && Om.push(`pageAgeS=${nm}`), Om.push("hidden=" + (am ? 1 : 0));
+          for (const cm of gm) {
+            const mm = Xm[cm];
+            "number" === typeof mm && Number.isFinite(mm) && Om.push(`${cm}=${mm}`)
           }
-          const Pm = xm.recState;
-          return "string" === typeof Pm && Am.push(`recState=${Pm}`), Am.join(" ")
+          const Ym = Xm.recState;
+          return "string" === typeof Ym && Om.push(`recState=${Ym}`), Om.join(" ")
         }(mm);
-      if (!(0, xm.s)()) return void(0, xm.j)("memory", Hm);
-      sm.push(Hm);
-      const Um = pm < Lm && function(mm) {
+      if (!(0, Xm.q)()) return void(0, Xm.j)("memory", xm);
+      tm.push(xm);
+      const Qm = Jm < cm && function(mm) {
         let {
-          client: Hm,
-          playedS: Um,
-          hidden: dm,
-          snapshot: xm
+          client: xm,
+          playedS: Qm,
+          hidden: am,
+          snapshot: Xm
         } = mm;
-        return "home" === Hm && !0 === xm.afterJoin && !dm && null !== Um && Um < Pm
+        return "home" === xm && !0 === Xm.afterJoin && !am && null !== Qm && Qm < Ym
       }(mm);
-      Um && pm++, (Um || sm.length >= Dm) && Xm()
+      Qm && Jm++, (Qm || tm.length >= nm) && Tm()
     }
 
-    function Xm() {
-      for (const mm of sm.splice(0))(0, xm.j)("memory", mm)
+    function Tm() {
+      for (const mm of tm.splice(0))(0, Xm.j)("memory", mm)
     }
-    const tm = {
-      loading: lm.i,
+    const rm = {
+      loading: Dm.k,
       inGame: mm => "inGame" === mm
     };
 
-    function jm() {
-      if (Km >= hm) return;
-      const mm = new am(performance.now());
-      mm.sample(qm().snapshot);
-      const Hm = setInterval((() => {
-        mm.sample(qm().snapshot);
-        const Hm = mm.due(performance.now());
-        null !== Hm && Zm(Hm)
-      }), Fm);
-      Mm = {
+    function dm() {
+      if (Zm >= ym) return;
+      const mm = new Fm(performance.now());
+      mm.sample(om().snapshot);
+      const xm = setInterval((() => {
+        mm.sample(om().snapshot);
+        const xm = mm.due(performance.now());
+        null !== xm && sm(xm)
+      }), Km);
+      Am = {
         peak: mm,
-        timer: Hm
+        timer: xm
       }
     }
 
-    function Zm(mm) {
-      null !== Mm && (clearInterval(Mm.timer), Km++, (0, xm.j)("memory", Mm.peak.line(mm, performance.now())), Mm = null)
+    function sm(mm) {
+      null !== Am && (clearInterval(Am.timer), Zm++, (0, Xm.j)("memory", Am.peak.line(mm, performance.now())), Am = null)
     }
   }
 };

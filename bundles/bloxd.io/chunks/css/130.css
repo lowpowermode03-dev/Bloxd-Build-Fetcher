@@ -1,1423 +1,1513 @@
-.GameInformation {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  isolation: isolate;
-  z-index: 1
+.StudioAiAnswerText {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  user-select: text;
+  -webkit-user-select: text
 }
 
-.GameInformation.GameInformationFadeIn {
-  animation-duration: .3s;
-  animation-duration: .2s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeIn;
-  isolation: isolate
+.StudioAiAnswerText h3,
+.StudioAiAnswerText h4 {
+  margin: 1rem 0 .25rem
 }
 
-.GameInformation.GameInformationReleaseCountdown .CustomLobbyListInner,
-.GameInformation.GameInformationReleaseCountdown .GameInformationBottom .LobbyCollectionHeader,
-.GameInformation.GameInformationReleaseCountdown .GameInformationTopBackgroundImage,
-.GameInformation.GameInformationReleaseCountdown .GameInformationTopLeftBody {
-  filter: grayscale(100%) brightness(80%) !important;
-  pointer-events: none
+.StudioAiAnswerText h3 {
+  font-size: 1.4rem
 }
 
-.GameInformation .GameInformationDescription {
-  color: #d2d2d2;
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin: 0;
-  max-width: 50rem;
-  text-align: center
+.StudioAiAnswerText h4 {
+  font-size: 1.2rem
 }
 
-.GameInformation .GameInformationDescriptionBelow {
-  display: none
+.StudioAiAnswerText ol,
+.StudioAiAnswerText p,
+.StudioAiAnswerText ul {
+  margin: .4rem 0
 }
 
-@media(orientation:portrait)and (max-width:600px) {
-  .GameInformation .GameInformationTop:has(.GameEventPanel, .RankedStandings) .GameInformationTopLeft .GameInformationDescription {
-    display: none
-  }
-
-  .GameInformation .GameInformationTop:has(.GameEventPanel, .RankedStandings) .GameInformationDescriptionBelow {
-    box-sizing: border-box;
-    display: block;
-    flex-basis: 100%;
-    max-width: none;
-    padding: 0 1rem 1.5rem;
-    position: relative;
-    z-index: 3
-  }
+.StudioAiAnswerText ol,
+.StudioAiAnswerText ul {
+  padding-left: 1.5rem
 }
 
-.GameInformation .GameInformationInner {
-  align-items: flex-start;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  left: 0;
-  top: 0;
-  width: 100%
+.StudioAiAnswerText code {
+  background-color: #2e3a66;
+  overflow-wrap: anywhere;
+  padding: 0 .2rem
 }
 
-.GameInformation .GameInformationInner:has(>.GameInformationBottom) .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after {
-  min-height: 0
+.StudioAiAnswerText table {
+  border-collapse: collapse
 }
 
-.GameInformation .GameInformationInner .LobbyCollection {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  font-size: 1.2rem;
-  gap: .5rem;
-  opacity: 1;
-  transition: opacity .1s;
-  width: 100%
+.StudioAiAnswerText table td,
+.StudioAiAnswerText table th {
+  border: 1px solid #2e3a66;
+  padding: .2rem .5rem
 }
 
-.GameInformation .GameInformationInner .LobbyCollection.LobbyCollectionHidden {
-  opacity: 0
-}
-
-.GameInformation .GameInformationInner .LobbyCollection.RecentLobbyCollection {
-  align-items: center;
-  flex-direction: row
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem
-}
-
-@media(pointer:coarse) {
-  .GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .SecondaryButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle {
-  align-items: center;
-  color: #d2d2d2;
-  display: flex;
-  font-size: 1.5rem;
-  gap: .5rem;
-  line-height: 1em;
-  margin: 0;
-  padding-right: .5rem;
-  text-align: left
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle .LobbyCollectionTitleText {
-  padding: .2rem .4rem;
-  position: relative
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader .LobbyCollectionTitle .LobbyCollectionTitleText .LobbyCollectionTitleTextBackground {
-  height: 100%;
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%;
-  z-index: -1
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader.SandboxWorldsLobbyCollectionHeader {
-  --fa-primary-color: #463bd9;
-  --fa-secondary-color: #ffb914
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .LobbyCollectionHeader.SandboxWorldsLobbyCollectionHeader .LobbyCollectionTitleText .LobbyCollectionTitleTextBackground {
-  background-image: linear-gradient(20deg, #463bd9 20%, #ffb914);
-  opacity: .8
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList {
-  height: 12rem;
-  width: 100%
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: flex-start;
-  min-width: 0;
-  padding-bottom: calc(250px + 2rem);
-  width: 100%
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner:has(+.GameInformationPageContentAnchor .GamePageContent) {
-  align-content: flex-start;
-  box-sizing: border-box;
-  min-height: 100%;
-  padding-bottom: 1rem
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner .CustomLobbyLoader {
-  align-items: flex-start;
-  align-self: stretch;
-  display: flex;
-  font-size: 2.5rem;
-  justify-content: flex-start;
-  padding: 0 1rem
-}
-
-.GameInformation .GameInformationInner .LobbyCollection .CustomLobbyList .CustomLobbyListInner .CreateCustomLobby .svg-inline--fa {
-  color: #ffb914;
-  font-size: 2.2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop {
-  align-items: stretch;
-  display: flex;
-  flex-grow: 1;
-  justify-content: flex-start;
-  width: 100%
-}
-
-@media(orientation:portrait) {
-  .GameInformation .GameInformationInner .GameInformationTop {
-    flex-wrap: wrap
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundColor,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
-  pointer-events: none
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundColor {
-  background-color: #1d2540;
-  height: 100%;
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%;
-  z-index: 1
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
-  --progressiveImagePosition: 50% 30%;
-  background-position: var(--progressiveImagePosition);
-  background-size: cover;
-  filter: brightness(.4) blur(.25em);
-  height: 95vh;
-  left: -5%;
-  -webkit-mask-image: linear-gradient(180deg, #000, transparent);
-  mask-image: linear-gradient(180deg, #000, transparent);
-  position: absolute;
-  top: -5%;
-  transition: background-image .2s;
-  width: 110%;
-  z-index: 2
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage {
-    transition: none
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopBackgroundContainer .GameInformationTopBackgroundImage .ProgressiveImagePlaceholder {
-  background-color: #1d2540
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
-  align-items: flex-start;
-  box-sizing: border-box;
-  display: flex;
-  flex: fit-content 1;
-  flex-direction: column;
-  gap: 1rem;
-  height: 100%;
-  justify-content: flex-start;
-  min-width: 0;
-  padding-bottom: 3rem;
-  position: relative;
-  z-index: 3
-}
-
-@media(orientation:portrait) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft {
-    height: auto
-  }
-
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft:has(~.GameEventPanel) .GameInformationTopLeftBody:after {
-    min-height: 0
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  gap: 2rem;
-  justify-content: flex-start;
-  width: 100%
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:before {
-  content: "";
-  flex: 1 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody:after {
-  min-height: max(0px, var(--home-page-ad-clearance, 0px) - 3rem)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  position: relative
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList {
-  align-items: stretch;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: .9rem;
-  gap: .5rem;
-  justify-content: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList.GameInformationHeaderTagListPending {
-  visibility: hidden
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  font-weight: 800;
-  height: 2.2rem;
-  justify-content: center;
-  padding: 0 .5rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.newMap,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.newMaps,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.updated {
-  --boxArt: linear-gradient(125deg, #14924c, #1dd06d)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.limitedTimeGame,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.new {
-  --boxArt: linear-gradient(125deg, #d02c2c, #e94646)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.ranked {
-  --boxArt: linear-gradient(125deg, #9b39d5, #a54dd9)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.popular {
-  --boxArt: linear-gradient(125deg, #ffb914, #ffce5b);
-  color: #000
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.playerCrafted {
-  --boxArt: linear-gradient(125deg, #463bd9, #6b62e1)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.event {
-  --boxArt: linear-gradient(125deg, #cc7522, #ff922b)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .GameInformationHeaderTag.CustomGameCategory {
-  --boxArt: linear-gradient(125deg, #c26e92, #f38ab6)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  font-weight: 800;
-  gap: .5rem;
-  height: 2.2rem;
-  justify-content: center;
-  padding: 0 .5rem;
-  position: relative
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner {
-  padding-right: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner .ProfilePreview {
-  font-size: .75rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipOwner .CustomGameChipOwnerPlaceholder {
-  width: 7rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.CustomGameChipPending {
-  visibility: hidden
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip .CustomGameChipLabel {
-  color: #d2d2d2;
-  font-weight: 600;
-  left: 0;
-  position: absolute;
-  transform: translateY(-100%)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip .ButtonBody {
-  padding: 0 .1rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown {
-  --boxEdgeWidth: 2px;
-  align-items: stretch;
-  border-image: linear-gradient(125deg, #14924c, #1dd06d) 1;
-  border-image-width: 0 var(--boxEdgeWidth) var(--boxEdgeWidth);
-  border-top-width: 0;
-  box-sizing: border-box;
-  flex-direction: column;
-  gap: 0;
-  padding: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown .GameChipUpdateCountdownTop {
-  background: linear-gradient(125deg, #14924c, #1dd06d);
-  font-size: 1rem;
-  padding: 0 .5rem;
-  text-align: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationHeaderTagList .CustomGameChip.GameChipUpdateCountdown .GameChipUpdateCountdownBottom {
-  align-items: center;
-  background-color: rgba(29, 37, 64, .5);
-  display: flex;
-  flex-grow: 1;
-  font-size: 1.2rem;
+.StudioAiAnswerSummary p {
   font-weight: 700;
-  justify-content: center;
-  padding: 0 1rem
+  margin-top: 0
 }
 
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle {
+.StudioAiAnswerText p.StudioAiKidGoingWell {
+  align-items: baseline;
+  display: flex;
+  gap: .5rem;
+  margin: .4rem 0 .6rem
+}
+
+.StudioAiAnswerText p.StudioAiKidGoingWell svg {
+  color: #1dd06d;
+  flex-shrink: 0
+}
+
+.StudioAiAnswerSection h3 {
   align-items: center;
-  column-gap: 2rem;
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  justify-content: center;
-  min-height: 5rem;
-  row-gap: 1.5rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips .GameInformationTitleText {
-  font-size: 4rem;
-  line-height: 4rem;
-  margin: 0;
-  text-align: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationTitleAndChips .GameInformationTitleText .GameInformationTitleVariation {
-  color: #ffce5b
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
-  justify-content: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList.GameInformationVariationListBig .GameInformationVariation {
-  height: 6rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation {
-  align-items: center;
-  box-sizing: border-box;
-  cursor: pointer;
-  display: flex;
-  font-weight: 700;
-  height: 4rem;
-  justify-content: center;
-  min-width: 10rem;
-  position: relative;
-  transition: color .1s
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .ProgressiveImagePlaceholder {
-  background-position: 50% 40%;
-  background-size: 150%
-}
-
-@keyframes loadingShimmer150 {
-  0% {
-    transform: translateX(-33.3333333333%)
-  }
-
-  to {
-    transform: none
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .ProgressiveImagePlaceholder:after {
-  animation-name: loadingShimmer150;
-  width: 150%
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation {
-  --boxArt: var(--variation-art, none);
-  --boxArtOrigin: padding-box;
-  --boxArtPosition: 50% 40%;
-  --boxArtSize: 150%;
-  --boxArtRepeat: repeat;
-  --boxEdgeWidth: 2px
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .GameInformationVariationCCU {
-  align-items: center;
-  background-color: rgba(29, 37, 64, .5);
-  color: #d2d2d2;
-  display: flex;
-  font-size: 1rem;
-  font-weight: 800;
-  height: 1.45rem;
-  justify-content: center;
-  min-width: 2rem;
-  padding: 0 .25rem;
-  position: absolute;
-  right: 0;
-  top: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .GameInformationVariationCCU .GameInformationVariationCCUInner {
-  align-items: center;
-  display: flex;
-  gap: .3rem;
-  justify-content: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation .GameInformationVariationTitle {
-  align-items: center;
-  background-color: rgba(0, 0, 0, .5);
-  display: flex;
-  font-size: 1.5rem;
-  height: 100%;
-  justify-content: center;
-  padding: 0 1rem;
-  width: 100%
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation) {
-  --boxEdgeColour: #a4a4a4;
-  color: #f6f6f6
-}
-
-@media(hover:hover) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation):hover {
-    --boxEdgeColour: #b3820e
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation).pad-focused {
-  --boxEdgeColour: #b3820e
-}
-
-@media(hover:none) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation:not(.SelectedGameInformationVariation):active {
-    --boxEdgeColour: #b3820e
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationTitle .GameInformationVariationList .GameInformationVariation.SelectedGameInformationVariation {
-  --boxEdgeColour: #ffb914;
-  color: #fff
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationHeader .GameInformationDescription {
-  min-height: 2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  min-width: min(32rem, 100%)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: center;
-  min-width: 0;
-  width: 100%
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  font-size: 2.5rem;
-  justify-content: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton .ButtonBody {
-  padding: .5rem 1rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .GameInformationButton .ButtonBody .GameInformationButtonInner {
-  min-width: 0;
-  padding: .5rem .1rem;
-  white-space: normal
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowPrimary .GameInformationButton:first-of-type {
-  font-size: 2.5rem;
-  font-weight: 700;
-  max-width: 100%;
-  min-width: min(32rem, 100%)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton {
-  font-size: 1.5rem;
-  height: 3.2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton .ButtonBody,
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .GameInformationButton .ButtonBody .GameInformationButtonInner {
-  padding-block: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer {
-  --joinLobbyFontSize: 1.5rem;
-  height: 3.2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer .JoinLobbyInput {
-  height: 3.2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow.GameInformationButtonRowSecondary .JoinLobbyContainer .JoinLobbyButton {
-  font-size: 1.5rem;
-  height: 3.2rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer {
-  --joinLobbyFontSize: 2.5rem;
-  display: flex;
-  height: 4.8rem;
-  max-width: 100%;
-  position: relative
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInputIcon {
-  color: #adadad;
-  font-size: 1.4rem;
-  left: .75rem;
-  pointer-events: none;
-  position: absolute;
-  top: calc(50% - var(--joinLobbyFontSize)*.25/2);
-  transform: translateY(-50%)
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput {
-  background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
-  background-repeat: no-repeat;
-  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
-  border-bottom-right-radius: 0;
-  border-top-right-radius: 0;
-  border-width: .2rem .2rem 0;
-  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
-  box-sizing: border-box;
-  flex: 0 100000 16rem;
-  font-size: var(--joinLobbyFontSize);
-  height: 4.8rem;
-  min-width: 8rem;
-  padding-bottom: calc(.25em + .2rem);
-  padding-left: 2.4rem;
-  padding-top: 0;
-  width: 16rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput:focus {
-  --inputSlabEdge: #ffb914;
-  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyInput {
-  border-right-width: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton {
-  align-items: center;
-  border-bottom-left-radius: 0;
-  border-top-left-radius: 0;
-  box-sizing: border-box;
-  display: flex;
-  font-size: 2.5rem;
-  height: 4.8rem;
-  justify-content: center;
-  min-width: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .ButtonBody {
-  padding: 0 1rem
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels {
-  display: grid;
-  grid-template-columns: minmax(0, max-content);
-  min-width: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels>* {
-  grid-area: 1/1;
-  min-width: 0;
-  overflow-x: hidden;
-  text-align: center;
-  text-overflow: ellipsis;
-  white-space: nowrap
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .GameInformationButtonRow .JoinLobbyContainer .JoinLobbyButton .JoinLobbyButtonLabels .JoinLobbyButtonLabelReserve {
-  visibility: hidden
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopLeft .GameInformationTopLeftBody .GameInformationButtonRows .LobbyCollection {
-  align-items: center;
-  justify-content: center
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
-  position: relative;
-  z-index: 2
-}
-
-@media screen and (max-height:720px) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
-    flex: 160px 0 1
-  }
-}
-
-@media screen and (min-height:720px) {
-  .GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight {
-    flex: 300px 0 1;
-    min-height: 600px
-  }
-}
-
-.GameInformation .GameInformationInner .GameInformationTop .GameInformationTopRight .GameInformationTopRightInner {
-  position: absolute;
-  right: 0;
-  top: 0
-}
-
-.GameInformation .GameInformationInner .GameInformationBottom {
-  align-items: flex-start;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  position: relative;
-  width: 100%;
-  z-index: 2
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) {
-    flex-wrap: wrap
-  }
-
-  .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft {
-    flex-basis: 100%;
-    height: auto
-  }
-
-  .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft:has(~.GameEventPanel) {
-    align-self: flex-start;
-    flex-basis: 0
-  }
-
-  .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationTopLeft .GameInformationDescription {
-    display: none
-  }
-
-  .GameInformation .GameInformationInner .GameInformationTop:has(.RankedStandings) .GameInformationDescriptionBelow {
-    box-sizing: border-box;
-    display: block;
-    flex-basis: 100%;
-    max-width: none;
-    padding: 0 max(1rem, (100% - 50rem)/2) 1.5rem;
-    position: relative;
-    z-index: 3
-  }
-}
-
-.GameInformation .GameInformationPageContentAnchor {
-  flex-shrink: 0;
-  height: 0;
-  position: relative;
-  width: 100%
-}
-
-.GameEventPanel {
-  align-self: stretch;
-  flex: 0 1 24rem;
-  margin: 1rem 1rem 3rem 0;
-  min-width: 15rem;
-  position: relative;
-  z-index: 3
-}
-
-@media(orientation:portrait) {
-  .GameEventPanel {
-    flex-basis: 100%;
-    margin: 0 0 1rem
-  }
-}
-
-.GameEventPanel .GameEventPanelCard {
-  --boxArt: linear-gradient(160deg, #2a1b3f, #22283b);
-  --boxArtOrigin: padding-box;
-  --boxArtPosition: 0 0;
-  --boxArtSize: auto;
-  --boxArtRepeat: repeat;
-  box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  left: 0;
-  padding: 1rem 1.25rem;
-  position: absolute;
-  right: 0;
-  text-align: left;
-  top: 0
-}
-
-.GameEventPanel .GameEventPanelCard:after {
-  content: "";
-  height: calc(var(--home-page-ad-clearance, 0px) + 3rem);
-  left: 0;
-  pointer-events: none;
-  position: absolute;
-  top: 100%;
-  width: 1px
-}
-
-@media(orientation:portrait) {
-  .GameEventPanel .GameEventPanelCard {
-    position: relative
-  }
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  min-width: 0
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: .9rem;
-  font-weight: 800;
-  gap: .75rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive {
-  align-items: center;
-  background: linear-gradient(125deg, #cc7522, #ff922b);
-  display: flex;
-  gap: .4rem;
-  padding: .2rem .6rem;
-  text-transform: uppercase
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelLive .GameEventPanelLiveDot {
-  animation: GameBadgeLivePulse 1.6s ease-in-out infinite;
-  background-color: #fff;
-  height: .45rem;
-  width: .45rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus .GameEventPanelEndsIn {
-  align-items: center;
-  color: #d2d2d2;
   display: flex;
   gap: .5rem
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
-  font-size: 1.4rem;
-  line-height: 1.1em;
-  margin: 0
+.StudioAiAnswerSection-goingWell h3 svg {
+  color: #1dd06d
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelDescription {
-  color: #d2d2d2;
-  font-size: .9rem;
-  line-height: 1.3em;
-  margin: 0
+.StudioAiAnswerSection-fixFirst h3 svg {
+  color: #ffd572
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize {
-  background-color: rgba(0, 0, 0, .25);
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  padding: .6rem
+.StudioAiAnswerSection-tryNext h3 svg {
+  color: #82b3f5
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary {
+.StudioAiNextChange {
+  background-color: rgba(57, 73, 128, .4);
+  border: 2px solid rgba(255, 185, 20, .35);
+  margin: .5rem 0 .75rem;
+  padding: .6rem .9rem
+}
+
+.StudioAiNextChange h4 {
   align-items: center;
   display: flex;
-  gap: .75rem
+  font-size: 1.15rem;
+  gap: .5rem;
+  margin: 0 0 .35rem
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview {
-  flex-shrink: 0;
-  height: 3.25rem;
+.StudioAiNextChange h4 svg {
+  color: #ffb914
+}
+
+.StudioAiNextChange>:last-child {
+  margin-bottom: 0
+}
+
+.StudioAiNextChange strong {
+  color: #fff
+}
+
+.StudioAiNextChangeProgress {
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #d2d2d2;
+  font-size: .9rem;
+  font-weight: 700;
+  margin-left: auto;
+  padding: 0 .6rem
+}
+
+.StudioAiNextChangeProgress.StudioAiNextChangeProgressDone {
+  border-color: #1dd06d;
+  color: #1dd06d
+}
+
+.StudioAiAnswerText ol.StudioAiNextChangeSteps {
+  list-style: none;
+  padding-left: 0
+}
+
+.StudioAiNextChangeStep {
+  margin: .3rem 0
+}
+
+.StudioAiNextChangeStep>label {
+  align-items: flex-start;
+  cursor: pointer;
+  display: flex;
+  gap: .6rem
+}
+
+.StudioAiNextChangeStep {
+  --checkbox-colour: #1dd06d
+}
+
+.StudioAiNextChangeStep.StudioAiNextChangeStepDone .StudioAiNextChangeStepText {
+  color: #adadad;
+  text-decoration: line-through
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeTarget {
+  align-items: baseline;
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  display: flex;
+  gap: .6rem;
+  margin-top: .5rem;
+  padding-top: .45rem
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeTarget svg {
+  color: #1dd06d;
+  flex-shrink: 0
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeThen {
+  align-items: baseline;
+  display: flex;
+  gap: .6rem;
+  margin-top: .5rem
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeThen svg {
+  color: #82b3f5;
+  flex-shrink: 0
+}
+
+.StudioAiNextChange .StudioAiNextChangeCode {
+  background-color: #2e3a66;
+  margin: .5rem 0
+}
+
+.StudioAiNextChange .StudioAiNextChangeCode .StudioAiTrackLineHeader>span {
+  align-items: center;
+  color: #d2d2d2;
+  display: inline-flex;
+  gap: .4rem
+}
+
+.StudioAiNextChange .StudioAiNextChangeCode pre {
+  font-size: 1.05em
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeCodeCheck,
+.StudioAiAnswerText p.StudioAiNextChangeWhere {
+  font-size: .95em;
+  margin: .4rem 0 0;
+  overflow-wrap: anywhere
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeCodeCheck {
+  color: #ffd572
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeCodeCheck.StudioAiNextChangeCodeAdd {
+  color: inherit
+}
+
+.StudioAiNextChangeCode p.StudioAiNextChangeWhere {
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
+  padding-top: .35rem
+}
+
+.StudioAiNextChangeTitle {
+  color: #fff;
+  font-weight: 700
+}
+
+.StudioAiNextChangeBasis {
+  color: #d2d2d2;
+  font-size: .9rem;
+  white-space: normal
+}
+
+.StudioAiCheckPlan {
+  border: 1px dashed hsla(0, 0%, 96%, .1);
+  margin-top: .5rem;
+  padding: .45rem .75rem
+}
+
+.StudioAiCheckPlan p {
+  margin: .2rem 0 0;
+  overflow-wrap: anywhere
+}
+
+.StudioAiCheckPlan p.StudioAiCheckPlanTitle {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  gap: .5rem;
+  margin: 0
+}
+
+.StudioAiCheckPlan p.StudioAiCheckPlanTitle svg {
+  color: #1dd06d
+}
+
+.StudioAiCheckPlan p.StudioAiCheckPlanOneLine {
+  align-items: baseline;
+  font-weight: inherit
+}
+
+.StudioAiCheckPlan p.StudioAiCheckPlanOneLine svg {
+  flex-shrink: 0
+}
+
+.StudioAiCheckPlan p.StudioAiCheckPlanUndo {
+  color: #d2d2d2;
+  font-size: .95em
+}
+
+.StudioAiAnswerText .StudioAiDataFacts {
+  background-color: rgba(57, 73, 128, .4);
+  border-left: .3rem solid #82b3f5;
+  margin: .6rem 0;
+  padding: .45rem .75rem
+}
+
+.StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  gap: .5rem;
+  margin: 0
+}
+
+.StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle svg {
+  color: #82b3f5
+}
+
+.StudioAiAnswerText .StudioAiDataFacts ul {
+  margin: .2rem 0 0
+}
+
+.StudioAiAnswerText .StudioAiDataFacts li {
+  overflow-wrap: anywhere
+}
+
+.StudioAiAnswerText .StudioAiDataFacts li.StudioAiHardestSteps ol {
+  margin: .1rem 0 0;
+  padding-left: 1.4rem
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData {
+  background-color: transparent;
+  border-left-color: hsla(0, 0%, 96%, .1);
+  margin-top: -.3rem
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData p.StudioAiDataFactsTitle svg {
+  color: #d2d2d2
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents {
+  background-color: transparent;
+  border-left-color: hsla(0, 0%, 96%, .1)
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-weight: 700;
+  gap: .5rem;
+  list-style: none
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle::-webkit-details-marker {
+  display: none
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg {
+  color: #d2d2d2
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg.StudioAiYourEventsCaret {
+  transition: transform .15s
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents p.StudioAiYourEventsHint {
+  color: #d2d2d2;
+  margin: .2rem 0 0
+}
+
+.StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents[open]>summary svg.StudioAiYourEventsCaret {
+  transform: rotate(90deg)
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst {
+  background-color: rgba(57, 73, 128, .4);
+  border-left: .3rem solid #ffd572;
+  margin: .6rem 0;
+  padding: .45rem .75rem
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst p {
+  margin: .2rem 0 0
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle {
+  align-items: baseline;
+  display: flex;
+  gap: .5rem;
+  margin: 0
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle svg {
+  color: #ffd572
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstHint {
+  color: #d2d2d2
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst>details>summary {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  font-weight: 700;
+  gap: .5rem;
+  list-style: none;
+  margin-top: .3rem
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst>details>summary::-webkit-details-marker {
+  display: none
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst>details>summary svg.StudioAiMeasureFirstCaret {
+  color: #d2d2d2;
+  transition: transform .15s
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst>details[open]>summary svg.StudioAiMeasureFirstCaret {
+  transform: rotate(90deg)
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst ul {
+  margin: .2rem 0 0
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite {
+  border-left-color: #82b3f5
+}
+
+.StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite p.StudioAiMeasureFirstTitle svg {
+  color: #82b3f5
+}
+
+.StudioAiAnswerText p.StudioAiEffectSize {
+  align-items: baseline;
+  display: flex;
+  gap: .6rem;
+  margin-top: .35rem;
+  overflow-wrap: anywhere
+}
+
+.StudioAiAnswerText p.StudioAiEffectSize svg {
+  color: #1dd06d;
+  flex-shrink: 0
+}
+
+.StudioAiGuessMark {
+  color: #d2d2d2;
+  font-size: .85em;
+  font-style: italic
+}
+
+.StudioAiGuessMark svg {
+  color: #ffd572;
+  margin-right: .3em
+}
+
+.StudioAiBranchNote {
+  color: #d2d2d2;
+  display: block;
+  font-size: .9em;
+  margin-top: .2rem
+}
+
+.StudioAiBranchNote svg {
+  margin-right: .35em
+}
+
+.StudioAiConstantCheck {
+  color: #d2d2d2;
+  cursor: help;
+  display: block;
+  font-size: .9em;
+  margin-top: .2rem
+}
+
+.StudioAiConstantCheck svg {
+  margin-right: .35em
+}
+
+.StudioAiConstantCheckDirection svg {
+  color: #ffd572
+}
+
+.StudioAiNextChangePeek {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .4);
+  border: 2px solid rgba(255, 185, 20, .35);
+  display: none;
+  gap: .5rem;
+  margin: .6rem 0 0;
+  padding: .35rem .9rem
+}
+
+.StudioAiNextChangePeek svg {
+  color: #ffb914;
+  flex-shrink: 0
+}
+
+.StudioAiNextChangePeek strong {
+  flex-shrink: 0
+}
+
+.StudioAiNextChangePeekText {
+  min-width: 0;
   overflow: hidden;
-  position: relative;
-  width: 5.5rem
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .PackBackground {
+.StudioAiAnswerText .StudioAiJourneyStrip {
+  grid-gap: .75rem;
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  list-style: none;
+  margin: .75rem 0 .5rem;
+  padding: 0
+}
+
+.StudioAiJourneyStep {
+  background-color: rgba(57, 73, 128, .4);
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  border-left: .3rem solid #adadad;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding: .5rem .75rem;
+  position: relative
+}
+
+.StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:hover) {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+.StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:focus-visible) {
+  outline: 2px solid #82b3f5
+}
+
+.StudioAiJourneyStep-good {
+  border-left-color: #1dd06d
+}
+
+.StudioAiJourneyStep-okay {
+  border-left-color: #82b3f5
+}
+
+.StudioAiJourneyStep-weak {
+  border-left-color: #ffd572
+}
+
+.StudioAiJourneyStepOpen {
+  background: none;
+  border: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  gap: .15rem;
+  padding: 0;
+  text-align: left
+}
+
+button.StudioAiJourneyStepOpen {
+  cursor: pointer
+}
+
+button.StudioAiJourneyStepOpen:focus-visible {
+  outline: none
+}
+
+button.StudioAiJourneyStepOpen:after {
+  content: "";
   inset: 0;
   position: absolute
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizePreview .GameEventPanelPrizeImage {
-  height: 100%;
-  object-fit: contain;
-  width: 100%
+.StudioAiJourneyStepTitle {
+  align-items: center;
+  display: flex;
+  font-size: 1.1rem;
+  font-weight: 700;
+  gap: .5rem;
+  justify-content: space-between
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText {
+.StudioAiJourneyStepReason {
+  font-size: 1rem;
+  line-height: 1.35
+}
+
+.StudioAiJourneyStepTypical {
+  color: #d2d2d2;
+  font-size: .9rem;
+  line-height: 1.35
+}
+
+.StudioAiJourneyStepLinks {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  gap: .3rem;
+  pointer-events: none;
+  position: relative;
+  z-index: 1
+}
+
+.StudioAiJourneyStepLinks .StudioAiStatChip {
+  flex-wrap: wrap;
+  margin: 0;
+  max-width: 100%;
+  pointer-events: auto;
+  row-gap: 0;
+  text-align: left;
+  white-space: normal
+}
+
+.StudioAiJourneyVerdict {
+  flex-shrink: 0;
+  font-size: .85rem;
+  font-weight: 800;
+  line-height: 1.5;
+  padding: 0 .55rem;
+  white-space: nowrap
+}
+
+.StudioAiJourneyVerdict-good {
+  background-color: rgba(29, 208, 109, .15);
+  color: #1dd06d
+}
+
+.StudioAiJourneyVerdict-okay {
+  background-color: rgba(130, 179, 245, .15);
+  color: #82b3f5
+}
+
+.StudioAiJourneyVerdict-weak {
+  background-color: rgba(255, 213, 114, .15);
+  color: #ffd572
+}
+
+.StudioAiStatChip {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .4);
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
+  display: inline-flex;
+  flex-wrap: wrap;
+  font: inherit;
+  font-size: .9em;
+  gap: 0 .3rem;
+  line-height: 1.5;
+  margin: 0 .15rem;
+  max-width: 100%;
+  padding: 0 .45rem;
+  vertical-align: baseline;
+  white-space: nowrap
+}
+
+.StudioAiStatChip svg {
+  font-size: .85em
+}
+
+.StudioAiStatChipName {
+  color: #d2d2d2;
+  font-size: .85em
+}
+
+button.StudioAiStatChip {
+  cursor: pointer
+}
+
+button.StudioAiStatChip:focus-visible,
+button.StudioAiStatChip:hover {
+  background-color: rgba(57, 73, 128, .6);
+  color: #fff
+}
+
+.StudioAiAnswerSection-trackNext h3 svg {
+  color: #82b3f5
+}
+
+.StudioAiTrackItems>li {
+  margin: .4rem 0 .75rem
+}
+
+.StudioAiTrackLine {
+  background-color: rgba(57, 73, 128, .4);
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  margin: .3rem 0;
+  padding: .5rem .75rem
+}
+
+.StudioAiTrackLine pre {
+  margin: .4rem 0 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word
+}
+
+.StudioAiTrackLine pre code {
+  background-color: transparent;
+  font-size: .95em;
+  padding: 0
+}
+
+.StudioAiTrackLineHeader {
+  align-items: center;
+  display: flex;
+  font-size: .95em;
+  gap: .5rem
+}
+
+.StudioAiTrackLineHeader>span {
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.StudioAiTrackLineCopy {
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
+  cursor: pointer;
+  display: inline-flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: .9em;
+  gap: .3rem;
+  margin-left: auto;
+  padding: .1rem .6rem
+}
+
+.StudioAiTrackLineCopy:focus-visible,
+.StudioAiTrackLineCopy:hover {
+  background-color: rgba(57, 73, 128, .6);
+  color: #fff
+}
+
+.StudioAiUnknownCodeName {
+  cursor: help;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .2em
+}
+
+.StudioAiOverstatement,
+.StudioAiUncheckedNumber {
+  cursor: help;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em
+}
+
+.StudioAiConstantNote {
+  color: #d2d2d2;
+  cursor: help;
+  font-size: .9em;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
+  text-underline-offset: .2em;
+  white-space: nowrap
+}
+
+.StudioAiAnswerText p.StudioAiNextChangeCodeNote {
+  font-size: .95em;
+  margin: .4rem 0 0
+}
+
+.StudioAiUnknownItem {
+  cursor: help;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .2em
+}
+
+.StudioAiAnswerText p.StudioAiLeftOut,
+.StudioAiAnswerText p.StudioAiNumbersChecked {
+  color: #d2d2d2;
+  font-size: .9rem;
+  margin-top: .8rem
+}
+
+.StudioAiAnswerText p.StudioAiNumbersChecked {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+.StudioAiNextChange .StudioAiSetupLines {
+  background-color: #2e3a66;
+  border-left: 3px solid #1dd06d;
+  margin: .5rem 0
+}
+
+.StudioAiNextChange .StudioAiSetupLines .StudioAiTrackLineHeader {
+  color: #d2d2d2
+}
+
+.StudioAiNextChange .StudioAiSetupLines pre+.StudioAiTrackLineHeader {
+  margin-top: .5rem
+}
+
+.StudioAiCodeInPlace {
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
+  font-size: .95em;
+  margin: .4rem 0 0;
+  padding-top: .35rem
+}
+
+.StudioAiCodeInPlace summary {
+  color: #d2d2d2;
+  cursor: pointer
+}
+
+.StudioAiCodeInPlace pre {
+  background-color: #171d33;
+  padding: .3rem 0
+}
+
+.StudioAiCodeInPlaceLine {
+  display: flex
+}
+
+.StudioAiCodeInPlaceGutter {
+  color: #adadad;
+  flex: 0 0 3.2em;
+  padding-right: .6em;
+  text-align: right;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.StudioAiCodeInPlaceText {
+  flex: 1 1;
+  min-width: 0;
+  white-space: pre-wrap
+}
+
+.StudioAiCodeInPlaceAdded {
+  background-color: rgba(29, 208, 109, .12);
+  color: #1dd06d
+}
+
+.StudioAiCodeInPlaceAdded .StudioAiCodeInPlaceGutter {
+  color: #1dd06d
+}
+
+.StudioAiCodeInPlaceMore {
+  color: #adadad;
+  font-style: italic;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.StudioAiCodeInPlaceRemoved {
+  background-color: hsla(0, 79%, 77%, .1);
+  color: #f39898
+}
+
+.StudioAiCodeInPlaceRemoved .StudioAiCodeInPlaceText {
+  text-decoration: line-through
+}
+
+.StudioAiAlreadyGiven,
+.StudioAiMissingCommand,
+.StudioAiSetupInline {
+  color: #ffd572;
+  font-size: .9em;
+  overflow-wrap: anywhere
+}
+
+.StudioAiSetupInline {
+  color: #d2d2d2;
+  display: block
+}
+
+.StudioAiInventedName {
+  color: #d2d2d2;
+  font-size: .9em;
+  overflow-wrap: anywhere
+}
+
+.StudioAiKidMore {
+  margin: .75rem 0 .4rem
+}
+
+.StudioAiKidMore>summary {
+  align-items: center;
+  color: #d2d2d2;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 700;
+  gap: .5rem;
+  list-style: none
+}
+
+.StudioAiKidMore>summary::-webkit-details-marker {
+  display: none
+}
+
+.StudioAiKidMore>summary svg {
+  transition: transform .15s
+}
+
+.StudioAiKidMore[open]>summary svg {
+  transform: rotate(90deg)
+}
+
+.StudioAiBumpNote {
+  color: #d2d2d2;
+  cursor: help;
+  font-size: .9em;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
+  text-underline-offset: .2em
+}
+
+.WorldCodeAiTopUpLink {
+  align-items: center;
+  display: inline-flex;
+  font-size: .95em;
+  gap: .3rem;
+  margin-left: .4rem;
+  padding: 0 .5rem;
+  vertical-align: baseline
+}
+
+.WorldCodeAiTopUpLink .PremiumCurrencyIcon {
+  height: 1.1em;
+  width: 1.1em
+}
+
+.WorldCodeAiAddKey,
+.WorldCodeAiAiSettings {
+  align-items: flex-start;
   display: flex;
   flex-direction: column;
-  gap: .15rem;
+  gap: .8rem;
+  line-height: 1.45
+}
+
+.WorldCodeAiAddKey h3,
+.WorldCodeAiAddKey p,
+.WorldCodeAiAiSettings h3,
+.WorldCodeAiAiSettings p {
+  margin: 0
+}
+
+.WorldCodeAiAiSettings {
+  padding-bottom: 1rem
+}
+
+.WorldCodeAiAiSettingsSection {
+  align-items: flex-start;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem
+}
+
+.WorldCodeAiAiSettingsTitle {
+  font-size: 1.05rem;
+  font-weight: 700
+}
+
+.WorldCodeAiAiSettingsNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .85rem
+}
+
+.WorldCodeAiAiSettingsNote a {
+  color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiSettingSwitch {
+  align-items: flex-start;
+  cursor: pointer;
+  display: flex;
+  gap: .5rem
+}
+
+.WorldCodeAiModelList,
+.WorldCodeAiSettingSwitch .WorldCodeAiSettingSwitchText {
+  display: flex;
+  flex-direction: column
+}
+
+.WorldCodeAiModelList {
+  align-self: stretch;
+  gap: .4rem
+}
+
+.WorldCodeAiModelGroup {
+  border-top: 1px solid rgb(var(--wcai-panel-border));
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding-top: .4rem
+}
+
+.WorldCodeAiModelGroupHeader {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .6rem
+}
+
+.WorldCodeAiModelGroupHeader code {
+  color: rgb(var(--wcai-panel-muted));
+  font-family: monospace
+}
+
+.WorldCodeAiModelGroupName {
+  flex: 1 1 12rem;
+  font-weight: 700;
   min-width: 0
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeLabel {
-  color: #ff922b;
-  font-size: .75rem;
-  font-weight: 800;
-  text-transform: uppercase
+.WorldCodeAiModelGroupName .WorldCodeAiKeyLearnMore {
+  font-size: .85rem;
+  font-weight: 400
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelPrizeSummary .GameEventPanelPrizeText .GameEventPanelPrizeName {
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh {
+  font-size: .85rem;
+  padding: .15rem .5rem
+}
+
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh:active,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh:focus-visible,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh:hover {
+  background: transparent;
+  border: 1px solid rgb(var(--wcai-accent));
+  box-shadow: none;
+  color: rgb(var(--wcai-accent));
+  text-shadow: none
+}
+
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh:hover {
+  background-color: rgba(var(--wcai-accent), .12)
+}
+
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRefresh:disabled {
+  opacity: .6
+}
+
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove {
+  font-size: .85rem;
+  margin-left: .5rem;
+  padding: .15rem .5rem
+}
+
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove,
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove:active,
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove:focus-visible,
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove:hover,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove:active,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove:focus-visible,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove:hover {
+  background: transparent;
+  border: 1px solid rgb(var(--wcai-removed));
+  box-shadow: none;
+  color: rgb(var(--wcai-removed));
+  text-shadow: none
+}
+
+.WorldCodeAiForgetAll .WorldCodeAiModelRemove:hover,
+.WorldCodeAiModelGroupHeader .WorldCodeAiModelRemove:hover {
+  background-color: rgba(var(--wcai-removed), .12)
+}
+
+.WorldCodeAiKeyLinks {
+  display: flex;
+  gap: .6rem
+}
+
+.WorldCodeAiKeyLinks .WorldCodeAiKeyLearnMore {
+  font-size: .95rem;
+  min-height: 1.8rem;
+  padding: .2rem .4rem
+}
+
+.WorldCodeAiKeyLinks .WorldCodeAiKeyLearnMore:first-child {
+  padding-left: 0
+}
+
+.WorldCodeAiHeader .WorldCodeAiViewTitle {
+  flex: 0 1 auto;
   font-size: 1rem;
-  font-weight: 800;
-  line-height: 1.2em
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals {
-  border-top: 1px solid hsla(0, 0%, 100%, .1);
+.WorldCodeAiHeader .WorldCodeAiBackButton {
+  flex: none;
+  white-space: nowrap
+}
+
+.WorldCodeAiHeader .WorldCodeAiViewTitle:has(+.WorldCodeAiViewUsing) {
+  flex-shrink: 0
+}
+
+.WorldCodeAiHeader:has(.WorldCodeAiViewUsing) {
+  flex-wrap: wrap;
+  row-gap: .3rem
+}
+
+.WorldCodeAiHeader:has(.WorldCodeAiViewUsing) .WorldCodeAiDisclosure {
+  flex: 0 1000 auto
+}
+
+.WorldCodeAiHeader:has(.WorldCodeAiViewUsing) .WorldCodeAiViewUsing {
+  flex: 1 0 auto;
+  max-width: 100%
+}
+
+.WorldCodeAiHeader .WorldCodeAiViewUsing {
+  color: rgb(var(--wcai-panel-muted));
+  display: flex;
+  flex: 1 1;
+  gap: .8rem;
+  justify-content: flex-end;
+  margin-left: auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.WorldCodeAiHeader .WorldCodeAiViewUsing .WorldCodeAiViewUsingModel {
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.WorldCodeAiHeader .WorldCodeAiViewUsing .WorldCodeAiViewUsingEdits {
+  flex: none
+}
+
+.WorldCodeAiInUseTag {
+  border: 1px solid rgb(var(--wcai-accent));
+  color: rgb(var(--wcai-accent));
+  font-size: .8rem;
+  font-weight: 400;
+  padding: .05em .45em;
+  white-space: nowrap
+}
+
+.WorldCodeAiKeyConfirm {
+  align-items: center;
+  color: rgb(var(--wcai-removed));
+  display: inline-flex;
+  font-weight: 700;
+  gap: .5rem;
+  margin-left: .5rem
+}
+
+.WorldCodeAiKeyConfirm .WorldCodeAiModelRemove {
+  margin-left: 0
+}
+
+.WorldCodeAiKeyRename {
+  align-items: center;
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: .4rem
+}
+
+.WorldCodeAiKeyRename .WorldCodeAiAddKeyInput {
+  flex: 1 1 10rem;
+  min-width: 0
+}
+
+.WorldCodeAiModelFilter {
+  align-self: stretch
+}
+
+.WorldCodeAiModelRow {
+  align-items: center;
+  border: 1px solid rgb(var(--wcai-panel-border));
+  column-gap: .5rem;
+  cursor: pointer;
+  display: flex;
+  flex-wrap: wrap;
+  padding: .4rem .6rem
+}
+
+.WorldCodeAiModelRow.Selected {
+  background-color: rgba(var(--wcai-accent), .08);
+  border-color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiModelRow.Disabled {
+  cursor: not-allowed
+}
+
+.WorldCodeAiModelRow.Disabled .WorldCodeAiModelName,
+.WorldCodeAiModelRow.Disabled input {
+  opacity: .5
+}
+
+.WorldCodeAiModelRow input {
+  accent-color: rgb(var(--wcai-accent));
+  margin: 0
+}
+
+.WorldCodeAiModelName {
+  font-weight: 700
+}
+
+.WorldCodeAiModelHint {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .85rem
+}
+
+.WorldCodeAiAddKeyField {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.WorldCodeAiAddKeyPaste {
+  display: flex;
+  gap: .5rem
+}
+
+.WorldCodeAiAddKeyInput {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-text));
+  flex: 1 1;
+  font: inherit;
+  min-width: 0;
+  padding: .4rem .5rem
+}
+
+.WorldCodeAiAddKeyInput:focus {
+  border-color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiAddKeyInput:focus-visible {
+  outline: 2px solid rgb(var(--wcai-accent));
+  outline-offset: 1px
+}
+
+.WorldCodeAiAddKeyError {
+  color: rgb(var(--wcai-removed))
+}
+
+.WorldCodeAiAiSettingsHeading {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  justify-content: space-between
+}
+
+.WorldCodeAiKeyDetails {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .85em
+}
+
+.WorldCodeAiKeyDetails summary {
+  cursor: pointer
+}
+
+.WorldCodeAiKeyDetails p {
+  margin: .2rem 0 0;
+  overflow-wrap: anywhere
+}
+
+select.WorldCodeAiAddKeyInput {
+  border-radius: 0;
+  cursor: pointer
+}
+
+.WorldCodeAiKeyExplainer {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.WorldCodeAiKeyExplainerLines {
+  align-self: stretch;
+  background-color: rgba(var(--wcai-accent), .06);
+  border-left: 3px solid rgb(var(--wcai-accent));
+  display: flex;
+  flex-direction: column;
+  font-size: .9rem;
+  gap: .2em;
+  margin: 0;
+  padding: .4rem .6rem .4rem 2.2em
+}
+
+.WorldCodeAiKeyExplainerMore {
+  list-style: none;
+  margin-left: -1.2em
+}
+
+.WorldCodeAiKeyLearnMore,
+.WorldCodeAiKeyPageLink {
+  color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiKeyLearnMore {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline
+}
+
+.WorldCodeAiAddKeyModels .WorldCodeAiKeyLearnMore {
+  align-self: flex-start
+}
+
+.WorldCodeAiAddKeyWorks {
+  color: rgb(var(--wcai-added));
+  font-weight: 700
+}
+
+.WorldCodeAiMessages:has(.WorldCodeAiAddKeyActions) {
+  scroll-padding-top: .8rem
+}
+
+@media(max-height:520px) {
+
+  .WorldCodeAiPanel-aiView .WorldCodeAiInputRow,
+  .WorldCodeAiPanel-aiView .WorldCodeAiLimit {
+    display: none
+  }
+}
+
+.WorldCodeAiAddKeyActions {
+  align-items: flex-start;
+  align-self: stretch;
+  border-top: 1px solid rgb(var(--wcai-panel-border));
   display: flex;
   flex-direction: column;
   gap: .4rem;
   padding-top: .5rem
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalsHeading {
-  font-size: .85rem;
-  font-weight: 800;
-  margin-bottom: .35rem
+.WorldCodeAiKeyRemoved {
+  background-color: rgba(var(--wcai-warning), .08);
+  border-left: 3px solid rgb(var(--wcai-warning));
+  color: rgb(var(--wcai-panel-text));
+  padding: .4rem .6rem
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow {
+.WorldCodeAiKeyRemoved:focus {
+  outline: none
+}
+
+.WorldCodeAiServerTips {
+  display: block
+}
+
+.WorldCodeAiAddKeySavedKey {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiAddKeySavedKey code {
+  font-family: monospace
+}
+
+.WorldCodeAiModelUnfold {
+  align-self: flex-start;
+  font-size: .85rem;
+  margin-left: .2rem
+}
+
+.WorldCodeAiForgetAll .WorldCodeAiKeyConfirm {
+  flex-wrap: wrap;
+  margin-left: 0
+}
+
+.WorldCodeAiModelChipRow {
   align-items: center;
   display: flex;
-  gap: .6rem
+  flex-wrap: wrap;
+  gap: .2rem .5rem;
+  min-width: 0;
+  position: relative
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoalsOr {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-size: .7rem;
-  font-weight: 800;
-  text-transform: uppercase
+.WorldCodeAiModelChip {
+  align-items: center;
+  display: inline-flex;
+  flex: none;
+  font-size: .85rem;
+  gap: .3rem;
+  max-width: 60%
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal {
-  display: flex;
-  flex: 1 1;
-  flex-direction: column;
-  font-size: .8rem;
-  gap: .25rem;
-  min-width: 0
+.WorldCodeAiModelChip:focus-visible {
+  outline: 2px solid rgb(var(--wcai-accent));
+  outline-offset: 1px
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalLabel {
+.WorldCodeAiModelChip .WorldCodeAiKeyIcon {
+  color: rgb(var(--wcai-warning-text));
+  margin-right: 0
+}
+
+.WorldCodeAiModelChipName {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar {
-  background-color: hsla(0, 0%, 100%, .12);
-  height: 1.1rem;
+.WorldCodeAiModelChipCaret {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiModelChipStatus {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  flex: 1 1 14rem;
+  line-height: 1.25;
+  min-width: 0;
   overflow: hidden;
-  position: relative
+  overflow-wrap: anywhere
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalBarFill {
-  background: linear-gradient(90deg, #cc7522, #ff922b);
-  height: 100%;
-  transition: width .6s ease-out
+.WorldCodeAiModelChipStatus .WorldCodeAiModelChipStatusLine {
+  display: block
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelInfo .GameEventPanelPrize .GameEventPanelGoals .GameEventPanelGoalRow .GameEventPanelGoal .GameEventPanelGoalBar .GameEventPanelGoalCount {
-  font-feature-settings: "tnum";
+.WorldCodeAiModelChipStatus:empty {
+  display: none
+}
+
+.WorldCodeAiModelMenu {
+  align-items: flex-start;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-accent));
+  bottom: calc(100% + .4rem);
+  box-shadow: 0 .3rem 1.2rem rgba(0, 0, 0, .5);
+  color: rgb(var(--wcai-panel-text));
+  display: flex;
+  flex-direction: column;
+  font-size: .95rem;
+  gap: .5rem;
+  left: 0;
+  line-height: 1.4;
+  max-height: min(24rem, 70vh);
+  overflow: hidden;
+  padding: .7rem;
+  position: absolute;
+  width: min(100%, 28em);
+  z-index: 5
+}
+
+.WorldCodeAiModelMenu h3 {
+  margin: 0
+}
+
+.WorldCodeAiModelMenu .WorldCodeAiModelRow {
+  background-color: rgb(var(--wcai-panel-bg))
+}
+
+.WorldCodeAiModelMenu .WorldCodeAiModelGroupHeader {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border-bottom: 1px solid rgb(var(--wcai-panel-border));
+  padding: .2rem 0 .3rem;
+  position: sticky;
+  top: 0;
+  z-index: 1
+}
+
+.WorldCodeAiModelMenu .WorldCodeAiModelGroupHeader.Unpinned {
+  position: static
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiModelMenu {
+    max-height: 75vh
+  }
+}
+
+.WorldCodeAiModelMenu .WorldCodeAiModelMenuList {
+  align-self: stretch;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto
+}
+
+.WorldCodeAiModelMenuActions {
   align-items: center;
+  align-self: stretch;
   display: flex;
-  font-size: .7rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 800;
-  inset: 0;
-  justify-content: center;
-  line-height: 1;
-  position: absolute
+  flex: none;
+  flex-wrap: wrap;
+  gap: .4rem .8rem;
+  justify-content: space-between
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard {
+.WorldCodeAiModelMenuBotxd {
+  align-items: flex-end;
   display: flex;
+  flex-direction: column;
+  gap: .2rem
+}
+
+.WorldCodeAiEditsTag {
+  border: 1px solid rgb(var(--wcai-added));
+  color: rgb(var(--wcai-added));
+  flex: none;
+  font-size: .8rem;
+  padding: .05em .45em;
+  white-space: nowrap
+}
+
+.WorldCodeAiEditsTag.WorldCodeAiEditsTag-off {
+  border-color: rgb(var(--wcai-removed));
+  color: rgb(var(--wcai-removed))
+}
+
+.WorldCodeAiExternalLink {
+  text-decoration: underline;
+  white-space: nowrap
+}
+
+.WorldCodeAiChatGptPaste {
+  display: flex;
+  flex-basis: 100%;
   flex-direction: column;
   gap: .4rem;
   min-width: 0
 }
 
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem;
-  justify-content: space-between;
-  margin-bottom: .25rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .GameEventPanelLeaderboardTitle {
-  font-size: 1.1rem;
+.WorldCodeAiChatGptPaste p {
   margin: 0
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle {
-  font-size: .8rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardHeader .SegmentedToggle .SegmentedToggleOption {
-  min-width: 0;
-  padding: .3em .7em
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardLoader {
-  display: flex;
-  font-size: 2rem;
-  justify-content: center;
-  padding: 1.5rem 0
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelLeaderboardMessage {
-  color: #d2d2d2;
-  font-size: .95rem;
-  min-height: 3rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRows {
-  display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  list-style: none;
-  margin: 0;
-  padding: 0
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow {
-  align-items: center;
-  background-color: hsla(0, 0%, 100%, .06);
-  display: flex;
-  gap: .6rem;
-  min-height: 2.6rem;
-  padding: .2rem .6rem;
-  position: relative
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowTop .GameEventPanelRank {
-  color: #ffb914
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow.GameEventPanelRowOwn {
-  background-color: rgba(255, 146, 43, .2);
-  box-shadow: inset 0 0 0 1px #ff922b
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelRank {
-  color: #d2d2d2;
-  flex-shrink: 0;
-  font-weight: 800;
-  width: 3.4rem
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelPlayer {
-  flex: 1 1;
-  font-weight: 800;
-  min-width: 0
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelGain {
-  animation: GameEventPanelGainFade 2.5s ease-out forwards;
-  color: #1dd06d;
-  font-size: .85rem;
-  font-weight: 800
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelRow .GameEventPanelScore {
-  color: #ffb347;
-  flex-shrink: 0;
-  font-weight: 800
-}
-
-.GameEventPanel .GameEventPanelCard .GameEventPanelLeaderboard .GameEventPanelOwnRow {
-  margin-top: .3rem
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
-    display: contents
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
-    order: -2
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
-    margin-top: -.4rem
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
-    order: -1
-  }
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo {
-    display: contents
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelStatus,
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
-    order: -2
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelInfo .GameEventPanelTitle {
-    margin-top: -.4rem
-  }
-
-  .GameEventPanel:not(.GameEventPanelInPlace) .GameEventPanelCard .GameEventPanelLeaderboard {
-    order: -1
-  }
-}
-
-@keyframes GameEventPanelGainFade {
-  0% {
-    opacity: 0;
-    transform: translateY(.4rem)
-  }
-
-  15% {
-    opacity: 1;
-    transform: translateY(0)
-  }
-
-  75% {
-    opacity: 1
-  }
-
-  to {
-    opacity: 0
-  }
-}
-
-.GameEventPanel.GameEventPanelInPlace {
-  box-sizing: border-box;
-  flex: none;
-  margin: 0 auto;
-  min-width: 0;
-  padding-inline: .5rem;
-  width: min(100%, 76rem)
-}
-
-.GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
-  grid-gap: 1rem 1.5rem;
-  align-items: start;
-  display: grid;
-  gap: 1rem 1.5rem;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  position: relative
-}
-
-.GameEventPanel.GameEventPanelInPlace .GameEventPanelCard:after {
-  display: none
-}
-
-@media(max-width:700px), (orientation:portrait) {
-  .GameEventPanel.GameEventPanelInPlace .GameEventPanelCard {
-    grid-template-columns: minmax(0, 1fr)
-  }
-}
-
-.GamePageContent {
-  box-sizing: border-box;
-  color: #d2d2d2;
-  font-size: 1.3rem;
-  font-weight: 500;
-  left: 0;
-  line-height: 1.5;
-  margin: 0 auto;
-  max-width: 90rem;
-  padding: 1.5rem 0 calc(2rem + var(--home-page-ad-clearance, 0px));
-  position: absolute;
-  right: 0;
-  text-align: left;
-  top: 0;
-  z-index: 3
-}
-
-.GamePageContent .GamePageContentColumns {
-  background-color: rgba(57, 73, 128, .4);
-  border-radius: 0;
-  column-gap: 3rem;
-  columns: 24rem 2;
-  padding: 1.5rem 2rem
-}
-
-.GamePageContent .GamePageContentSection {
-  break-inside: avoid;
-  margin-bottom: 1.5rem;
-  page-break-inside: avoid
-}
-
-.GamePageContent .GamePageContentSection h2 {
-  color: #f6f6f6;
-  font-size: 1.5rem;
-  font-weight: 800;
-  margin: 0 0 .5rem
-}
-
-.GamePageContent .GamePageContentSection p {
-  margin: 0 0 .75rem
-}
-
-.GamePageContent .GamePageContentSection p:last-child {
-  margin-bottom: 0
-}
-
-.GamePageContent .GamePageContentSection ul {
-  margin: 0;
-  padding-left: 1.5rem
-}
-
-.GamePageContent .GamePageContentSection li+li {
-  margin-top: .25rem
-}
-
-.GamePageContent .GamePageContentFaq {
-  break-inside: auto;
-  page-break-inside: auto
-}
-
-.GamePageContent .GamePageContentFaq .GamePageContentFaqItem {
-  break-inside: avoid;
-  page-break-inside: avoid
-}
-
-.GamePageContent .GamePageContentFaq .GamePageContentFaqItem+.GamePageContentFaqItem {
-  margin-top: .75rem
-}
-
-.GamePageContent .GamePageContentFaq h3 {
-  color: #f6f6f6;
-  font-size: 1.3rem;
-  font-weight: 700;
-  margin: 0 0 .25rem
-}
-
-.GamePageContent .GamePageContentSimilarGamesSection {
-  column-span: all;
-  margin-bottom: 0
-}
-
-.GamePageContent ul.GamePageContentSimilarGames {
-  grid-gap: .75rem;
-  display: grid;
-  gap: .75rem;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
-  list-style: none;
-  padding-left: 0
-}
-
-.GamePageContent ul.GamePageContentSimilarGames li+li {
-  margin-top: 0
-}
-
-.RankedStandings {
-  align-items: center;
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  display: flex;
-  flex-flow: row wrap;
-  font: inherit;
-  gap: .25rem .5rem;
-  justify-content: center;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  max-width: 100%;
-  min-height: calc(var(--ranked-standing-lines, 1)*2rem + (var(--ranked-standing-lines, 1) - 1)*.25rem);
-  padding: 0;
-  position: relative;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-.RankedStandings .RankedStanding {
-  align-items: center;
-  background-color: rgba(57, 73, 128, .5);
-  display: flex;
-  font-size: 1.25rem;
-  gap: .6rem;
-  height: 2rem;
-  padding: 0 .75rem;
-  white-space: nowrap
-}
-
-.RankedStandings .RankedStandingDevice {
-  color: #d2d2d2;
-  width: 1.25rem
-}
-
-.RankedStandings .RankedStandingDeviceName,
-.RankedStandings .RankedStandingsLabel {
-  border: 0;
-  clip-path: inset(50%);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px
-}
-
-.RankedStandings .RankedStandingMmr {
-  color: #d2d2d2
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .RankedStandings {
-    column-gap: .25rem
-  }
-
-  .RankedStandings .RankedStanding {
-    font-size: 1.1rem;
-    gap: .4rem;
-    padding: 0 .5rem
-  }
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .RankedStandings {
-    column-gap: .25rem;
-    flex-wrap: nowrap;
-    margin: -.25rem 0;
-    min-height: 1.6rem
-  }
-
-  .RankedStandings .RankedStanding {
-    font-size: max(1.1rem, 10px);
-    height: 1.6rem
-  }
-}
-
-button.RankedStandings {
-  cursor: pointer
-}
-
-@media(pointer:coarse) {
-  button.RankedStandings:before {
-    content: "";
-    inset: max(-1*0.5rem, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2) min(min(0px, (100% - 44px)/2), 100% - 44px - max(-1 * .5rem, min(0px, (100% - 44px)/2)));
-    position: absolute
-  }
-}
-
-button.RankedStandings:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: 2px
-}
-
-@media(hover:hover) {
-  button.RankedStandings:hover .RankedStanding {
-    background-color: rgba(57, 73, 128, .8)
-  }
-}
-
-button.RankedStandings.pad-focused .RankedStanding {
-  background-color: rgba(57, 73, 128, .8)
-}
-
-@media(hover:none) {
-  button.RankedStandings:active .RankedStanding {
-    background-color: rgba(57, 73, 128, .8)
-  }
-}
-
-.RankedTierIcon {
-  background: 50%/contain no-repeat;
-  flex-shrink: 0;
-  height: 1.2em;
-  width: 1.2em
-}
-
-.RankedTierIcon:not(.RankedTierIconSmooth) {
-  -ms-interpolation-mode: nearest-neighbor;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast
-}
-
-.RankedTierNameTop {
-  color: #d7b0ee
 }
 
 @keyframes rainbowShimmer {
@@ -1519,323 +1609,1770 @@ button.RankedStandings.pad-focused .RankedStanding {
   }
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.RankGuidePopup {
-  box-sizing: border-box;
-  max-height: calc(100dvh - 2rem);
-  max-width: calc(100vw - 2rem);
-  width: 30rem;
-  width: 34rem
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.RankGuidePopup {
-    width: max(36rem, 320px)
-  }
-
-  .MiddleScreenPopupBackground .MiddleScreenPopup.RankGuidePopup .PopupHeader {
-    align-items: center;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: center;
-    min-height: 36px
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.RankGuidePopup .RankGuideScroller {
+.WorldCodeAiPanel {
+  --wcai-panel-bg: 30, 30, 46;
+  --wcai-panel-bg-dark: 24, 24, 37;
+  --wcai-panel-text: 205, 214, 244;
+  --wcai-panel-muted: 166, 173, 200;
+  --wcai-panel-border: 49, 50, 68;
+  --wcai-accent: 137, 180, 250;
+  --wcai-added: 166, 227, 161;
+  --wcai-removed: 243, 139, 168;
+  --wcai-warning: 249, 226, 175;
+  --wcai-warning-text: 249, 226, 175;
+  --wcai-raised: 69, 71, 90;
+  --wcai-outline: 88, 91, 112;
+  --wcai-diff-bg: 17, 17, 27;
+  --wcai-on-accent: 17, 17, 27;
+  --wcai-switch-knob: 205, 214, 244;
+  --checkbox-colour: rgb(var(--wcai-accent));
+  --switch-track: rgb(var(--wcai-panel-border));
+  --switch-edge: rgb(var(--wcai-outline));
+  --switch-knob: rgb(var(--wcai-switch-knob));
+  --switch-knob-on: rgb(var(--wcai-switch-knob));
+  background-color: rgb(var(--wcai-panel-bg));
+  color: rgb(var(--wcai-panel-text));
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
   min-height: 0;
-  overflow-y: auto
+  user-select: text;
+  -webkit-user-select: text
 }
 
-.RankGuide {
-  border-collapse: collapse;
-  font-size: max(1.25rem, 12px);
-  white-space: nowrap;
-  width: 100%
+.WorldCodeAiPanel button {
+  cursor: pointer;
+  font: inherit
 }
 
-.RankGuide td,
-.RankGuide th {
-  font-weight: inherit;
-  padding: .4rem .5rem;
-  text-align: left
-}
-
-.RankGuide td,
-.RankGuide th+th {
-  text-align: right
-}
-
-.RankGuide thead {
-  color: #d2d2d2;
-  font-size: max(1rem, 10px)
-}
-
-.RankGuide tbody tr {
-  border-top: 1px solid rgba(57, 73, 128, .8)
-}
-
-.RankGuide .RankGuideRank {
-  align-items: center;
-  display: flex;
-  gap: .6rem
-}
-
-.RankGuide .RankGuideRank .RankedTierIcon {
-  height: max(1.75rem, 16px);
-  width: max(1.75rem, 16px)
-}
-
-.RankGuide .RankGuideDivisions {
-  color: #d2d2d2;
-  display: flex;
-  flex-wrap: wrap;
-  font-size: max(.95rem, 10px);
-  gap: 0 .6rem;
-  justify-content: flex-end
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  max-width: 100%;
-  min-height: 12rem;
-  width: 30rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupLoader {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-  min-height: 8rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupError {
-  color: #f39898;
-  font-weight: 700;
-  padding: 1rem;
-  text-align: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupActions {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  margin-top: .5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupActions .ApprovalInfoPopupActionButton {
-  font-size: 1.1rem
-}
-
-.GameApprovalInfoDetails {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary {
-  align-items: center;
-  border-radius: 0;
-  display: flex;
-  font-size: 1.1rem;
-  font-weight: 700;
-  gap: .5rem;
-  padding: .5rem .75rem
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary .svg-inline--fa {
-  flex-shrink: 0;
-  font-size: 1.4rem
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary.Passed {
-  background-color: rgba(20, 146, 76, .25)
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary.Passed .svg-inline--fa {
-  color: #1dd06d
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary.Failed {
-  background-color: rgba(208, 44, 44, .25)
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoSummary.Failed .svg-inline--fa {
-  color: #f39898
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows {
-  display: flex;
-  flex-direction: column;
-  gap: .4rem
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow {
-  align-items: center;
-  background-color: rgba(0, 0, 0, .25);
+.WorldCodeAiHeader {
+  align-items: baseline;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border-bottom: 1px solid rgb(var(--wcai-panel-border));
+  box-sizing: border-box;
   display: flex;
   gap: .6rem;
-  padding: .4rem .6rem
+  min-height: var(--panelHeaderHeight);
+  padding: .6rem .8rem;
+  padding-right: calc(.8rem + var(--panelCloseGap) + var(--panelCloseWidth))
 }
 
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .svg-inline--fa {
-  flex-shrink: 0;
-  font-size: 1.1rem;
-  text-align: center;
-  width: 1.2rem
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow.Passed .svg-inline--fa {
-  color: #1dd06d
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow.Failed .svg-inline--fa {
-  color: #f39898
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .GameApprovalInfoRowText {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  gap: .05rem;
-  min-width: 0
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .GameApprovalInfoRowText .GameApprovalInfoRowLabel {
-  font-size: .9rem;
-  font-weight: 700
-}
-
-.GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .GameApprovalInfoRowText .GameApprovalInfoRowValue {
-  color: #d2d2d2;
-  font-size: .8rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody {
-  align-items: stretch;
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
-  max-width: 100%;
-  min-height: 12rem;
-  width: 32rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .PopupHeader {
-  margin-bottom: .75rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupLoader {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-  min-height: 8rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupHint {
-  font-size: .9rem;
-  margin: 0;
-  opacity: .75;
-  text-align: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupError {
-  color: #f39898;
-  font-weight: 700;
-  padding: 1rem;
-  text-align: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot {
-  align-items: center;
-  background-color: rgba(0, 0, 0, .25);
-  border-radius: 0;
-  display: flex;
-  gap: .75rem;
-  padding: .6rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotThumbnail {
-  background-color: rgba(0, 0, 0, .4);
-  background-position: 50%;
-  background-size: cover;
-  flex-shrink: 0;
-  height: 3.5rem;
-  overflow: hidden;
-  position: relative;
-  width: 3.5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotThumbnail.FeaturedGamesPopupSlotThumbnailEmpty {
-  align-items: center;
-  border: .125rem dashed #838383;
-  display: flex;
-  justify-content: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotThumbnail.FeaturedGamesPopupSlotThumbnailEmpty .svg-inline--fa {
-  color: #949494;
-  font-size: 1.25rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotThumbnail.FeaturedGamesPopupSlotThumbnailEmpty.FeaturedGamesPopupSlotThumbnailBroken {
-  border-color: #e94646
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotThumbnail.FeaturedGamesPopupSlotThumbnailEmpty.FeaturedGamesPopupSlotThumbnailBroken .svg-inline--fa {
-  color: #f39898
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotText {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  gap: .1rem;
-  min-width: 0
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotText .FeaturedGamesPopupSlotLabel {
-  color: #d2d2d2;
-  font-size: .75rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotText .FeaturedGamesPopupSlotGame {
+.WorldCodeAiHeader .WorldCodeAiTitle {
+  flex: none;
   font-size: 1.1rem;
   font-weight: 700;
+  white-space: nowrap
+}
+
+.WorldCodeAiHeader .WorldCodeAiDisclosure {
+  color: rgb(var(--wcai-panel-muted));
+  flex: 1 1;
+  font-size: .85rem;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotText .FeaturedGamesPopupSlotEmpty {
-  color: #d2d2d2;
-  font-size: .95rem
+.WorldCodeAiHeader .WorldCodeAiHeaderStop {
+  flex: none;
+  margin-left: 0;
+  margin-right: auto;
+  padding: .25rem .6rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotText .FeaturedGamesPopupSlotMissing {
+.WorldCodeAiHeader .WorldCodeAiGear {
   align-items: center;
-  color: #f39898;
+  display: inline-flex;
+  flex: none;
+  gap: .35em;
+  padding: .25rem .5rem
+}
+
+.WorldCodeAiMessages {
   display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .6rem;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 .75rem, #000 calc(100% - 1rem), transparent);
+  mask-image: linear-gradient(180deg, transparent 0, #000 .75rem, #000 calc(100% - 1rem), transparent);
+  min-height: 0;
+  overflow-y: auto;
+  padding: .8rem .8rem 1.2rem
+}
+
+.WorldCodeAiEmpty {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiEmpty p {
+  margin: .2rem 0 .6rem
+}
+
+.WorldCodeAiEmpty .WorldCodeAiPrivacy {
+  font-size: .85em;
+  margin-top: 1rem
+}
+
+.WorldCodeAiChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem
+}
+
+.WorldCodeAiEntry {
+  line-height: 1.45
+}
+
+.WorldCodeAiEntry p {
+  margin: .2rem 0
+}
+
+.WorldCodeAiEntry p.WorldCodeAiChangeTakenOut,
+.WorldCodeAiEntry p.WorldCodeAiHunksHint {
+  margin-left: .6rem;
+  margin-right: .6rem
+}
+
+.WorldCodeAiEntry.WorldCodeAiEntry-user {
+  align-self: flex-end;
+  background-color: rgb(var(--wcai-raised));
+  max-width: 85%;
+  padding: .4rem .7rem;
+  white-space: pre-wrap
+}
+
+.WorldCodeAiEntry.WorldCodeAiEntry-assistant {
+  align-self: stretch
+}
+
+.WorldCodeAiEntry.WorldCodeAiEntry-elsewhere {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiEntry.WorldCodeAiNotice {
+  background-color: rgba(var(--wcai-removed), .08);
+  border-left: 3px solid rgb(var(--wcai-removed));
+  color: rgb(var(--wcai-panel-text));
+  padding: .45rem .6rem
+}
+
+.WorldCodeAiEntry.WorldCodeAiNotice-calm {
+  background-color: rgba(var(--wcai-accent), .08);
+  border-left-color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiEntry.WorldCodeAiNotice-past {
+  background: none;
+  border-left-color: rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-muted));
   font-size: .9rem;
-  gap: .4rem
+  padding: .15rem .6rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotActions {
+.WorldCodeAiEntry .WorldCodeAiRetry {
+  align-items: center;
   display: flex;
-  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-top: .4rem
+}
+
+.WorldCodeAiEntry .WorldCodeAiRetry .WorldCodeAiRetryChatGpt {
+  align-items: center;
+  display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  gap: .8rem
+}
+
+.WorldCodeAiEntry .StudioAiAnswerText ol,
+.WorldCodeAiEntry .StudioAiAnswerText p,
+.WorldCodeAiEntry .StudioAiAnswerText ul {
+  margin: .25rem 0
+}
+
+.WorldCodeAiEntry .StudioAiAnswerText ol,
+.WorldCodeAiEntry .StudioAiAnswerText ul {
+  padding-left: 1.3rem
+}
+
+.WorldCodeAiEntry .StudioAiAnswerText code {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  padding: 0 .2rem
+}
+
+.WorldCodeAiEntry .StudioAiAnswerText pre {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  overflow-x: auto;
+  padding: .4rem
+}
+
+.WorldCodeAiBusy {
+  align-items: center;
+  color: rgb(var(--wcai-panel-muted));
+  display: flex;
+  gap: .5rem
+}
+
+.WorldCodeAiBusy .WorldCodeAiBusyText {
+  display: flex;
+  flex-direction: column
+}
+
+.WorldCodeAiBusy .WorldCodeAiBusyHint {
+  font-size: .85rem;
+  opacity: .8
+}
+
+.WorldCodeAiLog {
+  align-self: stretch;
+  background-color: rgba(var(--wcai-removed), .08);
+  border-left: 3px solid rgb(var(--wcai-removed));
+  color: rgb(var(--wcai-panel-text));
+  font-size: .9rem;
+  padding: .15rem .6rem
+}
+
+.WorldCodeAiLog.WorldCodeAiLog-calm {
+  background-color: rgba(var(--wcai-accent), .08);
+  border-left-color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiLog.WorldCodeAiLog-elsewhere {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiLog .WorldCodeAiLogToggle {
+  align-items: baseline;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: .4rem;
+  padding: .15rem 0;
+  text-align: left;
+  width: 100%
+}
+
+.WorldCodeAiLog .WorldCodeAiLogChevron {
+  flex: none;
+  width: .8rem
+}
+
+.WorldCodeAiLog .WorldCodeAiLogSummary {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.WorldCodeAiLog .WorldCodeAiLogBody {
+  padding: .1rem 0 .25rem 1.2rem
+}
+
+.WorldCodeAiLog .WorldCodeAiLogBody p {
+  margin: .15rem 0
+}
+
+.WorldCodeAiSteps {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .85rem;
+  gap: .25rem .75rem;
+  list-style: none;
+  margin: .25rem 0 0;
+  padding: 0
+}
+
+.WorldCodeAiSteps li {
+  opacity: .55
+}
+
+.WorldCodeAiSteps li+li:before {
+  content: "→ ";
+  opacity: .7
+}
+
+.WorldCodeAiSteps .WorldCodeAiStep-done {
+  opacity: .8
+}
+
+.WorldCodeAiSteps .WorldCodeAiStep-current {
+  font-weight: 700;
+  opacity: 1
+}
+
+.WorldCodeAiBusyEntry {
+  display: flex;
+  flex-direction: column;
   gap: .4rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.FeaturedGamesPopup .FeaturedGamesPopupBody .FeaturedGamesPopupSlots .FeaturedGamesPopupSlot .FeaturedGamesPopupSlotActions .FeaturedGamesPopupSlotButton {
-  font-size: .95rem;
+.WorldCodeAiQueued {
+  border: 1px dashed rgb(var(--wcai-panel-muted));
+  opacity: .75
+}
+
+.WorldCodeAiQueued .WorldCodeAiQueuedNote {
+  color: rgb(var(--wcai-panel-muted));
+  display: flex;
+  font-size: .8rem;
+  gap: .6rem;
+  justify-content: flex-end;
+  margin-top: .2rem
+}
+
+.WorldCodeAiWarning {
+  flex: 1 1 100%
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiWarning {
+    flex-basis: 24rem;
+    padding: .3rem .5rem
+  }
+}
+
+.WorldCodeAiWarning {
+  background-color: rgba(var(--wcai-warning), .08);
+  border-left: 3px solid rgb(var(--wcai-warning));
+  padding: .45rem .6rem
+}
+
+.WorldCodeAiWarning p {
+  margin: 0
+}
+
+.WorldCodeAiWarning p+p {
+  margin-top: .35rem
+}
+
+.WorldCodeAiWarning .WorldCodeAiWarningTitle {
+  font-weight: 700
+}
+
+.WorldCodeAiWarning .WorldCodeAiWarningWhere code {
+  font-size: .85rem;
+  overflow-wrap: anywhere
+}
+
+.WorldCodeAiWarning .WorldCodeAiLinkButton {
+  margin-top: .25rem
+}
+
+.WorldCodeAiLookups {
+  display: flex;
+  margin-top: .4rem
+}
+
+.WorldCodeAiLookupList {
+  margin: .15rem 0;
+  padding-left: 1.1rem
+}
+
+.WorldCodeAiEntry>.WorldCodeAiLog {
+  margin-top: .4rem
+}
+
+.WorldCodeAiTrial {
+  align-items: center;
+  background-color: rgba(var(--wcai-added), .08);
+  border-left: 3px solid rgb(var(--wcai-added));
+  flex-wrap: wrap;
+  margin-top: .4rem;
+  padding: .45rem .6rem
+}
+
+.WorldCodeAiTrial,
+.WorldCodeAiTrial .WorldCodeAiTrialButtons {
+  display: flex;
+  gap: .5rem
+}
+
+.WorldCodeAiTrial.WorldCodeAiTrial-wrong {
+  background-color: rgba(var(--wcai-warning), .08);
+  border-left-color: rgb(var(--wcai-warning))
+}
+
+.WorldCodeAiFollowUps {
+  margin-top: .4rem
+}
+
+.WorldCodeAiStop {
+  border: 1px solid #101010;
+  border-radius: 0;
+  color: #fff;
+  margin-left: auto;
+  padding: .4em .8em;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  transition: transform .2s
+}
+
+.WorldCodeAiStop .svg-inline--fa,
+.WorldCodeAiStop.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.WorldCodeAiStop .svg-inline--fa path:only-of-type,
+.WorldCodeAiStop.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.WorldCodeAiStop {
+  background-color: #e94646;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ee6f6f, inset 0 -.21em 0 #d02c2c
+}
+
+@media(hover:hover) {
+  .WorldCodeAiStop:hover {
+    background-color: #ee6f6f
+  }
+}
+
+.WorldCodeAiStop.pad-focused {
+  background-color: #ee6f6f
+}
+
+@media(hover:none) {
+  .WorldCodeAiStop:active {
+    background-color: #ee6f6f
+  }
+}
+
+@media(hover:hover) {
+  .WorldCodeAiStop:hover {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiStop.pad-focused {
+  transform: scale(1.05)
+}
+
+@media(hover:none) {
+  .WorldCodeAiStop:active {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiStop:active {
+  filter: brightness(.92);
+  transform: translateY(1px)
+}
+
+.WorldCodeAiStop:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.WorldCodeAiStop:disabled {
+  background-color: #a4a4a4;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
+  cursor: default;
+  filter: none;
+  opacity: .6;
+  transform: none
+}
+
+.WorldCodeAiStop {
+  padding: .25rem .7rem
+}
+
+.WorldCodeAiSpinner {
+  animation: WorldCodeAiSpin .8s linear infinite;
+  border: 3px solid rgb(var(--wcai-raised));
+  border-radius: 50%;
+  border-top-color: rgb(var(--wcai-accent));
+  flex: none;
+  height: 1.2rem;
+  width: 1.2rem
+}
+
+@keyframes WorldCodeAiSpin {
+  to {
+    transform: rotate(1turn)
+  }
+}
+
+.WorldCodeAiChanges {
+  border: 1px solid rgb(var(--wcai-panel-border));
+  margin-top: .4rem
+}
+
+.WorldCodeAiChange+.WorldCodeAiChange {
+  border-top: 1px solid rgb(var(--wcai-panel-border))
+}
+
+.WorldCodeAiChangeHeader {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: none;
+  box-sizing: border-box;
+  color: rgb(var(--wcai-panel-text));
+  display: flex;
+  gap: .5rem;
+  padding: .35rem .6rem;
+  text-align: left;
+  width: 100%
+}
+
+.WorldCodeAiChangeHeader .WorldCodeAiChangePath {
+  flex: 1 1;
+  font-family: monospace
+}
+
+.WorldCodeAiToolCard {
+  display: flex;
+  flex-direction: column;
+  margin-top: .4rem
+}
+
+.WorldCodeAiToolCard .WorldCodeAiChangeLog .WorldCodeAiLogBody {
+  padding-left: 0
+}
+
+.WorldCodeAiToolCard .WorldCodeAiLogBody .WorldCodeAiChanges {
+  margin-top: .2rem
+}
+
+.WorldCodeAiToolCard>.WorldCodeAiChangeActions {
+  margin-top: .3rem
+}
+
+.WorldCodeAiHunkAlso {
+  border: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-muted));
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 400;
+  margin-right: .4rem;
+  padding: 0 .35rem;
+  vertical-align: .1em
+}
+
+.WorldCodeAiHunksHint {
+  flex: none;
+  font-size: .85rem;
+  margin: 0 .6rem .4rem
+}
+
+.WorldCodeAiHunks {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+  list-style: none;
+  margin: .2rem .6rem .4rem;
+  padding: 0
+}
+
+.WorldCodeAiHunks label {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: .5rem;
+  min-height: 2.2rem
+}
+
+.WorldCodeAiHunks .WorldCodeAiHunkDetail {
+  color: rgb(var(--wcai-panel-muted));
+  display: block;
+  font-size: .85rem
+}
+
+.WorldCodeAiHunks .WorldCodeAiHunkCode {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .75rem;
+  margin-left: .4rem
+}
+
+.WorldCodeAiHunks .WorldCodeAiHunkCount {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .85rem;
+  margin-left: auto;
   white-space: nowrap
+}
+
+.WorldCodeAiPartsToggle {
+  font-size: .9rem;
+  margin: .2rem .6rem 0
+}
+
+.WorldCodeAiHunks.WorldCodeAiHunks-done {
+  font-size: .9rem;
+  list-style: disc;
+  padding-left: 1.1rem
+}
+
+.WorldCodeAiChangeTakenOut {
+  font-size: .9rem;
+  margin: .2rem .6rem .4rem
+}
+
+.WorldCodeAiChangeTakenOut code {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .75rem;
+  margin-left: .2rem
+}
+
+.WorldCodeAiQuestion {
+  align-items: flex-start;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  border-left: 3px solid rgb(var(--wcai-accent));
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  margin-top: .4rem;
+  padding: .6rem
+}
+
+.WorldCodeAiQuestion .WorldCodeAiQuestionText {
+  font-weight: 700;
+  margin: 0
+}
+
+.WorldCodeAiQuestion .WorldCodeAiQuestionChoices {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.WorldCodeAiQuestion .WorldCodeAiQuestionChoice {
+  background-color: rgb(var(--wcai-panel-bg));
+  border: 1px solid rgb(var(--wcai-outline));
+  color: rgb(var(--wcai-panel-text));
+  padding: .55rem .8rem;
+  text-align: left
+}
+
+.WorldCodeAiQuestion .WorldCodeAiQuestionChoice:hover {
+  background-color: rgba(var(--wcai-accent), .12);
+  border-color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiQuestion .WorldCodeAiQuestionOther {
+  align-self: stretch;
+  display: flex;
+  gap: .4rem
+}
+
+.WorldCodeAiQuestion .WorldCodeAiHint {
+  flex: none
+}
+
+.WorldCodeAiFailedEdits {
+  display: flex;
+  flex-direction: column;
+  margin-top: .4rem
+}
+
+.WorldCodeAiFailedEdits:first-child {
+  margin: 0 0 .5rem
+}
+
+.WorldCodeAiFailedEdits .WorldCodeAiFailedRetry {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: .4rem
+}
+
+.WorldCodeAiFailedEdits .WorldCodeAiFailedLines {
+  background-color: rgb(var(--wcai-panel-bg));
+  font-size: .85rem;
+  margin: .2rem 0 .3rem;
+  overflow-wrap: anywhere;
+  padding: .3rem .5rem;
+  white-space: pre-wrap
+}
+
+.WorldCodeAiChangeWhy {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .9rem;
+  margin: 0;
+  padding: .3rem .6rem .35rem 1.6rem
+}
+
+.WorldCodeAiAdded {
+  color: rgb(var(--wcai-added))
+}
+
+.WorldCodeAiRemoved {
+  color: rgb(var(--wcai-removed))
+}
+
+.WorldCodeAiDiff {
+  background-color: rgb(var(--wcai-diff-bg));
+  font-size: .85rem;
+  line-height: 1.35;
+  margin: 0;
+  max-height: 16rem;
+  overflow: auto;
+  padding: .3rem 0
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiffLine {
+  display: flex;
+  padding: 0 .6rem
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiffMark {
+  color: rgb(var(--wcai-panel-muted));
+  flex: none;
+  width: 1rem
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiffText {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-added {
+  background-color: rgba(var(--wcai-added), .14)
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-added .WorldCodeAiDiffMark {
+  color: rgb(var(--wcai-added))
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-removed {
+  background-color: rgba(var(--wcai-removed), .14)
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-removed .WorldCodeAiDiffMark {
+  color: rgb(var(--wcai-removed))
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiffFold {
+  color: rgb(var(--wcai-panel-muted));
+  font-style: italic;
+  padding: .1rem .6rem
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-marked {
+  box-shadow: inset 3px 0 0 rgb(var(--wcai-warning))
+}
+
+.WorldCodeAiDiff .WorldCodeAiDiff-marked mark {
+  background-color: rgba(var(--wcai-warning), .3);
+  color: inherit
+}
+
+.WorldCodeAiChangeActions {
+  align-items: center;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  padding: .45rem .6rem
+}
+
+.WorldCodeAiChangeActions.WorldCodeAiChangeActions-sticky {
+  border-top: 1px solid rgb(var(--wcai-panel-border));
+  bottom: -.6rem;
+  box-shadow: 0 .6rem 0 0 rgb(var(--wcai-panel-bg-dark));
+  position: sticky;
+  z-index: 1
+}
+
+.WorldCodeAiTargetLabel {
+  align-items: baseline;
+  border-bottom: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-muted));
+  display: flex;
+  font-size: .85rem;
+  font-weight: 700;
+  gap: .5rem;
+  margin-top: .4rem;
+  padding-bottom: .2rem
+}
+
+.WorldCodeAiTargetLabel.WorldCodeAiTargetLabel-open {
+  color: rgb(var(--wcai-accent))
+}
+
+.WorldCodeAiTargetLabel .WorldCodeAiTargetLabelNote {
+  font-weight: 400
+}
+
+.WorldCodeAiHint {
+  color: rgb(var(--wcai-panel-muted));
+  flex: 1 1 12rem;
+  font-size: .9rem
+}
+
+.WorldCodeAiChip,
+.WorldCodeAiLinkButton,
+.WorldCodeAiSecondaryButton {
+  border: 1px solid #101010;
+  border-radius: 0;
+  color: #fff;
+  padding: .4em .8em;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  transition: transform .2s
+}
+
+.WorldCodeAiChip .svg-inline--fa,
+.WorldCodeAiChip.svg-inline--fa,
+.WorldCodeAiLinkButton .svg-inline--fa,
+.WorldCodeAiLinkButton.svg-inline--fa,
+.WorldCodeAiSecondaryButton .svg-inline--fa,
+.WorldCodeAiSecondaryButton.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.WorldCodeAiChip .svg-inline--fa path:only-of-type,
+.WorldCodeAiChip.svg-inline--fa path:only-of-type,
+.WorldCodeAiLinkButton .svg-inline--fa path:only-of-type,
+.WorldCodeAiLinkButton.svg-inline--fa path:only-of-type,
+.WorldCodeAiSecondaryButton .svg-inline--fa path:only-of-type,
+.WorldCodeAiSecondaryButton.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.WorldCodeAiChip,
+.WorldCodeAiLinkButton,
+.WorldCodeAiSecondaryButton {
+  background-color: #2566be;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #2e80ee, inset 0 -.21em 0 #205aa7
+}
+
+@media(hover:hover) {
+
+  .WorldCodeAiChip:hover,
+  .WorldCodeAiLinkButton:hover,
+  .WorldCodeAiSecondaryButton:hover {
+    background-color: #2e80ee
+  }
+}
+
+.WorldCodeAiChip.pad-focused,
+.WorldCodeAiLinkButton.pad-focused,
+.WorldCodeAiSecondaryButton.pad-focused {
+  background-color: #2e80ee
+}
+
+@media(hover:none) {
+
+  .WorldCodeAiChip:active,
+  .WorldCodeAiLinkButton:active,
+  .WorldCodeAiSecondaryButton:active {
+    background-color: #2e80ee
+  }
+}
+
+@media(hover:hover) {
+
+  .WorldCodeAiChip:hover,
+  .WorldCodeAiLinkButton:hover,
+  .WorldCodeAiSecondaryButton:hover {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiChip.pad-focused,
+.WorldCodeAiLinkButton.pad-focused,
+.WorldCodeAiSecondaryButton.pad-focused {
+  transform: scale(1.05)
+}
+
+@media(hover:none) {
+
+  .WorldCodeAiChip:active,
+  .WorldCodeAiLinkButton:active,
+  .WorldCodeAiSecondaryButton:active {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiChip:active,
+.WorldCodeAiLinkButton:active,
+.WorldCodeAiSecondaryButton:active {
+  filter: brightness(.92);
+  transform: translateY(1px)
+}
+
+.WorldCodeAiChip:focus-visible,
+.WorldCodeAiLinkButton:focus-visible,
+.WorldCodeAiSecondaryButton:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.WorldCodeAiChip:disabled,
+.WorldCodeAiLinkButton:disabled,
+.WorldCodeAiSecondaryButton:disabled {
+  background-color: #a4a4a4;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
+  cursor: default;
+  filter: none;
+  opacity: .6;
+  transform: none
+}
+
+.WorldCodeAiPrimaryButton {
+  border: 1px solid #101010;
+  border-radius: 0;
+  color: #fff;
+  padding: .4em .8em;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  transition: transform .2s
+}
+
+.WorldCodeAiPrimaryButton .svg-inline--fa,
+.WorldCodeAiPrimaryButton.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.WorldCodeAiPrimaryButton .svg-inline--fa path:only-of-type,
+.WorldCodeAiPrimaryButton.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.WorldCodeAiPrimaryButton {
+  background-color: #ffb914;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
+}
+
+@media(hover:hover) {
+  .WorldCodeAiPrimaryButton:hover {
+    background-color: #ffce5b
+  }
+}
+
+.WorldCodeAiPrimaryButton.pad-focused {
+  background-color: #ffce5b
+}
+
+@media(hover:none) {
+  .WorldCodeAiPrimaryButton:active {
+    background-color: #ffce5b
+  }
+}
+
+@media(hover:hover) {
+  .WorldCodeAiPrimaryButton:hover {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiPrimaryButton.pad-focused {
+  transform: scale(1.05)
+}
+
+@media(hover:none) {
+  .WorldCodeAiPrimaryButton:active {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiPrimaryButton:active {
+  filter: brightness(.92);
+  transform: translateY(1px)
+}
+
+.WorldCodeAiPrimaryButton:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.WorldCodeAiPrimaryButton:disabled {
+  background-color: #a4a4a4;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
+  cursor: default;
+  filter: none;
+  opacity: .6;
+  transform: none
+}
+
+.WorldCodeAiLinkButton.WorldCodeAiLinkButton-active {
+  background-color: #ffb914;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
+}
+
+@media(hover:hover) {
+  .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:hover {
+    background-color: #ffce5b
+  }
+}
+
+.WorldCodeAiLinkButton.WorldCodeAiLinkButton-active.pad-focused {
+  background-color: #ffce5b
+}
+
+@media(hover:none) {
+  .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:active {
+    background-color: #ffce5b
+  }
+}
+
+.WorldCodeAiLinkButton,
+.WorldCodeAiSecondaryButton {
+  padding: .25rem .7rem
+}
+
+.WorldCodeAiHistory {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiHistoryTitle {
+  align-items: baseline;
+  display: flex;
+  font-weight: 700;
+  gap: .6rem;
+  justify-content: space-between
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshots {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshot {
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  padding: .45rem .6rem;
+  scroll-margin: 1rem 0 1.75rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotLabel {
+  flex: 1 1 12rem;
+  overflow-wrap: anywhere
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotMore {
+  font-size: .85rem;
+  margin-left: .35rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotAge {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotAsked {
+  color: rgb(var(--wcai-panel-muted));
+  display: block;
+  font-size: .85rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotCompareNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .9rem;
+  margin: 0;
+  padding: .35rem .6rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotCompare {
+  max-height: 14rem;
+  overflow: auto
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotCompare:after {
+  background: linear-gradient(transparent, rgba(0, 0, 0, .85));
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 1.5rem;
+  margin-top: -1.5rem;
+  pointer-events: none;
+  position: sticky
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiHistory .WorldCodeAiSnapshotCompare {
+    max-height: 10rem
+  }
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotCompare.WorldCodeAiSnapshotCompare-end:after {
+  display: none
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotCompare .WorldCodeAiDiff {
+  max-height: none;
+  padding-bottom: 1.5rem
+}
+
+.WorldCodeAiHistory .WorldCodeAiSnapshotNow {
+  border: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-muted));
+  flex: none;
+  font-size: .85rem;
+  padding: .15rem .5rem
+}
+
+.WorldCodeAiUndoButton {
+  margin-left: .4rem;
+  min-height: 2.75rem;
+  padding: 0 .4rem
+}
+
+.WorldCodeAiAppliedRow {
+  align-items: center;
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+.WorldCodeAiAppliedRow .WorldCodeAiAppliedNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .9rem
+}
+
+.WorldCodeAiAppliedRow .WorldCodeAiUndoButton {
+  margin-left: auto
+}
+
+.WorldCodeAiNoticeUndo {
+  margin-top: .3rem
+}
+
+.WorldCodeAiErrorBanner {
+  background-color: rgba(var(--wcai-removed), .1);
+  border: 1px solid rgb(var(--wcai-removed));
+  margin: 0 .8rem .5rem;
+  padding: .5rem .6rem
+}
+
+.WorldCodeAiErrorBanner .WorldCodeAiErrorPlain {
+  line-height: 1.4
+}
+
+.WorldCodeAiErrorBanner .WorldCodeAiErrorText {
+  font-family: monospace;
+  font-size: .85rem;
+  margin-top: .3rem;
+  max-height: 4.2rem;
+  overflow: auto;
+  white-space: pre-wrap
+}
+
+.WorldCodeAiErrorBanner .WorldCodeAiErrorActions {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  margin-top: .4rem
+}
+
+.WorldCodeAiErrorBanner .WorldCodeAiErrorNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .8rem;
+  margin-top: .3rem
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiErrorBanner .WorldCodeAiErrorNote {
+    display: none
+  }
+}
+
+.WorldCodeAiPicked {
+  align-items: center;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border-top: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-muted));
+  display: flex;
+  font-size: .85rem;
+  gap: .5rem;
+  justify-content: space-between;
+  padding: .35rem .8rem
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiPicked {
+    font-size: .8rem;
+    padding: .1rem .8rem
+  }
+}
+
+.WorldCodeAiInputRow {
+  border-top: 1px solid rgb(var(--wcai-panel-border));
+  display: flex;
+  gap: .5rem;
+  padding: .6rem .8rem
+}
+
+.WorldCodeAiInputRow,
+.WorldCodeAiLimit {
+  background-color: rgb(var(--wcai-panel-bg-dark))
+}
+
+.WorldCodeAiLimit {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .8rem;
+  padding: 0 .8rem .4rem
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiLimit {
+    font-size: .72rem;
+    padding-bottom: .2rem
+  }
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip {
+  border: 1px solid #101010;
+  border-radius: 0;
+  color: #fff;
+  padding: .4em .8em;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
+  transition: transform .2s
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip .svg-inline--fa,
+.WorldCodeAiLimit .WorldCodeAiModelChip.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip .svg-inline--fa path:only-of-type,
+.WorldCodeAiLimit .WorldCodeAiModelChip.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip {
+  background-color: #2566be;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #2e80ee, inset 0 -.21em 0 #205aa7
+}
+
+@media(hover:hover) {
+  .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
+    background-color: #2e80ee
+  }
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
+  background-color: #2e80ee
+}
+
+@media(hover:none) {
+  .WorldCodeAiLimit .WorldCodeAiModelChip:active {
+    background-color: #2e80ee
+  }
+}
+
+@media(hover:hover) {
+  .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
+  transform: scale(1.05)
+}
+
+@media(hover:none) {
+  .WorldCodeAiLimit .WorldCodeAiModelChip:active {
+    transform: scale(1.05)
+  }
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip:active {
+  filter: brightness(.92);
+  transform: translateY(1px)
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip:disabled {
+  background-color: #a4a4a4;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
+  cursor: default;
+  filter: none;
+  opacity: .6;
+  transform: none
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip {
+  font-weight: 700;
+  padding: .15em .55em
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip.Open {
+  background-color: #2e80ee
+}
+
+.WorldCodeAiLimit .WorldCodeAiModelChip .WorldCodeAiModelChipCaret {
+  color: inherit
+}
+
+.WorldCodeAiAsk {
+  align-items: stretch;
+  display: flex;
+  flex: 1 1;
+  min-width: 0
+}
+
+.WorldCodeAiAsk .WorldCodeAiAskInput {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  color: #fff;
+  flex: 1 1;
+  font: inherit;
+  min-width: 0;
+  outline: none;
+  padding: .6rem .8rem;
+  resize: none
+}
+
+.WorldCodeAiAsk .WorldCodeAiAskInput::placeholder {
+  color: #949494
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiAsk .WorldCodeAiAskInput {
+    height: 2.1rem
+  }
+}
+
+.WorldCodeAiAsk .WorldCodeAiSend {
+  flex-shrink: 0;
+  font-size: 1.4rem
+}
+
+.WorldCodeAiAsk .WorldCodeAiSend .ButtonBody {
+  padding: 0 .9rem
+}
+
+.WorldCodeAiAsk .WorldCodeAiSend .svg-inline--fa {
+  transform: rotate(90deg)
+}
+
+.WorldCodeAiInput {
+  background-color: rgb(var(--wcai-panel-bg));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-text));
+  flex: 1 1;
+  font: inherit;
+  padding: .4rem .5rem;
+  resize: none
+}
+
+.WorldCodeAiInput:focus {
+  border-color: rgb(var(--wcai-accent));
+  outline: none
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiInput {
+    height: 2.1rem
+  }
+}
+
+@media(max-width:900px) {
+  .WorldCodeAiErrorBanner .WorldCodeAiErrorPlain {
+    max-height: 3rem;
+    overflow-y: auto
+  }
+}
+
+.WorldCodeAiAbout p {
+  margin: 0
+}
+
+.WorldCodeAiAbout .WorldCodeAiHint {
+  flex: none
+}
+
+.WorldCodeAiAbout .WorldCodeAiAboutNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .9rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiAboutList {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.WorldCodeAiAbout .WorldCodeAiAboutList li {
+  align-items: baseline;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  border-left: 3px solid rgb(var(--wcai-accent));
+  display: flex;
+  gap: .6rem;
+  justify-content: space-between;
+  padding: .45rem .6rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiQuestionOther {
+  display: flex;
+  gap: .4rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiAboutError {
+  color: rgb(var(--wcai-removed));
+  font-size: .9rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiAboutHeading {
+  font-weight: 700;
+  margin-top: .4rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiOutline {
+  margin: 0;
+  padding-left: 1.1rem
+}
+
+.WorldCodeAiAbout .WorldCodeAiOutline li {
+  overflow-wrap: anywhere;
+  padding: .1rem 0
+}
+
+.WorldCodeAiAbout .WorldCodeAiOutline code {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .8rem
+}
+
+.WorldCodeAiWentBack {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .75rem
+}
+
+.WorldCodeAiForget {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
+  margin-top: .4rem
+}
+
+.WorldCodeAiForget .WorldCodeAiHint {
+  flex: none
+}
+
+.WorldCodeAiForget .WorldCodeAiForgetAsk {
+  flex: 1 1 16rem;
+  font-weight: 700
+}
+
+.WorldCodeAiForget .WorldCodeAiForgetNote {
+  font-weight: 400
+}
+
+.WorldCodeAiForget .WorldCodeAiNoteButtons {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.WorldCodeAiPlan .WorldCodeAiPlanSteps {
+  margin: 0;
+  padding-left: 1.4rem
+}
+
+.WorldCodeAiPlan .WorldCodeAiPlanSteps li {
+  padding: .15rem 0
+}
+
+.WorldCodeAiPlan .WorldCodeAiPlanStep-built {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.WorldCodeAiPlan .WorldCodeAiPlanTick {
+  color: rgb(var(--wcai-added))
+}
+
+.WorldCodeAiPlan .WorldCodeAiPlanAsked {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .85rem
+}
+
+.WorldCodeAiSaveGame {
+  margin-top: .4rem
+}
+
+.WorldCodeAiSettings p {
+  margin: 0
+}
+
+.WorldCodeAiSettings .WorldCodeAiAboutNote {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .9rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiAboutHeading {
+  font-weight: 700;
+  margin-top: .4rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiAboutError {
+  color: rgb(var(--wcai-removed));
+  font-size: .85rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiHint {
+  flex: none
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingActions {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingList {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.WorldCodeAiSettings .WorldCodeAiSetting {
+  align-items: center;
+  background-color: rgb(var(--wcai-panel-bg-dark));
+  border: 1px solid rgb(var(--wcai-panel-border));
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .75rem;
+  padding: .4rem .6rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingLabel {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  overflow-wrap: anywhere
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingLabel code {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: .8rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingControl {
+  align-items: center;
+  display: flex;
+  flex: 0 1 16rem;
+  gap: .3rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingInput {
+  flex: 1 1 auto;
+  min-height: 2.5rem;
+  min-width: 0;
+  width: 6rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiStepper {
+  flex: none;
+  font-size: 1.2rem;
+  line-height: 1;
+  min-height: 2.5rem;
+  min-width: 2.5rem
+}
+
+.WorldCodeAiSettings .WorldCodeAiSettingDone {
+  color: rgb(var(--wcai-added));
+  flex-basis: 100%;
+  font-size: .85rem
+}
+
+@media(max-height:520px) {
+  .WorldCodeAiSettings .WorldCodeAiSettingList {
+    gap: .3rem
+  }
+
+  .WorldCodeAiSettings .WorldCodeAiSetting {
+    padding: .2rem .6rem;
+    scroll-margin-bottom: 1.5rem
+  }
+
+  .WorldCodeAiSettings .WorldCodeAiSettingLabel {
+    align-items: baseline;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0 .5rem
+  }
+
+  .WorldCodeAiSettings .WorldCodeAiSettingDone {
+    flex-basis: auto;
+    order: 1
+  }
+
+  .WorldCodeAiSettings .WorldCodeAiSettingControl,
+  .WorldCodeAiSettings .WorldCodeAiSwitch {
+    margin-left: auto;
+    order: 2
+  }
+}
+
+.WorldCodeAiSettings .WorldCodeAiSwitch {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: .4rem;
+  min-height: 2.5rem
+}
+
+[data-asks-ai]:after {
+  content: " ✨";
+  font-size: .85em
+}
+
+.WorldCodeAiBusyEntry>.WorldCodeAiHint,
+.WorldCodeAiHistory>.WorldCodeAiHint,
+.WorldCodeAiQuestion>.WorldCodeAiHint {
+  flex: none
+}
+
+.WorldCodeAiKeyIcon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  flex: none;
+  height: 1em;
+  margin-right: .3em;
+  vertical-align: -.15em;
+  width: 1em
+}
+
+.WorldCodeAiAnsweredBy {
+  align-items: center;
+  color: rgb(var(--wcai-warning-text));
+  display: flex;
+  font-size: max(12px, .8rem);
+  margin-top: .2rem
+}
+
+.WorldCodeAiBackTo {
+  color: rgb(var(--wcai-panel-muted));
+  font-size: max(12px, .8rem);
+  margin: .15rem 0 0
+}
+
+.WorldCodeAiKeyNoticeActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .4rem
+}
+
+.WorldCodeAiCutShort {
+  align-items: flex-start;
+  color: rgb(var(--wcai-warning-text));
+  display: flex;
+  flex-direction: column;
+  font-size: max(12px, .85rem);
+  gap: .3rem;
+  margin: .4rem 0 0
+}
+
+.WorldCodeAiCutShort p {
+  margin: 0
+}
+
+.CodeEditorLight .WorldCodeAiPanel {
+  --wcai-panel-bg: 239, 241, 245;
+  --wcai-panel-bg-dark: 230, 233, 239;
+  --wcai-panel-text: 76, 79, 105;
+  --wcai-panel-muted: 108, 111, 133;
+  --wcai-panel-border: 204, 208, 218;
+  --wcai-accent: 30, 102, 245;
+  --wcai-added: 64, 160, 43;
+  --wcai-removed: 210, 15, 57;
+  --wcai-warning: 223, 142, 29;
+  --wcai-warning-text: 143, 100, 0;
+  --wcai-raised: 204, 208, 218;
+  --wcai-outline: 172, 176, 190;
+  --wcai-diff-bg: 220, 224, 232;
+  --wcai-on-accent: 255, 255, 255;
+  --wcai-switch-knob: 255, 255, 255
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk {
+  --boxEdgeColour: rgb(var(--wcai-outline));
+  background-color: #fafafa
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk .WorldCodeAiAskInput {
+  color: rgb(var(--wcai-panel-text))
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk .WorldCodeAiAskInput::placeholder {
+  color: rgb(var(--wcai-panel-muted))
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiInput[type=number] {
+  background: rgb(var(--wcai-panel-bg));
+  border-color: rgb(var(--wcai-panel-border));
+  color: rgb(var(--wcai-panel-text))
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiInput[type=number]:focus {
+  border-color: rgb(var(--wcai-accent))
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiModelMenu {
+  box-shadow: 0 .3rem 1.2rem rgba(29, 37, 64, .25)
+}
+
+.CodeEditorLight .WorldCodeAiPanel .WorldCodeAiHistory .WorldCodeAiSnapshotCompare:after {
+  background: linear-gradient(transparent, rgba(76, 79, 105, .3))
+}
+
+.CodeEditorLight .WorldCodeAiPanel .StudioAiAnswerText table td,
+.CodeEditorLight .WorldCodeAiPanel .StudioAiAnswerText table th {
+  border-color: rgb(var(--wcai-outline))
+}
+
+@media(max-height:520px) {
+
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel,
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel * {
+    font-size: 12px
+  }
+
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel code,
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel code *,
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel pre,
+  .WorldCodeAiPanel.WorldCodeAiPanel.WorldCodeAiPanel pre * {
+    font-size: 11px
+  }
 }

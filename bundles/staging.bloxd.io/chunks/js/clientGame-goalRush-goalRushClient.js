@@ -1,69 +1,69 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  66462: (mm, Hm, Um) => {
-    Um.r(Hm), Um.d(Hm, {
-      default: () => xm
+  66207: (mm, xm, Qm) => {
+    Qm.r(xm), Qm.d(xm, {
+      default: () => Xm
     });
-    const dm = .4,
-      xm = function(mm, Hm, Um, xm) {
-        let Am, {
-            localPlayerId: Dm
-          } = xm,
-          Bm = !1,
-          Pm = null,
-          Lm = null,
-          Fm = null,
-          hm = 1,
-          bm = null,
-          am = 0,
-          km = 0;
+    const am = .4,
+      Xm = function(mm, xm, Qm, Xm) {
+        let Om, {
+            localPlayerId: nm
+          } = Xm,
+          gm = !1,
+          Ym = null,
+          cm = null,
+          Km = null,
+          ym = 1,
+          em = null,
+          Fm = 0,
+          bm = 0;
 
-        function Rm() {
-          if (bm) {
-            const mm = bm;
+        function Vm() {
+          if (em) {
+            const mm = em;
             mm.fade(mm.getVolume(), 0, 500), setTimeout((() => {
               mm.stop()
-            }), 500), bm = null
+            }), 500), em = null
           }
-          km = 0
+          bm = 0
         }
 
-        function lm(mm) {
-          var Hm;
-          if (!Pm || Bm || null === Lm) return void(bm && Rm());
-          const Um = Date.now();
-          if (!bm || Um - am > 54e3) {
-            if (bm) {
-              const mm = bm;
+        function Dm(mm) {
+          var xm;
+          if (!Ym || gm || null === cm) return void(em && Vm());
+          const Qm = Date.now();
+          if (!em || Qm - Fm > 54e3) {
+            if (em) {
+              const mm = em;
               mm.fade(mm.getVolume(), 0, 2e3), setTimeout((() => {
                 mm.stop()
               }), 2e3)
             }
-            bm = Am.playSound(Dm, "crowdAmbience", dm, 1), am = Um, km = dm
+            em = Om.playSound(nm, "crowdAmbience", am, 1), Fm = Qm, bm = am
           }
-          const xm = function() {
-              if (null === Lm || null === Fm || !Pm) return 0;
-              const mm = Am.getPositionView(Pm);
+          const Xm = function() {
+              if (null === cm || null === Km || !Ym) return 0;
+              const mm = Om.getPositionView(Ym);
               if (!mm) return 0;
-              const Hm = Math.abs(mm[2] - Lm),
-                Um = Math.abs(mm[2] - Fm),
-                dm = Math.min(Hm, Um);
-              return Math.max(0, 1 - dm / hm)
+              const xm = Math.abs(mm[2] - cm),
+                Qm = Math.abs(mm[2] - Km),
+                am = Math.min(xm, Qm);
+              return Math.max(0, 1 - am / ym)
             }(),
-            lm = mm / 1e3;
-          km += (dm + .6 * xm - km) * Math.min(1, 2 * lm), null === (Hm = bm) || void 0 === Hm || Hm.setRelativeVolume(km)
+            Dm = mm / 1e3;
+          bm += (am + .6 * Xm - bm) * Math.min(1, 2 * Dm), null === (xm = em) || void 0 === xm || xm.setRelativeVolume(bm)
         }
         return {
           onCreate: mm => {
-            Am = mm
+            Om = mm
           },
-          onReceivedMessageFromServer: (mm, Hm) => {
-            var Um;
-            "ballState" === mm ? (Pm = null !== (Um = Hm.eId) && void 0 !== Um ? Um : null, Pm || Rm()) : "frozen" === mm ? Bm = Hm.frozen : "pitchInfo" === mm && (Lm = Hm.goalZRed, Fm = Hm.goalZBlue, hm = Math.abs(Fm - Lm) / 2)
+          onReceivedMessageFromServer: (mm, xm) => {
+            var Qm;
+            "ballState" === mm ? (Ym = null !== (Qm = xm.eId) && void 0 !== Qm ? Qm : null, Ym || Vm()) : "frozen" === mm ? gm = xm.frozen : "pitchInfo" === mm && (cm = xm.goalZRed, Km = xm.goalZBlue, ym = Math.abs(Km - cm) / 2)
           },
-          Rb: mm => {
-            lm(mm)
+          Py: mm => {
+            Dm(mm)
           }
         }
       }

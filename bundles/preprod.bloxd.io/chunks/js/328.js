@@ -1,130 +1,320 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  44544: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      reportLowDroppedToClassic: () => Th,
-      reportShaderPackCouldntRun: () => oh,
-      reportShaderPackFailedInGame: () => Wh,
-      reportShaderPackSession: () => Hh
+  42552: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Xm,
+      h: () => Om
     });
-    var xh = Bh(395),
-      Vh = Bh(886),
-      kh = Bh(1958),
-      Oh = Bh(2419),
-      vh = Bh(1965),
-      Zh = Bh(42704),
-      Rh = Bh(1189),
-      nh = Bh(42699);
+    const am = new WeakMap;
 
-    function oh(hh) {
-      (0, Oh.reportClientError)("matchmake_failed", hh, xh.j[xh.j.SHADER_PACK])
+    function Xm(mm, xm) {
+      return am.set(mm, xm), mm
     }
 
-    function Wh() {
-      oh("shaderPack:failedToCompile"), nh.shaderPackPage.loadActivePreset().then((async hh => {
-        if (null !== hh && void 0 !== hh && hh.presetCopy) {
-          const {
-            turnOffFailedPreset: bh
-          } = await Bh.e(202).then((() => Bh(10911)));
-          await bh(hh.presetCopy)
-        } else if (null !== hh && void 0 !== hh && hh.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowFailed: hh
-          } = await Promise.resolve().then((() => Bh(6304)));
-          hh()
-        }
-      })).catch((hh => {
-        console.error("Failed to turn off the shader pack preset", hh)
-      }))
-    }
-
-    function Th() {
-      oh("shaderPack:lowDroppedToClassic"), nh.shaderPackPage.loadActivePreset().then((async hh => {
-        if (null !== hh && void 0 !== hh && hh.presetCopy) {
-          const {
-            turnOffFailedPreset: bh
-          } = await Bh.e(202).then((() => Bh(10911)));
-          await bh(hh.presetCopy)
-        } else if (null !== hh && void 0 !== hh && hh.fromTestArm) {
-          const {
-            noteShaderPackPresetV2LowDroppedOnGl: hh
-          } = await Promise.resolve().then((() => Bh(6304)));
-          hh()
-        }
-      })).catch((hh => {
-        console.error("Failed to turn off the Low WebGL2 dropped", hh)
-      }))
-    }
-    async function Hh(hh, bh) {
-      var Bh;
-      const xh = null === (Bh = await nh.shaderPackPage.preload()) || void 0 === Bh ? void 0 : Bh.listing,
-        Oh = (0, Zh.c)();
-      xh && null !== Oh && await vh.c.reportShaderPackSession(hh, {
-        packId: xh.packId,
-        sourceHash: xh.sourceHash,
-        game: (0, kh.e)(bh, Vh.K, "other"),
-        playSessionId: Oh,
-        visitSessionId: (0, Rh.m)()
-      })
+    function Om(mm) {
+      var xm;
+      return null !== (xm = am.get(mm)) && void 0 !== xm ? xm : null
     }
   },
-  42704: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh,
-      d: () => nh,
-      f: () => Th,
-      i: () => oh
+  42556: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => gm
     });
-    var xh = Bh(133),
-      Vh = Bh(1088),
-      kh = Bh(1194),
-      Oh = Bh(34);
-    const vh = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      Zh = "playSessionGameNameWithVariation",
-      Rh = "wasMatchmakePlayer";
+    let am = function(mm) {
+        return mm[mm.Linear = 0] = "Linear", mm[mm.CatmullRomSpline = 1] = "CatmullRomSpline", mm
+      }({}),
+      Xm = function(mm) {
+        return mm[mm.NoLoop = 0] = "NoLoop", mm[mm.LoopOnLastFrame = 1] = "LoopOnLastFrame", mm[mm.HoldOnLastFrame = 2] = "HoldOnLastFrame", mm
+      }({});
+    var Om = Qm(135),
+      nm = Qm(2651);
 
-    function nh() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g;
-      (0, kh.i)(hh, vh)
+    function gm(mm) {
+      if ("Um" in mm) return om.createAnimationScript(mm);
+      return new cm(mm).createAnimationScript()
+    }
+    class Ym {
+      createAnimationScript(mm) {
+        const {
+          Um: xm,
+          loop: Qm,
+          wm: am
+        } = mm;
+        return {
+          Um: Math.round(xm),
+          Nm: this.createLoopMode(null !== Qm && void 0 !== Qm && Qm),
+          wm: this.createNodeSkeletonAnimationScript(null !== am && void 0 !== am ? am : null)
+        }
+      }
+      createLoopMode(mm) {
+        switch (mm) {
+          case !1:
+            return Xm.NoLoop;
+          case !0:
+            return Xm.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return Xm.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${mm}`)
+      }
+      createNodeSkeletonAnimationScript(mm) {
+        if (null === mm) return null;
+        const xm = {};
+        for (const Qm in mm) {
+          const am = mm[Qm];
+          xm[Qm] = this.createNodeAnimationScript(am)
+        }
+        return xm
+      }
+      createNodeAnimationScript(mm) {
+        const {
+          timeline: xm
+        } = mm, Qm = xm.filter((mm => Number.isFinite(mm.timeFraction)));
+        return Qm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(Qm, "rotation", em),
+          position: this.createTimelineFromKeyframes(Qm, "position", bm),
+          scale: this.createTimelineFromKeyframes(Qm, "scale", bm, Dm)
+        }
+      }
+      createTimelineFromKeyframes(mm, xm, Qm) {
+        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mm => mm;
+        const Xm = [];
+        for (const cm of mm) {
+          const mm = cm[xm];
+          if (mm) {
+            const xm = this.createAnimationFrameWithoutPrecomputes(cm.timeFraction, mm, am);
+            Km(xm) && Xm.push(xm)
+          }
+        }
+        const Om = [];
+        for (let cm = 0; cm < Xm.length; cm++) {
+          var nm, gm, Ym;
+          const mm = Xm[cm],
+            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
+            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
+            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
+          Om.push({
+            ...mm,
+            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
+          })
+        }
+        return Om
+      }
+      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
+        let am, Xm, Om = null;
+        var nm;
+        if ("object" === typeof xm && "point" in xm) Om = null !== (nm = xm.Bm) && void 0 !== nm ? nm : null, am = xm.point, Xm = xm.point;
+        else if ("object" === typeof xm && "pre" in xm) {
+          var gm;
+          Om = null !== (gm = xm.Bm) && void 0 !== gm ? gm : null, am = xm.pre, Xm = xm.post
+        } else am = xm, Xm = xm;
+        return {
+          timeFraction: mm,
+          Bm: this.createLerpMode(Om),
+          pre: Qm(am),
+          post: Qm(Xm)
+        }
+      }
+      createLerpMode(mm) {
+        return null === mm ? am.Linear : Ym.LERP_MODE_SCHEMA_MAPPING[mm]
+      }
+    }
+    Ym.LERP_MODE_SCHEMA_MAPPING = {
+      linear: am.Linear,
+      "catmull-rom-spline": am.CatmullRomSpline
+    };
+    class cm {
+      constructor(mm) {
+        this.animationSchema = mm
+      }
+      createAnimationScript() {
+        const {
+          animation_length: mm,
+          loop: xm,
+          bones: Qm
+        } = this.animationSchema;
+        return {
+          Um: Math.round(1e3 * mm),
+          Nm: this.createLoopMode(null !== xm && void 0 !== xm && xm),
+          wm: this.createNodeSkeletonAnimationScript(null !== Qm && void 0 !== Qm ? Qm : null)
+        }
+      }
+      createLoopMode(mm) {
+        switch (mm) {
+          case !1:
+            return Xm.NoLoop;
+          case !0:
+            return Xm.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return Xm.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${mm}`)
+      }
+      createNodeSkeletonAnimationScript(mm) {
+        if (null === mm) return null;
+        const xm = {};
+        for (const Qm in mm) {
+          const am = mm[Qm];
+          xm[Qm] = this.createNodeAnimationScript(am)
+        }
+        return xm
+      }
+      createNodeAnimationScript(mm) {
+        const {
+          rotation: xm,
+          position: Qm,
+          scale: am
+        } = mm;
+        return {
+          rotation: this.createAnimationTimeline(null !== xm && void 0 !== xm ? xm : null, Pm, em, !0),
+          position: this.createAnimationTimeline(null !== Qm && void 0 !== Qm ? Qm : null, Jm, bm, !1),
+          scale: this.createAnimationTimeline(null !== am && void 0 !== am ? am : null, Vm, bm, !1)
+        }
+      }
+      createAnimationTimeline(mm, xm, Qm, am) {
+        if (null === mm) return [];
+        (Array.isArray(mm) || "number" === typeof mm) && (mm = {
+          "0.0": mm
+        });
+        const Xm = Object.entries(mm).map((mm => {
+          let [Qm, am] = mm;
+          const Xm = Number(Qm) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(Xm, am, xm)
+        })).filter(Km);
+        Xm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), am && function(mm) {
+          for (let xm = 1; xm < mm.length; xm++) {
+            const Qm = mm[xm - 1].post,
+              am = mm[xm],
+              Xm = Am(am.pre),
+              Om = Am(am.post),
+              nm = km(Qm, am.pre);
+            km(Qm, Xm) < nm && (mm[xm] = {
+              ...am,
+              pre: Xm,
+              post: Om
+            })
+          }
+        }(Xm);
+        const Om = [];
+        for (let cm = 0; cm < Xm.length; cm++) {
+          var nm, gm, Ym;
+          const mm = Xm[cm],
+            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
+            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
+            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
+          Om.push({
+            ...mm,
+            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
+          })
+        }
+        return Om
+      }
+      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
+        let am, Xm, Om = null;
+        if ("object" === typeof xm && "post" in xm) {
+          var nm;
+          Om = null !== (nm = xm.lerp_mode) && void 0 !== nm ? nm : null, Xm = Qm(xm.post), am = void 0 !== xm.pre ? Qm(xm.pre) : Xm
+        } else {
+          const mm = Qm(xm);
+          Xm = mm, am = mm
+        }
+        return {
+          timeFraction: mm,
+          Bm: this.createLerpMode(Om),
+          pre: am,
+          post: Xm
+        }
+      }
+      createLerpMode(mm) {
+        return null === mm ? am.Linear : cm.LERP_MODE_SCHEMA_MAPPING[mm]
+      }
     }
 
-    function oh() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).setItem(Rh, !0)
+    function Km(mm) {
+      return Number.isFinite(mm.timeFraction) && ym(mm.pre) && ym(mm.post)
     }
 
-    function Wh() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g;
-      return (0, kh.d)(hh, vh)
+    function ym(mm) {
+      return Number.isFinite(mm[0]) && Number.isFinite(mm[1]) && Number.isFinite(mm[2])
     }
 
-    function Th(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Oh.g;
-      const Bh = (0, kh.d)(bh, vh),
-        nh = function(hh) {
-          const bh = hh.getItem(Zh);
-          return "string" !== typeof bh ? null : bh
-        }(bh),
-        oh = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).getItem(Rh)
-        }(bh);
-      let Wh;
-      return Wh = null !== Bh && null !== nh && (0, kh.e)(bh, vh) && function(hh, bh, Bh) {
-          const Vh = (0, xh.wb)(hh),
-            kh = (0, xh.wb)(bh),
-            Oh = (0, xh.ob)(hh),
-            vh = (0, xh.ob)(bh);
-          return !(Vh !== kh || !Bh) || Vh === kh && Oh === vh
-        }(nh, hh, oh) ? Bh : (0, Vh.g)(), (0, kh.k)(bh, vh, Wh), bh.setItem(Zh, hh),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).removeItem(Rh)
-        }(bh), Wh
+    function em(mm, xm, Qm, am, Xm, Om, nm, gm) {
+      const Ym = Om - xm,
+        cm = Om - am,
+        Km = gm - am,
+        ym = [null, null, null];
+      for (let em = 0; em < ym.length; em++) ym[em] = Fm(mm[em], Qm[em], Xm[em], nm[em], Ym, Km);
+      return {
+        pm: cm,
+        lm: ym
+      }
     }
+
+    function Fm(mm, xm, Qm, am, Xm, nm) {
+      return {
+        im: Om.c.computeShortestRotation(mm, Qm) / Xm,
+        Wm: Om.c.computeShortestRotation(xm, am) / nm,
+        delta: Om.c.computeShortestRotation(xm, Qm)
+      }
+    }
+
+    function bm(mm, xm, Qm, am, Xm, Om, nm, gm) {
+      const Ym = Om - xm,
+        cm = Om - am,
+        Km = gm - am,
+        ym = [null, null, null];
+      for (let em = 0; em < ym.length; em++) ym[em] = {
+        im: (Xm[em] - mm[em]) / Ym,
+        Wm: (nm[em] - Qm[em]) / Km,
+        delta: Xm[em] - Qm[em]
+      };
+      return {
+        pm: cm,
+        lm: ym
+      }
+    }
+
+    function Vm(mm) {
+      return Dm("number" === typeof mm ? [mm, mm, mm] : mm)
+    }
+
+    function Dm(mm) {
+      return [um(mm[0]), um(mm[1]), um(mm[2])]
+    }
+
+    function um(mm) {
+      return Number.isFinite(mm) ? Math.min(16, Math.max(-16, mm)) : mm
+    }
+
+    function Pm(mm) {
+      const [xm, Qm, am] = mm, Xm = -(0, nm.g)(xm), gm = -(0, nm.g)(Qm), Ym = (0, nm.g)(am), cm = Om.c.quaternionFromEulerZYX(Xm, gm, Ym);
+      return Om.c.eulerYXZFromQuaternion(cm)
+    }
+    cm.LERP_MODE_SCHEMA_MAPPING = {
+      linear: am.Linear,
+      catmullrom: am.CatmullRomSpline
+    };
+    const tm = 1 / 16;
+
+    function Jm(mm) {
+      return [-mm[0] * tm, mm[1] * tm, mm[2] * tm]
+    }
+
+    function Am(mm) {
+      const [xm, Qm, am] = mm;
+      return [xm >= 0 ? Math.PI - xm : -Math.PI - xm, Zm(Qm + Math.PI), Zm(am + Math.PI)]
+    }
+
+    function Zm(mm) {
+      return Om.c.mod(mm + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function km(mm, xm) {
+      return Math.abs(Om.c.computeShortestRotation(mm[0], xm[0])) + Math.abs(Om.c.computeShortestRotation(mm[1], xm[1])) + Math.abs(Om.c.computeShortestRotation(mm[2], xm[2]))
+    }
+    const om = new Ym
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

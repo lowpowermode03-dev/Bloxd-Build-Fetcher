@@ -1,163 +1,163 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  56053: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      startPlayerCountDebug: () => vh
+  55917: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      startPlayerCountDebug: () => gm
     });
-    var xh = Bh(44799),
-      Vh = Bh(2275);
-    let kh = 0,
-      Oh = !1;
+    var am = Qm(44746),
+      Xm = Qm(2338);
+    let Om = 0,
+      nm = !1;
 
-    function vh() {
-      Oh || (Oh = !0, (0, xh.d)((hh => {
-        "reset" !== hh.kind || hh.resume || (kh = 0), Zh()
-      })), Zh())
+    function gm() {
+      nm || (nm = !0, (0, am.b)((mm => {
+        "reset" !== mm.kind || mm.resume || (Om = 0), Ym()
+      })), Ym())
     }
 
-    function Zh() {
-      const hh = xh.f.ids().length;
-      0 !== hh && hh !== kh && (kh = hh, (0, Vh.h)("playercount", `players ${hh}`))
+    function Ym() {
+      const mm = am.e.ids().length;
+      0 !== mm && mm !== Om && (Om = mm, (0, Xm.j)("playercount", `players ${mm}`))
     }
   },
-  44799: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Wh,
-      f: () => Zh,
-      h: () => nh
+  44746: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => em,
+      e: () => Ym,
+      h: () => Km
     });
-    var xh = Bh(2647),
-      Vh = Bh(1587),
-      kh = Bh(44411),
-      Oh = Bh(44414),
-      vh = Bh(44431);
-    const Zh = new class {
+    var am = Qm(2703),
+      Xm = Qm(1586),
+      Om = Qm(44401),
+      nm = Qm(44409),
+      gm = Qm(44428);
+    const Ym = new class {
       constructor() {
         this.members = new Map
       }
-      apply(hh) {
-        const bh = {
+      apply(mm) {
+        const xm = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const xh of hh.WO) {
-          let hh = this.members.get(xh.HO);
-          if (hh || (hh = {
+        for (const am of mm.KX) {
+          let mm = this.members.get(am.yX);
+          if (mm || (mm = {
               name: null,
               settings: {}
-            }, this.members.set(xh.HO, hh), bh.added.push(xh.HO)), null !== xh.tO && (hh.name = xh.tO), null !== xh.fO || xh.XO.length > 0) {
-            const Bh = null === xh.fO ? {} : JSON.parse(xh.fO);
-            Object.assign(hh.settings, Bh);
-            for (const bh of xh.XO) delete hh.settings[bh], Bh[bh] = void 0;
-            bh.settingChanges.push({
-              playerId: xh.HO,
-              settings: Bh
+            }, this.members.set(am.yX, mm), xm.added.push(am.yX)), null !== am.eX && (mm.name = am.eX), null !== am.FX || am.bX.length > 0) {
+            const Qm = null === am.FX ? {} : JSON.parse(am.FX);
+            Object.assign(mm.settings, Qm);
+            for (const xm of am.bX) delete mm.settings[xm], Qm[xm] = void 0;
+            xm.settingChanges.push({
+              playerId: am.yX,
+              settings: Qm
             })
           }
         }
-        for (const xh of hh.KO) {
-          const hh = this.members.get(xh);
-          var Bh;
-          if (hh) this.members.delete(xh), bh.removed.push({
-            playerId: xh,
-            name: null !== (Bh = hh.name) && void 0 !== Bh ? Bh : void 0
+        for (const am of mm.VX) {
+          const mm = this.members.get(am);
+          var Qm;
+          if (mm) this.members.delete(am), xm.removed.push({
+            playerId: am,
+            name: null !== (Qm = mm.name) && void 0 !== Qm ? Qm : void 0
           })
         }
-        return bh
+        return xm
       }
-      has(hh) {
-        return this.members.has(hh)
+      has(mm) {
+        return this.members.has(mm)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(hh) {
-        var bh, Bh;
-        return null !== (bh = null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : void 0
+      getName(mm) {
+        var xm, Qm;
+        return null !== (xm = null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.name) && void 0 !== xm ? xm : void 0
       }
-      getSettings(hh) {
-        var bh;
-        return null === (bh = this.members.get(hh)) || void 0 === bh ? void 0 : bh.settings
+      getSettings(mm) {
+        var xm;
+        return null === (xm = this.members.get(mm)) || void 0 === xm ? void 0 : xm.settings
       }
-      getSetting(hh, bh) {
-        var Bh;
-        return null === (Bh = this.members.get(hh)) || void 0 === Bh ? void 0 : Bh.settings[bh]
+      getSetting(mm, xm) {
+        var Qm;
+        return null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.settings[xm]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Rh = {};
+    let cm = {};
 
-    function nh(hh) {
-      return Rh[hh]
+    function Km(mm) {
+      return cm[mm]
     }
-    const oh = new Vh.b;
+    const ym = new Xm.e;
 
-    function Wh(hh) {
-      return oh.add(hh)
+    function em(mm) {
+      return ym.add(mm)
     }
 
-    function Th(hh) {
-      oh.callEach(hh, "a roster listener")
-    }(0, vh.f)(kh.bb, (hh => {
-      const bh = (0, Oh.c)(kh.bb, hh);
-      if (void 0 === bh) return;
-      const Bh = bh.WO.some((hh => {
+    function Fm(mm) {
+      ym.callEach(mm, "a roster listener")
+    }(0, gm.k)(Om.Q, (mm => {
+      const xm = (0, nm.f)(Om.Q, mm);
+      if (void 0 === xm) return;
+      const Qm = xm.KX.some((mm => {
           let {
-            HO: bh,
-            tO: Bh
-          } = hh;
-          return null !== Bh && Zh.has(bh) && Zh.getName(bh) !== Bh
+            yX: xm,
+            eX: Qm
+          } = mm;
+          return null !== Qm && Ym.has(xm) && Ym.getName(xm) !== Qm
         })),
         {
-          added: Vh,
-          removed: vh,
-          settingChanges: Rh
-        } = Zh.apply(bh),
-        nh = new Set;
-      for (const xh of Rh)
-        for (const hh in xh.settings) nh.add(hh);
-      const oh = Bh || Vh.length > 0 || vh.length > 0;
-      (oh || nh.has("hideNameSeed")) && function() {
-        const hh = new Map;
-        for (const bh of Zh.ids()) {
-          const Bh = Zh.getName(bh),
-            xh = Zh.getSetting(bh, "hideNameSeed");
-          void 0 !== Bh && void 0 !== xh && null !== xh && hh.set(Bh, xh)
+          added: Xm,
+          removed: gm,
+          settingChanges: cm
+        } = Ym.apply(xm),
+        Km = new Set;
+      for (const am of cm)
+        for (const mm in am.settings) Km.add(mm);
+      const ym = Qm || Xm.length > 0 || gm.length > 0;
+      (ym || Km.has("hideNameSeed")) && function() {
+        const mm = new Map;
+        for (const xm of Ym.ids()) {
+          const Qm = Ym.getName(xm),
+            am = Ym.getSetting(xm, "hideNameSeed");
+          void 0 !== Qm && void 0 !== am && null !== am && mm.set(Qm, am)
         }
-        xh.e.replaceAll(hh)
-      }(), Th({
+        am.e.replaceAll(mm)
+      }(), Fm({
         kind: "roster",
-        members: oh,
-        settings: nh
+        members: ym,
+        settings: Km
       })
-    })), (0, vh.f)(kh.N, (hh => {
-      const bh = (0, Oh.c)(kh.N, hh);
-      if (void 0 !== bh) {
+    })), (0, gm.k)(Om.F, (mm => {
+      const xm = (0, nm.f)(Om.F, mm);
+      if (void 0 !== xm) {
         for (const {
-            ZV: hh,
-            RV: Bh,
-            nV: xh
+            LQ: mm,
+            CQ: Qm,
+            RQ: am
           }
-          of bh) Rh[hh] = {
-          ...Rh[hh],
-          [Bh]: xh
+          of xm) cm[mm] = {
+          ...cm[mm],
+          [Qm]: am
         };
-        Th({
+        Fm({
           kind: "cosmetics",
-          updates: bh
+          updates: xm
         })
       }
-    })), (0, vh.d)((() => {
-      Zh.clear(), Rh = {}, xh.e.clear(), Th({
+    })), (0, gm.e)((() => {
+      Ym.clear(), cm = {}, am.e.clear(), Fm({
         kind: "reset",
         resume: !1
       })
-    })), (0, vh.e)((() => {
-      Zh.clear(), Th({
+    })), (0, gm.i)((() => {
+      Ym.clear(), Fm({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);

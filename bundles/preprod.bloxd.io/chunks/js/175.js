@@ -1,1083 +1,598 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  44304: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Kb
+  42728: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => Ym,
+      d: () => Vm,
+      g: () => Km,
+      i: () => gm,
+      m: () => ym,
+      n: () => bm,
+      p: () => nm,
+      t: () => Fm
     });
-    Bh(8482), Bh(10190), Bh(10205);
-    var xh = Bh(52),
-      Vh = Bh(1467),
-      kh = Bh(8411),
-      Oh = Bh(1835),
-      vh = Bh(1937),
-      Zh = Bh(1974),
-      Rh = Bh(1924),
-      nh = Bh(2007),
-      oh = Bh(10226),
-      Wh = Bh(10229),
-      Th = Bh(7804),
-      Hh = Bh(10251),
-      th = Bh(1546),
-      fh = Bh(1806),
-      Xh = Bh(1388),
-      Kh = Bh(913),
-      mh = Bh(1326),
-      wh = Bh.n(mh),
-      lh = Bh(10266),
-      Ch = Bh(5662),
-      ih = Bh(2240),
-      Yh = Bh(7666),
-      Qh = Bh(10484),
-      Lh = Bh(10262),
-      ph = Bh(1364);
-    const dh = 40,
-      Ih = (0, xh.memo)((function(hh) {
-        let {
-          name: bh,
-          assets: Bh,
-          picked: xh,
-          onPick: Vh
-        } = hh;
-        const kh = (0, lh.j)(bh) ? (0, Lh.i)(bh) : bh;
-        return (0, ph.jsx)("button", {
-          type: "button",
-          className: wh()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: xh
-          }),
-          title: kh,
-          "aria-label": kh,
-          "aria-pressed": xh,
-          onClick: () => {
-            Vh(bh)
-          },
-          children: (0, ph.jsx)(Qh.e, {
-            name: bh,
-            assets: Bh
-          })
-        })
-      }));
+    var am = Qm(1557);
+    let Xm = !1;
+    const Om = new Set;
 
-    function Jh(hh) {
-      let {
-        names: bh,
-        assets: Bh,
-        picked: xh,
-        onPick: Vh
-      } = hh;
-      const kh = (0, Yh.b)();
-      return (0, ph.jsx)("div", {
-        className: "CreatorProductIconGrid",
-        children: (kh ? bh : bh.slice(0, dh)).map((hh => (0, ph.jsx)(Ih, {
-          name: hh,
-          assets: Bh,
-          picked: hh === xh,
-          onPick: Vh
-        }, hh)))
-      })
-    }
-
-    function Sh(hh) {
-      let {
-        picked: bh,
-        assets: Bh,
-        onPick: kh
-      } = hh;
-      const {
-        t: Oh
-      } = (0, Vh.D)(), [vh, Zh] = (0, xh.useState)((() => (0, lh.j)(bh) ? "symbols" : "items")), [Rh, nh] = (0, xh.useState)(""), oh = (0, Lh.j)(Rh), Wh = "" !== oh, {
-        shown: Th,
-        total: Hh
-      } = (0, xh.useMemo)((() => (0, Lh.c)(vh, oh)), [vh, oh]), th = (0, xh.useMemo)((() => [{
-        value: "items",
-        label: Oh("creatorMonetise:iconKind_items")
-      }, {
-        value: "symbols",
-        label: Oh("creatorMonetise:iconKind_symbols")
-      }]), [Oh]);
-      return (0, ph.jsxs)("div", {
-        className: "CreatorProductIconPicker",
-        children: [(0, ph.jsx)(ih.b, {
-          className: "CreatorProductIconSearch",
-          placeholderText: Oh("creatorMonetise:iconSearch"),
-          ariaLabel: Oh("creatorMonetise:iconSearch"),
-          onValueChange: nh,
-          enterKeyHint: "search",
-          passEscape: !0
-        }), !Wh && (0, ph.jsx)(Ch.d, {
-          className: "CreatorProductIconKind",
-          options: th,
-          value: vh,
-          onChange: Zh,
-          ariaLabel: Oh("creatorMonetise:iconKindLabel")
-        }), 0 === Hh && (0, ph.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: Oh("creatorMonetise:iconNone")
-        }), (0, ph.jsx)(Jh, {
-          names: Th,
-          assets: Bh,
-          picked: bh,
-          onPick: kh
-        }, Wh ? `search:${oh}` : vh), Th.length < Hh && (0, ph.jsx)("div", {
-          className: "CreatorProductIconNote",
-          children: Oh(Wh ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: Th.length,
-            total: Hh.toLocaleString()
-          })
-        })]
-      })
-    }
-    var ah = Bh(10256),
-      Nh = Bh(8516),
-      gh = Bh(754),
-      Fh = Bh(4776),
-      sh = Bh(5993),
-      qh = Bh(6017);
-
-    function zh(hh) {
-      let {
-        code: bh
-      } = hh;
-      const {
-        t: Bh
-      } = (0, Vh.D)(), [kh, vh] = (0, qh.k)(), Zh = (0, xh.useRef)(null), Rh = Bh(kh ? "general:copied" : "general:copy");
-      return (0, ph.jsxs)("div", {
-        className: "CodeSnippet",
-        children: [(0, ph.jsx)("pre", {
-          ref: Zh,
-          className: "CodeSnippetText",
-          children: bh
-        }), (0, ph.jsx)("button", {
-          type: "button",
-          className: wh()("CodeSnippetCopy", {
-            CodeSnippetCopied: kh
-          }),
-          title: Rh,
-          "aria-label": Rh,
-          onClick: () => {
-            (0, sh.j)(bh).then(vh, (hh => {
-              console.error("Failed to copy a code snippet", hh), document.getSelection().selectAllChildren(Zh.current)
-            }))
-          },
-          children: (0, ph.jsx)(Oh.b, {
-            name: kh ? "check" : "file-clipboard"
-          })
-        })]
-      })
-    }
-    var ch = Bh(10199);
-    const Dh = {
-      product: {
-        promptMethod: "api.promptProductPurchase",
-        callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
-        idParam: "productId"
-      },
-      membership: {
-        promptMethod: "api.promptMembershipPurchase",
-        callback: "onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {",
-        idParam: "membershipId"
+    function nm(mm) {
+      if (mm !== Xm) {
+        Xm = mm;
+        for (const mm of Om) mm()
       }
-    };
-
-    function jh(hh, bh, Bh) {
-      const xh = JSON.stringify(bh),
-        {
-          promptMethod: Vh,
-          callback: kh,
-          idParam: Oh
-        } = Dh[hh];
-      return [`// ${Bh.prompt}`, `// ${Vh}(playerId, ${xh})`, "", kh, `\tif (${Oh} === ${xh}) {`, `\t\t// ${Bh.grant}`, "\t}", "}"].join("\n")
     }
 
-    function eh(hh) {
-      let {
-        kind: bh,
-        sku: Bh
-      } = hh;
-      const {
-        t: xh
-      } = (0, Vh.D)();
-      return (0, ph.jsxs)(ph.Fragment, {
-        children: [(0, ph.jsx)(zh, {
-          code: jh(bh, Bh, {
-            prompt: xh(`creatorMonetise:codePrompt_${bh}`),
-            grant: xh(`creatorMonetise:codeGrant_${bh}`)
-          })
-        }), (0, ph.jsxs)("a", {
-          className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: ch.j,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          onClick: hh => {
-            (0, Fh.f)(hh, `${gh.e}${ch.j}`)
-          },
-          children: [xh("creatorMonetise:codeExample"), (0, ph.jsx)(Oh.b, {
-            name: "arrow-up-right-from-square"
-          })]
-        })]
-      })
-    }
-    var Gh = Bh(10501),
-      yh = Bh(10464);
-
-    function Ph(hh) {
-      let {
-        kind: bh,
-        product: Bh,
-        statusAction: kh,
-        form: vh,
-        assets: Zh,
-        skuFollowsName: nh,
-        iconFollowsName: oh,
-        showCode: Wh,
-        problemOf: Th,
-        update: th,
-        showProblem: fh,
-        onSkuTyped: Xh,
-        onPickIcon: Kh
-      } = hh;
-      const {
-        t: mh
-      } = (0, Vh.D)(), wh = (0, xh.useRef)(null), lh = null === Bh, Ch = "membership" === bh && null != (null === Bh || void 0 === Bh ? void 0 : Bh.live), Yh = Th("icon");
-      return (0, ph.jsxs)("div", {
-        className: "CreatorProductEditorForm",
-        children: [null !== Bh && (0, ph.jsx)(Gh.j, {
-          product: Bh,
-          action: kh
-        }), (0, ph.jsxs)("div", {
-          className: "CreatorProductEditorTop",
-          "data-pad-initial-area": !0,
-          children: [(0, ph.jsxs)(Rh._, {
-            className: "CreatorProductEditorIcon",
-            ariaLabel: mh("creatorMonetise:iconChange"),
-            onClick: Kh,
-            children: [(0, ph.jsx)(Qh.e, {
-              name: vh.icon,
-              assets: Zh
-            }), (0, ph.jsx)("span", {
-              className: "CreatorProductEditorIconLabel",
-              children: (0, ph.jsx)(Oh.b, {
-                name: "pen"
-              })
-            })]
-          }), (0, ph.jsx)(Nh.c, {
-            label: mh("creatorMonetise:nameLabel"),
-            problem: Th("name"),
-            children: (0, ph.jsx)(ih.b, {
-              className: "CreatorProductEditorInput",
-              defaultValue: vh.name,
-              maxLength: Hh.A,
-              placeholderText: mh(`creatorMonetise:namePlaceholder_${bh}`),
-              onValueChange: hh => {
-                const Bh = oh ? {
-                  icon: (0, ah.m)(bh, hh)
-                } : {};
-                if (!nh) return void th({
-                  name: hh,
-                  ...Bh
-                });
-                const xh = (0, ah.q)(hh);
-                wh.current && (wh.current.value = xh), th({
-                  name: hh,
-                  ...Bh,
-                  sku: xh
-                })
-              },
-              onBlur: () => {
-                fh("name")
-              }
-            })
-          })]
-        }), null !== Yh && (0, ph.jsx)(Nh.c, {
-          problem: Yh
-        }), (0, ph.jsx)(Nh.c, {
-          label: mh(`creatorMonetise:descriptionLabel_${bh}`),
-          caption: vh.description.length >= .75 * Hh.o ? `${vh.description.length} / ${Hh.o}` : void 0,
-          problem: Th("description"),
-          children: (0, ph.jsx)(ih.b, {
-            className: "CreatorProductEditorInput CreatorProductEditorDescription",
-            useTextarea: !0,
-            defaultValue: vh.description,
-            maxLength: Hh.o,
-            placeholderText: mh(`creatorMonetise:descriptionPlaceholder_${bh}`),
-            onValueChange: hh => {
-              th({
-                description: hh
-              })
-            },
-            onBlur: () => {
-              fh("description")
-            }
-          })
-        }), (0, ph.jsx)(rh, {
-          kind: bh,
-          price: vh.price,
-          locked: Ch,
-          problem: Th("price"),
-          onChange: hh => {
-            th({
-              price: hh
-            })
-          },
-          onBlur: () => {
-            fh("price")
-          }
-        }), (0, ph.jsxs)(Nh.c, {
-          label: mh("creatorMonetise:skuLabel"),
-          caption: lh ? mh("creatorMonetise:skuHint") : void 0,
-          problem: Th("sku"),
-          children: [lh && (0, ph.jsx)(ih.b, {
-            className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: wh,
-            defaultValue: vh.sku,
-            maxLength: Hh.E,
-            placeholderText: "membership" === bh ? "vip" : "speed_boost",
-            autoCapitalize: "none",
-            autoCorrect: "off",
-            onValueChange: hh => {
-              Xh(), th({
-                sku: hh
-              })
-            },
-            onBlur: () => {
-              fh("sku")
-            }
-          }), !lh && (0, ph.jsx)("div", {
-            className: "CreatorProductEditorSkuText",
-            children: vh.sku
-          })]
-        }), Wh && (0, ph.jsx)(Nh.c, {
-          label: mh("creatorMonetise:codeLabel"),
-          children: (0, ph.jsx)(eh, {
-            kind: bh,
-            sku: vh.sku
-          })
-        })]
-      })
+    function gm(mm) {
+      return Om.add(mm), () => {
+        Om.delete(mm)
+      }
     }
 
-    function rh(hh) {
-      let {
-        kind: bh,
-        price: Bh,
-        locked: xh,
-        problem: kh,
-        onChange: Oh,
-        onBlur: vh
-      } = hh;
-      const {
-        t: Zh
-      } = (0, Vh.D)();
-      return (0, ph.jsx)(Nh.c, {
-        label: Zh(`creatorMonetise:priceLabel_${bh}`),
-        caption: Zh(xh ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${bh}`, ah.i),
-        problem: kh,
-        children: (0, ph.jsxs)("div", {
-          className: "CreatorProductEditorPrice",
-          children: [(0, ph.jsx)(yh.c, {
-            kind: bh
-          }), xh && (0, ph.jsx)("div", {
-            className: "CreatorProductEditorPriceLocked",
-            children: Bh
-          }), !xh && (0, ph.jsx)(ih.b, {
-            className: "CreatorProductEditorInput",
-            defaultValue: Bh,
-            inputMode: "numeric",
-            maxLength: Hh.C[bh].max.toLocaleString("en").length + 1,
-            ariaLabel: Zh(`creatorMonetise:priceLabel_${bh}`),
-            onValueChange: Oh,
-            onBlur: vh
-          })]
-        })
-      })
+    function Ym() {
+      return Xm
     }
-    var Uh = Bh(10477),
-      Ah = Bh(10453),
-      Mh = Bh(10240);
+    const cm = new Set;
 
-    function Eh(hh) {
-      let {
-        kind: bh,
-        game: Bh,
-        product: kh,
-        assets: Oh,
-        onSaved: vh,
-        close: Zh
-      } = hh;
-      const {
-        t: nh
-      } = (0, Vh.D)(), {
-        userContext: oh
-      } = (0, Xh.e)(), Wh = null === kh, [Th, Hh] = (0, xh.useState)((() => null === kh ? (0, ah.A)(bh) : (0, ah.e)(kh))), [th, mh] = (0, xh.useState)(new Set), [wh, lh] = (0, xh.useState)(!1), [Ch, ih] = (0, xh.useState)(!1), [Yh, Qh] = (0, xh.useState)(!1), [dh, Ih] = (0, xh.useState)(!1), [Jh, Nh] = (0, xh.useState)(!1), [gh, Fh] = (0, xh.useState)(null);
-      (0, xh.useEffect)((() => {
-        if (Wh) return (0, Kh.h)((() => {
-          (0, Lh.f)()
-        }))
-      }), [Wh]);
-      const sh = (0, ah.j)(bh, Th, Wh ? Bh.products : null),
-        qh = Object.keys(sh).length > 0,
-        zh = (0, ah.v)(kh, Th),
-        ch = hh => {
-          Fh(null), Hh((bh => ({
-            ...bh,
-            ...hh
-          })))
-        },
-        Dh = hh => {
-          vh(hh), Zh()
-        },
-        jh = hh => {
-          Nh(!0), Fh(null), (0, Mh.H)(oh, {
-            schematicId: Bh.schematicId,
-            sku: Th.sku,
-            kind: bh,
-            listing: hh,
-            ...null === kh ? {} : {
-              expectedVersion: kh.version
-            }
-          }).then((Bh => {
-            if ("saved" !== Bh.outcome) {
-              if ("conflict" === Bh.outcome && null !== Bh.product) {
-                if (Bh.product.kind === bh && (0, ah.z)(Bh.product, hh) && null === Bh.product.rejectionReason) return void Dh(Bh.product);
-                vh(Bh.product)
-              }
-              Fh((0, ah.s)(Bh, Wh)), Nh(!1)
-            } else Dh(Bh.product)
-          })).catch((hh => {
-            console.error("Failed to save a creator product", hh), Fh({
-              field: null,
-              key: "creatorMonetise:saveFailed"
-            }), Nh(!1)
-          }))
-        },
-        eh = null === kh ? null : kh.live,
-        Gh = null !== kh && null !== eh && (null !== kh.draft || (0, Ah.k)(kh)) && (0, ph.jsx)(Rh._, {
-          className: "CreatorProductEditorBackToLive",
-          disabled: Jh,
-          onClick: () => {
-            jh(eh)
-          },
-          children: nh(null === kh.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
-        }),
-        yh = hh => {
-          Nh(!0), Fh(null), hh.then((hh => {
-            const {
-              product: bh,
-              problemKey: Bh
-            } = "deleted" in hh ? {
-              product: null,
-              problemKey: "creatorMonetise:saveConflict"
-            } : hh;
-            null !== Bh || null === bh ? (null !== bh && vh(bh), Ih(!1), Fh({
-              field: null,
-              key: null !== Bh && void 0 !== Bh ? Bh : "creatorMonetise:saveFailed"
-            }), Nh(!1)) : Dh(bh)
-          }))
-        },
-        rh = null !== gh && null === gh.field && (0, ph.jsx)("div", {
-          className: "CreatorProductEditorAnswer",
-          children: nh(gh.key, ah.i)
-        }),
-        Eh = null !== kh && (0, ph.jsxs)(ph.Fragment, {
-          children: [Gh, (0, ph.jsx)(Uh.d, {
-            product: kh,
-            disabled: Jh,
-            asDeveloper: !1,
-            askStop: () => {
-              Fh(null), Ih(!0)
-            },
-            act: yh
-          })]
-        }),
-        uh = `creatorMonetise:${Wh?"add":"edit"}Title_${bh}`;
-      return dh && null !== kh ? (0, ph.jsx)(Uh.e, {
-        product: kh,
-        saving: Jh,
-        answer: rh,
-        act: yh,
-        onKeep: () => {
-          Ih(!1)
-        }
-      }) : (0, ph.jsxs)(fh.h, {
-        close: Zh,
-        className: "CreatorProductEditor",
-        title: Ch ? "creatorMonetise:iconTitle" : uh,
-        padStartsOn: "content",
-        confirm: Ch ? void 0 : {
-          text: "creatorMonetise:sendForReview",
-          disabled: zh || Jh,
-          loading: Jh,
-          onClick: () => {
-            qh ? mh(new Set(Object.keys(sh))) : jh((0, ah.k)(Th))
-          }
-        },
-        cancel: Ch ? {
-          text: "general:back",
-          onClick: () => {
-            ih(!1)
-          }
-        } : {
-          text: "general:cancel",
-          onClick: Zh
-        },
-        footer: rh,
-        children: [Ch && (0, ph.jsx)(Sh, {
-          picked: Th.icon,
-          assets: Oh,
-          onPick: hh => {
-            ch({
-              icon: hh
-            }), Qh(!0), ih(!1)
-          }
-        }), !Ch && (0, ph.jsx)(Ph, {
-          kind: bh,
-          product: kh,
-          statusAction: Eh,
-          form: Th,
-          assets: Oh,
-          skuFollowsName: Wh && !wh,
-          iconFollowsName: Wh && !Yh,
-          showCode: void 0 === sh.sku,
-          problemOf: hh => {
-            if ((null === gh || void 0 === gh ? void 0 : gh.field) === hh) return nh(gh.key, ah.i);
-            const bh = th.has(hh) ? sh[hh] : void 0;
-            return void 0 === bh ? null : nh(bh, ah.i)
-          },
-          update: ch,
-          showProblem: hh => {
-            mh((bh => new Set([...bh, hh])))
-          },
-          onSkuTyped: () => {
-            lh(!0)
-          },
-          onPickIcon: () => {
-            ih(!0)
-          }
-        })]
-      })
-    }
-    var uh = Bh(10183),
-      hb = Bh(10460);
-    const bb = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
-
-    function Bb(hh) {
-      let {
-        kS: bh
-      } = hh;
-      const {
-        t: Bh
-      } = (0, Vh.D)(), xh = (0, uh.l)();
-      return (0, ph.jsxs)(th.c, {
-        level: 2,
-        surface: "card",
-        className: "CreatorProductEmpty",
-        children: [(0, ph.jsx)("ol", {
-          className: "CreatorProductEmptySteps",
-          children: bb.map(((hh, bh) => (0, ph.jsxs)("li", {
-            children: [(0, ph.jsx)("span", {
-              className: "CreatorProductEmptyStepNumber",
-              children: bh + 1
-            }), Bh(`creatorMonetise:${hh}`)]
-          }, hh)))
-        }), (0, ph.jsxs)(Rh.l, {
-          className: "CreatorProductEmptyAdd",
-          disabled: xh,
-          onClick: xh ? void 0 : bh,
-          children: [(0, ph.jsx)(Oh.b, {
-            name: "plus"
-          }), Bh("creatorMonetise:add_product")]
-        })]
-      })
+    function Km() {
+      for (const mm of cm) mm()
     }
 
-    function xb(hh) {
-      var bh;
-      let {
-        kind: Bh,
-        game: kh,
-        countBySku: vh,
-        assets: Zh,
-        canEdit: nh,
-        isDeveloper: oh,
-        onProduct: Wh,
-        onDeleted: Th
-      } = hh;
-      const {
-        t: th
-      } = (0, Vh.D)(), fh = (0, uh.l)(), [Xh, Kh] = (0, xh.useState)(void 0), mh = (0, xh.useMemo)((() => (0, Ah.z)(kh.products.filter((hh => hh.kind === Bh)))), [kh.products, Bh]), wh = mh.filter((hh => "approved" === hh.status || "pendingReview" === hh.status)).length >= Hh.v[Bh], lh = nh && "product" === Bh && 0 === mh.length, Ch = (0, xh.useCallback)((hh => {
-        Kh(hh)
-      }), []), ih = (0, xh.useCallback)((() => {
-        Kh(null)
-      }), []), Yh = (0, xh.useCallback)((() => {
-        Kh(void 0)
-      }), []), Qh = void 0 === Xh || null === Xh ? null : null !== (bh = mh.find((hh => hh.sku === Xh))) && void 0 !== bh ? bh : null;
-      return (0, ph.jsxs)("section", {
-        className: "StudioMonetiseSection",
-        children: [(0, ph.jsxs)("div", {
-          className: "CreatorProductListHead",
-          children: [(0, ph.jsxs)("div", {
-            className: "CreatorProductListTitle",
-            children: [(0, ph.jsxs)("h2", {
-              className: "StudioMonetiseSectionTitle",
-              children: [(0, ph.jsx)(yh.c, {
-                kind: Bh
-              }), th(`creatorMonetise:${Bh}sTitle`)]
-            }), 0 === mh.length && (0, ph.jsx)("p", {
-              className: "StudioMonetiseSectionIntro",
-              children: th(`creatorMonetise:${Bh}sBody`)
-            })]
-          }), nh && !lh && (0, ph.jsxs)(Rh.c, {
-            className: "CreatorProductListAdd",
-            disabled: wh || fh,
-            onClick: fh ? void 0 : ih,
-            children: [(0, ph.jsx)(Oh.b, {
-              name: "plus"
-            }), th(`creatorMonetise:add_${Bh}`)]
-          })]
-        }), nh && wh && (0, ph.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: th(`creatorMonetise:full_${Bh}`, {
-            count: Hh.v[Bh]
-          })
-        }), 0 === mh.length && !nh && (0, ph.jsx)("div", {
-          className: "StudioMonetiseSectionNone",
-          children: th(`creatorMonetise:none_${Bh}`)
-        }), lh && (0, ph.jsx)(Bb, {
-          kS: ih
-        }), mh.length > 0 && (0, ph.jsx)("ul", {
-          className: "CreatorProductRows",
-          children: mh.map((hh => {
-            var bh;
-            return (0, ph.jsx)(hb.e, {
-              product: hh,
-              count: null === vh ? null : null !== (bh = vh.get(hh.sku)) && void 0 !== bh ? bh : 0,
-              assets: Zh,
-              isDeveloper: oh,
-              onEdit: nh ? Ch : void 0,
-              onProduct: Wh,
-              onDeleted: Th
-            }, hh.sku)
-          }))
-        }), void 0 !== Xh && (null === Xh || null !== Qh) && (0, ph.jsx)(Eh, {
-          kind: Bh,
-          game: kh,
-          product: Qh,
-          assets: Zh,
-          onSaved: Wh,
-          close: Yh
-        })]
-      })
+    function ym(mm) {
+      return cm.add(mm), () => {
+        cm.delete(mm)
+      }
     }
-    var Vb = Bh(429),
-      kb = Bh(4803),
-      Ob = Bh(10216);
-    const vb = [{
-        id: "superGems",
-        icon: (0, ph.jsx)(kb.n, {}),
-        lead: !0
-      }, {
-        id: "members",
-        icon: (0, ph.jsx)(Oh.b, {
-          name: "user-group"
-        })
-      }, {
-        id: "coresDelegated",
-        icon: (0, ph.jsx)(kb.f, {})
-      }],
-      Zb = [{
-        id: "total",
-        icon: (0, ph.jsx)(Oh.b, {
-          name: "coins"
-        }),
-        lead: !0
-      }, ...Ob.f];
+    let em = null;
 
-    function Rb(hh) {
-      let {
-        label: bh,
-        icon: Bh,
-        value: xh,
-        lead: Vh
-      } = hh;
-      return (0, ph.jsxs)(th.c, {
-        level: 2,
-        surface: "card",
-        as: "li",
-        className: wh()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: Vh
-        }),
-        children: [(0, ph.jsxs)("span", {
-          className: "StudioMonetiseSalesStatLabel",
-          children: [Bh, bh]
-        }), (0, ph.jsx)("span", {
-          className: "StudioMonetiseSalesStatValue",
-          children: xh
-        })]
-      })
+    function Fm(mm) {
+      em = mm
     }
 
-    function nb(hh) {
-      let {
-        state: bh,
-        hasApproved: Bh,
-        earnings: xh
-      } = hh;
-      const {
-        t: kh
-      } = (0, Vh.D)(), vh = "loaded" === bh.status && (bh.data.superGems > 0 || bh.data.bySku.length > 0);
-      return Bh || vh || "error" === bh.status ? (0, ph.jsxs)("section", {
-        className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, ph.jsxs)("h2", {
-          className: "StudioMonetiseSectionTitle",
-          children: [(0, ph.jsx)(Oh.b, {
-            name: "coins"
-          }), kh("creatorMonetise:salesTitle")]
-        }), (0, ph.jsx)("ul", {
-          className: "StudioMonetiseSalesStats",
-          children: vb.map((hh => {
-            let {
-              id: Bh,
-              icon: xh,
-              lead: Vh
-            } = hh;
-            return (0, ph.jsx)(Rb, {
-              label: kh(`creatorMonetise:sales_${Bh}`),
-              icon: xh,
-              value: "loaded" === bh.status ? bh.data[Bh].toLocaleString() : "\u2026",
-              lead: Vh
-            }, Bh)
-          }))
-        }), "error" === bh.status && (0, ph.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: kh("creatorMonetise:salesFailed")
-        }), null !== xh && (0, ph.jsxs)(ph.Fragment, {
-          children: [(0, ph.jsx)("ul", {
-            className: "StudioMonetiseSalesStats",
-            children: Zb.map((hh => {
-              let {
-                id: bh,
-                icon: Bh,
-                lead: Vh
-              } = hh;
-              return (0, ph.jsx)(Rb, {
-                label: kh(`creatorMonetise:earningsPerPlayer_${bh}`),
-                icon: Bh,
-                value: (0, Ob.h)(xh[bh]),
-                lead: Vh
-              }, bh)
-            }))
-          }), (0, ph.jsx)("p", {
-            className: "StudioMonetiseSalesNote",
-            children: kh("creatorMonetise:earningsPerPlayerNote", {
-              days: Vb.vb
-            })
-          })]
-        }), null === xh && (0, ph.jsx)("p", {
-          className: "StudioMonetiseSalesNote",
-          children: kh("creatorMonetise:earningsPerPlayerNone", {
-            days: Vb.vb
-          })
-        })]
-      }) : null
-    }
-    const ob = [];
-
-    function Wb(hh) {
-      let {
-        status: bh
-      } = hh;
-      const {
-        t: Bh
-      } = (0, Vh.D)(), [kh, vh] = (0, xh.useState)(!1), Zh = (0, uh.l)(), Wh = (0, Th.v)(bh, !Zh).canAccept, Hh = (0, ph.jsxs)(ph.Fragment, {
-        children: [(0, ph.jsx)(Oh.b, {
-          name: Th.s.icon
-        }), Bh(Th.s.labelKey)]
-      });
-      return (0, ph.jsxs)("div", {
-        className: "StudioGameMonetiseEnable",
-        children: [(0, ph.jsx)("p", {
-          children: Bh(null !== bh.agreement ? "creatorMonetise:reacceptLine" : Th.s.lineKey)
-        }), Wh && (0, ph.jsx)(Rh.l, {
-          onClick: () => {
-            vh(!0)
-          },
-          children: Hh
-        }), !Wh && !Zh && (0, ph.jsx)(Rh.l, {
-          to: nh.p.monetise,
-          children: Hh
-        }), Zh && (0, ph.jsx)(Rh.l, {
-          disabled: !0,
-          children: Hh
-        }), kh && (0, ph.jsx)(oh.b, {
-          close: () => {
-            vh(!1)
-          },
-          mode: {
-            kind: "accept"
-          }
-        })]
-      })
+    function bm() {
+      null !== em ? em() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function Tb(hh) {
-      let {
-        schematicId: bh,
-        gameName: Bh,
-        published: Zh,
-        earnings: Rh,
-        isOwner: nh,
-        isDeveloper: oh,
-        load: Wh
-      } = hh;
-      const {
-        t: Th
-      } = (0, Vh.D)(), {
-        state: Hh,
-        onProduct: th,
-        onDeleted: fh
-      } = Wh, Xh = (0, Mh.N)(bh), Kh = (0, xh.useMemo)((() => "loaded" === Xh.status ? new Map(Xh.data.bySku.map((hh => {
-        let {
-          sku: bh,
-          count: Bh
-        } = hh;
-        return [bh, Bh]
-      }))) : null), [Xh]), mh = (0, kh.c)(), wh = "loaded" === Hh.status ? Hh.data.products : ob, lh = (0, xh.useMemo)((() => ({
-        schematicId: bh,
-        name: Bh,
-        published: Zh,
-        products: wh
-      })), [bh, Bh, Zh, wh]);
-      if ("loading" === Hh.status) return (0, ph.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, ph.jsx)(vh.c, {})
-      });
-      if ("error" === Hh.status) return (0, ph.jsx)("div", {
-        className: "StudioPageMessage",
-        children: Th("creatorMonetise:productsFailed")
-      });
-      const Ch = wh.some((hh => "approved" === hh.status)),
-        ih = oh && !nh && wh.some((hh => (0, Ah.j)(hh)));
-      return (0, ph.jsxs)(ph.Fragment, {
-        children: [ih && (0, ph.jsx)("div", {
-          className: "StudioMonetiseDevNote SmallTextLight",
-          children: Th("creatorMonetise:devOnly")
-        }), Ch && !Zh && (0, ph.jsxs)("div", {
-          className: "StudioMonetiseNotice",
-          children: [(0, ph.jsx)(Oh.b, {
-            name: "lock"
-          }), Th("creatorMonetise:gameUnpublished")]
-        }), (0, ph.jsx)(nb, {
-          state: Xh,
-          hasApproved: Ch,
-          earnings: Rh
-        }), (0, ph.jsx)(xb, {
-          kind: "product",
-          game: lh,
-          countBySku: Kh,
-          assets: mh,
-          canEdit: nh,
-          isDeveloper: oh,
-          onProduct: th,
-          onDeleted: fh
-        }), (0, ph.jsx)(xb, {
-          kind: "membership",
-          game: lh,
-          countBySku: Kh,
-          assets: mh,
-          canEdit: nh,
-          isDeveloper: oh,
-          onProduct: th,
-          onDeleted: fh
-        }), oh && !nh && (0, ph.jsxs)("div", {
-          className: "StudioGameMonetiseCreatorLinks",
-          children: [(0, ph.jsx)(Hb, {
-            ownerDbId: Hh.data.ownerDbId
-          }), (0, ph.jsx)(uh.h, {
-            to: (0, ch.g)(bh, !0)
-          })]
-        })]
-      })
-    }
-
-    function Hb(hh) {
-      let {
-        ownerDbId: bh
-      } = hh;
-      const {
-        t: Bh
-      } = (0, Vh.D)();
-      return (0, ph.jsxs)(Zh.LinkPreserveSearch, {
-        className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, ch.c)(bh),
-        children: [Bh("creatorMonetise:creatorDashboard"), (0, ph.jsx)(Oh.b, {
-          name: "arrow-right"
-        })]
-      })
-    }
-
-    function tb(hh) {
-      return (0, ph.jsx)(Tb, {
-        ...hh,
-        load: (0, Mh.J)(hh.schematicId)
-      })
-    }
-
-    function fb(hh) {
-      let {
-        isDeveloper: bh,
-        viewed: Bh,
-        ...xh
-      } = hh;
-      const {
-        t: kh
-      } = (0, Vh.D)(), Oh = (0, Th.x)(null === Bh || void 0 === Bh ? void 0 : Bh.owner, {
-        refresh: !0
-      });
-      if ("loading" === Oh.kind) return (0, ph.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, ph.jsx)(vh.c, {})
-      });
-      if ("error" === Oh.kind) return (0, ph.jsx)("div", {
-        className: "StudioPageMessage",
-        children: kh("creatorMonetise:failedToLoad")
-      });
-      const {
-        tab: Zh
-      } = Oh.status;
-      return (0, ph.jsxs)(ph.Fragment, {
-        children: ["monetiseManage" === Zh && void 0 === Bh && (0, ph.jsx)(tb, {
-          ...xh,
-          isOwner: !0,
-          isDeveloper: bh
-        }), "monetiseManage" === Zh && void 0 !== Bh && (0, ph.jsx)(Tb, {
-          ...xh,
-          isOwner: !0,
-          isDeveloper: bh,
-          load: Bh.load
-        }), "monetiseRevoked" === Zh && (0, ph.jsx)(Wh.c, {
-          status: Oh.status
-        }), "monetiseOnboarding" === Zh && (0, ph.jsx)(Wb, {
-          status: Oh.status
-        })]
-      })
-    }
-
-    function Xb(hh) {
-      let {
-        onOwnerKnown: bh,
-        ...Bh
-      } = hh;
-      const {
-        t: kh
-      } = (0, Vh.D)(), Oh = (0, Mh.J)(Bh.schematicId), Zh = "loaded" === Oh.state.status ? Oh.state.data.ownerDbId : null;
-      return (0, xh.useEffect)((() => {
-        null !== Zh && (null === bh || void 0 === bh || bh(Zh))
-      }), [Zh, bh]), "loading" === Oh.state.status ? (0, ph.jsx)("div", {
-        className: "StudioPageLoader",
-        children: (0, ph.jsx)(vh.c, {})
-      }) : "error" === Oh.state.status ? (0, ph.jsx)("div", {
-        className: "StudioPageMessage",
-        children: kh("creatorMonetise:productsFailed")
-      }) : (0, ph.jsx)(fb, {
-        ...Bh,
-        isDeveloper: !1,
-        viewed: {
-          owner: Oh.state.data.ownerDbId,
-          load: Oh
-        }
-      })
-    }
-
-    function Kb(hh) {
-      let {
-        isOwner: bh,
-        isDeveloper: Bh,
-        onOwnerKnown: xh,
-        ...Vh
-      } = hh;
-      const kh = (0, uh.l)();
-      return (0, ph.jsxs)("div", {
-        className: "StudioMonetise StudioGameMonetise",
-        children: [kh && (0, ph.jsx)(Xb, {
-          ...Vh,
-          onOwnerKnown: xh
-        }), !kh && bh && (0, ph.jsx)(fb, {
-          ...Vh,
-          isDeveloper: Bh
-        }), !kh && !bh && (0, ph.jsx)(tb, {
-          ...Vh,
-          isOwner: !1,
-          isDeveloper: Bh
-        })]
-      })
+    function Vm() {
+      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Xm || (0, am.g)(mm)
     }
   },
-  10216: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => oh,
-      f: () => nh,
-      h: () => Rh
+  13519: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => nm,
+      f: () => Om
     });
-    var xh = Bh(10209),
-      Vh = Bh(734),
-      kh = Bh(1467),
-      Oh = Bh(4803),
-      vh = Bh(1815),
-      Zh = Bh(1364);
+    var am = Qm(2670);
+    const Xm = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Om = mm => "string" === typeof mm.icon && "" !== mm.icon && "string" === typeof mm.keycode && Xm.test(mm.keycode),
+      nm = mm => "Space" === mm ? "_" : am.l[mm]
+  },
+  42624: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Om,
+      d: () => nm,
+      h: () => gm
+    });
+    let am = !1;
+    const Xm = [];
 
-    function Rh(hh) {
-      const bh = (0, xh.b)(hh);
-      return 0 === bh ? (0, Vh.B)(Math.round(hh)) : hh.toLocaleString(void 0, {
-        minimumFractionDigits: bh,
-        maximumFractionDigits: bh
-      })
+    function Om() {
+      return am
     }
-    const nh = [{
-      id: "superGems",
-      icon: (0, Zh.jsx)(Oh.n, {})
-    }, {
-      id: "memberCores",
-      icon: (0, Zh.jsx)(Oh.f, {})
-    }];
 
-    function oh(hh) {
-      let {
-        earnings: bh
-      } = hh;
-      const {
-        t: Bh
-      } = (0, kh.D)();
-      return null === bh ? (0, Zh.jsx)("td", {
-        children: "-"
-      }) : (0, Zh.jsxs)("td", {
-        className: "StudioLeaderboardEarnings",
-        children: [(0, Zh.jsx)("div", {
-          className: "StudioLeaderboardEarningsTotal",
-          children: Rh(bh.total)
-        }), (0, Zh.jsx)("div", {
-          className: "StudioLeaderboardEarningsParts",
-          children: nh.map((hh => {
-            let {
-              id: xh,
-              icon: Vh
-            } = hh;
-            const kh = Bh(`creatorMonetise:earningsPerPlayer_${xh}`),
-              Oh = Rh(bh[xh]);
-            return (0, Zh.jsx)(vh.f, {
-              tooltipInner: kh,
-              hoverOnly: !0,
-              children: (0, Zh.jsxs)("span", {
-                className: "StudioLeaderboardEarningsPart",
-                role: "img",
-                "aria-label": `${kh}: ${Oh}`,
-                children: [Vh, Oh]
-              })
-            }, xh)
-          }))
-        })]
-      })
+    function nm(mm) {
+      if (am === mm) return !1;
+      am = mm;
+      for (const xm of Xm) xm();
+      return !0
+    }
+
+    function gm(mm) {
+      Xm.push(mm)
+    }
+  },
+  43283: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => am
+    });
+    class am {
+      constructor(mm) {
+        this.events = mm, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+      }
+      addSample(mm, xm) {
+        if (null === mm) return this.recent.length = 0, void this.endEpisode(xm);
+        if (this.sampleSum += mm, this.sampleCount++, this.recent.push(mm), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, mm), this.episode.sum += mm, this.episode.count++), this.recent.length < 5) return;
+        const Qm = function(mm) {
+          let xm = 0;
+          for (const Qm of mm) xm += Qm;
+          return xm / mm.length
+        }(this.recent);
+        this.minWindowAvg = null === this.minWindowAvg ? Qm : Math.min(this.minWindowAvg, Qm), null === this.episode && Qm < 20 ? (this.episode = {
+          startedAtMs: xm - 5e3,
+          minFps: Math.min(...this.recent),
+          sum: 5 * Qm,
+          count: 5
+        }, this.events.onEpisodeStarted(Qm)) : null !== this.episode && Qm >= 25 && this.endEpisode(xm)
+      }
+      endEpisode(mm) {
+        if (null === this.episode) return;
+        const {
+          startedAtMs: xm,
+          minFps: Qm,
+          sum: am,
+          count: Xm
+        } = this.episode;
+        this.episode = null, this.events.onEpisodeEnded({
+          startedAtMs: xm,
+          durationMs: mm - xm,
+          minFps: Om(Qm),
+          avgFps: Om(am / Xm)
+        })
+      }
+      getTags() {
+        return null === this.minWindowAvg ? null : {
+          fps_min_bucket: Xm(this.minWindowAvg),
+          fps_avg_bucket: Xm(this.sampleSum / this.sampleCount)
+        }
+      }
+    }
+
+    function Xm(mm) {
+      return mm < 15 ? "<15" : mm < 30 ? "15-30" : mm < 50 ? "30-50" : "50+"
+    }
+
+    function Om(mm) {
+      return Math.round(10 * mm) / 10
+    }
+  },
+  43254: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Xm
+    });
+    var am = Qm(1629);
+
+    function Xm(mm) {
+      if ("error" === mm.type) {
+        const {
+          error: xm,
+          filename: Qm
+        } = mm;
+        return xm instanceof Error && (Qm.startsWith(window.location.origin) || Qm.startsWith("wasm://"))
+      }
+      const xm = mm.reason;
+      if (xm instanceof Error) {
+        var Qm;
+        const mm = `${xm.name}: ${xm.message}`;
+        return !(0, am.m)(null !== (Qm = xm.stack) && void 0 !== Qm ? Qm : "") && !(0, am.g)(mm) && !(0, am.j)(mm)
+      }
+      return "string" === typeof xm && !(0, am.g)(xm)
+    }
+  },
+  43262: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      b: () => Gm
+    });
+    var am = Qm(16),
+      Xm = Qm(2724),
+      Om = Qm(42624),
+      nm = Qm(23),
+      gm = Qm(2162),
+      Ym = Qm(43266),
+      cm = Qm(42728),
+      Km = Qm(13519),
+      ym = Qm(2282),
+      em = Qm(4826),
+      Fm = Qm(43273),
+      bm = Qm(2662),
+      Vm = Qm(32),
+      Dm = Qm(43207),
+      um = Qm(10308),
+      Pm = Qm(6388),
+      tm = Qm(43);
+    const Jm = [...Object.values(tm.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      Am = {
+        forward: "forward",
+        backward: "backward",
+        left: "left",
+        right: "right",
+        jump: "jump",
+        sprint: "sprint",
+        crouch: "crouch",
+        "primary-fire": "primary",
+        "alt-fire": "secondary",
+        "mid-fire": "middle"
+      };
+    const Zm = [
+      [1, "Mouse1"],
+      [4, "Mouse2"],
+      [2, "Mouse3"],
+      [8, "Mouse4"],
+      [16, "Mouse5"]
+    ];
+    class km {
+      constructor(mm) {
+        this.source = mm, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(um.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, mm.onBindingsChanged((() => {
+          this.keyTable = null
+        })), mm.onPlayStateChanged((() => {
+          this.playStateChanged()
+        }))
+      }
+      onKey(mm) {
+        return Sm(this.keyListeners, mm)
+      }
+      onUnboundKey(mm) {
+        return this.onKey(((xm, Qm, am, Xm, Om, nm) => {
+          Qm && Xm && !am && mm(xm, nm)
+        }))
+      }
+      onActions(mm) {
+        return Sm(this.actionsListeners, mm)
+      }
+      onPointerLock(mm) {
+        return Sm(this.pointerLockListeners, mm)
+      }
+      getActionBits() {
+        return this.actionBits
+      }
+      isPointerLocked() {
+        return this.pointerLocked
+      }
+      isHeld() {
+        if (0 !== this.actionBits) return !0;
+        const mm = this.source.now();
+        for (const [xm, Qm] of this.pointersDown) {
+          if (mm - Qm < Pm.l) return !0;
+          this.pointersDown.delete(xm)
+        }
+        return !1
+      }
+      listen(mm, xm) {
+        this.doc = xm, this.typingTarget = xm.activeElement, this.typing = this.source.isTyping(xm.activeElement), this.pointerLocked = null !== xm.pointerLockElement;
+        const Qm = {
+          capture: !0,
+          passive: !0
+        };
+        mm.addEventListener("keydown", (mm => {
+          this.updateTyping(om(mm)), mm.isComposing || this.typing || this.keyDown(mm.code, mm.altKey || mm.ctrlKey || mm.metaKey)
+        }), Qm), mm.addEventListener("keyup", (mm => {
+          this.typing || ("MetaLeft" === mm.code || "MetaRight" === mm.code ? this.releaseAll() : this.keyUp((0, um.e)(mm.code)))
+        }), Qm);
+        const am = mm => {
+          if ("pointerdown" === mm.type ? this.pointersDown.set(mm.pointerId, this.source.now()) : "pointerup" === mm.type && this.pointersDown.delete(mm.pointerId), "mouse" === mm.pointerType && mm.isTrusted) {
+            const xm = ("pointerdown" === mm.type || 0 !== this.gameButtons) && this.source.isOnGame(om(mm));
+            this.setMouseButtons(mm.buttons, mm.altKey || mm.ctrlKey || mm.metaKey, xm)
+          }
+        };
+        mm.addEventListener("pointerdown", am, Qm), mm.addEventListener("pointermove", am, Qm), mm.addEventListener("pointerup", am, Qm), mm.addEventListener("pointercancel", (mm => {
+          this.pointersDown.delete(mm.pointerId)
+        }), Qm), mm.addEventListener("focusin", (mm => {
+          this.updateTyping(om(mm))
+        }), Qm), mm.addEventListener("focusout", (mm => {
+          this.updateTyping(mm.relatedTarget)
+        }), Qm), mm.addEventListener("blur", (xm => {
+          xm.target === mm && this.releaseAll()
+        }), Qm), xm.addEventListener("visibilitychange", (() => {
+          xm.hidden && this.releaseAll()
+        })), xm.addEventListener("pointerlockchange", (() => {
+          const mm = null !== xm.pointerLockElement;
+          if (mm !== this.pointerLocked) {
+            this.pointerLocked = mm;
+            const xm = this.source.now();
+            for (const Qm of this.pointerLockListeners) Qm(mm, xm)
+          }
+        }))
+      }
+      keyDown(mm, xm) {
+        const Qm = (0, um.e)(mm);
+        if (0 === this.held[Qm]) {
+          const mm = this.source.now();
+          this.press(Qm, xm, mm) && this.updateActionBits(mm)
+        }
+      }
+      keyUp(mm) {
+        const xm = this.source.now();
+        this.release(mm, xm) && this.updateActionBits(xm)
+      }
+      setMouseButtons(mm, xm, Qm) {
+        const am = mm ^ this.mouseButtons;
+        if (0 === am) return;
+        const Xm = am & mm;
+        this.gameButtons = this.gameButtons & ~Xm & mm | (Qm ? Xm : 0), this.mouseButtons = mm, this.mouseShortcut = xm;
+        for (const [Om, nm] of Zm) 0 !== (am & Om) && (0 === (mm & Om) ? this.keyUp((0, um.e)(nm)) : !this.typing && this.source.isInPlay() && this.keyDown(nm, xm))
+      }
+      reconcile() {
+        const mm = this.playStateChangedAtMs,
+          xm = this.typingTarget;
+        if (this.updateTyping(function(mm) {
+            return !1 === (null === mm || void 0 === mm ? void 0 : mm.isConnected)
+          }(xm) && null !== this.doc ? this.doc.activeElement : xm), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const Qm = Math.max(mm, this.lastRecordMs);
+        for (let am = 0; am < this.held.length; am++) {
+          const mm = this.held[am] - 1;
+          mm >= 0 && 0 === (2 & mm) && (this.held[am] = 1 + (8 | mm))
+        }
+        for (const [am, Xm] of Zm) {
+          const mm = (0, um.e)(Xm);
+          0 !== (this.gameButtons & am) && 0 === this.held[mm] && this.press(mm, this.mouseShortcut, Qm)
+        }
+        this.updateActionBits(Qm)
+      }
+      releaseAll() {
+        this.pointersDown.clear();
+        const mm = this.source.now();
+        let xm = !1;
+        for (let Qm = 0; this.heldCount > 0 && Qm < this.held.length; Qm++) xm = this.release(Qm, mm) || xm;
+        this.mouseButtons = 0, this.gameButtons = 0, xm && this.updateActionBits(mm)
+      }
+      press(mm, xm, Qm) {
+        const am = this.source.isInPlay(),
+          Xm = am ? this.getKeyTable() : null,
+          Om = null === Xm || xm || 1 === Xm.bound[mm],
+          nm = null !== Xm && 0 !== Xm.actionBits[mm];
+        return this.held[mm] = 1 + (Om ? 1 : 0) + (am ? 2 : 0) + (nm ? 4 : 0), this.heldCount++, this.emit(mm, !0, Om, am, nm, Qm), nm
+      }
+      playStateChanged() {
+        null === this.playStateChangedAtMs && setTimeout((() => {
+          this.reconcile()
+        }), 0), this.playStateChangedAtMs = this.source.now()
+      }
+      release(mm, xm) {
+        const Qm = this.held[mm];
+        return 0 !== Qm && (this.held[mm] = 0, this.heldCount--, this.emit(mm, !1, 0 !== (Qm - 1 & 1), 0 !== (Qm - 1 & 2), 0 !== (Qm - 1 & 4), xm), 0 !== (Qm - 1 & 10))
+      }
+      updateActionBits(mm) {
+        let xm = 0;
+        if (this.heldCount > 0) {
+          const mm = this.getKeyTable().actionBits;
+          for (let Qm = 0; Qm < this.held.length; Qm++) {
+            const am = this.held[Qm];
+            0 !== am && 0 !== (am - 1 & 10) && (xm |= mm[Qm])
+          }
+        }
+        if (xm !== this.actionBits) {
+          this.actionBits = xm, this.lastRecordMs = Math.max(this.lastRecordMs, mm);
+          for (const Qm of this.actionsListeners) Qm(xm, mm)
+        }
+      }
+      getKeyTable() {
+        return this.keyTable ??= function(mm, xm) {
+          const Qm = new Uint8Array(um.d.length),
+            am = new Uint16Array(um.d.length);
+          Qm[0] = 1;
+          for (const Xm of Jm) Qm[(0, um.e)(Xm)] = 1;
+          for (const [Xm, Om] of Object.entries(mm)) {
+            if (xm.has(Xm)) continue;
+            const mm = Am[Xm],
+              nm = void 0 === mm ? 0 : (0, um.g)(mm);
+            for (const xm of Om) {
+              const mm = (0, um.e)(xm);
+              Qm[mm] = 1, 0 !== mm && (am[mm] |= nm)
+            }
+          }
+          return {
+            bound: Qm,
+            actionBits: am
+          }
+        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+      }
+      updateTyping(mm) {
+        this.typingTarget = mm, this.setTyping(this.source.isTyping(mm))
+      }
+      setTyping(mm) {
+        mm && !this.typing ? (this.typing = !0, this.releaseAll()) : !mm && this.typing && this.playStateChanged(), this.typing = mm
+      }
+      emit(mm, xm, Qm, am, Xm, Om) {
+        const nm = um.d[mm];
+        this.lastRecordMs = Math.max(this.lastRecordMs, Om);
+        for (const gm of this.keyListeners) gm(nm, xm, Qm, am, Xm, Om)
+      }
+    }
+
+    function om(mm) {
+      var xm;
+      return null !== (xm = mm.composedPath()[0]) && void 0 !== xm ? xm : mm.target
+    }
+
+    function Sm(mm, xm) {
+      return mm.push(xm), () => {
+        const Qm = mm.indexOf(xm); - 1 !== Qm && mm.splice(Qm, 1)
+      }
+    }
+    const Tm = "replayInput",
+      rm = new Set([...bm.D, ...bm.j].filter((mm => "replayViewerOpen" !== mm && "toggleFreeCam" !== mm)));
+    let dm = null;
+
+    function sm() {
+      var mm;
+      return (null !== (mm = Xm.d.get("customButtons")) && void 0 !== mm ? mm : []).filter(Km.f).map((mm => mm.keycode))
+    }
+
+    function Gm() {
+      return null === dm && "0" !== String(Vm.f.getItem(Tm)) && (dm = new km({
+        isInPlay: () => "inGame" === am.e.get("gameState") && !(0, gm.s)() && !(0, Om.b)() && !(0, Fm.e)(),
+        isTyping: cm.d,
+        getBindings: () => ({
+          ...bm.t,
+          customButtons: sm(),
+          pageKeys: (0, Ym.e)()
+        }),
+        ignoredActions: rm,
+        onBindingsChanged: mm => {
+          nm.k.subscribe("customBindingsChanged", mm), Xm.d.subscribe("customButtons", mm), Xm.d.subscribeReset(mm), (0, Ym.f)(mm)
+        },
+        onPlayStateChanged: mm => {
+          (0, cm.i)(mm), (0, Om.h)(mm), (0, gm.E)(mm), nm.k.subscribe("appManagerUpdated|gameState", mm)
+        },
+        isOnGame: mm => mm instanceof Element && (0, ym.q)(mm) && !(0, em.g)(mm),
+        now: Dm.b
+      }), dm.listen(window, document)), dm
+    }
+  },
+  43266: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      c: () => nm,
+      e: () => gm,
+      f: () => Ym
+    });
+    const am = new Map,
+      Xm = [];
+
+    function Om() {
+      for (const mm of Xm) mm()
+    }
+
+    function nm(mm) {
+      var xm;
+      return am.set(mm, (null !== (xm = am.get(mm)) && void 0 !== xm ? xm : 0) + 1), Om(), () => {
+        const xm = am.get(mm) - 1;
+        0 === xm ? am.delete(mm) : am.set(mm, xm), Om()
+      }
+    }
+
+    function gm() {
+      return [...am.keys()]
+    }
+
+    function Ym(mm) {
+      Xm.push(mm)
+    }
+  },
+  43273: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => Vm,
+      g: () => um,
+      i: () => Pm,
+      k: () => Km,
+      l: () => bm,
+      n: () => Dm,
+      o: () => em,
+      p: () => cm,
+      r: () => Fm,
+      s: () => ym
+    });
+    var am = Qm(41929);
+    const Xm = {
+      memoryBytes: () => 0,
+      busy: () => !1
+    };
+    let Om = null,
+      nm = null,
+      gm = null,
+      Ym = Xm;
+
+    function cm(mm) {
+      Om = mm
+    }
+
+    function Km() {
+      return Om
+    }
+
+    function ym(mm) {
+      nm = mm, Ym = null === mm ? Xm : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm
+    }
+
+    function em() {
+      return nm
+    }
+
+    function Fm(mm) {
+      gm = mm
+    }
+
+    function bm() {
+      return gm
+    }
+
+    function Vm() {
+      var mm, xm;
+      return !0 === (null === (mm = nm) || void 0 === mm || null === (xm = mm.currentViewer) || void 0 === xm ? void 0 : xm.inPlayback)
+    }
+
+    function Dm() {
+      return Vm() || Ym.busy()
+    }
+
+    function um(mm, xm, Qm) {
+      let Xm = "off";
+      return !0 === (null === mm || void 0 === mm ? void 0 : mm.recording) ? Xm = "rec" : xm ? Xm = "busy" : !0 === (null === mm || void 0 === mm ? void 0 : mm.clipping) && (Xm = "clip"), "off" === Xm && 0 === Qm ? null : {
+        recState: Xm,
+        recorderMiB: Math.round(Qm / am.h)
+      }
+    }
+
+    function Pm() {
+      var mm, xm;
+      return um(null !== (mm = null === (xm = nm) || void 0 === xm ? void 0 : xm.recorder.current) && void 0 !== mm ? mm : null, Ym.busy(), Ym.memoryBytes())
+    }
+  },
+  41929: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => am,
+      h: () => Xm,
+      l: () => Om
+    });
+    const am = 1024,
+      Xm = 1024 * am;
+
+    function Om(mm) {
+      return (mm / Xm).toFixed(1)
+    }
+  },
+  10295: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      e: () => am,
+      f: () => Om,
+      g: () => Xm,
+      i: () => nm,
+      k: () => Ym,
+      o: () => gm
+    });
+    const am = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Xm = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      Om = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      nm = 3;
+
+    function gm(mm) {
+      return void 0 === mm ? -1 : Xm.indexOf(mm)
+    }
+
+    function Ym(mm, xm) {
+      return gm(xm) > gm(mm) ? xm : mm
+    }
+  },
+  10308: (mm, xm, Qm) => {
+    Qm.d(xm, {
+      d: () => am,
+      e: () => Om,
+      f: () => gm,
+      g: () => cm
+    });
+    const am = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((mm => `Key${mm}`)), ...Array.from({
+        length: 10
+      }, ((mm, xm) => `Digit${xm}`)), ...Array.from({
+        length: 12
+      }, ((mm, xm) => `F${xm+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+        length: 10
+      }, ((mm, xm) => `Numpad${xm}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Xm = new Map(am.map(((mm, xm) => [mm, xm])));
+
+    function Om(mm) {
+      var xm;
+      return null !== (xm = Xm.get(mm)) && void 0 !== xm ? xm : 0
+    }
+    const nm = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+
+    function gm(mm) {
+      return /^Key[A-Z]$/.test(mm) ? "letter" : /^(Digit|Numpad)\d$/.test(mm) ? "digit" : nm.has(mm) ? "symbol" : null
+    }
+    const Ym = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+
+    function cm(mm) {
+      return 1 << Ym.indexOf(mm)
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const mm in modules) Object.freeze(modules[mm]);
