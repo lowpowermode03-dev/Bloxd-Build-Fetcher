@@ -1,0 +1,258 @@
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.DeviceAccountChoicePopup {
+  box-sizing: border-box;
+  max-height: calc(100% - 1rem);
+  max-width: calc(100vw - 2rem);
+  overflow-y: auto;
+  width: max(46rem, 576px)
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.DeviceAccountChoicePopup {
+    --popupPadding: 0.9rem
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.DeviceAccountChoicePopup {
+    --popupPadding: 0.9rem
+  }
+}
+
+.DeviceAccountChoice {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceConfirmTitle {
+  font-size: clamp(12px, calc(100cqw - max(8rem, 96px))/((var(--nameLength) + 6)*.62), max(2rem, 12px))
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceText {
+  font-size: max(1.2rem, 12px)
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceCards {
+  grid-gap: .75rem;
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceCard {
+  container-type: inline-size;
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  font-size: max(1.05rem, 12px);
+  gap: .6rem;
+  padding: .75rem
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceCard .DeviceAccountChoiceButton {
+  margin-top: auto
+}
+
+.DeviceAccountChoice .DeviceAccountChoicePicture {
+  align-self: center;
+  font-size: max(3rem, 32px);
+  margin-bottom: .4em
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceName {
+  font-size: clamp(12px, 100cqw/((var(--nameLength) + 0)*.62), max(1.4rem, 12px));
+  overflow-wrap: anywhere
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceFacts {
+  display: flex;
+  flex-direction: column;
+  font-size: max(1.05rem, 12px);
+  gap: .25rem;
+  margin: 0
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceFact {
+  column-gap: .5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceFact dt {
+  color: #d2d2d2
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceFact dd {
+  margin: 0 0 0 auto
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceWarning {
+  color: #ffd572;
+  font-size: max(1.3rem, 12px);
+  overflow-wrap: anywhere
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceError {
+  color: #f39898;
+  font-size: max(1.2rem, 12px)
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceButtons {
+  display: flex;
+  gap: .75rem;
+  justify-content: center
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceButton {
+  font-size: max(1.25rem, 12px)
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceButton .ButtonBody {
+  overflow-wrap: anywhere;
+  white-space: normal
+}
+
+@media(pointer:coarse) {
+  .DeviceAccountChoice .DeviceAccountChoiceButton {
+    box-sizing: border-box;
+    min-height: 44px
+  }
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceButtons .DeviceAccountChoiceButton {
+  min-width: 8rem
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceConfirmPresses {
+  display: contents
+}
+
+.DeviceAccountChoice .DeviceAccountChoiceButtons .DeviceAccountChoiceConfirm {
+  font-size: clamp(12px, 55cqw/((var(--nameLength) + 5)*.62), max(1.25rem, 12px))
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .DeviceAccountChoice {
+    gap: .6rem
+  }
+
+  .DeviceAccountChoice .DeviceAccountChoicePicture {
+    font-size: max(1.6rem, 26px)
+  }
+
+  .DeviceAccountChoice .DeviceAccountChoiceText {
+    font-size: max(1rem, 12px)
+  }
+
+  .DeviceAccountChoice .DeviceAccountChoiceCard {
+    gap: .35rem;
+    padding: .5rem
+  }
+
+  .DeviceAccountChoice .DeviceAccountChoiceFacts {
+    font-size: max(.95rem, 12px);
+    gap: 0
+  }
+}

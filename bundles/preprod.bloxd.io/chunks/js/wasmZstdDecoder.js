@@ -1,375 +1,482 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var mm = __webpack_require__.u,
-        xm = __webpack_require__.e,
-        Qm = {},
-        am = {};
-      __webpack_require__.u = function(xm) {
-        return mm(xm) + (Qm.hasOwnProperty(xm) ? "?" + Qm[xm] : "")
-      }, __webpack_require__.e = function(Xm) {
-        return xm(Xm).catch((function(xm) {
-          var Om = am.hasOwnProperty(Xm) ? am[Xm] : 4;
-          if (Om < 1) {
-            var nm = mm(Xm);
-            if (xm.message = "Loading chunk " + Xm + " failed after 4 retries.\n(" + nm + ")", xm.request = nm, Qm[Xm] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete am[Xm]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === xm.code) {
-              var gm = __webpack_require__.miniCssF(Xm);
-              xm.message = xm.message.replace("Loading chunk", "Loading CSS chunk").replace(nm, gm), xm.request = gm, "function" === typeof reportError ? reportError(xm) : console.error(xm);
-              var Ym = [];
-              return __webpack_require__.f.j(Xm, Ym), Promise.all(Ym)
-            }
-            throw xm
+      var UU = __webpack_require__.u,
+        pU = __webpack_require__.e,
+        aU = {},
+        EU = {},
+        cU = function(UU) {
+          return 500 * Math.pow(2, UU) * (.75 + .5 * Math.random())
+        },
+        XU = function(UU) {
+          return (403 === UU.status || 429 === UU.status || UU.status >= 500) && UU.headers.has("cf-ray")
+        },
+        dU = __webpack_require__.miniCssF;
+      dU && (__webpack_require__.miniCssF = function(UU) {
+        return dU(UU) + (aU.hasOwnProperty(UU) ? "?" + aU[UU] : "")
+      });
+      var HU = {},
+        sU = [],
+        hU = null,
+        DU = 0;
+
+      function AU() {
+        return "cache-bust=" + (DU = Math.max(Date.now(), DU + 1))
+      }
+      var vU = {};
+
+      function nU(UU) {
+        var pU = "cache-bust=" + Math.floor(Date.now() / 3e4);
+        return vU[UU] === pU ? AU() : (vU[UU] = pU, pU)
+      }
+
+      function MU(UU) {
+        return new Promise((function(pU) {
+          setTimeout(pU, UU)
+        }))
+      }
+
+      function KU(UU) {
+        var pU = fetch(__webpack_require__.p + UU + "?" + AU(), {
+          method: "HEAD",
+          cache: "no-store"
+        }).then((function(UU) {
+          return XU(UU) ? "refused" : UU.ok ? "served" : 404 === UU.status ? "gone" : "answered " + UU.status
+        }), (function() {
+          return "unanswered"
+        }));
+        return Promise.race([pU, MU(1e4).then((function() {
+          return "unanswered"
+        }))])
+      }
+
+      function VU(UU) {
+        if (sU.push(UU), !hU) {
+          var pU = Date.now(),
+            aU = 0,
+            EU = 0,
+            cU = function() {
+              var UU = Date.now() - pU;
+              return MU(Math.min(Math.max(UU / 2, 5e3), 3e4) * (.75 + .5 * Math.random())).then((function() {
+                return KU(sU[aU++ % sU.length])
+              })).then((function(UU) {
+                return EU = "unanswered" === UU ? EU + 1 : 0, ("refused" === UU || 1 === EU) && Date.now() - pU < 3e5 ? cU() : (sU = [], hU = null, UU)
+              }))
+            };
+          hU = cU()
+        }
+        return hU
+      }
+
+      function bU(UU, pU) {
+        var aU = [];
+        return __webpack_require__.f[UU] && __webpack_require__.f[UU](pU, aU), Promise.all(aU)
+      }
+
+      function CU(pU, EU, cU) {
+        var XU = pU + EU;
+        if (HU[XU]) return HU[XU];
+        var sU = "miniCss" === pU,
+          hU = Date.now(),
+          DU = 0,
+          vU = !1,
+          CU = function(cU) {
+            var HU = sU ? dU(EU) : UU(EU);
+            return KU(HU).then((function(UU) {
+              var dU = ("refused" === UU || vU && "unanswered" === UU) && Date.now() - hU < 3e5;
+              if (!dU && !("served" === UU && DU++ < 2)) throw cU.message = "Loading " + (sU ? "CSS " : "") + "chunk " + EU + " failed after 4 retries.\n(" + HU + ") " + UU, cU.request = HU, aU[EU] = AU(), cU;
+              dU && (DU = 0, self.refusedChunks = (self.refusedChunks || 0) + (sU ? 0 : 1));
+              var KU = hU + 3e5 - Date.now();
+              return (dU ? Promise.race([VU(HU), MU(KU)]) : Promise.resolve()).then((function(UU) {
+                return dU && (vU = "unanswered" !== UU), MU(1e3 + 2e3 * Math.random())
+              })).then((function() {
+                return dU && !sU && self.refusedChunks--, aU[EU] = nU(XU), bU(pU, EU).catch(CU)
+              }))
+            }))
+          },
+          rU = function() {
+            delete HU[XU]
+          };
+        return HU[XU] = (cU ? Promise.reject(cU) : bU(pU, EU)).catch(CU), HU[XU].then(rU, rU), HU[XU]
+      }
+
+      function rU(UU, pU) {
+        aU[UU] = AU(), setTimeout((function() {
+          delete EU[UU]
+        }), 0);
+        var cU = "CSS_CHUNK_LOAD_FAILED" === pU.code,
+          XU = CU("j", UU, cU ? void 0 : pU);
+        return CU("miniCss", UU, cU ? pU : void 0).catch((function(UU) {
+          XU.then((function() {
+            "function" === typeof reportError ? reportError(UU) : console.error(UU)
+          }), (function() {}))
+        })), XU
+      }
+      __webpack_require__.u = function(pU) {
+        return UU(pU) + (aU.hasOwnProperty(pU) ? "?" + aU[pU] : "")
+      }, __webpack_require__.e = function(XU) {
+        return pU(XU).catch((function(pU) {
+          var dU = EU.hasOwnProperty(XU) ? EU[XU] : 4;
+          if (dU < 1) {
+            var HU = UU(XU);
+            return pU.message = "Loading chunk " + XU + " failed after 4 retries.\n(" + HU + ")", pU.request = HU, rU(XU, pU)
           }
-          return new Promise((function(mm) {
-            var xm = 4 - Om + 1;
+          return new Promise((function(UU) {
+            var pU = 4 - dU + 1;
             setTimeout((function() {
-              var xm = "cache-bust=" + Date.now();
-              Qm[Xm] = xm, am[Xm] = Om - 1, mm(__webpack_require__.e(Xm))
-            }), function(mm) {
-              return 500 * Math.pow(2, mm)
-            }(xm))
+              var pU = AU();
+              aU[XU] = pU, EU[XU] = dU - 1, UU(__webpack_require__.e(XU))
+            }), cU(pU))
           }))
         }))
       }
     }
   })();
 
-  function mm(mm) {
-    return mm instanceof Error ? mm.message : String(mm)
+  function UU(UU) {
+    return UU instanceof Error ? UU.message : String(UU)
   }
-  const xm = ArrayBuffer,
-    Qm = Uint8Array,
-    am = Uint16Array,
-    Xm = Int16Array,
-    Om = Int32Array,
-    nm = (mm, xm, am) => {
-      if (Qm.prototype.slice) return Qm.prototype.slice.call(mm, xm, am);
-      (null == xm || xm < 0) && (xm = 0), (null == am || am > mm.length) && (am = mm.length);
-      const Xm = new Qm(am - xm);
-      return Xm.set(mm.subarray(xm, am)), Xm
+  const pU = ArrayBuffer,
+    aU = Uint8Array,
+    EU = Uint16Array,
+    cU = Int16Array,
+    XU = Int32Array,
+    dU = (UU, pU, EU) => {
+      if (aU.prototype.slice) return aU.prototype.slice.call(UU, pU, EU);
+      (null == pU || pU < 0) && (pU = 0), (null == EU || EU > UU.length) && (EU = UU.length);
+      const cU = new aU(EU - pU);
+      return cU.set(UU.subarray(pU, EU)), cU
     },
-    gm = (mm, xm, am, Xm) => {
-      if (Qm.prototype.fill) return Qm.prototype.fill.call(mm, xm, am, Xm);
-      for ((null == am || am < 0) && (am = 0), (null == Xm || Xm > mm.length) && (Xm = mm.length); am < Xm; ++am) mm[am] = xm;
-      return mm
+    HU = (UU, pU, EU, cU) => {
+      if (aU.prototype.fill) return aU.prototype.fill.call(UU, pU, EU, cU);
+      for ((null == EU || EU < 0) && (EU = 0), (null == cU || cU > UU.length) && (cU = UU.length); EU < cU; ++EU) UU[EU] = pU;
+      return UU
     },
-    Ym = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    cm = (mm, xm, Qm) => {
-      const am = new Error(xm || Ym[mm]);
-      if (am.code = mm, Error.captureStackTrace && Error.captureStackTrace(am, cm), !Qm) throw am;
-      return am
+    sU = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    hU = (UU, pU, aU) => {
+      const EU = new Error(pU || sU[UU]);
+      if (EU.code = UU, Error.captureStackTrace && Error.captureStackTrace(EU, hU), !aU) throw EU;
+      return EU
     },
-    Km = (mm, xm, Qm) => {
-      let am = 0,
-        Xm = 0;
-      for (; am < Qm; ++am) Xm |= mm[xm++] << (am << 3);
-      return Xm
+    DU = (UU, pU, aU) => {
+      let EU = 0,
+        cU = 0;
+      for (; EU < aU; ++EU) cU |= UU[pU++] << (EU << 3);
+      return cU
     },
-    ym = (mm, xm) => {
-      const am = mm[0] | mm[1] << 8 | mm[2] << 16;
-      if (3126568 == am && 253 == mm[3]) {
-        const am = mm[4],
-          Xm = am >> 5 & 1,
-          nm = am >> 2 & 1,
-          gm = 3 & am,
-          Ym = am >> 6;
-        8 & am && cm(0);
-        let ym = 6 - Xm;
-        const em = 3 == gm ? 4 : gm,
-          Fm = Km(mm, ym, em);
-        ym += em;
-        const bm = Ym ? 1 << Ym : Xm,
-          Vm = Km(mm, ym, bm) + (1 == Ym && 256);
-        let Dm = Vm;
-        if (!Xm) {
-          const xm = 1 << 10 + (mm[5] >> 3);
-          Dm = xm + (xm >> 3) * (7 & mm[5])
+    vU = (UU, pU) => {
+      const EU = UU[0] | UU[1] << 8 | UU[2] << 16;
+      if (3126568 == EU && 253 == UU[3]) {
+        const EU = UU[4],
+          cU = EU >> 5 & 1,
+          dU = EU >> 2 & 1,
+          HU = 3 & EU,
+          sU = EU >> 6;
+        8 & EU && hU(0);
+        let vU = 6 - cU;
+        const AU = 3 == HU ? 4 : HU,
+          nU = DU(UU, vU, AU);
+        vU += AU;
+        const MU = sU ? 1 << sU : cU,
+          KU = DU(UU, vU, MU) + (1 == sU && 256);
+        let VU = KU;
+        if (!cU) {
+          const pU = 1 << 10 + (UU[5] >> 3);
+          VU = pU + (pU >> 3) * (7 & UU[5])
         }
-        Dm > 2145386496 && cm(1);
-        const um = new Qm((1 == xm ? Vm || Dm : xm ? 0 : Dm) + 12);
-        return um[0] = 1, um[4] = 4, um[8] = 8, {
-          b: ym + bm,
+        VU > 2145386496 && hU(1);
+        const bU = new aU((1 == pU ? KU || VU : pU ? 0 : VU) + 12);
+        return bU[0] = 1, bU[4] = 4, bU[8] = 8, {
+          b: vU + MU,
           y: 0,
           l: 0,
-          d: Fm,
-          w: xm && 1 != xm ? xm : um.subarray(12),
-          e: Dm,
-          o: new Om(um.buffer, 0, 3),
-          u: Vm,
-          c: nm,
-          m: Math.min(131072, Dm)
+          d: nU,
+          w: pU && 1 != pU ? pU : bU.subarray(12),
+          e: VU,
+          o: new XU(bU.buffer, 0, 3),
+          u: KU,
+          c: dU,
+          m: Math.min(131072, VU)
         }
       }
-      if (25481893 == (am >> 4 | mm[3] << 20)) return 8 + (((Xm = mm)[nm = 4] | Xm[nm + 1] << 8 | Xm[nm + 2] << 16 | Xm[nm + 3] << 24) >>> 0);
-      var Xm, nm;
-      cm(0)
+      if (25481893 == (EU >> 4 | UU[3] << 20)) return 8 + (((cU = UU)[dU = 4] | cU[dU + 1] << 8 | cU[dU + 2] << 16 | cU[dU + 3] << 24) >>> 0);
+      var cU, dU;
+      hU(0)
     },
-    em = mm => {
-      let xm = 0;
-      for (; 1 << xm <= mm; ++xm);
-      return xm - 1
+    AU = UU => {
+      let pU = 0;
+      for (; 1 << pU <= UU; ++pU);
+      return pU - 1
     },
-    Fm = (mm, Om, nm) => {
-      let gm = 4 + (Om << 3);
-      const Ym = 5 + (15 & mm[Om]);
-      Ym > nm && cm(3);
-      const Km = 1 << Ym;
-      let ym = Km,
-        Fm = -1,
-        bm = -1,
-        Vm = -1,
-        Dm = Km;
-      const um = new xm(512 + (Km << 2)),
-        Pm = new Xm(um, 0, 256),
-        tm = new am(um, 0, 256),
-        Jm = new am(um, 512, Km),
-        Am = 512 + (Km << 1),
-        Zm = new Qm(um, Am, Km),
-        km = new Qm(um, Am + Km);
-      for (; Fm < 255 && ym > 0;) {
-        const xm = em(ym + 1),
-          Qm = gm >> 3,
-          am = (1 << xm + 1) - 1;
-        let Xm = (mm[Qm] | mm[Qm + 1] << 8 | mm[Qm + 2] << 16) >> (7 & gm) & am;
-        const Om = (1 << xm) - 1,
-          nm = am - ym - 1,
-          Ym = Xm & Om;
-        if (Ym < nm ? (gm += xm, Xm = Ym) : (gm += xm + 1, Xm > Om && (Xm -= nm)), Pm[++Fm] = --Xm, -1 == Xm ? (ym += Xm, Zm[--Dm] = Fm) : ym -= Xm, !Xm)
+    nU = (UU, XU, dU) => {
+      let HU = 4 + (XU << 3);
+      const sU = 5 + (15 & UU[XU]);
+      sU > dU && hU(3);
+      const DU = 1 << sU;
+      let vU = DU,
+        nU = -1,
+        MU = -1,
+        KU = -1,
+        VU = DU;
+      const bU = new pU(512 + (DU << 2)),
+        CU = new cU(bU, 0, 256),
+        rU = new EU(bU, 0, 256),
+        TU = new EU(bU, 512, DU),
+        fU = 512 + (DU << 1),
+        WU = new aU(bU, fU, DU),
+        qU = new aU(bU, fU + DU);
+      for (; nU < 255 && vU > 0;) {
+        const pU = AU(vU + 1),
+          aU = HU >> 3,
+          EU = (1 << pU + 1) - 1;
+        let cU = (UU[aU] | UU[aU + 1] << 8 | UU[aU + 2] << 16) >> (7 & HU) & EU;
+        const XU = (1 << pU) - 1,
+          dU = EU - vU - 1,
+          sU = cU & XU;
+        if (sU < dU ? (HU += pU, cU = sU) : (HU += pU + 1, cU > XU && (cU -= dU)), CU[++nU] = --cU, -1 == cU ? (vU += cU, WU[--VU] = nU) : vU -= cU, !cU)
           do {
-            const xm = gm >> 3;
-            bm = (mm[xm] | mm[xm + 1] << 8) >> (7 & gm) & 3, gm += 2, Fm += bm
-          } while (3 == bm)
-      }(Fm > 255 || ym) && cm(0);
-      let om = 0;
-      const Sm = (Km >> 1) + (Km >> 3) + 3,
-        Tm = Km - 1;
-      for (let xm = 0; xm <= Fm; ++xm) {
-        const mm = Pm[xm];
-        if (mm < 1) tm[xm] = -mm;
+            const pU = HU >> 3;
+            MU = (UU[pU] | UU[pU + 1] << 8) >> (7 & HU) & 3, HU += 2, nU += MU
+          } while (3 == MU)
+      }(nU > 255 || vU) && hU(0);
+      let lU = 0;
+      const RU = (DU >> 1) + (DU >> 3) + 3,
+        FU = DU - 1;
+      for (let pU = 0; pU <= nU; ++pU) {
+        const UU = CU[pU];
+        if (UU < 1) rU[pU] = -UU;
         else
-          for (Vm = 0; Vm < mm; ++Vm) {
-            Zm[om] = xm;
+          for (KU = 0; KU < UU; ++KU) {
+            WU[lU] = pU;
             do {
-              om = om + Sm & Tm
-            } while (om >= Dm)
+              lU = lU + RU & FU
+            } while (lU >= VU)
           }
       }
-      for (om && cm(0), Vm = 0; Vm < Km; ++Vm) {
-        const mm = tm[Zm[Vm]]++,
-          xm = km[Vm] = Ym - em(mm);
-        Jm[Vm] = (mm << xm) - Km
+      for (lU && hU(0), KU = 0; KU < DU; ++KU) {
+        const UU = rU[WU[KU]]++,
+          pU = qU[KU] = sU - AU(UU);
+        TU[KU] = (UU << pU) - DU
       }
-      return [gm + 7 >> 3, {
-        b: Ym,
-        s: Zm,
-        n: km,
-        t: Jm
+      return [HU + 7 >> 3, {
+        b: sU,
+        s: WU,
+        n: qU,
+        t: TU
       }]
     },
-    bm = Fm(new Qm([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Vm = Fm(new Qm([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Dm = Fm(new Qm([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    um = (mm, xm) => {
-      const Qm = mm.length,
-        am = new Om(Qm);
-      for (let Xm = 0; Xm < Qm; ++Xm) am[Xm] = xm, xm += 1 << mm[Xm];
-      return am
-    },
-    Pm = new Qm(new Om([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    tm = um(Pm, 0),
-    Jm = new Qm(new Om([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Am = um(Jm, 3),
-    Zm = (mm, xm, Qm) => {
-      const am = mm.length,
-        Xm = xm.length,
-        Om = mm[am - 1],
-        nm = (1 << Qm.b) - 1,
-        gm = -Qm.b;
-      Om || cm(0);
-      let Ym = 0,
-        Km = Qm.b,
-        ym = (am << 3) - 8 + em(Om) - Km,
-        Fm = -1;
-      for (; ym > gm && Fm < Xm;) {
-        const am = ym >> 3;
-        Ym = (Ym << Km | (mm[am] | mm[am + 1] << 8 | mm[am + 2] << 16) >> (7 & ym)) & nm, xm[++Fm] = Qm.s[Ym], ym -= Km = Qm.n[Ym]
+    MU = (UU, pU) => {
+      let cU = 0,
+        XU = -1;
+      const dU = new aU(292),
+        sU = UU[pU],
+        DU = dU.subarray(0, 256),
+        vU = dU.subarray(256, 268),
+        MU = new EU(dU.buffer, 268);
+      if (sU < 128) {
+        const [aU, EU] = nU(UU, pU + 1, 6), cU = aU << 3, dU = UU[pU += sU];
+        dU || hU(0);
+        let HU = 0,
+          vU = 0,
+          MU = EU.b,
+          KU = MU,
+          VU = (++pU << 3) - 8 + AU(dU);
+        for (; XU > 254 && hU(0), VU -= MU, !(VU < cU);) {
+          let pU = VU >> 3;
+          if (HU += (UU[pU] | UU[pU + 1] << 8) >> (7 & VU) & (1 << MU) - 1, DU[++XU] = EU.s[HU], VU -= KU, VU < cU) break;
+          pU = VU >> 3, vU += (UU[pU] | UU[pU + 1] << 8) >> (7 & VU) & (1 << KU) - 1, DU[++XU] = EU.s[vU], MU = EU.n[HU], HU = EU.t[HU], KU = EU.n[vU], vU = EU.t[vU]
+        }++XU > 255 && hU(0)
+      } else {
+        for (XU = sU - 127; cU < XU; cU += 2) {
+          const aU = UU[++pU];
+          DU[cU] = aU >> 4, DU[cU + 1] = 15 & aU
+        }++pU
       }
-      ym == gm && Fm + 1 == Xm || cm(0)
-    },
-    km = (mm, xm, Qm) => {
-      let am = 6;
-      const Xm = xm.length + 3 >> 2,
-        Om = Xm << 1,
-        nm = Xm + Om;
-      Zm(mm.subarray(am, am += mm[0] | mm[1] << 8), xm.subarray(0, Xm), Qm), Zm(mm.subarray(am, am += mm[2] | mm[3] << 8), xm.subarray(Xm, Om), Qm), Zm(mm.subarray(am, am += mm[4] | mm[5] << 8), xm.subarray(Om, nm), Qm), Zm(mm.subarray(am), xm.subarray(nm), Qm)
-    },
-    om = (mm, xm, Xm) => {
-      let Om = xm.b;
-      const Ym = mm[Om],
-        Km = Ym >> 1 & 3;
-      xm.l = 1 & Ym;
-      const ym = Ym >> 3 | mm[Om + 1] << 5 | mm[Om + 2] << 13,
-        um = (Om += 3) + ym;
-      if (1 == Km) {
-        if (Om >= mm.length) return;
-        return xm.b = Om + 1, Xm ? (gm(Xm, mm[Om], xm.y, xm.y += ym), Xm) : gm(new Qm(ym), mm[Om])
+      let KU = 0;
+      for (cU = 0; cU < XU; ++cU) {
+        const UU = DU[cU];
+        UU > 11 && hU(0), KU += UU && 1 << UU - 1
       }
-      if (!(um > mm.length)) {
-        if (0 == Km) return xm.b = um, Xm ? (Xm.set(mm.subarray(Om, um), xm.y), xm.y += ym, Xm) : nm(mm, Om, um);
-        if (2 == Km) {
-          const Ym = mm[Om],
-            Km = 3 & Ym,
-            ym = Ym >> 2 & 3;
-          let om = Ym >> 4,
-            Sm = 0,
-            Tm = 0;
-          Km < 2 ? 1 & ym ? om |= mm[++Om] << 4 | (2 & ym && mm[++Om] << 12) : om = Ym >> 3 : (Tm = ym, ym < 2 ? (om |= (63 & mm[++Om]) << 4, Sm = mm[Om] >> 6 | mm[++Om] << 2) : 2 == ym ? (om |= mm[++Om] << 4 | (3 & mm[++Om]) << 12, Sm = mm[Om] >> 2 | mm[++Om] << 6) : (om |= mm[++Om] << 4 | (63 & mm[++Om]) << 12, Sm = mm[Om] >> 6 | mm[++Om] << 2 | mm[++Om] << 10)), ++Om;
-          let rm = Xm ? Xm.subarray(xm.y, xm.y + xm.m) : new Qm(xm.m),
-            dm = rm.length - om;
-          if (dm < 0 && cm(0), 0 == Km) rm.set(mm.subarray(Om, Om += om), dm);
-          else if (1 == Km) gm(rm, mm[Om++], dm);
+      const VU = AU(KU) + 1,
+        bU = 1 << VU,
+        CU = bU - KU;
+      for (CU & CU - 1 && hU(0), DU[XU++] = AU(CU) + 1, cU = 0; cU < XU; ++cU) {
+        const UU = DU[cU];
+        ++vU[DU[cU] = UU && VU + 1 - UU]
+      }
+      const rU = new aU(bU << 1),
+        TU = rU.subarray(0, bU),
+        fU = rU.subarray(bU);
+      for (MU[VU] = 0, cU = VU; cU > 0; --cU) {
+        const UU = MU[cU];
+        HU(fU, cU, UU, MU[cU - 1] = UU + vU[cU] * (1 << VU - cU))
+      }
+      for (MU[0] != bU && hU(0), cU = 0; cU < XU; ++cU) {
+        const UU = DU[cU];
+        if (UU) {
+          const pU = MU[UU];
+          HU(TU, cU, pU, MU[UU] = pU + (1 << VU - UU))
+        }
+      }
+      return [pU, {
+        n: fU,
+        b: VU,
+        s: TU
+      }]
+    },
+    KU = nU(new aU([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    VU = nU(new aU([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    bU = nU(new aU([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    CU = (UU, pU) => {
+      const aU = UU.length,
+        EU = new XU(aU);
+      for (let cU = 0; cU < aU; ++cU) EU[cU] = pU, pU += 1 << UU[cU];
+      return EU
+    },
+    rU = new aU(new XU([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    TU = CU(rU, 0),
+    fU = new aU(new XU([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    WU = CU(fU, 3),
+    qU = (UU, pU, aU) => {
+      const EU = UU.length,
+        cU = pU.length,
+        XU = UU[EU - 1],
+        dU = (1 << aU.b) - 1,
+        HU = -aU.b;
+      XU || hU(0);
+      let sU = 0,
+        DU = aU.b,
+        vU = (EU << 3) - 8 + AU(XU) - DU,
+        nU = -1;
+      for (; vU > HU && nU < cU;) {
+        const EU = vU >> 3;
+        sU = (sU << DU | (UU[EU] | UU[EU + 1] << 8 | UU[EU + 2] << 16) >> (7 & vU)) & dU, pU[++nU] = aU.s[sU], vU -= DU = aU.n[sU]
+      }
+      vU == HU && nU + 1 == cU || hU(0)
+    },
+    lU = (UU, pU, aU) => {
+      let EU = 6;
+      const cU = pU.length + 3 >> 2,
+        XU = cU << 1,
+        dU = cU + XU;
+      qU(UU.subarray(EU, EU += UU[0] | UU[1] << 8), pU.subarray(0, cU), aU), qU(UU.subarray(EU, EU += UU[2] | UU[3] << 8), pU.subarray(cU, XU), aU), qU(UU.subarray(EU, EU += UU[4] | UU[5] << 8), pU.subarray(XU, dU), aU), qU(UU.subarray(EU), pU.subarray(dU), aU)
+    },
+    RU = (UU, pU, cU) => {
+      let XU = pU.b;
+      const sU = UU[XU],
+        DU = sU >> 1 & 3;
+      pU.l = 1 & sU;
+      const vU = sU >> 3 | UU[XU + 1] << 5 | UU[XU + 2] << 13,
+        CU = (XU += 3) + vU;
+      if (1 == DU) {
+        if (XU >= UU.length) return;
+        return pU.b = XU + 1, cU ? (HU(cU, UU[XU], pU.y, pU.y += vU), cU) : HU(new aU(vU), UU[XU])
+      }
+      if (!(CU > UU.length)) {
+        if (0 == DU) return pU.b = CU, cU ? (cU.set(UU.subarray(XU, CU), pU.y), pU.y += vU, cU) : dU(UU, XU, CU);
+        if (2 == DU) {
+          const sU = UU[XU],
+            DU = 3 & sU,
+            vU = sU >> 2 & 3;
+          let RU = sU >> 4,
+            FU = 0,
+            PU = 0;
+          DU < 2 ? 1 & vU ? RU |= UU[++XU] << 4 | (2 & vU && UU[++XU] << 12) : RU = sU >> 3 : (PU = vU, vU < 2 ? (RU |= (63 & UU[++XU]) << 4, FU = UU[XU] >> 6 | UU[++XU] << 2) : 2 == vU ? (RU |= UU[++XU] << 4 | (3 & UU[++XU]) << 12, FU = UU[XU] >> 2 | UU[++XU] << 6) : (RU |= UU[++XU] << 4 | (63 & UU[++XU]) << 12, FU = UU[XU] >> 6 | UU[++XU] << 2 | UU[++XU] << 10)), ++XU;
+          let IU = cU ? cU.subarray(pU.y, pU.y + pU.m) : new aU(pU.m),
+            ZU = IU.length - RU;
+          if (ZU < 0 && hU(0), 0 == DU) IU.set(UU.subarray(XU, XU += RU), ZU);
+          else if (1 == DU) HU(IU, UU[XU++], ZU);
           else {
-            let Xm = xm.h;
-            if (2 == Km) {
-              const nm = ((mm, xm) => {
-                let Xm = 0,
-                  Om = -1;
-                const nm = new Qm(292),
-                  Ym = mm[xm],
-                  Km = nm.subarray(0, 256),
-                  ym = nm.subarray(256, 268),
-                  bm = new am(nm.buffer, 268);
-                if (Ym < 128) {
-                  const [Qm, am] = Fm(mm, xm + 1, 6), Xm = Qm << 3, nm = mm[xm += Ym];
-                  nm || cm(0);
-                  let gm = 0,
-                    ym = 0,
-                    bm = am.b,
-                    Vm = bm,
-                    Dm = (++xm << 3) - 8 + em(nm);
-                  for (; Om > 254 && cm(0), Dm -= bm, !(Dm < Xm);) {
-                    let xm = Dm >> 3;
-                    if (gm += (mm[xm] | mm[xm + 1] << 8) >> (7 & Dm) & (1 << bm) - 1, Km[++Om] = am.s[gm], Dm -= Vm, Dm < Xm) break;
-                    xm = Dm >> 3, ym += (mm[xm] | mm[xm + 1] << 8) >> (7 & Dm) & (1 << Vm) - 1, Km[++Om] = am.s[ym], bm = am.n[gm], gm = am.t[gm], Vm = am.n[ym], ym = am.t[ym]
-                  }++Om > 255 && cm(0)
-                } else {
-                  for (Om = Ym - 127; Xm < Om; Xm += 2) {
-                    const Qm = mm[++xm];
-                    Km[Xm] = Qm >> 4, Km[Xm + 1] = 15 & Qm
-                  }++xm
-                }
-                let Vm = 0;
-                for (Xm = 0; Xm < Om; ++Xm) {
-                  const mm = Km[Xm];
-                  mm > 11 && cm(0), Vm += mm && 1 << mm - 1
-                }
-                const Dm = em(Vm) + 1,
-                  um = 1 << Dm,
-                  Pm = um - Vm;
-                for (Pm & Pm - 1 && cm(0), Km[Om++] = em(Pm) + 1, Xm = 0; Xm < Om; ++Xm) {
-                  const mm = Km[Xm];
-                  ++ym[Km[Xm] = mm && Dm + 1 - mm]
-                }
-                const tm = new Qm(um << 1),
-                  Jm = tm.subarray(0, um),
-                  Am = tm.subarray(um);
-                for (bm[Dm] = 0, Xm = Dm; Xm > 0; --Xm) {
-                  const mm = bm[Xm];
-                  gm(Am, Xm, mm, bm[Xm - 1] = mm + ym[Xm] * (1 << Dm - Xm))
-                }
-                for (bm[0] != um && cm(0), Xm = 0; Xm < Om; ++Xm) {
-                  const mm = Km[Xm];
-                  if (mm) {
-                    const xm = bm[mm];
-                    gm(Jm, Xm, xm, bm[mm] = xm + (1 << Dm - mm))
-                  }
-                }
-                return [xm, {
-                  n: Am,
-                  b: Dm,
-                  s: Jm
-                }]
-              })(mm, Om);
-              Sm += Om - (Om = nm[0]), xm.h = Xm = nm[1]
-            } else Xm || cm(0);
-            (Tm ? km : Zm)(mm.subarray(Om, Om += Sm), rm.subarray(dm), Xm)
+            let aU = pU.h;
+            if (2 == DU) {
+              const EU = MU(UU, XU);
+              FU += XU - (XU = EU[0]), pU.h = aU = EU[1]
+            } else aU || hU(0);
+            (PU ? lU : qU)(UU.subarray(XU, XU += FU), IU.subarray(ZU), aU)
           }
-          let sm = mm[Om++];
-          if (sm) {
-            255 == sm ? sm = 32512 + (mm[Om++] | mm[Om++] << 8) : sm > 127 && (sm = sm - 128 << 8 | mm[Om++]);
-            const gm = mm[Om++];
-            3 & gm && cm(0);
-            const Ym = [Vm, Dm, bm];
-            for (let Xm = 2; Xm > -1; --Xm) {
-              const nm = gm >> 2 + (Xm << 1) & 3;
-              if (1 == nm) {
-                const xm = new Qm([0, 0, mm[Om++]]);
-                Ym[Xm] = {
-                  s: xm.subarray(2, 3),
-                  n: xm.subarray(0, 1),
-                  t: new am(xm.buffer, 0, 1),
+          let xU = UU[XU++];
+          if (xU) {
+            255 == xU ? xU = 32512 + (UU[XU++] | UU[XU++] << 8) : xU > 127 && (xU = xU - 128 << 8 | UU[XU++]);
+            const HU = UU[XU++];
+            3 & HU && hU(0);
+            const sU = [VU, bU, KU];
+            for (let cU = 2; cU > -1; --cU) {
+              const dU = HU >> 2 + (cU << 1) & 3;
+              if (1 == dU) {
+                const pU = new aU([0, 0, UU[XU++]]);
+                sU[cU] = {
+                  s: pU.subarray(2, 3),
+                  n: pU.subarray(0, 1),
+                  t: new EU(pU.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == nm ? [Om, Ym[Xm]] = Fm(mm, Om, 9 - (1 & Xm)) : 3 == nm && (xm.t || cm(0), Ym[Xm] = xm.t[Xm])
+              } else 2 == dU ? [XU, sU[cU]] = nU(UU, XU, 9 - (1 & cU)) : 3 == dU && (pU.t || hU(0), sU[cU] = pU.t[cU])
             }
-            const [Km, ym, Zm] = xm.t = Ym, km = mm[um - 1];
-            km || cm(0);
-            let om = (um << 3) - 8 + em(km) - Zm.b,
-              Sm = om >> 3,
-              Tm = 0,
-              Gm = (mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << Zm.b) - 1;
-            Sm = (om -= ym.b) >> 3;
-            let fm = (mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << ym.b) - 1;
-            Sm = (om -= Km.b) >> 3;
-            let hm = (mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << Km.b) - 1;
-            for (++sm; --sm;) {
-              const Qm = Zm.s[Gm],
-                am = Zm.n[Gm],
-                Xm = Km.s[hm],
-                Om = Km.n[hm],
-                nm = ym.s[fm],
-                gm = ym.n[fm];
-              Sm = (om -= nm) >> 3;
-              const Ym = 1 << nm;
-              let em = Ym + ((mm[Sm] | mm[Sm + 1] << 8 | mm[Sm + 2] << 16 | mm[Sm + 3] << 24) >>> (7 & om) & Ym - 1);
-              Sm = (om -= Jm[Xm]) >> 3;
-              let Fm = Am[Xm] + ((mm[Sm] | mm[Sm + 1] << 8 | mm[Sm + 2] << 16) >> (7 & om) & (1 << Jm[Xm]) - 1);
-              Sm = (om -= Pm[Qm]) >> 3;
-              const bm = tm[Qm] + ((mm[Sm] | mm[Sm + 1] << 8 | mm[Sm + 2] << 16) >> (7 & om) & (1 << Pm[Qm]) - 1);
-              if ((om < 0 || dm + bm > rm.length || Tm + bm + Fm > rm.length) && cm(0), Sm = (om -= am) >> 3, Gm = Zm.t[Gm] + ((mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << am) - 1), Sm = (om -= Om) >> 3, hm = Km.t[hm] + ((mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << Om) - 1), Sm = (om -= gm) >> 3, fm = ym.t[fm] + ((mm[Sm] | mm[Sm + 1] << 8) >> (7 & om) & (1 << gm) - 1), em > 3) xm.o[2] = xm.o[1], xm.o[1] = xm.o[0], xm.o[0] = em -= 3;
+            const [DU, vU, MU] = pU.t = sU, qU = UU[CU - 1];
+            qU || hU(0);
+            let lU = (CU << 3) - 8 + AU(qU) - MU.b,
+              RU = lU >> 3,
+              FU = 0,
+              PU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << MU.b) - 1;
+            RU = (lU -= vU.b) >> 3;
+            let zU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << vU.b) - 1;
+            RU = (lU -= DU.b) >> 3;
+            let BU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << DU.b) - 1;
+            for (++xU; --xU;) {
+              const aU = MU.s[PU],
+                EU = MU.n[PU],
+                cU = DU.s[BU],
+                XU = DU.n[BU],
+                dU = vU.s[zU],
+                HU = vU.n[zU];
+              RU = (lU -= dU) >> 3;
+              const sU = 1 << dU;
+              let AU = sU + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16 | UU[RU + 3] << 24) >>> (7 & lU) & sU - 1);
+              RU = (lU -= fU[cU]) >> 3;
+              let nU = WU[cU] + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16) >> (7 & lU) & (1 << fU[cU]) - 1);
+              RU = (lU -= rU[aU]) >> 3;
+              const KU = TU[aU] + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16) >> (7 & lU) & (1 << rU[aU]) - 1);
+              if ((lU < 0 || ZU + KU > IU.length || FU + KU + nU > IU.length) && hU(0), RU = (lU -= EU) >> 3, PU = MU.t[PU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << EU) - 1), RU = (lU -= XU) >> 3, BU = DU.t[BU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << XU) - 1), RU = (lU -= HU) >> 3, zU = vU.t[zU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << HU) - 1), AU > 3) pU.o[2] = pU.o[1], pU.o[1] = pU.o[0], pU.o[0] = AU -= 3;
               else {
-                const mm = em - (0 != bm);
-                mm ? (em = 3 == mm ? xm.o[0] - 1 : xm.o[mm], mm > 1 && (xm.o[2] = xm.o[1]), xm.o[1] = xm.o[0], xm.o[0] = em) : em = xm.o[0]
+                const UU = AU - (0 != KU);
+                UU ? (AU = 3 == UU ? pU.o[0] - 1 : pU.o[UU], UU > 1 && (pU.o[2] = pU.o[1]), pU.o[1] = pU.o[0], pU.o[0] = AU) : AU = pU.o[0]
               }
-              for (let mm = 0; mm < bm; ++mm) rm[Tm + mm] = rm[dm + mm];
-              Tm += bm, dm += bm;
-              let Vm = Tm - em;
-              if (Vm < 0) {
-                let mm = -Vm;
-                const Qm = xm.e + Vm;
-                Qm < 0 && cm(4), mm > Fm && (mm = Fm);
-                for (let am = 0; am < mm; ++am) rm[Tm + am] = xm.w[Qm + am];
-                Tm += mm, Fm -= mm, Vm = 0
+              for (let UU = 0; UU < KU; ++UU) IU[FU + UU] = IU[ZU + UU];
+              FU += KU, ZU += KU;
+              let VU = FU - AU;
+              if (VU < 0) {
+                let UU = -VU;
+                const aU = pU.e + VU;
+                aU < 0 && hU(4), UU > nU && (UU = nU);
+                for (let EU = 0; EU < UU; ++EU) IU[FU + EU] = pU.w[aU + EU];
+                FU += UU, nU -= UU, VU = 0
               }
-              for (let mm = 0; mm < Fm; ++mm) rm[Tm + mm] = rm[Vm + mm];
-              Tm += Fm
+              for (let UU = 0; UU < nU; ++UU) IU[FU + UU] = IU[VU + UU];
+              FU += nU
             }
-            if (Tm != dm)
-              for (; dm < rm.length;) rm[Tm++] = rm[dm++];
-            else Tm = rm.length;
-            Xm ? xm.y += Tm : rm = nm(rm, 0, Tm)
-          } else if (Xm) {
-            if (xm.y += om, dm)
-              for (let mm = 0; mm < om; ++mm) rm[mm] = rm[dm + mm]
-          } else dm && (rm = nm(rm, dm));
-          return xm.b = um, rm
+            if (FU != ZU)
+              for (; ZU < IU.length;) IU[FU++] = IU[ZU++];
+            else FU = IU.length;
+            cU ? pU.y += FU : IU = dU(IU, 0, FU)
+          } else if (cU) {
+            if (pU.y += RU, ZU)
+              for (let UU = 0; UU < RU; ++UU) IU[UU] = IU[ZU + UU]
+          } else ZU && (IU = dU(IU, ZU));
+          return pU.b = CU, IU
         }
-        cm(2)
+        hU(2)
       }
+    },
+    FU = (UU, pU) => {
+      if (1 == UU.length) return UU[0];
+      const EU = new aU(pU);
+      for (let aU = 0, cU = 0; aU < UU.length; ++aU) {
+        const pU = UU[aU];
+        EU.set(pU, cU), cU += pU.length
+      }
+      return EU
     };
-  class Sm {
+  class PU {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +485,94 @@
     held = 0;
     needed = 18;
     size;
-    constructor(mm) {
-      this.size = mm
+    constructor(UU) {
+      this.size = UU
     }
-    push(mm) {
+    push(UU) {
       if (this.done) return;
-      if (this.parts.push(mm), this.held += mm.length, this.held < this.needed) return;
-      const xm = ((mm, xm) => {
-        if (1 == mm.length) return mm[0];
-        const am = new Qm(xm);
-        for (let Qm = 0, Xm = 0; Qm < mm.length; ++Qm) {
-          const xm = mm[Qm];
-          am.set(xm, Xm), Xm += xm.length
-        }
-        return am
-      })(this.parts, this.held);
-      let am = this.st;
-      if (!am) {
-        const mm = ym(xm, new Qm(0));
-        "number" != typeof mm && mm.u === this.size || cm(0, `not a zstd frame of ${this.size} bytes`), am = this.st = ym(xm, 1), am.e = 0, this.output = am.w
+      if (this.parts.push(UU), this.held += UU.length, this.held < this.needed) return;
+      const pU = FU(this.parts, this.held);
+      let EU = this.st;
+      if (!EU) {
+        const UU = vU(pU, new aU(0));
+        "number" != typeof UU && UU.u === this.size || hU(0, `not a zstd frame of ${this.size} bytes`), EU = this.st = vU(pU, 1), EU.e = 0, this.output = EU.w
       }
       for (;;) {
-        const mm = xm.length - am.b;
-        if (mm < 3) {
+        const UU = pU.length - EU.b;
+        if (UU < 3) {
           this.needed = 3;
           break
         }
-        const Qm = xm[am.b],
-          Xm = Qm >> 1 & 3;
-        3 == Xm && cm(2);
-        const Om = Qm >> 3 | xm[am.b + 1] << 5 | xm[am.b + 2] << 13;
-        Om > am.m && cm(0), 0 == Xm && am.y + Om > am.u && cm(0);
-        const nm = 1 == Xm ? 4 : 3 + Om;
-        if (mm < nm) {
-          this.needed = nm;
+        const aU = pU[EU.b],
+          cU = aU >> 1 & 3;
+        3 == cU && hU(2);
+        const XU = aU >> 3 | pU[EU.b + 1] << 5 | pU[EU.b + 2] << 13;
+        XU > EU.m && hU(0), 0 == cU && EU.y + XU > EU.u && hU(0);
+        const dU = 1 == cU ? 4 : 3 + XU;
+        if (UU < dU) {
+          this.needed = dU;
           break
         }
-        if (om(xm, am, am.w) || cm(5), am.e = am.y, (am.y > am.u || am.l && am.y != am.u) && cm(0), am.l) {
+        if (RU(pU, EU, EU.w) || hU(5), EU.e = EU.y, (EU.y > EU.u || EU.l && EU.y != EU.u) && hU(0), EU.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = am.y;
-      const Xm = xm.subarray(am.b);
-      this.parts = Xm.length ? [Xm] : [], this.held = Xm.length, am.b = 0
+      this.decoded = EU.y;
+      const cU = pU.subarray(EU.b);
+      this.parts = cU.length ? [cU] : [], this.held = cU.length, EU.b = 0
     }
   }
-  class Tm {
+  class IU {
     post;
     href = "";
-    Qy = null;
+    XA = null;
     given = 0;
     stopped = !1;
-    constructor(mm) {
-      this.post = mm
+    constructor(UU) {
+      this.post = UU
     }
-    take(xm) {
+    take(pU) {
       if (!this.stopped) try {
-        this.answer(xm)
-      } catch (Qm) {
-        this.stop(Qm instanceof RangeError ? `out of memory decoding ${this.href}: ${mm(Qm)}` : `${this.href} did not decode: ${mm(Qm)}`)
+        this.answer(pU)
+      } catch (aU) {
+        this.stop(aU instanceof RangeError ? `out of memory decoding ${this.href}: ${UU(aU)}` : `${this.href} did not decode: ${UU(aU)}`)
       }
     }
-    answer(mm) {
-      if (null === this.Qy) {
-        const [xm, Qm] = mm;
-        return this.href = xm, void(this.Qy = new Sm(Qm))
+    answer(UU) {
+      if (null === this.XA) {
+        const [pU, aU] = UU;
+        return this.href = pU, void(this.XA = new PU(aU))
       }
-      if (null === mm) return void this.stop(`${this.href} ended before its module did`);
-      const xm = this.Qy;
-      xm.push(mm);
+      if (null === UU) return void this.stop(`${this.href} ended before its module did`);
+      const pU = this.XA;
+      pU.push(UU);
       const {
-        output: Qm,
-        decoded: am
-      } = xm;
-      if (null !== Qm && am > this.given) {
-        const mm = Qm.slice(this.given, am).buffer;
-        this.given = am, this.post(mm, [mm])
+        output: aU,
+        decoded: EU
+      } = pU;
+      if (null !== aU && EU > this.given) {
+        const UU = aU.slice(this.given, EU).buffer;
+        this.given = EU, this.post(UU, [UU])
       }
-      xm.done && this.stop(!0)
+      pU.done && this.stop(!0)
     }
-    stop(mm) {
-      this.stopped = !0, this.post(mm)
+    stop(UU) {
+      this.stopped = !0, this.post(UU)
     }
   }
-  const rm = globalThis.WorkerGlobalScope;
-  if (void 0 !== rm && globalThis instanceof rm) {
-    const mm = globalThis,
-      xm = new Tm((function(xm) {
-        let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        mm.postMessage(xm, Qm)
+  const ZU = globalThis.WorkerGlobalScope;
+  if (void 0 !== ZU && globalThis instanceof ZU) {
+    const UU = globalThis,
+      pU = new IU((function(pU) {
+        let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        UU.postMessage(pU, aU)
       }));
-    mm.addEventListener("message", (mm => {
+    UU.addEventListener("message", (UU => {
       let {
-        data: Qm
-      } = mm;
-      xm.take(Qm)
+        data: aU
+      } = UU;
+      pU.take(aU)
     }))
   }
 })();

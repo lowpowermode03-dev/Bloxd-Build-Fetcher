@@ -5439,7 +5439,7 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 
 .LoginOptionListMessage {
   color: #d2d2d2;
-  font-size: 1rem;
+  font-size: max(1rem, 13px);
   text-align: center
 }
 
@@ -5484,9 +5484,17 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   width: 100%
 }
 
+@media(pointer:coarse) {
+
+  .LoginOptionListButtons.LoginOptionListLinks .LoginButton,
+  .LoginOptionListButtons.LoginOptionListLinks .LoginButtonAction {
+    min-height: 44px
+  }
+}
+
 .LoginOptionListButtons .LoginOptionListStays {
   color: #d2d2d2;
-  font-size: .9rem;
+  font-size: max(.9rem, 12px);
   text-align: center;
   width: 100%
 }
@@ -5519,6 +5527,26 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 
 .LoginOptionListButtons .LoginOptionListLegacyButtons .LoginButtonContainer .LoginButton {
   background-color: #a4a4a4
+}
+
+.LoginOptionListSized {
+  position: relative
+}
+
+.LoginOptionListSized.LoginOptionListLoading .LoginOptionListButtons {
+  visibility: hidden
+}
+
+.LoginOptionListSized .LoginOptionListLoader {
+  align-items: center;
+  bottom: 0;
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0
 }
 
 .TextLinkButton {
@@ -5897,9 +5925,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+.DirectMessagePopup .DirectMessagePopupHeader .ProfilePreview .ProfilePreviewName {
+  cursor: text;
+  pointer-events: auto;
+  user-select: text;
+  -webkit-user-select: text
+}
+
 .DirectMessagePopup .DirectMessagePopupHeader .DirectMessagePopupFallbackName {
+  cursor: text;
   overflow-x: hidden;
+  pointer-events: auto;
   text-overflow: ellipsis;
+  user-select: text;
+  -webkit-user-select: text;
   white-space: nowrap
 }
 
@@ -5966,16 +6005,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessage {
+  cursor: text;
   font-size: 1.2rem;
   max-width: 80%;
   overflow-wrap: anywhere;
   padding: .4rem .7rem;
+  pointer-events: auto;
+  user-select: text;
+  -webkit-user-select: text;
   white-space: pre-wrap
 }
 
 .DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessageLabel {
   color: #adadad;
-  font-size: .75em
+  cursor: default;
+  font-size: .75em;
+  user-select: none;
+  -webkit-user-select: none
 }
 
 .DirectMessagePopup .DirectMessagePopupMessages .DirectMessagePopupMessageMine {
@@ -8840,14 +8886,19 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   flex-shrink: 0;
   font-weight: 700;
   gap: .6rem;
-  min-height: 3rem
+  min-height: 3rem;
+  position: relative
 }
 
 .MessagesPopup .MessagesPaneTitle {
+  cursor: text;
   flex: 1 1;
   min-width: 0;
   overflow-x: hidden;
+  pointer-events: auto;
   text-overflow: ellipsis;
+  user-select: text;
+  -webkit-user-select: text;
   white-space: nowrap
 }
 
@@ -8925,6 +8976,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   min-height: 0
 }
 
+.MessagesPopup .MessagesPopupRename {
+  background: #394980;
+  border: 1px solid #101010;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  left: 0;
+  padding: .6rem;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 1
+}
+
 .MessagesPopup .MessagesPopupMembers {
   background: rgba(57, 73, 128, .4);
   display: flex;
@@ -8975,11 +9040,48 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   font-size: .9em
 }
 
+.MessagesPopup .MessagesPopupEntered {
+  flex-shrink: 0;
+  max-height: 40%;
+  overflow-y: auto;
+  scrollbar-color: #3c4b68 #1d2540;
+  scrollbar-width: thin
+}
+
+.MessagesPopup .MessagesPopupEntered::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.MessagesPopup .MessagesPopupEntered::-webkit-scrollbar-track {
+  background-color: #1d2540
+}
+
+.MessagesPopup .MessagesPopupEntered::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.MessagesPopup .MessagesPopupEntered .DirectMessagePopupError {
+  overflow-wrap: anywhere;
+  padding-top: .4rem
+}
+
 .MessagesPopup .MessagesPopupChosen {
   display: flex;
-  flex-shrink: 0;
   flex-wrap: wrap;
   gap: .4rem
+}
+
+.MessagesPopup .MessagesPopupChosen>* {
+  max-width: 100%
+}
+
+.MessagesPopup .MessagesPopupChosenName {
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
 @media(max-width:800px) {
@@ -12042,6 +12144,22 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   margin-top: .4rem
 }
 
+.PremiumCurrencyPurchase:not(.PremiumCurrencyPurchaseGifting) .PremiumCurrencyPurchaseButtons:has(>.RedButton) {
+  flex-wrap: wrap-reverse
+}
+
+.PremiumCurrencyPurchase:not(.PremiumCurrencyPurchaseGifting) .PremiumCurrencyPurchaseButtons:has(>.RedButton):after {
+  content: "";
+  flex: 99999 1;
+  margin-left: -1rem;
+  order: 1
+}
+
+.PremiumCurrencyPurchase:not(.PremiumCurrencyPurchaseGifting) .PremiumCurrencyPurchaseButtons:has(>.RedButton)>.GoldButton {
+  flex-grow: 1;
+  order: 2
+}
+
 .PremiumCurrencyPurchase.PremiumCurrencyPurchaseGifting .PremiumCurrencyPurchaseButtons {
   background: #2e3a66;
   bottom: -1.5rem;
@@ -12263,16 +12381,16 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 }
 
 @media(orientation:landscape)and (max-height:500px) {
-  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms) {
+  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms, .CardNeededLine) {
     gap: .6rem
   }
 
-  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms)>.PremiumCurrencyPurchaseCard:not(.PremiumCurrencyPurchaseTopUp, .PremiumCurrencyPurchaseTopUpLoading) {
+  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms, .CardNeededLine)>.PremiumCurrencyPurchaseCard:not(.PremiumCurrencyPurchaseTopUp, .PremiumCurrencyPurchaseTopUpLoading) {
     min-height: 0;
     padding: .4rem .8rem
   }
 
-  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms)>.PremiumCurrencyPurchaseCard>.PremiumCurrencyPurchaseArt {
+  .PremiumCurrencyPurchase.BuyOrGift:has(.AppStoreSubscribeTerms, .CardNeededLine)>.PremiumCurrencyPurchaseCard>.PremiumCurrencyPurchaseArt {
     height: 3.2rem;
     width: 3.2rem
   }
@@ -14370,12 +14488,9 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubAmount {
-  align-items: center;
   color: #fff;
-  display: flex;
   font-size: 2.8rem;
   font-weight: 900;
-  gap: .6rem;
   line-height: 1.1;
   text-align: center;
   text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
@@ -14395,9 +14510,9 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubAmount .PremiumCurrencyIcon {
-  flex-shrink: 0;
-  height: 2.8rem;
-  width: 2.8rem
+  height: 1em;
+  margin-right: .6rem;
+  width: 1em
 }
 
 .PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubHeldBonus {
@@ -14496,14 +14611,23 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
     font-size: 2.2rem
   }
 
-  .PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubAmount .PremiumCurrencyIcon {
-    height: 2.2rem;
-    width: 2.2rem
-  }
-
   .PremiumCurrencyPurchase.GemPackSubPopup .GemPackSubPanel {
     gap: .5rem;
     padding: .6rem .8rem
+  }
+}
+
+.CardNeededLine {
+  color: #d2d2d2;
+  font-size: max(1.1rem, 12px);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .StoppedPressLine+.CardNeededLine {
+    display: none
   }
 }
 
@@ -15343,6 +15467,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   text-decoration: none
 }
 
+.TextLinkButton.HyperRankOneOff.HyperRankOneOffCardNeeded:not(:disabled) {
+  color: #fff
+}
+
 .TextLinkButton.HyperRankOneOff .HyperRankOneOffPrice {
   align-items: center;
   display: inline-flex;
@@ -15588,6 +15716,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   inset: 0;
   position: fixed;
   z-index: 5
+}
+
+[data-drag-scrolls] {
+  will-change: scroll-position
 }
 
 .StoreRecipientStrip .StoreRecipientMeMenu {
@@ -16544,6 +16676,16 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .LabelKeepingPriceWholePrice {
   white-space: nowrap
+}
+
+.StoppedPressLine {
+  color: #fff;
+  flex-basis: 100%
+}
+
+.StoreSubscribe .StoppedPressLine {
+  min-width: 100%;
+  width: 0
 }
 
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.SeasonPassSkipCardIcon {
@@ -19388,6 +19530,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   width: 70%
 }
 
+.HyperRankStage .HyperRankStageFloorPlayer {
+  bottom: calc(14% - .6rem);
+  left: 15%;
+  position: absolute
+}
+
 .LiveStreamPromotion {
   align-items: center;
   background: #1d2540;
@@ -22218,6 +22366,14 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   overflow-y: auto
 }
 
+@supports not (-moz-orient:inline) {
+  @media(hover:hover)and (-webkit-max-device-pixel-ratio:1.489795918367347), (hover:hover)and (max-resolution:1.49dppx) {
+    .HomeSearchBackdrop .HomeSearchPanel .HomeSearchBody {
+      will-change: scroll-position
+    }
+  }
+}
+
 .HomeSearchBackdrop .HomeSearchPanel .HomeSearchBody .HomeSearchLoader {
   display: flex;
   font-size: 2.5rem;
@@ -22624,14 +22780,17 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
 }
 
 .GameCardContainer .AvailableGame .AvailableGameInner .AvailableGameTextWrapper .AvailableGameText {
+  --wordFit: calc((100cqw*0.97 - 0.97rem)/var(--wordEm, 1));
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
   background-color: transparent;
   box-sizing: border-box;
-  font-size: 1rem;
+  font-size: max(min(1rem, var(--wordFit)), min(max(.8rem, min(1rem, 8px)), (min(.85rem, 8px) - var(--wordFit))*999));
   isolation: isolate;
+  letter-spacing: .03em;
   max-width: 100%;
   overflow: hidden;
+  overflow-wrap: anywhere;
   padding: .1rem .5rem;
   position: relative;
   transition: -webkit-backdrop-filter 0s .2s;
@@ -23244,6 +23403,10 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   color: #ffce5b
 }
 
+.ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardDeleted {
+  padding: 0 .9rem
+}
+
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardStats {
   display: flex;
   flex-wrap: wrap;
@@ -23749,12 +23912,12 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .NotificationToasts.NotificationToasts-page {
   position: fixed;
   right: calc(1rem + var(--notchRight));
-  top: max(7rem + var(--notchTop), var(--toastsClearTop, 0px));
+  top: calc(7rem + var(--notchTop));
   z-index: 16
 }
 
 .NotificationToasts.NotificationToasts-page.NotificationToastsCornerClear {
-  top: max(1rem + var(--notchTop), var(--toastsClearTop, 0px))
+  top: calc(1rem + var(--notchTop))
 }
 
 html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
@@ -24700,13 +24863,30 @@ html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
 }
 
 @media(pointer:coarse) {
-
-  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselClassic .CarouselArrow:before,
-  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways .CarouselArrow:before {
+  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselClassic .CarouselArrow:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways {
+  --carousel-page-peek: 0rem
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways .GameListRow {
+  --home-card-columns: 3.5;
+  flex-wrap: nowrap
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways .GameListRow>* {
+  flex-shrink: 0
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways .GameListRow:after {
+  content: "";
+  flex: 0 0 var(--home-inner-padding-right, 0px);
+  height: 1px
 }
 
 .CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage {
@@ -24718,14 +24898,6 @@ html.InventoryAdUnderToasts .NotificationToasts.NotificationToasts-page {
 
 .CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRow {
   justify-content: flex-start
-}
-
-.CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRowSideways {
-  flex-wrap: nowrap
-}
-
-.CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRowSideways>* {
-  flex-shrink: 0
 }
 
 .CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .HomeLineLead10>:nth-child(-n+10),
@@ -27241,52 +27413,6 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
     align-self: stretch;
     font-size: 1.2rem;
     min-width: 0
-  }
-}
-
-.LoginAskBanner {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  gap: .75rem;
-  margin: .5rem 0 1rem;
-  padding: .5rem .75rem .5rem 1rem;
-  width: 100%
-}
-
-.LoginAskBanner .LoginAskBannerLine {
-  color: #f6f6f6;
-  flex: 1 1 auto;
-  font-size: 1rem;
-  line-height: 1.3;
-  min-width: 0
-}
-
-.LoginAskBanner .LoginAskBannerLogin {
-  flex: 0 0 auto
-}
-
-@media(pointer:coarse) {
-  .LoginAskBanner .LoginAskBannerLogin:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.LoginAskBanner .LoginAskBannerExit {
-  margin: -.5rem -.5rem -.5rem 0
-}
-
-@media(max-width:600px) {
-  .LoginAskBanner {
-    gap: .5rem;
-    margin: .25rem 0 .75rem;
-    padding: .4rem .5rem .4rem .75rem
-  }
-
-  .LoginAskBanner .LoginAskBannerLine {
-    font-size: .9rem
   }
 }
 

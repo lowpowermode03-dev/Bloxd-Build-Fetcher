@@ -1,72 +1,72 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  8578: (DD, ED, aD) => {
-    aD.d(ED, {
-      $: () => TD,
-      Ab: () => uD,
-      B: () => VD,
-      Bc: () => iD,
-      C: () => rD,
-      Cb: () => ID,
-      Dc: () => xD,
-      E: () => vE,
-      Ec: () => gD,
-      F: () => CD,
-      Fb: () => nD,
-      Gc: () => cE,
-      Ib: () => BD,
-      Ic: () => OD,
-      J: () => XD,
-      Lb: () => sD,
-      Mc: () => DE,
-      N: () => TE,
-      Oc: () => EE,
-      Pb: () => GD,
-      Q: () => jD,
-      Rb: () => ND,
-      Rc: () => oD,
-      Tc: () => LD,
-      U: () => RD,
-      Vb: () => zD,
-      Wc: () => kE,
-      Y: () => JD,
-      Yb: () => lD,
-      _b: () => hD,
-      _c: () => mD,
-      bc: () => fD,
-      bd: () => sE,
-      c: () => PD,
-      db: () => vD,
-      ec: () => YD,
-      g: () => AD,
-      gc: () => mE,
-      hb: () => cD,
-      hc: () => aE,
-      i: () => wD,
-      j: () => MD,
-      kc: () => dD,
-      lb: () => kD,
-      mc: () => UD,
-      n: () => bD,
-      o: () => WD,
-      p: () => FD,
-      pb: () => qD,
-      pc: () => ZD,
-      q: () => QD,
-      qb: () => IE,
-      sb: () => yD,
-      sc: () => pD,
-      t: () => HD,
-      vc: () => tD,
-      wb: () => SD,
-      x: () => nE,
-      yc: () => KD,
-      z: () => eD
+  8673: (UU, pU, aU) => {
+    aU.d(pU, {
+      $b: () => JU,
+      B: () => ZU,
+      Bb: () => nU,
+      Dc: () => Ep,
+      Eb: () => vU,
+      F: () => sp,
+      Fc: () => wU,
+      G: () => CU,
+      Gb: () => DU,
+      H: () => bU,
+      Ic: () => Up,
+      Jb: () => sU,
+      Kc: () => pp,
+      L: () => zU,
+      Lc: () => GU,
+      M: () => Hp,
+      Nb: () => uU,
+      Oc: () => SU,
+      Q: () => MU,
+      Qb: () => hU,
+      Qc: () => Xp,
+      Sb: () => FU,
+      Sc: () => cU,
+      Tc: () => hp,
+      U: () => LU,
+      Vb: () => RU,
+      W: () => dp,
+      Wb: () => eU,
+      X: () => VU,
+      Yb: () => tU,
+      _: () => NU,
+      ac: () => QU,
+      cb: () => YU,
+      cc: () => yU,
+      e: () => lU,
+      fc: () => cp,
+      g: () => qU,
+      gb: () => dU,
+      gc: () => ap,
+      i: () => fU,
+      jc: () => OU,
+      kb: () => HU,
+      lb: () => EU,
+      lc: () => kU,
+      m: () => WU,
+      mb: () => XU,
+      mc: () => mU,
+      oc: () => oU,
+      pb: () => BU,
+      q: () => rU,
+      qc: () => PU,
+      rc: () => IU,
+      s: () => TU,
+      tb: () => Dp,
+      uc: () => jU,
+      v: () => KU,
+      vc: () => iU,
+      xb: () => AU,
+      z: () => xU,
+      zc: () => gU
     });
-    const cD = 42,
-      mD = 33.333333333333336,
-      kD = {
+    const EU = 42,
+      cU = 33.333333333333336,
+      XU = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      TD = {
+      dU = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      vD = {
+      HU = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      nD = {
+      sU = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      sD = {
+      hU = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      ID = {
+      DU = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      uD = {
+      vU = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      yD = 22,
-      SD = {
+      AU = 22,
+      nU = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      CD = {
+      MU = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      FD = {
+      KU = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      jD = {
+      VU = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      VD = {
+      bU = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      eD = {
+      CU = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      bD = {
+      rU = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      WD = {
+      TU = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      wD = {
+      fU = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      MD = 16,
-      AD = 524288,
-      PD = 1048576,
-      ND = 8,
-      GD = 1,
-      tD = {
+      WU = 16,
+      qU = 524288,
+      lU = 1048576,
+      RU = 8,
+      FU = 1,
+      PU = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      KD = {
+      IU = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      HD = 6,
-      QD = 1,
-      rD = {
+      ZU = 6,
+      xU = 1,
+      zU = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      qD = {
+      BU = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      BD = {
+      uU = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      JD = {
+      YU = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      RD = {
+      NU = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      XD = 4,
-      oD = 4,
-      LD = 65535,
-      xD = {
+      LU = 4,
+      GU = 4,
+      SU = 65535,
+      iU = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      iD = {
+      jU = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      zD = 88,
-      fD = 0,
-      lD = 24,
-      hD = 48,
-      YD = 80,
-      UD = {
+      eU = 88,
+      QU = 0,
+      tU = 24,
+      JU = 48,
+      yU = 80,
+      kU = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      pD = {
+      oU = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      gD = {
+      gU = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      ZD = {
+      mU = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      OD = {
+      wU = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      dD = 65535,
-      DE = {
+      OU = 65535,
+      Up = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      EE = {
+      pp = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      aE = 2,
-      cE = {
+      ap = 2,
+      Ep = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      mE = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      kE = {
+      cp = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Xp = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      TE = {
+      dp = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vE = {
+      Hp = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      nE = 8,
-      sE = {
+      sp = 8,
+      hp = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,670 +688,674 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      IE = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Dp = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  44766: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => FD,
-      e: () => bD,
-      g: () => eD,
-      h: () => jD
+  44932: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => KU,
+      d: () => fU,
+      g: () => TU,
+      k: () => bU
     });
-    var cD = aD(28),
-      mD = aD(44772),
-      kD = aD(42683),
-      TD = aD(44781),
-      vD = aD(44758),
-      nD = aD(44790),
-      sD = aD(44804);
+    var EU = aU(31),
+      cU = aU(44936),
+      XU = aU(42927),
+      dU = aU(44940),
+      HU = aU(44930),
+      sU = aU(44945),
+      hU = aU(44963);
 
-    function ID(DD) {
-      var ED, aD;
-      const cD = (0, kD.e)();
-      return cD ? null === (ED = (0, mD.d)(cD.api, DD[0], DD[1], DD[2])) || void 0 === ED || null === (aD = ED.persisted) || void 0 === aD ? void 0 : aD.shared : void 0
+    function DU(UU) {
+      var pU, aU;
+      const EU = (0, XU.j)();
+      return EU ? null === (pU = (0, cU.c)(EU.api, UU[0], UU[1], UU[2])) || void 0 === pU || null === (aU = pU.persisted) || void 0 === aU ? void 0 : aU.shared : void 0
     }
 
-    function uD(DD) {
-      return `${DD[0]},${DD[1]},${DD[2]}`
+    function vU(UU) {
+      return `${UU[0]},${UU[1]},${UU[2]}`
     }
-    const yD = new Map;
-    let SD = null,
-      CD = 0;
+    const AU = new Map;
+    let nU = null,
+      MU = 0;
 
-    function FD() {
-      return CD
+    function KU() {
+      return MU
     }
 
-    function jD(DD) {
-      const ED = null !== SD && SD.key === uD(DD.pos) ? SD.type : null;
-      if (null === ED) return DD;
-      let aD = null;
-      if ("Iron" === ED) {
+    function VU(UU) {
+      var pU;
+      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DU(UU);
+      const EU = vU(UU),
+        cU = AU.get(EU);
+      return cU ? cU.lastOpened < (null !== (pU = null === aU || void 0 === aU ? void 0 : aU.passkeyLastUpdated) && void 0 !== pU ? pU : 0) ? (AU.delete(EU), null) : [...cU.pH] : null
+    }
+
+    function bU(UU) {
+      const pU = null !== nU && nU.key === vU(UU.pos) ? nU.type : null;
+      if (null === pU) return UU;
+      let aU = null;
+      if ("Iron" === pU) {
         const {
-          cachedPasskey: ED,
-          ...cD
-        } = VD(DD.pos);
-        aD = {
-          Rv: null !== ED && void 0 !== ED ? ED : [0, 0, 0, 0],
-          ...cD
+          cachedPasskey: pU,
+          ...EU
+        } = CU(UU.pos);
+        aU = {
+          pH: null !== pU && void 0 !== pU ? pU : [0, 0, 0, 0],
+          ...EU
         }
       }
       return {
-        ...DD,
-        type: ED,
-        ironChest: aD
+        ...UU,
+        type: pU,
+        ironChest: aU
       }
     }
 
-    function VD(DD) {
-      const ED = ID(DD),
-        aD = null === ED || void 0 === ED ? void 0 : ED.ownerDbId,
-        cD = function(DD) {
-          var ED;
-          let aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ID(DD);
-          const cD = uD(DD),
-            mD = yD.get(cD);
-          return mD ? mD.lastOpened < (null !== (ED = null === aD || void 0 === aD ? void 0 : aD.passkeyLastUpdated) && void 0 !== ED ? ED : 0) ? (yD.delete(cD), null) : [...mD.Rv] : null
-        }(DD, ED);
-      return void 0 === aD ? {
-        cachedPasskey: cD
+    function CU(UU) {
+      const pU = DU(UU),
+        aU = null === pU || void 0 === pU ? void 0 : pU.ownerDbId,
+        EU = VU(UU, pU);
+      return void 0 === aU ? {
+        cachedPasskey: EU
       } : {
-        ownerDbId: aD,
-        cachedPasskey: cD
+        ownerDbId: aU,
+        cachedPasskey: EU
       }
-    }(0, sD.j)(TD.b, (DD => {
-      const ED = (0, nD.f)(TD.b, DD);
-      if (!(0, nD.d)(ED) || ED.wa) return;
-      if (CD++, !ED.ja || null === ED.ba) return void(SD = null);
-      const aD = uD(ED.ba);
-      SD = {
-        key: aD,
-        type: ED.ea
-      }, null !== ED.Wa && yD.set(aD, {
-        Rv: [...ED.Wa],
+    }
+
+    function rU(UU) {
+      return {
+        pos: UU,
+        ...CU(UU)
+      }
+    }(0, hU.p)(dU.b, (UU => {
+      const pU = (0, sU.f)(dU.b, UU);
+      if (!(0, sU.e)(pU) || pU.Vd) return;
+      if (MU++, !pU.vd || null === pU.Md) return void(nU = null);
+      const aU = vU(pU.Md);
+      nU = {
+        key: aU,
+        type: pU.nd
+      }, null !== pU.Kd && AU.set(aU, {
+        pH: [...pU.Kd],
         lastOpened: Date.now()
       })
-    })), (0, sD.e)((() => {
-      yD.clear(), SD = null, CD++
-    })), (0, sD.f)((() => {
-      cD.l.Ou("gameConnectionResumed"), null !== SD && (SD = null, CD++, cD.l.Ou("chestToggleFromServer", !1, !0))
+    })), (0, hU.i)((() => {
+      AU.clear(), nU = null, MU++
+    })), (0, hU.l)((() => {
+      EU.n.Ov("gameConnectionResumed"), null !== nU && (nU = null, MU++, EU.n.Ov("chestToggleFromServer", !1, !0))
     }));
-    const eD = {
+    const TU = {
         boardEditRequested: {
-          watch: DD => (0, cD.m)("EditBoard", (ED => {
+          watch: UU => (0, EU.o)("EditBoard", (pU => {
             let {
-              pos: aD
-            } = ED;
-            if (null === aD) return void DD(null);
-            const cD = (0, kD.e)(),
-              mD = (0, kD.r)();
-            cD && mD && DD(mD.readBoardToEdit(cD.api, cD.chunks, aD))
+              pos: aU
+            } = pU;
+            if (null === aU) return void UU(null);
+            const EU = (0, XU.j)(),
+              cU = (0, XU.x)();
+            EU && cU && UU(cU.readBoardToEdit(EU.api, EU.chunks, aU))
           }))
         },
         ironChestOpenRequested: {
-          watch: DD => (0, cD.m)("OpenIronChest", (ED => {
+          watch: UU => (0, EU.o)("OpenIronChest", (pU => {
             let {
-              pos: aD
-            } = ED;
-            DD(function(DD) {
-              return {
-                pos: DD,
-                ...VD(DD)
-              }
-            }(aD))
+              pos: aU
+            } = pU;
+            UU(rU(aU))
           }))
         }
       },
-      bD = {
-        writeOnBoard(DD) {
-          var ED;
+      fU = {
+        writeOnBoard(UU) {
+          var pU;
           let {
-            pos: aD,
-            text: cD,
-            RT: mD,
-            textSize: TD
-          } = DD;
-          null === (ED = (0, kD.e)()) || void 0 === ED || ED.send(vD.b.UpdateBoard, (0, vD.Z)({
-            qT: aD,
-            JT: cD,
-            RT: mD,
-            XT: TD
+            pos: aU,
+            text: EU,
+            Mh: cU,
+            textSize: dU
+          } = UU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateBoard, (0, HU.gb)({
+            Ah: aU,
+            nh: EU,
+            Mh: cU,
+            Kh: dU
           }))
         },
-        writeBook(DD) {
-          var ED;
+        writeBook(UU) {
+          var pU;
           let {
-            pages: aD,
-            title: cD,
-            published: mD
-          } = DD;
-          null === (ED = (0, kD.e)()) || void 0 === ED || ED.send(vD.b.UpdateBook, (0, vD.$)({
-            iu: aD,
-            zu: cD,
-            fu: mD
+            pages: aU,
+            title: EU,
+            published: cU
+          } = UU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateBook, (0, HU.hb)({
+            hH: aU,
+            DH: EU,
+            vH: cU
           }))
         },
-        writeNameTag(DD) {
-          var ED;
-          null === (ED = (0, kD.e)()) || void 0 === ED || ED.send(vD.b.UpdateNameTag, DD)
+        writeNameTag(UU) {
+          var pU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateNameTag, UU)
         },
-        setCustomLobbyBlock(DD) {
+        setCustomLobbyBlock(UU) {
           let {
-            pos: ED,
-            blockName: aD
-          } = DD;
-          const cD = (0, kD.r)(),
-            mD = (0, kD.e)();
-          cD && mD && mD.send(vD.b.SetCustomLobbyBlock, (0, vD.P)({
-            Ln: cD.blockIdOf(aD),
-            Xn: ED
+            pos: pU,
+            blockName: aU
+          } = UU;
+          const EU = (0, XU.x)(),
+            cU = (0, XU.j)();
+          EU && cU && cU.send(HU.c.SetCustomLobbyBlock, (0, HU.X)({
+            fH: EU.blockIdOf(aU),
+            TH: pU
           }))
         }
       }
   },
-  44811: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => uD,
-      g: () => TD,
-      k: () => ID
+  44976: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU,
+      e: () => dU,
+      h: () => DU
     });
-    var cD = aD(44745),
-      mD = aD(8559),
-      kD = aD(42683);
+    var EU = aU(44920),
+      cU = aU(8660),
+      XU = aU(42927);
 
-    function TD() {
-      var DD;
-      const ED = null === (DD = (0, kD.e)()) || void 0 === DD ? void 0 : DD.api.localId;
-      return void 0 === ED || ED === cD.Oc ? null : String(ED)
+    function dU() {
+      var UU;
+      const pU = null === (UU = (0, XU.j)()) || void 0 === UU ? void 0 : UU.api.localId;
+      return void 0 === pU || pU === EU.id ? null : String(pU)
     }
-    const vD = new Set;
-    let nD = null;
+    const HU = new Set;
+    let sU = null;
 
-    function sD() {
-      const DD = (0, kD.e)();
-      if (null === DD) return;
-      let ED = null;
-      for (const cD of vD) try {
-        cD.follow(DD)
-      } catch (aD) {
-        ED ??= {
-          error: aD
+    function hU() {
+      const UU = (0, XU.j)();
+      if (null === UU) return;
+      let pU = null;
+      for (const EU of HU) try {
+        EU.follow(UU)
+      } catch (aU) {
+        pU ??= {
+          error: aU
         }
       }
-      if (null !== ED) throw ED.error
+      if (null !== pU) throw pU.error
     }
 
-    function ID(DD) {
-      let ED = null,
-        aD = null,
-        cD = !1;
-      const TD = {
-        follow(mD) {
-          if (cD || mD === ED) return;
-          const kD = aD;
-          if (ED = mD, aD = null, null === kD || void 0 === kD || kD(), cD) return;
-          const TD = DD(mD);
-          cD ? TD() : aD = TD
+    function DU(UU) {
+      let pU = null,
+        aU = null,
+        EU = !1;
+      const dU = {
+        follow(cU) {
+          if (EU || cU === pU) return;
+          const XU = aU;
+          if (pU = cU, aU = null, null === XU || void 0 === XU || XU(), EU) return;
+          const dU = UU(cU);
+          EU ? dU() : aU = dU
         }
       };
-      vD.add(TD), nD ??= (0, mD.w)(sD);
-      const ID = () => {
-          var DD;
-          (cD = !0, vD.delete(TD), 0 === vD.size) && (null === (DD = nD) || void 0 === DD || DD(), nD = null);
-          const mD = aD;
-          ED = null, aD = null, null === mD || void 0 === mD || mD()
+      HU.add(dU), sU ??= (0, cU.A)(hU);
+      const DU = () => {
+          var UU;
+          (EU = !0, HU.delete(dU), 0 === HU.size) && (null === (UU = sU) || void 0 === UU || UU(), sU = null);
+          const cU = aU;
+          pU = null, aU = null, null === cU || void 0 === cU || cU()
         },
-        uD = (0, kD.e)();
-      if (null !== uD) try {
-        TD.follow(uD)
-      } catch (yD) {
-        throw ID(), yD
+        vU = (0, XU.j)();
+      if (null !== vU) try {
+        dU.follow(vU)
+      } catch (AU) {
+        throw DU(), AU
       }
-      return ID
+      return DU
     }
 
-    function uD(DD, ED, aD) {
+    function vU(UU, pU, aU) {
       return {
         current: () => {
-          const aD = (0, kD.e)();
-          return null === aD ? ED : DD(aD)()
+          const aU = (0, XU.j)();
+          return null === aU ? pU : UU(aU)()
         },
-        watch: ED => ID((cD => {
-          const mD = DD(cD);
-          let kD = mD();
-          return ED(kD), aD((() => {
-            const DD = mD();
-            DD !== kD && (kD = DD, ED(DD))
+        watch: pU => DU((EU => {
+          const cU = UU(EU);
+          let XU = cU();
+          return pU(XU), aU((() => {
+            const UU = cU();
+            UU !== XU && (XU = UU, pU(UU))
           }))
         }))
       }
     }
   },
-  44806: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => sD
+  44967: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU
     });
-    var cD = aD(42683),
-      mD = aD(44811),
-      kD = aD(44817);
+    var EU = aU(42927),
+      cU = aU(44976),
+      XU = aU(44984);
 
-    function TD() {
-      var DD, ED;
-      return null !== (DD = null === (ED = (0, cD.e)()) || void 0 === ED ? void 0 : ED.itemBridgeSources) && void 0 !== DD ? DD : kD.b
+    function dU() {
+      var UU, pU;
+      return null !== (UU = null === (pU = (0, EU.j)()) || void 0 === pU ? void 0 : pU.itemBridgeSources) && void 0 !== UU ? UU : XU.e
     }
 
-    function vD(DD) {
+    function HU(UU) {
       return {
-        current: () => TD().states[DD].current(),
-        watch: ED => (0, mD.k)((aD => {
-          const cD = aD.itemBridgeSources.states[DD];
-          return ED(cD.current()), cD.watch(ED)
+        current: () => dU().states[UU].current(),
+        watch: pU => (0, cU.h)((aU => {
+          const EU = aU.itemBridgeSources.states[UU];
+          return pU(EU.current()), EU.watch(pU)
         }))
       }
     }
 
-    function nD(DD) {
+    function sU(UU) {
       return {
-        watch: ED => (0, mD.k)((aD => aD.itemBridgeSources.events[DD].watch(ED)))
+        watch: pU => (0, cU.h)((aU => aU.itemBridgeSources.events[UU].watch(pU)))
       }
     }
-    const sD = {
+    const hU = {
       states: {
-        inventory: vD("inventory"),
-        hotbar: vD("hotbar"),
-        crafting: vD("crafting"),
-        heldItemAim: vD("heldItemAim")
+        inventory: HU("inventory"),
+        hotbar: HU("hotbar"),
+        crafting: HU("crafting"),
+        heldItemAim: HU("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: nD("hotbarSlotRequested"),
-        hotbarScrolled: nD("hotbarScrolled"),
-        numberKeyPressed: nD("numberKeyPressed"),
-        inventoryDropRequested: nD("inventoryDropRequested"),
-        chestToggled: nD("chestToggled"),
-        chestRefreshed: nD("chestRefreshed"),
-        inventorySynced: nD("inventorySynced"),
-        enchantingTableOpened: nD("enchantingTableOpened")
+        hotbarSlotRequested: sU("hotbarSlotRequested"),
+        hotbarScrolled: sU("hotbarScrolled"),
+        numberKeyPressed: sU("numberKeyPressed"),
+        inventoryDropRequested: sU("inventoryDropRequested"),
+        chestToggled: sU("chestToggled"),
+        chestRefreshed: sU("chestRefreshed"),
+        inventorySynced: sU("inventorySynced"),
+        enchantingTableOpened: sU("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: DD => TD().commands.selectHotbarSlot(DD),
-        removeInventoryItem: DD => TD().commands.removeInventoryItem(DD),
-        swapInventorySlots: DD => TD().commands.swapInventorySlots(DD),
-        moveInventoryItem: DD => TD().commands.moveInventoryItem(DD),
-        quickMoveInventoryItem: DD => TD().commands.quickMoveInventoryItem(DD),
-        closeChest: DD => TD().commands.closeChest(DD),
-        focusCrafting: DD => TD().commands.focusCrafting(DD),
-        craftRecipe: DD => TD().commands.craftRecipe(DD),
-        salvageItem: DD => TD().commands.salvageItem(DD),
-        enchantItem: DD => TD().commands.enchantItem(DD)
+        selectHotbarSlot: UU => dU().commands.selectHotbarSlot(UU),
+        removeInventoryItem: UU => dU().commands.removeInventoryItem(UU),
+        swapInventorySlots: UU => dU().commands.swapInventorySlots(UU),
+        moveInventoryItem: UU => dU().commands.moveInventoryItem(UU),
+        quickMoveInventoryItem: UU => dU().commands.quickMoveInventoryItem(UU),
+        closeChest: UU => dU().commands.closeChest(UU),
+        focusCrafting: UU => dU().commands.focusCrafting(UU),
+        craftRecipe: UU => dU().commands.craftRecipe(UU),
+        salvageItem: UU => dU().commands.salvageItem(UU),
+        enchantItem: UU => dU().commands.enchantItem(UU)
       },
       queries: {
-        enchantingOffer: DD => TD().queries.enchantingOffer(DD)
+        enchantingOffer: UU => dU().queries.enchantingOffer(UU)
       }
     }
   },
-  44750: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => ND,
-      f: () => PD,
-      h: () => GD,
-      k: () => AD,
-      m: () => wD
+  44928: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => RU,
+      d: () => lU,
+      h: () => FU,
+      i: () => qU,
+      l: () => fU
     });
-    var cD = aD(44833),
-      mD = aD(715),
-      kD = aD(2797),
-      TD = aD(2808),
-      vD = aD(6974),
-      nD = aD(43220),
-      sD = aD(1815),
-      ID = aD(42683),
-      uD = aD(8351),
-      yD = aD(4936),
-      SD = aD(44758),
-      CD = aD(44766),
-      FD = aD(44806);
-    let jD = null;
+    var EU = aU(44992),
+      cU = aU(768),
+      XU = aU(2791),
+      dU = aU(2801),
+      HU = aU(7096),
+      sU = aU(43478),
+      hU = aU(1846),
+      DU = aU(42927),
+      vU = aU(8477),
+      AU = aU(5061),
+      nU = aU(44930),
+      MU = aU(44932),
+      KU = aU(44967);
+    let VU = null;
 
-    function VD(DD) {
-      const ED = new Map,
-        aD = aD => {
-          if ("string" !== typeof aD) return;
-          let cD = ED.get(aD);
-          return void 0 === cD && (cD = DD(aD), void 0 !== cD && ED.set(aD, cD)), cD
+    function bU(UU) {
+      const pU = new Map,
+        aU = aU => {
+          if ("string" !== typeof aU) return;
+          let EU = pU.get(aU);
+          return void 0 === EU && (EU = UU(aU), void 0 !== EU && pU.set(aU, EU)), EU
         };
       return new Proxy({}, {
-        get: (DD, ED) => aD(ED),
-        has: (DD, ED) => void 0 !== aD(ED)
+        get: (UU, pU) => aU(pU),
+        has: (UU, pU) => void 0 !== aU(pU)
       })
     }
 
-    function eD(DD) {
-      const ED = (0, vD.d)(DD);
-      return void 0 !== ED && (0, vD.e)(ED) === DD
+    function CU(UU) {
+      const pU = (0, HU.e)(UU);
+      return void 0 !== pU && (0, HU.h)(pU) === UU
     }
 
-    function bD(DD) {
-      var ED;
-      const aD = null === (ED = (0, ID.e)()) || void 0 === ED ? void 0 : ED.tables;
-      if (void 0 === aD || !eD(DD)) return;
-      const cD = {
-          displayName: aD.getDisplayName(DD)
+    function rU(UU) {
+      var pU;
+      const aU = null === (pU = (0, DU.j)()) || void 0 === pU ? void 0 : pU.tables;
+      if (void 0 === aU || !CU(UU)) return;
+      const EU = {
+          displayName: aU.getDisplayName(UU)
         },
-        mD = aD.getItemStat(DD, "description");
-      void 0 !== mD && null !== mD && (cD.description = mD);
+        cU = aU.getItemStat(UU, "description");
+      void 0 !== cU && null !== cU && (EU.description = cU);
       const {
-        rootName: kD
-      } = aD.getMetaInfo(DD);
-      kD !== DD && (cD.rootName = kD);
-      const TD = aD.getItemStat(DD, "armourReduction");
-      return void 0 !== TD && null !== TD && (cD.armourReduction = TD), cD
-    }(0, ID.s)((DD => {
-      jD = DD
+        rootName: XU
+      } = aU.getMetaInfo(UU);
+      XU !== UU && (EU.rootName = XU);
+      const dU = aU.getItemStat(UU, "armourReduction");
+      return void 0 !== dU && null !== dU && (EU.armourReduction = dU), EU
+    }(0, DU.z)((UU => {
+      VU = UU
     }));
-    const WD = (0, TD.d)("DisplayName", "Description");
+    const TU = (0, dU.f)("DisplayName", "Description");
 
-    function wD() {
-      return Boolean(kD.e.get("useInventory") && kD.e.get("useFullInventory"))
+    function fU() {
+      return Boolean(XU.e.get("useInventory") && XU.e.get("useFullInventory"))
     }
-    let MD = null;
-    const AD = {
+    let WU = null;
+    const qU = {
         inventory: function() {
-          const DD = FD.b.states.inventory;
-          let ED = null;
-          const aD = DD => {
-            var aD;
-            return null === DD.chest ? DD : ((null === (aD = ED) || void 0 === aD ? void 0 : aD.from) === DD && ED.chestVersion === (0, CD.d)() || (ED = {
-              from: DD,
-              chestVersion: (0, CD.d)(),
+          const UU = KU.e.states.inventory;
+          let pU = null;
+          const aU = UU => {
+            var aU;
+            return null === UU.chest ? UU : ((null === (aU = pU) || void 0 === aU ? void 0 : aU.from) === UU && pU.chestVersion === (0, MU.c)() || (pU = {
+              from: UU,
+              chestVersion: (0, MU.c)(),
               view: {
-                ...DD,
-                chest: (0, CD.h)(DD.chest)
+                ...UU,
+                chest: (0, MU.k)(UU.chest)
               }
-            }), ED.view)
+            }), pU.view)
           };
           return {
-            current: () => aD(DD.current()),
-            watch: ED => DD.watch((DD => {
-              ED(aD(DD))
+            current: () => aU(UU.current()),
+            watch: pU => UU.watch((UU => {
+              pU(aU(UU))
             }))
           }
         }(),
-        crafting: FD.b.states.crafting,
+        crafting: KU.e.states.crafting,
         stationItems: {
           current() {
-            var DD;
-            return (null === (DD = MD) || void 0 === DD ? void 0 : DD.namesVersion) !== (0, vD.i)() && (MD = {
-              namesVersion: (0, vD.i)(),
+            var UU;
+            return (null === (UU = WU) || void 0 === UU ? void 0 : UU.namesVersion) !== (0, HU.k)() && (WU = {
+              namesVersion: (0, HU.k)(),
               items: {
-                enchantable: VD((DD => {
-                  const ED = (0, vD.d)(DD);
-                  return void 0 !== ED && null !== jD && jD.enchantmentPerksOf(ED).length > 0 || void 0
+                enchantable: bU((UU => {
+                  const pU = (0, HU.e)(UU);
+                  return void 0 !== pU && null !== VU && VU.enchantmentPerksOf(pU).length > 0 || void 0
                 })),
-                salvageable: VD((DD => !(!eD(DD) || null === (0, nD.b)(DD)) || void 0))
+                salvageable: bU((UU => !(!CU(UU) || null === (0, sU.b)(UU)) || void 0))
               }
-            }), MD.items
+            }), WU.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let DD = null;
-          const ED = () => {
-            var ED;
-            return (null === (ED = DD) || void 0 === ED ? void 0 : ED.namesVersion) !== (0, vD.i)() && (DD = {
-              namesVersion: (0, vD.i)(),
-              infos: VD(bD)
-            }), DD.infos
+          let UU = null;
+          const pU = () => {
+            var pU;
+            return (null === (pU = UU) || void 0 === pU ? void 0 : pU.namesVersion) !== (0, HU.k)() && (UU = {
+              namesVersion: (0, HU.k)(),
+              infos: bU(rU)
+            }), UU.infos
           };
           return {
-            current: ED,
-            watch: aD => (0, TD.p)((cD => {
-              cD.some(WD) && (DD = null, aD(ED()))
+            current: pU,
+            watch: aU => (0, dU.r)((EU => {
+              EU.some(TU) && (UU = null, aU(pU()))
             }))
           }
         }(),
-        creativeVisibility: (0, TD.j)((function() {
-          const DD = {};
-          for (const mD of null !== (ED = null === (aD = jD) || void 0 === aD ? void 0 : aD.creativeItemIds()) && void 0 !== ED ? ED : []) {
-            var ED, aD, TD, nD;
-            const sD = (0, vD.e)(mD);
-            if (void 0 === sD) continue;
-            const ID = null !== (TD = kD.e.get((0, cD.f)(sD, "showInCreativeInven"))) && void 0 !== TD ? TD : null === (nD = jD) || void 0 === nD ? void 0 : nD.showInCreativeInvenOf(mD);
-            "boolean" === typeof ID && (DD[sD] = ID)
+        creativeVisibility: (0, dU.m)((function() {
+          const UU = {};
+          for (const cU of null !== (pU = null === (aU = VU) || void 0 === aU ? void 0 : aU.creativeItemIds()) && void 0 !== pU ? pU : []) {
+            var pU, aU, dU, sU;
+            const hU = (0, HU.h)(cU);
+            if (void 0 === hU) continue;
+            const DU = null !== (dU = XU.e.get((0, EU.d)(hU, "showInCreativeInven"))) && void 0 !== dU ? dU : null === (sU = VU) || void 0 === sU ? void 0 : sU.showInCreativeInvenOf(cU);
+            "boolean" === typeof DU && (UU[hU] = DU)
           }
           return {
-            publicLobby: (0, mD.y)((0, sD.e)().lobbyName),
-            shownInGame: DD
+            publicLobby: (0, cU.y)((0, hU.b)().lobbyName),
+            shownInGame: UU
           }
-        }), ["connectedGameChanged"], (0, TD.d)("ShowInCreativeInven")),
-        fullInventory: (0, TD.j)(wD, [], (0, TD.f)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, dU.f)("ShowInCreativeInven")),
+        fullInventory: (0, dU.m)(fU, [], (0, dU.j)("useInventory", "useFullInventory"))
       },
-      PD = {
-        inventoryDropRequested: FD.b.events.inventoryDropRequested,
-        chestToggled: FD.b.events.chestToggled,
-        chestRefreshed: FD.b.events.chestRefreshed,
-        inventorySynced: FD.b.events.inventorySynced,
-        enchantingTableOpened: FD.b.events.enchantingTableOpened
+      lU = {
+        inventoryDropRequested: KU.e.events.inventoryDropRequested,
+        chestToggled: KU.e.events.chestToggled,
+        chestRefreshed: KU.e.events.chestRefreshed,
+        inventorySynced: KU.e.events.inventorySynced,
+        enchantingTableOpened: KU.e.events.enchantingTableOpened
       },
-      ND = {
-        removeInventoryItem: FD.b.commands.removeInventoryItem,
-        swapInventorySlots: FD.b.commands.swapInventorySlots,
-        moveInventoryItem: FD.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: FD.b.commands.quickMoveInventoryItem,
-        closeChest: FD.b.commands.closeChest,
-        setInventoryOpen(DD) {
-          (0, uD.l)(yD.x.InventoryOpen, DD ? yD.x.InventoryOpen : 0)
+      RU = {
+        removeInventoryItem: KU.e.commands.removeInventoryItem,
+        swapInventorySlots: KU.e.commands.swapInventorySlots,
+        moveInventoryItem: KU.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: KU.e.commands.quickMoveInventoryItem,
+        closeChest: KU.e.commands.closeChest,
+        setInventoryOpen(UU) {
+          (0, vU.i)(AU.s.InventoryOpen, UU ? AU.s.InventoryOpen : 0)
         },
-        focusCrafting: FD.b.commands.focusCrafting,
-        craftRecipe: FD.b.commands.craftRecipe,
-        salvageItem: FD.b.commands.salvageItem,
-        enchantItem: FD.b.commands.enchantItem,
-        changeIronChestPasskey(DD) {
-          var ED;
+        focusCrafting: KU.e.commands.focusCrafting,
+        craftRecipe: KU.e.commands.craftRecipe,
+        salvageItem: KU.e.commands.salvageItem,
+        enchantItem: KU.e.commands.enchantItem,
+        changeIronChestPasskey(UU) {
+          var pU;
           let {
-            pos: aD,
-            Rv: cD
-          } = DD;
-          null === (ED = (0, ID.e)()) || void 0 === ED || ED.send(SD.b.ChangeIronChestPasskey, (0, SD.h)({
-            ba: aD,
-            Rv: cD
+            pos: aU,
+            pH: EU
+          } = UU;
+          null === (pU = (0, DU.j)()) || void 0 === pU || pU.send(nU.c.ChangeIronChestPasskey, (0, nU.n)({
+            Md: aU,
+            pH: EU
           }))
         },
-        openIronChest(DD) {
-          var ED;
+        openIronChest(UU) {
+          var pU;
           let {
-            pos: aD,
-            Rv: cD
-          } = DD;
-          null === (ED = (0, ID.e)()) || void 0 === ED || ED.send(SD.b.OpenIronChest, (0, SD.E)({
-            ba: aD,
-            Rv: cD
+            pos: aU,
+            pH: EU
+          } = UU;
+          null === (pU = (0, DU.j)()) || void 0 === pU || pU.send(nU.c.OpenIronChest, (0, nU.O)({
+            Md: aU,
+            pH: EU
           }))
         }
       },
-      GD = {
-        enchantingOffer: FD.b.queries.enchantingOffer
+      FU = {
+        enchantingOffer: KU.e.queries.enchantingOffer
       }
   },
-  44772: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => sD,
-      f: () => nD,
-      i: () => vD
+  44936: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU,
+      e: () => sU,
+      i: () => HU
     });
-    var cD = aD(1574),
-      mD = aD(44745);
-    const kD = new TextDecoder,
-      TD = new TextEncoder;
+    var EU = aU(1641),
+      cU = aU(44920);
+    const XU = new TextDecoder,
+      dU = new TextEncoder;
 
-    function vD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const TD = DD.queries.entityName(ED);
-      if (TD === mD.yc) return;
-      const vD = DD.memoryData(DD.scratch(), 4 + TD, 4, "entity_name's answer");
-      if (!vD) return;
-      const nD = vD.getUint32(0, !0),
-        sD = kD.decode(new Uint8Array(vD.buffer, vD.byteOffset + 4, TD));
-      return (0, cD.e)(sD, aD, nD === mD.Md ? null : nD)
+    function HU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const dU = UU.queries.entityName(pU);
+      if (dU === cU.Tc) return;
+      const HU = UU.memoryData(UU.scratch(), 4 + dU, 4, "entity_name's answer");
+      if (!HU) return;
+      const sU = HU.getUint32(0, !0),
+        hU = XU.decode(new Uint8Array(HU.buffer, HU.byteOffset + 4, dU));
+      return (0, EU.b)(hU, aU, sU === cU.ke ? null : sU)
     }
 
-    function nD(DD, ED, aD) {
-      const cD = TD.encode(aD);
-      if (cD.length > mD.ub) return !1;
-      const kD = DD.memoryView(Uint8Array, DD.scratch(), cD.length, "has_effect's name");
-      return !!kD && (kD.set(cD), 1 === DD.queries.hasEffect(ED, cD.length))
+    function sU(UU, pU, aU) {
+      const EU = dU.encode(aU);
+      if (EU.length > cU.Cb) return !1;
+      const XU = UU.memoryView(Uint8Array, UU.scratch(), EU.length, "has_effect's name");
+      return !!XU && (XU.set(EU), 1 === UU.queries.hasEffect(pU, EU.length))
     }
 
-    function sD(DD, ED, aD, cD) {
-      const TD = DD.queries.blockData(ED, aD, cD);
-      if (TD === mD.yc) return;
-      const vD = DD.memoryView(Uint8Array, DD.scratch(), TD, "block_data's answer");
-      return vD ? JSON.parse(kD.decode(vD)) : void 0
+    function hU(UU, pU, aU, EU) {
+      const dU = UU.queries.blockData(pU, aU, EU);
+      if (dU === cU.Tc) return;
+      const HU = UU.memoryView(Uint8Array, UU.scratch(), dU, "block_data's answer");
+      return HU ? JSON.parse(XU.decode(HU)) : void 0
     }
   },
-  42634: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => cD,
-      h: () => ID,
-      k: () => TD,
-      o: () => mD,
-      p: () => vD,
-      q: () => sD
+  42873: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => EU,
+      g: () => DU,
+      h: () => dU,
+      l: () => cU,
+      m: () => HU,
+      o: () => hU
     });
-    class cD extends Error {
+    class EU extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function mD(DD) {
-      return DD instanceof RangeError && /call stack/i.test(DD.message) || DD instanceof Error && "InternalError" === DD.name && /recursion/i.test(DD.message)
+    function cU(UU) {
+      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
     }
-    const kD = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const XU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function TD(DD) {
-      var ED;
-      return DD instanceof WebAssembly.RuntimeError || DD instanceof cD || mD(DD) && kD.test(null !== (ED = DD.stack) && void 0 !== ED ? ED : "")
-    }
-
-    function vD(DD, ED) {
-      if (TD(DD)) throw DD;
-      console.error(ED, DD)
+    function dU(UU) {
+      var pU;
+      return UU instanceof WebAssembly.RuntimeError || UU instanceof EU || cU(UU) && XU.test(null !== (pU = UU.stack) && void 0 !== pU ? pU : "")
     }
 
-    function nD(DD, ED, aD, mD, kD) {
-      if (ED % mD !== 0 || ED + aD > DD.byteLength) throw new cD(`${kD}: ${aD} bytes at ${ED}, ${mD}-aligned, outside ${DD.byteLength} bytes of memory`)
+    function HU(UU, pU) {
+      if (dU(UU)) throw UU;
+      console.error(pU, UU)
     }
 
-    function sD(DD, ED, aD, cD, mD) {
-      return 0 === aD ? null : (nD(ED, aD, cD * DD.BYTES_PER_ELEMENT, DD.BYTES_PER_ELEMENT, mD), new DD(ED, aD, cD))
+    function sU(UU, pU, aU, cU, XU) {
+      if (pU % cU !== 0 || pU + aU > UU.byteLength) throw new EU(`${XU}: ${aU} bytes at ${pU}, ${cU}-aligned, outside ${UU.byteLength} bytes of memory`)
     }
 
-    function ID(DD, ED, aD, cD, mD) {
-      return 0 === ED ? null : (nD(DD, ED, aD, cD, mD), new DataView(DD, ED, aD))
+    function hU(UU, pU, aU, EU, cU) {
+      return 0 === aU ? null : (sU(pU, aU, EU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, cU), new UU(pU, aU, EU))
+    }
+
+    function DU(UU, pU, aU, EU, cU) {
+      return 0 === pU ? null : (sU(UU, pU, aU, EU, cU), new DataView(UU, pU, aU))
     }
   },
-  42683: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => cD,
-      d: () => VD,
-      e: () => FD,
-      g: () => jD,
-      k: () => yD,
-      n: () => SD,
-      r: () => ID,
-      s: () => uD,
-      v: () => CD
+  42927: (UU, pU, aU) => {
+    aU.d(pU, {
+      D: () => MU,
+      d: () => EU,
+      f: () => bU,
+      j: () => KU,
+      m: () => VU,
+      q: () => AU,
+      t: () => nU,
+      x: () => DU,
+      z: () => vU
     });
-    class cD extends Error {
-      constructor(DD) {
-        super(`the join's code did not load: ${DD instanceof Error?DD.message:String(DD)}`, {
-          cause: DD
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === DD || void 0 === DD ? void 0 : DD.request
+    class EU extends Error {
+      constructor(UU) {
+        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
+          cause: UU
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
       }
     }
-    let mD = null,
-      kD = null,
-      TD = null;
-    const vD = [];
-    let nD = null;
+    let cU = null,
+      XU = null,
+      dU = null;
+    const HU = [];
+    let sU = null;
 
-    function sD(DD, ED) {
+    function hU(UU, pU) {
       try {
-        DD(ED)
-      } catch (aD) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", aD)
+        UU(pU)
+      } catch (aU) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", aU)
       }
     }
 
-    function ID() {
-      return nD
+    function DU() {
+      return sU
     }
 
-    function uD(DD) {
-      null === nD ? vD.push(DD) : sD(DD, nD)
+    function vU(UU) {
+      null === sU ? HU.push(UU) : hU(UU, sU)
     }
 
-    function yD(DD) {
-      return mD ??= Promise.all([aD.e(103), aD.e(102), aD.e(140), aD.e(228), aD.e(107), aD.e(267), aD.e(310), aD.e(167), aD.e(293), aD.e(137), aD.e(314), aD.e(349), aD.e(350), aD.e(112), aD.e(114), aD.e(292), aD.e(171), aD.e(271), aD.e(60), aD.e(128), aD.e(351), aD.e(337), aD.e(324), aD.e(309), aD.e(82)]).then((() => aD(46152))).then((ED => {
-        ED.loadAudio(DD), nD = ED;
-        for (const DD of vD.splice(0)) sD(DD, ED);
-        return ED
-      })).catch((DD => {
-        throw mD = null, DD
-      })), mD
+    function AU(UU) {
+      return cU ??= Promise.all([aU.e(103), aU.e(102), aU.e(140), aU.e(230), aU.e(107), aU.e(268), aU.e(311), aU.e(166), aU.e(294), aU.e(137), aU.e(315), aU.e(293), aU.e(351), aU.e(352), aU.e(113), aU.e(114), aU.e(170), aU.e(272), aU.e(60), aU.e(128), aU.e(353), aU.e(339), aU.e(325), aU.e(310), aU.e(193), aU.e(82)]).then((() => aU(46344))).then((pU => {
+        pU.loadAudio(UU), sU = pU;
+        for (const UU of HU.splice(0)) hU(UU, pU);
+        return pU
+      })).catch((UU => {
+        throw cU = null, UU
+      })), cU
     }
-    async function SD(DD, ED) {
+    async function nU(UU, pU) {
       try {
-        const aD = await yD(DD);
-        await aD.loadClientGame(ED)
-      } catch (aD) {
-        throw new cD(aD)
+        const aU = await AU(UU);
+        await aU.loadClientGame(pU)
+      } catch (aU) {
+        throw new EU(aU)
       }
     }
 
-    function CD(DD, ED) {
-      kD = {
-        running: DD,
-        shell: ED
+    function MU(UU, pU) {
+      XU = {
+        running: UU,
+        shell: pU
       }
     }
 
-    function FD() {
-      return TD
+    function KU() {
+      return dU
     }
-    async function jD(DD) {
-      const ED = kD;
-      if ((null === ED || void 0 === ED ? void 0 : ED.running) !== DD) throw new Error("the core's session has ended");
-      const aD = await yD(ED.shell.audio).catch((DD => {
-        throw new cD(DD)
+    async function VU(UU) {
+      const pU = XU;
+      if ((null === pU || void 0 === pU ? void 0 : pU.running) !== UU) throw new Error("the core's session has ended");
+      const aU = await AU(pU.shell.audio).catch((UU => {
+        throw new EU(UU)
       }));
-      if (null !== TD) return TD;
-      if (kD !== ED || DD.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (TD = aD.startGameHost(DD, ED.shell), null === TD) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return TD
+      if (null !== dU) return dU;
+      if (XU !== pU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (dU = aU.startGameHost(UU, pU.shell), null === dU) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return dU
     }
 
-    function VD() {
-      null !== TD && (null !== nD ? nD.endGameHost(TD) : TD.closeGame()), TD = null, kD = null
+    function bU() {
+      null !== dU && (null !== sU ? sU.endGameHost(dU) : dU.closeGame()), dU = null, XU = null
     }
   },
-  44833: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD,
-      f: () => vD
+  44992: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => HU
     });
-    var cD = aD(148),
-      mD = aD(10592);
-    const kD = new Set(mD.i),
-      TD = new Map;
+    var EU = aU(153),
+      cU = aU(10695);
+    const XU = new Set(cU.l),
+      dU = new Map;
 
-    function vD(DD, ED) {
-      let aD = TD.get(ED);
-      void 0 === aD && (aD = new Map, TD.set(ED, aD));
-      let mD = aD.get(DD);
-      return void 0 === mD && (mD = `${DD}${(0,cD.p)(ED)}`, aD.set(DD, mD)), mD
+    function HU(UU, pU) {
+      let aU = dU.get(pU);
+      void 0 === aU && (aU = new Map, dU.set(pU, aU));
+      let cU = aU.get(UU);
+      return void 0 === cU && (cU = `${UU}${(0,EU.s)(pU)}`, aU.set(UU, cU)), cU
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

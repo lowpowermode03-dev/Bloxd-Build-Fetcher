@@ -1,172 +1,172 @@
 export const id = 176;
 export const ids = [176];
 export const modules = {
-  44658: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => eE
+  44826: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => Cp
     });
-    aD(8675), aD(10411), aD(10416);
-    var cD = aD(70),
-      mD = aD(1522),
-      kD = aD(8598),
-      TD = aD(1911),
-      vD = aD(2025),
-      nD = aD(2079),
-      sD = aD(2012),
-      ID = aD(2108),
-      uD = aD(10441),
-      yD = aD(10447),
-      SD = aD(7997),
-      CD = aD(10471),
-      FD = aD(1583),
-      jD = aD(1877),
-      VD = aD(1454),
-      eD = aD(905),
-      bD = aD(1399),
-      WD = aD.n(bD),
-      wD = aD(10489),
-      MD = aD(5867),
-      AD = aD(2361),
-      PD = aD(7871),
-      ND = aD(10706),
-      GD = aD(10484),
-      tD = aD(1435);
-    const KD = 40,
-      HD = (0, cD.memo)((function(DD) {
+    aU(8759), aU(10490), aU(10504);
+    var EU = aU(76),
+      cU = aU(1609),
+      XU = aU(8689),
+      dU = aU(1932),
+      HU = aU(2027),
+      sU = aU(2071),
+      hU = aU(2018),
+      DU = aU(2097),
+      vU = aU(10531),
+      AU = aU(10536),
+      nU = aU(8126),
+      MU = aU(10562),
+      KU = aU(1651),
+      VU = aU(1901),
+      bU = aU(1482),
+      CU = aU(979),
+      rU = aU(1423),
+      TU = aU.n(rU),
+      fU = aU(10582),
+      WU = aU(5980),
+      qU = aU(2370),
+      lU = aU(7997),
+      RU = aU(10826),
+      FU = aU(10576),
+      PU = aU(1455);
+    const IU = 40,
+      ZU = (0, EU.memo)((function(UU) {
         let {
-          name: ED,
-          assets: aD,
-          picked: cD,
-          onPick: mD
-        } = DD;
-        const kD = (0, wD.j)(ED) ? (0, GD.l)(ED) : ED;
-        return (0, tD.jsx)("button", {
+          name: pU,
+          assets: aU,
+          picked: EU,
+          onPick: cU
+        } = UU;
+        const XU = (0, fU.j)(pU) ? (0, FU.j)(pU) : pU;
+        return (0, PU.jsx)("button", {
           type: "button",
-          className: WD()("CreatorProductIconTile", {
-            CreatorProductIconTilePicked: cD
+          className: TU()("CreatorProductIconTile", {
+            CreatorProductIconTilePicked: EU
           }),
-          title: kD,
-          "aria-label": kD,
-          "aria-pressed": cD,
+          title: XU,
+          "aria-label": XU,
+          "aria-pressed": EU,
           onClick: () => {
-            mD(ED)
+            cU(pU)
           },
-          children: (0, tD.jsx)(ND.e, {
-            name: ED,
-            assets: aD
+          children: (0, PU.jsx)(RU.b, {
+            name: pU,
+            assets: aU
           })
         })
       }));
 
-    function QD(DD) {
+    function xU(UU) {
       let {
-        names: ED,
-        assets: aD,
-        picked: cD,
-        onPick: mD
-      } = DD;
-      const kD = (0, PD.d)();
-      return (0, tD.jsx)("div", {
+        names: pU,
+        assets: aU,
+        picked: EU,
+        onPick: cU
+      } = UU;
+      const XU = (0, lU.e)();
+      return (0, PU.jsx)("div", {
         className: "CreatorProductIconGrid",
-        children: (kD ? ED : ED.slice(0, KD)).map((DD => (0, tD.jsx)(HD, {
-          name: DD,
-          assets: aD,
-          picked: DD === cD,
-          onPick: mD
-        }, DD)))
+        children: (XU ? pU : pU.slice(0, IU)).map((UU => (0, PU.jsx)(ZU, {
+          name: UU,
+          assets: aU,
+          picked: UU === EU,
+          onPick: cU
+        }, UU)))
       })
     }
 
-    function rD(DD) {
+    function zU(UU) {
       let {
-        picked: ED,
-        assets: aD,
-        onPick: kD
-      } = DD;
+        picked: pU,
+        assets: aU,
+        onPick: XU
+      } = UU;
       const {
-        t: TD
-      } = (0, mD.H)(), [vD, nD] = (0, cD.useState)((() => (0, wD.j)(ED) ? "symbols" : "items")), [sD, ID] = (0, cD.useState)(""), uD = (0, GD.m)(sD), yD = "" !== uD, {
-        shown: SD,
-        total: CD
-      } = (0, cD.useMemo)((() => (0, GD.e)(vD, uD)), [vD, uD]), FD = (0, cD.useMemo)((() => [{
+        t: dU
+      } = (0, cU.J)(), [HU, sU] = (0, EU.useState)((() => (0, fU.j)(pU) ? "symbols" : "items")), [hU, DU] = (0, EU.useState)(""), vU = (0, FU.l)(hU), AU = "" !== vU, {
+        shown: nU,
+        total: MU
+      } = (0, EU.useMemo)((() => (0, FU.e)(HU, vU)), [HU, vU]), KU = (0, EU.useMemo)((() => [{
         value: "items",
-        label: TD("creatorMonetise:iconKind_items")
+        label: dU("creatorMonetise:iconKind_items")
       }, {
         value: "symbols",
-        label: TD("creatorMonetise:iconKind_symbols")
-      }]), [TD]);
-      return (0, tD.jsxs)("div", {
+        label: dU("creatorMonetise:iconKind_symbols")
+      }]), [dU]);
+      return (0, PU.jsxs)("div", {
         className: "CreatorProductIconPicker",
-        children: [(0, tD.jsx)(AD.c, {
+        children: [(0, PU.jsx)(qU.e, {
           className: "CreatorProductIconSearch",
-          placeholderText: TD("creatorMonetise:iconSearch"),
-          ariaLabel: TD("creatorMonetise:iconSearch"),
-          onValueChange: ID,
+          placeholderText: dU("creatorMonetise:iconSearch"),
+          ariaLabel: dU("creatorMonetise:iconSearch"),
+          onValueChange: DU,
           enterKeyHint: "search",
           passEscape: !0
-        }), !yD && (0, tD.jsx)(MD.c, {
+        }), !AU && (0, PU.jsx)(WU.e, {
           className: "CreatorProductIconKind",
-          options: FD,
-          value: vD,
-          onChange: nD,
-          ariaLabel: TD("creatorMonetise:iconKindLabel")
-        }), 0 === CD && (0, tD.jsx)("div", {
+          options: KU,
+          value: HU,
+          onChange: sU,
+          ariaLabel: dU("creatorMonetise:iconKindLabel")
+        }), 0 === MU && (0, PU.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: TD("creatorMonetise:iconNone")
-        }), (0, tD.jsx)(QD, {
-          names: SD,
-          assets: aD,
-          picked: ED,
-          onPick: kD
-        }, yD ? `search:${uD}` : vD), SD.length < CD && (0, tD.jsx)("div", {
+          children: dU("creatorMonetise:iconNone")
+        }), (0, PU.jsx)(xU, {
+          names: nU,
+          assets: aU,
+          picked: pU,
+          onPick: XU
+        }, AU ? `search:${vU}` : HU), nU.length < MU && (0, PU.jsx)("div", {
           className: "CreatorProductIconNote",
-          children: TD(yD ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
-            shown: SD.length,
-            total: CD.toLocaleString()
+          children: dU(AU ? "creatorMonetise:iconMoreSearching" : "creatorMonetise:iconMore", {
+            shown: nU.length,
+            total: MU.toLocaleString()
           })
         })]
       })
     }
-    var qD = aD(10480),
-      BD = aD(8710),
-      JD = aD(730),
-      RD = aD(4865),
-      XD = aD(5024),
-      oD = aD(5020);
+    var BU = aU(10568),
+      uU = aU(8786),
+      YU = aU(793),
+      NU = aU(5005),
+      LU = aU(5157),
+      GU = aU(5155);
 
-    function LD(DD) {
+    function SU(UU) {
       let {
-        code: ED
-      } = DD;
+        code: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, mD.H)(), [kD, vD] = (0, oD.l)(), nD = (0, cD.useRef)(null), sD = aD(kD ? "general:copied" : "general:copy");
-      return (0, tD.jsxs)("div", {
+        t: aU
+      } = (0, cU.J)(), [XU, HU] = (0, GU.l)(), sU = (0, EU.useRef)(null), hU = aU(XU ? "general:copied" : "general:copy");
+      return (0, PU.jsxs)("div", {
         className: "CodeSnippet",
-        children: [(0, tD.jsx)("pre", {
-          ref: nD,
+        children: [(0, PU.jsx)("pre", {
+          ref: sU,
           className: "CodeSnippetText",
-          children: ED
-        }), (0, tD.jsx)("button", {
+          children: pU
+        }), (0, PU.jsx)("button", {
           type: "button",
-          className: WD()("CodeSnippetCopy", {
-            CodeSnippetCopied: kD
+          className: TU()("CodeSnippetCopy", {
+            CodeSnippetCopied: XU
           }),
-          title: sD,
-          "aria-label": sD,
+          title: hU,
+          "aria-label": hU,
           onClick: () => {
-            (0, XD.j)(ED).then(vD, (DD => {
-              console.error("Failed to copy a code snippet", DD), document.getSelection().selectAllChildren(nD.current)
+            (0, LU.h)(pU).then(HU, (UU => {
+              console.error("Failed to copy a code snippet", UU), document.getSelection().selectAllChildren(sU.current)
             }))
           },
-          children: (0, tD.jsx)(TD.e, {
-            name: kD ? "check" : "file-clipboard"
+          children: (0, PU.jsx)(dU.d, {
+            name: XU ? "check" : "file-clipboard"
           })
         })]
       })
     }
-    var xD = aD(10413);
-    const iD = {
+    var iU = aU(10498);
+    const jU = {
       product: {
         promptMethod: "api.promptProductPurchase",
         callback: "onPlayerProductPurchased = (playerId, productId, promptId, isTest) => {",
@@ -179,638 +179,638 @@ export const modules = {
       }
     };
 
-    function zD(DD, ED, aD) {
-      const cD = JSON.stringify(ED),
+    function eU(UU, pU, aU) {
+      const EU = JSON.stringify(pU),
         {
-          promptMethod: mD,
-          callback: kD,
-          idParam: TD
-        } = iD[DD];
-      return [`// ${aD.prompt}`, `// ${mD}(playerId, ${cD})`, "", kD, `\tif (${TD} === ${cD}) {`, `\t\t// ${aD.grant}`, "\t}", "}"].join("\n")
+          promptMethod: cU,
+          callback: XU,
+          idParam: dU
+        } = jU[UU];
+      return [`// ${aU.prompt}`, `// ${cU}(playerId, ${EU})`, "", XU, `\tif (${dU} === ${EU}) {`, `\t\t// ${aU.grant}`, "\t}", "}"].join("\n")
     }
 
-    function fD(DD) {
+    function QU(UU) {
       let {
-        kind: ED,
-        sku: aD
-      } = DD;
+        kind: pU,
+        sku: aU
+      } = UU;
       const {
-        t: cD
-      } = (0, mD.H)();
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [(0, tD.jsx)(LD, {
-          code: zD(ED, aD, {
-            prompt: cD(`creatorMonetise:codePrompt_${ED}`),
-            grant: cD(`creatorMonetise:codeGrant_${ED}`)
+        t: EU
+      } = (0, cU.J)();
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsx)(SU, {
+          code: eU(pU, aU, {
+            prompt: EU(`creatorMonetise:codePrompt_${pU}`),
+            grant: EU(`creatorMonetise:codeGrant_${pU}`)
           })
-        }), (0, tD.jsxs)("a", {
+        }), (0, PU.jsxs)("a", {
           className: "StudioMonetiseLink StudioMonetiseArrowLink",
-          href: xD.m,
+          href: iU.h,
           target: "_blank",
           rel: "noopener noreferrer",
-          onClick: DD => {
-            (0, RD.g)(DD, `${JD.d}${xD.m}`)
+          onClick: UU => {
+            (0, NU.d)(UU, `${YU.c}${iU.h}`)
           },
-          children: [cD("creatorMonetise:codeExample"), (0, tD.jsx)(TD.e, {
+          children: [EU("creatorMonetise:codeExample"), (0, PU.jsx)(dU.d, {
             name: "arrow-up-right-from-square"
           })]
         })]
       })
     }
-    var lD = aD(10722),
-      hD = aD(10680);
+    var tU = aU(10833),
+      JU = aU(10805);
 
-    function YD(DD) {
+    function yU(UU) {
       let {
-        kind: ED,
-        product: aD,
-        statusAction: kD,
-        form: vD,
-        assets: nD,
-        skuFollowsName: ID,
-        iconFollowsName: uD,
-        showCode: yD,
-        problemOf: SD,
-        update: FD,
-        showProblem: jD,
-        onSkuTyped: VD,
-        onPickIcon: eD
-      } = DD;
+        kind: pU,
+        product: aU,
+        statusAction: XU,
+        form: HU,
+        assets: sU,
+        skuFollowsName: DU,
+        iconFollowsName: vU,
+        showCode: AU,
+        problemOf: nU,
+        update: KU,
+        showProblem: VU,
+        onSkuTyped: bU,
+        onPickIcon: CU
+      } = UU;
       const {
-        t: bD
-      } = (0, mD.H)(), WD = (0, cD.useRef)(null), wD = null === aD, MD = "membership" === ED && null != (null === aD || void 0 === aD ? void 0 : aD.live), PD = SD("icon");
-      return (0, tD.jsxs)("div", {
+        t: rU
+      } = (0, cU.J)(), TU = (0, EU.useRef)(null), fU = null === aU, WU = "membership" === pU && null != (null === aU || void 0 === aU ? void 0 : aU.live), lU = nU("icon");
+      return (0, PU.jsxs)("div", {
         className: "CreatorProductEditorForm",
-        children: [null !== aD && (0, tD.jsx)(lD.f, {
-          product: aD,
-          action: kD
-        }), (0, tD.jsxs)("div", {
+        children: [null !== aU && (0, PU.jsx)(tU.g, {
+          product: aU,
+          action: XU
+        }), (0, PU.jsxs)("div", {
           className: "CreatorProductEditorTop",
           "data-pad-initial-area": !0,
-          children: [(0, tD.jsxs)(sD.Y, {
+          children: [(0, PU.jsxs)(hU.V, {
             className: "CreatorProductEditorIcon",
-            ariaLabel: bD("creatorMonetise:iconChange"),
-            onClick: eD,
-            children: [(0, tD.jsx)(ND.e, {
-              name: vD.icon,
-              assets: nD
-            }), (0, tD.jsx)("span", {
+            ariaLabel: rU("creatorMonetise:iconChange"),
+            onClick: CU,
+            children: [(0, PU.jsx)(RU.b, {
+              name: HU.icon,
+              assets: sU
+            }), (0, PU.jsx)("span", {
               className: "CreatorProductEditorIconLabel",
-              children: (0, tD.jsx)(TD.e, {
+              children: (0, PU.jsx)(dU.d, {
                 name: "pen"
               })
             })]
-          }), (0, tD.jsx)(BD.e, {
-            label: bD("creatorMonetise:nameLabel"),
-            problem: SD("name"),
-            children: (0, tD.jsx)(AD.c, {
+          }), (0, PU.jsx)(uU.g, {
+            label: rU("creatorMonetise:nameLabel"),
+            problem: nU("name"),
+            children: (0, PU.jsx)(qU.e, {
               className: "CreatorProductEditorInput",
-              defaultValue: vD.name,
-              maxLength: CD.s,
-              placeholderText: bD(`creatorMonetise:namePlaceholder_${ED}`),
-              onValueChange: DD => {
-                const aD = uD ? {
-                  icon: (0, qD.n)(ED, DD)
+              defaultValue: HU.name,
+              maxLength: MU.u,
+              placeholderText: rU(`creatorMonetise:namePlaceholder_${pU}`),
+              onValueChange: UU => {
+                const aU = vU ? {
+                  icon: (0, BU.n)(pU, UU)
                 } : {};
-                if (!ID) return void FD({
-                  name: DD,
-                  ...aD
+                if (!DU) return void KU({
+                  name: UU,
+                  ...aU
                 });
-                const cD = (0, qD.r)(DD);
-                WD.current && (WD.current.value = cD), FD({
-                  name: DD,
-                  ...aD,
-                  sku: cD
+                const EU = (0, BU.q)(UU);
+                TU.current && (TU.current.value = EU), KU({
+                  name: UU,
+                  ...aU,
+                  sku: EU
                 })
               },
               onBlur: () => {
-                jD("name")
+                VU("name")
               }
             })
           })]
-        }), null !== PD && (0, tD.jsx)(BD.e, {
-          problem: PD
-        }), (0, tD.jsx)(BD.e, {
-          label: bD(`creatorMonetise:descriptionLabel_${ED}`),
-          caption: vD.description.length >= .75 * CD.j ? `${vD.description.length} / ${CD.j}` : void 0,
-          problem: SD("description"),
-          children: (0, tD.jsx)(AD.c, {
+        }), null !== lU && (0, PU.jsx)(uU.g, {
+          problem: lU
+        }), (0, PU.jsx)(uU.g, {
+          label: rU(`creatorMonetise:descriptionLabel_${pU}`),
+          caption: HU.description.length >= .75 * MU.i ? `${HU.description.length} / ${MU.i}` : void 0,
+          problem: nU("description"),
+          children: (0, PU.jsx)(qU.e, {
             className: "CreatorProductEditorInput CreatorProductEditorDescription",
             useTextarea: !0,
-            defaultValue: vD.description,
-            maxLength: CD.j,
-            placeholderText: bD(`creatorMonetise:descriptionPlaceholder_${ED}`),
-            onValueChange: DD => {
-              FD({
-                description: DD
+            defaultValue: HU.description,
+            maxLength: MU.i,
+            placeholderText: rU(`creatorMonetise:descriptionPlaceholder_${pU}`),
+            onValueChange: UU => {
+              KU({
+                description: UU
               })
             },
             onBlur: () => {
-              jD("description")
+              VU("description")
             }
           })
-        }), (0, tD.jsx)(UD, {
-          kind: ED,
-          price: vD.price,
-          locked: MD,
-          problem: SD("price"),
-          onChange: DD => {
-            FD({
-              price: DD
+        }), (0, PU.jsx)(kU, {
+          kind: pU,
+          price: HU.price,
+          locked: WU,
+          problem: nU("price"),
+          onChange: UU => {
+            KU({
+              price: UU
             })
           },
           onBlur: () => {
-            jD("price")
+            VU("price")
           }
-        }), (0, tD.jsxs)(BD.e, {
-          label: bD("creatorMonetise:skuLabel"),
-          caption: wD ? bD("creatorMonetise:skuHint") : void 0,
-          problem: SD("sku"),
-          children: [wD && (0, tD.jsx)(AD.c, {
+        }), (0, PU.jsxs)(uU.g, {
+          label: rU("creatorMonetise:skuLabel"),
+          caption: fU ? rU("creatorMonetise:skuHint") : void 0,
+          problem: nU("sku"),
+          children: [fU && (0, PU.jsx)(qU.e, {
             className: "CreatorProductEditorInput CreatorProductEditorSku",
-            domRef: WD,
-            defaultValue: vD.sku,
-            maxLength: CD.z,
-            placeholderText: "membership" === ED ? "vip" : "speed_boost",
+            domRef: TU,
+            defaultValue: HU.sku,
+            maxLength: MU.w,
+            placeholderText: "membership" === pU ? "vip" : "speed_boost",
             autoCapitalize: "none",
             autoCorrect: "off",
-            onValueChange: DD => {
-              VD(), FD({
-                sku: DD
+            onValueChange: UU => {
+              bU(), KU({
+                sku: UU
               })
             },
             onBlur: () => {
-              jD("sku")
+              VU("sku")
             }
-          }), !wD && (0, tD.jsx)("div", {
+          }), !fU && (0, PU.jsx)("div", {
             className: "CreatorProductEditorSkuText",
-            children: vD.sku
+            children: HU.sku
           })]
-        }), yD && (0, tD.jsx)(BD.e, {
-          label: bD("creatorMonetise:codeLabel"),
-          children: (0, tD.jsx)(fD, {
-            kind: ED,
-            sku: vD.sku
+        }), AU && (0, PU.jsx)(uU.g, {
+          label: rU("creatorMonetise:codeLabel"),
+          children: (0, PU.jsx)(QU, {
+            kind: pU,
+            sku: HU.sku
           })
         })]
       })
     }
 
-    function UD(DD) {
+    function kU(UU) {
       let {
-        kind: ED,
-        price: aD,
-        locked: cD,
-        problem: kD,
-        onChange: TD,
-        onBlur: vD
-      } = DD;
+        kind: pU,
+        price: aU,
+        locked: EU,
+        problem: XU,
+        onChange: dU,
+        onBlur: HU
+      } = UU;
       const {
-        t: nD
-      } = (0, mD.H)();
-      return (0, tD.jsx)(BD.e, {
-        label: nD(`creatorMonetise:priceLabel_${ED}`),
-        caption: nD(cD ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${ED}`, qD.e),
-        problem: kD,
-        children: (0, tD.jsxs)("div", {
+        t: sU
+      } = (0, cU.J)();
+      return (0, PU.jsx)(uU.g, {
+        label: sU(`creatorMonetise:priceLabel_${pU}`),
+        caption: sU(EU ? "creatorMonetise:membershipPriceLocked" : `creatorMonetise:priceHint_${pU}`, BU.h),
+        problem: XU,
+        children: (0, PU.jsxs)("div", {
           className: "CreatorProductEditorPrice",
-          children: [(0, tD.jsx)(hD.e, {
-            kind: ED
-          }), cD && (0, tD.jsx)("div", {
+          children: [(0, PU.jsx)(JU.b, {
+            kind: pU
+          }), EU && (0, PU.jsx)("div", {
             className: "CreatorProductEditorPriceLocked",
-            children: aD
-          }), !cD && (0, tD.jsx)(AD.c, {
+            children: aU
+          }), !EU && (0, PU.jsx)(qU.e, {
             className: "CreatorProductEditorInput",
-            defaultValue: aD,
+            defaultValue: aU,
             inputMode: "numeric",
-            maxLength: CD.w[ED].max.toLocaleString("en").length + 1,
-            ariaLabel: nD(`creatorMonetise:priceLabel_${ED}`),
-            onValueChange: TD,
-            onBlur: vD
+            maxLength: MU.v[pU].max.toLocaleString("en").length + 1,
+            ariaLabel: sU(`creatorMonetise:priceLabel_${pU}`),
+            onValueChange: dU,
+            onBlur: HU
           })]
         })
       })
     }
-    var pD = aD(10692),
-      gD = aD(10660),
-      ZD = aD(10459);
+    var oU = aU(10814),
+      gU = aU(10785),
+      mU = aU(10546);
 
-    function OD(DD) {
+    function wU(UU) {
       let {
-        kind: ED,
-        game: aD,
-        product: kD,
-        assets: TD,
-        onSaved: vD,
-        close: nD
-      } = DD;
+        kind: pU,
+        game: aU,
+        product: XU,
+        assets: dU,
+        onSaved: HU,
+        close: sU
+      } = UU;
       const {
-        t: ID
-      } = (0, mD.H)(), {
-        userContext: uD
-      } = (0, VD.d)(), yD = null === kD, [SD, CD] = (0, cD.useState)((() => null === kD ? (0, qD.F)(ED) : (0, qD.b)(kD))), [FD, bD] = (0, cD.useState)(new Set), [WD, wD] = (0, cD.useState)(!1), [MD, AD] = (0, cD.useState)(!1), [PD, ND] = (0, cD.useState)(!1), [KD, HD] = (0, cD.useState)(!1), [QD, BD] = (0, cD.useState)(!1), [JD, RD] = (0, cD.useState)(null);
-      (0, cD.useEffect)((() => {
-        if (yD) return (0, eD.f)((() => {
-          (0, GD.h)()
+        t: DU
+      } = (0, cU.J)(), {
+        userContext: vU
+      } = (0, bU.d)(), AU = null === XU, [nU, MU] = (0, EU.useState)((() => null === XU ? (0, BU.A)(pU) : (0, BU.d)(XU))), [KU, rU] = (0, EU.useState)(new Set), [TU, fU] = (0, EU.useState)(!1), [WU, qU] = (0, EU.useState)(!1), [lU, RU] = (0, EU.useState)(!1), [IU, ZU] = (0, EU.useState)(!1), [xU, uU] = (0, EU.useState)(!1), [YU, NU] = (0, EU.useState)(null);
+      (0, EU.useEffect)((() => {
+        if (AU) return (0, CU.i)((() => {
+          (0, FU.h)()
         }))
-      }), [yD]);
-      const XD = (0, qD.h)(ED, SD, yD ? aD.products : null),
-        oD = Object.keys(XD).length > 0,
-        LD = (0, qD.x)(kD, SD),
-        xD = DD => {
-          RD(null), CD((ED => ({
-            ...ED,
-            ...DD
+      }), [AU]);
+      const LU = (0, BU.i)(pU, nU, AU ? aU.products : null),
+        GU = Object.keys(LU).length > 0,
+        SU = (0, BU.v)(XU, nU),
+        iU = UU => {
+          NU(null), MU((pU => ({
+            ...pU,
+            ...UU
           })))
         },
-        iD = DD => {
-          vD(DD), nD()
+        jU = UU => {
+          HU(UU), sU()
         },
-        zD = DD => {
-          BD(!0), RD(null), (0, ZD.I)(uD, {
-            schematicId: aD.schematicId,
-            sku: SD.sku,
-            kind: ED,
-            listing: DD,
-            ...null === kD ? {} : {
-              expectedVersion: kD.version
+        eU = UU => {
+          uU(!0), NU(null), (0, mU.E)(vU, {
+            schematicId: aU.schematicId,
+            sku: nU.sku,
+            kind: pU,
+            listing: UU,
+            ...null === XU ? {} : {
+              expectedVersion: XU.version
             }
-          }).then((aD => {
-            if ("saved" !== aD.outcome) {
-              if ("conflict" === aD.outcome && null !== aD.product) {
-                if (aD.product.kind === ED && (0, qD.B)(aD.product, DD) && null === aD.product.rejectionReason) return void iD(aD.product);
-                vD(aD.product)
+          }).then((aU => {
+            if ("saved" !== aU.outcome) {
+              if ("conflict" === aU.outcome && null !== aU.product) {
+                if (aU.product.kind === pU && (0, BU.y)(aU.product, UU) && null === aU.product.rejectionReason) return void jU(aU.product);
+                HU(aU.product)
               }
-              RD((0, qD.t)(aD, yD)), BD(!1)
-            } else iD(aD.product)
-          })).catch((DD => {
-            console.error("Failed to save a creator product", DD), RD({
+              NU((0, BU.t)(aU, AU)), uU(!1)
+            } else jU(aU.product)
+          })).catch((UU => {
+            console.error("Failed to save a creator product", UU), NU({
               field: null,
               key: "creatorMonetise:saveFailed"
-            }), BD(!1)
+            }), uU(!1)
           }))
         },
-        fD = null === kD ? null : kD.live,
-        lD = null !== kD && null !== fD && (null !== kD.draft || (0, gD.q)(kD)) && (0, tD.jsx)(sD.Y, {
+        QU = null === XU ? null : XU.live,
+        tU = null !== XU && null !== QU && (null !== XU.draft || (0, gU.m)(XU)) && (0, PU.jsx)(hU.V, {
           className: "CreatorProductEditorBackToLive",
-          disabled: QD,
+          disabled: xU,
           onClick: () => {
-            zD(fD)
+            eU(QU)
           },
-          children: ID(null === kD.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
+          children: DU(null === XU.draft ? "creatorMonetise:dismissRejection" : "creatorMonetise:withdrawChange")
         }),
-        hD = DD => {
-          BD(!0), RD(null), DD.then((DD => {
+        JU = UU => {
+          uU(!0), NU(null), UU.then((UU => {
             const {
-              product: ED,
-              problemKey: aD
-            } = "deleted" in DD ? {
+              product: pU,
+              problemKey: aU
+            } = "deleted" in UU ? {
               product: null,
               problemKey: "creatorMonetise:saveConflict"
-            } : DD;
-            null !== aD || null === ED ? (null !== ED && vD(ED), HD(!1), RD({
+            } : UU;
+            null !== aU || null === pU ? (null !== pU && HU(pU), ZU(!1), NU({
               field: null,
-              key: null !== aD && void 0 !== aD ? aD : "creatorMonetise:saveFailed"
-            }), BD(!1)) : iD(ED)
+              key: null !== aU && void 0 !== aU ? aU : "creatorMonetise:saveFailed"
+            }), uU(!1)) : jU(pU)
           }))
         },
-        UD = null !== JD && null === JD.field && (0, tD.jsx)("div", {
+        kU = null !== YU && null === YU.field && (0, PU.jsx)("div", {
           className: "CreatorProductEditorAnswer",
-          children: ID(JD.key, qD.e)
+          children: DU(YU.key, BU.h)
         }),
-        OD = null !== kD && (0, tD.jsxs)(tD.Fragment, {
-          children: [lD, (0, tD.jsx)(pD.d, {
-            product: kD,
-            disabled: QD,
+        wU = null !== XU && (0, PU.jsxs)(PU.Fragment, {
+          children: [tU, (0, PU.jsx)(oU.e, {
+            product: XU,
+            disabled: xU,
             asDeveloper: !1,
             askStop: () => {
-              RD(null), HD(!0)
+              NU(null), ZU(!0)
             },
-            act: hD
+            act: JU
           })]
         }),
-        dD = `creatorMonetise:${yD?"add":"edit"}Title_${ED}`;
-      return KD && null !== kD ? (0, tD.jsx)(pD.e, {
-        product: kD,
-        saving: QD,
-        answer: UD,
-        act: hD,
+        OU = `creatorMonetise:${AU?"add":"edit"}Title_${pU}`;
+      return IU && null !== XU ? (0, PU.jsx)(oU.g, {
+        product: XU,
+        saving: xU,
+        answer: kU,
+        act: JU,
         onKeep: () => {
-          HD(!1)
+          ZU(!1)
         }
-      }) : (0, tD.jsxs)(jD.h, {
-        close: nD,
+      }) : (0, PU.jsxs)(VU.g, {
+        close: sU,
         className: "CreatorProductEditor",
-        title: MD ? "creatorMonetise:iconTitle" : dD,
+        title: WU ? "creatorMonetise:iconTitle" : OU,
         padStartsOn: "content",
-        confirm: MD ? void 0 : {
+        confirm: WU ? void 0 : {
           text: "creatorMonetise:sendForReview",
-          disabled: LD || QD,
-          loading: QD,
+          disabled: SU || xU,
+          loading: xU,
           onClick: () => {
-            oD ? bD(new Set(Object.keys(XD))) : zD((0, qD.k)(SD))
+            GU ? rU(new Set(Object.keys(LU))) : eU((0, BU.j)(nU))
           }
         },
-        cancel: MD ? {
+        cancel: WU ? {
           text: "general:back",
           onClick: () => {
-            AD(!1)
+            qU(!1)
           }
         } : {
           text: "general:cancel",
-          onClick: nD
+          onClick: sU
         },
-        footer: UD,
-        children: [MD && (0, tD.jsx)(rD, {
-          picked: SD.icon,
-          assets: TD,
-          onPick: DD => {
-            xD({
-              icon: DD
-            }), ND(!0), AD(!1)
+        footer: kU,
+        children: [WU && (0, PU.jsx)(zU, {
+          picked: nU.icon,
+          assets: dU,
+          onPick: UU => {
+            iU({
+              icon: UU
+            }), RU(!0), qU(!1)
           }
-        }), !MD && (0, tD.jsx)(YD, {
-          kind: ED,
-          product: kD,
-          statusAction: OD,
-          form: SD,
-          assets: TD,
-          skuFollowsName: yD && !WD,
-          iconFollowsName: yD && !PD,
-          showCode: void 0 === XD.sku,
-          problemOf: DD => {
-            if ((null === JD || void 0 === JD ? void 0 : JD.field) === DD) return ID(JD.key, qD.e);
-            const ED = FD.has(DD) ? XD[DD] : void 0;
-            return void 0 === ED ? null : ID(ED, qD.e)
+        }), !WU && (0, PU.jsx)(yU, {
+          kind: pU,
+          product: XU,
+          statusAction: wU,
+          form: nU,
+          assets: dU,
+          skuFollowsName: AU && !TU,
+          iconFollowsName: AU && !lU,
+          showCode: void 0 === LU.sku,
+          problemOf: UU => {
+            if ((null === YU || void 0 === YU ? void 0 : YU.field) === UU) return DU(YU.key, BU.h);
+            const pU = KU.has(UU) ? LU[UU] : void 0;
+            return void 0 === pU ? null : DU(pU, BU.h)
           },
-          update: xD,
-          showProblem: DD => {
-            bD((ED => new Set([...ED, DD])))
+          update: iU,
+          showProblem: UU => {
+            rU((pU => new Set([...pU, UU])))
           },
           onSkuTyped: () => {
-            wD(!0)
+            fU(!0)
           },
           onPickIcon: () => {
-            AD(!0)
+            qU(!0)
           }
         })]
       })
     }
-    var dD = aD(10404),
-      DE = aD(10673);
-    const EE = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
+    var OU = aU(10484),
+      Up = aU(10801);
+    const pp = ["emptyStepAdd_product", "emptyStepSell_product", "emptyStepReview_product"];
 
-    function aE(DD) {
+    function ap(UU) {
       let {
-        iK: ED
-      } = DD;
+        uF: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, mD.H)(), cD = (0, dD.j)();
-      return (0, tD.jsxs)(FD.c, {
+        t: aU
+      } = (0, cU.J)(), EU = (0, OU.p)();
+      return (0, PU.jsxs)(KU.e, {
         level: 2,
         surface: "card",
         className: "CreatorProductEmpty",
-        children: [(0, tD.jsx)("ol", {
+        children: [(0, PU.jsx)("ol", {
           className: "CreatorProductEmptySteps",
-          children: EE.map(((DD, ED) => (0, tD.jsxs)("li", {
-            children: [(0, tD.jsx)("span", {
+          children: pp.map(((UU, pU) => (0, PU.jsxs)("li", {
+            children: [(0, PU.jsx)("span", {
               className: "CreatorProductEmptyStepNumber",
-              children: ED + 1
-            }), aD(`creatorMonetise:${DD}`)]
-          }, DD)))
-        }), (0, tD.jsxs)(sD.m, {
+              children: pU + 1
+            }), aU(`creatorMonetise:${UU}`)]
+          }, UU)))
+        }), (0, PU.jsxs)(hU.j, {
           className: "CreatorProductEmptyAdd",
-          disabled: cD,
-          onClick: cD ? void 0 : ED,
-          children: [(0, tD.jsx)(TD.e, {
+          disabled: EU,
+          onClick: EU ? void 0 : pU,
+          children: [(0, PU.jsx)(dU.d, {
             name: "plus"
-          }), aD("creatorMonetise:add_product")]
+          }), aU("creatorMonetise:add_product")]
         })]
       })
     }
 
-    function cE(DD) {
-      var ED;
+    function Ep(UU) {
+      var pU;
       let {
-        kind: aD,
-        game: kD,
-        countBySku: vD,
-        assets: nD,
-        canEdit: ID,
-        isDeveloper: uD,
-        onProduct: yD,
-        onDeleted: SD
-      } = DD;
+        kind: aU,
+        game: XU,
+        countBySku: HU,
+        assets: sU,
+        canEdit: DU,
+        isDeveloper: vU,
+        onProduct: AU,
+        onDeleted: nU
+      } = UU;
       const {
-        t: FD
-      } = (0, mD.H)(), jD = (0, dD.j)(), [VD, eD] = (0, cD.useState)(void 0), bD = (0, cD.useMemo)((() => (0, gD.C)(kD.products.filter((DD => DD.kind === aD)))), [kD.products, aD]), WD = bD.filter((DD => "approved" === DD.status || "pendingReview" === DD.status)).length >= CD.p[aD], wD = ID && "product" === aD && 0 === bD.length, MD = (0, cD.useCallback)((DD => {
-        eD(DD)
-      }), []), AD = (0, cD.useCallback)((() => {
-        eD(null)
-      }), []), PD = (0, cD.useCallback)((() => {
-        eD(void 0)
-      }), []), ND = void 0 === VD || null === VD ? null : null !== (ED = bD.find((DD => DD.sku === VD))) && void 0 !== ED ? ED : null;
-      return (0, tD.jsxs)("section", {
+        t: KU
+      } = (0, cU.J)(), VU = (0, OU.p)(), [bU, CU] = (0, EU.useState)(void 0), rU = (0, EU.useMemo)((() => (0, gU.A)(XU.products.filter((UU => UU.kind === aU)))), [XU.products, aU]), TU = rU.filter((UU => "approved" === UU.status || "pendingReview" === UU.status)).length >= MU.m[aU], fU = DU && "product" === aU && 0 === rU.length, WU = (0, EU.useCallback)((UU => {
+        CU(UU)
+      }), []), qU = (0, EU.useCallback)((() => {
+        CU(null)
+      }), []), lU = (0, EU.useCallback)((() => {
+        CU(void 0)
+      }), []), RU = void 0 === bU || null === bU ? null : null !== (pU = rU.find((UU => UU.sku === bU))) && void 0 !== pU ? pU : null;
+      return (0, PU.jsxs)("section", {
         className: "StudioMonetiseSection",
-        children: [(0, tD.jsxs)("div", {
+        children: [(0, PU.jsxs)("div", {
           className: "CreatorProductListHead",
-          children: [(0, tD.jsxs)("div", {
+          children: [(0, PU.jsxs)("div", {
             className: "CreatorProductListTitle",
-            children: [(0, tD.jsxs)("h2", {
+            children: [(0, PU.jsxs)("h2", {
               className: "StudioMonetiseSectionTitle",
-              children: [(0, tD.jsx)(hD.e, {
-                kind: aD
-              }), FD(`creatorMonetise:${aD}sTitle`)]
-            }), 0 === bD.length && (0, tD.jsx)("p", {
+              children: [(0, PU.jsx)(JU.b, {
+                kind: aU
+              }), KU(`creatorMonetise:${aU}sTitle`)]
+            }), 0 === rU.length && (0, PU.jsx)("p", {
               className: "StudioMonetiseSectionIntro",
-              children: FD(`creatorMonetise:${aD}sBody`)
+              children: KU(`creatorMonetise:${aU}sBody`)
             })]
-          }), ID && !wD && (0, tD.jsxs)(sD.h, {
+          }), DU && !fU && (0, PU.jsxs)(hU.c, {
             className: "CreatorProductListAdd",
-            disabled: WD || jD,
-            onClick: jD ? void 0 : AD,
-            children: [(0, tD.jsx)(TD.e, {
+            disabled: TU || VU,
+            onClick: VU ? void 0 : qU,
+            children: [(0, PU.jsx)(dU.d, {
               name: "plus"
-            }), FD(`creatorMonetise:add_${aD}`)]
+            }), KU(`creatorMonetise:add_${aU}`)]
           })]
-        }), ID && WD && (0, tD.jsx)("div", {
+        }), DU && TU && (0, PU.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: FD(`creatorMonetise:full_${aD}`, {
-            count: CD.p[aD]
+          children: KU(`creatorMonetise:full_${aU}`, {
+            count: MU.m[aU]
           })
-        }), 0 === bD.length && !ID && (0, tD.jsx)("div", {
+        }), 0 === rU.length && !DU && (0, PU.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: FD(`creatorMonetise:none_${aD}`)
-        }), wD && (0, tD.jsx)(aE, {
-          iK: AD
-        }), bD.length > 0 && (0, tD.jsx)("ul", {
+          children: KU(`creatorMonetise:none_${aU}`)
+        }), fU && (0, PU.jsx)(ap, {
+          uF: qU
+        }), rU.length > 0 && (0, PU.jsx)("ul", {
           className: "CreatorProductRows",
-          children: bD.map((DD => {
-            var ED;
-            return (0, tD.jsx)(DE.c, {
-              product: DD,
-              count: null === vD ? null : null !== (ED = vD.get(DD.sku)) && void 0 !== ED ? ED : 0,
-              assets: nD,
-              isDeveloper: uD,
-              onEdit: ID ? MD : void 0,
-              onProduct: yD,
-              onDeleted: SD
-            }, DD.sku)
+          children: rU.map((UU => {
+            var pU;
+            return (0, PU.jsx)(Up.b, {
+              product: UU,
+              count: null === HU ? null : null !== (pU = HU.get(UU.sku)) && void 0 !== pU ? pU : 0,
+              assets: sU,
+              isDeveloper: vU,
+              onEdit: DU ? WU : void 0,
+              onProduct: AU,
+              onDeleted: nU
+            }, UU.sku)
           }))
-        }), void 0 !== VD && (null === VD || null !== ND) && (0, tD.jsx)(OD, {
-          kind: aD,
-          game: kD,
-          product: ND,
-          assets: nD,
-          onSaved: yD,
-          close: PD
+        }), void 0 !== bU && (null === bU || null !== RU) && (0, PU.jsx)(wU, {
+          kind: aU,
+          game: XU,
+          product: RU,
+          assets: sU,
+          onSaved: AU,
+          close: lU
         })]
       })
     }
-    var mE = aD(442),
-      kE = aD(4904),
-      TE = aD(10429);
-    const vE = [{
+    var cp = aU(467),
+      Xp = aU(5038),
+      dp = aU(10514);
+    const Hp = [{
         id: "superGems",
-        icon: (0, tD.jsx)(kE.g, {}),
+        icon: (0, PU.jsx)(Xp.n, {}),
         lead: !0
       }, {
         id: "members",
-        icon: (0, tD.jsx)(TD.e, {
+        icon: (0, PU.jsx)(dU.d, {
           name: "user-group"
         })
       }, {
         id: "coresDelegated",
-        icon: (0, tD.jsx)(kE.e, {})
+        icon: (0, PU.jsx)(Xp.f, {})
       }],
-      nE = [{
+      sp = [{
         id: "total",
-        icon: (0, tD.jsx)(TD.e, {
+        icon: (0, PU.jsx)(dU.d, {
           name: "coins"
         }),
         lead: !0
-      }, ...TE.f];
+      }, ...dp.g];
 
-    function sE(DD) {
+    function hp(UU) {
       let {
-        label: ED,
-        icon: aD,
-        value: cD,
-        lead: mD
-      } = DD;
-      return (0, tD.jsxs)(FD.c, {
+        label: pU,
+        icon: aU,
+        value: EU,
+        lead: cU
+      } = UU;
+      return (0, PU.jsxs)(KU.e, {
         level: 2,
         surface: "card",
         as: "li",
-        className: WD()("StudioMonetiseSalesStat", {
-          StudioMonetiseSalesStatLead: mD
+        className: TU()("StudioMonetiseSalesStat", {
+          StudioMonetiseSalesStatLead: cU
         }),
-        children: [(0, tD.jsxs)("span", {
+        children: [(0, PU.jsxs)("span", {
           className: "StudioMonetiseSalesStatLabel",
-          children: [aD, ED]
-        }), (0, tD.jsx)("span", {
+          children: [aU, pU]
+        }), (0, PU.jsx)("span", {
           className: "StudioMonetiseSalesStatValue",
-          children: cD
+          children: EU
         })]
       })
     }
 
-    function IE(DD) {
+    function Dp(UU) {
       let {
-        state: ED,
-        hasApproved: aD,
-        earnings: cD
-      } = DD;
+        state: pU,
+        hasApproved: aU,
+        earnings: EU
+      } = UU;
       const {
-        t: kD
-      } = (0, mD.H)(), vD = "loaded" === ED.status && (ED.data.superGems > 0 || ED.data.bySku.length > 0);
-      return aD || vD || "error" === ED.status ? (0, tD.jsxs)("section", {
+        t: XU
+      } = (0, cU.J)(), HU = "loaded" === pU.status && (pU.data.superGems > 0 || pU.data.bySku.length > 0);
+      return aU || HU || "error" === pU.status ? (0, PU.jsxs)("section", {
         className: "StudioMonetiseSection StudioMonetiseSales",
-        children: [(0, tD.jsxs)("h2", {
+        children: [(0, PU.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, tD.jsx)(TD.e, {
+          children: [(0, PU.jsx)(dU.d, {
             name: "coins"
-          }), kD("creatorMonetise:salesTitle")]
-        }), (0, tD.jsx)("ul", {
+          }), XU("creatorMonetise:salesTitle")]
+        }), (0, PU.jsx)("ul", {
           className: "StudioMonetiseSalesStats",
-          children: vE.map((DD => {
+          children: Hp.map((UU => {
             let {
-              id: aD,
-              icon: cD,
-              lead: mD
-            } = DD;
-            return (0, tD.jsx)(sE, {
-              label: kD(`creatorMonetise:sales_${aD}`),
-              icon: cD,
-              value: "loaded" === ED.status ? ED.data[aD].toLocaleString() : "\u2026",
-              lead: mD
-            }, aD)
+              id: aU,
+              icon: EU,
+              lead: cU
+            } = UU;
+            return (0, PU.jsx)(hp, {
+              label: XU(`creatorMonetise:sales_${aU}`),
+              icon: EU,
+              value: "loaded" === pU.status ? pU.data[aU].toLocaleString() : "\u2026",
+              lead: cU
+            }, aU)
           }))
-        }), "error" === ED.status && (0, tD.jsx)("p", {
+        }), "error" === pU.status && (0, PU.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: kD("creatorMonetise:salesFailed")
-        }), null !== cD && (0, tD.jsxs)(tD.Fragment, {
-          children: [(0, tD.jsx)("ul", {
+          children: XU("creatorMonetise:salesFailed")
+        }), null !== EU && (0, PU.jsxs)(PU.Fragment, {
+          children: [(0, PU.jsx)("ul", {
             className: "StudioMonetiseSalesStats",
-            children: nE.map((DD => {
+            children: sp.map((UU => {
               let {
-                id: ED,
-                icon: aD,
-                lead: mD
-              } = DD;
-              return (0, tD.jsx)(sE, {
-                label: kD(`creatorMonetise:earningsPerPlayer_${ED}`),
-                icon: aD,
-                value: (0, TE.h)(cD[ED]),
-                lead: mD
-              }, ED)
+                id: pU,
+                icon: aU,
+                lead: cU
+              } = UU;
+              return (0, PU.jsx)(hp, {
+                label: XU(`creatorMonetise:earningsPerPlayer_${pU}`),
+                icon: aU,
+                value: (0, dp.k)(EU[pU]),
+                lead: cU
+              }, pU)
             }))
-          }), (0, tD.jsx)("p", {
+          }), (0, PU.jsx)("p", {
             className: "StudioMonetiseSalesNote",
-            children: kD("creatorMonetise:earningsPerPlayerNote", {
-              days: mE.hb
+            children: XU("creatorMonetise:earningsPerPlayerNote", {
+              days: cp.sb
             })
           })]
-        }), null === cD && (0, tD.jsx)("p", {
+        }), null === EU && (0, PU.jsx)("p", {
           className: "StudioMonetiseSalesNote",
-          children: kD("creatorMonetise:earningsPerPlayerNone", {
-            days: mE.hb
+          children: XU("creatorMonetise:earningsPerPlayerNone", {
+            days: cp.sb
           })
         })]
       }) : null
     }
-    const uE = [];
+    const vp = [];
 
-    function yE(DD) {
+    function Ap(UU) {
       let {
-        status: ED
-      } = DD;
+        status: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, mD.H)(), [kD, vD] = (0, cD.useState)(!1), nD = (0, dD.j)(), yD = (0, SD.w)(ED, !nD).canAccept, CD = (0, tD.jsxs)(tD.Fragment, {
-        children: [(0, tD.jsx)(TD.e, {
-          name: SD.t.icon
-        }), aD(SD.t.labelKey)]
+        t: aU
+      } = (0, cU.J)(), [XU, HU] = (0, EU.useState)(!1), sU = (0, OU.p)(), AU = (0, nU.u)(pU, !sU).canAccept, MU = (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsx)(dU.d, {
+          name: nU.r.icon
+        }), aU(nU.r.labelKey)]
       });
-      return (0, tD.jsxs)("div", {
+      return (0, PU.jsxs)("div", {
         className: "StudioGameMonetiseEnable",
-        children: [(0, tD.jsx)("p", {
-          children: aD(null !== ED.agreement ? "creatorMonetise:reacceptLine" : SD.t.lineKey)
-        }), yD && (0, tD.jsx)(sD.m, {
+        children: [(0, PU.jsx)("p", {
+          children: aU(null !== pU.agreement ? "creatorMonetise:reacceptLine" : nU.r.lineKey)
+        }), AU && (0, PU.jsx)(hU.j, {
           onClick: () => {
-            vD(!0)
+            HU(!0)
           },
-          children: CD
-        }), !yD && !nD && (0, tD.jsx)(sD.m, {
-          to: ID.u.monetise,
-          children: CD
-        }), nD && (0, tD.jsx)(sD.m, {
+          children: MU
+        }), !AU && !sU && (0, PU.jsx)(hU.j, {
+          to: DU.A.monetise,
+          children: MU
+        }), sU && (0, PU.jsx)(hU.j, {
           disabled: !0,
-          children: CD
-        }), kD && (0, tD.jsx)(uD.c, {
+          children: MU
+        }), XU && (0, PU.jsx)(vU.b, {
           close: () => {
-            vD(!1)
+            HU(!1)
           },
           mode: {
             kind: "accept"
@@ -819,260 +819,260 @@ export const modules = {
       })
     }
 
-    function SE(DD) {
+    function np(UU) {
       let {
-        schematicId: ED,
-        gameName: aD,
-        published: nD,
-        earnings: sD,
-        isOwner: ID,
-        isDeveloper: uD,
-        load: yD
-      } = DD;
+        schematicId: pU,
+        gameName: aU,
+        published: sU,
+        earnings: hU,
+        isOwner: DU,
+        isDeveloper: vU,
+        load: AU
+      } = UU;
       const {
-        t: SD
-      } = (0, mD.H)(), {
-        state: CD,
-        onProduct: FD,
-        onDeleted: jD
-      } = yD, VD = (0, ZD.S)(ED), eD = (0, cD.useMemo)((() => "loaded" === VD.status ? new Map(VD.data.bySku.map((DD => {
+        t: nU
+      } = (0, cU.J)(), {
+        state: MU,
+        onProduct: KU,
+        onDeleted: VU
+      } = AU, bU = (0, mU.Q)(pU), CU = (0, EU.useMemo)((() => "loaded" === bU.status ? new Map(bU.data.bySku.map((UU => {
         let {
-          sku: ED,
-          count: aD
-        } = DD;
-        return [ED, aD]
-      }))) : null), [VD]), bD = (0, kD.e)(), WD = "loaded" === CD.status ? CD.data.products : uE, wD = (0, cD.useMemo)((() => ({
-        schematicId: ED,
-        name: aD,
-        published: nD,
-        products: WD
-      })), [ED, aD, nD, WD]);
-      if ("loading" === CD.status) return (0, tD.jsx)("div", {
+          sku: pU,
+          count: aU
+        } = UU;
+        return [pU, aU]
+      }))) : null), [bU]), rU = (0, XU.c)(), TU = "loaded" === MU.status ? MU.data.products : vp, fU = (0, EU.useMemo)((() => ({
+        schematicId: pU,
+        name: aU,
+        published: sU,
+        products: TU
+      })), [pU, aU, sU, TU]);
+      if ("loading" === MU.status) return (0, PU.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, tD.jsx)(vD.c, {})
+        children: (0, PU.jsx)(HU.c, {})
       });
-      if ("error" === CD.status) return (0, tD.jsx)("div", {
+      if ("error" === MU.status) return (0, PU.jsx)("div", {
         className: "StudioPageMessage",
-        children: SD("creatorMonetise:productsFailed")
+        children: nU("creatorMonetise:productsFailed")
       });
-      const MD = WD.some((DD => "approved" === DD.status)),
-        AD = uD && !ID && WD.some((DD => (0, gD.p)(DD)));
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [AD && (0, tD.jsx)("div", {
+      const WU = TU.some((UU => "approved" === UU.status)),
+        qU = vU && !DU && TU.some((UU => (0, gU.i)(UU)));
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [qU && (0, PU.jsx)("div", {
           className: "StudioMonetiseDevNote SmallTextLight",
-          children: SD("creatorMonetise:devOnly")
-        }), MD && !nD && (0, tD.jsxs)("div", {
+          children: nU("creatorMonetise:devOnly")
+        }), WU && !sU && (0, PU.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, tD.jsx)(TD.e, {
+          children: [(0, PU.jsx)(dU.d, {
             name: "lock"
-          }), SD("creatorMonetise:gameUnpublished")]
-        }), (0, tD.jsx)(IE, {
-          state: VD,
-          hasApproved: MD,
-          earnings: sD
-        }), (0, tD.jsx)(cE, {
+          }), nU("creatorMonetise:gameUnpublished")]
+        }), (0, PU.jsx)(Dp, {
+          state: bU,
+          hasApproved: WU,
+          earnings: hU
+        }), (0, PU.jsx)(Ep, {
           kind: "product",
-          game: wD,
-          countBySku: eD,
-          assets: bD,
-          canEdit: ID,
-          isDeveloper: uD,
-          onProduct: FD,
-          onDeleted: jD
-        }), (0, tD.jsx)(cE, {
+          game: fU,
+          countBySku: CU,
+          assets: rU,
+          canEdit: DU,
+          isDeveloper: vU,
+          onProduct: KU,
+          onDeleted: VU
+        }), (0, PU.jsx)(Ep, {
           kind: "membership",
-          game: wD,
-          countBySku: eD,
-          assets: bD,
-          canEdit: ID,
-          isDeveloper: uD,
-          onProduct: FD,
-          onDeleted: jD
-        }), uD && !ID && (0, tD.jsxs)("div", {
+          game: fU,
+          countBySku: CU,
+          assets: rU,
+          canEdit: DU,
+          isDeveloper: vU,
+          onProduct: KU,
+          onDeleted: VU
+        }), vU && !DU && (0, PU.jsxs)("div", {
           className: "StudioGameMonetiseCreatorLinks",
-          children: [(0, tD.jsx)(CE, {
-            ownerDbId: CD.data.ownerDbId
-          }), (0, tD.jsx)(dD.e, {
-            to: (0, xD.i)(ED, !0)
+          children: [(0, PU.jsx)(Mp, {
+            ownerDbId: MU.data.ownerDbId
+          }), (0, PU.jsx)(OU.h, {
+            to: (0, iU.f)(pU, !0)
           })]
         })]
       })
     }
 
-    function CE(DD) {
+    function Mp(UU) {
       let {
-        ownerDbId: ED
-      } = DD;
+        ownerDbId: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, mD.H)();
-      return (0, tD.jsxs)(nD.LinkPreserveSearch, {
+        t: aU
+      } = (0, cU.J)();
+      return (0, PU.jsxs)(sU.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: (0, xD.e)(ED),
-        children: [aD("creatorMonetise:creatorDashboard"), (0, tD.jsx)(TD.e, {
+        to: (0, iU.d)(pU),
+        children: [aU("creatorMonetise:creatorDashboard"), (0, PU.jsx)(dU.d, {
           name: "arrow-right"
         })]
       })
     }
 
-    function FE(DD) {
-      return (0, tD.jsx)(SE, {
-        ...DD,
-        load: (0, ZD.K)(DD.schematicId)
+    function Kp(UU) {
+      return (0, PU.jsx)(np, {
+        ...UU,
+        load: (0, mU.I)(UU.schematicId)
       })
     }
 
-    function jE(DD) {
+    function Vp(UU) {
       let {
-        isDeveloper: ED,
-        viewed: aD,
-        ...cD
-      } = DD;
+        isDeveloper: pU,
+        viewed: aU,
+        ...EU
+      } = UU;
       const {
-        t: kD
-      } = (0, mD.H)(), TD = (0, SD.y)(null === aD || void 0 === aD ? void 0 : aD.owner, {
+        t: XU
+      } = (0, cU.J)(), dU = (0, nU.w)(null === aU || void 0 === aU ? void 0 : aU.owner, {
         refresh: !0
       });
-      if ("loading" === TD.kind) return (0, tD.jsx)("div", {
+      if ("loading" === dU.kind) return (0, PU.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, tD.jsx)(vD.c, {})
+        children: (0, PU.jsx)(HU.c, {})
       });
-      if ("error" === TD.kind) return (0, tD.jsx)("div", {
+      if ("error" === dU.kind) return (0, PU.jsx)("div", {
         className: "StudioPageMessage",
-        children: kD("creatorMonetise:failedToLoad")
+        children: XU("creatorMonetise:failedToLoad")
       });
       const {
-        tab: nD
-      } = TD.status;
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: ["monetiseManage" === nD && void 0 === aD && (0, tD.jsx)(FE, {
-          ...cD,
+        tab: sU
+      } = dU.status;
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: ["monetiseManage" === sU && void 0 === aU && (0, PU.jsx)(Kp, {
+          ...EU,
           isOwner: !0,
-          isDeveloper: ED
-        }), "monetiseManage" === nD && void 0 !== aD && (0, tD.jsx)(SE, {
-          ...cD,
+          isDeveloper: pU
+        }), "monetiseManage" === sU && void 0 !== aU && (0, PU.jsx)(np, {
+          ...EU,
           isOwner: !0,
-          isDeveloper: ED,
-          load: aD.load
-        }), "monetiseRevoked" === nD && (0, tD.jsx)(yD.d, {
-          status: TD.status
-        }), "monetiseOnboarding" === nD && (0, tD.jsx)(yE, {
-          status: TD.status
+          isDeveloper: pU,
+          load: aU.load
+        }), "monetiseRevoked" === sU && (0, PU.jsx)(AU.d, {
+          status: dU.status
+        }), "monetiseOnboarding" === sU && (0, PU.jsx)(Ap, {
+          status: dU.status
         })]
       })
     }
 
-    function VE(DD) {
+    function bp(UU) {
       let {
-        onOwnerKnown: ED,
-        ...aD
-      } = DD;
+        onOwnerKnown: pU,
+        ...aU
+      } = UU;
       const {
-        t: kD
-      } = (0, mD.H)(), TD = (0, ZD.K)(aD.schematicId), nD = "loaded" === TD.state.status ? TD.state.data.ownerDbId : null;
-      return (0, cD.useEffect)((() => {
-        null !== nD && (null === ED || void 0 === ED || ED(nD))
-      }), [nD, ED]), "loading" === TD.state.status ? (0, tD.jsx)("div", {
+        t: XU
+      } = (0, cU.J)(), dU = (0, mU.I)(aU.schematicId), sU = "loaded" === dU.state.status ? dU.state.data.ownerDbId : null;
+      return (0, EU.useEffect)((() => {
+        null !== sU && (null === pU || void 0 === pU || pU(sU))
+      }), [sU, pU]), "loading" === dU.state.status ? (0, PU.jsx)("div", {
         className: "StudioPageLoader",
-        children: (0, tD.jsx)(vD.c, {})
-      }) : "error" === TD.state.status ? (0, tD.jsx)("div", {
+        children: (0, PU.jsx)(HU.c, {})
+      }) : "error" === dU.state.status ? (0, PU.jsx)("div", {
         className: "StudioPageMessage",
-        children: kD("creatorMonetise:productsFailed")
-      }) : (0, tD.jsx)(jE, {
-        ...aD,
+        children: XU("creatorMonetise:productsFailed")
+      }) : (0, PU.jsx)(Vp, {
+        ...aU,
         isDeveloper: !1,
         viewed: {
-          owner: TD.state.data.ownerDbId,
-          load: TD
+          owner: dU.state.data.ownerDbId,
+          load: dU
         }
       })
     }
 
-    function eE(DD) {
+    function Cp(UU) {
       let {
-        isOwner: ED,
-        isDeveloper: aD,
-        onOwnerKnown: cD,
-        ...mD
-      } = DD;
-      const kD = (0, dD.j)();
-      return (0, tD.jsxs)("div", {
+        isOwner: pU,
+        isDeveloper: aU,
+        onOwnerKnown: EU,
+        ...cU
+      } = UU;
+      const XU = (0, OU.p)();
+      return (0, PU.jsxs)("div", {
         className: "StudioMonetise StudioGameMonetise",
-        children: [kD && (0, tD.jsx)(VE, {
-          ...mD,
-          onOwnerKnown: cD
-        }), !kD && ED && (0, tD.jsx)(jE, {
-          ...mD,
-          isDeveloper: aD
-        }), !kD && !ED && (0, tD.jsx)(FE, {
-          ...mD,
+        children: [XU && (0, PU.jsx)(bp, {
+          ...cU,
+          onOwnerKnown: EU
+        }), !XU && pU && (0, PU.jsx)(Vp, {
+          ...cU,
+          isDeveloper: aU
+        }), !XU && !pU && (0, PU.jsx)(Kp, {
+          ...cU,
           isOwner: !1,
-          isDeveloper: aD
+          isDeveloper: aU
         })]
       })
     }
   },
-  10429: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => uD,
-      f: () => ID,
-      h: () => sD
+  10514: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => vU,
+      g: () => DU,
+      k: () => hU
     });
-    var cD = aD(10419),
-      mD = aD(715),
-      kD = aD(1522),
-      TD = aD(4904),
-      vD = aD(1883),
-      nD = aD(1435);
+    var EU = aU(10506),
+      cU = aU(768),
+      XU = aU(1609),
+      dU = aU(5038),
+      HU = aU(1906),
+      sU = aU(1455);
 
-    function sD(DD) {
-      const ED = (0, cD.c)(DD);
-      return 0 === ED ? (0, mD.I)(Math.round(DD)) : DD.toLocaleString(void 0, {
-        minimumFractionDigits: ED,
-        maximumFractionDigits: ED
+    function hU(UU) {
+      const pU = (0, EU.c)(UU);
+      return 0 === pU ? (0, cU.H)(Math.round(UU)) : UU.toLocaleString(void 0, {
+        minimumFractionDigits: pU,
+        maximumFractionDigits: pU
       })
     }
-    const ID = [{
+    const DU = [{
       id: "superGems",
-      icon: (0, nD.jsx)(TD.g, {})
+      icon: (0, sU.jsx)(dU.n, {})
     }, {
       id: "memberCores",
-      icon: (0, nD.jsx)(TD.e, {})
+      icon: (0, sU.jsx)(dU.f, {})
     }];
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        earnings: ED
-      } = DD;
+        earnings: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, kD.H)();
-      return null === ED ? (0, nD.jsx)("td", {
+        t: aU
+      } = (0, XU.J)();
+      return null === pU ? (0, sU.jsx)("td", {
         children: "-"
-      }) : (0, nD.jsxs)("td", {
+      }) : (0, sU.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, nD.jsx)("div", {
+        children: [(0, sU.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: sD(ED.total)
-        }), (0, nD.jsx)("div", {
+          children: hU(pU.total)
+        }), (0, sU.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: ID.map((DD => {
+          children: DU.map((UU => {
             let {
-              id: cD,
-              icon: mD
-            } = DD;
-            const kD = aD(`creatorMonetise:earningsPerPlayer_${cD}`),
-              TD = sD(ED[cD]);
-            return (0, nD.jsx)(vD.d, {
-              tooltipInner: kD,
+              id: EU,
+              icon: cU
+            } = UU;
+            const XU = aU(`creatorMonetise:earningsPerPlayer_${EU}`),
+              dU = hU(pU[EU]);
+            return (0, sU.jsx)(HU.g, {
+              tooltipInner: XU,
               hoverOnly: !0,
-              children: (0, nD.jsxs)("span", {
+              children: (0, sU.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${kD}: ${TD}`,
-                children: [mD, TD]
+                "aria-label": `${XU}: ${dU}`,
+                children: [cU, dU]
               })
-            }, cD)
+            }, EU)
           }))
         })]
       })
@@ -1080,4 +1080,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

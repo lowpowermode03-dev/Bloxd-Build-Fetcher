@@ -1,582 +1,662 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  10738: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => vD,
-      f: () => nD
+  10854: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      h: () => hU
     });
-    var cD = aD(5801),
-      mD = aD(4800),
-      kD = aD(6001),
-      TD = aD(1435);
+    var EU = aU(5915),
+      cU = aU(4937),
+      XU = aU(6098),
+      dU = aU(1455);
 
-    function vD(DD) {
+    function HU(UU) {
+      switch (UU.kind) {
+        case "xpBoost":
+          return {
+            kind: "xpBoost", multiplier: UU.multiplier
+          };
+        case "gameGold":
+          return {
+            kind: "gameCurrency", currency: UU.currency, amount: UU.amount
+          };
+        default:
+          return null
+      }
+    }
+
+    function sU(UU) {
       let {
-        item: ED
-      } = DD;
-      if ("giftVoucher" === ED.kind) {
-        const DD = (0, cD.e)(ED.pack);
-        return null === DD ? null : (0, TD.jsx)("img", {
+        item: pU
+      } = UU;
+      if ("giftVoucher" === pU.kind) {
+        const UU = (0, EU.e)(pU.pack);
+        return null === UU ? null : (0, dU.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: DD,
+          src: UU,
           alt: "",
           draggable: !1
         })
       }
-      const aD = function(DD) {
-        switch (DD.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: DD.multiplier
-            };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: DD.currency, amount: DD.amount
-            };
-          default:
-            return null
-        }
-      }(ED);
-      return null === aD ? null : (0, TD.jsx)(kD.c, {
-        reward: aD
+      const aU = HU(pU);
+      return null === aU ? null : (0, dU.jsx)(XU.d, {
+        reward: aU
       })
     }
 
-    function nD(DD, ED) {
-      switch (DD.kind) {
+    function hU(UU, pU) {
+      switch (UU.kind) {
         case "giftVoucher":
           return {
-            title: (0, mD.k)(DD.pack), detail: ED("metaInventory:voucherDetail")
+            title: (0, cU.h)(UU.pack), detail: pU("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: ED("metaInventory:xpBoostTitle", {
-              multiplier: DD.multiplier
-            }), detail: ED("metaInventory:xpBoostDetail", {
-              minutes: DD.minutes
+            title: pU("metaInventory:xpBoostTitle", {
+              multiplier: UU.multiplier
+            }), detail: pU("metaInventory:xpBoostDetail", {
+              minutes: UU.minutes
             })
           };
         case "gameGold":
           return {
-            title: ED(`metaInventory:goldTitle_${DD.currency}`, {
-              amount: DD.amount
-            }), detail: ED(`metaInventory:goldArrives_${DD.currency}`)
+            title: pU(`metaInventory:goldTitle_${UU.currency}`, {
+              amount: UU.amount
+            }), detail: pU(`metaInventory:goldArrives_${UU.currency}`)
           }
       }
     }
   },
-  10746: (DD, ED, aD) => {
-    function cD(DD) {
-      switch (DD.kind) {
+  10857: (UU, pU, aU) => {
+    function EU(UU) {
+      switch (UU.kind) {
         case "giftVoucher":
-          return `voucher:${DD.pack}`;
+          return `voucher:${UU.pack}`;
         case "xpBoost":
-          return `boost:${DD.multiplier}:${DD.minutes}`;
+          return `boost:${UU.multiplier}:${UU.minutes}`;
         case "gameGold":
-          return `gold:${DD.currency}:${DD.amount}`
+          return `gold:${UU.currency}:${UU.amount}`
       }
     }
 
-    function mD(DD) {
-      const ED = new Map;
-      for (const mD of DD) {
-        var aD;
-        const DD = cD(mD);
-        ED.set(DD, [...null !== (aD = ED.get(DD)) && void 0 !== aD ? aD : [], mD])
+    function cU(UU) {
+      const pU = new Map;
+      for (const cU of UU) {
+        var aU;
+        const UU = EU(cU);
+        pU.set(UU, [...null !== (aU = pU.get(UU)) && void 0 !== aU ? aU : [], cU])
       }
-      return [...ED.entries()].map((DD => {
-        let [ED, aD] = DD;
+      return [...pU.entries()].map((UU => {
+        let [pU, aU] = UU;
         return {
-          key: ED,
-          items: [...aD].sort(((DD, ED) => {
-            var aD, cD;
-            return (null !== (aD = DD.expiresAt) && void 0 !== aD ? aD : 1 / 0) - (null !== (cD = ED.expiresAt) && void 0 !== cD ? cD : 1 / 0) || DD.createdAt - ED.createdAt
+          key: pU,
+          items: [...aU].sort(((UU, pU) => {
+            var aU, EU;
+            return (null !== (aU = UU.expiresAt) && void 0 !== aU ? aU : 1 / 0) - (null !== (EU = pU.expiresAt) && void 0 !== EU ? EU : 1 / 0) || UU.createdAt - pU.createdAt
           }))
         }
       }))
     }
-    aD.d(ED, {
-      e: () => mD
+    aU.d(pU, {
+      c: () => cU
     })
   },
-  39741: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => SD
+  40010: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => nU
     });
-    var cD = aD(70),
-      mD = aD(1574),
-      kD = aD(1522),
-      TD = aD(104),
-      vD = aD(39746),
-      nD = aD(1454),
-      sD = aD(2012),
-      ID = aD(2361),
-      uD = aD(1911),
-      yD = aD(1435);
+    var EU = aU(76),
+      cU = aU(1641),
+      XU = aU(1609),
+      dU = aU(106),
+      HU = aU(40018),
+      sU = aU(1482),
+      hU = aU(2018),
+      DU = aU(2370),
+      vU = aU(1932),
+      AU = aU(1455);
 
-    function SD(DD) {
-      var ED;
+    function nU(UU) {
+      var pU;
       let {
-        onRenamed: aD,
-        passEscape: SD = !1,
-        autoFocus: CD = !1
-      } = DD;
+        onRenamed: aU,
+        passEscape: nU = !1,
+        autoFocus: MU = !1
+      } = UU;
       const {
-        t: FD
-      } = (0, kD.H)(), {
-        userContext: jD
-      } = (0, nD.d)(), [VD, eD] = (0, cD.useState)(null !== (ED = jD.getPlayerName()) && void 0 !== ED ? ED : ""), [bD, WD] = (0, cD.useState)(null), [wD, MD] = (0, cD.useState)(!1), AD = (0, cD.useRef)(null), PD = (0, cD.useRef)(aD);
-      PD.current = aD;
-      const ND = (0, cD.useRef)(!0);
+        t: KU
+      } = (0, XU.J)(), {
+        userContext: VU
+      } = (0, sU.d)(), [bU, CU] = (0, EU.useState)(null !== (pU = VU.getPlayerName()) && void 0 !== pU ? pU : ""), [rU, TU] = (0, EU.useState)(null), [fU, WU] = (0, EU.useState)(!1), qU = (0, EU.useRef)(null), lU = (0, EU.useRef)(aU);
+      lU.current = aU;
+      const RU = (0, EU.useRef)(!0);
 
-      function GD(DD) {
-        DD !== VD && ((0, mD.o)(DD) ? (DD = (0, mD.p)(DD), WD(FD("homePage:nameCharacters"))) : WD(null), AD.current && AD.current.value.slice(0, mD.j) !== DD && (AD.current.value = DD), eD(DD))
+      function FU(UU) {
+        UU !== bU && ((0, cU.k)(UU) ? (UU = (0, cU.m)(UU), TU(KU("homePage:nameCharacters"))) : TU(null), qU.current && qU.current.value.slice(0, cU.g) !== UU && (qU.current.value = UU), CU(UU))
       }
-      return (0, cD.useEffect)((() => (ND.current = !0, () => {
-        ND.current = !1
-      })), []), (0, cD.useEffect)((() => {
-        var DD;
-        eD(null !== (DD = jD.getPlayerName()) && void 0 !== DD ? DD : "")
-      }), [jD]), (0, cD.useEffect)((() => {
-        const DD = AD.current;
-        CD && DD && (DD.focus(), DD.setSelectionRange(DD.value.length, DD.value.length))
-      }), []), (0, yD.jsxs)(yD.Fragment, {
-        children: [(0, yD.jsxs)("div", {
+      return (0, EU.useEffect)((() => (RU.current = !0, () => {
+        RU.current = !1
+      })), []), (0, EU.useEffect)((() => {
+        var UU;
+        CU(null !== (UU = VU.getPlayerName()) && void 0 !== UU ? UU : "")
+      }), [VU]), (0, EU.useEffect)((() => {
+        const UU = qU.current;
+        MU && UU && (UU.focus(), UU.setSelectionRange(UU.value.length, UU.value.length))
+      }), []), (0, AU.jsxs)(AU.Fragment, {
+        children: [(0, AU.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, yD.jsxs)("div", {
+          children: [(0, AU.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [TD.featureFlags.canChangeName && (0, yD.jsx)(ID.c, {
+            children: [dU.featureFlags.canChangeName && (0, AU.jsx)(DU.e, {
               className: "EnterName",
-              placeholderText: FD("homePage:enterName"),
-              maxLength: mD.j,
-              defaultValue: VD,
-              onValueChange: DD => {
-                GD(DD)
+              placeholderText: KU("homePage:enterName"),
+              maxLength: cU.g,
+              defaultValue: bU,
+              onValueChange: UU => {
+                FU(UU)
               },
-              forcedText: wD || !TD.featureFlags.canChangeName ? VD : null,
+              forcedText: fU || !dU.featureFlags.canChangeName ? bU : null,
               blurOnEnter: !0,
-              passEscape: SD,
-              domRef: AD
-            }), (0, yD.jsx)(sD.h, {
+              passEscape: nU,
+              domRef: qU
+            }), (0, AU.jsx)(hU.c, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                GD((0, mD.f)())
+                FU((0, cU.d)())
               },
-              children: (0, yD.jsx)(uD.e, {
+              children: (0, AU.jsx)(vU.d, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !TD.featureFlags.canChangeName && (0, yD.jsx)("div", {
+            }), !dU.featureFlags.canChangeName && (0, AU.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, mD.e)(VD, !TD.featureFlags.canSeeRealPlayerNames)
+              children: (0, cU.b)(bU, !dU.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, yD.jsx)(sD.h, {
+          }), (0, AU.jsx)(hU.c, {
             className: "ChooseNameButton",
-            disabled: wD || VD === jD.getPlayerName(),
+            disabled: fU || bU === VU.getPlayerName(),
             onClick: () => {
-              VD.length < mD.n ? WD(FD("homePage:changeNameMinLengthError", {
-                length: mD.n
-              })) : VD.length > mD.j ? WD(FD("homePage:changeNameMaxLengthError", {
-                length: mD.j
-              })) : (MD(!0), WD(null), (0, vD.i)(jD, VD).then((DD => {
-                var ED;
-                "changed" === DD.outcome && (null === (ED = PD.current) || void 0 === ED || ED.call(PD, DD.name));
-                ND.current && (MD(!1), "taken" === DD.outcome ? WD(FD("homePage:nameTaken")) : "refused" === DD.outcome ? WD(DD.message) : "failed" === DD.outcome && WD(FD((0, vD.g)(DD.failure))))
+              bU.length < cU.j ? TU(KU("homePage:changeNameMinLengthError", {
+                length: cU.j
+              })) : bU.length > cU.g ? TU(KU("homePage:changeNameMaxLengthError", {
+                length: cU.g
+              })) : (WU(!0), TU(null), (0, HU.f)(VU, bU).then((UU => {
+                var pU;
+                "changed" === UU.outcome && (null === (pU = lU.current) || void 0 === pU || pU.call(lU, UU.name));
+                RU.current && (WU(!1), "taken" === UU.outcome ? TU(KU("homePage:nameTaken")) : "refused" === UU.outcome ? TU(UU.message) : "failed" === UU.outcome && TU(KU((0, HU.d)(UU.failure))))
               })))
             },
-            children: FD("general:choose")
+            children: KU("general:choose")
           })]
-        }), bD && (0, yD.jsx)("div", {
+        }), rU && (0, AU.jsx)("div", {
           className: "ChooseAccNameError",
-          children: bD
+          children: rU
         })]
       })
     }
   },
-  39758: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => uD,
-      f: () => ID
+  40024: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => vU,
+      h: () => DU
     });
-    var cD = aD(1522),
-      mD = aD(104),
-      kD = aD(7898),
-      TD = aD(1454),
-      vD = aD(2012),
-      nD = aD(1911),
-      sD = aD(1435);
+    var EU = aU(1609),
+      cU = aU(106),
+      XU = aU(8025),
+      dU = aU(1482),
+      HU = aU(2018),
+      sU = aU(1932),
+      hU = aU(1455);
 
-    function ID(DD) {
-      return mD.featureFlags.useLogin && (null !== DD.loggedInInfo || DD.isLoggedIn())
+    function DU(UU) {
+      return cU.featureFlags.useLogin && (null !== UU.loggedInInfo || UU.isLoggedIn())
     }
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        className: ED
-      } = DD;
+        className: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, cD.H)(), {
-        userContext: mD
-      } = (0, TD.d)();
-      return ID(mD) ? (0, sD.jsxs)(vD.R, {
+        t: aU
+      } = (0, EU.J)(), {
+        userContext: cU
+      } = (0, dU.d)();
+      return DU(cU) ? (0, hU.jsxs)(HU.K, {
         onClick: () => {
-          (0, kD.c)(mD.whamm)
+          (0, XU.g)(cU.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: mD.type
+          value: cU.type
         },
-        className: ED,
-        children: [(0, sD.jsx)(nD.e, {
+        className: pU,
+        children: [(0, hU.jsx)(sU.d, {
           name: "right-from-bracket"
-        }), aD("auth:signOut")]
+        }), aU("auth:signOut")]
       }) : null
     }
   },
-  39738: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => ba
+  40006: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => Ya
     });
-    var cD = aD(70),
-      mD = aD(2092),
-      kD = aD(724),
-      TD = aD(2203),
-      vD = aD(5237),
-      nD = aD(5223),
-      sD = aD(1450),
-      ID = aD(2201),
-      uD = aD(5245),
-      yD = aD(7993),
-      SD = aD(1454),
-      CD = aD(2729),
-      FD = aD(715),
-      jD = aD(2025),
-      VD = aD(3798),
-      eD = aD(3852),
-      bD = aD(7929),
-      WD = aD(8243),
-      wD = aD(3407),
-      MD = aD(1399),
-      AD = aD.n(MD),
-      PD = aD(1522),
-      ND = aD(1911),
-      GD = aD(2012),
-      tD = aD(1435);
+    var EU = aU(76),
+      cU = aU(2082),
+      XU = aU(783),
+      dU = aU(2195),
+      HU = aU(5371),
+      sU = aU(5360),
+      hU = aU(1473),
+      DU = aU(2189),
+      vU = aU(5376),
+      AU = aU(8123),
+      nU = aU(1482),
+      MU = aU(2716),
+      KU = aU(768),
+      VU = aU(2027),
+      bU = aU(3817),
+      CU = aU(3855),
+      rU = aU(8060),
+      TU = aU(8392),
+      fU = aU(3455),
+      WU = aU(1423),
+      qU = aU.n(WU),
+      lU = aU(1609),
+      RU = aU(1932),
+      FU = aU(2018),
+      PU = aU(1455);
 
-    function KD(DD) {
+    function IU(UU) {
       let {
-        status: ED,
-        shownName: aD,
-        onRetry: cD
-      } = DD;
+        status: pU,
+        shownName: aU,
+        onRetry: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, PD.H)();
-      return (0, tD.jsxs)("div", {
+        t: cU
+      } = (0, lU.J)();
+      return (0, PU.jsxs)("div", {
         className: "PlayerProfileCentredMessage PlayerProfileError",
-        children: [(0, tD.jsx)(ND.e, {
+        children: [(0, PU.jsx)(RU.d, {
           name: "face-dizzy"
-        }), (0, tD.jsx)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "PlayerProfileErrorText",
-          children: "notFound" === ED ? mD("socialBar:playerNotFound", {
-            playerName: aD
-          }) : mD("playerProfile:loadFailed")
-        }), "failed" === ED && (0, tD.jsx)(GD.h, {
-          onClick: cD,
-          children: mD("general:tryAgain")
+          children: ["notFound" === pU && cU("socialBar:playerNotFound", {
+            playerName: aU
+          }), "deleted" === pU && cU("socialBar:playerDeletedAccount"), "failed" === pU && cU("playerProfile:loadFailed")]
+        }), "failed" === pU && (0, PU.jsx)(FU.c, {
+          onClick: EU,
+          children: cU("general:tryAgain")
         })]
       })
     }
-    var HD = aD(10946),
-      QD = aD(7715),
-      rD = aD(2062),
-      qD = aD(10851);
+    var ZU = aU(11080),
+      xU = aU(7827),
+      zU = aU(2056),
+      BU = aU(10973);
 
-    function BD(DD, ED, aD) {
-      return rD.b.setProfileVisibility(DD, ED, aD)
+    function uU(UU) {
+      return null !== UU && void 0 !== UU && UU.privacy ? UU.privacy : void 0 === (null === UU || void 0 === UU ? void 0 : UU.playDaysVisibility) ? null : {
+        playDays: UU.playDaysVisibility
+      }
     }
-    var JD = aD(10844),
-      RD = aD(2816),
-      XD = aD(7288),
-      oD = aD(104),
-      LD = aD(7739),
-      xD = aD(39741);
 
-    function iD(DD) {
-      let {
-        player: ED,
-        isEditing: aD,
-        onEdit: cD,
-        onClose: mD,
-        onRenamed: kD
-      } = DD;
+    function YU(UU, pU, aU) {
+      return zU.e.setProfileVisibility(UU, pU, aU)
+    }
+
+    function NU(UU, pU, aU, cU) {
       const {
-        t: TD
-      } = (0, PD.H)();
-      if (aD) return (0, tD.jsxs)("div", {
+        picks: XU,
+        setPick: dU
+      } = (0, BU.c)(UU, pU, YU, cU, "Failed to set profile visibility");
+      return {
+        privacy: (0, EU.useMemo)((() => null === aU ? null : {
+          ...aU,
+          ...XU
+        }), [aU, XU]),
+        setVisibility: dU
+      }
+    }
+    var LU = aU(10966),
+      GU = aU(2815),
+      SU = aU(7377),
+      iU = aU(106),
+      jU = aU(7844),
+      eU = aU(40010);
+
+    function QU(UU) {
+      let {
+        player: pU,
+        isEditing: aU,
+        onEdit: EU,
+        onClose: cU,
+        onRenamed: XU
+      } = UU;
+      const {
+        t: dU
+      } = (0, lU.J)();
+      if (aU) return (0, PU.jsxs)("div", {
         className: "PlayerProfileNameEditor",
-        children: [(0, tD.jsx)(xD.d, {
-          onRenamed: kD,
+        children: [(0, PU.jsx)(eU.b, {
+          onRenamed: XU,
           passEscape: !0,
           autoFocus: !0
-        }), (0, tD.jsx)(GD.Y, {
+        }), (0, PU.jsx)(FU.V, {
           className: "PlayerProfileNameEditorCancel",
-          onClick: mD,
-          children: TD("general:cancel")
+          onClick: cU,
+          children: dU("general:cancel")
         })]
       });
-      const vD = (0, tD.jsx)(CD.c, {
-          text: (0, FD.p)(ED.ranks, ED.name, ED.nameColour),
+      const HU = (0, PU.jsx)(MU.c, {
+          text: (0, KU.o)(pU.ranks, pU.name, pU.nameColour),
           breakNamesAtGaps: !0
         }),
-        nD = (0, tD.jsx)(ND.e, {
+        sU = (0, PU.jsx)(RU.d, {
           name: "pen",
           className: "PlayerProfileOwnNamePen"
         });
-      return cD ? (0, tD.jsxs)("button", {
+      return EU ? (0, PU.jsxs)("button", {
         type: "button",
         className: "PlayerProfileName PlayerProfileOwnName FullyFancyText",
-        title: TD("playerProfile:changeName"),
-        onClick: cD,
-        children: [vD, nD]
-      }) : (0, tD.jsxs)("div", {
+        title: dU("playerProfile:changeName"),
+        onClick: EU,
+        children: [HU, sU]
+      }) : (0, PU.jsxs)("div", {
         className: "PlayerProfileName PlayerProfileOwnName PlayerProfileOwnNameLoading FullyFancyText",
-        children: [vD, nD]
+        children: [HU, sU]
       })
     }
-    var zD = aD(1407),
-      fD = aD(4813),
-      lD = aD(39753),
-      hD = aD(2255);
-    const YD = 3e3;
+    var tU = aU(1428),
+      JU = aU(4954),
+      yU = aU(40021),
+      kU = aU(2265);
+    const oU = 3e3;
 
-    function UD(DD) {
+    function gU(UU) {
       let {
-        previewRef: ED,
-        isProfileLoading: aD,
-        isPageReady: mD,
-        onClosed: kD
-      } = DD;
+        previewRef: pU,
+        isProfileLoading: aU,
+        isPageReady: cU,
+        onClosed: XU
+      } = UU;
       const {
-        t: TD
-      } = (0, PD.H)(), {
-        userContext: vD
-      } = (0, SD.d)(), nD = (0, zD.j)(), sD = (0, cD.useRef)(null);
-      (0, cD.useEffect)((() => {
-        var DD;
-        const aD = sD.current;
-        !nD && aD && (sD.current = null, null !== (DD = ED.current) && void 0 !== DD && DD.isReady() && ED.current.setAllCosmetics(vD.getPlayerCosmetics()), aD.whenSaved().then((DD => {
-          "saved" === DD ? kD() : "failed" === DD && hD.h.showMessage({
+        t: dU
+      } = (0, lU.J)(), {
+        userContext: HU
+      } = (0, nU.d)(), sU = (0, tU.h)(), hU = (0, EU.useRef)(null);
+      (0, EU.useEffect)((() => {
+        var UU;
+        const aU = hU.current;
+        !sU && aU && (hU.current = null, null !== (UU = pU.current) && void 0 !== UU && UU.isReady() && pU.current.setAllCosmetics(HU.getPlayerCosmetics()), aU.whenSaved().then((UU => {
+          "saved" === UU ? XU() : "failed" === UU && kU.k.showMessage({
             translationKey: "homePage:saveOutfitFailed"
           })
         })))
-      }), [nD]);
-      const ID = () => {
-          sD.current = (0, lD.f)(), (0, fD.b)("profile")
+      }), [sU]);
+      const DU = () => {
+          hU.current = (0, yU.c)(), (0, JU.e)("profile")
         },
-        uD = (0, cD.useRef)(null);
-      return (0, cD.useEffect)((() => {
-        nD && (uD.current = null)
-      }), [nD]), (0, cD.useEffect)((() => {
-        if (!mD || null === uD.current) return;
-        const DD = setTimeout((() => {
-          var DD;
-          const ED = performance.now() - (null !== (DD = uD.current) && void 0 !== DD ? DD : -1 / 0);
-          uD.current = null, ED <= YD && ID()
+        vU = (0, EU.useRef)(null);
+      return (0, EU.useEffect)((() => {
+        sU && (vU.current = null)
+      }), [sU]), (0, EU.useEffect)((() => {
+        if (!cU || null === vU.current) return;
+        const UU = setTimeout((() => {
+          var UU;
+          const pU = performance.now() - (null !== (UU = vU.current) && void 0 !== UU ? UU : -1 / 0);
+          vU.current = null, pU <= oU && DU()
         }), 0);
         return () => {
-          clearTimeout(DD)
+          clearTimeout(UU)
         }
-      }), [mD]), (0, tD.jsxs)(GD.h, {
-        className: AD()("PlayerProfileCustomise", {
-          PlayerProfileCustomiseLoading: aD
+      }), [cU]), (0, PU.jsxs)(FU.c, {
+        className: qU()("PlayerProfileCustomise", {
+          PlayerProfileCustomiseLoading: aU
         }),
         onClick: () => {
-          mD ? ID() : uD.current = performance.now()
+          cU ? DU() : vU.current = performance.now()
         },
-        children: [(0, tD.jsx)(ND.e, {
+        children: [(0, PU.jsx)(RU.d, {
           name: "shirt"
-        }), TD("general:customize")]
+        }), dU("general:customize")]
       })
     }
-    var pD = aD(2964),
-      gD = aD(3118),
-      ZD = aD(39758),
-      OD = aD(1583);
+    var mU = aU(2978),
+      wU = aU(3149),
+      OU = aU(40024),
+      Up = aU(1651);
 
-    function dD(DD) {
-      let {
-        mode: ED
-      } = DD;
+    function pp(UU) {
       const {
-        t: aD
-      } = (0, PD.H)(), [mD, kD] = (0, cD.useState)(!1);
-      return "prominent" === ED ? (0, tD.jsxs)(OD.c, {
+        userContext: pU,
+        isUserContextUpdating: aU
+      } = (0, nU.d)(), EU = (0, mU.j)({
+        enabled: UU && !aU
+      });
+      return UU && null !== EU ? pU.isLoggedIn() ? EU.length > 0 ? "quiet" : iU.featureFlags.useLogin ? "quietSignOutOnly" : null : EU.length > 0 ? "prominent" : null : null
+    }
+
+    function ap(UU) {
+      let {
+        mode: pU
+      } = UU;
+      const {
+        t: aU
+      } = (0, lU.J)(), [cU, XU] = (0, EU.useState)(!1);
+      return "prominent" === pU ? (0, PU.jsxs)(Up.e, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "PlayerProfileLogin PlayerProfileLoginProminent",
-        children: [(0, tD.jsxs)("div", {
+        children: [(0, PU.jsxs)("div", {
           className: "PlayerProfileLoginHeadline",
-          children: [(0, tD.jsx)(ND.e, {
+          children: [(0, PU.jsx)(RU.d, {
             name: "triangle-exclamation",
             className: "PlayerProfileLoginHeadlineIcon"
-          }), aD("socialBar:logInToSaveProgress")]
-        }), (0, tD.jsx)("div", {
+          }), aU("socialBar:logInToSaveProgress")]
+        }), (0, PU.jsx)("div", {
           className: "PlayerProfileLoginBody SmallTextLight",
-          children: aD("savePrompt:popupBodyNoMinutes")
-        }), (0, tD.jsx)(gD.e, {
+          children: aU("savePrompt:popupBodyNoMinutes")
+        }), (0, PU.jsx)(wU.b, {
           showProgressUpdateMessage: !0
-        }), (0, tD.jsx)(ZD.b, {
+        }), (0, PU.jsx)(OU.d, {
           className: "PlayerProfileLoginSignOut"
         })]
-      }) : (0, tD.jsxs)("div", {
+      }) : (0, PU.jsxs)("div", {
         className: "PlayerProfileLogin PlayerProfileLoginQuiet",
-        children: [(0, tD.jsxs)(OD.c, {
+        children: [(0, PU.jsxs)(Up.e, {
           as: "button",
           level: 3,
           surface: "control",
           type: "button",
           className: "PlayerProfileLoginRow",
-          "aria-expanded": mD,
+          "aria-expanded": cU,
           onClick: () => {
-            kD(!mD)
+            XU(!cU)
           },
-          children: [(0, tD.jsx)("span", {
+          children: [(0, PU.jsx)("span", {
             className: "PlayerProfileLoginRowIcon",
-            children: (0, tD.jsx)(ND.e, {
+            children: (0, PU.jsx)(RU.d, {
               name: "user"
             })
-          }), (0, tD.jsxs)("span", {
+          }), (0, PU.jsxs)("span", {
             className: "PlayerProfileLoginRowText",
-            children: [(0, tD.jsx)("span", {
+            children: [(0, PU.jsx)("span", {
               className: "PlayerProfileLoginRowTitle SmallTextBold",
-              children: aD("homePage:account")
-            }), (0, tD.jsx)("span", {
+              children: aU("homePage:account")
+            }), (0, PU.jsx)("span", {
               className: "PlayerProfileLoginRowSubtitle SmallTextLight",
-              children: aD("quietSignOutOnly" === ED ? "auth:signOut" : oD.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
+              children: aU("quietSignOutOnly" === pU ? "auth:signOut" : iU.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
             })]
-          }), (0, tD.jsx)(ND.e, {
+          }), (0, PU.jsx)(RU.d, {
             name: "angle-down",
             className: "PlayerProfileLoginRowArrow"
           })]
-        }), mD && (0, tD.jsxs)("div", {
+        }), cU && (0, PU.jsxs)("div", {
           className: "PlayerProfileLoginOptions",
-          children: ["quietSignOutOnly" !== ED && (0, tD.jsx)(gD.e, {
+          children: ["quietSignOutOnly" !== pU && (0, PU.jsx)(wU.b, {
             showProgressUpdateMessage: !0
-          }), (0, tD.jsx)(ZD.b, {
+          }), (0, PU.jsx)(OU.d, {
             className: "PlayerProfileLoginSignOut"
           })]
         })]
       })
     }
-    var DE = aD(1187),
-      EE = aD(2838);
-    const aE = "--profile-name-size",
-      cE = "PlayerProfileNameOwnRow";
+    var Ep = aU(1207),
+      cp = aU(2837);
+    const Xp = "--profile-name-size",
+      dp = "PlayerProfileNameOwnRow";
 
-    function mE() {
-      const DD = (0, cD.useRef)(null);
-      return (0, cD.useLayoutEffect)((() => {
-        const ED = DD.current;
-        if (!ED) return;
-        const aD = () => {
-          ! function(DD) {
-            var ED;
-            DD.style.removeProperty(aE), DD.classList.remove(cE);
-            const aD = DD.querySelector(".PlayerProfileName"),
-              cD = null === aD || void 0 === aD ? void 0 : aD.querySelector(".TextFromServerEntityName"),
-              mD = DD.querySelector(".PlayerProfileModel");
-            if (!aD || !cD || !mD || 0 === mD.offsetWidth || !(0, DE.c)(sD.e)) return;
-            const kD = parseFloat(getComputedStyle(aD).fontSize),
-              TD = DD.clientWidth;
-            aD.style.width = "max-content", aD.style.maxWidth = "none";
-            const vD = Math.max(0, aD.getBoundingClientRect().width - cD.getBoundingClientRect().width);
-            aD.style.removeProperty("width"), aD.style.removeProperty("max-width");
-            const {
-              fontPx: nD,
-              ownRow: ID
-            } = (0, EE.d)(null !== (ED = cD.textContent) && void 0 !== ED ? ED : "", {
-              besidePx: TD - mD.offsetWidth - parseFloat(getComputedStyle(DD).columnGap),
-              rowPx: TD,
-              extraEm: vD / kD,
-              letterSpacingPx: parseFloat(getComputedStyle(cD).letterSpacing) || 0,
-              maxFontPx: kD
-            });
-            nD < kD && DD.style.setProperty(aE, `${nD}px`), DD.classList.toggle(cE, ID)
-          }(ED)
-        };
-        aD(), window.addEventListener("resize", aD);
-        const cD = ED.querySelector(".PlayerProfileModel"),
-          mD = cD && "undefined" !== typeof ResizeObserver ? new ResizeObserver(aD) : null;
-        return cD && (null === mD || void 0 === mD || mD.observe(cD)), () => {
-          window.removeEventListener("resize", aD), null === mD || void 0 === mD || mD.disconnect()
-        }
-      })), DD
+    function Hp(UU) {
+      var pU;
+      UU.style.removeProperty(Xp), UU.classList.remove(dp);
+      const aU = UU.querySelector(".PlayerProfileName"),
+        EU = null === aU || void 0 === aU ? void 0 : aU.querySelector(".TextFromServerEntityName"),
+        cU = UU.querySelector(".PlayerProfileModel");
+      if (!aU || !EU || !cU || 0 === cU.offsetWidth || !(0, Ep.e)(hU.d)) return;
+      const XU = parseFloat(getComputedStyle(aU).fontSize),
+        dU = UU.clientWidth;
+      aU.style.width = "max-content", aU.style.maxWidth = "none";
+      const HU = Math.max(0, aU.getBoundingClientRect().width - EU.getBoundingClientRect().width);
+      aU.style.removeProperty("width"), aU.style.removeProperty("max-width");
+      const {
+        fontPx: sU,
+        ownRow: DU
+      } = (0, cp.d)(null !== (pU = EU.textContent) && void 0 !== pU ? pU : "", {
+        besidePx: dU - cU.offsetWidth - parseFloat(getComputedStyle(UU).columnGap),
+        rowPx: dU,
+        extraEm: HU / XU,
+        letterSpacingPx: parseFloat(getComputedStyle(EU).letterSpacing) || 0,
+        maxFontPx: XU
+      });
+      sU < XU && UU.style.setProperty(Xp, `${sU}px`), UU.classList.toggle(dp, DU)
     }
-    var kE = aD(409),
-      TE = aD(148);
-    const vE = (0, aD(5191).d)() ? {
-      Loader: (0, cD.lazy)((() => Promise.all([aD.e(321), aD.e(316), aD.e(319), aD.e(323), aD.e(354), aD.e(214)]).then((() => aD(45330))))),
-      prefetch: (DD, ED) => {
-        aD.e(322).then((() => aD(42866))).then((aD => {
-          aD.prefetchPlayerAchievements(DD, ED)
-        })).catch((DD => {
-          console.warn("Failed to prefetch a profile's achievements", DD)
+
+    function sp() {
+      const UU = (0, EU.useRef)(null);
+      return (0, EU.useLayoutEffect)((() => {
+        const pU = UU.current;
+        if (!pU) return;
+        const aU = () => {
+          Hp(pU)
+        };
+        aU(), window.addEventListener("resize", aU);
+        const EU = pU.querySelector(".PlayerProfileModel"),
+          cU = EU && "undefined" !== typeof ResizeObserver ? new ResizeObserver(aU) : null;
+        return EU && (null === cU || void 0 === cU || cU.observe(EU)), () => {
+          window.removeEventListener("resize", aU), null === cU || void 0 === cU || cU.disconnect()
+        }
+      })), UU
+    }
+
+    function hp(UU, pU, aU, cU) {
+      const XU = (0, EU.useCallback)((() => {
+        var UU, EU, XU;
+        const dU = null !== (UU = null === (EU = pU.current) || void 0 === EU ? void 0 : EU.player.cosmetics) && void 0 !== UU ? UU : null === cU || void 0 === cU ? void 0 : cU.current;
+        return !(!dU || null === (XU = aU.current) || void 0 === XU || !XU.isReady()) && (aU.current.setAllCosmetics(dU), !0)
+      }), [pU, aU, cU]);
+      return (0, EU.useEffect)((() => {
+        if (!UU) return;
+        let pU, aU = !1;
+        const EU = () => {
+          aU || XU() || (pU = setTimeout(EU, 100))
+        };
+        return EU(), () => {
+          aU = !0, clearTimeout(pU)
+        }
+      }), [UU, XU]), XU
+    }
+    var Dp = aU(428),
+      vp = aU(153);
+    const Ap = (0, aU(5328).c)() ? {
+      Loader: (0, EU.lazy)((() => Promise.all([aU.e(322), aU.e(317), aU.e(320), aU.e(324), aU.e(356), aU.e(216)]).then((() => aU(45486))))),
+      prefetch: (UU, pU) => {
+        aU.e(323).then((() => aU(43099))).then((aU => {
+          aU.prefetchPlayerAchievements(UU, pU)
+        })).catch((UU => {
+          console.warn("Failed to prefetch a profile's achievements", UU)
         }))
       }
     } : null;
-    var nE = aD(7643);
-    aD(10734);
-    var sE = aD(2079),
-      IE = aD(7418),
-      uE = aD(10738),
-      yE = aD(10746),
-      SE = aD(8251),
-      CE = aD(5351);
-    const FE = 6;
 
-    function jE() {
+    function np(UU, pU, aU) {
+      var cU;
+      const XU = pU.getPlayerName(),
+        dU = !aU && null !== UU && "lowerCaseName" in UU && "" !== XU && UU.lowerCaseName === XU.toLowerCase(),
+        HU = (0, EU.useMemo)((() => ({
+          name: XU
+        })), [XU]);
+      (0, EU.useEffect)((() => {
+        dU && (null === Ap || void 0 === Ap || Ap.prefetch(pU, HU))
+      }), [dU, pU]);
+      const sU = null !== (cU = pU.getPlayerCosmetics().nameColour) && void 0 !== cU ? cU : Dp.b,
+        hU = (0, EU.useMemo)((() => {
+          const UU = pU.getPlayerRanks();
+          return {
+            name: XU,
+            ranks: UU,
+            nameColour: (0, vp.jc)(UU, sU)
+          }
+        }), [pU, XU, sU]);
+      return {
+        isOwnPath: dU,
+        ownNamePlayer: hU,
+        ownAchievementsPlayer: HU
+      }
+    }
+    var Mp = aU(7740);
+    aU(10845);
+
+    function Kp(UU) {
+      return UU.items.filter((UU => UU.isNew)).length
+    }
+    var Vp = aU(2071),
+      bp = aU(7481),
+      Cp = aU(10854),
+      rp = aU(10857),
+      Tp = aU(8400),
+      fp = aU(5467);
+    const Wp = 6;
+
+    function qp() {
       const {
-        t: DD
-      } = (0, PD.H)(), {
-        userContext: ED
-      } = (0, SD.d)(), aD = (0, CE.E)(ED);
-      if (null === aD || 0 === aD.items.length) return null;
-      const cD = (0, yE.e)(aD.items),
-        mD = function(DD) {
-          return DD.items.filter((DD => DD.isNew)).length
-        }(aD) > 0;
-      return (0, tD.jsxs)("section", {
+        t: UU
+      } = (0, lU.J)(), {
+        userContext: pU
+      } = (0, nU.d)(), aU = (0, fp.z)(pU);
+      if (null === aU || 0 === aU.items.length) return null;
+      const EU = (0, rp.c)(aU.items),
+        cU = Kp(aU) > 0;
+      return (0, PU.jsxs)("section", {
         className: "MetaInventoryProfileRow",
-        children: [(0, tD.jsxs)("h2", {
+        children: [(0, PU.jsxs)("h2", {
           className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, tD.jsx)(IE.b, {}), DD("metaInventory:title")]
-        }), (0, tD.jsxs)(sE.LinkPreserveSearch, {
+          children: [(0, PU.jsx)(bp.e, {}), UU("metaInventory:title")]
+        }), (0, PU.jsxs)(Vp.LinkPreserveSearch, {
           className: "MetaInventoryProfileRowLink",
-          to: SE.b,
+          to: Tp.b,
           "data-meta-inventory-row": !0,
           showPress: !0,
-          children: [(0, tD.jsx)("span", {
+          children: [(0, PU.jsx)("span", {
             className: "MetaInventoryProfileRowItems",
-            children: cD.slice(0, FE).map((DD => (0, tD.jsxs)("span", {
+            children: EU.slice(0, Wp).map((UU => (0, PU.jsxs)("span", {
               className: "MetaInventoryItemArt",
-              children: [(0, tD.jsx)(uE.b, {
-                item: DD.items[0]
-              }), DD.items.length > 1 && (0, tD.jsxs)("span", {
+              children: [(0, PU.jsx)(Cp.d, {
+                item: UU.items[0]
+              }), UU.items.length > 1 && (0, PU.jsxs)("span", {
                 className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", DD.items.length]
+                children: ["\xd7", UU.items.length]
               })]
-            }, DD.key)))
-          }), (0, tD.jsxs)("span", {
+            }, UU.key)))
+          }), (0, PU.jsxs)("span", {
             className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [mD && (0, tD.jsx)("span", {
+            children: [cU && (0, PU.jsx)("span", {
               className: "MetaInventoryProfileRowNew",
-              children: DD("metaInventory:new")
-            }), DD("metaInventory:seeAll"), (0, tD.jsx)(ND.e, {
+              children: UU("metaInventory:new")
+            }), UU("metaInventory:seeAll"), (0, PU.jsx)(RU.d, {
               name: "arrow-right"
             })]
           })]
@@ -584,375 +664,379 @@ export const modules = {
       })
     }
 
-    function VE(DD) {
+    function lp(UU) {
       let {
-        icon: ED,
-        label: aD,
-        value: cD,
-        tone: mD
-      } = DD;
-      return (0, tD.jsxs)(OD.c, {
+        icon: pU,
+        label: aU,
+        value: EU,
+        tone: cU
+      } = UU;
+      return (0, PU.jsxs)(Up.e, {
         level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${mD}`,
-        children: [(0, tD.jsx)(ND.e, {
-          name: ED,
+        className: `PlayerProfileStat PlayerProfileStat--${cU}`,
+        children: [(0, PU.jsx)(RU.d, {
+          name: pU,
           className: "PlayerProfileStatIcon"
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, tD.jsx)("div", {
+          children: [(0, PU.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: aD
-          }), (0, tD.jsx)("div", {
+            children: aU
+          }), (0, PU.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: cD
+            children: EU
           })]
         })]
       })
     }
-    var eE = aD(5980);
+    var Rp = aU(6078);
 
-    function bE(DD) {
-      var ED;
+    function Fp(UU) {
+      var pU;
       let {
-        profile: aD
-      } = DD;
+        profile: aU
+      } = UU;
       const {
-        t: cD,
-        selectedLanguage: mD
-      } = (0, PD.H)();
-      let kD = cD("homePage:profileUnknown");
-      if (aD.lastOnline) {
-        const DD = (0, PD.p)(mD.code, "homePage:profileTimeAgo");
-        kD = cD("homePage:profileTimeAgo", {
-          time: (0, TE.U)(DD, aD.lastOnline, Date.now())
+        t: EU,
+        selectedLanguage: cU
+      } = (0, lU.J)();
+      let XU = EU("homePage:profileUnknown");
+      if (aU.lastOnline) {
+        const UU = (0, lU.s)(cU.code, "homePage:profileTimeAgo");
+        XU = EU("homePage:profileTimeAgo", {
+          time: (0, vp.T)(UU, aU.lastOnline, Date.now())
         })
       }
-      let TD = cD("homePage:profileUnknown");
-      aD.accountCreatedAt && (TD = new Date(aD.accountCreatedAt).toLocaleDateString(void 0, {
+      let dU = EU("homePage:profileUnknown");
+      aU.accountCreatedAt && (dU = new Date(aU.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const vD = null !== (ED = aD.matchesPlayed) && void 0 !== ED ? ED : 0;
-      return (0, tD.jsxs)("div", {
+      const HU = null !== (pU = aU.matchesPlayed) && void 0 !== pU ? pU : 0;
+      return (0, PU.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== aD.timePlayedHidden && (0, tD.jsx)(VE, {
+        children: [!0 !== aU.timePlayedHidden && (0, PU.jsx)(lp, {
           tone: "indigo",
           icon: "hourglass",
-          label: cD("homePage:profileTimePlayed"),
-          value: (0, eE.d)(aD.totalPlayMinutes)
-        }), (0, tD.jsx)(VE, {
+          label: EU("homePage:profileTimePlayed"),
+          value: (0, Rp.b)(aU.totalPlayMinutes)
+        }), (0, PU.jsx)(lp, {
           tone: "teal",
           icon: "wifi",
-          label: cD("homePage:profileLastOnline"),
-          value: kD
-        }), (0, tD.jsx)(VE, {
+          label: EU("homePage:profileLastOnline"),
+          value: XU
+        }), (0, PU.jsx)(lp, {
           tone: "pink",
           icon: "calendar",
-          label: cD("homePage:profileJoined"),
-          value: TD
-        }), vD > 0 && (0, tD.jsx)(VE, {
+          label: EU("homePage:profileJoined"),
+          value: dU
+        }), HU > 0 && (0, PU.jsx)(lp, {
           tone: "orange",
           icon: "swords",
-          label: cD("homePage:profileMatchesPlayed"),
-          value: vD.toLocaleString()
+          label: EU("homePage:profileMatchesPlayed"),
+          value: HU.toLocaleString()
         })]
       })
     }
-    var WE = aD(7207);
+    var Pp = aU(7295);
 
-    function wE(DD) {
+    function Ip(UU) {
       let {
-        releasedGames: ED
-      } = DD;
+        releasedGames: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, PD.H)();
-      return (0, tD.jsxs)("div", {
+        t: aU
+      } = (0, lU.J)();
+      return (0, PU.jsxs)("div", {
         className: "PlayerProfileGames",
-        children: [(0, tD.jsx)("div", {
+        children: [(0, PU.jsx)("div", {
           className: "PlayerProfileSectionTitle SmallTextBold",
-          children: aD("homePage:profileReleasedGames")
-        }), 0 === ED.length && (0, tD.jsx)("div", {
+          children: aU("homePage:profileReleasedGames")
+        }), 0 === pU.length && (0, PU.jsx)("div", {
           className: "PlayerProfileNoGames",
-          children: aD("homePage:profileNoReleasedGames")
-        }), ED.length > 0 && (0, tD.jsx)("div", {
+          children: aU("homePage:profileNoReleasedGames")
+        }), pU.length > 0 && (0, PU.jsx)("div", {
           className: "PlayerProfileGamesGrid",
-          children: ED.map((DD => (0, tD.jsx)(WE.e, {
+          children: pU.map((UU => (0, PU.jsx)(Pp.d, {
             source: {
               type: "preview",
-              preview: DD
+              preview: UU
             },
             gameWidth: "100%",
             useLongRatio: !0,
             hideFavourites: !0,
             entrySource: "other"
-          }, DD.schematicId)))
+          }, UU.schematicId)))
         })]
       })
     }
-    var ME = aD(39765),
-      AE = aD(2506);
-    var PE = aD(6082),
-      NE = aD(1883),
-      GE = aD(7724),
-      tE = aD(7726);
+    var Zp = aU(40027),
+      xp = aU(7749);
 
-    function KE(DD, ED, aD) {
-      const cD = [];
-      for (let mD = aD - (0, AE.r)(aD); mD + AE.e > ED; mD -= AE.e) {
-        const kD = [];
-        for (let cD = mD; cD < mD + AE.e; cD++) kD.push(cD < ED || cD > aD ? null : {
-          day: cD,
-          played: DD.has(cD)
+    function zp(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      for (let EU = pU - 1; EU >= pU - aU; EU--)
+        if (!UU.has(EU)) return UU.has(EU - 1) ? EU : null;
+      return null
+    }
+    var Bp = aU(6170),
+      Yp = aU(1906),
+      Np = aU(7834),
+      Lp = aU(7837);
+
+    function Gp(UU) {
+      for (const pU of UU)
+        if (null !== pU && 1 === new Date(pU.day * vp.h).getUTCDate()) return pU.day;
+      return null
+    }
+
+    function Sp(UU, pU, aU) {
+      const EU = [];
+      for (let cU = aU - (0, xp.s)(aU); cU + xp.e > pU; cU -= xp.e) {
+        const XU = [];
+        for (let EU = cU; EU < cU + xp.e; EU++) XU.push(EU < pU || EU > aU ? null : {
+          day: EU,
+          played: UU.has(EU)
         });
-        cD.push({
-          start: mD,
-          days: kD
+        EU.push({
+          start: cU,
+          days: XU
         })
       }
-      return cD
+      return EU
     }
-    const HE = {
+    const ip = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function QE(DD) {
-      return DD instanceof HTMLElement && void 0 !== DD.dataset.day ? {
-        element: DD,
-        day: Number(DD.dataset.day)
+    function jp(UU) {
+      return UU instanceof HTMLElement && void 0 !== UU.dataset.day ? {
+        element: UU,
+        day: Number(UU.dataset.day)
       } : null
     }
-    const rE = (0, cD.memo)((function(DD) {
-        var ED, aD, mD, kD;
+    const ep = (0, EU.memo)((function(UU) {
+        var pU, aU, cU, XU;
         let {
-          playDays: TD,
-          hidden: vD,
-          extraPlayedDay: nD,
-          visibility: sD,
-          onVisibilityChange: ID,
-          userContext: uD,
-          ownStreak: yD,
-          streakSaveWaitMs: SD,
-          lastInGameDays: CD,
-          onStreakSaved: FD
-        } = DD;
+          playDays: dU,
+          hidden: HU,
+          extraPlayedDay: sU,
+          visibility: hU,
+          onVisibilityChange: DU,
+          userContext: vU,
+          ownStreak: AU,
+          streakSaveWaitMs: nU,
+          lastInGameDays: MU,
+          onStreakSaved: KU
+        } = UU;
         const {
-          t: jD,
-          selectedLanguage: VD
-        } = (0, PD.H)(), [eD, bD] = (0, cD.useState)("last12Months"), [WD, wD] = (0, cD.useState)(null), [MD, ND] = (0, cD.useState)(null), {
-          played: GD,
-          lastDay: KD
-        } = (0, cD.useMemo)((() => {
-          const DD = new Set((0, AE.q)(TD));
-          return null !== nD && DD.add(nD), {
-            played: DD,
-            lastDay: Math.max((0, AE.p)(), ...DD)
+          t: VU,
+          selectedLanguage: bU
+        } = (0, lU.J)(), [CU, rU] = (0, EU.useState)("last12Months"), [TU, fU] = (0, EU.useState)(null), [WU, RU] = (0, EU.useState)(null), {
+          played: FU,
+          lastDay: IU
+        } = (0, EU.useMemo)((() => {
+          const UU = new Set((0, xp.r)(dU));
+          return null !== sU && UU.add(sU), {
+            played: UU,
+            lastDay: Math.max((0, xp.n)(), ...UU)
           }
-        }), [TD, nD]), HD = (0, cD.useMemo)((() => new Set(null === yD || void 0 === yD ? void 0 : yD.savedPlayDays)), [null === yD || void 0 === yD ? void 0 : yD.savedPlayDays]), rD = (0, cD.useMemo)((() => new Set(null === yD || void 0 === yD ? void 0 : yD.frozenPlayDays)), [null === yD || void 0 === yD ? void 0 : yD.frozenPlayDays]), qD = null !== (ED = null === yD || void 0 === yD ? void 0 : yD.streakSavePrice) && void 0 !== ED ? ED : null, BD = null !== (aD = null === yD || void 0 === yD ? void 0 : yD.streakFreezePrice) && void 0 !== aD ? aD : null, JD = null !== qD, RD = (0, cD.useMemo)((() => {
-          if (!JD) return null;
-          const DD = function(DD, ED) {
-            let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let cD = ED - 1; cD >= ED - aD; cD--)
-              if (!DD.has(cD)) return DD.has(cD - 1) ? cD : null;
-            return null
-          }(new Set((0, AE.q)(TD)), KD);
-          return null !== DD && null !== CD && DD >= CD.first && DD <= CD.last ? null : DD
-        }), [JD, TD, KD, CD]), XD = null !== RD || null !== BD, [oD, LD] = (0, cD.useState)(0), xD = (0, cD.useMemo)((() => {
-          var DD;
-          const ED = null === CD ? null : null !== (DD = CD.endedAt) && void 0 !== DD ? DD : Date.now(),
-            aD = Math.max(Date.now() + SD, null === ED ? 0 : ED + 3e5);
-          return aD > Date.now() ? aD : null
-        }), [SD, CD, TD, oD]);
-        (0, cD.useEffect)((() => {
-          if (null === xD || !XD) return;
-          const DD = setTimeout((() => {
-            FD().finally((() => {
-              LD((DD => DD + 1))
+        }), [dU, sU]), ZU = (0, EU.useMemo)((() => new Set(null === AU || void 0 === AU ? void 0 : AU.savedPlayDays)), [null === AU || void 0 === AU ? void 0 : AU.savedPlayDays]), zU = (0, EU.useMemo)((() => new Set(null === AU || void 0 === AU ? void 0 : AU.frozenPlayDays)), [null === AU || void 0 === AU ? void 0 : AU.frozenPlayDays]), BU = null !== (pU = null === AU || void 0 === AU ? void 0 : AU.streakSavePrice) && void 0 !== pU ? pU : null, uU = null !== (aU = null === AU || void 0 === AU ? void 0 : AU.streakFreezePrice) && void 0 !== aU ? aU : null, YU = null !== BU, NU = (0, EU.useMemo)((() => {
+          if (!YU) return null;
+          const UU = zp(new Set((0, xp.r)(dU)), IU);
+          return null !== UU && null !== MU && UU >= MU.first && UU <= MU.last ? null : UU
+        }), [YU, dU, IU, MU]), LU = null !== NU || null !== uU, [GU, SU] = (0, EU.useState)(0), iU = (0, EU.useMemo)((() => {
+          var UU;
+          const pU = null === MU ? null : null !== (UU = MU.endedAt) && void 0 !== UU ? UU : Date.now(),
+            aU = Math.max(Date.now() + nU, null === pU ? 0 : pU + 3e5);
+          return aU > Date.now() ? aU : null
+        }), [nU, MU, dU, GU]);
+        (0, EU.useEffect)((() => {
+          if (null === iU || !LU) return;
+          const UU = setTimeout((() => {
+            KU().finally((() => {
+              SU((UU => UU + 1))
             }))
-          }), xD - Date.now());
+          }), iU - Date.now());
           return () => {
-            clearTimeout(DD)
+            clearTimeout(UU)
           }
-        }), [xD, XD, FD]);
-        const iD = (0, cD.useCallback)(((DD, ED) => {
-            ND(null === DD ? null : {
-              refusal: DD,
-              day: ED
+        }), [iU, LU, KU]);
+        const jU = (0, EU.useCallback)(((UU, pU) => {
+            RU(null === UU ? null : {
+              refusal: UU,
+              day: pU
             })
           }), []),
-          [zD, fD] = (0, cD.useState)(null),
-          lD = null === MD || null === RD || MD.day !== RD && "dayChanged" !== MD.refusal || "inGame" === MD.refusal && null === xD ? null : MD.refusal,
-          hD = (0, AE.t)(KD),
+          [eU, QU] = (0, EU.useState)(null),
+          tU = null === WU || null === NU || WU.day !== NU && "dayChanged" !== WU.refusal || "inGame" === WU.refusal && null === iU ? null : WU.refusal,
+          JU = (0, xp.u)(IU),
           {
-            weeks: YD,
-            daysPlayed: UD,
-            streak: pD
-          } = (0, cD.useMemo)((() => {
+            weeks: yU,
+            daysPlayed: kU,
+            streak: oU
+          } = (0, EU.useMemo)((() => {
             const {
-              first: DD,
-              last: ED
-            } = (0, AE.l)(eD, KD);
-            let aD = 0;
-            for (const cD of GD) cD >= DD && cD <= ED && !rD.has(cD) && aD++;
+              first: UU,
+              last: pU
+            } = (0, xp.l)(CU, IU);
+            let aU = 0;
+            for (const EU of FU) EU >= UU && EU <= pU && !zU.has(EU) && aU++;
             return {
-              weeks: KE(GD, DD, ED),
-              daysPlayed: aD,
-              streak: (0, AE.j)(GD, KD)
+              weeks: Sp(FU, UU, pU),
+              daysPlayed: aU,
+              streak: (0, xp.j)(FU, IU)
             }
-          }), [GD, KD, eD, rD]),
-          gD = (0, cD.useMemo)((() => {
-            const DD = [{
+          }), [FU, IU, CU, zU]),
+          gU = (0, EU.useMemo)((() => {
+            const UU = [{
               value: "last12Months",
-              label: jD("homePage:profileDaysPlayedLast12Months")
+              label: VU("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let ED = hD; ED >= AE.f; ED--) DD.push({
-              value: String(ED),
-              label: String(ED)
+            for (let pU = JU; pU >= xp.f; pU--) UU.push({
+              value: String(pU),
+              label: String(pU)
             });
-            return DD
-          }), [hD, jD]),
-          ZD = (0, cD.useMemo)((() => new Intl.DateTimeFormat(VD.code, {
+            return UU
+          }), [JU, VU]),
+          mU = (0, EU.useMemo)((() => new Intl.DateTimeFormat(bU.code, {
             month: "short",
             timeZone: "UTC"
-          })), [VD.code]),
-          dD = (0, cD.useMemo)((() => AE.u.map((DD => ({
-            value: DD,
-            label: jD(HE[DD])
-          })))), [jD]),
-          DE = (0, cD.useCallback)((DD => {
-            if ("mouse" !== DD.pointerType) return;
-            const ED = QE(DD.target),
-              aD = DD.target === DD.currentTarget || DD.target instanceof HTMLElement && DD.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === ED && aD || wD(ED)
+          })), [bU.code]),
+          wU = (0, EU.useMemo)((() => xp.x.map((UU => ({
+            value: UU,
+            label: VU(ip[UU])
+          })))), [VU]),
+          OU = (0, EU.useCallback)((UU => {
+            if ("mouse" !== UU.pointerType) return;
+            const pU = jp(UU.target),
+              aU = UU.target === UU.currentTarget || UU.target instanceof HTMLElement && UU.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === pU && aU || fU(pU)
           }), []),
-          EE = (0, cD.useCallback)((DD => {
-            "mouse" === DD.pointerType && wD(null)
+          pp = (0, EU.useCallback)((UU => {
+            "mouse" === UU.pointerType && fU(null)
           }), []),
-          aE = (0, cD.useCallback)((DD => {
-            wD(QE(DD.target))
+          ap = (0, EU.useCallback)((UU => {
+            fU(jp(UU.target))
           }), []),
-          cE = (0, cD.useCallback)((() => {
-            wD(null)
+          Ep = (0, EU.useCallback)((() => {
+            fU(null)
           }), []);
-        return (0, tD.jsxs)(OD.c, {
+        return (0, PU.jsxs)(Up.e, {
           level: 3,
           className: "PlayerProfilePlayGraph",
-          children: [vD && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("div", {
+          children: [HU && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: jD("homePage:profileDaysPlayed")
-            }), (0, tD.jsx)("div", {
+              children: VU("homePage:profileDaysPlayed")
+            }), (0, PU.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: jD("homePage:profileDaysPlayedHidden")
+              children: VU("homePage:profileDaysPlayedHidden")
             })]
-          }), !vD && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsxs)("div", {
+          }), !HU && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, tD.jsx)("div", {
+              children: [(0, PU.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === UD ? jD("homePage:profileDaysPlayedCountOne") : jD("homePage:profileDaysPlayedCount", {
-                  count: UD.toLocaleString(VD.code)
+                children: 1 === kU ? VU("homePage:profileDaysPlayedCountOne") : VU("homePage:profileDaysPlayedCount", {
+                  count: kU.toLocaleString(bU.code)
                 })
-              }), pD > 0 && (0, tD.jsx)("div", {
+              }), oU > 0 && (0, PU.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: jD("homePage:profileDaysPlayedStreak", {
-                  count: pD.toLocaleString(VD.code)
+                children: VU("homePage:profileDaysPlayedStreak", {
+                  count: oU.toLocaleString(bU.code)
                 })
-              }), (null !== qD || null !== BD) && (0, tD.jsxs)("div", {
+              }), (null !== BU || null !== uU) && (0, PU.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== RD && null !== qD && (0, tD.jsx)(tE.d, {
-                  day: RD,
-                  today: KD,
-                  played: GD,
-                  price: qD,
-                  disabled: null !== xD,
-                  userContext: uD,
-                  onSaved: FD,
-                  onError: iD
-                }), null !== BD && (0, tD.jsx)(QD.d, {
-                  held: null !== (mD = null === yD || void 0 === yD ? void 0 : yD.streakFreezes) && void 0 !== mD ? mD : 0,
-                  price: BD,
-                  disabled: null !== xD,
-                  userContext: uD,
-                  onBought: FD,
-                  onError: fD
+                children: [null !== NU && null !== BU && (0, PU.jsx)(Lp.e, {
+                  day: NU,
+                  today: IU,
+                  played: FU,
+                  price: BU,
+                  disabled: null !== iU,
+                  userContext: vU,
+                  onSaved: KU,
+                  onError: jU
+                }), null !== uU && (0, PU.jsx)(xU.d, {
+                  held: null !== (cU = null === AU || void 0 === AU ? void 0 : AU.streakFreezes) && void 0 !== cU ? cU : 0,
+                  price: uU,
+                  disabled: null !== iU,
+                  userContext: vU,
+                  onBought: KU,
+                  onError: QU
                 })]
-              }), (0, tD.jsxs)("div", {
+              }), (0, PU.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, tD.jsx)(PE.c, {
-                  options: gD,
-                  value: null !== (kD = gD.find((DD => DD.value === String(eD)))) && void 0 !== kD ? kD : gD[0],
-                  onChange: DD => {
-                    wD(null), bD("last12Months" === DD.value ? "last12Months" : Number(DD.value))
+                children: [(0, PU.jsx)(Bp.d, {
+                  options: gU,
+                  value: null !== (XU = gU.find((UU => UU.value === String(CU)))) && void 0 !== XU ? XU : gU[0],
+                  onChange: UU => {
+                    fU(null), rU("last12Months" === UU.value ? "last12Months" : Number(UU.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== sD && (0, tD.jsx)(PE.c, {
-                  options: dD,
-                  value: sD,
-                  label: jD("homePage:profileVisibility"),
-                  onChange: DD => {
-                    DD.value !== sD && ID(DD.value)
+                }), null !== hU && (0, PU.jsx)(Bp.d, {
+                  options: wU,
+                  value: hU,
+                  label: VU("homePage:profileVisibility"),
+                  onChange: UU => {
+                    UU.value !== hU && DU(UU.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, tD.jsx)("div", {
+            }), (0, PU.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
               "data-click-sound": "off",
-              onPointerOver: DE,
-              onPointerLeave: EE,
-              onClick: aE,
-              children: YD.map((DD => {
+              onPointerOver: OU,
+              onPointerLeave: pp,
+              onClick: ap,
+              children: yU.map((UU => {
                 let {
-                  start: ED,
-                  days: aD
-                } = DD;
-                const cD = function(DD) {
-                  for (const ED of DD)
-                    if (null !== ED && 1 === new Date(ED.day * TE.g).getUTCDate()) return ED.day;
-                  return null
-                }(aD);
-                return (0, tD.jsxs)("div", {
+                  start: pU,
+                  days: aU
+                } = UU;
+                const EU = Gp(aU);
+                return (0, PU.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, tD.jsx)("div", {
+                  children: [(0, PU.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === cD ? null : ZD.format(cD * TE.g)
-                  }), aD.map(((DD, ED) => (0, tD.jsx)("div", {
-                    className: AD()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === DD || void 0 === DD ? void 0 : DD.played,
-                      PlayerProfilePlayGraphSaved: null !== DD && HD.has(DD.day),
-                      PlayerProfilePlayGraphFrozen: null !== DD && rD.has(DD.day),
-                      PlayerProfilePlayGraphOutside: null === DD,
-                      PlayerProfilePlayGraphShown: null !== DD && DD.day === (null === WD || void 0 === WD ? void 0 : WD.day)
+                    children: null === EU ? null : mU.format(EU * vp.h)
+                  }), aU.map(((UU, pU) => (0, PU.jsx)("div", {
+                    className: qU()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === UU || void 0 === UU ? void 0 : UU.played,
+                      PlayerProfilePlayGraphSaved: null !== UU && ZU.has(UU.day),
+                      PlayerProfilePlayGraphFrozen: null !== UU && zU.has(UU.day),
+                      PlayerProfilePlayGraphOutside: null === UU,
+                      PlayerProfilePlayGraphShown: null !== UU && UU.day === (null === TU || void 0 === TU ? void 0 : TU.day)
                     }),
-                    "data-day": null === DD ? void 0 : DD.day
-                  }, ED)))]
-                }, ED)
+                    "data-day": null === UU ? void 0 : UU.day
+                  }, pU)))]
+                }, pU)
               }))
-            }), null !== WD && (0, tD.jsx)(NE.h, {
-              reference: WD.element,
+            }), null !== TU && (0, PU.jsx)(Yp.h, {
+              reference: TU.element,
               placement: "top",
               className: "",
-              onPressOutside: cE,
-              children: rD.has(WD.day) ? jD("streakSave:frozenDay", {
-                day: (0, GE.d)(VD.code, WD.day)
-              }) : HD.has(WD.day) ? jD("streakSave:savedDay", {
-                day: (0, GE.d)(VD.code, WD.day)
-              }) : (0, GE.d)(VD.code, WD.day)
-            }), null !== lD && (0, tD.jsx)(tE.f, {
-              refusal: lD
-            }), null === lD && null !== zD && (0, tD.jsx)(tE.f, {
-              refusal: zD
-            }), null === lD && null === zD && XD && null !== xD && (0, tD.jsx)(tE.i, {})]
+              onPressOutside: Ep,
+              children: zU.has(TU.day) ? VU("streakSave:frozenDay", {
+                day: (0, Np.b)(bU.code, TU.day)
+              }) : ZU.has(TU.day) ? VU("streakSave:savedDay", {
+                day: (0, Np.b)(bU.code, TU.day)
+              }) : (0, Np.b)(bU.code, TU.day)
+            }), null !== tU && (0, PU.jsx)(Lp.g, {
+              refusal: tU
+            }), null === tU && null !== eU && (0, PU.jsx)(Lp.g, {
+              refusal: eU
+            }), null === tU && null === eU && LU && null !== iU && (0, PU.jsx)(Lp.k, {})]
           })]
         })
       })),
-      qE = {
+      Qp = {
         teamRaceChampion: {
           nameKey: "homePage:profileTagTeamRaceChampion",
           descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
@@ -988,101 +1072,105 @@ export const modules = {
           onePerAccount: !0
         }
       },
-      BE = (Object.keys(qE), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
+      tp = (Object.keys(Qp), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
 
-    function JE(DD) {
-      if ("string" !== typeof DD) return null;
-      const ED = DD.indexOf(":"),
-        aD = DD.slice(0, ED),
-        cD = DD.slice(ED + 1);
-      return ED <= 0 || ! function(DD) {
-        return "string" === typeof DD && Object.prototype.hasOwnProperty.call(qE, DD)
-      }(aD) || ! function(DD) {
-        return "string" === typeof DD && BE.test(DD)
-      }(cD) ? null : {
-        family: aD,
-        month: cD
+    function Jp(UU) {
+      return "string" === typeof UU && Object.prototype.hasOwnProperty.call(Qp, UU)
+    }
+
+    function yp(UU) {
+      return "string" === typeof UU && tp.test(UU)
+    }
+
+    function kp(UU) {
+      if ("string" !== typeof UU) return null;
+      const pU = UU.indexOf(":"),
+        aU = UU.slice(0, pU),
+        EU = UU.slice(pU + 1);
+      return pU <= 0 || !Jp(aU) || !yp(EU) ? null : {
+        family: aU,
+        month: EU
       }
     }
 
-    function RE(DD) {
-      return null !== JE(DD)
+    function op(UU) {
+      return null !== kp(UU)
     }
 
-    function XE(DD) {
-      return qE[JE(DD).family]
+    function gp(UU) {
+      return Qp[kp(UU).family]
     }
 
-    function oE(DD) {
-      const [ED, aD] = DD.split("-").map(Number);
-      return Date.UTC(ED, aD - 1, 1)
+    function mp(UU) {
+      const [pU, aU] = UU.split("-").map(Number);
+      return Date.UTC(pU, aU - 1, 1)
     }
-    var LE = aD(1870),
-      xE = aD(5785),
-      iE = aD(1642);
-    const zE = {
+    var wp = aU(1897),
+      Op = aU(5902),
+      Ua = aU(1702);
+    const pa = {
       rare: "PlayerProfileTagRare",
       epic: "PlayerProfileTagEpic",
       legendary: "PlayerProfileTagLegendary"
     };
 
-    function fE() {
+    function aa() {
       const {
-        t: DD,
-        selectedLanguage: ED
-      } = (0, PD.H)(), aD = (0, cD.useMemo)((() => new Intl.DateTimeFormat(ED.code, {
+        t: UU,
+        selectedLanguage: pU
+      } = (0, lU.J)(), aU = (0, EU.useMemo)((() => new Intl.DateTimeFormat(pU.code, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
-      })), [ED.code]);
-      return ED => {
+      })), [pU.code]);
+      return pU => {
         const {
-          month: cD
-        } = JE(ED);
-        return DD(XE(ED).nameKey, {
-          month: aD.format(oE(cD))
+          month: EU
+        } = kp(pU);
+        return UU(gp(pU).nameKey, {
+          month: aU.format(mp(EU))
         })
       }
     }
 
-    function lE(DD) {
-      var ED;
+    function Ea(UU) {
+      var pU;
       let {
-        profileTags: aD
-      } = DD;
+        profileTags: aU
+      } = UU;
       const {
-        t: cD
-      } = (0, PD.H)(), mD = fE(), kD = null !== (ED = null === aD || void 0 === aD ? void 0 : aD.tags.filter(RE)) && void 0 !== ED ? ED : [];
-      return aD && 0 !== kD.length ? (0, tD.jsxs)("div", {
+        t: EU
+      } = (0, lU.J)(), cU = aa(), XU = null !== (pU = null === aU || void 0 === aU ? void 0 : aU.tags.filter(op)) && void 0 !== pU ? pU : [];
+      return aU && 0 !== XU.length ? (0, PU.jsxs)("div", {
         className: "PlayerProfileTags",
-        children: [(0, tD.jsx)("div", {
+        children: [(0, PU.jsx)("div", {
           className: "PlayerProfileTagsTitle SmallTextBold",
-          children: cD("homePage:profileTagsTitle")
-        }), (0, tD.jsx)("div", {
+          children: EU("homePage:profileTagsTitle")
+        }), (0, PU.jsx)("div", {
           className: "PlayerProfileTagsList",
-          children: kD.map((DD => {
-            const ED = mD(DD);
-            return (0, tD.jsx)("button", {
+          children: XU.map((UU => {
+            const pU = cU(UU);
+            return (0, PU.jsx)("button", {
               type: "button",
-              className: AD()("PlayerProfileTag", zE[XE(DD).rarity]),
+              className: qU()("PlayerProfileTag", pa[gp(UU).rarity]),
               onClick: () => {
-                var ED;
-                LE.NotificationProvider.showCustomPopup({
-                  body: (0, tD.jsx)(YE, {
-                    tag: DD,
-                    holders: aD.holders[DD],
-                    detail: null === (ED = aD.details) || void 0 === ED ? void 0 : ED[DD]
+                var pU;
+                wp.NotificationProvider.showCustomPopup({
+                  body: (0, PU.jsx)(da, {
+                    tag: UU,
+                    holders: aU.holders[UU],
+                    detail: null === (pU = aU.details) || void 0 === pU ? void 0 : pU[UU]
                   }),
                   middleScreenPopupClassName: "PlayerProfileTagPopup"
                 })
               },
-              children: ED
-            }, DD)
+              children: pU
+            }, UU)
           }))
         })]
       }) : null
     }
-    const hE = {
+    const ca = {
       sun: {
         team: "homePage:profileTagDetailTeamSun",
         won: "homePage:profileTagDetailTeamSunWon",
@@ -1095,917 +1183,861 @@ export const modules = {
       }
     };
 
-    function YE(DD) {
-      let {
-        tag: ED,
-        holders: aD,
-        detail: cD
-      } = DD;
+    function Xa(UU) {
       const {
-        t: mD
-      } = (0, PD.H)(), kD = fE(), {
-        rarity: TD,
-        descriptionKey: vD
-      } = XE(ED), nD = function(DD) {
-        const {
-          t: ED
-        } = (0, PD.H)();
-        if (!DD) return null;
-        const aD = [];
-        void 0 !== DD.place && aD.push(ED("homePage:profileTagDetailPlace", {
-          place: DD.place
-        }));
-        const cD = void 0 !== DD.team ? hE[DD.team] : void 0;
-        return cD && (aD.push(ED(cD.team)), void 0 !== DD.teamWon && aD.push(ED(DD.teamWon ? cD.won : cD.lost))), aD.length > 0 ? aD.join(" \xb7 ") : null
-      }(cD);
-      let sD = null;
-      return 1 === aD ? sD = mD("homePage:profileTagOnlyHolder") : void 0 !== aD && (sD = mD("homePage:profileTagHolders", {
-        count: aD
-      })), (0, tD.jsxs)("div", {
-        className: AD()("PlayerProfileTagDetail", zE[TD]),
-        children: [(0, tD.jsxs)(iE.e, {
-          children: [(0, tD.jsx)(xE.e, {
-            tier: TD,
+        t: pU
+      } = (0, lU.J)();
+      if (!UU) return null;
+      const aU = [];
+      void 0 !== UU.place && aU.push(pU("homePage:profileTagDetailPlace", {
+        place: UU.place
+      }));
+      const EU = void 0 !== UU.team ? ca[UU.team] : void 0;
+      return EU && (aU.push(pU(EU.team)), void 0 !== UU.teamWon && aU.push(pU(UU.teamWon ? EU.won : EU.lost))), aU.length > 0 ? aU.join(" \xb7 ") : null
+    }
+
+    function da(UU) {
+      let {
+        tag: pU,
+        holders: aU,
+        detail: EU
+      } = UU;
+      const {
+        t: cU
+      } = (0, lU.J)(), XU = aa(), {
+        rarity: dU,
+        descriptionKey: HU
+      } = gp(pU), sU = Xa(EU);
+      let hU = null;
+      return 1 === aU ? hU = cU("homePage:profileTagOnlyHolder") : void 0 !== aU && (hU = cU("homePage:profileTagHolders", {
+        count: aU
+      })), (0, PU.jsxs)("div", {
+        className: qU()("PlayerProfileTagDetail", pa[dU]),
+        children: [(0, PU.jsxs)(Ua.c, {
+          children: [(0, PU.jsx)(Op.c, {
+            tier: dU,
             className: "PlayerProfileTagDetailRarity"
-          }), (0, tD.jsx)("div", {
+          }), (0, PU.jsx)("div", {
             className: "PlayerProfileTagDetailName",
-            children: kD(ED)
+            children: XU(pU)
           })]
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "PlayerProfileTagDetailBody",
-          children: [(0, tD.jsx)("div", {
+          children: [(0, PU.jsx)("div", {
             className: "PlayerProfileTagDetailDescription",
-            children: mD(vD)
-          }), null !== nD && (0, tD.jsx)("div", {
+            children: cU(HU)
+          }), null !== sU && (0, PU.jsx)("div", {
             className: "PlayerProfileTagDetailHolder",
-            children: nD
-          }), null !== sD && (0, tD.jsx)("div", {
+            children: sU
+          }), null !== hU && (0, PU.jsx)("div", {
             className: "PlayerProfileTagDetailHolders",
-            children: sD
+            children: hU
           })]
         })]
       })
     }
-    var UE = aD(10858),
-      pE = aD(10960);
+    var Ha = aU(10985),
+      sa = aU(11095);
 
-    function gE(DD) {
+    function ha(UU) {
       let {
-        name: ED,
-        isOwnProfile: aD,
-        source: cD,
-        goTo: mD,
-        openFullList: kD,
-        openOverlay: TD = UE.e
-      } = DD;
+        name: pU,
+        isOwnProfile: aU,
+        source: EU,
+        goTo: cU,
+        openFullList: XU,
+        openOverlay: dU = Ha.c
+      } = UU;
       const {
-        t: vD
-      } = (0, PD.H)();
-      return (0, tD.jsx)(pE.h, {
+        t: HU
+      } = (0, lU.J)();
+      return (0, PU.jsx)(sa.g, {
         className: "PlayerProfileMatchHistory",
-        title: vD("matchHistory:title"),
-        texts: (0, UE.d)(vD, ED, aD),
-        source: cD,
-        onOpen: DD => {
-          TD({
-            name: ED,
-            isOwnProfile: aD,
-            source: cD,
+        title: HU("matchHistory:title"),
+        texts: (0, Ha.b)(HU, pU, aU),
+        source: EU,
+        onOpen: UU => {
+          dU({
+            name: pU,
+            isOwnProfile: aU,
+            source: EU,
             start: {
               kind: "match",
-              entry: DD
+              entry: UU
             },
-            goTo: mD
+            goTo: cU
           })
         },
-        onSeeMore: kD,
+        onSeeMore: XU,
         seeMoreAnalytics: {
           id: "profile.match_history_see_more"
         }
       })
     }
-    var ZE = aD(7984),
-      OE = aD(10974),
-      dE = aD(10987),
-      Da = aD(10943),
-      Ea = aD(10837);
-    const aa = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
-      ca = AE.u;
-    var ma = aD(7410),
-      ka = aD(5867);
-    const Ta = {
+    var Da = aU(8118),
+      va = aU(11108),
+      Aa = aU(11119),
+      na = aU(11072),
+      Ma = aU(10960);
+    const Ka = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
+      Va = xp.x;
+    var ba = aU(3955),
+      Ca = aU(5980);
+    const ra = {
         playDays: "homePage:profileDaysPlayed",
         timePlayed: "homePage:profileTimePlayed",
         matchesPlayed: "homePage:profileMatchesPlayed",
         matchHistory: "playerProfile:privacyMatchHistory"
       },
-      va = {
+      Ta = {
         matchHistory: "playerProfile:privacyMatchHistoryNote"
       },
-      na = {
+      fa = {
         gameAndTime: "friendsFeed:playsGameAndTime",
         gameOnly: "friendsFeed:playsGameOnly",
         hidden: "friendsFeed:hidden"
       },
-      sa = {
+      Wa = {
         shown: "friendsFeed:shown",
         hidden: "friendsFeed:hidden"
       };
 
-    function Ia(DD) {
+    function qa(UU) {
       let {
-        labelKey: ED,
-        noteKey: aD,
-        values: cD,
-        valueLabelKeys: mD,
-        value: kD,
-        onChange: TD,
-        className: vD
-      } = DD;
+        labelKey: pU,
+        noteKey: aU,
+        values: EU,
+        valueLabelKeys: cU,
+        value: XU,
+        onChange: dU,
+        className: HU
+      } = UU;
       const {
-        t: nD
-      } = (0, PD.H)();
-      return (0, tD.jsxs)("div", {
-        className: void 0 === vD ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${vD}`,
-        children: [(0, tD.jsx)("div", {
+        t: sU
+      } = (0, lU.J)();
+      return (0, PU.jsxs)("div", {
+        className: void 0 === HU ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${HU}`,
+        children: [(0, PU.jsx)("div", {
           className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-          children: nD(ED)
-        }), void 0 !== aD && (0, tD.jsx)("div", {
+          children: sU(pU)
+        }), void 0 !== aU && (0, PU.jsx)("div", {
           className: "PlayerProfilePrivacySectionNote SmallTextLight",
-          children: nD(aD)
-        }), (0, tD.jsx)(ka.c, {
-          options: cD.map((DD => ({
-            value: DD,
-            label: nD(mD[DD])
+          children: sU(aU)
+        }), (0, PU.jsx)(Ca.e, {
+          options: EU.map((UU => ({
+            value: UU,
+            label: sU(cU[UU])
           }))),
-          value: kD,
-          onChange: TD,
-          ariaLabel: nD(ED)
+          value: XU,
+          onChange: dU,
+          ariaLabel: sU(pU)
         })]
       })
     }
 
-    function ua(DD) {
+    function la(UU) {
       let {
-        privacy: ED,
-        setPrivacy: aD
-      } = DD;
+        privacy: pU,
+        setPrivacy: aU
+      } = UU;
       const {
-        t: cD
-      } = (0, PD.H)();
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [(0, tD.jsxs)("div", {
+        t: EU
+      } = (0, lU.J)();
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsxs)("div", {
           className: "PlayerProfilePrivacyHeading",
-          children: [(0, tD.jsx)("div", {
+          children: [(0, PU.jsx)("div", {
             className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-            children: cD("friendsFeed:privacyTitle")
-          }), (0, tD.jsx)("div", {
+            children: EU("friendsFeed:privacyTitle")
+          }), (0, PU.jsx)("div", {
             className: "PlayerProfilePrivacyHeadingSubtitle SmallTextLight",
-            children: cD("friendsFeed:privacySubtitle")
+            children: EU("friendsFeed:privacySubtitle")
           })]
-        }), (0, tD.jsx)(Ia, {
+        }), (0, PU.jsx)(qa, {
           labelKey: "friendsFeed:privacyPlays",
           className: "PlayerProfilePrivacySectionLongOptions",
-          values: Ea.h,
-          valueLabelKeys: na,
-          value: ED.ffPlays,
-          onChange: DD => {
-            aD("ffPlays", DD)
+          values: Ma.h,
+          valueLabelKeys: fa,
+          value: pU.ffPlays,
+          onChange: UU => {
+            aU("ffPlays", UU)
           }
-        }), (0, tD.jsx)(Ia, {
+        }), (0, PU.jsx)(qa, {
           labelKey: "friendsFeed:privacyStreaks",
-          values: Ea.k,
-          valueLabelKeys: sa,
-          value: ED.ffStreaks,
-          onChange: DD => {
-            aD("ffStreaks", DD)
+          values: Ma.j,
+          valueLabelKeys: Wa,
+          value: pU.ffStreaks,
+          onChange: UU => {
+            aU("ffStreaks", UU)
           }
         })]
       })
     }
 
-    function ya(DD) {
-      var ED;
+    function Ra(UU) {
+      var pU;
       let {
-        privacy: aD,
-        setVisibility: cD,
-        setFeedPrivacy: mD
-      } = DD;
+        privacy: aU,
+        setVisibility: EU,
+        setFeedPrivacy: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, PD.H)(), TD = (0, ma.h)(aD), vD = null === TD || void 0 === TD ? void 0 : TD.profile, nD = null !== (ED = null === TD || void 0 === TD ? void 0 : TD.feed) && void 0 !== ED ? ED : null;
-      return (0, tD.jsxs)("div", {
+        t: XU
+      } = (0, lU.J)(), dU = (0, ba.d)(aU), HU = null === dU || void 0 === dU ? void 0 : dU.profile, sU = null !== (pU = null === dU || void 0 === dU ? void 0 : dU.feed) && void 0 !== pU ? pU : null;
+      return (0, PU.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, tD.jsx)(iE.e, {
-          children: kD("homePage:profilePrivacy")
-        }), (0, tD.jsxs)("div", {
+        children: [(0, PU.jsx)(Ua.c, {
+          children: XU("homePage:profilePrivacy")
+        }), (0, PU.jsxs)("div", {
           className: "PlayerProfilePrivacySections",
-          children: [aa.map((DD => {
-            var ED;
-            return (0, tD.jsx)(Ia, {
-              labelKey: Ta[DD],
-              noteKey: va[DD],
-              values: ca,
-              valueLabelKeys: HE,
-              value: null !== (ED = null === vD || void 0 === vD ? void 0 : vD[DD]) && void 0 !== ED ? ED : null,
-              onChange: ED => {
-                cD(DD, ED)
+          children: [Ka.map((UU => {
+            var pU;
+            return (0, PU.jsx)(qa, {
+              labelKey: ra[UU],
+              noteKey: Ta[UU],
+              values: Va,
+              valueLabelKeys: ip,
+              value: null !== (pU = null === HU || void 0 === HU ? void 0 : HU[UU]) && void 0 !== pU ? pU : null,
+              onChange: pU => {
+                EU(UU, pU)
               }
-            }, DD)
-          })), nD && (0, tD.jsx)(ua, {
-            privacy: nD,
-            setPrivacy: mD
+            }, UU)
+          })), sU && (0, PU.jsx)(la, {
+            privacy: sU,
+            setPrivacy: cU
           })]
         })]
       })
     }
 
-    function Sa(DD) {
+    function Fa(UU) {
       let {
-        privacy: ED,
-        setVisibility: aD,
-        feedPrivacy: mD,
-        setFeedPrivacy: kD
-      } = DD;
+        privacy: pU,
+        setVisibility: aU,
+        feedPrivacy: cU,
+        setFeedPrivacy: XU
+      } = UU;
       const {
-        t: TD
-      } = (0, PD.H)(), vD = (0, cD.useMemo)((() => new ma.d), []);
-      (0, cD.useEffect)((() => {
-        vD.set({
-          profile: ED,
-          feed: mD
+        t: dU
+      } = (0, lU.J)(), HU = (0, EU.useMemo)((() => new ba.b), []);
+      (0, EU.useEffect)((() => {
+        HU.set({
+          profile: pU,
+          feed: cU
         })
-      }), [vD, ED, mD]);
-      const nD = (0, cD.useRef)(aD);
-      nD.current = aD;
-      const sD = (0, cD.useRef)(kD);
-      sD.current = kD;
-      const ID = (0, cD.useRef)(null);
-      return (0, cD.useEffect)((() => () => {
-        var DD;
-        null === (DD = ID.current) || void 0 === DD || DD.tearDownNotification()
-      }), []), (0, tD.jsxs)(OD.c, {
+      }), [HU, pU, cU]);
+      const sU = (0, EU.useRef)(aU);
+      sU.current = aU;
+      const hU = (0, EU.useRef)(XU);
+      hU.current = XU;
+      const DU = (0, EU.useRef)(null);
+      return (0, EU.useEffect)((() => () => {
+        var UU;
+        null === (UU = DU.current) || void 0 === UU || UU.tearDownNotification()
+      }), []), (0, PU.jsxs)(Up.e, {
         as: "button",
         level: 3,
         surface: "control",
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var DD;
-          null === (DD = ID.current) || void 0 === DD || DD.tearDownNotification(), ID.current = LE.NotificationProvider.showCustomPopup({
-            body: (0, tD.jsx)(ya, {
-              privacy: vD,
-              setVisibility: (DD, ED) => {
-                nD.current(DD, ED)
+          var UU;
+          null === (UU = DU.current) || void 0 === UU || UU.tearDownNotification(), DU.current = wp.NotificationProvider.showCustomPopup({
+            body: (0, PU.jsx)(Ra, {
+              privacy: HU,
+              setVisibility: (UU, pU) => {
+                sU.current(UU, pU)
               },
-              setFeedPrivacy: (DD, ED) => {
-                sD.current(DD, ED)
+              setFeedPrivacy: (UU, pU) => {
+                hU.current(UU, pU)
               }
             })
           })
         },
-        children: [(0, tD.jsx)("span", {
+        children: [(0, PU.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, tD.jsx)(ND.e, {
+          children: (0, PU.jsx)(RU.d, {
             name: "lock"
           })
-        }), (0, tD.jsxs)("span", {
+        }), (0, PU.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, tD.jsx)("span", {
+          children: [(0, PU.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: TD("homePage:profilePrivacy")
-          }), (0, tD.jsx)("span", {
+            children: dU("homePage:profilePrivacy")
+          }), (0, PU.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: TD("homePage:profilePrivacyRowSubtitle")
+            children: dU("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, tD.jsx)(ND.e, {
+        }), (0, PU.jsx)(RU.d, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
-    const Ca = (0, cD.lazy)(JD.e),
-      Fa = 2e3;
+    const Pa = (0, EU.lazy)(LU.c),
+      Ia = 2e3;
 
-    function ja(DD) {
-      var ED, aD, mD;
+    function Za(UU) {
+      var pU, aU, cU;
       let {
-        profile: kD,
-        isOwnProfile: TD,
-        userContext: vD,
-        loginMode: nD,
+        profile: XU,
+        isOwnProfile: dU,
+        userContext: HU,
+        loginMode: sU,
         ownPrivacy: {
-          privacy: sD,
-          setVisibility: ID
+          privacy: hU,
+          setVisibility: DU
         },
-        friendsFeed: uD,
-        ownAchievementsPlayer: yD,
-        refetchProfile: SD,
-        matchHistorySource: CD
-      } = DD;
-      const FD = (0, sE.useNavigatePreserveSearch)(),
-        VD = (0, cD.useCallback)((DD => {
-          ID("playDays", DD)
-        }), [ID]),
-        eD = (0, OE.f)(TD, kD ? (0, Da.N)(kD) : null),
-        bD = kD && (null !== (ED = kD.urlId) && void 0 !== ED ? ED : kD.player.name.toLowerCase()),
-        [WD, wD] = (0, cD.useState)(null),
-        MD = (0, cD.useCallback)((() => {
-          wD(bD)
-        }), [bD]);
-      if ((0, cD.useEffect)((() => {
-          if (null === bD) return;
-          const DD = setTimeout((() => {
-            wD(bD)
-          }), Fa);
+        friendsFeed: vU,
+        ownAchievementsPlayer: AU,
+        refetchProfile: nU,
+        matchHistorySource: MU
+      } = UU;
+      const KU = (0, Vp.useNavigatePreserveSearch)(),
+        bU = (0, EU.useCallback)((UU => {
+          DU("playDays", UU)
+        }), [DU]),
+        CU = (0, va.e)(dU, XU ? (0, na.Q)(XU) : null),
+        rU = XU && (null !== (pU = XU.urlId) && void 0 !== pU ? pU : XU.player.name.toLowerCase()),
+        [TU, fU] = (0, EU.useState)(null),
+        WU = (0, EU.useCallback)((() => {
+          fU(rU)
+        }), [rU]);
+      if ((0, EU.useEffect)((() => {
+          if (null === rU) return;
+          const UU = setTimeout((() => {
+            fU(rU)
+          }), Ia);
           return () => {
-            clearTimeout(DD)
+            clearTimeout(UU)
           }
-        }), [bD]), !kD) return null !== WD && wD(null), (0, tD.jsx)("div", {
+        }), [rU]), !XU) return null !== TU && fU(null), (0, PU.jsx)("div", {
         className: "PlayerProfileRight",
-        children: (0, tD.jsx)("div", {
+        children: (0, PU.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, tD.jsx)(jD.c, {})
+          children: (0, PU.jsx)(VU.c, {})
         })
       });
-      const AD = TD && vD.playerHasRank("youtuber"),
-        PD = null === vE || void 0 === vE ? void 0 : vE.Loader,
-        ND = !PD || WD === bD,
-        GD = eD.clips,
-        KD = (0, ZE.h)({
-          urlId: kD.urlId,
-          name: kD.player.name
+      const qU = dU && HU.playerHasRank("youtuber"),
+        lU = null === Ap || void 0 === Ap ? void 0 : Ap.Loader,
+        RU = !lU || TU === rU,
+        FU = CU.clips,
+        IU = (0, Da.l)({
+          urlId: XU.urlId,
+          name: XU.player.name
         });
-      return (0, tD.jsxs)("div", {
+      return (0, PU.jsxs)("div", {
         className: "PlayerProfileRight",
-        children: ["prominent" === nD && (0, tD.jsx)(dD, {
+        children: ["prominent" === sU && (0, PU.jsx)(ap, {
           mode: "prominent"
-        }), (0, tD.jsx)(bE, {
-          profile: kD
-        }), (0, tD.jsx)(lE, {
-          profileTags: kD.profileTags
-        }), TD && (0, tD.jsx)(jE, {}), void 0 !== kD.playDays && (0, tD.jsx)(rE, {
-          playDays: kD.playDays,
-          hidden: !0 === kD.playDaysHidden,
-          extraPlayedDay: TD && void 0 !== kD.playDaysVisibility ? (0, nE.i)(kD.player.name) : null,
-          visibility: null !== (aD = null === sD || void 0 === sD ? void 0 : sD.playDays) && void 0 !== aD ? aD : null,
-          onVisibilityChange: VD,
-          userContext: vD,
-          ownStreak: TD ? kD : null,
-          streakSaveWaitMs: TD && null !== (mD = kD.streakSaveWaitMs) && void 0 !== mD ? mD : 0,
-          lastInGameDays: TD ? (0, nE.e)(kD.player.name) : null,
-          onStreakSaved: SD
-        }, kD.player.name), null !== CD && (0, tD.jsx)(gE, {
-          name: kD.player.name,
-          isOwnProfile: TD,
-          source: CD,
-          goTo: FD,
+        }), (0, PU.jsx)(Fp, {
+          profile: XU
+        }), (0, PU.jsx)(Ea, {
+          profileTags: XU.profileTags
+        }), dU && (0, PU.jsx)(qp, {}), void 0 !== XU.playDays && (0, PU.jsx)(ep, {
+          playDays: XU.playDays,
+          hidden: !0 === XU.playDaysHidden,
+          extraPlayedDay: dU && void 0 !== XU.playDaysVisibility ? (0, Mp.c)(XU.player.name) : null,
+          visibility: null !== (aU = null === hU || void 0 === hU ? void 0 : hU.playDays) && void 0 !== aU ? aU : null,
+          onVisibilityChange: bU,
+          userContext: HU,
+          ownStreak: dU ? XU : null,
+          streakSaveWaitMs: dU && null !== (cU = XU.streakSaveWaitMs) && void 0 !== cU ? cU : 0,
+          lastInGameDays: dU ? (0, Mp.b)(XU.player.name) : null,
+          onStreakSaved: nU
+        }, XU.player.name), null !== MU && (0, PU.jsx)(ha, {
+          name: XU.player.name,
+          isOwnProfile: dU,
+          source: MU,
+          goTo: KU,
           openFullList: () => {
-            const DD = (0, ZE.c)({
-              urlId: kD.urlId,
-              name: kD.player.name
+            const UU = (0, Da.d)({
+              urlId: XU.urlId,
+              name: XU.player.name
             });
-            null === DD ? (0, UE.e)({
-              name: kD.player.name,
-              isOwnProfile: TD,
-              source: CD,
+            null === UU ? (0, Ha.c)({
+              name: XU.player.name,
+              isOwnProfile: dU,
+              source: MU,
               start: {
                 kind: "list"
               },
-              goTo: FD
-            }) : FD(DD)
+              goTo: KU
+            }) : KU(UU)
           }
-        }, `matchHistory:${bD}`), null !== GD && (0, tD.jsx)(dE.b, {
-          clips: GD,
-          saver: eD.saver,
-          goTo: FD,
-          openFullList: null === KD ? null : () => {
-            FD(KD)
+        }, `matchHistory:${rU}`), null !== FU && (0, PU.jsx)(Aa.c, {
+          clips: FU,
+          saver: CU.saver,
+          goTo: KU,
+          openFullList: null === IU ? null : () => {
+            KU(IU)
           }
-        }, `savedMatches:${kD.player.name}:${String(eD.sample)}`), PD && (0, tD.jsx)(cD.Suspense, {
+        }, `savedMatches:${XU.player.name}:${String(CU.sample)}`), lU && (0, PU.jsx)(EU.Suspense, {
           fallback: null,
-          children: (0, tD.jsx)(PD, {
-            player: TD ? yD : kD.player,
-            isOwnProfile: TD,
-            onSettled: MD
-          }, bD)
-        }), ND && (0, tD.jsxs)(tD.Fragment, {
-          children: [(kD.socialLinks.length > 0 || AD) && (0, tD.jsx)(ME.e, {
-            socialLinks: kD.socialLinks,
-            editable: AD,
-            userContext: vD,
-            onLinksUpdated: SD
-          }), (0, tD.jsx)(wE, {
-            releasedGames: kD.releasedGames
-          }), uD.feed && (0, tD.jsx)(cD.Suspense, {
+          children: (0, PU.jsx)(lU, {
+            player: dU ? AU : XU.player,
+            isOwnProfile: dU,
+            onSettled: WU
+          }, rU)
+        }), RU && (0, PU.jsxs)(PU.Fragment, {
+          children: [(XU.socialLinks.length > 0 || qU) && (0, PU.jsx)(Zp.d, {
+            socialLinks: XU.socialLinks,
+            editable: qU,
+            userContext: HU,
+            onLinksUpdated: nU
+          }), (0, PU.jsx)(Ip, {
+            releasedGames: XU.releasedGames
+          }), vU.feed && (0, PU.jsx)(EU.Suspense, {
             fallback: null,
-            children: (0, tD.jsx)(Ca, {
-              feed: uD.feed
+            children: (0, PU.jsx)(Pa, {
+              feed: vU.feed
             })
-          }), ("quiet" === nD || "quietSignOutOnly" === nD) && (0, tD.jsx)(dD, {
-            mode: nD
-          }), TD && void 0 !== kD.privacy && null !== sD && (0, tD.jsx)(Sa, {
-            privacy: sD,
-            setVisibility: ID,
-            feedPrivacy: uD.privacy,
-            setFeedPrivacy: uD.setPrivacy
+          }), ("quiet" === sU || "quietSignOutOnly" === sU) && (0, PU.jsx)(ap, {
+            mode: sU
+          }), dU && void 0 !== XU.privacy && null !== hU && (0, PU.jsx)(Fa, {
+            privacy: hU,
+            setVisibility: DU,
+            feedPrivacy: vU.privacy,
+            setFeedPrivacy: vU.setPrivacy
           })]
         })]
       })
     }
-    var Va = aD(3966),
-      ea = aD(85);
+    var xa = aU(3945),
+      za = aU(89);
 
-    function ba() {
-      var DD, ED, aD, MD;
-      const PD = (0, sD.r)(),
+    function Ba(UU, pU, aU, cU) {
+      const dU = (0, Vp.useNavigatePreserveSearch)(),
+        [HU, sU] = (0, EU.useState)(!1),
+        hU = (0, EU.useRef)(null);
+      (0, EU.useEffect)((() => {
+        sU(!1)
+      }), [UU]);
+      return {
+        isEditingName: HU,
+        startEditingName: (0, EU.useCallback)((UU => {
+          hU.current = UU, sU(!0)
+        }), []),
+        stopEditingName: (0, EU.useCallback)((() => {
+          sU(!1)
+        }), []),
+        onOwnNameChanged: (0, EU.useCallback)((UU => {
+          var EU;
+          const HU = hU.current;
+          hU.current = null;
+          const DU = null !== HU && (null === (EU = pU.current) || void 0 === EU ? void 0 : EU.player.name) === HU.player.name && pU.current.urlId === HU.urlId;
+          (0, za.unstable_batchedUpdates)((() => {
+            sU(!1), DU && HU.urlId && aU((pU => "loaded" !== pU.status || pU.profile.urlId !== HU.urlId ? pU : {
+              ...pU,
+              profile: {
+                ...pU.profile,
+                player: {
+                  ...pU.profile.player,
+                  name: UU
+                }
+              }
+            }))
+          })), DU && (HU.urlId ? cU() : dU((0, XU.g)({
+            name: UU
+          }), {
+            replace: !0
+          }))
+        }), [cU, pU, aU])
+      }
+    }
+
+    function ua(UU, pU, aU, cU, dU) {
+      const HU = (0, Vp.useNavigatePreserveSearch)(),
+        sU = (0, EU.useRef)(null);
+      (0, EU.useEffect)((() => {
+        if (dU || !UU) return;
+        if (pU) return void(sU.current = {
+          playerKey: aU,
+          userContext: cU
+        });
+        const EU = sU.current;
+        if (sU.current = null, (null === EU || void 0 === EU ? void 0 : EU.playerKey) !== aU || EU.userContext === cU) return;
+        const hU = cU.getPlayerName();
+        hU ? HU((0, XU.g)({
+          name: hU
+        }), {
+          replace: !0
+        }) : (0, Vp.navigateToHomePage)()
+      }), [dU, UU, pU, aU, cU])
+    }
+
+    function Ya() {
+      var UU, pU, aU, WU;
+      const lU = (0, hU.B)(),
         {
-          playerName: ND,
-          playerUrlName: GD
-        } = (0, mD.z)(),
-        rD = (0, mD.o)(),
-        xD = (0, kD.c)(rD.pathname),
-        zD = xD && ("urlId" in xD ? `urlId:${xD.urlId}` : `name:${xD.lowerCaseName}`),
-        fD = (0, cD.useRef)(zD);
-      fD.current = zD;
+          playerName: RU,
+          playerUrlName: FU
+        } = (0, cU.B)(),
+        zU = (0, cU.u)(),
+        BU = (0, XU.f)(zU.pathname),
+        YU = BU && ("urlId" in BU ? `urlId:${BU.urlId}` : `name:${BU.lowerCaseName}`),
+        eU = (0, EU.useRef)(YU);
+      eU.current = YU;
       const {
-        userContext: lD,
-        isUserContextUpdating: hD
-      } = (0, SD.d)(), YD = (0, cD.useRef)(null), gD = (0, cD.useRef)(null), ZD = (0, cD.useRef)(null), OD = (0, cD.useRef)(!1), dD = (0, cD.useRef)(null), [DE, EE] = (0, cD.useState)((() => {
-        const DD = xD && eD.b.peek(lD, xD);
-        return DD ? {
+        userContext: tU,
+        isUserContextUpdating: JU
+      } = (0, nU.d)(), yU = (0, EU.useRef)(null), kU = (0, EU.useRef)(null), oU = (0, EU.useRef)(null), mU = (0, EU.useRef)(!1), wU = (0, EU.useRef)(null), [OU, Up] = (0, EU.useState)((() => {
+        const UU = BU && CU.e.peek(tU, BU);
+        return UU ? {
           status: "loaded",
-          profile: DD,
-          playerKey: zD
+          profile: UU,
+          playerKey: YU
         } : {
           status: "loading"
         }
-      })), [aE, cE] = (0, cD.useState)(0);
-      (0, cD.useEffect)(VD.i, []), (0, yD.d)();
-      const nE = (0, bD.p)(),
+      })), [ap, Ep] = (0, EU.useState)(0);
+      (0, EU.useEffect)(bU.h, []), (0, AU.e)();
+      const cp = (0, rU.k)(),
         {
-          isOwnPath: IE,
-          ownNamePlayer: uE,
-          ownAchievementsPlayer: yE
-        } = function(DD, ED, aD) {
-          var mD;
-          const kD = ED.getPlayerName(),
-            TD = !aD && null !== DD && "lowerCaseName" in DD && "" !== kD && DD.lowerCaseName === kD.toLowerCase(),
-            vD = (0, cD.useMemo)((() => ({
-              name: kD
-            })), [kD]);
-          (0, cD.useEffect)((() => {
-            TD && (null === vE || void 0 === vE || vE.prefetch(ED, vD))
-          }), [TD, ED]);
-          const nD = null !== (mD = ED.getPlayerCosmetics().nameColour) && void 0 !== mD ? mD : kE.d,
-            sD = (0, cD.useMemo)((() => {
-              const DD = ED.getPlayerRanks();
-              return {
-                name: kD,
-                ranks: DD,
-                nameColour: (0, TE.Yb)(DD, nD)
-              }
-            }), [ED, kD, nD]);
-          return {
-            isOwnPath: TD,
-            ownNamePlayer: sD,
-            ownAchievementsPlayer: vD
-          }
-        }(xD, lD, hD),
-        [SE] = (0, cD.useState)("loading" === DE.status && !IE);
-      (0, cD.useEffect)((() => {
-        var DD, ED;
-        if (hD) return;
-        if (!xD) return void EE({
+          isOwnPath: Xp,
+          ownNamePlayer: dp,
+          ownAchievementsPlayer: Hp
+        } = np(BU, tU, JU),
+        [Dp] = (0, EU.useState)("loading" === OU.status && !Xp);
+      (0, EU.useEffect)((() => {
+        var UU, pU;
+        if (JU) return;
+        if (!BU) return void Up({
           status: "notFound",
-          playerKey: zD
+          playerKey: YU
         });
-        const aD = "urlId" in xD && (null === (DD = gD.current) || void 0 === DD ? void 0 : DD.urlId) === xD.urlId && ZD.current === lD;
-        if (aD && OD.current) return;
-        const cD = aD ? null : eD.b.peek(lD, xD);
-        let mD = !1;
-        const kD = DD => "loaded" === DD.status && (DD.playerKey === zD || "urlId" in xD && DD.profile.urlId === xD.urlId);
-        cD ? (ZD.current = lD, OD.current = !1, EE({
+        const aU = "urlId" in BU && (null === (UU = kU.current) || void 0 === UU ? void 0 : UU.urlId) === BU.urlId && oU.current === tU;
+        if (aU && mU.current) return;
+        const EU = aU ? null : CU.e.peek(tU, BU);
+        let cU = !1;
+        const XU = UU => "loaded" === UU.status && (UU.playerKey === YU || "urlId" in BU && UU.profile.urlId === BU.urlId);
+        EU ? (oU.current = tU, mU.current = !1, Up({
           status: "loaded",
-          profile: cD,
-          playerKey: zD
-        }), eD.b.invalidate(xD)) : EE((DD => kD(DD) ? DD : {
+          profile: EU,
+          playerKey: YU
+        }), CU.e.invalidate(BU)) : Up((UU => XU(UU) ? UU : {
           status: "loading"
         }));
-        return (null !== (ED = (0, nD.e)(lD, xD)) && void 0 !== ED ? ED : (0, vD.e)(lD, xD)).then((DD => {
-          mD || ("loaded" === DD.status && (ZD.current = lD, OD.current = !0), EE((ED => "failed" === DD.status && kD(ED) ? ED : {
-            ...DD,
-            playerKey: zD
+        return (null !== (pU = (0, sU.i)(tU, BU)) && void 0 !== pU ? pU : (0, HU.c)(tU, BU)).then((UU => {
+          cU || ("loaded" === UU.status && (oU.current = tU, mU.current = !0), Up((pU => "failed" === UU.status && XU(pU) ? pU : {
+            ...UU,
+            playerKey: YU
           })))
         })), () => {
-          mD = !0
+          cU = !0
         }
-      }), [hD, zD, lD, aE]);
-      const CE = "loading" === DE.status || DE.playerKey === zD || "loaded" === DE.status && !!xD && "urlId" in xD && DE.profile.urlId === xD.urlId ? DE : {
+      }), [JU, YU, tU, ap]);
+      const vp = "loading" === OU.status || OU.playerKey === YU || "loaded" === OU.status && !!BU && "urlId" in BU && OU.profile.urlId === BU.urlId ? OU : {
           status: "loading"
         },
-        FE = "loaded" === CE.status ? CE.profile : null,
-        jE = "loading" === CE.status ? null : (0, vD.b)(CE),
-        VE = null !== FE && void 0 !== FE && FE.urlId ? (0, kD.g)({
-          urlId: FE.urlId,
-          name: FE.player.name
+        Mp = "loaded" === vp.status ? vp.profile : null,
+        Kp = "loading" === vp.status ? null : (0, HU.b)(vp),
+        Vp = null !== Mp && void 0 !== Mp && Mp.urlId ? (0, XU.g)({
+          urlId: Mp.urlId,
+          name: Mp.player.name
         }) : null;
-      (0, ID.h)(VE);
-      const eE = null !== FE && void 0 !== FE && FE.player.cosmetics.profileEffect ? wD.h[FE.player.cosmetics.profileEffect] : void 0,
-        bE = null !== FE && !hD && lD.getPlayerName().toLowerCase() === FE.player.name.toLowerCase(),
-        WE = (0, RD.e)(null === FE || void 0 === FE ? void 0 : FE.player.name),
-        wE = bE || IE;
-      gD.current = FE;
-      const ME = (0, cD.useCallback)((() => {
-          if (!xD) return Promise.resolve(!1);
-          eD.b.invalidate(xD);
-          const DD = eD.b.get(lD, xD).then((ED => {
-            const aD = dD.current;
-            return aD && aD !== DD ? aD : fD.current === zD && (OD.current = !0, EE({
+      (0, DU.i)(Vp);
+      const bp = null !== Mp && void 0 !== Mp && Mp.player.cosmetics.profileEffect ? fU.e[Mp.player.cosmetics.profileEffect] : void 0,
+        Cp = null !== Mp && !JU && tU.getPlayerName().toLowerCase() === Mp.player.name.toLowerCase(),
+        rp = (0, GU.b)(null === Mp || void 0 === Mp ? void 0 : Mp.player.name),
+        Tp = Cp || Xp;
+      kU.current = Mp;
+      const fp = (0, EU.useCallback)((() => {
+          if (!BU) return Promise.resolve(!1);
+          CU.e.invalidate(BU);
+          const UU = CU.e.get(tU, BU).then((pU => {
+            const aU = wU.current;
+            return aU && aU !== UU ? aU : eU.current === YU && (mU.current = !0, Up({
               status: "loaded",
-              profile: ED,
-              playerKey: zD
+              profile: pU,
+              playerKey: YU
             }), !0)
-          })).catch((ED => {
-            console.error("Failed to refresh user profile", ED);
-            const aD = dD.current;
-            return !(!aD || aD === DD) && aD
+          })).catch((pU => {
+            console.error("Failed to refresh user profile", pU);
+            const aU = wU.current;
+            return !(!aU || aU === UU) && aU
           }));
-          return dD.current = DD, DD
-        }), [zD, lD]),
-        AE = (0, cD.useMemo)((() => function(DD) {
-          return null !== DD && void 0 !== DD && DD.privacy ? DD.privacy : void 0 === (null === DD || void 0 === DD ? void 0 : DD.playDaysVisibility) ? null : {
-            playDays: DD.playDaysVisibility
-          }
-        }(FE)), [FE]),
-        PE = (0, JD.i)(lD, wE ? JD.f : WE && null !== (DD = null === FE || void 0 === FE ? void 0 : FE.urlId) && void 0 !== DD ? DD : null),
-        NE = PE.refetch,
-        GE = (0, cD.useCallback)((DD => ("playDays" !== DD && "timePlayed" !== DD || NE(), ME())), [ME, NE]),
-        tE = function(DD, ED, aD, mD) {
-          const {
-            picks: kD,
-            setPick: TD
-          } = (0, qD.b)(DD, ED, BD, mD, "Failed to set profile visibility");
-          return {
-            privacy: (0, cD.useMemo)((() => null === aD ? null : {
-              ...aD,
-              ...kD
-            }), [aD, kD]),
-            setVisibility: TD
-          }
-        }(lD, null !== (ED = null === FE || void 0 === FE ? void 0 : FE.player.name) && void 0 !== ED ? ED : null, AE, GE),
-        KE = function(DD) {
-          const {
-            userContext: ED,
-            isUserContextUpdating: aD
-          } = (0, SD.d)(), cD = (0, pD.j)({
-            enabled: DD && !aD
-          });
-          return DD && null !== cD ? ED.isLoggedIn() ? cD.length > 0 ? "quiet" : oD.featureFlags.useLogin ? "quietSignOutOnly" : null : cD.length > 0 ? "prominent" : null : null
-        }(wE),
+          return wU.current = UU, UU
+        }), [YU, tU]),
+        Wp = (0, EU.useMemo)((() => uU(Mp)), [Mp]),
+        qp = (0, LU.g)(tU, Tp ? LU.f : rp && null !== (UU = null === Mp || void 0 === Mp ? void 0 : Mp.urlId) && void 0 !== UU ? UU : null),
+        lp = qp.refetch,
+        Rp = (0, EU.useCallback)((UU => ("playDays" !== UU && "timePlayed" !== UU || lp(), fp())), [fp, lp]),
+        Fp = NU(tU, null !== (pU = null === Mp || void 0 === Mp ? void 0 : Mp.player.name) && void 0 !== pU ? pU : null, Wp, Rp),
+        Pp = pp(Tp),
         {
-          isEditingName: HE,
-          startEditingName: QE,
-          stopEditingName: rE,
-          onOwnNameChanged: qE
-        } = function(DD, ED, aD, mD) {
-          const TD = (0, sE.useNavigatePreserveSearch)(),
-            [vD, nD] = (0, cD.useState)(!1),
-            sD = (0, cD.useRef)(null);
-          return (0, cD.useEffect)((() => {
-            nD(!1)
-          }), [DD]), {
-            isEditingName: vD,
-            startEditingName: (0, cD.useCallback)((DD => {
-              sD.current = DD, nD(!0)
-            }), []),
-            stopEditingName: (0, cD.useCallback)((() => {
-              nD(!1)
-            }), []),
-            onOwnNameChanged: (0, cD.useCallback)((DD => {
-              var cD;
-              const vD = sD.current;
-              sD.current = null;
-              const ID = null !== vD && (null === (cD = ED.current) || void 0 === cD ? void 0 : cD.player.name) === vD.player.name && ED.current.urlId === vD.urlId;
-              (0, ea.unstable_batchedUpdates)((() => {
-                nD(!1), ID && vD.urlId && aD((ED => "loaded" !== ED.status || ED.profile.urlId !== vD.urlId ? ED : {
-                  ...ED,
-                  profile: {
-                    ...ED.profile,
-                    player: {
-                      ...ED.profile.player,
-                      name: DD
-                    }
-                  }
-                }))
-              })), ID && (vD.urlId ? mD() : TD((0, kD.g)({
-                name: DD
-              }), {
-                replace: !0
-              }))
-            }), [mD, ED, aD])
-          }
-        }(zD, gD, EE, ME);
-      ! function(DD, ED, aD, mD, TD) {
-        const vD = (0, sE.useNavigatePreserveSearch)(),
-          nD = (0, cD.useRef)(null);
-        (0, cD.useEffect)((() => {
-          if (TD || !DD) return;
-          if (ED) return void(nD.current = {
-            playerKey: aD,
-            userContext: mD
-          });
-          const cD = nD.current;
-          if (nD.current = null, (null === cD || void 0 === cD ? void 0 : cD.playerKey) !== aD || cD.userContext === mD) return;
-          const sD = mD.getPlayerName();
-          sD ? vD((0, kD.g)({
-            name: sD
-          }), {
-            replace: !0
-          }) : (0, sE.navigateToHomePage)()
-        }), [TD, DD, ED, aD, mD])
-      }(FE, bE, zD, lD, hD), (0, LD.b)((() => {
-        HE ? rE() : (0, WD.j)()
+          isEditingName: Ip,
+          startEditingName: Zp,
+          stopEditingName: xp,
+          onOwnNameChanged: zp
+        } = Ba(YU, kU, Up, fp);
+      ua(Mp, Cp, YU, tU, JU), (0, jU.c)((() => {
+        Ip ? xp() : (0, TU.j)()
       }));
-      const BE = (0, cD.useRef)(!1);
-      (0, cD.useEffect)((() => {
-        BE.current = (0, uD.f)(rD.state) || BE.current && (0, ID.f)(rD.state)
-      }), [rD.key]);
-      const JE = !(0, ID.e)(VE, rD.pathname);
-      (0, cD.useEffect)((() => {
-        BE.current && FE && bE && JE && (BE.current = !1, QE(FE))
-      }), [FE, bE, JE, zD, QE]), (0, QD.k)(bE ? FE : null, lD, ME);
-      const RE = (0, HD.o)().version;
-      (0, cD.useEffect)((() => {
-        RE > 0 && bE && ME()
-      }), [RE]);
-      const XE = "loading" === CE.status && IE,
-        oE = lD.getPlayerCosmetics(),
-        LE = (0, cD.useRef)(null);
-      LE.current = XE ? oE : null;
-      const xE = FE ? FE.player.cosmetics : oE,
-        iE = function(DD, ED, aD, mD) {
-          const kD = (0, cD.useCallback)((() => {
-            var DD, cD, kD;
-            const TD = null !== (DD = null === (cD = ED.current) || void 0 === cD ? void 0 : cD.player.cosmetics) && void 0 !== DD ? DD : null === mD || void 0 === mD ? void 0 : mD.current;
-            return !(!TD || null === (kD = aD.current) || void 0 === kD || !kD.isReady()) && (aD.current.setAllCosmetics(TD), !0)
-          }), [ED, aD, mD]);
-          return (0, cD.useEffect)((() => {
-            if (!DD) return;
-            let ED, aD = !1;
-            const cD = () => {
-              aD || kD() || (ED = setTimeout(cD, 100))
-            };
-            return cD(), () => {
-              aD = !0, clearTimeout(ED)
-            }
-          }), [DD, kD]), kD
-        }(FE, gD, YD, LE),
-        zE = (0, Va.g)("matchHistory"),
-        fE = (0, cD.useMemo)((() => xD && !hD ? (0, OE.b)(lD, xD, bE, zE) : null), [zD, lD, hD, bE, zE]),
-        lE = mE();
-      return (0, tD.jsxs)("div", {
-        className: AD()("PlayerProfile", nE, {
-          PlayerProfilePortrait: PD,
-          PlayerProfileShownAtOnce: !SE
+      const Bp = (0, EU.useRef)(!1);
+      (0, EU.useEffect)((() => {
+        Bp.current = (0, vU.f)(zU.state) || Bp.current && (0, DU.h)(zU.state)
+      }), [zU.key]);
+      const Yp = !(0, DU.d)(Vp, zU.pathname);
+      (0, EU.useEffect)((() => {
+        Bp.current && Mp && Cp && Yp && (Bp.current = !1, Zp(Mp))
+      }), [Mp, Cp, Yp, YU, Zp]), (0, xU.k)(Cp ? Mp : null, tU, fp);
+      const Np = (0, ZU.m)().version;
+      (0, EU.useEffect)((() => {
+        Np > 0 && Cp && fp()
+      }), [Np]);
+      const Lp = "loading" === vp.status && Xp,
+        Gp = tU.getPlayerCosmetics(),
+        Sp = (0, EU.useRef)(null);
+      Sp.current = Lp ? Gp : null;
+      const ip = Mp ? Mp.player.cosmetics : Gp,
+        jp = hp(Mp, kU, yU, Sp),
+        ep = (0, xa.c)("matchHistory"),
+        Qp = (0, EU.useMemo)((() => BU && !JU ? (0, va.c)(tU, BU, Cp, ep) : null), [YU, tU, JU, Cp, ep]),
+        tp = sp();
+      return (0, PU.jsxs)("div", {
+        className: qU()("PlayerProfile", cp, {
+          PlayerProfilePortrait: lU,
+          PlayerProfileShownAtOnce: !Dp
         }),
-        children: [jE && (0, tD.jsx)(TD.b, {
-          meta: jE
-        }), (0, tD.jsx)(WD.e, {
-          effect: eE && (0, tD.jsx)(eE, {}),
-          children: FE && !hD && !bE && oD.featureFlags.useSocialFeatures && (0, tD.jsx)("div", {
+        children: [Kp && (0, PU.jsx)(dU.d, {
+          meta: Kp
+        }), (0, PU.jsx)(TU.d, {
+          effect: bp && (0, PU.jsx)(bp, {}),
+          children: Mp && !JU && !Cp && iU.featureFlags.useSocialFeatures && (0, PU.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, tD.jsx)(XD.d, {
-              playerName: FE.player.name,
+            children: (0, PU.jsx)(SU.b, {
+              playerName: Mp.player.name,
               className: "SmallTextLight"
             })
           })
-        }), "loading" === CE.status && !XE && (0, tD.jsx)("div", {
+        }), "loading" === vp.status && !Lp && (0, PU.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, tD.jsx)(jD.c, {})
-        }), ("notFound" === CE.status || "failed" === CE.status) && (0, tD.jsx)(KD, {
-          status: CE.status,
-          shownName: null !== GD && void 0 !== GD ? GD : ND,
+          children: (0, PU.jsx)(VU.c, {})
+        }), ("notFound" === vp.status || "deleted" === vp.status || "failed" === vp.status) && (0, PU.jsx)(IU, {
+          status: vp.status,
+          shownName: null !== FU && void 0 !== FU ? FU : RU,
           onRetry: () => {
-            cE((DD => DD + 1))
+            Ep((UU => UU + 1))
           }
-        }), (FE || XE) && (0, tD.jsxs)("div", {
-          className: AD()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== vE
+        }), (Mp || Lp) && (0, PU.jsxs)("div", {
+          className: qU()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== Ap
           }),
-          children: [(0, tD.jsxs)("div", {
-            ref: lE,
+          children: [(0, PU.jsxs)("div", {
+            ref: tp,
             className: "PlayerProfileLeft",
-            children: [(bE || !FE) && (0, tD.jsx)(iD, {
-              player: null !== (aD = null === FE || void 0 === FE ? void 0 : FE.player) && void 0 !== aD ? aD : uE,
-              isEditing: null !== FE && HE,
-              onEdit: FE ? () => {
-                QE(FE)
+            children: [(Cp || !Mp) && (0, PU.jsx)(QU, {
+              player: null !== (aU = null === Mp || void 0 === Mp ? void 0 : Mp.player) && void 0 !== aU ? aU : dp,
+              isEditing: null !== Mp && Ip,
+              onEdit: Mp ? () => {
+                Zp(Mp)
               } : void 0,
-              onClose: rE,
-              onRenamed: qE
-            }), FE && !bE && (0, tD.jsx)("div", {
+              onClose: xp,
+              onRenamed: zp
+            }), Mp && !Cp && (0, PU.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, tD.jsx)(CD.c, {
-                text: (0, FD.p)(FE.player.ranks, FE.player.name, FE.player.nameColour),
-                friendBadgeFor: WE ? FE.player.name : void 0,
+              children: (0, PU.jsx)(MU.c, {
+                text: (0, KU.o)(Mp.player.ranks, Mp.player.name, Mp.player.nameColour),
+                friendBadgeFor: rp ? Mp.player.name : void 0,
                 breakNamesAtGaps: !0
               })
-            }), (0, tD.jsx)("div", {
-              className: AD()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (MD = xE.back) && void 0 !== MD ? MD : "back_none")
+            }), (0, PU.jsx)("div", {
+              className: qU()("PlayerProfileModel", {
+                PlayerProfileModelWide: "back_none" !== (null !== (WU = ip.back) && void 0 !== WU ? WU : "back_none")
               }),
-              children: (0, tD.jsx)(VD.d, {
-                ref: YD,
-                loadingOutfit: xE,
+              children: (0, PU.jsx)(bU.c, {
+                ref: yU,
+                loadingOutfit: ip,
                 onReady: () => {
-                  iE()
+                  jp()
                 }
               })
-            }), (bE || !FE) && (0, tD.jsx)(UD, {
-              previewRef: YD,
-              isProfileLoading: !FE,
-              isPageReady: null !== FE && JE,
+            }), (Cp || !Mp) && (0, PU.jsx)(gU, {
+              previewRef: yU,
+              isProfileLoading: !Mp,
+              isPageReady: null !== Mp && Yp,
               onClosed: () => {
-                ME()
+                fp()
               }
             })]
-          }), (0, tD.jsx)(ja, {
-            profile: FE,
-            isOwnProfile: bE,
-            userContext: lD,
-            loginMode: KE,
-            ownPrivacy: tE,
-            friendsFeed: PE,
-            ownAchievementsPlayer: yE,
-            refetchProfile: ME,
-            matchHistorySource: fE
+          }), (0, PU.jsx)(Za, {
+            profile: Mp,
+            isOwnProfile: Cp,
+            userContext: tU,
+            loginMode: Pp,
+            ownPrivacy: Fp,
+            friendsFeed: qp,
+            ownAchievementsPlayer: Hp,
+            refetchProfile: fp,
+            matchHistorySource: Qp
           })]
         })]
       })
     }
   },
-  10987: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => SD,
-      c: () => FD,
-      f: () => CD
+  11119: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => nU,
+      f: () => KU,
+      i: () => MU
     });
-    aD(10867);
-    var cD = aD(70),
-      mD = aD(10964),
-      kD = aD(1522),
-      TD = aD(1870),
-      vD = aD(2040),
-      nD = aD(2012),
-      sD = aD(1911),
-      ID = aD(10946),
-      uD = aD(10943),
-      yD = aD(1435);
+    aU(10988);
+    var EU = aU(76),
+      cU = aU(11103),
+      XU = aU(1609),
+      dU = aU(1897),
+      HU = aU(2038),
+      sU = aU(2018),
+      hU = aU(1932),
+      DU = aU(11080),
+      vU = aU(11072),
+      AU = aU(1455);
 
-    function SD(DD) {
+    function nU(UU) {
       let {
-        clips: ED,
-        saver: aD,
-        goTo: TD,
-        openFullList: nD
-      } = DD;
+        clips: pU,
+        saver: aU,
+        goTo: dU,
+        openFullList: sU
+      } = UU;
       const {
-        t: sD
-      } = (0, kD.H)(), [ID, uD] = (0, cD.useState)(!1), SD = CD(ED);
-      if (0 === SD.length) return null;
-      const jD = SD.length > mD.g && !ID;
-      return (0, yD.jsxs)("div", {
+        t: hU
+      } = (0, XU.J)(), [DU, vU] = (0, EU.useState)(!1), nU = MU(pU);
+      if (0 === nU.length) return null;
+      const VU = nU.length > cU.d && !DU;
+      return (0, AU.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, yD.jsx)("div", {
+        children: [(0, AU.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: sD("matchHistory:savedMatches")
-        }), (0, yD.jsx)(FD, {
-          clips: jD ? SD.slice(0, mD.g) : SD,
-          saver: aD,
-          goTo: TD
-        }), jD && (0, yD.jsx)("button", {
+          children: hU("matchHistory:savedMatches")
+        }), (0, AU.jsx)(KU, {
+          clips: VU ? nU.slice(0, cU.d) : nU,
+          saver: aU,
+          goTo: dU
+        }), VU && (0, AU.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === nD ? uD(!0) : nD()
+            null === sU ? vU(!0) : sU()
           },
-          ...(0, vD.getAnalyticsClickAttributes)({
+          ...(0, HU.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: sD("matchHistory:seeMore")
+          children: hU("matchHistory:seeMore")
         })]
       })
     }
 
-    function CD(DD) {
+    function MU(UU) {
       const {
-        removed: ED
-      } = (0, ID.o)();
-      return DD.filter((DD => !ED.has(DD.key)))
+        removed: pU
+      } = (0, DU.m)();
+      return UU.filter((UU => !pU.has(UU.key)))
     }
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        clips: ED,
-        saver: aD,
-        goTo: mD
-      } = DD;
+        clips: pU,
+        saver: aU,
+        goTo: cU
+      } = UU;
       const {
-        t: SD,
-        selectedLanguage: CD
-      } = (0, kD.H)(), [FD, jD] = (0, cD.useState)(new Set), [VD] = (0, cD.useState)(Date.now), eD = (0, kD.p)(CD.code, "homePage:profileTimeAgo");
-      return (0, yD.jsx)("div", {
+        t: nU,
+        selectedLanguage: MU
+      } = (0, XU.J)(), [KU, VU] = (0, EU.useState)(new Set), [bU] = (0, EU.useState)(Date.now), CU = (0, XU.s)(MU.code, "homePage:profileTimeAgo");
+      async function rU(UU, pU) {
+        const {
+          clipId: aU
+        } = pU;
+        if (!0 !== await dU.NotificationProvider.showPromptPopup({
+            title: "matchHistory:removeSavedConfirm",
+            confirmText: "matchHistory:removeSaved",
+            cancelText: "general:cancel",
+            tone: "destructive"
+          }).getResult()) return;
+        VU((UU => new Set([...UU, aU])));
+        const EU = await UU.remove(aU);
+        VU((UU => {
+          const pU = new Set(UU);
+          return pU.delete(aU), pU
+        })), EU ? (0, DU.e)(pU.key) : dU.NotificationProvider.showAlertPopup({
+          title: "matchHistory:removeSavedFailed",
+          confirmText: "general:ok"
+        })
+      }
+      return (0, AU.jsx)("div", {
         className: "MatchHistoryRows",
-        children: ED.map((DD => {
-          const ED = (0, uD.u)(DD.game);
-          return (0, yD.jsxs)("div", {
+        children: pU.map((UU => {
+          const pU = (0, vU.u)(UU.game);
+          return (0, AU.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, yD.jsxs)("button", {
+            children: [(0, AU.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                mD((0, uD.G)(DD.key, DD.game))
+                cU((0, vU.G)(UU.key, UU.game))
               },
-              ...(0, vD.getAnalyticsClickAttributes)({
+              ...(0, HU.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: DD.game
+                value: UU.game
               }),
-              children: [(0, yD.jsx)(sD.e, {
+              children: [(0, AU.jsx)(hU.d, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, yD.jsxs)("span", {
+              }), (0, AU.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, yD.jsx)("span", {
+                children: [(0, AU.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === ED ? DD.game : SD(ED)
-                }), (0, yD.jsx)("span", {
+                  children: null === pU ? UU.game : nU(pU)
+                }), (0, AU.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: SD("homePage:profileTimeAgo", {
-                    time: (0, uD.H)(eD, DD.at, VD)
+                  children: nU("homePage:profileTimeAgo", {
+                    time: (0, vU.J)(CU, UU.at, bU)
                   })
                 })]
-              }), (0, yD.jsx)("span", {
+              }), (0, AU.jsx)("span", {
                 className: "VisuallyHidden",
-                children: SD("matchHistory:watch")
+                children: nU("matchHistory:watch")
               })]
-            }), null !== aD && (0, yD.jsx)(nD.R, {
+            }), null !== aU && (0, AU.jsx)(sU.K, {
               className: "SavedMatchRowRemove",
-              ariaLabel: SD("matchHistory:removeSaved"),
-              title: SD("matchHistory:removeSaved"),
+              ariaLabel: nU("matchHistory:removeSaved"),
+              title: nU("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: FD.has(DD.clipId),
+              loading: KU.has(UU.clipId),
               onClick: () => {
-                !async function(DD, ED) {
-                  const {
-                    clipId: aD
-                  } = ED;
-                  if (!0 !== await TD.NotificationProvider.showPromptPopup({
-                      title: "matchHistory:removeSavedConfirm",
-                      confirmText: "matchHistory:removeSaved",
-                      cancelText: "general:cancel",
-                      tone: "destructive"
-                    }).getResult()) return;
-                  jD((DD => new Set([...DD, aD])));
-                  const cD = await DD.remove(aD);
-                  jD((DD => {
-                    const ED = new Set(DD);
-                    return ED.delete(aD), ED
-                  })), cD ? (0, ID.g)(ED.key) : TD.NotificationProvider.showAlertPopup({
-                    title: "matchHistory:removeSavedFailed",
-                    confirmText: "general:ok"
-                  })
-                }(aD, DD)
+                rU(aU, UU)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: DD.game
+                value: UU.game
               },
-              children: (0, yD.jsx)(sD.e, {
+              children: (0, AU.jsx)(hU.d, {
                 name: "trash-can"
               })
             })]
-          }, DD.clipId)
+          }, UU.clipId)
         }))
       })
     }
   },
-  39765: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => VD
+  40027: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => bU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(7789),
-      TD = aD(1522),
-      vD = aD(1911),
-      nD = aD(2012),
-      sD = aD(2062),
-      ID = aD(1870),
-      uD = aD(5155),
-      yD = aD(1583),
-      SD = aD(1435);
-    const CD = {
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(7905),
+      dU = aU(1609),
+      HU = aU(1932),
+      sU = aU(2018),
+      hU = aU(2056),
+      DU = aU(1897),
+      vU = aU(5299),
+      AU = aU(1651),
+      nU = aU(1455);
+    const MU = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -2033,514 +2065,515 @@ export const modules = {
       }
     };
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        platform: ED
-      } = DD;
-      const aD = "youtube" === ED;
-      return (0, SD.jsxs)("span", {
-        className: mD()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: aD
+        platform: pU
+      } = UU;
+      const aU = "youtube" === pU;
+      return (0, nU.jsxs)("span", {
+        className: cU()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: aU
         }),
-        children: [aD && (0, SD.jsx)(uD.d, {
+        children: [aU && (0, nU.jsx)(vU.d, {
           variant: "white"
-        }), !aD && (0, SD.jsx)(vD.e, {
-          name: CD[ED].icon,
+        }), !aU && (0, nU.jsx)(HU.d, {
+          name: MU[pU].icon,
           kit: "brands"
         })]
       })
     }
 
-    function jD(DD) {
+    function VU(UU) {
       let {
-        platform: ED,
-        link: aD,
-        editable: cD,
-        userContext: mD,
-        onLinksUpdated: uD
-      } = DD;
+        platform: pU,
+        link: aU,
+        editable: EU,
+        userContext: cU,
+        onLinksUpdated: vU
+      } = UU;
       const {
-        t: jD
-      } = (0, TD.H)(), VD = CD[ED];
-      if (!aD && !cD) return null;
+        t: VU
+      } = (0, dU.J)(), bU = MU[pU];
+      if (!aU && !EU) return null;
 
-      function eD() {
-        var DD;
-        if (!mD || !uD) return;
-        ID.NotificationProvider.showInputPopup({
+      function CU() {
+        var UU;
+        if (!cU || !vU) return;
+        DU.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: VD.name
+              platform: bU.name
             }
           },
-          prefixText: kD.r[ED],
+          prefixText: XU.A[pU],
           placeholderText: "playBloxd",
-          initialValue: null !== (DD = null === aD || void 0 === aD ? void 0 : aD.handle) && void 0 !== DD ? DD : "",
+          initialValue: null !== (UU = null === aU || void 0 === aU ? void 0 : aU.handle) && void 0 !== UU ? UU : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: aD ? "general:remove" : void 0
-        }).getResult().then((async DD => {
-          if ("notificationTornDown" !== DD && null !== DD) try {
-            "submit" === DD.type ? await sD.b.setSocialLink(mD, ED, DD.value) : await sD.b.clearSocialLink(mD, ED), uD()
-          } catch (aD) {
-            console.error("Failed to update social link", aD), ID.NotificationProvider.showAlertPopup({
-              title: aD.errorMessageForUser,
+          secondaryButtonText: aU ? "general:remove" : void 0
+        }).getResult().then((async UU => {
+          if ("notificationTornDown" !== UU && null !== UU) try {
+            "submit" === UU.type ? await hU.e.setSocialLink(cU, pU, UU.value) : await hU.e.clearSocialLink(cU, pU), vU()
+          } catch (aU) {
+            console.error("Failed to update social link", aU), DU.NotificationProvider.showAlertPopup({
+              title: aU.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (aD) {
-        const DD = `@${aD.handle}`;
-        return (0, SD.jsxs)(yD.c, {
+      if (aU) {
+        const UU = `@${aU.handle}`;
+        return (0, nU.jsxs)(AU.e, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": VD.color
+            "--boxBackground": bU.color
           },
-          href: aD.profileUrl,
+          href: aU.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, SD.jsxs)("div", {
+          children: [(0, nU.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, SD.jsx)(FD, {
-              platform: ED
-            }), (0, SD.jsx)("span", {
+            children: [(0, nU.jsx)(KU, {
+              platform: pU
+            }), (0, nU.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, SD.jsx)("span", {
+              children: (0, nU.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: DD
+                children: UU
               })
             })]
-          }), cD && (0, SD.jsx)(yD.c, {
+          }), EU && (0, nU.jsx)(AU.e, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, nD.cb)({
+            ...(0, sU.bb)({
               stopPropagation: !0
             }),
-            onClick: DD => {
-              DD.stopPropagation(), DD.preventDefault(), eD()
+            onClick: UU => {
+              UU.stopPropagation(), UU.preventDefault(), CU()
             },
-            children: (0, SD.jsx)(vD.e, {
+            children: (0, nU.jsx)(HU.d, {
               name: "pen-to-square"
             })
-          }), !cD && (0, SD.jsx)("span", {
+          }), !EU && (0, nU.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, SD.jsx)(vD.e, {
+            children: (0, nU.jsx)(HU.d, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, SD.jsxs)(yD.c, {
+      return (0, nU.jsxs)(AU.e, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": VD.color
+          "--boxBackground": bU.color
         },
-        ...(0, nD.cb)(),
+        ...(0, sU.bb)(),
         onClick: () => {
-          eD()
+          CU()
         },
-        children: [(0, SD.jsx)(FD, {
-          platform: ED
-        }), (0, SD.jsxs)("span", {
+        children: [(0, nU.jsx)(KU, {
+          platform: pU
+        }), (0, nU.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, SD.jsx)("span", {
+          children: [(0, nU.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: VD.name
-          }), (0, SD.jsx)("span", {
+            children: bU.name
+          }), (0, nU.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: jD("homePage:profileSocialLinkAdd")
+            children: VU("homePage:profileSocialLinkAdd")
           })]
-        }), (0, SD.jsx)(yD.c, {
+        }), (0, nU.jsx)(AU.e, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, SD.jsx)(vD.e, {
+          children: (0, nU.jsx)(HU.d, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function VD(DD) {
+    function bU(UU) {
       let {
-        socialLinks: ED,
-        editable: aD = !1,
-        userContext: cD,
-        onLinksUpdated: mD
-      } = DD;
-      if (!aD && 0 === ED.length) return null;
-      const TD = new Map(ED.map((DD => [DD.platform, DD]))),
-        vD = aD ? kD.o : ED.map((DD => DD.platform));
-      return (0, SD.jsx)("div", {
+        socialLinks: pU,
+        editable: aU = !1,
+        userContext: EU,
+        onLinksUpdated: cU
+      } = UU;
+      if (!aU && 0 === pU.length) return null;
+      const dU = new Map(pU.map((UU => [UU.platform, UU]))),
+        HU = aU ? XU.w : pU.map((UU => UU.platform));
+      return (0, nU.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, SD.jsx)("div", {
+        children: (0, nU.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: vD.map((DD => (0, SD.jsx)(jD, {
-            platform: DD,
-            link: TD.get(DD),
-            editable: aD,
-            userContext: cD,
-            onLinksUpdated: mD
-          }, DD)))
+          children: HU.map((UU => (0, nU.jsx)(VU, {
+            platform: UU,
+            link: dU.get(UU),
+            editable: aU,
+            userContext: EU,
+            onLinksUpdated: cU
+          }, UU)))
         })
       })
     }
   },
-  10844: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => TD,
-      f: () => vD,
-      i: () => sD
+  10966: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU,
+      f: () => HU,
+      g: () => hU
     });
-    var cD = aD(70),
-      mD = aD(2062),
-      kD = aD(10851);
+    var EU = aU(76),
+      cU = aU(2056),
+      XU = aU(10973);
 
-    function TD() {
-      return aD.e(188).then((() => aD(44665)))
+    function dU() {
+      return aU.e(188).then((() => aU(44834)))
     }
-    const vD = "own";
+    const HU = "own";
 
-    function nD(DD, ED, aD) {
-      return mD.b.setFriendsFeedPrivacy(DD, ED, aD)
+    function sU(UU, pU, aU) {
+      return cU.e.setFriendsFeedPrivacy(UU, pU, aU)
     }
 
-    function sD(DD, ED) {
-      var aD;
-      const [sD, ID] = (0, cD.useState)(null), [uD, yD] = (0, cD.useState)(null), SD = (0, cD.useRef)({
-        userContext: DD,
-        target: ED
+    function hU(UU, pU) {
+      var aU;
+      const [hU, DU] = (0, EU.useState)(null), [vU, AU] = (0, EU.useState)(null), nU = (0, EU.useRef)({
+        userContext: UU,
+        target: pU
       });
-      SD.current = {
-        userContext: DD,
-        target: ED
+      nU.current = {
+        userContext: UU,
+        target: pU
       };
-      const CD = (0, cD.useRef)(0),
-        FD = (0, cD.useCallback)(((DD, ED) => {
-          const aD = () => SD.current.userContext === DD && SD.current.target === ED;
-          if (!aD()) return Promise.resolve(!1);
-          const cD = ++CD.current;
-          return yD(null), mD.b.getFriendsFeed(DD, ED === vD ? null : ED).then((mD => {
-            if (cD !== CD.current || !aD()) return !1;
-            const kD = null === mD.ffEntries ? null : {
-              entries: mD.ffEntries,
-              players: mD.ffPlayers,
-              isOwn: ED === vD,
-              viewerName: DD.getPlayerName(),
+      const MU = (0, EU.useRef)(0),
+        KU = (0, EU.useCallback)(((UU, pU) => {
+          const aU = () => nU.current.userContext === UU && nU.current.target === pU;
+          if (!aU()) return Promise.resolve(!1);
+          const EU = ++MU.current;
+          return AU(null), cU.e.getFriendsFeed(UU, pU === HU ? null : pU).then((cU => {
+            if (EU !== MU.current || !aU()) return !1;
+            const XU = null === cU.ffEntries ? null : {
+              entries: cU.ffEntries,
+              players: cU.ffPlayers,
+              isOwn: pU === HU,
+              viewerName: UU.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return ID({
-              userContext: DD,
-              target: ED,
-              feed: kD,
-              privacy: mD.ffPrivacy
-            }), yD(null), !0
-          }), (mD => (console.error("Failed to get the friends feed", mD), cD === CD.current && aD() && yD({
-            userContext: DD,
-            target: ED
+            return DU({
+              userContext: UU,
+              target: pU,
+              feed: XU,
+              privacy: cU.ffPrivacy
+            }), AU(null), !0
+          }), (cU => (console.error("Failed to get the friends feed", cU), EU === MU.current && aU() && AU({
+            userContext: UU,
+            target: pU
           }), !1)))
         }), []),
-        jD = (0, cD.useCallback)((() => {
-          CD.current++
+        VU = (0, EU.useCallback)((() => {
+          MU.current++
         }), []),
-        VD = (0, cD.useCallback)((() => null === ED ? Promise.resolve(!1) : FD(DD, ED)), [DD, ED, FD]),
+        bU = (0, EU.useCallback)((() => null === pU ? Promise.resolve(!1) : KU(UU, pU)), [UU, pU, KU]),
         {
-          picks: eD,
-          setPick: bD
-        } = (0, kD.b)(DD, ED, nD, VD, "Failed to set friends feed privacy");
-      (0, cD.useEffect)((() => {
-        if (null !== ED) return TD(), FD(DD, ED), jD
-      }), [DD, ED, FD, jD]);
-      const WD = (null === sD || void 0 === sD ? void 0 : sD.target) === ED && sD.userContext === DD ? sD : null,
-        wD = (0, cD.useMemo)((() => null !== WD && void 0 !== WD && WD.privacy ? {
-          ...WD.privacy,
-          ...eD
-        } : null), [WD, eD]);
-      let MD = "waiting";
-      return WD ? MD = "answered" : (null === uD || void 0 === uD ? void 0 : uD.target) === ED && uD.userContext === DD && (MD = "failed"), {
-        feed: null !== (aD = null === WD || void 0 === WD ? void 0 : WD.feed) && void 0 !== aD ? aD : null,
-        privacy: wD,
-        answer: MD,
-        setPrivacy: bD,
-        refetch: VD
+          picks: CU,
+          setPick: rU
+        } = (0, XU.c)(UU, pU, sU, bU, "Failed to set friends feed privacy");
+      (0, EU.useEffect)((() => {
+        if (null !== pU) return dU(), KU(UU, pU), VU
+      }), [UU, pU, KU, VU]);
+      const TU = (null === hU || void 0 === hU ? void 0 : hU.target) === pU && hU.userContext === UU ? hU : null,
+        fU = (0, EU.useMemo)((() => null !== TU && void 0 !== TU && TU.privacy ? {
+          ...TU.privacy,
+          ...CU
+        } : null), [TU, CU]);
+      let WU = "waiting";
+      return TU ? WU = "answered" : (null === vU || void 0 === vU ? void 0 : vU.target) === pU && vU.userContext === UU && (WU = "failed"), {
+        feed: null !== (aU = null === TU || void 0 === TU ? void 0 : TU.feed) && void 0 !== aU ? aU : null,
+        privacy: fU,
+        answer: WU,
+        setPrivacy: rU,
+        refetch: bU
       }
     }
   },
-  10851: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => TD
+  10973: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU
     });
-    var cD = aD(70),
-      mD = aD(1870);
+    var EU = aU(76),
+      cU = aU(1897);
 
-    function kD(DD, ED, aD) {
-      const cD = {
-        ...DD
+    function XU(UU, pU, aU) {
+      const EU = {
+        ...UU
       };
-      return cD[ED] = aD, cD
+      return EU[pU] = aU, EU
     }
 
-    function TD(DD, ED, aD, TD, vD) {
-      const [nD, sD] = (0, cD.useState)(null), [ID, uD] = (0, cD.useState)(ED);
-      ID !== ED && (uD(ED), sD(null));
-      const yD = (0, cD.useRef)({}),
-        SD = (0, cD.useRef)(0),
-        CD = (0, cD.useRef)(null),
-        FD = (0, cD.useRef)({}),
-        jD = (0, cD.useRef)(!0);
-      (0, cD.useEffect)((() => (jD.current = !0, () => {
-        jD.current = !1
+    function dU(UU, pU, aU, dU, HU) {
+      const [sU, hU] = (0, EU.useState)(null), [DU, vU] = (0, EU.useState)(pU);
+      DU !== pU && (vU(pU), hU(null));
+      const AU = (0, EU.useRef)({}),
+        nU = (0, EU.useRef)(0),
+        MU = (0, EU.useRef)(null),
+        KU = (0, EU.useRef)({}),
+        VU = (0, EU.useRef)(!0);
+      (0, EU.useEffect)((() => (VU.current = !0, () => {
+        VU.current = !1
       })), []);
-      const VD = (0, cD.useCallback)(((DD, ED, aD) => {
-          sD((cD => {
-            const mD = (null === cD || void 0 === cD ? void 0 : cD.userContext) === DD ? cD.bySection : {};
+      const bU = (0, EU.useCallback)(((UU, pU, aU) => {
+          hU((EU => {
+            const cU = (null === EU || void 0 === EU ? void 0 : EU.userContext) === UU ? EU.bySection : {};
             return {
-              userContext: DD,
-              bySection: kD(mD, ED, aD)
+              userContext: UU,
+              bySection: XU(cU, pU, aU)
             }
           }))
         }), []),
-        eD = (0, cD.useCallback)(((ED, cD) => {
-          var nD;
-          const sD = ++SD.current;
-          yD.current[ED] = sD, VD(DD, ED, cD);
-          const ID = () => yD.current[ED] === sD;
-          FD.current[ED] = (null !== (nD = FD.current[ED]) && void 0 !== nD ? nD : Promise.resolve()).then((() => aD(DD, ED, cD))).then((() => {
-            var aD;
-            const mD = (null === (aD = CD.current) || void 0 === aD ? void 0 : aD.userContext) === DD ? CD.current.bySection : {};
-            CD.current = {
-              userContext: DD,
-              bySection: kD(mD, ED, cD)
-            }, ID() && TD(ED)
-          }), (aD => {
-            if (console.error(vD, ED, aD), ID()) {
-              if (jD.current) {
-                VD(DD, ED, (() => {
-                  var aD;
-                  return (null === (aD = CD.current) || void 0 === aD ? void 0 : aD.userContext) === DD ? CD.current.bySection[ED] : void 0
-                })());
-                const cD = null === aD || void 0 === aD ? void 0 : aD.errorMessageForUser;
-                mD.NotificationProvider.showAlertPopup({
-                  title: null !== cD && void 0 !== cD ? cD : "general:error",
+        CU = (0, EU.useCallback)(((pU, EU) => {
+          var sU;
+          const hU = ++nU.current;
+          AU.current[pU] = hU, bU(UU, pU, EU);
+          const DU = () => AU.current[pU] === hU,
+            vU = () => {
+              var aU;
+              return (null === (aU = MU.current) || void 0 === aU ? void 0 : aU.userContext) === UU ? MU.current.bySection[pU] : void 0
+            };
+          KU.current[pU] = (null !== (sU = KU.current[pU]) && void 0 !== sU ? sU : Promise.resolve()).then((() => aU(UU, pU, EU))).then((() => {
+            var aU;
+            const cU = (null === (aU = MU.current) || void 0 === aU ? void 0 : aU.userContext) === UU ? MU.current.bySection : {};
+            MU.current = {
+              userContext: UU,
+              bySection: XU(cU, pU, EU)
+            }, DU() && dU(pU)
+          }), (aU => {
+            if (console.error(HU, pU, aU), DU()) {
+              if (VU.current) {
+                bU(UU, pU, vU());
+                const EU = null === aU || void 0 === aU ? void 0 : aU.errorMessageForUser;
+                cU.NotificationProvider.showAlertPopup({
+                  title: null !== EU && void 0 !== EU ? EU : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              TD(ED).then((aD => {
-                aD && jD.current && ID() && VD(DD, ED, void 0)
+              dU(pU).then((aU => {
+                aU && VU.current && DU() && bU(UU, pU, void 0)
               }))
             }
           }))
-        }), [DD, aD, TD, vD, VD]);
+        }), [UU, aU, dU, HU, bU]);
       return {
-        picks: (0, cD.useMemo)((() => {
-          const ED = {},
-            aD = (null === nD || void 0 === nD ? void 0 : nD.userContext) === DD ? nD.bySection : {};
-          for (const DD of Object.keys(aD)) {
-            const cD = aD[DD];
-            void 0 !== cD && (ED[DD] = cD)
+        picks: (0, EU.useMemo)((() => {
+          const pU = {},
+            aU = (null === sU || void 0 === sU ? void 0 : sU.userContext) === UU ? sU.bySection : {};
+          for (const UU of Object.keys(aU)) {
+            const EU = aU[UU];
+            void 0 !== EU && (pU[UU] = EU)
           }
-          return ED
-        }), [nD, DD]),
-        setPick: eD
+          return pU
+        }), [sU, UU]),
+        setPick: CU
       }
     }
   },
-  39753: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => vD,
-      f: () => TD
+  40021: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU,
+      c: () => dU
     });
-    var cD = aD(2772),
-      mD = aD(2062);
-    const kD = new class {
+    var EU = aU(2760),
+      cU = aU(2056);
+    const XU = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(DD, ED) {
-        DD !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = DD;
-        for (const [cD, mD] of ED) this.pending.set(cD, mD);
+      save(UU, pU) {
+        UU !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = UU;
+        for (const [EU, cU] of pU) this.pending.set(EU, cU);
         if (null !== this.timer) return;
-        const aD = this.lastSentAt + 1100 - Date.now();
-        aD <= 0 ? this.send(DD) : (this.timer = setTimeout((() => {
+        const aU = this.lastSentAt + 1100 - Date.now();
+        aU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), aD), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), aU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(DD) {
-        const ED = Array.from(this.pending, (DD => {
-          let [ED, aD] = DD;
+      send(UU) {
+        const pU = Array.from(this.pending, (UU => {
+          let [pU, aU] = UU;
           return {
-            La: ED,
-            xa: aD
+            rX: pU,
+            TX: aU
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const aD = ++this.sends;
+        const aU = ++this.sends;
         for (const {
-            La: mD
+            rX: cU
           }
-          of ED) this.latestSend.set(mD, aD);
-        const cD = DD => {
+          of pU) this.latestSend.set(cU, aU);
+        const EU = UU => {
             for (const {
-                La: cD
+                rX: EU
               }
-              of ED) this.latestSend.get(cD) === aD && (DD ? this.unsaved.delete(cD) : this.unsaved.set(cD, aD))
+              of pU) this.latestSend.get(EU) === aU && (UU ? this.unsaved.delete(EU) : this.unsaved.set(EU, aU))
           },
-          kD = this.heldWaiters;
+          XU = this.heldWaiters;
         this.heldWaiters = [];
-        const TD = mD.b.updateCosmetics(DD, ED).then((() => (cD(!0), !0)), (DD => (console.error("Failed to update cosmetics", DD), cD(!1), !1))),
-          vD = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([vD, TD]).then((DD => {
-          let [ED, aD] = DD;
-          return this.sendsInFlight--, ED && aD
-        })), this.inFlight.then((DD => {
-          for (const ED of kD) ED(DD)
+        const dU = cU.e.updateCosmetics(UU, pU).then((() => (EU(!0), !0)), (UU => (console.error("Failed to update cosmetics", UU), EU(!1), !1))),
+          HU = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([HU, dU]).then((UU => {
+          let [pU, aU] = UU;
+          return this.sendsInFlight--, pU && aU
+        })), this.inFlight.then((UU => {
+          for (const pU of XU) pU(UU)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(DD) {
-        return [...this.unsaved.values()].some((ED => ED > DD))
+      failedSince(UU) {
+        return [...this.unsaved.values()].some((pU => pU > UU))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((DD => {
-          this.heldWaiters.push(DD)
+        return null === this.timer ? this.inFlight : new Promise((UU => {
+          this.heldWaiters.push(UU)
         }))
       }
     };
 
-    function TD() {
-      const DD = kD.sendCount;
+    function dU() {
+      const UU = XU.sendCount;
       return {
         whenSaved: async () => {
-          const ED = await kD.whenSaved();
-          return kD.failedSince(DD) ? "failed" : ED ? "saved" : "unsaved"
+          const pU = await XU.whenSaved();
+          return XU.failedSince(UU) ? "failed" : pU ? "saved" : "unsaved"
         }
       }
     }
 
-    function vD(DD, ED) {
-      for (const [aD, cD] of ED) DD.setPlayerCosmetics(aD, cD);
-      if (null === cD.gameBridge.latest("connectedGame").websocketUrl) kD.save(DD, ED);
+    function HU(UU, pU) {
+      for (const [aU, EU] of pU) UU.setPlayerCosmetics(aU, EU);
+      if (null === EU.gameBridge.latest("connectedGame").websocketUrl) XU.save(UU, pU);
       else
-        for (const [aD, mD] of ED) cD.gameBridge.send("updateMyCosmetic", {
-          La: aD,
-          xa: mD
+        for (const [aU, cU] of pU) EU.gameBridge.send("updateMyCosmetic", {
+          rX: aU,
+          TX: cU
         })
     }
   },
-  39746: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => eD,
-      g: () => sD,
-      i: () => FD,
-      m: () => CD
+  40018: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => CU,
+      d: () => hU,
+      f: () => KU,
+      i: () => MU
     });
-    var cD = aD(412),
-      mD = aD(1574),
-      kD = aD(1530),
-      TD = aD(1456),
-      vD = aD(2475);
-    const nD = {
+    var EU = aU(434),
+      cU = aU(1641),
+      XU = aU(1577),
+      dU = aU(1484),
+      HU = aU(2476);
+    const sU = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function sD(DD) {
-      return nD[DD]
+    function hU(UU) {
+      return sU[UU]
     }
 
-    function ID(DD) {
-      return (0, vD.b)(DD) ? "outdated" : DD instanceof cD.e ? 429 === DD.httpCode ? "busy" : "server" : "offline"
+    function DU(UU) {
+      return (0, HU.b)(UU) ? "outdated" : UU instanceof EU.c ? 429 === UU.httpCode ? "busy" : "server" : "offline"
     }
 
-    function uD(DD, ED, aD) {
-      return (0, TD.postJsonWithMetricsCookiesAndJsonResponse)(`${kD.clientSideServerUrls.indexUrl}${ED}`, aD, {
+    function vU(UU, pU, aU) {
+      return (0, dU.postJsonWithMetricsCookiesAndJsonResponse)(`${XU.clientSideServerUrls.indexUrl}${pU}`, aU, {
         retries: 3
-      }, DD.getMetricsCookies()).catch((DD => (console.error("Bad response from the server when trying to change name:", ED, DD), {
+      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", pU, UU), {
         outcome: "failed",
-        failure: ID(DD)
+        failure: DU(UU)
       })))
     }
 
-    function yD(DD) {
-      return "outcome" in DD && "failed" === DD.outcome
+    function AU(UU) {
+      return "outcome" in UU && "failed" === UU.outcome
     }
 
-    function SD(DD) {
-      return console.error("Error when trying to get with new name from DB", DD), {
+    function nU(UU) {
+      return console.error("Error when trying to get with new name from DB", UU), {
         outcome: "refused",
-        message: DD
+        message: UU
       }
     }
-    async function CD(DD) {
-      const ED = await uD(DD, "/index/name/random", {});
-      return yD(ED) ? ED : "err" in ED ? SD(ED.err) : (DD.setPlayerName(ED.name), {
+    async function MU(UU) {
+      const pU = await vU(UU, "/index/name/random", {});
+      return AU(pU) ? pU : "err" in pU ? nU(pU.err) : (UU.setPlayerName(pU.name), {
         outcome: "changed",
-        name: ED.name
+        name: pU.name
       })
     }
-    async function FD(DD, ED) {
-      const aD = await uD(DD, "/index/name/update", {
-        name: ED
+    async function KU(UU, pU) {
+      const aU = await vU(UU, "/index/name/update", {
+        name: pU
       });
-      return yD(aD) ? aD : "err" in aD ? SD(aD.err) : aD.nameExists ? {
+      return AU(aU) ? aU : "err" in aU ? nU(aU.err) : aU.nameExists ? {
         outcome: "taken"
-      } : (DD.setPlayerName(ED), {
+      } : (UU.setPlayerName(pU), {
         outcome: "changed",
-        name: ED
+        name: pU
       })
     }
 
-    function jD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const cD = 1 === ED ? 1 : 10 ** (ED - 1),
-        kD = String(cD + Math.floor(aD() * (10 ** ED - cD)));
-      return `${DD.slice(0,mD.j-ED)}${kD}`
+    function VU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const EU = 1 === pU ? 1 : 10 ** (pU - 1),
+        XU = String(EU + Math.floor(aU() * (10 ** pU - EU)));
+      return `${UU.slice(0,cU.g-pU)}${XU}`
     }
-    const VD = [1, 2, 3, 4];
-    async function eD(DD, ED) {
-      const aD = await FD(DD, ED);
-      if ("taken" !== aD.outcome) return aD;
-      for (const cD of VD) {
-        const aD = jD(ED, cD),
-          mD = await FD(DD, aD);
-        if ("taken" !== mD.outcome) return mD
+    const bU = [1, 2, 3, 4];
+    async function CU(UU, pU) {
+      const aU = await KU(UU, pU);
+      if ("taken" !== aU.outcome) return aU;
+      for (const EU of bU) {
+        const aU = VU(pU, EU),
+          cU = await KU(UU, aU);
+        if ("taken" !== cU.outcome) return cU
       }
       return {
         outcome: "taken"
       }
     }
   },
-  10837: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => cD,
-      h: () => mD,
-      k: () => kD
+  10960: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU,
+      h: () => cU,
+      j: () => XU
     });
-    const cD = 50,
-      mD = ["gameAndTime", "gameOnly", "hidden"],
-      kD = ["shown", "hidden"]
+    const EU = 50,
+      cU = ["gameAndTime", "gameOnly", "hidden"],
+      XU = ["shown", "hidden"]
   },
-  10734: () => {}
+  10845: () => {}
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

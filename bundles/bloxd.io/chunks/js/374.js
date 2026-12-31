@@ -1,112 +1,95 @@
 export const id = 374;
 export const ids = [374];
 export const modules = {
-  55909: (DD, ED, aD) => {
-    aD.d(ED, {
-      ensureLocalBloxdTypes: () => VD
+  56127: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      handleLobbyPromoMessage: () => TU
     });
-    var cD = aD(8535),
-      mD = aD(55590),
-      kD = aD(55584),
-      TD = aD(43275),
-      vD = aD(43290),
-      nD = aD(43307);
-    const sD = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
+    var EU = aU(1690),
+      cU = aU(43509),
+      XU = aU(996),
+      dU = aU(2865),
+      HU = aU(2760),
+      sU = aU(1566),
+      hU = aU(1849),
+      DU = aU(5715),
+      vU = aU(851);
+    let AU = null;
 
-    function ID(DD) {
-      return DD.replace(/^\//, "")
-    }
+    function nU() {
+      MU();
+      let UU = !1,
+        pU = null;
+      const {
+        websocketUrl: aU,
+        lobbyName: EU
+      } = HU.gameBridge.latest("connectedGame"), cU = HU.gameBridge.subscribe("connectedGame", (UU => {
+        UU.websocketUrl === aU && UU.lobbyName === EU || XU()
+      }));
 
-    function uD(DD) {
-      return ID((0, vD.t)(DD.name, "")).replace(/\/$/, "")
-    }
-
-    function yD(DD) {
-      return DD.typesVfsPath.slice(DD.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function SD(DD) {
-      return JSON.stringify({
-        name: DD.specifier,
-        types: yD(DD)
-      }, null, "\t") + "\n"
-    }
-    async function CD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const aD = [];
-      for await (const [cD, mD] of DD.entries()) {
-        const DD = ED ? `${ED}/${cD}` : cD;
-        "directory" !== mD.kind ? aD.push(DD) : aD.push(...await CD(mD, DD))
+      function XU() {
+        var aU;
+        UU = !0, null === (aU = pU) || void 0 === aU || aU(), cU()
       }
-      return aD
-    }
-    async function FD(DD, ED, aD) {
-      const cD = uD(ED),
-        mD = await (0, nD.k)(DD, cD);
-      if (!mD) return;
-      const kD = new Set([yD(ED), "package.json"]);
-      if (aD)
-        for (const nD of Object.keys(ED.files)) kD.add(nD);
-      const TD = await CD(mD),
-        vD = new Set;
-      for (const uD of TD) {
-        if (kD.has(uD)) continue;
-        await (0, nD.C)(DD, `${cD}/${uD}`);
-        const ED = uD.split("/");
-        for (let DD = 1; DD < ED.length; DD++) vD.add(ED.slice(0, DD).join("/"))
-      }
-      const sD = [...vD].sort(((DD, ED) => ED.split("/").length - DD.split("/").length));
-      for (const uD of sD) try {
-        await (0, nD.C)(DD, `${cD}/${uD}`)
-      } catch (ID) {
-        if (ID instanceof DOMException && "InvalidModificationError" === ID.name) continue;
-        throw ID
+      return AU = XU, () => {
+        if (UU) return;
+        (0, vU.k)("lobby_promo_v1"), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+        const aU = performance.now();
+        pU = (0, hU.n)((UU => {
+          let {
+            fps: pU,
+            startMs: EU
+          } = UU;
+          EU >= aU && (XU(), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", pU.toFixed(1)))
+        }))
       }
     }
 
-    function jD(DD) {
-      const ED = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
-      };
-      for (const cD of Object.values(TD.e)) ED[cD.specifier] = [`.${cD.typesVfsPath}`];
-      const aD = [];
-      for (const cD of DD)
-        for (const DD of Object.keys(cD.files)) aD.push(ID((0, vD.t)(cD.name, DD)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: ED
-        },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...aD]
-      }, null, "\t") + "\n"
+    function MU() {
+      var UU;
+      null === (UU = AU) || void 0 === UU || UU(), AU = null
     }
-    async function VD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const aD = new Set(ED.map((DD => DD.name))),
-        yD = Object.values(TD.e).flatMap((ED => {
-          const cD = ID(ED.typesVfsPath),
-            mD = `${uD(ED)}/package.json`;
-          return [...aD.has(ED.name) ? Object.entries(ED.files).map((aD => {
-            let [cD, mD] = aD;
-            return (0, nD.L)(DD, ID((0, vD.t)(ED.name, cD)), mD)
-          })) : [], (0, nD.L)(DD, cD, ED.types), (0, nD.L)(DD, mD, SD(ED))]
-        }));
-      await Promise.all([(0, nD.L)(DD, "node_modules/@bloxd/index.d.ts", cD.default), (0, nD.L)(DD, "node_modules/@bloxd/globals.d.ts", kD.d), (0, nD.L)(DD, "node_modules/@bloxd/lib.d.ts", mD.e), (0, nD.L)(DD, "node_modules/@bloxd/package.json", sD), (0, nD.L)(DD, "tsconfig.json", jD(ED)), ...yD]), await Promise.all(Object.values(TD.e).map((ED => FD(DD, ED, aD.has(ED.name)))))
+    const KU = 6e5,
+      VU = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
+
+    function bU(UU) {
+      if (null === (0, cU.m)(UU)) return;
+      const pU = nU();
+      (0, sU.E)(EU.W, {
+        maxAgeMs: KU
+      }).catch((() => null)).then((UU => {
+        if (null === UU) return;
+        const aU = (0, XU.x)(),
+          EU = null !== aU && VU.has(aU),
+          cU = UU && (0, dU.purchasesAllowed)() && !EU;
+        HU.gameBridge.send("setLobbyPromoShown", cU && "display" === vU.b.lobby_promo_v1), cU && pU()
+      }))
+    }
+    let CU = !1;
+
+    function rU(UU) {
+      const pU = (0, cU.m)(UU);
+      null !== pU && (CU = !0, aU.e(271).then((() => aU(67444))).then((UU => {
+        let {
+          openLobbyPromoPopup: aU
+        } = UU;
+        aU(pU.pack)
+      })).catch((UU => {
+        console.error("Lobby promo popup failed to load", UU)
+      })))
+    }
+
+    function TU(UU, pU) {
+      UU === cU.g ? bU(pU) : UU === cU.h ? rU(pU) : UU === cU.d && (MU(), CU && aU.e(271).then((() => aU(67444))).then((UU => {
+        let {
+          closeLobbyPromoPopup: pU
+        } = UU;
+        pU()
+      })).catch((UU => {
+        console.error("Lobby promo popup failed to load", UU)
+      })))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

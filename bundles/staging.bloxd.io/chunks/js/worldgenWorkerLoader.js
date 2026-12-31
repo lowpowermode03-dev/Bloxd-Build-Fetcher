@@ -1,41 +1,41 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  56368: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      createWorldgenWorker: () => ID,
-      prefetchWorldgenWorker: () => vD,
-      stopWorldgenWorkerPrefetch: () => nD,
-      worldgenWorkerReady: () => TD,
-      worldgenWorkerScriptUrl: () => sD
+  56645: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      createWorldgenWorker: () => DU,
+      prefetchWorldgenWorker: () => HU,
+      stopWorldgenWorkerPrefetch: () => sU,
+      worldgenWorkerReady: () => dU,
+      worldgenWorkerScriptUrl: () => hU
     });
-    const cD = new(aD(42366).b)(new URL(aD.p + aD.u(98), aD.b), {
+    const EU = new(aU(42577).b)(new URL(aU.p + aU.u(98), aU.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let mD = !1,
-      kD = !1;
+    let cU = !1,
+      XU = !1;
 
-    function TD() {
-      return mD = !0, cD.ready()
+    function dU() {
+      return cU = !0, EU.ready()
     }
 
-    function vD() {
-      cD.ready()
+    function HU() {
+      EU.ready()
     }
 
-    function nD() {
-      mD || kD || (kD = !0, cD.cancel())
+    function sU() {
+      cU || XU || (XU = !0, EU.cancel())
     }
 
-    function sD() {
-      return cD.href
+    function hU() {
+      return EU.href
     }
 
-    function ID() {
-      return cD.start()
+    function DU() {
+      return EU.start()
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

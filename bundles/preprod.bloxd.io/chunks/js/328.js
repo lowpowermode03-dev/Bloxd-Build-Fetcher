@@ -1,320 +1,269 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  42552: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      h: () => Om
+  43176: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      PartyStripFigures: () => WU
     });
-    const am = new WeakMap;
+    var EU = aU(76),
+      cU = aU(7992),
+      XU = aU(40427),
+      dU = aU(43181),
+      HU = aU(43197),
+      sU = aU(7985),
+      hU = aU(42555),
+      DU = aU(42563),
+      vU = aU(7990);
 
-    function Xm(mm, xm) {
-      return am.set(mm, xm), mm
+    function AU(UU) {
+      return (0, hU.c)(UU)
     }
 
-    function Om(mm) {
-      var xm;
-      return null !== (xm = am.get(mm)) && void 0 !== xm ? xm : null
+    function nU(UU, pU, aU) {
+      const EU = UU.getBoundingClientRect(),
+        cU = EU.left + pU * EU.width / aU,
+        XU = EU.left + (pU + 1) * EU.width / aU,
+        dU = (cU + XU) / 2;
+      let HU = null;
+      for (const KU of UU.querySelectorAll("canvas")) {
+        const UU = KU.getBoundingClientRect();
+        "hidden" === KU.style.visibility || 0 === UU.width || dU < UU.left || dU >= UU.right || (null === HU || Math.abs(UU.left + UU.width / 2 - dU) < Math.abs(HU.rect.left + HU.rect.width / 2 - dU)) && (HU = {
+          canvas: KU,
+          rect: UU
+        })
+      }
+      if (null === HU) return null;
+      const {
+        canvas: sU,
+        rect: hU
+      } = HU, DU = sU.width / hU.width, vU = Math.max(hU.top, EU.top), AU = Math.min(hU.bottom, EU.bottom), nU = Math.round((Math.max(hU.left, cU) - hU.left) * DU), MU = Math.round((vU - hU.top) * DU);
+      return {
+        canvas: sU,
+        x: nU,
+        y: MU,
+        width: Math.round((Math.min(hU.right, XU) - hU.left) * DU) - nU,
+        height: Math.round((AU - hU.top) * DU) - MU
+      }
+    }
+    class MU {
+      constructor(UU, pU, aU) {
+        this.container = UU, this.onDone = aU, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.rA = () => {
+          this.frame++;
+          let UU = !1,
+            pU = 0;
+          if (this.keys.forEach(((aU, EU) => {
+              var cU;
+              if (void 0 !== vU.f.current().still(aU)) return;
+              pU++;
+              const XU = nU(this.container, EU, this.keys.length);
+              if (null === XU) return void this.shownSince.delete(EU);
+              const dU = null !== (cU = this.shownSince.get(EU)) && void 0 !== cU ? cU : this.frame;
+              if (this.shownSince.set(EU, dU), UU || this.frame - dU < 20) return;
+              UU = !0;
+              const HU = (0, DU.f)(XU);
+              null !== HU ? (vU.f.keep(aU, HU), pU--) : this.shownSince.set(EU, this.frame)
+            })), 0 === pU) return this.stop(), void this.onDone();
+          this.cancelFrame = AU(this.rA)
+        }, this.keys = (0, vU.c)(pU), this.endAfter(6e4), this.cancelFrame = AU(this.rA)
+      }
+      drawn() {
+        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
+      }
+      stop() {
+        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
+      }
+      endAfter(UU) {
+        this.timeoutIds.push(setTimeout((() => {
+          this.stop(), this.onDone()
+        }), UU))
+      }
+    }
+    var KU = aU(5509),
+      VU = aU(3799),
+      bU = aU(153),
+      CU = aU(5883);
+
+    function rU(UU) {
+      const pU = (0, KU.d)(UU.cosmetics.emote);
+      return pU.length > 0 ? pU : VU.e
+    }
+
+    function TU(UU, pU) {
+      const [aU, cU] = (0, EU.useState)(new Map), XU = (0, EU.useRef)(UU);
+      XU.current = UU;
+      const dU = JSON.stringify(UU.map((UU => UU.name)));
+      return (0, EU.useEffect)((() => {
+        const UU = XU.current.map((UU => UU.name)).filter((UU => "" !== UU));
+        if (!pU || 0 === UU.length) return;
+        const aU = new Set,
+          EU = (UU, pU) => {
+            const EU = setTimeout((() => {
+              aU.delete(EU), pU()
+            }), UU);
+            aU.add(EU)
+          },
+          dU = UU => {
+            EU(2e4 + 2e4 * Math.random(), (() => {
+              const pU = XU.current.find((pU => pU.name === UU));
+              if (void 0 === pU) return;
+              if (document.hidden) return void dU(UU);
+              const aU = (0, bU.ec)(rU(pU));
+              cU((pU => new Map(pU).set(UU, aU))), EU((0, CU.b)(aU) + 250, (() => {
+                cU((pU => {
+                  const aU = new Map(pU);
+                  return aU.delete(UU), aU
+                })), dU(UU)
+              }))
+            }))
+          };
+        for (const pU of UU) dU(pU);
+        return () => {
+          for (const UU of aU) clearTimeout(UU);
+          cU(new Map)
+        }
+      }), [pU, dU]), (0, EU.useMemo)((() => {
+        if (0 !== aU.size) return UU.map((UU => {
+          var pU;
+          return null !== (pU = aU.get(UU.name)) && void 0 !== pU ? pU : null
+        }))
+      }), [UU, aU])
+    }
+    var fU = aU(1455);
+    const WU = (0, EU.memo)((function(UU) {
+      let {
+        people: pU,
+        onShown: aU,
+        onStills: hU
+      } = UU;
+      const DU = (0, EU.useRef)(null),
+        vU = (0, EU.useRef)(aU);
+      vU.current = aU;
+      const AU = (0, EU.useRef)(!1),
+        nU = (0, EU.useRef)(null),
+        KU = pU.map((UU => Object.entries((0, cU.p)(UU.cosmetics)))),
+        VU = JSON.stringify(KU),
+        bU = (0, EU.useMemo)((() => {
+          const UU = KU.map(((UU, pU) => ({
+            cosmetics: UU,
+            size: 0 === pU ? sU.g : sU.k,
+            oR: null,
+            animation: dU.i,
+            lift: sU.c
+          })));
+          return {
+            figures: UU,
+            shown: UU.map((() => !0)),
+            onDrawn: () => {
+              var UU, pU;
+              AU.current = !0, null === (UU = nU.current) || void 0 === UU || UU.drawn(), null === (pU = vU.current) || void 0 === pU || pU.call(vU, !0)
+            }
+          }
+        }), [VU]),
+        CU = void 0 !== hU,
+        rU = TU(pU, !CU),
+        WU = (0, EU.useMemo)((() => void 0 === rU ? bU : {
+          ...bU,
+          emotes: rU
+        }), [bU, rU]);
+      return (0, HU.d)(DU, XU.f, WU), (0, EU.useEffect)((() => {
+        var UU;
+        AU.current = !1, null === (UU = vU.current) || void 0 === UU || UU.call(vU, !1)
+      }), [bU]), (0, EU.useEffect)((() => {
+        if (!CU) return;
+        const UU = new MU(DU.current, pU, hU);
+        return AU.current && UU.drawn(), nU.current = UU, () => {
+          UU.stop(), nU.current = null
+        }
+      }), [CU, VU]), (0, fU.jsx)("div", {
+        className: "PartyStripFigures",
+        ref: DU
+      })
+    }))
+  },
+  43197: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU
+    });
+    var EU = aU(76),
+      cU = aU(6508);
+
+    function XU(UU, pU, aU) {
+      const XU = (0, EU.useRef)(null),
+        {
+          width: dU,
+          height: HU
+        } = (0, cU.e)(UU);
+      (0, EU.useEffect)((() => {
+        const aU = pU(UU.current);
+        return XU.current = aU, () => {
+          aU.close(), XU.current = null
+        }
+      }), [UU, pU]), (0, EU.useEffect)((() => {
+        dU <= 0 || HU <= 0 || XU.current.resize(dU, HU)
+      }), [dU, HU]), (0, EU.useEffect)((() => {
+        XU.current.show(aU)
+      }), [aU])
     }
   },
-  42556: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  43181: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU,
+      g: () => vU,
+      i: () => sU
     });
-    let am = function(mm) {
-        return mm[mm.Linear = 0] = "Linear", mm[mm.CatmullRomSpline = 1] = "CatmullRomSpline", mm
-      }({}),
-      Xm = function(mm) {
-        return mm[mm.NoLoop = 0] = "NoLoop", mm[mm.LoopOnLastFrame = 1] = "LoopOnLastFrame", mm[mm.HoldOnLastFrame = 2] = "HoldOnLastFrame", mm
-      }({});
-    var Om = Qm(135),
-      nm = Qm(2651);
+    var EU = aU(43191),
+      cU = aU(43185);
 
-    function gm(mm) {
-      if ("Um" in mm) return om.createAnimationScript(mm);
-      return new cm(mm).createAnimationScript()
+    function XU(UU, pU) {
+      let [aU, EU, cU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
+        rotation: {
+          Kc: "catmull-rom-spline",
+          point: [aU, EU, cU + (.5 === UU ? pU : 0)]
+        }
+      })))
     }
-    class Ym {
-      createAnimationScript(mm) {
-        const {
-          Um: xm,
-          loop: Qm,
-          wm: am
-        } = mm;
-        return {
-          Um: Math.round(xm),
-          Nm: this.createLoopMode(null !== Qm && void 0 !== Qm && Qm),
-          wm: this.createNodeSkeletonAnimationScript(null !== am && void 0 !== am ? am : null)
-        }
-      }
-      createLoopMode(mm) {
-        switch (mm) {
-          case !1:
-            return Xm.NoLoop;
-          case !0:
-            return Xm.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return Xm.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${mm}`)
-      }
-      createNodeSkeletonAnimationScript(mm) {
-        if (null === mm) return null;
-        const xm = {};
-        for (const Qm in mm) {
-          const am = mm[Qm];
-          xm[Qm] = this.createNodeAnimationScript(am)
-        }
-        return xm
-      }
-      createNodeAnimationScript(mm) {
-        const {
-          timeline: xm
-        } = mm, Qm = xm.filter((mm => Number.isFinite(mm.timeFraction)));
-        return Qm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(Qm, "rotation", em),
-          position: this.createTimelineFromKeyframes(Qm, "position", bm),
-          scale: this.createTimelineFromKeyframes(Qm, "scale", bm, Dm)
-        }
-      }
-      createTimelineFromKeyframes(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mm => mm;
-        const Xm = [];
-        for (const cm of mm) {
-          const mm = cm[xm];
-          if (mm) {
-            const xm = this.createAnimationFrameWithoutPrecomputes(cm.timeFraction, mm, am);
-            Km(xm) && Xm.push(xm)
+
+    function dU(UU, pU, aU) {
+      return {
+        Dc: 3200,
+        loop: !0,
+        Ac: {
+          Root: {
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
+              position: {
+                Kc: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
+              rotation: {
+                Kc: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: XU(UU, aU)
+          },
+          ArmRightMesh: {
+            timeline: XU(pU, -aU)
           }
         }
-        const Om = [];
-        for (let cm = 0; cm < Xm.length; cm++) {
-          var nm, gm, Ym;
-          const mm = Xm[cm],
-            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
-            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
-            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
-          Om.push({
-            ...mm,
-            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
-          })
-        }
-        return Om
-      }
-      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
-        let am, Xm, Om = null;
-        var nm;
-        if ("object" === typeof xm && "point" in xm) Om = null !== (nm = xm.Bm) && void 0 !== nm ? nm : null, am = xm.point, Xm = xm.point;
-        else if ("object" === typeof xm && "pre" in xm) {
-          var gm;
-          Om = null !== (gm = xm.Bm) && void 0 !== gm ? gm : null, am = xm.pre, Xm = xm.post
-        } else am = xm, Xm = xm;
-        return {
-          timeFraction: mm,
-          Bm: this.createLerpMode(Om),
-          pre: Qm(am),
-          post: Qm(Xm)
-        }
-      }
-      createLerpMode(mm) {
-        return null === mm ? am.Linear : Ym.LERP_MODE_SCHEMA_MAPPING[mm]
       }
     }
-    Ym.LERP_MODE_SCHEMA_MAPPING = {
-      linear: am.Linear,
-      "catmull-rom-spline": am.CatmullRomSpline
-    };
-    class cm {
-      constructor(mm) {
-        this.animationSchema = mm
-      }
-      createAnimationScript() {
-        const {
-          animation_length: mm,
-          loop: xm,
-          bones: Qm
-        } = this.animationSchema;
-        return {
-          Um: Math.round(1e3 * mm),
-          Nm: this.createLoopMode(null !== xm && void 0 !== xm && xm),
-          wm: this.createNodeSkeletonAnimationScript(null !== Qm && void 0 !== Qm ? Qm : null)
-        }
-      }
-      createLoopMode(mm) {
-        switch (mm) {
-          case !1:
-            return Xm.NoLoop;
-          case !0:
-            return Xm.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return Xm.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${mm}`)
-      }
-      createNodeSkeletonAnimationScript(mm) {
-        if (null === mm) return null;
-        const xm = {};
-        for (const Qm in mm) {
-          const am = mm[Qm];
-          xm[Qm] = this.createNodeAnimationScript(am)
-        }
-        return xm
-      }
-      createNodeAnimationScript(mm) {
-        const {
-          rotation: xm,
-          position: Qm,
-          scale: am
-        } = mm;
-        return {
-          rotation: this.createAnimationTimeline(null !== xm && void 0 !== xm ? xm : null, Pm, em, !0),
-          position: this.createAnimationTimeline(null !== Qm && void 0 !== Qm ? Qm : null, Jm, bm, !1),
-          scale: this.createAnimationTimeline(null !== am && void 0 !== am ? am : null, Vm, bm, !1)
-        }
-      }
-      createAnimationTimeline(mm, xm, Qm, am) {
-        if (null === mm) return [];
-        (Array.isArray(mm) || "number" === typeof mm) && (mm = {
-          "0.0": mm
-        });
-        const Xm = Object.entries(mm).map((mm => {
-          let [Qm, am] = mm;
-          const Xm = Number(Qm) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Xm, am, xm)
-        })).filter(Km);
-        Xm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), am && function(mm) {
-          for (let xm = 1; xm < mm.length; xm++) {
-            const Qm = mm[xm - 1].post,
-              am = mm[xm],
-              Xm = Am(am.pre),
-              Om = Am(am.post),
-              nm = km(Qm, am.pre);
-            km(Qm, Xm) < nm && (mm[xm] = {
-              ...am,
-              pre: Xm,
-              post: Om
-            })
-          }
-        }(Xm);
-        const Om = [];
-        for (let cm = 0; cm < Xm.length; cm++) {
-          var nm, gm, Ym;
-          const mm = Xm[cm],
-            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
-            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
-            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
-          Om.push({
-            ...mm,
-            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
-          })
-        }
-        return Om
-      }
-      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
-        let am, Xm, Om = null;
-        if ("object" === typeof xm && "post" in xm) {
-          var nm;
-          Om = null !== (nm = xm.lerp_mode) && void 0 !== nm ? nm : null, Xm = Qm(xm.post), am = void 0 !== xm.pre ? Qm(xm.pre) : Xm
-        } else {
-          const mm = Qm(xm);
-          Xm = mm, am = mm
-        }
-        return {
-          timeFraction: mm,
-          Bm: this.createLerpMode(Om),
-          pre: am,
-          post: Xm
-        }
-      }
-      createLerpMode(mm) {
-        return null === mm ? am.Linear : cm.LERP_MODE_SCHEMA_MAPPING[mm]
-      }
-    }
-
-    function Km(mm) {
-      return Number.isFinite(mm.timeFraction) && ym(mm.pre) && ym(mm.post)
-    }
-
-    function ym(mm) {
-      return Number.isFinite(mm[0]) && Number.isFinite(mm[1]) && Number.isFinite(mm[2])
-    }
-
-    function em(mm, xm, Qm, am, Xm, Om, nm, gm) {
-      const Ym = Om - xm,
-        cm = Om - am,
-        Km = gm - am,
-        ym = [null, null, null];
-      for (let em = 0; em < ym.length; em++) ym[em] = Fm(mm[em], Qm[em], Xm[em], nm[em], Ym, Km);
-      return {
-        pm: cm,
-        lm: ym
-      }
-    }
-
-    function Fm(mm, xm, Qm, am, Xm, nm) {
-      return {
-        im: Om.c.computeShortestRotation(mm, Qm) / Xm,
-        Wm: Om.c.computeShortestRotation(xm, am) / nm,
-        delta: Om.c.computeShortestRotation(xm, Qm)
-      }
-    }
-
-    function bm(mm, xm, Qm, am, Xm, Om, nm, gm) {
-      const Ym = Om - xm,
-        cm = Om - am,
-        Km = gm - am,
-        ym = [null, null, null];
-      for (let em = 0; em < ym.length; em++) ym[em] = {
-        im: (Xm[em] - mm[em]) / Ym,
-        Wm: (nm[em] - Qm[em]) / Km,
-        delta: Xm[em] - Qm[em]
-      };
-      return {
-        pm: cm,
-        lm: ym
-      }
-    }
-
-    function Vm(mm) {
-      return Dm("number" === typeof mm ? [mm, mm, mm] : mm)
-    }
-
-    function Dm(mm) {
-      return [um(mm[0]), um(mm[1]), um(mm[2])]
-    }
-
-    function um(mm) {
-      return Number.isFinite(mm) ? Math.min(16, Math.max(-16, mm)) : mm
-    }
-
-    function Pm(mm) {
-      const [xm, Qm, am] = mm, Xm = -(0, nm.g)(xm), gm = -(0, nm.g)(Qm), Ym = (0, nm.g)(am), cm = Om.c.quaternionFromEulerZYX(Xm, gm, Ym);
-      return Om.c.eulerYXZFromQuaternion(cm)
-    }
-    cm.LERP_MODE_SCHEMA_MAPPING = {
-      linear: am.Linear,
-      catmullrom: am.CatmullRomSpline
-    };
-    const tm = 1 / 16;
-
-    function Jm(mm) {
-      return [-mm[0] * tm, mm[1] * tm, mm[2] * tm]
-    }
-
-    function Am(mm) {
-      const [xm, Qm, am] = mm;
-      return [xm >= 0 ? Math.PI - xm : -Math.PI - xm, Zm(Qm + Math.PI), Zm(am + Math.PI)]
-    }
-
-    function Zm(mm) {
-      return Om.c.mod(mm + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function km(mm, xm) {
-      return Math.abs(Om.c.computeShortestRotation(mm[0], xm[0])) + Math.abs(Om.c.computeShortestRotation(mm[1], xm[1])) + Math.abs(Om.c.computeShortestRotation(mm[2], xm[2]))
-    }
-    const om = new Ym
+    const HU = dU([0, 0, 0], [0, 0, 0], .07),
+      sU = (0, cU.e)((0, EU.d)(HU), "mobIdle"),
+      hU = dU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      DU = dU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      vU = (0, cU.e)((0, EU.d)(hU), "gunReady"),
+      AU = (0, cU.e)((0, EU.d)(DU), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

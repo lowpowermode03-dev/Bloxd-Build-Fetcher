@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  66979: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => vD
+  67420: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => HU
     });
-    var cD = aD(10724);
-    const mD = 1e3 / 3;
+    var EU = aU(10837);
+    const cU = 1e3 / 3;
 
-    function kD(DD, ED, aD) {
-      if ("parenthetical-seconds" === ED) return ` (${DD}s)`;
-      const cD = `${Math.floor(DD/60)}:${(DD%60).toString().padStart(2,"0")}`;
-      return aD ? `${aD}${cD}` : cD
+    function XU(UU, pU, aU) {
+      if ("parenthetical-seconds" === pU) return ` (${UU}s)`;
+      const EU = `${Math.floor(UU/60)}:${(UU%60).toString().padStart(2,"0")}`;
+      return aU ? `${aU}${EU}` : EU
     }
 
-    function TD(DD, ED, aD, mD, kD) {
-      var TD;
-      const vD = {
-        ...mD.baseNametag
+    function dU(UU, pU, aU, cU, XU) {
+      var dU;
+      const HU = {
+        ...cU.baseNametag
       };
-      vD.content = [...null !== (TD = mD.baseNametag.content) && void 0 !== TD ? TD : [], {
+      HU.content = [...null !== (dU = cU.baseNametag.content) && void 0 !== dU ? dU : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,cD.b)(kD)}`
-      }], DD.setOtherEntitySetting(ED, aD, "nameTagInfo", vD)
+        str: `: ${(0,EU.e)(XU)}`
+      }], UU.setOtherEntitySetting(pU, aU, "nameTagInfo", HU)
     }
-    const vD = function(DD, ED, aD, cD) {
-      let vD, {
-        localPlayerId: nD
-      } = cD;
-      const sD = new Map,
-        ID = new Map;
-      let uD = 0,
-        yD = 0;
+    const HU = function(UU, pU, aU, EU) {
+      let HU, {
+        localPlayerId: sU
+      } = EU;
+      const hU = new Map,
+        DU = new Map;
+      let vU = 0,
+        AU = 0;
       return {
-        onCreate: DD => {
-          vD = DD
+        onCreate: UU => {
+          HU = UU
         },
-        My: DD => {
-          const ED = Date.now();
-          for (const [cD, mD] of sD) {
-            const DD = Math.floor((ED - mD.startTime) / 1e3),
-              TD = Math.max(0, mD.remainingSeconds - DD);
-            if (TD === mD.lastRenderedSecond) continue;
-            mD.lastRenderedSecond = TD;
-            const ID = {
-                str: kD(TD, mD.format, mD.prefix),
-                style: mD.style
+        rA: UU => {
+          const pU = Date.now();
+          for (const [EU, cU] of hU) {
+            const UU = Math.floor((pU - cU.startTime) / 1e3),
+              dU = Math.max(0, cU.remainingSeconds - UU);
+            if (dU === cU.lastRenderedSecond) continue;
+            cU.lastRenderedSecond = dU;
+            const DU = {
+                str: XU(dU, cU.format, cU.prefix),
+                style: cU.style
               },
-              uD = {
-                ...mD.baseNametag
+              vU = {
+                ...cU.baseNametag
               };
-            var aD;
-            if ("content" === mD.location) uD.content = [...null !== (aD = mD.baseNametag.content) && void 0 !== aD ? aD : [], ID];
-            else uD.subtitle = [ID];
-            vD.setOtherEntitySetting(nD, cD, "nameTagInfo", uD), TD <= 0 && sD.delete(cD)
+            var aU;
+            if ("content" === cU.location) vU.content = [...null !== (aU = cU.baseNametag.content) && void 0 !== aU ? aU : [], DU];
+            else vU.subtitle = [DU];
+            HU.setOtherEntitySetting(sU, EU, "nameTagInfo", vU), dU <= 0 && hU.delete(EU)
           }
-          if (ID.size > 0 && ED - uD >= mD) {
-            uD = ED, yD = (yD + 1) % 3;
-            let DD = 0;
-            for (const [aD, cD] of ID) {
-              if (DD++ % 3 !== yD) continue;
-              const mD = Math.floor((ED - cD.startTime) / 1e3);
-              if (mD === cD.lastRenderedSecond) continue;
-              cD.lastRenderedSecond = mD;
-              const kD = cD.accumulatedIncome + cD.incomePerSecond * BigInt(mD);
-              TD(vD, nD, aD, cD, kD)
+          if (DU.size > 0 && pU - vU >= cU) {
+            vU = pU, AU = (AU + 1) % 3;
+            let UU = 0;
+            for (const [aU, EU] of DU) {
+              if (UU++ % 3 !== AU) continue;
+              const cU = Math.floor((pU - EU.startTime) / 1e3);
+              if (cU === EU.lastRenderedSecond) continue;
+              EU.lastRenderedSecond = cU;
+              const XU = EU.accumulatedIncome + EU.incomePerSecond * BigInt(cU);
+              dU(HU, sU, aU, EU, XU)
             }
           }
         },
-        onReceivedMessageFromServer: (DD, ED) => {
-          if ("startCountdown" === DD) sD.set(ED.eId, {
-            baseNametag: ED.baseNametag,
-            remainingSeconds: ED.remainingSeconds,
+        onReceivedMessageFromServer: (UU, pU) => {
+          if ("startCountdown" === UU) hU.set(pU.eId, {
+            baseNametag: pU.baseNametag,
+            remainingSeconds: pU.remainingSeconds,
             startTime: Date.now(),
-            format: ED.format,
-            location: ED.location,
-            prefix: ED.prefix,
-            style: ED.style,
+            format: pU.format,
+            location: pU.location,
+            prefix: pU.prefix,
+            style: pU.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === DD) sD.delete(ED.eId);
-          else if ("startIncomeTicking" === DD) {
-            const DD = {
-              baseNametag: ED.baseNametag,
-              accumulatedIncome: BigInt(ED.accumulatedIncome),
-              incomePerSecond: BigInt(ED.incomePerSecond),
+          else if ("stopCountdown" === UU) hU.delete(pU.eId);
+          else if ("startIncomeTicking" === UU) {
+            const UU = {
+              baseNametag: pU.baseNametag,
+              accumulatedIncome: BigInt(pU.accumulatedIncome),
+              incomePerSecond: BigInt(pU.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            ID.set(ED.eId, DD), TD(vD, nD, ED.eId, DD, DD.accumulatedIncome)
-          } else "stopIncomeTicking" === DD && ID.delete(ED.eId) && vD.setOtherEntitySetting(nD, ED.eId, "nameTagInfo", {
+            DU.set(pU.eId, UU), dU(HU, sU, pU.eId, UU, UU.accumulatedIncome)
+          } else "stopIncomeTicking" === UU && DU.delete(pU.eId) && HU.setOtherEntitySetting(sU, pU.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (DD, ED, aD, cD, mD, kD) => {
-          if (kD && "Mesh" === vD.getEntityType(kD)) {
-            const ED = vD.getEntityName(kD);
-            "Upgrades" === ED ? vD.openShop(DD, !1, "Upgrades") : "Items" === ED ? vD.openShop(DD, !1, "Items") : "Prestige" === ED ? vD.openShop(DD, !1, "Prestige") : "Collections" === ED ? vD.openShop(DD, !1, "Collections") : "Base Skins" === ED ? vD.openShop(DD, !1, "Base Skins") : "Gauntlet" === ED ? vD.openShop(DD, !1, "Gauntlet") : "Diamond Shop" === ED && vD.openShop(DD, !1, "Diamond Shop")
+        onPlayerAltAction: (UU, pU, aU, EU, cU, XU) => {
+          if (XU && "Mesh" === HU.getEntityType(XU)) {
+            const pU = HU.getEntityName(XU);
+            "Upgrades" === pU ? HU.openShop(UU, !1, "Upgrades") : "Items" === pU ? HU.openShop(UU, !1, "Items") : "Prestige" === pU ? HU.openShop(UU, !1, "Prestige") : "Collections" === pU ? HU.openShop(UU, !1, "Collections") : "Base Skins" === pU ? HU.openShop(UU, !1, "Base Skins") : "Gauntlet" === pU ? HU.openShop(UU, !1, "Gauntlet") : "Diamond Shop" === pU && HU.openShop(UU, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  10724: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => mD,
-      f: () => TD
+  10837: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => cU,
+      g: () => dU
     });
-    const cD = [{
+    const EU = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function mD(DD) {
-      let ED, aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof DD) {
-        if (!Number.isFinite(DD)) return "0";
-        if (Math.abs(DD) < 100) {
-          const ED = DD < 0 ? "-" : "",
-            aD = Math.abs(DD);
-          return aD >= 10 ? `${ED}${aD.toFixed(1).replace(/\.0$/,"")}` : `${ED}${aD.toFixed(2).replace(/\.?0+$/,"")}`
+    function cU(UU) {
+      let pU, aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof UU) {
+        if (!Number.isFinite(UU)) return "0";
+        if (Math.abs(UU) < 100) {
+          const pU = UU < 0 ? "-" : "",
+            aU = Math.abs(UU);
+          return aU >= 10 ? `${pU}${aU.toFixed(1).replace(/\.0$/,"")}` : `${pU}${aU.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        ED = BigInt(Math.floor(DD))
-      } else ED = DD;
-      const mD = ED < 0n ? -ED : ED,
-        kD = ED < 0n ? "-" : "",
-        TD = mD.toString();
-      if (TD.length <= aD) return `${kD}${TD}`;
-      const vD = 3 * Math.floor((TD.length - 1) / 3);
-      if (vD < 3) return `${kD}${TD}`;
-      if (vD > 3 * cD.length) {
-        const DD = TD[0],
-          ED = TD.slice(1, 3).replace(/0+$/, "");
-        return `${kD}${ED?`${DD}.${ED}`:DD}e${TD.length-1}`
+        pU = BigInt(Math.floor(UU))
+      } else pU = UU;
+      const cU = pU < 0n ? -pU : pU,
+        XU = pU < 0n ? "-" : "",
+        dU = cU.toString();
+      if (dU.length <= aU) return `${XU}${dU}`;
+      const HU = 3 * Math.floor((dU.length - 1) / 3);
+      if (HU < 3) return `${XU}${dU}`;
+      if (HU > 3 * EU.length) {
+        const UU = dU[0],
+          pU = dU.slice(1, 3).replace(/0+$/, "");
+        return `${XU}${pU?`${UU}.${pU}`:UU}e${dU.length-1}`
       }
       const {
-        threshold: nD,
-        suffix: sD
-      } = cD[cD.length - vD / 3], ID = mD / nD, uD = Number(1000n * (mD % nD) / nD), yD = Number(ID) + uD / 1e3;
-      let SD;
-      return SD = yD >= 100 ? Math.floor(yD).toString() : yD >= 10 ? yD.toFixed(1).replace(/\.0$/, "") : yD.toFixed(2).replace(/\.?0+$/, ""), `${kD}${SD}${sD}`
+        threshold: sU,
+        suffix: hU
+      } = EU[EU.length - HU / 3], DU = cU / sU, vU = Number(1000n * (cU % sU) / sU), AU = Number(DU) + vU / 1e3;
+      let nU;
+      return nU = AU >= 100 ? Math.floor(AU).toString() : AU >= 10 ? AU.toFixed(1).replace(/\.0$/, "") : AU.toFixed(2).replace(/\.?0+$/, ""), `${XU}${nU}${hU}`
     }
-    const kD = cD.map((DD => {
+    const XU = EU.map((UU => {
       let {
-        threshold: ED,
-        suffix: aD
-      } = DD;
+        threshold: pU,
+        suffix: aU
+      } = UU;
       return {
-        threshold: Number(ED),
-        suffix: aD
+        threshold: Number(pU),
+        suffix: aU
       }
-    })).filter((DD => {
+    })).filter((UU => {
       let {
-        threshold: ED
-      } = DD;
-      return Number.isFinite(ED)
+        threshold: pU
+      } = UU;
+      return Number.isFinite(pU)
     }));
 
-    function TD(DD) {
-      const ED = Math.abs(DD),
-        aD = DD < 0 ? "-" : "";
+    function dU(UU) {
+      const pU = Math.abs(UU),
+        aU = UU < 0 ? "-" : "";
       for (const {
-          threshold: cD,
-          suffix: mD
+          threshold: EU,
+          suffix: cU
         }
-        of kD)
-        if (ED >= cD) {
-          const DD = ED / cD;
-          if (DD >= 1e3) return `${aD}${ED.toExponential(2).replace("e+","e")}`;
-          let kD;
-          return kD = DD >= 100 ? Math.floor(DD).toString() : DD >= 10 ? DD.toFixed(1).replace(/\.0$/, "") : DD.toFixed(2).replace(/\.?0+$/, ""), `${aD}${kD}${mD}`
-        } return `${aD}${ED}`
+        of XU)
+        if (pU >= EU) {
+          const UU = pU / EU;
+          if (UU >= 1e3) return `${aU}${pU.toExponential(2).replace("e+","e")}`;
+          let XU;
+          return XU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${aU}${XU}${cU}`
+        } return `${aU}${pU}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

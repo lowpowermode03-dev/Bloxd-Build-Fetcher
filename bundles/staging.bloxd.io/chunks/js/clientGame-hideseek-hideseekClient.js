@@ -1,11 +1,11 @@
 export const id = 23;
 export const ids = [23];
 export const modules = {
-  66730: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => cD
+  67188: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => EU
     });
-    const cD = () => ({
+    const EU = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

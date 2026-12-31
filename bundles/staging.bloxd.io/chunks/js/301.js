@@ -1,914 +1,274 @@
 export const id = 301;
-export const ids = [298, 301];
+export const ids = [299, 301];
 export const modules = {
-  45374: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => FD,
-      i: () => SD
+  45392: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      GameAchievementsPanel: () => BU,
+      default: () => xU
     });
-    aD(45285);
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(1522),
-      vD = aD(1583),
-      nD = aD(42823),
-      sD = aD(45283),
-      ID = aD(42854),
-      uD = aD(45381),
-      yD = aD(1435);
+    aU(43047);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(1398),
+      HU = aU(43069),
+      sU = aU(45409),
+      hU = aU(1609),
+      DU = aU(45396),
+      vU = aU(1651),
+      AU = aU(2018),
+      nU = aU(1932),
+      MU = aU(45423),
+      KU = aU(45444),
+      VU = (aU(45450), aU(5324)),
+      bU = aU(43058),
+      CU = aU(45454),
+      rU = aU(45457),
+      TU = aU(45470),
+      fU = aU(43085),
+      WU = aU(1455);
 
-    function SD() {
+    function qU(UU) {
+      let {
+        view: pU,
+        className: aU
+      } = UU;
       const {
-        t: DD
-      } = (0, TD.H)();
-      return (0, yD.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: DD("achievements:unverifiedHint"),
-        children: DD("achievements:unverified")
+        t: EU
+      } = (0, hU.J)(), cU = (0, fU.w)(EU, pU);
+      return null !== cU && (0, WU.jsx)("span", {
+        className: XU()("AchievementProgressNote", aU),
+        title: EU("achievements:progressLimitDetail"),
+        children: cU
       })
     }
+    var lU = aU(45465);
 
-    function CD(DD) {
+    function RU(UU) {
       let {
-        snapshot: ED
-      } = DD;
+        view: pU,
+        context: aU
+      } = UU;
       const {
-        t: aD,
-        selectedLanguage: cD
-      } = (0, TD.H)(), mD = cD.code, vD = (0, uD.e)(ED);
-      return (0, yD.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, yD.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === vD.length ? aD("achievements:creatorGamesEmpty") : aD((0, ID.T)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), vD.map((DD => (0, yD.jsxs)("section", {
-          className: kD()("AchievementCreatorGame", {
-            Current: DD.current
-          }),
-          children: [(0, yD.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, yD.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: DD.name
-            }), (0, yD.jsx)(SD, {}), (0, yD.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === DD.total ? aD("achievements:creatorUnlockedCount", {
-                count: DD.unlocked.toLocaleString(mD)
-              }) : aD("achievements:unlockedCount", {
-                unlocked: DD.unlocked.toLocaleString(mD),
-                total: DD.total.toLocaleString(mD)
-              })
-            })]
-          }), DD.achievements.map((DD => (0, yD.jsx)(jD, {
-            view: DD
-          }, DD.key)))]
-        }, DD.scope)))]
-      })
-    }
-    const FD = (0, cD.memo)((function(DD) {
-      let {
-        snapshot: ED
-      } = DD;
-      const {
-        t: aD
-      } = (0, TD.H)();
-      return 0 === (0, uD.e)(ED).length ? null : (0, yD.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, yD.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: aD("achievements:creatorGames")
-        }), (0, yD.jsx)(CD, {
-          snapshot: ED
-        })]
-      })
-    }));
-
-    function jD(DD) {
-      let {
-        view: ED
-      } = DD;
-      const {
-        t: aD,
-        selectedLanguage: cD
-      } = (0, TD.H)(), mD = null === ED.unlockedAt;
-      return (0, yD.jsxs)(vD.c, {
+        t: EU,
+        selectedLanguage: cU
+      } = (0, hU.J)(), dU = null === pU.unlockedAt, HU = (0, fU.l)(EU, pU), sU = dU || pU.toClaim ? (0, fU.V)(EU, cU.code, pU.xp) : null, DU = aU.rarities.get(pU.key), AU = (0, rU.l)(EU, cU.code, pU, Date.now()), MU = null === aU.claims && pU.scope !== VU.fb ? EU("achievements:claimIn", {
+        game: (0, fU.C)(EU, pU.scope)
+      }) : EU("achievements:toClaimTag");
+      return (0, WU.jsxs)(vU.e, {
         level: 2,
-        surface: mD ? "panel" : "card",
-        className: kD()("AchievementRow", {
-          Locked: mD
+        surface: dU ? "panel" : "card",
+        className: XU()("AchievementRow", (0, CU.f)(pU.difficulty), {
+          Locked: dU
         }),
-        children: [(0, yD.jsx)(nD.d, {
+        children: [(0, WU.jsx)(bU.d, {
           className: "AchievementRowIcon",
-          scope: ED.scope,
-          id: ED.id,
-          locked: mD
-        }), (0, yD.jsxs)("div", {
+          scope: pU.scope,
+          id: pU.id,
+          locked: dU,
+          hidden: pU.hidden
+        }), (0, WU.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, yD.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: ED.title
-          }), (0, yD.jsx)("span", {
+          children: [(0, WU.jsxs)("div", {
+            className: "AchievementRowHeading",
+            children: [(0, WU.jsxs)("span", {
+              className: "AchievementRowTitle",
+              children: [(0, fU.K)(EU, pU), pU.tier && (0, WU.jsx)("span", {
+                className: "AchievementRowTier",
+                title: (0, fU.D)(EU, pU.tier),
+                children: `${(0,lU.F)(pU.tier.index)}/${(0,lU.F)(pU.tier.count)}`
+              })]
+            }), null !== sU && (0, WU.jsx)("span", {
+              className: "AchievementRowXp",
+              children: sU
+            }), (0, WU.jsx)(CU.d, {
+              difficulty: pU.difficulty
+            })]
+          }), HU && (0, WU.jsx)("span", {
             className: "AchievementRowDescription",
-            children: ED.description
-          }), (0, yD.jsxs)("div", {
+            children: HU
+          }), (0, WU.jsx)(qU, {
+            view: pU
+          }), (0, WU.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [ED.progress && (0, yD.jsx)(sD.e, {
-              value: ED.progress.value,
-              target: ED.progress.target
-            }), null !== ED.unlockedAt && (0, yD.jsx)("span", {
-              children: aD("achievements:unlockedOn", {
-                date: (0, ID.c)(cD.code, ED.unlockedAt)
+            children: [pU.progress && (0, WU.jsx)(KU.d, {
+              value: pU.progress.value,
+              target: pU.progress.target
+            }), !dU && (0, WU.jsx)("span", {
+              children: EU("achievements:unlockedOn", {
+                date: (0, fU.b)(cU.code, pU.unlockedAt)
               })
+            }), pU.toClaim && (0, WU.jsx)("span", {
+              className: "AchievementRowToClaim",
+              children: MU
+            }), null !== AU && (0, WU.jsx)("span", {
+              children: AU
+            }), DU && (0, WU.jsx)(TU.c, {
+              rarity: DU
+            }), null !== pU.companion && (0, WU.jsxs)("span", {
+              className: "AchievementRowCompanion",
+              children: [(0, WU.jsx)(nU.d, {
+                name: "user-group"
+              }), EU("achievements:earnedWith", {
+                name: pU.companion
+              })]
             })]
           })]
         })]
       })
     }
-  },
-  45292: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => nD,
-      e: () => vD
-    });
-    var cD = aD(5182),
-      mD = aD(1522),
-      kD = aD(42854),
-      TD = aD(1435);
 
-    function vD(DD) {
-      return `AchievementDifficulty-${DD}`
-    }
-
-    function nD(DD) {
+    function FU(UU) {
       let {
-        difficulty: ED,
-        labelShown: aD = !0
-      } = DD;
+        secrets: pU
+      } = UU;
       const {
-        t: nD
-      } = (0, mD.H)(), sD = cD.e.indexOf(ED) + 1;
-      return (0, TD.jsxs)("span", {
-        className: `AchievementDifficultyPips ${vD(ED)}`,
-        children: [(0, TD.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: cD.e.map(((DD, ED) => (0, TD.jsx)("span", {
-            className: ED < sD ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, DD)))
-        }), (0, TD.jsx)("span", {
-          className: aD ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, kD.n)(nD, ED)
-        })]
-      })
-    }
-  },
-  45283: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => vD
-    });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(1522),
-      TD = aD(1435);
-
-    function vD(DD) {
-      let {
-        value: ED,
-        target: aD,
-        compact: cD = !1
-      } = DD;
-      const {
-        t: vD,
-        selectedLanguage: nD
-      } = (0, kD.H)(), sD = vD("achievements:progress", {
-        value: ED.toLocaleString(nD.code),
-        target: aD.toLocaleString(nD.code)
-      });
-      return (0, TD.jsxs)("div", {
-        className: mD()("AchievementProgress", {
-          Compact: cD
-        }),
-        children: [(0, TD.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": aD,
-          "aria-valuenow": ED,
-          "aria-valuetext": sD,
-          children: (0, TD.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*ED/aD)}%`
-            }
-          })
-        }), (0, TD.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: sD
-        })]
-      })
-    }
-  },
-  55500: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => pD
-    });
-    var cD = aD(40291),
-      mD = aD(70),
-      kD = aD(442),
-      TD = aD(25),
-      vD = aD(1407),
-      nD = aD(1415),
-      sD = aD(45266),
-      ID = aD(140),
-      uD = aD(2255),
-      yD = aD(45273);
-
-    function SD(DD) {
-      switch (DD.kind) {
-        case "unlock":
-          return [DD.event.key];
-        case "moreUnlocks":
-          return DD.events.map((DD => DD.key));
-        case "backfill":
-          return DD.backfill.keys;
-        case "claimed":
-          return DD.claimed.keys
-      }
-    }
-
-    function CD(DD, ED) {
-      return "moreUnlocks" === DD.kind && "moreUnlocks" === ED.kind ? {
-        kind: "moreUnlocks",
-        events: [...DD.events, ...ED.events]
-      } : "claimed" === DD.kind && "claimed" === ED.kind ? {
-        kind: "claimed",
-        claimed: (0, yD.d)(DD.claimed, ED.claimed)
-      } : null
-    }
-    var FD = aD(2273),
-      jD = (aD(42806), aD(1399)),
-      VD = aD.n(jD),
-      eD = aD(5173),
-      bD = aD(42840),
-      WD = aD(5182),
-      wD = aD(1522),
-      MD = aD(3207),
-      AD = aD(3209),
-      PD = aD(45263),
-      ND = aD(45389),
-      GD = aD(45374),
-      tD = aD(42823),
-      KD = aD(45292),
-      HD = aD(42854),
-      QD = aD(45381),
-      rD = aD(4797),
-      qD = aD(1435);
-
-    function BD(DD, ED) {
-      var aD;
-      const cD = null !== (aD = (0, ID.b)(ED.companions, DD)) && void 0 !== aD ? aD : null,
-        mD = (0, QD.b)(ED, DD);
-      if (mD) {
-        const {
-          scope: ED,
-          id: aD,
-          title: kD,
-          description: TD,
-          gameName: vD
-        } = mD;
-        return {
-          key: DD,
-          scope: ED,
-          id: aD,
-          title: kD,
-          description: TD,
-          difficulty: "easy",
-          claimXp: 0,
-          reward: null,
-          creatorGameName: vD,
-          companion: cD
-        }
-      }
-      const kD = (0, eD.k)(DD),
-        TD = bD.d.getDefinition(DD);
-      return kD && TD ? {
-        key: DD,
-        scope: kD.scope,
-        id: kD.name,
-        title: TD.title,
-        description: TD.description,
-        difficulty: (0, WD.K)(TD),
-        claimXp: (0, WD._)(TD),
-        reward: bD.d.getReward(DD),
-        creatorGameName: null,
-        companion: cD
-      } : (console.warn(`No achievement ${DD} to announce`), null)
-    }
-
-    function JD(DD) {
-      return DD.reduce(((DD, ED) => WD.e.indexOf(ED.difficulty) > WD.e.indexOf(DD.difficulty) ? ED : DD))
-    }
-
-    function RD(DD) {
-      return DD.filter((DD => null !== DD && "" !== DD)).join(" \xb7 ")
-    }
-
-    function XD(DD, ED, aD, cD, mD, kD) {
-      const TD = cD.length.toLocaleString(ED);
-      if ("claimed" === aD.kind) {
-        const mD = RD((0, HD.Q)(DD, ED, aD.claimed.xp, aD.claimed.rewards)),
-          kD = "" === mD ? null : mD;
-        return 1 === cD.length ? {
-          name: cD[0].title,
-          happened: DD("achievements:toastClaimedOne"),
-          gains: kD,
-          description: null
-        } : {
-          name: DD("achievements:toastClaimedMany", {
-            count: TD
-          }),
-          happened: null,
-          gains: kD,
-          description: null
-        }
-      }
-      const vD = function(DD, ED, aD, cD) {
-          const mD = aD.filter((DD => cD.unclaimed.includes(DD.key)));
-          let kD = 0;
-          for (const sD of mD) kD += sD.claimXp;
-          const TD = DD => cD.rewardScopes.includes(DD.scope),
-            [vD] = mD;
-          if (1 === mD.length && vD.reward && !TD(vD)) return (0, HD.J)(DD, ED, kD, [vD.reward], vD.scope);
-          const nD = (0, yD.g)(mD.map((DD => TD(DD) ? DD.reward : null)));
-          return (0, HD.J)(DD, ED, kD, nD, null)
-        }(DD, ED, cD, mD),
-        nD = kD && null !== vD ? DD("achievements:toastToClaim", {
-          what: vD
-        }) : vD;
-      if ("backfill" === aD.kind) return {
-        name: (0, HD.F)(DD, ED, aD.backfill.scope, aD.backfill.keys),
-        happened: null,
-        gains: nD,
-        description: null
-      };
-      if ("unlock" === aD.kind || 1 === cD.length) {
-        const [ED] = cD;
-        if (null !== ED.creatorGameName) return {
-          name: ED.title,
-          happened: (0, qD.jsxs)(qD.Fragment, {
-            children: [(0, qD.jsx)(GD.i, {}), RD([DD("achievements:toastCreator"), ED.creatorGameName])]
-          }),
-          gains: null,
-          description: ED.description
-        };
-        const aD = null === ED.companion ? DD("achievements:toastUnlocked") : DD("achievements:toastUnlockedWith", {
-          name: ED.companion
-        });
-        return {
-          name: ED.title,
-          happened: (0, qD.jsxs)(qD.Fragment, {
-            children: [(0, qD.jsx)(KD.c, {
-              difficulty: ED.difficulty,
-              labelShown: !1
-            }), aD]
-          }),
-          gains: nD,
-          description: `${(0,HD.w)(DD,ED.scope)} \xb7 ${ED.description}`
-        }
-      }
-      return {
-        name: DD("achievements:toastMoreUnlocked", {
-          count: TD
-        }),
-        happened: null,
-        gains: nD,
-        description: null
-      }
-    }
-
-    function oD(DD, ED) {
-      return "claimed" !== DD.kind && SD(DD).some((DD => ED.claimable.includes(DD)))
-    }
-
-    function LD(DD) {
-      const ED = function(DD, ED) {
-        const aD = SD(DD).flatMap((DD => {
-          var aD;
-          return ED.claimable.includes(DD) && null !== (aD = BD(DD, ED)) && void 0 !== aD ? aD : []
-        }));
-        return aD.length > 0 ? JD(aD).key : null
-      }(DD, sD.achievementClientState.getSnapshot());
-      null !== ED && (0, ND.g)(ED), vD.f.openPageOver(kD.G)
-    }
-    var xD = aD(1450),
-      iD = aD(1170),
-      zD = aD(5162),
-      fD = aD(44);
-    (0, FD.l)({
-      View: function(DD) {
-        let {
-          toastKey: ED,
-          card: aD,
-          showKeys: cD,
-          hide: kD
-        } = DD;
-        const {
-          t: TD,
-          selectedLanguage: vD
-        } = (0, wD.H)(), nD = (0, PD.h)(), sD = oD(aD, nD);
-        (0, mD.useEffect)((() => {
-          cD && sD && uD.h.noteActionShown(ED, AD.K)
-        }), [ED, aD, cD, sD]);
-        const ID = SD(aD).flatMap((DD => {
-          var ED;
-          return null !== (ED = BD(DD, nD)) && void 0 !== ED ? ED : []
-        }));
-        if (0 === ID.length) return null;
-        const yD = JD(ID),
-          {
-            name: CD,
-            happened: FD,
-            gains: jD,
-            description: eD
-          } = XD(TD, vD.code, aD, ID, nD, sD);
-        return (0, qD.jsxs)(rD.d, {
-          className: VD()("NotificationToastNamed AchievementNotificationToast", (0, KD.e)(yD.difficulty)),
-          children: [(0, qD.jsx)("div", {
-            className: "NotificationToastIcon",
-            children: (0, qD.jsx)(tD.d, {
-              className: "AchievementNotificationToastIcon",
-              scope: yD.scope,
-              id: yD.id,
-              locked: !1
+        t: aU,
+        selectedLanguage: EU
+      } = (0, hU.J)();
+      return (0, WU.jsxs)(vU.e, {
+        level: 2,
+        surface: "panel",
+        className: "AchievementRow Locked AchievementSecretsRow",
+        children: [(0, WU.jsx)(bU.d, {
+          className: "AchievementRowIcon",
+          scope: pU[0].scope,
+          id: pU[0].id,
+          locked: !0,
+          hidden: !0
+        }), (0, WU.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, WU.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: 1 === pU.length ? aU("achievements:secretCountOne") : aU("achievements:secretCountMany", {
+              count: pU.length.toLocaleString(EU.code)
             })
-          }), (0, qD.jsxs)("div", {
-            className: "NotificationToastText",
-            title: null !== eD && void 0 !== eD ? eD : void 0,
-            children: [(0, qD.jsx)("div", {
-              className: "NotificationToastName",
-              children: CD
-            }), [{
-              line: FD,
-              phoneHidden: !1
-            }, {
-              line: jD,
-              phoneHidden: null !== FD
-            }].map(((DD, ED) => {
-              let {
-                line: aD,
-                phoneHidden: cD
-              } = DD;
-              return aD && (0, qD.jsx)("div", {
-                className: VD()("NotificationToastStatus", {
-                  AchievementNotificationToastPhoneHidden: cD
-                }),
-                children: (0, qD.jsx)("span", {
-                  children: aD
-                })
-              }, ED)
-            }))]
-          }), (0, qD.jsx)(MD.d, {
-            action: sD ? {
-              label: TD("achievements:toastShow"),
-              answersToY: !0,
-              analyticsClick: {
-                id: "achievements.toast_show",
-                value: "click"
-              },
-              onClick: () => {
-                LD(aD), kD()
-              }
-            } : null,
-            showKeys: cD,
-            hide: kD
+          }), (0, lU.q)(pU).map((UU => {
+            let [pU, cU] = UU;
+            return (0, WU.jsx)("span", {
+              className: "AchievementRowDescription",
+              children: 1 === cU ? aU("achievements:secretHint", {
+                hint: pU
+              }) : aU("achievements:secretHintShared", {
+                hint: pU,
+                count: cU.toLocaleString(EU.code)
+              })
+            }, pU)
+          }))]
+        })]
+      })
+    }
+    var PU = aU(43099);
+    const IU = 6;
+
+    function ZU(UU) {
+      var pU;
+      return null !== (pU = HU.h.getAchievementSetsForGame((0, dU.f)(UU, !0))[0]) && void 0 !== pU ? pU : null
+    }
+
+    function xU(UU) {
+      var pU;
+      let {
+        gameNameWithVariation: aU,
+        inEventPanel: EU
+      } = UU;
+      const cU = ZU(aU),
+        XU = (0, PU.usePlayerAchievements)(cU && {
+          achScope: cU.scope
+        }),
+        dU = "loaded" === XU.status ? XU.response : null;
+      return cU && null !== (null === dU || void 0 === dU ? void 0 : dU.achView) && (0, sU.h)(null !== (pU = null === dU || void 0 === dU ? void 0 : dU.achReleasedScopes) && void 0 !== pU ? pU : sU.c.releasedSets, cU.scope) ? (0, WU.jsx)(BU, {
+        set: cU,
+        response: dU,
+        inEventPanel: EU
+      }) : null
+    }
+
+    function zU(UU) {
+      var pU, aU, EU, cU, XU, dU, HU, hU;
+      return (0, DU.b)({
+        hasRecord: null !== UU,
+        releasedScopes: null !== (pU = null === UU || void 0 === UU ? void 0 : UU.achReleasedScopes) && void 0 !== pU ? pU : sU.c.releasedSets,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: null !== (aU = null === UU || void 0 === UU || null === (EU = UU.achOwnSet) || void 0 === EU ? void 0 : EU.achUnlocks) && void 0 !== aU ? aU : {},
+        claims: null !== (cU = null === UU || void 0 === UU || null === (XU = UU.achOwnSet) || void 0 === XU ? void 0 : XU.achClaims) && void 0 !== cU ? cU : {},
+        counters: null !== (dU = null === UU || void 0 === UU || null === (HU = UU.achOwnSet) || void 0 === HU ? void 0 : HU.achCounters) && void 0 !== dU ? dU : {},
+        showcase: null !== (hU = null === UU || void 0 === UU ? void 0 : UU.achView.achShowcase) && void 0 !== hU ? hU : [],
+        creatorGames: [],
+        creatorSet: null,
+        companions: {}
+      })
+    }
+
+    function BU(UU) {
+      let {
+        set: pU,
+        response: aU,
+        inEventPanel: cU
+      } = UU;
+      const {
+        t: dU,
+        selectedLanguage: HU
+      } = (0, hU.J)(), [sU, DU] = (0, EU.useState)(!1), VU = (0, EU.useMemo)((() => zU(aU)), [aU]), bU = (0, lU.r)(VU, pU), CU = bU.filter((UU => !UU.hidden)), rU = bU.filter((UU => UU.hidden)), TU = (0, lU.B)(VU, pU), fU = {
+        claims: null,
+        saveShowcase: null,
+        rarities: (0, MU.b)(),
+        friends: null
+      }, qU = CU.length > IU || rU.length > 0;
+      return 0 === bU.length ? null : (0, WU.jsx)("section", {
+        className: XU()("GameAchievementsPanel", {
+          InEventPanel: cU
+        }),
+        children: (0, WU.jsxs)(vU.e, {
+          level: 3,
+          size: "medium",
+          surface: "panel",
+          className: "GameAchievementsPanelCard",
+          children: [(0, WU.jsxs)("div", {
+            className: "GameAchievementsPanelHeader",
+            children: [(0, WU.jsxs)("h2", {
+              className: "GameAchievementsPanelTitle",
+              children: [(0, WU.jsx)(nU.d, {
+                name: "trophy"
+              }), dU("achievementsTab:name")]
+            }), null !== aU && TU.total > 0 && (0, WU.jsx)(KU.d, {
+              value: TU.unlocked,
+              target: TU.total,
+              compact: !0
+            }), null === aU && TU.total > 0 && (0, WU.jsx)("span", {
+              className: "GameAchievementsPanelCount",
+              children: dU("achievements:gameToEarn", {
+                count: TU.total.toLocaleString(HU.code)
+              })
+            })]
+          }), (0, WU.jsxs)("div", {
+            className: "GameAchievementsPanelList",
+            children: [(sU ? CU : CU.slice(0, IU)).map((UU => (0, WU.jsx)(RU, {
+              view: UU,
+              context: fU
+            }, UU.key))), sU && rU.length > 0 && (0, WU.jsx)(FU, {
+              secrets: rU
+            })]
+          }), qU && (0, WU.jsx)(AU.V, {
+            className: "GameAchievementsPanelMore SmallTextLight",
+            onClick: () => {
+              DU(!sU)
+            },
+            children: sU ? dU("achievements:showLess") : dU("achievements:showAll", {
+              count: bU.length.toLocaleString(HU.code)
+            })
           })]
         })
-      },
-      isClaimable: DD => oD(DD, sD.achievementClientState.getSnapshot()),
-      show: LD
-    });
-    const lD = "achievementToastsHeldForReplay",
-      hD = 5e3,
-      YD = new class {
-        constructor(DD) {
-          this.options = DD, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.fC = [], this.isFeedScheduled = !1, this.replayHolds = !1, this.state = null, this.mayHoldForReplay = !0
-        }
-        attach(DD) {
-          var ED = this;
-          this.state = DD;
-          const aD = [DD.onUnlock((DD => {
-            this.push(DD)
-          })), DD.onBackfill((DD => {
-            this.pushBackfill(DD)
-          })), DD.onClaimed((DD => {
-            this.pushClaimed(DD)
-          })), DD.subscribe((() => {
-            !0 === DD.getSnapshot().hidden ? (this.clear(), this.keepForLater(null)) : this.announceHeldForReplay()
-          })), uD.h.addListener((() => {
-            this.scheduleFeed()
-          }))];
-          this.announceHeldForReplay();
-          const cD = this.fC.splice(0);
-          if (!0 !== DD.getSnapshot().hidden)
-            for (const mD of cD) this.announceAgain(mD);
-          return function() {
-            let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            for (const ED of aD) ED();
-            const cD = [...ED.waiting, ...ED.pending.map((DD => ({
-              kind: "unlock",
-              event: DD
-            })))];
-            ED.clear(), ED.state = null, ED.fC = DD ? cD : []
-          }
-        }
-        setReplayHolds(DD) {
-          if (this.replayHolds === DD) return;
-          if (this.replayHolds = DD, !DD) return this.announceHeldForReplay(), void this.feed();
-          const ED = this.pending,
-            aD = this.getCards();
-          this.clear();
-          for (const cD of aD) this.announceAgain(cD);
-          this.keepUnlocks(ED)
-        }
-        setHeld(DD) {
-          this.isHeld = DD, this.announceHeldForReplay(), this.feed()
-        }
-        achievementsMenuOpened() {
-          this.pending = [], this.waiting = this.waiting.filter((DD => "claimed" === DD.kind)), uD.h.hideAchievements((DD => "claimed" !== DD.kind))
-        }
-        push(DD) {
-          this.replayHolds ? this.keepUnlocks([DD]) : (this.pending.push(DD), this.flushTimeout ??= setTimeout((() => {
-            this.flushTimeout = null, this.flush()
-          }), 250))
-        }
-        pushBackfill(DD) {
-          this.replayHolds ? this.keepMoreForLater([], [
-            [DD.scope, DD.keys]
-          ]) : !this.options.isAchievementsMenuOpen() && DD.keys.some(this.options.isAnnounceable) && this.enqueue({
-            kind: "backfill",
-            backfill: DD
-          })
-        }
-        pushClaimed(DD) {
-          DD.keys.some(this.options.isAnnounceable) && this.enqueue({
-            kind: "claimed",
-            claimed: DD
-          })
-        }
-        keepUnlocks(DD) {
-          if (DD.length > 0) {
-            const ED = DD.map((DD => DD.key));
-            this.keepMoreForLater(ED, [])
-          }
-        }
-        keepMoreForLater() {
-          for (var DD, ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
-          let [mD, kD] = aD;
-          const [TD, vD] = null !== (DD = this.options.heldForReplay.load()) && void 0 !== DD ? DD : [
-            [],
-            []
-          ];
-          this.keepForLater([
-            [...new Set([...TD, ...mD])],
-            [...vD, ...kD]
-          ])
-        }
-        keepForLater(DD) {
-          this.mayHoldForReplay = null !== DD, this.options.heldForReplay.save(DD)
-        }
-        announceHeldForReplay() {
-          var DD;
-          const ED = null === (DD = this.state) || void 0 === DD ? void 0 : DD.getSnapshot();
-          if (!this.mayHoldForReplay || this.replayHolds || this.isHeld || !0 !== (null === ED || void 0 === ED ? void 0 : ED.hasRecord)) return;
-          const aD = this.options.heldForReplay.load();
-          if (null === aD) return void(this.mayHoldForReplay = !1);
-          this.keepForLater(null);
-          const cD = DD => Object.hasOwn(ED.unlocks, DD) && !Object.hasOwn(ED.claims, DD),
-            [mD, kD] = aD;
-          for (const vD of mD.filter(cD)) {
-            var TD;
-            this.push({
-              key: vD,
-              unlockedAt: ED.unlocks[vD],
-              companion: null !== (TD = (0, ID.b)(ED.companions, vD)) && void 0 !== TD ? TD : null
-            })
-          }
-          for (const [vD, nD] of kD) {
-            const DD = nD.filter(cD);
-            DD.length > 0 && this.pushBackfill({
-              scope: vD,
-              keys: DD
-            })
-          }
-        }
-        announceAgain(DD) {
-          switch (DD.kind) {
-            case "unlock":
-              this.push(DD.event);
-              break;
-            case "moreUnlocks":
-              for (const ED of DD.events) this.push(ED);
-              break;
-            case "backfill":
-              this.pushBackfill(DD.backfill);
-              break;
-            case "claimed":
-              this.pushClaimed(DD.claimed)
-          }
-        }
-        clear() {
-          null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], uD.h.hideAchievements((() => !0))
-        }
-        flush() {
-          const DD = this.pending.filter((DD => {
-            var ED, aD, cD;
-            return this.options.isAnnounceable(DD.key) && (null === (ED = null === (aD = (cD = this.options).announcesUnlock) || void 0 === aD ? void 0 : aD.call(cD, DD.key)) || void 0 === ED || ED)
-          }));
-          if (this.pending = [], !this.options.isAchievementsMenuOpen())
-            for (const ED of DD) {
-              const DD = this.getCards(),
-                aD = DD.filter((DD => "unlock" === DD.kind)).length < 3 && !DD.some((DD => "moreUnlocks" === DD.kind));
-              this.enqueue(aD ? {
-                kind: "unlock",
-                event: ED
-              } : {
-                kind: "moreUnlocks",
-                events: [ED]
-              })
-            }
-        }
-        getCards() {
-          return [...this.getShownCards(), ...this.waiting]
-        }
-        getShownCards() {
-          return uD.h.getToasts().flatMap((DD => "achievement" === DD.kind ? [DD.card] : []))
-        }
-        enqueue(DD) {
-          for (const [ED, aD] of this.waiting.entries()) {
-            const cD = CD(aD, DD);
-            if (cD) return void(this.waiting[ED] = cD)
-          }
-          this.waiting.push(DD), this.feed()
-        }
-        scheduleFeed() {
-          this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
-            this.isFeedScheduled = !1, this.feed()
-          })))
-        }
-        feed() {
-          if (!this.isHeld && !this.replayHolds && (this.waiting = this.waiting.filter((DD => !!SD(DD).some(this.options.isAnnounceable) && !uD.h.joinAchievement((ED => CD(ED, DD))))), !this.options.isAchievementsMenuOpen()))
-            for (; this.waiting.length > 0 && uD.h.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
-              const [DD, ...ED] = this.waiting;
-              this.waiting = ED, uD.h.showAchievement("moreUnlocks" === DD.kind && 1 === DD.events.length ? {
-                kind: "unlock",
-                event: DD.events[0]
-              } : DD)
-            }
-        }
-      }({
-        isAchievementsMenuOpen: () => (0, nD.g)(vD.f.stack(), kD.G),
-        isAnnounceable: DD => null !== BD(DD, sD.achievementClientState.getSnapshot()),
-        announcesUnlock: zD.e,
-        getShownLimit: () => TD.d.get("isTouchScreen") ? 2 : 3,
-        heldForReplay: {
-          load: () => fD.j.getItem(lD),
-          save: DD => {
-            null === DD ? fD.j.removeItem(lD) : fD.j.setItem(lD, DD)
-          }
-        }
-      });
-
-    function UD(DD) {
-      let {
-        replayHolds: ED = !1
-      } = DD;
-      const {
-        loadingOverlayVisible: aD,
-        menuStack: cD,
-        deathScreenShown: vD
-      } = (0, TD.n)(["loadingOverlayVisible", "menuStack", "deathScreenShown"]), ID = function(DD) {
-        const ED = (0, iD.k)(xD.o) && DD,
-          [aD, cD] = (0, mD.useState)(!1);
-        return (0, mD.useEffect)((() => {
-          if (!ED) return void cD(!1);
-          const DD = setTimeout((() => {
-            cD(!0)
-          }), hD);
-          return () => {
-            clearTimeout(DD)
-          }
-        }), [ED]), ED && !aD
-      }(vD), uD = (0, nD.g)(cD, kD.G);
-      (0, mD.useEffect)((() => {
-        YD.setReplayHolds(ED)
-      }), [ED]), (0, mD.useEffect)((() => {
-        YD.setHeld(aD || uD || ID)
-      }), [aD, uD, ID]);
-      const yD = (0, mD.useRef)(ID);
-      return yD.current = ID, (0, mD.useEffect)((() => {
-        const DD = YD.attach(sD.achievementClientState);
-        return () => {
-          DD(yD.current)
-        }
-      }), []), (0, mD.useEffect)((() => {
-        uD && YD.achievementsMenuOpened()
-      }), [uD]), null
-    }
-
-    function pD() {
-      return (0, qD.jsx)(UD, {
-        replayHolds: (0, cD.e)()
       })
     }
   },
-  45263: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => uD,
-      h: () => sD,
-      k: () => SD
+  40494: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU
     });
-    var cD = aD(70),
-      mD = aD(45266);
-
-    function kD(DD) {
-      let {
-        achRarities: ED
-      } = DD;
-      return new Map(Object.entries(ED).map((DD => {
-        let [ED, {
-          achPercent: aD,
-          achTier: cD
-        }] = DD;
-        return [ED, {
-          percent: aD,
-          tier: cD
-        }]
-      })))
-    }
-    var TD = aD(2062),
-      vD = aD(1456),
-      nD = aD(25);
-
-    function sD() {
-      const [DD, ED] = (0, cD.useState)((() => mD.achievementClientState.getSnapshot()));
-      return (0, cD.useEffect)((() => (ED(mD.achievementClientState.getSnapshot()), mD.achievementClientState.subscribe((() => {
-        ED(mD.achievementClientState.getSnapshot())
-      })))), []), DD
-    }
-    const ID = new class {
-      constructor(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = DD, this.now = ED, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(DD) {
-        return this.listeners.add(DD), () => {
-          this.listeners.delete(DD)
-        }
-      }
-      load() {
-        const DD = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && DD - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = DD, this.fetchRarities().then((DD => {
-          this.mocked || this.set(kD(DD))
-        }), (DD => {
-          console.error("Failed to load achievement rarities", DD)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(DD) {
-        this.mocked = !0, this.set(kD(DD))
-      }
-      set(DD) {
-        this.rarities = DD;
-        for (const ED of this.listeners) ED()
-      }
-    }((async () => TD.b.makeSocialApiRequest("/social/get-achievement-rarity", await vD.userContextManager.getCurrentUserContext())));
-
-    function uD() {
-      const [DD, ED] = (0, cD.useState)((() => ID.get()));
-      return (0, cD.useEffect)((() => (ID.load(), ED(ID.get()), ID.subscribe((() => {
-        ED(ID.get())
-      })))), []), DD
-    }
-    const yD = (0, cD.createContext)(null);
-
-    function SD() {
-      const DD = (0, cD.useContext)(yD),
-        {
-          gameState: ED
-        } = (0, nD.n)(["gameState"]),
-        {
-          hasRecord: aD
-        } = sD();
-      return null !== DD && void 0 !== DD ? DD : "inGame" === ED && aD
-    }
-  },
-  45389: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => vD,
-      c: () => TD,
-      g: () => kD
-    });
-    const cD = 5e3;
-    let mD = null;
-
-    function kD(DD) {
-      mD = {
-        key: DD,
-        atMs: performance.now()
-      }
-    }
-
-    function TD() {
-      return mD && performance.now() - mD.atMs < cD ? mD.key : null
-    }
-
-    function vD() {
-      mD = null
-    }
-  },
-  45381: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => TD,
-      e: () => kD
-    });
-    var cD = aD(5173);
-
-    function mD(DD, ED) {
-      let aD = 0;
-      for (const kD in DD.unlocks) {
-        var mD;
-        (null === (mD = (0, cD.k)(kD)) || void 0 === mD ? void 0 : mD.scope) === ED && aD++
-      }
-      return aD
-    }
-
-    function kD(DD) {
-      const {
-        creatorSet: ED
-      } = DD, aD = [];
-      if (ED) {
-        const {
-          scope: kD,
-          name: TD
-        } = ED.game, vD = ED.achievements.map((ED => {
-          const aD = (0, cD.f)(kD, ED.id),
-            mD = Object.hasOwn(DD.unlocks, aD) ? DD.unlocks[aD] : null,
-            TD = Object.hasOwn(DD.counters, aD) ? DD.counters[aD] : 0;
-          return {
-            key: aD,
-            scope: kD,
-            id: ED.id,
-            title: ED.title,
-            description: ED.description,
-            unlockedAt: mD,
-            progress: null === mD && void 0 !== ED.target ? {
-              value: Math.min(TD, ED.target),
-              target: ED.target
-            } : null
-          }
-        }));
-        aD.push({
-          scope: kD,
-          name: TD,
-          current: !0,
-          unlocked: mD(DD, kD),
-          total: vD.length,
-          achievements: [...vD.filter((DD => null !== DD.unlockedAt)), ...vD.filter((DD => null === DD.unlockedAt))]
-        })
-      }
-      for (const cD of DD.creatorGames) cD.scope !== (null === ED || void 0 === ED ? void 0 : ED.game.scope) && aD.push({
-        scope: cD.scope,
-        name: cD.name,
-        current: !1,
-        unlocked: mD(DD, cD.scope),
-        total: null,
-        achievements: []
-      });
-      return aD
-    }
-
-    function TD(DD, ED) {
-      const aD = (0, cD.k)(ED);
-      if (!aD || !(0, cD.j)(aD.scope)) return null;
-      const [mD] = kD(DD), TD = null !== mD && void 0 !== mD && mD.current && mD.scope === aD.scope ? mD.achievements.find((DD => DD.key === ED)) : void 0;
-      return TD ? {
-        ...TD,
-        gameName: mD.name
-      } : null
-    }
-  },
-  40229: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => cD
-    });
-    const cD = 10
-  },
-  45285: () => {}
+    const EU = 10
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

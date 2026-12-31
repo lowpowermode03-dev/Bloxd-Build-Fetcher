@@ -1,42 +1,42 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  10923: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => dm,
-      E: () => Gm,
-      H: () => tm,
-      K: () => Zm,
-      O: () => km,
-      S: () => fm,
-      U: () => om,
-      c: () => Pm,
-      e: () => bm,
-      h: () => Sm,
-      k: () => Vm,
-      l: () => Am,
-      n: () => um,
-      p: () => Dm,
-      r: () => rm,
-      u: () => Jm,
-      w: () => Tm,
-      z: () => sm
+  11072: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => ZU,
+      E: () => IU,
+      G: () => xU,
+      J: () => rU,
+      N: () => WU,
+      O: () => qU,
+      Q: () => zU,
+      T: () => lU,
+      e: () => CU,
+      h: () => MU,
+      j: () => RU,
+      l: () => KU,
+      m: () => fU,
+      q: () => bU,
+      r: () => VU,
+      t: () => PU,
+      u: () => TU,
+      w: () => FU
     });
-    var am = Qm(135),
-      Xm = Qm(123),
-      Om = Qm(433),
-      nm = Qm(10870),
-      gm = Qm(104),
-      Ym = Qm(110),
-      cm = Qm(10860),
-      Km = Qm(10845),
-      ym = Qm(10850);
-    const em = {
+    var EU = aU(153),
+      cU = aU(139),
+      XU = aU(434),
+      dU = aU(11034),
+      HU = aU(118),
+      sU = aU(125),
+      hU = aU(11024),
+      DU = aU(11003),
+      vU = aU(11012);
+    const AU = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      Fm = {
+      nU = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -49,233 +49,237 @@ export const modules = {
         }
       };
 
-    function bm(mm) {
-      const xm = null === mm.team ? void 0 : (0, am.Z)(mm.team),
-        Qm = void 0 === xm ? null : (0, ym.e)(xm);
+    function MU(UU) {
+      const pU = null === UU.team ? void 0 : (0, EU.kb)(UU.team),
+        aU = void 0 === pU ? null : (0, vU.b)(pU);
       return {
-        result: mm.result,
-        resultKey: null === mm.result ? null : em[mm.result],
-        teamColour: Qm,
-        teamName: null === Qm ? null : mm.team,
-        place: mm.left ? null : mm.place,
-        kd: (Om = mm.kills, nm = mm.deaths, null === Om || null === nm ? null : {
-          kills: Om,
-          deaths: nm,
-          ratio: 0 === nm ? 0 === Om ? "0.00" : null : (Om / nm).toFixed(2)
+        result: UU.result,
+        resultKey: null === UU.result ? null : AU[UU.result],
+        teamColour: aU,
+        teamName: null === aU ? null : UU.team,
+        place: UU.left ? null : UU.place,
+        kd: (XU = UU.kills, dU = UU.deaths, null === XU || null === dU ? null : {
+          kills: XU,
+          deaths: dU,
+          ratio: 0 === dU ? 0 === XU ? "0.00" : null : (XU / dU).toFixed(2)
         }),
-        stats: mm.stats.flatMap((mm => {
-          const xm = (0, Xm.b)(Fm, mm.key);
-          return void 0 === xm ? [] : [{
-            key: mm.key,
-            value: mm.value,
-            ...xm
+        stats: UU.stats.flatMap((UU => {
+          const pU = (0, cU.c)(nU, UU.key);
+          return void 0 === pU ? [] : [{
+            key: UU.key,
+            value: UU.value,
+            ...pU
           }]
         })),
-        award: mm.award,
-        potg: null !== mm.potgEntityId,
-        saved: mm.saved,
-        left: mm.left
+        award: UU.award,
+        potg: null !== UU.potgEntityId,
+        saved: UU.saved,
+        left: UU.left
       };
-      var Om, nm
+      var XU, dU
     }
 
-    function Vm(mm) {
-      return Array.isArray(null === mm || void 0 === mm ? void 0 : mm.entries)
+    function KU(UU) {
+      return Array.isArray(null === UU || void 0 === UU ? void 0 : UU.entries)
     }
 
-    function Dm(mm) {
-      const xm = mm,
-        Qm = null === xm || void 0 === xm ? void 0 : xm.report;
-      return void 0 !== (null === xm || void 0 === xm ? void 0 : xm.potg) && [null === Qm || void 0 === Qm ? void 0 : Qm.players, null === Qm || void 0 === Qm ? void 0 : Qm.winnerIndices, null === Qm || void 0 === Qm ? void 0 : Qm.svpIndices, null === Qm || void 0 === Qm ? void 0 : Qm.columns, null === Qm || void 0 === Qm ? void 0 : Qm.advanced].every((mm => Array.isArray(mm)))
+    function VU(UU) {
+      const pU = UU,
+        aU = null === pU || void 0 === pU ? void 0 : pU.report;
+      return void 0 !== (null === pU || void 0 === pU ? void 0 : pU.potg) && [null === aU || void 0 === aU ? void 0 : aU.players, null === aU || void 0 === aU ? void 0 : aU.winnerIndices, null === aU || void 0 === aU ? void 0 : aU.svpIndices, null === aU || void 0 === aU ? void 0 : aU.columns, null === aU || void 0 === aU ? void 0 : aU.advanced].every((UU => Array.isArray(UU)))
     }
 
-    function um(mm) {
-      return mm instanceof Om.d && 435 === mm.httpCode && (0, nm.h)(mm.responseBody)
+    function bU(UU) {
+      return UU instanceof XU.c && 435 === UU.httpCode && (0, dU.k)(UU.responseBody)
     }
 
-    function Pm(mm) {
-      const xm = Math.max(0, Math.round(mm / 1e3)),
-        Qm = Math.floor(xm / 3600),
-        am = Math.floor(xm % 3600 / 60),
-        Xm = String(xm % 60).padStart(2, "0");
-      return Qm > 0 ? `${Qm}:${String(am).padStart(2,"0")}:${Xm}` : `${am}:${Xm}`
+    function CU(UU) {
+      const pU = Math.max(0, Math.round(UU / 1e3)),
+        aU = Math.floor(pU / 3600),
+        EU = Math.floor(pU % 3600 / 60),
+        cU = String(pU % 60).padStart(2, "0");
+      return aU > 0 ? `${aU}:${String(EU).padStart(2,"0")}:${cU}` : `${EU}:${cU}`
     }
 
-    function tm(mm, xm, Qm) {
-      return (0, am.K)(mm, xm, Qm)
+    function rU(UU, pU, aU) {
+      return (0, EU.T)(UU, pU, aU)
     }
 
-    function Jm(mm) {
-      var xm, Qm;
-      const am = Ym.c,
-        Om = null !== (xm = (0, Xm.b)(am, mm)) && void 0 !== xm ? xm : (0, Xm.b)(am, mm.split("_")[0]);
-      return null !== (Qm = null === Om || void 0 === Om ? void 0 : Om.title) && void 0 !== Qm ? Qm : null
+    function TU(UU) {
+      var pU, aU;
+      const EU = sU.e,
+        XU = null !== (pU = (0, cU.c)(EU, UU)) && void 0 !== pU ? pU : (0, cU.c)(EU, UU.split("_")[0]);
+      return null !== (aU = null === XU || void 0 === XU ? void 0 : XU.title) && void 0 !== aU ? aU : null
     }
 
-    function Am(mm, xm, Qm) {
-      return !xm && mm + nm.g < Qm
+    function fU(UU, pU, aU) {
+      return !pU && UU + dU.g < aU
     }
 
-    function Zm(mm, xm) {
-      return null !== xm && void 0 !== xm ? xm : mm
+    function WU(UU, pU) {
+      return null !== pU && void 0 !== pU ? pU : UU
     }
 
-    function km(mm, xm, Qm) {
-      var am;
-      const Xm = null !== (am = Qm.saved.get(mm)) && void 0 !== am ? am : xm;
-      return null !== Xm && Qm.removed.has(Xm) ? null : Xm
+    function qU(UU, pU, aU) {
+      var EU;
+      const cU = null !== (EU = aU.saved.get(UU)) && void 0 !== EU ? EU : pU;
+      return null !== cU && aU.removed.has(cU) ? null : cU
     }
 
-    function om(mm, xm) {
-      const Qm = km(mm.key, mm.savedKey, xm),
-        am = null !== Qm;
-      return am === mm.saved && Qm === mm.savedKey ? mm : {
-        ...mm,
-        saved: am,
-        savedKey: Qm
+    function lU(UU, pU) {
+      const aU = qU(UU.key, UU.savedKey, pU),
+        EU = null !== aU;
+      return EU === UU.saved && aU === UU.savedKey ? UU : {
+        ...UU,
+        saved: EU,
+        savedKey: aU
       }
     }
 
-    function Sm(mm) {
-      var xm;
-      const Qm = null === mm.viewerIndex || mm.viewerIndex === mm.ownerIndex ? void 0 : mm.report.players[mm.viewerIndex];
-      return (0, Km.k)(mm.report, Tm(mm), null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.id) && void 0 !== xm ? xm : null)
+    function RU(UU) {
+      var pU;
+      const aU = null === UU.viewerIndex || UU.viewerIndex === UU.ownerIndex ? void 0 : UU.report.players[UU.viewerIndex];
+      return (0, DU.i)(UU.report, FU(UU), null !== (pU = null === aU || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null)
     }
 
-    function Tm(mm) {
-      var xm, Qm;
-      return null === mm.ownerIndex ? null : null !== (xm = null === (Qm = mm.report.players[mm.ownerIndex]) || void 0 === Qm ? void 0 : Qm.id) && void 0 !== xm ? xm : null
+    function FU(UU) {
+      var pU, aU;
+      return null === UU.ownerIndex ? null : null !== (pU = null === (aU = UU.report.players[UU.ownerIndex]) || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null
     }
 
-    function rm(mm) {
-      return null !== mm.potg && null !== mm.potg.playerIndex && mm.potg.playerIndex === mm.viewerIndex
+    function PU(UU) {
+      return null !== UU.potg && null !== UU.potg.playerIndex && UU.potg.playerIndex === UU.viewerIndex
     }
 
-    function dm(mm) {
-      var xm, Qm, am, Xm;
-      const Om = null !== (xm = null === (Qm = mm.potg) || void 0 === Qm ? void 0 : Qm.playerIndex) && void 0 !== xm ? xm : null;
-      return null === Om ? null : null !== (am = null === (Xm = mm.report.players[Om]) || void 0 === Xm ? void 0 : Xm.name) && void 0 !== am ? am : null
+    function IU(UU) {
+      var pU, aU, EU, cU;
+      const XU = null !== (pU = null === (aU = UU.potg) || void 0 === aU ? void 0 : aU.playerIndex) && void 0 !== pU ? pU : null;
+      return null === XU ? null : null !== (EU = null === (cU = UU.report.players[XU]) || void 0 === cU ? void 0 : cU.name) && void 0 !== EU ? EU : null
     }
 
-    function sm(mm) {
-      var xm;
-      return null === mm.potg ? null : null !== (xm = Reflect.get(mm.potg, "entityId")) && void 0 !== xm ? xm : null
+    function ZU(UU) {
+      var pU;
+      return null === UU.potg ? null : null !== (pU = Reflect.get(UU.potg, "entityId")) && void 0 !== pU ? pU : null
     }
 
-    function Gm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function xU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, cm.h)((0, gm.d)(xm), (0, cm.n)(mm, Qm))
+      return (0, hU.e)((0, HU.e)(pU), (0, hU.k)(UU, aU))
     }
 
-    function fm(mm) {
-      return void 0 === mm.highlights || !0 === mm.savedMatchesHidden ? null : mm.highlights
+    function zU(UU) {
+      return void 0 === UU.highlights || !0 === UU.savedMatchesHidden ? null : UU.highlights
     }
   },
-  10953: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Vm,
-      f: () => Dm
+  11108: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => bU,
+      e: () => CU
     });
-    var am = Qm(54),
-      Xm = Qm(3937),
-      Om = Qm(10926),
-      nm = Qm(1994),
-      gm = Qm(10923),
-      Ym = Qm(10931);
-    const cm = {
-      save: Om.l,
-      remove: Om.k
+    var EU = aU(76),
+      cU = aU(3945),
+      XU = aU(11080),
+      dU = aU(2056),
+      HU = aU(11072),
+      sU = aU(11086);
+    const hU = {
+      save: XU.i,
+      remove: XU.g
     };
 
-    function Km(mm) {
-      const xm = new Error(`Social answered with no ${mm}`);
-      return console.error(xm), xm
+    function DU(UU) {
+      const pU = new Error(`Social answered with no ${UU}`);
+      return console.error(pU), pU
     }
 
-    function ym() {
+    function vU(UU, pU, aU) {
+      return {
+        async getPage(aU, EU) {
+          const cU = await dU.e.getMatchHistory(UU, pU, aU, EU);
+          if (!(0, HU.l)(cU)) throw DU("match history page");
+          return cU
+        },
+        async getReport(EU) {
+          const cU = await dU.e.getMatchReport(UU, EU, aU ? null : pU);
+          if (!(0, HU.r)(cU)) throw DU("match report");
+          return cU
+        },
+        saver: aU && (0, sU.d)(UU.type) ? hU : null
+      }
+    }
+
+    function AU() {
       return Promise.reject(new Error("No sample data in player builds"))
     }
-    const em = [];
+    const nU = [];
 
-    function Fm(mm) {
-      return "ok" in mm && mm.ok && em.unshift(mm.clip), mm
+    function MU(UU) {
+      return "ok" in UU && UU.ok && nU.unshift(UU.clip), UU
     }
-    const bm = {
-      save: mm => ym().then((xm => xm.labMatchSaver().save(mm))).then(Fm),
-      remove: mm => ym().then((xm => xm.labMatchSaver().remove(mm))).then((xm => {
-        const Qm = em.findIndex((xm => xm.clipId === mm));
-        return xm && Qm >= 0 && em.splice(Qm, 1), xm
+    const KU = {
+      save: UU => AU().then((pU => pU.labMatchSaver().save(UU))).then(MU),
+      remove: UU => AU().then((pU => pU.labMatchSaver().remove(UU))).then((pU => {
+        const aU = nU.findIndex((pU => pU.clipId === UU));
+        return pU && aU >= 0 && nU.splice(aU, 1), pU
       }))
     };
 
-    function Vm(mm, xm, Qm, am) {
-      return Qm && am ? function() {
-        const mm = Date.now();
-        let xm = null;
-        const Qm = () => (xm ??= ym().then((xm => xm.labMatchHistorySource("matches", mm))), xm);
-        return {
-          getPage: (mm, xm) => Qm().then((Qm => Qm.getPage(mm, xm))),
-          getReport: mm => Qm().then((xm => xm.getReport(mm))),
-          saver: bm
-        }
-      }() : function(mm, xm, Qm) {
-        return {
-          async getPage(Qm, am) {
-            const Xm = await nm.b.getMatchHistory(mm, xm, Qm, am);
-            if (!(0, gm.k)(Xm)) throw Km("match history page");
-            return Xm
-          },
-          async getReport(am) {
-            const Xm = await nm.b.getMatchReport(mm, am, Qm ? null : xm);
-            if (!(0, gm.p)(Xm)) throw Km("match report");
-            return Xm
-          },
-          saver: Qm && (0, Ym.b)(mm.type) ? cm : null
-        }
-      }(mm, xm, Qm)
+    function VU() {
+      const UU = Date.now();
+      let pU = null;
+      const aU = () => (pU ??= AU().then((pU => pU.labMatchHistorySource("matches", UU))), pU);
+      return {
+        getPage: (UU, pU) => aU().then((aU => aU.getPage(UU, pU))),
+        getReport: UU => aU().then((pU => pU.getReport(UU))),
+        saver: KU
+      }
     }
 
-    function Dm(mm, xm) {
-      const Qm = (0, Xm.g)("matchHistory") && mm,
-        [nm, gm] = (0, am.useState)(null),
-        Ym = (0, Om.o)().version;
-      return (0, am.useEffect)((() => {
-        if (!Qm) return;
-        let mm = !1;
-        return ym().then((xm => {
-          mm || gm([...em, ...xm.labSavedClips(Date.now())])
-        }), (mm => {
-          console.warn("Failed to load sample saved matches", mm)
+    function bU(UU, pU, aU, EU) {
+      return aU && EU ? VU() : vU(UU, pU, aU)
+    }
+
+    function CU(UU, pU) {
+      const aU = (0, cU.c)("matchHistory") && UU,
+        [dU, HU] = (0, EU.useState)(null),
+        sU = (0, XU.m)().version;
+      return (0, EU.useEffect)((() => {
+        if (!aU) return;
+        let UU = !1;
+        return AU().then((pU => {
+          UU || HU([...nU, ...pU.labSavedClips(Date.now())])
+        }), (UU => {
+          console.warn("Failed to load sample saved matches", UU)
         })), () => {
-          mm = !0
+          UU = !0
         }
-      }), [Qm, Ym]), Qm ? {
-        clips: nm,
-        saver: bm,
-        sample: Qm
+      }), [aU, sU]), aU ? {
+        clips: dU,
+        saver: KU,
+        sample: aU
       } : {
-        clips: xm,
-        saver: mm ? cm : null,
-        sample: Qm
+        clips: pU,
+        saver: UU ? hU : null,
+        sample: aU
       }
     }
   },
-  10931: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      f: () => Om
+  11086: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU,
+      e: () => XU
     });
-    var am = Qm(1165);
+    var EU = aU(1243);
 
-    function Xm(mm) {
-      return null !== mm && mm !== am.b.ANONYMOUS
+    function cU(UU) {
+      return null !== UU && UU !== EU.c.ANONYMOUS
     }
 
-    function Om(mm) {
-      switch (mm) {
+    function XU(UU) {
+      switch (UU) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -315,78 +319,78 @@ export const modules = {
       }
     }
   },
-  10926: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm,
-      h: () => Km,
-      k: () => gm,
-      l: () => nm,
-      o: () => ym
+  11080: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => hU,
+      e: () => DU,
+      g: () => HU,
+      i: () => dU,
+      m: () => vU
     });
-    var am = Qm(1994),
-      Xm = Qm(1397),
-      Om = Qm(7239);
-    async function nm(mm) {
+    var EU = aU(2056),
+      cU = aU(1484),
+      XU = aU(5625);
+    async function dU(UU) {
       try {
-        return await am.b.saveMatchHighlight(await Xm.userContextManager.getCurrentUserContext(), mm)
-      } catch (xm) {
-        return console.warn("Couldn't save the match", xm), {
+        return await EU.e.saveMatchHighlight(await cU.userContextManager.getCurrentUserContext(), UU)
+      } catch (pU) {
+        return console.warn("Couldn't save the match", pU), {
           error: "failed"
         }
       }
     }
-    async function gm(mm) {
+    async function HU(UU) {
       try {
-        return await am.b.removeMatchHighlight(await Xm.userContextManager.getCurrentUserContext(), mm), !0
-      } catch (xm) {
-        return console.warn("Couldn't remove the saved match", xm), !1
+        return await EU.e.removeMatchHighlight(await cU.userContextManager.getCurrentUserContext(), UU), !0
+      } catch (pU) {
+        return console.warn("Couldn't remove the saved match", pU), !1
       }
     }
-    const Ym = new Om.e({
+    const sU = new XU.c({
       saved: new Map,
       removed: new Set,
       version: 0
     });
 
-    function cm(mm, xm) {
+    function hU(UU, pU) {
       const {
-        saved: Qm,
-        removed: am,
-        version: Xm
-      } = Ym.get(), Om = new Set(am);
-      Om.delete(xm), Ym.set({
-        saved: new Map(Qm).set(mm, xm),
-        removed: Om,
-        version: Xm + 1
+        saved: aU,
+        removed: EU,
+        version: cU
+      } = sU.get(), XU = new Set(EU);
+      XU.delete(pU), sU.set({
+        saved: new Map(aU).set(UU, pU),
+        removed: XU,
+        version: cU + 1
       })
     }
 
-    function Km(mm) {
+    function DU(UU) {
       const {
-        saved: xm,
-        removed: Qm,
-        version: am
-      } = Ym.get();
-      Ym.set({
-        saved: xm,
-        removed: new Set(Qm).add(mm),
-        version: am + 1
+        saved: pU,
+        removed: aU,
+        version: EU
+      } = sU.get();
+      sU.set({
+        saved: pU,
+        removed: new Set(aU).add(UU),
+        version: EU + 1
       })
     }
 
-    function ym() {
-      return (0, Om.g)(Ym)
+    function vU() {
+      return (0, XU.d)(sU)
     }
   },
-  10940: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      d: () => am
+  11103: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU,
+      d: () => EU
     });
-    const am = 3,
-      Xm = 20
+    const EU = 3,
+      cU = 20
   },
-  10823: () => {}
+  10988: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

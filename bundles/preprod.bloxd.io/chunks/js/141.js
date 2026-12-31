@@ -1,514 +1,521 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8768: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1932),
+      dU = aU(2027),
+      HU = aU(6115),
+      sU = aU(871),
+      hU = aU(6086),
+      DU = aU(7324),
+      vU = aU(1455);
 
-    function em(mm) {
+    function AU(UU) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: pU,
+        defer: aU = !1
+      } = UU;
+      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        AU = (0, hU.g)(pU, EU),
+        nU = (0, HU.g)(AU, {
+          defer: aU
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        MU = void 0 !== nU.blurhash;
+      return (0, vU.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
+          className: cU()("SchematicImage", DU.h, {
+            SchematicImageFadeIn: nU.fadeIn && !MU
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, DU.f)(nU),
+          children: (0, vU.jsx)(DU.b, {
+            image: nU
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), nU.failed && (0, vU.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, vU.jsx)(XU.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10316: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => ym,
-      j: () => bm,
-      l: () => Fm,
-      p: () => em
+  10484: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => KU,
+      g: () => vU,
+      h: () => MU,
+      l: () => nU,
+      p: () => AU
     });
-    Qm(10323);
-    var am = Qm(54),
-      Xm = Qm(2012),
-      Om = Qm(1469),
-      nm = Qm(1835),
-      gm = Qm(2007),
-      Ym = Qm(1394),
-      cm = Qm(10327),
-      Km = Qm(1375);
-    const ym = (0, am.createContext)(!1);
+    aU(10490);
+    var EU = aU(76),
+      cU = aU(2078),
+      XU = aU(1609),
+      dU = aU(1932),
+      HU = aU(2071),
+      sU = aU(1482),
+      hU = aU(10498),
+      DU = aU(1455);
+    const vU = (0, EU.createContext)(!1);
 
-    function em() {
-      return (0, am.useContext)(ym)
+    function AU() {
+      return (0, EU.useContext)(vU)
     }
 
-    function Fm() {
+    function nU() {
       const {
-        userContext: mm
-      } = (0, Ym.d)(), [xm] = (0, Xm.j)();
-      return xm.get(cm.n) === cm.k && mm.playerHasRank("developer")
+        userContext: UU
+      } = (0, sU.d)(), [pU] = (0, cU.f)();
+      return pU.get(hU.m) === hU.k && UU.playerHasRank("developer")
     }
 
-    function bm(mm) {
+    function MU(UU) {
       let {
-        to: xm
-      } = mm;
+        to: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return (0, Km.jsxs)(gm.LinkPreserveSearch, {
+        t: aU
+      } = (0, XU.J)();
+      return (0, DU.jsxs)(HU.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: xm,
-        children: [(0, Km.jsx)(nm.d, {
+        to: pU,
+        children: [(0, DU.jsx)(dU.d, {
           name: "eye"
-        }), Qm("creatorMonetise:viewAsCreator")]
+        }), aU("creatorMonetise:viewAsCreator")]
       })
     }
 
-    function Vm(mm) {
+    function KU(UU) {
       let {
-        name: xm,
-        exitTo: Qm,
-        tabTo: am
-      } = mm;
+        name: pU,
+        exitTo: aU,
+        tabTo: EU
+      } = UU;
       const {
-        t: Xm
-      } = (0, Om.A)(), [Ym, cm] = Xm("creatorMonetise:viewingAs", {
+        t: cU
+      } = (0, XU.J)(), [sU, hU] = cU("creatorMonetise:viewingAs", {
         name: "\x01"
       }).split("\x01");
-      return (0, Km.jsxs)("div", {
+      return (0, DU.jsxs)("div", {
         className: "CreatorViewBar",
-        children: [(0, Km.jsxs)("span", {
+        children: [(0, DU.jsxs)("span", {
           className: "CreatorViewBarText",
-          children: [(0, Km.jsx)(nm.d, {
+          children: [(0, DU.jsx)(dU.d, {
             name: "eye"
-          }), null === xm && Xm("creatorMonetise:viewingAsCreator"), null !== xm && (0, Km.jsxs)("span", {
-            children: [Ym, void 0 === am ? xm : (0, Km.jsx)(gm.LinkPreserveSearch, {
+          }), null === pU && cU("creatorMonetise:viewingAsCreator"), null !== pU && (0, DU.jsxs)("span", {
+            children: [sU, void 0 === EU ? pU : (0, DU.jsx)(HU.LinkPreserveSearch, {
               className: "StudioMonetiseLink",
-              to: am,
-              children: xm
-            }), cm]
+              to: EU,
+              children: pU
+            }), hU]
           })]
-        }), (0, Km.jsx)(gm.LinkPreserveSearch, {
+        }), (0, DU.jsx)(HU.LinkPreserveSearch, {
           className: "StudioMonetiseLink",
-          to: Qm,
-          children: Xm("creatorMonetise:viewingAsExit")
+          to: aU,
+          children: cU("creatorMonetise:viewingAsExit")
         })]
       })
     }
   },
-  10327: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      f: () => gm,
-      j: () => cm,
-      k: () => nm,
-      n: () => Om
+  10498: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      f: () => HU,
+      h: () => hU,
+      k: () => dU,
+      m: () => XU
     });
-    var am = Qm(1319),
-      Xm = Qm(2033);
-    const Om = "viewAs",
-      nm = "creator";
+    var EU = aU(1398),
+      cU = aU(2097);
+    const XU = "viewAs",
+      dU = "creator";
 
-    function gm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = (0, Xm.s)((0, am.e)(mm), "monetise");
-      return xm ? `${Qm}&${Om}=${nm}` : Qm
+    function HU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aU = (0, cU.t)((0, EU.d)(UU), "monetise");
+      return pU ? `${aU}&${XU}=${dU}` : aU
     }
 
-    function Ym(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = `${Xm.z.monetise}/${encodeURIComponent(mm)}`;
-      return xm ? `${Qm}?${Om}=${nm}` : Qm
+    function sU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aU = `${cU.A.monetise}/${encodeURIComponent(UU)}`;
+      return pU ? `${aU}?${XU}=${dU}` : aU
     }
-    const cm = "/docs/how-to-monetise-your-game"
+    const hU = "/docs/how-to-monetise-your-game"
   },
-  10283: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym
+  10457: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(715),
-      nm = Qm(1469),
-      gm = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(768),
+      dU = aU(1609),
+      HU = aU(1455);
 
-    function Ym(mm) {
+    function sU(UU) {
       let {
-        ccu: xm
-      } = mm;
+        ccu: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, nm.A)();
-      return (0, gm.jsxs)("div", {
-        className: Xm()("StudioLiveCcu", {
-          StudioLiveCcuUnknown: null === xm
+        t: aU
+      } = (0, dU.J)();
+      return (0, HU.jsxs)("div", {
+        className: cU()("StudioLiveCcu", {
+          StudioLiveCcuUnknown: null === pU
         }),
-        children: [(0, gm.jsx)("span", {
+        children: [(0, HU.jsx)("span", {
           className: "StudioLiveCcuDot"
-        }), Qm("studio:liveCcu", {
-          players: null === xm ? "-" : (0, Om.E)(xm)
+        }), aU("studio:liveCcu", {
+          players: null === pU ? "-" : (0, XU.H)(pU)
         })]
       })
     }
   },
-  10141: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      f: () => Om,
-      g: () => Xm
+  10333: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU,
+      e: () => XU,
+      h: () => cU
     });
-    var am = Qm(54);
+    var EU = aU(76);
 
-    function Xm(mm, xm, Qm, Xm) {
+    function cU(UU, pU, aU, cU) {
       let {
-        keepOnReload: Om,
-        keepOnFailedReload: nm = !1
+        keepOnReload: XU,
+        keepOnFailedReload: dU = !1
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [gm, Ym] = (0, am.useState)({
+      const [HU, sU] = (0, EU.useState)({
         status: "loading"
       });
-      (0, am.useEffect)((() => {
-        if (!Qm) return;
-        let xm = !1;
-        return Ym((mm => "loaded" === mm.status && !0 === (null === Om || void 0 === Om ? void 0 : Om(mm.data)) ? mm : {
+      (0, EU.useEffect)((() => {
+        if (!aU) return;
+        let pU = !1;
+        return sU((UU => "loaded" === UU.status && !0 === (null === XU || void 0 === XU ? void 0 : XU(UU.data)) ? UU : {
           status: "loading"
-        })), mm().then((mm => {
-          xm || Ym({
+        })), UU().then((UU => {
+          pU || sU({
             status: "loaded",
-            data: mm
+            data: UU
           })
-        })).catch((mm => {
-          console.error(Xm, mm), xm || Ym((mm => nm && "loaded" === mm.status ? mm : {
+        })).catch((UU => {
+          console.error(cU, UU), pU || sU((UU => dU && "loaded" === UU.status ? UU : {
             status: "error"
           }))
         })), () => {
-          xm = !0
+          pU = !0
         }
-      }), [Qm, ...xm]);
-      return [gm, (0, am.useCallback)((mm => {
-        Ym((xm => "loaded" === xm.status ? {
+      }), [aU, ...pU]);
+      return [HU, (0, EU.useCallback)((UU => {
+        sU((pU => "loaded" === pU.status ? {
           status: "loaded",
-          data: mm(xm.data)
-        } : xm))
+          data: UU(pU.data)
+        } : pU))
       }), [])]
     }
 
-    function Om(mm, xm, Qm, am) {
-      return Xm(mm, xm, Qm, am)[0]
+    function XU(UU, pU, aU, EU) {
+      return cU(UU, pU, aU, EU)[0]
     }
 
-    function nm() {
-      for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-      return xm.some((mm => "error" === mm.status)) ? "error" : xm.some((mm => "loading" === mm.status)) ? "loading" : "ready"
+    function dU() {
+      for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+      return pU.some((UU => "error" === UU.status)) ? "error" : pU.some((UU => "loading" === UU.status)) ? "loading" : "ready"
     }
   },
-  8612: (mm, xm, Qm) => {
-    function am(mm) {
+  8745: (UU, pU, aU) => {
+    function EU(UU) {
       return {
-        notAfter: mm
+        notAfter: UU
       }
     }
-    Qm.d(xm, {
-      b: () => Ym,
-      e: () => cm,
-      g: () => gm,
-      k: () => am,
-      n: () => Xm,
-      r: () => Om,
-      t: () => nm,
-      v: () => Km,
-      x: () => ym
+    aU.d(pU, {
+      c: () => sU,
+      e: () => DU,
+      i: () => HU,
+      l: () => EU,
+      n: () => cU,
+      r: () => XU,
+      v: () => dU,
+      x: () => vU,
+      z: () => AU
     });
-    const Xm = am("\\w$."),
-      Om = am("\\w.,");
+    const cU = EU("\\w$."),
+      XU = EU("\\w.,");
 
-    function nm(mm) {
-      return xm => Ym(xm, mm)
+    function dU(UU) {
+      return pU => sU(pU, UU)
     }
 
-    function gm(mm) {
-      return xm => !mm.test(xm.input.slice(0, xm.index))
+    function HU(UU) {
+      return pU => !UU.test(pU.input.slice(0, pU.index))
     }
 
-    function Ym(mm, xm) {
-      return mm.index > 0 && new RegExp(`[${xm}]`).test(mm.input[mm.index - 1])
+    function sU(UU, pU) {
+      return UU.index > 0 && new RegExp(`[${pU}]`).test(UU.input[UU.index - 1])
     }
 
-    function cm(mm, xm, Qm) {
-      return function(mm) {
-        return void 0 !== mm && "function" !== typeof mm
-      }(Qm) ? function(mm, xm, Qm) {
-        const am = xm.flags.replace(/[gy]/g, ""),
-          Xm = new RegExp(`[^${Qm}](?:${xm.source})`, `${am}g`),
-          Om = [],
-          nm = Qm => {
-            const am = Qm.index + Qm[0].length;
-            return ("" === Qm[0] ? em(mm, xm, am) : am) - 1
-          },
-          gm = new RegExp(`(?:${xm.source})`, `${am}y`).exec(mm);
-        if (gm) {
-          if (Om.push(gm), !xm.global) return Om;
-          Xm.lastIndex = nm(gm)
-        }
-        for (let Ym = Xm.exec(mm); Ym; Ym = Xm.exec(mm)) {
-          const Qm = em(mm, xm, Ym.index) - Ym.index;
-          if (Ym[0] = Ym[0].slice(Qm), Ym.index += Qm, Om.push(Ym), !xm.global) break;
-          Xm.lastIndex = nm(Ym)
-        }
-        return Om
-      }(mm, xm, Qm.notAfter) : function(mm, xm, Qm) {
-        const am = new RegExp(xm.source, `${xm.flags.replace(/[gy]/g,"")}g`),
-          Xm = [];
-        for (let Om = am.exec(mm); Om; Om = am.exec(mm))
-          if (!Qm || Qm(Om)) {
-            if (Xm.push(Om), !xm.global) break;
-            "" === Om[0] && (am.lastIndex = em(mm, xm, am.lastIndex))
-          } else am.lastIndex = em(mm, xm, Om.index);
-        return Xm
-      }(mm, xm, Qm)
+    function hU(UU) {
+      return void 0 !== UU && "function" !== typeof UU
     }
 
-    function Km(mm, xm, Qm, am) {
-      let Xm = "",
-        Om = 0;
-      for (const nm of cm(mm, xm, Qm)) Xm += mm.slice(Om, nm.index) + am(nm), Om = nm.index + nm[0].length;
-      return Xm + mm.slice(Om)
+    function DU(UU, pU, aU) {
+      return hU(aU) ? KU(UU, pU, aU.notAfter) : MU(UU, pU, aU)
     }
 
-    function ym(mm, xm, Qm) {
-      const am = [];
-      let Xm = 0;
-      for (const Om of cm(mm, xm, Qm)) am.push(mm.slice(Xm, Om.index)), Xm = Om.index + Om[0].length;
-      return [...am, mm.slice(Xm)]
+    function vU(UU, pU, aU, EU) {
+      let cU = "",
+        XU = 0;
+      for (const dU of DU(UU, pU, aU)) cU += UU.slice(XU, dU.index) + EU(dU), XU = dU.index + dU[0].length;
+      return cU + UU.slice(XU)
     }
 
-    function em(mm, xm, Qm) {
-      var am;
-      return Qm + (xm.unicode && (null !== (am = mm.codePointAt(Qm)) && void 0 !== am ? am : 0) > 65535 ? 2 : 1)
+    function AU(UU, pU, aU) {
+      const EU = [];
+      let cU = 0;
+      for (const XU of DU(UU, pU, aU)) EU.push(UU.slice(cU, XU.index)), cU = XU.index + XU[0].length;
+      return [...EU, UU.slice(cU)]
+    }
+
+    function nU(UU, pU, aU) {
+      var EU;
+      return aU + (pU.unicode && (null !== (EU = UU.codePointAt(aU)) && void 0 !== EU ? EU : 0) > 65535 ? 2 : 1)
+    }
+
+    function MU(UU, pU, aU) {
+      const EU = new RegExp(pU.source, `${pU.flags.replace(/[gy]/g,"")}g`),
+        cU = [];
+      for (let XU = EU.exec(UU); XU; XU = EU.exec(UU))
+        if (!aU || aU(XU)) {
+          if (cU.push(XU), !pU.global) break;
+          "" === XU[0] && (EU.lastIndex = nU(UU, pU, EU.lastIndex))
+        } else EU.lastIndex = nU(UU, pU, XU.index);
+      return cU
+    }
+
+    function KU(UU, pU, aU) {
+      const EU = pU.flags.replace(/[gy]/g, ""),
+        cU = new RegExp(`[^${aU}](?:${pU.source})`, `${EU}g`),
+        XU = [],
+        dU = aU => {
+          const EU = aU.index + aU[0].length;
+          return ("" === aU[0] ? nU(UU, pU, EU) : EU) - 1
+        },
+        HU = new RegExp(`(?:${pU.source})`, `${EU}y`).exec(UU);
+      if (HU) {
+        if (XU.push(HU), !pU.global) return XU;
+        cU.lastIndex = dU(HU)
+      }
+      for (let sU = cU.exec(UU); sU; sU = cU.exec(UU)) {
+        const aU = nU(UU, pU, sU.index) - sU.index;
+        if (sU[0] = sU[0].slice(aU), sU.index += aU, XU.push(sU), !pU.global) break;
+        cU.lastIndex = dU(sU)
+      }
+      return XU
     }
   },
-  10231: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => gm,
-      i: () => Om,
-      k: () => Xm
+  10408: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => dU,
+      i: () => HU,
+      m: () => XU,
+      p: () => cU
     });
-    var am = Qm(10159);
+    var EU = aU(10341);
 
-    function Xm(mm) {
-      return mm.split(" / ").pop()
+    function cU(UU) {
+      return UU.split(" / ").pop()
     }
 
-    function Om(mm, xm) {
-      return /^-?\d+$/.test(xm) ? `${mm} ${xm}` : xm
+    function XU(UU, pU) {
+      return /^-?\d+$/.test(pU) ? `${UU} ${pU}` : pU
     }
 
-    function nm(mm, xm) {
-      for (const [Qm, Xm] of Object.entries(mm))
-        if (Qm !== am.c)
-          for (const [mm, am] of Object.entries(Xm)) xm(Qm, mm, am)
+    function dU(UU, pU) {
+      for (const [aU, cU] of Object.entries(UU))
+        if (aU !== EU.b)
+          for (const [UU, EU] of Object.entries(cU)) pU(aU, UU, EU)
     }
 
-    function gm(mm, xm) {
-      nm(mm, ((mm, Qm, am) => {
-        for (const [Xm, Om] of Object.entries(am)) xm(mm, Qm, Xm, Om)
+    function HU(UU, pU) {
+      dU(UU, ((UU, aU, EU) => {
+        for (const [cU, XU] of Object.entries(EU)) pU(UU, aU, cU, XU)
       }))
     }
   },
-  10237: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Km,
-      c: () => cm,
-      g: () => Ym,
-      h: () => gm,
-      l: () => ym
+  10412: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => DU,
+      f: () => hU,
+      j: () => sU,
+      k: () => HU,
+      n: () => vU
     });
-    var am = Qm(10163),
-      Xm = Qm(10231);
-    const Om = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      nm = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var EU = aU(10346),
+      cU = aU(10408);
+    const XU = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      dU = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function gm(mm) {
-      return (0, am.F)(mm).some((mm => Om.test(mm)))
+    function HU(UU) {
+      return (0, EU.D)(UU).some((UU => XU.test(UU)))
     }
 
-    function Ym(mm, xm, Qm) {
-      const am = new Map(mm.map((mm => [mm.name, mm]))),
-        Om = am.get((0, Xm.k)(xm)),
-        nm = am.get((0, Xm.k)(Qm)),
-        Ym = new Map,
-        cm = mm.filter((mm => {
-          const xm = Ym.get(mm.type),
-            Qm = null !== xm && void 0 !== xm ? xm : gm(mm.type);
-          return Ym.set(mm.type, Qm), Qm
-        })).sort(((mm, xm) => {
-          var Qm, am;
-          return (null !== (Qm = xm.players) && void 0 !== Qm ? Qm : -1) - (null !== (am = mm.players) && void 0 !== am ? am : -1) || mm.timeMs - xm.timeMs || mm.name.localeCompare(xm.name)
+    function sU(UU, pU, aU) {
+      const EU = new Map(UU.map((UU => [UU.name, UU]))),
+        XU = EU.get((0, cU.p)(pU)),
+        dU = EU.get((0, cU.p)(aU)),
+        sU = new Map,
+        hU = UU.filter((UU => {
+          const pU = sU.get(UU.type),
+            aU = null !== pU && void 0 !== pU ? pU : HU(UU.type);
+          return sU.set(UU.type, aU), aU
+        })).sort(((UU, pU) => {
+          var aU, EU;
+          return (null !== (aU = pU.players) && void 0 !== aU ? aU : -1) - (null !== (EU = UU.players) && void 0 !== EU ? EU : -1) || UU.timeMs - pU.timeMs || UU.name.localeCompare(pU.name)
         }));
-      if (void 0 === Om || void 0 === nm || Om.timeMs > nm.timeMs) return {
+      if (void 0 === XU || void 0 === dU || XU.timeMs > dU.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const Km = mm => {
-          var xm;
-          return (null !== (xm = mm.categories) && void 0 !== xm ? xm : [{
-            ...mm,
+      const DU = UU => {
+          var pU, aU;
+          const EU = null === (pU = XU.categories) || void 0 === pU ? void 0 : pU.find((pU => {
+              let {
+                name: aU
+              } = pU;
+              return aU === UU
+            })),
+            cU = null === (aU = dU.categories) || void 0 === aU ? void 0 : aU.find((pU => {
+              let {
+                name: aU
+              } = pU;
+              return aU === UU
+            }));
+          return void 0 !== EU && void 0 !== cU && EU.timeMs <= cU.timeMs ? [EU.timeMs, cU.timeMs] : [XU.timeMs, dU.timeMs]
+        },
+        vU = UU => {
+          var pU;
+          return (null !== (pU = UU.categories) && void 0 !== pU ? pU : [{
+            ...UU,
             name: null
-          }]).some((mm => {
+          }]).some((UU => {
             let {
-              name: xm,
-              timeMs: Qm
-            } = mm;
-            const [am, Xm] = (mm => {
-              var xm, Qm;
-              const am = null === (xm = Om.categories) || void 0 === xm ? void 0 : xm.find((xm => {
-                  let {
-                    name: Qm
-                  } = xm;
-                  return Qm === mm
-                })),
-                Xm = null === (Qm = nm.categories) || void 0 === Qm ? void 0 : Qm.find((xm => {
-                  let {
-                    name: Qm
-                  } = xm;
-                  return Qm === mm
-                }));
-              return void 0 !== am && void 0 !== Xm && am.timeMs <= Xm.timeMs ? [am.timeMs, Xm.timeMs] : [Om.timeMs, nm.timeMs]
-            })(xm);
-            return Qm >= am && Qm <= Xm
+              name: pU,
+              timeMs: aU
+            } = UU;
+            const [EU, cU] = DU(pU);
+            return aU >= EU && aU <= cU
           }))
         },
-        ym = cm.filter((mm => !Km(mm)));
+        AU = hU.filter((UU => !vU(UU)));
       return {
         window: {
-          from: Om,
-          to: nm
+          from: XU,
+          to: dU
         },
-        atStep: cm.filter(Km),
-        elsewhere: ym
+        atStep: hU.filter(vU),
+        elsewhere: AU
       }
     }
 
-    function cm(mm) {
-      var xm, Qm;
-      const [am] = mm.atStep, [Xm] = mm.elsewhere;
-      return void 0 === am ? null : void 0 === Xm || (null !== (xm = am.players) && void 0 !== xm ? xm : -1) >= (null !== (Qm = Xm.players) && void 0 !== Qm ? Qm : -1) ? am : null
+    function hU(UU) {
+      var pU, aU;
+      const [EU] = UU.atStep, [cU] = UU.elsewhere;
+      return void 0 === EU ? null : void 0 === cU || (null !== (pU = EU.players) && void 0 !== pU ? pU : -1) >= (null !== (aU = cU.players) && void 0 !== aU ? aU : -1) ? EU : null
     }
 
-    function Km(mm) {
-      const xm = mm => {
-          const xm = mm.name.length > mm.type.length ? (0, am.F)(mm.name.slice(mm.type.length)).slice(0, 1) : [];
-          return (xm.length > 0 ? xm : (0, am.F)(mm.type)).filter((mm => !Om.test(mm) && !nm.test(mm) && !/^\d+$/.test(mm))).map(ym)
+    function DU(UU) {
+      const pU = UU => {
+          const pU = UU.name.length > UU.type.length ? (0, EU.D)(UU.name.slice(UU.type.length)).slice(0, 1) : [];
+          return (pU.length > 0 ? pU : (0, EU.D)(UU.type)).filter((UU => !XU.test(UU) && !dU.test(UU) && !/^\d+$/.test(UU))).map(vU)
         },
-        Qm = new Set(mm.atStep.flatMap(xm));
-      return new Set(mm.elsewhere.flatMap(xm).filter((mm => !Qm.has(mm))))
+        aU = new Set(UU.atStep.flatMap(pU));
+      return new Set(UU.elsewhere.flatMap(pU).filter((UU => !aU.has(UU))))
     }
 
-    function ym(mm) {
-      return mm.length > 3 && mm.endsWith("s") && !mm.endsWith("ss") ? mm.slice(0, -1) : mm
+    function vU(UU) {
+      return UU.length > 3 && UU.endsWith("s") && !UU.endsWith("ss") ? UU.slice(0, -1) : UU
     }
   },
-  10159: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      g: () => Om,
-      j: () => nm,
-      n: () => Xm,
-      q: () => gm,
-      t: () => Km,
-      x: () => Ym
+  10341: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => EU,
+      e: () => XU,
+      g: () => dU,
+      i: () => cU,
+      k: () => HU,
+      m: () => DU,
+      n: () => sU
     });
-    const am = "All Game Categories",
-      Xm = 120,
-      Om = 200,
-      nm = 500;
+    const EU = "All Game Categories",
+      cU = 120,
+      XU = 200,
+      dU = 500;
 
-    function gm(mm) {
-      return JSON.stringify([mm.game_category_id, mm.event_type, mm.event_value])
+    function HU(UU) {
+      return JSON.stringify([UU.game_category_id, UU.event_type, UU.event_value])
     }
 
-    function Ym(mm, xm) {
-      const Qm = new Map,
-        am = new Map;
-      mm.forEach((mm => {
-        Qm.set(mm, 0), am.set(mm, [])
-      })), xm.forEach((mm => {
-        var xm, Xm;
-        Qm.set(mm.toKey, (null !== (xm = Qm.get(mm.toKey)) && void 0 !== xm ? xm : 0) + 1), null === (Xm = am.get(mm.fromKey)) || void 0 === Xm || Xm.push(mm.toKey)
+    function sU(UU, pU) {
+      const aU = new Map,
+        EU = new Map;
+      UU.forEach((UU => {
+        aU.set(UU, 0), EU.set(UU, [])
+      })), pU.forEach((UU => {
+        var pU, cU;
+        aU.set(UU.toKey, (null !== (pU = aU.get(UU.toKey)) && void 0 !== pU ? pU : 0) + 1), null === (cU = EU.get(UU.fromKey)) || void 0 === cU || cU.push(UU.toKey)
       }));
-      const Xm = mm.filter((mm => 0 === Qm.get(mm))),
-        Om = [];
-      for (let gm = 0; gm < Xm.length; gm++) {
-        var nm;
-        const mm = Xm[gm];
-        Om.push(mm), null === (nm = am.get(mm)) || void 0 === nm || nm.forEach((mm => {
-          const xm = Qm.get(mm) - 1;
-          Qm.set(mm, xm), 0 === xm && Xm.push(mm)
+      const cU = UU.filter((UU => 0 === aU.get(UU))),
+        XU = [];
+      for (let HU = 0; HU < cU.length; HU++) {
+        var dU;
+        const UU = cU[HU];
+        XU.push(UU), null === (dU = EU.get(UU)) || void 0 === dU || dU.forEach((UU => {
+          const pU = aU.get(UU) - 1;
+          aU.set(UU, pU), 0 === pU && cU.push(UU)
         }))
       }
-      return Om.length === Qm.size ? Om : null
+      return XU.length === aU.size ? XU : null
     }
 
-    function cm(mm) {
-      let xm = 3735928559,
-        Qm = 1103547991;
-      for (let am = 0; am < mm.length; am++) {
-        const Xm = mm.charCodeAt(am);
-        xm = Math.imul(xm ^ Xm, 2654435761), Qm = Math.imul(Qm ^ Xm, 1597334677)
+    function hU(UU) {
+      let pU = 3735928559,
+        aU = 1103547991;
+      for (let EU = 0; EU < UU.length; EU++) {
+        const cU = UU.charCodeAt(EU);
+        pU = Math.imul(pU ^ cU, 2654435761), aU = Math.imul(aU ^ cU, 1597334677)
       }
-      return xm = Math.imul(xm ^ xm >>> 16, 2246822507) ^ Math.imul(Qm ^ Qm >>> 13, 3266489909), Qm = Math.imul(Qm ^ Qm >>> 16, 2246822507) ^ Math.imul(xm ^ xm >>> 13, 3266489909), (4294967296 * (2097151 & Qm) + (xm >>> 0)).toString(36)
+      return pU = Math.imul(pU ^ pU >>> 16, 2246822507) ^ Math.imul(aU ^ aU >>> 13, 3266489909), aU = Math.imul(aU ^ aU >>> 16, 2246822507) ^ Math.imul(pU ^ pU >>> 13, 3266489909), (4294967296 * (2097151 & aU) + (pU >>> 0)).toString(36)
     }
 
-    function Km(mm, xm) {
-      const Qm = new Map;
-      mm.forEach((mm => {
-        Qm.set(mm, [])
-      })), xm.forEach((mm => {
-        var xm;
-        null === (xm = Qm.get(mm.toKey)) || void 0 === xm || xm.push(mm.fromKey)
+    function DU(UU, pU) {
+      const aU = new Map;
+      UU.forEach((UU => {
+        aU.set(UU, [])
+      })), pU.forEach((UU => {
+        var pU;
+        null === (pU = aU.get(UU.toKey)) || void 0 === pU || pU.push(UU.fromKey)
       }));
-      const am = new Map;
-      for (const nm of null !== (Xm = Ym(mm, xm)) && void 0 !== Xm ? Xm : []) {
-        var Xm, Om;
-        const mm = (null !== (Om = Qm.get(nm)) && void 0 !== Om ? Om : []).map((mm => am.get(mm))).sort();
-        am.set(nm, cm(JSON.stringify([nm, mm])))
+      const EU = new Map;
+      for (const dU of null !== (cU = sU(UU, pU)) && void 0 !== cU ? cU : []) {
+        var cU, XU;
+        const UU = (null !== (XU = aU.get(dU)) && void 0 !== XU ? XU : []).map((UU => EU.get(UU))).sort();
+        EU.set(dU, hU(JSON.stringify([dU, UU])))
       }
-      return am
+      return EU
     }
   },
-  10323: () => {},
-  8625: () => {}
+  10490: () => {},
+  8759: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

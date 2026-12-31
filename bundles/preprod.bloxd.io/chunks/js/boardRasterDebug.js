@@ -1,25 +1,25 @@
 export const id = 8;
 export const ids = [8];
 export const modules = {
-  8415: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => Ym,
-      i: () => em,
-      m: () => nm,
-      n: () => Fm,
-      q: () => bm
+  8565: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU,
+      e: () => sU,
+      h: () => nU,
+      k: () => dU,
+      n: () => MU,
+      q: () => KU
     });
-    var am = Qm(1747),
-      Xm = Qm(8420);
-    const Om = "skyblock_hub";
+    var EU = aU(1846),
+      cU = aU(8573);
+    const XU = "skyblock_hub";
 
-    function nm() {
-      var mm;
-      const xm = (0, am.e)();
-      return xm.gameNameWithVariation !== Om || null === xm.websocketUrl ? null : `${xm.websocketUrl} ${null!==(mm=xm.lobbyName)&&void 0!==mm?mm:""}`
+    function dU() {
+      var UU;
+      const pU = (0, EU.b)();
+      return pU.gameNameWithVariation !== XU || null === pU.websocketUrl ? null : `${pU.websocketUrl} ${null!==(UU=pU.lobbyName)&&void 0!==UU?UU:""}`
     }
-    const gm = new Map([
+    const HU = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,34 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Ym = "other",
-      cm = new Map;
-    let Km = null,
-      ym = new Map;
+      sU = "other",
+      hU = new Map;
+    let DU = null,
+      vU = new Map;
 
-    function em() {
-      cm.clear(), Km = null
+    function AU(UU) {
+      var pU;
+      const aU = null === (pU = (0, cU.l)(UU, null)) || void 0 === pU ? void 0 : pU.leaderboard;
+      return "string" === typeof aU ? aU : ""
     }
 
-    function Fm(mm, xm, Qm, am) {
-      var Om, em;
-      const Fm = nm();
-      if (null === Fm) return;
-      Fm !== Km && (cm.clear(), Km = Fm);
-      const bm = (0, Xm.l)(mm, {}),
-        Vm = "string" === typeof bm.opts ? bm.opts : null,
-        Dm = "string" === typeof bm.top ? bm.top : null,
-        um = JSON.stringify(null !== (Om = bm.around) && void 0 !== Om ? Om : null),
-        Pm = function(mm) {
-          var xm;
-          const Qm = null === (xm = (0, Xm.l)(mm, null)) || void 0 === xm ? void 0 : xm.leaderboard;
-          return "string" === typeof Qm ? Qm : ""
-        }(Vm),
-        tm = null !== (em = gm.get(Pm)) && void 0 !== em ? em : Ym;
-      let Jm = ym.get(tm);
-      void 0 === Jm && (Jm = {
+    function nU() {
+      hU.clear(), DU = null
+    }
+
+    function MU(UU, pU, aU, EU) {
+      var XU, nU;
+      const MU = dU();
+      if (null === MU) return;
+      MU !== DU && (hU.clear(), DU = MU);
+      const KU = (0, cU.l)(UU, {}),
+        VU = "string" === typeof KU.opts ? KU.opts : null,
+        bU = "string" === typeof KU.top ? KU.top : null,
+        CU = JSON.stringify(null !== (XU = KU.around) && void 0 !== XU ? XU : null),
+        rU = AU(VU),
+        TU = null !== (nU = HU.get(rU)) && void 0 !== nU ? nU : sU;
+      let fU = vU.get(TU);
+      void 0 === fU && (fU = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +63,262 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, ym.set(tm, Jm)), Jm.rasters++, Jm.pixels += xm * Qm, Jm.ms += am;
-      const Am = cm.get(Pm);
-      void 0 === Am ? Jm.first++ : Am.text === mm ? Jm.same++ : Am.top !== Dm ? Jm.top++ : Am.around !== um ? Jm.around++ : Jm.opts++, cm.set(Pm, {
-        text: mm,
-        top: Dm,
-        around: um
+      }, vU.set(TU, fU)), fU.rasters++, fU.pixels += pU * aU, fU.ms += EU;
+      const WU = hU.get(rU);
+      void 0 === WU ? fU.first++ : WU.text === UU ? fU.same++ : WU.top !== bU ? fU.top++ : WU.around !== CU ? fU.around++ : fU.opts++, hU.set(rU, {
+        text: UU,
+        top: bU,
+        around: CU
       })
     }
 
-    function bm() {
-      const mm = ym;
-      return ym = new Map, mm
+    function KU() {
+      const UU = vU;
+      return vU = new Map, UU
     }
   },
-  8409: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      startBoardRasterDebug: () => Vm
+  8557: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      startBoardRasterDebug: () => VU
     });
-    var am = Qm(8415);
-    const Xm = 6e4,
-      Om = 5,
-      nm = [...am.d.values(), am.f];
-    var gm = Qm(2338);
-    const Ym = 1e3,
-      cm = [];
-    let Km = 0,
-      ym = 0,
-      em = 0,
-      Fm = 0,
-      bm = !1;
+    var EU = aU(8565);
+    const cU = 6e4,
+      XU = 5,
+      dU = [...EU.d.values(), EU.e];
 
-    function Vm() {
-      (0, gm.q)() && (0, gm.x)((() => {
-        um(), Pm()
-      })), Fm = Date.now(), document.addEventListener("visibilitychange", (() => {
-        bm ||= document.hidden
-      })), setInterval(Dm, Ym)
+    function HU(UU) {
+      let {
+        minute: pU,
+        hubMs: aU,
+        hiddenMs: EU,
+        counts: cU
+      } = UU;
+      const XU = [`boards v1 min=${pU} hubS=${Math.round(aU/1e3)} hidS=${Math.round(EU/1e3)}`];
+      for (const HU of dU) {
+        const UU = cU.get(HU);
+        if (void 0 === UU || 0 === UU.rasters) continue;
+        const pU = (UU.pixels / 1e6).toFixed(1);
+        XU.push(`${HU}=${UU.rasters}/${UU.first}/${UU.same}/${UU.top}/${UU.around}/${UU.opts}/${pU}/${Math.round(UU.ms)}`)
+      }
+      return 1 === XU.length && XU.push("none"), XU.join(" ")
+    }
+    var sU = aU(2387);
+    const hU = 1e3,
+      DU = [];
+    let vU = 0,
+      AU = 0,
+      nU = 0,
+      MU = 0,
+      KU = !1;
+
+    function VU() {
+      (0, sU.o)() && (0, sU.t)((() => {
+        CU(), rU()
+      })), MU = Date.now(), document.addEventListener("visibilitychange", (() => {
+        KU ||= document.hidden
+      })), setInterval(bU, hU)
     }
 
-    function Dm() {
-      const mm = Date.now(),
-        xm = Math.max(0, mm - Fm);
-      Fm = mm;
-      const Qm = bm || document.hidden;
-      if (bm = document.hidden, null === (0, am.m)()) return um(), void(0, am.i)();
-      ym += xm, Qm && (em += xm), ym >= Xm && um()
+    function bU() {
+      const UU = Date.now(),
+        pU = Math.max(0, UU - MU);
+      MU = UU;
+      const aU = KU || document.hidden;
+      if (KU = document.hidden, null === (0, EU.k)()) return CU(), void(0, EU.h)();
+      AU += pU, aU && (nU += pU), AU >= cU && CU()
     }
 
-    function um() {
-      const mm = (0, am.q)();
-      if (0 === mm.size && (0 === ym || em >= ym)) return ym = 0, void(em = 0);
-      const xm = function(mm) {
-        let {
-          minute: xm,
-          hubMs: Qm,
-          hiddenMs: am,
-          counts: Xm
-        } = mm;
-        const Om = [`boards v1 min=${xm} hubS=${Math.round(Qm/1e3)} hidS=${Math.round(am/1e3)}`];
-        for (const gm of nm) {
-          const mm = Xm.get(gm);
-          if (void 0 === mm || 0 === mm.rasters) continue;
-          const xm = (mm.pixels / 1e6).toFixed(1);
-          Om.push(`${gm}=${mm.rasters}/${mm.first}/${mm.same}/${mm.top}/${mm.around}/${mm.opts}/${xm}/${Math.round(mm.ms)}`)
-        }
-        return 1 === Om.length && Om.push("none"), Om.join(" ")
-      }({
-        minute: Km,
-        hubMs: ym,
-        hiddenMs: em,
-        counts: mm
+    function CU() {
+      const UU = (0, EU.q)();
+      if (0 === UU.size && (0 === AU || nU >= AU)) return AU = 0, void(nU = 0);
+      const pU = HU({
+        minute: vU,
+        hubMs: AU,
+        hiddenMs: nU,
+        counts: UU
       });
-      Km++, ym = 0, em = 0, (0, gm.q)() ? (cm.push(xm), cm.length >= Om && Pm()) : (0, gm.j)("boards", xm)
+      vU++, AU = 0, nU = 0, (0, sU.o)() ? (DU.push(pU), DU.length >= XU && rU()) : (0, sU.h)("boards", pU)
     }
 
-    function Pm() {
-      for (const mm of cm.splice(0))(0, gm.j)("boards", mm)
+    function rU() {
+      for (const UU of DU.splice(0))(0, sU.h)("boards", UU)
     }
   },
-  8420: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      g: () => bm,
-      k: () => em,
-      l: () => Km,
-      n: () => ym
+  8573: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => KU,
+      g: () => MU,
+      h: () => AU,
+      l: () => DU,
+      m: () => vU
     });
-    var am = Qm(4797),
-      Xm = Qm(135);
-    const Om = 1024,
-      nm = 1536,
-      gm = 2 * am.i + 1,
-      Ym = new Intl.NumberFormat("en", {
+    var EU = aU(4816),
+      cU = aU(153);
+    const XU = 1024,
+      dU = 1536,
+      HU = 2 * EU.j + 1,
+      sU = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      cm = 1.5;
+      hU = 1.5;
 
-    function Km(mm, xm, Qm) {
-      if ("string" !== typeof mm) return xm;
+    function DU(UU, pU, aU) {
+      if ("string" !== typeof UU) return pU;
       try {
-        const Qm = JSON.parse(mm);
-        return Qm && "object" === typeof Qm ? Qm : xm
-      } catch (am) {
-        return void 0 !== Qm && console.error(`Couldn't parse ${Qm}`, am), xm
+        const aU = JSON.parse(UU);
+        return aU && "object" === typeof aU ? aU : pU
+      } catch (EU) {
+        return void 0 !== aU && console.error(`Couldn't parse ${aU}`, EU), pU
       }
     }
 
-    function ym(mm) {
-      return Km(mm, null, "a leaderboard's rows")
+    function vU(UU) {
+      return DU(UU, null, "a leaderboard's rows")
     }
 
-    function em(mm, xm) {
-      var Qm, am;
-      return null !== xm && void 0 !== xm ? xm : {
-        status: null !== (Qm = mm.status) && void 0 !== Qm ? Qm : "loading",
-        entries: null !== (am = mm.entries) && void 0 !== am ? am : []
+    function AU(UU, pU) {
+      var aU, EU;
+      return null !== pU && void 0 !== pU ? pU : {
+        status: null !== (aU = UU.status) && void 0 !== aU ? aU : "loading",
+        entries: null !== (EU = UU.entries) && void 0 !== EU ? EU : []
       }
     }
 
-    function Fm(mm, xm) {
-      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? mm : xm
+    function nU(UU, pU) {
+      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? UU : pU
     }
 
-    function bm(mm, xm) {
-      const Qm = Fm(mm.size, 1);
-      let am = Fm(mm.width, Fm(2.5 * Qm, 2.5)),
-        Xm = Fm(mm.height, Fm(3.75 * Qm, 3.75));
-      Number.isFinite(Om * Xm / am) && Number.isFinite(nm * am / Xm) || (am = 2.5, Xm = 3.75);
-      const gm = Xm / am,
-        Ym = Math.max(1, Math.min(Om, xm / gm));
+    function MU(UU, pU) {
+      const aU = nU(UU.size, 1);
+      let EU = nU(UU.width, nU(2.5 * aU, 2.5)),
+        cU = nU(UU.height, nU(3.75 * aU, 3.75));
+      Number.isFinite(XU * cU / EU) && Number.isFinite(dU * EU / cU) || (EU = 2.5, cU = 3.75);
+      const HU = cU / EU,
+        sU = Math.max(1, Math.min(XU, pU / HU));
       return {
-        width: am,
-        height: Xm,
-        layoutWidth: Math.max(Om, nm / gm),
-        layoutHeight: Math.max(nm, Om * gm),
-        pixelWidth: Math.round(Ym),
-        pixelHeight: Math.round(Math.max(1, Math.min(xm, Ym * gm)))
+        width: EU,
+        height: cU,
+        layoutWidth: Math.max(XU, dU / HU),
+        layoutHeight: Math.max(dU, XU * HU),
+        pixelWidth: Math.round(sU),
+        pixelHeight: Math.round(Math.max(1, Math.min(pU, sU * HU)))
       }
     }
 
-    function Vm(mm, xm, Qm, nm, Km, ym) {
-      mm.setTransform(1, 0, 0, 1, 0, 0), mm.fillStyle = Xm.s.defaultNameTagBackground, mm.fillRect(0, 0, xm, Qm), mm.scale(xm / nm.layoutWidth, Qm / nm.layoutHeight), mm.translate((nm.layoutWidth - Om) / 2, 0),
-        function(mm, xm, Qm, Om) {
-          var nm, Km, ym, em;
-          const {
-            top: Fm,
-            around: bm,
-            showPlayerText: Vm,
-            localPlayerDbId: Pm
-          } = Qm, {
-            whiteUiText: tm,
-            grayUiText: Jm,
-            yellowUiText: Am
-          } = Xm.s;
-          mm.textBaseline = "middle";
-          const Zm = function(xm, Qm, am, Xm, Om, nm) {
-              let gm = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              mm.font = `bold ${Xm}px 'Jetbrains Mono', monospace`, mm.fillStyle = Om, mm.textAlign = gm;
-              let Ym = xm.replace(/[\r\n\t]/g, " ");
-              if (mm.measureText(Ym).width > nm) {
-                for (; Ym.length > 0 && mm.measureText(`${Ym}\u2026`).width > nm;) Ym = Ym.slice(0, -1);
-                Ym += "\u2026"
-              }
-              mm.fillText(Ym, Qm, am)
-            },
-            km = xm => {
-              mm.fillStyle = tm, mm.globalAlpha = .15, mm.fillRect(24, xm, 976, 2), mm.globalAlpha = 1
-            },
-            om = null === Pm ? null : (0, Xm.Rb)(Pm),
-            Sm = mm => null !== om && mm.playerHash === om,
-            Tm = Dm(Fm.entries, am.j),
-            rm = "ready" === Fm.status && Tm.length > 0,
-            dm = null === bm ? [] : Dm(bm.entries, gm),
-            sm = Tm.some(Sm),
-            Gm = null === bm ? null : function(mm) {
-              const xm = mm;
-              if (!xm || !Number.isFinite(xm.rank) || !Number.isFinite(xm.tied) || !Number.isFinite(xm.total)) return null;
-              return xm
-            }(bm.standing),
-            fm = dm.find(Sm),
-            hm = Tm.find(Sm),
-            Um = null === Gm || void 0 === fm ? null : {
-              value: fm.value,
-              rank: Gm.rank
-            },
-            Nm = um(Tm, void 0 === hm || hm.value === (null === Um || void 0 === Um ? void 0 : Um.value) ? Um : null),
-            wm = um(dm, Um),
-            Im = (mm, xm) => {
-              const Qm = mm.findIndex(Sm);
-              return Qm >= 0 ? xm[Qm] : null
-            },
-            Em = null !== (nm = null !== (Km = null === Gm || void 0 === Gm ? void 0 : Gm.rank) && void 0 !== Km ? Km : Im(dm, wm)) && void 0 !== nm ? nm : Im(Tm, Nm);
-          mm.font = "bold 34px 'Jetbrains Mono', monospace";
-          const Bm = [...rm ? Nm : [], ...sm ? [] : wm],
-            pm = Math.min(280, Math.max(0, ...Bm.map((xm => mm.measureText(Ym.format(xm)).width)))),
-            lm = pm <= 80,
-            Mm = lm ? 80 : 32 + pm,
-            im = lm ? 148 : Mm + 28,
-            Wm = 660 - im;
-          Zm(`TOP ${am.j}  /  ALL TIME`, 24, 52, 28, Jm, 976), Zm(Vm ? String(null !== (ym = xm.title) && void 0 !== ym ? ym : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, tm, 976), Zm("RANK", 32, 174, 28, Jm, im - 40), Zm("PLAYER", im, 174, 28, Jm, Wm), Zm(Vm ? String(null !== (em = xm.scoreLabel) && void 0 !== em ? em : "Score").slice(0, 24) : "Score", 992, 174, 28, Jm, 304, "right"), km(202);
-          const jm = (Om - 232) / (am.j + cm + gm),
-            qm = 208 + am.j * jm,
-            zm = qm + cm * jm,
-            Lm = (xm, Qm, am, Xm) => {
-              const Om = Sm(xm);
-              mm.fillStyle = Om ? Am : tm, mm.globalAlpha = Om ? .15 : Xm ? .035 : 0, mm.fillRect(24, am - jm / 2 + 1, 976, jm - 2), mm.globalAlpha = 1;
-              const nm = Om ? Am : tm;
-              Zm(Ym.format(Qm), Mm, am, 34, nm, lm ? 80 : pm, lm ? "center" : "right"), Zm(Vm ? String(xm.name).slice(0, 64) : "Player", im, am, 34, nm, Wm);
-              const gm = Ym.format(xm.value);
-              Zm(mm.measureText(gm).width > 304 ? xm.value.toExponential(6) : gm, 992, am, 34, nm, 304, "right")
-            };
-          if (rm)
-            for (const [am, Xm] of Tm.entries()) Lm(Xm, Nm[am], 208 + (am + .5) * jm, am % 2 === 0);
-          else {
-            const mm = "error" === Fm.status,
-              xm = mm ? "Couldn't load leaderboard" : "ready" === Fm.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Qm = mm ? "Trying again shortly" : "ready" === Fm.status ? "Be the first on the board!" : "Fetching the top players",
-              am = (208 + qm) / 2;
-            Zm(xm, 512, am - 28, 40, mm ? Xm.s.redUiText : tm, 960, "center"), Zm(Qm, 512, am + 27, 30, Jm, 960, "center")
-          }
-          const Cm = qm + cm * jm / 2;
-          if (null === Em) km(Cm);
-          else {
-            const xm = null === Gm ? 0 : Gm.tied - 1,
-              Qm = `YOUR RANK #${Ym.format(Em)}${null===Gm?"":` of ${Ym.format(Gm.total)}`}`;
-            mm.font = "bold 36px 'Jetbrains Mono', monospace";
-            const am = Math.max(20, Math.min(36, Math.floor(34560 / mm.measureText(Qm).width)));
-            Zm(Qm, 512, Cm - (xm > 0 ? 15 : 0), am, Am, 960, "center"), xm > 0 && Zm(`Tied with ${Ym.format(xm)} other${1===xm?"":"s"}`, 512, Cm + 24, 24, Jm, 960, "center")
-          }
-          if (null === bm) return;
-          const Rm = zm + gm * jm / 2;
-          if (sm) Zm(`You're in the top ${am.j}!`, 512, Rm, 40, Am, 960, "center");
-          else if (0 === dm.length) Zm("You're not on this board yet", 512, Rm, 34, Jm, 960, "center");
-          else
-            for (const [am, Xm] of dm.entries()) Lm(Xm, wm[am], zm + (am + .5) * jm, am % 2 === 0)
-        }(mm, Km, ym, nm.layoutHeight)
+    function KU(UU, pU, aU, EU, dU, HU) {
+      UU.setTransform(1, 0, 0, 1, 0, 0), UU.fillStyle = cU.y.defaultNameTagBackground, UU.fillRect(0, 0, pU, aU), UU.scale(pU / EU.layoutWidth, aU / EU.layoutHeight), UU.translate((EU.layoutWidth - XU) / 2, 0), rU(UU, dU, HU, EU.layoutHeight)
     }
 
-    function Dm(mm, xm) {
-      return Array.isArray(mm) ? mm.slice(0, xm).filter((mm => mm && Number.isFinite(mm.rank) && Number.isFinite(mm.value))) : []
+    function VU(UU, pU) {
+      return Array.isArray(UU) ? UU.slice(0, pU).filter((UU => UU && Number.isFinite(UU.rank) && Number.isFinite(UU.value))) : []
     }
 
-    function um(mm, xm) {
-      const Qm = [];
-      let am = !1;
-      return mm.forEach(((Xm, Om) => {
-        if (null !== xm && Xm.value === xm.value) return void Qm.push(xm.rank);
-        const nm = Om > 0 && Xm.value === mm[Om - 1].value;
-        nm || (am = 0 === Om && 1 !== Xm.rank), Qm.push(nm && !am ? Qm[Om - 1] : Xm.rank)
-      })), Qm
+    function bU(UU) {
+      const pU = UU;
+      return pU && Number.isFinite(pU.rank) && Number.isFinite(pU.tied) && Number.isFinite(pU.total) ? pU : null
+    }
+
+    function CU(UU, pU) {
+      const aU = [];
+      let EU = !1;
+      return UU.forEach(((cU, XU) => {
+        if (null !== pU && cU.value === pU.value) return void aU.push(pU.rank);
+        const dU = XU > 0 && cU.value === UU[XU - 1].value;
+        dU || (EU = 0 === XU && 1 !== cU.rank), aU.push(dU && !EU ? aU[XU - 1] : cU.rank)
+      })), aU
+    }
+
+    function rU(UU, pU, aU, XU) {
+      var dU, DU, vU, AU;
+      const {
+        top: nU,
+        around: MU,
+        showPlayerText: KU,
+        localPlayerDbId: rU
+      } = aU, {
+        whiteUiText: TU,
+        grayUiText: fU,
+        yellowUiText: WU
+      } = cU.y;
+      UU.textBaseline = "middle";
+      const qU = function(pU, aU, EU, cU, XU, dU) {
+          let HU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+          UU.font = `bold ${cU}px 'Jetbrains Mono', monospace`, UU.fillStyle = XU, UU.textAlign = HU;
+          let sU = pU.replace(/[\r\n\t]/g, " ");
+          if (UU.measureText(sU).width > dU) {
+            for (; sU.length > 0 && UU.measureText(`${sU}\u2026`).width > dU;) sU = sU.slice(0, -1);
+            sU += "\u2026"
+          }
+          UU.fillText(sU, aU, EU)
+        },
+        lU = pU => {
+          UU.fillStyle = TU, UU.globalAlpha = .15, UU.fillRect(24, pU, 976, 2), UU.globalAlpha = 1
+        },
+        RU = null === rU ? null : (0, cU.qc)(rU),
+        FU = UU => null !== RU && UU.playerHash === RU,
+        PU = VU(nU.entries, EU.k),
+        IU = "ready" === nU.status && PU.length > 0,
+        ZU = null === MU ? [] : VU(MU.entries, HU),
+        xU = PU.some(FU),
+        zU = null === MU ? null : bU(MU.standing),
+        BU = ZU.find(FU),
+        uU = PU.find(FU),
+        YU = null === zU || void 0 === BU ? null : {
+          value: BU.value,
+          rank: zU.rank
+        },
+        NU = CU(PU, void 0 === uU || uU.value === (null === YU || void 0 === YU ? void 0 : YU.value) ? YU : null),
+        LU = CU(ZU, YU),
+        GU = (UU, pU) => {
+          const aU = UU.findIndex(FU);
+          return aU >= 0 ? pU[aU] : null
+        },
+        SU = null !== (dU = null !== (DU = null === zU || void 0 === zU ? void 0 : zU.rank) && void 0 !== DU ? DU : GU(ZU, LU)) && void 0 !== dU ? dU : GU(PU, NU);
+      UU.font = "bold 34px 'Jetbrains Mono', monospace";
+      const iU = [...IU ? NU : [], ...xU ? [] : LU],
+        jU = Math.min(280, Math.max(0, ...iU.map((pU => UU.measureText(sU.format(pU)).width)))),
+        eU = jU <= 80,
+        QU = eU ? 80 : 32 + jU,
+        tU = eU ? 148 : QU + 28,
+        JU = 660 - tU;
+      qU(`TOP ${EU.k}  /  ALL TIME`, 24, 52, 28, fU, 976), qU(KU ? String(null !== (vU = pU.title) && void 0 !== vU ? vU : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, TU, 976), qU("RANK", 32, 174, 28, fU, tU - 40), qU("PLAYER", tU, 174, 28, fU, JU), qU(KU ? String(null !== (AU = pU.scoreLabel) && void 0 !== AU ? AU : "Score").slice(0, 24) : "Score", 992, 174, 28, fU, 304, "right"), lU(202);
+      const yU = (XU - 232) / (EU.k + hU + HU),
+        kU = 208 + EU.k * yU,
+        oU = kU + hU * yU,
+        gU = (pU, aU, EU, cU) => {
+          const XU = FU(pU);
+          UU.fillStyle = XU ? WU : TU, UU.globalAlpha = XU ? .15 : cU ? .035 : 0, UU.fillRect(24, EU - yU / 2 + 1, 976, yU - 2), UU.globalAlpha = 1;
+          const dU = XU ? WU : TU;
+          qU(sU.format(aU), QU, EU, 34, dU, eU ? 80 : jU, eU ? "center" : "right"), qU(KU ? String(pU.name).slice(0, 64) : "Player", tU, EU, 34, dU, JU);
+          const HU = sU.format(pU.value);
+          qU(UU.measureText(HU).width > 304 ? pU.value.toExponential(6) : HU, 992, EU, 34, dU, 304, "right")
+        };
+      if (IU)
+        for (const [EU, cU] of PU.entries()) gU(cU, NU[EU], 208 + (EU + .5) * yU, EU % 2 === 0);
+      else {
+        const UU = "error" === nU.status,
+          pU = UU ? "Couldn't load leaderboard" : "ready" === nU.status ? "No scores yet" : "Loading leaderboard\u2026",
+          aU = UU ? "Trying again shortly" : "ready" === nU.status ? "Be the first on the board!" : "Fetching the top players",
+          EU = (208 + kU) / 2;
+        qU(pU, 512, EU - 28, 40, UU ? cU.y.redUiText : TU, 960, "center"), qU(aU, 512, EU + 27, 30, fU, 960, "center")
+      }
+      const mU = kU + hU * yU / 2;
+      if (null === SU) lU(mU);
+      else {
+        const pU = null === zU ? 0 : zU.tied - 1,
+          aU = `YOUR RANK #${sU.format(SU)}${null===zU?"":` of ${sU.format(zU.total)}`}`;
+        UU.font = "bold 36px 'Jetbrains Mono', monospace";
+        const EU = Math.max(20, Math.min(36, Math.floor(34560 / UU.measureText(aU).width)));
+        qU(aU, 512, mU - (pU > 0 ? 15 : 0), EU, WU, 960, "center"), pU > 0 && qU(`Tied with ${sU.format(pU)} other${1===pU?"":"s"}`, 512, mU + 24, 24, fU, 960, "center")
+      }
+      if (null === MU) return;
+      const wU = oU + HU * yU / 2;
+      if (xU) qU(`You're in the top ${EU.k}!`, 512, wU, 40, WU, 960, "center");
+      else if (0 === ZU.length) qU("You're not on this board yet", 512, wU, 34, fU, 960, "center");
+      else
+        for (const [EU, cU] of ZU.entries()) gU(cU, LU[EU], oU + (EU + .5) * yU, EU % 2 === 0)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

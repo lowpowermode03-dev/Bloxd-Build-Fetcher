@@ -1,368 +1,368 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  10876: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => FD,
-      d: () => jD,
-      g: () => bD,
-      j: () => CD,
-      n: () => VD
+  10997: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => KU,
+      e: () => VU,
+      g: () => rU,
+      i: () => MU,
+      j: () => bU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(1522),
-      TD = aD(2820),
-      vD = aD(1911),
-      nD = aD(3769),
-      sD = aD(2729),
-      ID = aD(10880),
-      uD = aD(10887),
-      yD = aD(10894),
-      SD = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1609),
+      dU = aU(2820),
+      HU = aU(1932),
+      sU = aU(3787),
+      hU = aU(2716),
+      DU = aU(11003),
+      vU = aU(11005),
+      AU = aU(11012),
+      nU = aU(1455);
 
-    function CD(DD) {
-      var ED;
+    function MU(UU) {
+      var pU;
       let {
-        report: aD,
-        group: cD
-      } = DD;
-      const mD = null === (ED = aD.teamLabels) || void 0 === ED ? void 0 : ED[cD.team];
-      return (0, SD.jsxs)("span", {
+        report: aU,
+        group: EU
+      } = UU;
+      const cU = null === (pU = aU.teamLabels) || void 0 === pU ? void 0 : pU[EU.team];
+      return (0, nU.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === cD.colour ? void 0 : (0, yD.e)(cD.colour)
+          "--teamColour": null === EU.colour ? void 0 : (0, AU.b)(EU.colour)
         },
-        children: [void 0 !== mD && (0, SD.jsx)(sD.c, {
-          text: mD
-        }), void 0 === mD && cD.team]
+        children: [void 0 !== cU && (0, nU.jsx)(hU.c, {
+          text: cU
+        }), void 0 === cU && EU.team]
       })
     }
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        row: ED
-      } = DD;
+        row: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, kD.H)();
-      return ED.isMvp || ED.isSvp ? (0, SD.jsx)("span", {
-        className: mD()("PostMatchTag", ED.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: aD(ED.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: aU
+      } = (0, XU.J)();
+      return pU.isMvp || pU.isSvp ? (0, nU.jsx)("span", {
+        className: cU()("PostMatchTag", pU.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: aU(pU.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function jD(DD) {
+    function VU(UU) {
       let {
-        row: ED
-      } = DD;
+        row: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, kD.H)();
-      return !0 !== ED.left ? null : (0, SD.jsx)("span", {
+        t: aU
+      } = (0, XU.J)();
+      return !0 !== pU.left ? null : (0, nU.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: aD("postMatch:left")
+        children: aU("postMatch:left")
       })
     }
 
-    function VD(DD) {
+    function bU(UU) {
       let {
-        row: ED
-      } = DD;
+        row: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, kD.H)();
-      return ED.isViewer ? (0, SD.jsx)("span", {
+        t: aU
+      } = (0, XU.J)();
+      return pU.isViewer ? (0, nU.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: aD("postMatch:you")
+        children: aU("postMatch:you")
       }) : null
     }
-    const eD = 6;
+    const CU = 6;
 
-    function bD(DD) {
+    function rU(UU) {
       let {
-        view: ED,
-        lobbyOutfits: aD
-      } = DD;
-      const cD = ED.groups.flatMap((DD => {
-        if (ED.report.teams || DD.rows.length <= eD) return [{
-          key: DD.team,
-          group: DD
+        view: pU,
+        lobbyOutfits: aU
+      } = UU;
+      const EU = pU.groups.flatMap((UU => {
+        if (pU.report.teams || UU.rows.length <= CU) return [{
+          key: UU.team,
+          group: UU
         }];
-        const aD = Math.ceil(DD.rows.length / 2);
+        const aU = Math.ceil(UU.rows.length / 2);
         return [{
-          key: `${DD.team}-1`,
+          key: `${UU.team}-1`,
           group: {
-            ...DD,
-            rows: DD.rows.slice(0, aD)
+            ...UU,
+            rows: UU.rows.slice(0, aU)
           }
         }, {
-          key: `${DD.team}-2`,
+          key: `${UU.team}-2`,
           group: {
-            ...DD,
-            rows: DD.rows.slice(aD)
+            ...UU,
+            rows: UU.rows.slice(aU)
           }
         }]
       }));
-      return (0, SD.jsx)("div", {
-        className: mD()("PostMatchScoreboard", {
-          SingleTable: 1 === cD.length
+      return (0, nU.jsx)("div", {
+        className: cU()("PostMatchScoreboard", {
+          SingleTable: 1 === EU.length
         }),
-        children: cD.map((DD => (0, SD.jsx)(WD, {
-          view: ED,
-          group: DD.group,
-          lobbyOutfits: aD
-        }, DD.key)))
+        children: EU.map((UU => (0, nU.jsx)(TU, {
+          view: pU,
+          group: UU.group,
+          lobbyOutfits: aU
+        }, UU.key)))
       })
     }
 
-    function WD(DD) {
-      var ED;
+    function TU(UU) {
+      var pU;
       let {
-        view: aD,
-        group: cD,
-        lobbyOutfits: sD
-      } = DD;
+        view: aU,
+        group: EU,
+        lobbyOutfits: hU
+      } = UU;
       const {
-        t: yD
-      } = (0, kD.H)(), eD = (0, TD.g)("players", ID.c), bD = sD ? eD : ID.c, {
-        columns: WD
-      } = aD.report, wD = !aD.report.teams;
-      return (0, SD.jsxs)("table", {
-        className: mD()("PostMatchTable", {
-          Won: cD.won
+        t: AU
+      } = (0, XU.J)(), CU = (0, dU.f)("players", DU.b), rU = hU ? CU : DU.b, {
+        columns: TU
+      } = aU.report, fU = !aU.report.teams;
+      return (0, nU.jsxs)("table", {
+        className: cU()("PostMatchTable", {
+          Won: EU.won
         }),
         style: {
-          "--teamColour": null !== (ED = cD.colour) && void 0 !== ED ? ED : void 0
+          "--teamColour": null !== (pU = EU.colour) && void 0 !== pU ? pU : void 0
         },
-        children: [(0, SD.jsx)("thead", {
-          children: (0, SD.jsxs)("tr", {
-            children: [(0, SD.jsxs)("th", {
+        children: [(0, nU.jsx)("thead", {
+          children: (0, nU.jsxs)("tr", {
+            children: [(0, nU.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [wD && yD("postMatch:player"), !wD && (0, SD.jsxs)("span", {
+              children: [fU && AU("postMatch:player"), !fU && (0, nU.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, SD.jsx)(CD, {
-                  report: aD.report,
-                  group: cD
-                }), cD.won && (0, SD.jsx)(vD.e, {
+                children: [(0, nU.jsx)(MU, {
+                  report: aU.report,
+                  group: EU
+                }), EU.won && (0, nU.jsx)(HU.d, {
                   name: "trophy"
                 })]
               })]
-            }), WD.map((DD => (0, SD.jsx)("th", {
-              children: (0, SD.jsx)(uD.c, {
-                column: DD
+            }), TU.map((UU => (0, nU.jsx)("th", {
+              children: (0, nU.jsx)(vU.d, {
+                column: UU
               })
-            }, DD.key)))]
+            }, UU.key)))]
           })
-        }), (0, SD.jsx)("tbody", {
-          children: cD.rows.map((DD => {
-            const ED = (0, ID.s)(DD, bD.byId);
-            return (0, SD.jsxs)("tr", {
-              className: mD()({
-                IsLocal: DD.isLocal,
-                Won: DD.won,
-                Left: !0 === DD.left
+        }), (0, nU.jsx)("tbody", {
+          children: EU.rows.map((UU => {
+            const pU = (0, DU.o)(UU, rU.byId);
+            return (0, nU.jsxs)("tr", {
+              className: cU()({
+                IsLocal: UU.isLocal,
+                Won: UU.won,
+                Left: !0 === UU.left
               }),
-              children: [(0, SD.jsx)("td", {
+              children: [(0, nU.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, SD.jsxs)("div", {
+                children: (0, nU.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [wD && (0, SD.jsx)("span", {
+                  children: [fU && (0, nU.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, ID.r)(DD)
-                  }), (0, SD.jsx)("span", {
+                    children: (0, DU.n)(UU)
+                  }), (0, nU.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: ED && (0, SD.jsx)(nD.e, {
-                      cosmetics: ED
+                    children: pU && (0, nU.jsx)(sU.e, {
+                      cosmetics: pU
                     })
-                  }), (0, SD.jsx)("span", {
+                  }), (0, nU.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: DD.name
-                  }), (0, SD.jsx)(VD, {
-                    row: DD
-                  }), (0, SD.jsx)(FD, {
-                    row: DD
-                  }), (0, SD.jsx)(jD, {
-                    row: DD
+                    children: UU.name
+                  }), (0, nU.jsx)(bU, {
+                    row: UU
+                  }), (0, nU.jsx)(KU, {
+                    row: UU
+                  }), (0, nU.jsx)(VU, {
+                    row: UU
                   })]
                 })
-              }), WD.map((ED => {
-                var aD;
-                return (0, SD.jsx)("td", {
-                  children: null !== (aD = DD.stats[ED.key]) && void 0 !== aD ? aD : 0
-                }, ED.key)
+              }), TU.map((pU => {
+                var aU;
+                return (0, nU.jsx)("td", {
+                  children: null !== (aU = UU.stats[pU.key]) && void 0 !== aU ? aU : 0
+                }, pU.key)
               }))]
-            }, DD.index)
+            }, UU.index)
           }))
         })]
       })
     }
   },
-  10887: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => nD
+  11005: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU
     });
-    var cD = aD(1911),
-      mD = aD(2915),
-      kD = aD(2729),
-      TD = aD(1435);
+    var EU = aU(1932),
+      cU = aU(2926),
+      XU = aU(2716),
+      dU = aU(1455);
 
-    function vD(DD) {
+    function HU(UU) {
       let {
-        column: ED
-      } = DD;
-      const aD = ED.icon;
-      return void 0 === aD ? null : "item" in aD ? (0, TD.jsx)("span", {
+        column: pU
+      } = UU;
+      const aU = pU.icon;
+      return void 0 === aU ? null : "item" in aU ? (0, dU.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, TD.jsx)(mD.e, {
-          itemName: aD.item,
+        children: (0, dU.jsx)(cU.d, {
+          itemName: aU.item,
           amount: 0
         })
-      }) : (0, TD.jsx)(cD.e, {
+      }) : (0, dU.jsx)(EU.d, {
         className: "PostMatchStatIcon",
-        name: aD.icon
+        name: aU.icon
       })
     }
 
-    function nD(DD) {
+    function sU(UU) {
       let {
-        column: ED
-      } = DD;
-      return (0, TD.jsxs)("span", {
+        column: pU
+      } = UU;
+      return (0, dU.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, TD.jsx)(vD, {
-          column: ED
-        }), (0, TD.jsx)("span", {
+        children: [(0, dU.jsx)(HU, {
+          column: pU
+        }), (0, dU.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, TD.jsx)(kD.c, {
-            text: ED.label
+          children: (0, dU.jsx)(XU.c, {
+            text: pU.label
           })
         })]
       })
     }
   },
-  10870: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => jD,
-      e: () => VD
+  10995: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => VU,
+      d: () => bU
     });
-    var cD = aD(10876),
-      mD = aD(70),
-      kD = aD(1399),
-      TD = aD.n(kD),
-      vD = aD(2820),
-      nD = aD(1911),
-      sD = aD(3769),
-      ID = aD(2729),
-      uD = aD(10880),
-      yD = aD(10887),
-      SD = aD(2371),
-      CD = aD(1435);
+    var EU = aU(10997),
+      cU = aU(76),
+      XU = aU(1423),
+      dU = aU.n(XU),
+      HU = aU(2820),
+      sU = aU(1932),
+      hU = aU(3787),
+      DU = aU(2716),
+      vU = aU(11003),
+      AU = aU(11005),
+      nU = aU(2378),
+      MU = aU(1455);
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        view: ED,
-        lobbyOutfits: aD
-      } = DD;
-      const kD = (0, vD.g)("players", uD.c),
-        FD = aD ? kD : uD.c,
-        jD = ED.advanced,
-        [VD, eD] = (0, mD.useState)((() => new Set)),
-        bD = ED.groups.flatMap((DD => DD.rows)),
-        WD = (0, mD.useRef)(null),
+        view: pU,
+        lobbyOutfits: aU
+      } = UU;
+      const XU = (0, HU.f)("players", vU.b),
+        KU = aU ? XU : vU.b,
+        VU = pU.advanced,
+        [bU, CU] = (0, cU.useState)((() => new Set)),
+        rU = pU.groups.flatMap((UU => UU.rows)),
+        TU = (0, cU.useRef)(null),
         {
-          after: wD
-        } = (0, SD.j)(WD, "x");
-      return (0, CD.jsx)("div", {
-        ref: WD,
-        className: TD()("PostMatchAdvanced", {
-          MoreRight: wD
+          after: fU
+        } = (0, nU.i)(TU, "x");
+      return (0, MU.jsx)("div", {
+        ref: TU,
+        className: dU()("PostMatchAdvanced", {
+          MoreRight: fU
         }),
-        children: (0, CD.jsxs)("table", {
+        children: (0, MU.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, CD.jsx)("thead", {
-            children: (0, CD.jsxs)("tr", {
-              children: [(0, CD.jsx)("th", {
+          children: [(0, MU.jsx)("thead", {
+            children: (0, MU.jsxs)("tr", {
+              children: [(0, MU.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), bD.map((DD => {
-                var ED;
-                const aD = (0, uD.s)(DD, FD.byId);
-                return (0, CD.jsxs)("th", {
-                  className: TD()("PostMatchAdvancedPlayer", {
-                    IsLocal: DD.isLocal,
-                    Left: !0 === DD.left
+              }), rU.map((UU => {
+                var pU;
+                const aU = (0, vU.o)(UU, KU.byId);
+                return (0, MU.jsxs)("th", {
+                  className: dU()("PostMatchAdvancedPlayer", {
+                    IsLocal: UU.isLocal,
+                    Left: !0 === UU.left
                   }),
                   style: {
-                    "--teamColour": null !== (ED = DD.colour) && void 0 !== ED ? ED : void 0
+                    "--teamColour": null !== (pU = UU.colour) && void 0 !== pU ? pU : void 0
                   },
-                  children: [(0, CD.jsx)("span", {
+                  children: [(0, MU.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: aD && (0, CD.jsx)(sD.e, {
-                      cosmetics: aD
+                    children: aU && (0, MU.jsx)(hU.e, {
+                      cosmetics: aU
                     })
-                  }), (0, CD.jsx)("span", {
+                  }), (0, MU.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: DD.name
-                  }), (0, CD.jsx)(cD.n, {
-                    row: DD
-                  }), (0, CD.jsx)(cD.b, {
-                    row: DD
-                  }), (0, CD.jsx)(cD.d, {
-                    row: DD
+                    children: UU.name
+                  }), (0, MU.jsx)(EU.j, {
+                    row: UU
+                  }), (0, MU.jsx)(EU.c, {
+                    row: UU
+                  }), (0, MU.jsx)(EU.e, {
+                    row: UU
                   })]
-                }, DD.index)
+                }, UU.index)
               }))]
             })
-          }), (0, CD.jsx)("tbody", {
-            children: jD.map((DD => {
-              const ED = VD.has(DD.key);
-              return (0, CD.jsxs)(mD.Fragment, {
-                children: [(0, CD.jsx)("tr", {
+          }), (0, MU.jsx)("tbody", {
+            children: VU.map((UU => {
+              const pU = bU.has(UU.key);
+              return (0, MU.jsxs)(cU.Fragment, {
+                children: [(0, MU.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, CD.jsx)("th", {
-                    colSpan: bD.length + 1,
-                    children: (0, CD.jsxs)("button", {
+                  children: (0, MU.jsx)("th", {
+                    colSpan: rU.length + 1,
+                    children: (0, MU.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !ED,
+                      "aria-expanded": !pU,
                       onClick: () => {
-                        const aD = new Set(VD);
-                        ED ? aD.delete(DD.key) : aD.add(DD.key), eD(aD)
+                        const aU = new Set(bU);
+                        pU ? aU.delete(UU.key) : aU.add(UU.key), CU(aU)
                       },
-                      children: [(0, CD.jsx)(nD.e, {
+                      children: [(0, MU.jsx)(sU.d, {
                         name: "angle-down",
-                        className: TD()("PostMatchAdvancedChevron", {
-                          Folded: ED
+                        className: dU()("PostMatchAdvancedChevron", {
+                          Folded: pU
                         })
-                      }), (0, CD.jsx)(ID.c, {
-                        text: DD.label
+                      }), (0, MU.jsx)(DU.c, {
+                        text: UU.label
                       })]
                     })
                   })
-                }), !ED && DD.columns.map((DD => (0, CD.jsxs)("tr", {
-                  children: [(0, CD.jsx)("th", {
+                }), !pU && UU.columns.map((UU => (0, MU.jsxs)("tr", {
+                  children: [(0, MU.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, CD.jsx)(yD.c, {
-                      column: DD
+                    children: (0, MU.jsx)(AU.d, {
+                      column: UU
                     })
-                  }), bD.map((ED => {
-                    var aD;
-                    return (0, CD.jsx)("td", {
-                      className: TD()({
-                        IsLocal: ED.isLocal,
-                        Left: !0 === ED.left
+                  }), rU.map((pU => {
+                    var aU;
+                    return (0, MU.jsx)("td", {
+                      className: dU()({
+                        IsLocal: pU.isLocal,
+                        Left: !0 === pU.left
                       }),
-                      children: (null !== (aD = ED.stats[DD.key]) && void 0 !== aD ? aD : 0).toLocaleString()
-                    }, ED.index)
+                      children: (null !== (aU = pU.stats[UU.key]) && void 0 !== aU ? aU : 0).toLocaleString()
+                    }, pU.index)
                   }))]
-                }, DD.key)))]
-              }, DD.key)
+                }, UU.key)))]
+              }, UU.key)
             }))
           })]
         })
       })
     }
-    const jD = {
+    const VU = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,85 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function VD(DD) {
+    function bU(UU) {
       let {
-        report: ED,
-        view: aD,
-        advancedOpen: mD,
-        lobbyOutfits: kD = !0
-      } = DD;
-      return (0, CD.jsxs)("div", {
+        report: pU,
+        view: aU,
+        advancedOpen: cU,
+        lobbyOutfits: XU = !0
+      } = UU;
+      return (0, MU.jsxs)("div", {
         className: "PostMatchBody",
-        children: [mD && (0, CD.jsx)(FD, {
-          view: aD,
-          lobbyOutfits: kD
-        }), !mD && ED.columns.length > 0 && (0, CD.jsx)(cD.g, {
-          view: aD,
-          lobbyOutfits: kD
+        children: [cU && (0, MU.jsx)(KU, {
+          view: aU,
+          lobbyOutfits: XU
+        }), !cU && pU.columns.length > 0 && (0, MU.jsx)(EU.g, {
+          view: aU,
+          lobbyOutfits: XU
         })]
       })
     }
   },
-  10880: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => uD,
-      f: () => jD,
-      g: () => yD,
-      k: () => vD,
-      n: () => sD,
-      r: () => ID,
-      s: () => SD,
-      t: () => VD,
-      x: () => FD,
-      z: () => TD
+  11003: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => AU,
+      c: () => bU,
+      g: () => nU,
+      i: () => HU,
+      k: () => DU,
+      n: () => vU,
+      o: () => MU,
+      s: () => CU,
+      u: () => VU,
+      v: () => dU
     });
-    var cD = aD(148),
-      mD = aD(7866);
-    const kD = 4;
+    var EU = aU(153),
+      cU = aU(7992);
+    const XU = 4;
 
-    function TD(DD) {
-      return Math.min(DD.winners.length, kD)
+    function dU(UU) {
+      return Math.min(UU.winners.length, XU)
     }
 
-    function vD(DD, ED) {
-      var aD;
-      let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const kD = new Set(DD.winnerIndices),
-        TD = new Set(DD.svpIndices),
-        vD = DD.players.map(((aD, vD) => {
-          var nD;
+    function HU(UU, pU) {
+      var aU;
+      let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const XU = new Set(UU.winnerIndices),
+        dU = new Set(UU.svpIndices),
+        HU = UU.players.map(((aU, HU) => {
+          var sU;
           return {
-            ...aD,
-            index: vD,
-            isLocal: null !== ED && aD.id === ED,
-            isViewer: null !== mD && mD !== ED && aD.id === mD,
-            won: kD.has(vD),
-            isMvp: DD.mvpIndex === vD,
-            isSvp: TD.has(vD),
-            colour: DD.teams && null !== aD.team && null !== (nD = (0, cD.gb)(aD.team)) && void 0 !== nD ? nD : null
+            ...aU,
+            index: HU,
+            isLocal: null !== pU && aU.id === pU,
+            isViewer: null !== cU && cU !== pU && aU.id === cU,
+            won: XU.has(HU),
+            isMvp: UU.mvpIndex === HU,
+            isSvp: dU.has(HU),
+            colour: UU.teams && null !== aU.team && null !== (sU = (0, EU.kb)(aU.team)) && void 0 !== sU ? sU : null
           }
         })),
-        sD = null !== (aD = vD.find((DD => DD.isLocal))) && void 0 !== aD ? aD : null,
-        ID = DD.teams ? function(DD) {
-          const ED = new Map;
-          for (const cD of DD) {
-            var aD;
-            const DD = null !== (aD = cD.team) && void 0 !== aD ? aD : "";
-            let mD = ED.get(DD);
-            void 0 === mD && (mD = {
-              team: DD,
-              colour: cD.colour,
-              won: !1,
-              rows: []
-            }, ED.set(DD, mD)), mD.won ||= cD.won, mD.rows.push(cD)
-          }
-          return [...ED.values()]
-        }(vD) : [{
+        DU = null !== (aU = HU.find((UU => UU.isLocal))) && void 0 !== aU ? aU : null,
+        vU = UU.teams ? hU(HU) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: vD
+          rows: HU
         }];
       return {
-        report: DD,
-        result: nD(DD, sD),
-        rows: vD,
-        local: sD,
-        groups: ID,
-        winners: vD.filter((DD => DD.won && !0 !== DD.left)),
-        winningGroup: DD.teams ? ID.find((DD => DD.won)) : void 0,
-        advanced: CD(DD, vD)
+        report: UU,
+        result: sU(UU, DU),
+        rows: HU,
+        local: DU,
+        groups: vU,
+        winners: HU.filter((UU => UU.won && !0 !== UU.left)),
+        winningGroup: UU.teams ? vU.find((UU => UU.won)) : void 0,
+        advanced: KU(UU, HU)
       }
     }
 
-    function nD(DD, ED) {
-      switch (DD.outcome) {
+    function sU(UU, pU) {
+      switch (UU.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +456,124 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === ED ? "over" : ED.won ? "victory" : "defeat"
+          return null === pU ? "over" : pU.won ? "victory" : "defeat"
       }
     }
 
-    function sD(DD) {
-      return DD.players.some((DD => null !== DD.place))
+    function hU(UU) {
+      const pU = new Map;
+      for (const EU of UU) {
+        var aU;
+        const UU = null !== (aU = EU.team) && void 0 !== aU ? aU : "";
+        let cU = pU.get(UU);
+        void 0 === cU && (cU = {
+          team: UU,
+          colour: EU.colour,
+          won: !1,
+          rows: []
+        }, pU.set(UU, cU)), cU.won ||= EU.won, cU.rows.push(EU)
+      }
+      return [...pU.values()]
     }
 
-    function ID(DD) {
-      var ED;
-      return !0 === DD.left ? DD.index + 1 : null !== (ED = DD.place) && void 0 !== ED ? ED : DD.index + 1
+    function DU(UU) {
+      return UU.players.some((UU => null !== UU.place))
     }
-    const uD = {
+
+    function vU(UU) {
+      var pU;
+      return !0 === UU.left ? UU.index + 1 : null !== (pU = UU.place) && void 0 !== pU ? pU : UU.index + 1
+    }
+    const AU = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function yD(DD, ED) {
-      var aD, cD;
-      const kD = null === (aD = ED[DD.id]) || void 0 === aD ? void 0 : aD.cosmetics;
-      return kD ? Object.entries((0, mD.p)(kD)) : null !== (cD = DD.cosmetics) && void 0 !== cD ? cD : []
+    function nU(UU, pU) {
+      var aU, EU;
+      const XU = null === (aU = pU[UU.id]) || void 0 === aU ? void 0 : aU.cosmetics;
+      return XU ? Object.entries((0, cU.p)(XU)) : null !== (EU = UU.cosmetics) && void 0 !== EU ? EU : []
     }
 
-    function SD(DD, ED) {
-      var aD;
-      const cD = null === (aD = ED[DD.id]) || void 0 === aD ? void 0 : aD.cosmetics;
-      return cD || (void 0 !== DD.cosmetics ? Object.fromEntries(DD.cosmetics) : void 0)
+    function MU(UU, pU) {
+      var aU;
+      const EU = null === (aU = pU[UU.id]) || void 0 === aU ? void 0 : aU.cosmetics;
+      return EU || (void 0 !== UU.cosmetics ? Object.fromEntries(UU.cosmetics) : void 0)
     }
 
-    function CD(DD, ED) {
-      return DD.advanced.map((DD => ({
-        ...DD,
-        columns: DD.columns.filter((DD => ED.some((ED => {
-          var aD;
-          return 0 !== (null !== (aD = ED.stats[DD.key]) && void 0 !== aD ? aD : 0)
+    function KU(UU, pU) {
+      return UU.advanced.map((UU => ({
+        ...UU,
+        columns: UU.columns.filter((UU => pU.some((pU => {
+          var aU;
+          return 0 !== (null !== (aU = pU.stats[UU.key]) && void 0 !== aU ? aU : 0)
         }))))
-      }))).filter((DD => DD.columns.length > 0))
+      }))).filter((UU => UU.columns.length > 0))
     }
 
-    function FD(DD) {
-      var ED;
-      const aD = null === (ED = DD.winningGroup) || void 0 === ED ? void 0 : ED.rows;
-      return DD.groups.every((DD => 1 === DD.rows.length)) && 1 === (null === aD || void 0 === aD ? void 0 : aD.length) && !0 !== aD[0].left ? aD[0] : void 0
+    function VU(UU) {
+      var pU;
+      const aU = null === (pU = UU.winningGroup) || void 0 === pU ? void 0 : pU.rows;
+      return UU.groups.every((UU => 1 === UU.rows.length)) && 1 === (null === aU || void 0 === aU ? void 0 : aU.length) && !0 !== aU[0].left ? aU[0] : void 0
     }
-    const jD = 3e3;
+    const bU = 3e3;
 
-    function VD(DD) {
-      return "coop" !== DD.outcome
+    function CU(UU) {
+      return "coop" !== UU.outcome
     }
   },
-  10894: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => nD,
-      i: () => sD
+  11012: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => sU,
+      e: () => hU
     });
-    var cD = aD(8614);
-    const mD = "#35436e",
-      kD = 3,
-      TD = "#35436e",
-      vD = 4.5;
+    var EU = aU(8700);
+    const cU = "#35436e",
+      XU = 3,
+      dU = "#35436e",
+      HU = 4.5;
 
-    function nD(DD) {
-      return ID(DD, mD, kD)
+    function sU(UU) {
+      return DU(UU, cU, XU)
     }
 
-    function sD(DD) {
-      return ID(DD, TD, vD)
+    function hU(UU) {
+      return DU(UU, dU, HU)
     }
 
-    function ID(DD, ED, aD) {
-      const mD = uD((0, cD.d)(ED)),
-        kD = DD => {
-          return ED = uD(DD), cD = mD, (Math.max(ED, cD) + .05) / (Math.min(ED, cD) + .05) >= aD;
-          var ED, cD
+    function DU(UU, pU, aU) {
+      const cU = vU((0, EU.e)(pU)),
+        XU = UU => {
+          return pU = vU(UU), EU = cU, (Math.max(pU, EU) + .05) / (Math.min(pU, EU) + .05) >= aU;
+          var pU, EU
         },
-        TD = (0, cD.d)(DD);
-      if (kD(TD)) return DD;
-      for (let vD = 5; vD < 100; vD += 5) {
-        const DD = (0, cD.d)((0, cD.e)(TD.map((DD => DD + (255 - DD) * vD / 100))));
-        if (kD(DD)) return (0, cD.e)(DD)
+        dU = (0, EU.e)(UU);
+      if (XU(dU)) return UU;
+      for (let HU = 5; HU < 100; HU += 5) {
+        const UU = (0, EU.e)((0, EU.i)(dU.map((UU => UU + (255 - UU) * HU / 100))));
+        if (XU(UU)) return (0, EU.i)(UU)
       }
       return "#ffffff"
     }
 
-    function uD(DD) {
-      const [ED, aD, cD] = DD.map((DD => {
-        const ED = DD / 255;
-        return ED <= .03928 ? ED / 12.92 : ((ED + .055) / 1.055) ** 2.4
+    function vU(UU) {
+      const [pU, aU, EU] = UU.map((UU => {
+        const pU = UU / 255;
+        return pU <= .03928 ? pU / 12.92 : ((pU + .055) / 1.055) ** 2.4
       }));
-      return .2126 * ED + .7152 * aD + .0722 * cD
+      return .2126 * pU + .7152 * aU + .0722 * EU
     }
   },
-  10917: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => TD,
-      h: () => kD
+  11045: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      d: () => XU
     });
-    var cD = aD(10903);
-    let mD = {
+    var EU = aU(11029);
+    let cU = {
       open: async () => {
-        throw new Error(cD.b.viewerLoadFailed.text)
+        throw new Error(EU.b.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +581,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function kD(DD) {
-      mD = DD
+    function XU(UU) {
+      cU = UU
     }
 
-    function TD() {
-      return mD
+    function dU() {
+      return cU
     }
   },
-  10903: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => TD,
-      f: () => sD,
-      i: () => ID,
-      j: () => nD
+  11029: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      e: () => hU,
+      g: () => DU,
+      k: () => sU
     });
-    var cD = aD(28);
-    const mD = 1500,
-      kD = 1e3,
-      TD = {
+    var EU = aU(31);
+    const cU = 1500,
+      XU = 1e3,
+      dU = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +708,122 @@ export const modules = {
           type: "Error"
         }
       },
-      vD = new Set(Object.values(TD).filter((DD => "Error" === DD.type)).map((DD => DD.text)));
+      HU = new Set(Object.values(dU).filter((UU => "Error" === UU.type)).map((UU => UU.text)));
 
-    function nD(DD) {
-      return DD instanceof Error && vD.has(DD.message) ? DD.message : void 0
+    function sU(UU) {
+      return UU instanceof Error && HU.has(UU.message) ? UU.message : void 0
     }
 
-    function sD(DD) {
-      cD.l.Ou("hideBottomMessage", DD.text)
+    function hU(UU) {
+      EU.n.Ov("hideBottomMessage", UU.text)
     }
 
-    function ID(DD) {
-      var ED;
-      const aD = null !== (ED = DD.timeoutMs) && void 0 !== ED ? ED : "Error" === DD.type ? mD : kD;
-      cD.l.Ou("showBottomMessage", {
-        message: DD.text,
-        timeoutLength: aD,
-        type: DD.type
+    function DU(UU) {
+      var pU;
+      const aU = null !== (pU = UU.timeoutMs) && void 0 !== pU ? pU : "Error" === UU.type ? cU : XU;
+      EU.n.Ov("showBottomMessage", {
+        message: UU.text,
+        timeoutLength: aU,
+        type: UU.type
       })
     }
   },
-  8614: (DD, ED, aD) => {
-    function cD(DD) {
-      return `#${[0,1,2].map((ED=>Math.round(Math.min(255,Math.max(0,DD[ED]))).toString(16).padStart(2,"0"))).join("")}`
+  11048: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU,
+      g: () => HU,
+      i: () => hU
+    });
+    var EU = aU(11034);
+    const cU = (new TextEncoder).encode("BLXFOLLO"),
+      XU = "w",
+      dU = "m";
+
+    function HU(UU, pU) {
+      if (null === pU || !EU.c.test(pU.Uc)) return UU;
+      const aU = (new TextEncoder).encode(`${pU.whole?XU:dU}${pU.Uc}`),
+        HU = new Uint8Array(UU.length + aU.length + 1 + cU.length);
+      return HU.set(UU), HU.set(aU, UU.length), HU[UU.length + aU.length] = aU.length, HU.set(cU, UU.length + aU.length + 1), HU
     }
 
-    function mD(DD) {
-      return [parseInt(DD.slice(1, 3), 16), parseInt(DD.slice(3, 5), 16), parseInt(DD.slice(5, 7), 16)]
+    function sU(UU) {
+      const pU = UU.length - cU.length - 1,
+        aU = cU.every(((aU, EU) => UU[pU + 1 + EU] === aU));
+      return pU < 0 || !aU || UU[pU] > pU ? -1 : pU
     }
-    aD.d(ED, {
-      d: () => mD,
-      e: () => cD
+
+    function hU(UU) {
+      const pU = sU(UU);
+      return pU < 0 ? UU : UU.subarray(0, pU - UU[pU])
+    }
+
+    function DU(UU) {
+      const pU = sU(UU);
+      if (pU < 0) return null;
+      const aU = (new TextDecoder).decode(UU.subarray(pU - UU[pU], pU)),
+        cU = aU.slice(1);
+      return (aU[0] === XU || aU[0] === dU) && EU.c.test(cU) ? {
+        Uc: cU,
+        whole: aU[0] === XU
+      } : null
+    }
+
+    function vU(UU, pU) {
+      var aU;
+      const EU = null !== (aU = pU.followEntityId) && void 0 !== aU ? aU : null;
+      return null !== EU ? {
+        Uc: EU,
+        whole: !0 === pU.fromStart
+      } : void 0 === pU.matchKey ? DU(UU) : null
+    }
+  },
+  8700: (UU, pU, aU) => {
+    function EU(UU) {
+      return `#${[0,1,2].map((pU=>Math.round(Math.min(255,Math.max(0,UU[pU]))).toString(16).padStart(2,"0"))).join("")}`
+    }
+
+    function cU(UU) {
+      return [parseInt(UU.slice(1, 3), 16), parseInt(UU.slice(3, 5), 16), parseInt(UU.slice(5, 7), 16)]
+    }
+    aU.d(pU, {
+      e: () => cU,
+      i: () => EU
     })
+  },
+  11034: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => DU,
+      g: () => dU,
+      k: () => cU,
+      o: () => nU
+    });
+    const EU = {
+      reason: "matchNotKept"
+    };
+
+    function cU(UU) {
+      return "object" === typeof UU && null !== UU && UU.reason === EU.reason
+    }
+    const XU = "replays/m/",
+      dU = 7776e6,
+      HU = "A-Za-z0-9_",
+      sU = new RegExp(`^${XU.replace(/\//g,"\\/")}\\d{8}\\/[${HU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+
+    function hU(UU) {
+      return "string" === typeof UU && sU.test(UU)
+    }
+    const DU = /^[0-9A-Za-z_-]{1,24}$/;
+    const vU = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${sU.source})|(${vU.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+
+    function AU(UU) {
+      return "string" === typeof UU && vU.test(UU)
+    }
+
+    function nU(UU) {
+      return hU(UU) || AU(UU)
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

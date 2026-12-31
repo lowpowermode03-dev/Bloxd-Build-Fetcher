@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "preprod.bloxd.io",
-  "build": "f61kqq.249dffbe",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.10b983ce862ccdd6c573.wasm",
-  "sha256": "e974d3dc478344047d0475be9d3bf84ceefb2eba62f3043f502328b4fc40d05d",
-  "analyzed_at": "2026-12-31T01:33:24+09:00",
+  "build": "emduab.0f45d2ca",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.d235eadd5e54a2a5b6f9.wasm",
+  "sha256": "d5ad2c2f7e4a11b67615214d8afc9414c0a82d183b1e64f498f8ce878df24661",
+  "analyzed_at": "2027-01-01T01:02:32+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "PpoD",
-    "name": "TExG",
+    "module": "zYYF",
+    "name": "YEZA",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "Alu3",
+    "module": "zYYF",
+    "name": "OWzi",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "cYAC",
+    "module": "zYYF",
+    "name": "n4tG",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "xwZ3",
+    "module": "zYYF",
+    "name": "zcXr",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "PpoD",
-    "name": "RYEt",
+    "module": "zYYF",
+    "name": "ff8X",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,34 +176,34 @@
   ],
   "exports": [
    {
-    "name": "oHo3",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "tALX",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "teGy",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "JyT6",
+    "name": "CSZh",
     "kind": "func",
     "index": 223,
     "type": "(i32 i32 i32 i32) -> (i32)"
    },
    {
-    "name": "g2YL",
+    "name": "pGDB",
+    "kind": "func",
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "bH3d",
     "kind": "func",
     "index": 237,
     "type": "(i32 i32 i32) -> ()"
+   },
+   {
+    "name": "zXD6",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "fM7v",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
    },
    {
     "name": "memory",
@@ -212,28 +212,28 @@
     "type": ""
    },
    {
-    "name": "xcaz",
+    "name": "rdUJ",
     "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
+    "index": 261,
+    "type": "() -> ()"
    },
    {
-    "name": "PLH4",
+    "name": "wdLD",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "vURh",
+    "name": "vQOT",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
    },
    {
-    "name": "Ax6n",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
+    "name": "JBRG",
+    "kind": "global",
+    "index": 2,
+    "type": ""
    }
   ],
   "globals": [
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "16881933fa53cd9c.821",
+   "module_name": "aaa101223d27ae46.821",
    "producers": {}
   },
   "strings": [
@@ -1531,6 +1531,15 @@
    "at": "2026-12-31T01:33:24+09:00",
    "size": 429190,
    "sha256": "e974d3dc47834404",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "emduab.0f45d2ca",
+   "at": "2027-01-01T01:02:32+09:00",
+   "size": 429190,
+   "sha256": "d5ad2c2f7e4a11b6",
    "functions": 258,
    "exports": 10,
    "imports": 5

@@ -1,182 +1,176 @@
 export const id = 211;
 export const ids = [211];
 export const modules = {
-  11122: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      forgetOwnShaderPack: () => wD,
-      forgetShaderPackActiveHint: () => BD,
-      isOtherApiVersion: () => HD,
-      isShaderPackActive: () => tD,
-      loadOwnShaderPack: () => WD,
-      pageShaderPackValidationVersion: () => QD,
-      reconcileStoredShaderPackHint: () => qD,
-      removeShaderPack: () => ND,
-      removeShaderPackIf: () => GD,
-      replaceShaderPack: () => MD,
-      restoreOwnShaderPack: () => bD,
-      saveShaderPack: () => VD,
-      shaderPackNeedsCheck: () => rD,
-      storedPackOutcome: () => KD,
-      storedShaderPackFiles: () => CD,
-      switchShaderPack: () => eD,
-      toStoredShaderPack: () => SD
+  55629: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      compilePagePack: () => DU,
+      prefetchCompiler: () => sU,
+      reconcileHint: () => hU
     });
-    var cD = aD(8818),
-      mD = aD(8816),
-      kD = aD(44),
-      TD = aD(6507),
-      vD = aD(1080),
-      nD = aD(6470),
-      sD = aD(11129),
-      ID = aD(11104);
-    const uD = "shaderPackOwn";
-    let yD = null;
+    var EU = aU(11217),
+      cU = aU(11263),
+      XU = aU(11237),
+      dU = aU(11252),
+      HU = aU(11259);
 
-    function SD(DD, ED, aD) {
+    function sU() {
+      (0, EU.loadPageShaderPackCompiler)()
+    }
+    async function hU() {
+      const UU = await (0, EU.loadPageShaderPackCompiler)();
+      await (UU ? (0, cU.reconcileStoredShaderPackHint)(UU) : (0, cU.forgetShaderPackActiveHint)())
+    }
+    async function DU(UU) {
+      var pU;
+      const aU = await (0, EU.loadPageShaderPackCompiler)();
+      if (!aU) return {
+        status: "none"
+      };
+      const sU = await (0, HU.withCurrentPreset)(UU, aU);
+      let hU = null;
+      const DU = () => hU ??= aU.yN((0, cU.storedShaderPackFiles)(sU), (0, XU.shaderPackTextures)()),
+        vU = await (0, dU.e)(sU, aU, DU),
+        AU = (0, cU.storedPackOutcome)(vU, aU);
+      if ("none" === AU.kind || void 0 !== (null === (pU = UU.validation) || void 0 === pU ? void 0 : pU.failedInGame)) return {
+        status: "none"
+      };
+      const nU = DU();
+      if ("blocked" === AU.kind) return {
+        status: "blocked",
+        messageKey: AU.messageKey,
+        variants: 0 === nU.errors.length ? nU.variants : null
+      };
+      if (nU.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", nU.errors), {
+        status: "none"
+      };
+      const {
+        name: MU,
+        keepCircleShadows: KU
+      } = vU.manifest, VU = (0, HU.shippedPresetOf)(vU);
       return {
-        manifest: DD.manifest,
-        files: (0, cD.B)(DD.files),
-        validation: ED,
-        ...aD && {
-          listing: aD
+        status: "active",
+        pack: {
+          name: MU,
+          variants: nU.variants,
+          keepCircleShadows: !0 === KU,
+          ...VU && {
+            preset: VU,
+            presetCopy: vU
+          }
         }
       }
     }
+  },
+  11252: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => DU,
+      e: () => nU,
+      g: () => vU
+    });
+    var EU = aU(6620),
+      cU = aU(11259),
+      XU = aU(11263),
+      dU = aU(11237),
+      HU = aU(829);
+    const sU = 100,
+      hU = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function CD(DD) {
-      return Object.keys(DD.files).map((ED => ({
-        path: ED,
-        source: DD.files[ED]
-      })))
-    }
-    let FD = Promise.resolve();
-
-    function jD(DD) {
-      const ED = FD.then(DD);
-      return FD = ED.catch((() => {})), ED
-    }
-
-    function VD(DD, ED) {
-      return jD((async () => {
-        const aD = await AD(DD, ED);
-        return aD && void 0 === DD.preset && await kD.d.removeItem(uD), aD
-      }))
-    }
-
-    function eD(DD, ED) {
-      return jD((async () => {
-        const aD = await (0, sD.g)(!0);
-        return !(null !== aD && void 0 === aD.preset && !await kD.d.setItem(uD, aD)) && (null === DD ? (await PD(), !0) : AD(DD, ED))
-      }))
-    }
-
-    function bD(DD) {
-      return jD((async () => {
-        var ED;
-        const aD = null !== (ED = await kD.d.getItem(uD)) && void 0 !== ED ? ED : null;
-        return null !== aD && await AD(aD, DD) ? (await kD.d.removeItem(uD), aD) : null
-      }))
-    }
-    async function WD() {
-      var DD;
-      return null !== (DD = await kD.d.getItem(uD)) && void 0 !== DD ? DD : null
-    }
-
-    function wD() {
-      return jD((async () => {
-        await kD.d.removeItem(uD)
-      }))
-    }
-
-    function MD(DD, ED, aD) {
-      return jD((async () => JSON.stringify(await (0, sD.g)()) === JSON.stringify(DD) && (null === ED ? (await PD(), !0) : AD(ED, aD))))
-    }
-    async function AD(DD, ED) {
-      const aD = await kD.d.setItem(sD.d, DD);
-      return aD && JD(DD, ED), aD
-    }
-    async function PD() {
-      await kD.d.removeItem(sD.d), (0, vD.i)(null)
-    }
-
-    function ND() {
-      return jD(PD)
-    }
-
-    function GD(DD) {
-      return jD((async () => {
-        const ED = await (0, sD.g)(!0);
-        return !(null === ED || !DD(ED)) && (await PD(), !0)
-      }))
-    }
-
-    function tD(DD, ED) {
-      return "active" === KD(DD, ED).kind
-    }
-
-    function KD(DD, ED) {
-      var aD;
-      if (null === DD) return {
-        kind: "none",
-        reason: "nothingStored"
-      };
-      if ((0, TD.n)(DD)) return {
-        kind: "active"
-      };
-      if (HD(DD)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (aD = DD.validation) || void 0 === aD ? void 0 : aD.ok) && (DD.validation.failedInGame || !DD.validation.fromRecheck)) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === ED) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const cD = rD(DD, ED);
-      return !cD && DD.validation.ok ? {
-        kind: "active"
-      } : void 0 !== DD.preset ? {
-        kind: "none",
-        reason: "presetOff"
+    function DU(UU) {
+      var pU;
+      const aU = null !== (pU = UU.warnings) && void 0 !== pU ? pU : [],
+        EU = UU.errors.length > 0 && 0 === UU.moreErrors && UU.errors.every((UU => null !== UU.file && hU.some((pU => UU.message.includes(pU))) && aU.some((pU => pU.file === UU.file && pU.line === UU.line))));
+      return EU ? {
+        forWarnings: EU,
+        errors: aU,
+        warnings: []
       } : {
-        kind: "blocked",
-        messageKey: cD ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        forWarnings: EU,
+        errors: UU.errors,
+        warnings: aU
       }
     }
 
-    function HD(DD) {
-      return !(0, mD.i)(DD.manifest.apiVersion)
+    function vU(UU, pU, aU) {
+      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, HU.E)();
+      return AU(UU, UU.yN(pU, (0, dU.shaderPackTextures)()), aU, EU)
+    }
+    async function AU(UU, pU, aU, cU) {
+      if (pU.errors.length > 0) return MU(UU, pU.errors, pU);
+      const XU = await KU(cU);
+      if (!XU) return null;
+      if (void 0 !== aU && (0, EU.s)(aU)) return MU(UU, [], pU);
+      const dU = await VU(XU);
+      if (!dU) return null;
+      let HU = !1;
+      dU.lost.then((() => {
+        HU = !0
+      }));
+      try {
+        const aU = await Promise.all(pU.validationModules.map((pU => bU(UU, dU, pU))));
+        return HU ? null : MU(UU, UU.kN(aU.flat()), pU)
+      } catch (sU) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", sU), null
+      } finally {
+        dU.destroy()
+      }
+    }
+    async function nU(UU, pU) {
+      var aU, EU;
+      let sU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => pU.yN((0, XU.storedShaderPackFiles)(UU), (0, dU.shaderPackTextures)());
+      if (!(0, XU.shaderPackNeedsCheck)(UU, pU) || (0, XU.isOtherApiVersion)(UU) || null !== (aU = UU.validation) && void 0 !== aU && aU.failedInGame) return UU;
+      const hU = await AU(pU, sU(), (0, cU.shippedPresetOf)(UU), (0, HU.E)());
+      if (!hU) return UU;
+      const DU = !1 === (null === (EU = UU.validation) || void 0 === EU ? void 0 : EU.ok) && !UU.validation.fromRecheck,
+        vU = {
+          ...UU,
+          validation: DU ? hU : {
+            ...hU,
+            fromRecheck: !0
+          }
+        };
+      return await (0, XU.replaceShaderPack)(UU, vU, pU) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), vU
     }
 
-    function QD(DD) {
-      return yD ??= DD.Aq((0, ID.shaderPackTextures)()), yD
+    function MU(UU, pU, aU) {
+      return {
+        headerVersion: (0, XU.pageShaderPackValidationVersion)(UU),
+        ok: 0 === pU.length,
+        errors: pU.slice(0, sU),
+        moreErrors: Math.max(0, pU.length - sU),
+        offInStrict: aU.offInStrict,
+        warnings: aU.warnings
+      }
     }
 
-    function rD(DD, ED) {
-      var aD;
-      return (null === (aD = DD.validation) || void 0 === aD ? void 0 : aD.headerVersion) !== QD(ED)
+    function KU(UU) {
+      return (0, HU.d)(UU, "validate the shader pack")
     }
-
-    function qD(DD) {
-      return jD((async () => {
-        const ED = await (0, sD.g)(!0);
-        (null !== DD || null !== ED && null !== (0, TD.o)(ED)) && JD(ED, DD)
-      }))
+    async function VU(UU) {
+      try {
+        return await UU.requestDevice()
+      } catch (pU) {
+        return console.error("Couldn't get a WebGPU device to validate the shader pack.", pU), null
+      }
     }
-
-    function BD() {
-      return jD((async () => {
-        (0, vD.i)(null)
-      }))
-    }
-
-    function JD(DD, ED) {
-      null !== DD && tD(DD, ED) && !(0, nD.shaderPackPresetTestStopsForcing)(DD) ? (0, vD.i)(null !== (0, TD.o)(DD) ? "builtIn" : "active") : (0, vD.i)(null)
+    async function bU(UU, pU, aU) {
+      pU.pushErrorScope("validation");
+      const EU = pU.createShaderModule({
+          code: aU.code
+        }),
+        cU = pU.popErrorScope(),
+        {
+          messages: XU
+        } = await EU.getCompilationInfo(),
+        dU = XU.filter((UU => "error" === UU.type)).map((pU => UU.mapValidationMessage(aU, pU))),
+        HU = await cU;
+      return HU && 0 === dU.length && dU.push({
+        file: null,
+        line: 0,
+        message: HU.message,
+        variants: [aU.key]
+      }), dU
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

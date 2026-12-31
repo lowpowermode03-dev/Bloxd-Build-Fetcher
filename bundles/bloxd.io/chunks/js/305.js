@@ -1,41 +1,8321 @@
+/*! For license information please see emduab.305.fef6a0f9.chunk.js.LICENSE.txt */
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  44667: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => kD
-    });
-    var cD = aD(42301),
-      mD = aD.n(cD);
+  43738: (UU, pU, aU) => {
+    function EU() {
+      return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
+    }
 
-    function kD() {
-      return mD()('/*! For license information please see replayMoments.worker.133835f0.worker.js.LICENSE.txt */\n(()=>{var DD={8:(DD,ED,aD)=>{var cD=aD(17),mD=aD(30);DD.exports={Protocol:cD.Service,assemble:cD.assembleProtocol},mD.copyOwnProperties(cD,DD.exports)},17:(DD,ED,aD)=>{var cD=aD(19),mD=aD(347),kD=aD(472),TD=aD(30);DD.exports={Service:mD.Service,assembleProtocol:kD.assembleProtocol,discoverProtocol:mD.discoverProtocol,parse:function(DD,ED){var aD=kD.read(DD);return aD.protocol?mD.Service.forProtocol(aD,ED):cD.Type.forSchema(aD,ED)},readProtocol:kD.readProtocol,readSchema:kD.readSchema},TD.copyOwnProperties(cD,DD.exports)},19:(DD,ED,aD)=>{var cD=aD(23);DD.exports={Type:cD.Type,parse:function(DD,ED){var aD;if("string"==typeof DD)try{aD=JSON.parse(DD)}catch(Pa){aD=DD}else aD=DD;return cD.Type.forSchema(aD,ED)},types:cD.builtins,combine:cD.Type.forTypes,infer:cD.Type.forValue}},46:(DD,ED,aD)=>{var cD=aD(32).du;function mD(){this.data=void 0}function kD(DD,ED){var aD=DD[0],cD=DD[1],mD=DD[2],kD=DD[3];aD=vD(aD,cD,mD,kD,ED[0],7,-680876936),kD=vD(kD,aD,cD,mD,ED[1],12,-389564586),mD=vD(mD,kD,aD,cD,ED[2],17,606105819),cD=vD(cD,mD,kD,aD,ED[3],22,-1044525330),aD=vD(aD,cD,mD,kD,ED[4],7,-176418897),kD=vD(kD,aD,cD,mD,ED[5],12,1200080426),mD=vD(mD,kD,aD,cD,ED[6],17,-1473231341),cD=vD(cD,mD,kD,aD,ED[7],22,-45705983),aD=vD(aD,cD,mD,kD,ED[8],7,1770035416),kD=vD(kD,aD,cD,mD,ED[9],12,-1958414417),mD=vD(mD,kD,aD,cD,ED[10],17,-42063),cD=vD(cD,mD,kD,aD,ED[11],22,-1990404162),aD=vD(aD,cD,mD,kD,ED[12],7,1804603682),kD=vD(kD,aD,cD,mD,ED[13],12,-40341101),mD=vD(mD,kD,aD,cD,ED[14],17,-1502002290),aD=nD(aD,cD=vD(cD,mD,kD,aD,ED[15],22,1236535329),mD,kD,ED[1],5,-165796510),kD=nD(kD,aD,cD,mD,ED[6],9,-1069501632),mD=nD(mD,kD,aD,cD,ED[11],14,643717713),cD=nD(cD,mD,kD,aD,ED[0],20,-373897302),aD=nD(aD,cD,mD,kD,ED[5],5,-701558691),kD=nD(kD,aD,cD,mD,ED[10],9,38016083),mD=nD(mD,kD,aD,cD,ED[15],14,-660478335),cD=nD(cD,mD,kD,aD,ED[4],20,-405537848),aD=nD(aD,cD,mD,kD,ED[9],5,568446438),kD=nD(kD,aD,cD,mD,ED[14],9,-1019803690),mD=nD(mD,kD,aD,cD,ED[3],14,-187363961),cD=nD(cD,mD,kD,aD,ED[8],20,1163531501),aD=nD(aD,cD,mD,kD,ED[13],5,-1444681467),kD=nD(kD,aD,cD,mD,ED[2],9,-51403784),mD=nD(mD,kD,aD,cD,ED[7],14,1735328473),aD=sD(aD,cD=nD(cD,mD,kD,aD,ED[12],20,-1926607734),mD,kD,ED[5],4,-378558),kD=sD(kD,aD,cD,mD,ED[8],11,-2022574463),mD=sD(mD,kD,aD,cD,ED[11],16,1839030562),cD=sD(cD,mD,kD,aD,ED[14],23,-35309556),aD=sD(aD,cD,mD,kD,ED[1],4,-1530992060),kD=sD(kD,aD,cD,mD,ED[4],11,1272893353),mD=sD(mD,kD,aD,cD,ED[7],16,-155497632),cD=sD(cD,mD,kD,aD,ED[10],23,-1094730640),aD=sD(aD,cD,mD,kD,ED[13],4,681279174),kD=sD(kD,aD,cD,mD,ED[0],11,-358537222),mD=sD(mD,kD,aD,cD,ED[3],16,-722521979),cD=sD(cD,mD,kD,aD,ED[6],23,76029189),aD=sD(aD,cD,mD,kD,ED[9],4,-640364487),kD=sD(kD,aD,cD,mD,ED[12],11,-421815835),mD=sD(mD,kD,aD,cD,ED[15],16,530742520),aD=ID(aD,cD=sD(cD,mD,kD,aD,ED[2],23,-995338651),mD,kD,ED[0],6,-198630844),kD=ID(kD,aD,cD,mD,ED[7],10,1126891415),mD=ID(mD,kD,aD,cD,ED[14],15,-1416354905),cD=ID(cD,mD,kD,aD,ED[5],21,-57434055),aD=ID(aD,cD,mD,kD,ED[12],6,1700485571),kD=ID(kD,aD,cD,mD,ED[3],10,-1894986606),mD=ID(mD,kD,aD,cD,ED[10],15,-1051523),cD=ID(cD,mD,kD,aD,ED[1],21,-2054922799),aD=ID(aD,cD,mD,kD,ED[8],6,1873313359),kD=ID(kD,aD,cD,mD,ED[15],10,-30611744),mD=ID(mD,kD,aD,cD,ED[6],15,-1560198380),cD=ID(cD,mD,kD,aD,ED[13],21,1309151649),aD=ID(aD,cD,mD,kD,ED[4],6,-145523070),kD=ID(kD,aD,cD,mD,ED[11],10,-1120210379),mD=ID(mD,kD,aD,cD,ED[2],15,718787259),cD=ID(cD,mD,kD,aD,ED[9],21,-343485551),DD[0]=yD(aD,DD[0]),DD[1]=yD(cD,DD[1]),DD[2]=yD(mD,DD[2]),DD[3]=yD(kD,DD[3])}function TD(DD,ED,aD,cD,mD,kD){return ED=yD(yD(ED,DD),yD(cD,kD)),yD(ED<<mD|ED>>>32-mD,aD)}function vD(DD,ED,aD,cD,mD,kD,vD){return TD(ED&aD|~ED&cD,DD,ED,mD,kD,vD)}function nD(DD,ED,aD,cD,mD,kD,vD){return TD(ED&cD|aD&~cD,DD,ED,mD,kD,vD)}function sD(DD,ED,aD,cD,mD,kD,vD){return TD(ED^aD^cD,DD,ED,mD,kD,vD)}function ID(DD,ED,aD,cD,mD,kD,vD){return TD(aD^(ED|~cD),DD,ED,mD,kD,vD)}function uD(DD){var ED,aD=[];for(ED=0;ED<64;ED+=4)aD[ED>>2]=DD.charCodeAt(ED)+(DD.charCodeAt(ED+1)<<8)+(DD.charCodeAt(ED+2)<<16)+(DD.charCodeAt(ED+3)<<24);return aD}function yD(DD,ED){return DD+ED&4294967295}mD.prototype.end=function(DD){this.data=DD},mD.prototype.read=function(){return function(DD){var ED,aD=function(DD){var ED,aD=DD.length,cD=[1732584193,-271733879,-1732584194,271733878];for(ED=64;ED<=DD.length;ED+=64)kD(cD,uD(DD.substring(ED-64,ED)));DD=DD.substring(ED-64);var mD=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];for(ED=0;ED<DD.length;ED++)mD[ED>>2]|=DD.charCodeAt(ED)<<(ED%4<<3);if(mD[ED>>2]|=128<<(ED%4<<3),ED>55)for(kD(cD,mD),ED=0;ED<16;ED++)mD[ED]=0;return mD[14]=8*aD,kD(cD,mD),cD}(DD),mD=cD.alloc?cD.alloc(16):new cD(16);for(ED=0;ED<4;ED++)mD.writeIntLE(aD[ED],4*ED,4);return mD}(this.data)},DD.exports={createHash:function(DD){if("md5"!==DD)throw new Error("only md5 is supported in the browser");return new mD}}},479:DD=>{function ED(){return new Error("unsupported in the browser")}DD.exports={createImportHook:function(){return function(DD,aD,cD){cD(ED())}},createSyncImportHook:function(){return function(){throw ED()}},existsSync:function(){return!1},readFileSync:function(){throw ED()}}},347:(DD,ED,aD)=>{var cD=aD(23),mD=aD(30),kD=aD(32),TD=aD(351),vD=aD(355),nD=aD(53),sD=kD.du,ID=mD.Tap,uD=cD.Type,yD=nD.debuglog("avsc:services"),SD=nD.format,CD={namespace:"org.apache.avro.ipc"},FD=uD.forSchema("boolean",CD),jD=uD.forSchema({type:"map",values:"bytes"},CD),VD=uD.forSchema("string",CD),eD=uD.forSchema({name:"HandshakeRequest",type:"record",fields:[{name:"clientHash",type:{name:"MD5",type:"fixed",size:16}},{name:"clientProtocol",type:["null","string"],default:null},{name:"serverHash",type:"MD5"},{name:"meta",type:["null",jD],default:null}]},CD),bD=uD.forSchema({name:"HandshakeResponse",type:"record",fields:[{name:"match",type:{name:"HandshakeMatch",type:"enum",symbols:["BOTH","CLIENT","NONE"]}},{name:"serverProtocol",type:["null","string"],default:null},{name:"serverHash",type:["null","MD5"],default:null},{name:"meta",type:["null",jD],default:null}]},CD),WD=new wD("",uD.forSchema({name:"PingRequest",type:"record",fields:[]},CD),uD.forSchema(["string"],CD),uD.forSchema("null",CD));function wD(DD,ED,aD,cD,mD,kD){if(this.name=DD,!uD.isType(ED,"record"))throw new Error("invalid request type");if(this.requestType=ED,!uD.isType(aD,"union")||!uD.isType(aD.getTypes()[0],"string"))throw new Error("invalid error type");if(this.errorType=aD,mD&&(!uD.isType(cD,"null")||aD.getTypes().length>1))throw new Error("inapplicable one-way parameter");this.responseType=cD,this.oneWay=!!mD,this.doc=void 0!==kD?""+kD:void 0,Object.freeze(this)}function MD(DD,ED,aD,cD,kD){if("string"!=typeof DD)return MD.forProtocol(DD,ED);this.name=DD,this._messagesByName=ED||{},this.messages=Object.freeze(mD.objectValues(this._messagesByName)),this._typesByName=aD||{},this.types=Object.freeze(mD.objectValues(this._typesByName)),this.protocol=cD,this._hashStr=mD.getHash(JSON.stringify(cD)).toString("binary"),this.doc=cD.doc?""+cD.doc:void 0,this._server=kD||this.createServer({silent:!0}),Object.freeze(this)}function AD(DD,ED){ED=ED||{},TD.EventEmitter.call(this),this._svc$=DD,this._channels$=[],this._fns$=[],this._buffering$=!!ED.buffering,this._cache$=ED.cache||{},this._policy$=ED.channelPolicy,this._strict$=!!ED.strictTypes,this._timeout$=mD.getOption(ED,"timeout",1e4),ED.remoteProtocols&&hD(this._cache$,ED.remoteProtocols,DD,!0),this._svc$.messages.forEach((function(DD){this[DD.name]=this._createMessageHandler$(DD)}),this)}function PD(DD,ED){ED=ED||{},TD.EventEmitter.call(this),this.service=DD,this._handlers={},this._fns=[],this._channels={},this._nextChannelId=1,this._cache=ED.cache||{},this._defaultHandler=ED.defaultHandler,this._sysErrFormatter=ED.systemErrorFormatter,this._silent=!!ED.silent,this._strict=!!ED.strictTypes,ED.remoteProtocols&&hD(this._cache,ED.remoteProtocols,DD,!1),DD.messages.forEach((function(DD){var aD=DD.name;ED.noCapitalize||(aD=mD.capitalize(aD)),this["on"+aD]=this._createMessageHandler(DD)}),this)}function ND(DD,ED){ED=ED||{},TD.EventEmitter.call(this),this.client=DD,this.timeout=mD.getOption(ED,"timeout",DD._timeout$),this._endWritable=!!mD.getOption(ED,"endWritable",!0),this._prefix=OD(ED.scope);var aD=DD._cache$,cD=DD._svc$,kD=ED.serverHash;kD||(kD=cD.hash);var vD=aD[kD];vD||(vD=aD[kD=cD.hash]=new RD(cD,cD,kD)),this._adapter=vD,this._registry=new JD(this,16),this.pending=0,this.destroyed=!1,this.draining=!1,this.once("_eot",(function(DD,ED){yD("client channel EOT"),this.destroyed=!0,this.emit("eot",DD,ED)}))}function GD(DD,ED,aD){ND.call(this,DD,aD),this._writableFactory=ED,aD&&aD.noPing||(yD("emitting ping request"),this.ping())}function tD(DD,ED,aD,cD){ND.call(this,DD,cD),this._readable=ED,this._writable=aD,this._connected=!(!cD||!cD.noPing),this._readable.on("end",SD),this._writable.on("finish",CD);var kD,TD=this,vD=null;function nD(DD){if(!TD.destroyed){kD=TD._createHandshakeRequest(TD._adapter,!DD);var ED=[eD.toBuffer(kD),mD.bufferFrom([0,0])];TD._writable.write({id:TD._prefix,payload:ED})}}function ID(DD){if(TD._matchesPrefix(DD.id)){var ED=sD.concat(DD.payload);try{var aD=zD(bD,ED).head;aD.serverHash&&(TD._adapter=TD._getAdapter(aD))}catch(mD){return void TD.destroy(mD)}var cD=aD.match;yD("handshake match: %s",cD),TD.emit("handshake",kD,aD),"NONE"===cD?process.nextTick((function(){nD(!0)})):(yD("successfully connected"),vD&&(clearTimeout(vD),vD=null),TD._readable.removeListener("data",ID).on("data",uD),TD._connected=!0,TD.emit("_ready"),kD=null)}else yD("discarding unscoped response %s (still connecting)",DD.id)}function uD(DD){var ED=DD.id;if(TD._matchesPrefix(ED)){var aD=TD._registry.get(ED);aD&&process.nextTick((function(){yD("received message %s",ED),aD(null,sD.concat(DD.payload),TD._adapter)}))}else yD("discarding unscoped message %s",ED)}function SD(){TD.destroy(!0)}function CD(){TD.destroy()}this.once("eot",(function(){vD&&(clearTimeout(vD),vD=null),TD._connected||TD.emit("_ready"),this._writable.removeListener("finish",CD),this._endWritable&&(yD("ending transport"),this._writable.end()),this._readable.removeListener("data",ID).removeListener("data",uD).removeListener("end",SD)})),this._connected?this._readable.on("data",uD):(this._readable.on("data",ID),process.nextTick(nD),TD.timeout&&(vD=setTimeout((function(){TD.destroy(new Error("timeout"))}),TD.timeout)))}function KD(DD,ED){ED=ED||{},TD.EventEmitter.call(this),this.server=DD,this._endWritable=!!mD.getOption(ED,"endWritable",!0),this._prefix=OD(ED.scope);var aD=DD._cache,cD=DD.service,kD=cD.hash;aD[kD]||(aD[kD]=new RD(cD,cD,kD)),this._adapter=null,this.destroyed=!1,this.draining=!1,this.pending=0,this.once("_eot",(function(DD,ED){yD("server channel EOT"),this.emit("eot",DD,ED)}))}function HD(DD,ED,aD){KD.call(this,DD,aD),this._writable=void 0;var cD,mD=this;function kD(DD){var ED,aD=DD.id,cD=sD.concat(DD.payload);try{var kD=zD(eD,cD),TD=kD.head,vD=mD._getAdapter(TD)}catch(uD){ED=gD("INVALID_HANDSHAKE_REQUEST",uD)}var nD=mD._createHandshakeResponse(ED,TD);function ID(DD){if(!mD.destroyed){if(!mD._writable)return void mD.once("_writable",(function(){ID(DD)}));mD._writable.write({id:aD,payload:[bD.toBuffer(nD),DD]})}mD._writable&&mD._endWritable&&mD._writable.end()}mD.emit("handshake",TD,nD),ED?ID(mD._encodeSystemError(ED)):mD._receive(kD.tail,vD,ID)}function TD(){mD.destroy()}function vD(DD){cD.removeListener("data",kD).removeListener("end",TD),mD.destroy(DD||!0)}process.nextTick((function(){cD=ED.call(mD,(function(DD,ED){process.nextTick((function(){DD?vD(DD):(mD._writable=ED.on("finish",vD),mD.emit("_writable"))}))})).on("data",kD).on("end",TD)}))}function QD(DD,ED,aD,cD){KD.call(this,DD,cD),this._adapter=void 0,this._writable=aD.on("finish",nD),this._readable=ED.on("data",kD).on("end",vD),this.once("_drain",(function(){this._readable.removeListener("data",kD).removeListener("data",TD).removeListener("end",vD)})).once("eot",(function(){this._writable.removeListener("finish",nD),this._endWritable&&this._writable.end()}));var mD=this;function kD(DD){var ED=DD.id;if(mD._matchesPrefix(ED)){var aD,cD=sD.concat(DD.payload);try{var vD=zD(eD,cD),nD=vD.head;mD._adapter=mD._getAdapter(nD)}catch(yD){aD=gD("INVALID_HANDSHAKE_REQUEST",yD)}var ID=mD._createHandshakeResponse(aD,nD);mD.emit("handshake",nD,ID),aD?uD(mD._encodeSystemError(aD)):(mD._readable.removeListener("data",kD).on("data",TD),mD._receive(vD.tail,mD._adapter,uD))}function uD(DD){mD.destroyed||mD._writable.write({id:ED,payload:[bD.toBuffer(ID),DD]})}}function TD(DD){var ED=DD.id;if(mD._matchesPrefix(ED)){var aD=sD.concat(DD.payload);mD._receive(aD,mD._adapter,(function(DD,aD){mD.destroyed||aD||mD._writable.write({id:ED,payload:[DD]})}))}}function vD(){mD.destroy()}function nD(){mD.destroy(!0)}}function rD(DD,ED,aD){this._msg=DD,this.headers=ED||{},this.request=aD||{}}function qD(DD,ED,aD,cD){this._msg=DD,this.headers=ED,this.error=aD,this.response=cD}function BD(DD,ED){this.channel=ED,this.locals={},this.message=DD,Object.freeze(this)}function JD(DD,ED){this._ctx=DD,this._mask=-1>>>(0|ED),this._id=0,this._n=0,this._cbs={}}function RD(DD,ED,aD,cD){this._clientSvc=DD,this._serverSvc=ED,this._hash=aD,this._isRemote=!!cD,this._readers=lD(DD,ED)}function XD(){vD.Transform.call(this,{readableObjectMode:!0}),this._id=void 0,this._buf=mD.newBuffer(0),this._bufs=[],this.on("finish",(function(){this.push(null)}))}function oD(){vD.Transform.call(this,{writableObjectMode:!0}),this.on("finish",(function(){this.push(null)}))}function LD(){vD.Transform.call(this,{readableObjectMode:!0}),this._id=void 0,this._frameCount=0,this._buf=mD.newBuffer(0),this._bufs=[],this.on("finish",(function(){this.push(null)}))}function xD(){vD.Transform.call(this,{writableObjectMode:!0}),this.on("finish",(function(){this.push(null)}))}function iD(DD){var ED=mD.newBuffer(4);return ED.writeInt32BE(DD),ED}function zD(DD,ED){var aD=new ID(ED),cD=DD._read(aD);if(!aD.isValid())throw new Error(SD("truncated %j",DD.schema()));return{head:cD,tail:aD.buf.slice(aD.pos)}}function fD(DD,ED){return DD.equals(ED)?DD:DD.createResolver(ED)}function lD(DD,ED){var aD={};return DD.messages.forEach((function(DD){var cD=DD.name,mD=ED.message(cD);try{if(!mD)throw new Error(SD("missing server message: %s",cD));if(mD.oneWay!==DD.oneWay)throw new Error(SD("inconsistent one-way message: %s",cD));aD[cD+"?"]=fD(mD.requestType,DD.requestType),aD[cD+"*"]=fD(DD.errorType,mD.errorType),aD[cD+"!"]=fD(DD.responseType,mD.responseType)}catch(kD){throw gD("INCOMPATIBLE_PROTOCOL",kD)}})),aD}function hD(DD,ED,aD,cD){Object.keys(ED).forEach((function(mD){var kD,TD,vD=ED[mD];cD?(kD=aD,TD=MD.forProtocol(vD)):(kD=MD.forProtocol(vD),TD=aD),DD[mD]=new RD(kD,TD,mD,!0)}))}function YD(DD,ED){var aD={};return Object.keys(DD).forEach((function(cD){var mD=DD[cD];if(mD._isRemote){var kD=ED?mD._serverSvc:mD._clientSvc;aD[cD]=kD.protocol}})),aD}function UD(DD){return!!DD&&"[object Error]"===Object.prototype.toString.call(DD)}function pD(DD,ED){var aD=new Error(DD);return aD.cause=ED,aD}function gD(DD,ED){var aD=pD(DD.toLowerCase().replace(/_/g," "),ED);return aD.rpcCode=ED&&ED.rpcCode?ED.rpcCode:DD,aD}function ZD(DD,ED,aD){var cD,mD,kD,TD=[];for(cD=0,mD=aD.length;cD<mD;cD++)(kD=aD[cD]).type.isValid(ED[kD.name],{errorHook:sD});var vD=TD.map((function(DD){return SD("%s = %j but expected %s",DD.path,DD.value,DD.type)})).join(", "),nD=new Error(SD("%s (%s)",DD,vD));return nD.details=TD,nD;function sD(DD,ED,aD){var cD,mD,vD,nD=[];for(cD=0,mD=DD.length;cD<mD;cD++)vD=DD[cD],isNaN(vD)?nD.push("."+vD):nD.push("["+vD+"]");TD.push({path:kD.name+nD.join(""),value:ED,type:aD})}}function OD(DD){return DD?mD.getHash(DD).readInt16BE(0)<<16:0}function dD(DD,ED){return(DD^ED)>>16===0}function DE(DD){return!(!DD||!DD.pipe)}function EE(DD,ED){var aD=DD.message(ED);if(!aD)throw new Error(SD("unknown message: %s",ED));return aD}function aE(DD){var ED,aD=[DD.wreq,DD.wres],cD=[];function mD(){var aD=cD.pop();if(aD){var kD=!1;aD.call(DD.ctx,ED,(function(aD){kD?DD.onError(pD("duplicate backward middleware call",aD)):(ED=aD,kD=!0,mD())}))}else DD.onCompletion.call(DD.ctx,ED)}!function kD(TD){var vD=!1;TD<DD.fns.length?DD.fns[TD].apply(DD.ctx,aD.concat((function(aD,nD){if(vD)DD.onError(pD("duplicate forward middleware call",aD));else{if(vD=!0,aD||DD.wres&&(void 0!==DD.wres.error||void 0!==DD.wres.response))return ED=aD,void mD();nD&&cD.push(nD),kD(++TD)}}))):DD.onTransition.apply(DD.ctx,aD.concat((function(aD){vD?DD.onError(pD("duplicate handler call",aD)):(vD=!0,ED=aD,process.nextTick(mD))})))}(0)}wD.forSchema=function(DD,ED,aD){if(aD=aD||{},!mD.isValidName(DD))throw new Error(SD("invalid message name: %s",DD));if(!Array.isArray(ED.request))throw new Error(SD("invalid message request: %s",DD));var cD=SD("%s.%sRequest",CD.namespace,mD.capitalize(DD)),kD=uD.forSchema({name:cD,type:"record",namespace:aD.namespace||"",fields:ED.request},aD);if(delete aD.vy[cD],!ED.response)throw new Error(SD("invalid message response: %s",DD));var TD=uD.forSchema(ED.response,aD);if(void 0!==ED.errors&&!Array.isArray(ED.errors))throw new Error(SD("invalid message errors: %s",DD));return new wD(DD,kD,uD.forSchema(["string"].concat(ED.errors||[]),aD),TD,!!ED["one-way"],ED.doc)},wD.prototype.schema=uD.prototype.getSchema,wD.prototype._attrs=function(DD){var ED={request:this.requestType._attrs(DD).fields,response:this.responseType._attrs(DD)},aD=this.doc;void 0!==aD&&(ED.doc=aD);var cD=this.errorType._attrs(DD);return cD.length>1&&(ED.errors=cD.slice(1)),this.oneWay&&(ED["one-way"]=!0),ED},mD.addDeprecatedGetters(wD,["name","errorType","requestType","responseType"]),wD.prototype.isOneWay=nD.deprecate((function(){return this.oneWay}),"use `.oneWay` directly instead of `.isOneWay()`"),MD.Client=AD,MD.Server=PD,MD.compatible=function(DD,ED){try{lD(DD,ED)}catch(Pa){return!1}return!0},MD.forProtocol=function(DD,ED){ED=ED||{};var aD,cD=DD.protocol;if(!cD)throw new Error("missing protocol name");if(void 0!==DD.namespace)ED.namespace=DD.namespace;else{var kD=/^(.*)\\.[^.]+$/.exec(cD);kD&&(ED.namespace=kD[1])}return cD=mD.qualify(cD,ED.namespace),DD.types&&DD.types.forEach((function(DD){uD.forSchema(DD,ED)})),DD.messages&&(aD={},Object.keys(DD.messages).forEach((function(cD){aD[cD]=wD.forSchema(cD,DD.messages[cD],ED)}))),new MD(cD,aD,ED.vy,DD)},MD.isService=function(DD){return!!DD&&DD.hasOwnProperty("_hashStr")},MD.prototype.createClient=function(DD){var ED=new AD(this,DD);return process.nextTick((function(){if(DD&&DD.server){var aD={objectMode:!0},cD=[new vD.PassThrough(aD),new vD.PassThrough(aD)];DD.server.createChannel({readable:cD[0],writable:cD[1]},aD),ED.createChannel({readable:cD[1],writable:cD[0]},aD)}else DD&&DD.transport&&ED.createChannel(DD.transport)})),ED},MD.prototype.createServer=function(DD){return new PD(this,DD)},Object.defineProperty(MD.prototype,"hash",{enumerable:!0,get:function(){return mD.bufferFrom(this._hashStr,"binary")}}),MD.prototype.message=function(DD){return this._messagesByName[DD]},MD.prototype.type=function(DD){return this._typesByName[DD]},MD.prototype.inspect=function(){return SD("<Service %j>",this.name)},mD.addDeprecatedGetters(MD,["message","messages","name","type","types"]),MD.prototype.createEmitter=nD.deprecate((function(DD,ED){ED=ED||{};var aD,cD,mD=this.createClient({cache:ED.cache,buffering:!1,strictTypes:ED.strictErrors,timeout:ED.timeout}),kD=mD.createChannel(DD,ED);return cD=kD,(aD=mD).on("error",(function(DD){cD.emit("error",DD,aD)})),kD}),"use `.createClient()` instead of `.createEmitter()`"),MD.prototype.createListener=nD.deprecate((function(DD,ED){if(ED&&ED.strictErrors)throw new Error("use `.createServer()` to support strict errors");return this._server.createChannel(DD,ED)}),"use `.createServer().createChannel()` instead of `.createListener()`"),MD.prototype.emit=nD.deprecate((function(DD,ED,aD,cD){if(!aD||!this.equals(aD.client._svc$))throw new Error("invalid emitter");var mD=aD.client;return AD.prototype.emitMessage.call(mD,DD,ED,cD&&cD.bind(this)),aD.getPending()}),"create a client via `.createClient()` to emit messages instead of `.emit()`"),MD.prototype.equals=nD.deprecate((function(DD){return MD.isService(DD)&&this.getFingerprint().equals(DD.getFingerprint())}),"equality testing is deprecated, compare the `.protocol`s instead"),MD.prototype.getFingerprint=nD.deprecate((function(DD){return mD.getHash(JSON.stringify(this.protocol),DD)}),"use `.hash` instead of `.getFingerprint()`"),MD.prototype.getSchema=nD.deprecate(uD.prototype.getSchema,"use `.protocol` instead of `.getSchema()`"),MD.prototype.on=nD.deprecate((function(DD,ED){var aD=this;return this._server.iy(DD,(function(DD,cD){return ED.call(aD,DD,this.channel,cD)})),this}),"use `.createServer().onMessage()` instead of `.on()`"),MD.prototype.subprotocol=nD.deprecate((function(){var DD=this._server,ED={strictTypes:DD._strict,cache:DD._cache},aD=new PD(DD.service,ED);return aD._handlers=Object.create(DD._handlers),new MD(this.name,this._messagesByName,this._typesByName,this.protocol,aD)}),"`.subprotocol()` will be removed in 5.1"),MD.prototype._attrs=function(DD){var ED={protocol:this.name},aD=[];this.types.forEach((function(ED){if(void 0!==ED.getName()){var cD=ED._attrs(DD);"string"!=typeof cD&&aD.push(cD)}})),aD.length&&(ED.types=aD);var cD=Object.keys(this._messagesByName);return cD.length&&(ED.messages={},cD.forEach((function(aD){ED.messages[aD]=this._messagesByName[aD]._attrs(DD)}),this)),DD&&DD.exportAttrs&&void 0!==this.doc&&(ED.doc=this.doc),ED},nD.inherits(AD,TD.EventEmitter),AD.prototype.activeChannels=function(){return this._channels$.slice()},AD.prototype.createChannel=function(DD,ED){var aD,cD=ED&&ED.objectMode;if("function"==typeof DD){var mD;mD=cD?DD:function(ED){var cD=new oD,mD=DD((function(DD,cD){if(DD)ED(DD);else{var mD=(new XD).once("error",(function(DD){aD.destroy(DD)}));ED(null,cD.pipe(mD))}}));if(mD)return cD.pipe(mD),cD},aD=new GD(this,mD,ED)}else{var kD,TD;if(DE(DD)?kD=TD=DD:(kD=DD.readable,TD=DD.writable),!cD){var vD=new LD;kD=kD.pipe(vD);var nD=new xD;nD.pipe(TD),TD=nD}aD=new tD(this,kD,TD,ED),cD||(aD.once("eot",(function(){kD.unpipe(vD),nD.unpipe(TD)})),vD.once("error",(function(DD){aD.destroy(DD)})))}var sD=this._channels$;return sD.push(aD),aD.once("_drain",(function(){sD.splice(sD.indexOf(this),1)})),this._buffering$=!1,this.emit("channel",aD),aD},AD.prototype.destroyChannels=function(DD){this._channels$.forEach((function(ED){ED.destroy(DD&&DD.noWait)}))},AD.prototype.emitMessage=function(DD,ED,aD,cD){var mD=new rD(EE(this._svc$,DD),{},ED);this._emitMessage$(mD,aD,cD)},AD.prototype.remoteProtocols=function(){return YD(this._cache$,!0)},Object.defineProperty(AD.prototype,"service",{enumerable:!0,get:function(){return this._svc$}}),AD.prototype.use=function(){var DD,ED,aD;for(DD=0,ED=arguments.length;DD<ED;DD++)aD=arguments[DD],this._fns$.push(aD.length<3?aD(this):aD);return this},AD.prototype._emitMessage$=function(DD,ED,aD){aD||"function"!==typeof ED||(aD=ED,ED=void 0);var cD=this,mD=this._channels$,kD=mD.length;if(kD){var TD;if(void 0===(ED=ED||{}).timeout&&(ED.timeout=this._timeout$),1===kD)TD=mD[0];else if(this._policy$){if(!(TD=this._policy$(this._channels$.slice())))return void yD("policy returned no channel, skipping call")}else TD=mD[Math.floor(Math.random()*kD)];TD._emit(DD,ED,(function(DD,ED){var mD=this,kD=mD.message.errorType;if(DD)return cD._strict$&&(DD=kD.clone(DD.message,{wrapUnions:!0})),void TD(DD);function TD(DD,ED){aD?aD.call(mD,DD,ED):DD&&cD.emit("error",DD)}ED?(DD=ED.error,cD._strict$||(void 0===DD?DD=null:uD.isType(kD,"union:unwrapped")?"string"==typeof DD&&(DD=new Error(DD)):DD&&DD.string&&"string"==typeof DD.string&&(DD=new Error(DD.string))),TD(DD,ED.response)):TD()}))}else if(this._buffering$)yD("no active client channels, buffering call"),this.once("channel",(function(){this._emitMessage$(DD,ED,aD)}));else{var vD=new Error("no active channels");process.nextTick((function(){aD?aD.call(new BD(DD._msg),vD):cD.emit("error",vD)}))}},AD.prototype._createMessageHandler$=function(DD){var ED=DD.requestType.getFields().map((function(DD){return DD.getName()})),aD="return function "+DD.name+"(";return ED.length&&(aD+=ED.join(", ")+", "),aD+="opts, cb) {\\n",aD+="  var req = {",aD+=ED.map((function(DD){return DD+": "+DD})).join(", "),aD+="};\\n",aD+="  return this.emitMessage(\'"+DD.name+"\', req, opts, cb);\\n",aD+="};",new Function(aD)()},nD.inherits(PD,TD.EventEmitter),PD.prototype.activeChannels=function(){return mD.objectValues(this._channels)},PD.prototype.createChannel=function(DD,ED){var aD,cD=ED&&ED.objectMode;if("function"==typeof DD){var mD;mD=cD?DD:function(ED){var cD=(new XD).once("error",(function(DD){aD.destroy(DD)}));return DD((function(DD,aD){if(DD)ED(DD);else{var cD=new oD;cD.pipe(aD),ED(null,cD)}})).pipe(cD)},aD=new HD(this,mD,ED)}else{var kD,TD;if(DE(DD)?kD=TD=DD:(kD=DD.readable,TD=DD.writable),!cD){var vD=new LD;kD=kD.pipe(vD);var nD=new xD;nD.pipe(TD),TD=nD}aD=new QD(this,kD,TD,ED),cD||(aD.once("eot",(function(){kD.unpipe(vD),nD.unpipe(TD)})),vD.once("error",(function(DD){aD.destroy(DD)})))}this.listeners("error").length||this.on("error",this._onError);var sD=this._nextChannelId++,ID=this._channels;return ID[sD]=aD.once("eot",(function(){delete ID[sD]})),this.emit("channel",aD),aD},PD.prototype.iy=function(DD,ED){return EE(this.service,DD),this._handlers[DD]=ED,this},PD.prototype.remoteProtocols=function(){return YD(this._cache,!1)},PD.prototype.use=function(){var DD,ED,aD;for(DD=0,ED=arguments.length;DD<ED;DD++)aD=arguments[DD],this._fns.push(aD.length<3?aD(this):aD);return this},PD.prototype._createMessageHandler=function(DD){var ED=DD.name,aD=DD.requestType.fields,cD=aD.length,mD=aD.length?", "+aD.map((function(DD){return"req."+DD.name})).join(", "):"",kD="return function (handler) {\\n";return kD+="  if (handler.length > "+cD+") {\\n",kD+="    return this.onMessage(\'"+ED+"\', function (req, cb) {\\n",kD+="      return handler.call(this"+mD+", cb);\\n",kD+="    });\\n",kD+="  } else {\\n",kD+="    return this.onMessage(\'"+ED+"\', function (req) {\\n",kD+="      return handler.call(this"+mD+");\\n",kD+="    });\\n",kD+="  }\\n",kD+="};\\n",new Function(kD)()},PD.prototype._onError=function(DD){this._silent||"UNKNOWN_PROTOCOL"===DD.rpcCode||(console.error(),DD.rpcCode?(console.error(DD.rpcCode),console.error(DD.cause)):(console.error("INTERNAL_SERVER_ERROR"),console.error(DD)))},nD.inherits(ND,TD.EventEmitter),ND.prototype.destroy=function(DD){yD("destroying client channel"),this.draining||(this.draining=!0,this.emit("_drain"));var ED=this._registry,aD=this.pending;DD&&ED.clear(),DD||!aD?UD(DD)?(yD("fatal client channel error: %s",DD),this.emit("_eot",aD,DD)):this.emit("_eot",aD):yD("client channel entering drain mode (%s pending)",aD)},ND.prototype.ping=function(DD,ED){ED||"function"!=typeof DD||(ED=DD,DD=void 0);var aD=this,cD=new rD(WD);this._emit(cD,{timeout:DD},(function(DD){ED?ED.call(aD,DD):DD&&aD.destroy(DD)}))},ND.prototype._createHandshakeRequest=function(DD,ED){var aD=this.client._svc$;return{clientHash:aD.hash,clientProtocol:ED?null:JSON.stringify(aD.protocol),serverHash:DD._hash}},ND.prototype._emit=function(DD,ED,aD){var cD=DD._msg,mD=cD.oneWay?void 0:new qD(cD,{}),kD=new BD(cD,this),TD=this;function vD(DD,aD,mD){var kD,vD;if(TD.destroyed)kD=new Error("channel destroyed");else try{vD=DD.toBuffer()}catch(ID){kD=ZD(SD("invalid %j request",cD.name),DD,[{name:"headers",type:jD},{name:"request",type:cD.requestType}])}if(kD)mD(kD);else{var nD=ED&&void 0!==ED.timeout?ED.timeout:TD.timeout,sD=TD._registry.add(nD,(function(DD,ED,kD){if(!DD&&!cD.oneWay)try{kD._decodeResponse(ED,aD,cD)}catch(ID){DD=ID}mD(DD)}));sD|=TD._prefix,yD("sending message %s",sD),TD._send(sD,vD,!!cD&&cD.oneWay)}}function nD(DD){TD.pending--,aD.call(kD,DD,mD),!TD.draining||TD.destroyed||TD.pending||TD.destroy()}function sD(DD){TD.client.emit("error",DD,TD)}this.pending++,process.nextTick((function(){if(cD.name){TD.emit("outgoingCall",kD,ED);var aD=TD.client._fns$;yD("starting client middleware chain (%s middleware)",aD.length),aE({fns:aD,ctx:kD,wreq:DD,wres:mD,onTransition:vD,onCompletion:nD,onError:sD})}else vD(DD,mD,nD)}))},ND.prototype._getAdapter=function(DD){var ED=DD.serverHash,aD=this.client._cache$,cD=aD[ED];if(cD)return cD;var mD=JSON.parse(DD.serverProtocol),kD=MD.forProtocol(mD);return cD=new RD(this.client._svc$,kD,ED,!0),aD[ED]=cD},ND.prototype._matchesPrefix=function(DD){return dD(DD,this._prefix)},ND.prototype._send=mD.abstractFunction,mD.addDeprecatedGetters(ND,["pending","timeout"]),ND.prototype.getCache=nD.deprecate((function(){return this.client._cache$}),"use `.remoteProtocols()` instead of `.getCache()`"),ND.prototype.getProtocol=nD.deprecate((function(){return this.client._svc$}),"use `.service` instead or `.getProtocol()`"),ND.prototype.isDestroyed=nD.deprecate((function(){return this.destroyed}),"use `.destroyed` instead of `.isDestroyed`"),nD.inherits(GD,ND),GD.prototype._send=function(DD,ED){var aD=this._registry.get(DD),cD=this._adapter,mD=this;return process.nextTick((function kD(TD){if(mD.destroyed)return;var vD=mD._createHandshakeRequest(cD,!TD),nD=mD._writableFactory.call(mD,(function(DD,ED){DD?aD(DD):ED.on("data",(function(DD){yD("received response %s",DD.id);var ED=sD.concat(DD.payload);try{var TD=zD(bD,ED),nD=TD.head;nD.serverHash&&(cD=mD._getAdapter(nD))}catch(uD){return void aD(uD)}var ID=nD.match;yD("handshake match: %s",ID),mD.emit("handshake",vD,nD),"NONE"===ID?process.nextTick((function(){kD(!0)})):(mD._adapter=cD,aD(null,TD.tail,cD))}))}));if(!nD)return void aD(new Error("invalid writable stream"));nD.write({id:DD,payload:[eD.toBuffer(vD),ED]}),mD._endWritable&&nD.end()})),!0},nD.inherits(tD,ND),tD.prototype._emit=function(){if(this._connected||this.draining)ND.prototype._emit.apply(this,arguments);else{yD("queuing request");var DD,ED,aD=[];for(DD=0,ED=arguments.length;DD<ED;DD++)aD.push(arguments[DD]);this.once("_ready",(function(){this._emit.apply(this,aD)}))}},tD.prototype._send=function(DD,ED,aD){if(aD){var cD=this;process.nextTick((function(){cD._registry.get(DD)(null,mD.bufferFrom([0,0,0]),cD._adapter)}))}return this._writable.write({id:DD,payload:[ED]})},nD.inherits(KD,TD.EventEmitter),KD.prototype.destroy=function(DD){this.draining||(this.draining=!0,this.emit("_drain")),!DD&&this.pending||(this.destroyed=!0,UD(DD)?(yD("fatal server channel error: %s",DD),this.emit("_eot",this.pending,DD)):this.emit("_eot",this.pending))},KD.prototype._createHandshakeResponse=function(DD,ED){var aD=this.server.service,cD=aD.hash,mD=ED&&ED.serverHash.equals(cD);return{match:DD?"NONE":mD?"BOTH":"CLIENT",serverProtocol:mD?null:JSON.stringify(aD.protocol),serverHash:mD?null:cD}},KD.prototype._getAdapter=function(DD){var ED=DD.clientHash,aD=this.server._cache[ED];if(aD)return aD;if(!DD.clientProtocol)throw gD("UNKNOWN_PROTOCOL");var cD=JSON.parse(DD.clientProtocol);return aD=new RD(MD.forProtocol(cD),this.server.service,ED,!0),this.server._cache[ED]=aD},KD.prototype._matchesPrefix=function(DD){return dD(DD,this._prefix)},KD.prototype._receive=function(DD,ED,aD){var cD,mD=this;try{cD=ED._decodeRequest(DD)}catch(ID){return void aD(mD._encodeSystemError(gD("INVALID_REQUEST",ID)))}var kD=cD._msg,TD=new qD(kD,{});if(!kD.name)return TD.response=null,void aD(TD.toBuffer(),!1);var vD=new BD(kD,this);mD.emit("incomingCall",vD);var nD=this.server._fns;function sD(DD){mD.server.emit("error",DD,mD)}yD("starting server middleware chain (%s middleware)",nD.length),mD.pending++,aE({fns:nD,ctx:vD,wreq:cD,wres:TD,onTransition:function(DD,ED,aD){var cD=mD.server._handlers[kD.name];if(cD){var TD=!kD.oneWay;try{TD?cD.call(vD,DD.request,(function(DD,cD){TD=!1,ED.error=DD,ED.response=cD,aD()})):(cD.call(vD,DD.request),aD())}catch(Pa){TD?(TD=!1,aD(Pa)):sD(Pa)}}else{var nD=mD.server._defaultHandler;if(nD)nD.call(vD,DD,ED,aD);else{var ID=new Error(SD("no handler for %s",kD.name));aD(gD("NOT_IMPLEMENTED",ID))}}},onCompletion:function(DD){mD.pending--;var ED,cD=mD.server;if(!DD){var vD=TD.error;cD._strict||(UD(vD)?TD.error=kD.errorType.clone(vD.message,{wrapUnions:!0}):null===vD&&(vD=TD.error=void 0),void 0===vD&&void 0===TD.response&&kD.responseType.isValid(null)&&(TD.response=null));try{ED=TD.toBuffer()}catch(ID){DD=void 0!==TD.error?ZD(SD("invalid %j error",kD.name),TD,[{name:"headers",type:jD},{name:"error",type:kD.errorType}]):ZD(SD("invalid %j response",kD.name),TD,[{name:"headers",type:jD},{name:"response",type:kD.responseType}])}}ED?void 0!==vD&&cD.emit("error",gD("APPLICATION_ERROR",vD)):ED=mD._encodeSystemError(DD,TD.headers);aD(ED,kD.oneWay),mD.draining&&!mD.pending&&mD.destroy()},onError:sD})},mD.addDeprecatedGetters(KD,["pending"]),KD.prototype.getCache=nD.deprecate((function(){return this.server._cache}),"use `.remoteProtocols()` instead of `.getCache()`"),KD.prototype.getProtocol=nD.deprecate((function(){return this.server.service}),"use `.service` instead of `.getProtocol()`"),KD.prototype.isDestroyed=nD.deprecate((function(){return this.destroyed}),"use `.destroyed` instead of `.isDestroyed`"),KD.prototype._encodeSystemError=function(DD,ED){var aD,cD,kD=this.server;if(kD.emit("error",DD,this),kD._sysErrFormatter?aD=kD._sysErrFormatter.call(this,DD):DD.rpcCode&&(aD=DD.message),ED)try{cD=jD.toBuffer(ED)}catch(TD){kD.emit("error",TD,this)}return sD.concat([cD||mD.bufferFrom([0]),mD.bufferFrom([1,0]),VD.toBuffer(aD||"internal server error")])},nD.inherits(HD,KD),nD.inherits(QD,KD),rD.prototype.toBuffer=function(){var DD=this._msg;return sD.concat([jD.toBuffer(this.headers),VD.toBuffer(DD.name),DD.requestType.toBuffer(this.request)])},qD.prototype.toBuffer=function(){var DD=jD.toBuffer(this.headers),ED=void 0!==this.error;return sD.concat([DD,FD.toBuffer(ED),ED?this._msg.errorType.toBuffer(this.error):this._msg.responseType.toBuffer(this.response)])},JD.prototype.get=function(DD){return this._cbs[DD&this._mask]},JD.prototype.add=function(DD,ED){this._id=this._id+1&this._mask;var aD,cD=this,mD=this._id;return DD>0&&(aD=setTimeout((function(){kD(new Error("timeout"))}),DD)),this._cbs[mD]=kD,this._n++,mD;function kD(){cD._cbs[mD]&&(delete cD._cbs[mD],cD._n--,aD&&clearTimeout(aD),ED.apply(cD._ctx,arguments))}},JD.prototype.clear=function(){Object.keys(this._cbs).forEach((function(DD){this._cbs[DD](new Error("interrupted"))}),this)},RD.prototype._decodeRequest=function(DD){var ED,aD,cD=new ID(DD),mD=jD._read(cD),kD=VD._read(cD);if(kD?(ED=this._serverSvc.message(kD),aD=this._readers[kD+"?"]._read(cD)):ED=WD,!cD.isValid())throw new Error(SD("truncated %s request",kD||"ping$"));return new rD(ED,mD,aD)},RD.prototype._decodeResponse=function(DD,ED,aD){var cD=new ID(DD);mD.copyOwnProperties(jD._read(cD),ED.headers,!0);var kD=FD._read(cD),TD=aD.name;if(TD){var vD=this._readers[TD+(kD?"*":"!")];if(aD=this._clientSvc.message(TD),kD?ED.error=vD._read(cD):ED.response=vD._read(cD),!cD.isValid())throw new Error(SD("truncated %s response",TD))}else aD=WD},nD.inherits(XD,vD.Transform),XD.prototype._transform=function(DD,ED,aD){var cD;for(DD=sD.concat([this._buf,DD]);DD.length>=4&&DD.length>=(cD=DD.readInt32BE(0))+4;){if(cD)this._bufs.push(DD.slice(4,cD+4));else{var mD=this._bufs;this._bufs=[],this.push({id:null,payload:mD})}DD=DD.slice(cD+4)}this._buf=DD,aD()},XD.prototype._flush=function(DD){if(this._buf.length||this._bufs.length){var ED=this._bufs.slice();ED.unshift(this._buf);var aD=gD("TRAILING_DATA");aD.trailingData=sD.concat(ED).toString(),this.emit("error",aD)}DD()},nD.inherits(oD,vD.Transform),oD.prototype._transform=function(DD,ED,aD){var cD,mD,kD,TD=DD.payload;for(cD=0,mD=TD.length;cD<mD;cD++)kD=TD[cD],this.push(iD(kD.length)),this.push(kD);this.push(iD(0)),aD()},nD.inherits(LD,vD.Transform),LD.prototype._transform=function(DD,ED,aD){for(DD=sD.concat([this._buf,DD]);;){if(void 0===this._id){if(DD.length<8)return this._buf=DD,void aD();this._id=DD.readInt32BE(0),this._frameCount=DD.readInt32BE(4),DD=DD.slice(8)}for(var cD;this._frameCount&&DD.length>=4&&DD.length>=(cD=DD.readInt32BE(0))+4;)this._frameCount--,this._bufs.push(DD.slice(4,cD+4)),DD=DD.slice(cD+4);if(this._frameCount)return this._buf=DD,void aD();var mD={id:this._id,payload:this._bufs};this._bufs=[],this._id=void 0,this.push(mD)}},LD.prototype._flush=XD.prototype._flush,nD.inherits(xD,vD.Transform),xD.prototype._transform=function(DD,ED,aD){var cD,kD,TD=DD.payload,vD=TD.length;for((cD=mD.newBuffer(8)).writeInt32BE(DD.id,0),cD.writeInt32BE(vD,4),this.push(cD),kD=0;kD<vD;kD++)cD=TD[kD],this.push(iD(cD.length)),this.push(cD);aD()},DD.exports={Adapter:RD,HANDSHAKE_REQUEST_TYPE:eD,HANDSHAKE_RESPONSE_TYPE:bD,Message:wD,ny:JD,Service:MD,discoverProtocol:function(DD,ED,aD){var cD;void 0===aD&&"function"==typeof ED&&(aD=ED,ED=void 0),new MD({protocol:"Empty"},CD).createClient({timeout:ED&&ED.timeout}).createChannel(DD,{scope:ED&&ED.scope,endWritable:"function"==typeof DD}).once("handshake",(function(DD,ED){cD=ED.serverProtocol,this.destroy(!0)})).once("eot",(function(DD,ED){ED&&!/interrupted/.test(ED)?aD(ED):aD(null,JSON.parse(cD))}))},streams:{FrameDecoder:XD,FrameEncoder:oD,NettyDecoder:LD,NettyEncoder:xD}}},472:(DD,ED,aD)=>{var cD=aD(479),mD=aD(30),kD=aD(484),TD=aD(53).format,vD={date:{type:"int",logicalType:"date"},decimal:{type:"bytes",logicalType:"decimal"},time_ms:{type:"long",logicalType:"time-millis"},timestamp_ms:{type:"long",logicalType:"timestamp-millis"}};function nD(DD,ED,aD){function mD(DD,aD){ED.importHook(DD,"idl",(function(cD,vD){if(cD)aD(cD);else if(void 0!==vD){try{var nD=new sD(vD,ED)._readProtocol(vD,ED)}catch(cD){return cD.path=DD,void aD(cD)}!function(DD,aD,vD,nD){var sD=[];function ID(){var uD=aD.shift();if(uD){var SD=kD.join(vD,uD.name);"idl"===uD.kind?mD(SD,(function(DD,ED){DD?nD(DD):(ED&&sD.push(ED),ID())})):ED.importHook(SD,uD.kind,(function(DD,ED){if(DD)nD(DD);else switch(uD.kind){case"protocol":case"schema":if(void 0===ED)return void ID();try{var aD=JSON.parse(ED)}catch(DD){return DD.path=SD,void nD(DD)}var cD="schema"===uD.kind?{types:[aD]}:aD;return sD.push(cD),void ID();default:nD(new Error(TD("invalid import kind: %s",uD.kind)))}}))}else{sD.reverse();try{sD.forEach((function(ED){!function(DD,ED){var aD=ED.types||[];aD.reverse(),aD.forEach((function(aD){DD.types||(DD.types=[]),void 0===aD.namespace&&(aD.namespace=yD(ED)||""),DD.types.unshift(aD)})),Object.keys(ED.messages||{}).forEach((function(aD){if(DD.messages||(DD.messages={}),DD.messages[aD])throw new Error(TD("duplicate message: %s",aD));DD.messages[aD]=ED.messages[aD]}))}(DD,ED)}))}catch(cD){return void nD(cD)}nD(null,DD)}}ID()}(nD.protocol,nD.imports,kD.dirname(DD),aD)}else aD()}))}aD||"function"!=typeof ED||(aD=ED,ED=void 0),(ED=ED||{}).importHook||(ED.importHook=cD.createImportHook()),mD(DD,(function(DD,ED){if(DD)aD(DD);else if(ED){var cD=ED.types;if(cD){var mD=yD(ED)||"";cD.forEach((function(DD){DD.namespace===mD&&delete DD.namespace}))}aD(null,ED)}else aD(new Error("empty root import"))}))}function sD(DD,ED){ED=ED||{},this._tk=new ID(DD),this._ackVoidMessages=!!ED.ackVoidMessages,this._implicitTags=!ED.delimitedCollections,this._typeRefs=ED.typeRefs||vD}function ID(DD){this._str=DD,this.pos=0}function uD(DD){for(var ED=DD.replace(/^[ \\t]+|[ \\t]+$/g,"").split("\\n").map((function(DD,ED){return ED?DD.replace(/^\\s*\\*\\s?/,""):DD}));ED.length&&!ED[0];)ED.shift();for(;ED.length&&!ED[ED.length-1];)ED.pop();return ED.join("\\n")}function yD(DD){if(DD.namespace)return DD.namespace;var ED=/^(.*)\\.[^.]+$/.exec(DD.protocol);return ED?ED[1]:void 0}sD.readProtocol=function(DD,ED){var aD=new sD(DD,ED)._readProtocol();if(aD.imports.length)throw new Error("unresolvable import");return aD.protocol},sD.readSchema=function(DD,ED){var aD=new sD(DD,ED),cD=aD._readJavadoc(),mD=aD._readType(void 0===cD?{}:{doc:cD},!0);return aD._tk.next({id:"(eof)"}),mD},sD.prototype._readProtocol=function(){var DD,ED=this._tk,aD=[],cD=[],mD={};this._readImports(aD);var kD={},vD=this._readJavadoc();for(void 0!==vD&&(kD.doc=vD),this._readAnnotations(kD),ED.next({val:"protocol"}),ED.next({val:"{",silent:!0})||(kD.protocol=ED.next({id:"name"}).val,ED.next({val:"{"}));!ED.next({val:"}",silent:!0});)if(!this._readImports(aD)){var nD=this._readJavadoc(),sD=this._readType({},!0),ID=this._readImports(aD,!0),uD=void 0;if(DD=ED.pos,!ID&&(uD=this._readMessage(sD))){void 0!==nD&&void 0===uD.schema.doc&&(uD.schema.doc=nD);var yD=!1;if("void"!==uD.schema.response&&"void"!==uD.schema.response.type||(yD=!this._ackVoidMessages&&!uD.schema.errors,"void"===uD.schema.response?uD.schema.response="null":uD.schema.response.type="null"),yD&&(uD.schema["one-way"]=!0),mD[uD.name])throw new Error(TD("duplicate message: %s",uD.name));mD[uD.name]=uD.schema}else nD&&("string"==typeof sD?sD={doc:nD,type:sD}:void 0===sD.doc&&(sD.doc=nD)),cD.push(sD),ED.pos=DD,ED.next({val:";",silent:!0});nD=void 0}return ED.next({id:"(eof)"}),cD.length&&(kD.types=cD),Object.keys(mD).length&&(kD.messages=mD),{protocol:kD,imports:aD}},sD.prototype._readAnnotations=function(DD){for(var ED=this._tk;ED.next({val:"@",silent:!0});){for(var aD=[];!ED.next({val:"(",silent:!0});)aD.push(ED.next().val);DD[aD.join("")]=ED.next({id:"json"}).val,ED.next({val:")"})}},sD.prototype._readMessage=function(DD){var ED=this._tk,aD={request:[],response:DD};this._readAnnotations(aD);var cD=ED.next().val;if("("===ED.next().val){if(!ED.next({val:")",silent:!0}))do{aD.request.push(this._readField())}while(!ED.next({val:")",silent:!0})&&ED.next({val:","}));var mD=ED.next();switch(mD.val){case"throws":aD.errors=[];do{aD.errors.push(this._readType())}while(!ED.next({val:";",silent:!0})&&ED.next({val:","}));break;case"oneway":aD["one-way"]=!0,ED.next({val:";"});break;case";":break;default:throw ED.error("invalid message suffix",mD)}return{name:cD,schema:aD}}},sD.prototype._readJavadoc=function(){var DD=this._tk.next({id:"javadoc",emitJavadoc:!0,silent:!0});if(DD)return DD.val},sD.prototype._readField=function(){var DD=this._tk,ED=this._readJavadoc(),aD={type:this._readType()};return void 0!==ED&&void 0===aD.doc&&(aD.doc=ED),this._readAnnotations(aD),aD.name=DD.next({id:"name"}).val,DD.next({val:"=",silent:!0})&&(aD.default=DD.next({id:"json"}).val),aD},sD.prototype._readType=function(DD,ED){switch(DD=DD||{},this._readAnnotations(DD),DD.type=this._tk.next({id:"name"}).val,DD.type){case"record":case"error":return this._readRecord(DD);case"fixed":return this._readFixed(DD);case"enum":return this._readEnum(DD,ED);case"map":return this._readMap(DD);case"array":return this._readArray(DD);case"union":if(Object.keys(DD).length>1)throw new Error("union annotations are not supported");return this._readUnion();default:var aD=this._typeRefs[DD.type];return aD&&(delete DD.type,mD.copyOwnProperties(aD,DD)),Object.keys(DD).length>1?DD:DD.type}},sD.prototype._readFixed=function(DD){var ED=this._tk;return ED.next({val:"(",silent:!0})||(DD.name=ED.next({id:"name"}).val,ED.next({val:"("})),DD.size=parseInt(ED.next({id:"number"}).val),ED.next({val:")"}),DD},sD.prototype._readMap=function(DD){var ED=this._tk,aD=this._implicitTags,cD=void 0===ED.next({val:"<",silent:aD});return DD.values=this._readType(),ED.next({val:">",silent:cD}),DD},sD.prototype._readArray=function(DD){var ED=this._tk,aD=this._implicitTags,cD=void 0===ED.next({val:"<",silent:aD});return DD.items=this._readType(),ED.next({val:">",silent:cD}),DD},sD.prototype._readEnum=function(DD,ED){var aD=this._tk;aD.next({val:"{",silent:!0})||(DD.name=aD.next({id:"name"}).val,aD.next({val:"{"})),DD.symbols=[];do{DD.symbols.push(aD.next().val)}while(!aD.next({val:"}",silent:!0})&&aD.next({val:","}));return ED&&aD.next({val:"=",silent:!0})&&(DD.default=aD.next().val,aD.next({val:";"})),DD},sD.prototype._readUnion=function(){var DD=this._tk,ED=[];DD.next({val:"{"});do{ED.push(this._readType())}while(!DD.next({val:"}",silent:!0})&&DD.next({val:","}));return ED},sD.prototype._readRecord=function(DD){var ED=this._tk;for(ED.next({val:"{",silent:!0})||(DD.name=ED.next({id:"name"}).val,ED.next({val:"{"})),DD.fields=[];!ED.next({val:"}",silent:!0});)DD.fields.push(this._readField()),ED.next({val:";"});return DD},sD.prototype._readImports=function(DD,ED){for(var aD=this._tk,cD=0,mD=aD.pos;aD.next({val:"import",silent:!0});){if(!cD&&ED&&aD.next({val:"(",silent:!0}))return void(aD.pos=mD);var kD=aD.next({id:"name"}).val,TD=JSON.parse(aD.next({id:"string"}).val);aD.next({val:";"}),DD.push({kind:kD,name:TD}),cD++}return cD},ID.prototype.next=function(DD){var ED,aD={pos:this.pos,id:void 0,val:void 0},cD=this._skip(DD&&DD.emitJavadoc);if("string"==typeof cD)aD.id="javadoc",aD.val=cD;else{var mD=this.pos,kD=this._str,vD=kD.charAt(mD);if(vD)if(DD&&"json"===DD.id?(aD.id="json",this.pos=this._endOfJson()):\'"\'===vD?(aD.id="string",this.pos=this._endOfString()):/[0-9]/.test(vD)?(aD.id="number",this.pos=this._endOf(/[0-9]/)):/[`A-Za-z_.]/.test(vD)?(aD.id="name",this.pos=this._endOf(/[`A-Za-z0-9_.]/)):(aD.id="operator",this.pos=mD+1),aD.val=kD.slice(mD,this.pos),"json"===aD.id)try{aD.val=JSON.parse(aD.val)}catch(ED){throw this.error("invalid JSON",aD)}else"name"===aD.id&&(aD.val=aD.val.replace(/`/g,""));else aD.id="(eof)"}if(DD&&DD.id&&DD.id!==aD.id?ED=this.error(TD("expected ID %s",DD.id),aD):DD&&DD.val&&DD.val!==aD.val&&(ED=this.error(TD("expected value %s",DD.val),aD)),ED){if(DD&&DD.silent)return void(this.pos=aD.pos);throw ED}return aD},ID.prototype.error=function(DD,ED){var aD,cD="number"!=typeof ED,mD=cD?ED.pos:ED,kD=this._str,vD=1,nD=0;for(aD=0;aD<mD;aD++)"\\n"===kD.charAt(aD)&&(vD++,nD=aD);var sD=cD?TD("invalid token %j: %s",ED,DD):DD,ID=new Error(sD);return ID.token=cD?ED:void 0,ID.lineNum=vD,ID.colNum=mD-nD,ID},ID.prototype._skip=function(DD){for(var ED,aD,cD=this._str,mD=!1;(aD=cD.charAt(this.pos))&&/\\s/.test(aD);)this.pos++;if(ED=this.pos,"/"===aD)switch(cD.charAt(this.pos+1)){case"/":for(this.pos+=2;(aD=cD.charAt(this.pos))&&"\\n"!==aD;)this.pos++;return this._skip(DD);case"*":for(this.pos+=2,"*"===cD.charAt(this.pos)&&(mD=!0);aD=cD.charAt(this.pos++);)if("*"===aD&&"/"===cD.charAt(this.pos))return this.pos++,mD&&DD?uD(cD.slice(ED+3,this.pos-2)):this._skip(DD);throw this.error("unterminated comment",ED)}},ID.prototype._endOf=function(DD){for(var ED=this.pos,aD=this._str;DD.test(aD.charAt(ED));)ED++;return ED},ID.prototype._endOfString=function(){for(var DD,ED=this.pos+1,aD=this._str;DD=aD.charAt(ED);){if(\'"\'===DD)return ED+1;"\\\\"===DD?ED+=2:ED++}throw this.error("unterminated string",ED-1)},ID.prototype._endOfJson=function(){var DD=mD.jsonEnd(this._str,this.pos);if(DD<0)throw this.error("invalid JSON",DD);return DD},DD.exports={Tokenizer:ID,assembleProtocol:nD,read:function(DD){var ED;if("string"==typeof DD&&~DD.indexOf(kD.sep)&&cD.existsSync(DD)){var aD=cD.readFileSync(DD,{encoding:"utf8"});try{return JSON.parse(aD)}catch(Pa){nD(DD,{importHook:cD.createSyncImportHook()},(function(DD,cD){ED=DD?aD:cD}))}}else ED=DD;if("string"!=typeof ED||"null"===ED)return ED;try{return JSON.parse(ED)}catch(Pa){try{return sD.readProtocol(ED)}catch(Pa){try{return sD.readSchema(ED)}catch(Pa){return ED}}}},readProtocol:sD.readProtocol,readSchema:sD.readSchema}},23:(DD,ED,aD)=>{var cD=aD(30),mD=aD(32),kD=aD(53),TD=mD.du,vD=cD.Tap,nD=kD.debuglog("avsc:types"),sD=kD.format,ID={array:rD,boolean:eD,bytes:PD,double:MD,enum:KD,error:qD,fixed:HD,float:wD,int:bD,long:WD,map:QD,null:VD,record:qD,string:AD},uD=new cD.Lcg,yD=new vD(TD.allocUnsafeSlow(1024)),SD=null,CD=[];function FD(DD,ED){var aD;if(SD?(aD=SD,CD.push([SD,this]),SD=null):aD=this,this._hash=new oD,this.name=void 0,this.aliases=void 0,this.doc=DD&&DD.doc?""+DD.doc:void 0,DD){var cD=DD.name,mD=void 0===DD.namespace?ED&&ED.namespace:DD.namespace;if(void 0!==cD){if(zD(cD=pD(cD,mD)))throw new Error(sD("cannot rename primitive type: %j",cD));var kD=ED&&ED.vy;if(kD){if(void 0!==kD[cD])throw new Error(sD("duplicate type name: %s",cD));kD[cD]=aD}}else if(ED&&ED.noAnonymousTypes)throw new Error(sD("missing name property in schema: %j",DD));this.name=cD,this.aliases=DD.aliases?DD.aliases.map((function(DD){return pD(DD,mD)})):[]}}function jD(DD){FD.call(this),this._branchConstructor=this._createBranchConstructor(),DD||Object.freeze(this)}function VD(){jD.call(this)}function eD(){jD.call(this)}function bD(){jD.call(this)}function WD(){jD.call(this)}function wD(){jD.call(this)}function MD(){jD.call(this)}function AD(){jD.call(this)}function PD(){jD.call(this)}function ND(DD,ED){if(FD.call(this),!Array.isArray(DD))throw new Error(sD("non-array union schema: %j",DD));if(!DD.length)throw new Error("empty union");this.types=Object.freeze(DD.map((function(DD){return FD.forSchema(DD,ED)}))),this._branchIndices={},this.types.forEach((function(DD,ED){if(FD.isType(DD,"union"))throw new Error("unions cannot be directly nested");var aD=DD.branchName;if(void 0!==this._branchIndices[aD])throw new Error(sD("duplicate union branch name: %j",aD));this._branchIndices[aD]=ED}),this)}function GD(DD,ED){ND.call(this,DD,ED),this._dynamicBranches=null,this._bucketIndices={},this.types.forEach((function(DD,ED){if(FD.isType(DD,"abstract","logical"))this._dynamicBranches||(this._dynamicBranches=[]),this._dynamicBranches.push({index:ED,type:DD});else{var aD=gD(DD);if(void 0!==this._bucketIndices[aD])throw new Error(sD("ambiguous unwrapped union: %j",this));this._bucketIndices[aD]=ED}}),this),Object.freeze(this)}function tD(DD,ED){ND.call(this,DD,ED),Object.freeze(this)}function KD(DD,ED){if(FD.call(this,DD,ED),!Array.isArray(DD.symbols)||!DD.symbols.length)throw new Error(sD("invalid enum symbols: %j",DD.symbols));if(this.symbols=Object.freeze(DD.symbols.slice()),this._indices={},this.symbols.forEach((function(DD,ED){if(!cD.isValidName(DD))throw new Error(sD("invalid %s symbol: %j",this,DD));if(void 0!==this._indices[DD])throw new Error(sD("duplicate %s symbol: %j",this,DD));this._indices[DD]=ED}),this),this.default=DD.default,void 0!==this.default&&void 0===this._indices[this.default])throw new Error(sD("invalid %s default: %j",this,this.default));this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function HD(DD,ED){if(FD.call(this,DD,ED),DD.size!==(0|DD.size)||DD.size<0)throw new Error(sD("invalid %s size",this.branchName));this.size=0|DD.size,this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function QD(DD,ED){if(FD.call(this),!DD.values)throw new Error(sD("missing map values: %j",DD));this.valuesType=FD.forSchema(DD.values,ED),this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function rD(DD,ED){if(FD.call(this),!DD.items)throw new Error(sD("missing array items: %j",DD));this.itemsType=FD.forSchema(DD.items,ED),this._branchConstructor=this._createBranchConstructor(),Object.freeze(this)}function qD(DD,ED){var aD=(ED=ED||{}).namespace;if(void 0!==DD.namespace)ED.namespace=DD.namespace;else if(DD.name){var mD=cD.impliedNamespace(DD.name);void 0!==mD&&(ED.namespace=mD)}if(FD.call(this,DD,ED),!Array.isArray(DD.fields))throw new Error(sD("non-array record fields: %j",DD.fields));if(cD.hasDuplicates(DD.fields,(function(DD){return DD.name})))throw new Error(sD("duplicate field name: %j",DD.fields));this._fieldsByName={},this.fields=Object.freeze(DD.fields.map((function(DD){var aD=new RD(DD,ED);return this._fieldsByName[aD.name]=aD,aD}),this)),this._branchConstructor=this._createBranchConstructor(),this._isError="error"===DD.type,this.recordConstructor=this._createConstructor(ED.errorStackTraces,ED.omitRecordMethods),this._read=this._createReader(),this._skip=this._createSkipper(),this._write=this._createWriter(),this._check=this._createChecker(),ED.namespace=aD,Object.freeze(this)}function BD(DD,ED){this._logicalTypeName=DD.logicalType,FD.call(this),SD=this;try{this._underlyingType=FD.forSchema(DD,ED)}finally{SD=null;var aD=CD.length;aD&&CD[aD-1][0]===this&&CD.pop()}FD.isType(this.underlyingType,"union")?this._branchConstructor=this.underlyingType._branchConstructor:this._branchConstructor=this.underlyingType._createBranchConstructor()}function JD(DD){this._concreteTypeName="long",jD.call(this,!0),this._noUnpack=!!DD}function RD(DD,ED){var aD=DD.name;if("string"!=typeof aD||!cD.isValidName(aD))throw new Error(sD("invalid field name: %s",aD));this.name=aD,this.type=FD.forSchema(DD.type,ED),this.aliases=DD.aliases||[],this.doc=void 0!==DD.doc?""+DD.doc:void 0,this._order=function(DD){switch(DD){case"ascending":return 1;case"descending":return-1;case"ignore":return 0;default:throw new Error(sD("invalid order: %j",DD))}}(void 0===DD.order?"ascending":DD.order);var mD=DD.default;if(void 0!==mD){var kD,TD=this.type;try{kD=TD._copy(mD,{coerce:2,wrap:2})}catch(Pa){var vD=sD("incompatible field default %j (%s)",mD,Pa.message);throw FD.isType(TD,"union")&&(vD+=sD(", union defaults must match the first branch\'s type (%j)",TD.types[0])),new Error(vD)}zD(TD.typeName)&&"bytes"!==TD.typeName?this.defaultValue=function(){return kD}:this.defaultValue=function(){return TD._copy(kD)}}Object.freeze(this)}function XD(DD){this._readerType=DD,this._read=null,this.itemsType=null,this.size=0,this.symbols=null,this.valuesType=null}function oD(){this.str=void 0}function LD(DD,ED,aD,cD){if(aD){if(aD._readerType!==DD)throw new Error("invalid resolver");return aD._read(ED,cD)}return DD._read(ED)}function xD(DD){var ED={};DD.name&&(ED[DD.name]=!0);var aD,cD,mD=DD.aliases;for(aD=0,cD=mD.length;aD<cD;aD++)ED[mD[aD]]=!0;return Object.keys(ED)}function iD(DD,ED,aD){if(!ED.name)return!0;var mD,kD,TD,vD=aD?ED.name:cD.unqualify(ED.name),nD=xD(DD);for(mD=0,kD=nD.length;mD<kD;mD++)if(TD=nD[mD],aD||(TD=cD.unqualify(TD)),TD===vD)return!0;return!1}function zD(DD){var ED=ID[DD];return ED&&ED.prototype instanceof jD}function fD(DD){if("error"===DD)DD="record";else{var ED=/^([^:]+):(.*)$/.exec(DD);ED&&(DD="union"===ED[1]?ED[2]+"Union":ED[1])}return cD.capitalize(DD)+"Type"}function lD(DD){var ED=DD.readLong();return ED<0&&(ED=-ED,DD.skipLong()),ED}function hD(DD){return DD>=-9007199254740990&&DD<=9007199254740990}function YD(DD){return DD&&"du"===DD.type&&Array.isArray(DD.data)}function UD(DD,ED){throw new Error(sD("invalid %j: %j",ED.schema(),DD))}function pD(DD,ED){var aD=cD.unqualify(DD);return zD(aD)?aD:cD.qualify(DD,ED)}function gD(DD){var ED=DD.typeName;switch(ED){case"double":case"float":case"int":case"long":return"number";case"bytes":case"fixed":return"buffer";case"enum":return"string";case"map":case"error":case"record":return"object";default:return ED}}function ZD(DD){if(null===DD)return"null";var ED=typeof DD;if("object"===ED){if(Array.isArray(DD))return"array";if(TD.isBuffer(DD))return"buffer"}return ED}FD.forSchema=function(DD,ED){(ED=ED||{}).vy=ED.vy||{};var aD,cD=function(DD){switch(!0===DD?DD="always":!1===DD?DD="never":void 0===DD?DD="auto":"string"==typeof DD&&(DD=DD.toLowerCase()),DD){case"always":return tD;case"never":return GD;case"auto":return;default:throw new Error(sD("invalid wrap unions option: %j",DD))}}(ED.wrapUnions);if(null===DD)throw new Error(\'invalid type: null (did you mean "null"?)\');if(FD.isType(DD))return DD;if(ED.typeHook&&(aD=ED.typeHook(DD,ED))){if(!FD.isType(aD))throw new Error(sD("invalid typehook return value: %j",aD));return aD}if("string"==typeof DD){if(DD=pD(DD,ED.namespace),aD=ED.vy[DD])return aD;if(zD(DD))return ED.vy[DD]=FD.forSchema({type:DD},ED);throw new Error(sD("undefined type name: %s",DD))}if(DD.logicalType&&ED.logicalTypes&&!SD){var mD=ED.logicalTypes[DD.logicalType];if(mD){var kD=ED.namespace,TD={};Object.keys(ED.vy).forEach((function(DD){TD[DD]=ED.vy[DD]}));try{return nD("instantiating logical type for %s",DD.logicalType),new mD(DD,ED)}catch(Pa){if(nD("failed to instantiate logical type for %s",DD.logicalType),ED.assertLogicalTypes)throw Pa;SD=null,ED.namespace=kD,ED.vy=TD}}}if(Array.isArray(DD)){var vD=SD;SD=null;var uD=DD.map((function(DD){return FD.forSchema(DD,ED)}));cD||(cD=function(DD){var ED,aD,cD,mD,kD={};for(ED=0,aD=DD.length;ED<aD;ED++)if(mD=DD[ED],!FD.isType(mD,"logical")){if(kD[cD=gD(mD)])return!0;kD[cD]=!0}return!1}(uD)?tD:GD),SD=vD,aD=new cD(uD,ED)}else aD=function(aD){var cD=ID[aD];if(void 0===cD)throw new Error(sD("unknown type: %j",aD));return new cD(DD,ED)}(DD.type);return aD},FD.forValue=function(DD,ED){if((ED=ED||{}).emptyArrayType=ED.emptyArrayType||FD.forSchema({type:"array",items:"null"}),ED.valueHook){var aD=ED.valueHook(DD,ED);if(void 0!==aD){if(!FD.isType(aD))throw new Error(sD("invalid value hook return value: %j",aD));return aD}}switch(typeof DD){case"string":return FD.forSchema("string",ED);case"boolean":return FD.forSchema("boolean",ED);case"number":return(0|DD)===DD?FD.forSchema("int",ED):Math.abs(DD)<9007199254740991?FD.forSchema("float",ED):FD.forSchema("double",ED);case"object":if(null===DD)return FD.forSchema("null",ED);if(Array.isArray(DD))return DD.length?FD.forSchema({type:"array",items:FD.forTypes(DD.map((function(DD){return FD.forValue(DD,ED)})),ED)},ED):ED.emptyArrayType;if(TD.isBuffer(DD))return FD.forSchema("bytes",ED);var mD=Object.keys(DD);return mD.some((function(DD){return!cD.isValidName(DD)}))?FD.forSchema({type:"map",values:FD.forTypes(mD.map((function(aD){return FD.forValue(DD[aD],ED)})),ED)},ED):FD.forSchema({type:"record",fields:mD.map((function(aD){return{name:aD,type:FD.forValue(DD[aD],ED)}}))},ED);default:throw new Error(sD("cannot infer type from: %j",DD))}},FD.forTypes=function(DD,ED){if(!DD.length)throw new Error("no types to combine");if(1===DD.length)return DD[0];ED=ED||{};var aD=[],cD=0,mD=!0;if(DD.forEach((function(DD){switch(DD.typeName){case"union:unwrapped":mD=!1,aD=aD.concat(DD.types);break;case"union:wrapped":cD++,aD=aD.concat(DD.types);break;case"null":aD.push(DD);break;default:mD=!1,aD.push(DD)}})),cD){if(!mD)throw new Error("cannot combine wrapped union");var kD={};aD.forEach((function(DD){var ED=DD.branchName,aD=kD[ED];if(aD){if(!DD.equals(aD))throw new Error("inconsistent branch type")}else kD[ED]=DD}));var TD,vD=ED.wrapUnions;ED.wrapUnions=!0;try{TD=FD.forSchema(Object.keys(kD).map((function(DD){return kD[DD]})),ED)}catch(Pa){throw ED.wrapUnions=vD,Pa}return ED.wrapUnions=vD,TD}var nD={};aD.forEach((function(DD){var ED=gD(DD),aD=nD[ED];aD||(nD[ED]=aD=[]),aD.push(DD)}));var sD=Object.keys(nD).map((function(DD){var aD=nD[DD];if(1===aD.length)return aD[0];switch(DD){case"null":case"boolean":return aD[0];case"number":return function(DD){var ED,aD,cD,mD,kD=["int","long","float","double"],TD=-1,vD=null;for(ED=0,aD=DD.length;ED<aD;ED++)cD=DD[ED],(mD=kD.indexOf(cD.typeName))>TD&&(TD=mD,vD=cD);return vD}(aD);case"string":return function(DD,ED){var aD,cD,mD,kD,TD={};for(aD=0,cD=DD.length;aD<cD;aD++){if("string"===(mD=DD[aD]).typeName)return mD;var vD,nD;for(vD=0,nD=(kD=mD.symbols).length;vD<nD;vD++)TD[kD[vD]]=!0}return FD.forSchema({type:"enum",symbols:Object.keys(TD)},ED)}(aD,ED);case"buffer":return function(DD,ED){var aD,cD,mD,kD=-1;for(aD=0,cD=DD.length;aD<cD;aD++){if("bytes"===(mD=DD[aD]).typeName)return mD;-1===kD?kD=mD.size:mD.size!==kD&&(kD=-2)}return kD<0?FD.forSchema("bytes",ED):DD[0]}(aD,ED);case"array":return(aD=aD.filter((function(DD){return DD!==ED.emptyArrayType}))).length?FD.forSchema({type:"array",items:FD.forTypes(aD.map((function(DD){return DD.itemsType})),ED)},ED):ED.emptyArrayType;default:return function(DD,ED){var aD,cD,mD,kD,TD,vD=[],nD={},sD={},ID=!0;for(aD=0,cD=DD.length;aD<cD;aD++){var uD,yD,SD,CD,jD,VD;if("map"===(mD=DD[aD]).typeName)ID=!1,vD.push(mD.valuesType);else for(uD=0,yD=(kD=mD.fields).length;uD<yD;uD++)jD=(SD=kD[uD]).name,VD=SD.type,vD.push(VD),ID&&(nD[jD]||(nD[jD]=[]),nD[jD].push(VD),void 0!==(CD=SD.defaultValue())&&(sD[jD]=CD))}if(ID){var eD=Object.keys(nD);for(aD=0,cD=eD.length;aD<cD;aD++)jD=eD[aD],nD[jD].length<DD.length&&void 0===sD[jD]&&(ED&&ED.strictDefaults?ID=!1:(nD[jD].unshift(FD.forSchema("null",ED)),sD[jD]=null))}TD=ID?{type:"record",fields:eD.map((function(DD){var aD=FD.forTypes(nD[DD],ED),cD=sD[DD];if(void 0!==cD&&~aD.typeName.indexOf("union")){var mD,kD,TD=aD.types.slice();for(mD=0,kD=TD.length;mD<kD&&!TD[mD].isValid(cD);mD++);if(mD>0){var vD=TD[0];TD[0]=TD[mD],TD[mD]=vD,aD=FD.forSchema(TD,ED)}}return{name:DD,type:aD,default:sD[DD]}}))}:{type:"map",values:FD.forTypes(vD,ED)};return FD.forSchema(TD,ED)}(aD,ED)}}));return 1===sD.length?sD[0]:FD.forSchema(sD,ED)},FD.isType=function(){var DD=arguments.length;if(!DD)return!1;var ED=arguments[0];if(!ED||"function"!=typeof ED._update||"function"!=typeof ED.fingerprint)return!1;if(1===DD)return!0;var aD,cD=ED.typeName;for(aD=1;aD<DD;aD++)if(0===cD.indexOf(arguments[aD]))return!0;return!1},FD.__reset=function(DD){nD("resetting type buffer to %d",DD),yD.buf=TD.allocUnsafeSlow(DD)},Object.defineProperty(FD.prototype,"branchName",{enumerable:!0,get:function(){var DD=FD.isType(this,"logical")?this.underlyingType:this;return DD.name?DD.name:FD.isType(DD,"abstract")?DD._concreteTypeName:FD.isType(DD,"union")?void 0:DD.typeName}}),FD.prototype.clone=function(DD,ED){return ED?(ED={coerce:0|!!ED.coerceBuffers,fieldHook:ED.fieldHook,qualifyNames:!!ED.qualifyNames,skip:!!ED.skipMissingFields,wrap:0|!!ED.wrapUnions},this._copy(DD,ED)):this.fromBuffer(this.toBuffer(DD))},FD.prototype.compare=cD.abstractFunction,FD.prototype.compareBuffers=function(DD,ED){return this._match(new vD(DD),new vD(ED))},FD.prototype.createResolver=function(DD,ED){if(!FD.isType(DD))throw new Error(sD("not a type: %j",DD));if(!FD.isType(this,"union","logical")&&FD.isType(DD,"logical"))return this.createResolver(DD.underlyingType,ED);var aD,cD;if((ED=ED||{}).vy=ED.vy||{},FD.isType(this,"record","error")&&FD.isType(DD,"record","error")&&(cD=this.name+":"+DD.name,aD=ED.vy[cD]))return aD;if(aD=new XD(this),cD&&(ED.vy[cD]=aD),FD.isType(DD,"union")){var mD=DD.types.map((function(DD){return this.createResolver(DD,ED)}),this);aD._read=function(DD){var ED=DD.readLong();if(void 0===mD[ED])throw new Error(sD("invalid union index: %s",ED));return mD[ED]._read(DD)}}else this._update(aD,DD,ED);if(!aD._read)throw new Error(sD("cannot read %s as %s",DD,this));return Object.freeze(aD)},FD.prototype.decode=function(DD,ED,aD){var cD=new vD(DD,ED),mD=LD(this,cD,aD);return cD.isValid()?{value:mD,offset:cD.pos}:{value:void 0,offset:-1}},FD.prototype.encode=function(DD,ED,aD){var cD=new vD(ED,aD);return this._write(cD,DD),cD.isValid()?cD.pos:ED.length-cD.pos},FD.prototype.equals=function(DD,ED){var aD=FD.isType(DD)&&this.fingerprint().equals(DD.fingerprint());return aD&&ED&&ED.strict?JSON.stringify(this.schema({exportAttrs:!0}))===JSON.stringify(DD.schema({exportAttrs:!0})):aD},FD.prototype.fingerprint=function(DD){if(DD)return cD.getHash(JSON.stringify(this.schema()),DD);if(!this._hash.str){var ED=JSON.stringify(this.schema());this._hash.str=cD.getHash(ED).toString("binary")}return cD.bufferFrom(this._hash.str,"binary")},FD.prototype.fromBuffer=function(DD,ED,aD){var cD=new vD(DD),mD=LD(this,cD,ED,aD);if(!cD.isValid())throw new Error("truncated buffer");if(!aD&&cD.pos<DD.length)throw new Error("trailing data");return mD},FD.prototype.fromString=function(DD){return this._copy(JSON.parse(DD),{coerce:2})},FD.prototype.inspect=function(){var DD=this.typeName,ED=fD(DD);if(zD(DD))return sD("<%s>",ED);var aD=this.schema({exportAttrs:!0,noDeref:!0});return"object"!=typeof aD||FD.isType(this,"logical")||(aD.type=void 0),sD("<%s %j>",ED,aD)},FD.prototype.isValid=function(DD,ED){var aD,cD,mD=0|(ED&&ED.noUndeclaredFields),kD=ED&&ED.errorHook;return kD&&(cD=[],aD=function(ED,aD){kD.call(this,cD.slice(),ED,aD,DD)}),this._check(DD,mD,aD,cD)},FD.prototype.random=cD.abstractFunction,FD.prototype.schema=function(DD){return this._attrs({exportAttrs:!(!DD||!DD.exportAttrs),noDeref:!(!DD||!DD.noDeref)})},FD.prototype.toBuffer=function(DD){yD.pos=0,this._write(yD,DD);var ED=cD.newBuffer(yD.pos);return yD.isValid()?yD.buf.copy(ED,0,0,yD.pos):this._write(new vD(ED),DD),ED},FD.prototype.toJSON=function(){return this.schema({exportAttrs:!0})},FD.prototype.toString=function(DD){return void 0===DD?JSON.stringify(this.schema({noDeref:!0})):JSON.stringify(this._copy(DD,{coerce:3}))},FD.prototype.wrap=function(DD){var ED=this._branchConstructor;return null===ED?null:new ED(DD)},FD.prototype._attrs=function(DD){DD.derefed=DD.derefed||{};var ED=this.name;if(void 0!==ED){if(DD.noDeref||DD.derefed[ED])return ED;DD.derefed[ED]=!0}var aD={};void 0!==this.name&&(aD.name=ED),aD.type=this.typeName;var cD=this._deref(aD,DD);return void 0!==cD&&(aD=cD),DD.exportAttrs&&(this.aliases&&this.aliases.length&&(aD.aliases=this.aliases),void 0!==this.doc&&(aD.doc=this.doc)),aD},FD.prototype._createBranchConstructor=function(){var DD=this.branchName;if("null"===DD)return null;var ED=~DD.indexOf(".")?"this[\'"+DD+"\']":"this."+DD,aD=new Function("return function Branch$(val) { "+ED+" = val; };")();return aD.type=this,aD.prototype.unwrap=new Function("return "+ED+";"),aD.prototype.unwrapped=aD.prototype.unwrap,aD},FD.prototype._peek=function(DD){var ED=DD.pos,aD=this._read(DD);return DD.pos=ED,aD},FD.prototype._check=cD.abstractFunction,FD.prototype._copy=cD.abstractFunction,FD.prototype._deref=cD.abstractFunction,FD.prototype._match=cD.abstractFunction,FD.prototype._read=cD.abstractFunction,FD.prototype._skip=cD.abstractFunction,FD.prototype._update=cD.abstractFunction,FD.prototype._write=cD.abstractFunction,FD.prototype.getAliases=function(){return this.aliases},FD.prototype.getFingerprint=FD.prototype.fingerprint,FD.prototype.getName=function(DD){return this.name||!DD?this.name:this.branchName},FD.prototype.getSchema=FD.prototype.schema,FD.prototype.getTypeName=function(){return this.typeName},kD.inherits(jD,FD),jD.prototype._update=function(DD,ED){ED.typeName===this.typeName&&(DD._read=this._read)},jD.prototype._copy=function(DD){return this._check(DD,void 0,UD),DD},jD.prototype._deref=function(){return this.typeName},jD.prototype.compare=cD.compare,kD.inherits(VD,jD),VD.prototype._check=function(DD,ED,aD){var cD=null===DD;return!cD&&aD&&aD(DD,this),cD},VD.prototype._read=function(){return null},VD.prototype._skip=function(){},VD.prototype._write=function(DD,ED){null!==ED&&UD(ED,this)},VD.prototype._match=function(){return 0},VD.prototype.compare=VD.prototype._match,VD.prototype.typeName="null",VD.prototype.random=VD.prototype._read,kD.inherits(eD,jD),eD.prototype._check=function(DD,ED,aD){var cD="boolean"==typeof DD;return!cD&&aD&&aD(DD,this),cD},eD.prototype._read=function(DD){return DD.readBoolean()},eD.prototype._skip=function(DD){DD.skipBoolean()},eD.prototype._write=function(DD,ED){"boolean"!=typeof ED&&UD(ED,this),DD.writeBoolean(ED)},eD.prototype._match=function(DD,ED){return DD.matchBoolean(ED)},eD.prototype.typeName="boolean",eD.prototype.random=function(){return uD.nextBoolean()},kD.inherits(bD,jD),bD.prototype._check=function(DD,ED,aD){var cD=DD===(0|DD);return!cD&&aD&&aD(DD,this),cD},bD.prototype._read=function(DD){return DD.readInt()},bD.prototype._skip=function(DD){DD.skipInt()},bD.prototype._write=function(DD,ED){ED!==(0|ED)&&UD(ED,this),DD.writeInt(ED)},bD.prototype._match=function(DD,ED){return DD.matchInt(ED)},bD.prototype.typeName="int",bD.prototype.random=function(){return 0|uD.nextInt(1e3)},kD.inherits(WD,jD),WD.prototype._check=function(DD,ED,aD){var cD="number"==typeof DD&&DD%1===0&&hD(DD);return!cD&&aD&&aD(DD,this),cD},WD.prototype._read=function(DD){var ED=DD.readLong();if(!hD(ED))throw new Error("potential precision loss");return ED},WD.prototype._skip=function(DD){DD.skipLong()},WD.prototype._write=function(DD,ED){("number"!=typeof ED||ED%1||!hD(ED))&&UD(ED,this),DD.writeLong(ED)},WD.prototype._match=function(DD,ED){return DD.matchLong(ED)},WD.prototype._update=function(DD,ED){switch(ED.typeName){case"int":DD._read=ED._read;break;case"abstract:long":case"long":DD._read=this._read}},WD.prototype.typeName="long",WD.prototype.random=function(){return uD.nextInt()},WD.__with=function(DD,ED){DD=DD||{};var aD={toBuffer:"_toBuffer",fromBuffer:"_fromBuffer",fromJSON:"_fromJSON",toJSON:"_toJSON",isValid:"_isValid",compare:"compare"},cD=new JD(ED);return Object.keys(aD).forEach((function(ED){if(void 0===DD[ED])throw new Error(sD("missing method implementation: %s",ED));cD[aD[ED]]=DD[ED]})),Object.freeze(cD)},kD.inherits(wD,jD),wD.prototype._check=function(DD,ED,aD){var cD="number"==typeof DD;return!cD&&aD&&aD(DD,this),cD},wD.prototype._read=function(DD){return DD.readFloat()},wD.prototype._skip=function(DD){DD.skipFloat()},wD.prototype._write=function(DD,ED){"number"!=typeof ED&&UD(ED,this),DD.writeFloat(ED)},wD.prototype._match=function(DD,ED){return DD.matchFloat(ED)},wD.prototype._update=function(DD,ED){switch(ED.typeName){case"float":case"int":DD._read=ED._read;break;case"abstract:long":case"long":DD._read=function(DD){return DD.readLong()}}},wD.prototype.typeName="float",wD.prototype.random=function(){return uD.nextFloat(1e3)},kD.inherits(MD,jD),MD.prototype._check=function(DD,ED,aD){var cD="number"==typeof DD;return!cD&&aD&&aD(DD,this),cD},MD.prototype._read=function(DD){return DD.readDouble()},MD.prototype._skip=function(DD){DD.skipDouble()},MD.prototype._write=function(DD,ED){"number"!=typeof ED&&UD(ED,this),DD.writeDouble(ED)},MD.prototype._match=function(DD,ED){return DD.matchDouble(ED)},MD.prototype._update=function(DD,ED){switch(ED.typeName){case"double":case"float":case"int":DD._read=ED._read;break;case"abstract:long":case"long":DD._read=function(DD){return DD.readLong()}}},MD.prototype.typeName="double",MD.prototype.random=function(){return uD.nextFloat()},kD.inherits(AD,jD),AD.prototype._check=function(DD,ED,aD){var cD="string"==typeof DD;return!cD&&aD&&aD(DD,this),cD},AD.prototype._read=function(DD){return DD.readString()},AD.prototype._skip=function(DD){DD.skipString()},AD.prototype._write=function(DD,ED){"string"!=typeof ED&&UD(ED,this),DD.writeString(ED)},AD.prototype._match=function(DD,ED){return DD.matchString(ED)},AD.prototype._update=function(DD,ED){switch(ED.typeName){case"bytes":case"string":DD._read=this._read}},AD.prototype.typeName="string",AD.prototype.random=function(){return uD.nextString(uD.nextInt(32))},kD.inherits(PD,jD),PD.prototype._check=function(DD,ED,aD){var cD=TD.isBuffer(DD);return!cD&&aD&&aD(DD,this),cD},PD.prototype._read=function(DD){return DD.readBytes()},PD.prototype._skip=function(DD){DD.skipBytes()},PD.prototype._write=function(DD,ED){TD.isBuffer(ED)||UD(ED,this),DD.writeBytes(ED)},PD.prototype._match=function(DD,ED){return DD.matchBytes(ED)},PD.prototype._update=AD.prototype._update,PD.prototype._copy=function(DD,ED){var aD;switch(0|(ED&&ED.coerce)){case 3:return this._check(DD,void 0,UD),DD.toString("binary");case 2:if("string"!=typeof DD)throw new Error(sD("cannot coerce to buffer: %j",DD));return aD=cD.bufferFrom(DD,"binary"),this._check(aD,void 0,UD),aD;case 1:if(!YD(DD))throw new Error(sD("cannot coerce to buffer: %j",DD));return aD=cD.bufferFrom(DD.data),this._check(aD,void 0,UD),aD;default:return this._check(DD,void 0,UD),cD.bufferFrom(DD)}},PD.prototype.compare=TD.compare,PD.prototype.typeName="bytes",PD.prototype.random=function(){return uD.nextBuffer(uD.nextInt(32))},kD.inherits(ND,FD),ND.prototype._branchConstructor=function(){throw new Error("unions cannot be directly wrapped")},ND.prototype._skip=function(DD){this.types[DD.readLong()]._skip(DD)},ND.prototype._match=function(DD,ED){var aD=DD.readLong(),cD=ED.readLong();return aD===cD?this.types[aD]._match(DD,ED):aD<cD?-1:1},ND.prototype._deref=function(DD,ED){return this.types.map((function(DD){return DD._attrs(ED)}))},ND.prototype.getTypes=function(){return this.types},kD.inherits(GD,ND),GD.prototype._getIndex=function(DD){var ED=this._bucketIndices[ZD(DD)];return this._dynamicBranches&&(ED=this._getBranchIndex(DD,ED)),ED},GD.prototype._getBranchIndex=function(DD,ED){var aD,cD,mD,kD=this._dynamicBranches;for(aD=0,cD=kD.length;aD<cD;aD++)if((mD=kD[aD]).type._check(DD)){if(void 0!==ED)throw new Error("ambiguous conversion");ED=mD.index}return ED},GD.prototype._check=function(DD,ED,aD,cD){var mD=this._getIndex(DD),kD=void 0!==mD;return kD?this.types[mD]._check(DD,ED,aD,cD):(aD&&aD(DD,this),kD)},GD.prototype._read=function(DD){var ED=DD.readLong(),aD=this.types[ED];if(aD)return aD._read(DD);throw new Error(sD("invalid union index: %s",ED))},GD.prototype._write=function(DD,ED){var aD=this._getIndex(ED);void 0===aD&&UD(ED,this),DD.writeLong(aD),null!==ED&&this.types[aD]._write(DD,ED)},GD.prototype._update=function(DD,ED,aD){var cD,mD,kD;for(cD=0,mD=this.types.length;cD<mD;cD++){try{kD=this.types[cD].createResolver(ED,aD)}catch(Pa){continue}return void(DD._read=function(DD){return kD._read(DD)})}},GD.prototype._copy=function(DD,ED){var aD,cD=ED&&0|ED.coerce,mD=ED&&0|ED.wrap;if(2===mD)aD=0;else{switch(cD){case 1:aD=YD(DD)&&void 0!==this._bucketIndices.buffer?this._bucketIndices.buffer:this._getIndex(DD);break;case 2:if(null===DD)aD=this._bucketIndices.null;else if("object"===typeof DD){var kD=Object.keys(DD);1===kD.length&&(aD=this._branchIndices[kD[0]],DD=DD[kD[0]])}break;default:aD=this._getIndex(DD)}void 0===aD&&UD(DD,this)}var TD=this.types[aD];if(null===DD||3===mD)return TD._copy(DD,ED);if(3===cD){var vD={};return vD[TD.branchName]=TD._copy(DD,ED),vD}return TD._copy(DD,ED)},GD.prototype.compare=function(DD,ED){var aD=this._getIndex(DD),mD=this._getIndex(ED);if(void 0===aD)UD(DD,this);else{if(void 0!==mD)return aD===mD?this.types[aD].compare(DD,ED):cD.compare(aD,mD);UD(ED,this)}},GD.prototype.typeName="union:unwrapped",GD.prototype.random=function(){var DD=uD.nextInt(this.types.length);return this.types[DD].random()},kD.inherits(tD,ND),tD.prototype._check=function(DD,ED,aD,cD){var mD=!1;if(null===DD)mD=void 0!==this._branchIndices.null;else if("object"==typeof DD){var kD=Object.keys(DD);if(1===kD.length){var TD=kD[0],vD=this._branchIndices[TD];if(void 0!==vD)return aD?(cD.push(TD),mD=this.types[vD]._check(DD[TD],ED,aD,cD),cD.pop(),mD):this.types[vD]._check(DD[TD],ED)}}return!mD&&aD&&aD(DD,this),mD},tD.prototype._read=function(DD){var ED=this.types[DD.readLong()];if(!ED)throw new Error(sD("invalid union index"));var aD=ED._branchConstructor;return null===aD?null:new aD(ED._read(DD))},tD.prototype._write=function(DD,ED){var aD,cD,mD;null===ED?(void 0===(aD=this._branchIndices.null)&&UD(ED,this),DD.writeLong(aD)):(1===(cD=Object.keys(ED)).length&&(mD=cD[0],aD=this._branchIndices[mD]),void 0===aD&&UD(ED,this),DD.writeLong(aD),this.types[aD]._write(DD,ED[mD]))},tD.prototype._update=function(DD,ED,aD){var cD,mD,kD,TD;for(cD=0,mD=this.types.length;cD<mD;cD++){try{kD=this.types[cD].createResolver(ED,aD)}catch(Pa){continue}return TD=this.types[cD]._branchConstructor,void(DD._read=TD?function(DD){return new TD(kD._read(DD))}:function(){return null})}},tD.prototype._copy=function(DD,ED){var aD,mD,kD,TD=ED&&0|ED.wrap;if(2===TD){var vD=this.types[0];return null===DD&&"null"===vD.typeName?null:new vD._branchConstructor(vD._copy(DD,ED))}if(null===DD&&void 0!==this._branchIndices.null)return null;if("object"==typeof DD){var nD=Object.keys(DD);if(1===nD.length){var sD,ID,uD=nD[0];if(void 0===(aD=this._branchIndices[uD])&&ED.qualifyNames)for(sD=0,mD=this.types.length;sD<mD;sD++)if((ID=this.types[sD]).name&&uD===cD.unqualify(ID.name)){aD=sD;break}void 0!==aD&&(kD=this.types[aD]._copy(DD[uD],ED))}}if(1===TD&&void 0===kD)for(aD=0,mD=this.types.length;aD<mD&&void 0===kD;)try{kD=this.types[aD]._copy(DD,ED)}catch(Pa){aD++}if(void 0!==kD)return 3===TD?kD:new this.types[aD]._branchConstructor(kD);UD(DD,this)},tD.prototype.compare=function(DD,ED){var aD=null===DD?"null":Object.keys(DD)[0],mD=null===ED?"null":Object.keys(ED)[0],kD=this._branchIndices[aD];return aD===mD?"null"===aD?0:this.types[kD].compare(DD[aD],ED[aD]):cD.compare(kD,this._branchIndices[mD])},tD.prototype.typeName="union:wrapped",tD.prototype.random=function(){var DD=uD.nextInt(this.types.length),ED=this.types[DD],aD=ED._branchConstructor;return aD?new aD(ED.random()):null},kD.inherits(KD,FD),KD.prototype._check=function(DD,ED,aD){var cD=void 0!==this._indices[DD];return!cD&&aD&&aD(DD,this),cD},KD.prototype._read=function(DD){var ED=DD.readLong(),aD=this.symbols[ED];if(void 0===aD)throw new Error(sD("invalid %s enum index: %s",this.name,ED));return aD},KD.prototype._skip=function(DD){DD.skipLong()},KD.prototype._write=function(DD,ED){var aD=this._indices[ED];void 0===aD&&UD(ED,this),DD.writeLong(aD)},KD.prototype._match=function(DD,ED){return DD.matchLong(ED)},KD.prototype.compare=function(DD,ED){return cD.compare(this._indices[DD],this._indices[ED])},KD.prototype._update=function(DD,ED,aD){var cD=this.symbols;"enum"===ED.typeName&&iD(this,ED,!aD.ignoreNamespaces)&&(ED.symbols.every((function(DD){return~cD.indexOf(DD)}))||void 0!==this.default)&&(DD.symbols=ED.symbols.map((function(DD){return void 0===this._indices[DD]?this.default:DD}),this),DD._read=ED._read)},KD.prototype._copy=function(DD){return this._check(DD,void 0,UD),DD},KD.prototype._deref=function(DD){DD.symbols=this.symbols},KD.prototype.getSymbols=function(){return this.symbols},KD.prototype.typeName="enum",KD.prototype.random=function(){return uD.choice(this.symbols)},kD.inherits(HD,FD),HD.prototype._check=function(DD,ED,aD){var cD=TD.isBuffer(DD)&&DD.length===this.size;return!cD&&aD&&aD(DD,this),cD},HD.prototype._read=function(DD){return DD.readFixed(this.size)},HD.prototype._skip=function(DD){DD.skipFixed(this.size)},HD.prototype._write=function(DD,ED){TD.isBuffer(ED)&&ED.length===this.size||UD(ED,this),DD.writeFixed(ED,this.size)},HD.prototype._match=function(DD,ED){return DD.matchFixed(ED,this.size)},HD.prototype.compare=TD.compare,HD.prototype._update=function(DD,ED,aD){"fixed"===ED.typeName&&this.size===ED.size&&iD(this,ED,!aD.ignoreNamespaces)&&(DD.size=this.size,DD._read=this._read)},HD.prototype._copy=PD.prototype._copy,HD.prototype._deref=function(DD){DD.size=this.size},HD.prototype.getSize=function(){return this.size},HD.prototype.typeName="fixed",HD.prototype.random=function(){return uD.nextBuffer(this.size)},kD.inherits(QD,FD),QD.prototype._check=function(DD,ED,aD,cD){if(!DD||"object"!=typeof DD||Array.isArray(DD))return aD&&aD(DD,this),!1;var mD,kD,TD,vD,nD=Object.keys(DD),sD=!0;if(aD){for(TD=cD.length,cD.push(""),mD=0,kD=nD.length;mD<kD;mD++)vD=cD[TD]=nD[mD],this.valuesType._check(DD[vD],ED,aD,cD)||(sD=!1);cD.pop()}else for(mD=0,kD=nD.length;mD<kD;mD++)if(!this.valuesType._check(DD[nD[mD]],ED))return!1;return sD},QD.prototype._read=function(DD){for(var ED,aD=this.valuesType,cD={};ED=lD(DD);)for(;ED--;){cD[DD.readString()]=aD._read(DD)}return cD},QD.prototype._skip=function(DD){for(var ED,aD,cD=this.valuesType;aD=DD.readLong();)if(aD<0)ED=DD.readLong(),DD.pos+=ED;else for(;aD--;)DD.skipString(),cD._skip(DD)},QD.prototype._write=function(DD,ED){ED&&"object"==typeof ED&&!Array.isArray(ED)||UD(ED,this);var aD,cD,mD=this.valuesType,kD=Object.keys(ED),TD=kD.length;if(TD)for(DD.writeLong(TD),aD=0;aD<TD;aD++)cD=kD[aD],DD.writeString(cD),mD._write(DD,ED[cD]);DD.writeLong(0)},QD.prototype._match=function(){throw new Error("maps cannot be compared")},QD.prototype._update=function(DD,ED,aD){"map"===ED.typeName&&(DD.valuesType=this.valuesType.createResolver(ED.valuesType,aD),DD._read=this._read)},QD.prototype._copy=function(DD,ED){if(DD&&"object"==typeof DD&&!Array.isArray(DD)){var aD,cD,mD,kD=this.valuesType,TD=Object.keys(DD),vD={};for(aD=0,cD=TD.length;aD<cD;aD++)vD[mD=TD[aD]]=kD._copy(DD[mD],ED);return vD}UD(DD,this)},QD.prototype.compare=QD.prototype._match,QD.prototype.typeName="map",QD.prototype.getValuesType=function(){return this.valuesType},QD.prototype.random=function(){var DD,ED,aD={};for(DD=0,ED=uD.nextInt(10);DD<ED;DD++)aD[uD.nextString(uD.nextInt(20))]=this.valuesType.random();return aD},QD.prototype._deref=function(DD,ED){DD.values=this.valuesType._attrs(ED)},kD.inherits(rD,FD),rD.prototype._check=function(DD,ED,aD,cD){if(!Array.isArray(DD))return aD&&aD(DD,this),!1;var mD,kD,TD,vD=this.itemsType,nD=!0;if(aD){for(TD=cD.length,cD.push(""),mD=0,kD=DD.length;mD<kD;mD++)cD[TD]=""+mD,vD._check(DD[mD],ED,aD,cD)||(nD=!1);cD.pop()}else for(mD=0,kD=DD.length;mD<kD;mD++)if(!vD._check(DD[mD],ED))return!1;return nD},rD.prototype._read=function(DD){for(var ED,aD,cD=this.itemsType,mD=0;aD=DD.readLong();)for(aD<0&&(aD=-aD,DD.skipLong()),ED=ED||new Array(aD);aD--;)ED[mD++]=cD._read(DD);return ED||[]},rD.prototype._skip=function(DD){for(var ED,aD,cD=this.itemsType;aD=DD.readLong();)if(aD<0)ED=DD.readLong(),DD.pos+=ED;else for(;aD--;)cD._skip(DD)},rD.prototype._write=function(DD,ED){Array.isArray(ED)||UD(ED,this);var aD,cD=this.itemsType,mD=ED.length;if(mD)for(DD.writeLong(mD),aD=0;aD<mD;aD++)cD._write(DD,ED[aD]);DD.writeLong(0)},rD.prototype._match=function(DD,ED){for(var aD,mD=DD.readLong(),kD=ED.readLong();mD&&kD;){if(aD=this.itemsType._match(DD,ED))return aD;--mD||(mD=lD(DD)),--kD||(kD=lD(ED))}return cD.compare(mD,kD)},rD.prototype._update=function(DD,ED,aD){"array"===ED.typeName&&(DD.itemsType=this.itemsType.createResolver(ED.itemsType,aD),DD._read=this._read)},rD.prototype._copy=function(DD,ED){Array.isArray(DD)||UD(DD,this);var aD,cD,mD=new Array(DD.length);for(aD=0,cD=DD.length;aD<cD;aD++)mD[aD]=this.itemsType._copy(DD[aD],ED);return mD},rD.prototype._deref=function(DD,ED){DD.items=this.itemsType._attrs(ED)},rD.prototype.compare=function(DD,ED){var aD,mD,kD,TD=DD.length,vD=ED.length;for(aD=0,mD=Math.min(TD,vD);aD<mD;aD++)if(kD=this.itemsType.compare(DD[aD],ED[aD]))return kD;return cD.compare(TD,vD)},rD.prototype.getItemsType=function(){return this.itemsType},rD.prototype.typeName="array",rD.prototype.random=function(){var DD,ED,aD=[];for(DD=0,ED=uD.nextInt(10);DD<ED;DD++)aD.push(this.itemsType.random());return aD},kD.inherits(qD,FD),qD.prototype._getConstructorName=function(){return this.name?cD.capitalize(cD.unqualify(this.name)):this._isError?"Error$":"Record$"},qD.prototype._createConstructor=function(DD,ED){var aD,cD,mD,TD,vD,nD,sD,ID=[],uD=[],yD=[],SD="";for(aD=0,cD=this.fields.length;aD<cD;aD++)nD=void 0!==(vD=(mD=this.fields[aD]).defaultValue)(),TD=mD.name,DD&&this._isError&&"stack"===TD&&FD.isType(mD.type,"string")&&!nD&&(sD=mD),uD.push("v"+aD),SD+="  ",nD?(SD+="if (v"+aD+" === undefined) { ",SD+="this."+TD+" = d"+yD.length+"(); ",SD+="} else { this."+TD+" = v"+aD+"; }\\n",ID.push("d"+yD.length),yD.push(vD)):SD+="this."+TD+" = v"+aD+";\\n";sD&&(SD+="  if (this.stack === undefined) { ","function"==typeof Error.captureStackTrace?SD+="Error.captureStackTrace(this, this.constructor);":SD+="this.stack = Error().stack;",SD+=" }\\n");var CD="return function "+this._getConstructorName()+"(";CD+=uD.join()+") {\\n"+SD+"};";var jD=new Function(ID.join(),CD).apply(void 0,yD);if(ED)return jD;var VD=this;return jD.getType=function(){return VD},jD.type=VD,this._isError&&(kD.inherits(jD,Error),jD.prototype.name=this._getConstructorName()),jD.prototype.clone=function(DD){return VD.clone(this,DD)},jD.prototype.compare=function(DD){return VD.compare(this,DD)},jD.prototype.isValid=function(DD){return VD.isValid(this,DD)},jD.prototype.toBuffer=function(){return VD.toBuffer(this)},jD.prototype.toString=function(){return VD.toString(this)},jD.prototype.wrap=function(){return VD.wrap(this)},jD.prototype.wrapped=jD.prototype.wrap,jD},qD.prototype._createChecker=function(){var DD=[],ED=[],aD="return function check"+this._getConstructorName()+"(v, f, h, p) {\\n";if(aD+="  if (\\n",aD+="    v === null ||\\n",aD+="    typeof v != \'object\' ||\\n",aD+="    (f && !this._checkFields(v))\\n",aD+="  ) {\\n",aD+="    if (h) { h(v, this); }\\n",aD+="    return false;\\n",aD+="  }\\n",this.fields.length){for(cD=0,mD=this.fields.length;cD<mD;cD++)kD=this.fields[cD],DD.push("t"+cD),ED.push(kD.type),void 0!==kD.defaultValue()&&(aD+="  var v"+cD+" = v."+kD.name+";\\n");var cD,mD,kD;for(aD+="  if (h) {\\n",aD+="    var b = 1;\\n",aD+="    var j = p.length;\\n",aD+="    p.push(\'\');\\n",cD=0,mD=this.fields.length;cD<mD;cD++)aD+="    p[j] = \'"+(kD=this.fields[cD]).name+"\';\\n",aD+="    b &= ",void 0===kD.defaultValue()?aD+="t"+cD+"._check(v."+kD.name+", f, h, p);\\n":(aD+="v"+cD+" === undefined || ",aD+="t"+cD+"._check(v"+cD+", f, h, p);\\n");aD+="    p.pop();\\n",aD+="    return !!b;\\n",aD+="  } else {\\n    return (\\n      ",aD+=this.fields.map((function(DD,ED){return void 0===DD.defaultValue()?"t"+ED+"._check(v."+DD.name+", f)":"(v"+ED+" === undefined || t"+ED+"._check(v"+ED+", f))"})).join(" &&\\n      "),aD+="\\n    );\\n  }\\n"}else aD+="  return true;\\n";return aD+="};",new Function(DD.join(),aD).apply(void 0,ED)},qD.prototype._createReader=function(){var DD,ED,aD=[],cD=[this.recordConstructor];for(DD=0,ED=this.fields.length;DD<ED;DD++)aD.push("t"+DD),cD.push(this.fields[DD].type);var mD=this._getConstructorName(),kD="return function read"+mD+"(t) {\\n";return kD+="  return new "+mD+"(\\n    ",kD+=aD.map((function(DD){return DD+"._read(t)"})).join(",\\n    "),kD+="\\n  );\\n};",aD.unshift(mD),new Function(aD.join(),kD).apply(void 0,cD)},qD.prototype._createSkipper=function(){var DD,ED,aD=[],cD="return function skip"+this._getConstructorName()+"(t) {\\n",mD=[];for(DD=0,ED=this.fields.length;DD<ED;DD++)aD.push("t"+DD),mD.push(this.fields[DD].type),cD+="  t"+DD+"._skip(t);\\n";return cD+="}",new Function(aD.join(),cD).apply(void 0,mD)},qD.prototype._createWriter=function(){var DD,ED,aD,cD,mD=[],kD="return function write"+this._getConstructorName()+"(t, v) {\\n",TD=[];for(DD=0,ED=this.fields.length;DD<ED;DD++)aD=this.fields[DD],mD.push("t"+DD),TD.push(aD.type),kD+="  ",void 0===aD.defaultValue()?kD+="t"+DD+"._write(t, v."+aD.name+");\\n":(cD=aD.type.toBuffer(aD.defaultValue()).toString("binary"),mD.push("d"+DD),TD.push(cD),kD+="var v"+DD+" = v."+aD.name+";\\n",kD+="if (v"+DD+" === undefined) {\\n",kD+="    t.writeBinary(d"+DD+", "+cD.length+");\\n",kD+="  } else {\\n    t"+DD+"._write(t, v"+DD+");\\n  }\\n");return kD+="}",new Function(mD.join(),kD).apply(void 0,TD)},qD.prototype._update=function(DD,ED,aD){if(!iD(this,ED,!aD.ignoreNamespaces))throw new Error(sD("no alias found for %s",ED.name));var mD,kD,TD,vD,nD,ID,uD,yD=this.fields,SD=ED.fields,CD=cD.toMap(SD,(function(DD){return DD.name})),FD=[],jD={};for(mD=0;mD<yD.length;mD++){for(nD=xD(TD=yD[mD]),ID=[],kD=0;kD<nD.length;kD++)CD[vD=nD[kD]]&&ID.push(vD);if(ID.length>1)throw new Error(sD("ambiguous aliasing for %s.%s (%s)",ED.name,TD.name,ID));if(ID.length)vD=ID[0],uD={resolver:TD.type.createResolver(CD[vD].type,aD),name:"_"+TD.name},jD[vD]?jD[vD].push(uD):jD[vD]=[uD],FD.push(uD.name);else{if(void 0===TD.defaultValue())throw new Error(sD("no matching field for default-less %s.%s",ED.name,TD.name));FD.push("undefined")}}var VD=-1;for(mD=SD.length;mD&&void 0===jD[SD[--mD].name];)VD=mD;var eD=this._getConstructorName(),bD=[eD],WD=[this.recordConstructor],wD="  return function read"+eD+"(t, b) {\\n";for(mD=0;mD<SD.length;mD++)if(mD===VD&&(wD+="  if (!b) {\\n"),void 0===jD[vD=(TD=ED.fields[mD]).name])wD+=~VD&&mD>=VD?"    ":"  ",bD.push("r"+mD),WD.push(TD.type),wD+="r"+mD+"._skip(t);\\n";else for(kD=jD[vD].length;kD--;)wD+=~VD&&mD>=VD?"    ":"  ",bD.push("r"+mD+"f"+kD),uD=jD[vD][kD],WD.push(uD.resolver),wD+="var "+uD.name+" = ",wD+="r"+mD+"f"+kD+"._"+(kD?"peek":"read")+"(t);\\n";~VD&&(wD+="  }\\n"),wD+="  return new "+eD+"("+FD.join()+");\\n};",DD._read=new Function(bD.join(),wD).apply(void 0,WD)},qD.prototype._match=function(DD,ED){var aD,cD,mD,kD,TD,vD=this.fields;for(aD=0,cD=vD.length;aD<cD;aD++)if(kD=(mD=vD[aD])._order,TD=mD.type,kD){if(kD*=TD._match(DD,ED))return kD}else TD._skip(DD),TD._skip(ED);return 0},qD.prototype._checkFields=function(DD){var ED,aD,cD=Object.keys(DD);for(ED=0,aD=cD.length;ED<aD;ED++)if(!this._fieldsByName[cD[ED]])return!1;return!0},qD.prototype._copy=function(DD,ED){var aD,cD,mD,kD,TD=ED&&ED.fieldHook,vD=[void 0];for(aD=0,cD=this.fields.length;aD<cD;aD++)void 0===(kD=DD[(mD=this.fields[aD]).name])&&mD.hasOwnProperty("defaultValue")&&(kD=mD.defaultValue()),(ED&&!ED.skip||void 0!==kD)&&(kD=mD.type._copy(kD,ED)),TD&&(kD=TD(mD,kD,this)),vD.push(kD);var nD=this.recordConstructor;return new(nD.bind.apply(nD,vD))},qD.prototype._deref=function(DD,ED){DD.fields=this.fields.map((function(DD){var aD=DD.type,cD={name:DD.name,type:aD._attrs(ED)};if(ED.exportAttrs){var mD=DD.defaultValue();void 0!==mD&&(cD.default=aD._copy(mD,{coerce:3,wrap:3}));var kD=DD.order;"ascending"!==kD&&(cD.order=kD);var TD=DD.aliases;TD.length&&(cD.aliases=TD);var vD=DD.doc;void 0!==vD&&(cD.doc=vD)}return cD}))},qD.prototype.compare=function(DD,ED){var aD,cD,mD,kD,TD,vD,nD=this.fields;for(aD=0,cD=nD.length;aD<cD;aD++)if(kD=(mD=nD[aD]).name,TD=mD._order,vD=mD.type,TD&&(TD*=vD.compare(DD[kD],ED[kD])))return TD;return 0},qD.prototype.random=function(){var DD=this.fields.map((function(DD){return DD.type.random()}));DD.unshift(void 0);var ED=this.recordConstructor;return new(ED.bind.apply(ED,DD))},qD.prototype.field=function(DD){return this._fieldsByName[DD]},qD.prototype.getField=qD.prototype.field,qD.prototype.getFields=function(){return this.fields},qD.prototype.getRecordConstructor=function(){return this.recordConstructor},Object.defineProperty(qD.prototype,"typeName",{enumerable:!0,get:function(){return this._isError?"error":"record"}}),kD.inherits(BD,FD),Object.defineProperty(BD.prototype,"typeName",{enumerable:!0,get:function(){return"logical:"+this._logicalTypeName}}),Object.defineProperty(BD.prototype,"underlyingType",{enumerable:!0,get:function(){if(this._underlyingType)return this._underlyingType;var DD,ED,aD;for(DD=0,ED=CD.length;DD<ED;DD++)if((aD=CD[DD])[0]===this)return aD[1]}}),BD.prototype.getUnderlyingType=function(){return this.underlyingType},BD.prototype._read=function(DD){return this._fromValue(this.underlyingType._read(DD))},BD.prototype._write=function(DD,ED){this.underlyingType._write(DD,this._toValue(ED))},BD.prototype._check=function(DD,ED,aD,cD){try{var mD=this._toValue(DD)}catch(Pa){}return void 0===mD?(aD&&aD(DD,this),!1):this.underlyingType._check(mD,ED,aD,cD)},BD.prototype._copy=function(DD,ED){var aD=this.underlyingType;switch(ED&&ED.coerce){case 3:return aD._copy(this._toValue(DD),ED);case 2:return this._fromValue(aD._copy(DD,ED));default:return this._fromValue(aD._copy(this._toValue(DD),ED))}},BD.prototype._update=function(DD,ED,aD){var cD=this._resolve(ED,aD);cD&&(DD._read=function(DD){return cD(ED._read(DD))})},BD.prototype.compare=function(DD,ED){var aD=this._toValue(DD),cD=this._toValue(ED);return this.underlyingType.compare(aD,cD)},BD.prototype.random=function(){return this._fromValue(this.underlyingType.random())},BD.prototype._deref=function(DD,ED){var aD=this.underlyingType,cD=void 0!==aD.name&&ED.derefed[aD.name];return DD=aD._attrs(ED),!cD&&ED.exportAttrs&&("string"==typeof DD&&(DD={type:DD}),DD.logicalType=this._logicalTypeName,this._export(DD)),DD},BD.prototype._skip=function(DD){this.underlyingType._skip(DD)},BD.prototype._export=function(){},BD.prototype._fromValue=cD.abstractFunction,BD.prototype._toValue=cD.abstractFunction,BD.prototype._resolve=cD.abstractFunction,kD.inherits(JD,WD),JD.prototype.typeName="abstract:long",JD.prototype._check=function(DD,ED,aD){var cD=this._isValid(DD);return!cD&&aD&&aD(DD,this),cD},JD.prototype._read=function(DD){var ED,aD;if(this._noUnpack?(aD=DD.pos,DD.skipLong(),ED=DD.buf.slice(aD,DD.pos)):ED=DD.unpackLongBytes(DD),DD.isValid())return this._fromBuffer(ED)},JD.prototype._write=function(DD,ED){this._isValid(ED)||UD(ED,this);var aD=this._toBuffer(ED);this._noUnpack?DD.writeFixed(aD):DD.packLongBytes(aD)},JD.prototype._copy=function(DD,ED){switch(ED&&ED.coerce){case 3:return this._toJSON(DD);case 2:return this._fromJSON(DD);default:return this._fromJSON(this._toJSON(DD))}},JD.prototype._deref=function(){return"long"},JD.prototype._update=function(DD,ED){var aD=this;switch(ED.typeName){case"int":DD._read=function(DD){return aD._fromJSON(ED._read(DD))};break;case"abstract:long":case"long":DD._read=function(DD){return aD._read(DD)}}},JD.prototype.random=function(){return this._fromJSON(WD.prototype.random())},JD.prototype._fromBuffer=cD.abstractFunction,JD.prototype._toBuffer=cD.abstractFunction,JD.prototype._fromJSON=cD.abstractFunction,JD.prototype._toJSON=cD.abstractFunction,JD.prototype._isValid=cD.abstractFunction,JD.prototype.compare=cD.abstractFunction,RD.prototype.defaultValue=function(){},Object.defineProperty(RD.prototype,"order",{enumerable:!0,get:function(){return["descending","ignore","ascending"][this._order+1]}}),RD.prototype.getAliases=function(){return this.aliases},RD.prototype.getDefault=RD.prototype.defaultValue,RD.prototype.getName=function(){return this.name},RD.prototype.getOrder=function(){return this.order},RD.prototype.getType=function(){return this.type},XD.prototype._peek=FD.prototype._peek,XD.prototype.inspect=function(){return"<Resolver>"},DD.exports={Type:FD,getTypeBucket:gD,getValueBucket:ZD,isPrimitive:zD,builtins:function(){var DD,ED,aD,cD={LogicalType:BD,UnwrappedUnionType:GD,WrappedUnionType:tD},mD=Object.keys(ID);for(DD=0,ED=mD.length;DD<ED;DD++)cD[fD(aD=mD[DD])]=ID[aD];return cD}()}},30:(DD,ED,aD)=>{var cD=aD(32),mD=aD(46),kD=aD(53),TD=cD.du,vD=new CD(4096),nD=/^[A-Za-z_][A-Za-z0-9_]*$/,sD=kD.format;function ID(DD){return"function"==typeof TD.alloc?TD.alloc(DD):new TD(DD)}function uD(DD,ED){return"function"==typeof TD.from?TD.from(DD,ED):new TD(DD,ED)}function yD(DD){return DD.charAt(0).toUpperCase()+DD.slice(1)}function SD(DD){return nD.test(DD)}function CD(DD){this._len=0|DD,this._pos=0,this._slab=ID(this._len)}function FD(DD){var ED=Math.pow(2,31),aD=Math.floor(DD||Math.random()*(ED-1));this._max=ED,this._nextInt=function(){return aD=(1103515245*aD+12345)%ED}}function jD(){this._index=0,this._items=[]}function VD(DD,ED){if(this.buf=DD,this.pos=0|ED,this.pos<0)throw new Error("negative offset")}function eD(DD,ED){for(;ED--;)DD[ED]=~DD[ED]}CD.prototype.alloc=function(DD){if(DD<0)throw new Error("negative length");var ED=this._len;return DD>ED?ID(DD):(this._pos+DD>ED&&(this._slab=ID(ED),this._pos=0),this._slab.slice(this._pos,this._pos+=DD))},FD.prototype.nextBoolean=function(){return!!(this._nextInt()%2)},FD.prototype.nextInt=function(DD,ED){return void 0===ED&&(ED=DD,DD=0),ED=void 0===ED?this._max:ED,DD+Math.floor(this.nextFloat()*(ED-DD))},FD.prototype.nextFloat=function(DD,ED){return void 0===ED&&(ED=DD,DD=0),DD+((ED=void 0===ED?1:ED)-DD)*this._nextInt()/this._max},FD.prototype.nextString=function(DD,ED){DD|=0;var aD="";(ED=ED||"aA").indexOf("a")>-1&&(aD+="abcdefghijklmnopqrstuvwxyz"),ED.indexOf("A")>-1&&(aD+="ABCDEFGHIJKLMNOPQRSTUVWXYZ"),ED.indexOf("#")>-1&&(aD+="0123456789"),ED.indexOf("!")>-1&&(aD+="~`!@#$%^&*()_+-={}[]:\\";\'<>?,./|\\\\");for(var cD=[],mD=0;mD<DD;mD++)cD.push(this.choice(aD));return cD.join("")},FD.prototype.nextBuffer=function(DD){var ED,aD=[];for(ED=0;ED<DD;ED++)aD.push(this.nextInt(256));return uD(aD)},FD.prototype.choice=function(DD){var ED=DD.length;if(!ED)throw new Error("choosing from empty array");return DD[this.nextInt(ED)]},jD.prototype.push=function(DD){var ED,aD=this._items,cD=0|aD.length;for(aD.push(DD);cD>0&&aD[cD].index<aD[ED=cD-1>>1].index;)DD=aD[cD],aD[cD]=aD[ED],aD[ED]=DD,cD=ED},jD.prototype.pop=function(){var DD=this._items,ED=DD.length-1|0,aD=DD[0];if(!aD||aD.index>this._index)return null;if(this._index++,!ED)return DD.pop(),aD;DD[0]=DD.pop();for(var cD,mD,kD,TD,vD,nD,sD,ID=ED>>1,uD=0;uD<ID&&(TD=DD[uD],mD=uD+1<<1,nD=DD[cD=1+(uD<<1)],!(sD=DD[mD])||nD.index<=sD.index?(vD=nD,kD=cD):(vD=sD,kD=mD),!(vD.index>=TD.index));)DD[kD]=TD,DD[uD]=vD,uD=kD;return aD},VD.prototype.isValid=function(){return this.pos<=this.buf.length},VD.prototype._invalidate=function(){this.pos=this.buf.length+1},VD.prototype.readBoolean=function(){return!!this.buf[this.pos++]},VD.prototype.skipBoolean=function(){this.pos++},VD.prototype.writeBoolean=function(DD){this.buf[this.pos++]=!!DD},VD.prototype.readInt=VD.prototype.readLong=function(){var DD,ED,aD,cD,mD=0,kD=0,TD=this.buf;do{ED=128&(DD=TD[this.pos++]),mD|=(127&DD)<<kD,kD+=7}while(ED&&kD<28);if(ED){aD=mD,cD=268435456;do{aD+=(127&(DD=TD[this.pos++]))*cD,cD*=128}while(128&DD);return(aD%2?-(aD+1):aD)/2}return mD>>1^-(1&mD)},VD.prototype.skipInt=VD.prototype.skipLong=function(){for(var DD=this.buf;128&DD[this.pos++];);},VD.prototype.writeInt=VD.prototype.writeLong=function(DD){var ED,aD,cD=this.buf;if(DD>=-1073741824&&DD<1073741824){aD=DD>=0?DD<<1:~DD<<1|1;do{cD[this.pos]=127&aD,aD>>=7}while(aD&&(cD[this.pos++]|=128))}else{ED=DD>=0?2*DD:2*-DD-1;do{cD[this.pos]=127&ED,ED/=128}while(ED>=1&&(cD[this.pos++]|=128))}this.pos++},VD.prototype.readFloat=function(){var DD=this.buf,ED=this.pos;return this.pos+=4,this.pos>DD.length?0:this.buf.readFloatLE(ED)},VD.prototype.skipFloat=function(){this.pos+=4},VD.prototype.writeFloat=function(DD){var ED=this.buf,aD=this.pos;if(this.pos+=4,!(this.pos>ED.length))return this.buf.writeFloatLE(DD,aD)},VD.prototype.readDouble=function(){var DD=this.buf,ED=this.pos;return this.pos+=8,this.pos>DD.length?0:this.buf.readDoubleLE(ED)},VD.prototype.skipDouble=function(){this.pos+=8},VD.prototype.writeDouble=function(DD){var ED=this.buf,aD=this.pos;if(this.pos+=8,!(this.pos>ED.length))return this.buf.writeDoubleLE(DD,aD)},VD.prototype.readFixed=function(DD){var ED=this.pos;if(this.pos+=DD,!(this.pos>this.buf.length)){var aD=vD.alloc(DD);return this.buf.copy(aD,0,ED,ED+DD),aD}},VD.prototype.skipFixed=function(DD){this.pos+=DD},VD.prototype.writeFixed=function(DD,ED){ED=ED||DD.length;var aD=this.pos;this.pos+=ED,this.pos>this.buf.length||DD.copy(this.buf,aD,0,ED)},VD.prototype.readBytes=function(){var DD=this.readLong();if(!(DD<0))return this.readFixed(DD);this._invalidate()},VD.prototype.skipBytes=function(){var DD=this.readLong();DD<0?this._invalidate():this.pos+=DD},VD.prototype.writeBytes=function(DD){var ED=DD.length;this.writeLong(ED),this.writeFixed(DD,ED)},"function"==typeof TD.prototype.utf8Slice?VD.prototype.readString=function(){var DD=this.readLong();if(DD<0)return this._invalidate(),"";var ED=this.pos,aD=this.buf;return this.pos+=DD,this.pos>aD.length?void 0:this.buf.utf8Slice(ED,ED+DD)}:VD.prototype.readString=function(){var DD=this.readLong();if(DD<0)return this._invalidate(),"";var ED=this.pos,aD=this.buf;return this.pos+=DD,this.pos>aD.length?void 0:this.buf.slice(ED,ED+DD).toString()},VD.prototype.skipString=function(){var DD=this.readLong();DD<0?this._invalidate():this.pos+=DD},VD.prototype.writeString=function(DD){var ED=TD.byteLength(DD),aD=this.buf;this.writeLong(ED);var cD,mD,kD,vD,nD=this.pos;if(this.pos+=ED,!(this.pos>aD.length))if(ED>64&&"function"==typeof TD.prototype.utf8Write)aD.utf8Write(DD,nD,ED);else for(cD=0,mD=ED;cD<mD;cD++)(kD=DD.charCodeAt(cD))<128?aD[nD++]=kD:kD<2048?(aD[nD++]=kD>>6|192,aD[nD++]=63&kD|128):55296===(64512&kD)&&56320===(64512&(vD=DD.charCodeAt(cD+1)))?(kD=65536+((1023&kD)<<10)+(1023&vD),cD++,aD[nD++]=kD>>18|240,aD[nD++]=kD>>12&63|128,aD[nD++]=kD>>6&63|128,aD[nD++]=63&kD|128):(aD[nD++]=kD>>12|224,aD[nD++]=kD>>6&63|128,aD[nD++]=63&kD|128)},"function"==typeof TD.prototype.latin1Write?VD.prototype.writeBinary=function(DD,ED){var aD=this.pos;this.pos+=ED,this.pos>this.buf.length||this.buf.latin1Write(DD,aD,ED)}:"function"==typeof TD.prototype.binaryWrite?VD.prototype.writeBinary=function(DD,ED){var aD=this.pos;this.pos+=ED,this.pos>this.buf.length||this.buf.binaryWrite(DD,aD,ED)}:VD.prototype.writeBinary=function(DD,ED){var aD=this.pos;this.pos+=ED,this.pos>this.buf.length||this.buf.write(DD,aD,ED,"binary")},VD.prototype.matchBoolean=function(DD){return this.buf[this.pos++]-DD.buf[DD.pos++]},VD.prototype.matchInt=VD.prototype.matchLong=function(DD){var ED=this.readLong(),aD=DD.readLong();return ED===aD?0:ED<aD?-1:1},VD.prototype.matchFloat=function(DD){var ED=this.readFloat(),aD=DD.readFloat();return ED===aD?0:ED<aD?-1:1},VD.prototype.matchDouble=function(DD){var ED=this.readDouble(),aD=DD.readDouble();return ED===aD?0:ED<aD?-1:1},VD.prototype.matchFixed=function(DD,ED){return this.readFixed(ED).compare(DD.readFixed(ED))},VD.prototype.matchBytes=VD.prototype.matchString=function(DD){var ED=this.readLong(),aD=this.pos;this.pos+=ED;var cD=DD.readLong(),mD=DD.pos;DD.pos+=cD;var kD=this.buf.slice(aD,this.pos),TD=DD.buf.slice(mD,DD.pos);return kD.compare(TD)},VD.prototype.unpackLongBytes=function(){var DD,ED,aD=ID(8),cD=0,mD=0,kD=6,TD=this.buf;for(ED=1&(DD=TD[this.pos++]),aD.fill(0),cD|=(127&DD)>>1;128&DD;)cD|=(127&(DD=TD[this.pos++]))<<kD,(kD+=7)>=8&&(kD-=8,aD[mD++]=cD,cD>>=8);return aD[mD]=cD,ED&&eD(aD,8),aD},VD.prototype.packLongBytes=function(DD){var ED,aD=(128&DD[7])>>7,cD=this.buf,mD=1,kD=0,TD=3;aD?(eD(DD,8),ED=1):ED=0;for(var vD=[DD.readUIntLE(0,3),DD.readUIntLE(3,3),DD.readUIntLE(6,2)];TD&&!vD[--TD];);for(;kD<TD;)for(ED|=vD[kD++]<<mD,mD+=24;mD>7;)cD[this.pos++]=127&ED|128,ED>>=7,mD-=7;ED|=vD[TD]<<mD;do{cD[this.pos]=127&ED,ED>>=7}while(ED&&(cD[this.pos++]|=128));this.pos++,aD&&eD(DD,8)},DD.exports={abstractFunction:function(){throw new Error("abstract")},addDeprecatedGetters:function(DD,ED){var aD,cD,mD,TD,vD=DD.prototype;for(aD=0,cD=ED.length;aD<cD;aD++)vD[TD="get"+yD(mD=ED[aD])]=kD.deprecate(nD(mD),"use `."+mD+"` instead of `."+TD+"()`");function nD(DD){return function(){var ED=this[DD];return"function"==typeof ED?ED.apply(this,arguments):ED}}},bufferFrom:uD,capitalize:yD,copyOwnProperties:function(DD,ED,aD){var cD,mD,kD,TD=Object.getOwnPropertyNames(DD);for(cD=0,mD=TD.length;cD<mD;cD++)if(kD=TD[cD],!ED.hasOwnProperty(kD)||aD){var vD=Object.getOwnPropertyDescriptor(DD,kD);Object.defineProperty(ED,kD,vD)}return ED},getHash:function(DD,ED){ED=ED||"md5";var aD=mD.createHash(ED);return aD.end(DD),aD.read()},compare:function(DD,ED){return DD===ED?0:DD<ED?-1:1},getOption:function(DD,ED,aD){var cD=DD[ED];return void 0===cD?aD:cD},impliedNamespace:function(DD){var ED=/^(.*)\\.[^.]+$/.exec(DD);return ED?ED[1]:void 0},isValidName:SD,jsonEnd:function(DD,ED){ED|=0;var aD=DD.charAt(ED++);if(/[\\d-]/.test(aD)){for(;/[eE\\d.+-]/.test(DD.charAt(ED));)ED++;return ED}if(/true|null/.test(DD.slice(ED-1,ED+3)))return ED+3;if(/false/.test(DD.slice(ED-1,ED+4)))return ED+4;var cD=0,mD=!1;do{switch(aD){case"{":case"[":mD||cD++;break;case"}":case"]":if(!mD&&! --cD)return ED;break;case\'"\':if(mD=!mD,!cD&&!mD)return ED;break;case"\\\\":ED++}}while(aD=DD.charAt(ED++));return-1},newBuffer:ID,objectValues:function(DD){return Object.keys(DD).map((function(ED){return DD[ED]}))},qualify:function(DD,ED){return~DD.indexOf(".")?DD=DD.replace(/^\\./,""):ED&&(DD=ED+"."+DD),DD.split(".").forEach((function(ED){if(!SD(ED))throw new Error(sD("invalid name: %j",DD))})),DD},toMap:function(DD,ED){var aD,cD,mD={};for(aD=0;aD<DD.length;aD++)mD[ED(cD=DD[aD])]=cD;return mD},singleIndexOf:function(DD,ED){var aD,cD,mD=-1;if(!DD)return-1;for(aD=0,cD=DD.length;aD<cD;aD++)if(DD[aD]===ED){if(mD>=0)return-2;mD=aD}return mD},hasDuplicates:function(DD,ED){var aD,cD,mD,kD=Object.create(null);for(aD=0,cD=DD.length;aD<cD;aD++){if(mD=DD[aD],ED&&(mD=ED(mD)),kD[mD])return!0;kD[mD]=!0}return!1},unqualify:function(DD){var ED=DD.split(".");return ED[ED.length-1]},BufferPool:CD,Lcg:FD,OrderedQueue:jD,Tap:VD}},35:(DD,ED)=>{ED.byteLength=function(DD){var ED=vD(DD),aD=ED[0],cD=ED[1];return 3*(aD+cD)/4-cD},ED.toByteArray=function(DD){var ED,aD,kD=vD(DD),TD=kD[0],nD=kD[1],sD=new mD(function(DD,ED,aD){return 3*(ED+aD)/4-aD}(0,TD,nD)),ID=0,uD=nD>0?TD-4:TD;for(aD=0;aD<uD;aD+=4)ED=cD[DD.charCodeAt(aD)]<<18|cD[DD.charCodeAt(aD+1)]<<12|cD[DD.charCodeAt(aD+2)]<<6|cD[DD.charCodeAt(aD+3)],sD[ID++]=ED>>16&255,sD[ID++]=ED>>8&255,sD[ID++]=255&ED;2===nD&&(ED=cD[DD.charCodeAt(aD)]<<2|cD[DD.charCodeAt(aD+1)]>>4,sD[ID++]=255&ED);1===nD&&(ED=cD[DD.charCodeAt(aD)]<<10|cD[DD.charCodeAt(aD+1)]<<4|cD[DD.charCodeAt(aD+2)]>>2,sD[ID++]=ED>>8&255,sD[ID++]=255&ED);return sD},ED.fromByteArray=function(DD){for(var ED,cD=DD.length,mD=cD%3,kD=[],TD=16383,vD=0,sD=cD-mD;vD<sD;vD+=TD)kD.push(nD(DD,vD,vD+TD>sD?sD:vD+TD));1===mD?(ED=DD[cD-1],kD.push(aD[ED>>2]+aD[ED<<4&63]+"==")):2===mD&&(ED=(DD[cD-2]<<8)+DD[cD-1],kD.push(aD[ED>>10]+aD[ED>>4&63]+aD[ED<<2&63]+"="));return kD.join("")};for(var aD=[],cD=[],mD="undefined"!==typeof Uint8Array?Uint8Array:Array,kD="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",TD=0;TD<64;++TD)aD[TD]=kD[TD],cD[kD.charCodeAt(TD)]=TD;function vD(DD){var ED=DD.length;if(ED%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var aD=DD.indexOf("=");return-1===aD&&(aD=ED),[aD,aD===ED?0:4-aD%4]}function nD(DD,ED,cD){for(var mD,kD,TD=[],vD=ED;vD<cD;vD+=3)mD=(DD[vD]<<16&16711680)+(DD[vD+1]<<8&65280)+(255&DD[vD+2]),TD.push(aD[(kD=mD)>>18&63]+aD[kD>>12&63]+aD[kD>>6&63]+aD[63&kD]);return TD.join("")}cD["-".charCodeAt(0)]=62,cD["_".charCodeAt(0)]=63},32:(DD,ED,aD)=>{const cD=aD(35),mD=aD(39),kD="function"===typeof Symbol&&"function"===typeof Symbol.for?Symbol.for("nodejs.util.inspect.custom"):null;ED.du=nD,ED.SlowBuffer=function(DD){+DD!=DD&&(DD=0);return nD.alloc(+DD)},ED.INSPECT_MAX_BYTES=50;const TD=2147483647;function vD(DD){if(DD>TD)throw new RangeError(\'The value "\'+DD+\'" is invalid for option "size"\');const ED=new Uint8Array(DD);return Object.setPrototypeOf(ED,nD.prototype),ED}function nD(DD,ED,aD){if("number"===typeof DD){if("string"===typeof ED)throw new TypeError(\'The "string" argument must be of type string. Received type number\');return uD(DD)}return sD(DD,ED,aD)}function sD(DD,ED,aD){if("string"===typeof DD)return function(DD,ED){"string"===typeof ED&&""!==ED||(ED="utf8");if(!nD.isEncoding(ED))throw new TypeError("Unknown encoding: "+ED);const aD=0|FD(DD,ED);let cD=vD(aD);const mD=cD.write(DD,ED);mD!==aD&&(cD=cD.slice(0,mD));return cD}(DD,ED);if(ArrayBuffer.isView(DD))return function(DD){if(ZD(DD,Uint8Array)){const ED=new Uint8Array(DD);return SD(ED.buffer,ED.byteOffset,ED.byteLength)}return yD(DD)}(DD);if(null==DD)throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof DD);if(ZD(DD,ArrayBuffer)||DD&&ZD(DD.buffer,ArrayBuffer))return SD(DD,ED,aD);if("undefined"!==typeof SharedArrayBuffer&&(ZD(DD,SharedArrayBuffer)||DD&&ZD(DD.buffer,SharedArrayBuffer)))return SD(DD,ED,aD);if("number"===typeof DD)throw new TypeError(\'The "value" argument must not be of type number. Received type number\');const cD=DD.valueOf&&DD.valueOf();if(null!=cD&&cD!==DD)return nD.from(cD,ED,aD);const mD=function(DD){if(nD.isBuffer(DD)){const ED=0|CD(DD.length),aD=vD(ED);return 0===aD.length||DD.copy(aD,0,0,ED),aD}if(void 0!==DD.length)return"number"!==typeof DD.length||OD(DD.length)?vD(0):yD(DD);if("du"===DD.type&&Array.isArray(DD.data))return yD(DD.data)}(DD);if(mD)return mD;if("undefined"!==typeof Symbol&&null!=Symbol.toPrimitive&&"function"===typeof DD[Symbol.toPrimitive])return nD.from(DD[Symbol.toPrimitive]("string"),ED,aD);throw new TypeError("The first argument must be one of type string, Buffer, ArrayBuffer, Array, or Array-like Object. Received type "+typeof DD)}function ID(DD){if("number"!==typeof DD)throw new TypeError(\'"size" argument must be of type number\');if(DD<0)throw new RangeError(\'The value "\'+DD+\'" is invalid for option "size"\')}function uD(DD){return ID(DD),vD(DD<0?0:0|CD(DD))}function yD(DD){const ED=DD.length<0?0:0|CD(DD.length),aD=vD(ED);for(let cD=0;cD<ED;cD+=1)aD[cD]=255&DD[cD];return aD}function SD(DD,ED,aD){if(ED<0||DD.byteLength<ED)throw new RangeError(\'"offset" is outside of buffer bounds\');if(DD.byteLength<ED+(aD||0))throw new RangeError(\'"length" is outside of buffer bounds\');let cD;return cD=void 0===ED&&void 0===aD?new Uint8Array(DD):void 0===aD?new Uint8Array(DD,ED):new Uint8Array(DD,ED,aD),Object.setPrototypeOf(cD,nD.prototype),cD}function CD(DD){if(DD>=TD)throw new RangeError("Attempt to allocate Buffer larger than maximum size: 0x"+TD.toString(16)+" bytes");return 0|DD}function FD(DD,ED){if(nD.isBuffer(DD))return DD.length;if(ArrayBuffer.isView(DD)||ZD(DD,ArrayBuffer))return DD.byteLength;if("string"!==typeof DD)throw new TypeError(\'The "string" argument must be one of type string, Buffer, or ArrayBuffer. Received type \'+typeof DD);const aD=DD.length,cD=arguments.length>2&&!0===arguments[2];if(!cD&&0===aD)return 0;let mD=!1;for(;;)switch(ED){case"ascii":case"latin1":case"binary":return aD;case"utf8":case"utf-8":return UD(DD).length;case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return 2*aD;case"hex":return aD>>>1;case"base64":return pD(DD).length;default:if(mD)return cD?-1:UD(DD).length;ED=(""+ED).toLowerCase(),mD=!0}}function jD(DD,ED,aD){let cD=!1;if((void 0===ED||ED<0)&&(ED=0),ED>this.length)return"";if((void 0===aD||aD>this.length)&&(aD=this.length),aD<=0)return"";if((aD>>>=0)<=(ED>>>=0))return"";for(DD||(DD="utf8");;)switch(DD){case"hex":return QD(this,ED,aD);case"utf8":case"utf-8":return GD(this,ED,aD);case"ascii":return KD(this,ED,aD);case"latin1":case"binary":return HD(this,ED,aD);case"base64":return ND(this,ED,aD);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return rD(this,ED,aD);default:if(cD)throw new TypeError("Unknown encoding: "+DD);DD=(DD+"").toLowerCase(),cD=!0}}function VD(DD,ED,aD){const cD=DD[ED];DD[ED]=DD[aD],DD[aD]=cD}function eD(DD,ED,aD,cD,mD){if(0===DD.length)return-1;if("string"===typeof aD?(cD=aD,aD=0):aD>2147483647?aD=2147483647:aD<-2147483648&&(aD=-2147483648),OD(aD=+aD)&&(aD=mD?0:DD.length-1),aD<0&&(aD=DD.length+aD),aD>=DD.length){if(mD)return-1;aD=DD.length-1}else if(aD<0){if(!mD)return-1;aD=0}if("string"===typeof ED&&(ED=nD.from(ED,cD)),nD.isBuffer(ED))return 0===ED.length?-1:bD(DD,ED,aD,cD,mD);if("number"===typeof ED)return ED&=255,"function"===typeof Uint8Array.prototype.indexOf?mD?Uint8Array.prototype.indexOf.call(DD,ED,aD):Uint8Array.prototype.lastIndexOf.call(DD,ED,aD):bD(DD,[ED],aD,cD,mD);throw new TypeError("val must be string, number or Buffer")}function bD(DD,ED,aD,cD,mD){let kD,TD=1,vD=DD.length,nD=ED.length;if(void 0!==cD&&("ucs2"===(cD=String(cD).toLowerCase())||"ucs-2"===cD||"utf16le"===cD||"utf-16le"===cD)){if(DD.length<2||ED.length<2)return-1;TD=2,vD/=2,nD/=2,aD/=2}function sD(DD,ED){return 1===TD?DD[ED]:DD.readUInt16BE(ED*TD)}if(mD){let cD=-1;for(kD=aD;kD<vD;kD++)if(sD(DD,kD)===sD(ED,-1===cD?0:kD-cD)){if(-1===cD&&(cD=kD),kD-cD+1===nD)return cD*TD}else-1!==cD&&(kD-=kD-cD),cD=-1}else for(aD+nD>vD&&(aD=vD-nD),kD=aD;kD>=0;kD--){let aD=!0;for(let cD=0;cD<nD;cD++)if(sD(DD,kD+cD)!==sD(ED,cD)){aD=!1;break}if(aD)return kD}return-1}function WD(DD,ED,aD,cD){aD=Number(aD)||0;const mD=DD.length-aD;cD?(cD=Number(cD))>mD&&(cD=mD):cD=mD;const kD=ED.length;let TD;for(cD>kD/2&&(cD=kD/2),TD=0;TD<cD;++TD){const cD=parseInt(ED.substr(2*TD,2),16);if(OD(cD))return TD;DD[aD+TD]=cD}return TD}function wD(DD,ED,aD,cD){return gD(UD(ED,DD.length-aD),DD,aD,cD)}function MD(DD,ED,aD,cD){return gD(function(DD){const ED=[];for(let aD=0;aD<DD.length;++aD)ED.push(255&DD.charCodeAt(aD));return ED}(ED),DD,aD,cD)}function AD(DD,ED,aD,cD){return gD(pD(ED),DD,aD,cD)}function PD(DD,ED,aD,cD){return gD(function(DD,ED){let aD,cD,mD;const kD=[];for(let TD=0;TD<DD.length&&!((ED-=2)<0);++TD)aD=DD.charCodeAt(TD),cD=aD>>8,mD=aD%256,kD.push(mD),kD.push(cD);return kD}(ED,DD.length-aD),DD,aD,cD)}function ND(DD,ED,aD){return 0===ED&&aD===DD.length?cD.fromByteArray(DD):cD.fromByteArray(DD.slice(ED,aD))}function GD(DD,ED,aD){aD=Math.min(DD.length,aD);const cD=[];let mD=ED;for(;mD<aD;){const ED=DD[mD];let kD=null,TD=ED>239?4:ED>223?3:ED>191?2:1;if(mD+TD<=aD){let aD,cD,vD,nD;switch(TD){case 1:ED<128&&(kD=ED);break;case 2:aD=DD[mD+1],128===(192&aD)&&(nD=(31&ED)<<6|63&aD,nD>127&&(kD=nD));break;case 3:aD=DD[mD+1],cD=DD[mD+2],128===(192&aD)&&128===(192&cD)&&(nD=(15&ED)<<12|(63&aD)<<6|63&cD,nD>2047&&(nD<55296||nD>57343)&&(kD=nD));break;case 4:aD=DD[mD+1],cD=DD[mD+2],vD=DD[mD+3],128===(192&aD)&&128===(192&cD)&&128===(192&vD)&&(nD=(15&ED)<<18|(63&aD)<<12|(63&cD)<<6|63&vD,nD>65535&&nD<1114112&&(kD=nD))}}null===kD?(kD=65533,TD=1):kD>65535&&(kD-=65536,cD.push(kD>>>10&1023|55296),kD=56320|1023&kD),cD.push(kD),mD+=TD}return function(DD){const ED=DD.length;if(ED<=tD)return String.fromCharCode.apply(String,DD);let aD="",cD=0;for(;cD<ED;)aD+=String.fromCharCode.apply(String,DD.slice(cD,cD+=tD));return aD}(cD)}ED.kMaxLength=TD,nD.TYPED_ARRAY_SUPPORT=function(){try{const DD=new Uint8Array(1),ED={foo:function(){return 42}};return Object.setPrototypeOf(ED,Uint8Array.prototype),Object.setPrototypeOf(DD,ED),42===DD.foo()}catch(DD){return!1}}(),nD.TYPED_ARRAY_SUPPORT||"undefined"===typeof console||"function"!==typeof console.error||console.error("This browser lacks typed array (Uint8Array) support which is required by `buffer` v5.x. Use `buffer` v4.x if you require old browser support."),Object.defineProperty(nD.prototype,"parent",{enumerable:!0,get:function(){if(nD.isBuffer(this))return this.buffer}}),Object.defineProperty(nD.prototype,"offset",{enumerable:!0,get:function(){if(nD.isBuffer(this))return this.byteOffset}}),nD.poolSize=8192,nD.from=function(DD,ED,aD){return sD(DD,ED,aD)},Object.setPrototypeOf(nD.prototype,Uint8Array.prototype),Object.setPrototypeOf(nD,Uint8Array),nD.alloc=function(DD,ED,aD){return function(DD,ED,aD){return ID(DD),DD<=0?vD(DD):void 0!==ED?"string"===typeof aD?vD(DD).fill(ED,aD):vD(DD).fill(ED):vD(DD)}(DD,ED,aD)},nD.allocUnsafe=function(DD){return uD(DD)},nD.allocUnsafeSlow=function(DD){return uD(DD)},nD.isBuffer=function(DD){return null!=DD&&!0===DD._isBuffer&&DD!==nD.prototype},nD.compare=function(DD,ED){if(ZD(DD,Uint8Array)&&(DD=nD.from(DD,DD.offset,DD.byteLength)),ZD(ED,Uint8Array)&&(ED=nD.from(ED,ED.offset,ED.byteLength)),!nD.isBuffer(DD)||!nD.isBuffer(ED))throw new TypeError(\'The "buf1", "buf2" arguments must be one of type Buffer or Uint8Array\');if(DD===ED)return 0;let aD=DD.length,cD=ED.length;for(let mD=0,kD=Math.min(aD,cD);mD<kD;++mD)if(DD[mD]!==ED[mD]){aD=DD[mD],cD=ED[mD];break}return aD<cD?-1:cD<aD?1:0},nD.isEncoding=function(DD){switch(String(DD).toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"latin1":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return!0;default:return!1}},nD.concat=function(DD,ED){if(!Array.isArray(DD))throw new TypeError(\'"list" argument must be an Array of Buffers\');if(0===DD.length)return nD.alloc(0);let aD;if(void 0===ED)for(ED=0,aD=0;aD<DD.length;++aD)ED+=DD[aD].length;const cD=nD.allocUnsafe(ED);let mD=0;for(aD=0;aD<DD.length;++aD){let ED=DD[aD];if(ZD(ED,Uint8Array))mD+ED.length>cD.length?(nD.isBuffer(ED)||(ED=nD.from(ED)),ED.copy(cD,mD)):Uint8Array.prototype.set.call(cD,ED,mD);else{if(!nD.isBuffer(ED))throw new TypeError(\'"list" argument must be an Array of Buffers\');ED.copy(cD,mD)}mD+=ED.length}return cD},nD.byteLength=FD,nD.prototype._isBuffer=!0,nD.prototype.swap16=function(){const DD=this.length;if(DD%2!==0)throw new RangeError("Buffer size must be a multiple of 16-bits");for(let ED=0;ED<DD;ED+=2)VD(this,ED,ED+1);return this},nD.prototype.swap32=function(){const DD=this.length;if(DD%4!==0)throw new RangeError("Buffer size must be a multiple of 32-bits");for(let ED=0;ED<DD;ED+=4)VD(this,ED,ED+3),VD(this,ED+1,ED+2);return this},nD.prototype.swap64=function(){const DD=this.length;if(DD%8!==0)throw new RangeError("Buffer size must be a multiple of 64-bits");for(let ED=0;ED<DD;ED+=8)VD(this,ED,ED+7),VD(this,ED+1,ED+6),VD(this,ED+2,ED+5),VD(this,ED+3,ED+4);return this},nD.prototype.toString=function(){const DD=this.length;return 0===DD?"":0===arguments.length?GD(this,0,DD):jD.apply(this,arguments)},nD.prototype.toLocaleString=nD.prototype.toString,nD.prototype.equals=function(DD){if(!nD.isBuffer(DD))throw new TypeError("Argument must be a Buffer");return this===DD||0===nD.compare(this,DD)},nD.prototype.inspect=function(){let DD="";const aD=ED.INSPECT_MAX_BYTES;return DD=this.toString("hex",0,aD).replace(/(.{2})/g,"$1 ").trim(),this.length>aD&&(DD+=" ... "),"<Buffer "+DD+">"},kD&&(nD.prototype[kD]=nD.prototype.inspect),nD.prototype.compare=function(DD,ED,aD,cD,mD){if(ZD(DD,Uint8Array)&&(DD=nD.from(DD,DD.offset,DD.byteLength)),!nD.isBuffer(DD))throw new TypeError(\'The "target" argument must be one of type Buffer or Uint8Array. Received type \'+typeof DD);if(void 0===ED&&(ED=0),void 0===aD&&(aD=DD?DD.length:0),void 0===cD&&(cD=0),void 0===mD&&(mD=this.length),ED<0||aD>DD.length||cD<0||mD>this.length)throw new RangeError("out of range index");if(cD>=mD&&ED>=aD)return 0;if(cD>=mD)return-1;if(ED>=aD)return 1;if(this===DD)return 0;let kD=(mD>>>=0)-(cD>>>=0),TD=(aD>>>=0)-(ED>>>=0);const vD=Math.min(kD,TD),sD=this.slice(cD,mD),ID=DD.slice(ED,aD);for(let nD=0;nD<vD;++nD)if(sD[nD]!==ID[nD]){kD=sD[nD],TD=ID[nD];break}return kD<TD?-1:TD<kD?1:0},nD.prototype.includes=function(DD,ED,aD){return-1!==this.indexOf(DD,ED,aD)},nD.prototype.indexOf=function(DD,ED,aD){return eD(this,DD,ED,aD,!0)},nD.prototype.lastIndexOf=function(DD,ED,aD){return eD(this,DD,ED,aD,!1)},nD.prototype.write=function(DD,ED,aD,cD){if(void 0===ED)cD="utf8",aD=this.length,ED=0;else if(void 0===aD&&"string"===typeof ED)cD=ED,aD=this.length,ED=0;else{if(!isFinite(ED))throw new Error("Buffer.write(string, encoding, offset[, length]) is no longer supported");ED>>>=0,isFinite(aD)?(aD>>>=0,void 0===cD&&(cD="utf8")):(cD=aD,aD=void 0)}const mD=this.length-ED;if((void 0===aD||aD>mD)&&(aD=mD),DD.length>0&&(aD<0||ED<0)||ED>this.length)throw new RangeError("Attempt to write outside buffer bounds");cD||(cD="utf8");let kD=!1;for(;;)switch(cD){case"hex":return WD(this,DD,ED,aD);case"utf8":case"utf-8":return wD(this,DD,ED,aD);case"ascii":case"latin1":case"binary":return MD(this,DD,ED,aD);case"base64":return AD(this,DD,ED,aD);case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return PD(this,DD,ED,aD);default:if(kD)throw new TypeError("Unknown encoding: "+cD);cD=(""+cD).toLowerCase(),kD=!0}},nD.prototype.toJSON=function(){return{type:"du",data:Array.prototype.slice.call(this._arr||this,0)}};const tD=4096;function KD(DD,ED,aD){let cD="";aD=Math.min(DD.length,aD);for(let mD=ED;mD<aD;++mD)cD+=String.fromCharCode(127&DD[mD]);return cD}function HD(DD,ED,aD){let cD="";aD=Math.min(DD.length,aD);for(let mD=ED;mD<aD;++mD)cD+=String.fromCharCode(DD[mD]);return cD}function QD(DD,ED,aD){const cD=DD.length;(!ED||ED<0)&&(ED=0),(!aD||aD<0||aD>cD)&&(aD=cD);let mD="";for(let kD=ED;kD<aD;++kD)mD+=dD[DD[kD]];return mD}function rD(DD,ED,aD){const cD=DD.slice(ED,aD);let mD="";for(let kD=0;kD<cD.length-1;kD+=2)mD+=String.fromCharCode(cD[kD]+256*cD[kD+1]);return mD}function qD(DD,ED,aD){if(DD%1!==0||DD<0)throw new RangeError("offset is not uint");if(DD+ED>aD)throw new RangeError("Trying to access beyond buffer length")}function BD(DD,ED,aD,cD,mD,kD){if(!nD.isBuffer(DD))throw new TypeError(\'"buffer" argument must be a Buffer instance\');if(ED>mD||ED<kD)throw new RangeError(\'"value" argument is out of bounds\');if(aD+cD>DD.length)throw new RangeError("Index out of range")}function JD(DD,ED,aD,cD,mD){fD(ED,cD,mD,DD,aD,7);let kD=Number(ED&BigInt(4294967295));DD[aD++]=kD,kD>>=8,DD[aD++]=kD,kD>>=8,DD[aD++]=kD,kD>>=8,DD[aD++]=kD;let TD=Number(ED>>BigInt(32)&BigInt(4294967295));return DD[aD++]=TD,TD>>=8,DD[aD++]=TD,TD>>=8,DD[aD++]=TD,TD>>=8,DD[aD++]=TD,aD}function RD(DD,ED,aD,cD,mD){fD(ED,cD,mD,DD,aD,7);let kD=Number(ED&BigInt(4294967295));DD[aD+7]=kD,kD>>=8,DD[aD+6]=kD,kD>>=8,DD[aD+5]=kD,kD>>=8,DD[aD+4]=kD;let TD=Number(ED>>BigInt(32)&BigInt(4294967295));return DD[aD+3]=TD,TD>>=8,DD[aD+2]=TD,TD>>=8,DD[aD+1]=TD,TD>>=8,DD[aD]=TD,aD+8}function XD(DD,ED,aD,cD,mD,kD){if(aD+cD>DD.length)throw new RangeError("Index out of range");if(aD<0)throw new RangeError("Index out of range")}function oD(DD,ED,aD,cD,kD){return ED=+ED,aD>>>=0,kD||XD(DD,0,aD,4),mD.write(DD,ED,aD,cD,23,4),aD+4}function LD(DD,ED,aD,cD,kD){return ED=+ED,aD>>>=0,kD||XD(DD,0,aD,8),mD.write(DD,ED,aD,cD,52,8),aD+8}nD.prototype.slice=function(DD,ED){const aD=this.length;(DD=~~DD)<0?(DD+=aD)<0&&(DD=0):DD>aD&&(DD=aD),(ED=void 0===ED?aD:~~ED)<0?(ED+=aD)<0&&(ED=0):ED>aD&&(ED=aD),ED<DD&&(ED=DD);const cD=this.subarray(DD,ED);return Object.setPrototypeOf(cD,nD.prototype),cD},nD.prototype.readUintLE=nD.prototype.readUIntLE=function(DD,ED,aD){DD>>>=0,ED>>>=0,aD||qD(DD,ED,this.length);let cD=this[DD],mD=1,kD=0;for(;++kD<ED&&(mD*=256);)cD+=this[DD+kD]*mD;return cD},nD.prototype.readUintBE=nD.prototype.readUIntBE=function(DD,ED,aD){DD>>>=0,ED>>>=0,aD||qD(DD,ED,this.length);let cD=this[DD+--ED],mD=1;for(;ED>0&&(mD*=256);)cD+=this[DD+--ED]*mD;return cD},nD.prototype.readUint8=nD.prototype.readUInt8=function(DD,ED){return DD>>>=0,ED||qD(DD,1,this.length),this[DD]},nD.prototype.readUint16LE=nD.prototype.readUInt16LE=function(DD,ED){return DD>>>=0,ED||qD(DD,2,this.length),this[DD]|this[DD+1]<<8},nD.prototype.readUint16BE=nD.prototype.readUInt16BE=function(DD,ED){return DD>>>=0,ED||qD(DD,2,this.length),this[DD]<<8|this[DD+1]},nD.prototype.readUint32LE=nD.prototype.readUInt32LE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),(this[DD]|this[DD+1]<<8|this[DD+2]<<16)+16777216*this[DD+3]},nD.prototype.readUint32BE=nD.prototype.readUInt32BE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),16777216*this[DD]+(this[DD+1]<<16|this[DD+2]<<8|this[DD+3])},nD.prototype.readBigUInt64LE=DE((function(DD){lD(DD>>>=0,"offset");const ED=this[DD],aD=this[DD+7];void 0!==ED&&void 0!==aD||hD(DD,this.length-8);const cD=ED+256*this[++DD]+65536*this[++DD]+this[++DD]*2**24,mD=this[++DD]+256*this[++DD]+65536*this[++DD]+aD*2**24;return BigInt(cD)+(BigInt(mD)<<BigInt(32))})),nD.prototype.readBigUInt64BE=DE((function(DD){lD(DD>>>=0,"offset");const ED=this[DD],aD=this[DD+7];void 0!==ED&&void 0!==aD||hD(DD,this.length-8);const cD=ED*2**24+65536*this[++DD]+256*this[++DD]+this[++DD],mD=this[++DD]*2**24+65536*this[++DD]+256*this[++DD]+aD;return(BigInt(cD)<<BigInt(32))+BigInt(mD)})),nD.prototype.readIntLE=function(DD,ED,aD){DD>>>=0,ED>>>=0,aD||qD(DD,ED,this.length);let cD=this[DD],mD=1,kD=0;for(;++kD<ED&&(mD*=256);)cD+=this[DD+kD]*mD;return mD*=128,cD>=mD&&(cD-=Math.pow(2,8*ED)),cD},nD.prototype.readIntBE=function(DD,ED,aD){DD>>>=0,ED>>>=0,aD||qD(DD,ED,this.length);let cD=ED,mD=1,kD=this[DD+--cD];for(;cD>0&&(mD*=256);)kD+=this[DD+--cD]*mD;return mD*=128,kD>=mD&&(kD-=Math.pow(2,8*ED)),kD},nD.prototype.readInt8=function(DD,ED){return DD>>>=0,ED||qD(DD,1,this.length),128&this[DD]?-1*(255-this[DD]+1):this[DD]},nD.prototype.readInt16LE=function(DD,ED){DD>>>=0,ED||qD(DD,2,this.length);const aD=this[DD]|this[DD+1]<<8;return 32768&aD?4294901760|aD:aD},nD.prototype.readInt16BE=function(DD,ED){DD>>>=0,ED||qD(DD,2,this.length);const aD=this[DD+1]|this[DD]<<8;return 32768&aD?4294901760|aD:aD},nD.prototype.readInt32LE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),this[DD]|this[DD+1]<<8|this[DD+2]<<16|this[DD+3]<<24},nD.prototype.readInt32BE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),this[DD]<<24|this[DD+1]<<16|this[DD+2]<<8|this[DD+3]},nD.prototype.readBigInt64LE=DE((function(DD){lD(DD>>>=0,"offset");const ED=this[DD],aD=this[DD+7];void 0!==ED&&void 0!==aD||hD(DD,this.length-8);const cD=this[DD+4]+256*this[DD+5]+65536*this[DD+6]+(aD<<24);return(BigInt(cD)<<BigInt(32))+BigInt(ED+256*this[++DD]+65536*this[++DD]+this[++DD]*2**24)})),nD.prototype.readBigInt64BE=DE((function(DD){lD(DD>>>=0,"offset");const ED=this[DD],aD=this[DD+7];void 0!==ED&&void 0!==aD||hD(DD,this.length-8);const cD=(ED<<24)+65536*this[++DD]+256*this[++DD]+this[++DD];return(BigInt(cD)<<BigInt(32))+BigInt(this[++DD]*2**24+65536*this[++DD]+256*this[++DD]+aD)})),nD.prototype.readFloatLE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),mD.read(this,DD,!0,23,4)},nD.prototype.readFloatBE=function(DD,ED){return DD>>>=0,ED||qD(DD,4,this.length),mD.read(this,DD,!1,23,4)},nD.prototype.readDoubleLE=function(DD,ED){return DD>>>=0,ED||qD(DD,8,this.length),mD.read(this,DD,!0,52,8)},nD.prototype.readDoubleBE=function(DD,ED){return DD>>>=0,ED||qD(DD,8,this.length),mD.read(this,DD,!1,52,8)},nD.prototype.writeUintLE=nD.prototype.writeUIntLE=function(DD,ED,aD,cD){if(DD=+DD,ED>>>=0,aD>>>=0,!cD){BD(this,DD,ED,aD,Math.pow(2,8*aD)-1,0)}let mD=1,kD=0;for(this[ED]=255&DD;++kD<aD&&(mD*=256);)this[ED+kD]=DD/mD&255;return ED+aD},nD.prototype.writeUintBE=nD.prototype.writeUIntBE=function(DD,ED,aD,cD){if(DD=+DD,ED>>>=0,aD>>>=0,!cD){BD(this,DD,ED,aD,Math.pow(2,8*aD)-1,0)}let mD=aD-1,kD=1;for(this[ED+mD]=255&DD;--mD>=0&&(kD*=256);)this[ED+mD]=DD/kD&255;return ED+aD},nD.prototype.writeUint8=nD.prototype.writeUInt8=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,1,255,0),this[ED]=255&DD,ED+1},nD.prototype.writeUint16LE=nD.prototype.writeUInt16LE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,2,65535,0),this[ED]=255&DD,this[ED+1]=DD>>>8,ED+2},nD.prototype.writeUint16BE=nD.prototype.writeUInt16BE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,2,65535,0),this[ED]=DD>>>8,this[ED+1]=255&DD,ED+2},nD.prototype.writeUint32LE=nD.prototype.writeUInt32LE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,4,4294967295,0),this[ED+3]=DD>>>24,this[ED+2]=DD>>>16,this[ED+1]=DD>>>8,this[ED]=255&DD,ED+4},nD.prototype.writeUint32BE=nD.prototype.writeUInt32BE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,4,4294967295,0),this[ED]=DD>>>24,this[ED+1]=DD>>>16,this[ED+2]=DD>>>8,this[ED+3]=255&DD,ED+4},nD.prototype.writeBigUInt64LE=DE((function(DD){return JD(this,DD,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,BigInt(0),BigInt("0xffffffffffffffff"))})),nD.prototype.writeBigUInt64BE=DE((function(DD){return RD(this,DD,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,BigInt(0),BigInt("0xffffffffffffffff"))})),nD.prototype.writeIntLE=function(DD,ED,aD,cD){if(DD=+DD,ED>>>=0,!cD){const cD=Math.pow(2,8*aD-1);BD(this,DD,ED,aD,cD-1,-cD)}let mD=0,kD=1,TD=0;for(this[ED]=255&DD;++mD<aD&&(kD*=256);)DD<0&&0===TD&&0!==this[ED+mD-1]&&(TD=1),this[ED+mD]=(DD/kD|0)-TD&255;return ED+aD},nD.prototype.writeIntBE=function(DD,ED,aD,cD){if(DD=+DD,ED>>>=0,!cD){const cD=Math.pow(2,8*aD-1);BD(this,DD,ED,aD,cD-1,-cD)}let mD=aD-1,kD=1,TD=0;for(this[ED+mD]=255&DD;--mD>=0&&(kD*=256);)DD<0&&0===TD&&0!==this[ED+mD+1]&&(TD=1),this[ED+mD]=(DD/kD|0)-TD&255;return ED+aD},nD.prototype.writeInt8=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,1,127,-128),DD<0&&(DD=255+DD+1),this[ED]=255&DD,ED+1},nD.prototype.writeInt16LE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,2,32767,-32768),this[ED]=255&DD,this[ED+1]=DD>>>8,ED+2},nD.prototype.writeInt16BE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,2,32767,-32768),this[ED]=DD>>>8,this[ED+1]=255&DD,ED+2},nD.prototype.writeInt32LE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,4,2147483647,-2147483648),this[ED]=255&DD,this[ED+1]=DD>>>8,this[ED+2]=DD>>>16,this[ED+3]=DD>>>24,ED+4},nD.prototype.writeInt32BE=function(DD,ED,aD){return DD=+DD,ED>>>=0,aD||BD(this,DD,ED,4,2147483647,-2147483648),DD<0&&(DD=4294967295+DD+1),this[ED]=DD>>>24,this[ED+1]=DD>>>16,this[ED+2]=DD>>>8,this[ED+3]=255&DD,ED+4},nD.prototype.writeBigInt64LE=DE((function(DD){return JD(this,DD,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))})),nD.prototype.writeBigInt64BE=DE((function(DD){return RD(this,DD,arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,-BigInt("0x8000000000000000"),BigInt("0x7fffffffffffffff"))})),nD.prototype.writeFloatLE=function(DD,ED,aD){return oD(this,DD,ED,!0,aD)},nD.prototype.writeFloatBE=function(DD,ED,aD){return oD(this,DD,ED,!1,aD)},nD.prototype.writeDoubleLE=function(DD,ED,aD){return LD(this,DD,ED,!0,aD)},nD.prototype.writeDoubleBE=function(DD,ED,aD){return LD(this,DD,ED,!1,aD)},nD.prototype.copy=function(DD,ED,aD,cD){if(!nD.isBuffer(DD))throw new TypeError("argument should be a Buffer");if(aD||(aD=0),cD||0===cD||(cD=this.length),ED>=DD.length&&(ED=DD.length),ED||(ED=0),cD>0&&cD<aD&&(cD=aD),cD===aD)return 0;if(0===DD.length||0===this.length)return 0;if(ED<0)throw new RangeError("targetStart out of bounds");if(aD<0||aD>=this.length)throw new RangeError("Index out of range");if(cD<0)throw new RangeError("sourceEnd out of bounds");cD>this.length&&(cD=this.length),DD.length-ED<cD-aD&&(cD=DD.length-ED+aD);const mD=cD-aD;return this===DD&&"function"===typeof Uint8Array.prototype.copyWithin?this.copyWithin(ED,aD,cD):Uint8Array.prototype.set.call(DD,this.subarray(aD,cD),ED),mD},nD.prototype.fill=function(DD,ED,aD,cD){if("string"===typeof DD){if("string"===typeof ED?(cD=ED,ED=0,aD=this.length):"string"===typeof aD&&(cD=aD,aD=this.length),void 0!==cD&&"string"!==typeof cD)throw new TypeError("encoding must be a string");if("string"===typeof cD&&!nD.isEncoding(cD))throw new TypeError("Unknown encoding: "+cD);if(1===DD.length){const ED=DD.charCodeAt(0);("utf8"===cD&&ED<128||"latin1"===cD)&&(DD=ED)}}else"number"===typeof DD?DD&=255:"boolean"===typeof DD&&(DD=Number(DD));if(ED<0||this.length<ED||this.length<aD)throw new RangeError("Out of range index");if(aD<=ED)return this;let mD;if(ED>>>=0,aD=void 0===aD?this.length:aD>>>0,DD||(DD=0),"number"===typeof DD)for(mD=ED;mD<aD;++mD)this[mD]=DD;else{const kD=nD.isBuffer(DD)?DD:nD.from(DD,cD),TD=kD.length;if(0===TD)throw new TypeError(\'The value "\'+DD+\'" is invalid for argument "value"\');for(mD=0;mD<aD-ED;++mD)this[mD+ED]=kD[mD%TD]}return this};const xD={};function iD(DD,ED,aD){xD[DD]=class extends aD{constructor(){super(),Object.defineProperty(this,"message",{value:ED.apply(this,arguments),writable:!0,configurable:!0}),this.name=`${this.name} [${DD}]`,this.stack,delete this.name}get code(){return DD}set code(DD){Object.defineProperty(this,"code",{configurable:!0,enumerable:!0,value:DD,writable:!0})}toString(){return`${this.name} [${DD}]: ${this.message}`}}}function zD(DD){let ED="",aD=DD.length;const cD="-"===DD[0]?1:0;for(;aD>=cD+4;aD-=3)ED=`_${DD.slice(aD-3,aD)}${ED}`;return`${DD.slice(0,aD)}${ED}`}function fD(DD,ED,aD,cD,mD,kD){if(DD>aD||DD<ED){const cD="bigint"===typeof ED?"n":"";let mD;throw mD=kD>3?0===ED||ED===BigInt(0)?`>= 0${cD} and < 2${cD} ** ${8*(kD+1)}${cD}`:`>= -(2${cD} ** ${8*(kD+1)-1}${cD}) and < 2 ** ${8*(kD+1)-1}${cD}`:`>= ${ED}${cD} and <= ${aD}${cD}`,new xD.ERR_OUT_OF_RANGE("value",mD,DD)}!function(DD,ED,aD){lD(ED,"offset"),void 0!==DD[ED]&&void 0!==DD[ED+aD]||hD(ED,DD.length-(aD+1))}(cD,mD,kD)}function lD(DD,ED){if("number"!==typeof DD)throw new xD.ERR_INVALID_ARG_TYPE(ED,"number",DD)}function hD(DD,ED,aD){if(Math.floor(DD)!==DD)throw lD(DD,aD),new xD.ERR_OUT_OF_RANGE(aD||"offset","an integer",DD);if(ED<0)throw new xD.ERR_BUFFER_OUT_OF_BOUNDS;throw new xD.ERR_OUT_OF_RANGE(aD||"offset",`>= ${aD?1:0} and <= ${ED}`,DD)}iD("ERR_BUFFER_OUT_OF_BOUNDS",(function(DD){return DD?`${DD} is outside of buffer bounds`:"Attempt to access memory outside buffer bounds"}),RangeError),iD("ERR_INVALID_ARG_TYPE",(function(DD,ED){return`The "${DD}" argument must be of type number. Received type ${typeof ED}`}),TypeError),iD("ERR_OUT_OF_RANGE",(function(DD,ED,aD){let cD=`The value of "${DD}" is out of range.`,mD=aD;return Number.isInteger(aD)&&Math.abs(aD)>2**32?mD=zD(String(aD)):"bigint"===typeof aD&&(mD=String(aD),(aD>BigInt(2)**BigInt(32)||aD<-(BigInt(2)**BigInt(32)))&&(mD=zD(mD)),mD+="n"),cD+=` It must be ${ED}. Received ${mD}`,cD}),RangeError);const YD=/[^+/0-9A-Za-z-_]/g;function UD(DD,ED){let aD;ED=ED||1/0;const cD=DD.length;let mD=null;const kD=[];for(let TD=0;TD<cD;++TD){if(aD=DD.charCodeAt(TD),aD>55295&&aD<57344){if(!mD){if(aD>56319){(ED-=3)>-1&&kD.push(239,191,189);continue}if(TD+1===cD){(ED-=3)>-1&&kD.push(239,191,189);continue}mD=aD;continue}if(aD<56320){(ED-=3)>-1&&kD.push(239,191,189),mD=aD;continue}aD=65536+(mD-55296<<10|aD-56320)}else mD&&(ED-=3)>-1&&kD.push(239,191,189);if(mD=null,aD<128){if((ED-=1)<0)break;kD.push(aD)}else if(aD<2048){if((ED-=2)<0)break;kD.push(aD>>6|192,63&aD|128)}else if(aD<65536){if((ED-=3)<0)break;kD.push(aD>>12|224,aD>>6&63|128,63&aD|128)}else{if(!(aD<1114112))throw new Error("Invalid code point");if((ED-=4)<0)break;kD.push(aD>>18|240,aD>>12&63|128,aD>>6&63|128,63&aD|128)}}return kD}function pD(DD){return cD.toByteArray(function(DD){if((DD=(DD=DD.split("=")[0]).trim().replace(YD,"")).length<2)return"";for(;DD.length%4!==0;)DD+="=";return DD}(DD))}function gD(DD,ED,aD,cD){let mD;for(mD=0;mD<cD&&!(mD+aD>=ED.length||mD>=DD.length);++mD)ED[mD+aD]=DD[mD];return mD}function ZD(DD,ED){return DD instanceof ED||null!=DD&&null!=DD.constructor&&null!=DD.constructor.name&&DD.constructor.name===ED.name}function OD(DD){return DD!==DD}const dD=function(){const DD="0123456789abcdef",ED=new Array(256);for(let aD=0;aD<16;++aD){const cD=16*aD;for(let mD=0;mD<16;++mD)ED[cD+mD]=DD[aD]+DD[mD]}return ED}();function DE(DD){return"undefined"===typeof BigInt?EE:DD}function EE(){throw new Error("BigInt not supported")}},226:(DD,ED,aD)=>{var cD=aD(215),mD=aD(235),kD=aD(224),TD=aD(244);DD.exports=TD||cD.call(kD,mD)},288:(DD,ED,aD)=>{var cD=aD(215),mD=aD(235),kD=aD(226);DD.exports=function(){return kD(cD,mD,arguments)}},235:DD=>{DD.exports=Function.prototype.apply},224:DD=>{DD.exports=Function.prototype.call},210:(DD,ED,aD)=>{var cD=aD(215),mD=aD(114),kD=aD(224),TD=aD(226);DD.exports=function(DD){if(DD.length<1||"function"!==typeof DD[0])throw new mD("a function is required");return TD(cD,kD,DD)}},244:DD=>{DD.exports="undefined"!==typeof Reflect&&Reflect&&Reflect.apply},77:(DD,ED,aD)=>{var cD=aD(79),mD=aD(262),kD=mD(cD("String.prototype.indexOf"));DD.exports=function(DD,ED){var aD=cD(DD,!!ED);return"function"===typeof aD&&kD(DD,".prototype.")>-1?mD(aD):aD}},262:(DD,ED,aD)=>{var cD=aD(267),mD=aD(178),kD=aD(210),TD=aD(288);DD.exports=function(DD){var ED=kD(arguments),aD=1+DD.length-(arguments.length-1);return cD(ED,aD>0?aD:0,!0)},mD?mD(DD.exports,"apply",{value:TD}):DD.exports.apply=TD},322:(DD,ED,aD)=>{var cD=aD(79),mD=aD(210),kD=mD([cD("%String.prototype.indexOf%")]);DD.exports=function(DD,ED){var aD=cD(DD,!!ED);return"function"===typeof aD&&kD(DD,".prototype.")>-1?mD([aD]):aD}},272:(DD,ED,aD)=>{var cD=aD(178),mD=aD(110),kD=aD(114),TD=aD(171);DD.exports=function(DD,ED,aD){if(!DD||"object"!==typeof DD&&"function"!==typeof DD)throw new kD("`obj` must be an object or a function`");if("string"!==typeof ED&&"symbol"!==typeof ED)throw new kD("`property` must be a string or a symbol`");if(arguments.length>3&&"boolean"!==typeof arguments[3]&&null!==arguments[3])throw new kD("`nonEnumerable`, if provided, must be a boolean or null");if(arguments.length>4&&"boolean"!==typeof arguments[4]&&null!==arguments[4])throw new kD("`nonWritable`, if provided, must be a boolean or null");if(arguments.length>5&&"boolean"!==typeof arguments[5]&&null!==arguments[5])throw new kD("`nonConfigurable`, if provided, must be a boolean or null");if(arguments.length>6&&"boolean"!==typeof arguments[6])throw new kD("`loose`, if provided, must be a boolean");var vD=arguments.length>3?arguments[3]:null,nD=arguments.length>4?arguments[4]:null,sD=arguments.length>5?arguments[5]:null,ID=arguments.length>6&&arguments[6],uD=!!TD&&TD(DD,ED);if(cD)cD(DD,ED,{configurable:null===sD&&uD?uD.configurable:!sD,enumerable:null===vD&&uD?uD.enumerable:!vD,value:aD,writable:null===nD&&uD?uD.writable:!nD});else{if(!ID&&(vD||nD||sD))throw new mD("This environment does not support defining a property as non-configurable, non-writable, or non-enumerable.");DD[ED]=aD}}},205:(DD,ED,aD)=>{var cD,mD=aD(210),kD=aD(171);try{cD=[].__proto__===Array.prototype}catch(sD){if(!sD||"object"!==typeof sD||!("code"in sD)||"ERR_PROTO_ACCESS"!==sD.code)throw sD}var TD=!!cD&&kD&&kD(Object.prototype,"__proto__"),vD=Object,nD=vD.getPrototypeOf;DD.exports=TD&&"function"===typeof TD.get?mD([TD.get]):"function"===typeof nD&&function(DD){return nD(null==DD?DD:vD(DD))}},178:DD=>{var ED=Object.defineProperty||!1;if(ED)try{ED({},"a",{value:1})}catch(aD){ED=!1}DD.exports=ED},93:DD=>{DD.exports=EvalError},90:DD=>{DD.exports=Error},98:DD=>{DD.exports=RangeError},107:DD=>{DD.exports=ReferenceError},110:DD=>{DD.exports=SyntaxError},114:DD=>{DD.exports=TypeError},117:DD=>{DD.exports=URIError},85:DD=>{DD.exports=Object},351:DD=>{var ED,aD="object"===typeof Reflect?Reflect:null,cD=function(DD,ED,aD){return Function.prototype.apply.call(DD,ED,aD)};ED=aD&&"function"===typeof aD.ownKeys?aD.ownKeys:Object.getOwnPropertySymbols?function(DD){return Object.getOwnPropertyNames(DD).concat(Object.getOwnPropertySymbols(DD))}:function(DD){return Object.getOwnPropertyNames(DD)};var mD=Number.isNaN||function(DD){return DD!==DD};function kD(){kD.init.call(this)}DD.exports=kD,DD.exports.once=function(DD,ED){return new Promise((function(aD,cD){function mD(aD){DD.removeListener(ED,kD),cD(aD)}function kD(){"function"===typeof DD.removeListener&&DD.removeListener("error",mD),aD([].slice.call(arguments))}FD(DD,ED,kD,{once:!0}),"error"!==ED&&function(DD,ED,aD){"function"===typeof DD.on&&FD(DD,"error",ED,aD)}(DD,mD,{once:!0})}))},kD.EventEmitter=kD,kD.prototype._events=void 0,kD.prototype._eventsCount=0,kD.prototype._maxListeners=void 0;var TD=10;function vD(DD){if("function"!==typeof DD)throw new TypeError(\'The "listener" argument must be of type Function. Received type \'+typeof DD)}function nD(DD){return void 0===DD._maxListeners?kD.defaultMaxListeners:DD._maxListeners}function sD(DD,ED,aD,cD){var mD,kD,TD,sD;if(vD(aD),void 0===(kD=DD._events)?(kD=DD._events=Object.create(null),DD._eventsCount=0):(void 0!==kD.newListener&&(DD.emit("newListener",ED,aD.listener?aD.listener:aD),kD=DD._events),TD=kD[ED]),void 0===TD)TD=kD[ED]=aD,++DD._eventsCount;else if("function"===typeof TD?TD=kD[ED]=cD?[aD,TD]:[TD,aD]:cD?TD.unshift(aD):TD.push(aD),(mD=nD(DD))>0&&TD.length>mD&&!TD.warned){TD.warned=!0;var ID=new Error("Possible EventEmitter memory leak detected. "+TD.length+" "+String(ED)+" listeners added. Use emitter.setMaxListeners() to increase limit");ID.name="MaxListenersExceededWarning",ID.emitter=DD,ID.type=ED,ID.count=TD.length,sD=ID,console&&console.warn&&console.warn(sD)}return DD}function ID(){if(!this.fired)return this.target.removeListener(this.type,this.wrapFn),this.fired=!0,0===arguments.length?this.listener.call(this.target):this.listener.apply(this.target,arguments)}function uD(DD,ED,aD){var cD={fired:!1,wrapFn:void 0,target:DD,type:ED,listener:aD},mD=ID.bind(cD);return mD.listener=aD,cD.wrapFn=mD,mD}function yD(DD,ED,aD){var cD=DD._events;if(void 0===cD)return[];var mD=cD[ED];return void 0===mD?[]:"function"===typeof mD?aD?[mD.listener||mD]:[mD]:aD?function(DD){for(var ED=new Array(DD.length),aD=0;aD<ED.length;++aD)ED[aD]=DD[aD].listener||DD[aD];return ED}(mD):CD(mD,mD.length)}function SD(DD){var ED=this._events;if(void 0!==ED){var aD=ED[DD];if("function"===typeof aD)return 1;if(void 0!==aD)return aD.length}return 0}function CD(DD,ED){for(var aD=new Array(ED),cD=0;cD<ED;++cD)aD[cD]=DD[cD];return aD}function FD(DD,ED,aD,cD){if("function"===typeof DD.on)cD.once?DD.once(ED,aD):DD.on(ED,aD);else{if("function"!==typeof DD.addEventListener)throw new TypeError(\'The "emitter" argument must be of type EventEmitter. Received type \'+typeof DD);DD.addEventListener(ED,(function mD(kD){cD.once&&DD.removeEventListener(ED,mD),aD(kD)}))}}Object.defineProperty(kD,"defaultMaxListeners",{enumerable:!0,get:function(){return TD},set:function(DD){if("number"!==typeof DD||DD<0||mD(DD))throw new RangeError(\'The value of "defaultMaxListeners" is out of range. It must be a non-negative number. Received \'+DD+".");TD=DD}}),kD.init=function(){void 0!==this._events&&this._events!==Object.getPrototypeOf(this)._events||(this._events=Object.create(null),this._eventsCount=0),this._maxListeners=this._maxListeners||void 0},kD.prototype.setMaxListeners=function(DD){if("number"!==typeof DD||DD<0||mD(DD))throw new RangeError(\'The value of "n" is out of range. It must be a non-negative number. Received \'+DD+".");return this._maxListeners=DD,this},kD.prototype.getMaxListeners=function(){return nD(this)},kD.prototype.emit=function(DD){for(var ED=[],aD=1;aD<arguments.length;aD++)ED.push(arguments[aD]);var mD="error"===DD,kD=this._events;if(void 0!==kD)mD=mD&&void 0===kD.error;else if(!mD)return!1;if(mD){var TD;if(ED.length>0&&(TD=ED[0]),TD instanceof Error)throw TD;var vD=new Error("Unhandled error."+(TD?" ("+TD.message+")":""));throw vD.context=TD,vD}var nD=kD[DD];if(void 0===nD)return!1;if("function"===typeof nD)cD(nD,this,ED);else{var sD=nD.length,ID=CD(nD,sD);for(aD=0;aD<sD;++aD)cD(ID[aD],this,ED)}return!0},kD.prototype.addListener=function(DD,ED){return sD(this,DD,ED,!1)},kD.prototype.on=kD.prototype.addListener,kD.prototype.prependListener=function(DD,ED){return sD(this,DD,ED,!0)},kD.prototype.once=function(DD,ED){return vD(ED),this.on(DD,uD(this,DD,ED)),this},kD.prototype.prependOnceListener=function(DD,ED){return vD(ED),this.prependListener(DD,uD(this,DD,ED)),this},kD.prototype.removeListener=function(DD,ED){var aD,cD,mD,kD,TD;if(vD(ED),void 0===(cD=this._events))return this;if(void 0===(aD=cD[DD]))return this;if(aD===ED||aD.listener===ED)0===--this._eventsCount?this._events=Object.create(null):(delete cD[DD],cD.removeListener&&this.emit("removeListener",DD,aD.listener||ED));else if("function"!==typeof aD){for(mD=-1,kD=aD.length-1;kD>=0;kD--)if(aD[kD]===ED||aD[kD].listener===ED){TD=aD[kD].listener,mD=kD;break}if(mD<0)return this;0===mD?aD.shift():function(DD,ED){for(;ED+1<DD.length;ED++)DD[ED]=DD[ED+1];DD.pop()}(aD,mD),1===aD.length&&(cD[DD]=aD[0]),void 0!==cD.removeListener&&this.emit("removeListener",DD,TD||ED)}return this},kD.prototype.off=kD.prototype.removeListener,kD.prototype.ly=function(DD){var ED,aD,cD;if(void 0===(aD=this._events))return this;if(void 0===aD.removeListener)return 0===arguments.length?(this._events=Object.create(null),this._eventsCount=0):void 0!==aD[DD]&&(0===--this._eventsCount?this._events=Object.create(null):delete aD[DD]),this;if(0===arguments.length){var mD,kD=Object.keys(aD);for(cD=0;cD<kD.length;++cD)"removeListener"!==(mD=kD[cD])&&this.ly(mD);return this.ly("removeListener"),this._events=Object.create(null),this._eventsCount=0,this}if("function"===typeof(ED=aD[DD]))this.removeListener(DD,ED);else if(void 0!==ED)for(cD=ED.length-1;cD>=0;cD--)this.removeListener(DD,ED[cD]);return this},kD.prototype.listeners=function(DD){return yD(this,DD,!0)},kD.prototype.rawListeners=function(DD){return yD(this,DD,!1)},kD.listenerCount=function(DD,ED){return"function"===typeof DD.listenerCount?DD.listenerCount(ED):SD.call(DD,ED)},kD.prototype.listenerCount=SD,kD.prototype.eventNames=function(){return this._eventsCount>0?ED(this._events):[]}},302:(DD,ED,aD)=>{var cD=aD(305),mD=Object.prototype.toString,kD=Object.prototype.hasOwnProperty;DD.exports=function(DD,ED,aD){if(!cD(ED))throw new TypeError("iterator must be a function");var TD,vD;arguments.length>=3&&(TD=aD),vD=DD,"[object Array]"===mD.call(vD)?function(DD,ED,aD){for(var cD=0,mD=DD.length;cD<mD;cD++)kD.call(DD,cD)&&(null==aD?ED(DD[cD],cD,DD):ED.call(aD,DD[cD],cD,DD))}(DD,ED,TD):"string"===typeof DD?function(DD,ED,aD){for(var cD=0,mD=DD.length;cD<mD;cD++)null==aD?ED(DD.charAt(cD),cD,DD):ED.call(aD,DD.charAt(cD),cD,DD)}(DD,ED,TD):function(DD,ED,aD){for(var cD in DD)kD.call(DD,cD)&&(null==aD?ED(DD[cD],cD,DD):ED.call(aD,DD[cD],cD,DD))}(DD,ED,TD)}},220:DD=>{var ED=Object.prototype.toString,aD=Math.max,cD=function(DD,ED){for(var aD=[],cD=0;cD<DD.length;cD+=1)aD[cD]=DD[cD];for(var mD=0;mD<ED.length;mD+=1)aD[mD+DD.length]=ED[mD];return aD};DD.exports=function(DD){var mD=this;if("function"!==typeof mD||"[object Function]"!==ED.apply(mD))throw new TypeError("Function.prototype.bind called on incompatible "+mD);for(var kD,TD=function(DD,ED){for(var aD=[],cD=ED||0,mD=0;cD<DD.length;cD+=1,mD+=1)aD[mD]=DD[cD];return aD}(arguments,1),vD=aD(0,mD.length-TD.length),nD=[],sD=0;sD<vD;sD++)nD[sD]="$"+sD;if(kD=Function("binder","return function ("+function(DD,ED){for(var aD="",cD=0;cD<DD.length;cD+=1)aD+=DD[cD],cD+1<DD.length&&(aD+=ED);return aD}(nD,",")+"){ return binder.apply(this,arguments); }")((function(){if(this instanceof kD){var ED=mD.apply(this,cD(TD,arguments));return Object(ED)===ED?ED:this}return mD.apply(DD,cD(TD,arguments))})),mD.prototype){var ID=function(){};ID.prototype=mD.prototype,kD.prototype=new ID,ID.prototype=null}return kD}},215:(DD,ED,aD)=>{var cD=aD(220);DD.exports=Function.prototype.bind||cD},79:(DD,ED,aD)=>{var cD,mD=aD(85),kD=aD(90),TD=aD(93),vD=aD(98),nD=aD(107),sD=aD(110),ID=aD(114),uD=aD(117),yD=aD(121),SD=aD(127),CD=aD(131),FD=aD(140),jD=aD(143),VD=aD(145),eD=aD(154),bD=Function,WD=function(DD){try{return bD(\'"use strict"; return (\'+DD+").constructor;")()}catch(ED){}},wD=aD(171),MD=aD(178),AD=function(){throw new ID},PD=wD?function(){try{return AD}catch(DD){try{return wD(arguments,"callee").get}catch(ED){return AD}}}():AD,ND=aD(180)(),GD=aD(187),tD=aD(197),KD=aD(194),HD=aD(235),QD=aD(224),rD={},qD="undefined"!==typeof Uint8Array&&GD?GD(Uint8Array):cD,BD={__proto__:null,"%AggregateError%":"undefined"===typeof AggregateError?cD:AggregateError,"%Array%":Array,"%ArrayBuffer%":"undefined"===typeof ArrayBuffer?cD:ArrayBuffer,"%ArrayIteratorPrototype%":ND&&GD?GD([][Symbol.iterator]()):cD,"%AsyncFromSyncIteratorPrototype%":cD,"%AsyncFunction%":rD,"%AsyncGenerator%":rD,"%AsyncGeneratorFunction%":rD,"%AsyncIteratorPrototype%":rD,"%Atomics%":"undefined"===typeof Atomics?cD:Atomics,"%BigInt%":"undefined"===typeof BigInt?cD:BigInt,"%BigInt64Array%":"undefined"===typeof BigInt64Array?cD:BigInt64Array,"%BigUint64Array%":"undefined"===typeof BigUint64Array?cD:BigUint64Array,"%Boolean%":Boolean,"%DataView%":"undefined"===typeof DataView?cD:DataView,"%Date%":Date,"%decodeURI%":decodeURI,"%decodeURIComponent%":decodeURIComponent,"%encodeURI%":encodeURI,"%encodeURIComponent%":encodeURIComponent,"%Error%":kD,"%eval%":eval,"%EvalError%":TD,"%Float16Array%":"undefined"===typeof Float16Array?cD:Float16Array,"%Float32Array%":"undefined"===typeof Float32Array?cD:Float32Array,"%Float64Array%":"undefined"===typeof Float64Array?cD:Float64Array,"%FinalizationRegistry%":"undefined"===typeof FinalizationRegistry?cD:FinalizationRegistry,"%Function%":bD,"%GeneratorFunction%":rD,"%Int8Array%":"undefined"===typeof Int8Array?cD:Int8Array,"%Int16Array%":"undefined"===typeof Int16Array?cD:Int16Array,"%Int32Array%":"undefined"===typeof Int32Array?cD:Int32Array,"%isFinite%":isFinite,"%isNaN%":isNaN,"%IteratorPrototype%":ND&&GD?GD(GD([][Symbol.iterator]())):cD,"%JSON%":"object"===typeof JSON?JSON:cD,"%Map%":"undefined"===typeof Map?cD:Map,"%MapIteratorPrototype%":"undefined"!==typeof Map&&ND&&GD?GD((new Map)[Symbol.iterator]()):cD,"%Math%":Math,"%Number%":Number,"%Object%":mD,"%Object.getOwnPropertyDescriptor%":wD,"%parseFloat%":parseFloat,"%parseInt%":parseInt,"%Promise%":"undefined"===typeof Promise?cD:Promise,"%Proxy%":"undefined"===typeof Proxy?cD:Proxy,"%RangeError%":vD,"%ReferenceError%":nD,"%Reflect%":"undefined"===typeof Reflect?cD:Reflect,"%RegExp%":RegExp,"%Set%":"undefined"===typeof Set?cD:Set,"%SetIteratorPrototype%":"undefined"!==typeof Set&&ND&&GD?GD((new Set)[Symbol.iterator]()):cD,"%SharedArrayBuffer%":"undefined"===typeof SharedArrayBuffer?cD:SharedArrayBuffer,"%String%":String,"%StringIteratorPrototype%":ND&&GD?GD(""[Symbol.iterator]()):cD,"%Symbol%":ND?Symbol:cD,"%SyntaxError%":sD,"%ThrowTypeError%":PD,"%TypedArray%":qD,"%TypeError%":ID,"%Uint8Array%":"undefined"===typeof Uint8Array?cD:Uint8Array,"%Uint8ClampedArray%":"undefined"===typeof Uint8ClampedArray?cD:Uint8ClampedArray,"%Uint16Array%":"undefined"===typeof Uint16Array?cD:Uint16Array,"%Uint32Array%":"undefined"===typeof Uint32Array?cD:Uint32Array,"%URIError%":uD,"%WeakMap%":"undefined"===typeof WeakMap?cD:WeakMap,"%WeakRef%":"undefined"===typeof WeakRef?cD:WeakRef,"%WeakSet%":"undefined"===typeof WeakSet?cD:WeakSet,"%Function.prototype.call%":QD,"%Function.prototype.apply%":HD,"%Object.defineProperty%":MD,"%Object.getPrototypeOf%":tD,"%Math.abs%":yD,"%Math.floor%":SD,"%Math.max%":CD,"%Math.min%":FD,"%Math.pow%":jD,"%Math.round%":VD,"%Math.sign%":eD,"%Reflect.getPrototypeOf%":KD};if(GD)try{null.error}catch(pD){var JD=GD(GD(pD));BD["%Error.prototype%"]=JD}var RD=function DD(ED){var aD;if("%AsyncFunction%"===ED)aD=WD("async function () {}");else if("%GeneratorFunction%"===ED)aD=WD("function* () {}");else if("%AsyncGeneratorFunction%"===ED)aD=WD("async function* () {}");else if("%AsyncGenerator%"===ED){var cD=DD("%AsyncGeneratorFunction%");cD&&(aD=cD.prototype)}else if("%AsyncIteratorPrototype%"===ED){var mD=DD("%AsyncGenerator%");mD&&GD&&(aD=GD(mD.prototype))}return BD[ED]=aD,aD},XD={__proto__:null,"%ArrayBufferPrototype%":["ArrayBuffer","prototype"],"%ArrayPrototype%":["Array","prototype"],"%ArrayProto_entries%":["Array","prototype","entries"],"%ArrayProto_forEach%":["Array","prototype","forEach"],"%ArrayProto_keys%":["Array","prototype","keys"],"%ArrayProto_values%":["Array","prototype","values"],"%AsyncFunctionPrototype%":["AsyncFunction","prototype"],"%AsyncGenerator%":["AsyncGeneratorFunction","prototype"],"%AsyncGeneratorPrototype%":["AsyncGeneratorFunction","prototype","prototype"],"%BooleanPrototype%":["Boolean","prototype"],"%DataViewPrototype%":["DataView","prototype"],"%DatePrototype%":["Date","prototype"],"%ErrorPrototype%":["Error","prototype"],"%EvalErrorPrototype%":["EvalError","prototype"],"%Float32ArrayPrototype%":["Float32Array","prototype"],"%Float64ArrayPrototype%":["Float64Array","prototype"],"%FunctionPrototype%":["Function","prototype"],"%Generator%":["GeneratorFunction","prototype"],"%GeneratorPrototype%":["GeneratorFunction","prototype","prototype"],"%Int8ArrayPrototype%":["Int8Array","prototype"],"%Int16ArrayPrototype%":["Int16Array","prototype"],"%Int32ArrayPrototype%":["Int32Array","prototype"],"%JSONParse%":["JSON","parse"],"%JSONStringify%":["JSON","stringify"],"%MapPrototype%":["Map","prototype"],"%NumberPrototype%":["Number","prototype"],"%ObjectPrototype%":["Object","prototype"],"%ObjProto_toString%":["Object","prototype","toString"],"%ObjProto_valueOf%":["Object","prototype","valueOf"],"%PromisePrototype%":["Promise","prototype"],"%PromiseProto_then%":["Promise","prototype","then"],"%Promise_all%":["Promise","all"],"%Promise_reject%":["Promise","reject"],"%Promise_resolve%":["Promise","resolve"],"%RangeErrorPrototype%":["RangeError","prototype"],"%ReferenceErrorPrototype%":["ReferenceError","prototype"],"%RegExpPrototype%":["RegExp","prototype"],"%SetPrototype%":["Set","prototype"],"%SharedArrayBufferPrototype%":["SharedArrayBuffer","prototype"],"%StringPrototype%":["String","prototype"],"%SymbolPrototype%":["Symbol","prototype"],"%SyntaxErrorPrototype%":["SyntaxError","prototype"],"%TypedArrayPrototype%":["TypedArray","prototype"],"%TypeErrorPrototype%":["TypeError","prototype"],"%Uint8ArrayPrototype%":["Uint8Array","prototype"],"%Uint8ClampedArrayPrototype%":["Uint8ClampedArray","prototype"],"%Uint16ArrayPrototype%":["Uint16Array","prototype"],"%Uint32ArrayPrototype%":["Uint32Array","prototype"],"%URIErrorPrototype%":["URIError","prototype"],"%WeakMapPrototype%":["WeakMap","prototype"],"%WeakSetPrototype%":["WeakSet","prototype"]},oD=aD(215),LD=aD(253),xD=oD.call(QD,Array.prototype.concat),iD=oD.call(HD,Array.prototype.splice),zD=oD.call(QD,String.prototype.replace),fD=oD.call(QD,String.prototype.slice),lD=oD.call(QD,RegExp.prototype.exec),hD=/[^%.[\\]]+|\\[(?:(-?\\d+(?:\\.\\d+)?)|(["\'])((?:(?!\\2)[^\\\\]|\\\\.)*?)\\2)\\]|(?=(?:\\.|\\[\\])(?:\\.|\\[\\]|%$))/g,YD=/\\\\(\\\\)?/g,UD=function(DD,ED){var aD,cD=DD;if(LD(XD,cD)&&(cD="%"+(aD=XD[cD])[0]+"%"),LD(BD,cD)){var mD=BD[cD];if(mD===rD&&(mD=RD(cD)),"undefined"===typeof mD&&!ED)throw new ID("intrinsic "+DD+" exists, but is not available. Please file an issue!");return{alias:aD,name:cD,value:mD}}throw new sD("intrinsic "+DD+" does not exist!")};DD.exports=function(DD,ED){if("string"!==typeof DD||0===DD.length)throw new ID("intrinsic name must be a non-empty string");if(arguments.length>1&&"boolean"!==typeof ED)throw new ID(\'"allowMissing" argument must be a boolean\');if(null===lD(/^%?[^%]*%?$/,DD))throw new sD("`%` may not be present anywhere but at the beginning and end of the intrinsic name");var aD=function(DD){var ED=fD(DD,0,1),aD=fD(DD,-1);if("%"===ED&&"%"!==aD)throw new sD("invalid intrinsic syntax, expected closing `%`");if("%"===aD&&"%"!==ED)throw new sD("invalid intrinsic syntax, expected opening `%`");var cD=[];return zD(DD,hD,(function(DD,ED,aD,mD){cD[cD.length]=aD?zD(mD,YD,"$1"):ED||DD})),cD}(DD),cD=aD.length>0?aD[0]:"",mD=UD("%"+cD+"%",ED),kD=mD.name,TD=mD.value,vD=!1,nD=mD.alias;nD&&(cD=nD[0],iD(aD,xD([0,1],nD)));for(var uD=1,yD=!0;uD<aD.length;uD+=1){var SD=aD[uD],CD=fD(SD,0,1),FD=fD(SD,-1);if((\'"\'===CD||"\'"===CD||"`"===CD||\'"\'===FD||"\'"===FD||"`"===FD)&&CD!==FD)throw new sD("property names with quotes must have matching quotes");if("constructor"!==SD&&yD||(vD=!0),LD(BD,kD="%"+(cD+="."+SD)+"%"))TD=BD[kD];else if(null!=TD){if(!(SD in TD)){if(!ED)throw new ID("base intrinsic for "+DD+" exists, but the property is not available.");return}if(wD&&uD+1>=aD.length){var jD=wD(TD,SD);TD=(yD=!!jD)&&"get"in jD&&!("originalValue"in jD.get)?jD.get:TD[SD]}else yD=LD(TD,SD),TD=TD[SD];yD&&!vD&&(BD[kD]=TD)}}return TD}},197:(DD,ED,aD)=>{var cD=aD(85);DD.exports=cD.getPrototypeOf||null},194:DD=>{DD.exports="undefined"!==typeof Reflect&&Reflect.getPrototypeOf||null},187:(DD,ED,aD)=>{var cD=aD(194),mD=aD(197),kD=aD(205);DD.exports=cD?function(DD){return cD(DD)}:mD?function(DD){if(!DD||"object"!==typeof DD&&"function"!==typeof DD)throw new TypeError("getProto: not an object");return mD(DD)}:kD?function(DD){return kD(DD)}:null},174:DD=>{DD.exports=Object.getOwnPropertyDescriptor},171:(DD,ED,aD)=>{var cD=aD(174);if(cD)try{cD([],"length")}catch(mD){cD=null}DD.exports=cD},281:(DD,ED,aD)=>{var cD=aD(178),mD=function(){return!!cD};mD.hasArrayLengthDefineBug=function(){if(!cD)return null;try{return 1!==cD([],"length",{value:1}).length}catch(DD){return!0}},DD.exports=mD},180:(DD,ED,aD)=>{var cD="undefined"!==typeof Symbol&&Symbol,mD=aD(68);DD.exports=function(){return"function"===typeof cD&&("function"===typeof Symbol&&("symbol"===typeof cD("foo")&&("symbol"===typeof Symbol("bar")&&mD())))}},68:DD=>{DD.exports=function(){if("function"!==typeof Symbol||"function"!==typeof Object.getOwnPropertySymbols)return!1;if("symbol"===typeof Symbol.iterator)return!0;var DD={},ED=Symbol("test"),aD=Object(ED);if("string"===typeof ED)return!1;if("[object Symbol]"!==Object.prototype.toString.call(ED))return!1;if("[object Symbol]"!==Object.prototype.toString.call(aD))return!1;for(var cD in DD[ED]=42,DD)return!1;if("function"===typeof Object.keys&&0!==Object.keys(DD).length)return!1;if("function"===typeof Object.getOwnPropertyNames&&0!==Object.getOwnPropertyNames(DD).length)return!1;var mD=Object.getOwnPropertySymbols(DD);if(1!==mD.length||mD[0]!==ED)return!1;if(!Object.prototype.propertyIsEnumerable.call(DD,ED))return!1;if("function"===typeof Object.getOwnPropertyDescriptor){var kD=Object.getOwnPropertyDescriptor(DD,ED);if(42!==kD.value||!0!==kD.enumerable)return!1}return!0}},65:(DD,ED,aD)=>{var cD=aD(68);DD.exports=function(){return cD()&&!!Symbol.toStringTag}},253:(DD,ED,aD)=>{var cD=Function.prototype.call,mD=Object.prototype.hasOwnProperty,kD=aD(215);DD.exports=kD.call(cD,mD)},39:(DD,ED)=>{ED.read=function(DD,ED,aD,cD,mD){var kD,TD,vD=8*mD-cD-1,nD=(1<<vD)-1,sD=nD>>1,ID=-7,uD=aD?mD-1:0,yD=aD?-1:1,SD=DD[ED+uD];for(uD+=yD,kD=SD&(1<<-ID)-1,SD>>=-ID,ID+=vD;ID>0;kD=256*kD+DD[ED+uD],uD+=yD,ID-=8);for(TD=kD&(1<<-ID)-1,kD>>=-ID,ID+=cD;ID>0;TD=256*TD+DD[ED+uD],uD+=yD,ID-=8);if(0===kD)kD=1-sD;else{if(kD===nD)return TD?NaN:1/0*(SD?-1:1);TD+=Math.pow(2,cD),kD-=sD}return(SD?-1:1)*TD*Math.pow(2,kD-cD)},ED.write=function(DD,ED,aD,cD,mD,kD){var TD,vD,nD,sD=8*kD-mD-1,ID=(1<<sD)-1,uD=ID>>1,yD=23===mD?Math.pow(2,-24)-Math.pow(2,-77):0,SD=cD?0:kD-1,CD=cD?1:-1,FD=ED<0||0===ED&&1/ED<0?1:0;for(ED=Math.abs(ED),isNaN(ED)||ED===1/0?(vD=isNaN(ED)?1:0,TD=ID):(TD=Math.floor(Math.log(ED)/Math.LN2),ED*(nD=Math.pow(2,-TD))<1&&(TD--,nD*=2),(ED+=TD+uD>=1?yD/nD:yD*Math.pow(2,1-uD))*nD>=2&&(TD++,nD/=2),TD+uD>=ID?(vD=0,TD=ID):TD+uD>=1?(vD=(ED*nD-1)*Math.pow(2,mD),TD+=uD):(vD=ED*Math.pow(2,uD-1)*Math.pow(2,mD),TD=0));mD>=8;DD[aD+SD]=255&vD,SD+=CD,vD/=256,mD-=8);for(TD=TD<<mD|vD,sD+=mD;sD>0;DD[aD+SD]=255&TD,SD+=CD,TD/=256,sD-=8);DD[aD+SD-CD]|=128*FD}},343:DD=>{"function"===typeof Object.create?DD.exports=function(DD,ED){ED&&(DD.super_=ED,DD.prototype=Object.create(ED.prototype,{constructor:{value:DD,enumerable:!1,writable:!0,configurable:!0}}))}:DD.exports=function(DD,ED){if(ED){DD.super_=ED;var aD=function(){};aD.prototype=ED.prototype,DD.prototype=new aD,DD.prototype.constructor=DD}}},59:(DD,ED,aD)=>{var cD=aD(65)(),mD=aD(77)("Object.prototype.toString"),kD=function(DD){return!(cD&&DD&&"object"===typeof DD&&Symbol.toStringTag in DD)&&"[object Arguments]"===mD(DD)},TD=function(DD){return!!kD(DD)||null!==DD&&"object"===typeof DD&&"number"===typeof DD.length&&DD.length>=0&&"[object Array]"!==mD(DD)&&"[object Function]"===mD(DD.callee)},vD=function(){return kD(arguments)}();kD.isLegacyArguments=TD,DD.exports=vD?kD:TD},305:DD=>{var ED,aD,cD=Function.prototype.toString,mD="object"===typeof Reflect&&null!==Reflect&&Reflect.apply;if("function"===typeof mD&&"function"===typeof Object.defineProperty)try{ED=Object.defineProperty({},"length",{get:function(){throw aD}}),aD={},mD((function(){throw 42}),null,ED)}catch(SD){SD!==aD&&(mD=null)}else mD=null;var kD=/^\\s*class\\b/,TD=function(DD){try{var ED=cD.call(DD);return kD.test(ED)}catch(aD){return!1}},vD=function(DD){try{return!TD(DD)&&(cD.call(DD),!0)}catch(ED){return!1}},nD=Object.prototype.toString,sD="function"===typeof Symbol&&!!Symbol.toStringTag,ID=!(0 in[,]),uD=function(){return!1};if("object"===typeof document){var yD=document.all;nD.call(yD)===nD.call(document.all)&&(uD=function(DD){if((ID||!DD)&&("undefined"===typeof DD||"object"===typeof DD))try{var ED=nD.call(DD);return("[object HTMLAllCollection]"===ED||"[object HTML document.all class]"===ED||"[object HTMLCollection]"===ED||"[object Object]"===ED)&&null==DD("")}catch(aD){}return!1})}DD.exports=mD?function(DD){if(uD(DD))return!0;if(!DD)return!1;if("function"!==typeof DD&&"object"!==typeof DD)return!1;try{mD(DD,null,ED)}catch(cD){if(cD!==aD)return!1}return!TD(DD)&&vD(DD)}:function(DD){if(uD(DD))return!0;if(!DD)return!1;if("function"!==typeof DD&&"object"!==typeof DD)return!1;if(sD)return vD(DD);if(TD(DD))return!1;var ED=nD.call(DD);return!("[object Function]"!==ED&&"[object GeneratorFunction]"!==ED&&!/^\\[object HTML/.test(ED))&&vD(DD)}},292:(DD,ED,aD)=>{var cD,mD=Object.prototype.toString,kD=Function.prototype.toString,TD=/^\\s*(?:function)?\\*/,vD=aD(65)(),nD=Object.getPrototypeOf;DD.exports=function(DD){if("function"!==typeof DD)return!1;if(TD.test(kD.call(DD)))return!0;if(!vD)return"[object GeneratorFunction]"===mD.call(DD);if(!nD)return!1;if("undefined"===typeof cD){var ED=function(){if(!vD)return!1;try{return Function("return function*() {}")()}catch(DD){}}();cD=!!ED&&nD(ED)}return nD(DD)===cD}},330:(DD,ED,aD)=>{var cD=aD(298);DD.exports=function(DD){return!!cD(DD)}},121:DD=>{DD.exports=Math.abs},127:DD=>{DD.exports=Math.floor},162:DD=>{DD.exports=Number.isNaN||function(DD){return DD!==DD}},131:DD=>{DD.exports=Math.max},140:DD=>{DD.exports=Math.min},143:DD=>{DD.exports=Math.pow},145:DD=>{DD.exports=Math.round},154:(DD,ED,aD)=>{var cD=aD(162);DD.exports=function(DD){return cD(DD)||0===DD?DD:DD<0?-1:1}},484:DD=>{function ED(DD){if("string"!==typeof DD)throw new TypeError("Path must be a string. Received "+JSON.stringify(DD))}function aD(DD,ED){for(var aD,cD="",mD=0,kD=-1,TD=0,vD=0;vD<=DD.length;++vD){if(vD<DD.length)aD=DD.charCodeAt(vD);else{if(47===aD)break;aD=47}if(47===aD){if(kD===vD-1||1===TD);else if(kD!==vD-1&&2===TD){if(cD.length<2||2!==mD||46!==cD.charCodeAt(cD.length-1)||46!==cD.charCodeAt(cD.length-2))if(cD.length>2){var nD=cD.lastIndexOf("/");if(nD!==cD.length-1){-1===nD?(cD="",mD=0):mD=(cD=cD.slice(0,nD)).length-1-cD.lastIndexOf("/"),kD=vD,TD=0;continue}}else if(2===cD.length||1===cD.length){cD="",mD=0,kD=vD,TD=0;continue}ED&&(cD.length>0?cD+="/..":cD="..",mD=2)}else cD.length>0?cD+="/"+DD.slice(kD+1,vD):cD=DD.slice(kD+1,vD),mD=vD-kD-1;kD=vD,TD=0}else 46===aD&&-1!==TD?++TD:TD=-1}return cD}var cD={resolve:function(){for(var DD,cD="",mD=!1,kD=arguments.length-1;kD>=-1&&!mD;kD--){var TD;kD>=0?TD=arguments[kD]:(void 0===DD&&(DD=process.cwd()),TD=DD),ED(TD),0!==TD.length&&(cD=TD+"/"+cD,mD=47===TD.charCodeAt(0))}return cD=aD(cD,!mD),mD?cD.length>0?"/"+cD:"/":cD.length>0?cD:"."},normalize:function(DD){if(ED(DD),0===DD.length)return".";var cD=47===DD.charCodeAt(0),mD=47===DD.charCodeAt(DD.length-1);return 0!==(DD=aD(DD,!cD)).length||cD||(DD="."),DD.length>0&&mD&&(DD+="/"),cD?"/"+DD:DD},isAbsolute:function(DD){return ED(DD),DD.length>0&&47===DD.charCodeAt(0)},join:function(){if(0===arguments.length)return".";for(var DD,aD=0;aD<arguments.length;++aD){var mD=arguments[aD];ED(mD),mD.length>0&&(void 0===DD?DD=mD:DD+="/"+mD)}return void 0===DD?".":cD.normalize(DD)},relative:function(DD,aD){if(ED(DD),ED(aD),DD===aD)return"";if((DD=cD.resolve(DD))===(aD=cD.resolve(aD)))return"";for(var mD=1;mD<DD.length&&47===DD.charCodeAt(mD);++mD);for(var kD=DD.length,TD=kD-mD,vD=1;vD<aD.length&&47===aD.charCodeAt(vD);++vD);for(var nD=aD.length-vD,sD=TD<nD?TD:nD,ID=-1,uD=0;uD<=sD;++uD){if(uD===sD){if(nD>sD){if(47===aD.charCodeAt(vD+uD))return aD.slice(vD+uD+1);if(0===uD)return aD.slice(vD+uD)}else TD>sD&&(47===DD.charCodeAt(mD+uD)?ID=uD:0===uD&&(ID=0));break}var yD=DD.charCodeAt(mD+uD);if(yD!==aD.charCodeAt(vD+uD))break;47===yD&&(ID=uD)}var SD="";for(uD=mD+ID+1;uD<=kD;++uD)uD!==kD&&47!==DD.charCodeAt(uD)||(0===SD.length?SD+="..":SD+="/..");return SD.length>0?SD+aD.slice(vD+ID):(vD+=ID,47===aD.charCodeAt(vD)&&++vD,aD.slice(vD))},_makeLong:function(DD){return DD},dirname:function(DD){if(ED(DD),0===DD.length)return".";for(var aD=DD.charCodeAt(0),cD=47===aD,mD=-1,kD=!0,TD=DD.length-1;TD>=1;--TD)if(47===(aD=DD.charCodeAt(TD))){if(!kD){mD=TD;break}}else kD=!1;return-1===mD?cD?"/":".":cD&&1===mD?"//":DD.slice(0,mD)},basename:function(DD,aD){if(void 0!==aD&&"string"!==typeof aD)throw new TypeError(\'"ext" argument must be a string\');ED(DD);var cD,mD=0,kD=-1,TD=!0;if(void 0!==aD&&aD.length>0&&aD.length<=DD.length){if(aD.length===DD.length&&aD===DD)return"";var vD=aD.length-1,nD=-1;for(cD=DD.length-1;cD>=0;--cD){var sD=DD.charCodeAt(cD);if(47===sD){if(!TD){mD=cD+1;break}}else-1===nD&&(TD=!1,nD=cD+1),vD>=0&&(sD===aD.charCodeAt(vD)?-1===--vD&&(kD=cD):(vD=-1,kD=nD))}return mD===kD?kD=nD:-1===kD&&(kD=DD.length),DD.slice(mD,kD)}for(cD=DD.length-1;cD>=0;--cD)if(47===DD.charCodeAt(cD)){if(!TD){mD=cD+1;break}}else-1===kD&&(TD=!1,kD=cD+1);return-1===kD?"":DD.slice(mD,kD)},extname:function(DD){ED(DD);for(var aD=-1,cD=0,mD=-1,kD=!0,TD=0,vD=DD.length-1;vD>=0;--vD){var nD=DD.charCodeAt(vD);if(47!==nD)-1===mD&&(kD=!1,mD=vD+1),46===nD?-1===aD?aD=vD:1!==TD&&(TD=1):-1!==aD&&(TD=-1);else if(!kD){cD=vD+1;break}}return-1===aD||-1===mD||0===TD||1===TD&&aD===mD-1&&aD===cD+1?"":DD.slice(aD,mD)},format:function(DD){if(null===DD||"object"!==typeof DD)throw new TypeError(\'The "pathObject" argument must be of type Object. Received type \'+typeof DD);return function(DD,ED){var aD=ED.dir||ED.root,cD=ED.base||(ED.name||"")+(ED.ext||"");return aD?aD===ED.root?aD+cD:aD+DD+cD:cD}("/",DD)},parse:function(DD){ED(DD);var aD={root:"",dir:"",base:"",ext:"",name:""};if(0===DD.length)return aD;var cD,mD=DD.charCodeAt(0),kD=47===mD;kD?(aD.root="/",cD=1):cD=0;for(var TD=-1,vD=0,nD=-1,sD=!0,ID=DD.length-1,uD=0;ID>=cD;--ID)if(47!==(mD=DD.charCodeAt(ID)))-1===nD&&(sD=!1,nD=ID+1),46===mD?-1===TD?TD=ID:1!==uD&&(uD=1):-1!==TD&&(uD=-1);else if(!sD){vD=ID+1;break}return-1===TD||-1===nD||0===uD||1===uD&&TD===nD-1&&TD===vD+1?-1!==nD&&(aD.base=aD.name=0===vD&&kD?DD.slice(1,nD):DD.slice(vD,nD)):(0===vD&&kD?(aD.name=DD.slice(1,TD),aD.base=DD.slice(1,nD)):(aD.name=DD.slice(vD,TD),aD.base=DD.slice(vD,nD)),aD.ext=DD.slice(TD,nD)),vD>0?aD.dir=DD.slice(0,vD-1):kD&&(aD.dir="/"),aD},sep:"/",delimiter:":",win32:null,posix:null};cD.posix=cD,DD.exports=cD},320:DD=>{DD.exports=["Float16Array","Float32Array","Float64Array","Int8Array","Int16Array","Int32Array","Uint8Array","Uint8ClampedArray","Uint16Array","Uint32Array","BigInt64Array","BigUint64Array"]},405:DD=>{var ED={};function aD(DD,aD,cD){cD||(cD=Error);var mD=function(DD){var ED,cD;function mD(ED,cD,mD){return DD.call(this,function(DD,ED,cD){return"string"===typeof aD?aD:aD(DD,ED,cD)}(ED,cD,mD))||this}return cD=DD,(ED=mD).prototype=Object.create(cD.prototype),ED.prototype.constructor=ED,ED.__proto__=cD,mD}(cD);mD.prototype.name=cD.name,mD.prototype.code=DD,ED[DD]=mD}function cD(DD,ED){if(Array.isArray(DD)){var aD=DD.length;return DD=DD.map((function(DD){return String(DD)})),aD>2?"one of ".concat(ED," ").concat(DD.slice(0,aD-1).join(", "),", or ")+DD[aD-1]:2===aD?"one of ".concat(ED," ").concat(DD[0]," or ").concat(DD[1]):"of ".concat(ED," ").concat(DD[0])}return"of ".concat(ED," ").concat(String(DD))}aD("ERR_INVALID_OPT_VALUE",(function(DD,ED){return\'The value "\'+ED+\'" is invalid for option "\'+DD+\'"\'}),TypeError),aD("ERR_INVALID_ARG_TYPE",(function(DD,ED,aD){var mD,kD,TD,vD;if("string"===typeof ED&&(kD="not ",ED.substr(!TD||TD<0?0:+TD,kD.length)===kD)?(mD="must not be",ED=ED.replace(/^not /,"")):mD="must be",function(DD,ED,aD){return(void 0===aD||aD>DD.length)&&(aD=DD.length),DD.substring(aD-ED.length,aD)===ED}(DD," argument"))vD="The ".concat(DD," ").concat(mD," ").concat(cD(ED,"type"));else{var nD=function(DD,ED,aD){return"number"!==typeof aD&&(aD=0),!(aD+ED.length>DD.length)&&-1!==DD.indexOf(ED,aD)}(DD,".")?"property":"argument";vD=\'The "\'.concat(DD,\'" \').concat(nD," ").concat(mD," ").concat(cD(ED,"type"))}return vD+=". Received type ".concat(typeof aD)}),TypeError),aD("ERR_STREAM_PUSH_AFTER_EOF","stream.push() after EOF"),aD("ERR_METHOD_NOT_IMPLEMENTED",(function(DD){return"The "+DD+" method is not implemented"})),aD("ERR_STREAM_PREMATURE_CLOSE","Premature close"),aD("ERR_STREAM_DESTROYED",(function(DD){return"Cannot call "+DD+" after a stream was destroyed"})),aD("ERR_MULTIPLE_CALLBACK","Callback called multiple times"),aD("ERR_STREAM_CANNOT_PIPE","Cannot pipe, not readable"),aD("ERR_STREAM_WRITE_AFTER_END","write after end"),aD("ERR_STREAM_NULL_VALUES","May not write null values to stream",TypeError),aD("ERR_UNKNOWN_ENCODING",(function(DD){return"Unknown encoding: "+DD}),TypeError),aD("ERR_STREAM_UNSHIFT_AFTER_END_EVENT","stream.unshift() after end event"),DD.exports.c=ED},411:(DD,ED,aD)=>{var cD=Object.keys||function(DD){var ED=[];for(var aD in DD)ED.push(aD);return ED};DD.exports=sD;var mD=aD(363),kD=aD(416);aD(343)(sD,mD);for(var TD=cD(kD.prototype),vD=0;vD<TD.length;vD++){var nD=TD[vD];sD.prototype[nD]||(sD.prototype[nD]=kD.prototype[nD])}function sD(DD){if(!(this instanceof sD))return new sD(DD);mD.call(this,DD),kD.call(this,DD),this.allowHalfOpen=!0,DD&&(!1===DD.readable&&(this.readable=!1),!1===DD.writable&&(this.writable=!1),!1===DD.allowHalfOpen&&(this.allowHalfOpen=!1,this.once("end",ID)))}function ID(){this._writableState.ended||process.nextTick(uD,this)}function uD(DD){DD.end()}Object.defineProperty(sD.prototype,"writableHighWaterMark",{enumerable:!1,get:function(){return this._writableState.highWaterMark}}),Object.defineProperty(sD.prototype,"writableBuffer",{enumerable:!1,get:function(){return this._writableState&&this._writableState.getBuffer()}}),Object.defineProperty(sD.prototype,"writableLength",{enumerable:!1,get:function(){return this._writableState.length}}),Object.defineProperty(sD.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._readableState&&void 0!==this._writableState&&(this._readableState.destroyed&&this._writableState.destroyed)},set:function(DD){void 0!==this._readableState&&void 0!==this._writableState&&(this._readableState.destroyed=DD,this._writableState.destroyed=DD)}})},461:(DD,ED,aD)=>{DD.exports=mD;var cD=aD(457);function mD(DD){if(!(this instanceof mD))return new mD(DD);cD.call(this,DD)}aD(343)(mD,cD),mD.prototype._transform=function(DD,ED,aD){aD(null,DD)}},363:(DD,ED,aD)=>{var cD;DD.exports=PD,PD.ReadableState=AD;aD(351).EventEmitter;var mD=function(DD,ED){return DD.listeners(ED).length},kD=aD(372),TD=aD(32).du,vD=aD.g.Uint8Array||function(){};var nD,sD=aD(380);nD=sD&&sD.debuglog?sD.debuglog("stream"):function(){};var ID,uD,yD,SD=aD(384),CD=aD(395),FD=aD(397).getHighWaterMark,jD=aD(405).c,VD=jD.ERR_INVALID_ARG_TYPE,eD=jD.ERR_STREAM_PUSH_AFTER_EOF,bD=jD.ERR_METHOD_NOT_IMPLEMENTED,WD=jD.ERR_STREAM_UNSHIFT_AFTER_END_EVENT;aD(343)(PD,kD);var wD=CD.errorOrDestroy,MD=["error","close","destroy","pause","resume"];function AD(DD,ED,mD){cD=cD||aD(411),DD=DD||{},"boolean"!==typeof mD&&(mD=ED instanceof cD),this.objectMode=!!DD.objectMode,mD&&(this.objectMode=this.objectMode||!!DD.readableObjectMode),this.highWaterMark=FD(this,DD,"readableHighWaterMark",mD),this.buffer=new SD,this.length=0,this.pipes=null,this.pipesCount=0,this.flowing=null,this.ended=!1,this.endEmitted=!1,this.reading=!1,this.sync=!0,this.needReadable=!1,this.emittedReadable=!1,this.readableListening=!1,this.resumeScheduled=!1,this.paused=!0,this.emitClose=!1!==DD.emitClose,this.autoDestroy=!!DD.autoDestroy,this.destroyed=!1,this.defaultEncoding=DD.defaultEncoding||"utf8",this.awaitDrain=0,this.readingMore=!1,this.Ty=null,this.encoding=null,DD.encoding&&(ID||(ID=aD(429).c),this.Ty=new ID(DD.encoding),this.encoding=DD.encoding)}function PD(DD){if(cD=cD||aD(411),!(this instanceof PD))return new PD(DD);var ED=this instanceof cD;this._readableState=new AD(DD,this,ED),this.readable=!0,DD&&("function"===typeof DD.read&&(this._read=DD.read),"function"===typeof DD.destroy&&(this._destroy=DD.destroy)),kD.call(this)}function ND(DD,ED,aD,cD,mD){nD("readableAddChunk",ED);var kD,sD=DD._readableState;if(null===ED)sD.reading=!1,function(DD,ED){if(nD("onEofChunk"),ED.ended)return;if(ED.Ty){var aD=ED.Ty.end();aD&&aD.length&&(ED.buffer.push(aD),ED.length+=ED.objectMode?1:aD.length)}ED.ended=!0,ED.sync?HD(DD):(ED.needReadable=!1,ED.emittedReadable||(ED.emittedReadable=!0,QD(DD)))}(DD,sD);else if(mD||(kD=function(DD,ED){var aD;cD=ED,TD.isBuffer(cD)||cD instanceof vD||"string"===typeof ED||void 0===ED||DD.objectMode||(aD=new VD("chunk",["string","du","Uint8Array"],ED));var cD;return aD}(sD,ED)),kD)wD(DD,kD);else if(sD.objectMode||ED&&ED.length>0)if("string"===typeof ED||sD.objectMode||Object.getPrototypeOf(ED)===TD.prototype||(ED=function(DD){return TD.from(DD)}(ED)),cD)sD.endEmitted?wD(DD,new WD):GD(DD,sD,ED,!0);else if(sD.ended)wD(DD,new eD);else{if(sD.destroyed)return!1;sD.reading=!1,sD.Ty&&!aD?(ED=sD.Ty.write(ED),sD.objectMode||0!==ED.length?GD(DD,sD,ED,!1):rD(DD,sD)):GD(DD,sD,ED,!1)}else cD||(sD.reading=!1,rD(DD,sD));return!sD.ended&&(sD.length<sD.highWaterMark||0===sD.length)}function GD(DD,ED,aD,cD){ED.flowing&&0===ED.length&&!ED.sync?(ED.awaitDrain=0,DD.emit("data",aD)):(ED.length+=ED.objectMode?1:aD.length,cD?ED.buffer.unshift(aD):ED.buffer.push(aD),ED.needReadable&&HD(DD)),rD(DD,ED)}Object.defineProperty(PD.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._readableState&&this._readableState.destroyed},set:function(DD){this._readableState&&(this._readableState.destroyed=DD)}}),PD.prototype.destroy=CD.destroy,PD.prototype._undestroy=CD.undestroy,PD.prototype._destroy=function(DD,ED){ED(DD)},PD.prototype.push=function(DD,ED){var aD,cD=this._readableState;return cD.objectMode?aD=!0:"string"===typeof DD&&((ED=ED||cD.defaultEncoding)!==cD.encoding&&(DD=TD.from(DD,ED),ED=""),aD=!0),ND(this,DD,ED,!1,aD)},PD.prototype.unshift=function(DD){return ND(this,DD,null,!0,!1)},PD.prototype.isPaused=function(){return!1===this._readableState.flowing},PD.prototype.setEncoding=function(DD){ID||(ID=aD(429).c);var ED=new ID(DD);this._readableState.Ty=ED,this._readableState.encoding=this._readableState.Ty.encoding;for(var cD=this._readableState.buffer.head,mD="";null!==cD;)mD+=ED.write(cD.data),cD=cD.next;return this._readableState.buffer.clear(),""!==mD&&this._readableState.buffer.push(mD),this._readableState.length=mD.length,this};var tD=1073741824;function KD(DD,ED){return DD<=0||0===ED.length&&ED.ended?0:ED.objectMode?1:DD!==DD?ED.flowing&&ED.length?ED.buffer.head.data.length:ED.length:(DD>ED.highWaterMark&&(ED.highWaterMark=function(DD){return DD>=tD?DD=tD:(DD--,DD|=DD>>>1,DD|=DD>>>2,DD|=DD>>>4,DD|=DD>>>8,DD|=DD>>>16,DD++),DD}(DD)),DD<=ED.length?DD:ED.ended?ED.length:(ED.needReadable=!0,0))}function HD(DD){var ED=DD._readableState;nD("emitReadable",ED.needReadable,ED.emittedReadable),ED.needReadable=!1,ED.emittedReadable||(nD("emitReadable",ED.flowing),ED.emittedReadable=!0,process.nextTick(QD,DD))}function QD(DD){var ED=DD._readableState;nD("emitReadable_",ED.destroyed,ED.length,ED.ended),ED.destroyed||!ED.length&&!ED.ended||(DD.emit("readable"),ED.emittedReadable=!1),ED.needReadable=!ED.flowing&&!ED.ended&&ED.length<=ED.highWaterMark,XD(DD)}function rD(DD,ED){ED.readingMore||(ED.readingMore=!0,process.nextTick(qD,DD,ED))}function qD(DD,ED){for(;!ED.reading&&!ED.ended&&(ED.length<ED.highWaterMark||ED.flowing&&0===ED.length);){var aD=ED.length;if(nD("maybeReadMore read 0"),DD.read(0),aD===ED.length)break}ED.readingMore=!1}function BD(DD){var ED=DD._readableState;ED.readableListening=DD.listenerCount("readable")>0,ED.resumeScheduled&&!ED.paused?ED.flowing=!0:DD.listenerCount("data")>0&&DD.resume()}function JD(DD){nD("readable nexttick read 0"),DD.read(0)}function RD(DD,ED){nD("resume",ED.reading),ED.reading||DD.read(0),ED.resumeScheduled=!1,DD.emit("resume"),XD(DD),ED.flowing&&!ED.reading&&DD.read(0)}function XD(DD){var ED=DD._readableState;for(nD("flow",ED.flowing);ED.flowing&&null!==DD.read(););}function oD(DD,ED){return 0===ED.length?null:(ED.objectMode?aD=ED.buffer.shift():!DD||DD>=ED.length?(aD=ED.Ty?ED.buffer.join(""):1===ED.buffer.length?ED.buffer.first():ED.buffer.concat(ED.length),ED.buffer.clear()):aD=ED.buffer.consume(DD,ED.Ty),aD);var aD}function LD(DD){var ED=DD._readableState;nD("endReadable",ED.endEmitted),ED.endEmitted||(ED.ended=!0,process.nextTick(xD,ED,DD))}function xD(DD,ED){if(nD("endReadableNT",DD.endEmitted,DD.length),!DD.endEmitted&&0===DD.length&&(DD.endEmitted=!0,ED.readable=!1,ED.emit("end"),DD.autoDestroy)){var aD=ED._writableState;(!aD||aD.autoDestroy&&aD.finished)&&ED.destroy()}}function iD(DD,ED){for(var aD=0,cD=DD.length;aD<cD;aD++)if(DD[aD]===ED)return aD;return-1}PD.prototype.read=function(DD){nD("read",DD),DD=parseInt(DD,10);var ED=this._readableState,aD=DD;if(0!==DD&&(ED.emittedReadable=!1),0===DD&&ED.needReadable&&((0!==ED.highWaterMark?ED.length>=ED.highWaterMark:ED.length>0)||ED.ended))return nD("read: emitReadable",ED.length,ED.ended),0===ED.length&&ED.ended?LD(this):HD(this),null;if(0===(DD=KD(DD,ED))&&ED.ended)return 0===ED.length&&LD(this),null;var cD,mD=ED.needReadable;return nD("need readable",mD),(0===ED.length||ED.length-DD<ED.highWaterMark)&&nD("length less than watermark",mD=!0),ED.ended||ED.reading?nD("reading or ended",mD=!1):mD&&(nD("do read"),ED.reading=!0,ED.sync=!0,0===ED.length&&(ED.needReadable=!0),this._read(ED.highWaterMark),ED.sync=!1,ED.reading||(DD=KD(aD,ED))),null===(cD=DD>0?oD(DD,ED):null)?(ED.needReadable=ED.length<=ED.highWaterMark,DD=0):(ED.length-=DD,ED.awaitDrain=0),0===ED.length&&(ED.ended||(ED.needReadable=!0),aD!==DD&&ED.ended&&LD(this)),null!==cD&&this.emit("data",cD),cD},PD.prototype._read=function(DD){wD(this,new bD("_read()"))},PD.prototype.pipe=function(DD,ED){var aD=this,cD=this._readableState;switch(cD.pipesCount){case 0:cD.pipes=DD;break;case 1:cD.pipes=[cD.pipes,DD];break;default:cD.pipes.push(DD)}cD.pipesCount+=1,nD("pipe count=%d opts=%j",cD.pipesCount,ED);var kD=(!ED||!1!==ED.end)&&DD!==process.stdout&&DD!==process.stderr?vD:FD;function TD(ED,mD){nD("onunpipe"),ED===aD&&mD&&!1===mD.hasUnpiped&&(mD.hasUnpiped=!0,nD("cleanup"),DD.removeListener("close",SD),DD.removeListener("finish",CD),DD.removeListener("drain",sD),DD.removeListener("error",yD),DD.removeListener("unpipe",TD),aD.removeListener("end",vD),aD.removeListener("end",FD),aD.removeListener("data",uD),ID=!0,!cD.awaitDrain||DD._writableState&&!DD._writableState.needDrain||sD())}function vD(){nD("onend"),DD.end()}cD.endEmitted?process.nextTick(kD):aD.once("end",kD),DD.on("unpipe",TD);var sD=function(DD){return function(){var ED=DD._readableState;nD("pipeOnDrain",ED.awaitDrain),ED.awaitDrain&&ED.awaitDrain--,0===ED.awaitDrain&&mD(DD,"data")&&(ED.flowing=!0,XD(DD))}}(aD);DD.on("drain",sD);var ID=!1;function uD(ED){nD("ondata");var mD=DD.write(ED);nD("dest.write",mD),!1===mD&&((1===cD.pipesCount&&cD.pipes===DD||cD.pipesCount>1&&-1!==iD(cD.pipes,DD))&&!ID&&(nD("false write response, pause",cD.awaitDrain),cD.awaitDrain++),aD.pause())}function yD(ED){nD("onerror",ED),FD(),DD.removeListener("error",yD),0===mD(DD,"error")&&wD(DD,ED)}function SD(){DD.removeListener("finish",CD),FD()}function CD(){nD("onfinish"),DD.removeListener("close",SD),FD()}function FD(){nD("unpipe"),aD.unpipe(DD)}return aD.on("data",uD),function(DD,ED,aD){if("function"===typeof DD.prependListener)return DD.prependListener(ED,aD);DD._events&&DD._events[ED]?Array.isArray(DD._events[ED])?DD._events[ED].unshift(aD):DD._events[ED]=[aD,DD._events[ED]]:DD.on(ED,aD)}(DD,"error",yD),DD.once("close",SD),DD.once("finish",CD),DD.emit("pipe",aD),cD.flowing||(nD("pipe resume"),aD.resume()),DD},PD.prototype.unpipe=function(DD){var ED=this._readableState,aD={hasUnpiped:!1};if(0===ED.pipesCount)return this;if(1===ED.pipesCount)return DD&&DD!==ED.pipes||(DD||(DD=ED.pipes),ED.pipes=null,ED.pipesCount=0,ED.flowing=!1,DD&&DD.emit("unpipe",this,aD)),this;if(!DD){var cD=ED.pipes,mD=ED.pipesCount;ED.pipes=null,ED.pipesCount=0,ED.flowing=!1;for(var kD=0;kD<mD;kD++)cD[kD].emit("unpipe",this,{hasUnpiped:!1});return this}var TD=iD(ED.pipes,DD);return-1===TD||(ED.pipes.splice(TD,1),ED.pipesCount-=1,1===ED.pipesCount&&(ED.pipes=ED.pipes[0]),DD.emit("unpipe",this,aD)),this},PD.prototype.on=function(DD,ED){var aD=kD.prototype.on.call(this,DD,ED),cD=this._readableState;return"data"===DD?(cD.readableListening=this.listenerCount("readable")>0,!1!==cD.flowing&&this.resume()):"readable"===DD&&(cD.endEmitted||cD.readableListening||(cD.readableListening=cD.needReadable=!0,cD.flowing=!1,cD.emittedReadable=!1,nD("on readable",cD.length,cD.reading),cD.length?HD(this):cD.reading||process.nextTick(JD,this))),aD},PD.prototype.addListener=PD.prototype.on,PD.prototype.removeListener=function(DD,ED){var aD=kD.prototype.removeListener.call(this,DD,ED);return"readable"===DD&&process.nextTick(BD,this),aD},PD.prototype.ly=function(DD){var ED=kD.prototype.ly.apply(this,arguments);return"readable"!==DD&&void 0!==DD||process.nextTick(BD,this),ED},PD.prototype.resume=function(){var DD=this._readableState;return DD.flowing||(nD("resume"),DD.flowing=!DD.readableListening,function(DD,ED){ED.resumeScheduled||(ED.resumeScheduled=!0,process.nextTick(RD,DD,ED))}(this,DD)),DD.paused=!1,this},PD.prototype.pause=function(){return nD("call pause flowing=%j",this._readableState.flowing),!1!==this._readableState.flowing&&(nD("pause"),this._readableState.flowing=!1,this.emit("pause")),this._readableState.paused=!0,this},PD.prototype.wrap=function(DD){var ED=this,aD=this._readableState,cD=!1;for(var mD in DD.on("end",(function(){if(nD("wrapped end"),aD.Ty&&!aD.ended){var DD=aD.Ty.end();DD&&DD.length&&ED.push(DD)}ED.push(null)})),DD.on("data",(function(mD){(nD("wrapped data"),aD.Ty&&(mD=aD.Ty.write(mD)),!aD.objectMode||null!==mD&&void 0!==mD)&&((aD.objectMode||mD&&mD.length)&&(ED.push(mD)||(cD=!0,DD.pause())))})),DD)void 0===this[mD]&&"function"===typeof DD[mD]&&(this[mD]=function(ED){return function(){return DD[ED].apply(DD,arguments)}}(mD));for(var kD=0;kD<MD.length;kD++)DD.on(MD[kD],this.emit.bind(this,MD[kD]));return this._read=function(ED){nD("wrapped _read",ED),cD&&(cD=!1,DD.resume())},this},"function"===typeof Symbol&&(PD.prototype[Symbol.asyncIterator]=function(){return void 0===uD&&(uD=aD(440)),uD(this)}),Object.defineProperty(PD.prototype,"readableHighWaterMark",{enumerable:!1,get:function(){return this._readableState.highWaterMark}}),Object.defineProperty(PD.prototype,"readableBuffer",{enumerable:!1,get:function(){return this._readableState&&this._readableState.buffer}}),Object.defineProperty(PD.prototype,"readableFlowing",{enumerable:!1,get:function(){return this._readableState.flowing},set:function(DD){this._readableState&&(this._readableState.flowing=DD)}}),PD._fromList=oD,Object.defineProperty(PD.prototype,"readableLength",{enumerable:!1,get:function(){return this._readableState.length}}),"function"===typeof Symbol&&(PD.from=function(DD,ED){return void 0===yD&&(yD=aD(452)),yD(PD,DD,ED)})},457:(DD,ED,aD)=>{DD.exports=ID;var cD=aD(405).c,mD=cD.ERR_METHOD_NOT_IMPLEMENTED,kD=cD.ERR_MULTIPLE_CALLBACK,TD=cD.ERR_TRANSFORM_ALREADY_TRANSFORMING,vD=cD.ERR_TRANSFORM_WITH_LENGTH_0,nD=aD(411);function sD(DD,ED){var aD=this._transformState;aD.transforming=!1;var cD=aD.writecb;if(null===cD)return this.emit("error",new kD);aD.writechunk=null,aD.writecb=null,null!=ED&&this.push(ED),cD(DD);var mD=this._readableState;mD.reading=!1,(mD.needReadable||mD.length<mD.highWaterMark)&&this._read(mD.highWaterMark)}function ID(DD){if(!(this instanceof ID))return new ID(DD);nD.call(this,DD),this._transformState={afterTransform:sD.bind(this),needTransform:!1,transforming:!1,writecb:null,writechunk:null,writeencoding:null},this._readableState.needReadable=!0,this._readableState.sync=!1,DD&&("function"===typeof DD.transform&&(this._transform=DD.transform),"function"===typeof DD.flush&&(this._flush=DD.flush)),this.on("prefinish",uD)}function uD(){var DD=this;"function"!==typeof this._flush||this._readableState.destroyed?yD(this,null,null):this._flush((function(ED,aD){yD(DD,ED,aD)}))}function yD(DD,ED,aD){if(ED)return DD.emit("error",ED);if(null!=aD&&DD.push(aD),DD._writableState.length)throw new vD;if(DD._transformState.transforming)throw new TD;return DD.push(null)}aD(343)(ID,nD),ID.prototype.push=function(DD,ED){return this._transformState.needTransform=!1,nD.prototype.push.call(this,DD,ED)},ID.prototype._transform=function(DD,ED,aD){aD(new mD("_transform()"))},ID.prototype._write=function(DD,ED,aD){var cD=this._transformState;if(cD.writecb=aD,cD.writechunk=DD,cD.writeencoding=ED,!cD.transforming){var mD=this._readableState;(cD.needTransform||mD.needReadable||mD.length<mD.highWaterMark)&&this._read(mD.highWaterMark)}},ID.prototype._read=function(DD){var ED=this._transformState;null===ED.writechunk||ED.transforming?ED.needTransform=!0:(ED.transforming=!0,this._transform(ED.writechunk,ED.writeencoding,ED.afterTransform))},ID.prototype._destroy=function(DD,ED){nD.prototype._destroy.call(this,DD,(function(DD){ED(DD)}))}},416:(DD,ED,aD)=>{function cD(DD){var ED=this;this.next=null,this.entry=null,this.finish=function(){!function(DD,ED,aD){var cD=DD.entry;DD.entry=null;for(;cD;){var mD=cD.callback;ED.pendingcb--,mD(aD),cD=cD.next}ED.corkedRequestsFree.next=DD}(ED,DD)}}var mD;DD.exports=PD,PD.WritableState=AD;var kD={deprecate:aD(425)},TD=aD(372),vD=aD(32).du,nD=aD.g.Uint8Array||function(){};var sD,ID=aD(395),uD=aD(397).getHighWaterMark,yD=aD(405).c,SD=yD.ERR_INVALID_ARG_TYPE,CD=yD.ERR_METHOD_NOT_IMPLEMENTED,FD=yD.ERR_MULTIPLE_CALLBACK,jD=yD.ERR_STREAM_CANNOT_PIPE,VD=yD.ERR_STREAM_DESTROYED,eD=yD.ERR_STREAM_NULL_VALUES,bD=yD.ERR_STREAM_WRITE_AFTER_END,WD=yD.ERR_UNKNOWN_ENCODING,wD=ID.errorOrDestroy;function MD(){}function AD(DD,ED,kD){mD=mD||aD(411),DD=DD||{},"boolean"!==typeof kD&&(kD=ED instanceof mD),this.objectMode=!!DD.objectMode,kD&&(this.objectMode=this.objectMode||!!DD.writableObjectMode),this.highWaterMark=uD(this,DD,"writableHighWaterMark",kD),this.finalCalled=!1,this.needDrain=!1,this.ending=!1,this.ended=!1,this.finished=!1,this.destroyed=!1;var TD=!1===DD.decodeStrings;this.decodeStrings=!TD,this.defaultEncoding=DD.defaultEncoding||"utf8",this.length=0,this.writing=!1,this.corked=0,this.sync=!0,this.bufferProcessing=!1,this.onwrite=function(DD){!function(DD,ED){var aD=DD._writableState,cD=aD.sync,mD=aD.writecb;if("function"!==typeof mD)throw new FD;if(function(DD){DD.writing=!1,DD.writecb=null,DD.length-=DD.writelen,DD.writelen=0}(aD),ED)!function(DD,ED,aD,cD,mD){--ED.pendingcb,aD?(process.nextTick(mD,cD),process.nextTick(QD,DD,ED),DD._writableState.errorEmitted=!0,wD(DD,cD)):(mD(cD),DD._writableState.errorEmitted=!0,wD(DD,cD),QD(DD,ED))}(DD,aD,cD,ED,mD);else{var kD=KD(aD)||DD.destroyed;kD||aD.corked||aD.bufferProcessing||!aD.bufferedRequest||tD(DD,aD),cD?process.nextTick(GD,DD,aD,kD,mD):GD(DD,aD,kD,mD)}}(ED,DD)},this.writecb=null,this.writelen=0,this.bufferedRequest=null,this.lastBufferedRequest=null,this.pendingcb=0,this.prefinished=!1,this.errorEmitted=!1,this.emitClose=!1!==DD.emitClose,this.autoDestroy=!!DD.autoDestroy,this.bufferedRequestCount=0,this.corkedRequestsFree=new cD(this)}function PD(DD){var ED=this instanceof(mD=mD||aD(411));if(!ED&&!sD.call(PD,this))return new PD(DD);this._writableState=new AD(DD,this,ED),this.writable=!0,DD&&("function"===typeof DD.write&&(this._write=DD.write),"function"===typeof DD.writev&&(this._writev=DD.writev),"function"===typeof DD.destroy&&(this._destroy=DD.destroy),"function"===typeof DD.final&&(this._final=DD.final)),TD.call(this)}function ND(DD,ED,aD,cD,mD,kD,TD){ED.writelen=cD,ED.writecb=TD,ED.writing=!0,ED.sync=!0,ED.destroyed?ED.onwrite(new VD("write")):aD?DD._writev(mD,ED.onwrite):DD._write(mD,kD,ED.onwrite),ED.sync=!1}function GD(DD,ED,aD,cD){aD||function(DD,ED){0===ED.length&&ED.needDrain&&(ED.needDrain=!1,DD.emit("drain"))}(DD,ED),ED.pendingcb--,cD(),QD(DD,ED)}function tD(DD,ED){ED.bufferProcessing=!0;var aD=ED.bufferedRequest;if(DD._writev&&aD&&aD.next){var mD=ED.bufferedRequestCount,kD=new Array(mD),TD=ED.corkedRequestsFree;TD.entry=aD;for(var vD=0,nD=!0;aD;)kD[vD]=aD,aD.isBuf||(nD=!1),aD=aD.next,vD+=1;kD.allBuffers=nD,ND(DD,ED,!0,ED.length,kD,"",TD.finish),ED.pendingcb++,ED.lastBufferedRequest=null,TD.next?(ED.corkedRequestsFree=TD.next,TD.next=null):ED.corkedRequestsFree=new cD(ED),ED.bufferedRequestCount=0}else{for(;aD;){var sD=aD.chunk,ID=aD.encoding,uD=aD.callback;if(ND(DD,ED,!1,ED.objectMode?1:sD.length,sD,ID,uD),aD=aD.next,ED.bufferedRequestCount--,ED.writing)break}null===aD&&(ED.lastBufferedRequest=null)}ED.bufferedRequest=aD,ED.bufferProcessing=!1}function KD(DD){return DD.ending&&0===DD.length&&null===DD.bufferedRequest&&!DD.finished&&!DD.writing}function HD(DD,ED){DD._final((function(aD){ED.pendingcb--,aD&&wD(DD,aD),ED.prefinished=!0,DD.emit("prefinish"),QD(DD,ED)}))}function QD(DD,ED){var aD=KD(ED);if(aD&&(function(DD,ED){ED.prefinished||ED.finalCalled||("function"!==typeof DD._final||ED.destroyed?(ED.prefinished=!0,DD.emit("prefinish")):(ED.pendingcb++,ED.finalCalled=!0,process.nextTick(HD,DD,ED)))}(DD,ED),0===ED.pendingcb&&(ED.finished=!0,DD.emit("finish"),ED.autoDestroy))){var cD=DD._readableState;(!cD||cD.autoDestroy&&cD.endEmitted)&&DD.destroy()}return aD}aD(343)(PD,TD),AD.prototype.getBuffer=function(){for(var DD=this.bufferedRequest,ED=[];DD;)ED.push(DD),DD=DD.next;return ED},function(){try{Object.defineProperty(AD.prototype,"buffer",{get:kD.deprecate((function(){return this.getBuffer()}),"_writableState.buffer is deprecated. Use _writableState.getBuffer instead.","DEP0003")})}catch(DD){}}(),"function"===typeof Symbol&&Symbol.hasInstance&&"function"===typeof Function.prototype[Symbol.hasInstance]?(sD=Function.prototype[Symbol.hasInstance],Object.defineProperty(PD,Symbol.hasInstance,{value:function(DD){return!!sD.call(this,DD)||this===PD&&(DD&&DD._writableState instanceof AD)}})):sD=function(DD){return DD instanceof this},PD.prototype.pipe=function(){wD(this,new jD)},PD.prototype.write=function(DD,ED,aD){var cD,mD=this._writableState,kD=!1,TD=!mD.objectMode&&(cD=DD,vD.isBuffer(cD)||cD instanceof nD);return TD&&!vD.isBuffer(DD)&&(DD=function(DD){return vD.from(DD)}(DD)),"function"===typeof ED&&(aD=ED,ED=null),TD?ED="buffer":ED||(ED=mD.defaultEncoding),"function"!==typeof aD&&(aD=MD),mD.ending?function(DD,ED){var aD=new bD;wD(DD,aD),process.nextTick(ED,aD)}(this,aD):(TD||function(DD,ED,aD,cD){var mD;return null===aD?mD=new eD:"string"===typeof aD||ED.objectMode||(mD=new SD("chunk",["string","du"],aD)),!mD||(wD(DD,mD),process.nextTick(cD,mD),!1)}(this,mD,DD,aD))&&(mD.pendingcb++,kD=function(DD,ED,aD,cD,mD,kD){if(!aD){var TD=function(DD,ED,aD){DD.objectMode||!1===DD.decodeStrings||"string"!==typeof ED||(ED=vD.from(ED,aD));return ED}(ED,cD,mD);cD!==TD&&(aD=!0,mD="buffer",cD=TD)}var nD=ED.objectMode?1:cD.length;ED.length+=nD;var sD=ED.length<ED.highWaterMark;sD||(ED.needDrain=!0);if(ED.writing||ED.corked){var ID=ED.lastBufferedRequest;ED.lastBufferedRequest={chunk:cD,encoding:mD,isBuf:aD,callback:kD,next:null},ID?ID.next=ED.lastBufferedRequest:ED.bufferedRequest=ED.lastBufferedRequest,ED.bufferedRequestCount+=1}else ND(DD,ED,!1,nD,cD,mD,kD);return sD}(this,mD,TD,DD,ED,aD)),kD},PD.prototype.cork=function(){this._writableState.corked++},PD.prototype.uncork=function(){var DD=this._writableState;DD.corked&&(DD.corked--,DD.writing||DD.corked||DD.bufferProcessing||!DD.bufferedRequest||tD(this,DD))},PD.prototype.setDefaultEncoding=function(DD){if("string"===typeof DD&&(DD=DD.toLowerCase()),!(["hex","utf8","utf-8","ascii","binary","base64","ucs2","ucs-2","utf16le","utf-16le","raw"].indexOf((DD+"").toLowerCase())>-1))throw new WD(DD);return this._writableState.defaultEncoding=DD,this},Object.defineProperty(PD.prototype,"writableBuffer",{enumerable:!1,get:function(){return this._writableState&&this._writableState.getBuffer()}}),Object.defineProperty(PD.prototype,"writableHighWaterMark",{enumerable:!1,get:function(){return this._writableState.highWaterMark}}),PD.prototype._write=function(DD,ED,aD){aD(new CD("_write()"))},PD.prototype._writev=null,PD.prototype.end=function(DD,ED,aD){var cD=this._writableState;return"function"===typeof DD?(aD=DD,DD=null,ED=null):"function"===typeof ED&&(aD=ED,ED=null),null!==DD&&void 0!==DD&&this.write(DD,ED),cD.corked&&(cD.corked=1,this.uncork()),cD.ending||function(DD,ED,aD){ED.ending=!0,QD(DD,ED),aD&&(ED.finished?process.nextTick(aD):DD.once("finish",aD));ED.ended=!0,DD.writable=!1}(this,cD,aD),this},Object.defineProperty(PD.prototype,"writableLength",{enumerable:!1,get:function(){return this._writableState.length}}),Object.defineProperty(PD.prototype,"destroyed",{enumerable:!1,get:function(){return void 0!==this._writableState&&this._writableState.destroyed},set:function(DD){this._writableState&&(this._writableState.destroyed=DD)}}),PD.prototype.destroy=ID.destroy,PD.prototype._undestroy=ID.undestroy,PD.prototype._destroy=function(DD,ED){ED(DD)}},440:(DD,ED,aD)=>{var cD;function mD(DD,ED,aD){return ED in DD?Object.defineProperty(DD,ED,{value:aD,enumerable:!0,configurable:!0,writable:!0}):DD[ED]=aD,DD}var kD=aD(444),TD=Symbol("lastResolve"),vD=Symbol("lastReject"),nD=Symbol("error"),sD=Symbol("ended"),ID=Symbol("lastPromise"),uD=Symbol("handlePromise"),yD=Symbol("stream");function SD(DD,ED){return{value:DD,done:ED}}function CD(DD){var ED=DD[TD];if(null!==ED){var aD=DD[yD].read();null!==aD&&(DD[ID]=null,DD[TD]=null,DD[vD]=null,ED(SD(aD,!1)))}}function FD(DD){process.nextTick(CD,DD)}var jD=Object.getPrototypeOf((function(){})),VD=Object.setPrototypeOf((mD(cD={get stream(){return this[yD]},next:function(){var DD=this,ED=this[nD];if(null!==ED)return Promise.reject(ED);if(this[sD])return Promise.resolve(SD(void 0,!0));if(this[yD].destroyed)return new Promise((function(ED,aD){process.nextTick((function(){DD[nD]?aD(DD[nD]):ED(SD(void 0,!0))}))}));var aD,cD=this[ID];if(cD)aD=new Promise(function(DD,ED){return function(aD,cD){DD.then((function(){ED[sD]?aD(SD(void 0,!0)):ED[uD](aD,cD)}),cD)}}(cD,this));else{var mD=this[yD].read();if(null!==mD)return Promise.resolve(SD(mD,!1));aD=new Promise(this[uD])}return this[ID]=aD,aD}},Symbol.asyncIterator,(function(){return this})),mD(cD,"return",(function(){var DD=this;return new Promise((function(ED,aD){DD[yD].destroy(null,(function(DD){DD?aD(DD):ED(SD(void 0,!0))}))}))})),cD),jD);DD.exports=function(DD){var ED,aD=Object.create(VD,(mD(ED={},yD,{value:DD,writable:!0}),mD(ED,TD,{value:null,writable:!0}),mD(ED,vD,{value:null,writable:!0}),mD(ED,nD,{value:null,writable:!0}),mD(ED,sD,{value:DD._readableState.endEmitted,writable:!0}),mD(ED,uD,{value:function(DD,ED){var cD=aD[yD].read();cD?(aD[ID]=null,aD[TD]=null,aD[vD]=null,DD(SD(cD,!1))):(aD[TD]=DD,aD[vD]=ED)},writable:!0}),ED));return aD[ID]=null,kD(DD,(function(DD){if(DD&&"ERR_STREAM_PREMATURE_CLOSE"!==DD.code){var ED=aD[vD];return null!==ED&&(aD[ID]=null,aD[TD]=null,aD[vD]=null,ED(DD)),void(aD[nD]=DD)}var cD=aD[TD];null!==cD&&(aD[ID]=null,aD[TD]=null,aD[vD]=null,cD(SD(void 0,!0))),aD[sD]=!0})),DD.on("readable",FD.bind(null,aD)),aD}},384:(DD,ED,aD)=>{function cD(DD,ED){var aD=Object.keys(DD);if(Object.getOwnPropertySymbols){var cD=Object.getOwnPropertySymbols(DD);ED&&(cD=cD.filter((function(ED){return Object.getOwnPropertyDescriptor(DD,ED).enumerable}))),aD.push.apply(aD,cD)}return aD}function mD(DD,ED,aD){return ED in DD?Object.defineProperty(DD,ED,{value:aD,enumerable:!0,configurable:!0,writable:!0}):DD[ED]=aD,DD}function kD(DD,ED){for(var aD=0;aD<ED.length;aD++){var cD=ED[aD];cD.enumerable=cD.enumerable||!1,cD.configurable=!0,"value"in cD&&(cD.writable=!0),Object.defineProperty(DD,cD.key,cD)}}var TD=aD(32).du,vD=aD(390).inspect,nD=vD&&vD.custom||"inspect";DD.exports=function(){function DD(){!function(DD,ED){if(!(DD instanceof ED))throw new TypeError("Cannot call a class as a function")}(this,DD),this.head=null,this.tail=null,this.length=0}var ED,aD,sD;return ED=DD,aD=[{key:"push",value:function(DD){var ED={data:DD,next:null};this.length>0?this.tail.next=ED:this.head=ED,this.tail=ED,++this.length}},{key:"unshift",value:function(DD){var ED={data:DD,next:this.head};0===this.length&&(this.tail=ED),this.head=ED,++this.length}},{key:"shift",value:function(){if(0!==this.length){var DD=this.head.data;return 1===this.length?this.head=this.tail=null:this.head=this.head.next,--this.length,DD}}},{key:"clear",value:function(){this.head=this.tail=null,this.length=0}},{key:"join",value:function(DD){if(0===this.length)return"";for(var ED=this.head,aD=""+ED.data;ED=ED.next;)aD+=DD+ED.data;return aD}},{key:"concat",value:function(DD){if(0===this.length)return TD.alloc(0);for(var ED,aD,cD,mD=TD.allocUnsafe(DD>>>0),kD=this.head,vD=0;kD;)ED=kD.data,aD=mD,cD=vD,TD.prototype.copy.call(ED,aD,cD),vD+=kD.data.length,kD=kD.next;return mD}},{key:"consume",value:function(DD,ED){var aD;return DD<this.head.data.length?(aD=this.head.data.slice(0,DD),this.head.data=this.head.data.slice(DD)):aD=DD===this.head.data.length?this.shift():ED?this._getString(DD):this._getBuffer(DD),aD}},{key:"first",value:function(){return this.head.data}},{key:"_getString",value:function(DD){var ED=this.head,aD=1,cD=ED.data;for(DD-=cD.length;ED=ED.next;){var mD=ED.data,kD=DD>mD.length?mD.length:DD;if(kD===mD.length?cD+=mD:cD+=mD.slice(0,DD),0===(DD-=kD)){kD===mD.length?(++aD,ED.next?this.head=ED.next:this.head=this.tail=null):(this.head=ED,ED.data=mD.slice(kD));break}++aD}return this.length-=aD,cD}},{key:"_getBuffer",value:function(DD){var ED=TD.allocUnsafe(DD),aD=this.head,cD=1;for(aD.data.copy(ED),DD-=aD.data.length;aD=aD.next;){var mD=aD.data,kD=DD>mD.length?mD.length:DD;if(mD.copy(ED,ED.length-DD,0,kD),0===(DD-=kD)){kD===mD.length?(++cD,aD.next?this.head=aD.next:this.head=this.tail=null):(this.head=aD,aD.data=mD.slice(kD));break}++cD}return this.length-=cD,ED}},{key:nD,value:function(DD,ED){return vD(this,function(DD){for(var ED=1;ED<arguments.length;ED++){var aD=null!=arguments[ED]?arguments[ED]:{};ED%2?cD(Object(aD),!0).forEach((function(ED){mD(DD,ED,aD[ED])})):Object.getOwnPropertyDescriptors?Object.defineProperties(DD,Object.getOwnPropertyDescriptors(aD)):cD(Object(aD)).forEach((function(ED){Object.defineProperty(DD,ED,Object.getOwnPropertyDescriptor(aD,ED))}))}return DD}({},ED,{depth:0,customInspect:!1}))}}],aD&&kD(ED.prototype,aD),sD&&kD(ED,sD),DD}()},395:DD=>{function ED(DD,ED){cD(DD,ED),aD(DD)}function aD(DD){DD._writableState&&!DD._writableState.emitClose||DD._readableState&&!DD._readableState.emitClose||DD.emit("close")}function cD(DD,ED){DD.emit("error",ED)}DD.exports={destroy:function(DD,mD){var kD=this,TD=this._readableState&&this._readableState.destroyed,vD=this._writableState&&this._writableState.destroyed;return TD||vD?(mD?mD(DD):DD&&(this._writableState?this._writableState.errorEmitted||(this._writableState.errorEmitted=!0,process.nextTick(cD,this,DD)):process.nextTick(cD,this,DD)),this):(this._readableState&&(this._readableState.destroyed=!0),this._writableState&&(this._writableState.destroyed=!0),this._destroy(DD||null,(function(DD){!mD&&DD?kD._writableState?kD._writableState.errorEmitted?process.nextTick(aD,kD):(kD._writableState.errorEmitted=!0,process.nextTick(ED,kD,DD)):process.nextTick(ED,kD,DD):mD?(process.nextTick(aD,kD),mD(DD)):process.nextTick(aD,kD)})),this)},undestroy:function(){this._readableState&&(this._readableState.destroyed=!1,this._readableState.reading=!1,this._readableState.ended=!1,this._readableState.endEmitted=!1),this._writableState&&(this._writableState.destroyed=!1,this._writableState.ended=!1,this._writableState.ending=!1,this._writableState.finalCalled=!1,this._writableState.prefinished=!1,this._writableState.finished=!1,this._writableState.errorEmitted=!1)},errorOrDestroy:function(DD,ED){var aD=DD._readableState,cD=DD._writableState;aD&&aD.autoDestroy||cD&&cD.autoDestroy?DD.destroy(ED):DD.emit("error",ED)}}},444:(DD,ED,aD)=>{var cD=aD(405).c.ERR_STREAM_PREMATURE_CLOSE;function mD(){}DD.exports=function DD(ED,aD,kD){if("function"===typeof aD)return DD(ED,null,aD);aD||(aD={}),kD=function(DD){var ED=!1;return function(){if(!ED){ED=!0;for(var aD=arguments.length,cD=new Array(aD),mD=0;mD<aD;mD++)cD[mD]=arguments[mD];DD.apply(this,cD)}}}(kD||mD);var TD=aD.readable||!1!==aD.readable&&ED.readable,vD=aD.writable||!1!==aD.writable&&ED.writable,nD=function(){ED.writable||ID()},sD=ED._writableState&&ED._writableState.finished,ID=function(){vD=!1,sD=!0,TD||kD.call(ED)},uD=ED._readableState&&ED._readableState.endEmitted,yD=function(){TD=!1,uD=!0,vD||kD.call(ED)},SD=function(DD){kD.call(ED,DD)},CD=function(){var DD;return TD&&!uD?(ED._readableState&&ED._readableState.ended||(DD=new cD),kD.call(ED,DD)):vD&&!sD?(ED._writableState&&ED._writableState.ended||(DD=new cD),kD.call(ED,DD)):void 0},FD=function(){ED.req.on("finish",ID)};return!function(DD){return DD.setHeader&&"function"===typeof DD.abort}(ED)?vD&&!ED._writableState&&(ED.on("end",nD),ED.on("close",nD)):(ED.on("complete",ID),ED.on("abort",CD),ED.req?FD():ED.on("request",FD)),ED.on("end",yD),ED.on("finish",ID),!1!==aD.error&&ED.on("error",SD),ED.on("close",CD),function(){ED.removeListener("complete",ID),ED.removeListener("abort",CD),ED.removeListener("request",FD),ED.req&&ED.req.removeListener("finish",ID),ED.removeListener("end",nD),ED.removeListener("close",nD),ED.removeListener("finish",ID),ED.removeListener("end",yD),ED.removeListener("error",SD),ED.removeListener("close",CD)}}},452:DD=>{DD.exports=function(){throw new Error("Readable.from is not available in the browser")}},463:(DD,ED,aD)=>{var cD;var mD=aD(405).c,kD=mD.ERR_MISSING_ARGS,TD=mD.ERR_STREAM_DESTROYED;function vD(DD){if(DD)throw DD}function nD(DD){DD()}function sD(DD,ED){return DD.pipe(ED)}DD.exports=function(){for(var DD=arguments.length,ED=new Array(DD),mD=0;mD<DD;mD++)ED[mD]=arguments[mD];var ID,uD=function(DD){return DD.length?"function"!==typeof DD[DD.length-1]?vD:DD.pop():vD}(ED);if(Array.isArray(ED[0])&&(ED=ED[0]),ED.length<2)throw new kD("streams");var yD=ED.map((function(DD,mD){var kD=mD<ED.length-1;return function(DD,ED,mD,kD){kD=function(DD){var ED=!1;return function(){ED||(ED=!0,DD.apply(void 0,arguments))}}(kD);var vD=!1;DD.on("close",(function(){vD=!0})),void 0===cD&&(cD=aD(444)),cD(DD,{readable:ED,writable:mD},(function(DD){if(DD)return kD(DD);vD=!0,kD()}));var nD=!1;return function(ED){if(!vD&&!nD)return nD=!0,function(DD){return DD.setHeader&&"function"===typeof DD.abort}(DD)?DD.abort():"function"===typeof DD.destroy?DD.destroy():void kD(ED||new TD("pipe"))}}(DD,kD,mD>0,(function(DD){ID||(ID=DD),DD&&yD.forEach(nD),kD||(yD.forEach(nD),uD(ID))}))}));return ED.reduce(sD)}},397:(DD,ED,aD)=>{var cD=aD(405).c.ERR_INVALID_OPT_VALUE;DD.exports={getHighWaterMark:function(DD,ED,aD,mD){var kD=function(DD,ED,aD){return null!=DD.highWaterMark?DD.highWaterMark:ED?DD[aD]:null}(ED,mD,aD);if(null!=kD){if(!isFinite(kD)||Math.floor(kD)!==kD||kD<0)throw new cD(mD?aD:"highWaterMark",kD);return Math.floor(kD)}return DD.objectMode?16:16384}}},372:(DD,ED,aD)=>{DD.exports=aD(351).EventEmitter},267:(DD,ED,aD)=>{var cD=aD(79),mD=aD(272),kD=aD(281)(),TD=aD(171),vD=aD(114),nD=cD("%Math.floor%");DD.exports=function(DD,ED){if("function"!==typeof DD)throw new vD("`fn` is not a function");if("number"!==typeof ED||ED<0||ED>4294967295||nD(ED)!==ED)throw new vD("`length` must be a positive 32-bit integer");var aD=arguments.length>2&&!!arguments[2],cD=!0,sD=!0;if("length"in DD&&TD){var ID=TD(DD,"length");ID&&!ID.configurable&&(cD=!1),ID&&!ID.writable&&(sD=!1)}return(cD||sD||!aD)&&(kD?mD(DD,"length",ED,!0,!0):mD(DD,"length",ED)),DD}},355:(DD,ED,aD)=>{DD.exports=mD;var cD=aD(351).EventEmitter;function mD(){cD.call(this)}aD(343)(mD,cD),mD.Readable=aD(363),mD.Writable=aD(416),mD.Duplex=aD(411),mD.Transform=aD(457),mD.PassThrough=aD(461),mD.finished=aD(444),mD.pipeline=aD(463),mD.Stream=mD,mD.prototype.pipe=function(DD,ED){var aD=this;function mD(ED){DD.writable&&!1===DD.write(ED)&&aD.pause&&aD.pause()}function kD(){aD.readable&&aD.resume&&aD.resume()}aD.on("data",mD),DD.on("drain",kD),DD._isStdio||ED&&!1===ED.end||(aD.on("end",vD),aD.on("close",nD));var TD=!1;function vD(){TD||(TD=!0,DD.end())}function nD(){TD||(TD=!0,"function"===typeof DD.destroy&&DD.destroy())}function sD(DD){if(ID(),0===cD.listenerCount(this,"error"))throw DD}function ID(){aD.removeListener("data",mD),DD.removeListener("drain",kD),aD.removeListener("end",vD),aD.removeListener("close",nD),aD.removeListener("error",sD),DD.removeListener("error",sD),aD.removeListener("end",ID),aD.removeListener("close",ID),DD.removeListener("close",ID)}return aD.on("error",sD),DD.on("error",sD),aD.on("end",ID),aD.on("close",ID),DD.on("close",ID),DD.emit("pipe",aD),DD}},429:(DD,ED,aD)=>{var cD=aD(432).du,mD=cD.isEncoding||function(DD){switch((DD=""+DD)&&DD.toLowerCase()){case"hex":case"utf8":case"utf-8":case"ascii":case"binary":case"base64":case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":case"raw":return!0;default:return!1}};function kD(DD){var ED;switch(this.encoding=function(DD){var ED=function(DD){if(!DD)return"utf8";for(var ED;;)switch(DD){case"utf8":case"utf-8":return"utf8";case"ucs2":case"ucs-2":case"utf16le":case"utf-16le":return"utf16le";case"latin1":case"binary":return"latin1";case"base64":case"ascii":case"hex":return DD;default:if(ED)return;DD=(""+DD).toLowerCase(),ED=!0}}(DD);if("string"!==typeof ED&&(cD.isEncoding===mD||!mD(DD)))throw new Error("Unknown encoding: "+DD);return ED||DD}(DD),this.encoding){case"utf16le":this.text=nD,this.end=sD,ED=4;break;case"utf8":this.fillLast=vD,ED=4;break;case"base64":this.text=ID,this.end=uD,ED=3;break;default:return this.write=yD,void(this.end=SD)}this.lastNeed=0,this.lastTotal=0,this.lastChar=cD.allocUnsafe(ED)}function TD(DD){return DD<=127?0:DD>>5===6?2:DD>>4===14?3:DD>>3===30?4:DD>>6===2?-1:-2}function vD(DD){var ED=this.lastTotal-this.lastNeed,aD=function(DD,ED){if(128!==(192&ED[0]))return DD.lastNeed=0,"\\ufffd";if(DD.lastNeed>1&&ED.length>1){if(128!==(192&ED[1]))return DD.lastNeed=1,"\\ufffd";if(DD.lastNeed>2&&ED.length>2&&128!==(192&ED[2]))return DD.lastNeed=2,"\\ufffd"}}(this,DD);return void 0!==aD?aD:this.lastNeed<=DD.length?(DD.copy(this.lastChar,ED,0,this.lastNeed),this.lastChar.toString(this.encoding,0,this.lastTotal)):(DD.copy(this.lastChar,ED,0,DD.length),void(this.lastNeed-=DD.length))}function nD(DD,ED){if((DD.length-ED)%2===0){var aD=DD.toString("utf16le",ED);if(aD){var cD=aD.charCodeAt(aD.length-1);if(cD>=55296&&cD<=56319)return this.lastNeed=2,this.lastTotal=4,this.lastChar[0]=DD[DD.length-2],this.lastChar[1]=DD[DD.length-1],aD.slice(0,-1)}return aD}return this.lastNeed=1,this.lastTotal=2,this.lastChar[0]=DD[DD.length-1],DD.toString("utf16le",ED,DD.length-1)}function sD(DD){var ED=DD&&DD.length?this.write(DD):"";if(this.lastNeed){var aD=this.lastTotal-this.lastNeed;return ED+this.lastChar.toString("utf16le",0,aD)}return ED}function ID(DD,ED){var aD=(DD.length-ED)%3;return 0===aD?DD.toString("base64",ED):(this.lastNeed=3-aD,this.lastTotal=3,1===aD?this.lastChar[0]=DD[DD.length-1]:(this.lastChar[0]=DD[DD.length-2],this.lastChar[1]=DD[DD.length-1]),DD.toString("base64",ED,DD.length-aD))}function uD(DD){var ED=DD&&DD.length?this.write(DD):"";return this.lastNeed?ED+this.lastChar.toString("base64",0,3-this.lastNeed):ED}function yD(DD){return DD.toString(this.encoding)}function SD(DD){return DD&&DD.length?this.write(DD):""}ED.c=kD,kD.prototype.write=function(DD){if(0===DD.length)return"";var ED,aD;if(this.lastNeed){if(void 0===(ED=this.fillLast(DD)))return"";aD=this.lastNeed,this.lastNeed=0}else aD=0;return aD<DD.length?ED?ED+this.text(DD,aD):this.text(DD,aD):ED||""},kD.prototype.end=function(DD){var ED=DD&&DD.length?this.write(DD):"";return this.lastNeed?ED+"\\ufffd":ED},kD.prototype.text=function(DD,ED){var aD=function(DD,ED,aD){var cD=ED.length-1;if(cD<aD)return 0;var mD=TD(ED[cD]);if(mD>=0)return mD>0&&(DD.lastNeed=mD-1),mD;if(--cD<aD||-2===mD)return 0;if(mD=TD(ED[cD]),mD>=0)return mD>0&&(DD.lastNeed=mD-2),mD;if(--cD<aD||-2===mD)return 0;if(mD=TD(ED[cD]),mD>=0)return mD>0&&(2===mD?mD=0:DD.lastNeed=mD-3),mD;return 0}(this,DD,ED);if(!this.lastNeed)return DD.toString("utf8",ED);this.lastTotal=aD;var cD=DD.length-(aD-this.lastNeed);return DD.copy(this.lastChar,0,cD),DD.toString("utf8",ED,cD)},kD.prototype.fillLast=function(DD){if(this.lastNeed<=DD.length)return DD.copy(this.lastChar,this.lastTotal-this.lastNeed,0,this.lastNeed),this.lastChar.toString(this.encoding,0,this.lastTotal);DD.copy(this.lastChar,this.lastTotal-this.lastNeed,0,DD.length),this.lastNeed-=DD.length}},432:(DD,ED,aD)=>{var cD=aD(32),mD=cD.du;function kD(DD,ED){for(var aD in DD)ED[aD]=DD[aD]}function TD(DD,ED,aD){return mD(DD,ED,aD)}mD.from&&mD.alloc&&mD.allocUnsafe&&mD.allocUnsafeSlow?DD.exports=cD:(kD(cD,ED),ED.du=TD),TD.prototype=Object.create(mD.prototype),kD(mD,TD),TD.from=function(DD,ED,aD){if("number"===typeof DD)throw new TypeError("Argument must not be a number");return mD(DD,ED,aD)},TD.alloc=function(DD,ED,aD){if("number"!==typeof DD)throw new TypeError("Argument must be a number");var cD=mD(DD);return void 0!==ED?"string"===typeof aD?cD.fill(ED,aD):cD.fill(ED):cD.fill(0),cD},TD.allocUnsafe=function(DD){if("number"!==typeof DD)throw new TypeError("Argument must be a number");return mD(DD)},TD.allocUnsafeSlow=function(DD){if("number"!==typeof DD)throw new TypeError("Argument must be a number");return cD.SlowBuffer(DD)}},425:(DD,ED,aD)=>{function cD(DD){try{if(!aD.g.localStorage)return!1}catch(cD){return!1}var ED=aD.g.localStorage[DD];return null!=ED&&"true"===String(ED).toLowerCase()}DD.exports=function(DD,ED){if(cD("noDeprecation"))return DD;var aD=!1;return function(){if(!aD){if(cD("throwDeprecation"))throw new Error(ED);cD("traceDeprecation")?console.trace(ED):console.warn(ED),aD=!0}return DD.apply(this,arguments)}}},338:DD=>{DD.exports=function(DD){return DD&&"object"===typeof DD&&"function"===typeof DD.copy&&"function"===typeof DD.fill&&"function"===typeof DD.readUInt8}},56:(DD,ED,aD)=>{var cD=aD(59),mD=aD(292),kD=aD(298),TD=aD(330);function vD(DD){return DD.call.bind(DD)}var nD="undefined"!==typeof BigInt,sD="undefined"!==typeof Symbol,ID=vD(Object.prototype.toString),uD=vD(Number.prototype.valueOf),yD=vD(String.prototype.valueOf),SD=vD(Boolean.prototype.valueOf);if(nD)var CD=vD(BigInt.prototype.valueOf);if(sD)var FD=vD(Symbol.prototype.valueOf);function jD(DD,ED){if("object"!==typeof DD)return!1;try{return ED(DD),!0}catch(aD){return!1}}function VD(DD){return"[object Map]"===ID(DD)}function eD(DD){return"[object Set]"===ID(DD)}function bD(DD){return"[object WeakMap]"===ID(DD)}function WD(DD){return"[object WeakSet]"===ID(DD)}function wD(DD){return"[object ArrayBuffer]"===ID(DD)}function MD(DD){return"undefined"!==typeof ArrayBuffer&&(wD.working?wD(DD):DD instanceof ArrayBuffer)}function AD(DD){return"[object DataView]"===ID(DD)}function PD(DD){return"undefined"!==typeof DataView&&(AD.working?AD(DD):DD instanceof DataView)}ED.isArgumentsObject=cD,ED.isGeneratorFunction=mD,ED.isTypedArray=TD,ED.isPromise=function(DD){return"undefined"!==typeof Promise&&DD instanceof Promise||null!==DD&&"object"===typeof DD&&"function"===typeof DD.then&&"function"===typeof DD.catch},ED.isArrayBufferView=function(DD){return"undefined"!==typeof ArrayBuffer&&ArrayBuffer.isView?ArrayBuffer.isView(DD):TD(DD)||PD(DD)},ED.isUint8Array=function(DD){return"Uint8Array"===kD(DD)},ED.isUint8ClampedArray=function(DD){return"Uint8ClampedArray"===kD(DD)},ED.isUint16Array=function(DD){return"Uint16Array"===kD(DD)},ED.isUint32Array=function(DD){return"Uint32Array"===kD(DD)},ED.isInt8Array=function(DD){return"Int8Array"===kD(DD)},ED.isInt16Array=function(DD){return"Int16Array"===kD(DD)},ED.isInt32Array=function(DD){return"Int32Array"===kD(DD)},ED.isFloat32Array=function(DD){return"Float32Array"===kD(DD)},ED.isFloat64Array=function(DD){return"Float64Array"===kD(DD)},ED.isBigInt64Array=function(DD){return"BigInt64Array"===kD(DD)},ED.isBigUint64Array=function(DD){return"BigUint64Array"===kD(DD)},VD.working="undefined"!==typeof Map&&VD(new Map),ED.isMap=function(DD){return"undefined"!==typeof Map&&(VD.working?VD(DD):DD instanceof Map)},eD.working="undefined"!==typeof Set&&eD(new Set),ED.isSet=function(DD){return"undefined"!==typeof Set&&(eD.working?eD(DD):DD instanceof Set)},bD.working="undefined"!==typeof WeakMap&&bD(new WeakMap),ED.isWeakMap=function(DD){return"undefined"!==typeof WeakMap&&(bD.working?bD(DD):DD instanceof WeakMap)},WD.working="undefined"!==typeof WeakSet&&WD(new WeakSet),ED.isWeakSet=function(DD){return WD(DD)},wD.working="undefined"!==typeof ArrayBuffer&&wD(new ArrayBuffer),ED.isArrayBuffer=MD,AD.working="undefined"!==typeof ArrayBuffer&&"undefined"!==typeof DataView&&AD(new DataView(new ArrayBuffer(1),0,1)),ED.isDataView=PD;var ND="undefined"!==typeof SharedArrayBuffer?SharedArrayBuffer:void 0;function GD(DD){return"[object SharedArrayBuffer]"===ID(DD)}function tD(DD){return"undefined"!==typeof ND&&("undefined"===typeof GD.working&&(GD.working=GD(new ND)),GD.working?GD(DD):DD instanceof ND)}function KD(DD){return jD(DD,uD)}function HD(DD){return jD(DD,yD)}function QD(DD){return jD(DD,SD)}function rD(DD){return nD&&jD(DD,CD)}function qD(DD){return sD&&jD(DD,FD)}ED.isSharedArrayBuffer=tD,ED.isAsyncFunction=function(DD){return"[object AsyncFunction]"===ID(DD)},ED.isMapIterator=function(DD){return"[object Map Iterator]"===ID(DD)},ED.isSetIterator=function(DD){return"[object Set Iterator]"===ID(DD)},ED.isGeneratorObject=function(DD){return"[object Generator]"===ID(DD)},ED.isWebAssemblyCompiledModule=function(DD){return"[object WebAssembly.Module]"===ID(DD)},ED.isNumberObject=KD,ED.isStringObject=HD,ED.isBooleanObject=QD,ED.isBigIntObject=rD,ED.isSymbolObject=qD,ED.isBoxedPrimitive=function(DD){return KD(DD)||HD(DD)||QD(DD)||rD(DD)||qD(DD)},ED.isAnyArrayBuffer=function(DD){return"undefined"!==typeof Uint8Array&&(MD(DD)||tD(DD))},["isProxy","isExternal","isModuleNamespaceObject"].forEach((function(DD){Object.defineProperty(ED,DD,{enumerable:!1,value:function(){throw new Error(DD+" is not supported in userland")}})}))},53:(DD,ED,aD)=>{var cD=Object.getOwnPropertyDescriptors||function(DD){for(var ED=Object.keys(DD),aD={},cD=0;cD<ED.length;cD++)aD[ED[cD]]=Object.getOwnPropertyDescriptor(DD,ED[cD]);return aD},mD=/%[sdj%]/g;ED.format=function(DD){if(!VD(DD)){for(var ED=[],aD=0;aD<arguments.length;aD++)ED.push(vD(arguments[aD]));return ED.join(" ")}aD=1;for(var cD=arguments,kD=cD.length,TD=String(DD).replace(mD,(function(DD){if("%%"===DD)return"%";if(aD>=kD)return DD;switch(DD){case"%s":return String(cD[aD++]);case"%d":return Number(cD[aD++]);case"%j":try{return JSON.stringify(cD[aD++])}catch(ED){return"[Circular]"}default:return DD}})),nD=cD[aD];aD<kD;nD=cD[++aD])FD(nD)||!WD(nD)?TD+=" "+nD:TD+=" "+vD(nD);return TD},ED.deprecate=function(DD,aD){if("undefined"!==typeof process&&!0===process.noDeprecation)return DD;if("undefined"===typeof process)return function(){return ED.deprecate(DD,aD).apply(this,arguments)};var cD=!1;return function(){if(!cD){if(process.throwDeprecation)throw new Error(aD);process.traceDeprecation?console.trace(aD):console.error(aD),cD=!0}return DD.apply(this,arguments)}};var kD={},TD=/^$/;function vD(DD,aD){var cD={seen:[],stylize:sD};return arguments.length>=3&&(cD.depth=arguments[2]),arguments.length>=4&&(cD.colors=arguments[3]),CD(aD)?cD.showHidden=aD:aD&&ED._extend(cD,aD),eD(cD.showHidden)&&(cD.showHidden=!1),eD(cD.depth)&&(cD.depth=2),eD(cD.colors)&&(cD.colors=!1),eD(cD.customInspect)&&(cD.customInspect=!0),cD.colors&&(cD.stylize=nD),ID(cD,DD,cD.depth)}function nD(DD,ED){var aD=vD.styles[ED];return aD?"\\x1b["+vD.colors[aD][0]+"m"+DD+"\\x1b["+vD.colors[aD][1]+"m":DD}function sD(DD,ED){return DD}function ID(DD,aD,cD){if(DD.customInspect&&aD&&AD(aD.inspect)&&aD.inspect!==ED.inspect&&(!aD.constructor||aD.constructor.prototype!==aD)){var mD=aD.inspect(cD,DD);return VD(mD)||(mD=ID(DD,mD,cD)),mD}var kD=function(DD,ED){if(eD(ED))return DD.stylize("undefined","undefined");if(VD(ED)){var aD="\'"+JSON.stringify(ED).replace(/^"|"$/g,"").replace(/\'/g,"\\\\\'").replace(/\\\\"/g,\'"\')+"\'";return DD.stylize(aD,"string")}if(jD(ED))return DD.stylize(""+ED,"number");if(CD(ED))return DD.stylize(""+ED,"boolean");if(FD(ED))return DD.stylize("null","null")}(DD,aD);if(kD)return kD;var TD=Object.keys(aD),vD=function(DD){var ED={};return DD.forEach((function(DD,aD){ED[DD]=!0})),ED}(TD);if(DD.showHidden&&(TD=Object.getOwnPropertyNames(aD)),MD(aD)&&(TD.indexOf("message")>=0||TD.indexOf("description")>=0))return uD(aD);if(0===TD.length){if(AD(aD)){var nD=aD.name?": "+aD.name:"";return DD.stylize("[Function"+nD+"]","special")}if(bD(aD))return DD.stylize(RegExp.prototype.toString.call(aD),"regexp");if(wD(aD))return DD.stylize(Date.prototype.toString.call(aD),"date");if(MD(aD))return uD(aD)}var sD,WD="",PD=!1,ND=["{","}"];(SD(aD)&&(PD=!0,ND=["[","]"]),AD(aD))&&(WD=" [Function"+(aD.name?": "+aD.name:"")+"]");return bD(aD)&&(WD=" "+RegExp.prototype.toString.call(aD)),wD(aD)&&(WD=" "+Date.prototype.toUTCString.call(aD)),MD(aD)&&(WD=" "+uD(aD)),0!==TD.length||PD&&0!=aD.length?cD<0?bD(aD)?DD.stylize(RegExp.prototype.toString.call(aD),"regexp"):DD.stylize("[Object]","special"):(DD.seen.push(aD),sD=PD?function(DD,ED,aD,cD,mD){for(var kD=[],TD=0,vD=ED.length;TD<vD;++TD)tD(ED,String(TD))?kD.push(yD(DD,ED,aD,cD,String(TD),!0)):kD.push("");return mD.forEach((function(mD){mD.match(/^\\d+$/)||kD.push(yD(DD,ED,aD,cD,mD,!0))})),kD}(DD,aD,cD,vD,TD):TD.map((function(ED){return yD(DD,aD,cD,vD,ED,PD)})),DD.seen.pop(),function(DD,ED,aD){var cD=DD.reduce((function(DD,ED){return ED.indexOf("\\n")>=0&&0,DD+ED.replace(/\\u001b\\[\\d\\d?m/g,"").length+1}),0);if(cD>60)return aD[0]+(""===ED?"":ED+"\\n ")+" "+DD.join(",\\n  ")+" "+aD[1];return aD[0]+ED+" "+DD.join(", ")+" "+aD[1]}(sD,WD,ND)):ND[0]+WD+ND[1]}function uD(DD){return"["+Error.prototype.toString.call(DD)+"]"}function yD(DD,ED,aD,cD,mD,kD){var TD,vD,nD;if((nD=Object.getOwnPropertyDescriptor(ED,mD)||{value:ED[mD]}).get?vD=nD.set?DD.stylize("[Getter/Setter]","special"):DD.stylize("[Getter]","special"):nD.set&&(vD=DD.stylize("[Setter]","special")),tD(cD,mD)||(TD="["+mD+"]"),vD||(DD.seen.indexOf(nD.value)<0?(vD=FD(aD)?ID(DD,nD.value,null):ID(DD,nD.value,aD-1)).indexOf("\\n")>-1&&(vD=kD?vD.split("\\n").map((function(DD){return"  "+DD})).join("\\n").slice(2):"\\n"+vD.split("\\n").map((function(DD){return"   "+DD})).join("\\n")):vD=DD.stylize("[Circular]","special")),eD(TD)){if(kD&&mD.match(/^\\d+$/))return vD;(TD=JSON.stringify(""+mD)).match(/^"([a-zA-Z_][a-zA-Z_0-9]*)"$/)?(TD=TD.slice(1,-1),TD=DD.stylize(TD,"name")):(TD=TD.replace(/\'/g,"\\\\\'").replace(/\\\\"/g,\'"\').replace(/(^"|"$)/g,"\'"),TD=DD.stylize(TD,"string"))}return TD+": "+vD}function SD(DD){return Array.isArray(DD)}function CD(DD){return"boolean"===typeof DD}function FD(DD){return null===DD}function jD(DD){return"number"===typeof DD}function VD(DD){return"string"===typeof DD}function eD(DD){return void 0===DD}function bD(DD){return WD(DD)&&"[object RegExp]"===PD(DD)}function WD(DD){return"object"===typeof DD&&null!==DD}function wD(DD){return WD(DD)&&"[object Date]"===PD(DD)}function MD(DD){return WD(DD)&&("[object Error]"===PD(DD)||DD instanceof Error)}function AD(DD){return"function"===typeof DD}function PD(DD){return Object.prototype.toString.call(DD)}function ND(DD){return DD<10?"0"+DD.toString(10):DD.toString(10)}ED.debuglog=function(DD){if(DD=DD.toUpperCase(),!kD[DD])if(TD.test(DD)){var aD=process.pid;kD[DD]=function(){var cD=ED.format.apply(ED,arguments);console.error("%s %d: %s",DD,aD,cD)}}else kD[DD]=function(){};return kD[DD]},ED.inspect=vD,vD.colors={bold:[1,22],italic:[3,23],underline:[4,24],inverse:[7,27],white:[37,39],grey:[90,39],black:[30,39],blue:[34,39],cyan:[36,39],green:[32,39],magenta:[35,39],red:[31,39],yellow:[33,39]},vD.styles={special:"cyan",number:"yellow",boolean:"yellow",undefined:"grey",null:"bold",string:"green",date:"magenta",regexp:"red"},ED.types=aD(56),ED.isArray=SD,ED.isBoolean=CD,ED.isNull=FD,ED.isNullOrUndefined=function(DD){return null==DD},ED.isNumber=jD,ED.isString=VD,ED.isSymbol=function(DD){return"symbol"===typeof DD},ED.isUndefined=eD,ED.isRegExp=bD,ED.types.isRegExp=bD,ED.isObject=WD,ED.isDate=wD,ED.types.isDate=wD,ED.isError=MD,ED.types.isNativeError=MD,ED.isFunction=AD,ED.isPrimitive=function(DD){return null===DD||"boolean"===typeof DD||"number"===typeof DD||"string"===typeof DD||"symbol"===typeof DD||"undefined"===typeof DD},ED.isBuffer=aD(338);var GD=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];function tD(DD,ED){return Object.prototype.hasOwnProperty.call(DD,ED)}ED.log=function(){console.log("%s - %s",function(){var DD=new Date,ED=[ND(DD.getHours()),ND(DD.getMinutes()),ND(DD.getSeconds())].join(":");return[DD.getDate(),GD[DD.getMonth()],ED].join(" ")}(),ED.format.apply(ED,arguments))},ED.inherits=aD(343),ED._extend=function(DD,ED){if(!ED||!WD(ED))return DD;for(var aD=Object.keys(ED),cD=aD.length;cD--;)DD[aD[cD]]=ED[aD[cD]];return DD};var KD="undefined"!==typeof Symbol?Symbol("util.promisify.custom"):void 0;function HD(DD,ED){if(!DD){var aD=new Error("Promise was rejected with a falsy value");aD.reason=DD,DD=aD}return ED(DD)}ED.promisify=function(DD){if("function"!==typeof DD)throw new TypeError(\'The "original" argument must be of type Function\');if(KD&&DD[KD]){var ED;if("function"!==typeof(ED=DD[KD]))throw new TypeError(\'The "util.promisify.custom" argument must be of type Function\');return Object.defineProperty(ED,KD,{value:ED,enumerable:!1,writable:!1,configurable:!0}),ED}function ED(){for(var ED,aD,cD=new Promise((function(DD,cD){ED=DD,aD=cD})),mD=[],kD=0;kD<arguments.length;kD++)mD.push(arguments[kD]);mD.push((function(DD,cD){DD?aD(DD):ED(cD)}));try{DD.apply(this,mD)}catch(Pa){aD(Pa)}return cD}return Object.setPrototypeOf(ED,Object.getPrototypeOf(DD)),KD&&Object.defineProperty(ED,KD,{value:ED,enumerable:!1,writable:!1,configurable:!0}),Object.defineProperties(ED,cD(DD))},ED.promisify.custom=KD,ED.callbackify=function(DD){if("function"!==typeof DD)throw new TypeError(\'The "original" argument must be of type Function\');function ED(){for(var ED=[],aD=0;aD<arguments.length;aD++)ED.push(arguments[aD]);var cD=ED.pop();if("function"!==typeof cD)throw new TypeError("The last argument must be of type Function");var mD=this,kD=function(){return cD.apply(mD,arguments)};DD.apply(this,ED).then((function(DD){process.nextTick(kD.bind(null,null,DD))}),(function(DD){process.nextTick(HD.bind(null,DD,kD))}))}return Object.setPrototypeOf(ED,Object.getPrototypeOf(DD)),Object.defineProperties(ED,cD(DD)),ED}},298:(DD,ED,aD)=>{var cD=aD(302),mD=aD(313),kD=aD(262),TD=aD(322),vD=aD(171),nD=aD(187),sD=TD("Object.prototype.toString"),ID=aD(65)(),uD="undefined"===typeof globalThis?aD.g:globalThis,yD=mD(),SD=TD("String.prototype.slice"),CD=TD("Array.prototype.indexOf",!0)||function(DD,ED){for(var aD=0;aD<DD.length;aD+=1)if(DD[aD]===ED)return aD;return-1},FD={__proto__:null};cD(yD,ID&&vD&&nD?function(DD){var ED=new uD[DD];if(Symbol.toStringTag in ED&&nD){var aD=nD(ED),cD=vD(aD,Symbol.toStringTag);if(!cD&&aD){var mD=nD(aD);cD=vD(mD,Symbol.toStringTag)}if(cD&&cD.get){var TD=kD(cD.get);FD["$"+DD]=TD}}}:function(DD){var ED=new uD[DD],aD=ED.slice||ED.set;if(aD){var cD=kD(aD);FD["$"+DD]=cD}});DD.exports=function(DD){if(!DD||"object"!==typeof DD)return!1;if(!ID){var ED=SD(sD(DD),8,-1);return CD(yD,ED)>-1?ED:"Object"===ED&&function(DD){var ED=!1;return cD(FD,(function(aD,cD){if(!ED)try{aD(DD),ED=SD(cD,1)}catch(mD){}})),ED}(DD)}return vD?function(DD){var ED=!1;return cD(FD,(function(aD,cD){if(!ED)try{"$"+aD(DD)===cD&&(ED=SD(cD,1))}catch(mD){}})),ED}(DD):null}},390:()=>{},380:()=>{},313:(DD,ED,aD)=>{var cD=aD(320),mD="undefined"===typeof globalThis?aD.g:globalThis;DD.exports=function(){for(var DD=[],ED=0;ED<cD.length;ED++)"function"===typeof mD[cD[ED]]&&(DD[DD.length]=cD[ED]);return DD}}},ED={};function aD(cD){var mD=ED[cD];if(void 0!==mD)return mD.exports;var kD=ED[cD]={exports:{}};return DD[cD](kD,kD.exports,aD),kD.exports}aD.n=DD=>{var ED=DD&&DD.__esModule?()=>DD.default:()=>DD;return aD.d(ED,{a:ED}),ED},aD.d=(DD,ED)=>{for(var cD in ED)aD.o(ED,cD)&&!aD.o(DD,cD)&&Object.defineProperty(DD,cD,{enumerable:!0,get:ED[cD]})},aD.g=function(){if("object"===typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(DD){if("object"===typeof window)return window}}(),aD.o=(DD,ED)=>Object.prototype.hasOwnProperty.call(DD,ED);var cD=aD(8),mD=aD.n(cD);const kD=/^(?!Black )(\\S+) Wood (?:Chestplate|Leggings)$/,TD=/(?:^| )Wood (?:Chestplate|Leggings)$/,vD=/ Bed$/,nD=/ Chestplate$/,sD=/ Leggings$/;class ID{constructor(){this.moments=[],this.names=new Map,this.teams=new Map,this.brokenBeds=new Set,this.seen=new Set,this.materialsWorn=new Map,this.upgradeTiers=new Map,this.players=new Set}addTick(DD,ED,aD){for(const cD of ED)"playerKilled"===cD.type?this.addKill(DD,cD.deadEId,cD.killerEId,cD.killstreak):this.addKillfeedLine(DD,cD.killer,cD.victim,cD.withItem);for(const cD of aD){"Player"===cD.type&&this.players.add(cD.id),void 0!==cD.name&&this.names.set(cD.id,cD.name);const ED=!this.seen.has(cD.id);this.seen.add(cD.id),cD.armour&&this.addArmour(DD,cD.id,cD.armour,ED)}}found(DD,ED){return{me:DD,ownRecording:ED,names:this.names,teams:this.teams,moments:this.moments}}addKill(DD,ED,aD,cD){if(aD===ED||""===aD)return void this.moments.push({kind:"death",My:DD,victim:ED});const mD=this.teams.get(ED);this.moments.push({kind:"kill",My:DD,killer:aD,victim:ED,streak:3===cD||5===cD?cD:0,finalKill:void 0!==mD&&this.brokenBeds.has(mD)})}addKillfeedLine(DD,ED,aD,cD){if(vD.test(cD)&&null===aD.eId){const aD=cD.replace(vD,"");this.brokenBeds.add(aD),this.moments.push({kind:"bed",My:DD,breaker:ED.eId,breakerName:ED.name,team:aD})}else{var mD;const kD=null!==(mD=ED.eId)&&void 0!==mD?mD:this.playerNamed(ED.name);null!==kD&&this.moments.push({kind:"feed",My:DD,actor:kD,targetId:aD.eId,targetName:aD.name,withItem:cD})}}playerNamed(DD){let ED=null;for(const aD of this.players)if(null!==DD&&this.names.get(aD)===DD){if(null!==ED)return null;ED=aD}return ED}addArmour(DD,ED,aD,cD){const mD=aD.find((DD=>nD.test(DD.itemName))),vD=aD.find((DD=>sD.test(DD.itemName))),ID=[mD,vD].find((DD=>void 0!==DD&&kD.test(DD.itemName)));ID&&this.teams.set(ED,ID.itemName.replace(TD,""));const uD=this.teams.get(ED);if(void 0===uD)return;const yD=[vD,mD].find((DD=>void 0!==DD&&!TD.test(DD.itemName)));yD&&this.addMaterial(DD,ED,yD.itemName.replace(sD,"").replace(nD,""),cD);const SD=void 0!==mD&&mD===ID?mD.enchantmentTier:null;null!==SD&&""!==SD&&this.upgradeTiers.get(uD)!==SD&&(this.upgradeTiers.set(uD,SD),cD||this.moments.push({kind:"upgrade",My:DD,team:uD,tier:SD}))}addMaterial(DD,ED,aD,cD){let mD=this.materialsWorn.get(ED);mD||(mD=new Set,this.materialsWorn.set(ED,mD)),mD.has(aD)||(mD.add(aD),cD||this.moments.push({kind:"armour",My:DD,player:ED,material:aD}))}}new Set(["nameTagInfo","multilineTextBox","animationScript","content","skyBox","opts","fromBlockData","toBlockData","sharedBlockData"]);const uD="EV_boolean",yD="EV_double",SD="EV_string",CD="EV_doubleArr",FD="EV_armour",jD="EV_other",VD="EV_cosmetics",eD="OEV_boolean",bD="OEV_int",WD="OEV_double",wD="OEV_string",MD="OEV_stringArr",AD="OEV_meshScaling",PD="IV_int",ND="IV_string",GD="IV_doubleArr",tD="IV_double",KD="HV_int",HD="HV_slots",QD="EnvV_string",rD="EnvV_double",qD="EnvV_doubleArr",BD="EnvV_boolean",JD={type:"array",items:"double"},RD={type:"array",items:"int"},XD={type:"map",values:{type:"record",name:"RecordedArmourPiece",fields:[{name:"itemName",type:"string"},{name:"enchantmentTier",type:["null","string"],default:null}]}},oD={type:"map",values:JD};function LD(DD,ED){return{type:"record",name:DD,fields:[{name:"x",type:ED}]}}const xD={type:"array",items:{type:"record",name:"OtherEntityDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",LD(eD,"boolean"),LD(bD,"int"),LD(WD,"double"),LD(wD,"string"),LD(MD,{type:"array",items:"string"}),LD(AD,oD)]}]}},iD={type:"array",items:{type:"record",name:"EntityDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",LD(uD,"boolean"),LD(yD,"double"),LD(SD,"string"),LD(CD,JD),LD(FD,XD),LD(jD,xD),LD(VD,{type:"map",values:"string"})]}]}},zD={type:"array",items:{type:"record",name:"ItemDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",LD(PD,"int"),LD(ND,"string"),LD(tD,"double"),LD(GD,JD)]}]}},fD={type:"map",values:["null",{type:"record",name:"RecordedHotbarSlot",fields:[{name:"name",type:"string"},{name:"amount",type:["null","int"],default:null},{name:"attributes",type:"string"}]}]},lD={type:"record",name:"HotbarDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",LD(KD,"int"),LD(HD,fD)]}]},hD={type:"array",items:{type:"record",name:"PlayerHudDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null","int","double"]}]}},YD={type:"array",items:{type:"record",name:"UiElementsDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null","string"]}]}},UD={type:"array",items:{type:"record",name:"EnvironmentDeltaEntry",fields:[{name:"i",type:"int"},{name:"v",type:["null",LD(QD,"string"),LD(rD,"double"),LD(qD,JD),LD(BD,"boolean")]}]}},pD=[{name:"Uy",type:"record",fields:[{name:"pos",type:RD},{name:"fromBlockId",type:"int"},{name:"toBlockId",type:"int"},{name:"fromBlockData",type:["null","string"],default:null},{name:"toBlockData",type:["null","string"],default:null}]},{name:"setBlockData",type:"record",fields:[{name:"pos",type:RD},{name:"fromBlockData",type:["null","string"],default:null},{name:"toBlockData",type:["null","string"],default:null}]},{name:"chunkAdded",type:"record",fields:[{name:"chunkX",type:"int"},{name:"chunkY",type:"int"},{name:"chunkZ",type:"int"},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]},{name:"chunkRemoved",type:"record",fields:[{name:"chunkX",type:"int"},{name:"chunkY",type:"int"},{name:"chunkZ",type:"int"},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]}],gD=[{name:"playSound",type:"record",fields:[{name:"Yc",type:"string"},{name:"volume",type:"double"},{name:"rate",type:"double"},{name:"Zc",type:["null",{type:"record",name:"SoundPosSettings",fields:[{name:"Oc",type:["null","string",JD],default:null},{name:"dc",type:["null","double"],default:null},{name:"Dm",type:["null","double"],default:null}]}],default:null}]},{name:"animateEntity",type:"record",fields:[{name:"ND",type:"string"},{name:"GD",type:"int"},{name:"animationScript",type:["null","string"]},{name:"tD",type:"double"},{name:"KD",type:"double"}]},{name:"bullet",type:"record",fields:[{name:"ra",type:"string"},{name:"bulletDirections",type:{type:"array",items:JD}}]},{name:"lifeformHealth",type:"record",fields:[{name:"OD",type:"string"},{name:"da",type:["null","double"],default:null},{name:"Dc",type:["null","double"],default:null}]},{name:"particleEffectPlayed",type:"record",fields:[{name:"opts",type:"string"}]},{name:"flyingMiddleText",type:"record",fields:[{name:"content",type:"string"},{name:"Ka",type:"double"},{name:"angle",type:"double"},{name:"Ha",type:"int"}]},{name:"playerKilled",type:"record",fields:[{name:"deadEId",type:"string"},{name:"killerEId",type:"string"},{name:"withItem",type:"string"},{name:"killstreak",type:"int"}]},{name:"customKillfeed",type:"record",fields:[{name:"killer",type:{type:"record",name:"RecordedKillfeedParty",fields:[{name:"eId",type:["null","string"],default:null},{name:"name",type:["null","string"],default:null},{name:"colour",type:["null","string"],default:null}]}},{name:"victim",type:"RecordedKillfeedParty"},{name:"withItem",type:"string"}]}],ZD=[{name:"position",type:JD},{name:"direction",type:JD},{name:"firstPerson",type:"boolean"},{name:"aiming",type:"boolean"},{name:"reloading",type:"boolean"},{name:"charging",type:"boolean"}];function OD(){const DD=[{name:"entities",type:{type:"map",values:iD}},{name:"items",type:{type:"map",values:zD}},{name:"camera",type:{type:"record",name:"ReplayCameraState",fields:ZD}},{name:"hotbar",type:["null",{type:"record",name:"HotbarFieldDelta",fields:[{name:"fullSlotsArray",type:"boolean"},{name:"entries",type:{type:"array",items:lD}}]}],default:null},{name:"playerHud",type:["null",hD],default:null}];return DD.push({name:"effects",type:["null",{type:"array",items:{type:"record",name:"ReplayActiveEffect",fields:[{name:"OD",type:"string"},{name:"name",type:"string"},{name:"icon",type:"string"},{name:"level",type:"float"},{name:"displayName",type:["null","string"],default:null},{name:"endTick",type:["null","int"],default:null},{name:"showInNametag",type:"boolean"}]}}],default:null}),DD.push({name:"uiElements",type:YD},{name:"environment",type:UD},{name:"structuralEvents",type:{type:"array",items:pD}},{name:"ephemeralEvents",type:{type:"array",items:gD}}),DD}const dD={name:"editState",type:{type:"record",name:"ReplayEditState",fields:[{name:"cameraKeyframes",type:{type:"array",items:{type:"record",name:"ReplayCameraKeyframe",fields:[{name:"My",type:"int"},{name:"position",type:JD},{name:"direction",type:JD},{name:"easing",type:JD}]}}},{name:"playbackMark",type:["null",{type:"record",name:"ReplayPlaybackMark",fields:[{name:"inTick",type:"int"},{name:"outTick",type:"int"}]}],default:null}]}};let DE;function EE(DD){if(9===DD)return DE??=(ED=[{name:"meta",type:{type:"record",name:"RecordingMeta",fields:[{name:"formatVersion",type:"int"},{name:"recordedAt",type:"string"},{name:"py",type:"int"},{name:"keyframeIntervalTicks",type:"int"},{name:"gameNameWithVariation",type:"string"},{name:"lobbyName",type:"string"},{name:"gameName",type:"string"},{name:"variation",type:["null","string"],default:null},{name:"lobbyType",type:"int"},{name:"localPlayerEntityId",type:"string"},{name:"serverPlayerEntityId",type:"string"}]}},{name:"initialChunks",type:{type:"array",items:{type:"record",name:"InitialChunk",fields:[{name:"chunkPos",type:RD},{name:"rle",type:"bytes"},{name:"sharedBlockData",type:"string"}]}}},{name:"ticks",type:{type:"array",items:{type:"record",name:"RecordingTick",fields:OD()}}},dD],mD().Type.forSchema({type:"record",name:"RecordingState",fields:ED},{vy:Object.create(null)})),DE;var ED}const aE=[9];Error;const cE=["type","name","position","rotation","scale","speed","jumping","crouching","cameraPitch","armSwinging","heldItemName","heldItemEnchantmentTier","pose","followingEId","followingOffset","shouldMatchFollowingEntityRotation","meshOffset","baseRenderHeading","armour","Yy","playerCustomisations","variation","metaInfo","soundName","volume","refDistance","maxHearDist","rate","ridingVehicleEId","leaderboardTop","meshKind","meshOpts","aiState","meshAttachments","meshParticleSystems","breaking"];var mE=aD(32);function kE(DD){let ED=DD.length;for(;--ED>=0;)DD[ED]=0}const TE=256,vE=286,nE=30,sE=15,IE=new Uint8Array([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0]),uE=new Uint8Array([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13]),yE=new Uint8Array([0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,7]),SE=new Uint8Array([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]),CE=new Array(576);kE(CE);const FE=new Array(60);kE(FE);const jE=new Array(512);kE(jE);const VE=new Array(256);kE(VE);const eE=new Array(29);kE(eE);const bE=new Array(nE);function WE(DD,ED,aD,cD,mD){this.static_tree=DD,this.extra_bits=ED,this.extra_base=aD,this.elems=cD,this.max_length=mD,this.has_stree=DD&&DD.length}let wE,ME,AE;function PE(DD,ED){this.dyn_tree=DD,this.max_code=0,this.stat_desc=ED}kE(bE);const NE=DD=>DD<256?jE[DD]:jE[256+(DD>>>7)],GE=(DD,ED)=>{DD.pending_buf[DD.pending++]=255&ED,DD.pending_buf[DD.pending++]=ED>>>8&255},tE=(DD,ED,aD)=>{DD.bi_valid>16-aD?(DD.bi_buf|=ED<<DD.bi_valid&65535,GE(DD,DD.bi_buf),DD.bi_buf=ED>>16-DD.bi_valid,DD.bi_valid+=aD-16):(DD.bi_buf|=ED<<DD.bi_valid&65535,DD.bi_valid+=aD)},KE=(DD,ED,aD)=>{tE(DD,aD[2*ED],aD[2*ED+1])},HE=(DD,ED)=>{let aD=0;do{aD|=1&DD,DD>>>=1,aD<<=1}while(--ED>0);return aD>>>1},QE=(DD,ED,aD)=>{const cD=new Array(16);let mD,kD,TD=0;for(mD=1;mD<=sE;mD++)cD[mD]=TD=TD+aD[mD-1]<<1;for(kD=0;kD<=ED;kD++){let ED=DD[2*kD+1];0!==ED&&(DD[2*kD]=HE(cD[ED]++,ED))}},rE=DD=>{let ED;for(ED=0;ED<vE;ED++)DD.dyn_ltree[2*ED]=0;for(ED=0;ED<nE;ED++)DD.dyn_dtree[2*ED]=0;for(ED=0;ED<19;ED++)DD.bl_tree[2*ED]=0;DD.dyn_ltree[512]=1,DD.opt_len=DD.static_len=0,DD.last_lit=DD.matches=0},qE=DD=>{DD.bi_valid>8?GE(DD,DD.bi_buf):DD.bi_valid>0&&(DD.pending_buf[DD.pending++]=DD.bi_buf),DD.bi_buf=0,DD.bi_valid=0},BE=(DD,ED,aD,cD)=>{const mD=2*ED,kD=2*aD;return DD[mD]<DD[kD]||DD[mD]===DD[kD]&&cD[ED]<=cD[aD]},JE=(DD,ED,aD)=>{const cD=DD.heap[aD];let mD=aD<<1;for(;mD<=DD.heap_len&&(mD<DD.heap_len&&BE(ED,DD.heap[mD+1],DD.heap[mD],DD.depth)&&mD++,!BE(ED,cD,DD.heap[mD],DD.depth));)DD.heap[aD]=DD.heap[mD],aD=mD,mD<<=1;DD.heap[aD]=cD},RE=(DD,ED,aD)=>{let cD,mD,kD,TD,vD=0;if(0!==DD.last_lit)do{cD=DD.pending_buf[DD.d_buf+2*vD]<<8|DD.pending_buf[DD.d_buf+2*vD+1],mD=DD.pending_buf[DD.l_buf+vD],vD++,0===cD?KE(DD,mD,ED):(kD=VE[mD],KE(DD,kD+TE+1,ED),TD=IE[kD],0!==TD&&(mD-=eE[kD],tE(DD,mD,TD)),cD--,kD=NE(cD),KE(DD,kD,aD),TD=uE[kD],0!==TD&&(cD-=bE[kD],tE(DD,cD,TD)))}while(vD<DD.last_lit);KE(DD,256,ED)},XE=(DD,ED)=>{const aD=ED.dyn_tree,cD=ED.stat_desc.static_tree,mD=ED.stat_desc.has_stree,kD=ED.stat_desc.elems;let TD,vD,nD,sD=-1;for(DD.heap_len=0,DD.heap_max=573,TD=0;TD<kD;TD++)0!==aD[2*TD]?(DD.heap[++DD.heap_len]=sD=TD,DD.depth[TD]=0):aD[2*TD+1]=0;for(;DD.heap_len<2;)nD=DD.heap[++DD.heap_len]=sD<2?++sD:0,aD[2*nD]=1,DD.depth[nD]=0,DD.opt_len--,mD&&(DD.static_len-=cD[2*nD+1]);for(ED.max_code=sD,TD=DD.heap_len>>1;TD>=1;TD--)JE(DD,aD,TD);nD=kD;do{TD=DD.heap[1],DD.heap[1]=DD.heap[DD.heap_len--],JE(DD,aD,1),vD=DD.heap[1],DD.heap[--DD.heap_max]=TD,DD.heap[--DD.heap_max]=vD,aD[2*nD]=aD[2*TD]+aD[2*vD],DD.depth[nD]=(DD.depth[TD]>=DD.depth[vD]?DD.depth[TD]:DD.depth[vD])+1,aD[2*TD+1]=aD[2*vD+1]=nD,DD.heap[1]=nD++,JE(DD,aD,1)}while(DD.heap_len>=2);DD.heap[--DD.heap_max]=DD.heap[1],((DD,ED)=>{const aD=ED.dyn_tree,cD=ED.max_code,mD=ED.stat_desc.static_tree,kD=ED.stat_desc.has_stree,TD=ED.stat_desc.extra_bits,vD=ED.stat_desc.extra_base,nD=ED.stat_desc.max_length;let sD,ID,uD,yD,SD,CD,FD=0;for(yD=0;yD<=sE;yD++)DD.bl_count[yD]=0;for(aD[2*DD.heap[DD.heap_max]+1]=0,sD=DD.heap_max+1;sD<573;sD++)ID=DD.heap[sD],yD=aD[2*aD[2*ID+1]+1]+1,yD>nD&&(yD=nD,FD++),aD[2*ID+1]=yD,ID>cD||(DD.bl_count[yD]++,SD=0,ID>=vD&&(SD=TD[ID-vD]),CD=aD[2*ID],DD.opt_len+=CD*(yD+SD),kD&&(DD.static_len+=CD*(mD[2*ID+1]+SD)));if(0!==FD){do{for(yD=nD-1;0===DD.bl_count[yD];)yD--;DD.bl_count[yD]--,DD.bl_count[yD+1]+=2,DD.bl_count[nD]--,FD-=2}while(FD>0);for(yD=nD;0!==yD;yD--)for(ID=DD.bl_count[yD];0!==ID;)uD=DD.heap[--sD],uD>cD||(aD[2*uD+1]!==yD&&(DD.opt_len+=(yD-aD[2*uD+1])*aD[2*uD],aD[2*uD+1]=yD),ID--)}})(DD,ED),QE(aD,sD,DD.bl_count)},oE=(DD,ED,aD)=>{let cD,mD,kD=-1,TD=ED[1],vD=0,nD=7,sD=4;for(0===TD&&(nD=138,sD=3),ED[2*(aD+1)+1]=65535,cD=0;cD<=aD;cD++)mD=TD,TD=ED[2*(cD+1)+1],++vD<nD&&mD===TD||(vD<sD?DD.bl_tree[2*mD]+=vD:0!==mD?(mD!==kD&&DD.bl_tree[2*mD]++,DD.bl_tree[32]++):vD<=10?DD.bl_tree[34]++:DD.bl_tree[36]++,vD=0,kD=mD,0===TD?(nD=138,sD=3):mD===TD?(nD=6,sD=3):(nD=7,sD=4))},LE=(DD,ED,aD)=>{let cD,mD,kD=-1,TD=ED[1],vD=0,nD=7,sD=4;for(0===TD&&(nD=138,sD=3),cD=0;cD<=aD;cD++)if(mD=TD,TD=ED[2*(cD+1)+1],!(++vD<nD&&mD===TD)){if(vD<sD)do{KE(DD,mD,DD.bl_tree)}while(0!==--vD);else 0!==mD?(mD!==kD&&(KE(DD,mD,DD.bl_tree),vD--),KE(DD,16,DD.bl_tree),tE(DD,vD-3,2)):vD<=10?(KE(DD,17,DD.bl_tree),tE(DD,vD-3,3)):(KE(DD,18,DD.bl_tree),tE(DD,vD-11,7));vD=0,kD=mD,0===TD?(nD=138,sD=3):mD===TD?(nD=6,sD=3):(nD=7,sD=4)}};let xE=!1;const iE=(DD,ED,aD,cD)=>{tE(DD,0+(cD?1:0),3),((DD,ED,aD,cD)=>{qE(DD),cD&&(GE(DD,aD),GE(DD,~aD)),DD.pending_buf.set(DD.window.subarray(ED,ED+aD),DD.pending),DD.pending+=aD})(DD,ED,aD,!0)};var zE=(DD,ED,aD,cD)=>{let mD,kD,TD=0;DD.level>0?(2===DD.strm.data_type&&(DD.strm.data_type=(DD=>{let ED,aD=4093624447;for(ED=0;ED<=31;ED++,aD>>>=1)if(1&aD&&0!==DD.dyn_ltree[2*ED])return 0;if(0!==DD.dyn_ltree[18]||0!==DD.dyn_ltree[20]||0!==DD.dyn_ltree[26])return 1;for(ED=32;ED<TE;ED++)if(0!==DD.dyn_ltree[2*ED])return 1;return 0})(DD)),XE(DD,DD.l_desc),XE(DD,DD.d_desc),TD=(DD=>{let ED;for(oE(DD,DD.dyn_ltree,DD.l_desc.max_code),oE(DD,DD.dyn_dtree,DD.d_desc.max_code),XE(DD,DD.bl_desc),ED=18;ED>=3&&0===DD.bl_tree[2*SE[ED]+1];ED--);return DD.opt_len+=3*(ED+1)+5+5+4,ED})(DD),mD=DD.opt_len+3+7>>>3,kD=DD.static_len+3+7>>>3,kD<=mD&&(mD=kD)):mD=kD=aD+5,aD+4<=mD&&-1!==ED?iE(DD,ED,aD,cD):4===DD.strategy||kD===mD?(tE(DD,2+(cD?1:0),3),RE(DD,CE,FE)):(tE(DD,4+(cD?1:0),3),((DD,ED,aD,cD)=>{let mD;for(tE(DD,ED-257,5),tE(DD,aD-1,5),tE(DD,cD-4,4),mD=0;mD<cD;mD++)tE(DD,DD.bl_tree[2*SE[mD]+1],3);LE(DD,DD.dyn_ltree,ED-1),LE(DD,DD.dyn_dtree,aD-1)})(DD,DD.l_desc.max_code+1,DD.d_desc.max_code+1,TD+1),RE(DD,DD.dyn_ltree,DD.dyn_dtree)),rE(DD),cD&&qE(DD)},fE={_tr_init:DD=>{xE||((()=>{let DD,ED,aD,cD,mD;const kD=new Array(16);for(aD=0,cD=0;cD<28;cD++)for(eE[cD]=aD,DD=0;DD<1<<IE[cD];DD++)VE[aD++]=cD;for(VE[aD-1]=cD,mD=0,cD=0;cD<16;cD++)for(bE[cD]=mD,DD=0;DD<1<<uE[cD];DD++)jE[mD++]=cD;for(mD>>=7;cD<nE;cD++)for(bE[cD]=mD<<7,DD=0;DD<1<<uE[cD]-7;DD++)jE[256+mD++]=cD;for(ED=0;ED<=sE;ED++)kD[ED]=0;for(DD=0;DD<=143;)CE[2*DD+1]=8,DD++,kD[8]++;for(;DD<=255;)CE[2*DD+1]=9,DD++,kD[9]++;for(;DD<=279;)CE[2*DD+1]=7,DD++,kD[7]++;for(;DD<=287;)CE[2*DD+1]=8,DD++,kD[8]++;for(QE(CE,287,kD),DD=0;DD<nE;DD++)FE[2*DD+1]=5,FE[2*DD]=HE(DD,5);wE=new WE(CE,IE,257,vE,sE),ME=new WE(FE,uE,0,nE,sE),AE=new WE(new Array(0),yE,0,19,7)})(),xE=!0),DD.l_desc=new PE(DD.dyn_ltree,wE),DD.d_desc=new PE(DD.dyn_dtree,ME),DD.bl_desc=new PE(DD.bl_tree,AE),DD.bi_buf=0,DD.bi_valid=0,rE(DD)},_tr_stored_block:iE,_tr_flush_block:zE,_tr_tally:(DD,ED,aD)=>(DD.pending_buf[DD.d_buf+2*DD.last_lit]=ED>>>8&255,DD.pending_buf[DD.d_buf+2*DD.last_lit+1]=255&ED,DD.pending_buf[DD.l_buf+DD.last_lit]=255&aD,DD.last_lit++,0===ED?DD.dyn_ltree[2*aD]++:(DD.matches++,ED--,DD.dyn_ltree[2*(VE[aD]+TE+1)]++,DD.dyn_dtree[2*NE(ED)]++),DD.last_lit===DD.lit_bufsize-1),_tr_align:DD=>{tE(DD,2,3),KE(DD,256,CE),(DD=>{16===DD.bi_valid?(GE(DD,DD.bi_buf),DD.bi_buf=0,DD.bi_valid=0):DD.bi_valid>=8&&(DD.pending_buf[DD.pending++]=255&DD.bi_buf,DD.bi_buf>>=8,DD.bi_valid-=8)})(DD)}};var lE=(DD,ED,aD,cD)=>{let mD=65535&DD,kD=DD>>>16&65535,TD=0;for(;0!==aD;){TD=aD>2e3?2e3:aD,aD-=TD;do{mD=mD+ED[cD++]|0,kD=kD+mD|0}while(--TD);mD%=65521,kD%=65521}return mD|kD<<16};const hE=new Uint32Array((()=>{let DD,ED=[];for(var aD=0;aD<256;aD++){DD=aD;for(var cD=0;cD<8;cD++)DD=1&DD?3988292384^DD>>>1:DD>>>1;ED[aD]=DD}return ED})());var YE=(DD,ED,aD,cD)=>{const mD=hE,kD=cD+aD;DD^=-1;for(let TD=cD;TD<kD;TD++)DD=DD>>>8^mD[255&(DD^ED[TD])];return~DD},UE={2:"need dictionary",1:"stream end",0:"","-1":"file error","-2":"stream error","-3":"data error","-4":"insufficient memory","-5":"buffer error","-6":"incompatible version"},pE={Z_NO_FLUSH:0,Z_PARTIAL_FLUSH:1,Z_SYNC_FLUSH:2,Z_FULL_FLUSH:3,Z_FINISH:4,Z_BLOCK:5,Z_TREES:6,Z_OK:0,Z_STREAM_END:1,Z_NEED_DICT:2,Z_ERRNO:-1,Z_STREAM_ERROR:-2,Z_DATA_ERROR:-3,Z_MEM_ERROR:-4,Z_BUF_ERROR:-5,Z_NO_COMPRESSION:0,Z_BEST_SPEED:1,Z_BEST_COMPRESSION:9,Z_DEFAULT_COMPRESSION:-1,Z_FILTERED:1,Z_HUFFMAN_ONLY:2,Z_RLE:3,Z_FIXED:4,Z_DEFAULT_STRATEGY:0,Z_BINARY:0,Z_TEXT:1,Z_UNKNOWN:2,Z_DEFLATED:8};const{_tr_init:gE,_tr_stored_block:ZE,_tr_flush_block:OE,_tr_tally:dE,_tr_align:Da}=fE,{Z_NO_FLUSH:Ea,Z_PARTIAL_FLUSH:aa,Z_FULL_FLUSH:ca,Z_FINISH:ma,Z_BLOCK:ka,Z_OK:Ta,Z_STREAM_END:va,Z_STREAM_ERROR:na,Z_DATA_ERROR:sa,Z_BUF_ERROR:Ia,Z_DEFAULT_COMPRESSION:ua,Z_FILTERED:ya,Z_HUFFMAN_ONLY:Sa,Z_RLE:Ca,Z_FIXED:Fa,Z_DEFAULT_STRATEGY:ja,Z_UNKNOWN:Va,Z_DEFLATED:ea}=pE,ba=258,Wa=262,wa=103,Ma=113,Aa=666,Pa=(DD,ED)=>(DD.eu=UE[ED],ED),Na=DD=>(DD<<1)-(DD>4?9:0),Ga=DD=>{let ED=DD.length;for(;--ED>=0;)DD[ED]=0};let ta=(DD,ED,aD)=>(ED<<DD.hash_shift^aD)&DD.hash_mask;const Ka=DD=>{const ED=DD.state;let aD=ED.pending;aD>DD.avail_out&&(aD=DD.avail_out),0!==aD&&(DD.output.set(ED.pending_buf.subarray(ED.pending_out,ED.pending_out+aD),DD.next_out),DD.next_out+=aD,ED.pending_out+=aD,DD.total_out+=aD,DD.avail_out-=aD,ED.pending-=aD,0===ED.pending&&(ED.pending_out=0))},Ha=(DD,ED)=>{OE(DD,DD.block_start>=0?DD.block_start:-1,DD.strstart-DD.block_start,ED),DD.block_start=DD.strstart,Ka(DD.strm)},Qa=(DD,ED)=>{DD.pending_buf[DD.pending++]=ED},ra=(DD,ED)=>{DD.pending_buf[DD.pending++]=ED>>>8&255,DD.pending_buf[DD.pending++]=255&ED},qa=(DD,ED,aD,cD)=>{let mD=DD.avail_in;return mD>cD&&(mD=cD),0===mD?0:(DD.avail_in-=mD,ED.set(DD.input.subarray(DD.next_in,DD.next_in+mD),aD),1===DD.state.wrap?DD.adler=lE(DD.adler,ED,mD,aD):2===DD.state.wrap&&(DD.adler=YE(DD.adler,ED,mD,aD)),DD.next_in+=mD,DD.total_in+=mD,mD)},Ba=(DD,ED)=>{let aD,cD,mD=DD.max_chain_length,kD=DD.strstart,TD=DD.prev_length,vD=DD.nice_match;const nD=DD.strstart>DD.w_size-Wa?DD.strstart-(DD.w_size-Wa):0,sD=DD.window,ID=DD.w_mask,uD=DD.prev,yD=DD.strstart+ba;let SD=sD[kD+TD-1],CD=sD[kD+TD];DD.prev_length>=DD.good_match&&(mD>>=2),vD>DD.lookahead&&(vD=DD.lookahead);do{if(aD=ED,sD[aD+TD]===CD&&sD[aD+TD-1]===SD&&sD[aD]===sD[kD]&&sD[++aD]===sD[kD+1]){kD+=2,aD++;do{}while(sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&sD[++kD]===sD[++aD]&&kD<yD);if(cD=ba-(yD-kD),kD=yD-ba,cD>TD){if(DD.match_start=ED,TD=cD,cD>=vD)break;SD=sD[kD+TD-1],CD=sD[kD+TD]}}}while((ED=uD[ED&ID])>nD&&0!==--mD);return TD<=DD.lookahead?TD:DD.lookahead},Ja=DD=>{const ED=DD.w_size;let aD,cD,mD,kD,TD;do{if(kD=DD.window_size-DD.lookahead-DD.strstart,DD.strstart>=ED+(ED-Wa)){DD.window.set(DD.window.subarray(ED,ED+ED),0),DD.match_start-=ED,DD.strstart-=ED,DD.block_start-=ED,cD=DD.hash_size,aD=cD;do{mD=DD.head[--aD],DD.head[aD]=mD>=ED?mD-ED:0}while(--cD);cD=ED,aD=cD;do{mD=DD.prev[--aD],DD.prev[aD]=mD>=ED?mD-ED:0}while(--cD);kD+=ED}if(0===DD.strm.avail_in)break;if(cD=qa(DD.strm,DD.window,DD.strstart+DD.lookahead,kD),DD.lookahead+=cD,DD.lookahead+DD.insert>=3)for(TD=DD.strstart-DD.insert,DD.ins_h=DD.window[TD],DD.ins_h=ta(DD,DD.ins_h,DD.window[TD+1]);DD.insert&&(DD.ins_h=ta(DD,DD.ins_h,DD.window[TD+3-1]),DD.prev[TD&DD.w_mask]=DD.head[DD.ins_h],DD.head[DD.ins_h]=TD,TD++,DD.insert--,!(DD.lookahead+DD.insert<3)););}while(DD.lookahead<Wa&&0!==DD.strm.avail_in)},Ra=(DD,ED)=>{let aD,cD;for(;;){if(DD.lookahead<Wa){if(Ja(DD),DD.lookahead<Wa&&ED===Ea)return 1;if(0===DD.lookahead)break}if(aD=0,DD.lookahead>=3&&(DD.ins_h=ta(DD,DD.ins_h,DD.window[DD.strstart+3-1]),aD=DD.prev[DD.strstart&DD.w_mask]=DD.head[DD.ins_h],DD.head[DD.ins_h]=DD.strstart),0!==aD&&DD.strstart-aD<=DD.w_size-Wa&&(DD.match_length=Ba(DD,aD)),DD.match_length>=3)if(cD=dE(DD,DD.strstart-DD.match_start,DD.match_length-3),DD.lookahead-=DD.match_length,DD.match_length<=DD.max_lazy_match&&DD.lookahead>=3){DD.match_length--;do{DD.strstart++,DD.ins_h=ta(DD,DD.ins_h,DD.window[DD.strstart+3-1]),aD=DD.prev[DD.strstart&DD.w_mask]=DD.head[DD.ins_h],DD.head[DD.ins_h]=DD.strstart}while(0!==--DD.match_length);DD.strstart++}else DD.strstart+=DD.match_length,DD.match_length=0,DD.ins_h=DD.window[DD.strstart],DD.ins_h=ta(DD,DD.ins_h,DD.window[DD.strstart+1]);else cD=dE(DD,0,DD.window[DD.strstart]),DD.lookahead--,DD.strstart++;if(cD&&(Ha(DD,!1),0===DD.strm.avail_out))return 1}return DD.insert=DD.strstart<2?DD.strstart:2,ED===ma?(Ha(DD,!0),0===DD.strm.avail_out?3:4):DD.last_lit&&(Ha(DD,!1),0===DD.strm.avail_out)?1:2},Xa=(DD,ED)=>{let aD,cD,mD;for(;;){if(DD.lookahead<Wa){if(Ja(DD),DD.lookahead<Wa&&ED===Ea)return 1;if(0===DD.lookahead)break}if(aD=0,DD.lookahead>=3&&(DD.ins_h=ta(DD,DD.ins_h,DD.window[DD.strstart+3-1]),aD=DD.prev[DD.strstart&DD.w_mask]=DD.head[DD.ins_h],DD.head[DD.ins_h]=DD.strstart),DD.prev_length=DD.match_length,DD.prev_match=DD.match_start,DD.match_length=2,0!==aD&&DD.prev_length<DD.max_lazy_match&&DD.strstart-aD<=DD.w_size-Wa&&(DD.match_length=Ba(DD,aD),DD.match_length<=5&&(DD.strategy===ya||3===DD.match_length&&DD.strstart-DD.match_start>4096)&&(DD.match_length=2)),DD.prev_length>=3&&DD.match_length<=DD.prev_length){mD=DD.strstart+DD.lookahead-3,cD=dE(DD,DD.strstart-1-DD.prev_match,DD.prev_length-3),DD.lookahead-=DD.prev_length-1,DD.prev_length-=2;do{++DD.strstart<=mD&&(DD.ins_h=ta(DD,DD.ins_h,DD.window[DD.strstart+3-1]),aD=DD.prev[DD.strstart&DD.w_mask]=DD.head[DD.ins_h],DD.head[DD.ins_h]=DD.strstart)}while(0!==--DD.prev_length);if(DD.match_available=0,DD.match_length=2,DD.strstart++,cD&&(Ha(DD,!1),0===DD.strm.avail_out))return 1}else if(DD.match_available){if(cD=dE(DD,0,DD.window[DD.strstart-1]),cD&&Ha(DD,!1),DD.strstart++,DD.lookahead--,0===DD.strm.avail_out)return 1}else DD.match_available=1,DD.strstart++,DD.lookahead--}return DD.match_available&&(cD=dE(DD,0,DD.window[DD.strstart-1]),DD.match_available=0),DD.insert=DD.strstart<2?DD.strstart:2,ED===ma?(Ha(DD,!0),0===DD.strm.avail_out?3:4):DD.last_lit&&(Ha(DD,!1),0===DD.strm.avail_out)?1:2};function oa(DD,ED,aD,cD,mD){this.good_length=DD,this.max_lazy=ED,this.nice_length=aD,this.max_chain=cD,this.func=mD}const La=[new oa(0,0,0,0,((DD,ED)=>{let aD=65535;for(aD>DD.pending_buf_size-5&&(aD=DD.pending_buf_size-5);;){if(DD.lookahead<=1){if(Ja(DD),0===DD.lookahead&&ED===Ea)return 1;if(0===DD.lookahead)break}DD.strstart+=DD.lookahead,DD.lookahead=0;const cD=DD.block_start+aD;if((0===DD.strstart||DD.strstart>=cD)&&(DD.lookahead=DD.strstart-cD,DD.strstart=cD,Ha(DD,!1),0===DD.strm.avail_out))return 1;if(DD.strstart-DD.block_start>=DD.w_size-Wa&&(Ha(DD,!1),0===DD.strm.avail_out))return 1}return DD.insert=0,ED===ma?(Ha(DD,!0),0===DD.strm.avail_out?3:4):(DD.strstart>DD.block_start&&(Ha(DD,!1),DD.strm.avail_out),1)})),new oa(4,4,8,4,Ra),new oa(4,5,16,8,Ra),new oa(4,6,32,32,Ra),new oa(4,4,16,16,Xa),new oa(8,16,32,32,Xa),new oa(8,16,128,128,Xa),new oa(8,32,128,256,Xa),new oa(32,128,258,1024,Xa),new oa(32,258,258,4096,Xa)];function xa(){this.strm=null,this.status=0,this.pending_buf=null,this.pending_buf_size=0,this.pending_out=0,this.pending=0,this.wrap=0,this.gzhead=null,this.gzindex=0,this.method=ea,this.last_flush=-1,this.w_size=0,this.w_bits=0,this.w_mask=0,this.window=null,this.window_size=0,this.prev=null,this.head=null,this.ins_h=0,this.hash_size=0,this.hash_bits=0,this.hash_mask=0,this.hash_shift=0,this.block_start=0,this.match_length=0,this.prev_match=0,this.match_available=0,this.strstart=0,this.match_start=0,this.lookahead=0,this.prev_length=0,this.max_chain_length=0,this.max_lazy_match=0,this.level=0,this.strategy=0,this.good_match=0,this.nice_match=0,this.dyn_ltree=new Uint16Array(1146),this.dyn_dtree=new Uint16Array(122),this.bl_tree=new Uint16Array(78),Ga(this.dyn_ltree),Ga(this.dyn_dtree),Ga(this.bl_tree),this.l_desc=null,this.d_desc=null,this.bl_desc=null,this.bl_count=new Uint16Array(16),this.heap=new Uint16Array(573),Ga(this.heap),this.heap_len=0,this.heap_max=0,this.depth=new Uint16Array(573),Ga(this.depth),this.l_buf=0,this.lit_bufsize=0,this.last_lit=0,this.d_buf=0,this.opt_len=0,this.static_len=0,this.matches=0,this.insert=0,this.bi_buf=0,this.bi_valid=0}const ia=DD=>{if(!DD||!DD.state)return Pa(DD,na);DD.total_in=DD.total_out=0,DD.data_type=Va;const ED=DD.state;return ED.pending=0,ED.pending_out=0,ED.wrap<0&&(ED.wrap=-ED.wrap),ED.status=ED.wrap?42:Ma,DD.adler=2===ED.wrap?0:1,ED.last_flush=Ea,gE(ED),Ta},za=DD=>{const ED=ia(DD);var aD;return ED===Ta&&((aD=DD.state).window_size=2*aD.w_size,Ga(aD.head),aD.max_lazy_match=La[aD.level].max_lazy,aD.good_match=La[aD.level].good_length,aD.nice_match=La[aD.level].nice_length,aD.max_chain_length=La[aD.level].max_chain,aD.strstart=0,aD.block_start=0,aD.lookahead=0,aD.insert=0,aD.match_length=aD.prev_length=2,aD.match_available=0,aD.ins_h=0),ED},fa=(DD,ED,aD,cD,mD,kD)=>{if(!DD)return na;let TD=1;if(ED===ua&&(ED=6),cD<0?(TD=0,cD=-cD):cD>15&&(TD=2,cD-=16),mD<1||mD>9||aD!==ea||cD<8||cD>15||ED<0||ED>9||kD<0||kD>Fa)return Pa(DD,na);8===cD&&(cD=9);const vD=new xa;return DD.state=vD,vD.strm=DD,vD.wrap=TD,vD.gzhead=null,vD.w_bits=cD,vD.w_size=1<<vD.w_bits,vD.w_mask=vD.w_size-1,vD.hash_bits=mD+7,vD.hash_size=1<<vD.hash_bits,vD.hash_mask=vD.hash_size-1,vD.hash_shift=~~((vD.hash_bits+3-1)/3),vD.window=new Uint8Array(2*vD.w_size),vD.head=new Uint16Array(vD.hash_size),vD.prev=new Uint16Array(vD.w_size),vD.lit_bufsize=1<<mD+6,vD.pending_buf_size=4*vD.lit_bufsize,vD.pending_buf=new Uint8Array(vD.pending_buf_size),vD.d_buf=1*vD.lit_bufsize,vD.l_buf=3*vD.lit_bufsize,vD.level=ED,vD.strategy=kD,vD.method=aD,za(DD)};var la=(DD,ED)=>{let aD,cD;if(!DD||!DD.state||ED>ka||ED<0)return DD?Pa(DD,na):na;const mD=DD.state;if(!DD.output||!DD.input&&0!==DD.avail_in||mD.status===Aa&&ED!==ma)return Pa(DD,0===DD.avail_out?Ia:na);mD.strm=DD;const kD=mD.last_flush;if(mD.last_flush=ED,42===mD.status)if(2===mD.wrap)DD.adler=0,Qa(mD,31),Qa(mD,139),Qa(mD,8),mD.gzhead?(Qa(mD,(mD.gzhead.text?1:0)+(mD.gzhead.hcrc?2:0)+(mD.gzhead.extra?4:0)+(mD.gzhead.name?8:0)+(mD.gzhead.comment?16:0)),Qa(mD,255&mD.gzhead.time),Qa(mD,mD.gzhead.time>>8&255),Qa(mD,mD.gzhead.time>>16&255),Qa(mD,mD.gzhead.time>>24&255),Qa(mD,9===mD.level?2:mD.strategy>=Sa||mD.level<2?4:0),Qa(mD,255&mD.gzhead.os),mD.gzhead.extra&&mD.gzhead.extra.length&&(Qa(mD,255&mD.gzhead.extra.length),Qa(mD,mD.gzhead.extra.length>>8&255)),mD.gzhead.hcrc&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending,0)),mD.gzindex=0,mD.status=69):(Qa(mD,0),Qa(mD,0),Qa(mD,0),Qa(mD,0),Qa(mD,0),Qa(mD,9===mD.level?2:mD.strategy>=Sa||mD.level<2?4:0),Qa(mD,3),mD.status=Ma);else{let ED=ea+(mD.w_bits-8<<4)<<8,aD=-1;aD=mD.strategy>=Sa||mD.level<2?0:mD.level<6?1:6===mD.level?2:3,ED|=aD<<6,0!==mD.strstart&&(ED|=32),ED+=31-ED%31,mD.status=Ma,ra(mD,ED),0!==mD.strstart&&(ra(mD,DD.adler>>>16),ra(mD,65535&DD.adler)),DD.adler=1}if(69===mD.status)if(mD.gzhead.extra){for(aD=mD.pending;mD.gzindex<(65535&mD.gzhead.extra.length)&&(mD.pending!==mD.pending_buf_size||(mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),Ka(DD),aD=mD.pending,mD.pending!==mD.pending_buf_size));)Qa(mD,255&mD.gzhead.extra[mD.gzindex]),mD.gzindex++;mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),mD.gzindex===mD.gzhead.extra.length&&(mD.gzindex=0,mD.status=73)}else mD.status=73;if(73===mD.status)if(mD.gzhead.name){aD=mD.pending;do{if(mD.pending===mD.pending_buf_size&&(mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),Ka(DD),aD=mD.pending,mD.pending===mD.pending_buf_size)){cD=1;break}cD=mD.gzindex<mD.gzhead.name.length?255&mD.gzhead.name.charCodeAt(mD.gzindex++):0,Qa(mD,cD)}while(0!==cD);mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),0===cD&&(mD.gzindex=0,mD.status=91)}else mD.status=91;if(91===mD.status)if(mD.gzhead.comment){aD=mD.pending;do{if(mD.pending===mD.pending_buf_size&&(mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),Ka(DD),aD=mD.pending,mD.pending===mD.pending_buf_size)){cD=1;break}cD=mD.gzindex<mD.gzhead.comment.length?255&mD.gzhead.comment.charCodeAt(mD.gzindex++):0,Qa(mD,cD)}while(0!==cD);mD.gzhead.hcrc&&mD.pending>aD&&(DD.adler=YE(DD.adler,mD.pending_buf,mD.pending-aD,aD)),0===cD&&(mD.status=wa)}else mD.status=wa;if(mD.status===wa&&(mD.gzhead.hcrc?(mD.pending+2>mD.pending_buf_size&&Ka(DD),mD.pending+2<=mD.pending_buf_size&&(Qa(mD,255&DD.adler),Qa(mD,DD.adler>>8&255),DD.adler=0,mD.status=Ma)):mD.status=Ma),0!==mD.pending){if(Ka(DD),0===DD.avail_out)return mD.last_flush=-1,Ta}else if(0===DD.avail_in&&Na(ED)<=Na(kD)&&ED!==ma)return Pa(DD,Ia);if(mD.status===Aa&&0!==DD.avail_in)return Pa(DD,Ia);if(0!==DD.avail_in||0!==mD.lookahead||ED!==Ea&&mD.status!==Aa){let aD=mD.strategy===Sa?((DD,ED)=>{let aD;for(;;){if(0===DD.lookahead&&(Ja(DD),0===DD.lookahead)){if(ED===Ea)return 1;break}if(DD.match_length=0,aD=dE(DD,0,DD.window[DD.strstart]),DD.lookahead--,DD.strstart++,aD&&(Ha(DD,!1),0===DD.strm.avail_out))return 1}return DD.insert=0,ED===ma?(Ha(DD,!0),0===DD.strm.avail_out?3:4):DD.last_lit&&(Ha(DD,!1),0===DD.strm.avail_out)?1:2})(mD,ED):mD.strategy===Ca?((DD,ED)=>{let aD,cD,mD,kD;const TD=DD.window;for(;;){if(DD.lookahead<=ba){if(Ja(DD),DD.lookahead<=ba&&ED===Ea)return 1;if(0===DD.lookahead)break}if(DD.match_length=0,DD.lookahead>=3&&DD.strstart>0&&(mD=DD.strstart-1,cD=TD[mD],cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD])){kD=DD.strstart+ba;do{}while(cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&cD===TD[++mD]&&mD<kD);DD.match_length=ba-(kD-mD),DD.match_length>DD.lookahead&&(DD.match_length=DD.lookahead)}if(DD.match_length>=3?(aD=dE(DD,1,DD.match_length-3),DD.lookahead-=DD.match_length,DD.strstart+=DD.match_length,DD.match_length=0):(aD=dE(DD,0,DD.window[DD.strstart]),DD.lookahead--,DD.strstart++),aD&&(Ha(DD,!1),0===DD.strm.avail_out))return 1}return DD.insert=0,ED===ma?(Ha(DD,!0),0===DD.strm.avail_out?3:4):DD.last_lit&&(Ha(DD,!1),0===DD.strm.avail_out)?1:2})(mD,ED):La[mD.level].func(mD,ED);if(3!==aD&&4!==aD||(mD.status=Aa),1===aD||3===aD)return 0===DD.avail_out&&(mD.last_flush=-1),Ta;if(2===aD&&(ED===aa?Da(mD):ED!==ka&&(ZE(mD,0,0,!1),ED===ca&&(Ga(mD.head),0===mD.lookahead&&(mD.strstart=0,mD.block_start=0,mD.insert=0))),Ka(DD),0===DD.avail_out))return mD.last_flush=-1,Ta}return ED!==ma?Ta:mD.wrap<=0?va:(2===mD.wrap?(Qa(mD,255&DD.adler),Qa(mD,DD.adler>>8&255),Qa(mD,DD.adler>>16&255),Qa(mD,DD.adler>>24&255),Qa(mD,255&DD.total_in),Qa(mD,DD.total_in>>8&255),Qa(mD,DD.total_in>>16&255),Qa(mD,DD.total_in>>24&255)):(ra(mD,DD.adler>>>16),ra(mD,65535&DD.adler)),Ka(DD),mD.wrap>0&&(mD.wrap=-mD.wrap),0!==mD.pending?Ta:va)},ha=(DD,ED)=>{let aD=ED.length;if(!DD||!DD.state)return na;const cD=DD.state,mD=cD.wrap;if(2===mD||1===mD&&42!==cD.status||cD.lookahead)return na;if(1===mD&&(DD.adler=lE(DD.adler,ED,aD,0)),cD.wrap=0,aD>=cD.w_size){0===mD&&(Ga(cD.head),cD.strstart=0,cD.block_start=0,cD.insert=0);let DD=new Uint8Array(cD.w_size);DD.set(ED.subarray(aD-cD.w_size,aD),0),ED=DD,aD=cD.w_size}const kD=DD.avail_in,TD=DD.next_in,vD=DD.input;for(DD.avail_in=aD,DD.next_in=0,DD.input=ED,Ja(cD);cD.lookahead>=3;){let DD=cD.strstart,ED=cD.lookahead-2;do{cD.ins_h=ta(cD,cD.ins_h,cD.window[DD+3-1]),cD.prev[DD&cD.w_mask]=cD.head[cD.ins_h],cD.head[cD.ins_h]=DD,DD++}while(--ED);cD.strstart=DD,cD.lookahead=2,Ja(cD)}return cD.strstart+=cD.lookahead,cD.block_start=cD.strstart,cD.insert=cD.lookahead,cD.lookahead=0,cD.match_length=cD.prev_length=2,cD.match_available=0,DD.next_in=TD,DD.input=vD,DD.avail_in=kD,cD.wrap=mD,Ta},Ya={deflateInit:(DD,ED)=>fa(DD,ED,ea,15,8,ja),deflateInit2:fa,deflateReset:za,deflateResetKeep:ia,deflateSetHeader:(DD,ED)=>DD&&DD.state?2!==DD.state.wrap?na:(DD.state.gzhead=ED,Ta):na,deflate:la,deflateEnd:DD=>{if(!DD||!DD.state)return na;const ED=DD.state.status;return 42!==ED&&69!==ED&&73!==ED&&91!==ED&&ED!==wa&&ED!==Ma&&ED!==Aa?Pa(DD,na):(DD.state=null,ED===Ma?Pa(DD,sa):Ta)},deflateSetDictionary:ha,deflateInfo:"pako deflate (from Nodeca project)"};const Ua=(DD,ED)=>Object.prototype.hasOwnProperty.call(DD,ED);var pa=function(DD){const ED=Array.prototype.slice.call(arguments,1);for(;ED.length;){const aD=ED.shift();if(aD){if("object"!==typeof aD)throw new TypeError(aD+"must be non-object");for(const ED in aD)Ua(aD,ED)&&(DD[ED]=aD[ED])}}return DD},ga=DD=>{let ED=0;for(let cD=0,mD=DD.length;cD<mD;cD++)ED+=DD[cD].length;const aD=new Uint8Array(ED);for(let cD=0,mD=0,kD=DD.length;cD<kD;cD++){let ED=DD[cD];aD.set(ED,mD),mD+=ED.length}return aD};let Za=!0;try{String.fromCharCode.apply(null,new Uint8Array(1))}catch(Ik){Za=!1}const Oa=new Uint8Array(256);for(let uk=0;uk<256;uk++)Oa[uk]=uk>=252?6:uk>=248?5:uk>=240?4:uk>=224?3:uk>=192?2:1;Oa[254]=Oa[254]=1;var da=DD=>{if("function"===typeof TextEncoder&&TextEncoder.prototype.encode)return(new TextEncoder).encode(DD);let ED,aD,cD,mD,kD,TD=DD.length,vD=0;for(mD=0;mD<TD;mD++)aD=DD.charCodeAt(mD),55296===(64512&aD)&&mD+1<TD&&(cD=DD.charCodeAt(mD+1),56320===(64512&cD)&&(aD=65536+(aD-55296<<10)+(cD-56320),mD++)),vD+=aD<128?1:aD<2048?2:aD<65536?3:4;for(ED=new Uint8Array(vD),kD=0,mD=0;kD<vD;mD++)aD=DD.charCodeAt(mD),55296===(64512&aD)&&mD+1<TD&&(cD=DD.charCodeAt(mD+1),56320===(64512&cD)&&(aD=65536+(aD-55296<<10)+(cD-56320),mD++)),aD<128?ED[kD++]=aD:aD<2048?(ED[kD++]=192|aD>>>6,ED[kD++]=128|63&aD):aD<65536?(ED[kD++]=224|aD>>>12,ED[kD++]=128|aD>>>6&63,ED[kD++]=128|63&aD):(ED[kD++]=240|aD>>>18,ED[kD++]=128|aD>>>12&63,ED[kD++]=128|aD>>>6&63,ED[kD++]=128|63&aD);return ED},Dc=(DD,ED)=>{const aD=ED||DD.length;if("function"===typeof TextDecoder&&TextDecoder.prototype.decode)return(new TextDecoder).decode(DD.subarray(0,ED));let cD,mD;const kD=new Array(2*aD);for(mD=0,cD=0;cD<aD;){let ED=DD[cD++];if(ED<128){kD[mD++]=ED;continue}let TD=Oa[ED];if(TD>4)kD[mD++]=65533,cD+=TD-1;else{for(ED&=2===TD?31:3===TD?15:7;TD>1&&cD<aD;)ED=ED<<6|63&DD[cD++],TD--;TD>1?kD[mD++]=65533:ED<65536?kD[mD++]=ED:(ED-=65536,kD[mD++]=55296|ED>>10&1023,kD[mD++]=56320|1023&ED)}}return((DD,ED)=>{if(ED<65534&&DD.subarray&&Za)return String.fromCharCode.apply(null,DD.length===ED?DD:DD.subarray(0,ED));let aD="";for(let cD=0;cD<ED;cD++)aD+=String.fromCharCode(DD[cD]);return aD})(kD,mD)},Ec=(DD,ED)=>{(ED=ED||DD.length)>DD.length&&(ED=DD.length);let aD=ED-1;for(;aD>=0&&128===(192&DD[aD]);)aD--;return aD<0||0===aD?ED:aD+Oa[DD[aD]]>ED?aD:ED};var ac=function(){this.input=null,this.next_in=0,this.avail_in=0,this.total_in=0,this.output=null,this.next_out=0,this.avail_out=0,this.total_out=0,this.eu="",this.state=null,this.data_type=2,this.adler=0};const cc=Object.prototype.toString,{Z_NO_FLUSH:mc,Z_SYNC_FLUSH:kc,Z_FULL_FLUSH:Tc,Z_FINISH:vc,Z_OK:nc,Z_STREAM_END:sc,Z_DEFAULT_COMPRESSION:Ic,Z_DEFAULT_STRATEGY:uc,Z_DEFLATED:yc}=pE;function Sc(DD){this.options=pa({level:Ic,method:yc,Sy:16384,windowBits:15,memLevel:8,strategy:uc},DD||{});let ED=this.options;ED.raw&&ED.windowBits>0?ED.windowBits=-ED.windowBits:ED.gzip&&ED.windowBits>0&&ED.windowBits<16&&(ED.windowBits+=16),this.err=0,this.eu="",this.ended=!1,this.chunks=[],this.strm=new ac,this.strm.avail_out=0;let aD=Ya.deflateInit2(this.strm,ED.level,ED.method,ED.windowBits,ED.memLevel,ED.strategy);if(aD!==nc)throw new Error(UE[aD]);if(ED.header&&Ya.deflateSetHeader(this.strm,ED.header),ED.dictionary){let DD;if(DD="string"===typeof ED.dictionary?da(ED.dictionary):"[object ArrayBuffer]"===cc.call(ED.dictionary)?new Uint8Array(ED.dictionary):ED.dictionary,aD=Ya.deflateSetDictionary(this.strm,DD),aD!==nc)throw new Error(UE[aD]);this._dict_set=!0}}function Cc(DD,ED){const aD=new Sc(ED);if(aD.push(DD,!0),aD.err)throw aD.eu||UE[aD.err];return aD.result}Sc.prototype.push=function(DD,ED){const aD=this.strm,cD=this.options.Sy;let mD,kD;if(this.ended)return!1;for(kD=ED===~~ED?ED:!0===ED?vc:mc,"string"===typeof DD?aD.input=da(DD):"[object ArrayBuffer]"===cc.call(DD)?aD.input=new Uint8Array(DD):aD.input=DD,aD.next_in=0,aD.avail_in=aD.input.length;;)if(0===aD.avail_out&&(aD.output=new Uint8Array(cD),aD.next_out=0,aD.avail_out=cD),(kD===kc||kD===Tc)&&aD.avail_out<=6)this.onData(aD.output.subarray(0,aD.next_out)),aD.avail_out=0;else{if(mD=Ya.deflate(aD,kD),mD===sc)return aD.next_out>0&&this.onData(aD.output.subarray(0,aD.next_out)),mD=Ya.deflateEnd(this.strm),this.onEnd(mD),this.ended=!0,mD===nc;if(0!==aD.avail_out){if(kD>0&&aD.next_out>0)this.onData(aD.output.subarray(0,aD.next_out)),aD.avail_out=0;else if(0===aD.avail_in)break}else this.onData(aD.output)}return!0},Sc.prototype.onData=function(DD){this.chunks.push(DD)},Sc.prototype.onEnd=function(DD){DD===nc&&(this.result=ga(this.chunks)),this.chunks=[],this.err=DD,this.eu=this.strm.eu};var Fc={Deflate:Sc,deflate:Cc,deflateRaw:function(DD,ED){return(ED=ED||{}).raw=!0,Cc(DD,ED)},gzip:function(DD,ED){return(ED=ED||{}).gzip=!0,Cc(DD,ED)},constants:pE};var jc=function(DD,ED){let aD,cD,mD,kD,TD,vD,nD,sD,ID,uD,yD,SD,CD,FD,jD,VD,eD,bD,WD,wD,MD,AD,PD,ND;const GD=DD.state;aD=DD.next_in,PD=DD.input,cD=aD+(DD.avail_in-5),mD=DD.next_out,ND=DD.output,kD=mD-(ED-DD.avail_out),TD=mD+(DD.avail_out-257),vD=GD.dmax,nD=GD.wsize,sD=GD.whave,ID=GD.wnext,uD=GD.window,yD=GD.hold,SD=GD.bits,CD=GD.lencode,FD=GD.distcode,jD=(1<<GD.lenbits)-1,VD=(1<<GD.distbits)-1;DD:do{SD<15&&(yD+=PD[aD++]<<SD,SD+=8,yD+=PD[aD++]<<SD,SD+=8),eD=CD[yD&jD];ED:for(;;){if(bD=eD>>>24,yD>>>=bD,SD-=bD,bD=eD>>>16&255,0===bD)ND[mD++]=65535&eD;else{if(!(16&bD)){if(0===(64&bD)){eD=CD[(65535&eD)+(yD&(1<<bD)-1)];continue ED}if(32&bD){GD.mode=12;break DD}DD.eu="invalid literal/length code",GD.mode=30;break DD}WD=65535&eD,bD&=15,bD&&(SD<bD&&(yD+=PD[aD++]<<SD,SD+=8),WD+=yD&(1<<bD)-1,yD>>>=bD,SD-=bD),SD<15&&(yD+=PD[aD++]<<SD,SD+=8,yD+=PD[aD++]<<SD,SD+=8),eD=FD[yD&VD];aD:for(;;){if(bD=eD>>>24,yD>>>=bD,SD-=bD,bD=eD>>>16&255,!(16&bD)){if(0===(64&bD)){eD=FD[(65535&eD)+(yD&(1<<bD)-1)];continue aD}DD.eu="invalid distance code",GD.mode=30;break DD}if(wD=65535&eD,bD&=15,SD<bD&&(yD+=PD[aD++]<<SD,SD+=8,SD<bD&&(yD+=PD[aD++]<<SD,SD+=8)),wD+=yD&(1<<bD)-1,wD>vD){DD.eu="invalid distance too far back",GD.mode=30;break DD}if(yD>>>=bD,SD-=bD,bD=mD-kD,wD>bD){if(bD=wD-bD,bD>sD&&GD.sane){DD.eu="invalid distance too far back",GD.mode=30;break DD}if(MD=0,AD=uD,0===ID){if(MD+=nD-bD,bD<WD){WD-=bD;do{ND[mD++]=uD[MD++]}while(--bD);MD=mD-wD,AD=ND}}else if(ID<bD){if(MD+=nD+ID-bD,bD-=ID,bD<WD){WD-=bD;do{ND[mD++]=uD[MD++]}while(--bD);if(MD=0,ID<WD){bD=ID,WD-=bD;do{ND[mD++]=uD[MD++]}while(--bD);MD=mD-wD,AD=ND}}}else if(MD+=ID-bD,bD<WD){WD-=bD;do{ND[mD++]=uD[MD++]}while(--bD);MD=mD-wD,AD=ND}for(;WD>2;)ND[mD++]=AD[MD++],ND[mD++]=AD[MD++],ND[mD++]=AD[MD++],WD-=3;WD&&(ND[mD++]=AD[MD++],WD>1&&(ND[mD++]=AD[MD++]))}else{MD=mD-wD;do{ND[mD++]=ND[MD++],ND[mD++]=ND[MD++],ND[mD++]=ND[MD++],WD-=3}while(WD>2);WD&&(ND[mD++]=ND[MD++],WD>1&&(ND[mD++]=ND[MD++]))}break}}break}}while(aD<cD&&mD<TD);WD=SD>>3,aD-=WD,SD-=WD<<3,yD&=(1<<SD)-1,DD.next_in=aD,DD.next_out=mD,DD.avail_in=aD<cD?cD-aD+5:5-(aD-cD),DD.avail_out=mD<TD?TD-mD+257:257-(mD-TD),GD.hold=yD,GD.bits=SD};const Vc=15,ec=new Uint16Array([3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258,0,0]),bc=new Uint8Array([16,16,16,16,16,16,16,16,17,17,17,17,18,18,18,18,19,19,19,19,20,20,20,20,21,21,21,21,16,72,78]),Wc=new Uint16Array([1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577,0,0]),wc=new Uint8Array([16,16,16,16,17,17,18,18,19,19,20,20,21,21,22,22,23,23,24,24,25,25,26,26,27,27,28,28,29,29,64,64]);var Mc=(DD,ED,aD,cD,mD,kD,TD,vD)=>{const nD=vD.bits;let sD,ID,uD,yD,SD,CD,FD=0,jD=0,VD=0,eD=0,bD=0,WD=0,wD=0,MD=0,AD=0,PD=0,ND=null,GD=0;const tD=new Uint16Array(16),KD=new Uint16Array(16);let HD,QD,rD,qD=null,BD=0;for(FD=0;FD<=Vc;FD++)tD[FD]=0;for(jD=0;jD<cD;jD++)tD[ED[aD+jD]]++;for(bD=nD,eD=Vc;eD>=1&&0===tD[eD];eD--);if(bD>eD&&(bD=eD),0===eD)return mD[kD++]=20971520,mD[kD++]=20971520,vD.bits=1,0;for(VD=1;VD<eD&&0===tD[VD];VD++);for(bD<VD&&(bD=VD),MD=1,FD=1;FD<=Vc;FD++)if(MD<<=1,MD-=tD[FD],MD<0)return-1;if(MD>0&&(0===DD||1!==eD))return-1;for(KD[1]=0,FD=1;FD<Vc;FD++)KD[FD+1]=KD[FD]+tD[FD];for(jD=0;jD<cD;jD++)0!==ED[aD+jD]&&(TD[KD[ED[aD+jD]]++]=jD);if(0===DD?(ND=qD=TD,CD=19):1===DD?(ND=ec,GD-=257,qD=bc,BD-=257,CD=256):(ND=Wc,qD=wc,CD=-1),PD=0,jD=0,FD=VD,SD=kD,WD=bD,wD=0,uD=-1,AD=1<<bD,yD=AD-1,1===DD&&AD>852||2===DD&&AD>592)return 1;for(;;){HD=FD-wD,TD[jD]<CD?(QD=0,rD=TD[jD]):TD[jD]>CD?(QD=qD[BD+TD[jD]],rD=ND[GD+TD[jD]]):(QD=96,rD=0),sD=1<<FD-wD,ID=1<<WD,VD=ID;do{ID-=sD,mD[SD+(PD>>wD)+ID]=HD<<24|QD<<16|rD}while(0!==ID);for(sD=1<<FD-1;PD&sD;)sD>>=1;if(0!==sD?(PD&=sD-1,PD+=sD):PD=0,jD++,0===--tD[FD]){if(FD===eD)break;FD=ED[aD+TD[jD]]}if(FD>bD&&(PD&yD)!==uD){for(0===wD&&(wD=bD),SD+=VD,WD=FD-wD,MD=1<<WD;WD+wD<eD&&(MD-=tD[WD+wD],!(MD<=0));)WD++,MD<<=1;if(AD+=1<<WD,1===DD&&AD>852||2===DD&&AD>592)return 1;uD=PD&yD,mD[uD]=bD<<24|WD<<16|SD-kD}}return 0!==PD&&(mD[SD+PD]=FD-wD<<24|64<<16),vD.bits=bD,0};const{Z_FINISH:Ac,Z_BLOCK:Pc,Z_TREES:Nc,Z_OK:Gc,Z_STREAM_END:tc,Z_NEED_DICT:Kc,Z_STREAM_ERROR:Hc,Z_DATA_ERROR:Qc,Z_MEM_ERROR:rc,Z_BUF_ERROR:qc,Z_DEFLATED:Bc}=pE,Jc=12,Rc=30,Xc=DD=>(DD>>>24&255)+(DD>>>8&65280)+((65280&DD)<<8)+((255&DD)<<24);function oc(){this.mode=0,this.last=!1,this.wrap=0,this.havedict=!1,this.flags=0,this.dmax=0,this.check=0,this.total=0,this.head=null,this.wbits=0,this.wsize=0,this.whave=0,this.wnext=0,this.window=null,this.hold=0,this.bits=0,this.length=0,this.offset=0,this.extra=0,this.lencode=null,this.distcode=null,this.lenbits=0,this.distbits=0,this.ncode=0,this.nlen=0,this.ndist=0,this.have=0,this.next=null,this.lens=new Uint16Array(320),this.work=new Uint16Array(288),this.lendyn=null,this.distdyn=null,this.sane=0,this.back=0,this.was=0}const Lc=DD=>{if(!DD||!DD.state)return Hc;const ED=DD.state;return DD.total_in=DD.total_out=ED.total=0,DD.eu="",ED.wrap&&(DD.adler=1&ED.wrap),ED.mode=1,ED.last=0,ED.havedict=0,ED.dmax=32768,ED.head=null,ED.hold=0,ED.bits=0,ED.lencode=ED.lendyn=new Int32Array(852),ED.distcode=ED.distdyn=new Int32Array(592),ED.sane=1,ED.back=-1,Gc},xc=DD=>{if(!DD||!DD.state)return Hc;const ED=DD.state;return ED.wsize=0,ED.whave=0,ED.wnext=0,Lc(DD)},ic=(DD,ED)=>{let aD;if(!DD||!DD.state)return Hc;const cD=DD.state;return ED<0?(aD=0,ED=-ED):(aD=1+(ED>>4),ED<48&&(ED&=15)),ED&&(ED<8||ED>15)?Hc:(null!==cD.window&&cD.wbits!==ED&&(cD.window=null),cD.wrap=aD,cD.wbits=ED,xc(DD))},zc=(DD,ED)=>{if(!DD)return Hc;const aD=new oc;DD.state=aD,aD.window=null;const cD=ic(DD,ED);return cD!==Gc&&(DD.state=null),cD};let fc,lc,hc=!0;const Yc=DD=>{if(hc){fc=new Int32Array(512),lc=new Int32Array(32);let ED=0;for(;ED<144;)DD.lens[ED++]=8;for(;ED<256;)DD.lens[ED++]=9;for(;ED<280;)DD.lens[ED++]=7;for(;ED<288;)DD.lens[ED++]=8;for(Mc(1,DD.lens,0,288,fc,0,DD.work,{bits:9}),ED=0;ED<32;)DD.lens[ED++]=5;Mc(2,DD.lens,0,32,lc,0,DD.work,{bits:5}),hc=!1}DD.lencode=fc,DD.lenbits=9,DD.distcode=lc,DD.distbits=5},Uc=(DD,ED,aD,cD)=>{let mD;const kD=DD.state;return null===kD.window&&(kD.wsize=1<<kD.wbits,kD.wnext=0,kD.whave=0,kD.window=new Uint8Array(kD.wsize)),cD>=kD.wsize?(kD.window.set(ED.subarray(aD-kD.wsize,aD),0),kD.wnext=0,kD.whave=kD.wsize):(mD=kD.wsize-kD.wnext,mD>cD&&(mD=cD),kD.window.set(ED.subarray(aD-cD,aD-cD+mD),kD.wnext),(cD-=mD)?(kD.window.set(ED.subarray(aD-cD,aD),0),kD.wnext=cD,kD.whave=kD.wsize):(kD.wnext+=mD,kD.wnext===kD.wsize&&(kD.wnext=0),kD.whave<kD.wsize&&(kD.whave+=mD))),0};var pc={inflateReset:xc,inflateReset2:ic,inflateResetKeep:Lc,inflateInit:DD=>zc(DD,15),inflateInit2:zc,inflate:(DD,ED)=>{let aD,cD,mD,kD,TD,vD,nD,sD,ID,uD,yD,SD,CD,FD,jD,VD,eD,bD,WD,wD,MD,AD,PD=0;const ND=new Uint8Array(4);let GD,tD;const KD=new Uint8Array([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]);if(!DD||!DD.state||!DD.output||!DD.input&&0!==DD.avail_in)return Hc;aD=DD.state,aD.mode===Jc&&(aD.mode=13),TD=DD.next_out,mD=DD.output,nD=DD.avail_out,kD=DD.next_in,cD=DD.input,vD=DD.avail_in,sD=aD.hold,ID=aD.bits,uD=vD,yD=nD,AD=Gc;DD:for(;;)switch(aD.mode){case 1:if(0===aD.wrap){aD.mode=13;break}for(;ID<16;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(2&aD.wrap&&35615===sD){aD.check=0,ND[0]=255&sD,ND[1]=sD>>>8&255,aD.check=YE(aD.check,ND,2,0),sD=0,ID=0,aD.mode=2;break}if(aD.flags=0,aD.head&&(aD.head.done=!1),!(1&aD.wrap)||(((255&sD)<<8)+(sD>>8))%31){DD.eu="incorrect header check",aD.mode=Rc;break}if((15&sD)!==Bc){DD.eu="unknown compression method",aD.mode=Rc;break}if(sD>>>=4,ID-=4,MD=8+(15&sD),0===aD.wbits)aD.wbits=MD;else if(MD>aD.wbits){DD.eu="invalid window size",aD.mode=Rc;break}aD.dmax=1<<aD.wbits,DD.adler=aD.check=1,aD.mode=512&sD?10:Jc,sD=0,ID=0;break;case 2:for(;ID<16;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(aD.flags=sD,(255&aD.flags)!==Bc){DD.eu="unknown compression method",aD.mode=Rc;break}if(57344&aD.flags){DD.eu="unknown header flags set",aD.mode=Rc;break}aD.head&&(aD.head.text=sD>>8&1),512&aD.flags&&(ND[0]=255&sD,ND[1]=sD>>>8&255,aD.check=YE(aD.check,ND,2,0)),sD=0,ID=0,aD.mode=3;case 3:for(;ID<32;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.head&&(aD.head.time=sD),512&aD.flags&&(ND[0]=255&sD,ND[1]=sD>>>8&255,ND[2]=sD>>>16&255,ND[3]=sD>>>24&255,aD.check=YE(aD.check,ND,4,0)),sD=0,ID=0,aD.mode=4;case 4:for(;ID<16;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.head&&(aD.head.xflags=255&sD,aD.head.os=sD>>8),512&aD.flags&&(ND[0]=255&sD,ND[1]=sD>>>8&255,aD.check=YE(aD.check,ND,2,0)),sD=0,ID=0,aD.mode=5;case 5:if(1024&aD.flags){for(;ID<16;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.length=sD,aD.head&&(aD.head.extra_len=sD),512&aD.flags&&(ND[0]=255&sD,ND[1]=sD>>>8&255,aD.check=YE(aD.check,ND,2,0)),sD=0,ID=0}else aD.head&&(aD.head.extra=null);aD.mode=6;case 6:if(1024&aD.flags&&(SD=aD.length,SD>vD&&(SD=vD),SD&&(aD.head&&(MD=aD.head.extra_len-aD.length,aD.head.extra||(aD.head.extra=new Uint8Array(aD.head.extra_len)),aD.head.extra.set(cD.subarray(kD,kD+SD),MD)),512&aD.flags&&(aD.check=YE(aD.check,cD,SD,kD)),vD-=SD,kD+=SD,aD.length-=SD),aD.length))break DD;aD.length=0,aD.mode=7;case 7:if(2048&aD.flags){if(0===vD)break DD;SD=0;do{MD=cD[kD+SD++],aD.head&&MD&&aD.length<65536&&(aD.head.name+=String.fromCharCode(MD))}while(MD&&SD<vD);if(512&aD.flags&&(aD.check=YE(aD.check,cD,SD,kD)),vD-=SD,kD+=SD,MD)break DD}else aD.head&&(aD.head.name=null);aD.length=0,aD.mode=8;case 8:if(4096&aD.flags){if(0===vD)break DD;SD=0;do{MD=cD[kD+SD++],aD.head&&MD&&aD.length<65536&&(aD.head.comment+=String.fromCharCode(MD))}while(MD&&SD<vD);if(512&aD.flags&&(aD.check=YE(aD.check,cD,SD,kD)),vD-=SD,kD+=SD,MD)break DD}else aD.head&&(aD.head.comment=null);aD.mode=9;case 9:if(512&aD.flags){for(;ID<16;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(sD!==(65535&aD.check)){DD.eu="header crc mismatch",aD.mode=Rc;break}sD=0,ID=0}aD.head&&(aD.head.hcrc=aD.flags>>9&1,aD.head.done=!0),DD.adler=aD.check=0,aD.mode=Jc;break;case 10:for(;ID<32;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}DD.adler=aD.check=Xc(sD),sD=0,ID=0,aD.mode=11;case 11:if(0===aD.havedict)return DD.next_out=TD,DD.avail_out=nD,DD.next_in=kD,DD.avail_in=vD,aD.hold=sD,aD.bits=ID,Kc;DD.adler=aD.check=1,aD.mode=Jc;case Jc:if(ED===Pc||ED===Nc)break DD;case 13:if(aD.last){sD>>>=7&ID,ID-=7&ID,aD.mode=27;break}for(;ID<3;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}switch(aD.last=1&sD,sD>>>=1,ID-=1,3&sD){case 0:aD.mode=14;break;case 1:if(Yc(aD),aD.mode=20,ED===Nc){sD>>>=2,ID-=2;break DD}break;case 2:aD.mode=17;break;case 3:DD.eu="invalid block type",aD.mode=Rc}sD>>>=2,ID-=2;break;case 14:for(sD>>>=7&ID,ID-=7&ID;ID<32;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if((65535&sD)!==(sD>>>16^65535)){DD.eu="invalid stored block lengths",aD.mode=Rc;break}if(aD.length=65535&sD,sD=0,ID=0,aD.mode=15,ED===Nc)break DD;case 15:aD.mode=16;case 16:if(SD=aD.length,SD){if(SD>vD&&(SD=vD),SD>nD&&(SD=nD),0===SD)break DD;mD.set(cD.subarray(kD,kD+SD),TD),vD-=SD,kD+=SD,nD-=SD,TD+=SD,aD.length-=SD;break}aD.mode=Jc;break;case 17:for(;ID<14;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(aD.nlen=257+(31&sD),sD>>>=5,ID-=5,aD.ndist=1+(31&sD),sD>>>=5,ID-=5,aD.ncode=4+(15&sD),sD>>>=4,ID-=4,aD.nlen>286||aD.ndist>30){DD.eu="too many length or distance symbols",aD.mode=Rc;break}aD.have=0,aD.mode=18;case 18:for(;aD.have<aD.ncode;){for(;ID<3;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.lens[KD[aD.have++]]=7&sD,sD>>>=3,ID-=3}for(;aD.have<19;)aD.lens[KD[aD.have++]]=0;if(aD.lencode=aD.lendyn,aD.lenbits=7,GD={bits:aD.lenbits},AD=Mc(0,aD.lens,0,19,aD.lencode,0,aD.work,GD),aD.lenbits=GD.bits,AD){DD.eu="invalid code lengths set",aD.mode=Rc;break}aD.have=0,aD.mode=19;case 19:for(;aD.have<aD.nlen+aD.ndist;){for(;PD=aD.lencode[sD&(1<<aD.lenbits)-1],jD=PD>>>24,VD=PD>>>16&255,eD=65535&PD,!(jD<=ID);){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(eD<16)sD>>>=jD,ID-=jD,aD.lens[aD.have++]=eD;else{if(16===eD){for(tD=jD+2;ID<tD;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(sD>>>=jD,ID-=jD,0===aD.have){DD.eu="invalid bit length repeat",aD.mode=Rc;break}MD=aD.lens[aD.have-1],SD=3+(3&sD),sD>>>=2,ID-=2}else if(17===eD){for(tD=jD+3;ID<tD;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}sD>>>=jD,ID-=jD,MD=0,SD=3+(7&sD),sD>>>=3,ID-=3}else{for(tD=jD+7;ID<tD;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}sD>>>=jD,ID-=jD,MD=0,SD=11+(127&sD),sD>>>=7,ID-=7}if(aD.have+SD>aD.nlen+aD.ndist){DD.eu="invalid bit length repeat",aD.mode=Rc;break}for(;SD--;)aD.lens[aD.have++]=MD}}if(aD.mode===Rc)break;if(0===aD.lens[256]){DD.eu="invalid code -- missing end-of-block",aD.mode=Rc;break}if(aD.lenbits=9,GD={bits:aD.lenbits},AD=Mc(1,aD.lens,0,aD.nlen,aD.lencode,0,aD.work,GD),aD.lenbits=GD.bits,AD){DD.eu="invalid literal/lengths set",aD.mode=Rc;break}if(aD.distbits=6,aD.distcode=aD.distdyn,GD={bits:aD.distbits},AD=Mc(2,aD.lens,aD.nlen,aD.ndist,aD.distcode,0,aD.work,GD),aD.distbits=GD.bits,AD){DD.eu="invalid distances set",aD.mode=Rc;break}if(aD.mode=20,ED===Nc)break DD;case 20:aD.mode=21;case 21:if(vD>=6&&nD>=258){DD.next_out=TD,DD.avail_out=nD,DD.next_in=kD,DD.avail_in=vD,aD.hold=sD,aD.bits=ID,jc(DD,yD),TD=DD.next_out,mD=DD.output,nD=DD.avail_out,kD=DD.next_in,cD=DD.input,vD=DD.avail_in,sD=aD.hold,ID=aD.bits,aD.mode===Jc&&(aD.back=-1);break}for(aD.back=0;PD=aD.lencode[sD&(1<<aD.lenbits)-1],jD=PD>>>24,VD=PD>>>16&255,eD=65535&PD,!(jD<=ID);){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(VD&&0===(240&VD)){for(bD=jD,WD=VD,wD=eD;PD=aD.lencode[wD+((sD&(1<<bD+WD)-1)>>bD)],jD=PD>>>24,VD=PD>>>16&255,eD=65535&PD,!(bD+jD<=ID);){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}sD>>>=bD,ID-=bD,aD.back+=bD}if(sD>>>=jD,ID-=jD,aD.back+=jD,aD.length=eD,0===VD){aD.mode=26;break}if(32&VD){aD.back=-1,aD.mode=Jc;break}if(64&VD){DD.eu="invalid literal/length code",aD.mode=Rc;break}aD.extra=15&VD,aD.mode=22;case 22:if(aD.extra){for(tD=aD.extra;ID<tD;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.length+=sD&(1<<aD.extra)-1,sD>>>=aD.extra,ID-=aD.extra,aD.back+=aD.extra}aD.was=aD.length,aD.mode=23;case 23:for(;PD=aD.distcode[sD&(1<<aD.distbits)-1],jD=PD>>>24,VD=PD>>>16&255,eD=65535&PD,!(jD<=ID);){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(0===(240&VD)){for(bD=jD,WD=VD,wD=eD;PD=aD.distcode[wD+((sD&(1<<bD+WD)-1)>>bD)],jD=PD>>>24,VD=PD>>>16&255,eD=65535&PD,!(bD+jD<=ID);){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}sD>>>=bD,ID-=bD,aD.back+=bD}if(sD>>>=jD,ID-=jD,aD.back+=jD,64&VD){DD.eu="invalid distance code",aD.mode=Rc;break}aD.offset=eD,aD.extra=15&VD,aD.mode=24;case 24:if(aD.extra){for(tD=aD.extra;ID<tD;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}aD.offset+=sD&(1<<aD.extra)-1,sD>>>=aD.extra,ID-=aD.extra,aD.back+=aD.extra}if(aD.offset>aD.dmax){DD.eu="invalid distance too far back",aD.mode=Rc;break}aD.mode=25;case 25:if(0===nD)break DD;if(SD=yD-nD,aD.offset>SD){if(SD=aD.offset-SD,SD>aD.whave&&aD.sane){DD.eu="invalid distance too far back",aD.mode=Rc;break}SD>aD.wnext?(SD-=aD.wnext,CD=aD.wsize-SD):CD=aD.wnext-SD,SD>aD.length&&(SD=aD.length),FD=aD.window}else FD=mD,CD=TD-aD.offset,SD=aD.length;SD>nD&&(SD=nD),nD-=SD,aD.length-=SD;do{mD[TD++]=FD[CD++]}while(--SD);0===aD.length&&(aD.mode=21);break;case 26:if(0===nD)break DD;mD[TD++]=aD.length,nD--,aD.mode=21;break;case 27:if(aD.wrap){for(;ID<32;){if(0===vD)break DD;vD--,sD|=cD[kD++]<<ID,ID+=8}if(yD-=nD,DD.total_out+=yD,aD.total+=yD,yD&&(DD.adler=aD.check=aD.flags?YE(aD.check,mD,yD,TD-yD):lE(aD.check,mD,yD,TD-yD)),yD=nD,(aD.flags?sD:Xc(sD))!==aD.check){DD.eu="incorrect data check",aD.mode=Rc;break}sD=0,ID=0}aD.mode=28;case 28:if(aD.wrap&&aD.flags){for(;ID<32;){if(0===vD)break DD;vD--,sD+=cD[kD++]<<ID,ID+=8}if(sD!==(4294967295&aD.total)){DD.eu="incorrect length check",aD.mode=Rc;break}sD=0,ID=0}aD.mode=29;case 29:AD=tc;break DD;case Rc:AD=Qc;break DD;case 31:return rc;default:return Hc}return DD.next_out=TD,DD.avail_out=nD,DD.next_in=kD,DD.avail_in=vD,aD.hold=sD,aD.bits=ID,(aD.wsize||yD!==DD.avail_out&&aD.mode<Rc&&(aD.mode<27||ED!==Ac))&&Uc(DD,DD.output,DD.next_out,yD-DD.avail_out),uD-=DD.avail_in,yD-=DD.avail_out,DD.total_in+=uD,DD.total_out+=yD,aD.total+=yD,aD.wrap&&yD&&(DD.adler=aD.check=aD.flags?YE(aD.check,mD,yD,DD.next_out-yD):lE(aD.check,mD,yD,DD.next_out-yD)),DD.data_type=aD.bits+(aD.last?64:0)+(aD.mode===Jc?128:0)+(20===aD.mode||15===aD.mode?256:0),(0===uD&&0===yD||ED===Ac)&&AD===Gc&&(AD=qc),AD},inflateEnd:DD=>{if(!DD||!DD.state)return Hc;let ED=DD.state;return ED.window&&(ED.window=null),DD.state=null,Gc},inflateGetHeader:(DD,ED)=>{if(!DD||!DD.state)return Hc;const aD=DD.state;return 0===(2&aD.wrap)?Hc:(aD.head=ED,ED.done=!1,Gc)},inflateSetDictionary:(DD,ED)=>{const aD=ED.length;let cD,mD,kD;return DD&&DD.state?(cD=DD.state,0!==cD.wrap&&11!==cD.mode?Hc:11===cD.mode&&(mD=1,mD=lE(mD,ED,aD,0),mD!==cD.check)?Qc:(kD=Uc(DD,ED,aD,aD),kD?(cD.mode=31,rc):(cD.havedict=1,Gc))):Hc},inflateInfo:"pako inflate (from Nodeca project)"};var gc=function(){this.text=0,this.time=0,this.xflags=0,this.os=0,this.extra=null,this.extra_len=0,this.name="",this.comment="",this.hcrc=0,this.done=!1};const Zc=Object.prototype.toString,{Z_NO_FLUSH:Oc,Z_FINISH:dc,Z_OK:Dm,Z_STREAM_END:Em,Z_NEED_DICT:am,Z_STREAM_ERROR:cm,Z_DATA_ERROR:mm,Z_MEM_ERROR:km}=pE;function Tm(DD){this.options=pa({Sy:65536,windowBits:15,to:""},DD||{});const ED=this.options;ED.raw&&ED.windowBits>=0&&ED.windowBits<16&&(ED.windowBits=-ED.windowBits,0===ED.windowBits&&(ED.windowBits=-15)),!(ED.windowBits>=0&&ED.windowBits<16)||DD&&DD.windowBits||(ED.windowBits+=32),ED.windowBits>15&&ED.windowBits<48&&0===(15&ED.windowBits)&&(ED.windowBits|=15),this.err=0,this.eu="",this.ended=!1,this.chunks=[],this.strm=new ac,this.strm.avail_out=0;let aD=pc.inflateInit2(this.strm,ED.windowBits);if(aD!==Dm)throw new Error(UE[aD]);if(this.header=new gc,pc.inflateGetHeader(this.strm,this.header),ED.dictionary&&("string"===typeof ED.dictionary?ED.dictionary=da(ED.dictionary):"[object ArrayBuffer]"===Zc.call(ED.dictionary)&&(ED.dictionary=new Uint8Array(ED.dictionary)),ED.raw&&(aD=pc.inflateSetDictionary(this.strm,ED.dictionary),aD!==Dm)))throw new Error(UE[aD])}function nm(DD,ED){const aD=new Tm(ED);if(aD.push(DD),aD.err)throw aD.eu||UE[aD.err];return aD.result}Tm.prototype.push=function(DD,ED){const aD=this.strm,cD=this.options.Sy,mD=this.options.dictionary;let kD,TD,vD;if(this.ended)return!1;for(TD=ED===~~ED?ED:!0===ED?dc:Oc,"[object ArrayBuffer]"===Zc.call(DD)?aD.input=new Uint8Array(DD):aD.input=DD,aD.next_in=0,aD.avail_in=aD.input.length;;){for(0===aD.avail_out&&(aD.output=new Uint8Array(cD),aD.next_out=0,aD.avail_out=cD),kD=pc.inflate(aD,TD),kD===am&&mD&&(kD=pc.inflateSetDictionary(aD,mD),kD===Dm?kD=pc.inflate(aD,TD):kD===mm&&(kD=am));aD.avail_in>0&&kD===Em&&aD.state.wrap>0&&0!==DD[aD.next_in];)pc.inflateReset(aD),kD=pc.inflate(aD,TD);switch(kD){case cm:case mm:case am:case km:return this.onEnd(kD),this.ended=!0,!1}if(vD=aD.avail_out,aD.next_out&&(0===aD.avail_out||kD===Em))if("string"===this.options.to){let DD=Ec(aD.output,aD.next_out),ED=aD.next_out-DD,mD=Dc(aD.output,DD);aD.next_out=ED,aD.avail_out=cD-ED,ED&&aD.output.set(aD.output.subarray(DD,DD+ED),0),this.onData(mD)}else this.onData(aD.output.length===aD.next_out?aD.output:aD.output.subarray(0,aD.next_out));if(kD!==Dm||0!==vD){if(kD===Em)return kD=pc.inflateEnd(this.strm),this.onEnd(kD),this.ended=!0,!0;if(0===aD.avail_in)break}}return!0},Tm.prototype.onData=function(DD){this.chunks.push(DD)},Tm.prototype.onEnd=function(DD){DD===Dm&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=ga(this.chunks)),this.chunks=[],this.err=DD,this.eu=this.strm.eu};var sm={Inflate:Tm,inflate:nm,inflateRaw:function(DD,ED){return(ED=ED||{}).raw=!0,nm(DD,ED)},ungzip:nm,constants:pE};const{Deflate:Im,deflate:um,deflateRaw:ym,gzip:Sm}=Fc,{Inflate:Cm,inflate:Fm,inflateRaw:jm,ungzip:Vm}=sm;var em={Deflate:Im,deflate:um,deflateRaw:ym,gzip:Sm,Inflate:Cm,inflate:Fm,inflateRaw:jm,ungzip:Vm,constants:pE};let bm,Wm,wm,Mm;const Am=12;var Pm,Nm;const Gm=[0,1,8,255,"length","undefined",63,6,"fromCodePoint",7,12,"push",91,8191,88,13,14,3,2,!1,16,106,4,!0,107,108,15,103,10,5,11,9];function tm(DD){return typeof im!==Gm[5]&&im?(new im).decode(new zm(DD)):typeof fm!==Gm[5]&&fm?fm.from(DD).toString("utf-8"):Ym(DD)}function Km(){}function Hm(){Hm=function(){}}var Qm,rm;Hm(Pm={},Nm=["BJ,g!5NgrW}{{5qSxp%V0?^q<s~F26S:","oK^r;zst}[KFl6tV&3(rg6VxP#","1:`=JaK9(P,]b4Sx!o~rsoR","e5lgGy]jeW","gJ3vMJ]:gMmr=kE%#<,D;2V81JPfh","<VX2nB;VR%#]Yl9bD8q;v]B8Ot&o!UHM9/)COzpx1W#EX|klyDLp1gKtmL","eMuV/J?NR%DN[HOG;s6q]ox[RLFvh",">+?fr5ChtWRc!+;U1sM])&(fz[","JGrDa;R","5<YqxN:NM(|S8l.Wbp~v^J:N5F1","=Ewp0J2%n%{jiYS/R>viS","}58!f+N,|`$@b4J,`4hu&z%m%LnQH3V@Y3{]MJjNEFu","B`]DfmXjbP","+Mz!ux*,b#3X]|0b2T}X/xhS#`pQlu1Up<$<emR","Gqai|80,v8uQ?ZH<@4Qistk%,M",\'gnSg8I2PTW?~icQ%64Y]0&ytWd&CI7jM_p6"!~sPmL?\',\'7.3]X@1G"#*E|S"%B.B/Ja8jVsJy54!k?>Ur^6d%{\',"s=/V^&R",",8kCo3L[d[YyVb>U)J0`&8_8R#.h{5}/m.vq)&?NjsnXM>|GAnAz;2N,4","r.:/S$|mFs5m1+3SL<EZWm}yf%~BmJ!k|nR`co+Q)jP]h","8nvXpoyE7P?=}NWGiKLZ`}XS4F>|$lRw@KM=[","N8+28;Q8LMc&kH3[DK|VR]4[HBW4rlWM","?D_ZJp+Q!MmBKurUn.3qr@uVW8c|Yv","oDWD;q_X3t5sh","FsN/mUgp7Pp",\'A4q">]4j:j}q;FWG=qc"Hzoy_*@\',"[8eVvE,$m`]xLF%GO8xVa;R","J:Lu}z4j/#Ivh","&=d!45bm~![ij}^wt`[;i9&E!jCWR+.=n=uZ(FNBf%(#j@#x",\'+p(LeJwthdg%ptuV;Mt!76ifgJdH`3dWlL<"YZ{[Gj\',"4<b&&zoo!j2!rF33#:[;5Uua/s|om4au#h","{FfXo|VNQj153bXl4d3i^6WNiJ(Tz3X[p=;z[","nDipKo:,f>.y2ZKl;:YXGxHmB%E=6c*","y*AV:6VgO(mvd7*U@D/;{ZDIod*KR","SF$m{~!@bFIo`YBf2plLT}}GfJk~l49G<`M;EJdP}`p2u|D%]K]/#","6r#qq5+h","z.JV$?M!*J$OQF)VKra=%mOy*WkQZ4HMJ+ImEGBVuH0I!4","{BmVq5N,FssSWb8xd`e;FU<qPH/]oSYW","opOClNNj/svp,Zb<z=mqwY1(#[;TFJ?Wc`fmIErgg.U]Z4","2H=C|8*j~BibaFm/=K^L?yL[2H",\'ZKLDI]X,R#HWluT/6U["NpZl;sO.r5lwkV$zkr9to#xEoj*\',"1E,p#Q^m;af~V333",\'I`A"Tpl([8uZFv/VKr<g~]+gH%JdF>HMZK;/Fo<mhB+r<|ebH"vz];;h\',"C5MXL9E@e.x]vUu:n8bD?yX,Uj?u6H/f)I*Zg5]X^.cZjF5GgTLZk`A:{","?4>2!FR!v[J","E:{X4q]VM(YT>|Y@C<n]@gng|`8","84:Cky)h0t;%lJZ=E3$<gs4,FW5=j}.:k8[q@xzm!Wg;GJx3>Pov/","8E/qBoKPgHvgL@jU<EQ=P9L,rMWg?Z^/0EZL;@R",\':>4"xC;h5#bg^NWU^D4{B]:aPWyA8Fe@\',\')4z""`q%k(uQ:<J:xK3/c@Q,5dW51+}uZR\',"74`vaaS7?BJ;CvwS",\'WBp"#G~,hdcg<CVx]K+L%\',";:AaNBFf9(}%N|r=l:UL~z:[c[Mt%{E=}JbpI]Jh","cxiZtZ:V0M6*HYU%[FBL#2LjY!H:.vx@$R",\'1MmiQ5@f~>`m(6;[#obg0r5%HJ2%O{KW":bDXE#x3`hj2JR:I`!uWs3x4\',"}ngae?8V_Tg%@+>uZ:GfGg5(/s`BpHax*_)/g]8j!jY",\'hq=Cu`BNML4jnb<:p=#iTB"(BB7Bxt@kH8v=B~R\',"#8jiu6!9(%cgFu,k1sg<#2Sa;*7!c{Lk5+|a$6CXyL","!CGpA~,8>BRg1ucfh`Rpu$R","%3pVAsW7yF(y]JFfqs?u%QBxZt%4zS`,B`2X92@c","{<r`R~1m^.2@NIuwQwcp*7BV*J@2h","HBFaoCM!eHQvS5*k=_sXU$bmXM:WBIv%:o@XSJQpDik2h","j>B/:Q(PgMR&0v","6wB2b6D@[LYy9H{_3Kv]u+aXRP`","cd,DE$v%8.:pXze@0R",\'qKq{jz=8FT[4Bk![I.O]v]9l#jr"T6mu8:Pq?&N$v\',"8sQ]/y>,|>4t_cj",\'+.gqUK5fN%9O:<:xDKKi!q)X$t^AqS,Skq2{L7[[rW0(%3A%C`Fa"&^lVHE\',\'JKAVxJY,UjI/)I{=w+5u]3P@m`cg3ZKk9IL"q7g,bFCQgH`/ks<ZM\',"{`fmJZ`Ks!)IZZmu@L$+r8T%K[!f;l3=*3Y=$nY:*Hv~IQkk_Gkv",\'+pIrSG8j~BYTnZ2[.pw"W7Q8_J(JP6WMIsIv*qelrMHZ.FUkeR\',"8HkmZF8h0HU=7ydlmn^D]3l@/.+O:|R__pWfr~2%TtRfj5%Gbo2X:m%yW8k","z.k=gk1m,MIymv","%+?u&z@c","%+bf%8}Pt.Ns*<Z[Z:c","o85rnBAjyPtrYlS,95:f%2GyGM","XPz!+qChE>rV[zR_1:=L>@!@gM/XP4Zkewa=m|rQJWp2;FB3k_X?Is<@vL3","#ohg)6Xh",\'r?CbG2"V\',\'OlY*O"+E\',"}v5pmT:E","|=[9p","lG{!]PrV",",sK=xwRV","AAzH%",",#yzlc<f","W?ZWWc_[","4+k&|JCtUQ","TVG_ADo7QG",\'0zDBnbJ"J{\',">#nE=1__CZ","iN<?#1wT","7jnR!d!OB9i&T|iN]Xk",\'"o,q%N>O/]8FT|D7V2o\',";QLDT/cC/u?@oXd$Rck","iNHfi.DU@p82T|3h:Qo",\'58tgx:ITl3W,@MVgp"NEP$r2#%\',"{C2Fr=K27J}(l/]gV82Fwie#Ff","@QLU0yoZehiiK:|gXdve)ycOfG",\'5FFD<iz9phY9(:g[k}lkty"|fG\',"=FFDY&Hc$!V2k>Eh+@{E}Re#Hf",\'@QLU_.*Y"h|yKynuk},k`injOh\',\'OFQ/lir"]S8yvTnuZMKqyR?"%f\',"Gr5/_29[",":2XKH`Q[","s/M+q","Y#f.","3#XK(lR[","E/:!","m#SN^{g[","q![J}$&g","kEht","P.7A","ME_Fo<.g","49+*iw<e","y?L9/4Fe",\'I+a"aihe\',"5?_dtv4A"]),Hm(xm=function(){var DD,ED,aD,cD=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}];Hm(DD=void 0,ED=[]);try{Hm(DD=Object,ED[Gm[11]]("".__proto__.constructor.name))}catch(zm){}DD:for(aD=Gm[0];aD<cD[Gm[4]];aD++)try{var mD;for(DD=cD[aD](),mD=Gm[0];mD<ED[Gm[4]];mD++)if(typeof DD[ED[mD]]===Gm[5])continue DD;return DD}catch(zm){}return DD||this}()||{},im=xm.TextDecoder,zm=xm.Uint8Array,fm=xm.du,lm=xm.String||String,hm=xm.Array||Array,Ym=function(){var DD,ED,aD=new hm(128);return Hm(DD=lm[Gm[8]]||lm.fromCharCode,ED=[]),function(cD){var mD,kD,TD,vD;for(Hm(kD=void 0,TD=cD[Gm[4]],ED[Gm[4]]=Gm[0]),vD=Gm[0];vD<TD;)Hm(kD=cD[vD++],kD<=127?mD=kD:kD<=223?mD=(31&kD)<<Gm[7]|cD[vD++]&Gm[6]:kD<=239?mD=(kD&Gm[26])<<Gm[10]|(cD[vD++]&Gm[6])<<Gm[7]|cD[vD++]&Gm[6]:lm[Gm[8]]?mD=(kD&Gm[9])<<18|(cD[vD++]&Gm[6])<<Gm[10]|(cD[vD++]&Gm[6])<<Gm[7]|cD[vD++]&Gm[6]:(mD=Gm[6],vD+=Gm[17]),ED[Gm[11]](aD[mD]||(aD[mD]=DD(mD))));return ED.join("")}}()),function(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=function(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'Rhc4v{DX!Li*PjH>bW%[M#O:lS<u/Vf="?Ex@3kUG,w_1noN5Czpma`]T8tJFYsB(.dAKQI+Zrqg2;&~y7|6}$9)^0e\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}(Nm[DD]):Pm[DD]}(77)in Km&&function(){var DD=function(DD){var ED,aD,cD,mD,kD=DD.length;for(Hm(ED=[],aD=Gm[0]),cD=Gm[0];cD<kD;cD++)ED.push(cD!==Gm[0]&&DD[cD]>DD[cD-Gm[1]]?ED[cD-Gm[1]]+Gm[1]:Gm[1]);for(mD=kD-Gm[1];mD>=Gm[0];mD--)mD!==kD-Gm[1]&&DD[mD]>DD[mD+Gm[1]]&&(ED[mD]=Math.max(ED[mD],ED[mD+Gm[1]]+Gm[1])),aD+=ED[mD];return aD};console.log(DD)}(),(()=>{function DD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=function(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'nVEZmrcesb&<qzg=CU+(H,K`6IpoMR/|*[aYf%DQ@{4F8GiB1hSw7vJtLOxN:A>XWkyjlT9u!}?3P"_^20.5)$;~]#d\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}(Nm[DD]):Pm[DD]}DD(78)+"h"in Km&&function(){var DD=function(DD){var ED,aD,cD,mD,kD,TD,vD=Gm[0];for(Hm(ED={},aD=Gm[0],cD=Gm[0],mD=Gm[0],kD=DD.length),TD=Gm[0];TD<kD;TD++){var nD;for(Hm(ED={},aD=Gm[0],cD=Gm[1]),nD=TD+Gm[1];nD<kD;nD++)DD[TD].x!==DD[nD].x||DD[TD].y!==DD[nD].y?(ED[mD=DD[TD].y===DD[nD].y?Number.MAX_SAFE_INTEGER:(DD[TD].x-DD[nD].x)/(DD[TD].y-DD[nD].y)]||(ED[mD]=Gm[0]),Hm(ED[mD]++,aD=Math.max(aD,ED[mD]))):cD++;Hm(aD+=cD,vD=Math.max(vD,aD))}return vD};console.log(DD)}();const ED=Gm[20],aD=DD(79)+DD(80)+DD(81),cD=[Gm[0],Gm[1],Gm[18],Gm[17]].map((ED=>{let cD=Gm[0];for(let mD=Gm[17];mD>=Gm[0];mD--){function kD(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'>DVeMHWXdknYaLlABZjoEgOsTrUpQ%c~_?+vNiFxR9qt:{bwGSPmK=,|f&$C7hI]J26*z/<5y!#.)(3^u}1[4;0@8"`\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}function TD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=kD(Nm[DD]):Pm[DD]}function vD(){console.log((function(DD){var ED,aD,cD,mD,kD,TD,vD,nD,sD,ID,uD=DD.length;if(uD<Gm[18])return Gm[0];if(Hm(ED=Math.max(...DD),aD=Math.min(...DD)),ED===aD)return Gm[0];for(Hm(cD=Array(uD-Gm[1]).fill(Number.MAX_SAFE_INTEGER),mD=Array(uD-Gm[1]).fill(Number.MIN_SAFE_INTEGER),kD=Math.ceil((ED-aD)/(uD-Gm[1])),TD=Gm[0]),vD=Gm[0];vD<uD;vD++)DD[vD]!==aD&&DD[vD]!==ED&&Hm(TD=Math.floor((DD[vD]-aD)/kD),cD[TD]=Math.min(cD[TD],DD[vD]),mD[TD]=Math.max(mD[TD],DD[vD]));for(Hm(nD=Number.MIN_SAFE_INTEGER,sD=aD),ID=Gm[0];ID<uD-Gm[1];ID++)cD[ID]===Number.MAX_SAFE_INTEGER&&mD[ID]===Number.MIN_SAFE_INTEGER||Hm(nD=Math.max(nD,cD[ID]-sD),sD=mD[ID]);return nD=Math.max(nD,ED-sD)}))}DD(82)in Km&&vD(),cD=cD<<Gm[2]|aD[TD(83)+TD(84)](ED*Gm[22]+mD)}return cD>>>Gm[0]})),mD=(DD,ED)=>(function(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=function(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'1fOEipDUgHTIPCdn9F/@*~3=q?elt;`VMSBcANu&#)Y({>5Gxo]%R<Jsv4"mrw8y,ZQ}XL6bWz:a^+[2jh$Kk.|0_7!\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}(Nm[DD]):Pm[DD]}(85)+"I"in Km&&function(){var DD,ED=function(ED,aD,cD){var mD={};return cD.length!==ED.length+aD.length?Gm[19]:DD(ED,aD,cD,Gm[0],Gm[0],Gm[0],mD)};Hm(DD=function(ED,aD,cD,mD,kD,TD,vD){var nD=Gm[19];return TD>=cD.length?Gm[23]:void 0!==vD[""+mD+kD+TD]?vD[""+mD+kD+TD]:(cD[TD]===ED[mD]&&cD[TD]===aD[kD]?nD=DD(ED,aD,cD,mD+Gm[1],kD,TD+Gm[1],vD)||DD(ED,aD,cD,mD,kD+Gm[1],TD+Gm[1],vD):cD[TD]===ED[mD]?nD=DD(ED,aD,cD,mD+Gm[1],kD,TD+Gm[1],vD):cD[TD]===aD[kD]&&(nD=DD(ED,aD,cD,mD,kD+Gm[1],TD+Gm[1],vD)),vD[""+mD+kD+TD]=nD,nD)},console.log(ED))}(),DD<<ED|DD>>>32-ED),kD=(DD,ED,aD,cD,kD)=>{Hm(DD[ED]+=DD[aD],DD[kD]=mD(DD[kD]^DD[ED],Gm[20]),DD[cD]+=DD[kD],DD[aD]=mD(DD[aD]^DD[cD],Gm[10]),DD[ED]+=DD[aD],DD[kD]=mD(DD[kD]^DD[ED],Gm[2]),DD[cD]+=DD[kD],DD[aD]=mD(DD[aD]^DD[cD],Gm[9]))};Mm=(DD,aD,mD,TD)=>{function vD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=function(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'$5[~!y?(+}.81DG#*U3dSfQmbxg&_qYWKP=;C:Ra]Fzi0"9|Aw>@sT/`,)VIrOB<7nEXt%Z2LvlJHN^o4{kMuc6hpje\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}(Nm[DD]):Pm[DD]}vD(86)+"3"in Km&&function(){var DD,ED,aD;function cD(DD){var ED,aD,cD,mD,kD,TD,vD,nD=\'HoTkXaCGqf]{V|u8%h[ZP*v"OQEDi5_Rg=#7wMIb$6~NnxcYF,B2S?mps4>3AJ!9L&Wt.y@0/KjUed1):r}^(z;+`l<\';for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var sD=nD.indexOf(ED[vD]);if(sD!==-Gm[1])if(TD<Gm[0])TD=sD;else{Hm(TD+=sD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}function mD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=cD(Nm[DD]):Pm[DD]}Hm(DD=vD(87)+mD(Gm[14])+mD(89)+mD(90)+mD(Gm[12]),ED=mD(92)+mD(93)+mD(94)+mD(95)+"?",aD=mD(96)+mD(97)+mD(98)+mD(99)+mD(100)+mD(101)+mD(102)+")",DD.match(ED+aD))}();const nD=new DataView(aD[vD(Gm[27])],aD[vD(104)+vD(105)],Am),sD=new Uint32Array(ED);Hm(sD[vD(Gm[21])](cD),sD[vD(Gm[21])](DD,Gm[22]),sD[Gm[15]]=nD[vD(Gm[24])+vD(Gm[25])](Gm[0],Gm[23]),sD[Gm[16]]=nD[vD(Gm[24])+vD(Gm[25])](Gm[22],Gm[23]),sD[Gm[26]]=nD[vD(Gm[24])+vD(Gm[25])](Gm[2],Gm[23]));const ID=new Uint32Array(ED),uD=new Uint8Array(ID[vD(Gm[27])]);for(let yD=Gm[0],SD=mD;yD<TD[vD(109)];yD+=ED*Gm[22],SD++){function CD(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'CGgu8ly#XAtNa;LEdW?j_h%M,|.36Rk+BZOs"rfYU*vmb]xP&~4!KQ2Vn10/:D9T7qw>IH`icJ$e}FoS=<{z(5^)[@p\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}function FD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=CD(Nm[DD]):Pm[DD]}function jD(){console.log((function(DD){var ED,aD,cD,mD,kD,TD,vD,nD,sD,ID,uD=DD.length;if(uD<Gm[18])return Gm[0];if(Hm(ED=Math.max(...DD),aD=Math.min(...DD)),ED===aD)return Gm[0];for(Hm(cD=Array(uD-Gm[1]).fill(Number.MAX_SAFE_INTEGER),mD=Array(uD-Gm[1]).fill(Number.MIN_SAFE_INTEGER),kD=Math.ceil((ED-aD)/(uD-Gm[1])),TD=Gm[0]),vD=Gm[0];vD<uD;vD++)DD[vD]!==aD&&DD[vD]!==ED&&Hm(TD=Math.floor((DD[vD]-aD)/kD),cD[TD]=Math.min(cD[TD],DD[vD]),mD[TD]=Math.max(mD[TD],DD[vD]));for(Hm(nD=Number.MIN_SAFE_INTEGER,sD=aD),ID=Gm[0];ID<uD-Gm[1];ID++)cD[ID]===Number.MAX_SAFE_INTEGER&&mD[ID]===Number.MIN_SAFE_INTEGER||Hm(nD=Math.max(nD,cD[ID]-sD),sD=mD[ID]);return nD=Math.max(nD,ED-sD)}))}FD(110)+"n"in Km&&jD(),Hm(sD[Gm[10]]=SD,ID[FD(111)](sD));for(let eD=Gm[0];eD<Gm[28];eD++)Hm(kD(ID,Gm[0],Gm[22],Gm[2],Gm[10]),kD(ID,Gm[1],Gm[29],Gm[31],Gm[15]),kD(ID,Gm[18],Gm[7],Gm[28],Gm[16]),kD(ID,Gm[17],Gm[9],Gm[30],Gm[26]),kD(ID,Gm[0],Gm[29],Gm[28],Gm[26]),kD(ID,Gm[1],Gm[7],Gm[30],Gm[10]),kD(ID,Gm[18],Gm[9],Gm[2],Gm[15]),kD(ID,Gm[17],Gm[22],Gm[31],Gm[16]));for(let bD=Gm[0];bD<ED;bD++)ID[bD]+=sD[bD];const VD=Math[FD(112)](ED*Gm[22],TD[FD(113)]-yD);for(let WD=Gm[0];WD<VD;WD++){function wD(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'De=5|:9[rVbugXf@6]mi(AayL}BC3Z`#p0T1$U)E2FPRQ{._!jvok>H4tlzSI+"qcnhxKJ/~NO*G7&,8Wd;wYMs%?<^\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}function MD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=wD(Nm[DD]):Pm[DD]}function AD(){function DD(DD){return typeof Pm[DD]===Gm[5]?Pm[DD]=function(DD){var ED,aD,cD,mD,kD,TD,vD;for(Hm(ED=""+(DD||""),aD=ED.length,cD=[],mD=Gm[0],kD=Gm[0],TD=-Gm[1]),vD=Gm[0];vD<aD;vD++){var nD=\'SeABOLX.4_RP:y&w/n{lc$oQ`#2p1>~C7T+%63JDN0*Iz?8hs=id!@tYKEv|xjMbFUmuk[(,]^9")5<};agHVZqGrWf\'.indexOf(ED[vD]);if(nD!==-Gm[1])if(TD<Gm[0])TD=nD;else{Hm(TD+=nD*Gm[12],mD|=TD<<kD,kD+=(TD&Gm[13])>Gm[14]?Gm[15]:Gm[16]);do{Hm(cD.push(mD&Gm[3]),mD>>=Gm[2],kD-=Gm[2])}while(kD>Gm[9]);TD=-Gm[1]}}return TD>-Gm[1]&&cD.push((mD|TD<<kD)&Gm[3]),tm(cD)}(Nm[DD]):Pm[DD]}function ED(DD){if(!DD)return-Gm[1];const aD=ED(DD.left),cD=ED(DD.right),mD=Math.abs(aD-cD);if(aD===1/0||cD===1/0||mD>Gm[1])return 1/0;return Math.max(aD,cD)+Gm[1]}window[MD(115)+DD(116)+DD(117)+"_"]={buildCharacterMap:function(DD){const ED={};for(let aD of DD.replace(/[^w]/g,"").toLowerCase())ED[aD]=ED[aD]+Gm[1]||Gm[1];return ED},isAnagrams:function(DD,ED){const aD=buildCharMap(DD),cD=buildCharMap(ED);for(let mD in aD)if(aD[mD]!==cD[mD])return Gm[19];return Object.keys(aD).length!==Object.keys(cD).length?Gm[19]:Gm[23]},isBalanced:function(DD){return ED(DD)!==1/0},getHeightBalanced:ED}}MD(114)+"4"in Km&&AD(),TD[yD+WD]^=uD[WD]}}}})();const qm=["b",0,1,"h","c","a",9,"g",5,6,4,8,255,"length","d","e",66,"undefined",void 0,17,3,151,63,"fromCodePoint",7,12,"push",125,2,225,64,91,153,8191,88,13,14,null,76,175,97,1023,112,65536,10,55296,56320,90,127,128,31,15,18,119,200,166,65,55,"f",192,219,140,176,46,52,141,224,248,129,240,!1,170,41,138,48,161,169,198,"i",81,29,16,116,93,19,209,11,98,!0,154,95,172,144,195,218,132,85,106,104,21,54,234,"_"];function Bm(...DD){return DD[qm[13]]=qm[2],typeof im!==qm[17]&&im?(new im).decode(new zm(DD[qm[1]])):typeof fm!==qm[17]&&fm?fm.from(DD[qm[1]]).toString("utf-8"):Ym(DD[qm[1]])}function Jm(){}function Rm(){Rm=function(){}}let Xm;var om,Lm,xm,im,zm,fm,lm,hm,Ym;Rm(Qm={},rm=["gb0@%Rm!+Ip}}lD/$k(2+82wg","Gk(4G>ha","5Fb+ICe=~Z|])f+3&va","<b3y?iLj","FXO^w|$j","g}%`{+K=jpO4=A","rcoLN=z?Mt%%62.5/I?iv0V[$Z+b#zgTsc0G",\'*RPL5!$!$Cg_M!Luk~,"ixPzXN]PLdm[V`@iF=7&D/CqOzg5GAe\',"+kDXBhjUek&>p^!l[$MVJmLj","pp65>_ey(u^nF~Cw5j",\'Do>%^dng/uo:evUTqS}KM=/+`Yl_si0[3k:A_"lVg>;^m2Gv[h^@Z#@j\',";]NVDk;3FZ`)F8TTyP`Lmm:u0`:tPE`&tbBm:=qwdI",\'e:bq897+r/fgWp5SXIqVL^C4GrXe]envXR@q?"s[g\',\'74b"uT;o(kWbkhb7BiRm,=OVTYDR1eaEAXK4x~)F6NqD0vxE\',"A`A>]B*w{/$D0TP/Nowqs0]&KDUHj",\'L`:+sk1o]r2BkxOqe:Iww!BrNpZjpv{3TR_`.3;o"P\',"eb2gm2Sm;Ci,H0kqaARmj2o&uF",\'&gZR0^[boNo"C%BxCI)q"=lu"PZ)9%lV{R;X"x:VH:xLlvW3`}1g24<\',"/IVDd+RUHNJ%pP%&`c8g/",\'8g>"""cUA\',"|C0X#i<",\'"3tg&b%[$~?V!)GTME]gJB#jkPFy7r"vz$iI2CxaIP*C3EP\',"%$I|]o|?#k~J7%.Nm`qVq!!O+YGeRPI","1R595ibkNFw3~PJwpg>qxyaw~Mt_;T;xvSjg4=wN%p","GXlXlk[(CN:g(P,[{h&`F?`w<Nibn(v[>i8%V!Awe","2MMVt+ij","SS)5{+<","+`Qw]),x4Z%=/~plkC8I","^IzQ[y=[(`r+z0I",";q8Io]]4~MV2y)HlPp>I&y(b7/^",\'@CGln#[k9r7P=z$v://V8`mUtp52.pJ5tIL"x~$kV~[+FeGf6haVl\',"7/F4w6U!$~nA}~QSq//@JCD+3uT5he","oEEL.4d?XFMeh~;x+i&Iro/a","c}:Lx~CwZBGeX!@uE4K^WCHY(k]]`E#&:Za",\'N&j|X(AxHk!J`f)z=E"@xnDx,rnNGlCwqE"v;0O({/8PjHZt\',\'>Sp"ehxzekJn5lgzSj\',"eS8AlO4rH:?.JT[fP%+Laxv+yP]n2ed&pR0XP=CNv/=X|=bw",\'_C^V((goBm[:7U~Sgi>g1^qF@M^=D6q7I%,"r3cuM/?Bz0jx\',\'[&)5Z_/+rt,tC%Ul9hH`w+7+"m4@[h]qebig;k*a\',"6hgQy4ZRLUX>pP`(:vGg",\'ic"4pTkj\',"<4LI3%1&}YG}Hh{S*F}^?TOSYF3hKhn8vB)IQ`OVOu~@~0tlDj",\'`iC5<??+cPW^8PlSzpb""0"+(F):&0}wqB="^%Qu}I~X>PQx}}z%+8&F_Gk\',"risgsQELPbuR/p{7n)j",\'KVT5QOhN5:)NiPx5f`>`S|7YZbnB"eAf;CYIr2M[}IrAyTW3]<\',"eJ*4PTcLBZql^EEETRD2P^tj",\'l&_">3EUN`V_kz%8HvQgm2VV3B7=EU}TX$Qwz\',\'.gNR+E*+"C*q$aj7:&$XnT<\',"qE(26_*&0FaH+~EENEVLpk^aQNLaDK",\'`ho"G";oauBLFe0[xFKDAmFzcCH2,PQzpXf`o]Oj\',"g4^R5+|F}UA2ipIu6tiIem_=vC#p,#)Ek}0G",\'M}l2E&EUNF~JHid&GSW4h%}gabP}IKXS;~WKI_NYeIy.S^"83eB4hW5(G/q\',"X$1I8OiR@C&LuP>V&Z)%N",\'nc)>U^:mJB3_Jref9CT%M?EL(FX"a#WqV&o+.hju4CEe{B6tEIf|B8kS;Z8_j\',"h`Rm!dQ#0I(h[HAEx$o5RoWnrPuyyeT5Q}TI","og?L,+%!s/dbPE?q+ekg(%MmsY89<","+cKL2#`?oGgZFl1HpXa",\',imqu#sS1Uve"~|&9hF>U>yj\',\'!I3y"h&YHB%5ZBCwTZ1`dxCrc]Xe9BCVUA<|)>6!IP`:7Uml3ka\',"`&$V&`DNbN|GlTLTxe!9Rd(bqC,R7%DTVj",\'rZF4v&;FbFel4fultk/5wOZkabQ3yPVSj(rXl|)NvPBP%H"uG%+5@0<\',\'Qe.GA48j&ts.Gi:[woR@"0V(g\',"74MX9k|o3BctEh6(b972m2Xa",\'LV;RF4f!JI(_}pnl[EYgBozouIh"kf0&C/m>wOwwKr"B%H?HKFyK\',\'1hkg"0@_<B@@N^mqPB9G&bUfbb&\',"jX.m/^JrxI5Zpvu/^ZI|D#&oK",\'m3w>N|Go*t5P5a[8INO4|"$k6Mptpad&iM{R=mlm<IMRze\',"TeAVG#<?EUx56xA$","EkIyzi+rNpqrg6,3.qJRP>9U+YNdHi<S05Oiz+Gz3uJf3UW,$}!ql&)}g","eV0VQ9dF>Y;.7E?[Fox@t0|+PpxlVH13;8cDscNonkj|d#KufZj",\'W9yXs"!u!JKEW0_l\',"bS`>~mcUmu,_wE<$pb(4O^z+RFDEE2s(m/8+>o#ReYv=pPaxy<","Yq)LT!BNGZnGSTUlXgrX@x}nukw+x~P","rZi9F^hrDtIU*~_l|)(@fk<znBnxDE%l#fQw0k&zy/i@:Bh8&F<I","We/Vu#E!(F",\'3&D2*}K=hN`)lP)uuN^Xd=Bo6C%"7PHl(`)qc}kj;t6bH~_8^IW^pi^&!J%\',"q3Z`bBnoJI}9Fi@l",\'3$:>PCpU?UZ)wP{7HBy^"xUmzZcDd=d&}90KA>LuNBLZ#A\',"[S:5W0RLzUHy2pq(QEP>4h:m5:pEUhVVIk8+Lx<ry~^=j","HI_+t++oSU","ck?IRr?4~Zv32iLfrCa","Hvb9:^znXJ^J!T(fZCy^V64+g",\'7ga2F"?z/k+536(NO819g?Tr|mIEFpe$:V[lS~H+5FV2KK\',"|gi9?|DojkB",")tGI;`u(Bt!JMPZtEh>%t","|}@vTOV[N`S_Wx#&O<","cifwW|q+I>.)(~=E!iDX/^Jo[rDUQA8N&h}Kn+%ufZ9jo6W&!ieVEE<",\'V3f`EE6Sr~u>1!M8bCV4G>/aEY"@8r{Vy]rG68/a$P\',"sCAV1!zwcmL/()DT^k;Rz+,rg","sP!9g=,Y}`zDEAj5=IlVC@3zHN6@l^u[","PBK4JhEkEuq5D#jzW9E>ZW<",";hWih)nr*M7(6zXtvB]%a4Ljl/U}]0LTrCg5%%No}U",\'0/Y%O"g?oNE_EAxNYCr@2hVblZ2@!d+l//a\',":o.G0|a)dF*e}lbVSBA@Rd&xJbL!afS[xFe",":i*LN={k6G*=>e|8","q/VD$(&rBCJGg#$v13m41|Ryg","bIQ`@xj(e",\'e%&giCpu8Uz"jWDfxSR@fOLj\',"3kwq0~cj","FX/D==Vu$tMlZhR[Fpx4V",\'s/FV2B$bTrKZ"pKfF48AE6JNhm7(Tf}zuRh%am&zZkYoz0XS\',"5&c4CWrrlPg}mfvqr~sABhMmuI(h3fV(SXRXRoeUy]%",\'KF"^x]&FiUNCVhvV>tw+L#Gw^p@V5^gN!i5w*y0OeIkPgK\',"1qkR>bUu_Nc=L0h8mi@iG>Bz#`?kIhR[pvRG+yro~/_%<lI",\'+R&l&!!LUJl="B1,]Sz|6mHo(u!PTU_&s~z9_>9UDP\',"C/i9K#tVjb##kHiTx`UL","+IS%;k*Nhk&P0v>&H$hg@0!UOU|od%98g4VD&9;3e","0Z}>J4xrZIRJP#r7og&%|=6Ur/PrsvW3V/&`jx;o&Z%t|%RlKv~XQ!IUK","BS9`N^Yr7P","Q}/5f!A)A","9cQy@^awL/kMF0axdZ^2ro13%`@xYlOlrIzw;kc(#`KEA8rxv}t2W^ooWkR",\'r/)+}mxN(`#V`f[f"Z8w/|"3gD_)+A8z^R;GYW7NXJC)<\',\'q}!A}3{t6PspQh~SBC"iyh*F<pl\',"uR2ILm_U*]5_9A&f4~p|{0p#Ku4X]0*uMj","S&M2*}fy6~.G&i1q","Tk(VJmw4hFV>SP>V=cw9/+Gx2tWF|=KuSVn%onaNZ`uU5vewxF}VQiLLIP",\'qSlX=#0=}`Fy}l"vY3?"9="4XN/rh~s(ziGg4x?&$GU>~TjtO<\',"H&E>7)2rtBZoMv6Spkc5P#UuCN?XP6O[&$^XHx,GZN;xSdh3uj","u4*Dl&Mj","C:uGEbhu","[C=HLE1A","z6&(^A/H",";#CdqlMH","J{(86Bh","g8:IcdWH","8y>r253H","jDC9,AaH","jDj(8","Yj[TV$*o^I_6?,@kcjt#,~D",\'l~+B"Y849F&/s5G7b(}Op8;xULC^Jht\',\'s?"tj8xH]K7~ryJR,?EIy^A\',"C~uvPbT|Eg&i2!tO^H>DrTX$6Uj3R(A","%S>n,5u_#LENn;/OYx>znP<_5%L","`z.5^on","9WU;cqLD","2xpt",":Z^W<D(A:c%c$==",\'H2owmsgM&"gil^M\',\'6T"H2yq;Nlcd7=\',">Z95*7!l=24k`b2JoIFqzjfGsO",\'otjk1S%tTU$^,xql`l6="~?jcO\',")NLFBDyJvc=)V5e;(&DS57`J~l",\'bs$QS"4F\',"J(.nFZo&+aX:xbZq","%+/M{r?yJ)v!@X6c","d}UD:.%pp(3Q|2q",\'yS#"H5HA!tOCXqOr*x<*O&"Zs\',"$z}!(e%dbHLQeqIks9<cj/Az?","%RC7D[w{i9)%0bM,$z<cnye:X","$jN7]JgX=/_fQ}z7PRrck43:y2dM~A{^.~tpR","zJ*ZT&,FR+qe3e#|s._U#&bpt<jC8gl`4D!ZA","Rz<c0`3:RLuboxJjaC(nFCi%4H$MXqn+{~tpG","J(s(}OwddP=B7bc+x)GcFCLdZ+xMXq79@~GcR",";]GcdrjF8(b5LJay>}6W3VjB{?Sw,q793~>","X6{v]t:F",".ZxV]yKF","@OYH6|%.","d6qfv`gF","U,zD?Jta","1F}f[U!I","4.Y*YayI","p{NbEcPd","83z[yy~}vV`","LtaUD$}O",\'Y"zWu&bA\',"foq?~hn$","vEx:yh4$","3oLV","oo&tgh=$","hOb8Z","Qo%3.8&","QoGSM,7$","Ho.V","<Ski)Y!T","|.a0jt*,","Tj(*k+jR","_k^_MQ=!_u","/Mx4v}S,","F7JA","qkOA*","}#VA","JMg_6yx","T>J`~O=r","Clh5!)Ey","<qs+sUKy",\'GPH#8}"S\',"@.l9sfS,"]),Rm(xm=function(...DD){Rm(DD[qm[13]]=qm[1],DD[qm[4]]=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],DD[qm[14]]=qm[18],DD[qm[15]]=[]);try{Rm(DD[qm[14]]=Object,DD[qm[15]][qm[26]]("".__proto__.constructor.name))}catch(rm){}DD:for(DD[qm[16]]=qm[1];DD[qm[16]]<DD[qm[4]][qm[13]];DD[qm[16]]++)try{for(DD[qm[14]]=DD[qm[4]][DD[qm[16]]](),DD[qm[7]]=qm[1];DD[qm[7]]<DD[qm[15]][qm[13]];DD[qm[7]]++)if(typeof DD[qm[14]][DD[qm[15]][DD[qm[7]]]]===qm[17])continue DD;return DD[qm[14]]}catch(rm){}return DD[qm[14]]||this}()||{},im=xm.TextDecoder,zm=xm.Uint8Array,fm=xm.du,lm=xm.String||String,hm=xm.Array||Array,Ym=function(...DD){return Rm(DD[qm[13]]=qm[1],DD[-qm[27]]=new hm(qm[49]),DD[qm[2]]=lm[qm[23]]||lm.fromCharCode,DD[-qm[19]]=[]),function(...ED){for(Rm(ED[qm[13]]=qm[2],ED[qm[2]]=qm[18],ED[qm[21]]=qm[18],ED[qm[20]]=ED[qm[1]][qm[13]],DD[-qm[19]][qm[13]]=qm[1]),ED[qm[14]]=qm[1];ED[qm[14]]<ED[qm[20]];)Rm(ED[qm[21]]=ED[qm[1]][ED[qm[14]]++],ED[qm[21]]<=qm[48]?ED[qm[2]]=ED[qm[21]]:ED[qm[21]]<=223?ED[qm[2]]=(ED[qm[21]]&qm[50])<<qm[9]|ED[qm[1]][ED[qm[14]]++]&qm[22]:ED[qm[21]]<=239?ED[qm[2]]=(ED[qm[21]]&qm[51])<<qm[25]|(ED[qm[1]][ED[qm[14]]++]&qm[22])<<qm[9]|ED[qm[1]][ED[qm[14]]++]&qm[22]:lm[qm[23]]?ED[qm[2]]=(ED[qm[21]]&qm[24])<<qm[52]|(ED[qm[1]][ED[qm[14]]++]&qm[22])<<qm[25]|(ED[qm[1]][ED[qm[14]]++]&qm[22])<<qm[9]|ED[qm[1]][ED[qm[14]]++]&qm[22]:(ED[qm[2]]=qm[22],ED[qm[14]]+=qm[20]),DD[-qm[19]][qm[26]](DD[-qm[27]][ED[qm[2]]]||(DD[-qm[27]][ED[qm[2]]]=DD[qm[2]](ED[qm[2]]))));return DD[-qm[19]].join("")}}()),function(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'<jaeAKgLGIDMFUPpHtNu/:,SzfvlqVw5XQ3(xET8&[7$*co!h%^R+m`>]kr~B6CbYZJ.}=)i294y"@|_n#d0WO?s1{;\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[0]].length,DD[qm[10]]=[],DD[qm[8]]=qm[1],DD[qm[9]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[qm[6]]=DD[qm[5]].indexOf(DD[qm[0]][DD[qm[3]]]),DD[qm[6]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[6]];else{Rm(DD[qm[7]]+=DD[qm[6]]*qm[31],DD[qm[8]]|=DD[qm[7]]<<DD[qm[9]],DD[qm[9]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[10]].push((DD[qm[8]]|DD[qm[7]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[10]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}(118)+"K"in Jm&&function(...DD){DD[qm[13]]=qm[1]}(),(()=>{function DD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'nTAI=LRGOWXNtMZp1l#;"@.64,bqaVmKBoJju7*z~$%e]Q[<35F}d02HPv>&(hcU9C/EDgwSki8rYfs)^xy+|?`!:{_\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[38]]=DD[qm[0]].length,DD[qm[10]]=[],DD[qm[8]]=qm[1],DD[qm[39]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[38]];DD[qm[3]]++)if(DD[qm[6]]=DD[qm[5]].indexOf(DD[qm[0]][DD[qm[3]]]),DD[qm[6]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[6]];else{Rm(DD[qm[7]]+=DD[qm[6]]*qm[31],DD[qm[8]]|=DD[qm[7]]<<DD[qm[39]],DD[qm[39]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[39]]-=qm[11])}while(DD[qm[39]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[10]].push((DD[qm[8]]|DD[qm[7]]<<DD[qm[39]])&qm[12]),Bm(DD[qm[10]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}[][qm[13]]=qm[1],DD(120)+"s"in Jm&&function(...ED){function aD(DD){var ED,aD,cD,mD,kD,TD,vD,nD=\'7cDJ>R|Zt8nH&yIxNjQ^VB1X$2#:L_U;i{%[3F=wW6A.zd)?~Ca<Mh*gf}P@o9ks0(EG4l]rqKbpSTOvY+/,!u`e5"m\';for(Rm(ED=""+(DD||""),aD=ED.length,cD=[],mD=qm[1],kD=qm[1],TD=-qm[2]),vD=qm[1];vD<aD;vD++){var sD=nD.indexOf(ED[vD]);if(sD!==-qm[2])if(TD<qm[1])TD=sD;else{Rm(TD+=sD*qm[31],mD|=TD<<kD,kD+=(TD&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(cD.push(mD&qm[12]),mD>>=qm[11],kD-=qm[11])}while(kD>qm[24]);TD=-qm[2]}}return TD>-qm[2]&&cD.push((mD|TD<<kD)&qm[12]),Bm(cD)}function cD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=aD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}ED[qm[13]]=qm[1],function(...ED){function aD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=[],DD[qm[28]]=qm[1],DD[qm[40]]=DD[qm[1]].length,DD[qm[10]]=qm[18],DD[qm[8]]=qm[18]);DD[qm[28]]<DD[qm[40]];)Rm(DD[qm[10]]=DD[qm[1]].charCodeAt(DD[qm[28]]++),DD[qm[10]]>=qm[45]&&DD[qm[10]]<=56319&&DD[qm[28]]<DD[qm[40]]?(DD[qm[8]]=DD[qm[1]].charCodeAt(DD[qm[28]]++),(64512&DD[qm[8]])==qm[46]?DD[qm[5]].push(((DD[qm[10]]&qm[41])<<qm[44])+(DD[qm[8]]&qm[41])+qm[43]):(DD[qm[5]].push(DD[qm[10]]),DD[qm[28]]--)):DD[qm[5]].push(DD[qm[10]]));return DD[qm[5]]}function cD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[42]]=DD[qm[1]].length,DD[qm[0]]=-qm[2],DD[qm[4]]=qm[18],DD[qm[14]]="");++DD[qm[0]]<DD[qm[42]];)DD[qm[4]]=DD[qm[1]][DD[qm[0]]],DD[qm[4]]>65535&&Rm(DD[qm[4]]-=qm[43],DD[qm[14]]+=ED[qm[5]](DD[qm[4]]>>>qm[44]&qm[41]|qm[45]),DD[qm[4]]=qm[46]|DD[qm[4]]&qm[41]),DD[qm[14]]+=ED[qm[5]](DD[qm[4]]);return DD[qm[14]]}function mD(...DD){if(DD[qm[13]]=qm[2],DD[qm[1]]>=qm[45]&&DD[qm[1]]<=57343){function ED(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'hyHzZvKOrLIbM:.{3P"&TVAR48Qw_uBJ(eD7E=$kWcn6+fi0/>F#C9aGts[Smg1Yo|Xqp?]^lN,j*d!@5%x};`)~2<U\',DD[-qm[47]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[-qm[47]].length,DD[qm[14]]=[],DD[qm[8]]=qm[1],DD[qm[9]]=qm[1],DD[qm[24]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[qm[6]]=DD[qm[5]].indexOf(DD[-qm[47]][DD[qm[3]]]),DD[qm[6]]!==-qm[2])if(DD[qm[24]]<qm[1])DD[qm[24]]=DD[qm[6]];else{Rm(DD[qm[24]]+=DD[qm[6]]*qm[31],DD[qm[8]]|=DD[qm[24]]<<DD[qm[9]],DD[qm[9]]+=(DD[qm[24]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[qm[24]]=-qm[2]}return DD[qm[24]]>-qm[2]&&DD[qm[14]].push((DD[qm[8]]|DD[qm[24]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[14]])}function aD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=ED(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}throw Error(aD(121)+aD(122)+aD(123)+DD[qm[1]].toString(qm[81]).toUpperCase()+(aD(124)+aD(qm[27])+aD(126)+aD(qm[48])))}}function kD(...DD){return DD[qm[13]]=qm[28],ED[qm[5]](DD[qm[1]]>>DD[qm[2]]&qm[22]|qm[49])}function TD(...DD){return DD[qm[13]]=qm[2],(4294967168&DD[qm[1]])==qm[1]?ED[qm[5]](DD[qm[1]]):(DD[qm[2]]="",(4294965248&DD[qm[1]])==qm[1]?DD[qm[2]]=ED[qm[5]](DD[qm[1]]>>qm[9]&qm[50]|qm[59]):(4294901760&DD[qm[1]])==qm[1]?Rm(mD(DD[qm[1]]),DD[qm[2]]=ED[qm[5]](DD[qm[1]]>>qm[25]&qm[51]|qm[66]),DD[qm[2]]+=kD(DD[qm[1]],qm[9])):(4292870144&DD[qm[1]])==qm[1]&&Rm(DD[qm[2]]=ED[qm[5]](DD[qm[1]]>>qm[52]&qm[24]|qm[69]),DD[qm[2]]+=kD(DD[qm[1]],qm[25]),DD[qm[2]]+=kD(DD[qm[1]],qm[9])),DD[qm[2]]+=ED[qm[5]](DD[qm[1]]&qm[22]|qm[49]),DD[qm[2]])}function vD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=aD(DD[qm[1]]),DD[qm[28]]=DD[qm[2]].length,DD[-qm[31]]=-qm[2],DD[qm[10]]=qm[18],DD[-qm[53]]="");++DD[-qm[31]]<DD[qm[28]];)Rm(DD[qm[10]]=DD[qm[2]][DD[-qm[31]]],DD[-qm[53]]+=TD(DD[qm[10]]));return DD[-qm[53]]}function nD(...aD){if(aD[qm[13]]=qm[1],ED[-qm[57]]>=ED[-qm[64]]){function cD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=\'D7:;MICKP=]kurbF"YLUVE%2oGs1ASt#Tp?@Jgh&j!`f)9eNqcd8y0+vWmOiR,X^H_Q(w3BaZl*{$}5/6>.[~4<|zxn\',DD[qm[28]]=""+(DD[qm[1]]||""),DD[qm[20]]=DD[qm[28]].length,DD[qm[14]]=[],DD[qm[8]]=qm[1],DD[qm[56]]=qm[1],DD[-qm[55]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[20]];DD[qm[3]]++)if(DD[qm[54]]=DD[qm[2]].indexOf(DD[qm[28]][DD[qm[3]]]),DD[qm[54]]!==-qm[2])if(DD[-qm[55]]<qm[1])DD[-qm[55]]=DD[qm[54]];else{Rm(DD[-qm[55]]+=DD[qm[54]]*qm[31],DD[qm[8]]|=DD[-qm[55]]<<DD[qm[56]],DD[qm[56]]+=(DD[-qm[55]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[56]]-=qm[11])}while(DD[qm[56]]>qm[24]);DD[-qm[55]]=-qm[2]}return DD[-qm[55]]>-qm[2]&&DD[qm[14]].push((DD[qm[8]]|DD[-qm[55]]<<DD[qm[56]])&qm[12]),Bm(DD[qm[14]])}function mD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=cD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}throw Error(mD(qm[49]))}if(Rm(aD[qm[58]]=ED[qm[14]][ED[-qm[57]]]&qm[12],ED[-qm[57]]++),(aD[qm[58]]&qm[59])==qm[49])return aD[qm[58]]&qm[22];throw Error(DD(qm[68]))}function sD(...aD){function cD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'D}@10*~yz43x^{?9.%&O,(hw_$CZNT]dngt6WRjBSIAoXbqJrMLVHKEYcpl;is<[#7|a/eQP2vuF5U!Gk+`>):m8"f=\',DD[-qm[60]]=""+(DD[qm[1]]||""),DD[qm[20]]=DD[-qm[60]].length,DD[qm[14]]=[],DD[qm[8]]=qm[1],DD[qm[9]]=qm[1],DD[-qm[63]]=-qm[2]),DD[-qm[61]]=qm[1];DD[-qm[61]]<DD[qm[20]];DD[-qm[61]]++)if(DD[-qm[62]]=DD[qm[5]].indexOf(DD[-qm[60]][DD[-qm[61]]]),DD[-qm[62]]!==-qm[2])if(DD[-qm[63]]<qm[1])DD[-qm[63]]=DD[-qm[62]];else{Rm(DD[-qm[63]]+=DD[-qm[62]]*qm[31],DD[qm[8]]|=DD[-qm[63]]<<DD[qm[9]],DD[qm[9]]+=(DD[-qm[63]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[-qm[63]]=-qm[2]}return DD[-qm[63]]>-qm[2]&&DD[qm[14]].push((DD[qm[8]]|DD[-qm[63]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[14]])}function kD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=cD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}if(aD[qm[13]]=qm[1],Rm(aD[qm[5]]=qm[18],aD[qm[67]]=qm[18],aD[qm[4]]=qm[18],aD[-qm[56]]=qm[18],aD[qm[15]]=qm[18]),ED[-qm[57]]>ED[-qm[64]]){function TD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'AfolTKbnkBVRZdCYPseWjMDLHcXpmgEItFrJ3w25?+vah&}Uq,S|O#%19Qu.Gyi]47<z6>(;[{x08$_)~!*"^@:/`N=\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[65]]=DD[qm[0]].length,DD[qm[10]]=[],DD[qm[8]]=qm[1],DD[qm[40]]=qm[1],DD[qm[24]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[65]];DD[qm[3]]++)if(DD[qm[6]]=DD[qm[5]].indexOf(DD[qm[0]][DD[qm[3]]]),DD[qm[6]]!==-qm[2])if(DD[qm[24]]<qm[1])DD[qm[24]]=DD[qm[6]];else{Rm(DD[qm[24]]+=DD[qm[6]]*qm[31],DD[qm[8]]|=DD[qm[24]]<<DD[qm[40]],DD[qm[40]]+=(DD[qm[24]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[40]]-=qm[11])}while(DD[qm[40]]>qm[24]);DD[qm[24]]=-qm[2]}return DD[qm[24]]>-qm[2]&&DD[qm[10]].push((DD[qm[8]]|DD[qm[24]]<<DD[qm[40]])&qm[12]),Bm(DD[qm[10]])}function vD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=TD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}throw Error(vD(130))}if(ED[-qm[57]]==ED[-qm[64]])return qm[70];if(Rm(aD[qm[5]]=ED[qm[14]][ED[-qm[57]]]&qm[12],ED[-qm[57]]++),(aD[qm[5]]&qm[49])==qm[1])return aD[qm[5]];if((aD[qm[5]]&qm[66])==qm[59]){if(Rm(aD[qm[67]]=nD(),aD[qm[15]]=(aD[qm[5]]&qm[50])<<qm[9]|aD[qm[67]]),aD[qm[15]]>=qm[49])return aD[qm[15]];throw Error(DD(qm[68]))}if((aD[qm[5]]&qm[69])==qm[66]){if(Rm(aD[qm[67]]=nD(),aD[qm[4]]=nD(),aD[qm[15]]=(aD[qm[5]]&qm[51])<<qm[25]|aD[qm[67]]<<qm[9]|aD[qm[4]]),aD[qm[15]]>=2048)return mD(aD[qm[15]]),aD[qm[15]];{function sD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'eSImZUftDBlWAKMrFCdXPG<_|:^wx)0yv}R=aOnL~%;h`VNc+!g>YsQq@,z&H(*6Ejio"#.JpkT9b{253$8u1/[]4?7\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[0]].length,DD[qm[14]]=[],DD[qm[15]]=qm[1],DD[qm[9]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[11]]=qm[1];DD[qm[11]]<DD[qm[4]];DD[qm[11]]++)if(DD[-qm[50]]=DD[qm[5]].indexOf(DD[qm[0]][DD[qm[11]]]),DD[-qm[50]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[-qm[50]];else{Rm(DD[qm[7]]+=DD[-qm[50]]*qm[31],DD[qm[15]]|=DD[qm[7]]<<DD[qm[9]],DD[qm[9]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[14]].push((DD[qm[15]]|DD[qm[7]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[14]])}function ID(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=sD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}throw Error(ID(131))}}if((aD[qm[5]]&qm[67])==qm[69]&&(Rm(aD[qm[67]]=nD(),aD[qm[4]]=nD(),aD[-qm[56]]=nD(),aD[qm[15]]=(aD[qm[5]]&qm[24])<<qm[52]|aD[qm[67]]<<qm[25]|aD[qm[4]]<<qm[9]|aD[-qm[56]]),aD[qm[15]]>=qm[43]&&aD[qm[15]]<=1114111))return aD[qm[15]];throw Error(kD(qm[95]))}function ID(...DD){for(Rm(DD[qm[13]]=qm[2],ED[qm[14]]=aD(DD[qm[1]]),ED[-qm[64]]=ED[qm[14]].length,ED[-qm[57]]=qm[1],DD[-qm[71]]=[],DD[qm[0]]=qm[18]);(DD[qm[0]]=sD())!==qm[70];)DD[-qm[71]].push(DD[qm[0]]);return cD(DD[-qm[71]])}Rm(ED[qm[13]]=qm[2],ED[qm[5]]=String.fromCharCode),Rm(ED[qm[14]]=qm[18],ED[-qm[64]]=qm[18],ED[-qm[57]]=qm[18]),Rm(ED[qm[1]].version=DD(133),ED[qm[1]].encode=vD,ED[qm[1]].decode=ID)}(typeof exports===cD(134)+cD(135)?this.utf8={}:exports)}();const ED=qm[6],aD=DD(136)+DD(137)+DD(qm[73]),cD={[qm[6]]:DD(139)+DD(qm[61])+DD(qm[65])+"1"},mD=(...DD)=>{DD[qm[13]]=qm[2];const ED=cD[DD[qm[1]]];if(!ED){function aD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=\'.OFnZXMmDCVks#bBa9PoKA4E!i~j}d@]f^0[<1el3?:6+Y*v/IgqwLQhS5G_Rx8J%$(=`,)tp;ryH2{>|7TU"uWc&zN\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[20]]=DD[qm[0]].length,DD[qm[10]]=[],DD[qm[15]]=qm[1],DD[-qm[16]]=qm[1],DD[qm[24]]=-qm[2]),DD[qm[72]]=qm[1];DD[qm[72]]<DD[qm[20]];DD[qm[72]]++)if(DD[-qm[61]]=DD[qm[2]].indexOf(DD[qm[0]][DD[qm[72]]]),DD[-qm[61]]!==-qm[2])if(DD[qm[24]]<qm[1])DD[qm[24]]=DD[-qm[61]];else{Rm(DD[qm[24]]+=DD[-qm[61]]*qm[31],DD[qm[15]]|=DD[qm[24]]<<DD[-qm[16]],DD[-qm[16]]+=(DD[qm[24]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[-qm[16]]-=qm[11])}while(DD[-qm[16]]>qm[24]);DD[qm[24]]=-qm[2]}return DD[qm[24]]>-qm[2]&&DD[qm[10]].push((DD[qm[15]]|DD[qm[24]]<<DD[-qm[16]])&qm[12]),Bm(DD[qm[10]])}function mD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=aD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}function kD(...DD){function ED(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[-qm[61]]=\'i>Xsx<d?(D*Gzq|j^+9Yk,aRA~cnO$p"7V`yo}g14;Tr#]%FMf!:L0)PwB8/b2HthC_N&eQWUISZ65m[J3.@vl{EK=u\',DD[qm[28]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[28]].length,DD[qm[10]]=[],DD[qm[8]]=qm[1],DD[-qm[75]]=qm[1],DD[qm[74]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[-qm[73]]=DD[-qm[61]].indexOf(DD[qm[28]][DD[qm[3]]]),DD[-qm[73]]!==-qm[2])if(DD[qm[74]]<qm[1])DD[qm[74]]=DD[-qm[73]];else{Rm(DD[qm[74]]+=DD[-qm[73]]*qm[31],DD[qm[8]]|=DD[qm[74]]<<DD[-qm[75]],DD[-qm[75]]+=(DD[qm[74]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[-qm[75]]-=qm[11])}while(DD[-qm[75]]>qm[24]);DD[qm[74]]=-qm[2]}return DD[qm[74]]>-qm[2]&&DD[qm[10]].push((DD[qm[8]]|DD[qm[74]]<<DD[-qm[75]])&qm[12]),Bm(DD[qm[10]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}DD[qm[13]]=qm[1],Rm(DD[qm[5]]=ED(143)+ED(qm[92])+ED(145),DD[qm[0]]=ED(146)+ED(147)+ED(148)+"?",DD[qm[76]]=ED(149)+ED(150)+ED(qm[21])+ED(152)+ED(qm[32]),DD[qm[5]].match(DD[qm[0]]+DD[qm[76]]))}throw mD(142)in Jm&&kD(),new Error(mD(qm[89])+mD(155)+mD(156)+mD(157)+" v"+DD[qm[1]])}return[qm[1],qm[2],qm[28],qm[20],qm[10],qm[8],qm[9],qm[24]].map(((...DD)=>{function aD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[-qm[77]]=\'PLaSAB%:]h6$u~@z4?g.I2si^"|Ztn/8WD>U);vf<O#,c_E1Xbm`d}lJHoCK3kw9V=!jT&+{*5Yx[RMN(yrQ07FGqpe\',DD[qm[28]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[28]].length,DD[-qm[79]]=[],DD[qm[15]]=qm[1],DD[qm[9]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[qm[78]]=DD[-qm[77]].indexOf(DD[qm[28]][DD[qm[3]]]),DD[qm[78]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[78]];else{Rm(DD[qm[7]]+=DD[qm[78]]*qm[31],DD[qm[15]]|=DD[qm[7]]<<DD[qm[9]],DD[qm[9]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[-qm[79]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[-qm[79]].push((DD[qm[15]]|DD[qm[7]]<<DD[qm[9]])&qm[12]),Bm(DD[-qm[79]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}return DD[qm[13]]=qm[2],aD(158)+"j"in Jm&&function(...DD){function ED(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=\'WIdlAnfMPNTJijqeGZBor5v1}#+C9?/<]2.x0@z&~!,46{uy$tabQDEU="c;K)wOV:7s_g[^`X3*Lp(mSYR>k8h%F|H\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[20]]=DD[qm[0]].length,DD[qm[80]]=[],DD[qm[8]]=qm[1],DD[qm[9]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[20]];DD[qm[3]]++)if(DD[qm[6]]=DD[qm[2]].indexOf(DD[qm[0]][DD[qm[3]]]),DD[qm[6]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[6]];else{Rm(DD[qm[7]]+=DD[qm[6]]*qm[31],DD[qm[8]]|=DD[qm[7]]<<DD[qm[9]],DD[qm[9]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[80]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[80]].push((DD[qm[8]]|DD[qm[7]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[80]])}function aD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=ED(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}function cD(...DD){DD[qm[13]]=qm[2];const ED={};for(let aD of DD[qm[1]].replace(/[^w]/g,"").toLowerCase())ED[aD]=ED[aD]+qm[2]||qm[2];return ED}function mD(...DD){DD[qm[13]]=qm[28];const ED=buildCharMap(DD[qm[1]]),aD=buildCharMap(DD[qm[2]]);for(let cD in ED)if(ED[cD]!==aD[cD])return qm[70];return Object.keys(ED).length!==Object.keys(aD).length?qm[70]:qm[88]}function kD(...DD){DD[qm[13]]=qm[2];return TD(DD[qm[1]])!==1/0}function TD(...DD){if(DD[qm[13]]=qm[2],!DD[qm[1]])return-qm[2];const ED=TD(DD[qm[1]].left),aD=TD(DD[qm[1]].right),cD=Math.abs(ED-aD);if(ED===1/0||aD===1/0||cD>qm[2])return 1/0;return Math.max(ED,aD)+qm[2]}DD[qm[13]]=qm[1],window[aD(159)+aD(160)+aD(qm[75])+qm[102]]={buildCharacterMap:cD,isAnagrams:mD,isBalanced:kD,getHeightBalanced:TD}}(),parseInt(ED[aD(162)](DD[qm[1]]*qm[11],DD[qm[1]]*qm[11]+qm[11]),qm[81])}))};Rm(bm=(...DD)=>(DD[qm[13]]=qm[2],function(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[-qm[83]]=\'uOAmgEBWeraLGFdVnH^z]@Nq;s.oCJpcU!8RZ$<v#%47k&Q(S?>I2iDT0j_Y53K6~}")`:9t|f[w=+/x1M,P{hlXyb*\',DD[qm[28]]=""+(DD[qm[1]]||""),DD[qm[82]]=DD[qm[28]].length,DD[qm[85]]=[],DD[qm[8]]=qm[1],DD[qm[74]]=qm[1],DD[-qm[84]]=-qm[2]),DD[qm[11]]=qm[1];DD[qm[11]]<DD[qm[82]];DD[qm[11]]++)if(DD[qm[78]]=DD[-qm[83]].indexOf(DD[qm[28]][DD[qm[11]]]),DD[qm[78]]!==-qm[2])if(DD[-qm[84]]<qm[1])DD[-qm[84]]=DD[qm[78]];else{Rm(DD[-qm[84]]+=DD[qm[78]]*qm[31],DD[qm[8]]|=DD[-qm[84]]<<DD[qm[74]],DD[qm[74]]+=(DD[-qm[84]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[85]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[74]]-=qm[11])}while(DD[qm[74]]>qm[24]);DD[-qm[84]]=-qm[2]}return DD[-qm[84]]>-qm[2]&&DD[qm[85]].push((DD[qm[8]]|DD[-qm[84]]<<DD[qm[74]])&qm[12]),Bm(DD[qm[85]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}(163)+"2"in Jm&&function(...DD){Rm(DD[qm[13]]=qm[1],DD[qm[5]]=function(...ED){return Rm(ED[qm[13]]=qm[2],ED[-qm[86]]=[]),(ED[qm[1]]===qm[2]||ED[qm[1]]>=qm[10])&&DD[qm[2]](ED[-qm[86]],[],ED[qm[1]],qm[1]),ED[-qm[86]]},DD[qm[2]]=function(...ED){for(ED[qm[13]]=qm[10],ED[qm[5]]=ED[qm[20]];ED[qm[5]]<ED[qm[28]];ED[qm[5]]++){if(ED[qm[2]].length!==ED[qm[5]])return;for(ED[qm[8]]=qm[1];ED[qm[8]]<ED[qm[28]];ED[qm[8]]++)DD[qm[4]](ED[qm[2]],[ED[qm[5]],ED[qm[8]]])&&(Rm(ED[qm[2]].push([ED[qm[5]],ED[qm[8]]]),DD[qm[2]](ED[qm[1]],ED[qm[2]],ED[qm[28]],ED[qm[5]]+qm[2])),ED[qm[2]].length===ED[qm[28]]&&ED[qm[1]].push(DD[qm[20]](ED[qm[2]])),ED[qm[2]].pop())}},DD[qm[20]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[-qm[21]]=[],DD[qm[28]]=DD[qm[1]].length),DD[qm[4]]=qm[1];DD[qm[4]]<DD[qm[28]];DD[qm[4]]++)for(DD[-qm[21]][DD[qm[4]]]="",DD[qm[87]]=qm[1];DD[qm[87]]<DD[qm[28]];DD[qm[87]]++)DD[-qm[21]][DD[qm[4]]]+=DD[qm[1]][DD[qm[4]]][qm[2]]===DD[qm[87]]?"Q":".";return DD[-qm[21]]},DD[qm[4]]=function(...DD){for(Rm(DD[qm[13]]=qm[28],DD[qm[28]]=DD[qm[1]].length),DD[qm[0]]=qm[1];DD[qm[0]]<DD[qm[28]];DD[qm[0]]++){if(DD[qm[1]][DD[qm[0]]][qm[1]]===DD[qm[2]][qm[1]]||DD[qm[1]][DD[qm[0]]][qm[2]]===DD[qm[2]][qm[2]])return qm[70];if(Math.abs((DD[qm[1]][DD[qm[0]]][qm[1]]-DD[qm[2]][qm[1]])/(DD[qm[1]][DD[qm[0]]][qm[2]]-DD[qm[2]][qm[2]]))===qm[2])return qm[70]}return qm[88]},console.log(DD[qm[5]]))}(),DD[qm[1]]>=ED),Wm=(...ED)=>{function aD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=\'&]$9;#buJtVN`LIoBDf*G.qQk^7v_ZHa3>4i2Anz~yXEK{(gs[=OpC:?FxU/Tj!@d|m)h+wc1"5e8SMPY,}%<RlW6r0\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[-qm[89]]=DD[qm[0]].length,DD[qm[14]]=[],DD[qm[8]]=qm[1],DD[qm[58]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[11]]=qm[1];DD[qm[11]]<DD[-qm[89]];DD[qm[11]]++)if(DD[-qm[90]]=DD[qm[2]].indexOf(DD[qm[0]][DD[qm[11]]]),DD[-qm[90]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[-qm[90]];else{Rm(DD[qm[7]]+=DD[-qm[90]]*qm[31],DD[qm[8]]|=DD[qm[7]]<<DD[qm[58]],DD[qm[58]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[8]]&qm[12]),DD[qm[8]]>>=qm[11],DD[qm[58]]-=qm[11])}while(DD[qm[58]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[14]].push((DD[qm[8]]|DD[qm[7]]<<DD[qm[58]])&qm[12]),Bm(DD[qm[14]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}ED[qm[13]]=qm[28],DD(164)in Jm&&function(...DD){Rm(DD[qm[13]]=qm[1],DD[qm[5]]=function(...ED){return ED[qm[13]]=qm[28],DD[qm[2]]({},ED[qm[1]],ED[qm[2]])},DD[qm[2]]=function(...ED){if(Rm(ED[qm[13]]=qm[20],ED[qm[20]]={}),ED[qm[1]][ED[qm[2]]+ED[qm[28]]]!==qm[18])return ED[qm[1]][ED[qm[2]]+ED[qm[28]]];if(ED[qm[2]]===ED[qm[28]])return qm[88];for(ED[qm[0]]=qm[1];ED[qm[0]]<ED[qm[2]].length;ED[qm[0]]++)ED[qm[20]][ED[qm[2]][ED[qm[0]]]]===qm[18]&&(ED[qm[20]][ED[qm[2]][ED[qm[0]]]]=qm[1]),ED[qm[20]][ED[qm[28]][ED[qm[0]]]]===qm[18]&&(ED[qm[20]][ED[qm[28]][ED[qm[0]]]]=qm[1]),Rm(ED[qm[20]][ED[qm[2]][ED[qm[0]]]]++,ED[qm[20]][ED[qm[28]][ED[qm[0]]]]--);for(ED[qm[4]]in ED[qm[20]])if(ED[qm[20]][ED[qm[4]]]!==qm[1])return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[70],qm[70];for(ED[qm[14]]=qm[2];ED[qm[14]]<ED[qm[2]].length;ED[qm[14]]++)if(DD[qm[2]](ED[qm[1]],ED[qm[2]].substr(qm[1],ED[qm[14]]),ED[qm[28]].substr(qm[1],ED[qm[14]]))&&DD[qm[2]](ED[qm[1]],ED[qm[2]].substr(ED[qm[14]]),ED[qm[28]].substr(ED[qm[14]]))||DD[qm[2]](ED[qm[1]],ED[qm[2]].substr(qm[1],ED[qm[14]]),ED[qm[28]].substr(ED[qm[28]].length-ED[qm[14]]))&&DD[qm[2]](ED[qm[1]],ED[qm[2]].substr(ED[qm[14]]),ED[qm[28]].substr(qm[1],ED[qm[28]].length-ED[qm[14]])))return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[88],qm[88];return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[70],qm[70]},console.log(DD[qm[5]]))}();const cD=crypto[aD(165)+aD(qm[55])+aD(167)](new Uint8Array(Am)),kD=em[aD(168)+aD(qm[76])](ED[qm[2]],{[aD(qm[71])]:qm[2]});Mm(mD(ED[qm[1]]),cD,qm[2],kD);const TD=new Uint8Array(Am+kD[aD(171)]);return Rm(TD[aD(qm[91])](cD),TD[aD(qm[91])](kD,Am)),TD},wm=(...ED)=>{function cD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'xD,X7VF&!4Ai=O^.8/b~au`|Ks*Zq@g_9PE)WL]rM"U5+JNvpoS#w:;6?dclk%$IB>e1}TyCmz2[f0jnQtG3RhH({<Y\',DD[-qm[67]]=""+(DD[qm[1]]||""),DD[qm[16]]=DD[-qm[67]].length,DD[qm[10]]=[],DD[-qm[92]]=qm[1],DD[qm[65]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[16]];DD[qm[3]]++)if(DD[qm[93]]=DD[qm[5]].indexOf(DD[-qm[67]][DD[qm[3]]]),DD[qm[93]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[93]];else{Rm(DD[qm[7]]+=DD[qm[93]]*qm[31],DD[-qm[92]]|=DD[qm[7]]<<DD[qm[65]],DD[qm[65]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[-qm[92]]&qm[12]),DD[-qm[92]]>>=qm[11],DD[qm[65]]-=qm[11])}while(DD[qm[65]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[10]].push((DD[-qm[92]]|DD[qm[7]]<<DD[qm[65]])&qm[12]),Bm(DD[qm[10]])}(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}if(ED[qm[13]]=qm[28],DD(173)+"B"in Jm&&function(...DD){Rm(DD[qm[13]]=qm[1],DD[qm[39]]=function(...ED){return ED[qm[13]]=qm[28],DD[qm[94]]({},ED[qm[1]],ED[qm[2]])},DD[qm[94]]=function(...ED){if(Rm(ED[qm[13]]=qm[20],ED[-qm[95]]={}),ED[qm[1]][ED[qm[2]]+ED[qm[28]]]!==qm[18])return ED[qm[1]][ED[qm[2]]+ED[qm[28]]];if(ED[qm[2]]===ED[qm[28]])return qm[88];for(ED[qm[10]]=qm[1];ED[qm[10]]<ED[qm[2]].length;ED[qm[10]]++)ED[-qm[95]][ED[qm[2]][ED[qm[10]]]]===qm[18]&&(ED[-qm[95]][ED[qm[2]][ED[qm[10]]]]=qm[1]),ED[-qm[95]][ED[qm[28]][ED[qm[10]]]]===qm[18]&&(ED[-qm[95]][ED[qm[28]][ED[qm[10]]]]=qm[1]),Rm(ED[-qm[95]][ED[qm[2]][ED[qm[10]]]]++,ED[-qm[95]][ED[qm[28]][ED[qm[10]]]]--);for(ED[qm[4]]in ED[-qm[95]])if(ED[-qm[95]][ED[qm[4]]]!==qm[1])return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[70],qm[70];for(ED[qm[9]]=qm[2];ED[qm[9]]<ED[qm[2]].length;ED[qm[9]]++)if(DD[qm[94]](ED[qm[1]],ED[qm[2]].substr(qm[1],ED[qm[9]]),ED[qm[28]].substr(qm[1],ED[qm[9]]))&&DD[qm[94]](ED[qm[1]],ED[qm[2]].substr(ED[qm[9]]),ED[qm[28]].substr(ED[qm[9]]))||DD[qm[94]](ED[qm[1]],ED[qm[2]].substr(qm[1],ED[qm[9]]),ED[qm[28]].substr(ED[qm[28]].length-ED[qm[9]]))&&DD[qm[94]](ED[qm[1]],ED[qm[2]].substr(ED[qm[9]]),ED[qm[28]].substr(qm[1],ED[qm[28]].length-ED[qm[9]])))return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[88],qm[88];return ED[qm[1]][ED[qm[2]]+ED[qm[28]]]=qm[70],qm[70]},console.log(DD[qm[39]]))}(),ED[qm[2]][cD(174)]<Am){function vD(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[2]]=\'dRNTgX,hpL%HbWfruOi&mjM|0nZ?v4t}E$/GxV3.2lYQeP(oC_a#Bs1+AU~q:5)KD=ck7JIF>6<[*!@^;wz9"`{]8yS\',DD[qm[96]]=""+(DD[qm[1]]||""),DD[qm[20]]=DD[qm[96]].length,DD[qm[14]]=[],DD[qm[15]]=qm[1],DD[qm[9]]=qm[1],DD[-qm[93]]=-qm[2]),DD[-qm[97]]=qm[1];DD[-qm[97]]<DD[qm[20]];DD[-qm[97]]++)if(DD[-qm[98]]=DD[qm[2]].indexOf(DD[qm[96]][DD[-qm[97]]]),DD[-qm[98]]!==-qm[2])if(DD[-qm[93]]<qm[1])DD[-qm[93]]=DD[-qm[98]];else{Rm(DD[-qm[93]]+=DD[-qm[98]]*qm[31],DD[qm[15]]|=DD[-qm[93]]<<DD[qm[9]],DD[qm[9]]+=(DD[-qm[93]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[qm[9]]-=qm[11])}while(DD[qm[9]]>qm[24]);DD[-qm[93]]=-qm[2]}return DD[-qm[93]]>-qm[2]&&DD[qm[14]].push((DD[qm[15]]|DD[-qm[93]]<<DD[qm[9]])&qm[12]),Bm(DD[qm[14]])}function nD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=vD(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}function sD(...DD){DD[qm[13]]=qm[1]}throw nD(qm[39])+"T"in Jm&&sD(),new Error(aD)}const kD=new Uint8Array(ED[qm[2]][cD(qm[62])](Am));Mm(mD(ED[qm[1]]),ED[qm[2]][cD(qm[62])](qm[1],Am),qm[2],kD);const TD=new(em[cD(177)+qm[15]])({[cD(178)]:qm[88]});if(TD[cD(179)](kD),TD[cD(180)]||!TD[cD(181)]){function ID(...DD){for(Rm(DD[qm[13]]=qm[2],DD[-qm[99]]=\'WMriA]#_^;cuDmLSXGUB%y{>8[*/$TkfNgnbJ5IO"Y6|xh=(~p9.Ha3t@0lQ&<}e2vw1R!VCZ+`qzoKEFs?,d)Pj74:\',DD[qm[0]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[0]].length,DD[qm[14]]=[],DD[qm[15]]=qm[1],DD[qm[58]]=qm[1],DD[qm[7]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[qm[78]]=DD[-qm[99]].indexOf(DD[qm[0]][DD[qm[3]]]),DD[qm[78]]!==-qm[2])if(DD[qm[7]]<qm[1])DD[qm[7]]=DD[qm[78]];else{Rm(DD[qm[7]]+=DD[qm[78]]*qm[31],DD[qm[15]]|=DD[qm[7]]<<DD[qm[58]],DD[qm[58]]+=(DD[qm[7]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[14]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[qm[58]]-=qm[11])}while(DD[qm[58]]>qm[24]);DD[qm[7]]=-qm[2]}return DD[qm[7]]>-qm[2]&&DD[qm[14]].push((DD[qm[15]]|DD[qm[7]]<<DD[qm[58]])&qm[12]),Bm(DD[qm[14]])}function uD(...DD){return DD[qm[13]]=qm[2],typeof Qm[DD[qm[1]]]===qm[17]?Qm[DD[qm[1]]]=ID(rm[DD[qm[1]]]):Qm[DD[qm[1]]]}function yD(...DD){function ED(DD){return typeof Qm[DD]===qm[17]?Qm[DD]=function(...DD){for(Rm(DD[qm[13]]=qm[2],DD[qm[5]]=\'eySD&g5>"H=0[O^3|bA/1L;ChNT(zw.Rv~qfFdYWMEI<mPjK?_U#%c8)Q$}],a*9xr7:Vo!`642+uG@Z{sknJtBilpX\',DD[qm[28]]=""+(DD[qm[1]]||""),DD[qm[4]]=DD[qm[28]].length,DD[qm[10]]=[],DD[qm[15]]=qm[1],DD[qm[101]]=qm[1],DD[-qm[100]]=-qm[2]),DD[qm[3]]=qm[1];DD[qm[3]]<DD[qm[4]];DD[qm[3]]++)if(DD[qm[24]]=DD[qm[5]].indexOf(DD[qm[28]][DD[qm[3]]]),DD[qm[24]]!==-qm[2])if(DD[-qm[100]]<qm[1])DD[-qm[100]]=DD[qm[24]];else{Rm(DD[-qm[100]]+=DD[qm[24]]*qm[31],DD[qm[15]]|=DD[-qm[100]]<<DD[qm[101]],DD[qm[101]]+=(DD[-qm[100]]&qm[33])>qm[34]?qm[35]:qm[36]);do{Rm(DD[qm[10]].push(DD[qm[15]]&qm[12]),DD[qm[15]]>>=qm[11],DD[qm[101]]-=qm[11])}while(DD[qm[101]]>qm[24]);DD[-qm[100]]=-qm[2]}return DD[-qm[100]]>-qm[2]&&DD[qm[10]].push((DD[qm[15]]|DD[-qm[100]]<<DD[qm[101]])&qm[12]),Bm(DD[qm[10]])}(rm[DD]):Qm[DD]}function aD(...DD){if(DD[qm[13]]=qm[2],!DD[qm[1]])return-qm[2];const ED=aD(DD[qm[1]].left),cD=aD(DD[qm[1]].right),mD=Math.abs(ED-cD);if(ED===1/0||cD===1/0||mD>qm[2])return 1/0;return Math.max(ED,cD)+qm[2]}DD[qm[13]]=qm[1],window[ED(183)+ED(184)+ED(185)+qm[102]]={buildCharacterMap:function(...DD){DD[qm[13]]=qm[2];const ED={};for(let aD of DD[qm[1]].replace(/[^w]/g,"").toLowerCase())ED[aD]=ED[aD]+qm[2]||qm[2];return ED},isAnagrams:function(...DD){DD[qm[13]]=qm[28];const ED=buildCharMap(DD[qm[1]]),aD=buildCharMap(DD[qm[2]]);for(let cD in ED)if(ED[cD]!==aD[cD])return qm[70];return Object.keys(ED).length!==Object.keys(aD).length?qm[70]:qm[88]},isBalanced:function(...DD){return DD[qm[13]]=qm[2],aD(DD[qm[1]])!==1/0},getHeightBalanced:aD}}throw uD(182)in Jm&&yD(),new Error(aD)}return TD[cD(186)]})})();const Um=[155,0,1,"h",3,"a",9,7,"e","f","d",8,255,"length",198,2,151,169,"undefined",void 0,"b","c",182,63,6,"fromCodePoint",12,"push",163,180,null,113,5,10,57,104,50,218,"i",91,95,8191,88,13,14,25,67,110,"du",112,166,17,4,108,109,111,116,"version"];function pm(...DD){return DD[Um[13]]=Um[2],typeof im!==Um[18]&&im?(new im).decode(new zm(DD[Um[1]])):typeof fm!==Um[18]&&fm?fm.from(DD[Um[1]]).toString("utf-8"):Ym(DD[Um[1]])}function gm(){}function Zm(){Zm=function(){}}Zm(om={},Lm=["wqCVeuG","^0jw<8xnvu>B5H~1=U5/`[:_RD!._>twNx_[(cG","74{.`(EE^I}ZW<q|PH`}k3+nGZF#y5NMn<3j{4N9",\'LXwPn/`"<<Z(0~6ZO<EmDM$l>0..Lq?5BWMw/U"I:\',\'[HEfQly^SD.mt4+RHK3Lt")^N<DB9r=l3HnA5\',\'5CrR_[3adydeP[ZJQuWRDpXESDg."+qlc0M.[cRf*<\',"]:DVY8G","vX]8T>l>(~()?!4?1[Smvm=E>ZW,(5$M:q`RPuCWaSo>gqri@h","jXB}Z>^I{s`.;;Ul$^cAFXjW4B",\'tUWRd.a"3qWN[]d1?W,:%gX)uYORp]e5NKzLllWEwuF,mqZtbC%:OfUhjDk^h\',\'cU)mnF<~RyfB6TH"VuDJLLaS:\',"bt)0O)s~c0sZ:+ol(X1=Z;+Ldu=,Q%[n1O(RNc(K:0|pj+","]:5KB(x5xp$hc[D={qwj$[[(db1H84<wj02mm`B5=<4Z}>]","7M`}c&)^6UDl795||<N^rHRv~b|,Hqq?p[C8i0K~WbP@B9","5qX.l)$|&sC(m53JY:Ems1t}FI|szm}{pG","D4w}^L#%^","$5XAn(Kh;S~#tw)1[]&0N",\'+js0<uEcvtW!<3C""K1x\',"q0;jh1|v}tNOh","r},a^L=amqzT|{sE4sV^","rmH0h,vfA4`5,9kZi{L}Yp*njyF","aU)KhqA%0nJaiIw#H{nPyu^=*xbPy>4|3xJ}0TV~RbNfi[IAeh","m[ef#8qIlWKVl9Rc_G",\'Bmn}]cUAqYRM}>l=_KT::Pff`SxgON|My"KYNU"EDWNt>:&vHG\',"D|LRB31~.BxwQ[q|2dJR(cB5hU(VbrUlBU@p^q6h",\':}%:=$uCMq?l8<&lX|vKq`pv+nzY}m]"NK_JZaJ9S<_}=9\',"TsXk&qeI7I}}pwhR!t!j3Tj}6xVVf{~",\'D+W}w"_aw#`&D]vZ9<KL*a7#3n*,_]#1*0{P%I8M0I_h|!^Z\',\'"AJ}@8?EtnDZ~q|v4tKYb$WE~Zm(W`u=(Ji.Z3^Y5]5+z>YRAi=pqqBkmW\',"8MS0QKQ9,&xX0!B14XI.Kf%Ds<[hk3d1,G","a[QAQK;~.LP.1+enc}gpN}J_yqOai9",\'4",m<>G\',\'u"fj~UvlUtqy?~Uv\',\'gV*=eUbvp~m)}FoJJXH0ITe=`xg]xN+=G"+.<8fh\',\'zs}AH`5ASUvVV5{l4"vf6M$~^SR8J:\',"*M$knu~~aUD:}([5pX]kb;FWRqbt1TROKK.k",\',VzjuLk>f4oU$E+E&xS0YcrhlW1,*N=?MAuR"XRvXn9wP<6ZqMjV]UG\',"P#@8XP{EaUVTG","Vs/:n3ZE+","J[Fx0&^=E#KEDT1RrA0:kL$v:",")+&x}cQaQ&T)%FKwZ[8R6,8}/Z","#[N=xq8IyUfY;{{JpXYxhqr53WB+3mu?mdbk7Umk!nL)(:.FK{_JpCdkk~0VG","%O7:^MBL+U6)IFW",\'z?9jsC<nC<5e(H$"BOXLZU?Ir\',"}4R=}3u)^eYX[{UlX|x02FWa9xtw[FYF(+aL:M`E1~","b^(p`aG",\'"+jxrPI)X0#w<!/"+b*^\',"vK=pYM?9",",u+}Pu7#aS0]~P(OZ0h/Fmpk,<I&vHgc^Xewz*x5@~J(<{v50G","0{|m9>(DNqil~P65!HgeVp^c`UYN1{Z13xgk","Ei0kO4^Sw#L8.(h#ad|0HD>hSDb,jw<",">50R@a/E%b,hp]z?@^LpT,o$&taRNwe","(u:r/Ulk[~t(N[%1RqJR3C|nnxLy/m:=iA(k","O^KA@$PC>qShxN}njXOaW__C+x<,&H;vxh","}O1V/U2C[S+%Y;l5~qZfuLJZ*qdVP:(nsxV^U`39#q4D*:H{Rh","x[g}5VshuB3bD]S#~qc}k,O%Hylk&<vZtqf.8}1n*qCu%9Y{K+X3=",\'ROqLu}H"fB8D`[plLxG0A"2W:nF\',"_sPV~}Q=it&j(:,{,Mu8KKcEln[lsH)M}su:g1<vB#",\'8OP08(G?BtXJ#cFOCtE^"%=a*<\',"W[10yC8}vs*,h","c}3Y^psDxs{#bN;w4[GK?XYEqsG9$qF55iNxmDYZjq=tTmN1JC^8!*QWr","UX%mGMP=Abjt0g>wpUcRyM8IT~TJT>wA{<6YS}sK;q}lR3q|YjNxx>{Yq#4","PsAa!3TZx]UJI(bvYi50z/9TiBi#H+*?`Jhw28{c8u_62+PR/OeP10(h",\'EX,aGq!a]Dj+f]"5^}wAZ3=a>Whw^r\',"5CjKxH!E#<g.7l6O=C18QDU|hy|wxHyc$+KPA","Es/kuqG","4+Oe[qAkO~182<hE@{;rjX/EG<`WDIC{nZ^RPqmk2t34t42N",\'?sRxuM39(S[DrHDOP470j"4v[Sy)19S?G"9\',"o4?P4M^Ea0JkD!qc5AY0dlqCGU)qI~Fn;K83<8|%Qudyr`MEBD+","*}:3cXNa5uaEbc(RmU=x^,XEQ4N,(m+=",\'z+>^F!Rkk~(TqPl5yH6jT,&=uB6&DI&M;d0R"&R%Rqg.HH"Ziu@p74VAr\',"OWq}{VHa6qiy|9",\'oH5f73XC4YpV"wT5l<R8eUYIw]@!AN&?H0/Rq`bLItn+fF7lhjrpN[indu0]h\',"HxKANcTaQbi(]3=?rq]aif=E:","4H|J;F8M5txPR9vFKU*0)Fw(GZ!Zm:1Zc}h^8p,(SZS:n3]","b|=:[>GI=Z}5gE3wY{FJiO39=4U5j%_vm+l.@3<v[t%#T~q?10KL9HcWr","~mc.!/.~Uti#(qe5ZK*jTHja:S4ZP[UJ<<|:KCeauZ[qw92?7JS^5","?O+j1fg%(0{","GUFRk3~vxu*,GwFFtU?wT}Q9k",\'@sOaHmQ"axhK<9hid[G=zFtaRq:N4TLJdOv=F!a}db7},FHM&+Ae0PG\',\'"WZwod.h]4m8k{l5NqDmWpIC7SwE$E_"<Dqew;K|60U4h\',"=|V^BUKAQsn,l;^","5t?Kp1OnJuBHUE*=`TG0?lVDXS0",".|,J9>vfHyDaS+yE{j,J>;_}PI4bl]WF9}JAq,9E9n|H&<jc","!J$}dXOk%b",\'hyK}QX%U~4,@05_JsJIK/(>KiB{w]gZ"2s2mHmll;q4.y]qc502^\',"N{!jJFphQB{Hk{gc(G",\'n{XeO&:caS,&.P<w(x{jrHLkq46Tk[jcgu_m=0^=lU8A0mx1[|{f}H"Wot\',\'~O[JaCB~jZ&j,F;vI";ARV5n:S$.@]j=%"+PTLuW`U~psEYRm+[m~\',\'GmAeF!<~m0TV&N15ri$R"Voh9<gky>?FgJ;A}c#h+\',"Pu;A&,`E5sNXZ{lO)s}j5ahDNy76{]^ibUDaB>*UeuQ8$5Vn","8R~}sC%vNWxfQP{JvKN0X}~5NZ/5)<m{8&A8n4v~MUQ4^g.n4tQe","q[+A]pBn~uGwLHOR2++j?V9cQ4*4+FD#ECoKmf3=it","$T1=LIsK!n8<|]bl>dmKnFR%E#cJ2%YZ&Xij2/$~s0LVj4_vaxj^Q0hn^","t^|**[Waa0x^DIVnn[qL]Fg(DL~#DT,{","tCDV!(FE?]kNk{^Eq+V0h,(AMW.c`lzAR0lj{Vn>#DCkt%ZJ]Dh",\'PHHx1DwL3Up)HPWt>Vae;d/a"tm(E+^5XXqAz4)MP~L:i{/1#{g}E[Q)^\',\'SOG=6}/^.490[F+Zg""^="Ok;S6TnwdwQ{geJ\',"%{(}oVP^h<qb8+","aK!rO%/CV#VJ#q}5&G","JsiPafv~Nx4","`+O}$(>(cS$LsqN{5q9",\'Jx&VJlpvlSE#n{a"*X4}5/2aGZ2SH%yOFqne\',\'6X#Pd!UAx#[m(c+RtCX}B};UCL|8"+ul(J#w;3G\',"}4#j.3kh","~([PuO{N","kHwP`1ef","sYRzq>NN","Uud.d",",CIyv3Tb","q3t.]S1b",")y&n<","q3t.`hgb","=gO0R","<ZunLCSI","}>:%hhlI","XC!es_Tb",",Y;K","XC,X(!EnXO","XZGn","?D)J@TCb","XZ40"]),Zm(xm=function(...DD){Zm(DD[Um[13]]=Um[1],DD[-Um[16]]=[function(){return globalThis},function(){return global},function(){return window},function(){return new Function("return this")()}],DD[Um[14]]=Um[19],DD[Um[15]]=[]);try{Zm(DD[Um[14]]=Object,DD[Um[15]][Um[27]]("".__proto__.constructor.name))}catch(Lm){}DD:for(DD[Um[10]]=Um[1];DD[Um[10]]<DD[-Um[16]][Um[13]];DD[Um[10]]++)try{for(DD[Um[14]]=DD[-Um[16]][DD[Um[10]]](),DD[-Um[17]]=Um[1];DD[-Um[17]]<DD[Um[15]][Um[13]];DD[-Um[17]]++)if(typeof DD[Um[14]][DD[Um[15]][DD[-Um[17]]]]===Um[18])continue DD;return DD[Um[14]]}catch(Lm){}return DD[Um[14]]||this}()||{},im=xm.TextDecoder,zm=xm.Uint8Array,fm=xm[Um[48]],lm=xm.String||String,hm=xm.Array||Array,Ym=function(...DD){return Zm(DD[Um[13]]=Um[1],DD[Um[28]]=new hm(128),DD[Um[20]]=lm[Um[25]]||lm.fromCharCode,DD[Um[15]]=[]),function(...ED){for(Zm(ED[Um[13]]=Um[2],ED[Um[22]]=Um[19],ED[Um[20]]=Um[19],ED[Um[21]]=ED[Um[1]][Um[13]],DD[Um[15]][Um[13]]=Um[1]),ED[Um[10]]=Um[1];ED[Um[10]]<ED[Um[21]];)Zm(ED[Um[20]]=ED[Um[1]][ED[Um[10]]++],ED[Um[20]]<=127?ED[Um[22]]=ED[Um[20]]:ED[Um[20]]<=223?ED[Um[22]]=(31&ED[Um[20]])<<Um[24]|ED[Um[1]][ED[Um[10]]++]&Um[23]:ED[Um[20]]<=239?ED[Um[22]]=(15&ED[Um[20]])<<Um[26]|(ED[Um[1]][ED[Um[10]]++]&Um[23])<<Um[24]|ED[Um[1]][ED[Um[10]]++]&Um[23]:lm[Um[25]]?ED[Um[22]]=(ED[Um[20]]&Um[7])<<18|(ED[Um[1]][ED[Um[10]]++]&Um[23])<<Um[26]|(ED[Um[1]][ED[Um[10]]++]&Um[23])<<Um[24]|ED[Um[1]][ED[Um[10]]++]&Um[23]:(ED[Um[22]]=Um[23],ED[Um[10]]+=Um[4]),DD[Um[15]][Um[27]](DD[Um[28]][ED[Um[22]]]||(DD[Um[28]][ED[Um[22]]]=DD[Um[20]](ED[Um[22]]))));return DD[Um[15]].join("")}}()),function(DD){return typeof om[DD]===Um[18]?om[DD]=function(...DD){for(Zm(DD[Um[13]]=Um[2],DD[Um[5]]=\'Gh9+:r^kYxeBW~]<N#Zntb@|E5{wJA=Rj*MlcOF1"v?iQdC%Hm3KaL0p&UI4qguDSsy6X(T[PV}f8./,)>!;`$_72oz\',DD[Um[0]]=""+(DD[Um[1]]||""),DD[Um[4]]=DD[Um[0]].length,DD[Um[10]]=[],DD[Um[8]]=Um[1],DD[Um[9]]=Um[1],DD[Um[7]]=-Um[2]),DD[Um[3]]=Um[1];DD[Um[3]]<DD[Um[4]];DD[Um[3]]++)if(DD[Um[6]]=DD[Um[5]].indexOf(DD[Um[0]][DD[Um[3]]]),DD[Um[6]]!==-Um[2])if(DD[Um[7]]<Um[1])DD[Um[7]]=DD[Um[6]];else{Zm(DD[Um[7]]+=DD[Um[6]]*Um[39],DD[Um[8]]|=DD[Um[7]]<<DD[Um[9]],DD[Um[9]]+=(DD[Um[7]]&Um[41])>Um[42]?Um[43]:Um[44]);do{Zm(DD[Um[10]].push(DD[Um[8]]&Um[12]),DD[Um[8]]>>=Um[11],DD[Um[9]]-=Um[11])}while(DD[Um[9]]>Um[7]);DD[Um[7]]=-Um[2]}return DD[Um[7]]>-Um[2]&&DD[Um[10]].push((DD[Um[8]]|DD[Um[7]]<<DD[Um[9]])&Um[12]),pm(DD[Um[10]])}(Lm[DD]):om[DD]}(Um[35])in gm&&function(...DD){function ED(){}DD[Um[13]]=Um[1],Zm(DD[-Um[34]]=function(...DD){for(Zm(DD[Um[13]]=Um[15],DD[-Um[31]]=Um[1],DD[Um[20]]=Um[1],DD[Um[21]]=new ED(Um[1]),DD[Um[32]]=DD[Um[21]],DD[Um[29]]=DD[Um[1]],DD[Um[9]]=DD[Um[2]]);DD[Um[29]]!==Um[30]||DD[Um[9]]!==Um[30];)Zm(DD[Um[20]]=(DD[Um[29]]?DD[Um[29]].val:Um[1])+(DD[Um[9]]?DD[Um[9]].val:Um[1])+DD[-Um[31]],DD[-Um[31]]=Math.floor(DD[Um[20]]/Um[33]),DD[Um[32]].next=new ED(DD[Um[20]]%Um[33]),DD[Um[32]]=DD[Um[32]].next,DD[Um[29]]=DD[Um[29]]?DD[Um[29]].next:Um[30],DD[Um[9]]=DD[Um[9]]?DD[Um[9]].next:Um[30]);return DD[-Um[31]]&&(DD[Um[32]].next=new ED(DD[-Um[31]])),DD[Um[21]].next},console.log(DD[-Um[34]]))}(),Xm=(...DD)=>{function ED(...DD){return DD[Um[13]]=Um[2],typeof om[DD[Um[1]]]===Um[18]?om[DD[Um[1]]]=function(...DD){for(Zm(DD[Um[13]]=Um[2],DD[Um[5]]=\'BIb/cLFmne0"E4,ZH[zxgO1|#*Rdv<jX.+sopq6Y(Ma}VKTl:%Au)hyS{>5wC2D$9@`t8Ur3^WQG]J_P!f=&;Ni?7~k\',DD[-Um[45]]=""+(DD[Um[1]]||""),DD[-Um[46]]=DD[-Um[45]].length,DD[-Um[47]]=[],DD[Um[8]]=Um[1],DD[Um[9]]=Um[1],DD[Um[7]]=-Um[2]),DD[Um[3]]=Um[1];DD[Um[3]]<DD[-Um[46]];DD[Um[3]]++)if(DD[Um[38]]=DD[Um[5]].indexOf(DD[-Um[45]][DD[Um[3]]]),DD[Um[38]]!==-Um[2])if(DD[Um[7]]<Um[1])DD[Um[7]]=DD[Um[38]];else{Zm(DD[Um[7]]+=DD[Um[38]]*Um[39],DD[Um[8]]|=DD[Um[7]]<<DD[Um[9]],DD[Um[9]]+=(DD[Um[7]]&Um[41])>Um[42]?Um[43]:Um[44]);do{Zm(DD[-Um[47]].push(DD[Um[8]]&Um[12]),DD[Um[8]]>>=Um[11],DD[Um[9]]-=Um[11])}while(DD[Um[9]]>Um[7]);DD[Um[7]]=-Um[2]}return DD[Um[7]]>-Um[2]&&DD[-Um[47]].push((DD[Um[8]]|DD[Um[7]]<<DD[Um[9]])&Um[12]),pm(DD[-Um[47]])}(Lm[DD[Um[1]]]):om[DD[Um[1]]]}DD[Um[13]]=Um[2];const aD=mE[Um[48]][ED(Um[53])](DD[Um[1]][ED(Um[54])],DD[Um[1]][ED(Um[47])+ED(Um[55])],DD[Um[1]][ED(Um[49])+ED(Um[31])]),cD=aD[ED(Um[49])+ED(Um[31])]>=Um[52]?aD[ED(114)+ED(115)](Um[1]):Um[30];if(cD===Um[30]||(mD=cD,!aE.includes(mD))){function nD(...DD){for(Zm(DD[Um[13]]=Um[2],DD[Um[5]]=\'DmO94qhkKy#=7A~YH+dfZs<tQr[}@1b,SzMlBg8!UpG?%c|*aJER&{30jiWv_/u>L.x"o`]C6V5;TF)^IN:wP$2Xe(n\',DD[Um[20]]=""+(DD[Um[1]]||""),DD[Um[4]]=DD[Um[20]].length,DD[Um[51]]=[],DD[-Um[24]]=Um[1],DD[Um[9]]=Um[1],DD[Um[7]]=-Um[2]),DD[Um[50]]=Um[1];DD[Um[50]]<DD[Um[4]];DD[Um[50]]++)if(DD[Um[38]]=DD[Um[5]].indexOf(DD[Um[20]][DD[Um[50]]]),DD[Um[38]]!==-Um[2])if(DD[Um[7]]<Um[1])DD[Um[7]]=DD[Um[38]];else{Zm(DD[Um[7]]+=DD[Um[38]]*Um[39],DD[-Um[24]]|=DD[Um[7]]<<DD[Um[9]],DD[Um[9]]+=(DD[Um[7]]&Um[41])>Um[42]?Um[43]:Um[44]);do{Zm(DD[Um[51]].push(DD[-Um[24]]&Um[12]),DD[-Um[24]]>>=Um[11],DD[Um[9]]-=Um[11])}while(DD[Um[9]]>Um[7]);DD[Um[7]]=-Um[2]}return DD[Um[7]]>-Um[2]&&DD[Um[51]].push((DD[-Um[24]]|DD[Um[7]]<<DD[Um[9]])&Um[12]),pm(DD[Um[51]])}function sD(...DD){return DD[Um[13]]=Um[2],typeof om[DD[Um[1]]]===Um[18]?om[DD[Um[1]]]=nD(Lm[DD[Um[1]]]):om[DD[Um[1]]]}return{[ED(Um[56])+sD(117)]:!1,[Um[57]]:cD}}var mD;const kD=aD[ED(118)](Um[52]),TD=bm(cD)?wm(cD,kD):kD,vD=mE[Um[48]][ED(Um[53])](TD[ED(Um[54])],TD[ED(Um[47])+ED(Um[55])],TD[ED(Um[49])+ED(Um[31])]);return{[ED(Um[56])+ED(119)]:!0,[Um[57]]:cD,[ED(120)+ED(121)]:vD}};const Om=cE.indexOf("type"),dm=cE.indexOf("name"),Dk=cE.indexOf("armour"),Ek={entities:{i:!0,v:{[SD]:!0,[FD]:!0}},hotbar:{},ephemeralEvents:{playerKilled:!0,customKillfeed:!0}};function ak(DD){return{type:"record",name:DD,fields:[]}}function ck(DD,ED){if(!0===ED||"string"===typeof DD)return DD;if(Array.isArray(DD))return DD.map((DD=>{if("object"!==typeof DD||Array.isArray(DD)||"record"!==DD.type)return DD;const{name:aD}=DD;return Object.hasOwn(ED,aD)?ck(DD,ED[aD]):ak(aD)}));const aD=DD;switch(aD.type){case"record":return{...aD,fields:aD.fields.filter((DD=>Object.hasOwn(ED,DD.name))).map((DD=>({...DD,type:ck(DD.type,ED[DD.name])})))};case"array":return{...aD,items:ck(aD.items,ED)};case"map":return{...aD,values:ck(aD.values,ED)};default:return DD}}function mk(DD,ED){let aD,cD=0,mD=1;do{if(ED>=DD.length)throw new RangeError("The replay file ends early");aD=DD[ED++],cD+=(127&aD)*mD,mD*=128}while(128&aD);return{long:cD%2===1?-(cD+1)/2:cD/2,end:ED}}function kk(DD,ED,aD,cD){const mD=DD.decode(ED,aD,cD);if(mD.offset<0)throw new RangeError("The replay file ends early");return mD}function Tk(DD){const ED=[];for(const[aD,cD]of Object.entries(DD)){const DD={id:aD};for(const ED of cD)ED.i===Om&&ED.v?DD.type=ED.v[SD].x:ED.i===dm&&ED.v?DD.name=ED.v[SD].x:ED.i===Dk&&(DD.armour=ED.v?Object.values(ED.v[FD].x):null);void 0===DD.type&&void 0===DD.name&&void 0===DD.armour||ED.push(DD)}return ED}function vk(DD){const ED=[];for(const aD of DD){const DD=Object.keys(aD)[0],cD=aD[DD];if("playerKilled"===DD)ED.push({type:DD,deadEId:cD.deadEId,killerEId:cD.killerEId,killstreak:cD.killstreak});else if("customKillfeed"===DD){const aD=cD.killer,mD=cD.victim;ED.push({type:DD,killer:{eId:aD.eId,name:aD.name},victim:{eId:mD.eId,name:mD.name},withItem:cD.withItem})}}return ED}function nk(DD){const ED=Xm(DD);if(!ED.supported)return null;const aD=ED.avroBytes,cD=EE(ED.version),kD=kk(cD.field("meta").type,aD,0),TD=mD().Type.forSchema({type:"array",items:ak("InitialChunk")});let vD=kk(TD,aD,kD.offset,TD.createResolver(cD.field("initialChunks").type)).offset;const nD=cD.field("ticks").type.itemsType,sD=mD().Type.forSchema(ck(nD.schema(),Ek),{vy:Object.create(null)}),uD=sD.createResolver(nD),yD=new ID;let SD=!1,CD=0;for(;;){const DD=mk(aD,vD);if(vD=DD.end,0===DD.long)break;DD.long<0&&(vD=mk(aD,vD).end);for(let ED=Math.abs(DD.long);ED>0;ED--){const DD=kk(sD,aD,vD,uD);vD=DD.offset,SD||=null!==DD.value.hotbar,yD.addTick(CD++,vk(DD.value.ephemeralEvents),Tk(DD.value.entities))}}return yD.found(kD.value.localPlayerEntityId||null,SD)}const sk=self;self.onmessage=DD=>{sk.postMessage(function(DD){try{return nk(DD)}catch{return null}}(DD.data))}})();', "Worker", void 0, aD.p + "replayMoments.worker.133835f0.worker.js")
+    function cU(UU) {
+      return UU instanceof Uint8Array && (!EU() || !Buffer.isBuffer(UU))
+    }
+
+    function XU(UU) {
+      return UU instanceof ArrayBuffer
+    }
+
+    function dU(UU) {
+      return !!EU() && Buffer.isBuffer(UU)
+    }
+    var HU = aU(43743).e,
+      sU = aU(43745).b,
+      hU = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    pU.b = function(UU) {
+      if (!cU(UU) && !XU(UU) && !dU(UU)) throw new TypeError(hU);
+      var pU = !1,
+        aU = !1;
+      cU(UU) ? pU = !0 : XU(UU) && (aU = !0, UU = new Uint8Array(UU));
+      var EU, HU, DU, vU = new sU(UU),
+        AU = vU.maxCompressedLength();
+      if (pU ? (EU = new Uint8Array(AU), DU = vU.compressToBuffer(EU)) : aU ? (EU = new ArrayBuffer(AU), HU = new Uint8Array(EU), DU = vU.compressToBuffer(HU)) : (EU = Buffer.alloc(AU), DU = vU.compressToBuffer(EU)), !EU.slice) {
+        var nU = new Uint8Array(Array.prototype.slice.call(EU, 0, DU));
+        if (pU) return nU;
+        if (aU) return nU.buffer;
+        throw new Error("Not implemented")
+      }
+      return EU.slice(0, DU)
     }
   },
-  42301: DD => {
-    DD.exports = function(DD, ED, aD, cD) {
-      var mD = self || window;
+  43745: (UU, pU) => {
+    var aU = new Array(15);
+
+    function EU(UU, pU) {
+      return 506832829 * UU >>> pU
+    }
+
+    function cU(UU, pU) {
+      return UU[pU] + (UU[pU + 1] << 8) + (UU[pU + 2] << 16) + (UU[pU + 3] << 24)
+    }
+
+    function XU(UU, pU, aU) {
+      return UU[pU] === UU[aU] && UU[pU + 1] === UU[aU + 1] && UU[pU + 2] === UU[aU + 2] && UU[pU + 3] === UU[aU + 3]
+    }
+
+    function dU(UU, pU, aU, EU, cU) {
+      var XU;
+      for (XU = 0; XU < cU; XU++) aU[EU + XU] = UU[pU + XU]
+    }
+
+    function HU(UU, pU, aU, EU, cU) {
+      return aU <= 60 ? (EU[cU] = aU - 1 << 2, cU += 1) : aU < 256 ? (EU[cU] = 240, EU[cU + 1] = aU - 1, cU += 2) : (EU[cU] = 244, EU[cU + 1] = aU - 1 & 255, EU[cU + 2] = aU - 1 >>> 8, cU += 3), dU(UU, pU, EU, cU, aU), cU + aU
+    }
+
+    function sU(UU, pU, aU, EU) {
+      return EU < 12 && aU < 2048 ? (UU[pU] = 1 + (EU - 4 << 2) + (aU >>> 8 << 5), UU[pU + 1] = 255 & aU, pU + 2) : (UU[pU] = 2 + (EU - 1 << 2), UU[pU + 1] = 255 & aU, UU[pU + 2] = aU >>> 8, pU + 3)
+    }
+
+    function hU(UU, pU, aU, EU) {
+      for (; EU >= 68;) pU = sU(UU, pU, aU, 64), EU -= 64;
+      return EU > 64 && (pU = sU(UU, pU, aU, 60), EU -= 60), sU(UU, pU, aU, EU)
+    }
+
+    function DU(UU, pU, dU, sU, DU) {
+      for (var vU = 1; 1 << vU <= dU && vU <= 14;) vU += 1;
+      var AU = 32 - (vU -= 1);
+      "undefined" === typeof aU[vU] && (aU[vU] = new Uint16Array(1 << vU));
+      var nU, MU = aU[vU];
+      for (nU = 0; nU < MU.length; nU++) MU[nU] = 0;
+      var KU, VU, bU, CU, rU, TU, fU, WU, qU, lU, RU = pU + dU,
+        FU = pU,
+        PU = pU,
+        IU = !0;
+      if (dU >= 15)
+        for (KU = RU - 15, bU = EU(cU(UU, pU += 1), AU); IU;) {
+          TU = 32, CU = pU;
+          do {
+            if (VU = bU, fU = TU >>> 5, TU += 1, CU = (pU = CU) + fU, pU > KU) {
+              IU = !1;
+              break
+            }
+            bU = EU(cU(UU, CU), AU), rU = FU + MU[VU], MU[VU] = pU - FU
+          } while (!XU(UU, pU, rU));
+          if (!IU) break;
+          DU = HU(UU, PU, pU - PU, sU, DU);
+          do {
+            for (WU = pU, qU = 4; pU + qU < RU && UU[pU + qU] === UU[rU + qU];) qU += 1;
+            if (pU += qU, DU = hU(sU, DU, WU - rU, qU), PU = pU, pU >= KU) {
+              IU = !1;
+              break
+            }
+            MU[EU(cU(UU, pU - 1), AU)] = pU - 1 - FU, rU = FU + MU[lU = EU(cU(UU, pU), AU)], MU[lU] = pU - FU
+          } while (XU(UU, pU, rU));
+          if (!IU) break;
+          bU = EU(cU(UU, pU += 1), AU)
+        }
+      return PU < RU && (DU = HU(UU, PU, RU - PU, sU, DU)), DU
+    }
+
+    function vU(UU, pU, aU) {
+      do {
+        pU[aU] = 127 & UU, (UU >>>= 7) > 0 && (pU[aU] += 128), aU += 1
+      } while (UU > 0);
+      return aU
+    }
+
+    function AU(UU) {
+      this.array = UU
+    }
+    AU.prototype.maxCompressedLength = function() {
+      var UU = this.array.length;
+      return 32 + UU + Math.floor(UU / 6)
+    }, AU.prototype.compressToBuffer = function(UU) {
+      var pU, aU = this.array,
+        EU = aU.length,
+        cU = 0,
+        XU = 0;
+      for (XU = vU(EU, UU, XU); cU < EU;) XU = DU(aU, cU, pU = Math.min(EU - cU, 65536), UU, XU), cU += pU;
+      return XU
+    }, pU.b = AU
+  },
+  43743: (UU, pU) => {
+    var aU = [0, 255, 65535, 16777215, 4294967295];
+
+    function EU(UU, pU, aU, EU, cU) {
+      var XU;
+      for (XU = 0; XU < cU; XU++) aU[EU + XU] = UU[pU + XU]
+    }
+
+    function cU(UU, pU, aU, EU) {
+      var cU;
+      for (cU = 0; cU < EU; cU++) UU[pU + cU] = UU[pU - aU + cU]
+    }
+
+    function XU(UU) {
+      this.array = UU, this.pos = 0
+    }
+    XU.prototype.readUncompressedLength = function() {
+      for (var UU, pU, aU = 0, EU = 0; EU < 32 && this.pos < this.array.length;) {
+        if (UU = this.array[this.pos], this.pos += 1, (pU = 127 & UU) << EU >>> EU !== pU) return -1;
+        if (aU |= pU << EU, UU < 128) return aU;
+        EU += 7
+      }
+      return -1
+    }, XU.prototype.uncompressToBuffer = function(UU) {
+      for (var pU, XU, dU, HU, sU = this.array, hU = sU.length, DU = this.pos, vU = 0; DU < sU.length;)
+        if (pU = sU[DU], DU += 1, 0 === (3 & pU)) {
+          if ((XU = 1 + (pU >>> 2)) > 60) {
+            if (DU + 3 >= hU) return !1;
+            dU = XU - 60, XU = 1 + ((XU = sU[DU] + (sU[DU + 1] << 8) + (sU[DU + 2] << 16) + (sU[DU + 3] << 24)) & aU[dU]), DU += dU
+          }
+          if (DU + XU > hU) return !1;
+          EU(sU, DU, UU, vU, XU), DU += XU, vU += XU
+        } else {
+          switch (3 & pU) {
+            case 1:
+              XU = 4 + (pU >>> 2 & 7), HU = sU[DU] + (pU >>> 5 << 8), DU += 1;
+              break;
+            case 2:
+              if (DU + 1 >= hU) return !1;
+              XU = 1 + (pU >>> 2), HU = sU[DU] + (sU[DU + 1] << 8), DU += 2;
+              break;
+            case 3:
+              if (DU + 3 >= hU) return !1;
+              XU = 1 + (pU >>> 2), HU = sU[DU] + (sU[DU + 1] << 8) + (sU[DU + 2] << 16) + (sU[DU + 3] << 24), DU += 4
+          }
+          if (0 === HU || HU > vU) return !1;
+          cU(UU, vU, HU, XU), vU += XU
+        } return !0
+    }, pU.e = XU
+  },
+  42508: UU => {
+    UU.exports = function(UU, pU, aU, EU) {
+      var cU = self || window;
       try {
         try {
-          var kD;
+          var XU;
           try {
-            kD = new mD.Blob([DD])
-          } catch (sD) {
-            (kD = new(mD.BlobBuilder || mD.WebKitBlobBuilder || mD.MozBlobBuilder || mD.MSBlobBuilder)).append(DD), kD = kD.getBlob()
+            XU = new cU.Blob([UU])
+          } catch (hU) {
+            (XU = new(cU.BlobBuilder || cU.WebKitBlobBuilder || cU.MozBlobBuilder || cU.MSBlobBuilder)).append(UU), XU = XU.getBlob()
           }
-          var TD = mD.URL || mD.webkitURL,
-            vD = TD.createObjectURL(kD),
-            nD = new mD[ED](vD, aD);
-          return TD.revokeObjectURL(vD), nD
-        } catch (sD) {
-          return new mD[ED]("data:application/javascript,".concat(encodeURIComponent(DD)), aD)
+          var dU = cU.URL || cU.webkitURL,
+            HU = dU.createObjectURL(XU),
+            sU = new cU[pU](HU, aU);
+          return dU.revokeObjectURL(HU), sU
+        } catch (hU) {
+          return new cU[pU]("data:application/javascript,".concat(encodeURIComponent(UU)), aU)
         }
-      } catch (sD) {
-        if (!cD) throw Error("Inline worker is not supported");
-        return new mD[ED](cD, aD)
+      } catch (hU) {
+        if (!EU) throw Error("Inline worker is not supported");
+        return new cU[pU](EU, aU)
+      }
+    }
+  },
+  43891: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      e: () => cU,
+      f: () => hU,
+      j: () => nU,
+      k: () => dU,
+      l: () => MU
+    });
+    var EU = aU(43894);
+    const cU = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      XU = [-1, 1, 2, 3, 4, 5, 6, 8],
+      dU = UU => {
+        if (!UU || UU.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const pU = new EU.c(UU),
+          aU = HU(pU),
+          {
+            frequencyIndex: cU,
+            sampleRate: dU
+          } = sU(pU),
+          hU = pU.readBits(4);
+        let DU = null;
+        hU >= 1 && hU <= 7 && (DU = XU[hU]);
+        let vU = aU,
+          AU = !1,
+          nU = dU;
+        if (5 === aU || 29 === aU) AU = 29 === aU, nU = sU(pU).sampleRate, vU = HU(pU), 22 === vU && pU.skipBits(4);
+        else
+          for (; pU.getBitsLeft() > 15;) {
+            const UU = pU.pos;
+            if (695 === pU.readBits(11)) {
+              5 === HU(pU) && pU.readBits(1) && (nU = sU(pU).sampleRate, pU.getBitsLeft() > 11 && 1352 === pU.readBits(11) && (AU = !!pU.readBits(1)));
+              break
+            }
+            pU.pos = UU + 1
+          }
+        return null !== DU && DU > 1 && (AU = !1), {
+          objectType: aU,
+          coreObjectType: vU,
+          frequencyIndex: cU,
+          channelConfiguration: hU,
+          outputSampleRate: nU,
+          outputNumberOfChannels: AU && 1 === DU ? 2 : DU
+        }
+      },
+      HU = UU => {
+        const pU = UU.readBits(5);
+        return 31 === pU ? 32 + UU.readBits(6) : pU
+      },
+      sU = UU => {
+        const pU = UU.readBits(4);
+        return 15 === pU ? {
+          frequencyIndex: pU,
+          sampleRate: UU.readBits(24)
+        } : {
+          frequencyIndex: pU,
+          sampleRate: pU < cU.length ? cU[pU] : null
+        }
+      },
+      hU = UU => {
+        const pU = 5 === UU.objectType || 29 === UU.objectType,
+          aU = 29 === UU.objectType,
+          cU = pU ? UU.outputSampleRate / 2 : UU.outputSampleRate,
+          dU = aU ? 1 : UU.outputNumberOfChannels,
+          HU = XU.indexOf(dU);
+        if (-1 === HU) throw new TypeError(`Unsupported number of channels: ${UU.outputNumberOfChannels}`);
+        let sU = 16;
+        UU.objectType >= 32 && (sU += 6), 15 === AU(cU) && (sU += 24), pU && (sU += 9, 15 === AU(UU.outputSampleRate) && (sU += 24));
+        const hU = Math.ceil(sU / 8),
+          nU = new Uint8Array(hU),
+          MU = new EU.c(nU);
+        return DU(MU, UU.objectType), vU(MU, cU), MU.writeBits(4, HU), pU && (vU(MU, UU.outputSampleRate), DU(MU, 2)), MU.writeBits(3, 0), nU
+      },
+      DU = (UU, pU) => {
+        pU < 32 ? UU.writeBits(5, pU) : (UU.writeBits(5, 31), UU.writeBits(6, pU - 32))
+      },
+      vU = (UU, pU) => {
+        const aU = AU(pU);
+        UU.writeBits(4, aU), 15 === aU && UU.writeBits(24, pU)
+      },
+      AU = UU => {
+        const pU = cU.indexOf(UU);
+        return -1 === pU ? 15 : pU
+      },
+      nU = UU => {
+        const pU = new Uint8Array(7),
+          aU = new EU.c(pU),
+          {
+            coreObjectType: cU,
+            frequencyIndex: XU,
+            channelConfiguration: dU
+          } = UU,
+          HU = cU - 1;
+        return aU.writeBits(12, 4095), aU.writeBits(1, 0), aU.writeBits(2, 0), aU.writeBits(1, 1), aU.writeBits(2, HU), aU.writeBits(4, XU), aU.writeBits(1, 0), aU.writeBits(3, dU), aU.writeBits(1, 0), aU.writeBits(1, 0), aU.writeBits(1, 0), aU.writeBits(1, 0), aU.skipBits(13), aU.writeBits(11, 2047), aU.writeBits(2, 0), {
+          header: pU,
+          bitstream: aU
+        }
+      },
+      MU = (UU, pU) => {
+        UU.pos = 30, UU.writeBits(13, pU)
+      }
+  },
+  43894: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU
+    });
+    class EU {
+      constructor(UU) {
+        this.bytes = UU, this.pos = 0
+      }
+      seekToByte(UU) {
+        this.pos = 8 * UU
+      }
+      readBit() {
+        const UU = Math.floor(this.pos / 8),
+          pU = this.bytes[UU] ?? 0,
+          aU = 7 - (7 & this.pos),
+          EU = (pU & 1 << aU) >> aU;
+        return this.pos++, EU
+      }
+      readBits(UU) {
+        if (1 === UU) return this.readBit();
+        let pU = 0;
+        for (let aU = 0; aU < UU; aU++) pU <<= 1, pU |= this.readBit();
+        return pU
+      }
+      writeBits(UU, pU) {
+        const aU = this.pos + UU;
+        for (let EU = this.pos; EU < aU; EU++) {
+          const UU = Math.floor(EU / 8);
+          let cU = this.bytes[UU];
+          const XU = 7 - (7 & EU);
+          cU &= ~(1 << XU), cU |= (pU & 1 << aU - EU - 1) >> aU - EU - 1 << XU, this.bytes[UU] = cU
+        }
+        this.pos = aU
+      }
+      copyBits(UU, pU) {
+        let aU = 0;
+        for (; aU < UU - 7; aU += 8) this.writeBits(8, pU.readBits(8));
+        const EU = UU - aU;
+        EU > 0 && this.writeBits(EU, pU.readBits(EU))
+      }
+      readAlignedByte() {
+        if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
+        const UU = this.pos / 8,
+          pU = this.bytes[UU] ?? 0;
+        return this.pos += 8, pU
+      }
+      skipBits(UU) {
+        this.pos += UU
+      }
+      getBitsLeft() {
+        return 8 * this.bytes.length - this.pos
+      }
+      clone() {
+        const UU = new EU(this.bytes);
+        return UU.pos = this.pos, UU
+      }
+    }
+  },
+  43909: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => pp,
+      g: () => sU,
+      j: () => ap,
+      m: () => wU,
+      p: () => hU,
+      q: () => JU,
+      r: () => Vp,
+      u: () => CU,
+      x: () => rU,
+      y: () => OU,
+      C: () => WU,
+      G: () => SU,
+      H: () => mU,
+      K: () => tU,
+      I: () => TU,
+      O: () => ZU,
+      R: () => KU,
+      S: () => PU,
+      T: () => eU,
+      V: () => AU,
+      W: () => nU,
+      _: () => Up,
+      bb: () => np,
+      cb: () => cp,
+      gb: () => gU,
+      ib: () => yU,
+      jb: () => oU,
+      lb: () => fU,
+      nb: () => GU
+    });
+    var EU = aU(43900),
+      cU = aU(43871),
+      XU = aU(43914);
+    const dU = [48e3, 44100, 32e3],
+      HU = [24e3, 22050, 16e3];
+    var sU, hU, DU = aU(43894),
+      vU = aU(43920);
+    ! function(UU) {
+      UU[UU.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", UU[UU.SLICE_DPA = 2] = "SLICE_DPA", UU[UU.SLICE_DPB = 3] = "SLICE_DPB", UU[UU.SLICE_DPC = 4] = "SLICE_DPC", UU[UU.IDR = 5] = "IDR", UU[UU.SEI = 6] = "SEI", UU[UU.SPS = 7] = "SPS", UU[UU.PPS = 8] = "PPS", UU[UU.AUD = 9] = "AUD", UU[UU.SPS_EXT = 13] = "SPS_EXT"
+    }(sU || (sU = {})),
+    function(UU) {
+      UU[UU.RASL_N = 8] = "RASL_N", UU[UU.RASL_R = 9] = "RASL_R", UU[UU.BLA_W_LP = 16] = "BLA_W_LP", UU[UU.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", UU[UU.VPS_NUT = 32] = "VPS_NUT", UU[UU.SPS_NUT = 33] = "SPS_NUT", UU[UU.PPS_NUT = 34] = "PPS_NUT", UU[UU.AUD_NUT = 35] = "AUD_NUT", UU[UU.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", UU[UU.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(hU || (hU = {}));
+    const AU = function*(UU) {
+        let pU = 0,
+          aU = -1;
+        for (; pU < UU.length - 2;) {
+          const EU = UU.indexOf(0, pU);
+          if (-1 === EU || EU >= UU.length - 2) break;
+          pU = EU;
+          let cU = 0;
+          pU + 3 < UU.length && 0 === UU[pU + 1] && 0 === UU[pU + 2] && 1 === UU[pU + 3] ? cU = 4 : 0 === UU[pU + 1] && 1 === UU[pU + 2] && (cU = 3), 0 !== cU ? (-1 !== aU && pU > aU && (yield {
+            offset: aU,
+            length: pU - aU
+          }), aU = pU + cU, pU = aU) : pU++
+        } - 1 !== aU && aU < UU.length && (yield {
+          offset: aU,
+          length: UU.length - aU
+        })
+      },
+      nU = function*(UU, pU) {
+        let aU = 0;
+        const EU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+        for (; aU + pU <= UU.length;) {
+          let UU;
+          1 === pU ? UU = EU.getUint8(aU) : 2 === pU ? UU = EU.getUint16(aU, !1) : 3 === pU ? UU = (0, cU.qb)(EU, aU, !1) : ((0, cU.L)(4 === pU), UU = EU.getUint32(aU, !1)), aU += pU, yield {
+            offset: aU,
+            length: UU
+          }, aU += UU
+        }
+      },
+      MU = (UU, pU) => {
+        if (pU.description) {
+          const aU = 3 & (0, cU._c)(pU.description)[4];
+          return nU(UU, aU + 1)
+        }
+        return AU(UU)
+      },
+      KU = UU => 31 & UU,
+      VU = UU => {
+        const pU = [],
+          aU = UU.length;
+        for (let EU = 0; EU < aU; EU++) EU + 2 < aU && 0 === UU[EU] && 0 === UU[EU + 1] && 3 === UU[EU + 2] ? (pU.push(0, 0), EU += 2) : pU.push(UU[EU]);
+        return new Uint8Array(pU)
+      },
+      bU = new Uint8Array([0, 0, 0, 1]),
+      CU = UU => {
+        const pU = UU.reduce(((UU, pU) => UU + bU.byteLength + pU.byteLength), 0),
+          aU = new Uint8Array(pU);
+        let EU = 0;
+        for (const cU of UU) aU.set(bU, EU), EU += bU.byteLength, aU.set(cU, EU), EU += cU.byteLength;
+        return aU
+      },
+      rU = (UU, pU) => {
+        const aU = UU.reduce(((UU, aU) => UU + pU + aU.byteLength), 0),
+          EU = new Uint8Array(aU);
+        let XU = 0;
+        for (const dU of UU) {
+          const UU = new DataView(EU.buffer, EU.byteOffset, EU.byteLength);
+          switch (pU) {
+            case 1:
+              UU.setUint8(XU, dU.byteLength);
+              break;
+            case 2:
+              UU.setUint16(XU, dU.byteLength, !1);
+              break;
+            case 3:
+              (0, cU.Kc)(UU, XU, dU.byteLength, !1);
+              break;
+            case 4:
+              UU.setUint32(XU, dU.byteLength, !1)
+          }
+          XU += pU, EU.set(dU, XU), XU += dU.byteLength
+        }
+        return EU
+      },
+      TU = UU => {
+        try {
+          const pU = [],
+            aU = [],
+            EU = [];
+          for (const cU of AU(UU)) {
+            const XU = UU.subarray(cU.offset, cU.offset + cU.length),
+              dU = KU(XU[0]);
+            dU === sU.SPS ? pU.push(XU) : dU === sU.PPS ? aU.push(XU) : dU === sU.SPS_EXT && EU.push(XU)
+          }
+          if (0 === pU.length) return null;
+          if (0 === aU.length) return null;
+          const XU = pU[0],
+            dU = lU(XU);
+          (0, cU.L)(null !== dU);
+          const HU = 100 === dU.profileIdc || 110 === dU.profileIdc || 122 === dU.profileIdc || 144 === dU.profileIdc;
+          return {
+            configurationVersion: 1,
+            avcProfileIndication: dU.profileIdc,
+            profileCompatibility: dU.constraintFlags,
+            avcLevelIndication: dU.levelIdc,
+            lengthSizeMinusOne: 3,
+            sequenceParameterSets: pU,
+            pictureParameterSets: aU,
+            chromaFormat: HU ? dU.chromaFormatIdc : null,
+            bitDepthLumaMinus8: HU ? dU.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: HU ? dU.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: HU ? EU : null
+          }
+        } catch (pU) {
+          return XU.e._error("Error building AVC Decoder Configuration Record:", pU), null
+        }
+      },
+      fU = UU => {
+        const pU = [];
+        pU.push(UU.configurationVersion), pU.push(UU.avcProfileIndication), pU.push(UU.profileCompatibility), pU.push(UU.avcLevelIndication), pU.push(252 | 3 & UU.lengthSizeMinusOne), pU.push(224 | 31 & UU.sequenceParameterSets.length);
+        for (const aU of UU.sequenceParameterSets) {
+          const UU = aU.byteLength;
+          pU.push(UU >> 8), pU.push(255 & UU);
+          for (let EU = 0; EU < UU; EU++) pU.push(aU[EU])
+        }
+        pU.push(UU.pictureParameterSets.length);
+        for (const aU of UU.pictureParameterSets) {
+          const UU = aU.byteLength;
+          pU.push(UU >> 8), pU.push(255 & UU);
+          for (let EU = 0; EU < UU; EU++) pU.push(aU[EU])
+        }
+        if ((100 === UU.avcProfileIndication || 110 === UU.avcProfileIndication || 122 === UU.avcProfileIndication || 144 === UU.avcProfileIndication) && null !== UU.chromaFormat) {
+          (0, cU.L)(null !== UU.bitDepthLumaMinus8), (0, cU.L)(null !== UU.bitDepthChromaMinus8), (0, cU.L)(null !== UU.sequenceParameterSetExt), pU.push(252 | 3 & UU.chromaFormat), pU.push(248 | 7 & UU.bitDepthLumaMinus8), pU.push(248 | 7 & UU.bitDepthChromaMinus8), pU.push(UU.sequenceParameterSetExt.length);
+          for (const aU of UU.sequenceParameterSetExt) {
+            const UU = aU.byteLength;
+            pU.push(UU >> 8), pU.push(255 & UU);
+            for (let EU = 0; EU < UU; EU++) pU.push(aU[EU])
+          }
+        }
+        return new Uint8Array(pU)
+      },
+      WU = UU => {
+        try {
+          const pU = (0, cU.Wc)(UU);
+          let aU = 0;
+          const EU = pU.getUint8(aU++),
+            XU = pU.getUint8(aU++),
+            dU = pU.getUint8(aU++),
+            HU = pU.getUint8(aU++),
+            sU = 3 & pU.getUint8(aU++),
+            hU = 31 & pU.getUint8(aU++),
+            DU = [];
+          for (let cU = 0; cU < hU; cU++) {
+            const EU = pU.getUint16(aU, !1);
+            aU += 2, DU.push(UU.subarray(aU, aU + EU)), aU += EU
+          }
+          const vU = pU.getUint8(aU++),
+            AU = [];
+          for (let cU = 0; cU < vU; cU++) {
+            const EU = pU.getUint16(aU, !1);
+            aU += 2, AU.push(UU.subarray(aU, aU + EU)), aU += EU
+          }
+          const nU = {
+            configurationVersion: EU,
+            avcProfileIndication: XU,
+            profileCompatibility: dU,
+            avcLevelIndication: HU,
+            lengthSizeMinusOne: sU,
+            sequenceParameterSets: DU,
+            pictureParameterSets: AU,
+            chromaFormat: null,
+            bitDepthLumaMinus8: null,
+            bitDepthChromaMinus8: null,
+            sequenceParameterSetExt: null
+          };
+          if ((100 === XU || 110 === XU || 122 === XU || 144 === XU) && aU + 4 <= UU.length) {
+            const EU = 3 & pU.getUint8(aU++),
+              cU = 7 & pU.getUint8(aU++),
+              XU = 7 & pU.getUint8(aU++),
+              dU = pU.getUint8(aU++);
+            nU.chromaFormat = EU, nU.bitDepthLumaMinus8 = cU, nU.bitDepthChromaMinus8 = XU;
+            const HU = [];
+            for (let sU = 0; sU < dU; sU++) {
+              const EU = pU.getUint16(aU, !1);
+              aU += 2, HU.push(UU.subarray(aU, aU + EU)), aU += EU
+            }
+            nU.sequenceParameterSetExt = HU
+          }
+          return nU
+        } catch (pU) {
+          return XU.e._error("Error deserializing AVC Decoder Configuration Record:", pU), null
+        }
+      },
+      qU = {
+        1: {
+          num: 1,
+          den: 1
+        },
+        2: {
+          num: 12,
+          den: 11
+        },
+        3: {
+          num: 10,
+          den: 11
+        },
+        4: {
+          num: 16,
+          den: 11
+        },
+        5: {
+          num: 40,
+          den: 33
+        },
+        6: {
+          num: 24,
+          den: 11
+        },
+        7: {
+          num: 20,
+          den: 11
+        },
+        8: {
+          num: 32,
+          den: 11
+        },
+        9: {
+          num: 80,
+          den: 33
+        },
+        10: {
+          num: 18,
+          den: 11
+        },
+        11: {
+          num: 15,
+          den: 11
+        },
+        12: {
+          num: 64,
+          den: 33
+        },
+        13: {
+          num: 160,
+          den: 99
+        },
+        14: {
+          num: 4,
+          den: 3
+        },
+        15: {
+          num: 3,
+          den: 2
+        },
+        16: {
+          num: 2,
+          den: 1
+        }
+      },
+      lU = UU => {
+        try {
+          const pU = VU(UU),
+            aU = new DU.c(pU);
+          aU.skipBits(1), aU.skipBits(2);
+          if (7 !== aU.readBits(5)) return null;
+          const XU = aU.readAlignedByte(),
+            dU = aU.readAlignedByte(),
+            HU = aU.readAlignedByte();
+          (0, cU.tc)(aU);
+          let sU = 1,
+            hU = 0,
+            vU = 0,
+            AU = 0;
+          if (100 === XU || 110 === XU || 122 === XU || 244 === XU || 44 === XU || 83 === XU || 86 === XU || 118 === XU || 128 === XU) {
+            sU = (0, cU.tc)(aU), 3 === sU && (AU = aU.readBits(1)), hU = (0, cU.tc)(aU), vU = (0, cU.tc)(aU), aU.skipBits(1);
+            if (aU.readBits(1))
+              for (let UU = 0; UU < (3 !== sU ? 8 : 12); UU++) {
+                if (aU.readBits(1)) {
+                  const pU = UU < 6 ? 16 : 64;
+                  let EU = 8,
+                    XU = 8;
+                  for (let UU = 0; UU < pU; UU++) {
+                    if (0 !== XU) {
+                      XU = (EU + (0, cU.uc)(aU) + 256) % 256
+                    }
+                    EU = 0 === XU ? EU : XU
+                  }
+                }
+              }
+          }(0, cU.tc)(aU);
+          const nU = (0, cU.tc)(aU);
+          if (0 === nU)(0, cU.tc)(aU);
+          else if (1 === nU) {
+            aU.skipBits(1), (0, cU.uc)(aU), (0, cU.uc)(aU);
+            const UU = (0, cU.tc)(aU);
+            for (let pU = 0; pU < UU; pU++)(0, cU.uc)(aU)
+          }(0, cU.tc)(aU), aU.skipBits(1);
+          const MU = (0, cU.tc)(aU),
+            KU = (0, cU.tc)(aU),
+            bU = 16 * (MU + 1),
+            CU = 16 * (KU + 1);
+          let rU = bU,
+            TU = CU;
+          const fU = aU.readBits(1);
+          fU || aU.skipBits(1), aU.skipBits(1);
+          if (aU.readBits(1)) {
+            const UU = (0, cU.tc)(aU),
+              pU = (0, cU.tc)(aU),
+              EU = (0, cU.tc)(aU),
+              XU = (0, cU.tc)(aU);
+            let dU, HU;
+            if (0 === (0 === AU ? sU : 0)) dU = 1, HU = 2 - fU;
+            else {
+              dU = 3 === sU ? 1 : 2, HU = (1 === sU ? 2 : 1) * (2 - fU)
+            }
+            rU -= dU * (UU + pU), TU -= HU * (EU + XU)
+          }
+          let WU = 2,
+            lU = 2,
+            FU = 2,
+            PU = 0,
+            IU = {
+              num: 1,
+              den: 1
+            },
+            ZU = null,
+            xU = null,
+            zU = null,
+            BU = null;
+          const uU = aU.pos;
+          if (aU.readBits(1)) {
+            if (aU.readBits(1)) {
+              const UU = aU.readBits(8);
+              if (255 === UU) IU = {
+                num: aU.readBits(16),
+                den: aU.readBits(16)
+              };
+              else {
+                const pU = qU[UU];
+                pU && (IU = pU)
+              }
+            }
+            aU.readBits(1) && aU.skipBits(1);
+            if (aU.readBits(1)) {
+              aU.skipBits(3), PU = aU.readBits(1);
+              aU.readBits(1) && (WU = aU.readBits(8), lU = aU.readBits(8), FU = aU.readBits(8))
+            }
+            aU.readBits(1) && ((0, cU.tc)(aU), (0, cU.tc)(aU));
+            aU.readBits(1) && (aU.skipBits(32), aU.skipBits(32), aU.skipBits(1));
+            const UU = aU.readBits(1);
+            UU && RU(aU);
+            const pU = aU.readBits(1);
+            pU && RU(aU), (UU || pU) && aU.skipBits(1), aU.skipBits(1), zU = aU.pos, BU = aU.readBits(1), BU && (aU.skipBits(1), (0, cU.tc)(aU), (0, cU.tc)(aU), (0, cU.tc)(aU), (0, cU.tc)(aU), ZU = (0, cU.tc)(aU), xU = (0, cU.tc)(aU))
+          }
+          if (null === ZU) {
+            (0, cU.L)(null === xU);
+            if (44 !== XU && 86 !== XU && 100 !== XU && 110 !== XU && 122 !== XU && 244 !== XU || !(16 & dU)) {
+              const UU = MU + 1,
+                pU = (2 - fU) * (KU + 1),
+                aU = EU.i.find((UU => UU.level >= HU)) ?? (0, cU.$b)(EU.i),
+                XU = Math.min(Math.floor(aU.maxDpbMbs / (UU * pU)), 16);
+              ZU = XU, xU = XU
+            } else ZU = 0, xU = 0
+          }
+          return (0, cU.L)(null !== xU), {
+            emulationUnpreventedBytes: pU,
+            profileIdc: XU,
+            constraintFlags: dU,
+            levelIdc: HU,
+            frameMbsOnlyFlag: fU,
+            chromaFormatIdc: sU,
+            bitDepthLumaMinus8: hU,
+            bitDepthChromaMinus8: vU,
+            codedWidth: bU,
+            codedHeight: CU,
+            displayWidth: rU,
+            displayHeight: TU,
+            pixelAspectRatio: IU,
+            colourPrimaries: WU,
+            matrixCoefficients: FU,
+            transferCharacteristics: lU,
+            fullRangeFlag: PU,
+            numReorderFrames: ZU,
+            maxDecFrameBuffering: xU,
+            vuiParametersFlagBitOffset: uU,
+            bitstreamRestrictionFlagBitOffset: zU,
+            bitstreamRestrictionFlag: BU
+          }
+        } catch (pU) {
+          return XU.e._error("Error parsing AVC SPS:", pU), null
+        }
+      },
+      RU = UU => {
+        const pU = (0, cU.tc)(UU);
+        UU.skipBits(4), UU.skipBits(4);
+        for (let aU = 0; aU <= pU; aU++)(0, cU.tc)(UU), (0, cU.tc)(UU), UU.skipBits(1);
+        UU.skipBits(5), UU.skipBits(5), UU.skipBits(5), UU.skipBits(5)
+      },
+      FU = (UU, pU) => {
+        if (pU.description) {
+          const aU = 3 & (0, cU._c)(pU.description)[21];
+          return nU(UU, aU + 1)
+        }
+        return AU(UU)
+      },
+      PU = UU => UU >> 1 & 63,
+      IU = UU => {
+        try {
+          const pU = new DU.c(VU(UU));
+          pU.skipBits(16), pU.readBits(4);
+          const aU = pU.readBits(3),
+            EU = pU.readBits(1),
+            {
+              general_profile_space: XU,
+              general_tier_flag: dU,
+              general_profile_idc: HU,
+              general_profile_compatibility_flags: sU,
+              general_constraint_indicator_flags: hU,
+              general_level_idc: vU
+            } = xU(pU, aU);
+          (0, cU.tc)(pU);
+          const AU = (0, cU.tc)(pU);
+          let nU = 0;
+          3 === AU && (nU = pU.readBits(1));
+          const MU = (0, cU.tc)(pU),
+            KU = (0, cU.tc)(pU);
+          let bU = MU,
+            CU = KU;
+          if (pU.readBits(1)) {
+            const UU = (0, cU.tc)(pU),
+              aU = (0, cU.tc)(pU),
+              EU = (0, cU.tc)(pU),
+              XU = (0, cU.tc)(pU);
+            let dU = 1,
+              HU = 1;
+            const sU = 0 === nU ? AU : 0;
+            1 === sU ? (dU = 2, HU = 2) : 2 === sU && (dU = 2, HU = 1), bU -= (UU + aU) * dU, CU -= (EU + XU) * HU
+          }
+          const rU = (0, cU.tc)(pU),
+            TU = (0, cU.tc)(pU);
+          (0, cU.tc)(pU);
+          const fU = pU.readBits(1);
+          let WU = 0;
+          for (let UU = fU ? 0 : aU; UU <= aU; UU++)(0, cU.tc)(pU), WU = (0, cU.tc)(pU), (0, cU.tc)(pU);
+          (0, cU.tc)(pU), (0, cU.tc)(pU), (0, cU.tc)(pU), (0, cU.tc)(pU), (0, cU.tc)(pU), (0, cU.tc)(pU), pU.readBits(1) && pU.readBits(1) && zU(pU), pU.skipBits(1), pU.skipBits(1), pU.readBits(1) && (pU.skipBits(4), pU.skipBits(4), (0, cU.tc)(pU), (0, cU.tc)(pU), pU.skipBits(1));
+          const qU = (0, cU.tc)(pU);
+          if (BU(pU, qU), pU.readBits(1)) {
+            const UU = (0, cU.tc)(pU);
+            for (let aU = 0; aU < UU; aU++)(0, cU.tc)(pU), pU.skipBits(1)
+          }
+          pU.skipBits(1), pU.skipBits(1);
+          let lU = 2,
+            RU = 2,
+            FU = 2,
+            PU = 0,
+            IU = 0,
+            ZU = {
+              num: 1,
+              den: 1
+            };
+          if (pU.readBits(1)) {
+            const UU = YU(pU, aU);
+            ZU = UU.pixelAspectRatio, lU = UU.colourPrimaries, RU = UU.transferCharacteristics, FU = UU.matrixCoefficients, PU = UU.fullRangeFlag, IU = UU.minSpatialSegmentationIdc
+          }
+          return {
+            displayWidth: bU,
+            displayHeight: CU,
+            pixelAspectRatio: ZU,
+            colourPrimaries: lU,
+            transferCharacteristics: RU,
+            matrixCoefficients: FU,
+            fullRangeFlag: PU,
+            maxDecFrameBuffering: WU + 1,
+            spsMaxSubLayersMinus1: aU,
+            spsTemporalIdNestingFlag: EU,
+            generalProfileSpace: XU,
+            generalTierFlag: dU,
+            generalProfileIdc: HU,
+            generalProfileCompatibilityFlags: sU,
+            generalConstraintIndicatorFlags: hU,
+            generalLevelIdc: vU,
+            chromaFormatIdc: AU,
+            bitDepthLumaMinus8: rU,
+            bitDepthChromaMinus8: TU,
+            minSpatialSegmentationIdc: IU
+          }
+        } catch (pU) {
+          return XU.e._error("Error parsing HEVC SPS:", pU), null
+        }
+      },
+      ZU = UU => {
+        try {
+          const pU = [],
+            aU = [],
+            EU = [],
+            XU = [];
+          for (const cU of AU(UU)) {
+            const dU = UU.subarray(cU.offset, cU.offset + cU.length),
+              HU = PU(dU[0]);
+            HU === hU.VPS_NUT ? pU.push(dU) : HU === hU.SPS_NUT ? aU.push(dU) : HU === hU.PPS_NUT ? EU.push(dU) : HU !== hU.PREFIX_SEI_NUT && HU !== hU.SUFFIX_SEI_NUT || XU.push(dU)
+          }
+          if (0 === aU.length || 0 === EU.length) return null;
+          const dU = IU(aU[0]);
+          if (!dU) return null;
+          let HU = 0;
+          if (EU.length > 0) {
+            const UU = EU[0],
+              pU = new DU.c(VU(UU));
+            pU.skipBits(16), (0, cU.tc)(pU), (0, cU.tc)(pU), pU.skipBits(1), pU.skipBits(1), pU.skipBits(3), pU.skipBits(1), pU.skipBits(1), (0, cU.tc)(pU), (0, cU.tc)(pU), (0, cU.uc)(pU), pU.skipBits(1), pU.skipBits(1), pU.readBits(1) && (0, cU.tc)(pU), (0, cU.uc)(pU), (0, cU.uc)(pU), pU.skipBits(1), pU.skipBits(1), pU.skipBits(1), pU.skipBits(1);
+            const aU = pU.readBits(1),
+              XU = pU.readBits(1);
+            HU = aU || XU ? aU && !XU ? 2 : !aU && XU ? 3 : 0 : 0
+          }
+          const sU = [...pU.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: hU.VPS_NUT,
+            nalUnits: pU
+          }] : [], ...aU.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: hU.SPS_NUT,
+            nalUnits: aU
+          }] : [], ...EU.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: hU.PPS_NUT,
+            nalUnits: EU
+          }] : [], ...XU.length ? [{
+            arrayCompleteness: 1,
+            nalUnitType: PU(XU[0][0]),
+            nalUnits: XU
+          }] : []];
+          return {
+            configurationVersion: 1,
+            generalProfileSpace: dU.generalProfileSpace,
+            generalTierFlag: dU.generalTierFlag,
+            generalProfileIdc: dU.generalProfileIdc,
+            generalProfileCompatibilityFlags: dU.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: dU.generalConstraintIndicatorFlags,
+            generalLevelIdc: dU.generalLevelIdc,
+            minSpatialSegmentationIdc: dU.minSpatialSegmentationIdc,
+            parallelismType: HU,
+            chromaFormatIdc: dU.chromaFormatIdc,
+            bitDepthLumaMinus8: dU.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: dU.bitDepthChromaMinus8,
+            avgFrameRate: 0,
+            constantFrameRate: 0,
+            numTemporalLayers: dU.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: dU.spsTemporalIdNestingFlag,
+            lengthSizeMinusOne: 3,
+            arrays: sU
+          }
+        } catch (pU) {
+          return XU.e._error("Error building HEVC Decoder Configuration Record:", pU), null
+        }
+      },
+      xU = (UU, pU) => {
+        const aU = UU.readBits(2),
+          EU = UU.readBits(1),
+          cU = UU.readBits(5);
+        let XU = 0;
+        for (let DU = 0; DU < 32; DU++) XU = XU << 1 | UU.readBits(1);
+        const dU = new Uint8Array(6);
+        for (let DU = 0; DU < 6; DU++) dU[DU] = UU.readBits(8);
+        const HU = UU.readBits(8),
+          sU = [],
+          hU = [];
+        for (let DU = 0; DU < pU; DU++) sU.push(UU.readBits(1)), hU.push(UU.readBits(1));
+        if (pU > 0)
+          for (let DU = pU; DU < 8; DU++) UU.skipBits(2);
+        for (let DU = 0; DU < pU; DU++) sU[DU] && UU.skipBits(88), hU[DU] && UU.skipBits(8);
+        return {
+          general_profile_space: aU,
+          general_tier_flag: EU,
+          general_profile_idc: cU,
+          general_profile_compatibility_flags: XU,
+          general_constraint_indicator_flags: dU,
+          general_level_idc: HU
+        }
+      },
+      zU = UU => {
+        for (let pU = 0; pU < 4; pU++)
+          for (let aU = 0; aU < (3 === pU ? 2 : 6); aU++) {
+            if (UU.readBits(1)) {
+              const aU = Math.min(64, 1 << 4 + (pU << 1));
+              pU > 1 && (0, cU.uc)(UU);
+              for (let pU = 0; pU < aU; pU++)(0, cU.uc)(UU)
+            } else(0, cU.tc)(UU)
+          }
+      },
+      BU = (UU, pU) => {
+        const aU = [];
+        for (let EU = 0; EU < pU; EU++) aU[EU] = uU(UU, EU, pU, aU)
+      },
+      uU = (UU, pU, aU, EU) => {
+        let XU = 0,
+          dU = 0,
+          HU = 0;
+        if (0 !== pU && (dU = UU.readBits(1)), dU) {
+          if (pU === aU) {
+            HU = pU - ((0, cU.tc)(UU) + 1)
+          } else HU = pU - 1;
+          UU.readBits(1), (0, cU.tc)(UU);
+          const dU = EU[HU] ?? 0;
+          for (let pU = 0; pU <= dU; pU++) {
+            UU.readBits(1) || UU.readBits(1)
+          }
+          XU = EU[HU]
+        } else {
+          const pU = (0, cU.tc)(UU),
+            aU = (0, cU.tc)(UU);
+          for (let EU = 0; EU < pU; EU++)(0, cU.tc)(UU), UU.readBits(1);
+          for (let EU = 0; EU < aU; EU++)(0, cU.tc)(UU), UU.readBits(1);
+          XU = pU + aU
+        }
+        return XU
+      },
+      YU = (UU, pU) => {
+        let aU = 2,
+          EU = 2,
+          XU = 2,
+          dU = 0,
+          HU = 0,
+          sU = {
+            num: 1,
+            den: 1
+          };
+        if (UU.readBits(1)) {
+          const pU = UU.readBits(8);
+          if (255 === pU) sU = {
+            num: UU.readBits(16),
+            den: UU.readBits(16)
+          };
+          else {
+            const UU = qU[pU];
+            UU && (sU = UU)
+          }
+        }
+        return UU.readBits(1) && UU.readBits(1), UU.readBits(1) && (UU.readBits(3), dU = UU.readBits(1), UU.readBits(1) && (aU = UU.readBits(8), EU = UU.readBits(8), XU = UU.readBits(8))), UU.readBits(1) && ((0, cU.tc)(UU), (0, cU.tc)(UU)), UU.readBits(1), UU.readBits(1), UU.readBits(1), UU.readBits(1) && ((0, cU.tc)(UU), (0, cU.tc)(UU), (0, cU.tc)(UU), (0, cU.tc)(UU)), UU.readBits(1) && (UU.readBits(32), UU.readBits(32), UU.readBits(1) && (0, cU.tc)(UU), UU.readBits(1) && NU(UU, !0, pU)), UU.readBits(1) && (UU.readBits(1), UU.readBits(1), UU.readBits(1), HU = (0, cU.tc)(UU), (0, cU.tc)(UU), (0, cU.tc)(UU), (0, cU.tc)(UU), (0, cU.tc)(UU)), {
+          pixelAspectRatio: sU,
+          colourPrimaries: aU,
+          transferCharacteristics: EU,
+          matrixCoefficients: XU,
+          fullRangeFlag: dU,
+          minSpatialSegmentationIdc: HU
+        }
+      },
+      NU = (UU, pU, aU) => {
+        let EU = !1,
+          XU = !1,
+          dU = !1;
+        pU && (EU = 1 === UU.readBits(1), XU = 1 === UU.readBits(1), (EU || XU) && (dU = 1 === UU.readBits(1), dU && (UU.readBits(8), UU.readBits(5), UU.readBits(1), UU.readBits(5)), UU.readBits(4), UU.readBits(4), dU && UU.readBits(4), UU.readBits(5), UU.readBits(5), UU.readBits(5)));
+        for (let HU = 0; HU <= aU; HU++) {
+          let pU = !0;
+          1 === UU.readBits(1) || (pU = 1 === UU.readBits(1));
+          let aU = !1;
+          pU ? (0, cU.tc)(UU) : aU = 1 === UU.readBits(1);
+          let HU = 1;
+          if (!aU) {
+            HU = (0, cU.tc)(UU) + 1
+          }
+          EU && LU(UU, HU, dU), XU && LU(UU, HU, dU)
+        }
+      },
+      LU = (UU, pU, aU) => {
+        for (let EU = 0; EU < pU; EU++)(0, cU.tc)(UU), (0, cU.tc)(UU), aU && ((0, cU.tc)(UU), (0, cU.tc)(UU)), UU.readBits(1)
+      },
+      GU = UU => {
+        const pU = [];
+        pU.push(UU.configurationVersion), pU.push((3 & UU.generalProfileSpace) << 6 | (1 & UU.generalTierFlag) << 5 | 31 & UU.generalProfileIdc), pU.push(UU.generalProfileCompatibilityFlags >>> 24 & 255), pU.push(UU.generalProfileCompatibilityFlags >>> 16 & 255), pU.push(UU.generalProfileCompatibilityFlags >>> 8 & 255), pU.push(255 & UU.generalProfileCompatibilityFlags), pU.push(...UU.generalConstraintIndicatorFlags), pU.push(255 & UU.generalLevelIdc), pU.push(240 | UU.minSpatialSegmentationIdc >> 8 & 15), pU.push(255 & UU.minSpatialSegmentationIdc), pU.push(252 | 3 & UU.parallelismType), pU.push(252 | 3 & UU.chromaFormatIdc), pU.push(248 | 7 & UU.bitDepthLumaMinus8), pU.push(248 | 7 & UU.bitDepthChromaMinus8), pU.push(UU.avgFrameRate >> 8 & 255), pU.push(255 & UU.avgFrameRate), pU.push((3 & UU.constantFrameRate) << 6 | (7 & UU.numTemporalLayers) << 3 | (1 & UU.temporalIdNested) << 2 | 3 & UU.lengthSizeMinusOne), pU.push(255 & UU.arrays.length);
+        for (const aU of UU.arrays) {
+          pU.push((1 & aU.arrayCompleteness) << 7 | 63 & aU.nalUnitType), pU.push(aU.nalUnits.length >> 8 & 255), pU.push(255 & aU.nalUnits.length);
+          for (const UU of aU.nalUnits) {
+            pU.push(UU.length >> 8 & 255), pU.push(255 & UU.length);
+            for (let aU = 0; aU < UU.length; aU++) pU.push(UU[aU])
+          }
+        }
+        return new Uint8Array(pU)
+      },
+      SU = UU => {
+        try {
+          const pU = (0, cU.Wc)(UU);
+          let aU = 0;
+          const EU = pU.getUint8(aU++),
+            XU = pU.getUint8(aU++),
+            dU = XU >> 6 & 3,
+            HU = XU >> 5 & 1,
+            sU = 31 & XU,
+            hU = pU.getUint32(aU, !1);
+          aU += 4;
+          const DU = UU.subarray(aU, aU + 6);
+          aU += 6;
+          const vU = pU.getUint8(aU++),
+            AU = (15 & pU.getUint8(aU++)) << 8 | pU.getUint8(aU++),
+            nU = 3 & pU.getUint8(aU++),
+            MU = 3 & pU.getUint8(aU++),
+            KU = 7 & pU.getUint8(aU++),
+            VU = 7 & pU.getUint8(aU++),
+            bU = pU.getUint16(aU, !1);
+          aU += 2;
+          const CU = pU.getUint8(aU++),
+            rU = CU >> 6 & 3,
+            TU = CU >> 3 & 7,
+            fU = CU >> 2 & 1,
+            WU = 3 & CU,
+            qU = pU.getUint8(aU++),
+            lU = [];
+          for (let cU = 0; cU < qU; cU++) {
+            const EU = pU.getUint8(aU++),
+              cU = EU >> 7 & 1,
+              XU = 63 & EU,
+              dU = pU.getUint16(aU, !1);
+            aU += 2;
+            const HU = [];
+            for (let sU = 0; sU < dU; sU++) {
+              const EU = pU.getUint16(aU, !1);
+              aU += 2, HU.push(UU.subarray(aU, aU + EU)), aU += EU
+            }
+            lU.push({
+              arrayCompleteness: cU,
+              nalUnitType: XU,
+              nalUnits: HU
+            })
+          }
+          return {
+            configurationVersion: EU,
+            generalProfileSpace: dU,
+            generalTierFlag: HU,
+            generalProfileIdc: sU,
+            generalProfileCompatibilityFlags: hU,
+            generalConstraintIndicatorFlags: DU,
+            generalLevelIdc: vU,
+            minSpatialSegmentationIdc: AU,
+            parallelismType: nU,
+            chromaFormatIdc: MU,
+            bitDepthLumaMinus8: KU,
+            bitDepthChromaMinus8: VU,
+            avgFrameRate: bU,
+            constantFrameRate: rU,
+            numTemporalLayers: TU,
+            temporalIdNested: fU,
+            lengthSizeMinusOne: WU,
+            arrays: lU
+          }
+        } catch (pU) {
+          return XU.e._error("Error deserializing HEVC Decoder Configuration Record:", pU), null
+        }
+      };
+    var iU;
+    ! function(UU) {
+      UU[UU.audAllowed = 0] = "audAllowed", UU[UU.beforeFirstVcl = 1] = "beforeFirstVcl", UU[UU.afterFirstVcl = 2] = "afterFirstVcl", UU[UU.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", UU[UU.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(iU || (iU = {}));
+    const jU = {
+        1: {
+          colourPrimaries: 5,
+          transferCharacteristics: 6,
+          matrixCoefficients: 5
+        },
+        2: {
+          colourPrimaries: 1,
+          transferCharacteristics: 1,
+          matrixCoefficients: 1
+        },
+        3: {
+          colourPrimaries: 6,
+          transferCharacteristics: 6,
+          matrixCoefficients: 6
+        },
+        4: {
+          colourPrimaries: 7,
+          transferCharacteristics: 7,
+          matrixCoefficients: 7
+        },
+        5: {
+          colourPrimaries: 9,
+          transferCharacteristics: 14,
+          matrixCoefficients: 9
+        },
+        7: {
+          colourPrimaries: 1,
+          transferCharacteristics: 13,
+          matrixCoefficients: 0
+        }
+      },
+      eU = UU => {
+        const pU = new DU.c(UU);
+        if (2 !== pU.readBits(2)) return null;
+        const aU = pU.readBits(1),
+          XU = (pU.readBits(1) << 1) + aU;
+        3 === XU && pU.skipBits(1);
+        if (1 === pU.readBits(1)) return null;
+        if (0 !== pU.readBits(1)) return null;
+        pU.skipBits(2);
+        if (4817730 !== pU.readBits(24)) return null;
+        let dU = 8;
+        if (XU >= 2) {
+          dU = pU.readBits(1) ? 12 : 10
+        }
+        const HU = pU.readBits(3);
+        let sU = 0,
+          hU = 0;
+        if (7 !== HU) {
+          if (hU = pU.readBits(1), 1 === XU || 3 === XU) {
+            const UU = pU.readBits(1),
+              aU = pU.readBits(1);
+            sU = UU || aU ? UU && !aU ? 2 : 1 : 3, pU.skipBits(1)
+          } else sU = 1
+        } else sU = 3, hU = 1;
+        const vU = (pU.readBits(16) + 1) * (pU.readBits(16) + 1);
+        let AU = (0, cU.$b)(EU.z).level;
+        for (const cU of EU.z)
+          if (vU <= cU.maxPictureSize) {
+            AU = cU.level;
+            break
+          } const nU = jU[HU];
+        return {
+          profile: XU,
+          level: AU,
+          bitDepth: dU,
+          chromaSubsampling: sU,
+          videoFullRangeFlag: hU,
+          colourPrimaries: nU?.colourPrimaries ?? 2,
+          transferCharacteristics: nU?.transferCharacteristics ?? 2,
+          matrixCoefficients: nU?.matrixCoefficients ?? 2
+        }
+      },
+      QU = function*(UU) {
+        const pU = new DU.c(UU),
+          aU = () => {
+            let UU = 0;
+            for (let aU = 0; aU < 8; aU++) {
+              const EU = pU.readAlignedByte();
+              if (UU += (127 & EU) * 2 ** (7 * aU), !(128 & EU)) break;
+              if (7 === aU && 128 & EU) return null
+            }
+            return UU > 2 ** 32 - 1 ? null : UU
+          };
+        for (; pU.getBitsLeft() >= 8;) {
+          pU.skipBits(1);
+          const EU = pU.readBits(4),
+            XU = pU.readBits(1),
+            dU = pU.readBits(1);
+          let HU;
+          if (pU.skipBits(1), XU && pU.skipBits(8), dU) {
+            const UU = aU();
+            if (null === UU) return;
+            HU = UU
+          } else HU = Math.floor(pU.getBitsLeft() / 8);
+          (0, cU.L)(pU.pos % 8 === 0), yield {
+            type: EU,
+            data: UU.subarray(pU.pos / 8, pU.pos / 8 + HU)
+          }, pU.skipBits(8 * HU)
+        }
+      },
+      tU = UU => {
+        for (const {
+            type: pU,
+            data: aU
+          }
+          of QU(UU)) {
+          if (1 !== pU) continue;
+          const UU = new DU.c(aU),
+            EU = UU.readBits(3),
+            cU = (UU.readBits(1), UU.readBits(1));
+          let XU = 0,
+            dU = 0,
+            HU = 0;
+          if (cU) XU = UU.readBits(5);
+          else {
+            let pU = 0;
+            if (UU.readBits(1)) {
+              UU.skipBits(32), UU.skipBits(32);
+              if (UU.readBits(1)) {
+                let pU = 0;
+                for (; pU < 32 && !UU.readBits(1);) pU++;
+                pU < 32 && UU.skipBits(pU)
+              }
+              pU = UU.readBits(1), pU && (HU = UU.readBits(5), UU.skipBits(32), UU.skipBits(5), UU.skipBits(5))
+            }
+            const aU = UU.readBits(1),
+              EU = UU.readBits(5);
+            for (let cU = 0; cU <= EU; cU++) {
+              UU.skipBits(12);
+              const EU = UU.readBits(5);
+              if (0 === cU && (XU = EU), EU > 7) {
+                const pU = UU.readBits(1);
+                0 === cU && (dU = pU)
+              }
+              if (pU) {
+                if (UU.readBits(1)) {
+                  const pU = HU + 1;
+                  UU.skipBits(pU), UU.skipBits(pU), UU.skipBits(1)
+                }
+              }
+              if (aU) {
+                UU.readBits(1) && UU.skipBits(4)
+              }
+            }
+          }
+          const sU = UU.readBits(4),
+            hU = UU.readBits(4),
+            vU = sU + 1;
+          UU.skipBits(vU);
+          const AU = hU + 1;
+          UU.skipBits(AU);
+          let nU = 0;
+          if (nU = cU ? 0 : UU.readBits(1), nU && (UU.skipBits(4), UU.skipBits(3)), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), !cU) {
+            UU.skipBits(1), UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
+            const pU = UU.readBits(1);
+            pU && (UU.skipBits(1), UU.skipBits(1));
+            let aU = 0;
+            if (aU = UU.readBits(1) ? 2 : UU.readBits(1), aU > 0) {
+              UU.readBits(1) || UU.skipBits(1)
+            }
+            pU && UU.skipBits(3)
+          }
+          UU.skipBits(1), UU.skipBits(1), UU.skipBits(1);
+          const MU = UU.readBits(1);
+          let KU = 8;
+          if (2 === EU && MU) {
+            KU = UU.readBits(1) ? 12 : 10
+          } else EU <= 2 && (KU = MU ? 10 : 8);
+          let VU = 0;
+          1 !== EU && (VU = UU.readBits(1));
+          let bU = 2,
+            CU = 2,
+            rU = 2;
+          UU.readBits(1) && (bU = UU.readBits(8), CU = UU.readBits(8), rU = UU.readBits(8));
+          let TU = 0,
+            fU = 1,
+            WU = 1,
+            qU = 0;
+          return VU ? TU = UU.readBits(1) : 1 === bU && 13 === CU && 0 === rU ? (TU = 1, fU = 0, WU = 0) : (TU = UU.readBits(1), 0 === EU ? (fU = 1, WU = 1) : 1 === EU ? (fU = 0, WU = 0) : 12 === KU ? (fU = UU.readBits(1), WU = fU ? UU.readBits(1) : 0) : (fU = 1, WU = 0), fU && WU && (qU = UU.readBits(2))), {
+            profile: EU,
+            level: XU,
+            tier: dU,
+            bitDepth: KU,
+            monochrome: VU,
+            chromaSubsamplingX: fU,
+            chromaSubsamplingY: WU,
+            chromaSamplePosition: qU,
+            videoFullRangeFlag: TU,
+            colourPrimaries: bU,
+            transferCharacteristics: CU,
+            matrixCoefficients: rU
+          }
+        }
+        return null
+      },
+      JU = UU => 2 !== UU.colourPrimaries || 2 !== UU.transferCharacteristics || 2 !== UU.matrixCoefficients,
+      yU = UU => {
+        const pU = (0, cU.Wc)(UU),
+          aU = pU.getUint8(9),
+          EU = pU.getUint16(10, !0),
+          XU = pU.getUint32(12, !0),
+          dU = pU.getInt16(16, !0),
+          HU = pU.getUint8(18);
+        let sU = null;
+        return HU && (sU = UU.subarray(19, 21 + aU)), {
+          outputChannelCount: aU,
+          preSkip: EU,
+          inputSampleRate: XU,
+          outputGain: dU,
+          channelMappingFamily: HU,
+          channelMappingTable: sU
+        }
+      },
+      kU = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      oU = UU => {
+        const pU = UU[0] >> 3,
+          aU = 3 & UU[0];
+        let EU;
+        return EU = 0 === aU ? 1 : 1 === aU || 2 === aU ? 2 : 63 & UU[1], {
+          durationInSamples: kU[pU] * EU
+        }
+      },
+      gU = UU => {
+        if (UU.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== UU[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...UU.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const pU = UU.length,
+          aU = new Uint8Array(pU);
+        for (let DU = 0; DU < pU; DU++) aU[DU] = UU[pU - 1 - DU];
+        const EU = new DU.c(aU);
+        let cU = 0;
+        for (; EU.getBitsLeft() > 97;)
+          if (1 === EU.readBits(1)) {
+            cU = EU.pos;
+            break
+          } if (0 === cU) throw new Error("Invalid Setup header: framing bit not found.");
+        let XU = 0,
+          dU = !1,
+          HU = 0;
+        for (; EU.getBitsLeft() >= 97;) {
+          const UU = EU.pos,
+            pU = EU.readBits(8),
+            aU = EU.readBits(16),
+            cU = EU.readBits(16);
+          if (pU > 63 || 0 !== aU || 0 !== cU) {
+            EU.pos = UU;
+            break
+          }
+          if (EU.skipBits(1), XU++, XU > 64) break;
+          EU.clone().readBits(6) + 1 === XU && (dU = !0, HU = XU)
+        }
+        if (!dU) throw new Error("Invalid Setup header: mode header not found.");
+        if (HU > 63) throw new Error(`Unsupported mode count: ${HU}.`);
+        const sU = HU;
+        EU.pos = 0, EU.skipBits(cU);
+        const hU = Array(sU).fill(0);
+        for (let DU = sU - 1; DU >= 0; DU--) EU.skipBits(40), hU[DU] = EU.readBits(1);
+        return {
+          modeBlockflags: hU
+        }
+      },
+      mU = (UU, pU, aU) => {
+        switch (UU) {
+          case "avc":
+            for (const UU of MU(aU, pU)) {
+              const pU = aU[UU.offset],
+                EU = KU(pU);
+              if (EU >= sU.NON_IDR_SLICE && EU <= sU.SLICE_DPC) return "delta";
+              if (EU === sU.IDR) return "key";
+              if (EU === sU.SEI && !(0, cU.xb)()) {
+                const pU = aU.subarray(UU.offset, UU.offset + UU.length),
+                  EU = VU(pU);
+                let XU = 1;
+                do {
+                  let UU = 0;
+                  for (;;) {
+                    const pU = EU[XU++];
+                    if (void 0 === pU) break;
+                    if (UU += pU, pU < 255) break
+                  }
+                  let pU = 0;
+                  for (;;) {
+                    const UU = EU[XU++];
+                    if (void 0 === UU) break;
+                    if (pU += UU, UU < 255) break
+                  }
+                  if (UU === 6) {
+                    const UU = new DU.c(EU);
+                    UU.pos = 8 * XU;
+                    const pU = (0, cU.tc)(UU),
+                      aU = UU.readBits(1);
+                    if (0 === pU && 1 === aU) return "key"
+                  }
+                  XU += pU
+                } while (XU < EU.length - 1)
+              }
+            }
+            return "delta";
+          case "hevc":
+            for (const UU of FU(aU, pU)) {
+              const pU = PU(aU[UU.offset]);
+              if (pU < hU.BLA_W_LP) return "delta";
+              if (pU <= hU.RSV_IRAP_VCL23) return "key"
+            }
+            return "delta";
+          case "vp8":
+            return 0 === (1 & aU[0]) ? "key" : "delta";
+          case "vp9": {
+            const UU = new DU.c(aU);
+            if (2 !== UU.readBits(2)) return null;
+            const pU = UU.readBits(1);
+            3 === (UU.readBits(1) << 1) + pU && UU.skipBits(1);
+            if (UU.readBits(1)) return null;
+            return 0 === UU.readBits(1) ? "key" : "delta"
+          }
+          case "av1": {
+            let UU = !1;
+            for (const {
+                type: pU,
+                data: EU
+              }
+              of QU(aU))
+              if (1 === pU) {
+                const pU = new DU.c(EU);
+                pU.skipBits(4), UU = !!pU.readBits(1)
+              } else if (3 === pU || 6 === pU || 7 === pU) {
+              if (UU) return "key";
+              const pU = new DU.c(EU);
+              if (pU.readBits(1)) return null;
+              return 0 === pU.readBits(2) ? "key" : "delta"
+            }
+            return null
+          }
+          case "prores":
+            return "key";
+          default:
+            (0, cU.I)(UU), (0, cU.L)(!1)
+        }
+      };
+    var wU;
+    ! function(UU) {
+      UU[UU.STREAMINFO = 0] = "STREAMINFO", UU[UU.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", UU[UU.PICTURE = 6] = "PICTURE"
+    }(wU || (wU = {}));
+    const OU = (UU, pU, aU) => {
+        const EU = [UU],
+          XU = cU.Uc.encode(vU.d);
+        let dU = new Uint8Array(4 + XU.length),
+          HU = new DataView(dU.buffer);
+        HU.setUint32(0, XU.length, !0), dU.set(XU, 4), EU.push(dU);
+        const sU = [],
+          hU = (UU, pU) => {
+            const aU = `${UU}=${pU}`,
+              XU = cU.Uc.encode(aU);
+            dU = new Uint8Array(4 + XU.length), HU = new DataView(dU.buffer), HU.setUint32(0, XU.length, !0), dU.set(XU, 4), EU.push(dU), sU.push(UU)
+          };
+        for (const {
+            key: vU,
+            value: KU
+          }
+          of(0, cU._b)(pU)) switch (vU) {
+          case "title":
+            hU("TITLE", KU);
+            break;
+          case "description":
+            hU("DESCRIPTION", KU);
+            break;
+          case "artist":
+            hU("ARTIST", KU);
+            break;
+          case "album":
+            hU("ALBUM", KU);
+            break;
+          case "albumArtist":
+            hU("ALBUMARTIST", KU);
+            break;
+          case "genre":
+            hU("GENRE", KU);
+            break;
+          case "date":
+            hU("DATE", KU.toISOString().slice(0, 10));
+            break;
+          case "comment":
+            hU("COMMENT", KU);
+            break;
+          case "lyrics":
+            hU("LYRICS", KU);
+            break;
+          case "trackNumber":
+            hU("TRACKNUMBER", KU.toString());
+            break;
+          case "tracksTotal":
+            hU("TRACKTOTAL", KU.toString());
+            break;
+          case "discNumber":
+            hU("DISCNUMBER", KU.toString());
+            break;
+          case "discsTotal":
+            hU("DISCTOTAL", KU.toString());
+            break;
+          case "beatsPerMinute":
+            hU("BPM", KU.toString());
+            break;
+          case "images":
+            if (!aU) break;
+            for (const UU of KU) {
+              const pU = "coverFront" === UU.kind ? 3 : "coverBack" === UU.kind ? 4 : 0,
+                aU = new Uint8Array(UU.mimeType.length);
+              for (let cU = 0; cU < UU.mimeType.length; cU++) aU[cU] = UU.mimeType.charCodeAt(cU);
+              const EU = cU.Uc.encode(UU.description ?? ""),
+                XU = new Uint8Array(8 + aU.length + 4 + EU.length + 16 + 4 + UU.data.length),
+                dU = (0, cU.Wc)(XU);
+              dU.setUint32(0, pU, !1), dU.setUint32(4, aU.length, !1), XU.set(aU, 8), dU.setUint32(8 + aU.length, EU.length, !1), XU.set(EU, 12 + aU.length), dU.setUint32(28 + aU.length + EU.length, UU.data.length, !1), XU.set(UU.data, 32 + aU.length + EU.length);
+              hU("METADATA_BLOCK_PICTURE", (0, cU.P)(XU))
+            }
+            break;
+          case "raw":
+            break;
+          default:
+            (0, cU.I)(vU)
+        }
+        if (pU.raw)
+          for (const cU in pU.raw) {
+            const UU = pU.raw[cU] ?? pU.raw[cU.toLowerCase()];
+            if ("vendor" !== cU && null != UU && !sU.includes(cU))
+              if ("string" === typeof UU) hU(cU, UU);
+              else if (Array.isArray(UU)) {
+              if (UU.every((UU => "string" === typeof UU)))
+                for (const pU of UU) hU(cU, pU)
+            }
+          }
+        const DU = new Uint8Array(4);
+        (0, cU.Wc)(DU).setUint32(0, sU.length, !0), EU.splice(2, 0, DU);
+        const AU = EU.reduce(((UU, pU) => UU + pU.length), 0),
+          nU = new Uint8Array(AU);
+        let MU = 0;
+        for (const cU of EU) nU.set(cU, MU), MU += cU.length;
+        return nU
+      },
+      Up = UU => {
+        if (UU.length < 7) return null;
+        if (11 !== UU[0] || 119 !== UU[1]) return null;
+        const pU = new DU.c(UU);
+        pU.skipBits(16), pU.skipBits(16);
+        const aU = pU.readBits(2);
+        if (3 === aU) return null;
+        const EU = pU.readBits(6),
+          cU = pU.readBits(5);
+        if (cU > 8) return null;
+        const XU = pU.readBits(3),
+          dU = pU.readBits(3);
+        0 !== (1 & dU) && 1 !== dU && pU.skipBits(2), 0 !== (4 & dU) && pU.skipBits(2), 2 === dU && pU.skipBits(2);
+        return {
+          fscod: aU,
+          bsid: cU,
+          bsmod: XU,
+          acmod: dU,
+          lfeon: pU.readBits(1),
+          bitRateCode: Math.floor(EU / 2)
+        }
+      },
+      pp = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      ap = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      Ep = [1, 2, 3, 6],
+      cp = UU => {
+        if (UU.length < 6) return null;
+        if (11 !== UU[0] || 119 !== UU[1]) return null;
+        const pU = new DU.c(UU);
+        pU.skipBits(16);
+        const aU = pU.readBits(2);
+        if (pU.skipBits(3), 0 !== aU && 2 !== aU) return null;
+        const EU = pU.readBits(11),
+          cU = pU.readBits(2);
+        let XU, sU = 0;
+        3 === cU ? (sU = pU.readBits(2), XU = 3) : XU = pU.readBits(2);
+        const hU = pU.readBits(3),
+          vU = pU.readBits(1),
+          AU = pU.readBits(5);
+        if (AU < 11 || AU > 16) return null;
+        const nU = Ep[XU];
+        let MU;
+        MU = cU < 3 ? dU[cU] / 1e3 : HU[sU] / 1e3;
+        return {
+          dataRate: Math.round((EU + 1) * MU / (16 * nU)),
+          substreams: [{
+            fscod: cU,
+            fscod2: sU,
+            bsid: AU,
+            bsmod: 0,
+            acmod: hU,
+            lfeon: vU,
+            numDepSub: 0,
+            chanLoc: 0
+          }]
+        }
+      },
+      Xp = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      dp = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      Hp = [16, 16, 20, 20, 0, 24, 24, 0],
+      sp = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      hp = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      Dp = [32e3, 44100, 48e3, 0],
+      vp = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      Ap = [512, 1024, 2048, 4096],
+      np = UU => {
+        const pU = Mp(UU),
+          aU = (0, cU.Wc)(UU);
+        let EU = pU ? 4 * Math.ceil(pU.frameSize / 4) : 0,
+          XU = null;
+        for (; EU + 4 <= UU.length && 1683496997 === aU.getUint32(EU);) {
+          const pU = Kp(UU.subarray(EU));
+          if (!pU) break;
+          XU ??= pU, EU += pU.frameSize
+        }
+        if (pU) return {
+          frameSize: XU ? EU : pU.frameSize,
+          sampleRate: pU.sampleRate,
+          numberOfChannels: pU.numberOfChannels,
+          sampleCount: pU.sampleCount,
+          channelLayout: pU.channelLayout,
+          pcmResolution: pU.pcmResolution,
+          bitRate: pU.bitRate,
+          core: pU,
+          hasExtensions: null !== XU
+        };
+        if (!XU?.asset) return null;
+        const {
+          asset: dU
+        } = XU;
+        return {
+          frameSize: EU,
+          sampleRate: dU.sampleRate,
+          numberOfChannels: dU.numberOfChannels,
+          sampleCount: dU.sampleCount,
+          channelLayout: dU.channelLayout,
+          pcmResolution: dU.pcmResolution,
+          bitRate: 0,
+          core: null,
+          hasExtensions: !0
+        }
+      },
+      Mp = UU => {
+        if (UU.length < 18) return null;
+        if (127 !== UU[0] || 254 !== UU[1] || 128 !== UU[2] || 1 !== UU[3]) return null;
+        const pU = new DU.c(UU);
+        if (pU.skipBits(32), pU.skipBits(1), 31 !== pU.readBits(5)) return null;
+        const aU = pU.readBits(1),
+          EU = pU.readBits(7) + 1;
+        if (EU % 8 !== 0) return null;
+        const cU = pU.readBits(14) + 1;
+        if (cU < 96) return null;
+        const XU = pU.readBits(6);
+        if (XU >= sp.length) return null;
+        const dU = Xp[pU.readBits(4)];
+        if (0 === dU) return null;
+        const HU = dp[pU.readBits(5)];
+        if (0 !== pU.readBits(1)) return null;
+        pU.skipBits(4), pU.skipBits(5);
+        const sU = pU.readBits(2);
+        if (3 === sU) return null;
+        pU.skipBits(1), aU && pU.skipBits(16), pU.skipBits(7);
+        const hU = Hp[pU.readBits(3)];
+        if (0 === hU) return null;
+        const vU = 0 !== sU;
+        return {
+          frameSize: cU,
+          sampleRate: dU,
+          numberOfChannels: sp[XU] + (vU ? 1 : 0),
+          sampleCount: 32 * EU,
+          channelLayout: hp[XU] | (vU ? 8 : 0),
+          amode: XU,
+          lfePresent: vU,
+          bitRate: HU,
+          pcmResolution: hU
+        }
+      },
+      Kp = UU => {
+        if (UU.length < 10) return null;
+        if (100 !== UU[0] || 88 !== UU[1] || 32 !== UU[2] || 37 !== UU[3]) return null;
+        const pU = new DU.c(UU);
+        pU.skipBits(32), pU.skipBits(8);
+        const aU = pU.readBits(2),
+          EU = pU.readBits(1),
+          XU = 8 + 4 * EU,
+          dU = 16 + 4 * EU;
+        pU.skipBits(XU);
+        const HU = pU.readBits(dU) + 1,
+          sU = {
+            frameSize: HU,
+            asset: null
+          };
+        if (!pU.readBits(1)) return sU;
+        const hU = Dp[pU.readBits(2)],
+          vU = 512 * (pU.readBits(3) + 1);
+        pU.readBits(1) && pU.skipBits(36);
+        const AU = pU.readBits(3) + 1,
+          nU = pU.readBits(3) + 1,
+          MU = [];
+        for (let cU = 0; cU < AU; cU++) MU.push(pU.readBits(aU + 1));
+        for (const DU of MU) pU.skipBits(8 * (0, cU.qc)(DU));
+        if (pU.readBits(1)) {
+          pU.skipBits(2);
+          const UU = pU.readBits(2) + 1 << 2,
+            aU = pU.readBits(2) + 1;
+          pU.skipBits(aU * UU)
+        }
+        for (let cU = 0; cU < nU; cU++) pU.skipBits(dU);
+        pU.skipBits(9), pU.skipBits(3), pU.readBits(1) && pU.skipBits(4), pU.readBits(1) && pU.skipBits(24), pU.readBits(1) && pU.skipBits(8 * (pU.readBits(10) + 1));
+        const KU = pU.readBits(5) + 1,
+          VU = vp[pU.readBits(4)],
+          bU = pU.readBits(8) + 1;
+        let CU = 0;
+        if (pU.readBits(1) && (bU > 2 && pU.skipBits(1), bU > 6 && pU.skipBits(1), pU.readBits(1))) {
+          const UU = pU.readBits(2) + 1 << 2;
+          CU = pU.readBits(UU)
+        }
+        return 0 === hU || pU.getBitsLeft() < 0 ? sU : {
+          frameSize: HU,
+          asset: {
+            sampleRate: VU,
+            numberOfChannels: bU,
+            sampleCount: Math.round(vU * VU / hU),
+            channelLayout: CU,
+            pcmResolution: KU
+          }
+        }
+      },
+      Vp = UU => {
+        const pU = new Uint8Array(20),
+          aU = (0, cU.Wc)(pU);
+        aU.setUint32(0, UU.sampleRate), aU.setUint32(4, UU.bitRate), aU.setUint32(8, UU.bitRate), pU[12] = UU.pcmResolution;
+        const EU = UU.core && !UU.hasExtensions ? 1 : 0,
+          XU = new DU.c(pU);
+        return XU.seekToByte(13), XU.writeBits(2, Math.max(Ap.indexOf(UU.sampleCount), 0)), XU.writeBits(5, EU), XU.writeBits(1, UU.core?.lfePresent ? 1 : 0), XU.writeBits(6, UU.core?.amode ?? 0), XU.writeBits(14, UU.core ? UU.core.frameSize - 1 : 0), XU.writeBits(1, 0), XU.writeBits(3, 0), XU.writeBits(16, UU.channelLayout), XU.writeBits(1, 0), XU.writeBits(1, 0), XU.writeBits(1, 0), XU.writeBits(5, 0), pU
+      }
+  },
+  43900: (UU, pU, aU) => {
+    aU.d(pU, {
+      $: () => NU,
+      C: () => qU,
+      E: () => rU,
+      H: () => WU,
+      I: () => fU,
+      M: () => TU,
+      N: () => ZU,
+      P: () => IU,
+      S: () => PU,
+      U: () => FU,
+      V: () => GU,
+      Z: () => SU,
+      e: () => sU,
+      i: () => DU,
+      m: () => HU,
+      q: () => lU,
+      r: () => dU,
+      v: () => hU,
+      x: () => XU,
+      z: () => AU
+    });
+    var EU = aU(43909),
+      cU = aU(43871);
+    const XU = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      dU = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      HU = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      sU = [...HU, ...dU],
+      hU = ["webvtt"],
+      DU = [{
+        maxMacroblocks: 99,
+        maxBitrate: 64e3,
+        maxDpbMbs: 396,
+        level: 10
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 192e3,
+        maxDpbMbs: 900,
+        level: 11
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 384e3,
+        maxDpbMbs: 2376,
+        level: 12
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 768e3,
+        maxDpbMbs: 2376,
+        level: 13
+      }, {
+        maxMacroblocks: 396,
+        maxBitrate: 2e6,
+        maxDpbMbs: 2376,
+        level: 20
+      }, {
+        maxMacroblocks: 792,
+        maxBitrate: 4e6,
+        maxDpbMbs: 4752,
+        level: 21
+      }, {
+        maxMacroblocks: 1620,
+        maxBitrate: 4e6,
+        maxDpbMbs: 8100,
+        level: 22
+      }, {
+        maxMacroblocks: 1620,
+        maxBitrate: 1e7,
+        maxDpbMbs: 8100,
+        level: 30
+      }, {
+        maxMacroblocks: 3600,
+        maxBitrate: 14e6,
+        maxDpbMbs: 18e3,
+        level: 31
+      }, {
+        maxMacroblocks: 5120,
+        maxBitrate: 2e7,
+        maxDpbMbs: 20480,
+        level: 32
+      }, {
+        maxMacroblocks: 8192,
+        maxBitrate: 2e7,
+        maxDpbMbs: 32768,
+        level: 40
+      }, {
+        maxMacroblocks: 8192,
+        maxBitrate: 5e7,
+        maxDpbMbs: 32768,
+        level: 41
+      }, {
+        maxMacroblocks: 8704,
+        maxBitrate: 5e7,
+        maxDpbMbs: 34816,
+        level: 42
+      }, {
+        maxMacroblocks: 22080,
+        maxBitrate: 135e6,
+        maxDpbMbs: 110400,
+        level: 50
+      }, {
+        maxMacroblocks: 36864,
+        maxBitrate: 24e7,
+        maxDpbMbs: 184320,
+        level: 51
+      }, {
+        maxMacroblocks: 36864,
+        maxBitrate: 24e7,
+        maxDpbMbs: 184320,
+        level: 52
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 24e7,
+        maxDpbMbs: 696320,
+        level: 60
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 48e7,
+        maxDpbMbs: 696320,
+        level: 61
+      }, {
+        maxMacroblocks: 139264,
+        maxBitrate: 8e8,
+        maxDpbMbs: 696320,
+        level: 62
+      }],
+      vU = [{
+        maxPictureSize: 36864,
+        maxBitrate: 128e3,
+        tier: "L",
+        level: 30
+      }, {
+        maxPictureSize: 122880,
+        maxBitrate: 15e5,
+        tier: "L",
+        level: 60
+      }, {
+        maxPictureSize: 245760,
+        maxBitrate: 3e6,
+        tier: "L",
+        level: 63
+      }, {
+        maxPictureSize: 552960,
+        maxBitrate: 6e6,
+        tier: "L",
+        level: 90
+      }, {
+        maxPictureSize: 983040,
+        maxBitrate: 1e7,
+        tier: "L",
+        level: 93
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 12e6,
+        tier: "L",
+        level: 120
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 3e7,
+        tier: "H",
+        level: 120
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 2e7,
+        tier: "L",
+        level: 123
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 5e7,
+        tier: "H",
+        level: 123
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 25e6,
+        tier: "L",
+        level: 150
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 1e8,
+        tier: "H",
+        level: 150
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 4e7,
+        tier: "L",
+        level: 153
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 16e7,
+        tier: "H",
+        level: 153
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        tier: "L",
+        level: 156
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 156
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "L",
+        level: 180
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 180
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 12e7,
+        tier: "L",
+        level: 183
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        tier: "H",
+        level: 183
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "L",
+        level: 186
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 186
+      }],
+      AU = [{
+        maxPictureSize: 36864,
+        maxBitrate: 2e5,
+        level: 10
+      }, {
+        maxPictureSize: 73728,
+        maxBitrate: 8e5,
+        level: 11
+      }, {
+        maxPictureSize: 122880,
+        maxBitrate: 18e5,
+        level: 20
+      }, {
+        maxPictureSize: 245760,
+        maxBitrate: 36e5,
+        level: 21
+      }, {
+        maxPictureSize: 552960,
+        maxBitrate: 72e5,
+        level: 30
+      }, {
+        maxPictureSize: 983040,
+        maxBitrate: 12e6,
+        level: 31
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 18e6,
+        level: 40
+      }, {
+        maxPictureSize: 2228224,
+        maxBitrate: 3e7,
+        level: 41
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        level: 50
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 12e7,
+        level: 51
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 18e7,
+        level: 52
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 18e7,
+        level: 60
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        level: 61
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        level: 62
+      }],
+      nU = [{
+        maxPictureSize: 147456,
+        maxBitrate: 15e5,
+        tier: "M",
+        level: 0
+      }, {
+        maxPictureSize: 278784,
+        maxBitrate: 3e6,
+        tier: "M",
+        level: 1
+      }, {
+        maxPictureSize: 665856,
+        maxBitrate: 6e6,
+        tier: "M",
+        level: 4
+      }, {
+        maxPictureSize: 1065024,
+        maxBitrate: 1e7,
+        tier: "M",
+        level: 5
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 12e6,
+        tier: "M",
+        level: 8
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 3e7,
+        tier: "H",
+        level: 8
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 2e7,
+        tier: "M",
+        level: 9
+      }, {
+        maxPictureSize: 2359296,
+        maxBitrate: 5e7,
+        tier: "H",
+        level: 9
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 3e7,
+        tier: "M",
+        level: 12
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 1e8,
+        tier: "H",
+        level: 12
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 4e7,
+        tier: "M",
+        level: 13
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 16e7,
+        tier: "H",
+        level: 13
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 14
+      }, {
+        maxPictureSize: 8912896,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 14
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 15
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 15
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 6e7,
+        tier: "M",
+        level: 16
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 24e7,
+        tier: "H",
+        level: 16
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 1e8,
+        tier: "M",
+        level: 17
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 48e7,
+        tier: "H",
+        level: 17
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 16e7,
+        tier: "M",
+        level: 18
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 18
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 16e7,
+        tier: "M",
+        level: 19
+      }, {
+        maxPictureSize: 35651584,
+        maxBitrate: 8e8,
+        tier: "H",
+        level: 19
+      }],
+      MU = ".01.01.01.01.00",
+      KU = ".0.110.01.01.01.0",
+      VU = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      bU = ["dtsc", "dtsh", "dtsl", "dtse"],
+      CU = [{
+        fourCc: "apco",
+        bitrate: 45e6,
+        alpha: !1
+      }, {
+        fourCc: "apcs",
+        bitrate: 102e6,
+        alpha: !1
+      }, {
+        fourCc: "apcn",
+        bitrate: 147e6,
+        alpha: !1
+      }, {
+        fourCc: "apch",
+        bitrate: 22e7,
+        alpha: !1
+      }, {
+        fourCc: "ap4h",
+        bitrate: 33e7,
+        alpha: !0
+      }, {
+        fourCc: "ap4x",
+        bitrate: 5e8,
+        alpha: !0
+      }],
+      rU = (UU, pU, aU, EU, XU) => {
+        if ("avc" === UU) {
+          const UU = 100,
+            XU = Math.ceil(pU / 16) * Math.ceil(aU / 16),
+            dU = DU.find((UU => XU <= UU.maxMacroblocks && EU <= UU.maxBitrate)) ?? (0, cU.$b)(DU),
+            HU = dU ? dU.level : 0;
+          return `avc1.${UU.toString(16).padStart(2,"0")}${"00"}${HU.toString(16).padStart(2,"0")}`
+        }
+        if ("hevc" === UU) {
+          const UU = "",
+            XU = 1,
+            dU = "6",
+            HU = pU * aU,
+            sU = vU.find((UU => HU <= UU.maxPictureSize && EU <= UU.maxBitrate)) ?? (0, cU.$b)(vU),
+            hU = "B0";
+          return `hev1.${UU}${XU}.${dU}.${sU.tier}${sU.level}.${hU}`
+        }
+        if ("vp8" === UU) return "vp8";
+        if ("vp9" === UU) {
+          const UU = pU * aU,
+            XU = "08";
+          return `vp09.${"00"}.${(AU.find((pU=>UU<=pU.maxPictureSize&&EU<=pU.maxBitrate))??(0,cU.$b)(AU)).level.toString().padStart(2,"0")}.${XU}`
+        }
+        if ("av1" === UU) {
+          const UU = 0,
+            XU = pU * aU,
+            dU = nU.find((UU => XU <= UU.maxPictureSize && EU <= UU.maxBitrate)) ?? (0, cU.$b)(nU),
+            HU = "08";
+          return `av01.${UU}.${dU.level.toString().padStart(2,"0")}${dU.tier}.${HU}`
+        }
+        if ("prores" === UU) {
+          const UU = 2073600,
+            cU = Math.pow(pU * aU / UU, .95),
+            dU = CU.filter((UU => UU.alpha === XU));
+          let HU = dU[0].fourCc,
+            sU = 1 / 0;
+          for (const {
+              fourCc: pU,
+              bitrate: aU
+            }
+            of dU) {
+            const UU = Math.abs(aU * cU - EU);
+            UU < sU && (sU = UU, HU = pU)
+          }
+          return HU
+        }
+        throw (0, cU.I)(UU), new TypeError(`Unhandled codec '${String(UU)}'.`)
+      },
+      TU = UU => {
+        const pU = UU.split(".");
+        return [1, 1, Number(pU[1]), 2, 1, Number(pU[2]), 3, 1, Number(pU[3]), 4, 1, pU[4] ? Number(pU[4]) : 1]
+      },
+      fU = UU => {
+        const pU = UU.split("."),
+          aU = Number(pU[1]),
+          EU = pU[2],
+          cU = (aU << 5) + Number(EU.slice(0, -1)),
+          XU = "H" === EU.slice(-1) ? 1 : 0,
+          dU = Number(pU[3]);
+        return [129, cU, (XU << 7) + ((8 === dU ? 0 : 1) << 6) + ((12 === dU ? 1 : 0) << 5) + ((pU[4] ? Number(pU[4]) : 0) << 4) + ((pU[5] ? Number(pU[5][0]) : 1) << 3) + ((pU[5] ? Number(pU[5][1]) : 1) << 2) + (pU[5] ? Number(pU[5][2]) : 0), 0]
+      },
+      WU = UU => {
+        const {
+          codec: pU,
+          codecDescription: aU,
+          colorSpace: XU,
+          avcCodecInfo: dU,
+          hevcCodecInfo: HU,
+          vp9CodecInfo: sU,
+          av1CodecInfo: hU,
+          proresFormat: DU
+        } = UU;
+        if ("avc" === pU) {
+          if ((0, cU.L)(null !== UU.avcType), dU) {
+            const pU = new Uint8Array([dU.avcProfileIndication, dU.profileCompatibility, dU.avcLevelIndication]);
+            return `avc${UU.avcType}.${(0,cU.S)(pU)}`
+          }
+          if (!aU || aU.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${UU.avcType}.${(0,cU.S)(aU.subarray(1,4))}`
+        }
+        if ("hevc" === pU) {
+          let UU, pU, EU, XU, dU, sU;
+          if (HU) UU = HU.generalProfileSpace, pU = HU.generalProfileIdc, EU = (0, cU.vc)(HU.generalProfileCompatibilityFlags), XU = HU.generalTierFlag, dU = HU.generalLevelIdc, sU = [...HU.generalConstraintIndicatorFlags];
+          else {
+            if (!aU || aU.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const HU = (0, cU.Wc)(aU),
+              hU = HU.getUint8(1);
+            UU = hU >> 6 & 3, pU = 31 & hU, EU = (0, cU.vc)(HU.getUint32(2)), XU = hU >> 5 & 1, dU = HU.getUint8(12), sU = [];
+            for (let UU = 0; UU < 6; UU++) sU.push(HU.getUint8(6 + UU))
+          }
+          let hU = "hev1.";
+          for (hU += ["", "A", "B", "C"][UU] + pU, hU += ".", hU += EU.toString(16).toUpperCase(), hU += ".", hU += 0 === XU ? "L" : "H", hU += dU; sU.length > 0 && 0 === sU[sU.length - 1];) sU.pop();
+          return sU.length > 0 && (hU += ".", hU += sU.map((UU => UU.toString(16).toUpperCase())).join(".")), hU
+        }
+        if ("vp8" === pU) return "vp8";
+        if ("vp9" === pU) {
+          if (!sU) {
+            const pU = UU.width * UU.height;
+            let aU = (0, cU.$b)(AU).level;
+            for (const UU of AU)
+              if (pU <= UU.maxPictureSize) {
+                aU = UU.level;
+                break
+              } return `vp09.00.${aU.toString().padStart(2,"0")}.08`
+          }
+          let pU = `vp09.${sU.profile.toString().padStart(2,"0")}.${sU.level.toString().padStart(2,"0")}.${sU.bitDepth.toString().padStart(2,"0")}.${sU.chromaSubsampling.toString().padStart(2,"0")}`;
+          return pU += `.${sU.colourPrimaries.toString().padStart(2,"0")}.${sU.transferCharacteristics.toString().padStart(2,"0")}.${sU.matrixCoefficients.toString().padStart(2,"0")}.${sU.videoFullRangeFlag.toString().padStart(2,"0")}`, pU.endsWith(MU) && (pU = pU.slice(0, -15)), pU
+        }
+        if ("av1" === pU) {
+          if (!hU) {
+            const pU = UU.width * UU.height;
+            let aU = (0, cU.$b)(AU).level;
+            for (const UU of AU)
+              if (pU <= UU.maxPictureSize) {
+                aU = UU.level;
+                break
+              } return `av01.0.${aU.toString().padStart(2,"0")}M.08`
+          }
+          const pU = hU.profile,
+            aU = hU.level.toString().padStart(2, "0"),
+            dU = hU.tier ? "H" : "M",
+            HU = hU.bitDepth.toString().padStart(2, "0"),
+            sU = hU.monochrome ? "1" : "0",
+            DU = 100 * hU.chromaSubsamplingX + 10 * hU.chromaSubsamplingY + 1 * (hU.chromaSubsamplingX && hU.chromaSubsamplingY ? hU.chromaSamplePosition : 0);
+          let vU, nU, MU, VU;
+          (0, EU.q)(hU) ? (vU = hU.colourPrimaries, nU = hU.transferCharacteristics, MU = hU.matrixCoefficients, VU = hU.videoFullRangeFlag) : (vU = XU?.primaries ? cU.h[XU.primaries] : 1, nU = XU?.transfer ? cU.x[XU.transfer] : 1, MU = XU?.matrix ? cU.q[XU.matrix] : 1, VU = XU?.fullRange ? 1 : 0);
+          let bU = `av01.${pU}.${aU}${dU}.${HU}`;
+          return bU += `.${sU}.${DU.toString().padStart(3,"0")}`, bU += `.${vU.toString().padStart(2,"0")}`, bU += `.${nU.toString().padStart(2,"0")}`, bU += `.${MU.toString().padStart(2,"0")}`, bU += `.${VU}`, bU.endsWith(KU) && (bU = bU.slice(0, -17)), bU
+        }
+        if ("prores" === pU) return DU ?? "apch";
+        throw null !== pU && (0, cU.I)(pU), new TypeError(`Unhandled codec '${pU}'.`)
+      },
+      qU = (UU, pU, aU) => {
+        if ("aac" === UU) return pU >= 2 && aU <= 24e3 ? "mp4a.40.29" : aU <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === UU) return "mp3";
+        if ("opus" === UU) return "opus";
+        if ("vorbis" === UU) return "vorbis";
+        if ("flac" === UU) return "flac";
+        if ("ac3" === UU) return "ac-3";
+        if ("eac3" === UU) return "ec-3";
+        if ("dts" === UU) return "dtsc";
+        if (dU.includes(UU)) return UU;
+        throw new TypeError(`Unhandled codec '${UU}'.`)
+      },
+      lU = 48e3,
+      RU = /^pcm-([usf])(\d+)(be)?$/,
+      FU = UU => {
+        if ((0, cU.L)(dU.includes(UU)), "ulaw" === UU) return {
+          dataType: "ulaw",
+          sampleSize: 1,
+          littleEndian: !0,
+          silentValue: 255
+        };
+        if ("alaw" === UU) return {
+          dataType: "alaw",
+          sampleSize: 1,
+          littleEndian: !0,
+          silentValue: 213
+        };
+        const pU = RU.exec(UU);
+        let aU;
+        (0, cU.L)(pU), aU = "u" === pU[1] ? "unsigned" : "s" === pU[1] ? "signed" : "float";
+        return {
+          dataType: aU,
+          sampleSize: Number(pU[2]) / 8,
+          littleEndian: "be" !== pU[3],
+          silentValue: "pcm-u8" === UU ? 128 : 0
+        }
+      },
+      PU = UU => UU.startsWith("avc1") || UU.startsWith("avc3") ? "avc" : UU.startsWith("hev1") || UU.startsWith("hvc1") ? "hevc" : "vp8" === UU ? "vp8" : UU.startsWith("vp09") ? "vp9" : UU.startsWith("av01") ? "av1" : VU.includes(UU) ? "prores" : "mp3" === UU || "mp4a.69" === UU || "mp4a.6B" === UU || "mp4a.6b" === UU || "mp4a.40.34" === UU ? "mp3" : UU.startsWith("mp4a.40.") || "mp4a.67" === UU ? "aac" : "opus" === UU || "Opus" === UU ? "opus" : "vorbis" === UU ? "vorbis" : "flac" === UU ? "flac" : "ac-3" === UU || "ac3" === UU ? "ac3" : "ec-3" === UU || "eac3" === UU ? "eac3" : bU.includes(UU) ? "dts" : "ulaw" === UU ? "ulaw" : "alaw" === UU ? "alaw" : RU.test(UU) ? UU : "webvtt" === UU ? "webvtt" : null,
+      IU = UU => "avc" === UU ? {
+        avc: {
+          format: "avc"
+        }
+      } : "hevc" === UU ? {
+        hevc: {
+          format: "hevc"
+        }
+      } : {},
+      ZU = UU => "aac" === UU ? {
+        aac: {
+          format: "aac"
+        }
+      } : "opus" === UU ? {
+        opus: {
+          format: "opus"
+        }
+      } : {},
+      xU = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...VU],
+      zU = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      BU = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      uU = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      YU = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      NU = (UU, pU) => {
+        if (!UU) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Video chunk metadata must be an object.");
+        if (!UU.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!xU.some((pU => UU.decoderConfig.codec.startsWith(pU)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(UU.decoderConfig.codedWidth) || UU.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(UU.decoderConfig.codedHeight) || UU.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== UU.decoderConfig.displayAspectWidth && (!Number.isInteger(UU.decoderConfig.displayAspectWidth) || UU.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== UU.decoderConfig.displayAspectHeight && (!Number.isInteger(UU.decoderConfig.displayAspectHeight) || UU.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== UU.decoderConfig.displayAspectWidth !== (void 0 !== UU.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== UU.decoderConfig.description && !(0, cU.ub)(UU.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== UU.decoderConfig.colorSpace) {
+          const {
+            colorSpace: pU
+          } = UU.decoderConfig;
+          if ("object" !== typeof pU) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const aU = Object.keys(cU.h);
+          if (null != pU.primaries && !aU.includes(pU.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${aU.join(", ")}.`);
+          const EU = Object.keys(cU.x);
+          if (null != pU.transfer && !EU.includes(pU.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${EU.join(", ")}.`);
+          const XU = Object.keys(cU.q);
+          if (null != pU.matrix && !XU.includes(pU.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${XU.join(", ")}.`);
+          if (null != pU.fullRange && "boolean" !== typeof pU.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+        }
+        if (UU.decoderConfig.codec.startsWith("avc1") || UU.decoderConfig.codec.startsWith("avc3")) {
+          if (!zU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (UU.decoderConfig.codec.startsWith("hev1") || UU.decoderConfig.codec.startsWith("hvc1")) {
+          if (!BU.test(UU.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (UU.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== UU.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (UU.decoderConfig.codec.startsWith("vp09")) {
+          if (!uU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (UU.decoderConfig.codec.startsWith("av01")) {
+          if (!YU.test(UU.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (VU.some((pU => UU.decoderConfig.codec.startsWith(pU))) && !VU.some((pU => UU.decoderConfig.codec === pU))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${VU.join(", ")}.`);
+        if (null !== pU && PU(UU.decoderConfig.codec) !== pU) throw new TypeError(`Video chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${pU}'.`)
+      },
+      LU = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      GU = (UU, pU) => {
+        if (!UU) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!UU.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof UU.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof UU.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!LU.some((pU => UU.decoderConfig.codec.startsWith(pU)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(UU.decoderConfig.sampleRate) || UU.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(UU.decoderConfig.numberOfChannels) || UU.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== UU.decoderConfig.description && !(0, cU.ub)(UU.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (UU.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(UU.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("mp3") || UU.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== UU.decoderConfig.codec && "mp4a.69" !== UU.decoderConfig.codec && "mp4a.6B" !== UU.decoderConfig.codec && "mp4a.6b" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (UU.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (UU.decoderConfig.description && UU.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (UU.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!UU.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const pU = 42;
+          if (!UU.decoderConfig.description || UU.decoderConfig.description.byteLength < pU) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (UU.decoderConfig.codec.startsWith("ac-3") || UU.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (UU.decoderConfig.codec.startsWith("ec-3") || UU.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== UU.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (UU.decoderConfig.codec.startsWith("dts")) {
+          if (!bU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${bU.join(", ")}.`)
+        } else if ((UU.decoderConfig.codec.startsWith("pcm") || UU.decoderConfig.codec.startsWith("ulaw") || UU.decoderConfig.codec.startsWith("alaw")) && !dU.includes(UU.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${dU.join(", ")}).`);
+        if (null !== pU && PU(UU.decoderConfig.codec) !== pU) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${UU.decoderConfig.codec}' does not fit to the track codec '${pU}'.`)
+      },
+      SU = UU => {
+        if (!UU) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof UU) throw new TypeError("Subtitle metadata must be an object.");
+        if (!UU.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof UU.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof UU.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      }
+  },
+  43951: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => AU,
+      c: () => vU,
+      g: () => bU,
+      k: () => sU,
+      n: () => CU,
+      p: () => hU,
+      r: () => dU
+    });
+    var EU = aU(43900),
+      cU = aU(43871),
+      XU = aU(43960);
+    new Map, new Map;
+    const dU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
+        if (!EU.x.includes(UU.codec)) throw new TypeError(`Invalid video codec '${UU.codec}'. Must be one of: ${EU.x.join(", ")}.`);
+        const pU = UU.bitrate;
+        if (void 0 === UU.quality && void 0 === pU) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== UU.quality && void 0 !== pU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== UU.quality && !(UU.quality instanceof AU)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== pU && !(pU instanceof AU) && (!Number.isInteger(pU) || pU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== UU.keyFrameInterval && (!Number.isFinite(UU.keyFrameInterval) || UU.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== UU.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== UU.transform) {
+          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== UU.transform.width && (!Number.isInteger(UU.transform.width) || UU.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.height && (!Number.isInteger(UU.transform.height) || UU.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.fit && !["fill", "contain", "cover"].includes(UU.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== UU.transform.width && void 0 !== UU.transform.height && void 0 === UU.transform.fit && !["fill", "contain", "cover"].includes(UU.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== UU.transform.fit && ["fill", "contain", "cover"].includes(UU.sizeChangeBehavior) && UU.transform.fit !== UU.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== UU.transform.rotate && ![0, 90, 180, 270].includes(UU.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== UU.transform.flip && "boolean" !== typeof UU.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== UU.transform.crop && (0, XU.k)(UU.transform.crop, "config.transform."), void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== UU.transform.frameRate && (!Number.isFinite(UU.transform.frameRate) || UU.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== UU.transform.force && "boolean" !== typeof UU.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+        }
+        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        HU(UU.codec, UU)
+      },
+      HU = (UU, pU) => {
+        if (!pU || "object" !== typeof pU) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== pU.alpha && !["discard", "keep"].includes(pU.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const aU = pU.bitrateMode;
+        if (void 0 !== aU && !["constant", "variable"].includes(aU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== pU.latencyMode && !["quality", "realtime"].includes(pU.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== pU.fullCodecString && "string" !== typeof pU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== pU.fullCodecString && (0, EU.S)(pU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`);
+        if (void 0 !== pU.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(pU.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== pU.scalabilityMode && "string" !== typeof pU.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== pU.contentHint && "string" !== typeof pU.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      },
+      sU = UU => {
+        const pU = UU.bitrateMode,
+          aU = UU.quality._toVideoRateControl(UU.codec, UU.width, UU.height, pU),
+          XU = (pU, aU, cU) => ({
+            codec: UU.fullCodecString ?? (0, EU.E)(UU.codec, UU.width, UU.height, cU, "keep" === UU.alpha),
+            width: UU.width,
+            height: UU.height,
+            displayWidth: UU.squarePixelWidth,
+            displayHeight: UU.squarePixelHeight,
+            bitrate: pU,
+            bitrateMode: aU,
+            alpha: UU.alpha ?? "discard",
+            framerate: UU.framerate,
+            latencyMode: UU.latencyMode,
+            hardwareAcceleration: UU.hardwareAcceleration,
+            scalabilityMode: UU.scalabilityMode,
+            contentHint: UU.contentHint,
+            ...(0, EU.P)(UU.codec)
+          }),
+          dU = [];
+        return null !== aU.quantizer && dU.push({
+          config: XU(void 0, "quantizer", aU.bitrate),
+          quantizer: aU.quantizer
+        }), "quantizer" !== aU.bitrateMode && dU.push({
+          config: XU(aU.bitrate, aU.bitrateMode, aU.bitrate),
+          quantizer: null
+        }), (0, cU.L)(dU.length > 0), dU
+      },
+      hU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("Encoding config must be an object.");
+        if (!EU.e.includes(UU.codec)) throw new TypeError(`Invalid audio codec '${UU.codec}'. Must be one of: ${EU.e.join(", ")}.`);
+        const pU = UU.bitrate;
+        if (void 0 === UU.quality && void 0 === pU && !EU.r.includes(UU.codec) && "flac" !== UU.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== UU.quality && void 0 !== pU) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== UU.quality && !(UU.quality instanceof AU)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== pU && !(pU instanceof AU) && (!Number.isInteger(pU) || pU <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== UU.transform) {
+          if ("object" !== typeof UU.transform || !UU.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== UU.transform.numberOfChannels && (!Number.isInteger(UU.transform.numberOfChannels) || UU.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.sampleRate && (!Number.isInteger(UU.transform.sampleRate) || UU.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== UU.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(UU.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== UU.transform.process && "function" !== typeof UU.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+        }
+        if (void 0 !== UU.onEncodedPacket && "function" !== typeof UU.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== UU.onEncoderConfig && "function" !== typeof UU.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== UU.onEncodedSample && "function" !== typeof UU.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        DU(UU.codec, UU)
+      },
+      DU = (UU, pU) => {
+        if (!pU || "object" !== typeof pU) throw new TypeError("Encoding options must be an object.");
+        const aU = pU.bitrateMode;
+        if (void 0 !== aU && !["constant", "variable"].includes(aU)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== pU.fullCodecString && "string" !== typeof pU.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== pU.fullCodecString && (0, EU.S)(pU.fullCodecString) !== UU) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${UU}).`)
+      },
+      vU = UU => {
+        const pU = UU.bitrateMode;
+        return {
+          codec: UU.fullCodecString ?? (0, EU.C)(UU.codec, UU.numberOfChannels, UU.sampleRate),
+          numberOfChannels: UU.numberOfChannels,
+          sampleRate: UU.sampleRate,
+          bitrate: UU.quality?._toAudioBitrate(UU.codec),
+          bitrateMode: UU.quality?._bitrateMode ?? pU,
+          ...(0, EU.N)(UU.codec)
+        }
+      };
+    class AU {
+      constructor(UU) {
+        if ("number" !== typeof UU && "string" !== typeof UU || (UU = {
+            quality: UU
+          }), !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.bitrateMode && !["constant", "variable"].includes(UU.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in UU) {
+          if ("string" === typeof UU.quality ? !(UU.quality in nU) : "number" !== typeof UU.quality || Number.isNaN(UU.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== UU.preferBitrate && "boolean" !== typeof UU.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in UU || "quantizer" in UU) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof UU.quality ? nU[UU.quality] : UU.quality, this._preferBitrate = UU.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+        } else {
+          if (void 0 !== UU.bitrate && (!Number.isInteger(UU.bitrate) || UU.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== UU.quantizer && (!Number.isInteger(UU.quantizer) || UU.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === UU.bitrate && void 0 === UU.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in UU) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = UU.bitrate, this._quantizer = UU.quantizer
+        }
+        this._bitrateMode = UU.bitrateMode
+      }
+      _toVideoRateControl(UU, pU, aU, EU) {
+        const XU = MU[UU];
+        let dU, HU = null,
+          sU = this._bitrateMode ?? EU ?? "variable";
+        if (void 0 !== this._quantizer) {
+          if (XU)
+            if (this._quantizer < XU.min || this._quantizer > XU.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${UU}'; must be between ${XU.min} and ${XU.max}.`)
+            } else HU = this._quantizer, void 0 === this._bitrate && (sU = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${UU}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && XU && !this._preferBitrate && ((0, cU.L)(void 0 !== this._quality), HU = (0, cU.X)(Math.round((0, cU.bc)(XU.worst, XU.best, this._quality)), XU.min, XU.max));
+        if (void 0 !== this._bitrate) dU = this._bitrate;
+        else {
+          let EU = this._quality;
+          void 0 === EU && ((0, cU.L)(null !== HU && XU), EU = (0, cU.X)((HU - XU.worst) / (XU.best - XU.worst), 0, 1)), dU = VU(UU, pU, aU, KU(EU))
+        }
+        return {
+          quantizer: HU,
+          bitrate: dU,
+          bitrateMode: sU
+        }
+      }
+      _toVideoBitrate(UU, pU, aU) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, cU.L)(void 0 !== this._quality), VU(UU, pU, aU, KU(this._quality)))
+      }
+      _toAudioBitrate(UU) {
+        if (EU.r.includes(UU) || "flac" === UU) return;
+        if (void 0 !== this._bitrate) return this._bitrate;
+        if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
+        const pU = KU(this._quality),
+          aU = {
+            aac: 128e3,
+            opus: 64e3,
+            mp3: 16e4,
+            vorbis: 64e3,
+            ac3: 384e3,
+            eac3: 192e3,
+            dts: 768e3
+          } [UU];
+        if (!aU) throw new Error(`Unhandled codec: ${UU}`);
+        let cU = aU * pU;
+        if ("aac" === UU) {
+          cU = [96e3, 128e3, 16e4, 192e3].reduce(((UU, pU) => Math.abs(pU - cU) < Math.abs(UU - cU) ? pU : UU))
+        } else if ("opus" === UU || "vorbis" === UU) cU = Math.max(6e3, cU);
+        else if ("mp3" === UU) {
+          cU = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((UU, pU) => Math.abs(pU - cU) < Math.abs(UU - cU) ? pU : UU))
+        }
+        return 1e3 * Math.round(cU / 1e3)
+      }
+    }
+    const nU = {
+        "very-low": 0,
+        low: .25,
+        medium: .5,
+        high: .75,
+        "very-high": 1
+      },
+      MU = {
+        avc: {
+          min: 0,
+          max: 51,
+          worst: 41,
+          best: 16
+        },
+        hevc: {
+          min: 0,
+          max: 51,
+          worst: 41,
+          best: 16
+        },
+        vp9: {
+          min: 0,
+          max: 63,
+          worst: 52,
+          best: 20
+        },
+        av1: {
+          min: 0,
+          max: 255,
+          worst: 208,
+          best: 80
+        }
+      },
+      KU = UU => .3 * Math.exp(2.5538 * UU),
+      VU = (UU, pU, aU, EU) => {
+        const cU = pU * aU,
+          XU = 3e6,
+          dU = XU * Math.pow(cU / 2073600, .95) * {
+            avc: 1,
+            hevc: .6,
+            vp9: .6,
+            av1: .4,
+            vp8: 1.2,
+            prores: 73.33333333333333
+          } [UU] * EU;
+        return 1e3 * Math.ceil(dU / 1e3)
+      },
+      bU = (UU, pU) => "avc" === UU ? {
+        avc: {
+          quantizer: pU
+        }
+      } : "hevc" === UU ? {
+        hevc: {
+          quantizer: pU
+        }
+      } : "vp9" === UU ? {
+        vp9: {
+          quantizer: pU
+        }
+      } : "av1" === UU ? {
+        av1: {
+          quantizer: pU
+        }
+      } : void(0, cU.L)(!1),
+      CU = (UU, pU) => void 0 !== UU ? UU : void 0 !== pU ? pU instanceof AU ? pU : new AU({
+        bitrate: pU
+      }) : void 0
+  },
+  43914: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU
+    });
+    var EU, cU = aU(43871);
+    ! function(UU) {
+      UU[UU.Silent = 0] = "Silent", UU[UU.Errors = 1] = "Errors", UU[UU.Warnings = 2] = "Warnings", UU[UU.Info = 3] = "Info"
+    }(EU || (EU = {}));
+    class XU {
+      constructor() {}
+      static get level() {
+        return XU._level
+      }
+      static set level(UU) {
+        if (UU !== EU.Silent && UU !== EU.Errors && UU !== EU.Warnings && UU !== EU.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        XU._level = UU
+      }
+      static get _emitter() {
+        return XU._emitterInstance ??= new cU.o
+      }
+      static on(UU, pU, aU) {
+        return XU._emitter.on(UU, pU, aU)
+      }
+      static _error() {
+        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        XU._emitter._emit("error", pU), XU._level >= EU.Errors && console.error(...pU)
+      }
+      static _warn() {
+        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        XU._emitter._emit("warn", pU), XU._level >= EU.Warnings && console.warn(...pU)
+      }
+      static _info() {
+        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        XU._emitter._emit("info", pU), XU._level >= EU.Info && console.info(...pU)
+      }
+    }
+    XU._level = EU.Info, XU._emitterInstance = null
+  },
+  43966: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU,
+      f: () => DU,
+      j: () => sU,
+      k: () => vU,
+      l: () => dU
+    });
+    aU(43891);
+    var EU = aU(43900);
+    aU(43871), aU(43922);
+    var cU = aU(43946);
+    aU(43960), aU(43951);
+    aU(43909), aU(43914), "function" === typeof SuppressedError && SuppressedError;
+    class XU {
+      constructor() {
+        this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
+      }
+      _ensureValidAdd() {
+        if (!this._connectedTrack) throw new Error("Source is not connected to an output track.");
+        if ("canceled" === this._connectedTrack.output.state) throw new Error("Output has been canceled.");
+        if ("finalizing" === this._connectedTrack.output.state || "finalized" === this._connectedTrack.output.state) throw new Error("Output has been finalized.");
+        if ("pending" === this._connectedTrack.output.state) throw new Error("Output has not started.");
+        if (this._closed) throw new Error("Source is closed.")
+      }
+      async _start() {}
+      async _flushAndClose(UU) {}
+      close() {
+        if (this._closingPromise) return;
+        const UU = this._connectedTrack;
+        if (!UU) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === UU.output.state) throw new Error("Cannot call close before output has been started.");
+        this._closingPromise = (async () => {
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== UU.output.state && "finalized" !== UU.output.state && UU.output._muxer.onTrackClose(UU)
+        })()
+      }
+      async _flushOrWaitForOngoingClose(UU) {
+        return this._closingPromise ??= (async () => {
+          await this._flushAndClose(UU), this._closed = !0
+        })()
+      }
+    }
+    class dU extends XU {
+      constructor(UU) {
+        if (super(), !EU.x.includes(UU)) throw new TypeError(`Invalid video codec '${UU}'. Must be one of: ${EU.x.join(", ")}.`);
+        this._codec = UU
+      }
+    }
+    const HU = (UU, pU) => {
+      if (UU.metadata.hasOnlyKeyPackets && "key" !== pU.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    };
+    class sU extends dU {
+      constructor(UU) {
+        super(UU)
+      }
+      add(UU, pU) {
+        if (!(UU instanceof cU.c)) throw new TypeError("packet must be an EncodedPacket.");
+        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== pU && (!pU || "object" !== typeof pU)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), HU(this._connectedTrack, UU), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, UU, pU)
+      }
+    }
+    class hU extends XU {
+      constructor(UU) {
+        if (super(), !EU.e.includes(UU)) throw new TypeError(`Invalid audio codec '${UU}'. Must be one of: ${EU.e.join(", ")}.`);
+        this._codec = UU
+      }
+    }
+    class DU extends hU {
+      constructor(UU) {
+        super(UU)
+      }
+      add(UU, pU) {
+        if (!(UU instanceof cU.c)) throw new TypeError("packet must be an EncodedPacket.");
+        if (UU.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== pU && (!pU || "object" !== typeof pU)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, UU, pU)
+      }
+    }
+    class vU extends XU {
+      constructor(UU) {
+        if (super(), !EU.v.includes(UU)) throw new TypeError(`Invalid subtitle codec '${UU}'. Must be one of: ${EU.v.join(", ")}.`);
+        this._codec = UU
+      }
+    }
+  },
+  43876: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      d: () => sU,
+      g: () => cU,
+      k: () => HU,
+      l: () => dU,
+      m: () => hU
+    });
+    var EU = aU(43871);
+    class cU {
+      constructor(UU, pU) {
+        if (this.data = UU, this.mimeType = pU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof pU) throw new TypeError("mimeType must be a string.")
+      }
+    }
+    class XU {
+      constructor(UU, pU, aU, EU) {
+        if (this.data = UU, this.mimeType = pU, this.name = aU, this.description = EU, !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== pU && "string" !== typeof pU) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== aU && "string" !== typeof aU) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== EU && "string" !== typeof EU) throw new TypeError("description, when provided, must be a string.")
+      }
+    }
+    const dU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("tags must be an object.");
+        if (void 0 !== UU.title && "string" !== typeof UU.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== UU.description && "string" !== typeof UU.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== UU.artist && "string" !== typeof UU.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== UU.album && "string" !== typeof UU.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== UU.albumArtist && "string" !== typeof UU.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== UU.trackNumber && (!Number.isInteger(UU.trackNumber) || UU.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== UU.tracksTotal && (!Number.isInteger(UU.tracksTotal) || UU.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== UU.discNumber && (!Number.isInteger(UU.discNumber) || UU.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== UU.discsTotal && (!Number.isInteger(UU.discsTotal) || UU.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== UU.genre && "string" !== typeof UU.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== UU.date && (!(UU.date instanceof Date) || Number.isNaN(UU.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== UU.beatsPerMinute && (!Number.isInteger(UU.beatsPerMinute) || UU.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== UU.lyrics && "string" !== typeof UU.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== UU.images) {
+          if (!Array.isArray(UU.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const pU of UU.images) {
+            if (!pU || "object" !== typeof pU) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(pU.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof pU.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(pU.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+          }
+        }
+        if (void 0 !== UU.comment && "string" !== typeof UU.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== UU.raw) {
+          if (!UU.raw || "object" !== typeof UU.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const pU of Object.values(UU.raw))
+            if (null !== pU && "string" !== typeof pU && (!Array.isArray(pU) || !pU.every((UU => "string" === typeof UU))) && !(pU instanceof Uint8Array) && !(pU instanceof cU) && !(pU instanceof XU) && !(0, EU.Mb)(pU)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        }
+      },
+      HU = UU => void 0 === UU.title && void 0 === UU.description && void 0 === UU.artist && void 0 === UU.album && void 0 === UU.albumArtist && void 0 === UU.trackNumber && void 0 === UU.tracksTotal && void 0 === UU.discNumber && void 0 === UU.discsTotal && void 0 === UU.genre && void 0 === UU.beatsPerMinute && void 0 === UU.date && void 0 === UU.lyrics && (!UU.images || 0 === UU.images.length) && void 0 === UU.comment && (void 0 === UU.raw || 0 === Object.keys(UU.raw).length),
+      sU = {
+        default: !0,
+        primary: !0,
+        forced: !1,
+        original: !1,
+        commentary: !1,
+        hearingImpaired: !1,
+        visuallyImpaired: !1
+      },
+      hU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("disposition must be an object.");
+        if (void 0 !== UU.default && "boolean" !== typeof UU.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== UU.primary && "boolean" !== typeof UU.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== UU.forced && "boolean" !== typeof UU.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== UU.original && "boolean" !== typeof UU.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== UU.commentary && "boolean" !== typeof UU.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== UU.hearingImpaired && "boolean" !== typeof UU.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== UU.visuallyImpaired && "boolean" !== typeof UU.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      }
+  },
+  43871: (UU, pU, aU) => {
+    function EU(UU) {
+      if (!UU) throw new Error("Assertion failed.")
+    }
+    aU.d(pU, {
+      $b: () => VU,
+      $c: () => fp,
+      A: () => gU,
+      Ab: () => Dp,
+      Bc: () => mU,
+      C: () => Fp,
+      Cb: () => Ep,
+      Cc: () => nU,
+      Dc: () => Gp,
+      Ec: () => tU,
+      F: () => Rp,
+      Gb: () => IU,
+      Gc: () => JU,
+      I: () => jU,
+      Ib: () => CU,
+      Kb: () => qp,
+      Kc: () => QU,
+      L: () => EU,
+      M: () => GU,
+      Mb: () => Qp,
+      Oc: () => Pp,
+      P: () => Tp,
+      Qb: () => Vp,
+      S: () => NU,
+      Sb: () => bU,
+      Sc: () => FU,
+      T: () => sU,
+      Uc: () => PU,
+      Vb: () => sp,
+      Vc: () => jp,
+      Wc: () => qU,
+      X: () => yU,
+      Xb: () => lp,
+      Z: () => Sp,
+      _b: () => Cp,
+      _c: () => WU,
+      bb: () => bp,
+      bc: () => kU,
+      dd: () => Ip,
+      e: () => YU,
+      eb: () => BU,
+      ec: () => np,
+      gb: () => KU,
+      gd: () => ip,
+      h: () => ZU,
+      ib: () => Xp,
+      ic: () => oU,
+      jb: () => hU,
+      jc: () => MU,
+      k: () => dp,
+      kb: () => iU,
+      kc: () => dU,
+      kd: () => fU,
+      nb: () => OU,
+      o: () => ep,
+      oc: () => Wp,
+      p: () => HU,
+      q: () => zU,
+      qb: () => eU,
+      qc: () => pp,
+      rb: () => Up,
+      rc: () => SU,
+      t: () => XU,
+      tb: () => rp,
+      tc: () => rU,
+      ub: () => uU,
+      uc: () => TU,
+      v: () => cp,
+      vc: () => LU,
+      x: () => xU,
+      xb: () => Ap,
+      y: () => RU,
+      yb: () => Mp,
+      yc: () => vU,
+      zc: () => wU
+    });
+    const cU = Math.PI / 180,
+      XU = 180 / Math.PI,
+      dU = UU => {
+        const pU = (UU % 360 + 360) % 360;
+        if (0 === pU || 90 === pU || 180 === pU || 270 === pU) return pU;
+        throw new Error(`Invalid rotation ${UU}.`)
+      },
+      HU = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      sU = (UU, pU, aU) => {
+        const [EU, cU, , XU, dU] = UU, HU = Math.abs(EU) * pU + Math.abs(XU) * aU, sU = Math.abs(cU) * pU + Math.abs(dU) * aU;
+        return MU(MU(AU(-pU / 2, -aU / 2), UU), AU(HU / 2, sU / 2))
+      },
+      hU = UU => {
+        const [pU, aU] = UU, EU = Math.atan2(aU, DU(UU) ? -pU : pU);
+        return dU(mU(EU * XU, 90))
+      },
+      DU = UU => {
+        const [pU, aU, , EU, cU] = UU;
+        return pU * cU - aU * EU < 0
+      },
+      vU = UU => {
+        const pU = UU * cU,
+          aU = Math.round(Math.cos(pU)),
+          EU = Math.round(Math.sin(pU));
+        return [aU, EU, 0, -EU, aU, 0, 0, 0, 1]
+      },
+      AU = (UU, pU) => [1, 0, 0, 0, 1, 0, UU, pU, 1],
+      nU = (UU, pU) => [UU, 0, 0, 0, pU, 0, 0, 0, 1],
+      MU = (UU, pU) => {
+        const aU = new Array(9);
+        for (let EU = 0; EU < 3; EU++)
+          for (let cU = 0; cU < 3; cU++) aU[3 * EU + cU] = UU[3 * EU] * pU[cU] + UU[3 * EU + 1] * pU[3 + cU] + UU[3 * EU + 2] * pU[6 + cU];
+        return aU
+      },
+      KU = (UU, pU, aU, EU) => ({
+        rotation: dU(UU + (pU ? -aU : aU)),
+        flip: pU !== EU
+      }),
+      VU = UU => UU && UU[UU.length - 1],
+      bU = UU => UU >= 0 && UU < 2 ** 32,
+      CU = UU => UU >= -(2 ** 31) && UU < 2 ** 31,
+      rU = UU => {
+        let pU = 0;
+        for (; 0 === UU.readBits(1) && pU < 32;) pU++;
+        if (pU >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << pU) - 1 + UU.readBits(pU)
+      },
+      TU = UU => {
+        const pU = rU(UU);
+        return 0 === (1 & pU) ? -(pU >> 1) : pU + 1 >> 1
+      },
+      fU = (UU, pU, aU, EU) => {
+        for (let cU = pU; cU < aU; cU++) {
+          const pU = Math.floor(cU / 8);
+          let XU = UU[pU];
+          const dU = 7 - (7 & cU);
+          XU &= ~(1 << dU), XU |= (EU & 1 << aU - cU - 1) >> aU - cU - 1 << dU, UU[pU] = XU
+        }
+      },
+      WU = UU => UU.constructor === Uint8Array ? UU : ArrayBuffer.isView(UU) ? new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength) : new Uint8Array(UU),
+      qU = UU => UU.constructor === DataView ? UU : ArrayBuffer.isView(UU) ? new DataView(UU.buffer, UU.byteOffset, UU.byteLength) : new DataView(UU),
+      lU = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+        constructor() {
+          this.encoding = "utf-8"
+        }
+        encode() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const pU = new Uint8Array(3 * UU.length);
+          let aU = 0;
+          for (let EU = 0; EU < UU.length; EU++) {
+            let cU = UU.charCodeAt(EU);
+            if (cU < 128) pU[aU++] = cU;
+            else if (cU < 2048) pU[aU++] = 192 | cU >> 6, pU[aU++] = 128 | 63 & cU;
+            else if (cU < 55296 || cU > 57343) pU[aU++] = 224 | cU >> 12, pU[aU++] = 128 | cU >> 6 & 63, pU[aU++] = 128 | 63 & cU;
+            else {
+              const XU = EU + 1 < UU.length ? UU.charCodeAt(EU + 1) : 0;
+              cU < 56320 && XU >= 56320 && XU <= 57343 ? (cU = 65536 + (cU - 55296 << 10) + (XU - 56320), EU++, pU[aU++] = 240 | cU >> 18, pU[aU++] = 128 | cU >> 12 & 63, pU[aU++] = 128 | cU >> 6 & 63, pU[aU++] = 128 | 63 & cU) : (pU[aU++] = 239, pU[aU++] = 191, pU[aU++] = 189)
+            }
+          }
+          return pU.slice(0, aU)
+        }
+      },
+      RU = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+        constructor() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const pU = UU.trim().toLowerCase();
+          if ("utf-8" === pU || "utf8" === pU || "unicode-1-1-utf-8" === pU) this.encoding = "utf-8";
+          else if ("utf-16le" === pU || "utf-16" === pU) this.encoding = "utf-16le";
+          else {
+            if ("utf-16be" !== pU) throw new RangeError(`The encoding label provided ('${UU}') is invalid.`);
+            this.encoding = "utf-16be"
+          }
+        }
+        decode(UU) {
+          const pU = UU ? WU(UU) : new Uint8Array(0),
+            aU = [];
+          if ("utf-8" === this.encoding) {
+            let UU = pU.length >= 3 && 239 === pU[0] && 187 === pU[1] && 191 === pU[2] ? 3 : 0;
+            for (; UU < pU.length;) {
+              const EU = pU[UU];
+              if (EU < 128) {
+                aU.push(EU), UU++;
+                continue
+              }
+              let cU, XU;
+              if (EU >= 194 && EU < 224) cU = 1, XU = 31 & EU;
+              else if (EU >= 224 && EU < 240) cU = 2, XU = 15 & EU;
+              else {
+                if (!(EU >= 240 && EU < 245)) {
+                  aU.push(65533), UU++;
+                  continue
+                }
+                cU = 3, XU = 7 & EU
+              }
+              let dU = 224 === EU ? 160 : 240 === EU ? 144 : 128,
+                HU = 237 === EU ? 159 : 244 === EU ? 143 : 191,
+                sU = 1;
+              for (; sU <= cU; sU++) {
+                const aU = UU + sU < pU.length ? pU[UU + sU] : 0;
+                if (aU < dU || aU > HU) break;
+                XU = XU << 6 | 63 & aU, dU = 128, HU = 191
+              }
+              UU += sU, sU <= cU ? aU.push(65533) : XU >= 65536 ? (XU -= 65536, aU.push(55296 | XU >> 10, 56320 | 1023 & XU)) : aU.push(XU)
+            }
+          } else {
+            const UU = "utf-16le" === this.encoding,
+              EU = UU ? 255 : 254,
+              cU = UU ? 254 : 255;
+            let XU = pU.length >= 2 && pU[0] === EU && pU[1] === cU ? 2 : 0;
+            for (; XU + 1 < pU.length;) {
+              const EU = UU ? pU[XU] | pU[XU + 1] << 8 : pU[XU] << 8 | pU[XU + 1];
+              if (XU += 2, EU >= 55296 && EU <= 56319) {
+                const cU = XU + 1 < pU.length ? UU ? pU[XU] | pU[XU + 1] << 8 : pU[XU] << 8 | pU[XU + 1] : -1;
+                cU >= 56320 && cU <= 57343 ? (aU.push(EU, cU), XU += 2) : aU.push(65533)
+              } else EU >= 56320 && EU <= 57343 ? aU.push(65533) : aU.push(EU)
+            }
+            XU < pU.length && aU.push(65533)
+          }
+          let EU = "";
+          for (let cU = 0; cU < aU.length; cU += 8192) EU += String.fromCharCode(...aU.slice(cU, cU + 8192));
+          return EU
+        }
+      },
+      FU = new RU,
+      PU = new lU,
+      IU = UU => {
+        for (let pU = 0; pU < UU.length; pU++) {
+          if (UU.charCodeAt(pU) > 255) return !1
+        }
+        return !0
+      },
+      ZU = {
+        bt709: 1,
+        bt470bg: 5,
+        smpte170m: 6,
+        bt2020: 9,
+        smpte432: 12
+      },
+      xU = {
+        bt709: 1,
+        smpte170m: 6,
+        linear: 8,
+        "iec61966-2-1": 13,
+        pq: 16,
+        hlg: 18
+      },
+      zU = {
+        rgb: 0,
+        bt709: 1,
+        bt470bg: 5,
+        smpte170m: 6,
+        "bt2020-ncl": 9
+      },
+      BU = UU => !UU || null == UU.primaries && null == UU.transfer && null == UU.matrix && null == UU.fullRange,
+      uU = UU => UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU);
+    class YU {
+      constructor() {
+        this.currentPromise = Promise.resolve(), this.pending = 0
+      }
+      async acquire() {
+        let UU;
+        const pU = new Promise((pU => {
+            let aU = !1;
+            UU = () => {
+              aU || (pU(), this.pending--, aU = !0)
+            }
+          })),
+          aU = this.currentPromise;
+        return this.currentPromise = pU, this.pending++, await aU, UU
+      }
+    }
+    const NU = UU => [...UU].map((UU => UU.toString(16).padStart(2, "0"))).join(""),
+      LU = UU => (UU = (UU = (UU = (UU = (UU = UU >> 1 & 1431655765 | (1431655765 & UU) << 1) >> 2 & 858993459 | (858993459 & UU) << 2) >> 4 & 252645135 | (252645135 & UU) << 4) >> 8 & 16711935 | (16711935 & UU) << 8) >> 16 & 65535 | (65535 & UU) << 16) >>> 0,
+      GU = (UU, pU, aU) => {
+        let EU = 0,
+          cU = UU.length - 1,
+          XU = -1;
+        for (; EU <= cU;) {
+          const dU = EU + (cU - EU + 1) / 2 | 0;
+          aU(UU[dU]) <= pU ? (XU = dU, EU = dU + 1) : cU = dU - 1
+        }
+        return XU
+      },
+      SU = () => {
+        let UU, pU;
+        return {
+          promise: new Promise(((aU, EU) => {
+            UU = aU, pU = EU
+          })),
+          resolve: UU,
+          reject: pU
+        }
+      },
+      iU = (UU, pU) => {
+        for (let aU = UU.length - 1; aU >= 0; aU--)
+          if (pU(UU[aU])) return aU;
+        return -1
+      },
+      jU = UU => {
+        throw new Error(`Unexpected value: ${UU}`)
+      },
+      eU = (UU, pU, aU) => {
+        const EU = UU.getUint8(pU),
+          cU = UU.getUint8(pU + 1),
+          XU = UU.getUint8(pU + 2);
+        return aU ? EU | cU << 8 | XU << 16 : EU << 16 | cU << 8 | XU
+      },
+      QU = (UU, pU, aU, EU) => {
+        aU >>>= 0, aU &= 16777215, EU ? (UU.setUint8(pU, 255 & aU), UU.setUint8(pU + 1, aU >>> 8 & 255), UU.setUint8(pU + 2, aU >>> 16 & 255)) : (UU.setUint8(pU, aU >>> 16 & 255), UU.setUint8(pU + 1, aU >>> 8 & 255), UU.setUint8(pU + 2, 255 & aU))
+      },
+      tU = (UU, pU, aU, EU) => {
+        (aU = yU(aU, -8388608, 8388607)) < 0 && (aU = aU + 16777216 & 16777215), QU(UU, pU, aU, EU)
+      },
+      JU = (UU, pU, aU, EU) => {
+        EU ? (UU.setUint32(pU + 0, aU, !0), UU.setInt32(pU + 4, Math.floor(aU / 2 ** 32), !0)) : (UU.setInt32(pU + 0, Math.floor(aU / 2 ** 32), !0), UU.setUint32(pU + 4, aU, !0))
+      },
+      yU = (UU, pU, aU) => Math.max(pU, Math.min(aU, UU)),
+      kU = (UU, pU, aU) => UU + (pU - UU) * aU,
+      oU = (UU, pU) => UU - Math.floor(UU / pU) * pU,
+      gU = "und",
+      mU = (UU, pU) => Math.round(UU / pU) * pU,
+      wU = (UU, pU) => Math.round(UU * pU) / pU,
+      OU = (UU, pU) => Math.floor(UU * pU) / pU,
+      Up = UU => {
+        let pU = 0;
+        for (; UU;) pU++, UU >>= 1;
+        return pU
+      },
+      pp = UU => {
+        let pU = 0;
+        for (; 0 !== UU;) UU &= UU - 1, pU++;
+        return pU
+      },
+      ap = /^[a-z]{3}$/,
+      Ep = UU => ap.test(UU),
+      cp = 1e6 * (1 + Number.EPSILON),
+      Xp = (UU, pU) => {
+        const aU = UU < 0 ? -1 : 1;
+        let EU = 0,
+          cU = 1,
+          XU = 1,
+          dU = 0,
+          HU = UU = Math.abs(UU);
+        for (;;) {
+          const UU = Math.floor(HU),
+            sU = UU * XU + EU,
+            hU = UU * dU + cU;
+          if (hU > pU) return {
+            num: aU * XU,
+            den: dU
+          };
+          if (EU = XU, cU = dU, XU = sU, dU = hU, HU = 1 / (HU - UU), !isFinite(HU)) break
+        }
+        return {
+          num: aU * XU,
+          den: dU
+        }
+      };
+    class dp {
+      constructor() {
+        this.currentPromise = Promise.resolve()
+      }
+      call(UU) {
+        return this.currentPromise = this.currentPromise.then(UU)
+      }
+    }
+    let Hp = null;
+    const sp = () => null !== Hp ? Hp : Hp = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let hp = null;
+    const Dp = () => null !== hp ? hp : hp = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let vp = null;
+    const Ap = () => null !== vp ? vp : vp = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const np = UU => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${UU} is not available in this environment.` : `${UU} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      Mp = UU => UU instanceof DOMException && "QuotaExceededError" === UU.name && /reclaimed/i.test(UU.message),
+      Kp = (async () => {})().constructor,
+      Vp = UU => UU instanceof Kp || UU instanceof Promise || "function" === typeof UU?.then,
+      bp = (UU, pU) => -1 !== UU ? UU : pU,
+      Cp = function*(UU) {
+        for (const pU in UU) {
+          const aU = UU[pU];
+          void 0 !== aU && (yield {
+            key: pU,
+            value: aU
+          })
+        }
+      },
+      rp = UU => {
+        switch (UU.toLowerCase()) {
+          case "image/jpeg":
+          case "image/jpg":
+            return ".jpg";
+          case "image/png":
+            return ".png";
+          case "image/gif":
+            return ".gif";
+          case "image/webp":
+            return ".webp";
+          case "image/bmp":
+            return ".bmp";
+          case "image/svg+xml":
+            return ".svg";
+          case "image/tiff":
+            return ".tiff";
+          case "image/avif":
+            return ".avif";
+          case "image/x-icon":
+          case "image/vnd.microsoft.icon":
+            return ".ico";
+          default:
+            return null
+        }
+      },
+      Tp = UU => {
+        let pU = "";
+        for (let aU = 0; aU < UU.length; aU++) pU += String.fromCharCode(UU[aU]);
+        return btoa(pU)
+      },
+      fp = (UU, pU) => {
+        if (UU.length !== pU.length) return !1;
+        for (let aU = 0; aU < UU.length; aU++)
+          if (UU[aU] !== pU[aU]) return !1;
+        return !0
+      },
+      Wp = () => {
+        Symbol.dispose ??= Symbol("Symbol.dispose")
+      },
+      qp = UU => "number" === typeof UU && !Number.isNaN(UU),
+      lp = (UU, pU) => {
+        if (pU.includes("://")) return pU;
+        if (UU.includes("://")) {
+          const pU = UU.indexOf("?"); - 1 !== pU && (UU = UU.slice(0, pU))
+        }
+        let aU;
+        if (pU.startsWith("/")) {
+          const EU = UU.indexOf("://");
+          if (-1 === EU) aU = pU;
+          else {
+            const cU = UU.indexOf("/", EU + 3);
+            aU = -1 === cU ? UU + pU : UU.slice(0, cU) + pU
+          }
+        } else {
+          const EU = UU.lastIndexOf("/");
+          aU = -1 === EU ? pU : UU.slice(0, EU + 1) + pU
+        }
+        let EU = "";
+        const cU = aU.indexOf("://");
+        if (-1 !== cU) {
+          const UU = aU.indexOf("/", cU + 3); - 1 !== UU && (EU = aU.slice(0, UU), aU = aU.slice(UU))
+        }
+        const XU = aU.split("/"),
+          dU = [];
+        for (const HU of XU) ".." === HU ? dU.pop() : "." !== HU && dU.push(HU);
+        return EU + dU.join("/")
+      },
+      Rp = (UU, pU) => {
+        let aU = -1,
+          EU = 1 / 0;
+        for (let cU = 0; cU < UU.length; cU++) {
+          const XU = pU(UU[cU]);
+          XU < EU && (EU = XU, aU = cU)
+        }
+        return aU
+      },
+      Fp = (UU, pU) => {
+        let aU = -1,
+          EU = -1 / 0;
+        for (let cU = 0; cU < UU.length; cU++) {
+          const XU = pU(UU[cU]);
+          XU > EU && (EU = XU, aU = cU)
+        }
+        return aU
+      },
+      Pp = UU => {
+        EU(Number.isInteger(UU.num)), EU(Number.isInteger(UU.den)), EU(0 !== UU.den);
+        let pU = Math.abs(UU.num),
+          aU = Math.abs(UU.den);
+        for (; 0 !== aU;) {
+          const UU = pU % aU;
+          pU = aU, aU = UU
+        }
+        const cU = pU || 1;
+        return {
+          num: UU.num / cU,
+          den: UU.den / cU
+        }
+      },
+      Ip = (UU, pU) => {
+        if ("object" !== typeof UU || !UU) throw new TypeError(`${pU} must be an object.`);
+        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(`${pU}.left must be a non-negative integer.`);
+        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(`${pU}.top must be a non-negative integer.`);
+        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(`${pU}.width must be a non-negative integer.`);
+        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(`${pU}.height must be a non-negative integer.`)
+      };
+    let Zp, xp = 1;
+    const zp = new Map,
+      Bp = new Map,
+      Yp = () => "undefined" === typeof window,
+      Np = () => {
+        const UU = new Map,
+          pU = new Map;
+        self.onmessage = aU => {
+          const EU = aU.data;
+          switch (EU.type) {
+            case "set-timeout": {
+              const pU = setTimeout((() => {
+                UU.delete(EU.timerId), self.postMessage({
+                  type: "fire",
+                  timerId: EU.timerId
+                })
+              }), EU.delay);
+              UU.set(EU.timerId, pU)
+            }
+            break;
+            case "set-interval": {
+              const UU = setInterval((() => {
+                self.postMessage({
+                  type: "fire",
+                  timerId: EU.timerId
+                })
+              }), EU.delay);
+              pU.set(EU.timerId, UU)
+            }
+            break;
+            case "clear-timeout": {
+              const pU = UU.get(EU.timerId);
+              void 0 !== pU && (clearTimeout(pU), UU.delete(EU.timerId))
+            }
+            break;
+            case "clear-interval": {
+              const UU = pU.get(EU.timerId);
+              void 0 !== UU && (clearInterval(UU), pU.delete(EU.timerId))
+            }
+          }
+        }
+      },
+      Lp = () => {
+        if (Zp) return Zp;
+        const UU = `(${Np.toString()})();`,
+          pU = URL.createObjectURL(new Blob([UU], {
+            type: "text/javascript"
+          }));
+        return Zp = new Worker(pU), URL.revokeObjectURL(pU), Zp.onmessage = UU => {
+          const pU = UU.data,
+            aU = zp.get(pU.timerId);
+          if (aU) return zp.delete(pU.timerId), void aU();
+          const EU = Bp.get(pU.timerId);
+          EU && EU()
+        }, Zp
+      },
+      Gp = (UU, pU) => {
+        if (Yp()) return {
+          id: setInterval(UU, pU)
+        };
+        const aU = xp++;
+        return Bp.set(aU, (() => {
+          UU()
+        })), Lp().postMessage({
+          type: "set-interval",
+          timerId: aU,
+          delay: pU
+        }), {
+          id: aU
+        }
+      },
+      Sp = UU => {
+        Yp() ? clearInterval(UU.id) : (EU("number" === typeof UU.id), Bp.delete(UU.id), Lp().postMessage({
+          type: "clear-interval",
+          timerId: UU.id
+        }))
+      },
+      ip = UU => new Promise((pU => setTimeout(pU, UU))),
+      jp = UU => Array.isArray(UU) ? UU : [UU];
+    class ep {
+      constructor() {
+        this._listeners = new Map
+      }
+      on(UU, pU, aU) {
+        this._listeners.has(UU) || this._listeners.set(UU, new Set);
+        const EU = {
+          fn: pU,
+          once: aU?.once ?? !1
+        };
+        return this._listeners.get(UU).add(EU), () => {
+          this._listeners.get(UU)?.delete(EU)
+        }
+      }
+      _emit() {
+        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        const [EU, cU] = pU, XU = this._listeners.get(EU);
+        if (XU)
+          for (const HU of XU) {
+            try {
+              HU.fn(cU)
+            } catch (dU) {
+              console.error(dU)
+            }
+            HU.once && XU.delete(HU)
+          }
+      }
+    }
+    const Qp = UU => null !== UU && "object" === typeof UU && Object.getPrototypeOf(UU) === Object.prototype && Object.values(UU).every((UU => "string" === typeof UU))
+  },
+  43885: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => ja,
+      f: () => ea,
+      j: () => ia,
+      l: () => Ga,
+      m: () => ta
+    });
+    var EU = aU(43891),
+      cU = aU(43900);
+    var XU;
+    ! function(UU) {
+      UU[UU.FrameCount = 1] = "FrameCount", UU[UU.FileSize = 2] = "FileSize", UU[UU.Toc = 4] = "Toc"
+    }(XU || (XU = {}));
+    var dU = aU(43914),
+      HU = aU(43871);
+    class sU {
+      constructor(UU, pU, aU, EU, cU) {
+        this.bytes = UU, this.view = pU, this.offset = aU, this.start = EU, this.end = cU, this.bufferPos = EU - aU
+      }
+      static tempFromBytes(UU) {
+        return new sU(UU, (0, HU.Wc)(UU), 0, 0, UU.length)
+      }
+      get length() {
+        return this.end - this.start
+      }
+      get filePos() {
+        return this.offset + this.bufferPos
+      }
+      set filePos(UU) {
+        this.bufferPos = UU - this.offset
+      }
+      get remainingLength() {
+        return Math.max(this.end - this.filePos, 0)
+      }
+      skip(UU) {
+        this.bufferPos += UU
+      }
+      slice(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - UU;
+        if (UU < this.start || UU + pU > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new sU(this.bytes, this.view, this.offset, UU, UU + pU)
+      }
+    }
+    const hU = (UU, pU) => {
+        if (UU.filePos < UU.start || UU.filePos + pU > UU.end) throw new RangeError(`Tried reading [${UU.filePos}, ${UU.filePos+pU}), but slice is [${UU.start}, ${UU.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+      },
+      DU = (UU, pU) => {
+        hU(UU, pU);
+        const aU = UU.bytes.subarray(UU.bufferPos, UU.bufferPos + pU);
+        return UU.bufferPos += pU, aU
+      };
+    var vU, AU;
+    ! function(UU) {
+      UU[UU.Unsynchronisation = 128] = "Unsynchronisation", UU[UU.ExtendedHeader = 64] = "ExtendedHeader", UU[UU.ExperimentalIndicator = 32] = "ExperimentalIndicator", UU[UU.Footer = 16] = "Footer"
+    }(vU || (vU = {})),
+    function(UU) {
+      UU[UU.ISO_8859_1 = 0] = "ISO_8859_1", UU[UU.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", UU[UU.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", UU[UU.UTF_8 = 3] = "UTF_8"
+    }(AU || (AU = {}));
+    var nU = aU(43876);
+    class MU {
+      constructor(UU) {
+        this.mutex = new HU.e, this.trackTimestampInfo = new WeakMap, this.output = UU
+      }
+      onTrackClose(UU) {}
+      validateTimestamp(UU, pU, aU) {
+        let EU = this.trackTimestampInfo.get(UU);
+        if (EU) {
+          if (aU && (EU.maxTimestampBeforeLastKeyPacket = EU.maxTimestamp), null !== EU.maxTimestampBeforeLastKeyPacket && pU < EU.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${pU}s, but largest timestamp is ${EU.maxTimestampBeforeLastKeyPacket}s.`);
+          EU.maxTimestamp = Math.max(EU.maxTimestamp, pU)
+        } else {
+          if (!aU) throw new Error("First packet must be a key packet.");
+          EU = {
+            maxTimestamp: pU,
+            maxTimestampBeforeLastKeyPacket: null
+          }, this.trackTimestampInfo.set(UU, EU)
+        }
+      }
+    }
+    var KU = aU(43909),
+      VU = aU(43894);
+    var bU = aU(43922),
+      CU = aU(43920);
+    class rU {
+      constructor(UU) {
+        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+      }
+      writeU32(UU) {
+        this.helperView.setUint32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
+      }
+      writeU64(UU) {
+        this.helperView.setUint32(0, Math.floor(UU / 2 ** 32), !1), this.helperView.setUint32(4, UU, !1), this.writer.write(this.helper.subarray(0, 8))
+      }
+      writeAscii(UU) {
+        for (let pU = 0; pU < UU.length; pU++) this.helperView.setUint8(pU % 8, UU.charCodeAt(pU)), pU % 8 === 7 && this.writer.write(this.helper);
+        UU.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, UU.length % 8))
+      }
+      writeBox(UU) {
+        if (this.offsets.set(UU, this.writer.getPos()), UU.contents && !UU.children) this.writeBoxHeader(UU, UU.size ?? UU.contents.byteLength + 8), this.writer.write(UU.contents);
+        else {
+          const pU = this.writer.getPos();
+          if (this.writeBoxHeader(UU, 0), UU.contents && this.writer.write(UU.contents), UU.children)
+            for (const cU of UU.children) cU && this.writeBox(cU);
+          const aU = this.writer.getPos(),
+            EU = UU.size ?? aU - pU;
+          this.writer.seek(pU), this.writeBoxHeader(UU, EU), this.writer.seek(aU)
+        }
+      }
+      writeBoxHeader(UU, pU) {
+        this.writeU32(UU.largeSize ? 1 : pU), this.writeAscii(UU.type), UU.largeSize && this.writeU64(pU)
+      }
+      measureBoxHeader(UU) {
+        return 8 + (UU.largeSize ? 8 : 0)
+      }
+      patchBox(UU) {
+        const pU = this.offsets.get(UU);
+        (0, HU.L)(void 0 !== pU);
+        const aU = this.writer.getPos();
+        this.writer.seek(pU), this.writeBox(UU), this.writer.seek(aU)
+      }
+      measureBox(UU) {
+        if (UU.contents && !UU.children) {
+          return this.measureBoxHeader(UU) + UU.contents.byteLength
+        } {
+          let pU = this.measureBoxHeader(UU);
+          if (UU.contents && (pU += UU.contents.byteLength), UU.children)
+            for (const aU of UU.children) aU && (pU += this.measureBox(aU));
+          return pU
+        }
+      }
+    }
+    const TU = new Uint8Array(8),
+      fU = new DataView(TU.buffer),
+      WU = UU => [(UU % 256 + 256) % 256],
+      qU = UU => (fU.setUint16(0, UU, !1), [TU[0], TU[1]]),
+      lU = UU => (fU.setInt16(0, UU, !1), [TU[0], TU[1]]),
+      RU = UU => (fU.setUint32(0, UU, !1), [TU[1], TU[2], TU[3]]),
+      FU = UU => (fU.setUint32(0, UU, !1), [TU[0], TU[1], TU[2], TU[3]]),
+      PU = UU => (fU.setInt32(0, UU, !1), [TU[0], TU[1], TU[2], TU[3]]),
+      IU = UU => (fU.setUint32(0, Math.floor(UU / 2 ** 32), !1), fU.setUint32(4, UU, !1), [TU[0], TU[1], TU[2], TU[3], TU[4], TU[5], TU[6], TU[7]]),
+      ZU = UU => (fU.setInt32(0, Math.floor(UU / 2 ** 32), !1), fU.setUint32(4, UU, !1), [TU[0], TU[1], TU[2], TU[3], TU[4], TU[5], TU[6], TU[7]]),
+      xU = UU => (fU.setInt16(0, 256 * UU, !1), [TU[0], TU[1]]),
+      zU = UU => (fU.setInt32(0, 65536 * UU, !1), [TU[0], TU[1], TU[2], TU[3]]),
+      BU = UU => (fU.setInt32(0, 2 ** 30 * UU, !1), [TU[0], TU[1], TU[2], TU[3]]),
+      uU = (UU, pU) => {
+        const aU = [];
+        let EU = UU;
+        do {
+          let UU = 127 & EU;
+          EU >>= 7, aU.length > 0 && (UU |= 128), aU.push(UU), void 0 !== pU && pU--
+        } while (EU > 0 || pU);
+        return aU.reverse()
+      },
+      YU = function(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const aU = Array(UU.length).fill(null).map(((pU, aU) => UU.charCodeAt(aU)));
+        return pU && aU.push(0), aU
+      },
+      NU = UU => [zU(UU[0]), zU(UU[1]), BU(UU[2]), zU(UU[3]), zU(UU[4]), BU(UU[5]), zU(UU[6]), zU(UU[7]), BU(UU[8])],
+      LU = (UU, pU, aU) => ({
+        type: UU,
+        contents: pU && new Uint8Array(pU.flat(10)),
+        children: aU
+      }),
+      GU = (UU, pU, aU, EU, cU) => LU(UU, [WU(pU), RU(aU), EU ?? []], cU),
+      SU = UU => {
+        const pU = 512;
+        return UU.isQuickTime ? LU("ftyp", [YU("qt  "), FU(pU), YU("qt  ")]) : UU.fragmented ? UU.cmaf ? LU("ftyp", [YU("iso5"), FU(pU), YU("iso5"), YU("iso6"), YU("mp41"), YU("cmfc"), YU("dash")]) : LU("ftyp", [YU("iso5"), FU(pU), YU("iso5"), YU("iso6"), YU("mp41")]) : LU("ftyp", [YU("isom"), FU(pU), YU("isom"), UU.holdsAvc ? YU("avc1") : [], YU("mp41")])
+      },
+      iU = () => LU("styp", [YU("iso5"), FU(0), YU("iso5"), YU("iso6"), YU("mp41"), YU("cmfc"), YU("dash")]),
+      jU = (UU, pU) => {
+        const aU = Math.max(0, UU.minWrittenTimestamp);
+        let EU = Math.max(0, UU.maxWrittenEndTimestamp - aU);
+        return Number.isFinite(EU) || (EU = 0), GU("sidx", 1, 0, [FU(1), FU(na), IU(Ka(aU, na)), IU(0), qU(0), qU(1), FU(2147483647 & pU), FU(Ka(EU, na)), FU(0)])
+      },
+      eU = UU => ({
+        type: "mdat",
+        largeSize: UU
+      }),
+      QU = UU => LU("moov", void 0, [tU(UU.creationTime, UU.trackDatas), ...UU.trackDatas.map((pU => JU(pU, UU.creationTime))), UU.isFragmented ? zp(UU.trackDatas) : null, kp(UU)]),
+      tU = (UU, pU) => {
+        const aU = Math.max(0, ...pU.map((UU => Math.max(0, Ka(Va(UU), na) + Ka(UU.startTimestampOffset ?? 0, na))))),
+          EU = Math.max(0, ...pU.map((UU => UU.track.id))) + 1,
+          cU = !(0, HU.Sb)(UU) || !(0, HU.Sb)(aU),
+          XU = cU ? IU : FU;
+        return GU("mvhd", +cU, 0, [XU(UU), XU(UU), FU(na), XU(aU), zU(1), xU(1), Array(10).fill(0), NU(HU.p), Array(24).fill(0), FU(EU)])
+      },
+      JU = (UU, pU) => {
+        const aU = Ma(UU),
+          EU = null !== UU.startTimestampOffset && 0 !== UU.startTimestampOffset;
+        return LU("trak", void 0, [yU(UU, pU), EU ? kU(UU) : null, oU(UU, pU), void 0 !== aU.name ? LU("udta", void 0, [LU("name", [...HU.Uc.encode(aU.name)])]) : null])
+      },
+      yU = (UU, pU) => {
+        const aU = Math.max(0, Ka(Va(UU), na) + Ka(UU.startTimestampOffset ?? 0, na)),
+          EU = !(0, HU.Sb)(pU) || !(0, HU.Sb)(aU),
+          cU = EU ? IU : FU;
+        let XU;
+        if ("video" === UU.type && UU.track.metadata.transformationMatrix) XU = UU.track.metadata.transformationMatrix;
+        else if ("video" === UU.type) {
+          const {
+            rotation: pU,
+            flip: aU
+          } = UU.track.metadata, EU = (0, HU.jc)((0, HU.yc)(pU ?? 0), (0, HU.Cc)(aU ? -1 : 1, 1));
+          XU = (0, HU.T)(EU, UU.info.width, UU.info.height)
+        } else XU = HU.p;
+        let dU = 2;
+        !1 !== UU.track.metadata.disposition?.default && (dU |= 1);
+        const sU = "video" === UU.type ? 0 : "audio" === UU.type ? 1 : "subtitle" === UU.type ? 2 : (0, HU.I)(UU);
+        return GU("tkhd", +EU, dU, [cU(pU), cU(pU), FU(UU.track.id), FU(0), cU(aU), Array(8).fill(0), qU(0), qU(sU), xU("audio" === UU.type ? 1 : 0), qU(0), NU(XU), zU("video" === UU.type ? UU.info.width : 0), zU("video" === UU.type ? UU.info.height : 0)])
+      },
+      kU = UU => {
+        const pU = UU.startTimestampOffset;
+        if ((0, HU.L)(null !== pU), pU > 0) {
+          const aU = Ka(pU, na),
+            EU = Ka(Va(UU), na),
+            cU = !(0, HU.Sb)(aU) || !(0, HU.Sb)(EU),
+            XU = cU ? IU : FU,
+            dU = cU ? ZU : PU;
+          return LU("edts", void 0, [GU("elst", cU ? 1 : 0, 0, [FU(2), XU(aU), dU(-1), zU(1), XU(EU), dU(0), zU(1)])])
+        } {
+          const aU = Ka(-pU, UU.timescale),
+            EU = Math.max(0, Ka(Va(UU), na) + Ka(pU, na)),
+            cU = !(0, HU.Ib)(aU) || !(0, HU.Sb)(EU),
+            XU = cU ? IU : FU,
+            dU = cU ? ZU : PU;
+          return LU("edts", void 0, [GU("elst", cU ? 1 : 0, 0, [FU(1), XU(EU), dU(aU), zU(1)])])
+        }
+      },
+      oU = (UU, pU) => LU("mdia", void 0, [gU(UU, pU), OU(!0, mU[UU.type], wU[UU.type]), Up(UU)]),
+      gU = (UU, pU) => {
+        const aU = Ka(Va(UU), UU.timescale),
+          EU = !(0, HU.Sb)(pU) || !(0, HU.Sb)(aU),
+          cU = EU ? IU : FU;
+        return GU("mdhd", +EU, 0, [cU(pU), cU(pU), FU(UU.timescale), cU(aU), qU(sa(UU.track.metadata.languageCode ?? HU.A)), qU(0)])
+      },
+      mU = {
+        video: "vide",
+        audio: "soun",
+        subtitle: "text"
+      },
+      wU = {
+        video: "MediabunnyVideoHandler",
+        audio: "MediabunnySoundHandler",
+        subtitle: "MediabunnyTextHandler"
+      },
+      OU = function(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return GU("hdlr", 0, 0, [UU ? YU("mhlr") : FU(0), YU(pU), YU(EU), FU(0), FU(0), YU(aU, !0)])
+      },
+      Up = UU => LU("minf", void 0, [pp[UU.type](), ap(), Xp(UU)]),
+      pp = {
+        video: () => GU("vmhd", 0, 1, [qU(0), qU(0), qU(0), qU(0)]),
+        audio: () => GU("smhd", 0, 0, [qU(0), qU(0)]),
+        subtitle: () => GU("nmhd", 0, 0)
+      },
+      ap = () => LU("dinf", void 0, [Ep()]),
+      Ep = () => GU("dref", 0, 0, [FU(1)], [cp()]),
+      cp = () => GU("url ", 0, 1),
+      Xp = UU => {
+        const pU = UU.compositionTimeOffsetTable.length > 1 || UU.compositionTimeOffsetTable.some((UU => 0 !== UU.sampleCompositionTimeOffset));
+        return LU("stbl", void 0, [dp(UU), lp(UU), pU ? Zp(UU) : null, pU ? xp(UU) : null, Fp(UU), Pp(UU), Ip(UU), Rp(UU)])
+      },
+      dp = UU => {
+        let pU;
+        if ("video" === UU.type) pU = Hp(aa(UU.track.source._codec, UU.info.decoderConfig.codec), UU);
+        else if ("audio" === UU.type) {
+          const aU = ca(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime);
+          (0, HU.L)(aU), pU = Ap(aU, UU)
+        } else "subtitle" === UU.type && (pU = qp(da[UU.track.source._codec], UU));
+        return (0, HU.L)(pU), GU("stsd", 0, 0, [FU(1)], [pU])
+      },
+      Hp = (UU, pU) => LU(UU, [Array(6).fill(0), qU(1), qU(0), qU(0), Array(12).fill(0), qU(pU.info.width), qU(pU.info.height), FU(4718592), FU(4718592), FU(0), qU(1), WU(CU.d.length), YU(CU.d), Array(31 - CU.d.length).fill(0), qU(pU.info.hasAlphaChannel ? 32 : 24), lU(65535)], [Ea[pU.track.source._codec]?.(pU) ?? null, hp(pU), (0, HU.eb)(pU.info.decoderConfig.colorSpace) ? null : Dp(pU), sp(pU)]),
+      sp = UU => 0 === UU.avgBitrate && 0 === UU.maxBitrate ? null : LU("btrt", [FU(0), FU(UU.maxBitrate), FU(UU.avgBitrate)]),
+      hp = UU => UU.info.pixelAspectRatio.num === UU.info.pixelAspectRatio.den ? null : LU("pasp", [FU(UU.info.pixelAspectRatio.num), FU(UU.info.pixelAspectRatio.den)]),
+      Dp = UU => {
+        const pU = UU.info.decoderConfig.colorSpace;
+        return LU("colr", [YU(UU.muxer.isQuickTime ? "nclc" : "nclx"), qU(null != pU?.primaries ? HU.h[pU.primaries] : 2), qU(null != pU?.transfer ? HU.x[pU.transfer] : 2), qU(null != pU?.matrix ? HU.q[pU.matrix] : 2), UU.muxer.isQuickTime ? [] : WU((pU?.fullRange ? 1 : 0) << 7)])
+      },
+      vp = UU => {
+        if (!UU.info.decoderConfig) return null;
+        const pU = UU.info.decoderConfig,
+          aU = pU.codec.split("."),
+          EU = Number(aU[1]),
+          cU = Number(aU[2]),
+          XU = (Number(aU[3]) << 4) + ((aU[4] ? Number(aU[4]) : 1) << 1) + (aU[8] ? Number(aU[8]) : Number(pU.colorSpace?.fullRange ?? 0)),
+          dU = aU[5] ? Number(aU[5]) : pU.colorSpace?.primaries ? HU.h[pU.colorSpace.primaries] : 1,
+          sU = aU[6] ? Number(aU[6]) : pU.colorSpace?.transfer ? HU.x[pU.colorSpace.transfer] : 1,
+          hU = aU[7] ? Number(aU[7]) : pU.colorSpace?.matrix ? HU.q[pU.colorSpace.matrix] : 1;
+        return GU("vpcC", 1, 0, [WU(EU), WU(cU), WU(XU), WU(dU), WU(sU), WU(hU), qU(0)])
+      },
+      Ap = (UU, pU) => {
+        let aU, EU = 0,
+          XU = 16;
+        const dU = cU.r.includes(pU.track.source._codec);
+        if (dU) {
+          const UU = pU.track.source._codec,
+            {
+              sampleSize: aU
+            } = (0, cU.U)(UU);
+          XU = 8 * aU, XU > 16 && (EU = 1)
+        }
+        if (pU.muxer.isQuickTime && (EU = 1), 0 === EU) aU = [Array(6).fill(0), qU(1), qU(EU), qU(0), FU(0), qU(pU.info.numberOfChannels), qU(XU), qU(0), qU(0), qU(pU.info.sampleRate < 65536 ? pU.info.sampleRate : 0), qU(0)];
+        else {
+          const UU = dU ? 0 : -2;
+          aU = [Array(6).fill(0), qU(1), qU(EU), qU(0), FU(0), qU(pU.info.numberOfChannels), qU(Math.min(XU, 16)), lU(UU), qU(0), qU(pU.info.sampleRate < 65536 ? pU.info.sampleRate : 0), qU(0), dU ? [FU(1), FU(XU / 8), FU(pU.info.numberOfChannels * XU / 8)] : [FU(0), FU(0), FU(0)], FU(2)]
+        }
+        return LU(UU, aU, [Xa(pU.track.source._codec, pU.muxer.isQuickTime)?.(pU) ?? null, sp(pU)])
+      },
+      np = UU => {
+        let pU;
+        switch (UU.track.source._codec) {
+          case "aac":
+            pU = 64;
+            break;
+          case "mp3":
+            pU = 107;
+            break;
+          case "vorbis":
+            pU = 221;
+            break;
+          default:
+            throw new Error(`Unhandled audio codec: ${UU.track.source._codec}`)
+        }
+        let aU = [...WU(pU), ...WU(21), ...RU(0), ...FU(UU.maxBitrate), ...FU(UU.avgBitrate)];
+        if (UU.info.decoderConfig.description) {
+          const pU = (0, HU._c)(UU.info.decoderConfig.description);
+          aU = [...aU, ...WU(5), ...uU(pU.byteLength), ...pU]
+        }
+        return aU = [...qU(1), ...WU(0), ...WU(4), ...uU(aU.length), ...aU, ...WU(6), ...WU(1), ...WU(2)], aU = [...WU(3), ...uU(aU.length), ...aU], GU("esds", 0, 0, aU)
+      },
+      Mp = UU => LU("wave", void 0, [Kp(UU), Vp(UU), LU("\0\0\0\0")]),
+      Kp = UU => LU("frma", [YU(ca(UU.track.source._codec, UU.info.decoderConfig.codec, UU.muxer.isQuickTime))]),
+      Vp = UU => {
+        const {
+          littleEndian: pU
+        } = (0, cU.U)(UU.track.source._codec);
+        return LU("enda", [qU(+pU)])
+      },
+      bp = UU => {
+        let pU = UU.info.numberOfChannels,
+          aU = 3840,
+          EU = UU.info.sampleRate,
+          cU = 0,
+          XU = 0,
+          dU = new Uint8Array(0);
+        const sU = UU.info.decoderConfig?.description;
+        if (sU) {
+          (0, HU.L)(sU.byteLength >= 18);
+          const UU = (0, HU._c)(sU),
+            hU = (0, KU.ib)(UU);
+          pU = hU.outputChannelCount, aU = hU.preSkip, EU = hU.inputSampleRate, cU = hU.outputGain, XU = hU.channelMappingFamily, hU.channelMappingTable && (dU = hU.channelMappingTable)
+        }
+        return LU("dOps", [WU(0), WU(pU), qU(aU), FU(EU), lU(cU), WU(XU), ...dU])
+      },
+      Cp = UU => {
+        const pU = UU.info.decoderConfig?.description;
+        (0, HU.L)(pU);
+        const aU = (0, HU._c)(pU);
+        return GU("dfLa", 0, 0, [...aU.subarray(4)])
+      },
+      rp = UU => {
+        const {
+          littleEndian: pU,
+          sampleSize: aU
+        } = (0, cU.U)(UU.track.source._codec);
+        return GU("pcmC", 0, 0, [WU(+pU), WU(8 * aU)])
+      },
+      Tp = UU => {
+        (0, HU.L)(UU.info.primingPacket);
+        const pU = (0, KU._)(UU.info.primingPacket.data);
+        if (!pU) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const aU = new Uint8Array(3),
+          EU = new VU.c(aU);
+        return EU.writeBits(2, pU.fscod), EU.writeBits(5, pU.bsid), EU.writeBits(3, pU.bsmod), EU.writeBits(3, pU.acmod), EU.writeBits(1, pU.lfeon), EU.writeBits(5, pU.bitRateCode), EU.writeBits(5, 0), LU("dac3", [...aU])
+      },
+      fp = UU => {
+        (0, HU.L)(UU.info.primingPacket);
+        const pU = (0, KU.cb)(UU.info.primingPacket.data);
+        if (!pU) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let aU = 16;
+        for (const dU of pU.substreams) aU += 23, dU.numDepSub > 0 ? aU += 9 : aU += 1;
+        const EU = Math.ceil(aU / 8),
+          cU = new Uint8Array(EU),
+          XU = new VU.c(cU);
+        XU.writeBits(13, pU.dataRate), XU.writeBits(3, pU.substreams.length - 1);
+        for (const dU of pU.substreams) XU.writeBits(2, dU.fscod), XU.writeBits(5, dU.bsid), XU.writeBits(1, 0), XU.writeBits(1, 0), XU.writeBits(3, dU.bsmod), XU.writeBits(3, dU.acmod), XU.writeBits(1, dU.lfeon), XU.writeBits(3, 0), XU.writeBits(4, dU.numDepSub), dU.numDepSub > 0 ? XU.writeBits(9, dU.chanLoc) : XU.writeBits(1, 0);
+        return LU("dec3", [...cU])
+      },
+      Wp = UU => {
+        (0, HU.L)(UU.info.primingPacket);
+        const pU = (0, KU.bb)(UU.info.primingPacket.data);
+        if (!pU) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return LU("ddts", [...(0, KU.r)(pU)])
+      },
+      qp = (UU, pU) => LU(UU, [Array(6).fill(0), qU(1)], [Ha[pU.track.source._codec](pU), sp(pU)]),
+      lp = UU => GU("stts", 0, 0, [FU(UU.timeToSampleTable.length), UU.timeToSampleTable.map((UU => [FU(UU.sampleCount), FU(UU.sampleDelta)]))]),
+      Rp = UU => {
+        if (UU.samples.every((UU => "key" === UU.type))) return null;
+        const pU = [...UU.samples.entries()].filter((UU => {
+          let [, pU] = UU;
+          return "key" === pU.type
+        }));
+        return GU("stss", 0, 0, [FU(pU.length), pU.map((UU => {
+          let [pU] = UU;
+          return FU(pU + 1)
+        }))])
+      },
+      Fp = UU => GU("stsc", 0, 0, [FU(UU.compactlyCodedChunkTable.length), UU.compactlyCodedChunkTable.map((UU => [FU(UU.firstChunk), FU(UU.samplesPerChunk), FU(1)]))]),
+      Pp = UU => {
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
+          const {
+            sampleSize: pU
+          } = (0, cU.U)(UU.track.source._codec);
+          return GU("stsz", 0, 0, [FU(pU * UU.info.numberOfChannels), FU(UU.samples.reduce(((pU, aU) => pU + Ka(aU.duration, UU.timescale)), 0))])
+        }
+        return GU("stsz", 0, 0, [FU(0), FU(UU.samples.length), UU.samples.map((UU => FU(UU.size)))])
+      },
+      Ip = UU => UU.finalizedChunks.length > 0 && (0, HU.$b)(UU.finalizedChunks).offset >= 2 ** 32 ? GU("co64", 0, 0, [FU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => IU(UU.offset)))]) : GU("stco", 0, 0, [FU(UU.finalizedChunks.length), UU.finalizedChunks.map((UU => FU(UU.offset)))]),
+      Zp = UU => GU("ctts", 1, 0, [FU(UU.compositionTimeOffsetTable.length), UU.compositionTimeOffsetTable.map((UU => [FU(UU.sampleCount), PU(UU.sampleCompositionTimeOffset)]))]),
+      xp = UU => {
+        let pU = 1 / 0,
+          aU = -1 / 0,
+          EU = 1 / 0,
+          cU = -1 / 0;
+        (0, HU.L)(UU.compositionTimeOffsetTable.length > 0), (0, HU.L)(UU.samples.length > 0);
+        for (let dU = 0; dU < UU.compositionTimeOffsetTable.length; dU++) {
+          const EU = UU.compositionTimeOffsetTable[dU];
+          pU = Math.min(pU, EU.sampleCompositionTimeOffset), aU = Math.max(aU, EU.sampleCompositionTimeOffset)
+        }
+        for (let dU = 0; dU < UU.samples.length; dU++) {
+          const pU = UU.samples[dU];
+          EU = Math.min(EU, Ka(pU.timestamp, UU.timescale)), cU = Math.max(cU, Ka(pU.timestamp + pU.duration, UU.timescale))
+        }
+        const XU = Math.max(-pU, 0);
+        return cU >= 2 ** 31 ? null : GU("cslg", 0, 0, [PU(XU), PU(pU), PU(aU), PU(EU), PU(cU)])
+      },
+      zp = UU => LU("mvex", void 0, UU.map(Bp)),
+      Bp = UU => GU("trex", 0, 0, [FU(UU.track.id), FU(1), FU(0), FU(0), FU(0)]),
+      Yp = (UU, pU) => LU("moof", void 0, [Np(UU), ...pU.map(Gp)]),
+      Np = UU => GU("mfhd", 0, 0, [FU(UU)]),
+      Lp = UU => {
+        let pU = 0,
+          aU = 0;
+        const EU = "delta" === UU.type;
+        return aU |= +EU, pU |= EU ? 1 : 2, pU << 24 | aU << 16
+      },
+      Gp = UU => LU("traf", void 0, [Sp(UU), ip(UU), jp(UU)]),
+      Sp = UU => {
+        (0, HU.L)(UU.currentChunk);
+        let pU = 0;
+        pU |= 8, pU |= 16, pU |= 32, pU |= 131072;
+        const aU = UU.currentChunk.samples[1] ?? UU.currentChunk.samples[0],
+          EU = {
+            duration: aU.timescaleUnitsToNextSample,
+            size: aU.size,
+            flags: Lp(aU)
+          };
+        return GU("tfhd", 0, 131128, [FU(UU.track.id), FU(EU.duration), FU(EU.size), FU(EU.flags)])
+      },
+      ip = UU => ((0, HU.L)(UU.currentChunk), GU("tfdt", 1, 0, [IU(Ka(UU.currentChunk.startTimestamp, UU.timescale))])),
+      jp = UU => {
+        (0, HU.L)(UU.currentChunk);
+        const pU = UU.currentChunk.samples.map((UU => UU.timescaleUnitsToNextSample)),
+          aU = UU.currentChunk.samples.map((UU => UU.size)),
+          EU = UU.currentChunk.samples.map(Lp),
+          cU = UU.currentChunk.samples.map((pU => Ka(pU.timestamp - pU.decodeTimestamp, UU.timescale))),
+          XU = new Set(pU),
+          dU = new Set(aU),
+          sU = new Set(EU),
+          hU = new Set(cU),
+          DU = 2 === sU.size && EU[0] !== EU[1],
+          vU = XU.size > 1,
+          AU = dU.size > 1,
+          nU = !DU && sU.size > 1,
+          MU = hU.size > 1 || [...hU].some((UU => 0 !== UU));
+        let KU = 0;
+        return KU |= 1, KU |= 4 * +DU, KU |= 256 * +vU, KU |= 512 * +AU, KU |= 1024 * +nU, KU |= 2048 * +MU, GU("trun", 1, KU, [FU(UU.currentChunk.samples.length), FU(UU.currentChunk.offset - UU.currentChunk.moofOffset || 0), DU ? FU(EU[0]) : [], UU.currentChunk.samples.map(((UU, XU) => [vU ? FU(pU[XU]) : [], AU ? FU(aU[XU]) : [], nU ? FU(EU[XU]) : [], MU ? PU(cU[XU]) : []]))])
+      },
+      ep = UU => GU("tfra", 1, 0, [FU(UU.track.id), FU(63), FU(UU.finalizedChunks.length), UU.finalizedChunks.map((pU => [IU(Ka(pU.samples[0].timestamp, UU.timescale)), IU(pU.moofOffset), FU(pU.trafIndex + 1), FU(1), FU(1)]))]),
+      Qp = () => GU("mfro", 0, 0, [FU(0)]),
+      tp = () => LU("vtte"),
+      Jp = (UU, pU, aU, EU, cU) => LU("vttc", void 0, [null !== cU ? LU("vsid", [PU(cU)]) : null, null !== aU ? LU("iden", [...HU.Uc.encode(aU)]) : null, null !== pU ? LU("ctim", [...HU.Uc.encode((0, bU.d)(pU))]) : null, null !== EU ? LU("sttg", [...HU.Uc.encode(EU)]) : null, LU("payl", [...HU.Uc.encode(UU)])]),
+      yp = UU => LU("vtta", [...HU.Uc.encode(UU)]),
+      kp = UU => {
+        const pU = [],
+          aU = UU.format._options.metadataFormat ?? "auto",
+          EU = UU.output._metadataTags;
+        if ("mdir" === aU || "auto" === aU && !UU.isQuickTime) {
+          const UU = Op(EU);
+          UU && pU.push(UU)
+        } else if ("mdta" === aU) {
+          const UU = Ua(EU);
+          UU && pU.push(UU)
+        } else("udta" === aU || "auto" === aU && UU.isQuickTime) && op(pU, UU.output._metadataTags);
+        return 0 === pU.length ? null : LU("udta", void 0, pU)
+      },
+      op = (UU, pU) => {
+        for (const {
+            key: aU,
+            value: EU
+          }
+          of(0, HU._b)(pU)) switch (aU) {
+          case "title":
+            UU.push(gp("\xa9nam", EU));
+            break;
+          case "description":
+            UU.push(gp("\xa9des", EU));
+            break;
+          case "artist":
+            UU.push(gp("\xa9ART", EU));
+            break;
+          case "album":
+            UU.push(gp("\xa9alb", EU));
+            break;
+          case "albumArtist":
+            UU.push(gp("albr", EU));
+            break;
+          case "genre":
+            UU.push(gp("\xa9gen", EU));
+            break;
+          case "date":
+            UU.push(gp("\xa9day", EU.toISOString().slice(0, 10)));
+            break;
+          case "comment":
+            UU.push(gp("\xa9cmt", EU));
+            break;
+          case "lyrics":
+            UU.push(gp("\xa9lyr", EU));
+            break;
+          case "raw":
+          case "discNumber":
+          case "discsTotal":
+          case "trackNumber":
+          case "tracksTotal":
+          case "beatsPerMinute":
+          case "images":
+            break;
+          default:
+            (0, HU.I)(aU)
+        }
+        if (pU.raw)
+          for (const aU in pU.raw) {
+            const EU = pU.raw[aU];
+            null == EU || 4 !== aU.length || UU.some((UU => UU.type === aU)) || ("string" === typeof EU ? UU.push(gp(aU, EU)) : EU instanceof Uint8Array && UU.push(LU(aU, Array.from(EU))))
+          }
+      },
+      gp = (UU, pU) => {
+        const aU = HU.Uc.encode(pU);
+        return LU(UU, [qU(aU.length), qU(sa("und")), Array.from(aU)])
+      },
+      mp = {
+        "image/jpeg": 13,
+        "image/png": 14,
+        "image/bmp": 27
+      },
+      wp = (UU, pU) => {
+        const aU = [];
+        for (const {
+            key: EU,
+            value: cU
+          }
+          of(0, HU._b)(UU)) switch (EU) {
+          case "title":
+            aU.push({
+              key: pU ? "title" : "\xa9nam",
+              value: pa(cU)
+            });
+            break;
+          case "description":
+            aU.push({
+              key: pU ? "description" : "\xa9des",
+              value: pa(cU)
+            });
+            break;
+          case "artist":
+            aU.push({
+              key: pU ? "artist" : "\xa9ART",
+              value: pa(cU)
+            });
+            break;
+          case "album":
+            aU.push({
+              key: pU ? "album" : "\xa9alb",
+              value: pa(cU)
+            });
+            break;
+          case "albumArtist":
+            aU.push({
+              key: pU ? "album_artist" : "aART",
+              value: pa(cU)
+            });
+            break;
+          case "comment":
+            aU.push({
+              key: pU ? "comment" : "\xa9cmt",
+              value: pa(cU)
+            });
+            break;
+          case "genre":
+            aU.push({
+              key: pU ? "genre" : "\xa9gen",
+              value: pa(cU)
+            });
+            break;
+          case "beatsPerMinute":
+            pU || aU.push({
+              key: "tmpo",
+              value: LU("data", [FU(21), FU(0), qU(cU)])
+            });
+            break;
+          case "lyrics":
+            aU.push({
+              key: pU ? "lyrics" : "\xa9lyr",
+              value: pa(cU)
+            });
+            break;
+          case "date":
+            aU.push({
+              key: pU ? "date" : "\xa9day",
+              value: pa(cU.toISOString().slice(0, 10))
+            });
+            break;
+          case "images":
+            for (const UU of cU) "coverFront" === UU.kind && aU.push({
+              key: "covr",
+              value: LU("data", [FU(mp[UU.mimeType] ?? 0), FU(0), Array.from(UU.data)])
+            });
+            break;
+          case "trackNumber":
+            if (pU) {
+              const pU = void 0 !== UU.tracksTotal ? `${cU}/${UU.tracksTotal}` : cU.toString();
+              aU.push({
+                key: "track",
+                value: pa(pU)
+              })
+            } else aU.push({
+              key: "trkn",
+              value: LU("data", [FU(0), FU(0), qU(0), qU(cU), qU(UU.tracksTotal ?? 0), qU(0)])
+            });
+            break;
+          case "discNumber":
+            pU || aU.push({
+              key: "disc",
+              value: LU("data", [FU(0), FU(0), qU(0), qU(cU), qU(UU.discsTotal ?? 0), qU(0)])
+            });
+            break;
+          case "tracksTotal":
+          case "discsTotal":
+          case "raw":
+            break;
+          default:
+            (0, HU.I)(EU)
+        }
+        if (UU.raw)
+          for (const EU in UU.raw) {
+            const cU = UU.raw[EU];
+            null == cU || !pU && 4 !== EU.length || aU.some((UU => UU.key === EU)) || ("string" === typeof cU ? aU.push({
+              key: EU,
+              value: pa(cU)
+            }) : cU instanceof Uint8Array ? aU.push({
+              key: EU,
+              value: LU("data", [FU(0), FU(0), Array.from(cU)])
+            }) : cU instanceof nU.g && aU.push({
+              key: EU,
+              value: LU("data", [FU(mp[cU.mimeType] ?? 0), FU(0), Array.from(cU.data)])
+            }))
+          }
+        return aU
+      },
+      Op = UU => {
+        const pU = wp(UU, !1);
+        return 0 === pU.length ? null : GU("meta", 0, 0, void 0, [OU(!1, "mdir", "", "appl"), LU("ilst", void 0, pU.map((UU => LU(UU.key, void 0, [UU.value]))))])
+      },
+      Ua = UU => {
+        const pU = wp(UU, !0);
+        return 0 === pU.length ? null : LU("meta", void 0, [OU(!1, "mdta", ""), GU("keys", 0, 0, [FU(pU.length)], pU.map((UU => LU("mdta", [...HU.Uc.encode(UU.key)])))), LU("ilst", void 0, pU.map(((UU, pU) => {
+          const aU = String.fromCharCode(...FU(pU + 1));
+          return LU(aU, void 0, [UU.value])
+        })))])
+      },
+      pa = UU => LU("data", [FU(1), FU(0), ...HU.Uc.encode(UU)]),
+      aa = (UU, pU) => {
+        switch (UU) {
+          case "avc":
+            return pU.startsWith("avc3") ? "avc3" : "avc1";
+          case "hevc":
+            return "hvc1";
+          case "vp8":
+            return "vp08";
+          case "vp9":
+            return "vp09";
+          case "av1":
+            return "av01";
+          case "prores":
+            return pU
+        }
+      },
+      Ea = {
+        avc: UU => UU.info.decoderConfig && LU("avcC", [...(0, HU._c)(UU.info.decoderConfig.description)]),
+        hevc: UU => UU.info.decoderConfig && LU("hvcC", [...(0, HU._c)(UU.info.decoderConfig.description)]),
+        vp8: vp,
+        vp9: vp,
+        av1: UU => LU("av1C", (0, cU.I)(UU.info.decoderConfig.codec)),
+        prores: null
+      },
+      ca = (UU, pU, aU) => {
+        switch (UU) {
+          case "aac":
+          case "mp3":
+          case "vorbis":
+            return "mp4a";
+          case "opus":
+            return "Opus";
+          case "flac":
+            return "fLaC";
+          case "ulaw":
+            return "ulaw";
+          case "alaw":
+            return "alaw";
+          case "pcm-u8":
+            return "raw ";
+          case "pcm-s8":
+            return "sowt";
+          case "ac3":
+            return "ac-3";
+          case "eac3":
+            return "ec-3";
+          case "dts":
+            return pU
+        }
+        if (aU) switch (UU) {
+          case "pcm-s16":
+            return "sowt";
+          case "pcm-s16be":
+            return "twos";
+          case "pcm-s24":
+          case "pcm-s24be":
+            return "in24";
+          case "pcm-s32":
+          case "pcm-s32be":
+            return "in32";
+          case "pcm-f32":
+          case "pcm-f32be":
+            return "fl32";
+          case "pcm-f64":
+          case "pcm-f64be":
+            return "fl64"
+        } else switch (UU) {
+          case "pcm-s16":
+          case "pcm-s16be":
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+            return "ipcm";
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return "fpcm"
+        }
+      },
+      Xa = (UU, pU) => {
+        switch (UU) {
+          case "aac":
+          case "mp3":
+          case "vorbis":
+            return np;
+          case "opus":
+            return bp;
+          case "flac":
+            return Cp;
+          case "ac3":
+            return Tp;
+          case "eac3":
+            return fp;
+          case "dts":
+            return Wp
+        }
+        if (pU) switch (UU) {
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return Mp
+        } else switch (UU) {
+          case "pcm-s16":
+          case "pcm-s16be":
+          case "pcm-s24":
+          case "pcm-s24be":
+          case "pcm-s32":
+          case "pcm-s32be":
+          case "pcm-f32":
+          case "pcm-f32be":
+          case "pcm-f64":
+          case "pcm-f64be":
+            return rp
+        }
+        return null
+      },
+      da = {
+        webvtt: "wvtt"
+      },
+      Ha = {
+        webvtt: UU => LU("vttC", [...HU.Uc.encode(UU.info.config.description)])
+      },
+      sa = UU => {
+        (0, HU.L)(3 === UU.length);
+        let pU = 0;
+        for (let aU = 0; aU < 3; aU++) pU <<= 5, pU += UU.charCodeAt(aU) - 96;
+        return pU
+      };
+    var ha = aU(43929),
+      Da = aU(43933);
+    const va = UU => {
+        const pU = UU.filePos,
+          aU = DU(UU, 9),
+          EU = new VU.c(aU);
+        if (4095 !== EU.readBits(12)) return null;
+        EU.skipBits(1);
+        if (0 !== EU.readBits(2)) return null;
+        const cU = EU.readBits(1),
+          XU = EU.readBits(2) + 1,
+          dU = EU.readBits(4);
+        if (15 === dU) return null;
+        EU.skipBits(1);
+        const HU = EU.readBits(3);
+        if (0 === HU) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        EU.skipBits(1), EU.skipBits(1), EU.skipBits(1), EU.skipBits(1);
+        const sU = EU.readBits(13);
+        EU.skipBits(11);
+        const hU = EU.readBits(2) + 1;
+        if (1 !== hU) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let vU = null;
+        return 1 === cU ? UU.filePos -= 2 : vU = EU.readBits(16), {
+          objectType: XU,
+          samplingFrequencyIndex: dU,
+          channelConfiguration: HU,
+          frameLength: sU,
+          numberOfAacFrames: hU,
+          crcCheck: vU,
+          startPos: pU
+        }
+      },
+      Aa = UU => {
+        let pU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isQuickTime ? "quicktime" : "mp4");
+        if (UU.codecStrings.length > 0) {
+          pU += `; codecs="${[...new Set(UU.codecStrings)].join(", ")}"`
+        }
+        return pU
+      },
+      na = 57600,
+      Ma = UU => {
+        const pU = {},
+          aU = UU.track;
+        return void 0 !== aU.metadata.name && (pU.name = aU.metadata.name), pU
+      },
+      Ka = function(UU, pU) {
+        const aU = UU * pU;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(aU) : aU
+      },
+      Va = UU => {
+        if (0 === UU.samples.length) return 0;
+        let pU = 1 / 0,
+          aU = -1 / 0;
+        for (let EU = 0; EU < UU.samples.length; EU++) {
+          const cU = UU.samples[EU];
+          cU.timestamp < pU && (pU = cU.timestamp), cU.timestamp + cU.duration > aU && (aU = cU.timestamp + cU.duration)
+        }
+        return pU === 1 / 0 ? 0 : aU - pU
+      };
+    class ba extends MU {
+      constructor(UU, pU) {
+        super(UU), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Da.c, this.auxWriter = new ha.e(this.auxTarget, !1), this.auxBoxWriter = new rU(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, HU.rc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = pU, this.formatOptions = {
+          ...pU._options
+        }, this.isQuickTime = pU instanceof ea, this.isCmaf = pU instanceof ja, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (pU instanceof ja ? 1 / 0 : 1), this.auxWriter.start()
+      }
+      async start() {
+        const UU = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((UU => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : UU instanceof Da.c)), this.boxWriter = new rU(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Da.c && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+          if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
+          const UU = await this.output._getInitTarget(),
+            pU = new ha.e(UU, !0);
+          pU.start(), this.initWriter = pU, this.initBoxWriter = new rU(pU)
+        }
+        const pU = this.output.tracks.some((UU => UU.isVideoTrack() && "avc" === UU.source._codec));
+        {
+          const UU = this.initBoxWriter ?? this.boxWriter;
+          if ((0, HU.L)(UU), this.formatOptions.onFtyp && UU.writer.startTrackingWrites(), UU.writeBox(SU({
+              isQuickTime: this.isQuickTime,
+              holdsAvc: pU,
+              fragmented: this.isFragmented,
+              cmaf: this.isCmaf
+            })), this.formatOptions.onFtyp) {
+            const {
+              data: pU,
+              start: aU
+            } = UU.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(pU, aU)
+          }
+          this.ftypSize = UU.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+        }
+        if ("in-memory" === this.fastStart);
+        else if ("reserve" === this.fastStart) {
+          for (const aU of this.output.tracks)
+            if (void 0 === aU.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, HU.L)(this.writer), (0, HU.L)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = eU(!0), this.boxWriter.writeBox(this.mdat));
+        await (this.writer?.flush());
+        for (const aU of this.output.tracks) aU.isVideoTrack() && aU.metadata.decoderConfig ? this.getVideoTrackData(aU, aU.metadata.primingPacket ?? null, {
+          decoderConfig: aU.metadata.decoderConfig
+        }) : aU.isAudioTrack() && aU.metadata.decoderConfig && this.getAudioTrackData(aU, aU.metadata.primingPacket ?? null, {
+          decoderConfig: aU.metadata.decoderConfig
+        });
+        UU()
+      }
+      allTracksAreKnown() {
+        for (const UU of this.output.tracks)
+          if (!UU.source._closed && !this.trackDatas.some((pU => pU.track === UU))) return !1;
+        return !0
+      }
+      async getMimeType() {
+        await this.allTracksKnown.promise;
+        const UU = this.trackDatas.map((UU => {
+          if ("video" === UU.type) return UU.info.decoderConfig.codec;
+          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
+          return {
+            webvtt: "wvtt"
+          } [UU.track.source._codec]
+        }));
+        return Aa({
+          isQuickTime: this.isQuickTime,
+          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
+          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
+          codecStrings: UU
+        })
+      }
+      getVideoTrackData(UU, pU, aU) {
+        const EU = this.trackDatas.find((pU => pU.track === UU));
+        if (EU) return EU;
+        (0, cU.$)(aU, UU.source._codec), (0, HU.L)(aU), (0, HU.L)(aU.decoderConfig);
+        const XU = {
+          ...aU.decoderConfig
+        };
+        (0, HU.L)(void 0 !== XU.codedWidth), (0, HU.L)(void 0 !== XU.codedHeight);
+        let dU = !1;
+        if ("avc" !== UU.source._codec || XU.description) {
+          if ("hevc" === UU.source._codec && !XU.description) {
+            if (!pU) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const UU = (0, KU.O)(pU.data);
+            if (!UU) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            XU.description = (0, KU.nb)(UU), dU = !0
+          }
+        } else {
+          if (!pU) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const UU = (0, KU.I)(pU.data);
+          if (!UU) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          XU.description = (0, KU.lb)(UU), dU = !0
+        }
+        const sU = (0, HU.ib)(1 / (UU.metadata.frameRate ?? na), 1e6).den,
+          hU = XU.displayAspectWidth,
+          DU = XU.displayAspectHeight,
+          vU = void 0 === hU || void 0 === DU ? {
+            num: 1,
+            den: 1
+          } : (0, HU.Oc)({
+            num: hU * XU.codedHeight,
+            den: DU * XU.codedWidth
+          }),
+          AU = "ap4h" === XU.codec || "ap4x" === XU.codec,
+          nU = {
+            muxer: this,
+            track: UU,
+            type: "video",
+            info: {
+              width: XU.codedWidth,
+              height: XU.codedHeight,
+              pixelAspectRatio: vU,
+              decoderConfig: XU,
+              requiresAnnexBTransformation: dU,
+              hasAlphaChannel: AU
+            },
+            timescale: sU,
+            samples: [],
+            sampleQueue: [],
+            timestampProcessingQueue: [],
+            timeToSampleTable: [],
+            compositionTimeOffsetTable: [],
+            lastTimescaleUnits: null,
+            lastSample: null,
+            startTimestampOffset: null,
+            finalizedChunks: [],
+            currentChunk: null,
+            compactlyCodedChunkTable: [],
+            closed: !1,
+            avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+            maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
+          };
+        return this.trackDatas.push(nU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), nU
+      }
+      getAudioTrackData(UU, pU, aU) {
+        const XU = this.trackDatas.find((pU => pU.track === UU));
+        if (XU) return XU;
+        (0, cU.V)(aU, UU.source._codec), (0, HU.L)(aU), (0, HU.L)(aU.decoderConfig);
+        const dU = {
+          ...aU.decoderConfig
+        };
+        let hU = !1;
+        if ("aac" === UU.source._codec && !dU.description) {
+          if (!pU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const UU = va(sU.tempFromBytes(pU.data));
+          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const aU = EU.e[UU.samplingFrequencyIndex],
+            cU = EU.c[UU.channelConfiguration];
+          if (void 0 === aU || void 0 === cU) throw new Error("Invalid ADTS frame header.");
+          dU.description = (0, EU.f)({
+            objectType: UU.objectType,
+            outputSampleRate: aU,
+            outputNumberOfChannels: cU
+          }), hU = !0
+        }
+        if (!pU) {
+          if ("ac3" === UU.source._codec || "eac3" === UU.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === UU.source._codec) throw new Error("DTS requires a priming packet.")
+        }
+        const DU = {
+          muxer: this,
+          track: UU,
+          type: "audio",
+          info: {
+            numberOfChannels: aU.decoderConfig.numberOfChannels,
+            sampleRate: aU.decoderConfig.sampleRate,
+            decoderConfig: dU,
+            requiresPcmTransformation: !this.isFragmented && cU.r.includes(UU.source._codec),
+            expectedNextPcmPacketTimestamp: null,
+            requiresAdtsStripping: hU,
+            primingPacket: pU
+          },
+          timescale: dU.sampleRate,
+          samples: [],
+          sampleQueue: [],
+          timestampProcessingQueue: [],
+          timeToSampleTable: [],
+          compositionTimeOffsetTable: [],
+          lastTimescaleUnits: null,
+          lastSample: null,
+          startTimestampOffset: null,
+          finalizedChunks: [],
+          currentChunk: null,
+          compactlyCodedChunkTable: [],
+          closed: !1,
+          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0
+        };
+        return this.trackDatas.push(DU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), DU
+      }
+      getSubtitleTrackData(UU, pU) {
+        const aU = this.trackDatas.find((pU => pU.track === UU));
+        if (aU) return aU;
+        (0, cU.Z)(pU), (0, HU.L)(pU), (0, HU.L)(pU.config);
+        const EU = {
+          muxer: this,
+          track: UU,
+          type: "subtitle",
+          info: {
+            config: pU.config
+          },
+          timescale: 1e3,
+          samples: [],
+          sampleQueue: [],
+          timestampProcessingQueue: [],
+          timeToSampleTable: [],
+          compositionTimeOffsetTable: [],
+          lastTimescaleUnits: null,
+          lastSample: null,
+          startTimestampOffset: null,
+          finalizedChunks: [],
+          currentChunk: null,
+          compactlyCodedChunkTable: [],
+          closed: !1,
+          avgBitrate: UU.source._nominalBitrate ?? UU.metadata.averageBitrate ?? 0,
+          maxBitrate: UU.source._nominalBitrate ?? UU.metadata.bitrate ?? 0,
+          lastCueEndTimestamp: null,
+          cueQueue: [],
+          nextSourceId: 0,
+          cueToSourceId: new WeakMap
+        };
+        return this.trackDatas.push(EU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), EU
+      }
+      async addEncodedVideoPacket(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getVideoTrackData(UU, pU, aU);
+          let cU = pU.data;
+          if (EU.info.requiresAnnexBTransformation) {
+            const UU = [...(0, KU.V)(cU)].map((UU => cU.subarray(UU.offset, UU.offset + UU.length)));
+            if (0 === UU.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            cU = (0, KU.x)(UU, 4)
+          }
+          this.validateTimestamp(EU.track, pU.timestamp, "key" === pU.type);
+          const XU = this.createSampleForTrack(EU, cU, pU.timestamp, pU.duration, pU.type);
+          await this.registerSample(EU, XU)
+        } finally {
+          EU()
+        }
+      }
+      async addEncodedAudioPacket(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getAudioTrackData(UU, pU, aU);
+          let XU = pU.data;
+          if (EU.info.requiresAdtsStripping) {
+            const UU = va(sU.tempFromBytes(XU));
+            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
+            const pU = null === UU.crcCheck ? 7 : 9;
+            XU = XU.subarray(pU)
+          }
+          this.validateTimestamp(EU.track, pU.timestamp, "key" === pU.type);
+          let dU = pU.timestamp,
+            HU = pU.duration;
+          if (EU.info.requiresPcmTransformation) {
+            const UU = (0, cU.U)(EU.info.decoderConfig.codec).sampleSize * EU.info.numberOfChannels;
+            if (HU = XU.byteLength / UU / EU.info.sampleRate, null !== EU.info.expectedNextPcmPacketTimestamp) {
+              const UU = dU - EU.info.expectedNextPcmPacketTimestamp;
+              if (UU < .01) dU = EU.info.expectedNextPcmPacketTimestamp;
+              else {
+                const pU = await this.padWithSilence(EU, EU.info.expectedNextPcmPacketTimestamp, UU);
+                dU = EU.info.expectedNextPcmPacketTimestamp + pU
+              }
+            }
+            EU.info.expectedNextPcmPacketTimestamp = dU + HU
+          }
+          const hU = this.createSampleForTrack(EU, XU, dU, HU, pU.type);
+          await this.registerSample(EU, hU)
+        } finally {
+          EU()
+        }
+      }
+      async padWithSilence(UU, pU, aU) {
+        const EU = Ka(aU, UU.timescale);
+        if (aU = EU / UU.timescale, EU > 0) {
+          const {
+            sampleSize: XU,
+            silentValue: dU
+          } = (0, cU.U)(UU.info.decoderConfig.codec), HU = EU * UU.info.numberOfChannels, sU = new Uint8Array(XU * HU).fill(dU), hU = this.createSampleForTrack(UU, new Uint8Array(sU.buffer), pU, aU, "key");
+          await this.registerSample(UU, hU)
+        }
+        return aU
+      }
+      async addSubtitleCue(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getSubtitleTrackData(UU, aU);
+          this.validateTimestamp(EU.track, pU.timestamp, !0), "webvtt" === UU.source._codec && (EU.cueQueue.push(pU), await this.processWebVTTCues(EU, pU.timestamp))
+        } finally {
+          EU()
+        }
+      }
+      async processWebVTTCues(UU, pU) {
+        for (; UU.cueQueue.length > 0;) {
+          UU.lastCueEndTimestamp ??= Math.min(0, UU.cueQueue[0].timestamp);
+          const aU = new Set([]);
+          for (const hU of UU.cueQueue)(0, HU.L)(hU.timestamp <= pU), (0, HU.L)(UU.lastCueEndTimestamp <= hU.timestamp + hU.duration), aU.add(Math.max(hU.timestamp, UU.lastCueEndTimestamp)), aU.add(hU.timestamp + hU.duration);
+          const EU = [...aU].sort(((UU, pU) => UU - pU)),
+            cU = EU[0],
+            XU = EU[1] ?? cU;
+          if (pU < XU) break;
+          if (UU.lastCueEndTimestamp < cU) {
+            this.auxWriter.seek(0);
+            const pU = tp();
+            this.auxBoxWriter.writeBox(pU);
+            const aU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              EU = this.createSampleForTrack(UU, aU, UU.lastCueEndTimestamp, cU - UU.lastCueEndTimestamp, "key");
+            await this.registerSample(UU, EU), UU.lastCueEndTimestamp = cU
+          }
+          this.auxWriter.seek(0);
+          for (let pU = 0; pU < UU.cueQueue.length; pU++) {
+            const aU = UU.cueQueue[pU];
+            if (aU.timestamp >= XU) break;
+            bU.e.lastIndex = 0;
+            const EU = bU.e.test(aU.text),
+              dU = aU.timestamp + aU.duration;
+            let HU = UU.cueToSourceId.get(aU);
+            if (void 0 === HU && XU < dU && (HU = UU.nextSourceId++, UU.cueToSourceId.set(aU, HU)), aU.notes) {
+              const UU = yp(aU.notes);
+              this.auxBoxWriter.writeBox(UU)
+            }
+            const sU = Jp(aU.text, EU ? cU : null, aU.identifier ?? null, aU.settings ?? null, HU ?? null);
+            this.auxBoxWriter.writeBox(sU), dU === XU && UU.cueQueue.splice(pU--, 1)
+          }
+          const dU = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            sU = this.createSampleForTrack(UU, dU, cU, XU - cU, "key");
+          await this.registerSample(UU, sU), UU.lastCueEndTimestamp = XU
+        }
+      }
+      createSampleForTrack(UU, pU, aU, EU, cU) {
+        return {
+          timestamp: aU,
+          decodeTimestamp: aU,
+          duration: EU,
+          data: pU,
+          size: pU.byteLength,
+          type: cU,
+          timescaleUnitsToNextSample: Ka(EU, UU.timescale)
+        }
+      }
+      processTimestamps(UU, pU) {
+        if (0 === UU.timestampProcessingQueue.length) return;
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation) {
+          (0, HU.L)(!this.isFragmented), UU.startTimestampOffset ??= UU.timestampProcessingQueue[0].timestamp;
+          let pU = 0;
+          for (let aU = 0; aU < UU.timestampProcessingQueue.length; aU++) {
+            const EU = UU.timestampProcessingQueue[aU];
+            pU += Ka(EU.duration, UU.timescale)
+          }
+          if (0 === UU.timeToSampleTable.length) UU.timeToSampleTable.push({
+            sampleCount: pU,
+            sampleDelta: 1
+          });
+          else {
+            (0, HU.$b)(UU.timeToSampleTable).sampleCount += pU
+          }
+          return void(UU.timestampProcessingQueue.length = 0)
+        }
+        const aU = UU.timestampProcessingQueue.map((UU => UU.timestamp)).sort(((UU, pU) => UU - pU));
+        this.isFragmented ? UU.startTimestampOffset ??= Math.min(aU[0], 0) : UU.startTimestampOffset ??= aU[0];
+        for (let EU = 0; EU < UU.timestampProcessingQueue.length; EU++) {
+          const pU = UU.timestampProcessingQueue[EU];
+          pU.decodeTimestamp = aU[EU];
+          const cU = Ka(pU.timestamp - pU.decodeTimestamp, UU.timescale),
+            XU = Ka(pU.duration, UU.timescale);
+          if (null !== UU.lastTimescaleUnits) {
+            (0, HU.L)(UU.lastSample);
+            const aU = Ka(pU.decodeTimestamp, UU.timescale, !1),
+              EU = Math.round(aU - UU.lastTimescaleUnits);
+            if ((0, HU.L)(EU >= 0), UU.lastTimescaleUnits += EU, UU.lastSample.timescaleUnitsToNextSample = EU, !this.isFragmented) {
+              let pU = (0, HU.$b)(UU.timeToSampleTable);
+              if ((0, HU.L)(pU), 1 === pU.sampleCount) {
+                pU.sampleDelta = EU;
+                const aU = UU.timeToSampleTable[UU.timeToSampleTable.length - 2];
+                aU && aU.sampleDelta === EU && (aU.sampleCount++, UU.timeToSampleTable.pop(), pU = aU)
+              } else pU.sampleDelta !== EU && (pU.sampleCount--, UU.timeToSampleTable.push(pU = {
+                sampleCount: 1,
+                sampleDelta: EU
+              }));
+              pU.sampleDelta === XU ? pU.sampleCount++ : UU.timeToSampleTable.push({
+                sampleCount: 1,
+                sampleDelta: XU
+              });
+              const aU = (0, HU.$b)(UU.compositionTimeOffsetTable);
+              (0, HU.L)(aU), aU.sampleCompositionTimeOffset === cU ? aU.sampleCount++ : UU.compositionTimeOffsetTable.push({
+                sampleCount: 1,
+                sampleCompositionTimeOffset: cU
+              })
+            }
+          } else UU.lastTimescaleUnits = Ka(pU.decodeTimestamp, UU.timescale, !1), this.isFragmented || (UU.timeToSampleTable.push({
+            sampleCount: 1,
+            sampleDelta: XU
+          }), UU.compositionTimeOffsetTable.push({
+            sampleCount: 1,
+            sampleCompositionTimeOffset: cU
+          }));
+          UU.lastSample = pU
+        }
+        if (UU.timestampProcessingQueue.length = 0, (0, HU.L)(UU.lastSample), (0, HU.L)(null !== UU.lastTimescaleUnits), void 0 !== pU && 0 === UU.lastSample.timescaleUnitsToNextSample) {
+          (0, HU.L)("key" === pU.type);
+          const aU = Ka(pU.timestamp, UU.timescale, !1),
+            EU = Math.round(aU - UU.lastTimescaleUnits);
+          UU.lastSample.timescaleUnitsToNextSample = EU
+        }
+      }
+      async registerSample(UU, pU) {
+        "key" === pU.type && this.processTimestamps(UU, pU), UU.timestampProcessingQueue.push(pU), this.isFragmented ? (UU.sampleQueue.push(pU), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(UU, pU) : await this.addSampleToTrack(UU, pU)
+      }
+      async addSampleToTrack(UU, pU) {
+        if (!this.isFragmented && (UU.samples.push(pU), "reserve" === this.fastStart)) {
+          const pU = UU.track.metadata.maximumPacketCount;
+          if ((0, HU.L)(void 0 !== pU), UU.samples.length > pU) throw new Error(`Track #${UU.track.id} has already reached the maximum packet count (${pU}). Either add less packets or increase the maximum packet count.`)
+        }
+        let aU = !1;
+        if (UU.currentChunk) {
+          UU.currentChunk.startTimestamp = Math.min(UU.currentChunk.startTimestamp, pU.timestamp);
+          const EU = pU.timestamp - UU.currentChunk.startTimestamp;
+          if (this.isFragmented) {
+            const cU = this.trackDatas.every((aU => {
+              if (UU === aU) return "key" === pU.type;
+              const EU = aU.sampleQueue[0];
+              return EU ? "key" === EU.type : aU.closed
+            }));
+            EU >= this.minimumFragmentDuration && cU && pU.timestamp > this.maxWrittenTimestamp && (aU = !0, await this.finalizeFragment())
+          } else aU = EU >= .5
+        } else aU = !0;
+        aU && (UU.currentChunk && await this.finalizeCurrentChunk(UU), UU.currentChunk = {
+          startTimestamp: pU.timestamp,
+          samples: [],
+          offset: null,
+          moofOffset: null,
+          trafIndex: null
+        }), (0, HU.L)(UU.currentChunk), UU.currentChunk.samples.push(pU), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, pU.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, pU.timestamp + pU.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, pU.timestamp))
+      }
+      async finalizeCurrentChunk(UU) {
+        if ((0, HU.L)(!this.isFragmented), (0, HU.L)(this.writer), !UU.currentChunk) return;
+        UU.finalizedChunks.push(UU.currentChunk), this.finalizedChunks.push(UU.currentChunk);
+        let pU = UU.currentChunk.samples.length;
+        if ("audio" === UU.type && UU.info.requiresPcmTransformation && (pU = UU.currentChunk.samples.reduce(((pU, aU) => pU + Ka(aU.duration, UU.timescale)), 0)), 0 !== UU.compactlyCodedChunkTable.length && (0, HU.$b)(UU.compactlyCodedChunkTable).samplesPerChunk === pU || UU.compactlyCodedChunkTable.push({
+            firstChunk: UU.finalizedChunks.length,
+            samplesPerChunk: pU
+          }), "in-memory" !== this.fastStart) {
+          UU.currentChunk.offset = this.writer.getPos();
+          for (const pU of UU.currentChunk.samples)(0, HU.L)(pU.data), this.writer.write(pU.data), pU.data = null;
+          await this.writer.flush()
+        } else UU.currentChunk.offset = 0
+      }
+      async interleaveSamples() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, HU.L)(this.isFragmented), UU || this.allTracksAreKnown()) UU: for (;;) {
+          let pU = null,
+            aU = 1 / 0;
+          for (const cU of this.trackDatas) {
+            if (!UU && 0 === cU.sampleQueue.length && !cU.closed) break UU;
+            cU.sampleQueue.length > 0 && cU.sampleQueue[0].timestamp < aU && (pU = cU, aU = cU.sampleQueue[0].timestamp)
+          }
+          if (!pU) break;
+          const EU = pU.sampleQueue.shift();
+          await this.addSampleToTrack(pU, EU)
+        }
+      }
+      async finalizeFragment() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, HU.L)(this.isFragmented), !this.wroteFragmentedHeader) {
+          this.wroteFragmentedHeader = !0;
+          const UU = this.initBoxWriter ?? this.boxWriter;
+          (0, HU.L)(UU), this.formatOptions.onMoov && UU.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const pU = QU(this);
+          if (UU.writeBox(pU), this.formatOptions.onMoov) {
+            const {
+              data: pU,
+              start: aU
+            } = UU.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(pU, aU)
+          }
+          if (this.isCmaf) {
+            (0, HU.L)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new rU(this.writer);
+            const UU = this.boxWriter.measureBox(iU()),
+              pU = this.boxWriter.measureBox(jU(this, 0));
+            this.segmentHeaderSize = UU + pU, this.writer.seek(this.segmentHeaderSize)
+          }
+        }(0, HU.L)(this.writer), (0, HU.L)(this.boxWriter);
+        const pU = this.trackDatas.filter((UU => UU.currentChunk));
+        if (0 === pU.length) return void(UU && await this.writer.flush());
+        const aU = this.nextFragmentNumber++,
+          EU = Yp(aU, pU),
+          cU = this.writer.getPos(),
+          XU = cU + this.boxWriter.measureBox(EU);
+        let dU = XU + 8,
+          sU = 1 / 0;
+        for (let nU = 0; nU < pU.length; nU++) {
+          const UU = pU[nU];
+          (0, HU.L)(UU.currentChunk), (0, HU.L)(null !== UU.startTimestampOffset), UU.currentChunk.offset = dU, UU.currentChunk.moofOffset = cU, UU.currentChunk.trafIndex = nU, UU.currentChunk.startTimestamp -= UU.startTimestampOffset;
+          for (const pU of UU.currentChunk.samples) dU += pU.size, pU.timestamp -= UU.startTimestampOffset, pU.decodeTimestamp -= UU.startTimestampOffset;
+          sU = Math.min(sU, UU.currentChunk.startTimestamp)
+        }
+        const hU = dU - XU,
+          DU = hU >= 2 ** 32;
+        if (DU)
+          for (const HU of pU) HU.currentChunk.offset += 8;
+        this.formatOptions.onMoof && this.writer.startTrackingWrites();
+        const vU = Yp(aU, pU);
+        if (this.boxWriter.writeBox(vU), this.formatOptions.onMoof) {
+          const {
+            data: UU,
+            start: pU
+          } = this.writer.stopTrackingWrites();
+          this.formatOptions.onMoof(UU, pU, sU)
+        }(0, HU.L)(this.writer.getPos() === XU), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const AU = eU(DU);
+        AU.size = hU, this.boxWriter.writeBox(AU), this.writer.seek(XU + (DU ? 16 : 8));
+        for (const HU of pU)
+          for (const UU of HU.currentChunk.samples) this.writer.write(UU.data), UU.data = null;
+        if (this.formatOptions.onMdat) {
+          const {
+            data: UU,
+            start: pU
+          } = this.writer.stopTrackingWrites();
+          this.formatOptions.onMdat(UU, pU)
+        }
+        for (const HU of pU) HU.finalizedChunks.push(HU.currentChunk), this.finalizedChunks.push(HU.currentChunk), HU.currentChunk = null;
+        UU && await this.writer.flush()
+      }
+      async registerSampleFastStartReserve(UU, pU) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(UU, pU)) : UU.sampleQueue.push(pU)
+      }
+      async createFastStartReserveMdat() {
+        (0, HU.L)(this.writer), (0, HU.L)(this.boxWriter), this.ensureOneEnabledTrack();
+        const UU = QU(this),
+          pU = this.boxWriter.measureBox(UU) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, HU.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize + pU), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = eU(!0), this.boxWriter.writeBox(this.mdat);
+        for (const aU of this.trackDatas) {
+          for (const UU of aU.sampleQueue) await this.addSampleToTrack(aU, UU);
+          aU.sampleQueue.length = 0
+        }
+      }
+      computeSampleTableSizeUpperBound() {
+        (0, HU.L)("reserve" === this.fastStart);
+        let UU = 0;
+        for (const pU of this.trackDatas) {
+          const aU = pU.track.metadata.maximumPacketCount;
+          (0, HU.L)(void 0 !== aU), UU += 8 * Math.ceil(2 / 3 * aU), UU += 4 * aU, UU += 8 * Math.ceil(2 / 3 * aU), UU += 12 * Math.ceil(2 / 3 * aU), UU += 4 * aU, UU += 8 * aU
+        }
+        return UU
+      }
+      async onTrackClose(UU) {
+        const pU = await this.mutex.acquire(),
+          aU = this.trackDatas.find((pU => pU.track === UU));
+        aU && (aU.closed = !0, "subtitle" === aU.type && "webvtt" === UU.source._codec && await this.processWebVTTCues(aU, 1 / 0), this.processTimestamps(aU)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), pU()
+      }
+      ensureOneEnabledTrack() {
+        for (const UU of ["video", "audio", "subtitle"]) {
+          const pU = this.trackDatas.filter((pU => pU.type === UU));
+          if (0 === pU.length) continue;
+          if (!pU.some((UU => !1 !== UU.track.metadata.disposition?.default))) {
+            const UU = pU[0];
+            UU.track.metadata.disposition = {
+              ...UU.track.metadata.disposition,
+              default: !0
+            }
+          }
+        }
+      }
+      async forceFragmentFinalization() {
+        (0, HU.L)(this.isFragmented);
+        const UU = await this.mutex.acquire();
+        try {
+          for (const UU of this.trackDatas) "subtitle" === UU.type && "webvtt" === UU.track.source._codec && await this.processWebVTTCues(UU, 1 / 0), this.processTimestamps(UU);
+          await this.interleaveSamples(!0), await this.finalizeFragment()
+        } finally {
+          UU()
+        }
+      }
+      async finalize() {
+        const UU = await this.mutex.acquire();
+        this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
+        for (const aU of this.trackDatas) aU.closed = !0, "subtitle" === aU.type && "webvtt" === aU.track.source._codec && await this.processWebVTTCues(aU, 1 / 0), this.processTimestamps(aU);
+        if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
+        else
+          for (const aU of this.trackDatas) {
+            await this.finalizeCurrentChunk(aU);
+            const UU = Va(aU);
+            if (UU > 0) {
+              let pU = 0;
+              for (const UU of aU.samples) pU += UU.size;
+              aU.avgBitrate = Math.round(8 * pU / UU)
+            } else aU.avgBitrate = 0;
+            let pU = 0,
+              EU = 0,
+              cU = 0;
+            for (let XU = 0; XU < aU.samples.length; XU++) {
+              const UU = aU.samples[XU];
+              for (EU += UU.size; UU.decodeTimestamp - aU.samples[pU].decodeTimestamp >= 1;) EU -= aU.samples[pU].size, pU++;
+              cU = Math.max(cU, EU)
+            }
+            if (aU.maxBitrate = 8 * cU, null !== aU.startTimestampOffset)
+              for (let XU = 0; XU < aU.samples.length; XU++) {
+                const UU = aU.samples[XU];
+                UU.timestamp -= aU.startTimestampOffset, UU.decodeTimestamp -= aU.startTimestampOffset
+              }
+          }
+        if ((0, HU.L)(this.writer), (0, HU.L)(this.boxWriter), "in-memory" === this.fastStart) {
+          let UU;
+          this.mdat = eU(!1);
+          for (let aU = 0; aU < 2; aU++) {
+            const pU = QU(this),
+              aU = this.boxWriter.measureBox(pU);
+            UU = this.boxWriter.measureBox(this.mdat);
+            let EU = this.writer.getPos() + aU + UU;
+            for (const cU of this.finalizedChunks) {
+              cU.offset = EU;
+              for (const {
+                  data: pU
+                }
+                of cU.samples)(0, HU.L)(pU), EU += pU.byteLength, UU += pU.byteLength
+            }
+            if (EU < 2 ** 32) break;
+            UU >= 2 ** 32 && (this.mdat.largeSize = !0)
+          }
+          this.formatOptions.onMoov && this.writer.startTrackingWrites();
+          const pU = QU(this);
+          if (this.boxWriter.writeBox(pU), this.formatOptions.onMoov) {
+            const {
+              data: UU,
+              start: pU
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(UU, pU)
+          }
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = UU, this.boxWriter.writeBox(this.mdat);
+          for (const aU of this.finalizedChunks)
+            for (const UU of aU.samples)(0, HU.L)(UU.data), this.writer.write(UU.data), UU.data = null;
+          if (this.formatOptions.onMdat) {
+            const {
+              data: UU,
+              start: pU
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMdat(UU, pU)
+          }
+        } else if (this.isFragmented)
+          if (this.isCmaf) {
+            const UU = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(iU()), this.boxWriter.writeBox(jU(this, UU))
+          } else {
+            const UU = this.writer.getPos(),
+              aU = (pU = this.trackDatas, LU("mfra", void 0, [...pU.map(ep), Qp()]));
+            this.boxWriter.writeBox(aU);
+            const EU = this.writer.getPos() - UU;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(EU)
+          }
+        else {
+          (0, HU.L)(this.mdat);
+          const UU = this.boxWriter.offsets.get(this.mdat);
+          (0, HU.L)(void 0 !== UU);
+          const pU = this.writer.getPos() - UU;
+          if (this.mdat.size = pU, this.mdat.largeSize = pU >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+            const {
+              data: UU,
+              start: pU
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMdat(UU, pU)
+          }
+          const aU = QU(this);
+          if ("reserve" === this.fastStart) {
+            (0, HU.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(aU);
+            const UU = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            this.boxWriter.writeBox({
+              type: "free",
+              size: UU
+            })
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(aU);
+          if (this.formatOptions.onMoov) {
+            const {
+              data: UU,
+              start: pU
+            } = this.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(UU, pU)
+          }
+        }
+        var pU;
+        UU()
+      }
+    }
+    class Ca {
+      constructor(UU) {
+        this.value = UU
+      }
+    }
+    class ra {
+      constructor(UU) {
+        this.value = UU
+      }
+    }
+    class Ta {
+      constructor(UU) {
+        this.value = UU
+      }
+    }
+    class fa {
+      constructor(UU) {
+        this.value = UU
+      }
+    }
+    var Wa;
+    ! function(UU) {
+      UU[UU.EBML = 440786851] = "EBML", UU[UU.EBMLVersion = 17030] = "EBMLVersion", UU[UU.EBMLReadVersion = 17143] = "EBMLReadVersion", UU[UU.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", UU[UU.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", UU[UU.DocType = 17026] = "DocType", UU[UU.DocTypeVersion = 17031] = "DocTypeVersion", UU[UU.DocTypeReadVersion = 17029] = "DocTypeReadVersion", UU[UU.Void = 236] = "Void", UU[UU.Segment = 408125543] = "Segment", UU[UU.SeekHead = 290298740] = "SeekHead", UU[UU.Seek = 19899] = "Seek", UU[UU.SeekID = 21419] = "SeekID", UU[UU.SeekPosition = 21420] = "SeekPosition", UU[UU.Duration = 17545] = "Duration", UU[UU.Info = 357149030] = "Info", UU[UU.TimestampScale = 2807729] = "TimestampScale", UU[UU.MuxingApp = 19840] = "MuxingApp", UU[UU.WritingApp = 22337] = "WritingApp", UU[UU.Tracks = 374648427] = "Tracks", UU[UU.TrackEntry = 174] = "TrackEntry", UU[UU.TrackNumber = 215] = "TrackNumber", UU[UU.TrackUID = 29637] = "TrackUID", UU[UU.TrackType = 131] = "TrackType", UU[UU.FlagEnabled = 185] = "FlagEnabled", UU[UU.FlagDefault = 136] = "FlagDefault", UU[UU.FlagForced = 21930] = "FlagForced", UU[UU.FlagOriginal = 21934] = "FlagOriginal", UU[UU.FlagHearingImpaired = 21931] = "FlagHearingImpaired", UU[UU.FlagVisualImpaired = 21932] = "FlagVisualImpaired", UU[UU.FlagCommentary = 21935] = "FlagCommentary", UU[UU.FlagLacing = 156] = "FlagLacing", UU[UU.Name = 21358] = "Name", UU[UU.Language = 2274716] = "Language", UU[UU.LanguageBCP47 = 2274717] = "LanguageBCP47", UU[UU.CodecID = 134] = "CodecID", UU[UU.CodecPrivate = 25506] = "CodecPrivate", UU[UU.CodecDelay = 22186] = "CodecDelay", UU[UU.SeekPreRoll = 22203] = "SeekPreRoll", UU[UU.DefaultDuration = 2352003] = "DefaultDuration", UU[UU.Video = 224] = "Video", UU[UU.PixelWidth = 176] = "PixelWidth", UU[UU.PixelHeight = 186] = "PixelHeight", UU[UU.DisplayWidth = 21680] = "DisplayWidth", UU[UU.DisplayHeight = 21690] = "DisplayHeight", UU[UU.DisplayUnit = 21682] = "DisplayUnit", UU[UU.AlphaMode = 21440] = "AlphaMode", UU[UU.Audio = 225] = "Audio", UU[UU.SamplingFrequency = 181] = "SamplingFrequency", UU[UU.Channels = 159] = "Channels", UU[UU.BitDepth = 25188] = "BitDepth", UU[UU.SimpleBlock = 163] = "SimpleBlock", UU[UU.BlockGroup = 160] = "BlockGroup", UU[UU.Block = 161] = "Block", UU[UU.BlockAdditions = 30113] = "BlockAdditions", UU[UU.BlockMore = 166] = "BlockMore", UU[UU.BlockAdditional = 165] = "BlockAdditional", UU[UU.BlockAddID = 238] = "BlockAddID", UU[UU.BlockDuration = 155] = "BlockDuration", UU[UU.ReferenceBlock = 251] = "ReferenceBlock", UU[UU.Cluster = 524531317] = "Cluster", UU[UU.Timestamp = 231] = "Timestamp", UU[UU.Cues = 475249515] = "Cues", UU[UU.CuePoint = 187] = "CuePoint", UU[UU.CueTime = 179] = "CueTime", UU[UU.CueTrackPositions = 183] = "CueTrackPositions", UU[UU.CueTrack = 247] = "CueTrack", UU[UU.CueClusterPosition = 241] = "CueClusterPosition", UU[UU.Colour = 21936] = "Colour", UU[UU.MatrixCoefficients = 21937] = "MatrixCoefficients", UU[UU.TransferCharacteristics = 21946] = "TransferCharacteristics", UU[UU.Primaries = 21947] = "Primaries", UU[UU.Range = 21945] = "Range", UU[UU.Projection = 30320] = "Projection", UU[UU.ProjectionType = 30321] = "ProjectionType", UU[UU.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", UU[UU.ProjectionPosePitch = 30324] = "ProjectionPosePitch", UU[UU.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", UU[UU.Attachments = 423732329] = "Attachments", UU[UU.AttachedFile = 24999] = "AttachedFile", UU[UU.FileDescription = 18046] = "FileDescription", UU[UU.FileName = 18030] = "FileName", UU[UU.FileMediaType = 18016] = "FileMediaType", UU[UU.FileData = 18012] = "FileData", UU[UU.FileUID = 18094] = "FileUID", UU[UU.Chapters = 272869232] = "Chapters", UU[UU.Tags = 307544935] = "Tags", UU[UU.Tag = 29555] = "Tag", UU[UU.Targets = 25536] = "Targets", UU[UU.TargetTypeValue = 26826] = "TargetTypeValue", UU[UU.TargetType = 25546] = "TargetType", UU[UU.TagTrackUID = 25541] = "TagTrackUID", UU[UU.TagEditionUID = 25545] = "TagEditionUID", UU[UU.TagChapterUID = 25540] = "TagChapterUID", UU[UU.TagAttachmentUID = 25542] = "TagAttachmentUID", UU[UU.SimpleTag = 26568] = "SimpleTag", UU[UU.TagName = 17827] = "TagName", UU[UU.TagLanguage = 17530] = "TagLanguage", UU[UU.TagString = 17543] = "TagString", UU[UU.TagBinary = 17541] = "TagBinary", UU[UU.ContentEncodings = 28032] = "ContentEncodings", UU[UU.ContentEncoding = 25152] = "ContentEncoding", UU[UU.ContentEncodingOrder = 20529] = "ContentEncodingOrder", UU[UU.ContentEncodingScope = 20530] = "ContentEncodingScope", UU[UU.ContentCompression = 20532] = "ContentCompression", UU[UU.ContentCompAlgo = 16980] = "ContentCompAlgo", UU[UU.ContentCompSettings = 16981] = "ContentCompSettings", UU[UU.ContentEncryption = 20533] = "ContentEncryption"
+    }(Wa || (Wa = {}));
+    Wa.EBML, Wa.Segment, Wa.SeekHead, Wa.Info, Wa.Cluster, Wa.Tracks, Wa.Cues, Wa.Attachments, Wa.Chapters, Wa.Tags;
+    const qa = UU => UU < 256 ? 1 : UU < 65536 ? 2 : UU < 1 << 24 ? 3 : UU < 2 ** 32 ? 4 : UU < 2 ** 40 ? 5 : 6,
+      la = UU => UU < 256n ? 1 : UU < 65536n ? 2 : UU < 1n << 24n ? 3 : UU < 1n << 32n ? 4 : UU < 1n << 40n ? 5 : UU < 1n << 48n ? 6 : UU < 1n << 56n ? 7 : 8,
+      Ra = UU => UU >= -64 && UU < 64 ? 1 : UU >= -8192 && UU < 8192 ? 2 : UU >= -1048576 && UU < 1 << 20 ? 3 : UU >= -(1 << 27) && UU < 1 << 27 ? 4 : UU >= -(2 ** 34) && UU < 2 ** 34 ? 5 : 6,
+      Fa = UU => {
+        if (UU < 127) return 1;
+        if (UU < 16383) return 2;
+        if (UU < 2097151) return 3;
+        if (UU < 268435455) return 4;
+        if (UU < 2 ** 35 - 1) return 5;
+        if (UU < 2 ** 42 - 1) return 6;
+        throw new Error("EBML varint size not supported " + UU)
+      };
+    class Pa {
+      constructor(UU) {
+        this.writer = UU, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+      }
+      writeByte(UU) {
+        this.helperView.setUint8(0, UU), this.writer.write(this.helper.subarray(0, 1))
+      }
+      writeFloat32(UU) {
+        this.helperView.setFloat32(0, UU, !1), this.writer.write(this.helper.subarray(0, 4))
+      }
+      writeFloat64(UU) {
+        this.helperView.setFloat64(0, UU, !1), this.writer.write(this.helper)
+      }
+      writeUnsignedInt(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qa(UU),
+          aU = 0;
+        switch (pU) {
+          case 6:
+            this.helperView.setUint8(aU++, UU / 2 ** 40 | 0);
+          case 5:
+            this.helperView.setUint8(aU++, UU / 2 ** 32 | 0);
+          case 4:
+            this.helperView.setUint8(aU++, UU >> 24);
+          case 3:
+            this.helperView.setUint8(aU++, UU >> 16);
+          case 2:
+            this.helperView.setUint8(aU++, UU >> 8);
+          case 1:
+            this.helperView.setUint8(aU++, UU);
+            break;
+          default:
+            throw new Error("Bad unsigned int size " + pU)
+        }
+        this.writer.write(this.helper.subarray(0, aU))
+      }
+      writeUnsignedBigInt(UU) {
+        let pU = 0;
+        for (let aU = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : la(UU)) - 1; aU >= 0; aU--) this.helperView.setUint8(pU++, Number(UU >> BigInt(8 * aU) & 0xffn));
+        this.writer.write(this.helper.subarray(0, pU))
+      }
+      writeSignedInt(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ra(UU);
+        UU < 0 && (UU += 2 ** (8 * pU)), this.writeUnsignedInt(UU, pU)
+      }
+      writeVarInt(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fa(UU),
+          aU = 0;
+        switch (pU) {
+          case 1:
+            this.helperView.setUint8(aU++, 128 | UU);
+            break;
+          case 2:
+            this.helperView.setUint8(aU++, 64 | UU >> 8), this.helperView.setUint8(aU++, UU);
+            break;
+          case 3:
+            this.helperView.setUint8(aU++, 32 | UU >> 16), this.helperView.setUint8(aU++, UU >> 8), this.helperView.setUint8(aU++, UU);
+            break;
+          case 4:
+            this.helperView.setUint8(aU++, 16 | UU >> 24), this.helperView.setUint8(aU++, UU >> 16), this.helperView.setUint8(aU++, UU >> 8), this.helperView.setUint8(aU++, UU);
+            break;
+          case 5:
+            this.helperView.setUint8(aU++, 8 | UU / 2 ** 32 & 7), this.helperView.setUint8(aU++, UU >> 24), this.helperView.setUint8(aU++, UU >> 16), this.helperView.setUint8(aU++, UU >> 8), this.helperView.setUint8(aU++, UU);
+            break;
+          case 6:
+            this.helperView.setUint8(aU++, 4 | UU / 2 ** 40 & 3), this.helperView.setUint8(aU++, UU / 2 ** 32 | 0), this.helperView.setUint8(aU++, UU >> 24), this.helperView.setUint8(aU++, UU >> 16), this.helperView.setUint8(aU++, UU >> 8), this.helperView.setUint8(aU++, UU);
+            break;
+          default:
+            throw new Error("Bad EBML varint size " + pU)
+        }
+        this.writer.write(this.helper.subarray(0, aU))
+      }
+      writeAsciiString(UU) {
+        this.writer.write(new Uint8Array(UU.split("").map((UU => UU.charCodeAt(0)))))
+      }
+      writeEBML(UU) {
+        if (null !== UU)
+          if (UU instanceof Uint8Array) this.writer.write(UU);
+          else if (Array.isArray(UU))
+          for (const pU of UU) this.writeEBML(pU);
+        else if (this.offsets.set(UU, this.writer.getPos()), this.writeUnsignedInt(UU.id), Array.isArray(UU.data)) {
+          const pU = this.writer.getPos(),
+            aU = -1 === UU.size ? 1 : UU.size ?? 4; - 1 === UU.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + aU);
+          const EU = this.writer.getPos();
+          if (this.dataOffsets.set(UU, EU), this.writeEBML(UU.data), -1 !== UU.size) {
+            const UU = this.writer.getPos() - EU,
+              cU = this.writer.getPos();
+            this.writer.seek(pU), this.writeVarInt(UU, aU), this.writer.seek(cU)
+          }
+        } else if ("number" === typeof UU.data) {
+          const pU = UU.size ?? qa(UU.data);
+          this.writeVarInt(pU), this.writeUnsignedInt(UU.data, pU)
+        } else if ("bigint" === typeof UU.data) {
+          const pU = UU.size ?? la(UU.data);
+          this.writeVarInt(pU), this.writeUnsignedBigInt(UU.data, pU)
+        } else if ("string" === typeof UU.data) this.writeVarInt(UU.data.length), this.writeAsciiString(UU.data);
+        else if (UU.data instanceof Uint8Array) this.writeVarInt(UU.data.byteLength, UU.size), this.writer.write(UU.data);
+        else if (UU.data instanceof Ca) this.writeVarInt(4), this.writeFloat32(UU.data.value);
+        else if (UU.data instanceof ra) this.writeVarInt(8), this.writeFloat64(UU.data.value);
+        else if (UU.data instanceof Ta) {
+          const pU = UU.size ?? Ra(UU.data.value);
+          this.writeVarInt(pU), this.writeSignedInt(UU.data.value, pU)
+        } else if (UU.data instanceof fa) {
+          const pU = HU.Uc.encode(UU.data.value);
+          this.writeVarInt(pU.length), this.writer.write(pU)
+        } else(0, HU.I)(UU.data)
+      }
+    }
+    const Ia = {
+      avc: "V_MPEG4/ISO/AVC",
+      hevc: "V_MPEGH/ISO/HEVC",
+      vp8: "V_VP8",
+      vp9: "V_VP9",
+      av1: "V_AV1",
+      prores: "V_PRORES",
+      aac: "A_AAC",
+      mp3: "A_MPEG/L3",
+      opus: "A_OPUS",
+      vorbis: "A_VORBIS",
+      flac: "A_FLAC",
+      ac3: "A_AC3",
+      eac3: "A_EAC3",
+      dts: "A_DTS",
+      "pcm-u8": "A_PCM/INT/LIT",
+      "pcm-s16": "A_PCM/INT/LIT",
+      "pcm-s16be": "A_PCM/INT/BIG",
+      "pcm-s24": "A_PCM/INT/LIT",
+      "pcm-s24be": "A_PCM/INT/BIG",
+      "pcm-s32": "A_PCM/INT/LIT",
+      "pcm-s32be": "A_PCM/INT/BIG",
+      "pcm-f32": "A_PCM/FLOAT/IEEE",
+      "pcm-f64": "A_PCM/FLOAT/IEEE",
+      webvtt: "S_TEXT/WEBVTT"
+    };
+    const Za = UU => {
+        let pU = (UU.hasVideo ? "video/" : UU.hasAudio ? "audio/" : "application/") + (UU.isWebM ? "webm" : "x-matroska");
+        if (UU.codecStrings.length > 0) {
+          pU += `; codecs="${[...new Set(UU.codecStrings.filter(Boolean))].join(", ")}"`
+        }
+        return pU
+      },
+      xa = {
+        video: 1,
+        audio: 2,
+        subtitle: 17
+      };
+    class za extends MU {
+      constructor(UU, pU) {
+        super(UU), this.trackDatas = [], this.allTracksKnown = (0, HU.rc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = pU
+      }
+      async start() {
+        const UU = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new Pa(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const pU of this.output.tracks) pU.isVideoTrack() && pU.metadata.decoderConfig ? this.getVideoTrackData(pU, pU.metadata.primingPacket ?? null, {
+          decoderConfig: pU.metadata.decoderConfig
+        }) : pU.isAudioTrack() && pU.metadata.decoderConfig && this.getAudioTrackData(pU, pU.metadata.primingPacket ?? null, {
+          decoderConfig: pU.metadata.decoderConfig
+        });
+        UU()
+      }
+      writeEBMLHeader() {
+        this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
+        const UU = {
+          id: Wa.EBML,
+          data: [{
+            id: Wa.EBMLVersion,
+            data: 1
+          }, {
+            id: Wa.EBMLReadVersion,
+            data: 1
+          }, {
+            id: Wa.EBMLMaxIDLength,
+            data: 4
+          }, {
+            id: Wa.EBMLMaxSizeLength,
+            data: 8
+          }, {
+            id: Wa.DocType,
+            data: this.format instanceof ta ? "webm" : "matroska"
+          }, {
+            id: Wa.DocTypeVersion,
+            data: 4
+          }, {
+            id: Wa.DocTypeReadVersion,
+            data: 2
+          }]
+        };
+        if (this.ebmlWriter.writeEBML(UU), this.format._options.onEbmlHeader) {
+          const {
+            data: UU,
+            start: pU
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onEbmlHeader(UU, pU)
+        }
+      }
+      maybeCreateSeekHead(UU) {
+        if (this.format._options.appendOnly) return;
+        const pU = new Uint8Array([28, 83, 187, 107]),
+          aU = new Uint8Array([21, 73, 169, 102]),
+          EU = new Uint8Array([22, 84, 174, 107]),
+          cU = new Uint8Array([25, 65, 164, 105]),
+          XU = new Uint8Array([18, 84, 195, 103]),
+          dU = {
+            id: Wa.SeekHead,
+            data: [{
+              id: Wa.Seek,
+              data: [{
+                id: Wa.SeekID,
+                data: aU
+              }, {
+                id: Wa.SeekPosition,
+                size: 5,
+                data: UU ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+              }]
+            }, {
+              id: Wa.Seek,
+              data: [{
+                id: Wa.SeekID,
+                data: EU
+              }, {
+                id: Wa.SeekPosition,
+                size: 5,
+                data: UU ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+              }]
+            }, this.attachmentsElement ? {
+              id: Wa.Seek,
+              data: [{
+                id: Wa.SeekID,
+                data: cU
+              }, {
+                id: Wa.SeekPosition,
+                size: 5,
+                data: UU ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+              }]
+            } : null, this.tagsElement ? {
+              id: Wa.Seek,
+              data: [{
+                id: Wa.SeekID,
+                data: XU
+              }, {
+                id: Wa.SeekPosition,
+                size: 5,
+                data: UU ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+              }]
+            } : null, {
+              id: Wa.Seek,
+              data: [{
+                id: Wa.SeekID,
+                data: pU
+              }, {
+                id: Wa.SeekPosition,
+                size: 5,
+                data: UU ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+              }]
+            }]
+          };
+        this.seekHead = dU
+      }
+      createSegmentInfo() {
+        const UU = {
+          id: Wa.Duration,
+          data: new ra(0)
+        };
+        this.segmentDuration = UU;
+        const pU = {
+          id: Wa.Info,
+          data: [{
+            id: Wa.TimestampScale,
+            data: 1e6
+          }, {
+            id: Wa.MuxingApp,
+            data: CU.d
+          }, {
+            id: Wa.WritingApp,
+            data: CU.d
+          }, this.format._options.appendOnly ? null : UU]
+        };
+        this.segmentInfo = pU
+      }
+      createTracks() {
+        const UU = {
+          id: Wa.Tracks,
+          data: []
+        };
+        this.tracksElement = UU;
+        for (const pU of this.trackDatas) {
+          let aU = Ia[pU.track.source._codec];
+          (0, HU.L)(aU), "audio" === pU.type && "dts" === pU.track.source._codec && ("dtse" === pU.info.decoderConfig.codec ? aU = "A_DTS/EXPRESS" : "dtsl" === pU.info.decoderConfig.codec && (aU = "A_DTS/LOSSLESS"));
+          let EU = 0;
+          if ("audio" === pU.type && "opus" === pU.track.source._codec) {
+            EU = 8e7;
+            const UU = pU.info.decoderConfig.description;
+            if (UU) {
+              const pU = (0, HU._c)(UU),
+                aU = (0, KU.ib)(pU);
+              EU = Math.round(aU.preSkip / cU.q * 1e9)
+            }
+          }
+          UU.data.push({
+            id: Wa.TrackEntry,
+            data: [{
+              id: Wa.TrackNumber,
+              data: pU.track.id
+            }, {
+              id: Wa.TrackUID,
+              data: pU.track.id
+            }, {
+              id: Wa.TrackType,
+              data: xa[pU.type]
+            }, !1 === pU.track.metadata.disposition?.default ? {
+              id: Wa.FlagDefault,
+              data: 0
+            } : null, pU.track.metadata.disposition?.forced ? {
+              id: Wa.FlagForced,
+              data: 1
+            } : null, pU.track.metadata.disposition?.hearingImpaired ? {
+              id: Wa.FlagHearingImpaired,
+              data: 1
+            } : null, pU.track.metadata.disposition?.visuallyImpaired ? {
+              id: Wa.FlagVisualImpaired,
+              data: 1
+            } : null, pU.track.metadata.disposition?.original ? {
+              id: Wa.FlagOriginal,
+              data: 1
+            } : null, pU.track.metadata.disposition?.commentary ? {
+              id: Wa.FlagCommentary,
+              data: 1
+            } : null, {
+              id: Wa.FlagLacing,
+              data: 0
+            }, {
+              id: Wa.Language,
+              data: pU.track.metadata.languageCode ?? HU.A
+            }, {
+              id: Wa.CodecID,
+              data: aU
+            }, pU.codecPrivate ? {
+              id: Wa.CodecPrivate,
+              data: (0, HU._c)(pU.codecPrivate)
+            } : null, EU > 0 ? {
+              id: Wa.SeekPreRoll,
+              data: EU
+            } : null, void 0 !== pU.track.metadata.name ? {
+              id: Wa.Name,
+              data: new fa(pU.track.metadata.name)
+            } : null, "video" === pU.type ? this.videoSpecificTrackInfo(pU) : null, "audio" === pU.type ? this.audioSpecificTrackInfo(pU) : null, "subtitle" === pU.type ? this.subtitleSpecificTrackInfo(pU) : null]
+          })
+        }
+      }
+      videoSpecificTrackInfo(UU) {
+        const {
+          frameRate: pU,
+          transformationMatrix: aU
+        } = UU.track.metadata, EU = [pU ? {
+          id: Wa.DefaultDuration,
+          data: 1e9 / pU
+        } : null];
+        let cU, XU, dU;
+        if (aU) {
+          cU = (0, HU.jb)(aU);
+          const UU = (0, HU.jc)((0, HU.yc)(-cU), aU);
+          XU = Math.sign(UU[0]), dU = Math.sign(UU[4]), -1 === dU && (dU = 1, XU = -XU, cU = (0, HU.kc)(cU + 180))
+        } else cU = UU.track.metadata.rotation ?? 0, XU = UU.track.metadata.flip ? -1 : 1, dU = 1;
+        const sU = cU ? (0, HU.kc)(-1 === XU ? cU : -cU) : 0,
+          hU = Math.round(Math.acos(XU) * HU.t),
+          DU = Math.round(Math.acos(dU) * HU.t),
+          vU = !!UU.info.aspectRatio && UU.info.aspectRatio.num * UU.info.height !== UU.info.aspectRatio.den * UU.info.width,
+          AU = UU.info.decoderConfig.colorSpace,
+          nU = {
+            id: Wa.Video,
+            data: [{
+              id: Wa.PixelWidth,
+              data: UU.info.width
+            }, {
+              id: Wa.PixelHeight,
+              data: UU.info.height
+            }, vU ? {
+              id: Wa.DisplayWidth,
+              data: UU.info.aspectRatio.num
+            } : null, vU ? {
+              id: Wa.DisplayHeight,
+              data: UU.info.aspectRatio.den
+            } : null, vU ? {
+              id: Wa.DisplayUnit,
+              data: 3
+            } : null, UU.info.alphaMode ? {
+              id: Wa.AlphaMode,
+              data: 1
+            } : null, (0, HU.eb)(AU) ? null : {
+              id: Wa.Colour,
+              data: [{
+                id: Wa.MatrixCoefficients,
+                data: null != AU?.matrix ? HU.q[AU.matrix] : 2
+              }, {
+                id: Wa.TransferCharacteristics,
+                data: null != AU?.transfer ? HU.x[AU.transfer] : 2
+              }, {
+                id: Wa.Primaries,
+                data: null != AU?.primaries ? HU.h[AU.primaries] : 2
+              }, {
+                id: Wa.Range,
+                data: null != AU?.fullRange ? AU.fullRange ? 2 : 1 : 0
+              }]
+            }, sU || hU || DU ? {
+              id: Wa.Projection,
+              data: [{
+                id: Wa.ProjectionType,
+                data: 0
+              }, hU ? {
+                id: Wa.ProjectionPoseYaw,
+                data: new Ca(hU)
+              } : null, DU ? {
+                id: Wa.ProjectionPosePitch,
+                data: new Ca(DU)
+              } : null, sU ? {
+                id: Wa.ProjectionPoseRoll,
+                data: new Ca((sU + 180) % 360 - 180)
+              } : null]
+            } : null]
+          };
+        return EU.push(nU), EU
+      }
+      audioSpecificTrackInfo(UU) {
+        const pU = cU.r.includes(UU.track.source._codec) ? (0, cU.U)(UU.track.source._codec) : null;
+        return [{
+          id: Wa.Audio,
+          data: [{
+            id: Wa.SamplingFrequency,
+            data: new Ca(UU.info.sampleRate)
+          }, {
+            id: Wa.Channels,
+            data: UU.info.numberOfChannels
+          }, pU ? {
+            id: Wa.BitDepth,
+            data: 8 * pU.sampleSize
+          } : null]
+        }]
+      }
+      subtitleSpecificTrackInfo(UU) {
+        return []
+      }
+      maybeCreateTags() {
+        const UU = [],
+          pU = (pU, aU) => {
+            UU.push({
+              id: Wa.SimpleTag,
+              data: [{
+                id: Wa.TagName,
+                data: new fa(pU)
+              }, "string" === typeof aU ? {
+                id: Wa.TagString,
+                data: new fa(aU)
+              } : {
+                id: Wa.TagBinary,
+                data: aU
+              }]
+            })
+          },
+          aU = this.output._metadataTags,
+          EU = new Set;
+        for (const {
+            key: cU,
+            value: XU
+          }
+          of(0, HU._b)(aU)) switch (cU) {
+          case "title":
+            pU("TITLE", XU), EU.add("TITLE");
+            break;
+          case "description":
+            pU("DESCRIPTION", XU), EU.add("DESCRIPTION");
+            break;
+          case "artist":
+            pU("ARTIST", XU), EU.add("ARTIST");
+            break;
+          case "album":
+            pU("ALBUM", XU), EU.add("ALBUM");
+            break;
+          case "albumArtist":
+            pU("ALBUM_ARTIST", XU), EU.add("ALBUM_ARTIST");
+            break;
+          case "genre":
+            pU("GENRE", XU), EU.add("GENRE");
+            break;
+          case "beatsPerMinute":
+            pU("BPM", XU.toString()), EU.add("BPM");
+            break;
+          case "comment":
+            pU("COMMENT", XU), EU.add("COMMENT");
+            break;
+          case "lyrics":
+            pU("LYRICS", XU), EU.add("LYRICS");
+            break;
+          case "date":
+            pU("DATE", XU.toISOString().slice(0, 10)), EU.add("DATE");
+            break;
+          case "trackNumber":
+            pU("PART_NUMBER", void 0 !== aU.tracksTotal ? `${XU}/${aU.tracksTotal}` : XU.toString()), EU.add("PART_NUMBER");
+            break;
+          case "discNumber":
+            pU("DISC", void 0 !== aU.discsTotal ? `${XU}/${aU.discsTotal}` : XU.toString()), EU.add("DISC");
+            break;
+          case "tracksTotal":
+          case "discsTotal":
+          case "images":
+          case "raw":
+            break;
+          default:
+            (0, HU.I)(cU)
+        }
+        if (aU.raw)
+          for (const cU in aU.raw) {
+            const UU = aU.raw[cU];
+            null == UU || EU.has(cU) || ("string" === typeof UU || UU instanceof Uint8Array) && pU(cU, UU)
+          }
+        0 !== UU.length && (this.tagsElement = {
+          id: Wa.Tags,
+          data: [{
+            id: Wa.Tag,
+            data: [{
+              id: Wa.Targets,
+              data: [{
+                id: Wa.TargetTypeValue,
+                data: 50
+              }, {
+                id: Wa.TargetType,
+                data: "MOVIE"
+              }]
+            }, ...UU]
+          }]
+        })
+      }
+      maybeCreateAttachments() {
+        const UU = this.output._metadataTags,
+          pU = [],
+          aU = new Set,
+          EU = UU.images ?? [];
+        for (const cU of EU) {
+          let UU, EU = cU.name;
+          if (void 0 === EU) {
+            EU = ("coverFront" === cU.kind ? "cover" : "coverBack" === cU.kind ? "back" : "image") + ((0, HU.tb)(cU.mimeType) ?? "")
+          }
+          for (;;) {
+            UU = 0n;
+            for (let pU = 0; pU < 8; pU++) UU <<= 8n, UU |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== UU && !aU.has(UU)) break
+          }
+          aU.add(UU), pU.push({
+            id: Wa.AttachedFile,
+            data: [void 0 !== cU.description ? {
+              id: Wa.FileDescription,
+              data: new fa(cU.description)
+            } : null, {
+              id: Wa.FileName,
+              data: new fa(EU)
+            }, {
+              id: Wa.FileMediaType,
+              data: cU.mimeType
+            }, {
+              id: Wa.FileData,
+              data: cU.data
+            }, {
+              id: Wa.FileUID,
+              data: UU
+            }]
+          })
+        }
+        for (const [cU, XU] of Object.entries(UU.raw ?? {})) {
+          if (!(XU instanceof nU.c)) continue;
+          /^\d+$/.test(cU) && (EU.find((UU => UU.mimeType === XU.mimeType && (0, HU.$c)(UU.data, XU.data))) || pU.push({
+            id: Wa.AttachedFile,
+            data: [void 0 !== XU.description ? {
+              id: Wa.FileDescription,
+              data: new fa(XU.description)
+            } : null, {
+              id: Wa.FileName,
+              data: new fa(XU.name ?? "")
+            }, {
+              id: Wa.FileMediaType,
+              data: XU.mimeType ?? ""
+            }, {
+              id: Wa.FileData,
+              data: XU.data
+            }, {
+              id: Wa.FileUID,
+              data: BigInt(cU)
+            }]
+          }))
+        }
+        0 !== pU.length && (this.attachmentsElement = {
+          id: Wa.Attachments,
+          data: pU
+        })
+      }
+      createSegment() {
+        this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
+        const UU = {
+          id: Wa.Segment,
+          size: this.format._options.appendOnly ? -1 : 6,
+          data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
+        };
+        if (this.segment = UU, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(UU), this.format._options.onSegmentHeader) {
+          const {
+            data: UU,
+            start: pU
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onSegmentHeader(UU, pU)
+        }
+      }
+      createCues() {
+        this.cues = {
+          id: Wa.Cues,
+          data: []
+        }
+      }
+      get segmentDataOffset() {
+        return (0, HU.L)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+      }
+      allTracksAreKnown() {
+        for (const UU of this.output.tracks)
+          if (!UU.source._closed && !this.trackDatas.some((pU => pU.track === UU))) return !1;
+        return !0
+      }
+      async getMimeType() {
+        await this.allTracksKnown.promise;
+        const UU = this.trackDatas.map((UU => {
+          if ("video" === UU.type) return UU.info.decoderConfig.codec;
+          if ("audio" === UU.type) return UU.info.decoderConfig.codec;
+          return {
+            webvtt: "wvtt"
+          } [UU.track.source._codec]
+        }));
+        return Za({
+          isWebM: this.format instanceof ta,
+          hasVideo: this.trackDatas.some((UU => "video" === UU.type)),
+          hasAudio: this.trackDatas.some((UU => "audio" === UU.type)),
+          codecStrings: UU
+        })
+      }
+      getVideoTrackData(UU, pU, aU) {
+        const EU = this.trackDatas.find((pU => pU.track === UU));
+        if (EU) return EU;
+        (0, cU.$)(aU, UU.source._codec), (0, HU.L)(aU), (0, HU.L)(aU.decoderConfig), (0, HU.L)(void 0 !== aU.decoderConfig.codedWidth), (0, HU.L)(void 0 !== aU.decoderConfig.codedHeight);
+        const XU = aU.decoderConfig.displayAspectWidth,
+          dU = aU.decoderConfig.displayAspectHeight,
+          sU = void 0 === XU || void 0 === dU ? null : (0, HU.Oc)({
+            num: XU,
+            den: dU
+          }),
+          hU = {
+            track: UU,
+            type: "video",
+            info: {
+              width: aU.decoderConfig.codedWidth,
+              height: aU.decoderConfig.codedHeight,
+              aspectRatio: sU,
+              decoderConfig: aU.decoderConfig,
+              alphaMode: UU.metadata.canBeTransparent || (pU ? !!pU.sideData.alpha : null)
+            },
+            chunkQueue: [],
+            lastWrittenMsTimestamp: null,
+            codecPrivate: aU.decoderConfig.description ?? null,
+            closed: !1
+          };
+        return "vp9" === UU.source._codec ? hU.codecPrivate = new Uint8Array((0, cU.M)(hU.info.decoderConfig.codec)) : "av1" === UU.source._codec ? hU.codecPrivate = new Uint8Array((0, cU.I)(hU.info.decoderConfig.codec)) : "prores" === UU.source._codec && (hU.codecPrivate = HU.Uc.encode(aU.decoderConfig.codec)), this.trackDatas.push(hU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), hU
+      }
+      getAudioTrackData(UU, pU, aU) {
+        const XU = this.trackDatas.find((pU => pU.track === UU));
+        if (XU) return XU;
+        (0, cU.V)(aU, UU.source._codec), (0, HU.L)(aU), (0, HU.L)(aU.decoderConfig);
+        const dU = {
+          ...aU.decoderConfig
+        };
+        let hU = !1;
+        if ("aac" === UU.source._codec && !dU.description) {
+          if (!pU) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const UU = va(sU.tempFromBytes(pU.data));
+          if (!UU) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const aU = EU.e[UU.samplingFrequencyIndex],
+            cU = EU.c[UU.channelConfiguration];
+          if (void 0 === aU || void 0 === cU) throw new Error("Invalid ADTS frame header.");
+          dU.description = (0, EU.f)({
+            objectType: UU.objectType,
+            outputSampleRate: aU,
+            outputNumberOfChannels: cU
+          }), hU = !0
+        }
+        const DU = {
+          track: UU,
+          type: "audio",
+          info: {
+            numberOfChannels: aU.decoderConfig.numberOfChannels,
+            sampleRate: aU.decoderConfig.sampleRate,
+            decoderConfig: dU,
+            requiresAdtsStripping: hU
+          },
+          chunkQueue: [],
+          lastWrittenMsTimestamp: null,
+          codecPrivate: dU.description ?? null,
+          closed: !1
+        };
+        return this.trackDatas.push(DU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), DU
+      }
+      getSubtitleTrackData(UU, pU) {
+        const aU = this.trackDatas.find((pU => pU.track === UU));
+        if (aU) return aU;
+        (0, cU.Z)(pU), (0, HU.L)(pU), (0, HU.L)(pU.config);
+        const EU = {
+          track: UU,
+          type: "subtitle",
+          info: {
+            config: pU.config
+          },
+          chunkQueue: [],
+          lastWrittenMsTimestamp: null,
+          codecPrivate: HU.Uc.encode(pU.config.description),
+          closed: !1
+        };
+        return this.trackDatas.push(EU), this.trackDatas.sort(((UU, pU) => UU.track.id - pU.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), EU
+      }
+      async addEncodedVideoPacket(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getVideoTrackData(UU, pU, aU);
+          EU.info.alphaMode ??= !!pU.sideData.alpha;
+          let cU = pU.data;
+          if ("prores" === UU.source._codec) {
+            if (cU.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            cU = cU.subarray(8)
+          }
+          const XU = "key" === pU.type;
+          this.validateTimestamp(EU.track, pU.timestamp, XU);
+          let dU = pU.timestamp,
+            sU = pU.duration;
+          void 0 !== UU.metadata.frameRate && (dU = (0, HU.zc)(dU, UU.metadata.frameRate), sU = (0, HU.zc)(sU, UU.metadata.frameRate));
+          const hU = EU.info.alphaMode ? pU.sideData.alpha ?? null : null,
+            DU = this.createInternalChunk(cU, dU, sU, pU.type, hU);
+          "vp9" === UU.source._codec && this.fixVP9ColorSpace(EU, DU), EU.chunkQueue.push(DU), await this.interleaveChunks()
+        } finally {
+          EU()
+        }
+      }
+      async addEncodedAudioPacket(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getAudioTrackData(UU, pU, aU);
+          let cU = pU.data;
+          if (EU.info.requiresAdtsStripping) {
+            const UU = va(sU.tempFromBytes(cU));
+            if (!UU) throw new Error("Expected ADTS frame, didn't get one.");
+            const pU = null === UU.crcCheck ? 7 : 9;
+            cU = cU.subarray(pU)
+          }
+          const XU = "key" === pU.type;
+          this.validateTimestamp(EU.track, pU.timestamp, XU);
+          const dU = this.createInternalChunk(cU, pU.timestamp, pU.duration, pU.type);
+          EU.chunkQueue.push(dU), await this.interleaveChunks()
+        } finally {
+          EU()
+        }
+      }
+      async addSubtitleCue(UU, pU, aU) {
+        const EU = await this.mutex.acquire();
+        try {
+          const EU = this.getSubtitleTrackData(UU, aU);
+          this.validateTimestamp(EU.track, pU.timestamp, !0);
+          let cU = pU.text;
+          const XU = Math.round(1e3 * pU.timestamp);
+          bU.e.lastIndex = 0, cU = cU.replace(bU.e, (UU => {
+            const pU = (0, bU.i)(UU.slice(1, -1)) - XU;
+            return `<${(0,bU.d)(pU)}>`
+          }));
+          const dU = HU.Uc.encode(cU),
+            sU = `${pU.settings??""}\n${pU.identifier??""}\n${pU.notes??""}`,
+            hU = this.createInternalChunk(dU, pU.timestamp, pU.duration, "key", sU.trim() ? HU.Uc.encode(sU) : null);
+          EU.chunkQueue.push(hU), await this.interleaveChunks()
+        } finally {
+          EU()
+        }
+      }
+      async interleaveChunks() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (UU || this.allTracksAreKnown()) {
+          UU: for (;;) {
+            let pU = null,
+              aU = 1 / 0;
+            for (const cU of this.trackDatas) {
+              if (!UU && 0 === cU.chunkQueue.length && !cU.closed) break UU;
+              cU.chunkQueue.length > 0 && cU.chunkQueue[0].timestamp < aU && (pU = cU, aU = cU.chunkQueue[0].timestamp)
+            }
+            if (!pU) break;
+            const EU = pU.chunkQueue.shift();
+            this.writeBlock(pU, EU)
+          }
+          UU || await this.writer.flush()
+        }
+      }
+      fixVP9ColorSpace(UU, pU) {
+        if ("key" !== pU.type) return;
+        if (!UU.info.decoderConfig.colorSpace || !UU.info.decoderConfig.colorSpace.matrix) return;
+        const aU = new VU.c(pU.data);
+        aU.skipBits(2);
+        const EU = aU.readBits(1),
+          cU = (aU.readBits(1) << 1) + EU;
+        3 === cU && aU.skipBits(1);
+        if (aU.readBits(1)) return;
+        if (0 !== aU.readBits(1)) return;
+        aU.skipBits(2);
+        if (4817730 !== aU.readBits(24)) return;
+        cU >= 2 && aU.skipBits(1);
+        const XU = {
+          rgb: 7,
+          bt709: 2,
+          bt470bg: 1,
+          smpte170m: 3
+        } [UU.info.decoderConfig.colorSpace.matrix];
+        (0, HU.kd)(pU.data, aU.pos, aU.pos + 3, XU)
+      }
+      createInternalChunk(UU, pU, aU, EU) {
+        return {
+          data: UU,
+          type: EU,
+          timestamp: pU,
+          duration: aU,
+          additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
+        }
+      }
+      writeBlock(UU, pU) {
+        this.segment || this.createSegment();
+        const aU = Math.round(1e3 * pU.timestamp),
+          EU = this.trackDatas.every((aU => {
+            if (UU === aU) return "key" === pU.type;
+            const EU = aU.chunkQueue[0];
+            return EU ? "key" === EU.type : aU.closed
+          }));
+        let cU = !1;
+        if (this.currentCluster) {
+          (0, HU.L)(null !== this.currentClusterStartMsTimestamp), (0, HU.L)(null !== this.currentClusterMaxMsTimestamp);
+          const UU = aU - this.currentClusterStartMsTimestamp;
+          cU = EU && aU > this.currentClusterMaxMsTimestamp && UU >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || UU > 32767
+        } else cU = !0;
+        cU && this.createNewCluster(aU);
+        const XU = aU - this.currentClusterStartMsTimestamp;
+        if (XU < -32768) {
+          if (!this.warnedAboutTooNegativeTimestamp) {
+            const UU = this.format instanceof ta ? "WebM" : "Matroska";
+            dU.e._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${UU}.`), this.warnedAboutTooNegativeTimestamp = !0
+          }
+          return
+        }
+        const sU = new Uint8Array(4),
+          hU = new DataView(sU.buffer);
+        hU.setUint8(0, 128 | UU.track.id), hU.setInt16(1, XU, !1);
+        const DU = Math.round(1e3 * pU.duration);
+        if (!!pU.additions || "subtitle" === UU.type) {
+          const EU = {
+            id: Wa.BlockGroup,
+            data: [{
+              id: Wa.Block,
+              data: [sU, pU.data]
+            }, "delta" === pU.type ? {
+              id: Wa.ReferenceBlock,
+              data: new Ta(UU.lastWrittenMsTimestamp - aU)
+            } : null, pU.additions ? {
+              id: Wa.BlockAdditions,
+              data: [{
+                id: Wa.BlockMore,
+                data: [{
+                  id: Wa.BlockAddID,
+                  data: 1
+                }, {
+                  id: Wa.BlockAdditional,
+                  data: pU.additions
+                }]
+              }]
+            } : null, DU > 0 ? {
+              id: Wa.BlockDuration,
+              data: DU
+            } : null]
+          };
+          this.ebmlWriter.writeEBML(EU)
+        } else {
+          hU.setUint8(3, Number("key" === pU.type) << 7);
+          const UU = {
+            id: Wa.SimpleBlock,
+            data: [sU, pU.data]
+          };
+          this.ebmlWriter.writeEBML(UU)
+        }
+        this.startTimestamp = Math.min(this.startTimestamp, aU), this.endTimestamp = Math.max(this.endTimestamp, aU + DU), UU.lastWrittenMsTimestamp = aU, this.trackDatasInCurrentCluster.has(UU) || this.trackDatasInCurrentCluster.set(UU, {
+          firstMsTimestamp: aU
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, aU)
+      }
+      createNewCluster(UU) {
+        UU = Math.max(0, UU), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: Wa.Cluster,
+          size: this.format._options.appendOnly ? -1 : 5,
+          data: [{
+            id: Wa.Timestamp,
+            data: UU
+          }]
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = UU, this.currentClusterMaxMsTimestamp = UU, this.trackDatasInCurrentCluster.clear()
+      }
+      finalizeCurrentCluster() {
+        if ((0, HU.L)(this.currentCluster), !this.format._options.appendOnly) {
+          const UU = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            pU = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(UU, 5), this.writer.seek(pU)
+        }
+        if (this.format._options.onCluster) {
+          (0, HU.L)(null !== this.currentClusterStartMsTimestamp);
+          const {
+            data: UU,
+            start: pU
+          } = this.writer.stopTrackingWrites();
+          this.format._options.onCluster(UU, pU, this.currentClusterStartMsTimestamp / 1e3)
+        }
+        const UU = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          pU = new Map;
+        for (const [EU, {
+            firstMsTimestamp: cU
+          }] of this.trackDatasInCurrentCluster) pU.has(cU) || pU.set(cU, []), pU.get(cU).push(EU);
+        const aU = [...pU.entries()].sort(((UU, pU) => UU[0] - pU[0]));
+        for (const [EU, cU] of aU)(0, HU.L)(this.cues), this.cues.data.push({
+          id: Wa.CuePoint,
+          data: [{
+            id: Wa.CueTime,
+            data: Math.max(0, EU)
+          }, ...cU.map((pU => ({
+            id: Wa.CueTrackPositions,
+            data: [{
+              id: Wa.CueTrack,
+              data: pU.track.id
+            }, {
+              id: Wa.CueClusterPosition,
+              data: UU
+            }]
+          })))]
+        })
+      }
+      async onTrackClose(UU) {
+        const pU = await this.mutex.acquire(),
+          aU = this.trackDatas.find((pU => pU.track === UU));
+        aU && (aU.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), pU()
+      }
+      async finalize() {
+        const UU = await this.mutex.acquire();
+        this.allTracksKnown.resolve();
+        for (const pU of this.trackDatas) pU.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, HU.L)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const UU = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(UU, 6);
+          const pU = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new ra(pU), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, HU.L)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        }
+        UU()
+      }
+    }
+    const Ba = new Uint32Array(256);
+    for (let Ja = 0; Ja < 256; Ja++) {
+      let UU = Ja << 24;
+      for (let pU = 0; pU < 8; pU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
+      Ba[Ja] = UU >>> 0 & 4294967295
+    }
+    new Uint8Array([9, 240]), new Uint8Array([70, 1]);
+    const ua = new Uint32Array(256);
+    for (let Ja = 0; Ja < 256; Ja++) {
+      let UU = Ja << 24;
+      for (let pU = 0; pU < 8; pU++) UU = 2147483648 & UU ? UU << 1 ^ 79764919 : UU << 1;
+      ua[Ja] = UU >>> 0 & 4294967295
+    }
+    const Ya = UU => {
+        let pU = 4294967295;
+        for (let aU = 0; aU < UU.length; aU++) {
+          const EU = UU[aU];
+          pU = (pU << 8 ^ ua[pU >>> 24 ^ EU]) >>> 0
+        }
+        return pU
+      },
+      Na = new Uint8Array(16);
+    {
+      const UU = (0, HU.Wc)(Na);
+      Na[0] = 0, UU.setUint16(1, 45069, !1), UU.setUint16(3, 1, !1), Na[5] = 193, Na[6] = 0, Na[7] = 0, UU.setUint16(8, 1, !1), UU.setUint16(10, 61440, !1), UU.setUint32(12, Ya(Na.subarray(0, 12)), !1)
+    }
+    var La;
+    aU(43946);
+    ! function(UU) {
+      UU[UU.PCM = 1] = "PCM", UU[UU.IEEE_FLOAT = 3] = "IEEE_FLOAT", UU[UU.ALAW = 6] = "ALAW", UU[UU.MULAW = 7] = "MULAW", UU[UU.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(La || (La = {}));
+    aU(43951), aU(43966), aU(43862);
+    class Ga {
+      get supportsVideoRotationMetadata() {
+        return this.supportsVideoTransformationMetadata
+      }
+      getSupportedVideoCodecs() {
+        return this.getSupportedCodecs().filter((UU => cU.x.includes(UU)))
+      }
+      getSupportedAudioCodecs() {
+        return this.getSupportedCodecs().filter((UU => cU.e.includes(UU)))
+      }
+      getSupportedSubtitleCodecs() {
+        return this.getSupportedCodecs().filter((UU => cU.v.includes(UU)))
+      }
+      _codecUnsupportedHint(UU) {
+        return ""
+      }
+      _isFragmentedIsobmff() {
+        return !1
+      }
+    }
+    class Sa extends Ga {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(UU.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== UU.minimumFragmentDuration && (!(0, HU.Kb)(UU.minimumFragmentDuration) || UU.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== UU.onFtyp && "function" !== typeof UU.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== UU.onMoov && "function" !== typeof UU.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== UU.onMdat && "function" !== typeof UU.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== UU.onMoof && "function" !== typeof UU.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== UU.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(UU.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = UU
+      }
+      getSupportedTrackCounts() {
+        const UU = 2 ** 32 - 1;
+        return {
+          video: {
+            min: 0,
+            max: UU
+          },
+          audio: {
+            min: 0,
+            max: UU
+          },
+          subtitle: {
+            min: 0,
+            max: UU
+          },
+          total: {
+            min: 0,
+            max: UU
+          }
+        }
+      }
+      get supportsVideoTransformationMetadata() {
+        return !0
+      }
+      get supportsTimestampedMediaData() {
+        return !0
+      }
+      get negativeTimestampSupport() {
+        return "full"
+      }
+      _createMuxer(UU) {
+        return new ba(UU, this)
+      }
+      _isFragmentedIsobmff() {
+        return "fragmented" === this._options.fastStart
+      }
+    }
+    class ia extends Sa {
+      constructor(UU) {
+        super(UU)
+      }
+      get _name() {
+        return "MP4"
+      }
+      get fileExtension() {
+        return ".mp4"
+      }
+      get mimeType() {
+        return "video/mp4"
+      }
+      getSupportedCodecs() {
+        return [...cU.x, ...cU.m, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...cU.v]
+      }
+      _codecUnsupportedHint(UU) {
+        return (new ea).getSupportedCodecs().includes(UU) ? " Switching to MOV will grant support for this codec." : ""
+      }
+    }
+    class ja extends Sa {
+      constructor(UU) {
+        super(UU)
+      }
+      get _name() {
+        return "CMAF"
+      }
+      get fileExtension() {
+        return ".m4s"
+      }
+      get mimeType() {
+        return "video/mp4"
+      }
+      getSupportedCodecs() {
+        return [...cU.x, ...cU.m, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...cU.v]
+      }
+    }
+    class ea extends Sa {
+      constructor(UU) {
+        super(UU)
+      }
+      get _name() {
+        return "MOV"
+      }
+      get fileExtension() {
+        return ".mov"
+      }
+      get mimeType() {
+        return "video/quicktime"
+      }
+      getSupportedCodecs() {
+        return [...cU.x, ...cU.e]
+      }
+      _codecUnsupportedHint(UU) {
+        return (new ia).getSupportedCodecs().includes(UU) ? " Switching to MP4 will grant support for this codec." : ""
+      }
+    }
+    class Qa extends Ga {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.appendOnly && "boolean" !== typeof UU.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== UU.minimumClusterDuration && (!(0, HU.Kb)(UU.minimumClusterDuration) || UU.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== UU.onEbmlHeader && "function" !== typeof UU.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== UU.onSegmentHeader && "function" !== typeof UU.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== UU.onCluster && "function" !== typeof UU.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = UU
+      }
+      _createMuxer(UU) {
+        return new za(UU, this)
+      }
+      get _name() {
+        return "Matroska"
+      }
+      getSupportedTrackCounts() {
+        const UU = 127;
+        return {
+          video: {
+            min: 0,
+            max: UU
+          },
+          audio: {
+            min: 0,
+            max: UU
+          },
+          subtitle: {
+            min: 0,
+            max: UU
+          },
+          total: {
+            min: 0,
+            max: UU
+          }
+        }
+      }
+      get fileExtension() {
+        return ".mkv"
+      }
+      get mimeType() {
+        return "video/x-matroska"
+      }
+      getSupportedCodecs() {
+        return [...cU.x, ...cU.m, ...cU.r.filter((UU => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(UU))), ...cU.v]
+      }
+      get supportsVideoTransformationMetadata() {
+        return !1
+      }
+      get supportsTimestampedMediaData() {
+        return !0
+      }
+      get negativeTimestampSupport() {
+        return "prefer-non-negative"
+      }
+    }
+    class ta extends Qa {
+      constructor(UU) {
+        super(UU)
+      }
+      getSupportedCodecs() {
+        return [...cU.x.filter((UU => ["vp8", "vp9", "av1"].includes(UU))), ...cU.e.filter((UU => ["opus", "vorbis"].includes(UU))), ...cU.v]
+      }
+      get _name() {
+        return "WebM"
+      }
+      get fileExtension() {
+        return ".webm"
+      }
+      get mimeType() {
+        return "video/webm"
+      }
+      _codecUnsupportedHint(UU) {
+        return (new Qa).getSupportedCodecs().includes(UU) ? " Switching to MKV will grant support for this codec." : ""
+      }
+    }
+  },
+  43862: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => rU
+    });
+    var EU = aU(43871),
+      cU = aU(43876),
+      XU = aU(43885),
+      dU = aU(43966),
+      HU = aU(43933),
+      sU = aU(43929),
+      hU = aU(43914),
+      DU = aU(43946),
+      vU = aU(43900);
+    const AU = ["video", "audio", "subtitle"];
+    class nU {
+      constructor(UU, pU, aU, EU, cU) {
+        this.id = UU, this.output = pU, this.type = aU, this.source = EU, this.metadata = cU
+      }
+      isVideoTrack() {
+        return "video" === this.type
+      }
+      isAudioTrack() {
+        return "audio" === this.type
+      }
+      isSubtitleTrack() {
+        return "subtitle" === this.type
+      }
+      canBePairedWith(UU) {
+        if (!(UU instanceof nU)) throw new TypeError("other must be an OutputTrack.");
+        if (this === UU) return !1;
+        const pU = (0, EU.Vc)(this.metadata.group),
+          aU = (0, EU.Vc)(UU.metadata.group);
+        for (const EU of pU) {
+          if (this.type !== UU.type && aU.some((UU => EU === UU))) return !0;
+          if (aU.some((UU => EU._pairedGroups.has(UU)))) return !0
+        }
+        return !1
+      }
+    }
+    class MU extends nU {
+      constructor(UU, pU, aU, EU) {
+        super(UU, pU, "video", aU, EU)
+      }
+    }
+    class KU extends nU {
+      constructor(UU, pU, aU, EU) {
+        super(UU, pU, "audio", aU, EU)
+      }
+    }
+    class VU extends nU {
+      constructor(UU, pU, aU, EU) {
+        super(UU, pU, "subtitle", aU, EU)
+      }
+    }
+    class bU {
+      constructor() {
+        this._pairedGroups = new Set
+      }
+      pairWith(UU) {
+        if (!(UU instanceof bU)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === UU) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(UU), UU._pairedGroups.add(this)
+      }
+    }
+    const CU = UU => {
+      if (!UU || "object" !== typeof UU) throw new TypeError("metadata must be an object.");
+      if (void 0 !== UU.languageCode && !(0, EU.Cb)(UU.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== UU.name && "string" !== typeof UU.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== UU.disposition && (0, cU.m)(UU.disposition), void 0 !== UU.maximumPacketCount && (!Number.isInteger(UU.maximumPacketCount) || UU.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== UU.bitrate && (!Number.isFinite(UU.bitrate) || UU.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== UU.averageBitrate && (!Number.isFinite(UU.averageBitrate) || UU.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== UU.group && !(UU.group instanceof bU) && (!Array.isArray(UU.group) || UU.group.some((UU => !(UU instanceof bU))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    };
+    class rU extends EU.o {
+      get target() {
+        const UU = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(UU);
+        const pU = this._getRootTarget();
+        if ((0, EU.Qb)(pU)) throw new TypeError(UU);
+        return pU
+      }
+      constructor(UU) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new bU, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new EU.e, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (!(UU.format instanceof XU.l)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(UU.target instanceof HU.m || UU.target instanceof HU.k)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (UU.target instanceof HU.m && this._rememberTarget(UU.target), void 0 !== UU.initTarget && !(UU.initTarget instanceof HU.m) && "function" !== typeof UU.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = UU.format, this._target = UU.target, this._onFinalize = UU.onFinalize ?? null, this._initTarget = UU.initTarget ?? null, this._initTarget instanceof HU.m && this._rememberTarget(this._initTarget), this._muxer = UU.format._createMuxer(this)
+      }
+      _getTargetValidated(UU) {
+        (0, EU.L)(this._target instanceof HU.k);
+        const pU = this._target.getTarget(UU),
+          aU = UU => {
+            if (!(UU instanceof HU.m)) throw new TypeError("getTarget must return a Target.");
+            return UU
+          };
+        return (0, EU.Qb)(pU) ? pU.then(aU) : aU(pU)
+      }
+      async _getTarget(UU) {
+        (0, EU.L)(this._target instanceof HU.k);
+        const pU = await this._getTargetValidated(UU);
+        return this._emit("target", {
+          target: pU,
+          request: UU,
+          isRoot: UU.isRoot
+        }), "canceled" === this.state ? await pU._close() : this._rememberTarget(pU), pU
+      }
+      _rememberTarget(UU) {
+        this._unfinalizedTargets.add(UU), UU.on("finalized", (() => this._unfinalizedTargets.delete(UU)), {
+          once: !0
+        })
+      }
+      async _getInitTarget() {
+        if ((0, EU.L)(null !== this._initTarget), this._initTarget instanceof HU.m) return this._initTarget;
+        const UU = await this._initTarget();
+        return "canceled" === this.state ? await UU._close() : this._rememberTarget(UU), UU
+      }
+      _hasInitTarget() {
+        return null !== this._initTarget
+      }
+      _getRootTarget() {
+        if (this._rootTarget) return this._rootTarget;
+        if (this._rootTargetPromise) return this._rootTargetPromise;
+        if (this._target instanceof HU.m) return this._emit("target", {
+          target: this._target,
+          request: null,
+          isRoot: !0
+        }), this._rootTarget = this._target, this._target;
+        const UU = {
+            path: this._target.rootPath,
+            isRoot: !0,
+            mimeType: this.format.mimeType
+          },
+          pU = this._getTargetValidated(UU),
+          aU = pU => ("canceled" === this.state ? pU._close() : this._rememberTarget(pU), this._emit("target", {
+            target: pU,
+            request: UU,
+            isRoot: !0
+          }), this._rootTarget = pU, pU);
+        return (0, EU.Qb)(pU) ? this._rootTargetPromise = pU.then(aU) : aU(pU)
+      }
+      _getRootWriter(UU) {
+        return this._rootWriterPromise ??= (async () => {
+          const pU = await this._getRootTarget(),
+            aU = new sU.e(pU, "boolean" === typeof UU ? UU : UU(pU));
+          return aU.start(), aU
+        })()
+      }
+      addVideoTrack(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof dU.l)) throw new TypeError("source must be a VideoSource.");
+        if (CU(pU), void 0 !== pU.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError(`Invalid video rotation: ${pU.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== pU.flip && "boolean" !== typeof pU.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== pU.transformationMatrix && (!Array.isArray(pU.transformationMatrix) || 9 !== pU.transformationMatrix.length || !pU.transformationMatrix.every((UU => Number.isFinite(UU))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== pU.frameRate && (!Number.isFinite(pU.frameRate) || pU.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${pU.frameRate}. Must be a positive number.`);
+        if (void 0 !== pU.hasOnlyKeyPackets && "boolean" !== typeof pU.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== pU.canBeTransparent && "boolean" !== typeof pU.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== pU.decoderConfig && (0, vU.$)({
+            decoderConfig: pU.decoderConfig
+          }, UU._codec), void 0 !== pU.primingPacket) {
+          if (!(pU.primingPacket instanceof DU.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === pU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+        }
+        const aU = {
+          ...pU
+        };
+        return aU.group ??= this.defaultTrackGroup, this._addTrack(new MU(this.tracks.length + 1, this, UU, aU))
+      }
+      addAudioTrack(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof dU.e)) throw new TypeError("source must be an AudioSource.");
+        if (CU(pU), void 0 !== pU.decoderConfig && (0, vU.V)({
+            decoderConfig: pU.decoderConfig
+          }, UU._codec), void 0 !== pU.primingPacket) {
+          if (!(pU.primingPacket instanceof DU.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === pU.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+        }
+        const aU = {
+          ...pU
+        };
+        return aU.group ??= this.defaultTrackGroup, this._addTrack(new KU(this.tracks.length + 1, this, UU, aU))
+      }
+      addSubtitleTrack(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(UU instanceof dU.k)) throw new TypeError("source must be a SubtitleSource.");
+        CU(pU);
+        const aU = {
+          ...pU
+        };
+        return aU.group ??= this.defaultTrackGroup, this._addTrack(new VU(this.tracks.length + 1, this, UU, aU))
+      }
+      setMetadataTags(UU) {
+        if ((0, cU.l)(UU), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = UU
+      }
+      _addTrack(UU) {
+        if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
+        if (UU.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const pU = this.format.getSupportedTrackCounts(),
+          aU = this.tracks.reduce(((pU, aU) => pU + (aU.type === UU.type ? 1 : 0)), 0),
+          EU = pU[UU.type].max;
+        if (aU === EU) throw new Error(0 === EU ? `${this.format._name} does not support ${UU.type} tracks.` : `${this.format._name} does not support more than ${EU} ${UU.type} track` + (1 === EU ? "" : "s") + ".");
+        const cU = pU.total.max;
+        if (this.tracks.length === cU) throw new Error(`${this.format._name} does not support more than ${cU} tracks` + (1 === cU ? "" : "s") + " in total.");
+        if (UU.isVideoTrack()) {
+          const pU = this.format.getSupportedVideoCodecs();
+          if (0 === pU.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!pU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${pU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        } else if (UU.isAudioTrack()) {
+          const pU = this.format.getSupportedAudioCodecs();
+          if (0 === pU.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!pU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${pU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        } else if (UU.isSubtitleTrack()) {
+          const pU = this.format.getSupportedSubtitleCodecs();
+          if (0 === pU.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(UU.source._codec));
+          if (!pU.includes(UU.source._codec)) throw new Error(`Codec '${UU.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${pU.map((UU=>`'${UU}'`)).join(", ")}.` + this.format._codecUnsupportedHint(UU.source._codec))
+        }
+        return this.tracks.push(UU), UU.source._connectedTrack = UU, UU
+      }
+      hasEnoughTracks() {
+        const UU = this.format.getSupportedTrackCounts();
+        for (const aU of AU) {
+          if (this.tracks.reduce(((UU, pU) => UU + (pU.type === aU ? 1 : 0)), 0) < UU[aU].min) return !1
+        }
+        const pU = UU.total.min;
+        return !(this.tracks.length < pU)
+      }
+      async start() {
+        const UU = this.format.getSupportedTrackCounts();
+        for (const aU of AU) {
+          const pU = this.tracks.reduce(((UU, pU) => UU + (pU.type === aU ? 1 : 0)), 0),
+            EU = UU[aU].min;
+          if (pU < EU) throw new Error(EU === UU[aU].max ? `${this.format._name} requires exactly ${EU} ${aU} track${1===EU?"":"s"}.` : `${this.format._name} requires at least ${EU} ${aU} track${1===EU?"":"s"}.`)
+        }
+        const pU = UU.total.min;
+        if (this.tracks.length < pU) throw new Error(pU === UU.total.max ? `${this.format._name} requires exactly ${pU} track` + (1 === pU ? "" : "s") + "." : `${this.format._name} requires at least ${pU} track` + (1 === pU ? "" : "s") + ".");
+        if ("canceled" === this.state) throw new Error("Output has been canceled.");
+        return this._startPromise ? (hU.e._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+          this.state = "started";
+          const UU = this._mutex.acquire();
+          try {
+            await this._muxer.start();
+            const UU = this.tracks.map((UU => UU.source._start()));
+            await Promise.all(UU)
+          } finally {
+            (await UU)()
+          }
+        })()
+      }
+      getMimeType() {
+        return this._muxer.getMimeType()
+      }
+      async cancel() {
+        return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
+          this.state = "canceled";
+          const UU = await this._mutex.acquire();
+          try {
+            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(UU), await Promise.all([...this._unfinalizedTargets].map((UU => UU._close()))), this._unfinalizedTargets.clear()
+          } finally {
+            UU()
+          }
+        })() : void("finalized" === this.state && hU.e._warn("Output has already been finalized."))
+      }
+      async finalize() {
+        if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
+        if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
+        return this._finalizePromise ? (hU.e._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+          this.state = "finalizing";
+          const UU = await this._mutex.acquire();
+          try {
+            const UU = this.tracks.map((UU => UU.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(UU), await this._muxer.finalize(), this._rootWriterPromise) {
+              const UU = await this._rootWriterPromise;
+              UU.finalized || (await UU.flush(), await UU.finalize())
+            }
+            this._onFinalize && await this._onFinalize(), this.state = "finalized"
+          } catch (pU) {
+            throw this.state = "canceled", pU
+          } finally {
+            await Promise.all([...this._unfinalizedTargets].map((UU => UU._close().catch((() => {}))))), this._unfinalizedTargets.clear(), UU()
+          }
+        })()
+      }
+    }
+  },
+  43946: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      d: () => cU
+    });
+    var EU = aU(43871);
+    const cU = new Uint8Array(0);
+    class XU {
+      constructor(UU, pU, aU, EU) {
+        let XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          dU = arguments.length > 5 ? arguments[5] : void 0,
+          HU = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = UU, this.type = pU, this.timestamp = aU, this.duration = EU, this.sequenceNumber = XU, UU === cU && void 0 === dU) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === dU && (dU = UU.byteLength), !(UU instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== pU && "delta" !== pU) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(aU)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(EU) || EU < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(XU)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(dU) || dU < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== HU && ("object" !== typeof HU || !HU)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== HU?.alpha && !(HU.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== HU?.alphaByteLength && (!Number.isInteger(HU.alphaByteLength) || HU.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = dU, this.sideData = HU ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+      }
+      get isMetadataOnly() {
+        return this.data === cU
+      }
+      get microsecondTimestamp() {
+        return Math.trunc(EU.v * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(EU.v * this.duration)
+      }
+      toEncodedVideoChunk() {
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
+        if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
+        return new EncodedVideoChunk({
+          data: this.data,
+          type: this.type,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      alphaToEncodedVideoChunk() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
+        if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
+        return new EncodedVideoChunk({
+          data: this.sideData.alpha,
+          type: UU,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      toEncodedAudioChunk() {
+        if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to an audio chunk.");
+        if ("undefined" === typeof EncodedAudioChunk) throw new Error("EncodedAudioChunk is not available in this environment.");
+        return new EncodedAudioChunk({
+          data: this.data,
+          type: this.type,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration
+        })
+      }
+      static fromEncodedChunk(UU, pU) {
+        if (!(UU instanceof EncodedVideoChunk || UU instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const aU = new Uint8Array(UU.byteLength);
+        return UU.copyTo(aU), new XU(aU, UU.type, UU.timestamp / 1e6, (UU.duration ?? 0) / 1e6, void 0, void 0, pU)
+      }
+      clone(UU) {
+        if (void 0 !== UU && ("object" !== typeof UU || null === UU)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== UU?.data && !(UU.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== UU?.type && "key" !== UU.type && "delta" !== UU.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== UU?.timestamp && !Number.isFinite(UU.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== UU?.duration && !Number.isFinite(UU.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== UU?.sequenceNumber && !Number.isFinite(UU.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== UU?.sideData && ("object" !== typeof UU.sideData || null === UU.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new XU(UU?.data ?? this.data, UU?.type ?? this.type, UU?.timestamp ?? this.timestamp, UU?.duration ?? this.duration, UU?.sequenceNumber ?? this.sequenceNumber, this.byteLength, UU?.sideData ?? this.sideData)
+      }
+    }
+  },
+  43960: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => zU,
+      e: () => nU,
+      f: () => iU,
+      j: () => GU,
+      k: () => fU
+    });
+    var EU = aU(43871),
+      cU = aU(43914),
+      XU = function(UU, pU, aU) {
+        if (null !== pU && void 0 !== pU) {
+          if ("object" !== typeof pU && "function" !== typeof pU) throw new TypeError("Object expected.");
+          var EU, cU;
+          if (aU) {
+            if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
+            EU = pU[Symbol.asyncDispose]
+          }
+          if (void 0 === EU) {
+            if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
+            EU = pU[Symbol.dispose], aU && (cU = EU)
+          }
+          if ("function" !== typeof EU) throw new TypeError("Object not disposable.");
+          cU && (EU = function() {
+            try {
+              cU.call(this)
+            } catch (UU) {
+              return Promise.reject(UU)
+            }
+          }), UU.stack.push({
+            value: pU,
+            dispose: EU,
+            async: aU
+          })
+        } else aU && UU.stack.push({
+          async: !0
+        });
+        return pU
+      },
+      dU = function(UU) {
+        return function(pU) {
+          function aU(aU) {
+            pU.error = pU.hasError ? new UU(aU, pU.error, "An error was suppressed during disposal.") : aU, pU.hasError = !0
+          }
+          var EU, cU = 0;
+          return function UU() {
+            for (; EU = pU.stack.pop();) try {
+              if (!EU.async && 1 === cU) return cU = 0, pU.stack.push(EU), Promise.resolve().then(UU);
+              if (EU.dispose) {
+                var XU = EU.dispose.call(EU.value);
+                if (EU.async) return cU |= 2, Promise.resolve(XU).then(UU, (function(pU) {
+                  return aU(pU), UU()
+                }))
+              } else cU |= 1
+            } catch (dU) {
+              aU(dU)
+            }
+            if (1 === cU) return pU.hasError ? Promise.reject(pU.error) : Promise.resolve();
+            if (pU.hasError) throw pU.error
+          }()
+        }
+      }("function" === typeof SuppressedError ? SuppressedError : function(UU, pU, aU) {
+        var EU = new Error(aU);
+        return EU.name = "SuppressedError", EU.error = UU, EU.suppressed = pU, EU
+      });
+    (0, EU.oc)();
+    let HU = -1 / 0,
+      sU = -1 / 0,
+      hU = null;
+    "undefined" !== typeof FinalizationRegistry && (hU = new FinalizationRegistry((UU => {
+      const pU = performance.now();
+      "video" === UU.type ? (pU - HU >= 1e3 && (cU.e._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), HU = pU), "undefined" !== typeof VideoFrame && UU.data instanceof VideoFrame && UU.data.close()) : (pU - sU >= 1e3 && (cU.e._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), sU = pU), "undefined" !== typeof AudioData && UU.data instanceof AudioData && UU.data.close())
+    })));
+    class DU {
+      constructor() {
+        this._referenceCount = 0, this._lastAllocationBuffer = null
+      }
+    }
+    const vU = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      AU = new Set(vU);
+    class nU {
+      get codedWidth() {
+        return this.visibleRect.width
+      }
+      get codedHeight() {
+        return this.visibleRect.height
+      }
+      get displayWidth() {
+        return this.rotation % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight
+      }
+      get displayHeight() {
+        return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
+      }
+      get microsecondTimestamp() {
+        return Math.trunc(EU.v * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(EU.v * this.duration)
+      }
+      get hasAlpha() {
+        return this.format && this.format.includes("A")
+      }
+      constructor(UU, pU) {
+        if (this._closed = !1, UU instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && UU instanceof SharedArrayBuffer || ArrayBuffer.isView(UU)) {
+          if (!pU || "object" !== typeof pU) throw new TypeError("init must be an object.");
+          if (void 0 === pU.format || !AU.has(pU.format)) throw new TypeError("init.format must be one of: " + vU.join(", "));
+          if (!Number.isInteger(pU.codedWidth) || pU.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(pU.codedHeight) || pU.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== pU.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== pU.flip && "boolean" !== typeof pU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(pU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== pU.duration && (!Number.isFinite(pU.duration) || pU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== pU.layout) {
+            if (!Array.isArray(pU.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const UU of pU.layout) {
+              if (!UU || "object" !== typeof UU || Array.isArray(UU)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(UU.offset) || UU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(UU.stride) || UU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+            }
+          }
+          if (void 0 !== pU.visibleRect && (0, EU.dd)(pU.visibleRect, "init.visibleRect"), void 0 !== pU.displayWidth && (!Number.isInteger(pU.displayWidth) || pU.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== pU.displayHeight && (!Number.isInteger(pU.displayHeight) || pU.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== pU.displayWidth !== (void 0 !== pU.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = pU.format, this.rotation = pU.rotation ?? 0, this.flip = pU.flip ?? !1, this.timestamp = pU.timestamp, this.duration = pU.duration ?? 0;
+          const aU = pU.layout ?? qU(pU.format, pU.codedWidth, pU.codedHeight);
+          let cU = pU.colorSpace ?? null;
+          null === cU && (cU = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+            primaries: "bt709",
+            transfer: "iec61966-2-1",
+            matrix: "rgb",
+            fullRange: !0
+          } : {
+            primaries: "bt709",
+            transfer: "bt709",
+            matrix: "bt709",
+            fullRange: !1
+          }), this.visibleRect = {
+            left: pU.visibleRect?.left ?? 0,
+            top: pU.visibleRect?.top ?? 0,
+            width: pU.visibleRect?.width ?? pU.codedWidth,
+            height: pU.visibleRect?.height ?? pU.codedHeight
+          }, void 0 !== pU.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? pU.displayWidth : pU.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? pU.displayHeight : pU.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = pU._doNotCopy ? (0, EU._c)(UU) : (0, EU._c)(UU).slice(), this._layout = aU, this.colorSpace = new CU(cU)
+        } else if ("undefined" !== typeof VideoFrame && UU instanceof VideoFrame) {
+          if (void 0 !== pU?.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== pU?.flip && "boolean" !== typeof pU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== pU?.timestamp && !Number.isFinite(pU?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== pU?.duration && (!Number.isFinite(pU.duration) || pU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== pU?.visibleRect && (0, EU.dd)(pU.visibleRect, "init.visibleRect"), this._data = UU, this._layout = null, this.format = UU.format, this.visibleRect = {
+            left: UU.visibleRect?.x ?? 0,
+            top: UU.visibleRect?.y ?? 0,
+            width: UU.visibleRect?.width ?? UU.codedWidth,
+            height: UU.visibleRect?.height ?? UU.codedHeight
+          }, this.rotation = pU?.rotation ?? 0, this.flip = pU?.flip ?? !1, this.squarePixelWidth = UU.displayWidth, this.squarePixelHeight = UU.displayHeight, this.timestamp = pU?.timestamp ?? UU.timestamp / 1e6, this.duration = pU?.duration ?? (UU.duration ?? 0) / 1e6, this.colorSpace = new CU(UU.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && UU instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && UU instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && UU instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && UU instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && UU instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && UU instanceof OffscreenCanvas) {
+          if (!pU || "object" !== typeof pU) throw new TypeError("init must be an object.");
+          if (void 0 !== pU.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== pU.flip && "boolean" !== typeof pU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(pU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== pU.duration && (!Number.isFinite(pU.duration) || pU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== pU.visibleRect && (0, EU.dd)(pU.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new nU(new VideoFrame(UU, {
+            timestamp: Math.trunc(pU.timestamp * EU.v),
+            duration: Math.trunc((pU.duration ?? 0) * EU.v) || void 0,
+            visibleRect: pU.visibleRect && {
+              x: pU.visibleRect.left,
+              y: pU.visibleRect.top,
+              width: pU.visibleRect.width,
+              height: pU.visibleRect.height
+            }
+          }), pU);
+          let aU = 0,
+            cU = 0;
+          if ("naturalWidth" in UU ? (aU = UU.naturalWidth, cU = UU.naturalHeight) : "videoWidth" in UU ? (aU = UU.videoWidth, cU = UU.videoHeight) : "width" in UU && (aU = Number(UU.width), cU = Number(UU.height)), !aU || !cU) throw new TypeError("Could not determine dimensions.");
+          const XU = pU.visibleRect ?? {
+              left: 0,
+              top: 0,
+              width: aU,
+              height: cU
+            },
+            dU = new OffscreenCanvas(XU.width, XU.height),
+            HU = dU.getContext("2d", {
+              alpha: (0, EU.Ab)(),
+              willReadFrequently: !0
+            });
+          if (!HU) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          HU.drawImage(UU, -XU.left, -XU.top), this._data = dU, this._layout = null, this.format = "RGBX", this.visibleRect = {
+            left: 0,
+            top: 0,
+            width: XU.width,
+            height: XU.height
+          }, this.squarePixelWidth = XU.width, this.squarePixelHeight = XU.height, this.rotation = pU.rotation ?? 0, this.flip = pU.flip ?? !1, this.timestamp = pU.timestamp, this.duration = pU.duration ?? 0, this.colorSpace = new CU({
+            matrix: "rgb",
+            primaries: "bt709",
+            transfer: "iec61966-2-1",
+            fullRange: !0
+          })
+        } else {
+          if (!(UU instanceof DU)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!pU || "object" !== typeof pU) throw new TypeError("init must be an object.");
+          if (void 0 !== pU.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== pU.flip && "boolean" !== typeof pU.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(pU.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== pU.duration && (!Number.isFinite(pU.duration) || pU.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), null !== this.format && !vU.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (this.visibleRect = {
+              left: 0,
+              top: 0,
+              width: UU.getCodedWidth(),
+              height: UU.getCodedHeight()
+            }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
+          if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
+          if (this.squarePixelWidth = UU.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = UU.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = pU.rotation ?? 0, this.flip = pU.flip ?? !1, this.timestamp = pU.timestamp, this.duration = pU.duration ?? 0, this.colorSpace = UU.getColorSpace()
+        }
+        this.encodeOptions = pU?.encodeOptions ?? {}, this.pixelAspectRatio = (0, EU.Oc)({
+          num: this.squarePixelWidth * this.codedHeight,
+          den: this.squarePixelHeight * this.codedWidth
+        }), hU?.register(this, {
+          type: "video",
+          data: this._data
+        }, this)
+      }
+      clone() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        return (0, EU.L)(null !== this._data), this._data instanceof DU ? new nU(this._data, {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: this.rotation,
+          flip: this.flip,
+          encodeOptions: this.encodeOptions
+        }) : rU(this._data) ? new nU(this._data.clone(), {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: this.rotation,
+          flip: this.flip,
+          encodeOptions: this.encodeOptions
+        }) : this._data instanceof Uint8Array ? ((0, EU.L)(this._layout), new nU(this._data, {
+          format: this.format,
+          layout: this._layout,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          timestamp: this.timestamp,
+          duration: this.duration,
+          colorSpace: this.colorSpace,
+          rotation: this.rotation,
+          flip: this.flip,
+          visibleRect: this.visibleRect,
+          displayWidth: this.displayWidth,
+          displayHeight: this.displayHeight,
+          encodeOptions: this.encodeOptions,
+          _doNotCopy: !0
+        })) : new nU(this._data, {
+          format: this.format,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          timestamp: this.timestamp,
+          duration: this.duration,
+          colorSpace: this.colorSpace,
+          rotation: this.rotation,
+          flip: this.flip,
+          visibleRect: this.visibleRect,
+          displayWidth: this.displayWidth,
+          displayHeight: this.displayHeight,
+          encodeOptions: this.encodeOptions
+        })
+      }
+      close() {
+        this._closed || (hU?.unregister(this), this._data instanceof DU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : rU(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+      }
+      allocationSize() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (WU(UU), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (UU.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (rU(this._data)) return this._data.allocationSize(UU);
+        return RU(this, UU).allocationSize
+      }
+      async copyTo(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, EU.ub)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (WU(pU), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (pU.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, EU.L)(null !== this._data), rU(this._data)) return this._data.copyTo(UU, pU);
+        if (pU.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(pU.format)) {
+          if (!(this._data instanceof DU)) {
+            if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
+            const aU = this.toVideoFrame(),
+              EU = await aU.copyTo(UU, pU);
+            return aU.close(), EU
+          } {
+            const aU = {
+              stack: [],
+              error: void 0,
+              hasError: !1
+            };
+            try {
+              const EU = XU(aU, await this._data.toRgbSample({
+                timestamp: this.timestamp,
+                duration: this.duration,
+                rotation: this.rotation,
+                flip: this.flip
+              }, pU.colorSpace ?? "srgb"), !1);
+              if (!(EU instanceof nU)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(EU.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${EU.format}' instead.`);
+              return await EU.copyTo(UU, pU)
+            } catch (AU) {
+              aU.error = AU, aU.hasError = !0
+            } finally {
+              dU(aU)
+            }
+          }
+        }
+        const aU = RU(this, pU);
+        (0, EU.L)(this.format);
+        const cU = (0, EU._c)(UU);
+        if (cU.byteLength < aU.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${aU.allocationSize}, Available: ${cU.byteLength}`);
+        const HU = lU(this.format);
+        let sU;
+        if (this._data instanceof DU) {
+          let UU = this._data.getDataPlanes();
+          if ((0, EU.Qb)(UU) && (UU = await UU), !Array.isArray(UU) || UU.some((UU => !(UU.data instanceof Uint8Array) || !Number.isInteger(UU.stride) || UU.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          sU = UU
+        } else if (this._data instanceof Uint8Array)(0, EU.L)(this._layout), (0, EU.L)(this._layout.length === HU.length), sU = this._layout.map(((UU, pU) => {
+          const aU = Math.ceil(this.codedHeight / HU[pU].heightDivisor);
+          return {
+            data: this._data.subarray(UU.offset, UU.offset + UU.stride * aU),
+            stride: UU.stride
+          }
+        }));
+        else {
+          const UU = this._data.getContext("2d");
+          (0, EU.L)(UU);
+          const pU = UU.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          sU = [{
+            data: (0, EU._c)(pU.data),
+            stride: 4 * this.codedWidth
+          }]
+        }
+        const hU = [],
+          vU = HU.length;
+        for (let EU = 0; EU < vU; EU++) {
+          const UU = aU.computedLayouts[EU],
+            pU = sU[EU].stride,
+            XU = sU[EU].data;
+          let dU = UU.sourceTop * pU;
+          dU += UU.sourceLeftBytes;
+          let HU = UU.destinationOffset;
+          const DU = UU.sourceWidthBytes,
+            vU = {
+              offset: HU,
+              stride: UU.destinationStride
+            };
+          for (let aU = 0; aU < UU.sourceHeight; aU++) {
+            if (dU + DU > XU.byteLength) throw new Error("Source buffer OOB read.");
+            if (HU + DU > cU.byteLength) throw new Error("Destination buffer OOB write.");
+            const aU = XU.subarray(dU, dU + DU);
+            cU.set(aU, HU), dU += pU, HU += UU.destinationStride
+          }
+          hU.push(vU)
+        }
+        if (void 0 !== pU.format) {
+          const UU = this.format.startsWith("RGB") !== pU.format.startsWith("RGB"),
+            EU = this.format.includes("X") && pU.format.includes("A");
+          if (UU || EU)
+            for (let pU = 0; pU < aU.allocationSize; pU += 4) {
+              if (UU) {
+                const UU = cU[pU],
+                  aU = cU[pU + 2];
+                cU[pU] = aU, cU[pU + 2] = UU
+              }
+              EU && (cU[pU + 3] = 255)
+            }
+        }
+        return hU
+      }
+      toVideoFrame() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        if ((0, EU.L)(null !== this._data), this._data instanceof DU) {
+          if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
+          const UU = this._data.getDataPlanes();
+          if ((0, EU.Qb)(UU)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const pU = UU.reduce(((UU, pU) => UU + pU.data.byteLength), 0),
+            aU = new Uint8Array(pU);
+          let cU = 0;
+          const XU = [];
+          for (const EU of UU) aU.set(EU.data, cU), XU.push(cU), cU += EU.data.byteLength;
+          return new VideoFrame(aU, {
+            format: this.format,
+            layout: UU.map(((UU, pU) => ({
+              offset: XU[pU],
+              stride: UU.stride
+            }))),
+            codedWidth: this.codedWidth,
+            codedHeight: this.codedHeight,
+            timestamp: this.microsecondTimestamp,
+            duration: this.microsecondDuration,
+            colorSpace: this.colorSpace,
+            visibleRect: this.visibleRect,
+            displayWidth: this.squarePixelWidth,
+            displayHeight: this.squarePixelHeight
+          })
+        }
+        return rU(this._data) ? new VideoFrame(this._data, {
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0
+        }) : this._data instanceof Uint8Array ? ((0, EU.L)(this._layout), new VideoFrame(this._data, {
+          format: this.format,
+          codedWidth: this.codedWidth,
+          codedHeight: this.codedHeight,
+          layout: this._layout,
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0,
+          colorSpace: this.colorSpace,
+          visibleRect: this.visibleRect,
+          displayWidth: this.squarePixelWidth,
+          displayHeight: this.squarePixelHeight
+        })) : new VideoFrame(this._data, {
+          timestamp: this.microsecondTimestamp,
+          duration: this.microsecondDuration || void 0
+        })
+      }
+      draw(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
+        let hU = 0,
+          DU = 0,
+          vU = this.displayWidth,
+          AU = this.displayHeight,
+          nU = 0,
+          MU = 0,
+          KU = this.displayWidth,
+          VU = this.displayHeight;
+        if (void 0 !== XU ? (hU = pU, DU = aU, vU = EU, AU = cU, nU = XU, MU = dU, void 0 !== HU ? (KU = HU, VU = sU) : (KU = vU, VU = AU)) : (nU = pU, MU = aU, void 0 !== EU && (KU = EU, VU = cU)), !("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(hU)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(DU)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(vU) || vU < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(AU) || AU < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(nU)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(MU)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(KU) || KU < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(VU) || VU < 0) throw new TypeError("dHeight must be a non-negative number.");
+        if (this._closed) throw new Error("VideoSample is closed.");
+        ({
+          sx: hU,
+          sy: DU,
+          sWidth: vU,
+          sHeight: AU
+        } = this._unmapSourceRegion(hU, DU, vU, AU, this.rotation, this.flip));
+        const bU = this.toCanvasImageSource();
+        UU.save();
+        const CU = nU + KU / 2,
+          rU = MU + VU / 2;
+        UU.translate(CU, rU), this.flip && UU.scale(-1, 1), UU.rotate(this.rotation * Math.PI / 180);
+        const TU = this.rotation % 180 === 0 ? 1 : KU / VU;
+        UU.scale(1 / TU, TU), UU.drawImage(bU, hU, DU, vU, AU, -KU / 2, -VU / 2, KU, VU), UU.restore()
+      }
+      drawWithFit(UU, pU) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && UU instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && UU instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!pU || "object" !== typeof pU) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(pU.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== pU.rotation && ![0, 90, 180, 270].includes(pU.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== pU.flip && "boolean" !== typeof pU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== pU.crop && fU(pU.crop, "options.");
+        const aU = UU.canvas.width,
+          EU = UU.canvas.height,
+          cU = pU.rotation ?? this.rotation,
+          XU = pU.flip ?? this.flip,
+          [dU, HU] = cU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let sU, hU, DU, vU, AU = pU.crop;
+        AU && (AU = TU(AU, dU, HU));
+        const {
+          sx: nU,
+          sy: MU,
+          sWidth: KU,
+          sHeight: VU
+        } = this._unmapSourceRegion(pU.crop?.left ?? 0, pU.crop?.top ?? 0, pU.crop?.width ?? dU, pU.crop?.height ?? HU, cU, XU);
+        if ("fill" === pU.fit) sU = 0, hU = 0, DU = aU, vU = EU;
+        else {
+          const [UU, cU] = pU.crop ? [pU.crop.width, pU.crop.height] : [dU, HU], XU = "contain" === pU.fit ? Math.min(aU / UU, EU / cU) : Math.max(aU / UU, EU / cU);
+          DU = UU * XU, vU = cU * XU, sU = (aU - DU) / 2, hU = (EU - vU) / 2
+        }
+        UU.save();
+        const bU = cU % 180 === 0 ? 1 : DU / vU;
+        UU.translate(aU / 2, EU / 2), XU && UU.scale(-1, 1), UU.rotate(cU * Math.PI / 180), UU.scale(1 / bU, bU), UU.translate(-aU / 2, -EU / 2), UU.drawImage(this.toCanvasImageSource(), nU, MU, KU, VU, sU, hU, DU, vU), UU.restore()
+      }
+      _unmapSourceRegion(UU, pU, aU, EU, cU, XU) {
+        if (XU) {
+          UU = (cU % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - UU - aU
+        }
+        return 90 === cU ? [UU, pU, aU, EU] = [pU, this.squarePixelHeight - UU - aU, EU, aU] : 180 === cU ? [UU, pU] = [this.squarePixelWidth - UU - aU, this.squarePixelHeight - pU - EU] : 270 === cU && ([UU, pU, aU, EU] = [this.squarePixelWidth - pU - EU, UU, EU, aU]), {
+          sx: UU,
+          sy: pU,
+          sWidth: aU,
+          sHeight: EU
+        }
+      }
+      _drawWithFitAndMipmapping(UU, pU, aU) {
+        const EU = UU.width,
+          cU = UU.height,
+          [XU, dU] = aU.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          HU = aU.crop ? aU.crop.width : XU,
+          sU = aU.crop ? aU.crop.height : dU;
+        let hU = 0;
+        2 * EU < HU && 2 * cU < sU && (hU = Math.floor(Math.log2(Math.min(HU / EU, sU / cU))));
+        const DU = EU * 2 ** hU,
+          vU = cU * 2 ** hU,
+          {
+            canvas: AU,
+            context: nU,
+            isNew: MU
+          } = hU > 0 ? bU(DU, vU) : {
+            canvas: UU,
+            context: pU,
+            isNew: aU.targetIsFresh
+          };
+        nU.imageSmoothingQuality = "high", aU.fillBlack ? (nU.fillStyle = "black", nU.fillRect(0, 0, DU, vU)) : MU || nU.clearRect(0, 0, DU, vU), this.drawWithFit(nU, {
+          fit: aU.fit,
+          rotation: aU.rotation,
+          flip: aU.flip,
+          crop: aU.crop
+        }), nU.globalCompositeOperation = "copy";
+        for (let KU = hU; KU > 1; KU--) {
+          const UU = EU * 2 ** KU,
+            pU = cU * 2 ** KU;
+          nU.drawImage(AU, 0, 0, UU, pU, 0, 0, UU / 2, pU / 2)
+        }
+        nU.globalCompositeOperation = "source-over", hU > 0 && (pU.imageSmoothingQuality = "high", pU.globalCompositeOperation = "copy", pU.drawImage(AU, 0, 0, 2 * EU, 2 * cU, 0, 0, EU, cU), pU.globalCompositeOperation = "source-over")
+      }
+      toCanvasImageSource() {
+        if (this._closed) throw new Error("VideoSample is closed.");
+        if ((0, EU.L)(null !== this._data), this._data instanceof DU || this._data instanceof Uint8Array) {
+          const UU = this.toVideoFrame();
+          return queueMicrotask((() => UU.close())), UU
+        }
+        return this._data
+      }
+      async transform(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.width && (!Number.isInteger(UU.width) || UU.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== UU.height && (!Number.isInteger(UU.height) || UU.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== UU.roundDimensionsTo && (!Number.isInteger(UU.roundDimensionsTo) || UU.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== UU.fit && !["fill", "contain", "cover"].includes(UU.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== UU.width && void 0 !== UU.height && void 0 === UU.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== UU.rotate && ![0, 90, 180, 270].includes(UU.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== UU.flip && "boolean" !== typeof UU.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== UU.crop && fU(UU.crop, "options."), void 0 !== UU.alpha && !["keep", "discard"].includes(UU.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+        const {
+          rotation: pU,
+          flip: aU
+        } = (0, EU.gb)(this.rotation, this.flip, UU.rotate ?? 0, UU.flip ?? !1), [cU, XU] = pU % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let dU = UU.crop;
+        dU && (dU = TU(dU, cU, XU));
+        const HU = dU ? dU.width : cU,
+          sU = dU ? dU.height : XU,
+          hU = HU / sU;
+        let DU, vU;
+        void 0 !== UU.width && void 0 === UU.height ? (DU = UU.width, vU = DU / hU) : void 0 === UU.width && void 0 !== UU.height ? (vU = UU.height, DU = vU * hU) : void 0 !== UU.width && void 0 !== UU.height ? (DU = UU.width, vU = UU.height) : (DU = HU, vU = sU), DU = (0, EU.Bc)(DU, UU.roundDimensionsTo ?? 1), vU = (0, EU.Bc)(vU, UU.roundDimensionsTo ?? 1);
+        const AU = {
+          width: DU,
+          height: vU,
+          fit: UU.fit ?? "fill",
+          rotation: pU,
+          flip: aU,
+          crop: dU ?? {
+            left: 0,
+            top: 0,
+            width: cU,
+            height: XU
+          },
+          alpha: UU.alpha ?? "keep"
+        };
+        for (const nU of MU) {
+          let UU = nU(this, AU);
+          if ((0, EU.Qb)(UU) && (UU = await UU), null !== UU) return UU
+        }
+        const {
+          canvas: KU,
+          context: VU,
+          isNew: CU
+        } = bU(AU.width, AU.height);
+        return this._drawWithFitAndMipmapping(KU, VU, {
+          fit: AU.fit,
+          rotation: AU.rotation,
+          flip: AU.flip,
+          crop: AU.crop,
+          targetIsFresh: CU,
+          fillBlack: "discard" === AU.alpha
+        }), new nU(KU, {
+          timestamp: this.timestamp,
+          duration: this.duration,
+          rotation: 0,
+          flip: !1
+        })
+      }
+      setRotation(UU) {
+        if (![0, 90, 180, 270].includes(UU)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = UU
+      }
+      setFlip(UU) {
+        if ("boolean" !== typeof UU) throw new TypeError("newFlip must be a boolean.");
+        this.flip = UU
+      }
+      setTimestamp(UU) {
+        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = UU
+      }
+      setDuration(UU) {
+        if (!Number.isFinite(UU) || UU < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = UU
+      }
+      setEncodeOptions(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = UU
+      } [Symbol.dispose]() {
+        this.close()
+      }
+    }
+    const MU = [],
+      KU = [];
+    let VU = 0;
+    const bU = (UU, pU) => {
+      for (const EU of KU)
+        if (EU.canvas.width === UU && EU.canvas.height === pU) return EU.age = VU++, {
+          canvas: EU.canvas,
+          context: EU.context,
+          isNew: !1
+        };
+      let aU;
+      if ("undefined" !== typeof OffscreenCanvas) aU = new OffscreenCanvas(UU, pU);
+      else {
+        if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
+        aU = document.createElement("canvas"), aU.width = UU, aU.height = pU
+      }
+      const cU = aU.getContext("2d", {
+        alpha: !0,
+        willReadFrequently: !1
+      });
+      if (!cU) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return KU.length >= 3 && KU.splice((0, EU.F)(KU, (UU => UU.age)), 1), KU.push({
+        canvas: aU,
+        context: cU,
+        age: VU++
+      }), {
+        canvas: aU,
+        context: cU,
+        isNew: !0
+      }
+    };
+    class CU {
+      constructor(UU) {
+        if (void 0 !== UU) {
+          if (!UU || "object" !== typeof UU) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const pU = Object.keys(EU.h);
+          if (null != UU.primaries && !pU.includes(UU.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${pU.join(", ")}.`);
+          const aU = Object.keys(EU.x);
+          if (null != UU.transfer && !aU.includes(UU.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${aU.join(", ")}.`);
+          const cU = Object.keys(EU.q);
+          if (null != UU.matrix && !cU.includes(UU.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${cU.join(", ")}.`);
+          if (null != UU.fullRange && "boolean" !== typeof UU.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+        }
+        this.primaries = UU?.primaries ?? null, this.transfer = UU?.transfer ?? null, this.matrix = UU?.matrix ?? null, this.fullRange = UU?.fullRange ?? null
+      }
+      toJSON() {
+        return {
+          primaries: this.primaries,
+          transfer: this.transfer,
+          matrix: this.matrix,
+          fullRange: this.fullRange
+        }
+      }
+    }
+    const rU = UU => "undefined" !== typeof VideoFrame && UU instanceof VideoFrame,
+      TU = (UU, pU, aU) => {
+        const cU = Math.min(UU.left, pU),
+          XU = Math.min(UU.top, aU),
+          dU = Math.min(UU.width, pU - cU),
+          HU = Math.min(UU.height, aU - XU);
+        return (0, EU.L)(dU >= 0), (0, EU.L)(HU >= 0), {
+          left: cU,
+          top: XU,
+          width: dU,
+          height: HU
+        }
+      },
+      fU = (UU, pU) => {
+        if (!UU || "object" !== typeof UU) throw new TypeError(pU + "crop, when provided, must be an object.");
+        if (!Number.isInteger(UU.left) || UU.left < 0) throw new TypeError(pU + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(UU.top) || UU.top < 0) throw new TypeError(pU + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(UU.width) || UU.width < 0) throw new TypeError(pU + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(UU.height) || UU.height < 0) throw new TypeError(pU + "crop.height must be a non-negative integer.")
+      },
+      WU = UU => {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (void 0 !== UU.colorSpace && !["display-p3", "srgb"].includes(UU.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== UU.format && "string" !== typeof UU.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== UU.layout) {
+          if (!Array.isArray(UU.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const pU of UU.layout) {
+            if (!pU || "object" !== typeof pU) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(pU.offset) || pU.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(pU.stride) || pU.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+          }
+        }
+        if (void 0 !== UU.rect) {
+          if (!UU.rect || "object" !== typeof UU.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== UU.rect.x && (!Number.isInteger(UU.rect.x) || UU.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.y && (!Number.isInteger(UU.rect.y) || UU.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.width && (!Number.isInteger(UU.rect.width) || UU.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== UU.rect.height && (!Number.isInteger(UU.rect.height) || UU.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        }
+      },
+      qU = (UU, pU, aU) => {
+        const EU = lU(UU),
+          cU = [];
+        let XU = 0;
+        for (const dU of EU) {
+          const UU = Math.ceil(pU / dU.widthDivisor),
+            EU = Math.ceil(aU / dU.heightDivisor),
+            HU = UU * dU.sampleBytes,
+            sU = HU * EU;
+          cU.push({
+            offset: XU,
+            stride: HU
+          }), XU += sU
+        }
+        return cU
+      },
+      lU = UU => {
+        const pU = (UU, pU, aU, EU, cU) => {
+          const XU = [{
+            sampleBytes: UU,
+            widthDivisor: 1,
+            heightDivisor: 1
+          }, {
+            sampleBytes: pU,
+            widthDivisor: aU,
+            heightDivisor: EU
+          }, {
+            sampleBytes: pU,
+            widthDivisor: aU,
+            heightDivisor: EU
+          }];
+          return cU && XU.push({
+            sampleBytes: UU,
+            widthDivisor: 1,
+            heightDivisor: 1
+          }), XU
+        };
+        switch (UU) {
+          case "I420":
+            return pU(1, 1, 2, 2, !1);
+          case "I420P10":
+          case "I420P12":
+            return pU(2, 2, 2, 2, !1);
+          case "I420A":
+            return pU(1, 1, 2, 2, !0);
+          case "I420AP10":
+          case "I420AP12":
+            return pU(2, 2, 2, 2, !0);
+          case "I422":
+            return pU(1, 1, 2, 1, !1);
+          case "I422P10":
+          case "I422P12":
+            return pU(2, 2, 2, 1, !1);
+          case "I422A":
+            return pU(1, 1, 2, 1, !0);
+          case "I422AP10":
+          case "I422AP12":
+            return pU(2, 2, 2, 1, !0);
+          case "I444":
+            return pU(1, 1, 1, 1, !1);
+          case "I444P10":
+          case "I444P12":
+            return pU(2, 2, 1, 1, !1);
+          case "I444A":
+            return pU(1, 1, 1, 1, !0);
+          case "I444AP10":
+          case "I444AP12":
+            return pU(2, 2, 1, 1, !0);
+          case "NV12":
+            return [{
+              sampleBytes: 1,
+              widthDivisor: 1,
+              heightDivisor: 1
+            }, {
+              sampleBytes: 2,
+              widthDivisor: 2,
+              heightDivisor: 2
+            }];
+          case "RGBA":
+          case "RGBX":
+          case "BGRA":
+          case "BGRX":
+            return [{
+              sampleBytes: 4,
+              widthDivisor: 1,
+              heightDivisor: 1
+            }];
+          default:
+            (0, EU.I)(UU), (0, EU.L)(!1)
+        }
+      },
+      RU = (UU, pU) => {
+        const aU = {
+            left: 0,
+            top: 0,
+            width: UU.codedWidth,
+            height: UU.codedHeight
+          },
+          EU = pU.rect,
+          cU = FU(aU, EU, UU.codedWidth, UU.codedHeight, UU.format),
+          XU = pU.layout;
+        let dU;
+        if (pU.format && pU.format !== UU.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(pU.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          dU = pU.format
+        } else dU = UU.format;
+        return IU(cU, dU, XU)
+      },
+      FU = (UU, pU, aU, EU, cU) => {
+        const XU = {
+          ...UU
+        };
+        if (void 0 !== pU) {
+          if (0 === pU.width || 0 === pU.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((pU.x || 0) + (pU.width || 0) > aU) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((pU.y || 0) + (pU.height || 0) > EU) throw new TypeError("visibleRect exceeds codedHeight.");
+          XU.x = pU.x || 0, XU.y = pU.y || 0, XU.width = pU.width || 0, XU.height = pU.height || 0
+        }
+        if (!PU(cU, XU)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return XU
+      },
+      PU = (UU, pU) => {
+        if (null === UU) return !0;
+        const aU = lU(UU);
+        for (let EU = 0; EU < aU.length; EU++) {
+          const UU = aU[EU],
+            cU = UU.widthDivisor,
+            XU = UU.heightDivisor;
+          if ((pU.x || 0) % cU !== 0) return !1;
+          if ((pU.y || 0) % XU !== 0) return !1
+        }
+        return !0
+      },
+      IU = (UU, pU, aU) => {
+        const EU = lU(pU),
+          cU = EU.length;
+        if (void 0 !== aU && aU.length !== cU) throw new TypeError(`Layout must have ${cU} planes.`);
+        let XU = 0;
+        const dU = [],
+          HU = [];
+        for (let sU = 0; sU < cU; sU++) {
+          const pU = EU[sU],
+            cU = pU.sampleBytes,
+            hU = pU.widthDivisor,
+            DU = pU.heightDivisor,
+            vU = {
+              destinationOffset: 0,
+              destinationStride: 0,
+              sourceTop: 0,
+              sourceHeight: 0,
+              sourceLeftBytes: 0,
+              sourceWidthBytes: 0
+            };
+          if (vU.sourceTop = Math.ceil(Math.trunc(UU.y || 0) / DU), vU.sourceHeight = Math.ceil(Math.trunc(UU.height || 0) / DU), vU.sourceLeftBytes = Math.floor(Math.trunc(UU.x || 0) / hU) * cU, vU.sourceWidthBytes = Math.floor(Math.trunc(UU.width || 0) / hU) * cU, void 0 !== aU) {
+            const UU = aU[sU];
+            if (UU.stride < vU.sourceWidthBytes) throw new TypeError(`Stride for plane ${sU} is too small.`);
+            vU.destinationOffset = UU.offset, vU.destinationStride = UU.stride
+          } else vU.destinationOffset = XU, vU.destinationStride = vU.sourceWidthBytes;
+          const AU = vU.destinationStride * vU.sourceHeight + vU.destinationOffset;
+          if (AU > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          HU.push(AU), XU = Math.max(XU, AU);
+          for (let UU = 0; UU < sU; UU++) {
+            const pU = dU[UU];
+            if (!(HU[sU] <= pU.destinationOffset || HU[UU] <= vU.destinationOffset)) throw new TypeError("Planes overlap.")
+          }
+          dU.push(vU)
+        }
+        return {
+          allocationSize: XU,
+          computedLayouts: dU
+        }
+      },
+      ZU = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class xU {
+      constructor() {
+        this._referenceCount = 0
+      }
+    }
+    class zU {
+      get microsecondTimestamp() {
+        return Math.trunc(EU.v * this.timestamp)
+      }
+      get microsecondDuration() {
+        return Math.trunc(EU.v * this.duration)
+      }
+      constructor(UU) {
+        if (this._closed = !1, LU(UU)) {
+          if (null === UU.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = UU, this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = UU.numberOfFrames, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp / 1e6, this.duration = UU.numberOfFrames / UU.sampleRate
+        } else if (UU instanceof xU) {
+          if (this._data = UU, UU._referenceCount++, this.format = UU.getFormat(), !ZU.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = UU.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = UU.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = UU.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = UU.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+          this.duration = this.numberOfFrames / this.sampleRate
+        } else {
+          if (!UU || "object" !== typeof UU) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!ZU.has(UU.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(UU.sampleRate) || UU.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(UU.numberOfChannels) || 0 === UU.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(UU?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const pU = UU.data.byteLength / (BU(UU.format) * UU.numberOfChannels);
+          if (!Number.isInteger(pU)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let aU;
+          if (this.format = UU.format, this.sampleRate = UU.sampleRate, this.numberOfFrames = pU, this.numberOfChannels = UU.numberOfChannels, this.timestamp = UU.timestamp, this.duration = pU / UU.sampleRate, UU.data instanceof ArrayBuffer) aU = new Uint8Array(UU.data);
+          else {
+            if (!ArrayBuffer.isView(UU.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            aU = new Uint8Array(UU.data.buffer, UU.data.byteOffset, UU.data.byteLength)
+          }
+          const EU = this.numberOfFrames * this.numberOfChannels * BU(this.format);
+          if (aU.byteLength < EU) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = aU
+        }
+        hU?.register(this, {
+          type: "audio",
+          data: this._data
+        }, this)
+      }
+      allocationSize(UU) {
+        if (!UU || "object" !== typeof UU) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(UU.planeIndex) || UU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== UU.format && !ZU.has(UU.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== UU.frameOffset && (!Number.isInteger(UU.frameOffset) || UU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== UU.frameCount && (!Number.isInteger(UU.frameCount) || UU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const pU = UU.format ?? this.format,
+          aU = UU.frameOffset ?? 0;
+        if (aU >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const EU = void 0 !== UU.frameCount ? UU.frameCount : this.numberOfFrames - aU;
+        if (EU > this.numberOfFrames - aU) throw new RangeError("frameCount out of range");
+        const cU = BU(pU),
+          XU = uU(pU);
+        if (XU && UU.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!XU && 0 !== UU.planeIndex) throw new RangeError("planeIndex out of range");
+        return (XU ? EU : EU * this.numberOfChannels) * cU
+      }
+      copyTo(UU, pU) {
+        if (!(0, EU.ub)(UU)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!pU || "object" !== typeof pU) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(pU.planeIndex) || pU.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== pU.format && !ZU.has(pU.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== pU.frameOffset && (!Number.isInteger(pU.frameOffset) || pU.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== pU.frameCount && (!Number.isInteger(pU.frameCount) || pU.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const {
+          format: aU,
+          frameCount: cU,
+          frameOffset: XU
+        } = pU;
+        let {
+          planeIndex: dU
+        } = pU, HU = this.format;
+        const sU = aU ?? this.format;
+        if (!sU) throw new Error("Destination format not determined");
+        const hU = this.numberOfFrames,
+          DU = this.numberOfChannels,
+          vU = XU ?? 0;
+        if (vU >= hU) throw new RangeError("frameOffset out of range");
+        const AU = void 0 !== cU ? cU : hU - vU;
+        if (AU > hU - vU) throw new RangeError("frameCount out of range");
+        const nU = BU(sU),
+          MU = uU(sU);
+        if (MU && dU >= DU) throw new RangeError("planeIndex out of range");
+        if (!MU && 0 !== dU) throw new RangeError("planeIndex out of range");
+        const KU = (MU ? AU : AU * DU) * nU;
+        if (UU.byteLength < KU) throw new RangeError("Destination buffer is too small");
+        const VU = (0, EU.Wc)(UU),
+          bU = NU(sU);
+        if (LU(this._data)) {
+          if ((0, EU.Vb)() && DU > 2 && sU !== HU) return void SU(this._data, VU, HU, sU, DU, dU, vU, AU);
+          try {
+            return void this._data.copyTo(UU, {
+              planeIndex: dU,
+              frameOffset: vU,
+              frameCount: AU,
+              format: sU
+            })
+          } catch (qU) {
+            if ("f32-planar" === sU) throw qU;
+            HU = "f32-planar"
+          }
+        }
+        const CU = YU(HU),
+          rU = BU(HU),
+          TU = uU(HU);
+        let fU;
+        if (this._data instanceof xU) {
+          const UU = UU => {
+            const pU = this._data.getDataPlane(UU);
+            if (!(pU instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const aU = hU * rU * (TU ? 1 : DU);
+            if (pU.byteLength !== aU) throw new TypeError(`Data plane ${UU} has invalid size. Expected exactly ${aU} bytes, got ${pU.byteLength} bytes.`);
+            return pU
+          };
+          if (TU)
+            if (MU) fU = UU(dU), dU = 0;
+            else {
+              fU = new Uint8Array(hU * rU * DU);
+              for (let pU = 0; pU < DU; pU++) {
+                const aU = UU(pU);
+                fU.set(aU, pU * hU * rU)
+              }
+            }
+          else fU = UU(0)
+        } else if (this._data instanceof Uint8Array) fU = this._data;
+        else if ((0, EU.L)("f32-planar" === HU), MU) fU = new Uint8Array(this._data.allocationSize({
+          format: "f32-planar",
+          planeIndex: dU
+        })), this._data.copyTo(fU, {
+          format: "f32-planar",
+          planeIndex: dU
+        }), dU = 0;
+        else {
+          fU = new Uint8Array(this._data.allocationSize({
+            format: "f32-planar",
+            planeIndex: 0
+          }) * DU);
+          for (let UU = 0; UU < DU; UU++) this._data.copyTo(fU.subarray(UU * hU * rU, (UU + 1) * hU * rU), {
+            format: "f32-planar",
+            planeIndex: UU
+          })
+        }
+        const WU = (0, EU.Wc)(fU);
+        for (let EU = 0; EU < AU; EU++)
+          if (MU) {
+            let UU;
+            UU = TU ? (dU * hU + (EU + vU)) * rU : ((EU + vU) * DU + dU) * rU;
+            bU(VU, EU * nU, CU(WU, UU))
+          } else
+            for (let UU = 0; UU < DU; UU++) {
+              let pU;
+              pU = TU ? (UU * hU + (EU + vU)) * rU : ((EU + vU) * DU + UU) * rU;
+              bU(VU, (EU * DU + UU) * nU, CU(WU, pU))
+            }
+      }
+      clone() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        if (this._data instanceof xU) {
+          const UU = new zU(this._data);
+          return UU.setTimestamp(this.timestamp), UU
+        }
+        if (LU(this._data)) {
+          const UU = new zU(this._data.clone());
+          return UU.setTimestamp(this.timestamp), UU
+        }
+        return new zU({
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfFrames: this.numberOfFrames,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.timestamp,
+          data: this._data
+        })
+      }
+      trim(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(pU) || pU < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (UU > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (pU > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (pU < UU) throw new RangeError("endFrame must not be less than startFrame.");
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const aU = pU - UU,
+          EU = BU(this.format);
+        let cU;
+        if (uU(this.format)) {
+          const pU = aU * EU;
+          if (cU = new Uint8Array(pU * this.numberOfChannels), aU > 0)
+            for (let EU = 0; EU < this.numberOfChannels; EU++) this.copyTo(cU.subarray(EU * pU, (EU + 1) * pU), {
+              planeIndex: EU,
+              format: this.format,
+              frameOffset: UU,
+              frameCount: aU
+            })
+        } else cU = new Uint8Array(aU * this.numberOfChannels * EU), aU > 0 && this.copyTo(cU, {
+          planeIndex: 0,
+          format: this.format,
+          frameOffset: UU,
+          frameCount: aU
+        });
+        return new zU({
+          data: cU,
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.timestamp + UU / this.sampleRate
+        })
+      }
+      close() {
+        this._closed || (hU?.unregister(this), this._data instanceof xU ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : LU(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+      }
+      toAudioData() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        return this._data instanceof xU ? this._createAudioDataFromData() : LU(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+          format: this.format,
+          sampleRate: this.sampleRate,
+          numberOfFrames: this.numberOfFrames,
+          numberOfChannels: this.numberOfChannels,
+          timestamp: this.microsecondTimestamp,
+          data: this._data.buffer instanceof ArrayBuffer ? this._data.buffer : this._data.slice()
+        })
+      }
+      _createAudioDataFromData() {
+        if (uU(this.format)) {
+          const UU = this.allocationSize({
+              planeIndex: 0,
+              format: this.format
+            }),
+            pU = new ArrayBuffer(UU * this.numberOfChannels);
+          for (let aU = 0; aU < this.numberOfChannels; aU++) this.copyTo(new Uint8Array(pU, aU * UU, UU), {
+            planeIndex: aU,
+            format: this.format
+          });
+          return new AudioData({
+            format: this.format,
+            sampleRate: this.sampleRate,
+            numberOfFrames: this.numberOfFrames,
+            numberOfChannels: this.numberOfChannels,
+            timestamp: this.microsecondTimestamp,
+            data: pU
+          })
+        } {
+          const UU = new ArrayBuffer(this.allocationSize({
+            planeIndex: 0,
+            format: this.format
+          }));
+          return this.copyTo(UU, {
+            planeIndex: 0,
+            format: this.format
+          }), new AudioData({
+            format: this.format,
+            sampleRate: this.sampleRate,
+            numberOfFrames: this.numberOfFrames,
+            numberOfChannels: this.numberOfChannels,
+            timestamp: this.microsecondTimestamp,
+            data: UU
+          })
+        }
+      }
+      toAudioBuffer() {
+        if (this._closed) throw new Error("AudioSample is closed.");
+        const UU = new AudioBuffer({
+            numberOfChannels: this.numberOfChannels,
+            length: this.numberOfFrames,
+            sampleRate: this.sampleRate
+          }),
+          pU = new Float32Array(this.allocationSize({
+            planeIndex: 0,
+            format: "f32-planar"
+          }) / 4);
+        for (let aU = 0; aU < this.numberOfChannels; aU++) this.copyTo(pU, {
+          planeIndex: aU,
+          format: "f32-planar"
+        }), UU.copyToChannel(pU, aU);
+        return UU
+      }
+      setTimestamp(UU) {
+        if (!Number.isFinite(UU)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = UU
+      } [Symbol.dispose]() {
+        this.close()
+      }
+      static * _fromAudioBuffer(UU, pU) {
+        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const aU = UU.numberOfChannels,
+          EU = UU.sampleRate,
+          cU = UU.length,
+          XU = Math.floor(24e4 / aU);
+        let dU = 0,
+          HU = cU;
+        for (; HU > 0;) {
+          const cU = Math.min(XU, HU),
+            sU = new Float32Array(aU * cU);
+          for (let pU = 0; pU < aU; pU++) UU.copyFromChannel(sU.subarray(pU * cU, (pU + 1) * cU), pU, dU);
+          yield new zU({
+            format: "f32-planar",
+            sampleRate: EU,
+            numberOfFrames: cU,
+            numberOfChannels: aU,
+            timestamp: pU + dU / EU,
+            data: sU
+          }), dU += cU, HU -= cU
+        }
+      }
+      static fromAudioBuffer(UU, pU) {
+        if (!(UU instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const aU = UU.numberOfChannels,
+          EU = UU.sampleRate,
+          cU = UU.length,
+          XU = Math.floor(24e4 / aU);
+        let dU = 0,
+          HU = cU;
+        const sU = [];
+        for (; HU > 0;) {
+          const cU = Math.min(XU, HU),
+            hU = new Float32Array(aU * cU);
+          for (let pU = 0; pU < aU; pU++) UU.copyFromChannel(hU.subarray(pU * cU, (pU + 1) * cU), pU, dU);
+          const DU = new zU({
+            format: "f32-planar",
+            sampleRate: EU,
+            numberOfFrames: cU,
+            numberOfChannels: aU,
+            timestamp: pU + dU / EU,
+            data: hU
+          });
+          sU.push(DU), dU += cU, HU -= cU
+        }
+        return sU
+      }
+    }
+    const BU = UU => {
+        switch (UU) {
+          case "u8":
+          case "u8-planar":
+            return 1;
+          case "s16":
+          case "s16-planar":
+            return 2;
+          case "s32":
+          case "s32-planar":
+          case "f32":
+          case "f32-planar":
+            return 4;
+          default:
+            throw new Error("Unknown AudioSampleFormat")
+        }
+      },
+      uU = UU => {
+        switch (UU) {
+          case "u8-planar":
+          case "s16-planar":
+          case "s32-planar":
+          case "f32-planar":
+            return !0;
+          default:
+            return !1
+        }
+      },
+      YU = UU => {
+        switch (UU) {
+          case "u8":
+          case "u8-planar":
+            return (UU, pU) => (UU.getUint8(pU) - 128) / 128;
+          case "s16":
+          case "s16-planar":
+            return (UU, pU) => UU.getInt16(pU, !0) / 32768;
+          case "s32":
+          case "s32-planar":
+            return (UU, pU) => UU.getInt32(pU, !0) / 2147483648;
+          case "f32":
+          case "f32-planar":
+            return (UU, pU) => UU.getFloat32(pU, !0)
+        }
+      },
+      NU = UU => {
+        switch (UU) {
+          case "u8":
+          case "u8-planar":
+            return (UU, pU, aU) => UU.setUint8(pU, (0, EU.X)(Math.round(128 * aU) + 128, 0, 255));
+          case "s16":
+          case "s16-planar":
+            return (UU, pU, aU) => UU.setInt16(pU, (0, EU.X)(Math.round(32768 * aU), -32768, 32767), !0);
+          case "s32":
+          case "s32-planar":
+            return (UU, pU, aU) => UU.setInt32(pU, (0, EU.X)(Math.round(2147483648 * aU), -2147483648, 2147483647), !0);
+          case "f32":
+          case "f32-planar":
+            return (UU, pU, aU) => UU.setFloat32(pU, aU, !0)
+        }
+      },
+      LU = UU => "undefined" !== typeof AudioData && UU instanceof AudioData,
+      GU = UU => {
+        switch (UU) {
+          case "u8-planar":
+            return "u8";
+          case "s16-planar":
+            return "s16";
+          case "s32-planar":
+            return "s32";
+          case "f32-planar":
+            return "f32";
+          default:
+            return UU
+        }
+      },
+      SU = (UU, pU, aU, cU, XU, dU, HU, sU) => {
+        const hU = YU(aU),
+          DU = NU(cU),
+          vU = BU(aU),
+          AU = BU(cU),
+          nU = uU(aU);
+        if (uU(cU))
+          if (nU) {
+            const cU = new ArrayBuffer(sU * vU),
+              XU = (0, EU.Wc)(cU);
+            UU.copyTo(cU, {
+              planeIndex: dU,
+              frameOffset: HU,
+              frameCount: sU,
+              format: aU
+            });
+            for (let UU = 0; UU < sU; UU++) {
+              DU(pU, UU * AU, hU(XU, UU * vU))
+            }
+          } else {
+            const cU = new ArrayBuffer(sU * XU * vU),
+              nU = (0, EU.Wc)(cU);
+            UU.copyTo(cU, {
+              planeIndex: 0,
+              frameOffset: HU,
+              frameCount: sU,
+              format: aU
+            });
+            for (let UU = 0; UU < sU; UU++) {
+              DU(pU, UU * AU, hU(nU, (UU * XU + dU) * vU))
+            }
+          }
+        else if (nU) {
+          const cU = new ArrayBuffer(sU * vU),
+            dU = (0, EU.Wc)(cU);
+          for (let EU = 0; EU < XU; EU++) {
+            UU.copyTo(cU, {
+              planeIndex: EU,
+              frameOffset: HU,
+              frameCount: sU,
+              format: aU
+            });
+            for (let UU = 0; UU < sU; UU++) {
+              DU(pU, (UU * XU + EU) * AU, hU(dU, UU * vU))
+            }
+          }
+        } else {
+          const cU = new ArrayBuffer(sU * XU * vU),
+            dU = (0, EU.Wc)(cU);
+          UU.copyTo(cU, {
+            planeIndex: 0,
+            frameOffset: HU,
+            frameCount: sU,
+            format: aU
+          });
+          for (let UU = 0; UU < sU; UU++)
+            for (let aU = 0; aU < XU; aU++) {
+              const EU = UU * XU + aU;
+              DU(pU, EU * AU, hU(dU, EU * vU))
+            }
+        }
+      },
+      iU = (UU, pU) => {
+        const aU = UU.allocationSize({
+            format: pU,
+            planeIndex: 0
+          }),
+          EU = new ArrayBuffer(aU);
+        return UU.copyTo(EU, {
+          format: pU,
+          planeIndex: 0
+        }), new zU({
+          data: EU,
+          format: pU,
+          numberOfChannels: UU.numberOfChannels,
+          sampleRate: UU.sampleRate,
+          timestamp: UU.timestamp,
+          duration: UU.duration
+        })
+      }
+  },
+  43922: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU,
+      d: () => hU,
+      e: () => XU,
+      i: () => sU
+    });
+    const EU = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      cU = /^WEBVTT(.|\n)*?\n{2}/,
+      XU = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class dU {
+      constructor(UU) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = UU
+      }
+      parse(UU) {
+        let pU;
+        if (UU = UU.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), EU.lastIndex = 0, !this.preambleText) {
+          if (!cU.test(UU)) throw new Error("WebVTT preamble incorrect.");
+          pU = EU.exec(UU);
+          const aU = UU.slice(0, pU?.index ?? UU.length).trimEnd();
+          if (!aU) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = aU, pU && (UU = UU.slice(pU.index), EU.lastIndex = 0)
+        }
+        for (; pU = EU.exec(UU);) {
+          const aU = UU.slice(0, pU.index),
+            cU = pU[1],
+            XU = pU.index + pU[0].length,
+            dU = UU.indexOf("\n", XU) + 1,
+            HU = UU.slice(XU, dU).trim();
+          let hU = UU.indexOf("\n\n", XU); - 1 === hU && (hU = UU.length);
+          const DU = sU(pU[2]),
+            vU = sU(pU[3]) - DU,
+            AU = UU.slice(dU, hU).trim();
+          UU = UU.slice(hU).trimStart(), EU.lastIndex = 0;
+          const nU = {
+              timestamp: DU / 1e3,
+              duration: vU / 1e3,
+              text: AU,
+              identifier: cU,
+              settings: HU,
+              notes: aU
+            },
+            MU = {};
+          this.preambleEmitted || (MU.config = {
+            description: this.preambleText
+          }, this.preambleEmitted = !0), this.options.output(nU, MU)
+        }
+      }
+    }
+    const HU = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      sU = UU => {
+        const pU = HU.exec(UU);
+        if (!pU) throw new Error("Expected match.");
+        return 36e5 * Number(pU[1] || "0") + 6e4 * Number(pU[2]) + 1e3 * Number(pU[3]) + Number(pU[4])
+      },
+      hU = UU => {
+        const pU = Math.floor(UU / 36e5),
+          aU = Math.floor(UU % 36e5 / 6e4),
+          EU = Math.floor(UU % 6e4 / 1e3),
+          cU = UU % 1e3;
+        return pU.toString().padStart(2, "0") + ":" + aU.toString().padStart(2, "0") + ":" + EU.toString().padStart(2, "0") + "." + cU.toString().padStart(3, "0")
+      }
+  },
+  43933: (UU, pU, aU) => {
+    var EU;
+    aU.d(pU, {
+      c: () => hU,
+      g: () => DU,
+      k: () => AU,
+      m: () => dU
+    });
+    var cU = aU(43938),
+      XU = aU(43871);
+    "undefined" !== typeof(EU || (EU = aU.t(cU, 2))) && (EU || (EU = aU.t(cU, 2)));
+    class dU extends XU.o {
+      constructor() {
+        super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
+      }
+      _setMonotonicity(UU) {
+        !1 !== this._monotonicity && (this._monotonicity = UU)
+      }
+      _dispatchWrite(UU, pU) {
+        this.onwrite?.(UU, pU), this._emit("write", {
+          start: UU,
+          end: pU
+        })
+      }
+      slice(UU) {
+        if (!Number.isInteger(UU) || UU < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new vU(this, UU)
+      }
+    }
+    const HU = 65536,
+      sU = 2 ** 32;
+    class hU extends dU {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !UU || "object" !== typeof UU) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== UU.onFinalize && "function" !== typeof UU.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = UU, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(HU, {
+            maxByteLength: sU
+          })
+        } catch {
+          this._buffer = new ArrayBuffer(HU), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(HU);
+        this._bytes = new Uint8Array(this._buffer)
+      }
+      _ensureSize(UU) {
+        let pU = this._buffer.byteLength;
+        for (; pU < UU;) pU *= 2;
+        if (pU !== this._buffer.byteLength) {
+          if (pU > sU) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(pU);
+          else {
+            const UU = new ArrayBuffer(pU),
+              aU = new Uint8Array(UU);
+            aU.set(this._bytes, 0), this._buffer = UU, this._bytes = aU
+          }
+        }
+      }
+      _start() {}
+      _write(UU, pU) {
+        this._ensureSize(pU + UU.byteLength), this._bytes.set(UU, pU), this._maxPos = Math.max(this._maxPos, pU + UU.byteLength), this._dispatchWrite(pU, pU + UU.byteLength)
+      }
+      async _flush() {}
+      async _finalize() {
+        this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
+      }
+      async _close() {}
+      _getSlice(UU, pU) {
+        return this._bytes.slice(UU, pU)
+      }
+    }
+    class DU extends dU {
+      _start() {}
+      _write(UU, pU) {
+        this._dispatchWrite(pU, pU + UU.byteLength)
+      }
+      async _flush() {}
+      async _finalize() {
+        this._emit("finalized")
+      }
+      async _close() {}
+    }
+    class vU extends dU {
+      constructor(UU, pU) {
+        super(), this._baseTarget = UU, this._offset = pU
+      }
+      _start() {}
+      _write(UU, pU) {
+        this._baseTarget._write(UU, this._offset + pU), this._dispatchWrite(pU, pU + UU.byteLength)
+      }
+      _flush() {
+        return this._baseTarget._flush()
+      }
+      async _finalize() {
+        this._emit("finalized")
+      }
+      async _close() {}
+      _setMonotonicity(UU) {
+        super._setMonotonicity(UU), this._baseTarget._setMonotonicity(UU)
+      }
+    }
+    class AU {
+      constructor(UU, pU) {
+        if (this.rootPath = UU, this.getTarget = pU, "string" !== typeof UU) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof pU) throw new TypeError("getTarget must be a function.")
+      }
+    }
+  },
+  43920: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU
+    });
+    const EU = "Mediabunny v1.61.3"
+  },
+  43929: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => cU
+    });
+    var EU = aU(43871);
+    class cU {
+      constructor(UU, pU) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, UU._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = UU, UU._setMonotonicity(pU), UU._writerAcquired = !0
+      }
+      start() {
+        (0, EU.L)(!this.started), this.target._start(), this.started = !0
+      }
+      write(UU) {
+        (0, EU.L)(this.started && !this.finalized), this.maybeTrackWrites(UU), this.target._write(UU, this.pos), this.pos += UU.byteLength
+      }
+      seek(UU) {
+        this.pos = UU
+      }
+      getPos() {
+        return this.pos
+      }
+      async flush() {
+        return (0, EU.L)(this.started && !this.finalized), this.target._flush()
+      }
+      async finalize() {
+        (0, EU.L)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+      }
+      maybeTrackWrites(UU) {
+        if (!this.trackedWrites) return;
+        let pU = this.getPos();
+        if (pU < this.trackedStart) {
+          if (pU + UU.byteLength <= this.trackedStart) return;
+          UU = UU.subarray(this.trackedStart - pU), pU = 0
+        }
+        const aU = pU + UU.byteLength - this.trackedStart;
+        let EU = this.trackedWrites.byteLength;
+        for (; EU < aU;) EU *= 2;
+        if (EU !== this.trackedWrites.byteLength) {
+          const UU = new Uint8Array(EU);
+          UU.set(this.trackedWrites, 0), this.trackedWrites = UU
+        }
+        this.trackedWrites.set(UU, pU - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, pU + UU.byteLength)
+      }
+      startTrackingWrites() {
+        this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
+      }
+      stopTrackingWrites() {
+        if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
+        const UU = {
+          data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
+          start: this.trackedStart,
+          end: this.trackedEnd
+        };
+        return this.trackedWrites = null, UU
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

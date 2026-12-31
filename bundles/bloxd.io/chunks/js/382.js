@@ -1,456 +1,538 @@
 export const id = 382;
 export const ids = [382];
 export const modules = {
-  55973: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      _KTXTextureLoader: () => FD
+  56211: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => rU
     });
-    var cD = aD(44106);
-    class mD {
-      constructor(DD, ED) {
-        if (this.data = DD, this.isInvalid = !1, !mD.IsValid(DD)) return this.isInvalid = !0, void cD.b.Error("texture missing KTX identifier");
-        const aD = Uint32Array.BYTES_PER_ELEMENT,
-          kD = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * aD),
-          TD = 67305985 === kD.getUint32(0, !0);
-        return this.glType = kD.getUint32(1 * aD, TD), this.glTypeSize = kD.getUint32(2 * aD, TD), this.glFormat = kD.getUint32(3 * aD, TD), this.glInternalFormat = kD.getUint32(4 * aD, TD), this.glBaseInternalFormat = kD.getUint32(5 * aD, TD), this.pixelWidth = kD.getUint32(6 * aD, TD), this.pixelHeight = kD.getUint32(7 * aD, TD), this.pixelDepth = kD.getUint32(8 * aD, TD), this.numberOfArrayElements = kD.getUint32(9 * aD, TD), this.numberOfFaces = kD.getUint32(10 * aD, TD), this.numberOfMipmapLevels = kD.getUint32(11 * aD, TD), this.bytesOfKeyValueData = kD.getUint32(12 * aD, TD), 0 !== this.glType ? (cD.b.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (cD.b.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (cD.b.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== ED ? (cD.b.Error("number of faces expected" + ED + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = mD.COMPRESSED_2D))
-      }
-      uploadLevels(DD, ED) {
-        switch (this.loadType) {
-          case mD.COMPRESSED_2D:
-            this._upload2DCompressedLevels(DD, ED);
-          case mD.TEX_2D:
-          case mD.COMPRESSED_3D:
-          case mD.TEX_3D:
+    var EU = aU(44491),
+      cU = aU(44496),
+      XU = aU(44295),
+      dU = aU(44459),
+      HU = aU(44488),
+      sU = aU(44486),
+      hU = aU(44350),
+      DU = aU(44362),
+      vU = aU(44581),
+      AU = aU(44660),
+      nU = aU(44544);
+
+    function MU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const EU = pU.width,
+        cU = pU.height;
+      if (UU instanceof Float32Array) {
+        let pU = UU.byteLength / UU.BYTES_PER_ELEMENT;
+        const aU = new Uint8Array(pU);
+        for (; --pU >= 0;) {
+          let EU = UU[pU];
+          EU < 0 ? EU = 0 : EU > 1 && (EU = 1), aU[pU] = 255 * EU
         }
+        UU = aU
       }
-      _upload2DCompressedLevels(DD, ED) {
-        let aD = mD.HEADER_LEN + this.bytesOfKeyValueData,
-          cD = this.pixelWidth,
-          kD = this.pixelHeight;
-        const TD = ED ? this.numberOfMipmapLevels : 1;
-        for (let mD = 0; mD < TD; mD++) {
-          const ED = new Int32Array(this.data.buffer, this.data.byteOffset + aD, 1)[0];
-          aD += 4;
-          for (let TD = 0; TD < this.numberOfFaces; TD++) {
-            const vD = new Uint8Array(this.data.buffer, this.data.byteOffset + aD, ED);
-            DD.bV()._uploadCompressedDataToTextureDirectly(DD, DD.format, cD, kD, vD, TD, mD), aD += ED, aD += 3 - (ED + 3) % 4
-          }
-          cD = Math.max(1, .5 * cD), kD = Math.max(1, .5 * kD)
-        }
+      const XU = document.createElement("canvas");
+      XU.width = EU, XU.height = cU;
+      const dU = XU.getContext("2d");
+      if (!dU) return null;
+      const HU = dU.createImageData(EU, cU);
+      if (HU.data.set(UU), dU.putImageData(HU, 0, 0), aU) {
+        const UU = document.createElement("canvas");
+        UU.width = EU, UU.height = cU;
+        const pU = UU.getContext("2d");
+        return pU ? (pU.translate(0, cU), pU.scale(1, -1), pU.drawImage(XU, 0, 0), UU.toDataURL("image/png")) : null
       }
-      static IsValid(DD) {
-        if (DD.byteLength >= 12) {
-          const ED = new Uint8Array(DD.buffer, DD.byteOffset, 12);
-          if (171 === ED[0] && 75 === ED[1] && 84 === ED[2] && 88 === ED[3] && 32 === ED[4] && 49 === ED[5] && 49 === ED[6] && 187 === ED[7] && 13 === ED[8] && 10 === ED[9] && 26 === ED[10] && 10 === ED[11]) return !0
-        }
-        return !1
-      }
+      return XU.toDataURL("image/png")
     }
-    mD.HEADER_LEN = 64, mD.COMPRESSED_2D = 0, mD.COMPRESSED_3D = 1, mD.TEX_2D = 2, mD.TEX_3D = 3;
-    class kD {
-      constructor(DD) {
-        this._pendingActions = new Array, this._workerInfos = DD.map((DD => ({
-          workerPromise: Promise.resolve(DD),
-          idle: !0
-        })))
-      }
-      dispose() {
-        for (const DD of this._workerInfos) DD.workerPromise.then((DD => {
-          DD.terminate()
-        }));
-        this._workerInfos.length = 0, this._pendingActions.length = 0
-      }
-      push(DD) {
-        this._executeOnIdleWorker(DD) || this._pendingActions.push(DD)
-      }
-      _executeOnIdleWorker(DD) {
-        for (const ED of this._workerInfos)
-          if (ED.idle) return this._execute(ED, DD), !0;
-        return !1
-      }
-      _execute(DD, ED) {
-        DD.idle = !1, DD.workerPromise.then((aD => {
-          ED(aD, (() => {
-            const ED = this._pendingActions.shift();
-            ED ? this._execute(DD, ED) : DD.idle = !0
-          }))
-        }))
-      }
+
+    function KU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const EU = UU.getInternalTexture();
+      if (!EU) return null;
+      const cU = UU._readPixelsSync(pU, aU);
+      return cU ? MU(cU, UU.getSize(), EU.invertY) : null
     }
-    class TD extends kD {
-      constructor(DD, ED) {
-        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : TD.DefaultOptions;
-        super([]), this._maxWorkers = DD, this._createWorkerAsync = ED, this._options = aD
-      }
-      push(DD) {
-        if (!this._executeOnIdleWorker(DD))
-          if (this._workerInfos.length < this._maxWorkers) {
-            const ED = {
-              workerPromise: this._createWorkerAsync(),
-              idle: !1
+    async function VU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const EU = UU.getInternalTexture();
+      if (!EU) return null;
+      const cU = await UU.readPixels(pU, aU);
+      return cU ? MU(cU, UU.getSize(), EU.invertY) : null
+    }
+    var bU = aU(44797),
+      CU = aU(44509);
+    let rU = (() => {
+      var UU;
+      let pU, aU, MU, rU, TU, fU, WU, qU, lU, RU, FU, PU, IU, ZU = HU.b,
+        xU = [],
+        zU = [],
+        BU = [],
+        uU = [],
+        YU = [],
+        NU = [],
+        LU = [],
+        GU = [],
+        SU = [],
+        iU = [],
+        jU = [],
+        eU = [],
+        QU = [],
+        tU = [],
+        JU = [],
+        yU = [],
+        kU = [],
+        oU = [],
+        gU = [],
+        mU = [],
+        wU = [],
+        OU = [],
+        Up = [],
+        pp = [],
+        ap = [];
+      return UU = class extends ZU {
+        static _CreateVideoTexture(pU, aU, EU) {
+          arguments.length > 5 && void 0 !== arguments[5] || UU.TRILINEAR_SAMPLINGMODE;
+          throw (0, hU.g)("VideoTexture")
+        }
+        get noMipmap() {
+          return this._noMipmap
+        }
+        get mimeType() {
+          return this._mimeType
+        }
+        set isBlocking(UU) {
+          this._isBlocking = UU
+        }
+        get isBlocking() {
+          return this._isBlocking
+        }
+        get invertY() {
+          return this._invertY
+        }
+        constructor(pU, aU, cU, dU) {
+          let HU, sU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : UU.TRILINEAR_SAMPLINGMODE,
+            hU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+            vU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+            AU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+            nU = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+            MU = arguments.length > 9 ? arguments[9] : void 0,
+            KU = arguments.length > 10 ? arguments[10] : void 0,
+            VU = arguments.length > 11 ? arguments[11] : void 0,
+            CU = arguments.length > 12 ? arguments[12] : void 0,
+            rU = arguments.length > 13 ? arguments[13] : void 0;
+          super(aU), this.url = ((0, EU.j)(this, xU), (0, EU.j)(this, zU, null)), this.uOffset = ((0, EU.j)(this, BU), (0, EU.j)(this, uU, 0)), this.vOffset = ((0, EU.j)(this, YU), (0, EU.j)(this, NU, 0)), this.uScale = ((0, EU.j)(this, LU), (0, EU.j)(this, GU, 1)), this.vScale = ((0, EU.j)(this, SU), (0, EU.j)(this, iU, 1)), this.uAng = ((0, EU.j)(this, jU), (0, EU.j)(this, eU, 0)), this.vAng = ((0, EU.j)(this, QU), (0, EU.j)(this, tU, 0)), this.wAng = ((0, EU.j)(this, JU), (0, EU.j)(this, yU, 0)), this.uRotationCenter = ((0, EU.j)(this, kU), (0, EU.j)(this, oU, .5)), this.vRotationCenter = ((0, EU.j)(this, gU), (0, EU.j)(this, mU, .5)), this.wRotationCenter = ((0, EU.j)(this, wU), (0, EU.j)(this, OU, .5)), this.homogeneousRotationInUVTransform = ((0, EU.j)(this, Up), (0, EU.j)(this, pp, !1)), this.inspectableCustomProperties = ((0, EU.j)(this, ap), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new XU.d, this._isBlocking = !0, this.name = pU || "", this.url = pU;
+          let TU = !1,
+            fU = null,
+            WU = !0;
+          "object" === typeof cU && null !== cU ? (HU = cU.noMipmap ?? !1, dU = cU.invertY ?? !bU.c, sU = cU.samplingMode ?? UU.TRILINEAR_SAMPLINGMODE, hU = cU.onLoad ?? null, vU = cU.onError ?? null, AU = cU.buffer ?? null, nU = cU.deleteBuffer ?? !1, MU = cU.format, KU = cU.mimeType, VU = cU.loaderOptions, CU = cU.creationFlags, TU = cU.useSRGBBuffer ?? !1, fU = cU.internalTexture ?? null, WU = cU.gammaSpace ?? WU, rU = cU.forcedExtension ?? rU) : HU = !!cU, this._gammaSpace = WU, this._noMipmap = HU, this._invertY = void 0 === dU ? !bU.c : dU, this._initialSamplingMode = sU, this._buffer = AU, this._deleteBuffer = nU, this._mimeType = KU, this._loaderOptions = VU, this._creationFlags = CU, this._useSRGBBuffer = TU, this._forcedExtension = rU, void 0 !== MU && (this._format = MU);
+          const qU = this.CpU(),
+            lU = this._getEngine();
+          if (!lU) return;
+          lU.onBeforeTextureInitObservable.notifyObservers(this);
+          const RU = () => {
+              this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), hU && hU(), !this.isBlocking && qU && qU.resetCachedMaterial()
+            },
+            FU = (pU, aU) => {
+              this._loadingError = !0, this._errorObject = {
+                message: pU,
+                exception: aU
+              }, vU && vU(pU, aU), UU.OnTextureLoadErrorObservable.notifyObservers(this)
             };
-            this._workerInfos.push(ED), this._execute(ED, DD)
-          } else this._pendingActions.push(DD)
-      }
-      _execute(DD, ED) {
-        DD.timeoutId && (clearTimeout(DD.timeoutId), delete DD.timeoutId), super._execute(DD, ((aD, cD) => {
-          ED(aD, (() => {
-            cD(), DD.idle && (DD.timeoutId = setTimeout((() => {
-              DD.workerPromise.then((DD => {
-                DD.terminate()
-              }));
-              const ED = this._workerInfos.indexOf(DD); - 1 !== ED && this._workerInfos.splice(ED, 1)
-            }), this._options.idleTimeElapsedBeforeRelease))
-          }))
-        }))
-      }
-    }
-    TD.DefaultOptions = {
-      idleTimeElapsedBeforeRelease: 1e3
-    };
-    var vD, nD, sD, ID = aD(44355);
-
-    function uD(DD, ED) {
-      const aD = ED?.jsDecoderModule || KTX2DECODER;
-      DD && (DD.wasmBaseUrl && (aD.Transcoder.WasmBaseUrl = DD.wasmBaseUrl), DD.wasmUASTCToASTC && (aD.LiteTranscoder_UASTC_ASTC.WasmModuleURL = DD.wasmUASTCToASTC), DD.wasmUASTCToBC7 && (aD.LiteTranscoder_UASTC_BC7.WasmModuleURL = DD.wasmUASTCToBC7), DD.wasmUASTCToRGBA_UNORM && (aD.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = DD.wasmUASTCToRGBA_UNORM), DD.wasmUASTCToRGBA_SRGB && (aD.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = DD.wasmUASTCToRGBA_SRGB), DD.wasmUASTCToR8_UNORM && (aD.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = DD.wasmUASTCToR8_UNORM), DD.wasmUASTCToRG8_UNORM && (aD.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = DD.wasmUASTCToRG8_UNORM), DD.jsMSCTranscoder && (aD.MSCTranscoder.JSModuleURL = DD.jsMSCTranscoder), DD.wasmMSCTranscoder && (aD.MSCTranscoder.WasmModuleURL = DD.wasmMSCTranscoder), DD.wasmZSTDDecoder && (aD.ZSTDDecoder.WasmModuleURL = DD.wasmZSTDDecoder)), ED && (ED.wasmUASTCToASTC && (aD.LiteTranscoder_UASTC_ASTC.WasmBinary = ED.wasmUASTCToASTC), ED.wasmUASTCToBC7 && (aD.LiteTranscoder_UASTC_BC7.WasmBinary = ED.wasmUASTCToBC7), ED.wasmUASTCToRGBA_UNORM && (aD.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = ED.wasmUASTCToRGBA_UNORM), ED.wasmUASTCToRGBA_SRGB && (aD.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = ED.wasmUASTCToRGBA_SRGB), ED.wasmUASTCToR8_UNORM && (aD.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = ED.wasmUASTCToR8_UNORM), ED.wasmUASTCToRG8_UNORM && (aD.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = ED.wasmUASTCToRG8_UNORM), ED.jsMSCTranscoder && (aD.MSCTranscoder.JSModule = ED.jsMSCTranscoder), ED.wasmMSCTranscoder && (aD.MSCTranscoder.WasmBinary = ED.wasmMSCTranscoder), ED.wasmZSTDDecoder && (aD.ZSTDDecoder.WasmBinary = ED.wasmZSTDDecoder))
-    }
-
-    function yD(DD) {
-      let ED;
-      "undefined" === typeof DD && "undefined" !== typeof KTX2DECODER && (DD = KTX2DECODER), onmessage = aD => {
-        if (aD.data) switch (aD.data.action) {
-          case "init": {
-            const cD = aD.data.urls;
-            cD && (cD.jsDecoderModule && "undefined" === typeof DD && (importScripts(cD.jsDecoderModule), DD = KTX2DECODER), uD(cD)), aD.data.wasmBinaries && uD(void 0, {
-              ...aD.data.wasmBinaries,
-              jsDecoderModule: DD
-            }), ED = new DD.KTX2Decoder, postMessage({
-              action: "init"
-            });
-            break
-          }
-          case "setDefaultDecoderOptions":
-            DD.KTX2Decoder.DefaultDecoderOptions = aD.data.options;
-            break;
-          case "decode":
-            ED.decode(aD.data.data, aD.data.caps, aD.data.options).then((DD => {
-              const ED = [];
-              for (let aD = 0; aD < DD.mipmaps.length; ++aD) {
-                const cD = DD.mipmaps[aD];
-                cD && cD.data && ED.push(cD.data.buffer)
-              }
-              postMessage({
-                action: "decoded",
-                success: !0,
-                decodedData: DD
-              }, ED)
-            })).catch((DD => {
-              postMessage({
-                action: "decoded",
-                success: !1,
-                eu: DD
-              })
-            }))
-        }
-      }
-    }! function(DD) {
-      DD[DD.ETC1S = 0] = "ETC1S", DD[DD.UASTC4x4 = 1] = "UASTC4x4", DD[DD.RGBA32 = 2] = "RGBA32"
-    }(vD || (vD = {})),
-    function(DD) {
-      DD[DD.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", DD[DD.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", DD[DD.BC7_RGBA = 1] = "BC7_RGBA", DD[DD.BC3_RGBA = 2] = "BC3_RGBA", DD[DD.BC1_RGB = 3] = "BC1_RGB", DD[DD.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", DD[DD.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", DD[DD.ETC2_RGBA = 6] = "ETC2_RGBA", DD[DD.ETC1_RGB = 7] = "ETC1_RGB", DD[DD.RGBA32 = 8] = "RGBA32", DD[DD.R8 = 9] = "R8", DD[DD.RG8 = 10] = "RG8"
-    }(nD || (nD = {})),
-    function(DD) {
-      DD[DD.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", DD[DD.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", DD[DD.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", DD[DD.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", DD[DD.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", DD[DD.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", DD[DD.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", DD[DD.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", DD[DD.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", DD[DD.RGBA8Format = 32856] = "RGBA8Format", DD[DD.R8Format = 33321] = "R8Format", DD[DD.RG8Format = 33323] = "RG8Format"
-    }(sD || (sD = {}));
-    class SD {
-      static GetDefaultNumWorkers() {
-        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
-      }
-      static _Initialize(DD) {
-        if (SD._WorkerPoolPromise || SD._DecoderModulePromise) return;
-        const ED = {
-          wasmBaseUrl: ID.e.ScriptBaseUrl,
-          jsDecoderModule: ID.e.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: ID.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: ID.e.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: ID.e.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: ID.e.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
-        };
-        DD && "function" === typeof Worker && "undefined" !== typeof URL ? SD._WorkerPoolPromise = new Promise((aD => {
-          const cD = `${uD}(${yD})()`,
-            mD = URL.createObjectURL(new Blob([cD], {
-              type: "application/javascript"
-            }));
-          aD(new TD(DD, (async () => await async function(DD, ED, aD) {
-            return await new Promise(((cD, mD) => {
-              const kD = ED => {
-                  DD.removeEventListener("error", kD), DD.removeEventListener("message", TD), mD(ED)
-                },
-                TD = ED => {
-                  "init" === ED.data.action && (DD.removeEventListener("error", kD), DD.removeEventListener("message", TD), cD(DD))
-                };
-              DD.addEventListener("error", kD), DD.addEventListener("message", TD), DD.postMessage({
-                action: "init",
-                urls: aD,
-                wasmBinaries: ED
-              })
-            }))
-          }(new Worker(mD), void 0, ED))))
-        })) : "undefined" === typeof SD._KTX2DecoderModule ? SD._DecoderModulePromise = ID.e.LoadBabylonScriptAsync(ED.jsDecoderModule).then((() => (SD._KTX2DecoderModule = KTX2DECODER, SD._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, SD._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, uD(ED, SD._KTX2DecoderModule), new SD._KTX2DecoderModule.KTX2Decoder))) : (SD._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, SD._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, SD._DecoderModulePromise = Promise.resolve(new SD._KTX2DecoderModule.KTX2Decoder))
-      }
-      constructor(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SD.DefaultNumWorkers;
-        this._engine = DD;
-        const aD = "object" === typeof ED && ED.workerPool || SD.WorkerPool;
-        if (aD) SD._WorkerPoolPromise = Promise.resolve(aD);
-        else {
-          "object" === typeof ED ? SD._KTX2DecoderModule = ED?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (SD._KTX2DecoderModule = KTX2DECODER);
-          const DD = "number" === typeof ED ? ED : ED.numWorkers ?? SD.DefaultNumWorkers;
-          SD._Initialize(DD)
-        }
-      }
-      async _uploadAsync(DD, ED, aD) {
-        const cD = await this._decodeAsync(DD, aD);
-        this._createTexture(cD, ED, aD)
-      }
-      async _decodeAsync(DD, ED) {
-        const aD = this._engine.getCaps(),
-          cD = {
-            astc: !!aD.astc,
-            bptc: !!aD.bptc,
-            s3tc: !!aD.s3tc,
-            pvrtc: !!aD.pvrtc,
-            etc2: !!aD.etc2,
-            etc1: !!aD.etc1
-          };
-        if (SD._WorkerPoolPromise) {
-          const aD = await SD._WorkerPoolPromise;
-          return await new Promise(((mD, kD) => {
-            aD.push(((aD, TD) => {
-              const vD = DD => {
-                  aD.removeEventListener("error", vD), aD.removeEventListener("message", nD), kD(DD), TD()
-                },
-                nD = DD => {
-                  "decoded" === DD.data.action && (aD.removeEventListener("error", vD), aD.removeEventListener("message", nD), DD.data.success ? mD(DD.data.decodedData) : kD({
-                    message: DD.data.eu
-                  }), TD())
-                };
-              aD.addEventListener("error", vD), aD.addEventListener("message", nD), aD.postMessage({
-                action: "setDefaultDecoderOptions",
-                options: SD.DefaultDecoderOptions._getKTX2DecoderOptions()
-              });
-              const sD = new Uint8Array(DD.byteLength);
-              sD.set(new Uint8Array(DD.buffer, DD.byteOffset, DD.byteLength)), aD.postMessage({
-                action: "decode",
-                data: sD,
-                caps: cD,
-                options: ED
-              }, [sD.buffer])
-            }))
-          }))
-        }
-        if (SD._DecoderModulePromise) {
-          const cD = await SD._DecoderModulePromise;
-          return SD.DefaultDecoderOptions.isDirty && (SD._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = SD.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((mD, kD) => {
-            cD.decode(DD, aD, ED).then((DD => {
-              mD(DD)
-            })).catch((DD => {
-              kD({
-                message: DD
-              })
-            }))
-          }))
-        }
-        throw new Error("KTX2 decoder module is not available")
-      }
-      _createTexture(DD, ED, aD) {
-        if ((DD.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, ED), aD && (aD.transcodedFormat = DD.transcodedFormat, aD.isInGammaSpace = DD.isInGammaSpace, aD.hasAlpha = DD.hasAlpha, aD.transcoderName = DD.transcoderName);
-        let cD = !0;
-        switch (DD.transcodedFormat) {
-          case 32856:
-            ED.type = 0, ED.format = 5;
-            break;
-          case 33321:
-            ED.type = 0, ED.format = 6;
-            break;
-          case 33323:
-            ED.type = 0, ED.format = 7;
-            break;
-          default:
-            ED.format = DD.transcodedFormat, cD = !1
-        }
-        if (ED._gammaSpace = DD.isInGammaSpace, ED.generateMipMaps = DD.mipmaps.length > 1, ED.width = DD.mipmaps[0].width, ED.height = DD.mipmaps[0].height, DD.errors) throw new Error("KTX2 container - could not transcode the data. " + DD.errors);
-        for (let mD = 0; mD < DD.mipmaps.length; ++mD) {
-          const aD = DD.mipmaps[mD];
-          if (!aD || !aD.data) throw new Error("KTX2 container - could not transcode one of the image");
-          cD ? (ED.width = aD.width, ED.height = aD.height, this._engine._uploadDataToTextureDirectly(ED, aD.data, 0, mD, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(ED, DD.transcodedFormat, aD.width, aD.height, aD.data, 0, mD)
-        }
-        ED._extension = ".ktx2", ED.isReady = !0, this._engine._bindTextureDirectly(3553, null)
-      }
-      static IsValid(DD) {
-        if (DD.byteLength >= 12) {
-          const ED = new Uint8Array(DD.buffer, DD.byteOffset, 12);
-          if (171 === ED[0] && 75 === ED[1] && 84 === ED[2] && 88 === ED[3] && 32 === ED[4] && 50 === ED[5] && 48 === ED[6] && 187 === ED[7] && 13 === ED[8] && 10 === ED[9] && 26 === ED[10] && 10 === ED[11]) return !0
-        }
-        return !1
-      }
-    }
-
-    function CD(DD) {
-      switch (DD) {
-        case 35916:
-          return 33776;
-        case 35918:
-          return 33778;
-        case 35919:
-          return 33779;
-        case 37493:
-          return 37492;
-        case 37497:
-          return 37496;
-        case 37495:
-          return 37494;
-        case 37840:
-          return 37808;
-        case 37841:
-          return 37809;
-        case 37842:
-          return 37810;
-        case 37843:
-          return 37811;
-        case 37844:
-          return 37812;
-        case 37845:
-          return 37813;
-        case 37846:
-          return 37814;
-        case 37847:
-          return 37815;
-        case 37848:
-          return 37816;
-        case 37849:
-          return 37817;
-        case 37850:
-          return 37818;
-        case 37851:
-          return 37819;
-        case 37852:
-          return 37820;
-        case 37853:
-          return 37821;
-        case 36493:
-          return 36492
-      }
-      return null
-    }
-    SD.URLConfig = {
-      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
-      wasmUASTCToASTC: null,
-      wasmUASTCToBC7: null,
-      wasmUASTCToRGBA_UNORM: null,
-      wasmUASTCToRGBA_SRGB: null,
-      wasmUASTCToR8_UNORM: null,
-      wasmUASTCToRG8_UNORM: null,
-      jsMSCTranscoder: null,
-      wasmMSCTranscoder: null,
-      wasmZSTDDecoder: null
-    }, SD.DefaultNumWorkers = SD.GetDefaultNumWorkers(), SD.DefaultDecoderOptions = new class {
-      constructor() {
-        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
-      }
-      get isDirty() {
-        return this._isDirty
-      }
-      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
-        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
-      }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(DD) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== DD && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = DD, this._isDirty = !0)
-      }
-      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
-        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
-      }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(DD) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== DD && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = DD, this._isDirty = !0)
-      }
-      get forceRGBA() {
-        return this._forceRGBA
-      }
-      set forceRGBA(DD) {
-        this._forceRGBA !== DD && (this._forceRGBA = DD, this._isDirty = !0)
-      }
-      get forceR8() {
-        return this._forceR8
-      }
-      set forceR8(DD) {
-        this._forceR8 !== DD && (this._forceR8 = DD, this._isDirty = !0)
-      }
-      get forceRG8() {
-        return this._forceRG8
-      }
-      set forceRG8(DD) {
-        this._forceRG8 !== DD && (this._forceRG8 = DD, this._isDirty = !0)
-      }
-      get bypassTranscoders() {
-        return this._bypassTranscoders
-      }
-      set bypassTranscoders(DD) {
-        this._bypassTranscoders !== DD && (this._bypassTranscoders = DD, this._isDirty = !0)
-      }
-      _getKTX2DecoderOptions() {
-        if (!this._isDirty) return this._ktx2DecoderOptions;
-        this._isDirty = !1;
-        const DD = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (DD.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (DD.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (DD.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (DD.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (DD.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (DD.transcodeFormatDecisionTree = {
-          UASTC: {
-            transcodeFormat: [nD.BC1_RGB, nD.BC3_RGBA],
-            yes: {
-              transcodeFormat: nD.RGBA32,
-              engineFormat: 32856,
-              roundToMultiple4: !1
+          if (!this.url && !fU) return this._delayedOnLoad = RU, void(this._delayedOnError = FU);
+          if (this._texture = fU ?? this._getFromCache(this.url, HU, sU, this._invertY, TU, this.isCube), this._texture)
+            if (this._texture.isReady) DU.c.SetImmediate((() => RU()));
+            else {
+              const UU = this._texture.onLoadedObservable.add(RU);
+              this._texture.onErrorObservable.add((pU => {
+                FU(pU.message, pU.exception), this._texture?.onLoadedObservable.remove(UU)
+              }))
             }
+          else if (qU && qU.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = RU, this._delayedOnError = FU;
+          else {
+            try {
+              this._texture = lU.createTexture(this.url, HU, this._invertY, qU, sU, RU, FU, this._buffer, void 0, this._format, this._forcedExtension, KU, VU, CU, TU)
+            } catch (PU) {
+              throw FU("error loading", PU), PU
+            }
+            nU && (this._buffer = null)
           }
-        }), this._ktx2DecoderOptions = DD, DD
-      }
-    };
-    class FD {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(DD, ED, aD, cD) {
-        if (Array.isArray(DD)) return;
-        ED._invertVScale = !ED.invertY;
-        const kD = ED.bV(),
-          TD = new mD(DD, 6),
-          vD = CD(TD.glInternalFormat);
-        null !== vD ? (ED.format = vD, ED._useSRGBBuffer = kD._getUseSRGBBuffer(!0, !ED.generateMipMaps), ED._gammaSpace = !0) : ED.format = TD.glInternalFormat;
-        const nD = TD.numberOfMipmapLevels > 1 && ED.generateMipMaps;
-        kD._unpackFlipY(!0), TD.uploadLevels(ED, ED.generateMipMaps), ED.width = TD.pixelWidth, ED.height = TD.pixelHeight, kD._setCubeMapTextureParams(ED, nD, TD.numberOfMipmapLevels - 1), ED.isReady = !0, ED.onLoadedObservable.notifyObservers(ED), ED.onLoadedObservable.clear(), cD && cD()
-      }
-      loadData(DD, ED, aD, kD) {
-        if (mD.IsValid(DD)) {
-          ED._invertVScale = !ED.invertY;
-          const cD = new mD(DD, 1),
-            kD = CD(cD.glInternalFormat);
-          null !== kD ? (ED.format = kD, ED._useSRGBBuffer = ED.bV()._getUseSRGBBuffer(!0, !ED.generateMipMaps), ED._gammaSpace = !0) : ED.format = cD.glInternalFormat, aD(cD.pixelWidth, cD.pixelHeight, ED.generateMipMaps, !0, (() => {
-            cD.uploadLevels(ED, ED.generateMipMaps)
-          }), cD.isInvalid)
-        } else if (SD.IsValid(DD)) {
-          new SD(ED.bV())._uploadAsync(DD, ED, kD).then((() => {
-            aD(ED.width, ED.height, ED.generateMipMaps, !0, (() => {}), !1)
-          }), (DD => {
-            cD.b.Warn(`Failed to load KTX2 texture data: ${DD.message}`), aD(0, 0, !1, !1, (() => {}), !0)
-          }))
-        } else cD.b.Error("texture missing KTX identifier"), aD(0, 0, !1, !1, (() => {}), !0)
-      }
-    }
+        }
+        updateURL(UU) {
+          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+            aU = arguments.length > 2 ? arguments[2] : void 0,
+            EU = arguments.length > 3 ? arguments[3] : void 0;
+          this.url && (this.releaseInternalTexture(), this.CpU().markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = UU), this.url = UU, this._buffer = pU, this._forcedExtension = EU, this.delayLoadState = 4;
+          const cU = this._delayedOnLoad;
+          this._delayedOnLoad = () => {
+            cU ? cU() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), aU && aU()
+          }, this.delayLoad()
+        }
+        delayLoad() {
+          if (4 !== this.delayLoadState) return;
+          const UU = this.CpU();
+          if (!UU) return;
+          let pU = this.url;
+          !pU && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (pU = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(pU, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? DU.c.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = UU.KV().createTexture(pU, this._noMipmap, this._invertY, UU, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+        }
+        _prepareRowForTextureGeneration(UU, pU, aU, EU) {
+          UU *= this._cachedUScale, pU *= this._cachedVScale, UU -= this.uRotationCenter * this._cachedUScale, pU -= this.vRotationCenter * this._cachedVScale, aU -= this.wRotationCenter, dU.t.TransformCoordinatesFromFloatsToRef(UU, pU, aU, this._rowGenerationMatrix, EU), EU.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, EU.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, EU.z += this.wRotationCenter
+        }
+        getTextureMatrix() {
+          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+          if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * UU === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
+          this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * UU, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = dU.e.Zero(), this._rowGenerationMatrix = new dU.e, this._t0 = dU.t.Zero(), this._t1 = dU.t.Zero(), this._t2 = dU.t.Zero()), dU.e.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (dU.e.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, dU.m.Matrix[0]), dU.e.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, dU.m.Matrix[1]), dU.e.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, dU.m.Matrix[2]), dU.e.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, dU.m.Matrix[3]), dU.m.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(dU.m.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(dU.m.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(dU.m.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.subtractInPlace(this._t0), this._t2.subtractInPlace(this._t0), dU.e.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+          const pU = this.CpU();
+          if (!pU) return this._cachedTextureMatrix;
+          const aU = this._cachedIdentity3x2;
+          return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && aU !== this._cachedIdentity3x2 && pU.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))), this._cachedTextureMatrix
+        }
+        getReflectionTextureMatrix() {
+          const pU = this.CpU();
+          if (!pU) return this._cachedReflectionTextureMatrix;
+          if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
+            if (this.coordinatesMode !== UU.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
+            if (this._cachedReflectionProjectionMatrixId === pU.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+          }
+          this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = dU.e.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = dU.e.Zero());
+          const aU = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+          switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
+            case UU.PLANAR_MODE:
+              dU.e.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+              break;
+            case UU.PROJECTION_MODE: {
+              dU.e.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+              const UU = pU.getProjectionMatrix();
+              this._cachedReflectionProjectionMatrixId = UU.updateFlag, UU.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
+              break
+            }
+            default:
+              dU.e.IdentityToRef(this._cachedReflectionTextureMatrix)
+          }
+          return aU && pU.markAllMaterialsAsDirty(1, (UU => UU.hasTexture(this))), this._cachedReflectionTextureMatrix
+        }
+        clone() {
+          const pU = {
+            noMipmap: this._noMipmap,
+            invertY: this._invertY,
+            samplingMode: this.samplingMode,
+            onLoad: void 0,
+            onError: void 0,
+            buffer: this._texture ? this._texture._buffer : void 0,
+            deleteBuffer: this._deleteBuffer,
+            format: this.textureFormat,
+            mimeType: this.mimeType,
+            loaderOptions: this._loaderOptions,
+            creationFlags: this._creationFlags,
+            useSRGBBuffer: this._useSRGBBuffer
+          };
+          return CU.c.Clone((() => new UU(this._texture ? this._texture.url : null, this.CpU(), pU)), this)
+        }
+        serialize() {
+          const pU = this.name;
+          UU.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
+          const aU = super.serialize(UU._SerializeInternalTextureUniqueId);
+          if (!aU) return null;
+          if (UU.SerializeBuffers || UU.ForceSerializeBuffers)
+            if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) aU.base64String = this._buffer, aU.name = aU.name.replace("data:", "");
+            else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
+            const UU = this.mimeType || "image/png";
+            aU.base64String = `data:${UU};base64,${(0,nU.i)(this._buffer)}`
+          } else(UU.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (aU.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? KU(this) : VU(this));
+          return aU.invertY = this._invertY, aU.samplingMode = this.samplingMode, aU._creationFlags = this._creationFlags, aU._useSRGBBuffer = this._useSRGBBuffer, UU._SerializeInternalTextureUniqueId && (aU.internalTextureUniqueId = this._texture?.uniqueId), aU.internalTextureLabel = this._texture?.label, aU.noMipmap = this._noMipmap, this.name = pU, aU
+        }
+        getClassName() {
+          return "Texture"
+        }
+        dispose() {
+          super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
+        }
+        static Parse(pU, aU, EU) {
+          if (pU.customType) {
+            const UU = vU.e.Instantiate(pU.customType).Parse(pU, aU, EU);
+            return pU.samplingMode && UU.updateSamplingMode && UU._samplingMode && UU._samplingMode !== pU.samplingMode && UU.updateSamplingMode(pU.samplingMode), UU
+          }
+          if (pU.isCube && !pU.isRenderTarget) return UU._CubeTextureParser(pU, aU, EU);
+          const cU = void 0 !== pU.internalTextureUniqueId;
+          if (!pU.name && !pU.isRenderTarget && !cU) return null;
+          let XU;
+          if (cU) {
+            const UU = aU.KV().getLoadedTexturesCache();
+            for (const aU of UU)
+              if (aU.uniqueId === pU.internalTextureUniqueId) {
+                XU = aU;
+                break
+              }
+          }
+          const dU = UU => {
+            if (UU && UU._texture && (UU._texture._cachedWrapU = null, UU._texture._cachedWrapV = null, UU._texture._cachedWrapR = null), pU.samplingMode) {
+              const aU = pU.samplingMode;
+              UU && UU.samplingMode !== aU && UU.updateSamplingMode(aU)
+            }
+            if (UU && pU.animations)
+              for (let aU = 0; aU < pU.animations.length; aU++) {
+                const EU = pU.animations[aU],
+                  cU = (0, sU.c)("BABYLON.Animation");
+                cU && UU.animations.push(cU.Parse(EU))
+              }
+            UU && UU._texture && (cU && !XU && UU._texture._setUniqueId(pU.internalTextureUniqueId), UU._texture.label = pU.internalTextureLabel)
+          };
+          return CU.c.Parse((() => {
+            let cU = !0;
+            if (pU.noMipmap && (cU = !1), pU.mirrorPlane) {
+              const EU = UU._CreateMirror(pU.name, pU.renderTargetSize, aU, cU);
+              return EU._waitingRenderList = pU.renderList, EU.mirrorPlane = AU.b.FromArray(pU.mirrorPlane), dU(EU), EU
+            }
+            if (pU.isRenderTarget && !pU.base64String) {
+              let EU = null;
+              if (pU.isCube) {
+                if (aU.reflectionProbes)
+                  for (let UU = 0; UU < aU.reflectionProbes.length; UU++) {
+                    const EU = aU.reflectionProbes[UU];
+                    if (EU.name === pU.name) return EU.cubeTexture
+                  }
+              } else EU = UU._CreateRenderTargetTexture(pU.name, pU.renderTargetSize, aU, cU, pU._creationFlags ?? 0), EU._waitingRenderList = pU.renderList;
+              return dU(EU), EU
+            }
+            if (pU.isVideo) {
+              const XU = UU._CreateVideoTexture(EU + (pU.url || pU.name), EU + (pU.src || pU.url), aU, cU, pU.invertY, pU.samplingMode, pU.settings || {});
+              return dU(XU), XU
+            } {
+              let HU;
+              if ("string" === typeof pU.base64String && pU.base64String && !XU) {
+                const EU = {
+                    buffer: pU.base64String,
+                    noMipmap: !cU,
+                    invertY: pU.invertY,
+                    samplingMode: pU.samplingMode,
+                    useSRGBBuffer: pU._useSRGBBuffer ?? !1,
+                    creationFlags: pU._creationFlags ?? 0,
+                    onLoad: () => {
+                      dU(HU)
+                    }
+                  },
+                  XU = pU.base64String,
+                  sU = XU.startsWith("data:") ? XU.substring(5) : XU;
+                HU = UU.CreateFromBase64String("", sU, aU, EU), HU.name = pU.name
+              } else {
+                let sU;
+                sU = pU.name && (pU.name.indexOf("://") > 0 || pU.name.startsWith("data:")) ? pU.name : EU + pU.name, pU.url && (pU.url.startsWith("data:") || UU.UseSerializedUrlIfAny) && (sU = pU.url);
+                const hU = {
+                  noMipmap: !cU,
+                  invertY: pU.invertY,
+                  samplingMode: pU.samplingMode,
+                  useSRGBBuffer: pU._useSRGBBuffer ?? !1,
+                  creationFlags: pU._creationFlags ?? 0,
+                  onLoad: () => {
+                    dU(HU)
+                  },
+                  internalTexture: XU
+                };
+                HU = new UU(sU, aU, hU)
+              }
+              return HU
+            }
+          }), pU, aU)
+        }
+        static CreateFromBase64String(pU, aU, EU, cU, XU) {
+          let dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU.TRILINEAR_SAMPLINGMODE;
+          return new UU("data:" + aU, EU, cU, XU, dU, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, pU, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
+        }
+        static LoadFromDataString(pU, aU, EU) {
+          let cU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            XU = arguments.length > 4 ? arguments[4] : void 0,
+            dU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+            HU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : UU.TRILINEAR_SAMPLINGMODE,
+            sU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+            hU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+            DU = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+            vU = arguments.length > 10 ? arguments[10] : void 0,
+            AU = arguments.length > 11 ? arguments[11] : void 0;
+          return "data:" !== pU.substring(0, 5) && (pU = "data:" + pU), new UU(pU, EU, XU, dU, HU, sU, hU, aU, cU, DU, void 0, void 0, vU, AU)
+        }
+      }, (() => {
+        const XU = "function" === typeof Symbol && Symbol.metadata ? Object.create(ZU[Symbol.metadata] ?? null) : void 0;
+        pU = [(0, cU.H)()], aU = [(0, cU.H)()], MU = [(0, cU.H)()], rU = [(0, cU.H)()], TU = [(0, cU.H)()], fU = [(0, cU.H)()], WU = [(0, cU.H)()], qU = [(0, cU.H)()], lU = [(0, cU.H)()], RU = [(0, cU.H)()], FU = [(0, cU.H)()], PU = [(0, cU.H)()], IU = [(0, cU.H)()], (0, EU.h)(UU, null, IU, {
+          kind: "getter",
+          name: "isBlocking",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "isBlocking" in UU,
+            get: UU => UU.isBlocking
+          },
+          metadata: XU
+        }, null, xU), (0, EU.h)(null, null, pU, {
+          kind: "field",
+          name: "url",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "url" in UU,
+            get: UU => UU.url,
+            set: (UU, pU) => {
+              UU.url = pU
+            }
+          },
+          metadata: XU
+        }, zU, BU), (0, EU.h)(null, null, aU, {
+          kind: "field",
+          name: "uOffset",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uOffset" in UU,
+            get: UU => UU.uOffset,
+            set: (UU, pU) => {
+              UU.uOffset = pU
+            }
+          },
+          metadata: XU
+        }, uU, YU), (0, EU.h)(null, null, MU, {
+          kind: "field",
+          name: "vOffset",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "vOffset" in UU,
+            get: UU => UU.vOffset,
+            set: (UU, pU) => {
+              UU.vOffset = pU
+            }
+          },
+          metadata: XU
+        }, NU, LU), (0, EU.h)(null, null, rU, {
+          kind: "field",
+          name: "uScale",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uScale" in UU,
+            get: UU => UU.uScale,
+            set: (UU, pU) => {
+              UU.uScale = pU
+            }
+          },
+          metadata: XU
+        }, GU, SU), (0, EU.h)(null, null, TU, {
+          kind: "field",
+          name: "vScale",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "vScale" in UU,
+            get: UU => UU.vScale,
+            set: (UU, pU) => {
+              UU.vScale = pU
+            }
+          },
+          metadata: XU
+        }, iU, jU), (0, EU.h)(null, null, fU, {
+          kind: "field",
+          name: "uAng",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uAng" in UU,
+            get: UU => UU.uAng,
+            set: (UU, pU) => {
+              UU.uAng = pU
+            }
+          },
+          metadata: XU
+        }, eU, QU), (0, EU.h)(null, null, WU, {
+          kind: "field",
+          name: "vAng",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "vAng" in UU,
+            get: UU => UU.vAng,
+            set: (UU, pU) => {
+              UU.vAng = pU
+            }
+          },
+          metadata: XU
+        }, tU, JU), (0, EU.h)(null, null, qU, {
+          kind: "field",
+          name: "wAng",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wAng" in UU,
+            get: UU => UU.wAng,
+            set: (UU, pU) => {
+              UU.wAng = pU
+            }
+          },
+          metadata: XU
+        }, yU, kU), (0, EU.h)(null, null, lU, {
+          kind: "field",
+          name: "uRotationCenter",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "uRotationCenter" in UU,
+            get: UU => UU.uRotationCenter,
+            set: (UU, pU) => {
+              UU.uRotationCenter = pU
+            }
+          },
+          metadata: XU
+        }, oU, gU), (0, EU.h)(null, null, RU, {
+          kind: "field",
+          name: "vRotationCenter",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "vRotationCenter" in UU,
+            get: UU => UU.vRotationCenter,
+            set: (UU, pU) => {
+              UU.vRotationCenter = pU
+            }
+          },
+          metadata: XU
+        }, mU, wU), (0, EU.h)(null, null, FU, {
+          kind: "field",
+          name: "wRotationCenter",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "wRotationCenter" in UU,
+            get: UU => UU.wRotationCenter,
+            set: (UU, pU) => {
+              UU.wRotationCenter = pU
+            }
+          },
+          metadata: XU
+        }, OU, Up), (0, EU.h)(null, null, PU, {
+          kind: "field",
+          name: "homogeneousRotationInUVTransform",
+          static: !1,
+          private: !1,
+          access: {
+            has: UU => "homogeneousRotationInUVTransform" in UU,
+            get: UU => UU.homogeneousRotationInUVTransform,
+            set: (UU, pU) => {
+              UU.homogeneousRotationInUVTransform = pU
+            }
+          },
+          metadata: XU
+        }, pp, ap), XU && Object.defineProperty(UU, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: XU
+        })
+      })(), UU.SerializeBuffers = !0, UU.ForceSerializeBuffers = !1, UU.OnTextureLoadErrorObservable = new XU.d, UU._SerializeInternalTextureUniqueId = !1, UU._CubeTextureParser = (UU, pU, aU) => {
+        throw (0, hU.g)("CubeTexture")
+      }, UU._CreateMirror = (UU, pU, aU, EU) => {
+        throw (0, hU.g)("MirrorTexture")
+      }, UU._CreateRenderTargetTexture = (UU, pU, aU, EU, cU) => {
+        throw (0, hU.g)("RenderTargetTexture")
+      }, UU.NEAREST_SAMPLINGMODE = 1, UU.NEAREST_NEAREST_MIPLINEAR = 8, UU.BILINEAR_SAMPLINGMODE = 2, UU.LINEAR_LINEAR_MIPNEAREST = 11, UU.TRILINEAR_SAMPLINGMODE = 3, UU.LINEAR_LINEAR_MIPLINEAR = 3, UU.NEAREST_NEAREST_MIPNEAREST = 4, UU.NEAREST_LINEAR_MIPNEAREST = 5, UU.NEAREST_LINEAR_MIPLINEAR = 6, UU.NEAREST_LINEAR = 7, UU.NEAREST_NEAREST = 1, UU.LINEAR_NEAREST_MIPNEAREST = 9, UU.LINEAR_NEAREST_MIPLINEAR = 10, UU.LINEAR_LINEAR = 2, UU.LINEAR_NEAREST = 12, UU.EXPLICIT_MODE = 0, UU.SPHERICAL_MODE = 1, UU.PLANAR_MODE = 2, UU.CUBIC_MODE = 3, UU.PROJECTION_MODE = 4, UU.SKYBOX_MODE = 5, UU.INVCUBIC_MODE = 6, UU.EQUIRECTANGULAR_MODE = 7, UU.FIXED_EQUIRECTANGULAR_MODE = 8, UU.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, UU.CLAMP_ADDRESSMODE = 0, UU.WRAP_ADDRESSMODE = 1, UU.MIRROR_ADDRESSMODE = 2, UU.UseSerializedUrlIfAny = !1, UU
+    })()
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

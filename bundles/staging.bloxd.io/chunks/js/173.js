@@ -1,19 +1,39 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  10341: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => TD,
-      g: () => mD,
-      k: () => kD
+  10426: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => rU,
+      D: () => nU,
+      F: () => VU,
+      I: () => bU,
+      L: () => KU,
+      d: () => dU,
+      g: () => DU,
+      i: () => AU,
+      m: () => HU,
+      n: () => sU,
+      r: () => hU,
+      s: () => cU,
+      w: () => XU,
+      x: () => vU
     });
-    var cD = aD(1144);
-    class mD extends Error {
-      constructor(DD) {
-        super("The game server didn't answer in time"), this.leg = DD, this.name = "SeatRequestTimedOut"
+    var EU = aU(1182);
+    const cU = 1e3,
+      XU = 500,
+      dU = 2500,
+      HU = 5e3,
+      sU = 2,
+      hU = 16e3,
+      DU = 250,
+      vU = 2e4,
+      AU = 8e3;
+    class nU extends Error {
+      constructor(UU) {
+        super("The game server didn't answer in time"), this.leg = UU, this.name = "SeatRequestTimedOut"
       }
     }
-    const kD = new class {
+    class MU {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -23,175 +43,260 @@ export const modules = {
       answer() {
         this.answers++
       }
+      get awaited() {
+        return this.waiting.size > 0
+      }
       add() {
         this.count++;
-        for (const DD of this.waiting) DD()
+        for (const UU of this.waiting) UU()
       }
       remove() {
         this.count--
       }
-      whenSlow(DD) {
-        return this.count > 0 || DD.aborted ? Promise.resolve(!DD.aborted) : new Promise((ED => {
-          const aD = () => {
-            this.waiting.delete(aD), ED(!DD.aborted)
+      whenSlow(UU) {
+        return this.count > 0 || UU.aborted ? Promise.resolve(!UU.aborted) : new Promise((pU => {
+          const aU = () => {
+            this.waiting.delete(aU), pU(!UU.aborted)
           };
-          this.waiting.add(aD), DD.addEventListener("abort", aD, {
+          this.waiting.add(aU), UU.addEventListener("abort", aU, {
             once: !0
           })
         }))
       }
-    };
-    class TD {
-      constructor(DD) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new cD.c(45e3, DD), this.slow = new cD.c(8e3, (() => {
-          this.countedSlow = !0, kD.add()
+    }
+    const KU = new MU,
+      VU = new MU,
+      bU = new MU;
+    class CU {
+      constructor(UU, pU, aU) {
+        this.legs = pU, this.countdown = void 0, this.stopped = !1, this.counted = !1, this.countdown = new EU.b(UU, (() => {
+          void 0 !== aU ? this.countdown = new EU.b(DU, (() => {
+            pU.awaited && aU(), setTimeout((() => {
+              this.count()
+            }), 0)
+          })) : this.count()
         }))
       }
-      restart() {
-        kD.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+      count() {
+        this.stopped || (this.counted = !0, this.legs.add())
       }
       stop() {
-        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
+        this.stopped = !0, this.countdown.stop(), this.counted && (this.counted = !1, this.legs.remove())
+      }
+    }
+    class rU {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "socket",
+          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.readAnswers = aU, this.timeout = void 0, this.slow = new CU(8e3, KU), this.quiet = void 0, this.silentRoom = null, this.stopped = !1, this.timeout = new EU.b(45e3, (() => {
+          this.readAnswers(), UU()
+        })), this.quiet = "seat" === pU ? new CU(cU, VU) : null
+      }
+      stop() {
+        var UU, pU;
+        this.stopped = !0, this.timeout.stop(), this.slow.stop(), null === (UU = this.quiet) || void 0 === UU || UU.stop(), null === (pU = this.silentRoom) || void 0 === pU || pU.stop()
+      }
+      heard() {
+        VU.answer()
       }
       answered() {
-        this.stop(), kD.answer()
+        this.stop(), KU.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), kD.answer()
-      }
-      uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, kD.remove())
+        this.slow.stop(), KU.answer(), this.stopped || (this.silentRoom = new CU(8e3, bU, this.readAnswers))
       }
     }
   },
-  42569: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD,
-      g: () => nD,
-      h: () => vD,
-      l: () => TD,
-      m: () => sD,
-      n: () => ID
+  42790: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU,
+      f: () => sU,
+      j: () => HU,
+      l: () => dU,
+      m: () => hU,
+      n: () => DU
     });
-    var cD = aD(879);
-    const mD = 32 * aD(42308).e,
-      kD = 6144,
-      TD = 4608,
-      vD = 512,
-      nD = function() {
-        const DD = yD(cD.f.maxChunkHorizAddDistance + 1, cD.f.maxChunkVertAddDistance + 1);
-        let ED = DD;
-        for (; uD(ED) < DD;) ED++;
-        return ED
+    var EU = aU(951);
+    const cU = 32 * aU(42514).e,
+      XU = 6144,
+      dU = 4608,
+      HU = 512,
+      sU = function() {
+        const UU = AU(EU.f.maxChunkHorizAddDistance + 1, EU.f.maxChunkVertAddDistance + 1);
+        let pU = UU;
+        for (; vU(pU) < UU;) pU++;
+        return pU
       }();
 
-    function sD(DD) {
-      return Math.floor(mD * DD / kD)
+    function hU(UU) {
+      return Math.floor(cU * UU / XU)
     }
 
-    function ID(DD) {
-      const ED = uD(DD);
-      let aD = cD.f.maxChunkHorizAddDistance,
-        mD = cD.f.maxChunkVertAddDistance;
-      if (yD(aD + 1, mD + 1) <= ED) return null;
-      for (; yD(aD + 1, mD + 1) > ED && (aD > 0 || mD > 0);) aD > mD ? aD-- : mD--;
+    function DU(UU) {
+      const pU = vU(UU);
+      let aU = EU.f.maxChunkHorizAddDistance,
+        cU = EU.f.maxChunkVertAddDistance;
+      if (AU(aU + 1, cU + 1) <= pU) return null;
+      for (; AU(aU + 1, cU + 1) > pU && (aU > 0 || cU > 0);) aU > cU ? aU-- : cU--;
       return {
-        horizontal: aD,
-        vertical: mD
+        horizontal: aU,
+        vertical: cU
       }
     }
 
-    function uD(DD) {
-      return DD - Math.floor(DD / 6)
+    function vU(UU) {
+      return UU - Math.floor(UU / 6)
     }
 
-    function yD(DD, ED) {
-      const aD = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && ED >= 2 && DD >= 2.5,
-        cD = Math.max(DD, ED);
-      let mD = 0;
-      for (let kD = -cD; kD <= cD; kD++)
-        for (let TD = -cD; TD <= cD; TD++)
-          for (let vD = -cD; vD <= cD; vD++) SD(DD, ED, kD, aD && 1 === Math.abs(TD) ? 0 : TD, vD) && mD++;
-      return mD
+    function AU(UU, pU) {
+      const aU = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && pU >= 2 && UU >= 2.5,
+        EU = Math.max(UU, pU);
+      let cU = 0;
+      for (let XU = -EU; XU <= EU; XU++)
+        for (let dU = -EU; dU <= EU; dU++)
+          for (let HU = -EU; HU <= EU; HU++) nU(UU, pU, XU, aU && 1 === Math.abs(dU) ? 0 : dU, HU) && cU++;
+      return cU
     }
 
-    function SD(DD, ED, aD, cD, mD) {
-      const kD = aD * aD + mD * mD;
-      return DD === ED ? kD + cD * cD <= DD * DD : DD > ED ? Math.abs(cD) <= ED && kD + cD * cD <= DD * DD : kD <= DD * DD && kD + cD * cD <= ED * ED
+    function nU(UU, pU, aU, EU, cU) {
+      const XU = aU * aU + cU * cU;
+      return UU === pU ? XU + EU * EU <= UU * UU : UU > pU ? Math.abs(EU) <= pU && XU + EU * EU <= UU * UU : XU <= UU * UU && XU + EU * EU <= pU * pU
     }
   },
-  42580: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => GD,
-      g: () => MD,
-      j: () => bD,
-      k: () => PD,
-      p: () => SD
+  10439: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => HU,
+      d: () => hU,
+      g: () => XU,
+      k: () => dU,
+      m: () => cU,
+      q: () => nU,
+      t: () => DU,
+      v: () => sU,
+      w: () => AU,
+      z: () => vU
     });
-    var cD = aD(42308),
-      mD = aD(42569);
-    const kD = 64 * cD.b,
-      TD = 40 * cD.e,
-      vD = 36 * cD.e,
-      nD = 20 * cD.e,
-      sD = 2 * cD.e,
-      ID = 5 * cD.e,
-      uD = 3 * cD.e;
+    var EU = aU(2618);
+    const cU = new Uint8Array([12]),
+      XU = 2e3,
+      dU = 257;
 
-    function yD(DD) {
-      return "footprint" !== DD && "gcPressure" !== DD
+    function HU(UU) {
+      const pU = new Uint8Array(4);
+      return new DataView(pU.buffer).setUint32(0, UU, !0), pU
+    }
+    class sU extends Error {
+      constructor() {
+        super("the game was left while it reconnected"), this.name = "AbortError"
+      }
+    }
+    class hU extends Error {
+      constructor(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          cU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(UU), this.stage = pU, this.code = aU, this.serverText = EU, this.socketOpened = cU, this.name = "JoinError"
+      }
+    }
+    class DU extends Error {
+      constructor(UU) {
+        super(UU), this.final = !0, this.name = "ResumeRefusedError"
+      }
+    }
+    class vU extends Error {
+      constructor(UU) {
+        super((0, EU.h)(UU), {
+          cause: UU
+        }), this.name = "TrafficCheckError"
+      }
+    }
+    class AU extends Error {
+      constructor(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(UU, {
+          cause: aU
+        }), this.networkLost = pU, this.httpStatus = EU, this.name = "SeatRequestError"
+      }
+    }
+    class nU extends Error {
+      constructor(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(UU), this.code = pU, this.serverText = aU, this.name = "MatchmakeError"
+      }
+    }
+  },
+  42805: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => FU,
+      g: () => WU,
+      k: () => rU,
+      o: () => lU,
+      q: () => nU
+    });
+    var EU = aU(42514),
+      cU = aU(42790);
+    const XU = 64 * EU.b,
+      dU = 40 * EU.e,
+      HU = 36 * EU.e,
+      sU = 20 * EU.e,
+      hU = 2 * EU.e,
+      DU = 5 * EU.e,
+      vU = 3 * EU.e;
+
+    function AU(UU) {
+      return "footprint" !== UU && "gcPressure" !== UU
     }
 
-    function SD(DD) {
-      return yD(DD) ? "wasm memory was refused" : "gcPressure" === DD ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function nU(UU) {
+      return AU(UU) ? "wasm memory was refused" : "gcPressure" === UU ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const CD = 2 * cD.e,
-      FD = 4 * cD.e,
-      jD = 35 * cD.e + CD + FD,
-      VD = 6.5 * cD.e,
-      eD = 132.5 * cD.b;
+    const MU = 2 * EU.e,
+      KU = 4 * EU.e,
+      VU = 35 * EU.e + MU + KU,
+      bU = 6.5 * EU.e,
+      CU = 132.5 * EU.b;
 
-    function bD(DD) {
-      const ED = VD + (0, mD.m)(DD) + DD * eD;
-      return Math.ceil((2 * jD + ED) / kD) * kD
+    function rU(UU) {
+      const pU = bU + (0, cU.m)(UU) + UU * CU;
+      return Math.ceil((2 * VU + pU) / XU) * XU
     }
-    bD(mD.d), cD.e, cD.e, cD.e, cD.e, cD.e;
-    const WD = {
-        targetBytes: TD,
-        leastBytes: nD
+    rU(cU.d), EU.e, EU.e, EU.e, EU.e, EU.e;
+    const TU = {
+        targetBytes: dU,
+        leastBytes: sU
       },
-      wD = {
-        targetBytes: vD,
-        leastBytes: nD
+      fU = {
+        targetBytes: HU,
+        leastBytes: sU
       };
 
-    function MD(DD) {
-      return DD >= mD.d ? WD : wD
+    function WU(UU) {
+      return UU >= cU.d ? TU : fU
     }
-    const AD = 2 * kD;
+    const qU = 2 * XU;
 
-    function PD(DD, ED, aD) {
-      return DD + ED + AD > aD
+    function lU(UU, pU, aU) {
+      return UU + pU + qU > aU
     }
-    const ND = {
+    const RU = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? DD => {
-        requestIdleCallback(DD)
+      requestIdle: "function" === typeof requestIdleCallback ? UU => {
+        requestIdleCallback(UU)
       } : null
     };
-    class GD {
-      constructor(DD, ED, aD) {
-        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ND;
-        this.memory = DD, this.readPeakStoredChunks = ED, this.onError = aD, this.clock = cD, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class FU {
+      constructor(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RU;
+        this.memory = UU, this.readPeakStoredChunks = pU, this.onError = aU, this.clock = EU, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.shedUntilBallast = !1, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(DD, ED, aD) {
+      setShed(UU, pU, aU) {
         this.shedding = {
-          shed: DD,
-          report: ED,
-          readDistanceInUse: aD
+          shed: UU,
+          report: pU,
+          readDistanceInUse: aU
         }
       }
       setShedUntilBallast() {
@@ -203,206 +308,206 @@ export const modules = {
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(DD) {
-        this.footprint = DD
+      setFootprint(UU) {
+        this.footprint = UU
       }
-      setGcPressure(DD) {
+      setGcPressure(UU) {
         this.gcPressure = {
-          highEpisode: DD,
+          highEpisode: UU,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(DD) {
-        this.ceilingBytes = DD, this.call((() => {
-          this.memory.setCeiling(DD)
+      setCeiling(UU) {
+        this.ceilingBytes = UU, this.call((() => {
+          this.memory.setCeiling(UU)
         }), void 0)
       }
-      ceilingMayRefuse(DD, ED) {
-        var aD;
-        return PD(this.memory.memoryBytes(), DD, null !== (aD = this.ceilingBytes) && void 0 !== aD ? aD : ED)
+      ceilingMayRefuse(UU, pU) {
+        var aU;
+        return lU(this.memory.memoryBytes(), UU, null !== (aU = this.ceilingBytes) && void 0 !== aU ? aU : pU)
       }
-      reserveAtJoin(DD) {
+      reserveAtJoin(UU) {
         let {
-          targetBytes: ED,
-          leastBytes: aD
-        } = DD;
-        const cD = this.memory.memoryBytes(),
-          mD = cD + aD,
-          kD = Math.max(ED + (this.ballastOn() ? ID : 0), mD),
-          TD = this.call((() => this.memory.reserveUpFront(kD) ? "target" : kD > mD && this.memory.reserveUpFront(mD) ? "least" : "none"), "none");
+          targetBytes: pU,
+          leastBytes: aU
+        } = UU;
+        const EU = this.memory.memoryBytes(),
+          cU = EU + aU,
+          XU = Math.max(pU + (this.ballastOn() ? DU : 0), cU),
+          dU = this.call((() => this.memory.reserveUpFront(XU) ? "target" : XU > cU && this.memory.reserveUpFront(cU) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== TD) {
-          const DD = "least" === TD ? `took ${mD} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${kD} bytes was refused at ${cD} bytes; ${DD}`)
+        if ("target" !== dU) {
+          const UU = "least" === dU ? `took ${cU} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${XU} bytes was refused at ${EU} bytes; ${UU}`)
         }
-        return this.joinReserveTaken = TD, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== TD && this.shedFor("joinReserve"), "none" !== TD
+        return this.joinReserveTaken = dU, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== dU && this.shedFor("joinReserve"), "none" !== dU
       }
       afterFrame() {
         if (this.stopped) return;
-        const DD = this.clock.now(),
-          ED = null !== this.stepsHeldUntil && DD >= this.stepsHeldUntil;
-        if (ED && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && DD >= this.ballastCheckAt) {
-          const ED = this.takeBallast(DD);
+        const UU = this.clock.now(),
+          pU = null !== this.stepsHeldUntil && UU >= this.stepsHeldUntil;
+        if (pU && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && UU >= this.ballastCheckAt) {
+          const pU = this.takeBallast(UU);
           if (this.stopped) return;
-          if (0 === ED && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(DD), this.stopped)) return
+          if (0 === pU && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(UU), this.stopped)) return
         }
-        const aD = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          cD = ED && "now" === aD ? "none" : aD,
+        const aU = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          EU = pU && "now" === aU ? "none" : aU,
           {
-            requestIdle: mD
+            requestIdle: cU
           } = this.clock;
-        "now" === cD || null !== this.pendingSince && DD - this.pendingSince >= 500 ? this.step() : "idle" === cD && null === this.pendingSince && (null === mD ? this.step() : (this.pendingSince = DD, mD((() => {
+        "now" === EU || null !== this.pendingSince && UU - this.pendingSince >= 500 ? this.step() : "idle" === EU && null === this.pendingSince && (null === cU ? this.step() : (this.pendingSince = UU, cU((() => {
           null !== this.pendingSince && this.step()
-        })))), DD - this.statsAt >= 1e3 && (this.statsAt = DD, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(DD))
+        })))), UU - this.statsAt >= 1e3 && (this.statsAt = UU, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(UU))
       }
       refreshStats() {
         this.call((() => {
-          var DD, ED;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (ED = this.shedding.readDistanceInUse()) && void 0 !== ED ? ED : this.distanceInUse);
-          null === (DD = this.footprint) || void 0 === DD || DD.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var UU, pU;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (pU = this.shedding.readDistanceInUse()) && void 0 !== pU ? pU : this.distanceInUse);
+          null === (UU = this.footprint) || void 0 === UU || UU.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(DD, ED) {
-        this.noteWorker(`Mesh${DD}`, ED)
+      noteMeshWorker(UU, pU) {
+        this.noteWorker(`Mesh${UU}`, pU)
       }
-      meshWorkerGone(DD) {
-        this.workerGone(`Mesh${DD}`)
+      meshWorkerGone(UU) {
+        this.workerGone(`Mesh${UU}`)
       }
-      noteWorldgen(DD) {
-        this.noteWorker("Worldgen", DD)
+      noteWorldgen(UU) {
+        this.noteWorker("Worldgen", UU)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(DD, ED) {
-        const aD = this.workers.get(DD);
-        null !== aD && void 0 !== aD && aD.gone && (this.replacedRefusals.reserves += aD.stats.reservesRefused, this.replacedRefusals.allocations += aD.stats.allocationsRefused), this.workers.set(DD, {
-          stats: ED,
+      noteWorker(UU, pU) {
+        const aU = this.workers.get(UU);
+        null !== aU && void 0 !== aU && aU.gone && (this.replacedRefusals.reserves += aU.stats.reservesRefused, this.replacedRefusals.allocations += aU.stats.allocationsRefused), this.workers.set(UU, {
+          stats: pU,
           gone: !1
         })
       }
-      workerGone(DD) {
-        const ED = this.workers.get(DD);
-        ED && (ED.gone = !0)
+      workerGone(UU) {
+        const pU = this.workers.get(UU);
+        pU && (pU.gone = !0)
       }
       details() {
-        var DD, ED;
-        const aD = this.memory.memoryBytes(),
-          mD = {
-            wasmMemoryNow: `${(0,cD.g)(aD)} MiB`,
-            wasmMemoryMiB: String(Math.floor(aD / cD.e))
+        var UU, pU;
+        const aU = this.memory.memoryBytes(),
+          cU = {
+            wasmMemoryNow: `${(0,EU.i)(aU)} MiB`,
+            wasmMemoryMiB: String(Math.floor(aU / EU.e))
           };
-        null !== this.joinReserveTaken && (mD.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (mD.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const kD = this.main;
-        if (kD) {
-          mD.wasmMemoryMain = tD(kD);
-          const DD = Math.max(0, kD.peakLiveBytes - this.ballastPeakBytes),
-            ED = 0 === this.peakStoredChunks ? "-" : (DD / this.peakStoredChunks / cD.b).toFixed(1);
-          mD.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${ED} KiB`
+        null !== this.joinReserveTaken && (cU.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (cU.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const XU = this.main;
+        if (XU) {
+          cU.wasmMemoryMain = PU(XU);
+          const UU = Math.max(0, XU.peakLiveBytes - this.ballastPeakBytes),
+            pU = 0 === this.peakStoredChunks ? "-" : (UU / this.peakStoredChunks / EU.b).toFixed(1);
+          cU.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${pU} KiB`
         }
-        for (const [cD, {
-            stats: vD,
-            gone: nD
-          }] of this.workers) mD[`wasmMemory${cD}`] = tD(vD) + (nD ? " (gone)" : "");
-        const TD = null !== (DD = null === (ED = this.footprint) || void 0 === ED ? void 0 : ED.describe()) && void 0 !== DD ? DD : null;
-        return null !== TD && (mD.wasmMemoryFootprint = TD), mD
+        for (const [EU, {
+            stats: HU,
+            gone: sU
+          }] of this.workers) cU[`wasmMemory${EU}`] = PU(HU) + (sU ? " (gone)" : "");
+        const dU = null !== (UU = null === (pU = this.footprint) || void 0 === pU ? void 0 : pU.describe()) && void 0 !== UU ? UU : null;
+        return null !== dU && (cU.wasmMemoryFootprint = dU), cU
       }
       pageKillSnapshot() {
-        var DD, ED, aD, mD, kD;
-        let TD = (null !== (DD = null === (ED = this.main) || void 0 === ED ? void 0 : ED.reservesRefused) && void 0 !== DD ? DD : 0) + this.replacedRefusals.reserves,
-          vD = (null !== (aD = null === (mD = this.main) || void 0 === mD ? void 0 : mD.allocationsRefused) && void 0 !== aD ? aD : 0) + this.replacedRefusals.allocations;
+        var UU, pU, aU, cU, XU;
+        let dU = (null !== (UU = null === (pU = this.main) || void 0 === pU ? void 0 : pU.reservesRefused) && void 0 !== UU ? UU : 0) + this.replacedRefusals.reserves,
+          HU = (null !== (aU = null === (cU = this.main) || void 0 === cU ? void 0 : cU.allocationsRefused) && void 0 !== aU ? aU : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: cD
+            stats: EU
           }
-          of this.workers.values()) TD += cD.reservesRefused, vD += cD.allocationsRefused;
+          of this.workers.values()) dU += EU.reservesRefused, HU += EU.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, cD.g)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, cD.g)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, EU.i)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, EU.i)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: TD,
-          refusedAllocations: vD,
+          refusedReserves: dU,
+          refusedAllocations: HU,
           sheds: this.sheds,
-          ...null === (kD = this.footprint) || void 0 === kD ? void 0 : kD.snapshot()
+          ...null === (XU = this.footprint) || void 0 === XU ? void 0 : XU.snapshot()
         }
       }
       workersMemoryBytes() {
-        let DD = 0;
+        let UU = 0;
         for (const {
-            stats: ED,
-            gone: aD
+            stats: pU,
+            gone: aU
           }
-          of this.workers.values()) DD += aD ? 0 : ED.memoryBytes;
-        return DD
+          of this.workers.values()) UU += aU ? 0 : pU.memoryBytes;
+        return UU
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(DD) {
-        const ED = this.gcPressure;
-        if (null === ED) return;
-        if (null !== ED.nextAt || "undefined" !== typeof document && document.hidden || (ED.nextAt = DD + 6e4), null === ED.nextAt || DD < ED.nextAt) return;
+      checkGcPressure(UU) {
+        const pU = this.gcPressure;
+        if (null === pU) return;
+        if (null !== pU.nextAt || "undefined" !== typeof document && document.hidden || (pU.nextAt = UU + 6e4), null === pU.nextAt || UU < pU.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const aD = ED.highEpisode();
-        null !== aD && aD !== ED.shedEpisode && (ED.shedEpisode = aD, ED.nextAt = DD + 3e4, this.shedFor("gcPressure"))
+        const aU = pU.highEpisode();
+        null !== aU && aU !== pU.shedEpisode && (pU.shedEpisode = aU, pU.nextAt = UU + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.reserveStep(sD, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.reserveStep(hU, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
-      reserveStep(DD, ED) {
-        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(DD)), ED)
+      reserveStep(UU, pU) {
+        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(UU)), pU)
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(DD) {
+      takeBallast(UU) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return null;
-        this.ballastCheckAt = DD + 1e3;
-        const ED = this.call((() => this.memory.takeBallast()), 0);
-        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, ED), ED
+        this.ballastCheckAt = UU + 1e3;
+        const pU = this.call((() => this.memory.takeBallast()), 0);
+        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, pU), pU
       }
-      stepForBallast(DD) {
-        const ED = this.reserveStep(uD, !1);
-        this.stopped || (ED ? 0 !== this.takeBallast(DD) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
+      stepForBallast(UU) {
+        const pU = this.reserveStep(vU, !1);
+        this.stopped || (pU ? 0 !== this.takeBallast(UU) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(DD) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${DD}: frames grow on demand from here`)
+      stopSteps(UU) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${UU}: frames grow on demand from here`)
       }
-      shedFor(DD) {
+      shedFor(UU) {
         const {
-          shedding: ED
+          shedding: pU
         } = this;
-        if (null === ED) return;
+        if (null === pU) return;
         this.pendingSince = null;
-        const aD = this.call((() => ED.shed(DD)), null);
+        const aU = this.call((() => pU.shed(UU)), null);
         if (this.stopped) return;
-        if (null === aD) return void(yD(DD) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = aD, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const cD = "gcPressure" === DD ? ++this.gcSheds : this.sheds - this.gcSheds;
-        ED.report(DD, cD, this.details())
+        if (null === aU) return void(AU(UU) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = aU, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const EU = "gcPressure" === UU ? ++this.gcSheds : this.sheds - this.gcSheds;
+        pU.report(UU, EU, this.details())
       }
-      call(DD, ED) {
-        if (this.stopped) return ED;
+      call(UU, pU) {
+        if (this.stopped) return pU;
         try {
-          return DD()
-        } catch (aD) {
-          return this.stop(), this.onError(aD), ED
+          return UU()
+        } catch (aU) {
+          return this.stop(), this.onError(aU), pU
         }
       }
     }
 
-    function tD(DD) {
-      const ED = (DD, ED) => `${DD}/${(0,cD.g)(ED)}`;
-      return `memory ${(0,cD.g)(DD.memoryBytes)} live ${(0,cD.g)(DD.liveBytes)} peak ${(0,cD.g)(DD.peakLiveBytes)} unused ${(0,cD.g)(DD.unusedBytes)} ceiling ${(0,cD.g)(DD.ceilingBytes)} MiB; grows upFront ${ED(DD.grows.upFront,DD.grownBytes.upFront)} ahead ${ED(DD.grows.ahead,DD.grownBytes.ahead)} inFrame ${ED(DD.grows.onDemandInFrame,DD.grownBytes.onDemandInFrame)} other ${ED(DD.grows.onDemand,DD.grownBytes.onDemand)}; refused reserves ${DD.reservesRefused} allocations ${DD.allocationsRefused}`
+    function PU(UU) {
+      const pU = (UU, pU) => `${UU}/${(0,EU.i)(pU)}`;
+      return `memory ${(0,EU.i)(UU.memoryBytes)} live ${(0,EU.i)(UU.liveBytes)} peak ${(0,EU.i)(UU.peakLiveBytes)} unused ${(0,EU.i)(UU.unusedBytes)} ceiling ${(0,EU.i)(UU.ceilingBytes)} MiB; grows upFront ${pU(UU.grows.upFront,UU.grownBytes.upFront)} ahead ${pU(UU.grows.ahead,UU.grownBytes.ahead)} inFrame ${pU(UU.grows.onDemandInFrame,UU.grownBytes.onDemandInFrame)} other ${pU(UU.grows.onDemand,UU.grownBytes.onDemand)}; refused reserves ${UU.reservesRefused} allocations ${UU.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

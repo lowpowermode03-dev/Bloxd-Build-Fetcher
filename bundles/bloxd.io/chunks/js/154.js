@@ -1,349 +1,362 @@
 export const id = 154;
 export const ids = [151, 154];
 export const modules = {
-  45410: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      LobbyManageView: () => wE
+  45590: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      LobbyManageView: () => Rp
     });
-    var cD = aD(70),
-      mD = aD(2040),
-      kD = aD(43475),
-      TD = aD(4989),
-      vD = aD(4991),
-      nD = aD(43316),
-      sD = aD(1399),
-      ID = aD.n(sD),
-      uD = aD(1522),
-      yD = aD(40131),
-      SD = aD(1911),
-      CD = aD(2025),
-      FD = aD(1178);
-    var jD = aD(2820),
-      VD = aD(4022),
-      eD = aD(2012),
-      bD = aD(43087),
-      WD = aD(4014),
-      wD = aD(3979),
-      MD = aD(2816),
-      AD = aD(43196),
-      PD = aD(2246),
-      ND = aD(6082),
-      GD = aD(43468),
-      tD = aD(2729),
-      KD = aD(2361),
-      HD = aD(1435);
+    var EU = aU(76),
+      cU = aU(2038),
+      XU = aU(43700),
+      dU = aU(5115),
+      HU = aU(5122),
+      sU = aU(43550),
+      hU = aU(1423),
+      DU = aU.n(hU),
+      vU = aU(1609),
+      AU = aU(40402),
+      nU = aU(1932),
+      MU = aU(2027),
+      KU = aU(1203);
 
-    function QD(DD) {
+    function VU(UU, pU) {
+      const [aU, cU] = (0, EU.useState)(UU), XU = aU >= pU;
+      return XU && aU !== 1 / 0 && cU(1 / 0), (0, EU.useLayoutEffect)((() => {
+        if (XU) return;
+        let UU = !0;
+        return (0, KU.f)().then((() => {
+          UU && cU((UU => UU + 1))
+        })), () => {
+          UU = !1
+        }
+      }), [aU, XU]), XU ? 1 / 0 : aU
+    }
+    var bU = aU(2820),
+      CU = aU(4053),
+      rU = aU(2018),
+      TU = aU(43335),
+      fU = aU(4038),
+      WU = aU(3986),
+      qU = aU(2815),
+      lU = aU(43456),
+      RU = aU(2243),
+      FU = aU(6170),
+      PU = aU(43691),
+      IU = aU(2716),
+      ZU = aU(2370),
+      xU = aU(1455);
+
+    function zU(UU) {
       let {
-        status: ED
-      } = DD;
-      return (0, HD.jsx)("span", {
-        className: ID()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !ED.ok
+        status: pU
+      } = UU;
+      return (0, xU.jsx)("span", {
+        className: DU()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !pU.ok
         }),
-        children: (0, HD.jsx)(tD.c, {
-          text: ED.text
+        children: (0, xU.jsx)(IU.c, {
+          text: pU.text
         })
       })
     }
 
-    function rD(DD) {
+    function BU(UU) {
       let {
-        names: ED,
-        cap: aD,
-        filterFrom: mD,
-        moreLabel: kD,
-        reveal: TD = null,
-        renderRow: vD
-      } = DD;
+        names: pU,
+        cap: aU,
+        filterFrom: cU,
+        moreLabel: XU,
+        reveal: dU = null,
+        renderRow: HU
+      } = UU;
       const {
-        t: nD
-      } = (0, uD.H)(), [sD, ID] = (0, cD.useState)(!1), [yD, CD] = (0, cD.useState)(""), FD = sD || null !== TD && ED.indexOf(TD) >= aD, jD = (FD || ED.length <= aD) && null !== mD && ED.length > mD, eD = yD.trim().toLowerCase();
-      let bD = FD ? ED : ED.slice(0, aD);
-      return jD && "" !== eD && (bD = bD.filter((DD => DD.toLowerCase().includes(eD)))), (0, HD.jsxs)(HD.Fragment, {
-        children: [jD && (0, HD.jsx)(KD.c, {
+        t: sU
+      } = (0, vU.J)(), [hU, DU] = (0, EU.useState)(!1), [AU, MU] = (0, EU.useState)(""), KU = hU || null !== dU && pU.indexOf(dU) >= aU, VU = (KU || pU.length <= aU) && null !== cU && pU.length > cU, bU = AU.trim().toLowerCase();
+      let rU = KU ? pU : pU.slice(0, aU);
+      return VU && "" !== bU && (rU = rU.filter((UU => UU.toLowerCase().includes(bU)))), (0, xU.jsxs)(xU.Fragment, {
+        children: [VU && (0, xU.jsx)(ZU.e, {
           className: "LobbyManageFilter",
-          placeholderText: nD("lobbyManage:findName"),
-          ariaLabel: nD("lobbyManage:findName"),
-          onValueChange: DD => {
-            CD(DD)
+          placeholderText: sU("lobbyManage:findName"),
+          ariaLabel: sU("lobbyManage:findName"),
+          onValueChange: UU => {
+            MU(UU)
           }
-        }), bD.length > 0 && (0, HD.jsx)("div", {
+        }), rU.length > 0 && (0, xU.jsx)("div", {
           className: "PlayerRows",
-          children: bD.map(((DD, ED) => vD(DD, bD.length - ED)))
-        }), !FD && ED.length > aD && (0, HD.jsx)("div", {
+          children: rU.map(((UU, pU) => HU(UU, rU.length - pU)))
+        }), !KU && pU.length > aU && (0, xU.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, HD.jsx)(VD.i, {
-            label: (0, HD.jsxs)(HD.Fragment, {
-              children: [kD, " ", (0, HD.jsx)(SD.e, {
+          children: (0, xU.jsx)(CU.f, {
+            label: (0, xU.jsxs)(xU.Fragment, {
+              children: [XU, " ", (0, xU.jsx)(nU.d, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              ID(!0)
+              DU(!0)
             }
           })
         })]
       })
     }
 
-    function qD(DD) {
+    function uU(UU) {
       let {
-        value: ED,
-        placeholder: aD,
-        ariaLabel: mD,
-        maxLength: kD,
-        wide: TD = !1,
-        onSave: vD
-      } = DD;
-      const nD = (0, cD.useRef)(null),
-        [sD, uD] = (0, cD.useState)(0),
-        yD = (0, cD.useRef)(!0),
-        SD = (0, cD.useRef)(null),
-        CD = (0, cD.useRef)({
-          value: ED,
-          onSave: vD
+        value: pU,
+        placeholder: aU,
+        ariaLabel: cU,
+        maxLength: XU,
+        wide: dU = !1,
+        onSave: HU
+      } = UU;
+      const sU = (0, EU.useRef)(null),
+        [hU, vU] = (0, EU.useState)(0),
+        AU = (0, EU.useRef)(!0),
+        nU = (0, EU.useRef)(null),
+        MU = (0, EU.useRef)({
+          value: pU,
+          onSave: HU
         });
-      CD.current = {
-        value: ED,
-        onSave: vD
+      MU.current = {
+        value: pU,
+        onSave: HU
       };
-      const FD = () => {
-        const DD = SD.current;
-        SD.current = null, null !== DD && DD !== CD.current.value && CD.current.onSave(DD).then((() => {
-          yD.current && uD((DD => DD + 1))
+      const KU = () => {
+        const UU = nU.current;
+        nU.current = null, null !== UU && UU !== MU.current.value && MU.current.onSave(UU).then((() => {
+          AU.current && vU((UU => UU + 1))
         }))
       };
-      return (0, cD.useEffect)((() => {
-        null === SD.current && nD.current && (nD.current.value = ED)
-      }), [ED, sD]), (0, cD.useEffect)((() => () => {
-        yD.current = !1, FD()
-      }), []), (0, HD.jsx)("div", {
-        className: ID()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: TD
+      return (0, EU.useEffect)((() => {
+        null === nU.current && sU.current && (sU.current.value = pU)
+      }), [pU, hU]), (0, EU.useEffect)((() => () => {
+        AU.current = !1, KU()
+      }), []), (0, xU.jsx)("div", {
+        className: DU()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: dU
         }),
-        onBlur: FD,
-        children: (0, HD.jsx)(KD.c, {
-          domRef: nD,
-          defaultValue: ED,
-          placeholderText: aD,
-          ariaLabel: mD,
-          maxLength: kD,
-          onValueChange: DD => {
-            SD.current = DD
+        onBlur: KU,
+        children: (0, xU.jsx)(ZU.e, {
+          domRef: sU,
+          defaultValue: pU,
+          placeholderText: aU,
+          ariaLabel: cU,
+          maxLength: XU,
+          onValueChange: UU => {
+            nU.current = UU
           },
-          onEnter: FD
+          onEnter: KU
         })
       })
     }
-    const BD = ["mod", "coOwner"],
-      JD = {
+    const YU = ["mod", "coOwner"],
+      NU = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function RD(DD) {
-      var ED, aD, kD, TD;
+    function LU(UU) {
+      var pU, aU, XU, dU;
       let {
-        name: vD,
-        place: sD,
-        openedIn: ID,
-        isYou: yD,
-        manage: CD,
-        hiddenNames: FD,
-        zIndex: jD
-      } = DD;
+        name: HU,
+        place: hU,
+        openedIn: DU,
+        isYou: AU,
+        manage: MU,
+        hiddenNames: KU,
+        zIndex: VU
+      } = UU;
       const {
-        t: VD,
-        selectedLanguage: tD
-      } = (0, uD.H)(), [KD, rD] = (0, cD.useState)(null), {
-        state: qD
-      } = CD, RD = `player:${vD}`, XD = (0, bD.j)(sD, null !== qD.gamemodes), oD = CD.statusOf(RD), LD = CD.isPending(RD), xD = (0, nD.c)(), iD = Date.now(), zD = DD => {
-        var ED, aD;
-        return null !== (ED = null === (aD = (DD => qD.roles.find((ED => ED.role === DD)))(DD)) || void 0 === aD ? void 0 : aD.label) && void 0 !== ED ? ED : DD
-      }, fD = DD => {
-        const ED = JD[DD];
-        return void 0 === ED ? void 0 : VD(ED)
-      }, lD = "here" === sD.section || "away" === sD.section ? sD.player : null, hD = null !== (ED = xD.get("role")) && void 0 !== ED ? ED : null === lD || void 0 === lD ? void 0 : lD.role, YD = "here" === sD.section ? sD.player.id : null, UD = (0, MD.e)(vD), pD = null === YD ? null !== (aD = (0, wD.b)(vD)) && void 0 !== aD ? aD : (0, AD.k)(vD, null) : (0, wD.h)(YD, vD).playerSocialPreview, gD = function() {
-        CD.send(...arguments)
-      }, ZD = (DD, ED) => {
-        xD.hold("role", DD, CD.send({
+        t: bU,
+        selectedLanguage: CU
+      } = (0, vU.J)(), [IU, ZU] = (0, EU.useState)(null), {
+        state: BU
+      } = MU, uU = `player:${HU}`, LU = (0, TU.e)(hU, null !== BU.gamemodes), GU = MU.statusOf(uU), SU = MU.isPending(uU), iU = (0, sU.g)(), jU = Date.now(), eU = UU => BU.roles.find((pU => pU.role === UU)), QU = UU => {
+        var pU, aU;
+        return null !== (pU = null === (aU = eU(UU)) || void 0 === aU ? void 0 : aU.label) && void 0 !== pU ? pU : UU
+      }, tU = UU => {
+        const pU = NU[UU];
+        return void 0 === pU ? void 0 : bU(pU)
+      }, JU = "here" === hU.section || "away" === hU.section ? hU.player : null, yU = null !== (pU = iU.get("role")) && void 0 !== pU ? pU : null === JU || void 0 === JU ? void 0 : JU.role, kU = "here" === hU.section ? hU.player.id : null, oU = (0, qU.b)(HU), gU = null === kU ? null !== (aU = (0, WU.e)(HU)) && void 0 !== aU ? aU : (0, lU.j)(HU, null) : (0, WU.i)(kU, HU).playerSocialPreview, mU = function() {
+        MU.send(...arguments)
+      }, wU = (UU, pU) => {
+        iU.hold("role", UU, MU.send({
           type: "setRole",
-          name: vD,
-          role: DD
-        }, RD, ED))
+          name: HU,
+          role: UU
+        }, uU, pU))
       };
-      let OD = null;
-      if ("ban" === (null === KD || void 0 === KD ? void 0 : KD.kind)) OD = VD("lobbyManageEntry:banConfirm", {
-        playerName: vD
+      let OU = null;
+      if ("ban" === (null === IU || void 0 === IU ? void 0 : IU.kind)) OU = bU("lobbyManageEntry:banConfirm", {
+        playerName: HU
       });
-      else if ("role" === (null === KD || void 0 === KD ? void 0 : KD.kind)) {
-        var dD;
-        OD = `${VD("lobbyManage:roleConfirm",{playerName:vD,role:zD(KD.role)})} ${null!==(dD=fD(KD.role))&&void 0!==dD?dD:""}`
-      } else if (oD) OD = (0, HD.jsx)(QD, {
-        status: oD
+      else if ("role" === (null === IU || void 0 === IU ? void 0 : IU.kind)) {
+        var Up;
+        OU = `${bU("lobbyManage:roleConfirm",{playerName:HU,role:QU(IU.role)})} ${null!==(Up=tU(IU.role))&&void 0!==Up?Up:""}`
+      } else if (GU) OU = (0, xU.jsx)(zU, {
+        status: GU
       });
-      else if (yD) OD = VD("lobbyManage:you");
-      else if ("here" === sD.section) "none" === sD.player.role && iD - sD.player.at < 6e5 && (OD = (0, GD.f)(VD, tD.code, "lobbyManage:joinedAgo", sD.player.at, iD));
-      else if ("away" === sD.section) {
-        if (sD.player.at > 0) {
-          const DD = "kicked" === sD.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          OD = (0, GD.f)(VD, tD.code, DD, sD.player.at, iD)
+      else if (AU) OU = bU("lobbyManage:you");
+      else if ("here" === hU.section) "none" === hU.player.role && jU - hU.player.at < 6e5 && (OU = (0, PU.c)(bU, CU.code, "lobbyManage:joinedAgo", hU.player.at, jU));
+      else if ("away" === hU.section) {
+        if (hU.player.at > 0) {
+          const UU = "kicked" === hU.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          OU = (0, PU.c)(bU, CU.code, UU, hU.player.at, jU)
         }
-      } else "banned" === sD.section ? null !== sD.bannedAt && (OD = (0, GD.f)(VD, tD.code, "lobbyManage:bannedAgo", sD.bannedAt, iD)) : "banned" === ID && (OD = VD("lobbyManageEntry:unbanned"));
-      return (0, HD.jsx)("div", {
+      } else "banned" === hU.section ? null !== hU.bannedAt && (OU = (0, PU.c)(bU, CU.code, "lobbyManage:bannedAgo", hU.bannedAt, jU)) : "banned" === DU && (OU = bU("lobbyManageEntry:unbanned"));
+      return (0, xU.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": vD,
-        children: (0, HD.jsxs)(WD.g, {
-          playerSocialPreview: pD,
-          isFriend: UD,
-          onFriendRemoved: DD => {
-            PD.b.removeFriendFromState(DD)
+        "data-lobby-manage-row": HU,
+        children: (0, xU.jsxs)(fU.h, {
+          playerSocialPreview: gU,
+          isFriend: oU,
+          onFriendRemoved: UU => {
+            RU.e.removeFriendFromState(UU)
           },
-          status: OD,
-          opensProfileCard: !yD && (0, wD.j)(!0, vD, FD),
-          zIndex: jD,
-          children: [null !== KD && (0, HD.jsxs)("div", {
+          status: OU,
+          opensProfileCard: !AU && (0, WU.l)(!0, HU, KU),
+          zIndex: VU,
+          children: [null !== IU && (0, xU.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === KD.kind && (0, HD.jsxs)(eD.R, {
+            children: ["ban" === IU.kind && (0, xU.jsxs)(rU.K, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                rD(null), gD({
+                ZU(null), mU({
                   type: "ban",
-                  name: vD
-                }, RD)
+                  name: HU
+                }, uU)
               },
-              children: [(0, HD.jsx)(SD.e, {
+              children: [(0, xU.jsx)(nU.d, {
                 name: "gavel"
-              }), (0, HD.jsx)("span", {
+              }), (0, xU.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: VD("lobbyManageEntry:ban")
+                children: bU("lobbyManageEntry:ban")
               })]
-            }), "role" === KD.kind && (0, HD.jsx)(eD.h, {
+            }), "role" === IU.kind && (0, xU.jsx)(rU.c, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: KD.role
+                value: IU.role
               },
               onClick: () => {
-                rD(null), ZD(KD.role)
+                ZU(null), wU(IU.role)
               },
-              children: VD("lobbyManage:makeRole", {
-                role: zD(KD.role)
+              children: bU("lobbyManage:makeRole", {
+                role: QU(IU.role)
               })
-            }), (0, HD.jsx)(eD.i, {
+            }), (0, xU.jsx)(rU.e, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                rD(null)
+                ZU(null)
               },
-              children: VD("general:cancel")
+              children: bU("general:cancel")
             })]
-          }), null === KD && (0, HD.jsxs)(HD.Fragment, {
-            children: [(0, HD.jsxs)("div", {
+          }), null === IU && (0, xU.jsxs)(xU.Fragment, {
+            children: [(0, xU.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [XD.gamemode && null !== lD && (0, HD.jsx)(ND.c, {
-                options: (null !== (kD = qD.gamemodes) && void 0 !== kD ? kD : []).map((DD => ({
-                  value: DD.value,
-                  label: (0, GD.e)(VD, DD.label, FD)
+              children: [LU.gamemode && null !== JU && (0, xU.jsx)(FU.d, {
+                options: (null !== (XU = BU.gamemodes) && void 0 !== XU ? XU : []).map((UU => ({
+                  value: UU.value,
+                  label: (0, PU.b)(bU, UU.label, KU)
                 }))),
-                value: null !== (TD = xD.get("gamemode")) && void 0 !== TD ? TD : lD.gamemode,
-                disabled: LD,
+                value: null !== (dU = iU.get("gamemode")) && void 0 !== dU ? dU : JU.gamemode,
+                disabled: SU,
                 revealOnOpen: !0,
-                onChange: DD => {
-                  (0, mD.reportAnalyticsClick)({
+                onChange: UU => {
+                  (0, cU.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: DD.value
-                  }), xD.hold("gamemode", DD.value, CD.send({
+                    value: UU.value
+                  }), iU.hold("gamemode", UU.value, MU.send({
                     type: "setGamemode",
-                    name: vD,
-                    gamemode: DD.value
-                  }, RD))
+                    name: HU,
+                    gamemode: UU.value
+                  }, uU))
                 }
-              }), XD.roles.length > 0 && null !== lD && (0, HD.jsx)(ND.c, {
-                options: [...qD.roles].reverse().filter((DD => XD.roles.includes(DD.role))).map((DD => ({
-                  value: DD.role,
-                  label: DD.label
+              }), LU.roles.length > 0 && null !== JU && (0, xU.jsx)(FU.d, {
+                options: [...BU.roles].reverse().filter((UU => LU.roles.includes(UU.role))).map((UU => ({
+                  value: UU.role,
+                  label: UU.label
                 }))),
-                value: "none" === hD ? void 0 : hD,
-                placeholder: VD("lobbyManageEntry:giveRole"),
-                disabled: LD,
+                value: "none" === yU ? void 0 : yU,
+                placeholder: bU("lobbyManageEntry:giveRole"),
+                disabled: SU,
                 revealOnOpen: !0,
-                onChange: DD => {
-                  var ED;
-                  (ED = DD.value) !== (null === lD || void 0 === lD ? void 0 : lD.role) && (BD.includes(ED) ? rD({
+                onChange: UU => {
+                  var pU;
+                  (pU = UU.value) !== (null === JU || void 0 === JU ? void 0 : JU.role) && (YU.includes(pU) ? ZU({
                     kind: "role",
-                    role: ED
-                  }) : ((0, mD.reportAnalyticsClick)({
+                    role: pU
+                  }) : ((0, cU.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: ED
-                  }), ZD(ED, fD(ED))))
+                    value: pU
+                  }), wU(pU, tU(pU))))
                 }
-              }), null !== XD.fixedRole && (0, HD.jsx)("div", {
+              }), null !== LU.fixedRole && (0, xU.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: zD(XD.fixedRole)
+                children: QU(LU.fixedRole)
               })]
-            }), (0, HD.jsxs)("div", {
+            }), (0, xU.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [XD.kick && (0, HD.jsxs)(eD.i, {
+              children: [LU.kick && (0, xU.jsxs)(rU.e, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${VD("lobbyManageEntry:kick")} ${vD}`,
-                disabled: LD,
+                ariaLabel: `${bU("lobbyManageEntry:kick")} ${HU}`,
+                disabled: SU,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  gD({
+                  mU({
                     type: "kick",
-                    name: vD
-                  }, RD)
+                    name: HU
+                  }, uU)
                 },
-                children: [(0, HD.jsx)(SD.e, {
+                children: [(0, xU.jsx)(nU.d, {
                   name: "person-falling-burst"
-                }), (0, HD.jsx)("span", {
+                }), (0, xU.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: VD("lobbyManageEntry:kick")
+                  children: bU("lobbyManageEntry:kick")
                 })]
-              }), XD.ban && (0, HD.jsxs)(eD.U, {
+              }), LU.ban && (0, xU.jsxs)(rU.O, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${VD("lobbyManageEntry:ban")} ${vD}`,
-                disabled: LD,
+                ariaLabel: `${bU("lobbyManageEntry:ban")} ${HU}`,
+                disabled: SU,
                 padDestructive: !0,
                 onClick: () => {
-                  rD({
+                  ZU({
                     kind: "ban"
                   })
                 },
-                children: [(0, HD.jsx)(SD.e, {
+                children: [(0, xU.jsx)(nU.d, {
                   name: "gavel"
-                }), (0, HD.jsx)("span", {
+                }), (0, xU.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: VD("lobbyManageEntry:ban")
+                  children: bU("lobbyManageEntry:ban")
                 })]
-              }), XD.unban && (0, HD.jsxs)(eD.i, {
+              }), LU.unban && (0, xU.jsxs)(rU.e, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${VD("lobbyManageEntry:unban")} ${vD}`,
-                disabled: LD,
+                ariaLabel: `${bU("lobbyManageEntry:unban")} ${HU}`,
+                disabled: SU,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  gD({
+                  mU({
                     type: "unban",
-                    name: vD
-                  }, RD)
+                    name: HU
+                  }, uU)
                 },
-                children: [(0, HD.jsx)(SD.e, {
+                children: [(0, xU.jsx)(nU.d, {
                   name: "user-unlock"
-                }), (0, HD.jsx)("span", {
+                }), (0, xU.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: VD("lobbyManageEntry:unban")
+                  children: bU("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -351,773 +364,780 @@ export const modules = {
         })
       })
     }
-    var XD = aD(4036);
+    var GU = aU(4070);
 
-    function oD(DD) {
-      var ED, aD, mD, kD;
+    function SU(UU) {
+      var pU, aU, cU, XU;
       let {
-        manage: TD,
-        focusRequest: vD,
-        onFocused: nD
-      } = DD;
+        manage: dU,
+        focusRequest: HU,
+        onFocused: sU
+      } = UU;
       const {
-        t: sD
-      } = (0, uD.H)(), ID = (0, jD.j)("players"), yD = (0, jD.j)("hiddenPlayerNames"), CD = (0, cD.useRef)(null), {
-        state: FD
-      } = TD, WD = null === ID.localId ? null : null !== (ED = null === (aD = ID.byId[ID.localId]) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : null, [wD] = (0, cD.useState)((() => (0, bD.r)(FD, WD))), MD = (0, bD.m)(wD, FD, WD), [AD, PD] = (0, cD.useState)(!1), ND = (0, bD.g)(FD, WD), GD = TD.statusOf("kickAll");
-      (0, cD.useEffect)((() => {
-        var DD, ED;
-        if (null === vD) return;
-        const aD = null === (DD = CD.current) || void 0 === DD ? void 0 : DD.querySelector(`[data-lobby-manage-row="${CSS.escape(vD.name)}"]`);
-        null === aD || void 0 === aD || aD.scrollIntoView({
+        t: hU
+      } = (0, vU.J)(), DU = (0, bU.l)("players"), AU = (0, bU.l)("hiddenPlayerNames"), MU = (0, EU.useRef)(null), {
+        state: KU
+      } = dU, VU = null === DU.localId ? null : null !== (pU = null === (aU = DU.byId[DU.localId]) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : null, [fU] = (0, EU.useState)((() => (0, TU.p)(KU, VU))), WU = (0, TU.j)(fU, KU, VU), [qU, lU] = (0, EU.useState)(!1), RU = (0, TU.d)(KU, VU), FU = dU.statusOf("kickAll");
+      (0, EU.useEffect)((() => {
+        var UU, pU;
+        if (null === HU) return;
+        const aU = null === (UU = MU.current) || void 0 === UU ? void 0 : UU.querySelector(`[data-lobby-manage-row="${CSS.escape(HU.name)}"]`);
+        null === aU || void 0 === aU || aU.scrollIntoView({
           block: "center"
-        }), null === aD || void 0 === aD || null === (ED = aD.querySelector(".ProfilePreview")) || void 0 === ED || ED.focus({
+        }), null === aU || void 0 === aU || null === (pU = aU.querySelector(".ProfilePreview")) || void 0 === pU || pU.focus({
           preventScroll: !0
-        }), nD(vD.seq)
-      }), [null === vD || void 0 === vD ? void 0 : vD.seq]);
-      const tD = DD => (ED, aD) => (0, HD.jsx)(RD, {
-        name: ED,
-        place: (0, bD.c)(FD, ED),
-        openedIn: DD,
-        isYou: ED === WD,
-        manage: TD,
-        hiddenNames: yD,
-        zIndex: aD
-      }, ED);
-      return (0, HD.jsxs)("div", {
-        ref: CD,
+        }), sU(HU.seq)
+      }), [null === HU || void 0 === HU ? void 0 : HU.seq]);
+      const PU = UU => (pU, aU) => (0, xU.jsx)(LU, {
+        name: pU,
+        place: (0, TU.c)(KU, pU),
+        openedIn: UU,
+        isYou: pU === VU,
+        manage: dU,
+        hiddenNames: AU,
+        zIndex: aU
+      }, pU);
+      return (0, xU.jsxs)("div", {
+        ref: MU,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [MD.here.length > 0 && (0, HD.jsxs)(XD.c, {
+        children: [WU.here.length > 0 && (0, xU.jsxs)(GU.b, {
           className: "LobbyManageBox",
-          children: [(0, HD.jsxs)("div", {
+          children: [(0, xU.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, HD.jsx)(VD.i, {
-              label: sD("lobbyManage:here"),
-              meta: FD.here.length
-            }), ND >= bD.p && !AD && (0, HD.jsxs)(eD.U, {
+            children: [(0, xU.jsx)(CU.f, {
+              label: hU("lobbyManage:here"),
+              meta: KU.here.length
+            }), RU >= TU.m && !qU && (0, xU.jsxs)(rU.O, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: TD.isPending("kickAll"),
+              disabled: dU.isPending("kickAll"),
               onClick: () => {
-                PD(!0)
+                lU(!0)
               },
-              children: [(0, HD.jsx)(SD.e, {
+              children: [(0, xU.jsx)(nU.d, {
                 name: "person-falling-burst"
-              }), " ", sD("lobbyManage:kickAll")]
+              }), " ", hU("lobbyManage:kickAll")]
             })]
-          }), AD && ND >= bD.p && (0, HD.jsxs)("div", {
+          }), qU && RU >= TU.m && (0, xU.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, HD.jsx)("span", {
+            children: [(0, xU.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: sD("lobbyManage:kickAllConfirm", {
-                count: ND
+              children: hU("lobbyManage:kickAllConfirm", {
+                count: RU
               })
-            }), (0, HD.jsxs)("div", {
+            }), (0, xU.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, HD.jsx)(eD.R, {
+              children: [(0, xU.jsx)(rU.K, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  PD(!1), TD.send({
+                  lU(!1), dU.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: sD("lobbyManage:kickAll")
-              }), (0, HD.jsx)(eD.i, {
+                children: hU("lobbyManage:kickAll")
+              }), (0, xU.jsx)(rU.e, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  PD(!1)
+                  lU(!1)
                 },
-                children: sD("general:cancel")
+                children: hU("general:cancel")
               })]
             })]
-          }), GD && (0, HD.jsx)("div", {
+          }), FU && (0, xU.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, HD.jsx)(QD, {
-              status: GD
+            children: (0, xU.jsx)(zU, {
+              status: FU
             })
-          }), (0, HD.jsx)(rD, {
-            names: MD.here,
-            cap: MD.here.length,
+          }), (0, xU.jsx)(BU, {
+            names: WU.here,
+            cap: WU.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: tD("here")
+            renderRow: PU("here")
           })]
-        }), MD.away.length > 0 && (0, HD.jsxs)(XD.c, {
+        }), WU.away.length > 0 && (0, xU.jsxs)(GU.b, {
           className: "LobbyManageBox",
-          children: [(0, HD.jsx)(VD.i, {
-            label: sD("lobbyManage:notHere"),
-            meta: MD.away.length
-          }), (0, HD.jsx)(rD, {
-            names: MD.away,
+          children: [(0, xU.jsx)(CU.f, {
+            label: hU("lobbyManage:notHere"),
+            meta: WU.away.length
+          }), (0, xU.jsx)(BU, {
+            names: WU.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: sD("lobbyManage:allCount", {
-              count: MD.away.length
+            moreLabel: hU("lobbyManage:allCount", {
+              count: WU.away.length
             }),
-            reveal: null !== (mD = null === vD || void 0 === vD ? void 0 : vD.name) && void 0 !== mD ? mD : null,
-            renderRow: tD("away")
+            reveal: null !== (cU = null === HU || void 0 === HU ? void 0 : HU.name) && void 0 !== cU ? cU : null,
+            renderRow: PU("away")
           })]
-        }), MD.banned.length > 0 && (0, HD.jsxs)(XD.c, {
+        }), WU.banned.length > 0 && (0, xU.jsxs)(GU.b, {
           className: "LobbyManageBox",
-          children: [(0, HD.jsx)(VD.i, {
-            label: sD("lobbyManage:banned"),
-            meta: MD.banned.length
-          }), (0, HD.jsx)(rD, {
-            names: MD.banned,
+          children: [(0, xU.jsx)(CU.f, {
+            label: hU("lobbyManage:banned"),
+            meta: WU.banned.length
+          }), (0, xU.jsx)(BU, {
+            names: WU.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: sD("lobbyManage:allCount", {
-              count: MD.banned.length
+            moreLabel: hU("lobbyManage:allCount", {
+              count: WU.banned.length
             }),
-            reveal: null !== (kD = null === vD || void 0 === vD ? void 0 : vD.name) && void 0 !== kD ? kD : null,
-            renderRow: tD("banned")
+            reveal: null !== (XU = null === HU || void 0 === HU ? void 0 : HU.name) && void 0 !== XU ? XU : null,
+            renderRow: PU("banned")
           })]
         })]
       })
     }
-    var LD = aD(8726),
-      xD = aD(43177),
-      iD = aD(43193),
-      zD = aD(43191),
-      fD = aD(43183),
-      lD = aD(3237),
-      hD = aD(43201),
-      YD = aD(43208);
+    var iU = aU(8806),
+      jU = aU(43433),
+      eU = aU(43450),
+      QU = aU(43443),
+      tU = aU(43435),
+      JU = aU(3287),
+      yU = aU(43465),
+      kU = aU(43469);
 
-    function UD(DD) {
-      const ED = new Set;
-      for (const aD of DD) ED.add(aD.toLowerCase());
-      return ED
+    function oU(UU) {
+      const pU = new Set;
+      for (const aU of UU) pU.add(aU.toLowerCase());
+      return pU
     }
 
-    function pD(DD) {
-      var ED, aD;
+    function gU(UU) {
       let {
-        state: mD,
-        lobbyName: kD,
-        listed: TD,
-        isListed: vD,
-        wW: nD,
-        iK: sD,
-        statusOf: ID
-      } = DD;
+        refused: pU,
+        listed: aU,
+        here: EU,
+        friends: cU,
+        excluded: XU
+      } = UU;
+      const dU = oU(XU),
+        HU = UU => UU.filter((UU => {
+          const pU = UU.toLowerCase();
+          return !dU.has(pU) && (dU.add(pU), !0)
+        }));
+      return {
+        added: [],
+        refused: HU(pU),
+        listed: HU(aU),
+        suggested: HU([...EU, ...cU])
+      }
+    }
+
+    function mU(UU, pU, aU) {
+      const EU = oU(aU),
+        cU = oU([...aU, ...UU.refused, ...UU.listed, ...UU.suggested]),
+        XU = aU => [...UU[aU].filter((UU => !EU.has(UU.toLowerCase()))), ...pU[aU].filter((UU => {
+          const pU = UU.toLowerCase();
+          return !cU.has(pU) && (cU.add(pU), !0)
+        }))];
+      return {
+        added: [...aU],
+        refused: XU("refused"),
+        listed: XU("listed"),
+        suggested: XU("suggested")
+      }
+    }
+
+    function wU(UU) {
+      var pU, aU;
+      let {
+        state: cU,
+        lobbyName: XU,
+        listed: dU,
+        isListed: HU,
+        ZC: sU,
+        uF: hU,
+        statusOf: DU
+      } = UU;
       const {
-        t: yD,
-        selectedLanguage: SD
-      } = (0, uD.H)(), CD = (0, PD.j)(), FD = (0, jD.j)("players"), eD = null === FD.localId ? null : null !== (ED = null === (aD = FD.byId[FD.localId]) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : null, bD = (0, cD.useMemo)((() => (0, fD.i)(CD.friends, kD, mD.here.map((DD => DD.name)))), [CD.friends, kD, mD.here]), WD = new Map(bD.map((DD => [DD.friend.name.toLowerCase(), DD]))), MD = function(DD) {
-        let {
-          refused: ED,
-          listed: aD,
-          here: cD,
-          friends: mD,
-          excluded: kD
-        } = DD;
-        const TD = UD(kD),
-          vD = DD => DD.filter((DD => {
-            const ED = DD.toLowerCase();
-            return !TD.has(ED) && (TD.add(ED), !0)
-          }));
-        return {
-          added: [],
-          refused: vD(ED),
-          listed: vD(aD),
-          suggested: vD([...cD, ...mD])
-        }
-      }({
-        refused: mD.refused.map((DD => DD.name)),
-        listed: TD,
-        here: mD.here.map((DD => DD.name)),
-        friends: bD.flatMap((DD => "here" === DD.place ? [] : [DD.friend.name])),
-        excluded: [...null === eD ? [] : [eD], ...[...mD.here, ...mD.away].flatMap((DD => "none" === DD.role || (0, fD.m)(TD, DD.name) ? [] : [DD.name]))]
-      }), [ND] = (0, cD.useState)(MD), [tD, KD] = (0, cD.useState)([]), qD = function(DD, ED, aD) {
-        const cD = UD(aD),
-          mD = UD([...aD, ...DD.refused, ...DD.listed, ...DD.suggested]),
-          kD = aD => [...DD[aD].filter((DD => !cD.has(DD.toLowerCase()))), ...ED[aD].filter((DD => {
-            const ED = DD.toLowerCase();
-            return !mD.has(ED) && (mD.add(ED), !0)
-          }))];
-        return {
-          added: [...aD],
-          refused: kD("refused"),
-          listed: kD("listed"),
-          suggested: kD("suggested")
-        }
-      }(ND, MD, tD), BD = (DD, ED) => {
-        var aD, cD;
-        const kD = DD.toLowerCase(),
-          TD = WD.get(kD),
-          sD = mD.here.find((DD => DD.name.toLowerCase() === kD)),
-          uD = mD.refused.find((DD => DD.name.toLowerCase() === kD)),
-          CD = null !== (aD = null === ID || void 0 === ID ? void 0 : ID(DD)) && void 0 !== aD ? aD : null;
-        let FD = null;
-        CD ? FD = (0, HD.jsx)(QD, {
-          status: CD
-        }) : uD ? FD = (0, GD.f)(yD, SD.code, "lobbyManage:triedToJoinAgo", uD.at, Date.now()) : TD && sD ? FD = yD("lobbyManage:friendHere") : TD ? FD = "online" === TD.place ? yD("lobbyManage:friendOnline") : yD("lobbyManage:friend") : sD && (FD = yD("lobbyManage:hereStatus"));
-        let jD = null !== (cD = null === TD || void 0 === TD ? void 0 : TD.friend) && void 0 !== cD ? cD : (0, AD.k)(DD, null);
-        return !TD && null !== sD && void 0 !== sD && sD.id && (jD = (0, wD.h)(sD.id, sD.name).playerSocialPreview), (0, HD.jsx)(hD.d, {
-          playerSocialPreview: jD,
-          isFriend: void 0 !== TD,
+        t: AU,
+        selectedLanguage: nU
+      } = (0, vU.J)(), MU = (0, RU.k)(), KU = (0, bU.l)("players"), VU = null === KU.localId ? null : null !== (pU = null === (aU = KU.byId[KU.localId]) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : null, rU = (0, EU.useMemo)((() => (0, tU.j)(MU.friends, XU, cU.here.map((UU => UU.name)))), [MU.friends, XU, cU.here]), TU = new Map(rU.map((UU => [UU.friend.name.toLowerCase(), UU]))), fU = gU({
+        refused: cU.refused.map((UU => UU.name)),
+        listed: dU,
+        here: cU.here.map((UU => UU.name)),
+        friends: rU.flatMap((UU => "here" === UU.place ? [] : [UU.friend.name])),
+        excluded: [...null === VU ? [] : [VU], ...[...cU.here, ...cU.away].flatMap((UU => "none" === UU.role || (0, tU.l)(dU, UU.name) ? [] : [UU.name]))]
+      }), [qU] = (0, EU.useState)(fU), [FU, IU] = (0, EU.useState)([]), ZU = mU(qU, fU, FU), uU = (UU, pU) => {
+        var aU, EU;
+        const XU = UU.toLowerCase(),
+          dU = TU.get(XU),
+          hU = cU.here.find((UU => UU.name.toLowerCase() === XU)),
+          vU = cU.refused.find((UU => UU.name.toLowerCase() === XU)),
+          MU = null !== (aU = null === DU || void 0 === DU ? void 0 : DU(UU)) && void 0 !== aU ? aU : null;
+        let KU = null;
+        MU ? KU = (0, xU.jsx)(zU, {
+          status: MU
+        }) : vU ? KU = (0, PU.c)(AU, nU.code, "lobbyManage:triedToJoinAgo", vU.at, Date.now()) : dU && hU ? KU = AU("lobbyManage:friendHere") : dU ? KU = "online" === dU.place ? AU("lobbyManage:friendOnline") : AU("lobbyManage:friend") : hU && (KU = AU("lobbyManage:hereStatus"));
+        let VU = null !== (EU = null === dU || void 0 === dU ? void 0 : dU.friend) && void 0 !== EU ? EU : (0, lU.j)(UU, null);
+        return !dU && null !== hU && void 0 !== hU && hU.id && (VU = (0, WU.i)(hU.id, hU.name).playerSocialPreview), (0, xU.jsx)(yU.b, {
+          playerSocialPreview: VU,
+          isFriend: void 0 !== dU,
           hideFriendBadge: !0,
-          status: FD,
-          zIndex: ED,
-          My: {
-            on: vD(DD),
-            onChange: ED => {
-              nD(DD, ED)
+          status: KU,
+          zIndex: pU,
+          rA: {
+            on: HU(UU),
+            onChange: pU => {
+              sU(UU, pU)
             }
           }
-        }, kD)
-      }, JD = [...qD.added, ...qD.refused];
-      return (0, HD.jsxs)(XD.c, {
+        }, XU)
+      }, YU = [...ZU.added, ...ZU.refused];
+      return (0, xU.jsxs)(GU.b, {
         className: "LobbyManageBox",
-        children: [(0, HD.jsx)(VD.i, {
-          label: yD("worldSocial:whitelist"),
-          meta: TD.length
-        }), (0, HD.jsx)(YD.b, {
-          label: yD("lobbyManage:add"),
+        children: [(0, xU.jsx)(CU.f, {
+          label: AU("worldSocial:whitelist"),
+          meta: dU.length
+        }), (0, xU.jsx)(kU.c, {
+          label: AU("lobbyManage:add"),
           icon: "user-check",
-          placeholder: yD("socialBar:enterPlayerName"),
-          onSubmit: async DD => {
-            const ED = await sD(DD);
-            return ED.ok && KD((ED => [DD, ...ED])), ED
+          placeholder: AU("socialBar:enterPlayerName"),
+          onSubmit: async UU => {
+            const pU = await hU(UU);
+            return pU.ok && IU((pU => [UU, ...pU])), pU
           }
-        }), JD.length > 0 && (0, HD.jsx)("div", {
+        }), YU.length > 0 && (0, xU.jsx)("div", {
           className: "PlayerRows",
-          children: JD.map(((DD, ED) => BD(DD, JD.length - ED)))
-        }), (0, HD.jsx)(rD, {
-          names: qD.listed,
+          children: YU.map(((UU, pU) => uU(UU, YU.length - pU)))
+        }), (0, xU.jsx)(BU, {
+          names: ZU.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: yD("lobbyManage:allOnWhitelist", {
-            count: qD.listed.length
+          moreLabel: AU("lobbyManage:allOnWhitelist", {
+            count: ZU.listed.length
           }),
-          renderRow: BD
-        }), (0, HD.jsx)(rD, {
-          names: qD.suggested,
+          renderRow: uU
+        }), (0, xU.jsx)(BU, {
+          names: ZU.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: yD("lobbyManage:allCount", {
-            count: qD.suggested.length
+          moreLabel: AU("lobbyManage:allCount", {
+            count: ZU.suggested.length
           }),
-          renderRow: BD
+          renderRow: uU
         })]
       })
     }
 
-    function gD(DD) {
+    function OU(UU) {
       let {
-        manage: ED,
-        listing: aD
-      } = DD;
+        manage: pU,
+        listing: aU
+      } = UU;
       const {
-        t: cD
-      } = (0, uD.H)(), kD = (DD, aD) => ((0, mD.reportAnalyticsClick)({
+        t: EU
+      } = (0, vU.J)(), XU = (UU, aU) => ((0, cU.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: DD
-      }), ED.send({
+        value: UU
+      }), pU.send({
         type: "setListing",
-        field: DD,
-        value: aD
-      }, `listing:${DD}`)), TD = DD => {
-        const aD = ED.statusOf(`listing:${DD}`);
-        return aD && !aD.ok && (0, HD.jsx)("div", {
+        field: UU,
+        value: aU
+      }, `listing:${UU}`)), dU = UU => {
+        const aU = pU.statusOf(`listing:${UU}`);
+        return aU && !aU.ok && (0, xU.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, HD.jsx)(QD, {
-            status: aD
+          children: (0, xU.jsx)(zU, {
+            status: aU
           })
         })
       };
-      return (0, HD.jsxs)(XD.c, {
+      return (0, xU.jsxs)(GU.b, {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, HD.jsx)(VD.i, {
-          label: cD("lobbyManage:inWorldsList")
-        }), (0, HD.jsxs)("div", {
+        children: [(0, xU.jsx)(CU.f, {
+          label: EU("lobbyManage:inWorldsList")
+        }), (0, xU.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, HD.jsx)("div", {
+          children: [(0, xU.jsx)("div", {
             className: "SliderText",
-            children: cD("lobbyManage:description")
-          }), (0, HD.jsx)(qD, {
-            value: aD.description,
-            ariaLabel: cD("lobbyManage:description"),
+            children: EU("lobbyManage:description")
+          }), (0, xU.jsx)(uU, {
+            value: aU.description,
+            ariaLabel: EU("lobbyManage:description"),
             wide: !0,
-            onSave: DD => kD("description", DD)
+            onSave: UU => XU("description", UU)
           })]
-        }), TD("description"), (0, HD.jsxs)("div", {
+        }), dU("description"), (0, xU.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, HD.jsx)("div", {
+          children: [(0, xU.jsx)("div", {
             className: "SliderText",
-            children: cD("lobbyManage:emojis")
-          }), (0, HD.jsx)(qD, {
-            value: aD.emojis,
-            ariaLabel: cD("lobbyManage:emojis"),
-            onSave: DD => kD("emojis", DD)
+            children: EU("lobbyManage:emojis")
+          }), (0, xU.jsx)(uU, {
+            value: aU.emojis,
+            ariaLabel: EU("lobbyManage:emojis"),
+            onSave: UU => XU("emojis", UU)
           })]
-        }), TD("emojis"), (0, HD.jsxs)("div", {
+        }), dU("emojis"), (0, xU.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, HD.jsx)("div", {
+          children: [(0, xU.jsx)("div", {
             className: "SliderText",
-            children: cD("lobbyManage:colour")
-          }), (0, HD.jsx)(ZD, {
-            value: aD.colour,
-            ariaLabel: cD("lobbyManage:colour"),
-            onSave: DD => {
-              kD("colour", DD)
+            children: EU("lobbyManage:colour")
+          }), (0, xU.jsx)(Up, {
+            value: aU.colour,
+            ariaLabel: EU("lobbyManage:colour"),
+            onSave: UU => {
+              XU("colour", UU)
             }
           })]
-        }), TD("colour")]
+        }), dU("colour")]
       })
     }
 
-    function ZD(DD) {
+    function Up(UU) {
       let {
-        value: ED,
-        ariaLabel: aD,
-        onSave: mD
-      } = DD;
-      const kD = (0, cD.useRef)(null),
-        TD = (0, cD.useRef)({
-          value: ED,
-          onSave: mD
+        value: pU,
+        ariaLabel: aU,
+        onSave: cU
+      } = UU;
+      const XU = (0, EU.useRef)(null),
+        dU = (0, EU.useRef)({
+          value: pU,
+          onSave: cU
         });
-      TD.current = {
-        value: ED,
-        onSave: mD
+      dU.current = {
+        value: pU,
+        onSave: cU
       };
-      const vD = (0, cD.useRef)(null),
-        nD = (0, cD.useRef)(!1),
-        sD = DD => {
-          nD.current && DD.value !== TD.current.value && DD.value !== vD.current && (vD.current = DD.value, TD.current.onSave(DD.value))
+      const HU = (0, EU.useRef)(null),
+        sU = (0, EU.useRef)(!1),
+        hU = UU => {
+          sU.current && UU.value !== dU.current.value && UU.value !== HU.current && (HU.current = UU.value, dU.current.onSave(UU.value))
         };
-      return (0, cD.useEffect)((() => {
-        kD.current && document.activeElement !== kD.current && (kD.current.value = ED)
-      }), [ED]), (0, cD.useEffect)((() => {
-        const DD = kD.current,
-          ED = () => {
-            sD(DD)
+      return (0, EU.useEffect)((() => {
+        XU.current && document.activeElement !== XU.current && (XU.current.value = pU)
+      }), [pU]), (0, EU.useEffect)((() => {
+        const UU = XU.current,
+          pU = () => {
+            hU(UU)
           };
-        return DD.addEventListener("change", ED), () => {
-          DD.removeEventListener("change", ED), sD(DD)
+        return UU.addEventListener("change", pU), () => {
+          UU.removeEventListener("change", pU), hU(UU)
         }
-      }), []), (0, HD.jsx)("input", {
-        ref: kD,
+      }), []), (0, xU.jsx)("input", {
+        ref: XU,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: ED,
-        "aria-label": aD,
+        defaultValue: pU,
+        "aria-label": aU,
         onInput: () => {
-          nD.current = !0
+          sU.current = !0
         },
-        onBlur: DD => {
-          sD(DD.currentTarget)
+        onBlur: UU => {
+          hU(UU.currentTarget)
         }
       })
     }
 
-    function OD(DD) {
+    function pp(UU) {
       let {
-        manage: ED
-      } = DD;
+        manage: pU
+      } = UU;
       const {
-        lobbyName: aD,
-        shownLobbyName: cD
-      } = (0, jD.j)("connectedGame");
-      return ED.state.you.canSetVisibility && null !== aD ? (0, HD.jsx)(DE, {
-        manage: ED,
-        lobbyName: aD,
-        worldCode: null !== cD && void 0 !== cD ? cD : aD
-      }, aD) : (0, HD.jsx)(EE, {
-        manage: ED,
-        lobbyName: null !== aD && void 0 !== aD ? aD : ""
+        lobbyName: aU,
+        shownLobbyName: EU
+      } = (0, bU.l)("connectedGame");
+      return pU.state.you.canSetVisibility && null !== aU ? (0, xU.jsx)(Ep, {
+        manage: pU,
+        lobbyName: aU,
+        worldCode: null !== EU && void 0 !== EU ? EU : aU
+      }, aU) : (0, xU.jsx)(cp, {
+        manage: pU,
+        lobbyName: null !== aU && void 0 !== aU ? aU : ""
       })
     }
 
-    function dD(DD) {
-      return DD.map((DD => DD.toLowerCase())).sort().join(",")
+    function ap(UU) {
+      return UU.map((UU => UU.toLowerCase())).sort().join(",")
     }
 
-    function DE(DD) {
-      var ED;
+    function Ep(UU) {
+      var pU;
       let {
-        manage: aD,
-        lobbyName: kD,
-        worldCode: TD
-      } = DD;
+        manage: aU,
+        lobbyName: XU,
+        worldCode: dU
+      } = UU;
       const {
-        t: vD
-      } = (0, uD.H)(), {
-        settings: nD,
-        loading: sD,
-        change: ID,
-        retry: yD,
-        refresh: SD
-      } = (0, xD.j)(kD), FD = (0, PD.j)(), {
-        state: jD
-      } = aD, bD = (0, cD.useRef)(nD);
-      bD.current = nD;
-      const WD = dD(null !== (ED = jD.whitelist) && void 0 !== ED ? ED : []),
-        wD = null !== jD.whitelist;
-      (0, cD.useEffect)((() => {
-        const DD = bD.current;
-        null !== DD && (DD.visibility !== jD.visibility || wD && dD(DD.whitelist) !== WD) && SD()
-      }), [jD.visibility, WD, wD, SD]);
-      const MD = async (DD, ED) => {
-        let aD = null;
-        return await ID(DD, ED, {
+        t: HU
+      } = (0, vU.J)(), {
+        settings: sU,
+        loading: hU,
+        change: DU,
+        retry: AU,
+        refresh: nU
+      } = (0, jU.i)(XU), KU = (0, RU.k)(), {
+        state: VU
+      } = aU, bU = (0, EU.useRef)(sU);
+      bU.current = sU;
+      const TU = ap(null !== (pU = VU.whitelist) && void 0 !== pU ? pU : []),
+        fU = null !== VU.whitelist;
+      (0, EU.useEffect)((() => {
+        const UU = bU.current;
+        null !== UU && (UU.visibility !== VU.visibility || fU && ap(UU.whitelist) !== TU) && nU()
+      }), [VU.visibility, TU, fU, nU]);
+      const WU = async (UU, pU) => {
+        let aU = null;
+        return await DU(UU, pU, {
           quiet: !0,
-          onAnswer: DD => {
-            aD = DD
+          onAnswer: UU => {
+            aU = UU
           }
-        }), aD
-      }, AD = (DD, ED) => {
-        null !== ED && "error" in ED && aD.showStatus(DD, {
+        }), aU
+      }, qU = (UU, pU) => {
+        null !== pU && "error" in pU && aU.showStatus(UU, {
           ok: !1,
-          text: [vD(ED.error)]
+          text: [HU(pU.error)]
         })
-      }, ND = async DD => {
-        if (null === nD || DD === nD.visibility) return;
-        (0, mD.reportAnalyticsClick)({
+      }, lU = async UU => {
+        for (const pU of (0, tU.o)(UU, iU.D)) {
+          if (!await DU({
+              whitelistAdd: pU
+            }, (UU => (0, tU.t)(UU, pU, !0)))) return !1
+        }
+        return !0
+      }, FU = async UU => {
+        if (null === sU || UU === sU.visibility) return;
+        (0, cU.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: DD
+          value: UU
         });
-        const ED = "whitelist" === DD ? (0, fD.f)((0, fD.i)(FD.friends, kD, jD.here.map((DD => DD.name))), lD.f.getRecentlyInvited(kD), nD.whitelist) : [],
-          aD = await MD({
-            setVisibility: DD
-          }, (ED => ({
-            ...ED,
-            visibility: DD
+        const pU = "whitelist" === UU ? (0, tU.f)((0, tU.j)(KU.friends, XU, VU.here.map((UU => UU.name))), JU.f.getRecentlyInvited(XU), sU.whitelist) : [],
+          aU = await WU({
+            setVisibility: UU
+          }, (pU => ({
+            ...pU,
+            visibility: UU
           })));
-        AD("mode", aD), null === aD || "error" in aD || await (async DD => {
-          for (const ED of (0, fD.n)(DD, LD.D))
-            if (!await ID({
-                whitelistAdd: ED
-              }, (DD => (0, fD.s)(DD, ED, !0)))) return !1;
-          return !0
-        })(ED)
-      }, GD = (0, cD.useMemo)((() => {
-        var DD;
-        if (null === nD) return [];
-        const ED = null !== (DD = jD.whitelist) && void 0 !== DD ? DD : [];
-        return [...ED.filter((DD => (0, fD.m)(nD.whitelist, DD))), ...nD.whitelist.filter((DD => !(0, fD.m)(ED, DD)))]
-      }), [nD, jD.whitelist]), tD = aD.statusOf("mode");
-      return (0, HD.jsxs)("div", {
+        qU("mode", aU), null === aU || "error" in aU || await lU(pU)
+      }, PU = (0, EU.useMemo)((() => {
+        var UU;
+        if (null === sU) return [];
+        const pU = null !== (UU = VU.whitelist) && void 0 !== UU ? UU : [];
+        return [...pU.filter((UU => (0, tU.l)(sU.whitelist, UU))), ...sU.whitelist.filter((UU => !(0, tU.l)(pU, UU)))]
+      }), [sU, VU.whitelist]), IU = aU.statusOf("mode");
+      return (0, xU.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, HD.jsxs)(XD.c, {
+        children: [(0, xU.jsxs)(GU.b, {
           className: "LobbyManageBox",
-          children: [(0, HD.jsx)(VD.i, {
-            label: vD("worldSocial:whoCanJoin")
-          }), null === nD && sD && (0, HD.jsx)("div", {
+          children: [(0, xU.jsx)(CU.f, {
+            label: HU("worldSocial:whoCanJoin")
+          }), null === sU && hU && (0, xU.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, HD.jsx)(CD.c, {})
-          }), null === nD && !sD && (0, HD.jsx)(eD.i, {
+            children: (0, xU.jsx)(MU.c, {})
+          }), null === sU && !hU && (0, xU.jsx)(rU.e, {
             className: "SmallTextLight",
-            onClick: yD,
-            children: vD("worldSocial:loadFailed")
-          }), null !== nD && (0, HD.jsx)(iD.e, {
-            visibility: nD.visibility,
-            onPick: DD => {
-              ND(DD)
+            onClick: AU,
+            children: HU("worldSocial:loadFailed")
+          }), null !== sU && (0, xU.jsx)(eU.c, {
+            visibility: sU.visibility,
+            onPick: UU => {
+              FU(UU)
             }
-          }), tD && (0, HD.jsx)("div", {
+          }), IU && (0, xU.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, HD.jsx)(QD, {
-              status: tD
+            children: (0, xU.jsx)(zU, {
+              status: IU
             })
-          }), null !== nD && "private" !== nD.visibility && (0, HD.jsx)(zD.c, {
-            worldCode: TD,
+          }), null !== sU && "private" !== sU.visibility && (0, xU.jsx)(QU.c, {
+            worldCode: dU,
             message: null,
             discordInvite: !1,
             pending: !1
           })]
-        }), "whitelist" === (null === nD || void 0 === nD ? void 0 : nD.visibility) && (0, HD.jsx)(pD, {
-          state: jD,
-          lobbyName: kD,
-          listed: GD,
-          isListed: DD => (0, fD.m)(nD.whitelist, DD),
-          wW: (DD, ED) => {
-            (0, mD.reportAnalyticsClick)(ED ? {
+        }), "whitelist" === (null === sU || void 0 === sU ? void 0 : sU.visibility) && (0, xU.jsx)(wU, {
+          state: VU,
+          lobbyName: XU,
+          listed: PU,
+          isListed: UU => (0, tU.l)(sU.whitelist, UU),
+          ZC: (UU, pU) => {
+            (0, cU.reportAnalyticsClick)(pU ? {
               id: "lobby_manage.whitelist_add",
-              value: "My"
+              value: "rA"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), MD(ED ? {
-              whitelistAdd: [DD]
+            }), WU(pU ? {
+              whitelistAdd: [UU]
             } : {
-              whitelistRemove: DD
-            }, (aD => (0, fD.s)(aD, [DD], ED))).then((ED => {
-              AD(`whitelist:${DD.toLowerCase()}`, ED)
+              whitelistRemove: UU
+            }, (aU => (0, tU.t)(aU, [UU], pU))).then((pU => {
+              qU(`whitelist:${UU.toLowerCase()}`, pU)
             }))
           },
-          iK: async DD => {
-            (0, mD.reportAnalyticsClick)({
+          uF: async UU => {
+            (0, cU.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const ED = await MD({
-              whitelistAdd: [DD]
-            }, (ED => (0, fD.s)(ED, [DD], !0)));
-            return null === ED ? {
+            const pU = await WU({
+              whitelistAdd: [UU]
+            }, (pU => (0, tU.t)(pU, [UU], !0)));
+            return null === pU ? {
               ok: !1,
-              error: vD("worldSocial:changeFailed")
-            } : "error" in ED ? {
+              error: HU("worldSocial:changeFailed")
+            } : "error" in pU ? {
               ok: !1,
-              error: vD(ED.error)
-            } : (0, fD.m)(ED.notFound, DD) ? {
+              error: HU(pU.error)
+            } : (0, tU.l)(pU.notFound, UU) ? {
               ok: !1,
-              error: vD("lobbyManage:noPlayerCalled", {
-                playerName: DD
+              error: HU("lobbyManage:noPlayerCalled", {
+                playerName: UU
               })
             } : {
               ok: !0
             }
           },
-          statusOf: DD => aD.statusOf(`whitelist:${DD.toLowerCase()}`)
-        }), "public" === (null === nD || void 0 === nD ? void 0 : nD.visibility) && null !== jD.listing && (0, HD.jsx)(gD, {
-          manage: aD,
-          listing: jD.listing
+          statusOf: UU => aU.statusOf(`whitelist:${UU.toLowerCase()}`)
+        }), "public" === (null === sU || void 0 === sU ? void 0 : sU.visibility) && null !== VU.listing && (0, xU.jsx)(OU, {
+          manage: aU,
+          listing: VU.listing
         })]
       })
     }
 
-    function EE(DD) {
-      var ED;
+    function cp(UU) {
+      var pU;
       let {
-        manage: aD,
-        lobbyName: cD
-      } = DD;
+        manage: aU,
+        lobbyName: EU
+      } = UU;
       const {
-        t: kD
-      } = (0, uD.H)(), {
-        state: TD
-      } = aD, vD = (0, nD.c)(), sD = null !== (ED = TD.whitelist) && void 0 !== ED ? ED : [];
-      return (0, HD.jsxs)("div", {
+        t: XU
+      } = (0, vU.J)(), {
+        state: dU
+      } = aU, HU = (0, sU.g)(), hU = null !== (pU = dU.whitelist) && void 0 !== pU ? pU : [];
+      return (0, xU.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, HD.jsxs)(XD.c, {
+        children: [(0, xU.jsxs)(GU.b, {
           className: "LobbyManageBox",
-          children: [(0, HD.jsx)(VD.i, {
-            label: kD("worldSocial:whoCanJoin")
-          }), (0, HD.jsx)("div", {
+          children: [(0, xU.jsx)(CU.f, {
+            label: XU("worldSocial:whoCanJoin")
+          }), (0, xU.jsx)("div", {
             className: "LobbyManageModeText",
-            children: kD(`worldSocial:${TD.visibility}`)
+            children: XU(`worldSocial:${dU.visibility}`)
           })]
-        }), "whitelist" === TD.visibility && TD.you.canEditWhitelist && (0, HD.jsx)(pD, {
-          state: TD,
-          lobbyName: cD,
-          listed: sD,
-          isListed: DD => {
-            var ED;
-            return null !== (ED = vD.get(DD.toLowerCase())) && void 0 !== ED ? ED : (0, fD.m)(sD, DD)
+        }), "whitelist" === dU.visibility && dU.you.canEditWhitelist && (0, xU.jsx)(wU, {
+          state: dU,
+          lobbyName: EU,
+          listed: hU,
+          isListed: UU => {
+            var pU;
+            return null !== (pU = HU.get(UU.toLowerCase())) && void 0 !== pU ? pU : (0, tU.l)(hU, UU)
           },
-          wW: (DD, ED) => {
-            (0, mD.reportAnalyticsClick)(ED ? {
+          ZC: (UU, pU) => {
+            (0, cU.reportAnalyticsClick)(pU ? {
               id: "lobby_manage.whitelist_add",
-              value: "My"
+              value: "rA"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const cD = DD.toLowerCase();
-            vD.hold(cD, ED, aD.send(ED ? {
+            const EU = UU.toLowerCase();
+            HU.hold(EU, pU, aU.send(pU ? {
               type: "whitelistAdd",
-              names: [DD]
+              names: [UU]
             } : {
               type: "whitelistRemove",
-              name: DD
-            }, `whitelist:${cD}`))
+              name: UU
+            }, `whitelist:${EU}`))
           },
-          iK: async DD => {
-            (0, mD.reportAnalyticsClick)({
+          uF: async UU => {
+            (0, cU.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const ED = await aD.send({
+            const pU = await aU.send({
               type: "whitelistAdd",
-              names: [DD]
+              names: [UU]
             }, "whitelist-field");
-            return ED.ok ? {
+            return pU.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, HD.jsx)(tD.c, {
-                text: ED.message
+              error: (0, xU.jsx)(IU.c, {
+                text: pU.message
               })
             }
           },
-          statusOf: DD => aD.statusOf(`whitelist:${DD.toLowerCase()}`)
-        }), "public" === TD.visibility && null !== TD.listing && (0, HD.jsx)(gD, {
-          manage: aD,
-          listing: TD.listing
+          statusOf: UU => aU.statusOf(`whitelist:${UU.toLowerCase()}`)
+        }), "public" === dU.visibility && null !== dU.listing && (0, xU.jsx)(OU, {
+          manage: aU,
+          listing: dU.listing
         })]
       })
     }
-    var aE = aD(11157),
-      cE = aD(1883);
-    const mE = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const kE = (0, cD.memo)((function(DD) {
-      var ED;
+    var Xp = aU(11293),
+      dp = aU(1906);
+    const Hp = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+
+    function sp(UU) {
+      let pU = 0;
+      for (const aU of UU) pU += Hp.test(aU) ? 2 : 1;
+      return pU
+    }
+    const hp = (0, EU.memo)((function(UU) {
+      var pU;
       let {
-        rule: aD,
-        value: cD,
-        status: mD,
-        pending: kD,
-        hiddenNames: TD,
-        aY: vD,
-        onAction: nD
-      } = DD;
+        rule: aU,
+        value: EU,
+        status: cU,
+        pending: XU,
+        hiddenNames: dU,
+        rG: HU,
+        onAction: sU
+      } = UU;
       const {
-        t: sD
-      } = (0, uD.H)(), ID = DD => vD(aD, DD), yD = (DD, ED) => {
-        nD(aD, DD, ED)
-      }, SD = (0, GD.e)(sD, aD.label, TD), CD = aD.info ? (0, GD.e)(sD, aD.info, TD) : void 0, FD = aD.placeholder ? (0, GD.e)(sD, aD.placeholder, TD) : void 0, jD = (null !== (ED = aD.options) && void 0 !== ED ? ED : []).map((DD => ({
-        value: DD.value,
-        label: (0, GD.e)(sD, DD.label, TD)
-      }))), VD = Math.max(0, ...jD.map((DD => function(DD) {
-        let ED = 0;
-        for (const aD of DD) ED += mE.test(aD) ? 2 : 1;
-        return ED
-      }(DD.label)))), bD = mD && (0, HD.jsx)("div", {
+        t: hU
+      } = (0, vU.J)(), DU = UU => HU(aU, UU), AU = (UU, pU) => {
+        sU(aU, UU, pU)
+      }, nU = (0, PU.b)(hU, aU.label, dU), MU = aU.info ? (0, PU.b)(hU, aU.info, dU) : void 0, KU = aU.placeholder ? (0, PU.b)(hU, aU.placeholder, dU) : void 0, VU = (null !== (pU = aU.options) && void 0 !== pU ? pU : []).map((UU => ({
+        value: UU.value,
+        label: (0, PU.b)(hU, UU.label, dU)
+      }))), bU = Math.max(0, ...VU.map((UU => sp(UU.label)))), CU = cU && (0, xU.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, HD.jsx)(QD, {
-          status: mD
+        children: (0, xU.jsx)(zU, {
+          status: cU
         })
-      }), WD = (0, HD.jsxs)("div", {
+      }), TU = (0, xU.jsxs)("div", {
         className: "SliderText",
-        children: [SD, void 0 !== CD && (0, HD.jsx)(cE.c, {
+        children: [nU, void 0 !== MU && (0, xU.jsx)(dp.c, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: CD
+          hoverInfo: MU
         })]
       });
-      return "toggle" === aD.kind ? (0, HD.jsxs)(HD.Fragment, {
-        children: [(0, HD.jsx)(aE.d, {
-          label: SD,
-          checked: !0 === cD,
-          circleInfoText: CD,
-          disabled: kD,
-          onClick: ID
-        }), bD]
-      }) : "choice" === aD.kind && jD.length <= 3 ? (0, HD.jsxs)(HD.Fragment, {
-        children: [(0, HD.jsx)(aE.g, {
-          label: SD,
-          options: jD,
-          value: String(cD),
-          circleInfoText: CD,
-          onChange: ID
-        }), bD]
-      }) : (0, HD.jsxs)("div", {
+      return "toggle" === aU.kind ? (0, xU.jsxs)(xU.Fragment, {
+        children: [(0, xU.jsx)(Xp.b, {
+          label: nU,
+          checked: !0 === EU,
+          circleInfoText: MU,
+          disabled: XU,
+          onClick: DU
+        }), CU]
+      }) : "choice" === aU.kind && VU.length <= 3 ? (0, xU.jsxs)(xU.Fragment, {
+        children: [(0, xU.jsx)(Xp.c, {
+          label: nU,
+          options: VU,
+          value: String(EU),
+          circleInfoText: MU,
+          onChange: DU
+        }), CU]
+      }) : (0, xU.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [WD, "choice" === aD.kind && (0, HD.jsx)("span", {
+        children: [TU, "choice" === aU.kind && (0, xU.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": VD
+            "--lobby-choice-chars": bU
           },
-          children: (0, HD.jsx)(ND.c, {
-            options: jD,
-            value: String(cD),
-            disabled: kD,
+          children: (0, xU.jsx)(FU.d, {
+            options: VU,
+            value: String(EU),
+            disabled: XU,
             revealOnOpen: !0,
-            onChange: DD => {
-              ID(DD.value)
+            onChange: UU => {
+              DU(UU.value)
             }
           })
-        }), ("number" === aD.kind || "text" === aD.kind) && (0, HD.jsx)(qD, {
-          value: null === cD ? "" : String(cD),
-          placeholder: FD,
-          ariaLabel: SD,
-          onSave: DD => {
-            const ED = DD.trim(),
-              cD = Number(ED);
-            return ID("number" === aD.kind && "" !== ED && Number.isFinite(cD) ? cD : ED)
+        }), ("number" === aU.kind || "text" === aU.kind) && (0, xU.jsx)(uU, {
+          value: null === EU ? "" : String(EU),
+          placeholder: KU,
+          ariaLabel: nU,
+          onSave: UU => {
+            const pU = UU.trim(),
+              EU = Number(pU);
+            return DU("number" === aU.kind && "" !== pU && Number.isFinite(EU) ? EU : pU)
           }
-        }), "action" === aD.kind && (0, HD.jsxs)("div", {
+        }), "action" === aU.kind && (0, xU.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [jD.length > 3 && (0, HD.jsx)(ND.c, {
-            options: jD,
+          children: [VU.length > 3 && (0, xU.jsx)(FU.d, {
+            options: VU,
             value: {
               value: "",
-              label: null !== FD && void 0 !== FD ? FD : SD
+              label: null !== KU && void 0 !== KU ? KU : nU
             },
-            disabled: kD,
+            disabled: XU,
             revealOnOpen: !0,
-            onChange: DD => {
-              yD(DD.value)
+            onChange: UU => {
+              AU(UU.value)
             }
-          }), jD.length > 0 && jD.length <= 3 && jD.map((DD => (0, HD.jsx)(eD.i, {
+          }), VU.length > 0 && VU.length <= 3 && VU.map((UU => (0, xU.jsx)(rU.e, {
             className: "SmallTextLight",
-            disabled: kD,
+            disabled: XU,
             onClick: () => {
-              yD(DD.value)
+              AU(UU.value)
             },
-            children: DD.label
-          }, DD.value))), 0 === jD.length && (0, HD.jsx)(eD.i, {
+            children: UU.label
+          }, UU.value))), 0 === VU.length && (0, xU.jsx)(rU.e, {
             className: "SmallTextLight",
-            disabled: kD,
+            disabled: XU,
             onClick: () => {
-              yD()
+              AU()
             },
-            children: null !== FD && void 0 !== FD ? FD : SD
+            children: null !== KU && void 0 !== KU ? KU : nU
           })]
-        }), "names" === aD.kind && (0, HD.jsx)(TE, {
-          names: Array.isArray(cD) ? cD : [],
-          pending: kD,
-          onAction: yD
-        }), bD]
+        }), "names" === aU.kind && (0, xU.jsx)(Dp, {
+          names: Array.isArray(EU) ? EU : [],
+          pending: XU,
+          onAction: AU
+        }), CU]
       })
     }));
 
-    function TE(DD) {
+    function Dp(UU) {
       let {
-        names: ED,
-        pending: aD,
-        onAction: mD
-      } = DD;
+        names: pU,
+        pending: aU,
+        onAction: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, uD.H)(), TD = (0, cD.useRef)(null), [vD, nD] = (0, cD.useState)(""), sD = () => {
-        const DD = vD.trim();
-        "" !== DD && (mD(DD, "add"), TD.current && (TD.current.value = ""), nD(""))
+        t: XU
+      } = (0, vU.J)(), dU = (0, EU.useRef)(null), [HU, sU] = (0, EU.useState)(""), hU = () => {
+        const UU = HU.trim();
+        "" !== UU && (cU(UU, "add"), dU.current && (dU.current.value = ""), sU(""))
       };
-      return (0, HD.jsxs)("div", {
+      return (0, xU.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [ED.map((DD => (0, HD.jsxs)("div", {
+        children: [pU.map((UU => (0, xU.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, HD.jsx)("span", {
+          children: [(0, xU.jsx)("span", {
             className: "LobbyManageNameText",
-            children: DD
-          }), (0, HD.jsx)(eD.i, {
+            children: UU
+          }), (0, xU.jsx)(rU.e, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: kD("lobbyManage:removeName", {
-              name: DD
+            ariaLabel: XU("lobbyManage:removeName", {
+              name: UU
             }),
-            disabled: aD,
+            disabled: aU,
             onClick: () => {
-              mD(DD, "remove")
+              cU(UU, "remove")
             },
-            children: (0, HD.jsx)(SD.e, {
+            children: (0, xU.jsx)(nU.d, {
               name: "xmark"
             })
           })]
-        }, DD))), (0, HD.jsxs)("div", {
+        }, UU))), (0, xU.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, HD.jsx)(KD.c, {
-            domRef: TD,
-            placeholderText: kD("lobbyManage:namePlaceholder"),
-            ariaLabel: kD("lobbyManage:namePlaceholder"),
+          children: [(0, xU.jsx)(ZU.e, {
+            domRef: dU,
+            placeholderText: XU("lobbyManage:namePlaceholder"),
+            ariaLabel: XU("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: DD => {
-              nD(DD)
+            onValueChange: UU => {
+              sU(UU)
             },
-            onEnter: sD
-          }), (0, HD.jsx)(eD.i, {
+            onEnter: hU
+          }), (0, xU.jsx)(rU.e, {
             className: "SmallTextLight",
-            disabled: aD || "" === vD.trim(),
-            onClick: sD,
-            children: kD("lobbyManage:addHere")
+            disabled: aU || "" === HU.trim(),
+            onClick: hU,
+            children: XU("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const vE = [{
+    const vp = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1125,150 +1145,150 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function nE(DD, ED) {
-      return vE.map((aD => {
+    function Ap(UU, pU) {
+      return vp.map((aU => {
         let {
-          group: cD,
-          title: mD
-        } = aD;
-        const kD = DD.filter((DD => DD.group === cD && void 0 === DD.parent)).map((aD => {
-          const cD = !0 === ED(aD) ? DD.filter((DD => DD.parent === aD.key)) : [];
+          group: EU,
+          title: cU
+        } = aU;
+        const XU = UU.filter((UU => UU.group === EU && void 0 === UU.parent)).map((aU => {
+          const EU = !0 === pU(aU) ? UU.filter((UU => UU.parent === aU.key)) : [];
           return {
-            rule: aD,
-            children: cD
+            rule: aU,
+            children: EU
           }
         }));
         return {
-          group: cD,
-          title: mD,
-          items: kD
+          group: EU,
+          title: cU,
+          items: XU
         }
       }))
     }
 
-    function sE(DD) {
-      return DD.flatMap((DD => {
+    function np(UU) {
+      return UU.flatMap((UU => {
         let {
-          items: ED
-        } = DD;
-        return ED.flatMap((DD => {
+          items: pU
+        } = UU;
+        return pU.flatMap((UU => {
           let {
-            rule: ED,
-            children: aD
-          } = DD;
-          return [ED, ...aD]
+            rule: pU,
+            children: aU
+          } = UU;
+          return [pU, ...aU]
         }))
       }))
     }
 
-    function IE(DD) {
+    function Mp(UU) {
       let {
-        manage: ED,
-        rowsShown: aD
-      } = DD;
+        manage: pU,
+        rowsShown: aU
+      } = UU;
       const {
-        t: kD
-      } = (0, uD.H)(), TD = (0, jD.j)("hiddenPlayerNames"), {
-        rules: vD
-      } = ED.state, sD = (0, nD.c)(), ID = DD => {
-        const ED = sD.get(DD.key);
-        return void 0 === ED ? DD.value : ED
-      }, yD = nE(vD, ID), [SD] = (0, cD.useState)((() => sE(yD).map((DD => DD.key)))), CD = aD === 1 / 0 ? null : new Set(SD.slice(0, aD)), FD = DD => null === CD || CD.has(DD.key), {
-        hold: eD
-      } = sD, bD = (0, cD.useCallback)(((DD, aD) => {
-        (0, mD.reportAnalyticsClick)({
+        t: XU
+      } = (0, vU.J)(), dU = (0, bU.l)("hiddenPlayerNames"), {
+        rules: HU
+      } = pU.state, hU = (0, sU.g)(), DU = UU => {
+        const pU = hU.get(UU.key);
+        return void 0 === pU ? UU.value : pU
+      }, AU = Ap(HU, DU), [nU] = (0, EU.useState)((() => np(AU).map((UU => UU.key)))), MU = aU === 1 / 0 ? null : new Set(nU.slice(0, aU)), KU = UU => null === MU || MU.has(UU.key), {
+        hold: VU
+      } = hU, rU = (0, EU.useCallback)(((UU, aU) => {
+        (0, cU.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: DD.key
+          value: UU.key
         });
-        const cD = ED.send({
+        const EU = pU.send({
           type: "setRule",
-          key: DD.key,
-          value: aD
-        }, `rule:${DD.key}`);
-        return eD(DD.key, aD, cD), cD
-      }), [ED, eD]), WD = (0, cD.useCallback)(((DD, aD, cD) => {
-        (0, mD.reportAnalyticsClick)({
+          key: UU.key,
+          value: aU
+        }, `rule:${UU.key}`);
+        return VU(UU.key, aU, EU), EU
+      }), [pU, VU]), TU = (0, EU.useCallback)(((UU, aU, EU) => {
+        (0, cU.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: DD.key
-        }), ED.send({
+          value: UU.key
+        }), pU.send({
           type: "ruleAction",
-          key: DD.key,
-          ...void 0 === aD ? {} : {
-            arg: aD
+          key: UU.key,
+          ...void 0 === aU ? {} : {
+            arg: aU
           },
-          ...void 0 === cD ? {} : {
-            op: cD
+          ...void 0 === EU ? {} : {
+            op: EU
           }
-        }, `rule:${DD.key}`, void 0 === cD ? kD("lobbyManage:setJustNow") : void 0)
-      }), [ED, kD]), wD = DD => {
-        const aD = `rule:${DD.key}`;
-        return (0, HD.jsx)(kE, {
-          rule: DD,
-          value: ID(DD),
-          status: ED.statusOf(aD),
-          pending: ED.isPending(aD),
-          hiddenNames: TD,
-          aY: bD,
-          onAction: WD
-        }, DD.key)
+        }, `rule:${UU.key}`, void 0 === EU ? XU("lobbyManage:setJustNow") : void 0)
+      }), [pU, XU]), fU = UU => {
+        const aU = `rule:${UU.key}`;
+        return (0, xU.jsx)(hp, {
+          rule: UU,
+          value: DU(UU),
+          status: pU.statusOf(aU),
+          pending: pU.isPending(aU),
+          hiddenNames: dU,
+          rG: rU,
+          onAction: TU
+        }, UU.key)
       };
-      return (0, HD.jsx)("div", {
+      return (0, xU.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: yD.map((DD => {
+        children: AU.map((UU => {
           let {
-            group: ED,
-            title: aD,
-            items: mD
-          } = DD;
-          const TD = mD.filter((DD => {
+            group: pU,
+            title: aU,
+            items: cU
+          } = UU;
+          const dU = cU.filter((UU => {
             let {
-              rule: ED
-            } = DD;
-            return FD(ED)
+              rule: pU
+            } = UU;
+            return KU(pU)
           }));
-          return 0 === TD.length ? null : (0, HD.jsxs)(cD.Fragment, {
-            children: [(0, HD.jsx)(VD.i, {
-              label: kD(aD)
-            }), TD.map((DD => {
+          return 0 === dU.length ? null : (0, xU.jsxs)(EU.Fragment, {
+            children: [(0, xU.jsx)(CU.f, {
+              label: XU(aU)
+            }), dU.map((UU => {
               let {
-                rule: ED,
-                children: aD
-              } = DD;
-              return 0 === aD.length ? wD(ED) : (0, HD.jsxs)("div", {
+                rule: pU,
+                children: aU
+              } = UU;
+              return 0 === aU.length ? fU(pU) : (0, xU.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [wD(ED), aD.filter(FD).map(wD)]
-              }, ED.key)
+                children: [fU(pU), aU.filter(KU).map(fU)]
+              }, pU.key)
             }))]
-          }, ED)
+          }, pU)
         }))
       })
     }
-    var uE = aD(39860),
-      yE = aD(39851);
+    var Kp = aU(40115),
+      Vp = aU(40111);
 
-    function SE(DD) {
+    function bp(UU) {
       let {
-        sectionRef: ED,
-        held: aD,
-        heading: cD,
-        children: mD
-      } = DD;
-      return (0, HD.jsxs)("section", {
-        ref: ED,
+        sectionRef: pU,
+        held: aU,
+        heading: EU,
+        children: cU
+      } = UU;
+      return (0, xU.jsxs)("section", {
+        ref: pU,
         className: "ScrollSection",
-        "data-pad-initial-area": aD || void 0,
-        children: [cD && (0, HD.jsx)("div", {
+        "data-pad-initial-area": aU || void 0,
+        children: [EU && (0, xU.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": aD || void 0,
-          "data-pad-unavailable": aD || void 0,
-          children: (0, HD.jsx)(VD.i, {
-            label: cD
+          "data-pad-focusable": aU || void 0,
+          "data-pad-unavailable": aU || void 0,
+          children: (0, xU.jsx)(CU.f, {
+            label: EU
           })
-        }), mD]
+        }), cU]
       })
     }
-    var CE = aD(45356);
-    const FE = {
+    var Cp = aU(45521);
+    const rp = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1286,358 +1306,349 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      jE = 5,
-      VE = (0, cD.memo)((function(DD) {
+      Tp = 5,
+      fp = (0, EU.memo)((function(UU) {
         let {
-          page: ED,
-          manage: aD,
-          leaderboard: mD,
-          focusRequest: kD,
-          onFocused: TD,
-          ruleRowsShown: vD
-        } = DD;
-        return "leaderboard" === ED ? (0, HD.jsx)(cD.Suspense, {
-          fallback: (0, HD.jsx)("div", {
+          page: pU,
+          manage: aU,
+          leaderboard: cU,
+          focusRequest: XU,
+          onFocused: dU,
+          ruleRowsShown: HU
+        } = UU;
+        return "leaderboard" === pU ? (0, xU.jsx)(EU.Suspense, {
+          fallback: (0, xU.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, HD.jsx)(CD.c, {})
+            children: (0, xU.jsx)(MU.c, {})
           }),
-          children: mD
-        }) : "joining" === ED ? (0, HD.jsx)(OD, {
-          manage: aD
-        }) : "rules" === ED ? (0, HD.jsx)(IE, {
-          manage: aD,
-          rowsShown: vD
-        }) : (0, HD.jsx)(oD, {
-          manage: aD,
-          focusRequest: kD,
-          onFocused: TD
+          children: cU
+        }) : "joining" === pU ? (0, xU.jsx)(pp, {
+          manage: aU
+        }) : "rules" === pU ? (0, xU.jsx)(Mp, {
+          manage: aU,
+          rowsShown: HU
+        }) : (0, xU.jsx)(SU, {
+          manage: aU,
+          focusRequest: XU,
+          onFocused: dU
         })
       }));
 
-    function eE(DD) {
+    function Wp(UU) {
       let {
-        page: ED
-      } = DD;
+        page: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, uD.H)(), cD = FE[ED];
-      return (0, HD.jsxs)(HD.Fragment, {
-        children: [(0, HD.jsx)(SD.e, {
-          name: cD.icon
-        }), " ", aD(cD.title)]
+        t: aU
+      } = (0, vU.J)(), EU = rp[pU];
+      return (0, xU.jsxs)(xU.Fragment, {
+        children: [(0, xU.jsx)(nU.d, {
+          name: EU.icon
+        }), " ", aU(EU.title)]
       })
     }
 
-    function bE(DD) {
-      var ED;
+    function qp(UU) {
+      var pU;
       const {
-        t: aD
-      } = (0, uD.H)(), {
-        pages: kD,
-        landing: TD
-      } = DD, vD = (0, cD.useRef)(null), nD = (0, cD.useRef)(null), sD = (0, cD.useRef)(null), [SD] = (0, cD.useState)(null !== (ED = null === TD || void 0 === TD ? void 0 : TD.page) && void 0 !== ED ? ED : null), CD = null !== SD && kD.includes(SD) ? [SD, ...kD.filter((DD => DD !== SD))] : kD, [jD] = (0, cD.useState)((() => {
-        const ED = sE(nE(DD.manage.state.rules, (DD => DD.value)));
-        return Math.max(1, Math.ceil(ED.length / jE))
-      })), VD = CD.flatMap((DD => "rules" === DD ? Array(jD).fill(DD) : [DD])), eD = function(DD, ED) {
-        const [aD, mD] = (0, cD.useState)(DD), kD = aD >= ED;
-        return kD && aD !== 1 / 0 && mD(1 / 0), (0, cD.useLayoutEffect)((() => {
-          if (kD) return;
-          let DD = !0;
-          return (0, FD.d)().then((() => {
-            DD && mD((DD => DD + 1))
-          })), () => {
-            DD = !1
-          }
-        }), [aD, kD]), kD ? 1 / 0 : aD
-      }(1, VD.length), bD = VD.slice(0, eD), WD = new Set(bD), wD = eD < VD.length, MD = wD ? bD.filter((DD => "rules" === DD)).length * jE : 1 / 0, AD = (0, cD.useRef)(DD.focusRequest);
-      AD.current = DD.focusRequest;
-      const PD = (0, CE.d)({
-          pages: kD,
-          bodyRef: vD,
-          innerRef: nD,
-          tabsRef: sD,
-          mountedCount: eD,
-          lastMounted: wD ? VD[eD - 1] : null,
-          placeFocused: DD => {
-            const ED = document.activeElement,
-              aD = AD.current,
-              cD = null === aD ? null : DD.querySelector(`[data-lobby-manage-row="${CSS.escape(aD.name)}"]`);
-            return !!(ED instanceof HTMLElement && null !== cD && void 0 !== cD && cD.contains(ED)) && (ED.scrollIntoView({
+        t: aU
+      } = (0, vU.J)(), {
+        pages: XU,
+        landing: dU
+      } = UU, HU = (0, EU.useRef)(null), sU = (0, EU.useRef)(null), hU = (0, EU.useRef)(null), [nU] = (0, EU.useState)(null !== (pU = null === dU || void 0 === dU ? void 0 : dU.page) && void 0 !== pU ? pU : null), MU = null !== nU && XU.includes(nU) ? [nU, ...XU.filter((UU => UU !== nU))] : XU, [KU] = (0, EU.useState)((() => {
+        const pU = np(Ap(UU.manage.state.rules, (UU => UU.value)));
+        return Math.max(1, Math.ceil(pU.length / Tp))
+      })), bU = MU.flatMap((UU => "rules" === UU ? Array(KU).fill(UU) : [UU])), CU = VU(1, bU.length), rU = bU.slice(0, CU), TU = new Set(rU), fU = CU < bU.length, WU = fU ? rU.filter((UU => "rules" === UU)).length * Tp : 1 / 0, qU = (0, EU.useRef)(UU.focusRequest);
+      qU.current = UU.focusRequest;
+      const lU = (0, Cp.d)({
+          pages: XU,
+          bodyRef: HU,
+          innerRef: sU,
+          tabsRef: hU,
+          mountedCount: CU,
+          lastMounted: fU ? bU[CU - 1] : null,
+          placeFocused: UU => {
+            const pU = document.activeElement,
+              aU = qU.current,
+              EU = null === aU ? null : UU.querySelector(`[data-lobby-manage-row="${CSS.escape(aU.name)}"]`);
+            return !!(pU instanceof HTMLElement && null !== EU && void 0 !== EU && EU.contains(pU)) && (pU.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        ND = DD => {
-          (0, mD.reportAnalyticsClick)({
+        RU = UU => {
+          (0, cU.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: DD
-          }), PD.jumpTo(DD)
+            value: UU
+          }), lU.jumpTo(UU)
         };
-      (0, cD.useLayoutEffect)((() => {
-        null !== TD && kD.includes(TD.page) && ND(TD.page)
-      }), [null === TD || void 0 === TD ? void 0 : TD.seq]);
+      (0, EU.useLayoutEffect)((() => {
+        null !== dU && XU.includes(dU.page) && RU(dU.page)
+      }), [null === dU || void 0 === dU ? void 0 : dU.seq]);
       const {
-        onFocused: GD
-      } = DD, {
-        placeHeld: tD
-      } = PD, KD = (0, cD.useCallback)((DD => {
-        tD(), GD(DD)
-      }), [GD]);
-      return (0, HD.jsx)(yE.e, {
-        children: (0, HD.jsxs)("div", {
-          ref: vD,
+        onFocused: FU
+      } = UU, {
+        placeHeld: PU
+      } = lU, IU = (0, EU.useCallback)((UU => {
+        PU(), FU(UU)
+      }), [FU]);
+      return (0, xU.jsx)(Vp.c, {
+        children: (0, xU.jsxs)("div", {
+          ref: HU,
           className: "LobbyManage",
-          ...PD.scrollerProps,
-          children: [kD.length > 1 && (0, HD.jsx)(uE.b, {
-            tabs: kD.map((DD => ({
-              value: DD,
-              icon: FE[DD].icon,
-              label: aD(FE[DD].title)
+          ...lU.scrollerProps,
+          children: [XU.length > 1 && (0, xU.jsx)(Kp.c, {
+            tabs: XU.map((UU => ({
+              value: UU,
+              icon: rp[UU].icon,
+              label: aU(rp[UU].title)
             }))),
-            value: PD.lit,
-            ariaLabel: aD("lobbyManageEntry:manageLobby"),
+            value: lU.lit,
+            ariaLabel: aU("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: ND,
-            rowRef: sD
-          }), (0, HD.jsx)(yD.d, {}), (0, HD.jsx)("div", {
-            ref: nD,
-            className: ID()("ScrollSections", {
-              Staging: wD
+            onChange: RU,
+            rowRef: hU
+          }), (0, xU.jsx)(AU.d, {}), (0, xU.jsx)("div", {
+            ref: sU,
+            className: DU()("ScrollSections", {
+              Staging: fU
             }),
-            children: kD.filter((DD => WD.has(DD))).map((ED => (0, HD.jsx)(SE, {
-              sectionRef: PD.sectionRef(ED),
-              held: ED === PD.held,
-              heading: kD.length > 1 && (0, HD.jsx)(eE, {
-                page: ED
+            children: XU.filter((UU => TU.has(UU))).map((pU => (0, xU.jsx)(bp, {
+              sectionRef: lU.sectionRef(pU),
+              held: pU === lU.held,
+              heading: XU.length > 1 && (0, xU.jsx)(Wp, {
+                page: pU
               }),
-              children: (0, HD.jsx)(VE, {
-                page: ED,
-                manage: DD.manage,
-                leaderboard: DD.leaderboard,
-                focusRequest: DD.focusRequest,
-                onFocused: KD,
-                ruleRowsShown: "rules" === ED ? MD : 1 / 0
+              children: (0, xU.jsx)(fp, {
+                page: pU,
+                manage: UU.manage,
+                leaderboard: UU.leaderboard,
+                focusRequest: UU.focusRequest,
+                onFocused: IU,
+                ruleRowsShown: "rules" === pU ? WU : 1 / 0
               })
-            }, ED)))
+            }, pU)))
           })]
         })
       })
     }
 
-    function WE(DD) {
-      return void 0 === (null === DD || void 0 === DD ? void 0 : DD.page) ? null : {
-        page: DD.page,
-        seq: DD.seq
+    function lp(UU) {
+      return void 0 === (null === UU || void 0 === UU ? void 0 : UU.page) ? null : {
+        page: UU.page,
+        seq: UU.seq
       }
     }
 
-    function wE(DD) {
+    function Rp(UU) {
       let {
-        leaderboard: ED
-      } = DD;
-      const aD = (0, nD.b)(),
-        sD = (0, vD.m)((0, kD.c)()),
-        ID = (0, TD.m)(),
-        [uD, yD] = (0, cD.useState)((() => WE(ID))),
-        [SD, CD] = (0, cD.useState)(null);
-      return (0, cD.useEffect)((() => {
-        null === ID && (0, mD.reportAnalyticsClick)({
+        leaderboard: pU
+      } = UU;
+      const aU = (0, sU.e)(),
+        hU = (0, HU.h)((0, XU.e)()),
+        DU = (0, dU.n)(),
+        [vU, AU] = (0, EU.useState)((() => lp(DU))),
+        [nU, MU] = (0, EU.useState)(null);
+      return (0, EU.useEffect)((() => {
+        null === DU && (0, cU.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, cD.useEffect)((() => {
-        null !== ID && (yD((DD => (null === DD || void 0 === DD ? void 0 : DD.seq) === ID.seq ? DD : WE(ID))), void 0 !== ID.focusName && "players" === ID.page ? CD({
-          name: ID.focusName,
-          seq: ID.seq
-        }) : (0, TD.j)(ID.seq))
-      }), [null === ID || void 0 === ID ? void 0 : ID.seq]), null === aD ? null : (0, HD.jsx)(bE, {
-        pages: (0, vD.i)(aD.state, sD),
-        manage: aD,
-        leaderboard: ED,
-        focusRequest: SD,
-        onFocused: TD.j,
-        landing: uD
+      }), []), (0, EU.useEffect)((() => {
+        null !== DU && (AU((UU => (null === UU || void 0 === UU ? void 0 : UU.seq) === DU.seq ? UU : lp(DU))), void 0 !== DU.focusName && "players" === DU.page ? MU({
+          name: DU.focusName,
+          seq: DU.seq
+        }) : (0, dU.k)(DU.seq))
+      }), [null === DU || void 0 === DU ? void 0 : DU.seq]), null === aU ? null : (0, xU.jsx)(qp, {
+        pages: (0, HU.f)(aU.state, hU),
+        manage: aU,
+        leaderboard: pU,
+        focusRequest: nU,
+        onFocused: dU.k,
+        landing: vU
       })
     }
   },
-  43079: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => ID,
-      h: () => nD
+  43329: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => vU,
+      e: () => hU
     });
-    var cD = aD(2040),
-      mD = aD(2797),
-      kD = aD(2772);
-    const TD = 1e4;
-    let vD = 0;
+    var EU = aU(2038),
+      cU = aU(2791),
+      XU = aU(2760);
+    const dU = 1e4;
+    let HU = 0;
 
-    function nD(DD) {
-      const ED = ++vD;
-      return new Promise((aD => {
-        const vD = ED => {
-            nD(), clearTimeout(sD), !1 === (null === ED || void 0 === ED ? void 0 : ED.ok) && (0, cD.reportAnalyticsClick)({
+    function sU(UU, pU) {
+      var aU;
+      return null !== (aU = null === UU || void 0 === UU ? void 0 : UU.results.find((UU => UU.requestId === pU))) && void 0 !== aU ? aU : null
+    }
+
+    function hU(UU) {
+      const pU = ++HU;
+      return new Promise((aU => {
+        const HU = pU => {
+            hU(), clearTimeout(DU), !1 === (null === pU || void 0 === pU ? void 0 : pU.ok) && (0, EU.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: DD.type
-            }), aD(ED)
+              value: UU.type
+            }), aU(pU)
           },
-          nD = mD.e.subscribe("lobbyManage", (DD => {
-            const aD = function(DD, ED) {
-              var aD;
-              return null !== (aD = null === DD || void 0 === DD ? void 0 : DD.results.find((DD => DD.requestId === ED))) && void 0 !== aD ? aD : null
-            }(DD, ED);
-            null !== aD && vD(aD)
+          hU = cU.e.subscribe("lobbyManage", (UU => {
+            const aU = sU(UU, pU);
+            null !== aU && HU(aU)
           })),
-          sD = setTimeout((() => {
-            vD(null)
-          }), TD);
-        kD.gameBridge.send("lobbyManage", {
-          ...DD,
-          requestId: ED
+          DU = setTimeout((() => {
+            HU(null)
+          }), dU);
+        XU.gameBridge.send("lobbyManage", {
+          ...UU,
+          requestId: pU
         })
       }))
     }
-    const sD = [{
+    const DU = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class ID {
-      constructor(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nD;
-        this.onChange = DD, this.sendAction = ED, this.pending = new Map, this.statuses = new Map
+    class vU {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hU;
+        this.onChange = UU, this.sendAction = pU, this.pending = new Map, this.statuses = new Map
       }
-      send(DD, ED, aD) {
-        var cD;
-        return this.statuses.delete(ED), this.pending.set(ED, (null !== (cD = this.pending.get(ED)) && void 0 !== cD ? cD : 0) + 1), this.sendAction(DD).then((DD => {
-          var cD;
-          const mD = null !== DD && void 0 !== DD ? DD : {
+      send(UU, pU, aU) {
+        var EU;
+        return this.statuses.delete(pU), this.pending.set(pU, (null !== (EU = this.pending.get(pU)) && void 0 !== EU ? EU : 0) + 1), this.sendAction(UU).then((UU => {
+          var EU;
+          const cU = null !== UU && void 0 !== UU ? UU : {
               requestId: -1,
               ok: !1,
-              message: sD
+              message: DU
             },
-            kD = (null !== (cD = this.pending.get(ED)) && void 0 !== cD ? cD : 1) - 1;
-          kD > 0 ? this.pending.set(ED, kD) : this.pending.delete(ED);
-          const TD = !mD.ok || mD.message.length > 0 ? mD.message : null === aD ? null : [aD];
-          return null !== TD && this.statuses.set(ED, {
-            ok: mD.ok,
-            text: TD,
+            XU = (null !== (EU = this.pending.get(pU)) && void 0 !== EU ? EU : 1) - 1;
+          XU > 0 ? this.pending.set(pU, XU) : this.pending.delete(pU);
+          const dU = !cU.ok || cU.message.length > 0 ? cU.message : null === aU ? null : [aU];
+          return null !== dU && this.statuses.set(pU, {
+            ok: cU.ok,
+            text: dU,
             until: Date.now() + 4e3
-          }), this.onChange(), mD
+          }), this.onChange(), cU
         }))
       }
-      show(DD, ED) {
-        this.statuses.set(DD, {
-          ...ED,
+      show(UU, pU) {
+        this.statuses.set(UU, {
+          ...pU,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(DD) {
-        for (const [ED, aD] of this.statuses) aD.until <= DD && this.statuses.delete(ED)
+      expire(UU) {
+        for (const [pU, aU] of this.statuses) aU.until <= UU && this.statuses.delete(pU)
       }
       nextDeadline() {
-        let DD = null;
-        for (const aD of this.statuses.values()) {
-          var ED;
-          DD = Math.min(null !== (ED = DD) && void 0 !== ED ? ED : 1 / 0, aD.until)
+        let UU = null;
+        for (const aU of this.statuses.values()) {
+          var pU;
+          UU = Math.min(null !== (pU = UU) && void 0 !== pU ? pU : 1 / 0, aU.until)
         }
-        return DD
+        return UU
       }
-      statusOf(DD, ED) {
-        const aD = this.statuses.get(DD);
-        return !aD || aD.until <= ED ? null : {
-          ok: aD.ok,
-          text: aD.text
+      statusOf(UU, pU) {
+        const aU = this.statuses.get(UU);
+        return !aU || aU.until <= pU ? null : {
+          ok: aU.ok,
+          text: aU.text
         }
       }
-      isPending(DD) {
-        return this.pending.has(DD)
+      isPending(UU) {
+        return this.pending.has(UU)
       }
     }
   },
-  43468: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => kD,
-      f: () => TD
+  43691: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      c: () => dU
     });
-    var cD = aD(148),
-      mD = aD(1522);
+    var EU = aU(153),
+      cU = aU(1609);
 
-    function kD(DD, ED, aD) {
-      return ED.map((ED => {
-        if ("string" === typeof ED) return ED;
-        const cD = "str" in ED ? ED.str : ED;
-        return "string" === typeof cD ? cD : "entityName" in cD ? cD.entityName : "translationKey" in cD ? DD(cD.translationKey, (0, mD.r)(cD.params, aD)) : ""
+    function XU(UU, pU, aU) {
+      return pU.map((pU => {
+        if ("string" === typeof pU) return pU;
+        const EU = "str" in pU ? pU.str : pU;
+        return "string" === typeof EU ? EU : "entityName" in EU ? EU.entityName : "translationKey" in EU ? UU(EU.translationKey, (0, cU.w)(EU.params, aU)) : ""
       })).join("")
     }
 
-    function TD(DD, ED, aD, kD, TD) {
-      return TD - kD < 6e4 ? DD(`${aD}JustNow`) : DD(aD, {
-        time: (0, cD.U)((0, mD.p)(ED, aD), kD, TD)
+    function dU(UU, pU, aU, XU, dU) {
+      return dU - XU < 6e4 ? UU(`${aU}JustNow`) : UU(aU, {
+        time: (0, EU.T)((0, cU.s)(pU, aU), XU, dU)
       })
     }
   },
-  43087: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => vD,
-      g: () => uD,
-      j: () => ID,
-      l: () => sD,
-      m: () => TD,
-      p: () => cD,
-      r: () => kD
+  43335: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU,
+      d: () => vU,
+      e: () => DU,
+      h: () => hU,
+      j: () => dU,
+      m: () => EU,
+      p: () => XU
     });
-    const cD = 2;
+    const EU = 2;
 
-    function mD(DD, ED, aD) {
-      const cD = DD.filter((DD => DD.name !== ED)),
-        mD = cD.filter((DD => "none" === DD.role)).sort(((DD, ED) => ED.at - DD.at)),
-        kD = cD.filter((DD => "none" !== DD.role)).sort(((DD, ED) => aD.indexOf(DD.role) - aD.indexOf(ED.role) || ED.at - DD.at));
-      return [...DD.some((DD => DD.name === ED)) && null !== ED ? [ED] : [], ...[...mD, ...kD].map((DD => DD.name))]
+    function cU(UU, pU, aU) {
+      const EU = UU.filter((UU => UU.name !== pU)),
+        cU = EU.filter((UU => "none" === UU.role)).sort(((UU, pU) => pU.at - UU.at)),
+        XU = EU.filter((UU => "none" !== UU.role)).sort(((UU, pU) => aU.indexOf(UU.role) - aU.indexOf(pU.role) || pU.at - UU.at));
+      return [...UU.some((UU => UU.name === pU)) && null !== pU ? [pU] : [], ...[...cU, ...XU].map((UU => UU.name))]
     }
 
-    function kD(DD, ED) {
-      const aD = DD.banned.map((DD => DD.name)),
-        cD = new Set(aD);
+    function XU(UU, pU) {
+      const aU = UU.banned.map((UU => UU.name)),
+        EU = new Set(aU);
       return {
-        here: mD(DD.here, ED, DD.roles.map((DD => DD.role))),
-        away: DD.away.filter((DD => !cD.has(DD.name))).map((DD => DD.name)),
-        banned: aD
+        here: cU(UU.here, pU, UU.roles.map((UU => UU.role))),
+        away: UU.away.filter((UU => !EU.has(UU.name))).map((UU => UU.name)),
+        banned: aU
       }
     }
 
-    function TD(DD, ED, aD) {
-      const cD = new Set([...DD.here, ...DD.away, ...DD.banned]),
-        mD = kD(ED, aD),
-        TD = ED => {
-          const aD = mD[ED].filter((DD => !cD.has(DD)));
-          for (const DD of aD) cD.add(DD);
-          return [...DD[ED], ...aD]
+    function dU(UU, pU, aU) {
+      const EU = new Set([...UU.here, ...UU.away, ...UU.banned]),
+        cU = XU(pU, aU),
+        dU = pU => {
+          const aU = cU[pU].filter((UU => !EU.has(UU)));
+          for (const UU of aU) EU.add(UU);
+          return [...UU[pU], ...aU]
         };
       return {
-        here: TD("here"),
-        away: TD("away"),
-        banned: TD("banned")
+        here: dU("here"),
+        away: dU("away"),
+        banned: dU("banned")
       }
     }
 
-    function vD(DD, ED) {
-      const aD = DD.here.find((DD => DD.name === ED));
-      if (aD) return {
+    function HU(UU, pU) {
+      const aU = UU.here.find((UU => UU.name === pU));
+      if (aU) return {
         section: "here",
-        player: aD
+        player: aU
       };
-      const cD = DD.banned.find((DD => DD.name === ED));
-      if (cD) return {
+      const EU = UU.banned.find((UU => UU.name === pU));
+      if (EU) return {
         section: "banned",
-        bannedAt: cD.at
+        bannedAt: EU.at
       };
-      const mD = DD.away.find((DD => DD.name === ED));
-      return mD ? {
+      const cU = UU.away.find((UU => UU.name === pU));
+      return cU ? {
         section: "away",
-        player: mD
+        player: cU
       } : {
         section: "gone"
       }
     }
-    const nD = {
+    const sU = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1646,371 +1657,373 @@ export const modules = {
       unban: !1
     };
 
-    function sD(DD) {
-      const ED = DD.can.roles.filter((ED => "none" !== ED || "none" !== DD.role));
-      return ED.some((ED => ED !== DD.role)) ? ED : []
+    function hU(UU) {
+      const pU = UU.can.roles.filter((pU => "none" !== pU || "none" !== UU.role));
+      return pU.some((pU => pU !== UU.role)) ? pU : []
     }
 
-    function ID(DD, ED) {
-      if ("banned" === DD.section) return {
-        ...nD,
+    function DU(UU, pU) {
+      if ("banned" === UU.section) return {
+        ...sU,
         unban: !0
       };
-      if ("gone" === DD.section) return nD;
+      if ("gone" === UU.section) return sU;
       const {
-        player: aD
-      } = DD, cD = "here" === DD.section, mD = sD(aD), kD = cD && ED && null !== aD.gamemode && aD.can.gamemode;
+        player: aU
+      } = UU, EU = "here" === UU.section, cU = hU(aU), XU = EU && pU && null !== aU.gamemode && aU.can.gamemode;
       return {
-        gamemode: kD,
-        roles: mD,
-        fixedRole: 0 !== mD.length || "none" === aD.role && !kD ? null : aD.role,
-        kick: cD && aD.can.kick,
-        ban: aD.can.ban,
+        gamemode: XU,
+        roles: cU,
+        fixedRole: 0 !== cU.length || "none" === aU.role && !XU ? null : aU.role,
+        kick: EU && aU.can.kick,
+        ban: aU.can.ban,
         unban: !1
       }
     }
 
-    function uD(DD, ED) {
-      return DD.here.filter((DD => DD.name !== ED && "none" === DD.role && DD.can.kick)).length
+    function vU(UU, pU) {
+      return UU.here.filter((UU => UU.name !== pU && "none" === UU.role && UU.can.kick)).length
     }
   },
-  43316: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => TD,
-      c: () => vD
+  43550: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => dU,
+      g: () => HU
     });
-    var cD = aD(70),
-      mD = aD(4967),
-      kD = aD(43079);
+    var EU = aU(76),
+      cU = aU(5093),
+      XU = aU(43329);
 
-    function TD() {
-      const DD = (0, mD.l)("lobbyManage"),
-        [ED, aD] = (0, cD.useReducer)((DD => DD + 1), 0),
-        [TD] = (0, cD.useState)((() => new kD.d(aD)));
-      return (0, cD.useEffect)((() => {
-        const DD = TD.nextDeadline();
-        if (null === DD) return;
-        const ED = setTimeout((() => {
-          TD.expire(Date.now()), aD()
-        }), Math.max(0, DD - Date.now()));
+    function dU() {
+      const UU = (0, cU.h)("lobbyManage"),
+        [pU, aU] = (0, EU.useReducer)((UU => UU + 1), 0),
+        [dU] = (0, EU.useState)((() => new XU.d(aU)));
+      return (0, EU.useEffect)((() => {
+        const UU = dU.nextDeadline();
+        if (null === UU) return;
+        const pU = setTimeout((() => {
+          dU.expire(Date.now()), aU()
+        }), Math.max(0, UU - Date.now()));
         return () => {
-          clearTimeout(ED)
+          clearTimeout(pU)
         }
-      })), (0, cD.useMemo)((() => null === DD ? null : {
-        state: DD,
-        send: (DD, ED, cD) => {
-          const mD = TD.send(DD, ED, null !== cD && void 0 !== cD ? cD : null);
-          return aD(), mD
+      })), (0, EU.useMemo)((() => null === UU ? null : {
+        state: UU,
+        send: (UU, pU, EU) => {
+          const cU = dU.send(UU, pU, null !== EU && void 0 !== EU ? EU : null);
+          return aU(), cU
         },
-        statusOf: DD => TD.statusOf(DD, Date.now()),
-        showStatus: (DD, ED) => {
-          TD.show(DD, ED)
+        statusOf: UU => dU.statusOf(UU, Date.now()),
+        showStatus: (UU, pU) => {
+          dU.show(UU, pU)
         },
-        isPending: DD => TD.isPending(DD)
-      }), [DD, ED, TD])
+        isPending: UU => dU.isPending(UU)
+      }), [UU, pU, dU])
     }
 
-    function vD() {
-      const [DD, ED] = (0, cD.useState)(new Map);
+    function HU() {
+      const [UU, pU] = (0, EU.useState)(new Map);
       return {
-        get: ED => DD.get(ED),
-        hold: (0, cD.useCallback)(((DD, aD, cD) => {
-          ED((ED => new Map(ED).set(DD, aD))), cD.then((() => {
-            ED((ED => {
-              const aD = new Map(ED);
-              return aD.delete(DD), aD
+        get: pU => UU.get(pU),
+        hold: (0, EU.useCallback)(((UU, aU, EU) => {
+          pU((pU => new Map(pU).set(UU, aU))), EU.then((() => {
+            pU((pU => {
+              const aU = new Map(pU);
+              return aU.delete(UU), aU
             }))
           }))
         }), [])
       }
     }
   },
-  45356: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD
+  45521: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU
     });
-    var cD = aD(70);
+    var EU = aU(76);
 
-    function mD(DD) {
+    function cU(UU, pU) {
+      if (pU) return UU.length - 1;
+      const aU = UU.findLastIndex((UU => UU <= 1));
+      return Math.max(0, aU)
+    }
+
+    function XU(UU) {
       let {
-        pages: ED,
-        bodyRef: aD,
-        innerRef: mD,
-        tabsRef: kD,
-        mountedCount: TD,
-        lastMounted: vD,
-        placeFocused: nD
-      } = DD;
-      const sD = (0, cD.useRef)(new Map),
-        [ID, uD] = (0, cD.useState)(null),
-        yD = (0, cD.useRef)(ID),
-        SD = (0, cD.useRef)(0),
-        [CD, FD] = (0, cD.useState)(ED[0]),
-        jD = null !== ID && void 0 !== ID ? ID : ED.includes(CD) ? CD : ED[0],
-        VD = (0, cD.useRef)(nD);
-      VD.current = nD;
-      const eD = DD => {
-          yD.current = DD, uD(DD)
+        pages: pU,
+        bodyRef: aU,
+        innerRef: XU,
+        tabsRef: dU,
+        mountedCount: HU,
+        lastMounted: sU,
+        placeFocused: hU
+      } = UU;
+      const DU = (0, EU.useRef)(new Map),
+        [vU, AU] = (0, EU.useState)(null),
+        nU = (0, EU.useRef)(vU),
+        MU = (0, EU.useRef)(0),
+        [KU, VU] = (0, EU.useState)(pU[0]),
+        bU = null !== vU && void 0 !== vU ? vU : pU.includes(KU) ? KU : pU[0],
+        CU = (0, EU.useRef)(hU);
+      CU.current = hU;
+      const rU = UU => {
+          nU.current = UU, AU(UU)
         },
-        bD = DD => {
-          var ED;
-          const cD = aD.current,
-            mD = sD.current.get(DD);
-          void 0 !== mD && (!0 !== (null === (ED = VD.current) || void 0 === ED ? void 0 : ED.call(VD, mD)) && (null === mD.previousElementSibling ? cD.scrollTop = 0 : mD.scrollIntoView({
+        TU = UU => {
+          var pU;
+          const EU = aU.current,
+            cU = DU.current.get(UU);
+          void 0 !== cU && (!0 !== (null === (pU = CU.current) || void 0 === pU ? void 0 : pU.call(CU, cU)) && (null === cU.previousElementSibling ? EU.scrollTop = 0 : cU.scrollIntoView({
             block: "start"
-          })), SD.current = cD.scrollTop)
+          })), MU.current = EU.scrollTop)
         },
-        WD = () => {
-          null !== yD.current && bD(yD.current)
+        fU = () => {
+          null !== nU.current && TU(nU.current)
         },
-        wD = () => {
-          const DD = aD.current,
-            cD = DD.getBoundingClientRect().top,
-            mD = ED.map((DD => {
-              var ED, aD;
-              return (null !== (ED = null === (aD = sD.current.get(DD)) || void 0 === aD ? void 0 : aD.getBoundingClientRect().top) && void 0 !== ED ? ED : 1 / 0) - cD
+        WU = () => {
+          const UU = aU.current,
+            EU = UU.getBoundingClientRect().top,
+            XU = pU.map((UU => {
+              var pU, aU;
+              return (null !== (pU = null === (aU = DU.current.get(UU)) || void 0 === aU ? void 0 : aU.getBoundingClientRect().top) && void 0 !== pU ? pU : 1 / 0) - EU
             })),
-            kD = null === vD && DD.scrollTop + DD.clientHeight >= DD.scrollHeight - 1;
-          FD(ED[function(DD, ED) {
-            if (ED) return DD.length - 1;
-            const aD = DD.findLastIndex((DD => DD <= 1));
-            return Math.max(0, aD)
-          }(mD, kD)])
+            dU = null === sU && UU.scrollTop + UU.clientHeight >= UU.scrollHeight - 1;
+          VU(pU[cU(XU, dU)])
         },
-        MD = () => {
-          null !== yD.current && (eD(null), wD())
+        qU = () => {
+          null !== nU.current && (rU(null), WU())
         };
-      (0, cD.useLayoutEffect)((() => {
-        null === yD.current || ED.includes(yD.current) || MD()
-      })), (0, cD.useLayoutEffect)((() => {
-        const DD = yD.current;
-        null !== DD && (null === vD || ED.indexOf(vD) < ED.indexOf(DD)) && bD(DD)
-      }), [TD]), (0, cD.useEffect)((() => {
-        const DD = new ResizeObserver(WD);
-        return DD.observe(aD.current), DD.observe(mD.current), () => {
-          DD.disconnect()
+      (0, EU.useLayoutEffect)((() => {
+        null === nU.current || pU.includes(nU.current) || qU()
+      })), (0, EU.useLayoutEffect)((() => {
+        const UU = nU.current;
+        null !== UU && (null === sU || pU.indexOf(sU) < pU.indexOf(UU)) && TU(UU)
+      }), [HU]), (0, EU.useEffect)((() => {
+        const UU = new ResizeObserver(fU);
+        return UU.observe(aU.current), UU.observe(XU.current), () => {
+          UU.disconnect()
         }
       }), []);
-      const AD = (0, cD.useRef)(new Map);
+      const lU = (0, EU.useRef)(new Map);
       return {
-        lit: jD,
-        held: ID,
-        jumpTo: DD => {
-          eD(DD), bD(DD)
+        lit: bU,
+        held: vU,
+        jumpTo: UU => {
+          rU(UU), TU(UU)
         },
-        placeHeld: WD,
-        sectionRef: DD => {
-          let ED = AD.current.get(DD);
-          return void 0 === ED && (ED = ED => {
-            ED ? sD.current.set(DD, ED) : sD.current.delete(DD)
-          }, AD.current.set(DD, ED)), ED
+        placeHeld: fU,
+        sectionRef: UU => {
+          let pU = lU.current.get(UU);
+          return void 0 === pU && (pU = pU => {
+            pU ? DU.current.set(UU, pU) : DU.current.delete(UU)
+          }, lU.current.set(UU, pU)), pU
         },
         scrollerProps: {
           onScroll: () => {
-            null === yD.current ? wD() : Math.abs(aD.current.scrollTop - SD.current) > 1 && MD()
+            null === nU.current ? WU() : Math.abs(aU.current.scrollTop - MU.current) > 1 && qU()
           },
-          onClick: DD => {
-            var ED;
-            null !== (ED = kD.current) && void 0 !== ED && ED.contains(DD.target) || MD()
+          onClick: UU => {
+            var pU;
+            null !== (pU = dU.current) && void 0 !== pU && pU.contains(UU.target) || qU()
           },
-          onFocus: DD => {
-            var ED;
-            const aD = null === yD.current ? null : sD.current.get(yD.current);
-            !aD || aD.contains(DD.target) || null !== (ED = kD.current) && void 0 !== ED && ED.contains(DD.target) || MD()
+          onFocus: UU => {
+            var pU;
+            const aU = null === nU.current ? null : DU.current.get(nU.current);
+            !aU || aU.contains(UU.target) || null !== (pU = dU.current) && void 0 !== pU && pU.contains(UU.target) || qU()
           }
         }
       }
     }
   },
-  43208: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => uD
+  43469: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU
     });
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(2361),
-      vD = aD(2012),
-      nD = aD(2025),
-      sD = aD(1911),
-      ID = aD(1435);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(2370),
+      HU = aU(2018),
+      sU = aU(2027),
+      hU = aU(1932),
+      DU = aU(1455);
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        label: ED,
-        icon: aD,
-        placeholder: mD,
-        onSubmit: uD
-      } = DD;
-      const yD = (0, cD.useRef)(null),
-        [SD, CD] = (0, cD.useState)(""),
-        [FD, jD] = (0, cD.useState)("Enter"),
-        [VD, eD] = (0, cD.useState)(null);
-      (0, cD.useEffect)((() => {
-        if ("Success" !== FD && "Error" !== FD) return;
-        const DD = setTimeout((() => {
-          "Success" === FD && yD.current && (yD.current.value = "", CD("")), jD("Enter")
-        }), "Success" === FD ? 1e3 : 4e3);
+        label: pU,
+        icon: aU,
+        placeholder: cU,
+        onSubmit: vU
+      } = UU;
+      const AU = (0, EU.useRef)(null),
+        [nU, MU] = (0, EU.useState)(""),
+        [KU, VU] = (0, EU.useState)("Enter"),
+        [bU, CU] = (0, EU.useState)(null);
+      (0, EU.useEffect)((() => {
+        if ("Success" !== KU && "Error" !== KU) return;
+        const UU = setTimeout((() => {
+          "Success" === KU && AU.current && (AU.current.value = "", MU("")), VU("Enter")
+        }), "Success" === KU ? 1e3 : 4e3);
         return () => {
-          clearTimeout(DD)
+          clearTimeout(UU)
         }
-      }), [FD]);
-      const bD = () => {
-        const DD = SD.trim();
-        "" !== DD && "Enter" === FD && (jD("Loading"), uD(DD).then((DD => {
-          yD.current && ("error" in DD ? null === DD.error ? jD("Enter") : (eD(DD.error), jD("Error")) : jD("Success"))
+      }), [KU]);
+      const rU = () => {
+        const UU = nU.trim();
+        "" !== UU && "Enter" === KU && (VU("Loading"), vU(UU).then((UU => {
+          AU.current && ("error" in UU ? null === UU.error ? VU("Enter") : (CU(UU.error), VU("Error")) : VU("Success"))
         })))
       };
-      return (0, ID.jsxs)("div", {
+      return (0, DU.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: DD => {
-          DD.target === yD.current && "Escape" !== DD.key && DD.stopPropagation()
+        onKeyDown: UU => {
+          UU.target === AU.current && "Escape" !== UU.key && UU.stopPropagation()
         },
-        children: [(0, ID.jsxs)("div", {
-          className: kD()("AddFriendBodyOverlay", `AddFriendBodyOverlay${FD}`),
-          children: ["Loading" === FD && (0, ID.jsx)(nD.c, {}), "Success" === FD && (0, ID.jsx)(sD.e, {
+        children: [(0, DU.jsxs)("div", {
+          className: XU()("AddFriendBodyOverlay", `AddFriendBodyOverlay${KU}`),
+          children: ["Loading" === KU && (0, DU.jsx)(sU.c, {}), "Success" === KU && (0, DU.jsx)(hU.d, {
             name: "check"
-          }), "Error" === FD && VD]
-        }), (0, ID.jsxs)("div", {
+          }), "Error" === KU && bU]
+        }), (0, DU.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, ID.jsx)(TD.c, {
+          children: [(0, DU.jsx)(dU.e, {
             className: "PlayerSearchInput",
-            domRef: yD,
+            domRef: AU,
             maxLength: 32,
-            placeholderText: mD,
-            ariaLabel: mD,
+            placeholderText: cU,
+            ariaLabel: cU,
             stopPropagation: !1,
-            onValueChange: DD => {
-              CD(DD)
+            onValueChange: UU => {
+              MU(UU)
             },
-            onEnter: bD
-          }), (0, ID.jsxs)(vD.h, {
+            onEnter: rU
+          }), (0, DU.jsxs)(HU.c, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== FD || "" === SD.trim(),
-            onClick: bD,
-            children: [(0, ID.jsx)(sD.e, {
-              name: aD
-            }), " ", ED]
+            disabled: "Enter" !== KU || "" === nU.trim(),
+            onClick: rU,
+            children: [(0, DU.jsx)(hU.d, {
+              name: aU
+            }), " ", pU]
           })]
         })]
       })
     }
   },
-  43193: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => uD
+  43450: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU
     });
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(1522),
-      vD = aD(1911),
-      nD = aD(1435);
-    const sD = {
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(1609),
+      HU = aU(1932),
+      sU = aU(1455);
+    const hU = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      ID = ["unlisted", "public", "whitelist", "private"];
+      DU = ["unlisted", "public", "whitelist", "private"];
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        visibility: ED,
-        onPick: aD
-      } = DD;
+        visibility: pU,
+        onPick: aU
+      } = UU;
       const {
-        t: mD
-      } = (0, TD.H)(), uD = (0, cD.useRef)([]);
-      return (0, nD.jsx)("div", {
+        t: cU
+      } = (0, dU.J)(), vU = (0, EU.useRef)([]), AU = (UU, pU) => {
+        const aU = "ArrowRight" === UU.key || "ArrowDown" === UU.key ? 1 : "ArrowLeft" === UU.key || "ArrowUp" === UU.key ? -1 : 0;
+        var EU;
+        0 !== aU && (UU.preventDefault(), null === (EU = vU.current[(pU + aU + DU.length) % DU.length]) || void 0 === EU || EU.focus())
+      };
+      return (0, sU.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": mD("worldSocial:whoCanJoin"),
-        children: ID.map(((DD, cD) => {
-          const TD = DD === ED;
-          return (0, nD.jsxs)("button", {
-            ref: DD => {
-              uD.current[cD] = DD
+        "aria-label": cU("worldSocial:whoCanJoin"),
+        children: DU.map(((UU, EU) => {
+          const dU = UU === pU;
+          return (0, sU.jsxs)("button", {
+            ref: UU => {
+              vU.current[EU] = UU
             },
             type: "button",
-            className: kD()("WorldSocialTile", {
-              WorldSocialTileSelected: TD
+            className: XU()("WorldSocialTile", {
+              WorldSocialTileSelected: dU
             }),
-            "aria-pressed": TD,
-            tabIndex: TD ? 0 : -1,
-            onKeyDown: DD => {
-              ((DD, ED) => {
-                const aD = "ArrowRight" === DD.key || "ArrowDown" === DD.key ? 1 : "ArrowLeft" === DD.key || "ArrowUp" === DD.key ? -1 : 0;
-                var cD;
-                0 !== aD && (DD.preventDefault(), null === (cD = uD.current[(ED + aD + ID.length) % ID.length]) || void 0 === cD || cD.focus())
-              })(DD, cD)
+            "aria-pressed": dU,
+            tabIndex: dU ? 0 : -1,
+            onKeyDown: UU => {
+              AU(UU, EU)
             },
             onClick: () => {
-              aD(DD)
+              aU(UU)
             },
-            children: [(0, nD.jsx)("span", {
+            children: [(0, sU.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, nD.jsx)(vD.e, {
-                name: sD[DD]
+              children: (0, sU.jsx)(HU.d, {
+                name: hU[UU]
               })
-            }), (0, nD.jsxs)("span", {
+            }), (0, sU.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, nD.jsx)("span", {
+              children: [(0, sU.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: mD(`worldSocial:${DD}`)
-              }), (0, nD.jsx)("span", {
+                children: cU(`worldSocial:${UU}`)
+              }), (0, sU.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: mD(`worldSocial:${DD}Description`)
+                children: cU(`worldSocial:${UU}Description`)
               })]
             })]
-          }, DD)
+          }, UU)
         }))
       })
     }
   },
-  43201: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => vD
+  43465: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU
     });
-    var cD = aD(1522),
-      mD = aD(4014),
-      kD = aD(7544),
-      TD = aD(1435);
+    var EU = aU(1609),
+      cU = aU(4038),
+      XU = aU(7609),
+      dU = aU(1455);
 
-    function vD(DD) {
+    function HU(UU) {
       let {
-        My: ED,
-        children: aD,
-        ...vD
-      } = DD;
+        rA: pU,
+        children: aU,
+        ...HU
+      } = UU;
       const {
-        t: nD
-      } = (0, cD.H)();
-      return (0, TD.jsx)("div", {
+        t: sU
+      } = (0, EU.J)();
+      return (0, dU.jsx)("div", {
         className: "WhitelistTickRow",
         "data-click-sound": "on",
         onClick: () => {
-          ED.onChange(!ED.on)
+          pU.onChange(!pU.on)
         },
-        children: (0, TD.jsx)(mD.g, {
-          ...vD,
+        children: (0, dU.jsx)(cU.h, {
+          ...HU,
           opensProfileCard: !1,
-          children: (0, TD.jsxs)("div", {
+          children: (0, dU.jsxs)("div", {
             className: "WhitelistTickRowActions",
             "data-click-sound": "off",
-            onClick: DD => {
-              DD.stopPropagation()
+            onClick: UU => {
+              UU.stopPropagation()
             },
-            children: [aD, (0, TD.jsx)("label", {
+            children: [aU, (0, dU.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, TD.jsx)(kD.d, {
-                checked: ED.on,
+              children: (0, dU.jsx)(XU.b, {
+                checked: pU.on,
                 disabled: !1,
-                ariaLabel: nD("worldSocial:letJoin", {
-                  playerName: vD.playerSocialPreview.name
+                ariaLabel: sU("worldSocial:letJoin", {
+                  playerName: HU.playerSocialPreview.name
                 }),
-                onChange: DD => {
-                  ED.onChange(DD.target.checked)
+                onChange: UU => {
+                  pU.onChange(UU.target.checked)
                 }
               })
             })]
@@ -2019,423 +2032,431 @@ export const modules = {
       })
     }
   },
-  43191: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => uD
+  43443: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU
     });
-    var cD = aD(1522),
-      mD = aD(5006),
-      kD = aD(7457),
-      TD = aD(39923),
-      vD = aD(39928),
-      nD = aD(2012),
-      sD = aD(1911),
-      ID = aD(1435);
+    var EU = aU(1609),
+      cU = aU(5138),
+      XU = aU(7523),
+      dU = aU(40185),
+      HU = aU(40192),
+      sU = aU(2018),
+      hU = aU(1932),
+      DU = aU(1455);
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        worldCode: ED,
-        message: aD,
-        discordInvite: uD,
-        pending: yD
-      } = DD;
+        worldCode: pU,
+        message: aU,
+        discordInvite: vU,
+        pending: AU
+      } = UU;
       const {
-        t: SD
-      } = (0, cD.H)(), CD = (0, mD.e)(), FD = (0, TD.f)(CD && null === aD);
-      return null !== aD ? (0, ID.jsxs)("div", {
+        t: nU
+      } = (0, EU.J)(), MU = (0, cU.d)(), KU = (0, dU.h)(MU && null === aU);
+      return null !== aU ? (0, DU.jsxs)("div", {
         className: "InviteLinkRow WorldLinkRowMessage",
-        children: [(0, ID.jsx)(sD.e, {
+        children: [(0, DU.jsx)(hU.d, {
           name: "lock"
-        }), (0, ID.jsx)("span", {
-          children: aD
+        }), (0, DU.jsx)("span", {
+          children: aU
         })]
-      }) : (0, ID.jsx)(vD.b, {
-        kind: CD ? "link" : "code",
-        text: CD ? FD : ED,
-        label: SD(CD ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+      }) : (0, DU.jsx)(HU.b, {
+        kind: MU ? "link" : "code",
+        text: MU ? KU : pU,
+        label: nU(MU ? "worldSocial:worldLink" : "worldSocial:worldCode"),
         clickId: "world_social.copy_link",
-        pending: yD,
-        extraButton: uD && (0, ID.jsxs)(nD.h, {
+        pending: AU,
+        extraButton: vU && (0, DU.jsxs)(sU.c, {
           className: "InviteLinkRowCopy",
-          disabled: yD,
-          onClick: kD.openDiscordInvite,
-          children: [(0, ID.jsx)(sD.e, {
+          disabled: AU,
+          onClick: XU.openDiscordInvite,
+          children: [(0, DU.jsx)(hU.d, {
             name: "user-plus"
-          }), " ", SD("general:invite")]
+          }), " ", nU("general:invite")]
         })
       })
     }
   },
-  43196: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => SD,
-      h: () => yD,
-      k: () => uD
+  43456: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => nU,
+      g: () => AU,
+      j: () => vU
     });
-    var cD = aD(409),
-      mD = aD(1522),
-      kD = aD(2246),
-      TD = aD(4014),
-      vD = aD(3401),
-      nD = aD(2012),
-      sD = aD(43201),
-      ID = aD(1435);
+    var EU = aU(428),
+      cU = aU(1609),
+      XU = aU(2243),
+      dU = aU(4038),
+      HU = aU(3450),
+      sU = aU(2018),
+      hU = aU(43465),
+      DU = aU(1455);
 
-    function uD(DD, ED) {
-      var aD;
+    function vU(UU, pU) {
+      var aU;
       return {
         isError: !1,
-        name: DD,
+        name: UU,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== ED && void 0 !== ED ? ED : {},
-        nameColour: null !== (aD = null === ED || void 0 === ED ? void 0 : ED.nameColour) && void 0 !== aD ? aD : cD.d,
+        cosmetics: null !== pU && void 0 !== pU ? pU : {},
+        nameColour: null !== (aU = null === pU || void 0 === pU ? void 0 : pU.nameColour) && void 0 !== aU ? aU : EU.b,
         location: {
           status: "offline"
         }
       }
     }
 
-    function yD(DD) {
+    function AU(UU) {
       let {
-        player: ED,
-        isFriend: aD = !1,
-        status: cD,
-        showLocation: nD = void 0 === cD,
-        My: uD,
-        onSendFriendRequest: yD,
-        actions: SD,
-        zIndex: CD
-      } = DD;
+        player: pU,
+        isFriend: aU = !1,
+        status: EU,
+        showLocation: sU = void 0 === EU,
+        rA: vU,
+        onSendFriendRequest: AU,
+        actions: nU,
+        zIndex: MU
+      } = UU;
       const {
-        t: FD
-      } = (0, mD.H)();
-      let jD = cD;
-      null !== uD && void 0 !== uD && uD.on && (jD = (0, ID.jsxs)(ID.Fragment, {
-        children: [null !== cD && void 0 !== cD ? cD : (0, ID.jsx)(vD.b, {
-          socialPreview: ED
-        }), (0, ID.jsxs)("span", {
+        t: KU
+      } = (0, cU.J)();
+      let VU = EU;
+      null !== vU && void 0 !== vU && vU.on && (VU = (0, DU.jsxs)(DU.Fragment, {
+        children: [null !== EU && void 0 !== EU ? EU : (0, DU.jsx)(HU.d, {
+          socialPreview: pU
+        }), (0, DU.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", FD("worldSocial:canJoin")]
+          children: [" \xb7 ", KU("worldSocial:canJoin")]
         })]
       }));
-      const VD = {
-        playerSocialPreview: ED,
-        isFriend: aD,
+      const bU = {
+        playerSocialPreview: pU,
+        isFriend: aU,
         hideFriendBadge: !0,
-        onFriendRemoved: aD ? DD => {
-          kD.b.removeFriendFromState(DD)
+        onFriendRemoved: aU ? UU => {
+          XU.e.removeFriendFromState(UU)
         } : void 0,
-        status: jD,
-        showLocation: nD,
-        onSendFriendRequest: yD,
-        zIndex: CD
+        status: VU,
+        showLocation: sU,
+        onSendFriendRequest: AU,
+        zIndex: MU
       };
-      return uD ? (0, ID.jsx)(sD.d, {
-        ...VD,
-        My: uD,
-        children: SD
-      }) : (0, ID.jsx)(TD.g, {
-        ...VD,
+      return vU ? (0, DU.jsx)(hU.b, {
+        ...bU,
+        rA: vU,
+        children: nU
+      }) : (0, DU.jsx)(dU.h, {
+        ...bU,
         opensProfileCard: !1,
-        children: SD || void 0
+        children: nU || void 0
       })
     }
 
-    function SD(DD) {
+    function nU(UU) {
       let {
-        row: ED,
-        My: aD,
-        canInvite: cD,
-        pending: kD,
-        invited: TD,
-        onInvite: vD,
-        zIndex: sD
-      } = DD;
+        row: pU,
+        rA: aU,
+        canInvite: EU,
+        pending: XU,
+        invited: dU,
+        onInvite: HU,
+        zIndex: hU
+      } = UU;
       const {
-        t: uD
-      } = (0, mD.H)(), SD = "online" === ED.place ? nD.h : nD.i;
-      return (0, ID.jsx)(yD, {
-        player: ED.friend,
+        t: vU
+      } = (0, cU.J)(), nU = "online" === pU.place ? sU.c : sU.e;
+      return (0, DU.jsx)(AU, {
+        player: pU.friend,
         isFriend: !0,
-        status: "here" === ED.place ? uD("worldSocial:inThisWorld") : void 0,
+        status: "here" === pU.place ? vU("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        My: aD,
-        zIndex: sD,
-        actions: cD && (0, ID.jsx)(SD, {
+        rA: aU,
+        zIndex: hU,
+        actions: EU && (0, DU.jsx)(nU, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: kD || TD,
-          onClick: vD,
-          ariaLabel: `${uD("worldSocial:invite")} ${ED.friend.name}`,
-          children: uD(TD ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: XU || dU,
+          onClick: HU,
+          ariaLabel: `${vU("worldSocial:invite")} ${pU.friend.name}`,
+          children: vU(dU ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  43177: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => ID,
-      i: () => nD,
-      j: () => SD
+  43433: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => DU,
+      h: () => sU,
+      i: () => VU
     });
-    var cD = aD(70),
-      mD = aD(3259),
-      kD = aD(2797),
-      TD = aD(1456),
-      vD = aD(2255);
+    var EU = aU(76),
+      cU = aU(3308),
+      XU = aU(2791),
+      dU = aU(1484),
+      HU = aU(2265);
 
-    function nD(DD) {
-      const ED = {
-        lobbyName: DD,
+    function sU(UU) {
+      const pU = {
+        lobbyName: UU,
         answer: null,
-        response: mD.b.getSocialSettings(DD)
+        response: cU.d.getSocialSettings(UU)
       };
-      return ED.response.then((DD => {
-        ED.answer = DD
-      })), ED
+      return pU.response.then((UU => {
+        pU.answer = UU
+      })), pU
     }
-    const sD = new Map;
+    const hU = new Map;
 
-    function ID(DD) {
-      sD.set(DD.lobbyName, DD)
-    }
-    const uD = new Map;
-
-    function yD() {
-      var DD, ED;
-      return null !== (DD = null === (ED = TD.userContextManager.peekCurrentUserContextOwner()) || void 0 === ED ? void 0 : ED.whamm) && void 0 !== DD ? DD : null
+    function DU(UU) {
+      hU.set(UU.lobbyName, UU)
     }
 
-    function SD(DD) {
-      const [ED] = (0, cD.useState)((() => function(DD) {
-        var ED;
-        const aD = null !== (ED = sD.get(DD)) && void 0 !== ED ? ED : null;
-        return null !== aD && void 0 !== aD && aD.answer && "error" in aD.answer ? null : aD
-      }(DD))), [aD] = (0, cD.useState)((() => function(DD, ED) {
-        if (null !== ED && void 0 !== ED && ED.answer && "settings" in ED.answer) return {
-          settings: ED.answer.settings,
-          cached: !1
-        };
-        const aD = function(DD) {
-          var ED;
-          if (!DD) return null;
-          const aD = "owner" === DD.you.role || "coOwner" === DD.you.role;
-          return {
-            visibility: DD.visibility,
-            canManage: aD,
-            whitelist: aD ? [...null !== (ED = DD.whitelist) && void 0 !== ED ? ED : []] : []
-          }
-        }(kD.e.get("lobbyManage"));
-        if (aD) return {
-          settings: aD,
-          cached: !1
-        };
-        const cD = uD.get(DD),
-          mD = yD(),
-          TD = cD && null !== mD && cD.account === mD && !cD.settings.canManage ? cD.settings : null;
-        return {
-          settings: TD,
-          cached: null !== TD
-        }
-      }(DD, ED))), [TD, nD] = (0, cD.useState)(aD.settings), [ID, SD] = (0, cD.useState)(null === aD.settings || aD.cached), [CD, FD] = (0, cD.useState)(!0), jD = (0, cD.useRef)(TD);
-      jD.current = TD;
-      const VD = (0, cD.useRef)(aD.cached),
-        eD = (0, cD.useRef)(0),
-        bD = (0, cD.useRef)(0),
-        WD = (0, cD.useRef)(!1),
-        wD = (0, cD.useRef)(!0),
-        MD = (0, cD.useCallback)(((ED, aD) => {
-          VD.current = !1, null !== aD && aD === yD() && uD.set(DD, {
-            account: aD,
-            settings: ED
+    function vU(UU) {
+      var pU;
+      const aU = null !== (pU = hU.get(UU)) && void 0 !== pU ? pU : null;
+      return null !== aU && void 0 !== aU && aU.answer && "error" in aU.answer ? null : aU
+    }
+    const AU = new Map;
+
+    function nU() {
+      var UU, pU;
+      return null !== (UU = null === (pU = dU.userContextManager.peekCurrentUserContextOwner()) || void 0 === pU ? void 0 : pU.whamm) && void 0 !== UU ? UU : null
+    }
+
+    function MU(UU) {
+      var pU;
+      if (!UU) return null;
+      const aU = "owner" === UU.you.role || "coOwner" === UU.you.role;
+      return {
+        visibility: UU.visibility,
+        canManage: aU,
+        whitelist: aU ? [...null !== (pU = UU.whitelist) && void 0 !== pU ? pU : []] : []
+      }
+    }
+
+    function KU(UU, pU) {
+      if (null !== pU && void 0 !== pU && pU.answer && "settings" in pU.answer) return {
+        settings: pU.answer.settings,
+        cached: !1
+      };
+      const aU = MU(XU.e.get("lobbyManage"));
+      if (aU) return {
+        settings: aU,
+        cached: !1
+      };
+      const EU = AU.get(UU),
+        cU = nU(),
+        dU = EU && null !== cU && EU.account === cU && !EU.settings.canManage ? EU.settings : null;
+      return {
+        settings: dU,
+        cached: null !== dU
+      }
+    }
+
+    function VU(UU) {
+      const [pU] = (0, EU.useState)((() => vU(UU))), [aU] = (0, EU.useState)((() => KU(UU, pU))), [XU, dU] = (0, EU.useState)(aU.settings), [sU, DU] = (0, EU.useState)(null === aU.settings || aU.cached), [MU, VU] = (0, EU.useState)(!0), bU = (0, EU.useRef)(XU);
+      bU.current = XU;
+      const CU = (0, EU.useRef)(aU.cached),
+        rU = (0, EU.useRef)(0),
+        TU = (0, EU.useRef)(0),
+        fU = (0, EU.useRef)(!1),
+        WU = (0, EU.useRef)(!0),
+        qU = (0, EU.useCallback)(((pU, aU) => {
+          CU.current = !1, null !== aU && aU === nU() && AU.set(UU, {
+            account: aU,
+            settings: pU
           })
-        }), [DD]),
-        AD = (0, cD.useCallback)((async ED => {
-          const aD = ++eD.current,
-            cD = yD(),
-            kD = await (null !== ED && void 0 !== ED ? ED : mD.b.getSocialSettings(DD));
-          wD.current && aD === eD.current && (FD(!1), SD(!1), "error" in kD ? VD.current && (VD.current = !1, uD.delete(DD), jD.current = null, nD(null)) : (MD(kD.settings, cD), nD(kD.settings)))
-        }), [DD, MD]),
-        PD = (0, cD.useCallback)((() => {
-          FD(!0), AD()
-        }), [AD]),
-        ND = (0, cD.useCallback)((() => {
-          bD.current > 0 ? WD.current = !0 : AD()
-        }), [AD]);
-      (0, cD.useEffect)((() => (wD.current = !0, sD.delete(DD), FD(!0), AD(null === ED || void 0 === ED ? void 0 : ED.response), () => {
-        wD.current = !1
-      })), [AD, DD, ED]);
-      const GD = DD => {
-        eD.current++, VD.current = !1, FD(!1), SD(!1), jD.current = DD, nD(DD)
+        }), [UU]),
+        lU = (0, EU.useCallback)((async pU => {
+          const aU = ++rU.current,
+            EU = nU(),
+            XU = await (null !== pU && void 0 !== pU ? pU : cU.d.getSocialSettings(UU));
+          WU.current && aU === rU.current && (VU(!1), DU(!1), "error" in XU ? CU.current && (CU.current = !1, AU.delete(UU), bU.current = null, dU(null)) : (qU(XU.settings, EU), dU(XU.settings)))
+        }), [UU, qU]),
+        RU = (0, EU.useCallback)((() => {
+          VU(!0), lU()
+        }), [lU]),
+        FU = (0, EU.useCallback)((() => {
+          TU.current > 0 ? fU.current = !0 : lU()
+        }), [lU]);
+      (0, EU.useEffect)((() => (WU.current = !0, hU.delete(UU), VU(!0), lU(null === pU || void 0 === pU ? void 0 : pU.response), () => {
+        WU.current = !1
+      })), [lU, UU, pU]);
+      const PU = UU => {
+        rU.current++, CU.current = !1, VU(!1), DU(!1), bU.current = UU, dU(UU)
       };
       return {
-        settings: TD,
-        unconfirmed: ID,
-        loading: CD,
-        retry: PD,
-        refresh: ND,
-        change: async function(ED, aD) {
+        settings: XU,
+        unconfirmed: sU,
+        loading: MU,
+        retry: RU,
+        refresh: FU,
+        change: async function(pU, aU) {
           let {
-            quiet: cD = !1,
-            onAnswer: kD
+            quiet: EU = !1,
+            onAnswer: XU
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const TD = jD.current;
-          if (null === TD) return !1;
-          const nD = yD();
-          GD(aD(TD)), bD.current > 0 && (WD.current = !0), bD.current++;
-          const sD = await mD.b.setSocialSettings(DD, ED);
-          bD.current--;
-          const ID = !("error" in sD);
-          if (!wD.current) return ID;
-          if (null === kD || void 0 === kD || kD(sD), cD);
-          else if ("error" in sD) vD.h.showMessage({
-            translationKey: sD.error
+          const dU = bU.current;
+          if (null === dU) return !1;
+          const sU = nU();
+          PU(aU(dU)), TU.current > 0 && (fU.current = !0), TU.current++;
+          const hU = await cU.d.setSocialSettings(UU, pU);
+          TU.current--;
+          const DU = !("error" in hU);
+          if (!WU.current) return DU;
+          if (null === XU || void 0 === XU || XU(hU), EU);
+          else if ("error" in hU) HU.k.showMessage({
+            translationKey: hU.error
           });
           else
-            for (const DD of sD.notFound) vD.h.showMessage({
+            for (const UU of hU.notFound) HU.k.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: DD
+                playerName: UU
               }
             });
-          if (bD.current > 0) return ID;
-          const uD = WD.current;
-          return WD.current = !1, !uD && "settings" in sD ? (MD(sD.settings, nD), GD(sD.settings)) : (uD || GD(TD), AD()), ID
+          if (TU.current > 0) return DU;
+          const vU = fU.current;
+          return fU.current = !1, !vU && "settings" in hU ? (qU(hU.settings, sU), PU(hU.settings)) : (vU || PU(dU), lU()), DU
         }
       }
     }
   },
-  43183: (DD, ED, aD) => {
-    function cD(DD, ED) {
-      const aD = ED.toLowerCase();
-      for (const cD of DD)
-        if (cD.toLowerCase() === aD) return !0;
+  43435: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      const aU = pU.toLowerCase();
+      for (const EU of UU)
+        if (EU.toLowerCase() === aU) return !0;
       return !1
     }
 
-    function mD(DD, ED, aD) {
-      const mD = [],
-        kD = [],
-        TD = [];
-      for (const vD of DD) !vD.isError && vD.name && ("inGame" === vD.location.status && vD.location.inLobbyName === ED || cD(aD, vD.name) ? kD.push({
-        friend: vD,
+    function cU(UU, pU, aU) {
+      const cU = [],
+        XU = [],
+        dU = [];
+      for (const HU of UU) !HU.isError && HU.name && ("inGame" === HU.location.status && HU.location.inLobbyName === pU || EU(aU, HU.name) ? XU.push({
+        friend: HU,
         place: "here"
-      }) : "offline" === vD.location.status ? TD.push({
-        friend: vD,
+      }) : "offline" === HU.location.status ? dU.push({
+        friend: HU,
         place: "offline"
-      }) : mD.push({
-        friend: vD,
+      }) : cU.push({
+        friend: HU,
         place: "online"
       }));
-      return [...mD, ...kD, ...TD]
+      return [...cU, ...XU, ...dU]
     }
 
-    function kD(DD, ED, aD) {
-      const mD = [],
-        kD = DD.flatMap((DD => "here" === DD.place ? [DD.friend.name] : []));
-      for (const TD of [...kD, ...ED]) cD(mD, TD) || cD(aD, TD) || mD.push(TD);
-      return mD
+    function XU(UU, pU, aU) {
+      const cU = [],
+        XU = UU.flatMap((UU => "here" === UU.place ? [UU.friend.name] : []));
+      for (const dU of [...XU, ...pU]) EU(cU, dU) || EU(aU, dU) || cU.push(dU);
+      return cU
     }
 
-    function TD(DD, ED) {
-      return null === DD || void 0 === DD || !DD.canManage || cD(DD.whitelist, ED) ? "none" : "whitelist" === DD.visibility ? "required" : "quiet"
+    function dU(UU, pU) {
+      return null === UU || void 0 === UU || !UU.canManage || EU(UU.whitelist, pU) ? "none" : "whitelist" === UU.visibility ? "required" : "quiet"
     }
 
-    function vD(DD) {
-      if (null === DD) return !0;
+    function HU(UU) {
+      if (null === UU) return !0;
       const {
-        visibility: ED
-      } = DD;
-      return "public" === ED || "unlisted" === ED || "whitelist" === ED && DD.canManage
+        visibility: pU
+      } = UU;
+      return "public" === pU || "unlisted" === pU || "whitelist" === pU && UU.canManage
     }
 
-    function nD(DD, ED, aD) {
-      if (aD) {
-        const aD = ED.filter((ED => !cD(DD.whitelist, ED)));
+    function sU(UU, pU, aU) {
+      if (aU) {
+        const aU = pU.filter((pU => !EU(UU.whitelist, pU)));
         return {
-          ...DD,
-          whitelist: [...DD.whitelist, ...aD]
+          ...UU,
+          whitelist: [...UU.whitelist, ...aU]
         }
       }
       return {
-        ...DD,
-        whitelist: DD.whitelist.filter((DD => !cD(ED, DD)))
+        ...UU,
+        whitelist: UU.whitelist.filter((UU => !EU(pU, UU)))
       }
     }
 
-    function sD(DD, ED) {
-      const aD = [];
-      for (let cD = 0; cD < DD.length; cD += ED) aD.push(DD.slice(cD, cD + ED));
-      return aD
+    function hU(UU, pU) {
+      const aU = [];
+      for (let EU = 0; EU < UU.length; EU += pU) aU.push(UU.slice(EU, EU + pU));
+      return aU
     }
-    aD.d(ED, {
-      d: () => vD,
-      f: () => kD,
-      i: () => mD,
-      m: () => cD,
-      n: () => sD,
-      p: () => TD,
-      s: () => nD
+    aU.d(pU, {
+      d: () => HU,
+      f: () => XU,
+      j: () => cU,
+      l: () => EU,
+      o: () => hU,
+      p: () => dU,
+      t: () => sU
     })
   },
-  43475: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => kD
+  43700: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU
     });
-    var cD = aD(70),
-      mD = aD(4967);
+    var EU = aU(76),
+      cU = aU(5093);
 
-    function kD() {
-      const DD = (0, mD.l)("lobbyLeaderboardInfo");
-      return (0, cD.useMemo)((() => function(DD) {
-        if (null === DD) return null;
-        const ED = Object.entries(DD),
-          aD = ED.filter((DD => {
-            let [, ED] = DD;
-            return void 0 !== ED
-          }));
-        if (aD.length === ED.length) return DD;
-        const cD = Object.fromEntries(aD),
-          mD = Object.keys(DD).filter((DD => !Object.hasOwn(cD, DD)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${mD.join(", ")}`), cD
-      }(DD)), [DD])
+    function XU() {
+      const UU = (0, cU.h)("lobbyLeaderboardInfo");
+      return (0, EU.useMemo)((() => dU(UU)), [UU])
+    }
+
+    function dU(UU) {
+      if (null === UU) return null;
+      const pU = Object.entries(UU),
+        aU = pU.filter((UU => {
+          let [, pU] = UU;
+          return void 0 !== pU
+        }));
+      if (aU.length === pU.length) return UU;
+      const EU = Object.fromEntries(aU),
+        cU = Object.keys(UU).filter((UU => !Object.hasOwn(EU, UU)));
+      return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${cU.join(", ")}`), EU
     }
   },
-  8726: (DD, ED, aD) => {
-    aD.d(ED, {
-      A: () => FD,
-      D: () => kD,
-      E: () => vD,
-      H: () => sD,
-      c: () => TD,
-      g: () => mD,
-      j: () => uD,
-      m: () => yD,
-      p: () => jD,
-      q: () => nD,
-      s: () => cD,
-      v: () => SD,
-      z: () => CD
+  8806: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => KU,
+      D: () => XU,
+      F: () => HU,
+      G: () => hU,
+      e: () => dU,
+      h: () => cU,
+      i: () => vU,
+      m: () => AU,
+      p: () => VU,
+      t: () => sU,
+      w: () => EU,
+      x: () => nU,
+      z: () => MU
     });
-    const cD = ["public", "unlisted", "private"],
-      mD = {
+    const EU = ["public", "unlisted", "private"],
+      cU = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      kD = 20,
-      TD = {
+      XU = 20,
+      dU = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      vD = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      nD = ["default", "customSchematic"],
-      sD = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      ID = ["survival", "peaceful", "creative"],
-      uD = ["default", "flat", "twoDimensions", "skyGrid"],
-      yD = ["dayNight", "fallDamage", "survivalGuns"],
-      SD = {
+      HU = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      sU = ["default", "customSchematic"],
+      hU = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      DU = ["survival", "peaceful", "creative"],
+      vU = ["default", "flat", "twoDimensions", "skyGrid"],
+      AU = ["dayNight", "fallDamage", "survivalGuns"],
+      nU = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -2445,15 +2466,15 @@ export const modules = {
         }
       };
 
-    function CD(DD) {
-      return ID.includes(DD)
+    function MU(UU) {
+      return DU.includes(UU)
     }
 
-    function FD(DD) {
-      return uD.includes(DD)
+    function KU(UU) {
+      return vU.includes(UU)
     }
-    const jD = ["global", "perLobby", "none"]
+    const VU = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,72 +1,73 @@
 export const id = 80;
 export const ids = [80];
 export const modules = {
-  39987: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      announceStoredTexturePack: () => Xm.e,
-      takeOneShotTexturePack: () => am.j
+  40580: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      announceStoredTexturePack: () => cU.e,
+      takeOneShotTexturePack: () => EU.j
     });
-    var am = Qm(39993),
-      Xm = Qm(39995)
+    var EU = aU(40587),
+      cU = aU(40591)
   },
-  39995: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      g: () => Om
+  40591: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => cU,
+      i: () => XU
     });
-    var am = Qm(6928);
+    var EU = aU(7070);
 
-    function Xm() {
+    function cU() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const mm = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const UU = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const xm = new BroadcastChannel(am.i);
-        xm.postMessage({
-          stored: mm
-        }), xm.close()
+        const pU = new BroadcastChannel(EU.p);
+        pU.postMessage({
+          stored: UU
+        }), pU.close()
       } catch {
         return null
       }
-      return mm
+      return UU
     }
 
-    function Om(mm) {
-      const xm = "object" === typeof mm && null !== mm ? mm.stored : null;
-      return "string" === typeof xm ? xm : null
+    function XU(UU) {
+      const pU = "object" === typeof UU && null !== UU ? UU.stored : null;
+      return "string" === typeof pU ? pU : null
     }
   },
-  39993: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      g: () => Xm,
-      j: () => Om
+  40587: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU,
+      g: () => cU,
+      j: () => dU
     });
-    var am = Qm(6928);
-    async function Xm(mm, xm, Qm) {
-      let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const Om = nm(await mm.getItem(am.d, xm));
-      if (null === Om || Xm()) return null;
-      const gm = await mm.getItem(am.f, xm);
-      return Xm() ? null : (await async function(mm) {
-        await Promise.all([mm.removeItem(am.d), mm.removeItem(am.f)])
-      }(mm).catch(Qm), {
-        pack: Om,
-        source: "string" === typeof gm ? gm : null
+    var EU = aU(7070);
+    async function cU(UU, pU, aU) {
+      let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const dU = HU(await UU.getItem(EU.h, pU));
+      if (null === dU || cU()) return null;
+      const sU = await UU.getItem(EU.l, pU);
+      return cU() ? null : (await XU(UU).catch(aU), {
+        pack: dU,
+        source: "string" === typeof sU ? sU : null
       })
     }
-
-    function Om(mm) {
-      return (0, am.q)() ? Promise.resolve(null) : Xm(mm, !1, (mm => {
-        console.error("Error removing temporary texture pack: ", mm)
-      }), am.q)
+    async function XU(UU) {
+      await Promise.all([UU.removeItem(EU.h), UU.removeItem(EU.l)])
     }
 
-    function nm(mm) {
-      if ("object" !== typeof mm || null === mm) return null;
-      const xm = mm.metaData;
-      return "object" !== typeof xm || null === xm || "string" !== typeof xm.id ? null : mm
+    function dU(UU) {
+      return (0, EU.y)() ? Promise.resolve(null) : cU(UU, !1, (UU => {
+        console.error("Error removing temporary texture pack: ", UU)
+      }), EU.y)
+    }
+
+    function HU(UU) {
+      if ("object" !== typeof UU || null === UU) return null;
+      const pU = UU.metaData;
+      return "object" !== typeof pU || null === pU || "string" !== typeof pU.id ? null : UU
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

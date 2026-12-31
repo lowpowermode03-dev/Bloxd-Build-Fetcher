@@ -1,12 +1,12 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **preprod.bloxd.io** · build `f61kqq.249dffbe` · analyzed 2026-12-31T01:33:24+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_models_bg.cee4d6e73210392de78a.wasm
-> 482,059 bytes (470.8 KB) · sha256 `1ec358e5f84606ca…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `emduab.0f45d2ca` · analyzed 2027-01-01T01:02:32+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_models_bg.4faa283901e8ae1aaa90.wasm
+> 482,059 bytes (470.8 KB) · sha256 `0e8840d7e3aa6282…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `2b16d4ea8b5012f3.894` → `f124ee5935baa7af.894` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `f124ee5935baa7af.894` → `43a48fbf05a5ab4f.894` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -21,7 +21,7 @@
 | Data segments / bytes | 197 / 78,739 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `f124ee5935baa7af.894` |
+| name-section module id | `43a48fbf05a5ab4f.894` |
 | Sections | 12 |
 
 ## Sections
@@ -51,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `bIw6.Bnat` | func | `(i32) -> ()` |
-| 1 | `bIw6.HexZ` | func | `(i32) -> ()` |
-| 2 | `bIw6.Gaku` | func | `(i32 i32) -> ()` |
-| 3 | `bIw6.PqUx` | func | `(i32 i32) -> (i32)` |
-| 4 | `bIw6.Hbgh` | func | `(i32 i32) -> ()` |
+| 0 | `CE8Z.qbcU` | func | `(i32) -> ()` |
+| 1 | `CE8Z.evEG` | func | `(i32) -> ()` |
+| 2 | `CE8Z.cGhU` | func | `(i32 i32) -> ()` |
+| 3 | `CE8Z.xbLO` | func | `(i32 i32) -> (i32)` |
+| 4 | `CE8Z.s8IH` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -63,28 +63,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `Eb4D` | func | 153 | `() -> (i32)` |
-| `vWpX` | func | 259 | `() -> (i32 i32)` |
-| `kiXL` | func | 274 | `(i32 i32 i32) -> ()` |
-| `J7xe` | global | 2 | `` |
-| `yWKT` | func | 294 | `() -> (i32)` |
-| `HhQs` | func | 291 | `(i32) -> (i32)` |
-| `dsOA` | func | 246 | `() -> ()` |
+| `JMoQ` | func | 249 | `(i32 i32 i32 i32) -> (i32)` |
+| `vrR2` | func | 247 | `(i32 i32) -> (i32)` |
+| `BTvX` | global | 1 | `` |
+| `x1RM` | global | 2 | `` |
+| `Nbme` | func | 291 | `(i32) -> (i32)` |
+| `AvQ7` | func | 93 | `() -> (i32)` |
+| `kR3F` | func | 246 | `() -> ()` |
+| `cSHg` | func | 274 | `(i32 i32 i32) -> ()` |
+| `hbkD` | func | 268 | `() -> (i32)` |
+| `zpCj` | func | 253 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `mE8M` | func | 246 | `() -> ()` |
+| `lngN` | func | 294 | `() -> (i32)` |
+| `gMB7` | func | 292 | `(i32) -> ()` |
 | `memory` | memory | 0 | `` |
-| `jrYt` | func | 246 | `() -> ()` |
-| `NpDQ` | func | 292 | `(i32) -> ()` |
-| `hv5I` | func | 257 | `(i32 i32 i32) -> (i32 i32)` |
-| `gKKP` | func | 214 | `(i32) -> (i32)` |
-| `tOrf` | func | 249 | `(i32 i32 i32 i32) -> (i32)` |
-| `x98v` | global | 1 | `` |
-| `gteb` | func | 247 | `(i32 i32) -> (i32)` |
-| `obdR` | func | 138 | `(i32 i32) -> ()` |
-| `mcdh` | func | 221 | `(i32) -> ()` |
-| `bYM7` | func | 268 | `() -> (i32)` |
-| `uwDc` | func | 253 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `SrDZ` | func | 74 | `() -> (i32)` |
-| `xfly` | func | 49 | `() -> (i32)` |
-| `k7XZ` | func | 93 | `() -> (i32)` |
+| `j9RF` | func | 138 | `(i32 i32) -> ()` |
+| `Ou8G` | func | 257 | `(i32 i32 i32) -> (i32 i32)` |
+| `GRQK` | func | 221 | `(i32) -> ()` |
+| `lza5` | func | 259 | `() -> (i32 i32)` |
+| `iFGL` | func | 153 | `() -> (i32)` |
+| `zYb5` | func | 74 | `() -> (i32)` |
+| `lgxL` | func | 214 | `(i32) -> (i32)` |
+| `x4T6` | func | 49 | `() -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

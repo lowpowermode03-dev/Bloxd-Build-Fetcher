@@ -1,18 +1,18 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  10647: (DD, ED, aD) => {
-    if (aD.d(ED, {
-        d: () => nD,
-        f: () => mD,
-        j: () => TD,
-        n: () => kD,
-        p: () => wD,
-        s: () => VD
-      }), 56 == aD.j) var cD = aD(10649);
-    const mD = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      kD = ["Blade", "Guard", "Handle"],
-      TD = {
+  10773: (UU, pU, aU) => {
+    if (aU.d(pU, {
+        d: () => sU,
+        g: () => cU,
+        k: () => dU,
+        n: () => XU,
+        o: () => lU,
+        s: () => bU
+      }), 56 == aU.j) var EU = aU(10776);
+    const cU = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      XU = ["Blade", "Guard", "Handle"],
+      dU = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      vD = 4,
-      nD = "Coal",
-      sD = {
+      HU = 4,
+      sU = "Coal",
+      hU = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      ID = 1.15,
-      uD = 1.35,
-      yD = .06,
-      SD = {
+      DU = 1.15,
+      vU = 1.35,
+      AU = .06,
+      nU = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: DD => `${PD(.06*DD)} less damage taken`
+          describe: UU => `${IU(.06*UU)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: DD => `Mobs you slay drop ${Math.round(4*DD)}+ extra coins`
+          describe: UU => `Mobs you slay drop ${Math.round(4*UU)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: DD => `${PD(.12*DD)} chance to strike for +60% damage`
+          describe: UU => `${IU(.12*UU)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: DD => `+${PD(.2*DD)} damage to bosses`
+          describe: UU => `+${IU(.2*UU)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: DD => `${PD(.15*DD)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: UU => `${IU(.15*UU)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: DD => `Heal ${PD(.06*DD)} of the damage you deal`
+          describe: UU => `Heal ${IU(.06*UU)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: DD => `${PD(.1*DD)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: UU => `${IU(.1*UU)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      CD = {
+      MU = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,123 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      FD = 56 == aD.j ? cD.b : null,
-      jD = "skyblock:forged:";
+      KU = 56 == aU.j ? EU.d : null,
+      VU = "skyblock:forged:";
 
-    function VD(DD, ED) {
-      return `${DD} ${ED}`
+    function bU(UU, pU) {
+      return `${UU} ${pU}`
     }
-    mD.flatMap((DD => kD.map((ED => VD(DD, ED)))));
+    cU.flatMap((UU => XU.map((pU => bU(UU, pU)))));
 
-    function eD(DD) {
+    function CU(UU) {
       let {
-        blade: ED,
-        guard: aD,
-        handle: cD
-      } = DD;
-      return `${jD}${ED.toLowerCase()}-${aD.toLowerCase()}-${cD.toLowerCase()}`
+        blade: pU,
+        guard: aU,
+        handle: EU
+      } = UU;
+      return `${VU}${pU.toLowerCase()}-${aU.toLowerCase()}-${EU.toLowerCase()}`
     }
 
-    function bD(DD) {
-      if (! function(DD) {
-          return "string" === typeof DD && DD.startsWith(jD)
-        }(DD)) return null;
-      const ED = DD.slice(jD.length).split("-").map((DD => mD.find((ED => ED.toLowerCase() === DD))));
-      return 3 !== ED.length || ED.includes(void 0) ? null : {
-        blade: ED[0],
-        guard: ED[1],
-        handle: ED[2]
+    function rU(UU) {
+      return "string" === typeof UU && UU.startsWith(VU)
+    }
+
+    function TU(UU) {
+      if (!rU(UU)) return null;
+      const pU = UU.slice(VU.length).split("-").map((UU => cU.find((pU => pU.toLowerCase() === UU))));
+      return 3 !== pU.length || pU.includes(void 0) ? null : {
+        blade: pU[0],
+        guard: pU[1],
+        handle: pU[2]
       }
     }
-    const WD = new Map;
 
-    function wD(DD) {
-      var ED;
-      let aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FD;
-      const cD = "string" === typeof DD ? bD(DD) : DD;
-      if (null === cD) return null;
-      const mD = eD(cD),
-        nD = aD === FD ? WD.get(mD) : void 0;
-      if (void 0 !== nD) return nD;
-      const jD = function(DD, ED) {
-        var aD, cD, mD, nD, FD, jD, VD, bD, WD;
-        const {
-          blade: wD,
-          guard: GD,
-          handle: tD
-        } = DD, KD = TD, HD = wD === GD && GD === tD, QD = AD((1 + KD[wD].bladeDamage) * (HD ? 1 + yD : 1)), rD = null !== (aD = ED.damageMultiplier) && void 0 !== aD ? aD : QD, qD = null !== (cD = ED.cooldownMultiplier) && void 0 !== cD ? cD : KD[tD].handleCooldown, BD = null !== (mD = ED.knockbackMultiplier) && void 0 !== mD ? mD : AD(1 + KD[tD].handleKnockback), JD = null !== (nD = ED.reachBonus) && void 0 !== nD ? nD : KD[tD].handleReach, RD = null !== (FD = ED.damageReduction) && void 0 !== FD ? FD : KD[GD].guardReduction, XD = null !== (jD = ED.traits) && void 0 !== jD ? jD : function(DD) {
-          const ED = {},
-            aD = {};
-          for (const vD of kD) {
-            var cD, mD;
-            const kD = TD[MD(DD, vD)].trait;
-            null !== kD && (ED[kD] = (null !== (cD = ED[kD]) && void 0 !== cD ? cD : 0) + sD[vD], aD[kD] = (null !== (mD = aD[kD]) && void 0 !== mD ? mD : 0) + 1)
-          }
-          for (const kD of Object.keys(ED)) {
-            const DD = 3 === aD[kD] ? uD : 2 === aD[kD] ? ID : 1;
-            ED[kD] = AD(ED[kD] * DD)
-          }
-          return ED
-        }(DD), oD = null !== (VD = ED.ability) && void 0 !== VD ? VD : null, LD = void 0 !== ED.name, xD = null !== (bD = ED.name) && void 0 !== bD ? bD : HD ? `Pure ${wD} Sword` : `${KD[GD].epithet} ${wD} Sword`, iD = null !== (WD = ED.lore) && void 0 !== WD ? WD : `Forged by the Forge Mother from a ${wD.toLowerCase()} blade, ${GD.toLowerCase()} guard and ${tD.toLowerCase()} handle.`, zD = function(DD) {
-          let {
-            blade: ED,
-            guard: aD,
-            handle: cD
-          } = DD;
-          const mD = TD;
-          return vD * (mD[ED].value + mD[aD].value + mD[cD].value)
-        }(DD), fD = KD[wD].value + KD[GD].value + KD[tD].value, lD = LD ? "Tier 5" : fD <= 4 ? "Tier 1" : fD <= 8 ? "Tier 2" : fD <= 14 ? "Tier 3" : fD <= 22 ? "Tier 4" : "Tier 5", hD = [];
-        1 !== rD && hD.push(`${ND(rD-1)} damage`);
-        1 !== qD && hD.push(`${PD(1/qD-1)} faster strikes`);
-        1 !== BD && hD.push(`${ND(BD-1)} knockback`);
-        JD > 0 && hD.push(`+${JD} reach`);
-        RD > 0 && hD.push(`${PD(RD)} less damage taken while held`);
-        const YD = [];
-        for (const kD of Object.keys(XD)) YD.push(`${SD[kD].name}: ${SD[kD].describe(XD[kD])}`);
-        null !== oD && YD.push(`${CD[oD].name}: ${CD[oD].description}`);
-        return hD.push(...YD), {
-          id: eD(DD),
-          parts: DD,
-          baseSword: KD[wD].baseSword,
-          displayName: xD,
-          lore: iD,
-          properties: hD,
-          effects: YD,
-          named: LD,
-          damageMultiplier: rD,
-          cooldownMultiplier: qD,
-          knockbackMultiplier: BD,
-          reachBonus: JD,
-          damageReduction: RD,
-          traits: XD,
-          ability: oD,
-          coalCost: zD,
-          enchantmentTier: lD,
-          powerMultiplier: AD(rD / qD)
-        }
-      }(cD, null !== (ED = aD[mD]) && void 0 !== ED ? ED : {});
-      return aD === FD && WD.set(mD, jD), jD
+    function fU(UU) {
+      let {
+        blade: pU,
+        guard: aU,
+        handle: EU
+      } = UU;
+      const cU = dU;
+      return HU * (cU[pU].value + cU[aU].value + cU[EU].value)
     }
 
-    function MD(DD, ED) {
-      return "Blade" === ED ? DD.blade : "Guard" === ED ? DD.guard : DD.handle
+    function WU(UU) {
+      const pU = {},
+        aU = {};
+      for (const HU of XU) {
+        var EU, cU;
+        const XU = dU[FU(UU, HU)].trait;
+        null !== XU && (pU[XU] = (null !== (EU = pU[XU]) && void 0 !== EU ? EU : 0) + hU[HU], aU[XU] = (null !== (cU = aU[XU]) && void 0 !== cU ? cU : 0) + 1)
+      }
+      for (const XU of Object.keys(pU)) {
+        const UU = 3 === aU[XU] ? vU : 2 === aU[XU] ? DU : 1;
+        pU[XU] = PU(pU[XU] * UU)
+      }
+      return pU
+    }
+    const qU = new Map;
+
+    function lU(UU) {
+      var pU;
+      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KU;
+      const EU = "string" === typeof UU ? TU(UU) : UU;
+      if (null === EU) return null;
+      const cU = CU(EU),
+        XU = aU === KU ? qU.get(cU) : void 0;
+      if (void 0 !== XU) return XU;
+      const dU = RU(EU, null !== (pU = aU[cU]) && void 0 !== pU ? pU : {});
+      return aU === KU && qU.set(cU, dU), dU
     }
 
-    function AD(DD) {
-      return Math.round(100 * DD) / 100
+    function RU(UU, pU) {
+      var aU, EU, cU, XU, HU, sU, hU, DU, vU;
+      const {
+        blade: KU,
+        guard: VU,
+        handle: bU
+      } = UU, rU = dU, TU = KU === VU && VU === bU, qU = PU((1 + rU[KU].bladeDamage) * (TU ? 1 + AU : 1)), lU = null !== (aU = pU.damageMultiplier) && void 0 !== aU ? aU : qU, RU = null !== (EU = pU.cooldownMultiplier) && void 0 !== EU ? EU : rU[bU].handleCooldown, FU = null !== (cU = pU.knockbackMultiplier) && void 0 !== cU ? cU : PU(1 + rU[bU].handleKnockback), xU = null !== (XU = pU.reachBonus) && void 0 !== XU ? XU : rU[bU].handleReach, zU = null !== (HU = pU.damageReduction) && void 0 !== HU ? HU : rU[VU].guardReduction, BU = null !== (sU = pU.traits) && void 0 !== sU ? sU : WU(UU), uU = null !== (hU = pU.ability) && void 0 !== hU ? hU : null, YU = void 0 !== pU.name, NU = null !== (DU = pU.name) && void 0 !== DU ? DU : TU ? `Pure ${KU} Sword` : `${rU[VU].epithet} ${KU} Sword`, LU = null !== (vU = pU.lore) && void 0 !== vU ? vU : `Forged by the Forge Mother from a ${KU.toLowerCase()} blade, ${VU.toLowerCase()} guard and ${bU.toLowerCase()} handle.`, GU = fU(UU), SU = rU[KU].value + rU[VU].value + rU[bU].value, iU = YU ? "Tier 5" : SU <= 4 ? "Tier 1" : SU <= 8 ? "Tier 2" : SU <= 14 ? "Tier 3" : SU <= 22 ? "Tier 4" : "Tier 5", jU = [];
+      1 !== lU && jU.push(`${ZU(lU-1)} damage`), 1 !== RU && jU.push(`${IU(1/RU-1)} faster strikes`), 1 !== FU && jU.push(`${ZU(FU-1)} knockback`), xU > 0 && jU.push(`+${xU} reach`), zU > 0 && jU.push(`${IU(zU)} less damage taken while held`);
+      const eU = [];
+      for (const dU of Object.keys(BU)) eU.push(`${nU[dU].name}: ${nU[dU].describe(BU[dU])}`);
+      return null !== uU && eU.push(`${MU[uU].name}: ${MU[uU].description}`), jU.push(...eU), {
+        id: CU(UU),
+        parts: UU,
+        baseSword: rU[KU].baseSword,
+        displayName: NU,
+        lore: LU,
+        properties: jU,
+        effects: eU,
+        named: YU,
+        damageMultiplier: lU,
+        cooldownMultiplier: RU,
+        knockbackMultiplier: FU,
+        reachBonus: xU,
+        damageReduction: zU,
+        traits: BU,
+        ability: uU,
+        coalCost: GU,
+        enchantmentTier: iU,
+        powerMultiplier: PU(lU / RU)
+      }
     }
 
-    function PD(DD) {
-      return `${Math.round(100*DD)}%`
+    function FU(UU, pU) {
+      return "Blade" === pU ? UU.blade : "Guard" === pU ? UU.guard : UU.handle
     }
 
-    function ND(DD) {
-      return `${DD>=0?"+":""}${PD(DD)}`
+    function PU(UU) {
+      return Math.round(100 * UU) / 100
+    }
+
+    function IU(UU) {
+      return `${Math.round(100*UU)}%`
+    }
+
+    function ZU(UU) {
+      return `${UU>=0?"+":""}${IU(UU)}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

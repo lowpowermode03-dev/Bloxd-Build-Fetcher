@@ -1,358 +1,360 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  8298: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      HOTBAR_SELECTOR: () => PD,
-      POINTER_MARGIN_PX: () => MD,
-      RECHECK_MS: () => wD,
-      iframeHost: () => GD,
-      isNear: () => qD,
-      leaveCoverLine: () => HD,
-      overlaps: () => rD,
-      resetLeaveCoverDebugForTest: () => RD,
-      startLeaveCoverDebug: () => oD,
-      startLeaveCoverProbe: () => XD,
-      whereIs: () => KD
+  8445: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      HOTBAR_SELECTOR: () => lU,
+      POINTER_MARGIN_PX: () => WU,
+      RECHECK_MS: () => fU,
+      iframeHost: () => FU,
+      isNear: () => uU,
+      leaveCoverLine: () => xU,
+      overlaps: () => BU,
+      resetLeaveCoverDebugForTest: () => LU,
+      startLeaveCoverDebug: () => SU,
+      startLeaveCoverProbe: () => GU,
+      whereIs: () => IU
     });
-    var cD = aD(8304),
-      mD = aD(2381),
-      kD = aD(8312),
-      TD = aD(2441);
-    const vD = 80;
+    var EU = aU(8450),
+      cU = aU(2387),
+      XU = aU(8453),
+      dU = aU(2439);
+    const HU = 80;
 
-    function nD(DD) {
-      const ED = DD.trim().replace(/[\s=]+/g, ".").slice(0, vD);
-      return "" === ED ? "-" : ED
+    function sU(UU) {
+      const pU = UU.trim().replace(/[\s=]+/g, ".").slice(0, HU);
+      return "" === pU ? "-" : pU
     }
 
-    function sD(DD) {
-      const ED = Number.parseFloat(DD.opacity);
-      return Number.isNaN(ED) ? 1 : ED
+    function hU(UU) {
+      const pU = Number.parseFloat(UU.opacity);
+      return Number.isNaN(pU) ? 1 : pU
     }
 
-    function ID(DD, ED) {
-      return String(Number(DD.toFixed(ED)))
+    function DU(UU, pU) {
+      return String(Number(UU.toFixed(pU)))
     }
-    const uD = {
+    const vU = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function yD(DD, ED) {
-      const aD = ED.getComputedStyle(DD);
-      let cD = sD(aD);
-      for (let mD = DD.parentElement; null !== mD; mD = mD.parentElement) cD *= sD(ED.getComputedStyle(mD));
+    function AU(UU, pU) {
+      const aU = pU.getComputedStyle(UU);
+      let EU = hU(aU);
+      for (let cU = UU.parentElement; null !== cU; cU = cU.parentElement) EU *= hU(pU.getComputedStyle(cU));
       return {
-        opacity: `${nD(aD.opacity)}/${ID(cD,2)}`,
-        visibility: nD(aD.visibility),
-        display: nD(aD.display)
+        opacity: `${sU(aU.opacity)}/${DU(EU,2)}`,
+        visibility: sU(aU.visibility),
+        display: sU(aU.display)
       }
     }
 
-    function SD(DD) {
-      const ED = DD.getBoundingClientRect();
-      return `${Math.round(ED.width)}x${Math.round(ED.height)}`
+    function nU(UU) {
+      const pU = UU.getBoundingClientRect();
+      return `${Math.round(pU.width)}x${Math.round(pU.height)}`
     }
 
-    function CD() {
-      if ((0, TD.f)()) return "showing";
-      const DD = (0, TD.e)();
-      return null === DD ? "-" : jD(DD.endedAt)
+    function MU() {
+      if ((0, dU.e)()) return "showing";
+      const UU = (0, dU.d)();
+      return null === UU ? "-" : VU(UU.endedAt)
     }
 
-    function FD() {
-      const DD = (0, TD.p)();
-      return null === DD ? "-" : ID(DD / 1e3, 1)
+    function KU() {
+      const UU = (0, dU.t)();
+      return null === UU ? "-" : DU(UU / 1e3, 1)
     }
 
-    function jD(DD) {
-      return ID(Math.max(0, performance.now() - DD) / 1e3, 1)
+    function VU(UU) {
+      return DU(Math.max(0, performance.now() - UU) / 1e3, 1)
     }
 
-    function VD() {
+    function bU() {
       const {
-        waiting: DD,
-        newest: ED
-      } = (0, kD.e)();
-      if (DD) return "waiting";
-      if (null === ED || null === ED.opened) return "-";
-      const aD = `${ED.opened.why}.${jD(ED.opened.at)}`;
-      return null === ED.shown ? aD : `${aD}>${ED.shown.why}.${jD(ED.shown.at)}`
+        waiting: UU,
+        newest: pU
+      } = (0, XU.f)();
+      if (UU) return "waiting";
+      if (null === pU || null === pU.opened) return "-";
+      const aU = `${pU.opened.why}.${VU(pU.opened.at)}`;
+      return null === pU.shown ? aU : `${aU}>${pU.shown.why}.${VU(pU.shown.at)}`
     }
-    const eD = 3;
+    const CU = 3;
 
-    function bD() {
-      const DD = (0, kD.m)();
-      if (null === DD) return "-";
-      if (0 === DD.length) return "none";
-      const ED = DD.slice(0, eD).map((DD => `${DD.width}x${DD.height}.${DD.state}.${ID(DD.playedS,1)}`)),
-        aD = DD.length - ED.length;
-      return ED.join("+") + (aD > 0 ? `+${aD}more` : "")
+    function rU() {
+      const UU = (0, XU.k)();
+      if (null === UU) return "-";
+      if (0 === UU.length) return "none";
+      const pU = UU.slice(0, CU).map((UU => `${UU.width}x${UU.height}.${UU.state}.${DU(UU.playedS,1)}`)),
+        aU = UU.length - pU.length;
+      return pU.join("+") + (aU > 0 ? `+${aU}more` : "")
     }
 
-    function WD(DD) {
-      const ED = DD.getElementById(kD.i),
-        aD = DD.defaultView;
-      if (null === ED || null === aD) return "-";
-      const cD = yD(ED, aD),
-        mD = nD(aD.getComputedStyle(ED).pointerEvents || "auto"),
-        TD = ED.hasAttribute(kD.p) ? ".waiting" : "";
-      return `${SD(ED)}.${cD.display}.${cD.visibility}.${cD.opacity}.${mD}${TD}`
+    function TU(UU) {
+      const pU = UU.getElementById(XU.j),
+        aU = UU.defaultView;
+      if (null === pU || null === aU) return "-";
+      const EU = AU(pU, aU),
+        cU = sU(aU.getComputedStyle(pU).pointerEvents || "auto"),
+        dU = pU.hasAttribute(XU.o) ? ".waiting" : "";
+      return `${nU(pU)}.${EU.display}.${EU.visibility}.${EU.opacity}.${cU}${dU}`
     }
-    const wD = 2e3,
-      MD = 32,
-      AD = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      PD = ".HotBarContainer",
-      ND = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const fU = 2e3,
+      WU = 32,
+      qU = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      lU = ".HotBarContainer",
+      RU = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function GD(DD, ED) {
-      const aD = DD.getAttribute("src");
-      if (null === aD || "" === aD.trim()) return "none";
+    function FU(UU, pU) {
+      const aU = UU.getAttribute("src");
+      if (null === aU || "" === aU.trim()) return "none";
       try {
-        const DD = new URL(aD, ED);
-        return "http:" === DD.protocol || "https:" === DD.protocol ? DD.hostname : DD.protocol.replace(":", "")
+        const UU = new URL(aU, pU);
+        return "http:" === UU.protocol || "https:" === UU.protocol ? UU.hostname : UU.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function tD(DD) {
-      const ED = DD.closest(`#${kD.i}`);
-      return null === ED ? "no" : ED === DD ? "self" : "inside"
+    function PU(UU) {
+      const pU = UU.closest(`#${XU.j}`);
+      return null === pU ? "no" : pU === UU ? "self" : "inside"
     }
 
-    function KD(DD, ED) {
-      return null !== DD.closest(AD) ? "banner" : null !== ED && ED.contains(DD) ? "app" : "body"
+    function IU(UU, pU) {
+      return null !== UU.closest(qU) ? "banner" : null !== pU && pU.contains(UU) ? "app" : "body"
     }
 
-    function HD(DD, ED, aD, cD, mD) {
-      var kD, TD, vD;
-      if (null === DD || function(DD, ED, aD) {
-          return DD === ED || ED.contains(DD) || "hotbar" === aD && null !== DD.closest(ND)
-        }(DD, ED, mD)) return null;
-      const sD = DD.ownerDocument.defaultView,
-        ID = null === sD || void 0 === sD ? void 0 : sD.getComputedStyle(DD),
-        jD = null === sD ? uD : yD(DD, sD),
-        eD = "IFRAME" === DD.tagName ? DD : DD.contains(ED) ? null : DD.querySelector("iframe"),
-        wD = null === eD || null === sD ? uD : yD(eD, sD);
-      var MD;
-      return `${mD} covered ${[["trigger",cD],["where",KD(DD,aD)],["tag",DD.tagName.toLowerCase()],["id",nD(DD.id)],["class",nD(null!==(kD=DD.getAttribute("class"))&&void 0!==kD?kD:"")],["z",nD(null!==(TD=null===ID||void 0===ID?void 0:ID.zIndex)&&void 0!==TD?TD:"")],["position",nD(null!==(vD=null===ID||void 0===ID?void 0:ID.position)&&void 0!==vD?vD:"")],["size",SD(DD)],["iframe",null===eD?"-":nD(GD(eD,DD.ownerDocument.baseURI))],["preroll",tD(DD)],["opacity",jD.opacity],["visibility",jD.visibility],["display",jD.display],["frameSize",null===eD?"-":SD(eD)],["frameOpacity",wD.opacity],["frameVisibility",wD.visibility],["frameDisplay",wD.display],...(MD=DD.ownerDocument,[["adEndedAgo",CD()],["adRequestedAgo",FD()],["gate",VD()],["adVideo",bD()],["prerollLayer",WD(MD)]])].map((DD=>{let[ED,aD]=DD;return`${ED}=${aD}`})).join(" ")}`
+    function ZU(UU, pU, aU) {
+      return UU === pU || pU.contains(UU) || "hotbar" === aU && null !== UU.closest(RU)
     }
 
-    function QD(DD) {
-      const ED = DD.getBoundingClientRect();
-      return 0 === ED.width || 0 === ED.height ? null : {
-        x: ED.left + ED.width / 2,
-        y: ED.top + ED.height / 2
+    function xU(UU, pU, aU, EU, cU) {
+      var XU, dU, HU;
+      if (null === UU || ZU(UU, pU, cU)) return null;
+      const hU = UU.ownerDocument.defaultView,
+        DU = null === hU || void 0 === hU ? void 0 : hU.getComputedStyle(UU),
+        VU = null === hU ? vU : AU(UU, hU),
+        CU = "IFRAME" === UU.tagName ? UU : UU.contains(pU) ? null : UU.querySelector("iframe"),
+        fU = null === CU || null === hU ? vU : AU(CU, hU);
+      var WU;
+      return `${cU} covered ${[["trigger",EU],["where",IU(UU,aU)],["tag",UU.tagName.toLowerCase()],["id",sU(UU.id)],["class",sU(null!==(XU=UU.getAttribute("class"))&&void 0!==XU?XU:"")],["z",sU(null!==(dU=null===DU||void 0===DU?void 0:DU.zIndex)&&void 0!==dU?dU:"")],["position",sU(null!==(HU=null===DU||void 0===DU?void 0:DU.position)&&void 0!==HU?HU:"")],["size",nU(UU)],["iframe",null===CU?"-":sU(FU(CU,UU.ownerDocument.baseURI))],["preroll",PU(UU)],["opacity",VU.opacity],["visibility",VU.visibility],["display",VU.display],["frameSize",null===CU?"-":nU(CU)],["frameOpacity",fU.opacity],["frameVisibility",fU.visibility],["frameDisplay",fU.display],...(WU=UU.ownerDocument,[["adEndedAgo",MU()],["adRequestedAgo",KU()],["gate",bU()],["adVideo",rU()],["prerollLayer",TU(WU)]])].map((UU=>{let[pU,aU]=UU;return`${pU}=${aU}`})).join(" ")}`
+    }
+
+    function zU(UU) {
+      const pU = UU.getBoundingClientRect();
+      return 0 === pU.width || 0 === pU.height ? null : {
+        x: pU.left + pU.width / 2,
+        y: pU.top + pU.height / 2
       }
     }
 
-    function rD(DD, ED) {
-      const aD = DD.getBoundingClientRect(),
-        cD = ED.getBoundingClientRect();
-      return Math.max(aD.left, cD.left) < Math.min(aD.right, cD.right) && Math.max(aD.top, cD.top) < Math.min(aD.bottom, cD.bottom)
+    function BU(UU, pU) {
+      const aU = UU.getBoundingClientRect(),
+        EU = pU.getBoundingClientRect();
+      return Math.max(aU.left, EU.left) < Math.min(aU.right, EU.right) && Math.max(aU.top, EU.top) < Math.min(aU.bottom, EU.bottom)
     }
 
-    function qD(DD, ED, aD, cD) {
-      const mD = DD.getBoundingClientRect();
-      return ED >= mD.left - cD && ED <= mD.right + cD && aD >= mD.top - cD && aD <= mD.bottom + cD
+    function uU(UU, pU, aU, EU) {
+      const cU = UU.getBoundingClientRect();
+      return pU >= cU.left - EU && pU <= cU.right + EU && aU >= cU.top - EU && aU <= cU.bottom + EU
     }
 
-    function BD(DD) {
-      (0, mD.k)("leavecover", DD)
+    function YU(UU) {
+      (0, cU.h)("leavecover", UU)
     }
-    const JD = new Set;
+    const NU = new Set;
 
-    function RD() {
-      JD.clear()
+    function LU() {
+      NU.clear()
     }
 
-    function XD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : BD;
-      const cD = DD.ownerDocument,
-        mD = cD.defaultView;
-      if (null === mD) return () => {};
-      const kD = (DD, ED, mD, kD) => {
-          if (null === DD) return;
-          const TD = cD.getElementById("root"),
-            vD = `${kD}.${KD(DD,TD)}`,
-            nD = HD(DD, ED, TD, mD, kD);
-          null === nD || JD.has(vD) || (JD.add(vD), aD(nD))
+    function GU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : YU;
+      const EU = UU.ownerDocument,
+        cU = EU.defaultView;
+      if (null === cU) return () => {};
+      const XU = (UU, pU, cU, XU) => {
+          if (null === UU) return;
+          const dU = EU.getElementById("root"),
+            HU = `${XU}.${IU(UU,dU)}`,
+            sU = xU(UU, pU, dU, cU, XU);
+          null === sU || NU.has(HU) || (NU.add(HU), aU(sU))
         },
-        TD = aD => {
-          const mD = DD.isConnected ? QD(DD) : null;
-          null !== mD && kD(cD.elementFromPoint(mD.x, mD.y), DD, aD, ED)
+        dU = aU => {
+          const cU = UU.isConnected ? zU(UU) : null;
+          null !== cU && XU(EU.elementFromPoint(cU.x, cU.y), UU, aU, pU)
         };
-      let vD = null;
-      const nD = DD => {
-          vD = {
-            x: DD.clientX,
-            y: DD.clientY
+      let HU = null;
+      const sU = UU => {
+          HU = {
+            x: UU.clientX,
+            y: UU.clientY
           }
         },
-        sD = "inventory" === ED || "chest" === ED,
-        ID = (DD, ED, aD) => {
-          const cD = QD(ED),
-            mD = null !== cD && qD(DD, cD.x, cD.y, 0),
-            TD = vD,
-            nD = null !== TD && qD(ED, TD.x, TD.y, MD);
-          rD(DD, ED) && (mD || nD) && kD(DD, ED, "blurIframe", aD)
+        hU = "inventory" === pU || "chest" === pU,
+        DU = (UU, pU, aU) => {
+          const EU = zU(pU),
+            cU = null !== EU && uU(UU, EU.x, EU.y, 0),
+            dU = HU,
+            sU = null !== dU && uU(pU, dU.x, dU.y, WU);
+          BU(UU, pU) && (cU || sU) && XU(UU, pU, "blurIframe", aU)
         };
-      let uD = null;
-      const yD = () => {
-          uD = setTimeout((() => {
-            uD = null;
-            const aD = cD.activeElement;
-            if ("IFRAME" !== (null === aD || void 0 === aD ? void 0 : aD.tagName) || !DD.isConnected) return;
-            ID(aD, DD, ED);
-            const mD = sD ? cD.querySelector(PD) : null;
-            null !== mD && ID(aD, mD, "hotbar")
+      let vU = null;
+      const AU = () => {
+          vU = setTimeout((() => {
+            vU = null;
+            const aU = EU.activeElement;
+            if ("IFRAME" !== (null === aU || void 0 === aU ? void 0 : aU.tagName) || !UU.isConnected) return;
+            DU(aU, UU, pU);
+            const cU = hU ? EU.querySelector(lU) : null;
+            null !== cU && DU(aU, cU, "hotbar")
           }), 0)
         },
-        SD = mD.requestAnimationFrame((() => {
-          TD("open")
+        nU = cU.requestAnimationFrame((() => {
+          dU("open")
         })),
-        CD = setTimeout((() => {
-          TD("recheck")
-        }), wD),
-        FD = sD ? DD => {
-          nD(DD);
-          const ED = cD.querySelector(PD);
-          null !== ED && qD(ED, DD.clientX, DD.clientY, 0) && kD(cD.elementFromPoint(DD.clientX, DD.clientY), ED, "pointerup" === DD.type ? "pointerup" : "pointerdown", "hotbar")
-        } : nD;
-      return mD.addEventListener("pointermove", nD, {
+        MU = setTimeout((() => {
+          dU("recheck")
+        }), fU),
+        KU = hU ? UU => {
+          sU(UU);
+          const pU = EU.querySelector(lU);
+          null !== pU && uU(pU, UU.clientX, UU.clientY, 0) && XU(EU.elementFromPoint(UU.clientX, UU.clientY), pU, "pointerup" === UU.type ? "pointerup" : "pointerdown", "hotbar")
+        } : sU;
+      return cU.addEventListener("pointermove", sU, {
         capture: !0,
         passive: !0
-      }), mD.addEventListener("pointerdown", FD, {
+      }), cU.addEventListener("pointerdown", KU, {
         capture: !0,
         passive: !0
-      }), mD.addEventListener("pointerup", FD, {
+      }), cU.addEventListener("pointerup", KU, {
         capture: !0,
         passive: !0
-      }), mD.addEventListener("blur", yD), () => {
-        mD.cancelAnimationFrame(SD), clearTimeout(CD), null !== uD && clearTimeout(uD), mD.removeEventListener("pointermove", nD, {
+      }), cU.addEventListener("blur", AU), () => {
+        cU.cancelAnimationFrame(nU), clearTimeout(MU), null !== vU && clearTimeout(vU), cU.removeEventListener("pointermove", sU, {
           capture: !0
-        }), mD.removeEventListener("pointerdown", FD, {
+        }), cU.removeEventListener("pointerdown", KU, {
           capture: !0
-        }), mD.removeEventListener("pointerup", FD, {
+        }), cU.removeEventListener("pointerup", KU, {
           capture: !0
-        }), mD.removeEventListener("blur", yD)
+        }), cU.removeEventListener("blur", AU)
       }
     }
 
-    function oD() {
-      (0, cD.g)(((DD, ED) => XD(DD, ED)))
+    function SU() {
+      (0, EU.e)(((UU, pU) => GU(UU, pU)))
     }
   },
-  8304: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => kD,
-      g: () => mD
+  8450: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU,
+      e: () => cU
     });
-    let cD = null;
+    let EU = null;
 
-    function mD(DD) {
-      cD = DD
+    function cU(UU) {
+      EU = UU
     }
 
-    function kD() {
-      return cD
+    function XU() {
+      return EU
     }
   },
-  8312: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => bD,
-      e: () => uD,
-      i: () => mD,
-      m: () => yD,
-      p: () => kD,
-      t: () => jD
+  8453: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => rU,
+      f: () => vU,
+      j: () => cU,
+      k: () => AU,
+      o: () => XU,
+      r: () => VU
     });
-    var cD = aD(8321);
-    const mD = "preroll",
-      kD = "data-preroll-waiting",
-      TD = 1e4,
-      vD = /click the play icon/i,
-      nD = 200;
-    let sD = 0,
-      ID = null;
+    var EU = aU(8458);
+    const cU = "preroll",
+      XU = "data-preroll-waiting",
+      dU = 1e4,
+      HU = /click the play icon/i,
+      sU = 200;
+    let hU = 0,
+      DU = null;
 
-    function uD() {
+    function vU() {
       return {
-        waiting: sD > 0,
-        newest: ID
+        waiting: hU > 0,
+        newest: DU
       }
     }
 
-    function yD() {
-      const DD = document.getElementById(mD);
-      return null === DD ? null : SD(DD).filter(CD).map((DD => ({
-        width: DD.clientWidth,
-        height: DD.clientHeight,
-        state: DD.ended ? "ended" : FD(DD) ? "playing" : "paused",
-        playedS: DD.currentTime
+    function AU() {
+      const UU = document.getElementById(cU);
+      return null === UU ? null : nU(UU).filter(MU).map((UU => ({
+        width: UU.clientWidth,
+        height: UU.clientHeight,
+        state: UU.ended ? "ended" : KU(UU) ? "playing" : "paused",
+        playedS: UU.currentTime
       })))
     }
 
-    function SD(DD) {
-      const ED = [...DD.querySelectorAll("video")];
-      for (const aD of DD.querySelectorAll("iframe")) {
-        let DD = null;
+    function nU(UU) {
+      const pU = [...UU.querySelectorAll("video")];
+      for (const aU of UU.querySelectorAll("iframe")) {
+        let UU = null;
         try {
-          DD = aD.contentDocument
+          UU = aU.contentDocument
         } catch {}
-        null !== DD && ED.push(...SD(DD))
+        null !== UU && pU.push(...nU(UU))
       }
-      return ED
+      return pU
     }
 
-    function CD(DD) {
-      return DD.clientWidth > 1 && DD.clientHeight > 1
+    function MU(UU) {
+      return UU.clientWidth > 1 && UU.clientHeight > 1
     }
 
-    function FD(DD) {
-      return !DD.paused && DD.currentTime > 0
+    function KU(UU) {
+      return !UU.paused && UU.currentTime > 0
     }
-    const jD = 6e4,
-      VD = 1e3,
-      eD = 5e3;
+    const VU = 6e4,
+      bU = 1e3,
+      CU = 5e3;
 
-    function bD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TD,
-        aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jD;
-      const uD = document.getElementById(mD);
-      if (null === uD) return DD(!0), () => {};
-      const yD = {
+    function rU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU,
+        aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : VU;
+      const vU = document.getElementById(cU);
+      if (null === vU) return UU(!0), () => {};
+      const AU = {
         opened: null,
         shown: null
       };
-      ID = yD;
-      let bD = !1;
-      const WD = DD => {
-        bD || (bD = !0, yD.opened = {
-          why: DD,
+      DU = AU;
+      let rU = !1;
+      const TU = UU => {
+        rU || (rU = !0, AU.opened = {
+          why: UU,
           at: performance.now()
-        }, clearTimeout(xD), sD--, 0 === sD && uD.removeAttribute(kD))
+        }, clearTimeout(iU), hU--, 0 === hU && vU.removeAttribute(XU))
       };
-      let wD = !1;
-      const MD = ED => {
-          if (wD) return;
-          wD = !0, clearInterval(qD), clearTimeout(iD), rD.disconnect(), ND.clear();
-          for (const DD of RD) DD.removeEventListener("resize", JD);
-          window.removeEventListener("orientationchange", JD), KD.abort();
-          const aD = bD;
-          WD(ED), "ended" !== ED && (aD && (yD.shown = {
-            why: ED,
+      let fU = !1;
+      const WU = pU => {
+          if (fU) return;
+          fU = !0, clearInterval(BU), clearTimeout(jU), zU.disconnect(), RU.clear();
+          for (const UU of NU) UU.removeEventListener("resize", YU);
+          window.removeEventListener("orientationchange", YU), IU.abort();
+          const aU = rU;
+          TU(pU), "ended" !== pU && (aU && (AU.shown = {
+            why: pU,
             at: performance.now()
-          }), DD(!0))
+          }), UU(!0))
         },
-        AD = new WeakSet,
-        PD = new WeakSet,
-        ND = new Set,
-        GD = DD => {
-          rD.observe(DD, {
+        qU = new WeakSet,
+        lU = new WeakSet,
+        RU = new Set,
+        FU = UU => {
+          zU.observe(UU, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +362,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        tD = new WeakSet,
-        KD = new AbortController,
-        HD = DD => {
-          if (wD) return;
-          tD.has(DD) || (tD.add(DD), DD.addEventListener("load", (() => {
-            HD(DD)
+        PU = new WeakSet,
+        IU = new AbortController,
+        ZU = UU => {
+          if (fU) return;
+          PU.has(UU) || (PU.add(UU), UU.addEventListener("load", (() => {
+            ZU(UU)
           }), {
-            signal: KD.signal
+            signal: IU.signal
           }));
-          let ED = null;
+          let pU = null;
           try {
-            ED = DD.contentDocument
+            pU = UU.contentDocument
           } catch {}
-          if (null !== ED && !ND.has(ED)) {
-            ND.add(ED), GD(ED);
-            for (const DD of ED.querySelectorAll("iframe")) HD(DD)
+          if (null !== pU && !RU.has(pU)) {
+            RU.add(pU), FU(pU);
+            for (const UU of pU.querySelectorAll("iframe")) ZU(UU)
           }
         },
-        QD = DD => {
-          let ED = !1;
-          for (const mD of DD) {
-            var aD;
-            "characterData" === mD.type && vD.test(null !== (aD = mD.target.textContent) && void 0 !== aD ? aD : "") && (ED = !0), "attributes" === mD.type && (null === mD.oldValue || mD.target.hasAttribute("autoplay") || AD.add(mD.target));
-            for (const DD of mD.addedNodes) {
-              var cD;
-              if (vD.test(null !== (cD = DD.textContent) && void 0 !== cD ? cD : "") && (ED = !0), "IFRAME" === DD.nodeName) HD(DD);
-              else if (DD.nodeType === Node.ELEMENT_NODE)
-                for (const ED of DD.querySelectorAll("iframe")) HD(ED)
+        xU = UU => {
+          let pU = !1;
+          for (const cU of UU) {
+            var aU;
+            "characterData" === cU.type && HU.test(null !== (aU = cU.target.textContent) && void 0 !== aU ? aU : "") && (pU = !0), "attributes" === cU.type && (null === cU.oldValue || cU.target.hasAttribute("autoplay") || qU.add(cU.target));
+            for (const UU of cU.addedNodes) {
+              var EU;
+              if (HU.test(null !== (EU = UU.textContent) && void 0 !== EU ? EU : "") && (pU = !0), "IFRAME" === UU.nodeName) ZU(UU);
+              else if (UU.nodeType === Node.ELEMENT_NODE)
+                for (const pU of UU.querySelectorAll("iframe")) ZU(pU)
             }
           }
-          ED && MD("clickToPlay")
+          pU && WU("clickToPlay")
         },
-        rD = new MutationObserver(QD);
-      GD(uD);
-      for (const cD of uD.querySelectorAll("iframe")) HD(cD);
-      sD++, uD.setAttribute(kD, "");
-      const qD = setInterval((() => {
-        if (QD(rD.takeRecords()), !wD) {
-          for (const DD of uD.querySelectorAll("iframe")) HD(DD);
-          if ((0, cD.c)(uD)) MD("frame");
+        zU = new MutationObserver(xU);
+      FU(vU);
+      for (const EU of vU.querySelectorAll("iframe")) ZU(EU);
+      hU++, vU.setAttribute(XU, "");
+      const BU = setInterval((() => {
+        if (xU(zU.takeRecords()), !fU) {
+          for (const UU of vU.querySelectorAll("iframe")) ZU(UU);
+          if ((0, EU.b)(vU)) WU("frame");
           else
-            for (const DD of SD(uD))
-              if (DD.autoplay ? PD.add(DD) : PD.has(DD) && AD.add(DD), CD(DD) && (FD(DD) || AD.has(DD) && !DD.autoplay)) return void MD("video")
+            for (const UU of nU(vU))
+              if (UU.autoplay ? lU.add(UU) : lU.has(UU) && qU.add(UU), MU(UU) && (KU(UU) || qU.has(UU) && !UU.autoplay)) return void WU("video")
         }
-      }), nD);
-      let BD = -1 / 0;
-      const JD = () => {
-          BD = Date.now()
+      }), sU);
+      let uU = -1 / 0;
+      const YU = () => {
+          uU = Date.now()
         },
-        RD = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const cD of RD) cD.addEventListener("resize", JD);
-      window.addEventListener("orientationchange", JD);
-      const XD = Date.now(),
-        oD = XD + ED + eD,
-        LD = () => {
-          const ED = BD + VD - Date.now();
-          ED > 0 && Date.now() < oD ? xD = setTimeout(LD, Math.min(ED, oD - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-XD)/1e3}s, letting it take clicks`), WD("bound"), DD(!1))
+        NU = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const EU of NU) EU.addEventListener("resize", YU);
+      window.addEventListener("orientationchange", YU);
+      const LU = Date.now(),
+        GU = LU + pU + CU,
+        SU = () => {
+          const pU = uU + bU - Date.now();
+          pU > 0 && Date.now() < GU ? iU = setTimeout(SU, Math.min(pU, GU - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-LU)/1e3}s, letting it take clicks`), TU("bound"), UU(!1))
         };
-      let xD = setTimeout(LD, ED);
-      const iD = setTimeout((() => {
-        MD("ended")
-      }), Math.max(ED, aD));
+      let iU = setTimeout(SU, pU);
+      const jU = setTimeout((() => {
+        WU("ended")
+      }), Math.max(pU, aU));
       return () => {
-        MD("ended")
+        WU("ended")
       }
     }
   },
-  8321: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => vD,
-      g: () => kD,
-      i: () => cD
+  8458: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU,
+      f: () => XU,
+      g: () => EU
     });
-    const cD = .05,
-      mD = .25;
+    const EU = .05,
+      cU = .25;
 
-    function kD(DD, ED) {
-      const aD = Number.parseFloat(ED.getComputedStyle(DD).opacity);
-      return Number.isNaN(aD) ? 1 : aD
+    function XU(UU, pU) {
+      const aU = Number.parseFloat(pU.getComputedStyle(UU).opacity);
+      return Number.isNaN(aU) ? 1 : aU
     }
 
-    function TD(DD, ED, aD) {
-      let cD = 1,
-        mD = DD;
-      for (; null !== mD;) cD *= kD(mD, aD), mD = mD === ED ? null : mD.parentElement;
-      return cD
+    function dU(UU, pU, aU) {
+      let EU = 1,
+        cU = UU;
+      for (; null !== cU;) EU *= XU(cU, aU), cU = cU === pU ? null : cU.parentElement;
+      return EU
     }
 
-    function vD(DD) {
-      const ED = DD.ownerDocument.defaultView;
-      if (null === ED) return !1;
-      const aD = ED.innerWidth * ED.innerHeight * mD;
-      for (const mD of DD.querySelectorAll("iframe")) {
-        var kD;
-        if (!(mD.clientWidth * mD.clientHeight < aD || !1 === (null === (kD = mD.checkVisibility) || void 0 === kD ? void 0 : kD.call(mD, {
+    function HU(UU) {
+      const pU = UU.ownerDocument.defaultView;
+      if (null === pU) return !1;
+      const aU = pU.innerWidth * pU.innerHeight * cU;
+      for (const cU of UU.querySelectorAll("iframe")) {
+        var XU;
+        if (!(cU.clientWidth * cU.clientHeight < aU || !1 === (null === (XU = cU.checkVisibility) || void 0 === XU ? void 0 : XU.call(cU, {
             visibilityProperty: !0
-          }))) && TD(mD, DD, ED) >= cD) return !0
+          }))) && dU(cU, UU, pU) >= EU) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

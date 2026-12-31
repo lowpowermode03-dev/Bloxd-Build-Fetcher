@@ -1,320 +1,269 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  42930: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD,
-      h: () => kD
+  43176: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      PartyStripFigures: () => WU
     });
-    const cD = new WeakMap;
+    var EU = aU(76),
+      cU = aU(7992),
+      XU = aU(40427),
+      dU = aU(43181),
+      HU = aU(43197),
+      sU = aU(7985),
+      hU = aU(42555),
+      DU = aU(42563),
+      vU = aU(7990);
 
-    function mD(DD, ED) {
-      return cD.set(DD, ED), DD
+    function AU(UU) {
+      return (0, hU.c)(UU)
     }
 
-    function kD(DD) {
-      var ED;
-      return null !== (ED = cD.get(DD)) && void 0 !== ED ? ED : null
+    function nU(UU, pU, aU) {
+      const EU = UU.getBoundingClientRect(),
+        cU = EU.left + pU * EU.width / aU,
+        XU = EU.left + (pU + 1) * EU.width / aU,
+        dU = (cU + XU) / 2;
+      let HU = null;
+      for (const KU of UU.querySelectorAll("canvas")) {
+        const UU = KU.getBoundingClientRect();
+        "hidden" === KU.style.visibility || 0 === UU.width || dU < UU.left || dU >= UU.right || (null === HU || Math.abs(UU.left + UU.width / 2 - dU) < Math.abs(HU.rect.left + HU.rect.width / 2 - dU)) && (HU = {
+          canvas: KU,
+          rect: UU
+        })
+      }
+      if (null === HU) return null;
+      const {
+        canvas: sU,
+        rect: hU
+      } = HU, DU = sU.width / hU.width, vU = Math.max(hU.top, EU.top), AU = Math.min(hU.bottom, EU.bottom), nU = Math.round((Math.max(hU.left, cU) - hU.left) * DU), MU = Math.round((vU - hU.top) * DU);
+      return {
+        canvas: sU,
+        x: nU,
+        y: MU,
+        width: Math.round((Math.min(hU.right, XU) - hU.left) * DU) - nU,
+        height: Math.round((AU - hU.top) * DU) - MU
+      }
+    }
+    class MU {
+      constructor(UU, pU, aU) {
+        this.container = UU, this.onDone = aU, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.rA = () => {
+          this.frame++;
+          let UU = !1,
+            pU = 0;
+          if (this.keys.forEach(((aU, EU) => {
+              var cU;
+              if (void 0 !== vU.f.current().still(aU)) return;
+              pU++;
+              const XU = nU(this.container, EU, this.keys.length);
+              if (null === XU) return void this.shownSince.delete(EU);
+              const dU = null !== (cU = this.shownSince.get(EU)) && void 0 !== cU ? cU : this.frame;
+              if (this.shownSince.set(EU, dU), UU || this.frame - dU < 20) return;
+              UU = !0;
+              const HU = (0, DU.f)(XU);
+              null !== HU ? (vU.f.keep(aU, HU), pU--) : this.shownSince.set(EU, this.frame)
+            })), 0 === pU) return this.stop(), void this.onDone();
+          this.cancelFrame = AU(this.rA)
+        }, this.keys = (0, vU.c)(pU), this.endAfter(6e4), this.cancelFrame = AU(this.rA)
+      }
+      drawn() {
+        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
+      }
+      stop() {
+        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
+      }
+      endAfter(UU) {
+        this.timeoutIds.push(setTimeout((() => {
+          this.stop(), this.onDone()
+        }), UU))
+      }
+    }
+    var KU = aU(5509),
+      VU = aU(3799),
+      bU = aU(153),
+      CU = aU(5883);
+
+    function rU(UU) {
+      const pU = (0, KU.d)(UU.cosmetics.emote);
+      return pU.length > 0 ? pU : VU.e
+    }
+
+    function TU(UU, pU) {
+      const [aU, cU] = (0, EU.useState)(new Map), XU = (0, EU.useRef)(UU);
+      XU.current = UU;
+      const dU = JSON.stringify(UU.map((UU => UU.name)));
+      return (0, EU.useEffect)((() => {
+        const UU = XU.current.map((UU => UU.name)).filter((UU => "" !== UU));
+        if (!pU || 0 === UU.length) return;
+        const aU = new Set,
+          EU = (UU, pU) => {
+            const EU = setTimeout((() => {
+              aU.delete(EU), pU()
+            }), UU);
+            aU.add(EU)
+          },
+          dU = UU => {
+            EU(2e4 + 2e4 * Math.random(), (() => {
+              const pU = XU.current.find((pU => pU.name === UU));
+              if (void 0 === pU) return;
+              if (document.hidden) return void dU(UU);
+              const aU = (0, bU.ec)(rU(pU));
+              cU((pU => new Map(pU).set(UU, aU))), EU((0, CU.b)(aU) + 250, (() => {
+                cU((pU => {
+                  const aU = new Map(pU);
+                  return aU.delete(UU), aU
+                })), dU(UU)
+              }))
+            }))
+          };
+        for (const pU of UU) dU(pU);
+        return () => {
+          for (const UU of aU) clearTimeout(UU);
+          cU(new Map)
+        }
+      }), [pU, dU]), (0, EU.useMemo)((() => {
+        if (0 !== aU.size) return UU.map((UU => {
+          var pU;
+          return null !== (pU = aU.get(UU.name)) && void 0 !== pU ? pU : null
+        }))
+      }), [UU, aU])
+    }
+    var fU = aU(1455);
+    const WU = (0, EU.memo)((function(UU) {
+      let {
+        people: pU,
+        onShown: aU,
+        onStills: hU
+      } = UU;
+      const DU = (0, EU.useRef)(null),
+        vU = (0, EU.useRef)(aU);
+      vU.current = aU;
+      const AU = (0, EU.useRef)(!1),
+        nU = (0, EU.useRef)(null),
+        KU = pU.map((UU => Object.entries((0, cU.p)(UU.cosmetics)))),
+        VU = JSON.stringify(KU),
+        bU = (0, EU.useMemo)((() => {
+          const UU = KU.map(((UU, pU) => ({
+            cosmetics: UU,
+            size: 0 === pU ? sU.g : sU.k,
+            oR: null,
+            animation: dU.i,
+            lift: sU.c
+          })));
+          return {
+            figures: UU,
+            shown: UU.map((() => !0)),
+            onDrawn: () => {
+              var UU, pU;
+              AU.current = !0, null === (UU = nU.current) || void 0 === UU || UU.drawn(), null === (pU = vU.current) || void 0 === pU || pU.call(vU, !0)
+            }
+          }
+        }), [VU]),
+        CU = void 0 !== hU,
+        rU = TU(pU, !CU),
+        WU = (0, EU.useMemo)((() => void 0 === rU ? bU : {
+          ...bU,
+          emotes: rU
+        }), [bU, rU]);
+      return (0, HU.d)(DU, XU.f, WU), (0, EU.useEffect)((() => {
+        var UU;
+        AU.current = !1, null === (UU = vU.current) || void 0 === UU || UU.call(vU, !1)
+      }), [bU]), (0, EU.useEffect)((() => {
+        if (!CU) return;
+        const UU = new MU(DU.current, pU, hU);
+        return AU.current && UU.drawn(), nU.current = UU, () => {
+          UU.stop(), nU.current = null
+        }
+      }), [CU, VU]), (0, fU.jsx)("div", {
+        className: "PartyStripFigures",
+        ref: DU
+      })
+    }))
+  },
+  43197: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU
+    });
+    var EU = aU(76),
+      cU = aU(6508);
+
+    function XU(UU, pU, aU) {
+      const XU = (0, EU.useRef)(null),
+        {
+          width: dU,
+          height: HU
+        } = (0, cU.e)(UU);
+      (0, EU.useEffect)((() => {
+        const aU = pU(UU.current);
+        return XU.current = aU, () => {
+          aU.close(), XU.current = null
+        }
+      }), [UU, pU]), (0, EU.useEffect)((() => {
+        dU <= 0 || HU <= 0 || XU.current.resize(dU, HU)
+      }), [dU, HU]), (0, EU.useEffect)((() => {
+        XU.current.show(aU)
+      }), [aU])
     }
   },
-  42934: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => vD
+  43181: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU,
+      g: () => vU,
+      i: () => sU
     });
-    let cD = function(DD) {
-        return DD[DD.Linear = 0] = "Linear", DD[DD.CatmullRomSpline = 1] = "CatmullRomSpline", DD
-      }({}),
-      mD = function(DD) {
-        return DD[DD.NoLoop = 0] = "NoLoop", DD[DD.LoopOnLastFrame = 1] = "LoopOnLastFrame", DD[DD.HoldOnLastFrame = 2] = "HoldOnLastFrame", DD
-      }({});
-    var kD = aD(148),
-      TD = aD(2722);
+    var EU = aU(43191),
+      cU = aU(43185);
 
-    function vD(DD) {
-      if ("BD" in DD) return PD.createAnimationScript(DD);
-      return new sD(DD).createAnimationScript()
+    function XU(UU, pU) {
+      let [aU, EU, cU] = UU;
+      return [0, .5, 1].map((UU => ({
+        timeFraction: UU,
+        rotation: {
+          Kc: "catmull-rom-spline",
+          point: [aU, EU, cU + (.5 === UU ? pU : 0)]
+        }
+      })))
     }
-    class nD {
-      createAnimationScript(DD) {
-        const {
-          BD: ED,
-          loop: aD,
-          RD: cD
-        } = DD;
-        return {
-          BD: Math.round(ED),
-          JD: this.createLoopMode(null !== aD && void 0 !== aD && aD),
-          RD: this.createNodeSkeletonAnimationScript(null !== cD && void 0 !== cD ? cD : null)
-        }
-      }
-      createLoopMode(DD) {
-        switch (DD) {
-          case !1:
-            return mD.NoLoop;
-          case !0:
-            return mD.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return mD.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${DD}`)
-      }
-      createNodeSkeletonAnimationScript(DD) {
-        if (null === DD) return null;
-        const ED = {};
-        for (const aD in DD) {
-          const cD = DD[aD];
-          ED[aD] = this.createNodeAnimationScript(cD)
-        }
-        return ED
-      }
-      createNodeAnimationScript(DD) {
-        const {
-          timeline: ED
-        } = DD, aD = ED.filter((DD => Number.isFinite(DD.timeFraction)));
-        return aD.sort(((DD, ED) => DD.timeFraction - ED.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(aD, "rotation", yD),
-          position: this.createTimelineFromKeyframes(aD, "position", CD),
-          scale: this.createTimelineFromKeyframes(aD, "scale", CD, jD)
-        }
-      }
-      createTimelineFromKeyframes(DD, ED, aD) {
-        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DD => DD;
-        const mD = [];
-        for (const sD of DD) {
-          const DD = sD[ED];
-          if (DD) {
-            const ED = this.createAnimationFrameWithoutPrecomputes(sD.timeFraction, DD, cD);
-            ID(ED) && mD.push(ED)
+
+    function dU(UU, pU, aU) {
+      return {
+        Dc: 3200,
+        loop: !0,
+        Ac: {
+          Root: {
+            timeline: [0, .5, 1].map((UU => ({
+              timeFraction: UU,
+              position: {
+                Kc: "catmull-rom-spline",
+                point: [0, .5 === UU ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((UU => ({
+              timeFraction: UU,
+              rotation: {
+                Kc: "catmull-rom-spline",
+                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: XU(UU, aU)
+          },
+          ArmRightMesh: {
+            timeline: XU(pU, -aU)
           }
         }
-        const kD = [];
-        for (let sD = 0; sD < mD.length; sD++) {
-          var TD, vD, nD;
-          const DD = mD[sD],
-            ED = null !== (TD = mD[sD - 1]) && void 0 !== TD ? TD : DD,
-            cD = null !== (vD = mD[sD + 1]) && void 0 !== vD ? vD : DD,
-            ID = null !== (nD = mD[sD + 2]) && void 0 !== nD ? nD : cD;
-          kD.push({
-            ...DD,
-            ...aD(ED.post, ED.timeFraction, DD.post, DD.timeFraction, cD.pre, cD.timeFraction, ID.pre, ID.timeFraction)
-          })
-        }
-        return kD
-      }
-      createAnimationFrameWithoutPrecomputes(DD, ED, aD) {
-        let cD, mD, kD = null;
-        var TD;
-        if ("object" === typeof ED && "point" in ED) kD = null !== (TD = ED.LD) && void 0 !== TD ? TD : null, cD = ED.point, mD = ED.point;
-        else if ("object" === typeof ED && "pre" in ED) {
-          var vD;
-          kD = null !== (vD = ED.LD) && void 0 !== vD ? vD : null, cD = ED.pre, mD = ED.post
-        } else cD = ED, mD = ED;
-        return {
-          timeFraction: DD,
-          LD: this.createLerpMode(kD),
-          pre: aD(cD),
-          post: aD(mD)
-        }
-      }
-      createLerpMode(DD) {
-        return null === DD ? cD.Linear : nD.LERP_MODE_SCHEMA_MAPPING[DD]
       }
     }
-    nD.LERP_MODE_SCHEMA_MAPPING = {
-      linear: cD.Linear,
-      "catmull-rom-spline": cD.CatmullRomSpline
-    };
-    class sD {
-      constructor(DD) {
-        this.animationSchema = DD
-      }
-      createAnimationScript() {
-        const {
-          animation_length: DD,
-          loop: ED,
-          bones: aD
-        } = this.animationSchema;
-        return {
-          BD: Math.round(1e3 * DD),
-          JD: this.createLoopMode(null !== ED && void 0 !== ED && ED),
-          RD: this.createNodeSkeletonAnimationScript(null !== aD && void 0 !== aD ? aD : null)
-        }
-      }
-      createLoopMode(DD) {
-        switch (DD) {
-          case !1:
-            return mD.NoLoop;
-          case !0:
-            return mD.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return mD.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${DD}`)
-      }
-      createNodeSkeletonAnimationScript(DD) {
-        if (null === DD) return null;
-        const ED = {};
-        for (const aD in DD) {
-          const cD = DD[aD];
-          ED[aD] = this.createNodeAnimationScript(cD)
-        }
-        return ED
-      }
-      createNodeAnimationScript(DD) {
-        const {
-          rotation: ED,
-          position: aD,
-          scale: cD
-        } = DD;
-        return {
-          rotation: this.createAnimationTimeline(null !== ED && void 0 !== ED ? ED : null, eD, yD, !0),
-          position: this.createAnimationTimeline(null !== aD && void 0 !== aD ? aD : null, WD, CD, !1),
-          scale: this.createAnimationTimeline(null !== cD && void 0 !== cD ? cD : null, FD, CD, !1)
-        }
-      }
-      createAnimationTimeline(DD, ED, aD, cD) {
-        if (null === DD) return [];
-        (Array.isArray(DD) || "number" === typeof DD) && (DD = {
-          "0.0": DD
-        });
-        const mD = Object.entries(DD).map((DD => {
-          let [aD, cD] = DD;
-          const mD = Number(aD) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(mD, cD, ED)
-        })).filter(ID);
-        mD.sort(((DD, ED) => DD.timeFraction - ED.timeFraction)), cD && function(DD) {
-          for (let ED = 1; ED < DD.length; ED++) {
-            const aD = DD[ED - 1].post,
-              cD = DD[ED],
-              mD = wD(cD.pre),
-              kD = wD(cD.post),
-              TD = AD(aD, cD.pre);
-            AD(aD, mD) < TD && (DD[ED] = {
-              ...cD,
-              pre: mD,
-              post: kD
-            })
-          }
-        }(mD);
-        const kD = [];
-        for (let sD = 0; sD < mD.length; sD++) {
-          var TD, vD, nD;
-          const DD = mD[sD],
-            ED = null !== (TD = mD[sD - 1]) && void 0 !== TD ? TD : DD,
-            cD = null !== (vD = mD[sD + 1]) && void 0 !== vD ? vD : DD,
-            ID = null !== (nD = mD[sD + 2]) && void 0 !== nD ? nD : cD;
-          kD.push({
-            ...DD,
-            ...aD(ED.post, ED.timeFraction, DD.post, DD.timeFraction, cD.pre, cD.timeFraction, ID.pre, ID.timeFraction)
-          })
-        }
-        return kD
-      }
-      createAnimationFrameWithoutPrecomputes(DD, ED, aD) {
-        let cD, mD, kD = null;
-        if ("object" === typeof ED && "post" in ED) {
-          var TD;
-          kD = null !== (TD = ED.lerp_mode) && void 0 !== TD ? TD : null, mD = aD(ED.post), cD = void 0 !== ED.pre ? aD(ED.pre) : mD
-        } else {
-          const DD = aD(ED);
-          mD = DD, cD = DD
-        }
-        return {
-          timeFraction: DD,
-          LD: this.createLerpMode(kD),
-          pre: cD,
-          post: mD
-        }
-      }
-      createLerpMode(DD) {
-        return null === DD ? cD.Linear : sD.LERP_MODE_SCHEMA_MAPPING[DD]
-      }
-    }
-
-    function ID(DD) {
-      return Number.isFinite(DD.timeFraction) && uD(DD.pre) && uD(DD.post)
-    }
-
-    function uD(DD) {
-      return Number.isFinite(DD[0]) && Number.isFinite(DD[1]) && Number.isFinite(DD[2])
-    }
-
-    function yD(DD, ED, aD, cD, mD, kD, TD, vD) {
-      const nD = kD - ED,
-        sD = kD - cD,
-        ID = vD - cD,
-        uD = [null, null, null];
-      for (let yD = 0; yD < uD.length; yD++) uD[yD] = SD(DD[yD], aD[yD], mD[yD], TD[yD], nD, ID);
-      return {
-        xD: sD,
-        iD: uD
-      }
-    }
-
-    function SD(DD, ED, aD, cD, mD, TD) {
-      return {
-        fD: kD.c.computeShortestRotation(DD, aD) / mD,
-        lD: kD.c.computeShortestRotation(ED, cD) / TD,
-        delta: kD.c.computeShortestRotation(ED, aD)
-      }
-    }
-
-    function CD(DD, ED, aD, cD, mD, kD, TD, vD) {
-      const nD = kD - ED,
-        sD = kD - cD,
-        ID = vD - cD,
-        uD = [null, null, null];
-      for (let yD = 0; yD < uD.length; yD++) uD[yD] = {
-        fD: (mD[yD] - DD[yD]) / nD,
-        lD: (TD[yD] - aD[yD]) / ID,
-        delta: mD[yD] - aD[yD]
-      };
-      return {
-        xD: sD,
-        iD: uD
-      }
-    }
-
-    function FD(DD) {
-      return jD("number" === typeof DD ? [DD, DD, DD] : DD)
-    }
-
-    function jD(DD) {
-      return [VD(DD[0]), VD(DD[1]), VD(DD[2])]
-    }
-
-    function VD(DD) {
-      return Number.isFinite(DD) ? Math.min(16, Math.max(-16, DD)) : DD
-    }
-
-    function eD(DD) {
-      const [ED, aD, cD] = DD, mD = -(0, TD.h)(ED), vD = -(0, TD.h)(aD), nD = (0, TD.h)(cD), sD = kD.c.quaternionFromEulerZYX(mD, vD, nD);
-      return kD.c.eulerYXZFromQuaternion(sD)
-    }
-    sD.LERP_MODE_SCHEMA_MAPPING = {
-      linear: cD.Linear,
-      catmullrom: cD.CatmullRomSpline
-    };
-    const bD = 1 / 16;
-
-    function WD(DD) {
-      return [-DD[0] * bD, DD[1] * bD, DD[2] * bD]
-    }
-
-    function wD(DD) {
-      const [ED, aD, cD] = DD;
-      return [ED >= 0 ? Math.PI - ED : -Math.PI - ED, MD(aD + Math.PI), MD(cD + Math.PI)]
-    }
-
-    function MD(DD) {
-      return kD.c.mod(DD + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function AD(DD, ED) {
-      return Math.abs(kD.c.computeShortestRotation(DD[0], ED[0])) + Math.abs(kD.c.computeShortestRotation(DD[1], ED[1])) + Math.abs(kD.c.computeShortestRotation(DD[2], ED[2]))
-    }
-    const PD = new nD
+    const HU = dU([0, 0, 0], [0, 0, 0], .07),
+      sU = (0, cU.e)((0, EU.d)(HU), "mobIdle"),
+      hU = dU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      DU = dU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      vU = (0, cU.e)((0, EU.d)(hU), "gunReady"),
+      AU = (0, cU.e)((0, EU.d)(DU), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

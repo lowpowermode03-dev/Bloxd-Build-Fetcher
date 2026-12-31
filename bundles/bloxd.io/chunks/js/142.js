@@ -1,29 +1,29 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  55602: DD => {
-    function ED(DD) {
-      var ED = new Error("Cannot find module '" + DD + "'");
-      throw ED.code = "MODULE_NOT_FOUND", ED
+  55805: UU => {
+    function pU(UU) {
+      var pU = new Error("Cannot find module '" + UU + "'");
+      throw pU.code = "MODULE_NOT_FOUND", pU
     }
-    ED.keys = () => [], ED.resolve = ED, ED.id = 55602, DD.exports = ED
+    pU.keys = () => [], pU.resolve = pU, pU.id = 55805, UU.exports = pU
   },
-  55655: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => cD,
-      e: () => mD
+  55879: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => EU,
+      f: () => cU
     });
-    const cD = "Sends one question to the AI",
-      mD = {
-        title: cD,
+    const EU = "Sends one question to the AI",
+      cU = {
+        title: EU,
         "data-asks-ai": !0
       }
   },
-  55582: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => cD
+  55777: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU
     });
-    const cD = String.raw`
+    const EU = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -3680,7 +3680,10 @@ type DefaultPhysicsTypeSettings = Readonly<{
 	upwardImpulseOnUse: number
 	/** Whether it climbs one-block steps by itself, rather than the rider jumping them. */
 	canAutoStep: boolean
-	/** Overrides \`canAutoStep\` for particular blocks, by block name. Unlisted blocks use \`canAutoStep\`. */
+	/**
+	 * Overrides \`canAutoStep\` for particular blocks, by block name. A name also covers the block's
+	 * variants (upside down, open, lit), unless a variant's full name has a value. Unlisted blocks use \`canAutoStep\`.
+	 */
 	canAutoStepByBlock: Readonly<Record<BlockName, boolean>>
 	/**
 	 * Where the rider sits, as \`[x, y, z]\` blocks from the middle of the vehicle. A rideable mob defaults
@@ -3708,7 +3711,8 @@ type DefaultPhysicsTypeSettings = Readonly<{
 	/**
 	 * Extra speed multipliers for the block underfoot, by block name. Solid ground only, and stacks with
 	 * \`speedMultiplier\` and the land/fluid/air multiplier. When several listed blocks are underfoot, the
-	 * value furthest from \`1\` wins.
+	 * value furthest from \`1\` wins. A name also covers the block's variants (upside down, open, lit),
+	 * unless a variant's full name has a value.
 	 */
 	speedMultiplierByBlock: Readonly<Record<BlockName, number>>
 	/** Caps how hard it is pushed while far below the speed it is aiming for, so it takes longer to get going. \`0\` = no cap. */
@@ -4453,106 +4457,112 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8662: (DD, ED, aD) => {
-    function cD(DD) {
+  8745: (UU, pU, aU) => {
+    function EU(UU) {
       return {
-        notAfter: DD
+        notAfter: UU
       }
     }
-    aD.d(ED, {
-      c: () => nD,
-      g: () => sD,
-      i: () => vD,
-      j: () => cD,
-      l: () => mD,
-      p: () => kD,
-      t: () => TD,
-      v: () => ID,
-      z: () => uD
+    aU.d(pU, {
+      c: () => sU,
+      e: () => DU,
+      i: () => HU,
+      l: () => EU,
+      n: () => cU,
+      r: () => XU,
+      v: () => dU,
+      x: () => vU,
+      z: () => AU
     });
-    const mD = cD("\\w$."),
-      kD = cD("\\w.,");
+    const cU = EU("\\w$."),
+      XU = EU("\\w.,");
 
-    function TD(DD) {
-      return ED => nD(ED, DD)
+    function dU(UU) {
+      return pU => sU(pU, UU)
     }
 
-    function vD(DD) {
-      return ED => !DD.test(ED.input.slice(0, ED.index))
+    function HU(UU) {
+      return pU => !UU.test(pU.input.slice(0, pU.index))
     }
 
-    function nD(DD, ED) {
-      return DD.index > 0 && new RegExp(`[${ED}]`).test(DD.input[DD.index - 1])
+    function sU(UU, pU) {
+      return UU.index > 0 && new RegExp(`[${pU}]`).test(UU.input[UU.index - 1])
     }
 
-    function sD(DD, ED, aD) {
-      return function(DD) {
-        return void 0 !== DD && "function" !== typeof DD
-      }(aD) ? function(DD, ED, aD) {
-        const cD = ED.flags.replace(/[gy]/g, ""),
-          mD = new RegExp(`[^${aD}](?:${ED.source})`, `${cD}g`),
-          kD = [],
-          TD = aD => {
-            const cD = aD.index + aD[0].length;
-            return ("" === aD[0] ? yD(DD, ED, cD) : cD) - 1
-          },
-          vD = new RegExp(`(?:${ED.source})`, `${cD}y`).exec(DD);
-        if (vD) {
-          if (kD.push(vD), !ED.global) return kD;
-          mD.lastIndex = TD(vD)
-        }
-        for (let nD = mD.exec(DD); nD; nD = mD.exec(DD)) {
-          const aD = yD(DD, ED, nD.index) - nD.index;
-          if (nD[0] = nD[0].slice(aD), nD.index += aD, kD.push(nD), !ED.global) break;
-          mD.lastIndex = TD(nD)
-        }
-        return kD
-      }(DD, ED, aD.notAfter) : function(DD, ED, aD) {
-        const cD = new RegExp(ED.source, `${ED.flags.replace(/[gy]/g,"")}g`),
-          mD = [];
-        for (let kD = cD.exec(DD); kD; kD = cD.exec(DD))
-          if (!aD || aD(kD)) {
-            if (mD.push(kD), !ED.global) break;
-            "" === kD[0] && (cD.lastIndex = yD(DD, ED, cD.lastIndex))
-          } else cD.lastIndex = yD(DD, ED, kD.index);
-        return mD
-      }(DD, ED, aD)
+    function hU(UU) {
+      return void 0 !== UU && "function" !== typeof UU
     }
 
-    function ID(DD, ED, aD, cD) {
-      let mD = "",
-        kD = 0;
-      for (const TD of sD(DD, ED, aD)) mD += DD.slice(kD, TD.index) + cD(TD), kD = TD.index + TD[0].length;
-      return mD + DD.slice(kD)
+    function DU(UU, pU, aU) {
+      return hU(aU) ? KU(UU, pU, aU.notAfter) : MU(UU, pU, aU)
     }
 
-    function uD(DD, ED, aD) {
-      const cD = [];
-      let mD = 0;
-      for (const kD of sD(DD, ED, aD)) cD.push(DD.slice(mD, kD.index)), mD = kD.index + kD[0].length;
-      return [...cD, DD.slice(mD)]
+    function vU(UU, pU, aU, EU) {
+      let cU = "",
+        XU = 0;
+      for (const dU of DU(UU, pU, aU)) cU += UU.slice(XU, dU.index) + EU(dU), XU = dU.index + dU[0].length;
+      return cU + UU.slice(XU)
     }
 
-    function yD(DD, ED, aD) {
-      var cD;
-      return aD + (ED.unicode && (null !== (cD = DD.codePointAt(aD)) && void 0 !== cD ? cD : 0) > 65535 ? 2 : 1)
+    function AU(UU, pU, aU) {
+      const EU = [];
+      let cU = 0;
+      for (const XU of DU(UU, pU, aU)) EU.push(UU.slice(cU, XU.index)), cU = XU.index + XU[0].length;
+      return [...EU, UU.slice(cU)]
+    }
+
+    function nU(UU, pU, aU) {
+      var EU;
+      return aU + (pU.unicode && (null !== (EU = UU.codePointAt(aU)) && void 0 !== EU ? EU : 0) > 65535 ? 2 : 1)
+    }
+
+    function MU(UU, pU, aU) {
+      const EU = new RegExp(pU.source, `${pU.flags.replace(/[gy]/g,"")}g`),
+        cU = [];
+      for (let XU = EU.exec(UU); XU; XU = EU.exec(UU))
+        if (!aU || aU(XU)) {
+          if (cU.push(XU), !pU.global) break;
+          "" === XU[0] && (EU.lastIndex = nU(UU, pU, EU.lastIndex))
+        } else EU.lastIndex = nU(UU, pU, XU.index);
+      return cU
+    }
+
+    function KU(UU, pU, aU) {
+      const EU = pU.flags.replace(/[gy]/g, ""),
+        cU = new RegExp(`[^${aU}](?:${pU.source})`, `${EU}g`),
+        XU = [],
+        dU = aU => {
+          const EU = aU.index + aU[0].length;
+          return ("" === aU[0] ? nU(UU, pU, EU) : EU) - 1
+        },
+        HU = new RegExp(`(?:${pU.source})`, `${EU}y`).exec(UU);
+      if (HU) {
+        if (XU.push(HU), !pU.global) return XU;
+        cU.lastIndex = dU(HU)
+      }
+      for (let sU = cU.exec(UU); sU; sU = cU.exec(UU)) {
+        const aU = nU(UU, pU, sU.index) - sU.index;
+        if (sU[0] = sU[0].slice(aU), sU.index += aU, XU.push(sU), !pU.global) break;
+        cU.lastIndex = dU(sU)
+      }
+      return XU
     }
   },
-  55635: DD => {
-    function ED(DD) {
-      var ED = new Error("Cannot find module '" + DD + "'");
-      throw ED.code = "MODULE_NOT_FOUND", ED
+  55852: UU => {
+    function pU(UU) {
+      var pU = new Error("Cannot find module '" + UU + "'");
+      throw pU.code = "MODULE_NOT_FOUND", pU
     }
-    ED.keys = () => [], ED.resolve = ED, ED.id = 55635, DD.exports = ED
+    pU.keys = () => [], pU.resolve = pU, pU.id = 55852, UU.exports = pU
   },
-  55599: () => {},
-  55628: () => {},
-  55617: () => {},
-  55642: () => {},
-  55624: () => {},
-  55622: () => {},
-  55612: () => {},
-  55632: () => {}
+  55797: () => {},
+  55836: () => {},
+  55819: () => {},
+  55861: () => {},
+  55829: () => {},
+  55827: () => {},
+  55812: () => {},
+  55844: () => {}
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

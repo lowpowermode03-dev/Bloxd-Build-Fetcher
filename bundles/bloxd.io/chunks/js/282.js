@@ -1,1603 +1,1400 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  40245: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => WD,
-      e: () => wD,
-      h: () => bD
+  55616: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      CharacterCustomisationUI: () => lp
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(2138),
-      TD = aD(398),
-      vD = aD(4849),
-      nD = aD(1522),
-      sD = aD(2852),
-      ID = aD(2012),
-      uD = aD(2935),
-      yD = aD(4070),
-      SD = aD(4117),
-      CD = aD(5463),
-      FD = aD(4737),
-      jD = aD(5741),
-      VD = aD(6150),
-      eD = aD(1435);
+    var EU = aU(76),
+      cU = aU(4831),
+      XU = aU(1482),
+      dU = aU(1484),
+      HU = aU(1423),
+      sU = aU.n(HU),
+      hU = aU(789),
+      DU = aU(428),
+      vU = aU(419),
+      AU = aU(467),
+      nU = aU(1609),
+      MU = aU(3791),
+      KU = aU(2125),
+      VU = aU(5509),
+      bU = aU(7992),
+      CU = aU(5883),
+      rU = aU(2820),
+      TU = aU(2018),
+      fU = aU(4987),
+      WU = aU(28),
+      qU = aU(55623),
+      lU = aU(2116),
+      RU = aU(4186),
+      FU = aU(5874),
+      PU = aU(4129),
+      IU = aU(1932);
+    aU(3828), aU(40427), aU(5890);
+    Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
 
-    function bD(DD, ED) {
-      (0, sD.usePurchasesAllowed)(), (0, jD.g)();
-      const aD = ED && (0, kD.d)(TD.f.id, Date.now());
-      return (0, FD.q)() && (!DD || aD)
+    function ZU(UU, pU) {
+      for (const aU of hU.o) {
+        if (!(0, KU.f)(aU)) continue;
+        UU(aU, "skin" === aU ? "skin_preview" : `${aU}_none`, !1)
+      }
+      pU()
     }
+    aU(6117);
+    var xU = aU(2865),
+      zU = aU(5924),
+      BU = aU(3787),
+      uU = aU(3436),
+      YU = aU(2056),
+      NU = aU(2265);
+    class LU {
+      constructor() {
+        this.slots = new Map, this.before = new Map, this.accountId = null
+      }
+      moveTo(UU) {
+        null !== UU && UU !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = UU)
+      }
+      isFor(UU) {
+        return null === this.accountId || this.accountId === UU
+      }
+      overlay(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return UU.map(((UU, aU) => {
+          var EU, cU;
+          return null !== (EU = null !== (cU = this.slots.get(aU)) && void 0 !== cU ? cU : pU.get(aU)) && void 0 !== EU ? EU : UU
+        }))
+      }
+    }
+    class GU extends uU.b {
+      constructor() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new LU;
+        super("saved outfits", (async pU => {
+          const aU = UU.isFor(pU.whamm),
+            EU = new Map(UU.slots),
+            cU = await YU.e.getSavedOutfits(pU);
+          return aU ? UU.overlay(cU, EU) : cU
+        })), this.unsaved = UU, this.started = !1, this.sending = !1
+      }
+      ensureLoaded() {
+        if (this.started) {
+          if (!this.getState().failed) return
+        } else this.started = !0, this.watchAccount();
+        this.refresh()
+      }
+      save(UU, pU) {
+        var aU, EU;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(UU)) || this.unsaved.before.set(UU, null !== (aU = null === (EU = this.getState().data) || void 0 === EU ? void 0 : EU[UU]) && void 0 !== aU ? aU : {});
+        this.unsaved.slots.set(UU, pU), this.update((aU => aU.map(((aU, EU) => EU === UU ? pU : aU)))), this.sending || this.sendUnsaved()
+      }
+      clear(UU) {
+        this.save(UU, {})
+      }
+      async sendUnsaved() {
+        this.sending = !0;
+        let UU = !1;
+        for (; this.unsaved.slots.size > 0;) {
+          const aU = new Map(this.unsaved.slots);
+          let EU = this.getState().accountId;
+          try {
+            const UU = await dU.userContextManager.getCurrentUserContext();
+            if (EU = UU.whamm, this.unsaved.moveTo(UU.whamm), 0 === this.unsaved.slots.size) {
+              this.refresh();
+              break
+            }
+            const {
+              accountId: pU,
+              data: cU
+            } = this.getState();
+            let XU = cU;
+            pU === UU.whamm && null !== XU || (XU = this.unsaved.overlay(await YU.e.getSavedOutfits(UU)), this.refresh()), await YU.e.setSavedOutfits(UU, XU), this.unsaved.isFor(UU.whamm) && XU.forEach(((UU, pU) => {
+              const EU = this.unsaved.slots.get(pU);
+              void 0 === EU || EU === aU.get(pU) ? this.unsaved.before.delete(pU) : this.unsaved.before.set(pU, UU)
+            }))
+          } catch (pU) {
+            if (console.error("Failed to save outfits", pU), this.getState().accountId === EU && [...this.unsaved.slots].every((UU => {
+                let [pU, EU] = UU;
+                return aU.get(pU) === EU
+              }))) {
+              const pU = [...aU.values()].every(bU.l);
+              NU.k.showMessage({
+                translationKey: pU ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              });
+              const EU = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((UU => UU.map(((UU, pU) => {
+                var aU;
+                return null !== (aU = EU.get(pU)) && void 0 !== aU ? aU : UU
+              })))), UU = !0
+            }
+          }
+          for (const [UU, pU] of aU) this.unsaved.slots.get(UU) === pU && this.unsaved.slots.delete(UU)
+        }
+        this.sending = !1, UU && this.refresh()
+      }
+    }
+    const SU = new GU;
+    var iU = aU(1897),
+      jU = aU(1455);
 
-    function WD(DD) {
+    function eU(UU) {
       let {
-        waitingCount: ED,
-        hasHyperRank: aD,
-        accruing: cD
-      } = DD;
+        wornOutfit: pU,
+        onApply: aU
+      } = UU;
       const {
-        t: sD
-      } = (0, nD.H)(), yD = bD(aD, cD), FD = cD && (0, kD.d)(TD.f.id, Date.now()), jD = (0, VD.d)(yD && FD);
-      if (!yD) return null;
-      const WD = () => {
-          (0, CD.b)({
-            productId: vD.k.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        MD = mD()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: jD
-        });
-      return aD ? (0, eD.jsxs)("div", {
-        className: MD,
-        children: [(0, eD.jsxs)(ID.v, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: WD,
-          children: [SD.e, " ", sD("homePage:giftHyperRank")]
-        }), jD && (0, eD.jsx)(VD.b, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, eD.jsxs)("div", {
-        className: MD,
-        children: [ED > 0 && (0, eD.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === ED ? sD("seasonPass:hyperRewardWaiting") : sD("seasonPass:hyperRewardsWaiting", {
-            count: ED
-          })
-        }), (0, eD.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, eD.jsxs)(ID.v, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              wD("seasonPass")
-            },
-            children: [(0, eD.jsx)(uD.e, {}), " ", sD("homePage:getHyperRank")]
-          }), ED > 0 && (0, eD.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: ED
-          })]
-        }), FD && (0, eD.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, eD.jsxs)(ID.Y, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: sD("homePage:giftHyperRank"),
-            onClick: WD,
-            children: [SD.e, jD ? (0, eD.jsxs)(eD.Fragment, {
-              children: [(0, eD.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", sD("homePage:giftHyperRank")]
-              }), (0, eD.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", sD("general:gift")]
+        t: cU
+      } = (0, nU.J)(), {
+        accountId: dU,
+        data: HU
+      } = (0, uU.f)(SU, !1), {
+        userContext: hU
+      } = (0, XU.d)();
+
+      function DU(UU) {
+        var aU;
+        (0, bU.d)(null !== (aU = SU.getState().data) && void 0 !== aU ? aU : [], pU, UU) ? NU.k.showMessage({
+          translationKey: "homePage:outfitAlreadySaved"
+        }): SU.save(UU, pU)
+      }
+      async function vU(UU, pU) {
+        const aU = await iU.NotificationProvider.showPromptPopup({
+            title: "homePage:deleteOutfitConfirm",
+            confirmText: "general:delete",
+            cancelText: "general:cancel",
+            tone: "destructive"
+          }).getResult(),
+          {
+            accountId: EU,
+            data: cU
+          } = SU.getState();
+        !0 === aU && EU === dU && null !== cU && (0, bU.i)(cU[UU], pU) && SU.clear(UU)
+      }
+      return (0, EU.useEffect)((() => {
+        SU.ensureLoaded()
+      }), []), null === HU || dU !== hU.whamm ? null : (0, jU.jsxs)("div", {
+        className: "CharCustomisationGroup SavedOutfits",
+        children: [(0, jU.jsx)("div", {
+          className: "CharCustomisationGroupLabel",
+          children: cU("homePage:myOutfits")
+        }), (0, jU.jsx)("div", {
+          className: "CharacterPresetsGrid SavedOutfitsGrid",
+          children: HU.map(((UU, EU) => {
+            const XU = (0, bU.l)(UU);
+            return (0, jU.jsxs)("div", {
+              className: sU()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !XU
+              }),
+              children: [(0, jU.jsxs)("div", {
+                ...(0, TU.bb)(),
+                role: XU ? "button" : "link",
+                "data-pad-focusable": !0,
+                className: sU()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: XU,
+                  CharacterPresetCardActive: !XU && (0, bU.e)(UU, pU)
+                }),
+                onClick: () => {
+                  XU ? DU(EU) : aU(UU)
+                },
+                children: [XU && (0, jU.jsxs)(jU.Fragment, {
+                  children: [(0, jU.jsx)(IU.d, {
+                    name: "plus"
+                  }), cU("homePage:saveOutfit")]
+                }), !XU && (0, jU.jsxs)(jU.Fragment, {
+                  children: [(0, jU.jsx)("div", {
+                    className: "SavedOutfitCardPicture",
+                    children: (0, jU.jsx)(BU.e, {
+                      cosmetics: UU
+                    })
+                  }), (0, jU.jsx)(TU.V, {
+                    padSecondaryLabelKey: "homePage:saveOutfit",
+                    stopPropagation: !0,
+                    onClick: () => {
+                      (0, bU.e)(pU, UU) || DU(EU)
+                    },
+                    children: cU("general:save")
+                  })]
+                })]
+              }), !XU && (0, jU.jsx)("button", {
+                type: "button",
+                className: "SavedOutfitDeleteButton",
+                "data-pad-destructive": !0,
+                "aria-label": cU("general:delete"),
+                title: cU("general:delete"),
+                onClick: () => {
+                  vU(EU, UU)
+                },
+                children: (0, jU.jsx)(IU.d, {
+                  name: "trash-can"
+                })
               })]
-            }) : (0, eD.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", sD("general:gift")]
-            })]
-          }), jD && (0, eD.jsx)(VD.b, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
+            }, EU)
+          }))
         })]
       })
     }
+    var QU = aU(153),
+      tU = aU(1901),
+      JU = aU(4122);
 
-    function wD(DD) {
-      (0, kD.d)(TD.f.id, Date.now()) ? (0, CD.b)({
-        productId: vD.k.id,
-        start: "me",
-        source: DD
-      }) : (0, yD.s)({
+    function yU(UU, pU, aU) {
+      if ("cape" === UU) {
+        const {
+          needsSuperRankPerks: UU,
+          rank: EU
+        } = DU.d[pU];
+        return [...UU && !(0, vU.d)(aU) ? [vU.t.rank] : [], ...void 0 === EU || aU.includes(EU) ? [] : [EU]]
+      }
+      return "nameColour" !== UU || (0, QU.id)(aU, pU) ? [] : [vU.t.rank]
+    }
+
+    function kU() {
+      (0, JU.v)({
         mode: "self",
-        source: DD,
+        source: "characterCustomisation",
         openItem: "superRank"
       })
     }
-  },
-  40235: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => CE,
-      h: () => sE,
-      i: () => nE,
-      k: () => vE
-    });
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(5347),
-      vD = aD(3814),
-      nD = aD(409);
-    var sD = aD(1522),
-      ID = aD(1870),
-      uD = aD(5972),
-      yD = aD(5296),
-      SD = aD(5288),
-      CD = aD(6015),
-      FD = aD(1911),
-      jD = aD(1642),
-      VD = aD(3798),
-      eD = aD(5762),
-      bD = aD(1454),
-      WD = aD(5771),
-      wD = aD(2935);
-    const MD = {
-      "Tier 1": 1,
-      "Tier 2": 2,
-      "Tier 3": 3,
-      "Tier 4": 4,
-      "Tier 5": 5
-    };
-    var AD = aD(40067);
-    const PD = 10,
-      ND = 20,
-      GD = 45,
-      tD = 60,
-      KD = 80,
-      HD = {
-        common: [{
-          item: "Cooked Porkchop",
-          amount: 32
-        }, {
-          item: "Steak",
-          amount: 32
-        }, {
-          item: "Block of Coal",
-          amount: 8
-        }, {
-          item: "Iron Bar",
-          amount: 8
-        }, {
-          item: "Block of Iron",
-          amount: 1
-        }, {
-          item: "Firecracker",
-          amount: 16
-        }, {
-          item: "Aura XP Orb",
-          amount: 8
-        }, {
-          item: "Iron Helmet",
-          amount: 1
-        }, {
-          item: "Iron Chestplate",
-          amount: 1
-        }, {
-          item: "Iron Leggings",
-          amount: 1
-        }, {
-          item: "Iron Boots",
-          amount: 1
-        }, {
-          item: "Iron Gauntlets",
-          amount: 1
-        }, {
-          item: "Spiked Boots",
-          amount: 1
-        }, {
-          item: "Iron Pickaxe",
-          amount: 1
-        }, {
-          item: "Iron Axe",
-          amount: 1
-        }, {
-          item: "Iron Spade",
-          amount: 1
-        }, {
-          item: "Iron Sword",
-          amount: 1
-        }, {
-          item: "Iron Hoe",
-          amount: 1
-        }, {
-          item: "Iron Spikes",
-          amount: 4
-        }, {
-          item: "Iron Bow",
-          amount: 1
-        }, {
-          item: "Iron Crossbow",
-          amount: 1
-        }, {
-          item: "Iron Enchanting Table",
-          amount: 1
-        }, {
-          item: "Iron Hang Glider",
-          amount: 1
-        }, {
-          item: "Iron Helmet",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Chestplate",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Leggings",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Boots",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Gauntlets",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Spiked Boots",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Pickaxe",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Axe",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Spade",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Sword",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Hoe",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Bow",
-          amount: 1,
-          enchantAtLevel: PD
-        }, {
-          item: "Iron Crossbow",
-          amount: 1,
-          enchantAtLevel: PD
-        }],
-        uncommon: [{
-          item: "Iron Spear",
-          amount: 1
-        }, {
-          item: "Iron Dagger",
-          amount: 1
-        }, {
-          item: "Iron Club",
-          amount: 1
-        }, {
-          item: "Iron Whip",
-          amount: 1
-        }, {
-          item: "Iron Boomerang",
-          amount: 1
-        }, {
-          item: "Gold Helmet",
-          amount: 1
-        }, {
-          item: "Gold Chestplate",
-          amount: 1
-        }, {
-          item: "Gold Leggings",
-          amount: 1
-        }, {
-          item: "Gold Boots",
-          amount: 1
-        }, {
-          item: "Gold Gauntlets",
-          amount: 1
-        }, {
-          item: "Gold Pickaxe",
-          amount: 1
-        }, {
-          item: "Gold Axe",
-          amount: 1
-        }, {
-          item: "Gold Spade",
-          amount: 1
-        }, {
-          item: "Gold Sword",
-          amount: 1
-        }, {
-          item: "Gold Hoe",
-          amount: 1
-        }, {
-          item: "Gold Spikes",
-          amount: 4
-        }, {
-          item: "Gold Bow",
-          amount: 1
-        }, {
-          item: "Gold Crossbow",
-          amount: 1
-        }, {
-          item: "Gold Enchanting Table",
-          amount: 1
-        }, {
-          item: "Gold Hang Glider",
-          amount: 1
-        }, {
-          item: "Gold Bar",
-          amount: 8
-        }, {
-          item: "Block of Gold",
-          amount: 1
-        }, {
-          item: "Aura XP Orb",
-          amount: 16
-        }, {
-          item: "Gold Watermelon Slice",
-          amount: 16
-        }, {
-          item: "Gold Melon Slice",
-          amount: 16
-        }, {
-          item: "Gold Helmet",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Chestplate",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Leggings",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Boots",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Gauntlets",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Pickaxe",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Axe",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Spade",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Sword",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Hoe",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Bow",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Gold Crossbow",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Iron Spear",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Iron Dagger",
-          amount: 1,
-          enchantAtLevel: ND
-        }, {
-          item: "Iron Whip",
-          amount: 1,
-          enchantAtLevel: ND
-        }],
-        rare: [{
-          item: "Gold Spear",
-          amount: 1
-        }, {
-          item: "Gold Dagger",
-          amount: 1
-        }, {
-          item: "Gold Mace",
-          amount: 1
-        }, {
-          item: "Gold Club",
-          amount: 1
-        }, {
-          item: "Gold Whip",
-          amount: 1
-        }, {
-          item: "Gold Boomerang",
-          amount: 1
-        }, {
-          item: "Diamond Helmet",
-          amount: 1
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1
-        }, {
-          item: "Diamond Leggings",
-          amount: 1
-        }, {
-          item: "Diamond Boots",
-          amount: 1
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1
-        }, {
-          item: "Diamond Axe",
-          amount: 1
-        }, {
-          item: "Diamond Spade",
-          amount: 1
-        }, {
-          item: "Diamond Sword",
-          amount: 1
-        }, {
-          item: "Diamond Hoe",
-          amount: 1
-        }, {
-          item: "Diamond Spikes",
-          amount: 4
-        }, {
-          item: "Diamond Bow",
-          amount: 1
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1
-        }, {
-          item: "Diamond Enchanting Table",
-          amount: 1
-        }, {
-          item: "Diamond Hang Glider",
-          amount: 1
-        }, {
-          item: "Diamond",
-          amount: 8
-        }, {
-          item: "Block of Diamond",
-          amount: 1
-        }, {
-          item: "Aura XP Orb",
-          amount: 32
-        }, {
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Axe",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Spade",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Sword",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Hoe",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Bow",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Gold Spear",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Gold Dagger",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Gold Mace",
-          amount: 1,
-          enchantAtLevel: GD
-        }, {
-          item: "Gold Whip",
-          amount: 1,
-          enchantAtLevel: GD
-        }],
-        epic: [{
-          item: "Diamond Spear",
-          amount: 1
-        }, {
-          item: "Diamond Dagger",
-          amount: 1
-        }, {
-          item: "Diamond Club",
-          amount: 1
-        }, {
-          item: "Diamond Mace",
-          amount: 1
-        }, {
-          item: "Diamond Whip",
-          amount: 1
-        }, {
-          item: "Diamond Boomerang",
-          amount: 1
-        }, {
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Pickaxe",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Axe",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Spade",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Sword",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Hoe",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Bow",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Crossbow",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Spear",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Dagger",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Mace",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Diamond Whip",
-          amount: 1,
-          enchantAtLevel: tD
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1
-        }, {
-          item: "Moonstone Axe",
-          amount: 1
-        }, {
-          item: "Iron Watermelon",
-          amount: 1
-        }],
-        legendary: [{
-          item: "Diamond Helmet",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Diamond Chestplate",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Diamond Leggings",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Diamond Boots",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Diamond Gauntlets",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1
-        }, {
-          item: "Moonstone Axe",
-          amount: 1
-        }, {
-          item: "Moonstone Spear",
-          amount: 1
-        }, {
-          item: "Moonstone Dagger",
-          amount: 1
-        }, {
-          item: "Moonstone Boomerang",
-          amount: 1
-        }, {
-          item: "Moonstone Club",
-          amount: 1
-        }, {
-          item: "Moonstone Mace",
-          amount: 1
-        }, {
-          item: "Moonstone Whip",
-          amount: 1
-        }, {
-          item: "Knight Sword",
-          amount: 1
-        }, {
-          item: "Moonstone",
-          amount: 8
-        }, {
-          item: "Block of Moonstone",
-          amount: 1
-        }, {
-          item: "Moonstone Pickaxe",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Axe",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Spear",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Dagger",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Mace",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Moonstone Whip",
-          amount: 1,
-          enchantAtLevel: KD
-        }, {
-          item: "Knight Sword",
-          amount: 1,
-          enchantAtLevel: KD
-        }]
+
+    function oU(UU, pU, aU, EU) {
+      const cU = UU.find((UU => !(0, vU.i)(vU.p, UU)));
+      if (void 0 === cU) return {
+        title: aU.unlockWithKey,
+        soldRankUnlocks: !0
       };
-
-    function QD(DD) {
-      const ED = HD[DD];
-      return ED.map((DD => ({
-        loot: DD,
-        probability: 1 / ED.length
-      })))
-    }
-    var rD = aD(5785),
-      qD = aD(1559),
-      BD = aD(7871),
-      JD = aD(3132),
-      RD = aD(1435);
-    const XD = new Intl.NumberFormat(qD.e.ENGLISH, {
-      style: "percent",
-      maximumFractionDigits: 1
-    });
-
-    function oD(DD) {
-      return DD > 0 && DD < .001 ? `<${XD.format(.001)}` : XD.format(DD)
-    }
-
-    function LD(DD) {
-      let {
-        open: ED,
-        onToggle: aD
-      } = DD;
-      const {
-        t: cD
-      } = (0, sD.H)();
-      return (0, RD.jsx)(JD.e, {
-        className: "ItemOddsToggle",
-        onClick: aD,
-        children: cD(ED ? "itemOdds:hideOdds" : "itemOdds:seeOdds")
-      })
-    }
-    const xD = (0, cD.memo)((function(DD) {
-      let {
-        note: ED,
-        groups: aD
-      } = DD;
-      const {
-        t: cD
-      } = (0, sD.H)(), mD = (0, BD.d)();
-      return (0, RD.jsxs)("div", {
-        className: "ItemOdds",
-        role: "region",
-        "aria-label": cD("itemOdds:title"),
-        tabIndex: 0,
-        children: [(0, RD.jsx)("p", {
-          className: "ItemOddsNote",
-          children: ED
-        }), (mD ? aD : aD.slice(0, 1)).map((DD => (0, RD.jsxs)("section", {
-          children: [(0, RD.jsx)("h3", {
-            className: "ItemOddsRarity",
-            children: (0, RD.jsx)(rD.e, {
-              tier: DD.rarity
-            })
-          }), void 0 !== DD.note && (0, RD.jsx)("p", {
-            className: "ItemOddsNote",
-            children: DD.note
-          }), (0, RD.jsx)("ul", {
-            className: "ItemOddsItems",
-            children: DD.items.map(((DD, ED) => {
-              let {
-                name: aD,
-                probability: cD
-              } = DD;
-              return (0, RD.jsxs)("li", {
-                children: [(0, RD.jsx)("span", {
-                  children: aD
-                }), (0, RD.jsx)("span", {
-                  className: "ItemOddsChance",
-                  children: oD(cD)
-                })]
-              }, ED)
-            }))
-          })]
-        }, DD.rarity)))]
-      })
-    }));
-
-    function iD(DD) {
-      let {
-        tickets: ED,
-        oddsOpen: aD,
-        onToggleOdds: cD
-      } = DD;
-      return (0, RD.jsxs)("div", {
-        className: "SeasonPassLotteryTickets",
-        children: [(0, RD.jsx)("div", {
-          className: "SeasonPassLotteryTicketCounts",
-          children: ED.map((DD => {
-            let [ED, aD] = DD;
-            return (0, RD.jsxs)("span", {
-              className: "SeasonPassLotteryTicketCount SmallTextBold",
-              children: [aD, " ", (0, RD.jsx)(rD.e, {
-                tier: ED
-              })]
-            }, ED)
-          }))
-        }), (0, RD.jsx)(LD, {
-          open: aD,
-          onToggle: cD
-        })]
-      })
-    }
-
-    function zD(DD) {
-      let {
-        tickets: ED
-      } = DD;
-      const {
-        t: aD
-      } = (0, sD.H)(), mD = (0, cD.useMemo)((() => ED.map((DD => {
-        let [ED] = DD;
-        const cD = function(DD) {
-          const {
-            enchantAtLevel: ED
-          } = HD[DD].find((DD => void 0 !== DD.enchantAtLevel));
-          return (0, AD.h)(ED).flatMap((DD => {
-            let {
-              item: ED,
-              weight: aD
-            } = DD;
-            return aD > 0 ? [{
-              levels: MD[ED],
-              probability: aD
-            }] : []
-          }))
-        }(ED).map((DD => {
-          let {
-            levels: ED,
-            probability: aD
-          } = DD;
-          return `${ED}\xa0(${oD(aD)})`
-        }));
-        return {
-          rarity: ED,
-          note: aD("seasonPassCurrencies:smpLotteryEnchantmentOdds", {
-            odds: cD.join(", ")
-          }),
-          items: QD(ED).map((DD => {
-            let {
-              loot: {
-                item: ED,
-                amount: cD,
-                enchantAtLevel: mD
-              },
-              probability: kD
-            } = DD;
-            const TD = void 0 === mD ? ED : aD("seasonPassCurrencies:smpLotteryEnchantedItem", {
-              item: ED
-            });
-            return {
-              name: 1 === cD ? TD : aD("seasonPassCurrencies:smpLotteryItemAmount", {
-                item: TD,
-                amount: cD
-              }),
-              probability: kD
-            }
-          }))
-        }
-      }))), [ED, aD]);
-      return (0, RD.jsx)(xD, {
-        note: aD("seasonPassCurrencies:smpLotteryOddsNote"),
-        groups: mD
-      })
-    }
-    var fD = aD(6001),
-      lD = aD(2852),
-      hD = aD(2255),
-      YD = aD(4904),
-      UD = aD(2012),
-      pD = aD(7418),
-      gD = aD(39753),
-      ZD = aD(5362),
-      OD = aD(4711);
-
-    function dD(DD) {
-      let {
-        reward: ED
-      } = DD;
-      const {
-        t: aD
-      } = (0, sD.H)(), {
-        userContext: cD
-      } = (0, bD.d)(), mD = (0, OD.b)(), kD = cD.getOwnedCosmeticPacks(), TD = (0, uD.y)(ED);
-      if ("cosmetic" !== ED.kind || null === ED.pack || !kD.includes(ED.pack) || null === TD) return null;
-      const vD = function(DD, ED, aD) {
-        if (0 === Object.keys(aD.cosmetics).length) return null === aD.emote ? null : (0, ZD.v)(DD).includes(aD.emote) ? [] : [
-          ["emote", (0, ZD.g)(DD, aD.emote)]
-        ];
-        return (0, ZD.s)(DD, aD.cosmetics, ED)
-      }(cD, kD, TD);
-      if (null === vD) return null;
-      const nD = 0 === vD.length;
-      return (0, RD.jsxs)(UD.h, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: nD,
-        onClick: () => {
-          (0, gD.d)(cD, vD), mD()
-        },
-        children: [nD && (0, RD.jsx)(FD.e, {
-          name: "check"
-        }), aD(nD ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
-    }
-    var DE = aD(40237),
-      EE = aD(40245),
-      aE = aD(6008);
-
-    function cE(DD) {
-      let {
-        reward: ED,
-        rewardKey: aD,
-        tileState: mD,
-        claiming: kD,
-        hasHyperRank: TD,
-        skipPrice: vD,
-        confirmedSkipPrice: nD,
-        boostChoice: ID,
-        onClaim: uD,
-        closePreview: yD,
-        reopenPreview: SD
-      } = DD;
-      const {
-        t: CD,
-        selectedLanguage: jD
-      } = (0, sD.H)(), VD = (0, lD.usePurchasesAllowed)(), [eD, bD] = (0, cD.useState)(!1), [WD, MD] = (0, cD.useState)(null), AD = (0, cD.useRef)(!1), PD = (0, cD.useRef)(!0), ND = (0, cD.useRef)(aD);
-      ND.current = aD;
-      const {
-        tier: GD
-      } = aD, tD = (0, aE.b)(ED);
-      (0, cD.useEffect)((() => (PD.current = !0, () => {
-        PD.current = !1
-      })), []), (0, cD.useEffect)((() => {
-        null === nD || AD.current || (AD.current = !0, bD(!0), (0, DE.h)(GD, nD).then((DD => {
-          PD.current ? (bD(!1), MD(DD)) : null !== DD && hD.h.showMessage({
-            translationKey: DD
-          })
-        })))
-      }), [nD, GD]);
-      return (0, RD.jsxs)(RD.Fragment, {
-        children: [(0, RD.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === mD && (0, RD.jsx)(dD, {
-            reward: ED
-          }), "claimable" === mD && (0, RD.jsx)(UD.m, {
-            loading: kD,
-            padDefaultFocus: !0,
-            onClick: () => {
-              uD(ID ? "use" : void 0)
-            },
-            children: CD(ID ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== vD || eD) && (0, RD.jsx)(UD.m, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: eD,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== vD && (async DD => {
-                yD();
-                const aD = await (0, DE.e)(CD, jD.code, ED, GD, DD);
-                SD(aD ? DD : null)
-              })(vD)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${GD}:${vD}`
-            },
-            children: (0, RD.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [CD("seasonPass:skipToTier", {
-                tier: GD
-              }), (0, RD.jsx)("span", {
-                children: "\xb7"
-              }), (0, RD.jsx)(YD.f, {
-                amount: null !== vD && void 0 !== vD ? vD : nD
-              })]
-            })
-          }), !TD && VD && (0, RD.jsxs)(UD.v, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              yD(), (0, EE.e)(`seasonPassLocked:${tD}`)
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: tD
-            },
-            children: [(0, RD.jsx)(wD.e, {}), " ", CD("homePage:getHyperRank")]
-          })]
-        }), "claimable" === mD && ID && (0, RD.jsxs)(JD.e, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: kD,
-          onClick: () => {
-            const DD = aD;
-            uD("save").then((ED => {
-              const aD = ND.current;
-              ED && PD.current && aD.tier === DD.tier && aD.track === DD.track && yD()
-            }))
-          },
-          children: [(0, RD.jsx)(pD.b, {}), CD("seasonPass:saveForLater")]
-        }), null !== WD && (0, RD.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, RD.jsx)(FD.e, {
-            name: "triangle-exclamation"
-          }), " ", CD(WD)]
-        })]
-      })
-    }
-    var mE = aD(5351),
-      kE = aD(5707);
-    let TE = null;
-
-    function vE(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      nE((0, RD.jsx)(uE, {
-        reward: DD,
-        rewardKey: ED,
-        confirmedSkipPrice: aD
-      }))
-    }
-
-    function nE(DD) {
-      const ED = ID.NotificationProvider.showCustomPopup({
-        body: DD
-      });
-      TE = ED, ED.getResult().finally((() => {
-        TE === ED && (TE = null)
-      }))
-    }
-
-    function sE() {
-      var DD;
-      null === (DD = TE) || void 0 === DD || DD.tearDownNotification()
-    }
-    const IE = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function uE(DD) {
-      var ED;
-      let {
-        reward: aD,
-        rewardKey: mD,
-        confirmedSkipPrice: vD
-      } = DD;
-      const {
-        t: nD,
-        selectedLanguage: ID
-      } = (0, sD.H)(), {
-        userContext: VD
-      } = (0, bD.d)(), WD = (0, SD.n)("listen"), MD = "loaded" === WD.status ? WD.view : null, AD = (0, uD.F)(aD), PD = (0, cD.useMemo)((() => null === AD ? (0, uD.y)(aD) : null), [aD, AD]), {
-        tier: ND,
-        track: GD
-      } = mD, tD = null !== MD && ND === MD.config.tierCount, KD = null !== (ED = null === MD || void 0 === MD ? void 0 : MD.tileState(mD)) && void 0 !== ED ? ED : null, HD = (0, CD.h)((0, uD.t)(aD)), QD = (0, mE.A)(), rD = (0, cD.useMemo)((() => (0, uD.x)(aD)), [aD]), [qD, BD] = (0, cD.useState)(!1), JD = qD ? rD : null, XD = "superGemBonus" === aD.kind && "claimed" === KD ? aD.bundleSku : null, {
-        bonuses: oD,
-        loading: LD
-      } = (0, kE.d)(null !== XD), xD = null === XD ? void 0 : oD.get(XD), lD = (null === xD || void 0 === xD ? void 0 : xD.track) === GD ? "held" : KD;
-      return (0, RD.jsxs)("div", {
-        className: kD()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${GD}`, {
-          SeasonPassRewardPreviewFinal: tD,
-          SeasonPassRewardPreviewLottery: null !== rD
-        }),
-        children: [(0, RD.jsx)(jD.e, {
-          children: (0, uD.q)(aD, nD, ID.code)
-        }), (0, RD.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, RD.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: nD("seasonPass:previewTier", {
-              tier: ND
-            })
-          }), (0, RD.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === GD ? (0, RD.jsx)(wD.e, {}) : (0, RD.jsx)(FD.e, {
-              name: "star"
-            }), nD("hyper" === GD ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), tD && (0, RD.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: nD("seasonPass:finalReward")
-          })]
-        }), (0, RD.jsxs)("div", {
-          className: kD()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== HD.src
-          }),
-          style: null !== HD.src ? {
-            "--previewGameArt": `url("${HD.src}")`
-          } : void 0,
-          children: [null !== AD && (0, RD.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, RD.jsx)(eD.e, {
-              profileEffect: AD,
-              name: VD.getPlayerName(),
-              cosmetics: VD.getPlayerCosmetics()
-            })
-          }), null !== PD && (0, RD.jsx)(CE, {
-            outfit: PD
-          }), null !== JD && (0, RD.jsx)(zD, {
-            tickets: JD
-          }), null === AD && null === PD && null === JD && (0, RD.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, RD.jsx)(fD.c, {
-              reward: aD
-            })
-          })]
-        }), null !== rD && (0, RD.jsx)(iD, {
-          tickets: rD,
-          oddsOpen: qD,
-          onToggleOdds: () => {
-            BD(!qD)
+      if ("youtuber" === cU) return {
+        title: "homePage:youtuberCape",
+        subtitle: "homePage:youtuberCapeHow",
+        textOpts: {
+          subtitle: {
+            tierRank: EU
           }
-        }), null !== MD && null !== KD && "empty" !== KD && (0, RD.jsxs)(RD.Fragment, {
-          children: [!LD && null !== lD && "empty" !== lD && (0, RD.jsxs)("div", {
-            className: kD()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${lD}`),
-            children: [(0, RD.jsx)(FD.e, {
-              name: IE[lD]
-            }), yE(nD, MD, mD, lD, aD)]
-          }), (0, RD.jsx)(cE, {
-            reward: aD,
-            rewardKey: mD,
-            tileState: KD,
-            claiming: "loaded" === WD.status && WD.claimingKeys.has((0, yD.w)(mD)),
-            hasHyperRank: MD.state.hasHyperRank,
-            skipPrice: (0, yD.q)(MD) && ("free" === GD || MD.state.hasHyperRank) ? (0, TD.l)(MD.config, MD.state.xp, ND) : null,
-            confirmedSkipPrice: vD,
-            boostChoice: (0, yD.t)(aD, MD, QD),
-            onClaim: DD => SD.e.claim(mD, DD),
-            closePreview: sE,
-            reopenPreview: DD => {
-              vE(aD, mD, DD)
-            }
-          })]
-        })]
-      })
-    }
-
-    function yE(DD, ED, aD, cD, mD) {
-      let {
-        tier: kD,
-        track: TD
-      } = aD;
-      const vD = "hyper" === TD && !ED.state.hasHyperRank;
-      switch (cD) {
-        case "held":
-          return "superGemBonus" === mD.kind ? DD("superGemBonuses:previewHeld", {
-            bonus: mD.bonusGems.toLocaleString()
-          }) : DD("seasonPass:claimed");
-        case "claimed":
-          return DD("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === mD.kind ? DD("superGemBonuses:previewClaimable") : DD("seasonPass:previewClaimable");
-        case "needsHyper":
-          return DD("seasonPass:previewNeedsHyper");
-        default:
-          return (0, yD.q)(ED) ? DD(vD ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: kD
-          }) : DD("seasonPass:seasonOver")
+        },
+        soldRankUnlocks: !1
+      };
+      const XU = {
+        rank: DU.f[cU].chatTag[0].str
+      };
+      return {
+        title: "homePage:creatorCape",
+        subtitle: pU.some(DU.j) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+        textOpts: {
+          title: XU,
+          subtitle: {
+            ...XU,
+            tierRank: EU
+          }
+        },
+        soldRankUnlocks: !1
       }
     }
 
-    function SE(DD) {
-      return void 0 !== DD && !((ED = DD).endsWith("_none") || ED === nD.h);
-      var ED
-    }
-
-    function CE(DD) {
+    function gU(UU) {
       let {
-        outfit: ED,
-        fallback: aD
-      } = DD;
+        rX: pU,
+        TX: aU,
+        missingRanks: EU,
+        playerRanks: cU,
+        canBuy: XU,
+        closePopup: dU
+      } = UU;
       const {
-        userContext: mD
-      } = (0, bD.d)(), kD = (0, cD.useRef)(null), {
-        previewEmote: TD,
-        playEmote: nD
-      } = (0, WD.i)(), [sD, ID] = (0, cD.useState)(!1), uD = ED.emote, yD = SE(ED.cosmetics.cape) || SE(ED.cosmetics.back) ? vD.d.showcase.yaw : null;
-      return sD && void 0 !== aD ? aD : (0, RD.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, RD.jsx)(VD.d, {
-          ref: kD,
-          framing: "showcase",
-          forcedCosmetics: ED.cosmetics,
-          turntableFromYaw: yD,
-          nn: TD.id,
-          emotePlaySeq: TD.seq,
-          onReady: () => {
-            var DD, ED;
-            null === (DD = kD.current) || void 0 === DD || DD.resetCamera(), null === (ED = kD.current) || void 0 === ED || ED.setAllCosmetics(mD.getPlayerCosmetics())
-          },
-          onDrawn: () => {
-            null !== uD && nD(uD)
-          },
-          onSetupFailed: () => {
-            ID(!0)
+        t: HU
+      } = (0, nU.J)(), sU = (0, fU.q)(Date.now()), hU = vU.p.find((UU => cU.includes(UU.rank))), DU = HU((void 0 === hU ? sU : (0, fU.k)(hU.id)).nameKey), {
+        title: AU,
+        subtitle: MU,
+        textOpts: KU,
+        soldRankUnlocks: VU
+      } = oU(EU, cU, sU, DU), bU = XU && VU;
+      return (0, jU.jsx)(tU.i, {
+        className: "RankLockedCosmeticPopup",
+        title: AU,
+        subtitle: MU,
+        textOpts: KU,
+        confirm: bU ? {
+          text: "general:getItNow",
+          onClick: () => {
+            dU(), kU()
           }
+        } : {
+          text: "general:ok",
+          onClick: dU
+        },
+        cancel: bU ? {
+          text: "general:cancel",
+          onClick: dU
+        } : void 0,
+        children: (0, jU.jsx)("div", {
+          className: "RankLockedCosmeticPicture",
+          children: (0, jU.jsx)(zU.c, {
+            rX: pU,
+            TX: aU
+          })
         })
       })
     }
-  },
-  40237: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => yD,
-      h: () => SD
-    });
-    aD(6159);
-    var cD = aD(70),
-      mD = aD(2040),
-      kD = aD(5435),
-      TD = aD(5972),
-      vD = aD(5288),
-      nD = aD(5518),
-      sD = aD(6001),
-      ID = aD(1435);
+    var mU = aU(40021),
+      wU = aU(5483);
 
-    function uD(DD) {
+    function OU(UU, pU) {
+      const aU = (0, MU.k)(UU, pU);
+      return void 0 === (null === aU || void 0 === aU ? void 0 : aU.colourGroup) ? null : `${aU.cosmeticPack}_${UU}_${aU.colourGroup}`
+    }
+
+    function Up(UU, pU) {
+      const aU = new Set,
+        EU = new Set,
+        cU = new Set;
+      for (const XU of Object.keys(MU.e[UU])) {
+        const dU = OU(UU, XU);
+        null !== dU && ((0, wU.u)(UU, XU, pU) ? (EU.add(dU), (0, wU.z)((0, MU.k)(UU, XU).cosmeticPack, pU) || cU.add(dU)) : aU.add(dU))
+      }
+      for (const XU of aU) EU.has(XU) && cU.add(XU);
+      return cU
+    }
+
+    function pp(UU, pU, aU) {
+      var EU;
+      const cU = (0, MU.k)(UU, pU);
+      if (void 0 === (null === cU || void 0 === cU ? void 0 : cU.colourGroup)) return null;
+      const XU = null === (EU = lU.b[cU.cosmeticPack].colourGroups) || void 0 === EU ? void 0 : EU[cU.colourGroup];
+      return !0 !== (null === XU || void 0 === XU ? void 0 : XU.showSwatchSelector) || aU.has(OU(UU, pU)) ? null : XU
+    }
+
+    function ap(UU, pU, aU) {
+      return pp(UU, pU, Up(UU, aU))
+    }
+
+    function Ep(UU, pU, aU, EU) {
+      return !(0, wU.u)(UU, pU, aU) || EU && null !== (0, wU.o)(UU, pU, aU)
+    }
+
+    function cp(UU, pU, aU, EU) {
+      const cU = Up(UU, pU),
+        XU = [],
+        dU = Object.keys(MU.e[UU]).sort(((pU, aU) => {
+          var EU, cU, XU, dU;
+          return (null !== (EU = null === (cU = (0, MU.k)(UU, pU)) || void 0 === cU ? void 0 : cU.clientIdx) && void 0 !== EU ? EU : 0) - (null !== (XU = null === (dU = (0, MU.k)(UU, aU)) || void 0 === dU ? void 0 : dU.clientIdx) && void 0 !== XU ? XU : 0)
+        }));
+      for (const sU of dU) {
+        var HU;
+        if (!Ep(UU, sU, pU, aU)) continue;
+        const dU = pp(UU, sU, cU),
+          hU = (0, MU.g)(sU);
+        if (null === dU || !hU) {
+          XU.push({
+            TX: sU,
+            hasColours: !1
+          });
+          continue
+        }
+        const DU = (0, lU.h)(dU.colours),
+          vU = null !== (HU = EU[OU(UU, sU)]) && void 0 !== HU ? HU : DU;
+        (null === (0, MU.k)(UU, `${UU}_${hU[0]}_${vU}`) ? DU : vU).toString() === hU[1].toString() && XU.push({
+          TX: sU,
+          hasColours: !0
+        })
+      }
+      return XU
+    }
+    var Xp = aU(40321),
+      dp = aU(3799),
+      Hp = aU(5915),
+      sp = aU(1906);
+
+    function hp(UU) {
       let {
-        cancel: ED
-      } = DD;
-      const aD = null === (0, vD.h)();
-      return (0, cD.useEffect)((() => {
-        aD && ED()
-      }), [aD]), null
+        emotes: pU,
+        equippedEmoteIds: aU,
+        ownedPacks: EU,
+        onUpdateLoadout: cU,
+        onEmoteSelected: XU,
+        onEquipPreviewSkin: dU
+      } = UU;
+      const {
+        t: HU
+      } = (0, nU.J)(), DU = new Set(aU), vU = aU.length >= hU.j;
+
+      function AU(UU) {
+        DU.has(UU) ? cU(aU.filter((pU => pU !== UU))) : vU || cU([...aU, UU])
+      }
+      return (0, jU.jsxs)(jU.Fragment, {
+        children: [!1, (0, jU.jsxs)("div", {
+          className: "EmoteLoadoutSummary",
+          children: [(0, jU.jsx)("span", {
+            className: "EmoteLoadoutSummaryText SmallTextBold",
+            children: HU("emotes:equippedCount", {
+              count: aU.length,
+              max: hU.j
+            })
+          }), (0, jU.jsx)("span", {
+            className: "EmoteLoadoutSummaryHint SmallTextLight",
+            children: HU("emotes:loadoutHint")
+          })]
+        }), (0, jU.jsx)("div", {
+          className: "CharCustomisationSectionItems",
+          children: pU.map((UU => {
+            var pU, cU;
+            let {
+              TX: dU
+            } = UU;
+            const hU = dU,
+              DU = aU.indexOf(hU),
+              nU = -1 !== DU,
+              MU = (0, wU.u)("emote", hU, EU),
+              KU = MU || !nU && vU;
+            return (0, jU.jsxs)("div", {
+              className: sU()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: nU
+              }),
+              "data-click-sound": "on",
+              onClick: () => {
+                XU(hU)
+              },
+              children: [(0, jU.jsxs)("div", {
+                className: "CharCustomPart EmoteCustomPart",
+                children: [(0, jU.jsx)("div", {
+                  className: "EmoteCustomPartIcon",
+                  style: {
+                    backgroundImage: `url(${(0,Hp.i)("emote",hU)})`
+                  },
+                  "aria-hidden": !0
+                }), (0, jU.jsx)("span", {
+                  className: "EmoteCustomPartLabel SmallTextBold",
+                  children: null !== (pU = null === (cU = (0, dp.g)(hU)) || void 0 === cU ? void 0 : cU.displayName) && void 0 !== pU ? pU : hU
+                })]
+              }), (0, jU.jsxs)("div", {
+                className: "EmoteCustomPartToggleContainer",
+                children: [nU && (0, jU.jsx)("span", {
+                  className: "EmoteCustomPartSlotBadge",
+                  children: DU + 1
+                }), MU && (0, jU.jsx)(IU.d, {
+                  name: "lock",
+                  className: "LockedCosmeticIcon"
+                }), (0, jU.jsx)(sp.g, {
+                  tooltipInner: (0, jU.jsx)(jU.Fragment, {
+                    children: HU(nU ? "general:remove" : "general:add")
+                  }),
+                  delayShow: 0,
+                  delayHide: 0,
+                  children: (0, jU.jsx)("div", {
+                    className: sU()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: KU,
+                      EmoteCustomPartToggleEquipped: nU
+                    }),
+                    "data-click-sound": KU ? "off" : "on",
+                    onClick: UU => {
+                      UU.stopPropagation(), KU || AU(hU)
+                    },
+                    children: (0, jU.jsx)(IU.d, {
+                      name: nU ? "minus" : "plus",
+                      "aria-hidden": !0
+                    })
+                  })
+                })]
+              })]
+            }, hU)
+          }))
+        })]
+      })
+    }
+    var Dp = aU(1651);
+
+    function vp(UU) {
+      var pU;
+      let {
+        rX: aU,
+        TX: EU,
+        colourGroup: cU,
+        onPickColour: XU
+      } = UU;
+      const dU = null === (pU = (0, MU.g)(EU)) || void 0 === pU ? void 0 : pU[1].toString(),
+        HU = cU.colours.map(((UU, pU) => ({
+          colour: UU,
+          index: pU
+        }))).sort(((UU, pU) => UU.colour.order - pU.colour.order));
+      return (0, jU.jsxs)(Dp.e, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        className: "CharCustomisationPiecePanel",
+        children: [(0, jU.jsx)(IU.d, {
+          className: "CharCustomisationPiecePanelIcon",
+          name: AU.Q[aU]
+        }), (0, jU.jsx)("div", {
+          className: "CharCustomisationPiecePanelColours",
+          children: HU.map((UU => {
+            let {
+              colour: pU,
+              index: aU
+            } = UU;
+            return (0, jU.jsx)("button", {
+              type: "button",
+              "data-pad-focusable": !0,
+              "aria-label": `${aU+1}`,
+              className: sU()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: dU === aU.toString()
+              }),
+              style: {
+                backgroundColor: `rgb(${pU.rbg.join(",")})`
+              },
+              onClick: () => {
+                XU(aU)
+              }
+            }, pU.rbg.join())
+          }))
+        })]
+      })
+    }
+    var Ap = aU(46355),
+      np = aU(7609);
+
+    function Mp(UU) {
+      let {
+        name: pU
+      } = UU;
+      const {
+        t: aU
+      } = (0, nU.J)(), {
+        clientEscMenuOptions: EU
+      } = (0, WU.o)(["clientEscMenuOptions"]), cU = EU.ownCosmeticsInFirstPerson;
+      return (0, jU.jsxs)("label", {
+        className: "CharCustomisationFirstPersonToggle",
+        children: [aU("general:showInFirstPerson"), (0, jU.jsx)(np.b, {
+          checked: (0, Ap.d)(cU, pU),
+          onChange: UU => {
+            WU.e.setClientEscMenuOptions({
+              ownCosmeticsInFirstPerson: {
+                ...cU,
+                [pU]: UU.target.checked
+              }
+            })
+          }
+        })]
+      })
+    }
+    var Kp = aU(5847),
+      Vp = aU(4937);
+    const bp = {
+      skin: "homePage:getTriedOnSkin",
+      hat: "homePage:getTriedOnHat",
+      head: "homePage:getTriedOnHead",
+      eyebrows: "homePage:getTriedOnEyebrows",
+      eyes: "homePage:getTriedOnEyes",
+      back: "homePage:getTriedOnBack",
+      body: "homePage:getTriedOnBody",
+      legs: "homePage:getTriedOnLegs",
+      shoes: "homePage:getTriedOnShoes",
+      cape: "homePage:getTriedOnCape",
+      nameColour: "homePage:getTriedOnNameColour",
+      profileEffect: "homePage:getTriedOnProfileEffect",
+      emote: "homePage:getTriedOnEmote",
+      pet: "homePage:getTriedOnPet",
+      aura: "homePage:getTriedOnAura",
+      hands: "homePage:getTriedOnHands",
+      walk: "homePage:getTriedOnWalk"
+    };
+
+    function Cp(UU) {
+      let {
+        get: {
+          kind: pU,
+          pack: aU
+        }
+      } = UU;
+      const {
+        t: EU
+      } = (0, nU.J)();
+      return (0, jU.jsxs)(TU.J, {
+        className: "CharCustomisationGet",
+        onClick: () => {
+          (0, Kp.g)(aU, "triedOnGet")
+        },
+        children: [(0, jU.jsx)(IU.d, {
+          name: "store"
+        }), "characters" === pU ? EU("homePage:getPack", {
+          name: (0, Vp.h)(aU)
+        }) : EU(bp[pU])]
+      })
+    }
+    var rp = aU(5489);
+
+    function Tp(UU, pU) {
+      return Object.entries(pU).some((pU => {
+        let [aU, EU] = pU;
+        return (0, rp.d)(UU, aU, EU)
+      }))
     }
 
-    function yD(DD, ED, aD, cD, mD) {
-      return (0, nD.j)(DD("seasonPass:skipTitle"), (mD => (0, ID.jsxs)(ID.Fragment, {
-        children: [(0, ID.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, ID.jsx)(sD.c, {
-            reward: aD
+    function fp(UU) {
+      let {
+        locked: pU,
+        children: aU
+      } = UU;
+      return pU ? (0, jU.jsx)(Wp, {
+        children: aU
+      }) : aU
+    }
+
+    function Wp(UU) {
+      var pU;
+      let {
+        children: aU
+      } = UU;
+      const {
+        t: EU
+      } = (0, nU.J)(), {
+        userContext: cU
+      } = (0, XU.d)(), dU = null !== (pU = cU.dailyDrop) && void 0 !== pU && pU.hidden ? EU("dailyDrop:lockedFromHidden") : EU("dailyDrop:lockedFrom");
+      return (0, jU.jsx)(sp.g, {
+        tooltipInner: (0, jU.jsx)(jU.Fragment, {
+          children: dU
+        }),
+        children: aU
+      })
+    }
+    var qp = aU(40312);
+    const lp = (0, EU.memo)((function(UU) {
+      var pU, aU, HU, uU, YU, NU;
+      let {
+        sections: LU,
+        jump: GU,
+        onSectionShown: SU
+      } = UU;
+      const {
+        t: QU
+      } = (0, nU.J)(), {
+        userContext: tU,
+        isUserContextUpdating: JU
+      } = (0, XU.d)(), oU = (0, cU.e)(), {
+        gameState: Up
+      } = (0, WU.o)(["gameState"]), pp = (0, qp.k)(tU), [Ep, dp] = (0, EU.useState)(null !== (pU = null === pp || void 0 === pp ? void 0 : pp.triedOn) && void 0 !== pU ? pU : {}), [Hp, sp] = (0, EU.useState)(null !== (aU = null === pp || void 0 === pp ? void 0 : pp.colourIdx) && void 0 !== aU ? aU : {}), [Dp, np] = (0, EU.useState)(null !== (HU = null === pp || void 0 === pp ? void 0 : pp.clicked) && void 0 !== HU ? HU : null), {
+        previewEmote: Kp,
+        triggerEmote: Vp
+      } = (0, CU.f)(), bp = (0, EU.useRef)(hU.o.reduce(((UU, pU) => (UU[pU] = (0, VU.b)(pU), UU)), {})), Wp = (0, EU.useRef)(!1), lp = (0, EU.useRef)(null), {
+        listRef: Rp,
+        listProps: Fp,
+        isSectionDrawn: Pp,
+        sectionRef: Ip,
+        scrollTop: Zp
+      } = (0, Xp.f)(LU, GU, SU, null !== (uU = null === pp || void 0 === pp ? void 0 : pp.scrollTop) && void 0 !== uU ? uU : null);
+      (0, qp.m)(tU, {
+        triedOn: Ep,
+        clicked: Dp,
+        colourIdx: Hp
+      }, Zp);
+      const [xp, zp] = (0, EU.useState)(!1), Bp = (0, EU.useRef)(null), Yp = (0, EU.useRef)(null);
+
+      function Np() {
+        null !== Bp.current && (clearTimeout(Bp.current), Bp.current = null);
+        const UU = Yp.current;
+        null !== UU && (Yp.current = null, (0, mU.b)(tU, [
+          ["emote", UU]
+        ]))
+      }
+
+      function Lp(UU, pU, aU) {
+        var EU;
+        bp.current = {
+          ...bp.current,
+          [UU]: pU
+        }, oU(), aU && (0, mU.b)(tU, [
+          [UU, pU]
+        ]);
+        const cU = (0, MU.g)(pU),
+          XU = OU(UU, pU);
+        cU && null !== XU && sp((UU => ({
+          ...UU,
+          [XU]: parseInt(cU[1])
+        }))), null !== (EU = lp.current) && void 0 !== EU && EU.isReady() && lp.current.updateCosmetic(UU, pU)
+      }
+
+      function Gp(UU) {
+        (0, bU.e)(UU, Ep) ? dp({}): dp({
+          ...UU
+        })
+      }
+
+      function Sp(UU) {
+        dp((pU => {
+          const aU = {
+            ...pU
+          };
+          return delete aU[UU], aU
+        }))
+      }
+
+      function ip(UU) {
+        Object.keys(Ep).length > 0 && dp({});
+        const pU = (0, wU.m)(UU, bp.current, jp, Qp);
+        for (const [aU, EU] of pU) Lp(aU, EU, !1);
+        pU.length > 0 && (0, mU.b)(tU, pU)
+      }(0, rU.b)("cosmeticsUpdated", (UU => {
+        let pU = !1;
+        for (const {
+            local: aU,
+            rX: EU,
+            TX: cU
+          }
+          of UU) {
+          if (!aU) return;
+          pU = !0, Wp.current || Lp(EU, cU, !1), oU()
+        }
+        pU && (Wp.current = !0)
+      })), (0, EU.useEffect)((() => {
+        if (!JU) {
+          for (const [UU, pU] of Object.entries(tU.getPlayerCosmetics())) Lp(UU, pU, !1);
+          oU()
+        }
+      }), [JU]), (0, EU.useEffect)((() => () => {
+        Np()
+      }), []);
+      const jp = tU.getOwnedCosmeticPacks(),
+        ep = (0, rp.c)(tU.dailyDrop, jp),
+        Qp = (UU, pU) => (0, rp.d)(ep, UU, pU),
+        tp = (UU, pU) => (0, wU.u)(UU, pU, jp) || Qp(UU, pU),
+        Jp = (0, xU.usePurchasesAllowed)(),
+        yp = (0, EU.useMemo)((() => {
+          const UU = new Map;
+          for (const pU of LU) "characters" !== pU && UU.set(pU, cp(pU, jp, Jp, Hp));
+          return UU
+        }), [LU, jp, Jp, Hp]),
+        kp = tU.getPlayerRanks(),
+        op = tU === dU.NULL_USER_CONTEXT ? "" : tU.getPlayerName(),
+        gp = null !== (YU = null !== (NU = Ep.nameColour) && void 0 !== NU ? NU : tU.getPlayerCosmetics().nameColour) && void 0 !== YU ? YU : DU.b,
+        mp = (0, EU.useMemo)((() => ({
+          name: op,
+          ranks: kp,
+          nameColour: gp
+        })), [op, kp, gp]),
+        wp = Object.entries(KU.c).filter((UU => {
+          let [pU, aU] = UU;
+          const EU = lU.b[aU.cosmeticPack],
+            cU = (0, RU.B)(aU.cosmetics, jp) || (0, wU.D)(aU.cosmetics, jp),
+            XU = void 0 !== (0, wU.f)(pU);
+          return !!(EU.clientSelectable || XU || cU) && !((EU.purchasable || XU) && !cU && !Jp)
+        })),
+        Op = "piece" === (null === Dp || void 0 === Dp ? void 0 : Dp.kind) ? Dp : null,
+        Ua = null !== Op && Ep[Op.rX] === Op.TX,
+        pa = null !== Op && !Ua && bp.current[Op.rX] === Op.TX,
+        aa = null === Op ? null : ap(Op.rX, Op.TX, jp),
+        Ea = (Ua || pa) && null !== aa ? Op : null,
+        ca = Jp && null !== Dp ? (0, wU.g)(Dp, jp) : null;
+
+      function Xa(UU, pU) {
+        let {
+          rX: aU,
+          TX: EU
+        } = UU;
+        const cU = `${aU}_${(0,MU.g)(EU)[0]}_${pU}`;
+        sp((UU => ({
+          ...UU,
+          [OU(aU, EU)]: pU
+        }))), np({
+          kind: "piece",
+          rX: aU,
+          TX: cU
+        }), tp(aU, cU) ? dp((UU => ({
+          ...UU,
+          [aU]: cU
+        }))) : (Ep[aU] && Sp(aU), Lp(aU, cU, !0))
+      }
+
+      function da(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const EU = pU === bp.current[UU],
+          cU = Ep[UU] === pU,
+          XU = (0, wU.u)(UU, pU, jp),
+          dU = !XU && (0, rp.d)(ep, UU, pU),
+          HU = XU || dU,
+          hU = HU || EU ? [] : yU(UU, pU, kp),
+          DU = 0 === hU.length;
+        return (0, jU.jsx)(fp, {
+          locked: dU,
+          children: (0, jU.jsxs)("div", {
+            "data-pad-focusable": !0,
+            className: sU()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: EU && !cU,
+              TryingOnCharCustomPartWrapper: cU,
+              DisabledCharCustomPartWrapper: !DU,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === UU
+            }),
+            onClick: () => {
+              if (!DU) return aU = {
+                rX: UU,
+                TX: pU,
+                missingRanks: hU,
+                playerRanks: kp,
+                canBuy: Jp
+              }, void iU.NotificationProvider.showCustomPopup({
+                body: UU => (0, jU.jsx)(gU, {
+                  ...aU,
+                  closePopup: UU
+                }),
+                disableExitButton: !0
+              });
+              var aU;
+              if (np({
+                  kind: "piece",
+                  rX: UU,
+                  TX: pU
+                }), HU) dp((aU => {
+                if (aU[UU] === pU) {
+                  const pU = {
+                    ...aU
+                  };
+                  return delete pU[UU], pU
+                }
+                return {
+                  ...aU,
+                  [UU]: pU
+                }
+              }));
+              else {
+                var EU;
+                if (Ep[UU] && Sp(UU), pU === bp.current[UU]) return;
+                (xp || null !== (EU = lp.current) && void 0 !== EU && EU.isReady()) && Lp(UU, pU, !0)
+              }
+            },
+            children: ["profileEffect" === UU && (0, jU.jsx)(FU.e, {
+              profileEffect: pU,
+              name: tU.getPlayerName(),
+              cosmetics: tU.getPlayerCosmetics()
+            }), "profileEffect" !== UU && (0, jU.jsx)(zU.c, {
+              rX: UU,
+              TX: pU
+            }), HU && (0, jU.jsx)(IU.d, {
+              name: "lock",
+              className: "LockedCosmeticIcon"
+            }), aU && (0, jU.jsx)(IU.d, {
+              name: "palette",
+              className: "CharCustomPartColoursIcon"
+            })]
           })
-        }), (0, ID.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, ID.jsx)("b", {
-            children: DD("seasonPass:skipCardTitle", {
-              tier: cD
-            })
-          }), (0, ID.jsx)("span", {
-            children: DD("seasonPass:skipCardDetail", {
-              reward: (0, TD.q)(aD, DD, ED)
-            })
+        }, pU)
+      }
+
+      function Ha(UU) {
+        return (0, jU.jsxs)(jU.Fragment, {
+          children: [("cape" === UU || "nameColour" === UU) && !(0, vU.d)(kp) && (0, jU.jsxs)("div", {
+            className: "CharCustomisationBodyHeader",
+            children: [(0, jU.jsx)(fU.h, {}), QU((0, fU.q)(Date.now()).unlockWithKey), Jp && (0, jU.jsx)(TU.j, {
+              onClick: () => {
+                kU()
+              },
+              children: QU("general:getItNow")
+            })]
+          }), "characters" === UU && (0, jU.jsxs)(jU.Fragment, {
+            children: [!1, (0, jU.jsx)(eU, {
+              wornOutfit: (0, bU.p)(bp.current),
+              onApply: UU => {
+                ip(UU)
+              }
+            }), (0, jU.jsx)("div", {
+              className: "CharacterPresetsGrid",
+              children: wp.map((UU => {
+                let [pU, aU] = UU;
+                const {
+                  cosmetics: EU
+                } = aU, cU = (0, KU.d)(aU), XU = (0, wU.x)(EU, jp), dU = !XU && Tp(ep, EU), HU = XU || dU, hU = (0, bU.e)(cU, Ep), DU = !hU && (0, bU.e)(EU, bp.current);
+                return (0, jU.jsx)(fp, {
+                  locked: dU,
+                  children: (0, jU.jsxs)("div", {
+                    "data-pad-focusable": !0,
+                    className: sU()("CharacterPresetCard", {
+                      CharacterPresetCardActive: DU,
+                      CharacterPresetCardTryingOn: hU
+                    }),
+                    onClick: () => {
+                      np({
+                        kind: "characters",
+                        setName: pU
+                      }), HU && !(0, wU.D)(EU, jp) ? Gp(cU) : ip(cU)
+                    },
+                    children: [(0, jU.jsx)("div", {
+                      className: "CharacterPresetCardPreview",
+                      style: {
+                        backgroundImage: `url(${(0,PU.g)(pU)})`
+                      }
+                    }), HU && (0, jU.jsx)(IU.d, {
+                      name: "lock",
+                      className: "LockedCosmeticIcon"
+                    })]
+                  })
+                }, pU)
+              }))
+            }), wp.map((UU => {
+              let [pU, {
+                cosmetics: aU
+              }] = UU;
+              return (0, wU.D)(aU, jp) && (0, jU.jsx)("div", {
+                className: "CharCustomisationSectionItems",
+                children: (0, wU.c)(aU).map((UU => {
+                  let [pU, aU] = UU;
+                  return da(pU, aU)
+                }))
+              }, pU)
+            }))]
+          }), "emote" === UU && (0, jU.jsx)(hp, {
+            emotes: yp.get("emote"),
+            equippedEmoteIds: (0, wU.p)(bp.current.emote, jp, Qp),
+            ownedPacks: jp,
+            onUpdateLoadout: UU => {
+              const pU = (0, VU.g)(UU);
+              var aU;
+              bp.current = {
+                ...bp.current,
+                emote: pU
+              }, tU.setPlayerCosmetics("emote", pU), oU(), aU = pU, Yp.current = aU, null !== Bp.current && clearTimeout(Bp.current), Bp.current = setTimeout(Np, 350)
+            },
+            onEmoteSelected: UU => {
+              Vp(UU), np({
+                kind: "piece",
+                rX: "emote",
+                TX: UU
+              })
+            },
+            onEquipPreviewSkin: () => {
+              ZU(Lp, oU)
+            }
+          }), "characters" !== UU && "emote" !== UU && (pU = UU, (0, jU.jsxs)(jU.Fragment, {
+            children: [!1, (0, jU.jsx)("div", {
+              className: sU()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === pU
+              }),
+              children: yp.get(pU).map((UU => {
+                let {
+                  TX: aU,
+                  hasColours: EU
+                } = UU;
+                return da(pU, aU, EU)
+              }))
+            })]
+          }))]
+        });
+        var pU
+      }
+      return (0, jU.jsx)("div", {
+        className: "CharCustomisationBody",
+        children: (0, jU.jsxs)("div", {
+          className: "CharCustomisationBodyInner",
+          children: [(0, jU.jsxs)("div", {
+            className: "CharCustomisationPreviewColumn",
+            children: [xp && (0, jU.jsx)("div", {
+              className: "CharCustomisationPreview CharCustomisationPreviewFallback",
+              children: (0, jU.jsx)(BU.e, {
+                cosmetics: {
+                  ...bp.current,
+                  ...Ep
+                }
+              })
+            }), !xp && (0, jU.jsx)(qU.CharacterPreview, {
+              ref: lp,
+              forcedCosmetics: Ep,
+              rs: Kp.id,
+              emotePlaySeq: Kp.seq,
+              nametag: mp,
+              ip: !0,
+              loadingOutfit: tU.getPlayerCosmetics(),
+              onReady: () => {
+                for (const UU of hU.o) Lp(UU, bp.current[UU], !1)
+              },
+              onDrawn: () => {},
+              onSetupFailed: () => {
+                zp(!0)
+              }
+            }), null !== Ea && (0, jU.jsx)(vp, {
+              rX: Ea.rX,
+              TX: Ea.TX,
+              colourGroup: aa,
+              onPickColour: UU => {
+                Xa(Ea, UU)
+              }
+            }), null !== ca && (0, jU.jsx)("div", {
+              className: "CharCustomisationPreviewActions",
+              children: (0, jU.jsx)(Cp, {
+                get: ca
+              })
+            })]
+          }), (0, jU.jsx)("div", {
+            ref: Rp,
+            className: "CharCustomisPartSelectorWrapper",
+            ...Fp,
+            children: LU.map((UU => {
+              const pU = (0, Ap.c)(UU, bp.current);
+              return (0, jU.jsxs)("section", {
+                ref: Ip(UU),
+                className: sU()("CharCustomisationSection", {
+                  CharCustomisationSectionPending: !Pp(UU)
+                }),
+                children: [(0, jU.jsxs)("h3", {
+                  className: sU()("CharCustomisationSectionHeading SmallTextBold", {
+                    CharCustomisationSectionHeadingSwitch: null !== pU
+                  }),
+                  children: [(0, jU.jsx)(IU.d, {
+                    name: AU.Q[UU]
+                  }), QU(AU.T[UU]), null !== pU && (0, jU.jsx)(Mp, {
+                    name: pU
+                  })]
+                }), Pp(UU) && Ha(UU)]
+              }, UU)
+            }))
           })]
-        }), (0, ID.jsx)(uD, {
-          cancel: mD
-        })]
-      })), mD, "seasonPassSkip")
-    }
-    async function SD(DD, ED) {
-      const aD = await vD.e.skipToTier(DD, ED);
-      return kD.premiumCurrencyWalletStore.refresh(), null === aD && (0, mD.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${DD}:${ED}`
-      }), aD
-    }
+        })
+      })
+    }))
   },
-  39753: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => vD,
-      f: () => TD
+  40021: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU,
+      c: () => dU
     });
-    var cD = aD(2772),
-      mD = aD(2062);
-    const kD = new class {
+    var EU = aU(2760),
+      cU = aU(2056);
+    const XU = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(DD, ED) {
-        DD !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = DD;
-        for (const [cD, mD] of ED) this.pending.set(cD, mD);
+      save(UU, pU) {
+        UU !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = UU;
+        for (const [EU, cU] of pU) this.pending.set(EU, cU);
         if (null !== this.timer) return;
-        const aD = this.lastSentAt + 1100 - Date.now();
-        aD <= 0 ? this.send(DD) : (this.timer = setTimeout((() => {
+        const aU = this.lastSentAt + 1100 - Date.now();
+        aU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), aD), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), aU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(DD) {
-        const ED = Array.from(this.pending, (DD => {
-          let [ED, aD] = DD;
+      send(UU) {
+        const pU = Array.from(this.pending, (UU => {
+          let [pU, aU] = UU;
           return {
-            La: ED,
-            xa: aD
+            rX: pU,
+            TX: aU
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const aD = ++this.sends;
+        const aU = ++this.sends;
         for (const {
-            La: mD
+            rX: cU
           }
-          of ED) this.latestSend.set(mD, aD);
-        const cD = DD => {
+          of pU) this.latestSend.set(cU, aU);
+        const EU = UU => {
             for (const {
-                La: cD
+                rX: EU
               }
-              of ED) this.latestSend.get(cD) === aD && (DD ? this.unsaved.delete(cD) : this.unsaved.set(cD, aD))
+              of pU) this.latestSend.get(EU) === aU && (UU ? this.unsaved.delete(EU) : this.unsaved.set(EU, aU))
           },
-          kD = this.heldWaiters;
+          XU = this.heldWaiters;
         this.heldWaiters = [];
-        const TD = mD.b.updateCosmetics(DD, ED).then((() => (cD(!0), !0)), (DD => (console.error("Failed to update cosmetics", DD), cD(!1), !1))),
-          vD = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([vD, TD]).then((DD => {
-          let [ED, aD] = DD;
-          return this.sendsInFlight--, ED && aD
-        })), this.inFlight.then((DD => {
-          for (const ED of kD) ED(DD)
+        const dU = cU.e.updateCosmetics(UU, pU).then((() => (EU(!0), !0)), (UU => (console.error("Failed to update cosmetics", UU), EU(!1), !1))),
+          HU = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([HU, dU]).then((UU => {
+          let [pU, aU] = UU;
+          return this.sendsInFlight--, pU && aU
+        })), this.inFlight.then((UU => {
+          for (const pU of XU) pU(UU)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(DD) {
-        return [...this.unsaved.values()].some((ED => ED > DD))
+      failedSince(UU) {
+        return [...this.unsaved.values()].some((pU => pU > UU))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((DD => {
-          this.heldWaiters.push(DD)
+        return null === this.timer ? this.inFlight : new Promise((UU => {
+          this.heldWaiters.push(UU)
         }))
       }
     };
 
-    function TD() {
-      const DD = kD.sendCount;
+    function dU() {
+      const UU = XU.sendCount;
       return {
         whenSaved: async () => {
-          const ED = await kD.whenSaved();
-          return kD.failedSince(DD) ? "failed" : ED ? "saved" : "unsaved"
+          const pU = await XU.whenSaved();
+          return XU.failedSince(UU) ? "failed" : pU ? "saved" : "unsaved"
         }
       }
     }
 
-    function vD(DD, ED) {
-      for (const [aD, cD] of ED) DD.setPlayerCosmetics(aD, cD);
-      if (null === cD.gameBridge.latest("connectedGame").websocketUrl) kD.save(DD, ED);
+    function HU(UU, pU) {
+      for (const [aU, EU] of pU) UU.setPlayerCosmetics(aU, EU);
+      if (null === EU.gameBridge.latest("connectedGame").websocketUrl) XU.save(UU, pU);
       else
-        for (const [aD, mD] of ED) cD.gameBridge.send("updateMyCosmetic", {
-          La: aD,
-          xa: mD
+        for (const [aU, cU] of pU) EU.gameBridge.send("updateMyCosmetic", {
+          rX: aU,
+          TX: cU
         })
     }
   },
-  40067: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => yD,
-      e: () => TD,
-      h: () => uD,
-      l: () => sD,
-      m: () => nD
+  40312: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => CU,
+      f: () => nU,
+      g: () => bU,
+      k: () => rU,
+      m: () => fU
     });
-    var cD = aD(148);
-    const mD = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      kD = {
-        Damage: {
-          translationKey: "enchantments:damageDescription"
+    var EU = aU(76),
+      cU = aU(467),
+      XU = aU(28),
+      dU = aU(1436),
+      HU = aU(5483),
+      sU = aU(5489),
+      hU = aU(31);
+    let DU = null;
+
+    function vU(UU, pU) {
+      const aU = (0, dU.m)(UU, cU.t.CUSTOMISATION) && (0, dU.B)(UU) !== cU.t.CUSTOMISATION;
+      DU = aU ? pU : null
+    }
+
+    function AU(UU) {
+      null === DU || (0, dU.m)(UU, cU.t.CUSTOMISATION) || (DU = null)
+    }
+
+    function nU() {
+      DU = null
+    }
+
+    function MU(UU) {
+      const pU = UU.getOwnedCosmeticPacks(),
+        aU = (0, sU.c)(UU.dailyDrop, pU);
+      return (UU, EU) => (0, HU.u)(UU, EU, pU) || (0, sU.d)(aU, UU, EU)
+    }
+
+    function KU(UU, pU) {
+      const aU = {};
+      for (const EU of Object.keys(UU)) {
+        const cU = UU[EU];
+        void 0 !== cU && pU(EU, cU) && (aU[EU] = cU)
+      }
+      return aU
+    }
+
+    function VU(UU, pU, aU, EU, cU) {
+      const XU = {},
+        dU = {};
+      let HU = !1,
+        sU = !1;
+      for (const DU of Object.keys(UU)) {
+        const hU = UU[DU];
+        if (void 0 === hU || aU[DU] !== EU[DU]) continue;
+        const vU = cU(DU, hU);
+        pU[DU] !== hU || vU ? (XU[DU] = hU, dU[DU] = vU, HU ||= vU) : sU = !0
+      }
+      if (!HU) return {};
+      if (!sU) return XU;
+      const hU = {};
+      for (const DU of Object.keys(XU)) dU[DU] && (hU[DU] = XU[DU]);
+      return hU
+    }
+
+    function bU(UU, pU) {
+      return null === DU || (0, dU.B)(UU) !== cU.t.CUSTOMISATION || DU.account !== pU ? null : DU
+    }
+
+    function CU(UU) {
+      const pU = bU(XU.e.get("menuStack"), UU.whamm);
+      if (null === pU) return null;
+      const aU = VU(pU.triedOn, pU.lockedThen, pU.worn, UU.getPlayerCosmetics(), MU(UU));
+      return {
+        ...pU,
+        triedOn: aU
+      }
+    }
+
+    function rU(UU) {
+      (0, EU.useEffect)((() => {
+        nU()
+      }), []);
+      const [pU] = (0, EU.useState)((() => CU(UU)));
+      return pU
+    }
+
+    function TU(UU, pU, aU, EU) {
+      return {
+        ...pU,
+        account: UU.whamm,
+        scrollTop: aU,
+        worn: {
+          ...UU.getPlayerCosmetics()
         },
-        "Attack Speed": {
-          translationKey: "enchantments:attackSpeedDescription"
-        },
-        "Critical Damage": {
-          translationKey: "enchantments:criticalDamageDescription"
-        },
-        Protection: {
-          translationKey: "enchantments:protectionDescription"
-        },
-        Health: {
-          translationKey: "enchantments:healthDescription"
-        },
-        "Health Regen": {
-          translationKey: "enchantments:healthRegenDescription"
-        },
-        "Stomp Damage": {
-          translationKey: "enchantments:stompDamageDescription"
-        },
-        "Knockback Resist": {
-          translationKey: "enchantments:knockbackResistDescription"
-        },
-        "Arrow Speed": {
-          translationKey: "enchantments:arrowSpeedDescription"
-        },
-        "Arrow Damage": {
-          translationKey: "enchantments:arrowDamageDescription"
-        },
-        "Quick Charge": {
-          translationKey: "enchantments:quickChargeDescription"
-        },
-        "Break Speed": {
-          translationKey: "enchantments:breakSpeedDescription"
-        },
-        Momentum: {
-          translationKey: "enchantments:momentumDescription"
-        },
-        "Mining Yield": {
-          translationKey: "enchantments:miningYieldDescription"
-        },
-        "Farming Yield": {
-          translationKey: "enchantments:farmingYieldDescription"
-        },
-        "Mining Aura": {
-          translationKey: "enchantments:miningAuraDescription"
-        },
-        "Digging Aura": {
-          translationKey: "enchantments:diggingAuraDescription"
-        },
-        "Lumber Aura": {
-          translationKey: "enchantments:lumberAuraDescription"
-        },
-        "Farming Aura": {
-          translationKey: "enchantments:farmingAuraDescription"
-        },
-        "Horizontal Knockback": {
-          translationKey: "enchantments:horizontalKnockbackDescription"
-        },
-        "Vertical Knockback": {
-          translationKey: "enchantments:verticalKnockbackDescription"
-        },
-        "Firecracker Cooldown": {
-          translationKey: "enchantments:firecrackerCooldownDescription"
-        },
-        "Firecracker Boost": {
-          translationKey: "enchantments:firecrackerBoostDescription"
-        },
-        "Gliding Speed": {
-          translationKey: "enchantments:glidingSpeedDescription"
+        lockedThen: KU(pU.triedOn, EU)
+      }
+    }
+
+    function fU(UU, pU, aU) {
+      const cU = (0, EU.useRef)({
+        userContext: UU,
+        state: pU,
+        scrollTop: aU
+      });
+      cU.current = {
+        userContext: UU,
+        state: pU,
+        scrollTop: aU
+      }, (0, EU.useEffect)((() => () => {
+        const UU = cU.current;
+        vU(XU.e.get("menuStack"), TU(UU.userContext, UU.state, UU.scrollTop(), MU(UU.userContext)))
+      }), [])
+    }
+    hU.n.subscribe("appManagerUpdated|menuStack", (UU => {
+      AU(UU)
+    }))
+  },
+  40321: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      f: () => hU
+    });
+    var EU = aU(76);
+    const cU = 48,
+      XU = 2,
+      dU = 30,
+      HU = CSS.supports("content-visibility", "auto");
+
+    function sU(UU, pU) {
+      return 0 !== pU.seq && UU.includes(pU.tab) ? pU.tab : UU[0]
+    }
+
+    function hU(UU, pU, aU) {
+      let hU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const DU = (0, EU.useRef)(null),
+        vU = (0, EU.useRef)(null !== hU && void 0 !== hU ? hU : 0),
+        AU = (0, EU.useRef)(hU),
+        nU = (0, EU.useRef)(new Map),
+        MU = (0, EU.useRef)(null),
+        KU = (0, EU.useRef)(null),
+        [VU, bU] = (0, EU.useState)(new Set);
+
+      function CU() {
+        null !== KU.current && (cancelAnimationFrame(KU.current), KU.current = null)
+      }
+
+      function rU(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : dU;
+        const HU = DU.current,
+          sU = HU.scrollTop,
+          hU = UU();
+        HU.scrollTop = hU, vU.current = pU ? hU : HU.scrollTop;
+        const AU = HU.scrollTop === sU ? EU + 1 : 0;
+        if (cU <= 1 || AU > XU && (!pU || Math.abs(HU.scrollTop - hU) < 1)) return KU.current = null, void aU();
+        KU.current = requestAnimationFrame((() => {
+          rU(UU, pU, aU, AU, cU - 1)
+        }))
+      }
+
+      function TU() {
+        if (null !== KU.current) return;
+        const pU = DU.current;
+        vU.current = pU.scrollTop;
+        const EU = pU.getBoundingClientRect().top,
+          XU = pU.scrollTop + pU.clientHeight >= pU.scrollHeight - 2;
+        let dU = UU[0];
+        for (const aU of UU) {
+          const UU = nU.current.get(aU);
+          UU && (XU || UU.getBoundingClientRect().top <= EU + cU) && (dU = aU)
         }
-      };
-
-    function TD(DD) {
-      var ED;
-      return null !== (ED = kD[DD]) && void 0 !== ED ? ED : {
-        translationKey: ""
+        dU !== MU.current && (MU.current = dU, aU(dU))
       }
-    }
-    const vD = {
-      "Wood Enchanting Table": [{
-        min: 1,
-        max: 2
-      }, {
-        min: 3,
-        max: 4
-      }, {
-        min: 5,
-        max: 6
-      }],
-      "Stone Enchanting Table": [{
-        min: 2,
-        max: 4
-      }, {
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 15
-      }],
-      "Iron Enchanting Table": [{
-        min: 5,
-        max: 10
-      }, {
-        min: 11,
-        max: 20
-      }, {
-        min: 21,
-        max: 30
-      }],
-      "Gold Enchanting Table": [{
-        min: 20,
-        max: 30
-      }, {
-        min: 31,
-        max: 40
-      }, {
-        min: 41,
-        max: 50
-      }],
-      "Diamond Enchanting Table": [{
-        min: 40,
-        max: 50
-      }, {
-        min: 50,
-        max: 70
-      }, {
-        min: 71,
-        max: 80
-      }]
-    };
-
-    function nD(DD) {
-      return mD.includes(DD)
-    }
-
-    function sD(DD) {
-      var ED;
-      return !0 === (null === DD || void 0 === DD || null === (ED = DD.customAttributes) || void 0 === ED ? void 0 : ED.cannotEnchant)
-    }
-
-    function ID(DD) {
-      const ED = Math.sin(DD / 80),
-        aD = DD => {
-          if (DD <= 0) return 0;
-          if (DD > 1) return 1;
-          let ED = 0;
-          const aD = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let cD = 0; cD < aD.length; cD++) {
-            ED += (cD % 2 === 0 ? 1 : -1) * aD[cD] * Math.pow(DD, 2 + cD) / (2 + cD)
-          }
-          return 72 * ED
+      return (0, EU.useEffect)((() => {
+        if (HU) return;
+        const UU = new Map;
+        for (const [aU, EU] of nU.current) UU.set(EU, aU);
+        const pU = new IntersectionObserver((pU => {
+          const aU = pU.filter((UU => UU.isIntersecting));
+          aU.length > 0 && bU((pU => {
+            const EU = new Set(pU);
+            for (const cU of aU) EU.add(UU.get(cU.target));
+            return EU
+          }))
+        }), {
+          root: DU.current,
+          rootMargin: "100% 0px"
+        });
+        for (const aU of UU.keys()) pU.observe(aU);
+        return () => {
+          pU.disconnect()
+        }
+      }), [UU]), (0, EU.useLayoutEffect)((() => {
+        const EU = AU.current;
+        if (AU.current = null, null !== EU) return rU((() => EU), !0, TU), CU;
+        const cU = 0 === pU.seq || UU.includes(pU.tab) || null === MU.current ? sU(UU, pU) : MU.current;
+        MU.current = cU, aU(cU);
+        const XU = nU.current.get(pU.tab);
+        if (0 !== pU.seq && XU) {
+          const UU = DU.current;
+          rU((() => UU.scrollTop + XU.getBoundingClientRect().top - UU.getBoundingClientRect().top), !1, (() => {}))
+        }
+        return CU
+      }), [pU]), {
+        listRef: DU,
+        scrollTop: () => vU.current,
+        listProps: {
+          onScroll: TU,
+          onWheel: CU,
+          onTouchStart: CU,
+          onPointerDown: CU,
+          onKeyDown: CU
         },
-        cD = .3 - .78 * ED,
-        mD = .5 - .78 * ED,
-        kD = .6 - .7 * ED,
-        TD = .8 - .6 * ED;
-      let vD = aD(cD),
-        nD = aD(mD) - vD,
-        sD = aD(kD) - nD - vD,
-        ID = aD(TD) - sD - nD - vD;
-      cD < .041 && (nD /= 1 - vD, sD /= 1 - vD, ID /= 1 - vD, vD = 0), mD < .041 && (vD /= 1 - nD, sD /= 1 - nD, ID /= 1 - nD, nD = 0), kD < .041 && (vD /= 1 - sD, nD /= 1 - sD, ID /= 1 - sD, sD = 0), TD < .041 && (vD /= 1 - ID, nD /= 1 - ID, sD /= 1 - ID, ID = 0);
-      return {
-        commonProb: vD,
-        uncommonProb: nD,
-        rareProb: sD,
-        epicProb: ID,
-        legendaryProb: 1 - (ID + sD + nD + vD)
-      }
-    }
-
-    function uD(DD) {
-      const {
-        commonProb: ED,
-        uncommonProb: aD,
-        rareProb: cD,
-        epicProb: mD,
-        legendaryProb: kD
-      } = ID(DD);
-      return [{
-        item: "Tier 1",
-        weight: ED
-      }, {
-        item: "Tier 2",
-        weight: aD
-      }, {
-        item: "Tier 3",
-        weight: cD
-      }, {
-        item: "Tier 4",
-        weight: mD
-      }, {
-        item: "Tier 5",
-        weight: kD
-      }]
-    }
-
-    function yD(DD, ED) {
-      const {
-        min: aD,
-        max: mD
-      } = vD[DD][ED], kD = cD.c.sampleUniformIntDistribution(aD, mD, "includeMax");
-      return {
-        ...ID(kD),
-        level: kD
+        isSectionDrawn: UU => HU || VU.has(UU),
+        sectionRef: UU => pU => {
+          pU ? nU.current.set(UU, pU) : nU.current.delete(UU)
+        }
       }
     }
   },
-  40260: () => {},
-  40263: () => {}
+  40413: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => hU,
+      h: () => sU,
+      k: () => HU
+    });
+    var EU = aU(139);
+    const cU = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let XU = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      dU = cU;
+    new Map, new Map, new Map;
+
+    function HU(UU) {
+      var pU;
+      return null !== (pU = (0, EU.c)(XU, UU)) && void 0 !== pU ? pU : null
+    }
+
+    function sU(UU) {
+      var pU;
+      return null !== (pU = (0, EU.c)(dU, UU)) && void 0 !== pU ? pU : null
+    }
+
+    function hU(UU, pU) {
+      const aU = UU[pU];
+      return void 0 === aU || null === ("pet" === pU ? HU(aU) : sU(aU)) ? null : aU
+    }
+  },
+  46355: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      d: () => dU
+    });
+    var EU = aU(139),
+      cU = aU(40413);
+
+    function XU(UU, pU) {
+      return "pet" === UU || "aura" === UU ? (0, cU.d)(pU, UU) : null
+    }
+
+    function dU(UU, pU) {
+      var aU, XU, dU;
+      return null !== (aU = null !== (XU = (0, EU.c)(UU, pU)) && void 0 !== XU ? XU : null === (dU = (0, cU.h)(pU)) || void 0 === dU ? void 0 : dU.ownInFirstPerson) && void 0 !== aU && aU
+    }
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

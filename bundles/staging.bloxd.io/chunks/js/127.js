@@ -1,297 +1,308 @@
 export const id = 127;
 export const ids = [127];
 export const modules = {
-  44927: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => kD,
-      e: () => TD
+  45082: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      i: () => dU
     });
-    var cD = aD(28);
-    let mD = !1;
+    var EU = aU(31);
+    let cU = !1;
 
-    function kD() {
-      return mD
+    function XU() {
+      return cU
     }
 
-    function TD(DD) {
-      mD !== DD && (mD = DD, cD.l.Ou("replayViewer|videoExportChanged"))
+    function dU(UU) {
+      cU !== UU && (cU = UU, EU.n.Ov("replayViewer|videoExportChanged"))
     }
   },
-  44959: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
+  45114: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
     });
-    let cD = null;
+    let EU = null;
 
-    function mD() {
-      return cD ??= aD.e(78).then((() => aD(56386))).then((DD => {
+    function cU() {
+      return EU ??= aU.e(78).then((() => aU(56658))).then((UU => {
         let {
-          TEXTURE_NAMES: ED
-        } = DD;
-        return ED
-      }), (DD => {
-        throw cD = null, DD
-      })), cD
+          TEXTURE_NAMES: pU
+        } = UU;
+        return pU
+      }), (UU => {
+        throw EU = null, UU
+      })), EU
     }
   },
-  10939: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => vD,
-      f: () => kD,
-      j: () => mD
+  11066: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU,
+      g: () => XU,
+      j: () => cU
     });
-    let cD = "/";
+    let EU = "/";
 
-    function mD(DD) {
-      cD = DD
+    function cU(UU) {
+      EU = UU
     }
 
-    function kD() {
-      return cD
+    function XU() {
+      return EU
     }
-    let TD = !1;
-    async function vD(DD, ED) {
-      if (!TD) {
-        TD = !0;
+    let dU = !1;
+    async function HU(UU, pU) {
+      if (!dU) {
+        dU = !0;
         try {
           const [{
-            reloadBloxd: cD
+            reloadBloxd: EU
           }, {
-            NotificationProvider: mD
-          }] = await Promise.all([Promise.resolve().then((() => aD(2478))), Promise.resolve().then((() => aD(1870)))]);
-          if (!DD || !0 === await mD.showPromptPopup({
+            NotificationProvider: cU
+          }] = await Promise.all([Promise.resolve().then((() => aU(2485))), Promise.resolve().then((() => aU(1897)))]);
+          if (!UU || !0 === await cU.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void cD(ED)
-        } catch (cD) {
-          console.error("Leaving the replay failed", cD)
+            }).getResult()) return void EU(pU)
+        } catch (EU) {
+          console.error("Leaving the replay failed", EU)
         }
-        TD = !1
+        dU = !1
       }
     }
   },
-  42972: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => yD,
-      i: () => ID,
-      j: () => SD,
-      n: () => uD
+  43231: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => VU,
+      f: () => DU,
+      g: () => bU,
+      k: () => AU
     });
-    var cD = aD(148),
-      mD = aD(1135),
-      kD = aD(1260),
-      TD = aD(44);
-    const vD = {
+    var EU = aU(153),
+      cU = aU(1177),
+      XU = aU(1282),
+      dU = aU(43);
+    const HU = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      nD = "playSessionGameNameWithVariation",
-      sD = "wasMatchmakePlayer";
+      sU = "playSessionGameNameWithVariation",
+      hU = "wasMatchmakePlayer";
 
-    function ID() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
-      (0, kD.i)(DD, vD)
+    function DU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j;
+      (0, XU.i)(UU, HU)
     }
 
-    function uD() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).setItem(sD, !0)
+    function vU(UU, pU, aU) {
+      const cU = (0, EU.Mb)(UU),
+        XU = (0, EU.Mb)(pU),
+        dU = (0, EU.Gb)(UU),
+        HU = (0, EU.Gb)(pU);
+      return !(cU !== XU || !aU) || cU === XU && dU === HU
     }
 
-    function yD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
-      return (0, kD.c)(DD, vD)
+    function AU() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).setItem(hU, !0)
     }
 
-    function SD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TD.j;
-      const aD = (0, kD.c)(ED, vD),
-        ID = function(DD) {
-          const ED = DD.getItem(nD);
-          return "string" !== typeof ED ? null : ED
-        }(ED),
-        uD = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).getItem(sD)
-        }(ED);
-      let yD;
-      return yD = null !== aD && null !== ID && (0, kD.e)(ED, vD) && function(DD, ED, aD) {
-          const mD = (0, cD.Gb)(DD),
-            kD = (0, cD.Gb)(ED),
-            TD = (0, cD.Ab)(DD),
-            vD = (0, cD.Ab)(ED);
-          return !(mD !== kD || !aD) || mD === kD && TD === vD
-        }(ID, DD, uD) ? aD : (0, mD.e)(), (0, kD.l)(ED, vD, yD), ED.setItem(nD, DD),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).removeItem(sD)
-        }(ED), yD
+    function nU() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).removeItem(hU)
+    }
+
+    function MU() {
+      return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).getItem(hU)
+    }
+
+    function KU(UU) {
+      const pU = UU.getItem(sU);
+      return "string" !== typeof pU ? null : pU
+    }
+
+    function VU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j;
+      return (0, XU.e)(UU, HU)
+    }
+
+    function bU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU.j;
+      const aU = (0, XU.e)(pU, HU),
+        EU = KU(pU),
+        hU = MU(pU);
+      let DU;
+      return DU = null !== aU && null !== EU && (0, XU.f)(pU, HU) && vU(EU, UU, hU) ? aU : (0, cU.d)(), (0, XU.j)(pU, HU, DU), pU.setItem(sU, UU), nU(pU), DU
     }
   },
-  45015: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => yD,
-      e: () => vD,
-      h: () => ID,
-      k: () => TD,
-      o: () => nD,
-      q: () => uD
+  45168: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => MU,
+      f: () => HU,
+      i: () => AU,
+      l: () => dU,
+      n: () => sU,
+      q: () => nU
     });
-    var cD = aD(6563);
-    let mD = null,
-      kD = null;
+    var EU = aU(6684);
+    let cU = null,
+      XU = null;
 
-    function TD(DD, ED) {
-      return mD = DD, kD = null, nD(ED), () => {
-        mD === DD && (mD = null, kD = null)
+    function dU(UU, pU) {
+      return cU = UU, XU = null, sU(pU), () => {
+        cU === UU && (cU = null, XU = null)
       }
     }
 
-    function vD() {
-      return null === kD ? null : {
-        ...kD
+    function HU() {
+      return null === XU ? null : {
+        ...XU
       }
     }
 
-    function nD(DD) {
-      var ED;
-      null !== (ED = mD) && void 0 !== ED && ED(DD) && (kD = {
-        ...DD
+    function sU(UU) {
+      var pU;
+      null !== (pU = cU) && void 0 !== pU && pU(UU) && (XU = {
+        ...UU
       })
     }
-    const sD = 1;
 
-    function ID() {
-      return function(DD, ED) {
-        return null === DD ? ED : null === ED ? DD : Math.min(DD, ED)
-      }("undefined" === typeof location ? null : function(DD) {
-        const ED = new URLSearchParams(DD).get("renderDistanceMax");
-        if (null === ED || !/^\d{1,2}$/.test(ED)) return null;
-        const aD = Number(ED);
-        return aD >= 1 && aD <= 64 ? aD : null
-      }(location.search), (0, cD.m)() ? sD : null)
+    function hU(UU) {
+      const pU = new URLSearchParams(UU).get("renderDistanceMax");
+      if (null === pU || !/^\d{1,2}$/.test(pU)) return null;
+      const aU = Number(pU);
+      return aU >= 1 && aU <= 64 ? aU : null
+    }
+    const DU = 1;
+
+    function vU(UU, pU) {
+      return null === UU ? pU : null === pU ? UU : Math.min(UU, pU)
     }
 
-    function uD(DD, ED) {
-      return null === ED ? DD : {
-        horizontal: Math.min(DD.horizontal, ED),
-        vertical: DD.vertical
+    function AU() {
+      return vU("undefined" === typeof location ? null : hU(location.search), (0, EU.k)() ? DU : null)
+    }
+
+    function nU(UU, pU) {
+      return null === pU ? UU : {
+        horizontal: Math.min(UU.horizontal, pU),
+        vertical: UU.vertical
       }
     }
 
-    function yD(DD, ED) {
-      return null === ED ? DD : uD(null !== DD && void 0 !== DD ? DD : {
+    function MU(UU, pU) {
+      return null === pU ? UU : nU(null !== UU && void 0 !== UU ? UU : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, ED)
+      }, pU)
     }
   },
-  8582: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => nD,
-      f: () => kD,
-      h: () => vD
+  8678: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU,
+      f: () => XU,
+      i: () => HU
     });
-    var cD = aD(4936),
-      mD = aD(8590);
+    var EU = aU(5061),
+      cU = aU(8684);
 
-    function kD(DD) {
+    function XU(UU) {
       let {
-        action: ED,
-        flags: aD
-      } = DD;
-      return "mid-fire" === ED && 0 !== (aD & cD.b.AltLeftClick)
+        action: pU,
+        flags: aU
+      } = UU;
+      return "mid-fire" === pU && 0 !== (aU & EU.d.AltLeftClick)
     }
-    const TD = new Set;
+    const dU = new Set;
 
-    function vD(DD) {
-      return TD.add(DD), () => {
-        TD.delete(DD)
+    function HU(UU) {
+      return dU.add(UU), () => {
+        dU.delete(UU)
       }
     }
 
-    function nD(DD) {
-      const ED = mD.c[255 & DD];
-      if (void 0 === ED) return;
-      const aD = DD >>> 8 & 255,
-        kD = {
-          action: ED,
-          down: 0 !== (aD & cD.b.Down),
-          flags: aD,
-          press: DD >>> 16
+    function sU(UU) {
+      const pU = cU.c[255 & UU];
+      if (void 0 === pU) return;
+      const aU = UU >>> 8 & 255,
+        XU = {
+          action: pU,
+          down: 0 !== (aU & EU.d.Down),
+          flags: aU,
+          press: UU >>> 16
         };
-      for (const cD of TD) cD(kD)
+      for (const EU of dU) EU(XU)
     }
   },
-  45043: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD,
-      h: () => kD
+  45185: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU,
+      e: () => XU
     });
-    let cD = null;
+    let EU = null;
 
-    function mD(DD, ED) {
-      cD = {
-        conn: DD,
-        reason: ED
+    function cU(UU, pU) {
+      EU = {
+        conn: UU,
+        reason: pU
       }
     }
 
-    function kD(DD) {
-      var ED;
-      const aD = (null === (ED = cD) || void 0 === ED ? void 0 : ED.conn) === DD ? cD.reason : null;
-      return cD = null, aD
+    function XU(UU) {
+      var pU;
+      const aU = (null === (pU = EU) || void 0 === pU ? void 0 : pU.conn) === UU ? EU.reason : null;
+      return EU = null, aU
     }
   },
-  42472: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => ID,
-      d: () => nD,
-      h: () => vD,
-      i: () => sD
+  42680: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => DU,
+      g: () => sU,
+      h: () => HU,
+      l: () => hU
     });
-    var cD = aD(2779);
-    let mD = null,
-      kD = 0;
-    const TD = new Set;
+    var EU = aU(2770);
+    let cU = null,
+      XU = 0;
+    const dU = new Set;
 
-    function vD() {
-      return mD
+    function HU() {
+      return cU
     }
 
-    function nD() {
-      return kD
+    function sU() {
+      return XU
     }
 
-    function sD(DD) {
-      mD = DD, kD++, (0, cD.e)();
-      for (const ED of TD) ED()
+    function hU(UU) {
+      cU = UU, XU++, (0, EU.c)();
+      for (const pU of dU) pU()
     }
 
-    function ID(DD) {
-      TD.add(DD)
+    function DU(UU) {
+      dU.add(UU)
     }
   },
-  45148: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD,
-      h: () => mD
+  45298: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      g: () => cU
     });
-    let cD = {
+    let EU = {
       fire: () => {},
       close: () => {}
     };
 
-    function mD(DD) {
-      cD = DD
+    function cU(UU) {
+      EU = UU
     }
 
-    function kD() {
-      return cD
+    function XU() {
+      return EU
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

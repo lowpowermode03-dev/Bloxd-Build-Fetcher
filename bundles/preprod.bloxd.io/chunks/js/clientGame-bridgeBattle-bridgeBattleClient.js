@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  65935: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => am
+  66784: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => EU
     });
-    const am = function(mm, xm, Qm) {
-      let am;
+    const EU = function(UU, pU, aU) {
+      let EU;
       return {
-        onCreate: mm => {
-          am = mm
+        onCreate: UU => {
+          EU = UU
         },
-        onPlayerAltAction: (mm, xm, Qm, Xm, Om, nm) => {
-          nm && "Mesh" === am.getEntityType(nm) && ("Permanent Upgrades" === am.getEntityName(nm) ? am.openShop(mm, !1, "Upgrades") : "Items" === am.getEntityName(nm) ? am.openShop(mm, !1, "Items") : "Prestige" === am.getEntityName(nm) && am.openShop(mm, !1, "Prestige"))
+        onPlayerAltAction: (UU, pU, aU, cU, XU, dU) => {
+          dU && "Mesh" === EU.getEntityType(dU) && ("Permanent Upgrades" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Upgrades") : "Items" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Items") : "Prestige" === EU.getEntityName(dU) && EU.openShop(UU, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

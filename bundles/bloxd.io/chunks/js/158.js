@@ -1,94 +1,94 @@
 export const id = 158;
-export const ids = [158, 716];
+export const ids = [158, 718];
 export const modules = {
-  8770: (DD, ED, aD) => {
-    var cD = aD(8775);
+  8855: (UU, pU, aU) => {
+    var EU = aU(8862);
 
-    function mD() {}
+    function cU() {}
 
-    function kD() {}
-    kD.resetWarningCache = mD, DD.exports = function() {
-      function DD(DD, ED, aD, mD, kD, TD) {
-        if (TD !== cD) {
-          var vD = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw vD.name = "Invariant Violation", vD
+    function XU() {}
+    XU.resetWarningCache = cU, UU.exports = function() {
+      function UU(UU, pU, aU, cU, XU, dU) {
+        if (dU !== EU) {
+          var HU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw HU.name = "Invariant Violation", HU
         }
       }
 
-      function ED() {
-        return DD
+      function pU() {
+        return UU
       }
-      DD.isRequired = DD;
-      var aD = {
-        array: DD,
-        bigint: DD,
-        bool: DD,
-        func: DD,
-        number: DD,
-        object: DD,
-        string: DD,
-        symbol: DD,
-        any: DD,
-        arrayOf: ED,
-        element: DD,
-        elementType: DD,
-        instanceOf: ED,
-        node: DD,
-        objectOf: ED,
-        oneOf: ED,
-        oneOfType: ED,
-        shape: ED,
-        exact: ED,
-        checkPropTypes: kD,
-        resetWarningCache: mD
+      UU.isRequired = UU;
+      var aU = {
+        array: UU,
+        bigint: UU,
+        bool: UU,
+        func: UU,
+        number: UU,
+        object: UU,
+        string: UU,
+        symbol: UU,
+        any: UU,
+        arrayOf: pU,
+        element: UU,
+        elementType: UU,
+        instanceOf: pU,
+        node: UU,
+        objectOf: pU,
+        oneOf: pU,
+        oneOfType: pU,
+        shape: pU,
+        exact: pU,
+        checkPropTypes: XU,
+        resetWarningCache: cU
       };
-      return aD.PropTypes = aD, aD
+      return aU.PropTypes = aU, aU
     }
   },
-  8768: (DD, ED, aD) => {
-    DD.exports = aD(8770)()
+  8846: (UU, pU, aU) => {
+    UU.exports = aU(8855)()
   },
-  8775: DD => {
-    DD.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8862: UU => {
+    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  11061: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => SD
+  11183: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => nU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(7929),
-      TD = aD(2079),
-      vD = aD(2012),
-      nD = aD(1522),
-      sD = aD(11066),
-      ID = aD(7976),
-      uD = aD(11018),
-      yD = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(8060),
+      dU = aU(2071),
+      HU = aU(2018),
+      sU = aU(1609),
+      hU = aU(11191),
+      DU = aU(8115),
+      vU = aU(11149),
+      AU = aU(1455);
 
-    function SD() {
+    function nU() {
       const {
-        t: DD
-      } = (0, nD.H)(), ED = (0, TD.useNavigatePreserveSearch)(), {
-        label: aD,
-        goBack: cD
-      } = (0, ID.j)();
-      return (0, yD.jsxs)("div", {
-        className: mD()("ShaderPackPublishPage AnimFadeIn", (0, kD.p)()),
-        children: [(0, yD.jsx)("div", {
+        t: UU
+      } = (0, sU.J)(), pU = (0, dU.useNavigatePreserveSearch)(), {
+        label: aU,
+        goBack: EU
+      } = (0, DU.i)();
+      return (0, AU.jsxs)("div", {
+        className: cU()("ShaderPackPublishPage AnimFadeIn", (0, XU.k)()),
+        children: [(0, AU.jsx)("div", {
           className: "ShaderPackPublishBack",
-          children: (0, yD.jsx)(vD.d, {
+          children: (0, AU.jsx)(HU.b, {
             padBack: !0,
-            onClick: cD,
-            children: aD
+            onClick: EU,
+            children: aU
           })
-        }), (0, yD.jsx)("h1", {
+        }), (0, AU.jsx)("h1", {
           className: "ShaderPackPublishTitle",
-          children: DD("shaderPackListing:publishTitle")
-        }), (0, yD.jsx)(sD.ShaderPackPublishForm, {
+          children: UU("shaderPackListing:publishTitle")
+        }), (0, AU.jsx)(hU.ShaderPackPublishForm, {
           existing: null,
-          onPublished: DD => {
-            ED((0, uD.Q)(DD.packId), {
+          onPublished: UU => {
+            pU((0, vU.T)(UU.packId), {
               replace: !0
             })
           }
@@ -96,47 +96,47 @@ export const modules = {
       })
     }
   },
-  11018: (DD, ED, aD) => {
-    aD.d(ED, {
-      B: () => PD,
-      F: () => GD,
-      H: () => yD,
-      K: () => JD,
-      L: () => qD,
-      P: () => BD,
-      Q: () => sD,
-      R: () => vD,
-      S: () => QD,
-      V: () => rD,
-      Z: () => jD,
-      _: () => ND,
-      d: () => nD,
-      f: () => FD,
-      g: () => MD,
-      k: () => SD,
-      n: () => tD,
-      q: () => ID,
-      r: () => KD,
-      v: () => RD,
-      w: () => uD,
-      y: () => CD
+  11149: (UU, pU, aU) => {
+    aU.d(pU, {
+      $: () => VU,
+      A: () => MU,
+      B: () => lU,
+      E: () => FU,
+      F: () => AU,
+      I: () => YU,
+      L: () => BU,
+      P: () => uU,
+      T: () => hU,
+      V: () => HU,
+      W: () => xU,
+      Z: () => zU,
+      cb: () => RU,
+      e: () => sU,
+      i: () => KU,
+      l: () => WU,
+      o: () => nU,
+      r: () => PU,
+      t: () => DU,
+      x: () => IU,
+      y: () => NU,
+      z: () => vU
     });
-    var cD = aD(11027),
-      mD = aD(412),
-      kD = aD(7748),
-      TD = aD(7976);
-    const vD = `${TD.f}/publish`,
-      nD = "/docs/shaders";
+    var EU = aU(11153),
+      cU = aU(434),
+      XU = aU(7848),
+      dU = aU(8115);
+    const HU = `${dU.e}/publish`,
+      sU = "/docs/shaders";
 
-    function sD(DD) {
-      return `${TD.f}/${encodeURIComponent(DD)}`
+    function hU(UU) {
+      return `${dU.e}/${encodeURIComponent(UU)}`
     }
 
-    function ID(DD) {
-      return DD.playerHasRank("developer") || DD.playerHasRank("admin")
+    function DU(UU) {
+      return UU.playerHasRank("developer") || UU.playerHasRank("admin")
     }
-    const uD = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      yD = {
+    const vU = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      AU = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -145,89 +145,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function SD(DD, ED) {
-      return DD.withFeatures.includes(ED) ? "with" : DD.withoutFeatures.includes(ED) ? "without" : null
+    function nU(UU, pU) {
+      return UU.withFeatures.includes(pU) ? "with" : UU.withoutFeatures.includes(pU) ? "without" : null
     }
 
-    function CD(DD) {
-      return null === DD ? "with" : "with" === DD ? "without" : null
+    function MU(UU) {
+      return null === UU ? "with" : "with" === UU ? "without" : null
     }
 
-    function FD(DD) {
-      return "with" === DD ? "only" : null === DD ? "include" : void 0
+    function KU(UU) {
+      return "with" === UU ? "only" : null === UU ? "include" : void 0
     }
 
-    function jD(DD, ED) {
-      const aD = SD(DD, ED),
-        cD = DD => DD.filter((DD => DD !== ED));
+    function VU(UU, pU) {
+      const aU = nU(UU, pU),
+        EU = UU => UU.filter((UU => UU !== pU));
       return {
-        withFeatures: null === aD ? [...DD.withFeatures, ED] : cD(DD.withFeatures),
-        withoutFeatures: "with" === aD ? [...DD.withoutFeatures, ED] : cD(DD.withoutFeatures)
+        withFeatures: null === aU ? [...UU.withFeatures, pU] : EU(UU.withFeatures),
+        withoutFeatures: "with" === aU ? [...UU.withoutFeatures, pU] : EU(UU.withoutFeatures)
       }
     }
-    const VD = "section",
-      eD = "sort",
-      bD = "filters",
-      WD = "q",
-      wD = "banned",
-      MD = "popular",
-      AD = "strict";
+    const bU = "section",
+      CU = "sort",
+      rU = "filters",
+      TU = "q",
+      fU = "banned",
+      WU = "popular",
+      qU = "strict";
 
-    function PD(DD) {
-      var ED, aD, mD;
-      const TD = DD.get(VD),
-        vD = (null !== (ED = DD.get(bD)) && void 0 !== ED ? ED : AD).split(","),
-        nD = DD.get(wD);
+    function lU(UU) {
+      var pU, aU, cU;
+      const dU = UU.get(bU),
+        HU = (null !== (pU = UU.get(rU)) && void 0 !== pU ? pU : qU).split(","),
+        sU = UU.get(fU);
       return {
-        section: "favourites" === TD || "mine" === TD ? TD : "explore",
-        sort: null !== (aD = cD.v.find((ED => ED === DD.get(eD)))) && void 0 !== aD ? aD : MD,
-        withFeatures: uD.filter((DD => vD.includes(DD) && !vD.includes(`-${DD}`))),
-        withoutFeatures: uD.filter((DD => vD.includes(`-${DD}`))),
-        searchQuery: (null === (mD = DD.get(WD)) || void 0 === mD ? void 0 : mD.slice(0, cD.J)) || null,
-        pageNumber: (0, kD.h)(DD.get(kD.e)),
-        banned: "only" === nD ? "with" : "include" === nD ? null : "without"
+        section: "favourites" === dU || "mine" === dU ? dU : "explore",
+        sort: null !== (aU = EU.E.find((pU => pU === UU.get(CU)))) && void 0 !== aU ? aU : WU,
+        withFeatures: vU.filter((UU => HU.includes(UU) && !HU.includes(`-${UU}`))),
+        withoutFeatures: vU.filter((UU => HU.includes(`-${UU}`))),
+        searchQuery: (null === (cU = UU.get(TU)) || void 0 === cU ? void 0 : cU.slice(0, EU.P)) || null,
+        pageNumber: (0, XU.f)(UU.get(XU.e)),
+        banned: "only" === sU ? "with" : "include" === sU ? null : "without"
       }
     }
 
-    function ND(DD, ED) {
-      var aD;
-      const cD = HD(ED);
-      (0, kD.i)(DD, VD, "explore" === ED.section ? null : ED.section), (0, kD.i)(DD, eD, ED.sort === MD ? null : ED.sort), (0, kD.i)(DD, bD, cD === AD ? null : cD), (0, kD.i)(DD, WD, ED.searchQuery), (0, kD.i)(DD, wD, null !== (aD = FD(ED.banned)) && void 0 !== aD ? aD : null), (0, kD.k)(DD, ED.pageNumber)
+    function RU(UU, pU) {
+      var aU;
+      const EU = ZU(pU);
+      (0, XU.h)(UU, bU, "explore" === pU.section ? null : pU.section), (0, XU.h)(UU, CU, pU.sort === WU ? null : pU.sort), (0, XU.h)(UU, rU, EU === qU ? null : EU), (0, XU.h)(UU, TU, pU.searchQuery), (0, XU.h)(UU, fU, null !== (aU = KU(pU.banned)) && void 0 !== aU ? aU : null), (0, XU.i)(UU, pU.pageNumber)
     }
 
-    function GD(DD) {
-      const ED = new URLSearchParams;
-      return ND(ED, {
+    function FU(UU) {
+      const pU = new URLSearchParams;
+      return RU(pU, {
         section: "explore",
-        sort: MD,
-        withFeatures: "strict" === DD ? [DD] : [DD, "strict"],
+        sort: WU,
+        withFeatures: "strict" === UU ? [UU] : [UU, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${TD.f}?${ED.toString()}`
+      }), `${dU.e}?${pU.toString()}`
     }
 
-    function tD(DD) {
-      return HD(DD) === AD
+    function PU(UU) {
+      return ZU(UU) === qU
     }
 
-    function KD(DD) {
-      return null !== DD.searchQuery || "with" === DD.banned || HD(DD) !== AD
+    function IU(UU) {
+      return null !== UU.searchQuery || "with" === UU.banned || ZU(UU) !== qU
     }
 
-    function HD(DD) {
-      return uD.flatMap((ED => {
-        const aD = SD(DD, ED);
-        return "with" === aD ? [ED] : "without" === aD ? [`-${ED}`] : []
+    function ZU(UU) {
+      return vU.flatMap((pU => {
+        const aU = nU(UU, pU);
+        return "with" === aU ? [pU] : "without" === aU ? [`-${pU}`] : []
       })).join(",")
     }
-    const QD = {
+    const xU = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      rD = {
+      zU = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -235,93 +235,93 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function qD(DD) {
-      return Math.round(100 * Math.max(0, 1 - 1 / DD))
+    function BU(UU) {
+      return Math.round(100 * Math.max(0, 1 - 1 / UU))
     }
 
-    function BD(DD, ED, aD, mD) {
-      const kD = [];
-      DD.isBanned && kD.push({
+    function uU(UU, pU, aU, cU) {
+      const XU = [];
+      UU.isBanned && XU.push({
         tone: "warning",
-        text: mD("shaderPackListing:ownerBanned"),
+        text: cU("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: TD
-      } = DD;
-      if (null === DD.brokenError || TD && !TD.error || kD.push({
+        pending: dU
+      } = UU;
+      if (null === UU.brokenError || dU && !dU.error || XU.push({
           tone: "warning",
-          text: mD("shaderPackListing:ownerBroken"),
-          detail: DD.brokenError
-        }), null !== TD && void 0 !== TD && TD.error) kD.push({
+          text: cU("shaderPackListing:ownerBroken"),
+          detail: UU.brokenError
+        }), null !== dU && void 0 !== dU && dU.error) XU.push({
         tone: "warning",
-        text: mD(ED ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, cD.i)(TD.error) ? null : TD.error
+        text: cU(pU ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, EU.p)(dU.error) ? null : dU.error
       });
-      else if (TD) {
-        const DD = null === TD.renderNotBefore ? 0 : TD.renderNotBefore - aD,
-          cD = String(Math.ceil(DD / 6e4)),
-          vD = mD(ED ? DD > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : DD > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: cD
+      else if (dU) {
+        const UU = null === dU.renderNotBefore ? 0 : dU.renderNotBefore - aU,
+          EU = String(Math.ceil(UU / 6e4)),
+          HU = cU(pU ? UU > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : UU > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: EU
           });
-        kD.push({
+        XU.push({
           tone: "info",
-          text: vD,
+          text: HU,
           detail: null
         })
       }
-      return DD.listed || kD.push({
+      return UU.listed || XU.push({
         tone: "info",
-        text: mD("shaderPackListing:ownerUnlisted"),
+        text: cU("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), kD
+      }), XU
     }
 
-    function JD(DD) {
-      return Math.max(1, Math.round(DD / 1024))
+    function YU(UU) {
+      return Math.max(1, Math.round(UU / 1024))
     }
 
-    function RD(DD, ED, aD) {
-      return DD instanceof mD.e && DD.errorMessageForUser ? DD.errorMessageForUser : ED(aD)
+    function NU(UU, pU, aU) {
+      return UU instanceof cU.c && UU.errorMessageForUser ? UU.errorMessageForUser : pU(aU)
     }
   },
-  11129: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD,
-      g: () => kD
+  11270: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      e: () => XU
     });
-    var cD = aD(44);
-    const mD = "shaderPack";
-    async function kD() {
-      var DD;
-      let ED = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (DD = await cD.d.getItem(mD, ED)) && void 0 !== DD ? DD : null
+    var EU = aU(43);
+    const cU = "shaderPack";
+    async function XU() {
+      var UU;
+      let pU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (UU = await EU.f.getItem(cU, pU)) && void 0 !== UU ? UU : null
     }
   },
-  11027: (DD, ED, aD) => {
-    aD.d(ED, {
-      A: () => TD,
-      D: () => cD,
-      F: () => yD,
-      J: () => ID,
-      K: () => wD,
-      L: () => uD,
-      P: () => sD,
-      c: () => FD,
-      d: () => VD,
-      f: () => jD,
-      h: () => SD,
-      i: () => WD,
-      m: () => CD,
-      o: () => AD,
-      p: () => nD,
-      r: () => mD,
-      u: () => MD,
-      v: () => kD,
-      w: () => vD
+  11153: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => cU,
+      C: () => lU,
+      E: () => XU,
+      H: () => HU,
+      J: () => dU,
+      K: () => EU,
+      O: () => AU,
+      P: () => DU,
+      Q: () => fU,
+      U: () => vU,
+      W: () => hU,
+      e: () => KU,
+      h: () => bU,
+      l: () => VU,
+      n: () => nU,
+      p: () => TU,
+      t: () => MU,
+      u: () => RU,
+      y: () => sU
     });
-    const cD = ["forest", "desert", "water", "night", "cave"];
-    const mD = {
+    const EU = ["forest", "desert", "water", "night", "cave"];
+    const cU = {
         full: {
           width: 3840,
           height: 2160
@@ -335,59 +335,67 @@ export const modules = {
           height: 360
         }
       },
-      kD = ["popular", "updated", "newest"],
-      TD = 3,
-      vD = 32,
-      nD = 300;
+      XU = ["popular", "updated", "newest"],
+      dU = 3,
+      HU = 32,
+      sU = 300;
 
-    function sD(DD, ED) {
-      return DD.slice(0, ED).replace(/[\uD800-\uDBFF]$/, "")
+    function hU(UU, pU) {
+      return UU.slice(0, pU).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const ID = 64,
-      uD = 512,
-      yD = 18e5;
+    const DU = 64,
+      vU = 512,
+      AU = 18e5;
 
-    function SD(DD) {
-      const ED = DD,
-        aD = null === ED || void 0 === ED ? void 0 : ED.files;
-      return "number" === typeof(null === ED || void 0 === ED ? void 0 : ED.apiVersion) && "string" === typeof ED.name && (null === ED.author || "string" === typeof ED.author) && (void 0 === ED.keepCircleShadows || "boolean" === typeof ED.keepCircleShadows) && "object" === typeof aD && null !== aD && Object.values(aD).every((DD => "string" === typeof DD))
+    function nU(UU) {
+      const pU = UU,
+        aU = null === pU || void 0 === pU ? void 0 : pU.files;
+      return "number" === typeof(null === pU || void 0 === pU ? void 0 : pU.apiVersion) && "string" === typeof pU.name && (null === pU.author || "string" === typeof pU.author) && (void 0 === pU.keepCircleShadows || "boolean" === typeof pU.keepCircleShadows) && "object" === typeof aU && null !== aU && Object.values(aU).every((UU => "string" === typeof UU))
     }
 
-    function CD(DD, ED) {
+    function MU(UU, pU) {
       return {
-        apiVersion: ED.apiVersion,
-        name: DD.name,
-        author: DD.ownerName,
-        description: DD.description || null,
-        keepCircleShadows: !0 === ED.keepCircleShadows
+        apiVersion: pU.apiVersion,
+        name: UU.name,
+        author: UU.ownerName,
+        description: UU.description || null,
+        keepCircleShadows: !0 === pU.keepCircleShadows
       }
     }
-    const FD = "Bloxdhub",
-      jD = "https://bloxdhub.com/shaders";
+    const KU = "Bloxdhub",
+      VU = "https://bloxdhub.com/shaders";
 
-    function VD(DD) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(DD)}`
+    function bU(UU) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
     }
-    const eD = "Screenshot generation failed.",
-      bD = "Its screenshots couldn't be generated:";
+    const CU = "Screenshot generation failed.",
+      rU = "Its screenshots couldn't be generated:";
 
-    function WD(DD) {
-      var ED;
-      return DD === eD || null !== (ED = null === DD || void 0 === DD ? void 0 : DD.startsWith(bD)) && void 0 !== ED && ED
-    }
-
-    function wD(DD, ED) {
-      return `shaderPacks/${DD}/${ED}.json`
+    function TU(UU) {
+      var pU;
+      return UU === CU || null !== (pU = null === UU || void 0 === UU ? void 0 : UU.startsWith(rU)) && void 0 !== pU && pU
     }
 
-    function MD(DD, ED, aD, cD) {
-      return null === ED.renderId ? AD(DD, ED.baselineVersion, aD, cD) : `${DD}/${function(DD,ED,aD,cD){return`shaderPacks/${DD}/${ED}/${aD}-${cD}.webp`}(ED.packId,ED.renderId,aD,cD)}`
+    function fU(UU, pU) {
+      return `shaderPacks/${UU}/${pU}.json`
     }
 
-    function AD(DD, ED, aD, cD) {
-      return `${DD}/${function(DD,ED,aD){return`shaderPacks/baseline/${DD}/${ED}-${aD}.webp`}(ED,aD,cD)}`
+    function WU(UU, pU, aU, EU) {
+      return `shaderPacks/${UU}/${pU}/${aU}-${EU}.webp`
+    }
+
+    function qU(UU, pU, aU) {
+      return `shaderPacks/baseline/${UU}/${pU}-${aU}.webp`
+    }
+
+    function lU(UU, pU, aU, EU) {
+      return null === pU.renderId ? RU(UU, pU.baselineVersion, aU, EU) : `${UU}/${WU(pU.packId,pU.renderId,aU,EU)}`
+    }
+
+    function RU(UU, pU, aU, EU) {
+      return `${UU}/${qU(pU,aU,EU)}`
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

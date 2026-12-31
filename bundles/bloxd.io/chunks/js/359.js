@@ -1,68 +1,29 @@
 export const id = 359;
 export const ids = [359];
 export const modules = {
-  46150: (DD, ED, aD) => {
-    aD.d(ED, {
-      reportOffGameLoss: () => CD
+  45575: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      blankPhotoCode: () => sU,
+      reportBlankPhoto: () => hU
     });
-    var cD = aD(2566),
-      mD = aD(7613),
-      kD = aD(7602),
-      TD = aD(44),
-      vD = aD(1254),
-      nD = aD(6959),
-      sD = aD(2536),
-      ID = aD(925);
-    const uD = 5,
-      yD = "offGameLosses";
-    const SD = {
-      rust_webgpu: "WebGPU",
-      rust_webgl2: "WebGL",
-      rust_webgl1: "older WebGL"
-    };
+    var EU = aU(2526),
+      cU = aU(1715),
+      XU = aU(106),
+      dU = aU(1002),
+      HU = aU(7674);
 
-    function CD(DD) {
-      var ED;
-      const aD = (0, vD.v)(),
-        kD = function() {
-          const DD = TD.j.getItem(yD);
-          return "string" === typeof(null === DD || void 0 === DD ? void 0 : DD.visit) && "number" === typeof DD.losses ? {
-            visit: DD.visit,
-            losses: DD.losses
-          } : null
-        }(),
-        CD = "lost" === DD.what,
-        jD = CD ? aD : null !== (ED = null === kD || void 0 === kD ? void 0 : kD.visit) && void 0 !== ED ? ED : null;
-      if (null === jD) return;
-      const VD = ((null === kD || void 0 === kD ? void 0 : kD.visit) === jD ? kD.losses : 0) + (CD ? 1 : 0);
-      if (CD && TD.j.setItem(yD, {
-          visit: jD,
-          losses: VD
-        }), VD > uD) return;
-      const eD = jD === aD ? null : jD,
-        bD = ED => {
-          var aD;
-          const cD = {
-            gpuFamily: null !== (aD = (0, ID.e)()) && void 0 !== aD ? aD : "",
-            lossCause: FD(DD)
-          };
-          (0, sD.reportClientError)("render_lost", function(DD) {
-            const ED = null === DD.backend ? "3D graphics" : SD[DD.backend],
-              aD = "lost" === DD.what && "hidden" === DD.page ? ", page hidden" : "";
-            return `${ED} ${DD.what} ${"home"===DD.place?"at home":"on the loading screen"}${aD}${!0===DD.idle?", tab idle":""}${(0,nD.c)()}${(0,nD.p)()}`
-          }(DD), `offgame_${DD.place}_${ED}_n${VD}`, !1, 1 / 0, {
-            context: cD
-          }, eD)
-        };
-      CD ? bD("lost") : (0, cD.c)((() => {
-        bD(`restored_${(0,mD.l)(DD.afterMs)}`)
-      }))
+    function sU(UU, pU, aU, EU, cU) {
+      return `${UU}-${pU}-${null===aU?"noloss":aU>=EU?"loss_photo":`loss_${(0,HU.d)(EU-aU)}`}-${cU}`
     }
 
-    function FD(DD) {
-      return "lost" === DD.what && void 0 !== DD.browserMessage ? (0, kD.m)(!1, DD.browserMessage, "destroyed" === DD.reason) : ""
+    function hU(UU, pU, aU, HU) {
+      var hU, DU;
+      const vU = (0, XU.getOperatingSystem)(),
+        AU = "ios" === vU ? `ios_${(0,dU.b)()}` : vU,
+        nU = sU(null !== (hU = null === (DU = (0, cU.Bb)().gameRender()) || void 0 === DU ? void 0 : DU.renderer) && void 0 !== hU ? hU : "unknown", AU, HU, aU, pU);
+      (0, EU.reportClientError)("photo_blank", new Error(`Screenshot mode's photo came out blank ${UU} times on ${(0,XU.getBrowserName)()}, then ${pU}`), nU)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

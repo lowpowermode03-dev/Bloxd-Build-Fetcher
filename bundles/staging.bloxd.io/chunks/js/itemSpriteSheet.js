@@ -1,147 +1,149 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  66189: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      MADE_ON_ASK_PER_FRAME: () => kD,
-      PacedItemSprites: () => TD,
-      SLICE_MS: () => mD
+  66550: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      MADE_ON_ASK_PER_FRAME: () => XU,
+      PacedItemSprites: () => dU,
+      SLICE_MS: () => cU
     });
-    var cD = aD(905);
-    const mD = 4,
-      kD = 8;
-    class TD {
-      constructor(DD) {
-        this.sheet = DD, this.cancelIdle = null, this.madeThisFrame = 0
+    var EU = aU(979);
+    const cU = 4,
+      XU = 8;
+    class dU {
+      constructor(UU) {
+        this.sheet = UU, this.cancelIdle = null, this.madeThisFrame = 0
       }
-      url(DD) {
-        const ED = this.sheet.made(DD);
-        if (null !== ED || this.madeThisFrame >= kD) return ED;
-        const aD = this.sheet.make(DD);
-        return null !== aD && (0 === this.madeThisFrame && requestAnimationFrame((() => {
+      url(UU) {
+        const pU = this.sheet.made(UU);
+        if (null !== pU || this.madeThisFrame >= XU) return pU;
+        const aU = this.sheet.make(UU);
+        return null !== aU && (0 === this.madeThisFrame && requestAnimationFrame((() => {
           this.madeThisFrame = 0
-        })), this.madeThisFrame++), aD
+        })), this.madeThisFrame++), aU
       }
       resume() {
-        this.cancelIdle ??= (0, cD.f)((DD => {
+        this.cancelIdle ??= (0, EU.i)((UU => {
           this.cancelIdle = null;
-          const ED = !0 === DD.didTimeout ? mD : Math.min(mD, DD.timeRemaining()),
-            aD = performance.now();
-          let cD;
+          const pU = !0 === UU.didTimeout ? cU : Math.min(cU, UU.timeRemaining()),
+            aU = performance.now();
+          let EU;
           do {
-            cD = this.sheet.makeNext()
-          } while (cD && performance.now() - aD < ED);
-          cD && this.resume()
+            EU = this.sheet.makeNext()
+          } while (EU && performance.now() - aU < pU);
+          EU && this.resume()
         }), {
           timeoutMs: 500
         })
       }
       pause() {
-        var DD;
-        null === (DD = this.cancelIdle) || void 0 === DD || DD.call(this), this.cancelIdle = null
+        var UU;
+        null === (UU = this.cancelIdle) || void 0 === UU || UU.call(this), this.cancelIdle = null
       }
     }
   },
-  66180: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      readItemSpriteSheet: () => nD
+  66544: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      readItemSpriteSheet: () => hU
     });
-    const cD = [137, 80, 78, 71, 13, 10, 26, 10],
-      mD = Uint32Array.from({
+    const EU = [137, 80, 78, 71, 13, 10, 26, 10],
+      cU = Uint32Array.from({
         length: 256
-      }, ((DD, ED) => {
-        let aD = ED;
-        for (let cD = 0; cD < 8; cD++) aD = 1 & aD ? 3988292384 ^ aD >>> 1 : aD >>> 1;
-        return aD
+      }, ((UU, pU) => {
+        let aU = pU;
+        for (let EU = 0; EU < 8; EU++) aU = 1 & aU ? 3988292384 ^ aU >>> 1 : aU >>> 1;
+        return aU
       }));
 
-    function kD(DD) {
-      return [DD >>> 24, DD >>> 16 & 255, DD >>> 8 & 255, 255 & DD]
+    function XU(UU) {
+      return [UU >>> 24, UU >>> 16 & 255, UU >>> 8 & 255, 255 & UU]
     }
 
-    function TD(DD, ED, aD) {
-      DD.push(...kD(aD.length));
-      const cD = DD.length;
-      for (let mD = 0; mD < ED.length; mD++) DD.push(ED.charCodeAt(mD));
-      for (const mD of aD) DD.push(mD);
-      let TD = 4294967295;
-      for (let kD = cD; kD < DD.length; kD++) TD = mD[255 & (TD ^ DD[kD])] ^ TD >>> 8;
-      DD.push(...kD((4294967295 ^ TD) >>> 0))
+    function dU(UU, pU, aU) {
+      UU.push(...XU(aU.length));
+      const EU = UU.length;
+      for (let cU = 0; cU < pU.length; cU++) UU.push(pU.charCodeAt(cU));
+      for (const cU of aU) UU.push(cU);
+      let dU = 4294967295;
+      for (let XU = EU; XU < UU.length; XU++) dU = cU[255 & (dU ^ UU[XU])] ^ dU >>> 8;
+      UU.push(...XU((4294967295 ^ dU) >>> 0))
     }
 
-    function vD(DD, ED) {
+    function HU(UU) {
+      let pU = 1,
+        aU = 0;
+      for (const cU of UU) pU = (pU + cU) % 65521, aU = (aU + pU) % 65521;
+      const {
+        length: EU
+      } = UU;
+      return [120, 1, 1, 255 & EU, EU >>> 8, 255 & ~EU, ~EU >>> 8 & 255, ...UU, ...XU((aU << 16 | pU) >>> 0)]
+    }
+
+    function sU(UU, pU) {
       let {
-        width: aD,
-        height: mD,
-        colours: vD,
-        srgb: nD,
-        paletteAt: sD,
-        pixelsAt: ID
-      } = ED;
-      const uD = [...cD];
-      TD(uD, "IHDR", [...kD(aD), ...kD(mD), 8, 3, 0, 0, 0]), nD && TD(uD, "sRGB", [0]);
-      const yD = [],
-        SD = [];
-      for (let cD = sD; cD < sD + 4 * vD; cD += 4) yD.push(DD[cD], DD[cD + 1], DD[cD + 2]), 255 !== DD[cD + 3] && SD.push(DD[cD + 3]);
-      TD(uD, "PLTE", yD), SD.length > 0 && TD(uD, "tRNS", SD);
-      const CD = [];
-      for (let cD = 0; cD < mD; cD++) {
-        CD.push(0);
-        for (let ED = 0; ED < aD; ED++) CD.push(DD[ID + cD * aD + ED])
+        width: aU,
+        height: cU,
+        colours: sU,
+        srgb: hU,
+        paletteAt: DU,
+        pixelsAt: vU
+      } = pU;
+      const AU = [...EU];
+      dU(AU, "IHDR", [...XU(aU), ...XU(cU), 8, 3, 0, 0, 0]), hU && dU(AU, "sRGB", [0]);
+      const nU = [],
+        MU = [];
+      for (let EU = DU; EU < DU + 4 * sU; EU += 4) nU.push(UU[EU], UU[EU + 1], UU[EU + 2]), 255 !== UU[EU + 3] && MU.push(UU[EU + 3]);
+      dU(AU, "PLTE", nU), MU.length > 0 && dU(AU, "tRNS", MU);
+      const KU = [];
+      for (let EU = 0; EU < cU; EU++) {
+        KU.push(0);
+        for (let pU = 0; pU < aU; pU++) KU.push(UU[vU + EU * aU + pU])
       }
-      return TD(uD, "IDAT", function(DD) {
-        let ED = 1,
-          aD = 0;
-        for (const mD of DD) ED = (ED + mD) % 65521, aD = (aD + ED) % 65521;
-        const {
-          length: cD
-        } = DD;
-        return [120, 1, 1, 255 & cD, cD >>> 8, 255 & ~cD, ~cD >>> 8 & 255, ...DD, ...kD((aD << 16 | ED) >>> 0)]
-      }(CD)), TD(uD, "IEND", []), uD
+      return dU(AU, "IDAT", HU(KU)), dU(AU, "IEND", []), AU
     }
 
-    function nD(DD) {
-      const ED = 4 + new DataView(DD.buffer, DD.byteOffset).getUint32(0, !0),
-        aD = (new TextDecoder).decode(DD.subarray(4, ED)).split("\n"),
-        cD = new Map;
-      let mD = ED + 4 * aD.length;
-      for (const [vD, uD] of aD.entries()) {
-        const [aD, kD, TD, nD] = DD.subarray(ED + 4 * vD);
-        cD.set(uD, {
-          width: aD,
-          height: kD,
-          colours: TD + 1,
-          srgb: 1 === nD,
-          paletteAt: mD,
+    function hU(UU) {
+      const pU = 4 + new DataView(UU.buffer, UU.byteOffset).getUint32(0, !0),
+        aU = (new TextDecoder).decode(UU.subarray(4, pU)).split("\n"),
+        EU = new Map;
+      let cU = pU + 4 * aU.length;
+      for (const [sU, vU] of aU.entries()) {
+        const [aU, XU, dU, HU] = UU.subarray(pU + 4 * sU);
+        EU.set(vU, {
+          width: aU,
+          height: XU,
+          colours: dU + 1,
+          srgb: 1 === HU,
+          paletteAt: cU,
           pixelsAt: 0
-        }), mD += 4 * (TD + 1)
+        }), cU += 4 * (dU + 1)
       }
-      let kD = mD;
-      for (const vD of cD.values()) vD.pixelsAt = kD, kD += vD.width * vD.height;
-      if (kD !== DD.length) throw new Error(`the sheet's sprites end at ${kD} of its ${DD.length} bytes`);
-      const TD = new Map;
-      let nD = DD;
-      const sD = DD => {
-          const ED = cD.get(DD);
-          var aD;
-          if (void 0 === ED || null === nD) return null !== (aD = TD.get(DD)) && void 0 !== aD ? aD : null;
-          const mD = `data:image/png;base64,${btoa(String.fromCharCode(...vD(nD,ED)))}`;
-          return TD.set(DD, mD), cD.delete(DD), 0 === cD.size && (nD = null), mD
+      let XU = cU;
+      for (const sU of EU.values()) sU.pixelsAt = XU, XU += sU.width * sU.height;
+      if (XU !== UU.length) throw new Error(`the sheet's sprites end at ${XU} of its ${UU.length} bytes`);
+      const dU = new Map;
+      let HU = UU;
+      const hU = UU => {
+          const pU = EU.get(UU);
+          var aU;
+          if (void 0 === pU || null === HU) return null !== (aU = dU.get(UU)) && void 0 !== aU ? aU : null;
+          const cU = `data:image/png;base64,${btoa(String.fromCharCode(...sU(HU,pU)))}`;
+          return dU.set(UU, cU), EU.delete(UU), 0 === EU.size && (HU = null), cU
         },
-        ID = cD.keys();
+        DU = EU.keys();
       return {
-        made: DD => {
-          var ED;
-          return null !== (ED = TD.get(DD)) && void 0 !== ED ? ED : null
+        made: UU => {
+          var pU;
+          return null !== (pU = dU.get(UU)) && void 0 !== pU ? pU : null
         },
-        make: sD,
+        make: hU,
         makeNext: () => {
-          const DD = ID.next();
-          return !0 !== DD.done && sD(DD.value), cD.size > 0
+          const UU = DU.next();
+          return !0 !== UU.done && hU(UU.value), EU.size > 0
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,44 +1,45 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  66267: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => kD
+  66650: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => XU
     });
-    var cD = aD(66272),
-      mD = aD(66277);
-    const kD = function(DD, ED, aD) {
-      let kD;
-      const TD = new mD.c({
-        wallet: !0,
-        mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==aD&&void 0!==aD?aD:"4v4v4v4"}`,
-        noTierLossKey: "nothingLost",
-        matchEvents: !1
-      });
+    var EU = aU(66659),
+      cU = aU(66668);
+    const XU = function(UU, pU, aU) {
+      let XU;
+      const dU = new cU.b({
+          wallet: !0,
+          mapImageDir: "bedwars",
+          boardTitleKey: `mode_${null!==aU&&void 0!==aU?aU:"4v4v4v4"}`,
+          noTierLossKey: "nothingLost",
+          matchEvents: !1
+        }),
+        HU = (UU, pU) => {
+          if (!pU || "Mesh" !== XU.getEntityType(pU)) return;
+          const aU = XU.getEntityName(pU);
+          "Upgrades" === aU ? XU.openShop(UU, !1, "Upgrades") : "Items" === aU && XU.openShop(UU, !1, "Recommended")
+        };
       return {
         plugins: {
-          placeAgainstBeds: (0, cD.b)()
+          placeAgainstBeds: (0, EU.d)()
         },
-        onCreate: DD => {
-          kD = DD, TD.open(kD)
+        onCreate: UU => {
+          XU = UU, dU.open(XU)
         },
         onClose: () => {
-          TD.close()
+          dU.close()
         },
-        onReceivedMessageFromServer: (DD, ED) => {
-          TD.Wy(DD, ED)
+        onReceivedMessageFromServer: (UU, pU) => {
+          dU.bA(UU, pU)
         },
-        onPlayerAltAction: (DD, ED, aD, cD, mD, TD) => {
-          ((DD, ED) => {
-            if (!ED || "Mesh" !== kD.getEntityType(ED)) return;
-            const aD = kD.getEntityName(ED);
-            "Upgrades" === aD ? kD.openShop(DD, !1, "Upgrades") : "Items" === aD && kD.openShop(DD, !1, "Recommended")
-          })(DD, TD)
+        onPlayerAltAction: (UU, pU, aU, EU, cU, XU) => {
+          HU(UU, XU)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

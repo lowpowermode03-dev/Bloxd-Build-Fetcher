@@ -1,0 +1,191 @@
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup {
+  --popupPadding: max(12px, 1rem);
+  box-sizing: border-box;
+  max-width: calc(100vw - 16px);
+  width: max(380px, 34rem)
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .PopupHeader {
+  text-wrap: balance;
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  font-size: max(18px, 1.5rem);
+  justify-content: center;
+  line-height: 1.3;
+  min-height: max(44px, 3.84rem)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .GenericPopup .LoginPopup.LoginAskPopup .PopupHeader {
+    font-size: min(16px, 4.2vw);
+    padding: 6px 48px
+  }
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginPopupInner {
+  gap: max(12px, 1rem)
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginAskPopupWell {
+  padding: 10px 14px
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginAskPlayed {
+  align-items: center;
+  color: #f6f6f6;
+  display: flex;
+  font-size: 16px;
+  gap: 14px;
+  justify-content: center;
+  line-height: 1.3;
+  text-align: left
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginAskPlayedHead {
+  flex: none;
+  font-size: 42.6666666667px;
+  height: 64px;
+  margin-bottom: 14.72px;
+  width: 64px
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginAskPlayedText {
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginAskPlayedTime {
+  color: #ffb914;
+  display: block;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons {
+  grid-gap: max(10px, .75rem);
+  display: grid;
+  gap: max(10px, .75rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons .LoginButtonContainer {
+  font-size: 16px
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons .LoginButtonContainer:last-child:nth-child(odd) {
+  grid-column: 1/-1
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons .LoginButtonContainer:last-child:nth-child(odd) .LoginButtonBody {
+  justify-content: center
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons .LoginButtonContainer .LoginButton {
+  height: 46px
+}
+
+.GenericPopup .LoginPopup.LoginAskPopup .LoginOptionListButtons .LoginButtonContainer .LoginButtonBody {
+  padding: 0 14px
+}

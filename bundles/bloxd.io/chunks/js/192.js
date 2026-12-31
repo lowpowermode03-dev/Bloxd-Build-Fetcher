@@ -1,748 +1,689 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  10935: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => mD
+  11057: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU
     });
-    var cD = aD(10937);
+    var EU = aU(11064);
 
-    function mD() {
-      return (0, cD.e)("Leave current game and play recording?")
+    function cU() {
+      return (0, EU.d)("Leave current game and play recording?")
     }
   },
-  10928: (DD, ED, aD) => {
-    aD.d(ED, {
-      B: () => SD,
-      E: () => nD,
-      I: () => jD,
-      M: () => uD,
-      Q: () => vD,
-      e: () => mD,
-      h: () => cD,
-      i: () => kD,
-      m: () => TD,
-      p: () => sD,
-      s: () => ID,
-      v: () => yD,
-      x: () => CD,
-      z: () => FD
+  11053: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => MU,
+      D: () => KU,
+      G: () => nU,
+      I: () => sU,
+      M: () => VU,
+      P: () => vU,
+      S: () => HU,
+      e: () => cU,
+      i: () => EU,
+      l: () => XU,
+      p: () => dU,
+      s: () => hU,
+      w: () => DU,
+      y: () => AU
     });
-    const cD = [1, 2, 4, 8, 16, 32, 64],
-      mD = 5;
+    const EU = [1, 2, 4, 8, 16, 32, 64],
+      cU = 5;
 
-    function kD(DD, ED) {
-      return Math.max(0, Math.min(DD, ED))
+    function XU(UU, pU) {
+      return Math.max(0, Math.min(UU, pU))
     }
 
-    function TD(DD) {
-      const ED = DD.maxTick + 1,
-        aD = Math.max(1, Math.ceil(ED / DD.zoomLevel)),
-        cD = Math.floor(aD / 2);
-      let mD = DD.centerTick - cD;
-      mD = Math.max(0, Math.min(mD, DD.maxTick - aD + 1));
+    function dU(UU) {
+      const pU = UU.maxTick + 1,
+        aU = Math.max(1, Math.ceil(pU / UU.zoomLevel)),
+        EU = Math.floor(aU / 2);
+      let cU = UU.centerTick - EU;
+      cU = Math.max(0, Math.min(cU, UU.maxTick - aU + 1));
       return {
-        viewStart: mD,
-        viewEnd: Math.min(DD.maxTick, mD + aD - 1)
+        viewStart: cU,
+        viewEnd: Math.min(UU.maxTick, cU + aU - 1)
       }
     }
 
-    function vD(DD, ED, aD) {
-      return aD <= ED ? 0 : (DD - ED) / (aD - ED) * 100
+    function HU(UU, pU, aU) {
+      return aU <= pU ? 0 : (UU - pU) / (aU - pU) * 100
     }
 
-    function nD(DD, ED, aD) {
-      const cD = aD - ED;
-      return Math.round(ED + DD / 100 * cD)
+    function sU(UU, pU, aU) {
+      const EU = aU - pU;
+      return Math.round(pU + UU / 100 * EU)
     }
 
-    function sD(DD, ED) {
-      const aD = Math.floor(DD / ED / 60),
-        cD = Math.floor(DD / ED % 60),
-        mD = DD % ED;
-      return `${aD.toString().padStart(2,"0")}:${cD.toString().padStart(2,"0")}:${mD.toString().padStart(2,"0")}`
+    function hU(UU, pU) {
+      const aU = Math.floor(UU / pU / 60),
+        EU = Math.floor(UU / pU % 60),
+        cU = UU % pU;
+      return `${aU.toString().padStart(2,"0")}:${EU.toString().padStart(2,"0")}:${cU.toString().padStart(2,"0")}`
     }
 
-    function ID(DD) {
-      return Number.isInteger(DD) || cD.includes(DD) ? `${Math.round(DD)}\xd7` : `${DD.toFixed(1)}\xd7`
+    function DU(UU) {
+      return Number.isInteger(UU) || EU.includes(UU) ? `${Math.round(UU)}\xd7` : `${UU.toFixed(1)}\xd7`
     }
 
-    function uD(DD, ED) {
-      const aD = cD.indexOf(DD);
-      if (-1 !== aD) return "in" === ED ? cD[Math.min(aD + 1, cD.length - 1)] : cD[Math.max(aD - 1, 0)];
-      if ("in" === ED) {
-        for (const ED of cD)
-          if (ED >= DD) return ED;
-        return DD
+    function vU(UU, pU) {
+      const aU = EU.indexOf(UU);
+      if (-1 !== aU) return "in" === pU ? EU[Math.min(aU + 1, EU.length - 1)] : EU[Math.max(aU - 1, 0)];
+      if ("in" === pU) {
+        for (const pU of EU)
+          if (pU >= UU) return pU;
+        return UU
       }
-      for (let mD = cD.length - 1; mD >= 0; mD--)
-        if (cD[mD] <= DD) return cD[mD];
-      return cD[0]
+      for (let cU = EU.length - 1; cU >= 0; cU--)
+        if (EU[cU] <= UU) return EU[cU];
+      return EU[0]
     }
 
-    function yD(DD, ED) {
-      const aD = ED.getBoundingClientRect();
-      if (aD.width <= 0) return 0;
-      const cD = (DD - aD.left) / aD.width * 100;
-      return Math.max(0, Math.min(100, cD))
+    function AU(UU, pU) {
+      const aU = pU.getBoundingClientRect();
+      if (aU.width <= 0) return 0;
+      const EU = (UU - aU.left) / aU.width * 100;
+      return Math.max(0, Math.min(100, EU))
     }
 
-    function SD(DD, ED) {
-      return ED <= 0 ? 0 : DD / ED * 100
+    function nU(UU, pU) {
+      return pU <= 0 ? 0 : UU / pU * 100
     }
 
-    function CD(DD, ED, aD) {
-      const cD = [];
-      let mD = Math.ceil(DD / aD) * aD;
-      for (; mD <= ED;) cD.push(mD), mD += aD;
-      return cD
+    function MU(UU, pU, aU) {
+      const EU = [];
+      let cU = Math.ceil(UU / aU) * aU;
+      for (; cU <= pU;) EU.push(cU), cU += aU;
+      return EU
     }
 
-    function FD(DD, ED) {
-      return null !== DD && null !== ED && DD.inTick === ED.inTick && DD.outTick === ED.outTick
+    function KU(UU, pU) {
+      return null !== UU && null !== pU && UU.inTick === pU.inTick && UU.outTick === pU.outTick
     }
 
-    function jD(DD, ED, aD, cD) {
-      const mD = null !== aD && (DD < aD.inTick || DD > aD.outTick),
-        kD = FD(aD, cD);
+    function VU(UU, pU, aU, EU) {
+      const cU = null !== aU && (UU < aU.inTick || UU > aU.outTick),
+        XU = KU(aU, EU);
       return {
-        My: Math.max(0, DD - 3 * ED),
-        clearMark: mD && kD,
-        pastMark: mD && !kD
+        rA: Math.max(0, UU - 3 * pU),
+        clearMark: cU && XU,
+        pastMark: cU && !XU
       }
     }
   },
-  10913: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => CD,
-      h: () => jD,
-      j: () => FD,
-      k: () => VD
+  11042: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => VU,
+      c: () => CU,
+      g: () => bU,
+      h: () => TU
     });
-    var cD = aD(70),
-      mD = aD(2772),
-      kD = aD(10917),
-      TD = aD(10919),
-      vD = aD(148);
-    const nD = "Someone";
-    class sD {
-      constructor(DD, ED) {
-        this.found = DD, this.scope = ED, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = DD.me, this.myTeam = null === DD.me ? void 0 : DD.teams.get(DD.me), this.subject = DD.ownRecording || "me" === ED ? DD.me : null
+    var EU = aU(76),
+      cU = aU(2760),
+      XU = aU(11045),
+      dU = aU(11048),
+      HU = aU(153);
+    const sU = "Someone";
+    class hU {
+      constructor(UU, pU) {
+        this.found = UU, this.scope = pU, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = UU.me, this.myTeam = null === UU.me ? void 0 : UU.teams.get(UU.me), this.subject = UU.ownRecording || "me" === pU ? UU.me : null
       }
-      shows(DD) {
+      shows(UU) {
         const {
-          me: ED,
-          myTeam: aD
-        } = this, cD = "me" === this.scope;
-        switch (DD.kind) {
+          me: pU,
+          myTeam: aU
+        } = this, EU = "me" === this.scope;
+        switch (UU.kind) {
           case "kill":
-            return !cD || DD.killer === ED || DD.victim === ED;
+            return !EU || UU.killer === pU || UU.victim === pU;
           case "death":
-            return !cD || DD.victim === ED;
+            return !EU || UU.victim === pU;
           case "bed":
-            return !cD || DD.breaker === ED || DD.team === aD;
+            return !EU || UU.breaker === pU || UU.team === aU;
           case "feed":
-            return !cD || DD.actor === ED || DD.targetId === ED;
+            return !EU || UU.actor === pU || UU.targetId === pU;
           case "armour":
-            return !cD && !this.found.ownRecording || DD.player === ED;
+            return !EU && !this.found.ownRecording || UU.player === pU;
           case "upgrade":
-            return !cD && !this.found.ownRecording || DD.team === aD
+            return !EU && !this.found.ownRecording || UU.team === aU
         }
       }
-      marker(DD) {
+      marker(UU) {
         const {
-          subject: ED
-        } = this, aD = null === ED ? void 0 : this.myTeam;
-        switch (DD.kind) {
+          subject: pU
+        } = this, aU = null === pU ? void 0 : this.myTeam;
+        switch (UU.kind) {
           case "kill": {
-            const aD = DD.streak > 0 ? ` \xb7 ${DD.streak} kill streak` : "",
-              cD = `${DD.finalKill?"Final kill: ":""}${this.name(DD.killer)} eliminated ${this.name(DD.victim,"you")}${aD}`;
-            if (DD.victim === ED) return {
-              My: DD.My,
+            const aU = UU.streak > 0 ? ` \xb7 ${UU.streak} kill streak` : "",
+              EU = `${UU.finalKill?"Final kill: ":""}${this.name(UU.killer)} eliminated ${this.name(UU.victim,"you")}${aU}`;
+            if (UU.victim === pU) return {
+              rA: UU.rA,
               icon: "skull",
               tone: "bad",
-              label: cD
+              label: EU
             };
-            const mD = DD.finalKill ? "star" : DD.streak > 0 ? "fire" : "swords";
+            const cU = UU.finalKill ? "star" : UU.streak > 0 ? "fire" : "swords";
             return {
-              My: DD.My,
-              icon: mD,
-              tone: DD.killer === ED ? "good" : "neutral",
-              label: cD
+              rA: UU.rA,
+              icon: cU,
+              tone: UU.killer === pU ? "good" : "neutral",
+              label: EU
             }
           }
           case "death":
             return {
-              My: DD.My, icon: "skull", tone: DD.victim === ED ? "bad" : "neutral", label: `${this.name(DD.victim)} died`
+              rA: UU.rA, icon: "skull", tone: UU.victim === pU ? "bad" : "neutral", label: `${this.name(UU.victim)} died`
             };
           case "bed": {
-            var cD;
-            const mD = null === DD.breaker ? null !== (cD = DD.breakerName) && void 0 !== cD ? cD : "Something" : this.name(DD.breaker),
-              kD = DD.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,vD.C)(DD.team)} bed`,
-              TD = DD.team === aD ? "bad" : DD.breaker === ED && null !== ED ? "good" : "neutral";
+            var EU;
+            const cU = null === UU.breaker ? null !== (EU = UU.breakerName) && void 0 !== EU ? EU : "Something" : this.name(UU.breaker),
+              XU = UU.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,HU.A)(UU.team)} bed`,
+              dU = UU.team === aU ? "bad" : UU.breaker === pU && null !== pU ? "good" : "neutral";
             return {
-              My: DD.My,
+              rA: UU.rA,
               icon: "hammer",
-              tone: TD,
-              label: `${mD} broke ${kD}`
+              tone: dU,
+              label: `${cU} broke ${XU}`
             }
           }
           case "feed": {
-            const ED = null === DD.targetId ? DD.targetName : this.name(DD.targetId, "you"),
-              aD = null === ED ? "" : ` \u2192 ${ED}`,
-              cD = "" === DD.withItem ? "" : ` (${DD.withItem})`;
+            const pU = null === UU.targetId ? UU.targetName : this.name(UU.targetId, "you"),
+              aU = null === pU ? "" : ` \u2192 ${pU}`,
+              EU = "" === UU.withItem ? "" : ` (${UU.withItem})`;
             return {
-              My: DD.My,
+              rA: UU.rA,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(DD.actor)}${aD}${cD}`
+              label: `${this.name(UU.actor)}${aU}${EU}`
             }
           }
           case "armour":
             return {
-              My: DD.My, icon: "shield", tone: DD.player === ED ? "good" : "neutral", label: `${this.name(DD.player)} got ${DD.material} armour`
+              rA: UU.rA, icon: "shield", tone: UU.player === pU ? "good" : "neutral", label: `${this.name(UU.player)} got ${UU.material} armour`
             };
           case "upgrade": {
-            const ED = DD.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,vD.C)(DD.team)} team`;
+            const pU = UU.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,HU.A)(UU.team)} team`;
             return {
-              My: DD.My,
+              rA: UU.rA,
               icon: "angles-up",
-              tone: DD.team === aD ? "good" : "neutral",
-              label: `${ED} upgraded armour to ${DD.tier}`
+              tone: UU.team === aU ? "good" : "neutral",
+              label: `${pU} upgraded armour to ${UU.tier}`
             }
           }
         }
       }
-      name(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return DD === this.me && this.found.ownRecording ? ED : this.found.names.get(DD) || nD
+      name(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return UU === this.me && this.found.ownRecording ? pU : this.found.names.get(UU) || sU
       }
     }
-    var ID = aD(1647);
-    var uD = aD(10928);
-    const yD = new class {
-      constructor(DD, ED, aD) {
-        this.scan = DD, this.replayId = ED, this.playbackMark = aD, this.listeners = new ID.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+
+    function DU(UU, pU) {
+      const aU = new hU(UU, null === UU.me ? "all" : pU);
+      return UU.moments.filter((UU => aU.shows(UU))).map((UU => aU.marker(UU)))
+    }
+
+    function vU(UU, pU, aU) {
+      const EU = UU.moments.filter((UU => UU.rA >= pU && UU.rA <= aU)).map((UU => ({
+        ...UU,
+        rA: UU.rA - pU
+      })));
+      return {
+        ...UU,
+        moments: EU
       }
-      async open(DD, ED) {
-        var aD, cD;
-        let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const kD = ++this.opens;
-        this.opening.add(kD), this.crop = null;
-        const TD = this.startScan(DD, kD, mD);
+    }
+    var AU = aU(1709);
+    var nU = aU(11053);
+    const MU = new class {
+      constructor(UU, pU, aU) {
+        this.scan = UU, this.replayId = pU, this.playbackMark = aU, this.listeners = new AU.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+      }
+      async open(UU, pU) {
+        var aU, EU;
+        let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const XU = ++this.opens;
+        this.opening.add(XU), this.crop = null;
+        const dU = this.startScan(UU, XU, cU);
         try {
-          await ED()
-        } catch (ID) {
-          var vD;
-          throw this.opening.delete(kD), null === (vD = this.scanning.get(kD)) || void 0 === vD || vD.abort(), this.showSettled(), ID
+          await pU()
+        } catch (DU) {
+          var HU;
+          throw this.opening.delete(XU), null === (HU = this.scanning.get(XU)) || void 0 === HU || HU.abort(), this.showSettled(), DU
         }
-        this.opening.delete(kD);
-        const nD = this.replayId(),
-          sD = this.playbackMark();
-        null !== nD && kD > (null !== (aD = null === (cD = this.settled) || void 0 === cD ? void 0 : cD.open) && void 0 !== aD ? aD : this.shownOpen) && (this.settled = {
-          open: kD,
-          replayId: nD,
-          scan: TD,
-          openedMark: sD
+        this.opening.delete(XU);
+        const sU = this.replayId(),
+          hU = this.playbackMark();
+        null !== sU && XU > (null !== (aU = null === (EU = this.settled) || void 0 === EU ? void 0 : EU.open) && void 0 !== aU ? aU : this.shownOpen) && (this.settled = {
+          open: XU,
+          replayId: sU,
+          scan: dU,
+          openedMark: hU
         }), this.showSettled()
       }
-      noteCrop(DD, ED, aD) {
-        var cD;
-        const mD = (null === (cD = this.shown) || void 0 === cD ? void 0 : cD.replayId) === DD ? this.shown : null;
-        this.crop = mD && {
-          fromId: DD,
-          scan: mD.scan,
-          crops: [...mD.crops, {
-            start: ED,
-            end: aD
+      noteCrop(UU, pU, aU) {
+        var EU;
+        const cU = (null === (EU = this.shown) || void 0 === EU ? void 0 : EU.replayId) === UU ? this.shown : null;
+        this.crop = cU && {
+          fromId: UU,
+          scan: cU.scan,
+          crops: [...cU.crops, {
+            start: pU,
+            end: aU
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(DD) {
+      noteReplayId(UU) {
         const {
-          crop: ED
+          crop: pU
         } = this;
-        null !== ED && null !== DD && DD !== ED.fromId && (this.crop = null, this.show(DD, ED.scan, ED.crops, null))
+        null !== pU && null !== UU && UU !== pU.fromId && (this.crop = null, this.show(UU, pU.scan, pU.crops, null))
       }
-      momentsFor(DD) {
-        return null !== this.shown && this.shown.replayId === DD ? this.shown.moments : null
+      momentsFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.moments : null
       }
-      scopeFor(DD) {
-        return null !== this.shown && this.shown.replayId === DD ? this.shown.scan.scope : null
+      scopeFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.scan.scope : null
       }
-      openedMarkFor(DD) {
-        return null !== this.shown && this.shown.replayId === DD ? this.shown.openedMark : null
+      openedMarkFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.openedMark : null
       }
-      followedFor(DD) {
-        var ED;
-        if (null === this.shown || this.shown.replayId !== DD) return null;
+      followedFor(UU) {
+        var pU;
+        if (null === this.shown || this.shown.replayId !== UU) return null;
         const {
-          crops: aD,
-          scan: cD
+          crops: aU,
+          scan: EU
         } = this.shown;
-        return 0 === aD.length || !0 === (null === (ED = cD.followed) || void 0 === ED ? void 0 : ED.whole) ? cD.followed : null
+        return 0 === aU.length || !0 === (null === (pU = EU.followed) || void 0 === pU ? void 0 : pU.whole) ? EU.followed : null
       }
-      chooseScope(DD, ED) {
-        var aD;
-        (null === (aD = this.shown) || void 0 === aD ? void 0 : aD.replayId) === DD && (this.shown.scan.scope = ED, this.changed())
+      chooseScope(UU, pU) {
+        var aU;
+        (null === (aU = this.shown) || void 0 === aU ? void 0 : aU.replayId) === UU && (this.shown.scan.scope = pU, this.changed())
       }
-      subscribe(DD) {
-        return this.listeners.add(DD)
+      subscribe(UU) {
+        return this.listeners.add(UU)
       }
-      startScan(DD, ED, aD) {
-        const cD = {
+      startScan(UU, pU, aU) {
+        const EU = {
             found: null,
             scope: null,
-            followed: aD
+            followed: aU
           },
-          mD = new AbortController;
-        return this.scanning.set(ED, mD), this.scan(DD, mD.signal).then((DD => {
-          var ED;
-          cD.found = DD, (null === (ED = this.shown) || void 0 === ED ? void 0 : ED.scan) === cD && this.show(this.shown.replayId, cD, this.shown.crops, this.shown.openedMark)
-        }), (DD => {
-          console.error(DD)
+          cU = new AbortController;
+        return this.scanning.set(pU, cU), this.scan(UU, cU.signal).then((UU => {
+          var pU;
+          EU.found = UU, (null === (pU = this.shown) || void 0 === pU ? void 0 : pU.scan) === EU && this.show(this.shown.replayId, EU, this.shown.crops, this.shown.openedMark)
+        }), (UU => {
+          console.error(UU)
         })).finally((() => {
-          this.scanning.delete(ED)
-        })), cD
+          this.scanning.delete(pU)
+        })), EU
       }
       showSettled() {
         const {
-          settled: DD
+          settled: UU
         } = this;
-        if (null !== DD && ![...this.opening].some((ED => ED > DD.open)) && (this.settled = null, this.replayId() === DD.replayId)) {
-          for (const [ED, aD] of this.scanning) ED < DD.open && aD.abort();
-          this.shownOpen = DD.open, this.show(DD.replayId, DD.scan, [], DD.openedMark)
+        if (null !== UU && ![...this.opening].some((pU => pU > UU.open)) && (this.settled = null, this.replayId() === UU.replayId)) {
+          for (const [pU, aU] of this.scanning) pU < UU.open && aU.abort();
+          this.shownOpen = UU.open, this.show(UU.replayId, UU.scan, [], UU.openedMark)
         }
       }
-      show(DD, ED, aD, cD) {
-        const mD = ED.found && aD.reduce(((DD, ED) => function(DD, ED, aD) {
-          const cD = DD.moments.filter((DD => DD.My >= ED && DD.My <= aD)).map((DD => ({
-            ...DD,
-            My: DD.My - ED
-          })));
-          return {
-            ...DD,
-            moments: cD
-          }
-        }(DD, ED.start, ED.end)), ED.found);
+      show(UU, pU, aU, EU) {
+        const cU = pU.found && aU.reduce(((UU, pU) => vU(UU, pU.start, pU.end)), pU.found);
         this.shown = {
-          replayId: DD,
-          scan: ED,
-          crops: aD,
-          moments: mD,
-          openedMark: cD
+          replayId: UU,
+          scan: pU,
+          crops: aU,
+          moments: cU,
+          openedMark: EU
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((DD => {
-          DD()
+        this.listeners.forEach((UU => {
+          UU()
         }))
       }
-    }((async function(DD, ED) {
-      var cD;
-      if (DD.byteLength > (null !== (cD = (0, kD.e)().maxBytes) && void 0 !== cD ? cD : 1 / 0)) return null;
-      const mD = DD.slice(),
-        TD = await aD.e(305).then((() => aD(44667)));
-      if (ED.aborted) return null;
-      const vD = new TD.default;
-      return new Promise(((DD, aD) => {
-        ED.addEventListener("abort", (() => {
-          vD.terminate(), DD(null)
-        })), vD.onmessage = ED => {
-          vD.terminate(), DD(ED.data)
-        }, vD.onerror = DD => {
-          vD.terminate(), aD(new Error(`Reading the replay's moments failed: ${DD.message}`))
-        }, vD.postMessage(mD, [mD.buffer])
+    }((async function(UU, pU) {
+      var EU;
+      if (UU.byteLength > (null !== (EU = (0, XU.b)().maxBytes) && void 0 !== EU ? EU : 1 / 0)) return null;
+      const cU = UU.slice(),
+        dU = await aU.e(306).then((() => aU(44842)));
+      if (pU.aborted) return null;
+      const HU = new dU.default;
+      return new Promise(((UU, aU) => {
+        pU.addEventListener("abort", (() => {
+          HU.terminate(), UU(null)
+        })), HU.onmessage = pU => {
+          HU.terminate(), UU(pU.data)
+        }, HU.onerror = UU => {
+          HU.terminate(), aU(new Error(`Reading the replay's moments failed: ${UU.message}`))
+        }, HU.postMessage(cU, [cU.buffer])
       }))
     }), (() => {
-      var DD, ED;
-      return null !== (DD = null === (ED = mD.gameBridge.latest("replay")) || void 0 === ED ? void 0 : ED.id) && void 0 !== DD ? DD : null
+      var UU, pU;
+      return null !== (UU = null === (pU = cU.gameBridge.latest("replay")) || void 0 === pU ? void 0 : pU.id) && void 0 !== UU ? UU : null
     }), (() => {
-      var DD, ED;
-      return null !== (DD = null === (ED = mD.gameBridge.latest("replayEdits")) || void 0 === ED ? void 0 : ED.playbackMark) && void 0 !== DD ? DD : null
+      var UU, pU;
+      return null !== (UU = null === (pU = cU.gameBridge.latest("replayEdits")) || void 0 === pU ? void 0 : pU.playbackMark) && void 0 !== UU ? UU : null
     }));
-    let SD = !1;
+    let KU = !1;
 
-    function CD() {
-      return SD
+    function VU() {
+      return KU
     }
-    async function FD(DD, ED) {
-      const aD = SD;
-      SD = void 0 !== ED.matchKey;
+    async function bU(UU, pU) {
+      const aU = KU;
+      KU = void 0 !== pU.matchKey;
       try {
-        await yD.open(DD, (() => (0, kD.e)().open(DD, ED)), (0, TD.b)(DD, ED))
-      } catch (cD) {
-        throw SD = aD, cD
+        await MU.open(UU, (() => (0, XU.b)().open(UU, pU)), (0, dU.c)(UU, pU))
+      } catch (EU) {
+        throw KU = aU, EU
       }
     }
 
-    function jD(DD, ED, aD) {
-      yD.noteCrop(DD, ED, aD)
+    function CU(UU, pU, aU) {
+      MU.noteCrop(UU, pU, aU)
     }
 
-    function VD(DD, ED) {
-      const [, aD] = (0, cD.useReducer)((DD => DD + 1), 0);
-      (0, cD.useEffect)((() => (aD(), yD.subscribe(aD))), []), (0, cD.useEffect)((() => {
-        yD.noteReplayId(DD)
-      }), [DD]);
-      const mD = yD.momentsFor(DD),
-        kD = yD.openedMarkFor(DD),
-        TD = yD.followedFor(DD),
-        vD = (0, cD.useMemo)((() => null === mD ? null : function(DD, ED, aD, cD) {
-          return null !== ED && DD.names.has(ED.ND) && (ED.whole || null === cD || (0, uD.z)(aD, cD)) ? {
-            ...DD,
-            me: ED.ND
-          } : DD
-        }(mD, TD, ED, kD)), [mD, TD, ED, kD]),
-        ID = yD.scopeFor(DD),
-        SD = null === vD || null === vD.me ? "all" : null !== ID && void 0 !== ID ? ID : vD.ownRecording ? "me" : "all",
-        CD = (0, cD.useMemo)((() => null === vD ? [] : function(DD, ED) {
-          const aD = new sD(DD, null === DD.me ? "all" : ED);
-          return DD.moments.filter((DD => aD.shows(DD))).map((DD => aD.marker(DD)))
-        }(vD, SD)), [vD, SD]),
-        FD = (0, cD.useCallback)((ED => {
-          null !== DD && yD.chooseScope(DD, ED)
-        }), [DD]);
-      return (0, cD.useMemo)((() => {
-        if (null === vD || 0 === vD.moments.length) return null;
-        const DD = null === vD.me ? null : vD.ownRecording ? "Me" : vD.names.get(vD.me) || nD,
-          ED = vD.ownRecording ? null : kD;
+    function rU(UU, pU, aU, EU) {
+      return null !== pU && UU.names.has(pU.Uc) && (pU.whole || null === EU || (0, nU.D)(aU, EU)) ? {
+        ...UU,
+        me: pU.Uc
+      } : UU
+    }
+
+    function TU(UU, pU) {
+      const [, aU] = (0, EU.useReducer)((UU => UU + 1), 0);
+      (0, EU.useEffect)((() => (aU(), MU.subscribe(aU))), []), (0, EU.useEffect)((() => {
+        MU.noteReplayId(UU)
+      }), [UU]);
+      const cU = MU.momentsFor(UU),
+        XU = MU.openedMarkFor(UU),
+        dU = MU.followedFor(UU),
+        HU = (0, EU.useMemo)((() => null === cU ? null : rU(cU, dU, pU, XU)), [cU, dU, pU, XU]),
+        hU = MU.scopeFor(UU),
+        vU = null === HU || null === HU.me ? "all" : null !== hU && void 0 !== hU ? hU : HU.ownRecording ? "me" : "all",
+        AU = (0, EU.useMemo)((() => null === HU ? [] : DU(HU, vU)), [HU, vU]),
+        nU = (0, EU.useCallback)((pU => {
+          null !== UU && MU.chooseScope(UU, pU)
+        }), [UU]);
+      return (0, EU.useMemo)((() => {
+        if (null === HU || 0 === HU.moments.length) return null;
+        const UU = null === HU.me ? null : HU.ownRecording ? "Me" : HU.names.get(HU.me) || sU,
+          pU = HU.ownRecording ? null : XU;
         return {
-          markers: CD,
-          followed: DD,
-          scope: SD,
-          onScopeChange: FD,
-          gameMark: ED
+          markers: AU,
+          followed: UU,
+          scope: vU,
+          onScopeChange: nU,
+          gameMark: pU
         }
-      }), [vD, CD, FD, kD, SD])
+      }), [HU, AU, nU, XU, vU])
     }
   },
-  10897: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => eD,
-      g: () => WD,
-      k: () => CD,
-      m: () => FD,
-      o: () => jD
+  11017: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => CU,
+      e: () => TU,
+      i: () => MU,
+      l: () => KU,
+      o: () => VU
     });
-    var cD = aD(2772),
-      mD = aD(2797),
-      kD = aD(10901),
-      TD = aD(10903),
-      vD = aD(7316),
-      nD = aD(10913),
-      sD = aD(10935),
-      ID = aD(10939),
-      uD = aD(2238);
-    let yD = !1;
-    const SD = new Set;
+    var EU = aU(2760),
+      cU = aU(2791),
+      XU = aU(11024),
+      dU = aU(11029),
+      HU = aU(7397),
+      sU = aU(11042),
+      hU = aU(11057),
+      DU = aU(11066),
+      vU = aU(2231);
+    let AU = !1;
+    const nU = new Set;
 
-    function CD(DD) {
-      return SD.has(DD)
+    function MU(UU) {
+      return nU.has(UU)
     }
-    async function FD(DD, ED) {
-      const aD = await (0, kD.b)(DD).catch((ED => {
-          throw ED instanceof Error && ED.message === TD.b.matchNotKept.text && SD.add(DD), ED
+    async function KU(UU, pU) {
+      const aU = await (0, XU.b)(UU).catch((pU => {
+          throw pU instanceof Error && pU.message === dU.b.matchNotKept.text && nU.add(UU), pU
         })),
         {
-          followEntityId: cD
-        } = ED;
-      await bD(null === cD ? aD : {
-        bytes: aD.bytes,
+          followEntityId: EU
+        } = pU;
+      await rU(null === EU ? aU : {
+        bytes: aU.bytes,
         source: {
-          ...aD.source,
-          followEntityId: cD
+          ...aU.source,
+          followEntityId: EU
         }
       }, {
-        fromStart: "start" === ED.from
+        fromStart: "start" === pU.from
       })
     }
-    async function jD(DD, ED) {
-      if (!yD && VD(DD)) {
-        yD = !0;
+    async function VU(UU, pU) {
+      if (!AU && bU(UU)) {
+        AU = !0;
         try {
-          if (!await (0, sD.b)() || !VD(DD)) return;
-          const cD = await (0, kD.b)(DD).catch((ED => {
-            var aD;
-            ED instanceof Error && ED.message === TD.b.matchNotKept.text && (SD.add(DD), (null === (aD = mD.e.values.matchReplay) || void 0 === aD ? void 0 : aD.key) === DD && mD.e.apply({
+          if (!await (0, hU.d)() || !bU(UU)) return;
+          const EU = await (0, XU.b)(UU).catch((pU => {
+            var aU;
+            pU instanceof Error && pU.message === dU.b.matchNotKept.text && (nU.add(UU), (null === (aU = cU.e.values.matchReplay) || void 0 === aU ? void 0 : aU.key) === UU && cU.e.apply({
               matchReplay: null
             }));
-            throw ED
+            throw pU
           }));
-          if (!VD(DD)) return;
-          (0, uD.k)();
+          if (!bU(UU)) return;
+          (0, vU.l)();
           const {
-            pathname: vD,
-            search: nD
+            pathname: HU,
+            search: sU
           } = window.location;
-          vD.startsWith("/play/") && (0, ID.j)(vD + nD);
+          HU.startsWith("/play/") && (0, DU.j)(HU + sU);
           try {
-            await bD({
-              bytes: cD.bytes,
+            await rU({
+              bytes: EU.bytes,
               source: {
-                ...cD.source,
-                followEntityId: ED
+                ...EU.source,
+                followEntityId: pU
               }
             }, {
               fromStart: !1
             })
-          } catch (aD) {
-            throw eD() && (0, ID.j)("/"), aD
+          } catch (aU) {
+            throw CU() && (0, DU.j)("/"), aU
           }
         } finally {
-          yD = !1
+          AU = !1
         }
       }
     }
 
-    function VD(DD) {
-      var ED;
-      return (null === (ED = mD.e.values.matchReplay) || void 0 === ED ? void 0 : ED.key) === DD && eD() && !(0, vD.g)()
+    function bU(UU) {
+      var pU;
+      return (null === (pU = cU.e.values.matchReplay) || void 0 === pU ? void 0 : pU.key) === UU && CU() && !(0, HU.d)()
     }
 
-    function eD() {
+    function CU() {
       const {
-        websocketUrl: DD,
-        replay: ED
-      } = cD.gameBridge.latest("connectedGame");
-      return null !== DD && !ED
+        websocketUrl: UU,
+        replay: pU
+      } = EU.gameBridge.latest("connectedGame");
+      return null !== UU && !pU
     }
-    async function bD(DD, ED) {
+    async function rU(UU, pU) {
       let {
-        fromStart: aD
-      } = ED;
-      await wD({
-        bytes: DD.bytes,
-        source: aD ? {
-          ...DD.source,
-          fromStart: aD
-        } : DD.source
-      }), cD.gameBridge.send("setReplayPlaying", !0)
+        fromStart: aU
+      } = pU;
+      await fU({
+        bytes: UU.bytes,
+        source: aU ? {
+          ...UU.source,
+          fromStart: aU
+        } : UU.source
+      }), EU.gameBridge.send("setReplayPlaying", !0)
     }
-    async function WD(DD) {
-      await wD(DD);
+    async function TU(UU) {
+      await fU(UU);
       const {
-        fromStart: ED,
-        followEntityId: aD,
-        matchKey: mD
-      } = DD.source;
-      !0 !== ED && null === (null !== aD && void 0 !== aD ? aD : null) && void 0 === mD || cD.gameBridge.send("setReplayPlaying", !0)
+        fromStart: pU,
+        followEntityId: aU,
+        matchKey: cU
+      } = UU.source;
+      !0 !== pU && null === (null !== aU && void 0 !== aU ? aU : null) && void 0 === cU || EU.gameBridge.send("setReplayPlaying", !0)
     }
-    async function wD(DD) {
+    async function fU(UU) {
       let {
-        bytes: ED,
-        source: aD
-      } = DD;
-      (0, vD.m)(!0), await (0, nD.j)(ED, aD), !0 === aD.fromStart && cD.gameBridge.send("playReplayFromStart", null)
+        bytes: pU,
+        source: aU
+      } = UU;
+      (0, HU.j)(!0), await (0, sU.g)(pU, aU), !0 === aU.fromStart && EU.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10901: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => FD,
-      c: () => CD,
-      g: () => SD,
-      i: () => uD,
-      m: () => yD
+  11024: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => VU,
+      e: () => KU,
+      h: () => MU,
+      k: () => vU,
+      n: () => nU
     });
-    var cD = aD(10905),
-      mD = aD(412),
-      kD = aD(2062),
-      TD = aD(117),
-      vD = aD(1456),
-      nD = aD(10903);
-    const sD = "~potg",
-      ID = "~start";
+    var EU = aU(11034),
+      cU = aU(434),
+      XU = aU(2056),
+      dU = aU(116),
+      HU = aU(1484),
+      sU = aU(11029);
+    const hU = "~potg",
+      DU = "~start";
 
-    function uD(DD, ED) {
+    function vU(UU, pU) {
       const {
-        from: aD,
-        followEntityId: mD
-      } = ED, kD = null !== mD && cD.d.test(mD) ? `~${mD}` : "";
-      return "start" === aD ? "" === kD ? DD : `${DD}${ID}${kD}` : `${DD}${sD}${kD}`
+        from: aU,
+        followEntityId: cU
+      } = pU, XU = null !== cU && EU.c.test(cU) ? `~${cU}` : "";
+      return "start" === aU ? "" === XU ? UU : `${UU}${DU}${XU}` : `${UU}${hU}${XU}`
     }
 
-    function yD() {
-      const DD = TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM);
-      return null === DD ? null : (TD.currentUrl.removeSearchParam(TD.MATCH_REPLAY_PARAM), function(DD) {
-        const ED = DD.includes(ID),
-          aD = ED ? ID : sD,
-          mD = DD.indexOf(aD),
-          kD = mD < 0 ? DD : DD.slice(0, mD);
-        if (!(0, cD.o)(kD)) return null;
-        if (mD < 0) return {
-          key: kD,
-          start: {
-            from: "start",
-            followEntityId: null
-          }
-        };
-        const TD = DD.slice(mD + aD.length);
-        return "" === TD || TD.startsWith("~") ? {
-          key: kD,
-          start: {
-            from: ED ? "start" : "playOfTheGame",
-            followEntityId: cD.d.test(TD.slice(1)) ? TD.slice(1) : null
-          }
-        } : null
-      }(DD))
+    function AU(UU) {
+      const pU = UU.includes(DU),
+        aU = pU ? DU : hU,
+        cU = UU.indexOf(aU),
+        XU = cU < 0 ? UU : UU.slice(0, cU);
+      if (!(0, EU.o)(XU)) return null;
+      if (cU < 0) return {
+        key: XU,
+        start: {
+          from: "start",
+          followEntityId: null
+        }
+      };
+      const dU = UU.slice(cU + aU.length);
+      if ("" !== dU && !dU.startsWith("~")) return null;
+      return {
+        key: XU,
+        start: {
+          from: pU ? "start" : "playOfTheGame",
+          followEntityId: EU.c.test(dU.slice(1)) ? dU.slice(1) : null
+        }
+      }
     }
 
-    function SD() {
-      return TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM)
+    function nU() {
+      const UU = dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM);
+      return null === UU ? null : (dU.currentUrl.removeSearchParam(dU.MATCH_REPLAY_PARAM), AU(UU))
     }
 
-    function CD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SD();
-      if (null === ED) return DD;
-      const aD = new URL(DD, window.location.origin);
-      return aD.searchParams.set(TD.MATCH_REPLAY_PARAM, ED), aD.pathname + aD.search + aD.hash
+    function MU() {
+      return dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM)
     }
-    async function FD(DD) {
-      (0, nD.i)(nD.b.matchDownloading);
+
+    function KU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MU();
+      if (null === pU) return UU;
+      const aU = new URL(UU, window.location.origin);
+      return aU.searchParams.set(dU.MATCH_REPLAY_PARAM, pU), aU.pathname + aU.search + aU.hash
+    }
+    async function VU(UU) {
+      (0, sU.g)(sU.b.matchDownloading);
       try {
         return {
-          bytes: await kD.b.getMatchReplay(await vD.userContextManager.getCurrentUserContext(), DD),
+          bytes: await XU.e.getMatchReplay(await HU.userContextManager.getCurrentUserContext(), UU),
           source: {
-            fileName: DD.slice(DD.lastIndexOf("/") + 1),
-            matchKey: DD
+            fileName: UU.slice(UU.lastIndexOf("/") + 1),
+            matchKey: UU
           }
         }
-      } catch (ED) {
-        const DD = ED instanceof mD.e && 435 === ED.httpCode && (0, cD.k)(ED.responseBody) ? nD.b.matchNotKept : nD.b.matchDownloadFailed;
-        throw new Error(DD.text, {
-          cause: ED
+      } catch (pU) {
+        const UU = pU instanceof cU.c && 435 === pU.httpCode && (0, EU.k)(pU.responseBody) ? sU.b.matchNotKept : sU.b.matchDownloadFailed;
+        throw new Error(UU.text, {
+          cause: pU
         })
       } finally {
-        (0, nD.f)(nD.b.matchDownloading)
+        (0, sU.e)(sU.b.matchDownloading)
       }
     }
   },
-  10919: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => nD,
-      f: () => vD
+  11066: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU,
+      g: () => XU,
+      j: () => cU
     });
-    var cD = aD(10905);
-    const mD = (new TextEncoder).encode("BLXFOLLO"),
-      kD = "w",
-      TD = "m";
+    let EU = "/";
 
-    function vD(DD, ED) {
-      if (null === ED || !cD.d.test(ED.ND)) return DD;
-      const aD = (new TextEncoder).encode(`${ED.whole?kD:TD}${ED.ND}`),
-        vD = new Uint8Array(DD.length + aD.length + 1 + mD.length);
-      return vD.set(DD), vD.set(aD, DD.length), vD[DD.length + aD.length] = aD.length, vD.set(mD, DD.length + aD.length + 1), vD
+    function cU(UU) {
+      EU = UU
     }
 
-    function nD(DD, ED) {
-      var aD;
-      const vD = null !== (aD = ED.followEntityId) && void 0 !== aD ? aD : null;
-      return null !== vD ? {
-        ND: vD,
-        whole: !0 === ED.fromStart
-      } : void 0 === ED.matchKey ? function(DD) {
-        const ED = DD.length - mD.length - 1,
-          aD = mD.every(((aD, cD) => DD[ED + 1 + cD] === aD));
-        if (ED < 0 || !aD || DD[ED] > ED) return null;
-        const vD = (new TextDecoder).decode(DD.subarray(ED - DD[ED], ED)),
-          nD = vD.slice(1);
-        return vD[0] !== kD && vD[0] !== TD || !cD.d.test(nD) ? null : {
-          ND: nD,
-          whole: vD[0] === kD
-        }
-      }(DD) : null
+    function XU() {
+      return EU
     }
-  },
-  10939: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => vD,
-      f: () => kD,
-      j: () => mD
-    });
-    let cD = "/";
-
-    function mD(DD) {
-      cD = DD
-    }
-
-    function kD() {
-      return cD
-    }
-    let TD = !1;
-    async function vD(DD, ED) {
-      if (!TD) {
-        TD = !0;
+    let dU = !1;
+    async function HU(UU, pU) {
+      if (!dU) {
+        dU = !0;
         try {
           const [{
-            reloadBloxd: cD
+            reloadBloxd: EU
           }, {
-            NotificationProvider: mD
-          }] = await Promise.all([Promise.resolve().then((() => aD(2478))), Promise.resolve().then((() => aD(1870)))]);
-          if (!DD || !0 === await mD.showPromptPopup({
+            NotificationProvider: cU
+          }] = await Promise.all([Promise.resolve().then((() => aU(2485))), Promise.resolve().then((() => aU(1897)))]);
+          if (!UU || !0 === await cU.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void cD(ED)
-        } catch (cD) {
-          console.error("Leaving the replay failed", cD)
+            }).getResult()) return void EU(pU)
+        } catch (EU) {
+          console.error("Leaving the replay failed", EU)
         }
-        TD = !1
+        dU = !1
       }
     }
   },
-  10937: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => kD,
-      e: () => TD
+  11064: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => dU
     });
-    var cD = aD(2772),
-      mD = aD(1870);
-    async function kD(DD) {
-      return !0 === await mD.NotificationProvider.showPromptPopup({
-        title: DD,
+    var EU = aU(2760),
+      cU = aU(1897);
+    async function XU(UU) {
+      return !0 === await cU.NotificationProvider.showPromptPopup({
+        title: UU,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function TD(DD) {
-      return null === cD.gameBridge.latest("connectedGame").websocketUrl || kD(DD)
-    }
-  },
-  10905: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => ID,
-      g: () => TD,
-      k: () => mD,
-      o: () => yD
-    });
-    const cD = {
-      reason: "matchNotKept"
-    };
-
-    function mD(DD) {
-      return "object" === typeof DD && null !== DD && DD.reason === cD.reason
-    }
-    const kD = "replays/m/",
-      TD = 7776e6,
-      vD = "A-Za-z0-9_",
-      nD = new RegExp(`^${kD.replace(/\//g,"\\/")}\\d{8}\\/[${vD}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-
-    function sD(DD) {
-      return "string" === typeof DD && nD.test(DD)
-    }
-    const ID = /^[0-9A-Za-z_-]{1,24}$/;
-    const uD = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${nD.source})|(${uD.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
-
-    function yD(DD) {
-      return sD(DD) || function(DD) {
-        return "string" === typeof DD && uD.test(DD)
-      }(DD)
+    async function dU(UU) {
+      return null === EU.gameBridge.latest("connectedGame").websocketUrl || XU(UU)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

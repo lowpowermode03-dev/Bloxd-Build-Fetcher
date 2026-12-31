@@ -1,34 +1,34 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  45319: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      drawBlockIcon: () => PD,
-      drawBlockIconUrl: () => ND,
-      getDrawnBlockIcon: () => AD,
-      resetBlockIconDrawingForTests: () => WD
+  45477: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      drawBlockIcon: () => FU,
+      drawBlockIconUrl: () => PU,
+      getDrawnBlockIcon: () => RU,
+      resetBlockIconDrawingForTests: () => WU
     });
-    var cD = aD(45325);
-    const mD = {
+    var EU = aU(45483);
+    const cU = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      kD = {
+      XU = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      TD = {
+      dU = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      vD = {
+      HU = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
@@ -37,380 +37,388 @@ export const modules = {
           corner: 1 / 8
         }
       },
-      nD = {
-        ...vD,
+      sU = {
+        ...HU,
         frameEdges: {
           corner: 0
         }
       },
-      sD = 1 / 32;
-    const ID = 1e-6;
+      hU = 1 / 32;
 
-    function uD(DD, ED, aD) {
-      const cD = (Math.min(ED - 1, Math.floor(DD * ED)) + .5) / ED;
-      return Math.floor((cD < aD ? cD + aD : cD > 1 - aD ? cD - aD : cD) * ED)
+    function DU(UU) {
+      switch (UU) {
+        case "CubeBlock":
+          return cU;
+        case "SlabBlock":
+          return XU;
+        case "StairsBlock":
+          return dU;
+        case "PaneBlock":
+          return HU;
+        case "PatternedPaneBlock":
+          return sU
+      }
     }
 
-    function yD(DD, ED, aD, cD) {
+    function vU(UU, pU, aU, cU) {
+      var XU, dU;
+      const HU = (0, EU.j)(aU, cU),
+        sU = HU * EU.e.across,
+        DU = HU * EU.e.down,
+        vU = HU * EU.e.up,
+        AU = Math.max(...pU.boxes.map((UU => UU[4]))),
+        nU = aU / 2,
+        KU = DU + (aU - DU - DU - AU * vU) / 2,
+        VU = (UU, pU, aU) => ({
+          x: nU + (UU - aU) * sU,
+          y: KU - DU + (UU + aU) * DU + (AU - pU) * vU
+        }),
+        bU = function(UU, aU, EU, cU, XU, dU) {
+          let HU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
+            u: 0,
+            v: 0
+          };
+          return {
+            origin: UU,
+            across: {
+              x: aU.x - UU.x,
+              y: aU.y - UU.y
+            },
+            down: {
+              x: EU.x - UU.x,
+              y: EU.y - UU.y
+            },
+            texture: cU,
+            rect: pU.cropFaces ? XU : [0, 0, 1, 1],
+            shade: dU,
+            corners: HU
+          }
+        },
+        CU = new Uint8ClampedArray(aU * aU * 4),
+        rU = new Uint8Array(aU * aU),
+        TU = EU.g,
+        fU = null !== (XU = null === (dU = pU.frameEdges) || void 0 === dU ? void 0 : dU.corner) && void 0 !== XU ? XU : 0;
+      for (const [EU, WU, qU, lU, RU, FU] of pU.boxes) {
+        const cU = bU(VU(lU, RU, FU), VU(lU, RU, qU), VU(lU, WU, FU), UU.right, pU.frameEdges ? [0, 1 - RU, hU, 1 - WU] : [1 - FU, 1 - RU, 1 - qU, 1 - WU], TU.right, {
+            u: 0,
+            v: fU
+          }),
+          XU = bU(VU(EU, RU, FU), VU(lU, RU, FU), VU(EU, WU, FU), UU.left, [EU, 1 - RU, lU, 1 - WU], TU.left),
+          dU = bU(VU(EU, RU, qU), VU(lU, RU, qU), VU(EU, RU, FU), UU.top, pU.frameEdges ? [EU, 1 - hU, lU, 1] : [EU, qU, lU, FU], TU.top, {
+            u: fU,
+            v: 0
+          });
+        for (const UU of [cU, XU, dU]) MU(CU, rU, aU, UU)
+      }
+      return (0, EU.m)(CU, aU, cU, (UU => 1 === rU[UU])), CU
+    }
+    const AU = 1e-6;
+
+    function nU(UU, pU, aU) {
+      const EU = (Math.min(pU - 1, Math.floor(UU * pU)) + .5) / pU;
+      return Math.floor((EU < aU ? EU + aU : EU > 1 - aU ? EU - aU : EU) * pU)
+    }
+
+    function MU(UU, pU, aU, EU) {
       let {
-        origin: mD,
-        across: kD,
-        down: TD,
-        texture: vD,
-        rect: [nD, sD, yD, SD],
-        shade: CD,
-        corners: FD
-      } = cD;
-      const jD = kD.x * TD.y - kD.y * TD.x;
-      if (Math.abs(jD) < 1e-9) return;
-      const VD = [mD.x, mD.x + kD.x, mD.x + TD.x, mD.x + kD.x + TD.x],
-        eD = [mD.y, mD.y + kD.y, mD.y + TD.y, mD.y + kD.y + TD.y],
-        bD = Math.max(0, Math.floor(Math.min(...VD))),
-        WD = Math.min(aD - 1, Math.ceil(Math.max(...VD))),
-        wD = Math.max(0, Math.floor(Math.min(...eD))),
-        MD = Math.min(aD - 1, Math.ceil(Math.max(...eD)));
-      for (let AD = wD; AD <= MD; AD++)
-        for (let cD = bD; cD <= WD; cD++) {
-          const VD = cD + .5 - mD.x,
-            eD = AD + .5 - mD.y,
-            bD = (VD * TD.y - eD * TD.x) / jD,
-            WD = (kD.x * eD - kD.y * VD) / jD;
-          if (bD < -ID || bD > 1 + ID || WD < -ID || WD > 1 + ID) continue;
-          const wD = AD * aD + cD;
-          ED[wD] = 1;
-          const MD = nD + Math.min(Math.max(bD, 0), 1) * (yD - nD),
-            PD = sD + Math.min(Math.max(WD, 0), 1) * (SD - sD),
-            ND = uD(MD, vD.width, FD.u),
-            GD = 4 * (uD(PD, vD.height, FD.v) * vD.width + ND),
-            tD = vD.pixels[GD + 3] / 255;
-          if (0 === tD) continue;
-          const KD = 4 * wD,
-            HD = DD[KD + 3] / 255 * (1 - tD),
-            QD = tD + HD;
-          for (let ED = 0; ED < 3; ED++) DD[KD + ED] = (vD.pixels[GD + ED] * CD * tD + DD[KD + ED] * HD) / QD;
-          DD[KD + 3] = 255 * QD
+        origin: cU,
+        across: XU,
+        down: dU,
+        texture: HU,
+        rect: [sU, hU, DU, vU],
+        shade: MU,
+        corners: KU
+      } = EU;
+      const VU = XU.x * dU.y - XU.y * dU.x;
+      if (Math.abs(VU) < 1e-9) return;
+      const bU = [cU.x, cU.x + XU.x, cU.x + dU.x, cU.x + XU.x + dU.x],
+        CU = [cU.y, cU.y + XU.y, cU.y + dU.y, cU.y + XU.y + dU.y],
+        rU = Math.max(0, Math.floor(Math.min(...bU))),
+        TU = Math.min(aU - 1, Math.ceil(Math.max(...bU))),
+        fU = Math.max(0, Math.floor(Math.min(...CU))),
+        WU = Math.min(aU - 1, Math.ceil(Math.max(...CU)));
+      for (let qU = fU; qU <= WU; qU++)
+        for (let EU = rU; EU <= TU; EU++) {
+          const bU = EU + .5 - cU.x,
+            CU = qU + .5 - cU.y,
+            rU = (bU * dU.y - CU * dU.x) / VU,
+            TU = (XU.x * CU - XU.y * bU) / VU;
+          if (rU < -AU || rU > 1 + AU || TU < -AU || TU > 1 + AU) continue;
+          const fU = qU * aU + EU;
+          pU[fU] = 1;
+          const WU = sU + Math.min(Math.max(rU, 0), 1) * (DU - sU),
+            lU = hU + Math.min(Math.max(TU, 0), 1) * (vU - hU),
+            RU = nU(WU, HU.width, KU.u),
+            FU = 4 * (nU(lU, HU.height, KU.v) * HU.width + RU),
+            PU = HU.pixels[FU + 3] / 255;
+          if (0 === PU) continue;
+          const IU = 4 * fU,
+            ZU = UU[IU + 3] / 255 * (1 - PU),
+            xU = PU + ZU;
+          for (let pU = 0; pU < 3; pU++) UU[IU + pU] = (HU.pixels[FU + pU] * MU * PU + UU[IU + pU] * ZU) / xU;
+          UU[IU + 3] = 255 * xU
         }
     }
-    var SD = aD(45089),
-      CD = aD(45077),
-      FD = aD(45091);
-    const jD = new Map,
-      VD = new Map,
-      eD = new Map,
-      bD = new Map;
+    var KU = aU(45237),
+      VU = aU(45215),
+      bU = aU(45239);
+    const CU = new Map,
+      rU = new Map,
+      TU = new Map,
+      fU = new Map;
 
-    function WD() {
-      jD.clear(), VD.clear(), eD.clear(), bD.clear()
+    function WU() {
+      CU.clear(), rU.clear(), TU.clear(), fU.clear()
     }
 
-    function wD(DD, ED, aD) {
-      return `${ED}|${aD}|${DD}`
+    function qU(UU, pU, aU) {
+      return `${pU}|${aU}|${UU}`
     }
 
-    function MD(DD, ED, aD) {
-      let cD = DD.get(ED);
-      return void 0 === cD && (cD = aD().catch((aD => {
-        throw DD.delete(ED), aD
-      })), DD.set(ED, cD)), cD
+    function lU(UU, pU, aU) {
+      let EU = UU.get(pU);
+      return void 0 === EU && (EU = aU().catch((aU => {
+        throw UU.delete(pU), aU
+      })), UU.set(pU, EU)), EU
     }
 
-    function AD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return VD.get(wD(DD, ED, aD))
+    function RU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return rU.get(qU(UU, pU, aU))
     }
 
-    function PD(DD, ED, aD, cD) {
-      const mD = wD(DD, ED, aD);
-      return MD(jD, mD, (async () => {
-        const kD = await GD(cD(DD), ED, aD);
-        return VD.set(mD, kD), kD
+    function FU(UU, pU, aU, EU) {
+      const cU = qU(UU, pU, aU);
+      return lU(CU, cU, (async () => {
+        const XU = await IU(EU(UU), pU, aU);
+        return rU.set(cU, XU), XU
       }))
     }
 
-    function ND(DD, ED, aD, cD) {
-      return MD(eD, wD(DD, ED, aD), (async () => {
-        const mD = cD(DD),
-          kD = await (0, CD.c)(mD, ED, aD);
-        if (null !== kD) return kD;
-        const TD = await GD(mD, ED, aD);
-        return (0, FD.m)("encodeMs", (() => TD.toDataURL()))
+    function PU(UU, pU, aU, EU) {
+      return lU(TU, qU(UU, pU, aU), (async () => {
+        const cU = EU(UU),
+          XU = await (0, VU.b)(cU, pU, aU);
+        if (null !== XU) return XU;
+        const dU = await IU(cU, pU, aU);
+        return (0, bU.q)("encodeMs", (() => dU.toDataURL()))
       }))
     }
-    async function GD(DD, ED, aD) {
+    async function IU(UU, pU, aU) {
       let {
-        top: ID,
-        left: uD,
-        right: SD,
-        itemType: CD
-      } = DD;
-      const [jD, VD, eD] = await Promise.all([tD(ID), tD(uD), tD(SD)]);
-      return (0, FD.i)(!1), (0, FD.m)("rasterMs", (() => {
-        const DD = function(DD, ED, aD, mD) {
-            var kD, TD;
-            const vD = (0, cD.j)(aD, mD),
-              nD = vD * cD.e.across,
-              ID = vD * cD.e.down,
-              uD = vD * cD.e.up,
-              SD = Math.max(...ED.boxes.map((DD => DD[4]))),
-              CD = aD / 2,
-              FD = ID + (aD - ID - ID - SD * uD) / 2,
-              jD = (DD, ED, aD) => ({
-                x: CD + (DD - aD) * nD,
-                y: FD - ID + (DD + aD) * ID + (SD - ED) * uD
-              }),
-              VD = function(DD, aD, cD, mD, kD, TD) {
-                let vD = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
-                  u: 0,
-                  v: 0
-                };
-                return {
-                  origin: DD,
-                  across: {
-                    x: aD.x - DD.x,
-                    y: aD.y - DD.y
-                  },
-                  down: {
-                    x: cD.x - DD.x,
-                    y: cD.y - DD.y
-                  },
-                  texture: mD,
-                  rect: ED.cropFaces ? kD : [0, 0, 1, 1],
-                  shade: TD,
-                  corners: vD
-                }
-              },
-              eD = new Uint8ClampedArray(aD * aD * 4),
-              bD = new Uint8Array(aD * aD),
-              WD = cD.i,
-              wD = null !== (kD = null === (TD = ED.frameEdges) || void 0 === TD ? void 0 : TD.corner) && void 0 !== kD ? kD : 0;
-            for (const [cD, MD, AD, PD, ND, GD] of ED.boxes) {
-              const mD = VD(jD(PD, ND, GD), jD(PD, ND, AD), jD(PD, MD, GD), DD.right, ED.frameEdges ? [0, 1 - ND, sD, 1 - MD] : [1 - GD, 1 - ND, 1 - AD, 1 - MD], WD.right, {
-                  u: 0,
-                  v: wD
-                }),
-                kD = VD(jD(cD, ND, GD), jD(PD, ND, GD), jD(cD, MD, GD), DD.left, [cD, 1 - ND, PD, 1 - MD], WD.left),
-                TD = VD(jD(cD, ND, AD), jD(PD, ND, AD), jD(cD, ND, GD), DD.top, ED.frameEdges ? [cD, 1 - sD, PD, 1] : [cD, AD, PD, GD], WD.top, {
-                  u: wD,
-                  v: 0
-                });
-              for (const DD of [mD, kD, TD]) yD(eD, bD, aD, DD)
-            }
-            return (0, cD.m)(eD, aD, mD, (DD => 1 === bD[DD])), eD
-          }({
-            top: jD,
-            left: VD,
-            right: eD
-          }, function(DD) {
-            switch (DD) {
-              case "CubeBlock":
-                return mD;
-              case "SlabBlock":
-                return kD;
-              case "StairsBlock":
-                return TD;
-              case "PaneBlock":
-                return vD;
-              case "PatternedPaneBlock":
-                return nD
-            }
-          }(CD), ED, aD),
-          ID = document.createElement("canvas");
-        ID.width = ED, ID.height = ED;
-        const uD = ID.getContext("2d", {
+        top: EU,
+        left: cU,
+        right: XU,
+        itemType: dU
+      } = UU;
+      const [HU, sU, hU] = await Promise.all([ZU(EU), ZU(cU), ZU(XU)]);
+      return (0, bU.m)(!1), (0, bU.q)("rasterMs", (() => {
+        const UU = vU({
+            top: HU,
+            left: sU,
+            right: hU
+          }, DU(dU), pU, aU),
+          EU = document.createElement("canvas");
+        EU.width = pU, EU.height = pU;
+        const cU = EU.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!uD) throw new Error("Failed to get 2D context");
-        return uD.putImageData(new ImageData(DD, ED, ED), 0, 0), ID
+        if (!cU) throw new Error("Failed to get 2D context");
+        return cU.putImageData(new ImageData(UU, pU, pU), 0, 0), EU
       }))
     }
 
-    function tD(DD) {
-      return MD(bD, (0, SD.c)(DD), (async () => {
-        if ("string" === typeof DD) return KD(DD);
+    function ZU(UU) {
+      return lU(fU, (0, KU.e)(UU), (async () => {
+        if ("string" === typeof UU) return xU(UU);
         const {
-          sheetUrl: ED,
-          top: aD,
-          size: cD,
-          fileUrl: mD
-        } = DD;
+          sheetUrl: pU,
+          top: aU,
+          size: EU,
+          fileUrl: cU
+        } = UU;
         try {
-          return HD(await (0, CD.l)(ED), aD, cD, cD)
+          return zU(await (0, VU.s)(pU), aU, EU, EU)
         } catch {
-          return KD(mD)
+          return xU(cU)
         }
       }))
     }
-    async function KD(DD) {
-      const ED = await (0, CD.j)(DD);
-      return HD(ED, 0, ED.width, ED.height)
+    async function xU(UU) {
+      const pU = await (0, VU.q)(UU);
+      return zU(pU, 0, pU.width, pU.height)
     }
 
-    function HD(DD, ED, aD, cD) {
-      return (0, FD.m)("textureMs", (() => {
-        const mD = document.createElement("canvas");
-        mD.width = aD, mD.height = cD;
-        const kD = mD.getContext("2d", {
+    function zU(UU, pU, aU, EU) {
+      return (0, bU.q)("textureMs", (() => {
+        const cU = document.createElement("canvas");
+        cU.width = aU, cU.height = EU;
+        const XU = cU.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!kD) throw new Error("Failed to get 2D context");
-        return kD.drawImage(DD, 0, ED, aD, cD, 0, 0, aD, cD), {
-          width: aD,
-          height: cD,
-          pixels: kD.getImageData(0, 0, aD, cD).data
+        if (!XU) throw new Error("Failed to get 2D context");
+        return XU.drawImage(UU, 0, pU, aU, EU, 0, 0, aU, EU), {
+          width: aU,
+          height: EU,
+          pixels: XU.getImageData(0, 0, aU, EU).data
         }
       }))
     }
   },
-  45089: (DD, ED, aD) => {
-    function cD(DD) {
-      return "string" === typeof DD ? DD : DD.key
+  45237: (UU, pU, aU) => {
+    function EU(UU) {
+      return "string" === typeof UU ? UU : UU.key
     }
-    aD.d(ED, {
-      b: () => mD,
-      c: () => cD
+    aU.d(pU, {
+      d: () => cU,
+      e: () => EU
     });
-    class mD {
-      constructor(DD, ED) {
-        this.layout = ED, this.layers = new Map;
-        const aD = DD.split("\n"),
-          cD = ED.imagesPerAtlas.reduce(((DD, ED) => DD + ED), 0);
-        aD.length === cD && ED.blockAtlasUrls.length === ED.imagesPerAtlas.length ? aD.forEach(((DD, ED) => {
-          this.layers.set(DD, ED)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${aD.length} texture names for the built atlas's ${cD} layers`)
+    class cU {
+      constructor(UU, pU) {
+        this.layout = pU, this.layers = new Map;
+        const aU = UU.split("\n"),
+          EU = pU.imagesPerAtlas.reduce(((UU, pU) => UU + pU), 0);
+        aU.length === EU && pU.blockAtlasUrls.length === pU.imagesPerAtlas.length ? aU.forEach(((UU, pU) => {
+          this.layers.set(UU, pU)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${aU.length} texture names for the built atlas's ${EU} layers`)
       }
-      cell(DD, ED) {
-        const aD = this.layers.get(DD);
-        if (void 0 === aD) return null;
+      cell(UU, pU) {
+        const aU = this.layers.get(UU);
+        if (void 0 === aU) return null;
         const {
-          blockAtlasUrls: cD,
-          imagesPerAtlas: mD,
-          blockAtlasWidth: kD
+          blockAtlasUrls: EU,
+          imagesPerAtlas: cU,
+          blockAtlasWidth: XU
         } = this.layout;
-        let TD = 0,
-          vD = aD;
-        for (; vD >= mD[TD];) vD -= mD[TD], TD++;
+        let dU = 0,
+          HU = aU;
+        for (; HU >= cU[dU];) HU -= cU[dU], dU++;
         return {
-          key: `atlas:${aD}`,
-          sheetUrl: cD[TD],
-          top: vD * kD,
-          size: kD,
-          fileUrl: ED
+          key: `atlas:${aU}`,
+          sheetUrl: EU[dU],
+          top: HU * XU,
+          size: XU,
+          fileUrl: pU
         }
       }
     }
   },
-  45325: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => cD,
-      i: () => nD,
-      j: () => TD,
-      m: () => yD,
-      p: () => sD
+  45483: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => EU,
+      g: () => hU,
+      j: () => dU,
+      m: () => MU,
+      o: () => DU
     });
-    const cD = {
+    const EU = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      mD = .6,
-      kD = {
-        width: 2 * cD.across,
-        height: 2 * cD.down + cD.up
+      cU = .6,
+      XU = {
+        width: 2 * EU.across,
+        height: 2 * EU.down + EU.up
       };
 
-    function TD(DD, ED) {
-      const aD = ED > 0 ? ED + 1 : 0,
-        TD = DD * mD - ED / cD.across;
-      return Math.max(0, Math.min(TD, (DD - 2 * aD) / kD.height))
+    function dU(UU, pU) {
+      const aU = pU > 0 ? pU + 1 : 0,
+        dU = UU * cU - pU / EU.across;
+      return Math.max(0, Math.min(dU, (UU - 2 * aU) / XU.height))
     }
-    const vD = [15, 15, 15],
-      nD = {
+
+    function HU(UU, pU) {
+      const aU = dU(UU, pU),
+        EU = XU.width * aU,
+        cU = XU.height * aU;
+      return {
+        left: (UU - EU) / 2,
+        top: (UU - cU) / 2,
+        width: EU,
+        height: cU
+      }
+    }
+    const sU = [15, 15, 15],
+      hU = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function sD(DD, ED, aD, cD) {
+    function DU(UU, pU, aU, EU) {
       const {
-        vertices: mD,
-        uvs: vD,
-        indices: nD,
-        shades: sD
-      } = DD, ID = function(DD, ED) {
-        const aD = TD(DD, ED),
-          cD = kD.width * aD,
-          mD = kD.height * aD;
-        return {
-          left: (DD - cD) / 2,
-          top: (DD - mD) / 2,
-          width: cD,
-          height: mD
-        }
-      }(aD, cD), uD = new Float32Array(mD.length);
-      for (let kD = 0; kD < mD.length; kD += 3) uD[kD] = ID.left + mD[kD] * ID.width, uD[kD + 1] = ID.top + mD[kD + 1] * ID.height, uD[kD + 2] = mD[kD + 2];
-      const SD = new Float32Array(aD * aD).fill(-1 / 0),
-        CD = new Uint8ClampedArray(aD * aD * 4),
-        FD = 255 * DD.alphaCutoff;
-      for (let kD = 0; kD < nD.length; kD += 3) {
-        const [DD, cD, mD] = [nD[kD], nD[kD + 1], nD[kD + 2]], [TD, ID, yD] = [3 * DD, 3 * cD, 3 * mD], [jD, VD, eD, bD, WD, wD] = [uD[TD], uD[TD + 1], uD[ID], uD[ID + 1], uD[yD], uD[yD + 1]], MD = (eD - jD) * (wD - VD) - (WD - jD) * (bD - VD);
-        if (Math.abs(MD) < 1e-9) continue;
-        const AD = sD[kD / 3],
-          [PD, ND, GD, tD, KD, HD] = [vD[2 * DD], vD[2 * DD + 1], vD[2 * cD], vD[2 * cD + 1], vD[2 * mD], vD[2 * mD + 1]],
-          QD = Math.max(0, Math.floor(Math.min(jD, eD, WD))),
-          rD = Math.min(aD - 1, Math.ceil(Math.max(jD, eD, WD))),
-          qD = Math.max(0, Math.floor(Math.min(VD, bD, wD))),
-          BD = Math.min(aD - 1, Math.ceil(Math.max(VD, bD, wD)));
-        for (let kD = qD; kD <= BD; kD++)
-          for (let DD = QD; DD <= rD; DD++) {
-            const [cD, mD] = [DD + .5, kD + .5], vD = ((cD - jD) * (wD - VD) - (WD - jD) * (mD - VD)) / MD, nD = ((eD - jD) * (mD - VD) - (cD - jD) * (bD - VD)) / MD, sD = 1 - vD - nD;
-            if (sD < 0 || vD < 0 || nD < 0) continue;
-            const QD = sD * uD[TD + 2] + vD * uD[ID + 2] + nD * uD[yD + 2],
-              rD = kD * aD + DD;
-            if (QD <= SD[rD]) continue;
-            const qD = Math.max(0, Math.min(ED.width - 1, Math.floor((sD * PD + vD * GD + nD * KD) * ED.width))),
-              BD = 4 * (Math.max(0, Math.min(ED.height - 1, Math.floor((sD * ND + vD * tD + nD * HD) * ED.height))) * ED.width + qD);
-            ED.pixels[BD + 3] < FD || (SD[rD] = QD, CD[4 * rD] = ED.pixels[BD] * AD, CD[4 * rD + 1] = ED.pixels[BD + 1] * AD, CD[4 * rD + 2] = ED.pixels[BD + 2] * AD, CD[4 * rD + 3] = 255)
+        vertices: cU,
+        uvs: XU,
+        indices: dU,
+        shades: sU
+      } = UU, hU = HU(aU, EU), DU = new Float32Array(cU.length);
+      for (let HU = 0; HU < cU.length; HU += 3) DU[HU] = hU.left + cU[HU] * hU.width, DU[HU + 1] = hU.top + cU[HU + 1] * hU.height, DU[HU + 2] = cU[HU + 2];
+      const vU = new Float32Array(aU * aU).fill(-1 / 0),
+        AU = new Uint8ClampedArray(aU * aU * 4),
+        nU = 255 * UU.alphaCutoff;
+      for (let HU = 0; HU < dU.length; HU += 3) {
+        const [UU, EU, cU] = [dU[HU], dU[HU + 1], dU[HU + 2]], [hU, MU, KU] = [3 * UU, 3 * EU, 3 * cU], [VU, bU, CU, rU, TU, fU] = [DU[hU], DU[hU + 1], DU[MU], DU[MU + 1], DU[KU], DU[KU + 1]], WU = (CU - VU) * (fU - bU) - (TU - VU) * (rU - bU);
+        if (Math.abs(WU) < 1e-9) continue;
+        const qU = sU[HU / 3],
+          [lU, RU, FU, PU, IU, ZU] = [XU[2 * UU], XU[2 * UU + 1], XU[2 * EU], XU[2 * EU + 1], XU[2 * cU], XU[2 * cU + 1]],
+          xU = Math.max(0, Math.floor(Math.min(VU, CU, TU))),
+          zU = Math.min(aU - 1, Math.ceil(Math.max(VU, CU, TU))),
+          BU = Math.max(0, Math.floor(Math.min(bU, rU, fU))),
+          uU = Math.min(aU - 1, Math.ceil(Math.max(bU, rU, fU)));
+        for (let XU = BU; XU <= uU; XU++)
+          for (let UU = xU; UU <= zU; UU++) {
+            const [EU, cU] = [UU + .5, XU + .5], dU = ((EU - VU) * (fU - bU) - (TU - VU) * (cU - bU)) / WU, HU = ((CU - VU) * (cU - bU) - (EU - VU) * (rU - bU)) / WU, sU = 1 - dU - HU;
+            if (sU < 0 || dU < 0 || HU < 0) continue;
+            const xU = sU * DU[hU + 2] + dU * DU[MU + 2] + HU * DU[KU + 2],
+              zU = XU * aU + UU;
+            if (xU <= vU[zU]) continue;
+            const BU = Math.max(0, Math.min(pU.width - 1, Math.floor((sU * lU + dU * FU + HU * IU) * pU.width))),
+              uU = 4 * (Math.max(0, Math.min(pU.height - 1, Math.floor((sU * RU + dU * PU + HU * ZU) * pU.height))) * pU.width + BU);
+            pU.pixels[uU + 3] < nU || (vU[zU] = xU, AU[4 * zU] = pU.pixels[uU] * qU, AU[4 * zU + 1] = pU.pixels[uU + 1] * qU, AU[4 * zU + 2] = pU.pixels[uU + 2] * qU, AU[4 * zU + 3] = 255)
           }
       }
-      return yD(CD, aD, cD), CD
+      return MU(AU, aU, EU), AU
     }
-    let ID = NaN,
-      uD = new Int32Array(0);
+    let vU = NaN,
+      AU = new Int32Array(0);
 
-    function yD(DD, ED, aD) {
-      let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ED => 0 !== DD[4 * ED + 3];
-      const mD = new Uint8Array(ED * ED);
-      for (let vD = 0; vD < ED * ED; vD++) mD[vD] = cD(vD) ? 1 : 0;
-      const kD = (DD, aD) => DD >= 0 && aD >= 0 && DD < ED && aD < ED && 0 === mD[aD * ED + DD],
-        TD = new Float32Array(ED * ED).fill(1 / 0),
-        nD = function(DD) {
-          if (DD !== ID) {
-            const ED = Math.ceil(DD + 1),
-              aD = [];
-            for (let cD = -ED; cD <= ED; cD++)
-              for (let mD = -ED; mD <= ED; mD++) {
-                const ED = mD * mD + cD * cD;
-                ED > 0 && ED < (DD + 1) ** 2 && aD.push(mD, cD, ED)
-              }
-            ID = DD, uD = Int32Array.from(aD)
+    function nU(UU) {
+      if (UU !== vU) {
+        const pU = Math.ceil(UU + 1),
+          aU = [];
+        for (let EU = -pU; EU <= pU; EU++)
+          for (let cU = -pU; cU <= pU; cU++) {
+            const pU = cU * cU + EU * EU;
+            pU > 0 && pU < (UU + 1) ** 2 && aU.push(cU, EU, pU)
           }
-          return uD
-        }(aD);
-      for (let vD = 0; vD < ED; vD++)
-        for (let DD = 0; DD < ED; DD++) {
-          if (1 === mD[vD * ED + DD] && (kD(DD - 1, vD) || kD(DD + 1, vD) || kD(DD, vD - 1) || kD(DD, vD + 1)))
-            for (let aD = 0; aD < nD.length; aD += 3) {
-              const cD = DD + nD[aD],
-                mD = vD + nD[aD + 1];
-              if (cD >= 0 && mD >= 0 && cD < ED && mD < ED) {
-                const DD = mD * ED + cD;
-                TD[DD] = Math.min(TD[DD], nD[aD + 2])
+        vU = UU, AU = Int32Array.from(aU)
+      }
+      return AU
+    }
+
+    function MU(UU, pU, aU) {
+      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pU => 0 !== UU[4 * pU + 3];
+      const cU = new Uint8Array(pU * pU);
+      for (let sU = 0; sU < pU * pU; sU++) cU[sU] = EU(sU) ? 1 : 0;
+      const XU = (UU, aU) => UU >= 0 && aU >= 0 && UU < pU && aU < pU && 0 === cU[aU * pU + UU],
+        dU = new Float32Array(pU * pU).fill(1 / 0),
+        HU = nU(aU);
+      for (let sU = 0; sU < pU; sU++)
+        for (let UU = 0; UU < pU; UU++) {
+          if (1 === cU[sU * pU + UU] && (XU(UU - 1, sU) || XU(UU + 1, sU) || XU(UU, sU - 1) || XU(UU, sU + 1)))
+            for (let aU = 0; aU < HU.length; aU += 3) {
+              const EU = UU + HU[aU],
+                cU = sU + HU[aU + 1];
+              if (EU >= 0 && cU >= 0 && EU < pU && cU < pU) {
+                const UU = cU * pU + EU;
+                dU[UU] = Math.min(dU[UU], HU[aU + 2])
               }
             }
         }
-      for (let sD = 0; sD < ED * ED; sD++) 1 !== mD[sD] && TD[sD] !== 1 / 0 && (DD.set(vD, 4 * sD), DD[4 * sD + 3] = Math.round(255 * Math.min(1, aD + 1 - Math.sqrt(TD[sD]))))
+      for (let hU = 0; hU < pU * pU; hU++) 1 !== cU[hU] && dU[hU] !== 1 / 0 && (UU.set(sU, 4 * hU), UU[4 * hU + 3] = Math.round(255 * Math.min(1, aU + 1 - Math.sqrt(dU[hU]))))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

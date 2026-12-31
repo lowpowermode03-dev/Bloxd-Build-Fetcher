@@ -1,560 +1,564 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  10691: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      e: () => Ym
+  10854: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      h: () => hU
     });
-    var am = Qm(5862),
-      Xm = Qm(4893),
-      Om = Qm(6041),
-      nm = Qm(1375);
+    var EU = aU(5915),
+      cU = aU(4937),
+      XU = aU(6098),
+      dU = aU(1455);
 
-    function gm(mm) {
+    function HU(UU) {
+      switch (UU.kind) {
+        case "xpBoost":
+          return {
+            kind: "xpBoost", multiplier: UU.multiplier
+          };
+        case "gameGold":
+          return {
+            kind: "gameCurrency", currency: UU.currency, amount: UU.amount
+          };
+        default:
+          return null
+      }
+    }
+
+    function sU(UU) {
       let {
-        item: xm
-      } = mm;
-      if ("giftVoucher" === xm.kind) {
-        const mm = (0, am.b)(xm.pack);
-        return null === mm ? null : (0, nm.jsx)("img", {
+        item: pU
+      } = UU;
+      if ("giftVoucher" === pU.kind) {
+        const UU = (0, EU.e)(pU.pack);
+        return null === UU ? null : (0, dU.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: mm,
+          src: UU,
           alt: "",
           draggable: !1
         })
       }
-      const Qm = function(mm) {
-        switch (mm.kind) {
-          case "xpBoost":
-            return {
-              kind: "xpBoost", multiplier: mm.multiplier
-            };
-          case "gameGold":
-            return {
-              kind: "gameCurrency", currency: mm.currency, amount: mm.amount
-            };
-          default:
-            return null
-        }
-      }(xm);
-      return null === Qm ? null : (0, nm.jsx)(Om.d, {
-        reward: Qm
+      const aU = HU(pU);
+      return null === aU ? null : (0, dU.jsx)(XU.d, {
+        reward: aU
       })
     }
 
-    function Ym(mm, xm) {
-      switch (mm.kind) {
+    function hU(UU, pU) {
+      switch (UU.kind) {
         case "giftVoucher":
           return {
-            title: (0, Xm.k)(mm.pack), detail: xm("metaInventory:voucherDetail")
+            title: (0, cU.h)(UU.pack), detail: pU("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: xm("metaInventory:xpBoostTitle", {
-              multiplier: mm.multiplier
-            }), detail: xm("metaInventory:xpBoostDetail", {
-              minutes: mm.minutes
+            title: pU("metaInventory:xpBoostTitle", {
+              multiplier: UU.multiplier
+            }), detail: pU("metaInventory:xpBoostDetail", {
+              minutes: UU.minutes
             })
           };
         case "gameGold":
           return {
-            title: xm(`metaInventory:goldTitle_${mm.currency}`, {
-              amount: mm.amount
-            }), detail: xm(`metaInventory:goldArrives_${mm.currency}`)
+            title: pU(`metaInventory:goldTitle_${UU.currency}`, {
+              amount: UU.amount
+            }), detail: pU(`metaInventory:goldArrives_${UU.currency}`)
           }
       }
     }
   },
-  10675: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => pm
+  10840: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => jU
     });
-    Qm(10682);
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(7907),
-      nm = Qm(54),
-      gm = Qm(727),
-      Ym = Qm(7912),
-      cm = Qm(1469),
-      Km = Qm(2196),
-      ym = Qm(1835),
-      em = Qm(1949),
-      Fm = Qm(2007),
-      bm = Qm(1934),
-      Vm = Qm(7978),
-      Dm = Qm(1394),
-      um = Qm(7333),
-      Pm = Qm(1518),
-      tm = Qm(2177),
-      Jm = Qm(1805),
-      Am = Qm(4893),
-      Zm = Qm(3999),
-      km = Qm(1577),
-      om = Qm(2307),
-      Sm = Qm(6122),
-      Tm = Qm(6124),
-      rm = Qm(10691),
-      dm = Qm(5425),
-      sm = Qm(1375);
+    aU(10845);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(8060),
+      dU = aU(76),
+      HU = aU(783),
+      sU = aU(8067),
+      hU = aU(1609),
+      DU = aU(2265),
+      vU = aU(1932),
+      AU = aU(2027),
+      nU = aU(2071),
+      MU = aU(2018),
+      KU = aU(8121),
+      VU = aU(1482),
+      bU = aU(7481),
+      CU = aU(1641),
+      rU = aU(2243),
+      TU = aU(1897),
+      fU = aU(4937),
+      WU = aU(4038),
+      qU = aU(1702),
+      lU = aU(2370),
+      RU = aU(6188),
+      FU = aU(6191),
+      PU = aU(10854),
+      IU = aU(5467),
+      ZU = aU(1455);
 
-    function Gm(mm) {
+    function xU(UU) {
       let {
-        item: xm,
-        close: Qm
-      } = mm;
+        item: pU,
+        close: aU
+      } = UU;
       const {
-        t: am
-      } = (0, cm.A)(), {
-        userContext: Xm
-      } = (0, Dm.d)(), {
-        friends: Om
-      } = (0, tm.i)(), gm = (0, nm.useMemo)((() => (0, tm.e)(Om).slice(0, 5)), [Om]), [Ym, em] = (0, nm.useState)(""), [Fm, Vm] = (0, nm.useState)(null), [um, Jm] = (0, nm.useState)(null), Gm = (0, nm.useRef)(null), fm = (0, Tm.j)(), {
-        suggestions: hm,
-        loaded: Um
-      } = (0, Tm.l)({
-        selfName: Xm.getPlayerName(),
-        max: fm ? void 0 : 0
-      }), [Nm, wm] = (0, nm.useState)(null), {
-        showPicker: Im,
-        showChooseFriendLink: Em,
-        typeNameInstead: Bm,
-        chooseFriendInstead: pm
-      } = (0, Tm.f)({
-        pickerOn: fm,
-        suggestions: hm,
-        loaded: Um,
+        t: EU
+      } = (0, hU.J)(), {
+        userContext: cU
+      } = (0, VU.d)(), {
+        friends: XU
+      } = (0, rU.k)(), HU = (0, dU.useMemo)((() => (0, rU.g)(XU).slice(0, 5)), [XU]), [sU, AU] = (0, dU.useState)(""), [nU, KU] = (0, dU.useState)(null), [bU, TU] = (0, dU.useState)(null), xU = (0, dU.useRef)(null), zU = (0, FU.j)(), {
+        suggestions: BU,
+        loaded: uU
+      } = (0, FU.m)({
+        selfName: cU.getPlayerName(),
+        max: zU ? void 0 : 0
+      }), [YU, NU] = (0, dU.useState)(null), {
+        showPicker: LU,
+        showChooseFriendLink: GU,
+        typeNameInstead: SU,
+        chooseFriendInstead: iU
+      } = (0, FU.h)({
+        pickerOn: zU,
+        suggestions: BU,
+        loaded: uU,
         typedName: !1,
         friendChosen: !1,
-        inputRef: Gm
-      }), lm = async mm => {
-        const Om = mm.trim();
-        if ("" === Om || null !== Fm) return;
-        Vm(Om), Jm(null);
-        const nm = await (0, dm.d)(Xm, xm.id, Om);
-        if (Vm(null), "gifted" === nm) return Km.i.showMessage({
+        inputRef: xU
+      }), jU = async UU => {
+        const XU = UU.trim();
+        if ("" === XU || null !== nU) return;
+        KU(XU), TU(null);
+        const dU = await (0, IU.e)(cU, pU.id, XU);
+        if (KU(null), "gifted" === dU) return DU.k.showMessage({
           translationKey: "metaInventory:gifted",
           params: {
-            name: Om
+            name: XU
           }
-        }), void Qm();
-        Jm(am(`metaInventory:giftError_${nm}`))
+        }), void aU();
+        TU(EU(`metaInventory:giftError_${dU}`))
       };
-      return (0, sm.jsxs)("div", {
+      return (0, ZU.jsxs)("div", {
         className: "PromptGenericPopup MetaInventoryGiftPopup",
-        children: [(0, sm.jsx)(km.c, {
-          children: am("metaInventory:giftTitle", {
-            name: (0, Am.k)(xm.pack)
+        children: [(0, ZU.jsx)(qU.c, {
+          children: EU("metaInventory:giftTitle", {
+            name: (0, fU.h)(pU.pack)
           })
-        }), (0, sm.jsxs)("div", {
+        }), (0, ZU.jsxs)("div", {
           className: "MetaInventoryGiftPopupItem",
-          children: [(0, sm.jsx)("div", {
+          children: [(0, ZU.jsx)("div", {
             className: "MetaInventoryItemArt",
-            children: (0, sm.jsx)(rm.d, {
-              item: xm
+            children: (0, ZU.jsx)(PU.d, {
+              item: pU
             })
-          }), (0, sm.jsx)("div", {
+          }), (0, ZU.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: am("metaInventory:giftFree")
+            children: EU("metaInventory:giftFree")
           })]
-        }), Im && (0, sm.jsxs)("div", {
+        }), LU && (0, ZU.jsxs)("div", {
           className: "MetaInventoryGiftPopupName MetaInventoryGiftPopupNamePicker",
-          children: [(0, sm.jsx)(Sm.f, {
+          children: [(0, ZU.jsx)(RU.c, {
             className: "MetaInventoryGiftPopupPicker",
-            suggestions: hm,
-            loaded: Um,
-            chosenName: Nm,
-            onChoose: mm => {
-              wm(mm.name), Jm(null)
+            suggestions: BU,
+            loaded: uU,
+            chosenName: YU,
+            onChoose: UU => {
+              NU(UU.name), TU(null)
             },
             onTypeNameInstead: () => {
-              em(""), Jm(null), Bm()
+              AU(""), TU(null), SU()
             },
-            disabled: null !== Fm
-          }), (0, sm.jsx)(bm.f, {
-            disabled: null !== Fm || null === Nm,
-            loading: null !== Fm && Fm === Nm,
+            disabled: null !== nU
+          }), (0, ZU.jsx)(MU.c, {
+            disabled: null !== nU || null === YU,
+            loading: null !== nU && nU === YU,
             onClick: () => {
-              null !== Nm && lm(Nm)
+              null !== YU && jU(YU)
             },
-            children: am("metaInventory:gift")
+            children: EU("metaInventory:gift")
           })]
-        }), !fm && gm.length > 0 && (0, sm.jsx)("div", {
+        }), !zU && HU.length > 0 && (0, ZU.jsx)("div", {
           className: "PlayerRows MetaInventoryGiftPopupFriends",
-          children: gm.map((mm => mm.isError ? null : (0, sm.jsx)(Zm.f, {
-            playerSocialPreview: mm,
+          children: HU.map((UU => UU.isError ? null : (0, ZU.jsx)(WU.h, {
+            playerSocialPreview: UU,
             isFriend: !0,
             hideFriendBadge: !0,
             opensProfileCard: !1,
-            children: (0, sm.jsx)(bm.f, {
-              disabled: null !== Fm,
-              loading: Fm === mm.name,
+            children: (0, ZU.jsx)(MU.c, {
+              disabled: null !== nU,
+              loading: nU === UU.name,
               onClick: () => {
-                lm(mm.name)
+                jU(UU.name)
               },
-              children: am("metaInventory:gift")
+              children: EU("metaInventory:gift")
             })
-          }, mm.name)))
-        }), !Im && (0, sm.jsxs)("div", {
+          }, UU.name)))
+        }), !LU && (0, ZU.jsxs)("div", {
           className: "MetaInventoryGiftPopupName",
-          children: [(0, sm.jsx)(om.b, {
+          children: [(0, ZU.jsx)(lU.e, {
             className: "MetaInventoryGiftPopupInput",
-            domRef: Gm,
-            placeholderText: am("metaInventory:giftSearch"),
-            maxLength: Pm.g,
-            ariaLabel: am("metaInventory:giftSearch"),
+            domRef: xU,
+            placeholderText: EU("metaInventory:giftSearch"),
+            maxLength: CU.g,
+            ariaLabel: EU("metaInventory:giftSearch"),
             stopPropagation: !0,
-            onValueChange: mm => {
-              em(mm)
+            onValueChange: UU => {
+              AU(UU)
             },
             onEnter: () => {
-              lm(Ym)
+              jU(sU)
             }
-          }), (0, sm.jsx)(bm.f, {
-            disabled: null !== Fm || "" === Ym.trim(),
-            loading: null !== Fm && Fm === Ym.trim(),
+          }), (0, ZU.jsx)(MU.c, {
+            disabled: null !== nU || "" === sU.trim(),
+            loading: null !== nU && nU === sU.trim(),
             onClick: () => {
-              lm(Ym)
+              jU(sU)
             },
-            children: am("metaInventory:gift")
+            children: EU("metaInventory:gift")
           })]
-        }), Em && (0, sm.jsx)(Sm.d, {
-          disabled: null !== Fm,
+        }), GU && (0, ZU.jsx)(RU.b, {
+          disabled: null !== nU,
           onClick: () => {
-            em(""), Jm(null), pm()
+            AU(""), TU(null), iU()
           }
-        }), null !== um && (0, sm.jsxs)("div", {
+        }), null !== bU && (0, ZU.jsxs)("div", {
           className: "MetaInventoryGiftPopupError SmallTextBold",
-          children: [(0, sm.jsx)(ym.d, {
+          children: [(0, ZU.jsx)(vU.d, {
             name: "triangle-exclamation"
-          }), " ", um]
+          }), " ", bU]
         })]
       })
     }
-    var fm = Qm(6017);
 
-    function hm(mm, xm, Qm) {
-      if (null === mm.expiresAt) return xm("metaInventory:noExpiry");
-      if (mm.expiresAt <= Qm) return xm("metaInventory:expired");
-      const am = (0, fm.c)(Math.ceil((mm.expiresAt - Qm) / 6e4));
-      return "blockPass" === mm.source ? xm("metaInventory:expiresWithSeason", {
-        time: am
-      }) : xm("metaInventory:expiresIn", {
-        time: am
+    function zU(UU) {
+      TU.NotificationProvider.showCustomPopup({
+        body: pU => (0, ZU.jsx)(xU, {
+          item: UU,
+          close: pU
+        })
       })
     }
-    var Um = Qm(10693);
+    var BU = aU(6078);
 
-    function Nm(mm) {
+    function uU(UU, pU, aU) {
+      if (null === UU.expiresAt) return pU("metaInventory:noExpiry");
+      if (UU.expiresAt <= aU) return pU("metaInventory:expired");
+      const EU = (0, BU.b)(Math.ceil((UU.expiresAt - aU) / 6e4));
+      return "blockPass" === UU.source ? pU("metaInventory:expiresWithSeason", {
+        time: EU
+      }) : pU("metaInventory:expiresIn", {
+        time: EU
+      })
+    }
+    var YU = aU(10857);
+
+    function NU(UU) {
       let {
-        item: xm,
-        busy: Qm,
-        onAct: am
-      } = mm;
+        item: pU,
+        busy: aU,
+        onAct: EU
+      } = UU;
       const {
-        t: Xm
-      } = (0, cm.A)(), Om = () => {
-        am(xm)
+        t: cU
+      } = (0, hU.J)(), XU = () => {
+        EU(pU)
       };
-      switch (xm.kind) {
+      switch (pU.kind) {
         case "xpBoost":
-          return (0, sm.jsx)(bm.l, {
+          return (0, ZU.jsx)(MU.j, {
             className: "MetaInventoryItemAction",
-            disabled: Qm,
-            onClick: Om,
-            children: Xm("metaInventory:use")
+            disabled: aU,
+            onClick: XU,
+            children: cU("metaInventory:use")
           });
         case "giftVoucher":
         case "gameGold":
-          return (0, sm.jsx)(bm.f, {
+          return (0, ZU.jsx)(MU.c, {
             className: "MetaInventoryItemAction",
-            disabled: Qm,
-            onClick: Om,
-            children: Xm("giftVoucher" === xm.kind ? "metaInventory:gift" : "metaInventory:claim")
+            disabled: aU,
+            onClick: XU,
+            children: cU("giftVoucher" === pU.kind ? "metaInventory:gift" : "metaInventory:claim")
           })
       }
     }
-    const wm = new Set;
+    const LU = new Set;
 
-    function Im(mm) {
+    function GU(UU) {
       let {
-        stack: xm,
-        busy: Qm,
-        newIds: am,
-        onAct: Xm
-      } = mm;
+        stack: pU,
+        busy: aU,
+        newIds: EU,
+        onAct: cU
+      } = UU;
       const {
-        t: Om
-      } = (0, cm.A)(), [gm, Ym] = (0, nm.useState)(!1), [Km] = xm.items, ym = xm.items.some((mm => am.has(mm.id))), {
-        title: em,
-        detail: Fm
-      } = (0, rm.e)(Km, Om), Vm = () => {
-        Ym((mm => !mm))
+        t: XU
+      } = (0, hU.J)(), [HU, sU] = (0, dU.useState)(!1), [DU] = pU.items, vU = pU.items.some((UU => EU.has(UU.id))), {
+        title: AU,
+        detail: nU
+      } = (0, PU.h)(DU, XU), KU = () => {
+        sU((UU => !UU))
       };
-      return (0, sm.jsxs)("div", {
+      return (0, ZU.jsxs)("div", {
         className: "MetaInventoryItem",
         "data-click-sound": "on",
-        onClick: Vm,
-        children: [ym && (0, sm.jsx)("span", {
+        onClick: KU,
+        children: [vU && (0, ZU.jsx)("span", {
           className: "MetaInventoryItemNew",
-          children: Om("metaInventory:new")
-        }), (0, sm.jsxs)("div", {
+          children: XU("metaInventory:new")
+        }), (0, ZU.jsxs)("div", {
           className: "MetaInventoryItemArt",
-          children: [(0, sm.jsx)(rm.d, {
-            item: Km
-          }), xm.items.length > 1 && (0, sm.jsxs)("span", {
+          children: [(0, ZU.jsx)(PU.d, {
+            item: DU
+          }), pU.items.length > 1 && (0, ZU.jsxs)("span", {
             className: "MetaInventoryItemCount SmallTextBold",
-            children: ["\xd7", xm.items.length]
+            children: ["\xd7", pU.items.length]
           })]
-        }), (0, sm.jsxs)("div", {
-          ...(0, bm.ib)(),
+        }), (0, ZU.jsxs)("div", {
+          ...(0, MU.bb)(),
           "data-pad-focusable": !0,
-          "aria-expanded": gm,
+          "aria-expanded": HU,
           className: "MetaInventoryItemText",
-          onClick: mm => {
-            mm.stopPropagation(), Vm()
+          onClick: UU => {
+            UU.stopPropagation(), KU()
           },
-          children: [(0, sm.jsx)("div", {
+          children: [(0, ZU.jsx)("div", {
             className: "MetaInventoryItemTitle",
-            children: em
-          }), (0, sm.jsx)("div", {
+            children: AU
+          }), (0, ZU.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: Fm
-          }), gm && (0, sm.jsx)("div", {
+            children: nU
+          }), HU && (0, ZU.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: hm(Km, Om, Date.now())
+            children: uU(DU, XU, Date.now())
           })]
-        }), (0, sm.jsx)("div", {
+        }), (0, ZU.jsx)("div", {
           className: "MetaInventoryItemActionSlot",
           "data-click-sound": "off",
-          onClick: mm => {
-            mm.stopPropagation()
+          onClick: UU => {
+            UU.stopPropagation()
           },
-          children: (0, sm.jsx)(Nm, {
-            item: Km,
-            busy: Qm,
-            onAct: Xm
+          children: (0, ZU.jsx)(NU, {
+            item: DU,
+            busy: aU,
+            onAct: cU
           })
         })]
       })
     }
 
-    function Em(mm) {
+    function SU(UU) {
       let {
-        boost: xm
-      } = mm;
+        boost: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, cm.A)();
-      return (0, sm.jsx)("span", {
+        t: aU
+      } = (0, hU.J)();
+      return (0, ZU.jsx)("span", {
         className: "MetaInventorySectionNote",
-        children: Qm("metaInventory:running", {
-          multiplier: xm.multiplier,
-          minutes: Math.max(1, Math.ceil(xm.endsInMs / 6e4))
+        children: aU("metaInventory:running", {
+          multiplier: pU.multiplier,
+          minutes: Math.max(1, Math.ceil(pU.endsInMs / 6e4))
         })
       })
     }
 
-    function Bm(mm) {
+    function iU(UU) {
       let {
-        title: xm,
-        stacks: Qm,
-        busy: am,
-        newIds: Xm,
-        onAct: Om,
-        note: nm
-      } = mm;
-      return 0 === Qm.length ? null : (0, sm.jsxs)("section", {
+        title: pU,
+        stacks: aU,
+        busy: EU,
+        newIds: cU,
+        onAct: XU,
+        note: dU
+      } = UU;
+      return 0 === aU.length ? null : (0, ZU.jsxs)("section", {
         className: "MetaInventorySection",
-        children: [(0, sm.jsxs)("h2", {
+        children: [(0, ZU.jsxs)("h2", {
           className: "MetaInventorySectionTitle SmallTextBold",
-          children: [xm, nm]
-        }), (0, sm.jsx)("div", {
+          children: [pU, dU]
+        }), (0, ZU.jsx)("div", {
           className: "MetaInventoryGrid",
-          children: Qm.map((mm => (0, sm.jsx)(Im, {
-            stack: mm,
-            busy: am,
-            newIds: Xm,
-            onAct: Om
-          }, mm.key)))
+          children: aU.map((UU => (0, ZU.jsx)(GU, {
+            stack: UU,
+            busy: EU,
+            newIds: cU,
+            onAct: XU
+          }, UU.key)))
         })]
       })
     }
 
-    function pm() {
+    function jU() {
       const {
-        t: mm
-      } = (0, cm.A)(), xm = (0, Fm.useNavigatePreserveSearch)(), {
-        userContext: Qm,
-        isUserContextUpdating: am
-      } = (0, Dm.d)(), Pm = (0, dm.x)(Qm), tm = (0, dm.k)(), [Am, Zm] = (0, nm.useState)(!1), km = (0, Vm.h)(), om = (0, dm.u)();
-      (0, nm.useEffect)((() => {
-        om && xm((0, gm.h)({
-          name: Qm.getPlayerName()
+        t: UU
+      } = (0, hU.J)(), pU = (0, nU.useNavigatePreserveSearch)(), {
+        userContext: aU,
+        isUserContextUpdating: EU
+      } = (0, VU.d)(), CU = (0, IU.z)(aU), rU = (0, IU.m)(), [TU, fU] = (0, dU.useState)(!1), WU = (0, KU.h)(), qU = (0, IU.v)();
+      (0, dU.useEffect)((() => {
+        qU && pU((0, HU.g)({
+          name: aU.getPlayerName()
         }), {
           replace: !0
         })
-      }), [om, xm, Qm]);
-      const [Sm, Tm] = (0, nm.useState)(null);
-      (0, nm.useEffect)((() => {
-        Tm(null)
-      }), [Qm]), (0, nm.useEffect)((() => {
-        if (null === Pm || null !== Sm) return;
-        const mm = Pm.items.filter((mm => mm.isNew));
-        Tm(mm.length < Pm.items.length ? new Set(mm.map((mm => mm.id))) : wm), (0, dm.j)(Qm, !0)
-      }), [Pm, Sm, Qm]);
-      const rm = async mm => {
-        if ("giftVoucher" !== mm.kind) {
-          if (Zm(!0), "xpBoost" === mm.kind) {
-            const xm = await (0, dm.t)(Qm, mm.id);
-            Km.i.showMessage("used" === xm ? {
+      }), [qU, pU, aU]);
+      const [lU, RU] = (0, dU.useState)(null);
+      (0, dU.useEffect)((() => {
+        RU(null)
+      }), [aU]), (0, dU.useEffect)((() => {
+        if (null === CU || null !== lU) return;
+        const UU = CU.items.filter((UU => UU.isNew));
+        RU(UU.length < CU.items.length ? new Set(UU.map((UU => UU.id))) : LU), (0, IU.k)(aU, !0)
+      }), [CU, lU, aU]);
+      const FU = async UU => {
+        if ("giftVoucher" !== UU.kind) {
+          if (fU(!0), "xpBoost" === UU.kind) {
+            const pU = await (0, IU.r)(aU, UU.id);
+            DU.k.showMessage("used" === pU ? {
               translationKey: "metaInventory:boostOn",
               params: {
-                minutes: String(mm.minutes)
+                minutes: String(UU.minutes)
               }
             } : {
-              translationKey: `metaInventory:useError_${xm}`
+              translationKey: `metaInventory:useError_${pU}`
             })
           } else {
-            const xm = await (0, dm.b)(Qm, mm.id);
-            Km.i.showMessage("claimed" === xm ? {
-              translationKey: `metaInventory:goldClaimed_${mm.currency}`,
+            const pU = await (0, IU.b)(aU, UU.id);
+            DU.k.showMessage("claimed" === pU ? {
+              translationKey: `metaInventory:goldClaimed_${UU.currency}`,
               params: {
-                amount: String(mm.amount)
+                amount: String(UU.amount)
               }
             } : {
-              translationKey: `metaInventory:claimError_${xm}`
+              translationKey: `metaInventory:claimError_${pU}`
             })
           }
-          Zm(!1)
-        } else ! function(mm) {
-          Jm.NotificationProvider.showCustomPopup({
-            body: xm => (0, sm.jsx)(Gm, {
-              item: mm,
-              close: xm
-            })
-          })
-        }(mm)
-      }, fm = mm => {
-        rm(mm)
-      }, hm = null === Pm ? [] : (0, Um.e)(Pm.items), Nm = function() {
-        for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-        return hm.filter((mm => xm.includes(mm.items[0].kind)))
-      }, Im = null === Pm && (!tm || am), pm = null !== Sm && void 0 !== Sm ? Sm : wm;
-      return (0, sm.jsxs)("div", {
-        className: Xm()("MetaInventoryPage", (0, Om.o)()),
-        children: [(0, sm.jsx)("div", {
+          fU(!1)
+        } else zU(UU)
+      }, PU = UU => {
+        FU(UU)
+      }, xU = null === CU ? [] : (0, YU.c)(CU.items), BU = function() {
+        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        return xU.filter((UU => pU.includes(UU.items[0].kind)))
+      }, uU = null === CU && (!rU || EU), NU = null !== lU && void 0 !== lU ? lU : LU;
+      return (0, ZU.jsxs)("div", {
+        className: cU()("MetaInventoryPage", (0, XU.k)()),
+        children: [(0, ZU.jsx)("div", {
           className: "MetaInventoryPageBackground",
-          children: (0, sm.jsx)("div", {
+          children: (0, ZU.jsx)("div", {
             className: "MetaInventoryPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Ym})`
+              backgroundImage: `url(${sU})`
             }
           })
-        }), (0, sm.jsx)("div", {
+        }), (0, ZU.jsx)("div", {
           className: "MetaInventoryPageHeader",
-          children: (0, sm.jsx)(bm.e, {
+          children: (0, ZU.jsx)(MU.b, {
             padBack: !0,
-            onClick: km,
-            children: mm("general:back")
+            onClick: WU,
+            children: UU("general:back")
           })
-        }), (0, sm.jsxs)("div", {
+        }), (0, ZU.jsxs)("div", {
           className: "MetaInventoryPageBody",
-          children: [(0, sm.jsxs)("h1", {
+          children: [(0, ZU.jsxs)("h1", {
             className: "MetaInventoryPageTitle FullyFancyText",
-            children: [(0, sm.jsx)(um.d, {}), mm("metaInventory:title")]
-          }), Im && (0, sm.jsx)("div", {
+            children: [(0, ZU.jsx)(bU.e, {}), UU("metaInventory:title")]
+          }), uU && (0, ZU.jsx)("div", {
             className: "MetaInventoryPageMessage",
-            children: (0, sm.jsx)(em.c, {})
-          }), null === Pm && !Im && (0, sm.jsxs)("div", {
+            children: (0, ZU.jsx)(AU.c, {})
+          }), null === CU && !uU && (0, ZU.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, sm.jsx)(ym.d, {
+            children: [(0, ZU.jsx)(vU.d, {
               name: "face-dizzy"
-            }), (0, sm.jsx)("div", {
+            }), (0, ZU.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: mm("metaInventory:loadFailed")
-            }), (0, sm.jsx)(bm.f, {
+              children: UU("metaInventory:loadFailed")
+            }), (0, ZU.jsx)(MU.c, {
               onClick: () => {
-                (0, dm.p)(Qm)
+                (0, IU.q)(aU)
               },
-              children: mm("general:tryAgain")
+              children: UU("general:tryAgain")
             })]
-          }), null !== Pm && 0 === hm.length && (0, sm.jsxs)("div", {
+          }), null !== CU && 0 === xU.length && (0, ZU.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, sm.jsx)(um.d, {
+            children: [(0, ZU.jsx)(bU.e, {
               className: "MetaInventoryPageEmptyIcon"
-            }), (0, sm.jsx)("div", {
+            }), (0, ZU.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: mm("metaInventory:empty")
-            }), (0, sm.jsx)("div", {
+              children: UU("metaInventory:empty")
+            }), (0, ZU.jsx)("div", {
               className: "MetaInventoryPageMessageNote",
-              children: mm("metaInventory:emptyDetail")
+              children: UU("metaInventory:emptyDetail")
             })]
-          }), null !== Pm && (0, sm.jsxs)("div", {
+          }), null !== CU && (0, ZU.jsxs)("div", {
             className: "MetaInventorySections",
-            children: [(0, sm.jsx)(Bm, {
-              title: mm("metaInventory:boosts"),
-              stacks: Nm("xpBoost"),
-              busy: Am,
-              newIds: pm,
-              onAct: fm,
-              note: null !== Pm.runningBoost && (0, sm.jsx)(Em, {
-                boost: Pm.runningBoost
+            children: [(0, ZU.jsx)(iU, {
+              title: UU("metaInventory:boosts"),
+              stacks: BU("xpBoost"),
+              busy: TU,
+              newIds: NU,
+              onAct: PU,
+              note: null !== CU.runningBoost && (0, ZU.jsx)(SU, {
+                boost: CU.runningBoost
               })
-            }), (0, sm.jsx)(Bm, {
-              title: mm("metaInventory:toGift"),
-              stacks: Nm("giftVoucher"),
-              busy: Am,
-              newIds: pm,
-              onAct: fm
-            }), (0, sm.jsx)(Bm, {
-              title: mm("metaInventory:gold"),
-              stacks: Nm("gameGold"),
-              busy: Am,
-              newIds: pm,
-              onAct: fm
+            }), (0, ZU.jsx)(iU, {
+              title: UU("metaInventory:toGift"),
+              stacks: BU("giftVoucher"),
+              busy: TU,
+              newIds: NU,
+              onAct: PU
+            }), (0, ZU.jsx)(iU, {
+              title: UU("metaInventory:gold"),
+              stacks: BU("gameGold"),
+              busy: TU,
+              newIds: NU,
+              onAct: PU
             })]
           })]
         })]
       })
     }
   },
-  10693: (mm, xm, Qm) => {
-    function am(mm) {
-      switch (mm.kind) {
+  10857: (UU, pU, aU) => {
+    function EU(UU) {
+      switch (UU.kind) {
         case "giftVoucher":
-          return `voucher:${mm.pack}`;
+          return `voucher:${UU.pack}`;
         case "xpBoost":
-          return `boost:${mm.multiplier}:${mm.minutes}`;
+          return `boost:${UU.multiplier}:${UU.minutes}`;
         case "gameGold":
-          return `gold:${mm.currency}:${mm.amount}`
+          return `gold:${UU.currency}:${UU.amount}`
       }
     }
 
-    function Xm(mm) {
-      const xm = new Map;
-      for (const Xm of mm) {
-        var Qm;
-        const mm = am(Xm);
-        xm.set(mm, [...null !== (Qm = xm.get(mm)) && void 0 !== Qm ? Qm : [], Xm])
+    function cU(UU) {
+      const pU = new Map;
+      for (const cU of UU) {
+        var aU;
+        const UU = EU(cU);
+        pU.set(UU, [...null !== (aU = pU.get(UU)) && void 0 !== aU ? aU : [], cU])
       }
-      return [...xm.entries()].map((mm => {
-        let [xm, Qm] = mm;
+      return [...pU.entries()].map((UU => {
+        let [pU, aU] = UU;
         return {
-          key: xm,
-          items: [...Qm].sort(((mm, xm) => {
-            var Qm, am;
-            return (null !== (Qm = mm.expiresAt) && void 0 !== Qm ? Qm : 1 / 0) - (null !== (am = xm.expiresAt) && void 0 !== am ? am : 1 / 0) || mm.createdAt - xm.createdAt
+          key: pU,
+          items: [...aU].sort(((UU, pU) => {
+            var aU, EU;
+            return (null !== (aU = UU.expiresAt) && void 0 !== aU ? aU : 1 / 0) - (null !== (EU = pU.expiresAt) && void 0 !== EU ? EU : 1 / 0) || UU.createdAt - pU.createdAt
           }))
         }
       }))
     }
-    Qm.d(xm, {
-      e: () => Xm
+    aU.d(pU, {
+      c: () => cU
     })
   },
-  10682: () => {}
+  10845: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

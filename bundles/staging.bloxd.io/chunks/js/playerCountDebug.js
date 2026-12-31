@@ -1,163 +1,165 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  56324: (DD, ED, aD) => {
-    aD.d(ED, {
-      startPlayerCountDebug: () => vD
+  56606: (UU, pU, aU) => {
+    aU.d(pU, {
+      startPlayerCountDebug: () => HU
     });
-    var cD = aD(45166),
-      mD = aD(2381);
-    let kD = 0,
-      TD = !1;
+    var EU = aU(45322),
+      cU = aU(2387);
+    let XU = 0,
+      dU = !1;
 
-    function vD() {
-      TD || (TD = !0, (0, cD.e)((DD => {
-        "reset" !== DD.kind || DD.resume || (kD = 0), nD()
-      })), nD())
+    function HU() {
+      dU || (dU = !0, (0, EU.e)((UU => {
+        "reset" !== UU.kind || UU.resume || (XU = 0), sU()
+      })), sU())
     }
 
-    function nD() {
-      const DD = cD.f.ids().length;
-      0 !== DD && DD !== kD && (kD = DD, (0, mD.k)("playercount", `players ${DD}`))
+    function sU() {
+      const UU = EU.f.ids().length;
+      0 !== UU && UU !== XU && (XU = UU, (0, cU.h)("playercount", `players ${UU}`))
     }
   },
-  45166: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => yD,
-      f: () => nD,
-      i: () => ID
+  45322: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => AU,
+      f: () => sU,
+      j: () => DU
     });
-    var cD = aD(2775),
-      mD = aD(1647),
-      kD = aD(44781),
-      TD = aD(44790),
-      vD = aD(44804);
-    const nD = new class {
+    var EU = aU(2766),
+      cU = aU(1709),
+      XU = aU(44940),
+      dU = aU(44945),
+      HU = aU(44963);
+    const sU = new class {
       constructor() {
         this.members = new Map
       }
-      apply(DD) {
-        const ED = {
+      apply(UU) {
+        const pU = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const cD of DD.Tm) {
-          let DD = this.members.get(cD.nm);
-          if (DD || (DD = {
+        for (const EU of UU.Xd) {
+          let UU = this.members.get(EU.dd);
+          if (UU || (UU = {
               name: null,
               settings: {}
-            }, this.members.set(cD.nm, DD), ED.added.push(cD.nm)), null !== cD.sm && (DD.name = cD.sm), null !== cD.Im || cD.um.length > 0) {
-            const aD = null === cD.Im ? {} : JSON.parse(cD.Im);
-            Object.assign(DD.settings, aD);
-            for (const ED of cD.um) delete DD.settings[ED], aD[ED] = void 0;
-            ED.settingChanges.push({
-              playerId: cD.nm,
-              settings: aD
+            }, this.members.set(EU.dd, UU), pU.added.push(EU.dd)), null !== EU.Hd && (UU.name = EU.Hd), null !== EU.sd || EU.hd.length > 0) {
+            const aU = null === EU.sd ? {} : JSON.parse(EU.sd);
+            Object.assign(UU.settings, aU);
+            for (const pU of EU.hd) delete UU.settings[pU], aU[pU] = void 0;
+            pU.settingChanges.push({
+              playerId: EU.dd,
+              settings: aU
             })
           }
         }
-        for (const cD of DD.ym) {
-          const DD = this.members.get(cD);
-          var aD;
-          if (DD) this.members.delete(cD), ED.removed.push({
-            playerId: cD,
-            name: null !== (aD = DD.name) && void 0 !== aD ? aD : void 0
+        for (const EU of UU.Dd) {
+          const UU = this.members.get(EU);
+          var aU;
+          if (UU) this.members.delete(EU), pU.removed.push({
+            playerId: EU,
+            name: null !== (aU = UU.name) && void 0 !== aU ? aU : void 0
           })
         }
-        return ED
+        return pU
       }
-      has(DD) {
-        return this.members.has(DD)
+      has(UU) {
+        return this.members.has(UU)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(DD) {
-        var ED, aD;
-        return null !== (ED = null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : void 0
+      getName(UU) {
+        var pU, aU;
+        return null !== (pU = null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : void 0
       }
-      getSettings(DD) {
-        var ED;
-        return null === (ED = this.members.get(DD)) || void 0 === ED ? void 0 : ED.settings
+      getSettings(UU) {
+        var pU;
+        return null === (pU = this.members.get(UU)) || void 0 === pU ? void 0 : pU.settings
       }
-      getSetting(DD, ED) {
-        var aD;
-        return null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.settings[ED]
+      getSetting(UU, pU) {
+        var aU;
+        return null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.settings[pU]
       }
       clear() {
         this.members.clear()
       }
     };
-    let sD = {};
+    let hU = {};
 
-    function ID(DD) {
-      return sD[DD]
+    function DU(UU) {
+      return hU[UU]
     }
-    const uD = new mD.b;
+    const vU = new cU.b;
 
-    function yD(DD) {
-      return uD.add(DD)
+    function AU(UU) {
+      return vU.add(UU)
     }
 
-    function SD(DD) {
-      uD.callEach(DD, "a roster listener")
-    }(0, vD.j)(kD.$, (DD => {
-      const ED = (0, TD.f)(kD.$, DD);
-      if (void 0 === ED) return;
-      const aD = ED.Tm.some((DD => {
+    function nU(UU) {
+      vU.callEach(UU, "a roster listener")
+    }
+
+    function MU() {
+      const UU = new Map;
+      for (const pU of sU.ids()) {
+        const aU = sU.getName(pU),
+          EU = sU.getSetting(pU, "hideNameSeed");
+        void 0 !== aU && void 0 !== EU && null !== EU && UU.set(aU, EU)
+      }
+      EU.c.replaceAll(UU)
+    }(0, HU.p)(XU.eb, (UU => {
+      const pU = (0, dU.f)(XU.eb, UU);
+      if (void 0 === pU) return;
+      const aU = pU.Xd.some((UU => {
           let {
-            nm: ED,
-            sm: aD
-          } = DD;
-          return null !== aD && nD.has(ED) && nD.getName(ED) !== aD
+            dd: pU,
+            Hd: aU
+          } = UU;
+          return null !== aU && sU.has(pU) && sU.getName(pU) !== aU
         })),
         {
-          added: mD,
-          removed: vD,
-          settingChanges: sD
-        } = nD.apply(ED),
-        ID = new Set;
-      for (const cD of sD)
-        for (const DD in cD.settings) ID.add(DD);
-      const uD = aD || mD.length > 0 || vD.length > 0;
-      (uD || ID.has("hideNameSeed")) && function() {
-        const DD = new Map;
-        for (const ED of nD.ids()) {
-          const aD = nD.getName(ED),
-            cD = nD.getSetting(ED, "hideNameSeed");
-          void 0 !== aD && void 0 !== cD && null !== cD && DD.set(aD, cD)
-        }
-        cD.d.replaceAll(DD)
-      }(), SD({
+          added: EU,
+          removed: cU,
+          settingChanges: HU
+        } = sU.apply(pU),
+        hU = new Set;
+      for (const XU of HU)
+        for (const UU in XU.settings) hU.add(UU);
+      const DU = aU || EU.length > 0 || cU.length > 0;
+      (DU || hU.has("hideNameSeed")) && MU(), nU({
         kind: "roster",
-        members: uD,
-        settings: ID
+        members: DU,
+        settings: hU
       })
-    })), (0, vD.j)(kD.P, (DD => {
-      const ED = (0, TD.f)(kD.P, DD);
-      if (void 0 !== ED) {
+    })), (0, HU.p)(XU.S, (UU => {
+      const pU = (0, dU.f)(XU.S, UU);
+      if (void 0 !== pU) {
         for (const {
-            oa: DD,
-            La: aD,
-            xa: cD
+            CX: UU,
+            rX: aU,
+            TX: EU
           }
-          of ED) sD[DD] = {
-          ...sD[DD],
-          [aD]: cD
+          of pU) hU[UU] = {
+          ...hU[UU],
+          [aU]: EU
         };
-        SD({
+        nU({
           kind: "cosmetics",
-          updates: ED
+          updates: pU
         })
       }
-    })), (0, vD.e)((() => {
-      nD.clear(), sD = {}, cD.d.clear(), SD({
+    })), (0, HU.i)((() => {
+      sU.clear(), hU = {}, EU.c.clear(), nU({
         kind: "reset",
         resume: !1
       })
-    })), (0, vD.f)((() => {
-      nD.clear(), SD({
+    })), (0, HU.l)((() => {
+      sU.clear(), nU({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +167,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

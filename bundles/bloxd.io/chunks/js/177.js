@@ -1,211 +1,175 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  55894: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      onCreatorPurchaseGameMessage: () => fE
+  56141: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      onCreatorPurchaseGameMessage: () => mp
     });
-    var cD = aD(2772),
-      mD = aD(43025),
-      kD = aD(1870),
-      TD = aD(2040),
-      vD = aD(5756),
-      nD = aD(4070),
-      sD = aD(6326);
-    aD(5479);
-    var ID = aD(2852),
-      uD = aD(1522),
-      yD = aD(5435),
-      SD = aD(4904),
-      CD = aD(70),
-      FD = aD(1399),
-      jD = aD.n(FD),
-      VD = aD(2012);
-    class eD {
-      constructor(DD, ED) {
-        this.delayMs = DD, this.now = ED, this.readyAt = null, this.pressStartedAt = null
-      }
-      open() {
-        this.readyAt = this.now() + this.delayMs
-      }
-      isReady() {
-        return null !== this.readyAt && this.now() >= this.readyAt
-      }
-      pressStarted() {
-        this.pressStartedAt = this.now()
-      }
-      takeClick() {
-        const DD = this.pressStartedAt;
-        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === DD || DD >= this.readyAt)
-      }
-    }
+    var EU = aU(2760),
+      cU = aU(43280),
+      XU = aU(1897),
+      dU = aU(2038),
+      HU = aU(5869),
+      sU = aU(4122),
+      hU = aU(6430);
+    aU(5602);
 
-    function bD(DD) {
-      const [ED, aD] = (0, CD.useState)(!1);
-      return (0, CD.useEffect)((() => {
-        DD.open();
-        const ED = setTimeout((() => {
-          aD(!0)
-        }), DD.delayMs);
-        return () => {
-          clearTimeout(ED)
-        }
-      }), [DD]), {
-        ready: ED,
-        wrapperProps: {
-          "data-pad-arming": ED ? void 0 : "",
-          onPointerDownCapture: () => {
-            DD.pressStarted()
-          },
-          onKeyDownCapture: ED => {
-            if ("Enter" === ED.key || " " === ED.key) return ED.repeat || !DD.isReady() ? (ED.preventDefault(), void ED.stopPropagation()) : void DD.pressStarted()
-          }
-        }
-      }
+    function DU(UU) {
+      return `creatorMembership:${UU}`
     }
-    var WD = aD(1435);
-    const wD = 2100;
+    var vU = aU(2865),
+      AU = aU(1609),
+      nU = aU(5559),
+      MU = aU(5038),
+      KU = aU(76),
+      VU = aU(1423),
+      bU = aU.n(VU),
+      CU = aU(2018),
+      rU = aU(40073),
+      TU = aU(40078),
+      fU = aU(1455);
+    const WU = 2100;
 
-    function MD(DD) {
+    function qU(UU) {
       let {
-        disabled: ED = !1,
-        loading: aD = !1,
-        onBuy: cD,
-        analyticsClick: mD,
-        children: kD
-      } = DD;
-      const [vD] = (0, CD.useState)((() => new eD(wD, (() => performance.now())))), {
-        ready: nD,
-        wrapperProps: sD
-      } = bD(vD);
-      return (0, WD.jsxs)("div", {
-        className: jD()("CreatorPurchaseBuy", {
-          CreatorPurchaseBuyFilling: !nD
+        disabled: pU = !1,
+        loading: aU = !1,
+        onBuy: EU,
+        analyticsClick: cU,
+        children: XU
+      } = UU;
+      const [HU] = (0, KU.useState)((() => new rU.b(WU, (() => performance.now())))), {
+        ready: sU,
+        wrapperProps: hU
+      } = (0, TU.b)(HU);
+      return (0, fU.jsxs)("div", {
+        className: bU()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !sU
         }),
-        ...sD,
-        children: [(0, WD.jsx)(VD.m, {
-          disabled: ED,
-          loading: aD,
+        ...hU,
+        children: [(0, fU.jsx)(CU.j, {
+          disabled: pU,
+          loading: aU,
           padDefaultFocus: !0,
           onClick: () => {
-            vD.takeClick() && null === document.pointerLockElement && (mD && (0, TD.reportAnalyticsClick)(mD), cD())
+            HU.takeClick() && null === document.pointerLockElement && (cU && (0, dU.reportAnalyticsClick)(cU), EU())
           },
-          children: kD
-        }), (0, WD.jsx)("div", {
+          children: XU
+        }), (0, fU.jsx)("div", {
           className: "CreatorPurchaseBuyBar",
           style: {
-            animationDuration: `${wD}ms`
+            animationDuration: `${WU}ms`
           }
         })]
       })
     }
-    var AD = aD(5526),
-      PD = aD(5716),
-      ND = aD(5819),
-      GD = aD(5847),
-      tD = aD(3132),
-      KD = aD(10489),
-      HD = aD(1642),
-      QD = aD(1911),
-      rD = aD(2915),
-      qD = aD(2025);
+    var lU = aU(5654),
+      RU = aU(5832),
+      FU = aU(5941),
+      PU = aU(5962),
+      IU = aU(3166),
+      ZU = aU(10582),
+      xU = aU(1702),
+      zU = aU(1932),
+      BU = aU(2926),
+      uU = aU(2027);
 
-    function BD(DD) {
+    function YU(UU) {
       let {
-        title: ED,
-        aside: aD
-      } = DD;
-      return (0, WD.jsxs)(HD.e, {
+        title: pU,
+        aside: aU
+      } = UU;
+      return (0, fU.jsxs)(xU.c, {
         className: "CreatorPurchaseHeader",
-        children: [(0, WD.jsx)("span", {
+        children: [(0, fU.jsx)("span", {
           className: "CreatorPurchaseTitle",
-          children: ED
-        }), aD]
+          children: pU
+        }), aU]
       })
     }
 
-    function JD(DD) {
+    function NU(UU) {
       let {
-        kind: ED
-      } = DD;
+        kind: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, uD.H)();
-      return (0, WD.jsxs)("div", {
+        t: aU
+      } = (0, AU.J)();
+      return (0, fU.jsxs)("div", {
         className: "CreatorPurchaseTestNotice",
-        children: [(0, WD.jsx)("div", {
-          children: aD("creatorPurchase:testFree")
-        }), "membership" === ED && (0, WD.jsx)("div", {
-          children: aD("creatorPurchase:testMembershipEnds")
+        children: [(0, fU.jsx)("div", {
+          children: aU("creatorPurchase:testFree")
+        }), "membership" === pU && (0, fU.jsx)("div", {
+          children: aU("creatorPurchase:testMembershipEnds")
         })]
       })
     }
 
-    function RD(DD) {
+    function LU(UU) {
       let {
-        icon: ED,
-        className: aD
-      } = DD;
-      return (0, WD.jsxs)("div", {
-        className: aD,
-        children: [(0, KD.j)(ED) && (0, WD.jsx)(QD.e, {
-          name: ED
-        }), !(0, KD.j)(ED) && (0, WD.jsx)(rD.e, {
-          itemName: ED,
+        icon: pU,
+        className: aU
+      } = UU;
+      return (0, fU.jsxs)("div", {
+        className: aU,
+        children: [(0, ZU.j)(pU) && (0, fU.jsx)(zU.d, {
+          name: pU
+        }), !(0, ZU.j)(pU) && (0, fU.jsx)(BU.d, {
+          itemName: pU,
           amount: 0
         })]
       })
     }
 
-    function XD(DD) {
+    function GU(UU) {
       let {
-        prompt: ED,
-        price: aD
-      } = DD;
-      return (0, WD.jsxs)("div", {
-        className: jD()("PremiumCurrencyPurchaseCard", {
-          CreatorPurchaseCardPriced: Boolean(aD)
+        prompt: pU,
+        price: aU
+      } = UU;
+      return (0, fU.jsxs)("div", {
+        className: bU()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(aU)
         }),
-        children: [(0, WD.jsx)(RD, {
-          icon: ED.icon,
+        children: [(0, fU.jsx)(LU, {
+          icon: pU.icon,
           className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
-        }), (0, WD.jsxs)("div", {
+        }), (0, fU.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, WD.jsx)("b", {
-            children: ED.name
-          }), "" !== ED.description && (0, WD.jsx)("span", {
+          children: [(0, fU.jsx)("b", {
+            children: pU.name
+          }), "" !== pU.description && (0, fU.jsx)("span", {
             className: "CreatorPurchaseDescription",
-            children: ED.description
+            children: pU.description
           })]
-        }), aD]
+        }), aU]
       })
     }
 
-    function oD(DD) {
+    function SU(UU) {
       let {
-        hint: ED,
-        label: aD
-      } = DD;
-      return (0, WD.jsxs)(WD.Fragment, {
-        children: [(0, WD.jsx)("div", {
+        hint: pU,
+        label: aU
+      } = UU;
+      return (0, fU.jsxs)(fU.Fragment, {
+        children: [(0, fU.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: ED
-        }), (0, WD.jsx)(VD.m, {
+          children: pU
+        }), (0, fU.jsx)(CU.j, {
           loading: !0,
           className: "CreatorPurchaseWait",
-          children: aD
+          children: aU
         })]
       })
     }
 
-    function LD(DD) {
+    function iU(UU) {
       let {
-        messageKey: ED,
-        onRetry: aD
-      } = DD;
-      return (0, WD.jsx)(GD.f, {
-        messageKey: ED,
-        retry: aD,
+        messageKey: pU,
+        onRetry: aU
+      } = UU;
+      return (0, fU.jsx)(PU.g, {
+        messageKey: pU,
+        retry: aU,
         unwrapped: !0,
         noticeClassName: "CreatorPurchaseNotice",
         buttonClassName: "CreatorPurchaseRetry",
@@ -213,205 +177,206 @@ export const modules = {
       })
     }
 
-    function xD() {
-      return (0, WD.jsx)("div", {
+    function jU() {
+      return (0, fU.jsx)("div", {
         className: "CreatorPurchaseBundlesLoading",
-        children: (0, WD.jsx)(qD.c, {})
+        children: (0, fU.jsx)(uU.c, {})
       })
     }
 
-    function iD(DD) {
+    function eU(UU) {
       let {
         ending: {
-          messageKey: ED,
-          tone: aD
+          messageKey: pU,
+          tone: aU
         },
-        item: cD
-      } = DD;
+        item: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, uD.H)();
-      return (0, WD.jsx)("div", {
-        className: jD()("CreatorPurchaseNotice", {
-          CreatorPurchaseFailed: "failed" === aD
+        t: cU
+      } = (0, AU.J)();
+      return (0, fU.jsx)("div", {
+        className: bU()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === aU
         }),
-        children: mD(ED, {
-          item: cD
+        children: cU(pU, {
+          item: EU
         })
       })
     }
 
-    function zD(DD) {
-      var ED;
+    function QU(UU) {
+      var pU;
       let {
-        shortBy: aD,
-        source: cD,
-        onPaid: mD,
-        onLogIn: kD,
-        onOpenStore: TD
-      } = DD;
+        shortBy: aU,
+        source: EU,
+        onPaid: cU,
+        onLogIn: XU,
+        onOpenStore: dU
+      } = UU;
       const {
-        t: vD
-      } = (0, uD.H)(), {
-        bundles: nD,
-        loadFailed: sD,
-        retry: ID,
-        purchaseUnderWay: yD,
-        notice: FD,
-        buyBundle: VD
-      } = (0, AD.b)(aD, kD, {
+        t: HU
+      } = (0, AU.J)(), {
+        bundles: sU,
+        loadFailed: hU,
+        retry: DU,
+        purchaseUnderWay: vU,
+        notice: nU,
+        buyBundle: VU
+      } = (0, lU.c)(aU, XU, {
         tagsShown: !1
-      }), [eD, bD] = (0, CD.useState)(null);
-      if (sD) return (0, WD.jsx)(LD, {
+      }), [CU, rU] = (0, KU.useState)(null);
+      if (hU) return (0, fU.jsx)(iU, {
         messageKey: "homePage:premiumCurrencyBundlesUnavailable",
-        onRetry: ID
+        onRetry: DU
       });
-      if (!nD) return (0, WD.jsx)(xD, {});
+      if (!sU) return (0, fU.jsx)(jU, {});
       const {
-        suggested: wD,
-        covers: KD
-      } = (0, PD.d)(nD, aD), HD = null !== (ED = wD.find((DD => DD.sku === eD))) && void 0 !== ED ? ED : wD[0], QD = HD.amount - aD, rD = KD ? HD === wD[0] ? "covers" : "upsell" : "short";
-      return (0, WD.jsxs)(WD.Fragment, {
-        children: [(0, WD.jsx)("div", {
+        suggested: TU,
+        covers: WU
+      } = (0, RU.b)(sU, aU), ZU = null !== (pU = TU.find((UU => UU.sku === CU))) && void 0 !== pU ? pU : TU[0], xU = ZU.amount - aU, zU = WU ? ZU === TU[0] ? "covers" : "upsell" : "short";
+      async function BU(UU) {
+        const pU = await VU(UU, EU);
+        WU && "completed" === pU.kind && cU()
+      }
+      return (0, fU.jsxs)(fU.Fragment, {
+        children: [(0, fU.jsx)("div", {
           className: "CreatorPurchaseBundles",
-          children: wD.map((DD => {
-            const ED = DD === HD;
-            return (0, WD.jsxs)("button", {
+          children: TU.map((UU => {
+            const pU = UU === ZU;
+            return (0, fU.jsxs)("button", {
               type: "button",
-              className: jD()("CreatorPurchaseBundle", {
-                Selected: ED
+              className: bU()("CreatorPurchaseBundle", {
+                Selected: pU
               }),
-              "aria-pressed": ED,
-              disabled: yD,
+              "aria-pressed": pU,
+              disabled: vU,
               onClick: () => {
-                bD(DD.sku)
+                rU(UU.sku)
               },
-              children: [(0, WD.jsxs)("span", {
+              children: [(0, fU.jsxs)("span", {
                 className: "CreatorPurchaseBundleGems",
-                children: [(0, WD.jsx)(SD.f, {
-                  amount: DD.amount,
+                children: [(0, fU.jsx)(MU.j, {
+                  amount: UU.amount,
                   className: "CreatorPurchaseBundleAmount"
-                }), KD && DD !== wD[0] && (0, WD.jsx)("span", {
+                }), WU && UU !== TU[0] && (0, fU.jsx)("span", {
                   className: "CreatorPurchaseBundleRecommended",
-                  children: vD("creatorPurchase:recommended")
+                  children: HU("creatorPurchase:recommended")
                 })]
-              }), (0, WD.jsx)("span", {
+              }), (0, fU.jsx)("span", {
                 className: "CreatorPurchaseBundlePrice",
-                children: (0, ND.e)(DD.package)
+                children: (0, FU.f)(UU.package)
               })]
-            }, DD.sku)
+            }, UU.sku)
           }))
-        }), KD && QD > 0 && (0, WD.jsx)("div", {
+        }), WU && xU > 0 && (0, fU.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: vD("creatorPurchase:leftOver", {
-            amount: QD.toLocaleString()
+          children: HU("creatorPurchase:leftOver", {
+            amount: xU.toLocaleString()
           })
-        }), !KD && (0, WD.jsx)(tD.e, {
+        }), !WU && (0, fU.jsx)(IU.d, {
           className: "CreatorPurchaseMoreGems",
-          onClick: TD,
-          children: vD("creatorPurchase:getMoreGems")
-        }), (0, WD.jsx)(GD.e, {
-          notice: FD,
+          onClick: dU,
+          children: HU("creatorPurchase:getMoreGems")
+        }), (0, fU.jsx)(PU.c, {
+          notice: nU,
           className: "CreatorPurchaseNotice"
-        }), (0, WD.jsx)(MD, {
-          loading: yD,
+        }), (0, fU.jsx)(qU, {
+          loading: vU,
           analyticsClick: {
             id: "creator_purchase.bundle_suggestion",
-            value: `${HD.sku}:${rD}`
+            value: `${ZU.sku}:${zU}`
           },
           onBuy: () => {
-            !async function(DD) {
-              const ED = await VD(DD, cD);
-              KD && "completed" === ED.kind && mD()
-            }(HD)
+            BU(ZU)
           },
-          children: vD("general:buy")
+          children: HU("general:buy")
         })]
       })
     }
-    var fD = aD(3166),
-      lD = aD(40167);
+    var tU = aU(3212),
+      JU = aU(40443);
 
-    function hD(DD) {
+    function yU(UU) {
       let {
-        prompt: ED,
-        buy: aD,
-        store: cD,
-        data: mD,
-        spendable: kD,
-        shortOutcome: TD,
-        endings: vD,
-        gaveUp: nD,
-        onShort: sD
-      } = DD;
-      const ID = (0, fD.e)(),
-        [uD, yD] = (0, CD.useState)({
+        prompt: pU,
+        buy: aU,
+        store: EU,
+        data: cU,
+        spendable: XU,
+        shortOutcome: dU,
+        endings: HU,
+        gaveUp: sU,
+        onShort: hU
+      } = UU;
+      const DU = (0, tU.b)(),
+        [vU, AU] = (0, KU.useState)({
           kind: "choose"
         }),
-        SD = (0, CD.useCallback)((() => {
+        nU = (0, KU.useCallback)((() => {
           (async () => {
-            let DD;
-            yD({
+            let UU;
+            AU({
               kind: "buying"
             });
             try {
-              DD = await aD(ED.price)
-            } catch (mD) {
-              console.error("Creator purchase: sending failed", ED.sku, mD), DD = "failed"
+              UU = await aU(pU.price)
+            } catch (cU) {
+              console.error("Creator purchase: sending failed", pU.sku, cU), UU = "failed"
             }
-            if ("purchased" !== DD) {
-              if (ID.current) DD === TD ? (await sD(), ID.current && yD({
+            if ("purchased" !== UU) {
+              if (DU.current) UU === dU ? (await hU(), DU.current && AU({
                 kind: "choose"
-              })) : yD({
+              })) : AU({
                 kind: "ended",
-                ending: vD[DD]
+                ending: HU[UU]
               })
-            } else ED.isTest || cD.refresh()
+            } else pU.isTest || EU.refresh()
           })()
-        }), [aD, vD, ID, sD, ED.isTest, ED.price, ED.sku, TD, cD]);
-      (0, lD.e)({
-        waiting: "awaiting" === uD.kind,
-        store: cD,
-        data: mD,
-        arrived: DD => null !== DD && kD(DD) >= ED.price,
-        onArrived: SD,
+        }), [aU, HU, DU, hU, pU.isTest, pU.price, pU.sku, dU, EU]);
+      (0, JU.c)({
+        waiting: "awaiting" === vU.kind,
+        store: EU,
+        data: cU,
+        arrived: UU => null !== UU && XU(UU) >= pU.price,
+        onArrived: nU,
         onGaveUp: () => {
-          yD({
+          AU({
             kind: "ended",
-            ending: nD
+            ending: sU
           })
         }
       });
-      const FD = (0, CD.useCallback)((() => {
-        yD((DD => "choose" === DD.kind ? {
+      const MU = (0, KU.useCallback)((() => {
+        AU((UU => "choose" === UU.kind ? {
           kind: "awaiting"
-        } : DD))
+        } : UU))
       }), []);
       return {
-        step: uD,
-        purchase: SD,
-        onPaid: FD
+        step: vU,
+        purchase: nU,
+        onPaid: MU
       }
     }
 
-    function YD(DD) {
+    function kU(UU) {
       let {
-        skip: ED = !1,
-        watch: aD
+        skip: pU = !1,
+        watch: aU
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const cD = (0, fD.e)(),
-        [mD, kD] = (0, CD.useState)(!ED),
-        TD = (0, CD.useCallback)((async () => {
-          kD(!0), await DD.refresh(), cD.current && kD(!1)
-        }), [cD, DD]);
-      return (0, CD.useEffect)((() => {
-        ED || TD()
-      }), [TD, ED]), (0, CD.useEffect)((() => ED || null === aD || void 0 === aD ? void 0 : aD()), [ED, aD]), {
-        reading: mD,
-        read: TD
+      const EU = (0, tU.b)(),
+        [cU, XU] = (0, KU.useState)(!pU),
+        dU = (0, KU.useCallback)((async () => {
+          XU(!0), await UU.refresh(), EU.current && XU(!1)
+        }), [EU, UU]);
+      return (0, KU.useEffect)((() => {
+        pU || dU()
+      }), [dU, pU]), (0, KU.useEffect)((() => pU || null === aU || void 0 === aU ? void 0 : aU()), [pU, aU]), {
+        reading: cU,
+        read: dU
       }
     }
-    const UD = {
+    const oU = {
         priceChanged: {
           messageKey: "creatorPurchase:priceChanged",
           tone: "failed"
@@ -425,271 +390,271 @@ export const modules = {
           tone: "failed"
         }
       },
-      pD = {
+      gU = {
         messageKey: "creatorPurchase:gemsOnTheWay",
         tone: "info"
       };
 
-    function gD() {
-      return yD.premiumCurrencyWalletStore.refresh()
+    function mU() {
+      return nU.premiumCurrencyWalletStore.refresh()
     }
 
-    function ZD(DD) {
-      var ED, aD;
+    function wU(UU) {
+      var pU, aU;
       let {
-        prompt: cD,
-        buy: mD,
-        onLogIn: kD,
-        onOpenStore: TD
-      } = DD;
+        prompt: EU,
+        buy: cU,
+        onLogIn: XU,
+        onOpenStore: dU
+      } = UU;
       const {
-        t: vD
-      } = (0, uD.H)(), nD = (0, ID.usePurchasesAllowed)(), sD = (0, yD.usePremiumCurrencyWalletState)(), CD = null !== (ED = null === (aD = sD.data) || void 0 === aD ? void 0 : aD.balance) && void 0 !== ED ? ED : null, FD = YD(yD.premiumCurrencyWalletStore, {
-        skip: cD.isTest
+        t: HU
+      } = (0, AU.J)(), sU = (0, vU.usePurchasesAllowed)(), hU = (0, nU.usePremiumCurrencyWalletState)(), DU = null !== (pU = null === (aU = hU.data) || void 0 === aU ? void 0 : aU.balance) && void 0 !== pU ? pU : null, KU = kU(nU.premiumCurrencyWalletStore, {
+        skip: EU.isTest
       }), {
-        step: jD,
-        purchase: VD,
-        onPaid: eD
-      } = hD({
-        prompt: cD,
-        buy: mD,
-        store: yD.premiumCurrencyWalletStore,
-        data: sD.data,
-        spendable: DD => DD.balance,
+        step: VU,
+        purchase: bU,
+        onPaid: CU
+      } = yU({
+        prompt: EU,
+        buy: cU,
+        store: nU.premiumCurrencyWalletStore,
+        data: hU.data,
+        spendable: UU => UU.balance,
         shortOutcome: "notEnough",
-        endings: UD,
-        gaveUp: pD,
-        onShort: gD
-      }), bD = cD.isTest || null === CD ? 0 : cD.price - CD, wD = null === CD && !cD.isTest, AD = "choose" === jD.kind && wD && sD.failed && !FD.reading, PD = cD.name, ND = "choose" === jD.kind && bD <= 0 && !AD, GD = ("choose" === jD.kind || "awaiting" === jD.kind) && !ND;
-      return (0, WD.jsxs)("div", {
+        endings: oU,
+        gaveUp: gU,
+        onShort: mU
+      }), rU = EU.isTest || null === DU ? 0 : EU.price - DU, TU = null === DU && !EU.isTest, WU = "choose" === VU.kind && TU && hU.failed && !KU.reading, lU = EU.name, RU = "choose" === VU.kind && rU <= 0 && !WU, FU = ("choose" === VU.kind || "awaiting" === VU.kind) && !RU;
+      return (0, fU.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, WD.jsx)(BD, {
-          title: vD("creatorPurchase:title", {
-            item: PD
+        children: [(0, fU.jsx)(YU, {
+          title: HU("creatorPurchase:title", {
+            item: lU
           }),
-          aside: !cD.isTest && !AD && (0, WD.jsx)(SD.f, {
-            amount: CD,
+          aside: !EU.isTest && !WU && (0, fU.jsx)(MU.j, {
+            amount: DU,
             className: "CreatorPurchaseBalance",
-            children: (0, WD.jsx)("span", {
-              children: vD("creatorPurchase:owned")
+            children: (0, fU.jsx)("span", {
+              children: HU("creatorPurchase:owned")
             })
           })
-        }), (0, WD.jsx)(XD, {
-          prompt: cD,
-          price: GD && (0, WD.jsx)(SD.f, {
-            amount: cD.price,
+        }), (0, fU.jsx)(GU, {
+          prompt: EU,
+          price: FU && (0, fU.jsx)(MU.j, {
+            amount: EU.price,
             className: "CreatorPurchasePrice"
           })
-        }), cD.isTest && (0, WD.jsx)(JD, {
+        }), EU.isTest && (0, fU.jsx)(NU, {
           kind: "product"
-        }), AD && (0, WD.jsx)(LD, {
+        }), WU && (0, fU.jsx)(iU, {
           messageKey: "creatorPurchase:balanceFailed",
           onRetry: () => {
-            FD.read()
+            KU.read()
           }
-        }), "choose" === jD.kind && bD > 0 && (0, WD.jsxs)(WD.Fragment, {
-          children: [(0, WD.jsx)("div", {
+        }), "choose" === VU.kind && rU > 0 && (0, fU.jsxs)(fU.Fragment, {
+          children: [(0, fU.jsx)("div", {
             className: "CreatorPurchaseShort SmallTextBold",
-            children: vD("creatorPurchase:shortBy", {
-              amount: bD.toLocaleString()
+            children: HU("creatorPurchase:shortBy", {
+              amount: rU.toLocaleString()
             })
-          }), nD && (0, WD.jsx)(zD, {
-            shortBy: bD,
-            source: (tD = cD.sku, `creatorProduct:${tD}`),
-            onPaid: eD,
-            onLogIn: kD,
-            onOpenStore: TD
+          }), sU && (0, fU.jsx)(QU, {
+            shortBy: rU,
+            source: (PU = EU.sku, `creatorProduct:${PU}`),
+            onPaid: CU,
+            onLogIn: XU,
+            onOpenStore: dU
           })]
-        }), ND && (0, WD.jsx)(MD, {
-          disabled: wD,
-          loading: wD,
+        }), RU && (0, fU.jsx)(qU, {
+          disabled: TU,
+          loading: TU,
           analyticsClick: {
             id: "creator_purchase.confirm",
-            value: cD.sku
+            value: EU.sku
           },
-          onBuy: VD,
-          children: (0, WD.jsxs)("span", {
+          onBuy: bU,
+          children: (0, fU.jsxs)("span", {
             className: "PremiumCurrencyPurchaseBuy",
-            children: [vD("general:buy"), (0, WD.jsx)("span", {
+            children: [HU("general:buy"), (0, fU.jsx)("span", {
               children: "\xb7"
-            }), (0, WD.jsx)(SD.f, {
-              amount: cD.price
+            }), (0, fU.jsx)(MU.j, {
+              amount: EU.price
             })]
           })
-        }, wD ? "awaitingBalance" : "ready"), ("awaiting" === jD.kind || "buying" === jD.kind) && (0, WD.jsx)(oD, {
-          hint: "awaiting" === jD.kind ? vD("creatorPurchase:awaitingGems") : vD("creatorPurchase:buying", {
-            item: PD
+        }, TU ? "awaitingBalance" : "ready"), ("awaiting" === VU.kind || "buying" === VU.kind) && (0, fU.jsx)(SU, {
+          hint: "awaiting" === VU.kind ? HU("creatorPurchase:awaitingGems") : HU("creatorPurchase:buying", {
+            item: lU
           }),
-          label: vD("general:buy")
-        }), "ended" === jD.kind && (0, WD.jsx)(iD, {
-          ending: jD.ending,
-          item: PD
+          label: HU("general:buy")
+        }), "ended" === VU.kind && (0, fU.jsx)(eU, {
+          ending: VU.ending,
+          item: lU
         })]
       });
-      var tD
+      var PU
     }
-    var OD = aD(2881),
-      dD = aD(10754),
-      DE = aD(3388),
-      EE = aD(6377),
-      aE = aD(10800),
-      cE = aD(2883),
-      mE = aD(3342),
-      kE = aD(10816),
-      TE = aD(148),
-      vE = aD(5903),
-      nE = aD(5927),
-      sE = aD(10758),
-      IE = aD(10769),
-      uE = aD(10778),
-      yE = aD(4865),
-      SE = aD(6136),
-      CE = aD(5901);
+    var OU = aU(2891),
+      Up = aU(10871),
+      pp = aU(3436),
+      ap = aU(6503),
+      Ep = aU(10922),
+      cp = aU(2894),
+      Xp = aU(3390),
+      dp = aU(10942),
+      Hp = aU(153),
+      sp = aU(6017),
+      hp = aU(6046),
+      Dp = aU(10880),
+      vp = aU(10887),
+      Ap = aU(10889),
+      np = aU(5005),
+      Mp = aU(6240),
+      Kp = aU(6010),
+      Vp = aU(6028);
 
-    function FE(DD) {
+    function bp(UU) {
       let {
-        item: ED,
-        coresNeeded: aD,
-        sku: cD,
-        upgrading: mD,
-        heldPlan: kD,
-        noPlan: TD,
-        tooFewSold: vD,
-        onPaid: nD,
-        onLogIn: sD
-      } = DD;
+        item: pU,
+        coresNeeded: aU,
+        sku: EU,
+        upgrading: cU,
+        heldPlan: XU,
+        noPlan: dU,
+        tooFewSold: HU,
+        onPaid: sU,
+        onLogIn: hU
+      } = UU;
       const {
-        t: ID
-      } = (0, uD.H)(), {
-        plans: yD,
-        loadFailed: SD,
-        retry: CD,
-        purchaseUnderWay: FD,
-        subscribeHeld: jD,
-        notice: VD,
-        subscribePlan: eD,
-        changePlan: bD
-      } = (0, IE.e)(sD, {
+        t: vU
+      } = (0, AU.J)(), {
+        plans: nU,
+        loadFailed: MU,
+        retry: KU,
+        purchaseUnderWay: VU,
+        subscribeHeld: bU,
+        notice: CU,
+        subscribePlan: rU,
+        changePlan: TU
+      } = (0, vp.b)(hU, {
         inPopup: !0
-      }), wD = (0, uE.i)(sE.k, null !== kD), AD = null !== wD.subscription && wD.subscription.info.currentPeriodEnd <= Date.now();
-      if (SD) return (0, WD.jsx)(LD, {
+      }), WU = (0, Ap.f)(Dp.s, null !== XU), lU = null !== WU.subscription && WU.subscription.info.currentPeriodEnd <= Date.now();
+      if (MU) return (0, fU.jsx)(iU, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: CD
+        onRetry: KU
       });
-      if (null === yD || wD.loading) return (0, WD.jsx)(xD, {});
-      if (null !== kD && AD) return kD;
-      const PD = null === mD ? (0, sE.o)(yD, aD) : (0, sE.o)((0, sE.f)(yD, mD.from.levels), mD.cores);
-      if (null === PD) return 0 === yD.length ? TD : vD;
-      const ND = (0, vE.d)(ID, PD.pkg, "long"),
-        tD = 1 === aD;
-      let KD = "creatorPurchase:planNeedsBigger";
-      return PD.cores === aD && (KD = tD ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, WD.jsxs)(WD.Fragment, {
-        children: [null === mD && (0, WD.jsx)("div", {
+      if (null === nU || WU.loading) return (0, fU.jsx)(jU, {});
+      if (null !== XU && lU) return XU;
+      const RU = null === cU ? (0, Dp.w)(nU, aU) : (0, Dp.w)((0, Dp.i)(nU, cU.from.levels), cU.cores);
+      if (null === RU) return 0 === nU.length ? dU : HU;
+      async function FU() {
+        const UU = DU(EU),
+          pU = await (null === cU ? rU(RU, UU) : TU(cU.from, RU, UU));
+        "completed" === (null === pU || void 0 === pU ? void 0 : pU.kind) && sU()
+      }
+      const IU = (0, sp.c)(vU, RU.pkg, "long"),
+        ZU = 1 === aU;
+      let xU = "creatorPurchase:planNeedsBigger";
+      return RU.cores === aU && (xU = ZU ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, fU.jsxs)(fU.Fragment, {
+        children: [null === cU && (0, fU.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: ID(KD, {
-            item: ED,
-            count: aD,
-            cores: PD.cores,
-            price: ND,
-            lock: (0, TE.Y)(OD.g)
+          children: vU(xU, {
+            item: pU,
+            count: aU,
+            cores: RU.cores,
+            price: IU,
+            lock: (0, Hp.Z)(OU.f)
           })
-        }), (0, WD.jsx)(GD.e, {
-          notice: VD,
+        }), (0, fU.jsx)(PU.c, {
+          notice: CU,
           className: "CreatorPurchaseNotice"
-        }), (null === VD || void 0 === VD ? void 0 : VD.offersRestore) && (0, WD.jsx)(SE.e, {}), (0, WD.jsx)(MD, {
-          disabled: jD,
-          loading: FD,
+        }), (null === CU || void 0 === CU ? void 0 : CU.offersRestore) && (0, fU.jsx)(Mp.d, {}), (0, fU.jsx)(qU, {
+          disabled: bU,
+          loading: VU,
           analyticsClick: {
             id: "creator_purchase.upgrade_cores",
-            value: `${cD}:${PD.cores}`
+            value: `${EU}:${RU.cores}`
           },
           onBuy: () => {
-            !async function() {
-              const DD = function(DD) {
-                  return `creatorMembership:${DD}`
-                }(cD),
-                ED = await (null === mD ? eD(PD, DD) : bD(mD.from, PD, DD));
-              "completed" === (null === ED || void 0 === ED ? void 0 : ED.kind) && nD()
-            }()
+            FU()
           },
-          children: ID(null === mD ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
-        }), (0, CE.g)() && (0, WD.jsx)(CE.d, {
-          pkg: PD.pkg
+          children: vU(null === cU ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
+        }), null === cU && (0, fU.jsx)(Vp.c, {}), (0, Kp.e)() && (0, fU.jsx)(Kp.c, {
+          pkg: RU.pkg
         })]
       })
     }
 
-    function jE(DD) {
-      var ED, aD;
+    function Cp(UU) {
+      var pU, aU;
       let {
-        cores: cD,
-        appStorePlanChange: mD,
-        tooFewSold: kD,
-        ...TD
-      } = DD;
-      const vD = (0, uE.i)(sE.k, !0),
-        nD = (0, IE.k)(vD),
-        sD = null !== (ED = null === (aD = vD.subscription) || void 0 === aD ? void 0 : aD.storePage) && void 0 !== ED ? ED : null;
-      if (vD.loading) return (0, WD.jsx)(xD, {});
-      if (vD.loadFailed && !vD.loaded) return (0, WD.jsx)(LD, {
+        cores: EU,
+        appStorePlanChange: cU,
+        tooFewSold: XU,
+        ...dU
+      } = UU;
+      const HU = (0, Ap.f)(Dp.s, !0),
+        sU = (0, vp.i)(HU),
+        hU = null !== (pU = null === (aU = HU.subscription) || void 0 === aU ? void 0 : aU.storePage) && void 0 !== pU ? pU : null;
+      if (HU.loading) return (0, fU.jsx)(jU, {});
+      if (HU.loadFailed && !HU.loaded) return (0, fU.jsx)(iU, {
         messageKey: "creatorPurchase:planLoadFailed",
-        onRetry: vD.reload
+        onRetry: HU.reload
       });
-      if (null === nD) {
-        const DD = mD && (0, CE.g)() && "appStore" === (null === sD || void 0 === sD ? void 0 : sD.store) ? sD.url : null;
-        return null === DD ? TD.noPlan : (0, WD.jsx)(VE, {
-          url: DD,
-          cores: cD,
-          sku: TD.sku,
-          tooFewSold: kD
+      if (null === sU) {
+        const UU = cU && (0, Kp.e)() && "appStore" === (null === hU || void 0 === hU ? void 0 : hU.store) ? hU.url : null;
+        return null === UU ? dU.noPlan : (0, fU.jsx)(rp, {
+          url: UU,
+          cores: EU,
+          sku: dU.sku,
+          tooFewSold: XU
         })
       }
-      return (0, WD.jsx)(FE, {
-        ...TD,
+      return (0, fU.jsx)(bp, {
+        ...dU,
         upgrading: {
-          from: nD,
-          cores: cD
+          from: sU,
+          cores: EU
         },
         heldPlan: null,
-        tooFewSold: TD.noPlan
+        tooFewSold: dU.noPlan
       })
     }
 
-    function VE(DD) {
+    function rp(UU) {
       let {
-        url: ED,
-        cores: aD,
-        sku: cD,
-        tooFewSold: mD
-      } = DD;
+        url: pU,
+        cores: aU,
+        sku: EU,
+        tooFewSold: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, uD.H)(), {
-        plans: TD,
-        loadFailed: nD,
-        retry: sD
-      } = (0, IE.e)(vD.d, {
+        t: XU
+      } = (0, AU.J)(), {
+        plans: dU,
+        loadFailed: sU,
+        retry: hU
+      } = (0, vp.b)(HU.c, {
         inPopup: !0
       });
-      return nD ? (0, WD.jsx)(LD, {
+      return sU ? (0, fU.jsx)(iU, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: sD
-      }) : null === TD ? (0, WD.jsx)(xD, {}) : null === (0, sE.o)(TD, aD) ? mD : (0, WD.jsx)(VD.Y, {
+        onRetry: hU
+      }) : null === dU ? (0, fU.jsx)(jU, {}) : null === (0, Dp.w)(dU, aU) ? cU : (0, fU.jsx)(CU.V, {
         className: "CreatorPurchaseMemberCores",
         analyticsClick: {
           id: "creator_purchase.store_plan_page",
-          value: cD
+          value: EU
         },
         onClick: () => {
-          (0, yE.k)(ED).catch((() => {}))
+          (0, np.f)(pU).catch((() => {}))
         },
-        children: kD("memberCores:changePlanInStore", {
-          store: nE.s.appStore
+        children: XU("memberCores:changePlanInStore", {
+          store: hp.p.appStore
         })
       })
     }
-    var eE = aD(10791);
-    const bE = {
+    var Tp = aU(10908);
+    const fp = {
       more: {
         one: "creatorPurchase:shortByCores_one",
         other: "creatorPurchase:shortByCores_other"
@@ -708,109 +673,109 @@ export const modules = {
       }
     };
 
-    function WE(DD) {
+    function Wp(UU) {
       let {
-        shortfall: ED,
-        plural: aD
-      } = DD;
+        shortfall: pU,
+        plural: aU
+      } = UU;
       const {
-        t: cD,
-        selectedLanguage: mD
-      } = (0, uD.H)(), kD = bE.freeFrom[aD];
-      return (0, WD.jsx)("div", {
+        t: EU,
+        selectedLanguage: cU
+      } = (0, AU.J)(), XU = fp.freeFrom[aU];
+      return (0, fU.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: cD(kD, {
-          memberships: (0, kE.e)(mD.code, kD, ED.toEnd),
-          date: (0, aE.e)(mD.code, kD, ED.until)
+        children: EU(XU, {
+          memberships: (0, dp.d)(cU.code, XU, pU.toEnd),
+          date: (0, Ep.c)(cU.code, XU, pU.until)
         })
       })
     }
 
-    function wE(DD) {
+    function qp(UU) {
       let {
-        shortfall: ED,
-        price: aD,
-        item: cD,
-        sku: mD,
-        onOpenMemberCores: kD,
-        onPaid: TD,
-        onLogIn: vD
-      } = DD;
+        shortfall: pU,
+        price: aU,
+        item: EU,
+        sku: cU,
+        onOpenMemberCores: XU,
+        onPaid: dU,
+        onLogIn: HU
+      } = UU;
       const {
-        t: nD
-      } = (0, uD.H)(), sD = (0, ID.useMemberCorePlansSold)(), yD = 1 === ED.shortBy ? "one" : "other", SD = bE["ownTooFew" === ED.kind ? "more" : "free"][yD], CD = (0, WD.jsx)("div", {
+        t: sU
+      } = (0, AU.J)(), hU = (0, vU.useMemberCorePlansSold)(), DU = 1 === pU.shortBy ? "one" : "other", nU = fp["ownTooFew" === pU.kind ? "more" : "free"][DU], MU = (0, fU.jsx)("div", {
         className: "CreatorPurchaseShort SmallTextBold",
-        children: nD(SD, {
-          count: ED.shortBy
+        children: sU(nU, {
+          count: pU.shortBy
         })
-      }), FD = (0, WD.jsx)("div", {
+      }), KU = (0, fU.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: nD("creatorPurchase:coresNotSoldHere")
-      }), jD = sD && (0, eE.h)(ED), eD = DD => (0, WD.jsx)("div", {
+        children: sU("creatorPurchase:coresNotSoldHere")
+      }), VU = hU && (0, Tp.e)(pU), bU = UU => (0, fU.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: nD("creatorPurchase:noPlanGivesCores", {
-          cores: String(DD)
+        children: sU("creatorPurchase:noPlanGivesCores", {
+          cores: String(UU)
         })
-      }), bD = (0, WD.jsx)("div", {
+      }), rU = (0, fU.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: nD("creatorPurchase:coresRanOutHint")
-      }), wD = sD && ED.upgradeTo <= cE.C[cE.C.length - 1], MD = (0, WD.jsx)(VD.Y, {
+        children: sU("creatorPurchase:coresRanOutHint")
+      }), TU = hU && pU.upgradeTo <= cp.G[cp.G.length - 1], WU = (0, fU.jsx)(CU.V, {
         className: "CreatorPurchaseMemberCores",
-        href: mE.e,
+        href: Xp.g,
         showPress: !0,
         analyticsClick: {
           id: "creator_purchase.open_membercores",
-          value: mD
+          value: cU
         },
-        onClick: kD,
-        children: nD("memberCores:title")
-      }), AD = sD && "ownTooFew" === ED.kind && !jD, PD = (0, WD.jsxs)(WD.Fragment, {
-        children: [(0, WD.jsx)("div", {
+        onClick: XU,
+        children: sU("memberCores:title")
+      }), qU = hU && "ownTooFew" === pU.kind && !VU, lU = (0, fU.jsxs)(fU.Fragment, {
+        children: [(0, fU.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: nD("creatorPurchase:planCantGrow")
-        }), MD]
-      }), ND = (0, WD.jsxs)(WD.Fragment, {
-        children: ["locked" === ED.kind && (0, WD.jsx)(WE, {
-          shortfall: ED,
-          plural: yD
-        }), "freeable" === ED.kind && (0, WD.jsx)("div", {
+          children: sU("creatorPurchase:planCantGrow")
+        }), WU]
+      }), RU = (0, fU.jsxs)(fU.Fragment, {
+        children: ["locked" === pU.kind && (0, fU.jsx)(Wp, {
+          shortfall: pU,
+          plural: DU
+        }), "freeable" === pU.kind && (0, fU.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: nD(bE.freeHint[yD])
+          children: sU(fp.freeHint[DU])
         })]
       });
-      return (0, eE.o)(ED, sD) ? (0, WD.jsx)(FE, {
-        item: cD,
-        coresNeeded: aD,
-        sku: mD,
+      return (0, Tp.j)(pU, hU) ? (0, fU.jsx)(bp, {
+        item: EU,
+        coresNeeded: aU,
+        sku: cU,
         upgrading: null,
-        heldPlan: (0, WD.jsxs)(WD.Fragment, {
-          children: [CD, bD, MD]
+        heldPlan: (0, fU.jsxs)(fU.Fragment, {
+          children: [MU, rU, WU]
         }),
-        noPlan: (0, WD.jsxs)(WD.Fragment, {
-          children: [CD, FD]
+        noPlan: (0, fU.jsxs)(fU.Fragment, {
+          children: [MU, KU]
         }),
-        tooFewSold: (0, WD.jsxs)(WD.Fragment, {
-          children: [CD, eD(aD)]
+        tooFewSold: (0, fU.jsxs)(fU.Fragment, {
+          children: [MU, bU(aU)]
         }),
-        onPaid: TD,
-        onLogIn: vD
-      }) : (0, WD.jsxs)(WD.Fragment, {
-        children: [CD, "ownTooFew" === ED.kind && !sD && FD, !wD && ND, jD && bD, ("freeable" === ED.kind || "locked" === ED.kind || jD || AD && !wD) && MD, wD && (0, WD.jsx)(jE, {
-          cores: ED.upgradeTo,
-          item: cD,
-          coresNeeded: aD,
-          sku: mD,
-          noPlan: AD ? PD : ND,
-          appStorePlanChange: !jD,
-          tooFewSold: (0, WD.jsxs)(WD.Fragment, {
-            children: [eD(ED.upgradeTo), AD && MD, !AD && ND]
+        onPaid: dU,
+        onLogIn: HU
+      }) : (0, fU.jsxs)(fU.Fragment, {
+        children: [MU, "ownTooFew" === pU.kind && !hU && KU, !TU && RU, VU && rU, ("freeable" === pU.kind || "locked" === pU.kind || VU || qU && !TU) && WU, TU && (0, fU.jsx)(Cp, {
+          cores: pU.upgradeTo,
+          item: EU,
+          coresNeeded: aU,
+          sku: cU,
+          noPlan: qU ? lU : RU,
+          appStorePlanChange: !VU,
+          tooFewSold: (0, fU.jsxs)(fU.Fragment, {
+            children: [bU(pU.upgradeTo), qU && WU, !qU && RU]
           }),
-          onPaid: TD,
-          onLogIn: vD
+          onPaid: dU,
+          onLogIn: HU
         })]
       })
     }
-    const ME = {
+    const lp = {
         alreadyMember: {
           messageKey: "creatorPurchase:alreadyMember",
           tone: "info"
@@ -828,185 +793,185 @@ export const modules = {
           tone: "failed"
         }
       },
-      AE = {
+      Rp = {
         messageKey: "creatorPurchase:coresOnTheWay",
         tone: "info"
       },
-      PE = {
+      Fp = {
         messageKey: "creatorPurchase:membershipNotLaunched",
         tone: "info"
       };
 
-    function NE() {
-      return dD.d.refetchWhileShown()
+    function Pp() {
+      return Up.e.refetchWhileShown()
     }
 
-    function GE(DD) {
+    function Ip(UU) {
       let {
-        price: ED,
-        item: aD
-      } = DD;
+        price: pU,
+        item: aU
+      } = UU;
       const {
-        t: cD,
-        selectedLanguage: mD
-      } = (0, uD.H)(), kD = (0, EE.b)(6e4), TD = 1 === ED ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
-      return (0, WD.jsx)("div", {
+        t: EU,
+        selectedLanguage: cU
+      } = (0, AU.J)(), XU = (0, ap.e)(6e4), dU = 1 === pU ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, fU.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: cD(TD, {
-          count: ED,
-          item: aD,
-          date: (0, aE.e)(mD.code, TD, kD + OD.g)
+        children: EU(dU, {
+          count: pU,
+          item: aU,
+          date: (0, Ep.c)(cU.code, dU, XU + OU.f)
         })
       })
     }
 
-    function tE(DD) {
+    function Zp(UU) {
       const {
-        t: ED
-      } = (0, uD.H)(), {
-        prompt: aD
-      } = DD;
-      return aD.isHeld ? (0, WD.jsx)(KE, {
-        prompt: aD,
-        title: ED("creatorPurchase:titleMember", {
-          item: aD.name
+        t: pU
+      } = (0, AU.J)(), {
+        prompt: aU
+      } = UU;
+      return aU.isHeld ? (0, fU.jsx)(xp, {
+        prompt: aU,
+        title: pU("creatorPurchase:titleMember", {
+          item: aU.name
         }),
-        children: (0, WD.jsx)(VD.m, {
+        children: (0, fU.jsx)(CU.j, {
           className: "CreatorPurchaseOk",
           padDefaultFocus: !0,
-          onClick: DD.onClose,
-          children: ED("creatorPurchase:ok")
+          onClick: UU.onClose,
+          children: pU("creatorPurchase:ok")
         })
-      }) : aD.isTest || OD.j ? (0, WD.jsx)(HE, {
-        ...DD
-      }) : (0, WD.jsx)(KE, {
-        prompt: aD,
-        title: ED("creatorPurchase:titleJoin", {
-          item: aD.name
+      }) : aU.isTest || OU.h ? (0, fU.jsx)(zp, {
+        ...UU
+      }) : (0, fU.jsx)(xp, {
+        prompt: aU,
+        title: pU("creatorPurchase:titleJoin", {
+          item: aU.name
         }),
-        children: (0, WD.jsx)(iD, {
-          ending: PE,
-          item: aD.name
+        children: (0, fU.jsx)(eU, {
+          ending: Fp,
+          item: aU.name
         })
       })
     }
 
-    function KE(DD) {
+    function xp(UU) {
       let {
-        prompt: ED,
-        title: aD,
-        children: cD
-      } = DD;
-      return (0, WD.jsxs)("div", {
+        prompt: pU,
+        title: aU,
+        children: EU
+      } = UU;
+      return (0, fU.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, WD.jsx)(BD, {
-          title: aD,
+        children: [(0, fU.jsx)(YU, {
+          title: aU,
           aside: null
-        }), (0, WD.jsx)(XD, {
-          prompt: ED,
+        }), (0, fU.jsx)(GU, {
+          prompt: pU,
           price: !1
-        }), cD]
+        }), EU]
       })
     }
 
-    function HE(DD) {
-      var ED, aD;
+    function zp(UU) {
+      var pU, aU;
       let {
-        prompt: cD,
-        buy: mD,
-        onOpenMemberCores: kD,
-        onLogIn: TD
-      } = DD;
+        prompt: EU,
+        buy: cU,
+        onOpenMemberCores: XU,
+        onLogIn: dU
+      } = UU;
       const {
-        t: vD
-      } = (0, uD.H)(), nD = (0, DE.i)(dD.d, !1), {
-        reading: sD,
-        read: ID
-      } = YD(dD.d, {
-        skip: cD.isTest,
-        watch: NE
-      }), yD = (0, CD.useCallback)((() => {
-        ID()
-      }), [ID]), {
-        step: FD,
-        purchase: jD,
-        onPaid: VD
-      } = hD({
-        prompt: cD,
-        buy: mD,
-        store: dD.d,
-        data: nD.data,
-        spendable: DD => DD.freeCores,
+        t: HU
+      } = (0, AU.J)(), sU = (0, pp.f)(Up.e, !1), {
+        reading: hU,
+        read: DU
+      } = kU(Up.e, {
+        skip: EU.isTest,
+        watch: Pp
+      }), vU = (0, KU.useCallback)((() => {
+        DU()
+      }), [DU]), {
+        step: nU,
+        purchase: VU,
+        onPaid: bU
+      } = yU({
+        prompt: EU,
+        buy: cU,
+        store: Up.e,
+        data: sU.data,
+        spendable: UU => UU.freeCores,
         shortOutcome: "notEnoughCores",
-        endings: ME,
-        gaveUp: AE,
-        onShort: yD
-      }), eD = sD || nD.failed ? null : nD.data, bD = null === eD && !cD.isTest, wD = cD.isTest || null === eD ? null : (0, eE.d)(eD, cD.price, Date.now()), AD = "choose" === FD.kind && bD && nD.failed && !sD, PD = cD.name, ND = cD.isTest || nD.failed && !sD || "ended" === FD.kind ? 0 : null !== (ED = null === (aD = nD.data) || void 0 === aD ? void 0 : aD.freeCores) && void 0 !== ED ? ED : 0, GD = "choose" === FD.kind && null === wD && !AD, tD = ("choose" === FD.kind || "awaiting" === FD.kind) && !GD;
-      return (0, WD.jsxs)("div", {
+        endings: lp,
+        gaveUp: Rp,
+        onShort: vU
+      }), CU = hU || sU.failed ? null : sU.data, rU = null === CU && !EU.isTest, TU = EU.isTest || null === CU ? null : (0, Tp.c)(CU, EU.price, Date.now()), WU = "choose" === nU.kind && rU && sU.failed && !hU, lU = EU.name, RU = EU.isTest || sU.failed && !hU || "ended" === nU.kind ? 0 : null !== (pU = null === (aU = sU.data) || void 0 === aU ? void 0 : aU.freeCores) && void 0 !== pU ? pU : 0, FU = "choose" === nU.kind && null === TU && !WU, PU = ("choose" === nU.kind || "awaiting" === nU.kind) && !FU;
+      return (0, fU.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, WD.jsx)(BD, {
-          title: vD("creatorPurchase:titleJoin", {
-            item: PD
+        children: [(0, fU.jsx)(YU, {
+          title: HU("creatorPurchase:titleJoin", {
+            item: lU
           }),
-          aside: ND > 0 && (0, WD.jsx)(SD.b, {
-            amount: ND,
+          aside: RU > 0 && (0, fU.jsx)(MU.c, {
+            amount: RU,
             className: "CreatorPurchaseBalance"
           })
-        }), (0, WD.jsx)(XD, {
-          prompt: cD,
-          price: tD && (0, WD.jsx)(SD.b, {
-            amount: cD.price,
+        }), (0, fU.jsx)(GU, {
+          prompt: EU,
+          price: PU && (0, fU.jsx)(MU.c, {
+            amount: EU.price,
             className: "CreatorPurchasePrice"
           })
-        }), cD.isTest && (0, WD.jsx)(JD, {
+        }), EU.isTest && (0, fU.jsx)(NU, {
           kind: "membership"
-        }), AD && (0, WD.jsx)(LD, {
+        }), WU && (0, fU.jsx)(iU, {
           messageKey: "creatorPurchase:coresFailed",
           onRetry: () => {
-            ID()
+            DU()
           }
-        }), "choose" === FD.kind && null !== wD && (0, WD.jsx)(wE, {
-          shortfall: wD,
-          price: cD.price,
-          item: PD,
-          sku: cD.sku,
-          onOpenMemberCores: kD,
-          onPaid: VD,
-          onLogIn: TD
-        }), GD && (0, WD.jsxs)(WD.Fragment, {
-          children: [!cD.isTest && (0, WD.jsx)(GE, {
-            price: cD.price,
-            item: PD
-          }), (0, WD.jsx)(MD, {
-            disabled: bD,
-            loading: bD,
+        }), "choose" === nU.kind && null !== TU && (0, fU.jsx)(qp, {
+          shortfall: TU,
+          price: EU.price,
+          item: lU,
+          sku: EU.sku,
+          onOpenMemberCores: XU,
+          onPaid: bU,
+          onLogIn: dU
+        }), FU && (0, fU.jsxs)(fU.Fragment, {
+          children: [!EU.isTest && (0, fU.jsx)(Ip, {
+            price: EU.price,
+            item: lU
+          }), (0, fU.jsx)(qU, {
+            disabled: rU,
+            loading: rU,
             analyticsClick: {
               id: "creator_purchase.confirm",
-              value: cD.sku
+              value: EU.sku
             },
-            onBuy: jD,
-            children: (0, WD.jsxs)("span", {
+            onBuy: VU,
+            children: (0, fU.jsxs)("span", {
               className: "PremiumCurrencyPurchaseBuy",
-              children: [vD("creatorPurchase:join"), (0, WD.jsx)("span", {
+              children: [HU("creatorPurchase:join"), (0, fU.jsx)("span", {
                 children: "\xb7"
-              }), (0, WD.jsx)(SD.b, {
-                amount: cD.price
+              }), (0, fU.jsx)(MU.c, {
+                amount: EU.price
               })]
             })
-          }, bD ? "awaitingCores" : "ready")]
-        }), ("awaiting" === FD.kind || "buying" === FD.kind) && (0, WD.jsx)(oD, {
-          hint: "awaiting" === FD.kind ? vD("creatorPurchase:awaitingCores") : vD("creatorPurchase:joining", {
-            item: PD
+          }, rU ? "awaitingCores" : "ready")]
+        }), ("awaiting" === nU.kind || "buying" === nU.kind) && (0, fU.jsx)(SU, {
+          hint: "awaiting" === nU.kind ? HU("creatorPurchase:awaitingCores") : HU("creatorPurchase:joining", {
+            item: lU
           }),
-          label: vD("creatorPurchase:join")
-        }), "ended" === FD.kind && (0, WD.jsx)(iD, {
-          ending: FD.ending,
-          item: PD
+          label: HU("creatorPurchase:join")
+        }), "ended" === nU.kind && (0, fU.jsx)(eU, {
+          ending: nU.ending,
+          item: lU
         })]
       })
     }
-    const QE = 600,
-      rE = [{
+    const Bp = 600,
+      Yp = [{
         angle: 0,
         reach: 1.1,
         delayMs: 0,
@@ -1120,79 +1085,79 @@ export const modules = {
         spin: -600
       }];
 
-    function qE(DD) {
+    function Np(UU) {
       let {
-        prompt: ED,
-        gate: aD,
-        close: cD
-      } = DD;
+        prompt: pU,
+        gate: aU,
+        close: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, uD.H)(), {
-        wrapperProps: kD
-      } = bD(aD);
-      return (0, WD.jsxs)("div", {
+        t: cU
+      } = (0, AU.J)(), {
+        wrapperProps: XU
+      } = (0, TU.b)(aU);
+      return (0, fU.jsxs)("div", {
         className: "CreatorPurchaseSuccess",
         style: {
-          "--okDelay": `${QE}ms`
+          "--okDelay": `${Bp}ms`
         },
-        children: [(0, WD.jsx)(BD, {
-          title: mD("creatorPurchase:got", {
-            item: ED.name
+        children: [(0, fU.jsx)(YU, {
+          title: cU("creatorPurchase:got", {
+            item: pU.name
           }),
-          aside: ED.isTest && (0, WD.jsx)("span", {
+          aside: pU.isTest && (0, fU.jsx)("span", {
             className: "CreatorPurchaseTestBadge",
-            children: mD("creatorPurchase:testBadge")
+            children: cU("creatorPurchase:testBadge")
           })
-        }), (0, WD.jsxs)("div", {
+        }), (0, fU.jsxs)("div", {
           className: "CreatorPurchaseSuccessBody",
-          children: [(0, WD.jsxs)("div", {
+          children: [(0, fU.jsxs)("div", {
             className: "CreatorPurchaseSuccessStage",
-            children: [(0, WD.jsx)("div", {
+            children: [(0, fU.jsx)("div", {
               className: "CreatorPurchaseSuccessRays"
-            }), (0, WD.jsx)("div", {
+            }), (0, fU.jsx)("div", {
               className: "CreatorPurchaseSuccessConfetti",
               "aria-hidden": !0,
-              children: rE.map(((DD, ED) => {
+              children: Yp.map(((UU, pU) => {
                 let {
-                  angle: aD,
-                  reach: cD,
-                  delayMs: mD,
-                  colour: kD,
-                  size: TD,
-                  spin: vD
-                } = DD;
-                const nD = aD * Math.PI / 180;
-                return (0, WD.jsx)("i", {
-                  className: `CreatorPurchaseSuccessPiece Colour${kD}`,
+                  angle: aU,
+                  reach: EU,
+                  delayMs: cU,
+                  colour: XU,
+                  size: dU,
+                  spin: HU
+                } = UU;
+                const sU = aU * Math.PI / 180;
+                return (0, fU.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${XU}`,
                   style: {
-                    "--x": Math.cos(nD) * cD,
-                    "--y": Math.sin(nD) * cD,
-                    "--angle": `${aD}deg`,
-                    "--delay": `${mD}ms`,
-                    "--size": TD,
-                    "--spin": `${vD}deg`
+                    "--x": Math.cos(sU) * EU,
+                    "--y": Math.sin(sU) * EU,
+                    "--angle": `${aU}deg`,
+                    "--delay": `${cU}ms`,
+                    "--size": dU,
+                    "--spin": `${HU}deg`
                   }
-                }, ED)
+                }, pU)
               }))
-            }), (0, WD.jsx)(RD, {
-              icon: ED.icon,
+            }), (0, fU.jsx)(LU, {
+              icon: pU.icon,
               className: "CreatorPurchaseSuccessIcon"
             })]
-          }), (0, WD.jsxs)("div", {
+          }), (0, fU.jsxs)("div", {
             className: "CreatorPurchaseSuccessText",
-            children: ["" !== ED.description && (0, WD.jsx)("div", {
+            children: ["" !== pU.description && (0, fU.jsx)("div", {
               className: "CreatorPurchaseSuccessDescription",
-              children: ED.description
-            }), (0, WD.jsx)("div", {
+              children: pU.description
+            }), (0, fU.jsx)("div", {
               className: "CreatorPurchaseSuccessOk",
-              ...kD,
-              children: (0, WD.jsx)(VD.m, {
+              ...XU,
+              children: (0, fU.jsx)(CU.j, {
                 padDefaultFocus: !0,
                 onClick: () => {
-                  aD.takeClick() && cD()
+                  aU.takeClick() && EU()
                 },
-                children: mD("creatorPurchase:ok")
+                children: cU("creatorPurchase:ok")
               })
             })]
           })]
@@ -1200,69 +1165,71 @@ export const modules = {
       })
     }
 
-    function BE(DD) {
+    function Lp(UU) {
+      const pU = new rU.b(Bp, (() => performance.now())),
+        aU = XU.NotificationProvider.showCustomPopup({
+          body: aU => (0, fU.jsx)(Np, {
+            prompt: UU,
+            gate: pU,
+            close: aU
+          }),
+          middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
+          middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
+          disableExitButton: !0,
+          dismiss: () => {
+            pU.isReady() && aU.tearDownNotification()
+          },
+          unlockPointerKey: "CreatorPurchaseSuccess"
+        });
+      return aU.tearDownNotification
+    }
+
+    function Gp(UU) {
       const {
-        prompt: ED
-      } = DD;
-      let aD = !1,
-        cD = !1,
-        mD = () => {},
-        ID = null;
-      const uD = () => {
-          ID ??= function(DD) {
-            const ED = new eD(QE, (() => performance.now())),
-              aD = kD.NotificationProvider.showCustomPopup({
-                body: aD => (0, WD.jsx)(qE, {
-                  prompt: DD,
-                  gate: ED,
-                  close: aD
-                }),
-                middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
-                middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
-                disableExitButton: !0,
-                dismiss: () => {
-                  ED.isReady() && aD.tearDownNotification()
-                },
-                unlockPointerKey: "CreatorPurchaseSuccess"
-              });
-            return aD.tearDownNotification
-          }(ED)
+        prompt: pU
+      } = UU;
+      let aU = !1,
+        EU = !1,
+        cU = () => {},
+        DU = null;
+      const vU = () => {
+          DU ??= Lp(pU)
         },
-        yD = () => {
-          cD || mD()
+        AU = () => {
+          EU || cU()
         };
 
-      function SD(DD) {
-        return async ED => {
-          cD = !0;
+      function nU(UU) {
+        return async pU => {
+          EU = !0;
           try {
-            const cD = await DD(ED);
-            return "purchased" === cD && (aD = !0, uD(), mD()), cD
+            const EU = await UU(pU);
+            return "purchased" === EU && (aU = !0, vU(), cU()), EU
           } finally {
-            cD = !1
+            EU = !1
           }
         }
       }
-      const CD = kD.NotificationProvider.showCustomPopup({
-        body: ED => {
-          mD = ED;
-          const aD = () => {
-            ED(), (0, vD.d)()
+      const MU = XU.NotificationProvider.showCustomPopup({
+        body: pU => {
+          cU = pU;
+          const aU = () => {
+            pU(), (0, HU.c)()
           };
-          return "membership" === DD.kind ? (0, WD.jsx)(tE, {
-            prompt: DD.prompt,
-            buy: SD(DD.buy),
+          return "membership" === UU.kind ? (0, fU.jsx)(Zp, {
+            prompt: UU.prompt,
+            buy: nU(UU.buy),
             onOpenMemberCores: () => {
-              ED(), (0, sD.d)(DD.prompt)
+              pU(), (0, hU.c)(UU.prompt)
             },
-            onLogIn: aD,
-            onClose: ED
-          }) : (0, WD.jsx)(ZD, {
-            prompt: DD.prompt,
-            buy: SD(DD.buy),
-            onLogIn: aD,
+            onLogIn: aU,
+            onClose: pU
+          }) : (0, fU.jsx)(wU, {
+            prompt: UU.prompt,
+            buy: nU(UU.buy),
+            onLogIn: aU,
             onOpenStore: () => {
-              ED(), (0, nD.s)({
+              pU(), (0, sU.v)({
                 mode: "self",
                 source: "creatorPurchase"
               })
@@ -1270,631 +1237,696 @@ export const modules = {
           })
         },
         middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
-        dismiss: yD,
-        onExitButton: yD,
+        dismiss: AU,
+        onExitButton: AU,
         unlockPointerKey: "CreatorPurchase"
       });
       return {
-        result: CD.getResult().then((() => (aD || ED.isHeld || (0, TD.reportAnalyticsClick)({
+        result: MU.getResult().then((() => (aU || pU.isHeld || (0, dU.reportAnalyticsClick)({
           id: "creator_purchase.decline",
-          value: ED.sku
-        }), aD ? "purchased" : "declined"))),
-        showSuccess: uD,
+          value: pU.sku
+        }), aU ? "purchased" : "declined"))),
+        showSuccess: vU,
         close: () => {
-          var DD;
-          CD.tearDownNotification(), null === (DD = ID) || void 0 === DD || DD()
+          var UU;
+          MU.tearDownNotification(), null === (UU = DU) || void 0 === UU || UU()
         }
       }
     }
-    const JE = 24e4;
-    let RE = null;
+    const Sp = 24e4;
+    let ip = null;
 
-    function XE(DD, ED) {
-      const aD = DD.waitingBuy;
-      DD.waitingBuy = null, null === aD || void 0 === aD || aD.settle(ED)
+    function jp(UU, pU) {
+      const aU = UU.waitingBuy;
+      UU.waitingBuy = null, null === aU || void 0 === aU || aU.settle(pU)
     }
 
-    function oE(DD, ED) {
-      cD.gameBridge.send("answerCreatorPurchase", {
-        lv: DD,
+    function ep(UU, pU) {
+      EU.gameBridge.send("answerCreatorPurchase", {
+        YH: UU,
         accepted: !0,
-        hv: ED
+        NH: pU
       })
     }
 
-    function LE(DD) {
-      cD.gameBridge.send("answerCreatorPurchase", {
-        lv: DD,
+    function Qp(UU) {
+      EU.gameBridge.send("answerCreatorPurchase", {
+        YH: UU,
         accepted: !1,
-        hv: 0
+        NH: 0
       })
     }
 
-    function xE(DD) {
-      return "notEnoughCores" === DD || "alreadyMember" === DD ? (console.warn(`Creator purchase: a product prompt got the membership state ${DD}`), "failed") : DD
+    function tp(UU) {
+      return "notEnoughCores" === UU || "alreadyMember" === UU ? (console.warn(`Creator purchase: a product prompt got the membership state ${UU}`), "failed") : UU
     }
 
-    function iE(DD) {
-      return "notEnough" === DD ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : DD
+    function Jp(UU) {
+      return "notEnough" === UU ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : UU
     }
 
-    function zE(DD, ED) {
-      const aD = {
-          sku: DD.cpSku,
-          name: DD.cpName,
-          description: DD.cpDescription,
-          icon: DD.cpIcon,
-          price: DD.cpPrice,
-          gameName: DD.cpGameName,
-          isTest: DD.cpIsTest,
-          isHeld: DD.cpIsHeld
+    function yp(UU, pU, aU) {
+      return new Promise((EU => {
+        const cU = setTimeout((() => {
+          console.warn(`Creator purchase: no answer to Buy on prompt ${UU.YH}`), jp(UU, "failed")
+        }), Sp);
+        UU.waitingBuy = {
+          NH: pU,
+          settle: UU => {
+            clearTimeout(cU), EU(aU(UU))
+          }
+        }, ep(UU.YH, pU)
+      }))
+    }
+
+    function kp(UU, pU) {
+      const aU = {
+          sku: UU.cpSku,
+          name: UU.cpName,
+          description: UU.cpDescription,
+          icon: UU.cpIcon,
+          price: UU.cpPrice,
+          gameName: UU.cpGameName,
+          isTest: UU.cpIsTest,
+          isHeld: UU.cpIsHeld
         },
-        cD = DD => aD => function(DD, ED, aD) {
-          return new Promise((cD => {
-            const mD = setTimeout((() => {
-              console.warn(`Creator purchase: no answer to Buy on prompt ${DD.lv}`), XE(DD, "failed")
-            }), JE);
-            DD.waitingBuy = {
-              hv: ED,
-              settle: DD => {
-                clearTimeout(mD), cD(aD(DD))
-              }
-            }, oE(DD.lv, ED)
-          }))
-        }(ED, aD, DD);
-      return "product" === DD.cpProductKind ? {
+        EU = UU => aU => yp(pU, aU, UU);
+      return "product" === UU.cpProductKind ? {
         kind: "product",
-        prompt: aD,
-        buy: cD(xE)
+        prompt: aU,
+        buy: EU(tp)
       } : {
         kind: "membership",
-        prompt: aD,
-        buy: cD(iE)
+        prompt: aU,
+        buy: EU(Jp)
       }
     }
 
-    function fE(DD) {
-      const ED = DD;
-      "prompt" === ED.cpMsg ? function(DD) {
-        var ED;
-        if ((null === (ED = RE) || void 0 === ED ? void 0 : ED.lv) === DD.cpPromptId) return void(RE.declined ? LE(RE.lv) : null !== RE.waitingBuy && oE(RE.lv, RE.waitingBuy.hv));
-        const aD = {
-            lv: DD.cpPromptId,
-            close: () => {},
-            showSuccess: () => {},
-            ended: !1,
-            declined: !1,
-            waitingBuy: null
-          },
-          cD = BE(zE(DD, aD));
-        aD.close = cD.close, aD.showSuccess = cD.showSuccess, RE = aD, (0, mD.c)((() => {
-          aD.ended = !0, cD.close(), XE(aD, "failed"), RE === aD && (RE = null)
-        })), cD.result.then((DD => {
-          "declined" !== DD || aD.ended || (aD.declined = !0, LE(aD.lv))
-        }))
-      }(ED) : "state" === ED.cpMsg ? function(DD) {
-        const {
-          cpPromptId: ED,
-          cpState: aD
-        } = DD, cD = RE, mD = "notEnough" === aD || "notEnoughCores" === aD;
-        (null === cD || void 0 === cD ? void 0 : cD.lv) !== ED || cD.ended || mD && null === cD.waitingBuy || (mD || (cD.ended = !0), "closed" === aD || null === cD.waitingBuy ? cD.close() : "purchased" === aD && cD.showSuccess(), XE(cD, "closed" === aD ? "failed" : aD))
-      }(ED) : console.warn("Creator purchase: unknown game message", DD)
+    function op(UU) {
+      var pU;
+      if ((null === (pU = ip) || void 0 === pU ? void 0 : pU.YH) === UU.cpPromptId) return void(ip.declined ? Qp(ip.YH) : null !== ip.waitingBuy && ep(ip.YH, ip.waitingBuy.NH));
+      const aU = {
+          YH: UU.cpPromptId,
+          close: () => {},
+          showSuccess: () => {},
+          ended: !1,
+          declined: !1,
+          waitingBuy: null
+        },
+        EU = Gp(kp(UU, aU));
+      aU.close = EU.close, aU.showSuccess = EU.showSuccess, ip = aU, (0, cU.e)((() => {
+        aU.ended = !0, EU.close(), jp(aU, "failed"), ip === aU && (ip = null)
+      })), EU.result.then((UU => {
+        "declined" !== UU || aU.ended || (aU.declined = !0, Qp(aU.YH))
+      }))
+    }
+
+    function gp(UU) {
+      const {
+        cpPromptId: pU,
+        cpState: aU
+      } = UU, EU = ip, cU = "notEnough" === aU || "notEnoughCores" === aU;
+      (null === EU || void 0 === EU ? void 0 : EU.YH) !== pU || EU.ended || cU && null === EU.waitingBuy || (cU || (EU.ended = !0), "closed" === aU || null === EU.waitingBuy ? EU.close() : "purchased" === aU && EU.showSuccess(), jp(EU, "closed" === aU ? "failed" : aU))
+    }
+
+    function mp(UU) {
+      const pU = UU;
+      "prompt" === pU.cpMsg ? op(pU) : "state" === pU.cpMsg ? gp(pU) : console.warn("Creator purchase: unknown game message", UU)
     }
   },
-  10791: (DD, ED, aD) => {
-    function cD(DD, ED) {
-      return DD.active.reduce(((DD, ED) => DD + ED.cores), ED)
+  40073: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => EU
+    });
+    class EU {
+      constructor(UU, pU) {
+        this.delayMs = UU, this.now = pU, this.readyAt = null, this.pressStartedAt = null
+      }
+      open() {
+        this.readyAt = this.now() + this.delayMs
+      }
+      isReady() {
+        return null !== this.readyAt && this.now() >= this.readyAt
+      }
+      pressStarted() {
+        this.pressStartedAt = this.now()
+      }
+      takeClick() {
+        const UU = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === UU || UU >= this.readyAt)
+      }
+    }
+  },
+  10908: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      return UU.active.reduce(((UU, pU) => UU + pU.cores), pU)
     }
 
-    function mD(DD, ED, aD) {
-      const mD = ED - DD.freeCores;
-      if (mD <= 0) return null;
-      const kD = cD(DD, ED);
-      if (DD.ownedCores < ED) return {
-        shortBy: mD,
+    function cU(UU, pU, aU) {
+      const cU = pU - UU.freeCores;
+      if (cU <= 0) return null;
+      const XU = EU(UU, pU);
+      if (UU.ownedCores < pU) return {
+        shortBy: cU,
         kind: "ownTooFew",
-        owned: DD.ownedCores,
-        delegated: kD - ED,
-        upgradeTo: kD
+        owned: UU.ownedCores,
+        delegated: XU - pU,
+        upgradeTo: XU
       };
-      const TD = kD - DD.ownedCores;
-      let vD = 0;
-      const nD = [],
-        sD = [];
-      for (const cD of DD.active) cD.unlocked || cD.lockedUntil <= aD ? (vD += cD.cores, nD.push(cD)) : sD.push(cD);
-      if (vD >= TD) return {
-        shortBy: mD,
+      const dU = XU - UU.ownedCores;
+      let HU = 0;
+      const sU = [],
+        hU = [];
+      for (const EU of UU.active) EU.unlocked || EU.lockedUntil <= aU ? (HU += EU.cores, sU.push(EU)) : hU.push(EU);
+      if (HU >= dU) return {
+        shortBy: cU,
         kind: "freeable",
-        upgradeTo: kD
+        upgradeTo: XU
       };
-      sD.sort(((DD, ED) => DD.lockedUntil - ED.lockedUntil));
-      let ID = aD;
-      for (const cD of sD) {
-        if (vD >= TD && cD.lockedUntil > ID) break;
-        ID = cD.lockedUntil, nD.push(cD), vD += cD.cores
+      hU.sort(((UU, pU) => UU.lockedUntil - pU.lockedUntil));
+      let DU = aU;
+      for (const EU of hU) {
+        if (HU >= dU && EU.lockedUntil > DU) break;
+        DU = EU.lockedUntil, sU.push(EU), HU += EU.cores
       }
-      nD.sort(((DD, ED) => ED.cores - DD.cores));
-      const uD = [];
-      let yD = 0,
-        SD = 0;
-      for (const [cD, jD] of nD.entries()) {
-        if (yD >= TD) break;
-        uD.push(jD), yD += jD.cores, SD = cD
+      sU.sort(((UU, pU) => pU.cores - UU.cores));
+      const vU = [];
+      let AU = 0,
+        nU = 0;
+      for (const [EU, VU] of sU.entries()) {
+        if (AU >= dU) break;
+        vU.push(VU), AU += VU.cores, nU = EU
       }
-      const CD = uD[uD.length - 1],
-        FD = nD.findLast(((DD, ED) => ED > SD && yD - CD.cores + DD.cores >= TD));
-      return void 0 !== FD && (uD[uD.length - 1] = FD), {
-        shortBy: mD,
+      const MU = vU[vU.length - 1],
+        KU = sU.findLast(((UU, pU) => pU > nU && AU - MU.cores + UU.cores >= dU));
+      return void 0 !== KU && (vU[vU.length - 1] = KU), {
+        shortBy: cU,
         kind: "locked",
-        until: ID,
-        toEnd: uD,
-        upgradeTo: kD
+        until: DU,
+        toEnd: vU,
+        upgradeTo: XU
       }
     }
 
-    function kD(DD, ED) {
-      return ED && "ownTooFew" === (null === DD || void 0 === DD ? void 0 : DD.kind) && 0 === DD.owned && 0 === DD.delegated
+    function XU(UU, pU) {
+      return pU && "ownTooFew" === (null === UU || void 0 === UU ? void 0 : UU.kind) && 0 === UU.owned && 0 === UU.delegated
     }
 
-    function TD(DD) {
-      return "ownTooFew" === DD.kind && 0 === DD.owned && DD.delegated > 0
+    function dU(UU) {
+      return "ownTooFew" === UU.kind && 0 === UU.owned && UU.delegated > 0
     }
-    aD.d(ED, {
-      d: () => mD,
-      h: () => TD,
-      l: () => cD,
-      o: () => kD
+    aU.d(pU, {
+      c: () => cU,
+      e: () => dU,
+      g: () => EU,
+      j: () => XU
     })
   },
-  40167: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => TD
+  40443: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU
     });
-    var cD = aD(70);
-    const mD = 2e3,
-      kD = 10;
+    var EU = aU(76);
+    const cU = 2e3,
+      XU = 10;
 
-    function TD(DD) {
+    function dU(UU) {
       let {
-        waiting: ED,
-        store: aD,
-        data: TD,
-        arrived: vD,
-        onArrived: nD,
-        onGaveUp: sD
-      } = DD;
-      const ID = (0, cD.useRef)({
-        arrived: vD,
-        onArrived: nD,
-        onGaveUp: sD
+        waiting: pU,
+        store: aU,
+        data: dU,
+        arrived: HU,
+        onArrived: sU,
+        onGaveUp: hU
+      } = UU;
+      const DU = (0, EU.useRef)({
+        arrived: HU,
+        onArrived: sU,
+        onGaveUp: hU
       });
-      ID.current = {
-        arrived: vD,
-        onArrived: nD,
-        onGaveUp: sD
-      }, (0, cD.useEffect)((() => {
-        ED && ID.current.arrived(TD) && ID.current.onArrived()
-      }), [ED, TD]), (0, cD.useEffect)((() => {
-        if (!ED) return;
-        let DD, cD = !1,
-          TD = 0;
-        const vD = () => {
-            DD = setTimeout((() => {
-              nD()
-            }), mD)
+      DU.current = {
+        arrived: HU,
+        onArrived: sU,
+        onGaveUp: hU
+      }, (0, EU.useEffect)((() => {
+        pU && DU.current.arrived(dU) && DU.current.onArrived()
+      }), [pU, dU]), (0, EU.useEffect)((() => {
+        if (!pU) return;
+        let UU, EU = !1,
+          dU = 0;
+        const HU = () => {
+            UU = setTimeout((() => {
+              sU()
+            }), cU)
           },
-          nD = async () => {
-            TD++, await aD.refresh(), cD || ID.current.arrived(aD.getState().data) || (TD >= kD ? ID.current.onGaveUp() : vD())
+          sU = async () => {
+            dU++, await aU.refresh(), EU || DU.current.arrived(aU.getState().data) || (dU >= XU ? DU.current.onGaveUp() : HU())
           };
-        return vD(), () => {
-          cD = !0, clearTimeout(DD)
+        return HU(), () => {
+          EU = !0, clearTimeout(UU)
         }
-      }), [ED, aD])
+      }), [pU, aU])
     }
   },
-  10800: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
+  40078: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
     });
-    var cD = aD(1522);
+    var EU = aU(76);
 
-    function mD(DD, ED, aD) {
-      return (0, cD.d)(DD, ED, function(DD) {
-        return 6e4 * Math.ceil(DD / 6e4)
-      }(aD), {
+    function cU(UU) {
+      const [pU, aU] = (0, EU.useState)(!1);
+      return (0, EU.useEffect)((() => {
+        UU.open();
+        const pU = setTimeout((() => {
+          aU(!0)
+        }), UU.delayMs);
+        return () => {
+          clearTimeout(pU)
+        }
+      }), [UU]), {
+        ready: pU,
+        wrapperProps: {
+          "data-pad-arming": pU ? void 0 : "",
+          onPointerDownCapture: () => {
+            UU.pressStarted()
+          },
+          onKeyDownCapture: pU => {
+            if ("Enter" === pU.key || " " === pU.key) return pU.repeat || !UU.isReady() ? (pU.preventDefault(), void pU.stopPropagation()) : void UU.pressStarted()
+          }
+        }
+      }
+    }
+  },
+  10922: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU
+    });
+    var EU = aU(1609);
+
+    function cU(UU) {
+      return 6e4 * Math.ceil(UU / 6e4)
+    }
+
+    function XU(UU, pU, aU) {
+      return (0, EU.g)(UU, pU, cU(aU), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  10816: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
+  10942: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU
     });
-    var cD = aD(1522);
+    var EU = aU(1609);
 
-    function mD(DD, ED, aD) {
-      const mD = (0, cD.p)(DD, ED),
-        kD = aD.map((DD => {
+    function cU(UU, pU, aU) {
+      const cU = (0, EU.s)(UU, pU),
+        XU = aU.map((UU => {
           let {
-            membershipName: ED,
-            game: aD
-          } = DD;
-          return null === aD ? ED : (0, cD.z)(mD, "memberCores:membershipInGame", {
-            membership: ED,
-            game: aD.name
+            membershipName: pU,
+            game: aU
+          } = UU;
+          return null === aU ? pU : (0, EU.G)(cU, "memberCores:membershipInGame", {
+            membership: pU,
+            game: aU.name
           })
         }));
-      return new Intl.ListFormat(mD, {
+      return new Intl.ListFormat(cU, {
         type: "conjunction"
-      }).format(kD)
+      }).format(XU)
     }
   },
-  10754: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => ID,
-      g: () => yD,
-      h: () => uD
+  10871: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => DU,
+      g: () => AU,
+      k: () => vU
     });
-    var cD = aD(70),
-      mD = aD(3388),
-      kD = aD(2062),
-      TD = aD(2246),
-      vD = aD(1454),
-      nD = aD(1456);
-    class sD extends mD.e {
+    var EU = aU(76),
+      cU = aU(3436),
+      XU = aU(2056),
+      dU = aU(2243),
+      HU = aU(1482),
+      sU = aU(1484);
+    class hU extends cU.b {
       constructor() {
-        super("MemberCore delegations", ((DD, ED) => kD.b.makeSocialApiRequest("/social/membercores/mine", DD, {}, {
-          retries: ED ? 0 : 1,
+        super("MemberCore delegations", ((UU, pU) => XU.e.makeSocialApiRequest("/social/membercores/mine", UU, {}, {
+          retries: pU ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(TD.b, "memberships")
+        return this.watchAccount(), this.refreshOnPush(dU.e, "memberships")
       }
-      async end(DD) {
-        const ED = {
-            delegationId: DD
+      async end(UU) {
+        const pU = {
+            delegationId: UU
           },
-          aD = await this.send("/social/membercores/end", ED);
-        return "ended" === aD.outcome && this.refresh(), aD
+          aU = await this.send("/social/membercores/end", pU);
+        return "ended" === aU.outcome && this.refresh(), aU
       }
-      async endLockNow(DD) {
-        const ED = {
-          delegationId: DD
+      async endLockNow(UU) {
+        const pU = {
+          delegationId: UU
         };
-        await this.send("/social/membercores/end-lock-now", ED), this.refresh()
+        await this.send("/social/membercores/end-lock-now", pU), this.refresh()
       }
-      async send(DD, ED) {
-        return await kD.b.makeSocialApiRequest(DD, await nD.userContextManager.getCurrentUserContext(), ED, {
+      async send(UU, pU) {
+        return await XU.e.makeSocialApiRequest(UU, await sU.userContextManager.getCurrentUserContext(), pU, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const ID = new sD;
+    const DU = new hU;
 
-    function uD() {
+    function vU() {
       const {
-        userContext: DD
-      } = (0, vD.d)();
-      (0, cD.useEffect)((() => ID.refetchWhileShown()), []);
-      const ED = (0, mD.i)(ID, !0);
-      return ED.accountId === DD.whamm ? ED : {
-        ...ED,
+        userContext: UU
+      } = (0, HU.d)();
+      (0, EU.useEffect)((() => DU.refetchWhileShown()), []);
+      const pU = (0, cU.f)(DU, !0);
+      return pU.accountId === UU.whamm ? pU : {
+        ...pU,
         data: null
       }
     }
 
-    function yD(DD, ED) {
-      return null !== DD && 0 === DD.ownedCores && ED.loaded && null === ED.subscription
+    function AU(UU, pU) {
+      return null !== UU && 0 === UU.ownedCores && pU.loaded && null === pU.subscription
     }
   },
-  10758: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => nD,
-      f: () => sD,
-      h: () => TD,
-      i: () => ID,
-      k: () => vD,
-      o: () => kD
+  10880: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => sU,
+      i: () => hU,
+      m: () => dU,
+      p: () => DU,
+      s: () => HU,
+      w: () => XU
     });
-    var cD = aD(2883),
-      mD = aD(10762);
+    var EU = aU(2894),
+      cU = aU(10882);
 
-    function kD(DD, ED) {
-      var aD;
-      return null !== (aD = DD.find((DD => DD.cores >= ED))) && void 0 !== aD ? aD : null
+    function XU(UU, pU) {
+      var aU;
+      return null !== (aU = UU.find((UU => UU.cores >= pU))) && void 0 !== aU ? aU : null
     }
 
-    function TD(DD) {
-      return DD.flatMap((DD => {
-        const ED = (0, cD.P)(DD.productId);
-        return null === ED ? (console.warn(`Billing: the MemberCores placement sells ${DD.productId}, which is no MemberCore plan`), []) : [{
-          cores: ED,
-          pkg: DD
+    function dU(UU) {
+      return UU.flatMap((UU => {
+        const pU = (0, EU.Q)(UU.productId);
+        return null === pU ? (console.warn(`Billing: the MemberCores placement sells ${UU.productId}, which is no MemberCore plan`), []) : [{
+          cores: pU,
+          pkg: UU
         }]
-      })).sort(((DD, ED) => DD.cores - ED.cores))
+      })).sort(((UU, pU) => UU.cores - pU.cores))
     }
-    const vD = {
-      entitlementId: cD.H,
-      placementId: cD.T
+    const HU = {
+      entitlementId: EU.K,
+      placementId: EU.U
     };
 
-    function nD(DD) {
-      return DD.flatMap((DD => {
-        const ED = (0, cD.P)(DD);
-        return null === ED ? (console.warn(`Billing: a MemberCore subscription can change to ${DD}, which is no MemberCore plan`), []) : [ED]
+    function sU(UU) {
+      return UU.flatMap((UU => {
+        const pU = (0, EU.Q)(UU);
+        return null === pU ? (console.warn(`Billing: a MemberCore subscription can change to ${UU}, which is no MemberCore plan`), []) : [pU]
       }))
     }
 
-    function sD(DD, ED) {
-      return DD.filter((DD => ED.includes(DD.cores)))
+    function hU(UU, pU) {
+      return UU.filter((UU => pU.includes(UU.cores)))
     }
 
-    function ID(DD, ED, aD) {
-      if (null === DD) return new Map;
-      let cD = [];
-      return DD.date.renews ? null !== ED && (cD = (0, mD.e)(aD, ED)) : cD = aD, new Map(cD.map((ED => {
+    function DU(UU, pU, aU) {
+      if (null === UU) return new Map;
+      let EU = [];
+      return UU.date.renews ? null !== pU && (EU = (0, cU.e)(aU, pU)) : EU = aU, new Map(EU.map((pU => {
         let {
-          delegationId: aD
-        } = ED;
-        return [aD, DD.date.at]
+          delegationId: aU
+        } = pU;
+        return [aU, UU.date.at]
       })))
     }
   },
-  10769: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => FD,
-      g: () => SD,
-      k: () => yD
+  10887: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => KU,
+      e: () => nU,
+      i: () => AU
     });
-    var cD = aD(70),
-      mD = aD(2883),
-      kD = aD(5901),
-      TD = aD(2852),
-      vD = aD(10754),
-      nD = aD(10758),
-      sD = aD(6127);
+    var EU = aU(76),
+      cU = aU(2894),
+      XU = aU(6010),
+      dU = aU(2865),
+      HU = aU(10871),
+      sU = aU(10880),
+      hU = aU(6235);
 
-    function ID(DD) {
-      return null !== DD && DD.info.store === (0, TD.getBillingStore)()
+    function DU(UU) {
+      return null !== UU && UU.info.store === (0, dU.getBillingStore)()
     }
 
-    function uD(DD) {
-      return (0, cD.useMemo)((() => null === DD ? [] : (0, nD.e)(DD)), [DD])
+    function vU(UU) {
+      return (0, EU.useMemo)((() => null === UU ? [] : (0, sU.e)(UU)), [UU])
     }
 
-    function yD(DD) {
+    function AU(UU) {
       let {
-        subscription: ED,
-        reload: aD
-      } = DD;
-      const cD = uD(ID(ED) && (0, TD.storeChangesPlansHere)() ? ED.actions.changeTo : null);
-      return null === ED || 0 === cD.length ? null : {
-        subscription: ED,
-        levels: cD,
-        reload: aD
+        subscription: pU,
+        reload: aU
+      } = UU;
+      const EU = vU(DU(pU) && (0, dU.storeChangesPlansHere)() ? pU.actions.changeTo : null);
+      return null === pU || 0 === EU.length ? null : {
+        subscription: pU,
+        levels: EU,
+        reload: aU
       }
     }
 
-    function SD(DD) {
+    function nU(UU) {
       let {
-        subscription: ED
-      } = DD;
-      const aD = ID(ED),
-        cD = uD(aD ? ED.actions.changeAtRenewalTo : null),
-        kD = aD ? ED.info.pendingProductId : null,
-        TD = null === kD ? null : (0, mD.P)(kD);
-      return null === ED || 0 === cD.length && null === TD ? null : {
-        subscription: ED,
-        levels: cD,
-        movingTo: TD
+        subscription: pU
+      } = UU;
+      const aU = DU(pU),
+        EU = vU(aU ? pU.actions.changeAtRenewalTo : null),
+        XU = aU ? pU.info.pendingProductId : null,
+        dU = null === XU ? null : (0, cU.Q)(XU);
+      return null === pU || 0 === EU.length && null === dU ? null : {
+        subscription: pU,
+        levels: EU,
+        movingTo: dU
       }
     }
-    const CD = {
-      placementId: mD.T,
+    const MU = {
+      placementId: cU.U,
       plan: {
-        item: mD.T
+        item: cU.U
       },
       loadPreview: null
     };
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        inPopup: ED = !1
+        inPopup: pU = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const aD = (0, TD.useMemberCorePlansSold)(),
+      const aU = (0, dU.useMemberCorePlansSold)(),
         {
-          offer: ID,
-          purchaseUnderWay: uD,
-          notice: yD,
-          subscribeHeld: SD,
-          mountedRef: FD,
-          checkOut: jD,
-          retry: VD
-        } = (0, sD.h)(CD, DD),
-        [eD, bD] = (0, cD.useState)(!1);
-      let WD = null;
-      async function wD(DD) {
-        if (!(0, kD.g)() || ED) return !0;
-        bD(!0);
-        const aD = await (0, kD.h)((0, mD.L)(DD.cores), DD.pkg);
-        return FD.current && bD(!1), aD && FD.current
+          offer: DU,
+          purchaseUnderWay: vU,
+          notice: AU,
+          subscribeHeld: nU,
+          mountedRef: KU,
+          checkOut: VU,
+          retry: bU
+        } = (0, hU.g)(MU, UU),
+        [CU, rU] = (0, EU.useState)(!1);
+      let TU = null;
+      async function fU(UU) {
+        if (!(0, XU.e)() || pU) return !0;
+        rU(!0);
+        const aU = await (0, XU.i)((0, cU.O)(UU.cores), UU.pkg);
+        return KU.current && rU(!1), aU && KU.current
       }
-      return aD && "unavailable" !== (null === ID || void 0 === ID ? void 0 : ID.kind) ? "loaded" === (null === ID || void 0 === ID ? void 0 : ID.kind) && (WD = (0, nD.h)(ID.packages)) : WD = [], {
-        plans: WD,
-        loadFailed: aD && "loadFailed" === (null === ID || void 0 === ID ? void 0 : ID.kind),
-        retry: VD,
-        purchaseUnderWay: uD || eD,
-        subscribeHeld: SD,
-        notice: yD,
-        subscribePlan: async function(DD, ED) {
-          if (!await wD(DD)) return null;
-          const aD = await jD(DD.pkg, ED);
-          return "completed" === (null === aD || void 0 === aD ? void 0 : aD.kind) && vD.d.refresh(), aD
+      return aU && "unavailable" !== (null === DU || void 0 === DU ? void 0 : DU.kind) ? "loaded" === (null === DU || void 0 === DU ? void 0 : DU.kind) && (TU = (0, sU.m)(DU.packages)) : TU = [], {
+        plans: TU,
+        loadFailed: aU && "loadFailed" === (null === DU || void 0 === DU ? void 0 : DU.kind),
+        retry: bU,
+        purchaseUnderWay: vU || CU,
+        subscribeHeld: nU,
+        notice: AU,
+        subscribePlan: async function(UU, pU) {
+          if (!await fU(UU)) return null;
+          const aU = await VU(UU.pkg, pU);
+          return "completed" === (null === aU || void 0 === aU ? void 0 : aU.kind) && HU.e.refresh(), aU
         },
-        changePlan: async function(DD, ED, aD) {
-          if (!await wD(ED)) return null;
-          const cD = await jD(ED.pkg, aD, DD.subscription.key);
-          return "completed" === (null === cD || void 0 === cD ? void 0 : cD.kind) && (vD.d.refresh(), FD.current && DD.reload()), cD
+        changePlan: async function(UU, pU, aU) {
+          if (!await fU(pU)) return null;
+          const EU = await VU(pU.pkg, aU, UU.subscription.key);
+          return "completed" === (null === EU || void 0 === EU ? void 0 : EU.kind) && (HU.e.refresh(), KU.current && UU.reload()), EU
         }
       }
     }
   },
-  10778: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => VD,
-      i: () => eD
+  10889: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => bU,
+      f: () => fU
     });
-    var cD = aD(70),
-      mD = aD(5571),
-      kD = aD(5566),
-      TD = aD(140),
-      vD = aD(1454),
-      nD = aD(2246),
-      sD = aD(2852),
-      ID = aD(5652),
-      uD = aD(5927),
-      yD = aD(5929),
-      SD = aD(5918),
-      CD = aD(5539),
-      FD = aD(5550);
+    var EU = aU(76),
+      cU = aU(5699),
+      XU = aU(5691),
+      dU = aU(139),
+      HU = aU(1482),
+      sU = aU(2243),
+      hU = aU(2865),
+      DU = aU(5775),
+      vU = aU(6046),
+      AU = aU(6048),
+      nU = aU(6022),
+      MU = aU(5660),
+      KU = aU(5676);
 
-    function jD(DD, ED) {
+    function VU(UU, pU) {
       let {
-        customerInfo: aD
-      } = DD;
-      const cD = (0, TD.b)(aD.entitlements, ED);
-      if (void 0 !== cD) return Object.entries(aD.subscriptions).find((DD => {
-        let [, ED] = DD;
-        return ED.productId === cD.productId && ED.store === cD.store && !(0, mD.m)(ED.status)
+        customerInfo: aU
+      } = UU;
+      const EU = (0, dU.c)(aU.entitlements, pU);
+      if (void 0 !== EU) return Object.entries(aU.subscriptions).find((UU => {
+        let [, pU] = UU;
+        return pU.productId === EU.productId && pU.store === EU.store && !(0, cU.l)(pU.status)
       }))
     }
 
-    function VD(DD) {
-      var ED;
-      return null !== (ED = DD.pendingProductId) && void 0 !== ED ? ED : DD.productId
+    function bU(UU) {
+      var pU;
+      return null !== (pU = UU.pendingProductId) && void 0 !== pU ? pU : UU.productId
     }
 
-    function eD(DD, ED) {
-      var aD;
+    function CU(UU, pU, aU, EU) {
+      var cU, HU;
+      const sU = (0, nU.c)(UU.customerInfo, pU, EU),
+        DU = null === sU ? void 0 : VU(UU, pU);
+      if (null === sU || void 0 === DU) return null;
+      const [AU, MU] = DU, KU = (0, hU.getBillingStore)(), CU = (0, hU.getBillingSurface)(), rU = bU(MU), TU = MU.store === KU && null !== (cU = aU.find((UU => UU.productId === rU))) && void 0 !== cU ? cU : null;
+      return {
+        key: AU,
+        info: MU,
+        actions: (0, vU.l)(null !== (HU = (0, dU.c)(UU.actions, AU)) && void 0 !== HU ? HU : XU.r, MU, CU),
+        date: sU,
+        pkg: TU,
+        storePage: (0, vU.g)(MU, CU)
+      }
+    }
+
+    function rU(UU, pU) {
+      const aU = (0, KU.getBillingClient)();
+      switch (pU) {
+        case "cancel":
+          return aU.cancelSubscription(UU);
+        case "resume":
+          return aU.resumeSubscription(UU);
+        default:
+          return aU.changeSubscriptionAtRenewal(UU, pU.changeAtRenewalTo)
+      }
+    }
+    async function TU(UU) {
+      var pU, aU;
+      const [EU, cU] = await Promise.all([(0, KU.getBillingClient)().getSubscriptions(), null === UU ? [] : (0, MU.g)(UU.placementId)]), XU = void 0 === (null === UU || void 0 === UU ? void 0 : UU.renewalPlacementIdOf) ? void 0 : VU(EU, UU.entitlementId), dU = void 0 === XU ? null : null !== (pU = null === UU || void 0 === UU || null === (aU = UU.renewalPlacementIdOf) || void 0 === aU ? void 0 : aU.call(UU, bU(XU[1]))) && void 0 !== pU ? pU : null;
+      return [EU, null === dU ? cU : await (0, MU.g)(dU)]
+    }
+
+    function fU(UU, pU) {
+      var aU;
       const {
-        userContext: mD
-      } = (0, vD.d)(), eD = (0, sD.usePurchasesAllowed)(), bD = ED && eD, WD = null !== (aD = null === DD || void 0 === DD ? void 0 : DD.placementId) && void 0 !== aD ? aD : null, wD = (0, cD.useRef)(DD);
-      wD.current = DD;
-      const [MD, AD] = (0, cD.useState)(null), [PD, ND] = (0, cD.useState)(!1), [GD, tD] = (0, cD.useState)(!1), [KD, HD] = (0, cD.useState)(null), [QD, rD] = (0, cD.useState)(0);
-      (0, cD.useEffect)((() => {
-        if (!bD) return;
-        let DD = !1;
-        const ED = () => {
-          (async function(DD) {
-            var ED, aD;
-            const [cD, mD] = await Promise.all([(0, FD.getBillingClient)().getSubscriptions(), null === DD ? [] : (0, CD.i)(DD.placementId)]), kD = void 0 === (null === DD || void 0 === DD ? void 0 : DD.renewalPlacementIdOf) ? void 0 : jD(cD, DD.entitlementId), TD = void 0 === kD ? null : null !== (ED = null === DD || void 0 === DD || null === (aD = DD.renewalPlacementIdOf) || void 0 === aD ? void 0 : aD.call(DD, VD(kD[1]))) && void 0 !== ED ? ED : null;
-            return [cD, null === TD ? mD : await (0, CD.i)(TD)]
-          })(wD.current).then((ED => {
-            let [aD, cD] = ED;
-            DD || (AD({
-              for: mD,
-              answer: aD,
-              packages: cD
-            }), ND(!1))
-          }), (ED => {
-            console.error("Billing: loading the player's subscriptions failed:", ED), DD || ND(!0)
+        userContext: cU
+      } = (0, HU.d)(), XU = (0, hU.usePurchasesAllowed)(), dU = pU && XU, vU = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.placementId) && void 0 !== aU ? aU : null, nU = (0, EU.useRef)(UU);
+      nU.current = UU;
+      const [MU, KU] = (0, EU.useState)(null), [VU, bU] = (0, EU.useState)(!1), [fU, WU] = (0, EU.useState)(!1), [qU, lU] = (0, EU.useState)(null), [RU, FU] = (0, EU.useState)(0);
+      (0, EU.useEffect)((() => {
+        if (!dU) return;
+        let UU = !1;
+        const pU = () => {
+          TU(nU.current).then((pU => {
+            let [aU, EU] = pU;
+            UU || (KU({
+              for: cU,
+              answer: aU,
+              packages: EU
+            }), bU(!1))
+          }), (pU => {
+            console.error("Billing: loading the player's subscriptions failed:", pU), UU || bU(!0)
           }))
         };
-        ED();
-        const aD = nD.b.addRefetchListener("billing", ED);
+        pU();
+        const aU = sU.e.addRefetchListener("billing", pU);
         return () => {
-          DD = !0, aD()
+          UU = !0, aU()
         }
-      }), [bD, mD, WD, QD]);
-      const qD = bD && null !== DD && null !== MD && MD.for === mD,
-        BD = qD ? function(DD, ED, aD, cD) {
-          var mD, vD;
-          const nD = (0, SD.d)(DD.customerInfo, ED, cD),
-            ID = null === nD ? void 0 : jD(DD, ED);
-          if (null === nD || void 0 === ID) return null;
-          const [yD, CD] = ID, FD = (0, sD.getBillingStore)(), eD = (0, sD.getBillingSurface)(), bD = VD(CD), WD = CD.store === FD && null !== (mD = aD.find((DD => DD.productId === bD))) && void 0 !== mD ? mD : null;
-          return {
-            key: yD,
-            info: CD,
-            actions: (0, uD.q)(null !== (vD = (0, TD.b)(DD.actions, yD)) && void 0 !== vD ? vD : kD.v, CD, eD),
-            date: nD,
-            pkg: WD,
-            storePage: (0, uD.n)(CD, eD)
-          }
-        }(MD.answer, DD.entitlementId, MD.packages, Date.now()) : null;
-      const JD = bD && null !== DD && PD;
+      }), [dU, cU, vU, RU]);
+      const PU = dU && null !== UU && null !== MU && MU.for === cU,
+        IU = PU ? CU(MU.answer, UU.entitlementId, MU.packages, Date.now()) : null;
+      const ZU = dU && null !== UU && VU;
       return {
-        subscription: BD,
-        loaded: qD,
-        loading: bD && null !== DD && !qD && !JD,
-        loadFailed: JD,
-        busy: GD,
-        errorKey: KD,
-        change: async function(DD, ED) {
-          if (null === BD || GD || (0, yD.b)(mD)) return !1;
-          if (void 0 !== ED && !await ED()) return !1;
-          tD(!0), HD(null);
+        subscription: IU,
+        loaded: PU,
+        loading: dU && null !== UU && !PU && !ZU,
+        loadFailed: ZU,
+        busy: fU,
+        errorKey: qU,
+        change: async function(UU, pU) {
+          if (null === IU || fU || (0, AU.b)(cU)) return !1;
+          if (void 0 !== pU && !await pU()) return !1;
+          WU(!0), lU(null);
           try {
-            const ED = await
-            function(DD, ED) {
-              const aD = (0, FD.getBillingClient)();
-              switch (ED) {
-                case "cancel":
-                  return aD.cancelSubscription(DD);
-                case "resume":
-                  return aD.resumeSubscription(DD);
-                default:
-                  return aD.changeSubscriptionAtRenewal(DD, ED.changeAtRenewalTo)
-              }
-            }(BD.key, DD);
-            return AD((DD => null === DD ? null : {
-              ...DD,
-              for: mD,
-              answer: ED
-            })), (0, ID.h)(), !1
-          } catch (aD) {
-            return (0, yD.h)(aD, HD), !0
+            const pU = await rU(IU.key, UU);
+            return KU((UU => null === UU ? null : {
+              ...UU,
+              for: cU,
+              answer: pU
+            })), (0, DU.d)(), !1
+          } catch (aU) {
+            return (0, AU.g)(aU, lU), !0
           } finally {
-            tD(!1)
+            WU(!1)
           }
         },
         openManagePage: async function() {
-          if (null !== BD && !GD && !(0, yD.b)(mD)) {
-            tD(!0), HD(null);
+          if (null !== IU && !fU && !(0, AU.b)(cU)) {
+            WU(!0), lU(null);
             try {
-              await (0, yD.f)(BD.key)
-            } catch (DD) {
-              (0, yD.h)(DD, HD)
+              await (0, AU.d)(IU.key)
+            } catch (UU) {
+              (0, AU.g)(UU, lU)
             } finally {
-              tD(!1)
+              WU(!1)
             }
           }
         },
         reload: function() {
-          ND(!1), rD((DD => DD + 1))
+          bU(!1), FU((UU => UU + 1))
         }
       }
     }
   },
-  10494: (DD, ED, aD) => {
-    function cD(DD) {
-      let ED = kD[DD];
-      const aD = DD.split(" ");
-      if (aD.splice(aD.length - 2, 2), aD.length > 0) {
-        const DD = aD.join(" "),
-          cD = mD[DD];
-        cD && (ED = cD)
+  10594: (UU, pU, aU) => {
+    function EU(UU) {
+      let pU = XU[UU];
+      const aU = UU.split(" ");
+      if (aU.splice(aU.length - 2, 2), aU.length > 0) {
+        const UU = aU.join(" "),
+          EU = cU[UU];
+        EU && (pU = EU)
       }
-      return ED
+      return pU
     }
-    aD.d(ED, {
-      d: () => kD,
-      f: () => cD
+    aU.d(pU, {
+      b: () => XU,
+      c: () => EU
     });
-    const mD = {
+    const cU = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1912,7 +1944,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      kD = {
+      XU = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1920,11 +1952,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  10649: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => cD
+  10776: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU
     });
-    const cD = {
+    const EU = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -2084,80 +2116,82 @@ export const modules = {
       }
     }
   },
-  10489: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => jD,
-      e: () => VD,
-      f: () => CD,
-      j: () => uD,
-      n: () => yD
+  10582: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => VU,
+      d: () => bU,
+      h: () => MU,
+      j: () => vU,
+      n: () => AU
     });
-    var cD = aD(10491),
-      mD = aD(10498),
-      kD = aD(10494),
-      TD = aD(140);
-    const vD = new Set(["Air", "Unloaded", "temp"]),
-      nD = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      sD = new Set(cD.e);
+    var EU = aU(10591),
+      cU = aU(10602),
+      XU = aU(10594),
+      dU = aU(139);
+    const HU = new Set(["Air", "Unloaded", "temp"]),
+      sU = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      hU = new Set(EU.f);
 
-    function ID(DD) {
-      var ED;
-      return !vD.has(DD) && !nD.test(DD) && (null === (ED = (0, TD.b)(mD.i, DD)) || void 0 === ED ? void 0 : ED.name) === DD
+    function DU(UU) {
+      var pU;
+      return !HU.has(UU) && !sU.test(UU) && (null === (pU = (0, dU.c)(cU.i, UU)) || void 0 === pU ? void 0 : pU.name) === UU
     }
 
-    function uD(DD) {
-      return sD.has(DD)
+    function vU(UU) {
+      return hU.has(UU)
     }
 
-    function yD(DD) {
-      return ID(DD) || uD(DD)
+    function AU(UU) {
+      return DU(UU) || vU(UU)
     }
-    const SD = ["SuperGem", "MemberCore"];
+    const nU = ["SuperGem", "MemberCore"];
 
-    function CD(DD) {
-      return SD.includes(DD)
+    function MU(UU) {
+      return nU.includes(UU)
     }
-    let FD = null;
+    let KU = null;
 
-    function jD() {
-      return null === FD && (mD.h.finish(), FD = Object.keys(mD.i).filter(ID).sort(((DD, ED) => Number(void 0 === mD.i[DD].type) - Number(void 0 === mD.i[ED].type)))), FD
+    function VU() {
+      return null === KU && (cU.h.finish(), KU = Object.keys(cU.i).filter(DU).sort(((UU, pU) => Number(void 0 === cU.i[UU].type) - Number(void 0 === cU.i[pU].type)))), KU
     }
 
-    function VD(DD) {
-      var ED, aD;
-      return ("GrayscaleArmour" === (null === (ED = (0, TD.b)(mD.i, DD)) || void 0 === ED ? void 0 : ED.type) || Object.hasOwn(kD.d, DD)) && null !== (aD = (0, kD.f)(DD)) && void 0 !== aD ? aD : null
+    function bU(UU) {
+      var pU, aU;
+      return ("GrayscaleArmour" === (null === (pU = (0, dU.c)(cU.i, UU)) || void 0 === pU ? void 0 : pU.type) || Object.hasOwn(XU.b, UU)) && null !== (aU = (0, XU.c)(UU)) && void 0 !== aU ? aU : null
     }
   },
-  10762: (DD, ED, aD) => {
-    function cD(DD, ED) {
-      let aD = function(DD) {
-        let ED = 0;
-        for (const {
-            cores: aD
-          }
-          of DD) ED += aD;
-        return ED
-      }(DD);
-      const cD = [],
-        mD = [...DD].sort(((DD, ED) => ED.startedAt - DD.startedAt));
-      for (const kD of mD) {
-        if (aD <= ED) break;
-        cD.push(kD), aD -= kD.cores
-      }
-      return cD
+  10882: (UU, pU, aU) => {
+    function EU(UU) {
+      let pU = 0;
+      for (const {
+          cores: aU
+        }
+        of UU) pU += aU;
+      return pU
     }
-    aD.d(ED, {
-      e: () => cD
+
+    function cU(UU, pU) {
+      let aU = EU(UU);
+      const cU = [],
+        XU = [...UU].sort(((UU, pU) => pU.startedAt - UU.startedAt));
+      for (const EU of XU) {
+        if (aU <= pU) break;
+        cU.push(EU), aU -= EU.cores
+      }
+      return cU
+    }
+    aU.d(pU, {
+      e: () => cU
     })
   },
-  10491: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => cD,
-      e: () => mD
+  10591: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU,
+      f: () => cU
     });
-    const cD = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      mD = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const EU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      cU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

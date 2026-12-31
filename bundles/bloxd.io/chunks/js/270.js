@@ -1,105 +1,190 @@
 export const id = 270;
 export const ids = [270];
 export const modules = {
-  67006: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      closeLobbyPromoPopup: () => ND,
-      openLobbyPromoPopup: () => PD
+  14424: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      openRankBenefitPopup: () => SU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(2132),
-      TD = aD(4849),
-      vD = aD(4111),
-      nD = aD(2040),
-      sD = aD(5756),
-      ID = aD(1522),
-      uD = aD(1870),
-      yD = aD(1911),
-      SD = aD(4904),
-      CD = aD(2012),
-      FD = aD(1454),
-      jD = aD(5793),
-      VD = aD(4072),
-      eD = aD(14303),
-      bD = aD(4070),
-      WD = aD(5785),
-      wD = aD(1435);
-    let MD = null;
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(419),
+      HU = aU(2132),
+      sU = aU(4990),
+      hU = aU(5641),
+      DU = aU(2038),
+      vU = aU(2865),
+      AU = aU(5869),
+      nU = aU(1609),
+      MU = aU(1897),
+      KU = aU(1901),
+      VU = aU(5038),
+      bU = aU(2018),
+      CU = aU(1482),
+      rU = aU(6227),
+      TU = aU(6125),
+      fU = aU(2857),
+      WU = aU(2955),
+      qU = aU(4876),
+      lU = aU(5854),
+      RU = aU(14433),
+      FU = aU(14436),
+      PU = aU(2791),
+      IU = aU(3921);
+    let ZU = null;
 
-    function AD(DD) {
-      var ED, aD;
+    function xU(UU, pU, aU) {
+      return null !== pU || UU.onlyWhereSold && !aU() ? void 0 !== UU.limitLine && pU !== UU.benefit ? {
+        kind: "line",
+        line: UU.limitLine
+      } : {
+        kind: "drop"
+      } : {
+        kind: "open"
+      }
+    }
+
+    function zU(UU) {
+      var pU;
+      IU.b.addMessage({
+        content: [UU]
+      });
+      const aU = null !== (pU = PU.e.get("middleTextLower")) && void 0 !== pU ? pU : "";
+      let EU = aU;
+      null !== ZU && (clearTimeout(ZU.timer), aU === ZU.line && (EU = ZU.replaced)), PU.e.apply({
+        middleTextLower: UU
+      });
+      const cU = setTimeout((() => {
+        ZU = null, PU.e.get("middleTextLower") === UU && PU.e.apply({
+          middleTextLower: EU
+        })
+      }), FU.f);
+      ZU = {
+        line: UU,
+        replaced: EU,
+        timer: cU
+      }
+    }
+
+    function BU(UU, pU) {
+      return null === pU ? `rankBenefitPopup:${UU}` : `rankBenefitPopup:${UU}:${pU}`
+    }
+    var uU = aU(1455);
+    let YU = null;
+    const NU = 4;
+
+    function LU(UU) {
+      return "homes" !== UU.benefit ? null : "rankBenefit:homeLockedTitle" === UU.titleKey ? "rankBenefit:homeLockedHint" : UU.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+    }
+
+    function GU(UU) {
+      var pU, aU;
       let {
-        pack: cD,
-        close: uD
-      } = DD;
+        popup: EU,
+        placement: DU,
+        closePopup: MU
+      } = UU;
       const {
-        t: MD
-      } = (0, ID.H)(), {
-        userContext: AD
-      } = (0, FD.d)(), PD = kD.b[cD], ND = null !== (ED = null === (aD = (0, TD.i)((0, TD.c)(cD))) || void 0 === aD ? void 0 : aD.price) && void 0 !== ED ? ED : null, GD = (0, vD.w)(cD, AD.getOwnedCosmeticPacks()), tD = (0, VD.k)(cD);
-      return (0, wD.jsxs)("div", {
-        className: mD()("LobbyPromo", `LobbyPromo-${PD.tier}`),
-        children: [(0, wD.jsx)(CD.l, {
-          className: "LobbyPromoExit",
-          onClick: uD
-        }), (0, wD.jsxs)("div", {
-          className: "LobbyPromoArt",
-          children: [(0, wD.jsx)("div", {
-            className: "LobbyPromoGlow"
-          }), tD && (0, wD.jsx)("img", {
-            className: "LobbyPromoFigure",
-            src: tD,
-            alt: PD.displayName,
-            draggable: !1
-          })]
-        }), (0, wD.jsxs)("div", {
-          className: "LobbyPromoInfo",
-          children: [(0, wD.jsx)(WD.e, {
-            tier: PD.tier,
-            className: "LobbyPromoTier"
-          }), (0, wD.jsx)("h2", {
-            className: "LobbyPromoName",
-            children: PD.displayName
-          }), (0, wD.jsx)(jD.e, {
-            pack: cD,
-            className: "LobbyPromoPerks",
-            withAura: !0
-          }), GD ? (0, wD.jsxs)("div", {
-            className: "LobbyPromoOwned",
-            children: [(0, wD.jsx)(yD.e, {
-              name: "check"
-            }), " ", MD("general:owned")]
-          }) : null !== ND && (0, wD.jsx)("div", {
-            className: "LobbyPromoBuy",
-            children: (0, wD.jsxs)(CD.m, {
-              padDefaultFocus: !0,
+        t: FU
+      } = (0, nU.J)(), {
+        userContext: PU
+      } = (0, CU.d)(), IU = (0, fU.f)(), ZU = PU.getPlayerRanks().includes(dU.e.rank), xU = (0, XU.useRef)(ZU), [zU, YU] = (0, XU.useState)(vU.subscriptionsSold), GU = IU && (0, vU.subscriptionsSold)() && zU, SU = null !== (pU = EU.noteKey) && void 0 !== pU ? pU : IU ? LU(EU) : null, iU = IU && (0, HU.i)(dU.e.id, Date.now()), jU = (0, TU.h)(iU && GU), eU = (0, TU.g)(IU), QU = BU(EU.benefit, DU), tU = IU ? GU || !iU ? "cancel" : "content" : "confirm";
+
+      function JU() {
+        const UU = sU.k.id;
+        (0, RU.e)(MU, {
+          productId: UU,
+          logIn: (UU, pU) => {
+            (0, qU.o)(EU.benefit, QU), (0, AU.g)(UU, pU)
+          },
+          source: QU,
+          doneValue: "self:superRank",
+          pointerKey: "rankBenefitBuy",
+          failedPointerKey: "rankBenefitBuyFailed",
+          onRefused: pU => {
+            pU === hU.h.rankTierNotSold && (0, lU.b)(UU)
+          }
+        })
+      }
+      return (0, XU.useEffect)((() => {
+        ZU && !xU.current && MU(), xU.current = ZU
+      }), [ZU, MU]), (0, uU.jsxs)(KU.i, {
+        className: "RankBenefitPopup",
+        title: EU.titleKey,
+        subtitle: IU ? EU.textKey : null !== (aU = EU.textKeyNoPurchase) && void 0 !== aU ? aU : EU.textKey,
+        textOpts: {
+          title: EU.params,
+          subtitle: EU.params
+        },
+        confirm: IU ? void 0 : {
+          text: "general:ok",
+          onClick: MU
+        },
+        padStartsOn: tU,
+        cancel: IU ? {
+          text: "rankBenefit:notNow",
+          onClick: MU
+        } : void 0,
+        footer: IU && (0, uU.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            MU(), (0, qU.o)(EU.benefit, QU)
+          },
+          children: FU("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, uU.jsx)(WU.e, {
+          className: "RankBenefitPopupLogo"
+        }), EU.details && (0, uU.jsx)("ul", {
+          className: cU()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: EU.details.length > NU
+          }),
+          children: EU.details.map((UU => (0, uU.jsx)("li", {
+            children: UU
+          }, UU)))
+        }), SU && (0, uU.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: FU(SU, EU.params)
+        }), IU && (0, uU.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, uU.jsx)(rU.e, {
+            onOfferedChange: YU,
+            gold: !0,
+            source: QU,
+            inPopup: !0,
+            lapsed: EU.lapsed,
+            prefetch: !0
+          }), jU && (0, uU.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, uU.jsx)(TU.c, {
+              days: sU.k.product.days,
+              price: sU.k.price,
+              inPopup: !0,
+              onClick: JU
+            })
+          }), iU && !jU && (0, uU.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, uU.jsxs)(bU.e, {
+              className: cU()({
+                GemSalientB: eU
+              }),
+              padDefaultFocus: "content" === tU,
               touchPressOn: "pointerup",
-              onClick: function() {
-                (0, nD.reportAnalyticsClick)({
-                  id: "lobby_promo.buy",
-                  value: cD
-                }), (0, eD.e)(uD, {
-                  productId: (0, TD.c)(cD),
-                  logIn: (DD, ED) => {
-                    (0, bD.s)({
-                      mode: "self",
-                      source: "lobbyPromo",
-                      openItem: cD,
-                      highlight: cD
-                    }), (0, sD.h)(DD, ED)
-                  },
-                  source: "lobbyPromo",
-                  doneValue: `self:${cD}`,
-                  pointerKey: "lobbyPromoBuy",
-                  failedPointerKey: "lobbyPromoBuyFailed"
-                })
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
               },
-              children: [(0, wD.jsxs)("span", {
-                className: "LobbyPromoBuyLabel",
-                children: [MD("general:buy"), " \xb7"]
-              }), (0, wD.jsx)(SD.f, {
-                amount: ND
+              onClick: JU,
+              children: [(0, uU.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: FU("store:buyDays", {
+                  days: sU.k.product.days
+                })
+              }), (0, uU.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, uU.jsx)(VU.j, {
+                  amount: sU.k.price
+                })]
               })]
             })
           })]
@@ -107,74 +192,72 @@ export const modules = {
       })
     }
 
-    function PD(DD) {
-      if (null !== MD) return;
-      (0, nD.reportAnalyticsClick)({
-        id: "lobby_promo.shown",
-        value: DD
+    function SU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const aU = xU(UU, YU, fU.e);
+      if ("open" !== aU.kind) return void("line" === aU.kind && zU(aU.line));
+      YU = UU.benefit, (0, DU.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: UU.benefit
       });
-      const ED = uD.NotificationProvider.showCustomPopup({
-        body: ED => (0, wD.jsx)(AD, {
-          pack: DD,
-          close: ED
+      MU.NotificationProvider.showCustomPopup({
+        body: aU => (0, uU.jsx)(GU, {
+          popup: UU,
+          placement: pU,
+          closePopup: aU
         }),
-        middleScreenPopupClassName: "LobbyPromoPanel",
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
         disableExitButton: !0,
-        unlockPointerKey: "lobbyPromo"
-      });
-      MD = ED, ED.getResult().finally((() => {
-        MD === ED && (MD = null)
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        YU = null
       }))
     }
-
-    function ND() {
-      var DD;
-      null === (DD = MD) || void 0 === DD || DD.tearDownNotification()
-    }
   },
-  14303: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => ID
+  14433: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => vU
     });
-    var cD = aD(2040),
-      mD = aD(1645),
-      kD = aD(1870),
-      TD = aD(5435),
-      vD = aD(5518),
-      nD = aD(5748);
-    let sD = !1;
+    var EU = aU(2038),
+      cU = aU(1705),
+      XU = aU(1897),
+      dU = aU(5559),
+      HU = aU(5647),
+      sU = aU(5863);
+    let hU = !1;
+    async function DU(UU) {
+      let {
+        productId: pU,
+        logIn: aU,
+        source: DU,
+        doneValue: vU,
+        pointerKey: AU,
+        failedPointerKey: nU,
+        onRefused: MU
+      } = UU;
+      hU = !0;
+      try {
+        const UU = await (0, HU.f)(pU, null, aU, DU);
+        if (!UU) return;
+        const cU = await dU.premiumCurrencyWalletStore.purchase(pU, null, UU, DU);
+        if (null !== cU) return null === MU || void 0 === MU || MU(cU), void XU.NotificationProvider.showAlertPopup({
+          title: cU,
+          confirmText: "general:ok",
+          unlockPointerKey: nU
+        });
+        (0, EU.reportAnalyticsClick)({
+          id: "store.purchase_done",
+          value: vU
+        }), (0, sU.b)(pU)
+      } finally {
+        hU = !1, (0, cU.w)(AU)
+      }
+    }
 
-    function ID(DD, ED) {
-      sD ? DD() : ((0, mD.v)(ED.pointerKey), DD(), async function(DD) {
-        let {
-          productId: ED,
-          logIn: aD,
-          source: ID,
-          doneValue: uD,
-          pointerKey: yD,
-          failedPointerKey: SD,
-          onRefused: CD
-        } = DD;
-        sD = !0;
-        try {
-          const DD = await (0, vD.g)(ED, null, aD, ID);
-          if (!DD) return;
-          const mD = await TD.premiumCurrencyWalletStore.purchase(ED, null, DD, ID);
-          if (null !== mD) return null === CD || void 0 === CD || CD(mD), void kD.NotificationProvider.showAlertPopup({
-            title: mD,
-            confirmText: "general:ok",
-            unlockPointerKey: SD
-          });
-          (0, cD.reportAnalyticsClick)({
-            id: "store.purchase_done",
-            value: uD
-          }), (0, nD.e)(ED)
-        } finally {
-          sD = !1, (0, mD.s)(yD)
-        }
-      }(ED))
+    function vU(UU, pU) {
+      hU ? UU() : ((0, cU.A)(pU.pointerKey), UU(), DU(pU))
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

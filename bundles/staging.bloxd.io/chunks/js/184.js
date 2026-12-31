@@ -1,690 +1,699 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  39819: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      MetaInventoryTutorial: () => qD
+  40085: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      MetaInventoryTutorial: () => YU
     });
-    aD(10734);
-    var cD = aD(70),
-      mD = aD(85),
-      kD = aD(2092),
-      TD = aD(25),
-      vD = aD(13616),
-      nD = aD(1522),
-      sD = aD(2012),
-      ID = aD(1883),
-      uD = aD(39822),
-      yD = aD(1454),
-      SD = aD(7418),
-      CD = aD(442),
-      FD = aD(1407),
-      jD = aD(1415),
-      VD = aD(1870),
-      eD = aD(5351);
+    aU(10845);
+    var EU = aU(76),
+      cU = aU(89),
+      XU = aU(2082),
+      dU = aU(28),
+      HU = aU(13796),
+      sU = aU(1609),
+      hU = aU(2018),
+      DU = aU(1906),
+      vU = aU(40092),
+      AU = aU(1482),
+      nU = aU(7481),
+      MU = aU(467),
+      KU = aU(1428),
+      VU = aU(1436),
+      bU = aU(1897),
+      CU = aU(5467);
 
-    function bD() {
-      const DD = (0, FD.p)();
-      if (function() {
-          const [DD, ED] = (0, cD.useState)((() => VD.NotificationProvider.hasPopup()));
-          return (0, cD.useEffect)((() => {
-            const DD = () => {
-              ED(VD.NotificationProvider.hasPopup())
-            };
-            return DD(), VD.NotificationProvider.subscribePopupChanges(DD)
-          }), []), DD
-        }()) return "other";
-      if (0 === DD.length) return null;
-      if ((0, jD.m)(DD)) return "hub";
-      const ED = (0, jD.y)(DD);
-      return ED === CD.p.SETTINGS ? "settings" : ED === CD.p.SEASON_PASS && (0, eD.G)() ? "blockPass" : "other"
+    function rU() {
+      const [UU, pU] = (0, EU.useState)((() => bU.NotificationProvider.hasPopup()));
+      return (0, EU.useEffect)((() => {
+        const UU = () => {
+          pU(bU.NotificationProvider.hasPopup())
+        };
+        return UU(), bU.NotificationProvider.subscribePopupChanges(UU)
+      }), []), UU
     }
-    var WD = aD(8251),
-      wD = aD(1435);
-    const MD = {
+
+    function TU() {
+      const UU = (0, KU.n)();
+      if (rU()) return "other";
+      if (0 === UU.length) return null;
+      if ((0, VU.r)(UU)) return "hub";
+      const pU = (0, VU.B)(UU);
+      return pU === MU.t.SETTINGS ? "settings" : pU === MU.t.SEASON_PASS && (0, CU.B)() ? "blockPass" : "other"
+    }
+    var fU = aU(8400),
+      WU = aU(1455);
+    const qU = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      AD = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      PD = ".PauseMenuHub .PauseMenuSettings",
-      ND = ".EverythingMenuCloseButton",
-      GD = ".AccountSettingsViewProfile",
-      tD = '[data-menu-tab="account"]',
-      KD = ".MenuBarTabsDropdown",
-      HD = "[data-meta-inventory-row]";
-    let QD = !1;
+      lU = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      RU = ".PauseMenuHub .PauseMenuSettings",
+      FU = ".EverythingMenuCloseButton",
+      PU = ".AccountSettingsViewProfile",
+      IU = '[data-menu-tab="account"]',
+      ZU = ".MenuBarTabsDropdown",
+      xU = "[data-meta-inventory-row]";
+    let zU = !1;
 
-    function rD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const aD of document.querySelectorAll(DD)) {
-        const DD = aD.getBoundingClientRect(),
-          cD = DD.width > 0 && DD.height > 0 && (ED || DD.bottom > 0 && DD.right > 0 && DD.top < window.innerHeight && DD.left < window.innerWidth),
-          mD = "function" !== typeof aD.checkVisibility || aD.checkVisibility({
+    function BU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const aU of document.querySelectorAll(UU)) {
+        const UU = aU.getBoundingClientRect(),
+          EU = UU.width > 0 && UU.height > 0 && (pU || UU.bottom > 0 && UU.right > 0 && UU.top < window.innerHeight && UU.left < window.innerWidth),
+          cU = "function" !== typeof aU.checkVisibility || aU.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (cD && mD) return aD
+        if (EU && cU) return aU
       }
       return null
     }
 
-    function qD() {
-      var DD;
-      const {
-        t: ED
-      } = (0, nD.H)(), {
-        userContext: aD
-      } = (0, yD.d)(), CD = (0, eD.E)(aD), {
-        pathname: FD
-      } = (0, kD.o)(), {
-        gameState: jD
-      } = (0, TD.n)(["gameState"]), VD = bD(), [qD, BD] = (0, cD.useState)(null), [JD, RD] = (0, cD.useState)(!1), XD = (0, cD.useRef)(null), [oD, LD] = (0, cD.useState)(QD), xD = null !== (DD = null === CD || void 0 === CD ? void 0 : CD.items[CD.items.length - 1]) && void 0 !== DD ? DD : null, iD = !oD && null !== CD && !CD.tutorialSeen && null !== xD && "landingPage" === jD && FD !== WD.b && "other" !== VD;
-      (0, cD.useEffect)((() => {
-        if (BD(null), RD(!1), !iD) return;
-        let DD = 0;
-        const ED = () => {
-          const ED = function(DD) {
-            var ED;
-            if ("blockPass" === DD) {
-              const DD = rD(ND, !0);
-              return DD && {
-                element: DD,
-                step: "blockPassExit"
-              }
-            }
-            if ("hub" === DD) {
-              const DD = rD(PD, !0);
-              return DD && {
-                element: DD,
-                step: "hubSettings"
-              }
-            }
-            if ("settings" === DD) {
-              var aD;
-              const DD = rD(GD, !0);
-              if (DD) return {
-                element: DD,
-                step: "viewProfile"
-              };
-              const ED = null !== (aD = rD(tD, !0)) && void 0 !== aD ? aD : rD(KD, !0);
-              return ED && {
-                element: ED,
-                step: "accountTab"
-              }
-            }
-            const cD = rD(HD, !0);
-            if (cD) return {
-              element: cD,
-              step: "row"
-            };
-            const mD = rD(AD);
-            return mD && {
-              element: null !== (ED = mD.closest("[data-pad-reticle-box]")) && void 0 !== ED ? ED : mD,
-              step: "opener"
-            }
-          }(VD);
-          BD((DD => null !== DD && null !== ED && DD.element === ED.element && DD.step === ED.step ? DD : ED)), DD++, null === ED && DD >= 6 && RD(!0)
-        };
-        ED();
-        const aD = setInterval(ED, 500);
-        return () => {
-          clearInterval(aD)
+    function uU(UU) {
+      var pU;
+      if ("blockPass" === UU) {
+        const UU = BU(FU, !0);
+        return UU && {
+          element: UU,
+          step: "blockPassExit"
         }
-      }), [iD, VD, FD]);
-      const zD = iD && null !== xD && (null !== qD || null === qD && JD && null === VD),
-        fD = null === qD || "row" === qD.step,
-        lD = fD ? () => {
-          (0, eD.j)(aD, !0)
+      }
+      if ("hub" === UU) {
+        const UU = BU(RU, !0);
+        return UU && {
+          element: UU,
+          step: "hubSettings"
+        }
+      }
+      if ("settings" === UU) {
+        var aU;
+        const UU = BU(PU, !0);
+        if (UU) return {
+          element: UU,
+          step: "viewProfile"
+        };
+        const pU = null !== (aU = BU(IU, !0)) && void 0 !== aU ? aU : BU(ZU, !0);
+        return pU && {
+          element: pU,
+          step: "accountTab"
+        }
+      }
+      const EU = BU(xU, !0);
+      if (EU) return {
+        element: EU,
+        step: "row"
+      };
+      const cU = BU(lU);
+      return cU && {
+        element: null !== (pU = cU.closest("[data-pad-reticle-box]")) && void 0 !== pU ? pU : cU,
+        step: "opener"
+      }
+    }
+
+    function YU() {
+      var UU;
+      const {
+        t: pU
+      } = (0, sU.J)(), {
+        userContext: aU
+      } = (0, AU.d)(), MU = (0, CU.z)(aU), {
+        pathname: KU
+      } = (0, XU.u)(), {
+        gameState: VU
+      } = (0, dU.o)(["gameState"]), bU = TU(), [rU, lU] = (0, EU.useState)(null), [RU, FU] = (0, EU.useState)(!1), PU = (0, EU.useRef)(null), [IU, ZU] = (0, EU.useState)(zU), xU = null !== (UU = null === MU || void 0 === MU ? void 0 : MU.items[MU.items.length - 1]) && void 0 !== UU ? UU : null, BU = !IU && null !== MU && !MU.tutorialSeen && null !== xU && "landingPage" === VU && KU !== fU.b && "other" !== bU;
+      (0, EU.useEffect)((() => {
+        if (lU(null), FU(!1), !BU) return;
+        let UU = 0;
+        const pU = () => {
+          const pU = uU(bU);
+          lU((UU => null !== UU && null !== pU && UU.element === pU.element && UU.step === pU.step ? UU : pU)), UU++, null === pU && UU >= 6 && FU(!0)
+        };
+        pU();
+        const aU = setInterval(pU, 500);
+        return () => {
+          clearInterval(aU)
+        }
+      }), [BU, bU, KU]);
+      const YU = BU && null !== xU && (null !== rU || null === rU && RU && null === bU),
+        NU = null === rU || "row" === rU.step,
+        LU = NU ? () => {
+          (0, CU.k)(aU, !0)
         } : () => {
-          QD = !0, LD(!0)
+          zU = !0, ZU(!0)
         },
-        hD = null !== qD && "blockPassExit" === qD.step;
-      if ((0, vD.u)("popup", XD, lD, zD && !hD), !zD) return null;
-      let YD;
-      YD = null === qD ? `${ED(MD[xD.kind])} ${ED("metaInventory:tutorialWhere")}` : "opener" === qD.step ? `${ED(MD[xD.kind])} ${ED("metaInventory:tutorialOpener")}` : "blockPassExit" === qD.step ? `${ED(MD.xpBoost)} ${ED("metaInventory:tutorialOpener")}` : "hubSettings" === qD.step ? ED("metaInventory:tutorialOpener") : "accountTab" === qD.step ? ED("metaInventory:tutorialAccount") : "viewProfile" === qD.step ? ED("metaInventory:tutorialViewProfile") : ED("metaInventory:tutorialRow");
-      const UD = (0, wD.jsxs)(wD.Fragment, {
-        children: [(0, wD.jsxs)("div", {
+        GU = null !== rU && "blockPassExit" === rU.step;
+      if ((0, HU.n)("popup", PU, LU, YU && !GU), !YU) return null;
+      let SU;
+      SU = null === rU ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialWhere")}` : "opener" === rU.step ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialOpener")}` : "blockPassExit" === rU.step ? `${pU(qU.xpBoost)} ${pU("metaInventory:tutorialOpener")}` : "hubSettings" === rU.step ? pU("metaInventory:tutorialOpener") : "accountTab" === rU.step ? pU("metaInventory:tutorialAccount") : "viewProfile" === rU.step ? pU("metaInventory:tutorialViewProfile") : pU("metaInventory:tutorialRow");
+      const iU = (0, WU.jsxs)(WU.Fragment, {
+        children: [(0, WU.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== qD && (0, wD.jsx)(SD.b, {}), (0, wD.jsx)("span", {
-            children: YD
+          children: [null !== rU && (0, WU.jsx)(nU.e, {}), (0, WU.jsx)("span", {
+            children: SU
           })]
-        }), (0, wD.jsx)("div", {
+        }), (0, WU.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, wD.jsx)(sD.i, {
+          children: (0, WU.jsx)(hU.e, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: lD,
-            children: ED(fD ? "tutorial:done" : "metaInventory:later")
+            onClick: LU,
+            children: pU(NU ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === qD ? (0, mD.createPortal)((0, wD.jsx)("div", {
+      return null === rU ? (0, cU.createPortal)((0, WU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, wD.jsxs)("div", {
-          ref: XD,
+        children: (0, WU.jsxs)("div", {
+          ref: PU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, wD.jsx)(SD.b, {
+          children: [(0, WU.jsx)(nU.e, {
             className: "MetaInventoryTutorialIcon"
-          }), UD]
+          }), iU]
         })
-      }), (0, ID.k)()) : (0, wD.jsx)(uD.h, {
-        target: qD.element,
-        placement: "row" === qD.step ? "top" : "accountTab" === qD.step ? "bottom-start" : "bottom",
-        boxRef: XD,
-        spotlight: !hD,
-        children: UD
+      }), (0, DU.j)()) : (0, WU.jsx)(vU.f, {
+        target: rU.element,
+        placement: "row" === rU.step ? "top" : "accountTab" === rU.step ? "bottom-start" : "bottom",
+        boxRef: PU,
+        spotlight: !GU,
+        children: iU
       })
     }
   },
-  39822: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => PD,
-      h: () => MD,
-      k: () => AD,
-      m: () => CD
+  40092: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => RU,
+      f: () => qU,
+      g: () => lU,
+      j: () => MU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(70),
-      TD = aD(85),
-      vD = aD(1885),
-      nD = aD(2012),
-      sD = aD(1883),
-      ID = aD(1606),
-      uD = aD(1522),
-      yD = aD(39829),
-      SD = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(89),
+      HU = aU(1910),
+      sU = aU(2018),
+      hU = aU(1906),
+      DU = aU(1673),
+      vU = aU(1609),
+      AU = aU(40095),
+      nU = aU(1455);
 
-    function CD(DD) {
-      const [ED, aD] = (0, kD.useState)((() => (0, yD.o)(DD)));
-      return (0, kD.useEffect)((() => (aD((0, yD.o)(DD)), (0, yD.N)((() => {
-        aD((0, yD.o)(DD))
-      })))), [DD]), ED
+    function MU(UU) {
+      const [pU, aU] = (0, XU.useState)((() => (0, AU.m)(UU)));
+      return (0, XU.useEffect)((() => (aU((0, AU.m)(UU)), (0, AU.O)((() => {
+        aU((0, AU.m)(UU))
+      })))), [UU]), pU
     }
 
-    function FD(DD, ED) {
-      "function" === typeof DD ? DD(ED) : DD && (DD.current = ED)
+    function KU(UU, pU) {
+      "function" === typeof UU ? UU(pU) : UU && (UU.current = pU)
     }
 
-    function jD(DD) {
+    function VU(UU) {
       let {
-        tutorial: ED,
-        step: aD,
-        enabled: cD = !0
-      } = DD;
-      const mD = CD(ED);
-      return cD && mD === aD
+        tutorial: pU,
+        step: aU,
+        enabled: EU = !0
+      } = UU;
+      const cU = MU(pU);
+      return EU && cU === aU
     }
 
-    function VD(DD, ED) {
-      const aD = (0, yD.r)(DD),
-        cD = aD.indexOf(ED);
-      return !aD.slice(cD + 1).some((ED => (0, yD.x)(DD, ED)))
+    function bU(UU, pU) {
+      const aU = (0, AU.o)(UU),
+        EU = aU.indexOf(pU);
+      return !aU.slice(EU + 1).some((pU => (0, AU.y)(UU, pU)))
     }
 
-    function eD(DD, ED, aD, cD) {
+    function CU(UU, pU, aU, EU) {
       let {
-        tutorial: mD,
-        step: kD,
-        waitForClick: TD = !1,
-        onPrevious: vD
-      } = DD;
-      const nD = ED && (0, yD.t)(mD, kD),
-        sD = ED && !VD(mD, kD),
-        uD = TD ? cD : aD;
-      let SD = null;
-      nD ? SD = () => {
-        null === vD || void 0 === vD || vD(), (0, yD.s)(mD, kD)
-      } : sD && (SD = () => {
-        (0, yD.k)(mD)
-      }), (0, ID.v)("popup", null !== uD && void 0 !== uD ? uD : aD, SD, ED && null !== uD, null, nD ? void 0 : "controller:menusSkipTutorial")
+        tutorial: cU,
+        step: XU,
+        waitForClick: dU = !1,
+        onPrevious: HU
+      } = UU;
+      const sU = pU && (0, AU.u)(cU, XU),
+        hU = pU && !bU(cU, XU),
+        vU = dU ? EU : aU;
+      let nU = null;
+      sU ? nU = () => {
+        null === HU || void 0 === HU || HU(), (0, AU.s)(cU, XU)
+      } : hU && (nU = () => {
+        (0, AU.l)(cU)
+      }), (0, DU.x)("popup", null !== vU && void 0 !== vU ? vU : aU, nU, pU && null !== vU, null, sU ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function bD(DD) {
+    function rU(UU) {
       let {
-        tutorial: ED,
-        step: aD,
-        text: cD,
-        waitForClick: mD = !1,
-        onPrevious: kD
-      } = DD;
+        tutorial: pU,
+        step: aU,
+        text: EU,
+        waitForClick: cU = !1,
+        onPrevious: XU
+      } = UU;
       const {
-        t: TD
-      } = (0, uD.H)(), vD = VD(ED, aD);
-      return (0, SD.jsxs)(SD.Fragment, {
-        children: [(0, SD.jsx)("div", {
+        t: dU
+      } = (0, vU.J)(), HU = bU(pU, aU);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialStepText",
-          children: cD
-        }), (0, SD.jsxs)("div", {
+          children: EU
+        }), (0, nU.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, yD.t)(ED, aD) && (0, SD.jsx)(nD.i, {
+          children: [(0, AU.u)(pU, aU) && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === kD || void 0 === kD || kD(), (0, yD.s)(ED, aD)
+              null === XU || void 0 === XU || XU(), (0, AU.s)(pU, aU)
             },
-            children: TD("tutorial:back")
-          }), !mD && (0, SD.jsx)(nD.h, {
+            children: dU("tutorial:back")
+          }), !cU && (0, nU.jsx)(sU.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, yD.f)(aD)
+              (0, AU.i)(aU)
             },
             padDefaultFocus: !0,
-            children: TD(vD ? "tutorial:done" : "tutorial:next")
-          }), !vD && (0, SD.jsx)(nD.i, {
+            children: dU(HU ? "tutorial:done" : "tutorial:next")
+          }), !HU && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, yD.k)(ED)
+              (0, AU.l)(pU)
             },
-            children: TD("tutorial:skip")
+            children: dU("tutorial:skip")
           })]
         })]
       })
     }
-    const WD = 6;
+    const TU = 6;
 
-    function wD(DD) {
+    function fU(UU, pU) {
+      const [aU, EU] = (0, XU.useState)(null);
+      return (0, XU.useEffect)((() => {
+        if (!pU || !UU) return void EU(null);
+        let aU = 0,
+          cU = null;
+        const XU = () => {
+          const pU = UU.getBoundingClientRect();
+          cU && pU.left === cU.left && pU.top === cU.top && pU.width === cU.width && pU.height === cU.height || (cU = pU, EU(pU)), aU = requestAnimationFrame(XU)
+        };
+        return XU(), () => {
+          cancelAnimationFrame(aU)
+        }
+      }), [UU, pU]), aU
+    }
+
+    function WU(UU) {
       let {
-        rect: ED,
-        margin: aD
-      } = DD;
-      const cD = Math.max(0, ED.top - aD),
-        mD = ED.bottom + aD,
-        kD = Math.max(0, ED.left - aD),
-        TD = ED.right + aD;
-      return (0, SD.jsxs)(SD.Fragment, {
-        children: [(0, SD.jsx)("div", {
+        rect: pU,
+        margin: aU
+      } = UU;
+      const EU = Math.max(0, pU.top - aU),
+        cU = pU.bottom + aU,
+        XU = Math.max(0, pU.left - aU),
+        dU = pU.right + aU;
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: cD
+            height: EU
           }
-        }), (0, SD.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: mD,
+            top: cU,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, SD.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: cD,
+            top: EU,
             left: 0,
-            width: kD,
-            height: mD - cD
+            width: XU,
+            height: cU - EU
           }
-        }), (0, SD.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: cD,
-            left: TD,
+            top: EU,
+            left: dU,
             right: 0,
-            height: mD - cD
+            height: cU - EU
           }
         })]
       })
     }
 
-    function MD(DD) {
+    function qU(UU) {
       let {
-        target: ED,
-        placement: aD,
-        boxRef: cD,
-        className: nD,
-        spotlight: ID = !0,
-        spotlightMargin: uD = WD,
-        children: yD
-      } = DD;
+        target: pU,
+        placement: aU,
+        boxRef: EU,
+        className: sU,
+        spotlight: DU = !0,
+        spotlightMargin: vU = TU,
+        children: AU
+      } = UU;
       const {
-        getArrowProps: CD,
-        getTooltipProps: FD,
-        setTooltipRef: jD,
-        setTriggerRef: VD,
-        update: eD
-      } = (0, vD.c)({
-        placement: aD,
+        getArrowProps: MU,
+        getTooltipProps: KU,
+        setTooltipRef: VU,
+        setTriggerRef: bU,
+        update: CU
+      } = (0, HU.b)({
+        placement: aU,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, uD]
+        offset: [0, vU]
       });
-      (0, kD.useLayoutEffect)((() => {
-        VD(ED)
-      }), [ED, VD]);
-      const bD = function(DD, ED) {
-        const [aD, cD] = (0, kD.useState)(null);
-        return (0, kD.useEffect)((() => {
-          if (!ED || !DD) return void cD(null);
-          let aD = 0,
-            mD = null;
-          const kD = () => {
-            const ED = DD.getBoundingClientRect();
-            mD && ED.left === mD.left && ED.top === mD.top && ED.width === mD.width && ED.height === mD.height || (mD = ED, cD(ED)), aD = requestAnimationFrame(kD)
-          };
-          return kD(), () => {
-            cancelAnimationFrame(aD)
-          }
-        }), [DD, ED]), aD
-      }(ED, ID);
-      (0, kD.useEffect)((() => {
-        null === eD || void 0 === eD || eD()
-      }), [bD, eD]), (0, kD.useEffect)((() => {
-        if (ID || !ED || !eD) return;
-        const DD = new ResizeObserver((() => {
-          eD()
+      (0, XU.useLayoutEffect)((() => {
+        bU(pU)
+      }), [pU, bU]);
+      const rU = fU(pU, DU);
+      (0, XU.useEffect)((() => {
+        null === CU || void 0 === CU || CU()
+      }), [rU, CU]), (0, XU.useEffect)((() => {
+        if (DU || !pU || !CU) return;
+        const UU = new ResizeObserver((() => {
+          CU()
         }));
-        return DD.observe(ED), ED.parentElement && DD.observe(ED.parentElement), () => {
-          DD.disconnect()
+        return UU.observe(pU), pU.parentElement && UU.observe(pU.parentElement), () => {
+          UU.disconnect()
         }
-      }), [ED, ID, eD]), (0, kD.useEffect)((() => {
-        ID && (null === ED || void 0 === ED || ED.scrollIntoView({
+      }), [pU, DU, CU]), (0, XU.useEffect)((() => {
+        DU && (null === pU || void 0 === pU || pU.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [ED, ID]);
-      const MD = (0, kD.useCallback)((DD => {
-        jD(DD), cD && (cD.current = DD)
-      }), [jD, cD]);
-      return (0, TD.createPortal)((0, SD.jsxs)(SD.Fragment, {
-        children: [bD && (0, SD.jsx)(wD, {
-          rect: bD,
-          margin: uD
-        }), (0, SD.jsxs)("div", {
-          ref: MD,
-          ...FD({
-            className: mD()("tooltip-container SmallTextLight TutorialStep", nD)
+      }), [pU, DU]);
+      const qU = (0, XU.useCallback)((UU => {
+        VU(UU), EU && (EU.current = UU)
+      }), [VU, EU]);
+      return (0, dU.createPortal)((0, nU.jsxs)(nU.Fragment, {
+        children: [rU && (0, nU.jsx)(WU, {
+          rect: rU,
+          margin: vU
+        }), (0, nU.jsxs)("div", {
+          ref: qU,
+          ...KU({
+            className: cU()("tooltip-container SmallTextLight TutorialStep", sU)
           }),
-          children: [yD, (0, SD.jsx)("div", {
-            ...CD({
+          children: [AU, (0, nU.jsx)("div", {
+            ...MU({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, sD.k)())
+      }), (0, hU.j)())
     }
-    const AD = (0, kD.forwardRef)((function(DD, ED) {
+    const lU = (0, XU.forwardRef)((function(UU, pU) {
       let {
-        placement: aD = "right",
-        children: cD,
-        ...mD
-      } = DD;
-      const TD = jD(mD),
-        vD = (0, kD.useRef)(null),
-        nD = (0, kD.useRef)(null);
-      eD(mD, TD, vD, nD);
-      const [sD, ID] = (0, kD.useState)(null), uD = cD.ref, yD = (0, kD.useCallback)((DD => {
-        nD.current = DD, ID(DD), FD(ED, DD), FD(uD, DD)
-      }), [ED, uD]);
-      return (0, SD.jsxs)(SD.Fragment, {
-        children: [(0, kD.cloneElement)(cD, {
-          ref: yD
-        }), TD && (0, SD.jsx)(MD, {
-          target: sD,
-          placement: aD,
-          boxRef: vD,
-          children: (0, SD.jsx)(bD, {
-            ...mD
+        placement: aU = "right",
+        children: EU,
+        ...cU
+      } = UU;
+      const dU = VU(cU),
+        HU = (0, XU.useRef)(null),
+        sU = (0, XU.useRef)(null);
+      CU(cU, dU, HU, sU);
+      const [hU, DU] = (0, XU.useState)(null), vU = EU.ref, AU = (0, XU.useCallback)((UU => {
+        sU.current = UU, DU(UU), KU(pU, UU), KU(vU, UU)
+      }), [pU, vU]);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, XU.cloneElement)(EU, {
+          ref: AU
+        }), dU && (0, nU.jsx)(qU, {
+          target: hU,
+          placement: aU,
+          boxRef: HU,
+          children: (0, nU.jsx)(rU, {
+            ...cU
           })
         })]
       })
     }));
 
-    function PD(DD) {
-      const ED = jD(DD),
-        aD = (0, kD.useRef)(null);
-      return eD(DD, ED, aD, null), ED ? (0, TD.createPortal)((0, SD.jsx)("div", {
+    function RU(UU) {
+      const pU = VU(UU),
+        aU = (0, XU.useRef)(null);
+      return CU(UU, pU, aU, null), pU ? (0, dU.createPortal)((0, nU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, SD.jsx)("div", {
-          ref: aD,
+        children: (0, nU.jsx)("div", {
+          ref: aU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, SD.jsx)(bD, {
-            ...DD
+          children: (0, nU.jsx)(rU, {
+            ...UU
           })
         })
-      }), (0, sD.k)()) : null
+      }), (0, hU.j)()) : null
     }
   },
-  13616: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => SD,
-      i: () => yD,
-      m: () => mD.q,
-      o: () => mD.s,
-      s: () => mD.u,
-      u: () => mD.v
+  13796: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => MU,
+      f: () => nU,
+      g: () => cU.n,
+      j: () => cU.r,
+      k: () => cU.u,
+      n: () => cU.x
     });
-    var cD = aD(3333),
-      mD = aD(1606);
-    const kD = DD => {
-        const ED = [];
-        let aD = DD;
-        for (; aD && aD !== document.body;) {
-          const DD = getComputedStyle(aD).zIndex;
-          "auto" !== DD && ED.push(Number(DD) || 0), aD = aD.parentElement
+    var EU = aU(3384),
+      cU = aU(1673);
+    const XU = UU => {
+        const pU = [];
+        let aU = UU;
+        for (; aU && aU !== document.body;) {
+          const UU = getComputedStyle(aU).zIndex;
+          "auto" !== UU && pU.push(Number(UU) || 0), aU = aU.parentElement
         }
-        return ED.reverse()
+        return pU.reverse()
       },
-      TD = (DD, ED) => {
-        const aD = ((DD, ED) => {
-          const aD = Math.max(DD.length, ED.length);
-          for (let kD = 0; kD < aD; kD++) {
-            var cD, mD;
-            const aD = (null !== (cD = DD[kD]) && void 0 !== cD ? cD : 0) - (null !== (mD = ED[kD]) && void 0 !== mD ? mD : 0);
-            if (0 !== aD) return aD
-          }
-          return 0
-        })(kD(DD), kD(ED));
-        if (0 !== aD) return aD > 0;
-        if (DD.contains(ED)) return !1;
-        if (ED.contains(DD)) return !0;
-        const cD = DD.compareDocumentPosition(ED);
-        return !!(cD & Node.DOCUMENT_POSITION_PRECEDING) || !(cD & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      dU = (UU, pU) => {
+        const aU = Math.max(UU.length, pU.length);
+        for (let XU = 0; XU < aU; XU++) {
+          var EU, cU;
+          const aU = (null !== (EU = UU[XU]) && void 0 !== EU ? EU : 0) - (null !== (cU = pU[XU]) && void 0 !== cU ? cU : 0);
+          if (0 !== aU) return aU
+        }
+        return 0
       },
-      vD = (DD, ED) => {
-        var aD;
-        return null !== (aD = TD(DD.root, ED.root)) && void 0 !== aD ? aD : DD.order > ED.order
+      HU = (UU, pU) => {
+        const aU = dU(XU(UU), XU(pU));
+        if (0 !== aU) return aU > 0;
+        if (UU.contains(pU)) return !1;
+        if (pU.contains(UU)) return !0;
+        const EU = UU.compareDocumentPosition(pU);
+        return !!(EU & Node.DOCUMENT_POSITION_PRECEDING) || !(EU & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      nD = (DD, ED) => ED.some((ED => !ED.contains(DD) && !DD.contains(ED) && !0 === TD(ED, DD)));
-    let sD = null,
-      ID = null,
-      uD = -1;
-    const yD = () => {
-        var DD;
-        const ED = null === (DD = document.timeline) || void 0 === DD ? void 0 : DD.currentTime,
-          aD = "number" === typeof ED ? ED : null;
-        if (null !== aD && aD === ID && uD === (0, mD.e)()) return sD;
-        let kD = null;
-        const TD = [],
-          yD = [...document.querySelectorAll("[data-pad-covers]")].filter(cD.q);
-        for (const sD of (0, mD.i)()) {
-          const DD = sD.getRoot(),
-            ED = !!DD && (0, cD.q)(DD) && !nD(DD, yD);
-          if (sD.shown && !ED && TD.push(sD), sD.shown = ED, !DD || !ED) continue;
-          const aD = {
-            layer: sD,
-            root: DD,
-            order: sD.order
+      sU = (UU, pU) => {
+        var aU;
+        return null !== (aU = HU(UU.root, pU.root)) && void 0 !== aU ? aU : UU.order > pU.order
+      },
+      hU = (UU, pU) => pU.some((pU => !pU.contains(UU) && !UU.contains(pU) && !0 === HU(pU, UU)));
+    let DU = null,
+      vU = null,
+      AU = -1;
+    const nU = () => {
+        var UU;
+        const pU = null === (UU = document.timeline) || void 0 === UU ? void 0 : UU.currentTime,
+          aU = "number" === typeof pU ? pU : null;
+        if (null !== aU && aU === vU && AU === (0, cU.c)()) return DU;
+        let XU = null;
+        const dU = [],
+          HU = [...document.querySelectorAll("[data-pad-covers]")].filter(EU.p);
+        for (const DU of (0, cU.f)()) {
+          const UU = DU.getRoot(),
+            pU = !!UU && (0, EU.p)(UU) && !hU(UU, HU);
+          if (DU.shown && !pU && dU.push(DU), DU.shown = pU, !UU || !pU) continue;
+          const aU = {
+            layer: DU,
+            root: UU,
+            order: DU.order
           };
-          kD && !vD(aD, kD) || (kD = aD)
+          XU && !sU(aU, XU) || (XU = aU)
         }
-        sD = kD, ID = aD, uD = (0, mD.e)();
-        for (const cD of TD)(0, mD.m)(cD);
-        return sD
+        DU = XU, vU = aU, AU = (0, cU.c)();
+        for (const EU of dU)(0, cU.j)(EU);
+        return DU
       },
-      SD = () => {
-        const DD = yD();
-        return !(null === DD || void 0 === DD || !DD.layer.close) && (DD.layer.close(), ID = null, !0)
+      MU = () => {
+        const UU = nU();
+        return !(null === UU || void 0 === UU || !UU.layer.close) && (UU.layer.close(), vU = null, !0)
       }
   },
-  39829: (DD, ED, aD) => {
-    aD.d(ED, {
-      B: () => JD,
-      E: () => RD,
-      I: () => XD,
-      K: () => BD,
-      N: () => oD,
-      d: () => nD,
-      f: () => KD,
-      i: () => vD,
-      k: () => qD,
-      o: () => GD,
-      r: () => MD,
-      s: () => rD,
-      t: () => QD,
-      x: () => ND
+  40095: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => NU,
+      D: () => LU,
+      G: () => GU,
+      K: () => YU,
+      O: () => SU,
+      e: () => sU,
+      i: () => ZU,
+      j: () => HU,
+      l: () => uU,
+      m: () => PU,
+      o: () => WU,
+      s: () => BU,
+      u: () => zU,
+      y: () => FU
     });
-    var cD = aD(44);
-    const mD = {
+    var EU = aU(43);
+    const cU = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      kD = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      TD = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      vD = kD.filter((DD => "docsButton" !== DD)),
-      nD = TD.filter((DD => "aiHelperButton" !== DD)),
-      sD = "codeEditorTutorials",
-      ID = {
+      XU = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      dU = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      HU = XU.filter((UU => "docsButton" !== UU)),
+      sU = dU.filter((UU => "aiHelperButton" !== UU)),
+      hU = "codeEditorTutorials",
+      DU = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      uD = {
+      vU = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let yD = null,
-      SD = null;
-    const CD = new Set,
-      FD = new Set;
-    let jD = null;
-    const VD = new Set,
-      eD = new Set;
+    let AU = null,
+      nU = null;
+    const MU = new Set,
+      KU = new Set;
+    let VU = null;
+    const bU = new Set,
+      CU = new Set;
 
-    function bD() {
-      eD.forEach((DD => {
-        DD()
+    function rU() {
+      CU.forEach((UU => {
+        UU()
       }))
     }
 
-    function WD() {
-      if (!yD) {
-        const DD = cD.h.getItem(sD);
-        yD = {
+    function TU() {
+      if (!AU) {
+        const UU = EU.g.getItem(hU);
+        AU = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof DD && null !== DD ? DD : {}
+          ..."object" === typeof UU && null !== UU ? UU : {}
         }
       }
-      return yD
+      return AU
     }
 
-    function wD(DD) {
-      const ED = WD();
-      ED[DD] || (yD = {
-        ...ED,
-        [DD]: !0
-      }, cD.h.setItem(sD, yD))
+    function fU(UU) {
+      const pU = TU();
+      pU[UU] || (AU = {
+        ...pU,
+        [UU]: !0
+      }, EU.g.setItem(hU, AU))
     }
 
-    function MD(DD) {
-      return "docsOverview" === DD ? kD : "aiHelperOverview" === DD ? TD : SD ? mD[SD] : []
+    function WU(UU) {
+      return "docsOverview" === UU ? XU : "aiHelperOverview" === UU ? dU : nU ? cU[nU] : []
     }
 
-    function AD(DD) {
-      return ("worldCodeButton" !== DD || !WD().worldCodeIntroShown) && !VD.has(DD)
+    function qU(UU) {
+      return ("worldCodeButton" !== UU || !TU().worldCodeIntroShown) && !bU.has(UU)
     }
 
-    function PD(DD) {
-      var ED;
-      return (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD ? jD.stepsDone : CD
+    function lU(UU) {
+      return VU ? VU.name === UU : "welcome" === UU
     }
 
-    function ND(DD, ED) {
-      if (! function(DD) {
-          return jD ? jD.name === DD : "welcome" === DD
-        }(DD) || !AD(ED) || PD(DD).has(ED)) return !1;
-      if (jD) return !0;
-      const aD = ID[ED];
-      return aD ? !WD()[aD] || FD.has(ED) : !WD()[uD[DD]]
+    function RU(UU) {
+      var pU;
+      return (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU ? VU.stepsDone : MU
     }
 
-    function GD(DD) {
-      var ED;
-      return null !== (ED = MD(DD).find((ED => ND(DD, ED)))) && void 0 !== ED ? ED : null
+    function FU(UU, pU) {
+      if (!lU(UU) || !qU(pU) || RU(UU).has(pU)) return !1;
+      if (VU) return !0;
+      const aU = DU[pU];
+      return aU ? !TU()[aU] || KU.has(pU) : !TU()[vU[UU]]
     }
 
-    function tD(DD) {
-      var ED;
-      wD(uD[DD]), (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD && (jD = null)
+    function PU(UU) {
+      var pU;
+      return null !== (pU = WU(UU).find((pU => FU(UU, pU)))) && void 0 !== pU ? pU : null
     }
 
-    function KD(DD) {
-      const ED = (jD ? [jD.name] : ["welcome", "docsOverview"]).find((ED => GD(ED) === DD));
-      if (!ED) return;
-      PD(ED).add(DD);
-      const aD = ID[DD];
-      aD && (wD(aD), jD || FD.add(DD)), null === GD(ED) && tD(ED), bD()
+    function IU(UU) {
+      var pU;
+      fU(vU[UU]), (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU && (VU = null)
     }
 
-    function HD(DD, ED) {
-      const aD = MD(DD),
-        cD = PD(DD);
-      for (let mD = aD.indexOf(ED) - 1; mD >= 0; mD--)
-        if (cD.has(aD[mD]) && AD(aD[mD])) return aD[mD];
+    function ZU(UU) {
+      const pU = (VU ? [VU.name] : ["welcome", "docsOverview"]).find((pU => PU(pU) === UU));
+      if (!pU) return;
+      RU(pU).add(UU);
+      const aU = DU[UU];
+      aU && (fU(aU), VU || KU.add(UU)), null === PU(pU) && IU(pU), rU()
+    }
+
+    function xU(UU, pU) {
+      const aU = WU(UU),
+        EU = RU(UU);
+      for (let cU = aU.indexOf(pU) - 1; cU >= 0; cU--)
+        if (EU.has(aU[cU]) && qU(aU[cU])) return aU[cU];
       return null
     }
 
-    function QD(DD, ED) {
-      return null !== HD(DD, ED)
+    function zU(UU, pU) {
+      return null !== xU(UU, pU)
     }
 
-    function rD(DD, ED) {
-      const aD = HD(DD, ED);
-      aD && (PD(DD).delete(aD), bD())
+    function BU(UU, pU) {
+      const aU = xU(UU, pU);
+      aU && (RU(UU).delete(aU), rU())
     }
 
-    function qD(DD) {
-      tD(DD), "welcome" === DD && MD("welcome").forEach((DD => {
-        const ED = ID[DD];
-        ED && wD(ED)
-      })), bD()
+    function uU(UU) {
+      IU(UU), "welcome" === UU && WU("welcome").forEach((UU => {
+        const pU = DU[UU];
+        pU && fU(pU)
+      })), rU()
     }
 
-    function BD(DD) {
-      jD = {
-        name: DD,
+    function YU(UU) {
+      VU = {
+        name: UU,
         stepsDone: new Set
-      }, bD()
+      }, rU()
     }
 
-    function JD() {
-      (jD || 0 !== CD.size || 0 !== FD.size) && (jD = null, CD.clear(), FD.clear(), bD())
+    function NU() {
+      (VU || 0 !== MU.size || 0 !== KU.size) && (VU = null, MU.clear(), KU.clear(), rU())
     }
 
-    function RD(DD, ED) {
-      const aD = ED ? DD : SD === DD ? null : SD;
-      aD !== SD && (SD = aD, bD())
+    function LU(UU, pU) {
+      const aU = pU ? UU : nU === UU ? null : nU;
+      aU !== nU && (nU = aU, rU())
     }
 
-    function XD(DD, ED) {
-      VD.has(DD) === ED && (ED ? VD.delete(DD) : VD.add(DD), bD())
+    function GU(UU, pU) {
+      bU.has(UU) === pU && (pU ? bU.delete(UU) : bU.add(UU), rU())
     }
 
-    function oD(DD) {
-      return eD.add(DD), () => {
-        eD.delete(DD)
+    function SU(UU) {
+      return CU.add(UU), () => {
+        CU.delete(UU)
       }
     }
   },
-  10734: () => {}
+  10845: () => {}
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

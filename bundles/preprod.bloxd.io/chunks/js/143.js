@@ -1,121 +1,121 @@
 export const id = 143;
 export const ids = [143];
 export const modules = {
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8768: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1932),
+      dU = aU(2027),
+      HU = aU(6115),
+      sU = aU(871),
+      hU = aU(6086),
+      DU = aU(7324),
+      vU = aU(1455);
 
-    function em(mm) {
+    function AU(UU) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: pU,
+        defer: aU = !1
+      } = UU;
+      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        AU = (0, hU.g)(pU, EU),
+        nU = (0, HU.g)(AU, {
+          defer: aU
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        MU = void 0 !== nU.blurhash;
+      return (0, vU.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
+          className: cU()("SchematicImage", DU.h, {
+            SchematicImageFadeIn: nU.fadeIn && !MU
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, DU.f)(nU),
+          children: (0, vU.jsx)(DU.b, {
+            image: nU
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), nU.failed && (0, vU.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, vU.jsx)(XU.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8616: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => Sm
+  8752: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => FU
     });
-    Qm(8625);
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(454),
-      gm = Qm(1319),
-      Ym = Qm(715),
-      cm = Qm(1469),
-      Km = Qm(1394),
-      ym = Qm(1994),
-      em = Qm(8632),
-      Fm = Qm(1934),
-      bm = Qm(8636),
-      Vm = Qm(1949),
-      Dm = Qm(2007),
-      um = Qm(3213),
-      Pm = Qm(1835),
-      tm = Qm(1312),
-      Jm = Qm(5298),
-      Am = Qm(8645),
-      Zm = Qm(2033),
-      km = Qm(1375);
+    aU(8759);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(467),
+      HU = aU(1398),
+      sU = aU(768),
+      hU = aU(1609),
+      DU = aU(1482),
+      vU = aU(2056),
+      AU = aU(8768),
+      nU = aU(2018),
+      MU = aU(8772),
+      KU = aU(2027),
+      VU = aU(2071),
+      bU = aU(3299),
+      CU = aU(1932),
+      rU = aU(1395),
+      TU = aU(5347),
+      fU = aU(8774),
+      WU = aU(2097),
+      qU = aU(1455);
 
-    function om() {
+    function lU() {
       const {
-        t: mm
-      } = (0, cm.A)(), xm = (0, Dm.useNavigatePreserveSearch)(), Qm = (0, Jm.k)(), Xm = (0, am.useMemo)((() => [...tm.d].sort(((xm, am) => {
-        var Xm, Om;
-        const nm = (null !== (Xm = (0, Jm.b)(am, Qm)) && void 0 !== Xm ? Xm : 0) - (null !== (Om = (0, Jm.b)(xm, Qm)) && void 0 !== Om ? Om : 0);
-        return 0 !== nm ? nm : (0, Zm.q)(xm, mm).localeCompare((0, Zm.q)(am, mm))
-      }))), [Qm, mm]);
-      return (0, km.jsxs)(km.Fragment, {
-        children: [(0, km.jsx)("div", {
+        t: UU
+      } = (0, hU.J)(), pU = (0, VU.useNavigatePreserveSearch)(), aU = (0, TU.k)(), cU = (0, EU.useMemo)((() => [...rU.e].sort(((pU, EU) => {
+        var cU, XU;
+        const dU = (null !== (cU = (0, TU.e)(EU, aU)) && void 0 !== cU ? cU : 0) - (null !== (XU = (0, TU.e)(pU, aU)) && void 0 !== XU ? XU : 0);
+        return 0 !== dU ? dU : (0, WU.q)(pU, UU).localeCompare((0, WU.q)(EU, UU))
+      }))), [aU, UU]);
+      return (0, qU.jsxs)(qU.Fragment, {
+        children: [(0, qU.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, km.jsx)("h1", {
+          children: (0, qU.jsx)("h1", {
             className: "StudioPageTitle",
-            children: mm("studio:firstPartyGames")
+            children: UU("studio:firstPartyGames")
           })
-        }), (0, km.jsx)(bm.c, {
+        }), (0, qU.jsx)(MU.c, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: mm("general:game")
+            header: UU("general:game")
           }, {
             key: "ccu",
-            header: mm("studio:metricCcu")
+            header: UU("studio:metricCcu")
           }],
-          rows: Xm,
-          getRowKey: mm => mm,
-          renderRow: am => {
-            var Xm;
-            return (0, km.jsxs)("tr", {
+          rows: cU,
+          getRowKey: UU => UU,
+          renderRow: EU => {
+            var cU;
+            return (0, qU.jsxs)("tr", {
               "data-click-sound": "on",
               onClick: () => {
-                xm((0, Zm.s)((0, gm.h)(am, !0)))
+                pU((0, WU.t)((0, HU.f)(EU, !0)))
               },
-              children: [(0, km.jsx)("td", {
-                children: (0, km.jsx)(Am.f, {
-                  thumbnail: (0, km.jsx)(Am.c, {
-                    game: am
+              children: [(0, qU.jsx)("td", {
+                children: (0, qU.jsx)(fU.d, {
+                  thumbnail: (0, qU.jsx)(fU.b, {
+                    game: EU
                   }),
-                  name: (0, Zm.q)(am, mm)
+                  name: (0, WU.q)(EU, UU)
                 })
-              }), (0, km.jsx)("td", {
-                children: (0, Ym.E)(null !== (Xm = (0, Jm.b)(am, Qm)) && void 0 !== Xm ? Xm : 0)
+              }), (0, qU.jsx)("td", {
+                children: (0, sU.H)(null !== (cU = (0, TU.e)(EU, aU)) && void 0 !== cU ? cU : 0)
               })]
             })
           }
@@ -123,18 +123,22 @@ export const modules = {
       })
     }
 
-    function Sm() {
+    function RU(UU) {
+      return (0, WU.f)(UU.gamePublished, "takenDown" in UU && UU.takenDown)
+    }
+
+    function FU() {
       const {
-        t: mm
-      } = (0, cm.A)(), xm = (0, Dm.useNavigatePreserveSearch)(), {
-        userContext: Qm,
-        isUserContextUpdating: Xm
-      } = (0, Km.d)(), {
-        isCreating: tm,
-        create: Jm
-      } = (0, um.h)(), [Sm, Tm] = (0, am.useState)(null), [rm, dm] = (0, am.useState)(null), [sm, Gm] = (0, am.useState)(!1);
-      (0, am.useEffect)((() => {
-        Xm || (Gm(!1), ym.b.getPublishedGamePreviews(Qm, {
+        t: UU
+      } = (0, hU.J)(), pU = (0, VU.useNavigatePreserveSearch)(), {
+        userContext: aU,
+        isUserContextUpdating: cU
+      } = (0, DU.d)(), {
+        isCreating: rU,
+        create: TU
+      } = (0, bU.h)(), [FU, PU] = (0, EU.useState)(null), [IU, ZU] = (0, EU.useState)(null), [xU, zU] = (0, EU.useState)(!1);
+      (0, EU.useEffect)((() => {
+        cU || (zU(!1), vU.e.getPublishedGamePreviews(aU, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -144,198 +148,196 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((mm => {
-          Tm({
-            ...mm,
-            results: (0, nm.ub)(mm.results)
+        }).then((UU => {
+          PU({
+            ...UU,
+            results: (0, dU.xb)(UU.results)
           })
-        })).catch((mm => {
-          console.error("Failed to get owned published games", mm), Gm(!0)
-        })), ym.b.getOwnedUnpublishedGames(Qm).then((mm => {
-          dm(mm)
-        })).catch((mm => {
-          console.error("Failed to get owned unpublished games", mm), Gm(!0)
+        })).catch((UU => {
+          console.error("Failed to get owned published games", UU), zU(!0)
+        })), vU.e.getOwnedUnpublishedGames(aU).then((UU => {
+          ZU(UU)
+        })).catch((UU => {
+          console.error("Failed to get owned unpublished games", UU), zU(!0)
         })))
-      }), [Xm, Qm]);
-      const fm = null !== Sm && null !== rm ? [...Sm.results, ...rm] : [],
-        hm = !sm && (null === Sm || null === rm),
-        Um = !hm && !sm && 0 === fm.length,
-        Nm = !Xm && Qm.playerHasRank("developer");
-      return (0, km.jsxs)("div", {
+      }), [cU, aU]);
+      const BU = null !== FU && null !== IU ? [...FU.results, ...IU] : [],
+        uU = !xU && (null === FU || null === IU),
+        YU = !uU && !xU && 0 === BU.length,
+        NU = !cU && aU.playerHasRank("developer");
+      return (0, qU.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, km.jsxs)("div", {
+        children: [(0, qU.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, km.jsx)("h1", {
+          children: [(0, qU.jsx)("h1", {
             className: "StudioPageTitle",
-            children: mm("studio:myGames")
-          }), (0, km.jsxs)(Fm.l, {
-            onClick: Jm,
-            loading: tm,
-            children: [(0, km.jsx)(Pm.d, {
+            children: UU("studio:myGames")
+          }), (0, qU.jsxs)(nU.j, {
+            onClick: TU,
+            loading: rU,
+            children: [(0, qU.jsx)(CU.d, {
               name: "plus"
-            }), " ", mm("homePage:createCustomGame")]
+            }), " ", UU("homePage:createCustomGame")]
           })]
-        }), hm && (0, km.jsx)("div", {
+        }), uU && (0, qU.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, km.jsx)(Vm.c, {})
-        }), sm && (0, km.jsx)("div", {
+          children: (0, qU.jsx)(KU.c, {})
+        }), xU && (0, qU.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: mm("studio:failedToLoadGames")
-        }), Um && (0, km.jsx)("div", {
+          children: UU("studio:failedToLoadGames")
+        }), YU && (0, qU.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: mm("studio:noGamesYet")
-        }), !hm && !sm && !Um && (0, km.jsx)(bm.c, {
+          children: UU("studio:noGamesYet")
+        }), !uU && !xU && !YU && (0, qU.jsx)(MU.c, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: mm("general:game")
+            header: UU("general:game")
           }, {
             key: "status",
-            header: mm("general:status")
+            header: UU("general:status")
           }, {
             key: "ccu",
-            header: mm("studio:metricCcu")
+            header: UU("studio:metricCcu")
           }, {
             key: "favourites",
-            header: mm("general:favourites")
+            header: UU("general:favourites")
           }],
-          rows: fm,
-          getRowKey: mm => mm.schematicId,
-          renderRow: Qm => {
-            const am = function(mm) {
-              return (0, Zm.g)(mm.gamePublished, "takenDown" in mm && mm.takenDown)
-            }(Qm);
-            return (0, km.jsxs)("tr", {
+          rows: BU,
+          getRowKey: UU => UU.schematicId,
+          renderRow: aU => {
+            const EU = RU(aU);
+            return (0, qU.jsxs)("tr", {
               "data-click-sound": "on",
               onClick: () => {
-                var mm;
-                mm = Qm.schematicId, xm((0, Zm.s)((0, gm.e)(mm)))
+                var UU;
+                UU = aU.schematicId, pU((0, WU.t)((0, HU.d)(UU)))
               },
-              children: [(0, km.jsx)("td", {
-                children: (0, km.jsx)(Am.f, {
-                  thumbnail: (0, km.jsx)(em.c, {
-                    game: Qm
+              children: [(0, qU.jsx)("td", {
+                children: (0, qU.jsx)(fU.d, {
+                  thumbnail: (0, qU.jsx)(AU.c, {
+                    game: aU
                   }),
-                  name: Qm.name
+                  name: aU.name
                 })
-              }), (0, km.jsx)("td", {
-                children: (0, km.jsx)("span", {
-                  className: Om()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === am,
-                    StudioGameListStatusChipTakenDown: "takenDown" === am
+              }), (0, qU.jsx)("td", {
+                children: (0, qU.jsx)("span", {
+                  className: XU()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === EU,
+                    StudioGameListStatusChipTakenDown: "takenDown" === EU
                   }),
-                  children: (0, Zm.c)(mm, am)
+                  children: (0, WU.c)(UU, EU)
                 })
-              }), (0, km.jsx)("td", {
-                children: (0, Ym.E)(Qm.ccu)
-              }), (0, km.jsx)("td", {
-                children: (0, Ym.E)(Qm.favourites)
+              }), (0, qU.jsx)("td", {
+                children: (0, sU.H)(aU.ccu)
+              }), (0, qU.jsx)("td", {
+                children: (0, sU.H)(aU.favourites)
               })]
             })
           }
-        }), Nm && (0, km.jsx)(om, {})]
+        }), NU && (0, qU.jsx)(lU, {})]
       })
     }
   },
-  8645: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => cm
+  8774: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => DU,
+      d: () => hU
     });
-    var am = Qm(715),
-      Xm = Qm(1469),
-      Om = Qm(1809),
-      nm = Qm(2033),
-      gm = Qm(1375);
+    var EU = aU(768),
+      cU = aU(1609),
+      XU = aU(1906),
+      dU = aU(2097),
+      HU = aU(1455);
 
-    function Ym(mm) {
+    function sU(UU) {
       let {
-        ccu: xm
-      } = mm;
+        ccu: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Xm.A)(), nm = Qm("studio:liveCcu", {
-        players: (0, am.E)(xm)
+        t: aU
+      } = (0, cU.J)(), dU = aU("studio:liveCcu", {
+        players: (0, EU.H)(pU)
       });
-      return (0, gm.jsx)(Om.g, {
-        tooltipInner: nm,
+      return (0, HU.jsx)(XU.g, {
+        tooltipInner: dU,
         hoverOnly: !0,
-        children: (0, gm.jsx)("span", {
+        children: (0, HU.jsx)("span", {
           className: "StudioTableThumbnailCcu SmallTextBold",
           role: "img",
-          "aria-label": nm,
-          children: (0, am.E)(xm)
+          "aria-label": dU,
+          children: (0, EU.H)(pU)
         })
       })
     }
 
-    function cm(mm) {
+    function hU(UU) {
       let {
-        thumbnail: xm,
-        name: Qm,
-        ccu: am = null
-      } = mm;
-      return (0, gm.jsxs)("div", {
+        thumbnail: pU,
+        name: aU,
+        ccu: EU = null
+      } = UU;
+      return (0, HU.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, gm.jsxs)("div", {
+        children: [(0, HU.jsxs)("div", {
           className: "StudioTableThumbnail",
-          children: [xm, null !== am && (0, gm.jsx)(Ym, {
-            ccu: am
+          children: [pU, null !== EU && (0, HU.jsx)(sU, {
+            ccu: EU
           })]
-        }), (0, gm.jsx)("span", {
+        }), (0, HU.jsx)("span", {
           className: "StudioTableGameName",
-          children: Qm
+          children: aU
         })]
       })
     }
 
-    function Km(mm) {
+    function DU(UU) {
       let {
-        game: xm
-      } = mm;
-      return (0, gm.jsx)("img", {
+        game: pU
+      } = UU;
+      return (0, HU.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, nm.o)(xm),
+        src: (0, dU.p)(pU),
         alt: ""
       })
     }
   },
-  8636: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm
+  8772: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(1375);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(1455);
 
-    function gm(mm) {
+    function HU(UU) {
       let {
-        columns: xm,
-        rows: Qm,
-        getRowKey: Xm,
-        renderRow: gm,
-        className: Ym,
-        style: cm
-      } = mm;
-      return (0, nm.jsxs)("table", {
-        className: Om()("Table", Ym),
-        style: cm,
-        children: [(0, nm.jsx)("thead", {
-          children: (0, nm.jsx)("tr", {
-            children: xm.map((mm => (0, nm.jsx)("th", {
-              children: mm.header
-            }, mm.key)))
+        columns: pU,
+        rows: aU,
+        getRowKey: cU,
+        renderRow: HU,
+        className: sU,
+        style: hU
+      } = UU;
+      return (0, dU.jsxs)("table", {
+        className: XU()("Table", sU),
+        style: hU,
+        children: [(0, dU.jsx)("thead", {
+          children: (0, dU.jsx)("tr", {
+            children: pU.map((UU => (0, dU.jsx)("th", {
+              children: UU.header
+            }, UU.key)))
           })
-        }), (0, nm.jsx)("tbody", {
-          children: Qm.map(((mm, xm) => (0, nm.jsx)(am.Fragment, {
-            children: gm(mm, xm)
-          }, Xm(mm))))
+        }), (0, dU.jsx)("tbody", {
+          children: aU.map(((UU, pU) => (0, dU.jsx)(EU.Fragment, {
+            children: HU(UU, pU)
+          }, cU(UU))))
         })]
       })
     }
   },
-  8625: () => {}
+  8759: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

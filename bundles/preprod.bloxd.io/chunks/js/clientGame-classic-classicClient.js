@@ -1,35 +1,35 @@
 export const id = 14;
 export const ids = [14, 15];
 export const modules = {
-  65974: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm
+  66818: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => dU
     });
-    var am = Qm(45687);
-    const Xm = [0, 0, 0];
-    class Om {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm;
-        this.pool = mm, this.origin = xm, this.count = 0, this.free = []
+    var EU = aU(46353);
+    const cU = [0, 0, 0];
+    class XU {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cU;
+        this.pool = UU, this.origin = pU, this.count = 0, this.free = []
       }
       take() {
-        var mm;
-        const xm = null !== (mm = this.free.pop()) && void 0 !== mm ? mm : this.count++;
-        return xm >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, xm + 1)), this.hide(xm), xm
+        var UU;
+        const pU = null !== (UU = this.free.pop()) && void 0 !== UU ? UU : this.count++;
+        return pU >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, pU + 1)), this.hide(pU), pU
       }
-      release(mm) {
-        this.hide(mm), this.free.push(mm)
+      release(UU) {
+        this.hide(UU), this.free.push(UU)
       }
-      write(mm, xm, Qm, Xm) {
+      write(UU, pU, aU, cU) {
         const {
-          records: Om
+          records: XU
         } = this.pool, {
-          origin: nm
-        } = this, gm = mm * am.e;
-        Om[gm] = xm - nm[0], Om[gm + 1] = Qm - nm[1], Om[gm + 2] = Xm - nm[2], Om[gm + am.i] = 0, this.pool.markDirty(mm)
+          origin: dU
+        } = this, HU = UU * EU.b;
+        XU[HU] = pU - dU[0], XU[HU + 1] = aU - dU[1], XU[HU + 2] = cU - dU[2], XU[HU + EU.c] = 0, this.pool.markDirty(UU)
       }
-      hide(mm) {
-        this.pool.records[mm * am.e + am.i] = 1, this.pool.markDirty(mm)
+      hide(UU) {
+        this.pool.records[UU * EU.b + EU.c] = 1, this.pool.markDirty(UU)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,170 +38,170 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class nm {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.model = xm, this.initialCapacity = Qm, this.kinds = new Map, this.origin = [0, 0, 0]
+    class dU {
+      constructor(UU, pU, aU) {
+        this.api = UU, this.model = pU, this.initialCapacity = aU, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(mm) {
-        let xm = this.kinds.get(mm);
-        if (void 0 === xm) {
-          const Qm = this.api.createInstancePool({
+      kindOf(UU) {
+        let pU = this.kinds.get(UU);
+        if (void 0 === pU) {
+          const aU = this.api.createInstancePool({
             ...this.model,
-            item: mm
+            item: UU
           }, this.initialCapacity);
-          null === Qm || void 0 === Qm || Qm.setOrigin(this.origin[0], this.origin[1], this.origin[2]), xm = Qm && new Om(Qm, this.origin), this.kinds.set(mm, xm)
+          null === aU || void 0 === aU || aU.setOrigin(this.origin[0], this.origin[1], this.origin[2]), pU = aU && new XU(aU, this.origin), this.kinds.set(UU, pU)
         }
-        return xm
+        return pU
       }
-      follow(mm) {
+      follow(UU) {
         const {
-          origin: xm
+          origin: pU
         } = this;
-        if (Math.abs(mm[0] - xm[0]) <= 512 && Math.abs(mm[1] - xm[1]) <= 512 && Math.abs(mm[2] - xm[2]) <= 512) return !1;
-        xm[0] = Math.floor(mm[0]), xm[1] = Math.floor(mm[1]), xm[2] = Math.floor(mm[2]);
-        for (const Qm of this.kinds.values()) null === Qm || void 0 === Qm || Qm.pool.setOrigin(xm[0], xm[1], xm[2]);
+        if (Math.abs(UU[0] - pU[0]) <= 512 && Math.abs(UU[1] - pU[1]) <= 512 && Math.abs(UU[2] - pU[2]) <= 512) return !1;
+        pU[0] = Math.floor(UU[0]), pU[1] = Math.floor(UU[1]), pU[2] = Math.floor(UU[2]);
+        for (const aU of this.kinds.values()) null === aU || void 0 === aU || aU.pool.setOrigin(pU[0], pU[1], pU[2]);
         return !0
       }
       commit() {
-        for (const mm of this.kinds.values()) null === mm || void 0 === mm || mm.commit()
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.commit()
       }
       dispose() {
-        for (const mm of this.kinds.values()) null === mm || void 0 === mm || mm.dispose();
+        for (const UU of this.kinds.values()) null === UU || void 0 === UU || UU.dispose();
         this.kinds.clear()
       }
     }
   },
-  66001: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => Fm
+  66845: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => nU
     });
-    const am = "Pipe",
-      Xm = "Extractor Pipe",
-      Om = (new Set([am, Xm]), new Set([am, Xm, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var nm = Qm(65974);
+    const EU = "Pipe",
+      cU = "Extractor Pipe",
+      XU = (new Set([EU, cU]), new Set([EU, cU, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var dU = aU(66818);
 
-    function gm(mm) {
-      return (mm.waypoints.length - 1) / 2 * 1e3
+    function HU(UU) {
+      return (UU.waypoints.length - 1) / 2 * 1e3
     }
-    class Ym {
-      constructor(mm) {
-        this.api = mm, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new nm.d(mm, {
+    class sU {
+      constructor(UU) {
+        this.api = UU, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new dU.e(UU, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(mm) {
-        if (mm.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${mm.id} with < 2 waypoints`);
-        const xm = this.kinds.kindOf(mm.itemName);
-        if (!xm) return void(this.unshown.has(mm.itemName) || (this.unshown.add(mm.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${mm.itemName}"`)));
-        this.remove(mm.id);
-        const Qm = xm.take();
-        this.items.set(mm.id, {
-          kind: xm,
-          slot: Qm,
-          waypoints: mm.waypoints,
+      onSpawn(UU) {
+        if (UU.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${UU.id} with < 2 waypoints`);
+        const pU = this.kinds.kindOf(UU.itemName);
+        if (!pU) return void(this.unshown.has(UU.itemName) || (this.unshown.add(UU.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${UU.itemName}"`)));
+        this.remove(UU.id);
+        const aU = pU.take();
+        this.items.set(UU.id, {
+          kind: pU,
+          slot: aU,
+          waypoints: UU.waypoints,
           arrivedAtMs: performance.now(),
-          durationMs: gm(mm)
+          durationMs: HU(UU)
         })
       }
-      onEnd(mm) {
-        this.remove(mm.id)
+      onEnd(UU) {
+        this.remove(UU.id)
       }
-      qP() {
+      ZC() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const mm = performance.now();
+        const UU = performance.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [xm, Qm] of this.items) mm - Qm.arrivedAtMs > Qm.durationMs + 2e3 ? this.remove(xm) : this.write(Qm, mm);
+        for (const [pU, aU] of this.items) UU - aU.arrivedAtMs > aU.durationMs + 2e3 ? this.remove(pU) : this.write(aU, UU);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(mm) {
-        const xm = this.items.get(mm);
-        xm && (xm.kind.release(xm.slot), this.items.delete(mm))
+      remove(UU) {
+        const pU = this.items.get(UU);
+        pU && (pU.kind.release(pU.slot), this.items.delete(UU))
       }
-      write(mm, xm) {
-        const Qm = mm.waypoints.length - 1,
-          am = Math.min(1, (xm - mm.arrivedAtMs) / mm.durationMs) * Qm;
-        let Xm = Math.floor(am);
-        Xm >= Qm && (Xm = Qm - 1);
-        const Om = am - Xm,
-          [nm, gm, Ym] = mm.waypoints[Xm],
-          [cm, Km, ym] = mm.waypoints[Xm + 1];
-        mm.kind.write(mm.slot, nm + (cm - nm) * Om + .5, gm + (Km - gm) * Om + .5, Ym + (ym - Ym) * Om + .5)
+      write(UU, pU) {
+        const aU = UU.waypoints.length - 1,
+          EU = Math.min(1, (pU - UU.arrivedAtMs) / UU.durationMs) * aU;
+        let cU = Math.floor(EU);
+        cU >= aU && (cU = aU - 1);
+        const XU = EU - cU,
+          [dU, HU, sU] = UU.waypoints[cU],
+          [hU, DU, vU] = UU.waypoints[cU + 1];
+        UU.kind.write(UU.slot, dU + (hU - dU) * XU + .5, HU + (DU - HU) * XU + .5, sU + (vU - sU) * XU + .5)
       }
     }
-    const cm = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      Km = new Set(cm);
-    class ym {
+    const hU = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      DU = new Set(hU);
+    class vU {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(mm) {
-        this.api = mm, this.pipeVisualizer = new Ym(mm)
+      onCreate(UU) {
+        this.api = UU, this.pipeVisualizer = new sU(UU)
       }
       onClose() {
-        var mm;
-        null === (mm = this.pipeVisualizer) || void 0 === mm || mm.dispose(), this.pipeVisualizer = null
+        var UU;
+        null === (UU = this.pipeVisualizer) || void 0 === UU || UU.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(mm, xm) {
+      onReceivedMessageFromServer(UU, pU) {
         const {
-          pipeVisualizer: Qm
+          pipeVisualizer: aU
         } = this;
-        if (Qm)
-          if ("pipeItemSpawnBatch" === mm)
-            for (const am of xm.items) Qm.onSpawn(am);
-          else if ("pipeItemEndBatch" === mm)
-          for (const am of xm.items) Qm.onEnd(am)
+        if (aU)
+          if ("pipeItemSpawnBatch" === UU)
+            for (const EU of pU.items) aU.onSpawn(EU);
+          else if ("pipeItemEndBatch" === UU)
+          for (const EU of pU.items) aU.onEnd(EU)
       }
-      qP() {
-        var mm;
-        null === (mm = this.pipeVisualizer) || void 0 === mm || mm.qP()
+      ZC() {
+        var UU;
+        null === (UU = this.pipeVisualizer) || void 0 === UU || UU.ZC()
       }
-      onPlayerAttemptAltAction(mm, xm, Qm, am, Xm, nm) {
-        var gm;
-        if (!Km.has(this.api.getMetaInfo(Xm).rootName)) return;
-        const Ym = null === (gm = this.api.yI(mm)) || void 0 === gm ? void 0 : gm.name;
-        return void 0 !== Ym && Om.has(Ym) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(UU, pU, aU, EU, cU, dU) {
+        var HU;
+        if (!DU.has(this.api.getMetaInfo(cU).rootName)) return;
+        const sU = null === (HU = this.api.rY(UU)) || void 0 === HU ? void 0 : HU.name;
+        return void 0 !== sU && XU.has(sU) ? "preventAction" : void 0
       }
     }
-    var em = Qm(66007);
-    const Fm = function(mm, xm, Qm) {
-      if ("smp2" === Qm) return (0, em.makeSmp2ClientGame)();
-      if ("survivalFactory" !== Qm && "survivalFactoryPersistent" !== Qm) {
+    var AU = aU(66852);
+    const nU = function(UU, pU, aU) {
+      if ("smp2" === aU) return (0, AU.makeSmp2ClientGame)();
+      if ("survivalFactory" !== aU && "survivalFactoryPersistent" !== aU) {
         return {}
       }
-      const am = new ym;
+      const EU = new vU;
       return {
-        onCreate: mm => {
-          am.onCreate(mm)
+        onCreate: UU => {
+          EU.onCreate(UU)
         },
         onClose: () => {
-          am.onClose()
+          EU.onClose()
         },
-        onReceivedMessageFromServer: (mm, xm) => {
-          am.onReceivedMessageFromServer(mm, xm)
+        onReceivedMessageFromServer: (UU, pU) => {
+          EU.onReceivedMessageFromServer(UU, pU)
         },
-        Py: () => {
-          am.qP()
+        rA: () => {
+          EU.ZC()
         },
-        altVetoBlocks: cm,
-        onPlayerAttemptAltAction: (mm, xm, Qm, Xm, Om, nm) => am.onPlayerAttemptAltAction(mm, xm, Qm, Xm, Om, nm)
+        altVetoBlocks: hU,
+        onPlayerAttemptAltAction: (UU, pU, aU, cU, XU, dU) => EU.onPlayerAttemptAltAction(UU, pU, aU, cU, XU, dU)
       }
     }
   },
-  66015: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      f: () => nm,
-      g: () => gm
+  66858: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      g: () => dU,
+      h: () => HU
     });
-    var am = Qm(66022),
-      Xm = Qm(23);
-    const Om = "smp2OnboardingView",
-      nm = 5e3;
-    class gm {
+    var EU = aU(66864),
+      cU = aU(31);
+    const XU = "smp2OnboardingView",
+      dU = 5e3;
+    class HU {
       constructor() {
         this.view = {
           path: null,
@@ -211,121 +211,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(mm) {
-        let [xm, Qm, Xm] = mm;
-        const Om = am.d[xm];
-        if (void 0 === Om) return;
+      receivePath(UU) {
+        let [pU, aU, cU] = UU;
+        const XU = EU.f[pU];
+        if (void 0 === XU) return;
         const {
-          title: nm,
-          steps: gm
-        } = am.b[Om];
-        this.LK({
+          title: dU,
+          steps: HU
+        } = EU.e[XU];
+        this.Ov({
           ...this.view,
-          path: Qm < gm.length ? {
-            title: nm,
-            steps: gm,
-            step: Qm,
-            progress: Xm
+          path: aU < HU.length ? {
+            title: dU,
+            steps: HU,
+            step: aU,
+            progress: cU
           } : null
         })
       }
-      receiveReward(mm) {
-        let [xm, Qm] = mm;
-        const Xm = am.h[xm];
-        if (void 0 !== Xm && !this.seenRewardIds.has(Qm)) {
-          var Om;
-          if (this.seenRewardIds.add(Qm), this.queued.push({
-              ...Xm,
-              id: Qm
-            }), null === this.view.reward) this.LK({
+      receiveReward(UU) {
+        let [pU, aU] = UU;
+        const cU = EU.h[pU];
+        if (void 0 !== cU && !this.seenRewardIds.has(aU)) {
+          var XU;
+          if (this.seenRewardIds.add(aU), this.queued.push({
+              ...cU,
+              id: aU
+            }), null === this.view.reward) this.Ov({
             ...this.view,
-            reward: null !== (Om = this.queued.shift()) && void 0 !== Om ? Om : null
+            reward: null !== (XU = this.queued.shift()) && void 0 !== XU ? XU : null
           });
           this.runTimers()
         }
       }
-      setShowing(mm) {
-        this.showing = mm, this.runTimers()
+      setShowing(UU) {
+        this.showing = UU, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var mm;
-          this.rewardTimer = null, this.LK({
+          var UU;
+          this.rewardTimer = null, this.Ov({
             ...this.view,
-            reward: null !== (mm = this.queued.shift()) && void 0 !== mm ? mm : null
+            reward: null !== (UU = this.queued.shift()) && void 0 !== UU ? UU : null
           }), this.runTimers()
-        }), nm)) : this.clearTimers()
+        }), dU)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      LK(mm) {
-        this.view = mm, Xm.k.LK(Om, mm)
+      Ov(UU) {
+        this.view = UU, cU.n.Ov(XU, UU)
       }
     }
   },
-  66007: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      makeSmp2ClientGame: () => ym
+  66852: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      makeSmp2ClientGame: () => vU
     });
-    var am = Qm(54);
-    const Xm = "smp2FirstSpawn",
-      Om = "smp2Path",
-      nm = "smp2Reward";
-    var gm = Qm(2278),
-      Ym = Qm(1794),
-      cm = Qm(5094),
-      Km = Qm(66015);
+    var EU = aU(76);
+    const cU = "smp2FirstSpawn",
+      XU = "smp2Path",
+      dU = "smp2Reward";
+    var HU = aU(2349),
+      sU = aU(1882),
+      hU = aU(5128),
+      DU = aU(66858);
 
-    function ym() {
-      let mm = !1,
-        xm = !1,
-        ym = "loading",
-        em = !1;
-      const Fm = () => {
-          !mm || xm || em || "loading" === ym || (xm = !0, (0, gm.d)({
+    function vU() {
+      let UU = !1,
+        pU = !1,
+        vU = "loading",
+        AU = !1;
+      const nU = () => {
+          !UU || pU || AU || "loading" === vU || (pU = !0, (0, HU.d)({
             id: "smp2.first_spawn",
-            value: ym
+            value: vU
           }))
         },
-        bm = new Km.g;
-      let Vm = null;
+        MU = new DU.h;
+      let KU = null;
       return {
         onCreate: () => {
-          Qm.e(232).then((() => Qm(68525))).then((mm => {
+          aU.e(233).then((() => aU(69395))).then((UU => {
             let {
-              Smp2OnboardingUi: xm
-            } = mm;
-            em || (Vm = (0, cm.P)((0, am.createElement)(xm, {
-              store: bm
-            })), ym = "cards")
-          })).catch((mm => {
-            em || (ym = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Ym.g)(mm) ? " (chunk load failed)" : ""), mm))
-          })).finally(Fm)
+              Smp2OnboardingUi: pU
+            } = UU;
+            AU || (KU = (0, hU.R)((0, EU.createElement)(pU, {
+              store: MU
+            })), vU = "cards")
+          })).catch((UU => {
+            AU || (vU = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, sU.d)(UU) ? " (chunk load failed)" : ""), UU))
+          })).finally(nU)
         },
         onClose: () => {
-          var mm;
-          "loading" === ym && (ym = "no_cards"), Fm(), em = !0, null === (mm = Vm) || void 0 === mm || mm(), bm.dispose()
+          var UU;
+          "loading" === vU && (vU = "no_cards"), nU(), AU = !0, null === (UU = KU) || void 0 === UU || UU(), MU.dispose()
         },
-        onReceivedMessageFromServer: (xm, Qm) => {
-          xm === Xm ? (mm = !0, Fm()) : xm === Om ? bm.receivePath(Qm) : xm === nm && bm.receiveReward(Qm)
+        onReceivedMessageFromServer: (pU, aU) => {
+          pU === cU ? (UU = !0, nU()) : pU === XU ? MU.receivePath(aU) : pU === dU && MU.receiveReward(aU)
         }
       }
     }
   },
-  66022: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => am,
-      h: () => gm,
-      l: () => nm
+  66864: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      f: () => EU,
+      h: () => HU,
+      k: () => dU
     });
-    const am = ["starter_path", "portal_first"],
-      Xm = "Iron Pickaxe",
-      Om = {
+    const EU = ["starter_path", "portal_first"],
+      cU = "Iron Pickaxe",
+      XU = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -375,10 +375,10 @@ export const modules = {
         }
       };
 
-    function nm(mm) {
-      return "logs" === mm.goal ? mm.amount : 1
+    function dU(UU) {
+      return "logs" === UU.goal ? UU.amount : 1
     }
-    const gm = [{
+    const HU = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -388,19 +388,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Xm} is waiting for you`,
-      icon: Xm
+      text: `A free ${cU} is waiting for you`,
+      icon: cU
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Xm}`,
-      icon: Xm
+      text: `Here's your ${cU}`,
+      icon: cU
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    am.flatMap((mm => [...Om[mm].steps.map((xm => `${mm}:${xm.key}`)), `${mm}:done`]))
+    EU.flatMap((UU => [...XU[UU].steps.map((pU => `${UU}:${pU.key}`)), `${UU}:done`]))
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

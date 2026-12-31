@@ -1,216 +1,217 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  8753: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am.j,
-      f: () => Xm,
-      j: () => am.o
+  8898: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU.i,
+      f: () => cU,
+      j: () => EU.m
     });
-    var am = Qm(8762);
-    const Xm = [!1, !0].flatMap((mm => ["terrain", "liquid", "model", "sky"].map((xm => ({
-      strict: mm,
-      program: xm
+    var EU = aU(8907);
+    const cU = [!1, !0].flatMap((UU => ["terrain", "liquid", "model", "sky"].map((pU => ({
+      strict: UU,
+      program: pU
     })))))
   },
-  42638: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      evaluateInGameUi: () => Xm
+  43264: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      evaluateInGameUi: () => cU
     });
-    const am = [() => Qm(42641)];
-    async function Xm(mm) {
-      for (const Qm of am) await mm(), Qm();
-      await mm();
-      const xm = Qm(42647).b;
-      return await mm(), {
-        InGameUi: xm,
-        LobbyLeaderboard: Qm(43106).b,
-        JoinWaitPrewarm: Qm(43133).b
+    const EU = [() => aU(43267)];
+    async function cU(UU) {
+      for (const aU of EU) await UU(), aU();
+      await UU();
+      const pU = aU(43273).c;
+      return await UU(), {
+        InGameUi: pU,
+        LobbyLeaderboard: aU(43683).e,
+        JoinWaitPrewarm: aU(43708).d
       }
     }
   },
-  8762: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => gm,
-      h: () => nm,
-      j: () => am,
-      l: () => Vm,
-      n: () => ym,
-      o: () => Xm,
-      q: () => Om,
-      r: () => cm,
-      v: () => Km,
-      x: () => em
+  8907: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => nU,
+      d: () => HU,
+      e: () => dU,
+      i: () => EU,
+      k: () => VU,
+      l: () => AU,
+      m: () => cU,
+      q: () => XU,
+      u: () => DU,
+      x: () => vU
     });
-    const am = 5;
+    const EU = 5;
 
-    function Xm(mm) {
-      return mm === am
+    function cU(UU) {
+      return UU === EU
     }
 
-    function Om(mm) {
-      return [...mm.features]
+    function XU(UU) {
+      return [...UU.features]
     }
-    const nm = 262144,
-      gm = 256,
-      Ym = 256;
+    const dU = 262144,
+      HU = 256,
+      sU = 256;
 
-    function cm(mm) {
-      if ("object" !== typeof mm || null === mm || Array.isArray(mm)) return "The pack has no files.";
-      const xm = [];
-      for (const [Qm, am] of Object.entries(mm)) {
-        if ("string" !== typeof am) return `${Qm} isn't text.`;
-        xm.push({
-          path: Qm,
-          source: am
+    function hU(UU) {
+      if (0 === UU.length) return "The pack has no .wgsl files.";
+      if (UU.length > HU) return `The pack has more than ${HU} .wgsl files.`;
+      const pU = new Set;
+      for (const {
+          path: aU
+        }
+        of UU) {
+        const UU = MU(aU);
+        if (null !== UU) return UU;
+        if (pU.has(aU)) return `The pack has two files at ${aU}.`;
+        pU.add(aU)
+      }
+      return nU(UU) > dU ? `The pack's .wgsl files are over ${dU/1024} KB in total.` : null
+    }
+
+    function DU(UU) {
+      if ("object" !== typeof UU || null === UU || Array.isArray(UU)) return "The pack has no files.";
+      const pU = [];
+      for (const [aU, EU] of Object.entries(UU)) {
+        if ("string" !== typeof EU) return `${aU} isn't text.`;
+        pU.push({
+          path: aU,
+          source: EU
         })
       }
-      return xm.sort(((mm, xm) => ym(mm.path, xm.path))),
-        function(mm) {
-          if (0 === mm.length) return "The pack has no .wgsl files.";
-          if (mm.length > gm) return `The pack has more than ${gm} .wgsl files.`;
-          const xm = new Set;
-          for (const {
-              path: Qm
-            }
-            of mm) {
-            const mm = Fm(Qm);
-            if (null !== mm) return mm;
-            if (xm.has(Qm)) return `The pack has two files at ${Qm}.`;
-            xm.add(Qm)
-          }
-          return em(mm) > nm ? `The pack's .wgsl files are over ${nm/1024} KB in total.` : null
-        }(xm) ?? xm
+      return pU.sort(((UU, pU) => AU(UU.path, pU.path))), hU(pU) ?? pU
     }
 
-    function Km(mm) {
-      const xm = {};
-      for (const Qm of mm) xm[Qm.path] = Qm.source;
-      return xm
+    function vU(UU) {
+      const pU = {};
+      for (const aU of UU) pU[aU.path] = aU.source;
+      return pU
     }
 
-    function ym(mm, xm) {
-      return mm < xm ? -1 : mm > xm ? 1 : 0
+    function AU(UU, pU) {
+      return UU < pU ? -1 : UU > pU ? 1 : 0
     }
 
-    function em(mm) {
-      const xm = new TextEncoder;
-      let Qm = 0;
+    function nU(UU) {
+      const pU = new TextEncoder;
+      let aU = 0;
       for (const {
-          source: am
+          source: EU
         }
-        of mm) Qm += xm.encode(am).byteLength;
-      return Qm
+        of UU) aU += pU.encode(EU).byteLength;
+      return aU
     }
 
-    function Fm(mm) {
-      if (!mm.toLowerCase().endsWith(".wgsl")) return `${mm} isn't a .wgsl file.`;
-      if (mm.length > Ym) return `A file path is over ${Ym} characters.`;
-      if (mm.includes("\\") || /[\u0000-\u001f]/.test(mm)) return `${mm} isn't a valid file path.`;
-      return mm.split("/").some((mm => "" === mm || "." === mm || ".." === mm)) ? `${mm} isn't a valid file path.` : null
+    function MU(UU) {
+      if (!UU.toLowerCase().endsWith(".wgsl")) return `${UU} isn't a .wgsl file.`;
+      if (UU.length > sU) return `A file path is over ${sU} characters.`;
+      if (UU.includes("\\") || /[\u0000-\u001f]/.test(UU)) return `${UU} isn't a valid file path.`;
+      return UU.split("/").some((UU => "" === UU || "." === UU || ".." === UU)) ? `${UU} isn't a valid file path.` : null
     }
-    const bm = /^(.*)\[rot\[([1-4])$/;
+    const KU = /^(.*)\[rot\[([1-4])$/;
 
-    function Vm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const am = new Map;
-      xm.forEach(((mm, xm) => {
+    function VU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const EU = new Map;
+      pU.forEach(((UU, pU) => {
         let {
-          numAnimStates: Qm,
-          animStartIdx: Xm
-        } = mm;
-        for (let Om = 1; Om < Qm; Om++) am.set(Xm + Om - 1, xm)
+          numAnimStates: aU,
+          animStartIdx: cU
+        } = UU;
+        for (let XU = 1; XU < aU; XU++) EU.set(cU + XU - 1, pU)
       }));
-      const Xm = Object.entries(mm),
-        Om = new Map;
-      for (const [Vm, Dm] of Xm) {
-        const mm = bm.exec(Vm);
-        "1" === mm?.[2] && Om.set(mm[1], Dm + 1)
+      const cU = Object.entries(UU),
+        XU = new Map;
+      for (const [MU, VU] of cU) {
+        const UU = KU.exec(MU);
+        "1" === UU?.[2] && XU.set(UU[1], VU + 1)
       }
-      const nm = mm => {
-          const xm = bm.exec(mm);
-          return xm && Om.has(xm[1]) ? {
-            root: xm[1],
-            rotation: Number(xm[2]) - 1
+      const dU = UU => {
+          const pU = KU.exec(UU);
+          return pU && XU.has(pU[1]) ? {
+            root: pU[1],
+            rotation: Number(pU[2]) - 1
           } : null
         },
-        gm = new Set(Xm.map((mm => {
-          let [xm] = mm;
-          return nm(xm)?.root ?? xm
+        HU = new Set(cU.map((UU => {
+          let [pU] = UU;
+          return dU(pU)?.root ?? pU
         }))),
-        Ym = (mm, Qm) => {
-          const am = mm.replace(/_?0$/, "");
-          return (xm[Qm]?.numAnimStates ?? 0) > 1 && !gm.has(am) ? am : mm
+        sU = (UU, aU) => {
+          const EU = UU.replace(/_?0$/, "");
+          return (pU[aU]?.numAnimStates ?? 0) > 1 && !HU.has(EU) ? EU : UU
         },
-        cm = new Map;
-      for (const [bm, Vm] of Xm) cm.set(Vm, Ym(nm(bm)?.root ?? bm, Vm));
-      const Km = Xm.reduce(((mm, xm) => {
-          let [, Qm] = xm;
-          return Math.max(mm, Qm + 1)
+        hU = new Map;
+      for (const [MU, KU] of cU) hU.set(KU, sU(dU(MU)?.root ?? MU, KU));
+      const DU = cU.reduce(((UU, pU) => {
+          let [, aU] = pU;
+          return Math.max(UU, aU + 1)
         }), 0),
-        ym = Array.from({
-          length: Km
-        }, ((mm, xm) => ({
-          id: xm + 1,
+        vU = Array.from({
+          length: DU
+        }, ((UU, pU) => ({
+          id: pU + 1,
           rotation: 0
         }))),
-        em = new Map,
-        Fm = new Map;
-      for (const [bm, Vm] of Xm) {
-        const mm = nm(bm),
-          xm = am.get(Vm);
-        if (void 0 !== xm) {
-          const Qm = cm.get(xm);
-          Fm.set(bm, {
-            name: bm,
-            texture: Qm,
+        AU = new Map,
+        nU = new Map;
+      for (const [MU, KU] of cU) {
+        const UU = dU(MU),
+          pU = EU.get(KU);
+        if (void 0 !== pU) {
+          const aU = hU.get(pU);
+          nU.set(MU, {
+            name: MU,
+            texture: aU,
             kind: "frame"
-          }), mm && !Fm.has(mm.root) && Fm.set(mm.root, {
-            name: mm.root,
-            texture: Qm,
+          }), UU && !nU.has(UU.root) && nU.set(UU.root, {
+            name: UU.root,
+            texture: aU,
             kind: "frame"
           });
           continue
         }
-        const Qm = cm.get(Vm),
-          Xm = mm?.root ?? bm;
-        if (Qm !== Xm && Fm.set(Xm, {
-            name: Xm,
-            texture: Qm,
+        const aU = hU.get(KU),
+          cU = UU?.root ?? MU;
+        if (aU !== cU && nU.set(cU, {
+            name: cU,
+            texture: aU,
             kind: "frame"
-          }), mm) {
-          const xm = Om.get(mm.root);
-          ym[Vm] = {
-            id: xm,
-            rotation: mm.rotation
-          }, em.set(Qm, xm), Fm.set(bm, {
-            name: bm,
-            texture: Qm,
+          }), UU) {
+          const pU = XU.get(UU.root);
+          vU[KU] = {
+            id: pU,
+            rotation: UU.rotation
+          }, AU.set(aU, pU), nU.set(MU, {
+            name: MU,
+            texture: aU,
             kind: "rotation"
           })
-        } else em.set(Qm, Vm + 1)
+        } else AU.set(aU, KU + 1)
       }
-      for (const bm of em.keys()) Fm.delete(bm);
-      for (const [bm, Vm] of Qm) {
-        const mm = em.get(Vm);
-        void 0 === mm || em.has(bm) || (em.set(bm, mm), Fm.delete(bm))
+      for (const MU of AU.keys()) nU.delete(MU);
+      for (const [MU, KU] of aU) {
+        const UU = AU.get(KU);
+        void 0 === UU || AU.has(MU) || (AU.set(MU, UU), nU.delete(MU))
       }
       return {
-        named: [...em].sort(((mm, xm) => {
-          let [Qm] = mm, [am] = xm;
-          return Qm < am ? -1 : Qm > am ? 1 : 0
-        })).map((mm => {
-          let [xm, Qm] = mm;
+        named: [...AU].sort(((UU, pU) => {
+          let [aU] = UU, [EU] = pU;
+          return aU < EU ? -1 : aU > EU ? 1 : 0
+        })).map((UU => {
+          let [pU, aU] = UU;
           return {
-            name: xm,
-            id: Qm
+            name: pU,
+            id: aU
           }
         })),
-        aliases: [...Fm.values()],
-        layers: ym
+        aliases: [...nU.values()],
+        layers: vU
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

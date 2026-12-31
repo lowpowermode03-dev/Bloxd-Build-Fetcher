@@ -1,1012 +1,461 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  10753: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => um
-    });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(2833),
-      gm = Qm(127),
-      Ym = Qm(2042),
-      cm = Qm(10707),
-      Km = Qm(1469),
-      ym = Qm(1805),
-      em = Qm(2007),
-      Fm = Qm(8632),
-      bm = Qm(1934),
-      Vm = Qm(10760),
-      Dm = Qm(1375);
-    const um = (0, Om.memo)((function(mm) {
-      var xm;
-      let {
-        delegation: Qm,
-        endsAt: am,
-        compact: um = !1
-      } = mm;
-      const {
-        t: Pm,
-        selectedLanguage: tm
-      } = (0, Km.A)(), [Jm, Am] = (0, Om.useState)(!1), [Zm, km] = (0, Om.useState)(null), {
-        delegationId: om,
-        game: Sm,
-        membershipName: Tm,
-        cores: rm,
-        lockedUntil: dm,
-        unlocked: sm
-      } = Qm, Gm = null !== (xm = null === Sm || void 0 === Sm ? void 0 : Sm.name) && void 0 !== xm ? xm : Pm("memberCores:unavailableGame"), fm = (0, nm.L)(rm), hm = sm || Date.now() >= dm, Um = mm => Pm("memberCores:lockedUntil", {
-        date: (0, Vm.d)(tm.code, "memberCores:lockedUntil", mm)
-      });
-      let Nm = null;
-      null !== am ? Nm = Pm("memberCores:endsOn", {
-        date: (0, Vm.d)(tm.code, "memberCores:endsOn", am)
-      }) : hm || (Nm = Um(dm));
-      const wm = async () => {
-        var mm;
-        if (await async function(mm, xm, Qm) {
-            return !0 === await ym.NotificationProvider.showPromptPopup({
-              title: null === xm ? "memberCores:endTitle" : "memberCores:endTitleInGame",
-              subtitle: "memberCores:endSubtitle",
-              textOpts: {
-                title: {
-                  membership: mm,
-                  game: xm
-                },
-                subtitle: {
-                  cores: Qm
-                },
-                cancelText: {
-                  membership: mm
-                }
-              },
-              confirmText: "memberCores:end",
-              confirmTooltip: "",
-              cancelText: "memberCores:keep",
-              cancelTooltip: "",
-              tone: "destructive",
-              unlockPointerKey: "memberCoreEnd"
-            }).getResult()
-          }(Tm, null !== (mm = null === Sm || void 0 === Sm ? void 0 : Sm.name) && void 0 !== mm ? mm : null, fm)) {
-          Am(!0), km(null);
-          try {
-            const mm = await cm.b.end(om);
-            "locked" === mm.outcome && km(Um(mm.lockedUntil))
-          } catch (xm) {
-            console.error("MemberCores: ending a delegation failed:", xm), km(Pm("memberCores:endFailed"))
-          } finally {
-            Am(!1)
-          }
-        }
+  10908: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      return UU.active.reduce(((UU, pU) => UU + pU.cores), pU)
+    }
+
+    function cU(UU, pU, aU) {
+      const cU = pU - UU.freeCores;
+      if (cU <= 0) return null;
+      const XU = EU(UU, pU);
+      if (UU.ownedCores < pU) return {
+        shortBy: cU,
+        kind: "ownTooFew",
+        owned: UU.ownedCores,
+        delegated: XU - pU,
+        upgradeTo: XU
       };
-      return (0, Dm.jsxs)("div", {
-        className: Xm()("MemberCoreDelegation", {
-          MemberCoreDelegationCompact: um
-        }),
-        children: [!um && null !== Sm && (0, Dm.jsx)(em.LinkPreserveSearch, {
-          "aria-label": Sm.name,
-          to: (0, Ym.w)((0, gm.u)(Sm.schematicId), null === Sm.urlId ? null : {
-            urlId: Sm.urlId,
-            name: Sm.name
-          }),
-          children: (0, Dm.jsx)("div", {
-            className: "MemberCoreDelegationImage",
-            children: (0, Dm.jsx)(Fm.c, {
-              game: Sm
-            })
-          })
-        }), !um && null === Sm && (0, Dm.jsx)("div", {
-          className: "MemberCoreDelegationImage"
-        }), (0, Dm.jsxs)("div", {
-          className: "MemberCoreDelegationText",
-          children: [(0, Dm.jsx)("div", {
-            className: "MemberCoreDelegationName",
-            children: Tm
-          }), (0, Dm.jsx)("div", {
-            className: "MemberCoreDelegationGameName",
-            children: Gm
-          }), (0, Dm.jsx)("div", {
-            className: "MemberCoreDelegationStatus",
-            children: null === Nm ? fm : `${fm} \xb7 ${Nm}`
-          }), null !== Zm && (0, Dm.jsx)("div", {
-            className: "MemberCoreDelegationError",
-            children: Zm
-          })]
-        }), (0, Dm.jsxs)("div", {
-          className: "MemberCoreDelegationActions",
-          children: [hm && (0, Dm.jsx)(bm.T, {
-            className: "MemberCoreDelegationButton",
-            loading: Jm,
-            padDestructive: !0,
-            onClick: () => {
-              wm()
-            },
-            children: Pm("memberCores:end")
-          }), !1]
-        })]
-      })
-    }))
-  },
-  10768: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Pm,
-      f: () => Jm,
-      j: () => um
-    });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(2833),
-      gm = Qm(5942),
-      Ym = Qm(10712),
-      cm = Qm(1469),
-      Km = Qm(5875),
-      ym = Qm(5899),
-      em = Qm(4998),
-      Fm = Qm(6162),
-      bm = Qm(1934),
-      Vm = Qm(6166),
-      Dm = Qm(1375);
-
-    function um(mm, xm) {
-      var Qm, am, Xm;
-      let Om = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return null === mm ? null : null !== (Qm = null !== (am = null !== (Xm = mm.find((mm => mm.cores === xm))) && void 0 !== Xm ? Xm : (0, Ym.r)(mm, Om)) && void 0 !== am ? am : mm.at(-1)) && void 0 !== Qm ? Qm : null
-    }
-
-    function Pm(mm) {
-      var xm;
-      let {
-        plans: Qm,
-        loadingLevels: am = nm.A,
-        actionLabel: Xm,
-        busy: Ym,
-        paymentPending: em = !1,
-        notice: Pm,
-        closed: Jm = !1,
-        analyticsClick: Am,
-        quiet: Zm = !1,
-        startOnCores: km = 0,
-        wF: om,
-        onChoose: Sm
-      } = mm;
-      const {
-        t: Tm
-      } = (0, cm.A)(), rm = Zm ? bm.f : bm.l, [dm, sm] = (0, Om.useState)(null), Gm = void 0 === om ? dm : om.cores, fm = um(Qm, Gm, km), hm = null === fm ? "\u2026" : (0, gm.f)(Tm, fm.pkg, "short"), Um = null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.map((mm => ({
-        cores: mm.cores,
-        pkg: mm.pkg
-      })))) && void 0 !== xm ? xm : am.map((mm => ({
-        cores: mm,
-        pkg: null
-      })));
-      return (0, Dm.jsxs)(Dm.Fragment, {
-        children: [(0, Dm.jsx)("div", {
-          className: "MemberCorePlans",
-          children: Um.map((mm => {
-            let {
-              cores: xm,
-              pkg: am
-            } = mm;
-            return (0, Dm.jsx)(tm, {
-              cores: xm,
-              pkg: am,
-              picked: !Jm && xm === (null === fm || void 0 === fm ? void 0 : fm.cores),
-              off: Jm,
-              disabled: null === Qm || Ym || em || Jm,
-              onPick: void 0 === om ? sm : om.set
-            }, xm)
-          }))
-        }), (0, Dm.jsx)(rm, {
-          className: "MemberCoresButton MemberCorePlanAction",
-          disabled: null === fm || em || Jm,
-          loading: Ym,
-          onClick: () => {
-            const mm = fm;
-            sm(mm.cores), Sm(mm)
-          },
-          analyticsClick: Am,
-          children: (0, Dm.jsxs)("span", {
-            className: "MemberCorePlanActionLabel",
-            children: [(0, Dm.jsx)("span", {
-              children: (0, Dm.jsx)(Vm.d, {
-                label: Xm(hm),
-                price: null === fm ? hm : (0, Km.e)(fm.pkg)
-              })
-            }), (0, Dm.jsx)("span", {
-              className: "MemberCorePlanRecurring",
-              children: Tm("payments:recurring")
-            })]
-          })
-        }), (0, Dm.jsx)(ym.c, {
-          notice: Pm,
-          className: "SmallTextBold MemberCorePlansNotice"
-        }), (null === Pm || void 0 === Pm ? void 0 : Pm.offersRestore) && (0, Dm.jsx)(Fm.f, {})]
-      })
-    }
-    const tm = (0, Om.memo)((function(mm) {
-      let {
-        cores: xm,
-        pkg: Qm,
-        picked: am,
-        off: Om,
-        disabled: Ym,
-        onPick: ym
-      } = mm;
-      const {
-        t: Fm
-      } = (0, cm.A)(), bm = null === Qm ? null : {
-        price: (0, Km.e)(Qm),
-        label: (0, gm.f)(Fm, Qm, "short")
+      const dU = XU - UU.ownedCores;
+      let HU = 0;
+      const sU = [],
+        hU = [];
+      for (const EU of UU.active) EU.unlocked || EU.lockedUntil <= aU ? (HU += EU.cores, sU.push(EU)) : hU.push(EU);
+      if (HU >= dU) return {
+        shortBy: cU,
+        kind: "freeable",
+        upgradeTo: XU
       };
-      return (0, Dm.jsxs)("button", {
-        type: "button",
-        className: Xm()("MemberCorePlan", {
-          Selected: am,
-          Off: Om
-        }),
-        "aria-pressed": am,
-        "aria-label": null === bm ? (0, nm.L)(xm) : `${(0,nm.L)(xm)}, ${bm.label}`,
-        disabled: Ym,
-        onClick: () => {
-          ym(xm)
-        },
-        children: [(0, Dm.jsx)(em.e, {
-          amount: xm,
-          className: "MemberCorePlanCount"
-        }), (0, Dm.jsxs)("span", {
-          className: "MemberCorePlanPrice",
-          children: [null === bm && "\u2026", null !== bm && (0, Dm.jsx)(Vm.d, {
-            ...bm
-          })]
-        })]
-      })
-    }));
-
-    function Jm(mm) {
-      let {
-        retry: xm
-      } = mm;
-      return (0, Dm.jsx)("section", {
-        className: "MemberCoresSection",
-        children: (0, Dm.jsx)(ym.f, {
-          messageKey: "memberCores:plansLoadFailed",
-          retry: xm,
-          unwrapped: !0,
-          noticeClassName: "MemberCoresError",
-          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
-        })
-      })
+      hU.sort(((UU, pU) => UU.lockedUntil - pU.lockedUntil));
+      let DU = aU;
+      for (const EU of hU) {
+        if (HU >= dU && EU.lockedUntil > DU) break;
+        DU = EU.lockedUntil, sU.push(EU), HU += EU.cores
+      }
+      sU.sort(((UU, pU) => pU.cores - UU.cores));
+      const vU = [];
+      let AU = 0,
+        nU = 0;
+      for (const [EU, VU] of sU.entries()) {
+        if (AU >= dU) break;
+        vU.push(VU), AU += VU.cores, nU = EU
+      }
+      const MU = vU[vU.length - 1],
+        KU = sU.findLast(((UU, pU) => pU > nU && AU - MU.cores + UU.cores >= dU));
+      return void 0 !== KU && (vU[vU.length - 1] = KU), {
+        shortBy: cU,
+        kind: "locked",
+        until: DU,
+        toEnd: vU,
+        upgradeTo: XU
+      }
     }
-  },
-  10778: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => ym
-    });
-    var am = Qm(2798),
-      Xm = Qm(10712),
-      Om = Qm(5737),
-      nm = Qm(5811),
-      gm = Qm(10719),
-      Ym = Qm(1469),
-      cm = Qm(10768),
-      Km = Qm(1375);
 
-    function ym(mm) {
+    function XU(UU, pU) {
+      return pU && "ownTooFew" === (null === UU || void 0 === UU ? void 0 : UU.kind) && 0 === UU.owned && 0 === UU.delegated
+    }
+
+    function dU(UU) {
+      return "ownTooFew" === UU.kind && 0 === UU.owned && UU.delegated > 0
+    }
+    aU.d(pU, {
+      c: () => cU,
+      e: () => dU,
+      g: () => EU,
+      j: () => XU
+    })
+  },
+  10863: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => QU
+    });
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(8060),
+      dU = aU(76),
+      HU = aU(10871),
+      sU = aU(10880),
+      hU = aU(10887),
+      DU = aU(10889),
+      vU = aU(8067),
+      AU = aU(1609),
+      nU = aU(1932),
+      MU = aU(2027),
+      KU = aU(10895),
+      VU = aU(2018),
+      bU = aU(8121),
+      CU = aU(1482),
+      rU = aU(5782),
+      TU = aU(10902),
+      fU = aU(10908),
+      WU = aU(10914),
+      qU = aU(10920),
+      lU = aU(10931),
+      RU = aU(5869),
+      FU = aU(6028),
+      PU = aU(10940),
+      IU = aU(1455);
+
+    function ZU(UU) {
       let {
-        upgrading: xm,
-        quiet: Qm = !1,
-        wF: ym,
-        startOnCores: em = 0,
-        saysWhyClosed: Fm = !0
-      } = mm;
+        noneSold: pU,
+        startOnCores: aU,
+        loadingLevels: EU
+      } = UU;
       const {
-        t: bm
-      } = (0, Ym.A)(), {
-        plans: Vm,
-        loadFailed: Dm,
-        retry: um,
-        purchaseUnderWay: Pm,
-        subscribeHeld: tm,
-        notice: Jm,
-        changePlan: Am
-      } = (0, gm.b)(nm.c), Zm = null === Vm ? null : (0, Xm.f)(Vm, xm.levels), km = xm.subscription.actions.planChangedToday;
-      return Dm ? (0, Km.jsx)(cm.f, {
-        retry: um
-      }) : 0 === (null === Zm || void 0 === Zm ? void 0 : Zm.length) ? null : (0, Km.jsxs)("section", {
+        t: cU
+      } = (0, AU.J)(), {
+        plans: XU,
+        loadFailed: dU,
+        retry: HU,
+        purchaseUnderWay: sU,
+        subscribeHeld: DU,
+        notice: vU,
+        subscribePlan: nU
+      } = (0, hU.b)(RU.c);
+      return dU ? (0, IU.jsx)(PU.e, {
+        retry: HU
+      }) : 0 === (null === XU || void 0 === XU ? void 0 : XU.length) ? pU : null === XU && 0 === EU.length ? null === pU ? null : (0, IU.jsx)("div", {
+        className: "MemberCoresPageMessage",
+        children: (0, IU.jsx)(MU.c, {})
+      }) : (0, IU.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [(0, Km.jsx)("h2", {
-          className: "MemberCoresSectionTitle",
-          children: bm("memberCores:biggerPlans")
-        }), (0, Km.jsx)("div", {
+        children: [(0, IU.jsx)("div", {
           className: "MemberCoresNote",
-          children: bm((om = (0, am.getBillingStore)(), "googlePlay" === om ? "memberCores:upgradeKeepsRenewalDate" : "appStore" === om ? "memberCores:upgradeRefundsUnused" : "memberCores:upgradeStartsToday"))
-        }), (0, Km.jsx)(cm.d, {
-          plans: Zm,
-          loadingLevels: xm.levels,
-          quiet: Qm,
-          wF: ym,
-          startOnCores: !0 === (null === Zm || void 0 === Zm ? void 0 : Zm.some((mm => mm.cores >= em))) ? em : 0,
-          actionLabel: mm => bm("payments:upgrade", {
-            price: mm
+          children: cU("memberCores:getNote")
+        }), (0, IU.jsx)(PU.d, {
+          plans: XU,
+          loadingLevels: EU,
+          actionLabel: UU => cU("payments:subscribe", {
+            price: UU
           }),
-          busy: Pm,
-          paymentPending: tm,
-          notice: null !== Jm && void 0 !== Jm ? Jm : km && Fm ? {
-            kind: "info",
-            key: Om.l
-          } : null,
-          closed: km,
+          busy: sU,
+          paymentPending: DU,
+          notice: vU,
           analyticsClick: {
             id: "store.buy",
-            value: "memberCores_upgrade"
+            value: "memberCores"
           },
-          onChoose: mm => {
-            Am(xm, mm, "memberCores").then((mm => {
-              "failed" === (null === mm || void 0 === mm ? void 0 : mm.kind) && mm.errorKey === Om.h && xm.reload()
+          startOnCores: aU,
+          onChoose: UU => {
+            nU(UU, "memberCores")
+          }
+        }), (0, IU.jsx)(FU.c, {})]
+      })
+    }
+    var xU = aU(2894),
+      zU = aU(10882),
+      BU = aU(6017),
+      uU = aU(1897),
+      YU = aU(3166),
+      NU = aU(10922),
+      LU = aU(10942);
+    async function GU(UU, pU, aU, EU, cU) {
+      const XU = (0, xU.O)(UU.cores),
+        dU = (0, xU.O)(pU),
+        HU = aU.length > 0,
+        sU = 1 === aU.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
+        hU = (0, BU.c)(((UU, pU) => (0, AU.G)(EU, UU, pU)), UU.pkg, "long");
+      return !0 === await uU.NotificationProvider.showPromptPopup({
+        title: "memberCores:moveTitle",
+        subtitle: HU ? sU : "memberCores:moveKeeps",
+        textOpts: {
+          title: {
+            cores: XU,
+            date: (0, NU.c)(EU, "memberCores:moveTitle", cU)
+          },
+          subtitle: HU ? {
+            owned: dU,
+            cores: XU,
+            price: hU,
+            memberships: (0, LU.d)(EU, sU, aU)
+          } : {
+            owned: dU,
+            cores: XU,
+            price: hU
+          },
+          confirmText: {
+            cores: XU
+          },
+          cancelText: {
+            cores: dU
+          }
+        },
+        confirmText: "memberCores:moveConfirm",
+        confirmTooltip: "",
+        cancelText: "memberCores:keepPlan",
+        cancelTooltip: "",
+        tone: HU ? "destructive" : "neutral",
+        unlockPointerKey: "memberCoresRenewalMove"
+      }).getResult()
+    }
+
+    function SU(UU) {
+      let {
+        management: pU,
+        renewalMoves: aU,
+        ownedCores: EU,
+        delegations: cU
+      } = UU;
+      const {
+        t: XU,
+        selectedLanguage: HU
+      } = (0, AU.J)(), [DU, vU] = (0, dU.useState)(!1), {
+        plans: nU,
+        loadFailed: MU,
+        retry: KU
+      } = (0, hU.b)(RU.c), {
+        subscription: VU,
+        levels: bU,
+        movingTo: CU
+      } = aU, {
+        busy: rU,
+        change: TU
+      } = pU, fU = UU => (0, NU.c)(HU.code, UU, VU.info.currentPeriodEnd), WU = null === nU ? null : (0, sU.i)(nU, bU), qU = bU.every((UU => UU < EU)), lU = VU.actions.planChangedToday;
+      return (0, IU.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [null !== CU && (0, IU.jsxs)("div", {
+          className: "MemberCoresNote",
+          children: [XU("memberCores:movingTo", {
+            cores: (0, xU.O)(CU),
+            date: fU("memberCores:movingTo")
+          }), VU.actions.cancelChangeAtRenewal && (0, IU.jsxs)(IU.Fragment, {
+            children: [" ", (0, IU.jsx)(YU.d, {
+              disabled: rU,
+              analyticsClick: {
+                id: "store.member_cores_renewal",
+                value: "keep"
+              },
+              onClick: () => {
+                TU({
+                  changeAtRenewalTo: null
+                })
+              },
+              children: XU("memberCores:keepPlan", {
+                cores: (0, xU.O)(EU)
+              })
+            })]
+          })]
+        }), !DU && bU.length > 0 && 0 !== (null === WU || void 0 === WU ? void 0 : WU.length) && (0, IU.jsx)(YU.d, {
+          className: "MemberCoresRenewalLink",
+          disabled: rU || lU,
+          onClick: () => {
+            vU(!0)
+          },
+          children: qU ? XU("memberCores:moveDown") : XU("memberCores:changeAtRenewal", {
+            date: fU("memberCores:changeAtRenewal")
+          })
+        }), DU && MU && (0, IU.jsx)(PU.e, {
+          retry: KU
+        }), DU && !MU && (0, IU.jsx)(PU.d, {
+          plans: WU,
+          loadingLevels: bU,
+          actionLabel: () => XU("memberCores:moveOn", {
+            date: fU("memberCores:moveOn")
+          }),
+          busy: rU,
+          notice: null,
+          closed: lU,
+          analyticsClick: {
+            id: "store.member_cores_renewal",
+            value: "move"
+          },
+          quiet: !0,
+          startOnCores: Math.max(...bU),
+          onChoose: UU => {
+            TU({
+              changeAtRenewalTo: UU.pkg.productId
+            }, (() => GU(UU, EU, (0, zU.e)(cU, UU.cores), HU.code, VU.info.currentPeriodEnd))).then((UU => {
+              vU(UU)
             }))
           }
         })]
-      });
-      var om
+      })
     }
-  },
-  10766: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm
-    });
-    var am = Qm(1469),
-      Xm = Qm(4998),
-      Om = Qm(1375);
+    var iU = aU(10945),
+      jU = aU(6430);
 
-    function nm(mm) {
+    function eU(UU) {
+      var pU;
       let {
-        mine: xm,
-        amountClassName: Qm
-      } = mm;
+        whereToLook: aU
+      } = UU;
       const {
-        t: nm
-      } = (0, am.A)();
-      return (0, Om.jsxs)(Om.Fragment, {
-        children: [(0, Om.jsx)(Xm.e, {
-          amount: xm.freeCores,
-          className: Qm
-        }), nm(1 === xm.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
-          owned: String(xm.ownedCores)
+        t: EU
+      } = (0, AU.J)(), cU = null !== (pU = (0, WU.e)()) && void 0 !== pU ? pU : [];
+      return 0 !== cU.length || aU ? (0, IU.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [0 === cU.length && (0, IU.jsx)("div", {
+          className: "MemberCoresNote",
+          children: EU("memberCores:emptyNote")
+        }), cU.length > 0 && (0, IU.jsxs)(IU.Fragment, {
+          children: [(0, IU.jsx)("h2", {
+            className: "MemberCoresSectionTitle",
+            children: EU("memberCores:storePitch")
+          }), (0, IU.jsx)(TU.b, {
+            games: cU,
+            layout: "page",
+            analyticsValue: "page_game"
+          })]
+        })]
+      }) : null
+    }
+
+    function QU() {
+      var UU, pU, aU, EU, TU;
+      const {
+        t: RU
+      } = (0, AU.J)(), {
+        isUserContextUpdating: FU
+      } = (0, CU.d)(), {
+        data: PU,
+        failed: xU
+      } = (0, HU.k)(), zU = (0, DU.f)(sU.s, !0), BU = (0, hU.i)(zU), uU = (0, hU.e)(zU), YU = (0, jU.i)(), NU = (0, bU.h)(null !== (UU = null === YU || void 0 === YU ? void 0 : YU.gamePath) && void 0 !== UU ? UU : null), [LU, GU] = (0, dU.useState)(!1), QU = null !== (pU = null === PU || void 0 === PU ? void 0 : PU.active) && void 0 !== pU ? pU : [], tU = (0, sU.p)(zU.subscription, null !== (aU = null === uU || void 0 === uU ? void 0 : uU.movingTo) && void 0 !== aU ? aU : null, QU), JU = zU.loaded && null === zU.subscription, yU = (0, WU.g)(JU), kU = (0, HU.g)(PU, zU), oU = null === PU && (!xU || FU), gU = null !== PU && 0 === PU.ownedCores && 0 === QU.length, mU = null !== YU && null !== PU && PU.freeCores >= YU.cores, wU = null === YU || null === PU ? 0 : (0, fU.g)(PU, YU.cores), OU = (0, IU.jsx)("div", {
+        className: "MemberCoresPageMessage",
+        children: (0, IU.jsx)("div", {
+          className: "MemberCoresPageMessageText",
+          children: RU("memberCores:noCores")
+        })
+      });
+      return (0, IU.jsxs)("div", {
+        className: cU()("MemberCoresPage", (0, XU.k)()),
+        children: [(0, IU.jsx)("div", {
+          className: "MemberCoresPageBackground",
+          children: (0, IU.jsx)("div", {
+            className: "MemberCoresPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${vU})`
+            }
+          })
+        }), (0, IU.jsx)("div", {
+          className: "MemberCoresPageHeader",
+          children: (0, IU.jsx)(VU.b, {
+            padBack: !0,
+            onClick: NU,
+            children: (0, jU.g)()
+          })
+        }), (0, IU.jsxs)("div", {
+          className: "MemberCoresPageBody",
+          children: [(0, IU.jsx)("h1", {
+            className: "MemberCoresPageTitle FullyFancyText",
+            children: RU("memberCores:title")
+          }), oU && (0, IU.jsx)("div", {
+            className: "MemberCoresPageMessage",
+            children: (0, IU.jsx)(MU.c, {})
+          }), null === PU && !oU && (0, IU.jsxs)("div", {
+            className: "MemberCoresPageMessage",
+            children: [(0, IU.jsx)(nU.d, {
+              name: "face-dizzy"
+            }), (0, IU.jsx)("div", {
+              className: "MemberCoresPageMessageText",
+              children: RU("memberCores:loadFailed")
+            }), (0, IU.jsx)(VU.c, {
+              className: "MemberCoresButton",
+              loading: LU,
+              onClick: () => {
+                GU(!0), HU.e.refresh().finally((() => {
+                  GU(!1)
+                }))
+              },
+              children: RU("general:tryAgain")
+            })]
+          }), null !== PU && (0, IU.jsxs)(IU.Fragment, {
+            children: [(PU.ownedCores > 0 || null !== zU.subscription || zU.loadFailed) && (0, IU.jsxs)("section", {
+              className: "MemberCoresSummary",
+              children: [PU.ownedCores > 0 && (0, IU.jsx)("div", {
+                className: "MemberCoresCount",
+                children: (0, IU.jsx)(lU.b, {
+                  mine: PU,
+                  amountClassName: "MemberCoresCountFree"
+                })
+              }), (0, IU.jsx)(KU.d, {
+                management: zU,
+                backsMemberships: QU.length > 0
+              }), (null === (EU = null !== uU && void 0 !== uU ? uU : BU) || void 0 === EU ? void 0 : EU.subscription.actions.planChangedToday) && (0, IU.jsx)("div", {
+                className: "MemberCoresNote",
+                children: RU(rU.g)
+              })]
+            }), mU && (0, IU.jsxs)("div", {
+              className: "MemberCoresReturn",
+              children: [(0, IU.jsx)(VU.j, {
+                className: "MemberCoresButton MemberCoresReturnToJoin",
+                analyticsClick: {
+                  id: "creator_purchase.back_to_join",
+                  value: YU.sku
+                },
+                onClick: NU,
+                children: RU("memberCores:backToGame", {
+                  game: YU.gameName
+                })
+              }), (0, IU.jsx)("div", {
+                className: "MemberCoresNote",
+                children: RU("memberCores:joinOnReturn", {
+                  membership: YU.membership
+                })
+              })]
+            }), null !== uU && (0, IU.jsx)(SU, {
+              management: zU,
+              renewalMoves: uU,
+              ownedCores: PU.ownedCores,
+              delegations: QU
+            }), QU.length > 0 && (0, IU.jsxs)("section", {
+              className: "MemberCoresSection",
+              children: [(0, IU.jsx)("h2", {
+                className: "MemberCoresSectionTitle",
+                children: RU("memberCores:memberships")
+              }), kU && (0, IU.jsx)("div", {
+                className: "MemberCoresNote",
+                children: RU("memberCores:coresEnded")
+              }), (0, IU.jsx)("div", {
+                className: "MemberCoresList",
+                children: QU.map((UU => {
+                  var pU;
+                  return (0, IU.jsx)(qU.d, {
+                    delegation: UU,
+                    endsAt: null !== (pU = tU.get(UU.delegationId)) && void 0 !== pU ? pU : null
+                  }, UU.delegationId)
+                }))
+              })]
+            }), null !== BU && (0, IU.jsx)(iU.d, {
+              upgrading: BU,
+              startOnCores: wU,
+              saysWhyClosed: !1
+            }), JU && (0, IU.jsx)(ZU, {
+              noneSold: gU ? OU : null,
+              startOnCores: wU,
+              loadingLevels: null !== (TU = null === yU || void 0 === yU ? void 0 : yU.levels) && void 0 !== TU ? TU : []
+            }), gU && !JU && OU, (yU || PU.freeCores > 0) && !mU && (0, IU.jsx)(eU, {
+              whereToLook: PU.freeCores > 0
+            })]
+          })]
         })]
       })
     }
   },
-  10729: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => ym
+  10942: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU
     });
-    var am = Qm(2833),
-      Xm = Qm(2798),
-      Om = Qm(1469),
-      nm = Qm(5985),
-      gm = Qm(1375);
-    const Ym = {
-        keepsUntil: "memberCores:cancelKeepsUntil",
-        endsNow: "memberCores:cancelEndsNow"
-      },
-      cm = {
-        appStore: {
-          manage: "memberCores:changeOrCancelInStore"
-        },
-        googlePlay: {
-          renewingNote: "memberCores:newPlanAfterCancel"
-        }
-      };
+    var EU = aU(1609);
 
-    function Km(mm) {
-      let {
-        subscription: xm
-      } = mm;
-      if ("googlePlay" !== (0, Xm.getBillingStore)() || null === xm || 0 === xm.actions.changeTo.length || !(0, Xm.storeChangesPlansHere)()) return cm;
-      const Qm = (0, am.M)(xm.info.productId) === am.A[0];
-      return {
-        ...cm,
-        googlePlay: Qm ? {} : {
-          renewingNote: "memberCores:smallerPlanAfterCancel"
-        }
-      }
+    function cU(UU, pU, aU) {
+      const cU = (0, EU.s)(UU, pU),
+        XU = aU.map((UU => {
+          let {
+            membershipName: pU,
+            game: aU
+          } = UU;
+          return null === aU ? pU : (0, EU.G)(cU, "memberCores:membershipInGame", {
+            membership: pU,
+            game: aU.name
+          })
+        }));
+      return new Intl.ListFormat(cU, {
+        type: "conjunction"
+      }).format(XU)
     }
-
-    function ym(mm) {
-      let {
-        management: xm,
-        backsMemberships: Qm
-      } = mm;
-      const {
-        t: am
-      } = (0, Om.A)();
-      return (0, gm.jsx)(nm.f, {
-        management: xm,
-        name: am("memberCores:planName"),
-        cancelSubtitleKeys: Qm ? Ym : void 0,
-        storePageKeys: Km(xm)
-      })
-    }
-  },
-  10760: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm
-    });
-    var am = Qm(1469);
-
-    function Xm(mm, xm, Qm) {
-      return (0, am.f)(mm, xm, function(mm) {
-        return 6e4 * Math.ceil(mm / 6e4)
-      }(Qm), {
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  10734: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => bm
-    });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(127),
-      gm = Qm(2042),
-      Ym = Qm(1969),
-      cm = Qm(2007),
-      Km = Qm(8632),
-      ym = Qm(5838),
-      em = Qm(1375);
-    const Fm = (0, Om.memo)((function(mm) {
-      let {
-        entry: {
-          game: xm
-        },
-        lit: Qm,
-        analyticsValue: am,
-        onClick: Fm
-      } = mm;
-      const {
-        schematicId: bm,
-        name: Vm
-      } = xm, Dm = (0, Om.useRef)(null), um = (0, ym.i)(Dm);
-      return (0, em.jsx)("li", {
-        ref: Dm,
-        className: Xm()("MemberCoresGameTile", {
-          MemberCoresGameTileLit: Qm
-        }),
-        children: (0, em.jsxs)(cm.LinkPreserveSearch, {
-          className: "MemberCoresGameTileLink",
-          to: (0, gm.w)((0, nm.u)(bm), xm),
-          showPress: !0,
-          title: Vm,
-          ...(0, Ym.getAnalyticsClickAttributes)({
-            id: "store.member_cores",
-            value: am
-          }),
-          onClick: Fm,
-          children: [(0, em.jsx)("span", {
-            className: "MemberCoresGameTileImage",
-            children: (0, em.jsx)(Km.c, {
-              game: xm,
-              defer: !um
-            })
-          }), (0, em.jsx)("span", {
-            className: "MemberCoresGameTileName",
-            children: Vm
-          })]
-        })
-      })
-    }));
-
-    function bm(mm) {
-      let {
-        games: xm,
-        layout: Qm,
-        joinable: am,
-        analyticsValue: Om,
-        onClick: nm
-      } = mm;
-      return (0, em.jsx)("ul", {
-        className: Xm()("MemberCoresGameTiles", {
-          MemberCoresGameTilesPage: "page" === Qm,
-          MemberCoresGameTilesFew: "card" === Qm && xm.length <= 3
-        }),
-        children: xm.map((mm => {
-          var xm;
-          return (0, em.jsx)(Fm, {
-            entry: mm,
-            lit: null !== (xm = null === am || void 0 === am ? void 0 : am(mm)) && void 0 !== xm && xm,
-            analyticsValue: Om,
-            onClick: nm
-          }, mm.game.schematicId)
-        }))
-      })
-    }
-  },
-  10749: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => bm,
-      g: () => um,
-      k: () => Dm
-    });
-    var am = Qm(54),
-      Xm = Qm(2833),
-      Om = Qm(2798),
-      nm = Qm(10707),
-      gm = Qm(10712),
-      Ym = Qm(5615),
-      cm = Qm(1994),
-      Km = Qm(1397),
-      ym = Qm(2826);
-
-    function em(mm, xm) {
-      var Qm;
-      const am = null !== (Qm = mm.settledGames) && void 0 !== Qm ? Qm : null;
-      if (null === am) return null;
-      if (!xm) return mm.gamesOnly ??= {
-        games: am,
-        plans: []
-      }, mm.gamesOnly;
-      const Xm = mm.settledPlans;
-      return void 0 === Xm ? null : (mm.withPlans ??= {
-        games: am,
-        plans: Xm
-      }, mm.withPlans)
-    }
-    const Fm = new class {
-      constructor(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = mm, this.fetchPlans = xm, this.now = Qm, this.current = null
-      }
-      peek(mm) {
-        const xm = this.fresh();
-        return null === xm ? null : em(xm, mm)
-      }
-      async load(mm) {
-        var xm;
-        const Qm = null !== (xm = this.fresh()) && void 0 !== xm ? xm : this.start();
-        return mm && (Qm.plans ??= this.fetchPlans().then((mm => (Qm.settledPlans = mm, mm)))), await Promise.all([Qm.games, mm ? Qm.plans : null]), em(Qm, mm)
-      }
-      fresh() {
-        return null !== this.current && this.now() < this.current.staleAt ? this.current : null
-      }
-      start() {
-        const mm = {
-          staleAt: this.now() + ym.c,
-          games: this.fetchGames().then((xm => {
-            let {
-              games: Qm
-            } = xm;
-            return mm.settledGames = Qm, Qm
-          }), (xm => (console.error("MemberCores: loading the games to spend MemberCores in failed:", xm), mm.settledGames = null, mm.staleAt = this.now() + 6e4, null)))
-        };
-        return this.current = mm, mm
-      }
-    }((async () => await cm.b.makeSocialApiRequest("/social/membercore-games", await Km.userContextManager.getCurrentUserContext(), {}, {
-      retries: 1,
-      minTimeout: 3e3
-    })), (async () => (0, gm.h)(await (0, Ym.j)(Xm.O))));
-
-    function bm() {
-      if (!(0, Om.memberCorePlansSold)()) return;
-      Fm.load(!0);
-      const {
-        data: mm,
-        failed: xm
-      } = nm.b.getState();
-      null !== mm || xm || nm.b.refreshUnlessFetching()
-    }
-
-    function Vm(mm, xm) {
-      const [Qm, Xm] = (0, am.useState)((() => mm ? Fm.peek(xm) : null));
-      return (0, am.useEffect)((() => {
-        if (!mm) return;
-        let Qm = !1;
-        return Fm.load(xm).then((mm => {
-          Qm || Xm(mm)
-        })), () => {
-          Qm = !0
-        }
-      }), [mm, xm]), mm ? Qm : null
-    }
-
-    function Dm() {
-      let mm = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const xm = (0, Om.useMemberCorePlansSold)(),
-        Qm = Vm(mm && xm, !0);
-      return (0, am.useMemo)((() => null === Qm ? null : function(mm, xm) {
-        const [Qm] = xm;
-        return void 0 === Qm ? null : {
-          games: mm,
-          levels: xm.map((mm => {
-            let {
-              cores: xm
-            } = mm;
-            return xm
-          })),
-          smallestPlan: Qm.pkg
-        }
-      }(Qm.games, Qm.plans)), [Qm])
-    }
-
-    function um() {
-      var mm, xm;
-      return null !== (mm = null === (xm = Vm(!0, !1)) || void 0 === xm ? void 0 : xm.games) && void 0 !== mm ? mm : null
-    }
-  },
-  10707: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Km,
-      c: () => em,
-      g: () => ym
-    });
-    var am = Qm(54),
-      Xm = Qm(3370),
-      Om = Qm(1994),
-      nm = Qm(2177),
-      gm = Qm(1394),
-      Ym = Qm(1397);
-    class cm extends Xm.b {
-      constructor() {
-        super("MemberCore delegations", ((mm, xm) => Om.b.makeSocialApiRequest("/social/membercores/mine", mm, {}, {
-          retries: xm ? 0 : 1,
-          minTimeout: 3e3
-        })))
-      }
-      refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(nm.d, "memberships")
-      }
-      async end(mm) {
-        const xm = {
-            delegationId: mm
-          },
-          Qm = await this.send("/social/membercores/end", xm);
-        return "ended" === Qm.outcome && this.refresh(), Qm
-      }
-      async endLockNow(mm) {
-        const xm = {
-          delegationId: mm
-        };
-        await this.send("/social/membercores/end-lock-now", xm), this.refresh()
-      }
-      async send(mm, xm) {
-        return await Om.b.makeSocialApiRequest(mm, await Ym.userContextManager.getCurrentUserContext(), xm, {
-          retries: 0,
-          minTimeout: 3e3
-        })
-      }
-    }
-    const Km = new cm;
-
-    function ym() {
-      const {
-        userContext: mm
-      } = (0, gm.d)();
-      (0, am.useEffect)((() => Km.refetchWhileShown()), []);
-      const xm = (0, Xm.f)(Km, !0);
-      return xm.accountId === mm.whamm ? xm : {
-        ...xm,
-        data: null
-      }
-    }
-
-    function em(mm, xm) {
-      return null !== mm && 0 === mm.ownedCores && xm.loaded && null === xm.subscription
-    }
-  },
-  10712: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      f: () => cm,
-      h: () => nm,
-      j: () => Km,
-      n: () => gm,
-      r: () => Om
-    });
-    var am = Qm(2833),
-      Xm = Qm(10716);
-
-    function Om(mm, xm) {
-      var Qm;
-      return null !== (Qm = mm.find((mm => mm.cores >= xm))) && void 0 !== Qm ? Qm : null
-    }
-
-    function nm(mm) {
-      return mm.flatMap((mm => {
-        const xm = (0, am.M)(mm.productId);
-        return null === xm ? (console.warn(`Billing: the MemberCores placement sells ${mm.productId}, which is no MemberCore plan`), []) : [{
-          cores: xm,
-          pkg: mm
-        }]
-      })).sort(((mm, xm) => mm.cores - xm.cores))
-    }
-    const gm = {
-      entitlementId: am.H,
-      placementId: am.O
-    };
-
-    function Ym(mm) {
-      return mm.flatMap((mm => {
-        const xm = (0, am.M)(mm);
-        return null === xm ? (console.warn(`Billing: a MemberCore subscription can change to ${mm}, which is no MemberCore plan`), []) : [xm]
-      }))
-    }
-
-    function cm(mm, xm) {
-      return mm.filter((mm => xm.includes(mm.cores)))
-    }
-
-    function Km(mm, xm, Qm) {
-      if (null === mm) return new Map;
-      let am = [];
-      return mm.date.renews ? null !== xm && (am = (0, Xm.b)(Qm, xm)) : am = Qm, new Map(am.map((xm => {
-        let {
-          delegationId: Qm
-        } = xm;
-        return [Qm, mm.date.at]
-      })))
-    }
-  },
-  10719: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Vm,
-      f: () => Fm,
-      h: () => em
-    });
-    var am = Qm(54),
-      Xm = Qm(2833),
-      Om = Qm(5937),
-      nm = Qm(2798),
-      gm = Qm(10707),
-      Ym = Qm(10712),
-      cm = Qm(6155);
-
-    function Km(mm) {
-      return null !== mm && mm.info.store === (0, nm.getBillingStore)()
-    }
-
-    function ym(mm) {
-      return (0, am.useMemo)((() => null === mm ? [] : (0, Ym.c)(mm)), [mm])
-    }
-
-    function em(mm) {
-      let {
-        subscription: xm,
-        reload: Qm
-      } = mm;
-      const am = ym(Km(xm) && (0, nm.storeChangesPlansHere)() ? xm.actions.changeTo : null);
-      return null === xm || 0 === am.length ? null : {
-        subscription: xm,
-        levels: am,
-        reload: Qm
-      }
-    }
-
-    function Fm(mm) {
-      let {
-        subscription: xm
-      } = mm;
-      const Qm = Km(xm),
-        am = ym(Qm ? xm.actions.changeAtRenewalTo : null),
-        Om = Qm ? xm.info.pendingProductId : null,
-        nm = null === Om ? null : (0, Xm.M)(Om);
-      return null === xm || 0 === am.length && null === nm ? null : {
-        subscription: xm,
-        levels: am,
-        movingTo: nm
-      }
-    }
-    const bm = {
-      placementId: Xm.O,
-      plan: {
-        item: Xm.O
-      },
-      loadPreview: null
-    };
-
-    function Vm(mm) {
-      let {
-        inPopup: xm = !1
-      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Qm = (0, nm.useMemberCorePlansSold)(),
-        {
-          offer: Km,
-          purchaseUnderWay: ym,
-          notice: em,
-          subscribeHeld: Fm,
-          mountedRef: Vm,
-          checkOut: Dm,
-          retry: um
-        } = (0, cm.f)(bm, mm),
-        [Pm, tm] = (0, am.useState)(!1);
-      let Jm = null;
-      async function Am(mm) {
-        if (!(0, Om.h)() || xm) return !0;
-        tm(!0);
-        const Qm = await (0, Om.l)((0, Xm.L)(mm.cores), mm.pkg);
-        return Vm.current && tm(!1), Qm && Vm.current
-      }
-      return Qm && "unavailable" !== (null === Km || void 0 === Km ? void 0 : Km.kind) ? "loaded" === (null === Km || void 0 === Km ? void 0 : Km.kind) && (Jm = (0, Ym.h)(Km.packages)) : Jm = [], {
-        plans: Jm,
-        loadFailed: Qm && "loadFailed" === (null === Km || void 0 === Km ? void 0 : Km.kind),
-        retry: um,
-        purchaseUnderWay: ym || Pm,
-        subscribeHeld: Fm,
-        notice: em,
-        subscribePlan: async function(mm, xm) {
-          if (!await Am(mm)) return null;
-          const Qm = await Dm(mm.pkg, xm);
-          return "completed" === (null === Qm || void 0 === Qm ? void 0 : Qm.kind) && gm.b.refresh(), Qm
-        },
-        changePlan: async function(mm, xm, Qm) {
-          if (!await Am(xm)) return null;
-          const am = await Dm(xm.pkg, Qm, mm.subscription.key);
-          return "completed" === (null === am || void 0 === am ? void 0 : am.kind) && (gm.b.refresh(), Vm.current && mm.reload()), am
-        }
-      }
-    }
-  },
-  10725: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => um,
-      f: () => Pm
-    });
-    var am = Qm(54),
-      Xm = Qm(5638),
-      Om = Qm(5636),
-      nm = Qm(123),
-      gm = Qm(1394),
-      Ym = Qm(2177),
-      cm = Qm(2798),
-      Km = Qm(5726),
-      ym = Qm(5977),
-      em = Qm(5979),
-      Fm = Qm(5957),
-      bm = Qm(5615),
-      Vm = Qm(5624);
-
-    function Dm(mm, xm) {
-      let {
-        customerInfo: Qm
-      } = mm;
-      const am = (0, nm.b)(Qm.entitlements, xm);
-      if (void 0 !== am) return Object.entries(Qm.subscriptions).find((mm => {
-        let [, xm] = mm;
-        return xm.productId === am.productId && xm.store === am.store && !(0, Xm.o)(xm.status)
-      }))
-    }
-
-    function um(mm) {
-      var xm;
-      return null !== (xm = mm.pendingProductId) && void 0 !== xm ? xm : mm.productId
-    }
-
-    function Pm(mm, xm) {
-      var Qm;
-      const {
-        userContext: Xm
-      } = (0, gm.d)(), Pm = (0, cm.usePurchasesAllowed)(), tm = xm && Pm, Jm = null !== (Qm = null === mm || void 0 === mm ? void 0 : mm.placementId) && void 0 !== Qm ? Qm : null, Am = (0, am.useRef)(mm);
-      Am.current = mm;
-      const [Zm, km] = (0, am.useState)(null), [om, Sm] = (0, am.useState)(!1), [Tm, rm] = (0, am.useState)(!1), [dm, sm] = (0, am.useState)(null), [Gm, fm] = (0, am.useState)(0);
-      (0, am.useEffect)((() => {
-        if (!tm) return;
-        let mm = !1;
-        const xm = () => {
-          (async function(mm) {
-            var xm, Qm;
-            const [am, Xm] = await Promise.all([(0, Vm.getBillingClient)().getSubscriptions(), null === mm ? [] : (0, bm.j)(mm.placementId)]), Om = void 0 === (null === mm || void 0 === mm ? void 0 : mm.renewalPlacementIdOf) ? void 0 : Dm(am, mm.entitlementId), nm = void 0 === Om ? null : null !== (xm = null === mm || void 0 === mm || null === (Qm = mm.renewalPlacementIdOf) || void 0 === Qm ? void 0 : Qm.call(mm, um(Om[1]))) && void 0 !== xm ? xm : null;
-            return [am, null === nm ? Xm : await (0, bm.j)(nm)]
-          })(Am.current).then((xm => {
-            let [Qm, am] = xm;
-            mm || (km({
-              for: Xm,
-              answer: Qm,
-              packages: am
-            }), Sm(!1))
-          }), (xm => {
-            console.error("Billing: loading the player's subscriptions failed:", xm), mm || Sm(!0)
-          }))
-        };
-        xm();
-        const Qm = Ym.d.addRefetchListener("billing", xm);
-        return () => {
-          mm = !0, Qm()
-        }
-      }), [tm, Xm, Jm, Gm]);
-      const hm = tm && null !== mm && null !== Zm && Zm.for === Xm,
-        Um = hm ? function(mm, xm, Qm, am) {
-          var Xm, gm;
-          const Ym = (0, Fm.d)(mm.customerInfo, xm, am),
-            Km = null === Ym ? void 0 : Dm(mm, xm);
-          if (null === Ym || void 0 === Km) return null;
-          const [em, bm] = Km, Vm = (0, cm.getBillingStore)(), Pm = (0, cm.getBillingSurface)(), tm = um(bm), Jm = bm.store === Vm && null !== (Xm = Qm.find((mm => mm.productId === tm))) && void 0 !== Xm ? Xm : null;
-          return {
-            key: em,
-            info: bm,
-            actions: (0, ym.t)(null !== (gm = (0, nm.b)(mm.actions, em)) && void 0 !== gm ? gm : Om.p, bm, Pm),
-            date: Ym,
-            pkg: Jm,
-            storePage: (0, ym.p)(bm, Pm)
-          }
-        }(Zm.answer, mm.entitlementId, Zm.packages, Date.now()) : null;
-      const Nm = tm && null !== mm && om;
-      return {
-        subscription: Um,
-        loaded: hm,
-        loading: tm && null !== mm && !hm && !Nm,
-        loadFailed: Nm,
-        busy: Tm,
-        errorKey: dm,
-        change: async function(mm, xm) {
-          if (null === Um || Tm || (0, em.b)(Xm)) return !1;
-          if (void 0 !== xm && !await xm()) return !1;
-          rm(!0), sm(null);
-          try {
-            const xm = await
-            function(mm, xm) {
-              const Qm = (0, Vm.getBillingClient)();
-              switch (xm) {
-                case "cancel":
-                  return Qm.cancelSubscription(mm);
-                case "resume":
-                  return Qm.resumeSubscription(mm);
-                default:
-                  return Qm.changeSubscriptionAtRenewal(mm, xm.changeAtRenewalTo)
-              }
-            }(Um.key, mm);
-            return km((mm => null === mm ? null : {
-              ...mm,
-              for: Xm,
-              answer: xm
-            })), (0, Km.c)(), !1
-          } catch (Qm) {
-            return (0, em.g)(Qm, sm), !0
-          } finally {
-            rm(!1)
-          }
-        },
-        openManagePage: async function() {
-          if (null !== Um && !Tm && !(0, em.b)(Xm)) {
-            rm(!0), sm(null);
-            try {
-              await (0, em.f)(Um.key)
-            } catch (mm) {
-              (0, em.g)(mm, sm)
-            } finally {
-              rm(!1)
-            }
-          }
-        },
-        reload: function() {
-          Sm(!1), fm((mm => mm + 1))
-        }
-      }
-    }
-  },
-  10716: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      let Qm = function(mm) {
-        let xm = 0;
-        for (const {
-            cores: Qm
-          }
-          of mm) xm += Qm;
-        return xm
-      }(mm);
-      const am = [],
-        Xm = [...mm].sort(((mm, xm) => xm.startedAt - mm.startedAt));
-      for (const Om of Xm) {
-        if (Qm <= xm) break;
-        am.push(Om), Qm -= Om.cores
-      }
-      return am
-    }
-    Qm.d(xm, {
-      b: () => am
-    })
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

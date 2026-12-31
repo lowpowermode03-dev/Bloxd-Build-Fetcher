@@ -1,949 +1,459 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  43483: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => tE
+  40164: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => LU
     });
-    aD(43491);
-    var cD = aD(2189),
-      mD = aD(1522),
-      kD = aD(5288),
-      TD = aD(6817),
-      vD = aD(7922),
-      nD = aD(2079),
-      sD = aD(40174),
-      ID = aD(1583),
-      uD = (aD(5824), aD(70)),
-      yD = aD(1399),
-      SD = aD.n(yD),
-      CD = aD(5838),
-      FD = aD(5847),
-      jD = aD(2012),
-      VD = aD(7544),
-      eD = aD(1642),
-      bD = aD(85),
-      WD = aD(1877),
-      wD = aD(2007),
-      MD = aD(1435);
+    var EU = aU(76),
+      cU = aU(40178),
+      XU = aU(28),
+      dU = aU(1609),
+      HU = aU(5559),
+      sU = aU(8025),
+      hU = aU(2020),
+      DU = aU(3149),
+      vU = aU(2027),
+      AU = aU(5038),
+      nU = aU(2018),
+      MU = aU(1702),
+      KU = aU(2370),
+      VU = aU(3166),
+      bU = aU(3212),
+      CU = aU(1482),
+      rU = aU(434),
+      TU = aU(1577),
+      fU = aU(1484),
+      WU = aU(40166),
+      qU = aU(2618);
+    const lU = new Set(Object.keys({
+      invalid: !0,
+      notYetRedeemable: !0,
+      loginRequired: !0,
+      verifyHuman: !0,
+      rateLimited: !0,
+      dailyLimit: !0,
+      notEligible: !0,
+      unavailable: !0
+    }));
 
-    function AD(DD) {
-      let {
-        close: ED,
-        children: aD
-      } = DD;
-      return (0, bD.createPortal)((0, MD.jsx)(WD.b, {
-        close: ED,
-        body: aD
-      }), (0, wD.d)())
+    function RU(UU) {
+      if ("object" !== typeof UU || null === UU) return null;
+      const pU = UU;
+      if (!0 === pU.ok) {
+        if ("number" !== typeof pU.gems || "number" !== typeof pU.balance) return null;
+        const UU = {
+          ok: !0,
+          gems: pU.gems,
+          balance: pU.balance
+        };
+        return !0 === pU.alreadyRedeemed ? {
+          ...UU,
+          alreadyRedeemed: !0
+        } : UU
+      }
+      if (!1 !== pU.ok || "string" !== typeof pU.reason) return null;
+      switch (pU.reason) {
+        case "notYetRedeemable":
+          return "number" === typeof pU.redeemableAt ? {
+            ok: !1,
+            reason: "notYetRedeemable",
+            redeemableAt: pU.redeemableAt
+          } : null;
+        case "rateLimited":
+        case "dailyLimit":
+          return "number" === typeof pU.retryAt ? {
+            ok: !1,
+            reason: pU.reason,
+            retryAt: pU.retryAt
+          } : null
+      }
+      return {
+        ok: !1,
+        reason: lU.has(pU.reason) ? pU.reason : "unavailable"
+      }
     }
-
-    function PD(DD) {
-      let {
-        title: ED,
-        close: aD,
-        onContinue: cD
-      } = DD;
-      const {
-        t: kD
-      } = (0, mD.H)(), [TD, vD] = (0, uD.useState)(!1);
-      return (0, MD.jsx)(AD, {
-        close: aD,
-        children: (0, MD.jsxs)("div", {
-          className: "GiftCardCheckoutStep",
-          children: [(0, MD.jsx)(eD.e, {
-            children: ED
-          }), (0, MD.jsxs)("label", {
-            className: "GiftCardConsent",
-            children: [(0, MD.jsx)(VD.d, {
-              checked: TD,
-              onChange: DD => {
-                vD(DD.target.checked)
-              }
-            }), kD("giftCard:consent")]
-          }), (0, MD.jsx)(jD.m, {
-            className: "GiftCardCheckoutContinue",
-            disabled: !TD,
-            onClick: cD,
-            children: kD("giftCard:continueToCheckout")
-          })]
+    async function FU(UU, pU, aU) {
+      let EU, cU;
+      try {
+        EU = await pU()
+      } catch (dU) {
+        return console.error("Redeeming a gift card couldn't get a traffic code:", dU), dU instanceof qU.d ? {
+          ok: !1,
+          reason: "verifyHuman"
+        } : {
+          ok: !1,
+          reason: "failed",
+          unsent: !0
+        }
+      }
+      try {
+        cU = await UU(WU.i, {
+          code: aU,
+          trafficCode: EU
         })
-      })
-    }
-    var ND = aD(39917),
-      GD = aD(40310),
-      tD = aD(2375),
-      KD = aD(6082),
-      HD = aD(2361),
-      QD = aD(40280);
-    const rD = 40,
-      qD = 200,
-      BD = "GiftCardPrinting";
-
-    function JD(DD) {
-      let {
-        card: ED,
-        to: aD,
-        from: cD,
-        message: kD
-      } = DD;
-      const {
-        t: TD
-      } = (0, mD.H)();
-      return (0, MD.jsxs)("div", {
-        className: "GiftCardPrintCard",
-        children: [(0, MD.jsx)("div", {
-          className: "GiftCardPrintCardBrand",
-          children: "bloxd.io"
-        }), "" !== aD && (0, MD.jsx)("div", {
-          children: TD("giftCard:printCardTo", {
-            name: aD
-          })
-        }), (0, MD.jsx)("div", {
-          className: "GiftCardPrintCardGems",
-          children: TD("giftCard:codeGems", {
-            gems: ED.gems.toLocaleString()
-          })
-        }), "" !== kD && (0, MD.jsx)("p", {
-          className: "GiftCardPrintCardMessage",
-          children: kD
-        }), "" !== cD && (0, MD.jsx)("div", {
-          children: TD("giftCard:printCardFrom", {
-            name: cD
-          })
-        }), (0, MD.jsx)("div", {
-          className: "GiftCardPrintCardCode",
-          children: (0, ND.e)(ED.code)
-        }), (0, MD.jsx)("div", {
-          className: "GiftCardPrintCardRedeem",
-          children: TD("giftCard:printCardRedeem")
-        })]
-      })
-    }
-
-    function RD(DD) {
-      var ED;
-      let {
-        cards: aD
-      } = DD;
-      const {
-        t: cD
-      } = (0, mD.H)(), [kD, TD] = (0, uD.useState)(aD[0].code), [vD, nD] = (0, uD.useState)(""), [sD, ID] = (0, uD.useState)(""), [yD, SD] = (0, uD.useState)(""), CD = null !== (ED = aD.find((DD => DD.code === kD))) && void 0 !== ED ? ED : aD[0];
-      (0, QD.d)(BD, !0);
-      const FD = DD => `${cD("giftCard:codeGems",{gems:DD.gems.toLocaleString()})} \xb7 ${(0,ND.e)(DD.code)}`,
-        VD = {
-          card: CD,
-          to: vD,
-          from: sD,
-          message: yD
-        };
-      return (0, MD.jsxs)("div", {
-        className: "GiftCardPrint",
-        children: [(0, MD.jsx)("h2", {
-          children: cD("giftCard:printTitle")
-        }), (0, MD.jsxs)("div", {
-          className: "GiftCardPrintFields",
-          children: [aD.length > 1 && (0, MD.jsx)(KD.c, {
-            options: aD.map((DD => ({
-              value: DD.code,
-              label: FD(DD)
-            }))),
-            value: CD.code,
-            onChange: DD => {
-              TD(DD.value)
-            },
-            keyboard: !0,
-            ariaLabel: `${cD("giftCard:printPick")}: ${FD(CD)}`
-          }), (0, MD.jsx)(HD.c, {
-            placeholderText: cD("giftCard:printTo"),
-            ariaLabel: cD("giftCard:printTo"),
-            maxLength: rD,
-            onValueChange: nD
-          }), (0, MD.jsx)(HD.c, {
-            placeholderText: cD("giftCard:printFrom"),
-            ariaLabel: cD("giftCard:printFrom"),
-            maxLength: rD,
-            onValueChange: ID
-          }), (0, MD.jsx)(HD.c, {
-            placeholderText: cD("giftCard:printMessage"),
-            ariaLabel: cD("giftCard:printMessage"),
-            maxLength: qD,
-            useTextarea: !0,
-            onValueChange: SD
-          })]
-        }), (0, MD.jsx)(JD, {
-          ...VD
-        }), (0, MD.jsx)(tD.b, {
-          className: "GiftCardPrintRoot",
-          children: (0, MD.jsx)(JD, {
-            ...VD
-          })
-        }), (0, MD.jsx)(jD.m, {
-          onClick: () => {
-            window.print()
-          },
-          children: cD("giftCard:print")
-        })]
-      })
-    }
-    var XD = aD(39910),
-      oD = aD(39906),
-      LD = aD(1530),
-      xD = aD(1456);
-    const iD = {
-        redeemed: "giftCard:statusRedeemed",
-        voided: "giftCard:statusVoided"
-      },
-      zD = [3e3, 6e3, 12e3, 24e3];
-
-    function fD(DD, ED) {
-      const aD = ED.filter((ED => void 0 !== ED.intentId && DD.includes(ED.intentId))),
-        cD = new Set(aD.map((DD => DD.intentId)));
-      return {
-        bought: aD,
-        unlisted: DD.filter((DD => !cD.has(DD)))
+      } catch (dU) {
+        return dU instanceof rU.c && 435 === dU.httpCode && dU.errorMessageForUser === WU.j ? {
+          ok: !1,
+          reason: "tooFast"
+        } : (console.error("Redeeming a gift card failed:", dU), {
+          ok: !1,
+          reason: "failed"
+        })
       }
+      const XU = RU(cU);
+      return null === XU ? (console.error("Redeeming a gift card got an answer it can't read:", cU), {
+        ok: !1,
+        reason: "failed"
+      }) : XU
     }
 
-    function lD(DD) {
-      let {
-        card: ED
-      } = DD;
-      const {
-        t: aD
-      } = (0, mD.H)(), cD = ED.gems.toLocaleString();
-      return (0, MD.jsxs)("li", {
-        className: "GiftCardCode",
-        children: [(0, MD.jsx)("span", {
-          className: "SmallTextBold",
-          children: aD("giftCard:codeGems", {
-            gems: cD
-          })
-        }), "active" === ED.status ? (0, MD.jsx)(GD.d, {
-          text: (0, ND.e)(ED.code)
-        }) : (0, MD.jsx)("span", {
-          className: "GiftCardCodeStatus",
-          children: aD(iD[ED.status])
-        }), "active" === ED.status && ED.redeemableAt > Date.now() && (0, MD.jsx)("span", {
-          className: "GiftCardCodeWait",
-          children: aD("giftCard:redeemableFrom", {
-            time: (0, XD.f)(ED.redeemableAt)
-          })
-        })]
-      })
-    }
-
-    function hD(DD) {
-      let {
-        intentIds: ED
-      } = DD;
-      const {
-        t: aD
-      } = (0, mD.H)(), [cD, kD] = (0, uD.useState)(null), [TD, vD] = (0, uD.useState)(!1), [nD, sD] = (0, uD.useState)(!0), [ID, yD] = (0, uD.useState)(0), [SD, CD] = (0, uD.useState)(ED);
-      SD !== ED && (CD(ED), yD(0)), (0, uD.useEffect)((() => {
-        let DD, aD = !1;
-        sD(!0);
-        const cD = ED => {
-          sD(!1);
-          const aD = zD[ID];
-          ED || void 0 === aD || (DD = setTimeout((() => {
-            yD(ID + 1)
-          }), aD))
-        };
-        return async function() {
-          return (await (0, xD.postJsonWithMetricsCookiesAndJsonResponse)(`${LD.clientSideServerUrls.indexUrl}${oD.e}`, {}, {
-            retries: 1
-          })).cards
-        }().then((DD => {
-          aD || (kD(DD), vD(!1), cD(0 === fD(ED, DD).unlisted.length))
-        }), (DD => {
-          console.warn("Gift cards: loading the codes bought failed:", DD), aD || (vD(!0), cD(!1))
-        })), () => {
-          aD = !0, clearTimeout(DD)
+    function PU(UU) {
+      return FU(((UU, pU) => (0, fU.postJsonWithMetricsCookiesAndJsonResponse)(`${TU.clientSideServerUrls.indexUrl}${UU}`, pU, {
+        retries: 1,
+        onFailedAttempt: UU => {
+          if (!(UU instanceof rU.c && 401 === UU.httpCode)) throw UU
         }
-      }), [ID, ED]);
-      const {
-        bought: VD,
-        unlisted: eD
-      } = fD(ED, null !== cD && void 0 !== cD ? cD : []), bD = VD.filter((DD => "active" === DD.status)).sort(((DD, ED) => ED.purchasedAt - DD.purchasedAt)), WD = (TD ? ED : null === cD ? [] : eD).at(-1);
-      return (0, MD.jsxs)("section", {
-        className: "GiftCardCodes",
-        children: [(0, MD.jsx)("h2", {
-          children: aD("giftCard:codesTitle")
-        }), bD.length > 0 && (0, MD.jsx)("p", {
-          className: "GiftCardCodesLead",
-          children: aD("giftCard:codesLead")
-        }), void 0 !== WD && (0, MD.jsxs)(MD.Fragment, {
-          children: [(0, MD.jsx)(FD.e, {
-            notice: {
-              kind: "info",
-              key: "giftCard:codeOnItsWay"
-            },
-            className: "SmallTextBold"
-          }), (0, MD.jsxs)("div", {
-            className: "GiftCardCodesReference",
-            children: [(0, MD.jsx)("span", {
-              className: "SmallTextBold",
-              children: aD("giftCard:orderReference")
-            }), (0, MD.jsx)(GD.d, {
-              text: WD
-            })]
-          }), (0, MD.jsx)(jD.h, {
-            loading: nD,
-            onClick: () => {
-              yD(ID + 1)
-            },
-            children: aD("giftCard:checkAgain")
-          })]
-        }), VD.length > 0 && (0, MD.jsx)("ul", {
-          className: "GiftCardCodeList",
-          children: VD.map((DD => (0, MD.jsx)(lD, {
-            card: DD
-          }, DD.code)))
-        }), bD.length > 0 && (0, MD.jsx)(RD, {
-          cards: bD
-        })]
-      })
+      })), (async () => await (await fU.userContextManager.getCurrentUserContext()).getTrafficCode()), UU)
     }
-    var YD = aD(40181),
-      UD = aD(2185),
-      pD = aD(2887),
-      gD = aD(4084),
-      ZD = aD(5543),
-      OD = aD(5539),
-      dD = aD(5550),
-      DE = aD(5819);
-    const EE = 15e3,
-      aE = new Map(UD.b.map((DD => {
-        const ED = pD.n.findIndex((ED => {
-          let {
-            usdPrice: aD,
-            amount: cD
-          } = ED;
-          return aD === DD.usdPrice && cD === DD.gems
-        }));
-        return -1 === ED && console.error(`Gift card ${DD.sku} matches no Store bundle, so draws the smallest's tile`), [DD.sku, Math.max(0, ED)]
-      })));
-    let cE = null;
+    var IU = aU(40157),
+      ZU = aU(40174),
+      xU = aU(1455);
+    const zU = 6e4,
+      BU = 5e3;
 
-    function mE() {
-      return cE ??= async function() {
-        var DD;
-        await xD.userContextManager.getCurrentUserContext().catch((() => {}));
-        const {
-          offering: ED
-        } = await (0, dD.getBillingClient)().getOfferings(UD.f);
-        return {
-          packages: new Map((null !== (DD = null === ED || void 0 === ED ? void 0 : ED.packages) && void 0 !== DD ? DD : []).filter(OD.h).map((DD => [DD.productId, DD]))),
-          waiverRequired: (0, oD.i)(null === ED || void 0 === ED ? void 0 : ED.hostDetails)
-        }
-      }().catch((DD => {
-        throw cE = null, DD
-      })), cE
+    function uU(UU) {
+      if (null === UU) return "";
+      const pU = (0, cU.h)(UU);
+      return null === pU ? UU : (0, cU.e)(pU)
     }
 
-    function kE(DD, ED, aD, cD) {
-      var mD;
-      return {
-        definition: DD,
-        tier: null !== (mD = aE.get(DD.sku)) && void 0 !== mD ? mD : 0,
-        bonusPercent: (0, gD.d)({
-          usdPrice: DD.usdPrice,
-          amount: DD.gems
-        }, cD),
-        package: ED,
-        price: aD
-      }
-    }
-    var TE = aD(5510),
-      vE = aD(148);
-    const nE = {
-      day: vE.g,
-      week: 7 * vE.g
-    };
-    vE.i;
-
-    function sE(DD, ED) {
-      const aD = nE[DD];
-      return (Math.floor(ED / aD) + 1) * aD
-    }
-    var IE = aD(5686),
-      uE = aD(5639),
-      yE = aD(5704),
-      SE = aD(28),
-      CE = aD(1559);
-    const FE = 6e5;
-    let jE = !1;
-
-    function VE(DD) {
-      return {
-        kind: "info",
-        key: "giftCard:paymentUnconfirmed",
-        values: {
-          reference: DD
-        }
-      }
+    function YU(UU) {
+      return null === (0, cU.h)(UU) && UU.replace(/[\s-]/g, "").length >= cU.c
     }
 
-    function eE() {
-      const DD = (0, yE.b)(),
-        [ED, aD] = (0, uD.useState)(null),
-        [cD, mD] = (0, uD.useState)([]),
-        [kD, TD] = (0, uD.useState)((() => jE)),
-        [vD] = (0, uD.useState)((() => new IE.b(dD.getBillingClient, dD.addPurchaseRecordOrTimerListener))),
-        nD = (0, uD.useRef)(new Set),
-        sD = (0, uD.useRef)(!1);
-
-      function ID(DD) {
-        mD((ED => ED.includes(DD) ? ED : [...ED, DD]))
-      }(0, uD.useEffect)((() => {
-        sD.current = !0;
-        const DD = vD.listen(),
-          ED = nD.current;
+    function NU() {
+      const UU = (0, IU.d)(),
+        [pU, aU] = (0, EU.useState)(!1);
+      return (0, EU.useEffect)((() => {
+        if (null !== UU) return;
+        const pU = setTimeout((() => {
+          aU(!0)
+        }), BU);
         return () => {
-          sD.current = !1, DD();
-          for (const DD of ED) clearTimeout(DD);
-          ED.clear()
+          clearTimeout(pU)
         }
-      }), [vD]);
-      const yD = void 0 !== (null === ED || void 0 === ED ? void 0 : ED.pendingIntentId);
-      return {
-        buyHeld: DD || yD,
-        notice: ED,
-        boughtIntentIds: cD,
-        waiverRefused: kD,
-        buy: async function(DD, ED) {
-          aD(null), SE.l.Ou("purchaseStarted", {
-            product: DD.productId
-          });
-          const cD = await async function(DD, ED, aD, cD) {
-            try {
-              const {
-                intentId: mD
-              } = await DD.purchasePackage(ED, {
-                hostInput: {
-                  source: "giftCardPage",
-                  ...aD ? oD.h : {}
-                },
-                language: CE.g.get().getCurrentLanguageCode(),
-                onConfirmingPayment: cD
-              });
-              return {
-                kind: "completed",
-                intentId: mD
-              }
-            } catch (mD) {
-              return (0, uE.i)(mD, null)
-            }
-          }((0, dD.getBillingClient)(), DD, ED, (() => {
-            aD(uE.d)
-          }));
-          switch (SE.l.Ou("purchaseEnded", {
-              outcome: cD.kind
-            }), aD((0, uE.j)(cD, {
-              awaitingApproval: "giftCard:purchasePending",
-              processing: "giftCard:purchasePending",
-              alreadyOwned: {
-                kind: "error",
-                key: uE.c
-              }
-            })), cD.kind) {
-            case "completed":
-              ID(cD.intentId);
-              break;
-            case "loginRequired":
-              aD({
-                kind: "error",
-                key: "giftCard:loginRequired"
-              });
-              break;
-            case "pending":
-            case "blocked": {
-              const {
-                intentId: DD
-              } = cD, ED = "pending" === cD.kind;
-              if (vD.follow(DD, (() => {
-                  aD((0, uE.o)(DD, null)), ID(DD)
-                }), (() => {
-                  ED && aD((0, uE.o)(DD, VE(DD)))
-                })), ED && sD.current) {
-                const ED = setTimeout((() => {
-                  nD.current.delete(ED), aD((0, uE.o)(DD, VE(DD)))
-                }), FE);
-                nD.current.add(ED)
-              }
-              break
-            }
-            case "failed": {
-              if (cD.errorKey === TE.h.giftCardWaiverRequired) return jE = !0, TD(!0), aD(null), !0;
-              const DD = function(DD) {
-                const ED = (0, TE.e)(DD);
-                if (void 0 === ED) return null;
-                const {
-                  window: aD,
-                  openCheckouts: cD
-                } = ED;
-                return cD ? {
-                  kind: "error",
-                  key: "giftCard:capOpenCheckouts"
-                } : {
-                  kind: "error",
-                  key: "giftCard:capReached",
-                  values: {
-                    time: (0, XD.f)(sE(aD, Date.now()))
-                  }
-                }
-              }(cD.errorKey);
-              null !== DD && aD(DD);
-              break
-            }
-          }
-          return !1
-        }
-      }
+      }), [UU]), null !== UU && void 0 !== UU ? UU : pU ? "on" : null
     }
 
-    function bE(DD) {
-      const ED = Math.max(1, DD);
-      return {
-        "--gift-card-columns": ED,
-        "--gift-card-phone-columns": 4 === ED ? 2 : ED
-      }
-    }
-
-    function WE() {
+    function LU(UU) {
+      let {
+        initialCode: pU,
+        onSpend: aU
+      } = UU;
       const {
-        t: DD
-      } = (0, mD.H)(), {
-        onSale: ED,
-        cards: aD,
-        waiverRequired: cD
-      } = function() {
-        var DD, ED, aD;
-        const cD = null !== (DD = (0, ZD.f)().hidden) && void 0 !== DD && DD,
-          [mD, kD] = (0, uD.useState)(null),
-          [TD, vD] = (0, uD.useState)(!0),
-          [nD, sD] = (0, uD.useState)(0);
-        (0, uD.useEffect)((() => {
-          let DD, ED = !1;
-          return mE().then((DD => {
-            ED || (kD(DD), vD(!1))
-          }), (aD => {
-            console.warn("Billing: loading the gift card offering failed, so the page shows US list prices until it loads:", aD), ED || (vD(!1), DD = setTimeout((() => {
-              sD((DD => DD + 1))
-            }), EE))
-          })), () => {
-            ED = !0, clearTimeout(DD)
-          }
-        }), [nD]);
-        const ID = null !== (ED = null === mD || void 0 === mD ? void 0 : mD.packages) && void 0 !== ED ? ED : null,
-          yD = null !== ID && ID.size > 0;
-        let SD;
-        return SD = yD ? UD.b.flatMap((DD => {
-          const ED = ID.get(DD.sku);
-          return ED ? [kE(DD, ED, (0, DE.e)(ED), cD)] : []
-        })) : UD.b.map((DD => kE(DD, null, TD ? null : (0, DE.i)(DD.usdPrice, "USD"), cD))), {
-          onSale: yD,
-          cards: SD,
-          waiverRequired: null === (aD = null === mD || void 0 === mD ? void 0 : mD.waiverRequired) || void 0 === aD || aD
+        t: rU
+      } = (0, dU.J)(), TU = NU(), {
+        userContext: fU,
+        isUserContextUpdating: WU
+      } = (0, CU.d)(), {
+        gameState: qU
+      } = (0, XU.o)(["gameState"]), lU = (0, bU.b)(), [RU, FU] = (0, EU.useState)((() => uU(pU))), [IU, BU] = (0, EU.useState)({
+        kind: "enter"
+      }), [LU, GU] = (0, EU.useState)(!1), [SU, iU] = (0, EU.useState)(null), [jU, eU] = (0, EU.useState)(null), [QU, tU] = (0, EU.useState)(0), JU = (0, EU.useRef)(null), yU = (0, EU.useRef)(new Set), kU = (0, cU.h)(RU), oU = fU.isLoggedIn();
+      (0, EU.useEffect)((() => {
+        iU(null)
+      }), [oU]), (0, EU.useEffect)((() => {
+        if (null === jU) return;
+        const UU = setTimeout((() => {
+          eU(null)
+        }), zU);
+        return () => {
+          clearTimeout(UU)
         }
-      }(), {
-        buyHeld: kD,
-        notice: TD,
-        boughtIntentIds: vD,
-        waiverRefused: nD,
-        buy: sD
-      } = eE(), ID = cD || nD, [yD, VD] = (0, uD.useState)(null);
-      if (vD.length > 0) return (0, MD.jsx)(hD, {
-        intentIds: vD
+      }), [jU]);
+      const gU = null === SU || void 0 === SU ? void 0 : SU.reason;
+      if ((0, EU.useEffect)((() => {
+          var UU, pU;
+          "enter" === IU.kind && "invalid" === gU && (null === (UU = JU.current) || void 0 === UU || UU.focus(), null === (pU = JU.current) || void 0 === pU || pU.select())
+        }), [IU.kind, gU]), "on" !== TU) return (0, xU.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        children: [(0, xU.jsx)(MU.c, {
+          children: rU("giftCardRedeem:title")
+        }), null === TU ? (0, xU.jsx)(vU.c, {}) : (0, xU.jsx)("div", {
+          className: "GiftCardRedeemText",
+          children: rU("offSite" === TU ? "giftCardRedeem:notHere" : "giftCardRedeem:unavailable")
+        })]
       });
-      return (0, MD.jsxs)("div", {
-        className: "PremiumCurrencyBundles GiftCardPicker",
-        children: [!ED && (0, MD.jsx)("p", {
-          className: "GiftCardComingSoon SmallTextBold",
-          children: DD("giftCard:comingSoon")
-        }), (0, MD.jsx)(FD.e, {
-          notice: TD,
-          className: "SmallTextBold"
-        }), (0, MD.jsx)("div", {
-          className: "PremiumCurrencyBundleGrid",
-          style: bE(aD.length),
-          children: aD.map((ED => {
-            var aD, cD;
-            const mD = ED.definition.gems.toLocaleString(),
-              TD = ED.package,
-              vD = DD("giftCard:buyLabel", {
-                amount: mD,
-                price: null !== (aD = ED.price) && void 0 !== aD ? aD : "\u2026"
-              }),
-              nD = null === TD || kD ? void 0 : () => {
-                (DD => {
-                  ID ? VD(DD) : sD(DD.pkg, !1).then((ED => {
-                    ED && VD(DD)
-                  }))
-                })({
-                  pkg: TD,
-                  title: vD
-                })
-              };
-            return (0, MD.jsx)(CD.c, {
-              bundle: {
-                tier: ED.tier,
-                amount: ED.definition.gems
-              },
-              bonusPercent: ED.bonusPercent,
-              artUrl: (0, YD.d)(ED.definition.gems),
-              className: SD()("GiftCardTile", {
-                GiftCardTileBuyable: void 0 !== nD
-              }),
-              onClick: nD,
-              children: (0, MD.jsx)(jD.m, {
-                className: "PremiumCurrencyBundleBuy",
-                disabled: null === TD,
-                loading: kD,
-                ariaLabel: vD,
-                onClick: DD => {
-                  DD.stopPropagation(), null === nD || void 0 === nD || nD()
-                },
-                children: null !== (cD = ED.price) && void 0 !== cD ? cD : (0, MD.jsx)("span", {
-                  className: "PremiumCurrencyBundlePricePending"
-                })
-              })
-            }, ED.definition.sku)
-          }))
-        }), null !== yD && (0, MD.jsx)(PD, {
-          title: yD.title,
-          close: () => {
-            VD(null)
-          },
-          onContinue: () => {
-            VD(null), sD(yD.pkg, !0)
+      async function mU() {
+        if (null === kU || LU) return;
+        GU(!0), iU(null);
+        const UU = await PU(kU),
+          pU = !0 === UU.ok ? null : UU,
+          aU = "failed" === (null === pU || void 0 === pU ? void 0 : pU.reason) && !0 !== pU.unsent;
+        if ((null === pU || aU) && HU.premiumCurrencyWalletStore.refresh(), lU.current) {
+          if (GU(!1), aU && yU.current.add(kU), !0 === UU.ok) {
+            const pU = !0 === UU.alreadyRedeemed && !yU.current.has(kU);
+            return yU.current.delete(kU), BU({
+              kind: "done",
+              gems: UU.gems,
+              balance: UU.balance,
+              alreadyRedeemed: pU
+            }), void(pU || tU((UU => UU + 1)))
           }
-        }, yD.pkg.productId)]
-      })
-    }
-    var wE = aD(4887),
-      ME = aD(3132);
-    const AE = ["giftCard:terms1", "giftCard:terms2", "giftCard:terms3", "giftCard:terms4", "giftCard:terms5", "giftCard:terms6", "giftCard:terms7"];
-
-    function PE() {
-      const {
-        t: DD
-      } = (0, mD.H)(), [ED, aD] = (0, uD.useState)(!1);
-      return (0, MD.jsxs)(MD.Fragment, {
-        children: [(0, MD.jsx)(ME.e, {
+          iU(pU), (0, ZU.h)(pU) && (eU(kU), BU({
+            kind: "enter"
+          }))
+        }
+      }
+      const wU = SU && (0, xU.jsx)("div", {
+          className: ("notYetRedeemable" === SU.reason ? "GiftCardRedeemWait" : "GiftCardRedeemError") + " SmallTextBold",
+          children: (0, ZU.e)(rU, SU)
+        }),
+        OU = (0, xU.jsx)(VU.d, {
+          disabled: LU,
           onClick: () => {
-            aD(!0)
+            iU(null), BU({
+              kind: "enter"
+            })
           },
-          children: DD("giftCard:termsTitle")
-        }), ED && (0, MD.jsx)(AD, {
-          close: () => {
-            aD(!1)
-          },
-          children: (0, MD.jsxs)("div", {
-            className: "GiftCardTerms",
-            children: [(0, MD.jsx)(eD.e, {
-              children: DD("giftCard:termsTitle")
-            }), (0, MD.jsx)("ul", {
-              children: AE.map((ED => (0, MD.jsx)("li", {
-                children: DD(ED)
-              }, ED)))
+          children: rU("giftCardRedeem:changeCode")
+        });
+      if ("done" === IU.kind) return (0, xU.jsxs)("div", {
+        className: "GiftCardRedeemStep GiftCardRedeemDone",
+        children: [(0, xU.jsx)(hU.b, {
+          showSignal: QU
+        }), IU.alreadyRedeemed ? (0, xU.jsxs)(xU.Fragment, {
+          children: [(0, xU.jsx)(MU.c, {
+            children: rU("giftCardRedeem:title")
+          }), (0, xU.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: rU("giftCardRedeem:alreadyRedeemed")
+          })]
+        }) : (0, xU.jsxs)(xU.Fragment, {
+          children: [(0, xU.jsx)(MU.c, {
+            children: rU("giftCardRedeem:doneTitle")
+          }), (0, xU.jsxs)("div", {
+            className: "GiftCardRedeemAdded",
+            children: ["+", (0, xU.jsx)(AU.j, {
+              amount: IU.gems
             })]
-          })
+          })]
+        }), (0, xU.jsxs)("div", {
+          className: "GiftCardRedeemBalance SmallTextBold",
+          children: [rU("giftCardRedeem:balance"), " ", (0, xU.jsx)(AU.j, {
+            amount: IU.balance
+          })]
+        }), (0, xU.jsx)(nU.j, {
+          className: "GiftCardRedeemPrimary",
+          onClick: aU,
+          children: rU("giftCardRedeem:spend")
+        }), (0, xU.jsx)(VU.d, {
+          onClick: () => {
+            FU(""), BU({
+              kind: "enter"
+            })
+          },
+          children: rU("giftCardRedeem:another")
+        })]
+      });
+      if ("confirm" === IU.kind && (WU || !oU)) return (0, xU.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        children: [(0, xU.jsx)(MU.c, {
+          children: rU("giftCardRedeem:loginTitle")
+        }), WU ? (0, xU.jsx)(vU.c, {}) : (0, xU.jsxs)(xU.Fragment, {
+          children: [(0, xU.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: rU("giftCardRedeem:loginText")
+          }), (0, xU.jsx)(DU.b, {
+            showProgressUpdateMessage: !1
+          })]
+        }), OU]
+      });
+      if ("confirm" === IU.kind && null !== kU) {
+        const UU = fU.getPlayerName();
+        return (0, xU.jsxs)("div", {
+          className: "GiftCardRedeemStep",
+          children: [(0, xU.jsx)(MU.c, {
+            children: rU("giftCardRedeem:title")
+          }), (0, xU.jsx)("div", {
+            className: "GiftCardRedeemText",
+            children: rU("giftCardRedeem:confirmTo", {
+              name: UU
+            })
+          }), (0, xU.jsx)("div", {
+            className: "GiftCardRedeemCode",
+            children: (0, cU.e)(kU)
+          }), wU, (0, xU.jsx)(nU.j, {
+            className: "GiftCardRedeemPrimary",
+            loading: LU,
+            padDefaultFocus: !0,
+            onClick: () => {
+              mU()
+            },
+            children: rU("giftCardRedeem:redeem")
+          }), (0, xU.jsxs)("div", {
+            className: "GiftCardRedeemLinks",
+            children: [OU, !(0, XU.h)(qU) && (0, xU.jsx)(VU.d, {
+              disabled: LU,
+              onClick: () => {
+                (0, sU.g)(fU.whamm)
+              },
+              children: rU("giftCardRedeem:switchAccount", {
+                name: UU
+              })
+            })]
+          })]
+        })
+      }
+      const Up = null !== kU && kU !== jU,
+        pp = () => {
+          Up && (iU(null), BU({
+            kind: "confirm"
+          }))
+        };
+      return (0, xU.jsxs)("div", {
+        className: "GiftCardRedeemStep",
+        "data-replay-mask-input": !0,
+        children: [(0, xU.jsx)(MU.c, {
+          children: rU("giftCardRedeem:title")
+        }), (0, xU.jsx)(KU.e, {
+          className: "GiftCardRedeemInput",
+          domRef: JU,
+          defaultValue: RU,
+          placeholderText: rU("giftCardRedeem:codePlaceholder"),
+          ariaLabel: rU("giftCardRedeem:codeLabel"),
+          maxLength: 32,
+          autoCapitalize: "characters",
+          autoCorrect: "off",
+          enterKeyHint: "go",
+          onValueChange: UU => {
+            FU(UU), null === SU || null !== jU && (0, cU.h)(UU) === jU || iU(null)
+          },
+          onEnter: pp
+        }), wU, null === SU && YU(RU) && (0, xU.jsx)("div", {
+          className: "GiftCardRedeemError SmallTextBold",
+          children: rU("giftCardRedeem:codeShape")
+        }), (0, xU.jsx)(nU.j, {
+          className: "GiftCardRedeemPrimary",
+          disabled: !Up,
+          onClick: pp,
+          children: rU("general:continue")
         })]
       })
     }
-    const NE = ["giftCard:what1", "giftCard:what2"],
-      GE = ["giftCard:redeemStep1", "giftCard:redeemStep2", "giftCard:redeemStep3"];
+  },
+  40157: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => XU,
+      e: () => dU
+    });
+    var EU = aU(106),
+      cU = aU(5026);
 
-    function tE() {
-      const {
-        t: DD
-      } = (0, mD.H)();
-      return (0, wE.q)() ? (0, MD.jsxs)(vD.g, {
-        children: [(0, MD.jsxs)("main", {
-          className: "GiftCardPageBody",
-          children: [(0, MD.jsxs)("header", {
-            className: "GiftCardPageHeader",
-            children: [(0, MD.jsx)("h1", {
-              className: "FullyFancyText",
-              children: DD("giftCard:heading")
-            }), (0, MD.jsx)("p", {
-              className: "SmallTextBold",
-              children: DD("giftCard:subline")
-            })]
-          }), (0, MD.jsx)(WE, {}), (0, MD.jsxs)("div", {
-            className: "GiftCardPageColumns",
-            children: [(0, MD.jsxs)("section", {
-              children: [(0, MD.jsx)(sD.e, {
-                title: DD("giftCard:whatTitle")
-              }), (0, MD.jsx)("p", {
-                className: "GiftCardPageLead",
-                children: DD("giftCard:whatLead")
-              }), (0, MD.jsxs)("ul", {
-                children: [NE.map((ED => (0, MD.jsx)("li", {
-                  children: DD(ED)
-                }, ED))), (0, MD.jsx)(KE, {})]
-              })]
-            }), (0, MD.jsxs)("section", {
-              children: [(0, MD.jsx)(sD.e, {
-                title: DD("giftCard:redeemTitle")
-              }), (0, MD.jsx)("ol", {
-                children: GE.map((ED => (0, MD.jsx)("li", {
-                  children: DD(ED)
-                }, ED)))
-              }), (0, MD.jsx)(nD.LinkPreserveSearch, {
-                className: "GiftCardPageRedeemLink",
-                to: cD.i,
-                children: DD("giftCardRedeem:pageLink")
-              })]
-            })]
-          }), (0, MD.jsxs)("section", {
-            children: [(0, MD.jsx)(sD.e, {
-              title: DD("giftCard:missingCodeTitle")
-            }), (0, MD.jsx)("p", {
-              className: "GiftCardPageMissingCode",
-              children: DD("giftCard:missingCodeText")
-            })]
-          }), (0, MD.jsxs)(ID.c, {
-            as: "aside",
-            level: 2,
-            surface: "panel",
-            className: "GiftCardPageScam",
-            children: [(0, MD.jsx)("h2", {
-              children: DD("giftCard:scamTitle")
-            }), (0, MD.jsx)("p", {
-              children: DD("giftCard:scamText")
-            })]
-          }), (0, MD.jsxs)("nav", {
-            className: "GiftCardPageLegalLinks",
-            children: [(0, MD.jsx)(PE, {}), (0, MD.jsx)(nD.LinkPreserveSearch, {
-              to: "/terms-of-service",
-              children: DD("homePage:termsOfService")
-            }), (0, MD.jsx)(nD.LinkPreserveSearch, {
-              to: "/privacy-policy",
-              children: DD("homePage:privacyPolicy")
-            })]
-          })]
-        }), (0, MD.jsx)(TD.e, {})]
-      }) : (0, MD.jsx)(vD.g, {
-        children: (0, MD.jsx)("main", {
-          className: "GiftCardPageBody",
-          children: (0, MD.jsxs)("header", {
-            className: "GiftCardPageHeader",
-            children: [(0, MD.jsx)("h1", {
-              className: "FullyFancyText",
-              children: DD("giftCard:heading")
-            }), (0, MD.jsx)("p", {
-              className: "SmallTextBold",
-              children: DD("giftCard:notSoldHere")
-            })]
-          })
-        })
-      })
+    function XU() {
+      const UU = EU.featureFlags.isOwnTopLevelSite,
+        pU = cU.d.useAnswer(UU);
+      return UU ? null === pU ? null : pU ? "on" : "off" : "offSite"
     }
 
-    function KE() {
-      const {
-        t: DD
-      } = (0, mD.H)();
-      return null === (0, kD.h)() ? null : (0, MD.jsx)("li", {
-        children: DD("giftCard:what3")
-      })
+    function dU() {
+      return "on" === XU()
     }
   },
-  40181: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => sD,
-      g: () => ID
+  40174: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => dU,
+      f: () => cU,
+      h: () => HU
     });
-    const cD = aD.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
-      mD = aD.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
-      kD = aD.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
-      TD = aD.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
-      vD = aD.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
-      nD = new Map([
-        [2100, cD],
-        [5250, kD],
-        [11e3, TD],
-        [22e3, vD]
-      ]);
+    var EU = aU(40166);
 
-    function sD(DD) {
-      return nD.get(DD)
-    }
-    const ID = mD
-  },
-  39910: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => TD,
-      f: () => mD,
-      i: () => vD
-    });
-    var cD = aD(39906);
-
-    function mD(DD) {
-      return new Date(DD).toLocaleString(void 0, {
+    function cU(UU) {
+      return new Date(UU).toLocaleString(void 0, {
         dateStyle: "medium",
         timeStyle: "short"
       })
     }
 
-    function kD(DD) {
-      const ED = new Date(DD);
-      return ED.toDateString() === (new Date).toDateString() ? ED.toLocaleTimeString(void 0, {
+    function XU(UU) {
+      const pU = new Date(UU);
+      return pU.toDateString() === (new Date).toDateString() ? pU.toLocaleTimeString(void 0, {
         timeStyle: "short"
-      }) : mD(DD)
+      }) : cU(UU)
     }
 
-    function TD(DD, ED) {
-      switch (ED.reason) {
+    function dU(UU, pU) {
+      switch (pU.reason) {
         case "notYetRedeemable":
-          return DD("giftCardRedeem:notYetRedeemable", {
-            time: mD(ED.redeemableAt)
+          return UU("giftCardRedeem:notYetRedeemable", {
+            time: cU(pU.redeemableAt)
           });
         case "verifyHuman":
-          return DD("accountRecovery:verifyHuman");
+          return UU("accountRecovery:verifyHuman");
         case "tooFast":
-          return DD(cD.g);
+          return UU(EU.j);
         case "rateLimited":
         case "dailyLimit":
-          return DD(`giftCardRedeem:${ED.reason}`, {
-            time: kD(ED.retryAt)
+          return UU(`giftCardRedeem:${pU.reason}`, {
+            time: XU(pU.retryAt)
           });
         case "invalid":
         case "loginRequired":
         case "notEligible":
         case "unavailable":
         case "failed":
-          return DD(`giftCardRedeem:${ED.reason}`)
+          return UU(`giftCardRedeem:${pU.reason}`)
       }
     }
 
-    function vD(DD) {
-      return "invalid" === DD.reason || "notYetRedeemable" === DD.reason
+    function HU(UU) {
+      return "invalid" === UU.reason || "notYetRedeemable" === UU.reason
     }
   },
-  40174: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
+  40166: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => cU,
+      i: () => EU,
+      j: () => XU,
+      k: () => HU,
+      m: () => dU
     });
-    var cD = aD(1435);
+    const EU = "/index/gift-cards/redeem",
+      cU = "/index/gift-cards/purchased",
+      XU = "giftCardRedeem:tooFast";
 
-    function mD(DD) {
-      let {
-        title: ED
-      } = DD;
-      return (0, cD.jsx)("h2", {
-        className: "StoreSectionDivider",
-        children: (0, cD.jsx)("span", {
-          className: "StoreSectionDividerTitle",
-          children: ED
-        })
-      })
+    function dU(UU) {
+      return "notRequired" !== (null === UU || void 0 === UU ? void 0 : UU.cancellationWaiver)
     }
-  },
-  40310: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => nD
-    });
-    var cD = aD(5024),
-      mD = aD(1522),
-      kD = aD(5020),
-      TD = aD(2012),
-      vD = aD(1435);
-
-    function nD(DD) {
-      let {
-        text: ED,
-        shareLabel: aD
-      } = DD;
-      const {
-        t: nD
-      } = (0, mD.H)(), [sD, ID] = (0, kD.l)(), uD = void 0 !== aD && (0, kD.f)();
-      return (0, vD.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, vD.jsx)("div", {
-          className: "CopyTextRowText",
-          children: ED
-        }), (0, vD.jsx)(TD.h, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            uD ? (0, kD.i)(ED, {
-              useShareSheet: !0,
-              onOutcome: DD => {
-                "copied" === DD && ID()
-              }
-            }) : (0, cD.j)(ED).then(ID, (DD => {
-              console.error("Failed to copy text:", DD)
-            }))
-          },
-          disabled: sD,
-          children: sD ? nD("general:copied") : uD ? aD : nD("general:copy")
-        })]
-      })
-    }
-  },
-  40280: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD
-    });
-    var cD = aD(70);
-
-    function mD(DD, ED) {
-      (0, cD.useLayoutEffect)((() => {
-        if (!ED) return;
-        const aD = document.documentElement.classList;
-        return aD.add(DD), () => {
-          aD.remove(DD)
-        }
-      }), [DD, ED])
-    }
-  },
-  39906: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD,
-      f: () => cD,
-      g: () => kD,
-      h: () => vD,
-      i: () => TD
-    });
-    const cD = "/index/gift-cards/redeem",
-      mD = "/index/gift-cards/purchased",
-      kD = "giftCardRedeem:tooFast";
-
-    function TD(DD) {
-      return "notRequired" !== (null === DD || void 0 === DD ? void 0 : DD.cancellationWaiver)
-    }
-    const vD = {
+    const HU = {
       cancellationWaiver: "1"
     }
   },
-  39917: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => mD,
-      e: () => vD,
-      f: () => TD
+  40178: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      e: () => HU,
+      h: () => dU
     });
-    const cD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ",
-      mD = 16,
-      kD = 4;
+    const EU = "0123456789ABCDEFGHJKMNPQRSTVWXYZ",
+      cU = 16,
+      XU = 4;
 
-    function TD(DD) {
-      const ED = DD.toUpperCase().replace(/[\s-]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
-      if (ED.length !== mD) return null;
-      for (const aD of ED)
-        if (!cD.includes(aD)) return null;
-      return ED
+    function dU(UU) {
+      const pU = UU.toUpperCase().replace(/[\s-]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
+      if (pU.length !== cU) return null;
+      for (const aU of pU)
+        if (!EU.includes(aU)) return null;
+      return pU
     }
 
-    function vD(DD) {
-      const ED = [];
-      for (let aD = 0; aD < DD.length; aD += kD) ED.push(DD.slice(aD, aD + kD));
-      return ED.join("-")
+    function HU(UU) {
+      const pU = [];
+      for (let aU = 0; aU < UU.length; aU += XU) pU.push(UU.slice(aU, aU + XU));
+      return pU.join("-")
     }
-  },
-  43491: () => {}
+  }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

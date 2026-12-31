@@ -1,85 +1,85 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8768: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1932),
+      dU = aU(2027),
+      HU = aU(6115),
+      sU = aU(871),
+      hU = aU(6086),
+      DU = aU(7324),
+      vU = aU(1455);
 
-    function em(mm) {
+    function AU(UU) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: pU,
+        defer: aU = !1
+      } = UU;
+      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        AU = (0, hU.g)(pU, EU),
+        nU = (0, HU.g)(AU, {
+          defer: aU
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        MU = void 0 !== nU.blurhash;
+      return (0, vU.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
+          className: cU()("SchematicImage", DU.h, {
+            SchematicImageFadeIn: nU.fadeIn && !MU
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, DU.f)(nU),
+          children: (0, vU.jsx)(DU.b, {
+            image: nU
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), nU.failed && (0, vU.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, vU.jsx)(XU.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10343: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => pm
+  10510: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => QU
     });
-    Qm(8625);
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(454),
-      gm = Qm(10335),
-      Ym = Qm(1319),
-      cm = Qm(715),
-      Km = Qm(1312),
-      ym = Qm(1469),
-      em = Qm(1994),
-      Fm = Qm(7186),
-      bm = Qm(1394),
-      Vm = Qm(8632),
-      Dm = Qm(3392),
-      um = Qm(3780),
-      Pm = Qm(1934),
-      tm = Qm(7715),
-      Jm = Qm(8636),
-      Am = Qm(1949),
-      Zm = Qm(2007),
-      km = Qm(7712),
-      om = Qm(5298),
-      Sm = Qm(10351),
-      Tm = Qm(8645),
-      rm = Qm(10123),
-      dm = Qm(2033),
-      sm = Qm(1375);
-    const Gm = [{
+    aU(8759);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(467),
+      HU = aU(10506),
+      sU = aU(1398),
+      hU = aU(768),
+      DU = aU(1395),
+      vU = aU(1609),
+      AU = aU(2056),
+      nU = aU(7346),
+      MU = aU(1482),
+      KU = aU(8768),
+      VU = aU(3450),
+      bU = aU(3802),
+      CU = aU(2018),
+      rU = aU(7854),
+      TU = aU(8772),
+      fU = aU(2027),
+      WU = aU(2071),
+      qU = aU(7848),
+      lU = aU(5347),
+      RU = aU(10514),
+      FU = aU(8774),
+      PU = aU(10313),
+      IU = aU(2097),
+      ZU = aU(1455);
+    const xU = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -89,527 +89,533 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      fm = 25,
-      hm = "scope",
-      Um = "category",
-      Nm = "customGames";
-    const wm = {
+      zU = 25,
+      BU = "scope",
+      uU = "category",
+      YU = "customGames";
+
+    function NU(UU) {
+      return dU.ib.includes(UU) ? UU : null
+    }
+    const LU = {
       playsPerDay: null,
       avgPlaytimeMinutes: null,
       retention: null
     };
 
-    function Im(mm) {
+    function GU(UU, pU, aU, EU, cU) {
+      return UU.map(((UU, XU) => {
+        var dU;
+        const hU = EU + XU + 1;
+        if ("customGame" === UU.type) {
+          const pU = UU.preview,
+            aU = (0, nU.q)(pU) ? pU : null;
+          return {
+            key: pU.schematicId,
+            position: hU,
+            thumbnail: (0, ZU.jsx)(KU.c, {
+              game: pU
+            }),
+            name: pU.name,
+            owner: UU.owner,
+            category: pU.gameCategory,
+            ccu: pU.ccu,
+            favourites: pU.favourites,
+            discoverability: aU,
+            earnings: null !== aU ? (0, HU.g)(aU) : null,
+            url: (0, IU.t)((0, sU.d)(pU.schematicId))
+          }
+        }
+        const DU = UU.gameNameWithVariation,
+          vU = (0, sU.f)(DU, !0);
+        return {
+          key: DU,
+          position: hU,
+          thumbnail: (0, ZU.jsx)(FU.b, {
+            game: DU
+          }),
+          name: (0, IU.q)(DU, cU),
+          owner: null,
+          category: (0, IU.i)(DU),
+          ccu: (0, lU.e)(DU, pU),
+          favourites: null,
+          discoverability: null !== (dU = aU[vU]) && void 0 !== dU ? dU : null,
+          earnings: null,
+          url: (0, IU.t)(vU)
+        }
+      }))
+    }
+
+    function SU(UU, pU, aU) {
+      const [cU, XU] = (0, EU.useState)({}), dU = aU ? (null !== UU && void 0 !== UU ? UU : []).flatMap((UU => "firstPartyGame" === UU.type ? [(0, sU.f)(UU.gameNameWithVariation, !0)] : [])).join(",") : "", HU = (0, EU.useMemo)((() => "" === dU ? [] : dU.split(",")), [dU]);
+      return (0, EU.useEffect)((() => {
+        if (0 === HU.length) return void XU({});
+        let UU = !1;
+        return AU.e.getGamesByAnalyticsIds(pU, HU).then((pU => {
+          UU || XU(pU)
+        })).catch((UU => {
+          console.error("Failed to load first party discoverability for the studio leaderboard", UU)
+        })), () => {
+          UU = !0
+        }
+      }), [HU, pU]), cU
+    }
+
+    function iU(UU) {
       let {
-        position: xm
-      } = mm;
-      const Qm = rm.b[xm];
-      return (0, sm.jsxs)("td", {
-        className: Om()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== Qm,
-          [`StudioLeaderboardTopPosition${xm}`]: void 0 !== Qm
+        position: pU
+      } = UU;
+      const aU = PU.c[pU];
+      return (0, ZU.jsxs)("td", {
+        className: XU()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== aU,
+          [`StudioLeaderboardTopPosition${pU}`]: void 0 !== aU
         }),
-        children: [void 0 !== Qm && (0, sm.jsx)("img", {
+        children: [void 0 !== aU && (0, ZU.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: Qm,
+          src: aU,
           alt: ""
-        }), xm]
+        }), pU]
       })
     }
 
-    function Em(mm) {
+    function jU(UU) {
       let {
-        discoverability: xm
-      } = mm;
+        discoverability: pU
+      } = UU;
       const {
-        playsPerDay: Qm,
-        avgPlaytimeMinutes: Xm,
-        retention: Om
-      } = null === xm ? wm : (0, Fm.m)(xm);
-      return (0, sm.jsxs)(am.Fragment, {
-        children: [(0, sm.jsx)("td", {
-          children: null !== Qm ? (0, Fm.d)(Qm) : "-"
-        }), (0, sm.jsx)("td", {
-          children: null !== Xm ? (0, Fm.f)(Xm) : "-"
-        }), (0, sm.jsx)("td", {
-          children: null !== Om ? (0, Fm.j)(Om) : "-"
+        playsPerDay: aU,
+        avgPlaytimeMinutes: cU,
+        retention: XU
+      } = null === pU ? LU : (0, nU.i)(pU);
+      return (0, ZU.jsxs)(EU.Fragment, {
+        children: [(0, ZU.jsx)("td", {
+          children: null !== aU ? (0, nU.c)(aU) : "-"
+        }), (0, ZU.jsx)("td", {
+          children: null !== cU ? (0, nU.d)(cU) : "-"
+        }), (0, ZU.jsx)("td", {
+          children: null !== XU ? (0, nU.h)(XU) : "-"
         })]
       })
     }
 
-    function Bm(mm) {
+    function eU(UU) {
       let {
-        discoverability: xm
-      } = mm;
-      return (0, sm.jsx)("td", {
+        discoverability: pU
+      } = UU;
+      return (0, ZU.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === xm || void 0 === xm ? void 0 : xm.engagementScore) ? (0, cm.E)(Math.round(xm.engagementScore)) : "-"
+        children: void 0 !== (null === pU || void 0 === pU ? void 0 : pU.engagementScore) ? (0, hU.H)(Math.round(pU.engagementScore)) : "-"
       })
     }
 
-    function pm() {
-      var mm, xm;
+    function QU() {
+      var UU, pU;
       const {
-        t: Qm
-      } = (0, ym.A)(), Xm = (0, Zm.useNavigatePreserveSearch)(), {
-        userContext: Om,
-        isUserContextUpdating: rm
-      } = (0, bm.d)(), wm = (0, om.k)(), [pm, lm] = (0, km.p)(), Mm = (im = pm.get(hm), Gm.some((mm => mm.scope === im)) ? im : Nm);
-      var im;
-      const Wm = function(mm) {
-          return nm.hb.includes(mm) ? mm : null
-        }(pm.get(Um)),
-        jm = (0, km.h)(pm.get(km.e)),
-        [qm, zm] = (0, am.useState)(null),
-        [Lm, Cm] = (0, am.useState)(!1);
+        t: aU
+      } = (0, vU.J)(), cU = (0, WU.useNavigatePreserveSearch)(), {
+        userContext: XU,
+        isUserContextUpdating: HU
+      } = (0, MU.d)(), sU = (0, lU.k)(), [nU, KU] = (0, qU.l)(), PU = (IU = nU.get(BU), xU.some((UU => UU.scope === IU)) ? IU : YU);
+      var IU;
+      const LU = NU(nU.get(uU)),
+        QU = (0, qU.f)(nU.get(qU.e)),
+        [tU, JU] = (0, EU.useState)(null),
+        [yU, kU] = (0, EU.useState)(!1);
 
-      function Rm(mm) {
-        lm((xm => {
-          (0, km.j)(xm, hm, mm.scope === Nm ? null : mm.scope), (0, km.j)(xm, Um, mm.category), (0, km.m)(xm, mm.page)
+      function oU(UU) {
+        KU((pU => {
+          (0, qU.h)(pU, BU, UU.scope === YU ? null : UU.scope), (0, qU.h)(pU, uU, UU.category), (0, qU.i)(pU, UU.page)
         }))
       }
-      const Hm = !rm && Om.playerHasRank("developer"),
-        mx = Hm && "allGames" === Mm,
-        xx = Hm && "dormantGames" === Mm;
-      (0, am.useEffect)((() => {
-        if (rm) return;
-        let mm = !1;
-        return zm(null), Cm(!1), em.b.getPublishedGamePreviews(Om, {
+      const gU = !HU && XU.playerHasRank("developer"),
+        mU = gU && "allGames" === PU,
+        wU = gU && "dormantGames" === PU;
+      (0, EU.useEffect)((() => {
+        if (HU) return;
+        let UU = !1;
+        return JU(null), kU(!1), AU.e.getPublishedGamePreviews(XU, {
           searchQuery: null,
-          pageNumber: jm,
-          pageSize: fm,
+          pageNumber: QU,
+          pageSize: zU,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== Wm ? [Wm] : [],
+          gameCategories: null !== LU ? [LU] : [],
           upAndComing: !1,
-          dormantGames: xx,
+          dormantGames: wU,
           sortByEngagementScore: !0,
-          firstPartyGameNames: mx ? Km.d : void 0,
+          firstPartyGameNames: mU ? DU.e : void 0,
           includeOwners: !0
-        }).then((xm => {
-          mm || zm(xm)
-        })).catch((xm => {
-          console.error("Failed to load the studio leaderboard", xm), mm || Cm(!0)
+        }).then((pU => {
+          UU || JU(pU)
+        })).catch((pU => {
+          console.error("Failed to load the studio leaderboard", pU), UU || kU(!0)
         })), () => {
-          mm = !0
+          UU = !0
         }
-      }), [rm, mx, xx, Wm, jm, Om]);
-      const Qx = null !== (mm = null === qm || void 0 === qm ? void 0 : qm.results) && void 0 !== mm ? mm : null,
-        ax = function(mm, xm, Qm) {
-          const [Xm, Om] = (0, am.useState)({}), nm = Qm ? (null !== mm && void 0 !== mm ? mm : []).flatMap((mm => "firstPartyGame" === mm.type ? [(0, Ym.h)(mm.gameNameWithVariation, !0)] : [])).join(",") : "", gm = (0, am.useMemo)((() => "" === nm ? [] : nm.split(",")), [nm]);
-          return (0, am.useEffect)((() => {
-            if (0 === gm.length) return void Om({});
-            let mm = !1;
-            return em.b.getGamesByAnalyticsIds(xm, gm).then((xm => {
-              mm || Om(xm)
-            })).catch((mm => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", mm)
-            })), () => {
-              mm = !0
-            }
-          }), [gm, xm]), Xm
-        }(Qx, Om, Hm),
-        Xx = null !== Qx ? function(mm, xm, Qm, am, Xm) {
-          return mm.map(((mm, Om) => {
-            var nm;
-            const cm = am + Om + 1;
-            if ("customGame" === mm.type) {
-              const xm = mm.preview,
-                Qm = (0, Fm.r)(xm) ? xm : null;
-              return {
-                key: xm.schematicId,
-                position: cm,
-                thumbnail: (0, sm.jsx)(Vm.c, {
-                  game: xm
-                }),
-                name: xm.name,
-                owner: mm.owner,
-                category: xm.gameCategory,
-                ccu: xm.ccu,
-                favourites: xm.favourites,
-                discoverability: Qm,
-                earnings: null !== Qm ? (0, gm.h)(Qm) : null,
-                url: (0, dm.s)((0, Ym.e)(xm.schematicId))
-              }
-            }
-            const Km = mm.gameNameWithVariation,
-              ym = (0, Ym.h)(Km, !0);
-            return {
-              key: Km,
-              position: cm,
-              thumbnail: (0, sm.jsx)(Tm.c, {
-                game: Km
-              }),
-              name: (0, dm.q)(Km, Xm),
-              owner: null,
-              category: (0, dm.h)(Km),
-              ccu: (0, om.b)(Km, xm),
-              favourites: null,
-              discoverability: null !== (nm = Qm[ym]) && void 0 !== nm ? nm : null,
-              earnings: null,
-              url: (0, dm.s)(ym)
-            }
-          }))
-        }(Qx, wm, ax, (jm - 1) * fm, Qm) : [],
-        Ox = !Lm && null === qm,
-        nx = !Ox && !Lm && 0 === Xx.length,
-        gx = null !== (xm = null === qm || void 0 === qm ? void 0 : qm.totalPages) && void 0 !== xm ? xm : 1;
-      return (0, sm.jsxs)("div", {
+      }), [HU, mU, wU, LU, QU, XU]);
+      const OU = null !== (UU = null === tU || void 0 === tU ? void 0 : tU.results) && void 0 !== UU ? UU : null,
+        Up = SU(OU, XU, gU),
+        pp = null !== OU ? GU(OU, sU, Up, (QU - 1) * zU, aU) : [],
+        ap = !yU && null === tU,
+        Ep = !ap && !yU && 0 === pp.length,
+        cp = null !== (pU = null === tU || void 0 === tU ? void 0 : tU.totalPages) && void 0 !== pU ? pU : 1;
+      return (0, ZU.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, sm.jsx)("div", {
+        children: [(0, ZU.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, sm.jsx)("h1", {
+          children: (0, ZU.jsx)("h1", {
             className: "StudioPageTitle",
-            children: Qm("studio:leaderboard")
+            children: aU("studio:leaderboard")
           })
-        }), (0, sm.jsxs)("div", {
+        }), (0, ZU.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!xx && (0, sm.jsx)("div", {
-            children: Qm("studio:leaderboardBanner")
-          }), xx && (0, sm.jsx)("div", {
-            children: Qm("studio:leaderboardDormantBanner")
-          }), (0, sm.jsx)("div", {
-            children: Qm("studio:leaderboardMetricsBanner", {
-              days: nm.qb
+          children: [!wU && (0, ZU.jsx)("div", {
+            children: aU("studio:leaderboardBanner")
+          }), wU && (0, ZU.jsx)("div", {
+            children: aU("studio:leaderboardDormantBanner")
+          }), (0, ZU.jsx)("div", {
+            children: aU("studio:leaderboardMetricsBanner", {
+              days: dU.sb
             })
           })]
-        }), Hm && (0, sm.jsx)("div", {
+        }), gU && (0, ZU.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: Gm.map((mm => (0, sm.jsx)(Pm._, {
-            active: Mm === mm.scope,
+          children: xU.map((UU => (0, ZU.jsx)(CU.V, {
+            active: PU === UU.scope,
             onClick: () => {
-              Rm({
-                scope: mm.scope,
-                category: Wm,
+              oU({
+                scope: UU.scope,
+                category: LU,
                 page: 1
               })
             },
-            children: Qm(mm.title)
-          }, mm.scope)))
-        }), (0, sm.jsxs)("div", {
+            children: aU(UU.title)
+          }, UU.scope)))
+        }), (0, ZU.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, sm.jsx)(Pm._, {
-            active: null === Wm,
+          children: [(0, ZU.jsx)(CU.V, {
+            active: null === LU,
             onClick: () => {
-              Rm({
-                scope: Mm,
+              oU({
+                scope: PU,
                 category: null,
                 page: 1
               })
             },
-            children: Qm("studio:leaderboardAllCategories")
-          }), nm.hb.map((mm => (0, sm.jsx)(Pm._, {
-            active: Wm === mm,
+            children: aU("studio:leaderboardAllCategories")
+          }), dU.ib.map((UU => (0, ZU.jsx)(CU.V, {
+            active: LU === UU,
             onClick: () => {
-              Rm({
-                scope: Mm,
-                category: mm,
+              oU({
+                scope: PU,
+                category: UU,
                 page: 1
               })
             },
-            children: (0, nm.yb)(mm)
-          }, mm)))]
-        }), Ox && (0, sm.jsx)("div", {
+            children: (0, dU.Cb)(UU)
+          }, UU)))]
+        }), ap && (0, ZU.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, sm.jsx)(Am.c, {})
-        }), Lm && (0, sm.jsx)("div", {
+          children: (0, ZU.jsx)(fU.c, {})
+        }), yU && (0, ZU.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Qm("studio:failedToLoadLeaderboard")
-        }), nx && (0, sm.jsx)("div", {
+          children: aU("studio:failedToLoadLeaderboard")
+        }), Ep && (0, ZU.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Qm("studio:leaderboardEmpty")
-        }), !Ox && !Lm && !nx && (0, sm.jsx)("div", {
+          children: aU("studio:leaderboardEmpty")
+        }), !ap && !yU && !Ep && (0, ZU.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, sm.jsx)(Jm.c, {
+          children: (0, ZU.jsx)(TU.c, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: Qm("general:game")
+              header: aU("general:game")
             }, {
               key: "owner",
-              header: Qm("general:owner")
-            }, ...null === Wm ? [{
+              header: aU("general:owner")
+            }, ...null === LU ? [{
               key: "category",
-              header: Qm("general:category")
-            }] : [], ...Hm ? [{
+              header: aU("general:category")
+            }] : [], ...gU ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: Qm("studio:leaderboardPlaysPerDay")
+              header: aU("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: Qm("studio:leaderboardSessionLength")
+              header: aU("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: Qm("studio:leaderboardSessionsPerPlayer")
+              header: aU("studio:leaderboardSessionsPerPlayer")
             }, {
               key: "earnings",
-              header: Qm("creatorMonetise:earningsPerPlayer_total")
+              header: aU("creatorMonetise:earningsPerPlayer_total")
             }, {
               key: "favourites",
-              header: Qm("general:favourites")
+              header: aU("general:favourites")
             }],
-            rows: Xx,
-            getRowKey: mm => mm.key,
-            renderRow: mm => (0, sm.jsxs)("tr", {
+            rows: pp,
+            getRowKey: UU => UU.key,
+            renderRow: UU => (0, ZU.jsxs)("tr", {
               "data-click-sound": "on",
-              onClick: xm => {
-                null === xm.target.closest(`[${um.f}]`) && Xm(mm.url)
+              onClick: pU => {
+                null === pU.target.closest(`[${bU.h}]`) && cU(UU.url)
               },
-              children: [(0, sm.jsx)(Im, {
-                position: mm.position
-              }), (0, sm.jsx)("td", {
-                children: (0, sm.jsx)(Tm.f, {
-                  thumbnail: mm.thumbnail,
-                  name: mm.name,
-                  ccu: xx ? null : mm.ccu
+              children: [(0, ZU.jsx)(iU, {
+                position: UU.position
+              }), (0, ZU.jsx)("td", {
+                children: (0, ZU.jsx)(FU.d, {
+                  thumbnail: UU.thumbnail,
+                  name: UU.name,
+                  ccu: wU ? null : UU.ccu
                 })
-              }), (0, sm.jsxs)("td", {
+              }), (0, ZU.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === mm.owner && "-", null !== mm.owner && (0, sm.jsx)(Dm.f, {
-                  playerSocialPreview: mm.owner,
+                children: [null === UU.owner && "-", null !== UU.owner && (0, ZU.jsx)(VU.g, {
+                  playerSocialPreview: UU.owner,
                   showLocation: !1
                 })]
-              }), null === Wm && (0, sm.jsx)("td", {
-                children: (0, nm.yb)(mm.category)
-              }), Hm && (0, sm.jsx)(Bm, {
-                discoverability: mm.discoverability
-              }), (0, sm.jsx)(Em, {
-                discoverability: mm.discoverability
-              }), (0, sm.jsx)(Sm.c, {
-                earnings: mm.earnings
-              }), (0, sm.jsx)("td", {
-                children: null !== mm.favourites ? (0, cm.E)(mm.favourites) : "-"
+              }), null === LU && (0, ZU.jsx)("td", {
+                children: (0, dU.Cb)(UU.category)
+              }), gU && (0, ZU.jsx)(eU, {
+                discoverability: UU.discoverability
+              }), (0, ZU.jsx)(jU, {
+                discoverability: UU.discoverability
+              }), (0, ZU.jsx)(RU.e, {
+                earnings: UU.earnings
+              }), (0, ZU.jsx)("td", {
+                children: null !== UU.favourites ? (0, hU.H)(UU.favourites) : "-"
               })]
             })
           })
-        }), !Lm && (0, sm.jsx)(tm.d, {
+        }), !yU && (0, ZU.jsx)(rU.b, {
           className: "AnimFadeIn",
-          page: jm,
-          totalPages: gx,
-          onSetPage: mm => {
-            Rm({
-              scope: Mm,
-              category: Wm,
-              page: mm
+          page: QU,
+          totalPages: cp,
+          onSetPage: UU => {
+            oU({
+              scope: PU,
+              category: LU,
+              page: UU
             })
           }
         })]
       })
     }
   },
-  8645: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => cm
+  8774: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => DU,
+      d: () => hU
     });
-    var am = Qm(715),
-      Xm = Qm(1469),
-      Om = Qm(1809),
-      nm = Qm(2033),
-      gm = Qm(1375);
+    var EU = aU(768),
+      cU = aU(1609),
+      XU = aU(1906),
+      dU = aU(2097),
+      HU = aU(1455);
 
-    function Ym(mm) {
+    function sU(UU) {
       let {
-        ccu: xm
-      } = mm;
+        ccu: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Xm.A)(), nm = Qm("studio:liveCcu", {
-        players: (0, am.E)(xm)
+        t: aU
+      } = (0, cU.J)(), dU = aU("studio:liveCcu", {
+        players: (0, EU.H)(pU)
       });
-      return (0, gm.jsx)(Om.g, {
-        tooltipInner: nm,
+      return (0, HU.jsx)(XU.g, {
+        tooltipInner: dU,
         hoverOnly: !0,
-        children: (0, gm.jsx)("span", {
+        children: (0, HU.jsx)("span", {
           className: "StudioTableThumbnailCcu SmallTextBold",
           role: "img",
-          "aria-label": nm,
-          children: (0, am.E)(xm)
+          "aria-label": dU,
+          children: (0, EU.H)(pU)
         })
       })
     }
 
-    function cm(mm) {
+    function hU(UU) {
       let {
-        thumbnail: xm,
-        name: Qm,
-        ccu: am = null
-      } = mm;
-      return (0, gm.jsxs)("div", {
+        thumbnail: pU,
+        name: aU,
+        ccu: EU = null
+      } = UU;
+      return (0, HU.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, gm.jsxs)("div", {
+        children: [(0, HU.jsxs)("div", {
           className: "StudioTableThumbnail",
-          children: [xm, null !== am && (0, gm.jsx)(Ym, {
-            ccu: am
+          children: [pU, null !== EU && (0, HU.jsx)(sU, {
+            ccu: EU
           })]
-        }), (0, gm.jsx)("span", {
+        }), (0, HU.jsx)("span", {
           className: "StudioTableGameName",
-          children: Qm
+          children: aU
         })]
       })
     }
 
-    function Km(mm) {
+    function DU(UU) {
       let {
-        game: xm
-      } = mm;
-      return (0, gm.jsx)("img", {
+        game: pU
+      } = UU;
+      return (0, HU.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, nm.o)(xm),
+        src: (0, dU.p)(pU),
         alt: ""
       })
     }
   },
-  10351: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => ym,
-      g: () => Km,
-      i: () => cm
+  10514: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => vU,
+      g: () => DU,
+      k: () => hU
     });
-    var am = Qm(10335),
-      Xm = Qm(715),
-      Om = Qm(1469),
-      nm = Qm(4998),
-      gm = Qm(1809),
-      Ym = Qm(1375);
+    var EU = aU(10506),
+      cU = aU(768),
+      XU = aU(1609),
+      dU = aU(5038),
+      HU = aU(1906),
+      sU = aU(1455);
 
-    function cm(mm) {
-      const xm = (0, am.e)(mm);
-      return 0 === xm ? (0, Xm.E)(Math.round(mm)) : mm.toLocaleString(void 0, {
-        minimumFractionDigits: xm,
-        maximumFractionDigits: xm
+    function hU(UU) {
+      const pU = (0, EU.c)(UU);
+      return 0 === pU ? (0, cU.H)(Math.round(UU)) : UU.toLocaleString(void 0, {
+        minimumFractionDigits: pU,
+        maximumFractionDigits: pU
       })
     }
-    const Km = [{
+    const DU = [{
       id: "superGems",
-      icon: (0, Ym.jsx)(nm.l, {})
+      icon: (0, sU.jsx)(dU.n, {})
     }, {
       id: "memberCores",
-      icon: (0, Ym.jsx)(nm.g, {})
+      icon: (0, sU.jsx)(dU.f, {})
     }];
 
-    function ym(mm) {
+    function vU(UU) {
       let {
-        earnings: xm
-      } = mm;
+        earnings: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return null === xm ? (0, Ym.jsx)("td", {
+        t: aU
+      } = (0, XU.J)();
+      return null === pU ? (0, sU.jsx)("td", {
         children: "-"
-      }) : (0, Ym.jsxs)("td", {
+      }) : (0, sU.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, Ym.jsx)("div", {
+        children: [(0, sU.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: cm(xm.total)
-        }), (0, Ym.jsx)("div", {
+          children: hU(pU.total)
+        }), (0, sU.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: Km.map((mm => {
+          children: DU.map((UU => {
             let {
-              id: am,
-              icon: Xm
-            } = mm;
-            const Om = Qm(`creatorMonetise:earningsPerPlayer_${am}`),
-              nm = cm(xm[am]);
-            return (0, Ym.jsx)(gm.g, {
-              tooltipInner: Om,
+              id: EU,
+              icon: cU
+            } = UU;
+            const XU = aU(`creatorMonetise:earningsPerPlayer_${EU}`),
+              dU = hU(pU[EU]);
+            return (0, sU.jsx)(HU.g, {
+              tooltipInner: XU,
               hoverOnly: !0,
-              children: (0, Ym.jsxs)("span", {
+              children: (0, sU.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${Om}: ${nm}`,
-                children: [Xm, nm]
+                "aria-label": `${XU}: ${dU}`,
+                children: [cU, dU]
               })
-            }, am)
+            }, EU)
           }))
         })]
       })
     }
   },
-  10123: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  10313: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU
     });
-    const am = {
-      1: Qm(10127),
-      2: Qm(10129),
-      3: Qm(10137)
+    const EU = {
+      1: aU(10318),
+      2: aU(10325),
+      3: aU(10330)
     }
   },
-  8636: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm
+  8772: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(1375);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(1455);
 
-    function gm(mm) {
+    function HU(UU) {
       let {
-        columns: xm,
-        rows: Qm,
-        getRowKey: Xm,
-        renderRow: gm,
-        className: Ym,
-        style: cm
-      } = mm;
-      return (0, nm.jsxs)("table", {
-        className: Om()("Table", Ym),
-        style: cm,
-        children: [(0, nm.jsx)("thead", {
-          children: (0, nm.jsx)("tr", {
-            children: xm.map((mm => (0, nm.jsx)("th", {
-              children: mm.header
-            }, mm.key)))
+        columns: pU,
+        rows: aU,
+        getRowKey: cU,
+        renderRow: HU,
+        className: sU,
+        style: hU
+      } = UU;
+      return (0, dU.jsxs)("table", {
+        className: XU()("Table", sU),
+        style: hU,
+        children: [(0, dU.jsx)("thead", {
+          children: (0, dU.jsx)("tr", {
+            children: pU.map((UU => (0, dU.jsx)("th", {
+              children: UU.header
+            }, UU.key)))
           })
-        }), (0, nm.jsx)("tbody", {
-          children: Qm.map(((mm, xm) => (0, nm.jsx)(am.Fragment, {
-            children: gm(mm, xm)
-          }, Xm(mm))))
+        }), (0, dU.jsx)("tbody", {
+          children: aU.map(((UU, pU) => (0, dU.jsx)(EU.Fragment, {
+            children: HU(UU, pU)
+          }, cU(UU))))
         })]
       })
     }
   },
-  10335: (mm, xm, Qm) => {
-    function am(mm) {
-      return Math.round(10 * mm) >= 1e3 ? 0 : Math.round(100 * mm) < 100 ? 2 : 1
+  10506: (UU, pU, aU) => {
+    function EU(UU) {
+      return Math.round(10 * UU) >= 1e3 ? 0 : Math.round(100 * UU) < 100 ? 2 : 1
     }
 
-    function Xm(mm) {
+    function cU(UU) {
       const {
-        earningsPerPlayer_total: xm,
-        earningsPerPlayer_superGems: Qm,
-        earningsPerPlayer_memberCores: am
-      } = mm;
-      return void 0 === xm || void 0 === Qm || void 0 === am ? null : {
-        total: xm,
-        superGems: Qm,
-        memberCores: am
+        earningsPerPlayer_total: pU,
+        earningsPerPlayer_superGems: aU,
+        earningsPerPlayer_memberCores: EU
+      } = UU;
+      return void 0 === pU || void 0 === aU || void 0 === EU ? null : {
+        total: pU,
+        superGems: aU,
+        memberCores: EU
       }
     }
-    Qm.d(xm, {
-      e: () => am,
-      h: () => Xm
+    aU.d(pU, {
+      c: () => EU,
+      g: () => cU
     })
   },
-  8625: () => {},
-  10127: mm => {
-    mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  8759: () => {},
+  10318: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  10129: mm => {
-    mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  10325: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  10137: mm => {
-    mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  10330: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

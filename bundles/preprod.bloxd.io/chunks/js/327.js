@@ -1,155 +1,92 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  55065: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      PostMatchWinners: () => Fm
+  43129: (UU, pU, aU) => {
+    aU.d(pU, {
+      showLoginAskPopup: () => bU
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(39832),
-      gm = Qm(42546),
-      Ym = Qm(42559),
-      cm = Qm(2762),
-      Km = Qm(10845),
-      ym = Qm(10837),
-      em = Qm(1375);
-    const Fm = (0, am.memo)((function(mm) {
-      var xm, Qm;
+    var EU = aU(76),
+      cU = aU(1243),
+      XU = aU(871),
+      dU = aU(6078),
+      HU = aU(1609),
+      sU = aU(7544),
+      hU = aU(3125),
+      DU = aU(3787),
+      vU = aU(1651),
+      AU = aU(1482),
+      nU = aU(1455);
+    const MU = [cU.c.CRAZY_GAMES];
+
+    function KU(UU) {
       let {
-        view: Xm
-      } = mm;
-      const Fm = (0, cm.k)("players"),
-        bm = (0, am.useRef)(null),
-        Vm = Xm.winners.slice(0, (0, Km.w)(Xm)),
-        Dm = Xm.winners.length - Vm.length,
-        um = (0, am.useMemo)((() => Vm.map((mm => ({
-          cosmetics: (0, Km.i)(mm, Fm.byId),
-          size: 1.15,
-          nG: null,
-          animation: gm.h
-        })))), [Xm.report]),
-        Pm = (0, am.useMemo)((() => ({
-          figures: um,
-          shown: um.map((() => !0))
-        })), [um]);
-      return (0, Ym.b)(bm, nm.d, Pm), (0, em.jsxs)("div", {
-        className: "PostMatchWinners",
-        style: {
-          "--figures": Vm.length,
-          "--teamColour": null !== (xm = null === (Qm = Vm[0]) || void 0 === Qm ? void 0 : Qm.colour) && void 0 !== xm ? xm : void 0
-        },
-        children: [(0, em.jsx)("div", {
-          className: "PostMatchWinnersStage",
-          children: (0, em.jsx)("div", {
-            className: "PostMatchWinnersFigures MobPreview",
-            ref: bm
+        minutes: pU
+      } = UU;
+      const {
+        t: aU
+      } = (0, HU.J)(), EU = (0, dU.b)(pU), {
+        userContext: cU,
+        isUserContextUpdating: XU
+      } = (0, AU.d)(), [sU, ...hU] = aU("loginAsk:played", {
+        time: EU
+      }).split(EU);
+      return (0, nU.jsxs)("div", {
+        className: "LoginAskPlayed SmallTextLight",
+        children: [(0, nU.jsx)("div", {
+          className: "LoginAskPlayedHead",
+          children: !XU && (0, nU.jsx)(DU.e, {
+            cosmetics: {
+              ...cU.getPlayerCosmetics()
+            }
           })
-        }), (0, em.jsx)("div", {
-          className: "PostMatchWinnersNames",
-          children: Vm.map((mm => (0, em.jsxs)("div", {
-            className: Om()("PostMatchWinnersName", {
-              IsLocal: mm.isLocal
-            }),
-            children: [(0, em.jsx)("span", {
-              className: "PostMatchWinnersNameText SmallTextBold",
-              children: mm.name
-            }), (0, em.jsx)(ym.e, {
-              row: mm
-            })]
-          }, mm.index)))
-        }), Dm > 0 && (0, em.jsxs)("div", {
-          className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Dm]
+        }), (0, nU.jsxs)("div", {
+          className: "LoginAskPlayedText",
+          children: [sU, hU.length > 0 && (0, nU.jsx)("span", {
+            className: "LoginAskPlayedTime",
+            children: EU
+          }), hU.join(EU)]
         })]
       })
-    }))
-  },
-  42559: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
-    });
-    var am = Qm(54),
-      Xm = Qm(6397);
-
-    function Om(mm, xm, Qm) {
-      const Om = (0, am.useRef)(null),
-        {
-          width: nm,
-          height: gm
-        } = (0, Xm.d)(mm);
-      (0, am.useEffect)((() => {
-        const Qm = xm(mm.current);
-        return Om.current = Qm, () => {
-          Qm.close(), Om.current = null
-        }
-      }), [mm, xm]), (0, am.useEffect)((() => {
-        nm <= 0 || gm <= 0 || Om.current.resize(nm, gm)
-      }), [nm, gm]), (0, am.useEffect)((() => {
-        Om.current.show(Qm)
-      }), [Qm])
-    }
-  },
-  42546: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => em,
-      f: () => ym,
-      h: () => Ym
-    });
-    var am = Qm(42556),
-      Xm = Qm(42552);
-
-    function Om(mm, xm) {
-      let [Qm, am, Xm] = mm;
-      return [0, .5, 1].map((mm => ({
-        timeFraction: mm,
-        rotation: {
-          Bm: "catmull-rom-spline",
-          point: [Qm, am, Xm + (.5 === mm ? xm : 0)]
-        }
-      })))
     }
 
-    function nm(mm, xm, Qm) {
-      return {
-        Um: 3200,
-        loop: !0,
-        wm: {
-          Root: {
-            timeline: [0, .5, 1].map((mm => ({
-              timeFraction: mm,
-              position: {
-                Bm: "catmull-rom-spline",
-                point: [0, .5 === mm ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((mm => ({
-              timeFraction: mm,
-              rotation: {
-                Bm: "catmull-rom-spline",
-                point: [0, .25 === mm ? .12 : .75 === mm ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: Om(mm, Qm)
-          },
-          ArmRightMesh: {
-            timeline: Om(xm, -Qm)
-          }
-        }
-      }
+    function VU(UU) {
+      let {
+        minutes: pU
+      } = UU;
+      return (0, EU.useEffect)((() => {
+        (0, sU.e)()
+      }), []), (0, nU.jsx)(vU.e, {
+        level: 2,
+        surface: "sunken",
+        className: "LoginAskPopupWell",
+        children: (0, nU.jsx)(KU, {
+          minutes: pU
+        })
+      })
     }
-    const gm = nm([0, 0, 0], [0, 0, 0], .07),
-      Ym = (0, Xm.e)((0, am.b)(gm), "mobIdle"),
-      cm = nm([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Km = nm([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      ym = (0, Xm.e)((0, am.b)(cm), "gunReady"),
-      em = (0, Xm.e)((0, am.b)(Km), "gunAimed")
+
+    function bU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "crazygames" === XU.siteUsed,
+        EU = !1;
+      const cU = (0, hU.d)({
+        className: "LoginAskPopup",
+        ignoreBackgroundPress: !0,
+        guardsPresses: !0,
+        keepsSize: !0,
+        onlyTypes: aU ? MU : void 0,
+        line: (0, nU.jsx)(VU, {
+          minutes: UU
+        }),
+        onLogin: () => {
+          EU = !0, (0, sU.g)()
+        },
+        onClose: () => {
+          EU || (0, sU.c)()
+        }
+      });
+      return cU.getResult().then(pU), cU
+    }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

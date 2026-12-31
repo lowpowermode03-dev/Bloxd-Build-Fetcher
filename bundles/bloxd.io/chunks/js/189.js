@@ -1,178 +1,194 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  10855: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => MD
+  10981: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => TU
     });
-    var cD = aD(70),
-      mD = aD(2092),
-      kD = aD(2772),
-      TD = aD(1407),
-      vD = aD(1522),
-      nD = aD(1911),
-      sD = aD(2025),
-      ID = aD(2079),
-      uD = aD(2012),
-      yD = aD(7986),
-      SD = aD(1454),
-      CD = aD(3852),
-      FD = aD(10858),
-      jD = aD(10967),
-      VD = aD(7984),
-      eD = aD(10974),
-      bD = aD(3966),
-      WD = aD(10960),
-      wD = aD(1435);
+    var EU = aU(76),
+      cU = aU(2082),
+      XU = aU(2760),
+      dU = aU(1428),
+      HU = aU(1609),
+      sU = aU(2027),
+      hU = aU(2071),
+      DU = aU(8121),
+      vU = aU(1482),
+      AU = aU(3855),
+      nU = aU(10985),
+      MU = aU(11106),
+      KU = aU(8118),
+      VU = aU(11108),
+      bU = aU(3945),
+      CU = aU(11095),
+      rU = aU(1455);
 
-    function MD() {
-      var DD;
+    function TU() {
+      var UU;
       const {
-        t: ED
-      } = (0, vD.H)(), aD = (0, ID.useNavigatePreserveSearch)(), MD = (0, mD.o)(), {
-        urlId: AD = ""
-      } = (0, mD.z)(), {
-        userContext: PD,
-        isUserContextUpdating: ND
-      } = (0, SD.d)(), [GD, tD] = (0, cD.useState)({
+        t: pU
+      } = (0, HU.J)(), aU = (0, hU.useNavigatePreserveSearch)(), TU = (0, cU.u)(), {
+        urlId: fU = ""
+      } = (0, cU.B)(), {
+        userContext: WU,
+        isUserContextUpdating: qU
+      } = (0, vU.d)(), [lU, RU] = (0, EU.useState)({
         status: "loading"
-      }), [KD, HD] = (0, cD.useState)(0), [QD] = (0, cD.useState)(Date.now);
-      (0, cD.useEffect)((() => {
-        kD.gameBridge.send("leaveGame", {
+      }), [FU, PU] = (0, EU.useState)(0), [IU] = (0, EU.useState)(Date.now);
+      (0, EU.useEffect)((() => {
+        XU.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), TD.f.close({
+        }), dU.d.close({
           gameState: "landingPage"
         })
-      }), [MD.key]), (0, cD.useEffect)((() => {
-        if (ND) return;
-        let DD = !1;
-        return tD({
+      }), [TU.key]), (0, EU.useEffect)((() => {
+        if (qU) return;
+        let UU = !1;
+        return RU({
           status: "loading"
-        }), CD.b.get(PD, {
-          urlId: AD
-        }).then((ED => {
-          DD || tD({
+        }), AU.e.get(WU, {
+          urlId: fU
+        }).then((pU => {
+          UU || RU({
             status: "loaded",
-            profile: ED
+            profile: pU
           })
-        }), (ED => {
-          console.warn("Failed to load the profile of a Match history page", ED), DD || tD({
-            status: "failed"
+        }), (pU => {
+          console.warn("Failed to load the profile of a Match history page", pU), UU || RU({
+            status: "failed",
+            error: pU
           })
         })), () => {
-          DD = !0
+          UU = !0
         }
-      }), [AD, PD, ND, KD]);
-      const rD = "loaded" !== GD.status || ND ? null : GD.profile,
-        qD = null !== (DD = null === rD || void 0 === rD ? void 0 : rD.player.name) && void 0 !== DD ? DD : null,
-        BD = null !== qD && PD.getPlayerName().toLowerCase() === qD.toLowerCase(),
-        JD = (0, bD.g)("matchHistory"),
-        RD = (0, cD.useMemo)((() => null === qD ? null : (0, eD.b)(PD, {
-          urlId: AD
-        }, BD, JD)), [qD, AD, PD, BD, JD]),
-        XD = (0, VD.g)(MD.pathname),
-        oD = (0, yD.h)(XD);
-      return (0, wD.jsxs)(jD.h, {
-        title: ED("matchHistory:title"),
-        owner: null === qD || BD ? null : qD,
-        goBack: oD,
-        children: ["failed" === GD.status && (0, wD.jsxs)(jD.e, {
-          children: [(0, wD.jsx)(nD.e, {
-            name: "face-dizzy"
-          }), (0, wD.jsx)("div", {
-            children: ED("matchHistory:loadFailed")
-          }), (0, wD.jsx)(uD.h, {
-            onClick: () => {
-              HD(KD + 1)
-            },
-            children: ED("general:tryAgain")
-          })]
-        }), "failed" !== GD.status && (null === qD || null === RD) && (0, wD.jsx)(jD.e, {
-          children: (0, wD.jsx)(sD.c, {})
-        }), null !== qD && null !== RD && (0, wD.jsx)(WD.d, {
-          texts: (0, FD.d)(ED, qD, BD),
-          source: RD,
-          now: QD,
-          onOpen: DD => {
-            null !== qD && null !== RD && (0, FD.e)({
-              name: qD,
-              isOwnProfile: BD,
-              source: RD,
+      }), [fU, WU, qU, FU]);
+      const ZU = "loaded" !== lU.status || qU ? null : lU.profile,
+        xU = null !== (UU = null === ZU || void 0 === ZU ? void 0 : ZU.player.name) && void 0 !== UU ? UU : null,
+        zU = null !== xU && WU.getPlayerName().toLowerCase() === xU.toLowerCase(),
+        BU = (0, bU.c)("matchHistory"),
+        uU = (0, EU.useMemo)((() => null === xU ? null : (0, VU.c)(WU, {
+          urlId: fU
+        }, zU, BU)), [xU, fU, WU, zU, BU]),
+        YU = (0, KU.j)(TU.pathname),
+        NU = (0, DU.n)(YU);
+      return (0, rU.jsxs)(MU.g, {
+        title: pU("matchHistory:title"),
+        owner: null === xU || zU ? null : xU,
+        goBack: NU,
+        children: ["failed" === lU.status && (0, rU.jsx)(MU.e, {
+          error: lU.error,
+          onRetry: () => {
+            PU(FU + 1)
+          }
+        }), "failed" !== lU.status && (null === xU || null === uU) && (0, rU.jsx)(MU.f, {
+          children: (0, rU.jsx)(sU.c, {})
+        }), null !== xU && null !== uU && (0, rU.jsx)(CU.e, {
+          texts: (0, nU.b)(pU, xU, zU),
+          source: uU,
+          now: IU,
+          onOpen: UU => {
+            null !== xU && null !== uU && (0, nU.c)({
+              name: xU,
+              isOwnProfile: zU,
+              source: uU,
               start: {
                 kind: "match",
-                entry: DD
+                entry: UU
               },
-              goTo: aD
+              goTo: aU
             })
           }
-        }, `${AD}:${String(BD)}:${String(JD)}`)]
+        }, `${fU}:${String(zU)}:${String(BU)}`)]
       })
     }
   },
-  10967: (DD, ED, aD) => {
-    aD.d(ED, {
-      h: () => uD,
-      e: () => yD
+  11106: (UU, pU, aU) => {
+    aU.d(pU, {
+      g: () => nU,
+      e: () => KU,
+      f: () => MU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(7929),
-      TD = aD(7934),
-      vD = aD(1522),
-      nD = aD(2012),
-      sD = aD(7739),
-      ID = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(8060),
+      dU = aU(8067),
+      HU = aU(1609),
+      sU = aU(3279),
+      hU = aU(1932),
+      DU = aU(2018),
+      vU = aU(7844),
+      AU = aU(1455);
 
-    function uD(DD) {
+    function nU(UU) {
       let {
-        title: ED,
-        owner: aD,
-        goBack: cD,
-        children: uD
-      } = DD;
+        title: pU,
+        owner: aU,
+        goBack: EU,
+        children: sU
+      } = UU;
       const {
-        t: yD
-      } = (0, vD.H)();
-      return (0, sD.b)(cD), (0, ID.jsxs)("div", {
-        className: mD()("MatchListPage", (0, kD.p)()),
-        children: [(0, ID.jsx)("div", {
+        t: hU
+      } = (0, HU.J)();
+      return (0, vU.c)(EU), (0, AU.jsxs)("div", {
+        className: cU()("MatchListPage", (0, XU.k)()),
+        children: [(0, AU.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, ID.jsx)("div", {
+          children: (0, AU.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${TD})`
+              backgroundImage: `url(${dU})`
             }
           })
-        }), (0, ID.jsx)("div", {
+        }), (0, AU.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, ID.jsx)(nD.d, {
+          children: (0, AU.jsx)(DU.b, {
             padBack: !0,
-            onClick: cD,
-            children: yD("general:back")
+            onClick: EU,
+            children: hU("general:back")
           })
-        }), (0, ID.jsxs)("div", {
+        }), (0, AU.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, ID.jsxs)("h1", {
+          children: [(0, AU.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [ED, null !== aD && (0, ID.jsx)("span", {
+            children: [pU, null !== aU && (0, AU.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: aD
+              children: aU
             })]
-          }), uD]
+          }), sU]
         })]
       })
     }
 
-    function yD(DD) {
+    function MU(UU) {
       let {
-        children: ED
-      } = DD;
-      return (0, ID.jsx)("div", {
+        children: pU
+      } = UU;
+      return (0, AU.jsx)("div", {
         className: "MatchListPageMessage",
-        children: ED
+        children: pU
+      })
+    }
+
+    function KU(UU) {
+      let {
+        error: pU,
+        onRetry: aU
+      } = UU;
+      const {
+        t: EU
+      } = (0, HU.J)(), cU = (0, sU.g)(pU);
+      return (0, AU.jsxs)(MU, {
+        children: [(0, AU.jsx)(hU.d, {
+          name: "face-dizzy"
+        }), (0, AU.jsx)("div", {
+          children: EU(cU ? "socialBar:playerDeletedAccount" : "matchHistory:loadFailed")
+        }), !cU && (0, AU.jsx)(DU.c, {
+          onClick: aU,
+          children: EU("general:tryAgain")
+        })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

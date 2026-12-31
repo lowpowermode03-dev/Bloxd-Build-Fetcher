@@ -1,112 +1,95 @@
 export const id = 374;
 export const ids = [374];
 export const modules = {
-  55482: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      ensureLocalBloxdTypes: () => um
+  56127: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      handleLobbyPromoMessage: () => TU
     });
-    var am = Qm(8491),
-      Xm = Qm(55154),
-      Om = Qm(55150),
-      nm = Qm(42927),
-      gm = Qm(42942),
-      Ym = Qm(42955);
-    const cm = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
+    var EU = aU(1690),
+      cU = aU(43509),
+      XU = aU(996),
+      dU = aU(2865),
+      HU = aU(2760),
+      sU = aU(1566),
+      hU = aU(1849),
+      DU = aU(5715),
+      vU = aU(851);
+    let AU = null;
 
-    function Km(mm) {
-      return mm.replace(/^\//, "")
-    }
+    function nU() {
+      MU();
+      let UU = !1,
+        pU = null;
+      const {
+        websocketUrl: aU,
+        lobbyName: EU
+      } = HU.gameBridge.latest("connectedGame"), cU = HU.gameBridge.subscribe("connectedGame", (UU => {
+        UU.websocketUrl === aU && UU.lobbyName === EU || XU()
+      }));
 
-    function ym(mm) {
-      return Km((0, gm.t)(mm.name, "")).replace(/\/$/, "")
-    }
-
-    function em(mm) {
-      return mm.typesVfsPath.slice(mm.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function Fm(mm) {
-      return JSON.stringify({
-        name: mm.specifier,
-        types: em(mm)
-      }, null, "\t") + "\n"
-    }
-    async function bm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const Qm = [];
-      for await (const [am, Xm] of mm.entries()) {
-        const mm = xm ? `${xm}/${am}` : am;
-        "directory" !== Xm.kind ? Qm.push(mm) : Qm.push(...await bm(Xm, mm))
+      function XU() {
+        var aU;
+        UU = !0, null === (aU = pU) || void 0 === aU || aU(), cU()
       }
-      return Qm
-    }
-    async function Vm(mm, xm, Qm) {
-      const am = ym(xm),
-        Xm = await (0, Ym.j)(mm, am);
-      if (!Xm) return;
-      const Om = new Set([em(xm), "package.json"]);
-      if (Qm)
-        for (const Ym of Object.keys(xm.files)) Om.add(Ym);
-      const nm = await bm(Xm),
-        gm = new Set;
-      for (const ym of nm) {
-        if (Om.has(ym)) continue;
-        await (0, Ym.w)(mm, `${am}/${ym}`);
-        const xm = ym.split("/");
-        for (let mm = 1; mm < xm.length; mm++) gm.add(xm.slice(0, mm).join("/"))
-      }
-      const cm = [...gm].sort(((mm, xm) => xm.split("/").length - mm.split("/").length));
-      for (const ym of cm) try {
-        await (0, Ym.w)(mm, `${am}/${ym}`)
-      } catch (Km) {
-        if (Km instanceof DOMException && "InvalidModificationError" === Km.name) continue;
-        throw Km
+      return AU = XU, () => {
+        if (UU) return;
+        (0, vU.k)("lobby_promo_v1"), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+        const aU = performance.now();
+        pU = (0, hU.n)((UU => {
+          let {
+            fps: pU,
+            startMs: EU
+          } = UU;
+          EU >= aU && (XU(), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", pU.toFixed(1)))
+        }))
       }
     }
 
-    function Dm(mm) {
-      const xm = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
-      };
-      for (const am of Object.values(nm.e)) xm[am.specifier] = [`.${am.typesVfsPath}`];
-      const Qm = [];
-      for (const am of mm)
-        for (const mm of Object.keys(am.files)) Qm.push(Km((0, gm.t)(am.name, mm)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: xm
-        },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...Qm]
-      }, null, "\t") + "\n"
+    function MU() {
+      var UU;
+      null === (UU = AU) || void 0 === UU || UU(), AU = null
     }
-    async function um(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const Qm = new Set(xm.map((mm => mm.name))),
-        em = Object.values(nm.e).flatMap((xm => {
-          const am = Km(xm.typesVfsPath),
-            Xm = `${ym(xm)}/package.json`;
-          return [...Qm.has(xm.name) ? Object.entries(xm.files).map((Qm => {
-            let [am, Xm] = Qm;
-            return (0, Ym.C)(mm, Km((0, gm.t)(xm.name, am)), Xm)
-          })) : [], (0, Ym.C)(mm, am, xm.types), (0, Ym.C)(mm, Xm, Fm(xm))]
-        }));
-      await Promise.all([(0, Ym.C)(mm, "node_modules/@bloxd/index.d.ts", am.default), (0, Ym.C)(mm, "node_modules/@bloxd/globals.d.ts", Om.e), (0, Ym.C)(mm, "node_modules/@bloxd/lib.d.ts", Xm.c), (0, Ym.C)(mm, "node_modules/@bloxd/package.json", cm), (0, Ym.C)(mm, "tsconfig.json", Dm(xm)), ...em]), await Promise.all(Object.values(nm.e).map((xm => Vm(mm, xm, Qm.has(xm.name)))))
+    const KU = 6e5,
+      VU = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
+
+    function bU(UU) {
+      if (null === (0, cU.m)(UU)) return;
+      const pU = nU();
+      (0, sU.E)(EU.W, {
+        maxAgeMs: KU
+      }).catch((() => null)).then((UU => {
+        if (null === UU) return;
+        const aU = (0, XU.x)(),
+          EU = null !== aU && VU.has(aU),
+          cU = UU && (0, dU.purchasesAllowed)() && !EU;
+        HU.gameBridge.send("setLobbyPromoShown", cU && "display" === vU.b.lobby_promo_v1), cU && pU()
+      }))
+    }
+    let CU = !1;
+
+    function rU(UU) {
+      const pU = (0, cU.m)(UU);
+      null !== pU && (CU = !0, aU.e(271).then((() => aU(67444))).then((UU => {
+        let {
+          openLobbyPromoPopup: aU
+        } = UU;
+        aU(pU.pack)
+      })).catch((UU => {
+        console.error("Lobby promo popup failed to load", UU)
+      })))
+    }
+
+    function TU(UU, pU) {
+      UU === cU.g ? bU(pU) : UU === cU.h ? rU(pU) : UU === cU.d && (MU(), CU && aU.e(271).then((() => aU(67444))).then((UU => {
+        let {
+          closeLobbyPromoPopup: pU
+        } = UU;
+        pU()
+      })).catch((UU => {
+        console.error("Lobby promo popup failed to load", UU)
+      })))
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

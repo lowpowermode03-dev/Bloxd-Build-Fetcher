@@ -1,690 +1,699 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  39501: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      MetaInventoryTutorial: () => hm
+  40085: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      MetaInventoryTutorial: () => YU
     });
-    Qm(10682);
-    var am = Qm(54),
-      Xm = Qm(63),
-      Om = Qm(2014),
-      nm = Qm(16),
-      gm = Qm(13495),
-      Ym = Qm(1469),
-      cm = Qm(1934),
-      Km = Qm(1809),
-      ym = Qm(39508),
-      em = Qm(1394),
-      Fm = Qm(7333),
-      bm = Qm(454),
-      Vm = Qm(1351),
-      Dm = Qm(1361),
-      um = Qm(1805),
-      Pm = Qm(5425);
+    aU(10845);
+    var EU = aU(76),
+      cU = aU(89),
+      XU = aU(2082),
+      dU = aU(28),
+      HU = aU(13796),
+      sU = aU(1609),
+      hU = aU(2018),
+      DU = aU(1906),
+      vU = aU(40092),
+      AU = aU(1482),
+      nU = aU(7481),
+      MU = aU(467),
+      KU = aU(1428),
+      VU = aU(1436),
+      bU = aU(1897),
+      CU = aU(5467);
 
-    function tm() {
-      const mm = (0, Vm.m)();
-      if (function() {
-          const [mm, xm] = (0, am.useState)((() => um.NotificationProvider.hasPopup()));
-          return (0, am.useEffect)((() => {
-            const mm = () => {
-              xm(um.NotificationProvider.hasPopup())
-            };
-            return mm(), um.NotificationProvider.subscribePopupChanges(mm)
-          }), []), mm
-        }()) return "other";
-      if (0 === mm.length) return null;
-      if ((0, Dm.u)(mm)) return "hub";
-      const xm = (0, Dm.C)(mm);
-      return xm === bm.r.SETTINGS ? "settings" : xm === bm.r.SEASON_PASS && (0, Pm.y)() ? "blockPass" : "other"
+    function rU() {
+      const [UU, pU] = (0, EU.useState)((() => bU.NotificationProvider.hasPopup()));
+      return (0, EU.useEffect)((() => {
+        const UU = () => {
+          pU(bU.NotificationProvider.hasPopup())
+        };
+        return UU(), bU.NotificationProvider.subscribePopupChanges(UU)
+      }), []), UU
     }
-    var Jm = Qm(8233),
-      Am = Qm(1375);
-    const Zm = {
+
+    function TU() {
+      const UU = (0, KU.n)();
+      if (rU()) return "other";
+      if (0 === UU.length) return null;
+      if ((0, VU.r)(UU)) return "hub";
+      const pU = (0, VU.B)(UU);
+      return pU === MU.t.SETTINGS ? "settings" : pU === MU.t.SEASON_PASS && (0, CU.B)() ? "blockPass" : "other"
+    }
+    var fU = aU(8400),
+      WU = aU(1455);
+    const qU = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      km = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      om = ".PauseMenuHub .PauseMenuSettings",
-      Sm = ".EverythingMenuCloseButton",
-      Tm = ".AccountSettingsViewProfile",
-      rm = '[data-menu-tab="account"]',
-      dm = ".MenuBarTabsDropdown",
-      sm = "[data-meta-inventory-row]";
-    let Gm = !1;
+      lU = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      RU = ".PauseMenuHub .PauseMenuSettings",
+      FU = ".EverythingMenuCloseButton",
+      PU = ".AccountSettingsViewProfile",
+      IU = '[data-menu-tab="account"]',
+      ZU = ".MenuBarTabsDropdown",
+      xU = "[data-meta-inventory-row]";
+    let zU = !1;
 
-    function fm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const Qm of document.querySelectorAll(mm)) {
-        const mm = Qm.getBoundingClientRect(),
-          am = mm.width > 0 && mm.height > 0 && (xm || mm.bottom > 0 && mm.right > 0 && mm.top < window.innerHeight && mm.left < window.innerWidth),
-          Xm = "function" !== typeof Qm.checkVisibility || Qm.checkVisibility({
+    function BU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const aU of document.querySelectorAll(UU)) {
+        const UU = aU.getBoundingClientRect(),
+          EU = UU.width > 0 && UU.height > 0 && (pU || UU.bottom > 0 && UU.right > 0 && UU.top < window.innerHeight && UU.left < window.innerWidth),
+          cU = "function" !== typeof aU.checkVisibility || aU.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (am && Xm) return Qm
+        if (EU && cU) return aU
       }
       return null
     }
 
-    function hm() {
-      var mm;
-      const {
-        t: xm
-      } = (0, Ym.A)(), {
-        userContext: Qm
-      } = (0, em.d)(), bm = (0, Pm.x)(Qm), {
-        pathname: Vm
-      } = (0, Om.s)(), {
-        gameState: Dm
-      } = (0, nm.s)(["gameState"]), um = tm(), [hm, Um] = (0, am.useState)(null), [Nm, wm] = (0, am.useState)(!1), Im = (0, am.useRef)(null), [Em, Bm] = (0, am.useState)(Gm), pm = null !== (mm = null === bm || void 0 === bm ? void 0 : bm.items[bm.items.length - 1]) && void 0 !== mm ? mm : null, lm = !Em && null !== bm && !bm.tutorialSeen && null !== pm && "landingPage" === Dm && Vm !== Jm.c && "other" !== um;
-      (0, am.useEffect)((() => {
-        if (Um(null), wm(!1), !lm) return;
-        let mm = 0;
-        const xm = () => {
-          const xm = function(mm) {
-            var xm;
-            if ("blockPass" === mm) {
-              const mm = fm(Sm, !0);
-              return mm && {
-                element: mm,
-                step: "blockPassExit"
-              }
-            }
-            if ("hub" === mm) {
-              const mm = fm(om, !0);
-              return mm && {
-                element: mm,
-                step: "hubSettings"
-              }
-            }
-            if ("settings" === mm) {
-              var Qm;
-              const mm = fm(Tm, !0);
-              if (mm) return {
-                element: mm,
-                step: "viewProfile"
-              };
-              const xm = null !== (Qm = fm(rm, !0)) && void 0 !== Qm ? Qm : fm(dm, !0);
-              return xm && {
-                element: xm,
-                step: "accountTab"
-              }
-            }
-            const am = fm(sm, !0);
-            if (am) return {
-              element: am,
-              step: "row"
-            };
-            const Xm = fm(km);
-            return Xm && {
-              element: null !== (xm = Xm.closest("[data-pad-reticle-box]")) && void 0 !== xm ? xm : Xm,
-              step: "opener"
-            }
-          }(um);
-          Um((mm => null !== mm && null !== xm && mm.element === xm.element && mm.step === xm.step ? mm : xm)), mm++, null === xm && mm >= 6 && wm(!0)
-        };
-        xm();
-        const Qm = setInterval(xm, 500);
-        return () => {
-          clearInterval(Qm)
+    function uU(UU) {
+      var pU;
+      if ("blockPass" === UU) {
+        const UU = BU(FU, !0);
+        return UU && {
+          element: UU,
+          step: "blockPassExit"
         }
-      }), [lm, um, Vm]);
-      const Mm = lm && null !== pm && (null !== hm || null === hm && Nm && null === um),
-        im = null === hm || "row" === hm.step,
-        Wm = im ? () => {
-          (0, Pm.j)(Qm, !0)
+      }
+      if ("hub" === UU) {
+        const UU = BU(RU, !0);
+        return UU && {
+          element: UU,
+          step: "hubSettings"
+        }
+      }
+      if ("settings" === UU) {
+        var aU;
+        const UU = BU(PU, !0);
+        if (UU) return {
+          element: UU,
+          step: "viewProfile"
+        };
+        const pU = null !== (aU = BU(IU, !0)) && void 0 !== aU ? aU : BU(ZU, !0);
+        return pU && {
+          element: pU,
+          step: "accountTab"
+        }
+      }
+      const EU = BU(xU, !0);
+      if (EU) return {
+        element: EU,
+        step: "row"
+      };
+      const cU = BU(lU);
+      return cU && {
+        element: null !== (pU = cU.closest("[data-pad-reticle-box]")) && void 0 !== pU ? pU : cU,
+        step: "opener"
+      }
+    }
+
+    function YU() {
+      var UU;
+      const {
+        t: pU
+      } = (0, sU.J)(), {
+        userContext: aU
+      } = (0, AU.d)(), MU = (0, CU.z)(aU), {
+        pathname: KU
+      } = (0, XU.u)(), {
+        gameState: VU
+      } = (0, dU.o)(["gameState"]), bU = TU(), [rU, lU] = (0, EU.useState)(null), [RU, FU] = (0, EU.useState)(!1), PU = (0, EU.useRef)(null), [IU, ZU] = (0, EU.useState)(zU), xU = null !== (UU = null === MU || void 0 === MU ? void 0 : MU.items[MU.items.length - 1]) && void 0 !== UU ? UU : null, BU = !IU && null !== MU && !MU.tutorialSeen && null !== xU && "landingPage" === VU && KU !== fU.b && "other" !== bU;
+      (0, EU.useEffect)((() => {
+        if (lU(null), FU(!1), !BU) return;
+        let UU = 0;
+        const pU = () => {
+          const pU = uU(bU);
+          lU((UU => null !== UU && null !== pU && UU.element === pU.element && UU.step === pU.step ? UU : pU)), UU++, null === pU && UU >= 6 && FU(!0)
+        };
+        pU();
+        const aU = setInterval(pU, 500);
+        return () => {
+          clearInterval(aU)
+        }
+      }), [BU, bU, KU]);
+      const YU = BU && null !== xU && (null !== rU || null === rU && RU && null === bU),
+        NU = null === rU || "row" === rU.step,
+        LU = NU ? () => {
+          (0, CU.k)(aU, !0)
         } : () => {
-          Gm = !0, Bm(!0)
+          zU = !0, ZU(!0)
         },
-        jm = null !== hm && "blockPassExit" === hm.step;
-      if ((0, gm.o)("popup", Im, Wm, Mm && !jm), !Mm) return null;
-      let qm;
-      qm = null === hm ? `${xm(Zm[pm.kind])} ${xm("metaInventory:tutorialWhere")}` : "opener" === hm.step ? `${xm(Zm[pm.kind])} ${xm("metaInventory:tutorialOpener")}` : "blockPassExit" === hm.step ? `${xm(Zm.xpBoost)} ${xm("metaInventory:tutorialOpener")}` : "hubSettings" === hm.step ? xm("metaInventory:tutorialOpener") : "accountTab" === hm.step ? xm("metaInventory:tutorialAccount") : "viewProfile" === hm.step ? xm("metaInventory:tutorialViewProfile") : xm("metaInventory:tutorialRow");
-      const zm = (0, Am.jsxs)(Am.Fragment, {
-        children: [(0, Am.jsxs)("div", {
+        GU = null !== rU && "blockPassExit" === rU.step;
+      if ((0, HU.n)("popup", PU, LU, YU && !GU), !YU) return null;
+      let SU;
+      SU = null === rU ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialWhere")}` : "opener" === rU.step ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialOpener")}` : "blockPassExit" === rU.step ? `${pU(qU.xpBoost)} ${pU("metaInventory:tutorialOpener")}` : "hubSettings" === rU.step ? pU("metaInventory:tutorialOpener") : "accountTab" === rU.step ? pU("metaInventory:tutorialAccount") : "viewProfile" === rU.step ? pU("metaInventory:tutorialViewProfile") : pU("metaInventory:tutorialRow");
+      const iU = (0, WU.jsxs)(WU.Fragment, {
+        children: [(0, WU.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== hm && (0, Am.jsx)(Fm.d, {}), (0, Am.jsx)("span", {
-            children: qm
+          children: [null !== rU && (0, WU.jsx)(nU.e, {}), (0, WU.jsx)("span", {
+            children: SU
           })]
-        }), (0, Am.jsx)("div", {
+        }), (0, WU.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, Am.jsx)(cm.g, {
+          children: (0, WU.jsx)(hU.e, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: Wm,
-            children: xm(im ? "tutorial:done" : "metaInventory:later")
+            onClick: LU,
+            children: pU(NU ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === hm ? (0, Xm.createPortal)((0, Am.jsx)("div", {
+      return null === rU ? (0, cU.createPortal)((0, WU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Am.jsxs)("div", {
-          ref: Im,
+        children: (0, WU.jsxs)("div", {
+          ref: PU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Am.jsx)(Fm.d, {
+          children: [(0, WU.jsx)(nU.e, {
             className: "MetaInventoryTutorialIcon"
-          }), zm]
+          }), iU]
         })
-      }), (0, Km.o)()) : (0, Am.jsx)(ym.f, {
-        target: hm.element,
-        placement: "row" === hm.step ? "top" : "accountTab" === hm.step ? "bottom-start" : "bottom",
-        boxRef: Im,
-        spotlight: !jm,
-        children: zm
+      }), (0, DU.j)()) : (0, WU.jsx)(vU.f, {
+        target: rU.element,
+        placement: "row" === rU.step ? "top" : "accountTab" === rU.step ? "bottom-start" : "bottom",
+        boxRef: PU,
+        spotlight: !GU,
+        children: iU
       })
     }
   },
-  39508: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => om,
-      f: () => Zm,
-      i: () => km,
-      m: () => bm
+  40092: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => RU,
+      f: () => qU,
+      g: () => lU,
+      j: () => MU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(63),
-      gm = Qm(1811),
-      Ym = Qm(1934),
-      cm = Qm(1809),
-      Km = Qm(1541),
-      ym = Qm(1469),
-      em = Qm(39515),
-      Fm = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(89),
+      HU = aU(1910),
+      sU = aU(2018),
+      hU = aU(1906),
+      DU = aU(1673),
+      vU = aU(1609),
+      AU = aU(40095),
+      nU = aU(1455);
 
-    function bm(mm) {
-      const [xm, Qm] = (0, Om.useState)((() => (0, em.q)(mm)));
-      return (0, Om.useEffect)((() => (Qm((0, em.q)(mm)), (0, em.H)((() => {
-        Qm((0, em.q)(mm))
-      })))), [mm]), xm
+    function MU(UU) {
+      const [pU, aU] = (0, XU.useState)((() => (0, AU.m)(UU)));
+      return (0, XU.useEffect)((() => (aU((0, AU.m)(UU)), (0, AU.O)((() => {
+        aU((0, AU.m)(UU))
+      })))), [UU]), pU
     }
 
-    function Vm(mm, xm) {
-      "function" === typeof mm ? mm(xm) : mm && (mm.current = xm)
+    function KU(UU, pU) {
+      "function" === typeof UU ? UU(pU) : UU && (UU.current = pU)
     }
 
-    function Dm(mm) {
+    function VU(UU) {
       let {
-        tutorial: xm,
-        step: Qm,
-        enabled: am = !0
-      } = mm;
-      const Xm = bm(xm);
-      return am && Xm === Qm
+        tutorial: pU,
+        step: aU,
+        enabled: EU = !0
+      } = UU;
+      const cU = MU(pU);
+      return EU && cU === aU
     }
 
-    function um(mm, xm) {
-      const Qm = (0, em.s)(mm),
-        am = Qm.indexOf(xm);
-      return !Qm.slice(am + 1).some((xm => (0, em.z)(mm, xm)))
+    function bU(UU, pU) {
+      const aU = (0, AU.o)(UU),
+        EU = aU.indexOf(pU);
+      return !aU.slice(EU + 1).some((pU => (0, AU.y)(UU, pU)))
     }
 
-    function Pm(mm, xm, Qm, am) {
+    function CU(UU, pU, aU, EU) {
       let {
-        tutorial: Xm,
-        step: Om,
-        waitForClick: nm = !1,
-        onPrevious: gm
-      } = mm;
-      const Ym = xm && (0, em.y)(Xm, Om),
-        cm = xm && !um(Xm, Om),
-        ym = nm ? am : Qm;
-      let Fm = null;
-      Ym ? Fm = () => {
-        null === gm || void 0 === gm || gm(), (0, em.w)(Xm, Om)
-      } : cm && (Fm = () => {
-        (0, em.m)(Xm)
-      }), (0, Km.w)("popup", null !== ym && void 0 !== ym ? ym : Qm, Fm, xm && null !== ym, null, Ym ? void 0 : "controller:menusSkipTutorial")
+        tutorial: cU,
+        step: XU,
+        waitForClick: dU = !1,
+        onPrevious: HU
+      } = UU;
+      const sU = pU && (0, AU.u)(cU, XU),
+        hU = pU && !bU(cU, XU),
+        vU = dU ? EU : aU;
+      let nU = null;
+      sU ? nU = () => {
+        null === HU || void 0 === HU || HU(), (0, AU.s)(cU, XU)
+      } : hU && (nU = () => {
+        (0, AU.l)(cU)
+      }), (0, DU.x)("popup", null !== vU && void 0 !== vU ? vU : aU, nU, pU && null !== vU, null, sU ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function tm(mm) {
+    function rU(UU) {
       let {
-        tutorial: xm,
-        step: Qm,
-        text: am,
-        waitForClick: Xm = !1,
-        onPrevious: Om
-      } = mm;
+        tutorial: pU,
+        step: aU,
+        text: EU,
+        waitForClick: cU = !1,
+        onPrevious: XU
+      } = UU;
       const {
-        t: nm
-      } = (0, ym.A)(), gm = um(xm, Qm);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        t: dU
+      } = (0, vU.J)(), HU = bU(pU, aU);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialStepText",
-          children: am
-        }), (0, Fm.jsxs)("div", {
+          children: EU
+        }), (0, nU.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, em.y)(xm, Qm) && (0, Fm.jsx)(Ym.g, {
+          children: [(0, AU.u)(pU, aU) && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Om || void 0 === Om || Om(), (0, em.w)(xm, Qm)
+              null === XU || void 0 === XU || XU(), (0, AU.s)(pU, aU)
             },
-            children: nm("tutorial:back")
-          }), !Xm && (0, Fm.jsx)(Ym.f, {
+            children: dU("tutorial:back")
+          }), !cU && (0, nU.jsx)(sU.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.f)(Qm)
+              (0, AU.i)(aU)
             },
             padDefaultFocus: !0,
-            children: nm(gm ? "tutorial:done" : "tutorial:next")
-          }), !gm && (0, Fm.jsx)(Ym.g, {
+            children: dU(HU ? "tutorial:done" : "tutorial:next")
+          }), !HU && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.m)(xm)
+              (0, AU.l)(pU)
             },
-            children: nm("tutorial:skip")
+            children: dU("tutorial:skip")
           })]
         })]
       })
     }
-    const Jm = 6;
+    const TU = 6;
 
-    function Am(mm) {
+    function fU(UU, pU) {
+      const [aU, EU] = (0, XU.useState)(null);
+      return (0, XU.useEffect)((() => {
+        if (!pU || !UU) return void EU(null);
+        let aU = 0,
+          cU = null;
+        const XU = () => {
+          const pU = UU.getBoundingClientRect();
+          cU && pU.left === cU.left && pU.top === cU.top && pU.width === cU.width && pU.height === cU.height || (cU = pU, EU(pU)), aU = requestAnimationFrame(XU)
+        };
+        return XU(), () => {
+          cancelAnimationFrame(aU)
+        }
+      }), [UU, pU]), aU
+    }
+
+    function WU(UU) {
       let {
-        rect: xm,
-        margin: Qm
-      } = mm;
-      const am = Math.max(0, xm.top - Qm),
-        Xm = xm.bottom + Qm,
-        Om = Math.max(0, xm.left - Qm),
-        nm = xm.right + Qm;
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        rect: pU,
+        margin: aU
+      } = UU;
+      const EU = Math.max(0, pU.top - aU),
+        cU = pU.bottom + aU,
+        XU = Math.max(0, pU.left - aU),
+        dU = pU.right + aU;
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: am
+            height: EU
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xm,
+            top: cU,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
+            top: EU,
             left: 0,
-            width: Om,
-            height: Xm - am
+            width: XU,
+            height: cU - EU
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
-            left: nm,
+            top: EU,
+            left: dU,
             right: 0,
-            height: Xm - am
+            height: cU - EU
           }
         })]
       })
     }
 
-    function Zm(mm) {
+    function qU(UU) {
       let {
-        target: xm,
-        placement: Qm,
-        boxRef: am,
-        className: Ym,
-        spotlight: Km = !0,
-        spotlightMargin: ym = Jm,
-        children: em
-      } = mm;
+        target: pU,
+        placement: aU,
+        boxRef: EU,
+        className: sU,
+        spotlight: DU = !0,
+        spotlightMargin: vU = TU,
+        children: AU
+      } = UU;
       const {
-        getArrowProps: bm,
-        getTooltipProps: Vm,
-        setTooltipRef: Dm,
-        setTriggerRef: um,
-        update: Pm
-      } = (0, gm.d)({
-        placement: Qm,
+        getArrowProps: MU,
+        getTooltipProps: KU,
+        setTooltipRef: VU,
+        setTriggerRef: bU,
+        update: CU
+      } = (0, HU.b)({
+        placement: aU,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, ym]
+        offset: [0, vU]
       });
-      (0, Om.useLayoutEffect)((() => {
-        um(xm)
-      }), [xm, um]);
-      const tm = function(mm, xm) {
-        const [Qm, am] = (0, Om.useState)(null);
-        return (0, Om.useEffect)((() => {
-          if (!xm || !mm) return void am(null);
-          let Qm = 0,
-            Xm = null;
-          const Om = () => {
-            const xm = mm.getBoundingClientRect();
-            Xm && xm.left === Xm.left && xm.top === Xm.top && xm.width === Xm.width && xm.height === Xm.height || (Xm = xm, am(xm)), Qm = requestAnimationFrame(Om)
-          };
-          return Om(), () => {
-            cancelAnimationFrame(Qm)
-          }
-        }), [mm, xm]), Qm
-      }(xm, Km);
-      (0, Om.useEffect)((() => {
-        null === Pm || void 0 === Pm || Pm()
-      }), [tm, Pm]), (0, Om.useEffect)((() => {
-        if (Km || !xm || !Pm) return;
-        const mm = new ResizeObserver((() => {
-          Pm()
+      (0, XU.useLayoutEffect)((() => {
+        bU(pU)
+      }), [pU, bU]);
+      const rU = fU(pU, DU);
+      (0, XU.useEffect)((() => {
+        null === CU || void 0 === CU || CU()
+      }), [rU, CU]), (0, XU.useEffect)((() => {
+        if (DU || !pU || !CU) return;
+        const UU = new ResizeObserver((() => {
+          CU()
         }));
-        return mm.observe(xm), xm.parentElement && mm.observe(xm.parentElement), () => {
-          mm.disconnect()
+        return UU.observe(pU), pU.parentElement && UU.observe(pU.parentElement), () => {
+          UU.disconnect()
         }
-      }), [xm, Km, Pm]), (0, Om.useEffect)((() => {
-        Km && (null === xm || void 0 === xm || xm.scrollIntoView({
+      }), [pU, DU, CU]), (0, XU.useEffect)((() => {
+        DU && (null === pU || void 0 === pU || pU.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [xm, Km]);
-      const Zm = (0, Om.useCallback)((mm => {
-        Dm(mm), am && (am.current = mm)
-      }), [Dm, am]);
-      return (0, nm.createPortal)((0, Fm.jsxs)(Fm.Fragment, {
-        children: [tm && (0, Fm.jsx)(Am, {
-          rect: tm,
-          margin: ym
-        }), (0, Fm.jsxs)("div", {
-          ref: Zm,
-          ...Vm({
-            className: Xm()("tooltip-container SmallTextLight TutorialStep", Ym)
+      }), [pU, DU]);
+      const qU = (0, XU.useCallback)((UU => {
+        VU(UU), EU && (EU.current = UU)
+      }), [VU, EU]);
+      return (0, dU.createPortal)((0, nU.jsxs)(nU.Fragment, {
+        children: [rU && (0, nU.jsx)(WU, {
+          rect: rU,
+          margin: vU
+        }), (0, nU.jsxs)("div", {
+          ref: qU,
+          ...KU({
+            className: cU()("tooltip-container SmallTextLight TutorialStep", sU)
           }),
-          children: [em, (0, Fm.jsx)("div", {
-            ...bm({
+          children: [AU, (0, nU.jsx)("div", {
+            ...MU({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, cm.o)())
+      }), (0, hU.j)())
     }
-    const km = (0, Om.forwardRef)((function(mm, xm) {
+    const lU = (0, XU.forwardRef)((function(UU, pU) {
       let {
-        placement: Qm = "right",
-        children: am,
-        ...Xm
-      } = mm;
-      const nm = Dm(Xm),
-        gm = (0, Om.useRef)(null),
-        Ym = (0, Om.useRef)(null);
-      Pm(Xm, nm, gm, Ym);
-      const [cm, Km] = (0, Om.useState)(null), ym = am.ref, em = (0, Om.useCallback)((mm => {
-        Ym.current = mm, Km(mm), Vm(xm, mm), Vm(ym, mm)
-      }), [xm, ym]);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Om.cloneElement)(am, {
-          ref: em
-        }), nm && (0, Fm.jsx)(Zm, {
-          target: cm,
-          placement: Qm,
-          boxRef: gm,
-          children: (0, Fm.jsx)(tm, {
-            ...Xm
+        placement: aU = "right",
+        children: EU,
+        ...cU
+      } = UU;
+      const dU = VU(cU),
+        HU = (0, XU.useRef)(null),
+        sU = (0, XU.useRef)(null);
+      CU(cU, dU, HU, sU);
+      const [hU, DU] = (0, XU.useState)(null), vU = EU.ref, AU = (0, XU.useCallback)((UU => {
+        sU.current = UU, DU(UU), KU(pU, UU), KU(vU, UU)
+      }), [pU, vU]);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, XU.cloneElement)(EU, {
+          ref: AU
+        }), dU && (0, nU.jsx)(qU, {
+          target: hU,
+          placement: aU,
+          boxRef: HU,
+          children: (0, nU.jsx)(rU, {
+            ...cU
           })
         })]
       })
     }));
 
-    function om(mm) {
-      const xm = Dm(mm),
-        Qm = (0, Om.useRef)(null);
-      return Pm(mm, xm, Qm, null), xm ? (0, nm.createPortal)((0, Fm.jsx)("div", {
+    function RU(UU) {
+      const pU = VU(UU),
+        aU = (0, XU.useRef)(null);
+      return CU(UU, pU, aU, null), pU ? (0, dU.createPortal)((0, nU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Fm.jsx)("div", {
-          ref: Qm,
+        children: (0, nU.jsx)("div", {
+          ref: aU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Fm.jsx)(tm, {
-            ...mm
+          children: (0, nU.jsx)(rU, {
+            ...UU
           })
         })
-      }), (0, cm.o)()) : null
+      }), (0, hU.j)()) : null
     }
   },
-  13495: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Fm,
-      f: () => em,
-      g: () => Xm.m,
-      j: () => Xm.o,
-      k: () => Xm.s,
-      o: () => Xm.w
+  13796: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => MU,
+      f: () => nU,
+      g: () => cU.n,
+      j: () => cU.r,
+      k: () => cU.u,
+      n: () => cU.x
     });
-    var am = Qm(3300),
-      Xm = Qm(1541);
-    const Om = mm => {
-        const xm = [];
-        let Qm = mm;
-        for (; Qm && Qm !== document.body;) {
-          const mm = getComputedStyle(Qm).zIndex;
-          "auto" !== mm && xm.push(Number(mm) || 0), Qm = Qm.parentElement
+    var EU = aU(3384),
+      cU = aU(1673);
+    const XU = UU => {
+        const pU = [];
+        let aU = UU;
+        for (; aU && aU !== document.body;) {
+          const UU = getComputedStyle(aU).zIndex;
+          "auto" !== UU && pU.push(Number(UU) || 0), aU = aU.parentElement
         }
-        return xm.reverse()
+        return pU.reverse()
       },
-      nm = (mm, xm) => {
-        const Qm = ((mm, xm) => {
-          const Qm = Math.max(mm.length, xm.length);
-          for (let Om = 0; Om < Qm; Om++) {
-            var am, Xm;
-            const Qm = (null !== (am = mm[Om]) && void 0 !== am ? am : 0) - (null !== (Xm = xm[Om]) && void 0 !== Xm ? Xm : 0);
-            if (0 !== Qm) return Qm
-          }
-          return 0
-        })(Om(mm), Om(xm));
-        if (0 !== Qm) return Qm > 0;
-        if (mm.contains(xm)) return !1;
-        if (xm.contains(mm)) return !0;
-        const am = mm.compareDocumentPosition(xm);
-        return !!(am & Node.DOCUMENT_POSITION_PRECEDING) || !(am & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      dU = (UU, pU) => {
+        const aU = Math.max(UU.length, pU.length);
+        for (let XU = 0; XU < aU; XU++) {
+          var EU, cU;
+          const aU = (null !== (EU = UU[XU]) && void 0 !== EU ? EU : 0) - (null !== (cU = pU[XU]) && void 0 !== cU ? cU : 0);
+          if (0 !== aU) return aU
+        }
+        return 0
       },
-      gm = (mm, xm) => {
-        var Qm;
-        return null !== (Qm = nm(mm.root, xm.root)) && void 0 !== Qm ? Qm : mm.order > xm.order
+      HU = (UU, pU) => {
+        const aU = dU(XU(UU), XU(pU));
+        if (0 !== aU) return aU > 0;
+        if (UU.contains(pU)) return !1;
+        if (pU.contains(UU)) return !0;
+        const EU = UU.compareDocumentPosition(pU);
+        return !!(EU & Node.DOCUMENT_POSITION_PRECEDING) || !(EU & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      Ym = (mm, xm) => xm.some((xm => !xm.contains(mm) && !mm.contains(xm) && !0 === nm(xm, mm)));
-    let cm = null,
-      Km = null,
-      ym = -1;
-    const em = () => {
-        var mm;
-        const xm = null === (mm = document.timeline) || void 0 === mm ? void 0 : mm.currentTime,
-          Qm = "number" === typeof xm ? xm : null;
-        if (null !== Qm && Qm === Km && ym === (0, Xm.e)()) return cm;
-        let Om = null;
-        const nm = [],
-          em = [...document.querySelectorAll("[data-pad-covers]")].filter(am.q);
-        for (const cm of (0, Xm.h)()) {
-          const mm = cm.getRoot(),
-            xm = !!mm && (0, am.q)(mm) && !Ym(mm, em);
-          if (cm.shown && !xm && nm.push(cm), cm.shown = xm, !mm || !xm) continue;
-          const Qm = {
-            layer: cm,
-            root: mm,
-            order: cm.order
+      sU = (UU, pU) => {
+        var aU;
+        return null !== (aU = HU(UU.root, pU.root)) && void 0 !== aU ? aU : UU.order > pU.order
+      },
+      hU = (UU, pU) => pU.some((pU => !pU.contains(UU) && !UU.contains(pU) && !0 === HU(pU, UU)));
+    let DU = null,
+      vU = null,
+      AU = -1;
+    const nU = () => {
+        var UU;
+        const pU = null === (UU = document.timeline) || void 0 === UU ? void 0 : UU.currentTime,
+          aU = "number" === typeof pU ? pU : null;
+        if (null !== aU && aU === vU && AU === (0, cU.c)()) return DU;
+        let XU = null;
+        const dU = [],
+          HU = [...document.querySelectorAll("[data-pad-covers]")].filter(EU.p);
+        for (const DU of (0, cU.f)()) {
+          const UU = DU.getRoot(),
+            pU = !!UU && (0, EU.p)(UU) && !hU(UU, HU);
+          if (DU.shown && !pU && dU.push(DU), DU.shown = pU, !UU || !pU) continue;
+          const aU = {
+            layer: DU,
+            root: UU,
+            order: DU.order
           };
-          Om && !gm(Qm, Om) || (Om = Qm)
+          XU && !sU(aU, XU) || (XU = aU)
         }
-        cm = Om, Km = Qm, ym = (0, Xm.e)();
-        for (const am of nm)(0, Xm.j)(am);
-        return cm
+        DU = XU, vU = aU, AU = (0, cU.c)();
+        for (const EU of dU)(0, cU.j)(EU);
+        return DU
       },
-      Fm = () => {
-        const mm = em();
-        return !(null === mm || void 0 === mm || !mm.layer.close) && (mm.layer.close(), Km = null, !0)
+      MU = () => {
+        const UU = nU();
+        return !(null === UU || void 0 === UU || !UU.layer.close) && (UU.layer.close(), vU = null, !0)
       }
   },
-  39515: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Nm,
-      D: () => wm,
-      E: () => Im,
-      G: () => Um,
-      H: () => Em,
-      e: () => Ym,
-      f: () => dm,
-      i: () => gm,
-      m: () => hm,
-      q: () => Tm,
-      s: () => Zm,
-      w: () => fm,
-      y: () => Gm,
-      z: () => Sm
+  40095: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => NU,
+      D: () => LU,
+      G: () => GU,
+      K: () => YU,
+      O: () => SU,
+      e: () => sU,
+      i: () => ZU,
+      j: () => HU,
+      l: () => uU,
+      m: () => PU,
+      o: () => WU,
+      s: () => BU,
+      u: () => zU,
+      y: () => FU
     });
-    var am = Qm(32);
-    const Xm = {
+    var EU = aU(43);
+    const cU = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Om = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gm = Om.filter((mm => "docsButton" !== mm)),
-      Ym = nm.filter((mm => "aiHelperButton" !== mm)),
-      cm = "codeEditorTutorials",
-      Km = {
+      XU = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      dU = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      HU = XU.filter((UU => "docsButton" !== UU)),
+      sU = dU.filter((UU => "aiHelperButton" !== UU)),
+      hU = "codeEditorTutorials",
+      DU = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      ym = {
+      vU = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let em = null,
-      Fm = null;
-    const bm = new Set,
-      Vm = new Set;
-    let Dm = null;
-    const um = new Set,
-      Pm = new Set;
+    let AU = null,
+      nU = null;
+    const MU = new Set,
+      KU = new Set;
+    let VU = null;
+    const bU = new Set,
+      CU = new Set;
 
-    function tm() {
-      Pm.forEach((mm => {
-        mm()
+    function rU() {
+      CU.forEach((UU => {
+        UU()
       }))
     }
 
-    function Jm() {
-      if (!em) {
-        const mm = am.f.getItem(cm);
-        em = {
+    function TU() {
+      if (!AU) {
+        const UU = EU.g.getItem(hU);
+        AU = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof mm && null !== mm ? mm : {}
+          ..."object" === typeof UU && null !== UU ? UU : {}
         }
       }
-      return em
+      return AU
     }
 
-    function Am(mm) {
-      const xm = Jm();
-      xm[mm] || (em = {
-        ...xm,
-        [mm]: !0
-      }, am.f.setItem(cm, em))
+    function fU(UU) {
+      const pU = TU();
+      pU[UU] || (AU = {
+        ...pU,
+        [UU]: !0
+      }, EU.g.setItem(hU, AU))
     }
 
-    function Zm(mm) {
-      return "docsOverview" === mm ? Om : "aiHelperOverview" === mm ? nm : Fm ? Xm[Fm] : []
+    function WU(UU) {
+      return "docsOverview" === UU ? XU : "aiHelperOverview" === UU ? dU : nU ? cU[nU] : []
     }
 
-    function km(mm) {
-      return ("worldCodeButton" !== mm || !Jm().worldCodeIntroShown) && !um.has(mm)
+    function qU(UU) {
+      return ("worldCodeButton" !== UU || !TU().worldCodeIntroShown) && !bU.has(UU)
     }
 
-    function om(mm) {
-      var xm;
-      return (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm ? Dm.stepsDone : bm
+    function lU(UU) {
+      return VU ? VU.name === UU : "welcome" === UU
     }
 
-    function Sm(mm, xm) {
-      if (! function(mm) {
-          return Dm ? Dm.name === mm : "welcome" === mm
-        }(mm) || !km(xm) || om(mm).has(xm)) return !1;
-      if (Dm) return !0;
-      const Qm = Km[xm];
-      return Qm ? !Jm()[Qm] || Vm.has(xm) : !Jm()[ym[mm]]
+    function RU(UU) {
+      var pU;
+      return (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU ? VU.stepsDone : MU
     }
 
-    function Tm(mm) {
-      var xm;
-      return null !== (xm = Zm(mm).find((xm => Sm(mm, xm)))) && void 0 !== xm ? xm : null
+    function FU(UU, pU) {
+      if (!lU(UU) || !qU(pU) || RU(UU).has(pU)) return !1;
+      if (VU) return !0;
+      const aU = DU[pU];
+      return aU ? !TU()[aU] || KU.has(pU) : !TU()[vU[UU]]
     }
 
-    function rm(mm) {
-      var xm;
-      Am(ym[mm]), (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm && (Dm = null)
+    function PU(UU) {
+      var pU;
+      return null !== (pU = WU(UU).find((pU => FU(UU, pU)))) && void 0 !== pU ? pU : null
     }
 
-    function dm(mm) {
-      const xm = (Dm ? [Dm.name] : ["welcome", "docsOverview"]).find((xm => Tm(xm) === mm));
-      if (!xm) return;
-      om(xm).add(mm);
-      const Qm = Km[mm];
-      Qm && (Am(Qm), Dm || Vm.add(mm)), null === Tm(xm) && rm(xm), tm()
+    function IU(UU) {
+      var pU;
+      fU(vU[UU]), (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU && (VU = null)
     }
 
-    function sm(mm, xm) {
-      const Qm = Zm(mm),
-        am = om(mm);
-      for (let Xm = Qm.indexOf(xm) - 1; Xm >= 0; Xm--)
-        if (am.has(Qm[Xm]) && km(Qm[Xm])) return Qm[Xm];
+    function ZU(UU) {
+      const pU = (VU ? [VU.name] : ["welcome", "docsOverview"]).find((pU => PU(pU) === UU));
+      if (!pU) return;
+      RU(pU).add(UU);
+      const aU = DU[UU];
+      aU && (fU(aU), VU || KU.add(UU)), null === PU(pU) && IU(pU), rU()
+    }
+
+    function xU(UU, pU) {
+      const aU = WU(UU),
+        EU = RU(UU);
+      for (let cU = aU.indexOf(pU) - 1; cU >= 0; cU--)
+        if (EU.has(aU[cU]) && qU(aU[cU])) return aU[cU];
       return null
     }
 
-    function Gm(mm, xm) {
-      return null !== sm(mm, xm)
+    function zU(UU, pU) {
+      return null !== xU(UU, pU)
     }
 
-    function fm(mm, xm) {
-      const Qm = sm(mm, xm);
-      Qm && (om(mm).delete(Qm), tm())
+    function BU(UU, pU) {
+      const aU = xU(UU, pU);
+      aU && (RU(UU).delete(aU), rU())
     }
 
-    function hm(mm) {
-      rm(mm), "welcome" === mm && Zm("welcome").forEach((mm => {
-        const xm = Km[mm];
-        xm && Am(xm)
-      })), tm()
+    function uU(UU) {
+      IU(UU), "welcome" === UU && WU("welcome").forEach((UU => {
+        const pU = DU[UU];
+        pU && fU(pU)
+      })), rU()
     }
 
-    function Um(mm) {
-      Dm = {
-        name: mm,
+    function YU(UU) {
+      VU = {
+        name: UU,
         stepsDone: new Set
-      }, tm()
+      }, rU()
     }
 
-    function Nm() {
-      (Dm || 0 !== bm.size || 0 !== Vm.size) && (Dm = null, bm.clear(), Vm.clear(), tm())
+    function NU() {
+      (VU || 0 !== MU.size || 0 !== KU.size) && (VU = null, MU.clear(), KU.clear(), rU())
     }
 
-    function wm(mm, xm) {
-      const Qm = xm ? mm : Fm === mm ? null : Fm;
-      Qm !== Fm && (Fm = Qm, tm())
+    function LU(UU, pU) {
+      const aU = pU ? UU : nU === UU ? null : nU;
+      aU !== nU && (nU = aU, rU())
     }
 
-    function Im(mm, xm) {
-      um.has(mm) === xm && (xm ? um.delete(mm) : um.add(mm), tm())
+    function GU(UU, pU) {
+      bU.has(UU) === pU && (pU ? bU.delete(UU) : bU.add(UU), rU())
     }
 
-    function Em(mm) {
-      return Pm.add(mm), () => {
-        Pm.delete(mm)
+    function SU(UU) {
+      return CU.add(UU), () => {
+        CU.delete(UU)
       }
     }
   },
-  10682: () => {}
+  10845: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

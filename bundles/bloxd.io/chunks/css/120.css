@@ -235,7 +235,23 @@
     gap: 8px;
     overflow-x: auto;
     overflow-y: hidden;
-    padding-left: 0
+    padding-left: 0;
+    scrollbar-color: #3c4b68 transparent;
+    scrollbar-width: thin
+  }
+
+  .StudioGamePage .StudioGamePageTabs::-webkit-scrollbar {
+    height: 6px;
+    width: 6px
+  }
+
+  .StudioGamePage .StudioGamePageTabs::-webkit-scrollbar-track {
+    background-color: transparent
+  }
+
+  .StudioGamePage .StudioGamePageTabs::-webkit-scrollbar-thumb {
+    background-color: #3c4b68;
+    border-radius: 0
   }
 
   .StudioGamePage .StudioGamePageTabs .TabButton {

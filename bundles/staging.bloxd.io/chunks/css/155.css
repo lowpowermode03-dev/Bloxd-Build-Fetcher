@@ -1424,6 +1424,12 @@
   }
 }
 
+@media(orientation:portrait)and (max-width:340px) {
+  .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone:not(.CreatorPayoutTrackMilestone_next) .CreatorPayoutTrackGems .PremiumCurrencyIcon {
+    display: none
+  }
+}
+
 .StudioMonetise .CreatorPayoutTrack .CreatorPayoutTrackMilestone.CreatorPayoutTrackMilestone_reached .CreatorPayoutTrackUsd {
   --aura-size: max(5rem, 50px);
   --aura-colour: rgba(255, 185, 20, .4);

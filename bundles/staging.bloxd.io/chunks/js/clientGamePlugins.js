@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  43123: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => vD,
-      f: () => nD
+  43361: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU,
+      f: () => sU
     });
-    var cD = aD(70),
-      mD = aD(28),
-      kD = aD(2e3);
-    const TD = "crouchKeyHint";
+    var EU = aU(76),
+      cU = aU(31),
+      XU = aU(2010);
+    const dU = "crouchKeyHint";
 
-    function vD(DD) {
-      mD.l.Ou(TD, DD)
+    function HU(UU) {
+      cU.n.Ov(dU, UU)
     }
 
-    function nD() {
-      const [DD, ED] = (0, cD.useState)(!1), aD = (0, cD.useRef)(null);
-      return (0, kD.e)("crouchKeyHint", (DD => {
-        null !== aD.current && clearTimeout(aD.current), ED(DD > 0), aD.current = DD > 0 ? setTimeout((() => {
-          ED(!1)
-        }), DD) : null
-      })), (0, cD.useEffect)((() => () => {
-        null !== aD.current && clearTimeout(aD.current)
-      }), []), DD
+    function sU() {
+      const [UU, pU] = (0, EU.useState)(!1), aU = (0, EU.useRef)(null);
+      return (0, XU.c)("crouchKeyHint", (UU => {
+        null !== aU.current && clearTimeout(aU.current), pU(UU > 0), aU.current = UU > 0 ? setTimeout((() => {
+          pU(!1)
+        }), UU) : null
+      })), (0, EU.useEffect)((() => () => {
+        null !== aU.current && clearTimeout(aU.current)
+      }), []), UU
     }
   },
-  66227: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => sD,
-      e: () => cD,
-      h: () => vD,
-      j: () => mD,
-      l: () => TD
+  66599: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU,
+      g: () => EU,
+      k: () => HU,
+      l: () => cU,
+      n: () => dU
     });
-    const cD = 1.001,
-      mD = .501,
-      kD = .025,
-      TD = .75;
-    const vD = .08,
-      nD = 4;
+    const EU = 1.001,
+      cU = .501,
+      XU = .025,
+      dU = .75;
+    const HU = .08,
+      sU = 4;
 
-    function sD() {
-      const DD = mD,
-        ED = kD,
-        aD = DD - ED / 2,
-        cD = (2 * DD - 2 * ED) / (2 * nD - 1),
-        TD = [];
-      for (const mD of [-aD, aD])
-        for (const kD of [-aD, aD])
-          for (let aD = 0; aD < nD; aD++) {
-            const vD = -DD + ED + cD * (2 * aD + .5);
-            TD.push([cD, ED, ED, vD, mD, kD]), TD.push([ED, cD, ED, mD, vD, kD]), TD.push([ED, ED, cD, mD, kD, vD])
+    function hU() {
+      const UU = cU,
+        pU = XU,
+        aU = UU - pU / 2,
+        EU = (2 * UU - 2 * pU) / (2 * sU - 1),
+        dU = [];
+      for (const cU of [-aU, aU])
+        for (const XU of [-aU, aU])
+          for (let aU = 0; aU < sU; aU++) {
+            const HU = -UU + pU + EU * (2 * aU + .5);
+            dU.push([EU, pU, pU, HU, cU, XU]), dU.push([pU, EU, pU, cU, HU, XU]), dU.push([pU, pU, EU, cU, XU, HU])
           }
-      for (const mD of [-aD, aD])
-        for (const DD of [-aD, aD])
-          for (const cD of [-aD, aD]) TD.push([ED, ED, ED, mD, DD, cD]);
-      return TD
+      for (const cU of [-aU, aU])
+        for (const UU of [-aU, aU])
+          for (const EU of [-aU, aU]) dU.push([pU, pU, pU, cU, UU, EU]);
+      return dU
     }
   },
-  55495: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD,
-      e: () => TD
+  55682: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      g: () => dU
     });
-    var cD = aD(4700);
+    var EU = aU(4816);
 
-    function mD(DD) {
-      return void 0 === DD ? void 0 : [DD[0], DD[1], DD[2]]
+    function cU(UU) {
+      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
     }
 
-    function kD(DD) {
-      const ED = DD.particles;
+    function XU(UU) {
+      const pU = UU.particles;
       return {
         opts: {
-          texture: ED.texture,
-          capacity: ED.capacity,
-          minLifeTime: ED.minLifeTime,
-          maxLifeTime: ED.maxLifeTime,
-          minSize: ED.minSize,
-          maxSize: ED.maxSize,
-          minEmitPower: ED.minEmitPower,
-          maxEmitPower: ED.maxEmitPower,
-          emitRate: ED.emitRate,
-          gravity: mD(ED.gravity),
-          dir1: mD(ED.dir1),
-          dir2: mD(ED.dir2),
-          colorGradients: ED.colorGradients,
-          blendMode: ED.blendMode
+          texture: pU.texture,
+          capacity: pU.capacity,
+          minLifeTime: pU.minLifeTime,
+          maxLifeTime: pU.maxLifeTime,
+          minSize: pU.minSize,
+          maxSize: pU.maxSize,
+          minEmitPower: pU.minEmitPower,
+          maxEmitPower: pU.maxEmitPower,
+          emitRate: pU.emitRate,
+          gravity: cU(pU.gravity),
+          dir1: cU(pU.dir1),
+          dir2: cU(pU.dir2),
+          colorGradients: pU.colorGradients,
+          blendMode: pU.blendMode
         },
-        half: [ED.width / 2, ED.height / 2, ED.depth / 2]
+        half: [pU.width / 2, pU.height / 2, pU.depth / 2]
       }
     }
 
-    function TD(DD, ED) {
-      const aD = aD => {
-        switch (DD.blendMode) {
-          case cD.d.OneOne:
-            return [aD[0] * ED, aD[1] * ED, aD[2] * ED, aD[3]];
-          case cD.d.Multiply:
-            return [255 - (255 - aD[0]) * ED, 255 - (255 - aD[1]) * ED, 255 - (255 - aD[2]) * ED, aD[3]];
+    function dU(UU, pU) {
+      const aU = aU => {
+        switch (UU.blendMode) {
+          case EU.e.OneOne:
+            return [aU[0] * pU, aU[1] * pU, aU[2] * pU, aU[3]];
+          case EU.e.Multiply:
+            return [255 - (255 - aU[0]) * pU, 255 - (255 - aU[1]) * pU, 255 - (255 - aU[2]) * pU, aU[3]];
           default:
-            return [aD[0], aD[1], aD[2], aD[3] * ED]
+            return [aU[0], aU[1], aU[2], aU[3] * pU]
         }
       };
       return {
-        ...DD,
-        colorGradients: DD.colorGradients.map((DD => ({
-          ...DD,
-          minColor: aD(DD.minColor),
-          ...DD.maxColor && {
-            maxColor: aD(DD.maxColor)
+        ...UU,
+        colorGradients: UU.colorGradients.map((UU => ({
+          ...UU,
+          minColor: aU(UU.minColor),
+          ...UU.maxColor && {
+            maxColor: aU(UU.maxColor)
           }
         })))
       }
     }
   },
-  8649: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => ID,
-      f: () => uD
+  8730: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => DU,
+      h: () => vU
     });
-    var cD = aD(8652),
-      mD = aD(25);
-    const kD = .25,
-      TD = .85,
-      vD = .02,
-      nD = .01;
+    var EU = aU(8734),
+      cU = aU(28);
+    const XU = .25,
+      dU = .85,
+      HU = .02,
+      sU = .01;
 
-    function sD(DD, ED, aD, cD, mD, kD, vD) {
+    function hU(UU, pU, aU, EU, cU, XU, HU) {
       const {
-        waveform: nD,
-        pitchHz: sD,
-        attackMs: ID,
-        releaseMs: uD,
-        lowpassHz: yD
-      } = aD, SD = mD + cD.durationMs / 1e3, CD = sD * 2 ** (cD.semitones / 12), FD = DD.createOscillator();
-      FD.type = nD, FD.frequency.setValueAtTime(CD, mD), FD.frequency.exponentialRampToValueAtTime(CD * 2 ** (cD.glideSemitones / 12), SD);
-      const jD = mD + Math.min(ID, cD.durationMs) / 1e3,
-        VD = DD.createGain();
-      VD.gain.setValueAtTime(0, mD), VD.gain.linearRampToValueAtTime(kD, jD), VD.gain.linearRampToValueAtTime(kD * TD, Math.max(jD, SD - uD / 1e3)), VD.gain.linearRampToValueAtTime(0, SD);
-      const eD = [FD];
-      if (null !== yD) {
-        const ED = DD.createBiquadFilter();
-        ED.type = "lowpass", ED.frequency.value = yD, eD.push(ED)
+        waveform: sU,
+        pitchHz: hU,
+        attackMs: DU,
+        releaseMs: vU,
+        lowpassHz: AU
+      } = aU, nU = cU + EU.durationMs / 1e3, MU = hU * 2 ** (EU.semitones / 12), KU = UU.createOscillator();
+      KU.type = sU, KU.frequency.setValueAtTime(MU, cU), KU.frequency.exponentialRampToValueAtTime(MU * 2 ** (EU.glideSemitones / 12), nU);
+      const VU = cU + Math.min(DU, EU.durationMs) / 1e3,
+        bU = UU.createGain();
+      bU.gain.setValueAtTime(0, cU), bU.gain.linearRampToValueAtTime(XU, VU), bU.gain.linearRampToValueAtTime(XU * dU, Math.max(VU, nU - vU / 1e3)), bU.gain.linearRampToValueAtTime(0, nU);
+      const CU = [KU];
+      if (null !== AU) {
+        const pU = UU.createBiquadFilter();
+        pU.type = "lowpass", pU.frequency.value = AU, CU.push(pU)
       }
-      eD.push(VD, ED);
-      for (let TD = 1; TD < eD.length; TD++) eD[TD - 1].connect(eD[TD]);
-      return FD.onended = () => {
-        for (const DD of eD.slice(0, -1)) DD.disconnect();
-        vD()
-      }, FD.start(mD), FD.stop(SD), FD
+      CU.push(bU, pU);
+      for (let dU = 1; dU < CU.length; dU++) CU[dU - 1].connect(CU[dU]);
+      return KU.onended = () => {
+        for (const UU of CU.slice(0, -1)) UU.disconnect();
+        HU()
+      }, KU.start(cU), KU.stop(nU), KU
     }
 
-    function ID(DD, ED, aD, cD, mD, TD) {
-      if (0 === cD.length) return TD(), () => {};
-      const ID = kD * aD.volume * mD,
-        uD = DD.createGain();
-      uD.connect(ED);
-      const yD = DD.currentTime + vD,
-        SD = new Set;
-      for (const kD of cD) {
-        const ED = sD(DD, uD, aD, kD, yD + kD.atMs / 1e3, ID * kD.level, (() => {
-          SD.delete(ED), 0 === SD.size && (uD.disconnect(), TD())
+    function DU(UU, pU, aU, EU, cU, dU) {
+      if (0 === EU.length) return dU(), () => {};
+      const DU = XU * aU.volume * cU,
+        vU = UU.createGain();
+      vU.connect(pU);
+      const AU = UU.currentTime + HU,
+        nU = new Set;
+      for (const XU of EU) {
+        const pU = hU(UU, vU, aU, XU, AU + XU.atMs / 1e3, DU * XU.level, (() => {
+          nU.delete(pU), 0 === nU.size && (vU.disconnect(), dU())
         }));
-        SD.add(ED)
+        nU.add(pU)
       }
       return () => {
-        const ED = DD.currentTime;
-        uD.gain.setTargetAtTime(0, ED, nD);
-        for (const DD of SD) try {
-          DD.stop(ED + 5 * nD)
+        const pU = UU.currentTime;
+        vU.gain.setTargetAtTime(0, pU, sU);
+        for (const UU of nU) try {
+          UU.stop(pU + 5 * sU)
         } catch {}
       }
     }
 
-    function uD(DD, ED) {
-      var aD;
-      const kD = cD.Howler.ctx,
-        TD = cD.Howler.masterGain;
-      if (!kD || !TD || !mD.d.get("soundOnFromAd")) return () => {};
-      const vD = cD.Howler;
-      return null === (aD = vD._autoResume) || void 0 === aD || aD.call(vD), ID(kD, TD, DD, ED, mD.d.get("soundVolume"), (() => {
-        var DD;
-        null === (DD = vD._autoSuspend) || void 0 === DD || DD.call(vD)
+    function vU(UU, pU) {
+      var aU;
+      const XU = EU.Howler.ctx,
+        dU = EU.Howler.masterGain;
+      if (!XU || !dU || !cU.e.get("soundOnFromAd")) return () => {};
+      const HU = EU.Howler;
+      return null === (aU = HU._autoResume) || void 0 === aU || aU.call(HU), DU(XU, dU, UU, pU, cU.e.get("soundVolume"), (() => {
+        var UU;
+        null === (UU = HU._autoSuspend) || void 0 === UU || UU.call(HU)
       }))
     }
   },
-  66193: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      closeClientGame: () => ka,
-      createDefaultClientPlugins: () => ma
+  66556: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      closeClientGame: () => Da,
+      createDefaultClientPlugins: () => ha
     });
-    var cD = aD(148);
+    var EU = aU(153);
 
-    function mD() {
-      let DD;
+    function cU() {
+      let UU;
       return {
-        onCreate(ED) {
-          DD = ED
+        onCreate(pU) {
+          UU = pU
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(ED, aD, mD, kD, TD, vD) {
-          var nD, sD;
-          if ("Iron Chest" !== DD.getMetaInfo(TD).rootName) return;
-          if (!DD.hasEffect(ED, "Thief")) return;
-          const ID = DD.getBlockData(aD, mD, kD);
-          return DD.getPlayerDbId(ED) !== (null === ID || void 0 === ID || null === (nD = ID.persisted) || void 0 === nD || null === (sD = nD.shared) || void 0 === sD ? void 0 : sD.ownerDbId) ? (DD.sendMessage(ED, [{
+        onPlayerAttemptAltAction(pU, aU, cU, XU, dU, HU) {
+          var sU, hU;
+          if ("Iron Chest" !== UU.getMetaInfo(dU).rootName) return;
+          if (!UU.hasEffect(pU, "Thief")) return;
+          const DU = UU.getBlockData(aU, cU, XU);
+          return UU.getPlayerDbId(pU) !== (null === DU || void 0 === DU || null === (sU = DU.persisted) || void 0 === sU || null === (hU = sU.shared) || void 0 === hU ? void 0 : hU.ownerDbId) ? (UU.sendMessage(pU, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: cD.w.redUiText
+              color: EU.y.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var kD = aD(4700),
-      TD = aD(727);
-    const vD = 8.4,
-      nD = 1e-4,
-      sD = .15,
-      ID = .04,
-      uD = [.12, .04, .12],
-      yD = 26,
-      SD = {
+    var XU = aU(4816),
+      dU = aU(789);
+    const HU = 8.4,
+      sU = 1e-4,
+      hU = .15,
+      DU = .04,
+      vU = [.12, .04, .12],
+      AU = 26,
+      nU = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: nD,
-        maxLifeTime: nD,
+        minLifeTime: sU,
+        maxLifeTime: sU,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: kD.d.Standard
+        blendMode: XU.e.Standard
       },
-      CD = {
+      MU = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: yD,
+        emitRate: AU,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: kD.d.Standard
+        blendMode: XU.e.Standard
       },
-      FD = [0, 0, 0],
-      jD = [0, 0, 0];
+      KU = [0, 0, 0],
+      VU = [0, 0, 0];
 
-    function VD(DD) {
-      const ED = new Map;
-      let aD = null;
+    function bU(UU) {
+      const pU = new Map;
+      let aU = null;
 
-      function cD(DD) {
-        var ED, aD;
-        null === (ED = DD.bubbles) || void 0 === ED || ED.stop(), null === (aD = DD.fish) || void 0 === aD || aD.stop()
+      function EU(UU) {
+        var pU, aU;
+        null === (pU = UU.bubbles) || void 0 === pU || pU.stop(), null === (aU = UU.fish) || void 0 === aU || aU.stop()
       }
 
-      function mD(aD) {
-        if (!aD.readDrawnPosition(DD, jD)) {
-          for (const DD of ED.values()) {
-            var cD;
-            null === (cD = DD.bubbles) || void 0 === cD || cD.setEmitRate(0)
+      function cU(aU) {
+        if (!aU.readDrawnPosition(UU, VU)) {
+          for (const UU of pU.values()) {
+            var EU;
+            null === (EU = UU.bubbles) || void 0 === EU || EU.setEmitRate(0)
           }
           return
         }
-        const mD = performance.now();
-        for (const [DD, TD] of ED) {
-          var kD;
-          if (null === (kD = TD.bubbles) || void 0 === kD || kD.setEmitRate(0), !aD.readDrawnPosition(DD, FD)) continue;
-          if (!((FD[0] - jD[0]) ** 2 + (FD[1] - jD[1]) ** 2 + (FD[2] - jD[2]) ** 2 < 900)) continue;
-          const ED = Math.max(0, TD.biteAt - mD),
-            cD = TD.approachDurationMs > 0 ? Math.min(1, 1 - ED / TD.approachDurationMs) : 1,
-            nD = (TD.approachDurationMs - ED) / 1e3,
-            VD = TD.phase + .25 * Math.sin(1.7 * nD + TD.phase),
-            eD = Math.min(TD.approachDurationMs / 3e3 * 2.8, vD) * (1 - cD) * (1 + .15 * Math.sin(2.1 * nD + TD.phase)),
-            bD = Math.min(1, 4 * (1 - cD)),
-            WD = (.45 * Math.sin(4.1 * nD + TD.phase) + .18 * Math.sin(9.7 * nD + 2 * TD.phase)) * bD,
-            wD = FD[0] + Math.cos(VD) * eD - Math.sin(VD) * WD,
-            MD = Math.ceil(TD.surfaceY),
-            AD = FD[2] + Math.sin(VD) * eD + Math.cos(VD) * WD,
+        const cU = performance.now();
+        for (const [UU, dU] of pU) {
+          var XU;
+          if (null === (XU = dU.bubbles) || void 0 === XU || XU.setEmitRate(0), !aU.readDrawnPosition(UU, KU)) continue;
+          if (!((KU[0] - VU[0]) ** 2 + (KU[1] - VU[1]) ** 2 + (KU[2] - VU[2]) ** 2 < 900)) continue;
+          const pU = Math.max(0, dU.biteAt - cU),
+            EU = dU.approachDurationMs > 0 ? Math.min(1, 1 - pU / dU.approachDurationMs) : 1,
+            sU = (dU.approachDurationMs - pU) / 1e3,
+            bU = dU.phase + .25 * Math.sin(1.7 * sU + dU.phase),
+            CU = Math.min(dU.approachDurationMs / 3e3 * 2.8, HU) * (1 - EU) * (1 + .15 * Math.sin(2.1 * sU + dU.phase)),
+            rU = Math.min(1, 4 * (1 - EU)),
+            TU = (.45 * Math.sin(4.1 * sU + dU.phase) + .18 * Math.sin(9.7 * sU + 2 * dU.phase)) * rU,
+            fU = KU[0] + Math.cos(bU) * CU - Math.sin(bU) * TU,
+            WU = Math.ceil(dU.surfaceY),
+            qU = KU[2] + Math.sin(bU) * CU + Math.cos(bU) * TU,
             {
-              fishAt: PD,
-              bubblesAt: ND
-            } = TD;
-          PD[0] = ND[0] = wD, PD[1] = MD + sD, ND[1] = MD + ID, PD[2] = ND[2] = AD, TD.fish ??= aD.createParticles(SD, {
-            pos: PD
-          }), TD.fish.moveTo(PD), TD.fish.emit(1), TD.bubbles ??= aD.createParticles(CD, {
-            pos: ND,
-            half: uD
-          }), TD.bubbles.moveTo(ND), TD.bubbles.setEmitRate(yD + 32 * (.5 + .5 * Math.sin(9 * nD + TD.phase)) ** 4 + 13 * cD)
+              fishAt: lU,
+              bubblesAt: RU
+            } = dU;
+          lU[0] = RU[0] = fU, lU[1] = WU + hU, RU[1] = WU + DU, lU[2] = RU[2] = qU, dU.fish ??= aU.createParticles(nU, {
+            pos: lU
+          }), dU.fish.moveTo(lU), dU.fish.emit(1), dU.bubbles ??= aU.createParticles(MU, {
+            pos: RU,
+            half: vU
+          }), dU.bubbles.moveTo(RU), dU.bubbles.setEmitRate(AU + 32 * (.5 + .5 * Math.sin(9 * sU + dU.phase)) ** 4 + 13 * EU)
         }
       }
       return {
-        onCreate(DD) {
-          aD = DD
+        onCreate(UU) {
+          aU = UU
         },
         onAfterRender() {
-          aD && mD(aD)
+          aU && cU(aU)
         },
         onClose() {
-          for (const DD of ED.values()) cD(DD);
-          ED.clear(), aD = null
+          for (const UU of pU.values()) EU(UU);
+          pU.clear(), aU = null
         },
-        onReceivedMessageFromServer(DD, aD) {
-          if (DD !== TD.y) return;
+        onReceivedMessageFromServer(UU, aU) {
+          if (UU !== dU.q) return;
           const {
-            hookId: mD,
-            waiting: kD
-          } = aD;
-          if (kD) ED.has(mD) || ED.set(mD, {
+            hookId: cU,
+            waiting: XU
+          } = aU;
+          if (XU) pU.has(cU) || pU.set(cU, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + kD.remainingMs,
-            approachDurationMs: kD.durationMs,
-            surfaceY: kD.surfaceY,
+            biteAt: performance.now() + XU.remainingMs,
+            approachDurationMs: XU.durationMs,
+            surfaceY: XU.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const DD = ED.get(mD);
-            DD && cD(DD), ED.delete(mD)
+            const UU = pU.get(cU);
+            UU && EU(UU), pU.delete(cU)
           }
         }
       }
     }
-    var eD = aD(8649),
-      bD = aD(8639);
+    var CU = aU(8730),
+      rU = aU(8721);
 
-    function WD(DD) {
-      let ED, aD = null,
-        cD = null;
-      const mD = () => {
-        var DD;
-        null === (DD = cD) || void 0 === DD || DD(), cD = null
+    function TU(UU) {
+      let pU, aU = null,
+        EU = null;
+      const cU = () => {
+        var UU;
+        null === (UU = EU) || void 0 === UU || UU(), EU = null
       };
       return {
-        onCreate(cD) {
-          ED = cD, aD = ED.getClientOption(DD, "dialogue")
+        onCreate(EU) {
+          pU = EU, aU = pU.getClientOption(UU, "dialogue")
         },
         onAfterRender() {
-          if (!ED) return;
-          const kD = ED.getClientOption(DD, "dialogue");
-          if (kD === aD) return;
-          if (aD = kD, mD(), !kD || !1 === kD.animateIn) return;
+          if (!pU) return;
+          const XU = pU.getClientOption(UU, "dialogue");
+          if (XU === aU) return;
+          if (aU = XU, cU(), !XU || !1 === XU.animateIn) return;
           const {
-            plan: TD,
-            synth: vD
-          } = (0, bD.e)(kD);
-          vD && (cD = (0, eD.f)(vD, TD.blips))
+            plan: dU,
+            synth: HU
+          } = (0, rU.d)(XU);
+          HU && (EU = (0, CU.h)(HU, dU.blips))
         },
-        onClose: mD
+        onClose: cU
       }
     }
-    var wD = aD(10616),
-      MD = aD(66197);
-    const AD = [
+    var fU = aU(10736),
+      WU = aU(66559);
+    const qU = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      PD = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      ND = [0, 1, 2, 0, 2, 3];
+      lU = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      RU = [0, 1, 2, 0, 2, 3];
 
-    function GD(DD, ED, aD) {
-      var cD;
-      let [mD, kD, TD] = ED;
-      if (DD.hasPackModel("Furnace")) return null;
-      const vD = ((null !== (cD = DD.getMetaInfo(aD).rot) && void 0 !== cD ? cD : 1) - 1) * Math.PI / 2,
-        nD = Math.PI + vD,
-        sD = Math.cos(nD),
-        ID = Math.sin(nD),
-        uD = [];
-      for (const [CD, FD] of AD) uD.push(CD * sD, FD, -CD * ID);
-      const yD = {
-          positions: uD,
-          indices: ND,
-          uvs: PD
+    function FU(UU, pU, aU) {
+      var EU;
+      let [cU, XU, dU] = pU;
+      if (UU.hasPackModel("Furnace")) return null;
+      const HU = ((null !== (EU = UU.getMetaInfo(aU).rot) && void 0 !== EU ? EU : 1) - 1) * Math.PI / 2,
+        sU = Math.PI + HU,
+        hU = Math.cos(sU),
+        DU = Math.sin(sU),
+        vU = [];
+      for (const [MU, KU] of qU) vU.push(MU * hU, KU, -MU * DU);
+      const AU = {
+          positions: vU,
+          indices: RU,
+          uvs: lU
         },
-        SD = [mD + .5 + .51 * Math.sin(vD), kD + .375, TD + .5 + .51 * Math.cos(vD)];
-      return DD.createGameMesh(yD, {
+        nU = [cU + .5 + .51 * Math.sin(HU), XU + .375, dU + .5 + .51 * Math.cos(HU)];
+      return UU.createGameMesh(AU, {
         kind: "furnaceFire"
-      }, SD)
+      }, nU)
     }
 
-    function tD(DD) {
-      return Math.floor(DD / 200) % 3
+    function PU(UU) {
+      return Math.floor(UU / 200) % 3
     }
 
-    function KD(DD, ED, aD) {
-      DD.setGameMesh(ED, {
-        uvOffset: [0, aD / 3]
+    function IU(UU, pU, aU) {
+      UU.setGameMesh(pU, {
+        uvOffset: [0, aU / 3]
       })
     }
-    const HD = [.12, .025, .12],
-      QD = wD.e,
-      rD = [{
+    const ZU = [.12, .025, .12],
+      xU = fU.d,
+      zU = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: kD.d.Standard,
+          blendMode: XU.e.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: kD.d.Add,
+          blendMode: XU.e.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function qD(DD, ED) {
-      var aD;
-      const cD = DD.getMetaInfo(ED);
-      return "Furnace" === cD.rootName ? null !== (aD = cD.rot) && void 0 !== aD ? aD : 1 : null
+    function BU(UU, pU) {
+      var aU;
+      const EU = UU.getMetaInfo(pU);
+      return "Furnace" === EU.rootName ? null !== (aU = EU.rot) && void 0 !== aU ? aU : 1 : null
     }
-    class BD {
+    class uU {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(DD, ED) {
-        const aD = DD.getBlockId(ED[0], ED[1], ED[2]),
-          cD = qD(DD, aD);
-        if (null === cD) return;
-        const mD = performance.now();
-        let kD = this.smokes.find((DD => DD.pos[0] === ED[0] && DD.pos[1] === ED[1] && DD.pos[2] === ED[2] && DD.rot === cD));
-        if (kD || (kD = {
-            pos: [ED[0], ED[1], ED[2]],
-            rot: cD,
-            endMs: mD,
+      start(UU, pU) {
+        const aU = UU.getBlockId(pU[0], pU[1], pU[2]),
+          EU = BU(UU, aU);
+        if (null === EU) return;
+        const cU = performance.now();
+        let XU = this.smokes.find((UU => UU.pos[0] === pU[0] && UU.pos[1] === pU[1] && UU.pos[2] === pU[2] && UU.rot === EU));
+        if (XU || (XU = {
+            pos: [pU[0], pU[1], pU[2]],
+            rot: EU,
+            endMs: cU,
             lastBurstMs: -1 / 0,
-            pending: new Array(rD.length).fill(0),
-            fire: GD(DD, ED, aD)
-          }, this.smokes.push(kD), null !== kD.fire && (KD(DD, kD.fire, tD(mD)), this.shownFireFrame = -1)), kD.endMs = mD + QD, this.smokes.length > 4) {
-          const ED = this.smokes.reduce(((DD, ED) => ED.endMs < DD.endMs ? ED : DD));
-          JD(DD, ED), this.smokes.splice(this.smokes.indexOf(ED), 1)
+            pending: new Array(zU.length).fill(0),
+            fire: FU(UU, pU, aU)
+          }, this.smokes.push(XU), null !== XU.fire && (IU(UU, XU.fire, PU(cU)), this.shownFireFrame = -1)), XU.endMs = cU + xU, this.smokes.length > 4) {
+          const pU = this.smokes.reduce(((UU, pU) => pU.endMs < UU.endMs ? pU : UU));
+          YU(UU, pU), this.smokes.splice(this.smokes.indexOf(pU), 1)
         }
-        mD - kD.lastBurstMs >= 300 && (kD.lastBurstMs = mD, rD.forEach(((DD, ED) => {
-          kD.pending[ED] += DD.style.count
+        cU - XU.lastBurstMs >= 300 && (XU.lastBurstMs = cU, zU.forEach(((UU, pU) => {
+          XU.pending[pU] += UU.style.count
         })))
       }
-      onAfterRender(DD, ED) {
+      onAfterRender(UU, pU) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const aD = performance.now();
-        this.smokes = this.smokes.filter((ED => {
-          const [cD, mD, kD] = ED.pos, TD = aD < ED.endMs && qD(DD, DD.getBlockId(cD, mD, kD)) === ED.rot;
-          return TD || JD(DD, ED), TD
+        const aU = performance.now();
+        this.smokes = this.smokes.filter((pU => {
+          const [EU, cU, XU] = pU.pos, dU = aU < pU.endMs && BU(UU, UU.getBlockId(EU, cU, XU)) === pU.rot;
+          return dU || YU(UU, pU), dU
         }));
-        const cD = tD(aD);
-        if (cD !== this.shownFireFrame) {
-          this.shownFireFrame = cD;
-          for (const ED of this.smokes) null !== ED.fire && KD(DD, ED.fire, cD)
+        const EU = PU(aU);
+        if (EU !== this.shownFireFrame) {
+          this.shownFireFrame = EU;
+          for (const pU of this.smokes) null !== pU.fire && IU(UU, pU.fire, EU)
         }
-        if (!DD.particlesEnabled()) {
-          for (const DD of this.smokes) DD.pending.fill(0);
+        if (!UU.particlesEnabled()) {
+          for (const UU of this.smokes) UU.pending.fill(0);
           return
         }
-        const mD = Math.min(ED, 250) / 1e3;
-        for (const kD of this.smokes) {
-          const [ED, cD, TD] = kD.pos;
-          if (0 !== DD.getBlockId(ED, cD + 1, TD)) {
-            kD.pending.fill(0);
+        const cU = Math.min(pU, 250) / 1e3;
+        for (const XU of this.smokes) {
+          const [pU, EU, dU] = XU.pos;
+          if (0 !== UU.getBlockId(pU, EU + 1, dU)) {
+            XU.pending.fill(0);
             continue
           }
-          const vD = (kD.endMs - aD) / QD,
-            nD = this.centre;
-          nD[0] = ED + .5, nD[1] = cD + 1.275, nD[2] = TD + .5, rD.forEach(((ED, aD) => {
-            kD.pending[aD] += ED.perSecond * vD * mD;
-            const cD = Math.floor(kD.pending[aD]);
-            cD > 0 && this.emit(DD, aD, nD, cD) && (kD.pending[aD] -= cD)
+          const HU = (XU.endMs - aU) / xU,
+            sU = this.centre;
+          sU[0] = pU + .5, sU[1] = EU + 1.275, sU[2] = dU + .5, zU.forEach(((pU, aU) => {
+            XU.pending[aU] += pU.perSecond * HU * cU;
+            const EU = Math.floor(XU.pending[aU]);
+            EU > 0 && this.emit(UU, aU, sU, EU) && (XU.pending[aU] -= EU)
           }))
         }
       }
-      dispose(DD) {
-        for (const aD of this.smokes) JD(DD, aD);
+      dispose(UU) {
+        for (const aU of this.smokes) YU(UU, aU);
         this.smokes = [];
-        for (const aD of null !== (ED = this.puffers) && void 0 !== ED ? ED : []) {
-          var ED;
-          aD.dispose()
+        for (const aU of null !== (pU = this.puffers) && void 0 !== pU ? pU : []) {
+          var pU;
+          aU.dispose()
         }
         this.puffers = null
       }
-      emit(DD, ED, aD, cD) {
-        return this.puffers ??= rD.map((DD => {
+      emit(UU, pU, aU, EU) {
+        return this.puffers ??= zU.map((UU => {
           let {
-            style: ED,
-            perSecond: aD
-          } = DD;
-          const cD = (ED.count / .3 + aD) * ED.life[1];
-          return new MD.h(ED, Math.ceil(4 * cD), HD)
-        })), this.puffers[ED].emit(DD, aD, this.renderFrame, cD)
+            style: pU,
+            perSecond: aU
+          } = UU;
+          const EU = (pU.count / .3 + aU) * pU.life[1];
+          return new WU.f(pU, Math.ceil(4 * EU), ZU)
+        })), this.puffers[pU].emit(UU, aU, this.renderFrame, EU)
       }
     }
 
-    function JD(DD, ED) {
-      null !== ED.fire && (DD.disposeGameMesh(ED.fire), ED.fire = null)
+    function YU(UU, pU) {
+      null !== pU.fire && (UU.disposeGameMesh(pU.fire), pU.fire = null)
     }
 
-    function RD() {
-      let DD;
-      const ED = new BD;
+    function NU() {
+      let UU;
+      const pU = new uU;
       return {
-        onCreate(ED) {
-          DD = ED
+        onCreate(pU) {
+          UU = pU
         },
-        onReceivedMessageFromServer(aD, cD) {
-          aD === TD.A && ED.start(DD, cD)
+        onReceivedMessageFromServer(aU, EU) {
+          aU === dU.u && pU.start(UU, EU)
         },
-        onAfterRender(aD) {
-          ED.onAfterRender(DD, aD)
+        onAfterRender(aU) {
+          pU.onAfterRender(UU, aU)
         },
         onClose() {
-          ED.dispose(DD)
+          pU.dispose(UU)
         }
       }
     }
-    var XD = aD(879),
-      oD = aD(55102),
-      LD = aD(40138),
-      xD = aD(140),
-      iD = aD(3777),
-      zD = aD(3828);
-    const fD = {
+    var LU = aU(951),
+      GU = aU(55285),
+      SU = aU(40413),
+      iU = aU(139),
+      jU = aU(3791),
+      eU = aU(3838);
+    const QU = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,136 +695,138 @@ export const modules = {
           head_21_4: 131
         }
       },
-      lD = ["hat", "head"];
-    class hD {
+      tU = ["hat", "head"];
+    class JU {
       constructor() {
-        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = DD, this.pose = {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = UU, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.bK = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.wR = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(DD) {
-        var ED;
+      step(UU) {
+        var pU;
         const {
-          feet: aD,
-          heading: cD,
-          tuning: mD
-        } = DD, kD = Math.min(Math.max(DD.dt, 0), .1), {
-          pose: TD,
-          bK: vD,
-          target: nD
+          feet: aU,
+          heading: EU,
+          tuning: cU
+        } = UU, XU = Math.min(Math.max(UU.dt, 0), .1), {
+          pose: dU,
+          wR: HU,
+          target: sU
         } = this;
-        if (this.started && kD > 0) {
-          const DD = Math.hypot(aD[0] - this.lastFeet[0], aD[1] - this.lastFeet[1], aD[2] - this.lastFeet[2]);
-          this.speed += (DD / kD - this.speed) * Math.min(kD / .15, 1)
+        if (this.started && XU > 0) {
+          const UU = Math.hypot(aU[0] - this.lastFeet[0], aU[1] - this.lastFeet[1], aU[2] - this.lastFeet[2]);
+          this.speed += (UU / XU - this.speed) * Math.min(XU / .15, 1)
         }
-        this.lastFeet[0] = aD[0], this.lastFeet[1] = aD[1], this.lastFeet[2] = aD[2];
-        const sD = this.speed > .3;
-        this.stillS = sD ? 0 : this.stillS + kD;
-        const ID = this.stillS >= .6 && !this.tricking(mD) ? "perched" : "flying";
-        "flying" === ID && "perched" === TD.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += kD, this.stepTrick(mD, "flying" === ID && sD && this.sinceTakeOffS >= .4, kD), TD.mode = ID, TD.moving = sD;
-        const uD = Math.sin(cD),
-          yD = Math.cos(cD);
-        "perched" === ID ? (pD(nD, aD, mD.perchOffset, uD, yD), nD[1] += DD.headTopY - aD[1]) : (pD(nD, aD, mD.followOffset, uD, yD), nD[1] += function(DD, ED) {
-          return DD.bobAmplitude * Math.sin(2 * Math.PI * DD.bobHz * ED)
-        }(mD, DD.timeS));
+        this.lastFeet[0] = aU[0], this.lastFeet[1] = aU[1], this.lastFeet[2] = aU[2];
+        const hU = this.speed > .3;
+        this.stillS = hU ? 0 : this.stillS + XU;
+        const DU = this.stillS >= .6 && !this.tricking(cU) ? "perched" : "flying";
+        "flying" === DU && "perched" === dU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += XU, this.stepTrick(cU, "flying" === DU && hU && this.sinceTakeOffS >= .4, XU), dU.mode = DU, dU.moving = hU;
+        const vU = Math.sin(EU),
+          AU = Math.cos(EU);
+        "perched" === DU ? (gU(sU, aU, cU.perchOffset, vU, AU), sU[1] += UU.headTopY - aU[1]) : (gU(sU, aU, cU.followOffset, vU, AU), sU[1] += yU(cU, UU.timeS));
         const {
-          pos: SD
-        } = TD, CD = Math.hypot(nD[0] - SD[0], nD[1] - SD[1], nD[2] - SD[2]);
-        if (!this.started || CD > 8 || "perched" === ID && (this.perchLocked || CD < .05)) this.perchLocked = this.started && "perched" === ID, SD[0] = nD[0], SD[1] = nD[1], SD[2] = nD[2], vD[0] = vD[1] = vD[2] = 0;
+          pos: nU
+        } = dU, MU = Math.hypot(sU[0] - nU[0], sU[1] - nU[1], sU[2] - nU[2]);
+        if (!this.started || MU > 8 || "perched" === DU && (this.perchLocked || MU < .05)) this.perchLocked = this.started && "perched" === DU, nU[0] = sU[0], nU[1] = sU[1], nU[2] = sU[2], HU[0] = HU[1] = HU[2] = 0;
         else {
-          const DD = mD.followStiffness;
-          for (let ED = 0; ED < 3; ED++) vD[ED] += (DD * DD * (nD[ED] - SD[ED]) - 2 * DD * vD[ED]) * kD, SD[ED] += vD[ED] * kD
+          const UU = cU.followStiffness;
+          for (let pU = 0; pU < 3; pU++) HU[pU] += (UU * UU * (sU[pU] - nU[pU]) - 2 * UU * HU[pU]) * XU, nU[pU] += HU[pU] * XU
         }
-        const FD = cD + mD.yawOffset;
-        var jD;
-        return this.started ? TD.yaw += ((jD = FD - TD.yaw) - 2 * Math.PI * Math.round(jD / (2 * Math.PI))) * Math.min(8 * kD, 1) : TD.yaw = FD, this.started = !0, TD.seated = "perched" === ID && this.perchLocked, TD.clip = null === (ED = mD.clips) || void 0 === ED ? void 0 : ED[this.QD(ID, mD)], TD
+        const KU = EU + cU.yawOffset;
+        var VU;
+        return this.started ? dU.yaw += ((VU = KU - dU.yaw) - 2 * Math.PI * Math.round(VU / (2 * Math.PI))) * Math.min(8 * XU, 1) : dU.yaw = KU, this.started = !0, dU.seated = "perched" === DU && this.perchLocked, dU.clip = null === (pU = cU.clips) || void 0 === pU ? void 0 : pU[this.Hc(DU, cU)], dU
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(DD) {
-        return void 0 !== DD.trick && this.trickS < DD.trick.lengthS
+      tricking(UU) {
+        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
       }
-      stepTrick(DD, ED, aD) {
-        var cD;
-        this.trickS += aD;
+      stepTrick(UU, pU, aU) {
+        var EU;
+        this.trickS += aU;
         const {
-          trick: mD
-        } = DD;
-        mD && void 0 !== (null === (cD = DD.clips) || void 0 === cD ? void 0 : cD.trick) && ED && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(mD)), this.untilTrickS -= aD, this.untilTrickS <= 0 && !this.tricking(DD) && (this.trickS = 0, this.untilTrickS = this.trickGap(mD)))
+          trick: cU
+        } = UU;
+        cU && void 0 !== (null === (EU = UU.clips) || void 0 === EU ? void 0 : EU.trick) && pU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(cU)), this.untilTrickS -= aU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(cU)))
       }
-      trickGap(DD) {
+      trickGap(UU) {
         let {
-          minGapS: ED,
-          maxGapS: aD
-        } = DD;
-        return ED + (aD - ED) * this.random()
+          minGapS: pU,
+          maxGapS: aU
+        } = UU;
+        return pU + (aU - pU) * this.random()
       }
-      QD(DD, ED) {
-        return "perched" === DD ? this.perchLocked ? "perch" : "land" : this.tricking(ED) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Hc(UU, pU) {
+        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(pU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function YD(DD, ED) {
-      let aD = zD.e;
-      for (const cD of lD) {
-        const mD = DD[cD];
-        if (void 0 === mD) continue;
-        const kD = (0, xD.b)(fD[cD], mD);
-        void 0 !== kD && kD > aD && !UD((0, xD.b)(iD.c[cD], mD), ED) && (aD = kD)
-      }
-      return (aD - zD.e) / 64
+    function yU(UU, pU) {
+      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * pU)
     }
 
-    function UD(DD, ED) {
-      var aD;
-      const cD = null !== (aD = null === DD || void 0 === DD ? void 0 : DD.attachments) && void 0 !== aD ? aD : [];
-      return cD.length > 0 && cD.every((DD => {
-        var aD, cD;
-        return null !== (aD = null === (cD = DD.hideOnArmourPartsEquip) || void 0 === cD ? void 0 : cD.some(ED)) && void 0 !== aD && aD
+    function kU(UU, pU) {
+      let aU = eU.g;
+      for (const EU of tU) {
+        const cU = UU[EU];
+        if (void 0 === cU) continue;
+        const XU = (0, iU.c)(QU[EU], cU);
+        void 0 !== XU && XU > aU && !oU((0, iU.c)(jU.e[EU], cU), pU) && (aU = XU)
+      }
+      return (aU - eU.g) / 64
+    }
+
+    function oU(UU, pU) {
+      var aU;
+      const EU = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== aU ? aU : [];
+      return EU.length > 0 && EU.every((UU => {
+        var aU, EU;
+        return null !== (aU = null === (EU = UU.hideOnArmourPartsEquip) || void 0 === EU ? void 0 : EU.some(pU)) && void 0 !== aU && aU
       }))
     }
 
-    function pD(DD, ED, aD, cD, mD) {
-      const [kD, TD, vD] = aD;
-      DD[0] = ED[0] + kD * mD + vD * cD, DD[1] = ED[1] + TD, DD[2] = ED[2] - kD * cD + vD * mD
+    function gU(UU, pU, aU, EU, cU) {
+      const [XU, dU, HU] = aU;
+      UU[0] = pU[0] + XU * cU + HU * EU, UU[1] = pU[1] + dU, UU[2] = pU[2] - XU * EU + HU * cU
     }
-    var gD = aD(55495);
-    class ZD {
-      constructor(DD, ED, aD) {
-        this.api = DD, this.wearer = ED, this.name = aD, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new hD, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new DE(DD, {
+    var mU = aU(55682);
+    class wU {
+      constructor(UU, pU, aU) {
+        this.api = UU, this.wearer = pU, this.name = aU, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new JU, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new pp(UU, {
           local: !1
         })
       }
-      update(DD) {
-        var ED;
-        const aD = (0, LD.g)(this.name);
-        if (!aD) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === aD.model && this.madeFrom.scale === aD.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(aD.model, aD.scale), this.madeFrom = aD, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(DD.opacity), !DD.petShown) return this.trail.update(this.trailOf(aD, DD.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const cD = this.motion.step({
-          dt: DD.dt,
-          feet: DD.feet,
-          heading: DD.heading,
-          headTopY: DD.headTopY + this.rise,
-          tuning: aD,
-          timeS: DD.timeS
+      update(UU) {
+        var pU;
+        const aU = (0, SU.k)(this.name);
+        if (!aU) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === aU.model && this.madeFrom.scale === aU.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(aU.model, aU.scale), this.madeFrom = aU, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(UU.opacity), !UU.petShown) return this.trail.update(this.trailOf(aU, UU.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const EU = this.motion.step({
+          dt: UU.dt,
+          feet: UU.feet,
+          heading: UU.heading,
+          headTopY: UU.headTopY + this.rise,
+          tuning: aU,
+          timeS: UU.timeS
         });
-        this.model.setPose(cD.pos, cD.yaw + Math.PI), this.model.setClip(null !== (ED = cD.clip) && void 0 !== ED ? ED : null);
-        const mD = cD.seated && DD.onDrawnHead ? aD : null;
-        mD !== this.perchedWith && (this.perchedWith = mD, this.setPerch()), this.setShown(!0), this.raiseNametag(aD.nametagRaise + this.rise), this.trail.update(this.trailOf(aD, DD.opacity), "flying" === cD.mode && cD.moving ? cD.pos : null, cD.yaw)
+        this.model.setPose(EU.pos, EU.yaw + Math.PI), this.model.setClip(null !== (pU = EU.clip) && void 0 !== pU ? pU : null);
+        const cU = EU.seated && UU.onDrawnHead ? aU : null;
+        cU !== this.perchedWith && (this.perchedWith = cU, this.setPerch()), this.setShown(!0), this.raiseNametag(aU.nametagRaise + this.rise), this.trail.update(this.trailOf(aU, UU.opacity), "flying" === EU.mode && EU.moving ? EU.pos : null, EU.yaw)
       }
-      allowTrail(DD) {
-        this.trailAllowed = DD
+      allowTrail(UU) {
+        this.trailAllowed = UU
       }
-      wearOver(DD) {
-        DD !== this.rise && (this.rise = DD, this.setPerch())
+      wearOver(UU) {
+        UU !== this.rise && (this.rise = UU, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -832,115 +834,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(DD, ED) {
-        return this.trailAllowed && DD.trail ? dD(DD.trail, ED) : null
+      trailOf(UU, pU) {
+        return this.trailAllowed && UU.trail ? Up(UU.trail, pU) : null
       }
-      raiseNametag(DD) {
-        DD !== this.raised && (this.raised = DD, this.api.setNametagOffset(this.wearer, DD))
+      raiseNametag(UU) {
+        UU !== this.raised && (this.raised = UU, this.api.setNametagOffset(this.wearer, UU))
       }
       freeModel() {
-        var DD;
-        null === (DD = this.model) || void 0 === DD || DD.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var UU;
+        null === (UU = this.model) || void 0 === UU || UU.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var DD;
-        const ED = this.perchedWith;
-        var aD;
-        if (!ED) return void(null === (aD = this.model) || void 0 === aD || aD.setPerch(null));
-        const [cD, mD, kD] = ED.perchOffset;
-        null === (DD = this.model) || void 0 === DD || DD.setPerch({
-          ND: this.wearer,
-          offset: [cD, mD + this.rise, kD],
-          yaw: ED.yawOffset
+        var UU;
+        const pU = this.perchedWith;
+        var aU;
+        if (!pU) return void(null === (aU = this.model) || void 0 === aU || aU.setPerch(null));
+        const [EU, cU, XU] = pU.perchOffset;
+        null === (UU = this.model) || void 0 === UU || UU.setPerch({
+          Uc: this.wearer,
+          offset: [EU, cU + this.rise, XU],
+          yaw: pU.yawOffset
         })
       }
-      setShown(DD) {
-        this.model && DD !== this.shown && (this.shown = DD, this.model.setVisible(DD))
+      setShown(UU) {
+        this.model && UU !== this.shown && (this.shown = UU, this.model.setVisible(UU))
       }
     }
-    const OD = new WeakMap;
+    const OU = new WeakMap;
 
-    function dD(DD, ED) {
-      if (ED >= 1) return DD;
-      let aD = OD.get(DD);
-      aD || (aD = new Map, OD.set(DD, aD));
-      let cD = aD.get(ED);
-      return cD || (cD = {
-        particles: (0, gD.e)(DD.particles, ED),
-        offset: DD.offset
-      }, aD.set(ED, cD)), cD
+    function Up(UU, pU) {
+      if (pU >= 1) return UU;
+      let aU = OU.get(UU);
+      aU || (aU = new Map, OU.set(UU, aU));
+      let EU = aU.get(pU);
+      return EU || (EU = {
+        particles: (0, mU.g)(UU.particles, pU),
+        offset: UU.offset
+      }, aU.set(pU, EU)), EU
     }
-    class DE {
-      constructor(DD, ED) {
-        this.api = DD, this.opts = ED, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class pp {
+      constructor(UU, pU) {
+        this.api = UU, this.opts = pU, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(DD, ED, aD) {
-        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== ED;
-        if (DD !== this.madeFrom && this.stop(), !DD) return;
-        const mD = cD && null !== ED;
-        if (ED) {
+      update(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== pU;
+        if (UU !== this.madeFrom && this.stop(), !UU) return;
+        const cU = EU && null !== pU;
+        if (pU) {
           const {
-            centre: cD
+            centre: EU
           } = this;
-          if (pD(cD, ED, DD.offset, Math.sin(aD), Math.cos(aD)), this.particles) this.particles.moveTo(cD, this.half);
-          else if (mD) {
-            const ED = (0, gD.d)(DD);
-            this.half = ED.half, this.particles = this.api.createParticles({
-              ...ED.opts,
+          if (gU(EU, pU, UU.offset, Math.sin(aU), Math.cos(aU)), this.particles) this.particles.moveTo(EU, this.half);
+          else if (cU) {
+            const pU = (0, mU.e)(UU);
+            this.half = pU.half, this.particles = this.api.createParticles({
+              ...pU.opts,
               isLocal: this.opts.local
             }, {
-              pos: cD,
-              half: ED.half
-            }), this.madeFrom = DD, this.emitting = !0
+              pos: EU,
+              half: pU.half
+            }), this.madeFrom = UU, this.emitting = !0
           }
         }
-        this.particles && mD !== this.emitting && (this.emitting = mD, this.particles.setEmitRate(mD ? DD.particles.emitRate : 0))
+        this.particles && cU !== this.emitting && (this.emitting = cU, this.particles.setEmitRate(cU ? UU.particles.emitRate : 0))
       }
       stop() {
-        var DD;
-        null === (DD = this.particles) || void 0 === DD || DD.stop(), this.particles = null, this.madeFrom = null
+        var UU;
+        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class EE {
-      constructor(DD, ED) {
-        this.name = ED, this.particles = void 0, this.particles = new DE(DD, {
+    class ap {
+      constructor(UU, pU) {
+        this.name = pU, this.particles = void 0, this.particles = new pp(UU, {
           local: !0
         })
       }
-      update(DD) {
-        const ED = (0, LD.f)(this.name),
-          aD = null !== ED && DD.auraShown;
-        this.particles.update(ED && dD(ED, DD.opacity), DD.placed ? DD.feet : null, DD.heading, aD)
+      update(UU) {
+        const pU = (0, SU.h)(this.name),
+          aU = null !== pU && UU.auraShown;
+        this.particles.update(pU && Up(pU, UU.opacity), UU.placed ? UU.feet : null, UU.heading, aU)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const aE = .25,
-      cE = 48,
-      mE = 4,
-      kE = 24,
-      TE = 12,
-      vE = 12,
-      nE = .6,
-      sE = 1 / XD.f.playerEyeToHeightRatio;
+    const Ep = .25,
+      cp = 48,
+      Xp = 4,
+      dp = 24,
+      Hp = 12,
+      sp = 12,
+      hp = .6,
+      Dp = 1 / LU.f.playerEyeToHeightRatio;
 
-    function IE(DD, ED, aD) {
-      const cD = DD.filter((DD => DD[ED] <= cE));
-      return cD.sort(((DD, aD) => DD[ED] - aD[ED])), new Set(cD.slice(0, aD).map((DD => DD.id)))
+    function vp(UU, pU, aU) {
+      const EU = UU.filter((UU => UU[pU] <= cp));
+      return EU.sort(((UU, aU) => UU[pU] - aU[pU])), new Set(EU.slice(0, aU).map((UU => UU.id)))
     }
 
-    function uE() {
-      let DD;
-      const ED = new Map;
-      let aD = 0,
-        cD = 0;
-      const mD = [0, 0, 0],
-        kD = (0, oD.i)();
-      let TD = !1,
-        vD = 0;
-      const nD = {
-        feet: mD,
+    function Ap() {
+      let UU;
+      const pU = new Map;
+      let aU = 0,
+        EU = 0;
+      const cU = [0, 0, 0],
+        XU = (0, GU.e)();
+      let dU = !1,
+        HU = 0;
+      const sU = {
+        feet: cU,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -952,576 +954,591 @@ export const modules = {
         timeS: 0
       };
 
-      function sD(DD) {
-        var ED, aD;
-        null === (ED = DD.pet) || void 0 === ED || ED.dispose(), null === (aD = DD.aura) || void 0 === aD || aD.stop()
+      function hU(aU) {
+        const EU = [];
+        (0, GU.b)(XU);
+        for (const dU of UU.getPlayerIds()) {
+          const HU = UU.getPlayerCosmetics(dU);
+          if (!HU || !UU.readDrawnPosition(dU, cU)) continue;
+          const sU = (0, SU.d)(HU, "pet"),
+            hU = (0, SU.d)(HU, "aura"),
+            DU = Math.hypot(cU[0] - aU[0], cU[1] - aU[1], cU[2] - aU[2]);
+          if (DU <= cp && UU.isAlive(dU) && (UU.isLocalPlayer(dU) || UU.isEntityDrawn(dU)) && (0, GU.l)(XU, HU, null !== hU, null !== sU), null === sU && null === hU) continue;
+          const vU = pU.get(dU);
+          EU.push({
+            id: dU,
+            pet: sU,
+            aura: hU,
+            rise: null === sU ? 0 : kU(HU, (pU => UU.isArmourPartWorn(dU, pU))),
+            petDist: null === sU ? 1 / 0 : DU - (null !== vU && void 0 !== vU && vU.pet ? Xp : 0),
+            auraDist: null === hU ? 1 / 0 : DU - (null !== vU && void 0 !== vU && vU.aura ? Xp : 0)
+          })
+        }
+        const HU = vp(EU, "petDist", dp),
+          sU = UU.particlesEnabled(),
+          hU = sU ? vp(EU, "auraDist", Hp) : new Set,
+          vU = sU ? vp(EU.filter((UU => {
+            var pU;
+            return null !== UU.pet && HU.has(UU.id) && void 0 !== (null === (pU = (0, SU.k)(UU.pet)) || void 0 === pU ? void 0 : pU.trail)
+          })), "petDist", sp) : new Set,
+          AU = new Set;
+        for (const {
+            id: cU,
+            pet: XU,
+            aura: dU,
+            rise: DU
+          }
+          of EU) {
+          var nU, MU, KU, VU, bU;
+          const aU = null !== (nU = pU.get(cU)) && void 0 !== nU ? nU : {
+              id: cU,
+              pet: null,
+              aura: null,
+              opacity: 1
+            },
+            EU = HU.has(cU) ? XU : null,
+            sU = hU.has(cU) ? dU : null;
+          var CU, rU, TU;
+          if ((null === (MU = aU.pet) || void 0 === MU ? void 0 : MU.name) !== EU) null === (CU = aU.pet) || void 0 === CU || CU.dispose(), aU.pet = null === EU ? null : new wU(UU, cU, EU);
+          else null === (rU = aU.pet) || void 0 === rU || rU.refreshNametag();
+          if (null === (KU = aU.pet) || void 0 === KU || KU.wearOver(DU), null === (VU = aU.pet) || void 0 === VU || VU.allowTrail(vU.has(cU)), (null === (bU = aU.aura) || void 0 === bU ? void 0 : bU.name) !== sU) null === (TU = aU.aura) || void 0 === TU || TU.stop(), aU.aura = null === sU ? null : new ap(UU, sU);
+          (aU.pet || aU.aura) && (pU.set(cU, aU), AU.add(cU))
+        }
+        for (const [UU, cU] of pU) AU.has(UU) || (DU(cU), pU.delete(UU));
+        dU = !0
       }
 
-      function ID(ED, aD) {
-        var cD, kD;
+      function DU(UU) {
+        var pU, aU;
+        null === (pU = UU.pet) || void 0 === pU || pU.dispose(), null === (aU = UU.aura) || void 0 === aU || aU.stop()
+      }
+
+      function vU(pU, aU) {
+        var EU, XU;
         const {
-          id: TD
-        } = ED, sD = DD.readDrawnPosition(TD, mD) ? DD.getDrawnHeading(TD) : null, ID = null === sD ? null : DD.getDrawnEyeHeight(TD);
-        nD.placed = null !== sD && null !== ID, nD.petShown = !1, nD.auraShown = !1;
-        let uD = !1;
-        if (null !== sD && null !== ID) {
-          const cD = aD.cameraPosition;
-          nD.heading = sD, nD.headTopY = mD[1] + ID * sE;
-          const kD = DD.isAlive(TD);
-          if (uD = kD && DD.isLocalPlayer(TD) && Math.hypot(cD[0] - mD[0], cD[1] - mD[1] - ID, cD[2] - mD[2]) < nE, nD.onDrawnHead = !uD, uD) nD.heading = aD.cameraHeading, nD.petShown = null !== ED.pet && DD.showOwnInFirstPerson(ED.pet.name), nD.auraShown = null !== ED.aura && DD.showOwnInFirstPerson(ED.aura.name);
+          id: dU
+        } = pU, hU = UU.readDrawnPosition(dU, cU) ? UU.getDrawnHeading(dU) : null, DU = null === hU ? null : UU.getDrawnEyeHeight(dU);
+        sU.placed = null !== hU && null !== DU, sU.petShown = !1, sU.auraShown = !1;
+        let vU = !1;
+        if (null !== hU && null !== DU) {
+          const EU = aU.cameraPosition;
+          sU.heading = hU, sU.headTopY = cU[1] + DU * Dp;
+          const XU = UU.isAlive(dU);
+          if (vU = XU && UU.isLocalPlayer(dU) && Math.hypot(EU[0] - cU[0], EU[1] - cU[1] - DU, EU[2] - cU[2]) < hp, sU.onDrawnHead = !vU, vU) sU.heading = aU.cameraHeading, sU.petShown = null !== pU.pet && UU.showOwnInFirstPerson(pU.pet.name), sU.auraShown = null !== pU.aura && UU.showOwnInFirstPerson(pU.aura.name);
           else {
-            const aD = kD && DD.isEntityDrawn(TD);
-            nD.petShown = aD, nD.auraShown = aD, aD && (ED.opacity = DD.getServerOpacity(TD))
+            const aU = XU && UU.isEntityDrawn(dU);
+            sU.petShown = aU, sU.auraShown = aU, aU && (pU.opacity = UU.getServerOpacity(dU))
           }
         }
-        nD.opacity = uD ? 1 : ED.opacity, null === (cD = ED.pet) || void 0 === cD || cD.update(nD), null === (kD = ED.aura) || void 0 === kD || kD.update(nD), vD += (ED.pet && nD.petShown ? 1 : 0) + (ED.aura && nD.auraShown ? 1 : 0)
+        sU.opacity = vU ? 1 : pU.opacity, null === (EU = pU.pet) || void 0 === EU || EU.update(sU), null === (XU = pU.aura) || void 0 === XU || XU.update(sU), HU += (pU.pet && sU.petShown ? 1 : 0) + (pU.aura && sU.auraShown ? 1 : 0)
       }
       return {
-        onCreate(ED) {
-          DD = ED
+        onCreate(pU) {
+          UU = pU
         },
-        onAfterRender(uD, yD) {
-          const SD = uD / 1e3;
-          cD += SD, aD -= SD, aD <= 0 && (aD = aE, function(aD) {
-            const cD = [];
-            (0, oD.e)(kD);
-            for (const TD of DD.getPlayerIds()) {
-              const vD = DD.getPlayerCosmetics(TD);
-              if (!vD || !DD.readDrawnPosition(TD, mD)) continue;
-              const nD = (0, LD.b)(vD, "pet"),
-                sD = (0, LD.b)(vD, "aura"),
-                ID = Math.hypot(mD[0] - aD[0], mD[1] - aD[1], mD[2] - aD[2]);
-              if (ID <= cE && DD.isAlive(TD) && (DD.isLocalPlayer(TD) || DD.isEntityDrawn(TD)) && (0, oD.q)(kD, vD, null !== sD, null !== nD), null === nD && null === sD) continue;
-              const uD = ED.get(TD);
-              cD.push({
-                id: TD,
-                pet: nD,
-                aura: sD,
-                rise: null === nD ? 0 : YD(vD, (ED => DD.isArmourPartWorn(TD, ED))),
-                petDist: null === nD ? 1 / 0 : ID - (null !== uD && void 0 !== uD && uD.pet ? mE : 0),
-                auraDist: null === sD ? 1 / 0 : ID - (null !== uD && void 0 !== uD && uD.aura ? mE : 0)
-              })
-            }
-            const vD = IE(cD, "petDist", kE),
-              nD = DD.particlesEnabled(),
-              ID = nD ? IE(cD, "auraDist", TE) : new Set,
-              uD = nD ? IE(cD.filter((DD => {
-                var ED;
-                return null !== DD.pet && vD.has(DD.id) && void 0 !== (null === (ED = (0, LD.g)(DD.pet)) || void 0 === ED ? void 0 : ED.trail)
-              })), "petDist", vE) : new Set,
-              yD = new Set;
-            for (const {
-                id: mD,
-                pet: kD,
-                aura: TD,
-                rise: sD
-              }
-              of cD) {
-              var SD, CD, FD, jD, VD;
-              const aD = null !== (SD = ED.get(mD)) && void 0 !== SD ? SD : {
-                  id: mD,
-                  pet: null,
-                  aura: null,
-                  opacity: 1
-                },
-                cD = vD.has(mD) ? kD : null,
-                nD = ID.has(mD) ? TD : null;
-              var eD, bD, WD;
-              (null === (CD = aD.pet) || void 0 === CD ? void 0 : CD.name) !== cD ? (null === (eD = aD.pet) || void 0 === eD || eD.dispose(), aD.pet = null === cD ? null : new ZD(DD, mD, cD)) : null === (bD = aD.pet) || void 0 === bD || bD.refreshNametag(), null === (FD = aD.pet) || void 0 === FD || FD.wearOver(sD), null === (jD = aD.pet) || void 0 === jD || jD.allowTrail(uD.has(mD)), (null === (VD = aD.aura) || void 0 === VD ? void 0 : VD.name) !== nD && (null === (WD = aD.aura) || void 0 === WD || WD.stop(), aD.aura = null === nD ? null : new EE(DD, nD)), (aD.pet || aD.aura) && (ED.set(mD, aD), yD.add(mD))
-            }
-            for (const [DD, mD] of ED) yD.has(DD) || (sD(mD), ED.delete(DD));
-            TD = !0
-          }(yD.cameraPosition)), nD.dt = SD, nD.timeS = cD, vD = 0;
-          for (const DD of ED.values()) ID(DD, yD);
-          TD && (TD = !1, (0, oD.l)(kD, vD))
+        onAfterRender(UU, cU) {
+          const DU = UU / 1e3;
+          EU += DU, aU -= DU, aU <= 0 && (aU = Ep, hU(cU.cameraPosition)), sU.dt = DU, sU.timeS = EU, HU = 0;
+          for (const aU of pU.values()) vU(aU, cU);
+          dU && (dU = !1, (0, GU.g)(XU, HU))
         },
         onClose() {
-          for (const DD of ED.values()) sD(DD);
-          ED.clear()
+          for (const UU of pU.values()) DU(UU);
+          pU.clear()
         }
       }
     }
-    var yE = aD(13628),
-      SE = aD(10504),
-      CE = aD(66204),
-      FE = aD(10608),
-      jE = aD(1632),
-      VE = aD(2748),
-      eE = aD(25),
-      bE = aD(2797),
-      WE = aD(1934),
-      wE = aD(43123),
-      ME = aD(2740),
-      AE = aD(1762),
-      PE = aD(28),
-      NE = aD(44);
-    const GE = 10,
-      tE = "glassJoinCount",
-      KE = "glassCrouchTipSeen",
-      HE = 5e3,
-      QE = 2e3,
-      rE = 3,
-      qE = 3e5;
-    let BE = !1,
-      JE = null,
-      RE = !1,
-      XE = 0;
+    var np = aU(13802),
+      Mp = aU(10610),
+      Kp = aU(66568),
+      Vp = aU(10713),
+      bp = aU(1690),
+      Cp = aU(2733),
+      rp = aU(28),
+      Tp = aU(2791),
+      fp = aU(1944),
+      Wp = aU(43361),
+      qp = aU(2728),
+      lp = aU(1566),
+      Rp = aU(31),
+      Fp = aU(43);
+    const Pp = 10,
+      Ip = "glassJoinCount",
+      Zp = "glassCrouchTipSeen",
+      xp = 5e3,
+      zp = 2e3,
+      Bp = 3,
+      Yp = 3e5;
+    let Np = !1,
+      Lp = null,
+      Gp = !1,
+      Sp = 0;
 
-    function oE() {
-      return BE || !0 !== NE.h.getItem(KE) || (BE = !0), BE
+    function ip() {
+      return Np || !0 !== Fp.g.getItem(Zp) || (Np = !0), Np
     }
 
-    function LE() {
-      BE = !0, NE.h.setItem(KE, !0)
+    function jp() {
+      Np = !0, Fp.g.setItem(Zp, !0)
     }
 
-    function xE(DD) {
-      oE() || ("separate" !== DD ? (JE ??= Number(NE.h.getItem(tE)) || 0, JE < GE && (JE++, NE.h.setItem(tE, JE)), JE < GE || RE || !1 === bE.e.values.canCrouch || iE() || (RE = !0, (0, AE.r)(jE.z, {
-        maxAgeMs: qE
-      }).then((DD => {
-        !0 !== DD || oE() || iE() ? RE = !1 : function() {
-          if (function() {
-              if (eE.d.get("isTouchScreen")) return PE.l.Ou("showBottomMessage", {
-                message: [{
-                  translationKey: "glassTip:crouchTouch"
-                }],
-                timeoutLength: HE,
-                type: "Warning",
-                raised: !0
-              }), (0, wE.c)(HE), !0;
-              const DD = function() {
-                var DD;
-                if ((0, WE.j)()) return "";
-                const ED = null === (DD = ME.C.crouch) || void 0 === DD ? void 0 : DD.find((DD => !(0, VE.g)(DD) && "ControlLeft" !== DD && "ControlRight" !== DD));
-                return (0, ME.r)(null !== ED && void 0 !== ED ? ED : (0, ME.s)("crouch"))
-              }();
-              return PE.l.Ou("showBottomMessage", {
-                message: [DD ? {
-                  translationKey: "glassTip:crouchKey",
-                  params: {
-                    key: DD
-                  }
-                } : {
-                  translationKey: "glassTip:crouch"
-                }],
-                timeoutLength: HE,
-                type: "Warning"
-              }), !1
-            }()) {
-            const DD = (0, PE.m)("showBottomMessage", (() => {
-                clearTimeout(ED), DD(), (0, wE.c)(0)
-              })),
-              ED = setTimeout(DD, HE)
+    function ep(UU) {
+      ip() || ("separate" !== UU ? (Lp ??= Number(Fp.g.getItem(Ip)) || 0, Lp < Pp && (Lp++, Fp.g.setItem(Ip, Lp)), Lp < Pp || Gp || !1 === Tp.e.values.canCrouch || yp() || (Gp = !0, (0, lp.v)(bp.y, {
+        maxAgeMs: Yp
+      }).then((UU => {
+        !0 !== UU || ip() || yp() ? Gp = !1 : Jp()
+      })))) : jp())
+    }
+
+    function Qp() {
+      var UU;
+      if ((0, fp.m)()) return "";
+      const pU = null === (UU = qp.D.crouch) || void 0 === UU ? void 0 : UU.find((UU => !(0, Cp.d)(UU) && "ControlLeft" !== UU && "ControlRight" !== UU));
+      return (0, qp.q)(null !== pU && void 0 !== pU ? pU : (0, qp.t)("crouch"))
+    }
+
+    function tp() {
+      if (rp.e.get("isTouchScreen")) return Rp.n.Ov("showBottomMessage", {
+        message: [{
+          translationKey: "glassTip:crouchTouch"
+        }],
+        timeoutLength: xp,
+        type: "Warning",
+        raised: !0
+      }), (0, Wp.b)(xp), !0;
+      const UU = Qp();
+      return Rp.n.Ov("showBottomMessage", {
+        message: [UU ? {
+          translationKey: "glassTip:crouchKey",
+          params: {
+            key: UU
           }
-          const DD = (0, PE.m)("showBottomMessage", (() => {
-              clearTimeout(ED), DD(), XE++, XE >= rE && LE(), RE = !1
-            })),
-            ED = setTimeout((() => {
-              DD(), iE() || LE(), RE = !1
-            }), QE)
-        }()
-      })))) : LE())
+        } : {
+          translationKey: "glassTip:crouch"
+        }],
+        timeoutLength: xp,
+        type: "Warning"
+      }), !1
     }
 
-    function iE() {
-      return eE.d.get("isUiHiddenByCamera") || eE.d.get("isUiHiddenByPostMatch")
+    function Jp() {
+      if (tp()) {
+        const UU = (0, Rp.o)("showBottomMessage", (() => {
+            clearTimeout(pU), UU(), (0, Wp.b)(0)
+          })),
+          pU = setTimeout(UU, xp)
+      }
+      const UU = (0, Rp.o)("showBottomMessage", (() => {
+          clearTimeout(pU), UU(), Sp++, Sp >= Bp && jp(), Gp = !1
+        })),
+        pU = setTimeout((() => {
+          UU(), yp() || jp(), Gp = !1
+        }), zp)
     }
 
-    function zE(DD) {
-      let ED;
+    function yp() {
+      return rp.e.get("isUiHiddenByCamera") || rp.e.get("isUiHiddenByPostMatch")
+    }
+
+    function kp(UU) {
+      let pU;
       return {
-        onCreate(DD) {
-          ED = DD
+        onCreate(UU) {
+          pU = UU
         },
-        onPlayerChangeBlock(aD, cD, mD, kD, TD, vD) {
-          if (aD !== DD || !(vD in SE.m)) return;
-          const nD = (0, SE.q)(vD);
-          if (void 0 === (0, CE.u)(nD) || 0 !== (0, CE.n)(nD)) return;
-          const sD = (0, CE.h)(nD),
-            ID = (0, CE.k)(nD);
-          if (0 === (sD & ID)) return void xE("separate");
-          FE.g.some(((DD, aD) => {
-            let [TD, vD, uD] = DD;
-            const yD = ED.getBlockId(cD + TD, mD + vD, kD + uD);
-            return 0 !== (sD & ID & 1 << aD) && (0, CE.C)(nD, yD) && 0 !== ((0, CE.h)(yD) & 1 << (0, FE.n)(aD))
-          })) && xE("joined")
+        onPlayerChangeBlock(aU, EU, cU, XU, dU, HU) {
+          if (aU !== UU || !(HU in Mp.l)) return;
+          const sU = (0, Mp.n)(HU);
+          if (void 0 === (0, Kp.w)(sU) || 0 !== (0, Kp.l)(sU)) return;
+          const hU = (0, Kp.f)(sU),
+            DU = (0, Kp.h)(sU);
+          if (0 === (hU & DU)) return void ep("separate");
+          Vp.h.some(((UU, aU) => {
+            let [dU, HU, vU] = UU;
+            const AU = pU.getBlockId(EU + dU, cU + HU, XU + vU);
+            return 0 !== (hU & DU & 1 << aU) && (0, Kp.B)(sU, AU) && 0 !== ((0, Kp.f)(AU) & 1 << (0, Vp.q)(aU))
+          })) && ep("joined")
         }
       }
     }
-    var fE = aD(66211),
-      lE = aD(66217),
-      hE = aD(43348);
-    const YE = "worldBuilderSelection";
-    var UE = aD(66227),
-      pE = aD(66229);
-    const gE = .06,
-      ZE = .02,
-      OE = {
+    var op = aU(66573),
+      gp = aU(66581),
+      mp = aU(43585);
+    const wp = "worldBuilderSelection";
+    var Op = aU(66599),
+      Ua = aU(66608);
+    const pa = .06,
+      aa = .02,
+      Ea = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      dE = {
+      ca = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      Da = (UE.j + ZE) / UE.j,
-      Ea = (0, UE.c)().map((DD => {
-        let [ED, aD, cD, mD, kD, TD] = DD;
-        return [ED * Da, aD * Da, cD * Da, mD * Da, kD * Da, TD * Da]
+      Xa = (Op.l + aa) / Op.l,
+      da = (0, Op.c)().map((UU => {
+        let [pU, aU, EU, cU, XU, dU] = UU;
+        return [pU * Xa, aU * Xa, EU * Xa, cU * Xa, XU * Xa, dU * Xa]
       })),
-      aa = [{
+      Ha = [{
         rgb: [1, .45, .35],
-        alpha: UE.l
+        alpha: Op.n
       }, {
         rgb: [.35, .65, 1],
-        alpha: UE.l
+        alpha: Op.n
       }];
 
-    function ca() {
-      let DD, ED = [];
-      const aD = [null, null];
+    function sa() {
+      let UU, pU = [];
+      const aU = [null, null];
 
-      function mD(ED, cD) {
-        const mD = aD[ED];
-        null !== mD ? DD.setGameMesh(mD, cD ? {
-          anchor: cD,
+      function cU(pU, EU) {
+        const cU = aU[pU];
+        null !== cU ? UU.setGameMesh(cU, EU ? {
+          anchor: EU,
           visible: !0
         } : {
           visible: !1
-        }) : cD && (aD[ED] = (0, pE.q)(DD, Ea, aa[ED], cD))
+        }) : EU && (aU[pU] = (0, Ua.j)(UU, da, Ha[pU], EU))
+      }
+
+      function XU(aU) {
+        let [XU, dU] = aU;
+        for (const EU of pU) UU.disposeGameMesh(EU);
+        if (pU = [], XU && dU) {
+          const {
+            low: aU,
+            high: cU
+          } = (0, EU.Rb)(XU, dU), HU = [cU[0] + 1, cU[1] + 1, cU[2] + 1], sU = [(aU[0] + HU[0]) / 2, (aU[1] + HU[1]) / 2, (aU[2] + HU[2]) / 2], hU = [HU[0] - aU[0] + 2 * aa, HU[1] - aU[1] + 2 * aa, HU[2] - aU[2] + 2 * aa];
+          pU = [(0, Ua.i)(UU, [
+            [sU, hU]
+          ], ca), (0, Ua.i)(UU, (0, Ua.l)(aU, HU, pa), Ea)]
+        }
+        cU(0, XU), cU(1, (0, mp.e)(XU, dU) ? null : dU)
       }
       return {
-        onCreate(ED) {
-          DD = ED
+        onCreate(pU) {
+          UU = pU
         },
-        onReceivedMessageFromServer(aD, kD) {
-          aD === YE && function(aD) {
-            let [kD, TD] = aD;
-            for (const cD of ED) DD.disposeGameMesh(cD);
-            if (ED = [], kD && TD) {
-              const {
-                low: aD,
-                high: mD
-              } = (0, cD.Nb)(kD, TD), vD = [mD[0] + 1, mD[1] + 1, mD[2] + 1], nD = [(aD[0] + vD[0]) / 2, (aD[1] + vD[1]) / 2, (aD[2] + vD[2]) / 2], sD = [vD[0] - aD[0] + 2 * ZE, vD[1] - aD[1] + 2 * ZE, vD[2] - aD[2] + 2 * ZE];
-              ED = [(0, pE.m)(DD, [
-                [nD, sD]
-              ], dE), (0, pE.m)(DD, (0, pE.s)(aD, vD, gE), OE)]
-            }
-            mD(0, kD), mD(1, (0, hE.d)(kD, TD) ? null : TD)
-          }(kD)
+        onReceivedMessageFromServer(UU, pU) {
+          UU === wp && XU(pU)
         }
       }
     }
 
-    function ma(DD, ED, aD, cD) {
+    function ha(UU, pU, aU, EU) {
       return {
-        cosmeticCompanions: uE(),
-        dialogue: WD(cD.localPlayerId),
-        fishing: VD(cD.localPlayerId),
-        furnaceSmoke: RD(),
-        glassCrouchTip: zE(cD.localPlayerId),
-        ironChest: mD(),
-        lavaParticles: (0, lE.e)(cD.localPlayerId),
-        localBlockBroken: (0, yE.b)(),
-        magnetLoot: (0, fE.c)(),
-        worldBuilderSelection: ca()
+        cosmeticCompanions: Ap(),
+        dialogue: TU(EU.localPlayerId),
+        fishing: bU(EU.localPlayerId),
+        furnaceSmoke: NU(),
+        glassCrouchTip: kp(EU.localPlayerId),
+        ironChest: cU(),
+        lavaParticles: (0, gp.b)(EU.localPlayerId),
+        localBlockBroken: (0, np.c)(),
+        magnetLoot: (0, op.e)(),
+        worldBuilderSelection: sa()
       }
     }
 
-    function ka(DD, ED) {
-      for (const mD of [DD, ...null !== ED && void 0 !== ED ? ED : []]) try {
-        var aD;
-        null === mD || void 0 === mD || null === (aD = mD.onClose) || void 0 === aD || aD.call(mD)
-      } catch (cD) {
-        console.error("Error in client onClose callback", cD)
+    function Da(UU, pU) {
+      for (const cU of [UU, ...null !== pU && void 0 !== pU ? pU : []]) try {
+        var aU;
+        null === cU || void 0 === cU || null === (aU = cU.onClose) || void 0 === aU || aU.call(cU)
+      } catch (EU) {
+        console.error("Error in client onClose callback", EU)
       }
     }
   },
-  66229: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => nD,
-      g: () => TD,
-      h: () => vD,
-      j: () => sD,
-      m: () => uD,
-      q: () => yD,
-      s: () => ID
+  66608: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      e: () => dU,
+      f: () => HU,
+      g: () => hU,
+      i: () => vU,
+      j: () => AU,
+      l: () => DU
     });
-    const cD = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      mD = [0, 1, 2, 0, 2, 3],
-      kD = [4, 5];
+    const EU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      cU = [0, 1, 2, 0, 2, 3],
+      XU = [4, 5];
 
-    function TD(DD, ED, aD, cD, mD) {
-      for (let TD = 0; TD < 6; TD++) kD.includes(TD) === mD && SD(DD, ED, aD, cD, TD)
+    function dU(UU, pU, aU, EU, cU) {
+      for (let dU = 0; dU < 6; dU++) XU.includes(dU) === cU && nU(UU, pU, aU, EU, dU)
     }
 
-    function vD(DD, ED, aD, cD) {
-      for (let mD = 0; mD < 6; mD++) SD(DD, ED, aD, cD, mD)
+    function HU(UU, pU, aU, EU) {
+      for (let cU = 0; cU < 6; cU++) nU(UU, pU, aU, EU, cU)
     }
 
-    function nD(DD, ED, aD, cD, mD) {
-      for (let kD = 0; kD < 3; kD++) {
-        const [TD, nD] = [(kD + 1) % 3, (kD + 2) % 3];
-        for (const sD of [-1, 1])
-          for (const ID of [-1, 1]) {
-            const uD = [aD[0], aD[1], aD[2]];
-            uD[TD] += sD * cD[TD] / 2, uD[nD] += ID * cD[nD] / 2;
-            const yD = [mD, mD, mD];
-            yD[kD] = cD[kD] + mD, vD(DD, ED, uD, yD)
+    function sU(UU, pU, aU, EU, cU) {
+      for (let XU = 0; XU < 3; XU++) {
+        const [dU, sU] = [(XU + 1) % 3, (XU + 2) % 3];
+        for (const hU of [-1, 1])
+          for (const DU of [-1, 1]) {
+            const vU = [aU[0], aU[1], aU[2]];
+            vU[dU] += hU * EU[dU] / 2, vU[sU] += DU * EU[sU] / 2;
+            const AU = [cU, cU, cU];
+            AU[XU] = EU[XU] + cU, HU(UU, pU, vU, AU)
           }
       }
     }
 
-    function sD(DD, ED, aD, kD, TD) {
-      for (let vD = 0; vD < 6; vD++)
-        for (const nD of [0, 1]) {
-          const [sD, ID, uD] = [nD + 2, nD + 1, (nD + 3) % 4], yD = DD.length / 3;
-          for (const [ED, mD] of [
-              [nD, ID],
-              [sD, ID],
-              [sD, uD],
-              [nD, uD]
+    function hU(UU, pU, aU, XU, dU) {
+      for (let HU = 0; HU < 6; HU++)
+        for (const sU of [0, 1]) {
+          const [hU, DU, vU] = [sU + 2, sU + 1, (sU + 3) % 4], AU = UU.length / 3;
+          for (const [pU, cU] of [
+              [sU, DU],
+              [hU, DU],
+              [hU, vU],
+              [sU, vU]
             ])
-            for (let nD = 0; nD < 3; nD++) {
-              const sD = cD[3 * (4 * vD + ED) + nD],
-                ID = cD[3 * (4 * vD + mD) + nD];
-              DD.push((sD + (ID - sD) * TD) * kD / 2 + aD[nD])
+            for (let sU = 0; sU < 3; sU++) {
+              const hU = EU[3 * (4 * HU + pU) + sU],
+                DU = EU[3 * (4 * HU + cU) + sU];
+              UU.push((hU + (DU - hU) * dU) * XU / 2 + aU[sU])
             }
-          for (const DD of mD) ED.push(yD + DD)
+          for (const UU of cU) pU.push(AU + UU)
         }
     }
 
-    function ID(DD, ED, aD) {
-      const cD = [ED[0] - DD[0], ED[1] - DD[1], ED[2] - DD[2]],
-        mD = [(DD[0] + ED[0]) / 2, (DD[1] + ED[1]) / 2, (DD[2] + ED[2]) / 2],
-        kD = [];
-      for (let TD = 0; TD < 3; TD++) {
-        const vD = (TD + 1) % 3,
-          nD = (TD + 2) % 3;
-        for (const sD of [DD[vD], ED[vD]])
-          for (const ID of [DD[nD], ED[nD]]) {
-            const DD = [0, 0, 0],
-              ED = [aD, aD, aD];
-            DD[TD] = mD[TD], ED[TD] = cD[TD] + aD, DD[vD] = sD, DD[nD] = ID, kD.push([DD, ED])
+    function DU(UU, pU, aU) {
+      const EU = [pU[0] - UU[0], pU[1] - UU[1], pU[2] - UU[2]],
+        cU = [(UU[0] + pU[0]) / 2, (UU[1] + pU[1]) / 2, (UU[2] + pU[2]) / 2],
+        XU = [];
+      for (let dU = 0; dU < 3; dU++) {
+        const HU = (dU + 1) % 3,
+          sU = (dU + 2) % 3;
+        for (const hU of [UU[HU], pU[HU]])
+          for (const DU of [UU[sU], pU[sU]]) {
+            const UU = [0, 0, 0],
+              pU = [aU, aU, aU];
+            UU[dU] = cU[dU], pU[dU] = EU[dU] + aU, UU[HU] = hU, UU[sU] = DU, XU.push([UU, pU])
           }
       }
-      return kD
+      return XU
     }
 
-    function uD(DD, ED, aD) {
-      const cD = ED[0][0],
-        mD = [],
-        kD = [];
-      for (const [TD, nD] of ED) vD(mD, kD, [TD[0] - cD[0], TD[1] - cD[1], TD[2] - cD[2]], nD);
-      return DD.createGameMesh({
-        positions: mD,
-        indices: kD
-      }, aD, cD)
+    function vU(UU, pU, aU) {
+      const EU = pU[0][0],
+        cU = [],
+        XU = [];
+      for (const [dU, sU] of pU) HU(cU, XU, [dU[0] - EU[0], dU[1] - EU[1], dU[2] - EU[2]], sU);
+      return UU.createGameMesh({
+        positions: cU,
+        indices: XU
+      }, aU, EU)
     }
 
-    function yD(DD, ED, aD, cD) {
-      const mD = [],
-        kD = [];
-      for (const [TD, nD, sD, ID, uD, yD] of ED) vD(mD, kD, [ID + .5, uD + .5, yD + .5], [TD, nD, sD]);
-      return DD.createGameMesh({
-        positions: mD,
-        indices: kD
-      }, aD, cD)
+    function AU(UU, pU, aU, EU) {
+      const cU = [],
+        XU = [];
+      for (const [dU, sU, hU, DU, vU, AU] of pU) HU(cU, XU, [DU + .5, vU + .5, AU + .5], [dU, sU, hU]);
+      return UU.createGameMesh({
+        positions: cU,
+        indices: XU
+      }, aU, EU)
     }
 
-    function SD(DD, ED, aD, kD, TD) {
-      let [vD, nD, sD] = aD, [ID, uD, yD] = kD;
-      const SD = DD.length / 3;
-      for (let mD = 4 * TD; mD < 4 * TD + 4; mD++) DD.push(cD[3 * mD] * ID / 2 + vD, cD[3 * mD + 1] * uD / 2 + nD, cD[3 * mD + 2] * yD / 2 + sD);
-      for (const cD of mD) ED.push(SD + cD)
+    function nU(UU, pU, aU, XU, dU) {
+      let [HU, sU, hU] = aU, [DU, vU, AU] = XU;
+      const nU = UU.length / 3;
+      for (let cU = 4 * dU; cU < 4 * dU + 4; cU++) UU.push(EU[3 * cU] * DU / 2 + HU, EU[3 * cU + 1] * vU / 2 + sU, EU[3 * cU + 2] * AU / 2 + hU);
+      for (const EU of cU) pU.push(nU + EU)
     }
   },
-  13628: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => kD,
-      f: () => mD
+  13802: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      d: () => cU
     });
-    var cD = aD(28);
-    const mD = "localBlockBroken";
+    var EU = aU(31);
+    const cU = "localBlockBroken";
 
-    function kD() {
+    function XU() {
       return {
-        onPlayerChangeBlock(DD, ED, aD, kD, TD, vD) {
-          "Air" === vD && cD.l.Ou(mD)
+        onPlayerChangeBlock(UU, pU, aU, XU, dU, HU) {
+          "Air" === HU && EU.n.Ov(cU)
         }
       }
     }
   },
-  43348: (DD, ED, aD) => {
-    function cD(DD, ED) {
-      return null === DD || null === ED ? DD === ED : DD[0] === ED[0] && DD[1] === ED[1] && DD[2] === ED[2]
+  43585: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      return null === UU || null === pU ? UU === pU : UU[0] === pU[0] && UU[1] === pU[1] && UU[2] === pU[2]
     }
 
-    function mD(DD) {
-      return [DD[0] + .5, DD[1] + .5, DD[2] + .5]
+    function cU(UU) {
+      return [UU[0] + .5, UU[1] + .5, UU[2] + .5]
     }
-    aD.d(ED, {
-      c: () => mD,
-      d: () => cD
+    aU.d(pU, {
+      b: () => cU,
+      e: () => EU
     })
   },
-  66204: (DD, ED, aD) => {
-    aD.d(ED, {
-      C: () => WD,
-      e: () => SD,
-      h: () => uD,
-      k: () => yD,
-      n: () => CD,
-      q: () => jD,
-      r: () => FD,
-      s: () => VD,
-      t: () => eD,
-      u: () => ID,
-      y: () => bD
+  66568: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => fU,
+      c: () => MU,
+      f: () => vU,
+      h: () => nU,
+      l: () => KU,
+      m: () => bU,
+      n: () => VU,
+      p: () => CU,
+      s: () => rU,
+      w: () => DU,
+      x: () => TU
     });
-    var cD = aD(10504),
-      mD = aD(10608),
-      kD = aD(10610),
-      TD = aD(10612);
-    let vD;
+    var EU = aU(10610),
+      cU = aU(10713),
+      XU = aU(10720),
+      dU = aU(10728);
+    let HU;
 
-    function nD(DD, ED, aD) {
-      return 64 * (DD - 1 + Number(DD === kD.o && void 0 !== aD && (0, kD.Z)(ED, aD))) + ED
+    function sU(UU, pU, aU) {
+      return 64 * (UU - 1 + Number(UU === XU.l && void 0 !== aU && (0, XU.Z)(pU, aU))) + pU
     }
 
-    function sD() {
-      if (vD) return vD;
-      let DD = 0;
-      for (const mD of Object.keys(cD.m)) DD = Math.max(DD, cD.m[mD].id);
-      const ED = {
-          rootOf: new Uint16Array(DD + 1),
-          maskOf: new Int8Array(DD + 1).fill(-1),
+    function hU() {
+      if (HU) return HU;
+      let UU = 0;
+      for (const cU of Object.keys(EU.l)) UU = Math.max(UU, EU.l[cU].id);
+      const pU = {
+          rootOf: new Uint16Array(UU + 1),
+          maskOf: new Int8Array(UU + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(DD + 1),
-          fixedOf: new Uint8Array(DD + 1),
-          paneAxisOf: new Uint8Array(DD + 1),
-          paneRootOf: new Uint16Array(DD + 1),
-          paneArmsOf: new Uint8Array(DD + 1),
-          paneSheetOf: new Uint8Array(DD + 1),
+          joinableOf: new Uint8Array(UU + 1),
+          fixedOf: new Uint8Array(UU + 1),
+          paneAxisOf: new Uint8Array(UU + 1),
+          paneRootOf: new Uint16Array(UU + 1),
+          paneArmsOf: new Uint8Array(UU + 1),
+          paneSheetOf: new Uint8Array(UU + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(DD + 1)
+          lookOf: new Uint16Array(UU + 1)
         },
-        aD = (DD, aD, mD, TD, vD, sD, ID) => {
-          const uD = (0, cD.q)(vD);
-          ED.paneAxisOf[uD] = mD, ED.paneRootOf[uD] = DD, mD === kD.o && (ED.paneArmsOf[uD] = TD & kD.d), ED.paneSheetOf[uD] = null !== ID && void 0 !== ID ? ID : 0, ED.lookOf[uD] = aD, sD && (ED.rootOf[uD] = DD, ED.maskOf[uD] = TD, ED.joinableOf[uD] = mD === kD.o ? 0 : (0, kD.L)(mD));
-          let yD = ED.paneVariants.get(DD);
-          yD || (yD = [], ED.paneVariants.set(DD, yD)), yD[nD(mD, TD, ID)] = uD
+        aU = (UU, aU, cU, dU, HU, hU, DU) => {
+          const vU = (0, EU.n)(HU);
+          pU.paneAxisOf[vU] = cU, pU.paneRootOf[vU] = UU, cU === XU.l && (pU.paneArmsOf[vU] = dU & XU.b), pU.paneSheetOf[vU] = null !== DU && void 0 !== DU ? DU : 0, pU.lookOf[vU] = aU, hU && (pU.rootOf[vU] = UU, pU.maskOf[vU] = dU, pU.joinableOf[vU] = cU === XU.l ? 0 : (0, XU.M)(cU));
+          let AU = pU.paneVariants.get(UU);
+          AU || (AU = [], pU.paneVariants.set(UU, AU)), AU[sU(cU, dU, DU)] = vU
         },
-        sD = (DD, ED, cD, mD, TD) => {
-          const vD = (0, kD.O)(cD);
-          for (const nD of (0, kD.ab)(cD) ? [vD, (0, kD.fb)(vD)] : [(0, kD.J)(cD)]) aD(DD, ED, kD.o, cD, (0, kD.V)(mD, kD.o, cD, nD), TD, nD)
+        hU = (UU, pU, EU, cU, dU) => {
+          const HU = (0, XU.Q)(EU);
+          for (const sU of (0, XU._)(EU) ? [HU, (0, XU.eb)(HU)] : [(0, XU.I)(EU)]) aU(UU, pU, XU.l, EU, (0, XU.Y)(cU, XU.l, EU, sU), dU, sU)
         };
-      for (const TD of Object.keys(cD.m)) {
-        const DD = cD.m[TD];
-        if (Number.isNaN(Number(TD)) && "" === DD.meta.metaStr)
-          if ((0, mD.q)(TD, cD.m)) {
-            const vD = [];
-            for (let aD = 0; aD <= mD.b; aD++) {
-              const kD = (0, cD.q)((0, mD.o)(TD, aD));
-              vD.push(kD), ED.rootOf[kD] = DD.id, ED.maskOf[kD] = aD, ED.joinableOf[kD] = mD.b, kD !== DD.id && 0 !== aD && (ED.lookOf[kD] = DD.id)
+      for (const dU of Object.keys(EU.l)) {
+        const UU = EU.l[dU];
+        if (Number.isNaN(Number(dU)) && "" === UU.meta.metaStr)
+          if ((0, cU.s)(dU, EU.l)) {
+            const HU = [];
+            for (let aU = 0; aU <= cU.b; aU++) {
+              const XU = (0, EU.n)((0, cU.r)(dU, aU));
+              HU.push(XU), pU.rootOf[XU] = UU.id, pU.maskOf[XU] = aU, pU.joinableOf[XU] = cU.b, XU !== UU.id && 0 !== aU && (pU.lookOf[XU] = UU.id)
             }
-            ED.variants.set(DD.id, vD);
-            const nD = (0, cD.q)((0, kD.S)(TD), !0);
-            if (null !== nD) {
-              for (const ED of [kD.g, kD.e])
-                for (const cD of (0, kD.Q)(ED)) aD(nD, DD.id, ED, cD, (0, kD.V)((0, kD.S)(TD), ED, cD), !0, ED);
-              for (const ED of kD.k)
-                for (const aD of kD.u) sD(nD, DD.id, ED | aD, (0, kD.S)(TD), !0)
+            pU.variants.set(UU.id, HU);
+            const sU = (0, EU.n)((0, XU.U)(dU), !0);
+            if (null !== sU) {
+              for (const pU of [XU.f, XU.e])
+                for (const EU of (0, XU.T)(pU)) aU(sU, UU.id, pU, EU, (0, XU.Y)((0, XU.U)(dU), pU, EU), !0, pU);
+              for (const pU of XU.i)
+                for (const aU of XU.s) hU(sU, UU.id, pU | aU, (0, XU.U)(dU), !0)
             }
-          } else if ((0, kD.bb)(TD)) {
-          const ED = (0, kD.S)(TD),
-            mD = (0, cD.q)(ED, !0);
-          if (null !== mD) {
-            for (const cD of [kD.g, kD.e]) aD(mD, DD.id, cD, 0, (0, kD.hb)(ED, cD), !1, cD);
-            for (const aD of kD.k) sD(mD, DD.id, aD, ED, !1)
+          } else if ((0, XU.$)(dU)) {
+          const pU = (0, XU.U)(dU),
+            cU = (0, EU.n)(pU, !0);
+          if (null !== cU) {
+            for (const EU of [XU.f, XU.e]) aU(cU, UU.id, EU, 0, (0, XU.gb)(pU, EU), !1, EU);
+            for (const aU of XU.i) hU(cU, UU.id, aU, pU, !1)
           }
         }
       }
-      for (const kD of Object.keys(cD.m)) {
-        var ID;
-        const DD = cD.m[kD];
-        if (!Number.isNaN(Number(kD)) || !0 !== DD.connectedTexture || !((0, TD.t)(kD) in cD.m)) continue;
-        const aD = (0, TD.o)(null !== (ID = DD.texturePerSide) && void 0 !== ID ? ID : []),
-          vD = [];
-        for (let nD = 0; nD < 16; nD++) {
-          const sD = (0, TD.s)(aD, nD),
-            ID = (0, cD.q)((0, TD.u)(kD, sD, aD));
-          vD[sD] = ID, ED.rootOf[ID] = DD.id, ED.maskOf[ID] = sD, ED.joinableOf[ID] = mD.b & ~aD, ED.fixedOf[ID] = aD
+      for (const XU of Object.keys(EU.l)) {
+        var DU;
+        const UU = EU.l[XU];
+        if (!Number.isNaN(Number(XU)) || !0 !== UU.connectedTexture || !((0, dU.x)(XU) in EU.l)) continue;
+        const aU = (0, dU.p)(null !== (DU = UU.texturePerSide) && void 0 !== DU ? DU : []),
+          HU = [];
+        for (let sU = 0; sU < 16; sU++) {
+          const hU = (0, dU.t)(aU, sU),
+            DU = (0, EU.n)((0, dU.z)(XU, hU, aU));
+          HU[hU] = DU, pU.rootOf[DU] = UU.id, pU.maskOf[DU] = hU, pU.joinableOf[DU] = cU.b & ~aU, pU.fixedOf[DU] = aU
         }
-        ED.variants.set(DD.id, vD)
+        pU.variants.set(UU.id, HU)
       }
-      return vD = ED, ED
+      return HU = pU, pU
     }
 
-    function ID(DD) {
-      return sD().rootOf[DD] || void 0
+    function DU(UU) {
+      return hU().rootOf[UU] || void 0
     }
 
-    function uD(DD) {
-      var ED;
-      return null !== (ED = sD().maskOf[DD]) && void 0 !== ED ? ED : -1
+    function vU(UU) {
+      var pU;
+      return null !== (pU = hU().maskOf[UU]) && void 0 !== pU ? pU : -1
     }
 
-    function yD(DD) {
-      var ED;
-      return null !== (ED = sD().joinableOf[DD]) && void 0 !== ED ? ED : 0
+    function AU(UU, pU) {
+      var aU;
+      const EU = null === (aU = hU().variants.get(UU)) || void 0 === aU ? void 0 : aU[pU];
+      if (void 0 === EU) throw new Error(`No connected glass variant of ${UU} with joins ${pU}`);
+      return EU
     }
 
-    function SD(DD) {
-      var ED;
-      return null !== (ED = sD().fixedOf[DD]) && void 0 !== ED ? ED : 0
+    function nU(UU) {
+      var pU;
+      return null !== (pU = hU().joinableOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function CD(DD) {
-      var ED;
-      return null !== (ED = sD().paneAxisOf[DD]) && void 0 !== ED ? ED : 0
+    function MU(UU) {
+      var pU;
+      return null !== (pU = hU().fixedOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function FD(DD) {
-      return sD().paneRootOf[DD] || void 0
+    function KU(UU) {
+      var pU;
+      return null !== (pU = hU().paneAxisOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function jD(DD) {
-      var ED;
-      return null !== (ED = sD().paneArmsOf[DD]) && void 0 !== ED ? ED : 0
+    function VU(UU) {
+      return hU().paneRootOf[UU] || void 0
     }
 
-    function VD(DD) {
-      return sD().paneSheetOf[DD] || void 0
+    function bU(UU) {
+      var pU;
+      return null !== (pU = hU().paneArmsOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function eD(DD, ED, aD, cD) {
-      var mD;
-      if (ED === kD.o && (0, kD.ab)(aD) && void 0 === cD) throw new Error(`The L of ${DD} with joins ${aD} needs its sheet`);
-      const TD = 0 === (aD & ~(ED === kD.o ? 63 : (0, kD.L)(ED))) ? null === (mD = sD().paneVariants.get(DD)) || void 0 === mD ? void 0 : mD[nD(ED, aD, cD)] : void 0;
-      if (void 0 === TD) throw new Error(`No glass pane variant of ${DD} across ${ED} with joins ${aD}`);
-      return TD
+    function CU(UU) {
+      return hU().paneSheetOf[UU] || void 0
     }
 
-    function bD(DD, ED) {
-      const aD = ID(DD),
-        cD = CD(DD);
-      if (void 0 === aD) throw new Error(`${DD} is no connected glass`);
-      return 0 === cD ? function(DD, ED) {
-        var aD;
-        const cD = null === (aD = sD().variants.get(DD)) || void 0 === aD ? void 0 : aD[ED];
-        if (void 0 === cD) throw new Error(`No connected glass variant of ${DD} with joins ${ED}`);
-        return cD
-      }(aD, ED) : eD(aD, cD, ED, VD(DD))
+    function rU(UU, pU, aU, EU) {
+      var cU;
+      if (pU === XU.l && (0, XU._)(aU) && void 0 === EU) throw new Error(`The L of ${UU} with joins ${aU} needs its sheet`);
+      const dU = 0 === (aU & ~(pU === XU.l ? 63 : (0, XU.M)(pU))) ? null === (cU = hU().paneVariants.get(UU)) || void 0 === cU ? void 0 : cU[sU(pU, aU, EU)] : void 0;
+      if (void 0 === dU) throw new Error(`No glass pane variant of ${UU} across ${pU} with joins ${aU}`);
+      return dU
     }
 
-    function WD(DD, ED) {
-      const aD = ID(DD),
-        cD = CD(DD);
-      return void 0 !== aD && cD !== kD.o && ID(ED) === aD && CD(ED) === cD
+    function TU(UU, pU) {
+      const aU = DU(UU),
+        EU = KU(UU);
+      if (void 0 === aU) throw new Error(`${UU} is no connected glass`);
+      return 0 === EU ? AU(aU, pU) : rU(aU, EU, pU, CU(UU))
+    }
+
+    function fU(UU, pU) {
+      const aU = DU(UU),
+        EU = KU(UU);
+      return void 0 !== aU && EU !== XU.l && DU(pU) === aU && KU(pU) === EU
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

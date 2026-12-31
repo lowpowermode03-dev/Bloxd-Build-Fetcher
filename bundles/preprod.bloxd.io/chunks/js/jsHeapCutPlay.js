@@ -1,232 +1,246 @@
 export const id = 54;
-export const ids = [54, 353];
+export const ids = [54, 355];
 export const modules = {
-  44797: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => Vm,
-      defaultPackChunkKib: () => Am,
-      sendJsHeapCutReport: () => Zm,
-      startJsHeapCutReport: () => tm
+  45386: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => KU,
+      defaultPackChunkKib: () => fU,
+      sendJsHeapCutReport: () => WU,
+      startJsHeapCutReport: () => rU
     });
-    var am = Qm(896),
-      Xm = Qm(1977),
-      Om = Qm(1989),
-      nm = Qm(1985),
-      gm = Qm(1680),
-      Ym = Qm(1747),
-      cm = Qm(3132),
-      Km = Qm(6610),
-      ym = Qm(23),
-      em = Qm(41929),
-      Fm = Qm(44718),
-      bm = Qm(44795);
-    const Vm = 9e4;
-    let Dm, um = !1;
-    const Pm = new Map;
+    var EU = aU(945),
+      cU = aU(2042),
+      XU = aU(2052),
+      dU = aU(2044),
+      HU = aU(1790),
+      sU = aU(1846),
+      hU = aU(3241),
+      DU = aU(6728),
+      vU = aU(31),
+      AU = aU(42514),
+      nU = aU(45287),
+      MU = aU(45379);
+    const KU = 9e4;
+    let VU, bU = !1;
+    const CU = new Map;
 
-    function tm() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      um || (um = !0, (0, Km.h)() && ((0, gm.d)("resource", (mm => {
-        Jm(mm.name, mm.decodedBodySize)
-      })), ym.k.subscribe("gameJoined", (() => {
-        clearTimeout(Dm)
-      })), ym.k.subscribe("gamePlayable", (() => {
-        clearTimeout(Dm), Dm = setTimeout(Zm, Vm)
-      })), null !== mm && (Dm = setTimeout(Zm, Math.max(0, Vm - (performance.now() - mm))))))
+    function rU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      bU || (bU = !0, (0, DU.h)() && ((0, HU.e)("resource", (UU => {
+        TU(UU.name, UU.decodedBodySize)
+      })), vU.n.subscribe("gameJoined", (() => {
+        clearTimeout(VU)
+      })), vU.n.subscribe("gamePlayable", (() => {
+        clearTimeout(VU), VU = setTimeout(WU, KU)
+      })), null !== UU && (VU = setTimeout(WU, Math.max(0, KU - (performance.now() - UU))))))
     }
 
-    function Jm(mm, xm) {
-      const Qm = mm.split("?")[0];
-      var am;
-      Qm.endsWith(".js") && void 0 !== xm && Number.isFinite(xm) && Pm.set(Qm, Math.max(null !== (am = Pm.get(Qm)) && void 0 !== am ? am : 0, xm))
+    function TU(UU, pU) {
+      const aU = UU.split("?")[0];
+      var EU;
+      aU.endsWith(".js") && void 0 !== pU && Number.isFinite(pU) && CU.set(aU, Math.max(null !== (EU = CU.get(aU)) && void 0 !== EU ? EU : 0, pU))
     }
 
-    function Am() {
-      var mm;
-      if (null === (0, cm.o)()) return 0;
-      for (const am of performance.getEntriesByType("resource")) Jm(am.name, am.decodedBodySize);
-      const xm = (null !== (mm = (0, cm.c)()) && void 0 !== mm ? mm : []).filter((mm => mm.endsWith(".js")));
-      let Qm = 0;
-      for (const [am, Xm] of Pm) {
-        (xm.length > 0 ? xm.some((mm => am.endsWith(mm))) : am.includes("defaultTexturePack")) && (Qm += Xm)
+    function fU() {
+      var UU;
+      if (null === (0, hU.r)()) return 0;
+      for (const EU of performance.getEntriesByType("resource")) TU(EU.name, EU.decodedBodySize);
+      const pU = (null !== (UU = (0, hU.c)()) && void 0 !== UU ? UU : []).filter((UU => UU.endsWith(".js")));
+      let aU = 0;
+      for (const [EU, cU] of CU) {
+        (pU.length > 0 ? pU.some((UU => EU.endsWith(UU))) : EU.includes("defaultTexturePack")) && (aU += cU)
       }
-      return 0 === Qm ? null : Math.round(Qm / 1024)
+      return 0 === aU ? null : Math.round(aU / 1024)
     }
 
-    function Zm() {
-      const mm = (0, Fm.h)();
-      if (null === mm || null === (0, Ym.e)().websocketUrl) return;
-      const xm = (0, Xm.b)(),
-        Qm = (mm, Qm) => {
-          (0, Om.reportClientAnalyticsEvent)({
+    function WU() {
+      const UU = (0, nU.g)();
+      if (null === UU || null === (0, sU.b)().websocketUrl) return;
+      const pU = (0, cU.d)(),
+        aU = (UU, aU) => {
+          (0, XU.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: mm,
-            durationMs: (0, nm.e)(Qm, am.Db),
-            ...xm
+            milestone: UU,
+            durationMs: (0, dU.d)(aU, EU.Bb),
+            ...pU
           })
         },
-        gm = Am();
-      null !== gm && Qm("default_pack_chunk_kib", gm), Qm("icon_pack_kib", (0, bm.iconPackKib)()), Qm("footprint_estimate_mib", Math.round(mm / em.h))
+        HU = fU();
+      null !== HU && aU("default_pack_chunk_kib", HU), aU("icon_pack_kib", (0, MU.iconPackKib)()), aU("footprint_estimate_mib", Math.round(UU / AU.e))
     }
   },
-  39648: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      g: () => Om,
-      i: () => nm
+  40249: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU,
+      e: () => XU,
+      i: () => dU
     });
-    var am = Qm(39530);
-    let Xm = null;
+    var EU = aU(40100);
+    let cU = null;
 
-    function Om(mm) {
-      Xm = null === mm ? null : {
-        ...mm
+    function XU(UU) {
+      cU = null === UU ? null : {
+        ...UU
       }
     }
 
-    function nm(mm) {
-      return null === Xm ? mm : {
-        horizontal: Math.min(mm.horizontal, Xm.horizontal),
-        vertical: Math.min(mm.vertical, Xm.vertical)
+    function dU(UU) {
+      return null === cU ? UU : {
+        horizontal: Math.min(UU.horizontal, cU.horizontal),
+        vertical: Math.min(UU.vertical, cU.vertical)
       }
     }
 
-    function gm(mm) {
-      const [xm, Qm] = (0, am.b)(mm);
-      return null === Xm ? [xm, Qm] : [Math.max(mm[0], Math.min(xm, Xm.horizontal)), Math.max(mm[1], Math.min(Qm, Xm.vertical))]
+    function HU(UU) {
+      const [pU, aU] = (0, EU.b)(UU);
+      return null === cU ? [pU, aU] : [Math.max(UU[0], Math.min(pU, cU.horizontal)), Math.max(UU[1], Math.min(aU, cU.vertical))]
     }
   },
-  41929: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      h: () => Xm,
-      l: () => Om
+  42514: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => EU,
+      e: () => cU,
+      i: () => XU
     });
-    const am = 1024,
-      Xm = 1024 * am;
+    const EU = 1024,
+      cU = 1024 * EU;
 
-    function Om(mm) {
-      return (mm / Xm).toFixed(1)
+    function XU(UU) {
+      return (UU / cU).toFixed(1)
     }
   },
-  44594: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => em,
-      c: () => gm,
-      g: () => Km,
-      h: () => nm,
-      i: () => Ym,
-      m: () => ym
+  45168: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => MU,
+      f: () => HU,
+      i: () => AU,
+      l: () => dU,
+      n: () => sU,
+      q: () => nU
     });
-    var am = Qm(6571);
-    let Xm = null,
-      Om = null;
+    var EU = aU(6684);
+    let cU = null,
+      XU = null;
 
-    function nm(mm, xm) {
-      return Xm = mm, Om = null, Ym(xm), () => {
-        Xm === mm && (Xm = null, Om = null)
+    function dU(UU, pU) {
+      return cU = UU, XU = null, sU(pU), () => {
+        cU === UU && (cU = null, XU = null)
       }
     }
 
-    function gm() {
-      return null === Om ? null : {
-        ...Om
+    function HU() {
+      return null === XU ? null : {
+        ...XU
       }
     }
 
-    function Ym(mm) {
-      var xm;
-      null !== (xm = Xm) && void 0 !== xm && xm(mm) && (Om = {
-        ...mm
+    function sU(UU) {
+      var pU;
+      null !== (pU = cU) && void 0 !== pU && pU(UU) && (XU = {
+        ...UU
       })
     }
-    const cm = 1;
 
-    function Km() {
-      return function(mm, xm) {
-        return null === mm ? xm : null === xm ? mm : Math.min(mm, xm)
-      }("undefined" === typeof location ? null : function(mm) {
-        const xm = new URLSearchParams(mm).get("renderDistanceMax");
-        if (null === xm || !/^\d{1,2}$/.test(xm)) return null;
-        const Qm = Number(xm);
-        return Qm >= 1 && Qm <= 64 ? Qm : null
-      }(location.search), (0, am.l)() ? cm : null)
+    function hU(UU) {
+      const pU = new URLSearchParams(UU).get("renderDistanceMax");
+      if (null === pU || !/^\d{1,2}$/.test(pU)) return null;
+      const aU = Number(pU);
+      return aU >= 1 && aU <= 64 ? aU : null
+    }
+    const DU = 1;
+
+    function vU(UU, pU) {
+      return null === UU ? pU : null === pU ? UU : Math.min(UU, pU)
     }
 
-    function ym(mm, xm) {
-      return null === xm ? mm : {
-        horizontal: Math.min(mm.horizontal, xm),
-        vertical: mm.vertical
+    function AU() {
+      return vU("undefined" === typeof location ? null : hU(location.search), (0, EU.k)() ? DU : null)
+    }
+
+    function nU(UU, pU) {
+      return null === pU ? UU : {
+        horizontal: Math.min(UU.horizontal, pU),
+        vertical: UU.vertical
       }
     }
 
-    function em(mm, xm) {
-      return null === xm ? mm : ym(null !== mm && void 0 !== mm ? mm : {
+    function MU(UU, pU) {
+      return null === pU ? UU : nU(null !== UU && void 0 !== UU ? UU : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, xm)
+      }, pU)
     }
   },
-  42357: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm,
-      c: () => Om,
-      f: () => nm
+  42982: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => sU,
+      f: () => XU,
+      j: () => HU
     });
-    var am = Qm(41929);
-    const Xm = {
+    var EU = aU(42514);
+    const cU = {
       horizontal: 2,
       vertical: 2
     };
 
-    function Om(mm) {
-      return mm()
+    function XU(UU) {
+      return UU()
     }
 
-    function nm(mm, xm) {
-      return null === xm ? mm : {
-        horizontal: Math.min(mm.horizontal, xm.horizontal),
-        vertical: Math.min(mm.vertical, xm.vertical)
+    function dU(UU, pU) {
+      return UU.horizontal < pU.horizontal ? {
+        horizontal: UU.horizontal + 1,
+        vertical: UU.vertical
+      } : UU.vertical < pU.vertical ? {
+        horizontal: UU.horizontal,
+        vertical: UU.vertical + 1
+      } : null
+    }
+
+    function HU(UU, pU) {
+      return null === pU ? UU : {
+        horizontal: Math.min(UU.horizontal, pU.horizontal),
+        vertical: Math.min(UU.vertical, pU.vertical)
       }
     }
-    class gm {
-      constructor(mm, xm, Qm, am) {
-        let Om = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = mm, this.signals = xm, this.clock = Qm, this.onCeiling = am, this.log = Om, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = mm => this.pacing() || this.held ? new Promise(((xm, Qm) => {
+    class sU {
+      constructor(UU, pU, aU, EU) {
+        let XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = UU, this.signals = pU, this.clock = aU, this.onCeiling = EU, this.log = XU, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = UU => this.pacing() || this.held ? new Promise(((pU, aU) => {
           this.queue.push((() => {
-            let am;
+            let EU;
             try {
-              am = mm()
-            } catch (Xm) {
-              am = Promise.reject(Xm)
+              EU = UU()
+            } catch (cU) {
+              EU = Promise.reject(cU)
             }
-            return am.then(xm, Qm)
+            return EU.then(pU, aU)
           })), this.pump()
-        })) : mm(), this.ceiling = mm ? {
-          ...Xm
+        })) : UU(), this.ceiling = UU ? {
+          ...cU
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const mm = this.reachableTarget();
-        this.setCeiling(null !== mm && Ym(Xm, mm) ? null : {
-          ...Xm
+        const UU = this.reachableTarget();
+        this.setCeiling(null !== UU && hU(cU, UU) ? null : {
+          ...cU
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (mm ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (UU ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(mm) {
+      setTarget(UU) {
         this.target = {
-          ...mm
+          ...UU
         }
       }
       distanceCeiling() {
@@ -245,78 +259,70 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: mm
+          generation: UU
         } = this;
-        return xm => mm !== this.generation ? new Promise((() => {})) : this.pace(xm)
+        return pU => UU !== this.generation ? new Promise((() => {})) : this.pace(pU)
       }
       check() {
         if (null === this.joinedAt) return;
-        const mm = this.clock.now(),
-          xm = mm - this.joinedAt,
-          Qm = xm >= 36e4,
-          am = Qm ? !this.gcHigh() : this.calm();
-        xm >= 3e4 && this.signals.markBaseline(), mm - this.lastLogAt >= 3e4 && (this.lastLogAt = mm, this.logState(xm)), !this.loadsReleased && xm >= 18e4 && am && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(xm/1e3)} s after the join`), this.drainBacklog());
+        const UU = this.clock.now(),
+          pU = UU - this.joinedAt,
+          aU = pU >= 36e4,
+          EU = aU ? !this.gcHigh() : this.calm();
+        pU >= 3e4 && this.signals.markBaseline(), UU - this.lastLogAt >= 3e4 && (this.lastLogAt = UU, this.logState(pU)), !this.loadsReleased && pU >= 18e4 && EU && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(pU/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: Xm
-        } = this, Om = this.reachableTarget(), nm = this.signals.sheds() > this.shedsAtJoin;
-        if (nm && null !== Xm && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(xm/1e3)} s after the join`)), null !== Xm && null !== Om && !nm && am && xm >= 9e4 && mm - this.lastStepAt >= 3e4) {
-          var gm;
-          const am = function(mm, xm) {
-            return mm.horizontal < xm.horizontal ? {
-              horizontal: mm.horizontal + 1,
-              vertical: mm.vertical
-            } : mm.vertical < xm.vertical ? {
-              horizontal: mm.horizontal,
-              vertical: mm.vertical + 1
-            } : null
-          }(Xm, Om);
-          null === am ? (this.lastStepAt = mm, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(xm/1e3)} s after the join`)) : (Qm || (null !== (gm = this.signals.headroomBytes()) && void 0 !== gm ? gm : 1) > 0) && (this.lastStepAt = mm, this.rings++, this.setCeiling(Ym(am, Om) ? null : am), this.log(`ring ${this.rings} up: render distance [${am.horizontal}, ${am.vertical}] of [${Om.horizontal}, ${Om.vertical}], ${Math.round(xm/1e3)} s after the join${Qm?" (backstop)":""}`))
+          ceiling: cU
+        } = this, XU = this.reachableTarget(), HU = this.signals.sheds() > this.shedsAtJoin;
+        if (HU && null !== cU && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(pU/1e3)} s after the join`)), null !== cU && null !== XU && !HU && EU && pU >= 9e4 && UU - this.lastStepAt >= 3e4) {
+          var sU;
+          const EU = dU(cU, XU);
+          null === EU ? (this.lastStepAt = UU, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(pU/1e3)} s after the join`)) : (aU || (null !== (sU = this.signals.headroomBytes()) && void 0 !== sU ? sU : 1) > 0) && (this.lastStepAt = UU, this.rings++, this.setCeiling(hU(EU, XU) ? null : EU), this.log(`ring ${this.rings} up: render distance [${EU.horizontal}, ${EU.vertical}] of [${XU.horizontal}, ${XU.vertical}], ${Math.round(pU/1e3)} s after the join${aU?" (backstop)":""}`))
         }
-        var cm;
-        if (this.loadsReleased && (null === this.ceiling || nm)) return this.log(`done ${Math.round(xm/1e3)} s after the join: rings ${this.rings}`), null === (cm = this.stopCheck) || void 0 === cm || cm.call(this), void(this.stopCheck = null);
+        var DU;
+        if (this.loadsReleased && (null === this.ceiling || HU)) return this.log(`done ${Math.round(pU/1e3)} s after the join: rings ${this.rings}`), null === (DU = this.stopCheck) || void 0 === DU || DU.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var mm;
-        null === (mm = this.stopCheck) || void 0 === mm || mm.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var UU;
+        null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(mm) {
-        const xm = this.signals.gc(),
-          Qm = this.signals.headroomBytes(),
-          Xm = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(mm/1e3)} s: rings ${this.rings}, ceiling ${Xm}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===xm?"-":xm.full30s}${!0===(null===xm||void 0===xm?void 0:xm.high)?" high":""}, headroom ` + (null === Qm ? "-" : `${Math.round(Qm/am.h)} MiB`))
+      logState(UU) {
+        const pU = this.signals.gc(),
+          aU = this.signals.headroomBytes(),
+          cU = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(UU/1e3)} s: rings ${this.rings}, ceiling ${cU}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===pU?"-":pU.full30s}${!0===(null===pU||void 0===pU?void 0:pU.high)?" high":""}, headroom ` + (null === aU ? "-" : `${Math.round(aU/EU.e)} MiB`))
       }
       snapshot() {
-        var mm, xm;
+        var UU, pU;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (mm = null === (xm = this.ceiling) || void 0 === xm ? void 0 : xm.horizontal) && void 0 !== mm ? mm : -1,
+          rampCeiling: null !== (UU = null === (pU = this.ceiling) || void 0 === pU ? void 0 : pU.horizontal) && void 0 !== UU ? UU : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const mm = this.signals.gc();
-        return null === mm || mm.full30s <= 1 && !mm.high
+        const UU = this.signals.gc();
+        return null === UU || UU.full30s <= 1 && !UU.high
       }
       gcHigh() {
-        var mm;
-        return !0 === (null === (mm = this.signals.gc()) || void 0 === mm ? void 0 : mm.high)
+        var UU;
+        return !0 === (null === (UU = this.signals.gc()) || void 0 === UU ? void 0 : UU.high)
       }
-      setCeiling(mm) {
-        this.ceiling = mm, this.onCeiling(null === mm ? null : {
-          ...mm
+      setCeiling(UU) {
+        this.ceiling = UU, this.onCeiling(null === UU ? null : {
+          ...UU
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var mm, xm, Qm;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (mm = this.stopCheck) || void 0 === mm || mm.call(this), this.stopCheck = null, null !== this.ceiling && (xm = this.ceiling, Qm = Xm, xm.horizontal === Qm.horizontal && xm.vertical === Qm.vertical) || this.setCeiling({
-          ...Xm
+        var UU, pU, aU;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = null, null !== this.ceiling && (pU = this.ceiling, aU = cU, pU.horizontal === aU.horizontal && pU.vertical === aU.vertical) || this.setCeiling({
+          ...cU
         })
       }
       drainBacklog() {
@@ -327,190 +333,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const mm = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!mm || 0 === this.running);) {
+        const UU = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!UU || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const mm = this.clock.now();
-            if (this.pressureSince ??= mm, mm - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const UU = this.clock.now();
+            if (this.pressureSince ??= UU, UU - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const mm = this.queue.shift();
-          if (void 0 === mm) return;
-          this.start(mm)
+          const UU = this.queue.shift();
+          if (void 0 === UU) return;
+          this.start(UU)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var mm;
-        null === (mm = this.stopPump) || void 0 === mm || mm.call(this), this.stopPump = null
+        var UU;
+        null === (UU = this.stopPump) || void 0 === UU || UU.call(this), this.stopPump = null
       }
-      start(mm) {
+      start(UU) {
         this.running++;
         const {
-          generation: xm
+          generation: pU
         } = this;
-        let Qm = !1,
-          am = null;
-        const Xm = () => {
-          var mm;
-          Qm || (Qm = !0, null === (mm = am) || void 0 === mm || mm(), xm === this.generation && (this.running--, this.pump()))
+        let aU = !1,
+          EU = null;
+        const cU = () => {
+          var UU;
+          aU || (aU = !0, null === (UU = EU) || void 0 === UU || UU(), pU === this.generation && (this.running--, this.pump()))
         };
-        am = this.clock.after(1e4, Xm), mm().finally(Xm)
+        EU = this.clock.after(1e4, cU), UU().finally(cU)
       }
     }
 
-    function Ym(mm, xm) {
-      return xm.horizontal <= mm.horizontal && xm.vertical <= mm.vertical
+    function hU(UU, pU) {
+      return pU.horizontal <= UU.horizontal && pU.vertical <= UU.vertical
     }
   },
-  44718: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => bm,
-      h: () => em,
-      l: () => ym,
-      o: () => Fm
+  45287: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => MU,
+      g: () => AU,
+      i: () => vU,
+      m: () => nU
     });
-    var am = Qm(6650),
-      Xm = Qm(39648),
-      Om = Qm(6628),
-      nm = Qm(44594),
-      gm = Qm(42357);
-    let Ym = null,
-      cm = null,
-      Km = null;
+    var EU = aU(6790),
+      cU = aU(40249),
+      XU = aU(6760),
+      dU = aU(45168),
+      HU = aU(42982);
+    let sU = null,
+      hU = null,
+      DU = null;
 
-    function ym(mm) {
-      Ym = mm, cm = null
+    function vU(UU) {
+      sU = UU, hU = null
     }
 
-    function em() {
-      var mm, xm;
-      return null !== (mm = null === (xm = Ym) || void 0 === xm ? void 0 : xm.footprint()) && void 0 !== mm ? mm : null
+    function AU() {
+      var UU, pU;
+      return null !== (UU = null === (pU = sU) || void 0 === pU ? void 0 : pU.footprint()) && void 0 !== UU ? UU : null
     }
 
-    function Fm() {
-      var mm;
-      Ym = null, cm = null, null === (mm = Km) || void 0 === mm || mm.sessionStopped()
+    function nU() {
+      var UU;
+      sU = null, hU = null, null === (UU = DU) || void 0 === UU || UU.sessionStopped()
     }
 
-    function bm() {
-      return Km ??= new gm.b((0, Om.j)(), {
+    function MU() {
+      return DU ??= new HU.b((0, XU.j)(), {
         gc: () => {
-          const mm = (0, am.c)();
-          return null === mm ? null : {
-            full30s: mm.fullGcs30s(),
-            high: null !== mm.highEpisode()
+          const UU = (0, EU.c)();
+          return null === UU ? null : {
+            full30s: UU.fullGcs30s(),
+            high: null !== UU.highEpisode()
           }
         },
         resetBaseline: () => {
-          cm = null
+          hU = null
         },
         markBaseline: () => {
-          cm ??= em()
+          hU ??= AU()
         },
         headroomBytes: () => {
-          const mm = em();
-          return null === mm || null === cm ? null : cm + (0, Om.f)() - mm
+          const UU = AU();
+          return null === UU || null === hU ? null : hU + (0, XU.h)() - UU
         },
         sheds: () => {
-          var mm, xm;
-          return null !== (mm = null === (xm = Ym) || void 0 === xm ? void 0 : xm.sheds()) && void 0 !== mm ? mm : 0
+          var UU, pU;
+          return null !== (UU = null === (pU = sU) || void 0 === pU ? void 0 : pU.sheds()) && void 0 !== UU ? UU : 0
         },
-        reachable: Xm.i
+        reachable: cU.i
       }, {
         now: () => performance.now(),
-        after: (mm, xm) => {
-          const Qm = setTimeout(xm, mm);
+        after: (UU, pU) => {
+          const aU = setTimeout(pU, UU);
           return () => {
-            clearTimeout(Qm)
+            clearTimeout(aU)
           }
         }
       }, (() => {
-        const mm = (0, nm.c)();
-        null !== mm && (0, nm.i)(mm)
-      }), (mm => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${mm}`)
-      })), Km
+        const UU = (0, dU.f)();
+        null !== UU && (0, dU.n)(UU)
+      }), (UU => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${UU}`)
+      })), DU
     }
   },
-  44795: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      iconPackKib: () => em,
-      loadIconPack: () => Ym,
-      packedBlockTexture: () => Km,
-      packedItemSprite: () => ym
+  45379: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      iconPackKib: () => AU,
+      loadIconPack: () => sU,
+      packedBlockTexture: () => DU,
+      packedItemSprite: () => vU
     });
-    let am = null,
-      Xm = null,
-      Om = null;
-    const nm = new Map,
-      gm = new Set;
+    let EU = null,
+      cU = null,
+      XU = null;
+    const dU = new Map,
+      HU = new Set;
 
-    function Ym() {
-      const mm = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return Om ??= (async () => {
-        const xm = await fetch(`${Qm.p}${mm}`, {
+    function sU() {
+      const UU = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return XU ??= (async () => {
+        const pU = await fetch(`${aU.p}${UU}`, {
           priority: "low"
         });
-        if (!xm.ok) throw new Error(`HTTP ${xm.status}`);
-        const Om = await xm.blob(),
-          nm = new DataView(await Om.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          gm = JSON.parse(await Om.slice(4, 4 + nm).text());
-        let Ym = 4 + nm;
-        const cm = mm => {
-            const xm = new Map;
-            for (const [Qm, am] of mm) xm.set(Qm, {
-              start: Ym,
-              end: Ym + am
-            }), Ym += am;
-            return xm
+        if (!pU.ok) throw new Error(`HTTP ${pU.status}`);
+        const XU = await pU.blob(),
+          dU = new DataView(await XU.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          HU = JSON.parse(await XU.slice(4, 4 + dU).text());
+        let sU = 4 + dU;
+        const hU = UU => {
+            const pU = new Map;
+            for (const [aU, EU] of UU) pU.set(aU, {
+              start: sU,
+              end: sU + EU
+            }), sU += EU;
+            return pU
           },
-          Km = cm(gm.blocks),
-          ym = cm(gm.items);
-        if (Ym !== Om.size) throw new Error(`its header lists ${Ym} bytes of its ${Om.size}`);
-        return am = Om, Xm = {
-          blocks: Km,
-          items: ym
+          DU = hU(HU.blocks),
+          vU = hU(HU.items);
+        if (sU !== XU.size) throw new Error(`its header lists ${sU} bytes of its ${XU.size}`);
+        return EU = XU, cU = {
+          blocks: DU,
+          items: vU
         }, !0
-      })().catch((mm => (Om = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", mm), !1))), Om
+      })().catch((UU => (XU = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", UU), !1))), XU
     }
 
-    function cm(mm, xm, Qm) {
-      if (null === Qm) return null;
-      const Om = `${mm}/${xm}`;
-      if (null === am || null === Xm) return gm.add(Om), Qm;
-      const Ym = nm.get(Om);
-      if (void 0 !== Ym) return Ym;
-      const cm = Xm[mm].get(xm);
-      if (void 0 === cm || gm.has(Om)) return Qm;
-      const Km = URL.createObjectURL(am.slice(cm.start, cm.end, "image/png"));
-      return nm.set(Om, Km), Km
+    function hU(UU, pU, aU) {
+      if (null === aU) return null;
+      const XU = `${UU}/${pU}`;
+      if (null === EU || null === cU) return HU.add(XU), aU;
+      const sU = dU.get(XU);
+      if (void 0 !== sU) return sU;
+      const hU = cU[UU].get(pU);
+      if (void 0 === hU || HU.has(XU)) return aU;
+      const DU = URL.createObjectURL(EU.slice(hU.start, hU.end, "image/png"));
+      return dU.set(XU, DU), DU
     }
 
-    function Km(mm, xm) {
-      return cm("blocks", mm, xm)
+    function DU(UU, pU) {
+      return hU("blocks", UU, pU)
     }
 
-    function ym(mm, xm) {
-      return cm("items", mm, xm)
+    function vU(UU, pU) {
+      return hU("items", UU, pU)
     }
 
-    function em() {
-      return null === am ? 0 : Math.round(am.size / 1024)
+    function AU() {
+      return null === EU ? 0 : Math.round(EU.size / 1024)
     }
   },
-  39530: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm
+  40100: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
     });
-    var am = Qm(898);
+    var EU = aU(951);
 
-    function Xm(mm) {
-      return [Math.max(am.g.maxChunkHorizAddDistance, mm[0]), Math.max(am.g.maxChunkVertAddDistance, mm[1])]
+    function cU(UU) {
+      return [Math.max(EU.f.maxChunkHorizAddDistance, UU[0]), Math.max(EU.f.maxChunkVertAddDistance, UU[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,19 +1,19 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  10542: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => am,
-      h: () => Xm,
-      i: () => em,
-      k: () => ym,
-      l: () => nm,
-      o: () => cm,
-      s: () => Ym
+  10713: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => EU,
+      h: () => cU,
+      l: () => AU,
+      n: () => vU,
+      q: () => dU,
+      r: () => hU,
+      s: () => sU
     });
-    const am = ["nx", "px", "ny", "py", "nz", "pz"],
-      Xm = 56 == Qm.j ? [
+    const EU = ["nx", "px", "ny", "py", "nz", "pz"],
+      cU = 56 == aU.j ? [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -21,301 +21,305 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ] : null,
-      Om = 63;
+      XU = 63;
 
-    function nm(mm) {
-      return 1 ^ mm
+    function dU(UU) {
+      return 1 ^ UU
     }
 
-    function gm(mm) {
-      return `${mm}|meta|single`
+    function HU(UU) {
+      return `${UU}|meta|single`
     }
 
-    function Ym(mm, xm) {
-      return !0 === xm[mm].connectedTexture && gm(mm) in xm
+    function sU(UU, pU) {
+      return !0 === pU[UU].connectedTexture && HU(UU) in pU
     }
 
-    function cm(mm, xm) {
-      if (xm === Om) return mm;
-      if (0 === xm) return gm(mm);
-      return `${mm}|meta|conn|${am.filter(((mm,Qm)=>xm>>Qm&1)).join("_")}`
+    function hU(UU, pU) {
+      if (pU === XU) return UU;
+      if (0 === pU) return HU(UU);
+      return `${UU}|meta|conn|${EU.filter(((UU,aU)=>pU>>aU&1)).join("_")}`
     }
 
-    function Km(mm) {
-      const xm = {
-        ...mm
+    function DU(UU) {
+      const pU = {
+        ...UU
       };
-      return delete xm.connectedTexture, xm
+      return delete pU.connectedTexture, pU
     }
 
-    function ym(mm) {
-      const xm = {};
-      for (const [Qm, am] of Object.entries(mm)) xm[gm(Qm)] = Km(am);
-      return xm
+    function vU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) pU[HU(aU)] = DU(EU);
+      return pU
     }
 
-    function em(mm) {
-      const xm = {};
-      for (const [Qm, am] of Object.entries(mm))
-        for (let mm = 1; mm < Om; mm++) xm[cm(Qm, mm)] = Km(am);
-      return xm
+    function AU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU))
+        for (let UU = 1; UU < XU; UU++) pU[hU(aU, UU)] = DU(EU);
+      return pU
     }
   },
-  10546: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      $: () => um,
-      B: () => Mm,
-      F: () => Bm,
-      J: () => Fm,
-      L: () => bm,
-      N: () => Am,
-      Q: () => Dm,
-      T: () => Sm,
-      U: () => Zm,
-      X: () => Jm,
-      Y: () => dm,
-      _: () => tm,
-      b: () => cm,
-      bb: () => km,
-      eb: () => om,
-      f: () => Om,
-      hb: () => gm,
-      i: () => nm,
-      kb: () => sm,
-      l: () => ym,
-      n: () => Ym,
-      o: () => Km,
-      r: () => Um,
-      u: () => lm,
-      y: () => Em
+  10720: (UU, pU, aU) => {
+    aU.d(pU, {
+      $: () => qU,
+      A: () => tU,
+      E: () => jU,
+      H: () => nU,
+      I: () => MU,
+      M: () => fU,
+      Q: () => VU,
+      T: () => RU,
+      U: () => WU,
+      W: () => TU,
+      Y: () => xU,
+      Z: () => rU,
+      _: () => bU,
+      b: () => hU,
+      db: () => lU,
+      e: () => XU,
+      eb: () => HU,
+      f: () => dU,
+      gb: () => zU,
+      i: () => vU,
+      l: () => sU,
+      p: () => DU,
+      s: () => NU,
+      v: () => QU,
+      x: () => iU
     });
-    var am = Qm(135),
-      Xm = Qm(10542);
-    const Om = 1,
-      nm = 2;
+    var EU = aU(153),
+      cU = aU(10713);
+    const XU = 1,
+      dU = 2;
 
-    function gm(mm) {
-      return mm === Om ? nm : Om
+    function HU(UU) {
+      return UU === XU ? dU : XU
     }
-    const Ym = 3,
-      cm = 51,
-      Km = 12,
-      ym = [17, 33, 18, 34, 19, 35, 49, 50, 51];
+    const sU = 3,
+      hU = 51,
+      DU = 12,
+      vU = [17, 33, 18, 34, 19, 35, 49, 50, 51];
 
-    function em(mm) {
-      return mm === nm ? 3 : 48
-    }
-
-    function Fm(mm, xm) {
-      return mm === Ym ? xm & cm : em(mm)
+    function AU(UU) {
+      return UU === dU ? 3 : 48
     }
 
-    function bm(mm) {
-      const xm = 3 === (3 & mm);
-      return xm === (48 === (48 & mm)) ? void 0 : xm ? nm : Om
+    function nU(UU, pU) {
+      return UU === sU ? pU & hU : AU(UU)
     }
 
-    function Vm(mm, xm) {
-      const Qm = 1 === xm || 16 === xm;
-      return mm === Om ? Qm ? 32 : 16 : Qm ? 1 : 2
+    function MU(UU) {
+      const pU = 3 === (3 & UU);
+      return pU === (48 === (48 & UU)) ? void 0 : pU ? dU : XU
     }
 
-    function Dm(mm) {
-      return 1 === (3 & mm) === (16 === (48 & mm)) ? nm : Om
+    function KU(UU, pU) {
+      const aU = 1 === pU || 16 === pU;
+      return UU === XU ? aU ? 32 : 16 : aU ? 1 : 2
     }
 
-    function um(mm) {
-      const xm = 3 & mm,
-        Qm = 48 & mm;
-      return (1 === xm || 2 === xm) && (16 === Qm || 32 === Qm)
-    }
-    const Pm = ym.filter(um);
-
-    function tm(mm, xm) {
-      return um(mm) && xm !== Dm(mm)
+    function VU(UU) {
+      return 1 === (3 & UU) === (16 === (48 & UU)) ? dU : XU
     }
 
-    function Jm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const Xm = xm & cm,
-        gm = um(Qm),
-        Km = mm => ({
-          kind: mm,
-          arms: em(mm)
+    function bU(UU) {
+      const pU = 3 & UU,
+        aU = 48 & UU;
+      return (1 === pU || 2 === pU) && (16 === aU || 32 === aU)
+    }
+    const CU = vU.filter(bU);
+
+    function rU(UU, pU) {
+      return bU(UU) && pU !== VU(UU)
+    }
+
+    function TU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const cU = pU & hU,
+        HU = bU(aU),
+        DU = UU => ({
+          kind: UU,
+          arms: AU(UU)
         }),
-        ym = xm => um(xm) ? {
-          kind: Ym,
-          arms: xm,
-          sheet: null !== mm && void 0 !== mm ? mm : Dm(xm)
+        vU = pU => bU(pU) ? {
+          kind: sU,
+          arms: pU,
+          sheet: null !== UU && void 0 !== UU ? UU : VU(pU)
         } : {
-          kind: Ym,
-          arms: xm
+          kind: sU,
+          arms: pU
         };
-      if (0 === Xm) return Km(null !== mm && void 0 !== mm ? mm : nm);
-      if (gm && 0 === (Xm & ~Qm) && 0 === (Qm & ~Xm & am)) return ym(Qm);
-      if (0 !== (3 & Xm) && 0 !== (48 & Xm)) return ym(Xm);
-      const Fm = 0 === (48 & Xm) ? nm : Om;
-      return gm || void 0 === mm || mm === Fm || Xm === em(Fm) || 0 !== (Vm(mm, Xm) & am) ? Km(Fm) : ym(Vm(mm, Xm) | Xm)
+      if (0 === cU) return DU(null !== UU && void 0 !== UU ? UU : dU);
+      if (HU && 0 === (cU & ~aU) && 0 === (aU & ~cU & EU)) return vU(aU);
+      if (0 !== (3 & cU) && 0 !== (48 & cU)) return vU(cU);
+      const nU = 0 === (48 & cU) ? dU : XU;
+      return HU || void 0 === UU || UU === nU || cU === AU(nU) || 0 !== (KU(UU, cU) & EU) ? DU(nU) : vU(KU(UU, cU) | cU)
     }
 
-    function Am(mm) {
-      return mm === nm ? 15 : mm === Om ? 60 : 12
+    function fU(UU) {
+      return UU === dU ? 15 : UU === XU ? 60 : 12
     }
 
-    function Zm(mm) {
-      return `${mm} Pane`
+    function WU(UU) {
+      return `${UU} Pane`
     }
 
-    function km(mm) {
-      return /^Patterned .+ Glass$/.test(mm)
+    function qU(UU) {
+      return /^Patterned .+ Glass$/.test(UU)
     }
 
-    function om(mm) {
-      return /^Patterned .+ Glass Pane(\||$)/.test(mm)
+    function lU(UU) {
+      return /^Patterned .+ Glass Pane(\||$)/.test(UU)
     }
 
-    function Sm(mm) {
-      const xm = mm === nm ? 0 : 2;
+    function RU(UU) {
+      const pU = UU === dU ? 0 : 2;
       return Array.from({
         length: 16
-      }, ((mm, Qm) => Qm << xm))
+      }, ((UU, aU) => aU << pU))
     }
 
-    function Tm(mm) {
-      const xm = Xm.d.filter(((xm, Qm) => mm >> Qm & 1));
-      return 0 === xm.length ? "none" : xm.join("_")
+    function FU(UU) {
+      const pU = cU.d.filter(((pU, aU) => UU >> aU & 1));
+      return 0 === pU.length ? "none" : pU.join("_")
     }
 
-    function rm(mm) {
-      return mm === nm ? "z" : "x"
+    function PU(UU) {
+      return UU === dU ? "z" : "x"
     }
 
-    function dm(mm, xm, Qm, am) {
-      if (xm === Ym) {
-        if (! function(mm) {
-            return 0 === (-64 & mm) && ym.includes(mm & cm)
-          }(Qm)) throw new Error(`Glass pane joins ${Qm} are no corner`);
-        return function(mm, xm, Qm) {
-          const am = `${mm}|meta|arms|${Tm(xm)}`;
-          return void 0 !== Qm && tm(xm, Qm) ? `${am}|${rm(Qm)}` : am
-        }(mm, Qm, am)
+    function IU(UU, pU, aU) {
+      const EU = `${UU}|meta|arms|${FU(pU)}`;
+      return void 0 !== aU && rU(pU, aU) ? `${EU}|${PU(aU)}` : EU
+    }
+
+    function ZU(UU) {
+      return 0 === (-64 & UU) && vU.includes(UU & hU)
+    }
+
+    function xU(UU, pU, aU, EU) {
+      if (pU === sU) {
+        if (!ZU(aU)) throw new Error(`Glass pane joins ${aU} are no corner`);
+        return IU(UU, aU, EU)
       }
-      const Xm = Am(xm);
-      if (0 !== (Qm & ~Xm)) throw new Error(`Glass pane joins ${Qm} leave its plane`);
-      return xm === nm && Qm === Xm ? mm : `${mm}|meta|${rm(xm)}|${Tm(Qm)}`
+      const cU = fU(pU);
+      if (0 !== (aU & ~cU)) throw new Error(`Glass pane joins ${aU} leave its plane`);
+      return pU === dU && aU === cU ? UU : `${UU}|meta|${PU(pU)}|${FU(aU)}`
     }
 
-    function sm(mm, xm) {
-      return xm === nm ? mm : `${mm}|meta|x`
+    function zU(UU, pU) {
+      return pU === dU ? UU : `${UU}|meta|x`
     }
-    const Gm = {
-      [nm]: [0, 0, 7 / 16, 1, 1, 9 / 16],
-      [Om]: [7 / 16, 0, 0, 9 / 16, 1, 1]
+    const BU = {
+      [dU]: [0, 0, 7 / 16, 1, 1, 9 / 16],
+      [XU]: [7 / 16, 0, 0, 9 / 16, 1, 1]
     };
 
-    function fm(mm) {
-      const xm = (mm, xm) => [mm ? 0 : 7 / 16, xm ? 1 : 9 / 16],
-        [Qm, am] = xm(0 !== (1 & mm), 0 !== (2 & mm)),
-        [Xm, Om] = xm(0 !== (16 & mm), 0 !== (32 & mm));
-      return [Qm, 0, 7 / 16, am, 1, 9 / 16, 7 / 16, 0, Xm, 9 / 16, 1, Om]
+    function uU(UU) {
+      const pU = (UU, pU) => [UU ? 0 : 7 / 16, pU ? 1 : 9 / 16],
+        [aU, EU] = pU(0 !== (1 & UU), 0 !== (2 & UU)),
+        [cU, XU] = pU(0 !== (16 & UU), 0 !== (32 & UU));
+      return [aU, 0, 7 / 16, EU, 1, 9 / 16, 7 / 16, 0, cU, 9 / 16, 1, XU]
     }
-    const hm = new Map(ym.map((mm => [mm, fm(mm)]))),
-      Um = [0, 4, 8, 12];
+    const YU = new Map(vU.map((UU => [UU, uU(UU)]))),
+      NU = [0, 4, 8, 12];
 
-    function Nm(mm) {
-      if ("string" !== typeof mm.textureInfo) throw new Error("A glass pane's glass needs one texture");
-      return `${mm.textureInfo}_pane`
+    function LU(UU) {
+      if ("string" !== typeof UU.textureInfo) throw new Error("A glass pane's glass needs one texture");
+      return `${UU.textureInfo}_pane`
     }
-    const wm = new WeakMap;
+    const GU = new WeakMap;
 
-    function Im(mm, xm) {
-      const Qm = wm.get(xm);
-      if (void 0 !== Qm) return Qm;
-      const Xm = {
+    function SU(UU, pU) {
+      const aU = GU.get(pU);
+      if (void 0 !== aU) return aU;
+      const cU = {
         displayName: {
-          translationKey: `item:${(0,am.jd)(mm)}`
+          translationKey: `item:${(0,EU.Ed)(UU)}`
         },
-        ttb: xm.ttb,
-        textureInfo: xm.textureInfo,
-        itemTexture: Nm(xm),
+        ttb: pU.ttb,
+        textureInfo: pU.textureInfo,
+        itemTexture: LU(pU),
         transTex: !0,
-        harvestType: xm.harvestType,
-        soundType: xm.soundType,
+        harvestType: pU.harvestType,
+        soundType: pU.soundType,
         twoDBlockItem: !0,
         heldItemScale: .5
       };
-      return wm.set(xm, Xm), Xm
+      return GU.set(pU, cU), cU
     }
 
-    function Em(mm) {
-      const xm = {};
-      for (const [Qm, am] of Object.entries(mm)) {
-        const mm = Zm(Qm),
-          Xm = Im(mm, am);
-        xm[mm] = {
-          ...Xm,
-          pE: Gm[nm]
+    function iU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) {
+        const UU = WU(aU),
+          cU = SU(UU, EU);
+        pU[UU] = {
+          ...cU,
+          lN: BU[dU]
         };
-        for (const Qm of [nm, Om])
-          for (const am of Sm(Qm)) {
-            const Om = dm(mm, Qm, am);
-            Om !== mm && (xm[Om] = {
-              ...Xm,
-              pE: Gm[Qm]
+        for (const aU of [dU, XU])
+          for (const EU of RU(aU)) {
+            const XU = xU(UU, aU, EU);
+            XU !== UU && (pU[XU] = {
+              ...cU,
+              lN: BU[aU]
             })
           }
       }
-      return xm
+      return pU
     }
 
-    function Bm(mm) {
-      const xm = {};
-      for (const [Qm, am] of Object.entries(mm)) {
-        const mm = Zm(Qm),
-          Xm = Im(mm, am);
-        xm[mm] = {
-          ...Xm,
-          pE: Gm[nm]
-        }, xm[sm(mm, Om)] = {
-          ...Xm,
-          pE: Gm[Om]
+    function jU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) {
+        const UU = WU(aU),
+          cU = SU(UU, EU);
+        pU[UU] = {
+          ...cU,
+          lN: BU[dU]
+        }, pU[zU(UU, XU)] = {
+          ...cU,
+          lN: BU[XU]
         }
       }
-      return xm
+      return pU
     }
 
-    function pm(mm, xm, Qm) {
-      const am = {};
-      for (const [Xm, Om] of Object.entries(mm)) {
-        const mm = Zm(Xm),
-          nm = Im(mm, Om);
-        for (const Om of xm)
-          for (const xm of km(Xm) ? [0] : Um) {
-            am[dm(mm, Ym, Om | xm, null === Qm || void 0 === Qm ? void 0 : Qm(Om))] = {
-              ...nm,
-              pE: hm.get(Om)
+    function eU(UU, pU, aU) {
+      const EU = {};
+      for (const [cU, XU] of Object.entries(UU)) {
+        const UU = WU(cU),
+          dU = SU(UU, XU);
+        for (const XU of pU)
+          for (const pU of qU(cU) ? [0] : NU) {
+            EU[xU(UU, sU, XU | pU, null === aU || void 0 === aU ? void 0 : aU(XU))] = {
+              ...dU,
+              lN: YU.get(XU)
             }
           }
       }
-      return am
+      return EU
     }
 
-    function lm(mm, xm) {
+    function QU(UU, pU) {
       return {
-        ...pm(mm, ym),
-        ...pm(xm, ym)
+        ...eU(UU, vU),
+        ...eU(pU, vU)
       }
     }
 
-    function Mm(mm, xm) {
-      const Qm = mm => gm(Dm(mm));
+    function tU(UU, pU) {
+      const aU = UU => HU(VU(UU));
       return {
-        ...pm(mm, Pm, Qm),
-        ...pm(xm, Pm, Qm)
+        ...eU(UU, CU, aU),
+        ...eU(pU, CU, aU)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

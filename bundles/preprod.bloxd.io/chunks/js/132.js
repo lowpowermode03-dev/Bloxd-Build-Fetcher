@@ -1,368 +1,368 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  10837: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Vm,
-      i: () => Dm,
-      l: () => tm,
-      p: () => bm,
-      q: () => um
+  10997: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => KU,
+      e: () => VU,
+      g: () => rU,
+      i: () => MU,
+      j: () => bU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1469),
-      nm = Qm(2762),
-      gm = Qm(1835),
-      Ym = Qm(3758),
-      cm = Qm(2653),
-      Km = Qm(10845),
-      ym = Qm(10848),
-      em = Qm(10850),
-      Fm = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1609),
+      dU = aU(2820),
+      HU = aU(1932),
+      sU = aU(3787),
+      hU = aU(2716),
+      DU = aU(11003),
+      vU = aU(11005),
+      AU = aU(11012),
+      nU = aU(1455);
 
-    function bm(mm) {
-      var xm;
+    function MU(UU) {
+      var pU;
       let {
-        report: Qm,
-        group: am
-      } = mm;
-      const Xm = null === (xm = Qm.teamLabels) || void 0 === xm ? void 0 : xm[am.team];
-      return (0, Fm.jsxs)("span", {
+        report: aU,
+        group: EU
+      } = UU;
+      const cU = null === (pU = aU.teamLabels) || void 0 === pU ? void 0 : pU[EU.team];
+      return (0, nU.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === am.colour ? void 0 : (0, em.e)(am.colour)
+          "--teamColour": null === EU.colour ? void 0 : (0, AU.b)(EU.colour)
         },
-        children: [void 0 !== Xm && (0, Fm.jsx)(cm.b, {
-          text: Xm
-        }), void 0 === Xm && am.team]
+        children: [void 0 !== cU && (0, nU.jsx)(hU.c, {
+          text: cU
+        }), void 0 === cU && EU.team]
       })
     }
 
-    function Vm(mm) {
+    function KU(UU) {
       let {
-        row: xm
-      } = mm;
+        row: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return xm.isMvp || xm.isSvp ? (0, Fm.jsx)("span", {
-        className: Xm()("PostMatchTag", xm.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Qm(xm.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: aU
+      } = (0, XU.J)();
+      return pU.isMvp || pU.isSvp ? (0, nU.jsx)("span", {
+        className: cU()("PostMatchTag", pU.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: aU(pU.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function Dm(mm) {
+    function VU(UU) {
       let {
-        row: xm
-      } = mm;
+        row: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return !0 !== xm.left ? null : (0, Fm.jsx)("span", {
+        t: aU
+      } = (0, XU.J)();
+      return !0 !== pU.left ? null : (0, nU.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Qm("postMatch:left")
+        children: aU("postMatch:left")
       })
     }
 
-    function um(mm) {
+    function bU(UU) {
       let {
-        row: xm
-      } = mm;
+        row: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return xm.isViewer ? (0, Fm.jsx)("span", {
+        t: aU
+      } = (0, XU.J)();
+      return pU.isViewer ? (0, nU.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Qm("postMatch:you")
+        children: aU("postMatch:you")
       }) : null
     }
-    const Pm = 6;
+    const CU = 6;
 
-    function tm(mm) {
+    function rU(UU) {
       let {
-        view: xm,
-        lobbyOutfits: Qm
-      } = mm;
-      const am = xm.groups.flatMap((mm => {
-        if (xm.report.teams || mm.rows.length <= Pm) return [{
-          key: mm.team,
-          group: mm
+        view: pU,
+        lobbyOutfits: aU
+      } = UU;
+      const EU = pU.groups.flatMap((UU => {
+        if (pU.report.teams || UU.rows.length <= CU) return [{
+          key: UU.team,
+          group: UU
         }];
-        const Qm = Math.ceil(mm.rows.length / 2);
+        const aU = Math.ceil(UU.rows.length / 2);
         return [{
-          key: `${mm.team}-1`,
+          key: `${UU.team}-1`,
           group: {
-            ...mm,
-            rows: mm.rows.slice(0, Qm)
+            ...UU,
+            rows: UU.rows.slice(0, aU)
           }
         }, {
-          key: `${mm.team}-2`,
+          key: `${UU.team}-2`,
           group: {
-            ...mm,
-            rows: mm.rows.slice(Qm)
+            ...UU,
+            rows: UU.rows.slice(aU)
           }
         }]
       }));
-      return (0, Fm.jsx)("div", {
-        className: Xm()("PostMatchScoreboard", {
-          SingleTable: 1 === am.length
+      return (0, nU.jsx)("div", {
+        className: cU()("PostMatchScoreboard", {
+          SingleTable: 1 === EU.length
         }),
-        children: am.map((mm => (0, Fm.jsx)(Jm, {
-          view: xm,
-          group: mm.group,
-          lobbyOutfits: Qm
-        }, mm.key)))
+        children: EU.map((UU => (0, nU.jsx)(TU, {
+          view: pU,
+          group: UU.group,
+          lobbyOutfits: aU
+        }, UU.key)))
       })
     }
 
-    function Jm(mm) {
-      var xm;
+    function TU(UU) {
+      var pU;
       let {
-        view: Qm,
-        group: am,
-        lobbyOutfits: cm
-      } = mm;
+        view: aU,
+        group: EU,
+        lobbyOutfits: hU
+      } = UU;
       const {
-        t: em
-      } = (0, Om.A)(), Pm = (0, nm.f)("players", Km.c), tm = cm ? Pm : Km.c, {
-        columns: Jm
-      } = Qm.report, Am = !Qm.report.teams;
-      return (0, Fm.jsxs)("table", {
-        className: Xm()("PostMatchTable", {
-          Won: am.won
+        t: AU
+      } = (0, XU.J)(), CU = (0, dU.f)("players", DU.b), rU = hU ? CU : DU.b, {
+        columns: TU
+      } = aU.report, fU = !aU.report.teams;
+      return (0, nU.jsxs)("table", {
+        className: cU()("PostMatchTable", {
+          Won: EU.won
         }),
         style: {
-          "--teamColour": null !== (xm = am.colour) && void 0 !== xm ? xm : void 0
+          "--teamColour": null !== (pU = EU.colour) && void 0 !== pU ? pU : void 0
         },
-        children: [(0, Fm.jsx)("thead", {
-          children: (0, Fm.jsxs)("tr", {
-            children: [(0, Fm.jsxs)("th", {
+        children: [(0, nU.jsx)("thead", {
+          children: (0, nU.jsxs)("tr", {
+            children: [(0, nU.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [Am && em("postMatch:player"), !Am && (0, Fm.jsxs)("span", {
+              children: [fU && AU("postMatch:player"), !fU && (0, nU.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, Fm.jsx)(bm, {
-                  report: Qm.report,
-                  group: am
-                }), am.won && (0, Fm.jsx)(gm.d, {
+                children: [(0, nU.jsx)(MU, {
+                  report: aU.report,
+                  group: EU
+                }), EU.won && (0, nU.jsx)(HU.d, {
                   name: "trophy"
                 })]
               })]
-            }), Jm.map((mm => (0, Fm.jsx)("th", {
-              children: (0, Fm.jsx)(ym.d, {
-                column: mm
+            }), TU.map((UU => (0, nU.jsx)("th", {
+              children: (0, nU.jsx)(vU.d, {
+                column: UU
               })
-            }, mm.key)))]
+            }, UU.key)))]
           })
-        }), (0, Fm.jsx)("tbody", {
-          children: am.rows.map((mm => {
-            const xm = (0, Km.r)(mm, tm.byId);
-            return (0, Fm.jsxs)("tr", {
-              className: Xm()({
-                IsLocal: mm.isLocal,
-                Won: mm.won,
-                Left: !0 === mm.left
+        }), (0, nU.jsx)("tbody", {
+          children: EU.rows.map((UU => {
+            const pU = (0, DU.o)(UU, rU.byId);
+            return (0, nU.jsxs)("tr", {
+              className: cU()({
+                IsLocal: UU.isLocal,
+                Won: UU.won,
+                Left: !0 === UU.left
               }),
-              children: [(0, Fm.jsx)("td", {
+              children: [(0, nU.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, Fm.jsxs)("div", {
+                children: (0, nU.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [Am && (0, Fm.jsx)("span", {
+                  children: [fU && (0, nU.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, Km.n)(mm)
-                  }), (0, Fm.jsx)("span", {
+                    children: (0, DU.n)(UU)
+                  }), (0, nU.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: xm && (0, Fm.jsx)(Ym.d, {
-                      cosmetics: xm
+                    children: pU && (0, nU.jsx)(sU.e, {
+                      cosmetics: pU
                     })
-                  }), (0, Fm.jsx)("span", {
+                  }), (0, nU.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: mm.name
-                  }), (0, Fm.jsx)(um, {
-                    row: mm
-                  }), (0, Fm.jsx)(Vm, {
-                    row: mm
-                  }), (0, Fm.jsx)(Dm, {
-                    row: mm
+                    children: UU.name
+                  }), (0, nU.jsx)(bU, {
+                    row: UU
+                  }), (0, nU.jsx)(KU, {
+                    row: UU
+                  }), (0, nU.jsx)(VU, {
+                    row: UU
                   })]
                 })
-              }), Jm.map((xm => {
-                var Qm;
-                return (0, Fm.jsx)("td", {
-                  children: null !== (Qm = mm.stats[xm.key]) && void 0 !== Qm ? Qm : 0
-                }, xm.key)
+              }), TU.map((pU => {
+                var aU;
+                return (0, nU.jsx)("td", {
+                  children: null !== (aU = UU.stats[pU.key]) && void 0 !== aU ? aU : 0
+                }, pU.key)
               }))]
-            }, mm.index)
+            }, UU.index)
           }))
         })]
       })
     }
   },
-  10848: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym
+  11005: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU
     });
-    var am = Qm(1835),
-      Xm = Qm(2873),
-      Om = Qm(2653),
-      nm = Qm(1375);
+    var EU = aU(1932),
+      cU = aU(2926),
+      XU = aU(2716),
+      dU = aU(1455);
 
-    function gm(mm) {
+    function HU(UU) {
       let {
-        column: xm
-      } = mm;
-      const Qm = xm.icon;
-      return void 0 === Qm ? null : "item" in Qm ? (0, nm.jsx)("span", {
+        column: pU
+      } = UU;
+      const aU = pU.icon;
+      return void 0 === aU ? null : "item" in aU ? (0, dU.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, nm.jsx)(Xm.d, {
-          itemName: Qm.item,
+        children: (0, dU.jsx)(cU.d, {
+          itemName: aU.item,
           amount: 0
         })
-      }) : (0, nm.jsx)(am.d, {
+      }) : (0, dU.jsx)(EU.d, {
         className: "PostMatchStatIcon",
-        name: Qm.icon
+        name: aU.icon
       })
     }
 
-    function Ym(mm) {
+    function sU(UU) {
       let {
-        column: xm
-      } = mm;
-      return (0, nm.jsxs)("span", {
+        column: pU
+      } = UU;
+      return (0, dU.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, nm.jsx)(gm, {
-          column: xm
-        }), (0, nm.jsx)("span", {
+        children: [(0, dU.jsx)(HU, {
+          column: pU
+        }), (0, dU.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, nm.jsx)(Om.b, {
-            text: xm.label
+          children: (0, dU.jsx)(XU.c, {
+            text: pU.label
           })
         })]
       })
     }
   },
-  10828: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Dm,
-      f: () => um
+  10995: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => VU,
+      d: () => bU
     });
-    var am = Qm(10837),
-      Xm = Qm(54),
-      Om = Qm(1349),
-      nm = Qm.n(Om),
-      gm = Qm(2762),
-      Ym = Qm(1835),
-      cm = Qm(3758),
-      Km = Qm(2653),
-      ym = Qm(10845),
-      em = Qm(10848),
-      Fm = Qm(2325),
-      bm = Qm(1375);
+    var EU = aU(10997),
+      cU = aU(76),
+      XU = aU(1423),
+      dU = aU.n(XU),
+      HU = aU(2820),
+      sU = aU(1932),
+      hU = aU(3787),
+      DU = aU(2716),
+      vU = aU(11003),
+      AU = aU(11005),
+      nU = aU(2378),
+      MU = aU(1455);
 
-    function Vm(mm) {
+    function KU(UU) {
       let {
-        view: xm,
-        lobbyOutfits: Qm
-      } = mm;
-      const Om = (0, gm.f)("players", ym.c),
-        Vm = Qm ? Om : ym.c,
-        Dm = xm.advanced,
-        [um, Pm] = (0, Xm.useState)((() => new Set)),
-        tm = xm.groups.flatMap((mm => mm.rows)),
-        Jm = (0, Xm.useRef)(null),
+        view: pU,
+        lobbyOutfits: aU
+      } = UU;
+      const XU = (0, HU.f)("players", vU.b),
+        KU = aU ? XU : vU.b,
+        VU = pU.advanced,
+        [bU, CU] = (0, cU.useState)((() => new Set)),
+        rU = pU.groups.flatMap((UU => UU.rows)),
+        TU = (0, cU.useRef)(null),
         {
-          after: Am
-        } = (0, Fm.i)(Jm, "x");
-      return (0, bm.jsx)("div", {
-        ref: Jm,
-        className: nm()("PostMatchAdvanced", {
-          MoreRight: Am
+          after: fU
+        } = (0, nU.i)(TU, "x");
+      return (0, MU.jsx)("div", {
+        ref: TU,
+        className: dU()("PostMatchAdvanced", {
+          MoreRight: fU
         }),
-        children: (0, bm.jsxs)("table", {
+        children: (0, MU.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, bm.jsx)("thead", {
-            children: (0, bm.jsxs)("tr", {
-              children: [(0, bm.jsx)("th", {
+          children: [(0, MU.jsx)("thead", {
+            children: (0, MU.jsxs)("tr", {
+              children: [(0, MU.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), tm.map((mm => {
-                var xm;
-                const Qm = (0, ym.r)(mm, Vm.byId);
-                return (0, bm.jsxs)("th", {
-                  className: nm()("PostMatchAdvancedPlayer", {
-                    IsLocal: mm.isLocal,
-                    Left: !0 === mm.left
+              }), rU.map((UU => {
+                var pU;
+                const aU = (0, vU.o)(UU, KU.byId);
+                return (0, MU.jsxs)("th", {
+                  className: dU()("PostMatchAdvancedPlayer", {
+                    IsLocal: UU.isLocal,
+                    Left: !0 === UU.left
                   }),
                   style: {
-                    "--teamColour": null !== (xm = mm.colour) && void 0 !== xm ? xm : void 0
+                    "--teamColour": null !== (pU = UU.colour) && void 0 !== pU ? pU : void 0
                   },
-                  children: [(0, bm.jsx)("span", {
+                  children: [(0, MU.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Qm && (0, bm.jsx)(cm.d, {
-                      cosmetics: Qm
+                    children: aU && (0, MU.jsx)(hU.e, {
+                      cosmetics: aU
                     })
-                  }), (0, bm.jsx)("span", {
+                  }), (0, MU.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: mm.name
-                  }), (0, bm.jsx)(am.q, {
-                    row: mm
-                  }), (0, bm.jsx)(am.e, {
-                    row: mm
-                  }), (0, bm.jsx)(am.i, {
-                    row: mm
+                    children: UU.name
+                  }), (0, MU.jsx)(EU.j, {
+                    row: UU
+                  }), (0, MU.jsx)(EU.c, {
+                    row: UU
+                  }), (0, MU.jsx)(EU.e, {
+                    row: UU
                   })]
-                }, mm.index)
+                }, UU.index)
               }))]
             })
-          }), (0, bm.jsx)("tbody", {
-            children: Dm.map((mm => {
-              const xm = um.has(mm.key);
-              return (0, bm.jsxs)(Xm.Fragment, {
-                children: [(0, bm.jsx)("tr", {
+          }), (0, MU.jsx)("tbody", {
+            children: VU.map((UU => {
+              const pU = bU.has(UU.key);
+              return (0, MU.jsxs)(cU.Fragment, {
+                children: [(0, MU.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, bm.jsx)("th", {
-                    colSpan: tm.length + 1,
-                    children: (0, bm.jsxs)("button", {
+                  children: (0, MU.jsx)("th", {
+                    colSpan: rU.length + 1,
+                    children: (0, MU.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !xm,
+                      "aria-expanded": !pU,
                       onClick: () => {
-                        const Qm = new Set(um);
-                        xm ? Qm.delete(mm.key) : Qm.add(mm.key), Pm(Qm)
+                        const aU = new Set(bU);
+                        pU ? aU.delete(UU.key) : aU.add(UU.key), CU(aU)
                       },
-                      children: [(0, bm.jsx)(Ym.d, {
+                      children: [(0, MU.jsx)(sU.d, {
                         name: "angle-down",
-                        className: nm()("PostMatchAdvancedChevron", {
-                          Folded: xm
+                        className: dU()("PostMatchAdvancedChevron", {
+                          Folded: pU
                         })
-                      }), (0, bm.jsx)(Km.b, {
-                        text: mm.label
+                      }), (0, MU.jsx)(DU.c, {
+                        text: UU.label
                       })]
                     })
                   })
-                }), !xm && mm.columns.map((mm => (0, bm.jsxs)("tr", {
-                  children: [(0, bm.jsx)("th", {
+                }), !pU && UU.columns.map((UU => (0, MU.jsxs)("tr", {
+                  children: [(0, MU.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, bm.jsx)(em.d, {
-                      column: mm
+                    children: (0, MU.jsx)(AU.d, {
+                      column: UU
                     })
-                  }), tm.map((xm => {
-                    var Qm;
-                    return (0, bm.jsx)("td", {
-                      className: nm()({
-                        IsLocal: xm.isLocal,
-                        Left: !0 === xm.left
+                  }), rU.map((pU => {
+                    var aU;
+                    return (0, MU.jsx)("td", {
+                      className: dU()({
+                        IsLocal: pU.isLocal,
+                        Left: !0 === pU.left
                       }),
-                      children: (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0).toLocaleString()
-                    }, xm.index)
+                      children: (null !== (aU = pU.stats[UU.key]) && void 0 !== aU ? aU : 0).toLocaleString()
+                    }, pU.index)
                   }))]
-                }, mm.key)))]
-              }, mm.key)
+                }, UU.key)))]
+              }, UU.key)
             }))
           })]
         })
       })
     }
-    const Dm = {
+    const VU = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,85 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function um(mm) {
+    function bU(UU) {
       let {
-        report: xm,
-        view: Qm,
-        advancedOpen: Xm,
-        lobbyOutfits: Om = !0
-      } = mm;
-      return (0, bm.jsxs)("div", {
+        report: pU,
+        view: aU,
+        advancedOpen: cU,
+        lobbyOutfits: XU = !0
+      } = UU;
+      return (0, MU.jsxs)("div", {
         className: "PostMatchBody",
-        children: [Xm && (0, bm.jsx)(Vm, {
-          view: Qm,
-          lobbyOutfits: Om
-        }), !Xm && xm.columns.length > 0 && (0, bm.jsx)(am.l, {
-          view: Qm,
-          lobbyOutfits: Om
+        children: [cU && (0, MU.jsx)(KU, {
+          view: aU,
+          lobbyOutfits: XU
+        }), !cU && pU.columns.length > 0 && (0, MU.jsx)(EU.g, {
+          view: aU,
+          lobbyOutfits: XU
         })]
       })
     }
   },
-  10845: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => ym,
-      e: () => Dm,
-      i: () => em,
-      k: () => gm,
-      l: () => cm,
-      n: () => Km,
-      r: () => Fm,
-      s: () => um,
-      v: () => Vm,
-      w: () => nm
+  11003: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => AU,
+      c: () => bU,
+      g: () => nU,
+      i: () => HU,
+      k: () => DU,
+      n: () => vU,
+      o: () => MU,
+      s: () => CU,
+      u: () => VU,
+      v: () => dU
     });
-    var am = Qm(135),
-      Xm = Qm(7844);
-    const Om = 4;
+    var EU = aU(153),
+      cU = aU(7992);
+    const XU = 4;
 
-    function nm(mm) {
-      return Math.min(mm.winners.length, Om)
+    function dU(UU) {
+      return Math.min(UU.winners.length, XU)
     }
 
-    function gm(mm, xm) {
-      var Qm;
-      let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Om = new Set(mm.winnerIndices),
-        nm = new Set(mm.svpIndices),
-        gm = mm.players.map(((Qm, gm) => {
-          var Ym;
+    function HU(UU, pU) {
+      var aU;
+      let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const XU = new Set(UU.winnerIndices),
+        dU = new Set(UU.svpIndices),
+        HU = UU.players.map(((aU, HU) => {
+          var sU;
           return {
-            ...Qm,
-            index: gm,
-            isLocal: null !== xm && Qm.id === xm,
-            isViewer: null !== Xm && Xm !== xm && Qm.id === Xm,
-            won: Om.has(gm),
-            isMvp: mm.mvpIndex === gm,
-            isSvp: nm.has(gm),
-            colour: mm.teams && null !== Qm.team && null !== (Ym = (0, am.Z)(Qm.team)) && void 0 !== Ym ? Ym : null
+            ...aU,
+            index: HU,
+            isLocal: null !== pU && aU.id === pU,
+            isViewer: null !== cU && cU !== pU && aU.id === cU,
+            won: XU.has(HU),
+            isMvp: UU.mvpIndex === HU,
+            isSvp: dU.has(HU),
+            colour: UU.teams && null !== aU.team && null !== (sU = (0, EU.kb)(aU.team)) && void 0 !== sU ? sU : null
           }
         })),
-        cm = null !== (Qm = gm.find((mm => mm.isLocal))) && void 0 !== Qm ? Qm : null,
-        Km = mm.teams ? function(mm) {
-          const xm = new Map;
-          for (const am of mm) {
-            var Qm;
-            const mm = null !== (Qm = am.team) && void 0 !== Qm ? Qm : "";
-            let Xm = xm.get(mm);
-            void 0 === Xm && (Xm = {
-              team: mm,
-              colour: am.colour,
-              won: !1,
-              rows: []
-            }, xm.set(mm, Xm)), Xm.won ||= am.won, Xm.rows.push(am)
-          }
-          return [...xm.values()]
-        }(gm) : [{
+        DU = null !== (aU = HU.find((UU => UU.isLocal))) && void 0 !== aU ? aU : null,
+        vU = UU.teams ? hU(HU) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: gm
+          rows: HU
         }];
       return {
-        report: mm,
-        result: Ym(mm, cm),
-        rows: gm,
-        local: cm,
-        groups: Km,
-        winners: gm.filter((mm => mm.won && !0 !== mm.left)),
-        winningGroup: mm.teams ? Km.find((mm => mm.won)) : void 0,
-        advanced: bm(mm, gm)
+        report: UU,
+        result: sU(UU, DU),
+        rows: HU,
+        local: DU,
+        groups: vU,
+        winners: HU.filter((UU => UU.won && !0 !== UU.left)),
+        winningGroup: UU.teams ? vU.find((UU => UU.won)) : void 0,
+        advanced: KU(UU, HU)
       }
     }
 
-    function Ym(mm, xm) {
-      switch (mm.outcome) {
+    function sU(UU, pU) {
+      switch (UU.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +456,124 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === xm ? "over" : xm.won ? "victory" : "defeat"
+          return null === pU ? "over" : pU.won ? "victory" : "defeat"
       }
     }
 
-    function cm(mm) {
-      return mm.players.some((mm => null !== mm.place))
+    function hU(UU) {
+      const pU = new Map;
+      for (const EU of UU) {
+        var aU;
+        const UU = null !== (aU = EU.team) && void 0 !== aU ? aU : "";
+        let cU = pU.get(UU);
+        void 0 === cU && (cU = {
+          team: UU,
+          colour: EU.colour,
+          won: !1,
+          rows: []
+        }, pU.set(UU, cU)), cU.won ||= EU.won, cU.rows.push(EU)
+      }
+      return [...pU.values()]
     }
 
-    function Km(mm) {
-      var xm;
-      return !0 === mm.left ? mm.index + 1 : null !== (xm = mm.place) && void 0 !== xm ? xm : mm.index + 1
+    function DU(UU) {
+      return UU.players.some((UU => null !== UU.place))
     }
-    const ym = {
+
+    function vU(UU) {
+      var pU;
+      return !0 === UU.left ? UU.index + 1 : null !== (pU = UU.place) && void 0 !== pU ? pU : UU.index + 1
+    }
+    const AU = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function em(mm, xm) {
-      var Qm, am;
-      const Om = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-      return Om ? Object.entries((0, Xm.m)(Om)) : null !== (am = mm.cosmetics) && void 0 !== am ? am : []
+    function nU(UU, pU) {
+      var aU, EU;
+      const XU = null === (aU = pU[UU.id]) || void 0 === aU ? void 0 : aU.cosmetics;
+      return XU ? Object.entries((0, cU.p)(XU)) : null !== (EU = UU.cosmetics) && void 0 !== EU ? EU : []
     }
 
-    function Fm(mm, xm) {
-      var Qm;
-      const am = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-      return am || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
+    function MU(UU, pU) {
+      var aU;
+      const EU = null === (aU = pU[UU.id]) || void 0 === aU ? void 0 : aU.cosmetics;
+      return EU || (void 0 !== UU.cosmetics ? Object.fromEntries(UU.cosmetics) : void 0)
     }
 
-    function bm(mm, xm) {
-      return mm.advanced.map((mm => ({
-        ...mm,
-        columns: mm.columns.filter((mm => xm.some((xm => {
-          var Qm;
-          return 0 !== (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0)
+    function KU(UU, pU) {
+      return UU.advanced.map((UU => ({
+        ...UU,
+        columns: UU.columns.filter((UU => pU.some((pU => {
+          var aU;
+          return 0 !== (null !== (aU = pU.stats[UU.key]) && void 0 !== aU ? aU : 0)
         }))))
-      }))).filter((mm => mm.columns.length > 0))
+      }))).filter((UU => UU.columns.length > 0))
     }
 
-    function Vm(mm) {
-      var xm;
-      const Qm = null === (xm = mm.winningGroup) || void 0 === xm ? void 0 : xm.rows;
-      return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Qm || void 0 === Qm ? void 0 : Qm.length) && !0 !== Qm[0].left ? Qm[0] : void 0
+    function VU(UU) {
+      var pU;
+      const aU = null === (pU = UU.winningGroup) || void 0 === pU ? void 0 : pU.rows;
+      return UU.groups.every((UU => 1 === UU.rows.length)) && 1 === (null === aU || void 0 === aU ? void 0 : aU.length) && !0 !== aU[0].left ? aU[0] : void 0
     }
-    const Dm = 3e3;
+    const bU = 3e3;
 
-    function um(mm) {
-      return "coop" !== mm.outcome
+    function CU(UU) {
+      return "coop" !== UU.outcome
     }
   },
-  10850: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym,
-      g: () => cm
+  11012: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => sU,
+      e: () => hU
     });
-    var am = Qm(8563);
-    const Xm = "#35436e",
-      Om = 3,
-      nm = "#35436e",
-      gm = 4.5;
+    var EU = aU(8700);
+    const cU = "#35436e",
+      XU = 3,
+      dU = "#35436e",
+      HU = 4.5;
 
-    function Ym(mm) {
-      return Km(mm, Xm, Om)
+    function sU(UU) {
+      return DU(UU, cU, XU)
     }
 
-    function cm(mm) {
-      return Km(mm, nm, gm)
+    function hU(UU) {
+      return DU(UU, dU, HU)
     }
 
-    function Km(mm, xm, Qm) {
-      const Xm = ym((0, am.e)(xm)),
-        Om = mm => {
-          return xm = ym(mm), am = Xm, (Math.max(xm, am) + .05) / (Math.min(xm, am) + .05) >= Qm;
-          var xm, am
+    function DU(UU, pU, aU) {
+      const cU = vU((0, EU.e)(pU)),
+        XU = UU => {
+          return pU = vU(UU), EU = cU, (Math.max(pU, EU) + .05) / (Math.min(pU, EU) + .05) >= aU;
+          var pU, EU
         },
-        nm = (0, am.e)(mm);
-      if (Om(nm)) return mm;
-      for (let gm = 5; gm < 100; gm += 5) {
-        const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
-        if (Om(mm)) return (0, am.g)(mm)
+        dU = (0, EU.e)(UU);
+      if (XU(dU)) return UU;
+      for (let HU = 5; HU < 100; HU += 5) {
+        const UU = (0, EU.e)((0, EU.i)(dU.map((UU => UU + (255 - UU) * HU / 100))));
+        if (XU(UU)) return (0, EU.i)(UU)
       }
       return "#ffffff"
     }
 
-    function ym(mm) {
-      const [xm, Qm, am] = mm.map((mm => {
-        const xm = mm / 255;
-        return xm <= .03928 ? xm / 12.92 : ((xm + .055) / 1.055) ** 2.4
+    function vU(UU) {
+      const [pU, aU, EU] = UU.map((UU => {
+        const pU = UU / 255;
+        return pU <= .03928 ? pU / 12.92 : ((pU + .055) / 1.055) ** 2.4
       }));
-      return .2126 * xm + .7152 * Qm + .0722 * am
+      return .2126 * pU + .7152 * aU + .0722 * EU
     }
   },
-  10882: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      g: () => Om
+  11045: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      d: () => XU
     });
-    var am = Qm(10867);
-    let Xm = {
+    var EU = aU(11029);
+    let cU = {
       open: async () => {
-        throw new Error(am.d.viewerLoadFailed.text)
+        throw new Error(EU.b.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +581,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function Om(mm) {
-      Xm = mm
+    function XU(UU) {
+      cU = UU
     }
 
-    function nm() {
-      return Xm
+    function dU() {
+      return cU
     }
   },
-  10867: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => cm,
-      l: () => Km,
-      o: () => Ym
+  11029: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      e: () => hU,
+      g: () => DU,
+      k: () => sU
     });
-    var am = Qm(23);
-    const Xm = 1500,
-      Om = 1e3,
-      nm = {
+    var EU = aU(31);
+    const cU = 1500,
+      XU = 1e3,
+      dU = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +708,122 @@ export const modules = {
           type: "Error"
         }
       },
-      gm = new Set(Object.values(nm).filter((mm => "Error" === mm.type)).map((mm => mm.text)));
+      HU = new Set(Object.values(dU).filter((UU => "Error" === UU.type)).map((UU => UU.text)));
 
-    function Ym(mm) {
-      return mm instanceof Error && gm.has(mm.message) ? mm.message : void 0
+    function sU(UU) {
+      return UU instanceof Error && HU.has(UU.message) ? UU.message : void 0
     }
 
-    function cm(mm) {
-      am.k.LK("hideBottomMessage", mm.text)
+    function hU(UU) {
+      EU.n.Ov("hideBottomMessage", UU.text)
     }
 
-    function Km(mm) {
-      var xm;
-      const Qm = null !== (xm = mm.timeoutMs) && void 0 !== xm ? xm : "Error" === mm.type ? Xm : Om;
-      am.k.LK("showBottomMessage", {
-        message: mm.text,
-        timeoutLength: Qm,
-        type: mm.type
+    function DU(UU) {
+      var pU;
+      const aU = null !== (pU = UU.timeoutMs) && void 0 !== pU ? pU : "Error" === UU.type ? cU : XU;
+      EU.n.Ov("showBottomMessage", {
+        message: UU.text,
+        timeoutLength: aU,
+        type: UU.type
       })
     }
   },
-  8563: (mm, xm, Qm) => {
-    function am(mm) {
-      return `#${[0,1,2].map((xm=>Math.round(Math.min(255,Math.max(0,mm[xm]))).toString(16).padStart(2,"0"))).join("")}`
+  11048: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU,
+      g: () => HU,
+      i: () => hU
+    });
+    var EU = aU(11034);
+    const cU = (new TextEncoder).encode("BLXFOLLO"),
+      XU = "w",
+      dU = "m";
+
+    function HU(UU, pU) {
+      if (null === pU || !EU.c.test(pU.Uc)) return UU;
+      const aU = (new TextEncoder).encode(`${pU.whole?XU:dU}${pU.Uc}`),
+        HU = new Uint8Array(UU.length + aU.length + 1 + cU.length);
+      return HU.set(UU), HU.set(aU, UU.length), HU[UU.length + aU.length] = aU.length, HU.set(cU, UU.length + aU.length + 1), HU
     }
 
-    function Xm(mm) {
-      return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
+    function sU(UU) {
+      const pU = UU.length - cU.length - 1,
+        aU = cU.every(((aU, EU) => UU[pU + 1 + EU] === aU));
+      return pU < 0 || !aU || UU[pU] > pU ? -1 : pU
     }
-    Qm.d(xm, {
-      e: () => Xm,
-      g: () => am
+
+    function hU(UU) {
+      const pU = sU(UU);
+      return pU < 0 ? UU : UU.subarray(0, pU - UU[pU])
+    }
+
+    function DU(UU) {
+      const pU = sU(UU);
+      if (pU < 0) return null;
+      const aU = (new TextDecoder).decode(UU.subarray(pU - UU[pU], pU)),
+        cU = aU.slice(1);
+      return (aU[0] === XU || aU[0] === dU) && EU.c.test(cU) ? {
+        Uc: cU,
+        whole: aU[0] === XU
+      } : null
+    }
+
+    function vU(UU, pU) {
+      var aU;
+      const EU = null !== (aU = pU.followEntityId) && void 0 !== aU ? aU : null;
+      return null !== EU ? {
+        Uc: EU,
+        whole: !0 === pU.fromStart
+      } : void 0 === pU.matchKey ? DU(UU) : null
+    }
+  },
+  8700: (UU, pU, aU) => {
+    function EU(UU) {
+      return `#${[0,1,2].map((pU=>Math.round(Math.min(255,Math.max(0,UU[pU]))).toString(16).padStart(2,"0"))).join("")}`
+    }
+
+    function cU(UU) {
+      return [parseInt(UU.slice(1, 3), 16), parseInt(UU.slice(3, 5), 16), parseInt(UU.slice(5, 7), 16)]
+    }
+    aU.d(pU, {
+      e: () => cU,
+      i: () => EU
     })
+  },
+  11034: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => DU,
+      g: () => dU,
+      k: () => cU,
+      o: () => nU
+    });
+    const EU = {
+      reason: "matchNotKept"
+    };
+
+    function cU(UU) {
+      return "object" === typeof UU && null !== UU && UU.reason === EU.reason
+    }
+    const XU = "replays/m/",
+      dU = 7776e6,
+      HU = "A-Za-z0-9_",
+      sU = new RegExp(`^${XU.replace(/\//g,"\\/")}\\d{8}\\/[${HU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+
+    function hU(UU) {
+      return "string" === typeof UU && sU.test(UU)
+    }
+    const DU = /^[0-9A-Za-z_-]{1,24}$/;
+    const vU = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${sU.source})|(${vU.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+
+    function AU(UU) {
+      return "string" === typeof UU && vU.test(UU)
+    }
+
+    function nU(UU) {
+      return hU(UU) || AU(UU)
+    }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

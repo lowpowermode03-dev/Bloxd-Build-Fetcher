@@ -1,72 +1,72 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  8578: (DD, ED, aD) => {
-    aD.d(ED, {
-      $: () => TD,
-      Ab: () => uD,
-      B: () => VD,
-      Bc: () => iD,
-      C: () => rD,
-      Cb: () => ID,
-      Dc: () => xD,
-      E: () => vE,
-      Ec: () => gD,
-      F: () => CD,
-      Fb: () => nD,
-      Gc: () => cE,
-      Ib: () => BD,
-      Ic: () => OD,
-      J: () => XD,
-      Lb: () => sD,
-      Mc: () => DE,
-      N: () => TE,
-      Oc: () => EE,
-      Pb: () => GD,
-      Q: () => jD,
-      Rb: () => ND,
-      Rc: () => oD,
-      Tc: () => LD,
-      U: () => RD,
-      Vb: () => zD,
-      Wc: () => kE,
-      Y: () => JD,
-      Yb: () => lD,
-      _b: () => hD,
-      _c: () => mD,
-      bc: () => fD,
-      bd: () => sE,
-      c: () => PD,
-      db: () => vD,
-      ec: () => YD,
-      g: () => AD,
-      gc: () => mE,
-      hb: () => cD,
-      hc: () => aE,
-      i: () => wD,
-      j: () => MD,
-      kc: () => dD,
-      lb: () => kD,
-      mc: () => UD,
-      n: () => bD,
-      o: () => WD,
-      p: () => FD,
-      pb: () => qD,
-      pc: () => ZD,
-      q: () => QD,
-      qb: () => IE,
-      sb: () => yD,
-      sc: () => pD,
-      t: () => HD,
-      vc: () => tD,
-      wb: () => SD,
-      x: () => nE,
-      yc: () => KD,
-      z: () => eD
+  8673: (UU, pU, aU) => {
+    aU.d(pU, {
+      $b: () => JU,
+      B: () => ZU,
+      Bb: () => nU,
+      Dc: () => Ep,
+      Eb: () => vU,
+      F: () => sp,
+      Fc: () => wU,
+      G: () => CU,
+      Gb: () => DU,
+      H: () => bU,
+      Ic: () => Up,
+      Jb: () => sU,
+      Kc: () => pp,
+      L: () => zU,
+      Lc: () => GU,
+      M: () => Hp,
+      Nb: () => uU,
+      Oc: () => SU,
+      Q: () => MU,
+      Qb: () => hU,
+      Qc: () => Xp,
+      Sb: () => FU,
+      Sc: () => cU,
+      Tc: () => hp,
+      U: () => LU,
+      Vb: () => RU,
+      W: () => dp,
+      Wb: () => eU,
+      X: () => VU,
+      Yb: () => tU,
+      _: () => NU,
+      ac: () => QU,
+      cb: () => YU,
+      cc: () => yU,
+      e: () => lU,
+      fc: () => cp,
+      g: () => qU,
+      gb: () => dU,
+      gc: () => ap,
+      i: () => fU,
+      jc: () => OU,
+      kb: () => HU,
+      lb: () => EU,
+      lc: () => kU,
+      m: () => WU,
+      mb: () => XU,
+      mc: () => mU,
+      oc: () => oU,
+      pb: () => BU,
+      q: () => rU,
+      qc: () => PU,
+      rc: () => IU,
+      s: () => TU,
+      tb: () => Dp,
+      uc: () => jU,
+      v: () => KU,
+      vc: () => iU,
+      xb: () => AU,
+      z: () => xU,
+      zc: () => gU
     });
-    const cD = 42,
-      mD = 33.333333333333336,
-      kD = {
+    const EU = 42,
+      cU = 33.333333333333336,
+      XU = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      TD = {
+      dU = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      vD = {
+      HU = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      nD = {
+      sU = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      sD = {
+      hU = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      ID = {
+      DU = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      uD = {
+      vU = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      yD = 22,
-      SD = {
+      AU = 22,
+      nU = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      CD = {
+      MU = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      FD = {
+      KU = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      jD = {
+      VU = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      VD = {
+      bU = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      eD = {
+      CU = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      bD = {
+      rU = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      WD = {
+      TU = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      wD = {
+      fU = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      MD = 16,
-      AD = 524288,
-      PD = 1048576,
-      ND = 8,
-      GD = 1,
-      tD = {
+      WU = 16,
+      qU = 524288,
+      lU = 1048576,
+      RU = 8,
+      FU = 1,
+      PU = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      KD = {
+      IU = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      HD = 6,
-      QD = 1,
-      rD = {
+      ZU = 6,
+      xU = 1,
+      zU = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      qD = {
+      BU = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      BD = {
+      uU = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      JD = {
+      YU = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      RD = {
+      NU = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      XD = 4,
-      oD = 4,
-      LD = 65535,
-      xD = {
+      LU = 4,
+      GU = 4,
+      SU = 65535,
+      iU = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      iD = {
+      jU = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      zD = 88,
-      fD = 0,
-      lD = 24,
-      hD = 48,
-      YD = 80,
-      UD = {
+      eU = 88,
+      QU = 0,
+      tU = 24,
+      JU = 48,
+      yU = 80,
+      kU = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      pD = {
+      oU = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      gD = {
+      gU = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      ZD = {
+      mU = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      OD = {
+      wU = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      dD = 65535,
-      DE = {
+      OU = 65535,
+      Up = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      EE = {
+      pp = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      aE = 2,
-      cE = {
+      ap = 2,
+      Ep = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      mE = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      kE = {
+      cp = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Xp = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      TE = {
+      dp = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vE = {
+      Hp = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      nE = 8,
-      sE = {
+      sp = 8,
+      hp = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,120 +688,123 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      IE = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Dp = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  39963: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => sD,
-      c: () => ID,
-      g: () => TD
+  40236: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => hU,
+      c: () => DU,
+      f: () => dU
     });
-    var cD = aD(104),
-      mD = aD(771),
-      kD = aD(6718);
+    var EU = aU(106),
+      cU = aU(840),
+      XU = aU(6844);
 
-    function TD(DD, ED, aD) {
-      if ("webgpu" === DD) return aD ? ((0, cD.seedGpuVendor)(aD), {
-        vendor: aD,
+    function dU(UU, pU, aU) {
+      if ("webgpu" === UU) return aU ? ((0, EU.seedGpuVendor)(aU), {
+        vendor: aU,
         renderer: ""
       }) : null;
       try {
-        const aD = uD(DD, ED);
-        "webgl" === DD && aD && (0, mD.v)(aD);
-        const TD = null === aD || void 0 === aD ? void 0 : aD.getExtension("WEBGL_debug_renderer_info");
-        if (aD && TD) {
-          const DD = String(aD.getParameter(TD.UNMASKED_VENDOR_WEBGL)),
-            ED = String(aD.getParameter(TD.UNMASKED_RENDERER_WEBGL));
-          return (0, cD.seedGpuVendor)(DD), (0, mD.C)(DD, ED), (0, kD.m)(ED), {
-            vendor: DD,
-            renderer: ED
+        const aU = vU(UU, pU);
+        "webgl" === UU && aU && (0, cU.B)(aU);
+        const dU = null === aU || void 0 === aU ? void 0 : aU.getExtension("WEBGL_debug_renderer_info");
+        if (aU && dU) {
+          const UU = String(aU.getParameter(dU.UNMASKED_VENDOR_WEBGL)),
+            pU = String(aU.getParameter(dU.UNMASKED_RENDERER_WEBGL));
+          return (0, EU.seedGpuVendor)(UU), (0, cU.G)(UU, pU), (0, XU.s)(pU), {
+            vendor: UU,
+            renderer: pU
           }
         }
-        aD && (0, mD.C)(String(aD.getParameter(aD.VENDOR)), String(aD.getParameter(aD.RENDERER)))
+        aU && (0, cU.G)(String(aU.getParameter(aU.VENDOR)), String(aU.getParameter(aU.RENDERER)))
       } catch {}
-      return (0, kD.v)(), null
+      return (0, XU.C)(), null
     }
-    const vD = !0;
-    let nD = !1;
+    const HU = !0;
+    let sU = !1;
 
-    function sD(DD) {
-      const ED = [];
+    function hU(UU) {
+      const pU = [];
       try {
-        const aD = uD("webgl", DD);
-        if (aD) {
-          const DD = aD.getExtension("WEBGL_debug_renderer_info"),
-            cD = [aD.VENDOR, aD.RENDERER, ...DD ? [DD.UNMASKED_VENDOR_WEBGL, DD.UNMASKED_RENDERER_WEBGL] : []];
-          ED.push(...cD.map((DD => String(aD.getParameter(DD)))))
+        const aU = vU("webgl", UU);
+        if (aU) {
+          const UU = aU.getExtension("WEBGL_debug_renderer_info"),
+            EU = [aU.VENDOR, aU.RENDERER, ...UU ? [UU.UNMASKED_VENDOR_WEBGL, UU.UNMASKED_RENDERER_WEBGL] : []];
+          pU.push(...EU.map((UU => String(aU.getParameter(UU)))))
         }
       } catch {}
-      const aD = ED.join(" ");
-      nD = vD && /PowerVR|Imagination/.test(aD) && aD.includes("ANGLE"), nD && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
+      const aU = pU.join(" ");
+      sU = HU && /PowerVR|Imagination/.test(aU) && aU.includes("ANGLE"), sU && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
     }
 
-    function ID() {
-      return nD
+    function DU() {
+      return sU
     }
 
-    function uD(DD, ED) {
-      return "transferControlToOffscreen" in ED ? "webgl" === DD ? ED.getContext("webgl2") : ED.getContext("webgl") : ED.getContext("webgl2")
+    function vU(UU, pU) {
+      return "transferControlToOffscreen" in pU ? "webgl" === UU ? pU.getContext("webgl2") : pU.getContext("webgl") : pU.getContext("webgl2")
     }
   },
-  39982: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => sD,
-      f: () => yD,
-      j: () => uD
+  40254: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU,
+      g: () => MU,
+      k: () => nU
     });
-    var cD = aD(925),
-      mD = aD(6582),
-      kD = aD(104),
-      TD = aD(769),
-      vD = aD(1036);
-    const nD = new Set;
+    var EU = aU(996),
+      cU = aU(6698),
+      XU = aU(106),
+      dU = aU(832),
+      HU = aU(1088);
+    const sU = new Set;
 
-    function sD() {
-      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nD;
-      if (vD.d) return;
-      const ED = (0, kD.pageOperatingSystem)();
-      if ("android" !== ED && "windows" !== ED) return;
-      if ("windows" === ED) {
-        if ((0, vD.c)("webgl_default")) return;
-        return DD => "qualcomm" === (0, kD.normaliseGpuVendor)((0, TD.d)(DD).vendor)
+    function hU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sU;
+      if (HU.e) return;
+      const pU = (0, XU.pageOperatingSystem)();
+      if ("android" !== pU && "windows" !== pU) return;
+      if ("windows" === pU) {
+        if ((0, HU.b)("webgl_default")) return;
+        return UU => "qualcomm" === (0, XU.normaliseGpuVendor)((0, dU.e)(UU).vendor)
       }
-      const aD = (0, cD.s)();
-      return null !== aD && DD.has(aD) ? DD => (0, cD.q)((0, TD.d)(DD).vendor, aD) : "compat" === (0, mD.g)() ? function(DD) {
-        if (null !== DD && mD.d.has(DD)) return;
-        return ED => {
-          const {
-            vendor: aD,
-            architecture: vD
-          } = (0, TD.d)(ED);
-          return null !== DD ? function(DD, ED) {
-            return (0, cD.q)(DD, ED) || (0, cD.g)(DD, "") === ED
-          }(aD, DD) : !ID.has((0, kD.normaliseGpuVendor)(aD)) && !mD.d.has((0, cD.g)(aD, vD))
-        }
-      }(aD) : void 0
+      const aU = (0, EU.u)();
+      return null !== aU && UU.has(aU) ? UU => (0, EU.s)((0, dU.e)(UU).vendor, aU) : "compat" === (0, cU.f)() ? AU(aU) : void 0
     }
-    const ID = new Set(["arm", "powervr"]);
+    const DU = new Set(["arm", "powervr"]);
 
-    function uD(DD, ED) {
-      return "override" === DD ? () => !0 : ED()
+    function vU(UU, pU) {
+      return (0, EU.s)(UU, pU) || (0, EU.j)(UU, "") === pU
     }
-    async function yD() {
+
+    function AU(UU) {
+      if (null === UU || !cU.c.has(UU)) return pU => {
+        const {
+          vendor: aU,
+          architecture: HU
+        } = (0, dU.e)(pU);
+        return null !== UU ? vU(aU, UU) : !DU.has((0, XU.normaliseGpuVendor)(aU)) && !cU.c.has((0, EU.j)(aU, HU))
+      }
+    }
+
+    function nU(UU, pU) {
+      return "override" === UU ? () => !0 : pU()
+    }
+    async function MU() {
       try {
-        const DD = sD(),
-          ED = navigator.gpu;
-        if (void 0 === DD || void 0 === ED) return !1;
-        const aD = await (0, TD.o)(ED, {
+        const UU = hU(),
+          pU = navigator.gpu;
+        if (void 0 === UU || void 0 === pU) return !1;
+        const aU = await (0, dU.s)(pU, {
           seed: !1,
-          compatibility: DD
+          compatibility: UU
         });
-        return "string" !== typeof aD && aD.compatibility && !(0, TD.i)(aD.adapter)
-      } catch (DD) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", DD), !1
+        return "string" !== typeof aU && aU.compatibility && !(0, dU.l)(aU.adapter)
+      } catch (UU) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", UU), !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

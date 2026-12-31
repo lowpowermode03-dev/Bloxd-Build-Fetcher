@@ -1,466 +1,468 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  39508: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => om,
-      f: () => Zm,
-      i: () => km,
-      m: () => bm
+  40092: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => RU,
+      f: () => qU,
+      g: () => lU,
+      j: () => MU
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(63),
-      gm = Qm(1811),
-      Ym = Qm(1934),
-      cm = Qm(1809),
-      Km = Qm(1541),
-      ym = Qm(1469),
-      em = Qm(39515),
-      Fm = Qm(1375);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(89),
+      HU = aU(1910),
+      sU = aU(2018),
+      hU = aU(1906),
+      DU = aU(1673),
+      vU = aU(1609),
+      AU = aU(40095),
+      nU = aU(1455);
 
-    function bm(mm) {
-      const [xm, Qm] = (0, Om.useState)((() => (0, em.q)(mm)));
-      return (0, Om.useEffect)((() => (Qm((0, em.q)(mm)), (0, em.H)((() => {
-        Qm((0, em.q)(mm))
-      })))), [mm]), xm
+    function MU(UU) {
+      const [pU, aU] = (0, XU.useState)((() => (0, AU.m)(UU)));
+      return (0, XU.useEffect)((() => (aU((0, AU.m)(UU)), (0, AU.O)((() => {
+        aU((0, AU.m)(UU))
+      })))), [UU]), pU
     }
 
-    function Vm(mm, xm) {
-      "function" === typeof mm ? mm(xm) : mm && (mm.current = xm)
+    function KU(UU, pU) {
+      "function" === typeof UU ? UU(pU) : UU && (UU.current = pU)
     }
 
-    function Dm(mm) {
+    function VU(UU) {
       let {
-        tutorial: xm,
-        step: Qm,
-        enabled: am = !0
-      } = mm;
-      const Xm = bm(xm);
-      return am && Xm === Qm
+        tutorial: pU,
+        step: aU,
+        enabled: EU = !0
+      } = UU;
+      const cU = MU(pU);
+      return EU && cU === aU
     }
 
-    function um(mm, xm) {
-      const Qm = (0, em.s)(mm),
-        am = Qm.indexOf(xm);
-      return !Qm.slice(am + 1).some((xm => (0, em.z)(mm, xm)))
+    function bU(UU, pU) {
+      const aU = (0, AU.o)(UU),
+        EU = aU.indexOf(pU);
+      return !aU.slice(EU + 1).some((pU => (0, AU.y)(UU, pU)))
     }
 
-    function Pm(mm, xm, Qm, am) {
+    function CU(UU, pU, aU, EU) {
       let {
-        tutorial: Xm,
-        step: Om,
-        waitForClick: nm = !1,
-        onPrevious: gm
-      } = mm;
-      const Ym = xm && (0, em.y)(Xm, Om),
-        cm = xm && !um(Xm, Om),
-        ym = nm ? am : Qm;
-      let Fm = null;
-      Ym ? Fm = () => {
-        null === gm || void 0 === gm || gm(), (0, em.w)(Xm, Om)
-      } : cm && (Fm = () => {
-        (0, em.m)(Xm)
-      }), (0, Km.w)("popup", null !== ym && void 0 !== ym ? ym : Qm, Fm, xm && null !== ym, null, Ym ? void 0 : "controller:menusSkipTutorial")
+        tutorial: cU,
+        step: XU,
+        waitForClick: dU = !1,
+        onPrevious: HU
+      } = UU;
+      const sU = pU && (0, AU.u)(cU, XU),
+        hU = pU && !bU(cU, XU),
+        vU = dU ? EU : aU;
+      let nU = null;
+      sU ? nU = () => {
+        null === HU || void 0 === HU || HU(), (0, AU.s)(cU, XU)
+      } : hU && (nU = () => {
+        (0, AU.l)(cU)
+      }), (0, DU.x)("popup", null !== vU && void 0 !== vU ? vU : aU, nU, pU && null !== vU, null, sU ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function tm(mm) {
+    function rU(UU) {
       let {
-        tutorial: xm,
-        step: Qm,
-        text: am,
-        waitForClick: Xm = !1,
-        onPrevious: Om
-      } = mm;
+        tutorial: pU,
+        step: aU,
+        text: EU,
+        waitForClick: cU = !1,
+        onPrevious: XU
+      } = UU;
       const {
-        t: nm
-      } = (0, ym.A)(), gm = um(xm, Qm);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        t: dU
+      } = (0, vU.J)(), HU = bU(pU, aU);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialStepText",
-          children: am
-        }), (0, Fm.jsxs)("div", {
+          children: EU
+        }), (0, nU.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, em.y)(xm, Qm) && (0, Fm.jsx)(Ym.g, {
+          children: [(0, AU.u)(pU, aU) && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Om || void 0 === Om || Om(), (0, em.w)(xm, Qm)
+              null === XU || void 0 === XU || XU(), (0, AU.s)(pU, aU)
             },
-            children: nm("tutorial:back")
-          }), !Xm && (0, Fm.jsx)(Ym.f, {
+            children: dU("tutorial:back")
+          }), !cU && (0, nU.jsx)(sU.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.f)(Qm)
+              (0, AU.i)(aU)
             },
             padDefaultFocus: !0,
-            children: nm(gm ? "tutorial:done" : "tutorial:next")
-          }), !gm && (0, Fm.jsx)(Ym.g, {
+            children: dU(HU ? "tutorial:done" : "tutorial:next")
+          }), !HU && (0, nU.jsx)(sU.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.m)(xm)
+              (0, AU.l)(pU)
             },
-            children: nm("tutorial:skip")
+            children: dU("tutorial:skip")
           })]
         })]
       })
     }
-    const Jm = 6;
+    const TU = 6;
 
-    function Am(mm) {
+    function fU(UU, pU) {
+      const [aU, EU] = (0, XU.useState)(null);
+      return (0, XU.useEffect)((() => {
+        if (!pU || !UU) return void EU(null);
+        let aU = 0,
+          cU = null;
+        const XU = () => {
+          const pU = UU.getBoundingClientRect();
+          cU && pU.left === cU.left && pU.top === cU.top && pU.width === cU.width && pU.height === cU.height || (cU = pU, EU(pU)), aU = requestAnimationFrame(XU)
+        };
+        return XU(), () => {
+          cancelAnimationFrame(aU)
+        }
+      }), [UU, pU]), aU
+    }
+
+    function WU(UU) {
       let {
-        rect: xm,
-        margin: Qm
-      } = mm;
-      const am = Math.max(0, xm.top - Qm),
-        Xm = xm.bottom + Qm,
-        Om = Math.max(0, xm.left - Qm),
-        nm = xm.right + Qm;
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        rect: pU,
+        margin: aU
+      } = UU;
+      const EU = Math.max(0, pU.top - aU),
+        cU = pU.bottom + aU,
+        XU = Math.max(0, pU.left - aU),
+        dU = pU.right + aU;
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: am
+            height: EU
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xm,
+            top: cU,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
+            top: EU,
             left: 0,
-            width: Om,
-            height: Xm - am
+            width: XU,
+            height: cU - EU
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, nU.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
-            left: nm,
+            top: EU,
+            left: dU,
             right: 0,
-            height: Xm - am
+            height: cU - EU
           }
         })]
       })
     }
 
-    function Zm(mm) {
+    function qU(UU) {
       let {
-        target: xm,
-        placement: Qm,
-        boxRef: am,
-        className: Ym,
-        spotlight: Km = !0,
-        spotlightMargin: ym = Jm,
-        children: em
-      } = mm;
+        target: pU,
+        placement: aU,
+        boxRef: EU,
+        className: sU,
+        spotlight: DU = !0,
+        spotlightMargin: vU = TU,
+        children: AU
+      } = UU;
       const {
-        getArrowProps: bm,
-        getTooltipProps: Vm,
-        setTooltipRef: Dm,
-        setTriggerRef: um,
-        update: Pm
-      } = (0, gm.d)({
-        placement: Qm,
+        getArrowProps: MU,
+        getTooltipProps: KU,
+        setTooltipRef: VU,
+        setTriggerRef: bU,
+        update: CU
+      } = (0, HU.b)({
+        placement: aU,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, ym]
+        offset: [0, vU]
       });
-      (0, Om.useLayoutEffect)((() => {
-        um(xm)
-      }), [xm, um]);
-      const tm = function(mm, xm) {
-        const [Qm, am] = (0, Om.useState)(null);
-        return (0, Om.useEffect)((() => {
-          if (!xm || !mm) return void am(null);
-          let Qm = 0,
-            Xm = null;
-          const Om = () => {
-            const xm = mm.getBoundingClientRect();
-            Xm && xm.left === Xm.left && xm.top === Xm.top && xm.width === Xm.width && xm.height === Xm.height || (Xm = xm, am(xm)), Qm = requestAnimationFrame(Om)
-          };
-          return Om(), () => {
-            cancelAnimationFrame(Qm)
-          }
-        }), [mm, xm]), Qm
-      }(xm, Km);
-      (0, Om.useEffect)((() => {
-        null === Pm || void 0 === Pm || Pm()
-      }), [tm, Pm]), (0, Om.useEffect)((() => {
-        if (Km || !xm || !Pm) return;
-        const mm = new ResizeObserver((() => {
-          Pm()
+      (0, XU.useLayoutEffect)((() => {
+        bU(pU)
+      }), [pU, bU]);
+      const rU = fU(pU, DU);
+      (0, XU.useEffect)((() => {
+        null === CU || void 0 === CU || CU()
+      }), [rU, CU]), (0, XU.useEffect)((() => {
+        if (DU || !pU || !CU) return;
+        const UU = new ResizeObserver((() => {
+          CU()
         }));
-        return mm.observe(xm), xm.parentElement && mm.observe(xm.parentElement), () => {
-          mm.disconnect()
+        return UU.observe(pU), pU.parentElement && UU.observe(pU.parentElement), () => {
+          UU.disconnect()
         }
-      }), [xm, Km, Pm]), (0, Om.useEffect)((() => {
-        Km && (null === xm || void 0 === xm || xm.scrollIntoView({
+      }), [pU, DU, CU]), (0, XU.useEffect)((() => {
+        DU && (null === pU || void 0 === pU || pU.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [xm, Km]);
-      const Zm = (0, Om.useCallback)((mm => {
-        Dm(mm), am && (am.current = mm)
-      }), [Dm, am]);
-      return (0, nm.createPortal)((0, Fm.jsxs)(Fm.Fragment, {
-        children: [tm && (0, Fm.jsx)(Am, {
-          rect: tm,
-          margin: ym
-        }), (0, Fm.jsxs)("div", {
-          ref: Zm,
-          ...Vm({
-            className: Xm()("tooltip-container SmallTextLight TutorialStep", Ym)
+      }), [pU, DU]);
+      const qU = (0, XU.useCallback)((UU => {
+        VU(UU), EU && (EU.current = UU)
+      }), [VU, EU]);
+      return (0, dU.createPortal)((0, nU.jsxs)(nU.Fragment, {
+        children: [rU && (0, nU.jsx)(WU, {
+          rect: rU,
+          margin: vU
+        }), (0, nU.jsxs)("div", {
+          ref: qU,
+          ...KU({
+            className: cU()("tooltip-container SmallTextLight TutorialStep", sU)
           }),
-          children: [em, (0, Fm.jsx)("div", {
-            ...bm({
+          children: [AU, (0, nU.jsx)("div", {
+            ...MU({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, cm.o)())
+      }), (0, hU.j)())
     }
-    const km = (0, Om.forwardRef)((function(mm, xm) {
+    const lU = (0, XU.forwardRef)((function(UU, pU) {
       let {
-        placement: Qm = "right",
-        children: am,
-        ...Xm
-      } = mm;
-      const nm = Dm(Xm),
-        gm = (0, Om.useRef)(null),
-        Ym = (0, Om.useRef)(null);
-      Pm(Xm, nm, gm, Ym);
-      const [cm, Km] = (0, Om.useState)(null), ym = am.ref, em = (0, Om.useCallback)((mm => {
-        Ym.current = mm, Km(mm), Vm(xm, mm), Vm(ym, mm)
-      }), [xm, ym]);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Om.cloneElement)(am, {
-          ref: em
-        }), nm && (0, Fm.jsx)(Zm, {
-          target: cm,
-          placement: Qm,
-          boxRef: gm,
-          children: (0, Fm.jsx)(tm, {
-            ...Xm
+        placement: aU = "right",
+        children: EU,
+        ...cU
+      } = UU;
+      const dU = VU(cU),
+        HU = (0, XU.useRef)(null),
+        sU = (0, XU.useRef)(null);
+      CU(cU, dU, HU, sU);
+      const [hU, DU] = (0, XU.useState)(null), vU = EU.ref, AU = (0, XU.useCallback)((UU => {
+        sU.current = UU, DU(UU), KU(pU, UU), KU(vU, UU)
+      }), [pU, vU]);
+      return (0, nU.jsxs)(nU.Fragment, {
+        children: [(0, XU.cloneElement)(EU, {
+          ref: AU
+        }), dU && (0, nU.jsx)(qU, {
+          target: hU,
+          placement: aU,
+          boxRef: HU,
+          children: (0, nU.jsx)(rU, {
+            ...cU
           })
         })]
       })
     }));
 
-    function om(mm) {
-      const xm = Dm(mm),
-        Qm = (0, Om.useRef)(null);
-      return Pm(mm, xm, Qm, null), xm ? (0, nm.createPortal)((0, Fm.jsx)("div", {
+    function RU(UU) {
+      const pU = VU(UU),
+        aU = (0, XU.useRef)(null);
+      return CU(UU, pU, aU, null), pU ? (0, dU.createPortal)((0, nU.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Fm.jsx)("div", {
-          ref: Qm,
+        children: (0, nU.jsx)("div", {
+          ref: aU,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Fm.jsx)(tm, {
-            ...mm
+          children: (0, nU.jsx)(rU, {
+            ...UU
           })
         })
-      }), (0, cm.o)()) : null
+      }), (0, hU.j)()) : null
     }
   },
-  65780: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => cm,
-      f: () => am,
-      h: () => gm,
-      i: () => Xm,
-      m: () => nm
+  66599: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU,
+      g: () => EU,
+      k: () => HU,
+      l: () => cU,
+      n: () => dU
     });
-    const am = 1.001,
-      Xm = .501,
-      Om = .025,
-      nm = .75;
-    const gm = .08,
-      Ym = 4;
+    const EU = 1.001,
+      cU = .501,
+      XU = .025,
+      dU = .75;
+    const HU = .08,
+      sU = 4;
 
-    function cm() {
-      const mm = Xm,
-        xm = Om,
-        Qm = mm - xm / 2,
-        am = (2 * mm - 2 * xm) / (2 * Ym - 1),
-        nm = [];
-      for (const Xm of [-Qm, Qm])
-        for (const Om of [-Qm, Qm])
-          for (let Qm = 0; Qm < Ym; Qm++) {
-            const gm = -mm + xm + am * (2 * Qm + .5);
-            nm.push([am, xm, xm, gm, Xm, Om]), nm.push([xm, am, xm, Xm, gm, Om]), nm.push([xm, xm, am, Xm, Om, gm])
+    function hU() {
+      const UU = cU,
+        pU = XU,
+        aU = UU - pU / 2,
+        EU = (2 * UU - 2 * pU) / (2 * sU - 1),
+        dU = [];
+      for (const cU of [-aU, aU])
+        for (const XU of [-aU, aU])
+          for (let aU = 0; aU < sU; aU++) {
+            const HU = -UU + pU + EU * (2 * aU + .5);
+            dU.push([EU, pU, pU, HU, cU, XU]), dU.push([pU, EU, pU, cU, HU, XU]), dU.push([pU, pU, EU, cU, XU, HU])
           }
-      for (const Xm of [-Qm, Qm])
-        for (const mm of [-Qm, Qm])
-          for (const am of [-Qm, Qm]) nm.push([xm, xm, xm, Xm, mm, am]);
-      return nm
+      for (const cU of [-aU, aU])
+        for (const UU of [-aU, aU])
+          for (const EU of [-aU, aU]) dU.push([pU, pU, pU, cU, UU, EU]);
+      return dU
     }
   },
-  66320: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      f: () => Ym,
-      g: () => nm,
-      k: () => cm,
-      l: () => Km
+  67209: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => HU,
+      f: () => sU,
+      h: () => dU,
+      j: () => hU,
+      l: () => DU
     });
-    var am = Qm(66325),
-      Xm = Qm(65784);
-    const Om = .35,
-      nm = {
+    var EU = aU(67212),
+      cU = aU(66608);
+    const XU = .35,
+      dU = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      gm = {
+      HU = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      Ym = [.95, .2, .15];
-    class cm {
+      sU = [.95, .2, .15];
+    class hU {
       constructor() {
         this.groups = []
       }
-      add(mm, xm, Qm, Xm, Om) {
-        let nm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : am.d;
-        for (const am of this.groups)
-          if (em(am, Xm, Om)) return am.cells.push(mm, xm, Qm), void am.boxes.push(nm);
+      add(UU, pU, aU, cU, XU) {
+        let dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : EU.b;
+        for (const EU of this.groups)
+          if (AU(EU, cU, XU)) return EU.cells.push(UU, pU, aU), void EU.boxes.push(dU);
         this.groups.push({
-          rgb: Xm,
-          look: Om,
-          cells: [mm, xm, Qm],
-          boxes: [nm]
+          rgb: cU,
+          look: XU,
+          cells: [UU, pU, aU],
+          boxes: [dU]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Km {
-      constructor(mm) {
-        this.api = mm, this.shown = []
+    class DU {
+      constructor(UU) {
+        this.api = UU, this.shown = []
       }
-      show(mm) {
-        const xm = [];
-        for (const Qm of mm) {
-          const mm = this.shown.findIndex((mm => {
+      show(UU) {
+        const pU = [];
+        for (const aU of UU) {
+          const UU = this.shown.findIndex((UU => {
             let {
-              group: xm
-            } = mm;
-            return em(xm, Qm.rgb, Qm.look) && Fm(xm, Qm)
-          })); - 1 === mm ? xm.push(this.build(Qm)) : (xm.push(this.shown[mm]), this.shown.splice(mm, 1))
+              group: pU
+            } = UU;
+            return AU(pU, aU.rgb, aU.look) && nU(pU, aU)
+          })); - 1 === UU ? pU.push(this.build(aU)) : (pU.push(this.shown[UU]), this.shown.splice(UU, 1))
         }
-        this.dispose(), this.shown = xm
+        this.dispose(), this.shown = pU
       }
       dispose() {
         for (const {
-            meshes: mm
+            meshes: UU
           }
           of this.shown)
-          for (const xm of mm) this.api.disposeGameMesh(xm);
+          for (const pU of UU) this.api.disposeGameMesh(pU);
         this.shown = []
       }
-      build(mm) {
+      build(UU) {
         const {
-          rgb: xm,
-          look: Qm,
-          boxes: am
-        } = mm, nm = [xm[0] + (1 - xm[0]) * Om, xm[1] + (1 - xm[1]) * Om, xm[2] + (1 - xm[2]) * Om], gm = [this.buildMesh(mm.cells, xm, Qm.alpha, ((mm, xm, Xm, Om) => {
-          ym(mm, xm, Xm, am[Om], Qm.size, !1)
-        })), this.buildMesh(mm.cells, nm, Qm.alpha, ((mm, xm, Xm, Om) => {
-          ym(mm, xm, Xm, am[Om], Qm.size, !0)
+          rgb: pU,
+          look: aU,
+          boxes: EU
+        } = UU, dU = [pU[0] + (1 - pU[0]) * XU, pU[1] + (1 - pU[1]) * XU, pU[2] + (1 - pU[2]) * XU], HU = [this.buildMesh(UU.cells, pU, aU.alpha, ((UU, pU, cU, XU) => {
+          vU(UU, pU, cU, EU[XU], aU.size, !1)
+        })), this.buildMesh(UU.cells, dU, aU.alpha, ((UU, pU, cU, XU) => {
+          vU(UU, pU, cU, EU[XU], aU.size, !0)
         }))];
-        return Qm.crossed && gm.push(this.buildMesh(mm.cells, xm, .9, ((mm, xm, am) => {
-          (0, Xm.o)(mm, xm, am, Qm.size + .01, .12)
+        return aU.crossed && HU.push(this.buildMesh(UU.cells, pU, .9, ((UU, pU, EU) => {
+          (0, cU.g)(UU, pU, EU, aU.size + .01, .12)
         }))), {
-          group: mm,
-          meshes: gm
+          group: UU,
+          meshes: HU
         }
       }
-      buildMesh(mm, xm, Qm, am) {
-        const Xm = [mm[0], mm[1], mm[2]],
-          Om = [],
-          nm = [];
-        for (let gm = 0; gm < mm.length; gm += 3) am(Om, nm, [mm[gm] - Xm[0] + .5, mm[gm + 1] - Xm[1] + .5, mm[gm + 2] - Xm[2] + .5], gm / 3);
+      buildMesh(UU, pU, aU, EU) {
+        const cU = [UU[0], UU[1], UU[2]],
+          XU = [],
+          dU = [];
+        for (let HU = 0; HU < UU.length; HU += 3) EU(XU, dU, [UU[HU] - cU[0] + .5, UU[HU + 1] - cU[1] + .5, UU[HU + 2] - cU[2] + .5], HU / 3);
         return this.api.createGameMesh({
-          positions: Om,
-          indices: nm
+          positions: XU,
+          indices: dU
         }, {
-          rgb: [xm[0], xm[1], xm[2]],
-          alpha: Qm
-        }, Xm)
+          rgb: [pU[0], pU[1], pU[2]],
+          alpha: aU
+        }, cU)
       }
     }
 
-    function ym(mm, xm, Qm, am, Om, nm) {
-      for (let gm = 0; gm < am.length; gm += 6) {
-        const Ym = [0, 0, 0],
-          cm = [0, 0, 0];
-        for (let mm = 0; mm < 3; mm++) Ym[mm] = Qm[mm] + ((am[gm + mm] + am[gm + mm + 3]) / 2 - .5) * Om, cm[mm] = (am[gm + mm + 3] - am[gm + mm]) * Om;
-        (0, Xm.i)(mm, xm, Ym, cm, nm)
+    function vU(UU, pU, aU, EU, XU, dU) {
+      for (let HU = 0; HU < EU.length; HU += 6) {
+        const sU = [0, 0, 0],
+          hU = [0, 0, 0];
+        for (let UU = 0; UU < 3; UU++) sU[UU] = aU[UU] + ((EU[HU + UU] + EU[HU + UU + 3]) / 2 - .5) * XU, hU[UU] = (EU[HU + UU + 3] - EU[HU + UU]) * XU;
+        (0, cU.e)(UU, pU, sU, hU, dU)
       }
     }
 
-    function em(mm, xm, Qm) {
-      return mm.rgb[0] === xm[0] && mm.rgb[1] === xm[1] && mm.rgb[2] === xm[2] && mm.look === Qm
+    function AU(UU, pU, aU) {
+      return UU.rgb[0] === pU[0] && UU.rgb[1] === pU[1] && UU.rgb[2] === pU[2] && UU.look === aU
     }
 
-    function Fm(mm, xm) {
-      if (mm.cells.length !== xm.cells.length) return !1;
-      for (let Qm = 0; Qm < mm.cells.length; Qm++)
-        if (mm.cells[Qm] !== xm.cells[Qm]) return !1;
-      return mm.boxes.every(((mm, Qm) => mm === xm.boxes[Qm]))
+    function nU(UU, pU) {
+      if (UU.cells.length !== pU.cells.length) return !1;
+      for (let aU = 0; aU < UU.cells.length; aU++)
+        if (UU.cells[aU] !== pU.cells[aU]) return !1;
+      return UU.boxes.every(((UU, aU) => UU === pU.boxes[aU]))
     }
   },
-  66331: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => DX
+  67218: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => mc
     });
-    const am = [0, 90, 180, 270],
-      Xm = "plotsBlueprintRequest";
-    var Om = Qm(54),
-      nm = Qm(5094),
-      gm = Qm(16),
-      Ym = Qm(1920),
-      cm = Qm(2662),
-      Km = Qm(1469),
-      ym = Qm(1349),
-      em = Qm.n(ym),
-      Fm = Qm(2162),
-      bm = Qm(43266),
-      Vm = Qm(42764),
-      Dm = Qm(1835),
-      um = Qm(2873),
-      Pm = Qm(2659),
-      tm = Qm(6771),
-      Jm = Qm(2403);
+    const EU = [0, 90, 180, 270],
+      cU = "plotsBlueprintRequest";
+    var XU = aU(76),
+      dU = aU(5128),
+      HU = aU(28),
+      sU = aU(2010),
+      hU = aU(2728),
+      DU = aU(1609),
+      vU = aU(1423),
+      AU = aU.n(vU),
+      nU = aU(2231),
+      MU = aU(43804),
+      KU = aU(43370),
+      VU = aU(1932),
+      bU = aU(2926),
+      CU = aU(2724),
+      rU = aU(6925),
+      TU = aU(2485);
 
-    function Am() {}
-    const Zm = (0, Om.createContext)({
+    function fU() {}
+    const WU = (0, XU.createContext)({
       hint: null,
-      journalRef: Am,
-      placementCardRef: Am,
-      buildRef: Am
+      journalRef: fU,
+      placementCardRef: fU,
+      buildRef: fU
     });
-    var km = Qm(23);
-    const om = [
+    var qU = aU(31);
+    const lU = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      Sm = {
+      RU = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -534,18 +536,26 @@ export const modules = {
           tier: "large"
         }
       },
-      Tm = ["small", "medium", "large"].flatMap((mm => om.flat().filter((xm => Sm[xm].tier === mm))));
+      FU = ["small", "medium", "large"].flatMap((UU => lU.flat().filter((pU => RU[pU].tier === UU))));
 
-    function rm(mm) {
-      return Sm[mm]
+    function PU(UU) {
+      return RU[UU]
     }
-    const dm = new Map(om.flatMap((mm => mm.slice(1).map(((xm, Qm) => [xm, mm[Qm]])))));
+    const IU = new Map(lU.flatMap((UU => UU.slice(1).map(((pU, aU) => [pU, UU[aU]])))));
 
-    function sm(mm) {
-      var xm;
-      return null !== (xm = dm.get(mm)) && void 0 !== xm ? xm : null
+    function ZU(UU) {
+      var pU;
+      return null !== (pU = IU.get(UU)) && void 0 !== pU ? pU : null
     }
-    const Gm = {
+
+    function xU(UU) {
+      const pU = new Set(UU);
+      return new Set(FU.filter((UU => {
+        const aU = ZU(UU);
+        return null === aU || pU.has(aU)
+      })))
+    }
+    const zU = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -568,50 +578,49 @@ export const modules = {
       }
     };
 
-    function fm(mm, xm) {
-      const Qm = new Set(mm),
-        am = function(mm) {
-          const xm = new Set(mm);
-          return new Set(Tm.filter((mm => {
-            const Qm = sm(mm);
-            return null === Qm || xm.has(Qm)
-          })))
-        }(Qm);
-      return Tm.map((mm => {
-        const Xm = mm === xm;
-        if (Qm.has(mm)) return {
-          id: mm,
-          active: Xm,
+    function BU(UU, pU) {
+      const aU = new Set(UU),
+        EU = xU(aU);
+      return FU.map((UU => {
+        const cU = UU === pU;
+        if (aU.has(UU)) return {
+          id: UU,
+          active: cU,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const Om = Gm[mm],
-          nm = void 0 === Om || Om.firstBuild && Qm.size > 0 ? null : Om.key;
-        return am.has(mm) ? {
-          id: mm,
-          active: Xm,
-          note: nm,
+        const XU = zU[UU],
+          dU = void 0 === XU || XU.firstBuild && aU.size > 0 ? null : XU.key;
+        return EU.has(UU) ? {
+          id: UU,
+          active: cU,
+          note: dU,
           state: "open",
           unlockedBy: null
         } : {
-          id: mm,
-          active: Xm,
-          note: nm,
+          id: UU,
+          active: cU,
+          note: dU,
           state: "locked",
-          unlockedBy: sm(mm)
+          unlockedBy: ZU(UU)
         }
       }))
     }
-    const hm = "plotsJournalChanged";
-    class Um {
-      constructor(mm, xm) {
-        this.api = mm, this.placement = xm, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+
+    function uU(UU) {
+      const pU = UU.findIndex((UU => UU.active));
+      return -1 !== pU ? pU : Math.max(0, UU.findIndex((UU => "open" === UU.state)))
+    }
+    const YU = "plotsJournalChanged";
+    class NU {
+      constructor(UU, pU) {
+        this.api = UU, this.placement = pU, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
           this.placement.stop(), this.report(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = mm => {
-          this.placement.start(mm), (0, nm.p)()
+        }, this.build = UU => {
+          this.placement.start(UU), (0, dU.n)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(Xm, {
+          this.api.sendMessageToServer(cU, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -619,64 +628,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      Dy(mm) {
-        let [, xm, Qm] = mm;
-        this.pages = fm(xm, Qm), km.k.LK(hm, this.pages, !0)
+      bA(UU) {
+        let [, pU, aU] = UU;
+        this.pages = BU(pU, aU), qU.n.Ov(YU, this.pages, !0)
       }
-      openFromServer(mm) {
-        let [, xm] = mm;
-        this.openRequested = xm, this.Py()
+      openFromServer(UU) {
+        let [, pU] = UU;
+        this.openRequested = pU, this.rA()
       }
-      Py() {
-        const mm = this.openRequested;
-        null === mm || gm.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, Fm.s)() || (0, Jm.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = mm, (0, nm.G)()))
+      rA() {
+        const UU = this.openRequested;
+        null === UU || HU.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, nU.s)() || (0, TU.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = UU, (0, dU.D)()))
       }
-      report(mm) {
-        this.reported.has(mm) || (this.reported.add(mm), this.api.sendMessageToServer(Xm, {
+      report(UU) {
+        this.reported.has(UU) || (this.reported.add(UU), this.api.sendMessageToServer(cU, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: mm
+          plotsReportStep: UU
         }))
       }
     }
-    var Nm = Qm(1375);
-    const wm = "KeyJ";
+    var LU = aU(1455);
+    const GU = "KeyJ";
 
-    function Im(mm) {
+    function SU(UU) {
       let {
-        journal: xm
-      } = mm;
-      const Qm = (0, Ym.h)(hm, xm.getPages()),
+        journal: pU
+      } = UU;
+      const aU = (0, sU.e)(YU, pU.getPages()),
         {
-          isTouchScreen: am
-        } = (0, gm.s)(["isTouchScreen"]),
+          isTouchScreen: EU
+        } = (0, HU.o)(["isTouchScreen"]),
         {
-          t: Xm
-        } = (0, Km.A)(),
-        cm = (0, Om.useContext)(Zm),
-        ym = null !== Qm;
-      return (0, Om.useEffect)((() => ym ? (0, bm.c)(wm) : void 0), [ym]), (0, tm.c)((mm => ym && mm.code === wm && !mm.repeat && !(0, Jm.isTypingInInput)()), (mm => {
-        (0, Fm.S)(mm, !0, nm.G)
-      })), null === Qm ? null : (0, Nm.jsx)(Vm.c, {
+          t: cU
+        } = (0, DU.J)(),
+        hU = (0, XU.useContext)(WU),
+        vU = null !== aU;
+      return (0, XU.useEffect)((() => vU ? (0, MU.c)(GU) : void 0), [vU]), (0, rU.c)((UU => vU && UU.code === GU && !UU.repeat && !(0, TU.isTypingInInput)()), (UU => {
+        (0, nU.Z)(UU, !0, dU.D)
+      })), null === aU ? null : (0, LU.jsx)(KU.d, {
         placement: "topRight",
-        children: (0, Nm.jsx)("div", {
+        children: (0, LU.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, Nm.jsxs)("button", {
-            ref: cm.journalRef,
+          children: (0, LU.jsxs)("button", {
+            ref: hU.journalRef,
             type: "button",
-            className: em()("PlotsJournalButton SmallTextBold", {
-              Touch: am
+            className: AU()("PlotsJournalButton SmallTextBold", {
+              Touch: EU
             }),
-            onClick: nm.G,
-            children: [(0, Nm.jsx)("span", {
+            onClick: dU.D,
+            children: [(0, LU.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, Nm.jsx)(um.d, {
+              children: (0, LU.jsx)(bU.d, {
                 itemName: "Book",
                 amount: 0
               })
-            }), Xm("plotsGame:journalButton"), !am && (0, Nm.jsx)(Pm.d, {
+            }), cU("plotsGame:journalButton"), !EU && (0, LU.jsx)(CU.e, {
               className: "PlotsJournalButtonKey",
-              keyCode: wm
-            }), "openJournal" === cm.hint && (0, Nm.jsx)(Dm.d, {
+              keyCode: GU
+            }), "openJournal" === hU.hint && (0, LU.jsx)(VU.d, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -684,13 +693,13 @@ export const modules = {
         })
       })
     }
-    var Em = Qm(10442);
-    const Bm = [0, 90, 180, 270],
-      pm = /^(meta\|rot\d)\|([lrud]+)$/,
-      lm = "nesw",
-      Mm = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      im = ["nx", "px", "ny", "py", "nz", "pz"],
-      Wm = [
+    var iU = aU(10610);
+    const jU = [0, 90, 180, 270],
+      eU = /^(meta\|rot\d)\|([lrud]+)$/,
+      QU = "nesw",
+      tU = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      JU = ["nx", "px", "ny", "py", "nz", "pz"],
+      yU = [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -698,160 +707,188 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ],
-      jm = /^meta\|conn\|([a-z_]+)$/;
+      kU = /^meta\|conn\|([a-z_]+)$/;
 
-    function qm(mm, xm, Qm) {
-      const am = new Set(mm.split("_").map((mm => {
-        const [am, Xm, Om] = Wm[im.indexOf(mm)];
-        let [nm, gm] = [am, Om];
-        Qm && ([nm, gm] = [gm, nm]);
-        for (let Qm = 0; Qm < xm; Qm++)[nm, gm] = [-gm, nm];
-        return Wm.findIndex((mm => mm[0] === nm && mm[1] === Xm && mm[2] === gm))
+    function oU(UU, pU, aU) {
+      const EU = new Set(UU.split("_").map((UU => {
+        const [EU, cU, XU] = yU[JU.indexOf(UU)];
+        let [dU, HU] = [EU, XU];
+        aU && ([dU, HU] = [HU, dU]);
+        for (let aU = 0; aU < pU; aU++)[dU, HU] = [-HU, dU];
+        return yU.findIndex((UU => UU[0] === dU && UU[1] === cU && UU[2] === HU))
       })));
-      return im.filter(((mm, xm) => am.has(xm))).join("_")
+      return JU.filter(((UU, pU) => EU.has(pU))).join("_")
     }
-    const zm = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
-      Lm = /(?:^| )Glass Pane$/,
-      Cm = /^Patterned .+ Glass Pane$/,
-      Rm = /^meta\|([xz])(?:\|([a-z_]+))?$/,
-      Hm = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
-      mx = {
+    const gU = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
+      mU = /(?:^| )Glass Pane$/,
+      wU = /^Patterned .+ Glass Pane$/,
+      OU = /^meta\|([xz])(?:\|([a-z_]+))?$/,
+      Up = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
+      pp = {
         x: "ny_py_nz_pz",
         z: "nx_px_ny_py"
       };
 
-    function xx(mm) {
-      const xm = mm.split("_").filter((mm => !mm.endsWith("y")));
-      return 2 !== xm.length ? void 0 : xm[0][0] === xm[1][0] ? "z" : "x"
+    function ap(UU) {
+      const pU = UU.split("_").filter((UU => !UU.endsWith("y")));
+      return 2 !== pU.length ? void 0 : pU[0][0] === pU[1][0] ? "z" : "x"
     }
-    const Qx = function(mm) {
-      const xm = new WeakMap;
-      return (Qm, am) => {
-        let Xm = xm.get(Qm);
-        return void 0 === Xm && (Xm = mm(Qm, am), xm.set(Qm, Xm)), Xm
+
+    function Ep(UU, pU, aU, EU) {
+      var cU, XU;
+      const dU = UU => (Number(EU) + aU) % 2 === 0 ? UU : "x" === UU ? "z" : "x",
+        [, HU, sU] = null !== (cU = Up.exec(pU)) && void 0 !== cU ? cU : [];
+      if (void 0 !== HU) {
+        const pU = oU(HU, aU, EU),
+          cU = null !== sU && void 0 !== sU ? sU : ap(HU),
+          XU = cU && dU(cU);
+        return `${UU}|meta|arms|${pU}${XU===ap(pU)?"":`|${XU}`}`
       }
-    }((mm => new ax(mm)));
-    class ax {
-      constructor(mm) {
-        this.blockMetadata = mm, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const xm = new Set(Object.keys(mm).map((xm => mm[xm].id)));
-        xm.add(0), this.maxBlockId = Math.max(...xm)
+      const [, hU = "z", DU] = null !== (XU = OU.exec(pU)) && void 0 !== XU ? XU : [], vU = dU(hU);
+      if (wU.test(UU)) return "z" === vU ? UU : `${UU}|meta|x`;
+      const AU = null !== DU && void 0 !== DU ? DU : pp[hU],
+        nU = "none" === AU ? "" : oU(AU, aU, EU);
+      return "z" === vU && nU === pp.z ? UU : `${UU}|meta|${vU}|${""===nU?"none":nU}`
+    }
+    const cp = function(UU) {
+      const pU = new WeakMap;
+      return (aU, EU) => {
+        let cU = pU.get(aU);
+        return void 0 === cU && (cU = UU(aU, EU), pU.set(aU, cU)), cU
+      }
+    }((UU => new Xp(UU)));
+    class Xp {
+      constructor(UU) {
+        this.blockMetadata = UU, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const pU = new Set(Object.keys(UU).map((pU => UU[pU].id)));
+        pU.add(0), this.maxBlockId = Math.max(...pU)
       }
       static
-      for (mm) {
-        return Qx(mm)
+      for (UU) {
+        return cp(UU)
       }
-      getBlockIdMapping(mm, xm) {
-        const Qm = this.getBlockIdMappingKey(mm, xm);
-        let am = this.blockIdMappings.get(Qm);
-        return void 0 === am && Bm.includes(mm) && (am = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, mm, xm), this.blockIdMappings.set(Qm, am)), am
+      getBlockIdMapping(UU, pU) {
+        const aU = this.getBlockIdMappingKey(UU, pU);
+        let EU = this.blockIdMappings.get(aU);
+        return void 0 === EU && jU.includes(UU) && (EU = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, UU, pU), this.blockIdMappings.set(aU, EU)), EU
       }
-      turnBlockId(mm, xm, Qm) {
-        return this.mapBlockId(this.blockMetadata[mm], xm, this.getRotationMapping(xm, Qm), Qm)
+      turnBlockId(UU, pU, aU) {
+        return this.mapBlockId(this.blockMetadata[UU], pU, this.getRotationMapping(pU, aU), aU)
       }
-      getBlockIdMappingKey(mm, xm) {
-        return `r${mm}|m${Number(xm)}`
+      getBlockIdMappingKey(UU, pU) {
+        return `r${UU}|m${Number(pU)}`
       }
-      createBlockIdMapping(mm, xm, Qm, am) {
-        const Xm = new Uint16Array(xm + 1),
-          Om = this.getRotationMapping(Qm, am);
-        for (const nm in mm) {
-          const xm = mm[nm];
-          Xm[xm.id] = this.mapBlockId(xm, Qm, Om, am)
+      createBlockIdMapping(UU, pU, aU, EU) {
+        const cU = new Uint16Array(pU + 1),
+          XU = this.getRotationMapping(aU, EU);
+        for (const dU in UU) {
+          const pU = UU[dU];
+          cU[pU.id] = this.mapBlockId(pU, aU, XU, EU)
         }
-        return Xm
+        return cU
       }
-      getRotationMapping(mm, xm) {
-        const Qm = Math.round(mm / 90),
-          am = new Uint8Array(4);
-        for (let Xm = 0; Xm < 4; Xm++) am[Xm] = (4 + Xm - Qm) % 4;
-        if (xm) {
-          let mm = am[0];
-          am[0] = am[1], am[1] = mm, mm = am[2], am[2] = am[3], am[3] = mm
+      getRotationMapping(UU, pU) {
+        const aU = Math.round(UU / 90),
+          EU = new Uint8Array(4);
+        for (let cU = 0; cU < 4; cU++) EU[cU] = (4 + cU - aU) % 4;
+        if (pU) {
+          let UU = EU[0];
+          EU[0] = EU[1], EU[1] = UU, UU = EU[2], EU[2] = EU[3], EU[3] = UU
         }
-        return am
+        return EU
       }
-      mapBlockId(mm, xm, Qm, am) {
-        var Xm, Om, nm, gm;
+      mapBlockId(UU, pU, aU, EU) {
+        var cU, XU, dU, HU;
         const {
-          blockMetadata: Ym
-        } = this, cm = Math.round(xm / 90), {
-          id: Km,
-          meta: ym
-        } = mm, {
-          rot: em,
-          rootName: Fm,
-          metaStr: bm
-        } = ym;
-        let Vm;
-        const [, Dm, um] = null !== (Xm = Mm.exec(bm)) && void 0 !== Xm ? Xm : [], Pm = !0 === (null === (Om = Ym[Fm]) || void 0 === Om ? void 0 : Om.connectedTexture) ? null === (nm = jm.exec(bm)) || void 0 === nm ? void 0 : nm[1] : void 0, tm = !0 === (null === (gm = Ym[Fm]) || void 0 === gm ? void 0 : gm.connectedTexture) ? zm.exec(bm) : null;
-        if (null !== tm) {
-          var Jm, Am, Zm;
-          const [, mm, Xm] = tm, Om = `${Fm}|${mm}`, nm = Ym[Fm], gm = null !== (Jm = Ym[Om]) && void 0 !== Jm ? Jm : nm.rootMetaDesc === Om ? nm : void 0, ym = void 0 === gm ? void 0 : Ym[this.mapBlockId(gm, xm, Qm, am)], em = null === ym || void 0 === ym ? void 0 : ym.name;
-          Vm = null !== (Am = null === (Zm = Ym[`${void 0===em||em.includes("|meta|")?em:`${em}|meta|rot1`}|conn|${qm(Xm,cm,am)}`]) || void 0 === Zm ? void 0 : Zm.id) && void 0 !== Am ? Am : Km
-        } else if (Lm.test(Fm)) {
-          var km, om;
-          Vm = null !== (km = null === (om = Ym[function(mm, xm, Qm, am) {
-            var Xm, Om;
-            const nm = mm => (Number(am) + Qm) % 2 === 0 ? mm : "x" === mm ? "z" : "x",
-              [, gm, Ym] = null !== (Xm = Hm.exec(xm)) && void 0 !== Xm ? Xm : [];
-            if (void 0 !== gm) {
-              const xm = qm(gm, Qm, am),
-                Xm = null !== Ym && void 0 !== Ym ? Ym : xx(gm),
-                Om = Xm && nm(Xm);
-              return `${mm}|meta|arms|${xm}${Om===xx(xm)?"":`|${Om}`}`
-            }
-            const [, cm = "z", Km] = null !== (Om = Rm.exec(xm)) && void 0 !== Om ? Om : [], ym = nm(cm);
-            if (Cm.test(mm)) return "z" === ym ? mm : `${mm}|meta|x`;
-            const em = null !== Km && void 0 !== Km ? Km : mx[cm],
-              Fm = "none" === em ? "" : qm(em, Qm, am);
-            return "z" === ym && Fm === mx.z ? mm : `${mm}|meta|${ym}|${""===Fm?"none":Fm}`
-          }(Fm, bm, cm, am)]) || void 0 === om ? void 0 : om.id) && void 0 !== km ? km : Km
-        } else if (void 0 !== Pm) {
-          var Sm, Tm;
-          Vm = null !== (Sm = null === (Tm = Ym[`${Fm}|meta|conn|${qm(Pm,cm,am)}`]) || void 0 === Tm ? void 0 : Tm.id) && void 0 !== Sm ? Sm : Km
-        } else if (void 0 !== Dm) {
-          var rm, dm;
-          Vm = null !== (rm = null === (dm = Ym[`${Fm}|meta|${[lm.split("").filter(((mm,xm)=>Dm.split("").some((mm=>{const Qm=lm.indexOf(mm);return((am?3-Qm:Qm)+cm)%4===xm})))).join(""),um].filter(Boolean).join("|")}`]) || void 0 === dm ? void 0 : dm.id) && void 0 !== rm ? rm : Km
-        } else if (null === em) Vm = Km;
+          blockMetadata: sU
+        } = this, hU = Math.round(pU / 90), {
+          id: DU,
+          meta: vU
+        } = UU, {
+          rot: AU,
+          rootName: nU,
+          metaStr: MU
+        } = vU;
+        let KU;
+        const [, VU, bU] = null !== (cU = tU.exec(MU)) && void 0 !== cU ? cU : [], CU = !0 === (null === (XU = sU[nU]) || void 0 === XU ? void 0 : XU.connectedTexture) ? null === (dU = kU.exec(MU)) || void 0 === dU ? void 0 : dU[1] : void 0, rU = !0 === (null === (HU = sU[nU]) || void 0 === HU ? void 0 : HU.connectedTexture) ? gU.exec(MU) : null;
+        if (null !== rU) {
+          var TU, fU, WU;
+          const [, UU, cU] = rU, XU = `${nU}|${UU}`, dU = sU[nU], HU = null !== (TU = sU[XU]) && void 0 !== TU ? TU : dU.rootMetaDesc === XU ? dU : void 0, vU = void 0 === HU ? void 0 : sU[this.mapBlockId(HU, pU, aU, EU)], AU = null === vU || void 0 === vU ? void 0 : vU.name;
+          KU = null !== (fU = null === (WU = sU[`${void 0===AU||AU.includes("|meta|")?AU:`${AU}|meta|rot1`}|conn|${oU(cU,hU,EU)}`]) || void 0 === WU ? void 0 : WU.id) && void 0 !== fU ? fU : DU
+        } else if (mU.test(nU)) {
+          var qU, lU;
+          KU = null !== (qU = null === (lU = sU[Ep(nU, MU, hU, EU)]) || void 0 === lU ? void 0 : lU.id) && void 0 !== qU ? qU : DU
+        } else if (void 0 !== CU) {
+          var RU, FU;
+          KU = null !== (RU = null === (FU = sU[`${nU}|meta|conn|${oU(CU,hU,EU)}`]) || void 0 === FU ? void 0 : FU.id) && void 0 !== RU ? RU : DU
+        } else if (void 0 !== VU) {
+          var PU, IU;
+          KU = null !== (PU = null === (IU = sU[`${nU}|meta|${[QU.split("").filter(((UU,pU)=>VU.split("").some((UU=>{const aU=QU.indexOf(UU);return((EU?3-aU:aU)+hU)%4===pU})))).join(""),bU].filter(Boolean).join("|")}`]) || void 0 === IU ? void 0 : IU.id) && void 0 !== PU ? PU : DU
+        } else if (null === AU) KU = DU;
         else {
-          var sm, Gm, fm;
-          const mm = Qm[em - 1] + 1;
-          let xm = bm.replace(`rot${em}`, `rot${mm}`);
-          am && ym.stairsCorner && (xm = xm.replace(/(Left|Right)$/, (mm => "Left" === mm ? "Right" : "Left"))), am && "Chest" === Fm && (xm = xm.replace(/\|(left|right)$/, ((mm, xm) => "left" === xm ? "|right" : "|left"))), am && "door" === (null === (sm = Ym[Fm]) || void 0 === sm ? void 0 : sm.model) && (xm = xm.endsWith("|right") ? xm.slice(0, -6) : `${xm}|right`);
-          const Xm = pm.exec(xm);
-          if (am && null !== Xm) {
-            const mm = "lrud".split("").filter((mm => Xm[2].includes("l" === mm ? "r" : "r" === mm ? "l" : mm)));
-            xm = `${Xm[1]}|${mm.join("")}`
+          var ZU, xU, zU;
+          const UU = aU[AU - 1] + 1;
+          let pU = MU.replace(`rot${AU}`, `rot${UU}`);
+          EU && vU.stairsCorner && (pU = pU.replace(/(Left|Right)$/, (UU => "Left" === UU ? "Right" : "Left"))), EU && "Chest" === nU && (pU = pU.replace(/\|(left|right)$/, ((UU, pU) => "left" === pU ? "|right" : "|left"))), EU && "door" === (null === (ZU = sU[nU]) || void 0 === ZU ? void 0 : ZU.model) && (pU = pU.endsWith("|right") ? pU.slice(0, -6) : `${pU}|right`);
+          const cU = eU.exec(pU);
+          if (EU && null !== cU) {
+            const UU = "lrud".split("").filter((UU => cU[2].includes("l" === UU ? "r" : "r" === UU ? "l" : UU)));
+            pU = `${cU[1]}|${UU.join("")}`
           }
-          const Om = `${Fm}|${xm}`;
-          if (Vm = null !== (Gm = null === (fm = Ym[Om]) || void 0 === fm ? void 0 : fm.id) && void 0 !== Gm ? Gm : null, null === Vm) {
-            const mm = Ym[Fm];
-            Vm = mm.rootMetaDesc === Om ? mm.id : Km
+          const XU = `${nU}|${pU}`;
+          if (KU = null !== (xU = null === (zU = sU[XU]) || void 0 === zU ? void 0 : zU.id) && void 0 !== xU ? xU : null, null === KU) {
+            const UU = sU[nU];
+            KU = UU.rootMetaDesc === XU ? UU.id : DU
           }
         }
-        return Vm
+        return KU
       }
     }
 
-    function Xx(mm, xm, Qm) {
-      let {
-        xRotationMappedOrigin: am,
-        shouldSwapXZ: Xm
-      } = Qm;
-      const Om = Xm ? xm : mm;
-      return null === am ? Om : am - Om
+    function dp(UU, pU, aU) {
+      let EU = null,
+        cU = null,
+        XU = !1;
+      switch (UU) {
+        case 0:
+          break;
+        case 90:
+          EU = pU - 1, XU = !0;
+          break;
+        case 180:
+          EU = pU - 1, cU = aU - 1;
+          break;
+        case 270:
+          cU = aU - 1, XU = !0;
+          break;
+        default:
+          throw new Error(`Invalid rotation: ${UU}`)
+      }
+      return {
+        xRotationMappedOrigin: EU,
+        zRotationMappedOrigin: cU,
+        shouldSwapXZ: XU
+      }
     }
 
-    function Ox(mm, xm, Qm) {
+    function Hp(UU, pU, aU) {
       let {
-        zRotationMappedOrigin: am,
-        shouldSwapXZ: Xm
-      } = Qm;
-      const Om = Xm ? mm : xm;
-      return null === am ? Om : am - Om
+        xRotationMappedOrigin: EU,
+        shouldSwapXZ: cU
+      } = aU;
+      const XU = cU ? pU : UU;
+      return null === EU ? XU : EU - XU
     }
-    const nx = {
+
+    function sp(UU, pU, aU) {
+      let {
+        zRotationMappedOrigin: EU,
+        shouldSwapXZ: cU
+      } = aU;
+      const XU = cU ? UU : pU;
+      return null === EU ? XU : EU - XU
+    }
+    const hp = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -913,302 +950,284 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      gx = new Map;
+      Dp = new Map;
 
-    function Yx(mm, xm) {
-      const Qm = `${mm}|${xm}`;
-      let am = gx.get(Qm);
-      if (void 0 === am) {
+    function vp(UU, pU) {
+      const aU = `${UU}|${pU}`;
+      let EU = Dp.get(aU);
+      if (void 0 === EU) {
         const {
-          size: Xm,
-          palette: Om,
-          layers: nm
-        } = nx[mm], gm = 90 === xm || 270 === xm, [Ym, cm] = gm ? [Xm[2], Xm[0]] : [Xm[0], Xm[2]], Km = function(mm, xm, Qm) {
-          let am = null,
-            Xm = null,
-            Om = !1;
-          switch (mm) {
-            case 0:
-              break;
-            case 90:
-              am = xm - 1, Om = !0;
-              break;
-            case 180:
-              am = xm - 1, Xm = Qm - 1;
-              break;
-            case 270:
-              Xm = Qm - 1, Om = !0;
-              break;
-            default:
-              throw new Error(`Invalid rotation: ${mm}`)
-          }
-          return {
-            xRotationMappedOrigin: am,
-            zRotationMappedOrigin: Xm,
-            shouldSwapXZ: Om
-          }
-        }(xm, Ym, cm), ym = ax.for(Em.k), em = Om.map((mm => (0, Em.j)(ym.turnBlockId((0, Em.l)(mm), xm, !1)))), Fm = [];
-        nm.forEach(((mm, xm) => {
-          mm.split(" ").forEach(((mm, Qm) => {
-            for (let am = 0; am < mm.length; am++)
-              if ("." !== mm[am]) {
-                const Xm = [Xx(am, Qm, Km), xm, Ox(am, Qm, Km)];
-                Fm.push({
-                  offset: Xm,
-                  block: em[mm.charCodeAt(am) - "a".charCodeAt(0)]
+          size: cU,
+          palette: XU,
+          layers: dU
+        } = hp[UU], HU = 90 === pU || 270 === pU, [sU, hU] = HU ? [cU[2], cU[0]] : [cU[0], cU[2]], DU = dp(pU, sU, hU), vU = Xp.for(iU.l), AU = XU.map((UU => (0, iU.i)(vU.turnBlockId((0, iU.n)(UU), pU, !1)))), nU = [];
+        dU.forEach(((UU, pU) => {
+          UU.split(" ").forEach(((UU, aU) => {
+            for (let EU = 0; EU < UU.length; EU++)
+              if ("." !== UU[EU]) {
+                const cU = [Hp(EU, aU, DU), pU, sp(EU, aU, DU)];
+                nU.push({
+                  offset: cU,
+                  block: AU[UU.charCodeAt(EU) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), am = {
-          size: [Ym, Xm[1], cm],
-          cells: Fm
-        }, gx.set(Qm, am)
+        })), EU = {
+          size: [sU, cU[1], hU],
+          cells: nU
+        }, Dp.set(aU, EU)
       }
-      return am
+      return EU
     }
-    const vx = "plotsBuildProgressChanged",
-      cx = new Map;
+    const Ap = "plotsBuildProgressChanged",
+      np = new Map;
 
-    function Kx(mm, xm, Qm) {
-      let am = 0,
-        Xm = 0;
-      return function(mm) {
-        let xm = cx.get(mm);
-        if (void 0 === xm) {
-          const am = [];
-          for (const {
-              offset: xm
-            }
-            of Yx(mm, 0).cells) {
-            var Qm;
-            am[xm[1]] = (null !== (Qm = am[xm[1]]) && void 0 !== Qm ? Qm : 0) + 1
+    function Mp(UU) {
+      let pU = np.get(UU);
+      if (void 0 === pU) {
+        const EU = [];
+        for (const {
+            offset: pU
           }
-          xm = am, cx.set(mm, xm)
+          of vp(UU, 0).cells) {
+          var aU;
+          EU[pU[1]] = (null !== (aU = EU[pU[1]]) && void 0 !== aU ? aU : 0) + 1
         }
-        return xm
-      }(mm).forEach(((mm, Qm) => {
-        am += mm, Qm > xm && (Xm += mm)
+        pU = EU, np.set(UU, pU)
+      }
+      return pU
+    }
+
+    function Kp(UU, pU, aU) {
+      let EU = 0,
+        cU = 0;
+      return Mp(UU).forEach(((UU, aU) => {
+        EU += UU, aU > pU && (cU += UU)
       })), {
-        id: mm,
-        filled: am - Xm - Qm,
-        total: am
+        id: UU,
+        filled: EU - cU - aU,
+        total: EU
       }
     }
-    class yx {
+    class Vp {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(mm) {
-        this.shown = mm, this.topOpen = 0, null === mm && this.LK(null)
+      show(UU) {
+        this.shown = UU, this.topOpen = 0, null === UU && this.Ov(null)
       }
-      update(mm, xm, Qm) {
-        const am = this.shown;
-        null !== am && (mm >= xm && (this.topOpen = Qm), this.LK(Kx(am.id, xm - am.y, mm >= xm ? Qm : this.topOpen + Qm)))
+      update(UU, pU, aU) {
+        const EU = this.shown;
+        null !== EU && (UU >= pU && (this.topOpen = aU), this.Ov(Kp(EU.id, pU - EU.y, UU >= pU ? aU : this.topOpen + aU)))
       }
-      LK(mm) {
-        const xm = this.progress;
-        (null === mm || void 0 === mm ? void 0 : mm.id) === (null === xm || void 0 === xm ? void 0 : xm.id) && (null === mm || void 0 === mm ? void 0 : mm.filled) === (null === xm || void 0 === xm ? void 0 : xm.filled) && (null === mm || void 0 === mm ? void 0 : mm.total) === (null === xm || void 0 === xm ? void 0 : xm.total) || (this.progress = mm, km.k.LK(vx, mm, !0))
+      Ov(UU) {
+        const pU = this.progress;
+        (null === UU || void 0 === UU ? void 0 : UU.id) === (null === pU || void 0 === pU ? void 0 : pU.id) && (null === UU || void 0 === UU ? void 0 : UU.filled) === (null === pU || void 0 === pU ? void 0 : pU.filled) && (null === UU || void 0 === UU ? void 0 : UU.total) === (null === pU || void 0 === pU ? void 0 : pU.total) || (this.progress = UU, qU.n.Ov(Ap, UU, !0))
       }
     }
-    const ex = "plotsPlotChanged",
-      Fx = "plotsGuideChanged",
-      bx = "plotsGuideDone";
-    class Vx {
+    const bp = "plotsPlotChanged",
+      Cp = "plotsGuideChanged",
+      rp = "plotsGuideDone";
+    class Tp {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(mm) {
-        this.plot = mm, km.k.LK(ex, mm, !0)
+      receivePlot(UU) {
+        this.plot = UU, qU.n.Ov(bp, UU, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(mm) {
-        this.guide = mm, km.k.LK(Fx, mm, !0)
+      receiveGuide(UU) {
+        this.guide = UU, qU.n.Ov(Cp, UU, !0)
       }
       receiveGuideDone() {
-        km.k.LK(bx, void 0, !0)
+        qU.n.Ov(rp, void 0, !0)
       }
     }
-    var Dx = Qm(1541),
-      ux = Qm(66269),
-      Px = Qm(39508),
-      tx = Qm(1963);
+    var fp = aU(1673),
+      Wp = aU(67139),
+      qp = aU(40092),
+      lp = aU(2034);
 
-    function Jx(mm) {
+    function Rp(UU) {
       let {
-        onSkip: xm,
-        className: Qm
-      } = mm;
+        onSkip: pU,
+        className: aU
+      } = UU;
       const {
-        t: am
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("button", {
+        t: EU
+      } = (0, DU.J)();
+      return (0, LU.jsx)("button", {
         type: "button",
-        className: em()("PlotsGuideSkipButton", Qm),
-        ...(0, tx.e)(xm, "pointerup"),
-        children: am("tutorial:skip")
+        className: AU()("PlotsGuideSkipButton", aU),
+        ...(0, lp.f)(pU, "pointerup"),
+        children: EU("tutorial:skip")
       })
     }
 
-    function Ax(mm) {
+    function Fp(UU) {
       let {
-        target: xm,
-        placement: Qm,
-        spotlight: am = null,
-        children: Xm
-      } = mm;
+        target: pU,
+        placement: aU,
+        spotlight: EU = null,
+        children: cU
+      } = UU;
       const {
-        t: nm
-      } = (0, Km.A)(), gm = (0, Om.useRef)(xm);
-      return gm.current = xm, (0, Dx.w)("popup", gm, null === am ? null : am.onSkip, null !== am, null, "controller:menusSkipTutorial"), (0, Nm.jsxs)(Px.f, {
-        target: xm,
-        placement: Qm,
-        className: em()("PlotsGuideBubble", {
-          Passive: null === am
+        t: dU
+      } = (0, DU.J)(), HU = (0, XU.useRef)(pU);
+      return HU.current = pU, (0, fp.x)("popup", HU, null === EU ? null : EU.onSkip, null !== EU, null, "controller:menusSkipTutorial"), (0, LU.jsxs)(qp.f, {
+        target: pU,
+        placement: aU,
+        className: AU()("PlotsGuideBubble", {
+          Passive: null === EU
         }),
-        spotlight: null !== am,
+        spotlight: null !== EU,
         spotlightMargin: 30,
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, LU.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, Nm.jsx)("img", {
+          children: [(0, LU.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: ux,
+            src: Wp,
             alt: "",
             draggable: !1
-          }), (0, Nm.jsx)("span", {
+          }), (0, LU.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: nm("plotsGame:maverickName")
-          }), null !== am && (0, Nm.jsx)(Jx, {
-            onSkip: am.onSkip
+            children: dU("plotsGame:maverickName")
+          }), null !== EU && (0, LU.jsx)(Rp, {
+            onSkip: EU.onSkip
           })]
-        }), (0, Nm.jsx)("p", {
+        }), (0, LU.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: Xm
+          children: cU
         })]
       })
     }
 
-    function Zx(mm) {
+    function Pp(UU) {
       let {
-        className: xm,
-        icon: Qm,
-        title: am,
-        children: Xm
-      } = mm;
-      return (0, Nm.jsxs)("div", {
-        className: em()("PlotsCard", xm),
+        className: pU,
+        icon: aU,
+        title: EU,
+        children: cU
+      } = UU;
+      return (0, LU.jsxs)("div", {
+        className: AU()("PlotsCard", pU),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, Nm.jsx)("span", {
+        children: [(0, LU.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, Nm.jsx)(Dm.d, {
-            name: Qm
+          children: (0, LU.jsx)(VU.d, {
+            name: aU
           })
-        }), (0, Nm.jsxs)("div", {
+        }), (0, LU.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, Nm.jsx)("div", {
+          children: [(0, LU.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: am
-          }), Xm]
+            children: EU
+          }), cU]
         })]
       })
     }
 
-    function kx(mm) {
+    function Ip(UU) {
       let {
-        progress: xm,
-        goal: Qm
-      } = mm;
-      const am = Math.min(xm, Qm);
-      return (0, Nm.jsxs)("div", {
+        progress: pU,
+        goal: aU
+      } = UU;
+      const EU = Math.min(pU, aU);
+      return (0, LU.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, Nm.jsx)("div", {
+        children: [(0, LU.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Qm,
-          "aria-valuenow": am,
-          children: (0, Nm.jsx)("div", {
+          "aria-valuemax": aU,
+          "aria-valuenow": EU,
+          children: (0, LU.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${am/Qm})`
+              transform: `scaleX(${EU/aU})`
             }
           })
-        }), (0, Nm.jsxs)("span", {
+        }), (0, LU.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [am, "/", Qm]
+          children: [EU, "/", aU]
         })]
       })
     }
 
-    function ox(mm) {
+    function Zp(UU) {
       let {
-        progress: xm,
-        guide: Qm
-      } = mm;
+        progress: pU,
+        guide: aU
+      } = UU;
       const {
-        t: am
-      } = (0, Km.A)(), {
-        isTouchScreen: Xm
-      } = (0, gm.s)(["isTouchScreen"]), Om = xm.filled < 5;
-      return (0, Nm.jsxs)(Nm.Fragment, {
-        children: [(Om || xm.total - xm.filled <= 5) && (0, Nm.jsx)("div", {
+        t: EU
+      } = (0, DU.J)(), {
+        isTouchScreen: cU
+      } = (0, HU.o)(["isTouchScreen"]), XU = pU.filled < 5;
+      return (0, LU.jsxs)(LU.Fragment, {
+        children: [(XU || pU.total - pU.filled <= 5) && (0, LU.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, Nm.jsx)("div", {
-            ref: Qm.bindHand,
+          children: (0, LU.jsx)("div", {
+            ref: aU.bindHand,
             className: "PlotsGuideHand",
-            children: (0, Nm.jsx)(Dm.d, {
+            children: (0, LU.jsx)(VU.d, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, Nm.jsx)(Vm.c, {
+        }), (0, LU.jsx)(KU.d, {
           placement: "bottom",
-          children: (0, Nm.jsxs)(Zx, {
+          children: (0, LU.jsxs)(Pp, {
             icon: "hammer",
-            title: am(rm(xm.id).displayName.translationKey),
-            children: [Om && (0, Nm.jsx)("div", {
+            title: EU(PU(pU.id).displayName.translationKey),
+            children: [XU && (0, LU.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: Xm ? am("plotsGame:guideBuildTouch") : Sx(am)
-            }), (0, Nm.jsx)(kx, {
-              progress: xm.filled,
-              goal: xm.total
+              children: cU ? EU("plotsGame:guideBuildTouch") : xp(EU)
+            }), (0, LU.jsx)(Ip, {
+              progress: pU.filled,
+              goal: pU.total
             })]
           })
         })]
       })
     }
 
-    function Sx(mm) {
-      const xm = cm.t["alt-fire"][0];
-      return "Mouse3" === xm ? mm("plotsGame:guideBuildRightClick") : mm("plotsGame:guideBuildKeys", {
-        key: (0, cm.k)(xm)
+    function xp(UU) {
+      const pU = hU.D["alt-fire"][0];
+      return "Mouse3" === pU ? UU("plotsGame:guideBuildRightClick") : UU("plotsGame:guideBuildKeys", {
+        key: (0, hU.q)(pU)
       })
     }
 
-    function Tx() {
-      return (0, Nm.jsx)("div", {
+    function zp() {
+      return (0, LU.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, Nm.jsx)(Dm.d, {
+        children: (0, LU.jsx)(VU.d, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var rx = Qm(1351),
-      dx = Qm(1361),
-      sx = Qm(1582),
-      Gx = Qm(6199),
-      fx = Qm(45703),
-      hx = Qm(10470);
-    const Ux = [
+
+    function Bp(UU, pU, aU) {
+      return "none" === UU[0] || aU.hudHidden || aU.journalOpen || aU.covered ? null : null !== aU.placing ? aU.placing : null !== pU ? "build" : "choose" === UU[1] ? "openJournal" : null
+    }
+    var Yp = aU(1428),
+      Np = aU(1436),
+      Lp = aU(1705),
+      Gp = aU(6291),
+      Sp = aU(46357),
+      ip = aU(10648);
+    const jp = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -1216,45 +1235,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Nx = Qm(10482),
-      wx = Qm(65775),
-      Ix = Qm(10480);
-    const Ex = {
+    var ep = aU(10666),
+      Qp = aU(66590),
+      tp = aU(10663);
+    const Jp = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Bx(mm) {
-      let [xm, Qm] = mm;
-      return [-Qm, xm]
+    function yp(UU) {
+      let [pU, aU] = UU;
+      return [-aU, pU]
     }
 
-    function px(mm, xm) {
-      return mm[0] === xm[0] && mm[1] === xm[1]
+    function kp(UU, pU) {
+      return UU[0] === pU[0] && UU[1] === pU[1]
     }
 
-    function lx(mm, xm) {
-      return mm[0] * xm[0] + mm[1] * xm[1] === 0
+    function op(UU, pU) {
+      return UU[0] * pU[0] + UU[1] * pU[1] === 0
     }
-    const Mx = [
+    const gp = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var ix = Qm(10515);
+    var mp = aU(10689);
 
-    function Wx(mm, xm, Qm, am, Xm) {
-      return xm < ix.s || xm >= ix.s + ix.w || Math.floor(mm / ix.A) === Math.floor(am / ix.A) && Math.floor(Qm / ix.A) === Math.floor(Xm / ix.A)
+    function wp(UU, pU, aU, EU, cU) {
+      return pU < mp.m || pU >= mp.m + mp.q || Math.floor(UU / mp.w) === Math.floor(EU / mp.w) && Math.floor(aU / mp.w) === Math.floor(cU / mp.w)
     }
-    const jx = "Splitter",
-      qx = "Sorting Gate",
-      zx = new Set(ix.K),
-      Lx = new Set([...ix.K, "Belt Loader", "Fast Loader", qx]),
-      Cx = new Set(ix.y),
-      Rx = [
+    const Op = "Splitter",
+      Ua = "Sorting Gate",
+      pa = new Set(mp.L),
+      aa = new Set([...mp.L, "Belt Loader", "Fast Loader", Ua]),
+      Ea = new Set(mp.s),
+      ca = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -1263,387 +1282,404 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function Hx(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = Em.k[mm]) || void 0 === Qm ? void 0 : Qm.meta.rootName) && void 0 !== xm ? xm : ""
+    function Xa(UU) {
+      var pU, aU;
+      return null !== (pU = null === (aU = iU.l[UU]) || void 0 === aU ? void 0 : aU.meta.rootName) && void 0 !== pU ? pU : ""
     }
 
-    function mQ(mm) {
-      return Hx(mm) === ix.j && (0, ix.S)(Em.k[mm].name)
+    function da(UU) {
+      return Xa(UU) === mp.e && (0, mp.T)(iU.l[UU].name)
     }
-    var xQ = Qm(10476),
-      QQ = Qm(10497);
-    const aQ = [
+
+    function Ha(UU, pU, aU) {
+      var EU;
+      const cU = null === (EU = iU.l[UU]) || void 0 === EU ? void 0 : EU.meta;
+      if (!cU) return !1;
+      const XU = cU.rootName,
+        dU = aa.has(XU) || da(UU);
+      if (!dU && !Ea.has(XU) && XU !== Op) return !1;
+      const [HU, sU] = mp.d[cU.rot - 1];
+      if (dU && HU === -pU && sU === -aU) return !0;
+      if (Ea.has(XU)) return HU === pU && sU === aU;
+      const hU = iU.l[UU].name;
+      return (XU === Op ? (0, mp.$)(hU, HU, sU) : XU === Ua ? [(0, mp.P)(hU, HU, sU)] : []).some((UU => {
+        let [EU, cU] = UU;
+        return EU === -pU && cU === -aU
+      }))
+    }
+
+    function sa(UU, pU, aU, EU, cU) {
+      const [XU, dU] = mp.d[cU - 1], HU = (cU, XU) => Ha(UU(pU + cU, aU, EU + XU), cU, XU), sU = UU(pU - XU, aU, EU - dU), hU = Xa(sU) === Op && iU.l[sU].meta.rot === cU;
+      if (1 === mp.b[Xa(UU(pU, aU - 1, EU))] || -1 === mp.b[Xa(UU(pU, aU + 1, EU))] || hU || HU(-XU, -dU)) return null;
+      const DU = HU(-dU, XU);
+      return DU === HU(dU, -XU) ? null : DU ? "turnLeft" : "turnRight"
+    }
+
+    function ha(UU, pU, aU, EU, cU) {
+      const [XU, dU] = mp.d[cU - 1];
+      for (let HU = 1; HU <= mp.I; HU++) {
+        const [sU, hU] = [pU - XU * HU, EU - dU * HU], DU = UU(sU, aU, hU);
+        if (Xa(DU) === mp.e && iU.l[DU].meta.rot === cU && wp(pU, aU, EU, sU, hU)) return (0, iU.n)((0, mp.ab)(cU, !da(DU)))
+      }
+      return (0, iU.n)((0, mp.ab)(cU, !1))
+    }
+    var Da = aU(10654),
+      va = aU(10677);
+    const Aa = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function XQ(mm) {
-      var xm, Qm;
-      const am = null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta;
-      return (null === am || void 0 === am ? void 0 : am.rootName) !== QQ.q ? null : {
-        rot: null !== (Qm = am.rot) && void 0 !== Qm ? Qm : 1,
-        half: (0, QQ.i)(am.rootName, am.metaStr)
+    function na(UU) {
+      var pU, aU;
+      const EU = null === (pU = iU.l[UU]) || void 0 === pU ? void 0 : pU.meta;
+      return (null === EU || void 0 === EU ? void 0 : EU.rootName) !== va.j ? null : {
+        rot: null !== (aU = EU.rot) && void 0 !== aU ? aU : 1,
+        half: (0, va.f)(EU.rootName, EU.metaStr)
       }
     }
 
-    function OQ(mm, xm, Qm, am) {
-      return XQ(mm(xm, Qm, am))
+    function Ma(UU, pU, aU, EU) {
+      return na(UU(pU, aU, EU))
     }
 
-    function nQ(mm, xm) {
-      return null !== xm ? (0, QQ.e)(QQ.q, mm, xm) : 1 === mm ? QQ.q : `${QQ.q}|meta|rot${mm}`
+    function Ka(UU, pU) {
+      return null !== pU ? (0, va.e)(va.j, UU, pU) : 1 === UU ? va.j : `${va.j}|meta|rot${UU}`
     }
 
-    function gQ(mm, xm, Qm, am, Xm) {
+    function Va(UU, pU, aU, EU, cU) {
       let {
-        rot: Om,
-        half: nm
-      } = Xm;
-      const [gm, Ym] = (0, QQ.o)(Om, nm), cm = OQ(mm, xm + gm, Qm, am + Ym);
-      return null !== cm && cm.rot === Om && cm.half === QQ.s[nm]
+        rot: XU,
+        half: dU
+      } = cU;
+      const [HU, sU] = (0, va.i)(XU, dU), hU = Ma(UU, pU + HU, aU, EU + sU);
+      return null !== hU && hU.rot === XU && hU.half === va.n[dU]
     }
 
-    function YQ(mm, xm, Qm, am, Xm) {
-      return null === Xm.half || !gQ(mm, xm, Qm, am, Xm)
+    function ba(UU, pU, aU, EU, cU) {
+      return null === cU.half || !Va(UU, pU, aU, EU, cU)
     }
-    var vQ = Qm(10542),
-      cQ = Qm(65755),
-      KQ = Qm(10546);
-    const yQ = [0, 1, 4, 5];
+    var Ca = aU(10713),
+      ra = aU(66568),
+      Ta = aU(10720);
+    const fa = [0, 1, 4, 5];
 
-    function eQ(mm, xm, Qm, am) {
-      return 0 !== xm && (Qm ? function(mm, xm) {
-        return xm === KQ.n || void 0 === (0, cQ.u)(mm) || (0, cQ.c)(mm) === (0, KQ.N)(xm)
-      }(mm, xm) : !am || void 0 === (0, cQ.u)(mm) || xm === KQ.n)
+    function Wa(UU, pU) {
+      return pU === Ta.l || void 0 === (0, ra.w)(UU) || (0, ra.f)(UU) === (0, Ta.M)(pU)
     }
 
-    function FQ(mm, xm, Qm, am, Xm, Om) {
-      let nm = 0;
-      for (const gm of yQ) {
-        const [Ym, cm, Km] = vQ.h[gm], ym = mm(xm + Ym, Qm + cm, am + Km), em = (0, cQ.h)(ym);
-        if (0 === em || (0, cQ.o)(ym) !== Xm) continue;
-        const Fm = 1 << (1 ^ gm),
-          bm = em === KQ.n ? (0, cQ.k)(ym) : (0, KQ.J)(em, 0),
-          Vm = em === KQ.n || void 0 === (0, cQ.u)(ym) || 0 !== ((0, cQ.c)(ym) & Fm),
-          Dm = em !== KQ.n || 0 !== (Om & 1 << gm);
-        bm & Fm && Vm && Dm && (nm |= 1 << gm)
+    function qa(UU, pU, aU, EU) {
+      return 0 !== pU && (aU ? Wa(UU, pU) : !EU || void 0 === (0, ra.w)(UU) || pU === Ta.l)
+    }
+
+    function la(UU, pU, aU, EU, cU, XU) {
+      let dU = 0;
+      for (const HU of fa) {
+        const [sU, hU, DU] = Ca.h[HU], vU = UU(pU + sU, aU + hU, EU + DU), AU = (0, ra.l)(vU);
+        if (0 === AU || (0, ra.n)(vU) !== cU) continue;
+        const nU = 1 << (1 ^ HU),
+          MU = AU === Ta.l ? (0, ra.m)(vU) : (0, Ta.H)(AU, 0),
+          KU = AU === Ta.l || void 0 === (0, ra.w)(vU) || 0 !== ((0, ra.f)(vU) & nU),
+          VU = AU !== Ta.l || 0 !== (XU & 1 << HU);
+        MU & nU && KU && VU && (dU |= 1 << HU)
       }
-      return nm
+      return dU
     }
 
-    function bQ(mm, xm, Qm, am) {
-      return mm.find((mm => {
+    function Ra(UU, pU, aU, EU, cU) {
+      let XU = 0;
+      for (const dU of fa) {
+        if (0 === (cU & 1 << dU)) continue;
+        const [HU, sU, hU] = Ca.h[dU], DU = UU(pU + HU, aU + sU, EU + hU), vU = (0, ra.l)(DU);
+        if (0 === vU) continue;
+        0 === ((vU === Ta.l ? (0, ra.m)(DU) : (0, Ta.H)(vU, 0)) & 1 << (1 ^ dU)) && (XU |= 1 << dU)
+      }
+      return XU
+    }
+
+    function Fa(UU) {
+      return (0, ra.l)(UU) === Ta.l ? (0, ra.m)(UU) : 0
+    }
+
+    function Pa(UU, pU, aU, EU) {
+      return UU.some((UU => {
         let {
-          pos: Xm
-        } = mm;
-        return Xm[0] === xm && Xm[1] === Qm && Xm[2] === am
+          pos: [cU, XU, dU]
+        } = UU;
+        return XU === aU && Math.abs(cU - pU) + Math.abs(dU - EU) <= 1
       }))
     }
 
-    function VQ(mm, xm, Qm, am, Xm) {
-      const Om = (0, cQ.c)(Xm),
-        nm = (0, cQ.g)(Xm);
-      if ((Om & nm) === nm) return Xm;
-      let gm = Om;
-      return vQ.h.forEach(((Om, Ym) => {
-        let [cm, Km, ym] = Om;
-        if (0 === (gm & nm & 1 << Ym)) return;
-        const em = mm(xm + cm, Qm + Km, am + ym);
-        (0, cQ.y)(em, Xm) || function(mm, xm, Qm) {
-          const am = (0, cQ.o)(mm);
-          return 0 === (KQ.o & 1 << Qm) && void 0 !== am && (0, cQ.o)(xm) === am && 0 !== ((0, cQ.k)(xm) & 1 << (0, vQ.l)(Qm))
-        }(Xm, em, Ym) || (gm &= ~(1 << Ym))
-      })), gm === Om ? Xm : (0, cQ.v)(Xm, gm)
-    }
-    var DQ = Qm(65984),
-      uQ = Qm(6877);
-
-    function PQ(mm) {
-      const xm = Em.k[mm];
-      if (void 0 === xm || 0 === mm) return null;
-      const {
-        rootName: Qm,
-        rot: am,
-        open: Xm,
-        metaStr: Om
-      } = xm.meta;
-      return "door" !== Em.k[Qm].model || Qm.startsWith("_") || null === am || null === Xm ? null : {
-        root: Qm,
-        rot: am,
-        open: Xm,
-        hingeRight: (0, uQ.e)(Om)
-      }
-    }
-
-    function tQ(mm) {
-      let {
-        root: xm,
-        rot: Qm,
-        open: am,
-        hingeRight: Xm
-      } = mm;
-      return Xm ? (0, Em.l)((0, uQ.k)(xm, Qm, am)) : 1 !== Qm || am ? (0, Em.l)(`${xm}|meta|rot${Qm}|${am?"open":"closed"}`) : (0, Em.l)(xm)
-    }
-    const JQ = [new class {
-      constructor() {
-        this.reshapeOffsets = Mx
-      }
-      handles(mm) {
-        var xm;
-        return "Stairs" === (null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.model)
-      }
-      affects(mm) {
-        return this.handles(mm)
-      }
-      shape(mm, xm, Qm, am, Xm) {
-        const Om = this.stairsOf(Xm),
-          nm = this.cornerAt(mm, xm, Qm, am, Om),
-          gm = Om.half === Ix.e.top ? "top" : "bot";
-        return (0, Em.l)(`${Em.k[Xm].meta.rootName}|meta|rot${Om.rot}|${gm}${null===nm?"":`|${nm}`}`)
-      }
-      stairsOf(mm) {
-        const {
-          rot: xm,
-          halfblockPlacement: Qm
-        } = Em.k[mm].meta;
-        return {
-          rot: xm,
-          half: Qm
-        }
-      }
-      stairsAt(mm, xm, Qm, am) {
-        const Xm = mm(xm, Qm, am);
-        return this.handles(Xm) ? this.stairsOf(Xm) : null
-      }
-      cornerAt(mm, xm, Qm, am, Xm) {
+    function Ia(UU, pU, aU, EU) {
+      return UU.find((UU => {
         let {
-          rot: Om,
-          half: nm
-        } = Xm;
-        const gm = Ex[Om],
-          Ym = Xm => {
-            let [gm, Ym] = Xm;
-            const cm = this.stairsAt(mm, xm + gm, Qm, am + Ym);
-            return null !== cm && cm.rot === Om && cm.half === nm
-          },
-          cm = this.stairsAt(mm, xm + gm[0], Qm, am + gm[1]);
-        if (null !== cm && cm.half === nm) {
-          const mm = Ex[cm.rot];
-          if (lx(gm, mm) && !Ym([-mm[0], -mm[1]])) return px(mm, Bx(gm)) ? "outerLeft" : "outerRight"
+          pos: cU
+        } = UU;
+        return cU[0] === pU && cU[1] === aU && cU[2] === EU
+      }))
+    }
+
+    function Za(UU, pU, aU, EU, cU, XU, dU, HU) {
+      const sU = (0, ra.p)(cU),
+        hU = void 0 === sU ? 0 : (0, Ta.H)(sU, 0);
+      if (0 === hU || (dU & hU) !== hU || void 0 !== Ia(HU, pU, aU, EU)) return 0;
+      const DU = la(((pU, aU, EU) => {
+        var cU, XU;
+        return null !== (cU = null === (XU = Ia(HU, pU, aU, EU)) || void 0 === XU ? void 0 : XU.fromBlock) && void 0 !== cU ? cU : UU(pU, aU, EU)
+      }), pU, aU, EU, XU, dU);
+      return (DU & hU) === hU ? DU & ~dU : 0
+    }
+
+    function xa(UU, pU, aU) {
+      const EU = (0, ra.n)(UU);
+      return 0 === (Ta.p & 1 << aU) && void 0 !== EU && (0, ra.n)(pU) === EU && 0 !== ((0, ra.m)(pU) & 1 << (0, Ca.q)(aU))
+    }
+
+    function za(UU, pU, aU, EU, cU) {
+      const XU = (0, ra.f)(cU),
+        dU = (0, ra.h)(cU);
+      if ((XU & dU) === dU) return cU;
+      let HU = XU;
+      return Ca.h.forEach(((XU, sU) => {
+        let [hU, DU, vU] = XU;
+        if (0 === (HU & dU & 1 << sU)) return;
+        const AU = UU(pU + hU, aU + DU, EU + vU);
+        (0, ra.B)(AU, cU) || xa(cU, AU, sU) || (HU &= ~(1 << sU))
+      })), HU === XU ? cU : (0, ra.x)(cU, HU)
+    }
+    var Ba = aU(66834),
+      ua = aU(7017);
+
+    function Ya(UU) {
+      const pU = iU.l[UU];
+      if (void 0 === pU || 0 === UU) return null;
+      const {
+        rootName: aU,
+        rot: EU,
+        open: cU,
+        metaStr: XU
+      } = pU.meta;
+      return "door" !== iU.l[aU].model || aU.startsWith("_") || null === EU || null === cU ? null : {
+        root: aU,
+        rot: EU,
+        open: cU,
+        hingeRight: (0, ua.f)(XU)
+      }
+    }
+
+    function Na(UU) {
+      let {
+        root: pU,
+        rot: aU,
+        open: EU,
+        hingeRight: cU
+      } = UU;
+      return cU ? (0, iU.n)((0, ua.j)(pU, aU, EU)) : 1 !== aU || EU ? (0, iU.n)(`${pU}|meta|rot${aU}|${EU?"open":"closed"}`) : (0, iU.n)(pU)
+    }
+    const La = [new class {
+      constructor() {
+        this.reshapeOffsets = gp
+      }
+      handles(UU) {
+        var pU;
+        return "Stairs" === (null === (pU = iU.l[UU]) || void 0 === pU ? void 0 : pU.model)
+      }
+      affects(UU) {
+        return this.handles(UU)
+      }
+      shape(UU, pU, aU, EU, cU) {
+        const XU = this.stairsOf(cU),
+          dU = this.cornerAt(UU, pU, aU, EU, XU),
+          HU = XU.half === tp.b.top ? "top" : "bot";
+        return (0, iU.n)(`${iU.l[cU].meta.rootName}|meta|rot${XU.rot}|${HU}${null===dU?"":`|${dU}`}`)
+      }
+      stairsOf(UU) {
+        const {
+          rot: pU,
+          halfblockPlacement: aU
+        } = iU.l[UU].meta;
+        return {
+          rot: pU,
+          half: aU
         }
-        const Km = this.stairsAt(mm, xm - gm[0], Qm, am - gm[1]);
-        if (null !== Km && Km.half === nm) {
-          const mm = Ex[Km.rot];
-          if (lx(gm, mm) && !Ym(mm)) return px(mm, Bx(gm)) ? "innerLeft" : "innerRight"
+      }
+      stairsAt(UU, pU, aU, EU) {
+        const cU = UU(pU, aU, EU);
+        return this.handles(cU) ? this.stairsOf(cU) : null
+      }
+      cornerAt(UU, pU, aU, EU, cU) {
+        let {
+          rot: XU,
+          half: dU
+        } = cU;
+        const HU = Jp[XU],
+          sU = cU => {
+            let [HU, sU] = cU;
+            const hU = this.stairsAt(UU, pU + HU, aU, EU + sU);
+            return null !== hU && hU.rot === XU && hU.half === dU
+          },
+          hU = this.stairsAt(UU, pU + HU[0], aU, EU + HU[1]);
+        if (null !== hU && hU.half === dU) {
+          const UU = Jp[hU.rot];
+          if (op(HU, UU) && !sU([-UU[0], -UU[1]])) return kp(UU, yp(HU)) ? "outerLeft" : "outerRight"
+        }
+        const DU = this.stairsAt(UU, pU - HU[0], aU, EU - HU[1]);
+        if (null !== DU && DU.half === dU) {
+          const UU = Jp[DU.rot];
+          if (op(HU, UU) && !sU(UU)) return kp(UU, yp(HU)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Ux, this.rootIds = new Set(hx.j.map((mm => (0, Em.l)(mm))))
+        this.reshapeOffsets = jp, this.rootIds = new Set(ip.f.map((UU => (0, iU.n)(UU))))
       }
-      handles(mm) {
-        var xm;
-        const Qm = null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta;
-        return void 0 !== Qm && this.rootIds.has(Qm.rootId)
+      handles(UU) {
+        var pU;
+        const aU = null === (pU = iU.l[UU]) || void 0 === pU ? void 0 : pU.meta;
+        return void 0 !== aU && this.rootIds.has(aU.rootId)
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(UU) {
+        return this.handles(UU)
       }
-      placedBy(mm) {
-        return Em.k[mm].meta.rootName === hx.m ? null : hx.m
+      placedBy(UU) {
+        return iU.l[UU].meta.rootName === ip.l ? null : ip.l
       }
-      shape(mm, xm, Qm, am, Xm) {
+      shape(UU, pU, aU, EU, cU) {
         const {
-          rootId: Om,
-          rootName: nm,
-          rot: gm
-        } = Em.k[Xm].meta;
-        let Ym = 0;
-        return hx.u[gm].forEach(((Xm, nm) => {
-          var cm;
-          let [Km, ym, em] = Xm;
-          const Fm = null === (cm = Em.k[mm(xm + Km, Qm + ym, am + em)]) || void 0 === cm ? void 0 : cm.meta;
-          (null === Fm || void 0 === Fm ? void 0 : Fm.rootId) === Om && Fm.rot === gm && (Ym |= 1 << nm)
-        })), (0, Em.l)((0, hx.g)(nm, gm, Ym))
+          rootId: XU,
+          rootName: dU,
+          rot: HU
+        } = iU.l[cU].meta;
+        let sU = 0;
+        return ip.r[HU].forEach(((cU, dU) => {
+          var hU;
+          let [DU, vU, AU] = cU;
+          const nU = null === (hU = iU.l[UU(pU + DU, aU + vU, EU + AU)]) || void 0 === hU ? void 0 : hU.meta;
+          (null === nU || void 0 === nU ? void 0 : nU.rootId) === XU && nU.rot === HU && (sU |= 1 << dU)
+        })), (0, iU.n)((0, ip.c)(dU, HU, sU))
       }
-    }, ...Nx.c.map((mm => new wx.c(mm))), new class {
+    }, ...ep.e.map((UU => new Qp.d(UU))), new class {
       constructor() {
-        this.reshapeOffsets = Rx
+        this.reshapeOffsets = ca
       }
-      handles(mm) {
-        const xm = Hx(mm);
-        return zx.has(xm) || xm === ix.j
+      handles(UU) {
+        const pU = Xa(UU);
+        return pa.has(pU) || pU === mp.e
       }
-      affects(mm) {
-        const xm = Hx(mm);
-        return Lx.has(xm) || Cx.has(xm) || xm === jx || xm === ix.j || void 0 !== ix.c[xm]
+      affects(UU) {
+        const pU = Xa(UU);
+        return aa.has(pU) || Ea.has(pU) || pU === Op || pU === mp.e || void 0 !== mp.b[pU]
       }
-      shape(mm, xm, Qm, am, Xm, Om) {
+      shape(UU, pU, aU, EU, cU, XU) {
         const {
-          rootName: nm,
-          rot: gm
-        } = Em.k[Xm].meta;
-        return nm === ix.j ? Om ? Xm : function(mm, xm, Qm, am, Xm) {
-          const [Om, nm] = ix.g[Xm - 1];
-          for (let gm = 1; gm <= ix.H; gm++) {
-            const [Ym, cm] = [xm - Om * gm, am - nm * gm], Km = mm(Ym, Qm, cm);
-            if (Hx(Km) === ix.j && Em.k[Km].meta.rot === Xm && Wx(xm, Qm, am, Ym, cm)) return (0, Em.l)((0, ix.Z)(Xm, !mQ(Km)))
-          }
-          return (0, Em.l)((0, ix.Z)(Xm, !1))
-        }(mm, xm, Qm, am, gm) : (0, Em.l)((0, ix.L)(nm, gm, function(mm, xm, Qm, am, Xm) {
-          const [Om, nm] = ix.g[Xm - 1], gm = (Xm, Om) => function(mm, xm, Qm) {
-            var am;
-            const Xm = null === (am = Em.k[mm]) || void 0 === am ? void 0 : am.meta;
-            if (!Xm) return !1;
-            const Om = Xm.rootName,
-              nm = Lx.has(Om) || mQ(mm);
-            if (!nm && !Cx.has(Om) && Om !== jx) return !1;
-            const [gm, Ym] = ix.g[Xm.rot - 1];
-            if (nm && gm === -xm && Ym === -Qm) return !0;
-            if (Cx.has(Om)) return gm === xm && Ym === Qm;
-            const cm = Em.k[mm].name;
-            return (Om === jx ? (0, ix.X)(cm, gm, Ym) : Om === qx ? [(0, ix.O)(cm, gm, Ym)] : []).some((mm => {
-              let [am, Xm] = mm;
-              return am === -xm && Xm === -Qm
-            }))
-          }(mm(xm + Xm, Qm, am + Om), Xm, Om), Ym = mm(xm - Om, Qm, am - nm), cm = Hx(Ym) === jx && Em.k[Ym].meta.rot === Xm, Km = 1 === ix.c[Hx(mm(xm, Qm - 1, am))] || -1 === ix.c[Hx(mm(xm, Qm + 1, am))];
-          if (Km || cm || gm(-Om, -nm)) return null;
-          const ym = gm(-nm, Om),
-            em = gm(nm, -Om);
-          if (ym === em) return null;
-          return ym ? "turnLeft" : "turnRight"
-        }(mm, xm, Qm, am, gm)))
+          rootName: dU,
+          rot: HU
+        } = iU.l[cU].meta;
+        return dU === mp.e ? XU ? cU : ha(UU, pU, aU, EU, HU) : (0, iU.n)((0, mp.M)(dU, HU, sa(UU, pU, aU, EU, HU)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = aQ, this.rootId = (0, Em.l)(QQ.q)
+        this.reshapeOffsets = Aa, this.rootId = (0, iU.n)(va.j)
       }
-      handles(mm) {
-        var xm;
-        return (null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta.rootId) === this.rootId
+      handles(UU) {
+        var pU;
+        return (null === (pU = iU.l[UU]) || void 0 === pU ? void 0 : pU.meta.rootId) === this.rootId
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(UU) {
+        return this.handles(UU)
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = XQ(Xm);
-        return Om ? (0, Em.l)(nQ(gm.rot, this.reshapedHalf(mm, xm, Qm, am, gm))) : (0, Em.l)(nQ(gm.rot, nm ? null : this.placedHalf(mm, xm, Qm, am, gm.rot)))
+      shape(UU, pU, aU, EU, cU, XU, dU) {
+        const HU = na(cU);
+        return XU ? (0, iU.n)(Ka(HU.rot, this.reshapedHalf(UU, pU, aU, EU, HU))) : (0, iU.n)(Ka(HU.rot, dU ? null : this.placedHalf(UU, pU, aU, EU, HU.rot)))
       }
-      placedHalf(mm, xm, Qm, am, Xm) {
-        const [Om, nm] = xQ.e[Xm];
-        for (const [gm, Ym] of [
+      placedHalf(UU, pU, aU, EU, cU) {
+        const [XU, dU] = Da.c[cU];
+        for (const [HU, sU] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const cm = xm + Ym * Om,
-            Km = am + Ym * nm,
-            ym = OQ(mm, cm, Qm, Km);
-          if (null !== ym && ym.rot === Xm && YQ(mm, cm, Qm, Km, ym)) return gm
+          const hU = pU + sU * XU,
+            DU = EU + sU * dU,
+            vU = Ma(UU, hU, aU, DU);
+          if (null !== vU && vU.rot === cU && ba(UU, hU, aU, DU, vU)) return HU
         }
         return null
       }
-      reshapedHalf(mm, xm, Qm, am, Xm) {
-        if (null !== Xm.half && gQ(mm, xm, Qm, am, Xm)) return Xm.half;
-        for (const Om of ["right", "left"]) {
-          const [nm, gm] = (0, QQ.o)(Xm.rot, Om), Ym = OQ(mm, xm + nm, Qm, am + gm);
-          if (null !== Ym && Ym.rot === Xm.rot && Ym.half === QQ.s[Om]) return Om
+      reshapedHalf(UU, pU, aU, EU, cU) {
+        if (null !== cU.half && Va(UU, pU, aU, EU, cU)) return cU.half;
+        for (const XU of ["right", "left"]) {
+          const [dU, HU] = (0, va.i)(cU.rot, XU), sU = Ma(UU, pU + dU, aU, EU + HU);
+          if (null !== sU && sU.rot === cU.rot && sU.half === va.n[XU]) return XU
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = vQ.h
+        this.reshapeOffsets = Ca.h
       }
-      handles(mm) {
-        return void 0 !== (0, cQ.u)(mm) || 0 !== (0, cQ.h)(mm)
+      handles(UU) {
+        return void 0 !== (0, ra.w)(UU) || 0 !== (0, ra.l)(UU)
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(UU) {
+        return this.handles(UU)
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm, gm) {
-        if (eQ(Xm, (0, cQ.h)(Xm), Om, nm)) return Om && void 0 !== gm && ! function(mm, xm, Qm, am) {
-          return mm.some((mm => {
-            let {
-              pos: [Xm, Om, nm]
-            } = mm;
-            return Om === Qm && Math.abs(Xm - xm) + Math.abs(nm - am) <= 1
-          }))
-        }(gm, xm, Qm, am) ? Xm : this.standingPane(mm, xm, Qm, am, Xm, Om, gm);
-        if (Om) return VQ(mm, xm, Qm, am, Xm);
-        const Ym = (0, cQ.b)(Xm);
-        return (0, cQ.v)(Xm, nm ? Ym : Ym | (0, cQ.g)(Xm))
+      shape(UU, pU, aU, EU, cU, XU, dU, HU) {
+        if (qa(cU, (0, ra.l)(cU), XU, dU)) return XU && void 0 !== HU && !Pa(HU, pU, aU, EU) ? cU : this.standingPane(UU, pU, aU, EU, cU, XU, HU);
+        if (XU) return za(UU, pU, aU, EU, cU);
+        const sU = (0, ra.c)(cU);
+        return (0, ra.x)(cU, dU ? sU : sU | (0, ra.h)(cU))
       }
-      standingPane(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = (0, cQ.o)(Xm);
-        if (void 0 === gm) return Xm;
-        const Ym = void 0 === (0, cQ.u)(Xm),
-          cm = (0, cQ.h)(Xm),
-          Km = 0 === cm ? 0 : cm === KQ.n ? (0, cQ.k)(Xm) : (0, KQ.J)(cm, 0),
-          ym = Om && void 0 !== nm && !Ym ? function(mm, xm, Qm, am, Xm, Om, nm, gm) {
-            const Ym = (0, cQ.q)(Xm),
-              cm = void 0 === Ym ? 0 : (0, KQ.J)(Ym, 0);
-            if (0 === cm || (nm & cm) !== cm || void 0 !== bQ(gm, xm, Qm, am)) return 0;
-            const Km = FQ(((xm, Qm, am) => {
-              var Xm, Om;
-              return null !== (Xm = null === (Om = bQ(gm, xm, Qm, am)) || void 0 === Om ? void 0 : Om.fromBlock) && void 0 !== Xm ? Xm : mm(xm, Qm, am)
-            }), xm, Qm, am, Om, nm);
-            return (Km & cm) === cm ? Km & ~nm : 0
-          }(mm, xm, Qm, am, Xm, gm, Km, nm) : 0,
-          em = FQ(mm, xm, Qm, am, gm, Km) & ~ym,
+      standingPane(UU, pU, aU, EU, cU, XU, dU) {
+        const HU = (0, ra.n)(cU);
+        if (void 0 === HU) return cU;
+        const sU = void 0 === (0, ra.w)(cU),
+          hU = (0, ra.l)(cU),
+          DU = 0 === hU ? 0 : hU === Ta.l ? (0, ra.m)(cU) : (0, Ta.H)(hU, 0),
+          vU = XU && void 0 !== dU && !sU ? Za(UU, pU, aU, EU, cU, HU, DU, dU) : 0,
+          AU = la(UU, pU, aU, EU, HU, DU) & ~vU,
           {
-            kind: Fm,
-            arms: bm,
-            sheet: Vm
-          } = (0, KQ.X)((0, cQ.q)(Xm), em, function(mm) {
-            return (0, cQ.h)(mm) === KQ.n ? (0, cQ.k)(mm) : 0
-          }(Xm), function(mm, xm, Qm, am, Xm) {
-            let Om = 0;
-            for (const nm of yQ) {
-              if (0 === (Xm & 1 << nm)) continue;
-              const [gm, Ym, cm] = vQ.h[nm], Km = mm(xm + gm, Qm + Ym, am + cm), ym = (0, cQ.h)(Km);
-              0 !== ym && (0 === ((ym === KQ.n ? (0, cQ.k)(Km) : (0, KQ.J)(ym, 0)) & 1 << (1 ^ nm)) && (Om |= 1 << nm))
-            }
-            return Om
-          }(mm, xm, Qm, am, Km)),
-          Dm = Ym ? 0 : Om ? (0, cQ.c)(Xm) & KQ.o : KQ.o;
-        if (Fm === KQ.n) return (0, cQ.s)(gm, Fm, bm | Dm, Vm);
-        const um = 0 !== ym && Fm === (0, cQ.q)(Xm) ? bm & em : bm;
-        return (0, cQ.s)(gm, Fm, Ym ? 0 : um | Dm)
+            kind: nU,
+            arms: MU,
+            sheet: KU
+          } = (0, Ta.W)((0, ra.p)(cU), AU, Fa(cU), Ra(UU, pU, aU, EU, DU)),
+          VU = sU ? 0 : XU ? (0, ra.f)(cU) & Ta.p : Ta.p;
+        if (nU === Ta.l) return (0, ra.s)(HU, nU, MU | VU, KU);
+        const bU = 0 !== vU && nU === (0, ra.p)(cU) ? MU & AU : MU;
+        return (0, ra.s)(HU, nU, sU ? 0 : bU | VU)
       }
-    }, new DQ.b, new class {
+    }, new Ba.d, new class {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(mm) {
-        return null !== PQ(mm)
+      handles(UU) {
+        return null !== Ya(UU)
       }
       affects() {
         return !1
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = PQ(Xm);
-        if (Om || null === gm) return Xm;
-        const [Ym, cm] = xQ.e[gm.rot], Km = PQ(mm(xm + Ym, Qm, am + cm)), ym = !nm && null !== Km && Km.root === gm.root && Km.rot === gm.rot && !Km.hingeRight;
-        return tQ({
-          ...gm,
-          hingeRight: ym
+      shape(UU, pU, aU, EU, cU, XU, dU) {
+        const HU = Ya(cU);
+        if (XU || null === HU) return cU;
+        const [sU, hU] = Da.c[HU.rot], DU = Ya(UU(pU + sU, aU, EU + hU)), vU = !dU && null !== DU && DU.root === HU.root && DU.rot === HU.rot && !DU.hingeRight;
+        return Na({
+          ...HU,
+          hingeRight: vU
         })
       }
     }];
 
-    function AQ(mm) {
-      for (const am of JQ) {
-        var xm, Qm;
-        if (am.handles(mm)) return null !== (xm = null === (Qm = am.placedBy) || void 0 === Qm ? void 0 : Qm.call(am, mm)) && void 0 !== xm ? xm : null
+    function Ga(UU) {
+      for (const EU of La) {
+        var pU, aU;
+        if (EU.handles(UU)) return null !== (pU = null === (aU = EU.placedBy) || void 0 === aU ? void 0 : aU.call(EU, UU)) && void 0 !== pU ? pU : null
       }
       return null
     }
-    const ZQ = ["Chest", "Loot Chest", "Moonstone Chest"],
-      kQ = [{
+    const Sa = ["Chest", "Loot Chest", "Moonstone Chest"],
+      ia = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -1663,13 +1699,13 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function oQ(mm) {
-      return kQ.find((xm => xm.exactMatch ? mm === xm.name : mm.includes(xm.name)))
+    function ja(UU) {
+      return ia.find((pU => pU.exactMatch ? UU === pU.name : UU.includes(pU.name)))
     }
-    var SQ = Qm(43046),
-      TQ = Qm(135),
-      rQ = Qm(54634);
-    const dQ = new Map([
+    var ea = aU(43639),
+      Qa = aU(153),
+      ta = aU(55245);
+    const Ja = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1689,334 +1725,342 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      sQ = [...SQ.b.blockRemoveActionRoots, ...ZQ, ...hx.j, "Board", "Code Block", "Custom Lobby Block"],
-      GQ = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
-    let fQ = null;
+      ya = [...ea.d.blockRemoveActionRoots, ...Sa, ...ip.f, "Board", "Code Block", "Custom Lobby Block"],
+      ka = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
+    let oa = null;
 
-    function hQ() {
-      return fQ ??= function() {
-        const mm = UQ(),
-          xm = Math.max(...mm.map((mm => Em.k[mm].id))) + 1,
-          Qm = new Int32Array(xm),
-          am = new Int32Array(xm),
-          Xm = new Uint8Array(xm).fill(1),
-          Om = new Uint8Array(xm),
-          nm = new Uint8Array(xm),
-          gm = new Array(xm).fill("Air"),
-          Ym = new Map,
-          cm = mm => {
-            let xm = Ym.get(mm);
-            return void 0 === xm && (xm = Ym.size + 1, Ym.set(mm, xm)), xm
-          },
-          Km = new Set(sQ);
-        for (const em of mm) {
-          var ym;
-          const {
-            id: mm,
-            meta: xm,
-            altActionable: Ym,
-            canBePlacedOver: Fm
-          } = Em.k[em];
-          Qm[mm] = cm(NQ(em));
-          const bm = xm.stairsCorner;
-          if (null === bm) am[mm] = Qm[mm];
-          else {
-            const Qm = bm.endsWith("Right");
-            am[mm] = cm(`${xm.rootName}|rot${Qm?xm.rot%4+1:xm.rot}|${xm.halfblockPlacement}|${bm.replace("Right","Left")}`)
-          }
-          Xm[mm] = Fm ? 1 : 0, Om[mm] = Ym || null !== xm.open || em in rQ.d || Km.has(xm.rootName) || void 0 !== oQ(xm.rootName) ? 1 : 0;
-          const {
-            rootName: Vm
-          } = xm;
-          nm[mm] = null !== xm.open || ZQ.includes(Vm) || Vm.includes("Bookshelf") || Vm.includes("Mailbox") ? 1 : 0, gm[mm] = null !== (ym = AQ(mm)) && void 0 !== ym ? ym : Vm
+    function ga() {
+      return oa ??= wa(), oa
+    }
+
+    function ma() {
+      return Object.keys(iU.l).filter((UU => iU.l[UU].name === UU))
+    }
+
+    function wa() {
+      const UU = ma(),
+        pU = Math.max(...UU.map((UU => iU.l[UU].id))) + 1,
+        aU = new Int32Array(pU),
+        EU = new Int32Array(pU),
+        cU = new Uint8Array(pU).fill(1),
+        XU = new Uint8Array(pU),
+        dU = new Uint8Array(pU),
+        HU = new Array(pU).fill("Air"),
+        sU = new Map,
+        hU = UU => {
+          let pU = sU.get(UU);
+          return void 0 === pU && (pU = sU.size + 1, sU.set(UU, pU)), pU
+        },
+        DU = new Set(ya);
+      for (const AU of UU) {
+        var vU;
+        const {
+          id: UU,
+          meta: pU,
+          altActionable: sU,
+          canBePlacedOver: nU
+        } = iU.l[AU];
+        aU[UU] = hU(Oa(AU));
+        const MU = pU.stairsCorner;
+        if (null === MU) EU[UU] = aU[UU];
+        else {
+          const aU = MU.endsWith("Right");
+          EU[UU] = hU(`${pU.rootName}|rot${aU?pU.rot%4+1:pU.rot}|${pU.halfblockPlacement}|${MU.replace("Right","Left")}`)
         }
-        return {
-          kinds: Qm,
-          shapes: am,
-          empty: Xm,
-          inUse: Om,
-          ownAltActionMessage: nm,
-          placingItems: gm
-        }
-      }(), fQ
-    }
-
-    function UQ() {
-      return Object.keys(Em.k).filter((mm => Em.k[mm].name === mm))
-    }
-
-    function NQ(mm) {
-      var xm;
-      const Qm = Em.k[mm],
-        {
-          rootName: am,
-          rot: Xm
-        } = Qm.meta,
-        Om = (0, cQ.u)(Qm.id);
-      if (0 !== (0, cQ.b)(Qm.id)) {
-        if (void 0 !== Om && Om !== Qm.id) return NQ(Em.k[Om].name)
-      } else if (void 0 !== Om || 0 !== (0, cQ.h)(Qm.id)) return am;
-      const [, ...nm] = (null !== (xm = Qm.rootMetaDesc) && void 0 !== xm ? xm : mm).split("|"), gm = nm.filter((mm => !("meta" === mm || GQ.test(mm) || (0, Nx.u)(Qm) && /^[nesw]+$/.test(mm) || hx.j.includes(am) && /^[lrud]+$/.test(mm) || TQ.o.includes(am) && /^(left|right)$/.test(mm))));
-      return [am, ...gm].map((mm => "fenceGate" === Qm.model && mm === `rot${Xm}` ? "rot" + ((Xm - 1) % 2 + 1) : mm)).join("|")
-    }
-
-    function wQ(mm, xm) {
-      const {
-        kinds: Qm,
-        shapes: am
-      } = hQ();
-      return Qm[mm] === Qm[xm] || am[mm] === am[xm]
-    }
-
-    function IQ(mm) {
-      return 1 === hQ().empty[mm]
-    }
-
-    function EQ(mm) {
-      return hQ().placingItems[mm]
-    }
-
-    function BQ(mm) {
-      return dQ.get(Em.k[mm].meta.rootName)
-    }
-    var pQ = Qm(66325),
-      lQ = Qm(898);
-    class MQ {
-      constructor(mm) {
-        this.api = mm, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+        cU[UU] = nU ? 1 : 0, XU[UU] = sU || null !== pU.open || AU in ta.d || DU.has(pU.rootName) || void 0 !== ja(pU.rootName) ? 1 : 0;
+        const {
+          rootName: KU
+        } = pU;
+        dU[UU] = null !== pU.open || Sa.includes(KU) || KU.includes("Bookshelf") || KU.includes("Mailbox") ? 1 : 0, HU[UU] = null !== (vU = Ga(UU)) && void 0 !== vU ? vU : KU
       }
-      watch(mm) {
-        const xm = lQ.g.vy;
+      return {
+        kinds: aU,
+        shapes: EU,
+        empty: cU,
+        inUse: XU,
+        ownAltActionMessage: dU,
+        placingItems: HU
+      }
+    }
+
+    function Oa(UU) {
+      var pU;
+      const aU = iU.l[UU],
+        {
+          rootName: EU,
+          rot: cU
+        } = aU.meta,
+        XU = (0, ra.w)(aU.id);
+      if (0 !== (0, ra.c)(aU.id)) {
+        if (void 0 !== XU && XU !== aU.id) return Oa(iU.l[XU].name)
+      } else if (void 0 !== XU || 0 !== (0, ra.l)(aU.id)) return EU;
+      const [, ...dU] = (null !== (pU = aU.rootMetaDesc) && void 0 !== pU ? pU : UU).split("|"), HU = dU.filter((UU => !("meta" === UU || ka.test(UU) || (0, ep.t)(aU) && /^[nesw]+$/.test(UU) || ip.f.includes(EU) && /^[lrud]+$/.test(UU) || Qa.v.includes(EU) && /^(left|right)$/.test(UU))));
+      return [EU, ...HU].map((UU => "fenceGate" === aU.model && UU === `rot${cU}` ? "rot" + ((cU - 1) % 2 + 1) : UU)).join("|")
+    }
+
+    function UE(UU, pU) {
+      const {
+        kinds: aU,
+        shapes: EU
+      } = ga();
+      return aU[UU] === aU[pU] || EU[UU] === EU[pU]
+    }
+
+    function pE(UU) {
+      return 1 === ga().empty[UU]
+    }
+
+    function aE(UU) {
+      return ga().placingItems[UU]
+    }
+
+    function EE(UU) {
+      return Ja.get(iU.l[UU].meta.rootName)
+    }
+    var cE = aU(67212),
+      XE = aU(951);
+    class dE {
+      constructor(UU) {
+        this.api = UU, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+      }
+      watch(UU) {
+        const pU = XE.f.vA;
         this.chunks = [];
-        for (let Qm = 0; Qm < mm.length; Qm += 3) {
-          const am = Math.floor(mm[Qm] / xm),
-            Xm = Math.floor(mm[Qm + 1] / xm),
-            Om = Math.floor(mm[Qm + 2] / xm);
-          this.watches(am, Xm, Om) || this.chunks.push(am, Xm, Om)
+        for (let aU = 0; aU < UU.length; aU += 3) {
+          const EU = Math.floor(UU[aU] / pU),
+            cU = Math.floor(UU[aU + 1] / pU),
+            XU = Math.floor(UU[aU + 2] / pU);
+          this.watches(EU, cU, XU) || this.chunks.push(EU, cU, XU)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const mm = performance.now();
-        if (mm - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = mm;
-        let xm = !1;
-        for (let Qm = 0; Qm < this.chunks.length; Qm += 3) {
-          const mm = this.api.getChunkVersion(this.chunks[Qm], this.chunks[Qm + 1], this.chunks[Qm + 2]);
-          this.versions[Qm / 3] !== mm && (this.versions[Qm / 3] = mm, xm = !0)
+        const UU = performance.now();
+        if (UU - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = UU;
+        let pU = !1;
+        for (let aU = 0; aU < this.chunks.length; aU += 3) {
+          const UU = this.api.getChunkVersion(this.chunks[aU], this.chunks[aU + 1], this.chunks[aU + 2]);
+          this.versions[aU / 3] !== UU && (this.versions[aU / 3] = UU, pU = !0)
         }
-        return xm
+        return pU
       }
-      watches(mm, xm, Qm) {
-        for (let am = 0; am < this.chunks.length; am += 3)
-          if (this.chunks[am] === mm && this.chunks[am + 1] === xm && this.chunks[am + 2] === Qm) return !0;
+      watches(UU, pU, aU) {
+        for (let EU = 0; EU < this.chunks.length; EU += 3)
+          if (this.chunks[EU] === UU && this.chunks[EU + 1] === pU && this.chunks[EU + 2] === aU) return !0;
         return !1
       }
     }
-    var iQ = Qm(66320);
+    var HE = aU(67209);
 
-    function WQ(mm, xm, Qm, am, Xm) {
-      if (!mm.isBlockInLoadedChunk(xm, am - 6, Qm) || !mm.isBlockInLoadedChunk(xm, am + 6 + Xm, Qm) || !mm.canModifyBlockAt(xm, am, Qm)) return NaN;
-      let Om = am - 1;
-      if (0 !== mm.getBlockId(xm, Om, Qm)) {
-        for (; Om < am + 6 && 0 !== mm.getBlockId(xm, Om + 1, Qm);) Om++;
-        return Om
+    function sE(UU, pU, aU, EU, cU) {
+      if (!UU.isBlockInLoadedChunk(pU, EU - 6, aU) || !UU.isBlockInLoadedChunk(pU, EU + 6 + cU, aU) || !UU.canModifyBlockAt(pU, EU, aU)) return NaN;
+      let XU = EU - 1;
+      if (0 !== UU.getBlockId(pU, XU, aU)) {
+        for (; XU < EU + 6 && 0 !== UU.getBlockId(pU, XU + 1, aU);) XU++;
+        return XU
       }
-      for (; Om > am - 6;)
-        if (Om--, 0 !== mm.getBlockId(xm, Om, Qm)) return Om;
+      for (; XU > EU - 6;)
+        if (XU--, 0 !== UU.getBlockId(pU, XU, aU)) return XU;
       return NaN
     }
 
-    function jQ(mm, xm, Qm, am, Xm) {
-      let Om = 0;
-      for (let nm = am + 1; nm <= am + Xm; nm++) 0 !== mm.getBlockId(xm, nm, Qm) && Om++;
-      return Om
+    function hE(UU, pU, aU, EU, cU) {
+      let XU = 0;
+      for (let dU = EU + 1; dU <= EU + cU; dU++) 0 !== UU.getBlockId(pU, dU, aU) && XU++;
+      return XU
     }
 
-    function qQ(mm) {
-      const xm = new Map;
-      for (const nm of mm) {
-        var Qm;
-        if (Number.isNaN(nm)) return null;
-        xm.set(nm, (null !== (Qm = xm.get(nm)) && void 0 !== Qm ? Qm : 0) + 1)
+    function DE(UU) {
+      const pU = new Map;
+      for (const dU of UU) {
+        var aU;
+        if (Number.isNaN(dU)) return null;
+        pU.set(dU, (null !== (aU = pU.get(dU)) && void 0 !== aU ? aU : 0) + 1)
       }
-      let am = NaN,
-        Xm = 0;
-      for (const [nm, gm] of xm)(gm > Xm || gm === Xm && nm < am) && (am = nm, Xm = gm);
-      let Om = 0;
-      for (const nm of mm) Om += Math.abs(nm - am);
-      return Om
+      let EU = NaN,
+        cU = 0;
+      for (const [dU, HU] of pU)(HU > cU || HU === cU && dU < EU) && (EU = dU, cU = HU);
+      let XU = 0;
+      for (const dU of UU) XU += Math.abs(dU - EU);
+      return XU
     }
 
-    function zQ(mm, xm, Qm, am) {
-      const {
-        eye: Xm,
-        forward: Om,
-        tanHalfFovX: nm,
-        tanHalfFovY: gm
-      } = mm, [Ym, cm] = function(mm) {
-        let [xm, Qm, am] = mm;
-        const Xm = Math.hypot(xm, am),
-          [Om, nm] = [am / Xm, -xm / Xm];
-        return [
-          [Om, 0, nm],
-          [Qm * nm, am * Om - xm * nm, -Qm * Om]
-        ]
-      }(Om), [Km, ym] = [xm * nm, Qm * gm], em = Om[0] + Km * Ym[0] + ym * cm[0], Fm = Om[1] + ym * cm[1], bm = Om[2] + Km * Ym[2] + ym * cm[2], Vm = (am - Xm[1]) / Fm;
-      return Vm > 0 && Vm < 1 / 0 ? [Xm[0] + Vm * em, Xm[2] + Vm * bm] : null
+    function vE(UU, pU, aU, EU) {
+      const [cU, XU, dU] = pU, [HU, sU, hU] = [Math.floor(aU[0]), Math.floor(aU[1]), Math.floor(aU[2])], DU = 6 + Math.max(cU, dU) / 2, [vU, AU] = [Math.ceil(DU + cU / 2), Math.ceil(DU + dU / 2)], [nU, MU] = [HU - vU, hU - AU], [KU, VU] = [2 * vU + 1, 2 * AU + 1], bU = new Float64Array(KU * VU), CU = new Uint16Array(KU * VU);
+      for (let qU = 0; qU < KU; qU++)
+        for (let pU = 0; pU < VU; pU++) {
+          const aU = sE(UU, nU + qU, MU + pU, sU, XU);
+          bU[qU * VU + pU] = aU, Number.isNaN(aU) || (CU[qU * VU + pU] = hE(UU, nU + qU, MU + pU, aU, XU))
+        }
+      const rU = Math.hypot(EU[0], EU[2]),
+        TU = [];
+      let fU = null,
+        WU = 1 / 0;
+      for (let qU = 0; qU + cU <= KU; qU++)
+        for (let UU = 0; UU + dU <= VU; UU++) {
+          const [pU, XU] = [nU + qU, MU + UU], [sU, vU] = [pU + cU / 2 - aU[0], XU + dU / 2 - aU[2]], AU = Math.hypot(sU, vU);
+          if (AU > DU || HU >= pU - 2 && HU < pU + cU + 2 && hU >= XU - 2 && hU < XU + dU + 2) continue;
+          TU.length = 0;
+          let KU = 0;
+          for (let aU = 0; aU < cU; aU++)
+            for (let pU = 0; pU < dU; pU++) TU.push(bU[(qU + aU) * VU + UU + pU]), KU += CU[(qU + aU) * VU + UU + pU];
+          const lU = DE(TU);
+          if (null === lU) continue;
+          const RU = AU + 3 * (lU + KU) + (1 - (0 === rU ? 1 : (sU * EU[0] + vU * EU[2]) / (AU * rU))) / 2 * 6;
+          RU < WU && (WU = RU, fU = [pU, XU])
+        }
+      return fU
     }
-    const LQ = "plotsBlueprintPlacementChanged",
-      CQ = {
+
+    function AE(UU, pU) {
+      for (let aU = 0; aU < 3; aU++) pU.eye[aU] = UU.cameraPosition[aU], pU.forward[aU] = UU.cameraDirection[aU];
+      pU.tanHalfFovX = UU.tanHalfFovX, pU.tanHalfFovY = UU.tanHalfFovY
+    }
+
+    function nE(UU, pU, aU, EU) {
+      const {
+        eye: cU,
+        forward: XU,
+        tanHalfFovX: dU,
+        tanHalfFovY: HU
+      } = UU, [sU, hU] = ME(XU), [DU, vU] = [pU * dU, aU * HU], AU = XU[0] + DU * sU[0] + vU * hU[0], nU = XU[1] + vU * hU[1], MU = XU[2] + DU * sU[2] + vU * hU[2], KU = (EU - cU[1]) / nU;
+      return KU > 0 && KU < 1 / 0 ? [cU[0] + KU * AU, cU[2] + KU * MU] : null
+    }
+
+    function ME(UU) {
+      let [pU, aU, EU] = UU;
+      const cU = Math.hypot(pU, EU),
+        [XU, dU] = [EU / cU, -pU / cU];
+      return [
+        [XU, 0, dU],
+        [aU * dU, EU * XU - pU * dU, -aU * XU]
+      ]
+    }
+    const KE = "plotsBlueprintPlacementChanged",
+      VE = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class RQ {
-      constructor(mm, xm) {
-        this.api = mm, this.localPlayerId = xm, this.placing = null, this.view = null, this.camera = {
+    class bE {
+      constructor(UU, pU) {
+        this.api = UU, this.localPlayerId = pU, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = mm => {
-          var xm, Qm, am, Om;
-          const nm = null !== (xm = null === (Qm = this.placing) || void 0 === Qm ? void 0 : Qm.rotation) && void 0 !== xm ? xm : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = UU => {
+          var pU, aU, EU, XU;
+          const dU = null !== (pU = null === (aU = this.placing) || void 0 === aU ? void 0 : aU.rotation) && void 0 !== pU ? pU : 0,
             {
-              size: gm
-            } = Yx(mm, nm),
-            Ym = this.api.gJ(this.localPlayerId),
-            [cm, Km] = null !== (am = null !== (Om = function(mm, xm, Qm, am) {
-              const [Xm, Om, nm] = xm, [gm, Ym, cm] = [Math.floor(Qm[0]), Math.floor(Qm[1]), Math.floor(Qm[2])], Km = 6 + Math.max(Xm, nm) / 2, [ym, em] = [Math.ceil(Km + Xm / 2), Math.ceil(Km + nm / 2)], [Fm, bm] = [gm - ym, cm - em], [Vm, Dm] = [2 * ym + 1, 2 * em + 1], um = new Float64Array(Vm * Dm), Pm = new Uint16Array(Vm * Dm);
-              for (let km = 0; km < Vm; km++)
-                for (let xm = 0; xm < Dm; xm++) {
-                  const Qm = WQ(mm, Fm + km, bm + xm, Ym, Om);
-                  um[km * Dm + xm] = Qm, Number.isNaN(Qm) || (Pm[km * Dm + xm] = jQ(mm, Fm + km, bm + xm, Qm, Om))
-                }
-              const tm = Math.hypot(am[0], am[2]),
-                Jm = [];
-              let Am = null,
-                Zm = 1 / 0;
-              for (let km = 0; km + Xm <= Vm; km++)
-                for (let mm = 0; mm + nm <= Dm; mm++) {
-                  const [xm, Om] = [Fm + km, bm + mm], [Ym, ym] = [xm + Xm / 2 - Qm[0], Om + nm / 2 - Qm[2]], em = Math.hypot(Ym, ym);
-                  if (em > Km || gm >= xm - 2 && gm < xm + Xm + 2 && cm >= Om - 2 && cm < Om + nm + 2) continue;
-                  Jm.length = 0;
-                  let Vm = 0;
-                  for (let Qm = 0; Qm < Xm; Qm++)
-                    for (let xm = 0; xm < nm; xm++) Jm.push(um[(km + Qm) * Dm + mm + xm]), Vm += Pm[(km + Qm) * Dm + mm + xm];
-                  const om = qQ(Jm);
-                  if (null === om) continue;
-                  const Sm = em + 3 * (om + Vm) + (1 - (0 === tm ? 1 : (Ym * am[0] + ym * am[2]) / (em * tm))) / 2 * 6;
-                  Sm < Zm && (Zm = Sm, Am = [xm, Om])
-                }
-              return Am
-            }(this.api, gm, Ym, this.camera.forward)) && void 0 !== Om ? Om : this.cornerOnTarget(gm)) && void 0 !== am ? am : [Math.floor(Ym[0]) + 2, Math.floor(Ym[2])];
+              size: HU
+            } = vp(UU, dU),
+            sU = this.api.uC(this.localPlayerId),
+            [hU, DU] = null !== (EU = null !== (XU = vE(this.api, HU, sU, this.camera.forward)) && void 0 !== XU ? XU : this.cornerOnTarget(HU)) && void 0 !== EU ? EU : [Math.floor(sU[0]) + 2, Math.floor(sU[2])];
           this.placing = {
-            id: mm,
-            rotation: nm,
-            corner: [cm, this.playerLevel(), Km],
+            id: UU,
+            rotation: dU,
+            corner: [hU, this.playerLevel(), DU],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(Xm, {
+          }, this.update(), this.api.sendMessageToServer(cU, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: mm,
-            rotation: xm,
-            corner: Qm
-          } = this.placing, Xm = am[(am.indexOf(xm) + 1) % am.length], [Om, , nm] = Yx(mm, xm).size, [gm, , Ym] = Yx(mm, Xm).size;
-          this.moveTo(Qm[0] + Math.floor(Om / 2) - Math.floor(gm / 2), Qm[2] + Math.floor(nm / 2) - Math.floor(Ym / 2), Xm)
-        }, this.hoverAt = (mm, xm) => {
-          this.placing.hover = [mm, xm], this.moveCentreTo(this.camera, mm, xm)
+            id: UU,
+            rotation: pU,
+            corner: aU
+          } = this.placing, cU = EU[(EU.indexOf(pU) + 1) % EU.length], [XU, , dU] = vp(UU, pU).size, [HU, , sU] = vp(UU, cU).size;
+          this.moveTo(aU[0] + Math.floor(XU / 2) - Math.floor(HU / 2), aU[2] + Math.floor(dU / 2) - Math.floor(sU / 2), cU)
+        }, this.hoverAt = (UU, pU) => {
+          this.placing.hover = [UU, pU], this.moveCentreTo(this.camera, UU, pU)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (mm, xm) => {
-          const Qm = this.placing,
+        }, this.beginDrag = (UU, pU) => {
+          const aU = this.placing,
             {
-              eye: am,
-              forward: Xm,
-              tanHalfFovX: Om,
-              tanHalfFovY: nm
+              eye: EU,
+              forward: cU,
+              tanHalfFovX: XU,
+              tanHalfFovY: dU
             } = this.camera,
-            gm = {
-              eye: [am[0], am[1], am[2]],
-              forward: [Xm[0], Xm[1], Xm[2]],
-              tanHalfFovX: Om,
-              tanHalfFovY: nm
+            HU = {
+              eye: [EU[0], EU[1], EU[2]],
+              forward: [cU[0], cU[1], cU[2]],
+              tanHalfFovX: XU,
+              tanHalfFovY: dU
             },
-            Ym = Qm.corner[1],
-            cm = zQ(gm, mm, xm, Ym);
-          Qm.hover = null, Qm.drag = cm && {
-            view: gm,
-            ground: cm,
-            corner: [Qm.corner[0], Qm.corner[2]],
-            level: Ym
+            sU = aU.corner[1],
+            hU = nE(HU, UU, pU, sU);
+          aU.hover = null, aU.drag = hU && {
+            view: HU,
+            ground: hU,
+            corner: [aU.corner[0], aU.corner[2]],
+            level: sU
           }
-        }, this.dragTo = (mm, xm) => {
-          const Qm = this.placing.drag,
-            am = Qm && zQ(Qm.view, mm, xm, Qm.level);
-          null !== Qm && null !== am && this.moveTo(Qm.corner[0] + Math.round(am[0] - Qm.ground[0]), Qm.corner[1] + Math.round(am[1] - Qm.ground[1]))
+        }, this.dragTo = (UU, pU) => {
+          const aU = this.placing.drag,
+            EU = aU && nE(aU.view, UU, pU, aU.level);
+          null !== aU && null !== EU && this.moveTo(aU.corner[0] + Math.round(EU[0] - aU.ground[0]), aU.corner[1] + Math.round(EU[1] - aU.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const mm = this.view;
-          mm.waiting || (mm.blocked ? this.LK({
-            ...mm,
+          const UU = this.view;
+          UU.waiting || (UU.blocked ? this.Ov({
+            ...UU,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const mm = this.placing,
+          const UU = this.placing,
             {
-              id: xm,
-              rotation: Qm,
-              corner: am
-            } = mm;
-          this.api.sendMessageToServer(Xm, {
+              id: pU,
+              rotation: aU,
+              corner: EU
+            } = UU;
+          this.api.sendMessageToServer(cU, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: xm,
-            plotsCornerX: am[0],
-            plotsCornerY: am[1],
-            plotsCornerZ: am[2],
-            plotsRotation: Qm
-          }), mm.sent = {
+            plotsBlueprintId: pU,
+            plotsCornerX: EU[0],
+            plotsCornerY: EU[1],
+            plotsCornerZ: EU[2],
+            plotsRotation: aU
+          }), UU.sent = {
             atMs: performance.now(),
-            corner: [...am],
-            rotation: Qm,
+            corner: [...EU],
+            rotation: aU,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(Xm, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(cU, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new MQ(mm), this.meshes = new iQ.l(mm)
+        }, this.chunkWatch = new dE(UU), this.meshes = new HE.l(UU)
       }
       getView() {
         return this.view
       }
-      Py() {
-        const mm = this.placing;
-        null !== mm && (null !== mm.sent && !mm.sent.timedOut && performance.now() - mm.sent.atMs > fx.e ? (mm.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(mm) || this.chunkWatch.changed() || this.view.settled !== HQ(mm, this.view.blocked)) && this.update())
+      rA() {
+        const UU = this.placing;
+        null !== UU && (null !== UU.sent && !UU.sent.timedOut && performance.now() - UU.sent.atMs > Sp.c ? (UU.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(UU) || this.chunkWatch.changed() || this.view.settled !== CE(UU, this.view.blocked)) && this.update())
       }
-      afterRender(mm) {
-        ! function(mm, xm) {
-          for (let Qm = 0; Qm < 3; Qm++) xm.eye[Qm] = mm.cameraPosition[Qm], xm.forward[Qm] = mm.cameraDirection[Qm];
-          xm.tanHalfFovX = mm.tanHalfFovX, xm.tanHalfFovY = mm.tanHalfFovY
-        }(mm, this.camera);
-        const xm = this.placing;
-        null !== xm && null !== xm.hover && this.moveCentreTo(this.camera, xm.hover[0], xm.hover[1])
+      afterRender(UU) {
+        AE(UU, this.camera);
+        const pU = this.placing;
+        null !== pU && null !== pU.hover && this.moveCentreTo(this.camera, pU.hover[0], pU.hover[1])
       }
-      Dy(mm) {
-        const xm = this.placing;
-        if (null === xm || null === xm.sent || "active" !== mm[0]) return;
+      bA(UU) {
+        const pU = this.placing;
+        if (null === pU || null === pU.sent || "active" !== UU[0]) return;
         const {
-          sent: Qm
-        } = xm, [, am, Xm, Om, nm, gm, Ym] = mm;
-        Xm && am === xm.id && Ym === Qm.rotation && Om === Qm.corner[0] && nm === Qm.corner[1] && gm === Qm.corner[2] && this.close()
+          sent: aU
+        } = pU, [, EU, cU, XU, dU, HU, sU] = UU;
+        cU && EU === pU.id && sU === aU.rotation && XU === aU.corner[0] && dU === aU.corner[1] && HU === aU.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -2024,1232 +2068,1250 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(mm) {
-        let [xm, , Qm] = mm;
-        const am = this.api.getTargetedBlock();
-        if (null === am) return null;
-        const [Xm, , Om] = am.position;
-        return [Xm - Math.floor(xm / 2), Om - Math.floor(Qm / 2)]
+      cornerOnTarget(UU) {
+        let [pU, , aU] = UU;
+        const EU = this.api.getTargetedBlock();
+        if (null === EU) return null;
+        const [cU, , XU] = EU.position;
+        return [cU - Math.floor(pU / 2), XU - Math.floor(aU / 2)]
       }
       playerLevel() {
-        var mm;
-        const [xm, Qm, am] = this.api.gJ(this.localPlayerId);
-        if (null !== (mm = this.api.getLocalPlayerMovement()) && void 0 !== mm && mm.onGround) return Math.ceil(Qm - .01);
-        const [Xm, Om, nm] = [Math.floor(xm), Math.floor(Qm), Math.floor(am)];
-        for (let gm = Om; gm >= Om - 2; gm--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(Xm, gm, nm))) return gm + 1;
-        return Om
+        var UU;
+        const [pU, aU, EU] = this.api.uC(this.localPlayerId);
+        if (null !== (UU = this.api.getLocalPlayerMovement()) && void 0 !== UU && UU.onGround) return Math.ceil(aU - .01);
+        const [cU, XU, dU] = [Math.floor(pU), Math.floor(aU), Math.floor(EU)];
+        for (let HU = XU; HU >= XU - 2; HU--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(cU, HU, dU))) return HU + 1;
+        return XU
       }
-      followPlayerLevel(mm) {
-        if (ma(mm)) return !1;
-        const xm = this.playerLevel();
-        return xm !== mm.corner[1] && (mm.corner[1] = xm, !0)
+      followPlayerLevel(UU) {
+        if (rE(UU)) return !1;
+        const pU = this.playerLevel();
+        return pU !== UU.corner[1] && (UU.corner[1] = pU, !0)
       }
-      moveCentreTo(mm, xm, Qm) {
-        const am = this.placing,
-          Xm = zQ(mm, xm, Qm, am.corner[1]);
-        if (null !== Xm) {
-          const [mm, , xm] = Yx(am.id, am.rotation).size;
-          this.moveTo(Math.round(Xm[0] - mm / 2), Math.round(Xm[1] - xm / 2))
+      moveCentreTo(UU, pU, aU) {
+        const EU = this.placing,
+          cU = nE(UU, pU, aU, EU.corner[1]);
+        if (null !== cU) {
+          const [UU, , pU] = vp(EU.id, EU.rotation).size;
+          this.moveTo(Math.round(cU[0] - UU / 2), Math.round(cU[1] - pU / 2))
         }
       }
-      moveTo(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const am = this.placing;
-        if (ma(am)) return;
-        const [Xm, Om, nm] = am.corner;
-        if (this.centreOnPlot(Xm, nm) && !this.centreOnPlot(mm, xm, Qm))
-          if (this.centreOnPlot(mm, nm, Qm)) xm = nm;
+      moveTo(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const EU = this.placing;
+        if (rE(EU)) return;
+        const [cU, XU, dU] = EU.corner;
+        if (this.centreOnPlot(cU, dU) && !this.centreOnPlot(UU, pU, aU))
+          if (this.centreOnPlot(UU, dU, aU)) pU = dU;
           else {
-            if (!this.centreOnPlot(Xm, xm, Qm)) return;
-            mm = Xm
-          } mm === Xm && xm === nm && Qm === am.rotation || (am.rotation = Qm, am.corner = [mm, Om, xm], am.moved = !0, am.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(cU, pU, aU)) return;
+            UU = cU
+          } UU === cU && pU === dU && aU === EU.rotation || (EU.rotation = aU, EU.corner = [UU, XU, pU], EU.moved = !0, EU.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: am,
-          corner: Xm
-        } = this.placing, [Om, , nm] = Yx(am, Qm).size;
-        return this.api.canModifyBlockAt(mm + Math.floor(Om / 2), Xm[1], xm + Math.floor(nm / 2))
+          id: EU,
+          corner: cU
+        } = this.placing, [XU, , dU] = vp(EU, aU).size;
+        return this.api.canModifyBlockAt(UU + Math.floor(XU / 2), cU[1], pU + Math.floor(dU / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.LK(null)
+        this.placing = null, this.meshes.dispose(), this.Ov(null)
       }
       update() {
         const {
-          id: mm,
-          rotation: xm,
-          corner: Qm,
-          refusals: am
-        } = this.placing, Xm = new iQ.k, Om = [];
-        let nm = !1,
-          gm = 0;
+          id: UU,
+          rotation: pU,
+          corner: aU,
+          refusals: EU
+        } = this.placing, cU = new HE.j, XU = [];
+        let dU = !1,
+          HU = 0;
         for (const {
-            offset: ym,
-            block: em
+            offset: vU,
+            block: AU
           }
-          of Yx(mm, xm).cells) {
-          const [mm, xm, am] = [Qm[0] + ym[0], Qm[1] + ym[1], Qm[2] + ym[2]];
-          Om.push(mm, xm, am);
-          const Ym = !this.api.canModifyBlockAt(mm, xm, am),
-            cm = this.api.getBlockId(mm, xm, am),
-            Km = !IQ(cm) && !wQ(this.api.blockNameToBlockId(em), cm);
-          nm ||= Ym, gm += Km ? 1 : 0, Ym || Km ? Xm.add(mm, xm, am, iQ.f, iQ.c) : Xm.add(mm, xm, am, BQ(em), CQ, (0, pQ.h)(em))
+          of vp(UU, pU).cells) {
+          const [UU, pU, EU] = [aU[0] + vU[0], aU[1] + vU[1], aU[2] + vU[2]];
+          XU.push(UU, pU, EU);
+          const sU = !this.api.canModifyBlockAt(UU, pU, EU),
+            hU = this.api.getBlockId(UU, pU, EU),
+            DU = !pE(hU) && !UE(this.api.blockNameToBlockId(AU), hU);
+          dU ||= sU, HU += DU ? 1 : 0, sU || DU ? cU.add(UU, pU, EU, HE.f, HE.e) : cU.add(UU, pU, EU, EE(AU), VE, (0, cE.c)(AU))
         }
-        this.chunkWatch.watch(Om), this.meshes.show(Xm.toArray());
-        const Ym = this.view,
-          cm = ma(this.placing),
-          Km = HQ(this.placing, nm);
-        (null === Ym || void 0 === Ym ? void 0 : Ym.id) === mm && Ym.blocked === nm && Ym.toClear === gm && Ym.waiting === cm && Ym.refusals === am && Ym.settled === Km || this.LK({
-          id: mm,
-          blocked: nm,
-          toClear: gm,
-          waiting: cm,
-          refusals: am,
-          settled: Km
+        this.chunkWatch.watch(XU), this.meshes.show(cU.toArray());
+        const sU = this.view,
+          hU = rE(this.placing),
+          DU = CE(this.placing, dU);
+        (null === sU || void 0 === sU ? void 0 : sU.id) === UU && sU.blocked === dU && sU.toClear === HU && sU.waiting === hU && sU.refusals === EU && sU.settled === DU || this.Ov({
+          id: UU,
+          blocked: dU,
+          toClear: HU,
+          waiting: hU,
+          refusals: EU,
+          settled: DU
         })
       }
-      LK(mm) {
-        this.view = mm, km.k.LK(LQ, mm, !0)
+      Ov(UU) {
+        this.view = UU, qU.n.Ov(KE, UU, !0)
       }
     }
 
-    function HQ(mm, xm) {
+    function CE(UU, pU) {
       let {
-        moved: Qm,
-        stillSinceMs: am
-      } = mm;
-      return !xm && performance.now() - am >= (Qm ? 1500 : 6e3)
+        moved: aU,
+        stillSinceMs: EU
+      } = UU;
+      return !pU && performance.now() - EU >= (aU ? 1500 : 6e3)
     }
 
-    function ma(mm) {
+    function rE(UU) {
       let {
-        sent: xm
-      } = mm;
-      return null !== xm && !xm.timedOut
+        sent: pU
+      } = UU;
+      return null !== pU && !pU.timedOut
     }
-    var xa = Qm(7656);
-    class Qa {
-      constructor(mm) {
-        this.placement = mm, this.press = null
+    var TE = aU(7807);
+    class fE {
+      constructor(UU) {
+        this.placement = UU, this.press = null
       }
-      down(mm) {
+      down(UU) {
         if (null !== this.press) return !1;
         const {
-          id: xm,
-          mouse: Qm,
-          x: am,
-          y: Xm,
-          atMs: Om
-        } = mm;
+          id: pU,
+          mouse: aU,
+          x: EU,
+          y: cU,
+          atMs: XU
+        } = UU;
         return this.press = {
-          id: xm,
-          mouse: Qm,
-          x: am,
-          y: Xm,
-          atMs: Om,
+          id: pU,
+          mouse: aU,
+          x: EU,
+          y: cU,
+          atMs: XU,
           moved: !1
-        }, Qm || this.placement.beginDrag(mm.ndcX, mm.ndcY), !0
+        }, aU || this.placement.beginDrag(UU.ndcX, UU.ndcY), !0
       }
-      move(mm) {
-        const xm = this.press;
-        null !== xm && xm.id === mm.id && (xm.moved ||= Math.hypot(mm.x - xm.x, mm.y - xm.y) > 8), mm.mouse ? this.placement.hoverAt(mm.ndcX, mm.ndcY) : (null === xm || void 0 === xm ? void 0 : xm.id) === mm.id && this.placement.dragTo(mm.ndcX, mm.ndcY)
+      move(UU) {
+        const pU = this.press;
+        null !== pU && pU.id === UU.id && (pU.moved ||= Math.hypot(UU.x - pU.x, UU.y - pU.y) > 8), UU.mouse ? this.placement.hoverAt(UU.ndcX, UU.ndcY) : (null === pU || void 0 === pU ? void 0 : pU.id) === UU.id && this.placement.dragTo(UU.ndcX, UU.ndcY)
       }
-      up(mm) {
-        const xm = this.press;
-        (null === xm || void 0 === xm ? void 0 : xm.id) === mm.id && (this.move(mm), this.end(), !xm.moved && (xm.mouse || mm.atMs - xm.atMs <= 250) && this.placement.tap())
+      up(UU) {
+        const pU = this.press;
+        (null === pU || void 0 === pU ? void 0 : pU.id) === UU.id && (this.move(UU), this.end(), !pU.moved && (pU.mouse || UU.atMs - pU.atMs <= 250) && this.placement.tap())
       }
-      cancel(mm) {
-        var xm;
-        (null === (xm = this.press) || void 0 === xm ? void 0 : xm.id) === mm && this.end()
+      cancel(UU) {
+        var pU;
+        (null === (pU = this.press) || void 0 === pU ? void 0 : pU.id) === UU && this.end()
       }
-      leave(mm) {
+      leave(UU) {
         let {
-          id: xm,
-          mouse: Qm
-        } = mm;
-        Qm && this.placement.endHover(), this.cancel(xm)
+          id: pU,
+          mouse: aU
+        } = UU;
+        aU && this.placement.endHover(), this.cancel(pU)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const aa = "PlotsPlacementLayer";
+    const WE = "PlotsPlacementLayer";
 
-    function Xa(mm) {
+    function qE(UU) {
       let {
-        placement: xm
-      } = mm;
-      return null === (0, Ym.h)(LQ, xm.getView()) ? null : (0, Nm.jsx)(Oa, {
-        placement: xm
+        placement: pU
+      } = UU;
+      return null === (0, sU.e)(KE, pU.getView()) ? null : (0, LU.jsx)(lE, {
+        placement: pU
       })
     }
 
-    function Oa(mm) {
+    function lE(UU) {
       let {
-        placement: xm
-      } = mm;
-      (0, xa.e)(!0, !0, aa);
-      const Qm = (0, Om.useMemo)((() => new Qa(xm)), [xm]);
-      return (0, Nm.jsx)("div", {
+        placement: pU
+      } = UU;
+      (0, TE.e)(!0, !0, WE);
+      const aU = (0, XU.useMemo)((() => new fE(pU)), [pU]);
+      return (0, LU.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: mm => {
-          "mouse" === mm.pointerType && 0 !== mm.button || !Qm.down(na(mm)) || mm.currentTarget.setPointerCapture(mm.pointerId)
+        onPointerDown: UU => {
+          "mouse" === UU.pointerType && 0 !== UU.button || !aU.down(RE(UU)) || UU.currentTarget.setPointerCapture(UU.pointerId)
         },
-        onPointerMove: mm => {
-          Qm.move(na(mm))
+        onPointerMove: UU => {
+          aU.move(RE(UU))
         },
-        onPointerUp: mm => {
-          Qm.up(na(mm))
+        onPointerUp: UU => {
+          aU.up(RE(UU))
         },
-        onPointerCancel: mm => {
-          Qm.cancel(mm.pointerId)
+        onPointerCancel: UU => {
+          aU.cancel(UU.pointerId)
         },
-        onLostPointerCapture: mm => {
-          Qm.cancel(mm.pointerId)
+        onLostPointerCapture: UU => {
+          aU.cancel(UU.pointerId)
         },
-        onPointerLeave: mm => {
-          Qm.leave(na(mm))
+        onPointerLeave: UU => {
+          aU.leave(RE(UU))
         },
         "aria-hidden": !0
       })
     }
 
-    function na(mm) {
+    function RE(UU) {
       const {
-        left: xm,
-        top: Qm,
-        width: am,
-        height: Xm
-      } = mm.currentTarget.getBoundingClientRect();
+        left: pU,
+        top: aU,
+        width: EU,
+        height: cU
+      } = UU.currentTarget.getBoundingClientRect();
       return {
-        id: mm.pointerId,
-        mouse: "mouse" === mm.pointerType,
-        x: mm.clientX,
-        y: mm.clientY,
-        ndcX: (mm.clientX - xm) / am * 2 - 1,
-        ndcY: 1 - (mm.clientY - Qm) / Xm * 2,
-        atMs: mm.timeStamp
+        id: UU.pointerId,
+        mouse: "mouse" === UU.pointerType,
+        x: UU.clientX,
+        y: UU.clientY,
+        ndcX: (UU.clientX - pU) / EU * 2 - 1,
+        ndcY: 1 - (UU.clientY - aU) / cU * 2,
+        atMs: UU.timeStamp
       }
     }
 
-    function ga() {
-      return (0, sx.x)().some((mm => mm !== sx.f && mm !== aa))
+    function FE() {
+      return (0, Lp.t)().some((UU => UU !== Lp.h && UU !== WE))
     }
-    const Ya = 2500;
 
-    function va(mm) {
-      let {
-        hud: xm,
-        guide: Qm,
-        tracker: am,
-        placement: Xm,
-        children: nm
-      } = mm;
+    function PE(UU) {
       const {
-        t: ym
-      } = (0, Km.A)(), {
-        isTouchScreen: em
-      } = (0, gm.s)(["isTouchScreen"]), Fm = (0, Ym.h)(Fx, xm.getGuide()), bm = (0, Ym.h)(ex, xm.getPlot()), Vm = (0, Ym.h)(vx, am.get()), Dm = function(mm) {
-        const {
-          loadingOverlayVisible: xm
-        } = (0, gm.s)(["loadingOverlayVisible"]), Qm = (0, rx.m)(), am = (0, Gx.b)(), [Xm, nm] = (0, Om.useState)(ga);
-        (0, Om.useEffect)((() => {
-          const mm = () => {
-            nm(ga())
-          };
-          mm();
-          const xm = (0, sx.u)(mm),
-            Qm = (0, sx.q)(mm);
-          return () => {
-            xm(), Qm()
-          }
-        }), []);
-        const cm = (0, Ym.h)(LQ, mm.getView()),
-          Km = "clientGame" === (0, dx.B)(Qm);
-        return {
-          hudHidden: am || xm,
-          journalOpen: Km,
-          covered: Xm || Qm.length > 0 && !Km,
-          placing: null === cm ? null : cm.settled ? "placeBuild" : "placeSpot"
+        loadingOverlayVisible: pU
+      } = (0, HU.o)(["loadingOverlayVisible"]), aU = (0, Yp.n)(), EU = (0, Gp.b)(), [cU, dU] = (0, XU.useState)(FE);
+      (0, XU.useEffect)((() => {
+        const UU = () => {
+          dU(FE())
+        };
+        UU();
+        const pU = (0, Lp.s)(UU),
+          aU = (0, Lp.o)(UU);
+        return () => {
+          pU(), aU()
         }
-      }(Xm), um = function(mm, xm, Qm) {
-        return "none" === mm[0] || Qm.hudHidden || Qm.journalOpen || Qm.covered ? null : null !== Qm.placing ? Qm.placing : null !== xm ? "build" : "choose" === mm[1] ? "openJournal" : null
-      }(Fm, null === Vm ? null : Vm.id, Dm), Pm = function() {
-        const [mm, xm] = (0, Om.useState)(null), [Qm, am] = (0, Om.useState)(!1);
-        return (0, Ym.d)(bx, (() => {
-          xm(performance.now())
-        })), (0, Om.useEffect)((() => {
-          if (null === mm) return;
-          const xm = window.setTimeout((() => {
-              am(!0)
-            }), Ya),
-            Qm = window.setTimeout((() => {
-              am(!1)
-            }), 7500);
-          return () => {
-            window.clearTimeout(xm), window.clearTimeout(Qm)
-          }
-        }), [mm]), Qm
-      }() && !Dm.hudHidden && !Dm.covered && !Dm.journalOpen && null === Dm.placing, [tm, Jm] = (0, Om.useState)(!1);
-      (0, Om.useEffect)((() => {
-        Dm.journalOpen && Jm(!0)
-      }), [Dm.journalOpen]);
-      const [Am, km] = (0, Om.useState)(null), [om, Sm] = (0, Om.useState)(null), [Tm, rm] = (0, Om.useState)(null), dm = (0, Om.useMemo)((() => ({
-        hint: um,
-        journalRef: km,
-        placementCardRef: Sm,
-        buildRef: rm
-      })), [um]), sm = "plot" === bm[0] && "own" === bm[5], Gm = em && !tm && sm ? {
-        onSkip: Qm.skip
+      }), []);
+      const hU = (0, sU.e)(KE, UU.getView()),
+        DU = "clientGame" === (0, Np.y)(aU);
+      return {
+        hudHidden: EU || pU,
+        journalOpen: DU,
+        covered: cU || aU.length > 0 && !DU,
+        placing: null === hU ? null : hU.settled ? "placeBuild" : "placeSpot"
+      }
+    }
+
+    function IE(UU) {
+      let {
+        hud: pU,
+        guide: aU,
+        tracker: EU,
+        placement: cU,
+        children: dU
+      } = UU;
+      const {
+        t: vU
+      } = (0, DU.J)(), {
+        isTouchScreen: AU
+      } = (0, HU.o)(["isTouchScreen"]), nU = (0, sU.e)(Cp, pU.getGuide()), MU = (0, sU.e)(bp, pU.getPlot()), KU = (0, sU.e)(Ap, EU.get()), VU = PE(cU), bU = Bp(nU, null === KU ? null : KU.id, VU), CU = ZE() && !VU.hudHidden && !VU.covered && !VU.journalOpen && null === VU.placing, [rU, TU] = (0, XU.useState)(!1);
+      (0, XU.useEffect)((() => {
+        VU.journalOpen && TU(!0)
+      }), [VU.journalOpen]);
+      const [fU, qU] = (0, XU.useState)(null), [lU, RU] = (0, XU.useState)(null), [FU, PU] = (0, XU.useState)(null), IU = (0, XU.useMemo)((() => ({
+        hint: bU,
+        journalRef: qU,
+        placementCardRef: RU,
+        buildRef: PU
+      })), [bU]), ZU = "plot" === MU[0] && "own" === MU[5], xU = AU && !rU && ZU ? {
+        onSkip: aU.skip
       } : null;
-      return (0, Nm.jsxs)(Zm.Provider, {
-        value: dm,
-        children: [nm, "openJournal" === um && null !== Am && (0, Nm.jsx)(Ax, {
-          target: Am,
+      return (0, LU.jsxs)(WU.Provider, {
+        value: IU,
+        children: [dU, "openJournal" === bU && null !== fU && (0, LU.jsx)(Fp, {
+          target: fU,
           placement: "left",
-          spotlight: Gm,
-          children: em ? ym("plotsGame:guideOpenJournal") : ym("plotsGame:guideOpenJournalKeys", {
-            key: (0, cm.k)(wm)
+          spotlight: xU,
+          children: AU ? vU("plotsGame:guideOpenJournal") : vU("plotsGame:guideOpenJournalKeys", {
+            key: (0, hU.q)(GU)
           })
-        }), "placeSpot" === um && null !== om && (0, Nm.jsxs)(Nm.Fragment, {
-          children: [em && (0, Nm.jsx)(Tx, {}), (0, Nm.jsx)(Ax, {
-            target: om,
+        }), "placeSpot" === bU && null !== lU && (0, LU.jsxs)(LU.Fragment, {
+          children: [AU && (0, LU.jsx)(zp, {}), (0, LU.jsx)(Fp, {
+            target: lU,
             placement: "top",
-            children: ym(em ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: vU(AU ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === um && null !== Tm && null !== om && (0, Nm.jsx)(Ax, {
-          target: em ? Tm : om,
+        }), "placeBuild" === bU && null !== FU && null !== lU && (0, LU.jsx)(Fp, {
+          target: AU ? FU : lU,
           placement: "top",
-          children: ym(em ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === um && null !== Vm && (0, Nm.jsx)(ox, {
-          progress: Vm,
-          guide: Qm
-        }), Pm && null !== Am && (0, Nm.jsx)(Ax, {
-          target: Am,
+          children: vU(AU ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === bU && null !== KU && (0, LU.jsx)(Zp, {
+          progress: KU,
+          guide: aU
+        }), CU && null !== fU && (0, LU.jsx)(Fp, {
+          target: fU,
           placement: "left",
-          children: ym("plotsGame:guideMoreBuilds")
+          children: vU("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var ca = Qm(65959),
-      Ka = Qm(65968);
-    class ya {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.nextCell = Qm, this.hand = null, this.skip = () => {
+
+    function ZE() {
+      const [UU, pU] = (0, XU.useState)(null), [aU, EU] = (0, XU.useState)(!1);
+      return (0, sU.c)(rp, (() => {
+        pU(performance.now())
+      })), (0, XU.useEffect)((() => {
+        if (null === UU) return;
+        const pU = window.setTimeout((() => {
+            EU(!0)
+          }), 2500),
+          aU = window.setTimeout((() => {
+            EU(!1)
+          }), 7500);
+        return () => {
+          window.clearTimeout(pU), window.clearTimeout(aU)
+        }
+      }), [UU]), aU
+    }
+    var xE = aU(66812),
+      zE = aU(66816);
+    class BE {
+      constructor(UU, pU, aU) {
+        this.api = UU, this.localPlayerId = pU, this.nextCell = aU, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = mm => {
-          this.hand = mm
+        }, this.bindHand = UU => {
+          this.hand = UU
         }
       }
-      afterRender(mm) {
-        const xm = this.hand;
-        if (null === xm) return;
-        const Qm = this.nextCell.get();
-        if (null === Qm) return void(0, ca.g)(xm, !0);
-        const am = (0, Ka.e)(xm, mm, this.api.getPositionView(this.localPlayerId), Qm, 1, 40);
-        null !== am && (0, ca.d)(xm, Math.round(100 * am.x) / 100, Math.round(100 * am.y) / 100)
+      afterRender(UU) {
+        const pU = this.hand;
+        if (null === pU) return;
+        const aU = this.nextCell.get();
+        if (null === aU) return void(0, xE.f)(pU, !0);
+        const EU = (0, zE.c)(pU, UU, this.api.getPositionView(this.localPlayerId), aU, 1, 40);
+        null !== EU && (0, xE.d)(pU, Math.round(100 * EU.x) / 100, Math.round(100 * EU.y) / 100)
       }
     }
-    var ea = Qm(1934),
-      Fa = Qm(7663),
-      ba = Qm(1136);
-    const Va = {
-        farm_hut: Qm.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: Qm.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: Qm.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: Qm.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: Qm.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: Qm.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: Qm.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: Qm.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: Qm.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: Qm.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: Qm.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: Qm.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var uE = aU(2018),
+      YE = aU(7812),
+      NE = aU(1199);
+    const LE = {
+        farm_hut: aU.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: aU.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: aU.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: aU.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: aU.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: aU.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: aU.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: aU.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: aU.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: aU.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: aU.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: aU.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      Da = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      ua = ["market_stand", "rusticHome_tent", "farm_hut"].map((mm => ({
-        id: mm,
-        blocks: Yx(mm, 0).cells.length
-      }))).sort(((mm, xm) => mm.blocks - xm.blocks)).map(((mm, xm) => ({
-        ...mm,
-        effortKey: Da[xm]
+      GE = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      SE = ["market_stand", "rusticHome_tent", "farm_hut"].map((UU => ({
+        id: UU,
+        blocks: vp(UU, 0).cells.length
+      }))).sort(((UU, pU) => UU.blocks - pU.blocks)).map(((UU, pU) => ({
+        ...UU,
+        effortKey: GE[pU]
       })));
 
-    function Pa(mm) {
+    function iE(UU) {
       let {
-        onBuild: xm
-      } = mm;
+        onBuild: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("div", {
+        t: aU
+      } = (0, DU.J)();
+      return (0, LU.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, Nm.jsxs)("div", {
+        children: (0, LU.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, Nm.jsx)("h3", {
+          children: [(0, LU.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: Qm("plotsGame:guidePickTitle")
-          }), (0, Nm.jsxs)("p", {
+            children: aU("plotsGame:guidePickTitle")
+          }), (0, LU.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, Nm.jsx)("img", {
-              src: ux,
+            children: [(0, LU.jsx)("img", {
+              src: Wp,
               alt: "",
               draggable: !1
-            }), Qm("plotsGame:guidePickNote")]
-          }), (0, Nm.jsx)("div", {
+            }), aU("plotsGame:guidePickNote")]
+          }), (0, LU.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: ua.map((mm => {
+            children: SE.map((UU => {
               let {
-                id: am,
-                blocks: Xm,
-                effortKey: Om
-              } = mm;
-              return (0, Nm.jsxs)("article", {
+                id: EU,
+                blocks: cU,
+                effortKey: XU
+              } = UU;
+              return (0, LU.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, Nm.jsx)("button", {
+                children: [(0, LU.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    xm(am)
+                    pU(EU)
                   },
-                  children: (0, Nm.jsx)("img", {
-                    src: Va[am],
+                  children: (0, LU.jsx)("img", {
+                    src: LE[EU],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, Nm.jsxs)("div", {
+                }), (0, LU.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, Nm.jsxs)("span", {
+                  children: [(0, LU.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, Nm.jsx)("span", {
+                    children: [(0, LU.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: Qm(rm(am).displayName.translationKey)
-                    }), (0, Nm.jsx)("span", {
+                      children: aU(PU(EU).displayName.translationKey)
+                    }), (0, LU.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: Qm(Om)
-                    }), (0, Nm.jsx)("span", {
+                      children: aU(XU)
+                    }), (0, LU.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: Qm("plotsGame:journalBlocks", {
-                        blocks: String(Xm)
+                      children: aU("plotsGame:journalBlocks", {
+                        blocks: String(cU)
                       })
                     })]
-                  }), (0, Nm.jsx)(ea.l, {
+                  }), (0, LU.jsx)(uE.j, {
                     onClick: () => {
-                      xm(am)
+                      pU(EU)
                     },
-                    children: Qm("plotsGame:placementBuild")
+                    children: aU("plotsGame:placementBuild")
                   })]
                 })]
-              }, am)
+              }, EU)
             }))
           })]
         })
       })
     }
 
-    function ta(mm) {
+    function jE(UU) {
       let {
-        direction: xm,
-        disabled: Qm,
-        onTurn: am
-      } = mm;
+        direction: pU,
+        disabled: aU,
+        onTurn: EU
+      } = UU;
       const {
-        t: Xm
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("div", {
-        className: em()("PlotsJournalArrow", xm),
-        children: (0, Nm.jsx)(ea.f, {
-          disabled: Qm,
-          ariaLabel: Xm("Forward" === xm ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: cU
+      } = (0, DU.J)();
+      return (0, LU.jsx)("div", {
+        className: AU()("PlotsJournalArrow", pU),
+        children: (0, LU.jsx)(uE.c, {
+          disabled: aU,
+          ariaLabel: cU("Forward" === pU ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            am(xm)
+            EU(pU)
           },
-          children: (0, Nm.jsx)(Dm.d, {
+          children: (0, LU.jsx)(VU.d, {
             name: "angle-up"
           })
         })
       })
     }
-    var Ja = Qm(6399);
-    const Aa = {
+    var eE = aU(6514);
+    const QE = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function Za(mm) {
+    function tE(UU) {
       let {
-        page: xm,
-        building: Qm,
-        onBuild: am,
-        onPutAway: Xm
-      } = mm;
+        page: pU,
+        building: aU,
+        onBuild: EU,
+        onPutAway: cU
+      } = UU;
       const {
-        t: Om
-      } = (0, Km.A)(), {
-        displayName: nm,
-        tier: gm
-      } = rm(xm.id), Ym = Yx(xm.id, 0).cells.length, cm = "locked" === xm.state, ym = Qm ? ea.f : ea.l;
-      return (0, Nm.jsxs)("article", {
-        className: em()("PlotsJournalPage", {
-          Locked: cm
+        t: XU
+      } = (0, DU.J)(), {
+        displayName: dU,
+        tier: HU
+      } = PU(pU.id), sU = vp(pU.id, 0).cells.length, hU = "locked" === pU.state, vU = aU ? uE.c : uE.j;
+      return (0, LU.jsxs)("article", {
+        className: AU()("PlotsJournalPage", {
+          Locked: hU
         }),
-        children: [(0, Nm.jsx)("h3", {
+        children: [(0, LU.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: Om(nm.translationKey)
-        }), (0, Nm.jsxs)("div", {
+          children: XU(dU.translationKey)
+        }), (0, LU.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [Om(Aa[gm]), " \xb7 ", Om("plotsGame:journalBlocks", {
-            blocks: String(Ym)
+          children: [XU(QE[HU]), " \xb7 ", XU("plotsGame:journalBlocks", {
+            blocks: String(sU)
           })]
-        }), (0, Nm.jsxs)("div", {
+        }), (0, LU.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [Tm.map((mm => (0, Nm.jsx)("img", {
-            className: em()({
-              Shown: mm === xm.id
+          children: [FU.map((UU => (0, LU.jsx)("img", {
+            className: AU()({
+              Shown: UU === pU.id
             }),
-            src: Va[mm],
+            src: LE[UU],
             alt: "",
             draggable: !1
-          }, mm))), "completed" === xm.state && (0, Nm.jsx)("span", {
+          }, UU))), "completed" === pU.state && (0, LU.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: Om("plotsGame:journalBuilt")
-          }), cm && (0, Nm.jsx)("span", {
+            children: XU("plotsGame:journalBuilt")
+          }), hU && (0, LU.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, Nm.jsx)(Dm.d, {
+            children: (0, LU.jsx)(VU.d, {
               name: "lock"
             })
           })]
-        }), null !== xm.note && (0, Nm.jsx)("p", {
+        }), null !== pU.note && (0, LU.jsx)("p", {
           className: "PlotsJournalNote",
-          children: Om(xm.note)
-        }), (0, Nm.jsxs)("div", {
+          children: XU(pU.note)
+        }), (0, LU.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === xm.state && (0, Nm.jsx)("p", {
+          children: ["locked" === pU.state && (0, LU.jsx)("p", {
             className: "PlotsJournalHint",
-            children: Om("plotsGame:journalLocked", {
-              name: Om(rm(xm.unlockedBy).displayName.translationKey)
+            children: XU("plotsGame:journalLocked", {
+              name: XU(PU(pU.unlockedBy).displayName.translationKey)
             })
-          }), xm.active && (0, Nm.jsxs)(Nm.Fragment, {
-            children: [(0, Nm.jsx)("p", {
+          }), pU.active && (0, LU.jsxs)(LU.Fragment, {
+            children: [(0, LU.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: Om("plotsGame:journalBuilding")
-            }), (0, Nm.jsx)(ea.g, {
-              onClick: Xm,
-              children: Om("plotsGame:journalPutAway")
+              children: XU("plotsGame:journalBuilding")
+            }), (0, LU.jsx)(uE.e, {
+              onClick: cU,
+              children: XU("plotsGame:journalPutAway")
             })]
-          }), !cm && !xm.active && (0, Nm.jsx)(ym, {
+          }), !hU && !pU.active && (0, LU.jsx)(vU, {
             onClick: () => {
-              am(xm.id)
+              EU(pU.id)
             },
-            children: Om("plotsGame:placementBuild")
+            children: XU("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function ka(mm) {
+    function JE(UU) {
       let {
-        className: xm,
-        page: Qm,
-        hidden: am,
-        building: Xm,
-        journal: nm
-      } = mm;
-      const gm = (0, Om.useRef)(null);
-      return (0, Ja.c)(gm, am), (0, Nm.jsxs)("div", {
-        ref: gm,
-        className: em()("PlotsJournalSide", xm),
-        children: [void 0 !== Qm && (0, Nm.jsx)(Za, {
-          page: Qm,
-          building: Xm,
-          onBuild: nm.build,
-          onPutAway: nm.putAway
-        }), void 0 === Qm && (0, Nm.jsx)("div", {
+        className: pU,
+        page: aU,
+        hidden: EU,
+        building: cU,
+        journal: dU
+      } = UU;
+      const HU = (0, XU.useRef)(null);
+      return (0, eE.d)(HU, EU), (0, LU.jsxs)("div", {
+        ref: HU,
+        className: AU()("PlotsJournalSide", pU),
+        children: [void 0 !== aU && (0, LU.jsx)(tE, {
+          page: aU,
+          building: cU,
+          onBuild: dU.build,
+          onPutAway: dU.putAway
+        }), void 0 === aU && (0, LU.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var oa = Qm(2651);
+    var yE = aU(2708);
 
-    function Sa(mm) {
-      return Math.cos((0, oa.g)(mm))
+    function kE(UU, pU) {
+      return Math.abs(UU) > 8 && Math.abs(UU) > Math.abs(pU)
     }
 
-    function Ta(mm) {
-      return (0, oa.u)(Math.acos(TQ.c.clamp(mm, -1, 1)))
+    function oE(UU, pU, aU, EU) {
+      return (UU < 0 ? aU : EU) ? Qa.e.clampAbs(UU, pU) : Math.sign(UU) * pU * (1 - 1 / (.55 * Math.abs(UU) / pU + 1))
     }
 
-    function ra(mm, xm, Qm, am, Xm) {
-      const Om = Math.abs(xm - mm),
-        nm = (0, oa.u)(Xm / (Qm * Math.abs(Math.sin((0, oa.g)(mm))))),
-        gm = 450 * Math.min(1, Om / am),
-        Ym = nm > 0 ? 3 * Om / nm : 1 / 0;
-      return Math.round(Math.max(120, Math.min(gm, Ym)))
+    function gE(UU, pU, aU, EU) {
+      return (UU < 0 ? aU : EU) ? UU : Math.sign(UU) * pU * (1 / (1 - Math.min(Math.abs(UU) / pU, .99)) - 1) / .55
     }
-    class da {
+
+    function mE(UU, pU, aU, EU, cU) {
+      if (Math.abs(pU) >= .3 ? Math.sign(pU) !== Math.sign(UU) : Math.abs(UU) < .5 * aU) return null;
+      const XU = UU < 0 ? "Forward" : "Back";
+      return ("Forward" === XU ? EU : cU) ? XU : null
+    }
+
+    function wE(UU) {
+      return Math.cos((0, yE.m)(UU))
+    }
+
+    function OE(UU) {
+      return (0, yE.B)(Math.acos(Qa.e.clamp(UU, -1, 1)))
+    }
+
+    function Uc(UU, pU, aU, EU) {
+      const cU = aU * wE("Forward" === UU ? 0 : EU) + pU;
+      return Qa.e.clamp(OE(cU / aU), 0, EU)
+    }
+
+    function pc(UU, pU, aU, EU) {
+      return aU * (wE(pU) - wE("Forward" === UU ? 0 : EU))
+    }
+
+    function ac(UU, pU, aU, EU, cU) {
+      const XU = Math.abs(pU - UU),
+        dU = (0, yE.B)(cU / (aU * Math.abs(Math.sin((0, yE.m)(UU))))),
+        HU = 450 * Math.min(1, XU / EU),
+        sU = dU > 0 ? 3 * XU / dU : 1 / 0;
+      return Math.round(Math.max(120, Math.min(HU, sU)))
+    }
+    class Ec {
       constructor() {
         this.samples = []
       }
-      add(mm, xm) {
+      add(UU, pU) {
         for (this.samples.push({
-            x: mm,
-            at: xm
-          }); xm - this.samples[0].at > 100;) this.samples.shift()
+            x: UU,
+            at: pU
+          }); pU - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const mm = this.samples[0],
-          xm = this.samples[this.samples.length - 1];
-        return xm.at > mm.at ? (xm.x - mm.x) / (xm.at - mm.at) : 0
+        const UU = this.samples[0],
+          pU = this.samples[this.samples.length - 1];
+        return pU.at > UU.at ? (pU.x - UU.x) / (pU.at - UU.at) : 0
       }
     }
-    var sa = Qm(3821);
+    var cc = aU(3847);
 
-    function Ga(mm) {
-      return Ta(new DOMMatrixReadOnly(getComputedStyle(mm).transform).m11)
+    function Xc(UU) {
+      return OE(new DOMMatrixReadOnly(getComputedStyle(UU).transform).m11)
     }
 
-    function fa(mm, xm) {
-      mm.style.transform = `rotateY(${-xm}deg)`, mm.classList.add("Turning")
+    function dc(UU, pU) {
+      UU.style.transform = `rotateY(${-pU}deg)`, UU.classList.add("Turning")
     }
 
-    function ha(mm, xm, Qm) {
-      const [am, Xm] = (0, Om.useState)(Qm), nm = (0, Om.useRef)(null), gm = (0, Om.useRef)(null), Ym = (0, Om.useRef)({
+    function Hc(UU, pU, aU) {
+      const [EU, cU] = (0, XU.useState)(aU), dU = (0, XU.useRef)(null), HU = (0, XU.useRef)(null), sU = (0, XU.useRef)({
         Forward: null,
         Back: null
-      }), cm = xm ? 2 : 1, Km = xm ? 180 : 90, ym = am - am % cm, em = ym > 0, Fm = ym + cm < mm, bm = (0, Om.useCallback)((() => {
-        const mm = gm.current;
-        return null === mm ? ym : (gm.current = null, mm.animation.cancel(), (xm = Ym.current[mm.direction]).style.transform = "", xm.classList.remove("Turning"), null === mm.next ? ym : (Xm(mm.next), mm.next));
-        var xm
-      }), [ym]), Vm = (0, Om.useCallback)(((mm, xm, Qm, am) => {
-        const Xm = Ym.current[mm],
-          Om = Ga(Xm),
-          nm = xm === ("Forward" === mm) ? Km : 0;
-        fa(Xm, nm);
-        const ym = Xm.animate([{
-          transform: `rotateY(${-Om}deg)`
+      }), hU = pU ? 2 : 1, DU = pU ? 180 : 90, vU = EU - EU % hU, AU = vU > 0, nU = vU + hU < UU, MU = (0, XU.useCallback)((() => {
+        const UU = HU.current;
+        return null === UU ? vU : (HU.current = null, UU.animation.cancel(), (pU = sU.current[UU.direction]).style.transform = "", pU.classList.remove("Turning"), null === UU.next ? vU : (cU(UU.next), UU.next));
+        var pU
+      }), [vU]), KU = (0, XU.useCallback)(((UU, pU, aU, EU) => {
+        const cU = sU.current[UU],
+          XU = Xc(cU),
+          dU = pU === ("Forward" === UU) ? DU : 0;
+        dc(cU, dU);
+        const vU = cU.animate([{
+          transform: `rotateY(${-XU}deg)`
         }, {
-          transform: `rotateY(${-nm}deg)`
+          transform: `rotateY(${-dU}deg)`
         }], {
-          duration: (0, sa.d)() ? 0 : ra(Om, nm, Xm.offsetWidth, Km, nm > Om ? -Qm : Qm),
+          duration: (0, cc.b)() ? 0 : ac(XU, dU, cU.offsetWidth, DU, dU > XU ? -aU : aU),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        gm.current = {
-          direction: mm,
-          animation: ym,
-          next: xm ? am + ("Forward" === mm ? cm : -cm) : null
-        }, ym.onfinish = () => {
-          var mm;
-          (null === (mm = gm.current) || void 0 === mm ? void 0 : mm.animation) === ym && bm()
+        HU.current = {
+          direction: UU,
+          animation: vU,
+          next: pU ? EU + ("Forward" === UU ? hU : -hU) : null
+        }, vU.onfinish = () => {
+          var UU;
+          (null === (UU = HU.current) || void 0 === UU ? void 0 : UU.animation) === vU && MU()
         }
-      }), [cm, Km, bm]), Dm = (0, Om.useCallback)((xm => {
-        if (null !== nm.current) return;
-        const Qm = bm();
-        ("Forward" === xm ? Qm + cm < mm : Qm > 0) && Vm(xm, !0, 0, Qm)
-      }), [bm, Vm, cm, mm]);
-      (0, Om.useEffect)((() => () => {
-        var mm;
-        null === (mm = gm.current) || void 0 === mm || mm.animation.cancel()
-      }), []), (0, Om.useEffect)((() => {
-        const mm = mm => {
-          var xm;
-          mm.pointerId !== (null === (xm = nm.current) || void 0 === xm ? void 0 : xm.pointerId) || nm.current.following || (nm.current = null)
+      }), [hU, DU, MU]), VU = (0, XU.useCallback)((pU => {
+        if (null !== dU.current) return;
+        const aU = MU();
+        ("Forward" === pU ? aU + hU < UU : aU > 0) && KU(pU, !0, 0, aU)
+      }), [MU, KU, hU, UU]);
+      (0, XU.useEffect)((() => () => {
+        var UU;
+        null === (UU = HU.current) || void 0 === UU || UU.animation.cancel()
+      }), []), (0, XU.useEffect)((() => {
+        const UU = UU => {
+          var pU;
+          UU.pointerId !== (null === (pU = dU.current) || void 0 === pU ? void 0 : pU.pointerId) || dU.current.following || (dU.current = null)
         };
-        return window.addEventListener("pointerup", mm), () => {
-          window.removeEventListener("pointerup", mm)
+        return window.addEventListener("pointerup", UU), () => {
+          window.removeEventListener("pointerup", UU)
         }
       }), []);
-      const um = (mm, xm, Qm) => {
-          const am = function(mm, xm, Qm, am) {
-            return (mm < 0 ? Qm : am) ? TQ.c.clampAbs(mm, xm) : Math.sign(mm) * xm * (1 - 1 / (.55 * Math.abs(mm) / xm + 1))
-          }(mm.base + Qm, cm * mm.width, Fm, em);
-          return "Forward" === xm ? Math.min(am, 0) : Math.max(am, 0)
+      const bU = (UU, pU, aU) => {
+          const EU = oE(UU.base + aU, hU * UU.width, nU, AU);
+          return "Forward" === pU ? Math.min(EU, 0) : Math.max(EU, 0)
         },
-        Pm = (mm, xm) => {
-          const Qm = nm.current;
-          if (nm.current = null, null === Qm.direction) return;
-          Qm.speed.add(mm, xm);
-          const am = Qm.speed.get(),
-            Xm = um(Qm, Qm.direction, mm - Qm.x);
-          Vm(Qm.direction, null !== function(mm, xm, Qm, am, Xm) {
-            if (Math.abs(xm) >= .3 ? Math.sign(xm) !== Math.sign(mm) : Math.abs(mm) < .5 * Qm) return null;
-            const Om = mm < 0 ? "Forward" : "Back";
-            return ("Forward" === Om ? am : Xm) ? Om : null
-          }(Xm, am, cm * Qm.width, Fm, em), am, ym)
-        },
-        tm = {
-          onPointerDown: mm => {
-            var xm;
-            if (!mm.isPrimary || 0 !== mm.button || null !== gm.current && null !== mm.target.closest("button")) return;
-            const Qm = new da;
-            Qm.add(mm.clientX, mm.timeStamp);
-            const am = Ym.current.Forward.offsetWidth,
-              Xm = gm.current;
-            gm.current = null;
-            let Om = 0;
-            if (null !== Xm) {
-              const xm = Ym.current[Xm.direction],
-                Qm = Ga(xm);
-              Xm.animation.cancel(), fa(xm, Qm), Om = function(mm, xm, Qm, am) {
-                return (mm < 0 ? Qm : am) ? mm : Math.sign(mm) * xm * (1 / (1 - Math.min(Math.abs(mm) / xm, .99)) - 1) / .55
-              }(function(mm, xm, Qm, am) {
-                return Qm * (Sa(xm) - Sa("Forward" === mm ? 0 : am))
-              }(Xm.direction, Qm, am, Km), cm * am, Fm, em), mm.currentTarget.setPointerCapture(mm.pointerId)
-            }
-            nm.current = {
-              pointerId: mm.pointerId,
-              x: mm.clientX,
-              y: mm.clientY,
-              base: Om,
-              width: am,
-              following: null !== Xm,
-              direction: null !== (xm = null === Xm || void 0 === Xm ? void 0 : Xm.direction) && void 0 !== xm ? xm : null,
-              speed: Qm
-            }
-          },
-          onPointerMove: mm => {
-            const xm = nm.current;
-            if (null === xm || mm.pointerId !== xm.pointerId) return;
-            if (0 === mm.buttons) return void Pm(mm.clientX, mm.timeStamp);
-            const Qm = mm.clientX - xm.x;
-            !xm.following && function(mm, xm) {
-              return Math.abs(mm) > 8 && Math.abs(mm) > Math.abs(xm)
-            }(Qm, mm.clientY - xm.y) && (xm.following = !0, xm.direction = Qm < 0 ? "Forward" : "Back", mm.currentTarget.setPointerCapture(mm.pointerId)), null !== xm.direction && (xm.speed.add(mm.clientX, mm.timeStamp), fa(Ym.current[xm.direction], function(mm, xm, Qm, am) {
-              const Xm = Qm * Sa("Forward" === mm ? 0 : am) + xm;
-              return TQ.c.clamp(Ta(Xm / Qm), 0, am)
-            }(xm.direction, um(xm, xm.direction, Qm), xm.width, Km)))
-          },
-          onPointerUp: mm => {
-            var xm;
-            mm.pointerId === (null === (xm = nm.current) || void 0 === xm ? void 0 : xm.pointerId) && Pm(mm.clientX, mm.timeStamp)
-          },
-          onPointerCancel: mm => {
-            const xm = nm.current;
-            mm.pointerId === (null === xm || void 0 === xm ? void 0 : xm.pointerId) && (nm.current = null, null !== xm.direction && Vm(xm.direction, !1, 0, ym))
-          }
+        CU = (UU, pU) => {
+          const aU = dU.current;
+          if (dU.current = null, null === aU.direction) return;
+          aU.speed.add(UU, pU);
+          const EU = aU.speed.get(),
+            cU = bU(aU, aU.direction, UU - aU.x);
+          KU(aU.direction, null !== mE(cU, EU, hU * aU.width, nU, AU), EU, vU)
         };
       return {
-        first: ym,
-        step: cm,
-        canGoBack: em,
-        canGoForward: Fm,
-        turnPage: Dm,
-        leaves: Ym,
-        pagesHandlers: tm
+        first: vU,
+        step: hU,
+        canGoBack: AU,
+        canGoForward: nU,
+        turnPage: VU,
+        leaves: sU,
+        pagesHandlers: {
+          onPointerDown: UU => {
+            var pU;
+            if (!UU.isPrimary || 0 !== UU.button || null !== HU.current && null !== UU.target.closest("button")) return;
+            const aU = new Ec;
+            aU.add(UU.clientX, UU.timeStamp);
+            const EU = sU.current.Forward.offsetWidth,
+              cU = HU.current;
+            HU.current = null;
+            let XU = 0;
+            if (null !== cU) {
+              const pU = sU.current[cU.direction],
+                aU = Xc(pU);
+              cU.animation.cancel(), dc(pU, aU), XU = gE(pc(cU.direction, aU, EU, DU), hU * EU, nU, AU), UU.currentTarget.setPointerCapture(UU.pointerId)
+            }
+            dU.current = {
+              pointerId: UU.pointerId,
+              x: UU.clientX,
+              y: UU.clientY,
+              base: XU,
+              width: EU,
+              following: null !== cU,
+              direction: null !== (pU = null === cU || void 0 === cU ? void 0 : cU.direction) && void 0 !== pU ? pU : null,
+              speed: aU
+            }
+          },
+          onPointerMove: UU => {
+            const pU = dU.current;
+            if (null === pU || UU.pointerId !== pU.pointerId) return;
+            if (0 === UU.buttons) return void CU(UU.clientX, UU.timeStamp);
+            const aU = UU.clientX - pU.x;
+            !pU.following && kE(aU, UU.clientY - pU.y) && (pU.following = !0, pU.direction = aU < 0 ? "Forward" : "Back", UU.currentTarget.setPointerCapture(UU.pointerId)), null !== pU.direction && (pU.speed.add(UU.clientX, UU.timeStamp), dc(sU.current[pU.direction], Uc(pU.direction, bU(pU, pU.direction, aU), pU.width, DU)))
+          },
+          onPointerUp: UU => {
+            var pU;
+            UU.pointerId === (null === (pU = dU.current) || void 0 === pU ? void 0 : pU.pointerId) && CU(UU.clientX, UU.timeStamp)
+          },
+          onPointerCancel: UU => {
+            const pU = dU.current;
+            UU.pointerId === (null === pU || void 0 === pU ? void 0 : pU.pointerId) && (dU.current = null, null !== pU.direction && KU(pU.direction, !1, 0, vU))
+          }
+        }
       }
     }
 
-    function Ua(mm, xm) {
-      return mm > xm && mm >= 600
+    function sc(UU, pU) {
+      return UU > pU && UU >= 600
     }
 
-    function Na(mm) {
+    function hc(UU) {
       let {
-        journal: xm,
-        hud: Qm,
-        guide: am
-      } = mm;
+        journal: pU,
+        hud: aU,
+        guide: EU
+      } = UU;
       const {
-        t: Xm
-      } = (0, Km.A)(), gm = (0, Ym.h)(hm, xm.getPages()), cm = (0, Ym.h)(Fx, Qm.getGuide()), ym = gm.find((mm => mm.active)), Fm = (bm = cm, Vm = void 0 === ym ? null : ym.id, "active" === bm[0] && null === Vm);
-      var bm, Vm;
-      const Dm = (0, ba.k)(Ua),
+        t: cU
+      } = (0, DU.J)(), HU = (0, sU.e)(YU, pU.getPages()), hU = (0, sU.e)(Cp, aU.getGuide()), vU = HU.find((UU => UU.active)), nU = (MU = hU, KU = void 0 === vU ? null : vU.id, "active" === MU[0] && null === KU);
+      var MU, KU;
+      const VU = (0, NE.m)(sc),
         {
-          first: um,
-          step: Pm,
-          canGoBack: Am,
-          canGoForward: Zm,
-          turnPage: km,
-          leaves: om,
-          pagesHandlers: Sm
-        } = ha(gm.length, Dm, (() => function(mm) {
-          const xm = mm.findIndex((mm => mm.active));
-          return -1 !== xm ? xm : Math.max(0, mm.findIndex((mm => "open" === mm.state)))
-        }(gm)));
-      (0, Om.useEffect)((() => {
-        xm.onOpened()
-      }), [xm]), (0, tm.c)((mm => !Fm && ("ArrowLeft" === mm.code || "ArrowRight" === mm.code) && !(0, Jm.isTypingInInput)()), (mm => {
-        mm.stopPropagation(), km("ArrowLeft" === mm.code ? "Back" : "Forward")
+          first: bU,
+          step: CU,
+          canGoBack: fU,
+          canGoForward: WU,
+          turnPage: qU,
+          leaves: lU,
+          pagesHandlers: RU
+        } = Hc(HU.length, VU, (() => uU(HU)));
+      (0, XU.useEffect)((() => {
+        pU.onOpened()
+      }), [pU]), (0, rU.c)((UU => !nU && ("ArrowLeft" === UU.code || "ArrowRight" === UU.code) && !(0, TU.isTypingInInput)()), (UU => {
+        UU.stopPropagation(), qU("ArrowLeft" === UU.code ? "Back" : "Forward")
       }));
-      const Tm = void 0 !== ym,
-        rm = (mm, Qm, am) => (0, Nm.jsx)(ka, {
-          className: mm,
-          page: Qm >= 0 && Qm < gm.length ? gm[Qm] : void 0,
-          hidden: am,
-          building: Tm,
-          journal: xm
+      const FU = void 0 !== vU,
+        PU = (UU, aU, EU) => (0, LU.jsx)(JE, {
+          className: UU,
+          page: aU >= 0 && aU < HU.length ? HU[aU] : void 0,
+          hidden: EU,
+          building: FU,
+          journal: pU
         });
-      return (0, Nm.jsx)(Fa.e, {
-        close: nm.s,
+      return (0, LU.jsx)(YE.e, {
+        close: dU.p,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, Nm.jsxs)("section", {
-          className: em()("PlotsJournal", {
-            Spread: Dm
+        children: (0, LU.jsxs)("section", {
+          className: AU()("PlotsJournal", {
+            Spread: VU
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": Xm("plotsGame:journalTitle"),
-          children: [(0, Nm.jsx)(ea.h, {
+          "aria-label": cU("plotsGame:journalTitle"),
+          children: [(0, LU.jsx)(uE.f, {
             className: "PlotsJournalClose",
-            onClick: nm.s
-          }), "active" === cm[0] && (0, Nm.jsx)(Jx, {
+            onClick: dU.p
+          }), "active" === hU[0] && (0, LU.jsx)(Rp, {
             className: "PlotsJournalGuideSkip",
-            onSkip: am.skip
-          }), Fm && (0, Nm.jsx)(Pa, {
-            onBuild: xm.build
-          }), !Fm && (0, Nm.jsx)(ta, {
+            onSkip: EU.skip
+          }), nU && (0, LU.jsx)(iE, {
+            onBuild: pU.build
+          }), !nU && (0, LU.jsx)(jE, {
             direction: "Back",
-            disabled: !Am,
-            onTurn: km
-          }), (0, Nm.jsx)("div", {
-            hidden: Fm,
+            disabled: !fU,
+            onTurn: qU
+          }), (0, LU.jsx)("div", {
+            hidden: nU,
             className: "PlotsJournalBookPages",
-            ...Sm,
-            children: (0, Nm.jsxs)("div", {
+            ...RU,
+            children: (0, LU.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [Dm && rm("Left", um - 2, !0), rm("Right", um + 2 * Pm - 1, !0), (0, Nm.jsxs)("div", {
-                ref: mm => {
-                  om.current.Back = mm
+              children: [VU && PU("Left", bU - 2, !0), PU("Right", bU + 2 * CU - 1, !0), (0, LU.jsxs)("div", {
+                ref: UU => {
+                  lU.current.Back = UU
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [rm("Recto", um - 1, !0), Dm && rm("Verso", um, !1)]
-              }), (0, Nm.jsxs)("div", {
-                ref: mm => {
-                  om.current.Forward = mm
+                children: [PU("Recto", bU - 1, !0), VU && PU("Verso", bU, !1)]
+              }), (0, LU.jsxs)("div", {
+                ref: UU => {
+                  lU.current.Forward = UU
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [rm("Recto", um + Pm - 1, !1), Dm && rm("Verso", um + Pm, !0)]
+                children: [PU("Recto", bU + CU - 1, !1), VU && PU("Verso", bU + CU, !0)]
               })]
             })
-          }), !Fm && (0, Nm.jsx)(ta, {
+          }), !nU && (0, LU.jsx)(jE, {
             direction: "Forward",
-            disabled: !Zm,
-            onTurn: km
+            disabled: !WU,
+            onTurn: qU
           })]
         })
       })
     }
 
-    function wa(mm, xm, Qm, am, Xm) {
-      const Om = Math.hypot(...xm.dir);
-      if (!Number.isFinite(Om) || 0 === Om) return -1;
+    function Dc(UU, pU, aU, EU, cU) {
+      const XU = Math.hypot(...pU.dir);
+      if (!Number.isFinite(XU) || 0 === XU) return -1;
       const {
-        from: nm,
-        reach: gm,
-        solid: Ym
-      } = xm, cm = [xm.dir[0] / Om, xm.dir[1] / Om, xm.dir[2] / Om], Km = null === Ym ? gm : Math.min(gm, function(mm, xm, Qm) {
-        const am = Ia(mm, xm, Qm);
-        if (am !== 1 / 0) return am;
-        return (Qm[0] + .5 - mm[0]) * xm[0] + (Qm[1] + .5 - mm[1]) * xm[1] + (Qm[2] + .5 - mm[2]) * xm[2]
-      }(nm, cm, Ym) + .75);
-      let ym = -1,
-        em = 1 / 0,
-        Fm = 1 / 0;
-      for (let bm = 0; bm < mm.length; bm += 4) {
-        const xm = [mm[bm], mm[bm + 1], mm[bm + 2]],
-          Om = Xm(bm) ? gm : Km;
-        let Ym = -1,
-          Vm = Ia(nm, cm, xm);
-        if (Vm > Om) {
-          const mm = [xm[0] + .5 - nm[0], xm[1] + .5 - nm[1], xm[2] + .5 - nm[2]];
-          if (Vm = mm[0] * cm[0] + mm[1] * cm[1] + mm[2] * cm[2], Vm <= 0 || Vm > Om) continue;
-          if (Ym = Math.hypot(mm[0] - Vm * cm[0], mm[1] - Vm * cm[1], mm[2] - Vm * cm[2]), Ym > .7 || !am(bm)) continue
-        }(Ym < em || Ym === em && Vm < Fm) && Qm(bm) && (ym = bm, em = Ym, Fm = Vm)
+        from: dU,
+        reach: HU,
+        solid: sU
+      } = pU, hU = [pU.dir[0] / XU, pU.dir[1] / XU, pU.dir[2] / XU], DU = null === sU ? HU : Math.min(HU, vc(dU, hU, sU) + .75);
+      let vU = -1,
+        AU = 1 / 0,
+        nU = 1 / 0;
+      for (let MU = 0; MU < UU.length; MU += 4) {
+        const pU = [UU[MU], UU[MU + 1], UU[MU + 2]],
+          XU = cU(MU) ? HU : DU;
+        let sU = -1,
+          KU = Ac(dU, hU, pU);
+        if (KU > XU) {
+          const UU = [pU[0] + .5 - dU[0], pU[1] + .5 - dU[1], pU[2] + .5 - dU[2]];
+          if (KU = UU[0] * hU[0] + UU[1] * hU[1] + UU[2] * hU[2], KU <= 0 || KU > XU) continue;
+          if (sU = Math.hypot(UU[0] - KU * hU[0], UU[1] - KU * hU[1], UU[2] - KU * hU[2]), sU > .7 || !EU(MU)) continue
+        }(sU < AU || sU === AU && KU < nU) && aU(MU) && (vU = MU, AU = sU, nU = KU)
       }
-      return ym
+      return vU
     }
 
-    function Ia(mm, xm, Qm) {
-      let am = 0,
-        Xm = 1 / 0;
-      for (let Om = 0; Om < 3; Om++) {
-        const nm = Qm[Om] - mm[Om];
-        if (0 === xm[Om]) {
-          if (nm > 0 || nm + 1 < 0) return 1 / 0;
+    function vc(UU, pU, aU) {
+      const EU = Ac(UU, pU, aU);
+      return EU !== 1 / 0 ? EU : (aU[0] + .5 - UU[0]) * pU[0] + (aU[1] + .5 - UU[1]) * pU[1] + (aU[2] + .5 - UU[2]) * pU[2]
+    }
+
+    function Ac(UU, pU, aU) {
+      let EU = 0,
+        cU = 1 / 0;
+      for (let XU = 0; XU < 3; XU++) {
+        const dU = aU[XU] - UU[XU];
+        if (0 === pU[XU]) {
+          if (dU > 0 || dU + 1 < 0) return 1 / 0;
           continue
         }
-        const gm = nm / xm[Om],
-          Ym = (nm + 1) / xm[Om];
-        am = Math.max(am, Math.min(gm, Ym)), Xm = Math.min(Xm, Math.max(gm, Ym))
+        const HU = dU / pU[XU],
+          sU = (dU + 1) / pU[XU];
+        EU = Math.max(EU, Math.min(HU, sU)), cU = Math.min(cU, Math.max(HU, sU))
       }
-      return am <= Xm ? am : 1 / 0
+      return EU <= cU ? EU : 1 / 0
     }
-    var Ea = Qm(42992),
-      Ba = Qm(65780),
-      pa = Qm(65784);
-    const la = [1, 1, 1];
-    class Ma {
-      constructor(mm) {
-        this.api = mm, this.meshes = null, this.shown = null
+    var nc = aU(43585),
+      Mc = aU(66599),
+      Kc = aU(66608);
+    const Vc = [1, 1, 1];
+    class bc {
+      constructor(UU) {
+        this.api = UU, this.meshes = null, this.shown = null
       }
-      show(mm) {
-        if (!(0, Ea.e)(mm, this.shown))
-          if (this.shown = null === mm ? null : [mm[0], mm[1], mm[2]], null !== this.meshes)
-            for (const xm of this.meshes) this.api.setGameMesh(xm, null === mm ? {
+      show(UU) {
+        if (!(0, nc.e)(UU, this.shown))
+          if (this.shown = null === UU ? null : [UU[0], UU[1], UU[2]], null !== this.meshes)
+            for (const pU of this.meshes) this.api.setGameMesh(pU, null === UU ? {
               visible: !1
             } : {
-              anchor: mm,
+              anchor: UU,
               visible: !0
             });
-          else if (null !== mm) {
-          const xm = [Ba.f, Ba.f, Ba.f, 0, 0, 0];
-          this.meshes = [this.build([xm], Ba.h, mm), this.build((0, Ba.c)(), Ba.m, mm)]
+          else if (null !== UU) {
+          const pU = [Mc.g, Mc.g, Mc.g, 0, 0, 0];
+          this.meshes = [this.build([pU], Mc.k, UU), this.build((0, Mc.c)(), Mc.n, UU)]
         }
       }
       dispose() {
-        for (const xm of null !== (mm = this.meshes) && void 0 !== mm ? mm : []) {
-          var mm;
-          this.api.disposeGameMesh(xm)
+        for (const pU of null !== (UU = this.meshes) && void 0 !== UU ? UU : []) {
+          var UU;
+          this.api.disposeGameMesh(pU)
         }
         this.meshes = null, this.shown = null
       }
-      build(mm, xm, Qm) {
-        return (0, pa.s)(this.api, mm, {
-          rgb: la,
-          alpha: xm,
+      build(UU, pU, aU) {
+        return (0, Kc.j)(this.api, UU, {
+          rgb: Vc,
+          alpha: pU,
           onTop: !0
-        }, Qm)
+        }, aU)
       }
     }
 
-    function ia(mm, xm) {
-      const Qm = lQ.g.SF / 2;
-      return mm[0] < xm[0] + Qm && mm[0] + 1 > xm[0] - Qm && mm[1] < xm[1] + lQ.g.rF && mm[1] + 1 > xm[1] && mm[2] < xm[2] + Qm && mm[2] + 1 > xm[2] - Qm
+    function Cc(UU, pU) {
+      const aU = XE.f.eM / 2;
+      return UU[0] < pU[0] + aU && UU[0] + 1 > pU[0] - aU && UU[1] < pU[1] + XE.f.QM && UU[1] + 1 > pU[1] && UU[2] < pU[2] + aU && UU[2] + 1 > pU[2] - aU
     }
 
-    function Wa(mm, xm) {
-      return mm.getClientOption(xm, "blockReach") + 1
+    function rc(UU, pU, aU, EU, cU, XU, dU) {
+      const HU = UU.rY(pU),
+        sU = null === HU || null === UU.blockNameToBlockId(HU.name, !0) ? null : HU.name,
+        hU = UU.getPositionView(pU),
+        {
+          origin: DU,
+          direction: vU
+        } = UU.getActionRay(),
+        AU = Dc(EU, {
+          from: DU,
+          dir: vU,
+          reach: Tc(UU, pU),
+          solid: aU
+        }, (pU => {
+          const aU = [EU[pU], EU[pU + 1], EU[pU + 2]];
+          return !UE(cU[EU[pU + 3]], UU.getBlockId(...aU)) && !dU.has(aU.join()) && UU.isBlockInLoadedChunk(...aU) && !Cc(aU, hU)
+        }), (UU => null === sU || sU === aE(cU[EU[UU + 3]])), (UU => null !== XU && EU[UU] === XU[0] && EU[UU + 1] === XU[1] && EU[UU + 2] === XU[2]));
+      return -1 === AU ? null : [EU[AU], EU[AU + 1], EU[AU + 2]]
     }
-    class ja {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.foreseen = Qm, this.cells = [], this.playerCells = [], this.next = null
+
+    function Tc(UU, pU) {
+      return UU.getClientOption(pU, "blockReach") + 1
+    }
+
+    function fc(UU, pU, aU, EU, cU, XU) {
+      let dU = -1,
+        HU = -1,
+        sU = 1 / 0;
+      for (let hU = 0; hU < UU.length; hU += pU) {
+        const pU = (XU(hU) ? 2 : 0) + (EU(hU) ? 1 : 0);
+        if (pU < HU || cU(hU)) continue;
+        const DU = (UU[hU] + .5 - aU[0]) ** 2 + (UU[hU + 1] + .5 - aU[1]) ** 2 + (UU[hU + 2] + .5 - aU[2]) ** 2;
+        (pU > HU || DU < sU) && (dU = hU, HU = pU, sU = DU)
+      }
+      return dU
+    }
+
+    function Wc(UU, pU, aU) {
+      return (pU[0] + .5 - UU[0]) ** 2 + (pU[1] + .5 - UU[1]) ** 2 + (pU[2] + .5 - UU[2]) ** 2 <= aU ** 2
+    }
+    class qc {
+      constructor(UU, pU, aU) {
+        this.api = UU, this.localPlayerId = pU, this.foreseen = aU, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(mm) {
-        this.cells = mm
+      setCells(UU) {
+        this.cells = UU
       }
       playerMoved() {
-        return qa(this.api.getPositionView(this.localPlayerId)).some(((mm, xm) => mm !== this.playerCells[xm]))
+        return lc(this.api.getPositionView(this.localPlayerId)).some(((UU, pU) => UU !== this.playerCells[pU]))
       }
-      wF(mm) {
-        const xm = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...qa(xm)), this.next = this.pickFrom(null === mm ? [xm[0], xm[1] + 1, xm[2]] : (0, Ea.c)(mm), (() => !1)), this.next
+      mM(UU) {
+        const pU = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...lc(pU)), this.next = this.pickFrom(null === UU ? [pU[0], pU[1] + 1, pU[2]] : (0, nc.b)(UU), (() => !1)), this.next
       }
-      pickFrom(mm, xm) {
-        const Qm = this.api.getPositionView(this.localPlayerId),
-          am = [Qm[0], Qm[1] + lQ.g.rF * lQ.g.playerEyeToHeightRatio, Qm[2]],
-          Xm = Wa(this.api, this.localPlayerId),
+      pickFrom(UU, pU) {
+        const aU = this.api.getPositionView(this.localPlayerId),
+          EU = [aU[0], aU[1] + XE.f.QM * XE.f.playerEyeToHeightRatio, aU[2]],
+          cU = Tc(this.api, this.localPlayerId),
           {
-            cells: Om
+            cells: XU
           } = this,
-          nm = mm => [Om[mm], Om[mm + 1], Om[mm + 2]],
-          gm = function(mm, xm, Qm, am, Xm, Om) {
-            let nm = -1,
-              gm = -1,
-              Ym = 1 / 0;
-            for (let cm = 0; cm < mm.length; cm += xm) {
-              const xm = (Om(cm) ? 2 : 0) + (am(cm) ? 1 : 0);
-              if (xm < gm || Xm(cm)) continue;
-              const Km = (mm[cm] + .5 - Qm[0]) ** 2 + (mm[cm + 1] + .5 - Qm[1]) ** 2 + (mm[cm + 2] + .5 - Qm[2]) ** 2;
-              (xm > gm || Km < Ym) && (nm = cm, gm = xm, Ym = Km)
-            }
-            return nm
-          }(Om, 4, mm, (mm => 1 === Om[mm + 3]), (mm => {
-            const am = nm(mm);
-            return ia(am, Qm) || this.foreseen.has(am.join()) || xm(am)
-          }), (mm => function(mm, xm, Qm) {
-            return (xm[0] + .5 - mm[0]) ** 2 + (xm[1] + .5 - mm[1]) ** 2 + (xm[2] + .5 - mm[2]) ** 2 <= Qm ** 2
-          }(am, nm(mm), Xm)));
-        return -1 === gm ? null : nm(gm)
+          dU = UU => [XU[UU], XU[UU + 1], XU[UU + 2]],
+          HU = fc(XU, 4, UU, (UU => 1 === XU[UU + 3]), (UU => {
+            const EU = dU(UU);
+            return Cc(EU, aU) || this.foreseen.has(EU.join()) || pU(EU)
+          }), (UU => Wc(EU, dU(UU), cU)));
+        return -1 === HU ? null : dU(HU)
       }
     }
 
-    function qa(mm) {
-      let [xm, Qm, am] = mm;
-      const Xm = lQ.g.SF / 2;
-      return [Math.floor(xm), Math.floor(Qm), Math.floor(am), Math.floor(xm - Xm), Math.floor(xm + Xm), Math.floor(Qm + lQ.g.rF), Math.floor(am - Xm), Math.floor(am + Xm)]
+    function lc(UU) {
+      let [pU, aU, EU] = UU;
+      const cU = XE.f.eM / 2;
+      return [Math.floor(pU), Math.floor(aU), Math.floor(EU), Math.floor(pU - cU), Math.floor(pU + cU), Math.floor(aU + XE.f.QM), Math.floor(EU - cU), Math.floor(EU + cU)]
     }
-    class za {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.pickNext = Qm, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class Rc {
+      constructor(UU, pU, aU) {
+        this.api = UU, this.localPlayerId = pU, this.pickNext = aU, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(mm) {
-        const [xm, , Qm] = mm.cameraDirection, am = Math.hypot(xm, Qm);
-        am > .001 && (this.heading = [xm / am, Qm / am])
+      look(UU) {
+        const [pU, , aU] = UU.cameraDirection, EU = Math.hypot(pU, aU);
+        EU > .001 && (this.heading = [pU / EU, aU / EU])
       }
-      tapped(mm, xm, Qm) {
-        const am = Wa(this.api, this.localPlayerId),
+      tapped(UU, pU, aU) {
+        const EU = Tc(this.api, this.localPlayerId),
           {
-            origin: Xm,
-            direction: Om
+            origin: cU,
+            direction: XU
           } = this.api.getActionRay(),
-          nm = [...Xm],
-          gm = [
-            [nm, [nm[0] + Om[0] * am, nm[1] + Om[1] * am, nm[2] + Om[2] * am]]
+          dU = [...cU],
+          HU = [
+            [dU, [dU[0] + XU[0] * EU, dU[1] + XU[1] * EU, dU[2] + XU[2] * EU]]
           ];
-        null !== mm && gm.push([nm, (0, Ea.c)(mm)]), this.tap = {
-          lines: gm,
-          next: xm,
-          ms: Qm
+        null !== UU && HU.push([dU, (0, nc.b)(UU)]), this.tap = {
+          lines: HU,
+          next: pU,
+          ms: aU
         }
       }
-      filled(mm, xm) {
-        this.tap = null, this.turnFrom(mm, xm), this.retry(xm)
+      filled(UU, pU) {
+        this.tap = null, this.turnFrom(UU, pU), this.retry(pU)
       }
-      arrived(mm, xm) {
+      arrived(UU, pU) {
         const {
-          tap: Qm
+          tap: aU
         } = this;
-        if (null === Qm || xm - Qm.ms > 1500) return null;
-        const am = (0, Ea.c)(mm);
-        return (0, Ea.e)(Qm.next, mm) || Qm.lines.some((mm => {
-          let [xm, Qm] = mm;
-          return function(mm, xm, Qm) {
-            const am = [Qm[0] - xm[0], Qm[1] - xm[1], Qm[2] - xm[2]],
-              Xm = [mm[0] - xm[0], mm[1] - xm[1], mm[2] - xm[2]],
-              Om = am[0] ** 2 + am[1] ** 2 + am[2] ** 2,
-              nm = 0 === Om ? 0 : Math.min(1, Math.max(0, (Xm[0] * am[0] + Xm[1] * am[1] + Xm[2] * am[2]) / Om));
-            return Math.hypot(Xm[0] - am[0] * nm, Xm[1] - am[1] * nm, Xm[2] - am[2] * nm)
-          }(am, xm, Qm) <= .9
-        })) ? (this.tap = null, this.turnFrom(mm, xm), Qm.ms) : null
+        if (null === aU || pU - aU.ms > 1500) return null;
+        const EU = (0, nc.b)(UU);
+        return (0, nc.e)(aU.next, UU) || aU.lines.some((UU => {
+          let [pU, aU] = UU;
+          return Fc(EU, pU, aU) <= .9
+        })) ? (this.tap = null, this.turnFrom(UU, pU), aU.ms) : null
       }
-      turnFrom(mm, xm) {
+      turnFrom(UU, pU) {
         this.pending = {
-          from: mm,
-          ms: xm,
-          turnMs: Math.max(50, Math.min(250, xm - this.lastFillMs))
-        }, this.lastFillMs = xm
+          from: UU,
+          ms: pU,
+          turnMs: Math.max(50, Math.min(250, pU - this.lastFillMs))
+        }, this.lastFillMs = pU
       }
-      retry(mm) {
+      retry(UU) {
         const {
-          pending: xm
+          pending: pU
         } = this;
-        if (null === xm) return;
-        if (mm - xm.ms > 1500) return void(this.pending = null);
-        const Qm = this.pickNext((0, Ea.c)(xm.from), (mm => (0, Ea.e)(mm, xm.from)));
-        if (null === Qm) return;
+        if (null === pU) return;
+        if (UU - pU.ms > 1500) return void(this.pending = null);
+        const aU = this.pickNext((0, nc.b)(pU.from), (UU => (0, nc.e)(UU, pU.from)));
+        if (null === aU) return;
         this.pending = null;
         const {
-          turning: am
+          turning: EU
         } = this;
-        if (null !== am && mm < am.endMs && (0, Ea.e)(am.to, Qm)) return;
-        const Xm = this.api.getActionRay().origin,
-          Om = [Qm[0] + .5 - Xm[0], Qm[1] + .5 - Xm[1], Qm[2] + .5 - Xm[2]],
-          nm = Math.hypot(Om[0], Om[2]);
-        if (nm < .3) {
-          const mm = Math.max(nm, .001);
-          Om[0] = this.heading[0] * mm, Om[2] = this.heading[1] * mm
+        if (null !== EU && UU < EU.endMs && (0, nc.e)(EU.to, aU)) return;
+        const cU = this.api.getActionRay().origin,
+          XU = [aU[0] + .5 - cU[0], aU[1] + .5 - cU[1], aU[2] + .5 - cU[2]],
+          dU = Math.hypot(XU[0], XU[2]);
+        if (dU < .3) {
+          const UU = Math.max(dU, .001);
+          XU[0] = this.heading[0] * UU, XU[2] = this.heading[1] * UU
         }
-        this.api.turnCamera(Om, xm.turnMs), this.turning = {
-          to: Qm,
-          endMs: mm + xm.turnMs
+        this.api.turnCamera(XU, pU.turnMs), this.turning = {
+          to: aU,
+          endMs: UU + pU.turnMs
         }
       }
     }
-    class La {
-      constructor(mm, xm, Qm, am) {
-        this.api = mm, this.localPlayerId = xm, this.juice = Qm, this.tracker = am, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new MQ(mm), this.meshes = new iQ.l(mm), this.outline = new Ma(mm), this.nextCell = new ja(mm, xm, this.foreseen), this.turn = new za(mm, xm, ((mm, xm) => this.nextCell.pickFrom(mm, xm)))
+
+    function Fc(UU, pU, aU) {
+      const EU = [aU[0] - pU[0], aU[1] - pU[1], aU[2] - pU[2]],
+        cU = [UU[0] - pU[0], UU[1] - pU[1], UU[2] - pU[2]],
+        XU = EU[0] ** 2 + EU[1] ** 2 + EU[2] ** 2,
+        dU = 0 === XU ? 0 : Math.min(1, Math.max(0, (cU[0] * EU[0] + cU[1] * EU[1] + cU[2] * EU[2]) / XU));
+      return Math.hypot(cU[0] - EU[0] * dU, cU[1] - EU[1] * dU, cU[2] - EU[2] * dU)
+    }
+    class Pc {
+      constructor(UU, pU, aU, EU) {
+        this.api = UU, this.localPlayerId = pU, this.juice = aU, this.tracker = EU, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new dE(UU), this.meshes = new HE.l(UU), this.outline = new bc(UU), this.nextCell = new qc(UU, pU, this.foreseen), this.turn = new Rc(UU, pU, ((UU, pU) => this.nextCell.pickFrom(UU, pU)))
       }
-      Dy(mm) {
-        const xm = "active" === mm[0] ? `${mm[1]}|${mm[3]}|${mm[4]}|${mm[5]}|${mm[6]}` : "";
-        if ("active" !== mm[0]) "built" === mm[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      bA(UU) {
+        const pU = "active" === UU[0] ? `${UU[1]}|${UU[3]}|${UU[4]}|${UU[5]}|${UU[6]}` : "";
+        if ("active" !== UU[0]) "built" === UU[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , Qm, am, Xm, Om] = mm;
-          xm !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Qm) : Qm === this.layerY ? this.burstUnlisted(am) : Qm > this.layerY && this.finishLayer(Qm), this.layerY = Qm, this.layerCells.has(Qm) || this.layerCells.set(Qm, am.filter(Ca)), this.ghostCells = am, this.palette = Xm, this.occupiedCells = Om
+          const [, , , , , , , aU, EU, cU, XU] = UU;
+          pU !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = aU) : aU === this.layerY ? this.burstUnlisted(EU) : aU > this.layerY && this.finishLayer(aU), this.layerY = aU, this.layerCells.has(aU) || this.layerCells.set(aU, EU.filter(Ic)), this.ghostCells = EU, this.palette = cU, this.occupiedCells = XU
         }
-        xm !== this.blueprint && (this.tracker.show("active" === mm[0] && mm[2] ? {
-          id: mm[1],
-          y: mm[4]
-        } : null), this.blueprint = xm, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((mm => this.api.blockNameToBlockId(mm))), this.chunkWatch.watch([...this.ghostCells.filter(Ca), ...this.occupiedCells]), this.refresh()
+        pU !== this.blueprint && (this.tracker.show("active" === UU[0] && UU[2] ? {
+          id: UU[1],
+          y: UU[4]
+        } : null), this.blueprint = pU, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((UU => this.api.blockNameToBlockId(UU))), this.chunkWatch.watch([...this.ghostCells.filter(Ic), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(mm) {
-        this.burstUnlisted([]), mm > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = mm)
+      finishLayer(UU) {
+        this.burstUnlisted([]), UU > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = UU)
       }
-      Py() {
+      rA() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const mm = performance.now();
-        let xm = !1;
-        for (const [am, Xm] of this.foreseen) {
-          var Qm;
-          if (mm - Xm > 1e3) this.foreseen.delete(am), xm = !0, (null === (Qm = this.lastFilled) || void 0 === Qm ? void 0 : Qm.join()) === am && (this.lastFilled = this.lastSeenFilled)
-        }(xm || this.nextCell.playerMoved()) && this.showNext()
+        const UU = performance.now();
+        let pU = !1;
+        for (const [EU, cU] of this.foreseen) {
+          var aU;
+          if (UU - cU > 1e3) this.foreseen.delete(EU), pU = !0, (null === (aU = this.lastFilled) || void 0 === aU ? void 0 : aU.join()) === EU && (this.lastFilled = this.lastSeenFilled)
+        }(pU || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(mm) {
-        const xm = new Set;
-        for (let Xm = 0; Xm < mm.length; Xm += 4) xm.add(`${mm[Xm]},${mm[Xm+1]},${mm[Xm+2]}`);
-        const Qm = [],
+      burstUnlisted(UU) {
+        const pU = new Set;
+        for (let cU = 0; cU < UU.length; cU += 4) pU.add(`${UU[cU]},${UU[cU+1]},${UU[cU+2]}`);
+        const aU = [],
           {
-            ghostCells: am
+            ghostCells: EU
           } = this;
-        for (let Xm = 0; Xm < am.length; Xm += 4) {
-          const mm = `${am[Xm]},${am[Xm+1]},${am[Xm+2]}`;
-          !xm.has(mm) && this.open.delete(mm) && Qm.push(this.filledCell(Xm))
+        for (let cU = 0; cU < EU.length; cU += 4) {
+          const UU = `${EU[cU]},${EU[cU+1]},${EU[cU+2]}`;
+          !pU.has(UU) && this.open.delete(UU) && aU.push(this.filledCell(cU))
         }
-        this.burst(Qm)
+        this.burst(aU)
       }
       refresh() {
         const {
-          ghostCells: mm,
-          palette: xm,
-          occupiedCells: Qm
-        } = this, am = new iQ.k, Xm = new Set, Om = [], nm = [];
-        let gm = 0;
-        for (let Ym = 0; Ym < mm.length; Ym += 4) {
-          const [Qm, cm, Km, ym] = [mm[Ym], mm[Ym + 1], mm[Ym + 2], mm[Ym + 3]], em = this.api.getBlockId(Qm, cm, Km), Fm = `${Qm},${cm},${Km}`, bm = wQ(this.blockIds[ym], em);
-          !bm && IQ(em) ? am.add(Qm, cm, Km, BQ(xm[ym]), iQ.g, (0, pQ.h)(xm[ym])) : bm ? this.open.has(Fm) && Om.push(this.filledCell(Ym)) : am.add(Qm, cm, Km, iQ.f, iQ.c), bm || gm++, !bm && this.api.isBlockInLoadedChunk(Qm, cm, Km) && (Xm.add(Fm), nm.push(Qm, cm, Km, IQ(em) ? 0 : 1))
+          ghostCells: UU,
+          palette: pU,
+          occupiedCells: aU
+        } = this, EU = new HE.j, cU = new Set, XU = [], dU = [];
+        let HU = 0;
+        for (let sU = 0; sU < UU.length; sU += 4) {
+          const [aU, hU, DU, vU] = [UU[sU], UU[sU + 1], UU[sU + 2], UU[sU + 3]], AU = this.api.getBlockId(aU, hU, DU), nU = `${aU},${hU},${DU}`, MU = UE(this.blockIds[vU], AU);
+          !MU && pE(AU) ? EU.add(aU, hU, DU, EE(pU[vU]), HE.h, (0, cE.c)(pU[vU])) : MU ? this.open.has(nU) && XU.push(this.filledCell(sU)) : EU.add(aU, hU, DU, HE.f, HE.e), MU || HU++, !MU && this.api.isBlockInLoadedChunk(aU, hU, DU) && (cU.add(nU), dU.push(aU, hU, DU, pE(AU) ? 0 : 1))
         }
-        this.open = Xm, this.nextCell.setCells(nm), this.tracker.update(this.layerY, this.topLayerY, gm);
-        for (let Ym = 0; Ym < Qm.length; Ym += 3) {
-          const [mm, xm, Xm] = [Qm[Ym], Qm[Ym + 1], Qm[Ym + 2]];
-          IQ(this.api.getBlockId(mm, xm, Xm)) || am.add(mm, xm, Xm, iQ.f, iQ.c)
+        this.open = cU, this.nextCell.setCells(dU), this.tracker.update(this.layerY, this.topLayerY, HU);
+        for (let sU = 0; sU < aU.length; sU += 3) {
+          const [UU, pU, cU] = [aU[sU], aU[sU + 1], aU[sU + 2]];
+          pE(this.api.getBlockId(UU, pU, cU)) || EU.add(UU, pU, cU, HE.f, HE.e)
         }
-        this.meshes.show(am.toArray()), this.burst(Om), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(EU.toArray()), this.burst(XU), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(mm) {
-        const xm = performance.now(),
-          Qm = [];
-        for (const [Xm, Om, nm] of mm) {
-          const mm = [Xm, Om, nm];
-          this.lastSeenFilled = mm, this.foreseen.delete(mm.join()) || Qm.push(mm)
+      burst(UU) {
+        const pU = performance.now(),
+          aU = [];
+        for (const [cU, XU, dU] of UU) {
+          const UU = [cU, XU, dU];
+          this.lastSeenFilled = UU, this.foreseen.delete(UU.join()) || aU.push(UU)
         }
-        const am = this.isHolding(xm);
-        for (const Xm of Qm) {
-          if (this.lastFilled = Xm, am && this.pressFilled) {
-            this.turn.filled(Xm, xm);
+        const EU = this.isHolding(pU);
+        for (const cU of aU) {
+          if (this.lastFilled = cU, EU && this.pressFilled) {
+            this.turn.filled(cU, pU);
             continue
           }
-          const mm = this.turn.arrived(Xm, xm);
-          if (null !== mm) {
-            this.pressFilled = am;
-            for (const [xm, Qm] of this.foreseen) Qm <= mm && this.foreseen.delete(xm)
+          const UU = this.turn.arrived(cU, pU);
+          if (null !== UU) {
+            this.pressFilled = EU;
+            for (const [pU, aU] of this.foreseen) aU <= UU && this.foreseen.delete(pU)
           }
         }
-        this.juice.filled(mm)
+        this.juice.filled(UU)
       }
       showNext() {
-        var mm;
-        this.outline.show(null !== (mm = this.aimed) && void 0 !== mm ? mm : this.nextCell.wF(this.lastFilled))
+        var UU;
+        this.outline.show(null !== (UU = this.aimed) && void 0 !== UU ? UU : this.nextCell.mM(this.lastFilled))
       }
-      afterRender(mm) {
-        var xm;
-        this.turn.look(mm);
-        const Qm = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Qm ? null : Qm.position), this.outline.show(null !== (xm = this.aimed) && void 0 !== xm ? xm : this.nextCell.get())
+      afterRender(UU) {
+        var pU;
+        this.turn.look(UU);
+        const aU = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === aU ? null : aU.position), this.outline.show(null !== (pU = this.aimed) && void 0 !== pU ? pU : this.nextCell.get())
       }
-      isHolding(mm) {
-        return null !== this.altMs && mm - this.altMs <= 500
+      isHolding(UU) {
+        return null !== this.altMs && UU - this.altMs <= 500
       }
-      attemptAltAction(mm) {
-        const xm = performance.now();
-        if (this.isHolding(xm) || (this.pressFilled = !1), this.altMs = xm, this.pressFilled) return "preventPlacement";
-        const Qm = this.findAimed(mm);
-        if (null !== Qm) return this.foreseen.set(Qm.join(), xm), this.lastFilled = Qm, this.aimed = null, this.showNext(), this.turn.filled(Qm, xm), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(UU) {
+        const pU = performance.now();
+        if (this.isHolding(pU) || (this.pressFilled = !1), this.altMs = pU, this.pressFilled) return "preventPlacement";
+        const aU = this.findAimed(UU);
+        if (null !== aU) return this.foreseen.set(aU.join(), pU), this.lastFilled = aU, this.aimed = null, this.showNext(), this.turn.filled(aU, pU), this.pressFilled = !0, "preventPlacement";
         {
-          const Qm = this.nextCell.get();
-          null !== Qm && this.turn.tapped(mm, Qm, xm)
+          const aU = this.nextCell.get();
+          null !== aU && this.turn.tapped(UU, aU, pU)
         }
       }
       holdPressOnEntity() {
-        const mm = performance.now();
-        this.pressFilled && this.isHolding(mm) && (this.altMs = mm)
+        const UU = performance.now();
+        this.pressFilled && this.isHolding(UU) && (this.altMs = UU)
       }
-      findAimed(mm) {
-        return function(mm, xm, Qm, am, Xm, Om, nm) {
-          const gm = mm.yI(xm),
-            Ym = null === gm || null === mm.blockNameToBlockId(gm.name, !0) ? null : gm.name,
-            cm = mm.getPositionView(xm),
-            {
-              origin: Km,
-              direction: ym
-            } = mm.getActionRay(),
-            em = wa(am, {
-              from: Km,
-              dir: ym,
-              reach: Wa(mm, xm),
-              solid: Qm
-            }, (xm => {
-              const Qm = [am[xm], am[xm + 1], am[xm + 2]];
-              return !wQ(Xm[am[xm + 3]], mm.getBlockId(...Qm)) && !nm.has(Qm.join()) && mm.isBlockInLoadedChunk(...Qm) && !ia(Qm, cm)
-            }), (mm => null === Ym || Ym === EQ(Xm[am[mm + 3]])), (mm => null !== Om && am[mm] === Om[0] && am[mm + 1] === Om[1] && am[mm + 2] === Om[2]));
-          return -1 === em ? null : [am[em], am[em + 1], am[em + 2]]
-        }(this.api, this.localPlayerId, mm, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+      findAimed(UU) {
+        return rc(this.api, this.localPlayerId, UU, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(mm) {
+      filledCell(UU) {
         const {
-          ghostCells: xm
-        } = this, [Qm, am, Xm] = BQ(this.palette[xm[mm + 3]]);
-        return [xm[mm], xm[mm + 1], xm[mm + 2], Qm, am, Xm]
+          ghostCells: pU
+        } = this, [aU, EU, cU] = EE(this.palette[pU[UU + 3]]);
+        return [pU[UU], pU[UU + 1], pU[UU + 2], aU, EU, cU]
       }
     }
 
-    function Ca(mm, xm) {
-      return xm % 4 !== 3
+    function Ic(UU, pU) {
+      return pU % 4 !== 3
     }
-    class Ra {
-      constructor(mm) {
-        this.api = mm, this.sent = !1
+    class Zc {
+      constructor(UU) {
+        this.api = UU, this.sent = !1
       }
-      Py() {
-        this.sent || gm.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      rA() {
+        this.sent || HU.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var Ha = Qm(4797),
-      mX = Qm(65747);
+    var xc = aU(4816),
+      zc = aU(66559);
 
-    function xX(mm, xm, Qm) {
-      const am = [255 * mm, 255 * xm, 255 * Qm],
-        [Xm, Om, nm] = am.map((mm => mm + .4 * (255 - mm)));
+    function Bc(UU, pU, aU) {
+      const EU = [255 * UU, 255 * pU, 255 * aU],
+        [cU, XU, dU] = EU.map((UU => UU + .4 * (255 - UU)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / mX.c,
-        maxLifeTime: .55 / mX.c,
+        minLifeTime: .3 / zc.c,
+        maxLifeTime: .55 / zc.c,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * mX.c * mX.c, 0],
+        gravity: [0, -14 * zc.c * zc.c, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...am, 1],
-          maxColor: [Xm, Om, nm, 1]
+          minColor: [...EU, 1],
+          maxColor: [cU, XU, dU, 1]
         }, {
           timeFraction: 1,
-          minColor: [...am, 0],
-          maxColor: [Xm, Om, nm, 0]
+          minColor: [...EU, 0],
+          maxColor: [cU, XU, dU, 0]
         }],
-        blendMode: Ha.d.Standard
+        blendMode: xc.e.Standard
       }
     }
-    const QX = {
+    const uc = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / mX.c,
-      maxLifeTime: .9 / mX.c,
+      minLifeTime: .5 / zc.c,
+      maxLifeTime: .9 / zc.c,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * mX.c * mX.c, 0],
+      gravity: [0, 2 * zc.c * zc.c, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -3258,112 +3320,108 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: Ha.d.OneOne
+      blendMode: xc.e.OneOne
     };
-    class aX {
-      constructor(mm, xm) {
-        this.api = mm, this.localPlayerId = xm, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class Yc {
+      constructor(UU, pU) {
+        this.api = UU, this.localPlayerId = pU, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(mm) {
+      filled(UU) {
         if (this.api.particlesEnabled())
-          for (const [xm, Qm, am, Xm, Om, nm] of mm.slice(0, 3)) {
-            const mm = `${Xm},${Om},${nm}`;
-            let gm = this.chips.get(mm);
-            void 0 === gm && (gm = this.api.createParticles(xX(Xm, Om, nm), {
-              pos: [xm + .5, Qm + .5, am + .5]
-            }), this.chips.set(mm, gm));
-            for (let xm = 0; xm < 8; xm++) this.setPoint(xm, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            gm.emitPoints([xm + .5, Qm + .5, am + .5], this.points, 8)
+          for (const [pU, aU, EU, cU, XU, dU] of UU.slice(0, 3)) {
+            const UU = `${cU},${XU},${dU}`;
+            let HU = this.chips.get(UU);
+            void 0 === HU && (HU = this.api.createParticles(Bc(cU, XU, dU), {
+              pos: [pU + .5, aU + .5, EU + .5]
+            }), this.chips.set(UU, HU));
+            for (let pU = 0; pU < 8; pU++) this.setPoint(pU, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            HU.emitPoints([pU + .5, aU + .5, EU + .5], this.points, 8)
           }
       }
-      layerDone(mm) {
+      layerDone(UU) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const xm = mm.length / 3;
-        if (0 === xm || !this.api.particlesEnabled()) return;
-        const Qm = Math.min(xm, 48),
-          [am, Xm, Om] = [mm[0] + .5, mm[1] + 1, mm[2] + .5];
-        let nm = 0;
-        for (let gm = 0; gm < Qm; gm++) {
-          const Ym = 3 * Math.floor(gm * xm / Qm);
-          for (let xm = 0; xm < 2; xm++) this.setPoint(nm++, mm[Ym] + Math.random() - am, mm[Ym + 1] + 1 - Xm, mm[Ym + 2] + Math.random() - Om, .6 + .8 * Math.random())
+        const pU = UU.length / 3;
+        if (0 === pU || !this.api.particlesEnabled()) return;
+        const aU = Math.min(pU, 48),
+          [EU, cU, XU] = [UU[0] + .5, UU[1] + 1, UU[2] + .5];
+        let dU = 0;
+        for (let HU = 0; HU < aU; HU++) {
+          const sU = 3 * Math.floor(HU * pU / aU);
+          for (let pU = 0; pU < 2; pU++) this.setPoint(dU++, UU[sU] + Math.random() - EU, UU[sU + 1] + 1 - cU, UU[sU + 2] + Math.random() - XU, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(QX, {
-          pos: [am, Xm, Om]
-        }), this.sparkles.emitPoints([am, Xm, Om], this.points, nm)
+        this.sparkles ??= this.api.createParticles(uc, {
+          pos: [EU, cU, XU]
+        }), this.sparkles.emitPoints([EU, cU, XU], this.points, dU)
       }
       dispose() {
-        var mm;
-        for (const xm of this.chips.values()) xm.stop();
-        this.chips.clear(), null === (mm = this.sparkles) || void 0 === mm || mm.stop(), this.sparkles = null
+        var UU;
+        for (const pU of this.chips.values()) pU.stop();
+        this.chips.clear(), null === (UU = this.sparkles) || void 0 === UU || UU.stop(), this.sparkles = null
       }
-      setPoint(mm, xm, Qm, am, Xm) {
-        const Om = 4 * mm;
-        this.points[Om] = xm, this.points[Om + 1] = Qm, this.points[Om + 2] = am, this.points[Om + 3] = Xm
+      setPoint(UU, pU, aU, EU, cU) {
+        const XU = 4 * UU;
+        this.points[XU] = pU, this.points[XU + 1] = aU, this.points[XU + 2] = EU, this.points[XU + 3] = cU
       }
     }
-    const XX = "SpecialAction1",
-      OX = "KeyY",
-      nX = "KeyX";
+    const Nc = "SpecialAction1",
+      Lc = "KeyY",
+      Gc = "KeyX";
 
-    function gX(mm) {
+    function Sc(UU) {
       let {
-        placement: xm
-      } = mm;
-      const Qm = (0, Ym.h)(LQ, xm.getView()),
+        placement: pU
+      } = UU;
+      const aU = (0, sU.e)(KE, pU.getView()),
         {
-          t: am
-        } = (0, Km.A)(),
+          t: EU
+        } = (0, DU.J)(),
         {
-          isTouchScreen: Xm
-        } = (0, gm.s)(["isTouchScreen"]),
-        nm = (0, Om.useContext)(Zm),
-        ym = null !== Qm,
-        bm = ym && !Qm.blocked && !Qm.waiting;
-      if ((0, tm.c)((mm => ym && !mm.repeat && !(0, Jm.isTypingInInput)() && !(0, Fm.s)() && !Xm), (mm => {
-          const Qm = function(mm, xm, Qm) {
-            if (mm === nX) return xm.stop;
-            if (mm === OX) return Qm ? xm.build : vX;
-            return cm.t[XX].includes(mm) ? xm.rotate : null
-          }(mm.code, xm, bm);
-          null !== Qm && (mm.stopPropagation(), Qm())
-        })), !ym) return null;
-      let Dm = Xm ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return Qm.blocked ? Dm = "plotsGame:placementOffPlot" : Qm.toClear > 0 ? Dm = "plotsGame:placementClear" : "placeSpot" !== nm.hint && "placeBuild" !== nm.hint || (Dm = null), (0, Nm.jsx)(Vm.c, {
+          isTouchScreen: cU
+        } = (0, HU.o)(["isTouchScreen"]),
+        dU = (0, XU.useContext)(WU),
+        hU = null !== aU,
+        vU = hU && !aU.blocked && !aU.waiting;
+      if ((0, rU.c)((UU => hU && !UU.repeat && !(0, TU.isTypingInInput)() && !(0, nU.s)() && !cU), (UU => {
+          const aU = jc(UU.code, pU, vU);
+          null !== aU && (UU.stopPropagation(), aU())
+        })), !hU) return null;
+      let MU = cU ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return aU.blocked ? MU = "plotsGame:placementOffPlot" : aU.toClear > 0 ? MU = "plotsGame:placementClear" : "placeSpot" !== dU.hint && "placeBuild" !== dU.hint || (MU = null), (0, LU.jsx)(KU.d, {
         placement: "bottom",
-        children: (0, Nm.jsxs)("div", {
-          ref: nm.placementCardRef,
+        children: (0, LU.jsxs)("div", {
+          ref: dU.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, Nm.jsx)("div", {
+          children: [(0, LU.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: am(rm(Qm.id).displayName.translationKey)
-          }), null !== Dm && (0, Nm.jsx)("div", {
-            className: em()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: Qm.refusals > 0
+            children: EU(PU(aU.id).displayName.translationKey)
+          }), null !== MU && (0, LU.jsx)("div", {
+            className: AU()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: aU.refusals > 0
             }),
-            children: am(Dm)
-          }, Qm.refusals), (0, Nm.jsxs)("div", {
+            children: EU(MU)
+          }, aU.refusals), (0, LU.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, Nm.jsxs)(ea.f, {
-              onClick: xm.rotate,
-              children: [(0, Nm.jsx)(YX, {
-                noaAction: XX
-              }), am("plotsGame:placementRotate")]
-            }), (0, Nm.jsxs)(ea.T, {
-              onClick: xm.stop,
-              children: [(0, Nm.jsx)(YX, {
-                keyCode: nX
-              }), am("general:cancel")]
-            }), (0, Nm.jsx)("span", {
-              ref: nm.buildRef,
-              className: em()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === nm.hint && bm && Xm
+            children: [(0, LU.jsxs)(uE.c, {
+              onClick: pU.rotate,
+              children: [(0, LU.jsx)(ic, {
+                noaAction: Nc
+              }), EU("plotsGame:placementRotate")]
+            }), (0, LU.jsxs)(uE.K, {
+              onClick: pU.stop,
+              children: [(0, LU.jsx)(ic, {
+                keyCode: Gc
+              }), EU("general:cancel")]
+            }), (0, LU.jsx)("span", {
+              ref: dU.buildRef,
+              className: AU()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === dU.hint && vU && cU
               }),
-              children: (0, Nm.jsxs)(ea.l, {
-                disabled: !bm,
-                onClick: xm.build,
-                children: [(0, Nm.jsx)(YX, {
-                  keyCode: OX
-                }), am("plotsGame:placementBuild")]
+              children: (0, LU.jsxs)(uE.j, {
+                disabled: !vU,
+                onClick: pU.build,
+                children: [(0, LU.jsx)(ic, {
+                  keyCode: Lc
+                }), EU("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3371,772 +3429,784 @@ export const modules = {
       })
     }
 
-    function YX(mm) {
-      return (0, Nm.jsx)(Pm.d, {
+    function ic(UU) {
+      return (0, LU.jsx)(CU.e, {
         className: "PlotsPlacementKey",
-        ...mm
+        ...UU
       })
     }
 
-    function vX() {}
-    var cX = Qm(3758),
-      KX = Qm(7309),
-      yX = Qm(2762),
-      eX = Qm(1513);
-    const FX = {
+    function jc(UU, pU, aU) {
+      return UU === Gc ? pU.stop : UU === Lc ? aU ? pU.build : ec : hU.D[Nc].includes(UU) ? pU.rotate : null
+    }
+
+    function ec() {}
+    var Qc = aU(3787),
+      tc = aU(7462),
+      Jc = aU(2820),
+      yc = aU(1639);
+    const kc = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function bX(mm) {
+    function oc(UU) {
       let {
-        hud: xm
-      } = mm;
-      const Qm = (0, Ym.h)(ex, xm.getPlot()),
-        [am, Xm] = (0, Om.useState)(null),
-        nm = (0, KX.J)(am);
-      if ("none" === Qm[0]) return null;
-      const [, gm, cm, Km, ym, Fm] = Qm;
-      return (0, Nm.jsx)("div", {
-        className: em()("PlotsPlotBannerContainer", {
-          Below: nm
+        hud: pU
+      } = UU;
+      const aU = (0, sU.e)(bp, pU.getPlot()),
+        [EU, cU] = (0, XU.useState)(null),
+        dU = (0, tc.J)(EU);
+      if ("none" === aU[0]) return null;
+      const [, HU, hU, DU, vU, nU] = aU;
+      return (0, LU.jsx)("div", {
+        className: AU()("PlotsPlotBannerContainer", {
+          Below: dU
         }),
-        children: (0, Nm.jsx)(VX, {
-          plotX: gm,
-          plotZ: cm,
-          ownerName: Km,
-          ownerId: ym,
-          relation: Fm,
-          plaqueRef: Xm
-        }, `${gm},${cm}`)
+        children: (0, LU.jsx)(gc, {
+          plotX: HU,
+          plotZ: hU,
+          ownerName: DU,
+          ownerId: vU,
+          relation: nU,
+          plaqueRef: cU
+        }, `${HU},${hU}`)
       })
     }
 
-    function VX(mm) {
-      var xm, Qm;
+    function gc(UU) {
+      var pU, aU;
       let {
-        plotX: am,
-        plotZ: Xm,
-        ownerName: Om,
-        ownerId: nm,
-        relation: gm,
-        plaqueRef: Ym
-      } = mm;
+        plotX: EU,
+        plotZ: cU,
+        ownerName: XU,
+        ownerId: dU,
+        relation: HU,
+        plaqueRef: sU
+      } = UU;
       const {
-        t: cm
-      } = (0, Km.A)(), ym = (0, yX.k)("hiddenPlayerNames"), Fm = (0, yX.k)("players"), bm = null === nm ? null : null !== (xm = null === (Qm = Fm.byId[nm]) || void 0 === Qm ? void 0 : Qm.cosmetics) && void 0 !== xm ? xm : null, Vm = cm("plotsGame:plotBannerCoords", {
-        x: am,
-        z: Xm
-      }), um = "own" === gm || null !== Om;
-      return (0, Nm.jsxs)("div", {
-        ref: Ym,
-        className: em()("PlotsPlotBanner", {
-          Own: "own" === gm,
-          Shared: "shared" === gm
+        t: hU
+      } = (0, DU.J)(), vU = (0, Jc.l)("hiddenPlayerNames"), nU = (0, Jc.l)("players"), MU = null === dU ? null : null !== (pU = null === (aU = nU.byId[dU]) || void 0 === aU ? void 0 : aU.cosmetics) && void 0 !== pU ? pU : null, KU = hU("plotsGame:plotBannerCoords", {
+        x: EU,
+        z: cU
+      }), bU = "own" === HU || null !== XU;
+      return (0, LU.jsxs)("div", {
+        ref: sU,
+        className: AU()("PlotsPlotBanner", {
+          Own: "own" === HU,
+          Shared: "shared" === HU
         }),
         role: "status",
-        children: [(0, Nm.jsxs)("span", {
-          className: em()("PlotsPlotBannerSeal", {
-            Face: null !== bm
+        children: [(0, LU.jsxs)("span", {
+          className: AU()("PlotsPlotBannerSeal", {
+            Face: null !== MU
           }),
-          children: [null !== bm && (0, Nm.jsx)(cX.d, {
-            cosmetics: bm
-          }), null === bm && (0, Nm.jsx)(Dm.d, {
-            name: FX[gm]
+          children: [null !== MU && (0, LU.jsx)(Qc.e, {
+            cosmetics: MU
+          }), null === MU && (0, LU.jsx)(VU.d, {
+            name: kc[HU]
           })]
-        }), (0, Nm.jsxs)("div", {
+        }), (0, LU.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, Nm.jsxs)("div", {
+          children: [(0, LU.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === gm && cm("plotsGame:plotBannerYours"), "own" !== gm && null !== Om && cm("plotsGame:plotBannerOwner", {
-              name: (0, eX.h)(Om, ym)
-            }), !um && Vm]
-          }), um && (0, Nm.jsxs)("div", {
+            children: ["own" === HU && hU("plotsGame:plotBannerYours"), "own" !== HU && null !== XU && hU("plotsGame:plotBannerOwner", {
+              name: (0, yc.d)(XU, vU)
+            }), !bU && KU]
+          }), bU && (0, LU.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [Vm, "shared" === gm && (0, Nm.jsx)("span", {
+            children: [KU, "shared" === HU && (0, LU.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: cm("plotsGame:plotBannerShared")
+              children: hU("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const DX = function(mm, xm, Qm, am) {
+    const mc = function(UU, pU, aU, EU) {
       let {
-        localPlayerId: Xm
-      } = am;
-      const gm = new Vx;
-      let Ym = null,
-        cm = null,
-        Km = null,
-        ym = null,
-        em = null,
-        Fm = null;
-      const bm = [];
+        localPlayerId: cU
+      } = EU;
+      const HU = new Tp;
+      let sU = null,
+        hU = null,
+        DU = null,
+        vU = null,
+        AU = null,
+        nU = null;
+      const MU = [];
       return {
-        onCreate: mm => {
-          Ym = new aX(mm, Xm);
-          const xm = new yx;
-          cm = new La(mm, Xm, Ym, xm), Km = new RQ(mm, Xm), ym = new Um(mm, Km), em = new ya(mm, Xm, cm.nextCell), Fm = new Ra(mm), bm.push((0, nm.P)((0, Om.createElement)(va, {
-            hud: gm,
-            guide: em,
-            tracker: xm,
-            placement: Km
-          }, (0, Om.createElement)(bX, {
-            hud: gm
-          }), (0, Om.createElement)(Im, {
-            journal: ym
-          }), (0, Om.createElement)(Xa, {
-            placement: Km
-          }), (0, Om.createElement)(gX, {
-            placement: Km
+        onCreate: UU => {
+          sU = new Yc(UU, cU);
+          const pU = new Vp;
+          hU = new Pc(UU, cU, sU, pU), DU = new bE(UU, cU), vU = new NU(UU, DU), AU = new BE(UU, cU, hU.nextCell), nU = new Zc(UU), MU.push((0, dU.R)((0, XU.createElement)(IE, {
+            hud: HU,
+            guide: AU,
+            tracker: pU,
+            placement: DU
+          }, (0, XU.createElement)(oc, {
+            hud: HU
+          }), (0, XU.createElement)(SU, {
+            journal: vU
+          }), (0, XU.createElement)(qE, {
+            placement: DU
+          }), (0, XU.createElement)(Sc, {
+            placement: DU
           })), {
-            content: (0, Om.createElement)(Na, {
-              journal: ym,
-              hud: gm,
-              guide: em
+            content: (0, XU.createElement)(hc, {
+              journal: vU,
+              hud: HU,
+              guide: AU
             })
           }))
         },
-        Py: () => {
-          Fm.Py(), cm.Py(), Km.Py(), ym.Py()
+        rA: () => {
+          nU.rA(), hU.rA(), DU.rA(), vU.rA()
         },
-        onPlayerAttemptAltAction: (mm, xm, Qm, am, Xm, Om) => {
-          if (null !== Om) return void cm.holdPressOnEntity();
-          const nm = void 0 === xm ? null : [xm, Qm, am];
-          return cm.attemptAltAction(nm)
+        onPlayerAttemptAltAction: (UU, pU, aU, EU, cU, XU) => {
+          if (null !== XU) return void hU.holdPressOnEntity();
+          const dU = void 0 === pU ? null : [pU, aU, EU];
+          return hU.attemptAltAction(dU)
         },
         onPlayerClickUp: () => {
-          cm.endPress()
+          hU.endPress()
         },
-        onAfterRender: (mm, xm) => {
-          Km.afterRender(xm), cm.afterRender(xm), em.afterRender(xm)
+        onAfterRender: (UU, pU) => {
+          DU.afterRender(pU), hU.afterRender(pU), AU.afterRender(pU)
         },
         onClose: () => {
-          for (const mm of bm) mm();
-          Ym.dispose(), cm.dispose(), Km.dispose(), Ym = null, cm = null, Km = null, ym = null, em = null, Fm = null
+          for (const UU of MU) UU();
+          sU.dispose(), hU.dispose(), DU.dispose(), sU = null, hU = null, DU = null, vU = null, AU = null, nU = null
         },
-        onReceivedMessageFromServer: (mm, xm) => {
-          if ("plotsPlot" === mm) gm.receivePlot(xm);
-          else if ("plotsBlueprint" === mm) {
-            const mm = xm;
-            cm.Dy(mm), Km.Dy(mm)
-          } else "plotsJournal" === mm ? ym.Dy(xm) : "plotsJournalOpen" === mm ? ym.openFromServer(xm) : "plotsPreviewEnd" === mm ? Km.endFromServer() : "plotsGuide" === mm ? gm.receiveGuide(xm) : "plotsGuideDone" === mm && gm.receiveGuideDone()
+        onReceivedMessageFromServer: (UU, pU) => {
+          if ("plotsPlot" === UU) HU.receivePlot(pU);
+          else if ("plotsBlueprint" === UU) {
+            const UU = pU;
+            hU.bA(UU), DU.bA(UU)
+          } else "plotsJournal" === UU ? vU.bA(pU) : "plotsJournalOpen" === UU ? vU.openFromServer(pU) : "plotsPreviewEnd" === UU ? DU.endFromServer() : "plotsGuide" === UU ? HU.receiveGuide(pU) : "plotsGuideDone" === UU && HU.receiveGuideDone()
         }
       }
     }
   },
-  65747: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      g: () => gm,
-      h: () => Xm
+  66559: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU,
+      f: () => sU,
+      h: () => cU
     });
-    const am = 1 / .6;
+    const EU = 1 / .6;
 
-    function Xm(mm, xm, Qm) {
+    function cU(UU, pU, aU) {
       return {
-        at: mm,
-        colours: [xm, Qm],
+        at: UU,
+        colours: [pU, aU],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const Om = {
+    const XU = {
       kind: "smokePuff"
     };
 
-    function nm(mm) {
-      const [
-        [xm, Qm, am],
-        [Xm, Om, nm]
-      ] = mm.colours, [gm, Ym] = "number" === typeof mm.alpha ? [mm.alpha, mm.alpha] : mm.alpha, cm = {
-        minColor: [xm, Qm, am, gm],
-        maxColor: [Xm, Om, nm, Ym]
-      }, Km = [{
-        timeFraction: 0,
-        ...cm
-      }];
-      return mm.hold && Km.push({
-        timeFraction: mm.hold,
-        ...cm
-      }), Km.push({
-        timeFraction: 1,
-        minColor: [xm, Qm, am, 0],
-        maxColor: [Xm, Om, nm, 0]
-      }), Km
-    }
-    class gm {
-      constructor(mm, xm, Qm) {
-        this.style = mm, this.capacity = xm, this.half = Qm, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
-      }
-      emit(mm, xm, Qm) {
-        var am;
-        let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Qm === this.lastFrame) return !1;
-        if (this.lastFrame = Qm, this.hidden) return !0;
-        this.particles && !this.particles.isLive() && this.dispose();
-        const Om = null !== (am = this.particles) && void 0 !== am ? am : this.make(mm, xm, Qm);
-        return Om && (Om.moveTo(xm, this.half), Om.emit(Xm)), !0
-      }
-      make(mm, xm, Qm) {
-        if (Qm - this.failedFrame < this.retryFrames && Qm >= this.failedFrame) return null;
-        const Xm = mm.createParticles(function(mm, xm) {
-          var Qm, Xm;
+    function dU(UU, pU) {
+      var aU, cU;
+      return {
+        texture: null !== (aU = UU.texture) && void 0 !== aU ? aU : UU.soft ? XU : "square_particle",
+        capacity: pU,
+        minLifeTime: UU.life[0] / EU,
+        maxLifeTime: UU.life[1] / EU,
+        minEmitPower: UU.power[0] * EU,
+        maxEmitPower: UU.power[1] * EU,
+        minSize: UU.size[0],
+        maxSize: UU.size[1],
+        emitRate: 0,
+        gravity: [0, UU.lift * EU * EU, 0],
+        dir1: [-UU.spread, 1, -UU.spread],
+        dir2: [UU.spread, 1, UU.spread],
+        colorGradients: UU.ramp ? (cU = UU.ramp, cU.map((UU => {
+          let {
+            at: pU,
+            colours: [
+              [aU, EU, cU],
+              [XU, dU, HU]
+            ],
+            alpha: sU
+          } = UU;
           return {
-            texture: null !== (Qm = mm.texture) && void 0 !== Qm ? Qm : mm.soft ? Om : "square_particle",
-            capacity: xm,
-            minLifeTime: mm.life[0] / am,
-            maxLifeTime: mm.life[1] / am,
-            minEmitPower: mm.power[0] * am,
-            maxEmitPower: mm.power[1] * am,
-            minSize: mm.size[0],
-            maxSize: mm.size[1],
-            emitRate: 0,
-            gravity: [0, mm.lift * am * am, 0],
-            dir1: [-mm.spread, 1, -mm.spread],
-            dir2: [mm.spread, 1, mm.spread],
-            colorGradients: mm.ramp ? (Xm = mm.ramp, Xm.map((mm => {
-              let {
-                at: xm,
-                colours: [
-                  [Qm, am, Xm],
-                  [Om, nm, gm]
-                ],
-                alpha: Ym
-              } = mm;
-              return {
-                timeFraction: xm,
-                minColor: [Qm, am, Xm, Ym],
-                maxColor: [Om, nm, gm, Ym]
-              }
-            }))) : nm(mm),
-            blendMode: mm.blendMode,
-            shrinkFrom: mm.shrinkFrom
+            timeFraction: pU,
+            minColor: [aU, EU, cU, sU],
+            maxColor: [XU, dU, HU, sU]
           }
-        }(this.style, this.capacity), {
-          pos: xm,
+        }))) : HU(UU),
+        blendMode: UU.blendMode,
+        shrinkFrom: UU.shrinkFrom
+      }
+    }
+
+    function HU(UU) {
+      const [
+        [pU, aU, EU],
+        [cU, XU, dU]
+      ] = UU.colours, [HU, sU] = "number" === typeof UU.alpha ? [UU.alpha, UU.alpha] : UU.alpha, hU = {
+        minColor: [pU, aU, EU, HU],
+        maxColor: [cU, XU, dU, sU]
+      }, DU = [{
+        timeFraction: 0,
+        ...hU
+      }];
+      return UU.hold && DU.push({
+        timeFraction: UU.hold,
+        ...hU
+      }), DU.push({
+        timeFraction: 1,
+        minColor: [pU, aU, EU, 0],
+        maxColor: [cU, XU, dU, 0]
+      }), DU
+    }
+    class sU {
+      constructor(UU, pU, aU) {
+        this.style = UU, this.capacity = pU, this.half = aU, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+      }
+      emit(UU, pU, aU) {
+        var EU;
+        let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (aU === this.lastFrame) return !1;
+        if (this.lastFrame = aU, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const XU = null !== (EU = this.particles) && void 0 !== EU ? EU : this.make(UU, pU, aU);
+        return XU && (XU.moveTo(pU, this.half), XU.emit(cU)), !0
+      }
+      make(UU, pU, aU) {
+        if (aU - this.failedFrame < this.retryFrames && aU >= this.failedFrame) return null;
+        const EU = UU.createParticles(dU(this.style, this.capacity), {
+          pos: pU,
           half: this.half
         });
-        return Xm.isLive() ? (this.retryFrames = 0, this.particles = Xm, Xm) : (Xm.dispose(), this.failedFrame = Qm, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return EU.isLive() ? (this.retryFrames = 0, this.particles = EU, EU) : (EU.dispose(), this.failedFrame = aU, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var mm;
-        null === (mm = this.particles) || void 0 === mm || mm.stop(), this.particles = null, this.retryFrames = 0
+        var UU;
+        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43266: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      e: () => gm,
-      f: () => Ym
+  43804: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU,
+      e: () => HU,
+      f: () => sU
     });
-    const am = new Map,
-      Xm = [];
+    const EU = new Map,
+      cU = [];
 
-    function Om() {
-      for (const mm of Xm) mm()
+    function XU() {
+      for (const UU of cU) UU()
     }
 
-    function nm(mm) {
-      var xm;
-      return am.set(mm, (null !== (xm = am.get(mm)) && void 0 !== xm ? xm : 0) + 1), Om(), () => {
-        const xm = am.get(mm) - 1;
-        0 === xm ? am.delete(mm) : am.set(mm, xm), Om()
+    function dU(UU) {
+      var pU;
+      return EU.set(UU, (null !== (pU = EU.get(UU)) && void 0 !== pU ? pU : 0) + 1), XU(), () => {
+        const pU = EU.get(UU) - 1;
+        0 === pU ? EU.delete(UU) : EU.set(UU, pU), XU()
       }
     }
 
-    function gm() {
-      return [...am.keys()]
+    function HU() {
+      return [...EU.keys()]
     }
 
-    function Ym(mm) {
-      Xm.push(mm)
+    function sU(UU) {
+      cU.push(UU)
     }
   },
-  39515: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Nm,
-      D: () => wm,
-      E: () => Im,
-      G: () => Um,
-      H: () => Em,
-      e: () => Ym,
-      f: () => dm,
-      i: () => gm,
-      m: () => hm,
-      q: () => Tm,
-      s: () => Zm,
-      w: () => fm,
-      y: () => Gm,
-      z: () => Sm
+  40095: (UU, pU, aU) => {
+    aU.d(pU, {
+      A: () => NU,
+      D: () => LU,
+      G: () => GU,
+      K: () => YU,
+      O: () => SU,
+      e: () => sU,
+      i: () => ZU,
+      j: () => HU,
+      l: () => uU,
+      m: () => PU,
+      o: () => WU,
+      s: () => BU,
+      u: () => zU,
+      y: () => FU
     });
-    var am = Qm(32);
-    const Xm = {
+    var EU = aU(43);
+    const cU = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Om = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gm = Om.filter((mm => "docsButton" !== mm)),
-      Ym = nm.filter((mm => "aiHelperButton" !== mm)),
-      cm = "codeEditorTutorials",
-      Km = {
+      XU = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      dU = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      HU = XU.filter((UU => "docsButton" !== UU)),
+      sU = dU.filter((UU => "aiHelperButton" !== UU)),
+      hU = "codeEditorTutorials",
+      DU = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      ym = {
+      vU = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let em = null,
-      Fm = null;
-    const bm = new Set,
-      Vm = new Set;
-    let Dm = null;
-    const um = new Set,
-      Pm = new Set;
+    let AU = null,
+      nU = null;
+    const MU = new Set,
+      KU = new Set;
+    let VU = null;
+    const bU = new Set,
+      CU = new Set;
 
-    function tm() {
-      Pm.forEach((mm => {
-        mm()
+    function rU() {
+      CU.forEach((UU => {
+        UU()
       }))
     }
 
-    function Jm() {
-      if (!em) {
-        const mm = am.f.getItem(cm);
-        em = {
+    function TU() {
+      if (!AU) {
+        const UU = EU.g.getItem(hU);
+        AU = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof mm && null !== mm ? mm : {}
+          ..."object" === typeof UU && null !== UU ? UU : {}
         }
       }
-      return em
+      return AU
     }
 
-    function Am(mm) {
-      const xm = Jm();
-      xm[mm] || (em = {
-        ...xm,
-        [mm]: !0
-      }, am.f.setItem(cm, em))
+    function fU(UU) {
+      const pU = TU();
+      pU[UU] || (AU = {
+        ...pU,
+        [UU]: !0
+      }, EU.g.setItem(hU, AU))
     }
 
-    function Zm(mm) {
-      return "docsOverview" === mm ? Om : "aiHelperOverview" === mm ? nm : Fm ? Xm[Fm] : []
+    function WU(UU) {
+      return "docsOverview" === UU ? XU : "aiHelperOverview" === UU ? dU : nU ? cU[nU] : []
     }
 
-    function km(mm) {
-      return ("worldCodeButton" !== mm || !Jm().worldCodeIntroShown) && !um.has(mm)
+    function qU(UU) {
+      return ("worldCodeButton" !== UU || !TU().worldCodeIntroShown) && !bU.has(UU)
     }
 
-    function om(mm) {
-      var xm;
-      return (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm ? Dm.stepsDone : bm
+    function lU(UU) {
+      return VU ? VU.name === UU : "welcome" === UU
     }
 
-    function Sm(mm, xm) {
-      if (! function(mm) {
-          return Dm ? Dm.name === mm : "welcome" === mm
-        }(mm) || !km(xm) || om(mm).has(xm)) return !1;
-      if (Dm) return !0;
-      const Qm = Km[xm];
-      return Qm ? !Jm()[Qm] || Vm.has(xm) : !Jm()[ym[mm]]
+    function RU(UU) {
+      var pU;
+      return (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU ? VU.stepsDone : MU
     }
 
-    function Tm(mm) {
-      var xm;
-      return null !== (xm = Zm(mm).find((xm => Sm(mm, xm)))) && void 0 !== xm ? xm : null
+    function FU(UU, pU) {
+      if (!lU(UU) || !qU(pU) || RU(UU).has(pU)) return !1;
+      if (VU) return !0;
+      const aU = DU[pU];
+      return aU ? !TU()[aU] || KU.has(pU) : !TU()[vU[UU]]
     }
 
-    function rm(mm) {
-      var xm;
-      Am(ym[mm]), (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm && (Dm = null)
+    function PU(UU) {
+      var pU;
+      return null !== (pU = WU(UU).find((pU => FU(UU, pU)))) && void 0 !== pU ? pU : null
     }
 
-    function dm(mm) {
-      const xm = (Dm ? [Dm.name] : ["welcome", "docsOverview"]).find((xm => Tm(xm) === mm));
-      if (!xm) return;
-      om(xm).add(mm);
-      const Qm = Km[mm];
-      Qm && (Am(Qm), Dm || Vm.add(mm)), null === Tm(xm) && rm(xm), tm()
+    function IU(UU) {
+      var pU;
+      fU(vU[UU]), (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU && (VU = null)
     }
 
-    function sm(mm, xm) {
-      const Qm = Zm(mm),
-        am = om(mm);
-      for (let Xm = Qm.indexOf(xm) - 1; Xm >= 0; Xm--)
-        if (am.has(Qm[Xm]) && km(Qm[Xm])) return Qm[Xm];
+    function ZU(UU) {
+      const pU = (VU ? [VU.name] : ["welcome", "docsOverview"]).find((pU => PU(pU) === UU));
+      if (!pU) return;
+      RU(pU).add(UU);
+      const aU = DU[UU];
+      aU && (fU(aU), VU || KU.add(UU)), null === PU(pU) && IU(pU), rU()
+    }
+
+    function xU(UU, pU) {
+      const aU = WU(UU),
+        EU = RU(UU);
+      for (let cU = aU.indexOf(pU) - 1; cU >= 0; cU--)
+        if (EU.has(aU[cU]) && qU(aU[cU])) return aU[cU];
       return null
     }
 
-    function Gm(mm, xm) {
-      return null !== sm(mm, xm)
+    function zU(UU, pU) {
+      return null !== xU(UU, pU)
     }
 
-    function fm(mm, xm) {
-      const Qm = sm(mm, xm);
-      Qm && (om(mm).delete(Qm), tm())
+    function BU(UU, pU) {
+      const aU = xU(UU, pU);
+      aU && (RU(UU).delete(aU), rU())
     }
 
-    function hm(mm) {
-      rm(mm), "welcome" === mm && Zm("welcome").forEach((mm => {
-        const xm = Km[mm];
-        xm && Am(xm)
-      })), tm()
+    function uU(UU) {
+      IU(UU), "welcome" === UU && WU("welcome").forEach((UU => {
+        const pU = DU[UU];
+        pU && fU(pU)
+      })), rU()
     }
 
-    function Um(mm) {
-      Dm = {
-        name: mm,
+    function YU(UU) {
+      VU = {
+        name: UU,
         stepsDone: new Set
-      }, tm()
+      }, rU()
     }
 
-    function Nm() {
-      (Dm || 0 !== bm.size || 0 !== Vm.size) && (Dm = null, bm.clear(), Vm.clear(), tm())
+    function NU() {
+      (VU || 0 !== MU.size || 0 !== KU.size) && (VU = null, MU.clear(), KU.clear(), rU())
     }
 
-    function wm(mm, xm) {
-      const Qm = xm ? mm : Fm === mm ? null : Fm;
-      Qm !== Fm && (Fm = Qm, tm())
+    function LU(UU, pU) {
+      const aU = pU ? UU : nU === UU ? null : nU;
+      aU !== nU && (nU = aU, rU())
     }
 
-    function Im(mm, xm) {
-      um.has(mm) === xm && (xm ? um.delete(mm) : um.add(mm), tm())
+    function GU(UU, pU) {
+      bU.has(UU) === pU && (pU ? bU.delete(UU) : bU.add(UU), rU())
     }
 
-    function Em(mm) {
-      return Pm.add(mm), () => {
-        Pm.delete(mm)
+    function SU(UU) {
+      return CU.add(UU), () => {
+        CU.delete(UU)
       }
     }
   },
-  66325: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => ym
+  67212: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      c: () => vU
     });
-    var am = Qm(10442),
-      Xm = Qm(10463),
-      Om = Qm(10480);
-    const nm = [0, 0, 0, 1, 1, 1],
-      gm = (0, Xm.b)([
+    var EU = aU(10610),
+      cU = aU(10639),
+      XU = aU(10663);
+    const dU = [0, 0, 0, 1, 1, 1],
+      HU = (0, cU.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      Ym = (0, Xm.b)([
+      sU = (0, cU.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      cm = (0, Xm.b)([
+      hU = (0, cU.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Km = [0, 1, 2, 3].map((mm => (0, Xm.b)((0, Xm.m)([
+      DU = [0, 1, 2, 3].map((UU => (0, cU.b)((0, cU.o)([
         [3, 2, 0, 5, 7, 3]
-      ], mm))));
+      ], UU))));
 
-    function ym(mm) {
+    function vU(UU) {
       const {
-        pE: xm,
-        model: Qm,
-        blockModel: Xm,
-        meta: ym
-      } = am.k[mm];
-      return void 0 !== xm ? xm : "CentreCross" === Qm ? gm : null !== Xm && void 0 !== Xm && Xm.startsWith("torch") ? ym.halfblockPlacement === Om.e.side ? Km[ym.rot - 1] : ym.halfblockPlacement === Om.e.top ? cm : Ym : nm
+        lN: pU,
+        model: aU,
+        blockModel: cU,
+        meta: vU
+      } = EU.l[UU];
+      return void 0 !== pU ? pU : "CentreCross" === aU ? HU : null !== cU && void 0 !== cU && cU.startsWith("torch") ? vU.halfblockPlacement === XU.b.side ? DU[vU.rot - 1] : vU.halfblockPlacement === XU.b.top ? hU : sU : dU
     }
   },
-  65775: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      f: () => gm
+  66590: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => hU,
+      g: () => HU
     });
-    var am = Qm(10442),
-      Xm = Qm(10482),
-      Om = Qm(10488);
-    const nm = Xm.n.map((mm => {
+    var EU = aU(10610),
+      cU = aU(10666),
+      XU = aU(10673);
+    const dU = cU.n.map((UU => {
       let {
-        dx: xm,
-        dz: Qm
-      } = mm;
-      return [xm, 0, Qm]
+        dx: pU,
+        dz: aU
+      } = UU;
+      return [pU, 0, aU]
     }));
 
-    function gm(mm) {
-      const xm = am.k[mm];
-      return !!xm && mm !== am.d && !xm.model && !xm.ly && !1 !== xm.solid && !xm.pE
+    function HU(UU) {
+      const pU = EU.l[UU];
+      return !!pU && UU !== EU.e && !pU.model && !pU.YA && !1 !== pU.solid && !pU.lN
     }
-    class Ym {
-      constructor(mm) {
-        this.model = mm, this.reshapeOffsets = [...nm, [0, -1, 0]]
+
+    function sU(UU, pU) {
+      const aU = EU.l[UU];
+      return (0, XU.r)(aU) && (0, XU.p)(aU.meta.rot) === (0 !== cU.n[pU].dx)
+    }
+    class hU {
+      constructor(UU) {
+        this.model = UU, this.reshapeOffsets = [...dU, [0, -1, 0]]
       }
-      handles(mm) {
-        const xm = am.k[mm];
-        return (null === xm || void 0 === xm ? void 0 : xm.model) === this.model && void 0 !== xm.attachedTop
+      handles(UU) {
+        const pU = EU.l[UU];
+        return (null === pU || void 0 === pU ? void 0 : pU.model) === this.model && void 0 !== pU.attachedTop
       }
-      affects(mm) {
-        return this.handles(mm) || gm(mm) || (0, Om.p)(am.k[mm])
+      affects(UU) {
+        return this.handles(UU) || HU(UU) || (0, XU.r)(EU.l[UU])
       }
-      shape(mm, xm, Qm, nm, Ym) {
-        let cm = this.handles(mm(xm, Qm + 1, nm)) ? Xm.h : 0;
-        return Xm.n.forEach(((Ym, Km) => {
+      shape(UU, pU, aU, XU, dU) {
+        let hU = this.handles(UU(pU, aU + 1, XU)) ? cU.i : 0;
+        return cU.n.forEach(((EU, cU) => {
           let {
-            dx: ym,
-            dz: em
-          } = Ym;
-          const Fm = mm(xm + ym, Qm, nm + em);
-          (this.handles(Fm) || gm(Fm) || function(mm, xm) {
-            const Qm = am.k[mm];
-            return (0, Om.p)(Qm) && (0, Om.j)(Qm.meta.rot) === (0 !== Xm.n[xm].dx)
-          }(Fm, Km)) && (cm |= 1 << Km)
-        })), (0, am.l)((0, Xm.k)(am.k[Ym].meta.rootName, cm))
+            dx: dU,
+            dz: DU
+          } = EU;
+          const vU = UU(pU + dU, aU, XU + DU);
+          (this.handles(vU) || HU(vU) || sU(vU, cU)) && (hU |= 1 << cU)
+        })), (0, EU.n)((0, cU.m)(EU.l[dU].meta.rootName, hU))
       }
     }
   },
-  42992: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return null === mm || null === xm ? mm === xm : mm[0] === xm[0] && mm[1] === xm[1] && mm[2] === xm[2]
+  43585: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      return null === UU || null === pU ? UU === pU : UU[0] === pU[0] && UU[1] === pU[1] && UU[2] === pU[2]
     }
 
-    function Xm(mm) {
-      return [mm[0] + .5, mm[1] + .5, mm[2] + .5]
+    function cU(UU) {
+      return [UU[0] + .5, UU[1] + .5, UU[2] + .5]
     }
-    Qm.d(xm, {
-      c: () => Xm,
-      e: () => am
+    aU.d(pU, {
+      b: () => cU,
+      e: () => EU
     })
   },
-  43048: (mm, xm, Qm) => {
-    function am(mm) {
-      return mm.includes("Leaf Bed")
+  43643: (UU, pU, aU) => {
+    function EU(UU) {
+      return UU.includes("Leaf Bed")
     }
 
-    function Xm(mm) {
-      return / Bed(?: Head)?(?:\||$)/.test(mm) && !am(mm)
+    function cU(UU) {
+      return / Bed(?: Head)?(?:\||$)/.test(UU) && !EU(UU)
     }
 
-    function Om(mm) {
-      return mm.includes(" Strongbed")
+    function XU(UU) {
+      return UU.includes(" Strongbed")
     }
 
-    function nm(mm) {
-      return am(mm) || Xm(mm) || Om(mm)
+    function dU(UU) {
+      return EU(UU) || cU(UU) || XU(UU)
     }
-    Qm.d(xm, {
-      d: () => nm,
-      f: () => am,
-      j: () => Om,
-      k: () => Xm
+    aU.d(pU, {
+      b: () => dU,
+      e: () => EU,
+      g: () => XU,
+      h: () => cU
     })
   },
-  43046: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  43639: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU
     });
-    var am = Qm(43048),
-      Xm = Qm(10442);
-    let Om = null;
+    var EU = aU(43643),
+      cU = aU(10610);
+    let XU = null;
 
-    function nm() {
-      if (null !== Om) return Om;
-      const mm = [],
-        xm = [],
-        Qm = [],
-        nm = [];
-      for (const Om of Object.keys(Xm.m))(0, am.f)(Om) ? mm.push(Om) : (0, am.k)(Om) && xm.push(Om), (0, am.j)(Om) && Qm.push(Om), (Om.includes(" Bed Head") || Om.includes(" Strongbed Head")) && nm.push(Om);
-      return Om = {
-        leafBeds: mm,
-        woolBeds: xm,
-        strongBeds: Qm,
-        beds: [...mm, ...xm, ...Qm],
-        bedHeads: nm
-      }, Om
+    function dU() {
+      if (null !== XU) return XU;
+      const UU = [],
+        pU = [],
+        aU = [],
+        dU = [];
+      for (const XU of Object.keys(cU.p))(0, EU.e)(XU) ? UU.push(XU) : (0, EU.h)(XU) && pU.push(XU), (0, EU.g)(XU) && aU.push(XU), (XU.includes(" Bed Head") || XU.includes(" Strongbed Head")) && dU.push(XU);
+      return XU = {
+        leafBeds: UU,
+        woolBeds: pU,
+        strongBeds: aU,
+        beds: [...UU, ...pU, ...aU],
+        bedHeads: dU
+      }, XU
     }
-    const gm = {
+    const HU = {
       get leafBeds() {
-        return nm().leafBeds
+        return dU().leafBeds
       },
       get woolBeds() {
-        return nm().woolBeds
+        return dU().woolBeds
       },
       get strongBeds() {
-        return nm().strongBeds
+        return dU().strongBeds
       },
       get beds() {
-        return nm().beds
+        return dU().beds
       },
       get bedHeads() {
-        return nm().bedHeads
+        return dU().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  65755: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Fm,
-      c: () => ym,
-      g: () => em,
-      h: () => bm,
-      k: () => Dm,
-      o: () => Vm,
-      q: () => um,
-      s: () => Pm,
-      u: () => Km,
-      v: () => tm,
-      y: () => Jm
+  66568: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => fU,
+      c: () => MU,
+      f: () => vU,
+      h: () => nU,
+      l: () => KU,
+      m: () => bU,
+      n: () => VU,
+      p: () => CU,
+      s: () => rU,
+      w: () => DU,
+      x: () => TU
     });
-    var am = Qm(10442),
-      Xm = Qm(10542),
-      Om = Qm(10546),
-      nm = Qm(10555);
-    let gm;
+    var EU = aU(10610),
+      cU = aU(10713),
+      XU = aU(10720),
+      dU = aU(10728);
+    let HU;
 
-    function Ym(mm, xm, Qm) {
-      return 64 * (mm - 1 + Number(mm === Om.n && void 0 !== Qm && (0, Om._)(xm, Qm))) + xm
+    function sU(UU, pU, aU) {
+      return 64 * (UU - 1 + Number(UU === XU.l && void 0 !== aU && (0, XU.Z)(pU, aU))) + pU
     }
 
-    function cm() {
-      if (gm) return gm;
-      let mm = 0;
-      for (const Xm of Object.keys(am.k)) mm = Math.max(mm, am.k[Xm].id);
-      const xm = {
-          rootOf: new Uint16Array(mm + 1),
-          maskOf: new Int8Array(mm + 1).fill(-1),
+    function hU() {
+      if (HU) return HU;
+      let UU = 0;
+      for (const cU of Object.keys(EU.l)) UU = Math.max(UU, EU.l[cU].id);
+      const pU = {
+          rootOf: new Uint16Array(UU + 1),
+          maskOf: new Int8Array(UU + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(mm + 1),
-          fixedOf: new Uint8Array(mm + 1),
-          paneAxisOf: new Uint8Array(mm + 1),
-          paneRootOf: new Uint16Array(mm + 1),
-          paneArmsOf: new Uint8Array(mm + 1),
-          paneSheetOf: new Uint8Array(mm + 1),
+          joinableOf: new Uint8Array(UU + 1),
+          fixedOf: new Uint8Array(UU + 1),
+          paneAxisOf: new Uint8Array(UU + 1),
+          paneRootOf: new Uint16Array(UU + 1),
+          paneArmsOf: new Uint8Array(UU + 1),
+          paneSheetOf: new Uint8Array(UU + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(mm + 1)
+          lookOf: new Uint16Array(UU + 1)
         },
-        Qm = (mm, Qm, Xm, nm, gm, cm, Km) => {
-          const ym = (0, am.l)(gm);
-          xm.paneAxisOf[ym] = Xm, xm.paneRootOf[ym] = mm, Xm === Om.n && (xm.paneArmsOf[ym] = nm & Om.b), xm.paneSheetOf[ym] = null !== Km && void 0 !== Km ? Km : 0, xm.lookOf[ym] = Qm, cm && (xm.rootOf[ym] = mm, xm.maskOf[ym] = nm, xm.joinableOf[ym] = Xm === Om.n ? 0 : (0, Om.N)(Xm));
-          let em = xm.paneVariants.get(mm);
-          em || (em = [], xm.paneVariants.set(mm, em)), em[Ym(Xm, nm, Km)] = ym
+        aU = (UU, aU, cU, dU, HU, hU, DU) => {
+          const vU = (0, EU.n)(HU);
+          pU.paneAxisOf[vU] = cU, pU.paneRootOf[vU] = UU, cU === XU.l && (pU.paneArmsOf[vU] = dU & XU.b), pU.paneSheetOf[vU] = null !== DU && void 0 !== DU ? DU : 0, pU.lookOf[vU] = aU, hU && (pU.rootOf[vU] = UU, pU.maskOf[vU] = dU, pU.joinableOf[vU] = cU === XU.l ? 0 : (0, XU.M)(cU));
+          let AU = pU.paneVariants.get(UU);
+          AU || (AU = [], pU.paneVariants.set(UU, AU)), AU[sU(cU, dU, DU)] = vU
         },
-        cm = (mm, xm, am, Xm, nm) => {
-          const gm = (0, Om.Q)(am);
-          for (const Ym of (0, Om.$)(am) ? [gm, (0, Om.hb)(gm)] : [(0, Om.L)(am)]) Qm(mm, xm, Om.n, am, (0, Om.Y)(Xm, Om.n, am, Ym), nm, Ym)
+        hU = (UU, pU, EU, cU, dU) => {
+          const HU = (0, XU.Q)(EU);
+          for (const sU of (0, XU._)(EU) ? [HU, (0, XU.eb)(HU)] : [(0, XU.I)(EU)]) aU(UU, pU, XU.l, EU, (0, XU.Y)(cU, XU.l, EU, sU), dU, sU)
         };
-      for (const nm of Object.keys(am.k)) {
-        const mm = am.k[nm];
-        if (Number.isNaN(Number(nm)) && "" === mm.meta.metaStr)
-          if ((0, Xm.s)(nm, am.k)) {
-            const gm = [];
-            for (let Qm = 0; Qm <= Xm.b; Qm++) {
-              const Om = (0, am.l)((0, Xm.o)(nm, Qm));
-              gm.push(Om), xm.rootOf[Om] = mm.id, xm.maskOf[Om] = Qm, xm.joinableOf[Om] = Xm.b, Om !== mm.id && 0 !== Qm && (xm.lookOf[Om] = mm.id)
+      for (const dU of Object.keys(EU.l)) {
+        const UU = EU.l[dU];
+        if (Number.isNaN(Number(dU)) && "" === UU.meta.metaStr)
+          if ((0, cU.s)(dU, EU.l)) {
+            const HU = [];
+            for (let aU = 0; aU <= cU.b; aU++) {
+              const XU = (0, EU.n)((0, cU.r)(dU, aU));
+              HU.push(XU), pU.rootOf[XU] = UU.id, pU.maskOf[XU] = aU, pU.joinableOf[XU] = cU.b, XU !== UU.id && 0 !== aU && (pU.lookOf[XU] = UU.id)
             }
-            xm.variants.set(mm.id, gm);
-            const Ym = (0, am.l)((0, Om.U)(nm), !0);
-            if (null !== Ym) {
-              for (const xm of [Om.i, Om.f])
-                for (const am of (0, Om.T)(xm)) Qm(Ym, mm.id, xm, am, (0, Om.Y)((0, Om.U)(nm), xm, am), !0, xm);
-              for (const xm of Om.l)
-                for (const Qm of Om.r) cm(Ym, mm.id, xm | Qm, (0, Om.U)(nm), !0)
+            pU.variants.set(UU.id, HU);
+            const sU = (0, EU.n)((0, XU.U)(dU), !0);
+            if (null !== sU) {
+              for (const pU of [XU.f, XU.e])
+                for (const EU of (0, XU.T)(pU)) aU(sU, UU.id, pU, EU, (0, XU.Y)((0, XU.U)(dU), pU, EU), !0, pU);
+              for (const pU of XU.i)
+                for (const aU of XU.s) hU(sU, UU.id, pU | aU, (0, XU.U)(dU), !0)
             }
-          } else if ((0, Om.bb)(nm)) {
-          const xm = (0, Om.U)(nm),
-            Xm = (0, am.l)(xm, !0);
-          if (null !== Xm) {
-            for (const am of [Om.i, Om.f]) Qm(Xm, mm.id, am, 0, (0, Om.kb)(xm, am), !1, am);
-            for (const Qm of Om.l) cm(Xm, mm.id, Qm, xm, !1)
+          } else if ((0, XU.$)(dU)) {
+          const pU = (0, XU.U)(dU),
+            cU = (0, EU.n)(pU, !0);
+          if (null !== cU) {
+            for (const EU of [XU.f, XU.e]) aU(cU, UU.id, EU, 0, (0, XU.gb)(pU, EU), !1, EU);
+            for (const aU of XU.i) hU(cU, UU.id, aU, pU, !1)
           }
         }
       }
-      for (const Om of Object.keys(am.k)) {
-        var Km;
-        const mm = am.k[Om];
-        if (!Number.isNaN(Number(Om)) || !0 !== mm.connectedTexture || !((0, nm.o)(Om) in am.k)) continue;
-        const Qm = (0, nm.m)(null !== (Km = mm.texturePerSide) && void 0 !== Km ? Km : []),
-          gm = [];
-        for (let Ym = 0; Ym < 16; Ym++) {
-          const cm = (0, nm.n)(Qm, Ym),
-            Km = (0, am.l)((0, nm.p)(Om, cm, Qm));
-          gm[cm] = Km, xm.rootOf[Km] = mm.id, xm.maskOf[Km] = cm, xm.joinableOf[Km] = Xm.b & ~Qm, xm.fixedOf[Km] = Qm
+      for (const XU of Object.keys(EU.l)) {
+        var DU;
+        const UU = EU.l[XU];
+        if (!Number.isNaN(Number(XU)) || !0 !== UU.connectedTexture || !((0, dU.x)(XU) in EU.l)) continue;
+        const aU = (0, dU.p)(null !== (DU = UU.texturePerSide) && void 0 !== DU ? DU : []),
+          HU = [];
+        for (let sU = 0; sU < 16; sU++) {
+          const hU = (0, dU.t)(aU, sU),
+            DU = (0, EU.n)((0, dU.z)(XU, hU, aU));
+          HU[hU] = DU, pU.rootOf[DU] = UU.id, pU.maskOf[DU] = hU, pU.joinableOf[DU] = cU.b & ~aU, pU.fixedOf[DU] = aU
         }
-        xm.variants.set(mm.id, gm)
+        pU.variants.set(UU.id, HU)
       }
-      return gm = xm, xm
+      return HU = pU, pU
     }
 
-    function Km(mm) {
-      return cm().rootOf[mm] || void 0
+    function DU(UU) {
+      return hU().rootOf[UU] || void 0
     }
 
-    function ym(mm) {
-      var xm;
-      return null !== (xm = cm().maskOf[mm]) && void 0 !== xm ? xm : -1
+    function vU(UU) {
+      var pU;
+      return null !== (pU = hU().maskOf[UU]) && void 0 !== pU ? pU : -1
     }
 
-    function em(mm) {
-      var xm;
-      return null !== (xm = cm().joinableOf[mm]) && void 0 !== xm ? xm : 0
+    function AU(UU, pU) {
+      var aU;
+      const EU = null === (aU = hU().variants.get(UU)) || void 0 === aU ? void 0 : aU[pU];
+      if (void 0 === EU) throw new Error(`No connected glass variant of ${UU} with joins ${pU}`);
+      return EU
     }
 
-    function Fm(mm) {
-      var xm;
-      return null !== (xm = cm().fixedOf[mm]) && void 0 !== xm ? xm : 0
+    function nU(UU) {
+      var pU;
+      return null !== (pU = hU().joinableOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function bm(mm) {
-      var xm;
-      return null !== (xm = cm().paneAxisOf[mm]) && void 0 !== xm ? xm : 0
+    function MU(UU) {
+      var pU;
+      return null !== (pU = hU().fixedOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function Vm(mm) {
-      return cm().paneRootOf[mm] || void 0
+    function KU(UU) {
+      var pU;
+      return null !== (pU = hU().paneAxisOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function Dm(mm) {
-      var xm;
-      return null !== (xm = cm().paneArmsOf[mm]) && void 0 !== xm ? xm : 0
+    function VU(UU) {
+      return hU().paneRootOf[UU] || void 0
     }
 
-    function um(mm) {
-      return cm().paneSheetOf[mm] || void 0
+    function bU(UU) {
+      var pU;
+      return null !== (pU = hU().paneArmsOf[UU]) && void 0 !== pU ? pU : 0
     }
 
-    function Pm(mm, xm, Qm, am) {
-      var Xm;
-      if (xm === Om.n && (0, Om.$)(Qm) && void 0 === am) throw new Error(`The L of ${mm} with joins ${Qm} needs its sheet`);
-      const nm = 0 === (Qm & ~(xm === Om.n ? 63 : (0, Om.N)(xm))) ? null === (Xm = cm().paneVariants.get(mm)) || void 0 === Xm ? void 0 : Xm[Ym(xm, Qm, am)] : void 0;
-      if (void 0 === nm) throw new Error(`No glass pane variant of ${mm} across ${xm} with joins ${Qm}`);
-      return nm
+    function CU(UU) {
+      return hU().paneSheetOf[UU] || void 0
     }
 
-    function tm(mm, xm) {
-      const Qm = Km(mm),
-        am = bm(mm);
-      if (void 0 === Qm) throw new Error(`${mm} is no connected glass`);
-      return 0 === am ? function(mm, xm) {
-        var Qm;
-        const am = null === (Qm = cm().variants.get(mm)) || void 0 === Qm ? void 0 : Qm[xm];
-        if (void 0 === am) throw new Error(`No connected glass variant of ${mm} with joins ${xm}`);
-        return am
-      }(Qm, xm) : Pm(Qm, am, xm, um(mm))
+    function rU(UU, pU, aU, EU) {
+      var cU;
+      if (pU === XU.l && (0, XU._)(aU) && void 0 === EU) throw new Error(`The L of ${UU} with joins ${aU} needs its sheet`);
+      const dU = 0 === (aU & ~(pU === XU.l ? 63 : (0, XU.M)(pU))) ? null === (cU = hU().paneVariants.get(UU)) || void 0 === cU ? void 0 : cU[sU(pU, aU, EU)] : void 0;
+      if (void 0 === dU) throw new Error(`No glass pane variant of ${UU} across ${pU} with joins ${aU}`);
+      return dU
     }
 
-    function Jm(mm, xm) {
-      const Qm = Km(mm),
-        am = bm(mm);
-      return void 0 !== Qm && am !== Om.n && Km(xm) === Qm && bm(xm) === am
+    function TU(UU, pU) {
+      const aU = DU(UU),
+        EU = KU(UU);
+      if (void 0 === aU) throw new Error(`${UU} is no connected glass`);
+      return 0 === EU ? AU(aU, pU) : rU(aU, EU, pU, CU(UU))
+    }
+
+    function fU(UU, pU) {
+      const aU = DU(UU),
+        EU = KU(UU);
+      return void 0 !== aU && EU !== XU.l && DU(pU) === aU && KU(pU) === EU
     }
   },
-  66269: mm => {
-    mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  67139: UU => {
+    UU.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

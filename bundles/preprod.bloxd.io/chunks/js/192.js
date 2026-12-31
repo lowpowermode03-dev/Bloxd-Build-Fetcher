@@ -1,748 +1,689 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  10902: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  11057: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU
     });
-    var am = Qm(10909);
+    var EU = aU(11064);
 
-    function Xm() {
-      return (0, am.e)("Leave current game and play recording?")
+    function cU() {
+      return (0, EU.d)("Leave current game and play recording?")
     }
   },
-  10900: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Dm,
-      F: () => ym,
-      H: () => gm,
-      c: () => Xm,
-      e: () => am,
-      f: () => Om,
-      j: () => nm,
-      l: () => cm,
-      m: () => Km,
-      o: () => em,
-      r: () => bm,
-      u: () => Vm,
-      v: () => Fm,
-      y: () => Ym
+  11053: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => MU,
+      D: () => KU,
+      G: () => nU,
+      I: () => sU,
+      M: () => VU,
+      P: () => vU,
+      S: () => HU,
+      e: () => cU,
+      i: () => EU,
+      l: () => XU,
+      p: () => dU,
+      s: () => hU,
+      w: () => DU,
+      y: () => AU
     });
-    const am = [1, 2, 4, 8, 16, 32, 64],
-      Xm = 5;
+    const EU = [1, 2, 4, 8, 16, 32, 64],
+      cU = 5;
 
-    function Om(mm, xm) {
-      return Math.max(0, Math.min(mm, xm))
+    function XU(UU, pU) {
+      return Math.max(0, Math.min(UU, pU))
     }
 
-    function nm(mm) {
-      const xm = mm.maxTick + 1,
-        Qm = Math.max(1, Math.ceil(xm / mm.zoomLevel)),
-        am = Math.floor(Qm / 2);
-      let Xm = mm.centerTick - am;
-      Xm = Math.max(0, Math.min(Xm, mm.maxTick - Qm + 1));
+    function dU(UU) {
+      const pU = UU.maxTick + 1,
+        aU = Math.max(1, Math.ceil(pU / UU.zoomLevel)),
+        EU = Math.floor(aU / 2);
+      let cU = UU.centerTick - EU;
+      cU = Math.max(0, Math.min(cU, UU.maxTick - aU + 1));
       return {
-        viewStart: Xm,
-        viewEnd: Math.min(mm.maxTick, Xm + Qm - 1)
+        viewStart: cU,
+        viewEnd: Math.min(UU.maxTick, cU + aU - 1)
       }
     }
 
-    function gm(mm, xm, Qm) {
-      return Qm <= xm ? 0 : (mm - xm) / (Qm - xm) * 100
+    function HU(UU, pU, aU) {
+      return aU <= pU ? 0 : (UU - pU) / (aU - pU) * 100
     }
 
-    function Ym(mm, xm, Qm) {
-      const am = Qm - xm;
-      return Math.round(xm + mm / 100 * am)
+    function sU(UU, pU, aU) {
+      const EU = aU - pU;
+      return Math.round(pU + UU / 100 * EU)
     }
 
-    function cm(mm, xm) {
-      const Qm = Math.floor(mm / xm / 60),
-        am = Math.floor(mm / xm % 60),
-        Xm = mm % xm;
-      return `${Qm.toString().padStart(2,"0")}:${am.toString().padStart(2,"0")}:${Xm.toString().padStart(2,"0")}`
+    function hU(UU, pU) {
+      const aU = Math.floor(UU / pU / 60),
+        EU = Math.floor(UU / pU % 60),
+        cU = UU % pU;
+      return `${aU.toString().padStart(2,"0")}:${EU.toString().padStart(2,"0")}:${cU.toString().padStart(2,"0")}`
     }
 
-    function Km(mm) {
-      return Number.isInteger(mm) || am.includes(mm) ? `${Math.round(mm)}\xd7` : `${mm.toFixed(1)}\xd7`
+    function DU(UU) {
+      return Number.isInteger(UU) || EU.includes(UU) ? `${Math.round(UU)}\xd7` : `${UU.toFixed(1)}\xd7`
     }
 
-    function ym(mm, xm) {
-      const Qm = am.indexOf(mm);
-      if (-1 !== Qm) return "in" === xm ? am[Math.min(Qm + 1, am.length - 1)] : am[Math.max(Qm - 1, 0)];
-      if ("in" === xm) {
-        for (const xm of am)
-          if (xm >= mm) return xm;
-        return mm
+    function vU(UU, pU) {
+      const aU = EU.indexOf(UU);
+      if (-1 !== aU) return "in" === pU ? EU[Math.min(aU + 1, EU.length - 1)] : EU[Math.max(aU - 1, 0)];
+      if ("in" === pU) {
+        for (const pU of EU)
+          if (pU >= UU) return pU;
+        return UU
       }
-      for (let Xm = am.length - 1; Xm >= 0; Xm--)
-        if (am[Xm] <= mm) return am[Xm];
-      return am[0]
+      for (let cU = EU.length - 1; cU >= 0; cU--)
+        if (EU[cU] <= UU) return EU[cU];
+      return EU[0]
     }
 
-    function em(mm, xm) {
-      const Qm = xm.getBoundingClientRect();
-      if (Qm.width <= 0) return 0;
-      const am = (mm - Qm.left) / Qm.width * 100;
-      return Math.max(0, Math.min(100, am))
+    function AU(UU, pU) {
+      const aU = pU.getBoundingClientRect();
+      if (aU.width <= 0) return 0;
+      const EU = (UU - aU.left) / aU.width * 100;
+      return Math.max(0, Math.min(100, EU))
     }
 
-    function Fm(mm, xm) {
-      return xm <= 0 ? 0 : mm / xm * 100
+    function nU(UU, pU) {
+      return pU <= 0 ? 0 : UU / pU * 100
     }
 
-    function bm(mm, xm, Qm) {
-      const am = [];
-      let Xm = Math.ceil(mm / Qm) * Qm;
-      for (; Xm <= xm;) am.push(Xm), Xm += Qm;
-      return am
+    function MU(UU, pU, aU) {
+      const EU = [];
+      let cU = Math.ceil(UU / aU) * aU;
+      for (; cU <= pU;) EU.push(cU), cU += aU;
+      return EU
     }
 
-    function Vm(mm, xm) {
-      return null !== mm && null !== xm && mm.inTick === xm.inTick && mm.outTick === xm.outTick
+    function KU(UU, pU) {
+      return null !== UU && null !== pU && UU.inTick === pU.inTick && UU.outTick === pU.outTick
     }
 
-    function Dm(mm, xm, Qm, am) {
-      const Xm = null !== Qm && (mm < Qm.inTick || mm > Qm.outTick),
-        Om = Vm(Qm, am);
+    function VU(UU, pU, aU, EU) {
+      const cU = null !== aU && (UU < aU.inTick || UU > aU.outTick),
+        XU = KU(aU, EU);
       return {
-        Py: Math.max(0, mm - 3 * xm),
-        clearMark: Xm && Om,
-        pastMark: Xm && !Om
+        rA: Math.max(0, UU - 3 * pU),
+        clearMark: cU && XU,
+        pastMark: cU && !XU
       }
     }
   },
-  10874: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      c: () => Dm,
-      d: () => Vm,
-      f: () => um
+  11042: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => VU,
+      c: () => CU,
+      g: () => bU,
+      h: () => TU
     });
-    var am = Qm(54),
-      Xm = Qm(2695),
-      Om = Qm(10882),
-      nm = Qm(10891),
-      gm = Qm(135);
-    const Ym = "Someone";
-    class cm {
-      constructor(mm, xm) {
-        this.found = mm, this.scope = xm, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = mm.me, this.myTeam = null === mm.me ? void 0 : mm.teams.get(mm.me), this.subject = mm.ownRecording || "me" === xm ? mm.me : null
+    var EU = aU(76),
+      cU = aU(2760),
+      XU = aU(11045),
+      dU = aU(11048),
+      HU = aU(153);
+    const sU = "Someone";
+    class hU {
+      constructor(UU, pU) {
+        this.found = UU, this.scope = pU, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = UU.me, this.myTeam = null === UU.me ? void 0 : UU.teams.get(UU.me), this.subject = UU.ownRecording || "me" === pU ? UU.me : null
       }
-      shows(mm) {
+      shows(UU) {
         const {
-          me: xm,
-          myTeam: Qm
-        } = this, am = "me" === this.scope;
-        switch (mm.kind) {
+          me: pU,
+          myTeam: aU
+        } = this, EU = "me" === this.scope;
+        switch (UU.kind) {
           case "kill":
-            return !am || mm.killer === xm || mm.victim === xm;
+            return !EU || UU.killer === pU || UU.victim === pU;
           case "death":
-            return !am || mm.victim === xm;
+            return !EU || UU.victim === pU;
           case "bed":
-            return !am || mm.breaker === xm || mm.team === Qm;
+            return !EU || UU.breaker === pU || UU.team === aU;
           case "feed":
-            return !am || mm.actor === xm || mm.targetId === xm;
+            return !EU || UU.actor === pU || UU.targetId === pU;
           case "armour":
-            return !am && !this.found.ownRecording || mm.player === xm;
+            return !EU && !this.found.ownRecording || UU.player === pU;
           case "upgrade":
-            return !am && !this.found.ownRecording || mm.team === Qm
+            return !EU && !this.found.ownRecording || UU.team === aU
         }
       }
-      marker(mm) {
+      marker(UU) {
         const {
-          subject: xm
-        } = this, Qm = null === xm ? void 0 : this.myTeam;
-        switch (mm.kind) {
+          subject: pU
+        } = this, aU = null === pU ? void 0 : this.myTeam;
+        switch (UU.kind) {
           case "kill": {
-            const Qm = mm.streak > 0 ? ` \xb7 ${mm.streak} kill streak` : "",
-              am = `${mm.finalKill?"Final kill: ":""}${this.name(mm.killer)} eliminated ${this.name(mm.victim,"you")}${Qm}`;
-            if (mm.victim === xm) return {
-              Py: mm.Py,
+            const aU = UU.streak > 0 ? ` \xb7 ${UU.streak} kill streak` : "",
+              EU = `${UU.finalKill?"Final kill: ":""}${this.name(UU.killer)} eliminated ${this.name(UU.victim,"you")}${aU}`;
+            if (UU.victim === pU) return {
+              rA: UU.rA,
               icon: "skull",
               tone: "bad",
-              label: am
+              label: EU
             };
-            const Xm = mm.finalKill ? "star" : mm.streak > 0 ? "fire" : "swords";
+            const cU = UU.finalKill ? "star" : UU.streak > 0 ? "fire" : "swords";
             return {
-              Py: mm.Py,
-              icon: Xm,
-              tone: mm.killer === xm ? "good" : "neutral",
-              label: am
+              rA: UU.rA,
+              icon: cU,
+              tone: UU.killer === pU ? "good" : "neutral",
+              label: EU
             }
           }
           case "death":
             return {
-              Py: mm.Py, icon: "skull", tone: mm.victim === xm ? "bad" : "neutral", label: `${this.name(mm.victim)} died`
+              rA: UU.rA, icon: "skull", tone: UU.victim === pU ? "bad" : "neutral", label: `${this.name(UU.victim)} died`
             };
           case "bed": {
-            var am;
-            const Xm = null === mm.breaker ? null !== (am = mm.breakerName) && void 0 !== am ? am : "Something" : this.name(mm.breaker),
-              Om = mm.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,gm.v)(mm.team)} bed`,
-              nm = mm.team === Qm ? "bad" : mm.breaker === xm && null !== xm ? "good" : "neutral";
+            var EU;
+            const cU = null === UU.breaker ? null !== (EU = UU.breakerName) && void 0 !== EU ? EU : "Something" : this.name(UU.breaker),
+              XU = UU.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,HU.A)(UU.team)} bed`,
+              dU = UU.team === aU ? "bad" : UU.breaker === pU && null !== pU ? "good" : "neutral";
             return {
-              Py: mm.Py,
+              rA: UU.rA,
               icon: "hammer",
-              tone: nm,
-              label: `${Xm} broke ${Om}`
+              tone: dU,
+              label: `${cU} broke ${XU}`
             }
           }
           case "feed": {
-            const xm = null === mm.targetId ? mm.targetName : this.name(mm.targetId, "you"),
-              Qm = null === xm ? "" : ` \u2192 ${xm}`,
-              am = "" === mm.withItem ? "" : ` (${mm.withItem})`;
+            const pU = null === UU.targetId ? UU.targetName : this.name(UU.targetId, "you"),
+              aU = null === pU ? "" : ` \u2192 ${pU}`,
+              EU = "" === UU.withItem ? "" : ` (${UU.withItem})`;
             return {
-              Py: mm.Py,
+              rA: UU.rA,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(mm.actor)}${Qm}${am}`
+              label: `${this.name(UU.actor)}${aU}${EU}`
             }
           }
           case "armour":
             return {
-              Py: mm.Py, icon: "shield", tone: mm.player === xm ? "good" : "neutral", label: `${this.name(mm.player)} got ${mm.material} armour`
+              rA: UU.rA, icon: "shield", tone: UU.player === pU ? "good" : "neutral", label: `${this.name(UU.player)} got ${UU.material} armour`
             };
           case "upgrade": {
-            const xm = mm.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,gm.v)(mm.team)} team`;
+            const pU = UU.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,HU.A)(UU.team)} team`;
             return {
-              Py: mm.Py,
+              rA: UU.rA,
               icon: "angles-up",
-              tone: mm.team === Qm ? "good" : "neutral",
-              label: `${xm} upgraded armour to ${mm.tier}`
+              tone: UU.team === aU ? "good" : "neutral",
+              label: `${pU} upgraded armour to ${UU.tier}`
             }
           }
         }
       }
-      name(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return mm === this.me && this.found.ownRecording ? xm : this.found.names.get(mm) || Ym
+      name(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return UU === this.me && this.found.ownRecording ? pU : this.found.names.get(UU) || sU
       }
     }
-    var Km = Qm(1586);
-    var ym = Qm(10900);
-    const em = new class {
-      constructor(mm, xm, Qm) {
-        this.scan = mm, this.replayId = xm, this.playbackMark = Qm, this.listeners = new Km.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+
+    function DU(UU, pU) {
+      const aU = new hU(UU, null === UU.me ? "all" : pU);
+      return UU.moments.filter((UU => aU.shows(UU))).map((UU => aU.marker(UU)))
+    }
+
+    function vU(UU, pU, aU) {
+      const EU = UU.moments.filter((UU => UU.rA >= pU && UU.rA <= aU)).map((UU => ({
+        ...UU,
+        rA: UU.rA - pU
+      })));
+      return {
+        ...UU,
+        moments: EU
       }
-      async open(mm, xm) {
-        var Qm, am;
-        let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Om = ++this.opens;
-        this.opening.add(Om), this.crop = null;
-        const nm = this.startScan(mm, Om, Xm);
+    }
+    var AU = aU(1709);
+    var nU = aU(11053);
+    const MU = new class {
+      constructor(UU, pU, aU) {
+        this.scan = UU, this.replayId = pU, this.playbackMark = aU, this.listeners = new AU.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+      }
+      async open(UU, pU) {
+        var aU, EU;
+        let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const XU = ++this.opens;
+        this.opening.add(XU), this.crop = null;
+        const dU = this.startScan(UU, XU, cU);
         try {
-          await xm()
-        } catch (Km) {
-          var gm;
-          throw this.opening.delete(Om), null === (gm = this.scanning.get(Om)) || void 0 === gm || gm.abort(), this.showSettled(), Km
+          await pU()
+        } catch (DU) {
+          var HU;
+          throw this.opening.delete(XU), null === (HU = this.scanning.get(XU)) || void 0 === HU || HU.abort(), this.showSettled(), DU
         }
-        this.opening.delete(Om);
-        const Ym = this.replayId(),
-          cm = this.playbackMark();
-        null !== Ym && Om > (null !== (Qm = null === (am = this.settled) || void 0 === am ? void 0 : am.open) && void 0 !== Qm ? Qm : this.shownOpen) && (this.settled = {
-          open: Om,
-          replayId: Ym,
-          scan: nm,
-          openedMark: cm
+        this.opening.delete(XU);
+        const sU = this.replayId(),
+          hU = this.playbackMark();
+        null !== sU && XU > (null !== (aU = null === (EU = this.settled) || void 0 === EU ? void 0 : EU.open) && void 0 !== aU ? aU : this.shownOpen) && (this.settled = {
+          open: XU,
+          replayId: sU,
+          scan: dU,
+          openedMark: hU
         }), this.showSettled()
       }
-      noteCrop(mm, xm, Qm) {
-        var am;
-        const Xm = (null === (am = this.shown) || void 0 === am ? void 0 : am.replayId) === mm ? this.shown : null;
-        this.crop = Xm && {
-          fromId: mm,
-          scan: Xm.scan,
-          crops: [...Xm.crops, {
-            start: xm,
-            end: Qm
+      noteCrop(UU, pU, aU) {
+        var EU;
+        const cU = (null === (EU = this.shown) || void 0 === EU ? void 0 : EU.replayId) === UU ? this.shown : null;
+        this.crop = cU && {
+          fromId: UU,
+          scan: cU.scan,
+          crops: [...cU.crops, {
+            start: pU,
+            end: aU
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(mm) {
+      noteReplayId(UU) {
         const {
-          crop: xm
+          crop: pU
         } = this;
-        null !== xm && null !== mm && mm !== xm.fromId && (this.crop = null, this.show(mm, xm.scan, xm.crops, null))
+        null !== pU && null !== UU && UU !== pU.fromId && (this.crop = null, this.show(UU, pU.scan, pU.crops, null))
       }
-      momentsFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.moments : null
+      momentsFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.moments : null
       }
-      scopeFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.scan.scope : null
+      scopeFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.scan.scope : null
       }
-      openedMarkFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.openedMark : null
+      openedMarkFor(UU) {
+        return null !== this.shown && this.shown.replayId === UU ? this.shown.openedMark : null
       }
-      followedFor(mm) {
-        var xm;
-        if (null === this.shown || this.shown.replayId !== mm) return null;
+      followedFor(UU) {
+        var pU;
+        if (null === this.shown || this.shown.replayId !== UU) return null;
         const {
-          crops: Qm,
-          scan: am
+          crops: aU,
+          scan: EU
         } = this.shown;
-        return 0 === Qm.length || !0 === (null === (xm = am.followed) || void 0 === xm ? void 0 : xm.whole) ? am.followed : null
+        return 0 === aU.length || !0 === (null === (pU = EU.followed) || void 0 === pU ? void 0 : pU.whole) ? EU.followed : null
       }
-      chooseScope(mm, xm) {
-        var Qm;
-        (null === (Qm = this.shown) || void 0 === Qm ? void 0 : Qm.replayId) === mm && (this.shown.scan.scope = xm, this.changed())
+      chooseScope(UU, pU) {
+        var aU;
+        (null === (aU = this.shown) || void 0 === aU ? void 0 : aU.replayId) === UU && (this.shown.scan.scope = pU, this.changed())
       }
-      subscribe(mm) {
-        return this.listeners.add(mm)
+      subscribe(UU) {
+        return this.listeners.add(UU)
       }
-      startScan(mm, xm, Qm) {
-        const am = {
+      startScan(UU, pU, aU) {
+        const EU = {
             found: null,
             scope: null,
-            followed: Qm
+            followed: aU
           },
-          Xm = new AbortController;
-        return this.scanning.set(xm, Xm), this.scan(mm, Xm.signal).then((mm => {
-          var xm;
-          am.found = mm, (null === (xm = this.shown) || void 0 === xm ? void 0 : xm.scan) === am && this.show(this.shown.replayId, am, this.shown.crops, this.shown.openedMark)
-        }), (mm => {
-          console.error(mm)
+          cU = new AbortController;
+        return this.scanning.set(pU, cU), this.scan(UU, cU.signal).then((UU => {
+          var pU;
+          EU.found = UU, (null === (pU = this.shown) || void 0 === pU ? void 0 : pU.scan) === EU && this.show(this.shown.replayId, EU, this.shown.crops, this.shown.openedMark)
+        }), (UU => {
+          console.error(UU)
         })).finally((() => {
-          this.scanning.delete(xm)
-        })), am
+          this.scanning.delete(pU)
+        })), EU
       }
       showSettled() {
         const {
-          settled: mm
+          settled: UU
         } = this;
-        if (null !== mm && ![...this.opening].some((xm => xm > mm.open)) && (this.settled = null, this.replayId() === mm.replayId)) {
-          for (const [xm, Qm] of this.scanning) xm < mm.open && Qm.abort();
-          this.shownOpen = mm.open, this.show(mm.replayId, mm.scan, [], mm.openedMark)
+        if (null !== UU && ![...this.opening].some((pU => pU > UU.open)) && (this.settled = null, this.replayId() === UU.replayId)) {
+          for (const [pU, aU] of this.scanning) pU < UU.open && aU.abort();
+          this.shownOpen = UU.open, this.show(UU.replayId, UU.scan, [], UU.openedMark)
         }
       }
-      show(mm, xm, Qm, am) {
-        const Xm = xm.found && Qm.reduce(((mm, xm) => function(mm, xm, Qm) {
-          const am = mm.moments.filter((mm => mm.Py >= xm && mm.Py <= Qm)).map((mm => ({
-            ...mm,
-            Py: mm.Py - xm
-          })));
-          return {
-            ...mm,
-            moments: am
-          }
-        }(mm, xm.start, xm.end)), xm.found);
+      show(UU, pU, aU, EU) {
+        const cU = pU.found && aU.reduce(((UU, pU) => vU(UU, pU.start, pU.end)), pU.found);
         this.shown = {
-          replayId: mm,
-          scan: xm,
-          crops: Qm,
-          moments: Xm,
-          openedMark: am
+          replayId: UU,
+          scan: pU,
+          crops: aU,
+          moments: cU,
+          openedMark: EU
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((mm => {
-          mm()
+        this.listeners.forEach((UU => {
+          UU()
         }))
       }
-    }((async function(mm, xm) {
-      var am;
-      if (mm.byteLength > (null !== (am = (0, Om.d)().maxBytes) && void 0 !== am ? am : 1 / 0)) return null;
-      const Xm = mm.slice(),
-        nm = await Qm.e(305).then((() => Qm(44297)));
-      if (xm.aborted) return null;
-      const gm = new nm.default;
-      return new Promise(((mm, Qm) => {
-        xm.addEventListener("abort", (() => {
-          gm.terminate(), mm(null)
-        })), gm.onmessage = xm => {
-          gm.terminate(), mm(xm.data)
-        }, gm.onerror = mm => {
-          gm.terminate(), Qm(new Error(`Reading the replay's moments failed: ${mm.message}`))
-        }, gm.postMessage(Xm, [Xm.buffer])
+    }((async function(UU, pU) {
+      var EU;
+      if (UU.byteLength > (null !== (EU = (0, XU.b)().maxBytes) && void 0 !== EU ? EU : 1 / 0)) return null;
+      const cU = UU.slice(),
+        dU = await aU.e(306).then((() => aU(44842)));
+      if (pU.aborted) return null;
+      const HU = new dU.default;
+      return new Promise(((UU, aU) => {
+        pU.addEventListener("abort", (() => {
+          HU.terminate(), UU(null)
+        })), HU.onmessage = pU => {
+          HU.terminate(), UU(pU.data)
+        }, HU.onerror = UU => {
+          HU.terminate(), aU(new Error(`Reading the replay's moments failed: ${UU.message}`))
+        }, HU.postMessage(cU, [cU.buffer])
       }))
     }), (() => {
-      var mm, xm;
-      return null !== (mm = null === (xm = Xm.gameBridge.latest("replay")) || void 0 === xm ? void 0 : xm.id) && void 0 !== mm ? mm : null
+      var UU, pU;
+      return null !== (UU = null === (pU = cU.gameBridge.latest("replay")) || void 0 === pU ? void 0 : pU.id) && void 0 !== UU ? UU : null
     }), (() => {
-      var mm, xm;
-      return null !== (mm = null === (xm = Xm.gameBridge.latest("replayEdits")) || void 0 === xm ? void 0 : xm.playbackMark) && void 0 !== mm ? mm : null
+      var UU, pU;
+      return null !== (UU = null === (pU = cU.gameBridge.latest("replayEdits")) || void 0 === pU ? void 0 : pU.playbackMark) && void 0 !== UU ? UU : null
     }));
-    let Fm = !1;
+    let KU = !1;
 
-    function bm() {
-      return Fm
+    function VU() {
+      return KU
     }
-    async function Vm(mm, xm) {
-      const Qm = Fm;
-      Fm = void 0 !== xm.matchKey;
+    async function bU(UU, pU) {
+      const aU = KU;
+      KU = void 0 !== pU.matchKey;
       try {
-        await em.open(mm, (() => (0, Om.d)().open(mm, xm)), (0, nm.b)(mm, xm))
-      } catch (am) {
-        throw Fm = Qm, am
+        await MU.open(UU, (() => (0, XU.b)().open(UU, pU)), (0, dU.c)(UU, pU))
+      } catch (EU) {
+        throw KU = aU, EU
       }
     }
 
-    function Dm(mm, xm, Qm) {
-      em.noteCrop(mm, xm, Qm)
+    function CU(UU, pU, aU) {
+      MU.noteCrop(UU, pU, aU)
     }
 
-    function um(mm, xm) {
-      const [, Qm] = (0, am.useReducer)((mm => mm + 1), 0);
-      (0, am.useEffect)((() => (Qm(), em.subscribe(Qm))), []), (0, am.useEffect)((() => {
-        em.noteReplayId(mm)
-      }), [mm]);
-      const Xm = em.momentsFor(mm),
-        Om = em.openedMarkFor(mm),
-        nm = em.followedFor(mm),
-        gm = (0, am.useMemo)((() => null === Xm ? null : function(mm, xm, Qm, am) {
-          return null !== xm && mm.names.has(xm.Tm) && (xm.whole || null === am || (0, ym.u)(Qm, am)) ? {
-            ...mm,
-            me: xm.Tm
-          } : mm
-        }(Xm, nm, xm, Om)), [Xm, nm, xm, Om]),
-        Km = em.scopeFor(mm),
-        Fm = null === gm || null === gm.me ? "all" : null !== Km && void 0 !== Km ? Km : gm.ownRecording ? "me" : "all",
-        bm = (0, am.useMemo)((() => null === gm ? [] : function(mm, xm) {
-          const Qm = new cm(mm, null === mm.me ? "all" : xm);
-          return mm.moments.filter((mm => Qm.shows(mm))).map((mm => Qm.marker(mm)))
-        }(gm, Fm)), [gm, Fm]),
-        Vm = (0, am.useCallback)((xm => {
-          null !== mm && em.chooseScope(mm, xm)
-        }), [mm]);
-      return (0, am.useMemo)((() => {
-        if (null === gm || 0 === gm.moments.length) return null;
-        const mm = null === gm.me ? null : gm.ownRecording ? "Me" : gm.names.get(gm.me) || Ym,
-          xm = gm.ownRecording ? null : Om;
+    function rU(UU, pU, aU, EU) {
+      return null !== pU && UU.names.has(pU.Uc) && (pU.whole || null === EU || (0, nU.D)(aU, EU)) ? {
+        ...UU,
+        me: pU.Uc
+      } : UU
+    }
+
+    function TU(UU, pU) {
+      const [, aU] = (0, EU.useReducer)((UU => UU + 1), 0);
+      (0, EU.useEffect)((() => (aU(), MU.subscribe(aU))), []), (0, EU.useEffect)((() => {
+        MU.noteReplayId(UU)
+      }), [UU]);
+      const cU = MU.momentsFor(UU),
+        XU = MU.openedMarkFor(UU),
+        dU = MU.followedFor(UU),
+        HU = (0, EU.useMemo)((() => null === cU ? null : rU(cU, dU, pU, XU)), [cU, dU, pU, XU]),
+        hU = MU.scopeFor(UU),
+        vU = null === HU || null === HU.me ? "all" : null !== hU && void 0 !== hU ? hU : HU.ownRecording ? "me" : "all",
+        AU = (0, EU.useMemo)((() => null === HU ? [] : DU(HU, vU)), [HU, vU]),
+        nU = (0, EU.useCallback)((pU => {
+          null !== UU && MU.chooseScope(UU, pU)
+        }), [UU]);
+      return (0, EU.useMemo)((() => {
+        if (null === HU || 0 === HU.moments.length) return null;
+        const UU = null === HU.me ? null : HU.ownRecording ? "Me" : HU.names.get(HU.me) || sU,
+          pU = HU.ownRecording ? null : XU;
         return {
-          markers: bm,
-          followed: mm,
-          scope: Fm,
-          onScopeChange: Vm,
-          gameMark: xm
+          markers: AU,
+          followed: UU,
+          scope: vU,
+          onScopeChange: nU,
+          gameMark: pU
         }
-      }), [gm, bm, Vm, Om, Fm])
+      }), [HU, AU, nU, XU, vU])
     }
   },
-  10855: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Pm,
-      e: () => Jm,
-      g: () => bm,
-      i: () => Vm,
-      j: () => Dm
+  11017: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => CU,
+      e: () => TU,
+      i: () => MU,
+      l: () => KU,
+      o: () => VU
     });
-    var am = Qm(2695),
-      Xm = Qm(2724),
-      Om = Qm(10860),
-      nm = Qm(10867),
-      gm = Qm(7234),
-      Ym = Qm(10874),
-      cm = Qm(10902),
-      Km = Qm(10917),
-      ym = Qm(2162);
-    let em = !1;
-    const Fm = new Set;
+    var EU = aU(2760),
+      cU = aU(2791),
+      XU = aU(11024),
+      dU = aU(11029),
+      HU = aU(7397),
+      sU = aU(11042),
+      hU = aU(11057),
+      DU = aU(11066),
+      vU = aU(2231);
+    let AU = !1;
+    const nU = new Set;
 
-    function bm(mm) {
-      return Fm.has(mm)
+    function MU(UU) {
+      return nU.has(UU)
     }
-    async function Vm(mm, xm) {
-      const Qm = await (0, Om.d)(mm).catch((xm => {
-          throw xm instanceof Error && xm.message === nm.d.matchNotKept.text && Fm.add(mm), xm
+    async function KU(UU, pU) {
+      const aU = await (0, XU.b)(UU).catch((pU => {
+          throw pU instanceof Error && pU.message === dU.b.matchNotKept.text && nU.add(UU), pU
         })),
         {
-          followEntityId: am
-        } = xm;
-      await tm(null === am ? Qm : {
-        bytes: Qm.bytes,
+          followEntityId: EU
+        } = pU;
+      await rU(null === EU ? aU : {
+        bytes: aU.bytes,
         source: {
-          ...Qm.source,
-          followEntityId: am
+          ...aU.source,
+          followEntityId: EU
         }
       }, {
-        fromStart: "start" === xm.from
+        fromStart: "start" === pU.from
       })
     }
-    async function Dm(mm, xm) {
-      if (!em && um(mm)) {
-        em = !0;
+    async function VU(UU, pU) {
+      if (!AU && bU(UU)) {
+        AU = !0;
         try {
-          if (!await (0, cm.e)() || !um(mm)) return;
-          const am = await (0, Om.d)(mm).catch((xm => {
-            var Qm;
-            xm instanceof Error && xm.message === nm.d.matchNotKept.text && (Fm.add(mm), (null === (Qm = Xm.d.values.matchReplay) || void 0 === Qm ? void 0 : Qm.key) === mm && Xm.d.apply({
+          if (!await (0, hU.d)() || !bU(UU)) return;
+          const EU = await (0, XU.b)(UU).catch((pU => {
+            var aU;
+            pU instanceof Error && pU.message === dU.b.matchNotKept.text && (nU.add(UU), (null === (aU = cU.e.values.matchReplay) || void 0 === aU ? void 0 : aU.key) === UU && cU.e.apply({
               matchReplay: null
             }));
-            throw xm
+            throw pU
           }));
-          if (!um(mm)) return;
-          (0, ym.k)();
+          if (!bU(UU)) return;
+          (0, vU.l)();
           const {
-            pathname: gm,
-            search: Ym
+            pathname: HU,
+            search: sU
           } = window.location;
-          gm.startsWith("/play/") && (0, Km.j)(gm + Ym);
+          HU.startsWith("/play/") && (0, DU.j)(HU + sU);
           try {
-            await tm({
-              bytes: am.bytes,
+            await rU({
+              bytes: EU.bytes,
               source: {
-                ...am.source,
-                followEntityId: xm
+                ...EU.source,
+                followEntityId: pU
               }
             }, {
               fromStart: !1
             })
-          } catch (Qm) {
-            throw Pm() && (0, Km.j)("/"), Qm
+          } catch (aU) {
+            throw CU() && (0, DU.j)("/"), aU
           }
         } finally {
-          em = !1
+          AU = !1
         }
       }
     }
 
-    function um(mm) {
-      var xm;
-      return (null === (xm = Xm.d.values.matchReplay) || void 0 === xm ? void 0 : xm.key) === mm && Pm() && !(0, gm.e)()
+    function bU(UU) {
+      var pU;
+      return (null === (pU = cU.e.values.matchReplay) || void 0 === pU ? void 0 : pU.key) === UU && CU() && !(0, HU.d)()
     }
 
-    function Pm() {
+    function CU() {
       const {
-        websocketUrl: mm,
-        replay: xm
-      } = am.gameBridge.latest("connectedGame");
-      return null !== mm && !xm
+        websocketUrl: UU,
+        replay: pU
+      } = EU.gameBridge.latest("connectedGame");
+      return null !== UU && !pU
     }
-    async function tm(mm, xm) {
+    async function rU(UU, pU) {
       let {
-        fromStart: Qm
-      } = xm;
-      await Am({
-        bytes: mm.bytes,
-        source: Qm ? {
-          ...mm.source,
-          fromStart: Qm
-        } : mm.source
-      }), am.gameBridge.send("setReplayPlaying", !0)
+        fromStart: aU
+      } = pU;
+      await fU({
+        bytes: UU.bytes,
+        source: aU ? {
+          ...UU.source,
+          fromStart: aU
+        } : UU.source
+      }), EU.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Jm(mm) {
-      await Am(mm);
+    async function TU(UU) {
+      await fU(UU);
       const {
-        fromStart: xm,
-        followEntityId: Qm,
-        matchKey: Xm
-      } = mm.source;
-      !0 !== xm && null === (null !== Qm && void 0 !== Qm ? Qm : null) && void 0 === Xm || am.gameBridge.send("setReplayPlaying", !0)
+        fromStart: pU,
+        followEntityId: aU,
+        matchKey: cU
+      } = UU.source;
+      !0 !== pU && null === (null !== aU && void 0 !== aU ? aU : null) && void 0 === cU || EU.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Am(mm) {
+    async function fU(UU) {
       let {
-        bytes: xm,
-        source: Qm
-      } = mm;
-      (0, gm.h)(!0), await (0, Ym.d)(xm, Qm), !0 === Qm.fromStart && am.gameBridge.send("playReplayFromStart", null)
+        bytes: pU,
+        source: aU
+      } = UU;
+      (0, HU.j)(!0), await (0, sU.g)(pU, aU), !0 === aU.fromStart && EU.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10860: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => bm,
-      k: () => Fm,
-      n: () => ym,
-      p: () => em
+  11024: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => VU,
+      e: () => KU,
+      h: () => MU,
+      k: () => vU,
+      n: () => nU
     });
-    var am = Qm(10870),
-      Xm = Qm(433),
-      Om = Qm(1994),
-      nm = Qm(102),
-      gm = Qm(1397),
-      Ym = Qm(10867);
-    const cm = "~potg",
-      Km = "~start";
+    var EU = aU(11034),
+      cU = aU(434),
+      XU = aU(2056),
+      dU = aU(116),
+      HU = aU(1484),
+      sU = aU(11029);
+    const hU = "~potg",
+      DU = "~start";
 
-    function ym(mm, xm) {
+    function vU(UU, pU) {
       const {
-        from: Qm,
-        followEntityId: Xm
-      } = xm, Om = null !== Xm && am.e.test(Xm) ? `~${Xm}` : "";
-      return "start" === Qm ? "" === Om ? mm : `${mm}${Km}${Om}` : `${mm}${cm}${Om}`
+        from: aU,
+        followEntityId: cU
+      } = pU, XU = null !== cU && EU.c.test(cU) ? `~${cU}` : "";
+      return "start" === aU ? "" === XU ? UU : `${UU}${DU}${XU}` : `${UU}${hU}${XU}`
     }
 
-    function em() {
-      const mm = nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM);
-      return null === mm ? null : (nm.currentUrl.removeSearchParam(nm.MATCH_REPLAY_PARAM), function(mm) {
-        const xm = mm.includes(Km),
-          Qm = xm ? Km : cm,
-          Xm = mm.indexOf(Qm),
-          Om = Xm < 0 ? mm : mm.slice(0, Xm);
-        if (!(0, am.j)(Om)) return null;
-        if (Xm < 0) return {
-          key: Om,
-          start: {
-            from: "start",
-            followEntityId: null
-          }
-        };
-        const nm = mm.slice(Xm + Qm.length);
-        return "" === nm || nm.startsWith("~") ? {
-          key: Om,
-          start: {
-            from: xm ? "start" : "playOfTheGame",
-            followEntityId: am.e.test(nm.slice(1)) ? nm.slice(1) : null
-          }
-        } : null
-      }(mm))
+    function AU(UU) {
+      const pU = UU.includes(DU),
+        aU = pU ? DU : hU,
+        cU = UU.indexOf(aU),
+        XU = cU < 0 ? UU : UU.slice(0, cU);
+      if (!(0, EU.o)(XU)) return null;
+      if (cU < 0) return {
+        key: XU,
+        start: {
+          from: "start",
+          followEntityId: null
+        }
+      };
+      const dU = UU.slice(cU + aU.length);
+      if ("" !== dU && !dU.startsWith("~")) return null;
+      return {
+        key: XU,
+        start: {
+          from: pU ? "start" : "playOfTheGame",
+          followEntityId: EU.c.test(dU.slice(1)) ? dU.slice(1) : null
+        }
+      }
     }
 
-    function Fm() {
-      return nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM)
+    function nU() {
+      const UU = dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM);
+      return null === UU ? null : (dU.currentUrl.removeSearchParam(dU.MATCH_REPLAY_PARAM), AU(UU))
     }
 
-    function bm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fm();
-      if (null === xm) return mm;
-      const Qm = new URL(mm, window.location.origin);
-      return Qm.searchParams.set(nm.MATCH_REPLAY_PARAM, xm), Qm.pathname + Qm.search + Qm.hash
+    function MU() {
+      return dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM)
     }
-    async function Vm(mm) {
-      (0, Ym.l)(Ym.d.matchDownloading);
+
+    function KU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MU();
+      if (null === pU) return UU;
+      const aU = new URL(UU, window.location.origin);
+      return aU.searchParams.set(dU.MATCH_REPLAY_PARAM, pU), aU.pathname + aU.search + aU.hash
+    }
+    async function VU(UU) {
+      (0, sU.g)(sU.b.matchDownloading);
       try {
         return {
-          bytes: await Om.b.getMatchReplay(await gm.userContextManager.getCurrentUserContext(), mm),
+          bytes: await XU.e.getMatchReplay(await HU.userContextManager.getCurrentUserContext(), UU),
           source: {
-            fileName: mm.slice(mm.lastIndexOf("/") + 1),
-            matchKey: mm
+            fileName: UU.slice(UU.lastIndexOf("/") + 1),
+            matchKey: UU
           }
         }
-      } catch (xm) {
-        const mm = xm instanceof Xm.d && 435 === xm.httpCode && (0, am.h)(xm.responseBody) ? Ym.d.matchNotKept : Ym.d.matchDownloadFailed;
-        throw new Error(mm.text, {
-          cause: xm
+      } catch (pU) {
+        const UU = pU instanceof cU.c && 435 === pU.httpCode && (0, EU.k)(pU.responseBody) ? sU.b.matchNotKept : sU.b.matchDownloadFailed;
+        throw new Error(UU.text, {
+          cause: pU
         })
       } finally {
-        (0, Ym.h)(Ym.d.matchDownloading)
+        (0, sU.e)(sU.b.matchDownloading)
       }
     }
   },
-  10891: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      f: () => gm
+  11066: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => HU,
+      g: () => XU,
+      j: () => cU
     });
-    var am = Qm(10870);
-    const Xm = (new TextEncoder).encode("BLXFOLLO"),
-      Om = "w",
-      nm = "m";
+    let EU = "/";
 
-    function gm(mm, xm) {
-      if (null === xm || !am.e.test(xm.Tm)) return mm;
-      const Qm = (new TextEncoder).encode(`${xm.whole?Om:nm}${xm.Tm}`),
-        gm = new Uint8Array(mm.length + Qm.length + 1 + Xm.length);
-      return gm.set(mm), gm.set(Qm, mm.length), gm[mm.length + Qm.length] = Qm.length, gm.set(Xm, mm.length + Qm.length + 1), gm
+    function cU(UU) {
+      EU = UU
     }
 
-    function Ym(mm, xm) {
-      var Qm;
-      const gm = null !== (Qm = xm.followEntityId) && void 0 !== Qm ? Qm : null;
-      return null !== gm ? {
-        Tm: gm,
-        whole: !0 === xm.fromStart
-      } : void 0 === xm.matchKey ? function(mm) {
-        const xm = mm.length - Xm.length - 1,
-          Qm = Xm.every(((Qm, am) => mm[xm + 1 + am] === Qm));
-        if (xm < 0 || !Qm || mm[xm] > xm) return null;
-        const gm = (new TextDecoder).decode(mm.subarray(xm - mm[xm], xm)),
-          Ym = gm.slice(1);
-        return gm[0] !== Om && gm[0] !== nm || !am.e.test(Ym) ? null : {
-          Tm: Ym,
-          whole: gm[0] === Om
-        }
-      }(mm) : null
+    function XU() {
+      return EU
     }
-  },
-  10917: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => Om,
-      j: () => Xm
-    });
-    let am = "/";
-
-    function Xm(mm) {
-      am = mm
-    }
-
-    function Om() {
-      return am
-    }
-    let nm = !1;
-    async function gm(mm, xm) {
-      if (!nm) {
-        nm = !0;
+    let dU = !1;
+    async function HU(UU, pU) {
+      if (!dU) {
+        dU = !0;
         try {
           const [{
-            reloadBloxd: am
+            reloadBloxd: EU
           }, {
-            NotificationProvider: Xm
-          }] = await Promise.all([Promise.resolve().then((() => Qm(2403))), Promise.resolve().then((() => Qm(1805)))]);
-          if (!mm || !0 === await Xm.showPromptPopup({
+            NotificationProvider: cU
+          }] = await Promise.all([Promise.resolve().then((() => aU(2485))), Promise.resolve().then((() => aU(1897)))]);
+          if (!UU || !0 === await cU.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void am(xm)
-        } catch (am) {
-          console.error("Leaving the replay failed", am)
+            }).getResult()) return void EU(pU)
+        } catch (EU) {
+          console.error("Leaving the replay failed", EU)
         }
-        nm = !1
+        dU = !1
       }
     }
   },
-  10909: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      e: () => nm
+  11064: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => dU
     });
-    var am = Qm(2695),
-      Xm = Qm(1805);
-    async function Om(mm) {
-      return !0 === await Xm.NotificationProvider.showPromptPopup({
-        title: mm,
+    var EU = aU(2760),
+      cU = aU(1897);
+    async function XU(UU) {
+      return !0 === await cU.NotificationProvider.showPromptPopup({
+        title: UU,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function nm(mm) {
-      return null === am.gameBridge.latest("connectedGame").websocketUrl || Om(mm)
-    }
-  },
-  10870: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      g: () => nm,
-      h: () => Xm,
-      j: () => em
-    });
-    const am = {
-      reason: "matchNotKept"
-    };
-
-    function Xm(mm) {
-      return "object" === typeof mm && null !== mm && mm.reason === am.reason
-    }
-    const Om = "replays/m/",
-      nm = 7776e6,
-      gm = "A-Za-z0-9_",
-      Ym = new RegExp(`^${Om.replace(/\//g,"\\/")}\\d{8}\\/[${gm}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-
-    function cm(mm) {
-      return "string" === typeof mm && Ym.test(mm)
-    }
-    const Km = /^[0-9A-Za-z_-]{1,24}$/;
-    const ym = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Ym.source})|(${ym.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
-
-    function em(mm) {
-      return cm(mm) || function(mm) {
-        return "string" === typeof mm && ym.test(mm)
-      }(mm)
+    async function dU(UU) {
+      return null === EU.gameBridge.latest("connectedGame").websocketUrl || XU(UU)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

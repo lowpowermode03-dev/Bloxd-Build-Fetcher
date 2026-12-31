@@ -1,650 +1,652 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10858: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => tD,
-      e: () => KD
+  10985: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => IU,
+      c: () => ZU
     });
-    aD(10867);
-    var cD = aD(70),
-      mD = aD(1522),
-      kD = aD(1870),
-      TD = aD(1642),
-      vD = aD(1399),
-      nD = aD.n(vD),
-      sD = aD(2012),
-      ID = aD(1911),
-      uD = aD(2025),
-      yD = aD(10870),
-      SD = aD(10897),
-      CD = aD(10943),
-      FD = aD(10946),
-      jD = aD(1883),
-      VD = aD(1435);
+    aU(10988);
+    var EU = aU(76),
+      cU = aU(1609),
+      XU = aU(1897),
+      dU = aU(1702),
+      HU = aU(1423),
+      sU = aU.n(HU),
+      hU = aU(2018),
+      DU = aU(1932),
+      vU = aU(2027),
+      AU = aU(10995),
+      nU = aU(11017),
+      MU = aU(11072),
+      KU = aU(11080),
+      VU = aU(1906),
+      bU = aU(1455);
 
-    function eD(DD) {
+    function CU(UU) {
       let {
-        className: ED
-      } = DD;
+        className: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, mD.H)();
-      return (0, VD.jsx)(jD.d, {
+        t: aU
+      } = (0, cU.J)();
+      return (0, bU.jsx)(VU.g, {
         delayShow: 0,
         tapToggles: !0,
-        tooltipInner: (0, VD.jsx)("div", {
+        tooltipInner: (0, bU.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: aD("matchHistory:potgMeaning")
+          children: aU("matchHistory:potgMeaning")
         }),
-        children: (0, VD.jsx)("button", {
+        children: (0, bU.jsx)("button", {
           type: "button",
-          className: nD()("PotgTerm", ED),
-          "aria-label": aD("matchHistory:potgMeaning"),
-          children: aD("matchHistory:potg")
+          className: sU()("PotgTerm", pU),
+          "aria-label": aU("matchHistory:potgMeaning"),
+          children: aU("matchHistory:potg")
         })
       })
     }
-    var bD = aD(10953);
+    var rU = aU(11086);
 
-    function WD(DD) {
-      let {
-        save: ED,
-        game: aD,
-        className: cD
-      } = DD;
+    function TU(UU, pU, aU) {
       const {
-        t: kD
-      } = (0, mD.H)(), {
-        view: TD
-      } = ED;
-      return (0, VD.jsxs)(sD.i, {
-        className: nD()("SaveMatchButton", cD, {
-          Saved: TD.saved
+        t: XU
+      } = (0, cU.J)(), [dU, HU] = (0, EU.useState)(aU ? "saved" : "idle");
+      (0, EU.useEffect)((() => {
+        HU(aU ? "saved" : "idle")
+      }), [aU]);
+      const sU = (0, rU.e)(dU);
+      return {
+        view: sU,
+        note: null === sU.note ? null : XU(sU.note.key),
+        save: () => {
+          HU("saving"), UU.save(pU).then((UU => {
+            "ok" in UU ? (HU("saved"), (0, KU.b)(pU, UU.clip.key)) : "notPlayed" === UU.error ? HU("failed") : HU(UU.error)
+          }))
+        }
+      }
+    }
+
+    function fU(UU) {
+      let {
+        save: pU,
+        game: aU,
+        className: EU
+      } = UU;
+      const {
+        t: XU
+      } = (0, cU.J)(), {
+        view: dU
+      } = pU;
+      return (0, bU.jsxs)(hU.e, {
+        className: sU()("SaveMatchButton", EU, {
+          Saved: dU.saved
         }),
-        disabled: TD.disabled,
-        loading: TD.loading,
-        onClick: ED.save,
+        disabled: dU.disabled,
+        loading: dU.loading,
+        onClick: pU.save,
         analyticsClick: {
           id: "match_history.save",
-          value: aD
+          value: aU
         },
-        children: [(0, VD.jsx)(ID.e, {
+        children: [(0, bU.jsx)(DU.d, {
           name: "bookmark"
-        }), " ", kD(TD.saved ? "matchHistory:saved" : "matchHistory:save")]
+        }), " ", XU(dU.saved ? "matchHistory:saved" : "matchHistory:save")]
       })
     }
 
-    function wD(DD) {
+    function WU(UU) {
       let {
-        source: ED,
-        matchKey: aD,
-        entry: kD,
-        now: TD,
-        goTo: vD
-      } = DD;
+        source: pU,
+        matchKey: aU,
+        entry: XU,
+        now: dU,
+        goTo: HU
+      } = UU;
       const {
-        t: nD
-      } = (0, mD.H)(), [ID, yD] = (0, cD.useState)({
+        t: sU
+      } = (0, cU.J)(), [DU, AU] = (0, EU.useState)({
         status: "loading"
-      }), [SD, FD] = (0, cD.useState)(0);
-      return (0, cD.useEffect)((() => {
-        let DD = !1;
-        return yD({
+      }), [nU, KU] = (0, EU.useState)(0);
+      return (0, EU.useEffect)((() => {
+        let UU = !1;
+        return AU({
           status: "loading"
-        }), ED.getReport(aD).then((ED => {
-          DD || yD({
+        }), pU.getReport(aU).then((pU => {
+          UU || AU({
             status: "loaded",
-            view: ED
+            view: pU
           })
-        }), (ED => {
-          DD || yD({
-            status: (0, CD.m)(ED) ? "gone" : "failed"
+        }), (pU => {
+          UU || AU({
+            status: (0, MU.q)(pU) ? "gone" : "failed"
           })
         })), () => {
-          DD = !0
+          UU = !0
         }
-      }), [ED, aD, SD]), (0, VD.jsxs)("div", {
+      }), [pU, aU, nU]), (0, bU.jsxs)("div", {
         className: "MatchReportScreen",
-        children: ["loading" === ID.status && (0, VD.jsx)("div", {
+        children: ["loading" === DU.status && (0, bU.jsx)("div", {
           className: "MatchReportCentred",
-          children: (0, VD.jsx)(uD.c, {})
-        }), "gone" === ID.status && (0, VD.jsx)("div", {
+          children: (0, bU.jsx)(vU.c, {})
+        }), "gone" === DU.status && (0, bU.jsx)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: nD("matchHistory:matchGone")
-        }), "failed" === ID.status && (0, VD.jsxs)("div", {
+          children: sU("matchHistory:matchGone")
+        }), "failed" === DU.status && (0, bU.jsxs)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: [nD("matchHistory:reportFailed"), (0, VD.jsx)(sD.i, {
+          children: [sU("matchHistory:reportFailed"), (0, bU.jsx)(hU.e, {
             onClick: () => {
-              FD(SD + 1)
+              KU(nU + 1)
             },
-            children: nD("matchHistory:tryAgain")
+            children: sU("matchHistory:tryAgain")
           })]
-        }), "loaded" === ID.status && (0, VD.jsx)(MD, {
-          view: ID.view,
-          entry: kD,
-          now: TD,
-          goTo: vD,
-          saver: ED.saver
+        }), "loaded" === DU.status && (0, bU.jsx)(qU, {
+          view: DU.view,
+          entry: XU,
+          now: dU,
+          goTo: HU,
+          saver: pU.saver
         })]
       })
     }
 
-    function MD(DD) {
-      var ED;
+    function qU(UU) {
+      var pU;
       let {
-        view: aD,
-        entry: kD,
-        now: TD,
-        goTo: vD,
-        saver: uD
-      } = DD;
+        view: aU,
+        entry: XU,
+        now: dU,
+        goTo: HU,
+        saver: vU
+      } = UU;
       const {
-        t: jD,
-        selectedLanguage: bD
-      } = (0, mD.H)(), WD = (0, cD.useMemo)((() => (0, CD.f)(aD)), [aD]), [wD, MD] = (0, cD.useState)(!1), [PD, ND] = (0, cD.useState)(!1), [GD, tD] = (0, cD.useState)(null), KD = (0, CD.M)(aD.key, null !== (ED = null === kD || void 0 === kD ? void 0 : kD.savedKey) && void 0 !== ED ? ED : null, (0, FD.o)()), HD = (0, CD.I)(aD.key, KD), QD = (0, CD.k)(aD.endedAt, null !== KD, TD) || (0, SD.k)(HD), rD = null !== uD ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", qD = (0, CD.u)(aD.game), BD = [null === qD ? aD.game : jD(qD), (0, mD.d)(bD.code, "matchHistory:title", aD.endedAt, {
+        t: VU,
+        selectedLanguage: rU
+      } = (0, cU.J)(), TU = (0, EU.useMemo)((() => (0, MU.j)(aU)), [aU]), [fU, WU] = (0, EU.useState)(!1), [qU, RU] = (0, EU.useState)(!1), [FU, PU] = (0, EU.useState)(null), IU = (0, MU.O)(aU.key, null !== (pU = null === XU || void 0 === XU ? void 0 : XU.savedKey) && void 0 !== pU ? pU : null, (0, KU.m)()), ZU = (0, MU.N)(aU.key, IU), xU = (0, MU.m)(aU.endedAt, null !== IU, dU) || (0, nU.i)(ZU), zU = null !== vU ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", BU = (0, MU.u)(aU.game), uU = [null === BU ? aU.game : VU(BU), (0, cU.g)(rU.code, "matchHistory:title", aU.endedAt, {
         dateStyle: "medium",
         timeStyle: "short"
-      }), (0, CD.d)(aD.lengthMs)].join(" \xb7 "), JD = WD.advanced.length > 0, RD = (0, CD.C)(aD), XD = (0, CD.t)(aD) ? sD.m : sD.i, oD = DD => {
-        QD ? ND(!0) : vD((0, CD.G)(HD, aD.game, null === DD ? {
+      }), (0, MU.e)(aU.lengthMs)].join(" \xb7 "), YU = TU.advanced.length > 0, NU = (0, MU.E)(aU), LU = (0, MU.t)(aU) ? hU.j : hU.e, GU = UU => {
+        xU ? RU(!0) : HU((0, MU.G)(ZU, aU.game, null === UU ? {
           from: "start",
-          followEntityId: (0, CD.w)(aD)
+          followEntityId: (0, MU.w)(aU)
         } : {
           from: "playOfTheGame",
-          followEntityId: DD
+          followEntityId: UU
         }))
       };
-      return (0, VD.jsxs)(VD.Fragment, {
-        children: [(0, VD.jsxs)("div", {
-          className: nD()("MatchReportHeader", `Result-${WD.result}`),
-          children: [(0, VD.jsxs)("div", {
+      return (0, bU.jsxs)(bU.Fragment, {
+        children: [(0, bU.jsxs)("div", {
+          className: sU()("MatchReportHeader", `Result-${TU.result}`),
+          children: [(0, bU.jsxs)("div", {
             className: "MatchReportTitle",
-            children: [(0, VD.jsx)("div", {
+            children: [(0, bU.jsx)("div", {
               className: "MatchReportResult FullyFancyText",
-              children: jD(yD.b[WD.result])
-            }), (0, VD.jsx)("div", {
+              children: VU(AU.c[TU.result])
+            }), (0, bU.jsx)("div", {
               className: "MatchReportInfo SmallTextLight",
-              children: BD
-            }), null !== RD && (0, VD.jsxs)("div", {
+              children: uU
+            }), null !== NU && (0, bU.jsxs)("div", {
               className: "MatchReportPotg SmallTextLight",
-              children: [(0, VD.jsx)(ID.e, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "trophy",
                 className: "MatchReportPotgIcon"
-              }), (0, VD.jsx)(eD, {}), (0, VD.jsx)("span", {
+              }), (0, bU.jsx)(CU, {}), (0, bU.jsx)("span", {
                 className: "MatchReportPotgName",
-                children: RD
+                children: NU
               })]
             })]
-          }), (0, VD.jsxs)("div", {
+          }), (0, bU.jsxs)("div", {
             className: "MatchReportActions",
-            children: [(0, VD.jsxs)(sD.i, {
-              className: nD()("MatchReportAction", {
-                Expired: QD
+            children: [(0, bU.jsxs)(hU.e, {
+              className: sU()("MatchReportAction", {
+                Expired: xU
               }),
               onClick: () => {
-                oD(null)
+                GU(null)
               },
-              title: QD ? jD(rD) : void 0,
+              title: xU ? VU(zU) : void 0,
               analyticsClick: {
                 id: "match_history.watch",
-                value: QD ? "expired" : aD.game
+                value: xU ? "expired" : aU.game
               },
-              children: [(0, VD.jsx)(ID.e, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "play"
-              }), " ", jD("matchHistory:watch")]
-            }), null !== aD.potg && (0, VD.jsxs)(XD, {
-              className: nD()("MatchReportAction", {
-                Expired: QD
+              }), " ", VU("matchHistory:watch")]
+            }), null !== aU.potg && (0, bU.jsxs)(LU, {
+              className: sU()("MatchReportAction", {
+                Expired: xU
               }),
               onClick: () => {
-                oD((0, CD.A)(aD))
+                GU((0, MU.A)(aU))
               },
-              title: jD(QD ? rD : "matchHistory:viewPotg"),
-              ariaLabel: jD("matchHistory:viewPotg"),
+              title: VU(xU ? zU : "matchHistory:viewPotg"),
+              ariaLabel: VU("matchHistory:viewPotg"),
               analyticsClick: {
                 id: "match_history.watch_potg",
-                value: QD ? "expired" : aD.game
+                value: xU ? "expired" : aU.game
               },
-              children: [(0, VD.jsx)(ID.e, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "trophy"
-              }), " ", jD("matchHistory:potg")]
-            }), null !== uD && (null !== KD || !QD) && (0, VD.jsx)(AD, {
-              saver: uD,
-              matchKey: aD.key,
-              game: aD.game,
-              saved: null !== KD,
-              onNote: tD
-            }), JD && (0, VD.jsxs)(sD.i, {
+              }), " ", VU("matchHistory:potg")]
+            }), null !== vU && (null !== IU || !xU) && (0, bU.jsx)(lU, {
+              saver: vU,
+              matchKey: aU.key,
+              game: aU.game,
+              saved: null !== IU,
+              onNote: PU
+            }), YU && (0, bU.jsxs)(hU.e, {
               className: "MatchReportAction",
               onClick: () => {
-                MD(!wD)
+                WU(!fU)
               },
               analyticsClick: {
                 id: "match_history.advanced",
-                value: wD ? "close" : "open"
+                value: fU ? "close" : "open"
               },
-              children: [(0, VD.jsx)(ID.e, {
-                name: wD ? "arrow-left" : "list"
-              }), " ", jD(wD ? "postMatch:backToResults" : "postMatch:advancedStats")]
+              children: [(0, bU.jsx)(DU.d, {
+                name: fU ? "arrow-left" : "list"
+              }), " ", VU(fU ? "postMatch:backToResults" : "postMatch:advancedStats")]
             })]
-          }), null !== GD && (0, VD.jsx)("div", {
+          }), null !== FU && (0, bU.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: GD
-          }), QD && PD && (0, VD.jsx)("div", {
+            children: FU
+          }), xU && qU && (0, bU.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: jD(rD)
+            children: VU(zU)
           })]
-        }), (0, VD.jsx)(yD.e, {
-          report: aD.report,
-          view: WD,
-          advancedOpen: wD,
+        }), (0, bU.jsx)(AU.d, {
+          report: aU.report,
+          view: TU,
+          advancedOpen: fU,
           lobbyOutfits: !1
         })]
       })
     }
 
-    function AD(DD) {
+    function lU(UU) {
       let {
-        saver: ED,
-        matchKey: aD,
-        game: kD,
-        saved: TD,
-        onNote: vD
-      } = DD;
-      const nD = function(DD, ED, aD) {
-        const {
-          t: kD
-        } = (0, mD.H)(), [TD, vD] = (0, cD.useState)(aD ? "saved" : "idle");
-        (0, cD.useEffect)((() => {
-          vD(aD ? "saved" : "idle")
-        }), [aD]);
-        const nD = (0, bD.e)(TD);
-        return {
-          view: nD,
-          note: null === nD.note ? null : kD(nD.note.key),
-          save: () => {
-            vD("saving"), DD.save(ED).then((DD => {
-              "ok" in DD ? (vD("saved"), (0, FD.e)(ED, DD.clip.key)) : "notPlayed" === DD.error ? vD("failed") : vD(DD.error)
-            }))
-          }
-        }
-      }(ED, aD, TD);
-      return (0, cD.useEffect)((() => {
-        vD(nD.note)
-      }), [nD.note, vD]), (0, VD.jsx)(WD, {
-        save: nD,
-        game: kD,
+        saver: pU,
+        matchKey: aU,
+        game: cU,
+        saved: XU,
+        onNote: dU
+      } = UU;
+      const HU = TU(pU, aU, XU);
+      return (0, EU.useEffect)((() => {
+        dU(HU.note)
+      }), [HU.note, dU]), (0, bU.jsx)(fU, {
+        save: HU,
+        game: cU,
         className: "MatchReportAction"
       })
     }
-    var PD = aD(10960);
-    const ND = "MatchHistoryPopup";
+    var RU = aU(11095);
+    const FU = "MatchHistoryPopup";
 
-    function GD(DD) {
+    function PU(UU) {
       let {
-        name: ED,
-        isOwnProfile: aD,
-        source: kD,
-        start: vD,
-        goTo: nD,
-        close: sD,
-        back: ID
-      } = DD;
+        name: pU,
+        isOwnProfile: aU,
+        source: XU,
+        start: HU,
+        goTo: sU,
+        close: hU,
+        back: DU
+      } = UU;
       const {
-        t: uD
-      } = (0, mD.H)(), [yD, SD] = (0, cD.useState)("match" === vD.kind ? vD.entry : null), [CD] = (0, cD.useState)(Date.now), FD = "list" === vD.kind, jD = (0, cD.useRef)(null), eD = (0, cD.useRef)(0);
-      (0, cD.useLayoutEffect)((() => {
-        null !== jD.current && (jD.current.scrollTop = null === yD ? eD.current : 0)
-      }), [yD]), ID.current = () => !(!FD || null === yD) && (SD(null), !0);
-      return (0, VD.jsxs)(VD.Fragment, {
-        children: [FD && null === yD && (0, VD.jsx)(TD.e, {
-          children: uD("matchHistory:title")
-        }), (0, VD.jsxs)("div", {
-          ref: jD,
+        t: vU
+      } = (0, cU.J)(), [AU, nU] = (0, EU.useState)("match" === HU.kind ? HU.entry : null), [MU] = (0, EU.useState)(Date.now), KU = "list" === HU.kind, VU = (0, EU.useRef)(null), CU = (0, EU.useRef)(0);
+      (0, EU.useLayoutEffect)((() => {
+        null !== VU.current && (VU.current.scrollTop = null === AU ? CU.current : 0)
+      }), [AU]), DU.current = () => !(!KU || null === AU) && (nU(null), !0);
+      return (0, bU.jsxs)(bU.Fragment, {
+        children: [KU && null === AU && (0, bU.jsx)(dU.c, {
+          children: vU("matchHistory:title")
+        }), (0, bU.jsxs)("div", {
+          ref: VU,
           className: "MatchHistoryOverlay",
-          children: [FD && (0, VD.jsx)("div", {
-            hidden: null !== yD,
-            children: (0, VD.jsx)(PD.d, {
-              texts: tD(uD, ED, aD),
-              source: kD,
-              now: CD,
-              onOpen: DD => {
-                var ED, aD;
-                eD.current = null !== (ED = null === (aD = jD.current) || void 0 === aD ? void 0 : aD.scrollTop) && void 0 !== ED ? ED : 0, SD(DD)
+          children: [KU && (0, bU.jsx)("div", {
+            hidden: null !== AU,
+            children: (0, bU.jsx)(RU.e, {
+              texts: IU(vU, pU, aU),
+              source: XU,
+              now: MU,
+              onOpen: UU => {
+                var pU, aU;
+                CU.current = null !== (pU = null === (aU = VU.current) || void 0 === aU ? void 0 : aU.scrollTop) && void 0 !== pU ? pU : 0, nU(UU)
               }
             })
-          }), null !== yD && (0, VD.jsx)(wD, {
-            source: kD,
-            matchKey: yD.key,
-            entry: yD,
-            now: CD,
-            goTo: DD => {
-              sD(), nD(DD)
+          }), null !== AU && (0, bU.jsx)(WU, {
+            source: XU,
+            matchKey: AU.key,
+            entry: AU,
+            now: MU,
+            goTo: UU => {
+              hU(), sU(UU)
             }
-          }, yD.key)]
+          }, AU.key)]
         })]
       })
     }
 
-    function tD(DD, ED, aD) {
+    function IU(UU, pU, aU) {
       return {
-        hidden: DD("matchHistory:hidden", {
-          name: ED
+        hidden: UU("matchHistory:hidden", {
+          name: pU
         }),
-        empty: DD(aD ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+        empty: UU(aU ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
       }
     }
 
-    function KD(DD) {
-      const ED = {
+    function ZU(UU) {
+      const pU = {
         current: () => !1
       };
-      let aD = () => {};
-      const cD = () => {
-        ED.current() || aD()
+      let aU = () => {};
+      const EU = () => {
+        pU.current() || aU()
       };
-      kD.NotificationProvider.showCustomPopup({
-        body: cD => (aD = cD, (0, VD.jsx)(GD, {
-          ...DD,
-          close: cD,
-          back: ED
+      XU.NotificationProvider.showCustomPopup({
+        body: EU => (aU = EU, (0, bU.jsx)(PU, {
+          ...UU,
+          close: EU,
+          back: pU
         })),
-        middleScreenPopupClassName: ND,
-        onExitButton: cD,
-        dismiss: cD
+        middleScreenPopupClassName: FU,
+        onExitButton: EU,
+        dismiss: EU
       })
     }
   },
-  10960: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => jD,
-      h: () => FD
+  11095: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => VU,
+      g: () => KU
     });
-    aD(10867);
-    var cD = aD(70),
-      mD = aD(10964),
-      kD = aD(1522),
-      TD = aD(2040),
-      vD = aD(2012),
-      nD = aD(1399),
-      sD = aD.n(nD),
-      ID = aD(1911),
-      uD = aD(10943),
-      yD = aD(10946),
-      SD = aD(1435);
+    aU(10988);
+    var EU = aU(76),
+      cU = aU(11103),
+      XU = aU(1609),
+      dU = aU(2038),
+      HU = aU(2018),
+      sU = aU(1423),
+      hU = aU.n(sU),
+      DU = aU(1932),
+      vU = aU(11072),
+      AU = aU(11080),
+      nU = aU(1455);
 
-    function CD(DD) {
-      var ED, aD, cD;
+    function MU(UU) {
+      var pU, aU, EU;
       let {
-        entry: mD,
-        now: vD,
-        onOpen: nD
-      } = DD;
+        entry: cU,
+        now: HU,
+        onOpen: sU
+      } = UU;
       const {
-        t: CD,
-        selectedLanguage: FD
-      } = (0, kD.H)(), jD = (0, uD.R)(mD, (0, yD.o)()), VD = (0, uD.e)(jD), eD = (0, kD.p)(FD.code, "homePage:profileTimeAgo"), bD = (0, uD.u)(jD.game), WD = [null === bD ? jD.game : CD(bD), CD("homePage:profileTimeAgo", {
-        time: (0, uD.H)(eD, jD.endedAt, vD)
-      }), (0, uD.d)(jD.lengthMs)].join(" \xb7 ");
-      return (0, SD.jsxs)("button", {
+        t: MU,
+        selectedLanguage: KU
+      } = (0, XU.J)(), VU = (0, vU.T)(cU, (0, AU.m)()), bU = (0, vU.h)(VU), CU = (0, XU.s)(KU.code, "homePage:profileTimeAgo"), rU = (0, vU.u)(VU.game), TU = [null === rU ? VU.game : MU(rU), MU("homePage:profileTimeAgo", {
+        time: (0, vU.J)(CU, VU.endedAt, HU)
+      }), (0, vU.e)(VU.lengthMs)].join(" \xb7 ");
+      return (0, nU.jsxs)("button", {
         type: "button",
-        className: sD()("MatchHistoryRow", `Result-${null!==(ED=VD.result)&&void 0!==ED?ED:"none"}`),
+        className: hU()("MatchHistoryRow", `Result-${null!==(pU=bU.result)&&void 0!==pU?pU:"none"}`),
         onClick: () => {
-          nD(jD)
+          sU(VU)
         },
-        ...(0, TD.getAnalyticsClickAttributes)({
+        ...(0, dU.getAnalyticsClickAttributes)({
           id: "profile.match_history_open",
-          value: jD.game
+          value: VU.game
         }),
-        children: [(0, SD.jsxs)("span", {
+        children: [(0, nU.jsxs)("span", {
           className: "MatchHistoryRowMain",
-          children: [(0, SD.jsxs)("span", {
+          children: [(0, nU.jsxs)("span", {
             className: "MatchHistoryRowTop",
-            children: [null !== VD.resultKey && (0, SD.jsx)("span", {
+            children: [null !== bU.resultKey && (0, nU.jsx)("span", {
               className: "MatchHistoryRowResult",
-              children: CD(VD.resultKey)
-            }), null !== VD.place && (0, SD.jsx)("span", {
+              children: MU(bU.resultKey)
+            }), null !== bU.place && (0, nU.jsx)("span", {
               className: "MatchHistoryRowPlace",
-              children: CD("matchHistory:place", {
-                place: VD.place
+              children: MU("matchHistory:place", {
+                place: bU.place
               })
-            }), null !== VD.teamColour && (0, SD.jsx)("span", {
+            }), null !== bU.teamColour && (0, nU.jsx)("span", {
               className: "MatchHistoryRowTeam",
               style: {
-                "--teamColour": VD.teamColour
+                "--teamColour": bU.teamColour
               },
-              title: null !== (aD = VD.teamName) && void 0 !== aD ? aD : void 0,
-              children: (0, SD.jsx)("span", {
+              title: null !== (aU = bU.teamName) && void 0 !== aU ? aU : void 0,
+              children: (0, nU.jsx)("span", {
                 className: "VisuallyHidden",
-                children: CD("matchHistory:teamName", {
-                  team: VD.teamName
+                children: MU("matchHistory:teamName", {
+                  team: bU.teamName
                 })
               })
-            }), null !== VD.award && (0, SD.jsx)("span", {
-              className: sD()("PostMatchTag", `Tag-${VD.award}`),
-              children: CD("mvp" === VD.award ? "postMatch:mvp" : "postMatch:svp")
-            }), VD.potg && (0, SD.jsxs)("span", {
+            }), null !== bU.award && (0, nU.jsx)("span", {
+              className: hU()("PostMatchTag", `Tag-${bU.award}`),
+              children: MU("mvp" === bU.award ? "postMatch:mvp" : "postMatch:svp")
+            }), bU.potg && (0, nU.jsxs)("span", {
               className: "MatchHistoryRowPotg",
-              title: CD("matchHistory:potgMeaning"),
-              children: [(0, SD.jsx)(ID.e, {
+              title: MU("matchHistory:potgMeaning"),
+              children: [(0, nU.jsx)(DU.d, {
                 name: "trophy"
-              }), " ", CD("matchHistory:potg")]
-            }), VD.left && (0, SD.jsx)("span", {
+              }), " ", MU("matchHistory:potg")]
+            }), bU.left && (0, nU.jsx)("span", {
               className: "PostMatchTag Tag-left",
-              children: CD("postMatch:left")
-            }), VD.saved && (0, SD.jsxs)("span", {
+              children: MU("postMatch:left")
+            }), bU.saved && (0, nU.jsxs)("span", {
               className: "MatchHistoryRowSaved",
-              title: CD("matchHistory:saved"),
-              children: [(0, SD.jsx)(ID.e, {
+              title: MU("matchHistory:saved"),
+              children: [(0, nU.jsx)(DU.d, {
                 name: "bookmark"
-              }), (0, SD.jsx)("span", {
+              }), (0, nU.jsx)("span", {
                 className: "VisuallyHidden",
-                children: CD("matchHistory:saved")
+                children: MU("matchHistory:saved")
               })]
             })]
-          }), (0, SD.jsx)("span", {
+          }), (0, nU.jsx)("span", {
             className: "MatchHistoryRowInfo SmallTextLight",
-            children: WD
+            children: TU
           })]
-        }), null !== VD.kd && (0, SD.jsxs)("span", {
+        }), null !== bU.kd && (0, nU.jsxs)("span", {
           className: "MatchHistoryRowKd",
-          children: [(0, SD.jsxs)("span", {
+          children: [(0, nU.jsxs)("span", {
             className: "MatchHistoryRowKdValue",
-            children: [VD.kd.kills, " / ", VD.kd.deaths]
-          }), (0, SD.jsxs)("span", {
+            children: [bU.kd.kills, " / ", bU.kd.deaths]
+          }), (0, nU.jsxs)("span", {
             className: "MatchHistoryRowKdRatio SmallTextLight",
-            children: [null !== (cD = VD.kd.ratio) && void 0 !== cD ? cD : CD("matchHistory:perfectKd"), " ", CD("matchHistory:kd")]
+            children: [null !== (EU = bU.kd.ratio) && void 0 !== EU ? EU : MU("matchHistory:perfectKd"), " ", MU("matchHistory:kd")]
           })]
-        }), VD.stats.length > 0 && (0, SD.jsx)("span", {
+        }), bU.stats.length > 0 && (0, nU.jsx)("span", {
           className: "MatchHistoryRowStats",
-          children: VD.stats.map((DD => (0, SD.jsxs)("span", {
+          children: bU.stats.map((UU => (0, nU.jsxs)("span", {
             className: "MatchHistoryRowStat",
-            title: CD(DD.labelKey),
-            children: [(0, SD.jsx)(ID.e, {
-              name: DD.icon,
+            title: MU(UU.labelKey),
+            children: [(0, nU.jsx)(DU.d, {
+              name: UU.icon,
               className: "MatchHistoryRowStatIcon"
-            }), (0, SD.jsx)("span", {
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatValue",
-              children: DD.value
-            }), (0, SD.jsx)("span", {
+              children: UU.value
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatName SmallTextLight",
-              children: CD(DD.labelKey)
-            }), (0, SD.jsx)("span", {
+              children: MU(UU.labelKey)
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatShortName SmallTextLight",
               "aria-hidden": !0,
-              children: CD(DD.shortLabelKey)
+              children: MU(UU.shortLabelKey)
             })]
-          }, DD.key)))
+          }, UU.key)))
         })]
       })
     }
 
-    function FD(DD) {
+    function KU(UU) {
       let {
-        className: ED,
-        title: aD,
-        texts: nD,
-        source: sD,
-        onOpen: ID,
-        onSeeMore: uD,
-        seeMoreAnalytics: yD
-      } = DD;
+        className: pU,
+        title: aU,
+        texts: sU,
+        source: hU,
+        onOpen: DU,
+        onSeeMore: vU,
+        seeMoreAnalytics: AU
+      } = UU;
       const {
-        t: FD
-      } = (0, kD.H)(), [jD, eD] = (0, cD.useState)({
+        t: KU
+      } = (0, XU.J)(), [VU, CU] = (0, EU.useState)({
         status: "loading"
-      }), [bD, WD] = (0, cD.useState)(0), [wD, MD] = (0, cD.useState)(Date.now);
-      (0, cD.useEffect)((() => {
-        let DD = !1;
-        return eD({
+      }), [rU, TU] = (0, EU.useState)(0), [fU, WU] = (0, EU.useState)(Date.now);
+      (0, EU.useEffect)((() => {
+        let UU = !1;
+        return CU({
           status: "loading"
-        }), sD.getPage(null, mD.g).then((ED => {
-          DD || (MD(Date.now()), eD({
+        }), hU.getPage(null, cU.d).then((pU => {
+          UU || (WU(Date.now()), CU({
             status: "loaded",
-            page: ED
+            page: pU
           }))
-        }), (ED => {
-          console.warn(`Failed to load ${aD}`, ED), DD || eD({
+        }), (pU => {
+          console.warn(`Failed to load ${aU}`, pU), UU || CU({
             status: "failed"
           })
         })), () => {
-          DD = !0
+          UU = !0
         }
-      }), [sD, bD, aD]);
-      const AD = "loaded" === jD.status ? jD.page : null;
-      return (0, SD.jsxs)("div", {
-        className: `ProfileMatchList ${ED}`,
-        children: [(0, SD.jsx)("div", {
+      }), [hU, rU, aU]);
+      const qU = "loaded" === VU.status ? VU.page : null;
+      return (0, nU.jsxs)("div", {
+        className: `ProfileMatchList ${pU}`,
+        children: [(0, nU.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: aD
-        }), !0 === (null === AD || void 0 === AD ? void 0 : AD.hidden) && (0, SD.jsx)("div", {
+          children: aU
+        }), !0 === (null === qU || void 0 === qU ? void 0 : qU.hidden) && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: nD.hidden
-        }), null !== AD && !AD.hidden && 0 === AD.entries.length && (0, SD.jsx)("div", {
+          children: sU.hidden
+        }), null !== qU && !qU.hidden && 0 === qU.entries.length && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: nD.empty
-        }), "failed" === jD.status && (0, SD.jsxs)("div", {
+          children: sU.empty
+        }), "failed" === VU.status && (0, nU.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [FD("matchHistory:loadFailed"), (0, SD.jsx)(vD.i, {
+          children: [KU("matchHistory:loadFailed"), (0, nU.jsx)(HU.e, {
             onClick: () => {
-              WD(bD + 1)
+              TU(rU + 1)
             },
-            children: FD("matchHistory:tryAgain")
+            children: KU("matchHistory:tryAgain")
           })]
-        }), ("loading" === jD.status || null !== AD && AD.entries.length > 0) && (0, SD.jsxs)("div", {
+        }), ("loading" === VU.status || null !== qU && qU.entries.length > 0) && (0, nU.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: ["loading" === jD.status && (0, SD.jsx)(VD, {
-            count: mD.g
-          }), null === AD || void 0 === AD ? void 0 : AD.entries.slice(0, mD.g).map((DD => (0, SD.jsx)(CD, {
-            entry: DD,
-            now: wD,
-            onOpen: ID
-          }, DD.key)))]
-        }), null !== AD && null !== AD.cursor && AD.entries.length > 0 && (0, SD.jsx)("button", {
+          children: ["loading" === VU.status && (0, nU.jsx)(bU, {
+            count: cU.d
+          }), null === qU || void 0 === qU ? void 0 : qU.entries.slice(0, cU.d).map((UU => (0, nU.jsx)(MU, {
+            entry: UU,
+            now: fU,
+            onOpen: DU
+          }, UU.key)))]
+        }), null !== qU && null !== qU.cursor && qU.entries.length > 0 && (0, nU.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: uD,
-          ...(0, TD.getAnalyticsClickAttributes)(yD),
-          children: FD("matchHistory:seeMore")
+          onClick: vU,
+          ...(0, dU.getAnalyticsClickAttributes)(AU),
+          children: KU("matchHistory:seeMore")
         })]
       })
     }
 
-    function jD(DD) {
+    function VU(UU) {
       let {
-        texts: ED,
-        source: aD,
-        now: TD,
-        onOpen: nD
-      } = DD;
+        texts: pU,
+        source: aU,
+        now: dU,
+        onOpen: sU
+      } = UU;
       const {
-        t: sD
-      } = (0, kD.H)(), [ID, uD] = (0, cD.useState)({
+        t: hU
+      } = (0, XU.J)(), [DU, vU] = (0, EU.useState)({
         entries: [],
         cursor: null,
         status: "loading",
         hidden: !1
-      }), [yD, FD] = (0, cD.useState)({
+      }), [AU, KU] = (0, EU.useState)({
         cursor: null,
         n: 0
       });
-      return (0, cD.useEffect)((() => {
-        let DD = !1;
-        return uD((DD => ({
-          ...DD,
+      return (0, EU.useEffect)((() => {
+        let UU = !1;
+        return vU((UU => ({
+          ...UU,
           status: "loading"
-        }))), aD.getPage(yD.cursor, mD.d).then((ED => {
-          DD || uD((DD => ({
-            entries: null === yD.cursor ? ED.entries : [...DD.entries, ...ED.entries],
-            cursor: ED.cursor,
+        }))), aU.getPage(AU.cursor, cU.b).then((pU => {
+          UU || vU((UU => ({
+            entries: null === AU.cursor ? pU.entries : [...UU.entries, ...pU.entries],
+            cursor: pU.cursor,
             status: "loaded",
-            hidden: ED.hidden
+            hidden: pU.hidden
           })))
         }), (() => {
-          DD || uD((DD => ({
-            ...DD,
+          UU || vU((UU => ({
+            ...UU,
             status: "failed"
           })))
         })), () => {
-          DD = !0
+          UU = !0
         }
-      }), [aD, yD]), (0, SD.jsxs)("div", {
+      }), [aU, AU]), (0, nU.jsxs)("div", {
         className: "MatchListPaged",
-        children: [ID.hidden && (0, SD.jsx)("div", {
+        children: [DU.hidden && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ED.hidden
-        }), !ID.hidden && "loaded" === ID.status && 0 === ID.entries.length && (0, SD.jsx)("div", {
+          children: pU.hidden
+        }), !DU.hidden && "loaded" === DU.status && 0 === DU.entries.length && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: ED.empty
-        }), (0, SD.jsxs)("div", {
+          children: pU.empty
+        }), (0, nU.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: [ID.entries.map((DD => (0, SD.jsx)(CD, {
-            entry: DD,
-            now: TD,
-            onOpen: nD
-          }, DD.key))), "loading" === ID.status && (0, SD.jsx)(VD, {
-            count: 0 === ID.entries.length ? 5 : 2
+          children: [DU.entries.map((UU => (0, nU.jsx)(MU, {
+            entry: UU,
+            now: dU,
+            onOpen: sU
+          }, UU.key))), "loading" === DU.status && (0, nU.jsx)(bU, {
+            count: 0 === DU.entries.length ? 5 : 2
           })]
-        }), "failed" === ID.status && (0, SD.jsxs)("div", {
+        }), "failed" === DU.status && (0, nU.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [sD("matchHistory:loadFailed"), (0, SD.jsx)(vD.i, {
+          children: [hU("matchHistory:loadFailed"), (0, nU.jsx)(HU.e, {
             onClick: () => {
-              FD({
-                cursor: yD.cursor,
-                n: yD.n + 1
+              KU({
+                cursor: AU.cursor,
+                n: AU.n + 1
               })
             },
-            children: sD("matchHistory:tryAgain")
+            children: hU("matchHistory:tryAgain")
           })]
-        }), "loaded" === ID.status && null !== ID.cursor && (0, SD.jsx)(vD.i, {
+        }), "loaded" === DU.status && null !== DU.cursor && (0, nU.jsx)(HU.e, {
           className: "MatchHistoryShowMore",
           onClick: () => {
-            FD({
-              cursor: ID.cursor,
-              n: yD.n + 1
+            KU({
+              cursor: DU.cursor,
+              n: AU.n + 1
             })
           },
-          children: sD("matchHistory:loadMore")
+          children: hU("matchHistory:loadMore")
         })]
       })
     }
 
-    function VD(DD) {
+    function bU(UU) {
       let {
-        count: ED
-      } = DD;
-      return (0, SD.jsx)(SD.Fragment, {
+        count: pU
+      } = UU;
+      return (0, nU.jsx)(nU.Fragment, {
         children: Array.from({
-          length: ED
-        }, ((DD, ED) => (0, SD.jsx)("div", {
+          length: pU
+        }, ((UU, pU) => (0, nU.jsx)("div", {
           className: "MatchHistoryRow Placeholder",
           "aria-hidden": !0
-        }, ED)))
+        }, pU)))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

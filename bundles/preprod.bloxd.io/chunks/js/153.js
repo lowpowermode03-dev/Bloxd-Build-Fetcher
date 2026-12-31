@@ -1,199 +1,199 @@
 export const id = 153;
 export const ids = [151, 153];
 export const modules = {
-  13721: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => Ym,
-      f: () => nm,
-      h: () => Km,
-      i: () => ym,
-      j: () => Fm,
-      n: () => em
+  14022: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => sU,
+      g: () => dU,
+      k: () => DU,
+      m: () => vU,
+      p: () => nU,
+      q: () => AU
     });
-    var am = Qm(898),
-      Xm = Qm(8682);
+    var EU = aU(951),
+      cU = aU(8806);
 
-    function Om(mm) {
-      return nm(mm) === am.c.gameOrPluginOnPlayerAuthRejected.code
+    function XU(UU) {
+      return dU(UU) === EU.c.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function nm(mm) {
-      return "object" === typeof mm && null !== mm ? mm.code : void 0
+    function dU(UU) {
+      return "object" === typeof UU && null !== UU ? UU.code : void 0
     }
-    const gm = new Set([am.c.failedConnectionArgs.code, am.c.failedConnectionArgs2.code, am.c.failedConnectionArgs4.code, am.c.failedConnectionArgs5.code]);
+    const HU = new Set([EU.c.failedConnectionArgs.code, EU.c.failedConnectionArgs2.code, EU.c.failedConnectionArgs4.code, EU.c.failedConnectionArgs5.code]);
 
-    function Ym(mm) {
-      return "refused" === (null === mm || void 0 === mm ? void 0 : mm.at) && gm.has(mm.code)
+    function sU(UU) {
+      return "refused" === (null === UU || void 0 === UU ? void 0 : UU.at) && HU.has(UU.code)
     }
-    let cm = 0;
+    let hU = 0;
 
-    function Km() {
-      return cm++, 1 === cm ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function ym(mm) {
-      var xm;
-      return null !== (xm = Object.keys(Xm.e).find((xm => Xm.e[xm] === mm))) && void 0 !== xm ? xm : null
+    function DU() {
+      return hU++, 1 === hU ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function em(mm) {
-      return "notWhitelisted" === mm ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function vU(UU) {
+      var pU;
+      return null !== (pU = Object.keys(cU.e).find((pU => cU.e[pU] === UU))) && void 0 !== pU ? pU : null
     }
-    const Fm = {
+
+    function AU(UU) {
+      return "notWhitelisted" === UU ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const nU = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  42260: (mm, xm, Qm) => {
-    function am(mm) {
-      return String(mm).replace(/\d/g, (mm => String.fromCharCode(97 + Number(mm))))
+  42850: (UU, pU, aU) => {
+    function EU(UU) {
+      return String(UU).replace(/\d/g, (UU => String.fromCharCode(97 + Number(UU))))
     }
-    Qm.d(xm, {
-      e: () => am
+    aU.d(pU, {
+      c: () => EU
     })
   },
-  42303: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      h: () => nm
+  42922: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => dU
     });
-    var am = Qm(42297);
-    const Xm = ["boot", "core_ready", "joined"];
-    class Om {
-      constructor(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = mm, this.frames = xm, this.onOver = Qm, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var EU = aU(42912);
+    const cU = ["boot", "core_ready", "joined"];
+    class XU {
+      constructor(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = UU, this.frames = pU, this.onOver = aU, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = mm, this.step = Qm, this.stepAtMs = mm, xm || this.show(mm), !0)
+      start(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = UU, this.step = aU, this.stepAtMs = UU, pU || this.show(UU), !0)
       }
-      reach(mm, xm) {
-        !this.open || Xm.indexOf(mm) <= Xm.indexOf(this.step) || (this.step = mm, this.stepAtMs = xm, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(xm - this.visibleFromMs, 0), this.visibleFromMs = xm, this.gap.restart(xm)))
+      reach(UU, pU) {
+        !this.open || cU.indexOf(UU) <= cU.indexOf(this.step) || (this.step = UU, this.stepAtMs = pU, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(pU - this.visibleFromMs, 0), this.visibleFromMs = pU, this.gap.restart(pU)))
       }
-      pageShown(mm) {
-        this.open && null === this.visibleFromMs && this.show(mm)
+      pageShown(UU) {
+        this.open && null === this.visibleFromMs && this.show(UU)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(mm, xm) {
-        var Qm, am, Xm, Om;
-        const nm = this.startMs;
-        if (null === nm || this.over) return null;
-        const gm = null === this.visibleFromMs ? 0 : Math.max(xm - this.visibleFromMs, 0);
-        if (this.visibleMs + gm < 2e3) return "hidden" !== mm ? this.done() : null !== this.visibleFromMs && (this.hide(xm), this.hides++), null;
-        const Ym = null === this.visibleFromMs ? null : this.gap.seen(xm),
-          cm = {
-            end: mm,
+      end(UU, pU) {
+        var aU, EU, cU, XU;
+        const dU = this.startMs;
+        if (null === dU || this.over) return null;
+        const HU = null === this.visibleFromMs ? 0 : Math.max(pU - this.visibleFromMs, 0);
+        if (this.visibleMs + HU < 2e3) return "hidden" !== UU ? this.done() : null !== this.visibleFromMs && (this.hide(pU), this.hides++), null;
+        const sU = null === this.visibleFromMs ? null : this.gap.seen(pU),
+          hU = {
+            end: UU,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + gm,
-            visibleMs: this.visibleMs + gm,
-            waitedMs: Math.max(xm - nm, 0),
-            stepWaitedMs: Math.max(xm - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + HU,
+            visibleMs: this.visibleMs + HU,
+            waitedMs: Math.max(pU - dU, 0),
+            stepWaitedMs: Math.max(pU - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === Ym ? "" : this.gap.words(!1, xm),
-            seenMs: null !== (Qm = null === Ym || void 0 === Ym ? void 0 : Ym.spanMs) && void 0 !== Qm ? Qm : 0,
-            rafs: null !== (am = null === Ym || void 0 === Ym ? void 0 : Ym.rafs) && void 0 !== am ? am : 0,
-            timers: null !== (Xm = null === Ym || void 0 === Ym ? void 0 : Ym.timers) && void 0 !== Xm ? Xm : 0,
-            timerGapMs: null !== (Om = null === Ym || void 0 === Ym ? void 0 : Ym.longestGapMs) && void 0 !== Om ? Om : 0
+            page: null === sU ? "" : this.gap.words(!1, pU),
+            seenMs: null !== (aU = null === sU || void 0 === sU ? void 0 : sU.spanMs) && void 0 !== aU ? aU : 0,
+            rafs: null !== (EU = null === sU || void 0 === sU ? void 0 : sU.rafs) && void 0 !== EU ? EU : 0,
+            timers: null !== (cU = null === sU || void 0 === sU ? void 0 : sU.timers) && void 0 !== cU ? cU : 0,
+            timerGapMs: null !== (XU = null === sU || void 0 === sU ? void 0 : sU.longestGapMs) && void 0 !== XU ? XU : 0
           };
-        return this.done(), cm
+        return this.done(), hU
       }
-      show(mm) {
-        this.visibleFromMs = mm, this.gap.restart(mm), this.frameId ??= this.frames.request(this.onFrame)
+      show(UU) {
+        this.visibleFromMs = UU, this.gap.restart(UU), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(mm) {
+      hide(UU) {
         if (null === this.visibleFromMs) return;
-        const xm = Math.max(mm - this.visibleFromMs, 0);
-        this.visibleMs += xm, this.stepVisibleMs += xm, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const pU = Math.max(UU - this.visibleFromMs, 0);
+        this.visibleMs += pU, this.stepVisibleMs += pU, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function nm(mm, xm) {
-      const Qm = [
-        ["", `boot unshown, ${mm.step}, ended ${mm.end}`], ...xm.matchmaking ? [
+    function dU(UU, pU) {
+      const aU = [
+        ["", `boot unshown, ${UU.step}, ended ${UU.end}`], ...pU.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...xm.pack ? [
+        ] : [], ...pU.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === xm.videoAd ? [] : [
-          [", ", `ad:${xm.videoAd}`]
+        ] : [], ..."none" === pU.videoAd ? [] : [
+          [", ", `ad:${pU.videoAd}`]
         ],
-        [", ", `step visible ${(0,am.k)(mm.stepVisibleMs)}`],
-        [", ", `visible ${(0,am.k)(mm.visibleMs)}`], ...mm.page.split(" ").filter((mm => "" !== mm)).map(((mm, xm) => [0 === xm ? ", " : " ", mm])), [", ", `waited ${(0,am.k)(mm.waitedMs)}`], ...mm.hides > 0 ? [
+        [", ", `step visible ${(0,EU.m)(UU.stepVisibleMs)}`],
+        [", ", `visible ${(0,EU.m)(UU.visibleMs)}`], ...UU.page.split(" ").filter((UU => "" !== UU)).map(((UU, pU) => [0 === pU ? ", " : " ", UU])), [", ", `waited ${(0,EU.m)(UU.waitedMs)}`], ...UU.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, am.g)(Qm)
+      return (0, EU.h)(aU)
     }
   },
-  42331: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      d: () => cm,
-      h: () => gm,
-      l: () => Om
+  42946: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      e: () => hU,
+      g: () => HU,
+      k: () => XU
     });
-    var am = Qm(898),
-      Xm = Qm(4214);
+    var EU = aU(951),
+      cU = aU(4275);
 
-    function Om(mm) {
-      const xm = mm.endsWith(am.k);
+    function XU(UU) {
+      const pU = UU.endsWith(EU.h);
       return {
-        text: (xm ? mm.slice(0, -am.k.length) : mm) || null,
-        dropsCache: xm
+        text: (pU ? UU.slice(0, -EU.h.length) : UU) || null,
+        dropsCache: pU
       }
     }
-    const nm = "Either your internet isn't working or this is a bug.";
+    const dU = "Either your internet isn't working or this is a bug.";
 
-    function gm(mm, xm) {
-      const Qm = cm(mm);
-      return null !== Qm.name && "" === am.c[Qm.name].text && null !== xm ? xm : Qm.reason
+    function HU(UU, pU) {
+      const aU = hU(UU);
+      return null !== aU.name && "" === EU.c[aU.name].text && null !== pU ? pU : aU.reason
     }
-    const Ym = "You were removed from the game.";
+    const sU = "You were removed from the game.";
 
-    function cm(mm) {
-      var xm;
-      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Om = null !== (xm = Object.keys(am.c).find((xm => am.c[xm].code === mm))) && void 0 !== xm ? xm : null;
-      if (null === Om) return {
-        code: mm,
-        name: Om,
-        reason: null !== Qm && void 0 !== Qm ? Qm : `${nm}\nCode: ${mm}`,
+    function hU(UU) {
+      var pU;
+      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const XU = null !== (pU = Object.keys(EU.c).find((pU => EU.c[pU].code === UU))) && void 0 !== pU ? pU : null;
+      if (null === XU) return {
+        code: UU,
+        name: XU,
+        reason: null !== aU && void 0 !== aU ? aU : `${dU}\nCode: ${UU}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: gm,
-        canReconnect: cm = !1
-      } = am.c[Om], Km = mm === am.c.outdatedVersion.code || mm === am.c.loadRecaptchaError.code;
+        text: HU,
+        canReconnect: hU = !1
+      } = EU.c[XU], DU = UU === EU.c.outdatedVersion.code || UU === EU.c.loadRecaptchaError.code;
       return {
-        code: mm,
-        name: Om,
-        reason: "" !== gm ? gm : null !== Qm && void 0 !== Qm ? Qm : mm === am.c.gameOrPluginKick.code ? Ym : `Code: ${mm}`,
-        canReconnect: cm,
-        automaticallyReconnect: (0, Xm.v)(mm),
-        requiresRefresh: Km
+        code: UU,
+        name: XU,
+        reason: "" !== HU ? HU : null !== aU && void 0 !== aU ? aU : UU === EU.c.gameOrPluginKick.code ? sU : `Code: ${UU}`,
+        canReconnect: hU,
+        automaticallyReconnect: (0, cU.v)(UU),
+        requiresRefresh: DU
       }
     }
   },
-  42373: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  43006: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => EU
     });
-    const am = {
+    const EU = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -206,263 +206,287 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  42243: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => bm,
-      g: () => Vm,
-      j: () => em,
-      l: () => ym
+  42828: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => MU,
+      f: () => KU,
+      i: () => AU,
+      j: () => vU
     });
-    const am = 2e3,
-      Xm = "unavailable";
-    let Om = () => Promise.resolve().then((() => Qm(2477))),
-      nm = null,
-      gm = null,
-      Ym = cm();
+    const EU = 2e3,
+      cU = "unavailable";
+    let XU = () => Promise.resolve().then((() => aU(2531))),
+      dU = null,
+      HU = null,
+      sU = hU();
 
-    function cm() {
-      let mm = () => {};
+    function hU() {
+      let UU = () => {};
       return {
-        promise: new Promise((xm => {
-          mm = () => {
-            xm(null)
+        promise: new Promise((pU => {
+          UU = () => {
+            pU(null)
           }
         })),
-        resolve: mm
+        resolve: UU
       }
     }
 
-    function Km() {
-      if (null === nm) {
-        const mm = Om();
-        nm = mm, mm.then((xm => {
-          nm === mm && (gm = xm)
+    function DU() {
+      if (null === dU) {
+        const UU = XU();
+        dU = UU, UU.then((pU => {
+          dU === UU && (HU = pU)
         }), (() => {
-          nm === mm && (nm = null)
+          dU === UU && (dU = null)
         }))
       }
-      return nm
+      return dU
     }
 
-    function ym() {
-      Km().catch((() => {}))
+    function vU() {
+      DU().catch((() => {}))
     }
 
-    function em() {
-      Ym.resolve()
+    function AU() {
+      sU.resolve()
     }
 
-    function Fm(mm, xm, Qm, am) {
-      if (null === mm) return {
-        errorKind: xm,
-        fingerprint: Xm,
-        dedupe: `${xm}|${am}`
+    function nU(UU, pU, aU, EU) {
+      if (null === UU) return {
+        errorKind: pU,
+        fingerprint: cU,
+        dedupe: `${pU}|${EU}`
       };
       const {
-        fingerprint: Om
-      } = mm.clientErrorKey(xm, Qm, am);
+        fingerprint: XU
+      } = UU.clientErrorKey(pU, aU, EU);
       return {
-        errorKind: xm,
-        fingerprint: Om,
-        dedupe: Om
+        errorKind: pU,
+        fingerprint: XU,
+        dedupe: XU
       }
     }
 
-    function bm(mm, xm, Qm, am) {
-      return null === gm ? am ? (ym(), Fm(null, mm, xm, Qm)) : null : Fm(gm, mm, xm, Qm)
+    function MU(UU, pU, aU, EU) {
+      return null === HU ? EU ? (vU(), nU(null, UU, pU, aU)) : null : nU(HU, UU, pU, aU)
     }
-    async function Vm(mm, xm, Qm) {
-      let Xm;
-      const Om = new Promise((mm => {
-        Xm = setTimeout((() => {
-          mm(null)
-        }), am)
+    async function KU(UU, pU, aU) {
+      let cU;
+      const XU = new Promise((UU => {
+        cU = setTimeout((() => {
+          UU(null)
+        }), EU)
       }));
       try {
-        return Fm(await Promise.race([Km(), Om, Ym.promise]), mm, xm, Qm)
+        return nU(await Promise.race([DU(), XU, sU.promise]), UU, pU, aU)
       } catch {
-        return Fm(null, mm, xm, Qm)
+        return nU(null, UU, pU, aU)
       } finally {
-        clearTimeout(Xm)
+        clearTimeout(cU)
       }
     }
   },
-  42237: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      BUILT_IN_ANIMATIONS_SITE: () => Nx,
-      CAMERA_DIRECTOR_SITE: () => Mx,
-      CORE_ERRORS_SITE: () => ox,
-      EVENT_OVERFLOW_SITE: () => Ux,
-      FIRST_VIEW_SITE: () => Ex,
-      GPU_DEVICE_SITE: () => lx,
-      GraphicsLostError: () => aa,
-      HIDDEN_KILL_RETRY_WORDS: () => yX,
-      HIDDEN_RESTORE_FALLBACK_WORDS: () => KX,
-      JOIN_SITE: () => Tx,
-      LEAVE_SITE: () => rx,
-      MAIN_THREAD_SITE: () => Bx,
-      MODEL_FEED_SITE: () => dx,
-      MODEL_POOL_SITE: () => sx,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => qx,
-      NON_FATAL_REPORTS_PER_SESSION: () => bQ,
-      PIXEL_N_CHANGE_MEASUREMENT: () => Ca,
-      PREVIEW_ANIMATIONS_SITE: () => hx,
-      QUALITY_STEPS_SITE: () => ix,
-      RENDER_RELOAD_SITE: () => fx,
-      REQUEST_DEVICE_SITE: () => px,
-      TEXTURE_NAMES_SITE: () => Gx,
-      TEXTURE_PACK_FEED_SITE: () => wx,
-      TEXTURE_PACK_SWAP_SITE: () => Ix,
-      TurnstilePageError: () => Pa,
-      WASM_LOAD_SITE: () => Sx,
-      countGlOpenBack: () => Fa,
-      countRenderLost: () => DX,
-      crashError: () => AQ,
-      crashReportsSettled: () => BQ,
-      deviceLossFields: () => qQ,
-      deviceLossWords: () => cX,
-      flushCrashReports: () => IQ,
-      joinFailureCode: () => ta,
-      loadRecoveryCode: () => Ya,
-      lokiTransport: () => Cx,
-      modelFailureCode: () => Ta,
-      noteGlOpenFailure: () => ea,
-      readTrap: () => CQ,
-      renderLoss: () => VX,
-      renderReloadMessage: () => eX,
-      reportBootUnshown: () => qa,
-      reportCameraDirectorFault: () => QX,
-      reportCoreErrors: () => MQ,
-      reportCrash: () => ZQ,
-      reportDataLoadFailure: () => ZX,
-      reportDisconnect: () => oa,
-      reportDroppedRequiredLimits: () => Ka,
-      reportEventOverflow: () => Na,
-      reportFirstViewNoTerrain: () => Wa,
-      reportFirstViewUnshown: () => ja,
-      reportGlOpenReload: () => ya,
-      reportGpuRefused: () => ca,
-      reportHeldModel: () => da,
-      reportHiddenRestoreDrew: () => vX,
-      reportLightFault: () => pa,
-      reportLoadRecovery: () => va,
-      reportLoadReload: () => Da,
-      reportMainStall: () => za,
-      reportMemoryShed: () => Ma,
-      reportModelFailure: () => ra,
-      reportModelPoolFailure: () => sa,
-      reportModelsModuleRetry: () => Ga,
-      reportNoBackendRetry: () => na,
-      reportNoGraphicsScreen: () => rQ,
-      reportPageJoinFailure: () => Aa,
-      reportPixelNChange: () => Ra,
-      reportPrePictureStall: () => La,
-      reportQualityStepsThrew: () => Ha,
-      reportReconnectGaveUp: () => Sa,
-      reportRenderRecovery: () => TQ,
-      reportRenderReload: () => tX,
-      reportReplayFault: () => xX,
-      reportStaleBuildReload: () => oX,
-      reportStoppedCore: () => HQ,
-      reportTerrainTextureFailure: () => JX,
-      reportTexturePackFeedLoadFailure: () => ha,
-      reportTexturePackKeptOut: () => Ua,
-      reportUnstreamedCoreLoad: () => ua,
-      reportUnusedSeat: () => ka,
-      reportWorkerLost: () => wa,
-      reportWorkerStartTimeout: () => mX,
-      reportWorldgenGaveUp: () => la,
-      reportWorldgenLoadFailure: () => fa,
-      reportWorldgenWorkerLost: () => Ia,
-      reportWorldgenWorkerTrapped: () => Ba,
-      resetCrashReports: () => pQ,
-      sendOffGameLoss: () => GQ,
-      setCrashAdPreload: () => gQ,
-      setCrashBackend: () => nQ,
-      setCrashCoreRecycles: () => YQ,
-      setCrashScreen: () => QQ,
-      setCrashTransport: () => mQ,
-      showCrash: () => RQ,
-      showJoinFailure: () => Ja,
-      showUnsupported: () => Xa,
-      unknownSkyWords: () => lQ,
-      unsupportedCrashScreen: () => Oa,
-      warmCrashCounts: () => oQ
+  42826: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      BUILT_IN_ANIMATIONS_SITE: () => jp,
+      CAMERA_DIRECTOR_SITE: () => op,
+      CORE_ERRORS_SITE: () => Zp,
+      EVENT_OVERFLOW_SITE: () => ip,
+      FIRST_VIEW_SITE: () => tp,
+      GPU_DEVICE_SITE: () => kp,
+      GraphicsLostError: () => DE,
+      HIDDEN_KILL_RETRY_WORDS: () => Tc,
+      HIDDEN_RESTORE_FALLBACK_WORDS: () => rc,
+      JOIN_SITE: () => zp,
+      LEAVE_SITE: () => Bp,
+      MAIN_THREAD_SITE: () => Jp,
+      MODEL_FEED_SITE: () => Yp,
+      MODEL_POOL_SITE: () => Np,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => Op,
+      NON_FATAL_REPORTS_PER_SESSION: () => Ta,
+      PIXEL_N_CHANGE_MEASUREMENT: () => cc,
+      PREVIEW_ANIMATIONS_SITE: () => Sp,
+      QUALITY_STEPS_SITE: () => gp,
+      RENDER_RELOAD_SITE: () => Gp,
+      REQUEST_DEVICE_SITE: () => yp,
+      TEXTURE_NAMES_SITE: () => Lp,
+      TEXTURE_PACK_FEED_SITE: () => ep,
+      TEXTURE_PACK_SWAP_SITE: () => Qp,
+      TurnstilePageError: () => FE,
+      WASM_LOAD_SITE: () => xp,
+      countGlOpenBack: () => fE,
+      countRenderLost: () => Rc,
+      crashError: () => Pa,
+      crashReportsSettled: () => ka,
+      deviceLossFields: () => pE,
+      deviceLossWords: () => bc,
+      flushCrashReports: () => Ja,
+      joinFailureCode: () => PE,
+      loadRecoveryCode: () => KE,
+      lokiTransport: () => aa,
+      modelFailureCode: () => YE,
+      noteGlOpenFailure: () => TE,
+      readTrap: () => cE,
+      renderLoss: () => lc,
+      renderReloadMessage: () => fc,
+      reportBootUnshown: () => pc,
+      reportCameraDirectorFault: () => hc,
+      reportCoreErrors: () => ma,
+      reportCrash: () => Ia,
+      reportDataLoadFailure: () => zc,
+      reportDisconnect: () => BE,
+      reportDroppedRequiredLimits: () => CE,
+      reportEventOverflow: () => QE,
+      reportFirstViewNoTerrain: () => OE,
+      reportFirstViewUnshown: () => Uc,
+      reportGlOpenReload: () => rE,
+      reportGpuRefused: () => bE,
+      reportHeldModel: () => LE,
+      reportHiddenRestoreDrew: () => Vc,
+      reportLightFault: () => oE,
+      reportLoadRecovery: () => VE,
+      reportLoadReload: () => lE,
+      reportMainStall: () => ac,
+      reportMemoryShed: () => mE,
+      reportModelFailure: () => NE,
+      reportModelPoolFailure: () => GE,
+      reportModelsModuleRetry: () => SE,
+      reportNoBackendRetry: () => nE,
+      reportNoGraphicsScreen: () => Na,
+      reportPageJoinFailure: () => ZE,
+      reportPixelNChange: () => Xc,
+      reportPrePictureStall: () => Ec,
+      reportQualityStepsThrew: () => dc,
+      reportReconnectGaveUp: () => uE,
+      reportRenderRecovery: () => Ya,
+      reportRenderReload: () => Ic,
+      reportReplayFault: () => sc,
+      reportStaleBuildReload: () => uc,
+      reportStoppedCore: () => dE,
+      reportTerrainTextureFailure: () => Zc,
+      reportTexturePackFeedLoadFailure: () => jE,
+      reportTexturePackKeptOut: () => eE,
+      reportUnstreamedCoreLoad: () => RE,
+      reportUnusedSeat: () => zE,
+      reportWorkerLost: () => tE,
+      reportWorkerStartTimeout: () => Hc,
+      reportWorldgenGaveUp: () => gE,
+      reportWorldgenLoadFailure: () => iE,
+      reportWorldgenWorkerLost: () => JE,
+      reportWorldgenWorkerTrapped: () => kE,
+      resetCrashReports: () => oa,
+      sendOffGameLoss: () => Sa,
+      setCrashAdPreload: () => Aa,
+      setCrashBackend: () => va,
+      setCrashCoreRecycles: () => na,
+      setCrashScreen: () => Ha,
+      setCrashTransport: () => Xa,
+      showCrash: () => XE,
+      showJoinFailure: () => IE,
+      showUnsupported: () => vE,
+      unknownSkyWords: () => ga,
+      unsupportedCrashScreen: () => AE,
+      warmCrashCounts: () => Ba
     });
-    var am = Qm(127),
-      Xm = Qm(104),
-      Om = Qm(1747),
-      nm = Qm(1588),
-      gm = Qm(1595),
-      Ym = Qm(2501),
-      cm = Qm(941),
-      Km = Qm(7607),
-      ym = Qm(2498),
-      em = Qm(7361),
-      Fm = Qm(42243),
-      bm = Qm(1210);
-    const Vm = "wasm client fatal panic",
-      Dm = 120,
-      um = 160,
-      Pm = new RegExp(`^(?:${["called `Option::unwrap\\(\\)` on a `None` value","index out of bounds: the len is \\d+ but the index is \\d+","range (?:start|end) index \\d+ out of range for slice of length \\d+","slice index starts at \\d+ but ends at \\d+","attempt to (?:add|subtract|multiply|divide|negate|shift left|shift right|calculate the remainder)[a-z ]*","(?:RefCell )?already (?:mutably )?borrowed","internal error: entered unreachable code","not (?:yet )?implemented","capacity overflow","explicit panic"].join("|")})`),
-      tm = /^(called `Result::unwrap\(\)` on an `Err` value|a WebGPU call failed): JsValue\((.*)/,
-      Jm = /^\w{1,40}: (?:GPU\w+\.\w+: [A-Za-z ]+|Failed to execute '\w+' on 'GPU\w+')/,
-      Am = /^TypeError: (?:(?:null|undefined) is not an object \(evaluating '[\w$.()[\], ]{1,80}'\)|Cannot read properties of (?:null|undefined) \(reading '\w{1,40}'\))/;
+    var EU = aU(144),
+      cU = aU(118),
+      XU = aU(1846),
+      dU = aU(1715),
+      HU = aU(1718),
+      sU = aU(2551),
+      hU = aU(996),
+      DU = aU(7764),
+      vU = aU(2546),
+      AU = aU(7508),
+      nU = aU(42828),
+      MU = aU(1297);
+    const KU = "wasm client fatal panic",
+      VU = 120,
+      bU = 160,
+      CU = new RegExp(`^(?:${["called `Option::unwrap\\(\\)` on a `None` value","index out of bounds: the len is \\d+ but the index is \\d+","range (?:start|end) index \\d+ out of range for slice of length \\d+","slice index starts at \\d+ but ends at \\d+","attempt to (?:add|subtract|multiply|divide|negate|shift left|shift right|calculate the remainder)[a-z ]*","(?:RefCell )?already (?:mutably )?borrowed","internal error: entered unreachable code","not (?:yet )?implemented","capacity overflow","explicit panic"].join("|")})`),
+      rU = /^(called `Result::unwrap\(\)` on an `Err` value|a WebGPU call failed): JsValue\((.*)/,
+      TU = /^\w{1,40}: (?:GPU\w+\.\w+: [A-Za-z ]+|Failed to execute '\w+' on 'GPU\w+')/,
+      fU = /^TypeError: (?:(?:null|undefined) is not an object \(evaluating '[\w$.()[\], ]{1,80}'\)|Cannot read properties of (?:null|undefined) \(reading '\w{1,40}'\))/;
 
-    function Zm(mm) {
-      var xm, Qm, am, Xm, Om, nm;
-      const [, gm, Ym] = null !== (xm = tm.exec(mm)) && void 0 !== xm ? xm : [];
-      var cm;
-      if (void 0 === Ym) return null === (cm = Pm.exec(mm)) || void 0 === cm ? void 0 : cm[0];
-      const Km = "a WebGPU call failed" === gm ? null === (Qm = /^\w{1,40}(?=:)/.exec(Ym)) || void 0 === Qm ? void 0 : Qm[0] : void 0;
-      return null !== (am = null !== (Xm = null === (Om = Jm.exec(Ym)) || void 0 === Om ? void 0 : Om[0]) && void 0 !== Xm ? Xm : null === (nm = Am.exec(Ym)) || void 0 === nm ? void 0 : nm[0]) && void 0 !== am ? am : Km && `${Km}: withheld`
+    function WU(UU) {
+      var pU, aU, EU, cU, XU, dU;
+      const [, HU, sU] = null !== (pU = rU.exec(UU)) && void 0 !== pU ? pU : [];
+      var hU;
+      if (void 0 === sU) return null === (hU = CU.exec(UU)) || void 0 === hU ? void 0 : hU[0];
+      const DU = "a WebGPU call failed" === HU ? null === (aU = /^\w{1,40}(?=:)/.exec(sU)) || void 0 === aU ? void 0 : aU[0] : void 0;
+      return null !== (EU = null !== (cU = null === (XU = TU.exec(sU)) || void 0 === XU ? void 0 : XU[0]) && void 0 !== cU ? cU : null === (dU = fU.exec(sU)) || void 0 === dU ? void 0 : dU[0]) && void 0 !== EU ? EU : DU && `${DU}: withheld`
     }
 
-    function km(mm) {
-      var xm, Qm;
-      const [, am, Xm] = null !== (xm = /^panicked at (\S+?:\d+:\d+):?\s*(.*)/.exec(mm)) && void 0 !== xm ? xm : [];
-      return void 0 === am || void 0 === Xm ? {
+    function qU(UU) {
+      var pU, aU;
+      const [, EU, cU] = null !== (pU = /^panicked at (\S+?:\d+:\d+):?\s*(.*)/.exec(UU)) && void 0 !== pU ? pU : [];
+      return void 0 === EU || void 0 === cU ? {
         at: "unknown",
         words: "withheld"
       } : {
-        at: am.slice(-Dm),
-        words: (null !== (Qm = Zm(Xm)) && void 0 !== Qm ? Qm : "withheld").slice(0, um)
+        at: EU.slice(-VU),
+        words: (null !== (aU = WU(cU)) && void 0 !== aU ? aU : "withheld").slice(0, bU)
       }
     }
-    let om = !1;
-    var Sm = Qm(8528),
-      Tm = Qm(42251),
-      rm = Qm(42260),
-      dm = Qm(42268),
-      sm = Qm(4214),
-      Gm = Qm(2491);
+    let lU = !1;
 
-    function fm() {
-      var mm;
-      return null !== (mm = (0, cm.C)()) && void 0 !== mm ? mm : "unknown"
+    function RU(UU, pU) {
+      let {
+        code: aU,
+        backend: EU,
+        clientVersion: cU
+      } = pU;
+      lU || (lU = !0, (0, HU.logClientLineFromEveryPage)(KU, {
+        ...(0, MU.c)(),
+        ...qU(UU),
+        code: aU,
+        backend: EU,
+        clientVersion: cU
+      }))
     }
-    var hm = Qm(7530),
-      Um = Qm(822),
-      Nm = Qm(89),
-      wm = Qm(785),
-      Im = Qm(4221),
-      Em = Qm(10258),
-      Bm = Qm(1123),
-      pm = Qm(1189),
-      lm = Qm(42273),
-      Mm = Qm(42297),
-      im = Qm(42303),
-      Wm = Qm(6936),
-      jm = Qm(42310),
-      qm = Qm(42315),
-      zm = Qm(8532);
-    const Lm = new Map([
-        [zm.x.SetCamDir, "set_cam_dir"],
-        [zm.x.SetCameraZoom, "set_camera_zoom"],
-        [zm.x.PlayerZoom, "player_zoom_option"],
-        [zm.x.ForcedDirection, "forced_camera_direction_option"],
+    var FU = aU(8668),
+      PU = aU(42833),
+      IU = aU(42850),
+      ZU = aU(42858),
+      xU = aU(4275),
+      zU = aU(2540);
+
+    function BU() {
+      var UU;
+      return null !== (UU = (0, hU.A)()) && void 0 !== UU ? UU : "unknown"
+    }
+
+    function uU(UU, pU, aU, EU, cU) {
+      const XU = null === pU ? "untimed" : `${Math.round(pU)} ms`;
+      return (0, zU.w)(`${zU.f}${aU}, gpu ${(0,IU.c)(cU)}, blocking ${XU}, drawn ${Math.round(UU)} ms apart, timers ${EU.timers}, timer gap ${Math.round(EU.longestGapMs)} ms`)
+    }
+
+    function YU(UU, pU, aU) {
+      return `frozen before the picture, ${pU}, gpu ${(0,IU.c)(aU)}, for ${Math.round(UU)} ms`
+    }
+    var NU = aU(7674),
+      LU = aU(871),
+      GU = aU(106),
+      SU = aU(840),
+      iU = aU(4278),
+      jU = aU(10426),
+      eU = aU(1182),
+      QU = aU(1274),
+      tU = aU(42865),
+      JU = aU(42912),
+      yU = aU(42922),
+      kU = aU(7081),
+      oU = aU(42927),
+      gU = aU(42935),
+      mU = aU(8673);
+    const wU = new Map([
+        [mU.G.SetCamDir, "set_cam_dir"],
+        [mU.G.SetCameraZoom, "set_camera_zoom"],
+        [mU.G.PlayerZoom, "player_zoom_option"],
+        [mU.G.ForcedDirection, "forced_camera_direction_option"],
         [448, "third_person_for"],
-        [zm.x.ScriptedPose, "scripted_pose"],
+        [mU.G.ScriptedPose, "scripted_pose"],
         [450, "freecam_move"],
         [451, "scripted_release"],
         [452, "set_zoom"],
@@ -474,185 +498,208 @@ export const modules = {
         [458, "camera_turn"],
         [459, "predict_follow_target"]
       ]),
-      Cm = new Map([
-        [zm.B.Length, "length"],
-        [zm.B.NotFinite, "not_finite"],
-        [zm.B.ZeroDirection, "zero_direction"],
-        [zm.B.OutOfRange, "out_of_range"],
-        [zm.B.UnknownKind, "unknown_kind"]
+      OU = new Map([
+        [mU.H.Length, "length"],
+        [mU.H.NotFinite, "not_finite"],
+        [mU.H.ZeroDirection, "zero_direction"],
+        [mU.H.OutOfRange, "out_of_range"],
+        [mU.H.UnknownKind, "unknown_kind"]
       ]);
 
-    function Rm(mm, xm) {
-      var Qm, am;
-      if (mm !== Sm.R.CameraCmdBad) return;
-      const Xm = 65535 & xm,
-        Om = xm >>> 16;
+    function Up(UU, pU) {
+      var aU, EU;
+      if (UU !== FU.$.CameraCmdBad) return;
+      const cU = 65535 & pU,
+        XU = pU >>> 16;
       return {
-        lastErrorDetail: `${null!==(Qm=Lm.get(Xm))&&void 0!==Qm?Qm:`cmd_${Xm}`}:${null!==(am=Cm.get(Om))&&void 0!==am?am:`kind_${Om}`}`
+        lastErrorDetail: `${null!==(aU=wU.get(cU))&&void 0!==aU?aU:`cmd_${cU}`}:${null!==(EU=OU.get(XU))&&void 0!==EU?EU:`kind_${XU}`}`
       }
     }
-    var Hm = Qm(42317),
-      mx = Qm(42323),
-      xx = Qm(42221),
-      Qx = Qm(4168),
-      ax = Qm(4176),
-      Xx = Qm(42351);
-    const Ox = 99999,
-      nx = 999999,
-      gx = 9999999,
-      Yx = 999999999;
+    var pp = aU(10439),
+      ap = aU(42938),
+      Ep = aU(42805),
+      cp = aU(4231),
+      Xp = aU(4233),
+      dp = aU(42977);
+    const Hp = 99999,
+      sp = 999999,
+      hp = 9999999,
+      Dp = 999999999;
 
-    function vx(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ox;
-      return null === mm || void 0 === mm ? "none" : String(Math.min(xm, Math.max(0, Math.round(mm))))
+    function vp(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hp;
+      return null === UU || void 0 === UU ? "none" : String(Math.min(pU, Math.max(0, Math.round(UU))))
     }
-    var cx = Qm(42301),
-      Kx = Qm(42371),
-      yx = Qm(42378);
-    const ex = 250,
-      Fx = 16;
 
-    function bx(mm, xm) {
-      const Qm = performance.now(),
-        am = (mm, xm) => performance.now() - Qm < ex ? function(mm, xm) {
-          let Qm = null;
-          try {
-            const am = document.createElement("canvas");
-            if (am.width = Fx, am.height = Fx, Qm = am.getContext(mm, xm), null === Qm) return "none";
-            if (Qm.isContextLost()) return "lost";
-            Qm.clearColor(1, 0, 1, 1), Qm.clear(Qm.COLOR_BUFFER_BIT);
-            const Xm = new Uint8Array(4);
-            return Qm.readPixels(0, 0, 1, 1, Qm.RGBA, Qm.UNSIGNED_BYTE, Xm), Qm.isContextLost() ? "lost" : "255,0,255,255" === Xm.join() ? "alive" : "wrong"
-          } catch {
-            return "threw"
-          } finally {
-            try {
-              var am, Xm;
-              null === (am = Qm) || void 0 === am || null === (Xm = am.getExtension("WEBGL_lose_context")) || void 0 === Xm || Xm.loseContext()
-            } catch {}
-          }
-        }(mm, xm) : "skipped";
+    function Ap(UU) {
+      const {
+        connection: pU,
+        sinceServerMessageMs: aU,
+        chunks: EU,
+        worldgen: cU,
+        worldgenWaiting: XU
+      } = UU, {
+        pingSentId: dU,
+        pingIdAtJoin: HU,
+        wsBufferedBytes: sU,
+        netOutDropped: hU,
+        bytesReceived: DU,
+        sinceJoinMs: vU
+      } = UU, AU = null !== UU.pingAnswered && UU.pingAnswered.id > HU ? UU.pingAnswered : null, nU = [pU, vp(aU, sp), vp(null === EU || void 0 === EU ? void 0 : EU.received), vp(null === EU || void 0 === EU ? void 0 : EU.Fp), vp(null === EU || void 0 === EU ? void 0 : EU.stored), cU, vp(XU), vp(null === EU || void 0 === EU ? void 0 : EU.generated)], MU = [vp(dU - HU), vp(null === AU ? null : AU.id - HU), vp(null === AU || void 0 === AU ? void 0 : AU.roundTripMs, sp), vp(sU, hp), vp(hU), vp(DU, Dp), vp(vU, sp), vp(null === EU || void 0 === EU ? void 0 : EU.requestsWaiting), vp(0 === (null === EU || void 0 === EU ? void 0 : EU.requestsWaiting) ? null : null === EU || void 0 === EU ? void 0 : EU.oldestRequestMs, sp)];
       return {
-        game: am(mm, {
+        loadState: nU.join(":"),
+        loadLink: MU.join(":")
+      }
+    }
+    var np = aU(42919),
+      Mp = aU(43004),
+      Kp = aU(43017);
+    const Vp = 250,
+      bp = 16;
+
+    function Cp(UU, pU) {
+      let aU = null;
+      try {
+        const EU = document.createElement("canvas");
+        if (EU.width = bp, EU.height = bp, aU = EU.getContext(UU, pU), null === aU) return "none";
+        if (aU.isContextLost()) return "lost";
+        aU.clearColor(1, 0, 1, 1), aU.clear(aU.COLOR_BUFFER_BIT);
+        const cU = new Uint8Array(4);
+        return aU.readPixels(0, 0, 1, 1, aU.RGBA, aU.UNSIGNED_BYTE, cU), aU.isContextLost() ? "lost" : "255,0,255,255" === cU.join() ? "alive" : "wrong"
+      } catch {
+        return "threw"
+      } finally {
+        try {
+          var EU, cU;
+          null === (EU = aU) || void 0 === EU || null === (cU = EU.getExtension("WEBGL_lose_context")) || void 0 === cU || cU.loseContext()
+        } catch {}
+      }
+    }
+
+    function rp(UU, pU) {
+      const aU = performance.now(),
+        EU = (UU, pU) => performance.now() - aU < Vp ? Cp(UU, pU) : "skipped";
+      return {
+        game: EU(UU, {
           alpha: !0,
           premultipliedAlpha: !0,
-          antialias: xm,
+          antialias: pU,
           depth: !0,
           stencil: !1,
           preserveDrawingBuffer: !1,
-          powerPreference: wm.b
+          powerPreference: SU.c
         }),
-        plain: am("webgl2", {
+        plain: EU("webgl2", {
           antialias: !1
         }),
-        webgl1: am("webgl", {
+        webgl1: EU("webgl", {
           antialias: !1
         })
       }
     }
-    var Vx = Qm(42386),
-      Dx = Qm(42153),
-      ux = Qm(42389),
-      Px = Qm(6905),
-      tx = Qm(42393),
-      Jx = Qm(42145),
-      Ax = Qm(41938),
-      Zx = Qm(42395);
-    const kx = "[bloxd-wasm-client]",
-      ox = "coreErrors",
-      Sx = "wasmLoad",
-      Tx = "join",
-      rx = "leave",
-      dx = "modelFeed",
-      sx = "modelWorkerPool",
-      Gx = "textureNames",
-      fx = "renderReload",
-      hx = "previewAnimations",
-      Ux = "eventOverflow",
-      Nx = "builtInAnimations",
-      wx = "texturePackFeed",
-      Ix = "texturePackSwap",
-      Ex = "firstView",
-      Bx = "mainThread",
-      px = "requestDevice",
-      lx = "gpuDevice",
-      Mx = "cameraDirector",
-      ix = "qualitySteps",
-      Wx = 300,
-      jx = 64,
-      qx = 8;
-    let zx = 0;
-    const Lx = new Set,
-      Cx = (mm, xm) => {
-        const Qm = vQ[mm.kind],
-          am = {
-            backend: aQ,
-            adPreload: XQ,
-            coreRecycles: OQ
+    var Tp = aU(43020),
+      fp = aU(42739),
+      Wp = aU(43023),
+      qp = aU(7044),
+      lp = aU(43027),
+      Rp = aU(42730),
+      Fp = aU(42517),
+      Pp = aU(43036);
+    const Ip = "[bloxd-wasm-client]",
+      Zp = "coreErrors",
+      xp = "wasmLoad",
+      zp = "join",
+      Bp = "leave",
+      Yp = "modelFeed",
+      Np = "modelWorkerPool",
+      Lp = "textureNames",
+      Gp = "renderReload",
+      Sp = "previewAnimations",
+      ip = "eventOverflow",
+      jp = "builtInAnimations",
+      ep = "texturePackFeed",
+      Qp = "texturePackSwap",
+      tp = "firstView",
+      Jp = "mainThread",
+      yp = "requestDevice",
+      kp = "gpuDevice",
+      op = "cameraDirector",
+      gp = "qualitySteps",
+      mp = 300,
+      wp = 64,
+      Op = 8;
+    let Ua = 0;
+    const pa = new Set,
+      aa = (UU, pU) => {
+        const aU = Ma[UU.kind],
+          EU = {
+            backend: sa,
+            adPreload: ha,
+            coreRecycles: Da
           };
-        if (null === Qm) return void Rx(mm, xm, am, null);
-        const Xm = (0, Fm.e)(Qm, mm.message, mm.code, mm.fatal);
-        null === Xm ? wQ("Loki", (async () => {
-          Rx(mm, xm, am, await (0, Fm.g)(Qm, mm.message, mm.code))
-        })) : Rx(mm, xm, am, Xm)
+        if (null === aU) return void Ea(UU, pU, EU, null);
+        const cU = (0, nU.b)(aU, UU.message, UU.code, UU.fatal);
+        null === cU ? ta("Loki", (async () => {
+          Ea(UU, pU, EU, await (0, nU.f)(aU, UU.message, UU.code))
+        })) : Ea(UU, pU, EU, cU)
       };
 
-    function Rx(mm, xm, Qm, am) {
+    function Ea(UU, pU, aU, EU) {
       let {
-        backend: Xm,
-        adPreload: Om,
-        coreRecycles: nm
-      } = Qm;
+        backend: cU,
+        adPreload: XU,
+        coreRecycles: dU
+      } = aU;
       const {
-        kind: Ym,
-        code: cm,
-        site: Km,
-        fatal: em,
-        details: Fm
-      } = mm;
-      if (!em)
-        if (null === am || (0, ym.b)(am.errorKind) || Lx.has(am.dedupe)) {
-          if (zx >= qx) return;
-          zx++
-        } else Lx.add(am.dedupe);
-      const bm = {
-        ...Fm,
-        kind: Ym,
-        code: cm,
-        site: Km,
-        fatal: String(em),
-        backend: Xm
+        kind: sU,
+        code: hU,
+        site: DU,
+        fatal: AU,
+        details: nU
+      } = UU;
+      if (!AU)
+        if (null === EU || (0, vU.e)(EU.errorKind) || pa.has(EU.dedupe)) {
+          if (Ua >= Op) return;
+          Ua++
+        } else pa.add(EU.dedupe);
+      const MU = {
+        ...nU,
+        kind: sU,
+        code: hU,
+        site: DU,
+        fatal: String(AU),
+        backend: cU
       };
-      Om && (bm.adPreload = "true"), nm > 0 && (bm.coreRecycles = String(nm)), null !== am && (bm.errorKind = am.errorKind, bm.fingerprint = am.fingerprint), xm instanceof Error && "string" === typeof xm.stack && (bm.causeStack = xm.stack.slice(0, 2e3)), (0, gm.zD)(AQ(mm, xm), bm)
+      XU && (MU.adPreload = "true"), dU > 0 && (MU.coreRecycles = String(dU)), null !== EU && (MU.errorKind = EU.errorKind, MU.fingerprint = EU.fingerprint), pU instanceof Error && "string" === typeof pU.stack && (MU.causeStack = pU.stack.slice(0, 2e3)), (0, HU.bC)(Pa(UU, pU), MU)
     }
-    let Hx = Cx;
+    let ca = aa;
 
-    function mQ(mm) {
-      const xm = Hx;
-      return Hx = mm, xm
+    function Xa(UU) {
+      const pU = ca;
+      return ca = UU, pU
     }
-    let xQ = () => {};
+    let da = () => {};
 
-    function QQ(mm) {
-      const xm = xQ;
-      return xQ = mm, xm
+    function Ha(UU) {
+      const pU = da;
+      return da = UU, pU
     }
-    let aQ = "unpicked",
-      XQ = !1,
-      OQ = 0;
+    let sa = "unpicked",
+      ha = !1,
+      Da = 0;
 
-    function nQ(mm) {
-      aQ = mm
-    }
-
-    function gQ(mm) {
-      XQ = mm
+    function va(UU) {
+      sa = UU
     }
 
-    function YQ(mm) {
-      OQ = mm
+    function Aa(UU) {
+      ha = UU
     }
-    const vQ = {
+
+    function na(UU) {
+      Da = UU
+    }
+    const Ma = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -684,7 +731,7 @@ export const modules = {
         hiddenRestoreDrew: "wasm_load",
         gpuRefused: "wasm_load"
       },
-      cQ = {
+      Ka = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -694,690 +741,679 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      KQ = new Set(["unstreamedLoad", "glOpenMeasure", "hiddenRestoreDrew", "gpuRefused"]),
-      yQ = new Set(["linkCensus", "linksReadAfterView", "pixelNChange", "glOpenMeasure", "prePictureStall", "hiddenRestoreDrew", "gpuRefused"]);
+      Va = new Set(["unstreamedLoad", "glOpenMeasure", "hiddenRestoreDrew", "gpuRefused"]),
+      ba = new Set(["linkCensus", "linksReadAfterView", "pixelNChange", "glOpenMeasure", "prePictureStall", "hiddenRestoreDrew", "gpuRefused"]);
 
-    function eQ(mm) {
-      return yQ.has(mm) || KQ.has(mm)
+    function Ca(UU) {
+      return ba.has(UU) || Va.has(UU)
     }
-    let FQ = !1;
-    const bQ = 20,
-      VQ = new Map;
-    let DQ = 0,
-      uQ = 0;
-    const PQ = new Set;
-    let tQ = null;
-    const JQ = new Set;
+    let ra = !1;
+    const Ta = 20,
+      fa = new Map;
+    let Wa = 0,
+      qa = 0;
+    const la = new Set;
+    let Ra = null;
+    const Fa = new Set;
 
-    function AQ(mm, xm) {
-      const Qm = Object.assign(new Error(`${mm.code}: ${mm.message}`), {
+    function Pa(UU, pU) {
+      const aU = Object.assign(new Error(`${UU.code}: ${UU.message}`), {
         name: "WasmClientCrash",
-        cause: null !== xm && void 0 !== xm ? xm : void 0
+        cause: null !== pU && void 0 !== pU ? pU : void 0
       });
-      return xm instanceof Error && xm.stack && (Qm.stack = xm.stack), Qm
+      return pU instanceof Error && pU.stack && (aU.stack = pU.stack), aU
     }
 
-    function ZQ(mm) {
-      var xm, am;
+    function Ia(UU) {
+      var pU, aU;
       const {
-        kind: Xm,
-        code: Om,
-        site: nm,
-        fatal: gm,
-        message: cm,
-        error: Km
-      } = mm, ym = !1 !== mm.toTransport && !KQ.has(Xm), em = !gm && ym && !yQ.has(Xm), Fm = {
-        kind: Xm,
-        code: Om,
-        site: nm,
-        fatal: gm,
-        message: cm,
-        details: null !== (xm = mm.details) && void 0 !== xm ? xm : {}
+        kind: EU,
+        code: cU,
+        site: XU,
+        fatal: dU,
+        message: HU,
+        error: hU
+      } = UU, DU = !1 !== UU.toTransport && !Va.has(EU), vU = !dU && DU && !ba.has(EU), AU = {
+        kind: EU,
+        code: cU,
+        site: XU,
+        fatal: dU,
+        message: HU,
+        details: null !== (pU = UU.details) && void 0 !== pU ? pU : {}
       };
-      void 0 !== mm.countContext && (Fm.countContext = mm.countContext);
-      const bm = `${Om}@${nm}${void 0===mm.instance?"":`#${mm.instance}`}${gm?"!":""}`,
-        Vm = (null !== (am = VQ.get(bm)) && void 0 !== am ? am : 0) + 1;
-      if (VQ.set(bm, Vm), 1 === Vm && (eQ(Xm) || NQ((() => {
-          const xm = mm.countAs;
-          void 0 === xm || PQ.has(xm.errorKind) ? (0, Ym.l)(Xm, Om, cm) : (0, Ym.j)(xm.errorKind, xm.code, `${xm.error.name}: ${xm.error.message}`)
-        }))), void 0 !== mm.countAs && 1 === Vm && SQ(mm.countAs), Vm > 1 ? 0 === (Vm & Vm - 1) && NQ((() => {
-          console.warn(`${kx} ${Om} at ${nm} reported ${Vm} times`)
-        })) : em && DQ >= bQ ? NQ((() => {
-          console.warn(`${kx} ${Xm} ${Om} at ${nm}: ${cm} (not sent: the session's ${bQ} went)`, Fm.details, null !== Km && void 0 !== Km ? Km : "")
-        })) : (em && DQ++, function(mm, xm, am, Xm) {
-          var Om, nm;
-          const {
-            kind: gm,
-            code: cm,
-            site: Km,
-            fatal: ym,
-            message: em,
-            details: Fm
-          } = mm;
-          NQ((() => {
-            (ym ? console.error : console.warn)(`${kx} ${gm} ${cm} at ${Km}: ${em}`, Fm, null !== xm && void 0 !== xm ? xm : "")
-          }));
-          const bm = cQ[gm],
-            Vm = null !== (Om = null !== (nm = vQ[gm]) && void 0 !== nm ? nm : bm) && void 0 !== Om ? Om : null;
-          Xm || null === Vm || kQ((async () => {
-            const {
-              reportCappedWasmFailure: xm,
-              reportUncappedWasmFailure: am,
-              reportWasmFailure: Xm
-            } = await Qm.e(306).then((() => Qm(41923))), Om = yQ.has(gm) ? am : void 0 === bm ? Xm : xm, nm = function(mm) {
-              let {
-                kind: xm,
-                site: Qm,
-                fatal: am,
-                details: Xm,
-                countContext: Om
-              } = mm;
-              if ("crash" !== xm) return Om;
-              return {
-                ...Xm,
-                site: Qm,
-                fatal: String(am)
-              }
-            }(mm), Km = () => {
-              void 0 === nm ? Om(Vm, em, cm) : Om(Vm, em, cm, nm)
-            };
-            eQ(gm) ? (0, Ym.e)(Km) : Km()
-          }));
-          am && NQ((() => {
-            Hx(mm, xm)
-          }))
-        }(Fm, Km, ym, void 0 !== mm.countAs)), gm) {
-        var Dm;
-        const xm = null !== (Dm = mm.screen) && void 0 !== Dm ? Dm : {
-          text: (0, ux.f)(Fm, !0),
+      void 0 !== UU.countContext && (AU.countContext = UU.countContext);
+      const nU = `${cU}@${XU}${void 0===UU.instance?"":`#${UU.instance}`}${dU?"!":""}`,
+        MU = (null !== (aU = fa.get(nU)) && void 0 !== aU ? aU : 0) + 1;
+      if (fa.set(nU, MU), 1 === MU && (Ca(EU) || Qa((() => {
+          const pU = UU.countAs;
+          void 0 === pU || la.has(pU.errorKind) ? (0, sU.n)(EU, cU, HU) : (0, sU.k)(pU.errorKind, pU.code, `${pU.error.name}: ${pU.error.message}`)
+        }))), void 0 !== UU.countAs && 1 === MU && ua(UU.countAs), MU > 1 ? 0 === (MU & MU - 1) && Qa((() => {
+          console.warn(`${Ip} ${cU} at ${XU} reported ${MU} times`)
+        })) : vU && Wa >= Ta ? Qa((() => {
+          console.warn(`${Ip} ${EU} ${cU} at ${XU}: ${HU} (not sent: the session's ${Ta} went)`, AU.details, null !== hU && void 0 !== hU ? hU : "")
+        })) : (vU && Wa++, Za(AU, hU, DU, void 0 !== UU.countAs)), dU) {
+        var KU;
+        const pU = null !== (KU = UU.screen) && void 0 !== KU ? KU : {
+          text: (0, Wp.g)(AU, !0),
           reload: !0,
           stillBlocked: null
         };
-        NQ((() => {
-          xQ(xm)
+        Qa((() => {
+          da(pU)
         }))
       }
-      return Fm
+      return AU
     }
 
-    function kQ(mm) {
-      wQ("counts", (async () => {
-        null !== (0, pm.s)() && (await mm(), FQ = !0)
-      }))
-    }
-
-    function oQ() {
-      Qm.e(306).then((() => Qm(41923))).catch((mm => {
-        console.warn(`${kx} the counts' module didn't load ahead`, mm)
-      }))
-    }
-
-    function SQ(mm) {
-      PQ.has(mm.errorKind) || (PQ.add(mm.errorKind), kQ((async () => {
+    function Za(UU, pU, EU, cU) {
+      var XU, dU;
+      const {
+        kind: HU,
+        code: hU,
+        site: DU,
+        fatal: vU,
+        message: AU,
+        details: nU
+      } = UU;
+      Qa((() => {
+        (vU ? console.error : console.warn)(`${Ip} ${HU} ${hU} at ${DU}: ${AU}`, nU, null !== pU && void 0 !== pU ? pU : "")
+      }));
+      const MU = Ka[HU],
+        KU = null !== (XU = null !== (dU = Ma[HU]) && void 0 !== dU ? dU : MU) && void 0 !== XU ? XU : null;
+      cU || null === KU || za((async () => {
         const {
-          reportClientError: xm
-        } = await Promise.resolve().then((() => Qm(2469)));
-        xm(mm.errorKind, mm.error, mm.code, !0, void 0, mm.fields)
+          reportCappedWasmFailure: pU,
+          reportUncappedWasmFailure: EU,
+          reportWasmFailure: cU
+        } = await aU.e(307).then((() => aU(42512))), XU = ba.has(HU) ? EU : void 0 === MU ? cU : pU, dU = xa(UU), DU = () => {
+          void 0 === dU ? XU(KU, AU, hU) : XU(KU, AU, hU, dU)
+        };
+        Ca(HU) ? (0, sU.d)(DU) : DU()
+      })), EU && Qa((() => {
+        ca(UU, pU)
+      }))
+    }
+
+    function xa(UU) {
+      let {
+        kind: pU,
+        site: aU,
+        fatal: EU,
+        details: cU,
+        countContext: XU
+      } = UU;
+      return "crash" !== pU ? XU : {
+        ...cU,
+        site: aU,
+        fatal: String(EU)
+      }
+    }
+
+    function za(UU) {
+      ta("counts", (async () => {
+        null !== (0, QU.x)() && (await UU(), ra = !0)
+      }))
+    }
+
+    function Ba() {
+      aU.e(307).then((() => aU(42512))).catch((UU => {
+        console.warn(`${Ip} the counts' module didn't load ahead`, UU)
+      }))
+    }
+
+    function ua(UU) {
+      la.has(UU.errorKind) || (la.add(UU.errorKind), za((async () => {
+        const {
+          reportClientError: pU
+        } = await Promise.resolve().then((() => aU(2526)));
+        pU(UU.errorKind, UU.error, UU.code, !0, void 0, UU.fields)
       })))
     }
 
-    function TQ(mm, xm) {
-      wQ("render_lost", (async () => {
+    function Ya(UU, pU) {
+      ta("render_lost", (async () => {
         const [{
-          reportClientError: am
+          reportClientError: EU
         }, {
-          CAPPED_COUNTS_VISIT_CAP: Xm
-        }] = await Promise.all([Promise.resolve().then((() => Qm(2469))), Qm.e(306).then((() => Qm(41923)))]);
-        am("render_lost", xm, mm, !0, Xm)
+          CAPPED_COUNTS_VISIT_CAP: cU
+        }] = await Promise.all([Promise.resolve().then((() => aU(2526))), aU.e(307).then((() => aU(42512)))]);
+        EU("render_lost", pU, UU, !0, cU)
       }))
     }
 
-    function rQ(mm, xm) {
+    function Na(UU, pU) {
       const {
-        noGraphics: am
-      } = mm;
-      if (void 0 === am) return;
-      const Xm = null !== tQ;
-      tQ = hQ(mm), Xm || kQ((async () => {
+        noGraphics: EU
+      } = UU;
+      if (void 0 === EU) return;
+      const cU = null !== Ra;
+      Ra = ja(UU), cU || za((async () => {
         const {
-          reportAnalyticsClick: mm
-        } = await Promise.resolve().then((() => Qm(1969)));
-        mm({
+          reportAnalyticsClick: UU
+        } = await Promise.resolve().then((() => aU(2038)));
+        UU({
           id: "play.no_graphics_screen",
-          value: `${am}:${(0,Nm.isMobileApp)()?"app":"web"}:${xm}`
+          value: `${EU}:${(0,GU.isMobileApp)()?"app":"web"}:${pU}`
         })
       }))
     }
-    const dQ = 10;
-    let sQ = [];
+    const La = 10;
+    let Ga = [];
 
-    function GQ(mm) {
-      wQ("counts", (async () => {
-        null === (0, pm.s)() ? (0 === sQ.length && (0, pm.j)((() => {
-          const mm = sQ;
-          sQ = [], wQ("counts", (() => fQ(mm)))
-        })), sQ.length < dQ && sQ.push({
-          ...mm,
+    function Sa(UU) {
+      ta("counts", (async () => {
+        null === (0, QU.x)() ? (0 === Ga.length && (0, QU.q)((() => {
+          const UU = Ga;
+          Ga = [], ta("counts", (() => ia(UU)))
+        })), Ga.length < La && Ga.push({
+          ...UU,
           idle: !0
-        })) : await fQ([mm])
+        })) : await ia([UU])
       }))
     }
-    async function fQ(mm) {
+    async function ia(UU) {
       const {
-        reportOffGameLoss: xm
-      } = await Qm.e(359).then((() => Qm(45676)));
-      for (const Qm of mm) xm(Qm);
-      FQ = !0
+        reportOffGameLoss: pU
+      } = await aU.e(361).then((() => aU(46337)));
+      for (const aU of UU) pU(aU);
+      ra = !0
     }
 
-    function hQ(mm) {
+    function ja(UU) {
       let {
-        noGraphics: xm,
-        help: Qm
-      } = mm;
-      return void 0 === xm ? null : `${xm}:${Qm.slice(Qm.indexOf(":")+1)}`
+        noGraphics: pU,
+        help: aU
+      } = UU;
+      return void 0 === pU ? null : `${pU}:${aU.slice(aU.indexOf(":")+1)}`
     }
 
-    function UQ(mm, xm) {
-      return null === xm ? mm : {
-        ...mm,
-        noGlScreen: xm
+    function ea(UU, pU) {
+      return null === pU ? UU : {
+        ...UU,
+        noGlScreen: pU
       }
     }
 
-    function NQ(mm) {
+    function Qa(UU) {
       try {
-        mm()
-      } catch (xm) {
+        UU()
+      } catch (pU) {
         try {
-          console.warn(`${kx} could not send a report`, xm)
+          console.warn(`${Ip} could not send a report`, pU)
         } catch {}
       }
     }
 
-    function wQ(mm, xm) {
+    function ta(UU, pU) {
       try {
-        const Qm = xm().catch((xm => {
-          console.warn(`${kx} could not send the report to ${mm}`, xm)
+        const aU = pU().catch((pU => {
+          console.warn(`${Ip} could not send the report to ${UU}`, pU)
         })).finally((() => {
-          JQ.delete(Qm)
+          Fa.delete(aU)
         }));
-        JQ.add(Qm)
-      } catch (Qm) {
-        console.warn(`${kx} could not send the report to ${mm}`, Qm)
+        Fa.add(aU)
+      } catch (aU) {
+        console.warn(`${Ip} could not send the report to ${UU}`, aU)
       }
     }
-    async function IQ(mm) {
-      let xm;
-      (0, Fm.j)();
-      const Qm = new Promise((Qm => {
-        xm = setTimeout(Qm, mm)
+    async function Ja(UU) {
+      let pU;
+      (0, nU.i)();
+      const aU = new Promise((aU => {
+        pU = setTimeout(aU, UU)
       }));
-      await Promise.race([EQ(), Qm]), clearTimeout(xm)
+      await Promise.race([ya(), aU]), clearTimeout(pU)
     }
-    async function EQ() {
-      if (await Promise.allSettled([...JQ]), FQ) try {
+    async function ya() {
+      if (await Promise.allSettled([...Fa]), ra) try {
         const {
-          flushClientAnalyticsEvents: mm
-        } = await Promise.resolve().then((() => Qm(1989)));
-        await mm()
-      } catch (mm) {
-        console.warn(`${kx} could not send the counts`, mm)
+          flushClientAnalyticsEvents: UU
+        } = await Promise.resolve().then((() => aU(2052)));
+        await UU()
+      } catch (UU) {
+        console.warn(`${Ip} could not send the counts`, UU)
       }
     }
-    async function BQ() {
-      for (; JQ.size > 0;) await Promise.allSettled([...JQ])
+    async function ka() {
+      for (; Fa.size > 0;) await Promise.allSettled([...Fa])
     }
 
-    function pQ() {
-      VQ.clear(), tQ = null, DQ = 0, FQ = !1, zx = 0, Lx.clear(), uQ = 0, PQ.clear(), sQ = [], om = !1, (0, Tm.R)()
+    function oa() {
+      fa.clear(), Ra = null, Wa = 0, ra = !1, Ua = 0, pa.clear(), qa = 0, la.clear(), Ga = [], lU = !1, (0, PU.T)()
     }
 
-    function lQ(mm) {
-      const xm = "object" === typeof mm && null !== mm ? mm.type : mm;
-      return "string" !== typeof xm ? "sky not named" : `sky ${JSON.stringify(Array.from(xm).slice(0,jx).join(""))}`
+    function ga(UU) {
+      const pU = "object" === typeof UU && null !== UU ? UU.type : UU;
+      return "string" !== typeof pU ? "sky not named" : `sky ${JSON.stringify(Array.from(pU).slice(0,wp).join(""))}`
     }
 
-    function MQ(mm, xm, Qm, am, Xm, Om) {
-      uQ += xm;
+    function ma(UU, pU, aU, EU, cU, XU) {
+      qa += pU;
       for (const {
-          code: ym,
-          detail: em
+          code: vU,
+          detail: AU
         }
-        of mm) {
-        var gm, Ym, cm;
-        const mm = (0, Sm.ne)(ym),
-          xm = (0, Tm.t)(ym, em),
-          Fm = xm || (0, Tm.o)(ym, em),
-          bm = (0, Tm.E)(ym, em),
-          Vm = xm ? "CORE-RenderPreviewLinkPending" : Fm ? "CORE-RenderLinkPending" : null !== bm ? (0, Tm.C)(bm) : `CORE-${mm}`,
-          Dm = (0, Tm.h)(ym, em),
-          um = null === am || void 0 === am ? void 0 : am(ym, em),
-          Pm = void 0 !== (null === Dm || void 0 === Dm ? void 0 : Dm.gpuDetails),
-          tm = Pm ? null === (gm = (0, wm.v)()) || void 0 === gm ? void 0 : gm.renderer : void 0,
-          Jm = Pm ? ` ${(0,Tm.J)()}` : "",
-          Am = Array.from([tm && `gpu ${(0,rm.e)(tm)}`, um].filter(Boolean).join("; ")).slice(0, Wx).join(""),
-          Zm = `core error ${mm}${null!==(Ym=null===Dm||void 0===Dm?void 0:Dm.words)&&void 0!==Ym?Ym:""}${Jm}${Am?`: ${Am}`:""}`,
-          km = ym === Sm.R.RenderDeviceLost ? Om : void 0,
-          om = (0, qm.g)(ym, em),
-          sm = Rm(ym, em),
-          Gm = km ? WQ({
-            ...km
-          }) : null !== om && void 0 !== om ? om : sm,
-          fm = {
-            errorCode: String(ym),
-            detail: String(em),
-            droppedBefore: String(uQ),
-            wasmBuild: Qm.wasm,
-            clientVersion: Qm.client,
-            ...null === Dm || void 0 === Dm ? void 0 : Dm.gpuDetails,
-            ...qQ(ym, em),
-            ...km,
-            ...om,
-            ...sm
+        of UU) {
+        var HU, sU, hU;
+        const UU = (0, FU.Le)(vU),
+          pU = (0, PU.s)(vU, AU),
+          nU = pU || (0, PU.n)(vU, AU),
+          MU = (0, PU.D)(vU, AU),
+          KU = pU ? "CORE-RenderPreviewLinkPending" : nU ? "CORE-RenderLinkPending" : null !== MU ? (0, PU.B)(MU) : `CORE-${UU}`,
+          VU = (0, PU.g)(vU, AU),
+          bU = null === EU || void 0 === EU ? void 0 : EU(vU, AU),
+          CU = void 0 !== (null === VU || void 0 === VU ? void 0 : VU.gpuDetails),
+          rU = CU ? null === (HU = (0, SU.u)()) || void 0 === HU ? void 0 : HU.renderer : void 0,
+          TU = CU ? ` ${(0,PU.J)()}` : "",
+          fU = Array.from([rU && `gpu ${(0,IU.c)(rU)}`, bU].filter(Boolean).join("; ")).slice(0, mp).join(""),
+          WU = `core error ${UU}${null!==(sU=null===VU||void 0===VU?void 0:VU.words)&&void 0!==sU?sU:""}${TU}${fU?`: ${fU}`:""}`,
+          qU = vU === FU.$.RenderDeviceLost ? XU : void 0,
+          lU = (0, gU.f)(vU, AU),
+          RU = Up(vU, AU),
+          xU = qU ? Oa({
+            ...qU
+          }) : null !== lU && void 0 !== lU ? lU : RU,
+          zU = {
+            errorCode: String(vU),
+            detail: String(AU),
+            droppedBefore: String(qa),
+            wasmBuild: aU.wasm,
+            clientVersion: aU.client,
+            ...null === VU || void 0 === VU ? void 0 : VU.gpuDetails,
+            ...pE(vU, AU),
+            ...qU,
+            ...lU,
+            ...RU
           };
-        if ((0, Tm.A)(ym, em) && (0, Km.l)(), (0, Tm.x)(ym, em)) {
-          const mm = (0, Tm.V)(ym, em, Tm.b);
-          null !== mm && (0, Km.e)(mm);
-          const xm = (0, Tm.V)(ym, em, Tm.e);
-          null !== xm && (0, Km.i)(xm), NQ((() => {
-            console.info(`${kx} coreError ${Vm}: ${Zm} (not sent: a session's underwater twins note, no failure)`, fm);
-            const mm = (0, Tm.W)(ym, em);
-            null !== mm && (0, nm.X)({
-              path: mm,
+        if ((0, PU.x)(vU, AU) && (0, DU.h)(), (0, PU.w)(vU, AU)) {
+          const UU = (0, PU.Y)(vU, AU, PU.b);
+          null !== UU && (0, DU.d)(UU);
+          const pU = (0, PU.Y)(vU, AU, PU.f);
+          null !== pU && (0, DU.g)(pU), Qa((() => {
+            console.info(`${Ip} coreError ${KU}: ${WU} (not sent: a session's underwater twins note, no failure)`, zU);
+            const UU = (0, PU._)(vU, AU);
+            null !== UU && (0, dU.cb)({
+              path: UU,
               atMs: performance.now()
             })
           }))
-        } else null !== Dm && (0, Tm.N)(Dm) ? NQ((() => {
-          console.warn(`${kx} coreError ${Vm}: ${Zm} (not sent: the session's render warnings of its kind went)`, fm)
-        })) : jQ(ym) ? NQ((() => {
-          console.warn(`${kx} coreError ${Vm}: ${Zm} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, fm)
-        })) : ZQ({
-          kind: Fm || "recovered" === bm ? "recovered" : LQ(ym, em),
-          code: Vm,
-          site: ox,
+        } else null !== VU && (0, PU.Q)(VU) ? Qa((() => {
+          console.warn(`${Ip} coreError ${KU}: ${WU} (not sent: the session's render warnings of its kind went)`, zU)
+        })) : UE(vU) ? Qa((() => {
+          console.warn(`${Ip} coreError ${KU}: ${WU} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, zU)
+        })) : Ia({
+          kind: nU || "recovered" === MU ? "recovered" : EE(vU, AU),
+          code: KU,
+          site: Zp,
           fatal: !1,
-          message: Zm,
-          details: fm,
-          instance: ym === Sm.R.PresentationStateFull ? (0, dm.e)(em) : null !== (cm = null === Dm || void 0 === Dm ? void 0 : Dm.instance) && void 0 !== cm ? cm : zQ(ym, em, Xm),
-          countContext: null !== Dm && void 0 !== Dm && Dm.countContext ? iQ(Dm.countContext, um) : Gm
+          message: WU,
+          details: zU,
+          instance: vU === FU.$.PresentationStateFull ? (0, ZU.b)(AU) : null !== (hU = null === VU || void 0 === VU ? void 0 : VU.instance) && void 0 !== hU ? hU : aE(vU, AU, cU),
+          countContext: null !== VU && void 0 !== VU && VU.countContext ? wa(VU.countContext, bU) : xU
         })
       }
     }
 
-    function iQ(mm, xm) {
-      const Qm = {
-          ...mm
+    function wa(UU, pU) {
+      const aU = {
+          ...UU
         },
-        am = "link_read" === mm.twinsCall ? (0, Tm.U)(xm) : null;
-      return null !== am && (Qm.twinsProgram = am), WQ(Qm)
+        EU = "link_read" === UU.twinsCall ? (0, PU.X)(pU) : null;
+      return null !== EU && (aU.twinsProgram = EU), Oa(aU)
     }
 
-    function WQ(mm) {
-      const xm = (0, cm.f)();
-      return null !== xm && (mm.gpuFamily = xm), mm
+    function Oa(UU) {
+      const pU = (0, hU.i)();
+      return null !== pU && (UU.gpuFamily = pU), UU
     }
 
-    function jQ(mm) {
-      if (mm !== Sm.R.AudioUnknownSound && mm !== Sm.R.PresentationClipUnplayable) return !1;
+    function UE(UU) {
+      if (UU !== FU.$.AudioUnknownSound && UU !== FU.$.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: xm,
-        lobbyName: Qm
-      } = (0, Om.e)();
-      return null !== xm && (!!(0, am.g)(xm) || mm === Sm.R.AudioUnknownSound && (0, Xm.i)(xm, Qm))
+        gameNameWithVariation: pU,
+        lobbyName: aU
+      } = (0, XU.b)();
+      return null !== pU && (!!(0, EU.i)(pU) || UU === FU.$.AudioUnknownSound && (0, cU.k)(pU, aU))
     }
 
-    function qQ(mm, xm) {
-      if (mm !== Sm.R.RenderDeviceLost) return;
-      const Qm = xm >>> Sm.Z.LINKS_IN_FLIGHT_SHIFT & Sm.Z.LINKS_IN_FLIGHT_MAX,
-        am = xm >>> Sm.Z.OLDEST_LINK_SHIFT & Sm.Z.OLDEST_LINK_MAX;
+    function pE(UU, pU) {
+      if (UU !== FU.$.RenderDeviceLost) return;
+      const aU = pU >>> FU.gb.LINKS_IN_FLIGHT_SHIFT & FU.gb.LINKS_IN_FLIGHT_MAX,
+        EU = pU >>> FU.gb.OLDEST_LINK_SHIFT & FU.gb.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(Qm),
-        oldestLinkMs: String(am * Sm.Z.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(aU),
+        oldestLinkMs: String(EU * FU.gb.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function zQ(mm, xm, Qm) {
-      if (mm === Sm.R.RenderDeviceLost) return null !== Qm && void 0 !== Qm ? Qm : 0 !== (xm & Sm.Z.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function aE(UU, pU, aU) {
+      if (UU === FU.$.RenderDeviceLost) return null !== aU && void 0 !== aU ? aU : 0 !== (pU & FU.gb.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function LQ(mm, xm) {
-      return mm === Sm.R.JobsHeapGaveUp ? "meshHeap" : (0, Tm.r)(mm, xm) ? "linksReadAfterView" : (0, Tm.k)(mm, xm) ? "linkCensus" : "coreError"
+    function EE(UU, pU) {
+      return UU === FU.$.JobsHeapGaveUp ? "meshHeap" : (0, PU.q)(UU, pU) ? "linksReadAfterView" : (0, PU.k)(UU, pU) ? "linkCensus" : "coreError"
     }
 
-    function CQ(mm) {
-      return (0, tx.h)(mm instanceof Jx.d ? mm.trap : mm, Qx.B, Qx.db)
+    function cE(UU) {
+      return (0, lp.l)(UU instanceof Rp.c ? UU.trap : UU, cp.x, cp.$)
     }
 
-    function RQ(mm, xm, Qm) {
-      return xa(mm, xm, Qm, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function XE(UU, pU, aU) {
+      return sE(UU, pU, aU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function HQ(mm, xm, Qm) {
-      return xa(mm, xm, Qm, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function dE(UU, pU, aU) {
+      return sE(UU, pU, aU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function ma(mm) {
+    function HE(UU) {
       let {
-        kind: xm,
-        panic: Qm,
-        refusedBytes: am
-      } = mm;
-      const Xm = {
-        trapKind: xm
+        kind: pU,
+        panic: aU,
+        refusedBytes: EU
+      } = UU;
+      const cU = {
+        trapKind: pU
       };
-      return null !== Qm && (Xm.panic = (0, tx.f)(Qm)), am > 0 && (Xm.refusedAllocation = String(am)), Xm
+      return null !== aU && (cU.panic = (0, lp.j)(aU)), EU > 0 && (cU.refusedAllocation = String(EU)), cU
     }
 
-    function xa(mm, xm, Qm, am, Xm) {
+    function sE(UU, pU, aU, EU, cU) {
       let {
-        memoryDetails: Om = {},
-        memoryStep: nm
-      } = am;
+        memoryDetails: XU = {},
+        memoryStep: dU
+      } = EU;
       const {
-        code: Ym,
-        details: cm,
-        message: Km
-      } = (0, lm.L)(mm, xm), ym = [];
-      if (Object.assign(cm, (0, Ax.b)(mm.error)), null !== Qm) {
-        Object.assign(cm, ma(Qm)), ym.push((0, tx.l)(Qm.kind, Qm.refusedBytes));
+        code: HU,
+        details: sU,
+        message: hU
+      } = (0, tU.F)(UU, pU), DU = [];
+      if (Object.assign(sU, (0, Fp.b)(UU.error)), null !== aU) {
+        Object.assign(sU, HE(aU)), DU.push((0, lp.m)(aU.kind, aU.refusedBytes));
         const {
-          panic: mm
-        } = Qm;
-        Xm && null !== mm && NQ((() => {
-          ! function(mm, xm) {
-            let {
-              code: Qm,
-              backend: am,
-              clientVersion: Xm
-            } = xm;
-            om || (om = !0, (0, gm.logClientLineFromEveryPage)(Vm, {
-              ...(0, bm.b)(),
-              ...km(mm),
-              code: Qm,
-              backend: am,
-              clientVersion: Xm
-            }))
-          }(mm, {
-            code: Ym,
-            backend: aQ,
-            clientVersion: xm.client
+          panic: UU
+        } = aU;
+        cU && null !== UU && Qa((() => {
+          RU(UU, {
+            code: HU,
+            backend: sa,
+            clientVersion: pU.client
           })
         }))
       }
-      void 0 !== nm && ym.push(`memory=${nm}`);
-      const em = mm.error instanceof aa;
-      return ZQ({
+      void 0 !== dU && DU.push(`memory=${dU}`);
+      const vU = UU.error instanceof DE;
+      return Ia({
         kind: "crash",
-        code: Ym,
-        site: mm.site,
-        fatal: Xm,
-        message: [...ym, Km].join("; "),
+        code: HU,
+        site: UU.site,
+        fatal: cU,
+        message: [...DU, hU].join("; "),
         details: {
-          ...cm,
-          ...Om,
-          ...void 0 === nm ? {} : {
-            memoryStep: nm
+          ...sU,
+          ...XU,
+          ...void 0 === dU ? {} : {
+            memoryStep: dU
           }
         },
-        error: mm.error,
-        screen: em ? Oa("graphicsLost") : void 0 !== nm ? Oa("memory") : Qa(mm.error, Ym)
+        error: UU.error,
+        screen: vU ? AE("graphicsLost") : void 0 !== dU ? AE("memory") : hE(UU.error, HU)
       })
     }
 
-    function Qa(mm, xm) {
-      if (!(mm instanceof Jx.d) && (0, Dx.f)(mm) && (0, Nm.isMobileAndIOS)() && !(0, Um.isDiscordClient)()) return {
-        text: (0, ux.g)({
-          code: xm
-        }, (0, Nm.isMobileApp)(), Nm.featureFlags.useDiscord),
+    function hE(UU, pU) {
+      if (!(UU instanceof Rp.c) && (0, fp.f)(UU) && (0, GU.isMobileAndIOS)() && !(0, LU.isDiscordClient)()) return {
+        text: (0, Wp.k)({
+          code: pU
+        }, (0, GU.isMobileApp)(), GU.featureFlags.useDiscord),
         reload: !0,
         stillBlocked: null
       }
     }
-    class aa extends Error {}
+    class DE extends Error {}
 
-    function Xa(mm, xm, Qm) {
-      var am;
+    function vE(UU, pU, aU) {
+      var EU;
       let {
-        details: Xm = {},
-        stillNone: Om = !1,
-        facts: nm
+        details: cU = {},
+        stillNone: XU = !1,
+        facts: dU
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const gm = Oa(mm, Om);
-      return ZQ({
+      const HU = AE(UU, XU);
+      return Ia({
         kind: "unsupported",
-        code: xm,
-        site: Sx,
+        code: pU,
+        site: xp,
         fatal: !0,
-        message: Qm,
+        message: aU,
         details: {
-          ...Xm,
-          cause: mm,
-          status: xm
+          ...cU,
+          cause: UU,
+          status: pU
         },
-        screen: gm,
-        countContext: nm && UQ(nm, null !== (am = hQ(gm.text)) && void 0 !== am ? am : tQ)
+        screen: HU,
+        countContext: dU && ea(dU, null !== (EU = ja(HU.text)) && void 0 !== EU ? EU : Ra)
       })
     }
 
-    function Oa(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = (0, Vx.b)(),
-        am = (0, ux.A)(mm, Qm),
-        Xm = "noContext" === mm || "graphicsLost" === mm ? (0, ux.r)(mm, Qm) : null;
+    function AE(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aU = (0, Tp.c)(),
+        EU = (0, Wp.z)(UU, aU),
+        cU = "noContext" === UU || "graphicsLost" === UU ? (0, Wp.q)(UU, aU) : null;
       return {
-        text: xm && "noContext" === mm ? (0, ux.r)(mm, Qm) : am,
-        reload: "general:tryAgain" === am.confirm,
-        stillBlocked: Xm
+        text: pU && "noContext" === UU ? (0, Wp.q)(UU, aU) : EU,
+        reload: "general:tryAgain" === EU.confirm,
+        stillBlocked: cU
       }
     }
 
-    function na(mm, xm, Qm, am, Xm) {
-      return ZQ({
+    function nE(UU, pU, aU, EU, cU) {
+      return Ia({
         kind: "recovered",
-        code: "reprobed" === mm ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: Sx,
+        code: "reprobed" === UU ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: xp,
         fatal: !1,
-        message: Qm,
+        message: aU,
         details: {
-          ...am,
-          decline: xm,
-          step: mm
+          ...EU,
+          decline: pU,
+          step: UU
         },
-        countContext: UQ(Xm, tQ)
+        countContext: ea(cU, Ra)
       })
     }
-    const ga = 9;
+    const ME = 9;
 
-    function Ya(mm) {
-      const xm = "recovered" === mm.outcome ? "recovered" : "gave_up",
-        Qm = "load" === mm.step ? `wasm_load_${xm}${mm.oom?"_oom":""}` : `no_context_${xm}`;
-      return "recovered" === mm.outcome ? `${Qm}_t${Math.min(mm.tries,ga)}` : "load" === mm.step ? `${Qm}_${mm.stage}` : Qm
+    function KE(UU) {
+      const pU = "recovered" === UU.outcome ? "recovered" : "gave_up",
+        aU = "load" === UU.step ? `wasm_load_${pU}${UU.oom?"_oom":""}` : `no_context_${pU}`;
+      return "recovered" === UU.outcome ? `${aU}_t${Math.min(UU.tries,ME)}` : "load" === UU.step ? `${aU}_${UU.stage}` : aU
     }
 
-    function va(mm) {
+    function VE(UU) {
       const {
-        step: xm,
-        outcome: Qm,
-        tries: am,
-        detail: Xm,
-        details: Om = {}
-      } = mm, nm = "load" === mm.step ? {
-        stage: mm.stage,
-        ...mm.oom ? {
+        step: pU,
+        outcome: aU,
+        tries: EU,
+        detail: cU,
+        details: XU = {}
+      } = UU, dU = "load" === UU.step ? {
+        stage: UU.stage,
+        ...UU.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return ZQ({
+      return Ia({
         kind: "recovered",
-        code: Ya(mm),
-        site: Sx,
+        code: KE(UU),
+        site: xp,
         fatal: !1,
-        message: Xm,
+        message: cU,
         details: {
-          ...Om,
-          step: xm,
-          outcome: Qm,
-          tries: String(am),
-          ...nm
+          ...XU,
+          step: pU,
+          outcome: aU,
+          tries: String(EU),
+          ...dU
         },
-        countContext: "noContext" === mm.step ? UQ(mm.facts, tQ) : void 0
+        countContext: "noContext" === UU.step ? ea(UU.facts, Ra) : void 0
       })
     }
 
-    function ca(mm, xm) {
-      const Qm = () => {
-        ZQ({
+    function bE(UU, pU) {
+      const aU = () => {
+        Ia({
           kind: "gpuRefused",
-          code: `WEBGPU-uncaught-${mm}`,
-          site: lx,
+          code: `WEBGPU-uncaught-${UU}`,
+          site: kp,
           fatal: !1,
-          message: `WebGPU error no scope caught, place ${xm}`,
-          countContext: WQ({})
+          message: `WebGPU error no scope caught, place ${pU}`,
+          countContext: Oa({})
         })
       };
-      null === (0, pm.s)() ? (0, pm.j)(Qm) : Qm()
+      null === (0, QU.x)() ? (0, QU.q)(aU) : aU()
     }
 
-    function Ka(mm) {
-      return ZQ({
+    function CE(UU) {
+      return Ia({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: px,
+        site: yp,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: mm.join(",")
+          limits: UU.join(",")
         }
       })
     }
 
-    function ya(mm) {
-      return ZQ({
+    function rE(UU) {
+      return Ia({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: Sx,
+        site: xp,
         fatal: !1,
-        message: mm
+        message: UU
       })
     }
 
-    function ea(mm, xm) {
-      if ((0, yx.e)((0, pm.s)())) {
+    function TE(UU, pU) {
+      if ((0, Kp.d)((0, QU.x)())) {
         const {
-          game: Qm,
-          plain: am,
-          webgl1: Xm
-        } = bx(mm, xm);
-        ba("gl_open_probe", `${"webgl"===mm?"first version ":""}game options ${Qm}, plain ${am}, first version ${Xm}`)
+          game: aU,
+          plain: EU,
+          webgl1: cU
+        } = rp(UU, pU);
+        WE("gl_open_probe", `${"webgl"===UU?"first version ":""}game options ${aU}, plain ${EU}, first version ${cU}`)
       }
     }
 
-    function Fa() {
-      const mm = (0, yx.k)((0, pm.s)());
-      null !== mm && ba("gl_open_back", `${mm.how}, ${mm.after}`)
+    function fE() {
+      const UU = (0, Kp.j)((0, QU.x)());
+      null !== UU && WE("gl_open_back", `${UU.how}, ${UU.after}`)
     }
 
-    function ba(mm, xm) {
-      ZQ({
+    function WE(UU, pU) {
+      Ia({
         kind: "glOpenMeasure",
-        code: mm,
-        site: Sx,
+        code: UU,
+        site: xp,
         fatal: !1,
-        message: xm
+        message: pU
       })
     }
-    const Va = "reload=wasm";
+    const qE = "reload=wasm";
 
-    function Da(mm, xm, Qm) {
-      return ZQ({
+    function lE(UU, pU, aU) {
+      return Ia({
         kind: "unsupported",
-        code: xm,
-        site: Sx,
+        code: pU,
+        site: xp,
         fatal: !1,
-        message: [Va, Qm].join("; "),
+        message: [qE, aU].join("; "),
         details: {
-          cause: mm,
-          status: xm,
+          cause: UU,
+          status: pU,
           fallback: "wasmReload"
         }
       })
     }
 
-    function ua() {
+    function RE() {
       const {
-        code: mm,
-        message: xm
-      } = Px.c;
-      return ZQ({
+        code: UU,
+        message: pU
+      } = qp.b;
+      return Ia({
         kind: "unstreamedLoad",
-        code: mm,
-        site: Sx,
+        code: UU,
+        site: xp,
         fatal: !1,
-        message: xm
+        message: pU
       })
     }
-    class Pa extends Error {
+    class FE extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function ta(mm) {
-      return mm instanceof Hm.m ? 0 === mm.code ? "JOIN-matchmake" : `JOIN-${mm.code}` : mm instanceof Hm.d ? 0 === mm.code ? `JOIN-${mm.stage}` : `JOIN-${mm.stage}-${mm.code}` : mm instanceof jm.b ? "JOIN-gameCode" : mm instanceof Pa ? "JOIN-turnstilePage" : mm instanceof Hm.y ? "JOIN-trafficCheck" : mm instanceof Em.h ? "JOIN-timeout" : "JOIN-network"
+    function PE(UU) {
+      return UU instanceof pp.q ? 0 === UU.code ? "JOIN-matchmake" : `JOIN-${UU.code}` : UU instanceof pp.d ? 0 === UU.code ? `JOIN-${UU.stage}` : `JOIN-${UU.stage}-${UU.code}` : UU instanceof oU.d ? "JOIN-gameCode" : UU instanceof FE ? "JOIN-turnstilePage" : UU instanceof pp.z ? "JOIN-trafficCheck" : UU instanceof jU.D ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Ja(mm, xm) {
-      const Qm = (0, Ax.d)(mm),
-        am = {
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function IE(UU, pU) {
+      const aU = (0, Fp.h)(UU),
+        EU = {
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         },
-        Xm = mm instanceof Pa ? {
-          text: (0, ux.v)(),
+        cU = UU instanceof FE ? {
+          text: (0, Wp.u)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        Om = (0, mx.f)(mm),
-        nm = "expected" !== Om;
-      return ZQ({
+        XU = (0, ap.f)(UU),
+        dU = "expected" !== XU;
+      return Ia({
         kind: "join",
-        code: ta(mm),
-        site: Tx,
+        code: PE(UU),
+        site: zp,
         fatal: !0,
-        message: Qm,
-        details: am,
-        error: mm,
-        screen: Xm,
-        toTransport: nm,
-        instance: Om
+        message: aU,
+        details: EU,
+        error: UU,
+        screen: cU,
+        toTransport: dU,
+        instance: XU
       })
     }
 
-    function Aa(mm, xm, Qm) {
-      var am;
-      const Xm = (0, mx.f)(mm),
-        Om = {
-          cause: (mm instanceof Hm.d || mm instanceof Hm.m) && null !== (am = mm.serverText) && void 0 !== am ? am : "",
-          sinceJoinStart: (0, Im.e)(Qm.sinceJoinStartMs),
-          game: Qm.game,
-          ...(0, Im.j)(),
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function ZE(UU, pU, aU) {
+      var EU;
+      const cU = (0, ap.f)(UU),
+        XU = {
+          cause: (UU instanceof pp.d || UU instanceof pp.q) && null !== (EU = UU.serverText) && void 0 !== EU ? EU : "",
+          sinceJoinStart: (0, iU.d)(aU.sinceJoinStartMs),
+          game: aU.game,
+          ...(0, iU.k)(),
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         };
-      return ZQ({
+      return Ia({
         kind: "pageJoin",
-        code: ta(mm),
-        site: Tx,
+        code: PE(UU),
+        site: zp,
         fatal: !1,
-        message: (0, Ax.d)(mm),
-        details: Om,
-        error: mm,
-        toTransport: "unrecognised" === Xm,
-        instance: Xm
+        message: (0, Fp.h)(UU),
+        details: XU,
+        error: UU,
+        toTransport: "unrecognised" === cU,
+        instance: cU
       })
     }
-    const Za = {
+    const xE = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1396,893 +1432,882 @@ export const modules = {
       }
     };
 
-    function ka(mm, xm) {
+    function zE(UU, pU) {
       let {
-        unused: Qm,
-        answered: am,
-        xJ: Xm
-      } = mm;
+        unused: aU,
+        answered: EU,
+        zC: cU
+      } = UU;
       const {
-        code: Om,
-        message: nm
-      } = Za[Qm], gm = {
-        unused: Qm,
-        answered: String(am),
-        xJ: String(Xm),
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+        code: XU,
+        message: dU
+      } = xE[aU], HU = {
+        unused: aU,
+        answered: String(EU),
+        zC: String(cU),
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "seat",
-        code: Om,
-        site: Tx,
+        code: XU,
+        site: zp,
         fatal: !1,
-        message: nm,
-        details: gm
+        message: dU,
+        details: HU
       })
     }
 
-    function oa(mm, xm, Qm) {
-      var am;
-      let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (am = mm.name) && void 0 !== am ? am : String(mm.code);
-      const Om = {
-          closeCode: String(mm.code),
-          recognised: String(null !== mm.name),
-          closeReason: Qm.closeReason,
-          sinceJoined: (0, Im.e)(Qm.sinceJoinedMs),
-          game: Qm.game,
-          ...(0, Im.j)(),
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function BE(UU, pU, aU) {
+      var EU;
+      let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (EU = UU.name) && void 0 !== EU ? EU : String(UU.code);
+      const XU = {
+          closeCode: String(UU.code),
+          recognised: String(null !== UU.name),
+          closeReason: aU.closeReason,
+          sinceJoined: (0, iU.d)(aU.sinceJoinedMs),
+          game: aU.game,
+          ...(0, iU.k)(),
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         },
-        nm = null === mm.name && !(0, Im.h)(mm.code);
-      return ZQ({
+        dU = null === UU.name && !(0, iU.g)(UU.code);
+      return Ia({
         kind: "disconnect",
-        code: Xm,
-        site: rx,
+        code: cU,
+        site: Bp,
         fatal: !1,
         message: "Left room",
-        details: Om,
-        toTransport: nm
+        details: XU,
+        toTransport: dU
       })
     }
 
-    function Sa(mm, xm) {
-      const Qm = {
-        ...(0, sm.C)(mm),
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+    function uE(UU, pU) {
+      const aU = {
+        ...(0, xU.z)(UU),
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "disconnect",
-        code: `reconnect-${(0,sm.z)(mm)}`,
-        site: Tx,
+        code: `reconnect-${(0,xU.x)(UU)}`,
+        site: zp,
         fatal: !1,
         message: "Reconnect failed",
-        details: Qm
+        details: aU
       })
     }
 
-    function Ta(mm) {
-      return mm.error instanceof ax.e ? `MODEL-${mm.error.status}` : mm.error instanceof Xx.l ? "MODEL-ring" : "MODEL-network"
+    function YE(UU) {
+      return UU.error instanceof Xp.i ? `MODEL-${UU.error.status}` : UU.error instanceof dp.i ? "MODEL-ring" : "MODEL-network"
     }
 
-    function ra(mm, xm) {
-      const Qm = Ta(mm),
-        am = `model file ${mm.file} ${mm.startup?"(startup) ":""}could not load`,
-        Xm = {
-          file: String(mm.file),
-          url: mm.url,
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function NE(UU, pU) {
+      const aU = YE(UU),
+        EU = `model file ${UU.file} ${UU.startup?"(startup) ":""}could not load`,
+        cU = {
+          file: String(UU.file),
+          url: UU.url,
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         };
-      return ZQ({
-        kind: mm.startup ? "model" : "modelLate",
-        code: Qm,
-        site: dx,
-        fatal: mm.startup,
-        message: am,
-        details: Xm,
-        error: mm.error
+      return Ia({
+        kind: UU.startup ? "model" : "modelLate",
+        code: aU,
+        site: Yp,
+        fatal: UU.startup,
+        message: EU,
+        details: cU,
+        error: UU.error
       })
     }
 
-    function da(mm, xm) {
-      const Qm = {
-          file: String(mm.file),
-          url: mm.url,
-          failed: mm.kind,
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function LE(UU, pU) {
+      const aU = {
+          file: String(UU.file),
+          url: UU.url,
+          failed: UU.kind,
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         },
-        [am, Xm] = mm.came ? ["MODEL-heldCame", "a model file that would not download came after all"] : ["MODEL-held", "a model file would not download: asking for it more rarely"];
-      return ZQ({
+        [EU, cU] = UU.came ? ["MODEL-heldCame", "a model file that would not download came after all"] : ["MODEL-held", "a model file would not download: asking for it more rarely"];
+      return Ia({
         kind: "recovered",
-        code: am,
-        site: dx,
+        code: EU,
+        site: Yp,
         fatal: !1,
-        message: Xm,
-        details: Qm
+        message: cU,
+        details: aU
       })
     }
 
-    function sa(mm, xm) {
-      const Qm = {
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+    function GE(UU, pU) {
+      const aU = {
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: sx,
+        site: Np,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: Qm,
-        error: mm
+        details: aU,
+        error: UU
       })
     }
 
-    function Ga(mm, xm, Qm) {
-      const am = {
-        delayMs: String(xm),
-        wasmBuild: Qm.wasm,
-        clientVersion: Qm.client
+    function SE(UU, pU, aU) {
+      const EU = {
+        delayMs: String(pU),
+        wasmBuild: aU.wasm,
+        clientVersion: aU.client
       };
-      mm instanceof ax.e && (am.status = String(mm.status));
-      return ZQ({
+      UU instanceof Xp.i && (EU.status = String(UU.status));
+      return Ia({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: sx,
+        site: Np,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: am,
-        error: mm
+        details: EU,
+        error: UU
       })
     }
 
-    function fa(mm, xm) {
-      const Qm = {
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+    function iE(UU, pU) {
+      const aU = {
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: lm.H,
+        site: tU.A,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: Qm,
-        error: mm
+        details: aU,
+        error: UU
       })
     }
 
-    function ha(mm, xm) {
-      const Qm = {
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+    function jE(UU, pU) {
+      const aU = {
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: wx,
+        site: ep,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: Qm,
-        error: mm
+        details: aU,
+        error: UU
       })
     }
 
-    function Ua(mm, xm, Qm, am) {
-      const Xm = {
-        wasmBuild: am.wasm,
-        clientVersion: am.client
+    function eE(UU, pU, aU, EU) {
+      const cU = {
+        wasmBuild: EU.wasm,
+        clientVersion: EU.client
       };
-      return ZQ({
+      return Ia({
         kind: "texturePackKeptOut",
-        code: (0, em.e)("wasm", mm, xm),
-        site: Ix,
+        code: (0, AU.h)("wasm", UU, pU),
+        site: Qp,
         fatal: !1,
-        message: xm.detail,
-        details: Xm,
-        error: Qm
+        message: pU.detail,
+        details: cU,
+        error: aU
       })
     }
 
-    function Na(mm, xm) {
+    function QE(UU, pU) {
       const {
-        frames: Qm,
-        acks: am,
-        mask: Xm,
-        outcome: Om
-      } = mm, nm = {
-        frames: String(Qm),
-        acks: String(am),
-        mask: String(Xm),
-        outcome: null !== Om && void 0 !== Om ? Om : "resynced",
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+        frames: aU,
+        acks: EU,
+        mask: cU,
+        outcome: XU
+      } = UU, dU = {
+        frames: String(aU),
+        acks: String(EU),
+        mask: String(cU),
+        outcome: null !== XU && void 0 !== XU ? XU : "resynced",
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "recovered",
-        code: "rejoined" === Om ? "CORE-eventOverflowRejoin" : "failed" === Om ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: Ux,
+        code: "rejoined" === XU ? "CORE-eventOverflowRejoin" : "failed" === XU ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: ip,
         fatal: !1,
-        message: `the event buffer refused records in ${Qm} frames`,
-        details: nm
+        message: `the event buffer refused records in ${aU} frames`,
+        details: dU
       })
     }
 
-    function wa(mm, xm, Qm) {
-      return ZQ({
+    function tE(UU, pU, aU) {
+      return Ia({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: mm,
+        site: UU,
         fatal: !1,
-        message: `a ${mm} worker was lost`,
+        message: `a ${UU} worker was lost`,
         details: {
-          reason: xm,
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+          reason: pU,
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         }
       })
     }
 
-    function Ia(mm, xm, Qm, am) {
-      const Xm = {
-          reason: mm,
-          pageBuild: am.build,
-          pageAgeMin: String(Math.floor(am.ageMs / 6e4)),
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+    function JE(UU, pU, aU, EU) {
+      const cU = {
+          reason: UU,
+          pageBuild: EU.build,
+          pageAgeMin: String(Math.floor(EU.ageMs / 6e4)),
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         },
-        Om = xm ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return ZQ({
+        XU = pU ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return Ia({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: lm.H,
+        site: tU.A,
         fatal: !1,
-        message: Om,
-        details: Xm
+        message: XU,
+        details: cU
       })
     }
-    const Ea = ["first", "second", "third", "fourth"];
+    const yE = ["first", "second", "third", "fourth"];
 
-    function Ba(mm, xm, Qm, am) {
-      var Xm;
-      const Om = (0, tx.l)(mm.kind, mm.refusedBytes),
-        nm = {
-          ...ma(mm),
-          wasmMemoryMiB: String(Math.floor(mm.memoryBytes / 2 ** 20)),
-          errorCount: String(xm)
+    function kE(UU, pU, aU, EU) {
+      var cU;
+      const XU = (0, lp.m)(UU.kind, UU.refusedBytes),
+        dU = {
+          ...HE(UU),
+          wasmMemoryMiB: String(Math.floor(UU.memoryBytes / 2 ** 20)),
+          errorCount: String(pU)
         },
-        gm = {
-          ...nm,
-          wasmBuild: am.wasm,
-          clientVersion: am.client
+        HU = {
+          ...dU,
+          wasmBuild: EU.wasm,
+          clientVersion: EU.client
         },
-        Ym = null !== (Xm = Ea[xm - 1]) && void 0 !== Xm ? Xm : "later";
-      return ZQ({
+        sU = null !== (cU = yE[pU - 1]) && void 0 !== cU ? cU : "later";
+      return Ia({
         kind: "recovered",
         code: "CORE-worldgenWorkerTrapped",
-        site: lm.H,
+        site: tU.A,
         fatal: !1,
-        message: `${Om}; a world-gen worker trapped, the page's ${Ym}: ${Qm?"restarted":"chunks come whole"}`,
-        details: gm,
-        instance: String(xm),
-        countContext: nm
+        message: `${XU}; a world-gen worker trapped, the page's ${sU}: ${aU?"restarted":"chunks come whole"}`,
+        details: HU,
+        instance: String(pU),
+        countContext: dU
       })
     }
 
-    function pa(mm, xm, Qm) {
-      const am = {
-        wasmBuild: Qm.wasm,
-        clientVersion: Qm.client
+    function oE(UU, pU, aU) {
+      const EU = {
+        wasmBuild: aU.wasm,
+        clientVersion: aU.client
       };
-      return ZQ({
+      return Ia({
         kind: "recovered",
-        code: mm,
-        site: lm.n,
+        code: UU,
+        site: tU.j,
         fatal: !1,
-        message: xm,
-        details: am
+        message: pU,
+        details: EU
       })
     }
 
-    function la(mm, xm) {
-      const Qm = {
-        lastReason: mm,
-        wasmBuild: xm.wasm,
-        clientVersion: xm.client
+    function gE(UU, pU) {
+      const aU = {
+        lastReason: UU,
+        wasmBuild: pU.wasm,
+        clientVersion: pU.client
       };
-      return ZQ({
+      return Ia({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: lm.H,
+        site: tU.A,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: Qm
+        details: aU
       })
     }
 
-    function Ma(mm, xm, Qm) {
-      return ZQ({
+    function mE(UU, pU, aU) {
+      return Ia({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: lm.k,
+        site: tU.i,
         fatal: !1,
-        message: `${(0,xx.l)(mm)}: the session shed load`,
+        message: `${(0,Ep.q)(UU)}: the session shed load`,
         details: {
-          cause: mm,
-          ...xm,
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+          cause: UU,
+          ...pU,
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         }
       })
     }
 
-    function ia(mm, xm, Qm, am) {
-      var Xm, Om;
+    function wE(UU, pU, aU, EU) {
+      var cU, XU;
       return {
-        game: mm,
-        cause: xm,
-        census: null === Qm ? "none" : JSON.stringify(Qm),
-        gpu: null !== (Xm = null === (Om = (0, wm.v)()) || void 0 === Om ? void 0 : Om.renderer) && void 0 !== Xm ? Xm : "",
-        browser: (0, Tm.J)(),
-        wasmBuild: am.wasm,
-        clientVersion: am.client
+        game: UU,
+        cause: pU,
+        census: null === aU ? "none" : JSON.stringify(aU),
+        gpu: null !== (cU = null === (XU = (0, SU.u)()) || void 0 === XU ? void 0 : XU.renderer) && void 0 !== cU ? cU : "",
+        browser: (0, PU.J)(),
+        wasmBuild: EU.wasm,
+        clientVersion: EU.client
       }
     }
 
-    function Wa(mm, xm, Qm, am, Xm) {
-      const Om = (0, Tm.L)(),
-        nm = WQ(function(mm) {
-          const {
-            connection: xm,
-            sinceServerMessageMs: Qm,
-            chunks: am,
-            worldgen: Xm,
-            worldgenWaiting: Om
-          } = mm, {
-            pingSentId: nm,
-            pingIdAtJoin: gm,
-            wsBufferedBytes: Ym,
-            netOutDropped: cm,
-            bytesReceived: Km,
-            sinceJoinMs: ym
-          } = mm, em = null !== mm.pingAnswered && mm.pingAnswered.id > gm ? mm.pingAnswered : null, Fm = [xm, vx(Qm, nx), vx(null === am || void 0 === am ? void 0 : am.received), vx(null === am || void 0 === am ? void 0 : am.bQ), vx(null === am || void 0 === am ? void 0 : am.stored), Xm, vx(Om), vx(null === am || void 0 === am ? void 0 : am.generated)], bm = [vx(nm - gm), vx(null === em ? null : em.id - gm), vx(null === em || void 0 === em ? void 0 : em.roundTripMs, nx), vx(Ym, gx), vx(cm), vx(Km, Yx), vx(ym, nx), vx(null === am || void 0 === am ? void 0 : am.requestsWaiting), vx(0 === (null === am || void 0 === am ? void 0 : am.requestsWaiting) ? null : null === am || void 0 === am ? void 0 : am.oldestRequestMs, nx)];
-          return {
-            loadState: Fm.join(":"),
-            loadLink: bm.join(":")
-          }
-        }(am)),
-        gm = {
-          ...ia(mm, xm, Qm, Xm),
-          renderWarned: String(Om),
-          ...nm
+    function OE(UU, pU, aU, EU, cU) {
+      const XU = (0, PU.M)(),
+        dU = Oa(Ap(EU)),
+        HU = {
+          ...wE(UU, pU, aU, cU),
+          renderWarned: String(XU),
+          ...dU
         },
-        Ym = `first view drew no whole terrain in ${cx.g/1e3} s, ${xm}${Om?", render warned":""}`;
-      return ZQ({
+        sU = `first view drew no whole terrain in ${np.c/1e3} s, ${pU}${XU?", render warned":""}`;
+      return Ia({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: Ex,
+        site: tp,
         fatal: !1,
-        message: Ym,
-        details: gm,
-        countContext: nm
+        message: sU,
+        details: HU,
+        countContext: dU
       })
     }
 
-    function ja(mm, xm, Qm, am, Xm) {
-      const Om = {
-          ...ia(mm, Qm.cause, am, Xm),
-          waitedMs: String(Math.round(xm.waitedMs)),
-          visibleMs: String(Math.round(xm.visibleMs)),
-          drawnMs: String(Math.round(xm.drawnMs)),
-          frames: String(xm.frames),
-          renderPending: String(Qm.renderPending),
-          viewWait: null === Qm.wait ? "none" : Qm.wait.slice(0, 6).join(",")
+    function Uc(UU, pU, aU, EU, cU) {
+      const XU = {
+          ...wE(UU, aU.cause, EU, cU),
+          waitedMs: String(Math.round(pU.waitedMs)),
+          visibleMs: String(Math.round(pU.visibleMs)),
+          drawnMs: String(Math.round(pU.drawnMs)),
+          frames: String(pU.frames),
+          renderPending: String(aU.renderPending),
+          viewWait: null === aU.wait ? "none" : aU.wait.slice(0, 6).join(",")
         },
-        nm = (0, Mm.h)(xm, Qm);
-      return ZQ({
+        dU = (0, JU.i)(pU, aU);
+      return Ia({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: Ex,
+        site: tp,
         fatal: !1,
-        message: nm,
-        details: Om
+        message: dU,
+        details: XU
       })
     }
 
-    function qa(mm, xm, Qm, am) {
-      var Xm, Om;
-      const nm = {
-          game: mm,
-          step: xm.step,
-          end: xm.end,
-          matchmaking: String(Qm.matchmaking),
-          pack: String(Qm.pack),
-          videoAd: Qm.videoAd,
-          stepVisibleMs: String(Math.round(xm.stepVisibleMs)),
-          visibleMs: String(Math.round(xm.visibleMs)),
-          stepWaitedMs: String(Math.round(xm.stepWaitedMs)),
-          waitedMs: String(Math.round(xm.waitedMs)),
-          hides: String(xm.hides),
-          seenMs: String(Math.round(xm.seenMs)),
-          rafs: String(xm.rafs),
-          timers: String(xm.timers),
-          timerGapMs: String(Math.round(xm.timerGapMs)),
-          gpu: null !== (Xm = null === (Om = (0, wm.v)()) || void 0 === Om ? void 0 : Om.renderer) && void 0 !== Xm ? Xm : "",
-          browser: (0, Tm.J)(),
-          wasmBuild: am.wasm,
-          clientVersion: am.client
+    function pc(UU, pU, aU, EU) {
+      var cU, XU;
+      const dU = {
+          game: UU,
+          step: pU.step,
+          end: pU.end,
+          matchmaking: String(aU.matchmaking),
+          pack: String(aU.pack),
+          videoAd: aU.videoAd,
+          stepVisibleMs: String(Math.round(pU.stepVisibleMs)),
+          visibleMs: String(Math.round(pU.visibleMs)),
+          stepWaitedMs: String(Math.round(pU.stepWaitedMs)),
+          waitedMs: String(Math.round(pU.waitedMs)),
+          hides: String(pU.hides),
+          seenMs: String(Math.round(pU.seenMs)),
+          rafs: String(pU.rafs),
+          timers: String(pU.timers),
+          timerGapMs: String(Math.round(pU.timerGapMs)),
+          gpu: null !== (cU = null === (XU = (0, SU.u)()) || void 0 === XU ? void 0 : XU.renderer) && void 0 !== cU ? cU : "",
+          browser: (0, PU.J)(),
+          wasmBuild: EU.wasm,
+          clientVersion: EU.client
         },
-        gm = (0, im.h)(xm, Qm);
-      return ZQ({
+        HU = (0, yU.d)(pU, aU);
+      return Ia({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: Ex,
+        site: tp,
         fatal: !1,
-        message: gm,
-        details: nm
+        message: HU,
+        details: dU
       })
     }
 
-    function za(mm, xm, Qm, am, Xm) {
-      let Om = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      const nm = fm(),
-        gm = function(mm, xm, Qm, am, Xm) {
-          const Om = null === xm ? "untimed" : `${Math.round(xm)} ms`;
-          return (0, Gm.n)(`${Gm.f}${Qm}, gpu ${(0,rm.e)(Xm)}, blocking ${Om}, drawn ${Math.round(mm)} ms apart, timers ${am.timers}, timer gap ${Math.round(am.longestGapMs)} ms`)
-        }(mm, xm, Qm, am, nm),
-        Ym = {
-          gpuModel: nm,
-          wasmBuild: Xm.wasm,
-          clientVersion: Xm.client,
-          ...(0, Gm.j)(Om)
+    function ac(UU, pU, aU, EU, cU) {
+      let XU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      const dU = BU(),
+        HU = uU(UU, pU, aU, EU, dU),
+        sU = {
+          gpuModel: dU,
+          wasmBuild: cU.wasm,
+          clientVersion: cU.client,
+          ...(0, zU.m)(XU)
         };
-      return ZQ({
+      return Ia({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: Bx,
+        site: Jp,
         fatal: !1,
-        message: gm,
-        details: Ym
+        message: HU,
+        details: sU
       })
     }
 
-    function La(mm, xm, Qm, am) {
-      const Xm = fm(),
-        Om = function(mm, xm, Qm) {
-          return `frozen before the picture, ${xm}, gpu ${(0,rm.e)(Qm)}, for ${Math.round(mm)} ms`
-        }(mm, xm, Xm),
-        nm = {
-          gpuModel: Xm,
-          wasmBuild: am.wasm,
-          clientVersion: am.client,
-          ...(0, Gm.j)(Qm)
+    function Ec(UU, pU, aU, EU) {
+      const cU = BU(),
+        XU = YU(UU, pU, cU),
+        dU = {
+          gpuModel: cU,
+          wasmBuild: EU.wasm,
+          clientVersion: EU.client,
+          ...(0, zU.m)(aU),
+          ...(0, zU.o)(aU)
         };
-      return ZQ({
+      return Ia({
         kind: "prePictureStall",
         code: "CORE-prePictureStall",
-        site: Bx,
+        site: Jp,
         fatal: !1,
-        message: Om,
-        details: nm
+        message: XU,
+        details: dU
       })
     }
-    const Ca = "pixel_n_change";
+    const cc = "pixel_n_change";
 
-    function Ra(mm, xm, Qm, am) {
-      const Xm = "CORE-pixelNChange";
-      (0, gm.logClientMeasurement)(Ca, am, {
-        ...Qm,
-        code: Xm,
-        message: xm
+    function Xc(UU, pU, aU, EU) {
+      const cU = "CORE-pixelNChange";
+      (0, HU.logClientMeasurement)(cc, EU, {
+        ...aU,
+        code: cU,
+        message: pU
       });
-      const Om = {
-        ...Qm,
-        ...Object.fromEntries(Object.entries(am).map((mm => {
-          let [xm, Qm] = mm;
-          return [xm, String(Qm)]
+      const XU = {
+        ...aU,
+        ...Object.fromEntries(Object.entries(EU).map((UU => {
+          let [pU, aU] = UU;
+          return [pU, String(aU)]
         })))
       };
-      return ZQ({
+      return Ia({
         kind: "pixelNChange",
-        code: Xm,
-        site: ix,
+        code: cU,
+        site: gp,
         fatal: !1,
-        message: xm,
-        details: Om,
-        instance: mm,
+        message: pU,
+        details: XU,
+        instance: UU,
         toTransport: !1
       })
     }
 
-    function Ha(mm, xm) {
-      const Qm = `the quality steps threw at ${mm}: ${(0,Ax.d)(xm)}`;
-      return ZQ({
+    function dc(UU, pU) {
+      const aU = `the quality steps threw at ${UU}: ${(0,Fp.h)(pU)}`;
+      return Ia({
         kind: "recovered",
         code: "CORE-qualityStepsThrew",
-        site: ix,
+        site: gp,
         fatal: !1,
-        message: Qm,
+        message: aU,
         details: {
-          at: mm
+          at: UU
         },
-        error: xm
+        error: pU
       })
     }
 
-    function mX(mm, xm, Qm) {
-      return ZQ({
+    function Hc(UU, pU, aU) {
+      return Ia({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: mm,
+        site: UU,
         fatal: !1,
-        message: `a ${mm} worker did not start`,
+        message: `a ${UU} worker did not start`,
         details: {
-          waitedMs: String(Math.round(xm)),
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+          waitedMs: String(Math.round(pU)),
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         }
       })
     }
 
-    function xX(mm, xm, Qm) {
-      return ZQ({
+    function sc(UU, pU, aU) {
+      return Ia({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: mm,
+        site: UU,
         fatal: !1,
-        message: `the replay's ${mm} failed`,
+        message: `the replay's ${UU} failed`,
         details: {
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         },
-        error: xm
+        error: pU
       })
     }
 
-    function QX(mm, xm) {
-      const Qm = {
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function hc(UU, pU) {
+      const aU = {
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         },
-        am = mm instanceof Error ? mm.message : String(mm);
-      return ZQ({
+        EU = UU instanceof Error ? UU.message : String(UU);
+      return Ia({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: Mx,
+        site: op,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: Qm,
-        instance: am,
-        error: mm
+        details: aU,
+        instance: EU,
+        error: UU
       })
     }
-    const aX = {
+    const Dc = {
       lost: "render device was lost",
       frames_refused: "render device refused a call",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function XX(mm) {
-      if (0 === mm) return "none";
-      const xm = [60, 600, 3600].find((xm => mm < xm));
-      return void 0 === xm ? "ge3600" : `lt${xm}`
+    function vc(UU) {
+      if (0 === UU) return "none";
+      const pU = [60, 600, 3600].find((pU => UU < pU));
+      return void 0 === pU ? "ge3600" : `lt${pU}`
     }
 
-    function OX(mm, xm) {
-      return null === mm ? "unbound" : (0, hm.i)(xm - mm)
+    function Ac(UU, pU) {
+      return null === UU ? "unbound" : (0, NU.d)(pU - UU)
     }
-    const nX = ["first", "second", "third"];
+    const nc = ["first", "second", "third"];
 
-    function gX(mm) {
-      var xm;
-      return `hidden restore ${null!==(xm=nX[mm-1])&&void 0!==xm?xm:(0,rm.e)(String(mm))}`
+    function Mc(UU) {
+      var pU;
+      return `hidden restore ${null!==(pU=nc[UU-1])&&void 0!==pU?pU:(0,IU.c)(String(UU))}`
     }
-    const YX = {
+    const Kc = {
       ground: "ground back",
       empty: "no ground in view",
       joining: "in a join"
     };
 
-    function vX(mm, xm) {
+    function Vc(UU, pU) {
       let {
-        firstFrameMs: Qm,
-        endMs: am,
-        view: Xm
-      } = xm;
-      ZQ({
+        firstFrameMs: aU,
+        endMs: EU,
+        view: cU
+      } = pU;
+      Ia({
         kind: "hiddenRestoreDrew",
-        code: `CORE-hiddenRestoreDrew_s${Math.floor(am/1e3)}`,
-        site: ox,
-        instance: String(mm),
+        code: `CORE-hiddenRestoreDrew_s${Math.floor(EU/1e3)}`,
+        site: Zp,
+        instance: String(UU),
         fatal: !1,
-        message: `${gX(mm)}, ${YX[Xm]}, first frame ${(0,rm.e)(Math.floor(Qm/1e3))}`
+        message: `${Mc(UU)}, ${Kc[cU]}, first frame ${(0,IU.c)(Math.floor(aU/1e3))}`
       })
     }
 
-    function cX(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
-        am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", am > 0 ? gX(am) : "", 0 !== (mm & Sm.Z.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (mm & Sm.Z.LINKS_RUNNING) ? "links running" : "", `frames ${(0,rm.e)(XX(mm&Sm.Z.FRAMES))}`, `up ${(0,rm.e)(OX(xm,Qm))}`].filter(Boolean).join(", ") + (0, Wm.c)() + (0, Wm.k)()
+    function bc(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now(),
+        EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      return [arguments.length > 4 && void 0 !== arguments[4] && arguments[4] ? "light" : "", EU > 0 ? Mc(EU) : "", 0 !== (UU & FU.gb.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (UU & FU.gb.LINKS_RUNNING) ? "links running" : "", `frames ${(0,IU.c)(vc(UU&FU.gb.FRAMES))}`, `up ${(0,IU.c)(Ac(pU,aU))}`].filter(Boolean).join(", ") + (0, kU.b)() + (0, kU.m)()
     }
-    const KX = ", hidden restore fell back: ",
-      yX = ", reloading on webgpu after a hidden gpu process kill";
 
-    function eX(mm, xm, Qm) {
-      const am = "lost" === xm && void 0 !== Qm ? ` (${Qm})` : "";
-      return `the ${mm} ${aX[xm]}${am}`
+    function Cc(UU, pU, aU, EU) {
+      return `: ${UU}, ${pU?"restore lost":"not restored"}, up ${(0,IU.c)(Ac(aU,EU))}`
     }
-    const FX = {
+    const rc = ", hidden restore fell back: ",
+      Tc = ", reloading on webgpu after a hidden gpu process kill";
+
+    function fc(UU, pU, aU) {
+      const EU = "lost" === pU && void 0 !== aU ? ` (${aU})` : "";
+      return `the ${UU} ${Dc[pU]}${EU}`
+    }
+    const Wc = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function bX(mm, xm) {
-      return null !== xm || mm > 0 ? ` hr-${null!==xm&&void 0!==xm?xm:"none"}` : ""
+    function qc(UU, pU) {
+      return null !== pU || UU > 0 ? ` hr-${null!==pU&&void 0!==pU?pU:"none"}` : ""
     }
 
-    function VX(mm, xm, Qm, am) {
-      var Xm;
+    function lc(UU, pU, aU, EU) {
+      var cU;
       let {
-        restoreLost: Om = !1,
-        adapterRemembered: nm = !1,
-        hiddenKillRetry: gm = !1,
-        hiddenRestores: Ym = 0,
-        hiddenRestoreFallback: cm = null
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, Km = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const ym = null === Qm || void 0 === Qm ? void 0 : Qm.message,
-        em = "pipeline_failed" === xm ? xm : Qm instanceof Bm.i ? "timeout" : (0, hm.u)("frames_refused" === xm, "string" === typeof ym ? ym : "", "destroyed" === PX(Qm)),
-        Fm = null === am.boundAtMs ? "unbound" : `up${(0,hm.f)(Km-am.boundAtMs)}`,
-        bm = null === am.adapter ? "no adapter" : (0, hm.q)(am.adapter),
-        Vm = `${!0===am.indirectHangs?" ih":""}${!0===am.restoresSkipped?" nr":""}${Om?" rl":""}${nm?" ar":""}${gm?" hk":""}`,
-        Dm = `${em} ${(0,Bm.l)()?"hidden":"visible"} ${Fm}${Vm}`,
-        um = ` ${bm}${(0,Wm.c)()}${(0,Wm.k)()}`,
-        Pm = `${Dm}${um}`;
-      if ("webgpu" !== mm || "lost" !== xm && "frames_refused" !== xm) return {
-        detail: Pm,
+        restoreLost: XU = !1,
+        adapterRemembered: dU = !1,
+        hiddenKillRetry: HU = !1,
+        hiddenRestores: sU = 0,
+        hiddenRestoreFallback: hU = null
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, DU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const vU = null === aU || void 0 === aU ? void 0 : aU.message,
+        AU = "pipeline_failed" === pU ? pU : aU instanceof eU.f ? "timeout" : (0, NU.k)("frames_refused" === pU, "string" === typeof vU ? vU : "", "destroyed" === Pc(aU)),
+        nU = null === EU.boundAtMs ? "unbound" : `up${(0,NU.c)(DU-EU.boundAtMs)}`,
+        MU = null === EU.adapter ? "no adapter" : (0, NU.g)(EU.adapter),
+        KU = `${!0===EU.indirectHangs?" ih":""}${!0===EU.restoresSkipped?" nr":""}${XU?" rl":""}${dU?" ar":""}${HU?" hk":""}`,
+        VU = `${AU} ${(0,eU.j)()?"hidden":"visible"} ${nU}${KU}`,
+        bU = ` ${MU}${(0,kU.b)()}${(0,kU.m)()}`,
+        CU = `${VU}${bU}`;
+      if ("webgpu" !== UU || "lost" !== pU && "frames_refused" !== pU) return {
+        detail: CU,
         count: void 0
       };
       return {
-        detail: Pm,
+        detail: CU,
         count: {
           errorKind: "render_lost",
-          error: new Error(`${Dm}${bX(Ym,cm)}${um}`),
-          code: (0, hm.D)(em, null !== (Xm = am.boundAtMs) && void 0 !== Xm ? Xm : Km, Km).code,
+          error: new Error(`${VU}${qc(sU,hU)}${bU}`),
+          code: (0, NU.u)(AU, null !== (cU = EU.boundAtMs) && void 0 !== cU ? cU : DU, DU).code,
           fields: {
-            renderBackend: Zx.c.webgpu
+            renderBackend: Pp.d.webgpu
           }
         }
       }
     }
 
-    function DX(mm, xm, Qm) {
+    function Rc(UU, pU, aU) {
       const {
-        count: am
-      } = VX("webgpu", mm, xm, Qm);
-      void 0 !== am && SQ(am)
+        count: EU
+      } = lc("webgpu", UU, pU, aU);
+      void 0 !== EU && ua(EU)
     }
-    const uX = {
+    const Fc = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function PX(mm) {
-      var xm;
-      return null !== (xm = mm instanceof Error ? mm.reason : void 0) && void 0 !== xm ? xm : ""
+    function Pc(UU) {
+      var pU;
+      return null !== (pU = UU instanceof Error ? UU.reason : void 0) && void 0 !== pU ? pU : ""
     }
 
-    function tX(mm, xm, am) {
-      var Xm, Om, nm, gm, Ym;
+    function Ic(UU, pU, EU) {
+      var cU, XU, dU, HU, sU;
       let {
-        from: Km,
-        cause: ym = "lost",
-        restoreLost: em = !1,
-        adapterRemembered: Fm = !1,
-        error: bm,
-        context: Vm = FX,
-        session: Dm = uX,
-        hiddenRestores: um = 0,
-        hiddenKillRetry: Pm = !1,
-        hiddenRestoreFallback: tm = null
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Jm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: DU,
+        cause: vU = "lost",
+        restoreLost: AU = !1,
+        adapterRemembered: nU = !1,
+        error: MU,
+        context: KU = Wc,
+        session: VU = Fc,
+        hiddenRestores: bU = 0,
+        hiddenKillRetry: CU = !1,
+        hiddenRestoreFallback: rU = null
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, TU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: Am,
-        count: Zm
-      } = VX(mm, ym, bm, Vm, {
-        restoreLost: em,
-        adapterRemembered: Fm,
-        hiddenKillRetry: Pm,
-        hiddenRestores: um,
-        hiddenRestoreFallback: tm
-      }, Jm), km = {
-        reloadFrom: null !== Km && void 0 !== Km ? Km : "",
-        losses: String(xm),
-        cause: ym,
-        detail: Am,
-        vendor: null !== (Xm = null === (Om = Vm.adapter) || void 0 === Om ? void 0 : Om.vendor) && void 0 !== Xm ? Xm : "",
-        architecture: null !== (nm = null === (gm = Vm.adapter) || void 0 === gm ? void 0 : gm.architecture) && void 0 !== nm ? nm : "",
-        indirectHangs: String(Vm.indirectHangs),
-        restoresSkipped: String(Vm.restoresSkipped),
-        restoreLost: String(em),
-        adapterRemembered: String(Fm),
-        lossReason: PX(bm),
-        hiddenRestores: String(um),
-        hiddenKillRetry: String(Pm),
-        hiddenRestoreFallback: null !== tm && void 0 !== tm ? tm : "",
-        samples: String(Dm.samples),
-        sunShadows: String(Dm.sunShadows),
-        renderDistance: String(Dm.renderDistance),
-        gpuFamily: null !== (Ym = (0, cm.f)()) && void 0 !== Ym ? Ym : "",
-        browser: (0, Tm.J)(),
-        siteUsed: Um.siteUsed,
-        wasmBuild: am.wasm,
-        clientVersion: am.client
-      }, om = "webgpu" !== mm && void 0 !== Km ? function(mm, xm, Qm, am) {
-        return `: ${mm}, ${xm?"restore lost":"not restored"}, up ${(0,rm.e)(OX(Qm,am))}`
-      }(Km, em, Vm.boundAtMs, Jm) : "", Sm = Pm ? yX : "", dm = null === tm ? "" : `${KX}${tm.replaceAll("_"," ")}`, sm = `${eX(mm,ym)}${om}${dm}${Sm}${(0,Wm.c)()}${(0,Wm.k)()}`, Gm = ZQ({
+        detail: fU,
+        count: WU
+      } = lc(UU, vU, MU, KU, {
+        restoreLost: AU,
+        adapterRemembered: nU,
+        hiddenKillRetry: CU,
+        hiddenRestores: bU,
+        hiddenRestoreFallback: rU
+      }, TU), qU = {
+        reloadFrom: null !== DU && void 0 !== DU ? DU : "",
+        losses: String(pU),
+        cause: vU,
+        detail: fU,
+        vendor: null !== (cU = null === (XU = KU.adapter) || void 0 === XU ? void 0 : XU.vendor) && void 0 !== cU ? cU : "",
+        architecture: null !== (dU = null === (HU = KU.adapter) || void 0 === HU ? void 0 : HU.architecture) && void 0 !== dU ? dU : "",
+        indirectHangs: String(KU.indirectHangs),
+        restoresSkipped: String(KU.restoresSkipped),
+        restoreLost: String(AU),
+        adapterRemembered: String(nU),
+        lossReason: Pc(MU),
+        hiddenRestores: String(bU),
+        hiddenKillRetry: String(CU),
+        hiddenRestoreFallback: null !== rU && void 0 !== rU ? rU : "",
+        samples: String(VU.samples),
+        sunShadows: String(VU.sunShadows),
+        renderDistance: String(VU.renderDistance),
+        gpuFamily: null !== (sU = (0, hU.i)()) && void 0 !== sU ? sU : "",
+        browser: (0, PU.J)(),
+        siteUsed: LU.siteUsed,
+        wasmBuild: EU.wasm,
+        clientVersion: EU.client
+      }, lU = "webgpu" !== UU && void 0 !== DU ? Cc(DU, AU, KU.boundAtMs, TU) : "", RU = CU ? Tc : "", FU = null === rU ? "" : `${rc}${rU.replaceAll("_"," ")}`, IU = `${fc(UU,vU)}${lU}${FU}${RU}${(0,kU.b)()}${(0,kU.m)()}`, ZU = Ia({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: fx,
+        site: Gp,
         fatal: !1,
-        message: sm,
-        details: km,
-        error: bm,
-        countAs: Zm
+        message: IU,
+        details: qU,
+        error: MU,
+        countAs: WU
       });
-      return wQ("ga", (async () => {
+      return ta("ga", (async () => {
         const {
-          logError: xm
-        } = await Promise.resolve().then((() => Qm(6423))), am = `${hm.e["webgpu"===mm?"WebGPU":"WebGL2"]}\n Error: ${Am}`;
-        xm("warning", am), xm("error", am)
-      })), Gm
+          logError: pU
+        } = await Promise.resolve().then((() => aU(6545))), EU = `${NU.b["webgpu"===UU?"WebGPU":"WebGL2"]}\n Error: ${fU}`;
+        pU("warning", EU), pU("error", EU)
+      })), ZU
     }
 
-    function JX(mm, xm) {
-      var Qm, am;
-      const Xm = null === mm.name ? "TEXTURE-sources" : null === mm.url ? "TEXTURE-nourl" : mm.error instanceof Kx.c ? `TEXTURE-${mm.error.status}` : "TEXTURE-network",
-        Om = null === mm.name ? "terrain textures could not load" : `terrain texture ${mm.name} could not load`,
-        nm = {
-          texture: null !== (Qm = mm.name) && void 0 !== Qm ? Qm : "",
-          url: null !== (am = mm.url) && void 0 !== am ? am : "",
-          wasmBuild: xm.wasm,
-          clientVersion: xm.client
+    function Zc(UU, pU) {
+      var aU, EU;
+      const cU = null === UU.name ? "TEXTURE-sources" : null === UU.url ? "TEXTURE-nourl" : UU.error instanceof Mp.e ? `TEXTURE-${UU.error.status}` : "TEXTURE-network",
+        XU = null === UU.name ? "terrain textures could not load" : `terrain texture ${UU.name} could not load`,
+        dU = {
+          texture: null !== (aU = UU.name) && void 0 !== aU ? aU : "",
+          url: null !== (EU = UU.url) && void 0 !== EU ? EU : "",
+          wasmBuild: pU.wasm,
+          clientVersion: pU.client
         };
-      return ZQ({
+      return Ia({
         kind: "terrainTexture",
-        code: Xm,
-        site: lm.E,
+        code: cU,
+        site: tU.y,
         fatal: !1,
-        message: Om,
-        details: nm,
-        error: mm.error
+        message: XU,
+        details: dU,
+        error: UU.error
       })
     }
-    const AX = {
+    const xc = {
       previewAnimations: {
-        site: hx,
+        site: Sp,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: Nx,
+        site: jp,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function ZX(mm, xm, Qm, am) {
+    function zc(UU, pU, aU, EU) {
       const {
-        site: Xm,
-        prefix: Om,
-        name: nm
-      } = AX[mm], {
-        stage: gm,
-        error: Ym
-      } = Qm;
-      return ZQ({
-        kind: mm,
-        code: "decode" === gm ? null === Ym ? `${Om}-decode` : `${Om}-trap` : Ym instanceof ax.e ? `${Om}-${Ym.status}` : `${Om}-network`,
-        site: Xm,
+        site: cU,
+        prefix: XU,
+        name: dU
+      } = xc[UU], {
+        stage: HU,
+        error: sU
+      } = aU;
+      return Ia({
+        kind: UU,
+        code: "decode" === HU ? null === sU ? `${XU}-decode` : `${XU}-trap` : sU instanceof Xp.i ? `${XU}-${sU.status}` : `${XU}-network`,
+        site: cU,
         fatal: !1,
-        message: "decode" === gm ? `${nm} did not decode` : `${nm} could not load`,
+        message: "decode" === HU ? `${dU} did not decode` : `${dU} could not load`,
         details: {
-          url: xm,
-          wasmBuild: am.wasm,
-          clientVersion: am.client
+          url: pU,
+          wasmBuild: EU.wasm,
+          clientVersion: EU.client
         },
-        error: Ym
+        error: sU
       })
     }
-    const kX = "staleBuild";
+    const Bc = "staleBuild";
 
-    function oX(mm, xm, Qm) {
-      const am = {
-          failedSite: mm.site,
-          url: mm.url,
-          from: mm.from,
-          sameBuild: String(mm.from === xm),
-          reloadMs: String(Math.max(0, Date.now() - mm.at)),
-          wasmBuild: Qm.wasm,
-          clientVersion: Qm.client
+    function uc(UU, pU, aU) {
+      const EU = {
+          failedSite: UU.site,
+          url: UU.url,
+          from: UU.from,
+          sameBuild: String(UU.from === pU),
+          reloadMs: String(Math.max(0, Date.now() - UU.at)),
+          wasmBuild: aU.wasm,
+          clientVersion: aU.client
         },
-        Xm = `reloaded into a newer build after ${mm.site} failed to load: ${mm.error}`;
-      return ZQ({
+        cU = `reloaded into a newer build after ${UU.site} failed to load: ${UU.error}`;
+      return Ia({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: kX,
+        site: Bc,
         fatal: !1,
-        message: Xm,
-        details: am
+        message: cU,
+        details: EU
       })
     }
   },
-  42357: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm,
-      c: () => Om,
-      f: () => nm
+  42982: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => sU,
+      f: () => XU,
+      j: () => HU
     });
-    var am = Qm(41929);
-    const Xm = {
+    var EU = aU(42514);
+    const cU = {
       horizontal: 2,
       vertical: 2
     };
 
-    function Om(mm) {
-      return mm()
+    function XU(UU) {
+      return UU()
     }
 
-    function nm(mm, xm) {
-      return null === xm ? mm : {
-        horizontal: Math.min(mm.horizontal, xm.horizontal),
-        vertical: Math.min(mm.vertical, xm.vertical)
+    function dU(UU, pU) {
+      return UU.horizontal < pU.horizontal ? {
+        horizontal: UU.horizontal + 1,
+        vertical: UU.vertical
+      } : UU.vertical < pU.vertical ? {
+        horizontal: UU.horizontal,
+        vertical: UU.vertical + 1
+      } : null
+    }
+
+    function HU(UU, pU) {
+      return null === pU ? UU : {
+        horizontal: Math.min(UU.horizontal, pU.horizontal),
+        vertical: Math.min(UU.vertical, pU.vertical)
       }
     }
-    class gm {
-      constructor(mm, xm, Qm, am) {
-        let Om = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = mm, this.signals = xm, this.clock = Qm, this.onCeiling = am, this.log = Om, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = mm => this.pacing() || this.held ? new Promise(((xm, Qm) => {
+    class sU {
+      constructor(UU, pU, aU, EU) {
+        let XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = UU, this.signals = pU, this.clock = aU, this.onCeiling = EU, this.log = XU, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = UU => this.pacing() || this.held ? new Promise(((pU, aU) => {
           this.queue.push((() => {
-            let am;
+            let EU;
             try {
-              am = mm()
-            } catch (Xm) {
-              am = Promise.reject(Xm)
+              EU = UU()
+            } catch (cU) {
+              EU = Promise.reject(cU)
             }
-            return am.then(xm, Qm)
+            return EU.then(pU, aU)
           })), this.pump()
-        })) : mm(), this.ceiling = mm ? {
-          ...Xm
+        })) : UU(), this.ceiling = UU ? {
+          ...cU
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const mm = this.reachableTarget();
-        this.setCeiling(null !== mm && Ym(Xm, mm) ? null : {
-          ...Xm
+        const UU = this.reachableTarget();
+        this.setCeiling(null !== UU && hU(cU, UU) ? null : {
+          ...cU
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (mm ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (UU ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(mm) {
+      setTarget(UU) {
         this.target = {
-          ...mm
+          ...UU
         }
       }
       distanceCeiling() {
@@ -2301,78 +2326,70 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: mm
+          generation: UU
         } = this;
-        return xm => mm !== this.generation ? new Promise((() => {})) : this.pace(xm)
+        return pU => UU !== this.generation ? new Promise((() => {})) : this.pace(pU)
       }
       check() {
         if (null === this.joinedAt) return;
-        const mm = this.clock.now(),
-          xm = mm - this.joinedAt,
-          Qm = xm >= 36e4,
-          am = Qm ? !this.gcHigh() : this.calm();
-        xm >= 3e4 && this.signals.markBaseline(), mm - this.lastLogAt >= 3e4 && (this.lastLogAt = mm, this.logState(xm)), !this.loadsReleased && xm >= 18e4 && am && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(xm/1e3)} s after the join`), this.drainBacklog());
+        const UU = this.clock.now(),
+          pU = UU - this.joinedAt,
+          aU = pU >= 36e4,
+          EU = aU ? !this.gcHigh() : this.calm();
+        pU >= 3e4 && this.signals.markBaseline(), UU - this.lastLogAt >= 3e4 && (this.lastLogAt = UU, this.logState(pU)), !this.loadsReleased && pU >= 18e4 && EU && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(pU/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: Xm
-        } = this, Om = this.reachableTarget(), nm = this.signals.sheds() > this.shedsAtJoin;
-        if (nm && null !== Xm && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(xm/1e3)} s after the join`)), null !== Xm && null !== Om && !nm && am && xm >= 9e4 && mm - this.lastStepAt >= 3e4) {
-          var gm;
-          const am = function(mm, xm) {
-            return mm.horizontal < xm.horizontal ? {
-              horizontal: mm.horizontal + 1,
-              vertical: mm.vertical
-            } : mm.vertical < xm.vertical ? {
-              horizontal: mm.horizontal,
-              vertical: mm.vertical + 1
-            } : null
-          }(Xm, Om);
-          null === am ? (this.lastStepAt = mm, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(xm/1e3)} s after the join`)) : (Qm || (null !== (gm = this.signals.headroomBytes()) && void 0 !== gm ? gm : 1) > 0) && (this.lastStepAt = mm, this.rings++, this.setCeiling(Ym(am, Om) ? null : am), this.log(`ring ${this.rings} up: render distance [${am.horizontal}, ${am.vertical}] of [${Om.horizontal}, ${Om.vertical}], ${Math.round(xm/1e3)} s after the join${Qm?" (backstop)":""}`))
+          ceiling: cU
+        } = this, XU = this.reachableTarget(), HU = this.signals.sheds() > this.shedsAtJoin;
+        if (HU && null !== cU && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(pU/1e3)} s after the join`)), null !== cU && null !== XU && !HU && EU && pU >= 9e4 && UU - this.lastStepAt >= 3e4) {
+          var sU;
+          const EU = dU(cU, XU);
+          null === EU ? (this.lastStepAt = UU, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(pU/1e3)} s after the join`)) : (aU || (null !== (sU = this.signals.headroomBytes()) && void 0 !== sU ? sU : 1) > 0) && (this.lastStepAt = UU, this.rings++, this.setCeiling(hU(EU, XU) ? null : EU), this.log(`ring ${this.rings} up: render distance [${EU.horizontal}, ${EU.vertical}] of [${XU.horizontal}, ${XU.vertical}], ${Math.round(pU/1e3)} s after the join${aU?" (backstop)":""}`))
         }
-        var cm;
-        if (this.loadsReleased && (null === this.ceiling || nm)) return this.log(`done ${Math.round(xm/1e3)} s after the join: rings ${this.rings}`), null === (cm = this.stopCheck) || void 0 === cm || cm.call(this), void(this.stopCheck = null);
+        var DU;
+        if (this.loadsReleased && (null === this.ceiling || HU)) return this.log(`done ${Math.round(pU/1e3)} s after the join: rings ${this.rings}`), null === (DU = this.stopCheck) || void 0 === DU || DU.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var mm;
-        null === (mm = this.stopCheck) || void 0 === mm || mm.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var UU;
+        null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(mm) {
-        const xm = this.signals.gc(),
-          Qm = this.signals.headroomBytes(),
-          Xm = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(mm/1e3)} s: rings ${this.rings}, ceiling ${Xm}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===xm?"-":xm.full30s}${!0===(null===xm||void 0===xm?void 0:xm.high)?" high":""}, headroom ` + (null === Qm ? "-" : `${Math.round(Qm/am.h)} MiB`))
+      logState(UU) {
+        const pU = this.signals.gc(),
+          aU = this.signals.headroomBytes(),
+          cU = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(UU/1e3)} s: rings ${this.rings}, ceiling ${cU}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===pU?"-":pU.full30s}${!0===(null===pU||void 0===pU?void 0:pU.high)?" high":""}, headroom ` + (null === aU ? "-" : `${Math.round(aU/EU.e)} MiB`))
       }
       snapshot() {
-        var mm, xm;
+        var UU, pU;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (mm = null === (xm = this.ceiling) || void 0 === xm ? void 0 : xm.horizontal) && void 0 !== mm ? mm : -1,
+          rampCeiling: null !== (UU = null === (pU = this.ceiling) || void 0 === pU ? void 0 : pU.horizontal) && void 0 !== UU ? UU : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const mm = this.signals.gc();
-        return null === mm || mm.full30s <= 1 && !mm.high
+        const UU = this.signals.gc();
+        return null === UU || UU.full30s <= 1 && !UU.high
       }
       gcHigh() {
-        var mm;
-        return !0 === (null === (mm = this.signals.gc()) || void 0 === mm ? void 0 : mm.high)
+        var UU;
+        return !0 === (null === (UU = this.signals.gc()) || void 0 === UU ? void 0 : UU.high)
       }
-      setCeiling(mm) {
-        this.ceiling = mm, this.onCeiling(null === mm ? null : {
-          ...mm
+      setCeiling(UU) {
+        this.ceiling = UU, this.onCeiling(null === UU ? null : {
+          ...UU
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var mm, xm, Qm;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (mm = this.stopCheck) || void 0 === mm || mm.call(this), this.stopCheck = null, null !== this.ceiling && (xm = this.ceiling, Qm = Xm, xm.horizontal === Qm.horizontal && xm.vertical === Qm.vertical) || this.setCeiling({
-          ...Xm
+        var UU, pU, aU;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (UU = this.stopCheck) || void 0 === UU || UU.call(this), this.stopCheck = null, null !== this.ceiling && (pU = this.ceiling, aU = cU, pU.horizontal === aU.horizontal && pU.vertical === aU.vertical) || this.setCeiling({
+          ...cU
         })
       }
       drainBacklog() {
@@ -2383,105 +2400,105 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const mm = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!mm || 0 === this.running);) {
+        const UU = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!UU || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const mm = this.clock.now();
-            if (this.pressureSince ??= mm, mm - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const UU = this.clock.now();
+            if (this.pressureSince ??= UU, UU - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const mm = this.queue.shift();
-          if (void 0 === mm) return;
-          this.start(mm)
+          const UU = this.queue.shift();
+          if (void 0 === UU) return;
+          this.start(UU)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var mm;
-        null === (mm = this.stopPump) || void 0 === mm || mm.call(this), this.stopPump = null
+        var UU;
+        null === (UU = this.stopPump) || void 0 === UU || UU.call(this), this.stopPump = null
       }
-      start(mm) {
+      start(UU) {
         this.running++;
         const {
-          generation: xm
+          generation: pU
         } = this;
-        let Qm = !1,
-          am = null;
-        const Xm = () => {
-          var mm;
-          Qm || (Qm = !0, null === (mm = am) || void 0 === mm || mm(), xm === this.generation && (this.running--, this.pump()))
+        let aU = !1,
+          EU = null;
+        const cU = () => {
+          var UU;
+          aU || (aU = !0, null === (UU = EU) || void 0 === UU || UU(), pU === this.generation && (this.running--, this.pump()))
         };
-        am = this.clock.after(1e4, Xm), mm().finally(Xm)
+        EU = this.clock.after(1e4, cU), UU().finally(cU)
       }
     }
 
-    function Ym(mm, xm) {
-      return xm.horizontal <= mm.horizontal && xm.vertical <= mm.vertical
+    function hU(UU, pU) {
+      return pU.horizontal <= UU.horizontal && pU.vertical <= UU.vertical
     }
   },
-  42301: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      g: () => Xm,
-      j: () => nm,
-      n: () => Ym
+  42919: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => HU,
+      c: () => cU,
+      f: () => dU,
+      j: () => sU
     });
-    var am = Qm(8532);
-    const Xm = 3e4,
-      Om = 900;
+    var EU = aU(8673);
+    const cU = 3e4,
+      XU = 900;
 
-    function nm(mm, xm) {
-      const Qm = null === mm ? 0 : xm - mm;
-      return Qm <= Om ? Qm : 0
+    function dU(UU, pU) {
+      const aU = null === UU ? 0 : pU - UU;
+      return aU <= XU ? aU : 0
     }
-    class gm {
-      constructor(mm) {
-        this.report = mm, this.waitedMs = 0, this.lastMs = null
+    class HU {
+      constructor(UU) {
+        this.report = UU, this.waitedMs = 0, this.lastMs = null
       }
-      frame(mm, xm) {
-        return !!xm || (this.waitedMs += nm(this.lastMs, mm), this.lastMs = mm, !(this.waitedMs < Xm) && (this.report(), !0))
+      frame(UU, pU) {
+        return !!pU || (this.waitedMs += dU(this.lastMs, UU), this.lastMs = UU, !(this.waitedMs < cU) && (this.report(), !0))
       }
     }
 
-    function Ym(mm, xm) {
-      return 0 === (mm & am.wb.ChunkRequested) ? "no_chunk_request" : 0 === (mm & am.wb.ChunkStored) ? "chunk_not_stored" : 0 === (mm & am.wb.MeshLanded) ? "not_meshed" : null === xm ? "no_frame_drawn" : 0 === xm.terrainParts ? "no_terrain_parts" : xm.terrainCompiling > 0 ? "terrain_compiling" : xm.terrainOpaque + xm.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function sU(UU, pU) {
+      return 0 === (UU & EU.Gb.ChunkRequested) ? "no_chunk_request" : 0 === (UU & EU.Gb.ChunkStored) ? "chunk_not_stored" : 0 === (UU & EU.Gb.MeshLanded) ? "not_meshed" : null === pU ? "no_frame_drawn" : 0 === pU.terrainParts ? "no_terrain_parts" : pU.terrainCompiling > 0 ? "terrain_compiling" : pU.terrainOpaque + pU.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  42297: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      f: () => nm,
-      g: () => ym,
-      h: () => Km,
-      k: () => cm
+  42912: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU,
+      f: () => dU,
+      h: () => vU,
+      i: () => DU,
+      m: () => hU
     });
-    var am = Qm(896),
-      Xm = Qm(42301);
-    const Om = ["view", "startup", "skipped"];
+    var EU = aU(945),
+      cU = aU(42919);
+    const XU = ["view", "startup", "skipped"];
 
-    function nm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-      return 0 === mm.clientWidth || 0 === mm.clientHeight || 0 === xm.width || 0 === xm.height
+    function dU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
+      return 0 === UU.clientWidth || 0 === UU.clientHeight || 0 === pU.width || 0 === pU.height
     }
 
-    function gm(mm) {
-      if (null === mm) return "none";
-      const [xm, Qm, am, Xm] = mm, Om = [
-        ["link", xm],
-        ["terrain", Qm],
-        ["held", am],
-        ["other", Xm]
+    function HU(UU) {
+      if (null === UU) return "none";
+      const [pU, aU, EU, cU] = UU, XU = [
+        ["link", pU],
+        ["terrain", aU],
+        ["held", EU],
+        ["other", cU]
       ];
-      let nm = "none",
-        gm = 0;
-      for (const [Ym, cm] of Om) cm > gm && (nm = Ym, gm = cm);
-      return nm
+      let dU = "none",
+        HU = 0;
+      for (const [sU, hU] of XU) hU > HU && (dU = sU, HU = hU);
+      return dU
     }
-    class Ym {
-      constructor(mm) {
-        this.gap = mm, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class sU {
+      constructor(UU) {
+        this.gap = UU, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2490,207 +2507,207 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(mm, xm) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = mm, xm || this.pageShown(mm))
+      playerChunk(UU, pU) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = UU, pU || this.pageShown(UU))
       }
-      pageShown(mm) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = mm, this.gap.restart(mm))
+      pageShown(UU) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = UU, this.gap.restart(UU))
       }
-      animationFrame(mm, xm, Qm) {
-        !this.open || null === this.visibleFromMs || mm <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === xm ? this.gap.paced() : "skipped" === xm ? this.undrawn.skipped++ : "none" === xm && this.undrawn[Qm ? "startup" : "view"]++)
+      animationFrame(UU, pU, aU) {
+        !this.open || null === this.visibleFromMs || UU <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === pU ? this.gap.paced() : "skipped" === pU ? this.undrawn.skipped++ : "none" === pU && this.undrawn[aU ? "startup" : "view"]++)
       }
-      frame(mm) {
-        this.open && (this.drawnMs += (0, Xm.j)(this.lastFrameMs, mm), this.lastFrameMs = mm, this.frames++)
+      frame(UU) {
+        this.open && (this.drawnMs += (0, cU.f)(this.lastFrameMs, UU), this.lastFrameMs = UU, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(mm, xm) {
+      end(UU, pU) {
         if (null === this.chunkAtMs || this.over) return null;
-        if (this.over = !0, "ad" === mm) return this.gap.stop(), null;
-        const Qm = null === this.visibleFromMs ? null : this.gap.words(!1, xm);
+        if (this.over = !0, "ad" === UU) return this.gap.stop(), null;
+        const aU = null === this.visibleFromMs ? null : this.gap.words(!1, pU);
         return this.gap.stop(), {
-          end: mm,
-          waitedMs: Math.max(xm - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(xm - this.visibleFromMs, 0),
+          end: UU,
+          waitedMs: Math.max(pU - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(pU - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: Qm
+          page: aU
         }
       }
     }
 
-    function cm(mm) {
-      return mm < 5e3 ? "brief" : mm < 15e3 ? "short" : mm < 6e4 ? "long" : "very_long"
+    function hU(UU) {
+      return UU < 5e3 ? "brief" : UU < 15e3 ? "short" : UU < 6e4 ? "long" : "very_long"
     }
 
-    function Km(mm, xm) {
-      var Qm, am;
-      const Xm = [...null === mm.page ? [] : mm.page.split(" "), ...Om.filter((xm => mm.undrawn[xm] > 0)).map((mm => `undrawn:${mm}`)), ...xm.canvasEmpty ? ["canvas:empty"] : []];
-      return ym([
-        ["", `first view unshown, ${xm.cause}, ended ${mm.end}`],
-        [", ", 0 === mm.visibleMs ? "visible none" : `visible ${cm(mm.visibleMs)}`],
-        [", ", 0 === mm.frames ? "no frames" : `drew ${cm(mm.drawnMs)}`], ...Xm.map(((mm, xm) => [0 === xm ? ", " : " ", mm])), [", ", `waited ${cm(mm.waitedMs)}`],
-        [", ", xm.bound ? "bound" : "unbound"], ...xm.preload ? [
+    function DU(UU, pU) {
+      var aU, EU;
+      const cU = [...null === UU.page ? [] : UU.page.split(" "), ...XU.filter((pU => UU.undrawn[pU] > 0)).map((UU => `undrawn:${UU}`)), ...pU.canvasEmpty ? ["canvas:empty"] : []];
+      return vU([
+        ["", `first view unshown, ${pU.cause}, ended ${UU.end}`],
+        [", ", 0 === UU.visibleMs ? "visible none" : `visible ${hU(UU.visibleMs)}`],
+        [", ", 0 === UU.frames ? "no frames" : `drew ${hU(UU.drawnMs)}`], ...cU.map(((UU, pU) => [0 === pU ? ", " : " ", UU])), [", ", `waited ${hU(UU.waitedMs)}`],
+        [", ", pU.bound ? "bound" : "unbound"], ...pU.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", xm.startupLoaded ? "startup in" : "startup out"],
-        [", ", xm.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${gm(xm.wait)}${(null!==(Qm=null===(am=xm.wait)||void 0===am?void 0:am[4])&&void 0!==Qm?Qm:0)>0?" gapped":""}`]
+        [", ", pU.startupLoaded ? "startup in" : "startup out"],
+        [", ", pU.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${HU(pU.wait)}${(null!==(aU=null===(EU=pU.wait)||void 0===EU?void 0:EU[4])&&void 0!==aU?aU:0)>0?" gapped":""}`]
       ])
     }
 
-    function ym(mm) {
-      let xm = "";
-      for (const [Qm, Xm] of mm) {
-        const mm = xm + Qm + Xm;
-        if (mm.length > am.Gb) break;
-        xm = mm
+    function vU(UU) {
+      let pU = "";
+      for (const [aU, cU] of UU) {
+        const UU = pU + aU + cU;
+        if (UU.length > EU.Eb) break;
+        pU = UU
       }
-      return xm
+      return pU
     }
   },
-  42378: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      i: () => ym,
-      k: () => em
+  43017: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => DU,
+      h: () => vU,
+      j: () => AU
     });
-    var am = Qm(2552),
-      Xm = Qm(1610);
-    const Om = "glOpenFailure",
-      nm = "glOpenFailedVisit",
-      gm = 6048e5,
-      Ym = " reloading",
-      cm = [
+    var EU = aU(2597),
+      cU = aU(1729);
+    const XU = "glOpenFailure",
+      dU = "glOpenFailedVisit",
+      HU = 6048e5,
+      sU = " reloading",
+      hU = [
         [12e4, "within two minutes"],
         [6e5, "within ten minutes"],
         [36e5, "within an hour"],
         [864e5, "within a day"]
       ];
 
-    function Km(mm) {
-      const xm = null !== mm && (0, Xm.o)((0, Xm.u)(), nm) !== mm;
+    function DU(UU) {
+      const pU = null !== UU && (0, cU.n)((0, cU.u)(), dU) !== UU;
       try {
-        var Qm, am;
-        if (null !== mm) null === (am = (0, Xm.u)()) || void 0 === am || am.setItem(nm, mm);
-        null === (Qm = (0, Xm.k)()) || void 0 === Qm || Qm.setItem(Om, String(Date.now()))
+        var aU, EU;
+        if (null !== UU) null === (EU = (0, cU.u)()) || void 0 === EU || EU.setItem(dU, UU);
+        null === (aU = (0, cU.i)()) || void 0 === aU || aU.setItem(XU, String(Date.now()))
       } catch {}
-      return xm
+      return pU
     }
 
-    function ym() {
-      const mm = (0, Xm.o)((0, Xm.k)(), Om);
+    function vU() {
+      const UU = (0, cU.n)((0, cU.i)(), XU);
       try {
-        var xm;
-        if (null !== mm) null === (xm = (0, Xm.k)()) || void 0 === xm || xm.setItem(Om, `${mm}${Ym}`)
+        var pU;
+        if (null !== UU) null === (pU = (0, cU.i)()) || void 0 === pU || pU.setItem(XU, `${UU}${sU}`)
       } catch {}
     }
 
-    function em(mm) {
-      var xm;
-      const Qm = (0, Xm.o)((0, Xm.k)(), Om);
-      if (null === Qm) return null;
+    function AU(UU) {
+      var pU;
+      const aU = (0, cU.n)((0, cU.i)(), XU);
+      if (null === aU) return null;
       try {
-        var Km;
-        null === (Km = (0, Xm.k)()) || void 0 === Km || Km.removeItem(Om)
+        var DU;
+        null === (DU = (0, cU.i)()) || void 0 === DU || DU.removeItem(XU)
       } catch {}
-      const ym = Date.now() - parseInt(Qm, 10);
-      if (!(ym >= 0 && ym < gm)) return null;
-      const em = null !== mm && (0, Xm.o)((0, Xm.u)(), nm) === mm,
-        Fm = cm.find((mm => {
-          let [xm] = mm;
-          return ym < xm
+      const vU = Date.now() - parseInt(aU, 10);
+      if (!(vU >= 0 && vU < HU)) return null;
+      const AU = null !== UU && (0, cU.n)((0, cU.u)(), dU) === UU,
+        nU = hU.find((UU => {
+          let [pU] = UU;
+          return vU < pU
         }));
       return {
-        how: am.v && Qm.endsWith(Ym) ? "after the reload" : em ? "same visit" : "new visit",
-        after: null !== (xm = null === Fm || void 0 === Fm ? void 0 : Fm[1]) && void 0 !== xm ? xm : "within a week"
+        how: EU.r && aU.endsWith(sU) ? "after the reload" : AU ? "same visit" : "new visit",
+        after: null !== (pU = null === nU || void 0 === nU ? void 0 : nU[1]) && void 0 !== pU ? pU : "within a week"
       }
     }
   },
-  42153: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am,
-      e: () => nm,
-      f: () => Xm,
-      g: () => Om
+  42739: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU,
+      d: () => dU,
+      f: () => cU,
+      i: () => XU
     });
-    const am = 1e4;
+    const EU = 1e4;
 
-    function Xm(mm) {
-      return mm instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(mm.message)
+    function cU(UU) {
+      return UU instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(UU.message)
     }
 
-    function Om(mm) {
-      return mm instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(mm.message)
+    function XU(UU) {
+      return UU instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(UU.message)
     }
-    class nm {
-      constructor(mm) {
-        var xm, Qm;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = mm => {
-          var xm;
-          mm.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (xm = this.wake) || void 0 === xm || xm.call(this)
+    class dU {
+      constructor(UU) {
+        var pU, aU;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = UU => {
+          var pU;
+          UU.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (pU = this.wake) || void 0 === pU || pU.call(this)
         }, this.onRestored = () => {
-          var mm;
-          this.restoredSeen = !0, null === (mm = this.wake) || void 0 === mm || mm.call(this)
+          var UU;
+          this.restoredSeen = !0, null === (UU = this.wake) || void 0 === UU || UU.call(this)
         };
-        const am = mm;
-        this.target = "function" === typeof(null === am || void 0 === am ? void 0 : am.addEventListener) && "function" === typeof am.removeEventListener ? am : null, null === (xm = this.target) || void 0 === xm || xm.addEventListener("webglcontextlost", this.onLost), null === (Qm = this.target) || void 0 === Qm || Qm.addEventListener("webglcontextrestored", this.onRestored)
+        const EU = UU;
+        this.target = "function" === typeof(null === EU || void 0 === EU ? void 0 : EU.addEventListener) && "function" === typeof EU.removeEventListener ? EU : null, null === (pU = this.target) || void 0 === pU || pU.addEventListener("webglcontextlost", this.onLost), null === (aU = this.target) || void 0 === aU || aU.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const mm = Date.now();
-        return new Promise((xm => {
-          let Qm = null;
-          const Xm = mm => {
-              this.wake = null, null !== Qm && clearTimeout(Qm), xm(mm)
+        const UU = Date.now();
+        return new Promise((pU => {
+          let aU = null;
+          const cU = UU => {
+              this.wake = null, null !== aU && clearTimeout(aU), pU(UU)
             },
-            Om = () => {
-              if (this.restoredSeen) return void Xm("restored");
-              null !== Qm && clearTimeout(Qm);
-              const xm = Date.now() - mm,
-                nm = this.lossSeen ? am : 1e3;
-              xm >= nm ? Xm(this.lossSeen ? "not_restored" : "no_loss_event") : Qm = setTimeout(Om, nm - xm)
+            XU = () => {
+              if (this.restoredSeen) return void cU("restored");
+              null !== aU && clearTimeout(aU);
+              const pU = Date.now() - UU,
+                dU = this.lossSeen ? EU : 1e3;
+              pU >= dU ? cU(this.lossSeen ? "not_restored" : "no_loss_event") : aU = setTimeout(XU, dU - pU)
             };
-          this.wake = Om, Om()
+          this.wake = XU, XU()
         }))
       }
       stop() {
-        var mm, xm;
-        this.wake = null, null === (mm = this.target) || void 0 === mm || mm.removeEventListener("webglcontextlost", this.onLost), null === (xm = this.target) || void 0 === xm || xm.removeEventListener("webglcontextrestored", this.onRestored)
+        var UU, pU;
+        this.wake = null, null === (UU = this.target) || void 0 === UU || UU.removeEventListener("webglcontextlost", this.onLost), null === (pU = this.target) || void 0 === pU || pU.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
   },
-  42386: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm
+  43020: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => dU
     });
-    var am = Qm(89),
-      Xm = Qm(7437),
-      Om = Qm(822);
+    var EU = aU(106),
+      cU = aU(7583),
+      XU = aU(871);
 
-    function nm() {
-      var mm;
-      if ((0, am.isMobileApp)()) return "app";
-      if ("desktopMicrosoftStore" === Om.siteUsed || (0, Om.isDiscordClient)()) return "openBrowser";
-      const xm = (0, am.pageOperatingSystem)();
-      if ("ios" === xm) return "iphone";
-      if ("chrome_os" === xm) return "chromebook";
-      if (null === xm) return "otherBrowser";
-      const Qm = (0, am.getBrowserFamily)();
-      return "windows" === xm || "linux" === xm || "macos" === xm && "other" !== Qm ? "graphics" === (null === (mm = (0, Xm.h)(Qm, xm, !1)) || void 0 === mm ? void 0 : mm.settingName) ? "graphicsSetting" : "hardwareSetting" : "otherBrowser"
+    function dU() {
+      var UU;
+      if ((0, EU.isMobileApp)()) return "app";
+      if ("desktopMicrosoftStore" === XU.siteUsed || (0, XU.isDiscordClient)()) return "openBrowser";
+      const pU = (0, EU.pageOperatingSystem)();
+      if ("ios" === pU) return "iphone";
+      if ("chrome_os" === pU) return "chromebook";
+      if (null === pU) return "otherBrowser";
+      const aU = (0, EU.getBrowserFamily)();
+      return "windows" === pU || "linux" === pU || "macos" === pU && "other" !== aU ? "graphics" === (null === (UU = (0, cU.m)(aU, pU, !1)) || void 0 === UU ? void 0 : UU.settingName) ? "graphicsSetting" : "hardwareSetting" : "otherBrowser"
     }
   },
-  42315: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm,
-      g: () => Km
+  42935: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      f: () => DU
     });
-    var am = Qm(8528);
-    const Xm = {
+    var EU = aU(8668);
+    const cU = {
         Loaded: 0,
         Decode: 1,
         Fetch: 2,
@@ -2698,26 +2715,26 @@ export const modules = {
         Stalled: 4,
         HttpRefused: 5,
         HttpServer: 6,
-        Yy: 7,
+        DA: 7,
         NoUrl: 8,
         NoImage: 9,
         Offline: 10,
         Other: 11
       },
-      Om = new Map([
-        [Xm.Decode, "decode"],
-        [Xm.Fetch, "network"],
-        [Xm.Size, "size"],
-        [Xm.Stalled, "stalled"],
-        [Xm.HttpRefused, "http_4xx"],
-        [Xm.HttpServer, "http_5xx"],
-        [Xm.Yy, "chunk"],
-        [Xm.NoUrl, "no_url"],
-        [Xm.NoImage, "no_image"],
-        [Xm.Offline, "offline"]
+      XU = new Map([
+        [cU.Decode, "decode"],
+        [cU.Fetch, "network"],
+        [cU.Size, "size"],
+        [cU.Stalled, "stalled"],
+        [cU.HttpRefused, "http_4xx"],
+        [cU.HttpServer, "http_5xx"],
+        [cU.DA, "chunk"],
+        [cU.NoUrl, "no_url"],
+        [cU.NoImage, "no_image"],
+        [cU.Offline, "offline"]
       ]),
-      nm = 128,
-      gm = new Map([
+      dU = 128,
+      HU = new Map([
         [235, "grey_armour"],
         [236, "block"],
         [237, "attachment"],
@@ -2727,226 +2744,227 @@ export const modules = {
         [254, "mob"],
         [255, "armour"]
       ]),
-      Ym = 254,
-      cm = 4294967295;
+      sU = 254,
+      hU = 4294967295;
 
-    function Km(mm, xm) {
-      var Qm;
-      if (mm !== am.R.PresentationImageFailed) return;
-      if (xm >>> 0 === cm) return {
+    function DU(UU, pU) {
+      var aU;
+      if (UU !== EU.$.PresentationImageFailed) return;
+      if (pU >>> 0 === hU) return {
         image: "not_named"
       };
-      const Xm = xm >>> 24,
-        gm = null !== (Qm = Om.get(Xm & ~nm)) && void 0 !== Qm ? Qm : "other";
+      const cU = pU >>> 24,
+        HU = null !== (aU = XU.get(cU & ~dU)) && void 0 !== aU ? aU : "other";
       return {
-        image: `${ym(xm>>>16&255,65535&xm)}:${gm}${0===(Xm&nm)?"":":kept"}`
+        image: `${vU(pU>>>16&255,65535&pU)}:${HU}${0===(cU&dU)?"":":kept"}`
       }
     }
 
-    function ym(mm, xm) {
-      var Qm;
-      return mm === Ym && 0 === xm ? "player_skin" : null !== (Qm = gm.get(mm)) && void 0 !== Qm ? Qm : mm < 235 ? "model" : "mob_part"
+    function vU(UU, pU) {
+      var aU;
+      return UU === sU && 0 === pU ? "player_skin" : null !== (aU = HU.get(UU)) && void 0 !== aU ? aU : UU < 235 ? "model" : "mob_part"
     }
   },
-  42317: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => gm,
-      d: () => cm,
-      e: () => Om,
-      h: () => nm,
-      k: () => Xm,
-      m: () => Fm,
-      q: () => Km,
-      t: () => Ym,
-      u: () => em,
-      y: () => ym
+  43009: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => DU,
+      f: () => nU
     });
-    var am = Qm(2567);
-    const Xm = new Uint8Array([12]),
-      Om = 2e3,
-      nm = 257;
+    var EU = aU(1572),
+      cU = aU(42591),
+      XU = aU(6692);
+    const dU = 8192;
 
-    function gm(mm) {
-      const xm = new Uint8Array(4);
-      return new DataView(xm.buffer).setUint32(0, mm, !0), xm
-    }
-    class Ym extends Error {
-      constructor() {
-        super("the game was left while it reconnected"), this.name = "AbortError"
+    function HU(UU) {
+      const {
+        width: pU,
+        height: aU
+      } = UU, EU = Math.max(1, Math.min(aU, dU)), XU = (0, cU.f)(pU, EU, {
+        willReadFrequently: !0
+      });
+      if (!XU) throw new Error("no 2D context to read the texture back");
+      XU.globalCompositeOperation = "copy";
+      const HU = new Uint8Array(pU * aU * 4);
+      for (let cU = 0; cU < aU; cU += EU) {
+        const dU = Math.min(EU, aU - cU);
+        XU.drawImage(UU, 0, cU, pU, dU, 0, 0, pU, dU), HU.set(XU.getImageData(0, 0, pU, dU).data, cU * pU * 4)
+      }
+      return {
+        width: pU,
+        height: aU,
+        pixels: HU
       }
     }
-    class cm extends Error {
-      constructor(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(mm), this.stage = xm, this.code = Qm, this.serverText = am, this.socketOpened = Xm, this.name = "JoinError"
+    const sU = [50, 250],
+      hU = 2e3;
+    async function DU(UU) {
+      const pU = AU(await UU());
+      if (!(0, XU.o)() || !nU(pU.pixels)) return pU;
+      for (const aU of sU) {
+        await new Promise((UU => {
+          setTimeout(UU, aU)
+        }));
+        const pU = await vU(UU);
+        if (null !== pU && !nU(pU.pixels)) return pU
+      }
+      return pU
+    }
+
+    function vU(UU) {
+      const pU = UU().then(AU).catch((() => null));
+      return (0, EU.t)(pU, hU)
+    }
+
+    function AU(UU) {
+      try {
+        return HU(UU)
+      } finally {
+        UU.close()
       }
     }
-    class Km extends Error {
-      constructor(mm) {
-        super(mm), this.final = !0, this.name = "ResumeRefusedError"
-      }
-    }
-    class ym extends Error {
-      constructor(mm) {
-        super((0, am.e)(mm), {
-          cause: mm
-        }), this.name = "TrafficCheckError"
-      }
-    }
-    class em extends Error {
-      constructor(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(mm, {
-          cause: Qm
-        }), this.networkLost = xm, this.httpStatus = am, this.name = "SeatRequestError"
-      }
-    }
-    class Fm extends Error {
-      constructor(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(mm), this.code = xm, this.serverText = Qm, this.name = "MatchmakeError"
-      }
+
+    function nU(UU) {
+      return UU.every((UU => 0 === UU))
     }
   },
-  42323: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Dm,
-      g: () => um,
-      f: () => Vm
+  42938: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => VU,
+      h: () => bU,
+      f: () => KU
     });
-    var am = Qm(1794),
-      Xm = Qm(4221),
-      Om = Qm(13721),
-      nm = Qm(10258),
-      gm = Qm(42331);
-    const Ym = {
+    var EU = aU(1882),
+      cU = aU(4278),
+      XU = aU(14022),
+      dU = aU(10426),
+      HU = aU(42946);
+    const sU = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      cm = {
+      hU = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function Km(mm, xm) {
-      if (mm instanceof nm.h) return {
-        at: Ym[xm],
+    function DU(UU, pU) {
+      if (UU instanceof dU.D) return {
+        at: sU[pU],
         code: 0
       };
-      const Qm = (0, Om.f)(mm),
-        am = "number" === typeof Qm ? Qm : 0;
-      return null !== (0, gm.d)(am).name ? {
+      const aU = (0, XU.g)(UU),
+        EU = "number" === typeof aU ? aU : 0;
+      return null !== (0, HU.e)(EU).name ? {
         at: "refused",
-        code: am
+        code: EU
       } : {
-        at: cm[xm],
-        code: am
+        at: hU[pU],
+        code: EU
       }
     }
-    var ym = Qm(42317),
-      em = Qm(42334);
-    const Fm = "seat reservation expired.",
-      bm = "early_leave";
+    var vU = aU(10439),
+      AU = aU(42954);
+    const nU = "seat reservation expired.",
+      MU = "early_leave";
 
-    function Vm(mm) {
-      if (mm instanceof nm.h) return "expected";
-      if (mm instanceof ym.u) return mm.networkLost ? "expected" : "unrecognised";
-      if (mm instanceof ym.d) {
-        if ("closed" === mm.stage && (0 === mm.code || (0, Xm.h)(mm.code))) return "expected";
-        if ("roomError" === mm.stage && (mm.serverText === Fm || mm.serverText === bm)) return "expected"
+    function KU(UU) {
+      if (UU instanceof dU.D) return "expected";
+      if (UU instanceof vU.w) return UU.networkLost ? "expected" : "unrecognised";
+      if (UU instanceof vU.d) {
+        if ("closed" === UU.stage && (0 === UU.code || (0, cU.g)(UU.code))) return "expected";
+        if ("roomError" === UU.stage && (UU.serverText === nU || UU.serverText === MU)) return "expected"
       }
-      return mm instanceof ym.d || mm instanceof ym.m ? null === (0, gm.d)(mm.code).name ? "unrecognised" : "known" : (0, am.g)(mm) ? "expected" : mm instanceof ym.y || mm instanceof em.b ? "known" : "unrecognised"
+      return UU instanceof vU.d || UU instanceof vU.q ? null === (0, HU.e)(UU.code).name ? "unrecognised" : "known" : (0, EU.d)(UU) ? "expected" : UU instanceof vU.z || UU instanceof AU.d ? "known" : "unrecognised"
     }
 
-    function Dm(mm) {
-      return mm instanceof nm.h ? "timedOut" : "expected" !== Vm(mm) || (0, am.g)(mm) || mm instanceof ym.d && 1001 === mm.code ? void 0 : "failed"
+    function VU(UU) {
+      return UU instanceof dU.D ? "timedOut" : "expected" !== KU(UU) || (0, EU.d)(UU) || UU instanceof vU.d && 1001 === UU.code ? void 0 : "failed"
     }
 
-    function um(mm) {
-      return mm instanceof ym.d && "attach" !== mm.stage ? Km(mm, "closed" !== mm.stage || mm.socketOpened ? "socket" : "socket_unopened") : mm instanceof ym.u ? {
+    function bU(UU) {
+      return UU instanceof vU.d && "attach" !== UU.stage ? DU(UU, "closed" !== UU.stage || UU.socketOpened ? "socket" : "socket_unopened") : UU instanceof vU.w ? {
         at: "seat_lost",
-        code: mm.httpStatus
-      } : mm instanceof ym.m || mm instanceof nm.h ? Km(mm, mm instanceof nm.h ? mm.leg : "seat") : void 0
+        code: UU.httpStatus
+      } : UU instanceof vU.q || UU instanceof dU.D ? DU(UU, UU instanceof dU.D ? UU.leg : "seat") : void 0
     }
   },
-  42338: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Km,
-      h: () => em,
-      i: () => ym
+  42963: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => DU,
+      f: () => AU,
+      h: () => vU
     });
-    var am = Qm(32);
-    const Xm = "wasmJoinWarm",
-      Om = 8,
-      nm = 64;
+    var EU = aU(43);
+    const cU = "wasmJoinWarm",
+      XU = 8,
+      dU = 64;
 
-    function gm(mm) {
-      return "number" === typeof mm && Number.isInteger(mm) && mm >= 0 && mm <= 4294967295
+    function HU(UU) {
+      return "number" === typeof UU && Number.isInteger(UU) && UU >= 0 && UU <= 4294967295
     }
 
-    function Ym(mm) {
-      if ("object" !== typeof mm || null === mm) return !1;
+    function sU(UU) {
+      if ("object" !== typeof UU || null === UU) return !1;
       const {
-        game: xm,
-        codes: Qm
-      } = mm;
-      return "string" === typeof xm && "" !== xm && Array.isArray(Qm) && Qm.every(gm)
+        game: pU,
+        codes: aU
+      } = UU;
+      return "string" === typeof pU && "" !== pU && Array.isArray(aU) && aU.every(HU)
     }
 
-    function cm(mm) {
-      const xm = mm.getItem(Xm);
-      return Array.isArray(xm) ? xm.filter(Ym).slice(0, Om) : []
+    function hU(UU) {
+      const pU = UU.getItem(cU);
+      return Array.isArray(pU) ? pU.filter(sU).slice(0, XU) : []
     }
 
-    function Km(mm) {
-      var xm;
-      const Qm = cm(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : am.f),
-        Xm = null === mm ? Qm[0] : Qm.find((xm => xm.game === mm));
-      return Uint32Array.from(null !== (xm = null === Xm || void 0 === Xm ? void 0 : Xm.codes.slice(0, nm)) && void 0 !== xm ? xm : [])
+    function DU(UU) {
+      var pU;
+      const aU = hU(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EU.g),
+        cU = null === UU ? aU[0] : aU.find((pU => pU.game === UU));
+      return Uint32Array.from(null !== (pU = null === cU || void 0 === cU ? void 0 : cU.codes.slice(0, dU)) && void 0 !== pU ? pU : [])
     }
 
-    function ym() {
-      var mm, xm;
-      return null !== (mm = null === (xm = cm(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : am.f)[0]) || void 0 === xm ? void 0 : xm.game) && void 0 !== mm ? mm : null
+    function vU() {
+      var UU, pU;
+      return null !== (UU = null === (pU = hU(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EU.g)[0]) || void 0 === pU ? void 0 : pU.game) && void 0 !== UU ? UU : null
     }
 
-    function em(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : am.f;
-      const Ym = Array.from(xm).filter(gm).slice(0, nm);
-      if ("" === mm || 0 === Ym.length) return;
-      const Km = cm(Qm).filter((xm => xm.game !== mm));
-      Qm.setItem(Xm, [{
-        game: mm,
-        codes: Ym
-      }, ...Km].slice(0, Om))
+    function AU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EU.g;
+      const sU = Array.from(pU).filter(HU).slice(0, dU);
+      if ("" === UU || 0 === sU.length) return;
+      const DU = hU(aU).filter((pU => pU.game !== UU));
+      aU.setItem(cU, [{
+        game: UU,
+        codes: sU
+      }, ...DU].slice(0, XU))
     }
   },
-  42351: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => um,
-      i: () => Pm,
-      k: () => Zm,
-      l: () => Jm
+  42977: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => CU,
+      e: () => rU,
+      g: () => qU,
+      i: () => fU
     });
-    var am = Qm(8528),
-      Xm = Qm(42357),
-      Om = Qm(4176),
-      nm = Qm(1123);
-    const gm = [3e4, 6e4, 12e4],
-      Ym = [15e3, 12e4, 24e4, 48e4, 96e4];
+    var EU = aU(8668),
+      cU = aU(42982),
+      XU = aU(4233),
+      dU = aU(1618),
+      HU = aU(1182);
+    const sU = [3e4, 6e4, 12e4],
+      hU = [15e3, 12e4, 24e4, 48e4, 96e4];
 
-    function cm(mm) {
-      return (0, Om.K)(mm) ? "dropped" : mm instanceof Om.e ? "missing" : null
+    function DU(UU) {
+      return (0, XU.V)(UU) ? "dropped" : UU instanceof XU.i ? "missing" : null
     }
 
-    function Km(mm, xm) {
+    function vU(UU, pU) {
       return {
-        waits: mm,
-        goesOn: xm,
+        waits: UU,
+        goesOn: pU,
         files: new Map,
         turns: 0,
         timer: void 0,
@@ -2956,143 +2974,143 @@ export const modules = {
       }
     }
 
-    function ym(mm) {
-      return Array.from(mm.takers.values()).includes(!0)
+    function AU(UU) {
+      return Array.from(UU.takers.values()).includes(!0)
     }
 
-    function em(mm) {
-      return Array.from(mm.files.values()).some(ym)
+    function nU(UU) {
+      return Array.from(UU.files.values()).some(AU)
     }
-    const Fm = new class {
+    const MU = new class {
       constructor() {
-        this.dropped = Km(gm, (mm => "dropped" !== mm)), this.missing = Km(Ym, (mm => "came" === mm)), this.wakeTimer = void 0, this.lastWake = -1 / 0, this.listening = !1, this.online = () => {
+        this.dropped = vU(sU, (UU => "dropped" !== UU)), this.missing = vU(hU, (UU => "came" === UU)), this.wakeTimer = void 0, this.lastWake = -1 / 0, this.listening = !1, this.online = () => {
           this.wake()
         }, this.shown = () => {
-          (0, nm.l)() || (this.wake(), this.missing.owed && (this.missing.owed = !1, this.turn(this.missing)))
+          (0, HU.j)() || (this.wake(), this.missing.owed && (this.missing.owed = !1, this.turn(this.missing)))
         }
       }
       get size() {
         return this.dropped.files.size + this.missing.files.size
       }
-      wait(mm, xm, Qm, am) {
-        var Xm, Om;
-        const nm = null !== (Xm = null !== (Om = this.dropped.files.get(mm)) && void 0 !== Om ? Om : this.missing.files.get(mm)) && void 0 !== Xm ? Xm : {
-          url: mm,
+      wait(UU, pU, aU, EU) {
+        var cU, XU;
+        const dU = null !== (cU = null !== (XU = this.dropped.files.get(UU)) && void 0 !== XU ? XU : this.missing.files.get(UU)) && void 0 !== cU ? cU : {
+          url: UU,
           takers: new Map
         };
-        nm.takers.set(am, Qm), this.place(nm, xm), this.settle()
+        dU.takers.set(EU, aU), this.place(dU, pU), this.settle()
       }
-      cancel(mm, xm) {
+      cancel(UU, pU) {
         for (const {
-            files: Qm
+            files: aU
           }
           of [this.dropped, this.missing]) {
-          const am = Qm.get(mm);
-          !0 === (null === am || void 0 === am ? void 0 : am.takers.delete(xm)) && 0 === am.takers.size && Qm.delete(mm)
+          const EU = aU.get(UU);
+          !0 === (null === EU || void 0 === EU ? void 0 : EU.takers.delete(pU)) && 0 === EU.takers.size && aU.delete(UU)
         }
         this.settle()
       }
       wake() {
         if (void 0 !== this.wakeTimer || 0 === this.dropped.files.size) return;
-        const mm = Math.max(0, this.lastWake + 15e3 - performance.now());
+        const UU = Math.max(0, this.lastWake + 15e3 - performance.now());
         this.wakeTimer = setTimeout((() => {
           this.wakeTimer = void 0, this.lastWake = performance.now(), this.dropped.turns = 0, this.goNow(this.dropped)
-        }), mm + 1e3 * Math.random())
+        }), UU + 1e3 * Math.random())
       }
-      waits(mm) {
-        return this.dropped.files.get(mm.url) === mm || this.missing.files.get(mm.url) === mm
+      waits(UU) {
+        return this.dropped.files.get(UU.url) === UU || this.missing.files.get(UU.url) === UU
       }
-      place(mm, xm) {
-        this.dropped.files.delete(mm.url), this.missing.files.delete(mm.url), this[xm].files.set(mm.url, mm)
+      place(UU, pU) {
+        this.dropped.files.delete(UU.url), this.missing.files.delete(UU.url), this[pU].files.set(UU.url, UU)
       }
       settle() {
-        for (const xm of [this.dropped, this.missing])
-          if (em(xm)) {
-            if (void 0 === xm.timer && !xm.running && !xm.owed) {
-              const mm = xm.waits[Math.min(xm.turns, xm.waits.length - 1)];
-              xm.timer = setTimeout((() => {
-                xm.timer = void 0, this.turn(xm)
-              }), mm * (.75 + .5 * Math.random()))
+        for (const pU of [this.dropped, this.missing])
+          if (nU(pU)) {
+            if (void 0 === pU.timer && !pU.running && !pU.owed) {
+              const UU = pU.waits[Math.min(pU.turns, pU.waits.length - 1)];
+              pU.timer = setTimeout((() => {
+                pU.timer = void 0, this.turn(pU)
+              }), UU * (.75 + .5 * Math.random()))
             }
-          } else clearTimeout(xm.timer), xm.timer = void 0, xm.turns = 0, xm.owed = !1;
+          } else clearTimeout(pU.timer), pU.timer = void 0, pU.turns = 0, pU.owed = !1;
         0 === this.dropped.files.size && (clearTimeout(this.wakeTimer), this.wakeTimer = void 0);
-        const mm = this.size > 0;
-        mm !== this.listening && "undefined" !== typeof window && (this.listening = mm, mm ? (window.addEventListener("online", this.online), document.addEventListener("visibilitychange", this.shown)) : (window.removeEventListener("online", this.online), document.removeEventListener("visibilitychange", this.shown)))
+        const UU = this.size > 0;
+        UU !== this.listening && "undefined" !== typeof window && (this.listening = UU, UU ? (window.addEventListener("online", this.online), document.addEventListener("visibilitychange", this.shown)) : (window.removeEventListener("online", this.online), document.removeEventListener("visibilitychange", this.shown)))
       }
-      goNow(mm) {
-        mm.running ? mm.again = !0 : this.turn(mm, {
+      goNow(UU) {
+        UU.running ? UU.again = !0 : this.turn(UU, {
           woken: !0
         })
       }
-      async turn(mm) {
+      async turn(UU) {
         let {
-          woken: xm = !1
+          woken: pU = !1
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if ((0, nm.l)()) return void(mm.owed = em(mm));
-        const Qm = Array.from(mm.files.values()).find((mm => xm || ym(mm)));
-        if (void 0 === Qm) return void this.settle();
-        clearTimeout(mm.timer), mm.timer = void 0, mm.owed = !1, mm.running = !0;
-        const am = await this.ask(mm, Qm);
-        mm.goesOn(am) && await this.askRest(mm), mm.running = !1, mm.turns = mm.goesOn(am) ? 0 : mm.turns + 1, mm === this.missing && "dropped" !== am && this.goNow(this.dropped), mm.again && (mm.again = !1, this.turn(mm, {
+        if ((0, HU.j)()) return void(UU.owed = nU(UU));
+        const aU = Array.from(UU.files.values()).find((UU => pU || AU(UU)));
+        if (void 0 === aU) return void this.settle();
+        clearTimeout(UU.timer), UU.timer = void 0, UU.owed = !1, UU.running = !0;
+        const EU = await this.ask(UU, aU);
+        UU.goesOn(EU) && await this.askRest(UU), UU.running = !1, UU.turns = UU.goesOn(EU) ? 0 : UU.turns + 1, UU === this.missing && "dropped" !== EU && this.goNow(this.dropped), UU.again && (UU.again = !1, this.turn(UU, {
           woken: !0
         })), this.settle()
       }
-      async askRest(mm) {
-        const xm = Array.from(mm.files.values());
-        let Qm = !1;
+      async askRest(UU) {
+        const pU = Array.from(UU.files.values());
+        let aU = !1;
         await Promise.all(Array.from({
           length: 3
         }, (async () => {
-          for (let am = xm.shift(); void 0 !== am && !Qm && !(0, nm.l)(); am = xm.shift()) mm.files.get(am.url) !== am || mm.goesOn(await this.ask(mm, am)) || (Qm = !0)
+          for (let EU = pU.shift(); void 0 !== EU && !aU && !(0, HU.j)(); EU = pU.shift()) UU.files.get(EU.url) !== EU || UU.goesOn(await this.ask(UU, EU)) || (aU = !0)
         })))
       }
-      async ask(mm, xm) {
-        let Qm;
+      async ask(UU, pU) {
+        let aU;
         try {
-          Qm = await (Xm = xm.url, nm = mm === this.missing, (0, Om.C)(Xm, {
+          aU = await (cU = pU.url, HU = UU === this.missing, (0, XU.J)((0, dU.i)(cU), {
             delays: [],
-            ...nm && {
+            ...HU && {
               cache: "no-cache"
             }
           }))
-        } catch (gm) {
-          var am;
-          const mm = null !== (am = cm(gm)) && void 0 !== am ? am : "missing";
-          return this.waits(xm) && this.place(xm, mm), mm
+        } catch (sU) {
+          var EU;
+          const UU = null !== (EU = DU(sU)) && void 0 !== EU ? EU : "missing";
+          return this.waits(pU) && this.place(pU, UU), UU
         }
-        var Xm, nm;
-        if (this.waits(xm)) {
-          this.dropped.files.delete(xm.url), this.missing.files.delete(xm.url);
-          for (const mm of Array.from(xm.takers.keys())) mm(Qm)
+        var cU, HU;
+        if (this.waits(pU)) {
+          this.dropped.files.delete(pU.url), this.missing.files.delete(pU.url);
+          for (const UU of Array.from(pU.takers.keys())) UU(aU)
         }
         return "came"
       }
     };
-    var bm = Qm(42361),
-      Vm = Qm(42369),
-      Dm = Qm(41938);
-    const um = 395,
-      Pm = 2147483648,
-      tm = new Uint8Array(0);
-    class Jm extends Error {
+    var KU = aU(42990),
+      VU = aU(42998),
+      bU = aU(42517);
+    const CU = 395,
+      rU = 2147483648,
+      TU = new Uint8Array(0);
+    class fU extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class Am extends Error {
+    class WU extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class Zm {
-      constructor(mm, xm, Qm) {
-        var am, Om, nm, gm, Ym, cm, Km, ym, em;
-        let Vm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = mm, this.onFailure = Qm, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.broken = new Set, this.RK = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.coreRefused = new Set, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.late = void 0, this.onLateFile = void 0, this.coreRests = void 0, this.onHeld = void 0, this.firstHeld = null, this.lateWaits = new Map, this.playing = !0, this.stopped = !1, this.notDownloaded = new Map, this.refreshes = 0, this.nextSeq = 1;
-        const Dm = null !== (am = Vm.pace) && void 0 !== am ? am : Xm.c,
-          um = null !== (Om = Vm.fetchFile) && void 0 !== Om ? Om : mm => (0, bm.k)(mm);
-        this.fetchFile = mm => Dm((() => um(mm))), this.build = (mm, Qm) => Dm((() => xm(mm, Qm))), this.onWritten = null !== (nm = Vm.onWritten) && void 0 !== nm ? nm : null, this.onTaken = null !== (gm = Vm.onTaken) && void 0 !== gm ? gm : null, this.onPackFileFailed = null !== (Ym = Vm.onPackFileFailed) && void 0 !== Ym ? Ym : null, this.late = null !== (cm = Vm.late) && void 0 !== cm ? cm : Fm, this.onLateFile = null !== (Km = Vm.onLateFile) && void 0 !== Km ? Km : null, this.coreRests = null !== (ym = Vm.coreRests) && void 0 !== ym && ym, this.onHeld = null !== (em = Vm.onHeld) && void 0 !== em ? em : null, this.startupLeft = new Set(mm.startup);
-        for (const Xm of mm.startup) this.request(Xm)
+    class qU {
+      constructor(UU, pU, aU) {
+        var EU, XU, dU, HU, sU, hU, DU, vU, AU;
+        let nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = UU, this.onFailure = aU, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.broken = new Set, this.pA = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.coreRefused = new Set, this.startupLeft = void 0, this.fetchFile = void 0, this.build = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.late = void 0, this.onLateFile = void 0, this.coreRests = void 0, this.onHeld = void 0, this.firstHeld = null, this.lateWaits = new Map, this.playing = !0, this.stopped = !1, this.notDownloaded = new Map, this.refreshes = 0, this.nextSeq = 1;
+        const VU = null !== (EU = nU.pace) && void 0 !== EU ? EU : cU.f,
+          bU = null !== (XU = nU.fetchFile) && void 0 !== XU ? XU : UU => (0, KU.k)(UU);
+        this.fetchFile = UU => VU((() => bU(UU))), this.build = (UU, aU) => VU((() => pU(UU, aU))), this.onWritten = null !== (dU = nU.onWritten) && void 0 !== dU ? dU : null, this.onTaken = null !== (HU = nU.onTaken) && void 0 !== HU ? HU : null, this.onPackFileFailed = null !== (sU = nU.onPackFileFailed) && void 0 !== sU ? sU : null, this.late = null !== (hU = nU.late) && void 0 !== hU ? hU : MU, this.onLateFile = null !== (DU = nU.onLateFile) && void 0 !== DU ? DU : null, this.coreRests = null !== (vU = nU.coreRests) && void 0 !== vU && vU, this.onHeld = null !== (AU = nU.onHeld) && void 0 !== AU ? AU : null, this.startupLeft = new Set(UU.startup);
+        for (const cU of UU.startup) this.request(cU)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -3115,525 +3133,526 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(mm) {
-        return this.drawn.get(mm)
+      drawnUrl(UU) {
+        return this.drawn.get(UU)
       }
-      request(mm) {
-        var xm;
-        const Qm = this.pending.get(mm);
-        if (!0 === (null === Qm || void 0 === Qm ? void 0 : Qm.ask) || !0 === (null === (xm = this.lateWaits.get(mm)) || void 0 === xm ? void 0 : xm.lateOnly)) return;
-        const am = this.yy(mm, !0);
-        am.recheck = void 0 !== Qm;
-        const Xm = this.drawn.get(mm);
-        if (void 0 !== Xm) return am.held = !0, am.recheck = !0, void this.fetch(mm, am, Xm);
-        this.fetchWanted(mm, am)
+      request(UU) {
+        var pU;
+        const aU = this.pending.get(UU);
+        if (!0 === (null === aU || void 0 === aU ? void 0 : aU.ask) || !0 === (null === (pU = this.lateWaits.get(UU)) || void 0 === pU ? void 0 : pU.lateOnly)) return;
+        const EU = this.nA(UU, !0);
+        EU.recheck = void 0 !== aU;
+        const cU = this.drawn.get(UU);
+        if (void 0 !== cU) return EU.held = !0, EU.recheck = !0, void this.fetch(UU, EU, cU);
+        this.fetchWanted(UU, EU)
       }
       async refresh() {
-        const mm = ++this.refreshes,
-          xm = new Set;
-        for (const Om of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const mm of Om) 0 === (mm & bm.h) && xm.add(mm);
-        const Qm = [...xm];
-        let am;
+        const UU = ++this.refreshes,
+          pU = new Set;
+        for (const XU of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const UU of XU) 0 === (UU & KU.h) && pU.add(UU);
+        const aU = [...pU];
+        let EU;
         try {
-          am = await Promise.all(Qm.map((mm => this.wanted(mm))))
+          EU = await Promise.all(aU.map((UU => this.wanted(UU))))
         } catch {
           return null
         }
-        if (mm !== this.refreshes) return null;
-        const Xm = {
+        if (UU !== this.refreshes) return null;
+        const cU = {
           resent: 0,
           refetched: 0,
-          delivered: Qm.filter((mm => this.drawn.has(mm))).length
+          delivered: aU.filter((UU => this.drawn.has(UU))).length
         };
-        return Qm.forEach(((mm, xm) => {
+        return aU.forEach(((UU, pU) => {
           const {
-            url: Qm,
-            inPlaceOf: Om
-          } = am[xm], nm = this.pending.get(mm);
-          if (void 0 !== nm) {
-            if (nm.held || void 0 === nm.url) return void(nm.recheck = !0);
-            if (nm.url === Qm) return;
-            Xm.refetched++;
-            const xm = this.yy(mm, nm.ask);
-            return xm.recheck = nm.recheck, void this.fetch(mm, xm, Qm, Om)
+            url: aU,
+            inPlaceOf: XU
+          } = EU[pU], dU = this.pending.get(UU);
+          if (void 0 !== dU) {
+            if (dU.held || void 0 === dU.url) return void(dU.recheck = !0);
+            if (dU.url === aU) return;
+            cU.refetched++;
+            const pU = this.nA(UU, dU.ask);
+            return pU.recheck = dU.recheck, void this.fetch(UU, pU, aU, XU)
           }
-          const gm = this.written.get(mm);
-          void 0 === gm ? this.drawn.get(mm) !== (null !== Qm && void 0 !== Qm ? Qm : void 0) && (Xm.resent++, this.fetch(mm, this.yy(mm, !1), Qm, Om)) : gm.url !== (null !== Qm && void 0 !== Qm ? Qm : "") && (gm.attempt.recheck = !0)
-        })), Xm
+          const HU = this.written.get(UU);
+          void 0 === HU ? this.drawn.get(UU) !== (null !== aU && void 0 !== aU ? aU : void 0) && (cU.resent++, this.fetch(UU, this.nA(UU, !1), aU, XU)) : HU.url !== (null !== aU && void 0 !== aU ? aU : "") && (HU.attempt.recheck = !0)
+        })), cU
       }
-      taken(mm, xm) {
-        const Qm = new Set,
-          am = new Set;
-        for (const Xm of Array.from(xm)) 0 === (Xm & Pm) ? Qm.add(Xm) : am.add((Xm & ~Pm) >>> 0);
-        for (const [Xm, Om] of this.written) Om.seq > mm || (this.written.delete(Xm), Qm.has(Om.seq) ? this.refusedFile(Xm, Om) : this.takenFile(Xm, Om, !Om.empty && !am.has(Om.seq)))
+      taken(UU, pU) {
+        const aU = new Set,
+          EU = new Set;
+        for (const cU of Array.from(pU)) 0 === (cU & rU) ? aU.add(cU) : EU.add((cU & ~rU) >>> 0);
+        for (const [cU, XU] of this.written) XU.seq > UU || (this.written.delete(cU), aU.has(XU.seq) ? this.refusedFile(cU, XU) : this.takenFile(cU, XU, !XU.empty && !EU.has(XU.seq)))
       }
-      takenFile(mm, xm, Qm) {
+      takenFile(UU, pU, aU) {
         const {
-          attempt: am
-        } = xm;
-        if (Qm) {
-          var Xm, Om;
-          if (this.drawn.set(mm, xm.url), this.undrawn.delete(mm), this.notDownloaded.delete(mm), this.forgetLate(mm), xm.failed) this.broken.add(mm);
-          else this.broken.delete(mm), (null === (Om = this.firstHeld) || void 0 === Om ? void 0 : Om.file) !== mm || this.firstHeld.url !== om(xm.url) || this.firstHeld.came || this.tellHeld({
+          attempt: EU
+        } = pU;
+        if (aU) {
+          var cU, XU;
+          if (this.drawn.set(UU, pU.url), this.undrawn.delete(UU), this.notDownloaded.delete(UU), this.forgetLate(UU), pU.failed) this.broken.add(UU);
+          else this.broken.delete(UU), (null === (XU = this.firstHeld) || void 0 === XU ? void 0 : XU.file) !== UU || this.firstHeld.url !== RU(pU.url) || this.firstHeld.came || this.tellHeld({
             ...this.firstHeld,
             came: !0
           });
-          am.held || this.coreRefused.delete(mm), void 0 !== am.inPlaceOf ? this.refusedPack.set(mm, am.inPlaceOf) : am.held || this.refusedPack.delete(mm), null === (Xm = this.onTaken) || void 0 === Xm || Xm.call(this, mm, !0);
-          const Qm = this.pending.get(mm);
-          if (!0 === (null === Qm || void 0 === Qm ? void 0 : Qm.held) && Qm.url !== xm.url) {
-            const Qm = this.yy(mm, !0);
-            Qm.held = !0, Qm.recheck = !0, this.fetch(mm, Qm, xm.url)
+          EU.held || this.coreRefused.delete(UU), void 0 !== EU.inPlaceOf ? this.refusedPack.set(UU, EU.inPlaceOf) : EU.held || this.refusedPack.delete(UU), null === (cU = this.onTaken) || void 0 === cU || cU.call(this, UU, !0);
+          const aU = this.pending.get(UU);
+          if (!0 === (null === aU || void 0 === aU ? void 0 : aU.held) && aU.url !== pU.url) {
+            const aU = this.nA(UU, !0);
+            aU.held = !0, aU.recheck = !0, this.fetch(UU, aU, pU.url)
           }
         } else {
-          var nm;
-          this.drawn.has(mm) || this.undrawn.add(mm), null === (nm = this.onTaken) || void 0 === nm || nm.call(this, mm, !1)
+          var dU;
+          this.drawn.has(UU) || this.undrawn.add(UU), null === (dU = this.onTaken) || void 0 === dU || dU.call(this, UU, !1)
         }
-        am.recheck && this.resendIfChanged(mm)
+        EU.recheck && this.resendIfChanged(UU)
       }
-      refusedFile(mm, xm) {
-        var Qm, am;
-        if (null === (Qm = this.onTaken) || void 0 === Qm || Qm.call(this, mm, !1), this.refusedPack.set(mm, xm.url), this.coreRefused.add(mm), this.notDownloaded.delete(mm), this.pending.has(mm)) return void(null === (am = this.onPackFileFailed) || void 0 === am || am.call(this, mm, km(xm.url)));
-        const Xm = this.yy(mm, xm.attempt.ask);
-        Xm.recheck = xm.attempt.recheck, this.afterRefusal(mm, Xm, xm.url)
+      refusedFile(UU, pU) {
+        var aU, EU;
+        if (null === (aU = this.onTaken) || void 0 === aU || aU.call(this, UU, !1), this.refusedPack.set(UU, pU.url), this.coreRefused.add(UU), this.notDownloaded.delete(UU), this.pending.has(UU)) return void(null === (EU = this.onPackFileFailed) || void 0 === EU || EU.call(this, UU, lU(pU.url)));
+        const cU = this.nA(UU, pU.attempt.ask);
+        cU.recheck = pU.attempt.recheck, this.afterRefusal(UU, cU, pU.url)
       }
-      async afterRefusal(mm, xm, Qm) {
-        var am;
-        let Xm;
+      async afterRefusal(UU, pU, aU) {
+        var EU;
+        let cU;
         try {
-          Xm = await this.wanted(mm)
-        } catch (Om) {
-          return void(this.pending.get(mm) === xm && this.giveUp(mm, xm, Qm, Om))
+          cU = await this.wanted(UU)
+        } catch (XU) {
+          return void(this.pending.get(UU) === pU && this.giveUp(UU, pU, aU, XU))
         }
-        this.pending.get(mm) === xm && (Xm.inPlaceOf !== Qm ? xm.ask || (null !== (am = Xm.url) && void 0 !== am ? am : void 0) !== this.drawn.get(mm) ? this.fetch(mm, xm, Xm.url, Xm.inPlaceOf) : this.pending.delete(mm) : this.fallBack(mm, xm, Qm, km(Qm)))
+        this.pending.get(UU) === pU && (cU.inPlaceOf !== aU ? pU.ask || (null !== (EU = cU.url) && void 0 !== EU ? EU : void 0) !== this.drawn.get(UU) ? this.fetch(UU, pU, cU.url, cU.inPlaceOf) : this.pending.delete(UU) : this.fallBack(UU, pU, aU, lU(aU)))
       }
-      yy(mm, xm) {
-        const Qm = {
+      nA(UU, pU) {
+        const aU = {
           url: void 0,
-          ask: xm,
+          ask: pU,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(mm, Qm);
-        for (let am = this.ready.length - 1; am >= 0; am--) this.ready[am].file === mm && this.ready.splice(am, 1);
-        return Qm
+        this.pending.set(UU, aU);
+        for (let EU = this.ready.length - 1; EU >= 0; EU--) this.ready[EU].file === UU && this.ready.splice(EU, 1);
+        return aU
       }
-      async wanted(mm) {
-        const xm = await this.files.url(mm);
-        return null !== xm && this.refusedPack.get(mm) === xm ? {
-          url: await this.files.shippedUrl(mm),
-          inPlaceOf: xm
+      async wanted(UU) {
+        const pU = await this.files.url(UU);
+        return null !== pU && this.refusedPack.get(UU) === pU ? {
+          url: await this.files.shippedUrl(UU),
+          inPlaceOf: pU
         } : {
-          url: xm,
+          url: pU,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(mm, xm) {
-        const Qm = this.files.url(mm);
-        Qm instanceof Promise ? Qm.then((Qm => {
-          this.fetchFound(mm, xm, Qm)
-        }), (Qm => {
-          this.pending.get(mm) === xm && this.giveUp(mm, xm, "", Qm)
-        })) : this.fetchFound(mm, xm, Qm)
+      fetchWanted(UU, pU) {
+        const aU = this.files.url(UU);
+        aU instanceof Promise ? aU.then((aU => {
+          this.fetchFound(UU, pU, aU)
+        }), (aU => {
+          this.pending.get(UU) === pU && this.giveUp(UU, pU, "", aU)
+        })) : this.fetchFound(UU, pU, aU)
       }
-      fetchFound(mm, xm, Qm) {
-        null !== Qm && this.refusedPack.get(mm) === Qm ? Promise.resolve(this.files.shippedUrl(mm)).then((am => {
-          this.fetch(mm, xm, am, Qm)
-        }), (am => {
-          this.pending.get(mm) === xm && this.giveUp(mm, xm, Qm, am)
-        })) : this.fetch(mm, xm, Qm)
+      fetchFound(UU, pU, aU) {
+        null !== aU && this.refusedPack.get(UU) === aU ? Promise.resolve(this.files.shippedUrl(UU)).then((EU => {
+          this.fetch(UU, pU, EU, aU)
+        }), (EU => {
+          this.pending.get(UU) === pU && this.giveUp(UU, pU, aU, EU)
+        })) : this.fetch(UU, pU, aU)
       }
-      fetch(mm, xm, Qm, am) {
-        this.pending.get(mm) === xm && (xm.url = Qm, xm.inPlaceOf = am, null !== Qm ? this.load(mm, xm, Qm) : this.buildFile(mm, xm, "", tm))
+      fetch(UU, pU, aU, EU) {
+        this.pending.get(UU) === pU && (pU.url = aU, pU.inPlaceOf = EU, null !== aU ? this.load(UU, pU, aU) : this.buildFile(UU, pU, "", TU))
       }
-      load(mm, xm, Qm) {
-        const am = this.RK.get(mm);
-        (null === am || void 0 === am ? void 0 : am.url) !== Qm ? this.fetchFile(Qm).then((am => {
-          this.pending.get(mm) === xm && (this.keep(mm, Qm, am), this.buildFile(mm, xm, Qm, am))
-        }), (am => {
-          this.pending.get(mm) === xm && this.fallBack(mm, xm, Qm, am)
-        })) : this.buildFile(mm, xm, Qm, am.glb)
+      load(UU, pU, aU) {
+        const EU = this.pA.get(UU);
+        (null === EU || void 0 === EU ? void 0 : EU.url) !== aU ? this.fetchFile(aU).then((EU => {
+          this.pending.get(UU) === pU && (this.keep(UU, aU, EU), this.buildFile(UU, pU, aU, EU))
+        }), (EU => {
+          this.pending.get(UU) === pU && this.fallBack(UU, pU, aU, EU)
+        })) : this.buildFile(UU, pU, aU, EU.glb)
       }
-      buildFile(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Om = am.byteLength > 0 && (0, bm.m)(Qm) ? (mm | bm.e) >>> 0 : mm;
-        this.queueRecord(mm, xm, Qm, am, this.build(Om, am), Xm)
+      buildFile(UU, pU, aU, EU) {
+        let cU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const XU = EU.byteLength > 0 && (0, KU.o)(aU) ? (UU | KU.d) >>> 0 : UU;
+        this.queueRecord(UU, pU, aU, EU, this.build(XU, EU), cU)
       }
-      queueRecord(mm, xm, Qm, Xm, Om, nm) {
-        Om.then((Om => {
-          if (this.pending.get(mm) !== xm) return;
-          if (am.C + (0, am.He)(Om.byteLength) > am.Oc) return void this.ringRefused(mm, xm, Qm, new Jm(`${om(Qm)}'s record is ${Om.byteLength-Vm.b} bytes, past the cmd ring's ${am.Oc}`), nm);
-          const gm = {
-            file: mm,
-            url: Qm,
-            payload: Om,
-            glb: Xm,
-            attempt: xm
+      queueRecord(UU, pU, aU, cU, XU, dU) {
+        XU.then((XU => {
+          if (this.pending.get(UU) !== pU) return;
+          if (EU.I + (0, EU.$e)(XU.byteLength) > EU.id) return void this.ringRefused(UU, pU, aU, new fU(`${RU(aU)}'s record is ${XU.byteLength-VU.e} bytes, past the cmd ring's ${EU.id}`), dU);
+          const HU = {
+            file: UU,
+            url: aU,
+            payload: XU,
+            glb: cU,
+            attempt: pU
           };
-          nm ? this.ready.unshift(gm) : this.ready.push(gm)
+          dU ? this.ready.unshift(HU) : this.ready.push(HU)
         }))
       }
-      async fallBack(mm, xm, Qm, am) {
-        var Xm;
-        let Om = null,
-          nm = am;
+      async fallBack(UU, pU, aU, EU) {
+        var cU;
+        let XU = null,
+          dU = EU;
         try {
-          Om = await this.files.shippedUrl(mm)
-        } catch (gm) {
-          nm = gm
+          XU = await this.files.shippedUrl(UU)
+        } catch (HU) {
+          dU = HU
         }
-        this.pending.get(mm) === xm && (null !== Om && Om !== Qm ? (null === (Xm = this.onPackFileFailed) || void 0 === Xm || Xm.call(this, mm, am), xm.ask || this.drawn.get(mm) !== Om ? (xm.url = Om, xm.inPlaceOf = Qm, this.load(mm, xm, Om)) : this.pending.delete(mm)) : this.giveUp(mm, xm, Qm, nm))
+        this.pending.get(UU) === pU && (null !== XU && XU !== aU ? (null === (cU = this.onPackFileFailed) || void 0 === cU || cU.call(this, UU, EU), pU.ask || this.drawn.get(UU) !== XU ? (pU.url = XU, pU.inPlaceOf = aU, this.load(UU, pU, XU)) : this.pending.delete(UU)) : this.giveUp(UU, pU, aU, dU))
       }
-      ringRefused(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, bm.m)(Qm) ? this.fallBack(mm, xm, Qm, am): this.giveUp(mm, xm, Qm, am, Xm)
+      ringRefused(UU, pU, aU, EU) {
+        let cU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, KU.o)(aU) ? this.fallBack(UU, pU, aU, EU): this.giveUp(UU, pU, aU, EU, cU)
       }
-      giveUp(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(UU, pU, aU, EU) {
+        let cU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         if (this.onFailure({
-            file: mm,
-            url: om(Qm),
-            error: am,
-            startup: this.startupLeft.has(mm)
-          }), !xm.ask && this.drawn.has(mm)) return void this.pending.delete(mm);
-        const Om = cm(am);
-        if (null !== Om) {
-          var nm;
-          const gm = null !== (nm = this.notDownloaded.get(mm)) && void 0 !== nm ? nm : 0,
-            Ym = "missing" === Om || gm >= 8 || this.coreRefused.has(mm) && !this.drawn.has(mm);
-          return this.waitLate(mm, {
-            url: Qm,
-            kind: Om,
-            lateOnly: Ym,
-            inPlaceOf: xm.inPlaceOf
-          }), Ym && null === this.firstHeld && !this.stopped && this.tellHeld({
-            file: mm,
-            url: om(Qm),
-            kind: Om,
+            file: UU,
+            url: RU(aU),
+            error: EU,
+            startup: this.startupLeft.has(UU)
+          }), !pU.ask && this.drawn.has(UU)) return void this.pending.delete(UU);
+        const XU = DU(EU);
+        if (null !== XU) {
+          var dU;
+          const HU = null !== (dU = this.notDownloaded.get(UU)) && void 0 !== dU ? dU : 0,
+            sU = "missing" === XU || HU >= 8 || this.coreRefused.has(UU) && !this.drawn.has(UU);
+          return this.waitLate(UU, {
+            url: aU,
+            kind: XU,
+            lateOnly: sU,
+            inPlaceOf: pU.inPlaceOf
+          }), sU && null === this.firstHeld && !this.stopped && this.tellHeld({
+            file: UU,
+            url: RU(aU),
+            kind: XU,
             came: !1
-          }), gm >= 8 ? (this.pending.delete(mm), void(xm.recheck && this.resendIfChanged(mm))) : (this.notDownloaded.set(mm, gm + 1), void this.queueRecord(mm, xm, Qm, tm, Promise.resolve((0, Vm.j)(mm, (0, Dm.d)(am))), Xm))
+          }), HU >= 8 ? (this.pending.delete(UU), void(pU.recheck && this.resendIfChanged(UU))) : (this.notDownloaded.set(UU, HU + 1), void this.queueRecord(UU, pU, aU, TU, Promise.resolve((0, VU.p)(UU, (0, bU.h)(EU))), cU))
         }
-        this.buildFile(mm, xm, Qm, tm, Xm)
+        this.buildFile(UU, pU, aU, TU, cU)
       }
-      waitLate(mm, xm) {
-        const Qm = this.lateWaits.get(mm);
-        if (void 0 !== Qm && Qm.url !== xm.url && this.forgetLate(mm), this.stopped) return;
-        const am = (null === Qm || void 0 === Qm ? void 0 : Qm.url) === xm.url ? Qm.taker : Qm => {
-          this.lateCame(mm, xm.url, Qm)
+      waitLate(UU, pU) {
+        const aU = this.lateWaits.get(UU);
+        if (void 0 !== aU && aU.url !== pU.url && this.forgetLate(UU), this.stopped) return;
+        const EU = (null === aU || void 0 === aU ? void 0 : aU.url) === pU.url ? aU.taker : aU => {
+          this.lateCame(UU, pU.url, aU)
         };
-        this.lateWaits.set(mm, {
-          ...xm,
-          taker: am
-        }), this.playing && this.late.wait(xm.url, xm.kind, this.takesTurns(xm), am)
+        this.lateWaits.set(UU, {
+          ...pU,
+          taker: EU
+        }), this.playing && this.late.wait(pU.url, pU.kind, this.takesTurns(pU), EU)
       }
-      setPlaying(mm) {
-        if (mm !== this.playing) {
-          this.playing = mm;
-          for (const xm of this.lateWaits.values()) mm ? this.late.wait(xm.url, xm.kind, this.takesTurns(xm), xm.taker) : this.late.cancel(xm.url, xm.taker);
-          mm && this.lateWaits.size > 0 && this.late.wake()
+      setPlaying(UU) {
+        if (UU !== this.playing) {
+          this.playing = UU;
+          for (const pU of this.lateWaits.values()) UU ? this.late.wait(pU.url, pU.kind, this.takesTurns(pU), pU.taker) : this.late.cancel(pU.url, pU.taker);
+          UU && this.lateWaits.size > 0 && this.late.wake()
         }
       }
-      takesTurns(mm) {
-        return mm.lateOnly || this.coreRests
+      takesTurns(UU) {
+        return UU.lateOnly || this.coreRests
       }
-      tellHeld(mm) {
-        var xm;
-        this.firstHeld = mm, null === (xm = this.onHeld) || void 0 === xm || xm.call(this, mm)
+      tellHeld(UU) {
+        var pU;
+        this.firstHeld = UU, null === (pU = this.onHeld) || void 0 === pU || pU.call(this, UU)
       }
-      forgetLate(mm) {
-        const xm = this.lateWaits.get(mm);
-        this.lateWaits.delete(mm), void 0 !== xm && this.late.cancel(xm.url, xm.taker)
+      forgetLate(UU) {
+        const pU = this.lateWaits.get(UU);
+        this.lateWaits.delete(UU), void 0 !== pU && this.late.cancel(pU.url, pU.taker)
       }
-      lateCame(mm, xm, Qm) {
-        var am, Xm;
-        const Om = this.pending.get(mm),
-          nm = this.lateWaits.get(mm),
-          gm = void 0 !== nm && this.takesTurns(nm);
-        this.forgetLate(mm);
-        const Ym = this.drawn.get(mm) === xm,
-          cm = this.written.get(mm);
-        if ((null === cm || void 0 === cm ? void 0 : cm.url) === xm && !cm.empty || void 0 !== Om && Om.url !== xm || Ym && !gm) return;
-        this.keep(mm, xm, Qm);
-        const Km = this.yy(mm, null !== (am = null === Om || void 0 === Om ? void 0 : Om.ask) && void 0 !== am ? am : gm);
-        Km.url = xm, Km.held = Ym, Km.inPlaceOf = null === nm || void 0 === nm ? void 0 : nm.inPlaceOf, Km.recheck = !0, this.buildFile(mm, Km, xm, Qm), null === (Xm = this.onLateFile) || void 0 === Xm || Xm.call(this)
+      lateCame(UU, pU, aU) {
+        var EU, cU;
+        const XU = this.pending.get(UU),
+          dU = this.lateWaits.get(UU),
+          HU = void 0 !== dU && this.takesTurns(dU);
+        this.forgetLate(UU);
+        const sU = this.drawn.get(UU) === pU,
+          hU = this.written.get(UU);
+        if ((null === hU || void 0 === hU ? void 0 : hU.url) === pU && !hU.empty || void 0 !== XU && XU.url !== pU || sU && !HU) return;
+        this.keep(UU, pU, aU);
+        const DU = this.nA(UU, null !== (EU = null === XU || void 0 === XU ? void 0 : XU.ask) && void 0 !== EU ? EU : HU);
+        DU.url = pU, DU.held = sU, DU.inPlaceOf = null === dU || void 0 === dU ? void 0 : dU.inPlaceOf, DU.recheck = !0, this.buildFile(UU, DU, pU, aU), null === (cU = this.onLateFile) || void 0 === cU || cU.call(this)
       }
       stop() {
         this.stopped = !0;
-        for (const mm of Array.from(this.lateWaits.keys())) this.forgetLate(mm)
+        for (const UU of Array.from(this.lateWaits.keys())) this.forgetLate(UU)
       }
-      keep(mm, xm, Qm) {
-        var am, Xm;
-        this.keptTotal += Qm.byteLength - (null !== (am = null === (Xm = this.RK.get(mm)) || void 0 === Xm ? void 0 : Xm.glb.byteLength) && void 0 !== am ? am : 0), this.RK.set(mm, {
-          url: xm,
-          glb: Qm
+      keep(UU, pU, aU) {
+        var EU, cU;
+        this.keptTotal += aU.byteLength - (null !== (EU = null === (cU = this.pA.get(UU)) || void 0 === cU ? void 0 : cU.glb.byteLength) && void 0 !== EU ? EU : 0), this.pA.set(UU, {
+          url: pU,
+          glb: aU
         })
       }
-      async resendIfChanged(mm) {
-        var xm;
-        if (0 !== (mm & bm.h)) return;
-        let Qm;
+      async resendIfChanged(UU) {
+        var pU;
+        if (0 !== (UU & KU.h)) return;
+        let aU;
         try {
-          Qm = await this.wanted(mm)
+          aU = await this.wanted(UU)
         } catch {
           return
-        }(null !== (xm = Qm.url) && void 0 !== xm ? xm : void 0) === this.drawn.get(mm) || this.pending.has(mm) || this.written.has(mm) || this.fetch(mm, this.yy(mm, !1), Qm.url, Qm.inPlaceOf)
+        }(null !== (pU = aU.url) && void 0 !== pU ? pU : void 0) === this.drawn.get(UU) || this.pending.has(UU) || this.written.has(UU) || this.fetch(UU, this.nA(UU, !1), aU.url, aU.inPlaceOf)
       }
-      drain(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === mm) return;
-        let Qm = 0,
-          am = 0;
-        for (; am < this.ready.length && Qm < 262144;) {
-          const nm = this.ready[am];
-          if (this.written.has(nm.file)) {
-            am++;
+      drain(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === UU) return;
+        let aU = 0,
+          EU = 0;
+        for (; EU < this.ready.length && aU < 262144;) {
+          const dU = this.ready[EU];
+          if (this.written.has(dU.file)) {
+            EU++;
             continue
           }
-          const gm = this.nextSeq;
-          new DataView(nm.payload.buffer, nm.payload.byteOffset, nm.payload.byteLength).setUint32(Vm.c, gm, !0);
-          const Ym = nm.attempt.held && nm.glb.byteLength > 0 && this.drawn.get(nm.file) === nm.url;
-          if (mm(um, Ym ? 1 : 0, nm.payload)) {
-            if (this.nextSeq = gm >= Pm - 1 ? 1 : gm + 1, this.ready.splice(am, 1), Qm += nm.payload.byteLength, this.pending.delete(nm.file), this.startupLeft.delete(nm.file), this.written.set(nm.file, {
-                seq: gm,
-                url: nm.url,
-                empty: 0 === nm.glb.byteLength,
-                failed: (0, Vm.f)(nm.payload),
-                attempt: nm.attempt
-              }), nm.glb.byteLength > 0) try {
-              var Xm;
-              null === (Xm = this.onWritten) || void 0 === Xm || Xm.call(this, nm.file, nm.glb)
-            } catch (Om) {
-              console.warn("ModelFeed: reading the file's images failed", Om)
+          const HU = this.nextSeq;
+          new DataView(dU.payload.buffer, dU.payload.byteOffset, dU.payload.byteLength).setUint32(VU.f, HU, !0);
+          const sU = dU.attempt.held && dU.glb.byteLength > 0 && this.drawn.get(dU.file) === dU.url;
+          if (UU(CU, sU ? 1 : 0, dU.payload)) {
+            if (this.nextSeq = HU >= rU - 1 ? 1 : HU + 1, this.ready.splice(EU, 1), aU += dU.payload.byteLength, this.pending.delete(dU.file), this.startupLeft.delete(dU.file), this.written.set(dU.file, {
+                seq: HU,
+                url: dU.url,
+                empty: 0 === dU.glb.byteLength,
+                failed: (0, VU.i)(dU.payload),
+                attempt: dU.attempt
+              }), dU.glb.byteLength > 0) try {
+              var cU;
+              null === (cU = this.onWritten) || void 0 === cU || cU.call(this, dU.file, dU.glb)
+            } catch (XU) {
+              console.warn("ModelFeed: reading the file's images failed", XU)
             }
           } else {
-            if (null === xm || 0 === nm.glb.byteLength || xm(nm.payload.byteLength)) return;
-            this.ready.splice(am, 1);
-            const mm = new Jm(`${om(nm.url)}'s record is ${nm.payload.byteLength-Vm.b} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(nm.file, nm.attempt, nm.url, mm, !0)
+            if (null === pU || 0 === dU.glb.byteLength || pU(dU.payload.byteLength)) return;
+            this.ready.splice(EU, 1);
+            const UU = new fU(`${RU(dU.url)}'s record is ${dU.payload.byteLength-VU.e} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(dU.file, dU.attempt, dU.url, UU, !0)
           }
         }
       }
     }
 
-    function km(mm) {
-      return new Am(`presentation refused ${om(mm)}`)
+    function lU(UU) {
+      return new WU(`presentation refused ${RU(UU)}`)
     }
 
-    function om(mm) {
-      return mm.startsWith("data:") ? `${mm.slice(0,Math.min(Math.max(mm.indexOf(","),5),64))},...` : mm
+    function RU(UU) {
+      return UU.startsWith("data:") ? `${UU.slice(0,Math.min(Math.max(UU.indexOf(","),5),64))},...` : UU
     }
   },
-  42361: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      h: () => Om,
-      k: () => Km,
-      m: () => gm,
-      q: () => cm,
-      s: () => Ym
+  42990: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU,
+      h: () => dU,
+      k: () => vU,
+      o: () => sU,
+      r: () => DU,
+      v: () => hU
     });
-    var am = Qm(4176),
-      Xm = Qm(6875);
-    const Om = 2147483648,
-      nm = 1073741824;
+    var EU = aU(4233),
+      cU = aU(7013),
+      XU = aU(1618);
+    const dU = 2147483648,
+      HU = 1073741824;
 
-    function gm(mm) {
-      return mm.startsWith("data:")
+    function sU(UU) {
+      return UU.startsWith("data:")
     }
 
-    function Ym(mm) {
+    function hU(UU) {
       let {
-        onTableFailed: xm,
-        packUrl: Qm
+        onTableFailed: pU,
+        packUrl: aU
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      cm().catch((mm => {
-        null === xm || void 0 === xm || xm(mm)
+      DU().catch((UU => {
+        null === pU || void 0 === pU || pU(UU)
       }));
-      const am = async xm => (await cm()).fileUrl((xm & ~Om) >>> 0, mm);
+      const EU = async pU => (await DU()).fileUrl((pU & ~dU) >>> 0, UU);
       return {
         startup: [],
-        url: async mm => {
-          if (Qm && 0 === (mm & Om)) {
-            const xm = await cm(),
-              am = xm.filePackName(mm),
-              Xm = null === am || "lifeform" === xm.fileSource(mm) ? null : Qm(am);
-            if (null !== Xm) return Xm
+        url: async UU => {
+          if (aU && 0 === (UU & dU)) {
+            const pU = await DU(),
+              EU = pU.filePackName(UU),
+              cU = null === EU || "lifeform" === pU.fileSource(UU) ? null : aU(EU);
+            if (null !== cU) return cU
           }
-          return am(mm)
+          return EU(UU)
         },
-        shippedUrl: am
+        shippedUrl: EU
       }
     }
 
-    function cm() {
-      return Qm.e(60).then((() => Qm(45712)))
+    function DU() {
+      return aU.e(60).then((() => aU(46359)))
     }
-    async function Km(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return mm.startsWith("data:") ? (0, Xm.b)(mm.slice(mm.indexOf(",") + 1), xm) : (0, am.C)(mm, {
-        spare: xm
-      })
-    }
-  },
-  42369: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => cm,
-      c: () => Km,
-      f: () => Vm,
-      g: () => Dm,
-      j: () => Fm,
-      n: () => em,
-      r: () => bm
-    });
-    const am = 826427981,
-      Xm = 0,
-      Om = 1,
-      nm = 2,
-      gm = 44,
-      Ym = 58,
-      cm = 8,
-      Km = 4;
-
-    function ym(mm, xm, Qm) {
-      const Xm = (new TextEncoder).encode(Qm),
-        Om = cm + 4 * (xm.length + 2),
-        nm = new Uint8Array(Om + (Xm.byteLength + 3 & -4)),
-        gm = new DataView(nm.buffer);
-      return gm.setUint32(0, mm, !0), gm.setUint32(cm, am, !0), xm.forEach(((mm, xm) => {
-        gm.setUint32(cm + 4 * (xm + 1), mm, !0)
-      })), gm.setUint32(Om - 4, Xm.byteLength, !0), nm.set(Xm, Om), nm
-    }
-
-    function em(mm, xm) {
-      return ym(mm, [nm], xm)
-    }
-
-    function Fm(mm, xm) {
-      return ym(mm, [Om, Ym], xm)
-    }
-
-    function bm(mm, xm) {
-      return ym(mm, [Om, gm], xm)
-    }
-
-    function Vm(mm) {
-      const xm = cm;
-      if (mm.byteLength < xm + 8) return !1;
-      const Qm = new DataView(mm.buffer, mm.byteOffset, mm.byteLength);
-      return Qm.getUint32(xm, !0) === am && Qm.getUint32(xm + 4, !0) !== Xm
-    }
-
-    function Dm(mm) {
-      const xm = cm;
-      if (mm.byteLength < xm + 12) return !1;
-      const Qm = new DataView(mm.buffer, mm.byteOffset, mm.byteLength);
-      return Qm.getUint32(xm, !0) === am && Qm.getUint32(xm + 4, !0) === Om && Qm.getUint32(xm + 8, !0) === gm
+    async function vU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return UU.startsWith("data:") ? (0, cU.d)(UU.slice(UU.indexOf(",") + 1), pU) : (0, XU.j)(UU, (UU => (0, EU.J)(UU, {
+        spare: pU
+      })))
     }
   },
-  42145: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm,
-      h: () => Km,
-      j: () => nm,
-      l: () => Ym
+  42998: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU,
+      f: () => DU,
+      i: () => KU,
+      l: () => VU,
+      p: () => nU,
+      r: () => AU,
+      u: () => MU
     });
-    var am = Qm(41938);
-    class Xm extends Error {
-      constructor(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${mm}: the module trapped${Qm?" in an earlier call":""}: ${String(xm)}`, {
-          cause: xm
-        }), this.site = mm, this.trap = xm, this.earlier = Qm, this.name = "ModuleTrapError", xm instanceof Error && void 0 !== xm.stack && (this.stack = `${this.name}: ${this.message}\n${xm.stack}`)
+    const EU = 826427981,
+      cU = 0,
+      XU = 1,
+      dU = 2,
+      HU = 44,
+      sU = 58,
+      hU = 8,
+      DU = 4;
+
+    function vU(UU, pU, aU) {
+      const cU = (new TextEncoder).encode(aU),
+        XU = hU + 4 * (pU.length + 2),
+        dU = new Uint8Array(XU + (cU.byteLength + 3 & -4)),
+        HU = new DataView(dU.buffer);
+      return HU.setUint32(0, UU, !0), HU.setUint32(hU, EU, !0), pU.forEach(((UU, pU) => {
+        HU.setUint32(hU + 4 * (pU + 1), UU, !0)
+      })), HU.setUint32(XU - 4, cU.byteLength, !0), dU.set(cU, XU), dU
+    }
+
+    function AU(UU, pU) {
+      return vU(UU, [dU], pU)
+    }
+
+    function nU(UU, pU) {
+      return vU(UU, [XU, sU], pU)
+    }
+
+    function MU(UU, pU) {
+      return vU(UU, [XU, HU], pU)
+    }
+
+    function KU(UU) {
+      const pU = hU;
+      if (UU.byteLength < pU + 8) return !1;
+      const aU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      return aU.getUint32(pU, !0) === EU && aU.getUint32(pU + 4, !0) !== cU
+    }
+
+    function VU(UU) {
+      const pU = hU;
+      if (UU.byteLength < pU + 12) return !1;
+      const aU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
+      return aU.getUint32(pU, !0) === EU && aU.getUint32(pU + 4, !0) === XU && aU.getUint32(pU + 8, !0) === HU
+    }
+  },
+  42730: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      e: () => DU,
+      i: () => dU,
+      l: () => sU
+    });
+    var EU = aU(42517);
+    class cU extends Error {
+      constructor(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${UU}: the module trapped${aU?" in an earlier call":""}: ${String(pU)}`, {
+          cause: pU
+        }), this.site = UU, this.trap = pU, this.earlier = aU, this.name = "ModuleTrapError", pU instanceof Error && void 0 !== pU.stack && (this.stack = `${this.name}: ${this.message}\n${pU.stack}`)
       }
     }
-    const Om = new WeakMap;
+    const XU = new WeakMap;
 
-    function nm(mm) {
-      return Om.has(mm)
+    function dU(UU) {
+      return XU.has(UU)
     }
 
-    function gm(mm, xm) {
-      Om.has(mm) || Om.set(mm, xm)
+    function HU(UU, pU) {
+      XU.has(UU) || XU.set(UU, pU)
     }
 
-    function Ym(mm, xm) {
-      return !!(0, am.c)(xm) && (gm(mm, xm), !0)
+    function sU(UU, pU) {
+      return !!(0, EU.f)(pU) && (HU(UU, pU), !0)
     }
-    const cm = [
-      ["error", mm => mm.error],
-      ["unhandledrejection", mm => mm.reason]
+    const hU = [
+      ["error", UU => UU.error],
+      ["unhandledrejection", UU => UU.reason]
     ];
 
-    function Km(mm, xm, Qm) {
-      let nm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return Om.has(mm) ? Promise.reject(new Xm(xm, Om.get(mm), !0)) : new Promise(((Om, Ym) => {
-        const Km = Qm => {
-            gm(mm, Qm), Fm(), Ym(new Xm(xm, Qm))
+    function DU(UU, pU, aU) {
+      let dU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return XU.has(UU) ? Promise.reject(new cU(pU, XU.get(UU), !0)) : new Promise(((XU, sU) => {
+        const DU = aU => {
+            HU(UU, aU), nU(), sU(new cU(pU, aU))
           },
-          ym = mm => {
-            mm instanceof WebAssembly.RuntimeError ? Km(mm) : (Fm(), Ym(mm))
+          vU = UU => {
+            UU instanceof WebAssembly.RuntimeError ? DU(UU) : (nU(), sU(UU))
           },
-          em = cm.map((mm => {
-            let [xm, Qm] = mm;
-            return [xm, mm => {
-              const xm = Qm(mm);
-              (0, am.c)(xm) && Km(xm)
+          AU = hU.map((UU => {
+            let [pU, aU] = UU;
+            return [pU, UU => {
+              const pU = aU(UU);
+              (0, EU.f)(pU) && DU(pU)
             }]
           })),
-          Fm = () => {
-            for (const [mm, xm] of em) null === nm || void 0 === nm || nm.removeEventListener(mm, xm)
+          nU = () => {
+            for (const [UU, pU] of AU) null === dU || void 0 === dU || dU.removeEventListener(UU, pU)
           };
-        for (const [mm, xm] of em) null === nm || void 0 === nm || nm.addEventListener(mm, xm);
-        let bm;
+        for (const [UU, pU] of AU) null === dU || void 0 === dU || dU.addEventListener(UU, pU);
+        let MU;
         try {
-          bm = Qm()
-        } catch (Vm) {
-          return void ym(Vm)
+          MU = aU()
+        } catch (KU) {
+          return void vU(KU)
         }
-        bm.then((mm => {
-          Fm(), Om(mm)
-        }), ym)
+        MU.then((UU => {
+          nU(), XU(UU)
+        }), vU)
       }))
     }
   },
-  42251: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => lm,
-      C: () => km,
-      E: () => Am,
-      F: () => Zm,
-      J: () => Rm,
-      L: () => ax,
-      N: () => Qx,
-      R: () => Xx,
-      U: () => Um,
-      V: () => pm,
-      W: () => hm,
-      b: () => Im,
-      e: () => Em,
-      h: () => Hm,
-      k: () => zm,
-      o: () => jm,
-      r: () => Wm,
-      t: () => qm,
-      x: () => Mm
+  42833: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => qU,
+      D: () => fU,
+      F: () => WU,
+      J: () => OU,
+      M: () => cp,
+      Q: () => Ep,
+      T: () => Xp,
+      X: () => YU,
+      Y: () => jU,
+      _: () => BU,
+      b: () => GU,
+      f: () => SU,
+      g: () => Up,
+      k: () => oU,
+      n: () => yU,
+      q: () => JU,
+      s: () => kU,
+      w: () => QU,
+      x: () => eU
     });
-    var am = Qm(896),
-      Xm = Qm(8532),
-      Om = Qm(42254),
-      nm = Qm(42260);
-    const gm = 1,
-      Ym = 18,
-      cm = 19,
-      Km = 20,
-      ym = 21,
-      em = 22,
-      Fm = 25,
-      bm = 23,
-      Vm = 24,
-      Dm = {
-        [gm]: "link",
+    var EU = aU(945),
+      cU = aU(8673),
+      XU = aU(42841),
+      dU = aU(42850);
+    const HU = 1,
+      sU = 18,
+      hU = 19,
+      DU = 20,
+      vU = 21,
+      AU = 22,
+      nU = 25,
+      MU = 23,
+      KU = 24,
+      VU = {
+        [HU]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3647,46 +3666,46 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [Ym]: "retry linked",
-        [cm]: "fallback linked",
-        [Km]: "fallback failed",
-        [ym]: "link stalled",
-        [em]: "link left pending",
-        [bm]: "moved to general",
-        [Vm]: "moved to unlit",
-        [Fm]: "preview link left pending",
+        [sU]: "retry linked",
+        [hU]: "fallback linked",
+        [DU]: "fallback failed",
+        [vU]: "link stalled",
+        [AU]: "link left pending",
+        [MU]: "moved to general",
+        [KU]: "moved to unlit",
+        [nU]: "preview link left pending",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function um(mm, xm, Qm) {
-      return mm === Ym ? "program retry" : mm === gm ? "program link" : mm === ym ? "program link stall" : mm === em ? "program link pending" : mm === Fm ? "program preview link pending" : mm === cm || mm === Km || mm === bm || mm === Vm ? `program ${xm} ${Qm}` : "program"
+    function bU(UU, pU, aU) {
+      return UU === sU ? "program retry" : UU === HU ? "program link" : UU === vU ? "program link stall" : UU === AU ? "program link pending" : UU === nU ? "program preview link pending" : UU === hU || UU === DU || UU === MU || UU === KU ? `program ${pU} ${aU}` : "program"
     }
-    const Pm = 6,
-      tm = 7,
-      Jm = {
+    const CU = 6,
+      rU = 7,
+      TU = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [Pm]: "meshes pack retry recovered",
-        [tm]: "meshes pack retry failed"
+        [CU]: "meshes pack retry recovered",
+        [rU]: "meshes pack retry failed"
       };
 
-    function Am(mm, xm) {
-      return mm !== Xm.I.RenderInternal ? null : xm === Pm ? "recovered" : xm === tm ? "failed" : null
+    function fU(UU, pU) {
+      return UU !== cU.M.RenderInternal ? null : pU === CU ? "recovered" : pU === rU ? "failed" : null
     }
 
-    function Zm(mm, xm) {
-      return void 0 !== mm && null !== xm && mm.includes("model code") ? `${xm} pack: ${mm}` : mm
+    function WU(UU, pU) {
+      return void 0 !== UU && null !== pU && UU.includes("model code") ? `${pU} pack: ${UU}` : UU
     }
 
-    function km(mm) {
-      return "recovered" === mm ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function qU(UU) {
+      return "recovered" === UU ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const om = {
+    const lU = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3699,48 +3718,58 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      Sm = {
+      RU = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      Tm = 13,
-      rm = 14,
-      dm = 15,
-      sm = {
-        [Tm]: "underwater twins path",
-        [dm]: "underwater twins built"
+      FU = 13,
+      PU = 14,
+      IU = 15,
+      ZU = {
+        [FU]: "underwater twins path",
+        [IU]: "underwater twins built"
       };
 
-    function Gm(mm) {
-      return mm >>> 8 & 15
+    function xU(UU) {
+      return UU >>> 8 & 15
     }
 
-    function fm(mm) {
-      var xm;
-      return null !== (xm = am.rc[mm - 1]) && void 0 !== xm ? xm : null
+    function zU(UU) {
+      var pU;
+      return null !== (pU = EU.tc[UU - 1]) && void 0 !== pU ? pU : null
     }
 
-    function hm(mm, xm) {
-      if (mm !== Xm.I.RenderSerialLinks || (255 & xm) !== Tm) return null;
-      const Qm = Gm(xm);
-      if (0 === Qm) return "twins_on";
-      const am = fm(Qm);
-      return null === am ? null : `twins_off_${am}`
+    function BU(UU, pU) {
+      if (UU !== cU.M.RenderSerialLinks || (255 & pU) !== FU) return null;
+      const aU = xU(pU);
+      if (0 === aU) return "twins_on";
+      const EU = zU(aU);
+      return null === EU ? null : `twins_off_${EU}`
     }
 
-    function Um(mm) {
-      var xm;
-      const Qm = null === (xm = /\(([A-Za-z0-9_.:+-]{1,64}) \d+ ms\)$/.exec(null !== mm && void 0 !== mm ? mm : "")) || void 0 === xm ? void 0 : xm[1];
-      return null !== Qm && void 0 !== Qm ? Qm : null
+    function uU(UU) {
+      var pU;
+      const aU = xU(UU),
+        cU = {
+          twinsTrip: null !== (pU = zU(aU)) && void 0 !== pU ? pU : String(aU)
+        },
+        XU = EU.sc[(UU >>> 12 & 15) - 1];
+      return void 0 !== XU && (cU.twinsCall = XU, cU.twinsCallMs = String(UU >>> 16)), cU
     }
-    const Nm = {
+
+    function YU(UU) {
+      var pU;
+      const aU = null === (pU = /\(([A-Za-z0-9_.:+-]{1,64}) \d+ ms\)$/.exec(null !== UU && void 0 !== UU ? UU : "")) || void 0 === pU ? void 0 : pU[1];
+      return null !== aU && void 0 !== aU ? aU : null
+    }
+    const NU = {
         11: "none read after view",
         12: "some read after view"
       },
-      wm = {
+      LU = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3748,52 +3777,58 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...Nm,
-        ...sm,
-        [rm]: "underwater twins tripped",
+        ...NU,
+        ...ZU,
+        [PU]: "underwater twins tripped",
         18: "underwater waterline off slow build",
         19: "underwater waterline off slow read",
         20: "underwater waterline off early status",
         21: "underwater waterline off link stalled",
         22: "underwater waterline off program failed"
       },
-      Im = 16,
-      Em = 17,
-      Bm = 5;
+      GU = 16,
+      SU = 17,
+      iU = 5;
 
-    function pm(mm, xm, Qm) {
-      return mm === Xm.I.RenderSerialLinks && (xm & (1 << Bm) - 1) === Qm ? xm >>> Bm : null
+    function jU(UU, pU, aU) {
+      return UU === cU.M.RenderSerialLinks && (pU & (1 << iU) - 1) === aU ? pU >>> iU : null
     }
 
-    function lm(mm, xm) {
-      return mm === Xm.I.RenderSerialLinks && (255 & xm) === rm
+    function eU(UU, pU) {
+      return UU === cU.M.RenderSerialLinks && (255 & pU) === PU
     }
 
-    function Mm(mm, xm) {
-      return mm === Xm.I.RenderSerialLinks && (void 0 !== sm[255 & xm] || null !== pm(mm, xm, Im) || null !== pm(mm, xm, Em))
+    function QU(UU, pU) {
+      return UU === cU.M.RenderSerialLinks && (void 0 !== ZU[255 & pU] || null !== jU(UU, pU, GU) || null !== jU(UU, pU, SU))
     }
-    const im = {
+    const tU = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function Wm(mm, xm) {
-      return mm === Xm.I.RenderSerialLinks && void 0 !== Nm[xm]
+    function JU(UU, pU) {
+      return UU === cU.M.RenderSerialLinks && void 0 !== NU[pU]
     }
 
-    function jm(mm, xm) {
-      return mm === Xm.I.RenderInternal && (xm >>> 8 & 255) === em
+    function yU(UU, pU) {
+      return UU === cU.M.RenderInternal && (pU >>> 8 & 255) === AU
     }
 
-    function qm(mm, xm) {
-      return mm === Xm.I.RenderInternal && (xm >>> 8 & 255) === Fm
+    function kU(UU, pU) {
+      return UU === cU.M.RenderInternal && (pU >>> 8 & 255) === nU
     }
 
-    function zm(mm, xm) {
-      return mm === Xm.I.RenderSerialLinks && void 0 !== im[15 & xm]
+    function oU(UU, pU) {
+      return UU === cU.M.RenderSerialLinks && void 0 !== tU[15 & pU]
     }
-    const Lm = {
+
+    function gU(UU) {
+      const pU = (pU, aU) => (0, dU.c)(UU >>> pU & (1 << aU) - 1),
+        aU = UU >>> 30 & 1 ? " restored" : "";
+      return `link census ${tU[15&UU]} linked ${pU(22,8)} failed ${pU(4,6)} retried ${pU(10,6)} fallback ${pU(16,6)}${aU}`
+    }
+    const mU = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3802,124 +3837,112 @@ export const modules = {
       37442: "context lost"
     };
 
-    function Cm(mm, xm) {
-      var Qm;
-      return null !== (Qm = mm[xm]) && void 0 !== Qm ? Qm : (0, nm.e)(xm)
+    function wU(UU, pU) {
+      var aU;
+      return null !== (aU = UU[pU]) && void 0 !== aU ? aU : (0, dU.c)(pU)
     }
 
-    function Rm() {
-      return (0, nm.e)((0, Om.b)())
+    function OU() {
+      return (0, dU.c)((0, XU.e)())
     }
 
-    function Hm(mm, xm) {
-      switch (mm) {
-        case Xm.I.RenderSceneRowNotDrawn:
+    function Up(UU, pU) {
+      switch (UU) {
+        case cU.M.RenderSceneRowNotDrawn:
           return {
-            words: ` ${Cm(om,xm)}`, instance: String(xm), group: String(mm)
+            words: ` ${wU(lU,pU)}`, instance: String(pU), group: String(UU)
           };
-        case Xm.I.RenderChunkMeshNotDrawn: {
-          const Qm = 0 === (128 & xm) ? "" : " shortage",
-            am = xm >>> 8;
+        case cU.M.RenderChunkMeshNotDrawn: {
+          const aU = 0 === (128 & pU) ? "" : " shortage",
+            EU = pU >>> 8;
           return {
-            words: ` ${Cm(Sm,127&xm)}${Qm}${0===am?"":` kind ${(0,nm.e)(am)}`}`,
-            instance: String(xm),
-            group: String(mm)
+            words: ` ${wU(RU,127&pU)}${aU}${0===EU?"":` kind ${(0,dU.c)(EU)}`}`,
+            instance: String(pU),
+            group: String(UU)
           }
         }
-        case Xm.I.RenderInternal: {
-          const Qm = Cm(Jm, 255 & xm),
-            am = xm >>> 8 & 255;
-          if (0 === am) {
-            const am = Am(mm, xm);
-            return null !== am ? {
-              words: ` ${Qm}`,
-              instance: String(xm),
+        case cU.M.RenderInternal: {
+          const aU = wU(TU, 255 & pU),
+            EU = pU >>> 8 & 255;
+          if (0 === EU) {
+            const EU = fU(UU, pU);
+            return null !== EU ? {
+              words: ` ${aU}`,
+              instance: String(pU),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: am
+                modelPackRetry: EU
               }
             } : {
-              words: ` ${Qm}`,
-              instance: String(xm),
-              group: String(mm)
+              words: ` ${aU}`,
+              instance: String(pU),
+              group: String(UU)
             }
           }
-          const Xm = Cm(Dm, am),
-            Om = xm >>> 16;
+          const cU = wU(VU, EU),
+            XU = pU >>> 16;
           return {
-            words: ` ${Qm} ${Xm} program ${(0,nm.e)(Om)}`,
-            instance: `${Qm} ${Xm} ${Om}`,
-            group: um(am, Xm, Qm),
+            words: ` ${aU} ${cU} program ${(0,dU.c)(XU)}`,
+            instance: `${aU} ${cU} ${XU}`,
+            group: bU(EU, cU, aU),
             gpuDetails: {
-              programFailure: Xm,
-              program: String(Om)
+              programFailure: cU,
+              program: String(XU)
             }
           }
         }
-        case Xm.I.RenderSerialLinks: {
-          if (zm(mm, xm)) {
-            const mm = function(mm) {
-              const xm = (xm, Qm) => (0, nm.e)(mm >>> xm & (1 << Qm) - 1),
-                Qm = mm >>> 30 & 1 ? " restored" : "";
-              return `link census ${im[15&mm]} linked ${xm(22,8)} failed ${xm(4,6)} retried ${xm(10,6)} fallback ${xm(16,6)}${Qm}`
-            }(xm);
+        case cU.M.RenderSerialLinks: {
+          if (oU(UU, pU)) {
+            const UU = gU(pU);
             return {
-              words: ` ${mm}`,
-              instance: String(15 & xm),
+              words: ` ${UU}`,
+              instance: String(15 & pU),
               group: "link census",
               gpuDetails: {
-                linkCensus: mm
+                linkCensus: UU
               }
             }
           }
-          const Qm = 255 & xm;
-          if (Qm === rm || void 0 !== sm[Qm]) {
-            const Xm = Cm(wm, Qm),
-              Om = Qm === rm ? function(mm) {
-                var xm;
-                const Qm = Gm(mm),
-                  Xm = {
-                    twinsTrip: null !== (xm = fm(Qm)) && void 0 !== xm ? xm : String(Qm)
-                  },
-                  Om = am.qc[(mm >>> 12 & 15) - 1];
-                return void 0 !== Om && (Xm.twinsCall = Om, Xm.twinsCallMs = String(mm >>> 16)), Xm
-              }(xm) : void 0;
+          const aU = 255 & pU;
+          if (aU === PU || void 0 !== ZU[aU]) {
+            const EU = wU(LU, aU),
+              cU = aU === PU ? uU(pU) : void 0;
             return {
-              words: ` ${Xm}`,
-              instance: String(Qm),
-              group: String(mm),
+              words: ` ${EU}`,
+              instance: String(aU),
+              group: String(UU),
               gpuDetails: {
-                serialLinks: Xm,
-                ...Om
+                serialLinks: EU,
+                ...cU
               },
-              countContext: Om
+              countContext: cU
             }
           }
-          const Xm = pm(mm, xm, Im),
-            Om = pm(mm, xm, Em),
-            gm = null !== Xm ? `underwater twins ready ${Xm} ms after view` : null !== Om ? `underwater twins slowest step ${Om} ms` : Cm(wm, xm);
+          const EU = jU(UU, pU, GU),
+            cU = jU(UU, pU, SU),
+            XU = null !== EU ? `underwater twins ready ${EU} ms after view` : null !== cU ? `underwater twins slowest step ${cU} ms` : wU(LU, pU);
           return {
-            words: ` ${gm}`,
-            instance: String(xm),
-            group: String(mm),
+            words: ` ${XU}`,
+            instance: String(pU),
+            group: String(UU),
             gpuDetails: {
-              serialLinks: gm
+              serialLinks: XU
             }
           }
         }
-        case Xm.I.RenderGlErrorAfterRestore: {
-          const Qm = Cm(Lm, 65535 & xm),
-            am = xm >>> 16,
-            Xm = 65535 !== am;
+        case cU.M.RenderGlErrorAfterRestore: {
+          const aU = wU(mU, 65535 & pU),
+            EU = pU >>> 16,
+            cU = 65535 !== EU;
           return {
-            words: ` ${Qm}${Xm?` program ${(0,nm.e)(am)}`:""}`,
-            instance: String(xm),
-            group: String(mm),
-            gpuDetails: Xm ? {
-              glError: Qm,
-              program: String(am)
+            words: ` ${aU}${cU?` program ${(0,dU.c)(EU)}`:""}`,
+            instance: String(pU),
+            group: String(UU),
+            gpuDetails: cU ? {
+              glError: aU,
+              program: String(EU)
             } : {
-              glError: Qm
+              glError: aU
             }
           }
         }
@@ -3927,374 +3950,379 @@ export const modules = {
           return null
       }
     }
-    const mx = 2,
-      xx = new Map;
+    const pp = 2,
+      ap = new Map;
 
-    function Qx(mm) {
+    function Ep(UU) {
       let {
-        group: xm,
-        instance: Qm
-      } = mm, am = xx.get(xm);
-      return void 0 === am && (am = [], xx.set(xm, am)), !am.includes(Qm) && (am.length >= mx || (am.push(Qm), !1))
+        group: pU,
+        instance: aU
+      } = UU, EU = ap.get(pU);
+      return void 0 === EU && (EU = [], ap.set(pU, EU)), !EU.includes(aU) && (EU.length >= pp || (EU.push(aU), !1))
     }
 
-    function ax() {
-      return xx.size > 0
+    function cp() {
+      return ap.size > 0
     }
 
-    function Xx() {
-      xx.clear()
+    function Xp() {
+      ap.clear()
     }
   },
-  42334: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Tm,
-      d: () => Um
+  42954: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => IU,
+      h: () => NU
     });
-    var am = Qm(6531),
-      Xm = Qm(6538),
-      Om = Qm(2365),
-      nm = Qm(23),
-      gm = Qm(7347),
-      Ym = Qm(6444),
-      cm = Qm(941),
-      Km = Qm(32),
-      ym = (Qm(6485), Qm(6502));
-    const em = "lowFullModelDraw";
+    var EU = aU(6630),
+      cU = aU(6637),
+      XU = aU(2437),
+      dU = aU(31),
+      HU = aU(7498),
+      sU = aU(6562),
+      hU = aU(996),
+      DU = aU(43),
+      vU = (aU(6598), aU(6612));
 
-    function Fm() {
-      const mm = (0, cm.y)(),
-        xm = null === mm ? void 0 : function(mm) {
-          return "adreno_6" === mm ? (0, ym.f)() ? .1 : 1 : "adreno_7" === mm ? .1 : void 0
-        }(mm);
-      return void 0 !== xm && function() {
-        const mm = Km.f.getItem(em);
-        if ("number" === typeof mm && mm >= 0 && mm < 1) return mm;
-        const xm = Math.random();
-        return Km.f.setItem(em, xm), xm
-      }() >= xm
+    function AU(UU) {
+      return "adreno_6" === UU ? (0, vU.i)() ? .1 : 1 : "adreno_7" === UU ? .1 : void 0
     }
-    var bm = Qm(8532),
-      Vm = Qm(42338),
-      Dm = Qm(42342),
-      um = Qm(11078);
+    const nU = "lowFullModelDraw";
 
-    function Pm(mm, xm) {
-      const Qm = Dm.o[xm.policy];
-      if (void 0 !== xm.builtIn) return mm.setShaderPackPreset((0, am.h)(xm.builtIn, xm.plantless), Qm);
-      const Xm = (0, um.b)(xm.variants);
-      return mm.setShaderPack(Xm.variantFlags, Xm.hooks, Xm.moduleCodes, (0, Dm.D)(xm.layers), Qm, xm.keepCircleShadows)
+    function MU() {
+      const UU = (0, hU.x)(),
+        pU = null === UU ? void 0 : AU(UU);
+      return void 0 !== pU && KU() >= pU
     }
-    var tm = Qm(42346);
-    const Jm = 0,
-      Am = 1,
-      Zm = 2,
-      km = 3,
-      om = 4,
-      Sm = "shaderPack:failedToCompile";
-    class Tm extends Error {
-      constructor(mm) {
-        super(`the shader pack can't run in this game: ${mm}`), this.messageKey = mm, this.name = "ShaderPackJoinError"
+
+    function KU() {
+      const UU = DU.g.getItem(nU);
+      if ("number" === typeof UU && UU >= 0 && UU < 1) return UU;
+      const pU = Math.random();
+      return DU.g.setItem(nU, pU), pU
+    }
+    var VU = aU(8673),
+      bU = aU(42963),
+      CU = aU(42968),
+      rU = aU(11246);
+
+    function TU(UU, pU) {
+      const aU = CU.n[pU.policy];
+      if (void 0 !== pU.builtIn) return UU.setShaderPackPreset((0, EU.e)(pU.builtIn, pU.plantless), aU);
+      const cU = (0, rU.b)(pU.variants);
+      return UU.setShaderPack(cU.variantFlags, cU.hooks, cU.moduleCodes, (0, CU.J)(pU.layers), aU, pU.keepCircleShadows)
+    }
+    var fU = aU(42973);
+    const WU = 0,
+      qU = 1,
+      lU = 2,
+      RU = 3,
+      FU = 4,
+      PU = "shaderPack:failedToCompile";
+    class IU extends Error {
+      constructor(UU) {
+        super(`the shader pack can't run in this game: ${UU}`), this.messageKey = UU, this.name = "ShaderPackJoinError"
       }
     }
-    let rm = !1;
-    const dm = "strict";
+    let ZU = !1;
+    const xU = "strict";
 
-    function sm(mm) {
-      var xm;
-      return null !== (xm = mm.harnessPolicy) && void 0 !== xm ? xm : dm
+    function zU(UU) {
+      var pU;
+      return null !== (pU = UU.harnessPolicy) && void 0 !== pU ? pU : xU
     }
-    class Gm {
-      constructor(mm) {
-        this.deps = mm, this.pagePack = void 0, this.loaded = null, this.policy = dm, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = mm.load().catch((xm => (mm.warn("the shader pack could not load: the game draws without it", xm), {
+    class BU {
+      constructor(UU) {
+        this.deps = UU, this.pagePack = void 0, this.loaded = null, this.policy = xU, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = UU.load().catch((pU => (UU.warn("the shader pack could not load: the game draws without it", pU), {
           status: "none"
-        }))).then((async mm => (this.loaded = mm, "active" === mm.status && (this.handOverToPreviews(mm.pack, sm(mm)), this.policy = await this.homePolicy(mm), this.handOver()), mm)))
+        }))).then((async UU => (this.loaded = UU, "active" === UU.status && (this.handOverToPreviews(UU.pack, zU(UU)), this.policy = await this.homePolicy(UU), this.handOver()), UU)))
       }
-      async join(mm) {
+      async join(UU) {
         this.leave();
-        const xm = this.game,
-          [Qm, Om] = await Promise.all([this.pagePack, this.policyOf(mm)]);
-        if (xm !== this.game || "none" === Qm.status || rm) return null;
-        const nm = "active" === Qm.status ? (0, am.v)(Qm.pack, Om) : (0, Xm.p)(Qm.variants, Om);
-        if (nm && "active" === Qm.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (nm) {
-          const mm = this.cantRun(Qm, Om);
-          if (null !== mm) return mm
-        } else if ("blocked" === Qm.status || null === this.packCore()) return null;
-        return this.policy = Om, this.handOver(), nm && this.refused ? Sm : (this.joined = !0, this.offInThisGame = !nm, null)
+        const pU = this.game,
+          [aU, XU] = await Promise.all([this.pagePack, this.policyOf(UU)]);
+        if (pU !== this.game || "none" === aU.status || ZU) return null;
+        const dU = "active" === aU.status ? (0, EU.s)(aU.pack, XU) : (0, cU.p)(aU.variants, XU);
+        if (dU && "active" === aU.status && null === this.packCore()) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (dU) {
+          const UU = this.cantRun(aU, XU);
+          if (null !== UU) return UU
+        } else if ("blocked" === aU.status || null === this.packCore()) return null;
+        return this.policy = XU, this.handOver(), dU && this.refused ? PU : (this.joined = !0, this.offInThisGame = !dU, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const mm = await this.pagePack;
-        if ("active" !== mm.status || rm) return;
-        const xm = sm(mm);
-        xm !== this.policy && (this.policy = xm, this.handOver())
+        const UU = await this.pagePack;
+        if ("active" !== UU.status || ZU) return;
+        const pU = zU(UU);
+        pU !== this.policy && (this.policy = pU, this.handOver())
       }
-      async replay(mm) {
-        var xm;
-        const Qm = this.join(mm);
+      async replay(UU) {
+        var pU;
+        const aU = this.join(UU);
         this.replayGame = this.game;
-        const am = await Qm;
-        null === am ? (await (null === (xm = this.deps.looks) || void 0 === xm ? void 0 : xm.ensure(this.joinedGlLook()).catch((mm => {
-          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", mm)
-        }))), this.playable()) : this.deps.failInGame(am, !1)
+        const EU = await aU;
+        null === EU ? (await (null === (pU = this.deps.looks) || void 0 === pU ? void 0 : pU.ensure(this.joinedGlLook()).catch((UU => {
+          this.deps.warn("the replay's WebGL2 look did not load: terrain waits for it", UU)
+        }))), this.playable()) : this.deps.failInGame(EU, !1)
       }
-      cantRun(mm, xm) {
+      cantRun(UU, pU) {
         const {
-          noWebGpu: Qm
-        } = this.deps, am = this.packCore();
-        if ("blocked" === mm.status) {
-          return "shaderPack:failedUnchecked" === mm.messageKey && null === am && Qm.noAdapter ? Qm.messageKey : mm.messageKey
+          noWebGpu: aU
+        } = this.deps, EU = this.packCore();
+        if ("blocked" === UU.status) {
+          return "shaderPack:failedUnchecked" === UU.messageKey && null === EU && aU.noAdapter ? aU.messageKey : UU.messageKey
         }
-        return this.refused || this.failedPolicies.has(xm) ? Sm : null
+        return this.refused || this.failedPolicies.has(pU) ? PU : null
       }
       runsInJoinedGame() {
-        return this.joined && !this.offInThisGame && !rm
+        return this.joined && !this.offInThisGame && !ZU
       }
       joinedGlLook() {
         return this.runsInJoinedGame() ? "low" : "classic"
       }
       reachInJoinedGame() {
-        const mm = this.codeInJoinedGame();
-        return null === mm ? null : (0, tm.f)(mm, this.policy)
+        const UU = this.codeInJoinedGame();
+        return null === UU ? null : (0, fU.h)(UU, this.policy)
       }
       implInJoinedGame() {
-        const mm = this.codeInJoinedGame();
-        return null === mm ? null : (0, tm.e)(mm)
+        const UU = this.codeInJoinedGame();
+        return null === UU ? null : (0, fU.d)(UU)
       }
       codeInJoinedGame() {
-        var mm;
-        return this.runsInJoinedGame() && "active" === (null === (mm = this.loaded) || void 0 === mm ? void 0 : mm.status) ? this.loaded.pack : null
+        var UU;
+        return this.runsInJoinedGame() && "active" === (null === (UU = this.loaded) || void 0 === UU ? void 0 : UU.status) ? this.loaded.pack : null
       }
       couldntRunInJoinedGame() {
         return this.couldntRun
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(Sm);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(PU);
           else {
-            null !== this.couldntRun ? this.notify(gm.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [mm, xm] of this.fallbackPolicies) xm.has(this.policy) && this.notifyFallback(mm)
+            null !== this.couldntRun ? this.notify(HU.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [UU, pU] of this.fallbackPolicies) pU.has(this.policy) && this.notifyFallback(UU)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(mm) {
+      coreErrors(UU) {
         for (const {
-            code: xm,
-            detail: Qm
+            code: pU,
+            detail: aU
           }
-          of mm) {
-          if (xm !== bm.I.RenderShaderPackNotRun) continue;
-          const mm = 255 & Qm;
-          if (null === this.deps.looks || mm === km) switch (mm) {
-            case Jm:
+          of UU) {
+          if (pU !== VU.M.RenderShaderPackNotRun) continue;
+          const UU = 255 & aU;
+          if (null === this.deps.looks || UU === RU) switch (UU) {
+            case WU:
               this.refused = !0, this.failed();
               break;
-            case Am:
+            case qU:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case Zm:
-            case om: {
-              const xm = mm === om ? "sky" : "model";
-              let Qm = this.fallbackPolicies.get(xm);
-              Qm || (Qm = new Set, this.fallbackPolicies.set(xm, Qm)), Qm.add(this.policy), this.playing && this.notifyFallback(xm);
+            case lU:
+            case FU: {
+              const pU = UU === FU ? "sky" : "model";
+              let aU = this.fallbackPolicies.get(pU);
+              aU || (aU = new Set, this.fallbackPolicies.set(pU, aU)), aU.add(this.policy), this.playing && this.notifyFallback(pU);
               break
             }
           } else this.dropToClassic()
         }
       }
       dropToClassic() {
-        if (rm) return;
-        rm = !0, this.deps.droppedToClassic();
+        if (ZU) return;
+        ZU = !0, this.deps.droppedToClassic();
         const {
-          looks: mm,
-          core: xm,
-          previews: Qm
-        } = this.deps, am = () => {
-          for (const mm of [xm, Qm]) null !== mm && mm.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
+          looks: UU,
+          core: pU,
+          previews: aU
+        } = this.deps, EU = () => {
+          for (const UU of [pU, aU]) null !== UU && UU.setShaderPack(void 0, new Uint8Array, [], new Uint32Array, 0, !1)
         };
-        if (null === mm) return void am();
+        if (null === UU) return void EU();
         (async () => {
-          for (let Qm = 1;; Qm++) try {
-            return void await mm.ensure("classic")
-          } catch (xm) {
-            if (3 === Qm) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", xm);
-            await (0, Om.d)(2e3)
+          for (let aU = 1;; aU++) try {
+            return void await UU.ensure("classic")
+          } catch (pU) {
+            if (3 === aU) return void this.deps.warn("the default's WebGL2 look did not load: terrain waits for it", pU);
+            await (0, XU.b)(2e3)
           }
-        })().finally(am)
+        })().finally(EU)
       }
       failed() {
-        this.runsInJoinedGame() && (this.playing ? this.fail(Sm) : this.failedWhileJoining = !0)
+        this.runsInJoinedGame() && (this.playing ? this.fail(PU) : this.failedWhileJoining = !0)
       }
-      fail(mm) {
-        const xm = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(mm, xm)
+      fail(UU) {
+        const pU = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(UU, pU)
       }
-      notifyFallback(mm) {
-        this.notified.has(mm) || (this.notified.add(mm), this.notify(gm.e[mm].notice))
+      notifyFallback(UU) {
+        this.notified.has(UU) || (this.notified.add(UU), this.notify(HU.h[UU].notice))
       }
-      notify(mm, xm) {
-        const Qm = this.game;
-        this.deps.notify(mm, (() => Qm === this.game && this.joined), xm)
+      notify(UU, pU) {
+        const aU = this.game;
+        this.deps.notify(UU, (() => aU === this.game && this.joined), pU)
       }
       packCore() {
-        const mm = this.loaded;
-        return null === this.deps.looks || "active" === (null === mm || void 0 === mm ? void 0 : mm.status) && void 0 !== mm.pack.builtIn ? this.deps.core : null
+        const UU = this.loaded;
+        return null === this.deps.looks || "active" === (null === UU || void 0 === UU ? void 0 : UU.status) && void 0 !== UU.pack.builtIn ? this.deps.core : null
       }
       handOver() {
-        var mm;
-        const xm = this.packCore();
-        null !== xm && "active" === (null === (mm = this.loaded) || void 0 === mm ? void 0 : mm.status) && (Pm(xm, {
+        var UU;
+        const pU = this.packCore();
+        null !== pU && "active" === (null === (UU = this.loaded) || void 0 === UU ? void 0 : UU.status) && (TU(pU, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(mm, xm) {
+      handOverToPreviews(UU, pU) {
         const {
-          previews: Qm
+          previews: aU
         } = this.deps;
-        null === Qm || null !== this.deps.looks && void 0 === mm.builtIn || Pm(Qm, {
-          ...mm,
-          policy: xm
+        null === aU || null !== this.deps.looks && void 0 === UU.builtIn || TU(aU, {
+          ...UU,
+          policy: pU
         })
       }
-      homePolicy(mm) {
-        const xm = this.deps.likelyGame();
-        return null !== mm.harnessPolicy || null === xm ? Promise.resolve(sm(mm)) : this.policyOf(xm)
+      homePolicy(UU) {
+        const pU = this.deps.likelyGame();
+        return null !== UU.harnessPolicy || null === pU ? Promise.resolve(zU(UU)) : this.policyOf(pU)
       }
-      policyOf(mm) {
-        return this.deps.policyOf(mm).catch((mm => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", mm), dm)))
+      policyOf(UU) {
+        return this.deps.policyOf(UU).catch((UU => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", UU), xU)))
       }
     }
-    const fm = "wasmShaderPackNotice";
-    let hm = !1;
+    const uU = "wasmShaderPackNotice";
+    let YU = !1;
 
-    function Um(mm, xm, Xm, Om, cm) {
-      let Km = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      const ym = "compatibility_mode" === (null === cm || void 0 === cm ? void 0 : cm.reason),
-        em = ym ? null : mm,
-        bm = ym ? null : xm,
-        Dm = Promise.all([Promise.resolve().then((() => Qm(6464))), Promise.resolve().then((() => Qm(6511)))]).then((mm => {
+    function NU(UU, pU, EU, cU, XU) {
+      let hU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      const DU = "compatibility_mode" === (null === XU || void 0 === XU ? void 0 : XU.reason),
+        vU = DU ? null : UU,
+        AU = DU ? null : pU,
+        nU = Promise.all([Promise.resolve().then((() => aU(6586))), Promise.resolve().then((() => aU(6617)))]).then((UU => {
           let [{
-            noteShaderPackPresetRenderer: xm
+            noteShaderPackPresetRenderer: pU
           }, {
-            noteShaderPackPresetV2Renderer: Qm,
-            presetV2RendererOf: am
-          }] = mm;
-          xm((() => Promise.resolve(null !== em && "webgpu" === (null === cm || void 0 === cm ? void 0 : cm.backend)))), Qm(am(null !== em, cm))
-        })).catch((mm => {
-          Om("the shader pack preset test could not load", mm)
+            noteShaderPackPresetV2Renderer: aU,
+            presetV2RendererOf: EU
+          }] = UU;
+          pU((() => Promise.resolve(null !== vU && "webgpu" === (null === XU || void 0 === XU ? void 0 : XU.backend)))), aU(EU(null !== vU, XU))
+        })).catch((UU => {
+          cU("the shader pack preset test could not load", UU)
         }));
-      return hm || (hm = !0, nm.k.subscribe(fm, (mm => {
+      return YU || (YU = !0, dU.n.subscribe(uU, (UU => {
         let {
-          translationKey: xm,
-          stillCurrent: Qm,
-          reasonKey: am
-        } = mm;
-        Qm() && nm.k.LK("chat", (0, gm.i)(xm, am))
-      }))), new Gm({
-        load: async () => (await Dm, async function(mm, xm) {
-          const {
-            shaderPackPage: Xm,
-            harnessShaderPackMode: Om
-          } = await Qm.e(167).then((() => Qm(42585))), nm = await Xm.load();
-          if ("active" !== nm.status) return nm;
-          const {
-            pack: gm
-          } = nm;
-          if (void 0 !== gm.builtIn) {
-            if (null !== mm) {
-              if (rm) return {
-                status: "none"
-              };
-              try {
-                await mm.ensure("low")
-              } catch (cm) {
-                return xm("WebGL2's built-in Low look did not load: the page draws the default's", cm), {
-                  status: "none"
-                }
-              }
-            }
-            const Qm = (0, am.n)(gm.builtIn) && (null !== mm || Fm());
-            return {
-              status: "active",
-              pack: {
-                builtIn: gm.builtIn,
-                plantless: Qm
-              },
-              harnessPolicy: Om()
-            }
-          }
-          const {
-            shaderPackTextures: Ym
-          } = await Qm.e(168).then((() => Qm(11074)));
-          return {
-            status: "active",
-            pack: {
-              variants: gm.variants,
-              layers: Ym().layers,
-              keepCircleShadows: gm.keepCircleShadows
-            },
-            harnessPolicy: Om()
-          }
-        }(Km, Om)),
-        policyOf: Nm,
-        likelyGame: Vm.i,
-        core: em,
-        previews: bm,
-        noWebGpu: Xm,
-        notify: (mm, xm, Qm) => {
-          const am = {
-            translationKey: mm,
-            stillCurrent: xm,
-            reasonKey: Qm
+          translationKey: pU,
+          stillCurrent: aU,
+          reasonKey: EU
+        } = UU;
+        aU() && dU.n.Ov("chat", (0, HU.j)(pU, EU))
+      }))), new BU({
+        load: async () => (await nU, LU(hU, cU)),
+        policyOf: GU,
+        likelyGame: bU.h,
+        core: vU,
+        previews: AU,
+        noWebGpu: EU,
+        notify: (UU, pU, aU) => {
+          const EU = {
+            translationKey: UU,
+            stillCurrent: pU,
+            reasonKey: aU
           };
-          nm.k.LK(fm, am, !0)
+          dU.n.Ov(uU, EU, !0)
         },
-        failInGame: (mm, xm) => {
-          xm && Promise.all([Qm.e(167), Qm.e(330)]).then((() => Qm(44522))).then((mm => {
+        failInGame: (UU, pU) => {
+          pU && Promise.all([aU.e(166), aU.e(332)]).then((() => aU(45085))).then((UU => {
             let {
-              reportShaderPackFailedInGame: xm
-            } = mm;
-            xm()
-          })).catch((mm => {
-            Om("the shader pack's failure could not be reported", mm)
-          })), nm.k.LK(gm.c, mm)
+              reportShaderPackFailedInGame: pU
+            } = UU;
+            pU()
+          })).catch((UU => {
+            cU("the shader pack's failure could not be reported", UU)
+          })), dU.n.Ov(HU.f, UU)
         },
-        looks: Km,
+        looks: hU,
         droppedToClassic: () => {
-          (0, Ym.f)(), Promise.all([Qm.e(167), Qm.e(330)]).then((() => Qm(44522))).then((mm => {
+          (0, sU.d)(), Promise.all([aU.e(166), aU.e(332)]).then((() => aU(45085))).then((UU => {
             let {
-              reportLowDroppedToClassic: xm
-            } = mm;
-            xm()
-          })).catch((mm => {
-            Om("the built-in Low's drop to the default look could not be reported", mm)
+              reportLowDroppedToClassic: pU
+            } = UU;
+            pU()
+          })).catch((UU => {
+            cU("the built-in Low's drop to the default look could not be reported", UU)
           }))
         },
-        warn: Om
+        warn: cU
       })
     }
-    async function Nm(mm) {
-      var xm;
+    async function LU(UU, pU) {
+      const {
+        shaderPackPage: cU,
+        harnessShaderPackMode: XU
+      } = await aU.e(166).then((() => aU(43220))), dU = await cU.load();
+      if ("active" !== dU.status) return dU;
+      const {
+        pack: HU
+      } = dU;
+      if (void 0 !== HU.builtIn) {
+        if (null !== UU) {
+          if (ZU) return {
+            status: "none"
+          };
+          try {
+            await UU.ensure("low")
+          } catch (hU) {
+            return pU("WebGL2's built-in Low look did not load: the page draws the default's", hU), {
+              status: "none"
+            }
+          }
+        }
+        const aU = (0, EU.m)(HU.builtIn) && (null !== UU || MU());
+        return {
+          status: "active",
+          pack: {
+            builtIn: HU.builtIn,
+            plantless: aU
+          },
+          harnessPolicy: XU()
+        }
+      }
+      const {
+        shaderPackTextures: sU
+      } = await aU.e(167).then((() => aU(11237)));
+      return {
+        status: "active",
+        pack: {
+          variants: HU.variants,
+          layers: sU().layers,
+          keepCircleShadows: HU.keepCircleShadows
+        },
+        harnessPolicy: XU()
+      }
+    }
+    async function GU(UU) {
+      var pU;
       const [{
-        shaderPackPage: am,
-        harnessShaderPackMode: Xm
+        shaderPackPage: EU,
+        harnessShaderPackMode: cU
       }, {
-        getShaderPackPolicy: Om
-      }] = await Promise.all([Qm.e(167).then((() => Qm(42585))), Qm.e(331).then((() => Qm(54674)))]);
-      return await am.load(), null !== (xm = Xm()) && void 0 !== xm ? xm : Om(mm)
+        getShaderPackPolicy: XU
+      }] = await Promise.all([aU.e(166).then((() => aU(43220))), aU.e(333).then((() => aU(55292)))]);
+      return await EU.load(), null !== (pU = cU()) && void 0 !== pU ? pU : XU(UU)
     }
   },
-  42268: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      f: () => Om
+  42858: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      e: () => XU
     });
-    var am = Qm(8528);
-    const Xm = new Map([
+    var EU = aU(8668);
+    const cU = new Map([
       [1, "entities"],
       [2, "particle bursts"],
       [3, "particle systems"],
@@ -4306,306 +4334,308 @@ export const modules = {
       [9, "text"]
     ]);
 
-    function Om(mm) {
-      const xm = Xm.get(mm >>> am.Hd.STORE_SHIFT);
-      return void 0 === xm ? "unnamed store full" : `${xm} full at ${mm&am.Hd.ROWS}`
+    function XU(UU) {
+      const pU = cU.get(UU >>> EU.Yd.STORE_SHIFT);
+      return void 0 === pU ? "unnamed store full" : `${pU} full at ${UU&EU.Yd.ROWS}`
     }
 
-    function nm(mm) {
-      return "store " + (mm >>> am.Hd.STORE_SHIFT)
+    function dU(UU) {
+      return "store " + (UU >>> EU.Yd.STORE_SHIFT)
     }
   },
-  42371: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      e: () => Dm,
-      f: () => Ym,
-      h: () => cm,
-      l: () => Km,
-      m: () => em
+  43004: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU,
+      h: () => bU,
+      j: () => DU,
+      l: () => AU,
+      n: () => nU
     });
-    var am = Qm(42e3),
-      Xm = Qm(42373);
-    const Om = "atlas:",
-      nm = 3e4;
-    class gm extends Error {
-      constructor(mm, xm) {
-        super(`fetching ${mm} answered HTTP ${xm}`), this.url = mm, this.status = xm, this.name = "TerrainTextureFetchError"
+    var EU = aU(6692),
+      cU = aU(43006),
+      XU = aU(43009);
+    const dU = "atlas:",
+      HU = 3e4;
+
+    function sU(UU) {
+      return UU.textures.reduce(((UU, pU) => UU + pU.byteLength), 0)
+    }
+    class hU extends Error {
+      constructor(UU, pU) {
+        super(`fetching ${UU} answered HTTP ${pU}`), this.url = UU, this.status = pU, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function Ym(mm) {
-      if (!mm.startsWith(Om)) return null;
-      const xm = Number(mm.slice(Om.length));
-      return Number.isInteger(xm) && xm >= 0 ? xm : null
+    function DU(UU) {
+      if (!UU.startsWith(dU)) return null;
+      const pU = Number(UU.slice(dU.length));
+      return Number.isInteger(pU) && pU >= 0 ? pU : null
     }
-    async function cm() {
-      const mm = await Qm.e(9).then((() => Qm(40004)));
+
+    function vU(UU, pU) {
+      if (UU.startsWith(dU)) {
+        var aU;
+        const EU = DU(UU);
+        return null === EU ? null : null !== (aU = pU.atlasSheets[EU]) && void 0 !== aU ? aU : null
+      }
+      return pU.texture(UU)
+    }
+    async function AU() {
+      const UU = await aU.e(9).then((() => aU(40599)));
       return {
-        atlasSheets: mm.blockAtlasUrls,
-        texture: xm => {
-          var Qm, am, Om;
-          return null !== (Qm = null !== (am = null !== (Om = mm.animatedBlockTextures[xm]) && void 0 !== Om ? Om : mm.rotatedBlockTextures[xm]) && void 0 !== am ? am : Xm.b[xm]) && void 0 !== Qm ? Qm : null
+        atlasSheets: UU.blockAtlasUrls,
+        texture: pU => {
+          var aU, EU, XU;
+          return null !== (aU = null !== (EU = null !== (XU = UU.animatedBlockTextures[pU]) && void 0 !== XU ? XU : UU.rotatedBlockTextures[pU]) && void 0 !== EU ? EU : cU.e[pU]) && void 0 !== aU ? aU : null
         }
       }
     }
-    async function Km(mm) {
-      const xm = new AbortController,
-        Qm = setTimeout((() => {
-          xm.abort(new DOMException(`${mm} took over ${nm} ms`, "TimeoutError"))
-        }), nm);
-      let am;
+    async function nU(UU) {
+      const pU = new AbortController,
+        aU = setTimeout((() => {
+          pU.abort(new DOMException(`${UU} took over ${HU} ms`, "TimeoutError"))
+        }), HU);
+      let EU;
       try {
-        const Qm = await fetch(mm, {
-          signal: xm.signal
+        const aU = await fetch(UU, {
+          signal: pU.signal
         });
-        if (!Qm.ok) throw new gm(mm, Qm.status);
-        am = await Qm.blob()
+        if (!aU.ok) throw new hU(UU, aU.status);
+        EU = await aU.blob()
       } finally {
-        clearTimeout(Qm)
+        clearTimeout(aU)
       }
-      const Xm = await createImageBitmap(am, {
+      return (0, XU.c)((() => createImageBitmap(EU, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
-      });
-      try {
-        return em(Xm)
-      } finally {
-        Xm.close()
-      }
+      })))
     }
-    const ym = 8192;
-
-    function em(mm) {
-      const {
-        width: xm,
-        height: Qm
-      } = mm, Xm = Math.max(1, Math.min(Qm, ym)), Om = (0, am.h)(xm, Xm, {
-        willReadFrequently: !0
-      });
-      if (!Om) throw new Error("no 2D context to read the texture back");
-      Om.globalCompositeOperation = "copy";
-      const nm = new Uint8Array(xm * Qm * 4);
-      for (let am = 0; am < Qm; am += Xm) {
-        const gm = Math.min(Xm, Qm - am);
-        Om.drawImage(mm, 0, am, xm, gm, 0, 0, xm, gm), nm.set(Om.getImageData(0, 0, xm, gm).data, am * xm * 4)
-      }
-      return {
-        width: xm,
-        height: Qm,
-        pixels: nm
-      }
-    }
-    async function Fm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Km;
-      const am = [],
-        Xm = await Promise.all(mm.map((async mm => {
-          var Xm, nm;
-          const gm = null !== (Xm = null === (nm = xm.decoded) || void 0 === nm ? void 0 : nm.call(xm, mm)) && void 0 !== Xm ? Xm : null,
-            cm = null === gm ? function(mm, xm) {
-              if (mm.startsWith(Om)) {
-                var Qm;
-                const am = Ym(mm);
-                return null === am ? null : null !== (Qm = xm.atlasSheets[am]) && void 0 !== Qm ? Qm : null
-              }
-              return xm.texture(mm)
-            }(mm, xm) : null,
-            Km = null !== gm && void 0 !== gm ? gm : null === cm ? null : Qm(cm);
-          if (null === Km) return am.push({
-            name: mm,
-            url: cm,
-            error: new Error(`no URL for terrain texture ${mm}`)
+    async function MU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : nU;
+      const EU = [],
+        cU = (await Promise.all(UU.map((async UU => {
+          var cU, XU;
+          const dU = null !== (cU = null === (XU = pU.decoded) || void 0 === XU ? void 0 : XU.call(pU, UU)) && void 0 !== cU ? cU : null,
+            HU = null === dU ? vU(UU, pU) : null,
+            sU = null !== dU && void 0 !== dU ? dU : null === HU ? null : aU(HU);
+          if (null === sU) return EU.push({
+            name: UU,
+            url: HU,
+            error: new Error(`no URL for terrain texture ${UU}`)
           }), null;
           try {
-            const xm = await Km;
-            if (xm.pixels.byteLength !== xm.width * xm.height * 4) throw new Error(`decoded ${xm.pixels.byteLength} bytes for ${xm.width}x${xm.height} texels`);
+            const pU = await sU;
+            if (pU.pixels.byteLength !== pU.width * pU.height * 4) throw new Error(`decoded ${pU.pixels.byteLength} bytes for ${pU.width}x${pU.height} texels`);
             return {
-              name: mm,
-              texture: xm
+              name: UU,
+              texture: pU
             }
-          } catch (ym) {
-            return am.push({
-              name: mm,
-              url: cm,
-              error: ym
+          } catch (hU) {
+            return EU.push({
+              name: UU,
+              url: HU,
+              error: hU
             }), null
           }
-        }))),
-        nm = Xm.filter((mm => null !== mm)),
-        gm = new Uint32Array(2 * nm.length);
-      nm.forEach(((mm, xm) => {
+        })))).filter((UU => null !== UU)),
+        XU = new Uint32Array(2 * cU.length);
+      cU.forEach(((UU, pU) => {
         let {
-          texture: Qm
-        } = mm;
-        gm[2 * xm] = Qm.width, gm[2 * xm + 1] = Qm.height
+          texture: aU
+        } = UU;
+        XU[2 * pU] = aU.width, XU[2 * pU + 1] = aU.height
       }));
       return {
         handOver: {
-          names: nm.map((mm => {
+          names: cU.map((UU => {
             let {
-              name: xm
-            } = mm;
-            return xm
+              name: pU
+            } = UU;
+            return pU
           })),
-          textures: nm.map((mm => {
+          textures: cU.map((UU => {
             let {
-              texture: xm
-            } = mm;
-            return xm.pixels
+              texture: pU
+            } = UU;
+            return pU.pixels
           })),
-          sizes: gm
+          sizes: XU
         },
-        failures: am
+        failures: EU
       }
     }
-    const bm = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const KU = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function Vm() {}
-    class Dm {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bm,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = mm, this.retryMs = xm, this.keepBelow = Qm, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function VU() {}
+    class bU {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KU,
+          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = UU, this.retryMs = pU, this.keepBelow = aU, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cm,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const am = ++this.started,
-          Xm = {
-            decode: Qm.decode,
-            wholeAtlas: Qm.wholeAtlas
+      async swap(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AU,
+          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const EU = ++this.started,
+          cU = {
+            decode: aU.decode,
+            wholeAtlas: aU.wholeAtlas
           };
-        return this.loadAndHandOver(xm, Xm, mm, (() => {
-          var mm;
-          return am < this.landed || !1 === (null === (mm = Qm.wanted) || void 0 === mm ? void 0 : mm.call(Qm))
+        return this.loadAndHandOver(pU, cU, UU, (() => {
+          var UU;
+          return EU < this.landed || !1 === (null === (UU = aU.wanted) || void 0 === UU ? void 0 : UU.call(aU))
         }), {
-          onTaken: (mm, Qm) => {
-            this.landed = am, this.current = {
-              mine: am,
-              sources: xm,
-              load: Xm,
-              RK: mm,
-              failed: Qm
-            }
+          onTaken: (aU, XU) => {
+            this.landed = EU, this.current = {
+              mine: EU,
+              sources: pU,
+              load: cU,
+              pA: aU,
+              failed: XU
+            }, this.refillIfBlank(this.current, UU)
           }
         })
       }
-      restore(mm) {
-        var xm;
-        const Qm = this.current;
-        if (null === Qm) return Promise.resolve(null);
-        if ((null === (xm = this.restoring) || void 0 === xm ? void 0 : xm.mine) === Qm.mine) return this.restoring.done;
-        const am = {
-          mine: Qm.mine,
-          done: this.restoreLanded(Qm, mm).finally((() => {
-            this.restoring === am && (this.restoring = null)
+      restore(UU) {
+        var pU;
+        const aU = this.current;
+        if (null === aU) return Promise.resolve(null);
+        if ((null === (pU = this.restoring) || void 0 === pU ? void 0 : pU.mine) === aU.mine) return this.restoring.done;
+        const EU = {
+          mine: aU.mine,
+          done: this.restoreLanded(aU, UU).finally((() => {
+            this.restoring === EU && (this.restoring = null)
           }))
         };
-        return this.restoring = am, am.done
+        return this.restoring = EU, EU.done
       }
       get isRestoring() {
         return null !== this.restoring && this.restoring.mine === this.landed
       }
-      async restoreLanded(mm, xm) {
-        const Qm = () => this.landed !== mm.mine,
+      async restoreLanded(UU, pU) {
+        const aU = () => this.landed !== UU.mine,
           {
-            RK: am
-          } = mm;
-        if (null !== am) return this.stopped() ? null : this.core.setTerrainTextures(am.names, am.textures, am.sizes);
-        let Xm = xm;
-        for (let Om = 0;; Om++) {
-          const xm = this.retryMs.at(Om),
-            am = {
-              allOrNothingExcept: void 0 === xm ? void 0 : mm.failed
+            pA: EU
+          } = UU;
+        if (null !== EU) return this.stopped() ? null : (this.refillIfBlank(UU, pU), this.core.setTerrainTextures(EU.names, EU.textures, EU.sizes));
+        let cU = pU;
+        for (let XU = 0;; XU++) {
+          const pU = this.retryMs.at(XU),
+            EU = {
+              allOrNothingExcept: void 0 === pU ? void 0 : UU.failed
             },
-            nm = await this.loadAndHandOver(mm.sources, mm.load, Xm, Qm, am);
-          if (!1 !== nm || void 0 === xm || this.stopped()) return nm;
-          if (Xm = Vm, await new Promise((mm => {
-              setTimeout(mm, xm)
-            })), Qm()) return null
+            dU = await this.loadAndHandOver(UU.sources, UU.load, cU, aU, EU);
+          if (!1 !== dU || void 0 === pU || this.stopped()) return dU;
+          if (cU = VU, await new Promise((UU => {
+              setTimeout(UU, pU)
+            })), aU()) return null
         }
+      }
+      refillIfBlank(UU, pU) {
+        if (null === UU.pA || !(0, EU.o)() || !rU(UU.pA)) return;
+        this.loadAndHandOver(UU.sources, UU.load, pU, (() => this.landed !== UU.mine), {
+          allOrNothingExcept: UU.failed,
+          noBlankSheet: !0,
+          onTaken: (pU, aU) => {
+            this.current = {
+              ...UU,
+              pA: pU,
+              failed: aU
+            }
+          }
+        })
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(UU, pU, aU, EU) {
+        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const Om = this.core.terrainTextureNames();
-        var nm;
-        if (0 === Om.length) return null === (nm = Xm.onTaken) || void 0 === nm || nm.call(Xm, null, new Set), !0;
-        let gm, cm;
+        const XU = this.core.terrainTextureNames();
+        var dU;
+        if (0 === XU.length) return null === (dU = cU.onTaken) || void 0 === dU || dU.call(cU, null, new Set), !0;
+        let HU, hU;
         try {
-          gm = await mm(), cm = await Fm(Om, gm, xm.decode)
-        } catch (Dm) {
-          return am() ? null : (Qm({
+          HU = await UU(), hU = await MU(XU, HU, pU.decode)
+        } catch (bU) {
+          return EU() ? null : (aU({
             name: null,
             url: null,
-            error: Dm
+            error: bU
           }), !1)
         }
-        if (am() || this.stopped()) return null;
-        for (const Ym of cm.failures) Qm(Ym);
-        const Km = Xm.allOrNothingExcept;
-        if (void 0 !== Km && cm.failures.some((mm => {
+        if (EU() || this.stopped()) return null;
+        for (const sU of hU.failures) aU(sU);
+        const vU = cU.allOrNothingExcept;
+        if (void 0 !== vU && hU.failures.some((UU => {
             let {
-              name: xm
-            } = mm;
-            return null === xm || !Km.has(xm)
-          })) || !0 === xm.wholeAtlas && cm.failures.some((mm => {
+              name: pU
+            } = UU;
+            return null === pU || !vU.has(pU)
+          })) || !0 === pU.wholeAtlas && hU.failures.some((UU => {
             let {
-              name: xm
-            } = mm;
-            return null === xm || null !== Ym(xm)
+              name: pU
+            } = UU;
+            return null === pU || null !== DU(pU)
           }))) return !1;
         const {
-          handOver: ym
-        } = cm, em = function(mm) {
-          return mm.textures.reduce(((mm, xm) => mm + xm.byteLength), 0)
-        }(ym) < this.keepBelow, bm = this.core.setTerrainTextures(ym.names, ym.textures, ym.sizes, em ? void 0 : () => {
-          !async function(mm, xm) {
-            await xm;
-            for (const {
-                buffer: am
-              }
-              of mm) {
-              const mm = am;
-              var Qm;
-              if (!mm.detached) null === (Qm = mm.transfer) || void 0 === Qm || Qm.call(mm, 0)
-            }
-          }(ym.textures, gm.heldUntil)
-        });
-        if (bm) {
-          var Vm;
-          const mm = new Set(cm.failures.flatMap((mm => {
+          handOver: AU
+        } = hU;
+        if (!0 === cU.noBlankSheet && rU(AU)) return !1;
+        const nU = sU(AU) < this.keepBelow,
+          KU = this.core.setTerrainTextures(AU.names, AU.textures, AU.sizes, nU ? void 0 : () => {
+            CU(AU.textures, HU.heldUntil)
+          });
+        if (KU) {
+          var VU;
+          const UU = new Set(hU.failures.flatMap((UU => {
             let {
-              name: xm
-            } = mm;
-            return null === xm ? [] : [xm]
+              name: pU
+            } = UU;
+            return null === pU ? [] : [pU]
           })));
-          null === (Vm = Xm.onTaken) || void 0 === Vm || Vm.call(Xm, em ? ym : null, mm)
+          null === (VU = cU.onTaken) || void 0 === VU || VU.call(cU, nU ? AU : null, UU)
         }
-        return bm
+        return KU
       }
     }
-  },
-  42389: (mm, xm, Qm) => {
-    function am(mm) {
-      return "fetch" === mm || "timeout" === mm || "integrity" === mm ? "download" : "browser"
+    async function CU(UU, pU) {
+      await pU;
+      for (const {
+          buffer: EU
+        }
+        of UU) {
+        const UU = EU;
+        var aU;
+        if (!UU.detached) null === (aU = UU.transfer) || void 0 === aU || aU.call(UU, 0)
+      }
     }
-    Qm.d(xm, {
-      A: () => cm,
-      d: () => Xm,
-      f: () => em,
-      g: () => Fm,
-      j: () => Vm,
-      n: () => ym,
-      r: () => Km,
-      v: () => bm,
-      w: () => am
+
+    function rU(UU) {
+      let {
+        names: pU,
+        textures: aU
+      } = UU;
+      return pU.some(((UU, pU) => null !== DU(UU) && (0, XU.f)(aU[pU])))
+    }
+  },
+  43023: (UU, pU, aU) => {
+    function EU(UU) {
+      return "fetch" === UU || "timeout" === UU || "integrity" === UU ? "download" : "browser"
+    }
+    aU.d(pU, {
+      e: () => cU,
+      g: () => AU,
+      k: () => nU,
+      m: () => KU,
+      o: () => vU,
+      q: () => DU,
+      u: () => MU,
+      v: () => EU,
+      z: () => hU
     });
-    const Xm = "https://discord.gg/playbloxd",
-      Om = {
+    const cU = "https://discord.gg/playbloxd",
+      XU = {
         app: {
           first: "wasmUnsupported:noContextHelpApp",
           still: "wasmUnsupported:noContextStillHelpApp"
@@ -4635,11 +4665,11 @@ export const modules = {
           still: "wasmUnsupported:noContextStillHelpWait"
         }
       },
-      nm = {
+      dU = {
         first: "wasmUnsupported:graphicsLostHelpApp",
         still: "wasmUnsupported:stillBlockedHelpApp"
       },
-      gm = {
+      HU = {
         waiting: {
           closeBrowser: {
             first: "wasmUnsupported:graphicsLostHelpReload",
@@ -4659,8 +4689,8 @@ export const modules = {
             first: "wasmUnsupported:graphicsLostHelp",
             still: "wasmUnsupported:graphicsLostStillHelp"
           },
-          iphone: Om.iphone,
-          chromebook: Om.chromebook
+          iphone: XU.iphone,
+          chromebook: XU.chromebook
         },
         last: {
           closeBrowser: {
@@ -4678,13 +4708,13 @@ export const modules = {
         }
       };
 
-    function Ym(mm, xm, Qm) {
-      return "noContext" === mm || "openBrowser" === xm ? Om[xm] : "app" === xm ? nm : gm[Qm]["iphone" === xm || "chromebook" === xm ? xm : "closeBrowser"]
+    function sU(UU, pU, aU) {
+      return "noContext" === UU || "openBrowser" === pU ? XU[pU] : "app" === pU ? dU : HU[aU]["iphone" === pU || "chromebook" === pU ? pU : "closeBrowser"]
     }
 
-    function cm(mm, xm) {
-      const Qm = "app" === xm;
-      return "download" === mm ? {
+    function hU(UU, pU) {
+      const aU = "app" === pU;
+      return "download" === UU ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -4692,21 +4722,21 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === mm || "noContext" === mm || "graphicsLost" === mm ? {
+      } : "memory" === UU || "noContext" === UU || "graphicsLost" === UU ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${mm}Title`,
-        help: "memory" === mm ? "wasmUnsupported:memory" + (Qm ? "HelpApp" : "Help") : Ym(mm, xm, "last").first,
+        title: `wasmUnsupported:${UU}Title`,
+        help: "memory" === UU ? "wasmUnsupported:memory" + (aU ? "HelpApp" : "Help") : sU(UU, pU, "last").first,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back",
-        ..."memory" !== mm && {
-          noGraphics: mm
+        ..."memory" !== UU && {
+          noGraphics: UU
         }
       } : {
         icon: "face-dizzy",
-        title: Qm ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Qm ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === mm ? "noWebAssemblyHelp" : "help"),
+        title: aU ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: aU ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === UU ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -4714,53 +4744,53 @@ export const modules = {
       }
     }
 
-    function Km(mm, xm) {
+    function DU(UU, pU) {
       return {
-        ...cm(mm, xm),
-        help: Ym(mm, xm, "last").still
+        ...hU(UU, pU),
+        help: sU(UU, pU, "last").still
       }
     }
 
-    function ym(mm, xm, Qm) {
+    function vU(UU, pU, aU) {
       let {
-        stillNone: am,
-        keepsTrying: Xm,
-        framed: Om
-      } = Qm;
-      const nm = Ym(mm, xm, Om ? "framed" : "waiting"),
-        gm = {
-          ...cm(mm, xm),
-          help: am ? nm.still : nm.first
+        stillNone: EU,
+        keepsTrying: cU,
+        framed: XU
+      } = aU;
+      const dU = sU(UU, pU, XU ? "framed" : "waiting"),
+        HU = {
+          ...hU(UU, pU),
+          help: EU ? dU.still : dU.first
         };
-      return Xm ? {
-        ...gm,
+      return cU ? {
+        ...HU,
         note: "wasmUnsupported:keepsTrying"
-      } : gm
+      } : HU
     }
 
-    function em(mm, xm) {
+    function AU(UU, pU) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: xm ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: pU ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: mm.code
+          code: UU.code
         },
-        discordLink: xm,
+        discordLink: pU,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function Fm(mm, xm, Qm) {
-      const am = xm ? "wasmScreens:glOpenLostHelpApp" : Qm ? "wasmScreens:glOpenLostHelp" : "wasmScreens:glOpenLostHelpNoDiscord";
+    function nU(UU, pU, aU) {
+      const EU = pU ? "wasmScreens:glOpenLostHelpApp" : aU ? "wasmScreens:glOpenLostHelp" : "wasmScreens:glOpenLostHelpNoDiscord";
       return {
-        ...em(mm, Qm),
-        help: am
+        ...AU(UU, aU),
+        help: EU
       }
     }
 
-    function bm() {
+    function MU() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -4772,125 +4802,125 @@ export const modules = {
       }
     }
 
-    function Vm(mm, xm, Qm) {
+    function KU(UU, pU, aU) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: Qm ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: aU ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: mm.reason
+          reason: UU.reason
         },
-        discordLink: null === mm.name,
-        confirm: xm ? "general:reconnect" : mm.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === UU.name,
+        confirm: pU ? "general:reconnect" : UU.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  42254: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      d: () => cm
+  42841: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => sU,
+      h: () => hU
     });
-    var am = Qm(89),
-      Xm = Qm(7530);
-    const Om = "webgpuPipeline";
+    var EU = aU(106),
+      cU = aU(7674);
+    const XU = "webgpuPipeline";
 
-    function nm(mm) {
-      return mm.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function dU(UU) {
+      return UU.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let gm = null;
+    let HU = null;
 
-    function Ym() {
-      if (null === gm) try {
-        mm = (0, am.getBrowserName)(), xm = (0, am.getBrowserVersion)(), Qm = (0, am.getOperatingSystem)(), Xm = (0, am.getOperatingSystemVersion)(), gm = `${mm.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===xm?"unknown":nm(xm)}-${Qm}${void 0===Xm?"":`_${nm(Xm)}`}`
-      } catch (Om) {
-        console.warn("The user agent couldn't be read for its browser code", Om), gm = "unknown"
+    function sU() {
+      if (null === HU) try {
+        UU = (0, EU.getBrowserName)(), pU = (0, EU.getBrowserVersion)(), aU = (0, EU.getOperatingSystem)(), cU = (0, EU.getOperatingSystemVersion)(), HU = `${UU.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===pU?"unknown":dU(pU)}-${aU}${void 0===cU?"":`_${dU(cU)}`}`
+      } catch (XU) {
+        console.warn("The user agent couldn't be read for its browser code", XU), HU = "unknown"
       }
-      var mm, xm, Qm, Xm;
-      return gm
+      var UU, pU, aU, cU;
+      return HU
     }
 
-    function cm() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const xm = `WGPU-${Ym()}`,
-        am = (mm, am) => {
+    function hU() {
+      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const pU = `WGPU-${sU()}`,
+        EU = (UU, EU) => {
           const {
-            reason: nm,
-            message: gm
-          } = am, Ym = String(gm);
-          if ((0, Xm.z)(nm, Ym)) return;
-          const cm = {
-            pipeline: null !== mm && void 0 !== mm ? mm : "",
-            reason: String(nm),
-            browserMessage: Ym
+            reason: dU,
+            message: HU
+          } = EU, sU = String(HU);
+          if ((0, cU.r)(dU, sU)) return;
+          const hU = {
+            pipeline: null !== UU && void 0 !== UU ? UU : "",
+            reason: String(dU),
+            browserMessage: sU
           };
-          Promise.resolve().then((() => Qm(42237))).then((mm => {
+          Promise.resolve().then((() => aU(42826))).then((UU => {
             let {
-              reportCrash: Qm
-            } = mm;
-            Qm({
+              reportCrash: aU
+            } = UU;
+            aU({
               kind: "coreError",
-              code: xm,
-              site: Om,
+              code: pU,
+              site: XU,
               fatal: !1,
-              message: `${cm.pipeline} ${cm.reason}: ${cm.browserMessage}`,
-              details: cm,
-              error: am
+              message: `${hU.pipeline} ${hU.reason}: ${hU.browserMessage}`,
+              details: hU,
+              error: EU
             })
-          })).catch((mm => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", mm)
+          })).catch((UU => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", UU)
           }))
         },
-        nm = mm.createRenderPipelineAsync;
-      mm.createRenderPipelineAsync = function(mm) {
-        return nm.call(this, mm).catch((xm => {
-          throw am(mm.label, xm), xm
+        dU = UU.createRenderPipelineAsync;
+      UU.createRenderPipelineAsync = function(UU) {
+        return dU.call(this, UU).catch((pU => {
+          throw EU(UU.label, pU), pU
         }))
       };
-      const gm = mm.createComputePipelineAsync;
-      mm.createComputePipelineAsync = function(mm) {
-        return gm.call(this, mm).catch((xm => {
-          throw am(mm.label, xm), xm
+      const HU = UU.createComputePipelineAsync;
+      UU.createComputePipelineAsync = function(UU) {
+        return HU.call(this, UU).catch((pU => {
+          throw EU(UU.label, pU), pU
         }))
       }
     }
   },
-  8682: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => Vm,
-      E: () => Om,
-      H: () => gm,
-      L: () => cm,
-      e: () => nm,
-      f: () => Xm,
-      j: () => ym,
-      m: () => em,
-      q: () => Dm,
-      s: () => Ym,
-      t: () => am,
-      x: () => Fm,
-      y: () => bm
+  8806: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => KU,
+      D: () => XU,
+      F: () => HU,
+      G: () => hU,
+      e: () => dU,
+      h: () => cU,
+      i: () => vU,
+      m: () => AU,
+      p: () => VU,
+      t: () => sU,
+      w: () => EU,
+      x: () => nU,
+      z: () => MU
     });
-    const am = ["public", "unlisted", "private"],
-      Xm = {
+    const EU = ["public", "unlisted", "private"],
+      cU = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      Om = 20,
-      nm = {
+      XU = 20,
+      dU = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      gm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Ym = ["default", "customSchematic"],
-      cm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Km = ["survival", "peaceful", "creative"],
-      ym = ["default", "flat", "twoDimensions", "skyGrid"],
-      em = ["dayNight", "fallDamage", "survivalGuns"],
-      Fm = {
+      HU = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      sU = ["default", "customSchematic"],
+      hU = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      DU = ["survival", "peaceful", "creative"],
+      vU = ["default", "flat", "twoDimensions", "skyGrid"],
+      AU = ["dayNight", "fallDamage", "survivalGuns"],
+      nU = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -4900,187 +4930,187 @@ export const modules = {
         }
       };
 
-    function bm(mm) {
-      return Km.includes(mm)
+    function MU(UU) {
+      return DU.includes(UU)
     }
 
-    function Vm(mm) {
-      return ym.includes(mm)
+    function KU(UU) {
+      return vU.includes(UU)
     }
-    const Dm = ["global", "perLobby", "none"]
+    const VU = ["global", "perLobby", "none"]
   },
-  11078: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => dm,
-      f: () => sm,
-      i: () => Sm,
-      j: () => om
+  11246: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => IU,
+      d: () => ZU,
+      g: () => RU,
+      h: () => lU
     });
-    var am = Qm(6538);
-    const Xm = 8,
-      Om = 3,
-      nm = 1,
-      gm = 2,
-      Ym = 4,
-      cm = 8,
-      Km = 16,
-      ym = 32,
-      em = 64,
-      Fm = 128,
-      bm = 256,
-      Vm = 512,
-      Dm = 1024,
-      um = 2048,
-      Pm = 4096,
-      tm = 16384,
-      Jm = 32768,
-      Am = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", am.i, am.h];
+    var EU = aU(6637);
+    const cU = 8,
+      XU = 3,
+      dU = 1,
+      HU = 2,
+      sU = 4,
+      hU = 8,
+      DU = 16,
+      vU = 32,
+      AU = 64,
+      nU = 128,
+      MU = 256,
+      KU = 512,
+      VU = 1024,
+      bU = 2048,
+      CU = 4096,
+      rU = 16384,
+      TU = 32768,
+      fU = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", EU.i, EU.g];
 
-    function Zm(mm) {
-      if (!mm) return 0;
-      const xm = Am.indexOf(mm);
-      if (xm <= 0) throw new Error(`"${mm}" is not a shader pack hook function`);
-      return xm
+    function WU(UU) {
+      if (!UU) return 0;
+      const pU = fU.indexOf(UU);
+      if (pU <= 0) throw new Error(`"${UU}" is not a shader pack hook function`);
+      return pU
     }
 
-    function km(mm) {
-      if (0 === mm) return null;
-      const xm = Am[mm];
-      if (void 0 === xm) throw new Error(`${mm} is not a shader pack hook function id`);
-      return xm
+    function qU(UU) {
+      if (0 === UU) return null;
+      const pU = fU[UU];
+      if (void 0 === pU) throw new Error(`${UU} is not a shader pack hook function id`);
+      return pU
     }
 
-    function om(mm) {
-      const xm = am.d.length;
+    function lU(UU) {
+      const pU = EU.d.length;
       return {
-        strict: mm >= xm,
-        program: am.d[mm % xm]
+        strict: UU >= pU,
+        program: EU.d[UU % pU]
       }
     }
 
-    function Sm(mm) {
-      return Number(mm.strict) * am.d.length + am.d.indexOf(mm.program)
+    function RU(UU) {
+      return Number(UU.strict) * EU.d.length + EU.d.indexOf(UU.program)
     }
 
-    function Tm(mm) {
-      return "" === mm ? [] : mm.split(" ")
+    function FU(UU) {
+      return "" === UU ? [] : UU.split(" ")
     }
 
-    function rm(mm) {
-      if (null === mm) return 0;
-      if (mm === am.i) return bm;
-      if (mm === am.h) return Vm;
-      throw new Error(`"${mm}" is not what bloxdSky calls`)
+    function PU(UU) {
+      if (null === UU) return 0;
+      if (UU === EU.i) return MU;
+      if (UU === EU.g) return KU;
+      throw new Error(`"${UU}" is not what bloxdSky calls`)
     }
 
-    function dm(mm) {
-      const xm = {
-        variantFlags: new Uint16Array(Xm),
-        hooks: new Uint8Array(Xm * Om),
-        moduleCodes: Array(Xm).fill(""),
-        reads: Array(2 * Xm).fill("")
+    function IU(UU) {
+      const pU = {
+        variantFlags: new Uint16Array(cU),
+        hooks: new Uint8Array(cU * XU),
+        moduleCodes: Array(cU).fill(""),
+        reads: Array(2 * cU).fill("")
       };
-      for (const Qm of mm) {
-        const mm = Sm(Qm.key),
-          am = (mm, xm) => null === Qm.hooks.surface || Qm.reads.fragment.includes(mm) ? 0 : xm;
-        xm.variantFlags[mm] = (Qm.sceneDepth ? nm : 0) | (Qm.movesVertices ? gm : 0) | (Qm.sunShadow ? Ym : 0) | (Qm.airShadow ? cm : 0) | (Qm.discards ? Km : 0) | am("localPosition", ym) | am("enchantSpeed", em) | am("enchantTier", Fm) | rm(Qm.sky) | (Qm.noise ? Dm : 0) | (Qm.stars ? um : 0) | (Qm.fogsLast ? Pm : 0) | (Qm.texel ? tm : 0) | (Qm.skyCells ? Jm : 0), xm.hooks[mm * Om] = Zm(Qm.hooks.vertex), xm.hooks[mm * Om + 1] = Zm(Qm.hooks.surface), xm.hooks[mm * Om + 2] = Zm(Qm.hooks.light), xm.moduleCodes[mm] = Qm.moduleCode, xm.reads[2 * mm] = Qm.reads.vertex.join(" "), xm.reads[2 * mm + 1] = Qm.reads.fragment.join(" ")
+      for (const aU of UU) {
+        const UU = RU(aU.key),
+          EU = (UU, pU) => null === aU.hooks.surface || aU.reads.fragment.includes(UU) ? 0 : pU;
+        pU.variantFlags[UU] = (aU.sceneDepth ? dU : 0) | (aU.movesVertices ? HU : 0) | (aU.sunShadow ? sU : 0) | (aU.airShadow ? hU : 0) | (aU.discards ? DU : 0) | EU("localPosition", vU) | EU("enchantSpeed", AU) | EU("enchantTier", nU) | PU(aU.sky) | (aU.noise ? VU : 0) | (aU.stars ? bU : 0) | (aU.fogsLast ? CU : 0) | (aU.texel ? rU : 0) | (aU.skyCells ? TU : 0), pU.hooks[UU * XU] = WU(aU.hooks.vertex), pU.hooks[UU * XU + 1] = WU(aU.hooks.surface), pU.hooks[UU * XU + 2] = WU(aU.hooks.light), pU.moduleCodes[UU] = aU.moduleCode, pU.reads[2 * UU] = aU.reads.vertex.join(" "), pU.reads[2 * UU + 1] = aU.reads.fragment.join(" ")
       }
-      if (mm.some((mm => void 0 !== mm.retryModuleCode))) {
-        const Qm = Array(Xm).fill("");
-        for (const xm of mm) Qm[Sm(xm.key)] = xm.retryModuleCode ?? "";
-        xm.moduleCodes.push(...Qm)
+      if (UU.some((UU => void 0 !== UU.retryModuleCode))) {
+        const aU = Array(cU).fill("");
+        for (const pU of UU) aU[RU(pU.key)] = pU.retryModuleCode ?? "";
+        pU.moduleCodes.push(...aU)
       }
-      return xm
+      return pU
     }
 
-    function sm(mm) {
+    function ZU(UU) {
       const {
-        hooks: xm,
-        moduleCodes: Qm,
-        reads: ym
-      } = mm;
-      return Array.from(mm.variantFlags, ((mm, em) => {
-        const Fm = em * Om,
-          Am = Qm[Xm + em];
+        hooks: pU,
+        moduleCodes: aU,
+        reads: vU
+      } = UU;
+      return Array.from(UU.variantFlags, ((UU, AU) => {
+        const nU = AU * XU,
+          fU = aU[cU + AU];
         return {
-          key: om(em),
+          key: lU(AU),
           hooks: {
-            vertex: km(xm[Fm]),
-            surface: km(xm[Fm + 1]),
-            light: km(xm[Fm + 2])
+            vertex: qU(pU[nU]),
+            surface: qU(pU[nU + 1]),
+            light: qU(pU[nU + 2])
           },
-          moduleCode: Qm[em],
-          sceneDepth: 0 !== (mm & nm),
-          sunShadow: 0 !== (mm & Ym),
-          airShadow: 0 !== (mm & cm),
-          movesVertices: 0 !== (mm & gm),
-          discards: 0 !== (mm & Km),
-          sky: 0 !== (mm & bm) ? am.i : 0 !== (mm & Vm) ? am.h : null,
-          noise: 0 !== (mm & Dm),
-          stars: 0 !== (mm & um),
-          fogsLast: 0 !== (mm & Pm),
-          texel: 0 !== (mm & tm),
-          skyCells: 0 !== (mm & Jm),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Qm[em]),
+          moduleCode: aU[AU],
+          sceneDepth: 0 !== (UU & dU),
+          sunShadow: 0 !== (UU & sU),
+          airShadow: 0 !== (UU & hU),
+          movesVertices: 0 !== (UU & HU),
+          discards: 0 !== (UU & DU),
+          sky: 0 !== (UU & MU) ? EU.i : 0 !== (UU & KU) ? EU.g : null,
+          noise: 0 !== (UU & VU),
+          stars: 0 !== (UU & bU),
+          fogsLast: 0 !== (UU & CU),
+          texel: 0 !== (UU & rU),
+          skyCells: 0 !== (UU & TU),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(aU[AU]),
           reads: {
-            vertex: Tm(ym[2 * em]),
-            fragment: Tm(ym[2 * em + 1])
+            vertex: FU(vU[2 * AU]),
+            fragment: FU(vU[2 * AU + 1])
           },
-          ...Am ? {
-            retryModuleCode: Am
+          ...fU ? {
+            retryModuleCode: fU
           } : {}
         }
       }))
     }
   },
-  42342: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => Ym,
-      B: () => nm,
-      D: () => tm,
-      H: () => Dm,
-      I: () => um,
-      L: () => Pm,
-      e: () => Xm,
-      i: () => am,
-      m: () => Vm,
-      n: () => Fm,
-      o: () => Jm,
-      r: () => Km,
-      s: () => ym,
-      u: () => Om,
-      v: () => cm,
-      x: () => gm
+  42968: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => sU,
+      F: () => dU,
+      J: () => rU,
+      M: () => VU,
+      Q: () => bU,
+      R: () => CU,
+      e: () => cU,
+      i: () => EU,
+      j: () => KU,
+      k: () => nU,
+      n: () => TU,
+      p: () => DU,
+      q: () => vU,
+      s: () => XU,
+      w: () => hU,
+      y: () => HU
     });
-    const am = 3,
-      Xm = 0,
-      Om = 1,
-      nm = 2,
-      gm = {
+    const EU = 3,
+      cU = 0,
+      XU = 1,
+      dU = 2,
+      HU = {
         uniform: 3,
-        xF: 4,
+        cM: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      Ym = 10,
-      cm = {
+      sU = 10,
+      hU = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Km = {
+      DU = {
         texture: 14,
         sampler: 15
       },
-      ym = 256,
-      em = "BloxdPackInputs",
-      Fm = "bloxdPackInputs",
-      bm = [{
+      vU = 256,
+      AU = "BloxdPackInputs",
+      nU = "bloxdPackInputs",
+      MU = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -5105,94 +5135,95 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Vm = 80;
+      KU = 80;
 
-    function Dm() {
-      const mm = bm.map((mm => {
+    function VU() {
+      const UU = MU.map((UU => {
           let {
-            name: xm,
-            type: Qm
-          } = mm;
-          return `    ${xm}: ${Qm},\n`
+            name: pU,
+            type: aU
+          } = UU;
+          return `    ${pU}: ${aU},\n`
         })).join(""),
-        xm = `@group(${am})`,
-        Qm = Km;
-      return `struct ${em} {\n${mm}}\n${xm} @binding(${Xm}) var<uniform> ${Fm}: ${em};\n${xm} @binding(${Qm.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${xm} @binding(${Qm.sampler}) var bloxdNoiseSampler: sampler;\n`
+        pU = `@group(${EU})`,
+        aU = DU;
+      return `struct ${AU} {\n${UU}}\n${pU} @binding(${cU}) var<uniform> ${nU}: ${AU};\n${pU} @binding(${aU.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${pU} @binding(${aU.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function um() {
-      const mm = new Uint8Array(ym * ym * 4);
-      for (let xm = 0; xm < mm.length; xm++) {
-        let Qm = xm ^ xm >>> 16;
-        Qm = Math.imul(Qm, 2146121005), Qm ^= Qm >>> 15, Qm = Math.imul(Qm, 2221713035), mm[xm] = (Qm ^ Qm >>> 16) >>> 24
+    function bU() {
+      const UU = new Uint8Array(vU * vU * 4);
+      for (let pU = 0; pU < UU.length; pU++) {
+        let aU = pU ^ pU >>> 16;
+        aU = Math.imul(aU, 2146121005), aU ^= aU >>> 15, aU = Math.imul(aU, 2221713035), UU[pU] = (aU ^ aU >>> 16) >>> 24
       }
-      return mm
+      return UU
     }
 
-    function Pm(mm, xm) {
-      const Qm = new DataView(mm, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Vm),
-        [am, Xm, Om, nm, gm, Ym] = bm;
-      Qm.setFloat32(am.offset, xm.seconds, !0), Qm.setUint32(Xm.offset, xm.lit ? 1 : 0, !0);
-      for (let cm = 0; cm < 3; cm++) Qm.setInt32(Om.offset + 4 * cm, xm.renderOffset[cm], !0), Qm.setFloat32(nm.offset + 4 * cm, xm.sunDirection[cm], !0), Qm.setFloat32(gm.offset + 4 * cm, xm.eyePosition[cm], !0), Qm.setFloat32(Ym.offset + 4 * cm, xm.shadowDirection[cm], !0)
+    function CU(UU, pU) {
+      const aU = new DataView(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, KU),
+        [EU, cU, XU, dU, HU, sU] = MU;
+      aU.setFloat32(EU.offset, pU.seconds, !0), aU.setUint32(cU.offset, pU.lit ? 1 : 0, !0);
+      for (let hU = 0; hU < 3; hU++) aU.setInt32(XU.offset + 4 * hU, pU.renderOffset[hU], !0), aU.setFloat32(dU.offset + 4 * hU, pU.sunDirection[hU], !0), aU.setFloat32(HU.offset + 4 * hU, pU.eyePosition[hU], !0), aU.setFloat32(sU.offset + 4 * hU, pU.shadowDirection[hU], !0)
     }
 
-    function tm(mm) {
-      const xm = new Uint32Array(Math.max(1, mm.length));
-      return mm.forEach(((mm, Qm) => {
+    function rU(UU) {
+      const pU = new Uint32Array(Math.max(1, UU.length));
+      return UU.forEach(((UU, aU) => {
         let {
-          id: am,
-          rotation: Xm
-        } = mm;
-        xm[Qm] = 65535 & am | (3 & Xm) << 16
-      })), xm
+          id: EU,
+          rotation: cU
+        } = UU;
+        pU[aU] = 65535 & EU | (3 & cU) << 16
+      })), pU
     }
-    const Jm = {
+    const TU = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  42393: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am,
-      c: () => Om,
-      f: () => Ym,
-      h: () => nm,
-      l: () => Xm
+  43027: (UU, pU, aU) => {
+    function EU(UU) {
+      return UU instanceof WebAssembly.RuntimeError ? /unreachable/i.test(UU.message) ? "unreachable" : /out of bounds/i.test(UU.message) ? "out_of_bounds" : "runtime_error" : (UU instanceof RangeError || UU instanceof Error && "InternalError" === UU.name) && /call stack|recursion/i.test(UU.message) ? "stack_overflow" : "js_error"
+    }
+    aU.d(pU, {
+      e: () => cU,
+      f: () => dU,
+      j: () => hU,
+      l: () => HU,
+      m: () => XU
     });
-    const am = /^alloc_failed (\d+) bytes$/;
+    const cU = /^alloc_failed (\d+) bytes$/;
 
-    function Xm(mm, xm) {
-      return Om(mm, xm) ? `trap=alloc_failed ${xm} bytes` : `trap=${mm}`
+    function XU(UU, pU) {
+      return dU(UU, pU) ? `trap=alloc_failed ${pU} bytes` : `trap=${UU}`
     }
 
-    function Om(mm, xm) {
-      return "unreachable" === mm && xm > 0
+    function dU(UU, pU) {
+      return "unreachable" === UU && pU > 0
     }
 
-    function nm(mm, xm, Qm) {
-      const am = function(mm) {
-        return mm instanceof WebAssembly.RuntimeError ? /unreachable/i.test(mm.message) ? "unreachable" : /out of bounds/i.test(mm.message) ? "out_of_bounds" : "runtime_error" : (mm instanceof RangeError || mm instanceof Error && "InternalError" === mm.name) && /call stack|recursion/i.test(mm.message) ? "stack_overflow" : "js_error"
-      }(mm);
-      if ("unreachable" !== am) return {
-        kind: am,
+    function HU(UU, pU, aU) {
+      const cU = EU(UU);
+      if ("unreachable" !== cU) return {
+        kind: cU,
         panic: null,
         refusedBytes: 0
       };
-      const Xm = xm(),
-        Om = Qm();
+      const XU = pU(),
+        dU = aU();
       return {
-        kind: am,
-        panic: Om > 0 ? null : Xm,
-        refusedBytes: Om
+        kind: cU,
+        panic: dU > 0 ? null : XU,
+        refusedBytes: dU
       }
     }
-    const gm = 300;
+    const sU = 300;
 
-    function Ym(mm) {
-      return mm.replace(/\s*\n\s*/g, " / ").slice(0, gm)
+    function hU(UU) {
+      return UU.replace(/\s*\n\s*/g, " / ").slice(0, sU)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

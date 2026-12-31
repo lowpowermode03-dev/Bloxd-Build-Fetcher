@@ -1,776 +1,457 @@
 export const id = 384;
 export const ids = [384];
 export const modules = {
-  55980: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      ReadExrDataAsync: () => uE,
-      _ExrTextureLoader: () => IE
+  56240: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      _KTXTextureLoader: () => VU
     });
-    var cD = aD(44106),
-      mD = aD(44259),
-      kD = aD(44342);
-    const TD = 4,
-      vD = 4,
-      nD = 1,
-      sD = 2,
-      ID = 8,
-      uD = 65536,
-      yD = uD >> 3,
-      SD = 14,
-      CD = 65537,
-      FD = 1 << SD,
-      jD = FD - 1,
-      VD = 59,
-      eD = 63,
-      bD = 2 + eD - VD;
-    var WD, wD;
-
-    function MD(DD, ED) {
-      const aD = new Uint8Array(DD);
-      let cD = 0;
-      for (; 0 != aD[ED.value + cD];) cD += 1;
-      const mD = (new TextDecoder).decode(aD.slice(ED.value, ED.value + cD));
-      return ED.value = ED.value + cD + 1, mD
-    }
-
-    function AD(DD, ED) {
-      const aD = DD.getInt32(ED.value, !0);
-      return ED.value += TD, aD
-    }
-
-    function PD(DD, ED) {
-      const aD = DD.getUint32(ED.value, !0);
-      return ED.value += TD, aD
-    }
-
-    function ND(DD, ED) {
-      const aD = DD.getUint8(ED.value);
-      return ED.value += nD, aD
-    }
-
-    function GD(DD, ED) {
-      const aD = DD.getUint16(ED.value, !0);
-      return ED.value += sD, aD
-    }
-
-    function tD(DD, ED) {
-      const aD = DD[ED.value];
-      return ED.value += nD, aD
-    }
-
-    function KD(DD, ED) {
-      let aD;
-      return aD = "getBigInt64" in DataView.prototype ? Number(DD.getBigInt64(ED.value, !0)) : DD.getUint32(ED.value + 4, !0) + Number(DD.getUint32(ED.value, !0) << 32), ED.value += ID, aD
-    }
-
-    function HD(DD, ED) {
-      const aD = DD.getFloat32(ED.value, !0);
-      return ED.value += vD, aD
-    }
-
-    function QD(DD, ED) {
-      return (0, kD.d)(GD(DD, ED))
-    }
-
-    function rD(DD, ED) {
-      return (0, kD.h)((0, mD.b)(HD(DD, ED), -kD.g, kD.g))
-    }
-
-    function qD(DD, ED, aD, cD) {
-      switch (aD) {
-        case "string":
-        case "stringvector":
-        case "iccProfile":
-          return function(DD, ED, aD) {
-            const cD = (new TextDecoder).decode(new Uint8Array(DD).slice(ED.value, ED.value + aD));
-            return ED.value = ED.value + aD, cD
-          }(DD.buffer, ED, cD);
-        case "chlist":
-          return function(DD, ED, aD) {
-            const cD = ED.value,
-              mD = [];
-            for (; ED.value < cD + aD - 1;) {
-              const aD = MD(DD.buffer, ED),
-                cD = AD(DD, ED),
-                kD = ND(DD, ED);
-              ED.value += 3;
-              const TD = AD(DD, ED),
-                vD = AD(DD, ED);
-              mD.push({
-                name: aD,
-                pixelType: cD,
-                pLinear: kD,
-                xSampling: TD,
-                ySampling: vD
-              })
-            }
-            return ED.value += 1, mD
-          }(DD, ED, cD);
-        case "chromaticities":
-          return function(DD, ED) {
-            return {
-              redX: HD(DD, ED),
-              redY: HD(DD, ED),
-              greenX: HD(DD, ED),
-              greenY: HD(DD, ED),
-              blueX: HD(DD, ED),
-              blueY: HD(DD, ED),
-              whiteX: HD(DD, ED),
-              whiteY: HD(DD, ED)
-            }
-          }(DD, ED);
-        case "compression":
-          return function(DD, ED) {
-            return ND(DD, ED)
-          }(DD, ED);
-        case "box2i":
-          return function(DD, ED) {
-            return {
-              xMin: AD(DD, ED),
-              yMin: AD(DD, ED),
-              xMax: AD(DD, ED),
-              yMax: AD(DD, ED)
-            }
-          }(DD, ED);
-        case "lineOrder":
-          return function(DD, ED) {
-            const aD = ND(DD, ED);
-            return wD[aD]
-          }(DD, ED);
-        case "float":
-          return HD(DD, ED);
-        case "v2f":
-          return function(DD, ED) {
-            return [HD(DD, ED), HD(DD, ED)]
-          }(DD, ED);
-        case "v3f":
-          return function(DD, ED) {
-            return [HD(DD, ED), HD(DD, ED), HD(DD, ED)]
-          }(DD, ED);
-        case "int":
-          return AD(DD, ED);
-        case "rational":
-          return function(DD, ED) {
-            return [AD(DD, ED), PD(DD, ED)]
-          }(DD, ED);
-        case "timecode":
-          return function(DD, ED) {
-            return [PD(DD, ED), PD(DD, ED)]
-          }(DD, ED);
-        case "preview":
-          return ED.value += cD, "skipped";
-        default:
-          return void(ED.value += cD)
+    var EU = aU(44317);
+    class cU {
+      constructor(UU, pU) {
+        if (this.data = UU, this.isInvalid = !1, !cU.IsValid(UU)) return this.isInvalid = !0, void EU.b.Error("texture missing KTX identifier");
+        const aU = Uint32Array.BYTES_PER_ELEMENT,
+          XU = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * aU),
+          dU = 67305985 === XU.getUint32(0, !0);
+        return this.glType = XU.getUint32(1 * aU, dU), this.glTypeSize = XU.getUint32(2 * aU, dU), this.glFormat = XU.getUint32(3 * aU, dU), this.glInternalFormat = XU.getUint32(4 * aU, dU), this.glBaseInternalFormat = XU.getUint32(5 * aU, dU), this.pixelWidth = XU.getUint32(6 * aU, dU), this.pixelHeight = XU.getUint32(7 * aU, dU), this.pixelDepth = XU.getUint32(8 * aU, dU), this.numberOfArrayElements = XU.getUint32(9 * aU, dU), this.numberOfFaces = XU.getUint32(10 * aU, dU), this.numberOfMipmapLevels = XU.getUint32(11 * aU, dU), this.bytesOfKeyValueData = XU.getUint32(12 * aU, dU), 0 !== this.glType ? (EU.b.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (EU.b.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (EU.b.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== pU ? (EU.b.Error("number of faces expected" + pU + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = cU.COMPRESSED_2D))
       }
-    }
-
-    function BD(DD) {
-      for (let ED = 1; ED < DD.length; ED++) {
-        const aD = DD[ED - 1] + DD[ED] - 128;
-        DD[ED] = aD
-      }
-    }
-
-    function JD(DD, ED) {
-      let aD = 0,
-        cD = Math.floor((DD.length + 1) / 2),
-        mD = 0;
-      const kD = DD.length - 1;
-      for (; !(mD > kD) && (ED[mD++] = DD[aD++], !(mD > kD));) ED[mD++] = DD[cD++]
-    }! function(DD) {
-      DD[DD.NO_COMPRESSION = 0] = "NO_COMPRESSION", DD[DD.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", DD[DD.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", DD[DD.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", DD[DD.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", DD[DD.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(WD || (WD = {})),
-    function(DD) {
-      DD[DD.INCREASING_Y = 0] = "INCREASING_Y", DD[DD.DECREASING_Y = 1] = "DECREASING_Y"
-    }(wD || (wD = {}));
-    const RD = 20000630;
-
-    function XD(DD, ED) {
-      if (DD.getUint32(0, !0) != RD) throw new Error("Incorrect OpenEXR format");
-      const aD = DD.getUint8(4),
-        mD = DD.getUint8(5),
-        kD = {
-          singleTile: !!(2 & mD),
-          longName: !!(4 & mD),
-          deepFormat: !!(8 & mD),
-          multiPart: !!(16 & mD)
-        };
-      ED.value = 8;
-      const TD = {};
-      let vD = !0;
-      for (; vD;) {
-        const aD = MD(DD.buffer, ED);
-        if (aD) {
-          const mD = MD(DD.buffer, ED),
-            kD = qD(DD, ED, mD, PD(DD, ED));
-          void 0 === kD ? cD.b.Warn(`Unknown header attribute type ${mD}'.`) : TD[aD] = kD
-        } else vD = !1
-      }
-      if (0 != (-5 & mD)) throw new Error("Unsupported file format");
-      return {
-        version: aD,
-        spec: kD,
-        ...TD
-      }
-    }
-    const oD = 32768,
-      LD = 65535;
-
-    function xD(DD, ED, aD, cD, mD) {
-      for (; aD < DD;) ED = ED << 8 | tD(cD, mD), aD += 8;
-      return {
-        l: ED >> (aD -= DD) & (1 << DD) - 1,
-        c: ED,
-        lc: aD
-      }
-    }
-
-    function iD(DD, ED, aD, cD) {
-      return {
-        c: DD = DD << 8 | tD(aD, cD),
-        lc: ED += 8
-      }
-    }
-
-    function zD(DD, ED, aD, cD, mD, kD, TD, vD, nD) {
-      if (DD == ED) {
-        if (cD < 8) {
-          const DD = iD(aD, cD, mD, kD);
-          aD = DD.c, cD = DD.lc
+      uploadLevels(UU, pU) {
+        switch (this.loadType) {
+          case cU.COMPRESSED_2D:
+            this._upload2DCompressedLevels(UU, pU);
+          case cU.TEX_2D:
+          case cU.COMPRESSED_3D:
+          case cU.TEX_3D:
         }
-        let DD = aD >> (cD -= 8);
-        if (DD = new Uint8Array([DD])[0], vD.value + DD > nD) return null;
-        const ED = TD[vD.value - 1];
-        for (; DD-- > 0;) TD[vD.value++] = ED
-      } else {
-        if (!(vD.value < nD)) return null;
-        TD[vD.value++] = DD
       }
-      return {
-        c: aD,
-        lc: cD
-      }
-    }
-    const fD = new Array(59);
-
-    function lD(DD, ED, aD, cD, mD, kD) {
-      const TD = ED;
-      let vD = 0,
-        nD = 0;
-      for (; cD <= mD; cD++) {
-        if (TD.value - ED.value > aD) return;
-        let sD = xD(6, vD, nD, DD, TD);
-        const ID = sD.l;
-        if (vD = sD.c, nD = sD.lc, kD[cD] = ID, ID == eD) {
-          if (TD.value - ED.value > aD) throw new Error("Error in HufUnpackEncTable");
-          sD = xD(8, vD, nD, DD, TD);
-          let ID = sD.l + bD;
-          if (vD = sD.c, nD = sD.lc, cD + ID > mD + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; ID--;) kD[cD++] = 0;
-          cD--
-        } else if (ID >= VD) {
-          let DD = ID - VD + 2;
-          if (cD + DD > mD + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; DD--;) kD[cD++] = 0;
-          cD--
-        }
-      }! function(DD) {
-        for (let aD = 0; aD <= 58; ++aD) fD[aD] = 0;
-        for (let aD = 0; aD < CD; ++aD) fD[DD[aD]] += 1;
-        let ED = 0;
-        for (let aD = 58; aD > 0; --aD) {
-          const DD = ED + fD[aD] >> 1;
-          fD[aD] = ED, ED = DD
-        }
-        for (let aD = 0; aD < CD; ++aD) {
-          const ED = DD[aD];
-          ED > 0 && (DD[aD] = ED | fD[ED]++ << 6)
-        }
-      }(kD)
-    }
-
-    function hD(DD) {
-      return 63 & DD
-    }
-
-    function YD(DD) {
-      return DD >> 6
-    }
-
-    function UD(DD, ED, aD, cD, mD, kD) {
-      const TD = aD.value,
-        vD = PD(ED, aD),
-        nD = PD(ED, aD);
-      aD.value += 4;
-      const sD = PD(ED, aD);
-      if (aD.value += 4, vD < 0 || vD >= CD || nD < 0 || nD >= CD) throw new Error("Wrong HUF_ENCSIZE");
-      const ID = new Array(CD),
-        uD = new Array(FD);
-      ! function(DD) {
-        for (let ED = 0; ED < FD; ED++) DD[ED] = {}, DD[ED].len = 0, DD[ED].lit = 0, DD[ED].p = null
-      }(uD);
-      if (lD(DD, aD, cD - (aD.value - TD), vD, nD, ID), sD > 8 * (cD - (aD.value - TD))) throw new Error("Wrong hufUncompress");
-      ! function(DD, ED, aD, cD) {
-        for (; ED <= aD; ED++) {
-          const aD = YD(DD[ED]),
-            mD = hD(DD[ED]);
-          if (aD >> mD) throw new Error("Invalid table entry");
-          if (mD > SD) {
-            const DD = cD[aD >> mD - SD];
-            if (DD.len) throw new Error("Invalid table entry");
-            if (DD.lit++, DD.p) {
-              const ED = DD.p;
-              DD.p = new Array(DD.lit);
-              for (let aD = 0; aD < DD.lit - 1; ++aD) DD.p[aD] = ED[aD]
-            } else DD.p = new Array(1);
-            DD.p[DD.lit - 1] = ED
-          } else if (mD) {
-            let DD = 0;
-            for (let kD = 1 << SD - mD; kD > 0; kD--) {
-              const kD = cD[(aD << SD - mD) + DD];
-              if (kD.len || kD.p) throw new Error("Invalid table entry");
-              kD.len = mD, kD.lit = ED, DD++
-            }
+      _upload2DCompressedLevels(UU, pU) {
+        let aU = cU.HEADER_LEN + this.bytesOfKeyValueData,
+          EU = this.pixelWidth,
+          XU = this.pixelHeight;
+        const dU = pU ? this.numberOfMipmapLevels : 1;
+        for (let cU = 0; cU < dU; cU++) {
+          const pU = new Int32Array(this.data.buffer, this.data.byteOffset + aU, 1)[0];
+          aU += 4;
+          for (let dU = 0; dU < this.numberOfFaces; dU++) {
+            const HU = new Uint8Array(this.data.buffer, this.data.byteOffset + aU, pU);
+            UU.KV()._uploadCompressedDataToTextureDirectly(UU, UU.format, EU, XU, HU, dU, cU), aU += pU, aU += 3 - (pU + 3) % 4
           }
-        }
-      }(ID, vD, nD, uD),
-      function(DD, ED, aD, cD, mD, kD, TD, vD, nD) {
-        let sD = 0,
-          ID = 0;
-        const uD = TD,
-          yD = Math.trunc(cD.value + (mD + 7) / 8);
-        for (; cD.value < yD;) {
-          let mD = iD(sD, ID, aD, cD);
-          for (sD = mD.c, ID = mD.lc; ID >= SD;) {
-            const TD = ED[sD >> ID - SD & jD];
-            if (TD.len) {
-              ID -= TD.len;
-              const DD = zD(TD.lit, kD, sD, ID, aD, cD, vD, nD, uD);
-              DD && (sD = DD.c, ID = DD.lc)
-            } else {
-              if (!TD.p) throw new Error("hufDecode issues");
-              let ED;
-              for (ED = 0; ED < TD.lit; ED++) {
-                const SD = hD(DD[TD.p[ED]]);
-                for (; ID < SD && cD.value < yD;) mD = iD(sD, ID, aD, cD), sD = mD.c, ID = mD.lc;
-                if (ID >= SD && YD(DD[TD.p[ED]]) == (sD >> ID - SD & (1 << SD) - 1)) {
-                  ID -= SD;
-                  const DD = zD(TD.p[ED], kD, sD, ID, aD, cD, vD, nD, uD);
-                  DD && (sD = DD.c, ID = DD.lc);
-                  break
-                }
-              }
-              if (ED == TD.lit) throw new Error("HufDecode issues")
-            }
-          }
-        }
-        const CD = 8 - mD & 7;
-        for (sD >>= CD, ID -= CD; ID > 0;) {
-          const DD = ED[sD << SD - ID & jD];
-          if (!DD.len) throw new Error("HufDecode issues");
-          {
-            ID -= DD.len;
-            const ED = zD(DD.lit, kD, sD, ID, aD, cD, vD, nD, uD);
-            ED && (sD = ED.c, ID = ED.lc)
-          }
-        }
-      }(ID, uD, DD, aD, sD, nD, kD, mD, {
-        value: 0
-      })
-    }
-
-    function pD(DD) {
-      return 65535 & DD
-    }
-
-    function gD(DD) {
-      const ED = pD(DD);
-      return ED > 32767 ? ED - 65536 : ED
-    }
-
-    function ZD(DD, ED) {
-      const aD = gD(DD),
-        cD = gD(ED),
-        mD = aD + (1 & cD) + (cD >> 1);
-      return {
-        a: mD,
-        b: mD - cD
-      }
-    }
-
-    function OD(DD, ED) {
-      const aD = pD(DD),
-        cD = pD(ED),
-        mD = aD - (cD >> 1) & LD;
-      return {
-        a: cD + mD - oD & LD,
-        b: mD
-      }
-    }
-
-    function dD(DD, ED, aD, cD, mD, kD, TD) {
-      const vD = TD < 16384,
-        nD = aD > mD ? mD : aD;
-      let sD, ID, uD = 1;
-      for (; uD <= nD;) uD <<= 1;
-      for (uD >>= 1, sD = uD, uD >>= 1; uD >= 1;) {
-        ID = 0;
-        const TD = ID + kD * (mD - sD),
-          nD = kD * uD,
-          yD = kD * sD,
-          SD = cD * uD,
-          CD = cD * sD;
-        let FD, jD, VD, eD;
-        for (; ID <= TD; ID += yD) {
-          let mD = ID;
-          const kD = ID + cD * (aD - sD);
-          for (; mD <= kD; mD += CD) {
-            const aD = mD + SD,
-              cD = mD + nD,
-              kD = cD + SD;
-            if (vD) {
-              let TD = ZD(DD[mD + ED], DD[cD + ED]);
-              FD = TD.a, VD = TD.b, TD = ZD(DD[aD + ED], DD[kD + ED]), jD = TD.a, eD = TD.b, TD = ZD(FD, jD), DD[mD + ED] = TD.a, DD[aD + ED] = TD.b, TD = ZD(VD, eD), DD[cD + ED] = TD.a, DD[kD + ED] = TD.b
-            } else {
-              let TD = OD(DD[mD + ED], DD[cD + ED]);
-              FD = TD.a, VD = TD.b, TD = OD(DD[aD + ED], DD[kD + ED]), jD = TD.a, eD = TD.b, TD = OD(FD, jD), DD[mD + ED] = TD.a, DD[aD + ED] = TD.b, TD = OD(VD, eD), DD[cD + ED] = TD.a, DD[kD + ED] = TD.b
-            }
-          }
-          if (aD & uD) {
-            const aD = mD + nD;
-            let cD;
-            cD = vD ? ZD(DD[mD + ED], DD[aD + ED]) : OD(DD[mD + ED], DD[aD + ED]), FD = cD.a, DD[aD + ED] = cD.b, DD[mD + ED] = FD
-          }
-        }
-        if (mD & uD) {
-          let mD = ID;
-          const kD = ID + cD * (aD - sD);
-          for (; mD <= kD; mD += CD) {
-            const aD = mD + SD;
-            let cD;
-            cD = vD ? ZD(DD[mD + ED], DD[aD + ED]) : OD(DD[mD + ED], DD[aD + ED]), FD = cD.a, DD[aD + ED] = cD.b, DD[mD + ED] = FD
-          }
-        }
-        sD = uD, uD >>= 1
-      }
-      return ID
-    }
-
-    function DE(DD) {
-      return new DataView(DD.array.buffer, DD.offset.value, DD.size)
-    }
-
-    function EE(DD) {
-      const ED = DD.viewer.buffer.slice(DD.offset.value, DD.offset.value + DD.size),
-        aD = new Uint8Array(function(DD) {
-          let ED = DD.byteLength;
-          const aD = [];
-          let cD = 0;
-          const mD = new DataView(DD);
-          for (; ED > 0;) {
-            const DD = mD.getInt8(cD++);
-            if (DD < 0) {
-              const kD = -DD;
-              ED -= kD + 1;
-              for (let DD = 0; DD < kD; DD++) aD.push(mD.getUint8(cD++))
-            } else {
-              const kD = DD;
-              ED -= 2;
-              const TD = mD.getUint8(cD++);
-              for (let DD = 0; DD < kD + 1; DD++) aD.push(TD)
-            }
-          }
-          return aD
-        }(ED)),
-        cD = new Uint8Array(aD.length);
-      return BD(aD), JD(aD, cD), new DataView(cD.buffer)
-    }
-
-    function aE(DD) {
-      const ED = DD.array.slice(DD.offset.value, DD.offset.value + DD.size),
-        aD = fflate.unzlibSync(ED),
-        cD = new Uint8Array(aD.length);
-      return BD(aD), JD(aD, cD), new DataView(cD.buffer)
-    }
-
-    function cE(DD) {
-      const ED = DD.array.slice(DD.offset.value, DD.offset.value + DD.size),
-        aD = fflate.unzlibSync(ED),
-        cD = DD.lines * DD.channels * DD.width,
-        mD = 1 == DD.type ? new Uint16Array(cD) : new Uint32Array(cD);
-      let kD = 0,
-        TD = 0;
-      const vD = new Array(4);
-      for (let nD = 0; nD < DD.lines; nD++)
-        for (let ED = 0; ED < DD.channels; ED++) {
-          let ED = 0;
-          switch (DD.type) {
-            case 1:
-              vD[0] = kD, vD[1] = vD[0] + DD.width, kD = vD[1] + DD.width;
-              for (let cD = 0; cD < DD.width; ++cD) {
-                ED += aD[vD[0]++] << 8 | aD[vD[1]++], mD[TD] = ED, TD++
-              }
-              break;
-            case 2:
-              vD[0] = kD, vD[1] = vD[0] + DD.width, vD[2] = vD[1] + DD.width, kD = vD[2] + DD.width;
-              for (let cD = 0; cD < DD.width; ++cD) {
-                ED += aD[vD[0]++] << 24 | aD[vD[1]++] << 16 | aD[vD[2]++] << 8, mD[TD] = ED, TD++
-              }
-          }
-        }
-      return new DataView(mD.buffer)
-    }
-
-    function mE(DD) {
-      const ED = DD.viewer,
-        aD = {
-          value: DD.offset.value
-        },
-        cD = new Uint16Array(DD.width * DD.scanlineBlockSize * (DD.channels * DD.type)),
-        mD = new Uint8Array(yD);
-      let kD = 0;
-      const TD = new Array(DD.channels);
-      for (let sD = 0; sD < DD.channels; sD++) TD[sD] = {}, TD[sD].start = kD, TD[sD].end = TD[sD].start, TD[sD].nx = DD.width, TD[sD].ny = DD.lines, TD[sD].size = DD.type, kD += TD[sD].nx * TD[sD].ny * TD[sD].size;
-      const vD = GD(ED, aD),
-        nD = GD(ED, aD);
-      if (nD >= yD) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (vD <= nD)
-        for (let sD = 0; sD < nD - vD + 1; sD++) mD[sD + vD] = ND(ED, aD);
-      const ID = new Uint16Array(uD),
-        SD = function(DD, ED) {
-          let aD = 0;
-          for (let mD = 0; mD < uD; ++mD)(0 == mD || DD[mD >> 3] & 1 << (7 & mD)) && (ED[aD++] = mD);
-          const cD = aD - 1;
-          for (; aD < uD;) ED[aD++] = 0;
-          return cD
-        }(mD, ID),
-        CD = PD(ED, aD);
-      UD(DD.array, ED, aD, CD, cD, kD);
-      for (let sD = 0; sD < DD.channels; ++sD) {
-        const DD = TD[sD];
-        for (let ED = 0; ED < TD[sD].size; ++ED) dD(cD, DD.start + ED, DD.nx, DD.size, DD.ny, DD.nx * DD.size, SD)
-      }! function(DD, ED, aD) {
-        for (let cD = 0; cD < aD; ++cD) ED[cD] = DD[ED[cD]]
-      }(ID, cD, kD);
-      let FD = 0;
-      const jD = new Uint8Array(cD.buffer.byteLength);
-      for (let uD = 0; uD < DD.lines; uD++)
-        for (let ED = 0; ED < DD.channels; ED++) {
-          const DD = TD[ED],
-            aD = DD.nx * DD.size,
-            mD = new Uint8Array(cD.buffer, DD.end * sD, aD * sD);
-          jD.set(mD, FD), FD += aD * sD, DD.end += aD
-        }
-      return new DataView(jD.buffer)
-    }
-    var kE, TE = aD(44355);
-    ! function(DD) {
-      DD[DD.Float = 0] = "Float", DD[DD.HalfFloat = 1] = "HalfFloat"
-    }(kE || (kE = {}));
-    class vE {}
-    async function nE(DD, ED, aD, cD) {
-      const mD = {
-        size: 0,
-        viewer: ED,
-        array: new Uint8Array(ED.buffer),
-        offset: aD,
-        width: DD.dataWindow.xMax - DD.dataWindow.xMin + 1,
-        height: DD.dataWindow.yMax - DD.dataWindow.yMin + 1,
-        channels: DD.channels.length,
-        channelLineOffsets: {},
-        scanOrder: () => 0,
-        bytesPerLine: 0,
-        outLineWidth: 0,
-        lines: 0,
-        scanlineBlockSize: 0,
-        inputSize: null,
-        type: 0,
-        uncompress: null,
-        getter: () => 0,
-        format: 5,
-        outputChannels: 0,
-        decodeChannels: {},
-        blockCount: null,
-        byteArray: null,
-        linearSpace: !1,
-        textureType: 0
-      };
-      switch (DD.compression) {
-        case WD.NO_COMPRESSION:
-          mD.lines = 1, mD.uncompress = DE;
-          break;
-        case WD.RLE_COMPRESSION:
-          mD.lines = 1, mD.uncompress = EE;
-          break;
-        case WD.ZIPS_COMPRESSION:
-          mD.lines = 1, mD.uncompress = aE, await TE.e.LoadScriptAsync(vE.FFLATEUrl);
-          break;
-        case WD.ZIP_COMPRESSION:
-          mD.lines = 16, mD.uncompress = aE, await TE.e.LoadScriptAsync(vE.FFLATEUrl);
-          break;
-        case WD.PIZ_COMPRESSION:
-          mD.lines = 32, mD.uncompress = mE;
-          break;
-        case WD.PXR24_COMPRESSION:
-          mD.lines = 16, mD.uncompress = cE, await TE.e.LoadScriptAsync(vE.FFLATEUrl);
-          break;
-        default:
-          throw new Error(WD[DD.compression] + " is unsupported")
-      }
-      mD.scanlineBlockSize = mD.lines;
-      const kD = {};
-      for (const vD of DD.channels) switch (vD.name) {
-        case "R":
-        case "G":
-        case "B":
-        case "A":
-        case "Y":
-          kD[vD.name] = !0, mD.type = vD.pixelType
-      }
-      let TD = !1;
-      if (kD.R && kD.G && kD.B && kD.A) mD.outputChannels = 4, mD.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (kD.R && kD.G && kD.B) TD = !0, mD.outputChannels = 4, mD.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (kD.R && kD.G) mD.outputChannels = 2, mD.decodeChannels = {
-        R: 0,
-        G: 1
-      };
-      else if (kD.R) mD.outputChannels = 1, mD.decodeChannels = {
-        R: 0
-      };
-      else {
-        if (!kD.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        mD.outputChannels = 1, mD.decodeChannels = {
-          Y: 0
+          EU = Math.max(1, .5 * EU), XU = Math.max(1, .5 * XU)
         }
       }
-      if (1 === mD.type) switch (cD) {
-        case kE.Float:
-          mD.getter = QD, mD.inputSize = sD;
-          break;
-        case kE.HalfFloat:
-          mD.getter = GD, mD.inputSize = sD
-      } else {
-        if (2 !== mD.type) throw new Error("Unsupported pixelType " + mD.type + " for " + DD.compression);
-        switch (cD) {
-          case kE.Float:
-            mD.getter = HD, mD.inputSize = vD;
-            break;
-          case kE.HalfFloat:
-            mD.getter = rD, mD.inputSize = vD
+      static IsValid(UU) {
+        if (UU.byteLength >= 12) {
+          const pU = new Uint8Array(UU.buffer, UU.byteOffset, 12);
+          if (171 === pU[0] && 75 === pU[1] && 84 === pU[2] && 88 === pU[3] && 32 === pU[4] && 49 === pU[5] && 49 === pU[6] && 187 === pU[7] && 13 === pU[8] && 10 === pU[9] && 26 === pU[10] && 10 === pU[11]) return !0
         }
-      }
-      mD.blockCount = mD.height / mD.scanlineBlockSize;
-      for (let vD = 0; vD < mD.blockCount; vD++) KD(ED, aD);
-      const nD = mD.width * mD.height * mD.outputChannels;
-      switch (cD) {
-        case kE.Float:
-          mD.byteArray = new Float32Array(nD), mD.textureType = 1, TD && mD.byteArray.fill(1, 0, nD);
-          break;
-        case kE.HalfFloat:
-          mD.byteArray = new Uint16Array(nD), mD.textureType = 2, TD && mD.byteArray.fill(15360, 0, nD);
-          break;
-        default:
-          throw new Error("Unsupported type: " + cD)
-      }
-      let ID = 0;
-      for (const vD of DD.channels) void 0 !== mD.decodeChannels[vD.name] && (mD.channelLineOffsets[vD.name] = ID * mD.width), ID += 2 * vD.pixelType;
-      return mD.bytesPerLine = mD.width * ID, mD.outLineWidth = mD.width * mD.outputChannels, "INCREASING_Y" === DD.lineOrder ? mD.scanOrder = DD => DD : mD.scanOrder = DD => mD.height - 1 - DD, 4 == mD.outputChannels ? (mD.format = 5, mD.linearSpace = !0) : (mD.format = 6, mD.linearSpace = !1), mD
-    }
-
-    function sE(DD, ED, aD, cD) {
-      const mD = {
-        value: 0
-      };
-      for (let kD = 0; kD < DD.height / DD.scanlineBlockSize; kD++) {
-        const TD = AD(aD, cD) - ED.dataWindow.yMin;
-        DD.size = PD(aD, cD), DD.lines = TD + DD.scanlineBlockSize > DD.height ? DD.height - TD : DD.scanlineBlockSize;
-        const vD = DD.size < DD.lines * DD.bytesPerLine && DD.uncompress ? DD.uncompress(DD) : DE(DD);
-        cD.value += DD.size;
-        for (let aD = 0; aD < DD.scanlineBlockSize; aD++) {
-          const cD = kD * DD.scanlineBlockSize,
-            TD = aD + DD.scanOrder(cD);
-          if (TD >= DD.height) continue;
-          const nD = aD * DD.bytesPerLine,
-            sD = (DD.height - 1 - TD) * DD.outLineWidth;
-          for (let aD = 0; aD < DD.channels; aD++) {
-            const cD = ED.channels[aD].name,
-              kD = DD.channelLineOffsets[cD],
-              TD = DD.decodeChannels[cD];
-            if (void 0 !== TD) {
-              mD.value = nD + kD;
-              for (let ED = 0; ED < DD.width; ED++) {
-                const aD = sD + ED * DD.outputChannels + TD;
-                DD.byteArray && (DD.byteArray[aD] = DD.getter(vD, mD))
-              }
-            }
-          }
-        }
+        return !1
       }
     }
-    vE.DefaultOutputType = kE.HalfFloat, vE.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class IE {
-      constructor() {
-        this.supportCascades = !1
+    cU.HEADER_LEN = 64, cU.COMPRESSED_2D = 0, cU.COMPRESSED_3D = 1, cU.TEX_2D = 2, cU.TEX_3D = 3;
+    class XU {
+      constructor(UU) {
+        this._pendingActions = new Array, this._workerInfos = UU.map((UU => ({
+          workerPromise: Promise.resolve(UU),
+          idle: !0
+        })))
       }
-      loadCubeData(DD, ED, aD, cD, mD) {
-        throw ".exr not supported in Cube."
+      dispose() {
+        for (const UU of this._workerInfos) UU.workerPromise.then((UU => {
+          UU.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
       }
-      loadData(DD, ED, aD) {
-        const mD = new DataView(DD.buffer),
-          kD = {
-            value: 0
-          },
-          TD = XD(mD, kD);
-        nE(TD, mD, kD, vE.DefaultOutputType).then((DD => {
-          sE(DD, TD, mD, kD);
-          const cD = TD.dataWindow.xMax - TD.dataWindow.xMin + 1,
-            vD = TD.dataWindow.yMax - TD.dataWindow.yMin + 1;
-          aD(cD, vD, ED.generateMipMaps, !1, (() => {
-            const aD = ED.bV();
-            ED.format = TD.format, ED.type = DD.textureType, ED.invertY = !1, ED._gammaSpace = !TD.linearSpace, DD.byteArray && aD._uploadDataToTextureDirectly(ED, DD.byteArray, 0, 0, void 0, !0)
+      push(UU) {
+        this._executeOnIdleWorker(UU) || this._pendingActions.push(UU)
+      }
+      _executeOnIdleWorker(UU) {
+        for (const pU of this._workerInfos)
+          if (pU.idle) return this._execute(pU, UU), !0;
+        return !1
+      }
+      _execute(UU, pU) {
+        UU.idle = !1, UU.workerPromise.then((aU => {
+          pU(aU, (() => {
+            const pU = this._pendingActions.shift();
+            pU ? this._execute(UU, pU) : UU.idle = !0
           }))
-        })).catch((DD => {
-          cD.b.Error("Failed to load EXR texture: ", DD)
         }))
       }
     }
-    async function uE(DD) {
-      const ED = new DataView(DD),
-        aD = {
-          value: 0
-        },
-        mD = XD(ED, aD);
-      try {
-        const DD = await nE(mD, ED, aD, kE.Float);
-        return sE(DD, mD, ED, aD), DD.byteArray ? {
-          width: mD.dataWindow.xMax - mD.dataWindow.xMin + 1,
-          height: mD.dataWindow.yMax - mD.dataWindow.yMin + 1,
-          data: new Float32Array(DD.byteArray)
-        } : (cD.b.Error("Failed to decode EXR data: No byte array available."), {
-          width: 0,
-          height: 0,
-          data: null
-        })
-      } catch (kD) {
-        cD.b.Error("Failed to load EXR data: ", kD)
+    class dU extends XU {
+      constructor(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dU.DefaultOptions;
+        super([]), this._maxWorkers = UU, this._createWorkerAsync = pU, this._options = aU
       }
-      return {
-        width: 0,
-        height: 0,
-        data: null
+      push(UU) {
+        if (!this._executeOnIdleWorker(UU))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const pU = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(pU), this._execute(pU, UU)
+          } else this._pendingActions.push(UU)
+      }
+      _execute(UU, pU) {
+        UU.timeoutId && (clearTimeout(UU.timeoutId), delete UU.timeoutId), super._execute(UU, ((aU, EU) => {
+          pU(aU, (() => {
+            EU(), UU.idle && (UU.timeoutId = setTimeout((() => {
+              UU.workerPromise.then((UU => {
+                UU.terminate()
+              }));
+              const pU = this._workerInfos.indexOf(UU); - 1 !== pU && this._workerInfos.splice(pU, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
+    }
+    dU.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
+    };
+    var HU, sU, hU, DU = aU(44573);
+
+    function vU(UU, pU) {
+      const aU = pU?.jsDecoderModule || KTX2DECODER;
+      UU && (UU.wasmBaseUrl && (aU.Transcoder.WasmBaseUrl = UU.wasmBaseUrl), UU.wasmUASTCToASTC && (aU.LiteTranscoder_UASTC_ASTC.WasmModuleURL = UU.wasmUASTCToASTC), UU.wasmUASTCToBC7 && (aU.LiteTranscoder_UASTC_BC7.WasmModuleURL = UU.wasmUASTCToBC7), UU.wasmUASTCToRGBA_UNORM && (aU.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = UU.wasmUASTCToRGBA_UNORM), UU.wasmUASTCToRGBA_SRGB && (aU.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = UU.wasmUASTCToRGBA_SRGB), UU.wasmUASTCToR8_UNORM && (aU.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = UU.wasmUASTCToR8_UNORM), UU.wasmUASTCToRG8_UNORM && (aU.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = UU.wasmUASTCToRG8_UNORM), UU.jsMSCTranscoder && (aU.MSCTranscoder.JSModuleURL = UU.jsMSCTranscoder), UU.wasmMSCTranscoder && (aU.MSCTranscoder.WasmModuleURL = UU.wasmMSCTranscoder), UU.wasmZSTDDecoder && (aU.ZSTDDecoder.WasmModuleURL = UU.wasmZSTDDecoder)), pU && (pU.wasmUASTCToASTC && (aU.LiteTranscoder_UASTC_ASTC.WasmBinary = pU.wasmUASTCToASTC), pU.wasmUASTCToBC7 && (aU.LiteTranscoder_UASTC_BC7.WasmBinary = pU.wasmUASTCToBC7), pU.wasmUASTCToRGBA_UNORM && (aU.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = pU.wasmUASTCToRGBA_UNORM), pU.wasmUASTCToRGBA_SRGB && (aU.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = pU.wasmUASTCToRGBA_SRGB), pU.wasmUASTCToR8_UNORM && (aU.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = pU.wasmUASTCToR8_UNORM), pU.wasmUASTCToRG8_UNORM && (aU.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = pU.wasmUASTCToRG8_UNORM), pU.jsMSCTranscoder && (aU.MSCTranscoder.JSModule = pU.jsMSCTranscoder), pU.wasmMSCTranscoder && (aU.MSCTranscoder.WasmBinary = pU.wasmMSCTranscoder), pU.wasmZSTDDecoder && (aU.ZSTDDecoder.WasmBinary = pU.wasmZSTDDecoder))
+    }
+
+    function AU(UU) {
+      let pU;
+      "undefined" === typeof UU && "undefined" !== typeof KTX2DECODER && (UU = KTX2DECODER), onmessage = aU => {
+        if (aU.data) switch (aU.data.action) {
+          case "init": {
+            const EU = aU.data.urls;
+            EU && (EU.jsDecoderModule && "undefined" === typeof UU && (importScripts(EU.jsDecoderModule), UU = KTX2DECODER), vU(EU)), aU.data.wasmBinaries && vU(void 0, {
+              ...aU.data.wasmBinaries,
+              jsDecoderModule: UU
+            }), pU = new UU.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
+          }
+          case "setDefaultDecoderOptions":
+            UU.KTX2Decoder.DefaultDecoderOptions = aU.data.options;
+            break;
+          case "decode":
+            pU.decode(aU.data.data, aU.data.caps, aU.data.options).then((UU => {
+              const pU = [];
+              for (let aU = 0; aU < UU.mipmaps.length; ++aU) {
+                const EU = UU.mipmaps[aU];
+                EU && EU.data && pU.push(EU.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: UU
+              }, pU)
+            })).catch((UU => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                KH: UU
+              })
+            }))
+        }
+      }
+    }
+    async function nU(UU, pU, aU) {
+        return await new Promise(((EU, cU) => {
+          const XU = pU => {
+              UU.removeEventListener("error", XU), UU.removeEventListener("message", dU), cU(pU)
+            },
+            dU = pU => {
+              "init" === pU.data.action && (UU.removeEventListener("error", XU), UU.removeEventListener("message", dU), EU(UU))
+            };
+          UU.addEventListener("error", XU), UU.addEventListener("message", dU), UU.postMessage({
+            action: "init",
+            urls: aU,
+            wasmBinaries: pU
+          })
+        }))
+      }! function(UU) {
+        UU[UU.ETC1S = 0] = "ETC1S", UU[UU.UASTC4x4 = 1] = "UASTC4x4", UU[UU.RGBA32 = 2] = "RGBA32"
+      }(HU || (HU = {})),
+      function(UU) {
+        UU[UU.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", UU[UU.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", UU[UU.BC7_RGBA = 1] = "BC7_RGBA", UU[UU.BC3_RGBA = 2] = "BC3_RGBA", UU[UU.BC1_RGB = 3] = "BC1_RGB", UU[UU.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", UU[UU.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", UU[UU.ETC2_RGBA = 6] = "ETC2_RGBA", UU[UU.ETC1_RGB = 7] = "ETC1_RGB", UU[UU.RGBA32 = 8] = "RGBA32", UU[UU.R8 = 9] = "R8", UU[UU.RG8 = 10] = "RG8"
+      }(sU || (sU = {})),
+      function(UU) {
+        UU[UU.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", UU[UU.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", UU[UU.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", UU[UU.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", UU[UU.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", UU[UU.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", UU[UU.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", UU[UU.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", UU[UU.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", UU[UU.RGBA8Format = 32856] = "RGBA8Format", UU[UU.R8Format = 33321] = "R8Format", UU[UU.RG8Format = 33323] = "RG8Format"
+      }(hU || (hU = {}));
+    class MU {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+      }
+      static _Initialize(UU) {
+        if (MU._WorkerPoolPromise || MU._DecoderModulePromise) return;
+        const pU = {
+          wasmBaseUrl: DU.g.ScriptBaseUrl,
+          jsDecoderModule: DU.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: DU.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: DU.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: DU.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        UU && "function" === typeof Worker && "undefined" !== typeof URL ? MU._WorkerPoolPromise = new Promise((aU => {
+          const EU = `${vU}(${AU})()`,
+            cU = URL.createObjectURL(new Blob([EU], {
+              type: "application/javascript"
+            }));
+          aU(new dU(UU, (async () => await nU(new Worker(cU), void 0, pU))))
+        })) : "undefined" === typeof MU._KTX2DecoderModule ? MU._DecoderModulePromise = DU.g.LoadBabylonScriptAsync(pU.jsDecoderModule).then((() => (MU._KTX2DecoderModule = KTX2DECODER, MU._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, MU._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, vU(pU, MU._KTX2DecoderModule), new MU._KTX2DecoderModule.KTX2Decoder))) : (MU._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, MU._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, MU._DecoderModulePromise = Promise.resolve(new MU._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MU.DefaultNumWorkers;
+        this._engine = UU;
+        const aU = "object" === typeof pU && pU.workerPool || MU.WorkerPool;
+        if (aU) MU._WorkerPoolPromise = Promise.resolve(aU);
+        else {
+          "object" === typeof pU ? MU._KTX2DecoderModule = pU?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (MU._KTX2DecoderModule = KTX2DECODER);
+          const UU = "number" === typeof pU ? pU : pU.numWorkers ?? MU.DefaultNumWorkers;
+          MU._Initialize(UU)
+        }
+      }
+      async _uploadAsync(UU, pU, aU) {
+        const EU = await this._decodeAsync(UU, aU);
+        this._createTexture(EU, pU, aU)
+      }
+      async _decodeAsync(UU, pU) {
+        const aU = this._engine.getCaps(),
+          EU = {
+            astc: !!aU.astc,
+            bptc: !!aU.bptc,
+            s3tc: !!aU.s3tc,
+            pvrtc: !!aU.pvrtc,
+            etc2: !!aU.etc2,
+            etc1: !!aU.etc1
+          };
+        if (MU._WorkerPoolPromise) {
+          const aU = await MU._WorkerPoolPromise;
+          return await new Promise(((cU, XU) => {
+            aU.push(((aU, dU) => {
+              const HU = UU => {
+                  aU.removeEventListener("error", HU), aU.removeEventListener("message", sU), XU(UU), dU()
+                },
+                sU = UU => {
+                  "decoded" === UU.data.action && (aU.removeEventListener("error", HU), aU.removeEventListener("message", sU), UU.data.success ? cU(UU.data.decodedData) : XU({
+                    message: UU.data.KH
+                  }), dU())
+                };
+              aU.addEventListener("error", HU), aU.addEventListener("message", sU), aU.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: MU.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const hU = new Uint8Array(UU.byteLength);
+              hU.set(new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength)), aU.postMessage({
+                action: "decode",
+                data: hU,
+                caps: EU,
+                options: pU
+              }, [hU.buffer])
+            }))
+          }))
+        }
+        if (MU._DecoderModulePromise) {
+          const EU = await MU._DecoderModulePromise;
+          return MU.DefaultDecoderOptions.isDirty && (MU._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = MU.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((cU, XU) => {
+            EU.decode(UU, aU, pU).then((UU => {
+              cU(UU)
+            })).catch((UU => {
+              XU({
+                message: UU
+              })
+            }))
+          }))
+        }
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(UU, pU, aU) {
+        if ((UU.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, pU), aU && (aU.transcodedFormat = UU.transcodedFormat, aU.isInGammaSpace = UU.isInGammaSpace, aU.hasAlpha = UU.hasAlpha, aU.transcoderName = UU.transcoderName);
+        let EU = !0;
+        switch (UU.transcodedFormat) {
+          case 32856:
+            pU.type = 0, pU.format = 5;
+            break;
+          case 33321:
+            pU.type = 0, pU.format = 6;
+            break;
+          case 33323:
+            pU.type = 0, pU.format = 7;
+            break;
+          default:
+            pU.format = UU.transcodedFormat, EU = !1
+        }
+        if (pU._gammaSpace = UU.isInGammaSpace, pU.generateMipMaps = UU.mipmaps.length > 1, pU.width = UU.mipmaps[0].width, pU.height = UU.mipmaps[0].height, UU.errors) throw new Error("KTX2 container - could not transcode the data. " + UU.errors);
+        for (let cU = 0; cU < UU.mipmaps.length; ++cU) {
+          const aU = UU.mipmaps[cU];
+          if (!aU || !aU.data) throw new Error("KTX2 container - could not transcode one of the image");
+          EU ? (pU.width = aU.width, pU.height = aU.height, this._engine._uploadDataToTextureDirectly(pU, aU.data, 0, cU, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(pU, UU.transcodedFormat, aU.width, aU.height, aU.data, 0, cU)
+        }
+        pU._extension = ".ktx2", pU.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(UU) {
+        if (UU.byteLength >= 12) {
+          const pU = new Uint8Array(UU.buffer, UU.byteOffset, 12);
+          if (171 === pU[0] && 75 === pU[1] && 84 === pU[2] && 88 === pU[3] && 32 === pU[4] && 50 === pU[5] && 48 === pU[6] && 187 === pU[7] && 13 === pU[8] && 10 === pU[9] && 26 === pU[10] && 10 === pU[11]) return !0
+        }
+        return !1
+      }
+    }
+
+    function KU(UU) {
+      switch (UU) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
+      }
+      return null
+    }
+    MU.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, MU.DefaultNumWorkers = MU.GetDefaultNumWorkers(), MU.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(UU) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== UU && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = UU, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(UU) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== UU && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = UU, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(UU) {
+        this._forceRGBA !== UU && (this._forceRGBA = UU, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(UU) {
+        this._forceR8 !== UU && (this._forceR8 = UU, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(UU) {
+        this._forceRG8 !== UU && (this._forceRG8 = UU, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(UU) {
+        this._bypassTranscoders !== UU && (this._bypassTranscoders = UU, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const UU = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (UU.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (UU.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (UU.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (UU.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (UU.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (UU.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [sU.BC1_RGB, sU.BC3_RGBA],
+            yes: {
+              transcodeFormat: sU.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
+            }
+          }
+        }), this._ktx2DecoderOptions = UU, UU
+      }
+    };
+    class VU {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(UU, pU, aU, EU) {
+        if (Array.isArray(UU)) return;
+        pU._invertVScale = !pU.invertY;
+        const XU = pU.KV(),
+          dU = new cU(UU, 6),
+          HU = KU(dU.glInternalFormat);
+        null !== HU ? (pU.format = HU, pU._useSRGBBuffer = XU._getUseSRGBBuffer(!0, !pU.generateMipMaps), pU._gammaSpace = !0) : pU.format = dU.glInternalFormat;
+        const sU = dU.numberOfMipmapLevels > 1 && pU.generateMipMaps;
+        XU._unpackFlipY(!0), dU.uploadLevels(pU, pU.generateMipMaps), pU.width = dU.pixelWidth, pU.height = dU.pixelHeight, XU._setCubeMapTextureParams(pU, sU, dU.numberOfMipmapLevels - 1), pU.isReady = !0, pU.onLoadedObservable.notifyObservers(pU), pU.onLoadedObservable.clear(), EU && EU()
+      }
+      loadData(UU, pU, aU, XU) {
+        if (cU.IsValid(UU)) {
+          pU._invertVScale = !pU.invertY;
+          const EU = new cU(UU, 1),
+            XU = KU(EU.glInternalFormat);
+          null !== XU ? (pU.format = XU, pU._useSRGBBuffer = pU.KV()._getUseSRGBBuffer(!0, !pU.generateMipMaps), pU._gammaSpace = !0) : pU.format = EU.glInternalFormat, aU(EU.pixelWidth, EU.pixelHeight, pU.generateMipMaps, !0, (() => {
+            EU.uploadLevels(pU, pU.generateMipMaps)
+          }), EU.isInvalid)
+        } else if (MU.IsValid(UU)) {
+          new MU(pU.KV())._uploadAsync(UU, pU, XU).then((() => {
+            aU(pU.width, pU.height, pU.generateMipMaps, !0, (() => {}), !1)
+          }), (UU => {
+            EU.b.Warn(`Failed to load KTX2 texture data: ${UU.message}`), aU(0, 0, !1, !1, (() => {}), !0)
+          }))
+        } else EU.b.Error("texture missing KTX identifier"), aU(0, 0, !1, !1, (() => {}), !0)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

@@ -1,658 +1,847 @@
 export const id = 324;
-export const ids = [324];
+export const ids = [323, 324];
 export const modules = {
-  44573: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm
+  45454: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => sU,
+      f: () => HU
     });
-    var am = Qm(1117),
-      Xm = Qm(857);
+    var EU = aU(5324),
+      cU = aU(1609),
+      XU = aU(43085),
+      dU = aU(1455);
 
-    function Om() {
-      return Date.now() - performance.now()
+    function HU(UU) {
+      return `AchievementDifficulty-${UU}`
     }
-    class nm {
-      constructor() {
-        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.longestRunMs = 0, this.longestRunWord = null, this.longestRunPartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = Om(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, Xm.h)(), this.webView = "undefined" !== typeof navigator && (0, am.h)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = mm => {
-          for (const xm of mm) this.viewChanges.push([xm.time, xm.isIntersecting]);
-          this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
-        }, this.onHeartbeat = () => {
-          const mm = performance.now();
-          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, mm - this.lastTimerMs), this.lastTimerMs = mm
-        }, this.onBlur = () => {
-          this.focused = !1, this.blurred = !0
-        }, this.onFocus = () => {
-          this.focused = !0
-        }, this.onLifecycle = () => {
-          this.resumed = !0
-        }
+
+    function sU(UU) {
+      let {
+        difficulty: pU,
+        labelShown: aU = !0
+      } = UU;
+      const {
+        t: sU
+      } = (0, cU.J)(), hU = EU.f.indexOf(pU) + 1;
+      return (0, dU.jsxs)("span", {
+        className: `AchievementDifficultyPips ${HU(pU)}`,
+        children: [(0, dU.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: EU.f.map(((UU, pU) => (0, dU.jsx)("span", {
+            className: pU < hU ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, UU)))
+        }), (0, dU.jsx)("span", {
+          className: aU ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, XU.p)(sU, pU)
+        })]
+      })
+    }
+  },
+  45444: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => HU
+    });
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1609),
+      dU = aU(1455);
+
+    function HU(UU) {
+      let {
+        value: pU,
+        target: aU,
+        compact: EU = !1
+      } = UU;
+      const {
+        t: HU,
+        selectedLanguage: sU
+      } = (0, XU.J)(), hU = HU("achievements:progress", {
+        value: pU.toLocaleString(sU.code),
+        target: aU.toLocaleString(sU.code)
+      });
+      return (0, dU.jsxs)("div", {
+        className: cU()("AchievementProgress", {
+          Compact: EU
+        }),
+        children: [(0, dU.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": aU,
+          "aria-valuenow": pU,
+          "aria-valuetext": hU,
+          children: (0, dU.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*pU/aU)}%`
+            }
+          })
+        }), (0, dU.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: hU
+        })]
+      })
+    }
+  },
+  45470: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU
+    });
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1609),
+      dU = aU(1932),
+      HU = aU(43085),
+      sU = aU(1455);
+
+    function hU(UU) {
+      let {
+        rarity: pU,
+        className: aU
+      } = UU;
+      const {
+        t: EU,
+        selectedLanguage: hU
+      } = (0, XU.J)();
+      return (0, sU.jsxs)("span", {
+        className: cU()("AchievementRarityLabel", `AchievementRarity-${pU.tier}`, aU),
+        children: [(0, sU.jsx)(dU.d, {
+          name: "gem"
+        }), (0, HU.y)(EU, hU.code, pU)]
+      })
+    }
+  },
+  45461: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => nU,
+      d: () => vU,
+      f: () => VU,
+      g: () => HU,
+      j: () => AU,
+      k: () => bU,
+      n: () => CU,
+      r: () => KU,
+      t: () => hU,
+      w: () => MU,
+      z: () => DU
+    });
+    var EU = aU(5324),
+      cU = aU(45434),
+      XU = aU(45465);
+
+    function dU(UU) {
+      var pU, aU;
+      const EU = UU.filter((UU => null !== UU.unlockedAt)),
+        cU = null !== (pU = EU.at(-1)) && void 0 !== pU ? pU : UU[0],
+        XU = null !== (aU = UU.slice(null === cU.unlockedAt ? 0 : UU.indexOf(cU) + 1).find((UU => null === UU.unlockedAt))) && void 0 !== aU ? aU : null,
+        dU = EU.filter((UU => UU.toClaim));
+      return {
+        key: UU[0].key,
+        tiers: UU,
+        face: cU,
+        next: XU,
+        toClaim: dU
       }
-      watch() {
-        if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
-          const mm = document.createElement("div");
-          mm.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", mm.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(mm), this.viewSentinel = mm, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(mm)
-        }
+    }
+
+    function HU(UU) {
+      if (0 === UU.toClaim.length) return null;
+      const pU = UU.toClaim.filter((UU => UU.claimableHere)),
+        aU = pU.length > 0 ? pU : UU.toClaim;
+      let EU = 0;
+      for (const cU of aU) EU += cU.xp;
+      return {
+        keys: pU.map((UU => UU.key)),
+        xp: EU,
+        rewards: (0, cU.g)(aU.map((UU => UU.reward))),
+        here: pU.length > 0
       }
-      animationFrame() {
-        this.rafs++
+    }
+
+    function sU(UU) {
+      let pU = null;
+      for (const aU of UU.toClaim) aU.claimableHere && (null === pU || aU.unlockedAt > pU) && (pU = aU.unlockedAt);
+      return pU
+    }
+
+    function hU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return vU((0, XU.r)(UU, pU, aU).filter((UU => !(0, EU.ib)(UU.definition, aU))), (0, EU.Z)(pU))
+    }
+
+    function DU(UU, pU) {
+      return (0, EU.eb)(UU, pU).length > 0
+    }
+
+    function vU(UU, pU) {
+      const aU = new Map(UU.map((UU => [UU.id, UU]))),
+        EU = new Map;
+      for (const XU of pU) {
+        const UU = XU.ids.flatMap((UU => {
+          var pU;
+          return null !== (pU = aU.get(UU)) && void 0 !== pU ? pU : []
+        }));
+        for (const pU of XU.ids) EU.set(pU, UU)
       }
-      paced() {
-        (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
+      const cU = [];
+      for (const XU of UU) {
+        const UU = EU.get(XU.id);
+        UU ? UU[0] === XU && cU.push(dU(UU)) : cU.push(dU([XU]))
       }
-      words(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          am = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Xm = mm ? this.rafs - 1 : this.rafs;
-        return function(mm) {
-          let xm = 0 === mm.rafs ? "raf:none" : "raf:some";
-          return xm += mm.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", mm.held > 0 && (xm += " pace:held"), mm.heldRunMs > 1e4 && (xm += " pace:stalled"), mm.blurred && (xm += " blur"), mm.resumed && (xm += " resumed"), mm.embedded && (xm += " embedded"), mm.offscreen && (xm += " offscreen"), mm.clockGainMs > 2e3 && (xm += " clockjump"), mm.webView && (xm += " wv"), mm.linkRead && (xm += " links:read"), mm.joinEarly && (xm += " join:early"), xm
-        }({
-          clockGainMs: Om() - this.startClockOffsetMs,
-          rafs: Xm,
-          longestTimerGapMs: this.seenTimers(xm).longestGapMs,
-          held: this.held,
-          heldRunMs: this.heldRunMs(mm, performance.now()),
-          blurred: this.blurred,
-          resumed: this.resumed,
-          embedded: this.embedded,
-          offscreen: this.offscreenIn(xm),
-          webView: this.webView,
-          linkRead: Qm >= this.startMs && Qm <= xm,
-          joinEarly: am
+      return cU
+    }
+
+    function AU(UU) {
+      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const aU = UU.scopes.filter((UU => UU !== EU.fb)),
+        cU = UU => {
+          if (UU.scope === EU.fb) return aU.length;
+          const pU = aU.indexOf(UU.scope);
+          return -1 === pU ? aU.length + 1 : pU
+        };
+      return UU.shown.sets.filter((UU => DU(UU, pU))).sort(((UU, pU) => cU(UU) - cU(pU)))
+    }
+
+    function nU(UU, pU) {
+      return UU.tiers.some((UU => UU.key === pU))
+    }
+
+    function MU(UU, pU) {
+      var aU;
+      return null !== (aU = UU.tiers.find((UU => UU.key === pU))) && void 0 !== aU ? aU : UU.face
+    }
+
+    function KU(UU, pU) {
+      return UU.tiers.filter((UU => UU !== pU))
+    }
+
+    function VU(UU, pU) {
+      var aU;
+      return null !== (aU = UU.find((UU => nU(UU, pU)))) && void 0 !== aU ? aU : null
+    }
+
+    function bU(UU) {
+      var pU, aU;
+      let EU = null;
+      for (const dU of UU) {
+        var cU;
+        const {
+          next: UU
+        } = dU;
+        if (!UU || !(0, XU.y)(UU)) continue;
+        const pU = null === (cU = EU) || void 0 === cU ? void 0 : cU.next;
+        (!pU || (0, XU.g)(UU, pU) < 0) && (EU = dU)
+      }
+      return null !== (pU = null === (aU = EU) || void 0 === aU ? void 0 : aU.key) && void 0 !== pU ? pU : null
+    }
+
+    function CU(UU, pU) {
+      var aU, EU, cU, dU, HU;
+      let hU = null;
+      for (const XU of pU) {
+        const UU = sU(XU);
+        null !== UU && (null === hU || UU > hU.at) && (hU = {
+          key: XU.key,
+          at: UU
         })
       }
-      heldRunMs(mm, xm) {
-        const Qm = mm ? this.rafs - 1 : this.rafs;
-        return this.held > 0 && this.heldAtRaf === Qm ? xm - this.heldRunStartMs : 0
-      }
-      ran(mm, xm, Qm) {
-        mm > this.longestRunMs && (this.longestRunMs = mm, this.longestRunWord = xm, this.longestRunPartMs = Qm)
-      }
-      get heldRun() {
-        return null === this.longestRunWord ? null : {
-          ms: this.longestRunMs,
-          word: this.longestRunWord,
-          partMs: this.longestRunPartMs
-        }
-      }
-      focusWord() {
-        var mm;
-        return this.focused ? null : document.hasFocus() && "IFRAME" === (null === (mm = document.activeElement) || void 0 === mm ? void 0 : mm.tagName) ? "focus:frame" : "focus:away"
-      }
-      seenTimers(mm) {
-        return {
-          timers: this.timers,
-          longestGapMs: Math.max(this.longestTimerGapMs, mm - this.lastTimerMs)
-        }
-      }
-      seen(mm) {
-        return {
-          spanMs: Math.max(mm - this.startMs, 0),
-          rafs: this.rafs,
-          ...this.seenTimers(mm)
-        }
-      }
-      restart(mm) {
-        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = mm, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.longestRunMs = 0, this.longestRunWord = null, this.longestRunPartMs = 0, this.startMs = mm, this.startClockOffsetMs = Om(), this.blurred = !this.focused, this.resumed = !1
-      }
-      pause() {
-        null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
-      }
-      stop() {
-        var mm, xm;
-        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (mm = this.viewObserver) || void 0 === mm || mm.disconnect(), this.viewObserver = null, null === (xm = this.viewSentinel) || void 0 === xm || xm.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
-      }
-      offscreenIn(mm) {
-        let xm = !0;
-        for (const [Qm, am] of this.viewChanges)
-          if (Qm <= this.startMs + 1e3) xm = am;
-          else if (Qm <= mm - 1e3 && !am) return !0;
-        return !xm
-      }
+      if (hU) return hU.key;
+      const DU = null === (aU = pU[0]) || void 0 === aU ? void 0 : aU.face.scope,
+        vU = void 0 !== DU && UU.scopes.includes(DU) ? bU(pU) : null;
+      if (null !== vU) return vU;
+      const AU = null !== (EU = null !== (cU = null !== (dU = pU.find((UU => {
+        let {
+          next: pU
+        } = UU;
+        return null !== pU && (0, XU.y)(pU)
+      }))) && void 0 !== dU ? dU : pU.find((UU => {
+        let {
+          next: pU
+        } = UU;
+        return null !== pU && !pU.hidden
+      }))) && void 0 !== cU ? cU : pU.find((UU => {
+        let {
+          next: pU
+        } = UU;
+        return null !== pU
+      }))) && void 0 !== EU ? EU : pU[0];
+      return null !== (HU = null === AU || void 0 === AU ? void 0 : AU.key) && void 0 !== HU ? HU : null
     }
   },
-  42492: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      g: () => gm,
-      h: () => cm,
-      j: () => Ym,
-      m: () => tm
+  45423: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => vU,
+      f: () => hU,
+      g: () => nU
     });
-    var am = Qm(451),
-      Xm = Qm(2411),
-      Om = Qm(8532);
-    class nm {
-      constructor(mm, xm) {
-        this.width = mm, this.capacity = xm, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(mm * xm)
-      }
-      push(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Qm = this.data,
-          am = this.next * this.width;
-        for (let Xm = 0; Xm < this.width; Xm++) Qm[am + Xm] = mm[xm + Xm];
-        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
-      }
-      rows() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Qm = [],
-          am = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Xm = 0; Xm < this.size; Xm++) {
-          const Om = (am + Xm) % this.capacity * this.width;
-          this.data[Om + mm] >= xm && Qm.push(Array.from(this.data.subarray(Om, Om + this.width)))
-        }
-        return Qm
-      }
-      lines() {
-        return this.rows().map((mm => mm.join(",")))
-      }
-    }
-    const gm = 16,
-      Ym = {
-        idle: 0,
-        RK: 1,
-        iN: 2,
-        qN: 3,
-        oF: 4
-      },
-      cm = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
-      },
-      Km = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
-      },
-      ym = 12e3,
-      em = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Fm = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      bm = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      Vm = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Dm = ["nowMs", "change", "count"];
+    var EU = aU(76),
+      cU = aU(45428);
 
-    function um(mm) {
-      return "js" === mm ? Km.jsClient : Km.wasmClient
-    }
-    class Pm {
-      constructor() {
-        this.steps = new nm(gm, ym), this.events = new nm(Fm.length, ym), this.frames = new nm(bm.length, ym), this.cameraSets = new nm(Om.t, 256), this.changes = new nm(Dm.length, 256)
-      }
-    }
-    const tm = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(Fm.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(mm, xm) {
-        this.startedClient = mm, this.startedAtMs = performance.now(), null !== this.rings ? this.change(um(mm)) : xm && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(Km.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new Pm, null !== this.startedClient && this.changeAt(this.startedAtMs, um(this.startedClient), 1))
-      }
-      step(mm, xm) {
-        var Qm;
-        mm[xm + 6] !== Ym.oF && (null === (Qm = this.rings) || void 0 === Qm || Qm.steps.push(mm, xm))
-      }
-      cameraSet(mm, xm) {
-        var Qm;
-        null === (Qm = this.rings) || void 0 === Qm || Qm.cameraSets.push(mm, xm)
-      }
-      mouseMove(mm, xm) {
-        const Qm = this.rings;
-        if (null === Qm) return;
-        const am = this.sample;
-        am[0] = mm.timeStamp, am[1] = performance.now(), am[2] = mm.movementX, am[3] = mm.movementY, am[4] = xm ? 1 : 0, Qm.events.push(am)
-      }
-      frame(mm, xm, Qm, am) {
-        const Xm = this.rings;
-        if (null === Xm || am === cm.none) return;
-        const Om = this.sample;
-        Om[0] = performance.now(), Om[1] = mm, Om[2] = xm, Om[3] = Qm, Om[4] = am, Xm.frames.push(Om)
-      }
-      change(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), mm, xm)
-      }
-      changeAt(mm, xm, Qm) {
-        const am = this.rings;
-        if (null === am) return;
-        const Xm = this.sample;
-        Xm[0] = mm, Xm[1] = xm, Xm[2] = Qm, am.changes.push(Xm)
-      }
-      dumpText() {
-        var mm, xm;
-        const Qm = this.rings;
-        return [`look records (${this.startedClient}): ${em.join(",")}`, ...null !== (mm = null === Qm || void 0 === Qm ? void 0 : Qm.steps.lines()) && void 0 !== mm ? mm : [], `mousemove events: ${Fm.join(",")}`, ...null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.events.lines()) && void 0 !== xm ? xm : []].join("\n")
-      }
-      toJson(mm, xm) {
-        var Qm;
-        const Xm = mm - 6e4,
-          Om = this.rings,
-          nm = function(mm, xm) {
-            var Qm;
-            let am = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Om = null !== (Qm = null === mm || void 0 === mm ? void 0 : mm.rows(am, Xm)) && void 0 !== Qm ? Qm : [];
-            return {
-              columns: xm,
-              fromMs: 0 === Om.length ? null : Om[0][am],
-              rows: Om
-            }
-          };
-        return {
-          version: am.c,
-          client: null !== (Qm = this.startedClient) && void 0 !== Qm ? Qm : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: mm,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
-          },
-          tF: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...xm,
-          outcomes: Ym,
-          frameKinds: cm,
-          changes: Km,
-          lookSteps: nm(null === Om || void 0 === Om ? void 0 : Om.steps, em),
-          mouseMoves: nm(null === Om || void 0 === Om ? void 0 : Om.events, Fm, 1),
-          frames: nm(null === Om || void 0 === Om ? void 0 : Om.frames, bm),
-          cameraSets: nm(null === Om || void 0 === Om ? void 0 : Om.cameraSets, Vm),
-          pageChanges: nm(null === Om || void 0 === Om ? void 0 : Om.changes, Dm)
-        }
-      }
-      save(mm) {
-        const xm = JSON.stringify(this.toJson(performance.now(), mm));
-        (0, Xm.e)(new Blob([xm], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
-      }
-    }
-  },
-  44602: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm,
-      g: () => Om
-    });
-    let am = Number.NEGATIVE_INFINITY;
-
-    function Xm() {
-      am = performance.now()
-    }
-
-    function Om(mm, xm) {
-      return xm - am <= mm
-    }
-  },
-  44571: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => am
-    });
-    const am = {
-      stop: () => am,
-      fade: () => am,
-      rate: () => am,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => am,
-      fadeRelativeVolume: () => am,
-      setPannerAttr: () => am,
-      setPosition: () => am,
-      setMuffle: () => am
-    }
-  },
-  44528: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Fm
-    });
-    var am = Qm(2724),
-      Xm = Qm(8514),
-      Om = Qm(42310),
-      nm = Qm(44439),
-      gm = Qm(44387);
-    const Ym = {
-      states: {
-        health: !0,
-        aura: !0,
-        hotbar: !0,
-        heldItemAim: !0,
-        crouching: !0,
-        flight: !0,
-        gliderBoostFuel: !0,
-        crosshairTarget: !0,
-        inventory: !0,
-        crafting: !0,
-        stationItems: !0,
-        itemInfo: !0,
-        creativeVisibility: !0,
-        fullInventory: !0,
-        replay: !0,
-        replayEdits: !0,
-        replayRecorder: !0,
-        replayVideoExporting: !0,
-        players: !0,
-        lobbyLeaderboardRows: !0,
-        freeCamera: !0
-      },
-      events: {
-        hotbarSlotRequested: !0,
-        hotbarScrolled: !0,
-        numberKeyPressed: !0,
-        shotDamageToShow: !0,
-        chatReceived: !0,
-        chatRemoved: !0,
-        chestToggled: !0,
-        chestRefreshed: !0,
-        inventorySynced: !0,
-        inventoryDropRequested: !0,
-        enchantingTableOpened: !0,
-        localEffectUpdated: !0,
-        kill: !0,
-        replayUiActionRequested: !0,
-        replayViewerRequested: !0,
-        cosmeticsUpdated: !0,
-        boardEditRequested: !0,
-        ironChestOpenRequested: !0
-      },
-      commands: {
-        clickCodeBlock: !0,
-        selectHotbarSlot: !0,
-        setCrosshairInteractPrompt: !0,
-        sendChatMessage: !0,
-        removeInventoryItem: !0,
-        swapInventorySlots: !0,
-        moveInventoryItem: !0,
-        quickMoveInventoryItem: !0,
-        setInventoryOpen: !0,
-        closeChest: !0,
-        focusCrafting: !0,
-        craftRecipe: !0,
-        salvageItem: !0,
-        enchantItem: !0,
-        changeIronChestPasskey: !0,
-        openIronChest: !0,
-        completeTask: !0,
-        setServerCookie: !0,
-        achievementRequest: !0,
-        answerUiRequest: !0,
-        requestLeaderboard: !0,
-        chooseRewardedAd: !0,
-        answerCreatorPurchase: !0,
-        ignorePlayer: !0,
-        reportPlayer: !0,
-        reportWorldCodeChat: !0,
-        requestDiscordReportKey: !0,
-        reportLobbyOrGame: !0,
-        updateMyCosmetic: !0,
-        holdEmoteWheel: !0,
-        writeOnBoard: !0,
-        writeBook: !0,
-        writeNameTag: !0,
-        setCustomLobbyBlock: !0,
-        sendCodeCollab: !0,
-        replayAction: !0,
-        setReplayPlaying: !0,
-        seekReplay: !0,
-        setReplayCameraMode: !0,
-        syncReplayCameraMode: !0,
-        setReplayCameraKeyframe: !0,
-        moveReplayCameraKeyframe: !0,
-        deleteReplayCameraKeyframes: !0,
-        setReplayPlaybackMark: !0,
-        playReplayFromStart: !0,
-        cropReplay: !0,
-        holdReplayForShaderPackFailure: !0,
-        exportReplayVideo: !0,
-        toggleRecording: !0,
-        saveClip: !0,
-        setRecorderPrefs: !0,
-        setReplayViewerOpen: !0,
-        recordFlyingMiddleText: !0,
-        dragReplayCamera: !0,
-        moveReplayFreecam: !0,
-        holdReplayFreecamVertical: !0,
-        setShopOpen: !0,
-        buyShopItem: !0,
-        saveBedwarsQuickBuy: !0,
-        setLobbyPromoShown: !0,
-        setFreeCameraMovesFly: !0,
-        setBlockHighlight: !0,
-        lobbyManage: !0
-      },
-      queries: {
-        enchantingOffer: !0,
-        worldCodeAiChunk: !0,
-        worldCodeAiGameState: !0
-      },
-      lookups: {
-        momentumFrac: !0,
-        localPos: !0,
-        targetedBlockPos: !0,
-        blockAtViewPoint: !0,
-        screenPos: !0,
-        codeBlockClickable: !0,
-        blocksStandingOn: !0,
-        dropAhead: !0,
-        replayCamera: !0,
-        leaveGameReloadsPage: !0,
-        freeCameraPos: !0
-      }
-    };
-
-    function cm(mm) {
-      const xm = {
-        ...nm.d[mm]
-      };
-      for (const Qm of Object.keys(Ym[mm])) delete xm[Qm];
-      return xm
-    }
-
-    function Km() {
-      var mm, xm;
-      return null === (mm = null === (xm = (0, Om.g)()) || void 0 === xm ? void 0 : xm.localPlayerAlive()) || void 0 === mm || mm
-    }
-
-    function ym() {
-      var mm, xm;
-      return null !== (mm = null === (xm = (0, Om.g)()) || void 0 === xm ? void 0 : xm.localDeaths()) && void 0 !== mm ? mm : null
-    }
-    const em = {
-        current: Km,
-        watch: mm => {
-          let xm = Km(),
-            Qm = ym();
-          return (0, Xm.q)((() => {
-            const am = Km(),
-              Xm = ym(),
-              Om = null !== Xm && null !== Qm && Xm !== Qm;
-            Qm = Xm, Om ? (xm || mm(!0), mm(!1), am && mm(!0), xm = am) : am !== xm && (xm = am, mm(am))
-          }))
-        }
-      },
-      Fm = {
-        states: {
-          ...cm("states"),
-          localPlayerAlive: em
-        },
-        events: {
-          ...cm("events"),
-          localPlayerAliveSet: {
-            watch: em.watch
-          }
-        },
-        commands: {
-          ...cm("commands"),
-          respawn: () => {
-            var mm;
-            null === (mm = (0, Om.g)()) || void 0 === mm || mm.respawn()
-          },
-          playEmote: mm => {
-            var xm;
-            null === (xm = (0, Om.g)()) || void 0 === xm || xm.send(gm.e.PlayEmote, (0, gm.S)({
-              tY: mm
-            }))
-          },
-          applyTemporaryThirdPerson: mm => {
-            var xm;
-            let {
-              durationMs: Qm
-            } = mm;
-            null === (xm = (0, Om.g)()) || void 0 === xm || xm.thirdPersonFor(Qm)
-          },
-          bindCustomButtonKeys: mm => {
-            var xm;
-            null === (xm = (0, Om.g)()) || void 0 === xm || xm.bindCustomButtonKeys(mm)
-          },
-          pressCustomButton: mm => {
-            let {
-              id: xm,
-              down: Qm
-            } = mm;
-            const Xm = (0, Om.g)();
-            !0 === (null === Xm || void 0 === Xm ? void 0 : Xm.pressCustomButton(xm, Qm)) && Qm && Xm.predictSpectatorSwitch(xm, am.d.get("_spectatorSwitch"))
-          },
-          setLookSensitivity: () => {},
-          wakeUp: mm => {
-            const xm = (0, gm.bb)({
-                og: mm
-              }),
-              Qm = () => {
-                const mm = (0, Om.g)();
-                return !(null !== mm && void 0 !== mm && mm.isSessionLive) || mm.send(gm.e.StopSleeping, xm)
-              };
-            if (!Qm()) {
-              const mm = (0, Xm.q)((() => {
-                Qm() && mm()
-              }))
-            }
-          },
-          setCameraZoom: mm => {
-            var xm;
-            null === (xm = (0, Om.g)()) || void 0 === xm || xm.setCameraZoom(mm)
-          }
-        },
-        queries: cm("queries"),
-        lookups: {
-          ...cm("lookups"),
-          cameraZoom: () => {
-            var mm, xm;
-            return null !== (mm = null === (xm = (0, Om.g)()) || void 0 === xm ? void 0 : xm.cameraZoom()) && void 0 !== mm ? mm : 0
-          }
-        }
-      }
-  },
-  44610: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      e: () => cm,
-      h: () => Ym
-    });
-    var am = Qm(8532),
-      Xm = Qm(5031),
-      Om = Qm(8336);
-    let nm = !1,
-      gm = !1;
-
-    function Ym(mm) {
-      nm = !0;
-      try {
-        mm()
-      } finally {
-        nm = !1
-      }
-    }
-
-    function cm(mm, xm) {
-      if (nm) return !1;
-      switch (mm) {
-        case am.kb.MouseDown:
-        case am.kb.MouseUp:
-        case am.kb.TouchStart:
-        case am.kb.TouchEnd:
-        case am.kb.TouchCancel:
-        case am.kb.TouchButton:
-          return !0;
-        case am.kb.KeyDown:
-        case am.kb.KeyUp:
-          return 0 === (xm & Xm.e.Repeat) && !(0, Om.d)(document.activeElement);
-        default:
-          return !1
-      }
-    }
-
-    function Km(mm) {
-      gm || (gm = !0, queueMicrotask((() => {
-        gm = !1, mm()
+    function XU(UU) {
+      let {
+        achRarities: pU
+      } = UU;
+      return new Map(Object.entries(pU).map((UU => {
+        let [pU, {
+          achPercent: aU,
+          achTier: EU
+        }] = UU;
+        return [pU, {
+          percent: aU,
+          tier: EU
+        }]
       })))
     }
+    var dU = aU(2056),
+      HU = aU(1484),
+      sU = aU(28);
+
+    function hU() {
+      const [UU, pU] = (0, EU.useState)((() => cU.achievementClientState.getSnapshot()));
+      return (0, EU.useEffect)((() => (pU(cU.achievementClientState.getSnapshot()), cU.achievementClientState.subscribe((() => {
+        pU(cU.achievementClientState.getSnapshot())
+      })))), []), UU
+    }
+    const DU = new class {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = UU, this.now = pU, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(UU) {
+        return this.listeners.add(UU), () => {
+          this.listeners.delete(UU)
+        }
+      }
+      load() {
+        const UU = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && UU - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = UU, this.fetchRarities().then((UU => {
+          this.mocked || this.set(XU(UU))
+        }), (UU => {
+          console.error("Failed to load achievement rarities", UU)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(UU) {
+        this.mocked = !0, this.set(XU(UU))
+      }
+      set(UU) {
+        this.rarities = UU;
+        for (const pU of this.listeners) pU()
+      }
+    }((async () => dU.e.makeSocialApiRequest("/social/get-achievement-rarity", await HU.userContextManager.getCurrentUserContext())));
+
+    function vU() {
+      const [UU, pU] = (0, EU.useState)((() => DU.get()));
+      return (0, EU.useEffect)((() => (DU.load(), pU(DU.get()), DU.subscribe((() => {
+        pU(DU.get())
+      })))), []), UU
+    }
+    const AU = (0, EU.createContext)(null);
+
+    function nU() {
+      const UU = (0, EU.useContext)(AU),
+        {
+          gameState: pU
+        } = (0, sU.o)(["gameState"]),
+        {
+          hasRecord: aU
+        } = hU();
+      return null !== UU && void 0 !== UU ? UU : "inGame" === pU && aU
+    }
   },
-  44734: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am
+  45457: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => vU,
+      e: () => KU,
+      h: () => TU,
+      l: () => CU,
+      o: () => bU,
+      p: () => VU,
+      r: () => fU
     });
-    const am = 2e3
+    var EU = aU(76),
+      cU = aU(5324),
+      XU = aU(45461),
+      dU = aU(43085),
+      HU = aU(45465);
+    const sU = 6e4,
+      hU = 60 * sU,
+      DU = 24 * hU;
+
+    function vU(UU, pU) {
+      const aU = UU - pU;
+      return aU <= 0 ? null : aU >= DU ? {
+        unit: "days",
+        count: Math.floor(aU / DU)
+      } : aU >= hU ? {
+        unit: "hours",
+        count: Math.floor(aU / hU)
+      } : {
+        unit: "minutes",
+        count: Math.max(1, Math.floor(aU / sU))
+      }
+    }
+
+    function AU(UU) {
+      let {
+        retiresAt: pU
+      } = UU;
+      return void 0 === pU ? null : Date.parse(pU)
+    }
+
+    function nU(UU) {
+      return UU.hidesCountdown ? null : AU(UU)
+    }
+
+    function MU(UU, pU) {
+      return (0, cU.ib)(UU, pU) ? null : nU(UU)
+    }
+
+    function KU(UU, pU) {
+      let aU = null;
+      for (const EU of UU.tiers) {
+        const UU = null === EU.unlockedAt ? MU(EU.definition, pU) : null;
+        null !== UU && (null === aU || UU < aU) && (aU = UU)
+      }
+      return aU
+    }
+
+    function VU(UU) {
+      const pU = Object.values(UU.achievements).map((UU => {
+        var pU;
+        return null !== (pU = nU(UU)) && void 0 !== pU ? pU : Number.NaN
+      }));
+      return pU.length > 0 && !Number.isNaN(pU[0]) && pU.every((UU => UU === pU[0])) ? pU[0] : null
+    }
+
+    function bU(UU) {
+      if (void 0 === UU.retiresAt) return null;
+      const pU = void 0 === UU.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(UU.addedAt);
+      return Math.max(pU, Date.parse(UU.retiresAt) - DU)
+    }
+
+    function CU(UU, pU, aU, EU) {
+      let {
+        definition: XU,
+        unlockedAt: HU
+      } = aU;
+      const sU = null === HU ? MU(XU, EU) : null,
+        hU = null === sU ? null : vU(sU, EU);
+      if (null !== hU) return (0, dU.t)(UU, pU, hU);
+      if (!(0, cU.ib)(XU, EU)) return null;
+      const DU = bU(XU);
+      return null === DU ? UU("achievements:limitedTime") : UU("achievements:limitedTimeOn", {
+        date: (0, dU.f)(pU, DU)
+      })
+    }
+
+    function rU(UU, pU, aU) {
+      const EU = Object.keys(pU.achievements).filter((UU => (0, cU.ib)(pU.achievements[UU], aU))).map((aU => (0, HU.n)(UU, pU, aU))).filter((UU => null !== UU.unlockedAt)),
+        dU = Object.keys(pU.counters).map((UU => ({
+          counter: UU,
+          ids: (0, cU.L)(pU, UU)
+        })));
+      return (0, XU.d)(EU, dU)
+    }
+
+    function TU(UU, pU) {
+      const aU = [],
+        EU = [];
+      for (const cU of UU.shown.sets) {
+        const dU = rU(UU, cU, pU);
+        0 !== dU.length && ((0, XU.z)(cU, pU) ? aU.push(...dU) : EU.push({
+          set: cU,
+          badges: dU
+        }))
+      }
+      return aU.length > 0 ? [{
+        set: null,
+        badges: aU
+      }, ...EU] : EU
+    }
+
+    function fU(UU) {
+      const [pU, aU] = (0, EU.useState)(Date.now);
+      let XU = Number.POSITIVE_INFINITY;
+      for (const EU of UU)
+        for (const UU of Object.values(EU.achievements)) {
+          const aU = (0, cU.ib)(UU, pU) ? null : AU(UU);
+          XU = Math.min(XU, null !== aU && void 0 !== aU ? aU : Number.POSITIVE_INFINITY)
+        }
+      return (0, EU.useEffect)((() => {
+        if (XU === Number.POSITIVE_INFINITY) return;
+        const UU = setTimeout((() => {
+          aU(Date.now())
+        }), Math.min(sU, XU - pU));
+        return () => {
+          clearTimeout(UU)
+        }
+      }), [pU, XU]), pU
+    }
   },
-  44736: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      i: () => Om,
-      m: () => Xm
+  45465: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => TU,
+      F: () => RU,
+      d: () => MU,
+      g: () => qU,
+      k: () => bU,
+      n: () => nU,
+      q: () => VU,
+      r: () => rU,
+      v: () => KU,
+      y: () => WU
     });
-    let am = null;
+    var EU = aU(139),
+      cU = aU(5324),
+      XU = aU(5320),
+      dU = aU(43069),
+      HU = aU(45405),
+      sU = aU(42606),
+      hU = aU(5307);
+    const DU = new Map;
 
-    function Xm(mm) {
-      am = mm
+    function vU(UU) {
+      let pU = DU.get(UU);
+      if (!pU) {
+        pU = new Map;
+        for (const aU of (0, cU.Z)(UU)) aU.ids.forEach(((UU, EU) => {
+          pU.set(UU, {
+            index: EU + 1,
+            count: aU.ids.length
+          })
+        }));
+        DU.set(UU, pU)
+      }
+      return pU
     }
 
-    function Om(mm) {
-      am === mm && (am = null)
+    function AU(UU, pU) {
+      var aU;
+      const EU = null === (aU = pU.progress) || void 0 === aU ? void 0 : aU.counter;
+      return UU.scope === cU.fb && void 0 !== EU && cU.D.includes(EU)
     }
 
-    function nm() {
-      var mm;
-      null === (mm = am) || void 0 === mm || mm()
+    function nU(UU, pU, aU) {
+      var HU, sU, hU, DU;
+      const nU = pU.achievements[aU],
+        MU = (0, XU.g)(pU.scope, aU),
+        KU = Object.hasOwn(UU.unlocks, MU) ? UU.unlocks[MU] : null,
+        VU = UU.unclaimed.includes(MU),
+        bU = null !== (HU = null === (sU = nU.progress) || void 0 === sU ? void 0 : sU.target) && void 0 !== HU ? HU : 0,
+        CU = nU.progress && (0, XU.g)(pU.scope, nU.progress.counter),
+        rU = CU && Object.hasOwn(UU.counters, CU) ? UU.counters[CU] : 0,
+        TU = void 0 !== UU.otherPlayer,
+        fU = !TU && null === KU && void 0 !== nU.progress && bU > 1;
+      return {
+        key: MU,
+        scope: pU.scope,
+        id: aU,
+        definition: nU,
+        difficulty: (0, cU.J)(nU),
+        xp: (0, cU.bb)(nU),
+        unlockedAt: KU,
+        undated: TU && null !== KU,
+        toClaim: VU,
+        claimableHere: VU && dU.h.isClaimableIn(MU, UU.rewardScopes),
+        reward: dU.h.getReward(MU),
+        progress: fU ? {
+          value: Math.min(rU, bU),
+          target: bU
+        } : null,
+        tier: null !== (hU = vU(pU).get(aU)) && void 0 !== hU ? hU : null,
+        hidden: null === KU && !0 === nU.secret,
+        meta: AU(pU, nU),
+        progressLimit: (0, cU.O)(pU, nU),
+        companion: null === KU ? null : null !== (DU = (0, EU.c)(UU.companions, MU)) && void 0 !== DU ? DU : null,
+        countsIn: (0, cU.H)(pU, aU),
+        countsInMaxPerMinute: (0, cU.R)(pU, nU)
+      }
+    }
+
+    function MU(UU, pU, aU) {
+      var cU, XU;
+      const hU = (0, EU.k)();
+      for (const EU of pU.achUnlocked) hU[EU] = 0;
+      return {
+        hasRecord: !0,
+        releasedScopes: aU,
+        shown: (0, HU.d)(dU.h, aU).shown,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: hU,
+        claims: hU,
+        counters: (0, EU.k)(),
+        xp: null !== (cU = UU.achXp) && void 0 !== cU ? cU : 0,
+        level: (0, sU.m)(null !== (XU = UU.achXp) && void 0 !== XU ? XU : 0),
+        unclaimed: [],
+        claimable: [],
+        showcase: UU.achShowcase,
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, EU.k)(),
+        otherPlayer: {
+          secrets: pU.achSecrets
+        }
+      }
+    }
+
+    function KU(UU, pU) {
+      var aU, cU, XU;
+      return null !== (aU = (0, EU.c)(null !== (cU = null === (XU = UU.otherPlayer) || void 0 === XU ? void 0 : XU.secrets) && void 0 !== cU ? cU : {}, pU)) && void 0 !== aU ? aU : 0
+    }
+
+    function VU(UU) {
+      const pU = new Map;
+      for (const {
+          definition: EU
+        }
+        of UU) {
+        var aU;
+        if (EU.hint) pU.set(EU.hint, (null !== (aU = pU.get(EU.hint)) && void 0 !== aU ? aU : 0) + 1)
+      }
+      return [...pU]
+    }
+
+    function bU(UU, pU) {
+      const aU = (0, XU.l)(pU),
+        EU = aU && UU.shown.getAchievementSet(aU.scope);
+      return EU && Object.hasOwn(EU.achievements, aU.name) ? nU(UU, EU, aU.name) : null
+    }
+
+    function CU(UU, pU) {
+      return (0, hU.e)(pU) || Object.hasOwn(UU.unlocks, pU)
+    }
+
+    function rU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(pU.achievements).map((aU => nU(UU, pU, aU))).filter((pU => CU(UU, pU.key) && (!(0, cU.ib)(pU.definition, aU) || null !== pU.unlockedAt)))
+    }
+
+    function TU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        EU = 0,
+        dU = 0,
+        HU = 0;
+      const sU = [];
+      for (const hU of (0, cU.eb)(pU, aU)) {
+        const aU = (0, XU.g)(pU.scope, hU);
+        if (!CU(UU, aU)) continue;
+        sU.push(hU);
+        const DU = (0, cU.bb)(pU.achievements[hU]);
+        HU += DU, Object.hasOwn(UU.unlocks, aU) && (EU++, dU += Object.hasOwn(UU.claims, aU) ? DU : 0)
+      }
+      return EU = Math.min(sU.length, EU + KU(UU, pU.scope)), {
+        scope: pU.scope,
+        unlocked: EU,
+        total: sU.length,
+        toClaim: UU.unclaimed.filter((UU => {
+          const aU = (0, XU.l)(UU);
+          return (null === aU || void 0 === aU ? void 0 : aU.scope) === pU.scope && sU.includes(aU.name)
+        })).length,
+        earnedXp: dU,
+        totalXp: HU,
+        fraction: 0 === sU.length ? 0 : EU / sU.length,
+        mastered: sU.length > 0 && EU === sU.length
+      }
+    }
+
+    function fU(UU) {
+      return null === UU.progress ? 0 : UU.progress.value / UU.progress.target
+    }
+
+    function WU(UU) {
+      return null === UU.unlockedAt && !UU.hidden && !(0, cU.ib)(UU.definition) && null !== UU.progress && UU.progress.value > 0
+    }
+
+    function qU(UU, pU) {
+      return fU(pU) - fU(UU) || UU.xp - pU.xp
+    }
+    const lU = [
+      [10, "X"],
+      [9, "IX"],
+      [5, "V"],
+      [4, "IV"],
+      [1, "I"]
+    ];
+
+    function RU(UU) {
+      let pU = UU,
+        aU = "";
+      for (const [EU, cU] of lU)
+        for (; pU >= EU;) aU += cU, pU -= EU;
+      return aU
     }
   },
-  44579: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      if (!Object.prototype.hasOwnProperty.call(mm, xm)) throw new TypeError("attempted to use private field on non-instance");
-      return mm
-    }
-    Qm.d(xm, {
-      b: () => am
-    })
-  },
-  44584: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm
+  43099: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      getPlayerAchievementsRequest: () => lU,
+      invalidatePlayerAchievements: () => VU,
+      prefetchPlayerAchievements: () => RU,
+      usePlayerAchievements: () => FU
     });
-    var am = 0;
+    var EU = aU(76),
+      cU = aU(2302),
+      XU = aU.n(cU),
+      dU = aU(434),
+      HU = aU(455),
+      sU = aU(2526),
+      hU = aU(2056),
+      DU = aU(2322),
+      vU = aU(2314),
+      AU = aU(1482);
 
-    function Xm(mm) {
-      return "__private_" + am++ + "_" + mm
+    function nU(UU) {
+      var pU, aU;
+      return null === UU.achView ? UU : {
+        ...UU,
+        achReleasedScopes: null !== (pU = UU.achReleasedScopes) && void 0 !== pU ? pU : [],
+        achOwnAll: null !== (aU = UU.achOwnAll) && void 0 !== aU ? aU : null
+      }
     }
-  }
+    const MU = new(XU())({
+        ttl: 6e4,
+        max: 100
+      }),
+      KU = new Set;
+
+    function VU() {
+      MU.clear();
+      for (const UU of KU) UU()
+    }
+
+    function bU(UU) {
+      var pU, aU, EU;
+      return `${null!==(pU=UU.playerUrlId)&&void 0!==pU?pU:""}|${null!==(aU=UU.playerLowerCaseName)&&void 0!==aU?aU:""}|${null!==(EU=UU.achScope)&&void 0!==EU?EU:""}|${!0===UU.achAll}`
+    }
+    const CU = new Set([420, 435]),
+      rU = new WeakSet;
+
+    function TU(UU) {
+      UU instanceof dU.c && CU.has(UU.httpCode) || UU instanceof Error && rU.has(UU) || (0, sU.reportClientError)("uncaught", UU, `achievements_${(0,vU.i)(UU)}`)
+    }
+    const fU = 1500;
+    async function WU(UU, pU) {
+      try {
+        return await UU()
+      } catch (EU) {
+        var aU;
+        if (!(EU instanceof dU.c) || 429 !== EU.httpCode) throw EU;
+        if (await (0, HU.N)((0, DU.g)(Math.max(fU, null !== (aU = EU.retryAfterMs) && void 0 !== aU ? aU : 0))), !pU()) throw rU.add(EU), EU;
+        return UU()
+      }
+    }
+
+    function qU(UU, pU) {
+      const aU = bU(pU),
+        EU = MU.get(aU);
+      if ((null === EU || void 0 === EU ? void 0 : EU.userContext) === UU) return EU.response;
+      const cU = WU((() => hU.e.makeSocialApiRequest("/social/get-player-achievements", UU, pU)), (() => {
+        var UU;
+        return (null === (UU = MU.get(aU)) || void 0 === UU ? void 0 : UU.response) === cU
+      })).then((UU => nU(UU)));
+      return MU.set(aU, {
+        userContext: UU,
+        response: cU
+      }), cU.catch((UU => {
+        var pU;
+        TU(UU), (null === (pU = MU.get(aU)) || void 0 === pU ? void 0 : pU.response) === cU && MU.delete(aU)
+      })), cU
+    }
+
+    function lU(UU) {
+      return UU.urlId ? {
+        playerUrlId: UU.urlId
+      } : {
+        playerLowerCaseName: UU.name.toLowerCase()
+      }
+    }
+
+    function RU(UU, pU) {
+      qU(UU, lU(pU))
+    }
+
+    function FU(UU) {
+      const {
+        userContext: pU,
+        isUserContextUpdating: aU
+      } = (0, AU.d)(), cU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, XU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, dU = null === UU || void 0 === UU ? void 0 : UU.achScope, HU = null === UU || void 0 === UU ? void 0 : UU.achAll, sU = UU && bU(UU), [hU, DU] = (0, EU.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [vU, nU] = (0, EU.useState)(0);
+      return (0, EU.useEffect)((() => {
+        const UU = () => {
+          nU((UU => UU + 1))
+        };
+        return KU.add(UU), () => {
+          KU.delete(UU)
+        }
+      }), []), (0, EU.useEffect)((() => {
+        if (null === sU || aU) return;
+        let UU = !0;
+        return DU((UU => UU.key === sU && UU.userContext === pU && "loaded" === UU.state.status ? UU : {
+          key: sU,
+          userContext: pU,
+          state: {
+            status: "loading"
+          }
+        })), qU(pU, {
+          playerUrlId: cU,
+          playerLowerCaseName: XU,
+          achScope: dU,
+          achAll: HU
+        }).then((aU => {
+          UU && DU({
+            key: sU,
+            userContext: pU,
+            state: {
+              status: "loaded",
+              response: aU
+            }
+          })
+        })).catch((aU => {
+          console.error("Failed to load player achievements", aU), UU && DU({
+            key: sU,
+            userContext: pU,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          UU = !1
+        }
+      }), [sU, aU, pU, vU]), hU.key === sU ? hU.state : {
+        status: "loading"
+      }
+    }
+  },
+  43518: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => cU,
+      e: () => EU,
+      g: () => HU
+    });
+    const EU = "Plugin|Achievements",
+      cU = 8,
+      XU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function dU(UU) {
+      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
+    }
+
+    function HU(UU) {
+      return dU(UU) && XU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  45450: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

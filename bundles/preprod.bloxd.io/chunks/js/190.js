@@ -1,650 +1,652 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  10819: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => rm,
-      g: () => dm
+  10985: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => IU,
+      c: () => ZU
     });
-    Qm(10823);
-    var am = Qm(54),
-      Xm = Qm(1469),
-      Om = Qm(1805),
-      nm = Qm(1577),
-      gm = Qm(1349),
-      Ym = Qm.n(gm),
-      cm = Qm(1934),
-      Km = Qm(1835),
-      ym = Qm(1949),
-      em = Qm(10828),
-      Fm = Qm(10855),
-      bm = Qm(10923),
-      Vm = Qm(10926),
-      Dm = Qm(1809),
-      um = Qm(1375);
+    aU(10988);
+    var EU = aU(76),
+      cU = aU(1609),
+      XU = aU(1897),
+      dU = aU(1702),
+      HU = aU(1423),
+      sU = aU.n(HU),
+      hU = aU(2018),
+      DU = aU(1932),
+      vU = aU(2027),
+      AU = aU(10995),
+      nU = aU(11017),
+      MU = aU(11072),
+      KU = aU(11080),
+      VU = aU(1906),
+      bU = aU(1455);
 
-    function Pm(mm) {
+    function CU(UU) {
       let {
-        className: xm
-      } = mm;
+        className: pU
+      } = UU;
       const {
-        t: Qm
-      } = (0, Xm.A)();
-      return (0, um.jsx)(Dm.g, {
+        t: aU
+      } = (0, cU.J)();
+      return (0, bU.jsx)(VU.g, {
         delayShow: 0,
         tapToggles: !0,
-        tooltipInner: (0, um.jsx)("div", {
+        tooltipInner: (0, bU.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: Qm("matchHistory:potgMeaning")
+          children: aU("matchHistory:potgMeaning")
         }),
-        children: (0, um.jsx)("button", {
+        children: (0, bU.jsx)("button", {
           type: "button",
-          className: Ym()("PotgTerm", xm),
-          "aria-label": Qm("matchHistory:potgMeaning"),
-          children: Qm("matchHistory:potg")
+          className: sU()("PotgTerm", pU),
+          "aria-label": aU("matchHistory:potgMeaning"),
+          children: aU("matchHistory:potg")
         })
       })
     }
-    var tm = Qm(10931);
+    var rU = aU(11086);
 
-    function Jm(mm) {
-      let {
-        save: xm,
-        game: Qm,
-        className: am
-      } = mm;
+    function TU(UU, pU, aU) {
       const {
-        t: Om
-      } = (0, Xm.A)(), {
-        view: nm
-      } = xm;
-      return (0, um.jsxs)(cm.g, {
-        className: Ym()("SaveMatchButton", am, {
-          Saved: nm.saved
+        t: XU
+      } = (0, cU.J)(), [dU, HU] = (0, EU.useState)(aU ? "saved" : "idle");
+      (0, EU.useEffect)((() => {
+        HU(aU ? "saved" : "idle")
+      }), [aU]);
+      const sU = (0, rU.e)(dU);
+      return {
+        view: sU,
+        note: null === sU.note ? null : XU(sU.note.key),
+        save: () => {
+          HU("saving"), UU.save(pU).then((UU => {
+            "ok" in UU ? (HU("saved"), (0, KU.b)(pU, UU.clip.key)) : "notPlayed" === UU.error ? HU("failed") : HU(UU.error)
+          }))
+        }
+      }
+    }
+
+    function fU(UU) {
+      let {
+        save: pU,
+        game: aU,
+        className: EU
+      } = UU;
+      const {
+        t: XU
+      } = (0, cU.J)(), {
+        view: dU
+      } = pU;
+      return (0, bU.jsxs)(hU.e, {
+        className: sU()("SaveMatchButton", EU, {
+          Saved: dU.saved
         }),
-        disabled: nm.disabled,
-        loading: nm.loading,
-        onClick: xm.save,
+        disabled: dU.disabled,
+        loading: dU.loading,
+        onClick: pU.save,
         analyticsClick: {
           id: "match_history.save",
-          value: Qm
+          value: aU
         },
-        children: [(0, um.jsx)(Km.d, {
+        children: [(0, bU.jsx)(DU.d, {
           name: "bookmark"
-        }), " ", Om(nm.saved ? "matchHistory:saved" : "matchHistory:save")]
+        }), " ", XU(dU.saved ? "matchHistory:saved" : "matchHistory:save")]
       })
     }
 
-    function Am(mm) {
+    function WU(UU) {
       let {
-        source: xm,
-        matchKey: Qm,
-        entry: Om,
-        now: nm,
-        goTo: gm
-      } = mm;
+        source: pU,
+        matchKey: aU,
+        entry: XU,
+        now: dU,
+        goTo: HU
+      } = UU;
       const {
-        t: Ym
-      } = (0, Xm.A)(), [Km, em] = (0, am.useState)({
+        t: sU
+      } = (0, cU.J)(), [DU, AU] = (0, EU.useState)({
         status: "loading"
-      }), [Fm, Vm] = (0, am.useState)(0);
-      return (0, am.useEffect)((() => {
-        let mm = !1;
-        return em({
+      }), [nU, KU] = (0, EU.useState)(0);
+      return (0, EU.useEffect)((() => {
+        let UU = !1;
+        return AU({
           status: "loading"
-        }), xm.getReport(Qm).then((xm => {
-          mm || em({
+        }), pU.getReport(aU).then((pU => {
+          UU || AU({
             status: "loaded",
-            view: xm
+            view: pU
           })
-        }), (xm => {
-          mm || em({
-            status: (0, bm.n)(xm) ? "gone" : "failed"
+        }), (pU => {
+          UU || AU({
+            status: (0, MU.q)(pU) ? "gone" : "failed"
           })
         })), () => {
-          mm = !0
+          UU = !0
         }
-      }), [xm, Qm, Fm]), (0, um.jsxs)("div", {
+      }), [pU, aU, nU]), (0, bU.jsxs)("div", {
         className: "MatchReportScreen",
-        children: ["loading" === Km.status && (0, um.jsx)("div", {
+        children: ["loading" === DU.status && (0, bU.jsx)("div", {
           className: "MatchReportCentred",
-          children: (0, um.jsx)(ym.c, {})
-        }), "gone" === Km.status && (0, um.jsx)("div", {
+          children: (0, bU.jsx)(vU.c, {})
+        }), "gone" === DU.status && (0, bU.jsx)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: Ym("matchHistory:matchGone")
-        }), "failed" === Km.status && (0, um.jsxs)("div", {
+          children: sU("matchHistory:matchGone")
+        }), "failed" === DU.status && (0, bU.jsxs)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: [Ym("matchHistory:reportFailed"), (0, um.jsx)(cm.g, {
+          children: [sU("matchHistory:reportFailed"), (0, bU.jsx)(hU.e, {
             onClick: () => {
-              Vm(Fm + 1)
+              KU(nU + 1)
             },
-            children: Ym("matchHistory:tryAgain")
+            children: sU("matchHistory:tryAgain")
           })]
-        }), "loaded" === Km.status && (0, um.jsx)(Zm, {
-          view: Km.view,
-          entry: Om,
-          now: nm,
-          goTo: gm,
-          saver: xm.saver
+        }), "loaded" === DU.status && (0, bU.jsx)(qU, {
+          view: DU.view,
+          entry: XU,
+          now: dU,
+          goTo: HU,
+          saver: pU.saver
         })]
       })
     }
 
-    function Zm(mm) {
-      var xm;
+    function qU(UU) {
+      var pU;
       let {
-        view: Qm,
-        entry: Om,
-        now: nm,
-        goTo: gm,
-        saver: ym
-      } = mm;
+        view: aU,
+        entry: XU,
+        now: dU,
+        goTo: HU,
+        saver: vU
+      } = UU;
       const {
-        t: Dm,
-        selectedLanguage: tm
-      } = (0, Xm.A)(), Jm = (0, am.useMemo)((() => (0, bm.h)(Qm)), [Qm]), [Am, Zm] = (0, am.useState)(!1), [om, Sm] = (0, am.useState)(!1), [Tm, rm] = (0, am.useState)(null), dm = (0, bm.O)(Qm.key, null !== (xm = null === Om || void 0 === Om ? void 0 : Om.savedKey) && void 0 !== xm ? xm : null, (0, Vm.o)()), sm = (0, bm.K)(Qm.key, dm), Gm = (0, bm.l)(Qm.endedAt, null !== dm, nm) || (0, Fm.g)(sm), fm = null !== ym ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", hm = (0, bm.u)(Qm.game), Um = [null === hm ? Qm.game : Dm(hm), (0, Xm.f)(tm.code, "matchHistory:title", Qm.endedAt, {
+        t: VU,
+        selectedLanguage: rU
+      } = (0, cU.J)(), TU = (0, EU.useMemo)((() => (0, MU.j)(aU)), [aU]), [fU, WU] = (0, EU.useState)(!1), [qU, RU] = (0, EU.useState)(!1), [FU, PU] = (0, EU.useState)(null), IU = (0, MU.O)(aU.key, null !== (pU = null === XU || void 0 === XU ? void 0 : XU.savedKey) && void 0 !== pU ? pU : null, (0, KU.m)()), ZU = (0, MU.N)(aU.key, IU), xU = (0, MU.m)(aU.endedAt, null !== IU, dU) || (0, nU.i)(ZU), zU = null !== vU ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", BU = (0, MU.u)(aU.game), uU = [null === BU ? aU.game : VU(BU), (0, cU.g)(rU.code, "matchHistory:title", aU.endedAt, {
         dateStyle: "medium",
         timeStyle: "short"
-      }), (0, bm.c)(Qm.lengthMs)].join(" \xb7 "), Nm = Jm.advanced.length > 0, wm = (0, bm.C)(Qm), Im = (0, bm.r)(Qm) ? cm.l : cm.g, Em = mm => {
-        Gm ? Sm(!0) : gm((0, bm.E)(sm, Qm.game, null === mm ? {
+      }), (0, MU.e)(aU.lengthMs)].join(" \xb7 "), YU = TU.advanced.length > 0, NU = (0, MU.E)(aU), LU = (0, MU.t)(aU) ? hU.j : hU.e, GU = UU => {
+        xU ? RU(!0) : HU((0, MU.G)(ZU, aU.game, null === UU ? {
           from: "start",
-          followEntityId: (0, bm.w)(Qm)
+          followEntityId: (0, MU.w)(aU)
         } : {
           from: "playOfTheGame",
-          followEntityId: mm
+          followEntityId: UU
         }))
       };
-      return (0, um.jsxs)(um.Fragment, {
-        children: [(0, um.jsxs)("div", {
-          className: Ym()("MatchReportHeader", `Result-${Jm.result}`),
-          children: [(0, um.jsxs)("div", {
+      return (0, bU.jsxs)(bU.Fragment, {
+        children: [(0, bU.jsxs)("div", {
+          className: sU()("MatchReportHeader", `Result-${TU.result}`),
+          children: [(0, bU.jsxs)("div", {
             className: "MatchReportTitle",
-            children: [(0, um.jsx)("div", {
+            children: [(0, bU.jsx)("div", {
               className: "MatchReportResult FullyFancyText",
-              children: Dm(em.d[Jm.result])
-            }), (0, um.jsx)("div", {
+              children: VU(AU.c[TU.result])
+            }), (0, bU.jsx)("div", {
               className: "MatchReportInfo SmallTextLight",
-              children: Um
-            }), null !== wm && (0, um.jsxs)("div", {
+              children: uU
+            }), null !== NU && (0, bU.jsxs)("div", {
               className: "MatchReportPotg SmallTextLight",
-              children: [(0, um.jsx)(Km.d, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "trophy",
                 className: "MatchReportPotgIcon"
-              }), (0, um.jsx)(Pm, {}), (0, um.jsx)("span", {
+              }), (0, bU.jsx)(CU, {}), (0, bU.jsx)("span", {
                 className: "MatchReportPotgName",
-                children: wm
+                children: NU
               })]
             })]
-          }), (0, um.jsxs)("div", {
+          }), (0, bU.jsxs)("div", {
             className: "MatchReportActions",
-            children: [(0, um.jsxs)(cm.g, {
-              className: Ym()("MatchReportAction", {
-                Expired: Gm
+            children: [(0, bU.jsxs)(hU.e, {
+              className: sU()("MatchReportAction", {
+                Expired: xU
               }),
               onClick: () => {
-                Em(null)
+                GU(null)
               },
-              title: Gm ? Dm(fm) : void 0,
+              title: xU ? VU(zU) : void 0,
               analyticsClick: {
                 id: "match_history.watch",
-                value: Gm ? "expired" : Qm.game
+                value: xU ? "expired" : aU.game
               },
-              children: [(0, um.jsx)(Km.d, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "play"
-              }), " ", Dm("matchHistory:watch")]
-            }), null !== Qm.potg && (0, um.jsxs)(Im, {
-              className: Ym()("MatchReportAction", {
-                Expired: Gm
+              }), " ", VU("matchHistory:watch")]
+            }), null !== aU.potg && (0, bU.jsxs)(LU, {
+              className: sU()("MatchReportAction", {
+                Expired: xU
               }),
               onClick: () => {
-                Em((0, bm.z)(Qm))
+                GU((0, MU.A)(aU))
               },
-              title: Dm(Gm ? fm : "matchHistory:viewPotg"),
-              ariaLabel: Dm("matchHistory:viewPotg"),
+              title: VU(xU ? zU : "matchHistory:viewPotg"),
+              ariaLabel: VU("matchHistory:viewPotg"),
               analyticsClick: {
                 id: "match_history.watch_potg",
-                value: Gm ? "expired" : Qm.game
+                value: xU ? "expired" : aU.game
               },
-              children: [(0, um.jsx)(Km.d, {
+              children: [(0, bU.jsx)(DU.d, {
                 name: "trophy"
-              }), " ", Dm("matchHistory:potg")]
-            }), null !== ym && (null !== dm || !Gm) && (0, um.jsx)(km, {
-              saver: ym,
-              matchKey: Qm.key,
-              game: Qm.game,
-              saved: null !== dm,
-              onNote: rm
-            }), Nm && (0, um.jsxs)(cm.g, {
+              }), " ", VU("matchHistory:potg")]
+            }), null !== vU && (null !== IU || !xU) && (0, bU.jsx)(lU, {
+              saver: vU,
+              matchKey: aU.key,
+              game: aU.game,
+              saved: null !== IU,
+              onNote: PU
+            }), YU && (0, bU.jsxs)(hU.e, {
               className: "MatchReportAction",
               onClick: () => {
-                Zm(!Am)
+                WU(!fU)
               },
               analyticsClick: {
                 id: "match_history.advanced",
-                value: Am ? "close" : "open"
+                value: fU ? "close" : "open"
               },
-              children: [(0, um.jsx)(Km.d, {
-                name: Am ? "arrow-left" : "list"
-              }), " ", Dm(Am ? "postMatch:backToResults" : "postMatch:advancedStats")]
+              children: [(0, bU.jsx)(DU.d, {
+                name: fU ? "arrow-left" : "list"
+              }), " ", VU(fU ? "postMatch:backToResults" : "postMatch:advancedStats")]
             })]
-          }), null !== Tm && (0, um.jsx)("div", {
+          }), null !== FU && (0, bU.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: Tm
-          }), Gm && om && (0, um.jsx)("div", {
+            children: FU
+          }), xU && qU && (0, bU.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: Dm(fm)
+            children: VU(zU)
           })]
-        }), (0, um.jsx)(em.f, {
-          report: Qm.report,
-          view: Jm,
-          advancedOpen: Am,
+        }), (0, bU.jsx)(AU.d, {
+          report: aU.report,
+          view: TU,
+          advancedOpen: fU,
           lobbyOutfits: !1
         })]
       })
     }
 
-    function km(mm) {
+    function lU(UU) {
       let {
-        saver: xm,
-        matchKey: Qm,
-        game: Om,
-        saved: nm,
-        onNote: gm
-      } = mm;
-      const Ym = function(mm, xm, Qm) {
-        const {
-          t: Om
-        } = (0, Xm.A)(), [nm, gm] = (0, am.useState)(Qm ? "saved" : "idle");
-        (0, am.useEffect)((() => {
-          gm(Qm ? "saved" : "idle")
-        }), [Qm]);
-        const Ym = (0, tm.f)(nm);
-        return {
-          view: Ym,
-          note: null === Ym.note ? null : Om(Ym.note.key),
-          save: () => {
-            gm("saving"), mm.save(xm).then((mm => {
-              "ok" in mm ? (gm("saved"), (0, Vm.d)(xm, mm.clip.key)) : "notPlayed" === mm.error ? gm("failed") : gm(mm.error)
-            }))
-          }
-        }
-      }(xm, Qm, nm);
-      return (0, am.useEffect)((() => {
-        gm(Ym.note)
-      }), [Ym.note, gm]), (0, um.jsx)(Jm, {
-        save: Ym,
-        game: Om,
+        saver: pU,
+        matchKey: aU,
+        game: cU,
+        saved: XU,
+        onNote: dU
+      } = UU;
+      const HU = TU(pU, aU, XU);
+      return (0, EU.useEffect)((() => {
+        dU(HU.note)
+      }), [HU.note, dU]), (0, bU.jsx)(fU, {
+        save: HU,
+        game: cU,
         className: "MatchReportAction"
       })
     }
-    var om = Qm(10935);
-    const Sm = "MatchHistoryPopup";
+    var RU = aU(11095);
+    const FU = "MatchHistoryPopup";
 
-    function Tm(mm) {
+    function PU(UU) {
       let {
-        name: xm,
-        isOwnProfile: Qm,
-        source: Om,
-        start: gm,
-        goTo: Ym,
-        close: cm,
-        back: Km
-      } = mm;
+        name: pU,
+        isOwnProfile: aU,
+        source: XU,
+        start: HU,
+        goTo: sU,
+        close: hU,
+        back: DU
+      } = UU;
       const {
-        t: ym
-      } = (0, Xm.A)(), [em, Fm] = (0, am.useState)("match" === gm.kind ? gm.entry : null), [bm] = (0, am.useState)(Date.now), Vm = "list" === gm.kind, Dm = (0, am.useRef)(null), Pm = (0, am.useRef)(0);
-      (0, am.useLayoutEffect)((() => {
-        null !== Dm.current && (Dm.current.scrollTop = null === em ? Pm.current : 0)
-      }), [em]), Km.current = () => !(!Vm || null === em) && (Fm(null), !0);
-      return (0, um.jsxs)(um.Fragment, {
-        children: [Vm && null === em && (0, um.jsx)(nm.c, {
-          children: ym("matchHistory:title")
-        }), (0, um.jsxs)("div", {
-          ref: Dm,
+        t: vU
+      } = (0, cU.J)(), [AU, nU] = (0, EU.useState)("match" === HU.kind ? HU.entry : null), [MU] = (0, EU.useState)(Date.now), KU = "list" === HU.kind, VU = (0, EU.useRef)(null), CU = (0, EU.useRef)(0);
+      (0, EU.useLayoutEffect)((() => {
+        null !== VU.current && (VU.current.scrollTop = null === AU ? CU.current : 0)
+      }), [AU]), DU.current = () => !(!KU || null === AU) && (nU(null), !0);
+      return (0, bU.jsxs)(bU.Fragment, {
+        children: [KU && null === AU && (0, bU.jsx)(dU.c, {
+          children: vU("matchHistory:title")
+        }), (0, bU.jsxs)("div", {
+          ref: VU,
           className: "MatchHistoryOverlay",
-          children: [Vm && (0, um.jsx)("div", {
-            hidden: null !== em,
-            children: (0, um.jsx)(om.e, {
-              texts: rm(ym, xm, Qm),
-              source: Om,
-              now: bm,
-              onOpen: mm => {
-                var xm, Qm;
-                Pm.current = null !== (xm = null === (Qm = Dm.current) || void 0 === Qm ? void 0 : Qm.scrollTop) && void 0 !== xm ? xm : 0, Fm(mm)
+          children: [KU && (0, bU.jsx)("div", {
+            hidden: null !== AU,
+            children: (0, bU.jsx)(RU.e, {
+              texts: IU(vU, pU, aU),
+              source: XU,
+              now: MU,
+              onOpen: UU => {
+                var pU, aU;
+                CU.current = null !== (pU = null === (aU = VU.current) || void 0 === aU ? void 0 : aU.scrollTop) && void 0 !== pU ? pU : 0, nU(UU)
               }
             })
-          }), null !== em && (0, um.jsx)(Am, {
-            source: Om,
-            matchKey: em.key,
-            entry: em,
-            now: bm,
-            goTo: mm => {
-              cm(), Ym(mm)
+          }), null !== AU && (0, bU.jsx)(WU, {
+            source: XU,
+            matchKey: AU.key,
+            entry: AU,
+            now: MU,
+            goTo: UU => {
+              hU(), sU(UU)
             }
-          }, em.key)]
+          }, AU.key)]
         })]
       })
     }
 
-    function rm(mm, xm, Qm) {
+    function IU(UU, pU, aU) {
       return {
-        hidden: mm("matchHistory:hidden", {
-          name: xm
+        hidden: UU("matchHistory:hidden", {
+          name: pU
         }),
-        empty: mm(Qm ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+        empty: UU(aU ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
       }
     }
 
-    function dm(mm) {
-      const xm = {
+    function ZU(UU) {
+      const pU = {
         current: () => !1
       };
-      let Qm = () => {};
-      const am = () => {
-        xm.current() || Qm()
+      let aU = () => {};
+      const EU = () => {
+        pU.current() || aU()
       };
-      Om.NotificationProvider.showCustomPopup({
-        body: am => (Qm = am, (0, um.jsx)(Tm, {
-          ...mm,
-          close: am,
-          back: xm
+      XU.NotificationProvider.showCustomPopup({
+        body: EU => (aU = EU, (0, bU.jsx)(PU, {
+          ...UU,
+          close: EU,
+          back: pU
         })),
-        middleScreenPopupClassName: Sm,
-        onExitButton: am,
-        dismiss: am
+        middleScreenPopupClassName: FU,
+        onExitButton: EU,
+        dismiss: EU
       })
     }
   },
-  10935: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Dm,
-      i: () => Vm
+  11095: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => VU,
+      g: () => KU
     });
-    Qm(10823);
-    var am = Qm(54),
-      Xm = Qm(10940),
-      Om = Qm(1469),
-      nm = Qm(1969),
-      gm = Qm(1934),
-      Ym = Qm(1349),
-      cm = Qm.n(Ym),
-      Km = Qm(1835),
-      ym = Qm(10923),
-      em = Qm(10926),
-      Fm = Qm(1375);
+    aU(10988);
+    var EU = aU(76),
+      cU = aU(11103),
+      XU = aU(1609),
+      dU = aU(2038),
+      HU = aU(2018),
+      sU = aU(1423),
+      hU = aU.n(sU),
+      DU = aU(1932),
+      vU = aU(11072),
+      AU = aU(11080),
+      nU = aU(1455);
 
-    function bm(mm) {
-      var xm, Qm, am;
+    function MU(UU) {
+      var pU, aU, EU;
       let {
-        entry: Xm,
-        now: gm,
-        onOpen: Ym
-      } = mm;
+        entry: cU,
+        now: HU,
+        onOpen: sU
+      } = UU;
       const {
-        t: bm,
-        selectedLanguage: Vm
-      } = (0, Om.A)(), Dm = (0, ym.U)(Xm, (0, em.o)()), um = (0, ym.e)(Dm), Pm = (0, Om.n)(Vm.code, "homePage:profileTimeAgo"), tm = (0, ym.u)(Dm.game), Jm = [null === tm ? Dm.game : bm(tm), bm("homePage:profileTimeAgo", {
-        time: (0, ym.H)(Pm, Dm.endedAt, gm)
-      }), (0, ym.c)(Dm.lengthMs)].join(" \xb7 ");
-      return (0, Fm.jsxs)("button", {
+        t: MU,
+        selectedLanguage: KU
+      } = (0, XU.J)(), VU = (0, vU.T)(cU, (0, AU.m)()), bU = (0, vU.h)(VU), CU = (0, XU.s)(KU.code, "homePage:profileTimeAgo"), rU = (0, vU.u)(VU.game), TU = [null === rU ? VU.game : MU(rU), MU("homePage:profileTimeAgo", {
+        time: (0, vU.J)(CU, VU.endedAt, HU)
+      }), (0, vU.e)(VU.lengthMs)].join(" \xb7 ");
+      return (0, nU.jsxs)("button", {
         type: "button",
-        className: cm()("MatchHistoryRow", `Result-${null!==(xm=um.result)&&void 0!==xm?xm:"none"}`),
+        className: hU()("MatchHistoryRow", `Result-${null!==(pU=bU.result)&&void 0!==pU?pU:"none"}`),
         onClick: () => {
-          Ym(Dm)
+          sU(VU)
         },
-        ...(0, nm.getAnalyticsClickAttributes)({
+        ...(0, dU.getAnalyticsClickAttributes)({
           id: "profile.match_history_open",
-          value: Dm.game
+          value: VU.game
         }),
-        children: [(0, Fm.jsxs)("span", {
+        children: [(0, nU.jsxs)("span", {
           className: "MatchHistoryRowMain",
-          children: [(0, Fm.jsxs)("span", {
+          children: [(0, nU.jsxs)("span", {
             className: "MatchHistoryRowTop",
-            children: [null !== um.resultKey && (0, Fm.jsx)("span", {
+            children: [null !== bU.resultKey && (0, nU.jsx)("span", {
               className: "MatchHistoryRowResult",
-              children: bm(um.resultKey)
-            }), null !== um.place && (0, Fm.jsx)("span", {
+              children: MU(bU.resultKey)
+            }), null !== bU.place && (0, nU.jsx)("span", {
               className: "MatchHistoryRowPlace",
-              children: bm("matchHistory:place", {
-                place: um.place
+              children: MU("matchHistory:place", {
+                place: bU.place
               })
-            }), null !== um.teamColour && (0, Fm.jsx)("span", {
+            }), null !== bU.teamColour && (0, nU.jsx)("span", {
               className: "MatchHistoryRowTeam",
               style: {
-                "--teamColour": um.teamColour
+                "--teamColour": bU.teamColour
               },
-              title: null !== (Qm = um.teamName) && void 0 !== Qm ? Qm : void 0,
-              children: (0, Fm.jsx)("span", {
+              title: null !== (aU = bU.teamName) && void 0 !== aU ? aU : void 0,
+              children: (0, nU.jsx)("span", {
                 className: "VisuallyHidden",
-                children: bm("matchHistory:teamName", {
-                  team: um.teamName
+                children: MU("matchHistory:teamName", {
+                  team: bU.teamName
                 })
               })
-            }), null !== um.award && (0, Fm.jsx)("span", {
-              className: cm()("PostMatchTag", `Tag-${um.award}`),
-              children: bm("mvp" === um.award ? "postMatch:mvp" : "postMatch:svp")
-            }), um.potg && (0, Fm.jsxs)("span", {
+            }), null !== bU.award && (0, nU.jsx)("span", {
+              className: hU()("PostMatchTag", `Tag-${bU.award}`),
+              children: MU("mvp" === bU.award ? "postMatch:mvp" : "postMatch:svp")
+            }), bU.potg && (0, nU.jsxs)("span", {
               className: "MatchHistoryRowPotg",
-              title: bm("matchHistory:potgMeaning"),
-              children: [(0, Fm.jsx)(Km.d, {
+              title: MU("matchHistory:potgMeaning"),
+              children: [(0, nU.jsx)(DU.d, {
                 name: "trophy"
-              }), " ", bm("matchHistory:potg")]
-            }), um.left && (0, Fm.jsx)("span", {
+              }), " ", MU("matchHistory:potg")]
+            }), bU.left && (0, nU.jsx)("span", {
               className: "PostMatchTag Tag-left",
-              children: bm("postMatch:left")
-            }), um.saved && (0, Fm.jsxs)("span", {
+              children: MU("postMatch:left")
+            }), bU.saved && (0, nU.jsxs)("span", {
               className: "MatchHistoryRowSaved",
-              title: bm("matchHistory:saved"),
-              children: [(0, Fm.jsx)(Km.d, {
+              title: MU("matchHistory:saved"),
+              children: [(0, nU.jsx)(DU.d, {
                 name: "bookmark"
-              }), (0, Fm.jsx)("span", {
+              }), (0, nU.jsx)("span", {
                 className: "VisuallyHidden",
-                children: bm("matchHistory:saved")
+                children: MU("matchHistory:saved")
               })]
             })]
-          }), (0, Fm.jsx)("span", {
+          }), (0, nU.jsx)("span", {
             className: "MatchHistoryRowInfo SmallTextLight",
-            children: Jm
+            children: TU
           })]
-        }), null !== um.kd && (0, Fm.jsxs)("span", {
+        }), null !== bU.kd && (0, nU.jsxs)("span", {
           className: "MatchHistoryRowKd",
-          children: [(0, Fm.jsxs)("span", {
+          children: [(0, nU.jsxs)("span", {
             className: "MatchHistoryRowKdValue",
-            children: [um.kd.kills, " / ", um.kd.deaths]
-          }), (0, Fm.jsxs)("span", {
+            children: [bU.kd.kills, " / ", bU.kd.deaths]
+          }), (0, nU.jsxs)("span", {
             className: "MatchHistoryRowKdRatio SmallTextLight",
-            children: [null !== (am = um.kd.ratio) && void 0 !== am ? am : bm("matchHistory:perfectKd"), " ", bm("matchHistory:kd")]
+            children: [null !== (EU = bU.kd.ratio) && void 0 !== EU ? EU : MU("matchHistory:perfectKd"), " ", MU("matchHistory:kd")]
           })]
-        }), um.stats.length > 0 && (0, Fm.jsx)("span", {
+        }), bU.stats.length > 0 && (0, nU.jsx)("span", {
           className: "MatchHistoryRowStats",
-          children: um.stats.map((mm => (0, Fm.jsxs)("span", {
+          children: bU.stats.map((UU => (0, nU.jsxs)("span", {
             className: "MatchHistoryRowStat",
-            title: bm(mm.labelKey),
-            children: [(0, Fm.jsx)(Km.d, {
-              name: mm.icon,
+            title: MU(UU.labelKey),
+            children: [(0, nU.jsx)(DU.d, {
+              name: UU.icon,
               className: "MatchHistoryRowStatIcon"
-            }), (0, Fm.jsx)("span", {
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatValue",
-              children: mm.value
-            }), (0, Fm.jsx)("span", {
+              children: UU.value
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatName SmallTextLight",
-              children: bm(mm.labelKey)
-            }), (0, Fm.jsx)("span", {
+              children: MU(UU.labelKey)
+            }), (0, nU.jsx)("span", {
               className: "MatchHistoryRowStatShortName SmallTextLight",
               "aria-hidden": !0,
-              children: bm(mm.shortLabelKey)
+              children: MU(UU.shortLabelKey)
             })]
-          }, mm.key)))
+          }, UU.key)))
         })]
       })
     }
 
-    function Vm(mm) {
+    function KU(UU) {
       let {
-        className: xm,
-        title: Qm,
-        texts: Ym,
-        source: cm,
-        onOpen: Km,
-        onSeeMore: ym,
-        seeMoreAnalytics: em
-      } = mm;
+        className: pU,
+        title: aU,
+        texts: sU,
+        source: hU,
+        onOpen: DU,
+        onSeeMore: vU,
+        seeMoreAnalytics: AU
+      } = UU;
       const {
-        t: Vm
-      } = (0, Om.A)(), [Dm, Pm] = (0, am.useState)({
+        t: KU
+      } = (0, XU.J)(), [VU, CU] = (0, EU.useState)({
         status: "loading"
-      }), [tm, Jm] = (0, am.useState)(0), [Am, Zm] = (0, am.useState)(Date.now);
-      (0, am.useEffect)((() => {
-        let mm = !1;
-        return Pm({
+      }), [rU, TU] = (0, EU.useState)(0), [fU, WU] = (0, EU.useState)(Date.now);
+      (0, EU.useEffect)((() => {
+        let UU = !1;
+        return CU({
           status: "loading"
-        }), cm.getPage(null, Xm.d).then((xm => {
-          mm || (Zm(Date.now()), Pm({
+        }), hU.getPage(null, cU.d).then((pU => {
+          UU || (WU(Date.now()), CU({
             status: "loaded",
-            page: xm
+            page: pU
           }))
-        }), (xm => {
-          console.warn(`Failed to load ${Qm}`, xm), mm || Pm({
+        }), (pU => {
+          console.warn(`Failed to load ${aU}`, pU), UU || CU({
             status: "failed"
           })
         })), () => {
-          mm = !0
+          UU = !0
         }
-      }), [cm, tm, Qm]);
-      const km = "loaded" === Dm.status ? Dm.page : null;
-      return (0, Fm.jsxs)("div", {
-        className: `ProfileMatchList ${xm}`,
-        children: [(0, Fm.jsx)("div", {
+      }), [hU, rU, aU]);
+      const qU = "loaded" === VU.status ? VU.page : null;
+      return (0, nU.jsxs)("div", {
+        className: `ProfileMatchList ${pU}`,
+        children: [(0, nU.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Qm
-        }), !0 === (null === km || void 0 === km ? void 0 : km.hidden) && (0, Fm.jsx)("div", {
+          children: aU
+        }), !0 === (null === qU || void 0 === qU ? void 0 : qU.hidden) && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: Ym.hidden
-        }), null !== km && !km.hidden && 0 === km.entries.length && (0, Fm.jsx)("div", {
+          children: sU.hidden
+        }), null !== qU && !qU.hidden && 0 === qU.entries.length && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: Ym.empty
-        }), "failed" === Dm.status && (0, Fm.jsxs)("div", {
+          children: sU.empty
+        }), "failed" === VU.status && (0, nU.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [Vm("matchHistory:loadFailed"), (0, Fm.jsx)(gm.g, {
+          children: [KU("matchHistory:loadFailed"), (0, nU.jsx)(HU.e, {
             onClick: () => {
-              Jm(tm + 1)
+              TU(rU + 1)
             },
-            children: Vm("matchHistory:tryAgain")
+            children: KU("matchHistory:tryAgain")
           })]
-        }), ("loading" === Dm.status || null !== km && km.entries.length > 0) && (0, Fm.jsxs)("div", {
+        }), ("loading" === VU.status || null !== qU && qU.entries.length > 0) && (0, nU.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: ["loading" === Dm.status && (0, Fm.jsx)(um, {
-            count: Xm.d
-          }), null === km || void 0 === km ? void 0 : km.entries.slice(0, Xm.d).map((mm => (0, Fm.jsx)(bm, {
-            entry: mm,
-            now: Am,
-            onOpen: Km
-          }, mm.key)))]
-        }), null !== km && null !== km.cursor && km.entries.length > 0 && (0, Fm.jsx)("button", {
+          children: ["loading" === VU.status && (0, nU.jsx)(bU, {
+            count: cU.d
+          }), null === qU || void 0 === qU ? void 0 : qU.entries.slice(0, cU.d).map((UU => (0, nU.jsx)(MU, {
+            entry: UU,
+            now: fU,
+            onOpen: DU
+          }, UU.key)))]
+        }), null !== qU && null !== qU.cursor && qU.entries.length > 0 && (0, nU.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: ym,
-          ...(0, nm.getAnalyticsClickAttributes)(em),
-          children: Vm("matchHistory:seeMore")
+          onClick: vU,
+          ...(0, dU.getAnalyticsClickAttributes)(AU),
+          children: KU("matchHistory:seeMore")
         })]
       })
     }
 
-    function Dm(mm) {
+    function VU(UU) {
       let {
-        texts: xm,
-        source: Qm,
-        now: nm,
-        onOpen: Ym
-      } = mm;
+        texts: pU,
+        source: aU,
+        now: dU,
+        onOpen: sU
+      } = UU;
       const {
-        t: cm
-      } = (0, Om.A)(), [Km, ym] = (0, am.useState)({
+        t: hU
+      } = (0, XU.J)(), [DU, vU] = (0, EU.useState)({
         entries: [],
         cursor: null,
         status: "loading",
         hidden: !1
-      }), [em, Vm] = (0, am.useState)({
+      }), [AU, KU] = (0, EU.useState)({
         cursor: null,
         n: 0
       });
-      return (0, am.useEffect)((() => {
-        let mm = !1;
-        return ym((mm => ({
-          ...mm,
+      return (0, EU.useEffect)((() => {
+        let UU = !1;
+        return vU((UU => ({
+          ...UU,
           status: "loading"
-        }))), Qm.getPage(em.cursor, Xm.b).then((xm => {
-          mm || ym((mm => ({
-            entries: null === em.cursor ? xm.entries : [...mm.entries, ...xm.entries],
-            cursor: xm.cursor,
+        }))), aU.getPage(AU.cursor, cU.b).then((pU => {
+          UU || vU((UU => ({
+            entries: null === AU.cursor ? pU.entries : [...UU.entries, ...pU.entries],
+            cursor: pU.cursor,
             status: "loaded",
-            hidden: xm.hidden
+            hidden: pU.hidden
           })))
         }), (() => {
-          mm || ym((mm => ({
-            ...mm,
+          UU || vU((UU => ({
+            ...UU,
             status: "failed"
           })))
         })), () => {
-          mm = !0
+          UU = !0
         }
-      }), [Qm, em]), (0, Fm.jsxs)("div", {
+      }), [aU, AU]), (0, nU.jsxs)("div", {
         className: "MatchListPaged",
-        children: [Km.hidden && (0, Fm.jsx)("div", {
+        children: [DU.hidden && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: xm.hidden
-        }), !Km.hidden && "loaded" === Km.status && 0 === Km.entries.length && (0, Fm.jsx)("div", {
+          children: pU.hidden
+        }), !DU.hidden && "loaded" === DU.status && 0 === DU.entries.length && (0, nU.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: xm.empty
-        }), (0, Fm.jsxs)("div", {
+          children: pU.empty
+        }), (0, nU.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: [Km.entries.map((mm => (0, Fm.jsx)(bm, {
-            entry: mm,
-            now: nm,
-            onOpen: Ym
-          }, mm.key))), "loading" === Km.status && (0, Fm.jsx)(um, {
-            count: 0 === Km.entries.length ? 5 : 2
+          children: [DU.entries.map((UU => (0, nU.jsx)(MU, {
+            entry: UU,
+            now: dU,
+            onOpen: sU
+          }, UU.key))), "loading" === DU.status && (0, nU.jsx)(bU, {
+            count: 0 === DU.entries.length ? 5 : 2
           })]
-        }), "failed" === Km.status && (0, Fm.jsxs)("div", {
+        }), "failed" === DU.status && (0, nU.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [cm("matchHistory:loadFailed"), (0, Fm.jsx)(gm.g, {
+          children: [hU("matchHistory:loadFailed"), (0, nU.jsx)(HU.e, {
             onClick: () => {
-              Vm({
-                cursor: em.cursor,
-                n: em.n + 1
+              KU({
+                cursor: AU.cursor,
+                n: AU.n + 1
               })
             },
-            children: cm("matchHistory:tryAgain")
+            children: hU("matchHistory:tryAgain")
           })]
-        }), "loaded" === Km.status && null !== Km.cursor && (0, Fm.jsx)(gm.g, {
+        }), "loaded" === DU.status && null !== DU.cursor && (0, nU.jsx)(HU.e, {
           className: "MatchHistoryShowMore",
           onClick: () => {
-            Vm({
-              cursor: Km.cursor,
-              n: em.n + 1
+            KU({
+              cursor: DU.cursor,
+              n: AU.n + 1
             })
           },
-          children: cm("matchHistory:loadMore")
+          children: hU("matchHistory:loadMore")
         })]
       })
     }
 
-    function um(mm) {
+    function bU(UU) {
       let {
-        count: xm
-      } = mm;
-      return (0, Fm.jsx)(Fm.Fragment, {
+        count: pU
+      } = UU;
+      return (0, nU.jsx)(nU.Fragment, {
         children: Array.from({
-          length: xm
-        }, ((mm, xm) => (0, Fm.jsx)("div", {
+          length: pU
+        }, ((UU, pU) => (0, nU.jsx)("div", {
           className: "MatchHistoryRow Placeholder",
           "aria-hidden": !0
-        }, xm)))
+        }, pU)))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

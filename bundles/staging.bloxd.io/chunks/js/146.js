@@ -1,104 +1,128 @@
 export const id = 146;
 export const ids = [146, 151];
 export const modules = {
-  8770: (DD, ED, aD) => {
-    var cD = aD(8775);
+  8855: (UU, pU, aU) => {
+    var EU = aU(8862);
 
-    function mD() {}
+    function cU() {}
 
-    function kD() {}
-    kD.resetWarningCache = mD, DD.exports = function() {
-      function DD(DD, ED, aD, mD, kD, TD) {
-        if (TD !== cD) {
-          var vD = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw vD.name = "Invariant Violation", vD
+    function XU() {}
+    XU.resetWarningCache = cU, UU.exports = function() {
+      function UU(UU, pU, aU, cU, XU, dU) {
+        if (dU !== EU) {
+          var HU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw HU.name = "Invariant Violation", HU
         }
       }
 
-      function ED() {
-        return DD
+      function pU() {
+        return UU
       }
-      DD.isRequired = DD;
-      var aD = {
-        array: DD,
-        bigint: DD,
-        bool: DD,
-        func: DD,
-        number: DD,
-        object: DD,
-        string: DD,
-        symbol: DD,
-        any: DD,
-        arrayOf: ED,
-        element: DD,
-        elementType: DD,
-        instanceOf: ED,
-        node: DD,
-        objectOf: ED,
-        oneOf: ED,
-        oneOfType: ED,
-        shape: ED,
-        exact: ED,
-        checkPropTypes: kD,
-        resetWarningCache: mD
+      UU.isRequired = UU;
+      var aU = {
+        array: UU,
+        bigint: UU,
+        bool: UU,
+        func: UU,
+        number: UU,
+        object: UU,
+        string: UU,
+        symbol: UU,
+        any: UU,
+        arrayOf: pU,
+        element: UU,
+        elementType: UU,
+        instanceOf: pU,
+        node: UU,
+        objectOf: pU,
+        oneOf: pU,
+        oneOfType: pU,
+        shape: pU,
+        exact: pU,
+        checkPropTypes: XU,
+        resetWarningCache: cU
       };
-      return aD.PropTypes = aD, aD
+      return aU.PropTypes = aU, aU
     }
   },
-  8768: (DD, ED, aD) => {
-    DD.exports = aD(8770)()
+  8846: (UU, pU, aU) => {
+    UU.exports = aU(8855)()
   },
-  8775: DD => {
-    DD.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8862: UU => {
+    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  39689: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      CreateCustomLobby: () => qD
+  39941: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      CreateCustomLobby: () => YU
     });
-    var cD = aD(1583),
-      mD = (aD(39693), aD(8726)),
-      kD = aD(70),
-      TD = aD(2361),
-      vD = aD(1399),
-      nD = aD.n(vD),
-      sD = aD(6082),
-      ID = aD(1456),
-      uD = aD(1530),
-      yD = aD(3259),
-      SD = aD(2012),
-      CD = aD(39696),
-      FD = aD(1522),
-      jD = aD(1626),
-      VD = aD(120),
-      eD = aD(2079),
-      bD = aD(25),
-      WD = aD(2017),
-      wD = aD(433),
-      MD = aD(8714),
-      AD = aD(128),
-      PD = aD(727),
-      ND = aD(715),
-      GD = aD(8719),
-      tD = aD(1911),
-      KD = aD(39700),
-      HD = aD(39703),
-      QD = aD(1642),
-      rD = aD(1435);
+    var EU = aU(1651),
+      cU = (aU(39949), aU(8806)),
+      XU = aU(76),
+      dU = aU(2370),
+      HU = aU(1423),
+      sU = aU.n(HU),
+      hU = aU(6170),
+      DU = aU(1484),
+      vU = aU(1577),
+      AU = aU(3308),
+      nU = aU(2018),
+      MU = aU(39953),
+      KU = aU(1609),
+      VU = aU(1687),
+      bU = aU(118),
+      CU = aU(2071),
+      rU = aU(28),
+      TU = aU(2020),
+      fU = aU(6294),
+      WU = aU(1455);
 
-    function qD(DD) {
-      var ED, aD, vD, qD;
+    function qU(UU) {
       let {
-        gameNameWithVariation: BD,
-        close: JD,
-        initialDefaultGamemode: RD
-      } = DD;
+        lobbyName: pU,
+        onClick: aU
+      } = UU;
       const {
-        t: XD
-      } = (0, FD.H)(), oD = (0, eD.useNavigatePreserveSearch)(), [LD, xD] = (0, kD.useState)("Enter"), [iD, zD] = (0, kD.useState)(""), fD = kD.useRef(null), lD = null === (ED = AD.c[BD]) || void 0 === ED ? void 0 : ED.showWorldsInsteadOfCustomLobbies, hD = lD ? 1 : null === (aD = AD.c[BD]) || void 0 === aD ? void 0 : aD.customLobbyCustomSchematicLimit, [YD, UD] = (0, kD.useState)(!lD);
-      RD || (RD = "classic_creative" === BD || "classic_creativeFlat" === BD ? "creative" : "classic" === BD ? "peaceful" : "survival");
-      const pD = {
+        t: EU
+      } = (0, KU.J)(), cU = EU("homePage:joinLobbyName", {
+        lobbyName: pU
+      }), XU = (0, fU.b)(cU);
+      return (0, WU.jsx)("div", {
+        className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+        style: {
+          "--labelEm": XU
+        },
+        children: (0, WU.jsx)(nU.j, {
+          padDefaultFocus: !0,
+          onClick: aU,
+          children: cU
+        })
+      })
+    }
+    var lU = aU(455),
+      RU = aU(8791),
+      FU = aU(125),
+      PU = aU(789),
+      IU = aU(768),
+      ZU = aU(8801),
+      xU = aU(1932),
+      zU = aU(39955),
+      BU = aU(39959),
+      uU = aU(1702);
+
+    function YU(UU) {
+      var pU, aU, HU, fU;
+      let {
+        gameNameWithVariation: YU,
+        close: NU,
+        initialDefaultGamemode: LU
+      } = UU;
+      const {
+        t: GU
+      } = (0, KU.J)(), SU = (0, CU.useNavigatePreserveSearch)(), [iU, jU] = (0, XU.useState)("Enter"), [eU, QU] = (0, XU.useState)(""), tU = XU.useRef(null), JU = null === (pU = FU.e[YU]) || void 0 === pU ? void 0 : pU.showWorldsInsteadOfCustomLobbies, yU = JU ? 1 : null === (aU = FU.e[YU]) || void 0 === aU ? void 0 : aU.customLobbyCustomSchematicLimit, [kU, oU] = (0, XU.useState)(!JU);
+      LU || (LU = "classic_creative" === YU || "classic_creativeFlat" === YU ? "creative" : "classic" === YU ? "peaceful" : "survival");
+      const gU = {
         baseOptions: {
-          gameNameWithVariation: lD ? "classic" : BD,
+          gameNameWithVariation: JU ? "classic" : YU,
           name: "",
           visibility: "unlisted"
         },
@@ -108,13 +132,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === BD ? "flat" : "default",
+          mapType: "classic_creativeFlat" === YU ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      lD && (pD.worldOptions = {
-        defaultGamemode: RD,
+      JU && (gU.worldOptions = {
+        defaultGamemode: LU,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -131,852 +155,848 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [gD, ZD] = (0, kD.useState)(pD), [OD, dD] = (0, kD.useState)(null);
+      const [mU, wU] = (0, XU.useState)(gU), [OU, Up] = (0, XU.useState)(null);
 
-      function DE(DD, ED) {
-        ZD({
-          ...gD,
+      function pp(UU, pU) {
+        wU({
+          ...mU,
           baseOptions: {
-            ...gD.baseOptions,
-            [DD]: ED
+            ...mU.baseOptions,
+            [UU]: pU
           }
         })
       }
 
-      function EE(DD, ED) {
-        ZD({
-          ...gD,
+      function ap(UU, pU) {
+        wU({
+          ...mU,
           listedOptions: {
-            ...gD.listedOptions,
-            [DD]: ED
+            ...mU.listedOptions,
+            [UU]: pU
           }
         })
       }
 
-      function aE(DD, ED) {
-        ZD({
-          ...gD,
+      function Ep(UU, pU) {
+        wU({
+          ...mU,
           worldOptions: {
-            ...gD.worldOptions,
-            [DD]: ED
+            ...mU.worldOptions,
+            [UU]: pU
           }
         })
       }
 
-      function cE(DD) {
-        ZD({
-          ...gD,
+      function cp(UU) {
+        wU({
+          ...mU,
           mapOptions: {
-            ...gD.mapOptions,
-            ...DD
+            ...mU.mapOptions,
+            ...UU
           }
         })
-      }(0, kD.useEffect)((() => {
-        yD.b.getNewStarterName().then((DD => {
-          ZD((ED => "" !== ED.baseOptions.name ? ED : {
-            ...ED,
+      }
+      async function Xp() {
+        if ("Enter" === iU) {
+          jU("Loading"), QU("");
+          try {
+            await AU.d.createCustomLobby(mU), jU("Success")
+          } catch (UU) {
+            QU(UU.message), console.error(UU.message), jU("Enter")
+          }
+        }
+      }(0, XU.useEffect)((() => {
+        AU.d.getNewStarterName().then((UU => {
+          wU((pU => "" !== pU.baseOptions.name ? pU : {
+            ...pU,
             baseOptions: {
-              ...ED.baseOptions,
-              name: DD
+              ...pU.baseOptions,
+              name: UU
             }
           }))
-        })).catch((DD => {
-          console.error("Error getting new starter name:", DD)
+        })).catch((UU => {
+          console.error("Error getting new starter name:", UU)
         }))
-      }), []), (0, kD.useEffect)((() => {
-        "customSchematic" === gD.mapOptions.mapType && null === OD && (0, ID.postJsonWithMetricsCookiesAndJsonResponse)(`${uD.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, XU.useEffect)((() => {
+        "customSchematic" === mU.mapOptions.mapType && null === OU && (0, DU.postJsonWithMetricsCookiesAndJsonResponse)(`${vU.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((DD => {
-          dD(DD)
+        }).then((UU => {
+          Up(UU)
         }))
-      }), [gD.mapOptions.mapType, OD]);
-      const mE = {
+      }), [mU.mapOptions.mapType, OU]);
+      const dp = {
           tpRequests: {
-            isEnabled: () => !gD.worldOptions.disableTpRequests,
-            nG: DD => {
-              aE("disableTpRequests", !DD)
+            isEnabled: () => !mU.worldOptions.disableTpRequests,
+            mq: UU => {
+              Ep("disableTpRequests", !UU)
             }
           },
           spawnProtection: {
-            isEnabled: () => gD.worldOptions.spawnProtection,
-            nG: DD => {
-              aE("spawnProtection", DD)
+            isEnabled: () => mU.worldOptions.spawnProtection,
+            mq: UU => {
+              Ep("spawnProtection", UU)
             }
           },
           spawnReset: {
-            isEnabled: () => gD.worldOptions.enableSpawnReset,
-            nG: DD => {
-              aE("enableSpawnReset", DD)
+            isEnabled: () => mU.worldOptions.enableSpawnReset,
+            mq: UU => {
+              Ep("enableSpawnReset", UU)
             }
           },
           smpMarketplace: {
-            isEnabled: () => gD.worldOptions.enableSmpMarketplace,
-            nG: DD => {
-              aE("enableSmpMarketplace", DD)
+            isEnabled: () => mU.worldOptions.enableSmpMarketplace,
+            mq: UU => {
+              Ep("enableSmpMarketplace", UU)
             }
           },
           survivalGuns: {
-            isEnabled: () => gD.worldOptions.enableSurvivalGuns,
-            nG: DD => {
-              aE("enableSurvivalGuns", DD)
+            isEnabled: () => mU.worldOptions.enableSurvivalGuns,
+            mq: UU => {
+              Ep("enableSurvivalGuns", UU)
             }
           },
           fallDamage: {
-            isEnabled: () => !gD.worldOptions.disableFallDamage,
-            nG: DD => {
-              aE("disableFallDamage", !DD)
+            isEnabled: () => !mU.worldOptions.disableFallDamage,
+            mq: UU => {
+              Ep("disableFallDamage", !UU)
             }
           },
           dayNight: {
-            isEnabled: () => gD.worldOptions.enableDayNight,
-            nG: DD => {
-              aE("enableDayNight", DD)
+            isEnabled: () => mU.worldOptions.enableDayNight,
+            mq: UU => {
+              Ep("enableDayNight", UU)
             }
           }
         },
-        kE = "Enter" !== LD,
-        TE = (DD, ED) => {
-          const aD = (0, ND.fb)(DD);
-          DE("name", aD), aD === DD || ED || (fD.current.value = aD)
+        Hp = "Enter" !== iU,
+        sp = (UU, pU) => {
+          const aU = (0, IU.fb)(UU);
+          pp("name", aU), aU === UU || pU || (tU.current.value = aU)
         },
-        vE = (0, rD.jsx)(MD.i, {
+        hp = (0, WU.jsx)(RU.e, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== LD,
-          children: (0, rD.jsx)(TD.c, {
-            domRef: fD,
-            onValueChange: (DD, ED) => {
-              TE(DD, (0, jD.b)(ED.nativeEvent))
+          disabled: "Enter" !== iU,
+          children: (0, WU.jsx)(dU.e, {
+            domRef: tU,
+            onValueChange: (UU, pU) => {
+              sp(UU, (0, VU.d)(pU.nativeEvent))
             },
             onCompositionEnd: () => {
-              TE(fD.current.value, !1)
+              sp(tU.current.value, !1)
             },
-            maxLength: ND.E,
-            defaultValue: gD.baseOptions.name
+            maxLength: IU.G,
+            defaultValue: mU.baseOptions.name
           })
         });
-      return (0, rD.jsxs)("div", {
-        className: nD()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === LD,
-          AdvancedMode: YD
+      return (0, WU.jsxs)("div", {
+        className: sU()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === iU,
+          AdvancedMode: kU
         }),
-        children: [(0, rD.jsx)(QD.e, {
-          children: XD(lD ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === LD && (0, rD.jsxs)("div", {
+        children: [(0, WU.jsx)(uU.c, {
+          children: GU(JU ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === iU && (0, WU.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, rD.jsxs)("div", {
+          children: [(0, WU.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, rD.jsx)(tD.e, {
+            children: [(0, WU.jsx)(xU.d, {
               name: "check"
-            }), (0, rD.jsx)(WD.c, {})]
-          }), (0, rD.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, rD.jsx)(SD.m, {
-              padDefaultFocus: !0,
-              onClick: () => {
-                (0, bD.j)("worldCreation"), oD((0, VD.e)(BD, gD.baseOptions.name))
-              },
-              children: XD("homePage:joinLobbyName", {
-                lobbyName: gD.baseOptions.name
-              })
-            })
+            }), (0, WU.jsx)(TU.b, {})]
+          }), (0, WU.jsx)(qU, {
+            lobbyName: mU.baseOptions.name,
+            onClick: () => {
+              (0, rU.m)("worldCreation"), SU((0, bU.e)(YU, mU.baseOptions.name))
+            }
           })]
-        }), (0, rD.jsx)(HD.d, {
-          locked: kE,
-          children: (0, rD.jsxs)("div", {
+        }), (0, WU.jsx)(BU.c, {
+          locked: Hp,
+          children: (0, WU.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!YD && vE, YD && (0, rD.jsxs)("div", {
+            children: [!kU && hp, kU && (0, WU.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, rD.jsx)("div", {
+              children: [(0, WU.jsx)("div", {
                 className: "SectionTitle",
-                children: XD("customLobby:generalOptions")
-              }), (0, rD.jsxs)(cD.c, {
+                children: GU("customLobby:generalOptions")
+              }), (0, WU.jsxs)(EU.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [vE, (0, rD.jsx)(MD.i, {
+                children: [hp, (0, WU.jsx)(RU.e, {
                   label: "customLobby:visibility",
-                  circleInfoText: XD("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(sD.c, {
-                    options: mD.s.map((DD => ({
-                      value: DD,
-                      label: mD.g[DD]
+                  circleInfoText: GU("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(hU.d, {
+                    options: cU.w.map((UU => ({
+                      value: UU,
+                      label: cU.h[UU]
                     }))),
-                    value: gD.baseOptions.visibility,
-                    onChange: DD => {
-                      DE("visibility", DD.value)
+                    value: mU.baseOptions.visibility,
+                    onChange: UU => {
+                      pp("visibility", UU.value)
                     }
                   })
                 })]
               })]
-            }), lD && (0, rD.jsx)(KD.c, {
-              value: gD.worldOptions.defaultGamemode,
-              onChange: DD => {
-                aE("defaultGamemode", DD)
+            }), JU && (0, WU.jsx)(zU.d, {
+              value: mU.worldOptions.defaultGamemode,
+              onChange: UU => {
+                Ep("defaultGamemode", UU)
               },
-              showAll: YD,
-              disabled: kE
-            }), (lD || !(0, wD.L)(hD) && hD > 0) && (0, rD.jsx)(KD.f, {
-              mapTypes: lD ? mD.H : mD.q,
-              value: gD.mapOptions.mapType,
-              onChange: DD => {
-                const ED = {
-                  mapType: DD
+              showAll: kU,
+              disabled: Hp
+            }), (JU || !(0, lU.I)(yU) && yU > 0) && (0, WU.jsx)(zU.f, {
+              mapTypes: JU ? cU.G : cU.t,
+              value: mU.mapOptions.mapType,
+              onChange: UU => {
+                const pU = {
+                  mapType: UU
                 };
-                "customSchematic" !== DD && (ED.schematicIdList = []), cE(ED)
+                "customSchematic" !== UU && (pU.schematicIdList = []), cp(pU)
               },
-              showAll: YD,
-              disabled: kE,
-              children: "customSchematic" === gD.mapOptions.mapType && (0, rD.jsxs)(rD.Fragment, {
-                children: [(0, rD.jsxs)("div", {
+              showAll: kU,
+              disabled: Hp,
+              children: "customSchematic" === mU.mapOptions.mapType && (0, WU.jsxs)(WU.Fragment, {
+                children: [(0, WU.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [lD && XD("customLobby:selectWorldSchematic"), !lD && XD("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: hD
+                  children: [JU && GU("customLobby:selectWorldSchematic"), !JU && GU("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: yU
                   })]
-                }), (0, rD.jsx)("div", {
-                  className: nD()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== LD
+                }), (0, WU.jsx)("div", {
+                  className: sU()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== iU
                   }),
-                  children: (0, rD.jsx)(CD.c, {
-                    loading: null === OD,
-                    schematics: null !== OD && void 0 !== OD ? OD : [],
-                    onSchematicPicked: function(DD) {
-                      const ED = gD.mapOptions.schematicIdList;
-                      if (ED.includes(DD.schematicId)) cE({
-                        schematicIdList: ED.filter((ED => ED !== DD.schematicId))
+                  children: (0, WU.jsx)(MU.b, {
+                    loading: null === OU,
+                    schematics: null !== OU && void 0 !== OU ? OU : [],
+                    onSchematicPicked: function(UU) {
+                      const pU = mU.mapOptions.schematicIdList;
+                      if (pU.includes(UU.schematicId)) cp({
+                        schematicIdList: pU.filter((pU => pU !== UU.schematicId))
                       });
                       else {
-                        if (hD && gD.mapOptions.schematicIdList.length >= hD) return;
-                        cE({
-                          schematicIdList: [...gD.mapOptions.schematicIdList, DD.schematicId]
+                        if (yU && mU.mapOptions.schematicIdList.length >= yU) return;
+                        cp({
+                          schematicIdList: [...mU.mapOptions.schematicIdList, UU.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: gD.mapOptions.schematicIdList,
+                    selectedSchematicIdList: mU.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), YD && (0, rD.jsxs)("div", {
+            }), kU && (0, WU.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, rD.jsx)("div", {
+              children: [(0, WU.jsx)("div", {
                 className: "SectionTitle",
-                children: XD("customLobby:listedOptions")
-              }), (0, rD.jsxs)(cD.c, {
+                children: GU("customLobby:listedOptions")
+              }), (0, WU.jsxs)(EU.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, rD.jsx)(MD.i, {
+                children: [(0, WU.jsx)(RU.e, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(TD.c, {
-                    onValueChange: (DD, ED) => {
-                      EE("description", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(dU.e, {
+                    onValueChange: (UU, pU) => {
+                      ap("description", UU)
                     },
                     maxLength: 100,
-                    defaultValue: gD.listedOptions.description
+                    defaultValue: mU.listedOptions.description
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(cD.c, {
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(EU.e, {
                     level: 2,
                     surface: "panel",
                     className: "OtherInput",
-                    children: (0, rD.jsx)("input", {
+                    children: (0, WU.jsx)("input", {
                       type: "color",
-                      value: gD.listedOptions.color,
-                      onChange: DD => {
-                        EE("color", DD.target.value)
+                      value: mU.listedOptions.color,
+                      onChange: UU => {
+                        ap("color", UU.target.value)
                       }
                     })
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(TD.c, {
-                    onValueChange: (DD, ED) => {
-                      EE("emojis", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(dU.e, {
+                    onValueChange: (UU, pU) => {
+                      ap("emojis", UU)
                     },
                     maxLength: 6,
-                    defaultValue: gD.listedOptions.emojis
+                    defaultValue: mU.listedOptions.emojis
                   })
                 })]
               })]
-            }), YD && lD && (0, rD.jsxs)("div", {
+            }), kU && JU && (0, WU.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, rD.jsx)("div", {
+              children: [(0, WU.jsx)("div", {
                 className: "SectionTitle",
-                children: XD("customLobby:advancedOptions")
-              }), (0, rD.jsxs)(cD.c, {
+                children: GU("customLobby:advancedOptions")
+              }), (0, WU.jsxs)(EU.e, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, rD.jsx)(MD.i, {
+                children: [(0, WU.jsx)(RU.e, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(TD.c, {
-                    onValueChange: (DD, ED) => {
-                      aE("worldGenSeed", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(dU.e, {
+                    onValueChange: (UU, pU) => {
+                      Ep("worldGenSeed", UU)
                     },
-                    maxLength: ND.E
+                    maxLength: IU.G
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(MD.e, {
-                    checked: gD.worldOptions.disableProtectors,
-                    setChecked: DD => {
-                      aE("disableProtectors", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(RU.c, {
+                    checked: mU.worldOptions.disableProtectors,
+                    setChecked: UU => {
+                      Ep("disableProtectors", UU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(MD.e, {
-                    checked: gD.worldOptions.disableTribeCreation,
-                    setChecked: DD => {
-                      aE("disableTribeCreation", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(RU.c, {
+                    checked: mU.worldOptions.disableTribeCreation,
+                    setChecked: UU => {
+                      Ep("disableTribeCreation", UU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)("input", {
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)("input", {
                     type: "number",
-                    max: PD.E,
-                    value: null !== (vD = gD.worldOptions.voidDeathHeight) && void 0 !== vD ? vD : "",
-                    onChange: DD => {
-                      const ED = parseInt(DD.target.value);
-                      aE("voidDeathHeight", isNaN(ED) ? null : ED)
+                    max: PU.A,
+                    value: null !== (HU = mU.worldOptions.voidDeathHeight) && void 0 !== HU ? HU : "",
+                    onChange: UU => {
+                      const pU = parseInt(UU.target.value);
+                      Ep("voidDeathHeight", isNaN(pU) ? null : pU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(MD.e, {
-                    checked: gD.worldOptions.disableLobbySpawn,
-                    setChecked: DD => {
-                      aE("disableLobbySpawn", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(RU.c, {
+                    checked: mU.worldOptions.disableLobbySpawn,
+                    setChecked: UU => {
+                      Ep("disableLobbySpawn", UU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)("input", {
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)("input", {
                     type: "number",
-                    min: PD.I,
-                    max: PD.F,
-                    value: null !== (qD = gD.worldOptions.worldBorder) && void 0 !== qD ? qD : "",
-                    onChange: DD => {
-                      const ED = parseInt(DD.target.value);
-                      aE("worldBorder", isNaN(ED) ? null : ED)
+                    min: PU.G,
+                    max: PU.B,
+                    value: null !== (fU = mU.worldOptions.worldBorder) && void 0 !== fU ? fU : "",
+                    onChange: UU => {
+                      const pU = parseInt(UU.target.value);
+                      Ep("worldBorder", isNaN(pU) ? null : pU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(MD.e, {
-                    checked: gD.worldOptions.disableMobs,
-                    setChecked: DD => {
-                      aE("disableMobs", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(RU.c, {
+                    checked: mU.worldOptions.disableMobs,
+                    setChecked: UU => {
+                      Ep("disableMobs", UU)
                     }
                   })
-                }), (0, rD.jsx)(MD.i, {
+                }), (0, WU.jsx)(RU.e, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== LD,
-                  children: (0, rD.jsx)(MD.e, {
-                    checked: !0 === gD.worldOptions.disableReplays,
-                    setChecked: DD => {
-                      aE("disableReplays", DD)
+                  disabled: "Enter" !== iU,
+                  children: (0, WU.jsx)(RU.c, {
+                    checked: !0 === mU.worldOptions.disableReplays,
+                    setChecked: UU => {
+                      Ep("disableReplays", UU)
                     }
                   })
                 })]
               })]
-            }), lD && (0, rD.jsx)(GD.c, {
-              callbacks: mE,
-              disabled: "Enter" !== LD,
-              advancedMode: YD
+            }), JU && (0, WU.jsx)(ZU.d, {
+              callbacks: dp,
+              disabled: "Enter" !== iU,
+              advancedMode: kU
             })]
           })
-        }), (0, rD.jsxs)("div", {
+        }), (0, WU.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, rD.jsx)(SD.m, {
+          children: [(0, WU.jsx)(nU.j, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== LD,
+            loading: "Enter" !== iU,
             onClick: () => {
-              !async function() {
-                if ("Enter" === LD) {
-                  xD("Loading"), zD("");
-                  try {
-                    await yD.b.createCustomLobby(gD), xD("Success")
-                  } catch (DD) {
-                    zD(DD.message), console.error(DD.message), xD("Enter")
-                  }
-                }
-              }()
+              Xp()
             },
-            children: XD("general:create")
-          }), lD && (0, rD.jsx)("div", {
+            children: GU("general:create")
+          }), JU && (0, WU.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": kE || void 0,
-            children: (0, rD.jsx)(MD.i, {
+            "data-pad-ignore": Hp || void 0,
+            children: (0, WU.jsx)(RU.e, {
               label: "customLobby:showAdvancedOptions",
-              disabled: kE,
+              disabled: Hp,
               onLabelClick: () => {
-                UD(!YD)
+                oU(!kU)
               },
-              children: (0, rD.jsx)(MD.e, {
-                checked: YD,
-                setChecked: UD
+              children: (0, WU.jsx)(RU.c, {
+                checked: kU,
+                setChecked: oU
               })
             })
-          }), iD && (0, rD.jsx)("div", {
+          }), eU && (0, WU.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: iD
+            children: eU
           })]
         })]
       })
     }
   },
-  39703: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => nD
+  39959: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(70),
-      TD = aD(2371),
-      vD = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(2378),
+      HU = aU(1455);
 
-    function nD(DD) {
+    function sU(UU) {
       let {
-        locked: ED,
-        children: aD
-      } = DD;
-      const cD = (0, kD.useRef)(null),
-        nD = (0, TD.j)(cD, "y");
-      return (0, vD.jsx)("div", {
-        ref: cD,
-        className: mD()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: nD.before,
-          CreateCustomLobbyBodyMoreBelow: nD.after
+        locked: pU,
+        children: aU
+      } = UU;
+      const EU = (0, XU.useRef)(null),
+        sU = (0, dU.i)(EU, "y");
+      return (0, HU.jsx)("div", {
+        ref: EU,
+        className: cU()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: sU.before,
+          CreateCustomLobbyBodyMoreBelow: sU.after
         }),
-        "data-pad-ignore": ED || void 0,
-        children: aD
+        "data-pad-ignore": pU || void 0,
+        children: aU
       })
     }
   },
-  39696: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => yD,
-      g: () => CD
+  39953: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => AU,
+      d: () => MU
     });
-    var cD = aD(70),
-      mD = aD(1870),
-      kD = aD(1522),
-      TD = aD(2025),
-      vD = aD(7207),
-      nD = aD(8705),
-      sD = aD(1583),
-      ID = aD(1642),
-      uD = aD(1435);
+    var EU = aU(76),
+      cU = aU(1897),
+      XU = aU(1609),
+      dU = aU(2027),
+      HU = aU(7295),
+      sU = aU(8781),
+      hU = aU(1651),
+      DU = aU(1702),
+      vU = aU(1455);
 
-    function yD(DD) {
+    function AU(UU) {
       let {
-        loading: ED,
-        schematics: aD,
-        onSchematicPicked: cD,
-        selectedSchematicIdList: mD = [],
-        disableAutoExport: nD
-      } = DD;
+        loading: pU,
+        schematics: aU,
+        onSchematicPicked: EU,
+        selectedSchematicIdList: cU = [],
+        disableAutoExport: sU
+      } = UU;
       const {
-        t: sD
-      } = (0, kD.H)();
-      return (0, uD.jsxs)("div", {
+        t: hU
+      } = (0, XU.J)();
+      return (0, vU.jsxs)("div", {
         className: "SchematicList",
-        children: [ED && (0, uD.jsx)(TD.c, {}), !ED && 0 === aD.length && (0, uD.jsx)("div", {
+        children: [pU && (0, vU.jsx)(dU.c, {}), !pU && 0 === aU.length && (0, vU.jsx)("div", {
           className: "NoSchematicsText",
-          children: sD("worldBuilder:noSavedSchematic")
-        }), !ED && aD.map((DD => (0, uD.jsx)(vD.e, {
+          children: hU("worldBuilder:noSavedSchematic")
+        }), !pU && aU.map((UU => (0, vU.jsx)(HU.d, {
           source: {
             type: "schematic",
-            schematic: DD
+            schematic: UU
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            cD(DD)
+            EU(UU)
           },
-          isSelected: mD.includes(DD.schematicId),
+          isSelected: cU.includes(UU.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: DD.isAutoExported && nD,
+          disabled: UU.isAutoExported && sU,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, DD.schematicId)))]
+        }, UU.schematicId)))]
       })
     }
 
-    function SD(DD) {
+    function nU(UU) {
       let {
-        ownedSchematics: ED,
-        currentWorldSchematicId: aD,
-        onClose: mD
-      } = DD;
+        ownedSchematics: pU,
+        currentWorldSchematicId: aU,
+        onClose: cU
+      } = UU;
       const {
-        t: TD
-      } = (0, kD.H)(), [vD, SD] = (0, cD.useState)(null);
-      return (0, uD.jsxs)("div", {
+        t: dU
+      } = (0, XU.J)(), [HU, nU] = (0, EU.useState)(null);
+      return (0, vU.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === vD && (0, uD.jsxs)(uD.Fragment, {
-          children: [(0, uD.jsx)(ID.e, {
+        children: [null === HU && (0, vU.jsxs)(vU.Fragment, {
+          children: [(0, vU.jsx)(DU.c, {
             role: "heading",
             "aria-level": 1,
-            children: TD("worldBuilder:schematicList")
-          }), (0, uD.jsxs)("div", {
+            children: dU("worldBuilder:schematicList")
+          }), (0, vU.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, uD.jsx)("h2", {
+            children: [(0, vU.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: TD("worldBuilder:clickSchematicForOptions")
-            }), (0, uD.jsx)(sD.c, {
+              children: dU("worldBuilder:clickSchematicForOptions")
+            }), (0, vU.jsx)(hU.e, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, uD.jsx)(yD, {
+              children: (0, vU.jsx)(AU, {
                 loading: !1,
-                schematics: ED,
-                onSchematicPicked: DD => {
-                  SD(DD)
+                schematics: pU,
+                onSchematicPicked: UU => {
+                  nU(UU)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== vD && (0, uD.jsx)(nD.g, {
-          schematic: vD,
-          inSourceWorld: vD.schematicId === aD,
-          onSchematicUpdate: DD => {
-            SD(DD)
+        }), null !== HU && (0, vU.jsx)(sU.d, {
+          schematic: HU,
+          inSourceWorld: HU.schematicId === aU,
+          onSchematicUpdate: UU => {
+            nU(UU)
           },
           onClose: () => {
-            SD(null), mD()
+            nU(null), cU()
           }
         })]
       })
     }
 
-    function CD(DD) {
+    function MU(UU) {
       let {
-        ownedSchematics: ED,
-        currentWorldSchematicId: aD,
-        onClose: cD
-      } = DD;
-      mD.NotificationProvider.showCustomPopup({
-        body: DD => (0, uD.jsx)(SD, {
-          ownedSchematics: ED,
-          currentWorldSchematicId: aD,
-          onClose: DD
+        ownedSchematics: pU,
+        currentWorldSchematicId: aU,
+        onClose: EU
+      } = UU;
+      cU.NotificationProvider.showCustomPopup({
+        body: UU => (0, vU.jsx)(nU, {
+          ownedSchematics: pU,
+          currentWorldSchematicId: aU,
+          onClose: UU
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: cD,
+        onClose: EU,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8683: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => yD
+  8768: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => AU
     });
-    var cD = aD(1399),
-      mD = aD.n(cD),
-      kD = aD(1911),
-      TD = aD(2025),
-      vD = aD(6015),
-      nD = aD(806),
-      sD = aD(5988),
-      ID = aD(7240),
-      uD = aD(1435);
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(1932),
+      dU = aU(2027),
+      HU = aU(6115),
+      sU = aU(871),
+      hU = aU(6086),
+      DU = aU(7324),
+      vU = aU(1455);
 
-    function yD(DD) {
+    function AU(UU) {
       let {
-        game: ED,
-        defer: aD = !1
-      } = DD;
-      const cD = (0, nD.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        yD = (0, sD.f)(ED, cD),
-        SD = (0, vD.h)(yD, {
-          defer: aD
+        game: pU,
+        defer: aU = !1
+      } = UU;
+      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        AU = (0, hU.g)(pU, EU),
+        nU = (0, HU.g)(AU, {
+          defer: aU
         }),
-        CD = void 0 !== SD.blurhash;
-      return (0, uD.jsxs)("div", {
+        MU = void 0 !== nU.blurhash;
+      return (0, vU.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [SD.isLoading && !CD && (0, uD.jsx)(TD.c, {
+        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
           loaderType: "Secondary"
-        }), !SD.failed && (null !== SD.src || CD) && (0, uD.jsx)("div", {
-          className: mD()("SchematicImage", ID.m, {
-            SchematicImageFadeIn: SD.fadeIn && !CD
+        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
+          className: cU()("SchematicImage", DU.h, {
+            SchematicImageFadeIn: nU.fadeIn && !MU
           }),
-          style: (0, ID.i)(SD),
-          children: (0, uD.jsx)(ID.e, {
-            image: SD
+          style: (0, DU.f)(nU),
+          children: (0, vU.jsx)(DU.b, {
+            image: nU
           })
-        }), SD.failed && (0, uD.jsx)("div", {
+        }), nU.failed && (0, vU.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, uD.jsx)(kD.e, {
+          children: (0, vU.jsx)(XU.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8800: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => jD
+  8892: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => bU
     });
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(8762),
-      vD = aD(2025),
-      nD = aD(1522),
-      sD = aD(6824),
-      ID = aD(6987),
-      uD = aD(1911),
-      yD = aD(6827),
-      SD = aD(8808),
-      CD = aD(8825),
-      FD = aD(1435);
+    var EU = aU(76),
+      cU = aU(1423),
+      XU = aU.n(cU),
+      dU = aU(8840),
+      HU = aU(2027),
+      sU = aU(1609),
+      hU = aU(6955),
+      DU = aU(7111),
+      vU = aU(1932),
+      AU = aU(6957),
+      nU = aU(8895),
+      MU = aU(8916),
+      KU = aU(1455);
 
-    function jD(DD) {
+    function VU(UU, pU) {
+      const EU = UU.modelOverrides;
+      EU && aU.e(304).then((() => aU(40594))).then((aU => {
+        let {
+          packDisplayName: cU,
+          refusedPackModels: XU,
+          packModelSummary: dU
+        } = aU;
+        const HU = cU(UU.metaData),
+          sU = dU(HU, XU(HU, EU, !1));
+        sU && pU(sU)
+      })).catch((UU => {
+        console.error("Checking the texture pack's models failed:", UU)
+      }))
+    }
+
+    function bU(UU) {
       let {
-        folderName: ED,
-        onTexturePackUpdated: mD,
-        disabled: jD = !1,
-        maxFileSizeMb: VD,
-        packOwner: eD
-      } = DD;
+        folderName: pU,
+        onTexturePackUpdated: aU,
+        disabled: cU = !1,
+        maxFileSizeMb: bU,
+        packOwner: CU
+      } = UU;
       const {
-        t: bD
-      } = (0, nD.H)(), [WD, wD] = (0, cD.useState)(!1), [MD, AD] = (0, cD.useState)(null), [PD, ND] = (0, cD.useState)([]), GD = (0, cD.useRef)(null);
-      async function tD(DD) {
-        wD(!0), ND([]), GD.current = null;
+        t: rU
+      } = (0, sU.J)(), [TU, fU] = (0, EU.useState)(!1), [WU, qU] = (0, EU.useState)(null), [lU, RU] = (0, EU.useState)([]), FU = (0, EU.useRef)(null);
+      async function PU(UU) {
+        fU(!0), RU([]), FU.current = null;
         try {
           const {
-            texturePackJson: ED,
-            warnings: cD
-          } = await (0, sD.l)(DD);
-          if ("customGame" === eD && (0, ID.n)(ED)) return void AD(bD(ID.d));
-          if (void 0 !== VD) {
-            const DD = JSON.stringify(ED).length / 1048576;
-            if (DD > VD) return void AD(bD("customTexturePack:packTooBig", {
-              size: DD.toFixed(1),
-              max: VD
+            texturePackJson: pU,
+            warnings: EU
+          } = await (0, hU.p)(UU);
+          if ("customGame" === CU && (0, DU.m)(pU)) return void qU(rU(DU.c));
+          if (void 0 !== bU) {
+            const UU = JSON.stringify(pU).length / 1048576;
+            if (UU > bU) return void qU(rU("customTexturePack:packTooBig", {
+              size: UU.toFixed(1),
+              max: bU
             }))
           }
-          AD(null);
-          const kD = cD.map((DD => {
+          qU(null);
+          const cU = EU.map((UU => {
             let {
-              translationKey: ED,
-              params: aD
-            } = DD;
-            return (0, SD.h)(bD, ED, aD)
+              translationKey: pU,
+              params: aU
+            } = UU;
+            return (0, nU.l)(rU, pU, aU)
           }));
-          ND(kD), mD(ED), GD.current = ED,
-            function(DD, ED) {
-              const cD = DD.modelOverrides;
-              cD && aD.e(303).then((() => aD(40327))).then((aD => {
-                let {
-                  packDisplayName: mD,
-                  refusedPackModels: kD,
-                  packModelSummary: TD
-                } = aD;
-                const vD = mD(DD.metaData),
-                  nD = TD(vD, kD(vD, cD, !1));
-                nD && ED(nD)
-              })).catch((DD => {
-                console.error("Checking the texture pack's models failed:", DD)
-              }))
-            }(ED, (DD => {
-              GD.current === ED && ND([...kD, DD])
-            }))
-        } catch (ED) {
-          if (ED instanceof yD.d) {
-            const DD = "customTexturePack:invalidPack" !== ED.translationKey || (0, CD.h)() ? ED.translationKey : "customTexturePack:invalidPackZip";
-            AD((0, SD.h)(bD, DD, ED.params))
-          } else console.error("Couldn't read the texture pack", ED), AD(bD("customTexturePack:errorTitle"))
+          RU(cU), aU(pU), FU.current = pU, VU(pU, (UU => {
+            FU.current === pU && RU([...cU, UU])
+          }))
+        } catch (pU) {
+          if (pU instanceof AU.e) {
+            const UU = "customTexturePack:invalidPack" !== pU.translationKey || (0, MU.f)() ? pU.translationKey : "customTexturePack:invalidPackZip";
+            qU((0, nU.l)(rU, UU, pU.params))
+          } else console.error("Couldn't read the texture pack", pU), qU(rU("customTexturePack:errorTitle"))
         } finally {
-          wD(!1)
+          fU(!1)
         }
       }
       const {
-        getRootProps: KD,
-        getInputProps: HD,
-        isDragActive: QD,
-        open: rD
-      } = (0, TD.b)({
-        onDrop: tD,
+        getRootProps: IU,
+        getInputProps: ZU,
+        isDragActive: xU,
+        open: zU
+      } = (0, dU.e)({
+        onDrop: PU,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: jD
+        disabled: cU
       });
-      return (0, FD.jsxs)("div", {
+      return (0, KU.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, FD.jsxs)("div", {
+        children: [(0, KU.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [bD("settingsMenu:customTextureWarning"), ".", (0, FD.jsx)("br", {}), bD("settingsMenu:viewDocumentation"), ":", " ", (0, FD.jsx)("a", {
+          children: [rU("settingsMenu:customTextureWarning"), ".", (0, KU.jsx)("br", {}), rU("settingsMenu:viewDocumentation"), ":", " ", (0, KU.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), MD && (0, FD.jsxs)("div", {
+        }), WU && (0, KU.jsxs)("div", {
           className: "CustomTextureError",
-          children: [bD("general:error"), ": ", MD]
-        }), PD.length > 0 && (0, FD.jsxs)("div", {
+          children: [rU("general:error"), ": ", WU]
+        }), lU.length > 0 && (0, KU.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, FD.jsx)("div", {
-            children: bD("customTexturePack:loadedWithSkips")
-          }), PD.map((DD => (0, FD.jsx)("div", {
-            children: DD
-          }, DD)))]
-        }), (0, FD.jsxs)("div", {
-          ...KD({
-            className: kD()("CustomTextureFolderUpload", {
-              ActiveDrag: QD,
-              Disabled: jD
+          children: [(0, KU.jsx)("div", {
+            children: rU("customTexturePack:loadedWithSkips")
+          }), lU.map((UU => (0, KU.jsx)("div", {
+            children: UU
+          }, UU)))]
+        }), (0, KU.jsxs)("div", {
+          ...IU({
+            className: XU()("CustomTextureFolderUpload", {
+              ActiveDrag: xU,
+              Disabled: cU
             })
           }),
-          children: [(0, FD.jsx)("input", {
-            ...HD({
+          children: [(0, KU.jsx)("input", {
+            ...ZU({
               webkitdirectory: "true"
             })
-          }), WD && (0, FD.jsx)("div", {
+          }), TU && (0, KU.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, FD.jsx)(vD.c, {})
-          }), !WD && !QD && ED && (0, FD.jsxs)(FD.Fragment, {
-            children: [(0, FD.jsx)("div", {
+            children: (0, KU.jsx)(HU.c, {})
+          }), !TU && !xU && pU && (0, KU.jsxs)(KU.Fragment, {
+            children: [(0, KU.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, FD.jsx)(uD.e, {
+              children: (0, KU.jsx)(vU.d, {
                 name: "folder-image"
               })
-            }), (0, FD.jsx)("div", {
+            }), (0, KU.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: ED
+              children: pU
             })]
-          }), !WD && (QD || !ED) && (0, FD.jsxs)(FD.Fragment, {
-            children: [(0, FD.jsx)("div", {
+          }), !TU && (xU || !pU) && (0, KU.jsxs)(KU.Fragment, {
+            children: [(0, KU.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, FD.jsx)(uD.e, {
+              children: (0, KU.jsx)(vU.d, {
                 name: "up-from-bracket"
               })
-            }), (0, FD.jsx)("div", {
+            }), (0, KU.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: bD((0, CD.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: rU((0, MU.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !WD && (0, FD.jsx)(CD.e, {
-            disabled: jD,
-            openFolderPicker: rD,
-            onFiles: DD => {
-              tD(DD)
+          }), !TU && (0, KU.jsx)(MU.e, {
+            disabled: cU,
+            openFolderPicker: zU,
+            onFiles: UU => {
+              PU(UU)
             }
           })]
         })]
       })
     }
   },
-  8825: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => ID,
-      h: () => sD
+  8916: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => DU,
+      f: () => hU
     });
-    var cD = aD(70),
-      mD = aD(2012),
-      kD = aD(1522),
-      TD = aD(104),
-      vD = aD(6761),
-      nD = aD(1435);
+    var EU = aU(76),
+      cU = aU(2018),
+      XU = aU(1609),
+      dU = aU(106),
+      HU = aU(6898),
+      sU = aU(1455);
 
-    function sD() {
-      return !(0, TD.isMobile)()
+    function hU() {
+      return !(0, dU.isMobile)()
     }
 
-    function ID(DD) {
+    function DU(UU) {
       let {
-        disabled: ED,
-        openFolderPicker: aD,
-        onFiles: TD
-      } = DD;
+        disabled: pU,
+        openFolderPicker: aU,
+        onFiles: dU
+      } = UU;
       const {
-        t: ID
-      } = (0, kD.H)(), uD = (0, cD.useRef)(null);
-      return (0, nD.jsxs)("div", {
+        t: DU
+      } = (0, XU.J)(), vU = (0, EU.useRef)(null);
+      return (0, sU.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, nD.jsx)("input", {
-          ref: uD,
+        children: [(0, sU.jsx)("input", {
+          ref: vU,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(DD) {
-            const ED = Array.from(DD.target.files);
-            DD.target.value = "", TD(ED)
+          onChange: function(UU) {
+            const pU = Array.from(UU.target.files);
+            UU.target.value = "", dU(pU)
           }
-        }), sD() && (0, nD.jsx)(mD.h, {
-          disabled: ED,
-          onClick: aD,
-          children: ID("general:chooseFolder")
-        }), (0, nD.jsx)(mD.h, {
-          disabled: ED,
+        }), hU() && (0, sU.jsx)(cU.c, {
+          disabled: pU,
+          onClick: aU,
+          children: DU("general:chooseFolder")
+        }), (0, sU.jsx)(cU.c, {
+          disabled: pU,
           onClick: () => {
-            (0, vD.f)(uD.current)
+            (0, HU.g)(vU.current)
           },
-          children: ID("general:chooseZip")
+          children: DU("general:chooseZip")
         })]
       })
     }
   },
-  8791: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => FD,
-      g: () => jD
+  8885: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => KU,
+      g: () => VU
     });
-    var cD = aD(6824),
-      mD = aD(3196),
-      kD = aD(70),
-      TD = aD(1399),
-      vD = aD.n(TD),
-      nD = aD(1583),
-      sD = aD(2025),
-      ID = aD(6820),
-      uD = aD(1870),
-      yD = aD(8800),
-      SD = aD(8829),
-      CD = aD(1435);
+    var EU = aU(6955),
+      cU = aU(3255),
+      XU = aU(76),
+      dU = aU(1423),
+      HU = aU.n(dU),
+      sU = aU(1651),
+      hU = aU(2027),
+      DU = aU(6952),
+      vU = aU(1897),
+      AU = aU(8892),
+      nU = aU(8919),
+      MU = aU(1455);
 
-    function FD() {
-      var DD;
-      const [, ED] = (0, kD.useReducer)((DD => DD + 1), 0);
+    function KU() {
+      var UU;
+      const [, pU] = (0, XU.useReducer)((UU => UU + 1), 0);
 
-      function aD(DD) {
-        ID.b.setFromJson(DD, "player");
-        const aD = ID.b.saveTexturePack(),
-          cD = ID.b.toJson();
-        aD.then((DD => {
-          DD && (0, SD.e)(cD)
-        })), ED()
+      function aU(UU) {
+        DU.d.setFromJson(UU, "player");
+        const aU = DU.d.saveTexturePack(),
+          EU = DU.d.toJson();
+        aU.then((UU => {
+          UU && (0, nU.d)(EU)
+        })), pU()
       }
-      async function TD(DD) {
-        if (ID.b.getId() !== DD.metaData.id) {
-          if (ID.b.getId() === mD.q.CUSTOM && ID.b.getFromFolderName()) {
-            const DD = uD.NotificationProvider.showPromptPopup({
+      async function dU(UU) {
+        if (DU.d.getId() !== UU.metaData.id) {
+          if (DU.d.getId() === cU.u.CUSTOM && DU.d.getFromFolderName()) {
+            const UU = vU.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -985,27 +1005,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await DD.getResult()) return
+            if (!0 !== await UU.getResult()) return
           }
-          aD(DD)
+          aU(UU)
         }
       }
-      const vD = cD.d,
-        nD = [vD, ...Object.values(mD.q).filter((DD => DD !== vD))];
-      return (0, CD.jsx)(CD.Fragment, {
-        children: (0, CD.jsxs)("div", {
+      const HU = EU.e,
+        sU = [HU, ...Object.values(cU.u).filter((UU => UU !== HU))];
+      return (0, MU.jsx)(MU.Fragment, {
+        children: (0, MU.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, CD.jsx)("div", {
+          children: [(0, MU.jsx)("div", {
             className: "TexturePackList",
-            children: nD.map((DD => (0, CD.jsx)(jD, {
-              id: DD,
-              isSelected: DD === ID.b.getId(),
-              setSelected: TD
-            }, DD)))
-          }), ID.b.getId() === mD.q.CUSTOM && (0, CD.jsx)(yD.b, {
-            folderName: null !== (DD = ID.b.getFromFolderName()) && void 0 !== DD ? DD : null,
-            onTexturePackUpdated: function(DD) {
-              aD(DD)
+            children: sU.map((UU => (0, MU.jsx)(VU, {
+              id: UU,
+              isSelected: UU === DU.d.getId(),
+              setSelected: dU
+            }, UU)))
+          }), DU.d.getId() === cU.u.CUSTOM && (0, MU.jsx)(AU.e, {
+            folderName: null !== (UU = DU.d.getFromFolderName()) && void 0 !== UU ? UU : null,
+            onTexturePackUpdated: function(UU) {
+              aU(UU)
             },
             packOwner: "player"
           })]
@@ -1013,301 +1033,301 @@ export const modules = {
       })
     }
 
-    function jD(DD) {
+    function VU(UU) {
       let {
-        id: ED,
-        isSelected: aD,
-        setSelected: TD,
-        disabled: ID = !1
-      } = DD;
-      const [uD, yD] = (0, kD.useState)(!0), [SD, FD] = (0, kD.useState)(""), [jD, VD] = (0, kD.useState)(""), [eD, bD] = (0, kD.useState)(""), WD = (0, kD.useRef)({});
-      return (0, kD.useEffect)((() => {
-        (0, cD.k)(ED).then((DD => {
-          var ED;
-          DD && (WD.current = DD, yD(!1), FD(WD.current.metaData.name), VD(WD.current.metaData.author), bD(null !== (ED = WD.current.metaData.previewImage) && void 0 !== ED ? ED : ""))
-        })).catch((DD => {
-          console.warn(`Failed to fetch texture pack ${ED}`, DD)
+        id: pU,
+        isSelected: aU,
+        setSelected: dU,
+        disabled: DU = !1
+      } = UU;
+      const [vU, AU] = (0, XU.useState)(!0), [nU, KU] = (0, XU.useState)(""), [VU, bU] = (0, XU.useState)(""), [CU, rU] = (0, XU.useState)(""), TU = (0, XU.useRef)({});
+      return (0, XU.useEffect)((() => {
+        (0, EU.m)(pU).then((UU => {
+          var pU;
+          UU && (TU.current = UU, AU(!1), KU(TU.current.metaData.name), bU(TU.current.metaData.author), rU(null !== (pU = TU.current.metaData.previewImage) && void 0 !== pU ? pU : ""))
+        })).catch((UU => {
+          console.warn(`Failed to fetch texture pack ${pU}`, UU)
         }))
-      }), [ED]), (0, CD.jsxs)(nD.c, {
+      }), [pU]), (0, MU.jsxs)(sU.e, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": ID || void 0,
-        className: vD()("TexturePack", {
-          Selected: aD,
-          Custom: ED === mD.q.CUSTOM,
-          Disabled: ID
+        "aria-disabled": DU || void 0,
+        className: HU()("TexturePack", {
+          Selected: aU,
+          Custom: pU === cU.u.CUSTOM,
+          Disabled: DU
         }),
         onClick: () => {
-          uD || ID || TD(WD.current)
+          vU || DU || dU(TU.current)
         },
-        children: [(0, CD.jsx)("div", {
+        children: [(0, MU.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: eD ? `url(${eD})` : void 0
+            backgroundImage: CU ? `url(${CU})` : void 0
           }
-        }), uD && (0, CD.jsx)("div", {
+        }), vU && (0, MU.jsx)("div", {
           className: "TexturePackName",
-          children: (0, CD.jsx)(sD.c, {})
-        }), !uD && SD && (0, CD.jsx)("div", {
+          children: (0, MU.jsx)(hU.c, {})
+        }), !vU && nU && (0, MU.jsx)("div", {
           className: "TexturePackName",
-          children: SD
-        }), !uD && jD && (0, CD.jsx)("div", {
+          children: nU
+        }), !vU && VU && (0, MU.jsx)("div", {
           className: "TexturePackAuthor",
-          children: jD
+          children: VU
         })]
       })
     }
   },
-  8808: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => vD,
-      f: () => TD,
-      h: () => kD
+  8895: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => HU,
+      h: () => dU,
+      l: () => XU
     });
-    var cD = aD(8816);
-    const mD = [DD => DD.strict ? "strict" : "nonStrict", DD => DD.program];
+    var EU = aU(8898);
+    const cU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
 
-    function kD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const cD = {};
-      for (const mD in aD) cD[mD] = `\0${mD}\0`;
-      return DD(ED, cD).replace(/\0(\w+)\0/g, ((DD, ED) => aD[ED]))
+    function XU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const EU = {};
+      for (const cU in aU) EU[cU] = `\0${cU}\0`;
+      return UU(pU, EU).replace(/\0(\w+)\0/g, ((UU, pU) => aU[pU]))
     }
 
-    function TD(DD) {
-      return null === DD.file ? null : DD.line > 0 ? `${DD.file}:${DD.line}` : DD.file
+    function dU(UU) {
+      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
     }
 
-    function vD(DD) {
-      const ED = new Map(DD.map((DD => [nD(DD).join("."), DD])));
-      if (0 === ED.size) return [];
-      const aD = ID([...ED.values()]);
-      return 0 === aD[0].length ? [] : aD
+    function HU(UU) {
+      const pU = new Map(UU.map((UU => [sU(UU).join("."), UU])));
+      if (0 === pU.size) return [];
+      const aU = DU([...pU.values()]);
+      return 0 === aU[0].length ? [] : aU
     }
 
-    function nD(DD) {
-      return mD.map((ED => ED(DD)))
+    function sU(UU) {
+      return cU.map((pU => pU(UU)))
     }
-    const sD = mD.map((DD => new Set(cD.e.map(DD)).size));
+    const hU = cU.map((UU => new Set(EU.f.map(UU)).size));
 
-    function ID(DD) {
-      const ED = mD.map((ED => new Set(DD.map(ED)))),
-        aD = ED.reduce(((DD, ED) => DD * ED.size), 1),
-        cD = ED.every(((DD, ED) => 1 === DD.size || DD.size === sD[ED]));
-      if (aD === DD.length && cD) return [mD.filter(((DD, aD) => 1 === ED[aD].size)).map((ED => ED(DD[0])))];
-      let kD = null;
-      for (let TD = 0; TD < mD.length; TD++) {
-        if (1 === ED[TD].size) continue;
-        const aD = uD(DD, mD[TD]).flatMap(ID);
-        (null === kD || aD.length < kD.length) && (kD = aD)
+    function DU(UU) {
+      const pU = cU.map((pU => new Set(UU.map(pU)))),
+        aU = pU.reduce(((UU, pU) => UU * pU.size), 1),
+        EU = pU.every(((UU, pU) => 1 === UU.size || UU.size === hU[pU]));
+      if (aU === UU.length && EU) return [cU.filter(((UU, aU) => 1 === pU[aU].size)).map((pU => pU(UU[0])))];
+      let XU = null;
+      for (let dU = 0; dU < cU.length; dU++) {
+        if (1 === pU[dU].size) continue;
+        const aU = vU(UU, cU[dU]).flatMap(DU);
+        (null === XU || aU.length < XU.length) && (XU = aU)
       }
-      return kD
+      return XU
     }
 
-    function uD(DD, ED) {
-      const aD = new Map;
-      for (const mD of DD) {
-        var cD;
-        const DD = ED(mD);
-        aD.set(DD, [...null !== (cD = aD.get(DD)) && void 0 !== cD ? cD : [], mD])
+    function vU(UU, pU) {
+      const aU = new Map;
+      for (const cU of UU) {
+        var EU;
+        const UU = pU(cU);
+        aU.set(UU, [...null !== (EU = aU.get(UU)) && void 0 !== EU ? EU : [], cU])
       }
-      return [...aD.values()]
+      return [...aU.values()]
     }
   },
-  39700: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => ID,
-      f: () => uD
+  39955: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => DU,
+      f: () => vU
     });
-    var cD = aD(1583),
-      mD = (aD(70), aD(1399)),
-      kD = aD.n(mD),
-      TD = aD(8726),
-      vD = aD(442),
-      nD = aD(1522),
-      sD = aD(1435);
+    var EU = aU(1651),
+      cU = (aU(76), aU(1423)),
+      XU = aU.n(cU),
+      dU = aU(8806),
+      HU = aU(467),
+      sU = aU(1609),
+      hU = aU(1455);
 
-    function ID(DD) {
+    function DU(UU) {
       let {
-        value: ED,
-        onChange: aD,
-        showAll: mD,
-        disabled: ID = !1
-      } = DD;
+        value: pU,
+        onChange: aU,
+        showAll: cU,
+        disabled: DU = !1
+      } = UU;
       const {
-        t: uD
-      } = (0, nD.H)();
-      return (0, sD.jsxs)("div", {
-        className: kD()("BloxdForm GamemodeForm", {
-          BasicOptions: !mD
+        t: vU
+      } = (0, sU.J)();
+      return (0, hU.jsxs)("div", {
+        className: XU()("BloxdForm GamemodeForm", {
+          BasicOptions: !cU
         }),
-        children: [(0, sD.jsx)("div", {
+        children: [(0, hU.jsx)("div", {
           className: "SectionTitle",
-          children: uD("classic:defaultGamemode")
-        }), (0, sD.jsx)(cD.c, {
+          children: vU("classic:defaultGamemode")
+        }), (0, hU.jsx)(EU.e, {
           level: 2,
           className: "SectionBody",
-          children: TD.E.map((DD => mD || (0, TD.z)(DD) ? (0, sD.jsx)("button", {
+          children: dU.F.map((UU => cU || (0, dU.z)(UU) ? (0, hU.jsx)("button", {
             type: "button",
-            className: kD()("WorldGamemode", {
-              Selected: ED === DD
+            className: XU()("WorldGamemode", {
+              Selected: pU === UU
             }),
-            disabled: ID,
+            disabled: DU,
             onClick: () => {
-              aD(DD)
+              aU(UU)
             },
             style: {
-              "--background-image": `url(${vD.C[DD]})`
+              "--background-image": `url(${HU.F[UU]})`
             },
-            children: vD.B[DD]
-          }, DD) : null))
+            children: HU.E[UU]
+          }, UU) : null))
         })]
       })
     }
 
-    function uD(DD) {
+    function vU(UU) {
       let {
-        mapTypes: ED,
-        value: aD,
-        onChange: mD,
-        showAll: ID,
-        disabled: uD = !1,
-        children: yD
-      } = DD;
+        mapTypes: pU,
+        value: aU,
+        onChange: cU,
+        showAll: DU,
+        disabled: vU = !1,
+        children: AU
+      } = UU;
       const {
-        t: SD
-      } = (0, nD.H)();
-      return (0, sD.jsxs)("div", {
-        className: kD()("BloxdForm MapTypeForm", {
-          BasicOptions: !ID
+        t: nU
+      } = (0, sU.J)();
+      return (0, hU.jsxs)("div", {
+        className: XU()("BloxdForm MapTypeForm", {
+          BasicOptions: !DU
         }),
-        children: [(0, sD.jsx)("div", {
+        children: [(0, hU.jsx)("div", {
           className: "SectionTitle",
-          children: SD("customLobby:mapType")
-        }), (0, sD.jsx)(cD.c, {
+          children: nU("customLobby:mapType")
+        }), (0, hU.jsx)(EU.e, {
           level: 2,
           className: "SectionBody",
-          children: ED.map((DD => ID || (0, TD.A)(DD) ? (0, sD.jsx)("button", {
+          children: pU.map((UU => DU || (0, dU.B)(UU) ? (0, hU.jsx)("button", {
             type: "button",
-            className: kD()("MapType", {
-              Selected: aD === DD
+            className: XU()("MapType", {
+              Selected: aU === UU
             }),
-            disabled: uD,
+            disabled: vU,
             onClick: () => {
-              mD(DD)
+              cU(UU)
             },
             style: {
-              "--background-image": `url(${vD.l[DD]})`
+              "--background-image": `url(${HU.p[UU]})`
             },
-            children: vD.k[DD]
-          }, DD) : null))
-        }), yD]
+            children: HU.n[UU]
+          }, UU) : null))
+        }), AU]
       })
     }
   },
-  8816: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => cD.j,
-      e: () => mD,
-      i: () => cD.t
+  8898: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => EU.i,
+      f: () => cU,
+      j: () => EU.m
     });
-    var cD = aD(8818);
-    const mD = [!1, !0].flatMap((DD => ["terrain", "liquid", "model", "sky"].map((ED => ({
-      strict: DD,
-      program: ED
+    var EU = aU(8907);
+    const cU = [!1, !0].flatMap((UU => ["terrain", "liquid", "model", "sky"].map((pU => ({
+      strict: UU,
+      program: pU
     })))))
   },
-  8836: (DD, ED, aD) => {
-    function cD(DD, ED) {
-      return TD(DD, ED)
+  8923: (UU, pU, aU) => {
+    function EU(UU, pU) {
+      return dU(UU, pU)
     }
 
-    function mD(DD, ED) {
-      return TD(kD(DD), kD(ED))
+    function cU(UU, pU) {
+      return dU(XU(UU), XU(pU))
     }
 
-    function kD(DD) {
-      var ED, aD, cD, mD, kD;
+    function XU(UU) {
+      var pU, aU, EU, cU, XU;
       return {
-        textureOverrides: null !== (ED = DD.textureOverrides) && void 0 !== ED ? ED : {},
-        modelOverrides: null !== (aD = DD.modelOverrides) && void 0 !== aD ? aD : {},
-        skyBoxes: null !== (cD = DD.skyBoxes) && void 0 !== cD ? cD : {},
-        customCss: null !== (mD = DD.customCss) && void 0 !== mD ? mD : {
+        textureOverrides: null !== (pU = UU.textureOverrides) && void 0 !== pU ? pU : {},
+        modelOverrides: null !== (aU = UU.modelOverrides) && void 0 !== aU ? aU : {},
+        skyBoxes: null !== (EU = UU.skyBoxes) && void 0 !== EU ? EU : {},
+        customCss: null !== (cU = UU.customCss) && void 0 !== cU ? cU : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (kD = DD.animations) && void 0 !== kD ? kD : {}
+        animations: null !== (XU = UU.animations) && void 0 !== XU ? XU : {}
       }
     }
 
-    function TD(DD, ED) {
-      if (DD === ED) return !0;
-      if ("object" !== typeof DD || "object" !== typeof ED || null === DD || null === ED || Array.isArray(DD) !== Array.isArray(ED)) return !1;
-      const aD = DD,
-        cD = ED,
-        mD = Object.keys(aD);
-      return mD.length === Object.keys(cD).length && mD.every((DD => Object.prototype.hasOwnProperty.call(cD, DD) && TD(aD[DD], cD[DD])))
+    function dU(UU, pU) {
+      if (UU === pU) return !0;
+      if ("object" !== typeof UU || "object" !== typeof pU || null === UU || null === pU || Array.isArray(UU) !== Array.isArray(pU)) return !1;
+      const aU = UU,
+        EU = pU,
+        cU = Object.keys(aU);
+      return cU.length === Object.keys(EU).length && cU.every((UU => Object.prototype.hasOwnProperty.call(EU, UU) && dU(aU[UU], EU[UU])))
     }
-    aD.d(ED, {
-      e: () => mD,
-      h: () => cD
+    aU.d(pU, {
+      d: () => cU,
+      g: () => EU
     })
   },
-  8829: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => TD,
-      i: () => vD
+  8919: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => dU,
+      f: () => HU
     });
-    var cD = aD(3196),
-      mD = aD(8836);
-    let kD = null;
+    var EU = aU(3255),
+      cU = aU(8923);
+    let XU = null;
 
-    function TD(DD) {
-      kD = {
-        pack: DD.metaData.id === cD.d ? null : DD
+    function dU(UU) {
+      XU = {
+        pack: UU.metaData.id === EU.e ? null : UU
       }
     }
 
-    function vD(DD) {
-      return !(null === kD || !(0, mD.h)(kD.pack, DD)) && (kD = null, !0)
+    function HU(UU) {
+      return !(null === XU || !(0, cU.g)(XU.pack, UU)) && (XU = null, !0)
     }
   },
-  8726: (DD, ED, aD) => {
-    aD.d(ED, {
-      A: () => FD,
-      D: () => kD,
-      E: () => vD,
-      H: () => sD,
-      c: () => TD,
-      g: () => mD,
-      j: () => uD,
-      m: () => yD,
-      p: () => jD,
-      q: () => nD,
-      s: () => cD,
-      v: () => SD,
-      z: () => CD
+  8806: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => KU,
+      D: () => XU,
+      F: () => HU,
+      G: () => hU,
+      e: () => dU,
+      h: () => cU,
+      i: () => vU,
+      m: () => AU,
+      p: () => VU,
+      t: () => sU,
+      w: () => EU,
+      x: () => nU,
+      z: () => MU
     });
-    const cD = ["public", "unlisted", "private"],
-      mD = {
+    const EU = ["public", "unlisted", "private"],
+      cU = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      kD = 20,
-      TD = {
+      XU = 20,
+      dU = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      vD = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      nD = ["default", "customSchematic"],
-      sD = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      ID = ["survival", "peaceful", "creative"],
-      uD = ["default", "flat", "twoDimensions", "skyGrid"],
-      yD = ["dayNight", "fallDamage", "survivalGuns"],
-      SD = {
+      HU = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      sU = ["default", "customSchematic"],
+      hU = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      DU = ["survival", "peaceful", "creative"],
+      vU = ["default", "flat", "twoDimensions", "skyGrid"],
+      AU = ["dayNight", "fallDamage", "survivalGuns"],
+      nU = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1317,198 +1337,199 @@ export const modules = {
         }
       };
 
-    function CD(DD) {
-      return ID.includes(DD)
+    function MU(UU) {
+      return DU.includes(UU)
     }
 
-    function FD(DD) {
-      return uD.includes(DD)
+    function KU(UU) {
+      return vU.includes(UU)
     }
-    const jD = ["global", "perLobby", "none"]
+    const VU = ["global", "perLobby", "none"]
   },
-  39693: () => {},
-  8818: (DD, ED, aD) => {
-    aD.d(ED, {
-      B: () => ID,
-      D: () => yD,
-      d: () => vD,
-      f: () => TD,
-      j: () => cD,
-      n: () => FD,
-      p: () => uD,
-      t: () => mD,
-      w: () => kD,
-      y: () => sD
+  39949: () => {},
+  8907: (UU, pU, aU) => {
+    aU.d(pU, {
+      B: () => nU,
+      d: () => HU,
+      e: () => dU,
+      i: () => EU,
+      k: () => VU,
+      l: () => AU,
+      m: () => cU,
+      q: () => XU,
+      u: () => DU,
+      x: () => vU
     });
-    const cD = 5;
+    const EU = 5;
 
-    function mD(DD) {
-      return DD === cD
+    function cU(UU) {
+      return UU === EU
     }
 
-    function kD(DD) {
-      return [...DD.features]
+    function XU(UU) {
+      return [...UU.features]
     }
-    const TD = 262144,
-      vD = 256,
-      nD = 256;
+    const dU = 262144,
+      HU = 256,
+      sU = 256;
 
-    function sD(DD) {
-      if ("object" !== typeof DD || null === DD || Array.isArray(DD)) return "The pack has no files.";
-      const ED = [];
-      for (const [aD, cD] of Object.entries(DD)) {
-        if ("string" !== typeof cD) return `${aD} isn't text.`;
-        ED.push({
-          path: aD,
-          source: cD
+    function hU(UU) {
+      if (0 === UU.length) return "The pack has no .wgsl files.";
+      if (UU.length > HU) return `The pack has more than ${HU} .wgsl files.`;
+      const pU = new Set;
+      for (const {
+          path: aU
+        }
+        of UU) {
+        const UU = MU(aU);
+        if (null !== UU) return UU;
+        if (pU.has(aU)) return `The pack has two files at ${aU}.`;
+        pU.add(aU)
+      }
+      return nU(UU) > dU ? `The pack's .wgsl files are over ${dU/1024} KB in total.` : null
+    }
+
+    function DU(UU) {
+      if ("object" !== typeof UU || null === UU || Array.isArray(UU)) return "The pack has no files.";
+      const pU = [];
+      for (const [aU, EU] of Object.entries(UU)) {
+        if ("string" !== typeof EU) return `${aU} isn't text.`;
+        pU.push({
+          path: aU,
+          source: EU
         })
       }
-      return ED.sort(((DD, ED) => uD(DD.path, ED.path))),
-        function(DD) {
-          if (0 === DD.length) return "The pack has no .wgsl files.";
-          if (DD.length > vD) return `The pack has more than ${vD} .wgsl files.`;
-          const ED = new Set;
-          for (const {
-              path: aD
-            }
-            of DD) {
-            const DD = SD(aD);
-            if (null !== DD) return DD;
-            if (ED.has(aD)) return `The pack has two files at ${aD}.`;
-            ED.add(aD)
-          }
-          return yD(DD) > TD ? `The pack's .wgsl files are over ${TD/1024} KB in total.` : null
-        }(ED) ?? ED
+      return pU.sort(((UU, pU) => AU(UU.path, pU.path))), hU(pU) ?? pU
     }
 
-    function ID(DD) {
-      const ED = {};
-      for (const aD of DD) ED[aD.path] = aD.source;
-      return ED
+    function vU(UU) {
+      const pU = {};
+      for (const aU of UU) pU[aU.path] = aU.source;
+      return pU
     }
 
-    function uD(DD, ED) {
-      return DD < ED ? -1 : DD > ED ? 1 : 0
+    function AU(UU, pU) {
+      return UU < pU ? -1 : UU > pU ? 1 : 0
     }
 
-    function yD(DD) {
-      const ED = new TextEncoder;
-      let aD = 0;
+    function nU(UU) {
+      const pU = new TextEncoder;
+      let aU = 0;
       for (const {
-          source: cD
+          source: EU
         }
-        of DD) aD += ED.encode(cD).byteLength;
-      return aD
+        of UU) aU += pU.encode(EU).byteLength;
+      return aU
     }
 
-    function SD(DD) {
-      if (!DD.toLowerCase().endsWith(".wgsl")) return `${DD} isn't a .wgsl file.`;
-      if (DD.length > nD) return `A file path is over ${nD} characters.`;
-      if (DD.includes("\\") || /[\u0000-\u001f]/.test(DD)) return `${DD} isn't a valid file path.`;
-      return DD.split("/").some((DD => "" === DD || "." === DD || ".." === DD)) ? `${DD} isn't a valid file path.` : null
+    function MU(UU) {
+      if (!UU.toLowerCase().endsWith(".wgsl")) return `${UU} isn't a .wgsl file.`;
+      if (UU.length > sU) return `A file path is over ${sU} characters.`;
+      if (UU.includes("\\") || /[\u0000-\u001f]/.test(UU)) return `${UU} isn't a valid file path.`;
+      return UU.split("/").some((UU => "" === UU || "." === UU || ".." === UU)) ? `${UU} isn't a valid file path.` : null
     }
-    const CD = /^(.*)\[rot\[([1-4])$/;
+    const KU = /^(.*)\[rot\[([1-4])$/;
 
-    function FD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const cD = new Map;
-      ED.forEach(((DD, ED) => {
+    function VU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const EU = new Map;
+      pU.forEach(((UU, pU) => {
         let {
-          numAnimStates: aD,
-          animStartIdx: mD
-        } = DD;
-        for (let kD = 1; kD < aD; kD++) cD.set(mD + kD - 1, ED)
+          numAnimStates: aU,
+          animStartIdx: cU
+        } = UU;
+        for (let XU = 1; XU < aU; XU++) EU.set(cU + XU - 1, pU)
       }));
-      const mD = Object.entries(DD),
-        kD = new Map;
-      for (const [FD, jD] of mD) {
-        const DD = CD.exec(FD);
-        "1" === DD?.[2] && kD.set(DD[1], jD + 1)
+      const cU = Object.entries(UU),
+        XU = new Map;
+      for (const [MU, VU] of cU) {
+        const UU = KU.exec(MU);
+        "1" === UU?.[2] && XU.set(UU[1], VU + 1)
       }
-      const TD = DD => {
-          const ED = CD.exec(DD);
-          return ED && kD.has(ED[1]) ? {
-            root: ED[1],
-            rotation: Number(ED[2]) - 1
+      const dU = UU => {
+          const pU = KU.exec(UU);
+          return pU && XU.has(pU[1]) ? {
+            root: pU[1],
+            rotation: Number(pU[2]) - 1
           } : null
         },
-        vD = new Set(mD.map((DD => {
-          let [ED] = DD;
-          return TD(ED)?.root ?? ED
+        HU = new Set(cU.map((UU => {
+          let [pU] = UU;
+          return dU(pU)?.root ?? pU
         }))),
-        nD = (DD, aD) => {
-          const cD = DD.replace(/_?0$/, "");
-          return (ED[aD]?.numAnimStates ?? 0) > 1 && !vD.has(cD) ? cD : DD
+        sU = (UU, aU) => {
+          const EU = UU.replace(/_?0$/, "");
+          return (pU[aU]?.numAnimStates ?? 0) > 1 && !HU.has(EU) ? EU : UU
         },
-        sD = new Map;
-      for (const [CD, FD] of mD) sD.set(FD, nD(TD(CD)?.root ?? CD, FD));
-      const ID = mD.reduce(((DD, ED) => {
-          let [, aD] = ED;
-          return Math.max(DD, aD + 1)
+        hU = new Map;
+      for (const [MU, KU] of cU) hU.set(KU, sU(dU(MU)?.root ?? MU, KU));
+      const DU = cU.reduce(((UU, pU) => {
+          let [, aU] = pU;
+          return Math.max(UU, aU + 1)
         }), 0),
-        uD = Array.from({
-          length: ID
-        }, ((DD, ED) => ({
-          id: ED + 1,
+        vU = Array.from({
+          length: DU
+        }, ((UU, pU) => ({
+          id: pU + 1,
           rotation: 0
         }))),
-        yD = new Map,
-        SD = new Map;
-      for (const [CD, FD] of mD) {
-        const DD = TD(CD),
-          ED = cD.get(FD);
-        if (void 0 !== ED) {
-          const aD = sD.get(ED);
-          SD.set(CD, {
-            name: CD,
-            texture: aD,
+        AU = new Map,
+        nU = new Map;
+      for (const [MU, KU] of cU) {
+        const UU = dU(MU),
+          pU = EU.get(KU);
+        if (void 0 !== pU) {
+          const aU = hU.get(pU);
+          nU.set(MU, {
+            name: MU,
+            texture: aU,
             kind: "frame"
-          }), DD && !SD.has(DD.root) && SD.set(DD.root, {
-            name: DD.root,
-            texture: aD,
+          }), UU && !nU.has(UU.root) && nU.set(UU.root, {
+            name: UU.root,
+            texture: aU,
             kind: "frame"
           });
           continue
         }
-        const aD = sD.get(FD),
-          mD = DD?.root ?? CD;
-        if (aD !== mD && SD.set(mD, {
-            name: mD,
-            texture: aD,
+        const aU = hU.get(KU),
+          cU = UU?.root ?? MU;
+        if (aU !== cU && nU.set(cU, {
+            name: cU,
+            texture: aU,
             kind: "frame"
-          }), DD) {
-          const ED = kD.get(DD.root);
-          uD[FD] = {
-            id: ED,
-            rotation: DD.rotation
-          }, yD.set(aD, ED), SD.set(CD, {
-            name: CD,
-            texture: aD,
+          }), UU) {
+          const pU = XU.get(UU.root);
+          vU[KU] = {
+            id: pU,
+            rotation: UU.rotation
+          }, AU.set(aU, pU), nU.set(MU, {
+            name: MU,
+            texture: aU,
             kind: "rotation"
           })
-        } else yD.set(aD, FD + 1)
+        } else AU.set(aU, KU + 1)
       }
-      for (const CD of yD.keys()) SD.delete(CD);
-      for (const [CD, FD] of aD) {
-        const DD = yD.get(FD);
-        void 0 === DD || yD.has(CD) || (yD.set(CD, DD), SD.delete(CD))
+      for (const MU of AU.keys()) nU.delete(MU);
+      for (const [MU, KU] of aU) {
+        const UU = AU.get(KU);
+        void 0 === UU || AU.has(MU) || (AU.set(MU, UU), nU.delete(MU))
       }
       return {
-        named: [...yD].sort(((DD, ED) => {
-          let [aD] = DD, [cD] = ED;
-          return aD < cD ? -1 : aD > cD ? 1 : 0
-        })).map((DD => {
-          let [ED, aD] = DD;
+        named: [...AU].sort(((UU, pU) => {
+          let [aU] = UU, [EU] = pU;
+          return aU < EU ? -1 : aU > EU ? 1 : 0
+        })).map((UU => {
+          let [pU, aU] = UU;
           return {
-            name: ED,
-            id: aD
+            name: pU,
+            id: aU
           }
         })),
-        aliases: [...SD.values()],
-        layers: uD
+        aliases: [...nU.values()],
+        layers: vU
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

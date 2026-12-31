@@ -1,257 +1,1406 @@
 export const id = 293;
 export const ids = [293];
 export const modules = {
-  39771: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      MAX_BLOCK_ID: () => am,
-      armourReductionOf: () => im,
-      clipSizeOf: () => Mm,
-      creativeAltNames: () => yx,
-      creativeCategoryOf: () => Xx,
-      creativeItemCategories: () => Ym,
-      creativeItemCategoryIcons: () => cm,
-      creativeItemIds: () => xx,
-      dashImpulseOf: () => Wm,
-      descriptionOf: () => Bm,
-      displayNameOf: () => Em,
-      dropsNothing: () => zm,
-      enchantmentPerksOf: () => Hm,
-      gunTypeOf: () => qm,
-      harvestsNullLevelOf: () => Lm,
-      isDevOnlyItem: () => Yx,
-      itemIsDisabled: () => cx,
-      itemTypeNameOf: () => lm,
-      itemTypeOf: () => pm,
-      orderCreativeTabIdxs: () => ax,
-      rootMetaDescOf: () => Rm,
-      scopeTypeOf: () => jm,
-      showInCreativeInvenOf: () => vx,
-      showOnlyInCreativeCategory: () => gx,
-      showOnlyInCreativeSearch: () => nx,
-      showsAimingUi: () => Cm
+  40240: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      e: () => sU,
+      g: () => vU,
+      k: () => DU,
+      l: () => hU
     });
-    const am = 13186,
-      Xm = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$Gb</Nb<T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('[K2GY'///////////////c[%C1C3c4c$c*C'C9c(C-c0c,C+c.C9c(C'[-C$F$&2+O$.7>63:O$.+TO5%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333Ua5'JH;%KH;%%%%%%%%%'E8N7%IC%Y8]X%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%bX%'''''''ZQ%'%)%%)&)&)%'%%%%%%JK;)%Oa:2^,T,%%%[-%%%%%%%%%%%_E:+`E:(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%HF;%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-WL:%ZO;+S$EN;%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%PM:%%%%%C[:+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%ZK8--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++UJ;%%%%%%HI;IU$C$C$C$SO$RN$C$C$S[9%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%LK?QX(%%%%%%%%%%%%%%%%",
-      Om = "O]<%%%%%UF%%%%%'%%%%3%%%%'%%%%'%%%%HH%+-+-D$+-+-D$+-+-D$+-+-%%'%&T$55W/+++++++++5MV$%%%%ZL$)&[$&3Z$&[$>.'/'>3?.Z1'%4'$_a<bP=]2:9/@%'%+OX$VH$%IO$1+-%'%%(B%%%%M$1+-%'%%(B%%%%M$1+-%'%%(B%%%%M$1+-%'%%(B%%%%C$%'%&)%'%&)%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&+%+-%%%%%%%'%&Xc$6,7I%7,D$,M%V%G$Y$2R$I%)-]&KD$J@[K$P.%E$%B+%)41(1(+49$(2=++%)41(1(+49$(2=aZ$%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%",
-      nm = "S-$SW$$R&$bN2$GY'$/$/$/$/$/$/$/$/$/$/$/$/$/$/$/$`b&$MU$$]D9$+$QQ7$)$'$)$4$)$X*$I6$-$%$%$JE:$`E:$%%%$]5$b7$ZI=$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$Wa9$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$IY%$'%'$/%VN?$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$KC6$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$JC:$W'$%$%$%$%$%$%$%$5$%$%$^F;'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$HF;$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$WQ:%%%S@&%'%'%'%'%%cV9$C$$C$$C$$SO$$RN$$C$$C$$W[9%/%",
-      gm = "Crafting Table|Cauldron|Sign|One-Way Glass|Green One-Way Glass|White One-Way Glass|Light Gray One-Way Glass|Gray One-Way Glass|Black One-Way Glass|Brown One-Way Glass|Red One-Way Glass|Orange One-Way Glass|Yellow One-Way Glass|Lime One-Way Glass|Cyan One-Way Glass|Light Blue One-Way Glass|Blue One-Way Glass|Purple One-Way Glass|Magenta One-Way Glass|Pink One-Way Glass|Bowl Of Cranberries|Root Flounder Fish|Gray Directional Arrow|Light Gray Directional Arrow|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Cop Car|Race Car|Formula 1 Car|Pickup Truck|Motorbike|Bike|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Red Generator Spawn Block|Blue Generator Spawn Block|Lime Generator Spawn Block|Yellow Generator Spawn Block|Cyan Generator Spawn Block|White Generator Spawn Block|Pink Generator Spawn Block|Gray Generator Spawn Block|Diamond Generator Spawn Block|Moonstone Generator Spawn Block|Ore Generator Spawn Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
-      Ym = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
-      cm = {
-        building: "Stone Bricks",
-        colours: "Magenta Wool",
-        nature: "Grass Block",
-        decoration: "Lantern",
-        utility: "Workbench",
-        tools: "Iron Pickaxe",
-        combat: "Iron Sword",
-        food: "Apple",
-        mobs: "Pig Spawn Orb",
-        materials: "Iron Bar",
-        worldTools: "Code Block"
-      };
-    var Km = Qm(6955),
-      ym = Qm(6959);
-    const em = Object.freeze([]);
+    const EU = 4096;
+    let cU = null;
+    const XU = new Set;
 
-    function Fm(mm) {
-      let xm = null;
-      return Qm => {
-        var am;
-        return xm ??= (0, ym.D)(mm, 14759), null !== (am = xm[Qm]) && void 0 !== am ? am : 0
+    function dU() {
+      return null !== cU
+    }
+
+    function HU(UU) {
+      return Math.max(2, 2 * Math.round(UU / 2))
+    }
+
+    function sU(UU, pU, aU) {
+      const XU = {
+          width: UU.canvas.width,
+          height: UU.canvas.height
+        },
+        dU = Math.min(UU.maxTextureSize, EU) / Math.max(XU.width, XU.height),
+        sU = Math.max(1, Math.min(aU / Math.min(XU.width, XU.height), dU)),
+        hU = {
+          width: HU(XU.width * sU),
+          height: HU(XU.height * sU)
+        };
+      return cU = () => {
+        pU > 0 && UU.resize(hU.width, hU.height, hU.width / pU)
+      }, hU.width === XU.width && hU.height === XU.height || cU(), hU
+    }
+
+    function hU() {
+      var UU;
+      return null === (UU = cU) || void 0 === UU || UU(), null !== cU
+    }
+
+    function DU() {
+      if (null !== cU) {
+        cU = null;
+        for (const UU of XU) UU()
       }
     }
 
-    function bm(mm, xm, Qm) {
-      const am = Fm(mm);
-      let Xm = null,
-        Om = [];
-      return mm => {
-        const nm = am(mm);
-        if (0 !== nm) return null === Xm && (Xm = xm.split(ym.v), Om = new Array(Xm.length)), Om[nm - 1] ??= Qm(Xm[nm - 1])
+    function vU(UU) {
+      return XU.add(UU), () => {
+        XU.delete(UU)
       }
     }
-
-    function Vm(mm) {
-      return mm
-    }
-
-    function Dm(mm) {
-      return mm === ym.d ? null : (0, ym.F)(mm)
-    }
-    const um = bm("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,C$$,R($aS+'$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##Y$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', Dm),
-      Pm = bm("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$*T+$*($&TM%$b(#-$b(3I($bV%3,R-#%$+##$#5+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%9<#$########[%#$#$7###'#/$###$##/$##%$#E$#B#E$#B#E$#B#E$#B%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AM%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###4#5#6#7#84'?#b&#c&#C'#D'#E'#F'$###4#5#6#7#84'?#b&#c&#C'#D'#E'#F'$#W'#4#5#6#7#84'?#b&#c&#C'#D'#E'#F'$#W'#4#5#6#7#84'?#b&#c&#C'#D'#E'#F'$1X'#73?#b&#c&#D'#E'#F'#D'$'W'#73?#b&#c&#D'#E'#F'#D'$'W'#73?#b&#c&#D'#E'#F'#D'$'X'#73?#b&#c&#D'#E'#F'#D'$,#W&$#######Z'#['#]'#Z'#['#]'#Z'#['#]'#Z'#['#]'#Z'#['#]'#Z'#['#]'#Z'#['#]'#Z'#['#]'#7b$$+#+$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|colouredOneWayGlassDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", Dm),
-      tm = new Map,
-      Jm = new Map;
-    let Am = -1;
-
-    function Zm(mm, xm, Qm) {
-      Am !== (0, Km.j)() && (Am = (0, Km.j)(), tm.clear(), Jm.clear());
-      let am = mm.get(xm);
-      return void 0 === am && (am = Qm(), void 0 !== am && mm.set(xm, am)), am
-    }
-    const km = bm("_$E`/###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$I%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", Vm),
-      om = bm("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%I'$b-%5$)%^D%$IV%%YH&$b7%^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(I%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", Vm),
-      Sm = bm(".KM0#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
-      Tm = bm("&Da/#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
-      rm = bm("$Vb0#######%#$J&($<($<($<($A($7($7($7(", "18|20|22|25|28", Number),
-      dm = bm(">KM0#%#)$)%9$", "none|sniper", Vm),
-      sm = bm("*KM0#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", Vm),
-      Gm = Fm("]%aF0#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
-      fm = Fm("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$.G)$"),
-      hm = bm("$X`/#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (mm => "" === mm ? null : Number(mm))),
-      Um = bm("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$$]+$$CN%$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$$'$0Lc$#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (mm => mm.split(ym.o).join(ym.v))),
-      Nm = bm(",E`/####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (mm => Object.freeze(mm.split(",")))),
-      wm = bm(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*$V*%$MD$%$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$A&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$Y:&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&<Q^$#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-$C',$2,$#,$#,$#,$#,$#,$#,$#,", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", Vm),
-      Im = bm("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'EL(%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#$[-*", "6|2|8|10|17|9|32", Number);
-
-    function Em(mm) {
-      const xm = um(mm);
-      return null !== xm ? xm : Zm(tm, mm, (() => {
-        const xm = (0, Km.f)(mm);
-        return void 0 === xm ? void 0 : (0, ym.J)(xm)
-      }))
-    }
-
-    function Bm(mm) {
-      const xm = Pm(mm);
-      return null !== xm ? xm : Zm(Jm, mm, (() => {
-        var xm;
-        return null !== (xm = (0, ym.G)(Em(mm))) && void 0 !== xm ? xm : void 0
-      }))
-    }
-
-    function pm(mm) {
-      return km(mm)
-    }
-
-    function lm(mm) {
-      return om(mm)
-    }
-
-    function Mm(mm) {
-      return Sm(mm)
-    }
-
-    function im(mm) {
-      return Tm(mm)
-    }
-
-    function Wm(mm) {
-      return rm(mm)
-    }
-
-    function jm(mm) {
-      return dm(mm)
-    }
-
-    function qm(mm) {
-      return sm(mm)
-    }
-
-    function zm(mm) {
-      return 0 !== fm(mm)
-    }
-
-    function Lm(mm) {
-      return hm(mm)
-    }
-
-    function Cm(mm) {
-      return 0 !== Gm(mm)
-    }
-
-    function Rm(mm) {
-      const xm = Um(mm);
-      if (void 0 === xm || xm.startsWith(ym.r)) return null === xm || void 0 === xm ? void 0 : xm.slice(ym.r.length);
-      const Qm = (0, Km.f)(mm);
-      return void 0 === Qm ? void 0 : `${Qm}${ym.v}${xm}`
-    }
-
-    function Hm(mm) {
-      var xm;
-      return null !== (xm = Nm(mm)) && void 0 !== xm ? xm : em
-    }
-    let mx = null;
-
-    function xx() {
-      if (null === mx) {
-        const mm = [],
-          xm = new ym.y(Xm);
-        let Qm = 0;
-        for (; !xm.done;) Qm += (0, ym.M)(xm.next()), mm.push(Qm);
-        mx = Object.freeze(mm)
+  },
+  40229: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => XU,
+      e: () => cU,
+      i: () => EU
+    });
+    const EU = 64,
+      cU = 1e6;
+    class XU {
+      constructor() {
+        this.timedTotal = 0, this.usTotal = 0, this.primed = !1, this.timed = 0, this.us = 0
       }
-      return mx
+      read(UU, pU) {
+        const aU = UU - this.timedTotal >>> 0,
+          XU = pU - this.usTotal >>> 0,
+          dU = this.primed;
+        return this.timedTotal = UU, this.usTotal = pU, this.primed = !0, !(!dU || aU > EU || XU > aU * cU) && (this.timed = aU, this.us = XU, !0)
+      }
+      reset() {
+        this.primed = !1
+      }
     }
-    let Qx = null;
+  },
+  40223: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => mp,
+      f: () => fa,
+      h: () => ka,
+      l: () => ya,
+      m: () => za,
+      p: () => ga,
+      s: () => oa,
+      w: () => Ja,
+      x: () => wa,
+      z: () => Va,
+      A: () => ra,
+      B: () => Ta,
+      C: () => qa,
+      G: () => ma,
+      K: () => Wa
+    });
+    var EU = aU(996),
+      cU = aU(28),
+      XU = aU(106),
+      dU = aU(2231),
+      HU = aU(7088),
+      sU = aU(6806),
+      hU = aU(6815),
+      DU = aU(6797),
+      vU = aU(6803);
+    aU(3934), aU(2994);
+    let AU = null;
 
-    function ax(mm) {
-      const xm = xx(),
-        Qm = function() {
-          if (null === Qx) {
-            const mm = new Map,
-              xm = new ym.y(Om);
-            let Qm = 0;
-            for (; !xm.done;) Qm += (0, ym.M)(xm.next()), mm.set(Qm, mm.size);
-            Qx = mm
-          }
-          return Qx
-        }();
-      return mm.some((mm => Qm.has(xm[mm]))) ? mm.sort(((mm, am) => {
-        var Xm, Om;
-        return (null !== (Xm = Qm.get(xm[mm])) && void 0 !== Xm ? Xm : 0) - (null !== (Om = Qm.get(xm[am])) && void 0 !== Om ? Om : 0)
-      })) : mm
-    }
-
-    function Xx(mm) {
-      return wm(mm)
-    }
-
-    function Ox(mm, xm) {
-      var Qm;
-      return 0 !== ((null !== (Qm = Im(mm)) && void 0 !== Qm ? Qm : 0) & xm)
-    }
-
-    function nx(mm) {
-      return Ox(mm, ym.b.OnlyInSearch)
-    }
-
-    function gx(mm) {
-      return Ox(mm, ym.b.OnlyInCategory)
-    }
-
-    function Yx(mm) {
-      return Ox(mm, ym.b.DevOnly)
-    }
-
-    function vx(mm) {
-      return !Ox(mm, ym.b.HiddenByDefault) && void 0
+    function nU() {
+      return null !== AU && !(0, XU.isMobile)()
     }
 
-    function cx(mm, xm, Qm, am) {
-      var Xm;
-      const Om = null !== (Xm = Im(mm)) && void 0 !== Xm ? Xm : 0;
-      return 0 !== (Om & ym.b.DisabledInPublicLobbies) && xm || 0 !== (Om & ym.b.DisabledInProduction) && !0 || !Qm || !am && 0 !== (Om & ym.b.DevOnly)
+    function MU(UU) {
+      return nU() ? AU ? (0, vU.o)(UU) : (0, sU.J)(UU) : null
     }
-    let Kx = null;
-
-    function yx() {
-      if (null === Kx) {
-        const mm = gm.split(ym.v),
-          xm = new Map,
-          Qm = new ym.y(nm);
-        let am = 0,
-          Xm = 0;
-        for (; !Qm.done;) {
-          am += (0, ym.M)(Qm.next());
-          const Om = Qm.next();
-          xm.set(am, Object.freeze(mm.slice(Xm, Xm + Om))), Xm += Om
+    var KU = aU(6820),
+      VU = aU(6837),
+      bU = aU(43);
+    class CU {
+      constructor() {
+        this.windows = 0, this.fpsSum = 0, this.masked = !1, this.clean = 0, this.cleanFpsSum = 0, this.minFps = 1 / 0, this.cleanMinFps = 1 / 0, this.gpuTimed = 0, this.gpuUs = 0, this.held = 0, this.mainMs = 0, this.mainSpanMs = 0, this.cleanMainMs = 0, this.cleanMainSpanMs = 0
+      }
+      add(UU, pU, aU) {
+        this.windows += pU, this.fpsSum += UU * pU, this.minFps = Math.min(this.minFps, UU), this.masked ||= aU.masked, aU.masked || (this.clean += pU, this.cleanFpsSum += UU * pU, this.cleanMinFps = Math.min(this.cleanMinFps, UU)), this.held += aU.held, this.mainMs += aU.mainMs, this.mainSpanMs += aU.mainSpanMs, aU.masked || (this.gpuTimed += aU.gpuTimed, this.gpuUs += aU.gpuUs, this.cleanMainMs += aU.mainMs, this.cleanMainSpanMs += aU.mainSpanMs)
+      }
+      fps() {
+        return this.clean > 0 ? this.cleanFpsSum / this.clean : this.fpsSum / this.windows
+      }
+      slowestFps() {
+        return this.clean > 0 ? this.cleanMinFps : this.minFps
+      }
+      gpuBusy(UU) {
+        return this.gpuTimed >= hU.d.gpuBoundStep.minGpuFrames ? Math.floor(this.gpuUs / this.gpuTimed / 1e6 * UU * 100) / 100 : null
+      }
+      cause(UU) {
+        const [pU, aU] = this.cleanMainSpanMs > 0 ? [this.cleanMainMs, this.cleanMainSpanMs] : [this.mainMs, this.mainSpanMs];
+        return {
+          gpuBusy: this.gpuBusy(UU),
+          gpuTimed: this.gpuTimed,
+          mainShare: aU > 0 ? Math.round(100 * Math.min(1, pU / aU)) / 100 : null,
+          heldFrames: this.held
         }
-        Kx = xm
       }
-      return Kx
+      reset() {
+        this.windows = 0, this.fpsSum = 0, this.masked = !1, this.clean = 0, this.cleanFpsSum = 0, this.minFps = 1 / 0, this.cleanMinFps = 1 / 0, this.gpuTimed = 0, this.gpuUs = 0, this.held = 0, this.mainMs = 0, this.mainSpanMs = 0, this.cleanMainMs = 0, this.cleanMainSpanMs = 0
+      }
+    }
+    const {
+      windows: rU,
+      target: TU,
+      stepDown: fU,
+      stepUp: WU,
+      noGain: qU,
+      probe: lU,
+      gpuBoundStep: RU
+    } = hU.d, FU = 1e3 / 60 * 1.08, PU = 1e3 / 55, IU = 1e3 / 45, ZU = 1e3 / 30 * .92, xU = 1e3 / 30 * 1.08;
+    class zU {
+      constructor() {
+        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
+      }
+      frame(UU, pU) {
+        const aU = UU - this.lastMs;
+        this.lastMs = UU;
+        const EU = BU(aU);
+        0 === EU && 2 === this.runBand && pU && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), EU !== this.runBand && (this.runBand = EU, this.runLength = 0), EU < 0 || ++this.runLength < 3 || (0 === EU ? this.votes60++ : 1 === EU ? (this.votesMid++, this.sumMidMs += aU) : (this.votes30++, pU && this.steadyVotes30++))
+      }
+      hz() {
+        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
+      }
+    }
+
+    function BU(UU) {
+      return UU <= 0 || UU > 100 ? -1 : UU <= FU ? 0 : UU >= PU && UU <= IU ? 1 : UU >= ZU && UU <= xU ? 2 : -1
+    }
+
+    function uU(UU, pU, aU) {
+      const {
+        fast: EU,
+        masked: cU,
+        longFrame: XU,
+        paced: dU
+      } = UU;
+      return !XU && (EU && !dU || pU) ? cU && !aU ? "hold" : "rise" : cU ? UU.dropping ? "break" : "hold" : (XU ? EU || pU : EU && !aU) ? "hold" : "break"
+    }
+    const YU = rU.windowMs,
+      NU = rU.settleMs,
+      LU = rU.graceMs,
+      GU = rU.minIntervals,
+      SU = 1e3 * GU / YU,
+      iU = Math.floor(1e4 / YU),
+      jU = qU.backoffMs,
+      eU = qU.maxMs;
+
+    function QU(UU, pU) {
+      return pU > 0 ? Math.round(UU / pU * 1e3) / 1e3 : 0
+    }
+    class tU {
+      constructor(UU, pU) {
+        let {
+          lowest: aU,
+          startStep: EU = 0,
+          noGain: cU = null,
+          storesNoGain: XU = !0,
+          upWait: dU = null,
+          probeShare: HU = 0,
+          fpsCap: sU = null,
+          gpuBoundRung: hU = null,
+          gpuBoundOnly: DU = !1,
+          causeStep: vU = null,
+          refresh: AU = new zU
+        } = pU;
+        this.hooks = UU, this.step = void 0, this.lowest = void 0, this.held = !1, this.phase = {
+          kind: "watch"
+        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = new CU, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(lU.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = void 0, this.gpuBoundRung = void 0, this.gpuBoundOnly = void 0, this.causeStep = void 0, this.slowReported = !1, this.windowGpuTimed = 0, this.windowGpuUs = 0, this.windowMainMs = 0, this.rungSlow = new CU, this.recheckUntilMs = 0, this.recheckBackoffMs = 0, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.slowMainMs = 0, this.pendingMainMs = 0, this.ownMainMs = 0, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.refresh = AU, this.gpuBoundRung = null !== hU && void 0 !== hU ? hU : -1, this.gpuBoundOnly = DU, this.causeStep = null !== vU && void 0 !== vU ? vU : -1, this.maxFps = Math.min(TU.maxFps, null !== sU && void 0 !== sU ? sU : TU.maxFps), this.lastTargetFps = this.maxFps, this.lowest = aU, this.probeShare = HU, this.step = Math.min(EU, aU), this.storesNoGain = XU, this.noGain = XU ? cU : null, this.climbing = this.step > 0;
+        const nU = aU + 1;
+        this.downUntilMs = new Array(nU).fill(0), this.downBackoffMs = new Array(nU).fill(0), this.noGainFps = new Array(nU).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(nU).fill(0), this.lenientUpFps = new Array(nU).fill(0), this.lenientUpAtMs = new Array(nU).fill(0), this.upFailures = new Array(nU).fill(0), this.upUntilMs = new Array(nU).fill(0), this.probeFailures = new Array(nU).fill(0), this.probeUntilMs = new Array(nU).fill(0), null !== dU && dU.step >= 0 && dU.step < nU && (this.upUntilMs[dU.step] = dU.untilMs)
+      }
+      currentStep() {
+        return this.step
+      }
+      hold() {
+        this.held = !0
+      }
+      lastTarget() {
+        return this.lastTargetFps
+      }
+      wantsCause() {
+        return this.causeStep >= 0 || this.gpuBoundRung >= 0
+      }
+      gpuFrames(UU, pU) {
+        this.windowGpuTimed += UU, this.windowGpuUs += pU
+      }
+      mainWork(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.wantsCause() && (pU ? this.ownMainMs += UU : this.pendingMainMs += UU)
+      }
+      frame(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this.windowMainMs += this.pendingMainMs, this.slowMainMs += this.pendingMainMs, this.pendingMainMs = this.ownMainMs, this.ownMainMs = 0, this.refresh.frame(UU, aU && !EU), !aU) return void this.leave(UU);
+        const cU = UU - this.lastFrameMs,
+          XU = this.resizeStall(UU);
+        if (cU > 2e3 && !XU && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = UU, this.quietUntilMs = Math.max(this.quietUntilMs, UU + LU), this.graceUntilMs = UU + LU, this.windowStartMs = -1, void(this.slowStartMs = -1);
+        cU > 500 && (this.hitch(UU), XU && (this.slowStartMs = -1)), this.lastFrameMs = UU, UU >= this.quietUntilMs && this.countWindow(UU, pU, EU) || pU && UU >= this.graceUntilMs && this.countSlow(UU, EU)
+      }
+      countWindow(UU, pU, aU) {
+        if (this.windowStartMs < 0) return !!pU && (this.windowStartMs = UU, this.lastDrawnMs = UU, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = aU, this.windowGpuTimed = 0, this.windowGpuUs = 0, this.windowMainMs = 0, !1);
+        if (this.windowMasked ||= aU, !pU) return this.windowHeld++, !1;
+        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, UU - this.lastDrawnMs), this.lastDrawnMs = UU;
+        const EU = UU - this.windowStartMs;
+        if (EU < YU) return !1;
+        const cU = this.windowIntervals,
+          XU = 1e3 * cU / EU,
+          dU = this.windowHeld,
+          HU = this.windowMaxIntervalMs,
+          sU = this.windowMasked;
+        if (this.windowStartMs = -1, cU < GU) return !1;
+        this.slowStartMs = -1;
+        const hU = this.targetFps();
+        return this.decide(XU, 1, {
+          fast: XU >= hU * TU.cleanShare,
+          dropping: XU < hU * TU.dropShare,
+          masked: sU,
+          longFrame: HU > TU.cleanMaxIntervalMs,
+          paced: dU > TU.maxHeldFrames && XU < .999 * hU,
+          gpuTimed: this.windowGpuTimed,
+          gpuUs: this.windowGpuUs,
+          held: dU,
+          mainMs: this.windowMainMs,
+          mainSpanMs: this.wantsCause() ? EU : 0
+        }, UU), !0
+      }
+      targetFps() {
+        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
+      }
+      countSlow(UU, pU) {
+        if (this.slowStartMs < 0) return this.slowStartMs = UU, this.slowIntervals = 0, this.slowMasked = pU, void(this.slowMainMs = 0);
+        this.slowMasked ||= pU, this.slowIntervals++;
+        const aU = UU - this.slowStartMs;
+        if (aU < 1e4) return;
+        const EU = 1e3 * this.slowIntervals / aU,
+          cU = this.slowMasked,
+          XU = this.slowMainMs;
+        this.slowStartMs = -1, this.countSlow(UU, pU), EU < SU && (this.windowStartMs = -1, this.decide(EU, iU, {
+          fast: !1,
+          dropping: !0,
+          masked: cU,
+          longFrame: !1,
+          paced: !1,
+          gpuTimed: 0,
+          gpuUs: 0,
+          held: 0,
+          mainMs: XU,
+          mainSpanMs: this.wantsCause() ? aU : 0
+        }, UU))
+      }
+      resizeStall(UU) {
+        return this.lastFrameMs - this.resizedMs <= NU && UU - this.lastFrameMs <= 15e3
+      }
+      paused(UU) {
+        this.refresh.frame(UU, !1), UU - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, UU + LU), this.graceUntilMs = UU + LU), this.lastFrameMs = UU, this.slowStartMs = -1, this.pendingMainMs = 0, this.ownMainMs = 0, this.hitch(UU)
+      }
+      resized(UU) {
+        this.resizedMs = UU, this.hitch(UU)
+      }
+      hidden() {
+        this.leave(this.lastFrameMs)
+      }
+      leave(UU) {
+        this.wasMeasuring && (this.wasMeasuring = !1, this.left(UU))
+      }
+      hitch(UU) {
+        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, UU + NU)
+      }
+      left(UU) {
+        var pU, aU;
+        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.dropRun.reset(), this.rungSlow.reset();
+        const EU = this.phase;
+        "watch" !== EU.kind && (this.phase = {
+          kind: "watch"
+        }, "recheck" === EU.kind && (this.recheckUntilMs = Math.max(this.recheckUntilMs, UU + jU)), "down" !== EU.kind && "confirm" !== EU.kind || this.unjudgedDown(EU.from, UU), this.setStep(EU.from, 0, UU, "left"), "up" === EU.kind && (this.climbed = EU.fromClimbed)), null === (pU = (aU = this.hooks).stopped) || void 0 === pU || pU.call(aU)
+      }
+      unjudgedDown(UU, pU) {
+        this.downUntilMs[UU] = pU + jU, this.noGainFps[UU] = 0, 0 === UU && null !== this.noGain && (this.noGain = {
+          ...this.noGain,
+          untilMs: Math.min(this.noGain.untilMs, pU + jU)
+        })
+      }
+      decide(UU, pU, aU, EU) {
+        var cU, XU, dU, HU;
+        const {
+          dropping: sU,
+          masked: hU
+        } = aU;
+        128 === this.windows.length && this.windows.shift();
+        const DU = {
+          atMs: EU,
+          step: this.step,
+          fps: Math.round(10 * UU) / 10,
+          windows: pU,
+          masked: hU,
+          dropping: sU
+        };
+        this.windows.push(DU), null === (cU = (XU = this.hooks).window) || void 0 === cU || cU.call(XU, DU), this.decideFrom(UU, pU, aU, EU), null === (dU = (HU = this.hooks).decided) || void 0 === dU || dU.call(HU)
+      }
+      decideFrom(UU, pU, aU, EU) {
+        const {
+          dropping: cU,
+          masked: XU
+        } = aU, dU = this.phase;
+        switch (dU.kind) {
+          case "watch": {
+            if (this.held) return;
+            XU || 1 !== pU || (this.baseFps[this.baseNext] = UU, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
+            const dU = !cU && this.keptAfterDip(this.step) && UU >= this.keptFps[this.step] * WU.recoverGain;
+            return void this.watch(UU, pU, uU(aU, dU, !1), aU, EU)
+          }
+          case "down": {
+            const cU = dU.judged;
+            if (cU.add(UU, pU, aU), cU.windows < fU.judgeWindows) return;
+            const XU = cU.fps(),
+              HU = Math.min(cU.slowestFps(), dU.fromFps * fU.keepGain);
+            return void(dU.gpuBound ? this.judgeRung(dU, XU, HU, EU) : XU >= dU.fromFps * fU.keepGain ? this.keepDown(dU.from, dU.fromFps, XU, HU, EU) : this.noGainFrom(dU, XU, EU))
+          }
+          case "confirm": {
+            if (!this.judgingRungTrial(dU, UU, pU, aU, RU.confirmWindows, EU)) return;
+            const cU = dU.judged.fps(),
+              XU = {
+                ...dU.evidence,
+                afterGain: QU(dU.rungFps, cU)
+              };
+            return void(this.gpuBoundBarMet(dU.rungFps, cU) ? (this.setStep(dU.from + 1, dU.rungFps, EU, "down_kept", XU), this.keepDown(dU.from, dU.fromFps, dU.rungFps, dU.markFps, EU, !1)) : this.noGainFrom(dU, this.rungNoGainFps(dU.rungFps, dU.fromFps), EU, XU, "unconfirmed"))
+          }
+          case "recheck": {
+            if (!this.judgingRungTrial(dU, UU, pU, aU, RU.releaseTrialWindows, EU)) return;
+            const cU = dU.judged.fps(),
+              XU = {
+                gain: QU(cU, dU.rungFps),
+                afterGain: null,
+                ...dU.cause
+              };
+            if (cU >= dU.rungFps * RU.releaseShare) this.keptFps[dU.from] = 0, this.noGainFrom({
+              from: dU.from - 1,
+              fromFps: cU,
+              early: !1
+            }, dU.rungFps, EU, XU, "released");
+            else {
+              const UU = this.recheckBackoffMs;
+              this.recheckBackoffMs = 0 === UU ? jU : Math.min(2 * UU, eU), this.recheckUntilMs = EU + this.recheckBackoffMs, this.watchAt(dU.from), this.setStep(dU.from, cU, EU, "recheck_kept", XU)
+            }
+            return
+          }
+          case "up": {
+            const pU = this.keptAfterDip(dU.from),
+              HU = uU(aU, pU && !cU, !0);
+            if ("hold" === HU && (dU.maskedHolds += XU ? 1 : 0, ++dU.holds <= WU.trialHoldWindows)) return;
+            if ("rise" !== HU) return XU || "hold" === HU && dU.maskedHolds > 0 ? this.spoilTrial(dU, UU, EU) : this.failTrialOf(dU, UU, EU), void(this.climbed = dU.fromClimbed);
+            if (dU.fpsSum += UU, XU || (dU.cleanJudged++, dU.cleanFpsSum += UU), ++dU.judged >= WU.trialWindows) {
+              const aU = dU.cleanJudged > 0,
+                cU = aU ? dU.cleanFpsSum / dU.cleanJudged : dU.fpsSum / dU.judged;
+              if (pU && !this.probeBarMet(cU, dU.baseFps)) return aU ? this.failTrialOf(dU, UU, EU) : this.spoilTrial(dU, UU, EU), void(this.climbed = dU.fromClimbed);
+              this.watchAt(this.step), this.climbed = {
+                from: dU.from,
+                heldWindows: 0,
+                below: dU.fromClimbed
+              }, this.lenientUpFps[this.step] = pU ? dU.fpsSum / dU.judged : 0, this.lenientUpAtMs[this.step] = EU, this.record(EU, UU, "up_kept")
+            }
+            return
+          }
+        }
+      }
+      watch(UU, pU, aU, EU, cU) {
+        const {
+          dropping: XU,
+          masked: dU
+        } = EU, HU = this.climbed;
+        if (null !== HU && !XU && !dU && ++HU.heldWindows >= WU.heldWindows && (this.climbed = null, this.record(cU, UU, "held"), this.hooks.held(this.step)), XU ? this.dropRun.add(UU, pU, EU) : this.dropRun.reset(), "hold" !== aU && (this.cleanRun = "rise" === aU ? this.cleanRun + 1 : 0), XU ? this.probeQuiet = 0 : dU || this.probeQuiet++, this.step === this.gpuBoundRung && this.step > 0 && this.keptAfterDip(this.step) && this.recheckWhenSlow(UU, pU, EU, cU)) return;
+        const sU = null !== this.climbed ? WU : fU,
+          hU = this.dropRun;
+        if (hU.windows >= (hU.masked ? sU.maskedWindows : sU.dropWindows)) {
+          const pU = hU.fps(),
+            aU = hU.clean >= fU.dropWindows && pU < this.noGainFps[this.step] * qU.heavierShare,
+            EU = hU.cause(pU);
+          this.dropRun.reset();
+          const XU = this.climbed;
+          if (this.step !== this.causeStep || null !== XU || this.slowReported || (this.slowReported = !0, this.hooks.slow(EU)), null !== XU) this.failUp(this.step, XU.from, UU, cU), this.climbed = XU.below;
+          else if (this.step < this.lowest && (aU || this.waitOver(cU))) {
+            const UU = this.step + 1 === this.gpuBoundRung,
+              aU = UU ? this.rungBlock(EU) : null;
+            var DU;
+            if (null !== aU) return this.downUntilMs[this.step] = Math.max(this.downUntilMs[this.step], cU + RU.cpuBoundWaitMs), void((null === (DU = this.log.at(-1)) || void 0 === DU ? void 0 : DU.why) !== aU && this.setStep(this.step, pU, cU, aU, {
+              gain: null,
+              afterGain: null,
+              ...EU
+            }));
+            this.climbing = !1, this.phase = {
+              kind: "down",
+              from: this.step,
+              fromFps: pU,
+              early: !this.waitOver(cU),
+              judged: new CU,
+              gpuBound: UU,
+              cause: EU
+            }, this.setStep(this.step + 1, pU, cU, "down")
+          }
+          return
+        }
+        const vU = this.step - 1;
+        vU < 0 || cU < this.upUntilMs[vU] || (this.cleanRun >= (this.climbing ? WU.climbWindows : WU.cleanWindows) ? this.tryUp(UU, cU, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= lU.windows && this.baseCount > 0 && cU >= this.probeUntilMs[vU] && this.tryUp(UU, cU, "probe"))
+      }
+      rungBlock(UU) {
+        let {
+          mainShare: pU,
+          gpuBusy: aU
+        } = UU;
+        return null !== pU && pU >= RU.cpuBoundShare ? "cpu_bound" : this.gpuBoundOnly ? null === aU ? "gpu_unread" : aU < RU.gpuBusyShare ? "gpu_light" : null : null
+      }
+      tryUp(UU, pU, aU) {
+        const EU = this.probeShare > 0 ? this.baseMedian() : 0;
+        this.phase = {
+          kind: "up",
+          from: this.step,
+          judged: 0,
+          fpsSum: 0,
+          holds: 0,
+          maskedHolds: 0,
+          fromClimbed: this.climbed,
+          baseFps: EU,
+          probe: "probe" === aU,
+          cleanJudged: 0,
+          cleanFpsSum: 0
+        }, this.setStep(this.step - 1, UU, pU, aU)
+      }
+      judgeRung(UU, pU, aU, EU) {
+        const cU = {
+          gain: QU(pU, UU.fromFps),
+          afterGain: null,
+          ...UU.cause
+        };
+        if (!this.gpuBoundBarMet(pU, UU.fromFps)) return void this.noGainFrom(UU, this.rungNoGainFps(pU, UU.fromFps), EU, cU);
+        const {
+          from: XU,
+          fromFps: dU,
+          early: HU
+        } = UU;
+        this.watchAt(this.step), this.phase = {
+          kind: "confirm",
+          from: XU,
+          fromFps: dU,
+          early: HU,
+          rungFps: pU,
+          markFps: aU,
+          evidence: cU,
+          judged: new CU
+        }, this.setStep(XU, pU, EU, "confirm", cU)
+      }
+      rungNoGainFps(UU, pU) {
+        return Math.min(UU, pU * fU.keepGain)
+      }
+      judgingRungTrial(UU, pU, aU, EU, cU, XU) {
+        return aU === iU ? (this.spoilRungTrial(UU, pU, XU), !1) : (UU.judged.add(pU, aU, EU), !(UU.judged.windows < cU) && (0 !== UU.judged.clean || (this.spoilRungTrial(UU, pU, XU), !1)))
+      }
+      spoilRungTrial(UU, pU, aU) {
+        "confirm" === UU.kind ? this.unjudgedDown(UU.from, aU) : this.recheckUntilMs = Math.max(this.recheckUntilMs, aU + jU), this.watchAt(UU.from), this.setStep(UU.from, pU, aU, "spoiled")
+      }
+      gpuBoundBarMet(UU, pU) {
+        const {
+          keepGain: aU,
+          cleanShare: EU,
+          cleanKeepGain: cU
+        } = RU;
+        return UU >= pU * aU || UU >= this.lastTargetFps * EU && UU >= pU * cU
+      }
+      recheckWhenSlow(UU, pU, aU, EU) {
+        const cU = this.rungSlow;
+        if (!aU.dropping) return cU.reset(), !1;
+        if (cU.add(UU, pU, aU), cU.windows < RU.releaseDropWindows || EU < this.recheckUntilMs) return !1;
+        const XU = cU.fps(),
+          dU = this.step;
+        return this.watchAt(dU), this.phase = {
+          kind: "recheck",
+          from: dU,
+          rungFps: XU,
+          cause: cU.cause(XU),
+          judged: new CU
+        }, this.setStep(dU - 1, XU, EU, "recheck"), !0
+      }
+      probeBarMet(UU, pU) {
+        return 0 === this.probeShare || 0 === pU || UU >= Math.min(pU, this.lastTargetFps) * this.probeShare
+      }
+      baseMedian() {
+        const UU = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((UU, pU) => UU - pU)),
+          pU = UU.length >> 1;
+        return 0 === UU.length ? 0 : UU.length % 2 === 1 ? UU[pU] : (UU[pU - 1] + UU[pU]) / 2
+      }
+      waitOver(UU) {
+        return !(0 === this.step && null !== this.noGain && UU < this.noGain.untilMs) && UU >= this.downUntilMs[this.step]
+      }
+      keptAfterDip(UU) {
+        return this.keptFps[UU] > 0
+      }
+      keepDown(UU, pU, aU, EU, cU) {
+        let XU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        this.watchAt(this.step), this.keptFps[this.step] = EU;
+        const dU = this.lenientUpFps[UU];
+        dU > 0 && cU - this.lenientUpAtMs[UU] < WU.lenientFailMs && pU * WU.recoverGain >= dU && this.failTrial(UU, cU), this.downBackoffMs[UU] = 0, this.noGainFps[UU] = 0, this.step === this.gpuBoundRung && (this.recheckBackoffMs = 0, this.recheckUntilMs = 0), XU && this.record(cU, aU, "down_kept"), 0 === UU && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.pA(this.step)
+      }
+      noGainFrom(UU, pU, aU, EU) {
+        var cU, XU;
+        let {
+          from: dU,
+          fromFps: HU,
+          early: sU
+        } = UU, hU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "no_gain";
+        const DU = 0 === dU && this.storesNoGain,
+          vU = DU ? null !== (cU = null === (XU = this.noGain) || void 0 === XU ? void 0 : XU.backoffMs) && void 0 !== cU ? cU : 0 : this.downBackoffMs[dU],
+          AU = 0 === vU ? jU : sU ? vU : Math.min(2 * vU, eU),
+          nU = Math.max(HU, pU);
+        this.downBackoffMs[dU] = AU, this.downUntilMs[dU] = aU + AU, this.noGainFps[dU] = nU, DU && (this.noGain = {
+          untilMs: aU + AU,
+          backoffMs: AU,
+          fps: nU
+        }, this.hooks.noGain(this.noGain)), this.watchAt(dU), this.setStep(dU, pU, aU, hU, EU)
+      }
+      spoilTrial(UU, pU, aU) {
+        UU.probe && (this.probeUntilMs[this.step] = aU + WU.failWaitsMs[0]), this.watchAt(UU.from), this.setStep(UU.from, pU, aU, "spoiled")
+      }
+      failTrialOf(UU, pU, aU) {
+        if (!UU.probe) return void this.failUp(this.step, UU.from, pU, aU);
+        const EU = WU.failWaitsMs;
+        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = aU + EU[Math.min(++this.probeFailures[this.step], EU.length) - 1], this.watchAt(UU.from), this.setStep(UU.from, pU, aU, "up_failed")
+      }
+      failUp(UU, pU, aU, EU) {
+        this.failTrial(UU, EU), this.watchAt(pU), this.setStep(pU, aU, EU, "up_failed")
+      }
+      failTrial(UU, pU) {
+        this.climbing = !1, this.lenientUpFps[UU] = 0;
+        const aU = WU.failWaitsMs;
+        this.upUntilMs[UU] = pU + aU[Math.min(++this.upFailures[UU], aU.length) - 1], this.hooks.upFailed(UU)
+      }
+      watchAt(UU) {
+        this.phase = {
+          kind: "watch"
+        }, this.climbed = UU === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.dropRun.reset()
+      }
+      setStep(UU, pU, aU, EU, cU) {
+        const XU = UU !== this.step;
+        XU && (this.climbed = null, this.baseCount = 0, this.baseNext = 0, this.rungSlow.reset()), this.step = UU, this.record(aU, pU, EU, cU), XU ? (this.slowStartMs = -1, this.resized(aU), this.hooks.changed(UU, this.log[this.log.length - 1])) : void 0 !== cU && this.hooks.judged(this.log[this.log.length - 1])
+      }
+      record(UU, pU, aU, EU) {
+        64 === this.log.length && this.log.shift();
+        const cU = {
+          atMs: UU,
+          step: this.step,
+          fps: Math.round(10 * pU) / 10,
+          targetFps: Math.round(10 * this.lastTargetFps) / 10,
+          why: aU
+        };
+        void 0 !== EU && (cU.evidence = EU), this.log.push(cU)
+      }
+    }
+    var JU = aU(40229),
+      yU = aU(1007),
+      kU = aU(908);
+    const oU = ["target", "chosen", "stopped", "next_game"],
+      gU = ["confirm", "unconfirmed", "recheck", "recheck_kept", "released", "cpu_bound", "gpu_unread", "gpu_light"];
+    const mU = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+
+    function wU(UU) {
+      var pU;
+      const aU = Math.floor(UU + 1e-6),
+        EU = null !== (pU = mU[aU]) && void 0 !== pU ? pU : "many";
+      return UU - aU < .001 ? EU : `${EU} plus`
+    }
+
+    function OU(UU) {
+      let {
+        fps: pU,
+        targetFps: aU
+      } = UU;
+      if (null === pU || null === aU || aU <= 0) return "fps unread";
+      const {
+        cleanShare: EU,
+        dropShare: cU
+      } = hU.d.target;
+      return pU >= aU * EU ? "fps at target" : pU < aU * cU ? "fps dropping" : "fps near target"
+    }
+
+    function Up(UU) {
+      let {
+        dpr: pU,
+        displayScale: aU
+      } = UU;
+      return null === aU ? "display scale none" : Math.abs(pU - aU) < .001 ? "display scale same" : "display scale zoomed"
+    }
+
+    function pp(UU) {
+      const {
+        fromN: pU,
+        toN: aU,
+        why: EU,
+        fullscreen: cU,
+        iframe: XU
+      } = UU;
+      return [`pixel n ${wU(pU)} to ${wU(aU)}`, EU, OU(UU), Up(UU), "fullscreen " + (cU ? "yes" : "no"), "iframe " + (XU ? "yes" : "no")].join(", ")
+    }
+
+    function ap(UU) {
+      const pU = {
+        fromN: UU.fromN,
+        toN: UU.toN,
+        fromTarget: UU.fromTarget,
+        toTarget: UU.toTarget,
+        pixelScale: UU.pixelScale,
+        dpr: UU.dpr,
+        pageMinutes: Math.round(UU.pageMs / 6e4 * 100) / 100
+      };
+      null !== UU.fps && (pU.fps = UU.fps), null !== UU.targetFps && (pU.targetFps = UU.targetFps), null !== UU.displayScale && (pU.displayScale = UU.displayScale);
+      const aU = UU.evidence;
+      return void 0 !== aU && (null !== aU.gain && (pU.trialGain = aU.gain), pU.heldFrames = aU.heldFrames, pU.gpuTimed = aU.gpuTimed, null !== aU.mainShare && (pU.mainShare = aU.mainShare), null !== aU.afterGain && (pU.afterGain = aU.afterGain), null !== aU.gpuBusy && (pU.gpuBusy = aU.gpuBusy)), pU
+    }
+
+    function Ep(UU) {
+      return {
+        why: UU.why,
+        fps: null === UU.fps ? "unread" : "read",
+        displayScale: null === UU.displayScale ? "none" : "measured",
+        fullscreen: String(UU.fullscreen),
+        iframe: String(UU.iframe)
+      }
+    }
+
+    function cp() {
+      var UU, pU;
+      if ("undefined" === typeof document) return !1;
+      const aU = document;
+      return null !== (null !== (UU = null !== (pU = aU.fullscreenElement) && void 0 !== pU ? pU : aU.webkitFullscreenElement) && void 0 !== UU ? UU : null) || "function" === typeof window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches
+    }
+
+    function Xp(UU) {
+      var pU;
+      return {
+        ...UU,
+        dpr: (0, sU.m)(),
+        displayScale: null !== (pU = (0, yU.b)()) && void 0 !== pU ? pU : null,
+        fullscreen: cp(),
+        iframe: (0, kU.h)(),
+        pageMs: performance.now()
+      }
+    }
+    const dp = new class {
+      constructor() {
+        this.sent = new Set, this.governorSent = 0
+      }
+      take(UU) {
+        const pU = !oU.includes(UU) && !gU.includes(UU);
+        return !(this.sent.has(UU) || pU && this.governorSent >= 3) && (this.sent.add(UU), pU && this.governorSent++, !0)
+      }
+    };
+    var Hp = aU(40236);
+    const sp = 0,
+      hp = 1;
+    class Dp {
+      constructor(UU, pU, aU, EU) {
+        this.pA = UU, this.target = pU, this.now = aU, this.hooks = EU, this.held = !1, this.settled = !1, this.clean = 0, this.all = 0, this.run = 0, this.runClean = 0, this.trial = null, this.bad = 0
+      }
+      start(UU, pU) {
+        var aU, EU;
+        const cU = null !== (aU = null === (EU = this.pA) || void 0 === EU ? void 0 : EU.sharpness) && void 0 !== aU ? aU : "coarse_once";
+        !UU && pU && this.hooks.mark("coarse_once" === cU ? "steady_open_unpicked" : "coarse" === cU ? "steady_open_coarse" : "steady_open_sharp"), (UU || "coarse_once" !== cU) && this.hold(!0)
+      }
+      window(UU) {
+        let {
+          windows: pU,
+          masked: aU,
+          dropping: EU
+        } = UU;
+        const cU = aU ? 0 : pU;
+        this.held ? this.watchPick(cU, EU) : (this.all += pU, this.clean += cU, null === this.trial ? (this.run = EU ? this.run + pU : 0, this.runClean = EU ? this.runClean + cU : 0) : this.trial.clean += cU)
+      }
+      settle() {
+        this.held || null !== this.trial || (this.clean >= 40 && 0 === this.run ? this.pickSharp(!1) : this.all >= 120 && this.unread())
+      }
+      changed(UU) {
+        if (this.held) return;
+        if ("down" === UU) return void(this.trial = {
+          clean: 0,
+          runRead: this.runClean >= 2
+        });
+        const pU = this.trialRead();
+        this.trial = null, "no_gain" === UU && pU ? this.pickSharp(!0) : this.unread()
+      }
+      keptCoarse() {
+        var UU;
+        if (this.held) return;
+        const pU = this.trialRead();
+        if (this.trial = null, !pU) return void this.unread();
+        const aU = "coarse_once" === (null === (UU = this.pA) || void 0 === UU ? void 0 : UU.sharpness);
+        this.store(aU ? "coarse" : "coarse_once"), this.hooks.mark(aU ? "steady_picked_coarse" : "steady_coarse_once"), this.hold(aU)
+      }
+      stopped() {
+        this.run = 0, this.runClean = 0
+      }
+      disturbed() {
+        this.stopped(), this.clean = 0, this.all = 0, this.bad = 0
+      }
+      reopens() {
+        return !this.settled
+      }
+      trialRead() {
+        return null !== this.trial && this.trial.runRead && this.trial.clean >= 2
+      }
+      pickSharp(UU) {
+        this.store(UU ? "sharp_no_gain" : "sharp"), this.hooks.mark(UU ? "steady_picked_sharp_no_gain" : "steady_picked_sharp"), this.hold(!0)
+      }
+      unread() {
+        this.hooks.mark("steady_unread"), this.hold(!1)
+      }
+      hold(UU) {
+        this.held = !0, this.settled = UU, this.hooks.hold()
+      }
+      store(UU) {
+        this.pA = {
+          target: this.target,
+          at: this.now(),
+          sharpness: UU
+        }, this.hooks.store(this.pA)
+      }
+      watchPick(UU, pU) {
+        var aU;
+        const EU = null === (aU = this.pA) || void 0 === aU ? void 0 : aU.sharpness;
+        if (!this.settled || "sharp" !== EU && "sharp_no_gain" !== EU) return;
+        if (this.bad = Math.max(0, this.bad + (pU ? UU : -3 * UU)), this.bad < 60) return;
+        const cU = "sharp_no_gain" === EU;
+        this.store(cU ? "coarse_once" : "coarse"), this.settled = !1, this.hooks.mark(cU ? "steady_coarse_once" : "steady_lowered")
+      }
+    }
+    var vp = aU(7081),
+      Ap = aU(3344),
+      np = aU(4857),
+      Mp = aU(7729),
+      Kp = aU(40240),
+      Vp = aU(7734);
+    const bp = hU.d.windows.windowMs,
+      Cp = hU.d.target.maxFps * hU.d.target.dropShare;
+    class rp {
+      constructor() {
+        this.startMs = -1, this.lastMs = -1, this.drawn = 0, this.lowMs = 0
+      }
+      frame(UU, pU, aU) {
+        const EU = UU - this.lastMs;
+        if (this.lastMs = UU, this.startMs < 0 || EU > 15e3) return this.startMs = pU ? UU : -1, this.drawn = 0, void(this.lowMs = 0);
+        if (aU && (this.lowMs += EU), !pU) return;
+        this.drawn++;
+        const cU = UU - this.startMs;
+        cU < bp || ((0, Vp.d)(cU, 1e3 * this.drawn / cU < Cp, this.lowMs), this.startMs = UU, this.drawn = 0, this.lowMs = 0)
+      }
+      stop() {
+        this.startMs = -1
+      }
+    }
+    var Tp = aU(1715),
+      fp = aU(945);
+    const Wp = "autoGraphics",
+      qp = "autoGraphicsProbe",
+      lp = 6048e5,
+      Rp = "startScale";
+
+    function Fp() {
+      return (0, sU.Q)(cU.e.get("clientEscMenuOptions").pixelScale) * (0, sU.L)()
+    }
+
+    function Pp() {
+      return (0, DU.c)() || (0, VU.h)()
+    }
+
+    function Ip() {
+      return (0, DU.l)() && !(0, VU.h)()
+    }
+
+    function Zp() {
+      const UU = Fp(),
+        pU = (0, sU.v)(UU);
+      if (Pp()) return jp(pU, UU);
+      if (Ip()) {
+        const aU = Ha(pU, UU);
+        return pU.slice(aU, aU + 2)
+      }
+      return zp() ? (0, vU.n)(pU, UU) : null === (0, DU.j)() ? pU : pU.slice(Ha(pU, UU))
+    }
+
+    function xp() {
+      return Pp() || Ip() || (0, KU.l)()
+    }
+
+    function zp() {
+      return (0, vU.p)() && !xp()
+    }
+
+    function Bp(UU, pU) {
+      return zp() && (0, vU.f)((0, sU.v)(pU), pU) ? UU.length - 1 : null
+    }
+
+    function Yp(UU) {
+      return null === (0, vU.g)() || xp() ? null : (0, vU.e)((0, sU.v)(UU), UU)
+    }
+    let Np = null,
+      Lp = -1;
+    const Gp = new Set;
+
+    function Sp(UU, pU) {
+      Gp.has(UU) || (Gp.add(UU), (0, Tp.o)(pU))
+    }
+
+    function ip(UU, pU) {
+      let {
+        why: aU,
+        step: EU,
+        evidence: cU
+      } = UU;
+      if (null === pU) return null;
+      if ("down" === aU) return EU === pU ? "floor_tried" : null;
+      if (void 0 === cU) return null;
+      switch (aU) {
+        case "down_kept":
+          return "floor_kept";
+        case "no_gain":
+        case "unconfirmed":
+          return "floor_given_back";
+        case "released":
+          return "floor_released";
+        case "cpu_bound":
+          return "floor_blocked_cpu";
+        case "gpu_unread":
+          return "floor_blocked_gpu_unread";
+        case "gpu_light":
+          return "floor_blocked_gpu_light";
+        default:
+          return null
+      }
+    }
+
+    function jp(UU, pU) {
+      const aU = Ha(UU, pU) + 1;
+      return UU.slice(aU < UU.length ? aU : 0)
+    }
+    let ep = null;
+
+    function Qp() {
+      if (null === ep) {
+        const UU = new URLSearchParams(window.location.search).get("stepProbe"),
+          {
+            keepShare: pU,
+            weakKeepShare: aU
+          } = hU.d.probe;
+        if (null === UU) ep = 0;
+        else {
+          const EU = Number(UU),
+            cU = 1 === EU ? (0, Ap.f)() ? aU : pU : EU > .5 && EU < 1 ? EU : 0;
+          0 !== EU && 0 === cU && console.warn(`?stepProbe=${UU} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), ep = cU
+        }
+      }
+      return ep
+    }
+
+    function tp() {
+      return Qp() > 0 ? qp : Wp
+    }
+
+    function Jp() {
+      const UU = bU.g.getItem(tp());
+      return "object" !== typeof UU || null === UU || "string" !== typeof UU.gpu ? null : UU
+    }
+
+    function yp(UU) {
+      return {
+        untilEpochMs: Date.now() + (UU.untilMs - performance.now()),
+        backoffMs: UU.backoffMs,
+        fps: UU.fps
+      }
+    }
+
+    function kp(UU) {
+      return void 0 === UU || "number" !== typeof UU.fps ? null : {
+        untilMs: performance.now() + (UU.untilEpochMs - Date.now()),
+        backoffMs: UU.backoffMs,
+        fps: UU.fps
+      }
+    }
+    let op = null;
+
+    function gp() {
+      if (null === op) {
+        const UU = new URLSearchParams(window.location.search).get("msaa");
+        op = cU.e.get("clientEscMenuOptions").antiAliasing && ("0" === UU || "1" !== UU && (!(0, HU.g)("antiAliasing") && (0, Ap.f)() || !(0, HU.g)("antiAliasing") && (0, VU.h)()))
+      }
+      return op
+    }
+
+    function mp() {
+      return gp() || (0, vp.f)()
+    }
+
+    function wp(UU) {
+      const pU = "number" === typeof UU ? Date.now() - UU : -1;
+      return pU >= 0 && pU < lp
+    }
+    let Op = null;
+
+    function Ua() {
+      return Op ??= (0, XU.getDeviceDefaultPixelScale)(), pa(Op)
+    }
+
+    function pa(UU) {
+      const pU = cU.e.get("clientEscMenuOptions");
+      return pU.pixelSmoothing && !(0, HU.g)("pixelScale") && pU.pixelScale === UU
+    }
+
+    function aa() {
+      var UU;
+      const pU = null === (UU = Jp()) || void 0 === UU ? void 0 : UU.steady;
+      return (null === pU || void 0 === pU ? void 0 : pU.target) === Fp() && wp(pU.at) ? pU : null
+    }
+
+    function Ea() {
+      return (0, Kp.b)() || Mp.b.isHeld() || np.e.isHeld()
+    }
+    let ca = null,
+      Xa = 0;
+
+    function da() {
+      if (null === ca || Xa !== Fp()) {
+        var UU;
+        Xa = Fp();
+        const aU = Number(null !== (UU = new URLSearchParams(window.location.search).get(Rp)) && void 0 !== UU ? UU : ""),
+          EU = Zp();
+        if (aU > 0 && aU <= 1) ca = (0, sU.I)(EU, EU[0] / aU);
+        else if (Ip()) ca = Math.min("coarse" === (null === (pU = aa()) || void 0 === pU ? void 0 : pU.sharpness) ? hp : sp, EU.length - 1);
+        else {
+          const UU = Jp(),
+            pU = Ha(EU, Fp()),
+            aU = !(0, Ap.p)() && wp(null === UU || void 0 === UU ? void 0 : UU.heldAt) && (null === UU || void 0 === UU ? void 0 : UU.heldTarget) === Fp() ? null === UU || void 0 === UU ? void 0 : UU.heldN : void 0;
+          ca = "number" === typeof aU ? Math.min(pU, (0, sU.I)(EU, aU)) : pU
+        }
+      }
+      var pU;
+      return ca
+    }
+
+    function Ha(UU, pU) {
+      return (0, sU.I)(UU, (0, sU.J)(pU))
+    }
+
+    function sa(UU, pU, aU) {
+      const EU = UU.length - 1;
+      if (!(0, XU.isMobile)()) return (0, KU.l)() ? EU : Math.max(aU, (0, sU.o)(UU, pU));
+      const cU = (0, sU.I)(UU, (0, sU.J)(pU));
+      return Qp() > 0 && (0, Ap.f)() ? EU : Math.min(EU, Math.max(aU, cU + hU.d.pixels.mobileRungsBelowStart))
+    }
+
+    function ha(UU, pU) {
+      var aU;
+      const EU = pU.indexOf(null !== (aU = UU.failedUpN) && void 0 !== aU ? aU : -1);
+      return EU >= 0 && wp(UU.failedUpAt) ? {
+        step: EU,
+        untilMs: performance.now() + hU.d.stepUp.failWaitsMs[0]
+      } : null
+    }
+    let Da = null;
+    const va = new JU.c;
+    let Aa = !1,
+      na = "";
+    const Ma = new Set;
+
+    function Ka() {
+      for (const UU of Ma) UU()
+    }
+
+    function Va() {
+      const UU = MU(Fp());
+      if (null !== UU) return UU === ba() ? null : UU;
+      const pU = Aa ? null : (Ya(), null === Da ? (null !== Op || null !== (0, XU.peekGpuVendor)() ? Ua() : pa(1)) ? da() : null : Ua() ? Da.currentStep() : null);
+      if (null === pU) return null;
+      const aU = Zp(),
+        EU = aU[Math.min(pU, aU.length - 1)];
+      return EU === ba() ? null : EU
+    }
+
+    function ba() {
+      return (0, sU.B)(cU.e.get("clientEscMenuOptions").pixelScale, (0, sU.L)())
+    }
+
+    function Ca() {
+      if (Ip()) return Zp()[da()];
+      if (!Pp()) return ba();
+      const UU = Zp();
+      return UU[Ha(UU, Fp())]
+    }
+
+    function ra() {
+      const UU = null === Da || nU() ? null : Va();
+      return null !== UU && UU !== Ca()
+    }
+
+    function Ta() {
+      const UU = null === Da || nU() ? null : Va();
+      return null !== UU && UU > Ca()
+    }
+
+    function fa() {
+      Ka(), Sa("chosen", La())
+    }
+
+    function Wa(UU) {
+      return Ma.add(UU), () => {
+        Ma.delete(UU)
+      }
+    }
+
+    function qa(UU, pU, aU) {
+      var cU;
+      if (null !== Da || Aa || (0, Ap.p)()) return;
+      const XU = (0, Hp.f)(UU, pU, aU);
+      null !== XU && ((0, Ap.s)(XU.vendor), (0, VU.l)(), "" !== XU.renderer && (0, EU.B)(XU.vendor, XU.renderer)), na = `${UU}:${(null===XU||void 0===XU?void 0:XU.renderer)||(null===XU||void 0===XU?void 0:XU.vendor)||""}`, (null === (cU = Jp()) || void 0 === cU ? void 0 : cU.gpu) !== na && (bU.g.setItem(tp(), {
+        gpu: na
+      }), ca = null), ua(), Na.start(), document.addEventListener("visibilitychange", (() => {
+        if (document.hidden) try {
+          var UU, pU;
+          null === (UU = Np) || void 0 === UU || UU.stop(), null === (pU = Da) || void 0 === pU || pU.hidden()
+        } catch (aU) {
+          ma("hidden", aU), console.error("The quality steps stopped", aU)
+        }
+      }))
+    }
+    let la = 0,
+      Ra = !0,
+      Fa = !0,
+      Pa = null,
+      Ia = "";
+
+    function Za() {
+      return `${window.innerWidth}x${window.innerHeight}`
+    }
+
+    function xa(UU, pU) {
+      Pa = new Dp(aa(), Fp(), Date.now, {
+        store: UU => {
+          ia({
+            steady: UU
+          })
+        },
+        mark: UU => {
+          Sp(UU.startsWith("steady_open_") ? "steady_open" : UU, {
+            milestone: "steady_picture",
+            value: UU,
+            atMs: performance.now()
+          })
+        },
+        hold: () => {
+          UU.hold()
+        }
+      }), Ia = Za(), Pa.start(pU === sp, Ua())
+    }
+
+    function za() {
+      null !== Pa && null !== Da && (ca = null, Pa.reopens() && (ua(Da.refresh), Sa("next_game", {
+        fps: null,
+        targetFps: null
+      })))
+    }
+
+    function Ba(UU) {
+      Fa && ia(UU)
+    }
+
+    function ua(UU) {
+      var pU;
+      const aU = null !== (pU = Jp()) && void 0 !== pU ? pU : {
+          gpu: na
+        },
+        EU = Zp();
+      la = Fp();
+      const cU = da(),
+        XU = Ip();
+      Ra = !XU && EU[0] === (0, sU.v)(la)[0] && null === (0, DU.j)(), Fa = !XU && !(0, VU.h)();
+      const dU = sa(EU, la, cU),
+        HU = Bp(EU, la);
+      Lp = null !== HU && void 0 !== HU ? HU : -1, Np ??= null === (0, vU.g)() ? null : new rp;
+      const hU = UU => {
+        const pU = ip(UU, HU);
+        null !== pU && Sp(pU, {
+          milestone: "desktop_floor_step",
+          value: pU,
+          atMs: performance.now()
+        })
+      };
+      Da = new tU({
+        changed: (UU, pU) => {
+          var aU;
+          null === (aU = Pa) || void 0 === aU || aU.changed(pU.why), Ka(), Sa(pU.why, Ga(pU)), hU(pU)
+        },
+        judged: UU => {
+          Sa(UU.why, Ga(UU), !0), hU(UU)
+        },
+        slow: UU => {
+          let {
+            gpuBusy: pU,
+            gpuTimed: aU,
+            mainShare: EU
+          } = UU;
+          Sp("slow", {
+            milestone: "desktop_floor_slow",
+            value: (0, fp.Ec)(pU, aU, EU),
+            atMs: performance.now()
+          })
+        },
+        pA: () => {
+          var UU;
+          null === (UU = Pa) || void 0 === UU || UU.keptCoarse(), Ba({
+            heldN: void 0
+          })
+        },
+        held: UU => {
+          var pU;
+          const aU = Zp()[UU],
+            EU = {
+              heldN: aU,
+              heldAt: Date.now(),
+              heldTarget: Fp()
+            };
+          (null === (pU = Jp()) || void 0 === pU ? void 0 : pU.failedUpN) === aU && (EU.failedUpN = void 0), Ba(EU)
+        },
+        upFailed: UU => {
+          Ba({
+            failedUpN: Zp()[UU],
+            failedUpAt: Date.now()
+          })
+        },
+        noGain: UU => {
+          ia({
+            noGain: null === UU ? void 0 : yp(UU)
+          })
+        },
+        window: UU => {
+          var pU;
+          null === (pU = Pa) || void 0 === pU || pU.window(UU)
+        },
+        decided: () => {
+          var UU;
+          null === (UU = Pa) || void 0 === UU || UU.settle()
+        },
+        stopped: () => {
+          var UU;
+          null === (UU = Pa) || void 0 === UU || UU.stopped()
+        }
+      }, {
+        lowest: dU,
+        startStep: cU,
+        noGain: Ra ? kp(aU.noGain) : null,
+        storesNoGain: Ra,
+        upWait: XU ? null : ha(aU, EU),
+        probeShare: Qp(),
+        fpsCap: (0, DU.j)(),
+        gpuBoundRung: HU,
+        gpuBoundOnly: "floor075_gpu" === (0, vU.g)(),
+        causeStep: Yp(la),
+        refresh: UU
+      }), va.reset(), Pa = null, XU && xa(Da, dU), Oa(Da), Ka()
+    }
+
+    function Ya() {
+      if (null !== Da && Fp() !== la) {
+        const UU = La();
+        ca = null, ua(), Sa("target", UU)
+      }
+    }
+    const Na = new class {
+      constructor(UU, pU) {
+        this.send = UU, this.read = pU, this.last = null
+      }
+      start() {
+        this.guarded((() => {
+          this.last = this.read()
+        }))
+      }
+      lastAuto() {
+        return null === this.last ? null : this.last.auto
+      }
+      note(UU, pU) {
+        let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const EU = this.last;
+        null !== EU && this.guarded((() => {
+          const cU = this.read();
+          if (aU || cU.n !== EU.n || cU.target !== EU.target) {
+            const aU = "target" === UU && cU.pixelScale !== EU.pixelScale ? "chosen" : UU;
+            this.send({
+              fromN: EU.n,
+              toN: cU.n,
+              fromTarget: EU.target,
+              toTarget: cU.target,
+              pixelScale: cU.pixelScale,
+              why: aU,
+              ...pU
+            })
+          }
+          this.last = cU
+        }))
+      }
+      guarded(UU) {
+        try {
+          UU()
+        } catch (pU) {
+          console.warn("[bloxd-wasm-client] the CORE-pixelNChange line failed", pU)
+        }
+      }
+    }((function(UU) {
+      try {
+        if (!dp.take(UU.why)) return;
+        const pU = Xp(UU),
+          EU = pp(pU),
+          cU = Ep(pU),
+          XU = ap(pU);
+        Promise.all([aU.e(107), aU.e(123), aU.e(311), aU.e(153), aU.e(173), aU.e(309)]).then((() => aU(42826))).then((UU => {
+          let {
+            reportPixelNChange: aU
+          } = UU;
+          aU(pU.why, EU, cU, XU)
+        })).catch((UU => {
+          console.warn("[bloxd-wasm-client] CORE-pixelNChange not sent", UU)
+        }))
+      } catch (pU) {
+        console.warn("[bloxd-wasm-client] CORE-pixelNChange not built", pU)
+      }
+    }), (() => {
+      var UU;
+      const pU = (0, sU.Q)(cU.e.get("clientEscMenuOptions").pixelScale);
+      return {
+        n: null !== (UU = Va()) && void 0 !== UU ? UU : ba(),
+        target: Fp(),
+        pixelScale: pU,
+        auto: Ua()
+      }
+    }));
+
+    function La() {
+      var UU, pU, aU, EU, cU;
+      return {
+        fps: null !== (UU = null === (pU = Da) || void 0 === pU || null === (aU = pU.windows.at(-1)) || void 0 === aU ? void 0 : aU.fps) && void 0 !== UU ? UU : null,
+        targetFps: null !== (EU = null === (cU = Da) || void 0 === cU ? void 0 : cU.lastTarget()) && void 0 !== EU ? EU : null
+      }
+    }
+
+    function Ga(UU) {
+      const pU = {
+        fps: "left" === UU.why ? null : UU.fps,
+        targetFps: UU.targetFps
+      };
+      return void 0 !== UU.evidence && (pU.evidence = UU.evidence), pU
+    }
+
+    function Sa(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      null !== Da && Fp() !== la || Na.note(UU, pU, aU)
+    }
+
+    function ia(UU) {
+      bU.g.setItem(tp(), {
+        ...Jp(),
+        ...UU,
+        gpu: na
+      })
+    }
+    let ja = 0,
+      ea = 0,
+      Qa = 0,
+      ta = !1;
+
+    function Ja() {
+      ja++
+    }
+
+    function ya(UU, pU, aU) {
+      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Ya(), null === Da) return;
+      UU - Qa >= 1e3 && (ta = ja - ea > hU.d.sceneChange.meshesPerSecond, ea = ja, Qa = UU);
+      const cU = Ua(),
+        XU = Na.lastAuto();
+      var HU;
+      if (null !== XU && cU !== XU && Sa("chosen", La()), Ea() || nU()) return null === (HU = Np) || void 0 === HU || HU.stop(), void Da.paused(UU);
+      const sU = aU && !document.hidden;
+      null !== Np && (sU ? Np.frame(UU, pU, cU && Da.currentStep() === Lp) : Np.stop()), Da.frame(UU, pU, sU && cU, ta || EU > 0 || (0, dU.s)())
+    }
+
+    function ka() {
+      var UU, pU;
+      return null !== (UU = null === (pU = Da) || void 0 === pU ? void 0 : pU.wantsCause()) && void 0 !== UU && UU
+    }
+
+    function oa(UU, pU) {
+      var aU;
+      UU >= 0 && (null === (aU = Da) || void 0 === aU || aU.mainWork(UU, pU))
+    }
+
+    function ga(UU, pU) {
+      va.read(UU, pU) && null !== Da && Da.gpuFrames(va.timed, va.us)
+    }
+
+    function ma(UU, pU) {
+      if (Aa) return;
+      Aa = !0;
+      const EU = La();
+      null !== Da && (Da = null, Pa = null, Ra && ia({
+        noGain: void 0
+      }));
+      try {
+        Ka()
+      } catch (cU) {
+        console.error("The quality steps' resize to the player's n failed", cU)
+      }
+      Sa("stopped", EU), Promise.all([aU.e(107), aU.e(123), aU.e(311), aU.e(153), aU.e(173), aU.e(309)]).then((() => aU(42826))).then((aU => {
+        let {
+          reportQualityStepsThrew: EU
+        } = aU;
+        EU(UU, pU)
+      })).catch((UU => {
+        console.warn("[bloxd-wasm-client] CORE-qualityStepsThrew not sent", UU)
+      }))
+    }
+
+    function wa() {
+      var UU;
+      null === (UU = Da) || void 0 === UU || UU.resized(performance.now()), null === Pa || null === Da || Ea() || Za() === Ia || (Ia = Za(), Da.hidden(), Pa.disturbed())
+    }
+
+    function Oa(UU) {
+      const pU = {
+        get step() {
+          return UU.currentStep()
+        },
+        get n() {
+          var UU;
+          return null !== (UU = Va()) && void 0 !== UU ? UU : ba()
+        },
+        get scale() {
+          var UU;
+          return (0, sU.v)(Fp())[0] / (null !== (UU = Va()) && void 0 !== UU ? UU : ba())
+        },
+        get msaaOff() {
+          return mp()
+        },
+        get probeShare() {
+          return Qp()
+        },
+        log: UU.log,
+        windows: UU.windows
+      };
+      Object.defineProperty(window, "__qualitySteps", {
+        value: pU,
+        configurable: !0
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

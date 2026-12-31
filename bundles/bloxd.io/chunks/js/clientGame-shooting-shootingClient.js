@@ -1,189 +1,189 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  66859: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => gE
+  67307: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => pa
     });
-    var cD = aD(70);
-    const mD = "shootingLobby",
-      kD = {
+    var EU = aU(76);
+    const cU = "shootingLobby",
+      XU = {
         Red: "#ee6f6f",
         Blue: "#5899f1"
       };
-    var TD = aD(4997),
-      vD = aD(66612),
-      nD = aD(66607),
-      sD = aD(66284),
-      ID = aD(1399),
-      uD = aD.n(ID),
-      yD = aD(1911),
-      SD = aD(43139),
-      CD = aD(1522),
-      FD = aD(66290),
-      jD = aD(66295),
-      VD = aD(148);
-    const eD = "shootingOverlays:";
+    var dU = aU(5128),
+      HU = aU(67055),
+      sU = aU(67047),
+      hU = aU(66675),
+      DU = aU(1423),
+      vU = aU.n(DU),
+      AU = aU(1932),
+      nU = aU(43388),
+      MU = aU(1609),
+      KU = aU(66690),
+      VU = aU(66694),
+      bU = aU(153);
+    const CU = "shootingOverlays:";
 
-    function bD(DD, ED) {
-      var aD;
-      return "tdm" === ED && AD(DD) ? kD[DD] : null !== (aD = (0, VD.gb)(DD)) && void 0 !== aD ? aD : "#ffffff"
+    function rU(UU, pU) {
+      var aU;
+      return "tdm" === pU && qU(UU) ? XU[UU] : null !== (aU = (0, bU.kb)(UU)) && void 0 !== aU ? aU : "#ffffff"
     }
 
-    function WD(DD, ED) {
+    function TU(UU, pU) {
       return {
-        "--team": bD(DD, ED)
+        "--team": rU(UU, pU)
       }
     }
-    const wD = {
-        Red: `${eD}teamRed`,
-        Blue: `${eD}teamBlue`
+    const fU = {
+        Red: `${CU}teamRed`,
+        Blue: `${CU}teamBlue`
       },
-      MD = {
-        diamonds: `${eD}mutation_diamonds`,
-        explosives: `${eD}mutation_explosives`,
-        gungame: `${eD}mutation_gungame`
+      WU = {
+        diamonds: `${CU}mutation_diamonds`,
+        explosives: `${CU}mutation_explosives`,
+        gungame: `${CU}mutation_gungame`
       };
 
-    function AD(DD) {
-      return Object.hasOwn(kD, DD)
+    function qU(UU) {
+      return Object.hasOwn(XU, UU)
     }
-    const PD = {
+    const lU = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function ND(DD) {
-      return PD[DD]
+    function RU(UU) {
+      return lU[UU]
     }
-    var GD = aD(66297),
-      tD = aD(1435);
-    const KD = ["Red", "Blue"],
-      HD = {
-        streak: `${eD}scoreIs_streak`,
-        diamonds: `${eD}scoreIs_diamonds`,
-        kills: `${eD}scoreIs_kills`
+    var FU = aU(66698),
+      PU = aU(1455);
+    const IU = ["Red", "Blue"],
+      ZU = {
+        streak: `${CU}scoreIs_streak`,
+        diamonds: `${CU}scoreIs_diamonds`,
+        kills: `${CU}scoreIs_kills`
       };
 
-    function QD(DD) {
-      var ED;
+    function xU(UU) {
+      var pU;
       let {
-        store: aD,
-        variation: cD
-      } = DD;
+        store: aU,
+        variation: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, CD.H)(), kD = (0, GD.f)(aD, "leaderboard"), TD = (0, GD.f)(aD, "hud"), [, vD = "lobby", , nD = "normal", , , sD = "", , , ID = null] = null !== (ED = TD.wire) && void 0 !== ED ? ED : [], VD = (0, SD.i)("match" === vD ? TD.endsAt : 0), bD = (0, jD.l)(), WD = "tdm" === cD, AD = "normal" === nD ? null : MD[nD], PD = "Blue" === sD ? [...KD].reverse() : KD, QD = DD => "tdm" !== (null === ID || void 0 === ID ? void 0 : ID[0]) ? 0 : "Red" === DD ? ID[1] : ID[2];
-      return (0, tD.jsxs)(FD.g, {
+        t: cU
+      } = (0, MU.J)(), XU = (0, FU.h)(aU, "leaderboard"), dU = (0, FU.h)(aU, "hud"), [, HU = "lobby", , sU = "normal", , , hU = "", , , DU = null] = null !== (pU = dU.wire) && void 0 !== pU ? pU : [], bU = (0, nU.g)("match" === HU ? dU.endsAt : 0), rU = (0, VU.m)(), TU = "tdm" === EU, qU = "normal" === sU ? null : WU[sU], lU = "Blue" === hU ? [...IU].reverse() : IU, xU = UU => "tdm" !== (null === DU || void 0 === DU ? void 0 : DU[0]) ? 0 : "Red" === UU ? DU[1] : DU[2];
+      return (0, PU.jsxs)(KU.e, {
         titleId: "shootingBoardTitle",
-        title: mD(WD ? `${eD}teamDeathmatch` : `${eD}freeForAll`),
-        className: uD()({
-          ShootingBoardFfa: !WD
+        title: cU(TU ? `${CU}teamDeathmatch` : `${CU}freeForAll`),
+        className: vU()({
+          ShootingBoardFfa: !TU
         }),
-        meta: (0, tD.jsxs)(tD.Fragment, {
-          children: [AD && (0, tD.jsx)("span", {
-            children: mD(AD)
-          }), "match" === vD && (0, tD.jsxs)("span", {
-            children: [(0, tD.jsx)(yD.e, {
+        meta: (0, PU.jsxs)(PU.Fragment, {
+          children: [qU && (0, PU.jsx)("span", {
+            children: cU(qU)
+          }), "match" === HU && (0, PU.jsxs)("span", {
+            children: [(0, PU.jsx)(AU.d, {
               name: "stopwatch"
-            }), " ", (0, SD.b)(VD)]
+            }), " ", (0, nU.c)(bU)]
           })]
         }),
-        footer: (0, tD.jsxs)(tD.Fragment, {
-          children: [(0, tD.jsx)("span", {
-            children: mD(HD[ND(nD)])
-          }), (0, tD.jsx)("span", {
-            children: mD(`${eD}kdLegend`)
+        footer: (0, PU.jsxs)(PU.Fragment, {
+          children: [(0, PU.jsx)("span", {
+            children: cU(ZU[RU(sU)])
+          }), (0, PU.jsx)("span", {
+            children: cU(`${CU}kdLegend`)
           })]
         }),
-        children: [WD && PD.map((DD => (0, tD.jsx)(rD, {
-          title: mD(wD[DD]),
+        children: [TU && lU.map((UU => (0, PU.jsx)(zU, {
+          title: cU(fU[UU]),
           team: {
-            id: DD,
-            score: QD(DD),
-            mine: DD === sD
+            id: UU,
+            score: xU(UU),
+            mine: UU === hU
           },
-          rows: kD.filter((ED => ED[2] === DD)),
-          localId: bD
-        }, DD))), !WD && (0, tD.jsx)(rD, {
-          title: mD(`${eD}players`),
+          rows: XU.filter((pU => pU[2] === UU)),
+          localId: rU
+        }, UU))), !TU && (0, PU.jsx)(zU, {
+          title: cU(`${CU}players`),
           team: null,
-          rows: kD,
-          localId: bD
+          rows: XU,
+          localId: rU
         })]
       })
     }
 
-    function rD(DD) {
+    function zU(UU) {
       let {
-        title: ED,
-        team: aD,
-        rows: cD,
-        localId: mD
-      } = DD;
+        title: pU,
+        team: aU,
+        rows: EU,
+        localId: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = (0, jD.o)(), vD = [{
+        t: XU
+      } = (0, MU.J)(), dU = (0, VU.u)(), HU = [{
         key: "name",
-        header: (0, tD.jsxs)("span", {
+        header: (0, PU.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, tD.jsxs)("span", {
-            children: [ED, (null === aD || void 0 === aD ? void 0 : aD.mine) && (0, tD.jsxs)("span", {
+          children: [(0, PU.jsxs)("span", {
+            children: [pU, (null === aU || void 0 === aU ? void 0 : aU.mine) && (0, PU.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", kD(`${eD}you`)]
+              children: [" \xb7 ", XU(`${CU}you`)]
             })]
-          }), aD && (0, tD.jsx)("b", {
-            children: aD.score
+          }), aU && (0, PU.jsx)("b", {
+            children: aU.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, tD.jsx)("abbr", {
-          title: kD(`${eD}kills`),
-          children: kD(`${eD}killsShort`)
+        header: (0, PU.jsx)("abbr", {
+          title: XU(`${CU}kills`),
+          children: XU(`${CU}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, tD.jsx)("abbr", {
-          title: kD(`${eD}deaths`),
-          children: kD(`${eD}deathsShort`)
+        header: (0, PU.jsx)("abbr", {
+          title: XU(`${CU}deaths`),
+          children: XU(`${CU}deathsShort`)
         })
       }, {
         key: "score",
-        header: kD(`${eD}score`)
+        header: XU(`${CU}score`)
       }];
-      return (0, tD.jsx)(FD.f, {
-        columns: vD,
-        teamStyle: aD ? WD(aD.id, "tdm") : void 0,
-        rows: cD,
-        getRowKey: DD => DD[0],
-        renderRow: (DD, ED) => {
-          const [cD, kD, vD, nD, sD, ID, yD] = DD, SD = ED + 1;
-          return (0, tD.jsx)(FD.d, {
-            playerId: cD,
-            name: TD(kD),
-            mine: cD === mD,
-            dead: !yD,
-            style: aD ? void 0 : WD(vD, "ffa"),
-            lead: !aD && (0, tD.jsx)("span", {
-              className: uD()("ShootingBoardPlace", `Place${SD}`),
-              children: SD
+      return (0, PU.jsx)(KU.d, {
+        columns: HU,
+        teamStyle: aU ? TU(aU.id, "tdm") : void 0,
+        rows: EU,
+        getRowKey: UU => UU[0],
+        renderRow: (UU, pU) => {
+          const [EU, XU, HU, sU, hU, DU, AU] = UU, nU = pU + 1;
+          return (0, PU.jsx)(KU.c, {
+            playerId: EU,
+            name: dU(XU),
+            mine: EU === cU,
+            dead: !AU,
+            style: aU ? void 0 : TU(HU, "ffa"),
+            lead: !aU && (0, PU.jsx)("span", {
+              className: vU()("ShootingBoardPlace", `Place${nU}`),
+              children: nU
             }),
-            values: [nD, sD, ID]
+            values: [sU, hU, DU]
           })
         }
       })
     }
-    var qD = aD(66301);
+    var BU = aU(66706);
 
-    function BD(DD) {
-      return `shooting:${DD}`
+    function uU(UU) {
+      return `shooting:${UU}`
     }
-    class JD extends GD.e {
+    class YU extends FU.e {
       constructor() {
-        super(BD, {
+        super(uU, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -204,831 +204,808 @@ export const modules = {
           death: null
         })
       }
-      Wy(DD, ED) {
-        switch (DD) {
+      bA(UU, pU) {
+        switch (UU) {
           case "shootingHud":
-            return this.receiveHud(ED), !0;
-          case mD: {
-            const DD = ED;
+            return this.receiveHud(pU), !0;
+          case cU: {
+            const UU = pU;
             return this.set("lobby", {
-              wire: DD,
-              startsAt: "lobby" === DD[0] ? (0, qD.b)(DD[2], this.get("lobby").startsAt) : 0
+              wire: UU,
+              startsAt: "lobby" === UU[0] ? (0, BU.e)(UU[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const DD = ED;
+            const UU = pU;
             return this.set("roundEnd", {
-              wire: DD,
-              lobbyAt: "roundEnd" === DD[0] ? performance.now() + DD[17] : 0
+              wire: UU,
+              lobbyAt: "roundEnd" === UU[0] ? performance.now() + UU[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", ED), !0;
+            return this.set("leaderboard", pU), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(ED)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(pU)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(ED), !0;
+            return this.receiveEvent(pU), !0;
           default:
             return !1
         }
       }
-      receiveHud(DD) {
-        var ED;
-        const aD = this.get("hud"),
-          cD = (null === (ED = aD.wire) || void 0 === ED ? void 0 : ED[1]) === DD[1];
-        aD.wire && !cD && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: DD,
-          endsAt: (0, qD.b)(DD[4], cD ? aD.endsAt : 0),
-          spawnProtectionEndsAt: 0 === DD[13] ? 0 : (0, qD.b)(DD[13], aD.spawnProtectionEndsAt)
+      receiveHud(UU) {
+        var pU;
+        const aU = this.get("hud"),
+          EU = (null === (pU = aU.wire) || void 0 === pU ? void 0 : pU[1]) === UU[1];
+        aU.wire && !EU && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: UU,
+          endsAt: (0, BU.e)(UU[4], EU ? aU.endsAt : 0),
+          spawnProtectionEndsAt: 0 === UU[13] ? 0 : (0, BU.e)(UU[13], aU.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(DD) {
-        switch (DD[0]) {
+      receiveEvent(UU) {
+        switch (UU[0]) {
           case "kill":
-            this.set("kill", this.entry(DD));
+            this.set("kill", this.entry(UU));
             break;
           case "tier":
-            this.set("tier", this.entry(DD));
+            this.set("tier", this.entry(UU));
             break;
           case "death":
-            this.set("death", this.entry(DD))
+            this.set("death", this.entry(UU))
         }
       }
     }
-    var RD = aD(66306),
-      XD = aD(66312),
-      oD = aD(66331);
+    var NU = aU(66714),
+      LU = aU(66717),
+      GU = aU(66736);
 
-    function LD(DD) {
-      var ED;
+    function SU(UU) {
+      var pU;
       let {
-        store: aD,
-        votes: cD,
-        variation: mD
-      } = DD;
+        store: aU,
+        votes: EU,
+        variation: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = (0, GD.f)(aD, "lobby");
-      if ("lobby" !== TD.wire[0]) return null;
-      const vD = TD.wire;
-      return (0, tD.jsx)(RD.e, {
-        status: (0, tD.jsx)(xD, {
-          wire: vD,
-          startsAt: TD.startsAt,
-          variation: mD
+        t: XU
+      } = (0, MU.J)(), dU = (0, FU.h)(aU, "lobby");
+      if ("lobby" !== dU.wire[0]) return null;
+      const HU = dU.wire;
+      return (0, PU.jsx)(NU.b, {
+        status: (0, PU.jsx)(iU, {
+          wire: HU,
+          startsAt: dU.startsAt,
+          variation: cU
         }),
-        cards: vD[9].length > 0 && (0, tD.jsx)(oD.c, {
-          maps: vD[9],
-          myVoteWeight: null !== (ED = vD[10]) && void 0 !== ED ? ED : 1,
-          mapAdd: vD[11],
-          votes: cD,
+        cards: HU[9].length > 0 && (0, PU.jsx)(GU.c, {
+          maps: HU[9],
+          myVoteWeight: null !== (pU = HU[10]) && void 0 !== pU ? pU : 1,
+          mapAdd: HU[11],
+          votes: EU,
           imageDir: "shooting",
-          mutationLabel: DD => "normal" === DD ? null : kD(MD[DD])
+          mutationLabel: UU => "normal" === UU ? null : XU(WU[UU])
         })
       })
     }
-    const xD = (0, cD.memo)((function(DD) {
+    const iU = (0, EU.memo)((function(UU) {
       let {
-        wire: ED,
-        startsAt: aD,
-        variation: cD
-      } = DD;
+        wire: pU,
+        startsAt: aU,
+        variation: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, CD.H)(), [, kD, , TD, vD, nD, sD, ID, uD] = ED;
-      return (0, tD.jsxs)(XD.g, {
-        waiting: "waiting" === kD,
-        startsAt: aD,
-        children: ["tdm" === cD && (0, tD.jsxs)(tD.Fragment, {
-          children: [(0, tD.jsx)(XD.e, {
-            label: mD(wD.Blue),
-            count: sD,
-            cap: ID,
-            mine: "Blue" === uD,
-            style: WD("Blue", "tdm")
-          }), (0, tD.jsx)(XD.h, {
-            onPad: "" !== uD
-          }), (0, tD.jsx)(XD.e, {
-            label: mD(wD.Red),
-            count: nD,
-            cap: ID,
-            mine: "Red" === uD,
-            style: WD("Red", "tdm")
+        t: cU
+      } = (0, MU.J)(), [, XU, , dU, HU, sU, hU, DU, vU] = pU;
+      return (0, PU.jsxs)(LU.j, {
+        waiting: "waiting" === XU,
+        startsAt: aU,
+        children: ["tdm" === EU && (0, PU.jsxs)(PU.Fragment, {
+          children: [(0, PU.jsx)(LU.d, {
+            label: cU(fU.Blue),
+            count: hU,
+            cap: DU,
+            mine: "Blue" === vU,
+            style: TU("Blue", "tdm")
+          }), (0, PU.jsx)(LU.l, {
+            onPad: "" !== vU
+          }), (0, PU.jsx)(LU.d, {
+            label: cU(fU.Red),
+            count: sU,
+            cap: DU,
+            mine: "Red" === vU,
+            style: TU("Red", "tdm")
           })]
-        }), "ffa" === cD && (0, tD.jsx)(XD.f, {
-          count: TD,
-          max: vD
+        }), "ffa" === EU && (0, PU.jsx)(LU.g, {
+          count: dU,
+          max: HU
         })]
       })
     }));
-    var iD = aD(25),
-      zD = aD(2e3),
-      fD = aD(4967);
-    const lD = "CubeWarfareLoneOfferCovered";
+    var jU = aU(28),
+      eU = aU(2010),
+      QU = aU(5093);
+    const tU = "CubeWarfareLoneOfferCovered";
 
-    function hD(DD) {
-      var ED, aD;
+    function JU(UU) {
+      var pU, aU;
       let {
-        store: mD,
-        votes: kD
-      } = DD;
-      const TD = null !== (ED = null === (aD = (0, fD.l)("customButtons")) || void 0 === aD ? void 0 : aD.some((DD => "findFullerMatch" === DD.id))) && void 0 !== ED && ED,
-        vD = (0, zD.i)(sD.d, kD.getView()),
+        store: cU,
+        votes: XU
+      } = UU;
+      const dU = null !== (pU = null === (aU = (0, QU.h)("customButtons")) || void 0 === aU ? void 0 : aU.some((UU => "findFullerMatch" === UU.id))) && void 0 !== pU && pU,
+        HU = (0, eU.e)(hU.c, XU.getView()),
         {
-          isTouchScreen: nD,
-          loadingOverlayVisible: ID
-        } = (0, iD.n)(["isTouchScreen", "loadingOverlayVisible"]),
-        uD = (0, cD.useRef)(!1),
-        yD = function() {
-          const DD = (0, cD.useRef)(-1 / 0),
-            ED = (0, cD.useRef)(-1 / 0);
-          return (0, cD.useEffect)((() => {
-            const aD = ED => {
-                ED.target instanceof Element && ED.target.closest(".MapVoteOverlay") && (DD.current = performance.now())
-              },
-              cD = () => {
-                ED.current = performance.now()
-              };
-            return window.addEventListener("pointerdown", aD, {
-              capture: !0
-            }), window.addEventListener("pointerup", cD, {
-              capture: !0
-            }), window.addEventListener("pointercancel", cD, {
-              capture: !0
-            }), () => {
-              window.removeEventListener("pointerdown", aD, {
-                capture: !0
-              }), window.removeEventListener("pointerup", cD, {
-                capture: !0
-              }), window.removeEventListener("pointercancel", cD, {
-                capture: !0
-              })
-            }
-          }), []), (0, cD.useCallback)((() => {
-            const aD = performance.now() - DD.current;
-            return aD < 1500 || ED.current < DD.current && aD < 1e4
-          }), [])
-        }(),
-        SD = TD && !vD.hidden,
-        CD = (0, GD.f)(mD, "lobby").wire;
-      return YD("CubeWarfareLoneOfferPlace", "lobby" === CD[0] && !0 === CD[12]), YD("CubeWarfareLoneOffer", TD), (0, cD.useEffect)((() => {
-        uD.current = TD && kD.getView().hidden
-      }), [TD, kD]), (0, cD.useEffect)((() => {
-        if (!SD) return;
-        const DD = document.body.classList;
-        DD.add(lD);
-        const ED = () => {
-          const ED = function() {
-            var DD;
-            const ED = null === (DD = document.querySelector(".MapVoteStrip")) || void 0 === DD ? void 0 : DD.getBoundingClientRect();
-            if (!ED) return !1;
-            const aD = [...document.querySelectorAll(".CustomIcon, .CustomIconDescription")].map((DD => DD.getBoundingClientRect())).filter((DD => DD.height > 0));
-            if (0 === aD.length) return null;
-            return aD.some((DD => ED.left - 4 < DD.right && DD.left < ED.right + 4 && ED.top - 4 < DD.bottom && DD.top < ED.bottom + 4))
-          }();
-          if (!0 === ED && nD && !uD.current && !yD() && null === document.querySelector(".MapVoteStrip .MapVoteCards[hidden]")) return uD.current = !0, void kD.setHidden(!0);
-          DD.toggle(lD, !1 !== ED)
+          isTouchScreen: sU,
+          loadingOverlayVisible: DU
+        } = (0, jU.o)(["isTouchScreen", "loadingOverlayVisible"]),
+        vU = (0, EU.useRef)(!1),
+        AU = yU(),
+        nU = dU && !HU.hidden,
+        MU = (0, FU.h)(cU, "lobby").wire;
+      return kU("CubeWarfareLoneOfferPlace", "lobby" === MU[0] && !0 === MU[12]), kU("CubeWarfareLoneOffer", dU), (0, EU.useEffect)((() => {
+        vU.current = dU && XU.getView().hidden
+      }), [dU, XU]), (0, EU.useEffect)((() => {
+        if (!nU) return;
+        const UU = document.body.classList;
+        UU.add(tU);
+        const pU = () => {
+          const pU = oU();
+          if (!0 === pU && sU && !vU.current && !AU() && null === document.querySelector(".MapVoteStrip .MapVoteCards[hidden]")) return vU.current = !0, void XU.setHidden(!0);
+          UU.toggle(tU, !1 !== pU)
         };
-        let aD = 0,
-          cD = 0;
-        const mD = () => {
-            ED(), aD = performance.now() < cD ? requestAnimationFrame(mD) : 0
+        let aU = 0,
+          EU = 0;
+        const cU = () => {
+            pU(), aU = performance.now() < EU ? requestAnimationFrame(cU) : 0
           },
-          TD = () => {
-            cD = performance.now() + 600, 0 === aD && (aD = requestAnimationFrame(mD))
+          dU = () => {
+            EU = performance.now() + 600, 0 === aU && (aU = requestAnimationFrame(cU))
           },
-          vD = () => {
-            DD.add(lD), TD()
+          HU = () => {
+            UU.add(tU), dU()
           };
-        TD();
-        const sD = setInterval(ED, 250);
-        return window.addEventListener("resize", vD), () => {
-          clearInterval(sD), cancelAnimationFrame(aD), window.removeEventListener("resize", vD), DD.remove(lD)
+        dU();
+        const hU = setInterval(pU, 250);
+        return window.addEventListener("resize", HU), () => {
+          clearInterval(hU), cancelAnimationFrame(aU), window.removeEventListener("resize", HU), UU.remove(tU)
         }
-      }), [SD, ID, nD, kD, yD]), null
+      }), [nU, DU, sU, XU, AU]), null
     }
 
-    function YD(DD, ED) {
-      (0, cD.useLayoutEffect)((() => {
-        if (ED) return document.body.classList.add(DD), () => {
-          document.body.classList.remove(DD)
+    function yU() {
+      const UU = (0, EU.useRef)(-1 / 0),
+        pU = (0, EU.useRef)(-1 / 0);
+      return (0, EU.useEffect)((() => {
+        const aU = pU => {
+            pU.target instanceof Element && pU.target.closest(".MapVoteOverlay") && (UU.current = performance.now())
+          },
+          EU = () => {
+            pU.current = performance.now()
+          };
+        return window.addEventListener("pointerdown", aU, {
+          capture: !0
+        }), window.addEventListener("pointerup", EU, {
+          capture: !0
+        }), window.addEventListener("pointercancel", EU, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("pointerdown", aU, {
+            capture: !0
+          }), window.removeEventListener("pointerup", EU, {
+            capture: !0
+          }), window.removeEventListener("pointercancel", EU, {
+            capture: !0
+          })
         }
-      }), [DD, ED])
+      }), []), (0, EU.useCallback)((() => {
+        const aU = performance.now() - UU.current;
+        return aU < 1500 || pU.current < UU.current && aU < 1e4
+      }), [])
     }
-    var UD = aD(43049),
-      pD = aD(7400),
-      gD = aD(2915),
-      ZD = aD(1583),
-      OD = aD(66333);
-    const dD = (0, cD.memo)((function(DD) {
+
+    function kU(UU, pU) {
+      (0, EU.useLayoutEffect)((() => {
+        if (pU) return document.body.classList.add(UU), () => {
+          document.body.classList.remove(UU)
+        }
+      }), [UU, pU])
+    }
+
+    function oU() {
+      var UU;
+      const pU = null === (UU = document.querySelector(".MapVoteStrip")) || void 0 === UU ? void 0 : UU.getBoundingClientRect();
+      if (!pU) return !1;
+      const aU = [...document.querySelectorAll(".CustomIcon, .CustomIconDescription")].map((UU => UU.getBoundingClientRect())).filter((UU => UU.height > 0));
+      return 0 === aU.length ? null : aU.some((UU => pU.left - 4 < UU.right && UU.left < pU.right + 4 && pU.top - 4 < UU.bottom && UU.top < pU.bottom + 4))
+    }
+    var gU = aU(43300),
+      mU = aU(7462),
+      wU = aU(2926),
+      OU = aU(1651),
+      Up = aU(66745);
+    const pp = (0, EU.memo)((function(UU) {
       let {
-        wire: ED,
-        endsAt: aD,
-        leaderboard: mD
-      } = DD;
+        wire: pU,
+        endsAt: aU,
+        leaderboard: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), {
-        isTouchScreen: TD
-      } = (0, iD.n)(["isTouchScreen"]), [vD, nD] = (0, cD.useState)(null), [sD, ID] = (0, cD.useState)(null), {
-        top: uD
-      } = (0, pD.Q)(sD, vD, TD);
-      (0, OD.e)(vD, uD);
-      const [, , yD, SD, , FD, jD, VD, eD, bD, WD] = ED, wD = FD > 0 ? kD("cubeWarfareHud:firstTo", {
-        target: FD
-      }) : kD("cubeWarfareHud:timeLeft");
-      return (0, tD.jsxs)("div", {
-        ref: nD,
+        t: XU
+      } = (0, MU.J)(), {
+        isTouchScreen: dU
+      } = (0, jU.o)(["isTouchScreen"]), [HU, sU] = (0, EU.useState)(null), [hU, DU] = (0, EU.useState)(null), {
+        top: vU
+      } = (0, mU.N)(hU, HU, dU);
+      (0, Up.d)(HU, vU);
+      const [, , AU, nU, , KU, VU, bU, CU, rU, TU] = pU, fU = KU > 0 ? XU("cubeWarfareHud:firstTo", {
+        target: KU
+      }) : XU("cubeWarfareHud:timeLeft");
+      return (0, PU.jsxs)("div", {
+        ref: sU,
         className: "CubeWarfareScoreBarContainer",
-        style: null === uD ? void 0 : {
-          top: uD
+        style: null === vU ? void 0 : {
+          top: vU
         },
-        children: [(0, tD.jsxs)("div", {
-          ref: ID,
+        children: [(0, PU.jsxs)("div", {
+          ref: DU,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === bD[0] && (0, tD.jsx)(aE, {
-            myTeam: jD,
-            redScore: bD[1],
-            blueScore: bD[2],
-            leaderboard: mD,
-            target: "diamonds" === SD ? FD : 0,
-            clock: (0, tD.jsx)(EE, {
-              endsAt: aD,
-              label: wD
+          children: ["tdm" === rU[0] && (0, PU.jsx)(cp, {
+            myTeam: VU,
+            redScore: rU[1],
+            blueScore: rU[2],
+            leaderboard: cU,
+            target: "diamonds" === nU ? KU : 0,
+            clock: (0, PU.jsx)(Ep, {
+              endsAt: aU,
+              label: fU
             })
-          }), "ffa" === bD[0] && (0, tD.jsx)(cE, {
-            myTeam: jD,
-            myScore: eD,
-            myRank: bD[1],
-            playerCount: bD[2],
-            leader: bD[3],
-            second: bD[4],
-            spectating: VD,
-            target: FD,
-            clock: (0, tD.jsx)(EE, {
-              endsAt: aD,
-              label: wD
+          }), "ffa" === rU[0] && (0, PU.jsx)(Xp, {
+            myTeam: VU,
+            myScore: CU,
+            myRank: rU[1],
+            playerCount: rU[2],
+            leader: rU[3],
+            second: rU[4],
+            spectating: bU,
+            target: KU,
+            clock: (0, PU.jsx)(Ep, {
+              endsAt: aU,
+              label: fU
             })
           })]
-        }), null !== WD && (0, tD.jsxs)(DE, {
-          children: [(0, tD.jsx)("span", {
-            children: kD("cubeWarfareHud:gungameKills", {
-              kills: WD[0],
-              target: FD
+        }), null !== TU && (0, PU.jsxs)(ap, {
+          children: [(0, PU.jsx)("span", {
+            children: XU("cubeWarfareHud:gungameKills", {
+              kills: TU[0],
+              target: KU
             })
-          }), "" !== WD[2] && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("span", {
+          }), "" !== TU[2] && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, tD.jsx)("span", {
-              children: kD("cubeWarfareHud:nextWeapon")
-            }), (0, tD.jsx)("span", {
+            }), (0, PU.jsx)("span", {
+              children: XU("cubeWarfareHud:nextWeapon")
+            }), (0, PU.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, tD.jsx)(gD.e, {
-                itemName: WD[2],
+              children: (0, PU.jsx)(wU.d, {
+                itemName: TU[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === WD && "diamonds" === SD && (0, tD.jsxs)(DE, {
-          children: [(0, tD.jsx)("span", {
+        }), null === TU && "diamonds" === nU && (0, PU.jsxs)(ap, {
+          children: [(0, PU.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, tD.jsx)(gD.e, {
+            children: (0, PU.jsx)(wU.d, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, tD.jsx)("span", {
-            children: kD("cubeWarfareHud:collectDiamonds")
+          }), (0, PU.jsx)("span", {
+            children: XU("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === WD && "diamonds" !== SD && "tdm" === yD && !VD && (0, tD.jsxs)(DE, {
-          children: [(0, tD.jsx)("span", {
-            children: kD("cubeWarfareHud:yourScore")
-          }), (0, tD.jsx)("b", {
-            children: eD
+        }), null === TU && "diamonds" !== nU && "tdm" === AU && !bU && (0, PU.jsxs)(ap, {
+          children: [(0, PU.jsx)("span", {
+            children: XU("cubeWarfareHud:yourScore")
+          }), (0, PU.jsx)("b", {
+            children: CU
           })]
         })]
       })
     }));
 
-    function DE(DD) {
+    function ap(UU) {
       let {
-        children: ED
-      } = DD;
-      return (0, tD.jsx)(ZD.c, {
+        children: pU
+      } = UU;
+      return (0, PU.jsx)(OU.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareScoreLine SmallTextBold",
-        children: ED
+        children: pU
       })
     }
 
-    function EE(DD) {
+    function Ep(UU) {
       let {
-        endsAt: ED,
-        label: aD
-      } = DD;
-      const cD = (0, SD.i)(ED);
-      return (0, tD.jsxs)(ZD.c, {
+        endsAt: pU,
+        label: aU
+      } = UU;
+      const EU = (0, nU.g)(pU);
+      return (0, PU.jsxs)(OU.e, {
         level: 3,
         className: "CubeWarfareClock",
-        children: [(0, tD.jsx)("div", {
-          className: uD()("CubeWarfareClockTime", {
-            Urgent: cD < 60
+        children: [(0, PU.jsx)("div", {
+          className: vU()("CubeWarfareClockTime", {
+            Urgent: EU < 60
           }),
-          children: (0, SD.b)(cD)
-        }), (0, tD.jsx)("div", {
+          children: (0, nU.c)(EU)
+        }), (0, PU.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: aD
+          children: aU
         })]
       })
     }
 
-    function aE(DD) {
+    function cp(UU) {
       const {
-        t: ED
-      } = (0, CD.H)(), aD = ED => DD.leaderboard.filter((DD => DD[2] === ED)), cD = {
+        t: pU
+      } = (0, MU.J)(), aU = pU => UU.leaderboard.filter((UU => UU[2] === pU)), EU = {
         team: "Red",
-        name: ED(wD.Red),
-        score: DD.redScore,
-        members: aD("Red")
-      }, mD = {
+        name: pU(fU.Red),
+        score: UU.redScore,
+        members: aU("Red")
+      }, cU = {
         team: "Blue",
-        name: ED(wD.Blue),
-        score: DD.blueScore,
-        members: aD("Blue")
-      }, [kD, TD] = "Blue" === DD.myTeam ? [mD, cD] : [cD, mD], vD = (aD, cD) => (0, tD.jsxs)(ZD.c, {
+        name: pU(fU.Blue),
+        score: UU.blueScore,
+        members: aU("Blue")
+      }, [XU, dU] = "Blue" === UU.myTeam ? [cU, EU] : [EU, cU], HU = (aU, EU) => (0, PU.jsxs)(OU.e, {
         level: 3,
         surface: "hud",
-        className: uD()("CubeWarfareSide", cD, `Team-${aD.team}`, {
-          Mine: aD.team === DD.myTeam
+        className: vU()("CubeWarfareSide", EU, `Team-${aU.team}`, {
+          Mine: aU.team === UU.myTeam
         }),
-        style: WD(aD.team, "tdm"),
-        children: [aD.team === DD.myTeam && (0, tD.jsx)("span", {
+        style: TU(aU.team, "tdm"),
+        children: [aU.team === UU.myTeam && (0, PU.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: ED("shootingOverlays:you")
-        }), (0, tD.jsx)("div", {
+          children: pU("shootingOverlays:you")
+        }), (0, PU.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: aD.members.map((DD => {
-            let [ED, , , , , , aD] = DD;
-            return (0, tD.jsx)("span", {
-              className: uD()("CubeWarfareHead", {
-                Dead: !aD
+          children: aU.members.map((UU => {
+            let [pU, , , , , , aU] = UU;
+            return (0, PU.jsx)("span", {
+              className: vU()("CubeWarfareHead", {
+                Dead: !aU
               }),
-              children: (0, tD.jsx)(jD.e, {
-                playerId: ED
+              children: (0, PU.jsx)(VU.e, {
+                playerId: pU
               })
-            }, ED)
+            }, pU)
           }))
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, tD.jsx)("div", {
+          children: [(0, PU.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, tD.jsx)("span", {
+            children: (0, PU.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: aD.name
+              children: aU.name
             })
-          }), (0, tD.jsx)("div", {
+          }), (0, PU.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: aD.score
+            children: aU.score
           })]
-        }), (0, tD.jsx)(mE, {
-          score: aD.score,
-          target: DD.target
+        }), (0, PU.jsx)(dp, {
+          score: aU.score,
+          target: UU.target
         })]
       });
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [vD(kD, "Left"), DD.clock, vD(TD, "Right")]
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [HU(XU, "Left"), UU.clock, HU(dU, "Right")]
       })
     }
 
-    function cE(DD) {
-      var ED;
+    function Xp(UU) {
+      var pU;
       const {
-        t: aD
-      } = (0, CD.H)(), cD = (0, jD.o)(), mD = null !== (ED = DD.second) && void 0 !== ED ? ED : DD.spectating || DD.playerCount > 1 ? DD.leader : null;
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [!DD.spectating && (0, tD.jsxs)(ZD.c, {
+        t: aU
+      } = (0, MU.J)(), EU = (0, VU.u)(), cU = null !== (pU = UU.second) && void 0 !== pU ? pU : UU.spectating || UU.playerCount > 1 ? UU.leader : null;
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [!UU.spectating && (0, PU.jsxs)(OU.e, {
           level: 3,
           surface: "hud",
-          className: uD()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+          className: vU()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, VD.gb)(DD.myTeam)
+            "--team": (0, bU.kb)(UU.myTeam)
           },
-          children: [(0, tD.jsx)("span", {
+          children: [(0, PU.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: aD("shootingOverlays:you")
-          }), (0, tD.jsxs)("div", {
+            children: aU("shootingOverlays:you")
+          }), (0, PU.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, tD.jsx)("div", {
+            children: [(0, PU.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, tD.jsx)("span", {
+              children: (0, PU.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: aD("cubeWarfareHud:rank", {
-                  rank: DD.myRank
+                children: aU("cubeWarfareHud:rank", {
+                  rank: UU.myRank
                 })
               })
-            }), (0, tD.jsx)("div", {
+            }), (0, PU.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: DD.myScore
+              children: UU.myScore
             })]
-          }), (0, tD.jsx)(mE, {
-            score: DD.myScore,
-            target: DD.target
+          }), (0, PU.jsx)(dp, {
+            score: UU.myScore,
+            target: UU.target
           })]
-        }), DD.clock, null !== mD && (0, tD.jsxs)(ZD.c, {
+        }), UU.clock, null !== cU && (0, PU.jsxs)(OU.e, {
           level: 3,
           surface: "hud",
-          className: uD()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, tD.jsxs)("div", {
+          className: vU()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, PU.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, tD.jsxs)("div", {
+            children: [(0, PU.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, tD.jsx)("span", {
+              children: [(0, PU.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== DD.second ? aD("cubeWarfareHud:second") : aD("cubeWarfareHud:leader")
-              }), (0, tD.jsx)("span", {
+                children: null !== UU.second ? aU("cubeWarfareHud:second") : aU("cubeWarfareHud:leader")
+              }), (0, PU.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: cD(mD[1])
+                children: EU(cU[1])
               })]
-            }), (0, tD.jsx)("div", {
+            }), (0, PU.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: mD[2]
+              children: cU[2]
             })]
-          }), (0, tD.jsx)(mE, {
-            score: mD[2],
-            target: DD.target
+          }), (0, PU.jsx)(dp, {
+            score: cU[2],
+            target: UU.target
           })]
         })]
       })
     }
 
-    function mE(DD) {
+    function dp(UU) {
       let {
-        score: ED,
-        target: aD
-      } = DD;
-      return (0, tD.jsx)("div", {
-        className: uD()("CubeWarfareStrip", {
-          Progress: aD > 0
+        score: pU,
+        target: aU
+      } = UU;
+      return (0, PU.jsx)("div", {
+        className: vU()("CubeWarfareStrip", {
+          Progress: aU > 0
         }),
-        children: aD > 0 && (0, tD.jsx)("i", {
+        children: aU > 0 && (0, PU.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,ED/aD)})`
+            transform: `scaleX(${Math.min(1,pU/aU)})`
           }
         })
       })
     }
-    var kE = aD(43128);
-    const TE = (0, cD.memo)((function(DD) {
+    var Hp = aU(43370);
+    const sp = (0, EU.memo)((function(UU) {
       let {
-        wire: ED
-      } = DD;
+        wire: pU
+      } = UU;
       const {
-        isTouchScreen: aD
-      } = (0, iD.n)(["isTouchScreen"]);
-      return aD ? (0, tD.jsx)("div", {
+        isTouchScreen: aU
+      } = (0, jU.o)(["isTouchScreen"]);
+      return aU ? (0, PU.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, tD.jsx)(vE, {
-          wire: ED,
+        children: (0, PU.jsx)(hp, {
+          wire: pU,
           touch: !0
         })
-      }) : (0, tD.jsx)(kE.e, {
+      }) : (0, PU.jsx)(Hp.d, {
         placement: "bottomLeft",
-        children: (0, tD.jsx)(vE, {
-          wire: ED
+        children: (0, PU.jsx)(hp, {
+          wire: pU
         })
       })
     }));
 
-    function vE(DD) {
+    function hp(UU) {
       let {
-        wire: ED,
-        touch: aD = !1
-      } = DD;
+        wire: pU,
+        touch: aU = !1
+      } = UU;
       const {
-        t: cD
-      } = (0, CD.H)(), mD = ED[11], kD = ED[12], TD = kD.findIndex((DD => {
-        let [, ED] = DD;
-        return mD < ED
+        t: EU
+      } = (0, MU.J)(), cU = pU[11], XU = pU[12], dU = XU.findIndex((UU => {
+        let [, pU] = UU;
+        return cU < pU
       }));
-      return (0, tD.jsxs)("div", {
+      return (0, PU.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, tD.jsxs)("div", {
+        children: [(0, PU.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, tD.jsx)(yD.e, {
+          children: [(0, PU.jsx)(AU.d, {
             name: "crosshairs"
-          }), mD]
-        }), kD.map(((DD, ED) => {
-          let [vD, nD, sD, ID, SD] = DD;
-          const CD = mD >= nD,
-            FD = 0 === ED ? 0 : kD[ED - 1][1],
-            jD = CD ? 1 : ED === TD ? Math.max(0, (mD - FD) / (nD - FD)) : 0;
-          return (0, tD.jsxs)("div", {
-            className: uD()("CubeWarfarePerk", {
-              Active: SD,
-              Reached: CD,
-              Next: ED === TD
+          }), cU]
+        }), XU.map(((UU, pU) => {
+          let [HU, sU, hU, DU, nU] = UU;
+          const MU = cU >= sU,
+            KU = 0 === pU ? 0 : XU[pU - 1][1],
+            VU = MU ? 1 : pU === dU ? Math.max(0, (cU - KU) / (sU - KU)) : 0;
+          return (0, PU.jsxs)("div", {
+            className: vU()("CubeWarfarePerk", {
+              Active: nU,
+              Reached: MU,
+              Next: pU === dU
             }),
-            children: [(0, tD.jsxs)(ZD.c, {
+            children: [(0, PU.jsxs)(OU.e, {
               level: 3,
               surface: "hud",
               className: "CubeWarfarePerkTile",
-              children: [!CD && (0, tD.jsx)("div", {
+              children: [!MU && (0, PU.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${jD})`
+                  transform: `scaleY(${VU})`
                 }
-              }), (0, tD.jsx)(yD.e, {
-                name: ID || "lock"
+              }), (0, PU.jsx)(AU.d, {
+                name: DU || "lock"
               })]
-            }), (0, tD.jsxs)("div", {
+            }), (0, PU.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, tD.jsx)("span", {
+              children: [(0, PU.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: sD || cD("cubeWarfareHud:tier", {
-                  tier: vD
+                children: hU || EU("cubeWarfareHud:tier", {
+                  tier: HU
                 })
-              }), (0, tD.jsxs)("small", {
-                children: [CD && cD(SD ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !CD && !aD && cD("cubeWarfareHud:toGo", {
-                  count: nD - mD
-                }), !CD && aD && (0, tD.jsxs)(tD.Fragment, {
-                  children: [(0, tD.jsx)(yD.e, {
+              }), (0, PU.jsxs)("small", {
+                children: [MU && EU(nU ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !MU && !aU && EU("cubeWarfareHud:toGo", {
+                  count: sU - cU
+                }), !MU && aU && (0, PU.jsxs)(PU.Fragment, {
+                  children: [(0, PU.jsx)(AU.d, {
                     name: "crosshairs"
-                  }), " ", nD]
+                  }), " ", sU]
                 })]
               })]
             })]
-          }, vD)
+          }, HU)
         }))]
       })
     }
-    var nE = aD(66343);
-    const sE = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var Dp = aU(66753);
+    const vp = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function IE(DD) {
+    function Ap(UU) {
       let {
-        store: ED
-      } = DD;
-      const aD = CE((0, GD.f)(ED, "kill"), 2500),
-        cD = (0, jD.o)();
-      return aD ? (0, tD.jsx)(yE, {
-        victimName: cD(aD.wire[2]),
-        headshot: aD.wire[4],
-        killsThisLife: aD.wire[5],
-        gold: aD.wire[6]
-      }, aD.seq) : null
+        store: pU
+      } = UU;
+      const aU = Vp((0, FU.h)(pU, "kill"), 2500),
+        EU = (0, VU.u)();
+      return aU ? (0, PU.jsx)(Mp, {
+        victimName: EU(aU.wire[2]),
+        headshot: aU.wire[4],
+        killsThisLife: aU.wire[5],
+        gold: aU.wire[6]
+      }, aU.seq) : null
     }
 
-    function uE(DD) {
+    function np(UU) {
       let {
-        store: ED
-      } = DD;
-      const aD = CE((0, GD.f)(ED, "tier"), 3500);
-      return aD ? (0, tD.jsx)(SE, {
-        tier: aD.wire[1],
-        perk: aD.wire[2],
-        icon: aD.wire[3]
-      }, aD.seq) : null
+        store: pU
+      } = UU;
+      const aU = Vp((0, FU.h)(pU, "tier"), 3500);
+      return aU ? (0, PU.jsx)(Kp, {
+        tier: aU.wire[1],
+        perk: aU.wire[2],
+        icon: aU.wire[3]
+      }, aU.seq) : null
     }
 
-    function yE(DD) {
+    function Mp(UU) {
       let {
-        victimName: ED,
-        headshot: aD,
-        killsThisLife: cD,
-        gold: mD
-      } = DD;
+        victimName: pU,
+        headshot: aU,
+        killsThisLife: EU,
+        gold: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = sE[Math.min(cD, sE.length - 1)];
-      return (0, tD.jsxs)("div", {
+        t: XU
+      } = (0, MU.J)(), dU = vp[Math.min(EU, vp.length - 1)];
+      return (0, PU.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [TD && (0, tD.jsx)("div", {
+        children: [dU && (0, PU.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: kD(TD)
-        }), (0, tD.jsxs)(ZD.c, {
+          children: XU(dU)
+        }), (0, PU.jsxs)(OU.e, {
           level: 3,
           surface: "hud",
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, tD.jsx)("span", {
+          children: [(0, PU.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: kD("cubeWarfareHud:eliminated")
-          }), (0, tD.jsx)("span", {
+            children: XU("cubeWarfareHud:eliminated")
+          }), (0, PU.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: ED
+            children: pU
           })]
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [mD > 0 && (0, tD.jsxs)(ZD.c, {
+          children: [cU > 0 && (0, PU.jsxs)(OU.e, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${mD}`, (0, tD.jsx)(yD.e, {
+            children: [`+${cU}`, (0, PU.jsx)(AU.d, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), aD && (0, tD.jsxs)(ZD.c, {
+          }), aU && (0, PU.jsxs)(OU.e, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, tD.jsx)(yD.e, {
+            children: [(0, PU.jsx)(AU.d, {
               name: "crosshairs"
-            }), kD("shootingOverlays:headshot")]
+            }), XU("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function SE(DD) {
+    function Kp(UU) {
       let {
-        tier: ED,
-        perk: aD,
-        icon: cD
-      } = DD;
+        tier: pU,
+        perk: aU,
+        icon: EU
+      } = UU;
       const {
-        t: mD
-      } = (0, CD.H)();
-      return (0, tD.jsxs)(ZD.c, {
+        t: cU
+      } = (0, MU.J)();
+      return (0, PU.jsxs)(OU.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareTierBanner",
-        children: [(0, tD.jsx)(ZD.c, {
+        children: [(0, PU.jsx)(OU.e, {
           level: 3,
           className: "CubeWarfareTierIcon",
-          children: (0, tD.jsx)(yD.e, {
-            name: cD || "crosshairs"
+          children: (0, PU.jsx)(AU.d, {
+            name: EU || "crosshairs"
           })
-        }), (0, tD.jsxs)("div", {
-          children: [(0, tD.jsx)("div", {
+        }), (0, PU.jsxs)("div", {
+          children: [(0, PU.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: mD("cubeWarfareHud:tierReached", {
-              tier: ED
+            children: cU("cubeWarfareHud:tierReached", {
+              tier: pU
             })
-          }), (0, tD.jsx)("div", {
+          }), (0, PU.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: aD ? mD("cubeWarfareHud:perkActive", {
-              perk: aD
-            }) : mD("cubeWarfareHud:noPerk")
+            children: aU ? cU("cubeWarfareHud:perkActive", {
+              perk: aU
+            }) : cU("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function CE(DD, ED) {
-      return (0, nE.b)(DD ? DD.at + ED : 0), DD && performance.now() - DD.at < ED ? DD : null
+    function Vp(UU, pU) {
+      return (0, Dp.e)(UU ? UU.at + pU : 0), UU && performance.now() - UU.at < pU ? UU : null
     }
 
-    function FE() {
-      var DD, ED;
-      const aD = null === (DD = (0, fD.l)("currencyAmounts")) || void 0 === DD || null === (ED = DD.gold) || void 0 === ED ? void 0 : ED.amount,
-        [mD, kD] = (0, cD.useState)(0),
-        TD = (0, cD.useRef)(aD);
-      return (0, cD.useEffect)((() => {
-        void 0 !== aD && void 0 !== TD.current && aD > TD.current && kD((DD => DD + 1)), TD.current = aD
-      }), [aD]), void 0 === aD ? null : (0, tD.jsx)(kE.e, {
+    function bp() {
+      var UU, pU;
+      const aU = null === (UU = (0, QU.h)("currencyAmounts")) || void 0 === UU || null === (pU = UU.gold) || void 0 === pU ? void 0 : pU.amount,
+        [cU, XU] = (0, EU.useState)(0),
+        dU = (0, EU.useRef)(aU);
+      return (0, EU.useEffect)((() => {
+        void 0 !== aU && void 0 !== dU.current && aU > dU.current && XU((UU => UU + 1)), dU.current = aU
+      }), [aU]), void 0 === aU ? null : (0, PU.jsx)(Hp.d, {
         placement: "statBars",
-        children: (0, tD.jsxs)(ZD.c, {
+        children: (0, PU.jsxs)(OU.e, {
           level: 3,
           surface: "hud",
-          className: uD()("CubeWarfareWallet SmallTextBold", {
-            Bump: mD > 0
+          className: vU()("CubeWarfareWallet SmallTextBold", {
+            Bump: cU > 0
           }),
-          children: [(0, tD.jsx)(yD.e, {
+          children: [(0, PU.jsx)(AU.d, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), aD]
-        }, mD)
+          }), aU]
+        }, cU)
       })
     }
 
-    function jE(DD) {
+    function Cp(UU) {
       let {
-        endsAt: ED
-      } = DD;
-      return 0 === ED ? null : (0, tD.jsx)(eE, {
-        endsAt: ED
-      }, ED)
+        endsAt: pU
+      } = UU;
+      return 0 === pU ? null : (0, PU.jsx)(Tp, {
+        endsAt: pU
+      }, pU)
     }
 
-    function VE(DD) {
+    function rp(UU) {
       let {
-        endsAt: ED
-      } = DD;
-      return (0, nE.b)(ED), ED <= performance.now() ? null : (0, tD.jsx)("div", {
+        endsAt: pU
+      } = UU;
+      return (0, Dp.e)(pU), pU <= performance.now() ? null : (0, PU.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function eE(DD) {
+    function Tp(UU) {
       let {
-        endsAt: ED
-      } = DD;
+        endsAt: pU
+      } = UU;
       const {
-        t: aD
-      } = (0, CD.H)(), [mD] = (0, cD.useState)((() => Math.max(0, ED - performance.now())));
-      return (0, nE.b)(ED), ED <= performance.now() ? null : (0, tD.jsxs)(ZD.c, {
+        t: aU
+      } = (0, MU.J)(), [cU] = (0, EU.useState)((() => Math.max(0, pU - performance.now())));
+      return (0, Dp.e)(pU), pU <= performance.now() ? null : (0, PU.jsxs)(OU.e, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareProtection",
-        children: [(0, tD.jsx)(yD.e, {
+        children: [(0, PU.jsx)(AU.d, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [aD("cubeWarfareHud:spawnProtected"), (0, tD.jsx)("small", {
-            children: aD("cubeWarfareHud:spawnProtectedHint")
+          children: [aU("cubeWarfareHud:spawnProtected"), (0, PU.jsx)("small", {
+            children: aU("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, tD.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${mD}ms`
+            "--cubeWarfareDrainMs": `${cU}ms`
           }
         })]
       })
     }
-    var bE = aD(66336),
-      WE = aD(2734);
-    const wE = DD => {
-      var ED;
-      const aD = null === (ED = DD.attributes.customAttributes) || void 0 === ED ? void 0 : ED.shotsLeft;
-      return "number" === typeof aD && DD.clipSize ? (0, tD.jsx)(ME, {
-        item: DD,
-        shotsLeft: aD,
-        clipSize: DD.clipSize
+    var fp = aU(66749),
+      Wp = aU(2724);
+    const qp = UU => {
+      var pU;
+      const aU = null === (pU = UU.attributes.customAttributes) || void 0 === pU ? void 0 : pU.shotsLeft;
+      return "number" === typeof aU && UU.clipSize ? (0, PU.jsx)(lp, {
+        item: UU,
+        shotsLeft: aU,
+        clipSize: UU.clipSize
       }) : null
     };
 
-    function ME(DD) {
+    function lp(UU) {
       let {
-        item: ED,
-        shotsLeft: aD,
-        clipSize: mD
-      } = DD;
+        item: pU,
+        shotsLeft: aU,
+        clipSize: EU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = function(DD, ED, aD) {
-        const [mD, kD] = (0, cD.useState)(null), TD = (0, cD.useRef)(DD), vD = (0, cD.useRef)(0);
-        return (0, zD.e)("middleScreenBarInitiate", (DD => {
-          let {
-            duration: aD
-          } = DD;
-          aD >= 400 && TD.current < ED && kD({
-            key: ++vD.current,
-            ms: aD
-          })
-        })), (0, zD.e)("middleScreenBarRemove", (() => {
-          kD(null)
-        })), (0, cD.useEffect)((() => {
-          const ED = DD > TD.current;
-          TD.current = DD, ED && kD(null)
-        }), [DD]), (0, cD.useEffect)((() => {
-          kD(null)
-        }), [aD]), (0, cD.useEffect)((() => {
-          if (!mD) return;
-          const DD = window.setTimeout((() => {
-            kD(null)
-          }), mD.ms);
-          return () => {
-            window.clearTimeout(DD)
-          }
-        }), [mD]), mD
-      }(aD, mD, ED.instance), vD = aD <= Math.ceil(.25 * mD);
-      return (0, tD.jsx)(kE.e, {
+        t: cU
+      } = (0, MU.J)(), XU = Rp(aU, EU, pU.instance), dU = aU <= Math.ceil(.25 * EU);
+      return (0, PU.jsx)(Hp.d, {
         placement: "statBars",
-        children: (0, tD.jsxs)(ZD.c, {
+        children: (0, PU.jsxs)(OU.e, {
           level: 3,
           surface: "hud",
-          className: uD()("CubeWarfareAmmo", {
-            Low: vD,
-            Reloading: null !== TD
+          className: vU()("CubeWarfareAmmo", {
+            Low: dU,
+            Reloading: null !== XU
           }),
-          children: [null === TD && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("span", {
+          children: [null === XU && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: aD
-            }), (0, tD.jsx)("span", {
+              children: aU
+            }), (0, PU.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${mD}`
+              children: `/ ${EU}`
             })]
-          }), null !== TD && (0, tD.jsxs)("span", {
+          }), null !== XU && (0, PU.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [kD("cubeWarfareHud:reloading"), (0, tD.jsx)("i", {
+            children: [cU("cubeWarfareHud:reloading"), (0, PU.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${TD.ms}ms`
+                "--cubeWarfareReloadMs": `${XU.ms}ms`
               }
-            }, TD.key)]
-          }), (0, tD.jsx)("span", {
+            }, XU.key)]
+          }), (0, PU.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, tD.jsx)(gD.e, {
-              itemName: ED.name,
+            children: (0, PU.jsx)(wU.d, {
+              itemName: pU.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), vD && null === TD && (0, tD.jsx)(WE.e, {
+          }), dU && null === XU && (0, PU.jsx)(Wp.e, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -1037,624 +1014,654 @@ export const modules = {
       })
     }
 
-    function AE(DD) {
+    function Rp(UU, pU, aU) {
+      const [cU, XU] = (0, EU.useState)(null), dU = (0, EU.useRef)(UU), HU = (0, EU.useRef)(0);
+      return (0, eU.c)("middleScreenBarInitiate", (UU => {
+        let {
+          duration: aU
+        } = UU;
+        aU >= 400 && dU.current < pU && XU({
+          key: ++HU.current,
+          ms: aU
+        })
+      })), (0, eU.c)("middleScreenBarRemove", (() => {
+        XU(null)
+      })), (0, EU.useEffect)((() => {
+        const pU = UU > dU.current;
+        dU.current = UU, pU && XU(null)
+      }), [UU]), (0, EU.useEffect)((() => {
+        XU(null)
+      }), [aU]), (0, EU.useEffect)((() => {
+        if (!cU) return;
+        const UU = window.setTimeout((() => {
+          XU(null)
+        }), cU.ms);
+        return () => {
+          window.clearTimeout(UU)
+        }
+      }), [cU]), cU
+    }
+
+    function Fp(UU) {
       let {
-        store: ED
-      } = DD;
-      const aD = (0, GD.f)(ED, "hud"),
-        mD = (0, GD.f)(ED, "leaderboard"),
-        kD = (0, jD.m)();
-      ! function(DD) {
-        (0, cD.useEffect)((() => {
-          const ED = (0, UD.z)({
-              headshot: (ED, aD) => {
-                var cD;
-                const mD = performance.now(),
-                  kD = DD.get("killfeed").findLast((DD => {
-                    let {
-                      at: cD,
-                      wire: kD
-                    } = DD;
-                    return kD[0] === ED && kD[1] === aD && mD - cD < 3e3
-                  }));
-                return null !== (cD = null === kD || void 0 === kD ? void 0 : kD.wire[3]) && void 0 !== cD && cD
-              },
-              streakLabel: DD => `\xd7${DD}`
-            }),
-            aD = (0, UD.w)(wE);
-          return () => {
-            ED(), aD()
-          }
-        }), [DD])
-      }(ED);
-      const TD = aD.wire;
-      if (!TD || "match" !== TD[1] || kD) return null;
-      const vD = !TD[7];
-      return (0, tD.jsxs)("div", {
+        store: pU
+      } = UU;
+      const aU = (0, FU.h)(pU, "hud"),
+        EU = (0, FU.h)(pU, "leaderboard"),
+        cU = (0, VU.q)();
+      Ip(pU);
+      const XU = aU.wire;
+      if (!XU || "match" !== XU[1] || cU) return null;
+      const dU = !XU[7];
+      return (0, PU.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, tD.jsx)(dD, {
-          wire: TD,
-          endsAt: aD.endsAt,
-          leaderboard: mD
-        }), vD && (0, tD.jsxs)(tD.Fragment, {
-          children: [(0, tD.jsx)(TE, {
-            wire: TD
-          }), (0, tD.jsx)(PE, {
-            store: ED,
-            protectionEndsAt: aD.spawnProtectionEndsAt
-          }), (0, tD.jsx)(FE, {}), (0, tD.jsx)(VE, {
-            endsAt: aD.spawnProtectionEndsAt
+        children: [(0, PU.jsx)(pp, {
+          wire: XU,
+          endsAt: aU.endsAt,
+          leaderboard: EU
+        }), dU && (0, PU.jsxs)(PU.Fragment, {
+          children: [(0, PU.jsx)(sp, {
+            wire: XU
+          }), (0, PU.jsx)(Pp, {
+            store: pU,
+            protectionEndsAt: aU.spawnProtectionEndsAt
+          }), (0, PU.jsx)(bp, {}), (0, PU.jsx)(rp, {
+            endsAt: aU.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function PE(DD) {
+    function Pp(UU) {
       let {
-        store: ED,
-        protectionEndsAt: aD
-      } = DD;
+        store: pU,
+        protectionEndsAt: aU
+      } = UU;
       const {
-        isTouchScreen: cD
-      } = (0, iD.n)(["isTouchScreen"]), mD = (0, zD.i)("aimingOverlay", "none"), kD = (0, tD.jsx)(jE, {
-        endsAt: aD
-      }), TD = (0, tD.jsx)(uE, {
-        store: ED
-      }), vD = (0, tD.jsx)(IE, {
-        store: ED
+        isTouchScreen: EU
+      } = (0, jU.o)(["isTouchScreen"]), cU = (0, eU.e)("aimingOverlay", "none"), XU = (0, PU.jsx)(Cp, {
+        endsAt: aU
+      }), dU = (0, PU.jsx)(np, {
+        store: pU
+      }), HU = (0, PU.jsx)(Ap, {
+        store: pU
       });
-      if (!cD) return (0, tD.jsxs)(bE.b, {
+      if (!EU) return (0, PU.jsxs)(fp.c, {
         place: "OverHotbar",
-        children: [kD, TD, vD]
+        children: [XU, dU, HU]
       });
-      const nD = "sniper" === mD;
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [(0, tD.jsxs)(bE.b, {
+      const sU = "sniper" === cU;
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsxs)(fp.c, {
           place: "AboveCrosshair",
-          hidden: nD,
-          children: [kD, vD]
-        }), (0, tD.jsx)(bE.b, {
+          hidden: sU,
+          children: [XU, HU]
+        }), (0, PU.jsx)(fp.c, {
           place: "BelowCrosshair",
-          hidden: nD,
-          children: TD
+          hidden: sU,
+          children: dU
         })]
       })
     }
-    var NE = aD(66356),
-      GE = aD(442),
-      tE = aD(1407),
-      KE = aD(2012),
-      HE = aD(66362),
-      QE = aD(66349);
 
-    function rE(DD) {
-      var ED;
+    function Ip(UU) {
+      (0, EU.useEffect)((() => {
+        const pU = (0, gU.s)({
+            headshot: (pU, aU) => {
+              var EU;
+              const cU = performance.now(),
+                XU = UU.get("killfeed").findLast((UU => {
+                  let {
+                    at: EU,
+                    wire: XU
+                  } = UU;
+                  return XU[0] === pU && XU[1] === aU && cU - EU < 3e3
+                }));
+              return null !== (EU = null === XU || void 0 === XU ? void 0 : XU.wire[3]) && void 0 !== EU && EU
+            },
+            streakLabel: UU => `\xd7${UU}`
+          }),
+          aU = (0, gU.r)(qp);
+        return () => {
+          pU(), aU()
+        }
+      }), [UU])
+    }
+    var Zp = aU(66765),
+      xp = aU(467),
+      zp = aU(1428),
+      Bp = aU(2018),
+      Yp = aU(66774),
+      Np = aU(66761);
+
+    function Lp(UU) {
+      var pU;
       let {
-        store: aD,
-        variation: cD,
-        state: mD
-      } = DD;
+        store: aU,
+        variation: EU,
+        state: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = (0, GD.f)(aD, "death"), vD = (0, GD.f)(aD, "leaderboard"), nD = (0, jD.o)(), sD = (0, QE.d)(TD, mD.alive), [, ID, uD, SD, FD, VD, WD, wD, MD] = null !== sD && void 0 !== sD ? sD : [], AD = "player" === ID && "" !== uD, PD = null === (ED = vD.find((DD => DD[0] === uD))) || void 0 === ED ? void 0 : ED[2];
-      return (0, tD.jsxs)("div", {
+        t: XU
+      } = (0, MU.J)(), dU = (0, FU.h)(aU, "death"), HU = (0, FU.h)(aU, "leaderboard"), sU = (0, VU.u)(), hU = (0, Np.e)(dU, cU.alive), [, DU, vU, nU, KU, bU, TU, fU, WU] = null !== hU && void 0 !== hU ? hU : [], qU = "player" === DU && "" !== vU, lU = null === (pU = HU.find((UU => UU[0] === vU))) || void 0 === pU ? void 0 : pU[2];
+      return (0, PU.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": AD && PD ? bD(PD, cD) : void 0
+          "--team": qU && lU ? rU(lU, EU) : void 0
         },
-        children: [(0, tD.jsx)(HE.c, {
-          killerId: AD && null !== uD && void 0 !== uD ? uD : null,
-          eyebrow: AD && kD(`${eD}killedBy`),
-          title: AD ? nD(null !== SD && void 0 !== SD ? SD : "") : kD(qE(ID)),
-          detail: FD && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("span", {
+        children: [(0, PU.jsx)(Yp.d, {
+          killerId: qU && null !== vU && void 0 !== vU ? vU : null,
+          eyebrow: qU && XU(`${CU}killedBy`),
+          title: qU ? sU(null !== nU && void 0 !== nU ? nU : "") : XU(Gp(DU)),
+          detail: KU && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, tD.jsx)(gD.e, {
-                itemName: FD,
+              children: (0, PU.jsx)(wU.d, {
+                itemName: KU,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, tD.jsx)("span", {
-              children: FD
-            }), VD && (0, tD.jsxs)("span", {
+            }), (0, PU.jsx)("span", {
+              children: KU
+            }), bU && (0, PU.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, tD.jsx)(yD.e, {
+              children: [(0, PU.jsx)(AU.d, {
                 name: "crosshairs"
-              }), " ", kD(`${eD}headshot`)]
+              }), " ", XU(`${CU}headshot`)]
             })]
           }),
-          state: mD
-        }), sD && (0, tD.jsxs)("div", {
+          state: cU
+        }), hU && (0, PU.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, tD.jsx)(jD.j, {
+          children: [(0, PU.jsx)(VU.j, {
             surface: "card",
-            value: String(WD),
-            label: kD(`${eD}killsThisLife`)
-          }), (0, tD.jsx)(jD.j, {
+            value: String(TU),
+            label: XU(`${CU}killsThisLife`)
+          }), (0, PU.jsx)(VU.j, {
             surface: "card",
-            icon: (0, tD.jsx)(yD.e, {
+            icon: (0, PU.jsx)(AU.d, {
               name: "crosshairs"
             }),
-            value: String(wD),
-            label: kD(`${eD}streakPoints`)
-          }), (0, tD.jsx)(jD.j, {
+            value: String(fU),
+            label: XU(`${CU}streakPoints`)
+          }), (0, PU.jsx)(VU.j, {
             surface: "card",
-            icon: (0, tD.jsx)(yD.e, {
+            icon: (0, PU.jsx)(AU.d, {
               name: "coins"
             }),
-            value: `+${MD}`,
-            label: kD(`${eD}goldEarned`),
+            value: `+${WU}`,
+            label: XU(`${CU}goldEarned`),
             gold: !0
           })]
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, tD.jsx)(KE.h, {
+          children: [(0, PU.jsx)(Bp.c, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              tE.f.openPage(GE.p.SHOP)
+              zp.d.openPage(xp.t.SHOP)
             },
             touchPressOn: "pointerup",
-            children: (0, tD.jsxs)("span", {
+            children: (0, PU.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [kD(`${eD}changeLoadout`), (0, tD.jsx)(WE.e, {
+              children: [XU(`${CU}changeLoadout`), (0, PU.jsx)(Wp.e, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, tD.jsx)("div", {
+          }), (0, PU.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: mD.status
+            children: cU.status
           })]
         })]
       })
     }
 
-    function qE(DD) {
-      switch (DD) {
+    function Gp(UU) {
+      switch (UU) {
         case "self":
-          return `${eD}diedSelf`;
+          return `${CU}diedSelf`;
         case "void":
-          return `${eD}diedVoid`;
+          return `${CU}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var BE = aD(2820);
-    const JE = [1, 0, 2],
-      RE = [`${eD}place1`, `${eD}place2`, `${eD}place3`],
-      XE = [`${eD}place1Short`, `${eD}place2Short`, `${eD}place3Short`],
-      oE = {
-        streak: `${eD}reasonTimeUp_streak`,
-        diamonds: `${eD}reasonTimeUp_diamonds`,
-        kills: `${eD}reasonTimeUp_kills`
+    var Sp = aU(2820);
+    const ip = [1, 0, 2],
+      jp = [`${CU}place1`, `${CU}place2`, `${CU}place3`],
+      ep = [`${CU}place1Short`, `${CU}place2Short`, `${CU}place3Short`],
+      Qp = {
+        streak: `${CU}reasonTimeUp_streak`,
+        diamonds: `${CU}reasonTimeUp_diamonds`,
+        kills: `${CU}reasonTimeUp_kills`
       },
-      LE = {
+      tp = {
         streak: null,
-        diamonds: `${eD}reasonTarget_diamonds`,
-        kills: `${eD}reasonTarget_kills`
+        diamonds: `${CU}reasonTarget_diamonds`,
+        kills: `${CU}reasonTarget_kills`
       };
 
-    function xE(DD) {
+    function Jp(UU) {
       let {
-        store: ED
-      } = DD;
-      const aD = (0, GD.f)(ED, "roundEnd"),
-        cD = (0, GD.f)(ED, "hud").wire,
-        mD = (0, BE.j)("localPlayerAlive"),
-        kD = (0, SD.i)(aD.lobbyAt),
-        TD = (0, jD.m)();
-      return "roundEnd" !== aD.wire[0] || !cD || !mD || kD <= 0 || TD ? null : (0, tD.jsx)(iE, {
-        wire: aD.wire,
-        hud: cD,
-        lobbyAt: aD.lobbyAt,
-        secondsLeft: kD
-      }, aD.lobbyAt)
+        store: pU
+      } = UU;
+      const aU = (0, FU.h)(pU, "roundEnd"),
+        EU = (0, FU.h)(pU, "hud").wire,
+        cU = (0, Sp.l)("localPlayerAlive"),
+        XU = (0, nU.g)(aU.lobbyAt),
+        dU = (0, VU.q)();
+      return "roundEnd" !== aU.wire[0] || !EU || !cU || XU <= 0 || dU ? null : (0, PU.jsx)(yp, {
+        wire: aU.wire,
+        hud: EU,
+        lobbyAt: aU.lobbyAt,
+        secondsLeft: XU
+      }, aU.lobbyAt)
     }
-    const iE = (0, cD.memo)((function(DD) {
+    const yp = (0, EU.memo)((function(UU) {
       let {
-        wire: ED,
-        hud: aD,
-        lobbyAt: mD,
-        secondsLeft: kD
-      } = DD;
+        wire: pU,
+        hud: aU,
+        lobbyAt: cU,
+        secondsLeft: XU
+      } = UU;
       const {
-        t: TD
-      } = (0, CD.H)(), [vD] = (0, cD.useState)((() => Math.max(0, mD - performance.now()))), nD = (0, jD.o)(), [, sD, ID, SD, , FD, VD, bD, MD, AD, , PD, GD, KD, HD, QD, rD, qD] = ED, [, , BD, JD, , RD, XD, oD] = aD, LD = "tdm" === BD, xD = DD => DD === XD ? TD(`${eD}teamYours`, {
-        team: TD(wD[DD])
-      }) : TD(wD[DD]);
-      return (0, tD.jsxs)("div", {
-        className: uD()("ShootingResults", "win" === sD ? "Won" : "Lost"),
+        t: dU
+      } = (0, MU.J)(), [HU] = (0, EU.useState)((() => Math.max(0, cU - performance.now()))), sU = (0, VU.u)(), [, hU, DU, nU, , KU, bU, rU, WU, qU, , lU, FU, IU, ZU, xU, zU, BU] = pU, [, , uU, YU, , NU, LU, GU] = aU, SU = "tdm" === uU, iU = UU => UU === LU ? dU(`${CU}teamYours`, {
+        team: dU(fU[UU])
+      }) : dU(fU[UU]);
+      return (0, PU.jsxs)("div", {
+        className: vU()("ShootingResults", "win" === hU ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${qD}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,qD-vD)}ms`
+          "--lobbyMs": `${BU}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,BU-HU)}ms`
         },
-        children: [(0, tD.jsx)(jD.f, {
-          children: zE(TD, ED, LD, oD, nD)
-        }), (0, tD.jsxs)("div", {
+        children: [(0, PU.jsx)(VU.i, {
+          children: kp(dU, pU, SU, GU, sU)
+        }), (0, PU.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [LD && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("span", {
+          children: [SU && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: xD("Red")
-            }), (0, tD.jsx)("b", {
-              style: WD("Red", "tdm"),
-              children: bD
-            }), (0, tD.jsx)("span", {
+              children: iU("Red")
+            }), (0, PU.jsx)("b", {
+              style: TU("Red", "tdm"),
+              children: rU
+            }), (0, PU.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, tD.jsx)("b", {
-              style: WD("Blue", "tdm"),
-              children: MD
-            }), (0, tD.jsx)("span", {
+            }), (0, PU.jsx)("b", {
+              style: TU("Blue", "tdm"),
+              children: WU
+            }), (0, PU.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: xD("Blue")
+              children: iU("Blue")
             })]
-          }), !LD && ("win" === sD || "" !== FD) && (0, tD.jsxs)(tD.Fragment, {
-            children: [(0, tD.jsx)("span", {
+          }), !SU && ("win" === hU || "" !== KU) && (0, PU.jsxs)(PU.Fragment, {
+            children: [(0, PU.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === sD ? TD(`${eD}youWonWith`) : TD(`${eD}playerWonWith`, {
-                name: nD(FD)
+              children: "win" === hU ? dU(`${CU}youWonWith`) : dU(`${CU}playerWonWith`, {
+                name: sU(KU)
               })
-            }), (0, tD.jsx)("b", {
-              style: WD(SD, "ffa"),
-              children: AD
+            }), (0, PU.jsx)("b", {
+              style: TU(nU, "ffa"),
+              children: qU
             })]
           })]
-        }), (0, tD.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: fE(TD, VD, LD, ND(JD), RD)
-        }), PD.length > 0 && (0, tD.jsx)("div", {
+          children: op(dU, bU, SU, RU(YU), NU)
+        }), lU.length > 0 && (0, PU.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: JE.filter((DD => DD < PD.length)).map((DD => (0, tD.jsx)(lE, {
-            entry: PD[DD],
-            place: DD,
-            mvp: PD[DD][0] === GD,
-            tdm: LD
-          }, DD)))
-        }), !oD && (0, tD.jsxs)("div", {
+          children: ip.filter((UU => UU < lU.length)).map((UU => (0, PU.jsx)(gp, {
+            entry: lU[UU],
+            place: UU,
+            mvp: lU[UU][0] === FU,
+            tdm: SU
+          }, UU)))
+        }), !GU && (0, PU.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, tD.jsx)(jD.j, {
+          children: [(0, PU.jsx)(VU.j, {
             surface: "hud",
-            value: String(KD),
-            label: TD(`${eD}kills`)
-          }), (0, tD.jsx)(jD.j, {
+            value: String(IU),
+            label: dU(`${CU}kills`)
+          }), (0, PU.jsx)(VU.j, {
             surface: "hud",
-            value: String(HD),
-            label: TD(`${eD}deaths`)
-          }), (0, tD.jsx)(jD.j, {
+            value: String(ZU),
+            label: dU(`${CU}deaths`)
+          }), (0, PU.jsx)(VU.j, {
             surface: "hud",
-            icon: (0, tD.jsx)(yD.e, {
+            icon: (0, PU.jsx)(AU.d, {
               name: "crosshairs"
             }),
-            value: String(QD),
-            label: TD(`${eD}bestStreak`)
-          }), (0, tD.jsx)(jD.j, {
+            value: String(xU),
+            label: dU(`${CU}bestStreak`)
+          }), (0, PU.jsx)(VU.j, {
             surface: "hud",
-            icon: (0, tD.jsx)(yD.e, {
+            icon: (0, PU.jsx)(AU.d, {
               name: "coins"
             }),
-            value: `+${rD}`,
-            label: TD(`${eD}goldEarned`),
+            value: `+${zU}`,
+            label: dU(`${CU}goldEarned`),
             gold: !0
           })]
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, tD.jsx)("span", {
-            children: TD(`${eD}backToLobby`, {
-              seconds: String(kD)
+          children: [(0, PU.jsx)("span", {
+            children: dU(`${CU}backToLobby`, {
+              seconds: String(XU)
             })
-          }), (0, tD.jsx)("span", {
+          }), (0, PU.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, tD.jsx)("i", {})
+            children: (0, PU.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function zE(DD, ED, aD, cD, mD) {
-      const [, kD, TD, vD, , nD] = ED;
-      return cD && aD ? DD(`${eD}teamWins`, {
-        team: AD(vD) ? DD(wD[vD]) : vD
-      }) : cD ? "" === nD ? DD(`${eD}matchOver`) : DD(`${eD}playerWins`, {
-        name: mD(nD)
-      }) : "win" === kD ? DD(`${eD}victory`) : aD || 0 === TD ? DD(`${eD}defeat`) : TD <= RE.length ? DD(RE[TD - 1]) : DD(`${eD}placeNth`, {
-        place: String(TD)
+    function kp(UU, pU, aU, EU, cU) {
+      const [, XU, dU, HU, , sU] = pU;
+      return EU && aU ? UU(`${CU}teamWins`, {
+        team: qU(HU) ? UU(fU[HU]) : HU
+      }) : EU ? "" === sU ? UU(`${CU}matchOver`) : UU(`${CU}playerWins`, {
+        name: cU(sU)
+      }) : "win" === XU ? UU(`${CU}victory`) : aU || 0 === dU ? UU(`${CU}defeat`) : dU <= jp.length ? UU(jp[dU - 1]) : UU(`${CU}placeNth`, {
+        place: String(dU)
       })
     }
 
-    function fE(DD, ED, aD, cD, mD) {
-      switch (ED) {
+    function op(UU, pU, aU, EU, cU) {
+      switch (pU) {
         case "timeUp":
-          return DD(oE[cD]);
+          return UU(Qp[EU]);
         case "target": {
-          const ED = LE[cD];
-          return ED && mD > 0 ? DD(ED, {
-            target: String(mD)
-          }) : DD(`${eD}reasonTarget`)
+          const pU = tp[EU];
+          return pU && cU > 0 ? UU(pU, {
+            target: String(cU)
+          }) : UU(`${CU}reasonTarget`)
         }
         case "lastTeam":
-          return DD(aD ? `${eD}reasonLastTeam` : `${eD}reasonLastPlayer`)
+          return UU(aU ? `${CU}reasonLastTeam` : `${CU}reasonLastPlayer`)
       }
     }
 
-    function lE(DD) {
+    function gp(UU) {
       let {
-        entry: ED,
-        place: aD,
-        mvp: cD,
-        tdm: mD
-      } = DD;
+        entry: pU,
+        place: aU,
+        mvp: EU,
+        tdm: cU
+      } = UU;
       const {
-        t: kD
-      } = (0, CD.H)(), TD = (0, jD.o)(), [vD, nD, sD, ID, SD] = ED, FD = (0, jD.l)();
-      return (0, tD.jsxs)(ZD.c, {
+        t: XU
+      } = (0, MU.J)(), dU = (0, VU.u)(), [HU, sU, hU, DU, nU] = pU, KU = (0, VU.m)();
+      return (0, PU.jsxs)(OU.e, {
         level: 3,
         surface: "page",
-        className: uD()("ShootingPodiumCard", `Place${aD+1}`, {
-          Mvp: cD,
-          Mine: vD === FD,
-          Team: mD
+        className: vU()("ShootingPodiumCard", `Place${aU+1}`, {
+          Mvp: EU,
+          Mine: HU === KU,
+          Team: cU
         }),
-        style: mD ? WD(sD, "tdm") : void 0,
-        children: [cD && (0, tD.jsx)("span", {
+        style: cU ? TU(hU, "tdm") : void 0,
+        children: [EU && (0, PU.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, tD.jsx)(yD.e, {
+          children: (0, PU.jsx)(AU.d, {
             name: "crown"
           })
-        }), (0, tD.jsx)("div", {
+        }), (0, PU.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, tD.jsx)(jD.e, {
-            playerId: vD
+          children: (0, PU.jsx)(VU.e, {
+            playerId: HU
           })
-        }), (0, tD.jsxs)("div", {
+        }), (0, PU.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [kD(XE[aD]), cD && ` \xb7 ${kD(`${eD}mvp`)}`]
-        }), (0, tD.jsx)("div", {
+          children: [XU(ep[aU]), EU && ` \xb7 ${XU(`${CU}mvp`)}`]
+        }), (0, PU.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: TD(nD)
-        }), (0, tD.jsx)("div", {
+          children: dU(sU)
+        }), (0, PU.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: kD(`${eD}podiumStats`, {
-            kills: String(ID),
-            score: String(SD)
+          children: XU(`${CU}podiumStats`, {
+            kills: String(DU),
+            score: String(nU)
           })
         })]
       })
     }
 
-    function hE(DD) {
-      var ED, aD;
+    function mp(UU) {
+      var pU, aU;
       let {
-        store: mD,
-        variation: kD
-      } = DD;
-      const vD = "lobby" !== (null !== (ED = null === (aD = (0, GD.f)(mD, "hud").wire) || void 0 === aD ? void 0 : aD[1]) && void 0 !== ED ? ED : "lobby");
-      return (0, NE.b)(vD), (0, cD.useEffect)((() => (0, TD.Q)((DD => (0, tD.jsx)(rE, {
-        store: mD,
-        variation: kD,
-        state: DD
-      })))), [mD, kD]), (0, tD.jsx)(xE, {
-        store: mD
+        store: cU,
+        variation: XU
+      } = UU;
+      const HU = "lobby" !== (null !== (pU = null === (aU = (0, FU.h)(cU, "hud").wire) || void 0 === aU ? void 0 : aU[1]) && void 0 !== pU ? pU : "lobby");
+      return (0, Zp.c)(HU), (0, EU.useEffect)((() => (0, dU.O)((UU => (0, PU.jsx)(Lp, {
+        store: cU,
+        variation: XU,
+        state: UU
+      })))), [cU, XU]), (0, PU.jsx)(Jp, {
+        store: cU
       })
     }
 
-    function YE(DD) {
-      return (0, tD.jsxs)(tD.Fragment, {
-        children: [(0, tD.jsx)(AE, {
-          ...DD
-        }), (0, tD.jsx)(hE, {
-          ...DD
-        }), (0, tD.jsx)(LD, {
-          ...DD
-        }), (0, tD.jsx)(hD, {
-          ...DD
+    function wp(UU) {
+      return (0, PU.jsxs)(PU.Fragment, {
+        children: [(0, PU.jsx)(Fp, {
+          ...UU
+        }), (0, PU.jsx)(mp, {
+          ...UU
+        }), (0, PU.jsx)(SU, {
+          ...UU
+        }), (0, PU.jsx)(JU, {
+          ...UU
         })]
       })
     }
-    const UE = "CubeWarfareUi",
-      pE = "CubeWarfareFfa",
-      gE = function(DD, ED, aD, kD) {
+    const Op = "CubeWarfareUi",
+      Ua = "CubeWarfareFfa",
+      pa = function(UU, pU, aU, XU) {
         let {
-          localPlayerId: ID
-        } = kD;
-        const uD = new JD,
-          yD = "tdm" === aD ? "tdm" : "ffa";
-        let SD = null,
-          CD = null,
-          FD = null;
+          localPlayerId: DU
+        } = XU;
+        const vU = new YU,
+          AU = "tdm" === aU ? "tdm" : "ffa";
+        let nU = null,
+          MU = null,
+          KU = null;
         return {
-          onCreate: DD => {
-            document.body.classList.add(UE), document.body.classList.toggle(pE, "ffa" === yD), CD = new nD.e(DD, ID), FD = (0, sD.e)(DD), SD = (0, TD.S)((0, cD.createElement)(cD.Fragment, null, (0, cD.createElement)(vD.d, {
-              controller: CD
-            }), (0, cD.createElement)(YE, {
-              store: uD,
-              votes: FD,
-              variation: yD
+          onCreate: UU => {
+            document.body.classList.add(Op), document.body.classList.toggle(Ua, "ffa" === AU), MU = new sU.d(UU, DU), KU = (0, hU.e)(UU), nU = (0, dU.R)((0, EU.createElement)(EU.Fragment, null, (0, EU.createElement)(HU.e, {
+              controller: MU
+            }), (0, EU.createElement)(wp, {
+              store: vU,
+              votes: KU,
+              variation: AU
             })), {
-              content: (0, cD.createElement)(QD, {
-                store: uD,
-                variation: yD
+              content: (0, EU.createElement)(xU, {
+                store: vU,
+                variation: AU
               })
             })
           },
           onClose: () => {
-            var DD, ED, aD;
-            document.body.classList.remove(UE, pE), null === (DD = SD) || void 0 === DD || DD(), SD = null, null === (ED = CD) || void 0 === ED || ED.dispose(), CD = null, null === (aD = FD) || void 0 === aD || aD.dispose(), FD = null
+            var UU, pU, aU;
+            document.body.classList.remove(Op, Ua), null === (UU = nU) || void 0 === UU || UU(), nU = null, null === (pU = MU) || void 0 === pU || pU.dispose(), MU = null, null === (aU = KU) || void 0 === aU || aU.dispose(), KU = null
           },
-          onAfterRender: (DD, ED) => {
-            var aD;
-            null === (aD = CD) || void 0 === aD || aD.frame(ED.cameraHeading)
+          onAfterRender: (UU, pU) => {
+            var aU;
+            null === (aU = MU) || void 0 === aU || aU.frame(pU.cameraHeading)
           },
-          onReceivedMessageFromServer: (DD, ED) => {
-            if (uD.Wy(DD, ED), DD === mD) {
-              var aD;
-              const DD = uD.get("lobby").wire;
-              null === (aD = FD) || void 0 === aD || aD.onCards("lobby" === DD[0] ? DD[9] : [])
+          onReceivedMessageFromServer: (UU, pU) => {
+            if (vU.bA(UU, pU), UU === cU) {
+              var aU;
+              const UU = vU.get("lobby").wire;
+              null === (aU = KU) || void 0 === aU || aU.onCards("lobby" === UU[0] ? UU[9] : [])
             }
           }
         }
       }
   },
-  66612: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD
+  67055: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU
     });
-    var cD = aD(70),
-      mD = aD(1435);
-    const kD = (0, cD.memo)((function(DD) {
+    var EU = aU(76),
+      cU = aU(1455);
+    const XU = (0, EU.memo)((function(UU) {
       let {
-        controller: ED
-      } = DD;
-      return (0, mD.jsxs)("div", {
+        controller: pU
+      } = UU;
+      return (0, cU.jsxs)("div", {
         className: "DamageFeedback",
-        ref: ED.bindElement,
-        children: [(0, mD.jsx)("div", {
+        ref: pU.bindElement,
+        children: [(0, cU.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, mD.jsx)("div", {
+          children: (0, cU.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, mD.jsx)("div", {
+        }), (0, cU.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  66607: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => sD
+  67047: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => hU
     });
-    var cD = aD(4976),
-      mD = aD(28);
-    const kD = "DamageFeedbackArcsShown",
-      TD = "DamageFeedbackLowShown",
-      vD = .45,
-      nD = .2;
-    class sD {
-      constructor(DD, ED) {
+    var EU = aU(5105),
+      cU = aU(31);
+    const XU = "DamageFeedbackArcsShown",
+      dU = "DamageFeedbackLowShown",
+      HU = .45,
+      sU = .2;
+    class hU {
+      constructor(UU, pU) {
         let {
-          arcs: aD = !0,
-          edgeGlow: cD = !0,
-          lowHealthShade: kD = !0,
-          enabled: TD = !0
+          arcs: aU = !0,
+          edgeGlow: EU = !0,
+          lowHealthShade: XU = !0,
+          enabled: dU = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = DD, this.localPlayerId = ED, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = UU, this.localPlayerId = pU, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.Xk = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = DD => {
-          var ED, aD;
-          this.clearHits(), this.root = DD, this.lowLayer = null !== (ED = null === DD || void 0 === DD ? void 0 : DD.querySelector(".DamageFeedbackLow")) && void 0 !== ED ? ED : null, this.arcLayer = null !== (aD = null === DD || void 0 === DD ? void 0 : DD.querySelector(".DamageFeedbackArcs")) && void 0 !== aD ? aD : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.CU = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = UU => {
+          var pU, aU;
+          this.clearHits(), this.root = UU, this.lowLayer = null !== (pU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".DamageFeedbackLow")) && void 0 !== pU ? pU : null, this.arcLayer = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.querySelector(".DamageFeedbackArcs")) && void 0 !== aU ? aU : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: aD,
-          edgeGlow: cD,
-          lowHealthShade: kD
-        }, this.enabled = TD, this.token = mD.l.subscribe("damagedByOtherPlayer", (DD => {
+          arcs: aU,
+          edgeGlow: EU,
+          lowHealthShade: XU
+        }, this.enabled = dU, this.token = cU.n.subscribe("damagedByOtherPlayer", (UU => {
           let {
-            direction: ED,
-            Jk: aD
-          } = DD;
-          this.onHurt(ED, aD)
+            direction: pU,
+            VU: aU
+          } = UU;
+          this.onHurt(pU, aU)
         })), this.syncHealth(), this.showBodyClasses()
       }
-      nG(DD) {
-        DD !== this.enabled && (this.enabled = DD, this.showBodyClasses(), DD || this.clearHits(), this.showRoot())
+      mq(UU) {
+        UU !== this.enabled && (this.enabled = UU, this.showBodyClasses(), UU || this.clearHits(), this.showRoot())
       }
-      frame(DD) {
-        this.syncHealth(), this.cameraHeading = DD;
-        for (const ED of this.arcs) this.drawArcAngle(ED)
+      frame(UU) {
+        this.syncHealth(), this.cameraHeading = UU;
+        for (const pU of this.arcs) this.drawArcAngle(pU)
       }
       dispose() {
-        mD.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(kD, TD)
+        cU.n.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(XU, dU)
       }
       showBodyClasses() {
-        document.body.classList.toggle(kD, this.enabled && this.parts.arcs), document.body.classList.toggle(TD, this.enabled && this.parts.lowHealthShade)
+        document.body.classList.toggle(XU, this.enabled && this.parts.arcs), document.body.classList.toggle(dU, this.enabled && this.parts.lowHealthShade)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var DD;
-        const ED = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          aD = null !== (DD = null === ED || void 0 === ED ? void 0 : ED.watchingId) && void 0 !== DD ? DD : null;
-        aD !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var UU;
+        const pU = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          aU = null !== (UU = null === pU || void 0 === pU ? void 0 : pU.watchingId) && void 0 !== UU ? UU : null;
+        aU !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = aD);
-        const mD = (0, cD.i)(ED, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          kD = (0, cD.i)(ED, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          TD = (0, cD.i)(ED, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(mD, this.readHealth) && Object.is(kD, this.readShield) && Object.is(TD, this.readMaxHealth)) return;
-        if (this.readHealth = mD, this.readShield = kD, this.readMaxHealth = TD, null === mD || void 0 === mD || !TD) return this.lastHealthPool = null, this.maxHealth = null, this.Xk = 1, this.dead = !1, void this.drawLow();
-        const vD = mD + (null !== kD && void 0 !== kD ? kD : 0);
-        if (null !== this.lastHealthPool && vD < this.lastHealthPool) {
-          const DD = performance.now(),
-            ED = (this.lastHealthPool - vD) / TD;
-          this.lastDrop = DD - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + ED,
+        }, this.clearHits()), this.readWatching = aU);
+        const cU = (0, EU.e)(pU, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          XU = (0, EU.e)(pU, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          dU = (0, EU.e)(pU, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(cU, this.readHealth) && Object.is(XU, this.readShield) && Object.is(dU, this.readMaxHealth)) return;
+        if (this.readHealth = cU, this.readShield = XU, this.readMaxHealth = dU, null === cU || void 0 === cU || !dU) return this.lastHealthPool = null, this.maxHealth = null, this.CU = 1, this.dead = !1, void this.drawLow();
+        const HU = cU + (null !== XU && void 0 !== XU ? XU : 0);
+        if (null !== this.lastHealthPool && HU < this.lastHealthPool) {
+          const UU = performance.now(),
+            pU = (this.lastHealthPool - HU) / dU;
+          this.lastDrop = UU - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + pU,
             at: this.lastDrop.at
           } : {
-            frac: ED,
-            at: DD
+            frac: pU,
+            at: UU
           }
         }
-        this.dead = mD <= 0, this.dead && this.clearHits(), this.lastHealthPool = vD, this.maxHealth = TD, this.Xk = mD > 0 ? mD / TD : 1, this.drawLow()
+        this.dead = cU <= 0, this.dead && this.clearHits(), this.lastHealthPool = HU, this.maxHealth = dU, this.CU = cU > 0 ? cU / dU : 1, this.drawLow()
       }
-      onHurt(DD, ED) {
+      onHurt(UU, pU) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const aD = Math.min(1, this.takeDamageFrac(ED) / .3);
-        null !== DD && this.parts.arcs && this.showArc(DD, aD), this.parts.edgeGlow && this.flashEdge(null === DD ? null : DD - this.cameraHeading, .4 + .6 * aD)
+        const aU = Math.min(1, this.takeDamageFrac(pU) / .3);
+        null !== UU && this.parts.arcs && this.showArc(UU, aU), this.parts.edgeGlow && this.flashEdge(null === UU ? null : UU - this.cameraHeading, .4 + .6 * aU)
       }
-      takeDamageFrac(DD) {
-        if (void 0 !== DD && this.maxHealth) return DD / this.maxHealth;
+      takeDamageFrac(UU) {
+        if (void 0 !== UU && this.maxHealth) return UU / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: ED
+          frac: pU
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, ED
+        }, pU
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const DD = uD((vD - this.Xk) / .25),
-          ED = uD((nD - this.Xk) / .15000000000000002),
-          aD = this.Xk < vD;
-        this.lowLayer.classList.toggle("Active", aD), this.lowLayer.classList.toggle("Critical", this.Xk < nD), this.lowLayer.style.opacity = String(aD ? .55 + .3 * DD + .15 * ED : 0)
+        const UU = AU((HU - this.CU) / .25),
+          pU = AU((sU - this.CU) / .15000000000000002),
+          aU = this.CU < HU;
+        this.lowLayer.classList.toggle("Active", aU), this.lowLayer.classList.toggle("Critical", this.CU < sU), this.lowLayer.style.opacity = String(aU ? .55 + .3 * UU + .15 * pU : 0)
       }
-      showArc(DD, ED) {
-        var aD, cD;
+      showArc(UU, pU) {
+        var aU, EU;
         if (!this.arcLayer) return;
-        let mD = this.arcs.find((ED => ID(ED.direction, DD) < .6));
-        if (!mD) {
-          const ED = document.createElement("div");
-          ED.className = "DamageFeedbackArc", ED.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(ED), mD = {
-            element: ED,
-            direction: DD,
+        let cU = this.arcs.find((pU => vU(pU.direction, UU) < .6));
+        if (!cU) {
+          const pU = document.createElement("div");
+          pU.className = "DamageFeedbackArc", pU.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(pU), cU = {
+            element: pU,
+            direction: UU,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(mD)
+          }, this.arcs.push(cU)
         }
-        mD.direction = DD, this.drawArcAngle(mD);
-        const kD = mD.fade ? Number(getComputedStyle(mD.element).opacity) : 0;
-        null === (aD = mD.fade) || void 0 === aD || aD.cancel(), null === (cD = mD.pop) || void 0 === cD || cD.cancel(), mD.element.style.opacity = "1";
-        const TD = mD.element.animate([{
-          opacity: kD
+        cU.direction = UU, this.drawArcAngle(cU);
+        const XU = cU.fade ? Number(getComputedStyle(cU.element).opacity) : 0;
+        null === (aU = cU.fade) || void 0 === aU || aU.cancel(), null === (EU = cU.pop) || void 0 === EU || EU.cancel(), cU.element.style.opacity = "1";
+        const dU = cU.element.animate([{
+          opacity: XU
         }, {
           opacity: 1
         }], 144);
-        mD.fade = TD, mD.pop = mD.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * ED
+        cU.fade = dU, cU.pop = cU.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * pU
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const vD = mD;
-        TD.onfinish = () => {
-          if (vD.fade !== TD) return;
-          const DD = vD.element.animate([{
+        const HU = cU;
+        dU.onfinish = () => {
+          if (HU.fade !== dU) return;
+          const UU = HU.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1664,120 +1671,118 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          DD.startTime = TD.startTime, vD.fade = DD, DD.onfinish = () => {
-            vD.fade === DD && (vD.element.remove(), yD(this.arcs, vD))
+          UU.startTime = dU.startTime, HU.fade = UU, UU.onfinish = () => {
+            HU.fade === UU && (HU.element.remove(), nU(this.arcs, HU))
           }
         }
       }
-      drawArcAngle(DD) {
-        const ED = DD.direction - this.cameraHeading;
-        (null === DD.drawnAngle || Math.abs(ED - DD.drawnAngle) > .005) && (DD.drawnAngle = ED, DD.element.style.rotate = `${ED}rad`)
+      drawArcAngle(UU) {
+        const pU = UU.direction - this.cameraHeading;
+        (null === UU.drawnAngle || Math.abs(pU - UU.drawnAngle) > .005) && (UU.drawnAngle = pU, UU.element.style.rotate = `${pU}rad`)
       }
-      flashEdge(DD, ED) {
-        var aD, cD, mD;
+      flashEdge(UU, pU) {
+        var aU, EU, cU;
         if (!this.root) return;
-        let kD = this.flashes.find((ED => null === ED.angle || null === DD ? ED.angle === DD : ID(ED.angle, DD) < .5));
-        if (!kD) {
-          const ED = document.createElement("div");
-          ED.className = "DamageFeedbackFlash";
-          const aD = ED.appendChild(document.createElement("div"));
-          aD.className = "DamageFeedbackFlashGlow", this.root.insertBefore(ED, this.arcLayer), kD = {
-            element: ED,
-            glow: aD,
-            angle: DD,
+        let XU = this.flashes.find((pU => null === pU.angle || null === UU ? pU.angle === UU : vU(pU.angle, UU) < .5));
+        if (!XU) {
+          const pU = document.createElement("div");
+          pU.className = "DamageFeedbackFlash";
+          const aU = pU.appendChild(document.createElement("div"));
+          aU.className = "DamageFeedbackFlashGlow", this.root.insertBefore(pU, this.arcLayer), XU = {
+            element: pU,
+            glow: aU,
+            angle: UU,
             level: 0,
             animation: null
-          }, this.flashes.push(kD)
+          }, this.flashes.push(XU)
         }
-        const TD = null === (aD = kD.animation) || void 0 === aD || null === (cD = aD.effect) || void 0 === cD ? void 0 : cD.getComputedTiming().progress,
-          vD = null === TD || void 0 === TD ? 0 : kD.level * (1 - TD);
-        kD.level = Math.min(1, Math.max(ED, vD + .6 * ED)), kD.angle = DD;
+        const dU = null === (aU = XU.animation) || void 0 === aU || null === (EU = aU.effect) || void 0 === EU ? void 0 : EU.getComputedTiming().progress,
+          HU = null === dU || void 0 === dU ? 0 : XU.level * (1 - dU);
+        XU.level = Math.min(1, Math.max(pU, HU + .6 * pU)), XU.angle = UU;
         const {
-          x: nD,
-          y: sD,
-          rx: uD,
-          ry: SD
-        } = function(DD, ED) {
-          const aD = window.innerWidth,
-            cD = window.innerHeight;
-          if (null === DD) return {
-            x: aD / 2,
-            y: cD / 2,
-            rx: 0,
-            ry: 0
-          };
-          const mD = Math.sin(DD),
-            kD = -Math.cos(DD),
-            TD = aD / 2 / Math.max(1e-6, Math.abs(mD)),
-            vD = cD / 2 / Math.max(1e-6, Math.abs(kD)),
-            nD = Math.min(TD, vD),
-            sD = Math.round(aD / 2 + mD * nD),
-            ID = Math.round(cD / 2 + kD * nD),
-            uD = cD / 100 * (.85 + .25 * ED),
-            yD = TD <= vD,
-            SD = Math.round((yD ? 30 : 74) * uD),
-            CD = Math.round((yD ? 58 : 26) * uD);
-          return {
-            x: sD,
-            y: ID,
-            rx: SD,
-            ry: CD
-          }
-        }(DD, kD.level), {
-          style: CD
-        } = kD.glow;
-        kD.glow.classList.toggle("Everywhere", null === DD), CD.setProperty("--glowX", `${nD}px`), CD.setProperty("--glowY", `${sD}px`), CD.setProperty("--glowRx", `${uD}px`), CD.setProperty("--glowRy", `${SD}px`), kD.element.style.transformOrigin = `${nD}px ${sD}px`, null === (mD = kD.animation) || void 0 === mD || mD.cancel();
-        const FD = kD.element.animate([{
+          x: sU,
+          y: hU,
+          rx: AU,
+          ry: MU
+        } = DU(UU, XU.level), {
+          style: KU
+        } = XU.glow;
+        XU.glow.classList.toggle("Everywhere", null === UU), KU.setProperty("--glowX", `${sU}px`), KU.setProperty("--glowY", `${hU}px`), KU.setProperty("--glowRx", `${AU}px`), KU.setProperty("--glowRy", `${MU}px`), XU.element.style.transformOrigin = `${sU}px ${hU}px`, null === (cU = XU.animation) || void 0 === cU || cU.cancel();
+        const VU = XU.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: kD.level,
+          opacity: XU.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * kD.level,
+          opacity: .8 * XU.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * kD.level
+          duration: 520 + 180 * XU.level
         });
-        kD.animation = FD;
-        const jD = kD;
-        FD.onfinish = () => {
-          jD.animation === FD && (jD.element.remove(), yD(this.flashes, jD))
+        XU.animation = VU;
+        const bU = XU;
+        VU.onfinish = () => {
+          bU.animation === VU && (bU.element.remove(), nU(this.flashes, bU))
         }
       }
       clearHits() {
-        for (const cD of this.arcs) {
-          var DD, ED;
-          null === (DD = cD.fade) || void 0 === DD || DD.cancel(), cD.fade = null, null === (ED = cD.pop) || void 0 === ED || ED.cancel(), cD.element.remove()
+        for (const EU of this.arcs) {
+          var UU, pU;
+          null === (UU = EU.fade) || void 0 === UU || UU.cancel(), EU.fade = null, null === (pU = EU.pop) || void 0 === pU || pU.cancel(), EU.element.remove()
         }
         this.arcs.length = 0;
-        for (const cD of this.flashes) {
-          var aD;
-          null === (aD = cD.animation) || void 0 === aD || aD.cancel(), cD.element.remove()
+        for (const EU of this.flashes) {
+          var aU;
+          null === (aU = EU.animation) || void 0 === aU || aU.cancel(), EU.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function ID(DD, ED) {
-      return Math.abs(Math.atan2(Math.sin(DD - ED), Math.cos(DD - ED)))
+    function DU(UU, pU) {
+      const aU = window.innerWidth,
+        EU = window.innerHeight;
+      if (null === UU) return {
+        x: aU / 2,
+        y: EU / 2,
+        rx: 0,
+        ry: 0
+      };
+      const cU = Math.sin(UU),
+        XU = -Math.cos(UU),
+        dU = aU / 2 / Math.max(1e-6, Math.abs(cU)),
+        HU = EU / 2 / Math.max(1e-6, Math.abs(XU)),
+        sU = Math.min(dU, HU),
+        hU = EU / 100 * (.85 + .25 * pU),
+        DU = dU <= HU;
+      return {
+        x: Math.round(aU / 2 + cU * sU),
+        y: Math.round(EU / 2 + XU * sU),
+        rx: Math.round((DU ? 30 : 74) * hU),
+        ry: Math.round((DU ? 58 : 26) * hU)
+      }
     }
 
-    function uD(DD) {
-      return Math.max(0, Math.min(1, DD))
+    function vU(UU, pU) {
+      return Math.abs(Math.atan2(Math.sin(UU - pU), Math.cos(UU - pU)))
     }
 
-    function yD(DD, ED) {
-      const aD = DD.indexOf(ED); - 1 !== aD && DD.splice(aD, 1)
+    function AU(UU) {
+      return Math.max(0, Math.min(1, UU))
+    }
+
+    function nU(UU, pU) {
+      const aU = UU.indexOf(pU); - 1 !== aU && UU.splice(aU, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

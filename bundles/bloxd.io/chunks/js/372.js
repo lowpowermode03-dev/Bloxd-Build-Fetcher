@@ -1,91 +1,86 @@
 export const id = 372;
 export const ids = [372];
 export const modules = {
-  55881: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      handleLobbyPromoMessage: () => eD
+  56154: (UU, pU, aU) => {
+    aU.d(pU, {
+      collectImportedWorldCodePluginNames: () => vU
     });
-    var cD = aD(1632),
-      mD = aD(43265),
-      kD = aD(925),
-      TD = aD(2852),
-      vD = aD(2772),
-      nD = aD(1762),
-      sD = aD(1819),
-      ID = aD(5583),
-      uD = aD(785);
-    let yD = null;
+    var EU = aU(5091),
+      cU = aU(43535),
+      XU = aU(55810),
+      dU = aU.n(XU);
 
-    function SD() {
-      var DD;
-      null === (DD = yD) || void 0 === DD || DD(), yD = null
+    function HU(UU) {
+      const pU = UU.importClause;
+      if (!pU) return !0;
+      if (pU.isTypeOnly) return !1;
+      const aU = pU.namedBindings;
+      return !(aU && !dU().isNamespaceImport(aU)) || (!!pU.name || aU.elements.some((UU => !UU.isTypeOnly)))
     }
-    const CD = 6e5,
-      FD = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function jD(DD) {
-      if (null === (0, mD.n)(DD)) return;
-      const ED = function() {
-        SD();
-        let DD = !1,
-          ED = null;
-        const {
-          websocketUrl: aD,
-          lobbyName: cD
-        } = vD.gameBridge.latest("connectedGame"), mD = vD.gameBridge.subscribe("connectedGame", (DD => {
-          DD.websocketUrl === aD && DD.lobbyName === cD || kD()
-        }));
-
-        function kD() {
-          var aD;
-          DD = !0, null === (aD = ED) || void 0 === aD || aD(), mD()
-        }
-        return yD = kD, () => {
-          if (DD) return;
-          (0, uD.g)("lobby_promo_v1"), (0, ID.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const aD = performance.now();
-          ED = (0, sD.r)((DD => {
-            let {
-              fps: ED,
-              startMs: cD
-            } = DD;
-            cD >= aD && (kD(), (0, ID.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", ED.toFixed(1)))
-          }))
-        }
-      }();
-      (0, nD.x)(cD.M, {
-        maxAgeMs: CD
-      }).catch((() => null)).then((DD => {
-        if (null === DD) return;
-        const aD = (0, kD.t)(),
-          cD = null !== aD && FD.has(aD),
-          mD = DD && (0, TD.purchasesAllowed)() && !cD;
-        vD.gameBridge.send("setLobbyPromoShown", mD && "display" === uD.b.lobby_promo_v1), mD && ED()
-      }))
+    function sU(UU) {
+      return !UU.isTypeOnly && (!UU.exportClause || !dU().isNamedExports(UU.exportClause) || (0 === UU.exportClause.elements.length || UU.exportClause.elements.some((UU => !UU.isTypeOnly))))
     }
-    let VD = !1;
 
-    function eD(DD, ED) {
-      DD === mD.d ? jD(ED) : DD === mD.g ? function(DD) {
-        const ED = (0, mD.n)(DD);
-        null !== ED && (VD = !0, aD.e(270).then((() => aD(67006))).then((DD => {
-          let {
-            openLobbyPromoPopup: aD
-          } = DD;
-          aD(ED.pack)
-        })).catch((DD => {
-          console.error("Lobby promo popup failed to load", DD)
-        })))
-      }(ED) : DD === mD.b && (SD(), VD && aD.e(270).then((() => aD(67006))).then((DD => {
-        let {
-          closeLobbyPromoPopup: ED
-        } = DD;
-        ED()
-      })).catch((DD => {
-        console.error("Lobby promo popup failed to load", DD)
-      })))
+    function hU(UU) {
+      return dU().isImportDeclaration(UU) && dU().isStringLiteral(UU.moduleSpecifier) && HU(UU) || dU().isExportDeclaration(UU) && UU.moduleSpecifier && dU().isStringLiteral(UU.moduleSpecifier) && sU(UU) ? UU.moduleSpecifier.text : dU().isImportEqualsDeclaration(UU) && !UU.isTypeOnly && dU().isExternalModuleReference(UU.moduleReference) && UU.moduleReference.expression && dU().isStringLiteral(UU.moduleReference.expression) ? UU.moduleReference.expression.text : dU().isCallExpression(UU) && dU().isIdentifier(UU.expression) && "require" === UU.expression.text && 1 === UU.arguments.length && dU().isStringLiteral(UU.arguments[0]) ? UU.arguments[0].text : void 0
     }
-  }
+
+    function DU(UU, pU, aU) {
+      if (!pU.startsWith("./") && !pU.startsWith("../")) return;
+      const cU = ((UU.includes("/") ? UU.slice(0, UU.lastIndexOf("/") + 1) : "") + pU).split("/"),
+        XU = [];
+      for (const EU of cU)
+        if ("" !== EU && "." !== EU)
+          if (".." !== EU) XU.push(EU);
+          else {
+            if (0 === XU.length) return;
+            XU.pop()
+          } const dU = XU.join("/");
+      for (const HU of [dU, `${dU}.ts`, `${dU}.js`])
+        if (HU in aU && !(0, EU.s)(HU)) return HU
+    }
+
+    function vU(UU) {
+      const pU = new Set,
+        aU = (0, cU.d)(UU);
+      if (!aU) return [];
+      const EU = [aU],
+        XU = new Set;
+      for (; EU.length > 0;) {
+        const aU = EU.pop();
+        if (!aU || XU.has(aU)) continue;
+        XU.add(aU);
+        const HU = dU().createSourceFile(aU, UU[aU], dU().ScriptTarget.Latest, !1),
+          sU = HU => {
+            const vU = hU(HU),
+              AU = vU ? (0, cU.u)(vU) : null;
+            if (AU) pU.add(AU);
+            else if (vU) {
+              const pU = DU(aU, vU, UU);
+              pU && !XU.has(pU) && EU.push(pU)
+            }
+            dU().forEachChild(HU, sU)
+          };
+        sU(HU)
+      }
+      return [...pU].sort()
+    }
+  },
+  55852: UU => {
+    function pU(UU) {
+      var pU = new Error("Cannot find module '" + UU + "'");
+      throw pU.code = "MODULE_NOT_FOUND", pU
+    }
+    pU.keys = () => [], pU.resolve = pU, pU.id = 55852, UU.exports = pU
+  },
+  55836: () => {},
+  55819: () => {},
+  55861: () => {},
+  55829: () => {},
+  55827: () => {},
+  55812: () => {},
+  55844: () => {}
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

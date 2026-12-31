@@ -1,557 +1,1448 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  45089: (DD, ED, aD) => {
-    function cD(DD) {
-      return "string" === typeof DD ? DD : DD.key
-    }
-    aD.d(ED, {
-      b: () => mD,
-      c: () => cD
+  44920: (UU, pU, aU) => {
+    aU.d(pU, {
+      $c: () => sp,
+      $e: () => ma,
+      Ac: () => hU,
+      B: () => tp,
+      Bd: () => Ha,
+      Bg: () => ia,
+      Cb: () => np,
+      Cd: () => sa,
+      Cg: () => fa,
+      De: () => fU,
+      Df: () => Fa,
+      Ec: () => Jp,
+      F: () => tU,
+      Fd: () => WU,
+      Gb: () => Hp,
+      Gd: () => uU,
+      Gf: () => xa,
+      Gg: () => ya,
+      He: () => vU,
+      Hg: () => ba,
+      I: () => kp,
+      Ic: () => jU,
+      If: () => Pa,
+      Je: () => Da,
+      K: () => AU,
+      Kb: () => cU,
+      Kd: () => BU,
+      Kf: () => za,
+      Kg: () => Ga,
+      L: () => cp,
+      Lg: () => Ra,
+      Mc: () => JU,
+      Mf: () => Za,
+      N: () => PU,
+      Nc: () => op,
+      Ne: () => sE,
+      O: () => ZU,
+      Ob: () => bU,
+      Od: () => NU,
+      Pc: () => Ep,
+      Pe: () => pE,
+      Pg: () => Wa,
+      Q: () => IU,
+      Qd: () => YU,
+      Qf: () => Ia,
+      Rb: () => Cp,
+      Se: () => ra,
+      Sg: () => ga,
+      Tc: () => vp,
+      Td: () => Mp,
+      Tf: () => aE,
+      Tg: () => Ta,
+      U: () => Qp,
+      Ue: () => qa,
+      Uf: () => hE,
+      V: () => nU,
+      Vb: () => gU,
+      Ve: () => Ja,
+      Vg: () => ka,
+      Wd: () => sU,
+      Wg: () => Ma,
+      X: () => QU,
+      Xc: () => FU,
+      Xg: () => Va,
+      Yb: () => pa,
+      Yf: () => cE,
+      Z: () => vE,
+      Zb: () => xU,
+      Zc: () => hp,
+      Ze: () => Ka,
+      Zf: () => dE,
+      _d: () => DU,
+      _f: () => EE,
+      ac: () => wU,
+      ae: () => Vp,
+      b: () => XU,
+      bb: () => Ua,
+      bd: () => ap,
+      bf: () => oa,
+      cb: () => oU,
+      cg: () => XE,
+      df: () => Ya,
+      ec: () => mU,
+      ee: () => yp,
+      ef: () => La,
+      f: () => dU,
+      fb: () => wp,
+      fd: () => RU,
+      ff: () => Na,
+      fg: () => HE,
+      gb: () => Op,
+      hb: () => kU,
+      hc: () => pp,
+      hd: () => TU,
+      he: () => iU,
+      hf: () => UE,
+      i: () => qU,
+      id: () => EU,
+      jc: () => Kp,
+      jg: () => wa,
+      kb: () => mp,
+      ke: () => Ap,
+      l: () => LU,
+      lc: () => yU,
+      ld: () => lU,
+      le: () => gp,
+      lf: () => ua,
+      me: () => Ea,
+      mf: () => ja,
+      n: () => va,
+      nd: () => dp,
+      ng: () => la,
+      ob: () => GU,
+      oc: () => zU,
+      pb: () => Xa,
+      pc: () => Xp,
+      pf: () => Ba,
+      pg: () => Ca,
+      qe: () => jp,
+      r: () => ha,
+      rc: () => CU,
+      rd: () => VU,
+      re: () => Up,
+      sb: () => da,
+      sf: () => ta,
+      tb: () => SU,
+      tc: () => rU,
+      tf: () => Qa,
+      tg: () => Oa,
+      ud: () => KU,
+      v: () => HU,
+      vb: () => ca,
+      ve: () => OU,
+      wc: () => Dp,
+      x: () => ep,
+      xf: () => ea,
+      xg: () => Sa,
+      yb: () => aa,
+      yd: () => MU,
+      ze: () => eU,
+      zf: () => DE
     });
-    class mD {
-      constructor(DD, ED) {
-        this.layout = ED, this.layers = new Map;
-        const aD = DD.split("\n"),
-          cD = ED.imagesPerAtlas.reduce(((DD, ED) => DD + ED), 0);
-        aD.length === cD && ED.blockAtlasUrls.length === ED.imagesPerAtlas.length ? aD.forEach(((DD, ED) => {
-          this.layers.set(DD, ED)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${aD.length} texture names for the built atlas's ${cD} layers`)
+    const EU = -2147483648,
+      cU = 12,
+      XU = 12,
+      dU = 4095,
+      HU = {
+        Lifeform: 1,
+        Throwable: 2,
+        Mesh: 3,
+        Audio: 4,
+        Item: 5
+      },
+      sU = {
+        Alive: 1,
+        Crouching: 2,
+        OnGround: 4,
+        InFluid: 8,
+        Spectating: 16,
+        AttemptingBreak: 32,
+        Aiming: 64,
+        FirstPerson: 128,
+        Replay: 256,
+        Breaking: 512,
+        CursorAim: 1024,
+        FreeCam: 2048,
+        ZoomFirstPerson: 4096,
+        JumpHeld: 8192,
+        Flying: 16384,
+        CanFly: 32768,
+        PadSneakToggled: 65536,
+        DropAhead: 131072,
+        FreeCamMoves: 262144
+      },
+      hU = {
+        None: 0,
+        Entity: 1,
+        Open: 2,
+        Close: 3,
+        Milk: 4,
+        Shear: 5,
+        Tame: 6,
+        TameWith: 7,
+        Feed: 8,
+        Ride: 9
+      },
+      DU = {
+        Off: 0,
+        Key: 1,
+        Touch: 2
+      },
+      vU = {
+        Alive: 16
+      },
+      AU = 32,
+      nU = {
+        Stored: 1,
+        Unloaded: 2,
+        ResetAll: 4
+      },
+      MU = {
+        opacity: 0,
+        zIndex: 1,
+        overlayColour: 2,
+        canAttack: 3,
+        canSee: 4,
+        interactable: 5,
+        interactionPrompt: 6,
+        showDamageAmounts: 7,
+        lockHeadToBody: 8,
+        killfeedColour: 9,
+        meshScaling: 10,
+        colorInLobbyLeaderboard: 11,
+        lobbyLeaderboardValues: 12,
+        lobbyLeaderboardTags: 13,
+        nameTagInfo: 14,
+        hasPriorityNametag: 15,
+        alwaysInInterest: 16,
+        multilineTextBox: 17,
+        ranks: 18,
+        nameColour: 19,
+        hideNameSeed: 20,
+        _leaderboardAround: 21,
+        _invincible: 22,
+        _isAlive: 23,
+        _invisibleEffect: 24,
+        _glowingEffect: 25,
+        _armourReductionSum: 26,
+        _protectionEnchantSum: 27,
+        _receivingDamageMultiplier: 28
+      },
+      KU = 4294967295,
+      VU = 0,
+      bU = 4294967295,
+      CU = 4,
+      rU = 123,
+      TU = -2147483648,
+      fU = {
+        Off: 0,
+        All: 1,
+        Filter: 2
+      },
+      WU = 51,
+      qU = 5,
+      lU = 4294967295,
+      RU = 4294967295,
+      FU = 128,
+      PU = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      IU = 16,
+      ZU = 255,
+      xU = {
+        Off: 0,
+        On: 1,
+        Keep: 2
+      },
+      zU = {
+        AltVeto: 1,
+        AltAction: 2,
+        Click: 3,
+        ChangeBlock: 4,
+        DropItem: 5,
+        Tick: 6,
+        Message: 7,
+        Create: 8,
+        Director: 11
+      },
+      BU = {
+        Hotbar: 256,
+        Drop: 257
+      },
+      uU = {
+        Down: 1,
+        Next: 2,
+        Stack: 4,
+        Repeat: 8
+      },
+      YU = {
+        Rate: 0,
+        Gyro: 1
+      },
+      NU = {
+        Active: 1,
+        JumpHeld: 2,
+        JumpPressed: 4,
+        Running: 8,
+        SprintHeld: 16,
+        SneakHeld: 32,
+        SneakHoldMode: 64,
+        Peek: 128,
+        EndToggle: 256
+      },
+      LU = {
+        Prevent: 0,
+        Allow: 1,
+        PreventPlacement: 2
+      },
+      GU = {
+        None: 0,
+        Pose: 1,
+        FaceMovement: 2,
+        FaceCamera: 3,
+        FaceCursor: 4
+      },
+      SU = {
+        LookPointed: 1,
+        Held: 2
+      },
+      iU = 3,
+      jU = {
+        Synced: 0,
+        ChestOpened: 1,
+        ChestClosed: 2,
+        ChestRefreshed: 3,
+        EnchantingTable: 4,
+        HotbarRequest: 5,
+        Scrolled: 6,
+        NumberKey: 7,
+        DropRequested: 8
+      },
+      eU = {
+        ToggleMenu: 0,
+        EditBoard: 1,
+        EditCodeBlock: 2,
+        ViewCodeBlock: 3,
+        EditCustomLobbyBlock: 4,
+        OpenIronChest: 5,
+        EditNameTag: 6,
+        EditBook: 7,
+        CantChangeBlock: 8,
+        MiddleBarStart: 9,
+        MiddleBarStop: 10,
+        AimingOverlay: 11,
+        BottomMessage: 12,
+        Hitmarker: 13,
+        ShotsLeft: 14,
+        Crosshair: 15,
+        ChargeStage: 16,
+        EmoteWheelClose: 17,
+        BlockMined: 18
+      },
+      QU = {
+        Alt: 1,
+        Up: 2,
+        HasPos: 4,
+        AttackOnly: 8
+      },
+      tU = {
+        Solid: 1,
+        Fluid: 2,
+        PlaceOver: 4
+      },
+      JU = {
+        Stackable: 1
+      },
+      yU = {
+        granule: 1,
+        wood: 2,
+        rock: 3,
+        cuttable: 4
+      },
+      kU = {
+        Detail: 1,
+        RoomForOne: 2
+      },
+      oU = {
+        HaveIngredients: 1,
+        Listed: 2
+      },
+      gU = {
+        HasOpts: 1
+      },
+      mU = {
+        Flat: 0,
+        Chevrons: 1,
+        FurnaceFire: 2,
+        FlatOpaque: 3,
+        FlatOnTop: 4
+      },
+      wU = {
+        Up: 1,
+        Down: 2
+      },
+      OU = {
+        TwoD: 1,
+        Loop: 2
+      },
+      Up = {
+        StopAfter: 1
+      },
+      pp = {
+        Anchor: 1,
+        Visible: 2,
+        UvOffset: 4,
+        Visibility: 8,
+        Scale: 16
+      },
+      ap = {
+        Pose: 1,
+        Visible: 2,
+        Clip: 4,
+        Perch: 8,
+        Opacity: 16
+      },
+      Ep = 255,
+      cp = 65535,
+      Xp = 255,
+      dp = 65535,
+      Hp = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      sp = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      hp = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      Dp = {
+        Bytes: 16,
+        Hidden: 2147483648,
+        Max: 262144
+      },
+      vp = 4294967295,
+      Ap = 4294967295,
+      np = 255,
+      Mp = {
+        PresetNone: 65535,
+        HasBox: 1,
+        Anchored: 1,
+        Local: 2,
+        MaxOpts: 4096,
+        MaxBurst: 2e3,
+        MaxPoints: 512,
+        PointBytes: 16,
+        MaxKey: 1073741823,
+        MaxLiveKeys: 256
+      },
+      Kp = {
+        critical: 123
+      },
+      Vp = 4294967295,
+      bp = {
+        BYTES: 4,
+        rA: (UU, pU) => UU.getUint32(pU + 0, !0)
+      },
+      Cp = {
+        BYTES: 12,
+        serverId: (UU, pU) => UU.getInt32(pU + 0, !0),
+        index: (UU, pU) => UU.getUint32(pU + 4, !0),
+        kind: (UU, pU) => UU.getUint16(pU + 8, !0)
+      },
+      rp = {
+        BYTES: 20,
+        pos: (UU, pU, aU) => UU.getInt32(pU + 0 + 4 * aU, !0),
+        actual: (UU, pU) => UU.getUint32(pU + 12, !0),
+        dataLen: (UU, pU) => UU.getUint32(pU + 16, !0)
+      },
+      Tp = {
+        BYTES: 20,
+        what: (UU, pU) => UU.getUint8(pU + 0),
+        value: (UU, pU) => UU.getInt16(pU + 2, !0),
+        pos: (UU, pU, aU) => UU.getInt32(pU + 4 + 4 * aU, !0),
+        block: (UU, pU) => UU.getUint32(pU + 16, !0)
+      },
+      fp = {
+        BYTES: 4,
+        item: (UU, pU) => UU.getUint16(pU + 0, !0),
+        slot: (UU, pU) => UU.getUint8(pU + 2)
+      },
+      Wp = {
+        BYTES: 16,
+        target: (UU, pU) => UU.getInt32(pU + 0, !0),
+        damage: (UU, pU) => UU.getFloat32(pU + 4, !0),
+        distance: (UU, pU) => UU.getFloat32(pU + 8, !0),
+        crit: (UU, pU) => UU.getUint8(pU + 12)
+      },
+      qp = {
+        BYTES: 4,
+        slot: (UU, pU) => UU.getUint16(pU + 0, !0)
+      },
+      lp = {
+        BYTES: 20,
+        what: (UU, pU) => UU.getUint8(pU + 0),
+        value: (UU, pU) => UU.getInt16(pU + 2, !0),
+        pos: (UU, pU, aU) => UU.getInt32(pU + 4 + 4 * aU, !0),
+        block: (UU, pU) => UU.getUint32(pU + 16, !0)
+      },
+      Rp = {
+        BYTES: 12,
+        serverId: (UU, pU) => UU.getInt32(pU + 0, !0),
+        index: (UU, pU) => UU.getUint32(pU + 4, !0),
+        what: (UU, pU) => UU.getUint16(pU + 8, !0)
+      },
+      Fp = {
+        BYTES: 24,
+        cx: (UU, pU) => UU.getInt32(pU + 0, !0),
+        cy: (UU, pU) => UU.getInt32(pU + 4, !0),
+        cz: (UU, pU) => UU.getInt32(pU + 8, !0),
+        slot: (UU, pU) => UU.getUint32(pU + 12, !0),
+        generation: (UU, pU) => UU.getUint32(pU + 16, !0),
+        flags: (UU, pU) => UU.getUint32(pU + 20, !0)
+      },
+      Pp = {
+        BYTES: 44,
+        pos: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        sound: (UU, pU) => UU.getUint16(pU + 24, !0),
+        flags: (UU, pU) => UU.getUint16(pU + 26, !0),
+        handle: (UU, pU) => UU.getUint32(pU + 28, !0),
+        volume: (UU, pU) => UU.getFloat32(pU + 32, !0),
+        rate: (UU, pU) => UU.getFloat32(pU + 36, !0),
+        refDist: (UU, pU) => UU.getFloat32(pU + 40, !0)
+      },
+      Ip = {
+        BYTES: 28,
+        pos: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        handle: (UU, pU) => UU.getUint32(pU + 24, !0)
+      },
+      Zp = {
+        BYTES: 16,
+        handle: (UU, pU) => UU.getUint32(pU + 0, !0),
+        volume: (UU, pU) => UU.getFloat32(pU + 4, !0),
+        rate: (UU, pU) => UU.getFloat32(pU + 8, !0),
+        refDist: (UU, pU) => UU.getFloat32(pU + 12, !0)
+      },
+      xp = {
+        BYTES: 12,
+        handle: (UU, pU) => UU.getUint32(pU + 0, !0),
+        to: (UU, pU) => UU.getFloat32(pU + 4, !0),
+        ms: (UU, pU) => UU.getUint16(pU + 8, !0),
+        flags: (UU, pU) => UU.getUint16(pU + 10, !0)
+      },
+      zp = {
+        BYTES: 4,
+        handle: (UU, pU) => UU.getUint32(pU + 0, !0)
+      },
+      Bp = {
+        BYTES: 8,
+        reason: (UU, pU) => UU.getUint8(pU + 0),
+        code: (UU, pU) => UU.getUint8(pU + 1),
+        version: (UU, pU) => UU.getUint32(pU + 4, !0)
+      },
+      Yp = {
+        BYTES: 4,
+        key: (UU, pU) => UU.getUint8(pU + 0),
+        tag: (UU, pU) => UU.getUint8(pU + 1)
+      },
+      Np = {
+        BYTES: 16,
+        save: (UU, pU) => UU.getUint32(pU + 0, !0),
+        index: (UU, pU) => UU.getUint32(pU + 4, !0),
+        ptr: (UU, pU) => UU.getUint32(pU + 8, !0),
+        len: (UU, pU) => UU.getUint32(pU + 12, !0)
+      },
+      Lp = {
+        BYTES: 16,
+        save: (UU, pU) => UU.getUint32(pU + 0, !0),
+        kind: (UU, pU) => UU.getUint8(pU + 4),
+        parts: (UU, pU) => UU.getUint32(pU + 8, !0),
+        bytes: (UU, pU) => UU.getUint32(pU + 12, !0)
+      },
+      Gp = {
+        BYTES: 4,
+        totalTicks: (UU, pU) => UU.getUint32(pU + 0, !0)
+      },
+      Sp = {
+        BYTES: 24,
+        what: (UU, pU) => UU.getUint8(pU + 0),
+        int: (UU, pU) => UU.getInt32(pU + 4, !0),
+        x: (UU, pU) => UU.getFloat64(pU + 8, !0),
+        y: (UU, pU) => UU.getFloat64(pU + 16, !0)
+      },
+      ip = {
+        BYTES: 8,
+        what: (UU, pU) => UU.getUint8(pU + 0),
+        kind: (UU, pU) => UU.getUint8(pU + 1),
+        save: (UU, pU) => UU.getUint32(pU + 4, !0)
+      },
+      jp = {
+        BYTES: 4,
+        KH: (UU, pU) => UU.getUint16(pU + 0, !0)
+      },
+      ep = {
+        BYTES: 360,
+        eye: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        localPos: (UU, pU, aU) => UU.getFloat64(pU + 24 + 8 * aU, !0),
+        PUU: (UU, pU, aU) => UU.getFloat64(pU + 48 + 8 * aU, !0),
+        viewProj: (UU, pU, aU) => UU.getFloat32(pU + 72 + 4 * aU, !0),
+        origin: (UU, pU, aU) => UU.getInt32(pU + 136 + 4 * aU, !0),
+        heading: (UU, pU) => UU.getFloat32(pU + 148, !0),
+        pitch: (UU, pU) => UU.getFloat32(pU + 152, !0),
+        tanHalfFovX: (UU, pU) => UU.getFloat32(pU + 156, !0),
+        tanHalfFovY: (UU, pU) => UU.getFloat32(pU + 160, !0),
+        viewportCss: (UU, pU, aU) => UU.getFloat32(pU + 164 + 4 * aU, !0),
+        localVel: (UU, pU, aU) => UU.getFloat32(pU + 172 + 4 * aU, !0),
+        actionDir: (UU, pU, aU) => UU.getFloat32(pU + 184 + 4 * aU, !0),
+        localId: (UU, pU) => UU.getInt32(pU + 196, !0),
+        playerFlags: (UU, pU) => UU.getUint32(pU + 200, !0),
+        targetBlock: (UU, pU, aU) => UU.getInt32(pU + 204 + 4 * aU, !0),
+        targetAdjacent: (UU, pU, aU) => UU.getInt32(pU + 216 + 4 * aU, !0),
+        targetBlockId: (UU, pU) => UU.getUint32(pU + 228, !0),
+        targetNormal: (UU, pU, aU) => UU.getInt8(pU + 232 + 1 * aU),
+        targetFlags: (UU, pU) => UU.getUint8(pU + 235),
+        pickedEntity: (UU, pU) => UU.getInt32(pU + 236, !0),
+        breakingPos: (UU, pU, aU) => UU.getInt32(pU + 240 + 4 * aU, !0),
+        breakingProgress: (UU, pU) => UU.getFloat32(pU + 252, !0),
+        oR: (UU, pU) => UU.getUint16(pU + 256, !0),
+        selectedSlot: (UU, pU) => UU.getUint8(pU + 258),
+        heldFlags: (UU, pU) => UU.getUint8(pU + 259),
+        heldAttrVersion: (UU, pU) => UU.getUint32(pU + 260, !0),
+        inventoryVersion: (UU, pU) => UU.getUint32(pU + 264, !0),
+        effectsVersion: (UU, pU) => UU.getUint32(pU + 268, !0),
+        entitiesVersion: (UU, pU) => UU.getUint32(pU + 272, !0),
+        entRenderPtr: (UU, pU) => UU.getUint32(pU + 276, !0),
+        entCapacity: (UU, pU) => UU.getUint32(pU + 280, !0),
+        frameMs: (UU, pU) => UU.getFloat32(pU + 284, !0),
+        fps: (UU, pU) => UU.getFloat32(pU + 288, !0),
+        entVisPtr: (UU, pU) => UU.getUint32(pU + 292, !0),
+        momentumFrac: (UU, pU) => UU.getFloat32(pU + 296, !0),
+        chunkSlotsPtr: (UU, pU) => UU.getUint32(pU + 300, !0),
+        chunkSlotsLen: (UU, pU) => UU.getUint32(pU + 304, !0),
+        walkThroughPtr: (UU, pU) => UU.getUint32(pU + 308, !0),
+        walkThroughLen: (UU, pU) => UU.getUint32(pU + 312, !0),
+        audioViewPtr: (UU, pU) => UU.getUint32(pU + 316, !0),
+        inventoryViewPtr: (UU, pU) => UU.getUint32(pU + 320, !0),
+        eventOverflowGen: (UU, pU) => UU.getUint32(pU + 324, !0),
+        eventOverflowMask: (UU, pU) => UU.getUint32(pU + 328, !0),
+        promptEntity: (UU, pU) => UU.getInt32(pU + 332, !0),
+        replayViewPtr: (UU, pU) => UU.getUint32(pU + 336, !0),
+        slotIcon: (UU, pU) => UU.getUint32(pU + 340, !0),
+        localDeaths: (UU, pU) => UU.getUint32(pU + 344, !0),
+        cameraFar: (UU, pU) => UU.getFloat32(pU + 348, !0),
+        gliderBoostFuel: (UU, pU) => UU.getUint32(pU + 352, !0),
+        interactLabel: (UU, pU) => UU.getUint16(pU + 356, !0),
+        interactIcon: (UU, pU) => UU.getUint16(pU + 358, !0)
+      },
+      Qp = {
+        BYTES: 16,
+        voxelsPtr: (UU, pU) => UU.getUint32(pU + 0, !0),
+        version: (UU, pU) => UU.getUint32(pU + 4, !0),
+        generation: (UU, pU) => UU.getUint32(pU + 8, !0),
+        held: (UU, pU) => UU.getUint32(pU + 12, !0)
+      },
+      tp = {
+        BYTES: 64,
+        listener: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        forward: (UU, pU, aU) => UU.getFloat32(pU + 24 + 4 * aU, !0),
+        up: (UU, pU, aU) => UU.getFloat32(pU + 36 + 4 * aU, !0),
+        dropped: (UU, pU) => UU.getUint32(pU + 48, !0),
+        unfollowed: (UU, pU) => UU.getUint32(pU + 52, !0),
+        underwater: (UU, pU) => UU.getUint32(pU + 56, !0),
+        waterNear: (UU, pU) => UU.getUint32(pU + 60, !0)
+      },
+      Jp = {
+        BYTES: 8,
+        item: (UU, pU) => UU.getUint16(pU + 0, !0),
+        amount: (UU, pU) => UU.getUint16(pU + 2, !0),
+        attrVersion: (UU, pU) => UU.getUint32(pU + 4, !0)
+      },
+      yp = {
+        BYTES: 76,
+        version: (UU, pU) => UU.getUint32(pU + 0, !0),
+        state: (UU, pU) => UU.getUint8(pU + 4),
+        cameraMode: (UU, pU) => UU.getUint8(pU + 5),
+        rA: (UU, pU) => UU.getUint32(pU + 8, !0),
+        totalTicks: (UU, pU) => UU.getUint32(pU + 12, !0),
+        speed: (UU, pU) => UU.getFloat32(pU + 16, !0),
+        markIn: (UU, pU) => UU.getUint32(pU + 20, !0),
+        markOut: (UU, pU) => UU.getUint32(pU + 24, !0),
+        editVersion: (UU, pU) => UU.getUint32(pU + 28, !0),
+        drops: (UU, pU, aU) => UU.getUint32(pU + 32 + 4 * aU, !0)
+      },
+      kp = {
+        BYTES: 6,
+        flags: (UU, pU) => UU.getUint8(pU + 0),
+        harvestType: (UU, pU) => UU.getUint8(pU + 1),
+        harvestLevel: (UU, pU) => UU.getUint8(pU + 2),
+        attachedTop: (UU, pU) => UU.getUint16(pU + 4, !0)
+      },
+      op = {
+        BYTES: 3,
+        flags: (UU, pU) => UU.getUint8(pU + 0),
+        harvests: (UU, pU) => UU.getUint8(pU + 1),
+        level: (UU, pU) => UU.getUint8(pU + 2)
+      },
+      gp = {
+        BYTES: 12,
+        item: (UU, pU) => UU.getUint32(pU + 0, !0),
+        amount: (UU, pU) => UU.getFloat64(pU + 4, !0)
+      },
+      mp = {
+        BYTES: 16,
+        recipes: (UU, pU) => UU.getUint32(pU + 0, !0),
+        ingredients: (UU, pU) => UU.getUint32(pU + 4, !0),
+        craftAllTimes: (UU, pU) => UU.getUint32(pU + 8, !0),
+        flags: (UU, pU) => UU.getUint32(pU + 12, !0)
+      },
+      wp = {
+        BYTES: 10,
+        item: (UU, pU) => UU.getUint16(pU + 0, !0),
+        recipe: (UU, pU) => UU.getUint16(pU + 2, !0),
+        produces: (UU, pU) => UU.getUint16(pU + 4, !0),
+        requires: (UU, pU) => UU.getUint16(pU + 6, !0),
+        flags: (UU, pU) => UU.getUint8(pU + 8)
+      },
+      Op = {
+        BYTES: 4,
+        amount: (UU, pU) => UU.getUint16(pU + 0, !0),
+        items: (UU, pU) => UU.getUint16(pU + 2, !0)
+      },
+      Ua = {
+        BYTES: 8,
+        amount: (UU, pU) => UU.getUint32(pU + 0, !0),
+        item: (UU, pU) => UU.getUint16(pU + 4, !0),
+        from: (UU, pU) => UU.getUint16(pU + 6, !0)
+      },
+      pa = {
+        BYTES: 16,
+        serverId: (UU, pU) => UU.getInt32(pU + 0, !0),
+        len: (UU, pU) => UU.getUint32(pU + 4, !0),
+        kind: (UU, pU) => UU.getUint16(pU + 8, !0),
+        variation: (UU, pU) => UU.getUint16(pU + 10, !0),
+        pose: (UU, pU) => UU.getUint8(pU + 12),
+        meta: (UU, pU) => UU.getUint8(pU + 13),
+        mesh: (UU, pU) => UU.getUint8(pU + 14),
+        flags: (UU, pU) => UU.getUint8(pU + 15)
+      },
+      aa = {
+        BYTES: 104,
+        terrainOpaque: (UU, pU) => UU.getUint32(pU + 0, !0),
+        terrainTransparent: (UU, pU) => UU.getUint32(pU + 4, !0),
+        terrainPack: (UU, pU) => UU.getUint32(pU + 8, !0),
+        earthSky: (UU, pU) => UU.getUint32(pU + 12, !0),
+        skyMeshes: (UU, pU) => UU.getUint32(pU + 16, !0),
+        regular: (UU, pU) => UU.getUint32(pU + 20, !0),
+        thin: (UU, pU) => UU.getUint32(pU + 24, !0),
+        line: (UU, pU) => UU.getUint32(pU + 28, !0),
+        text: (UU, pU) => UU.getUint32(pU + 32, !0),
+        particles: (UU, pU) => UU.getUint32(pU + 36, !0),
+        terrainParts: (UU, pU) => UU.getUint32(pU + 40, !0),
+        terrainCompiling: (UU, pU) => UU.getUint32(pU + 44, !0),
+        ringCopiesMax: (UU, pU) => UU.getUint32(pU + 48, !0),
+        ringBusyWrites: (UU, pU) => UU.getUint32(pU + 52, !0),
+        glCalls: (UU, pU) => UU.getUint32(pU + 56, !0),
+        glDraws: (UU, pU) => UU.getUint32(pU + 60, !0),
+        glBufferBinds: (UU, pU) => UU.getUint32(pU + 64, !0),
+        glRangeBinds: (UU, pU) => UU.getUint32(pU + 68, !0),
+        glAttributes: (UU, pU) => UU.getUint32(pU + 72, !0),
+        glUniforms: (UU, pU) => UU.getUint32(pU + 76, !0),
+        glBufferWrites: (UU, pU) => UU.getUint32(pU + 80, !0),
+        glBufferBytes: (UU, pU) => UU.getUint32(pU + 84, !0),
+        glTextureUploads: (UU, pU) => UU.getUint32(pU + 88, !0),
+        glTextureBytes: (UU, pU) => UU.getUint32(pU + 92, !0),
+        glPrograms: (UU, pU) => UU.getUint32(pU + 96, !0),
+        glTextureBinds: (UU, pU) => UU.getUint32(pU + 100, !0)
+      },
+      Ea = {
+        BYTES: 20,
+        frames: (UU, pU) => UU.getUint32(pU + 0, !0),
+        draws: (UU, pU) => UU.getUint32(pU + 4, !0),
+        drawsMax: (UU, pU) => UU.getUint32(pU + 8, !0),
+        glCalls: (UU, pU) => UU.getUint32(pU + 12, !0),
+        bodyItemDraws: (UU, pU) => UU.getUint32(pU + 16, !0)
+      },
+      ca = {
+        BYTES: 16,
+        fov: (UU, pU) => UU.getFloat32(pU + 0, !0),
+        baseFov: (UU, pU) => UU.getFloat32(pU + 4, !0),
+        aspect: (UU, pU) => UU.getFloat32(pU + 8, !0),
+        bodyHeading: (UU, pU) => UU.getFloat32(pU + 12, !0)
+      },
+      Xa = {
+        BYTES: 32,
+        eye: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        heading: (UU, pU) => UU.getFloat32(pU + 24, !0),
+        pitch: (UU, pU) => UU.getFloat32(pU + 28, !0)
+      },
+      da = {
+        BYTES: 56,
+        feet: (UU, pU, aU) => UU.getFloat64(pU + 0 + 8 * aU, !0),
+        eyeHeight: (UU, pU) => UU.getFloat32(pU + 24, !0),
+        heading: (UU, pU) => UU.getFloat32(pU + 28, !0),
+        headingIsDrawn: (UU, pU) => UU.getUint32(pU + 32, !0),
+        pitch: (UU, pU) => UU.getFloat32(pU + 36, !0),
+        lookHeading: (UU, pU) => UU.getFloat32(pU + 40, !0),
+        armourWorn: (UU, pU) => UU.getUint32(pU + 44, !0),
+        opacity: (UU, pU) => UU.getFloat32(pU + 48, !0)
+      },
+      Ha = 32,
+      sa = 63,
+      ha = {
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62
+      };
+
+    function Da(UU, pU, aU, EU, cU) {
+      var XU, dU, HU, sU, hU, DU, vU, AU, nU, MU, KU, VU, bU, CU, rU, TU, fU, WU, qU, lU, RU, FU, PU, IU, ZU;
+      switch (UU) {
+        case 32:
+          return 4 === EU && (null === (XU = cU.tickEnd) || void 0 === XU || XU.call(cU, bp.rA(pU, aU)), !0);
+        case 33:
+          return 12 === EU && (null === (dU = cU.entitySpawned) || void 0 === dU || dU.call(cU, Cp.serverId(pU, aU), Cp.index(pU, aU), Cp.kind(pU, aU)), !0);
+        case 34:
+          return 12 === EU && (null === (HU = cU.entityDespawned) || void 0 === HU || HU.call(cU, Cp.serverId(pU, aU), Cp.index(pU, aU), Cp.kind(pU, aU)), !0);
+        case 39:
+          return !(EU < 20) && (null === (sU = cU.changeBlockFail) || void 0 === sU || sU.call(cU, rp.pos(pU, aU, 0), rp.pos(pU, aU, 1), rp.pos(pU, aU, 2), rp.actual(pU, aU), rp.dataLen(pU, aU), aU + 20, EU - 20), !0);
+        case 46:
+          return 0 === EU && (null === (hU = cU.changeBlockFailEnd) || void 0 === hU || hU.call(cU), !0);
+        case 48:
+          return 20 === EU && (null === (DU = cU.inventoryEvent) || void 0 === DU || DU.call(cU, Tp.what(pU, aU), Tp.value(pU, aU), Tp.pos(pU, aU, 0), Tp.pos(pU, aU, 1), Tp.pos(pU, aU, 2), Tp.block(pU, aU)), !0);
+        case 49:
+          return 4 === EU && (null === (vU = cU.heldItemChanged) || void 0 === vU || vU.call(cU, fp.item(pU, aU), fp.slot(pU, aU)), !0);
+        case 50:
+          return 16 === EU && (null === (AU = cU.shotDamage) || void 0 === AU || AU.call(cU, Wp.target(pU, aU), Wp.damage(pU, aU), Wp.distance(pU, aU), Wp.crit(pU, aU)), !0);
+        case 51:
+          return !(EU < 4) && (null === (nU = cU.enchantOffer) || void 0 === nU || nU.call(cU, qp.slot(pU, aU), aU + 4, EU - 4), !0);
+        case 52:
+          return !(EU < 20) && (null === (MU = cU.uiEvent) || void 0 === MU || MU.call(cU, lp.what(pU, aU), lp.value(pU, aU), lp.pos(pU, aU, 0), lp.pos(pU, aU, 1), lp.pos(pU, aU, 2), lp.block(pU, aU), aU + 20, EU - 20), !0);
+        case 53:
+          return 12 === EU && (null === (KU = cU.entityInfoChanged) || void 0 === KU || KU.call(cU, Rp.serverId(pU, aU), Rp.index(pU, aU), Rp.what(pU, aU)), !0);
+        case 55:
+          return 24 === EU && (null === (VU = cU.chunkSlot) || void 0 === VU || VU.call(cU, Fp.cx(pU, aU), Fp.cy(pU, aU), Fp.cz(pU, aU), Fp.slot(pU, aU), Fp.generation(pU, aU), Fp.flags(pU, aU)), !0);
+        case 40:
+          return 44 === EU && (null === (bU = cU.playSound) || void 0 === bU || bU.call(cU, Pp.pos(pU, aU, 0), Pp.pos(pU, aU, 1), Pp.pos(pU, aU, 2), Pp.sound(pU, aU), Pp.flags(pU, aU), Pp.handle(pU, aU), Pp.volume(pU, aU), Pp.rate(pU, aU), Pp.refDist(pU, aU)), !0);
+        case 41:
+          return 28 === EU && (null === (CU = cU.soundPos) || void 0 === CU || CU.call(cU, Ip.pos(pU, aU, 0), Ip.pos(pU, aU, 1), Ip.pos(pU, aU, 2), Ip.handle(pU, aU)), !0);
+        case 42:
+          return 16 === EU && (null === (rU = cU.soundSet) || void 0 === rU || rU.call(cU, Zp.handle(pU, aU), Zp.volume(pU, aU), Zp.rate(pU, aU), Zp.refDist(pU, aU)), !0);
+        case 43:
+          return 12 === EU && (null === (TU = cU.soundFade) || void 0 === TU || TU.call(cU, xp.handle(pU, aU), xp.to(pU, aU), xp.ms(pU, aU), xp.flags(pU, aU)), !0);
+        case 44:
+          return 4 === EU && (null === (fU = cU.soundStop) || void 0 === fU || fU.call(cU, zp.handle(pU, aU)), !0);
+        case 45:
+          return 0 === EU && (null === (WU = cU.soundReset) || void 0 === WU || WU.call(cU), !0);
+        case 56:
+          return 8 === EU && (null === (qU = cU.replayFailed) || void 0 === qU || qU.call(cU, Bp.reason(pU, aU), Bp.code(pU, aU), Bp.version(pU, aU)), !0);
+        case 57:
+          return !(EU < 4) && (null === (lU = cU.replayOption) || void 0 === lU || lU.call(cU, Yp.key(pU, aU), Yp.tag(pU, aU), aU + 4, EU - 4), !0);
+        case 58:
+          return 16 === EU && (null === (RU = cU.replayFilePart) || void 0 === RU || RU.call(cU, Np.save(pU, aU), Np.index(pU, aU), Np.ptr(pU, aU), Np.len(pU, aU)), !0);
+        case 59:
+          return 16 === EU && (null === (FU = cU.replayFileReady) || void 0 === FU || FU.call(cU, Lp.save(pU, aU), Lp.kind(pU, aU), Lp.parts(pU, aU), Lp.bytes(pU, aU)), !0);
+        case 60:
+          return !(EU < 4) && (null === (PU = cU.replayOpened) || void 0 === PU || PU.call(cU, Gp.totalTicks(pU, aU), aU + 4, EU - 4), !0);
+        case 61:
+          return !(EU < 24) && (null === (IU = cU.replayUiEvent) || void 0 === IU || IU.call(cU, Sp.what(pU, aU), Sp.int(pU, aU), Sp.x(pU, aU), Sp.y(pU, aU), aU + 24, EU - 24), !0);
+        case 62:
+          return 8 === EU && (null === (ZU = cU.recorderEvent) || void 0 === ZU || ZU.call(cU, ip.what(pU, aU), ip.kind(pU, aU), ip.save(pU, aU)), !0);
+        default:
+          return !1
       }
-      cell(DD, ED) {
-        const aD = this.layers.get(DD);
-        if (void 0 === aD) return null;
-        const {
-          blockAtlasUrls: cD,
-          imagesPerAtlas: mD,
-          blockAtlasWidth: kD
-        } = this.layout;
-        let TD = 0,
-          vD = aD;
-        for (; vD >= mD[TD];) vD -= mD[TD], TD++;
-        return {
-          key: `atlas:${aD}`,
-          sheetUrl: cD[TD],
-          top: vD * kD,
-          size: kD,
-          fileUrl: ED
-        }
+    }
+    const va = {
+      SetChunkAddDistance: 2,
+      WatchEntityInfo: 66,
+      EventResync: 67,
+      WatchPromptPick: 68,
+      SetLocalDbId: 69,
+      SetAltVeto: 128,
+      EnchantOfferRequest: 130,
+      ClearPickupDelay: 131,
+      SyncOpMarker: 132,
+      SetHooks: 133,
+      SetPublicLobby: 144,
+      ClickCodeBlock: 145,
+      Send: 256,
+      Leave: 257,
+      SetPaused: 258,
+      ParticleBurst: 320,
+      ParticleStart: 321,
+      ParticleUpdate: 322,
+      ParticleStop: 323,
+      ParticleEmitPoints: 324,
+      ParticleStopAll: 325,
+      InstancePool: 384,
+      InstanceCommit: 385,
+      GameMeshCreate: 386,
+      GameMeshSet: 387,
+      GameMeshDispose: 388,
+      SetNametagOffset: 389,
+      SetFacingTolerance: 390,
+      SetGroundArrowStyle: 391,
+      InstancePoolDispose: 392,
+      MobModel: 393,
+      MobModelSet: 394,
+      MobModelDispose: 398,
+      CosmeticModel: 399,
+      SetLavaLights: 400,
+      ThirdPersonFor: 448,
+      FreecamMove: 450,
+      ScriptedRelease: 451,
+      SetZoom: 452,
+      SwapZoom: 453,
+      FreecamCmd: 454,
+      SecondCentres: 455,
+      SetCameraFar: 456,
+      HighlightCell: 457,
+      CameraTurn: 458,
+      PredictFollowTarget: 459,
+      RecorderOption: 530,
+      RecorderFlyingText: 531,
+      RecorderPlayerKilled: 532,
+      RecorderKillfeed: 533,
+      Respawn: 576,
+      BindCustomButtonKeys: 577,
+      PressCustomButton: 578,
+      PadMove: 579
+    };
+    let Aa = new Uint8Array(0);
+
+    function na(UU) {
+      return Aa.buffer !== UU.buffer && (Aa = new Uint8Array(UU.buffer)), Aa
+    }
+
+    function Ma(UU, pU, aU) {
+      const EU = UU.nA(66, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint8(EU + 0, aU), !0
+    }
+
+    function Ka(UU, pU, aU) {
+      const EU = UU.nA(67, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function Va(UU, pU, aU) {
+      const EU = UU.nA(68, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint8(EU + 0, aU), !0
+    }
+
+    function ba(UU, pU, aU, EU) {
+      const cU = UU.nA(69, pU, 4 + EU.length);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setUint8(cU + 0, aU), na(XU).set(EU, XU.byteOffset + cU + 4), !0
+    }
+
+    function Ca(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(128, pU, 4 + cU.length);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setUint8(XU + 0, aU), dU.setUint16(XU + 2, EU, !0), na(dU).set(cU, dU.byteOffset + XU + 4), !0
+    }
+
+    function ra(UU, pU, aU) {
+      const EU = UU.nA(131, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setInt32(EU + 0, aU, !0), !0
+    }
+
+    function Ta(UU, pU, aU) {
+      const EU = UU.nA(132, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function fa(UU, pU, aU) {
+      const EU = UU.nA(133, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function Wa(UU, pU, aU) {
+      const EU = UU.nA(144, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint8(EU + 0, aU), !0
+    }
+
+    function qa(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(145, pU, 12);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setInt32(XU + 0, aU, !0), dU.setInt32(XU + 4, EU, !0), dU.setInt32(XU + 8, cU, !0), !0
+    }
+
+    function la(UU, pU, aU, EU) {
+      const cU = UU.nA(256, pU, 4 + EU.length);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setUint16(cU + 0, aU, !0), na(XU).set(EU, XU.byteOffset + cU + 4), !0
+    }
+
+    function Ra(UU, pU, aU) {
+      const EU = UU.nA(258, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint8(EU + 0, aU), !0
+    }
+
+    function Fa(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
+      const hU = UU.nA(320, pU, 48 + sU.length);
+      if (hU < 0) return !1;
+      const DU = UU.view;
+      DU.setUint32(hU + 0, aU, !0), DU.setUint16(hU + 4, EU, !0), DU.setUint16(hU + 6, cU, !0), DU.setUint32(hU + 8, XU, !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat64(hU + 12 + 8 * vU, dU[vU], !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat32(hU + 36 + 4 * vU, HU[vU], !0);
+      return na(DU).set(sU, DU.byteOffset + hU + 48), !0
+    }
+
+    function Pa(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
+      const hU = UU.nA(321, pU, 48 + sU.length);
+      if (hU < 0) return !1;
+      const DU = UU.view;
+      DU.setUint32(hU + 0, aU, !0), DU.setInt32(hU + 4, EU, !0), DU.setUint16(hU + 8, cU, !0), DU.setUint16(hU + 10, XU, !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat64(hU + 12 + 8 * vU, dU[vU], !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat32(hU + 36 + 4 * vU, HU[vU], !0);
+      return na(DU).set(sU, DU.byteOffset + hU + 48), !0
+    }
+
+    function Ia(UU, pU, aU, EU, cU, XU, dU) {
+      const HU = UU.nA(322, pU, 44 + dU.length);
+      if (HU < 0) return !1;
+      const sU = UU.view;
+      sU.setUint32(HU + 0, aU, !0), sU.setUint32(HU + 4, EU, !0);
+      for (let hU = 0; hU < 3; hU++) sU.setFloat64(HU + 8 + 8 * hU, cU[hU], !0);
+      for (let hU = 0; hU < 3; hU++) sU.setFloat32(HU + 32 + 4 * hU, XU[hU], !0);
+      return na(sU).set(dU, sU.byteOffset + HU + 44), !0
+    }
+
+    function Za(UU, pU, aU) {
+      const EU = UU.nA(323, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function xa(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(324, pU, 32 + XU.length);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      HU.setUint32(dU + 0, aU, !0), HU.setUint32(dU + 4, EU, !0);
+      for (let sU = 0; sU < 3; sU++) HU.setFloat64(dU + 8 + 8 * sU, cU[sU], !0);
+      return na(HU).set(XU, HU.byteOffset + dU + 32), !0
+    }
+
+    function za(UU, pU) {
+      return !(UU.nA(325, pU, 0) < 0)
+    }
+
+    function Ba(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(384, pU, 16);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      return HU.setUint32(dU + 0, aU, !0), HU.setUint32(dU + 4, EU, !0), HU.setFloat32(dU + 8, cU, !0), HU.setFloat32(dU + 12, XU, !0), !0
+    }
+
+    function ua(UU, pU, aU, EU, cU, XU, dU) {
+      const HU = UU.nA(385, pU, 36 + dU.length);
+      if (HU < 0) return !1;
+      const sU = UU.view;
+      sU.setUint32(HU + 0, aU, !0), sU.setUint32(HU + 4, EU, !0);
+      for (let hU = 0; hU < 3; hU++) sU.setFloat64(HU + 8 + 8 * hU, cU[hU], !0);
+      return sU.setUint32(HU + 32, XU, !0), na(sU).set(dU, sU.byteOffset + HU + 36), !0
+    }
+
+    function Ya(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
+      const hU = UU.nA(386, pU, 56 + sU.length);
+      if (hU < 0) return !1;
+      const DU = UU.view;
+      DU.setUint32(hU + 0, aU, !0), DU.setUint8(hU + 4, EU);
+      for (let vU = 0; vU < 4; vU++) DU.setFloat32(hU + 8 + 4 * vU, cU[vU], !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat64(hU + 24 + 8 * vU, XU[vU], !0);
+      return DU.setUint32(hU + 48, dU, !0), DU.setUint32(hU + 52, HU, !0), na(DU).set(sU, DU.byteOffset + hU + 56), !0
+    }
+
+    function Na(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
+      const hU = UU.nA(387, pU, 56);
+      if (hU < 0) return !1;
+      const DU = UU.view;
+      DU.setUint32(hU + 0, aU, !0), DU.setUint16(hU + 4, EU, !0), DU.setUint8(hU + 6, cU);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat64(hU + 8 + 8 * vU, XU[vU], !0);
+      for (let vU = 0; vU < 2; vU++) DU.setFloat32(hU + 32 + 4 * vU, dU[vU], !0);
+      DU.setFloat32(hU + 40, HU, !0);
+      for (let vU = 0; vU < 3; vU++) DU.setFloat32(hU + 44 + 4 * vU, sU[vU], !0);
+      return !0
+    }
+
+    function La(UU, pU, aU) {
+      const EU = UU.nA(388, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function Ga(UU, pU, aU, EU) {
+      const cU = UU.nA(389, pU, 8);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setInt32(cU + 0, aU, !0), XU.setFloat32(cU + 4, EU, !0), !0
+    }
+
+    function Sa(UU, pU, aU, EU) {
+      const cU = UU.nA(390, pU, 8);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setInt32(cU + 0, aU, !0), XU.setFloat32(cU + 4, EU, !0), !0
+    }
+
+    function ia(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(391, pU, 12);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      return HU.setFloat32(dU + 0, aU, !0), HU.setFloat32(dU + 4, EU, !0), HU.setUint8(dU + 8, cU), HU.setUint8(dU + 9, XU), !0
+    }
+
+    function ja(UU, pU, aU) {
+      const EU = UU.nA(392, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function ea(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(393, pU, 12);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setUint32(XU + 0, aU, !0), dU.setUint16(XU + 4, EU, !0), dU.setFloat32(XU + 8, cU, !0), !0
+    }
+
+    function Qa(UU, pU, aU, EU, cU, XU, dU, HU, sU, hU, DU, vU, AU) {
+      const nU = UU.nA(394, pU, 60 + AU.length);
+      if (nU < 0) return !1;
+      const MU = UU.view;
+      MU.setUint32(nU + 0, aU, !0), MU.setUint16(nU + 4, EU, !0), MU.setUint8(nU + 6, cU), MU.setUint8(nU + 7, XU);
+      for (let KU = 0; KU < 3; KU++) MU.setFloat64(nU + 8 + 8 * KU, dU[KU], !0);
+      MU.setFloat32(nU + 32, HU, !0), MU.setInt32(nU + 36, sU, !0);
+      for (let KU = 0; KU < 3; KU++) MU.setFloat32(nU + 40 + 4 * KU, hU[KU], !0);
+      return MU.setFloat32(nU + 52, DU, !0), MU.setFloat32(nU + 56, vU, !0), na(MU).set(AU, MU.byteOffset + nU + 60), !0
+    }
+
+    function ta(UU, pU, aU) {
+      const EU = UU.nA(398, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setUint32(EU + 0, aU, !0), !0
+    }
+
+    function Ja(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(399, pU, 12);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setUint32(XU + 0, aU, !0), dU.setUint32(XU + 4, EU, !0), dU.setFloat32(XU + 8, cU, !0), !0
+    }
+
+    function ya(UU, pU, aU) {
+      const EU = UU.nA(400, pU, 128);
+      if (EU < 0) return !1;
+      const cU = UU.view;
+      for (let XU = 0; XU < 32; XU++) cU.setFloat32(EU + 0 + 4 * XU, aU[XU], !0);
+      return !0
+    }
+
+    function ka(UU, pU, aU) {
+      const EU = UU.nA(448, pU, 4);
+      if (EU < 0) return !1;
+      return UU.view.setFloat32(EU + 0, aU, !0), !0
+    }
+
+    function oa(UU, pU, aU, EU) {
+      const cU = UU.nA(450, pU, 12);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      for (let dU = 0; dU < 2; dU++) XU.setFloat32(cU + 0 + 4 * dU, aU[dU], !0);
+      return XU.setUint8(cU + 8, EU), !0
+    }
+
+    function ga(UU, pU, aU, EU) {
+      const cU = UU.nA(452, pU, 8);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setFloat32(cU + 0, aU, !0), XU.setUint8(cU + 4, EU), !0
+    }
+
+    function ma(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(454, pU, 4);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setUint8(XU + 0, aU), dU.setUint8(XU + 1, EU), dU.setUint8(XU + 2, cU), !0
+    }
+
+    function wa(UU, pU, aU, EU) {
+      const cU = UU.nA(455, pU, 40);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      for (let dU = 0; dU < 9; dU++) XU.setInt32(cU + 0 + 4 * dU, aU[dU], !0);
+      return XU.setUint32(cU + 36, EU, !0), !0
+    }
+
+    function Oa(UU, pU, aU, EU) {
+      const cU = UU.nA(456, pU, 8);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setFloat32(cU + 0, aU, !0), XU.setUint8(cU + 4, EU), !0
+    }
+
+    function UE(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(457, pU, 16);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      for (let HU = 0; HU < 3; HU++) dU.setInt32(XU + 0 + 4 * HU, aU[HU], !0);
+      for (let HU = 0; HU < 3; HU++) dU.setInt8(XU + 12 + 1 * HU, EU[HU]);
+      return dU.setUint8(XU + 15, cU), !0
+    }
+
+    function pE(UU, pU, aU, EU) {
+      const cU = UU.nA(458, pU, 16);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      for (let dU = 0; dU < 3; dU++) XU.setFloat32(cU + 0 + 4 * dU, aU[dU], !0);
+      return XU.setFloat32(cU + 12, EU, !0), !0
+    }
+
+    function aE(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(459, pU, 12);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setInt32(XU + 0, aU, !0), dU.setUint32(XU + 4, EU, !0), dU.setUint8(XU + 8, cU), !0
+    }
+
+    function EE(UU, pU, aU, EU) {
+      const cU = UU.nA(530, pU, 4 + EU.length);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setUint8(cU + 0, aU), na(XU).set(EU, XU.byteOffset + cU + 4), !0
+    }
+
+    function cE(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(531, pU, 12 + XU.length);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      return HU.setFloat32(dU + 0, aU, !0), HU.setFloat32(dU + 4, EU, !0), HU.setUint32(dU + 8, cU, !0), na(HU).set(XU, HU.byteOffset + dU + 12), !0
+    }
+
+    function XE(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(532, pU, 12 + XU.length);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      return HU.setInt32(dU + 0, aU, !0), HU.setInt32(dU + 4, EU, !0), HU.setUint32(dU + 8, cU, !0), na(HU).set(XU, HU.byteOffset + dU + 12), !0
+    }
+
+    function dE(UU, pU, aU, EU, cU) {
+      const XU = UU.nA(533, pU, 8 + cU.length);
+      if (XU < 0) return !1;
+      const dU = UU.view;
+      return dU.setInt32(XU + 0, aU, !0), dU.setInt32(XU + 4, EU, !0), na(dU).set(cU, dU.byteOffset + XU + 8), !0
+    }
+
+    function HE(UU, pU) {
+      return !(UU.nA(576, pU, 0) < 0)
+    }
+
+    function sE(UU, pU, aU, EU, cU, XU) {
+      const dU = UU.nA(577, pU, 36 + XU.length);
+      if (dU < 0) return !1;
+      const HU = UU.view;
+      HU.setUint8(dU + 0, aU);
+      for (let sU = 0; sU < 16; sU++) HU.setUint8(dU + 4 + 1 * sU, EU[sU]);
+      for (let sU = 0; sU < 16; sU++) HU.setUint8(dU + 20 + 1 * sU, cU[sU]);
+      return na(HU).set(XU, HU.byteOffset + dU + 36), !0
+    }
+
+    function hE(UU, pU, aU, EU) {
+      const cU = UU.nA(578, pU, 4 + EU.length);
+      if (cU < 0) return !1;
+      const XU = UU.view;
+      return XU.setUint8(cU + 0, aU), na(XU).set(EU, XU.byteOffset + cU + 4), !0
+    }
+
+    function DE(UU, pU, aU, EU, cU, XU, dU, HU) {
+      const sU = UU.nA(579, pU, 36);
+      if (sU < 0) return !1;
+      const hU = UU.view;
+      return hU.setFloat64(sU + 0, aU, !0), hU.setFloat64(sU + 8, EU, !0), hU.setFloat64(sU + 16, cU, !0), hU.setFloat64(sU + 24, XU, !0), hU.setUint16(sU + 32, dU, !0), hU.setUint8(sU + 34, HU), !0
+    }
+    class vE {
+      constructor(UU, pU) {
+        this.core = UU, this.afterCall = pU
       }
-    }
-  },
-  45094: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => mD,
-      f: () => eD,
-      j: () => VD,
-      k: () => jD,
-      n: () => FD,
-      r: () => SD
-    });
-    const cD = 4,
-      mD = 1e4;
-    let kD = 0,
-      TD = 0,
-      vD = 0,
-      nD = 0,
-      sD = 0,
-      ID = 0,
-      uD = !1;
-    const yD = [];
-
-    function SD(DD) {
-      yD.push(DD), CD()
-    }
-
-    function CD() {
-      if (!uD) {
-        uD = !0;
-        try {
-          for (; ID < cD && yD.length > 0;) {
-            const DD = yD.shift();
-            ID++;
-            let ED = !1;
-            const aD = () => {
-                ED || (ED = !0, clearTimeout(cD), ID--, CD())
-              },
-              cD = setTimeout(aD, mD);
-            DD(aD)
-          }
-        } finally {
-          uD = !1
-        }
+      canModify(UU, pU, aU) {
+        const EU = this.core.Ey(UU, pU, aU);
+        return this.afterCall(), EU
       }
-    }
-
-    function FD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      kD += aD, TD += aD * DD, vD += aD * ED
-    }
-
-    function jD() {
-      nD++
-    }
-
-    function VD() {
-      sD++
-    }
-
-    function eD() {
-      return {
-        keptImages: kD,
-        keptImageKiB: Math.round(TD / 1024),
-        keptDecodedKiB: Math.round(vD / 1024),
-        imageRedecodes: nD,
-        imageRedecodeFailures: sD
+      terrainBlocked(UU, pU, aU, EU, cU) {
+        const XU = this.core.Y5(UU, pU, aU, EU, cU);
+        return this.afterCall(), XU
       }
-    }
-  },
-  44979: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => MD,
-      f: () => yD,
-      g: () => bD,
-      k: () => wD,
-      o: () => WD,
-      q: () => AD
-    });
-    var cD = aD(855),
-      mD = aD(25),
-      kD = aD(28),
-      TD = aD(6678),
-      vD = aD(1656),
-      nD = aD(39954),
-      sD = aD(944),
-      ID = aD(104),
-      uD = aD(847);
-
-    function yD() {
-      var DD;
-      const ED = (0, TD.J)(),
-        aD = function(DD, ED) {
-          return {
-            sampleCount: DD.antiAliasing ? 4 : 1,
-            n: (0, TD.z)(DD.pixelScale, ED),
-            pixelated: (0, TD.v)(DD.pixelSmoothing)
-          }
-        }(mD.d.get("clientEscMenuOptions"), ED);
-      return aD.sampleCount > 1 && (0, nD.d)() && (aD.sampleCount = 1), aD.n = null !== (DD = (0, nD.E)()) && void 0 !== DD ? DD : aD.n, cD.j.includes((0, ID.getSoftwareRenderer)()) && (aD.sampleCount = 1, aD.n = Math.max(aD.n, (0, TD.z)(uD.x.pixelScale, ED))), aD
-    }
-    let SD = null,
-      CD = null;
-    const FD = new Set;
-    let jD = null;
-
-    function VD() {
-      for (const DD of FD) DD()
-    }
-
-    function eD() {
-      if (null === SD) {
-        const DD = document.createElement("div");
-        DD.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", DD.setAttribute("aria-hidden", "true"), document.body.append(DD), CD = DD, SD = new TD.e(DD, VD)
+      jA(UU, pU, aU, EU) {
+        const cU = this.core.l_(UU, pU, aU, EU);
+        return this.afterCall(), cU
       }
-      return SD
-    }
-
-    function bD(DD) {
-      const ED = (0, TD.m)(),
-        [aD, cD] = eD().size(ED);
-      return (0, TD.k)(aD, cD, ED, DD.n)
-    }
-
-    function WD(DD) {
-      var ED, aD, cD, mD;
-      const kD = (0, TD.m)(),
-        [nD, sD] = eD().size(kD);
-      if (nD <= 0 || sD <= 0) return null;
-      const ID = (0, TD.k)(nD, sD, kD, yD().n);
-      return (0, TD.h)(DD, ID), DD.style.left = `${null!==(ED=null===(aD=jD)||void 0===aD?void 0:aD.rect.left)&&void 0!==ED?ED:0}px`, DD.style.top = `${null!==(cD=null===(mD=jD)||void 0===mD?void 0:mD.rect.top)&&void 0!==cD?cD:0}px`, (0, vD.Ib)(DD.style, jD), ID
-    }
-
-    function wD(DD) {
-      jD = DD, eD(), (0, vD.Bb)(CD.style, DD, ""), VD()
-    }
-
-    function MD(DD, ED) {
-      DD.style.imageRendering = (0, TD.L)(ED.pixelated)
-    }
-
-    function AD(DD, ED) {
-      const aD = (0, kD.m)("appManagerUpdated|clientEscMenuOptions", (() => {
-          MD(DD, yD()), ED()
-        })),
-        cD = (0, nD.R)(ED),
-        mD = (0, sD.s)(ED);
-      return eD(), FD.add(ED), () => {
-        aD(), cD(), mD(), FD.delete(ED)
+      blockData(UU, pU, aU) {
+        const EU = this.core.LJ(UU, pU, aU);
+        return this.afterCall(), EU
       }
-    }
-  },
-  45070: (DD, ED, aD) => {
-    aD.d(ED, {
-      A: () => DE,
-      C: () => UD,
-      c: () => bD,
-      f: () => wD,
-      g: () => zD,
-      k: () => MD,
-      l: () => ZD,
-      o: () => ND,
-      q: () => XD,
-      r: () => gD,
-      t: () => pD,
-      w: () => dD
-    });
-    var cD = aD(4148),
-      mD = aD(1665),
-      kD = aD(45077),
-      TD = aD(1276),
-      vD = aD(806),
-      nD = aD(45080),
-      sD = aD(6563),
-      ID = aD(6575),
-      uD = aD(45094),
-      yD = aD(39963);
-    const SD = 8388608,
-      CD = 65536;
-    const FD = 1e3,
-      jD = 3e4,
-      VD = uD.d,
-      eD = 2,
-      bD = 6e4,
-      WD = 2;
-    class wD extends Error {
-      constructor(DD, ED, aD) {
-        super(`${"fetch"===DD?"fetching":"decoding"} ${ED} failed`, aD), this.stage = DD, this.source = ED, this.name = "ShellImageError"
+      cameraSweep(UU, pU, aU, EU, cU, XU, dU) {
+        const HU = this.core.gJ(UU, pU, aU, EU, cU, XU, dU);
+        return this.afterCall(), HU
       }
-    }
-    async function MD(DD) {
-      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cD.E,
-        aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return GD(await AD(DD, ED), "string" === typeof DD ? DD : null, aD)
-    }
-    async function AD(DD, ED) {
-      if ("string" !== typeof DD) return DD;
-      try {
-        return await ED(DD)
-      } catch (aD) {
-        throw new wD("fetch", DD, {
-          cause: aD
-        })
+      hasServerTarget(UU) {
+        const pU = this.core.Mw(UU);
+        return this.afterCall(), pU
       }
-    }
-    let PD = null;
-
-    function ND(DD) {
-      PD = DD
-    }
-    async function GD(DD, ED, aD) {
-      const cD = PD,
-        mD = null === cD ? 0 : performance.now();
-      let kD, TD = 0;
-      try {
-        const ED = new Blob([DD.slice()], {
-            type: "image/png"
-          }),
-          mD = createImageBitmap(ED, {
-            premultiplyAlpha: "none",
-            colorSpaceConversion: "none",
-            imageOrientation: aD
-          });
-        TD = null === cD ? 0 : performance.now(), kD = await mD
-      } catch (vD) {
-        throw new wD("decode", null !== ED && void 0 !== ED ? ED : `${DD.byteLength} bytes`, {
-          cause: vD
-        })
+      entityInteractable(UU) {
+        const pU = this.core.Lk(UU);
+        return this.afterCall(), pU
       }
-      if (null !== cD) try {
-        cD({
-          url: ED,
-          bytes: DD.byteLength,
-          width: kD.width,
-          height: kD.height,
-          startMs: mD,
-          returnedMs: TD,
-          resolvedMs: performance.now()
-        })
-      } catch (nD) {
-        console.warn("an image decode listener threw", nD)
+      entityCrouching(UU) {
+        const pU = this.core.Zk(UU);
+        return this.afterCall(), pU
       }
-      return kD
-    }
-    async function tD(DD, ED, aD) {
-      const cD = URL.createObjectURL(new Blob([DD.slice()], {
-        type: "image/png"
-      }));
-      try {
-        const DD = new Image;
-        return DD.src = cD, await DD.decode(), await createImageBitmap(DD, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: aD
-        })
-      } catch (mD) {
-        throw new wD("decode", null !== ED && void 0 !== ED ? ED : `${DD.byteLength} bytes`, {
-          cause: mD
-        })
-      } finally {
-        URL.revokeObjectURL(cD)
+      entityDrawn(UU) {
+        const pU = this.core.Yk(UU);
+        return this.afterCall(), pU
       }
-    }
-    let KD = null;
-    const HD = new Map;
-    let QD = 1;
-    const rD = new Map;
-
-    function qD(DD) {
-      if ("undefined" === typeof window) return null;
-      const ED = new URLSearchParams(window.location.search).get(DD);
-      if (null !== ED) return ED;
-      try {
-        return window.localStorage.getItem(DD)
-      } catch {
-        return null
+      predictServerPosition(UU, pU, aU, EU) {
+        const cU = this.core.K9(UU, pU, aU, EU);
+        return this.afterCall(), cU
       }
-    }
-
-    function BD() {
-      var DD;
-      if (void 0 === (null === (DD = KD) || void 0 === DD ? void 0 : DD.pDD) || (0, ID.f)()) return !1;
-      const ED = qD("labImageLevels");
-      return "on" === ED || "off" === ED ? "on" === ED : (0, yD.c)()
-    }
-    let JD = !1;
-    async function RD(DD, ED, aD) {
-      if (!BD()) return null;
-      const cD = JD ? null : new nD.d,
-        sD = await (0, kD.i)(DD, "flipY" === ED, aD.bleed, cD).catch((DD => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", DD), "not_sent")));
-      return "string" === typeof sD ? (function(DD, ED) {
-        JD || null === ED || (JD = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${DD} (said once a page)`), (0, mD.logClientLineFromEveryPage)("image_levels_missing", {
-          ...(0, TD.c)(),
-          why: DD,
-          site: vD.siteUsed,
-          ...ED.report((0, kD.e)())
-        }))
-      }(sD, cD), null) : (null === cD || void 0 === cD || cD.end(), oD(sD))
-    }
-
-    function XD(DD) {
-      return BD() ? oD(DD()) : null
-    }
-
-    function oD(DD) {
-      var ED;
-      let {
-        width: aD,
-        height: cD,
-        texels: mD
-      } = DD;
-      if (void 0 === (null === (ED = KD) || void 0 === ED ? void 0 : ED.pDD)) return null;
-      const kD = QD++;
-      return KD.pDD(kD, aD, cD, mD), {
-        id: kD,
-        width: aD,
-        height: cD
+      setOtherEntitySetting(UU, pU, aU) {
+        const EU = this.core.B_(UU, pU, aU);
+        return this.afterCall(), EU
       }
-    }
-    const LD = new Map,
-      xD = new Map;
-    let iD = null;
-
-    function zD(DD) {
-      var ED;
-      if (KD = DD, null !== DD) {
-        null === (ED = DD.FY) || void 0 === ED || ED.call(DD, hD), BD() && (0, kD.p)();
-        for (const [ED, aD] of HD) fD(DD, ED, aD);
-        HD.clear()
+      entityInfoBatch(UU) {
+        const pU = this.core.Nk(UU);
+        return this.afterCall(), pU
       }
-    }
-
-    function fD(DD, ED, aD) {
-      rD.has(ED) && void 0 !== DD.rY ? DD.rY(ED, aD) : DD.VY(ED, aD)
-    }
-
-    function lD(DD, ED) {
-      KD ? fD(KD, DD, ED) : HD.set(DD, ED)
-    }
-
-    function hD(DD) {
-      const ED = rD.get(DD);
-      void 0 !== ED && (ED.wanted = !0, YD(DD, ED))
-    }
-
-    function YD(DD, ED) {
-      if (ED.trying || !ED.wanted || rD.get(DD) !== ED) return;
-      const aD = function(DD) {
-        const ED = null === DD.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          aD = ED && DD.failures >= WD && DD.failures % 2 === 0 ? "image" : "blob";
-        if (DD.unsettled[aD] < eD) return aD;
-        const cD = "image" === aD ? "blob" : "image";
-        return ("blob" === cD || ED) && DD.unsettled[cD] < eD ? cD : null
-      }(ED);
-      null !== aD ? (ED.trying = !0, (0, uD.r)((cD => {
-        rD.get(DD) === ED && ED.wanted ? function(DD, ED, aD, cD) {
-          ED.unsettled[aD]++;
-          let mD = !1;
-          const kD = setTimeout((() => {
-              vD(new Error(`unsettled after ${VD} ms`))
-            }), VD),
-            TD = () => !mD && (mD = !0, clearTimeout(kD), ED.trying = !1, cD(), !0),
-            vD = aD => {
-              TD() && rD.get(DD) === ED && ED.wanted && (ED.failures++, (0, uD.j)(), 1 === ED.failures && console.warn(`shellImages: decoding image ${DD} again failed; trying again until it decodes`, aD), setTimeout((() => {
-                YD(DD, ED)
-              }), Math.min(FD * 2 ** (ED.failures - 1), jD)))
-            };
-          let nD = !0;
-          const sD = () => {
-              nD && (nD = !1, ED.unsettled[aD]--, ED.blocked && (ED.blocked = !1, YD(DD, ED)))
-            },
-            ID = setTimeout(sD, bD),
-            yD = () => {
-              clearTimeout(ID), sD()
-            };
-          (async function(DD, ED) {
-            if (null !== DD.rederive) return DD.rederive();
-            return ("image" === ED ? tD : GD)(DD.bytes, DD.url, DD.orientation)
-          })(ED, aD).then((aD => {
-            TD(), rD.get(DD) === ED && ED.wanted ? (ED.wanted = !1, ED.failures = 0, (0, uD.k)(), lD(DD, aD)) : aD.close(), yD()
-          }), (DD => {
-            vD(DD), yD()
-          }))
-        }(DD, ED, aD, cD) : (ED.trying = !1, cD())
-      }))) : ED.blocked = !0
-    }
-
-    function UD() {
-      var DD;
-      return "function" === typeof(null === (DD = KD) || void 0 === DD ? void 0 : DD.gDD)
-    }
-
-    function pD(DD, ED, aD) {
-      const cD = KD;
-      if (void 0 === (null === cD || void 0 === cD ? void 0 : cD.gDD)) return null;
-      const mD = QD++;
-      return cD.gDD(mD, ED, aD, DD), mD
-    }
-
-    function gD(DD, ED, aD, cD) {
-      const mD = QD++;
-      if ((0, ID.f)()) {
-        const kD = DD.width * DD.height * 4;
-        rD.set(mD, {
-          bytes: ED,
-          rederive: aD,
-          decodedBytes: kD,
-          url: cD,
-          orientation: "none",
-          wanted: !1,
-          trying: !1,
-          unsettled: {
-            blob: 0,
-            image: 0
-          },
-          blocked: !1,
-          failures: 0
-        }), (0, uD.n)(ED.byteLength, kD)
+      entityName(UU) {
+        const pU = this.core.Qk(UU);
+        return this.afterCall(), pU
       }
-      return lD(mD, DD), mD
-    }
-    async function ZD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cD.E,
-        mD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        kD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        TD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (kD && "string" === typeof ED && function() {
-          if (null === iD) {
-            if ("undefined" === typeof window) return !1;
-            iD = "off" !== qD("labAtlasReuse")
-          }
-          return iD
-        }()) {
-        const cD = function(DD, ED, aD, cD) {
-          const mD = `${aD} ${DD}`,
-            kD = LD.get(mD);
-          if (void 0 === kD) {
-            const kD = {
-              key: mD,
-              holders: new Set([cD]),
-              loaded: OD(DD, ED, aD, !0)
-            };
-            return LD.set(mD, kD), kD.loaded.then((DD => {
-              xD.set(DD.id, kD)
-            }), (() => {
-              LD.get(mD) === kD && LD.delete(mD)
-            })), kD.loaded
-          }
-          if (kD.holders.has(cD)) return null;
-          return kD.holders.add(cD), kD.loaded.catch((() => OD(DD, ED, aD, !0)))
-        }(ED, aD, mD, DD);
-        if (null !== cD) return cD
+      hasEffect(UU, pU) {
+        const aU = this.core.Qm(UU, pU);
+        return this.afterCall(), aU
       }
-      return OD(ED, aD, mD, kD, TD)
-    }
-    async function OD(DD, ED, aD, cD) {
-      let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const kD = "string" === typeof DD ? DD : null,
-        TD = await AD(DD, ED),
-        vD = null === mD ? null : await RD(TD, aD, mD);
-      if (null !== vD) return vD;
-      const nD = await GD(TD, kD, aD),
-        {
-          width: yD,
-          height: FD
-        } = nD,
-        jD = QD++,
-        VD = yD * FD * 4;
-      if (cD && VD >= ((0, sD.i)() ? CD : SD) || (0, ID.f)()) {
-        const DD = 0 === TD.byteOffset && TD.byteLength === TD.buffer.byteLength ? TD : TD.slice();
-        rD.set(jD, {
-          bytes: DD,
-          rederive: null,
-          decodedBytes: VD,
-          url: kD,
-          orientation: aD,
-          wanted: !1,
-          trying: !1,
-          unsettled: {
-            blob: 0,
-            image: 0
-          },
-          blocked: !1,
-          failures: 0
-        }), (0, uD.n)(DD.byteLength, VD)
+      scratchPtr() {
+        const UU = this.core.r_();
+        return this.afterCall(), UU
       }
-      return lD(jD, nD), {
-        id: jD,
-        width: yD,
-        height: FD
+      invSwap(UU, pU) {
+        const aU = this.core.W4(UU, pU);
+        return this.afterCall(), aU
       }
-    }
-
-    function dD(DD, ED) {
-      const aD = xD.get(ED);
-      void 0 !== aD && (!aD.holders.delete(DD) || aD.holders.size > 0) || EE(ED)
-    }
-
-    function DE(DD) {
-      const ED = xD.get(DD);
-      void 0 !== ED && ED.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${DD} is shared: releaseHeldImage releases it once its last holder does`) : EE(DD)
-    }
-
-    function EE(DD) {
-      var ED;
-      const aD = xD.get(DD);
-      void 0 !== aD && (xD.delete(DD), LD.get(aD.key) === aD && LD.delete(aD.key)),
-        function(DD) {
-          const ED = rD.get(DD);
-          void 0 !== ED && (rD.delete(DD), (0, uD.n)(ED.bytes.byteLength, ED.decodedBytes, -1))
-        }(DD);
-      const cD = HD.get(DD);
-      if (cD) return cD.close(), void HD.delete(DD);
-      null === (ED = KD) || void 0 === ED || ED.JY(DD)
+      invMove(UU, pU, aU) {
+        const EU = this.core.mw(UU, pU, aU);
+        return this.afterCall(), EU
+      }
+      invQuickMove(UU, pU, aU, EU) {
+        const cU = this.core.N7(UU, pU, aU, EU);
+        return this.afterCall(), cU
+      }
+      invRemove(UU, pU, aU) {
+        const EU = this.core.K4(UU, pU, aU);
+        return this.afterCall(), EU
+      }
+      invEnchant(UU, pU, aU, EU, cU) {
+        const XU = this.core.Jw(UU, pU, aU, EU, cU);
+        return this.afterCall(), XU
+      }
+      craft(UU, pU, aU) {
+        const EU = this.core.craft(UU, pU, aU);
+        return this.afterCall(), EU
+      }
+      salvage(UU, pU, aU) {
+        const EU = this.core.salvage(UU, pU, aU);
+        return this.afterCall(), EU
+      }
+      selectSlot(UU) {
+        const pU = this.core.T_(UU);
+        return this.afterCall(), pU
+      }
+      closeChest() {
+        const UU = this.core.vy();
+        return this.afterCall(), UU
+      }
+      itemAttributesBatch(UU) {
+        const pU = this.core.q4(UU);
+        return this.afterCall(), pU
+      }
+      itemNames() {
+        const UU = this.core.JF();
+        return this.afterCall(), UU
+      }
+      blockProps() {
+        const UU = this.core.QJ();
+        return this.afterCall(), UU
+      }
+      itemProps() {
+        const UU = this.core.u4();
+        return this.afterCall(), UU
+      }
+      salvageRecipe(UU) {
+        const pU = this.core.M_(UU);
+        return this.afterCall(), pU
+      }
+      craftingView(UU, pU, aU) {
+        const EU = this.core.Sy(UU, pU, aU);
+        return this.afterCall(), EU
+      }
+      directorView() {
+        const UU = this.core.Wk();
+        return this.afterCall(), UU
+      }
+      directorDefaultPose() {
+        const UU = this.core.Qy();
+        return this.afterCall(), UU
+      }
+      directorEntity(UU) {
+        const pU = this.core.Xk(UU);
+        return this.afterCall(), pU
+      }
+      directorPose(UU, pU, aU, EU, cU, XU) {
+        const dU = this.core.Vk(UU, pU, aU, EU, cU, XU);
+        return this.afterCall(), dU
+      }
+      passTimings(UU) {
+        const pU = this.core.f6(UU);
+        return this.afterCall(), pU
+      }
+      drawCensus() {
+        const UU = this.core.Rk();
+        return this.afterCall(), UU
+      }
+      sceneDraws() {
+        const UU = this.core.b_();
+        return this.afterCall(), UU
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

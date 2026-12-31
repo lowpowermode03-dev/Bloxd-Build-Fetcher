@@ -1,19 +1,19 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  10608: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => kD,
-      d: () => cD,
-      g: () => mD,
-      h: () => yD,
-      l: () => uD,
-      n: () => TD,
-      o: () => sD,
-      q: () => nD
+  10713: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => EU,
+      h: () => cU,
+      l: () => AU,
+      n: () => vU,
+      q: () => dU,
+      r: () => hU,
+      s: () => sU
     });
-    const cD = ["nx", "px", "ny", "py", "nz", "pz"],
-      mD = 56 == aD.j ? [
+    const EU = ["nx", "px", "ny", "py", "nz", "pz"],
+      cU = 56 == aU.j ? [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -21,301 +21,305 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ] : null,
-      kD = 63;
+      XU = 63;
 
-    function TD(DD) {
-      return 1 ^ DD
+    function dU(UU) {
+      return 1 ^ UU
     }
 
-    function vD(DD) {
-      return `${DD}|meta|single`
+    function HU(UU) {
+      return `${UU}|meta|single`
     }
 
-    function nD(DD, ED) {
-      return !0 === ED[DD].connectedTexture && vD(DD) in ED
+    function sU(UU, pU) {
+      return !0 === pU[UU].connectedTexture && HU(UU) in pU
     }
 
-    function sD(DD, ED) {
-      if (ED === kD) return DD;
-      if (0 === ED) return vD(DD);
-      return `${DD}|meta|conn|${cD.filter(((DD,aD)=>ED>>aD&1)).join("_")}`
+    function hU(UU, pU) {
+      if (pU === XU) return UU;
+      if (0 === pU) return HU(UU);
+      return `${UU}|meta|conn|${EU.filter(((UU,aU)=>pU>>aU&1)).join("_")}`
     }
 
-    function ID(DD) {
-      const ED = {
-        ...DD
+    function DU(UU) {
+      const pU = {
+        ...UU
       };
-      return delete ED.connectedTexture, ED
+      return delete pU.connectedTexture, pU
     }
 
-    function uD(DD) {
-      const ED = {};
-      for (const [aD, cD] of Object.entries(DD)) ED[vD(aD)] = ID(cD);
-      return ED
+    function vU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) pU[HU(aU)] = DU(EU);
+      return pU
     }
 
-    function yD(DD) {
-      const ED = {};
-      for (const [aD, cD] of Object.entries(DD))
-        for (let DD = 1; DD < kD; DD++) ED[sD(aD, DD)] = ID(cD);
-      return ED
+    function AU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU))
+        for (let UU = 1; UU < XU; UU++) pU[hU(aU, UU)] = DU(EU);
+      return pU
     }
   },
-  10610: (DD, ED, aD) => {
-    aD.d(ED, {
-      A: () => oD,
-      E: () => zD,
-      G: () => LD,
-      H: () => SD,
-      J: () => CD,
-      L: () => wD,
-      O: () => jD,
-      Q: () => ND,
-      S: () => MD,
-      T: () => WD,
-      V: () => KD,
-      Z: () => bD,
-      ab: () => VD,
-      bb: () => AD,
-      d: () => sD,
-      db: () => PD,
-      e: () => kD,
-      fb: () => vD,
-      g: () => TD,
-      hb: () => HD,
-      k: () => uD,
-      o: () => nD,
-      q: () => ID,
-      u: () => BD,
-      y: () => iD
+  10720: (UU, pU, aU) => {
+    aU.d(pU, {
+      $: () => qU,
+      A: () => tU,
+      E: () => jU,
+      H: () => nU,
+      I: () => MU,
+      M: () => fU,
+      Q: () => VU,
+      T: () => RU,
+      U: () => WU,
+      W: () => TU,
+      Y: () => xU,
+      Z: () => rU,
+      _: () => bU,
+      b: () => hU,
+      db: () => lU,
+      e: () => XU,
+      eb: () => HU,
+      f: () => dU,
+      gb: () => zU,
+      i: () => vU,
+      l: () => sU,
+      p: () => DU,
+      s: () => NU,
+      v: () => QU,
+      x: () => iU
     });
-    var cD = aD(148),
-      mD = aD(10608);
-    const kD = 1,
-      TD = 2;
+    var EU = aU(153),
+      cU = aU(10713);
+    const XU = 1,
+      dU = 2;
 
-    function vD(DD) {
-      return DD === kD ? TD : kD
+    function HU(UU) {
+      return UU === XU ? dU : XU
     }
-    const nD = 3,
-      sD = 51,
-      ID = 12,
-      uD = [17, 33, 18, 34, 19, 35, 49, 50, 51];
+    const sU = 3,
+      hU = 51,
+      DU = 12,
+      vU = [17, 33, 18, 34, 19, 35, 49, 50, 51];
 
-    function yD(DD) {
-      return DD === TD ? 3 : 48
-    }
-
-    function SD(DD, ED) {
-      return DD === nD ? ED & sD : yD(DD)
+    function AU(UU) {
+      return UU === dU ? 3 : 48
     }
 
-    function CD(DD) {
-      const ED = 3 === (3 & DD);
-      return ED === (48 === (48 & DD)) ? void 0 : ED ? TD : kD
+    function nU(UU, pU) {
+      return UU === sU ? pU & hU : AU(UU)
     }
 
-    function FD(DD, ED) {
-      const aD = 1 === ED || 16 === ED;
-      return DD === kD ? aD ? 32 : 16 : aD ? 1 : 2
+    function MU(UU) {
+      const pU = 3 === (3 & UU);
+      return pU === (48 === (48 & UU)) ? void 0 : pU ? dU : XU
     }
 
-    function jD(DD) {
-      return 1 === (3 & DD) === (16 === (48 & DD)) ? TD : kD
+    function KU(UU, pU) {
+      const aU = 1 === pU || 16 === pU;
+      return UU === XU ? aU ? 32 : 16 : aU ? 1 : 2
     }
 
-    function VD(DD) {
-      const ED = 3 & DD,
-        aD = 48 & DD;
-      return (1 === ED || 2 === ED) && (16 === aD || 32 === aD)
-    }
-    const eD = uD.filter(VD);
-
-    function bD(DD, ED) {
-      return VD(DD) && ED !== jD(DD)
+    function VU(UU) {
+      return 1 === (3 & UU) === (16 === (48 & UU)) ? dU : XU
     }
 
-    function WD(DD, ED) {
-      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const mD = ED & sD,
-        vD = VD(aD),
-        ID = DD => ({
-          kind: DD,
-          arms: yD(DD)
+    function bU(UU) {
+      const pU = 3 & UU,
+        aU = 48 & UU;
+      return (1 === pU || 2 === pU) && (16 === aU || 32 === aU)
+    }
+    const CU = vU.filter(bU);
+
+    function rU(UU, pU) {
+      return bU(UU) && pU !== VU(UU)
+    }
+
+    function TU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const cU = pU & hU,
+        HU = bU(aU),
+        DU = UU => ({
+          kind: UU,
+          arms: AU(UU)
         }),
-        uD = ED => VD(ED) ? {
-          kind: nD,
-          arms: ED,
-          sheet: null !== DD && void 0 !== DD ? DD : jD(ED)
+        vU = pU => bU(pU) ? {
+          kind: sU,
+          arms: pU,
+          sheet: null !== UU && void 0 !== UU ? UU : VU(pU)
         } : {
-          kind: nD,
-          arms: ED
+          kind: sU,
+          arms: pU
         };
-      if (0 === mD) return ID(null !== DD && void 0 !== DD ? DD : TD);
-      if (vD && 0 === (mD & ~aD) && 0 === (aD & ~mD & cD)) return uD(aD);
-      if (0 !== (3 & mD) && 0 !== (48 & mD)) return uD(mD);
-      const SD = 0 === (48 & mD) ? TD : kD;
-      return vD || void 0 === DD || DD === SD || mD === yD(SD) || 0 !== (FD(DD, mD) & cD) ? ID(SD) : uD(FD(DD, mD) | mD)
+      if (0 === cU) return DU(null !== UU && void 0 !== UU ? UU : dU);
+      if (HU && 0 === (cU & ~aU) && 0 === (aU & ~cU & EU)) return vU(aU);
+      if (0 !== (3 & cU) && 0 !== (48 & cU)) return vU(cU);
+      const nU = 0 === (48 & cU) ? dU : XU;
+      return HU || void 0 === UU || UU === nU || cU === AU(nU) || 0 !== (KU(UU, cU) & EU) ? DU(nU) : vU(KU(UU, cU) | cU)
     }
 
-    function wD(DD) {
-      return DD === TD ? 15 : DD === kD ? 60 : 12
+    function fU(UU) {
+      return UU === dU ? 15 : UU === XU ? 60 : 12
     }
 
-    function MD(DD) {
-      return `${DD} Pane`
+    function WU(UU) {
+      return `${UU} Pane`
     }
 
-    function AD(DD) {
-      return /^Patterned .+ Glass$/.test(DD)
+    function qU(UU) {
+      return /^Patterned .+ Glass$/.test(UU)
     }
 
-    function PD(DD) {
-      return /^Patterned .+ Glass Pane(\||$)/.test(DD)
+    function lU(UU) {
+      return /^Patterned .+ Glass Pane(\||$)/.test(UU)
     }
 
-    function ND(DD) {
-      const ED = DD === TD ? 0 : 2;
+    function RU(UU) {
+      const pU = UU === dU ? 0 : 2;
       return Array.from({
         length: 16
-      }, ((DD, aD) => aD << ED))
+      }, ((UU, aU) => aU << pU))
     }
 
-    function GD(DD) {
-      const ED = mD.d.filter(((ED, aD) => DD >> aD & 1));
-      return 0 === ED.length ? "none" : ED.join("_")
+    function FU(UU) {
+      const pU = cU.d.filter(((pU, aU) => UU >> aU & 1));
+      return 0 === pU.length ? "none" : pU.join("_")
     }
 
-    function tD(DD) {
-      return DD === TD ? "z" : "x"
+    function PU(UU) {
+      return UU === dU ? "z" : "x"
     }
 
-    function KD(DD, ED, aD, cD) {
-      if (ED === nD) {
-        if (! function(DD) {
-            return 0 === (-64 & DD) && uD.includes(DD & sD)
-          }(aD)) throw new Error(`Glass pane joins ${aD} are no corner`);
-        return function(DD, ED, aD) {
-          const cD = `${DD}|meta|arms|${GD(ED)}`;
-          return void 0 !== aD && bD(ED, aD) ? `${cD}|${tD(aD)}` : cD
-        }(DD, aD, cD)
+    function IU(UU, pU, aU) {
+      const EU = `${UU}|meta|arms|${FU(pU)}`;
+      return void 0 !== aU && rU(pU, aU) ? `${EU}|${PU(aU)}` : EU
+    }
+
+    function ZU(UU) {
+      return 0 === (-64 & UU) && vU.includes(UU & hU)
+    }
+
+    function xU(UU, pU, aU, EU) {
+      if (pU === sU) {
+        if (!ZU(aU)) throw new Error(`Glass pane joins ${aU} are no corner`);
+        return IU(UU, aU, EU)
       }
-      const mD = wD(ED);
-      if (0 !== (aD & ~mD)) throw new Error(`Glass pane joins ${aD} leave its plane`);
-      return ED === TD && aD === mD ? DD : `${DD}|meta|${tD(ED)}|${GD(aD)}`
+      const cU = fU(pU);
+      if (0 !== (aU & ~cU)) throw new Error(`Glass pane joins ${aU} leave its plane`);
+      return pU === dU && aU === cU ? UU : `${UU}|meta|${PU(pU)}|${FU(aU)}`
     }
 
-    function HD(DD, ED) {
-      return ED === TD ? DD : `${DD}|meta|x`
+    function zU(UU, pU) {
+      return pU === dU ? UU : `${UU}|meta|x`
     }
-    const QD = {
-      [TD]: [0, 0, 7 / 16, 1, 1, 9 / 16],
-      [kD]: [7 / 16, 0, 0, 9 / 16, 1, 1]
+    const BU = {
+      [dU]: [0, 0, 7 / 16, 1, 1, 9 / 16],
+      [XU]: [7 / 16, 0, 0, 9 / 16, 1, 1]
     };
 
-    function rD(DD) {
-      const ED = (DD, ED) => [DD ? 0 : 7 / 16, ED ? 1 : 9 / 16],
-        [aD, cD] = ED(0 !== (1 & DD), 0 !== (2 & DD)),
-        [mD, kD] = ED(0 !== (16 & DD), 0 !== (32 & DD));
-      return [aD, 0, 7 / 16, cD, 1, 9 / 16, 7 / 16, 0, mD, 9 / 16, 1, kD]
+    function uU(UU) {
+      const pU = (UU, pU) => [UU ? 0 : 7 / 16, pU ? 1 : 9 / 16],
+        [aU, EU] = pU(0 !== (1 & UU), 0 !== (2 & UU)),
+        [cU, XU] = pU(0 !== (16 & UU), 0 !== (32 & UU));
+      return [aU, 0, 7 / 16, EU, 1, 9 / 16, 7 / 16, 0, cU, 9 / 16, 1, XU]
     }
-    const qD = new Map(uD.map((DD => [DD, rD(DD)]))),
-      BD = [0, 4, 8, 12];
+    const YU = new Map(vU.map((UU => [UU, uU(UU)]))),
+      NU = [0, 4, 8, 12];
 
-    function JD(DD) {
-      if ("string" !== typeof DD.textureInfo) throw new Error("A glass pane's glass needs one texture");
-      return `${DD.textureInfo}_pane`
+    function LU(UU) {
+      if ("string" !== typeof UU.textureInfo) throw new Error("A glass pane's glass needs one texture");
+      return `${UU.textureInfo}_pane`
     }
-    const RD = new WeakMap;
+    const GU = new WeakMap;
 
-    function XD(DD, ED) {
-      const aD = RD.get(ED);
-      if (void 0 !== aD) return aD;
-      const mD = {
+    function SU(UU, pU) {
+      const aU = GU.get(pU);
+      if (void 0 !== aU) return aU;
+      const cU = {
         displayName: {
-          translationKey: `item:${(0,cD.nd)(DD)}`
+          translationKey: `item:${(0,EU.Ed)(UU)}`
         },
-        ttb: ED.ttb,
-        textureInfo: ED.textureInfo,
-        itemTexture: JD(ED),
+        ttb: pU.ttb,
+        textureInfo: pU.textureInfo,
+        itemTexture: LU(pU),
         transTex: !0,
-        harvestType: ED.harvestType,
-        soundType: ED.soundType,
+        harvestType: pU.harvestType,
+        soundType: pU.soundType,
         twoDBlockItem: !0,
         heldItemScale: .5
       };
-      return RD.set(ED, mD), mD
+      return GU.set(pU, cU), cU
     }
 
-    function oD(DD) {
-      const ED = {};
-      for (const [aD, cD] of Object.entries(DD)) {
-        const DD = MD(aD),
-          mD = XD(DD, cD);
-        ED[DD] = {
-          ...mD,
-          oR: QD[TD]
+    function iU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) {
+        const UU = WU(aU),
+          cU = SU(UU, EU);
+        pU[UU] = {
+          ...cU,
+          lN: BU[dU]
         };
-        for (const aD of [TD, kD])
-          for (const cD of ND(aD)) {
-            const kD = KD(DD, aD, cD);
-            kD !== DD && (ED[kD] = {
-              ...mD,
-              oR: QD[aD]
+        for (const aU of [dU, XU])
+          for (const EU of RU(aU)) {
+            const XU = xU(UU, aU, EU);
+            XU !== UU && (pU[XU] = {
+              ...cU,
+              lN: BU[aU]
             })
           }
       }
-      return ED
+      return pU
     }
 
-    function LD(DD) {
-      const ED = {};
-      for (const [aD, cD] of Object.entries(DD)) {
-        const DD = MD(aD),
-          mD = XD(DD, cD);
-        ED[DD] = {
-          ...mD,
-          oR: QD[TD]
-        }, ED[HD(DD, kD)] = {
-          ...mD,
-          oR: QD[kD]
+    function jU(UU) {
+      const pU = {};
+      for (const [aU, EU] of Object.entries(UU)) {
+        const UU = WU(aU),
+          cU = SU(UU, EU);
+        pU[UU] = {
+          ...cU,
+          lN: BU[dU]
+        }, pU[zU(UU, XU)] = {
+          ...cU,
+          lN: BU[XU]
         }
       }
-      return ED
+      return pU
     }
 
-    function xD(DD, ED, aD) {
-      const cD = {};
-      for (const [mD, kD] of Object.entries(DD)) {
-        const DD = MD(mD),
-          TD = XD(DD, kD);
-        for (const kD of ED)
-          for (const ED of AD(mD) ? [0] : BD) {
-            cD[KD(DD, nD, kD | ED, null === aD || void 0 === aD ? void 0 : aD(kD))] = {
-              ...TD,
-              oR: qD.get(kD)
+    function eU(UU, pU, aU) {
+      const EU = {};
+      for (const [cU, XU] of Object.entries(UU)) {
+        const UU = WU(cU),
+          dU = SU(UU, XU);
+        for (const XU of pU)
+          for (const pU of qU(cU) ? [0] : NU) {
+            EU[xU(UU, sU, XU | pU, null === aU || void 0 === aU ? void 0 : aU(XU))] = {
+              ...dU,
+              lN: YU.get(XU)
             }
           }
       }
-      return cD
+      return EU
     }
 
-    function iD(DD, ED) {
+    function QU(UU, pU) {
       return {
-        ...xD(DD, uD),
-        ...xD(ED, uD)
+        ...eU(UU, vU),
+        ...eU(pU, vU)
       }
     }
 
-    function zD(DD, ED) {
-      const aD = DD => vD(jD(DD));
+    function tU(UU, pU) {
+      const aU = UU => HU(VU(UU));
       return {
-        ...xD(DD, eD, aD),
-        ...xD(ED, eD, aD)
+        ...eU(UU, CU, aU),
+        ...eU(pU, CU, aU)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

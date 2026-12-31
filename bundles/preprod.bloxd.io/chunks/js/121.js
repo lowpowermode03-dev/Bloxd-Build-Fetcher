@@ -1,11 +1,11 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  8491: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => am
+  8649: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => EU
     });
-    const am = String.raw`export interface GameApi {
+    const EU = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -3872,7 +3872,10 @@ export type DefaultPhysicsTypeSettings = Readonly<{
 	upwardImpulseOnUse: number
 	/** Whether it climbs one-block steps by itself, rather than the rider jumping them. */
 	canAutoStep: boolean
-	/** Overrides \`canAutoStep\` for particular blocks, by block name. Unlisted blocks use \`canAutoStep\`. */
+	/**
+	 * Overrides \`canAutoStep\` for particular blocks, by block name. A name also covers the block's
+	 * variants (upside down, open, lit), unless a variant's full name has a value. Unlisted blocks use \`canAutoStep\`.
+	 */
 	canAutoStepByBlock: Readonly<Record<BlockName, boolean>>
 	/**
 	 * Where the rider sits, as \`[x, y, z]\` blocks from the middle of the vehicle. A rideable mob defaults
@@ -3900,7 +3903,8 @@ export type DefaultPhysicsTypeSettings = Readonly<{
 	/**
 	 * Extra speed multipliers for the block underfoot, by block name. Solid ground only, and stacks with
 	 * \`speedMultiplier\` and the land/fluid/air multiplier. When several listed blocks are underfoot, the
-	 * value furthest from \`1\` wins.
+	 * value furthest from \`1\` wins. A name also covers the block's variants (upside down, open, lit),
+	 * unless a variant's full name has a value.
 	 */
 	speedMultiplierByBlock: Readonly<Record<BlockName, number>>
 	/** Caps how hard it is pushed while far below the speed it is aiming for, so it takes longer to get going. \`0\` = no cap. */
@@ -4701,4 +4705,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

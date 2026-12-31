@@ -1,11 +1,11 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  66738: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => aE
+  67194: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => cp
     });
-    const cD = {
+    const EU = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,280 +15,284 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var mD = aD(70),
-      kD = aD(66272),
-      TD = aD(148);
-    const vD = ["Basic", "Rare", "Super"];
+    var cU = aU(76),
+      XU = aU(66659),
+      dU = aU(153);
+    const HU = ["Basic", "Rare", "Super"];
 
-    function nD(DD, ED) {
-      return `${"Basic"===ED?"":`${ED} `}${"Simple"===DD?"":`${DD} `}Lucky Block`
+    function sU(UU, pU) {
+      return `${"Basic"===pU?"":`${pU} `}${"Simple"===UU?"":`${UU} `}Lucky Block`
     }
-    const sD = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((DD => vD.map((ED => [nD(DD, ED), {
-      category: DD,
-      rarity: ED
+    const hU = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((UU => HU.map((pU => [sU(UU, pU), {
+      category: UU,
+      rarity: pU
     }])))));
-    sD.keys();
+    hU.keys();
 
-    function ID(DD) {
-      return sD.get(DD)
+    function DU(UU) {
+      return hU.get(UU)
     }
-    const uD = "Obsidian",
-      yD = ["Cobweb"],
-      SD = [...["Red", "Blue", "Green", "Yellow"].map((DD => `${(0,TD.J)(DD)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", uD, ...yD];
+    const vU = "Obsidian",
+      AU = ["Cobweb"],
+      nU = [...["Red", "Blue", "Green", "Yellow"].map((UU => `${(0,dU.H)(UU)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", vU, ...AU];
 
-    function CD(DD) {
-      return SD.includes(DD)
+    function MU(UU) {
+      return nU.includes(UU)
     }
-    var FD = aD(433);
+    var KU = aU(455);
 
-    function jD(DD, ED) {
-      const aD = ID(DD);
-      if (aD) {
-        const DD = ID(ED);
-        if (!DD) return;
-        const cD = vD.length - 1 - vD.indexOf(DD.rarity);
-        return (DD.category === aD.category ? 0 : 1) * vD.length + cD
+    function VU(UU, pU) {
+      const aU = DU(UU);
+      if (aU) {
+        const UU = DU(pU);
+        if (!UU) return;
+        const EU = HU.length - 1 - HU.indexOf(UU.rarity);
+        return (UU.category === aU.category ? 0 : 1) * HU.length + EU
       }
-      if (!CD(DD)) return;
-      if (ED === DD) return 0;
-      const cD = DD => CD(DD) && !yD.includes(DD) && DD !== uD;
-      return cD(DD) && cD(ED) ? 1 : void 0
+      if (!MU(UU)) return;
+      if (pU === UU) return 0;
+      const EU = UU => MU(UU) && !AU.includes(UU) && UU !== vU;
+      return EU(UU) && EU(pU) ? 1 : void 0
     }
-    const VD = [...Array.from({
-      length: FD.k - FD.h
-    }, ((DD, ED) => FD.h + ED)), ...Array.from({
-      length: FD.h
-    }, ((DD, ED) => ED))];
-    class eD {
-      constructor(DD) {
-        this.inventory = DD, this.pending = new Map
+    const bU = [...Array.from({
+      length: KU.m - KU.l
+    }, ((UU, pU) => KU.l + pU)), ...Array.from({
+      length: KU.l
+    }, ((UU, pU) => pU))];
+
+    function CU(UU, pU, aU, EU) {
+      let cU, XU = 1 / 0;
+      for (const dU of bU) {
+        if (dU === pU) continue;
+        const HU = EU(dU);
+        if (!HU || dU < KU.l && pU !== aU) continue;
+        const sU = VU(UU, HU.name);
+        void 0 !== sU && sU < XU && (cU = dU, XU = sU)
       }
-      onPlace(DD) {
-        var ED;
-        const aD = this.inventory.selectedSlot(),
-          cD = this.inventory.itemAt(aD);
-        (null === cD || void 0 === cD ? void 0 : cD.name) === DD && (null !== (ED = cD.amount) && void 0 !== ED ? ED : 1) <= 1 && bD(DD) && this.pending.set(aD, DD)
+      return cU
+    }
+    class rU {
+      constructor(UU) {
+        this.inventory = UU, this.pending = new Map
       }
-      onDrop(DD, ED) {
-        ED < FD.h && null === this.inventory.itemAt(ED) && bD(DD) && this.refill(ED, DD)
+      onPlace(UU) {
+        var pU;
+        const aU = this.inventory.selectedSlot(),
+          EU = this.inventory.itemAt(aU);
+        (null === EU || void 0 === EU ? void 0 : EU.name) === UU && (null !== (pU = EU.amount) && void 0 !== pU ? pU : 1) <= 1 && TU(UU) && this.pending.set(aU, UU)
       }
-      My() {
-        const DD = [...this.pending];
+      onDrop(UU, pU) {
+        pU < KU.l && null === this.inventory.itemAt(pU) && TU(UU) && this.refill(pU, UU)
+      }
+      rA() {
+        const UU = [...this.pending];
         this.pending.clear();
-        for (const [ED, aD] of DD) null === this.inventory.itemAt(ED) && this.refill(ED, aD)
+        for (const [pU, aU] of UU) null === this.inventory.itemAt(pU) && this.refill(pU, aU)
       }
-      refill(DD, ED) {
-        const aD = function(DD, ED, aD, cD) {
-          let mD, kD = 1 / 0;
-          for (const TD of VD) {
-            if (TD === ED) continue;
-            const vD = cD(TD);
-            if (!vD || TD < FD.h && ED !== aD) continue;
-            const nD = jD(DD, vD.name);
-            void 0 !== nD && nD < kD && (mD = TD, kD = nD)
-          }
-          return mD
-        }(ED, DD, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== aD && this.inventory.swap(DD, aD)
+      refill(UU, pU) {
+        const aU = CU(pU, UU, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== aU && this.inventory.swap(UU, aU)
       }
     }
 
-    function bD(DD) {
-      return !!ID(DD) || CD(DD)
+    function TU(UU) {
+      return !!DU(UU) || MU(UU)
     }
-    var WD = aD(66277),
-      wD = aD(85),
-      MD = aD(1399),
-      AD = aD.n(MD);
-    const PD = "Lucky Clover",
-      ND = {
+    var fU = aU(66668),
+      WU = aU(89),
+      qU = aU(1423),
+      lU = aU.n(qU);
+    const RU = "Lucky Clover",
+      FU = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function GD(DD) {
-      return ND[DD][0]
+    function PU(UU) {
+      return FU[UU][0]
     }
 
-    function tD(DD) {
-      return vD.filter((ED => DD >= GD(ED)))
+    function IU(UU) {
+      return HU.filter((pU => UU >= PU(pU)))
     }
-    var KD = aD(442),
-      HD = aD(4967),
-      QD = aD(1407),
-      rD = aD(1415),
-      qD = aD(6175),
-      BD = aD(2915),
-      JD = aD(43128),
-      RD = aD(1911);
-    var XD = aD(3836),
-      oD = aD(2007),
-      LD = aD(1435);
-    const xD = {
-      Basic: TD.w.whiteUiText,
-      Rare: TD.w.goldUiText,
-      Super: TD.w.cyanUiText
+    var ZU = aU(467),
+      xU = aU(5093),
+      zU = aU(1428),
+      BU = aU(1436),
+      uU = aU(6291),
+      YU = aU(2926),
+      NU = aU(43370),
+      LU = aU(1932);
+
+    function GU(UU) {
+      var pU;
+      const aU = null !== (pU = HU.find((pU => UU < PU(pU)))) && void 0 !== pU ? pU : "Super";
+      return {
+        rarity: aU,
+        progress: dU.e.clamp(UU / PU(aU), 0, 1)
+      }
+    }
+    var SU = aU(3847),
+      iU = aU(2016),
+      jU = aU(1455);
+    const eU = {
+      Basic: dU.y.whiteUiText,
+      Rare: dU.y.goldUiText,
+      Super: dU.y.cyanUiText
     };
-    let iD = 1;
+    let QU = 1;
 
-    function zD() {
-      const DD = (0, HD.l)("currencyAmounts"),
-        ED = null === DD || void 0 === DD ? void 0 : DD.Clovers;
-      return !ED || ED.hidden ? null : (0, LD.jsx)(JD.e, {
-        children: (0, LD.jsx)(fD, {
-          amount: ED.amount
+    function tU() {
+      const UU = (0, xU.h)("currencyAmounts"),
+        pU = null === UU || void 0 === UU ? void 0 : UU.Clovers;
+      return !pU || pU.hidden ? null : (0, jU.jsx)(NU.d, {
+        children: (0, jU.jsx)(JU, {
+          amount: pU.amount
         })
       })
     }
 
-    function fD(DD) {
-      var ED, aD, cD;
+    function JU(UU) {
+      var pU, aU, EU;
       let {
-        amount: kD
-      } = DD;
-      const nD = (0, QD.p)(),
-        sD = (0, qD.b)(),
-        [ID, uD] = (0, mD.useState)(kD),
-        [yD, SD] = (0, mD.useState)(null),
-        [CD, FD] = (0, mD.useState)(0),
-        [jD, VD] = (0, mD.useState)([]),
-        eD = (0, mD.useRef)(kD),
-        bD = (0, mD.useRef)(!1),
-        WD = (0, mD.useRef)(null),
-        MD = (0, rD.g)(nD, KD.p.SHOP);
-      (0, mD.useEffect)((() => {
-        const DD = eD.current;
-        if (eD.current = kD, kD <= DD || MD) return void uD(kD);
-        const ED = sD || jD.length > 0 || (0, XD.e)() ? 0 : (aD = kD - DD, cD = !bD.current, aD <= 0 || !cD && aD < 40 ? 0 : Math.min(4, Math.ceil(aD / 30)));
-        var aD, cD;
-        if (bD.current = !0, tD(kD).length > tD(DD).length && FD(iD++), ED > 0) {
-          const DD = [];
-          for (let aD = 0; aD < ED; aD++) DD.push({
-            id: iD++,
+        amount: XU
+      } = UU;
+      const HU = (0, zU.n)(),
+        sU = (0, uU.b)(),
+        [hU, DU] = (0, cU.useState)(XU),
+        [vU, AU] = (0, cU.useState)(null),
+        [nU, MU] = (0, cU.useState)(0),
+        [KU, VU] = (0, cU.useState)([]),
+        bU = (0, cU.useRef)(XU),
+        CU = (0, cU.useRef)(!1),
+        rU = (0, cU.useRef)(null),
+        TU = (0, BU.m)(HU, ZU.t.SHOP);
+      (0, cU.useEffect)((() => {
+        const UU = bU.current;
+        if (bU.current = XU, XU <= UU || TU) return void DU(XU);
+        const pU = sU || KU.length > 0 || (0, SU.b)() ? 0 : (aU = XU - UU, EU = !CU.current, aU <= 0 || !EU && aU < 40 ? 0 : Math.min(4, Math.ceil(aU / 30)));
+        var aU, EU;
+        if (CU.current = !0, IU(XU).length > IU(UU).length && MU(QU++), pU > 0) {
+          const UU = [];
+          for (let aU = 0; aU < pU; aU++) UU.push({
+            id: QU++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * aD
+            delayMs: 70 * aU
           });
-          VD((ED => [...ED, ...DD]))
+          VU((pU => [...pU, ...UU]))
         }
-        const mD = ED > 0 ? 600 : 0;
-        SD({
-          id: iD++,
-          delayMs: mD
+        const cU = pU > 0 ? 600 : 0;
+        AU({
+          id: QU++,
+          delayMs: cU
         });
-        const vD = performance.now() + mD;
-        let nD = 0;
-        const ID = ED => {
-          const aD = TD.c.clamp((ED - vD) / 600, 0, 1);
-          uD(Math.round(DD + (kD - DD) * aD)), aD < 1 && (nD = requestAnimationFrame(ID))
+        const HU = performance.now() + cU;
+        let hU = 0;
+        const vU = pU => {
+          const aU = dU.e.clamp((pU - HU) / 600, 0, 1);
+          DU(Math.round(UU + (XU - UU) * aU)), aU < 1 && (hU = requestAnimationFrame(vU))
         };
-        return nD = requestAnimationFrame(ID), () => {
-          cancelAnimationFrame(nD)
+        return hU = requestAnimationFrame(vU), () => {
+          cancelAnimationFrame(hU)
         }
-      }), [kD, MD]);
-      const ND = function(DD) {
-          var ED;
-          const aD = null !== (ED = vD.find((ED => DD < GD(ED)))) && void 0 !== ED ? ED : "Super";
-          return {
-            rarity: aD,
-            progress: TD.c.clamp(DD / GD(aD), 0, 1)
-          }
-        }(ID),
-        HD = tD(ID).at(-1);
-      return (0, LD.jsxs)(LD.Fragment, {
-        children: [(0, LD.jsx)("div", {
+      }), [XU, TU]);
+      const fU = GU(hU),
+        qU = IU(hU).at(-1);
+      return (0, jU.jsxs)(jU.Fragment, {
+        children: [(0, jU.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, LD.jsxs)("div", {
-            className: AD()("LuckyCloverWallet", {
-              Capped: HD && "Basic" !== HD
+          children: (0, jU.jsxs)("div", {
+            className: lU()("LuckyCloverWallet", {
+              Capped: qU && "Basic" !== qU
             }),
-            style: HD && {
-              "--luckyTierColour": xD[HD]
+            style: qU && {
+              "--luckyTierColour": eU[qU]
             },
-            children: [(0, LD.jsx)("div", {
+            children: [(0, jU.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${ND.progress})`
+                transform: `scaleX(${fU.progress})`
               }
-            }), CD > 0 && (0, LD.jsx)("div", {
+            }), nU > 0 && (0, jU.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(ED=null===yD||void 0===yD?void 0:yD.delayMs)&&void 0!==ED?ED:0}ms`
+                animationDelay: `${null!==(pU=null===vU||void 0===vU?void 0:vU.delayMs)&&void 0!==pU?pU:0}ms`
               }
-            }, CD), (0, LD.jsx)("div", {
-              ref: WD,
-              className: AD()("LuckyCloverWalletIcon", yD && "Bounce"),
+            }, nU), (0, jU.jsx)("div", {
+              ref: rU,
+              className: lU()("LuckyCloverWalletIcon", vU && "Bounce"),
               style: {
-                animationDelay: `${null!==(cD=null===yD||void 0===yD?void 0:yD.delayMs)&&void 0!==cD?cD:0}ms`
+                animationDelay: `${null!==(EU=null===vU||void 0===vU?void 0:vU.delayMs)&&void 0!==EU?EU:0}ms`
               },
-              children: (0, LD.jsx)(BD.e, {
-                itemName: PD,
+              children: (0, jU.jsx)(YU.d, {
+                itemName: RU,
                 amount: 0
               })
-            }, null !== (aD = null === yD || void 0 === yD ? void 0 : yD.id) && void 0 !== aD ? aD : 0), (0, LD.jsx)("span", {
+            }, null !== (aU = null === vU || void 0 === vU ? void 0 : vU.id) && void 0 !== aU ? aU : 0), (0, jU.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: ID
-            }), HD && (0, LD.jsx)(RD.e, {
+              children: hU
+            }), qU && (0, jU.jsx)(LU.d, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, wD.createPortal)(jD.map((DD => (0, LD.jsx)(lD, {
-          flyer: DD,
-          target: WD,
+        }), (0, WU.createPortal)(KU.map((UU => (0, jU.jsx)(yU, {
+          flyer: UU,
+          target: rU,
           onDone: () => {
-            VD((ED => ED.filter((ED => ED.id !== DD.id))))
+            VU((pU => pU.filter((pU => pU.id !== UU.id))))
           }
-        }, DD.id))), (0, oD.d)())]
+        }, UU.id))), (0, iU.d)())]
       })
     }
 
-    function lD(DD) {
+    function yU(UU) {
       let {
-        flyer: ED,
-        target: aD,
-        onDone: cD
-      } = DD;
-      const kD = (0, mD.useRef)(null);
-      return (0, mD.useEffect)((() => {
-        var DD;
-        const mD = null === (DD = aD.current) || void 0 === DD ? void 0 : DD.getBoundingClientRect();
-        if (!kD.current || !mD) return void cD();
+        flyer: pU,
+        target: aU,
+        onDone: EU
+      } = UU;
+      const XU = (0, cU.useRef)(null);
+      return (0, cU.useEffect)((() => {
+        var UU;
+        const cU = null === (UU = aU.current) || void 0 === UU ? void 0 : UU.getBoundingClientRect();
+        if (!XU.current || !cU) return void EU();
         const {
-          x: TD,
-          y: vD
-        } = ED, nD = TD + 140 * (Math.random() - .5), sD = vD - 30 - 40 * Math.random(), ID = kD.current.offsetWidth || mD.width, uD = mD.left + (mD.width - ID) / 2, yD = mD.top + (mD.height - ID) / 2, SD = kD.current.animate([{
-          transform: `translate(${TD}px, ${vD}px) scale(0.3)`,
+          x: dU,
+          y: HU
+        } = pU, sU = dU + 140 * (Math.random() - .5), hU = HU - 30 - 40 * Math.random(), DU = XU.current.offsetWidth || cU.width, vU = cU.left + (cU.width - DU) / 2, AU = cU.top + (cU.height - DU) / 2, nU = XU.current.animate([{
+          transform: `translate(${dU}px, ${HU}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${nD}px, ${sD}px) scale(1.3)`,
+          transform: `translate(${sU}px, ${hU}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${uD}px, ${yD}px) scale(${mD.width/ID})`,
+          transform: `translate(${vU}px, ${AU}px) scale(${cU.width/DU})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: ED.delayMs,
+          delay: pU.delayMs,
           fill: "backwards"
         });
-        return SD.onfinish = cD, () => {
-          SD.cancel()
+        return nU.onfinish = EU, () => {
+          nU.cancel()
         }
-      }), []), (0, LD.jsx)("div", {
-        ref: kD,
+      }), []), (0, jU.jsx)("div", {
+        ref: XU,
         className: "LuckyCloverFlying",
-        children: (0, LD.jsx)(BD.e, {
-          itemName: PD,
+        children: (0, jU.jsx)(YU.d, {
+          itemName: RU,
           amount: 0
         })
       })
     }
-    var hD = aD(28);
-    const YD = "luckyGearUpgradeView",
-      UD = {
+    var kU = aU(31);
+    const oU = "luckyGearUpgradeView",
+      gU = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -296,13 +300,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function pD(DD) {
-      var ED;
-      return null !== (ED = UD[DD.split(" ")[0]]) && void 0 !== ED ? ED : "#e07bff"
+    function mU(UU) {
+      var pU;
+      return null !== (pU = gU[UU.split(" ")[0]]) && void 0 !== pU ? pU : "#e07bff"
     }
-    class gD {
-      constructor(DD, ED) {
-        this.selectedSlot = DD, this.itemAt = ED, this.rings = [], this.unseen = new Map, this.view = {
+    class wU {
+      constructor(UU, pU) {
+        this.selectedSlot = UU, this.itemAt = pU, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -310,167 +314,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      Wy(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [aD, cD, mD] of DD) this.rings.push({
+      bA(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [aU, EU, cU] of UU) this.rings.push({
           id: this.nextId++,
-          slot: aD,
-          colour: pD(mD),
-          until: ED + 1200
-        }), aD !== this.selectedSlot() && this.unseen.set(aD, {
-          from: cD,
-          to: mD
+          slot: aU,
+          colour: mU(cU),
+          until: pU + 1200
+        }), aU !== this.selectedSlot() && this.unseen.set(aU, {
+          from: EU,
+          to: cU
         });
-        this.Ou()
+        this.Ov()
       }
-      My() {
-        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      rA() {
+        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const ED = this.rings.filter((ED => ED.until > DD));
-        let aD = ED.length !== this.rings.length;
-        this.rings = ED;
-        for (const [cD, {
-            from: mD,
-            to: kD
+        const pU = this.rings.filter((pU => pU.until > UU));
+        let aU = pU.length !== this.rings.length;
+        this.rings = pU;
+        for (const [EU, {
+            from: cU,
+            to: XU
           }] of this.unseen) {
-          const DD = this.itemAt(cD);
-          (cD === this.selectedSlot() || DD !== kD && DD !== mD) && (this.unseen.delete(cD), aD = !0)
+          const UU = this.itemAt(EU);
+          (EU === this.selectedSlot() || UU !== XU && UU !== cU) && (this.unseen.delete(EU), aU = !0)
         }
-        aD && this.Ou()
+        aU && this.Ov()
       }
-      Ou() {
+      Ov() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, hD.l.Ou(YD, this.view)
+        }, kU.n.Ov(oU, this.view)
       }
     }
-    var ZD = aD(2e3),
-      OD = aD(66652);
+    var OU = aU(2010),
+      Up = aU(67097);
 
-    function dD(DD) {
+    function pp(UU) {
       let {
-        ring: ED
-      } = DD;
-      const [aD, cD] = (0, mD.useState)(null);
-      return (0, mD.useLayoutEffect)((() => {
-        var DD, aD;
-        cD(null !== (DD = null === (aD = (0, OD.e)(ED.slot)) || void 0 === aD ? void 0 : aD.getBoundingClientRect()) && void 0 !== DD ? DD : null)
-      }), [ED]), aD ? (0, LD.jsx)("div", {
+        ring: pU
+      } = UU;
+      const [aU, EU] = (0, cU.useState)(null);
+      return (0, cU.useLayoutEffect)((() => {
+        var UU, aU;
+        EU(null !== (UU = null === (aU = (0, Up.b)(pU.slot)) || void 0 === aU ? void 0 : aU.getBoundingClientRect()) && void 0 !== UU ? UU : null)
+      }), [pU]), aU ? (0, jU.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: aD.left,
-          top: aD.top,
-          width: aD.width,
-          height: aD.height,
-          "--ringColour": ED.colour,
+          left: aU.left,
+          top: aU.top,
+          width: aU.width,
+          height: aU.height,
+          "--ringColour": pU.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function DE(DD) {
+    function ap(UU) {
       let {
-        slot: ED
-      } = DD;
-      const [aD, cD] = (0, mD.useState)(null);
-      return (0, mD.useLayoutEffect)((() => {
-        const DD = new MutationObserver((() => {
-          mD()
+        slot: pU
+      } = UU;
+      const [aU, EU] = (0, cU.useState)(null);
+      return (0, cU.useLayoutEffect)((() => {
+        const UU = new MutationObserver((() => {
+          cU()
         }));
-        let aD = null;
-        const mD = () => {
-          var mD, kD;
-          const TD = null !== (mD = null !== (kD = document.querySelector(".BottomMiddleElements")) && void 0 !== kD ? kD : document.querySelector(".InGameUi")) && void 0 !== mD ? mD : document.body;
-          TD !== aD && (DD.disconnect(), DD.observe(TD, {
+        let aU = null;
+        const cU = () => {
+          var cU, XU;
+          const dU = null !== (cU = null !== (XU = document.querySelector(".BottomMiddleElements")) && void 0 !== XU ? XU : document.querySelector(".InGameUi")) && void 0 !== cU ? cU : document.body;
+          dU !== aU && (UU.disconnect(), UU.observe(dU, {
             childList: !0,
             subtree: !0
-          }), aD = TD), cD((0, OD.e)(ED))
+          }), aU = dU), EU((0, Up.b)(pU))
         };
-        return mD(), () => {
-          DD.disconnect()
+        return cU(), () => {
+          UU.disconnect()
         }
-      }), [ED]), aD ? (0, wD.createPortal)((0, LD.jsx)("div", {
+      }), [pU]), aU ? (0, WU.createPortal)((0, jU.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), aD) : null
+      }), aU) : null
     }
 
-    function EE(DD) {
+    function Ep(UU) {
       let {
-        controller: ED
-      } = DD;
-      const aD = (0, ZD.i)(YD, ED.getView());
-      return (0, LD.jsxs)(LD.Fragment, {
-        children: [aD.rings.map((DD => (0, LD.jsx)(dD, {
-          ring: DD
-        }, DD.id))), aD.unseenSlots.map((DD => (0, LD.jsx)(DE, {
-          slot: DD
-        }, DD)))]
+        controller: pU
+      } = UU;
+      const aU = (0, OU.e)(oU, pU.getView());
+      return (0, jU.jsxs)(jU.Fragment, {
+        children: [aU.rings.map((UU => (0, jU.jsx)(pp, {
+          ring: UU
+        }, UU.id))), aU.unseenSlots.map((UU => (0, jU.jsx)(ap, {
+          slot: UU
+        }, UU)))]
       })
     }
-    const aE = function(DD, ED, aD, TD) {
-      let vD, {
-        localPlayerId: nD
-      } = TD;
-      const sD = new WD.c({
+    const cp = function(UU, pU, aU, dU) {
+      let HU, {
+        localPlayerId: sU
+      } = dU;
+      const hU = new fU.b({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        ID = new eD({
-          itemAt: DD => vD.getItemSlot(nD, DD),
-          selectedSlot: () => vD.getSelectedInventorySlotI(nD),
-          swap: (DD, ED) => {
-            vD.swapInventorySlots(DD, ED)
+        DU = new rU({
+          itemAt: UU => HU.getItemSlot(sU, UU),
+          selectedSlot: () => HU.getSelectedInventorySlotI(sU),
+          swap: (UU, pU) => {
+            HU.swapInventorySlots(UU, pU)
           }
         }),
-        uD = new gD((() => vD.getSelectedInventorySlotI(nD)), (DD => {
-          var ED;
-          return null === (ED = vD.getItemSlot(nD, DD)) || void 0 === ED ? void 0 : ED.name
+        vU = new wU((() => HU.getSelectedInventorySlotI(sU)), (UU => {
+          var pU;
+          return null === (pU = HU.getItemSlot(sU, UU)) || void 0 === pU ? void 0 : pU.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, kD.b)()
+          placeAgainstBeds: (0, XU.d)()
         },
-        onCreate: DD => {
-          vD = DD, sD.open(vD, (0, mD.createElement)(mD.Fragment, null, (0, mD.createElement)(zD), (0, mD.createElement)(EE, {
-            controller: uD
+        onCreate: UU => {
+          HU = UU, hU.open(HU, (0, cU.createElement)(cU.Fragment, null, (0, cU.createElement)(tU), (0, cU.createElement)(Ep, {
+            controller: vU
           })))
         },
         onClose: () => {
-          sD.close()
+          hU.close()
         },
-        My: () => {
-          ID.My(), uD.My()
+        rA: () => {
+          DU.rA(), vU.rA()
         },
-        onReceivedMessageFromServer: (DD, ED) => {
-          "luckyGearUpgrade" !== DD ? sD.Wy(DD, ED) : uD.Wy(ED)
+        onReceivedMessageFromServer: (UU, pU) => {
+          "luckyGearUpgrade" !== UU ? hU.bA(UU, pU) : vU.bA(pU)
         },
-        onPlayerChangeBlock: (DD, ED, aD, cD, mD, kD) => {
-          "Air" !== kD && ID.onPlace(kD)
+        onPlayerChangeBlock: (UU, pU, aU, EU, cU, XU) => {
+          "Air" !== XU && DU.onPlace(XU)
         },
-        onPlayerDropItem: (DD, ED, aD, cD) => {
-          ID.onDrop(ED, cD)
+        onPlayerDropItem: (UU, pU, aU, EU) => {
+          DU.onDrop(pU, EU)
         },
-        onPlayerAltAction: (DD, ED, aD, mD, kD, TD) => {
-          if (!TD || "Mesh" !== vD.getEntityType(TD)) return;
-          const nD = vD.getEntityName(TD),
-            sD = Object.values(cD).find((DD => DD.name === nD));
-          sD && vD.openShop(DD, !1, sD.shopTab)
+        onPlayerAltAction: (UU, pU, aU, cU, XU, dU) => {
+          if (!dU || "Mesh" !== HU.getEntityType(dU)) return;
+          const sU = HU.getEntityName(dU),
+            hU = Object.values(EU).find((UU => UU.name === sU));
+          hU && HU.openShop(UU, !1, hU.shopTab)
         }
       }
     }
   },
-  66652: (DD, ED, aD) => {
-    function cD(DD) {
-      return document.querySelector(`.HotBar [data-inven-idx="${DD}"]`)
+  67097: (UU, pU, aU) => {
+    function EU(UU) {
+      return document.querySelector(`.HotBar [data-inven-idx="${UU}"]`)
     }
-    aD.d(ED, {
-      e: () => cD
+    aU.d(pU, {
+      b: () => EU
     })
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

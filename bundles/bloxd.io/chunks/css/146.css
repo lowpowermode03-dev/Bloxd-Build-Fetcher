@@ -74,15 +74,31 @@
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons {
+  container-type: inline-size;
   align-items: center;
   animation-delay: .5s;
+  box-sizing: border-box;
   display: flex;
   gap: 1rem;
-  justify-content: center
+  justify-content: center;
+  padding: 0 1rem;
+  width: 100%
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons .NewButton {
-  font-size: 3rem
+  font-size: 3rem;
+  max-width: 100%
+}
+
+@supports(width:1cqw) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons .NewButton {
+    font-size: clamp(1.2rem, 98cqw/(var(--labelEm, 1) + 1.8), 3rem)
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessButtons .NewButton .ButtonBody {
+  overflow-wrap: anywhere;
+  white-space: normal
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .PopupHeader {

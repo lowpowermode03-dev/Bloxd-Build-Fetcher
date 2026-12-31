@@ -1,229 +1,401 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  11239: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      BloxdMsnAccountSdk: () => SD,
-      MsnSdkAdaptor: () => VD
+  11375: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      BloxdDiscordActivitySdk: () => lU
     });
-    var cD = aD(1809),
-      mD = aD(1497),
-      kD = aD(2450),
-      TD = aD(7200),
-      vD = aD(433),
-      nD = aD(2445),
-      sD = aD(1862);
-    const ID = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let uD = null;
-
-    function yD() {
-      return uD ??= async function() {
-        await (0, mD.e)(ID, {}, !1);
-        for (let DD = 0; DD < 50 && !window.$msstart; DD++) await (0, vD.S)(100)
-      }(), uD
-    }
-    class SD {
-      constructor() {}
-      static async setup() {
-        if (null !== (0, nD.e)()) return new SD;
-        try {
-          await Promise.race([yD(), (0, vD.S)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (DD) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", DD), null
-        }
-        return window.$msstart ? new SD : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const DD = (0, nD.e)();
-        if (null !== DD) return DD;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, vD.S)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (ED) {
-          return (null === ED || void 0 === ED ? void 0 : ED.code) !== sD.M && console.error("Failed to get the signed-in MSN Play player:", ED), null
-        }
-      }
-      async signIn() {
-        var DD;
-        return null !== (DD = (0, nD.e)()) && void 0 !== DD ? DD : await window.$msstart.signInAsync()
-      }
-      async iap() {
-        var DD;
-        await yD();
-        const ED = null === (DD = window.$msstart) || void 0 === DD ? void 0 : DD.iap;
-        if (void 0 === ED) throw new Error("MSN Play's SDK has no in-app purchases");
-        return ED
-      }
-    }
-    const CD = 20,
-      FD = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
+    var EU = aU(11378),
+      cU = aU(777),
+      XU = aU(455),
+      dU = aU(2485),
+      HU = aU(1846),
+      sU = aU(28),
+      hU = aU(1580),
+      DU = aU(125),
+      vU = aU(1609),
+      AU = aU(1628),
+      nU = aU(3328);
+    const MU = {
+        Minigames: "Playing",
+        Puzzle: "Solving",
+        Escape: "Escaping",
+        Parkour: "Parkouring",
+        "Cool Parkour": "Parkouring",
+        "Two Player Parkour": "Parkouring",
+        "Clutch Parkour": "Parkouring",
+        "Challenging Parkour": "Parkouring",
+        "Progressive Parkour": "Parkouring",
+        "Themed Parkour": "Parkouring",
+        Obby: "Parkouring",
+        Tower: "Climbing",
+        Roleplay: "Roleplaying",
+        Arena: "Battling",
+        Duels: "Duelling",
+        Shooting: "Shooting",
+        Survival: "Surviving",
+        Simulator: "Grinding",
+        Tycoon: "Building",
+        Clicker: "Clicking",
+        PvE: "Battling",
+        Building: "Building",
+        Horror: "Surviving",
+        "Lucky Block": "Battling",
+        Racing: "Racing",
+        Driving: "Driving",
+        "Cool Build": "Building",
+        Holiday: "Celebrating",
+        Adventure: "Adventuring",
+        Other: "Being mischievous"
       },
-      jD = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
-        }
+      KU = {
+        goalRush: "Playing",
+        heroesvbrainrots: "Battling",
+        hideseek: "Playing",
+        bingo: "Playing"
       };
-    class VD extends cD.b {
-      constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+    async function VU() {
+      const UU = (0, HU.b)(),
+        {
+          verb: pU,
+          title: aU
+        } = await bU(UU.requestedGameNameWithVariation);
+      if ((0, HU.i)(UU)) return {
+        primary: `${pU} in a Discord World`
+      };
+      const EU = `${pU} in ${aU}`;
+      return (0, XU.I)(UU.lobbyName) ? {
+        primary: EU
+      } : {
+        primary: EU,
+        secondary: `Lobby ${UU.lobbyName}`
+      }
+    }
+    async function bU(UU) {
+      var pU;
+      const aU = "Playing";
+      if ((0, XU.I)(UU)) return {
+        verb: aU,
+        title: "Bloxd"
+      };
+      const EU = (0, DU.o)(UU);
+      var cU;
+      if (null !== EU) return {
+        verb: null !== (cU = KU[UU]) && void 0 !== cU ? cU : MU[EU.type],
+        title: await (0, vU.H)(AU.c.ENGLISH, EU.title)
+      };
+      const dU = await (0, nU.g)(UU);
+      return {
+        verb: null !== (pU = dU && MU[dU.gameCategory]) && void 0 !== pU ? pU : aU,
+        title: (null === dU || void 0 === dU ? void 0 : dU.name) || "a Custom World"
+      }
+    }
+    var CU = aU(604);
+    class rU {
+      constructor(UU, pU, aU) {
+        this.fetchCount = UU, this.subscribeToCount = pU, this.onChange = aU, this.count = null
+      }
+      async start() {
+        this.subscribeToCount((UU => {
+          this.set(UU)
+        })).catch((UU => {
+          console.error("Failed to follow the Discord Activity's participants:", UU)
+        }));
+        try {
+          const UU = await this.fetchCount();
+          null === this.count && (this.count = UU)
+        } catch (UU) {
+          console.error("Failed to get the Discord Activity's participants:", UU)
+        }
+      }
+      getCount() {
+        return this.count
+      }
+      set(UU) {
+        UU !== this.count && (this.count = UU, this.onChange())
+      }
+    }
+    var TU = aU(2644);
+    class fU {
+      constructor(UU) {
+        this.discordSdk = UU
+      }
+      async getSkus() {
+        const {
+          skus: UU
+        } = await (0, TU.h)("getSkus", this.discordSdk.commands.getSkus()), pU = AU.f.get().getCurrentLanguageCode();
+        return UU.map((UU => {
+          let {
+            id: aU,
+            price: cU
+          } = UU;
+          return {
+            id: aU,
+            displayPrice: EU.i.formatPrice(cU, pU)
+          }
+        }))
+      }
+      async getEntitlements() {
+        return (await (0, TU.h)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
+      }
+      startPurchase(UU) {
+        return (0, TU.h)("startPurchase", this.discordSdk.commands.startPurchase({
+          sku_id: UU
+        }))
+      }
+      async onEntitlementCreated(UU) {
+        const pU = pU => {
+          let {
+            entitlement: aU
+          } = pU;
+          UU(aU)
+        };
+        return await (0, TU.h)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", pU)), () => {
+          (0, TU.h)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", pU)).catch((UU => {
+            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", UU)
+          }))
+        }
+      }
+    }
+    var WU = function(UU) {
+        return UU.APPLICATION_COMMANDS = "applications.commands", UU.IDENTIFY = "identify", UU.GUILDS = "guilds", UU.READ_DM_CHANNELS = "dm_channels.read", UU.WRITE_ACTIVITIES = "rpc.activities.write", UU
+      }(WU || {}),
+      qU = function(UU) {
+        return UU[UU.PLAYING = 0] = "PLAYING", UU
+      }(qU || {});
+    class lU {
+      constructor(UU) {
+        this.discordSdk = UU, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new rU((async () => {
+          const {
+            participants: UU
+          } = await (0, TU.h)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
+          return UU.length
+        }), (UU => (0, TU.h)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (pU => {
+          let {
+            participants: aU
+          } = pU;
+          UU(aU.length)
+        })))), (() => {
+          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
+        })), this.store = void 0, this.store = new fU(UU)
       }
       static async setup() {
-        return await yD(), new VD
+        console.log("Setting up Discord SDK with client id", hU.d.discordClientID);
+        const UU = new EU.d(hU.d.discordClientID, {
+          disableConsoleLogOverride: !0
+        });
+        let pU = !1;
+        setTimeout((() => {
+          pU || (console.warn("Discord SDK took too long to initialize"), (0, dU.reloadBloxd)())
+        }), 15e3), await UU.ready(), pU = !0;
+        const aU = new lU(UU);
+        return aU.isMobilePlatform() ? (aU.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          aU.applyDiscordSafeAreaNotch()
+        }))) : await aU.encourageHardwareAcceleration(), aU
       }
-      playVideoAd(DD, ED) {
-        this.playVideoOrRewarded("video", DD, DD)
-      }
-      playRewarded(DD, ED) {
-        this.playVideoOrRewarded("rewarded", DD, ED)
-      }
-      canShowBloxdAd(DD) {
-        for (const ED in jD)
-          if (DD.adId in jD[ED]) return !1;
-        return !0
-      }
-      async renderBanner(DD) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,TD.c)(DD)}: msn placement is already showing so not requesting`);
-        const ED = jD[DD.adType][DD.adId];
-        if ((0, vD.L)(ED)) return void console.warn(`AD ${(0,TD.c)(DD)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const aD = [];
-        for (const cD of ED)
-          for (const DD of FD[cD])
-            if (DD.width <= window.innerWidth - 40 && DD.height <= window.innerHeight - 40) {
-              const ED = {
-                placement: cD,
-                width: DD.width,
-                height: DD.height
-              };
-              if (!aD.some((DD => bD(ED, DD)))) {
-                aD.push(ED);
-                break
-              }
-            } if (aD.length > 0) {
-          console.log(`AD ${(0,TD.c)(DD)}: Attempting to show msn units: `, aD);
-          const ED = aD.map((DD => `${DD.placement}:${DD.width}x${DD.height}`));
-          for (const mD of aD)(0, kD.c)(DD, "asked", mD);
-          const cD = {
-            isBeingCleared: !1
-          };
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, TD.c)(DD),
-            request: cD,
-            renderPromise: window.$msstart.showDisplayAdsAsync(ED).then((() => {
-              if (console.log(`AD ${(0,TD.c)(DD)}: Successfully request msn banner ad`), !cD.isBeingCleared)
-                for (const ED of aD)(0, kD.c)(DD, "shown", ED)
-            })).catch((ED => {
-              console.log(`AD ${(0,TD.c)(DD)}: Error while requesting msn banner ad`, ED)
-            }))
-          }
-        } else console.warn(`AD ${(0,TD.c)(DD)}: couldn't find an msn unit that fit screen size`)
-      }
-      async clearBanner(DD) {
-        null !== this.currentlyShowingBannerPlacement && (0, TD.c)(DD) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,TD.c)(DD)}: Attempting to clear msn banner ads for banner`, DD), await this.clearAllBannerAds())
-      }
-      async clearAllBannerAds() {
+      async encourageHardwareAcceleration() {
         try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && (this.currentlyShowingBannerPlacement.request.isBeingCleared = !0, await this.currentlyShowingBannerPlacement.renderPromise), await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (DD) {
-          console.log("AD: Error while clearing all msn banner ads", DD)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+          const {
+            enabled: UU
+          } = await (0, TU.h)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
+          UU || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (UU) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", UU)
         }
       }
-      playVideoOrRewarded(DD, ED, aD) {
-        const cD = ED => {
-          console.error(`AD: Error while playing MSN ${DD} ad: `, ED), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), aD()
-        };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${DD} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const aD = async () => {
-            try {
-              const aD = await window.$msstart.loadAdsAsync("rewarded" === DD),
-                cD = await window.$msstart.showAdsAsync(aD.instanceId);
-              this.clearAllBannerAds(), await cD.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${DD} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), ED()
-            } catch (aD) {
-              cD(aD)
+      async updateActivityDescription(UU) {
+        const pU = ++this.activityUpdateId,
+          {
+            primary: aU,
+            secondary: EU
+          } = "homePage" === UU ? {
+            primary: "Chilling in the Main Menu",
+            secondary: void 0
+          } : await VU();
+        var cU, XU;
+        pU === this.activityUpdateId && (this.presence = {
+          details: aU,
+          state: EU,
+          partyCap: (cU = "homePage" === UU, XU = (0, HU.i)((0, HU.b)()), cU || XU ? CU.c : null)
+        }, await this.sendPresence())
+      }
+      async sendPresence() {
+        if (null === this.authenticatedAccessToken || null === this.presence) return;
+        const {
+          details: UU,
+          state: pU,
+          partyCap: aU
+        } = this.presence, EU = (cU = this.participants.getCount(), XU = aU, null === cU || null === XU ? null : [Math.min(cU, XU), XU]);
+        var cU, XU;
+        await (0, TU.h)("setActivity", this.discordSdk.commands.setActivity({
+          activity: {
+            type: qU.PLAYING,
+            details: UU,
+            state: pU,
+            assets: {
+              large_image: "icon",
+              large_text: UU
+            },
+            timestamps: {
+              start: this.startTime
+            },
+            party: null === EU ? void 0 : {
+              size: EU
             }
+          }
+        })).catch((pU => {
+          console.error(`Failed to update Discord activity rich presence with description="${UU}":`, pU)
+        }))
+      }
+      async invite(UU, pU) {
+        try {
+          return await (0, TU.h)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
+        } catch (EU) {
+          console.log("Discord's invite dialog didn't open, so sharing a link instead:", EU)
+        }
+        const {
+          success: aU
+        } = await (0, TU.h)("shareLink", this.discordSdk.commands.shareLink({
+          message: pU,
+          custom_id: null !== UU && void 0 !== UU ? UU : void 0
+        }));
+        return aU ? "share_link" : "share_link_closed"
+      }
+      getLaunchCustomId() {
+        return this.discordSdk.customId
+      }
+      getCurrentChannelType() {
+        const {
+          channelId: UU,
+          guildId: pU
+        } = this.getCurrentChannelAndGuild();
+        return null !== pU ? cU.d.GUILD : null !== UU ? cU.d.DM : null
+      }
+      getRequiredScopeForCurrentChannel() {
+        const UU = this.getCurrentChannelType(),
+          pU = [WU.APPLICATION_COMMANDS, WU.IDENTIFY, WU.GUILDS, WU.WRITE_ACTIVITIES];
+        switch (UU) {
+          case cU.d.DM:
+          case cU.d.GUILD:
+            return [...pU];
+          default:
+            throw new Error(`Unknown Discord channel type: ${UU}`)
+        }
+      }
+      getCurrentChannelAndGuild() {
+        const {
+          channelId: UU,
+          guildId: pU
+        } = this.discordSdk;
+        return {
+          channelId: null !== UU && void 0 !== UU ? UU : null,
+          guildId: null !== pU && void 0 !== pU ? pU : null
+        }
+      }
+      async askDiscordUserForAuthorization() {
+        const UU = this.getRequiredScopeForCurrentChannel(),
+          {
+            code: pU
+          } = await (0, TU.h)("authorize", this.discordSdk.commands.authorize({
+            client_id: hU.d.discordClientID,
+            response_type: "code",
+            state: "",
+            prompt: "none",
+            scope: UU
+          }));
+        return pU
+      }
+      getCachedAccessToken() {
+        return this.cachedAccessToken
+      }
+      setCachedAccessToken(UU) {
+        this.cachedAccessToken = UU
+      }
+      isAuthenticatedWith(UU) {
+        return this.authenticatedAccessToken === UU
+      }
+      setGuilds(UU) {
+        this.guildNameCache = Object.fromEntries(UU.map((UU => {
+          let {
+            id: pU,
+            name: aU
+          } = UU;
+          return [pU, aU]
+        })))
+      }
+      async authenticate(UU) {
+        await (0, TU.h)("authenticate", this.discordSdk.commands.authenticate({
+          access_token: UU
+        }));
+        const pU = null === this.authenticatedAccessToken;
+        this.authenticatedAccessToken = UU, pU && this.participants.start().then((() => this.sendPresence()))
+      }
+      async getUserLocale() {
+        try {
+          const {
+            locale: UU
+          } = await (0, TU.h)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
+          return UU
+        } catch (UU) {
+          return console.error("Failed to get user locale from Discord:", UU), null
+        }
+      }
+      async getChannelName(UU) {
+        return (0, TU.h)("getChannel", this.discordSdk.commands.getChannel({
+          channel_id: UU
+        })).then((UU => UU.name)).catch((() => "Your Current Discord Chat"))
+      }
+      async getDiscordContextFromChannelId(UU) {
+        const pU = await this.getChannelName(UU);
+        return cU.k.from({
+          type: cU.d.DM,
+          channelId: UU,
+          channelName: pU
+        })
+      }
+      getDiscordContextFromGuildId(UU) {
+        const pU = this.guildNameCache[UU];
+        return (0, XU.I)(pU) ? null : cU.g.from({
+          type: cU.d.GUILD,
+          guildId: UU,
+          guildName: pU
+        })
+      }
+      async getCurrentDiscordContext() {
+        const {
+          channelId: UU,
+          guildId: pU
+        } = this.getCurrentChannelAndGuild();
+        return null !== pU ? this.getDiscordContextFromGuildId(pU) : null !== UU ? this.getDiscordContextFromChannelId(UU) : null
+      }
+      async openExternalLink(UU) {
+        await (0, TU.h)("openExternalLink", this.discordSdk.commands.openExternalLink({
+          url: UU
+        }))
+      }
+      exit(UU) {
+        console.log("Exiting Discord Activity:", UU), this.discordSdk.close(EU.m.CLOSE_NORMAL, UU)
+      }
+      isMobilePlatform() {
+        return this.discordSdk.platform === EU.h.MOBILE
+      }
+      applyDiscordSafeAreaNotch() {
+        const UU = getComputedStyle(document.documentElement),
+          pU = (pU, aU) => {
+            const EU = parseFloat(UU.getPropertyValue(`--discord-safe-area-inset-${pU}`));
+            return isNaN(EU) || 0 === aU ? 0 : EU / aU * 100
           };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), aD()
-        } else cD(`AD: Can't play MSN ${DD} ad because sdk is not loaded`)
+        sU.e.set({
+          notchSize: {
+            top: pU("top", window.innerHeight),
+            right: Math.max(pU("right", window.innerWidth), 7),
+            bottom: 0,
+            left: pU("left", window.innerWidth)
+          }
+        })
       }
-    }
-
-    function eD(DD) {
-      let ED, aD;
-      switch (DD.placement) {
-        case "top":
-          ED = (window.innerWidth - DD.width) / 2, aD = CD;
-          break;
-        case "right":
-          ED = window.innerWidth - DD.width - CD, aD = window.innerHeight / 2 - DD.height / 2 - 10;
-          break;
-        case "left":
-          ED = CD, aD = window.innerHeight / 2 - DD.height / 2 - 10
-      }
-      return {
-        x1: ED,
-        y1: aD,
-        x2: ED + DD.width,
-        y2: aD + DD.height
-      }
-    }
-
-    function bD(DD, ED) {
-      const aD = eD(DD),
-        cD = eD(ED);
-      return !(aD.x2 <= cD.x1 || cD.x2 <= aD.x1 || aD.y2 <= cD.y1 || cD.y2 <= aD.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

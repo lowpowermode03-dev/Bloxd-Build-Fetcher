@@ -1,90 +1,90 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  43434: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      getBlockFaces: () => em,
-      getBlockTextureUrl: () => Fm,
-      getIngameIconUrl: () => Dm,
-      getItemIconUrl: () => Vm,
-      getItemTextureUrl: () => bm,
-      getParticleTextureUrl: () => um
+  43989: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      getBlockFaces: () => AU,
+      getBlockTextureUrl: () => nU,
+      getIngameIconUrl: () => VU,
+      getItemIconUrl: () => KU,
+      getItemTextureUrl: () => MU,
+      getParticleTextureUrl: () => bU
     });
-    var am = Qm(10523),
-      Xm = Qm(10439),
-      Om = Qm(14164),
-      nm = Qm(6807);
-    const gm = new Set,
-      Ym = new Set;
-    let cm = null;
+    var EU = aU(10695),
+      cU = aU(10602),
+      XU = aU(14441),
+      dU = aU(6955);
+    const HU = new Set,
+      sU = new Set;
+    let hU = null;
 
-    function Km(mm) {
-      gm.has(mm) || (gm.add(mm), Ym.add(mm), cm ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${Ym.size} names`, [...Ym]), Ym.clear(), cm = null
+    function DU(UU) {
+      HU.has(UU) || (HU.add(UU), sU.add(UU), hU ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${sU.size} names`, [...sU]), sU.clear(), hU = null
       }), 1e3))
     }
 
-    function ym(mm, xm) {
+    function vU(UU, pU) {
       try {
-        return (0, Om.getDefaultTexture)(mm, xm).url
+        return (0, XU.getDefaultTexture)(UU, pU).url
       } catch {
-        return Km(mm), null
+        return DU(UU), null
       }
     }
 
-    function em(mm) {
-      var xm, Qm;
-      const Om = Xm.f[mm];
-      if (!Om || Om.itemTexture || !Om.textureInfo) return null;
+    function AU(UU) {
+      var pU, aU;
+      const XU = cU.i[UU];
+      if (!XU || XU.itemTexture || !XU.textureInfo) return null;
       const {
-        textureInfo: gm,
-        texturePerSide: Ym
-      } = Om, cm = mm => {
-        return "string" === typeof(xm = Ym && Array.isArray(gm) ? gm[Ym[mm]] : gm) ? ym(xm, nm.i.BLOCK) : xm && "object" === typeof xm && "animTextures" in xm ? ym((0, am.g)(xm), nm.i.BLOCK) : null;
-        var xm
-      }, Km = cm(2);
-      return Km ? {
-        top: Km,
-        left: null !== (xm = cm(4)) && void 0 !== xm ? xm : Km,
-        right: null !== (Qm = cm(0)) && void 0 !== Qm ? Qm : Km
+        textureInfo: HU,
+        texturePerSide: sU
+      } = XU, hU = UU => {
+        return "string" === typeof(pU = sU && Array.isArray(HU) ? HU[sU[UU]] : HU) ? vU(pU, dU.h.BLOCK) : pU && "object" === typeof pU && "animTextures" in pU ? vU((0, EU.i)(pU), dU.h.BLOCK) : null;
+        var pU
+      }, DU = hU(2);
+      return DU ? {
+        top: DU,
+        left: null !== (pU = hU(4)) && void 0 !== pU ? pU : DU,
+        right: null !== (aU = hU(0)) && void 0 !== aU ? aU : DU
       } : null
     }
 
-    function Fm(mm) {
-      return ym(mm.replace(/\.png$/, ""), nm.i.BLOCK)
+    function nU(UU) {
+      return vU(UU.replace(/\.png$/, ""), dU.h.BLOCK)
     }
 
-    function bm(mm) {
-      var xm;
-      const Qm = Xm.f[mm];
-      return ym(null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.itemTexture) && void 0 !== xm ? xm : "string" === typeof(null === Qm || void 0 === Qm ? void 0 : Qm.textureInfo) ? Qm.textureInfo : mm, nm.i.ITEM)
+    function MU(UU) {
+      var pU;
+      const aU = cU.i[UU];
+      return vU(null !== (pU = null === aU || void 0 === aU ? void 0 : aU.itemTexture) && void 0 !== pU ? pU : "string" === typeof(null === aU || void 0 === aU ? void 0 : aU.textureInfo) ? aU.textureInfo : UU, dU.h.ITEM)
     }
 
-    function Vm(mm) {
-      var xm, Qm;
-      return Xm.f[mm] ? null !== (xm = null === (Qm = em(mm)) || void 0 === Qm ? void 0 : Qm.top) && void 0 !== xm ? xm : bm(mm) : null
+    function KU(UU) {
+      var pU, aU;
+      return cU.i[UU] ? null !== (pU = null === (aU = AU(UU)) || void 0 === aU ? void 0 : aU.top) && void 0 !== pU ? pU : MU(UU) : null
     }
 
-    function Dm(mm) {
-      return ym(mm, nm.i.ICON)
+    function VU(UU) {
+      return vU(UU, dU.h.ICON)
     }
 
-    function um(mm) {
+    function bU(UU) {
       try {
         return Object(function() {
-          var mm = new Error("Cannot find module 'undefined'");
-          throw mm.code = "MODULE_NOT_FOUND", mm
+          var UU = new Error("Cannot find module 'undefined'");
+          throw UU.code = "MODULE_NOT_FOUND", UU
         }())
       } catch {
-        return Km(mm), null
+        return DU(UU), null
       }
     }
   },
-  10594: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am
+  10776: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU
     });
-    const am = {
+    const EU = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

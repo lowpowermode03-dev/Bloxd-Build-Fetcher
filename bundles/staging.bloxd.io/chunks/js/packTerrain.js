@@ -1,240 +1,243 @@
 export const id = 64;
 export const ids = [64];
 export const modules = {
-  56338: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      MAX_LAYER_WIDTH: () => ID,
-      PackTextures: () => bD,
-      deviceMaxLayerWidth: () => uD,
-      layerWidthFor: () => CD,
-      packFileUrl: () => FD,
-      packFilesOf: () => eD,
-      packTerrainSources: () => jD,
-      webgl1GridColumns: () => yD,
-      webgl1LayerWidth: () => SD
+  56620: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      MAX_LAYER_WIDTH: () => DU,
+      PackTextures: () => TU,
+      deviceMaxLayerWidth: () => vU,
+      layerWidthFor: () => MU,
+      packFileUrl: () => KU,
+      packFilesOf: () => rU,
+      packTerrainSources: () => VU,
+      webgl1GridColumns: () => AU,
+      webgl1LayerWidth: () => nU
     });
-    var cD = aD(7594),
-      mD = aD(3295),
-      kD = aD(42511),
-      TD = aD(42765),
-      vD = aD(56346),
-      nD = aD(42761),
-      sD = aD(56348);
-    const ID = {
+    var EU = aU(7661),
+      cU = aU(3344),
+      XU = aU(42725),
+      dU = aU(43006),
+      HU = aU(56627),
+      sU = aU(43004),
+      hU = aU(56634);
+    const DU = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function uD(DD) {
-      return (0, mD.d)() || (0, cD.h)() ? Math.min(ID[DD], 64) : ID[DD]
+    function vU(UU) {
+      return (0, cU.e)() || (0, EU.l)() ? Math.min(DU[UU], 64) : DU[UU]
     }
 
-    function yD(DD) {
-      const ED = Math.ceil(Math.log2(Math.max(1, DD)));
-      return 2 ** Math.ceil(ED / 2)
+    function AU(UU) {
+      const pU = Math.ceil(Math.log2(Math.max(1, UU)));
+      return 2 ** Math.ceil(pU / 2)
     }
 
-    function SD(DD, ED, aD) {
-      const cD = null !== aD && aD > 0 ? aD : kD.c.limits.MAX_TEXTURE_SIZE;
-      return CD(Math.max(1, Math.floor(cD / yD(ED))), DD)
+    function nU(UU, pU, aU) {
+      const EU = null !== aU && aU > 0 ? aU : XU.d.limits.MAX_TEXTURE_SIZE;
+      return MU(Math.max(1, Math.floor(EU / AU(pU))), UU)
     }
 
-    function CD(DD, ED) {
-      let aD = 1;
-      for (; 2 * aD <= Math.min(DD, ED);) aD *= 2;
-      return aD
+    function MU(UU, pU) {
+      let aU = 1;
+      for (; 2 * aU <= Math.min(UU, pU);) aU *= 2;
+      return aU
     }
 
-    function FD(DD, ED) {
-      return "string" !== typeof DD || "" === DD ? null : "player" === ED || (0, vD.b)(DD) ? DD : null
+    function KU(UU, pU) {
+      return "string" !== typeof UU || "" === UU ? null : "player" === pU || (0, HU.d)(UU) ? UU : null
     }
-    async function jD(DD, ED, cD) {
-      const mD = await aD.e(9).then((() => aD(40331))),
+    async function VU(UU, pU, EU) {
+      const cU = await aU.e(9).then((() => aU(40599))),
         {
-          sheetLayout: kD,
-          sheetWidth: vD
-        } = DD;
-      if (vD > ED) throw new Error(`the pack's atlas is ${vD} px wide, not within ${ED} px`);
-      if (!(kD.length === mD.imagesPerAtlas.length && kD.every(((DD, ED) => DD === mD.imagesPerAtlas[ED])))) {
-        const DD = `the pack's atlas is sheets of ${kD.join(", ")} layers, the built atlas's ${mD.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (kD.length < mD.imagesPerAtlas.length) throw new Error(DD);
-        console.warn(DD)
+          sheetLayout: XU,
+          sheetWidth: dU
+        } = UU;
+      if (dU > pU) throw new Error(`the pack's atlas is ${dU} px wide, not within ${pU} px`);
+      if (!(XU.length === cU.imagesPerAtlas.length && XU.every(((UU, pU) => UU === cU.imagesPerAtlas[pU])))) {
+        const UU = `the pack's atlas is sheets of ${XU.join(", ")} layers, the built atlas's ${cU.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (XU.length < cU.imagesPerAtlas.length) throw new Error(UU);
+        console.warn(UU)
       }
+      const HU = async pU => {
+        const aU = UU.sheetPixels.at(pU);
+        if (aU) {
+          UU.sheetPixels[pU] = null;
+          const EU = dU > 0 ? aU.byteLength / (4 * dU) : 0;
+          return {
+            width: dU,
+            height: EU,
+            pixels: new Uint8Array(aU.buffer, aU.byteOffset, aU.byteLength)
+          }
+        }
+        const cU = UU.terrain.atlasSheets.at(pU);
+        if (void 0 === cU) throw new Error(`the pack has no atlas sheet ${pU}`);
+        const XU = KU(cU, EU);
+        if (null === XU) throw new Error(`the pack's atlas sheet ${pU} isn't a pack file`);
+        return (0, sU.n)(XU)
+      };
       return {
         atlasSheets: [],
-        heldUntil: DD.heldUntil,
-        texture: ED => {
-          var aD, kD, vD;
-          return null !== (aD = null !== (kD = null !== (vD = FD(DD.terrain.texture(ED), cD)) && void 0 !== vD ? vD : mD.animatedBlockTextures[ED]) && void 0 !== kD ? kD : mD.rotatedBlockTextures[ED]) && void 0 !== aD ? aD : function(DD, ED, aD) {
-            var cD, mD;
-            const kD = null !== (cD = TD.c[DD]) && void 0 !== cD ? cD : null;
-            return null === kD ? null : null !== (mD = FD(ED.texture(DD), aD)) && void 0 !== mD ? mD : kD
-          }(ED, DD, cD)
+        heldUntil: UU.heldUntil,
+        texture: pU => {
+          var aU, XU, dU;
+          return null !== (aU = null !== (XU = null !== (dU = KU(UU.terrain.texture(pU), EU)) && void 0 !== dU ? dU : cU.animatedBlockTextures[pU]) && void 0 !== XU ? XU : cU.rotatedBlockTextures[pU]) && void 0 !== aU ? aU : bU(pU, UU, EU)
         },
-        decoded: ED => {
-          const aD = (0, nD.i)(ED);
-          return null === aD ? null : (async ED => {
-            const aD = DD.sheetPixels.at(ED);
-            if (aD) {
-              DD.sheetPixels[ED] = null;
-              const cD = vD > 0 ? aD.byteLength / (4 * vD) : 0;
-              return {
-                width: vD,
-                height: cD,
-                pixels: new Uint8Array(aD.buffer, aD.byteOffset, aD.byteLength)
-              }
-            }
-            const mD = DD.terrain.atlasSheets.at(ED);
-            if (void 0 === mD) throw new Error(`the pack has no atlas sheet ${ED}`);
-            const kD = FD(mD, cD);
-            if (null === kD) throw new Error(`the pack's atlas sheet ${ED} isn't a pack file`);
-            return (0, nD.n)(kD)
-          })(aD)
+        decoded: UU => {
+          const pU = (0, sU.j)(UU);
+          return null === pU ? null : HU(pU)
         }
       }
     }
-    const VD = new WeakMap;
 
-    function eD(DD, ED) {
-      if (null === DD) return null;
-      let aD = VD.get(DD);
-      void 0 === aD && (aD = {}, VD.set(DD, aD));
-      const cD = aD[ED];
-      if (void 0 !== cD) return cD;
-      const {
-        armourAtlasUrl: mD,
-        texture: kD,
-        model: TD
-      } = DD, vD = {
-        armourAtlasUrl: () => FD(mD, ED),
-        textureUrl: DD => FD(kD(DD), ED),
-        modelUrl: DD => FD(TD(DD), ED)
-      };
-      return aD[ED] = vD, vD
+    function bU(UU, pU, aU) {
+      var EU, cU;
+      const XU = null !== (EU = dU.e[UU]) && void 0 !== EU ? EU : null;
+      return null === XU ? null : null !== (cU = KU(pU.texture(UU), aU)) && void 0 !== cU ? cU : XU
     }
-    class bD {
-      constructor(DD) {
-        this.host = DD, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    const CU = new WeakMap;
+
+    function rU(UU, pU) {
+      if (null === UU) return null;
+      let aU = CU.get(UU);
+      void 0 === aU && (aU = {}, CU.set(UU, aU));
+      const EU = aU[pU];
+      if (void 0 !== EU) return EU;
+      const {
+        armourAtlasUrl: cU,
+        texture: XU,
+        model: dU
+      } = UU, HU = {
+        armourAtlasUrl: () => KU(cU, pU),
+        textureUrl: UU => KU(XU(UU), pU),
+        modelUrl: UU => KU(dU(UU), pU)
+      };
+      return aU[pU] = HU, HU
+    }
+    class TU {
+      constructor(UU) {
+        this.host = UU, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (DD, ED, cD) => {
+        return this.maxWidth ??= (async (UU, pU, EU) => {
           const {
-            backend: mD
-          } = this.host, kD = uD(mD);
-          if ("webgl1" !== mD) return kD;
-          const [TD, vD] = await Promise.all([aD.e(9).then((() => aD(40331))), null !== (DD = null === (ED = (cD = this.host).maxTextureSize) || void 0 === ED ? void 0 : ED.call(cD)) && void 0 !== DD ? DD : null]);
-          return SD(kD, TD.imagesPerAtlas.length * Math.max(0, ...TD.imagesPerAtlas), vD)
-        })().catch((DD => {
-          throw this.maxWidth = null, DD
+            backend: cU
+          } = this.host, XU = vU(cU);
+          if ("webgl1" !== cU) return XU;
+          const [dU, HU] = await Promise.all([aU.e(9).then((() => aU(40599))), null !== (UU = null === (pU = (EU = this.host).maxTextureSize) || void 0 === pU ? void 0 : pU.call(EU)) && void 0 !== UU ? UU : null]);
+          return nU(XU, dU.imagesPerAtlas.length * Math.max(0, ...dU.imagesPerAtlas), HU)
+        })().catch((UU => {
+          throw this.maxWidth = null, UU
         })), this.maxWidth
       }
       files() {
-        return eD(this.assets, this.owner)
+        return rU(this.assets, this.owner)
       }
       start() {
-        let DD = null;
-        const ED = this.host.feed.subscribe((ED => {
-          const aD = ++this.latest,
-            cD = null !== ED.gameSource ? "game" : null !== DD && null !== DD.gameSource ? "join" : "page";
-          DD = ED, this.host.settling(), this.assetsFor(ED).then((DD => this.apply(aD, DD, ED, cD).catch((DD => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", DD)
-          }))), (DD => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", DD), this.settled(aD, ED, null, {
-              error: DD,
-              source: cD
+        let UU = null;
+        const pU = this.host.feed.subscribe((pU => {
+          const aU = ++this.latest,
+            EU = null !== pU.gameSource ? "game" : null !== UU && null !== UU.gameSource ? "join" : "page";
+          UU = pU, this.host.settling(), this.assetsFor(pU).then((UU => this.apply(aU, UU, pU, EU).catch((UU => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", UU)
+          }))), (UU => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", UU), this.settled(aU, pU, null, {
+              error: UU,
+              source: EU
             })
           }))
         }));
         return () => {
-          ED(), this.latest++, this.ended = !0
+          pU(), this.latest++, this.ended = !0
         }
       }
-      async apply(DD, ED, aD, cD) {
+      async apply(UU, pU, aU, EU) {
         const {
-          host: mD
+          host: cU
         } = this;
-        if (DD !== this.latest || mD.stopped()) return;
-        const kD = (0, vD.i)(aD);
-        if (this.texturesIn(ED, kD) && 0 === this.swapping) return void this.settled(DD, aD, eD(ED, kD));
-        let TD;
+        if (UU !== this.latest || cU.stopped()) return;
+        const XU = (0, HU.m)(aU);
+        if (this.texturesIn(pU, XU) && 0 === this.swapping) return void this.settled(UU, aU, rU(pU, XU));
+        let dU;
         this.swapping++;
-        let sD = null;
+        let hU = null;
         try {
-          TD = await mD.terrain.swap((DD => {
-            var ED;
-            mD.warn(`texture pack texture ${null!==(ED=DD.name)&&void 0!==ED?ED:"(all)"} failed`, DD.error), null !== DD.name && null === (0, nD.i)(DD.name) || (sD = DD.error)
-          }), (async () => mD.sourcesOf ? mD.sourcesOf(ED) : null === ED ? (0, nD.j)() : jD(ED, await this.maxLayerWidth(), kD)), {
-            wholeAtlas: null !== ED,
-            wanted: () => DD === this.latest
+          dU = await cU.terrain.swap((UU => {
+            var pU;
+            cU.warn(`texture pack texture ${null!==(pU=UU.name)&&void 0!==pU?pU:"(all)"} failed`, UU.error), null !== UU.name && null === (0, sU.j)(UU.name) || (hU = UU.error)
+          }), (async () => cU.sourcesOf ? cU.sourcesOf(pU) : null === pU ? (0, sU.l)() : VU(pU, await this.maxLayerWidth(), XU)), {
+            wholeAtlas: null !== pU,
+            wanted: () => UU === this.latest
           })
-        } catch (ID) {
-          return mD.warn("the texture pack's swap failed: the textures in stay", ID), void this.settled(DD, aD, null, {
-            error: ID,
-            source: cD
+        } catch (DU) {
+          return cU.warn("the texture pack's swap failed: the textures in stay", DU), void this.settled(UU, aU, null, {
+            error: DU,
+            source: EU
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== TD || this.ended) this.settled(DD, aD, null, {
-          error: sD,
-          source: cD
+        if (!0 !== dU || this.ended) this.settled(UU, aU, null, {
+          error: hU,
+          source: EU
         });
         else {
-          mD.landed(), this.assets = ED, this.owner = kD;
+          cU.landed(), this.assets = pU, this.owner = XU;
           try {
-            mD.packSwapped()
+            cU.packSwapped()
           } finally {
-            this.settled(DD, aD, this.files())
+            this.settled(UU, aU, this.files())
           }
         }
       }
-      async assetsFor(DD) {
-        var ED;
-        return (null !== (ED = this.host.assetsOf) && void 0 !== ED ? ED : sD.j)(DD, await this.maxLayerWidth())
+      async assetsFor(UU) {
+        var pU;
+        return (null !== (pU = this.host.assetsOf) && void 0 !== pU ? pU : hU.h)(UU, await this.maxLayerWidth())
       }
-      texturesIn(DD, ED) {
-        return DD === this.assets && (null === DD || ED === this.owner)
+      texturesIn(UU, pU) {
+        return UU === this.assets && (null === UU || pU === this.owner)
       }
-      settled(DD, ED, aD) {
-        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        DD !== this.latest || this.ended || this.host.stopped() || this.host.settled(ED, aD, cD)
+      settled(UU, pU, aU) {
+        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        UU !== this.latest || this.ended || this.host.stopped() || this.host.settled(pU, aU, EU)
       }
     }
   },
-  56355: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      followPagePackFiles: () => kD
+  56636: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      followPagePackFiles: () => XU
     });
-    var cD = aD(56338),
-      mD = aD(56348);
+    var EU = aU(56620),
+      cU = aU(56634);
 
-    function kD(DD, ED, aD, kD, TD) {
-      let vD, nD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : DD => (0, mD.j)(DD, (0, cD.deviceMaxLayerWidth)(aD)),
-        sD = 0,
-        ID = null;
-      const uD = () => {
-          if (null === ID || null !== ID.gameSource && !ED.showsPage()) return;
-          const aD = null === ID.gameSource ? ID : DD.playerState();
-          if (aD.pack === vD) return;
-          vD = aD.pack;
-          const mD = ++sD;
-          nD(aD).then((DD => {
-            mD === sD && kD((0, cD.packFilesOf)(DD, "player"))
-          }), (DD => {
-            mD === sD && (vD = void 0), TD("the texture pack's files couldn't be had for the previews: the files in stay", DD)
+    function XU(UU, pU, aU, XU, dU) {
+      let HU, sU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU => (0, cU.h)(UU, (0, EU.deviceMaxLayerWidth)(aU)),
+        hU = 0,
+        DU = null;
+      const vU = () => {
+          if (null === DU || null !== DU.gameSource && !pU.showsPage()) return;
+          const aU = null === DU.gameSource ? DU : UU.playerState();
+          if (aU.pack === HU) return;
+          HU = aU.pack;
+          const cU = ++hU;
+          sU(aU).then((UU => {
+            cU === hU && XU((0, EU.packFilesOf)(UU, "player"))
+          }), (UU => {
+            cU === hU && (HU = void 0), dU("the texture pack's files couldn't be had for the previews: the files in stay", UU)
           }))
         },
-        yD = DD.subscribe((DD => {
-          ID = DD, uD()
+        AU = UU.subscribe((UU => {
+          DU = UU, vU()
         })),
-        SD = DD.onPlayerPackChange(uD),
-        CD = ED.onPageShown(uD);
+        nU = UU.onPlayerPackChange(vU),
+        MU = pU.onPageShown(vU);
       return () => {
-        yD(), SD(), CD(), sD++
+        AU(), nU(), MU(), hU++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

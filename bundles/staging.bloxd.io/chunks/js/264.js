@@ -1,321 +1,538 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  45206: (DD, ED, aD) => {
-    aD.d(ED, {
-      c: () => kD,
-      e: () => TD
+  14240: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => xU
     });
-    var cD = aD(2779);
-    let mD = !1;
+    var EU = aU(1423),
+      cU = aU.n(EU),
+      XU = aU(76),
+      dU = aU(2082),
+      HU = aU(1411),
+      sU = aU(125),
+      hU = aU(1609),
+      DU = aU(2788),
+      vU = aU(2018),
+      AU = aU(8060),
+      nU = aU(7839),
+      MU = aU(2071),
+      KU = aU(7355),
+      VU = aU(1932),
+      bU = aU(7295),
+      CU = aU(1455);
+    const rU = 2;
 
-    function kD() {
-      mD = !0
-    }
-
-    function TD() {
-      mD && (mD = !1, (0, cD.e)())
-    }
-  },
-  44959: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
-    });
-    let cD = null;
-
-    function mD() {
-      return cD ??= aD.e(78).then((() => aD(56386))).then((DD => {
-        let {
-          TEXTURE_NAMES: ED
-        } = DD;
-        return ED
-      }), (DD => {
-        throw cD = null, DD
-      })), cD
-    }
-  },
-  45089: (DD, ED, aD) => {
-    function cD(DD) {
-      return "string" === typeof DD ? DD : DD.key
-    }
-    aD.d(ED, {
-      b: () => mD,
-      c: () => cD
-    });
-    class mD {
-      constructor(DD, ED) {
-        this.layout = ED, this.layers = new Map;
-        const aD = DD.split("\n"),
-          cD = ED.imagesPerAtlas.reduce(((DD, ED) => DD + ED), 0);
-        aD.length === cD && ED.blockAtlasUrls.length === ED.imagesPerAtlas.length ? aD.forEach(((DD, ED) => {
-          this.layers.set(DD, ED)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${aD.length} texture names for the built atlas's ${cD} layers`)
-      }
-      cell(DD, ED) {
-        const aD = this.layers.get(DD);
-        if (void 0 === aD) return null;
-        const {
-          blockAtlasUrls: cD,
-          imagesPerAtlas: mD,
-          blockAtlasWidth: kD
-        } = this.layout;
-        let TD = 0,
-          vD = aD;
-        for (; vD >= mD[TD];) vD -= mD[TD], TD++;
-        return {
-          key: `atlas:${aD}`,
-          sheetUrl: cD[TD],
-          top: vD * kD,
-          size: kD,
-          fileUrl: ED
-        }
+    function TU(UU) {
+      return "firstPartyGame" === UU.type ? {
+        type: "game",
+        gameNameWithVariation: UU.gameNameWithVariation
+      } : {
+        type: "preview",
+        preview: UU.preview
       }
     }
-  },
-  14060: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => kD
-    });
-    let cD = null,
-      mD = null;
 
-    function kD() {
-      return cD ??= Promise.all([aD.e(314), aD.e(1)]).then((() => aD(45319))).then((DD => (mD = DD, DD)), (DD => {
-        throw cD = null, DD
-      })), cD
-    }
-  },
-  45201: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => RD,
-      d: () => YD,
-      wasmIconQueries: () => hD
-    });
-    var cD = aD(10494),
-      mD = aD(10610),
-      kD = aD(8619);
-    const TD = "particle-",
-      vD = new Set(kD.e);
-
-    function nD(DD) {
-      return vD.has(DD)
-    }
-    var sD = aD(45206),
-      ID = aD(2779),
-      uD = aD(2772),
-      yD = aD(42470),
-      SD = aD(6974),
-      CD = aD(6970),
-      FD = aD(14060);
-    let jD = null,
-      VD = null;
-
-    function eD(DD) {
-      var ED, aD;
-      return null !== (ED = null === (aD = VD) || void 0 === aD ? void 0 : aD.drawnBlockModelIconUrl(DD)) && void 0 !== ED ? ED : null
-    }
-    var bD = aD(44959),
-      WD = aD(45089);
-    let wD = null,
-      MD = !1,
-      AD = null,
-      PD = null,
-      ND = null;
-
-    function GD() {
-      return wD ??= aD.e(9).then((() => aD(40331))).then((DD => (MD && (MD = !1, (0, ID.e)()), {
-        rotated: DD.rotatedBlockTextures,
-        animated: DD.animatedBlockTextures,
-        layout: DD
-      })), (DD => (wD = null, MD = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", DD), null))), wD
-    }
-    async function tD() {
-      if (null === AD) {
-        PD ??= async function() {
-          try {
-            const [DD, ED] = await Promise.all([GD(), (0, bD.e)()]);
-            null !== DD && (AD = new WD.b(ED, DD.layout))
-          } catch (DD) {
-            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", DD)
-          }
-        }();
-        const DD = PD;
-        ND ??= new Promise((ED => {
-          const aD = setTimeout(ED, 250);
-          DD.then((() => {
-            clearTimeout(aD), ED()
-          }))
-        })), await ND
-      }
-      return AD
-    }
-    var KD = aD(42472),
-      HD = aD(42490);
-    const QD = "item:";
-    let rD = null,
-      qD = null,
-      BD = null,
-      JD = !1;
-
-    function RD() {
-      return JD || (JD = !0, (jD ??= Promise.all([aD.e(314), aD.e(3)]).then((() => aD(66172))).then((DD => (VD = DD, !0)), (DD => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", DD), !1))), jD).then((DD => {
-        DD && (0, ID.e)()
-      }))), BD ??= Promise.all([(0, CD.f)(), (0, yD.f)(), (0, HD.f)(), aD.e(293).then((() => aD(40103)))]).then((DD => {
-        let [, , ED, aD] = DD;
-        ED.followBundledTextures(), rD = ED, qD = aD, (0, ID.e)()
-      }), (DD => {
-        BD = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", DD)
-      })), BD
-    }
-
-    function XD(DD) {
-      var ED, aD;
-      return null !== (ED = null === (aD = (0, KD.h)()) || void 0 === aD ? void 0 : aD.textureUrl(DD)) && void 0 !== ED ? ED : rD.itemSpriteUrl(DD)
-    }
-
-    function oD(DD) {
-      var ED, aD;
-      return null !== (ED = null === (aD = (0, KD.h)()) || void 0 === aD ? void 0 : aD.textureUrl(DD)) && void 0 !== ED ? ED : null
-    }
-
-    function LD(DD) {
-      var ED;
-      return null !== (ED = oD(DD)) && void 0 !== ED ? ED : rD.blockTextureUrl(DD)
-    }
-
-    function xD(DD) {
-      var ED;
-      return null !== (ED = (0, CD.b)(DD)) && void 0 !== ED ? ED : DD
-    }
-
-    function iD(DD) {
-      const ED = (0, KD.h)();
-      return null !== ED && (null !== ED.textureUrl(xD(DD)) || function(DD) {
-        var ED, aD;
-        return null !== (ED = null === (aD = VD) || void 0 === aD ? void 0 : aD.blockModelIconModels(DD)) && void 0 !== ED ? ED : [DD]
-      }(DD).some((DD => null !== ED.modelUrl(DD))))
-    }
-
-    function zD(DD) {
-      return void 0 !== (0, SD.d)(DD) ? DD : /^[1-9][0-9]*$/.test(DD) ? (0, SD.e)(Number(DD)) : void 0
-    }
-
-    function fD(DD) {
-      var ED;
-      if (DD.startsWith(QD)) {
-        var aD;
-        const ED = (0, CD.b)(DD.slice(5));
-        return null !== (aD = void 0 === ED ? null : XD(ED)) && void 0 !== aD ? aD : rD.notFoundUrl()
-      }
-      return null !== (ED = rD.particleUrl(DD)) && void 0 !== ED ? ED : rD.notFoundUrl()
-    }
-
-    function lD(DD, ED, aD) {
+    function fU(UU) {
       let {
-        half: cD,
-        pane: kD
-      } = aD;
-      return kD ? (0, mD.db)(DD) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === ED ? ED : cD ? "SlabBlock" : "CubeBlock"
+        game: pU,
+        showPlaceholder: aU
+      } = UU;
+      return null !== pU ? (0, CU.jsx)(bU.d, {
+        source: TU(pU),
+        gameWidth: "100%",
+        useLongRatio: !0,
+        entrySource: "customGamePlace"
+      }) : aU ? (0, CU.jsx)(bU.b, {
+        gameWidth: "100%",
+        useLongRatio: !0
+      }) : null
     }
-    const hD = {
-        async blockIcon(DD) {
-          var ED;
-          let {
-            name: aD,
-            size: cD,
-            lineWidth: mD
-          } = DD;
-          await RD();
-          const kD = null !== (ED = zD(aD)) && void 0 !== ED ? ED : aD,
-            TD = function(DD, ED, aD) {
-              return null !== VD && VD.hasBlockModelIcon(DD) ? VD.getBlockModelIconUrl(DD, ED, aD) : null
-            }(kD, cD, mD);
-          if (null !== TD) return TD;
-          const vD = (0, yD.b)(kD),
-            nD = (0, SD.d)(kD),
-            sD = void 0 === nD || null === qD ? void 0 : qD.itemTypeNameOf(nD);
-          if (null === rD || void 0 === vD) return "";
-          const ID = await tD(),
-            uD = [vD.top, vD.left, vD.right].some((DD => null === LD(DD))),
-            CD = uD ? await GD() : null;
-          if (uD && null === CD) return "";
-          const jD = DD => {
-              var ED;
-              const aD = oD(DD);
-              if (null !== aD) return aD;
-              const cD = function(DD, ED) {
-                var aD, cD, mD;
-                return null !== (aD = null !== (cD = null !== (mD = LD(DD)) && void 0 !== mD ? mD : null === ED || void 0 === ED ? void 0 : ED.rotated[DD]) && void 0 !== cD ? cD : null === ED || void 0 === ED ? void 0 : ED.animated[DD]) && void 0 !== aD ? aD : rD.notFoundUrl()
-              }(DD, CD);
-              return null !== (ED = null === ID || void 0 === ID ? void 0 : ID.cell(DD, cD)) && void 0 !== ED ? ED : cD
-            },
-            eD = {
-              top: jD(vD.top),
-              left: jD(vD.left),
-              right: jD(vD.right),
-              itemType: lD(kD, sD, vD)
-            },
-            bD = (0, KD.d)(),
-            WD = 0 === bD ? kD : `${kD}#${bD}`;
-          return (await (0, FD.e)()).drawBlockIconUrl(WD, cD, mD, (() => eD))
+
+    function WU(UU) {
+      var pU;
+      let {
+        category: aU,
+        title: EU,
+        tintColour: cU,
+        layout: XU,
+        gameCount: dU,
+        games: HU,
+        landscape: sU = !1
+      } = UU;
+      const hU = null !== (pU = null === HU || void 0 === HU ? void 0 : HU.slice(0, dU)) && void 0 !== pU ? pU : [],
+        DU = {
+          "--custom-game-place-tint": cU
+        },
+        vU = XU.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        AU = XU.bigTiles ? 1 : rU;
+      return (0, CU.jsxs)("div", {
+        className: "CustomGamePlacePanel AnimFadeIn",
+        style: DU,
+        children: [(0, CU.jsx)("h2", {
+          className: "CustomGamePlacePanelHeading",
+          children: (0, CU.jsxs)(MU.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(aU)}`,
+            className: "CustomGamePlacePanelTitle SmallTextBold",
+            children: [(0, CU.jsx)("span", {
+              children: EU
+            }), (0, CU.jsx)(VU.d, {
+              name: "arrow-up"
+            })]
+          })
+        }), (0, CU.jsx)("div", {
+          className: "CustomGamePlacePanelGames",
+          style: {
+            gridTemplateColumns: `repeat(${sU?XU.columnCount:AU}, ${sU?vU:"minmax(0, 1fr)"})`,
+            rowGap: sU && XU.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+          },
+          children: Array.from({
+            length: dU
+          }, ((UU, pU) => {
+            var aU;
+            return (0, CU.jsx)(fU, {
+              game: null !== (aU = hU[pU]) && void 0 !== aU ? aU : null,
+              showPlaceholder: !HU
+            }, pU)
+          }))
+        })]
+      })
+    }
+    const qU = {
+      parkourPlace: UU => (0, CU.jsxs)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
+        children: [(0, CU.jsxs)("div", {
+          className: "CustomGamePlaceUpper",
+          children: [(0, CU.jsxs)("div", {
+            className: "CustomGamePlaceMain",
+            children: [(0, CU.jsxs)("div", {
+              className: "CustomGamePlaceRow",
+              children: [UU(0), UU(2)]
+            }), UU(1)]
+          }), UU(4)]
+        }), (0, CU.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [UU(3), UU(5)]
+        })]
+      }),
+      holidayPlace: UU => (0, CU.jsx)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
+        children: (0, CU.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [UU(0), UU(1)]
+        })
+      })
+    };
+
+    function lU(UU) {
+      let {
+        place: pU,
+        categories: aU
+      } = UU;
+      return qU[pU]((UU => {
+        const pU = aU[UU];
+        return (0, CU.jsx)(WU, {
+          ...pU,
+          landscape: !0
+        }, pU.id)
+      }))
+    }
+    const RU = {
+      parkourPlace: [{
+        columnCount: 2
+      }, {
+        columnCount: 6
+      }, {
+        columnCount: 4
+      }, {
+        columnCount: 3
+      }, {
+        columnCount: 1
+      }, {
+        columnCount: 4
+      }],
+      holidayPlace: [{
+        columnCount: 1,
+        bigTiles: !0
+      }, {
+        columnCount: 5
+      }]
+    };
+    var FU = aU(1473),
+      PU = aU(14196);
+    const IU = !1;
+
+    function ZU(UU) {
+      const [pU, aU] = (0, XU.useState)((() => Date.now())), EU = (0, HU.u)(UU) ? (0, HU.i)(UU, pU) : null;
+      return (0, XU.useEffect)((() => {
+        if (null === EU) return;
+        const UU = setTimeout((() => {
+          aU(Date.now())
+        }), Math.min(EU, DU.e));
+        return () => {
+          clearTimeout(UU)
         }
-      },
-      YD = {
-        itemIcon: function(DD) {
-          var ED, aD, mD, kD;
-          if (null === rD) return RD(), uD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
-          if (nD(DD)) return {
-            kind: "icon",
-            url: null !== (aD = null !== (mD = null === (kD = (0, KD.h)()) || void 0 === kD ? void 0 : kD.textureUrl(DD)) && void 0 !== mD ? mD : rD.ingameIconUrl(DD)) && void 0 !== aD ? aD : rD.notFoundUrl()
-          };
-          if (DD.startsWith(TD)) return {
-            kind: "icon",
-            url: fD(DD.slice(9))
-          };
-          if (0 === (0, SD.i)()) return (0, sD.c)(), uD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
-          const vD = null !== (ED = zD(DD)) && void 0 !== ED ? ED : DD,
-            ID = (0, SD.d)(vD),
-            CD = void 0 === ID ? void 0 : qD.itemTypeNameOf(ID);
-          if (void 0 !== (0, yD.b)(vD)) return {
-            kind: "drawnBlock"
-          };
-          const FD = function(DD) {
-            var ED;
-            return null !== (ED = XD(xD(DD))) && void 0 !== ED ? ED : rD.notFoundUrl()
-          }(vD);
-          if (function(DD) {
-              return null !== VD && VD.hasBlockModelIcon(DD)
-            }(vD) && !iD(vD)) return {
-            kind: "model",
-            url: FD,
-            drawn: eD(vD)
-          };
-          if ("Gun" === CD) return {
-            kind: "gun",
-            url: FD
-          };
-          if (void 0 !== ID && "GrayscaleArmour" === qD.itemTypeOf(ID) || Object.hasOwn(cD.d, vD)) {
-            var jD;
-            const ED = null !== (jD = (0, cD.f)(DD)) && void 0 !== jD ? jD : (0, cD.f)(vD);
-            if (ED) return {
-              kind: "item",
-              url: FD,
-              tint: ED
-            }
-          }
+      }), [EU]), IU && (0, HU.u)(UU) ? (0, HU.r)(UU, pU) : null
+    }
+
+    function xU() {
+      var UU;
+      const {
+        t: pU
+      } = (0, hU.J)(), aU = (0, dU.B)(), EU = (0, FU.B)(), XU = (0, AU.k)(), {
+        label: DU,
+        goBack: VU
+      } = (0, nU.e)(), bU = (0, KU.c)({
+        refresh: !0
+      }), rU = ZU(aU.customGamePlace), TU = aU.customGamePlace;
+      if (!(0, HU.u)(TU)) return (0, CU.jsx)(MU.NavigatePreserveSearch, {
+        to: "/"
+      });
+      const fU = sU.e[TU],
+        qU = HU.d[TU],
+        IU = null !== (UU = null === bU || void 0 === bU ? void 0 : bU[TU]) && void 0 !== UU ? UU : null,
+        xU = RU[TU],
+        zU = qU.map(((UU, aU) => {
+          var EU;
           return {
-            kind: "item",
-            url: FD
+            id: UU.id,
+            category: UU.category,
+            title: pU(UU.displayTranslationKey),
+            tintColour: UU.tintColour,
+            layout: xU[aU],
+            gameCount: UU.maxGames,
+            games: null !== (EU = null === IU || void 0 === IU ? void 0 : IU[UU.id]) && void 0 !== EU ? EU : null
           }
-        },
-        hasIcon: function(DD) {
-          return void 0 !== zD(DD) || nD(DD) || DD.startsWith(TD)
-        },
-        isItemName: function(DD) {
-          return void 0 !== zD(DD)
+        }));
+      return (0, CU.jsxs)("div", {
+        className: cU()("CustomGamePlaceContainer", "AnimFadeIn", XU, {
+          HolidayPlace: "holidayPlace" === TU
+        }),
+        children: [(0, CU.jsx)("div", {
+          className: "BackgroundImage",
+          style: {
+            backgroundImage: `url(/textures/games/${TU}/${fU.largePicture}.png)`
+          }
+        }), (0, CU.jsx)("h1", {
+          className: "VisuallyHidden",
+          children: pU(fU.title)
+        }), (0, CU.jsx)("div", {
+          className: "CustomGamePlaceHeaderContainer",
+          children: (0, CU.jsx)(vU.b, {
+            padBack: !0,
+            onClick: VU,
+            children: DU
+          })
+        }), !EU && (0, CU.jsx)(lU, {
+          place: TU,
+          categories: zU
+        }), EU && (0, CU.jsx)("div", {
+          className: cU()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: zU.map((UU => (0, CU.jsx)(WU, {
+            ...UU
+          }, UU.id)))
+        }), null !== rU && (0, CU.jsx)(PU.c, {
+          eventName: rU,
+          inPlace: !0
+        })]
+      })
+    }
+  },
+  14196: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => TU
+    });
+    var EU = aU(1651),
+      cU = aU(1420),
+      XU = aU(1423),
+      dU = aU.n(XU),
+      HU = aU(76),
+      sU = aU(2056),
+      hU = aU(5915),
+      DU = aU(1609),
+      vU = aU(3455),
+      AU = aU(2027),
+      nU = aU(3450),
+      MU = aU(5548),
+      KU = aU(5980),
+      VU = aU(1482),
+      bU = aU(1455);
+    const CU = 15e3,
+      rU = 2500;
+
+    function TU(UU) {
+      var pU;
+      let {
+        eventName: aU,
+        inPlace: XU = !1,
+        children: sU
+      } = UU;
+      const {
+        t: VU
+      } = (0, DU.J)(), CU = cU.g[aU], [rU, TU] = (0, HU.useState)((() => Date.now() >= CU.endsAt.getTime())), [RU, FU] = (0, HU.useState)("overall"), PU = qU(aU, RU), IU = lU("loaded" === PU.status ? PU.leaderboard : null), ZU = WU(PU), xU = vU.e[`profileEffect_${CU.prizePack}`], zU = xU ? null : (0, hU.e)(CU.prizePack);
+      if (rU) return null;
+      const BU = "loaded" === PU.status ? PU.leaderboard : null,
+        uU = null !== (pU = null === BU || void 0 === BU ? void 0 : BU.entries) && void 0 !== pU ? pU : null,
+        YU = null !== BU && void 0 !== BU && BU.own && null !== uU && !uU.some((UU => UU.isOwn)) ? BU.own : null;
+      return (0, bU.jsx)("section", {
+        className: dU()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: XU
+        }),
+        children: (0, bU.jsxs)(EU.e, {
+          level: 3,
+          size: "medium",
+          className: "GameEventPanelCard",
+          children: [(0, bU.jsxs)("div", {
+            className: "GameEventPanelInfo",
+            children: [(0, bU.jsxs)("div", {
+              className: "GameEventPanelStatus",
+              children: [(0, bU.jsxs)("span", {
+                className: "GameEventPanelLive",
+                children: [(0, bU.jsx)("span", {
+                  className: "GameEventPanelLiveDot"
+                }), VU("gameEvents:live")]
+              }), (0, bU.jsxs)("span", {
+                className: "GameEventPanelEndsIn",
+                children: [VU("gameEvents:endsIn"), (0, bU.jsx)(MU.e, {
+                  toTime: CU.endsAt,
+                  onReachEndOfCountdown: () => {
+                    TU(!0)
+                  }
+                })]
+              })]
+            }), (0, bU.jsx)("h2", {
+              className: "GameEventPanelTitle",
+              children: VU(CU.titleKey)
+            }), CU.descriptionKey && (0, bU.jsx)("p", {
+              className: "GameEventPanelDescription",
+              children: VU(CU.descriptionKey)
+            }), (0, bU.jsxs)("div", {
+              className: "GameEventPanelPrize",
+              children: [(0, bU.jsxs)("div", {
+                className: "GameEventPanelPrizeSummary",
+                children: [(xU || zU) && (0, bU.jsxs)("div", {
+                  className: "GameEventPanelPrizePreview",
+                  children: [xU && (0, bU.jsx)(xU, {}), zU && (0, bU.jsx)("img", {
+                    className: "GameEventPanelPrizeImage",
+                    src: zU,
+                    alt: ""
+                  })]
+                }), (0, bU.jsxs)("div", {
+                  className: "GameEventPanelPrizeText",
+                  children: [(0, bU.jsx)("div", {
+                    className: "GameEventPanelPrizeLabel",
+                    children: VU("gameEvents:prize")
+                  }), (0, bU.jsx)("div", {
+                    className: "GameEventPanelPrizeName",
+                    children: VU(CU.prizeNameKey)
+                  })]
+                })]
+              }), (0, bU.jsx)(fU, {
+                event: CU,
+                progress: ZU
+              })]
+            })]
+          }), (0, bU.jsxs)("div", {
+            className: "GameEventPanelLeaderboard",
+            children: [(0, bU.jsxs)("div", {
+              className: "GameEventPanelLeaderboardHeader",
+              children: [(0, bU.jsx)("h3", {
+                className: "GameEventPanelLeaderboardTitle",
+                children: VU(CU.leaderboard.titleKey)
+              }), (0, bU.jsx)(KU.e, {
+                ariaLabel: VU("gameEvents:leaderboardScope"),
+                options: cU.d.map((UU => ({
+                  value: UU,
+                  label: VU(`gameEvents:${UU}Scope`)
+                }))),
+                value: RU,
+                onChange: FU
+              })]
+            }), "loading" === PU.status && (0, bU.jsx)("div", {
+              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
+              children: (0, bU.jsx)(AU.c, {})
+            }), ("unavailable" === PU.status || "loaded" === PU.status && null === uU) && (0, bU.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: VU("gameEvents:leaderboardUnavailable")
+            }), null !== uU && 0 === uU.length && (0, bU.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: VU("friends" === RU ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== uU && uU.length > 0 && (0, bU.jsx)("ol", {
+              className: "GameEventPanelRows",
+              children: uU.map((UU => {
+                const pU = IU[UU.player.name];
+                return (0, bU.jsxs)("li", {
+                  className: dU()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: UU.isOwn,
+                    GameEventPanelRowTop: UU.rank <= 3
+                  }),
+                  children: [(0, bU.jsxs)("span", {
+                    className: "GameEventPanelRank",
+                    children: ["#", UU.rank]
+                  }), (0, bU.jsx)("div", {
+                    className: "GameEventPanelPlayer",
+                    children: (0, bU.jsx)(nU.g, {
+                      playerSocialPreview: {
+                        ...UU.player,
+                        location: {
+                          status: "offline"
+                        }
+                      },
+                      showLocation: !1
+                    })
+                  }), void 0 !== pU && (0, bU.jsxs)("span", {
+                    className: "GameEventPanelGain",
+                    children: ["+", pU.amount.toLocaleString()]
+                  }, pU.key), (0, bU.jsx)("span", {
+                    className: "GameEventPanelScore",
+                    children: UU.value.toLocaleString()
+                  })]
+                }, UU.player.name)
+              }))
+            }), YU && (0, bU.jsxs)("div", {
+              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
+              children: [(0, bU.jsxs)("span", {
+                className: "GameEventPanelRank",
+                children: ["#", YU.rank.toLocaleString()]
+              }), (0, bU.jsx)("span", {
+                className: "GameEventPanelPlayer",
+                children: VU("gameEvents:yourPlace")
+              }), (0, bU.jsx)("span", {
+                className: "GameEventPanelScore",
+                children: YU.value.toLocaleString()
+              })]
+            })]
+          }), sU]
+        })
+      })
+    }
+
+    function fU(UU) {
+      let {
+        event: pU,
+        progress: aU
+      } = UU;
+      const {
+        t: EU
+      } = (0, DU.J)(), cU = null !== aU && pU.prizeGoals.some(((UU, pU) => aU[pU] >= UU.target));
+      let XU = 1 === pU.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return cU && (XU = "gameEvents:prizeEarned"), (0, bU.jsxs)("div", {
+        className: "GameEventPanelGoals",
+        children: [(0, bU.jsx)("div", {
+          className: "GameEventPanelGoalsHeading",
+          children: EU(XU)
+        }), (0, bU.jsx)("div", {
+          className: "GameEventPanelGoalRow",
+          children: pU.prizeGoals.map(((UU, pU) => {
+            const cU = null === aU ? null : Math.min(aU[pU], UU.target);
+            return (0, bU.jsxs)(HU.Fragment, {
+              children: [pU > 0 && (0, bU.jsx)("div", {
+                className: "GameEventPanelGoalsOr",
+                children: EU("gameEvents:goalsOr")
+              }), (0, bU.jsxs)("div", {
+                className: dU()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: cU === UU.target
+                }),
+                children: [(0, bU.jsx)("span", {
+                  className: "GameEventPanelGoalLabel",
+                  children: EU(UU.labelKey)
+                }), (0, bU.jsxs)("div", {
+                  className: "GameEventPanelGoalBar",
+                  children: [(0, bU.jsx)("div", {
+                    className: "GameEventPanelGoalBarFill",
+                    style: {
+                      width: (null !== cU && void 0 !== cU ? cU : 0) / UU.target * 100 + "%"
+                    }
+                  }), null !== cU && (0, bU.jsxs)("span", {
+                    className: "GameEventPanelGoalCount",
+                    children: [cU.toLocaleString(), " / ", UU.target.toLocaleString()]
+                  })]
+                })]
+              })]
+            }, UU.board)
+          }))
+        })]
+      })
+    }
+
+    function WU(UU) {
+      const [pU, aU] = (0, HU.useState)(null), EU = "loaded" === UU.status ? UU.leaderboard.goalProgress : void 0;
+      return (0, HU.useEffect)((() => {
+        EU && aU(EU)
+      }), [EU]), pU
+    }
+
+    function qU(UU, pU) {
+      const {
+        userContext: aU,
+        isUserContextUpdating: EU
+      } = (0, VU.d)(), cU = `${UU}:${pU}`, [XU, dU] = (0, HU.useState)({
+        requestKey: cU,
+        leaderboard: {
+          status: "loading"
         }
+      });
+      return (0, HU.useEffect)((() => {
+        if (EU) return;
+        let XU, HU = !1;
+        const hU = async () => {
+          if ("visible" === document.visibilityState) try {
+            const EU = await sU.e.getGameEventLeaderboard(aU, {
+              event: UU,
+              scope: pU
+            });
+            HU || dU({
+              requestKey: cU,
+              leaderboard: {
+                status: "loaded",
+                leaderboard: EU
+              }
+            })
+          } catch {
+            HU || dU((UU => UU.requestKey === cU && "loaded" === UU.leaderboard.status ? UU : {
+              requestKey: cU,
+              leaderboard: {
+                status: "unavailable"
+              }
+            }))
+          }
+          HU || (XU = setTimeout(hU, CU))
+        };
+        return hU(), () => {
+          HU = !0, clearTimeout(XU)
+        }
+      }), [UU, pU, cU, aU, EU]), XU.requestKey === cU ? XU.leaderboard : {
+        status: "loading"
       }
+    }
+
+    function lU(UU) {
+      const pU = (0, HU.useRef)(null),
+        aU = (0, HU.useRef)(0),
+        EU = (0, HU.useRef)(),
+        [cU, XU] = (0, HU.useState)({});
+      return (0, HU.useEffect)((() => {
+        const cU = null === UU || void 0 === UU ? void 0 : UU.entries;
+        if (!cU) return;
+        const dU = new Map(cU.map((UU => [UU.player.name, UU.value]))),
+          HU = pU.current;
+        if (pU.current = dU, null === HU) return;
+        const sU = {};
+        for (const [UU, pU] of dU) {
+          const EU = HU.get(UU);
+          void 0 !== EU && pU > EU && (sU[UU] = {
+            amount: pU - EU,
+            key: aU.current++
+          })
+        }
+        0 !== Object.keys(sU).length && (XU(sU), clearTimeout(EU.current), EU.current = setTimeout((() => {
+          XU({})
+        }), rU))
+      }), [UU]), (0, HU.useEffect)((() => () => {
+        clearTimeout(EU.current)
+      }), []), cU
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

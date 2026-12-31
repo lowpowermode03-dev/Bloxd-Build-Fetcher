@@ -1,40 +1,40 @@
 export const id = 106;
 export const ids = [106];
 export const modules = {
-  10599: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym,
-      e: () => Xm,
-      h: () => am,
-      k: () => cm,
-      m: () => Km,
-      q: () => Om,
-      s: () => nm
+  10782: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU,
+      d: () => cU,
+      f: () => EU,
+      h: () => hU,
+      j: () => DU,
+      k: () => XU,
+      m: () => dU
     });
-    const am = 56 == Qm.j ? [0, -.55, .15] : null,
-      Xm = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
+    const EU = 56 == aU.j ? [0, -.55, .15] : null,
+      cU = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
 
-    function Om(mm) {
-      return `Car Dash ${mm} Silhouette`
+    function XU(UU) {
+      return `Car Dash ${UU} Silhouette`
     }
 
-    function nm(mm) {
-      return gm(Om(mm))
+    function dU(UU) {
+      return HU(XU(UU))
     }
 
-    function gm(mm) {
-      return `INTERNAL_MESH_Dash ${mm.replace(/^Car Dash /,"")}`
+    function HU(UU) {
+      return `INTERNAL_MESH_Dash ${UU.replace(/^Car Dash /,"")}`
     }
-    const Ym = 5;
+    const sU = 5;
 
-    function cm(mm) {
-      return `Car Dash Driver ${mm}`
+    function hU(UU) {
+      return `Car Dash Driver ${UU}`
     }
 
-    function Km(mm) {
-      return gm(cm(mm))
+    function DU(UU) {
+      return HU(hU(UU))
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

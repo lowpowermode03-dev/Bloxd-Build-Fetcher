@@ -1,252 +1,257 @@
 export const id = 161;
 export const ids = [161, 162];
 export const modules = {
-  8782: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => TD,
-      i: () => kD
+  8878: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => dU,
+      f: () => XU
     });
-    var cD = aD(1530),
-      mD = aD(2062);
-    async function kD(DD, ED) {
+    var EU = aU(1577),
+      cU = aU(2056);
+    async function XU(UU, pU) {
       try {
-        return await mD.b.getGame(DD, ED, !0)
-      } catch (aD) {
-        if ((0, mD.c)(aD)) throw aD;
-        return console.error("Failed to get game, asking again", aD), await mD.b.getGame(DD, ED, !0)
+        return await cU.e.getGame(UU, pU, !0)
+      } catch (aU) {
+        if ((0, cU.i)(aU)) throw aU;
+        return console.error("Failed to get game, asking again", aU), await cU.e.getGame(UU, pU, !0)
       }
     }
-    async function TD(DD) {
-      const ED = await fetch(`${cD.clientSideServerUrls.s3Url}/${DD}`, {
+    async function dU(UU) {
+      const pU = await fetch(`${EU.clientSideServerUrls.s3Url}/${UU}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === ED.status || 403 === ED.status) return null;
-      if (!ED.ok) throw new Error(`Failed to download the texture pack (${ED.status})`);
-      return await ED.json()
+      if (404 === pU.status || 403 === pU.status) return null;
+      if (!pU.ok) throw new Error(`Failed to download the texture pack (${pU.status})`);
+      return await pU.json()
     }
   },
-  13881: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => yD,
-      e: () => nD,
-      h: () => sD,
-      k: () => uD,
-      n: () => SD
+  14051: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => nU,
+      c: () => hU,
+      e: () => DU,
+      f: () => AU,
+      i: () => KU
     });
-    var cD = aD(412),
-      mD = aD(1555),
-      kD = aD(2529);
-    const TD = 5e3;
+    var EU = aU(434),
+      cU = aU(1584),
+      XU = aU(2517);
+    const dU = 5e3;
 
-    function vD(DD) {
-      return DD.code !== cD.p.REQUEST_TO_MATCHMAKING || !0 === DD.debugResult.ka ? null : void 0 !== DD.debugResult.error ? (0, kD.h)(DD.debugResult.error) ? "unreachable" : null : DD.message === cD.s || DD.message === cD.m ? "noServer" : null
+    function HU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const EU = Math.min(Math.max(UU * 2 ** pU, 2e3), 15e3);
+      return Math.round(EU * (.75 + .5 * aU()))
     }
 
-    function nD(DD, ED) {
-      return mD.c.errorWithCode(DD, cD.p.REQUEST_TO_MATCHMAKING, {
+    function sU(UU) {
+      return UU.code !== EU.l.REQUEST_TO_MATCHMAKING || !0 === UU.debugResult.Fp ? null : void 0 !== UU.debugResult.error ? (0, XU.d)(UU.debugResult.error) ? "unreachable" : null : UU.message === EU.p || UU.message === EU.k ? "noServer" : null
+    }
+
+    function hU(UU, pU) {
+      return cU.c.errorWithCode(UU, EU.l.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== ED && Number.isFinite(ED) ? {
-          retryAfterMs: ED
+        ...void 0 !== pU && Number.isFinite(pU) ? {
+          retryAfterMs: pU
         } : {}
       })
     }
 
-    function sD(DD) {
-      return mD.c.errorWithCode(String(DD), cD.p.REQUEST_TO_MATCHMAKING, {
-        error: DD,
+    function DU(UU) {
+      return cU.c.errorWithCode(String(UU), EU.l.REQUEST_TO_MATCHMAKING, {
+        error: UU,
         severity: "medium"
       })
     }
-    const ID = new WeakSet;
+    const vU = new WeakSet;
 
-    function uD(DD) {
-      ID.add(DD)
+    function AU(UU) {
+      vU.add(UU)
     }
-    class yD {
-      constructor(DD, ED) {
-        this.joinSignal = DD, this.onWaiting = ED, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, ID.has(DD) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class nU {
+      constructor(UU, pU) {
+        this.joinSignal = UU, this.onWaiting = pU, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, vU.has(UU) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(DD) {
-        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const aD = function(DD, ED) {
-            let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const cD = Math.min(Math.max(DD * 2 ** ED, 2e3), 15e3);
-            return Math.round(cD * (.75 + .5 * aD()))
-          }(DD, null === ED ? this.restartWaits : this.transientWaits),
-          cD = performance.now();
-        let mD;
-        return null === ED ? (this.deadline ??= cD + 18e4, mD = this.deadline) : (this.transientDeadline ??= ED + 6e4, mD = this.transientDeadline), cD + aD > mD ? "over" : (null === ED ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(DD, ED) {
-            if (ED.aborted) return Promise.resolve(!1);
-            return new Promise((aD => {
-              const cD = () => {
-                  clearTimeout(mD), aD(!1)
-                },
-                mD = setTimeout((() => {
-                  ED.removeEventListener("abort", cD), aD(!0)
-                }), DD);
-              ED.addEventListener("abort", cD, {
-                once: !0
-              })
-            }))
-          }(aD, this.joinSignal) ? "again" : "left")
+        const aU = HU(UU, null === pU ? this.restartWaits : this.transientWaits),
+          EU = performance.now();
+        let cU;
+        return null === pU ? (this.deadline ??= EU + 18e4, cU = this.deadline) : (this.transientDeadline ??= pU + 6e4, cU = this.transientDeadline), EU + aU > cU ? "over" : (null === pU ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await MU(aU, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function SD(DD, ED, aD) {
-      let cD = DD,
-        kD = !1;
+
+    function MU(UU, pU) {
+      return pU.aborted ? Promise.resolve(!1) : new Promise((aU => {
+        const EU = () => {
+            clearTimeout(cU), aU(!1)
+          },
+          cU = setTimeout((() => {
+            pU.removeEventListener("abort", EU), aU(!0)
+          }), UU);
+        pU.addEventListener("abort", EU, {
+          once: !0
+        })
+      }))
+    }
+    async function KU(UU, pU, aU) {
+      let EU = UU,
+        XU = !1;
       for (;;) {
-        var nD;
-        if (!cD.result.isError()) return aD.placed(), cD;
-        const DD = cD.result.asError(),
+        var HU;
+        if (!EU.result.isError()) return aU.placed(), EU;
+        const UU = EU.result.asError(),
           {
-            retryAfterMs: sD,
-            ...ID
-          } = DD.debugResult,
-          uD = void 0 === sD ? vD(DD) : null;
-        if (void 0 === sD && null === uD) return cD;
-        const yD = await aD.waitToAskAgain(null !== sD && void 0 !== sD ? sD : TD, null === uD ? null : null !== (nD = cD.askedAt) && void 0 !== nD ? nD : cD.at);
-        if ("left" === yD) return null;
-        if ("over" === yD) {
-          if (null !== uD && !kD) return cD;
+            retryAfterMs: hU,
+            ...DU
+          } = UU.debugResult,
+          vU = void 0 === hU ? sU(UU) : null;
+        if (void 0 === hU && null === vU) return EU;
+        const AU = await aU.waitToAskAgain(null !== hU && void 0 !== hU ? hU : dU, null === vU ? null : null !== (HU = EU.askedAt) && void 0 !== HU ? HU : EU.at);
+        if ("left" === AU) return null;
+        if ("over" === AU) {
+          if (null !== vU && !XU) return EU;
           return {
-            result: mD.c.errorWithCode(DD.message, DD.code, {
-              ...ID,
+            result: cU.c.errorWithCode(UU.message, UU.code, {
+              ...DU,
               serverWaitEnded: !0
             }),
-            at: cD.at,
-            askedAt: cD.askedAt
+            at: EU.at,
+            askedAt: EU.askedAt
           }
         }
-        kD ||= null !== uD, cD = await ED("unreachable" === uD)
+        XU ||= null !== vU, EU = await pU("unreachable" === vU)
       }
     }
   },
-  45230: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      gamePackSource: () => mD
+  45390: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      gamePackSource: () => cU
     });
-    var cD = aD(8782);
+    var EU = aU(8878);
 
-    function mD(DD) {
+    function cU(UU) {
       return {
-        packKey: async ED => (await (0, cD.i)(DD, ED)).customTexturePackKey,
-        fetchPack: cD.e
+        packKey: async pU => (await (0, EU.f)(UU, pU)).customTexturePackKey,
+        fetchPack: EU.b
       }
     }
   },
-  56301: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      fetchGuestContext: () => CD,
-      guestJoinTarget: () => wD,
-      guestJoinWithPack: () => jD,
-      guestPackForGame: () => FD,
-      invalidateGuestTrafficCode: () => WD
+  56587: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      fetchGuestContext: () => MU,
+      guestJoinTarget: () => fU,
+      guestJoinWithPack: () => VU,
+      guestPackForGame: () => KU,
+      invalidateGuestTrafficCode: () => TU
     });
-    var cD = aD(1555),
-      mD = aD(1530),
-      kD = aD(2062),
-      TD = aD(104),
-      vD = aD(42970),
-      nD = aD(13881),
-      sD = aD(1456),
-      ID = aD(42596),
-      uD = aD(45230),
-      yD = aD(44948);
+    var EU = aU(1584),
+      cU = aU(1577),
+      XU = aU(2056),
+      dU = aU(106),
+      HU = aU(43224),
+      sU = aU(14051),
+      hU = aU(1484),
+      DU = aU(42826),
+      vU = aU(45390),
+      AU = aU(45099);
 
-    function SD() {
-      if (TD.featureFlags.useTurnstile) throw new ID.TurnstilePageError
+    function nU() {
+      if (dU.featureFlags.useTurnstile) throw new DU.TurnstilePageError
     }
 
-    function CD() {
-      return (0, sD.fetchAnonymousUserContext)(!0, {
+    function MU() {
+      return (0, hU.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
-      }).catch((DD => (console.warn("the guest context didn't load", DD), null)))
+      }).catch((UU => (console.warn("the guest context didn't load", UU), null)))
     }
-    async function FD(DD, ED, aD, cD) {
+    async function KU(UU, pU, aU, EU) {
       try {
-        const mD = await aD;
-        if (null === mD) return void console.warn(`the texture pack step for ${DD} has no guest context: the pack in play stays`);
-        await ED.packForGame(DD, (0, uD.gamePackSource)(mD), cD)
-      } catch (mD) {
-        console.warn(`the texture pack step for ${DD} failed: the pack in play stays`, mD)
+        const cU = await aU;
+        if (null === cU) return void console.warn(`the texture pack step for ${UU} has no guest context: the pack in play stays`);
+        await pU.packForGame(UU, (0, vU.gamePackSource)(cU), EU)
+      } catch (cU) {
+        console.warn(`the texture pack step for ${UU} failed: the pack in play stays`, cU)
       }
     }
-    async function jD(DD, ED, aD, cD) {
-      SD();
-      const mD = CD();
-      return await aD(((ED, aD) => FD(DD, ED, mD, aD))), wD(DD, ED, cD(), await mD)
+    async function VU(UU, pU, aU, EU) {
+      nU();
+      const cU = MU();
+      return await aU(((pU, aU) => KU(UU, pU, cU, aU))), fU(UU, pU, EU(), await cU)
     }
-    let VD = null,
-      eD = null;
-    async function bD() {
-      if ((null === VD || VD.hasExpired()) && (eD ??= (0, sD.fetchAnonymousUserContext)(!0, {
+    let bU = null,
+      CU = null;
+    async function rU() {
+      if ((null === bU || bU.hasExpired()) && (CU ??= (0, hU.fetchAnonymousUserContext)(!0, {
           canPrompt: !1
-        }).then((DD => {
-          VD = DD
+        }).then((UU => {
+          bU = UU
         })).finally((() => {
-          eD = null
-        })), await eD), null === VD) throw new Error("no guest context to post as");
-      return VD.getMetricsCookies()
+          CU = null
+        })), await CU), null === bU) throw new Error("no guest context to post as");
+      return bU.getMetricsCookies()
     }
-    async function WD() {
-      var DD;
-      await (null === (DD = VD) || void 0 === DD ? void 0 : DD.invalidateTrafficCode())
+    async function TU() {
+      var UU;
+      await (null === (UU = bU) || void 0 === UU ? void 0 : UU.invalidateTrafficCode())
     }
-    async function wD(DD, ED, aD) {
-      let TD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      SD();
-      const ID = null !== TD && void 0 !== TD ? TD : await (0, sD.fetchAnonymousUserContext)(!0, {
+    async function fU(UU, pU, aU) {
+      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      nU();
+      const XU = null !== EU && void 0 !== EU ? EU : await (0, hU.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
       });
-      if (VD = ID, ID.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const uD = await async function(DD, ED, aD) {
-        const mD = async mD => {
-          const TD = performance.now();
-          let sD;
-          try {
-            const TD = await kD.b.matchmakePlayer(DD, ED, aD, (0, vD.c)(), mD);
-            sD = "gameServerHost" in TD ? cD.c.value(TD) : (0, nD.e)(TD.failReason)
-          } catch (uD) {
-            sD = (0, nD.h)(uD)
-          }
-          return {
-            result: sD,
-            at: performance.now(),
-            askedAt: TD
-          }
-        }, TD = new nD.d((new AbortController).signal, (() => {})), sD = await (0, nD.n)(await mD(!1), mD, TD);
-        if (!sD.result.isError()) return sD.result.getValue();
-        const ID = sD.result.asError(),
-          {
-            error: uD
-          } = ID.debugResult;
-        if (uD instanceof Error) throw uD;
-        if (void 0 !== uD) throw new Error(ID.message);
-        throw new Error(`matchmaking refused: ${ID.message}`)
-      }(ID, ED, DD), CD = performance.now(), FD = mD.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(uD.gameServerHost);
-      if (FD.isError()) throw new Error(`no socket URL for ${uD.gameServerHost}: ${FD.asError().message}`);
-      const jD = {
-        endpoint: FD.getValue(),
-        gameNameWithVariation: uD.gameNameWithVariation,
-        lobbyName: uD.lobbyName
+      if (bU = XU, XU.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const dU = await WU(XU, pU, UU),
+        HU = performance.now(),
+        sU = cU.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(dU.gameServerHost);
+      if (sU.isError()) throw new Error(`no socket URL for ${dU.gameServerHost}: ${sU.asError().message}`);
+      const DU = {
+        endpoint: sU.getValue(),
+        gameNameWithVariation: dU.gameNameWithVariation,
+        lobbyName: dU.lobbyName
       };
       return {
         target: {
-          ...await (0, yD.f)(ID, jD, aD, !1),
-          postCookies: bD
+          ...await (0, AU.h)(XU, DU, aU, !1),
+          postCookies: rU
         },
-        matchedAt: CD,
-        freshMs: yD.b
+        matchedAt: HU,
+        freshMs: AU.e
       }
+    }
+    async function WU(UU, pU, aU) {
+      const cU = async cU => {
+        const dU = performance.now();
+        let hU;
+        try {
+          const dU = await XU.e.matchmakePlayer(UU, pU, aU, (0, HU.c)(), cU);
+          hU = "gameServerHost" in dU ? EU.c.value(dU) : (0, sU.c)(dU.failReason)
+        } catch (vU) {
+          hU = (0, sU.e)(vU)
+        }
+        return {
+          result: hU,
+          at: performance.now(),
+          askedAt: dU
+        }
+      }, dU = new sU.b((new AbortController).signal, (() => {})), hU = await (0, sU.i)(await cU(!1), cU, dU);
+      if (!hU.result.isError()) return hU.result.getValue();
+      const DU = hU.result.asError(),
+        {
+          error: vU
+        } = DU.debugResult;
+      if (vU instanceof Error) throw vU;
+      if (void 0 !== vU) throw new Error(DU.message);
+      throw new Error(`matchmaking refused: ${DU.message}`)
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

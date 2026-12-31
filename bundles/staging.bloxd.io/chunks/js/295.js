@@ -1,141 +1,281 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  42939: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => kD
+  42563: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => qU,
+      e: () => lU,
+      f: () => PU
     });
-    var cD = aD(70),
-      mD = aD(6387);
-
-    function kD(DD, ED, aD) {
-      const kD = (0, cD.useRef)(null),
-        {
-          width: TD,
-          height: vD
-        } = (0, mD.b)(DD);
-      (0, cD.useEffect)((() => {
-        const aD = ED(DD.current);
-        return kD.current = aD, () => {
-          aD.close(), kD.current = null
-        }
-      }), [DD, ED]), (0, cD.useEffect)((() => {
-        TD <= 0 || vD <= 0 || kD.current.resize(TD, vD)
-      }), [TD, vD]), (0, cD.useEffect)((() => {
-        kD.current.show(aD)
-      }), [aD])
-    }
-  },
-  42927: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => yD,
-      i: () => uD,
-      j: () => nD
+    var EU = aU(42555),
+      cU = aU(7266),
+      XU = aU(42568),
+      dU = aU(7271);
+    const HU = new(aU(42577).b)(new URL(aU.p + aU.u(43), aU.b), {
+      name: "figurePictureWorker",
+      type: "module"
     });
-    var cD = aD(42934),
-      mD = aD(42930);
+    async function sU() {
+      return await HU.ready(), HU.start()
+    }
+    var hU = aU(1182),
+      DU = aU(106);
+    const vU = 3e4,
+      AU = 1e4;
+    let nU = null,
+      MU = !1,
+      KU = 0;
+    const VU = new Map;
+    const bU = !1;
 
-    function kD(DD, ED) {
-      let [aD, cD, mD] = DD;
-      return [0, .5, 1].map((DD => ({
-        timeFraction: DD,
-        rotation: {
-          LD: "catmull-rom-spline",
-          point: [aD, cD, mD + (.5 === DD ? ED : 0)]
-        }
-      })))
+    function CU(UU) {
+      var pU;
+      MU || console.warn(`[loading-character] pictures are taken on the page, as their worker ${UU}`), MU = !0, null === (pU = nU) || void 0 === pU || pU.then((UU => {
+        UU.terminate()
+      }), (() => {})), nU = null;
+      for (const aU of VU.values()) aU("failed");
+      VU.clear()
+    }
+    async function rU(UU, pU, aU, EU) {
+      let cU = null;
+      if (!MU) try {
+        cU = await (nU ??= (async () => {
+          const UU = await sU(),
+            pU = new Promise(((pU, aU) => {
+              UU.onmessage = aU => {
+                var EU;
+                let {
+                  data: cU
+                } = aU;
+                "started" !== cU.type ? "failed" !== cU.type ? (null === (EU = VU.get(cU.id)) || void 0 === EU || EU(cU.url), VU.delete(cU.id)) : CU(`failed a picture (${cU.message})`) : pU(UU)
+              }, UU.onerror = UU => {
+                UU.preventDefault();
+                const pU = UU.message || "its script did not load or run";
+                CU(`stopped (${pU})`), aU(new Error(pU))
+              }
+            }));
+          return (0, hU.l)(pU, vU, `did not start in ${vU/1e3} s`).catch((pU => {
+            throw UU.terminate(), pU
+          }))
+        })(), nU)
+      } catch (bU) {
+        CU(`did not start (${String(bU)})`)
+      }
+      if (null === cU || MU) return UU.close(), "failed";
+      const XU = ++KU,
+        dU = new Promise((UU => {
+          VU.set(XU, UU)
+        })),
+        HU = {
+          type: "picture",
+          id: XU,
+          bitmap: UU,
+          crop: pU,
+          width: aU,
+          height: EU
+        };
+      try {
+        cU.postMessage(HU, [UU])
+      } catch (bU) {
+        return VU.delete(XU), UU.close(), CU(`refused a picture (${String(bU)})`), "failed"
+      }
+      const DU = `did not answer in ${AU/1e3} s`;
+      return (0, hU.l)(dU, AU, DU).catch((() => (CU(DU), "failed")))
+    }
+    const TU = 480,
+      fU = {
+        page: "bloxd-figure-picture-page",
+        snapshot: "bloxd-figure-picture-snapshot",
+        worker: "bloxd-figure-picture-worker",
+        keep: "bloxd-figure-picture-keep"
+      };
+
+    function WU(UU, pU) {
+      try {
+        performance.measure(UU, {
+          start: pU,
+          end: performance.now()
+        })
+      } catch {}
     }
 
-    function TD(DD, ED, aD) {
+    function qU(UU) {
+      const pU = Math.min(UU.width, Math.round(UU.height * cU.c));
       return {
-        BD: 3200,
-        loop: !0,
-        RD: {
-          Root: {
-            timeline: [0, .5, 1].map((DD => ({
-              timeFraction: DD,
-              position: {
-                LD: "catmull-rom-spline",
-                point: [0, .5 === DD ? .18 : 0, 0]
+        canvas: UU,
+        x: Math.round((UU.width - pU) / 2),
+        width: pU,
+        y: 0,
+        height: UU.height
+      }
+    }
+
+    function lU(UU, pU, aU, cU) {
+      let XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : EU.c;
+      return new Promise((EU => {
+        let HU = !1;
+        const sU = cU => {
+          XU((() => {
+            if (!pU() || !UU.isConnected) return void EU();
+            const XU = qU(UU),
+              hU = FU(XU);
+            if (null === hU) return void EU();
+            if ("pA" === aU.wanted(hU.height)) return aU.pA(), void EU();
+            const vU = (0, dU.p)(),
+              AU = () => {
+                cU > 1 && pU() ? sU(cU - 1) : EU()
+              },
+              nU = UU => {
+                const pU = performance.now();
+                aU.taken(UU, hU.height, vU), WU(fU.keep, pU)
+              },
+              KU = performance.now(),
+              VU = HU || !bU || MU || "undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "function" !== typeof OffscreenCanvas.prototype.convertToBlob || "function" !== typeof createImageBitmap || "undefined" === typeof FileReader || (0, DU.isWebKit)() ? null : RU(XU, hU);
+            if (null === VU) {
+              const UU = PU(XU);
+              return WU(fU.page, KU), null === UU ? void AU() : (nU(UU), void EU())
+            }
+            WU(fU.snapshot, KU);
+            (async () => {
+              let UU;
+              try {
+                UU = await VU
+              } catch {
+                return HU = !0, void AU()
               }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((DD => ({
-              timeFraction: DD,
-              rotation: {
-                LD: "catmull-rom-spline",
-                point: [0, .25 === DD ? .12 : .75 === DD ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: kD(DD, aD)
-          },
-          ArmRightMesh: {
-            timeline: kD(ED, -aD)
+              const pU = await rU(UU.bitmap, UU.crop, hU.width, hU.height).catch((() => "failed"));
+              WU(fU.worker, KU), null !== pU && "failed" !== pU ? (nU(pU), EU()) : AU()
+            })()
+          }))
+        };
+        sU(cU)
+      }))
+    }
+
+    function RU(UU, pU) {
+      const {
+        canvas: aU,
+        x: EU,
+        width: cU
+      } = UU;
+      try {
+        if ((0, DU.isBlink)()) {
+          const UU = {
+            resizeWidth: pU.width,
+            resizeHeight: pU.height,
+            resizeQuality: "low"
+          };
+          return createImageBitmap(aU, EU, 0, cU, aU.height, UU).then((UU => ({
+            bitmap: UU,
+            crop: {
+              x: 0,
+              width: UU.width
+            }
+          })))
+        }
+        return createImageBitmap(aU).then((UU => ({
+          bitmap: UU,
+          crop: {
+            x: EU,
+            width: cU
           }
-        }
+        })))
+      } catch {
+        return null
       }
     }
-    const vD = TD([0, 0, 0], [0, 0, 0], .07),
-      nD = (0, mD.d)((0, cD.b)(vD), "mobIdle"),
-      sD = TD([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      ID = TD([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      uD = (0, mD.d)((0, cD.b)(sD), "gunReady"),
-      yD = (0, mD.d)((0, cD.b)(ID), "gunAimed")
-  },
-  40160: (DD, ED, aD) => {
-    aD.d(ED, {
-      d: () => kD,
-      f: () => sD
-    });
-    var cD = aD(2134),
-      mD = aD(3814);
 
-    function kD(DD) {
-      var ED;
+    function FU(UU) {
+      let {
+        width: pU,
+        height: aU
+      } = UU;
+      if (pU <= 0 || aU <= 0) return null;
+      const EU = Math.min(1, TU / aU);
       return {
-        ...mD.d.store,
-        yaw: mD.d.store.yaw + (null !== (ED = cD.d[DD].previewYaw) && void 0 !== ED ? ED : 0)
+        width: Math.max(1, Math.round(pU * EU)),
+        height: Math.max(1, Math.round(aU * EU))
       }
     }
 
-    function TD(DD, ED) {
-      DD instanceof Promise ? DD.then(ED).catch((DD => {
-        console.error("Couldn't open the preview", DD)
-      })) : ED(DD)
+    function PU(UU) {
+      const pU = FU(UU);
+      if (null === pU) return null;
+      const {
+        canvas: aU,
+        x: EU,
+        width: cU,
+        y: dU,
+        height: HU
+      } = UU, sU = document.createElement("canvas");
+      sU.width = pU.width, sU.height = pU.height;
+      const hU = sU.getContext("2d", {
+        willReadFrequently: !0
+      });
+      return hU ? (hU.drawImage(aU, EU, dU, cU, HU, 0, 0, sU.width, sU.height), (0, XU.b)(hU.getImageData(0, 0, sU.width, sU.height).data) ? sU.toDataURL("image/webp", .85) : null) : null
     }
-    class vD {
-      constructor(DD) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, TD(DD, (DD => {
-          this.closed ? DD.close() : (this.opened = DD, null !== this.size && DD.resize(this.size.width, this.size.height), null !== this.view && DD.show(this.view))
+  },
+  42568: (UU, pU, aU) => {
+    function EU(UU) {
+      for (let pU = 3; pU < UU.length; pU += 4)
+        if (0 !== UU[pU]) return !0;
+      return !1
+    }
+    aU.d(pU, {
+      b: () => EU
+    })
+  },
+  40435: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => XU,
+      h: () => hU
+    });
+    var EU = aU(2125),
+      cU = aU(3828);
+
+    function XU(UU) {
+      var pU;
+      return {
+        ...cU.b.store,
+        yaw: cU.b.store.yaw + (null !== (pU = EU.c[UU].previewYaw) && void 0 !== pU ? pU : 0)
+      }
+    }
+
+    function dU(UU, pU) {
+      UU instanceof Promise ? UU.then(pU).catch((UU => {
+        console.error("Couldn't open the preview", UU)
+      })) : pU(UU)
+    }
+    class HU {
+      constructor(UU) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, dU(UU, (UU => {
+          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
         }))
       }
-      show(DD) {
-        var ED;
-        this.view = DD, null === (ED = this.opened) || void 0 === ED || ED.show(DD)
+      show(UU) {
+        var pU;
+        this.view = UU, null === (pU = this.opened) || void 0 === pU || pU.show(UU)
       }
-      resize(DD, ED) {
-        var aD;
+      resize(UU, pU) {
+        var aU;
         this.size = {
-          width: DD,
-          height: ED
-        }, null === (aD = this.opened) || void 0 === aD || aD.resize(DD, ED)
+          width: UU,
+          height: pU
+        }, null === (aU = this.opened) || void 0 === aU || aU.resize(UU, pU)
       }
       close() {
-        var DD;
-        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
       }
     }
-    class nD {
-      constructor(DD) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(DD).then((DD => DD.ready)), TD(DD, (DD => {
-          if (this.closed) DD.close();
+    class sU {
+      constructor(UU) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), dU(UU, (UU => {
+          if (this.closed) UU.close();
           else {
-            this.opened = DD, null !== this.size && DD.resize(...this.size);
-            for (const [ED, aD] of this.cosmetics) DD.setCosmetic(ED, aD);
-            null !== this.armour && DD.setArmour(this.armour), this.still && DD.setStill(!0), this.sceneShown && DD.showScene(!0), this.parked && DD.setParked(!0)
+            this.opened = UU, null !== this.size && UU.resize(...this.size);
+            for (const [pU, aU] of this.cosmetics) UU.setCosmetic(pU, aU);
+            null !== this.armour && UU.setArmour(this.armour), this.still && UU.setStill(!0), this.sceneShown && UU.showScene(!0), this.parked && UU.setParked(!0)
           }
         }))
       }
@@ -143,89 +283,93 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var DD, ED;
-        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.isReady()) && void 0 !== DD && DD
+        var UU, pU;
+        return null !== (UU = null === (pU = this.opened) || void 0 === pU ? void 0 : pU.isReady()) && void 0 !== UU && UU
       }
-      setCosmetic(DD, ED) {
-        var aD;
-        this.cosmetics.set(DD, ED), null === (aD = this.opened) || void 0 === aD || aD.setCosmetic(DD, ED)
+      setCosmetic(UU, pU) {
+        var aU;
+        this.cosmetics.set(UU, pU), null === (aU = this.opened) || void 0 === aU || aU.setCosmetic(UU, pU)
       }
-      setNametag(DD) {
-        var ED;
-        null === (ED = this.opened) || void 0 === ED || ED.setNametag(DD)
+      setNametag(UU) {
+        var pU;
+        null === (pU = this.opened) || void 0 === pU || pU.setNametag(UU)
       }
-      playEmote(DD) {
-        var ED;
-        null === (ED = this.opened) || void 0 === ED || ED.playEmote(DD)
+      async untilNametagSet() {
+        var UU, pU;
+        await this.ready, await (null === (UU = this.opened) || void 0 === UU || null === (pU = UU.untilNametagSet) || void 0 === pU ? void 0 : pU.call(UU))
       }
-      setArmour(DD) {
-        var ED;
-        this.armour = DD, null === (ED = this.opened) || void 0 === ED || ED.setArmour(DD)
+      playEmote(UU) {
+        var pU;
+        null === (pU = this.opened) || void 0 === pU || pU.playEmote(UU)
       }
-      showScene(DD) {
-        var ED;
-        this.sceneShown = DD, null === (ED = this.opened) || void 0 === ED || ED.showScene(DD)
+      setArmour(UU) {
+        var pU;
+        this.armour = UU, null === (pU = this.opened) || void 0 === pU || pU.setArmour(UU)
       }
-      setParked(DD) {
-        var ED;
-        this.parked = DD, null === (ED = this.opened) || void 0 === ED || ED.setParked(DD)
+      showScene(UU) {
+        var pU;
+        this.sceneShown = UU, null === (pU = this.opened) || void 0 === pU || pU.showScene(UU)
       }
-      setStill(DD) {
-        var ED;
-        this.still = DD, null === (ED = this.opened) || void 0 === ED || ED.setStill(DD)
+      setParked(UU) {
+        var pU;
+        this.parked = UU, null === (pU = this.opened) || void 0 === pU || pU.setParked(UU)
       }
-      setOrbit(DD) {
-        var ED;
-        null === (ED = this.opened) || void 0 === ED || ED.setOrbit(DD)
+      setStill(UU) {
+        var pU;
+        this.still = UU, null === (pU = this.opened) || void 0 === pU || pU.setStill(UU)
+      }
+      setOrbit(UU) {
+        var pU;
+        null === (pU = this.opened) || void 0 === pU || pU.setOrbit(UU)
       }
       resetCamera() {
-        var DD;
-        null === (DD = this.opened) || void 0 === DD || DD.resetCamera()
+        var UU;
+        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
       }
-      setZoom(DD) {
-        var ED;
-        null === (ED = this.opened) || void 0 === ED || ED.setZoom(DD)
+      setZoom(UU) {
+        var pU;
+        null === (pU = this.opened) || void 0 === pU || pU.setZoom(UU)
       }
-      async untilDrawn(DD) {
-        var ED;
-        await this.ready, await (null === (ED = this.opened) || void 0 === ED ? void 0 : ED.untilDrawn(DD))
+      async untilDrawn(UU) {
+        var pU;
+        await this.ready, await (null === (pU = this.opened) || void 0 === pU ? void 0 : pU.untilDrawn(UU))
       }
       async untilShown() {
-        var DD, ED;
-        await this.ready, await (null === (DD = this.opened) || void 0 === DD || null === (ED = DD.untilShown) || void 0 === ED ? void 0 : ED.call(DD))
+        var UU, pU;
+        await this.ready, await (null === (UU = this.opened) || void 0 === UU || null === (pU = UU.untilShown) || void 0 === pU ? void 0 : pU.call(UU))
       }
       lastShown() {
-        var DD, ED;
-        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.lastShown()) && void 0 !== DD ? DD : null
+        var UU, pU;
+        return null !== (UU = null === (pU = this.opened) || void 0 === pU ? void 0 : pU.lastShown()) && void 0 !== UU ? UU : null
       }
       drawWaitState() {
-        var DD, ED, aD;
+        var UU, pU, aU;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (DD = null === (ED = (aD = this.opened).drawWaitState) || void 0 === ED ? void 0 : ED.call(aD)) && void 0 !== DD ? DD : {}
+        } : null !== (UU = null === (pU = (aU = this.opened).drawWaitState) || void 0 === pU ? void 0 : pU.call(aU)) && void 0 !== UU ? UU : {}
       }
       cantDraw() {
-        var DD, ED, aD;
-        return null !== (DD = null === (ED = this.opened) || void 0 === ED || null === (aD = ED.cantDraw) || void 0 === aD ? void 0 : aD.call(ED)) && void 0 !== DD && DD
+        var UU, pU, aU;
+        return null !== (UU = null === (pU = this.opened) || void 0 === pU || null === (aU = pU.cantDraw) || void 0 === aU ? void 0 : aU.call(pU)) && void 0 !== UU && UU
       }
       resize() {
-        for (var DD, ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
-        this.size = aD, null === (DD = this.opened) || void 0 === DD || DD.resize(...aD)
+        for (var UU, pU = arguments.length, aU = new Array(pU), EU = 0; EU < pU; EU++) aU[EU] = arguments[EU];
+        this.size = aU, null === (UU = this.opened) || void 0 === UU || UU.resize(...aU)
       }
       close() {
-        var DD;
-        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
+        var UU;
+        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
       }
     }
-    const sD = new class {
+    const hU = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(DD) {
-        this.host = DD
+      setHost(UU) {
+        this.host = UU
       }
-      setDefaultHost(DD) {
-        this.makeDefault = DD
+      setDefaultHost(UU) {
+        this.makeDefault = UU
       }
       hostNow() {
         return this.current()
@@ -237,117 +381,269 @@ export const modules = {
         }
         return this.host
       }
-      openMob(DD) {
-        return new vD(this.current().openMob(DD))
+      openMob(UU) {
+        return new HU(this.current().openMob(UU))
       }
-      openPet(DD) {
-        return new vD(this.current().openPet(DD))
+      openPet(UU) {
+        return new HU(this.current().openPet(UU))
       }
-      openMobLineup(DD) {
-        return new vD(this.current().openMobLineup(DD))
+      openMobLineup(UU) {
+        return new HU(this.current().openMobLineup(UU))
       }
       client() {
         return this.current().client
       }
-      openCharacter(DD, ED) {
-        return new nD(this.current().openCharacter(DD, ED))
+      openCharacter(UU, pU) {
+        return new sU(this.current().openCharacter(UU, pU))
       }
     }
   },
-  40156: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => cD.d,
-      h: () => kD,
-      j: () => cD.f
+  40427: (UU, pU, aU) => {
+    aU.d(pU, {
+      d: () => EU.e,
+      f: () => XU,
+      g: () => EU.h
     });
-    var cD = aD(40160);
-    class mD {
+    var EU = aU(40435);
+    class cU {
       constructor() {
         this.client = "wasm"
       }
-      open(DD) {
-        return aD.e(235).then((() => aD(13866))).then((DD => DD.loadWasmPreviews())).then((() => {
-          const ED = cD.f.hostNow();
-          if (ED === this) throw new Error("the wasm client's previews set no host");
-          return DD(ED)
+      open(UU) {
+        return aU.e(236).then((() => aU(14034))).then((UU => UU.loadWasmPreviews())).then((() => {
+          const pU = EU.h.hostNow();
+          if (pU === this) throw new Error("the wasm client's previews set no host");
+          return UU(pU)
         }))
       }
-      openMob(DD) {
-        return this.open((ED => ED.openMob(DD)))
+      openMob(UU) {
+        return this.open((pU => pU.openMob(UU)))
       }
-      openPet(DD) {
-        return this.open((ED => ED.openPet(DD)))
+      openPet(UU) {
+        return this.open((pU => pU.openPet(UU)))
       }
-      openMobLineup(DD) {
-        return this.open((ED => ED.openMobLineup(DD)))
+      openMobLineup(UU) {
+        return this.open((pU => pU.openMobLineup(UU)))
       }
-      openCharacter(DD, ED) {
-        return this.open((aD => aD.openCharacter(DD, ED)))
+      openCharacter(UU, pU) {
+        return this.open((aU => aU.openCharacter(UU, pU)))
       }
     }
 
-    function kD(DD) {
-      return cD.f.openMobLineup(DD)
+    function XU(UU) {
+      return EU.h.openMobLineup(UU)
     }
-    cD.f.setDefaultHost((() => new mD))
+    EU.h.setDefaultHost((() => new cU))
   },
-  68937: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      FrontlineMvpLineup: () => ID
+  42555: (UU, pU, aU) => {
+    aU.d(pU, {
+      D: () => PU,
+      E: () => WU,
+      F: () => lU,
+      c: () => BU,
+      e: () => rU,
+      g: () => zU,
+      k: () => RU,
+      n: () => fU,
+      r: () => qU,
+      u: () => TU,
+      y: () => uU,
+      z: () => FU
     });
-    var cD = aD(70),
-      mD = aD(1399),
-      kD = aD.n(mD),
-      TD = aD(40156),
-      vD = aD(42927),
-      nD = aD(42939),
-      sD = aD(1435);
-    const ID = (0, cD.memo)((function(DD) {
-      let {
-        players: ED,
-        className: aD
-      } = DD;
-      const mD = (0, cD.useRef)(null),
-        ID = (0, cD.useMemo)((() => ED.map((DD => {
-          let {
-            cosmetics: ED,
-            size: aD,
-            heldGun: cD
-          } = DD;
-          return {
-            cosmetics: ED,
-            size: aD,
-            hG: cD.name,
-            animation: cD.aimed ? vD.e : vD.i
+    var EU = aU(7974);
+    const cU = 30,
+      XU = 4,
+      dU = 10,
+      HU = 5,
+      sU = 3;
+    let hU = 0,
+      DU = [],
+      vU = !1,
+      AU = !1,
+      nU = null,
+      MU = !1,
+      KU = Number.NEGATIVE_INFINITY,
+      VU = [],
+      bU = [],
+      CU = [];
+
+    function rU() {
+      0 === hU && (vU = !1, AU = !1, nU = null, MU = !1), hU++;
+      let UU = !1;
+      return () => {
+        UU || (UU = !0, hU--)
+      }
+    }
+
+    function TU() {
+      var UU;
+      let pU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cU,
+        aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      hU + DU.length === 0 && (vU = !1);
+      const EU = {
+        fps: pU,
+        costAware: null !== (UU = aU.costAware) && void 0 !== UU && UU
+      };
+      return EU.costAware && !DU.some(ZU) && (bU = []), DU.push(EU), () => {
+        const UU = DU.indexOf(EU);
+        UU >= 0 && DU.splice(UU, 1)
+      }
+    }
+
+    function fU(UU) {
+      UU && !AU && (AU = !0, nU = performance.now())
+    }
+
+    function WU() {
+      return nU
+    }
+
+    function qU(UU) {
+      MU = UU
+    }
+
+    function lU() {
+      return MU
+    }
+
+    function RU(UU) {
+      vU = UU
+    }
+
+    function FU() {
+      return hU > 0
+    }
+
+    function PU(UU) {
+      if ((0, EU.b)(UU), hU + DU.length > 0) {
+        const pU = xU() ? bU.length < sU ? 0 : Math.min(...bU) : 0;
+        if (vU || UU - KU < IU(Math.min(hU > 0 ? cU : 1 / 0, ...DU.map((UU => UU.fps))), pU) - XU) return !1
+      }
+      return KU = UU, !0
+    }
+
+    function IU(UU, pU) {
+      return Math.max(1e3 / UU, dU * pU)
+    }
+
+    function ZU(UU) {
+      return UU.costAware
+    }
+
+    function xU() {
+      return 0 === hU && DU.length > 0 && DU.every(ZU)
+    }
+
+    function zU() {
+      const UU = {
+        draws: 0,
+        costMs: 0,
+        maxMs: 0
+      };
+      return CU.push(UU), () => (CU = CU.filter((pU => pU !== UU)), UU)
+    }
+
+    function BU(UU) {
+      return VU.push(UU), () => {
+        VU = VU.filter((pU => pU !== UU))
+      }
+    }
+
+    function uU(UU) {
+      xU() && (bU.push(UU), bU.length > HU && bU.shift());
+      for (const EU of CU) EU.draws++, EU.costMs += UU, EU.maxMs = Math.max(EU.maxMs, UU);
+      if (0 === VU.length) return;
+      const pU = VU;
+      VU = [];
+      for (const EU of pU) try {
+        EU()
+      } catch (aU) {
+        console.warn("[bloxd-previews] an after-draw callback threw", aU)
+      }
+    }
+  },
+  42577: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
+    });
+    const EU = {
+      wait: function(UU) {
+        return new Promise((pU => {
+          setTimeout(pU, UU)
+        }))
+      },
+      stallMs: 2e4
+    };
+    class cU {
+      constructor(UU) {
+        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EU;
+        this.url = UU, this.options = pU, this.timing = aU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+      }
+      ready() {
+        if (null === this.fetched) {
+          const UU = new AbortController;
+          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((pU => (this.fetchAbort === UU && (this.fetchAbort = null), pU)))
+        }
+        return this.fetched
+      }
+      cancel() {
+        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
+      }
+      forgetFailedFetch() {
+        this.fetched = null
+      }
+      get href() {
+        return this.url.href
+      }
+      start() {
+        return new Worker(this.scriptUrl, this.options)
+      }
+      async fetchWithRetries(UU) {
+        for (let pU = 0;; pU++) {
+          const aU = new URL(this.url);
+          if (pU > 0 && aU.searchParams.set("cache-bust", `${Date.now()}-${pU}`), await this.fetchWhole(aU, UU)) return this.scriptUrl = aU, !0;
+          if (pU >= 3 || UU.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** pU), UU.aborted) return !1
+        }
+      }
+      async fetchWhole(UU, pU) {
+        const aU = new AbortController;
+        let EU;
+        const cU = () => {
+            clearTimeout(EU), EU = setTimeout((() => {
+              aU.abort()
+            }), this.timing.stallMs)
+          },
+          XU = () => {
+            aU.abort()
+          };
+        pU.addEventListener("abort", XU, {
+          once: !0
+        }), cU();
+        try {
+          var dU;
+          const pU = await fetch(UU, {
+            signal: aU.signal
+          });
+          if (!pU.ok) return !1;
+          const EU = null === (dU = pU.body) || void 0 === dU ? void 0 : dU.getReader();
+          if (!EU) return !1;
+          for (;;) {
+            const {
+              done: UU
+            } = await EU.read();
+            if (UU) return !0;
+            cU()
           }
-        }))), [ED]),
-        uD = function(DD) {
-          const [ED, aD] = (0, cD.useState)([]);
-          return (0, cD.useEffect)((() => {
-            aD(DD.map((() => !1)));
-            const ED = DD.map(((DD, ED) => {
-              let {
-                showAfterMs: cD
-              } = DD;
-              return window.setTimeout((() => {
-                aD((DD => DD.map(((DD, aD) => DD || aD === ED))))
-              }), cD)
-            }));
-            return () => {
-              for (const DD of ED) window.clearTimeout(DD)
-            }
-          }), [DD]), ED
-        }(ED),
-        yD = (0, cD.useMemo)((() => ({
-          figures: ID,
-          shown: uD
-        })), [ID, uD]);
-      return (0, nD.b)(mD, TD.h, yD), (0, sD.jsx)("div", {
-        className: kD()("MobPreview", aD),
-        ref: mD
-      })
-    }))
+        } catch {
+          return !1
+        } finally {
+          clearTimeout(EU), pU.removeEventListener("abort", XU)
+        }
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

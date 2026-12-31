@@ -1,1335 +1,953 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  39639: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om,
-      f: () => Xm,
-      h: () => am
+  43714: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => zp
     });
-    const am = 64,
-      Xm = 1e6;
-    class Om {
-      constructor() {
-        this.timedTotal = 0, this.usTotal = 0, this.primed = !1, this.timed = 0, this.us = 0
-      }
-      read(mm, xm) {
-        const Qm = mm - this.timedTotal >>> 0,
-          Om = xm - this.usTotal >>> 0,
-          nm = this.primed;
-        return this.timedTotal = mm, this.usTotal = xm, this.primed = !0, !(!nm || Qm > am || Om > Qm * Xm) && (this.timed = Qm, this.us = Om, !0)
-      }
-      reset() {
-        this.primed = !1
-      }
-    }
-  },
-  39637: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Bx,
-      h: () => KQ,
-      i: () => NQ,
-      l: () => UQ,
-      n: () => tQ,
-      p: () => IQ,
-      r: () => wQ,
-      v: () => hQ,
-      y: () => BQ,
-      B: () => nQ,
-      F: () => vQ,
-      J: () => cQ,
-      K: () => eQ,
-      M: () => EQ,
-      O: () => yQ
-    });
-    var am = Qm(941),
-      Xm = Qm(16),
-      Om = Qm(89),
-      nm = Qm(2162),
-      gm = Qm(6945),
-      Ym = Qm(6670),
-      cm = Qm(6675),
-      Km = Qm(6654),
-      ym = Qm(6667);
-    Qm(3908), Qm(3923);
-    let em = null;
+    aU(43717);
+    var EU = aU(2185),
+      cU = aU(1609),
+      XU = aU(5414),
+      dU = aU(6948),
+      HU = aU(8047),
+      sU = aU(2071),
+      hU = aU(40449),
+      DU = aU(1651),
+      vU = (aU(5949), aU(76)),
+      AU = aU(1423),
+      nU = aU.n(AU),
+      MU = aU(5955),
+      KU = aU(5962),
+      VU = aU(2018),
+      bU = aU(7609),
+      CU = aU(1702),
+      rU = aU(89),
+      TU = aU(1901),
+      fU = aU(2016),
+      WU = aU(1455);
 
-    function Fm() {
-      return null !== em && !(0, Om.isMobile)()
-    }
-    var bm = Qm(6684),
-      Vm = Qm(6698),
-      Dm = Qm(32);
-    class um {
-      constructor() {
-        this.windows = 0, this.fpsSum = 0, this.masked = !1, this.clean = 0, this.cleanFpsSum = 0, this.minFps = 1 / 0, this.cleanMinFps = 1 / 0, this.gpuTimed = 0, this.gpuUs = 0, this.held = 0, this.mainMs = 0, this.mainSpanMs = 0, this.cleanMainMs = 0, this.cleanMainSpanMs = 0
-      }
-      add(mm, xm, Qm) {
-        this.windows += xm, this.fpsSum += mm * xm, this.minFps = Math.min(this.minFps, mm), this.masked ||= Qm.masked, Qm.masked || (this.clean += xm, this.cleanFpsSum += mm * xm, this.cleanMinFps = Math.min(this.cleanMinFps, mm)), this.held += Qm.held, this.mainMs += Qm.mainMs, this.mainSpanMs += Qm.mainSpanMs, Qm.masked || (this.gpuTimed += Qm.gpuTimed, this.gpuUs += Qm.gpuUs, this.cleanMainMs += Qm.mainMs, this.cleanMainSpanMs += Qm.mainSpanMs)
-      }
-      fps() {
-        return this.clean > 0 ? this.cleanFpsSum / this.clean : this.fpsSum / this.windows
-      }
-      slowestFps() {
-        return this.clean > 0 ? this.cleanMinFps : this.minFps
-      }
-      gpuBusy(mm) {
-        return this.gpuTimed >= cm.b.gpuBoundStep.minGpuFrames ? Math.floor(this.gpuUs / this.gpuTimed / 1e6 * mm * 100) / 100 : null
-      }
-      cause(mm) {
-        const [xm, Qm] = this.cleanMainSpanMs > 0 ? [this.cleanMainMs, this.cleanMainSpanMs] : [this.mainMs, this.mainSpanMs];
-        return {
-          gpuBusy: this.gpuBusy(mm),
-          gpuTimed: this.gpuTimed,
-          mainShare: Qm > 0 ? Math.round(100 * Math.min(1, xm / Qm)) / 100 : null,
-          heldFrames: this.held
-        }
-      }
-      reset() {
-        this.windows = 0, this.fpsSum = 0, this.masked = !1, this.clean = 0, this.cleanFpsSum = 0, this.minFps = 1 / 0, this.cleanMinFps = 1 / 0, this.gpuTimed = 0, this.gpuUs = 0, this.held = 0, this.mainMs = 0, this.mainSpanMs = 0, this.cleanMainMs = 0, this.cleanMainSpanMs = 0
-      }
-    }
-    const {
-      windows: Pm,
-      target: tm,
-      stepDown: Jm,
-      stepUp: Am,
-      noGain: Zm,
-      probe: km,
-      gpuBoundStep: om
-    } = cm.b, Sm = 1e3 / 60 * 1.08, Tm = 1e3 / 55, rm = 1e3 / 45, dm = 1e3 / 30 * .92, sm = 1e3 / 30 * 1.08;
-    class Gm {
-      constructor() {
-        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
-      }
-      frame(mm, xm) {
-        const Qm = mm - this.lastMs;
-        this.lastMs = mm;
-        const am = function(mm) {
-          if (mm <= 0 || mm > 100) return -1;
-          if (mm <= Sm) return 0;
-          if (mm >= Tm && mm <= rm) return 1;
-          return mm >= dm && mm <= sm ? 2 : -1
-        }(Qm);
-        0 === am && 2 === this.runBand && xm && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), am !== this.runBand && (this.runBand = am, this.runLength = 0), am < 0 || ++this.runLength < 3 || (0 === am ? this.votes60++ : 1 === am ? (this.votesMid++, this.sumMidMs += Qm) : (this.votes30++, xm && this.steadyVotes30++))
-      }
-      hz() {
-        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
-      }
-    }
-
-    function fm(mm, xm, Qm) {
-      const {
-        fast: am,
-        masked: Xm,
-        longFrame: Om,
-        paced: nm
-      } = mm;
-      return !Om && (am && !nm || xm) ? Xm && !Qm ? "hold" : "rise" : Xm ? mm.dropping ? "break" : "hold" : (Om ? am || xm : am && !Qm) ? "hold" : "break"
-    }
-    const hm = Pm.windowMs,
-      Um = Pm.settleMs,
-      Nm = Pm.graceMs,
-      wm = Pm.minIntervals,
-      Im = 1e3 * wm / hm,
-      Em = Math.floor(1e4 / hm),
-      Bm = Zm.backoffMs,
-      pm = Zm.maxMs;
-
-    function lm(mm, xm) {
-      return xm > 0 ? Math.round(mm / xm * 1e3) / 1e3 : 0
-    }
-    class Mm {
-      constructor(mm, xm) {
-        let {
-          lowest: Qm,
-          startStep: am = 0,
-          noGain: Xm = null,
-          storesNoGain: Om = !0,
-          upWait: nm = null,
-          probeShare: gm = 0,
-          fpsCap: Ym = null,
-          gpuBoundRung: cm = null,
-          gpuBoundOnly: Km = !1,
-          causeStep: ym = null,
-          refresh: em = new Gm
-        } = xm;
-        this.hooks = mm, this.step = void 0, this.lowest = void 0, this.held = !1, this.phase = {
-          kind: "watch"
-        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = new um, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(km.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = void 0, this.gpuBoundRung = void 0, this.gpuBoundOnly = void 0, this.causeStep = void 0, this.slowReported = !1, this.windowGpuTimed = 0, this.windowGpuUs = 0, this.windowMainMs = 0, this.rungSlow = new um, this.recheckUntilMs = 0, this.recheckBackoffMs = 0, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.slowMainMs = 0, this.pendingMainMs = 0, this.ownMainMs = 0, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.refresh = em, this.gpuBoundRung = null !== cm && void 0 !== cm ? cm : -1, this.gpuBoundOnly = Km, this.causeStep = null !== ym && void 0 !== ym ? ym : -1, this.maxFps = Math.min(tm.maxFps, null !== Ym && void 0 !== Ym ? Ym : tm.maxFps), this.lastTargetFps = this.maxFps, this.lowest = Qm, this.probeShare = gm, this.step = Math.min(am, Qm), this.storesNoGain = Om, this.noGain = Om ? Xm : null, this.climbing = this.step > 0;
-        const Fm = Qm + 1;
-        this.downUntilMs = new Array(Fm).fill(0), this.downBackoffMs = new Array(Fm).fill(0), this.noGainFps = new Array(Fm).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(Fm).fill(0), this.lenientUpFps = new Array(Fm).fill(0), this.lenientUpAtMs = new Array(Fm).fill(0), this.upFailures = new Array(Fm).fill(0), this.upUntilMs = new Array(Fm).fill(0), this.probeFailures = new Array(Fm).fill(0), this.probeUntilMs = new Array(Fm).fill(0), null !== nm && nm.step >= 0 && nm.step < Fm && (this.upUntilMs[nm.step] = nm.untilMs)
-      }
-      currentStep() {
-        return this.step
-      }
-      hold() {
-        this.held = !0
-      }
-      lastTarget() {
-        return this.lastTargetFps
-      }
-      wantsCause() {
-        return this.causeStep >= 0 || this.gpuBoundRung >= 0
-      }
-      gpuFrames(mm, xm) {
-        this.windowGpuTimed += mm, this.windowGpuUs += xm
-      }
-      mainWork(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.wantsCause() && (xm ? this.ownMainMs += mm : this.pendingMainMs += mm)
-      }
-      frame(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this.windowMainMs += this.pendingMainMs, this.slowMainMs += this.pendingMainMs, this.pendingMainMs = this.ownMainMs, this.ownMainMs = 0, this.refresh.frame(mm, Qm && !am), !Qm) return void this.leave(mm);
-        const Xm = mm - this.lastFrameMs,
-          Om = this.resizeStall(mm);
-        if (Xm > 2e3 && !Om && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = mm, this.quietUntilMs = Math.max(this.quietUntilMs, mm + Nm), this.graceUntilMs = mm + Nm, this.windowStartMs = -1, void(this.slowStartMs = -1);
-        Xm > 500 && (this.hitch(mm), Om && (this.slowStartMs = -1)), this.lastFrameMs = mm, mm >= this.quietUntilMs && this.countWindow(mm, xm, am) || xm && mm >= this.graceUntilMs && this.countSlow(mm, am)
-      }
-      countWindow(mm, xm, Qm) {
-        if (this.windowStartMs < 0) return !!xm && (this.windowStartMs = mm, this.lastDrawnMs = mm, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = Qm, this.windowGpuTimed = 0, this.windowGpuUs = 0, this.windowMainMs = 0, !1);
-        if (this.windowMasked ||= Qm, !xm) return this.windowHeld++, !1;
-        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, mm - this.lastDrawnMs), this.lastDrawnMs = mm;
-        const am = mm - this.windowStartMs;
-        if (am < hm) return !1;
-        const Xm = this.windowIntervals,
-          Om = 1e3 * Xm / am,
-          nm = this.windowHeld,
-          gm = this.windowMaxIntervalMs,
-          Ym = this.windowMasked;
-        if (this.windowStartMs = -1, Xm < wm) return !1;
-        this.slowStartMs = -1;
-        const cm = this.targetFps();
-        return this.decide(Om, 1, {
-          fast: Om >= cm * tm.cleanShare,
-          dropping: Om < cm * tm.dropShare,
-          masked: Ym,
-          longFrame: gm > tm.cleanMaxIntervalMs,
-          paced: nm > tm.maxHeldFrames && Om < .999 * cm,
-          gpuTimed: this.windowGpuTimed,
-          gpuUs: this.windowGpuUs,
-          held: nm,
-          mainMs: this.windowMainMs,
-          mainSpanMs: this.wantsCause() ? am : 0
-        }, mm), !0
-      }
-      targetFps() {
-        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
-      }
-      countSlow(mm, xm) {
-        if (this.slowStartMs < 0) return this.slowStartMs = mm, this.slowIntervals = 0, this.slowMasked = xm, void(this.slowMainMs = 0);
-        this.slowMasked ||= xm, this.slowIntervals++;
-        const Qm = mm - this.slowStartMs;
-        if (Qm < 1e4) return;
-        const am = 1e3 * this.slowIntervals / Qm,
-          Xm = this.slowMasked,
-          Om = this.slowMainMs;
-        this.slowStartMs = -1, this.countSlow(mm, xm), am < Im && (this.windowStartMs = -1, this.decide(am, Em, {
-          fast: !1,
-          dropping: !0,
-          masked: Xm,
-          longFrame: !1,
-          paced: !1,
-          gpuTimed: 0,
-          gpuUs: 0,
-          held: 0,
-          mainMs: Om,
-          mainSpanMs: this.wantsCause() ? Qm : 0
-        }, mm))
-      }
-      resizeStall(mm) {
-        return this.lastFrameMs - this.resizedMs <= Um && mm - this.lastFrameMs <= 15e3
-      }
-      paused(mm) {
-        this.refresh.frame(mm, !1), mm - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, mm + Nm), this.graceUntilMs = mm + Nm), this.lastFrameMs = mm, this.slowStartMs = -1, this.pendingMainMs = 0, this.ownMainMs = 0, this.hitch(mm)
-      }
-      resized(mm) {
-        this.resizedMs = mm, this.hitch(mm)
-      }
-      hidden() {
-        this.leave(this.lastFrameMs)
-      }
-      leave(mm) {
-        this.wasMeasuring && (this.wasMeasuring = !1, this.left(mm))
-      }
-      hitch(mm) {
-        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, mm + Um)
-      }
-      left(mm) {
-        var xm, Qm;
-        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.dropRun.reset(), this.rungSlow.reset();
-        const am = this.phase;
-        "watch" !== am.kind && (this.phase = {
-          kind: "watch"
-        }, "recheck" === am.kind && (this.recheckUntilMs = Math.max(this.recheckUntilMs, mm + Bm)), "down" !== am.kind && "confirm" !== am.kind || this.unjudgedDown(am.from, mm), this.setStep(am.from, 0, mm, "left"), "up" === am.kind && (this.climbed = am.fromClimbed)), null === (xm = (Qm = this.hooks).stopped) || void 0 === xm || xm.call(Qm)
-      }
-      unjudgedDown(mm, xm) {
-        this.downUntilMs[mm] = xm + Bm, this.noGainFps[mm] = 0, 0 === mm && null !== this.noGain && (this.noGain = {
-          ...this.noGain,
-          untilMs: Math.min(this.noGain.untilMs, xm + Bm)
-        })
-      }
-      decide(mm, xm, Qm, am) {
-        var Xm, Om, nm, gm;
-        const {
-          dropping: Ym,
-          masked: cm
-        } = Qm;
-        128 === this.windows.length && this.windows.shift();
-        const Km = {
-          atMs: am,
-          step: this.step,
-          fps: Math.round(10 * mm) / 10,
-          windows: xm,
-          masked: cm,
-          dropping: Ym
-        };
-        this.windows.push(Km), null === (Xm = (Om = this.hooks).window) || void 0 === Xm || Xm.call(Om, Km), this.decideFrom(mm, xm, Qm, am), null === (nm = (gm = this.hooks).decided) || void 0 === nm || nm.call(gm)
-      }
-      decideFrom(mm, xm, Qm, am) {
-        const {
-          dropping: Xm,
-          masked: Om
-        } = Qm, nm = this.phase;
-        switch (nm.kind) {
-          case "watch": {
-            if (this.held) return;
-            Om || 1 !== xm || (this.baseFps[this.baseNext] = mm, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
-            const nm = !Xm && this.keptAfterDip(this.step) && mm >= this.keptFps[this.step] * Am.recoverGain;
-            return void this.watch(mm, xm, fm(Qm, nm, !1), Qm, am)
-          }
-          case "down": {
-            const Xm = nm.judged;
-            if (Xm.add(mm, xm, Qm), Xm.windows < Jm.judgeWindows) return;
-            const Om = Xm.fps(),
-              gm = Math.min(Xm.slowestFps(), nm.fromFps * Jm.keepGain);
-            return void(nm.gpuBound ? this.judgeRung(nm, Om, gm, am) : Om >= nm.fromFps * Jm.keepGain ? this.keepDown(nm.from, nm.fromFps, Om, gm, am) : this.noGainFrom(nm, Om, am))
-          }
-          case "confirm": {
-            if (!this.judgingRungTrial(nm, mm, xm, Qm, om.confirmWindows, am)) return;
-            const Xm = nm.judged.fps(),
-              Om = {
-                ...nm.evidence,
-                afterGain: lm(nm.rungFps, Xm)
-              };
-            return void(this.gpuBoundBarMet(nm.rungFps, Xm) ? (this.setStep(nm.from + 1, nm.rungFps, am, "down_kept", Om), this.keepDown(nm.from, nm.fromFps, nm.rungFps, nm.markFps, am, !1)) : this.noGainFrom(nm, this.rungNoGainFps(nm.rungFps, nm.fromFps), am, Om, "unconfirmed"))
-          }
-          case "recheck": {
-            if (!this.judgingRungTrial(nm, mm, xm, Qm, om.releaseTrialWindows, am)) return;
-            const Xm = nm.judged.fps(),
-              Om = {
-                gain: lm(Xm, nm.rungFps),
-                afterGain: null,
-                ...nm.cause
-              };
-            if (Xm >= nm.rungFps * om.releaseShare) this.keptFps[nm.from] = 0, this.noGainFrom({
-              from: nm.from - 1,
-              fromFps: Xm,
-              early: !1
-            }, nm.rungFps, am, Om, "released");
-            else {
-              const mm = this.recheckBackoffMs;
-              this.recheckBackoffMs = 0 === mm ? Bm : Math.min(2 * mm, pm), this.recheckUntilMs = am + this.recheckBackoffMs, this.watchAt(nm.from), this.setStep(nm.from, Xm, am, "recheck_kept", Om)
-            }
-            return
-          }
-          case "up": {
-            const xm = this.keptAfterDip(nm.from),
-              gm = fm(Qm, xm && !Xm, !0);
-            if ("hold" === gm && (nm.maskedHolds += Om ? 1 : 0, ++nm.holds <= Am.trialHoldWindows)) return;
-            if ("rise" !== gm) return Om || "hold" === gm && nm.maskedHolds > 0 ? this.spoilTrial(nm, mm, am) : this.failTrialOf(nm, mm, am), void(this.climbed = nm.fromClimbed);
-            if (nm.fpsSum += mm, Om || (nm.cleanJudged++, nm.cleanFpsSum += mm), ++nm.judged >= Am.trialWindows) {
-              const Qm = nm.cleanJudged > 0,
-                Xm = Qm ? nm.cleanFpsSum / nm.cleanJudged : nm.fpsSum / nm.judged;
-              if (xm && !this.probeBarMet(Xm, nm.baseFps)) return Qm ? this.failTrialOf(nm, mm, am) : this.spoilTrial(nm, mm, am), void(this.climbed = nm.fromClimbed);
-              this.watchAt(this.step), this.climbed = {
-                from: nm.from,
-                heldWindows: 0,
-                below: nm.fromClimbed
-              }, this.lenientUpFps[this.step] = xm ? nm.fpsSum / nm.judged : 0, this.lenientUpAtMs[this.step] = am, this.record(am, mm, "up_kept")
-            }
-            return
-          }
-        }
-      }
-      watch(mm, xm, Qm, am, Xm) {
-        const {
-          dropping: Om,
-          masked: nm
-        } = am, gm = this.climbed;
-        if (null !== gm && !Om && !nm && ++gm.heldWindows >= Am.heldWindows && (this.climbed = null, this.record(Xm, mm, "held"), this.hooks.held(this.step)), Om ? this.dropRun.add(mm, xm, am) : this.dropRun.reset(), "hold" !== Qm && (this.cleanRun = "rise" === Qm ? this.cleanRun + 1 : 0), Om ? this.probeQuiet = 0 : nm || this.probeQuiet++, this.step === this.gpuBoundRung && this.step > 0 && this.keptAfterDip(this.step) && this.recheckWhenSlow(mm, xm, am, Xm)) return;
-        const Ym = null !== this.climbed ? Am : Jm,
-          cm = this.dropRun;
-        if (cm.windows >= (cm.masked ? Ym.maskedWindows : Ym.dropWindows)) {
-          const xm = cm.fps(),
-            Qm = cm.clean >= Jm.dropWindows && xm < this.noGainFps[this.step] * Zm.heavierShare,
-            am = cm.cause(xm);
-          this.dropRun.reset();
-          const Om = this.climbed;
-          if (this.step !== this.causeStep || null !== Om || this.slowReported || (this.slowReported = !0, this.hooks.slow(am)), null !== Om) this.failUp(this.step, Om.from, mm, Xm), this.climbed = Om.below;
-          else if (this.step < this.lowest && (Qm || this.waitOver(Xm))) {
-            const mm = this.step + 1 === this.gpuBoundRung,
-              Qm = mm ? this.rungBlock(am) : null;
-            var Km;
-            if (null !== Qm) return this.downUntilMs[this.step] = Math.max(this.downUntilMs[this.step], Xm + om.cpuBoundWaitMs), void((null === (Km = this.log.at(-1)) || void 0 === Km ? void 0 : Km.why) !== Qm && this.setStep(this.step, xm, Xm, Qm, {
-              gain: null,
-              afterGain: null,
-              ...am
-            }));
-            this.climbing = !1, this.phase = {
-              kind: "down",
-              from: this.step,
-              fromFps: xm,
-              early: !this.waitOver(Xm),
-              judged: new um,
-              gpuBound: mm,
-              cause: am
-            }, this.setStep(this.step + 1, xm, Xm, "down")
-          }
-          return
-        }
-        const ym = this.step - 1;
-        ym < 0 || Xm < this.upUntilMs[ym] || (this.cleanRun >= (this.climbing ? Am.climbWindows : Am.cleanWindows) ? this.tryUp(mm, Xm, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= km.windows && this.baseCount > 0 && Xm >= this.probeUntilMs[ym] && this.tryUp(mm, Xm, "probe"))
-      }
-      rungBlock(mm) {
-        let {
-          mainShare: xm,
-          gpuBusy: Qm
-        } = mm;
-        return null !== xm && xm >= om.cpuBoundShare ? "cpu_bound" : this.gpuBoundOnly ? null === Qm ? "gpu_unread" : Qm < om.gpuBusyShare ? "gpu_light" : null : null
-      }
-      tryUp(mm, xm, Qm) {
-        const am = this.probeShare > 0 ? this.baseMedian() : 0;
-        this.phase = {
-          kind: "up",
-          from: this.step,
-          judged: 0,
-          fpsSum: 0,
-          holds: 0,
-          maskedHolds: 0,
-          fromClimbed: this.climbed,
-          baseFps: am,
-          probe: "probe" === Qm,
-          cleanJudged: 0,
-          cleanFpsSum: 0
-        }, this.setStep(this.step - 1, mm, xm, Qm)
-      }
-      judgeRung(mm, xm, Qm, am) {
-        const Xm = {
-          gain: lm(xm, mm.fromFps),
-          afterGain: null,
-          ...mm.cause
-        };
-        if (!this.gpuBoundBarMet(xm, mm.fromFps)) return void this.noGainFrom(mm, this.rungNoGainFps(xm, mm.fromFps), am, Xm);
-        const {
-          from: Om,
-          fromFps: nm,
-          early: gm
-        } = mm;
-        this.watchAt(this.step), this.phase = {
-          kind: "confirm",
-          from: Om,
-          fromFps: nm,
-          early: gm,
-          rungFps: xm,
-          markFps: Qm,
-          evidence: Xm,
-          judged: new um
-        }, this.setStep(Om, xm, am, "confirm", Xm)
-      }
-      rungNoGainFps(mm, xm) {
-        return Math.min(mm, xm * Jm.keepGain)
-      }
-      judgingRungTrial(mm, xm, Qm, am, Xm, Om) {
-        return Qm === Em ? (this.spoilRungTrial(mm, xm, Om), !1) : (mm.judged.add(xm, Qm, am), !(mm.judged.windows < Xm) && (0 !== mm.judged.clean || (this.spoilRungTrial(mm, xm, Om), !1)))
-      }
-      spoilRungTrial(mm, xm, Qm) {
-        "confirm" === mm.kind ? this.unjudgedDown(mm.from, Qm) : this.recheckUntilMs = Math.max(this.recheckUntilMs, Qm + Bm), this.watchAt(mm.from), this.setStep(mm.from, xm, Qm, "spoiled")
-      }
-      gpuBoundBarMet(mm, xm) {
-        const {
-          keepGain: Qm,
-          cleanShare: am,
-          cleanKeepGain: Xm
-        } = om;
-        return mm >= xm * Qm || mm >= this.lastTargetFps * am && mm >= xm * Xm
-      }
-      recheckWhenSlow(mm, xm, Qm, am) {
-        const Xm = this.rungSlow;
-        if (!Qm.dropping) return Xm.reset(), !1;
-        if (Xm.add(mm, xm, Qm), Xm.windows < om.releaseDropWindows || am < this.recheckUntilMs) return !1;
-        const Om = Xm.fps(),
-          nm = this.step;
-        return this.watchAt(nm), this.phase = {
-          kind: "recheck",
-          from: nm,
-          rungFps: Om,
-          cause: Xm.cause(Om),
-          judged: new um
-        }, this.setStep(nm - 1, Om, am, "recheck"), !0
-      }
-      probeBarMet(mm, xm) {
-        return 0 === this.probeShare || 0 === xm || mm >= Math.min(xm, this.lastTargetFps) * this.probeShare
-      }
-      baseMedian() {
-        const mm = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((mm, xm) => mm - xm)),
-          xm = mm.length >> 1;
-        return 0 === mm.length ? 0 : mm.length % 2 === 1 ? mm[xm] : (mm[xm - 1] + mm[xm]) / 2
-      }
-      waitOver(mm) {
-        return !(0 === this.step && null !== this.noGain && mm < this.noGain.untilMs) && mm >= this.downUntilMs[this.step]
-      }
-      keptAfterDip(mm) {
-        return this.keptFps[mm] > 0
-      }
-      keepDown(mm, xm, Qm, am, Xm) {
-        let Om = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        this.watchAt(this.step), this.keptFps[this.step] = am;
-        const nm = this.lenientUpFps[mm];
-        nm > 0 && Xm - this.lenientUpAtMs[mm] < Am.lenientFailMs && xm * Am.recoverGain >= nm && this.failTrial(mm, Xm), this.downBackoffMs[mm] = 0, this.noGainFps[mm] = 0, this.step === this.gpuBoundRung && (this.recheckBackoffMs = 0, this.recheckUntilMs = 0), Om && this.record(Xm, Qm, "down_kept"), 0 === mm && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.RK(this.step)
-      }
-      noGainFrom(mm, xm, Qm, am) {
-        var Xm, Om;
-        let {
-          from: nm,
-          fromFps: gm,
-          early: Ym
-        } = mm, cm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "no_gain";
-        const Km = 0 === nm && this.storesNoGain,
-          ym = Km ? null !== (Xm = null === (Om = this.noGain) || void 0 === Om ? void 0 : Om.backoffMs) && void 0 !== Xm ? Xm : 0 : this.downBackoffMs[nm],
-          em = 0 === ym ? Bm : Ym ? ym : Math.min(2 * ym, pm),
-          Fm = Math.max(gm, xm);
-        this.downBackoffMs[nm] = em, this.downUntilMs[nm] = Qm + em, this.noGainFps[nm] = Fm, Km && (this.noGain = {
-          untilMs: Qm + em,
-          backoffMs: em,
-          fps: Fm
-        }, this.hooks.noGain(this.noGain)), this.watchAt(nm), this.setStep(nm, xm, Qm, cm, am)
-      }
-      spoilTrial(mm, xm, Qm) {
-        mm.probe && (this.probeUntilMs[this.step] = Qm + Am.failWaitsMs[0]), this.watchAt(mm.from), this.setStep(mm.from, xm, Qm, "spoiled")
-      }
-      failTrialOf(mm, xm, Qm) {
-        if (!mm.probe) return void this.failUp(this.step, mm.from, xm, Qm);
-        const am = Am.failWaitsMs;
-        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = Qm + am[Math.min(++this.probeFailures[this.step], am.length) - 1], this.watchAt(mm.from), this.setStep(mm.from, xm, Qm, "up_failed")
-      }
-      failUp(mm, xm, Qm, am) {
-        this.failTrial(mm, am), this.watchAt(xm), this.setStep(xm, Qm, am, "up_failed")
-      }
-      failTrial(mm, xm) {
-        this.climbing = !1, this.lenientUpFps[mm] = 0;
-        const Qm = Am.failWaitsMs;
-        this.upUntilMs[mm] = xm + Qm[Math.min(++this.upFailures[mm], Qm.length) - 1], this.hooks.upFailed(mm)
-      }
-      watchAt(mm) {
-        this.phase = {
-          kind: "watch"
-        }, this.climbed = mm === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.dropRun.reset()
-      }
-      setStep(mm, xm, Qm, am, Xm) {
-        const Om = mm !== this.step;
-        Om && (this.climbed = null, this.baseCount = 0, this.baseNext = 0, this.rungSlow.reset()), this.step = mm, this.record(Qm, xm, am, Xm), Om ? (this.slowStartMs = -1, this.resized(Qm), this.hooks.changed(mm, this.log[this.log.length - 1])) : void 0 !== Xm && this.hooks.judged(this.log[this.log.length - 1])
-      }
-      record(mm, xm, Qm, am) {
-        64 === this.log.length && this.log.shift();
-        const Xm = {
-          atMs: mm,
-          step: this.step,
-          fps: Math.round(10 * xm) / 10,
-          targetFps: Math.round(10 * this.lastTargetFps) / 10,
-          why: Qm
-        };
-        void 0 !== am && (Xm.evidence = am), this.log.push(Xm)
-      }
-    }
-    var im = Qm(39639),
-      Wm = Qm(954),
-      jm = Qm(857);
-    const qm = ["target", "chosen", "stopped", "next_game"],
-      zm = ["confirm", "unconfirmed", "recheck", "recheck_kept", "released", "cpu_bound", "gpu_unread", "gpu_light"];
-    const Lm = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-
-    function Cm(mm) {
-      var xm;
-      const Qm = Math.floor(mm + 1e-6),
-        am = null !== (xm = Lm[Qm]) && void 0 !== xm ? xm : "many";
-      return mm - Qm < .001 ? am : `${am} plus`
-    }
-
-    function Rm(mm) {
+    function qU(UU) {
       let {
-        fps: xm,
-        targetFps: Qm
-      } = mm;
-      if (null === xm || null === Qm || Qm <= 0) return "fps unread";
-      const {
-        cleanShare: am,
-        dropShare: Xm
-      } = cm.b.target;
-      return xm >= Qm * am ? "fps at target" : xm < Qm * Xm ? "fps dropping" : "fps near target"
+        close: pU,
+        children: aU
+      } = UU;
+      return (0, rU.createPortal)((0, WU.jsx)(TU.b, {
+        close: pU,
+        body: aU
+      }), (0, fU.d)())
     }
 
-    function Hm(mm) {
+    function lU(UU) {
       let {
-        dpr: xm,
-        displayScale: Qm
-      } = mm;
-      return null === Qm ? "display scale none" : Math.abs(xm - Qm) < .001 ? "display scale same" : "display scale zoomed"
-    }
-
-    function mx() {
-      var mm, xm;
-      if ("undefined" === typeof document) return !1;
-      const Qm = document;
-      return null !== (null !== (mm = null !== (xm = Qm.fullscreenElement) && void 0 !== xm ? xm : Qm.webkitFullscreenElement) && void 0 !== mm ? mm : null) || "function" === typeof window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches
-    }
-    const xx = new class {
-      constructor() {
-        this.sent = new Set, this.governorSent = 0
-      }
-      take(mm) {
-        const xm = !qm.includes(mm) && !zm.includes(mm);
-        return !(this.sent.has(mm) || xm && this.governorSent >= 3) && (this.sent.add(mm), xm && this.governorSent++, !0)
-      }
-    };
-    var Qx = Qm(39642);
-    const ax = 0,
-      Xx = 1;
-    class Ox {
-      constructor(mm, xm, Qm, am) {
-        this.RK = mm, this.target = xm, this.now = Qm, this.hooks = am, this.held = !1, this.settled = !1, this.clean = 0, this.all = 0, this.run = 0, this.runClean = 0, this.trial = null, this.bad = 0
-      }
-      start(mm, xm) {
-        var Qm, am;
-        const Xm = null !== (Qm = null === (am = this.RK) || void 0 === am ? void 0 : am.sharpness) && void 0 !== Qm ? Qm : "coarse_once";
-        !mm && xm && this.hooks.mark("coarse_once" === Xm ? "steady_open_unpicked" : "coarse" === Xm ? "steady_open_coarse" : "steady_open_sharp"), (mm || "coarse_once" !== Xm) && this.hold(!0)
-      }
-      window(mm) {
-        let {
-          windows: xm,
-          masked: Qm,
-          dropping: am
-        } = mm;
-        const Xm = Qm ? 0 : xm;
-        this.held ? this.watchPick(Xm, am) : (this.all += xm, this.clean += Xm, null === this.trial ? (this.run = am ? this.run + xm : 0, this.runClean = am ? this.runClean + Xm : 0) : this.trial.clean += Xm)
-      }
-      settle() {
-        this.held || null !== this.trial || (this.clean >= 40 && 0 === this.run ? this.pickSharp(!1) : this.all >= 120 && this.unread())
-      }
-      changed(mm) {
-        if (this.held) return;
-        if ("down" === mm) return void(this.trial = {
-          clean: 0,
-          runRead: this.runClean >= 2
-        });
-        const xm = this.trialRead();
-        this.trial = null, "no_gain" === mm && xm ? this.pickSharp(!0) : this.unread()
-      }
-      keptCoarse() {
-        var mm;
-        if (this.held) return;
-        const xm = this.trialRead();
-        if (this.trial = null, !xm) return void this.unread();
-        const Qm = "coarse_once" === (null === (mm = this.RK) || void 0 === mm ? void 0 : mm.sharpness);
-        this.store(Qm ? "coarse" : "coarse_once"), this.hooks.mark(Qm ? "steady_picked_coarse" : "steady_coarse_once"), this.hold(Qm)
-      }
-      stopped() {
-        this.run = 0, this.runClean = 0
-      }
-      disturbed() {
-        this.stopped(), this.clean = 0, this.all = 0, this.bad = 0
-      }
-      reopens() {
-        return !this.settled
-      }
-      trialRead() {
-        return null !== this.trial && this.trial.runRead && this.trial.clean >= 2
-      }
-      pickSharp(mm) {
-        this.store(mm ? "sharp_no_gain" : "sharp"), this.hooks.mark(mm ? "steady_picked_sharp_no_gain" : "steady_picked_sharp"), this.hold(!0)
-      }
-      unread() {
-        this.hooks.mark("steady_unread"), this.hold(!1)
-      }
-      hold(mm) {
-        this.held = !0, this.settled = mm, this.hooks.hold()
-      }
-      store(mm) {
-        this.RK = {
-          target: this.target,
-          at: this.now(),
-          sharpness: mm
-        }, this.hooks.store(this.RK)
-      }
-      watchPick(mm, xm) {
-        var Qm;
-        const am = null === (Qm = this.RK) || void 0 === Qm ? void 0 : Qm.sharpness;
-        if (!this.settled || "sharp" !== am && "sharp_no_gain" !== am) return;
-        if (this.bad = Math.max(0, this.bad + (xm ? mm : -3 * mm)), this.bad < 60) return;
-        const Xm = "sharp_no_gain" === am;
-        this.store(Xm ? "coarse_once" : "coarse"), this.settled = !1, this.hooks.mark(Xm ? "steady_coarse_once" : "steady_lowered")
-      }
-    }
-    var nx = Qm(6936),
-      gx = Qm(3256),
-      Yx = Qm(6751),
-      vx = Qm(7577),
-      cx = Qm(7581);
-    const Kx = cm.b.windows.windowMs,
-      yx = cm.b.target.maxFps * cm.b.target.dropShare;
-    class ex {
-      constructor() {
-        this.startMs = -1, this.lastMs = -1, this.drawn = 0, this.lowMs = 0
-      }
-      frame(mm, xm, Qm) {
-        const am = mm - this.lastMs;
-        if (this.lastMs = mm, this.startMs < 0 || am > 15e3) return this.startMs = xm ? mm : -1, this.drawn = 0, void(this.lowMs = 0);
-        if (Qm && (this.lowMs += am), !xm) return;
-        this.drawn++;
-        const Xm = mm - this.startMs;
-        Xm < Kx || ((0, cx.d)(Xm, 1e3 * this.drawn / Xm < yx, this.lowMs), this.startMs = mm, this.drawn = 0, this.lowMs = 0)
-      }
-      stop() {
-        this.startMs = -1
-      }
-    }
-    var Fx = Qm(1588),
-      bx = Qm(896);
-    const Vx = "autoGraphics",
-      Dx = "autoGraphicsProbe",
-      ux = 6048e5,
-      Px = "startScale";
-
-    function tx() {
-      return (0, Ym.I)(Xm.e.get("clientEscMenuOptions").pixelScale) * (0, Ym.E)()
-    }
-
-    function Jx() {
-      return (0, Km.b)() || (0, Vm.h)()
-    }
-
-    function Ax() {
-      return (0, Km.i)() && !(0, Vm.h)()
-    }
-
-    function Zx() {
-      const mm = tx(),
-        xm = (0, Ym.r)(mm);
-      if (Jx()) return function(mm, xm) {
-        const Qm = Cx(mm, xm) + 1;
-        return mm.slice(Qm < mm.length ? Qm : 0)
-      }(xm, mm);
-      if (Ax()) {
-        const Qm = Cx(xm, mm);
-        return xm.slice(Qm, Qm + 2)
-      }
-      return ox() ? (0, ym.k)(xm, mm) : null === (0, Km.f)() ? xm : xm.slice(Cx(xm, mm))
-    }
-
-    function kx() {
-      return Jx() || Ax() || (0, bm.j)()
-    }
-
-    function ox() {
-      return (0, ym.o)() && !kx()
-    }
-
-    function Sx(mm) {
-      return null === (0, ym.h)() || kx() ? null : (0, ym.c)((0, Ym.r)(mm), mm)
-    }
-    let Tx = null,
-      rx = -1;
-    const dx = new Set;
-
-    function sx(mm, xm) {
-      dx.has(mm) || (dx.add(mm), (0, Fx.m)(xm))
-    }
-    let Gx = null;
-
-    function fx() {
-      if (null === Gx) {
-        const mm = new URLSearchParams(window.location.search).get("stepProbe"),
-          {
-            keepShare: xm,
-            weakKeepShare: Qm
-          } = cm.b.probe;
-        if (null === mm) Gx = 0;
-        else {
-          const am = Number(mm),
-            Xm = 1 === am ? (0, gx.h)() ? Qm : xm : am > .5 && am < 1 ? am : 0;
-          0 !== am && 0 === Xm && console.warn(`?stepProbe=${mm} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), Gx = Xm
-        }
-      }
-      return Gx
-    }
-
-    function hx() {
-      return fx() > 0 ? Dx : Vx
-    }
-
-    function Ux() {
-      const mm = Dm.f.getItem(hx());
-      return "object" !== typeof mm || null === mm || "string" !== typeof mm.gpu ? null : mm
-    }
-
-    function Nx(mm) {
-      return {
-        untilEpochMs: Date.now() + (mm.untilMs - performance.now()),
-        backoffMs: mm.backoffMs,
-        fps: mm.fps
-      }
-    }
-
-    function wx(mm) {
-      return void 0 === mm || "number" !== typeof mm.fps ? null : {
-        untilMs: performance.now() + (mm.untilEpochMs - Date.now()),
-        backoffMs: mm.backoffMs,
-        fps: mm.fps
-      }
-    }
-    let Ix = null;
-
-    function Ex() {
-      if (null === Ix) {
-        const mm = new URLSearchParams(window.location.search).get("msaa");
-        Ix = Xm.e.get("clientEscMenuOptions").antiAliasing && ("0" === mm || "1" !== mm && (!(0, gm.d)("antiAliasing") && (0, gx.h)() || !(0, gm.d)("antiAliasing") && (0, Vm.h)()))
-      }
-      return Ix
-    }
-
-    function Bx() {
-      return Ex() || (0, nx.i)()
-    }
-
-    function px(mm) {
-      const xm = "number" === typeof mm ? Date.now() - mm : -1;
-      return xm >= 0 && xm < ux
-    }
-    let lx = null;
-
-    function Mx() {
-      return lx ??= (0, Om.getDeviceDefaultPixelScale)(), ix(lx)
-    }
-
-    function ix(mm) {
-      const xm = Xm.e.get("clientEscMenuOptions");
-      return xm.pixelSmoothing && !(0, gm.d)("pixelScale") && xm.pixelScale === mm
-    }
-
-    function Wx() {
-      var mm;
-      const xm = null === (mm = Ux()) || void 0 === mm ? void 0 : mm.steady;
-      return (null === xm || void 0 === xm ? void 0 : xm.target) === tx() && px(xm.at) ? xm : null
-    }
-
-    function jx() {
-      return vx.d.isHeld() || Yx.c.isHeld()
-    }
-    let qx = null,
-      zx = 0;
-
-    function Lx() {
-      if (null === qx || zx !== tx()) {
-        var mm;
-        zx = tx();
-        const Qm = Number(null !== (mm = new URLSearchParams(window.location.search).get(Px)) && void 0 !== mm ? mm : ""),
-          am = Zx();
-        if (Qm > 0 && Qm <= 1) qx = (0, Ym.z)(am, am[0] / Qm);
-        else if (Ax()) qx = Math.min("coarse" === (null === (xm = Wx()) || void 0 === xm ? void 0 : xm.sharpness) ? Xx : ax, am.length - 1);
-        else {
-          const mm = Ux(),
-            xm = Cx(am, tx()),
-            Qm = !(0, gx.t)() && px(null === mm || void 0 === mm ? void 0 : mm.heldAt) && (null === mm || void 0 === mm ? void 0 : mm.heldTarget) === tx() ? null === mm || void 0 === mm ? void 0 : mm.heldN : void 0;
-          qx = "number" === typeof Qm ? Math.min(xm, (0, Ym.z)(am, Qm)) : xm
-        }
-      }
-      var xm;
-      return qx
-    }
-
-    function Cx(mm, xm) {
-      return (0, Ym.z)(mm, (0, Ym.B)(xm))
-    }
-
-    function Rx(mm, xm) {
-      var Qm;
-      const am = xm.indexOf(null !== (Qm = mm.failedUpN) && void 0 !== Qm ? Qm : -1);
-      return am >= 0 && px(mm.failedUpAt) ? {
-        step: am,
-        untilMs: performance.now() + cm.b.stepUp.failWaitsMs[0]
-      } : null
-    }
-    let Hx = null;
-    const mQ = new im.d;
-    let xQ = !1,
-      QQ = "";
-    const aQ = new Set;
-
-    function XQ() {
-      for (const mm of aQ) mm()
-    }
-
-    function OQ() {
-      return xQ ? null : (ZQ(), null === Hx ? (null !== lx || null !== (0, Om.peekGpuVendor)() ? Mx() : ix(1)) ? Lx() : null : Mx() ? Hx.currentStep() : null)
-    }
-
-    function nQ() {
-      const mm = function(mm) {
-        return Fm() ? em ? (0, ym.l)(mm) : (0, Ym.B)(mm) : null
-      }(tx());
-      if (null !== mm) return mm === gQ() ? null : mm;
-      const xm = OQ();
-      if (null === xm) return null;
-      const Qm = Zx(),
-        am = Qm[Math.min(xm, Qm.length - 1)];
-      return am === gQ() ? null : am
-    }
-
-    function gQ() {
-      return (0, Ym.v)(Xm.e.get("clientEscMenuOptions").pixelScale, (0, Ym.E)())
-    }
-
-    function YQ() {
-      if (Ax()) return Zx()[Lx()];
-      if (!Jx()) return gQ();
-      const mm = Zx();
-      return mm[Cx(mm, tx())]
-    }
-
-    function vQ() {
-      const mm = null === Hx || Fm() ? null : nQ();
-      return null !== mm && mm !== YQ()
-    }
-
-    function cQ() {
-      const mm = null === Hx || Fm() ? null : nQ();
-      return null !== mm && mm > YQ()
-    }
-
-    function KQ() {
-      XQ(), TQ("chosen", oQ())
-    }
-
-    function yQ(mm) {
-      return aQ.add(mm), () => {
-        aQ.delete(mm)
-      }
-    }
-
-    function eQ(mm, xm, Qm) {
-      var Xm;
-      if (null !== Hx || xQ || (0, gx.t)()) return;
-      const Om = (0, Qx.j)(mm, xm, Qm);
-      null !== Om && ((0, gx.u)(Om.vendor), (0, Vm.l)(), "" !== Om.renderer && (0, am.E)(Om.vendor, Om.renderer)), QQ = `${mm}:${(null===Om||void 0===Om?void 0:Om.renderer)||(null===Om||void 0===Om?void 0:Om.vendor)||""}`, (null === (Xm = Ux()) || void 0 === Xm ? void 0 : Xm.gpu) !== QQ && (Dm.f.setItem(hx(), {
-        gpu: QQ
-      }), qx = null), AQ(), kQ.start(), document.addEventListener("visibilitychange", (() => {
-        if (document.hidden) try {
-          var mm, xm;
-          null === (mm = Tx) || void 0 === mm || mm.stop(), null === (xm = Hx) || void 0 === xm || xm.hidden()
-        } catch (Qm) {
-          EQ("hidden", Qm), console.error("The quality steps stopped", Qm)
-        }
-      }))
-    }
-    let FQ = 0,
-      bQ = !0,
-      VQ = !0,
-      DQ = null,
-      uQ = "";
-
-    function PQ() {
-      return `${window.innerWidth}x${window.innerHeight}`
-    }
-
-    function tQ() {
-      null !== DQ && null !== Hx && (qx = null, DQ.reopens() && (AQ(Hx.refresh), TQ("next_game", {
-        fps: null,
-        targetFps: null
-      })))
-    }
-
-    function JQ(mm) {
-      VQ && rQ(mm)
-    }
-
-    function AQ(mm) {
-      var xm;
-      const Qm = null !== (xm = Ux()) && void 0 !== xm ? xm : {
-          gpu: QQ
-        },
-        am = Zx();
-      FQ = tx();
-      const Xm = Lx(),
-        nm = Ax();
-      bQ = !nm && am[0] === (0, Ym.r)(FQ)[0] && null === (0, Km.f)(), VQ = !nm && !(0, Vm.h)();
-      const gm = function(mm, xm, Qm) {
-          const am = mm.length - 1;
-          if (!(0, Om.isMobile)()) return (0, bm.j)() ? am : Math.max(Qm, (0, Ym.k)(mm, xm));
-          const Xm = (0, Ym.z)(mm, (0, Ym.B)(xm));
-          return fx() > 0 && (0, gx.h)() ? am : Math.min(am, Math.max(Qm, Xm + cm.b.pixels.mobileRungsBelowStart))
-        }(am, FQ, Xm),
-        em = function(mm, xm) {
-          return ox() && (0, ym.f)((0, Ym.r)(xm), xm) ? mm.length - 1 : null
-        }(am, FQ);
-      rx = null !== em && void 0 !== em ? em : -1, Tx ??= null === (0, ym.h)() ? null : new ex;
-      const Fm = mm => {
-        const xm = function(mm, xm) {
-          let {
-            why: Qm,
-            step: am,
-            evidence: Xm
-          } = mm;
-          if (null === xm) return null;
-          if ("down" === Qm) return am === xm ? "floor_tried" : null;
-          if (void 0 === Xm) return null;
-          switch (Qm) {
-            case "down_kept":
-              return "floor_kept";
-            case "no_gain":
-            case "unconfirmed":
-              return "floor_given_back";
-            case "released":
-              return "floor_released";
-            case "cpu_bound":
-              return "floor_blocked_cpu";
-            case "gpu_unread":
-              return "floor_blocked_gpu_unread";
-            case "gpu_light":
-              return "floor_blocked_gpu_light";
-            default:
-              return null
-          }
-        }(mm, em);
-        null !== xm && sx(xm, {
-          milestone: "desktop_floor_step",
-          value: xm,
-          atMs: performance.now()
+        title: pU,
+        close: aU,
+        onContinue: EU
+      } = UU;
+      const {
+        t: XU
+      } = (0, cU.J)(), [dU, HU] = (0, vU.useState)(!1);
+      return (0, WU.jsx)(qU, {
+        close: aU,
+        children: (0, WU.jsxs)("div", {
+          className: "GiftCardCheckoutStep",
+          children: [(0, WU.jsx)(CU.c, {
+            children: pU
+          }), (0, WU.jsxs)("label", {
+            className: "GiftCardConsent",
+            children: [(0, WU.jsx)(bU.b, {
+              checked: dU,
+              onChange: UU => {
+                HU(UU.target.checked)
+              }
+            }), XU("giftCard:consent")]
+          }), (0, WU.jsx)(VU.j, {
+            className: "GiftCardCheckoutContinue",
+            disabled: !dU,
+            onClick: EU,
+            children: XU("giftCard:continueToCheckout")
+          })]
         })
-      };
-      Hx = new Mm({
-          changed: (mm, xm) => {
-            var Qm;
-            null === (Qm = DQ) || void 0 === Qm || Qm.changed(xm.why), XQ(), TQ(xm.why, SQ(xm)), Fm(xm)
-          },
-          judged: mm => {
-            TQ(mm.why, SQ(mm), !0), Fm(mm)
-          },
-          slow: mm => {
-            let {
-              gpuBusy: xm,
-              gpuTimed: Qm,
-              mainShare: am
-            } = mm;
-            sx("slow", {
-              milestone: "desktop_floor_slow",
-              value: (0, bx.Ac)(xm, Qm, am),
-              atMs: performance.now()
-            })
-          },
-          RK: () => {
-            var mm;
-            null === (mm = DQ) || void 0 === mm || mm.keptCoarse(), JQ({
-              heldN: void 0
-            })
-          },
-          held: mm => {
-            var xm;
-            const Qm = Zx()[mm],
-              am = {
-                heldN: Qm,
-                heldAt: Date.now(),
-                heldTarget: tx()
-              };
-            (null === (xm = Ux()) || void 0 === xm ? void 0 : xm.failedUpN) === Qm && (am.failedUpN = void 0), JQ(am)
-          },
-          upFailed: mm => {
-            JQ({
-              failedUpN: Zx()[mm],
-              failedUpAt: Date.now()
-            })
-          },
-          noGain: mm => {
-            rQ({
-              noGain: null === mm ? void 0 : Nx(mm)
-            })
-          },
-          window: mm => {
-            var xm;
-            null === (xm = DQ) || void 0 === xm || xm.window(mm)
-          },
-          decided: () => {
-            var mm;
-            null === (mm = DQ) || void 0 === mm || mm.settle()
-          },
-          stopped: () => {
-            var mm;
-            null === (mm = DQ) || void 0 === mm || mm.stopped()
-          }
-        }, {
-          lowest: gm,
-          startStep: Xm,
-          noGain: bQ ? wx(Qm.noGain) : null,
-          storesNoGain: bQ,
-          upWait: nm ? null : Rx(Qm, am),
-          probeShare: fx(),
-          fpsCap: (0, Km.f)(),
-          gpuBoundRung: em,
-          gpuBoundOnly: "floor075_gpu" === (0, ym.h)(),
-          causeStep: Sx(FQ),
-          refresh: mm
-        }), mQ.reset(), DQ = null, nm && function(mm, xm) {
-          DQ = new Ox(Wx(), tx(), Date.now, {
-            store: mm => {
-              rQ({
-                steady: mm
-              })
-            },
-            mark: mm => {
-              sx(mm.startsWith("steady_open_") ? "steady_open" : mm, {
-                milestone: "steady_picture",
-                value: mm,
-                atMs: performance.now()
-              })
-            },
-            hold: () => {
-              mm.hold()
-            }
-          }), uQ = PQ(), DQ.start(xm === ax, Mx())
-        }(Hx, gm),
-        function(mm) {
-          const xm = {
-            get step() {
-              return mm.currentStep()
-            },
-            get n() {
-              var mm;
-              return null !== (mm = nQ()) && void 0 !== mm ? mm : gQ()
-            },
-            get scale() {
-              var mm;
-              return (0, Ym.r)(tx())[0] / (null !== (mm = nQ()) && void 0 !== mm ? mm : gQ())
-            },
-            get msaaOff() {
-              return Bx()
-            },
-            get probeShare() {
-              return fx()
-            },
-            log: mm.log,
-            windows: mm.windows
-          };
-          Object.defineProperty(window, "__qualitySteps", {
-            value: xm,
-            configurable: !0
-          })
-        }(Hx), XQ()
-    }
-
-    function ZQ() {
-      if (null !== Hx && tx() !== FQ) {
-        const mm = oQ();
-        qx = null, AQ(), TQ("target", mm)
-      }
-    }
-    const kQ = new class {
-      constructor(mm, xm) {
-        this.send = mm, this.read = xm, this.last = null
-      }
-      start() {
-        this.guarded((() => {
-          this.last = this.read()
-        }))
-      }
-      lastAuto() {
-        return null === this.last ? null : this.last.auto
-      }
-      note(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const am = this.last;
-        null !== am && this.guarded((() => {
-          const Xm = this.read();
-          if (Qm || Xm.n !== am.n || Xm.target !== am.target) {
-            const Qm = "target" === mm && Xm.pixelScale !== am.pixelScale ? "chosen" : mm;
-            this.send({
-              fromN: am.n,
-              toN: Xm.n,
-              fromTarget: am.target,
-              toTarget: Xm.target,
-              pixelScale: Xm.pixelScale,
-              why: Qm,
-              ...xm
-            })
-          }
-          this.last = Xm
-        }))
-      }
-      guarded(mm) {
-        try {
-          mm()
-        } catch (xm) {
-          console.warn("[bloxd-wasm-client] the CORE-pixelNChange line failed", xm)
-        }
-      }
-    }((function(mm) {
-      try {
-        if (!xx.take(mm.why)) return;
-        const xm = function(mm) {
-            var xm;
-            return {
-              ...mm,
-              dpr: (0, Ym.j)(),
-              displayScale: null !== (xm = (0, Wm.d)()) && void 0 !== xm ? xm : null,
-              fullscreen: mx(),
-              iframe: (0, jm.h)(),
-              pageMs: performance.now()
-            }
-          }(mm),
-          am = function(mm) {
-            const {
-              fromN: xm,
-              toN: Qm,
-              why: am,
-              fullscreen: Xm,
-              iframe: Om
-            } = mm;
-            return [`pixel n ${Cm(xm)} to ${Cm(Qm)}`, am, Rm(mm), Hm(mm), "fullscreen " + (Xm ? "yes" : "no"), "iframe " + (Om ? "yes" : "no")].join(", ")
-          }(xm),
-          Xm = function(mm) {
-            return {
-              why: mm.why,
-              fps: null === mm.fps ? "unread" : "read",
-              displayScale: null === mm.displayScale ? "none" : "measured",
-              fullscreen: String(mm.fullscreen),
-              iframe: String(mm.iframe)
-            }
-          }(xm),
-          Om = function(mm) {
-            const xm = {
-              fromN: mm.fromN,
-              toN: mm.toN,
-              fromTarget: mm.fromTarget,
-              toTarget: mm.toTarget,
-              pixelScale: mm.pixelScale,
-              dpr: mm.dpr,
-              pageMinutes: Math.round(mm.pageMs / 6e4 * 100) / 100
-            };
-            null !== mm.fps && (xm.fps = mm.fps), null !== mm.targetFps && (xm.targetFps = mm.targetFps), null !== mm.displayScale && (xm.displayScale = mm.displayScale);
-            const Qm = mm.evidence;
-            return void 0 !== Qm && (null !== Qm.gain && (xm.trialGain = Qm.gain), xm.heldFrames = Qm.heldFrames, xm.gpuTimed = Qm.gpuTimed, null !== Qm.mainShare && (xm.mainShare = Qm.mainShare), null !== Qm.afterGain && (xm.afterGain = Qm.afterGain), null !== Qm.gpuBusy && (xm.gpuBusy = Qm.gpuBusy)), xm
-          }(xm);
-        Promise.all([Qm.e(107), Qm.e(123), Qm.e(310), Qm.e(153), Qm.e(173), Qm.e(308)]).then((() => Qm(42237))).then((mm => {
-          let {
-            reportPixelNChange: Qm
-          } = mm;
-          Qm(xm.why, am, Xm, Om)
-        })).catch((mm => {
-          console.warn("[bloxd-wasm-client] CORE-pixelNChange not sent", mm)
-        }))
-      } catch (xm) {
-        console.warn("[bloxd-wasm-client] CORE-pixelNChange not built", xm)
-      }
-    }), (() => {
-      var mm;
-      const xm = (0, Ym.I)(Xm.e.get("clientEscMenuOptions").pixelScale);
-      return {
-        n: null !== (mm = nQ()) && void 0 !== mm ? mm : gQ(),
-        target: tx(),
-        pixelScale: xm,
-        auto: Mx()
-      }
-    }));
-
-    function oQ() {
-      var mm, xm, Qm, am, Xm;
-      return {
-        fps: null !== (mm = null === (xm = Hx) || void 0 === xm || null === (Qm = xm.windows.at(-1)) || void 0 === Qm ? void 0 : Qm.fps) && void 0 !== mm ? mm : null,
-        targetFps: null !== (am = null === (Xm = Hx) || void 0 === Xm ? void 0 : Xm.lastTarget()) && void 0 !== am ? am : null
-      }
-    }
-
-    function SQ(mm) {
-      const xm = {
-        fps: "left" === mm.why ? null : mm.fps,
-        targetFps: mm.targetFps
-      };
-      return void 0 !== mm.evidence && (xm.evidence = mm.evidence), xm
-    }
-
-    function TQ(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      null !== Hx && tx() !== FQ || kQ.note(mm, xm, Qm)
-    }
-
-    function rQ(mm) {
-      Dm.f.setItem(hx(), {
-        ...Ux(),
-        ...mm,
-        gpu: QQ
       })
     }
-    let dQ = 0,
-      sQ = 0,
-      GQ = 0,
-      fQ = !1;
+    var RU = aU(40178),
+      FU = aU(40578),
+      PU = aU(2380),
+      IU = aU(6170),
+      ZU = aU(2370),
+      xU = aU(40545);
+    const zU = 40,
+      BU = 200,
+      uU = "GiftCardPrinting";
 
-    function hQ() {
-      dQ++
+    function YU(UU) {
+      let {
+        card: pU,
+        to: aU,
+        from: EU,
+        message: XU
+      } = UU;
+      const {
+        t: dU
+      } = (0, cU.J)();
+      return (0, WU.jsxs)("div", {
+        className: "GiftCardPrintCard",
+        children: [(0, WU.jsx)("div", {
+          className: "GiftCardPrintCardBrand",
+          children: "bloxd.io"
+        }), "" !== aU && (0, WU.jsx)("div", {
+          children: dU("giftCard:printCardTo", {
+            name: aU
+          })
+        }), (0, WU.jsx)("div", {
+          className: "GiftCardPrintCardGems",
+          children: dU("giftCard:codeGems", {
+            gems: pU.gems.toLocaleString()
+          })
+        }), "" !== XU && (0, WU.jsx)("p", {
+          className: "GiftCardPrintCardMessage",
+          children: XU
+        }), "" !== EU && (0, WU.jsx)("div", {
+          children: dU("giftCard:printCardFrom", {
+            name: EU
+          })
+        }), (0, WU.jsx)("div", {
+          className: "GiftCardPrintCardCode",
+          children: (0, RU.e)(pU.code)
+        }), (0, WU.jsx)("div", {
+          className: "GiftCardPrintCardRedeem",
+          children: dU("giftCard:printCardRedeem")
+        })]
+      })
     }
 
-    function UQ(mm, xm, Qm) {
-      let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      if (ZQ(), null === Hx) return;
-      mm - GQ >= 1e3 && (fQ = dQ - sQ > cm.b.sceneChange.meshesPerSecond, sQ = dQ, GQ = mm);
-      const Xm = Mx(),
-        Om = kQ.lastAuto();
-      var gm;
-      if (null !== Om && Xm !== Om && TQ("chosen", oQ()), jx() || Fm()) return null === (gm = Tx) || void 0 === gm || gm.stop(), void Hx.paused(mm);
-      const Ym = Qm && !document.hidden;
-      null !== Tx && (Ym ? Tx.frame(mm, xm, Xm && Hx.currentStep() === rx) : Tx.stop()), Hx.frame(mm, xm, Ym && Xm, fQ || am > 0 || (0, nm.s)())
+    function NU(UU) {
+      var pU;
+      let {
+        cards: aU
+      } = UU;
+      const {
+        t: EU
+      } = (0, cU.J)(), [XU, dU] = (0, vU.useState)(aU[0].code), [HU, sU] = (0, vU.useState)(""), [hU, DU] = (0, vU.useState)(""), [AU, nU] = (0, vU.useState)(""), MU = null !== (pU = aU.find((UU => UU.code === XU))) && void 0 !== pU ? pU : aU[0];
+      (0, xU.b)(uU, !0);
+      const KU = UU => `${EU("giftCard:codeGems",{gems:UU.gems.toLocaleString()})} \xb7 ${(0,RU.e)(UU.code)}`,
+        bU = {
+          card: MU,
+          to: HU,
+          from: hU,
+          message: AU
+        };
+      return (0, WU.jsxs)("div", {
+        className: "GiftCardPrint",
+        children: [(0, WU.jsx)("h2", {
+          children: EU("giftCard:printTitle")
+        }), (0, WU.jsxs)("div", {
+          className: "GiftCardPrintFields",
+          children: [aU.length > 1 && (0, WU.jsx)(IU.d, {
+            options: aU.map((UU => ({
+              value: UU.code,
+              label: KU(UU)
+            }))),
+            value: MU.code,
+            onChange: UU => {
+              dU(UU.value)
+            },
+            keyboard: !0,
+            ariaLabel: `${EU("giftCard:printPick")}: ${KU(MU)}`
+          }), (0, WU.jsx)(ZU.e, {
+            placeholderText: EU("giftCard:printTo"),
+            ariaLabel: EU("giftCard:printTo"),
+            maxLength: zU,
+            onValueChange: sU
+          }), (0, WU.jsx)(ZU.e, {
+            placeholderText: EU("giftCard:printFrom"),
+            ariaLabel: EU("giftCard:printFrom"),
+            maxLength: zU,
+            onValueChange: DU
+          }), (0, WU.jsx)(ZU.e, {
+            placeholderText: EU("giftCard:printMessage"),
+            ariaLabel: EU("giftCard:printMessage"),
+            maxLength: BU,
+            useTextarea: !0,
+            onValueChange: nU
+          })]
+        }), (0, WU.jsx)(YU, {
+          ...bU
+        }), (0, WU.jsx)(PU.b, {
+          className: "GiftCardPrintRoot",
+          children: (0, WU.jsx)(YU, {
+            ...bU
+          })
+        }), (0, WU.jsx)(VU.j, {
+          onClick: () => {
+            window.print()
+          },
+          children: EU("giftCard:print")
+        })]
+      })
     }
-
-    function NQ() {
-      var mm, xm;
-      return null !== (mm = null === (xm = Hx) || void 0 === xm ? void 0 : xm.wantsCause()) && void 0 !== mm && mm
+    var LU = aU(40174),
+      GU = aU(40166),
+      SU = aU(1577),
+      iU = aU(1484);
+    async function jU() {
+      return (await (0, iU.postJsonWithMetricsCookiesAndJsonResponse)(`${SU.clientSideServerUrls.indexUrl}${GU.e}`, {}, {
+        retries: 1
+      })).cards
     }
+    const eU = {
+        redeemed: "giftCard:statusRedeemed",
+        voided: "giftCard:statusVoided"
+      },
+      QU = [3e3, 6e3, 12e3, 24e3];
 
-    function wQ(mm, xm) {
-      var Qm;
-      mm >= 0 && (null === (Qm = Hx) || void 0 === Qm || Qm.mainWork(mm, xm))
-    }
-
-    function IQ(mm, xm) {
-      mQ.read(mm, xm) && null !== Hx && Hx.gpuFrames(mQ.timed, mQ.us)
-    }
-
-    function EQ(mm, xm) {
-      if (xQ) return;
-      xQ = !0;
-      const am = oQ();
-      null !== Hx && (Hx = null, DQ = null, bQ && rQ({
-        noGain: void 0
-      }));
-      try {
-        XQ()
-      } catch (Xm) {
-        console.error("The quality steps' resize to the player's n failed", Xm)
+    function tU(UU, pU) {
+      const aU = pU.filter((pU => void 0 !== pU.intentId && UU.includes(pU.intentId))),
+        EU = new Set(aU.map((UU => UU.intentId)));
+      return {
+        bought: aU,
+        unlisted: UU.filter((UU => !EU.has(UU)))
       }
-      TQ("stopped", am), Promise.all([Qm.e(107), Qm.e(123), Qm.e(310), Qm.e(153), Qm.e(173), Qm.e(308)]).then((() => Qm(42237))).then((Qm => {
-        let {
-          reportQualityStepsThrew: am
-        } = Qm;
-        am(mm, xm)
-      })).catch((mm => {
-        console.warn("[bloxd-wasm-client] CORE-qualityStepsThrew not sent", mm)
-      }))
     }
 
-    function BQ() {
-      var mm;
-      null === (mm = Hx) || void 0 === mm || mm.resized(performance.now()), null === DQ || null === Hx || jx() || PQ() === uQ || (uQ = PQ(), Hx.hidden(), DQ.disturbed())
+    function JU(UU) {
+      let {
+        card: pU
+      } = UU;
+      const {
+        t: aU
+      } = (0, cU.J)(), EU = pU.gems.toLocaleString();
+      return (0, WU.jsxs)("li", {
+        className: "GiftCardCode",
+        children: [(0, WU.jsx)("span", {
+          className: "SmallTextBold",
+          children: aU("giftCard:codeGems", {
+            gems: EU
+          })
+        }), "active" === pU.status ? (0, WU.jsx)(FU.c, {
+          text: (0, RU.e)(pU.code)
+        }) : (0, WU.jsx)("span", {
+          className: "GiftCardCodeStatus",
+          children: aU(eU[pU.status])
+        }), "active" === pU.status && pU.redeemableAt > Date.now() && (0, WU.jsx)("span", {
+          className: "GiftCardCodeWait",
+          children: aU("giftCard:redeemableFrom", {
+            time: (0, LU.f)(pU.redeemableAt)
+          })
+        })]
+      })
     }
-  }
+
+    function yU(UU) {
+      let {
+        intentIds: pU
+      } = UU;
+      const {
+        t: aU
+      } = (0, cU.J)(), [EU, XU] = (0, vU.useState)(null), [dU, HU] = (0, vU.useState)(!1), [sU, hU] = (0, vU.useState)(!0), [DU, AU] = (0, vU.useState)(0), [nU, MU] = (0, vU.useState)(pU);
+      nU !== pU && (MU(pU), AU(0)), (0, vU.useEffect)((() => {
+        let UU, aU = !1;
+        hU(!0);
+        const EU = pU => {
+          hU(!1);
+          const aU = QU[DU];
+          pU || void 0 === aU || (UU = setTimeout((() => {
+            AU(DU + 1)
+          }), aU))
+        };
+        return jU().then((UU => {
+          aU || (XU(UU), HU(!1), EU(0 === tU(pU, UU).unlisted.length))
+        }), (UU => {
+          console.warn("Gift cards: loading the codes bought failed:", UU), aU || (HU(!0), EU(!1))
+        })), () => {
+          aU = !0, clearTimeout(UU)
+        }
+      }), [DU, pU]);
+      const {
+        bought: bU,
+        unlisted: CU
+      } = tU(pU, null !== EU && void 0 !== EU ? EU : []), rU = bU.filter((UU => "active" === UU.status)).sort(((UU, pU) => pU.purchasedAt - UU.purchasedAt)), TU = (dU ? pU : null === EU ? [] : CU).at(-1);
+      return (0, WU.jsxs)("section", {
+        className: "GiftCardCodes",
+        children: [(0, WU.jsx)("h2", {
+          children: aU("giftCard:codesTitle")
+        }), rU.length > 0 && (0, WU.jsx)("p", {
+          className: "GiftCardCodesLead",
+          children: aU("giftCard:codesLead")
+        }), void 0 !== TU && (0, WU.jsxs)(WU.Fragment, {
+          children: [(0, WU.jsx)(KU.c, {
+            notice: {
+              kind: "info",
+              key: "giftCard:codeOnItsWay"
+            },
+            className: "SmallTextBold"
+          }), (0, WU.jsxs)("div", {
+            className: "GiftCardCodesReference",
+            children: [(0, WU.jsx)("span", {
+              className: "SmallTextBold",
+              children: aU("giftCard:orderReference")
+            }), (0, WU.jsx)(FU.c, {
+              text: TU
+            })]
+          }), (0, WU.jsx)(VU.c, {
+            loading: sU,
+            onClick: () => {
+              AU(DU + 1)
+            },
+            children: aU("giftCard:checkAgain")
+          })]
+        }), bU.length > 0 && (0, WU.jsx)("ul", {
+          className: "GiftCardCodeList",
+          children: bU.map((UU => (0, WU.jsx)(JU, {
+            card: UU
+          }, UU.code)))
+        }), rU.length > 0 && (0, WU.jsx)(NU, {
+          cards: rU
+        })]
+      })
+    }
+    var kU = aU(40451),
+      oU = aU(2180),
+      gU = aU(2896),
+      mU = aU(4144),
+      wU = aU(5669),
+      OU = aU(5660),
+      Up = aU(5676),
+      pp = aU(5941);
+    const ap = 15e3,
+      Ep = new Map(oU.d.map((UU => {
+        const pU = gU.o.findIndex((pU => {
+          let {
+            usdPrice: aU,
+            amount: EU
+          } = pU;
+          return aU === UU.usdPrice && EU === UU.gems
+        }));
+        return -1 === pU && console.error(`Gift card ${UU.sku} matches no Store bundle, so draws the smallest's tile`), [UU.sku, Math.max(0, pU)]
+      })));
+    let cp = null;
+    async function Xp() {
+      var UU;
+      await iU.userContextManager.getCurrentUserContext().catch((() => {}));
+      const {
+        offering: pU
+      } = await (0, Up.getBillingClient)().getOfferings(oU.e);
+      return {
+        packages: new Map((null !== (UU = null === pU || void 0 === pU ? void 0 : pU.packages) && void 0 !== UU ? UU : []).filter(OU.d).map((UU => [UU.productId, UU]))),
+        waiverRequired: (0, GU.m)(null === pU || void 0 === pU ? void 0 : pU.hostDetails)
+      }
+    }
+
+    function dp(UU, pU, aU, EU) {
+      var cU;
+      return {
+        definition: UU,
+        tier: null !== (cU = Ep.get(UU.sku)) && void 0 !== cU ? cU : 0,
+        bonusPercent: (0, mU.b)({
+          usdPrice: UU.usdPrice,
+          amount: UU.gems
+        }, EU),
+        package: pU,
+        price: aU
+      }
+    }
+
+    function Hp() {
+      var UU, pU, aU;
+      const EU = null !== (UU = (0, wU.h)().hidden) && void 0 !== UU && UU,
+        [cU, XU] = (0, vU.useState)(null),
+        [dU, HU] = (0, vU.useState)(!0),
+        [sU, hU] = (0, vU.useState)(0);
+      (0, vU.useEffect)((() => {
+        let UU, pU = !1;
+        return (cp ??= Xp().catch((UU => {
+          throw cp = null, UU
+        })), cp).then((UU => {
+          pU || (XU(UU), HU(!1))
+        }), (aU => {
+          console.warn("Billing: loading the gift card offering failed, so the page shows US list prices until it loads:", aU), pU || (HU(!1), UU = setTimeout((() => {
+            hU((UU => UU + 1))
+          }), ap))
+        })), () => {
+          pU = !0, clearTimeout(UU)
+        }
+      }), [sU]);
+      const DU = null !== (pU = null === cU || void 0 === cU ? void 0 : cU.packages) && void 0 !== pU ? pU : null,
+        AU = null !== DU && DU.size > 0;
+      let nU;
+      return nU = AU ? oU.d.flatMap((UU => {
+        const pU = DU.get(UU.sku);
+        return pU ? [dp(UU, pU, (0, pp.f)(pU), EU)] : []
+      })) : oU.d.map((UU => dp(UU, null, dU ? null : (0, pp.j)(UU.usdPrice, "USD"), EU))), {
+        onSale: AU,
+        cards: nU,
+        waiverRequired: null === (aU = null === cU || void 0 === cU ? void 0 : cU.waiverRequired) || void 0 === aU || aU
+      }
+    }
+    var sp = aU(5641),
+      hp = aU(153);
+    const Dp = {
+      day: hp.h,
+      week: 7 * hp.h
+    };
+    hp.i;
+
+    function vp(UU, pU) {
+      const aU = Dp[UU];
+      return (Math.floor(pU / aU) + 1) * aU
+    }
+    var Ap = aU(5808),
+      np = aU(5761),
+      Mp = aU(5825),
+      Kp = aU(31),
+      Vp = aU(1628);
+    async function bp(UU, pU, aU, EU) {
+      try {
+        const {
+          intentId: cU
+        } = await UU.purchasePackage(pU, {
+          hostInput: {
+            source: "giftCardPage",
+            ...aU ? GU.k : {}
+          },
+          language: Vp.f.get().getCurrentLanguageCode(),
+          onConfirmingPayment: EU
+        });
+        return {
+          kind: "completed",
+          intentId: cU
+        }
+      } catch (cU) {
+        return (0, np.k)(cU, null)
+      }
+    }
+    const Cp = 6e5;
+    let rp = !1;
+
+    function Tp(UU) {
+      return {
+        kind: "info",
+        key: "giftCard:paymentUnconfirmed",
+        values: {
+          reference: UU
+        }
+      }
+    }
+
+    function fp(UU) {
+      const pU = (0, sp.e)(UU);
+      if (void 0 === pU) return null;
+      const {
+        window: aU,
+        openCheckouts: EU
+      } = pU;
+      return EU ? {
+        kind: "error",
+        key: "giftCard:capOpenCheckouts"
+      } : {
+        kind: "error",
+        key: "giftCard:capReached",
+        values: {
+          time: (0, LU.f)(vp(aU, Date.now()))
+        }
+      }
+    }
+
+    function Wp() {
+      const UU = (0, Mp.b)(),
+        [pU, aU] = (0, vU.useState)(null),
+        [EU, cU] = (0, vU.useState)([]),
+        [XU, dU] = (0, vU.useState)((() => rp)),
+        [HU] = (0, vU.useState)((() => new Ap.c(Up.getBillingClient, Up.addPurchaseRecordOrTimerListener))),
+        sU = (0, vU.useRef)(new Set),
+        hU = (0, vU.useRef)(!1);
+
+      function DU(UU) {
+        cU((pU => pU.includes(UU) ? pU : [...pU, UU]))
+      }(0, vU.useEffect)((() => {
+        hU.current = !0;
+        const UU = HU.listen(),
+          pU = sU.current;
+        return () => {
+          hU.current = !1, UU();
+          for (const UU of pU) clearTimeout(UU);
+          pU.clear()
+        }
+      }), [HU]);
+      const AU = void 0 !== (null === pU || void 0 === pU ? void 0 : pU.pendingIntentId);
+      return {
+        buyHeld: UU || AU,
+        notice: pU,
+        boughtIntentIds: EU,
+        waiverRefused: XU,
+        buy: async function(UU, pU) {
+          aU(null), Kp.n.Ov("purchaseStarted", {
+            product: UU.productId
+          });
+          const EU = await bp((0, Up.getBillingClient)(), UU, pU, (() => {
+            aU(np.d)
+          }));
+          switch (Kp.n.Ov("purchaseEnded", {
+              outcome: EU.kind
+            }), aU((0, np.o)(EU, {
+              awaitingApproval: "giftCard:purchasePending",
+              processing: "giftCard:purchasePending",
+              alreadyOwned: {
+                kind: "error",
+                key: np.b
+              }
+            })), EU.kind) {
+            case "completed":
+              DU(EU.intentId);
+              break;
+            case "loginRequired":
+              aU({
+                kind: "error",
+                key: "giftCard:loginRequired"
+              });
+              break;
+            case "pending":
+            case "blocked": {
+              const {
+                intentId: UU
+              } = EU, pU = "pending" === EU.kind;
+              if (HU.follow(UU, (() => {
+                  aU((0, np.z)(UU, null)), DU(UU)
+                }), (() => {
+                  pU && aU((0, np.z)(UU, Tp(UU)))
+                })), pU && hU.current) {
+                const pU = setTimeout((() => {
+                  sU.current.delete(pU), aU((0, np.z)(UU, Tp(UU)))
+                }), Cp);
+                sU.current.add(pU)
+              }
+              break
+            }
+            case "failed": {
+              if (EU.errorKey === sp.h.giftCardWaiverRequired) return rp = !0, dU(!0), aU(null), !0;
+              const UU = fp(EU.errorKey);
+              null !== UU && aU(UU);
+              break
+            }
+          }
+          return !1
+        }
+      }
+    }
+
+    function qp(UU) {
+      const pU = Math.max(1, UU);
+      return {
+        "--gift-card-columns": pU,
+        "--gift-card-phone-columns": 4 === pU ? 2 : pU
+      }
+    }
+
+    function lp() {
+      const {
+        t: UU
+      } = (0, cU.J)(), {
+        onSale: pU,
+        cards: aU,
+        waiverRequired: EU
+      } = Hp(), {
+        buyHeld: XU,
+        notice: dU,
+        boughtIntentIds: HU,
+        waiverRefused: sU,
+        buy: hU
+      } = Wp(), DU = EU || sU, [AU, bU] = (0, vU.useState)(null);
+      if (HU.length > 0) return (0, WU.jsx)(yU, {
+        intentIds: HU
+      });
+      const CU = UU => {
+        DU ? bU(UU) : hU(UU.pkg, !1).then((pU => {
+          pU && bU(UU)
+        }))
+      };
+      return (0, WU.jsxs)("div", {
+        className: "PremiumCurrencyBundles GiftCardPicker",
+        children: [!pU && (0, WU.jsx)("p", {
+          className: "GiftCardComingSoon SmallTextBold",
+          children: UU("giftCard:comingSoon")
+        }), (0, WU.jsx)(KU.c, {
+          notice: dU,
+          className: "SmallTextBold"
+        }), (0, WU.jsx)("div", {
+          className: "PremiumCurrencyBundleGrid",
+          style: qp(aU.length),
+          children: aU.map((pU => {
+            var aU, EU;
+            const cU = pU.definition.gems.toLocaleString(),
+              dU = pU.package,
+              HU = UU("giftCard:buyLabel", {
+                amount: cU,
+                price: null !== (aU = pU.price) && void 0 !== aU ? aU : "\u2026"
+              }),
+              sU = null === dU || XU ? void 0 : () => {
+                CU({
+                  pkg: dU,
+                  title: HU
+                })
+              };
+            return (0, WU.jsx)(MU.b, {
+              bundle: {
+                tier: pU.tier,
+                amount: pU.definition.gems
+              },
+              bonusPercent: pU.bonusPercent,
+              artUrl: (0, kU.e)(pU.definition.gems),
+              className: nU()("GiftCardTile", {
+                GiftCardTileBuyable: void 0 !== sU
+              }),
+              onClick: sU,
+              children: (0, WU.jsx)(VU.j, {
+                className: "PremiumCurrencyBundleBuy",
+                disabled: null === dU,
+                loading: XU,
+                ariaLabel: HU,
+                onClick: UU => {
+                  UU.stopPropagation(), null === sU || void 0 === sU || sU()
+                },
+                children: null !== (EU = pU.price) && void 0 !== EU ? EU : (0, WU.jsx)("span", {
+                  className: "PremiumCurrencyBundlePricePending"
+                })
+              })
+            }, pU.definition.sku)
+          }))
+        }), null !== AU && (0, WU.jsx)(lU, {
+          title: AU.title,
+          close: () => {
+            bU(null)
+          },
+          onContinue: () => {
+            bU(null), hU(AU.pkg, !0)
+          }
+        }, AU.pkg.productId)]
+      })
+    }
+    var Rp = aU(5026),
+      Fp = aU(3166);
+    const Pp = ["giftCard:terms1", "giftCard:terms2", "giftCard:terms3", "giftCard:terms4", "giftCard:terms5", "giftCard:terms6", "giftCard:terms7"];
+
+    function Ip() {
+      const {
+        t: UU
+      } = (0, cU.J)(), [pU, aU] = (0, vU.useState)(!1);
+      return (0, WU.jsxs)(WU.Fragment, {
+        children: [(0, WU.jsx)(Fp.d, {
+          onClick: () => {
+            aU(!0)
+          },
+          children: UU("giftCard:termsTitle")
+        }), pU && (0, WU.jsx)(qU, {
+          close: () => {
+            aU(!1)
+          },
+          children: (0, WU.jsxs)("div", {
+            className: "GiftCardTerms",
+            children: [(0, WU.jsx)(CU.c, {
+              children: UU("giftCard:termsTitle")
+            }), (0, WU.jsx)("ul", {
+              children: Pp.map((pU => (0, WU.jsx)("li", {
+                children: UU(pU)
+              }, pU)))
+            })]
+          })
+        })]
+      })
+    }
+    const Zp = ["giftCard:what1", "giftCard:what2"],
+      xp = ["giftCard:redeemStep1", "giftCard:redeemStep2", "giftCard:redeemStep3"];
+
+    function zp() {
+      const {
+        t: UU
+      } = (0, cU.J)();
+      return (0, Rp.o)() ? (0, WU.jsxs)(HU.h, {
+        children: [(0, WU.jsxs)("main", {
+          className: "GiftCardPageBody",
+          children: [(0, WU.jsxs)("header", {
+            className: "GiftCardPageHeader",
+            children: [(0, WU.jsx)("h1", {
+              className: "FullyFancyText",
+              children: UU("giftCard:heading")
+            }), (0, WU.jsx)("p", {
+              className: "SmallTextBold",
+              children: UU("giftCard:subline")
+            })]
+          }), (0, WU.jsx)(lp, {}), (0, WU.jsxs)("div", {
+            className: "GiftCardPageColumns",
+            children: [(0, WU.jsxs)("section", {
+              children: [(0, WU.jsx)(hU.c, {
+                title: UU("giftCard:whatTitle")
+              }), (0, WU.jsx)("p", {
+                className: "GiftCardPageLead",
+                children: UU("giftCard:whatLead")
+              }), (0, WU.jsxs)("ul", {
+                children: [Zp.map((pU => (0, WU.jsx)("li", {
+                  children: UU(pU)
+                }, pU))), (0, WU.jsx)(Bp, {})]
+              })]
+            }), (0, WU.jsxs)("section", {
+              children: [(0, WU.jsx)(hU.c, {
+                title: UU("giftCard:redeemTitle")
+              }), (0, WU.jsx)("ol", {
+                children: xp.map((pU => (0, WU.jsx)("li", {
+                  children: UU(pU)
+                }, pU)))
+              }), (0, WU.jsx)(sU.LinkPreserveSearch, {
+                className: "GiftCardPageRedeemLink",
+                to: EU.l,
+                children: UU("giftCardRedeem:pageLink")
+              })]
+            })]
+          }), (0, WU.jsxs)("section", {
+            children: [(0, WU.jsx)(hU.c, {
+              title: UU("giftCard:missingCodeTitle")
+            }), (0, WU.jsx)("p", {
+              className: "GiftCardPageMissingCode",
+              children: UU("giftCard:missingCodeText")
+            })]
+          }), (0, WU.jsxs)(DU.e, {
+            as: "aside",
+            level: 2,
+            surface: "panel",
+            className: "GiftCardPageScam",
+            children: [(0, WU.jsx)("h2", {
+              children: UU("giftCard:scamTitle")
+            }), (0, WU.jsx)("p", {
+              children: UU("giftCard:scamText")
+            })]
+          }), (0, WU.jsxs)("nav", {
+            className: "GiftCardPageLegalLinks",
+            children: [(0, WU.jsx)(Ip, {}), (0, WU.jsx)(sU.LinkPreserveSearch, {
+              to: "/terms-of-service",
+              children: UU("homePage:termsOfService")
+            }), (0, WU.jsx)(sU.LinkPreserveSearch, {
+              to: "/privacy-policy",
+              children: UU("homePage:privacyPolicy")
+            })]
+          })]
+        }), (0, WU.jsx)(dU.d, {})]
+      }) : (0, WU.jsx)(HU.h, {
+        children: (0, WU.jsx)("main", {
+          className: "GiftCardPageBody",
+          children: (0, WU.jsxs)("header", {
+            className: "GiftCardPageHeader",
+            children: [(0, WU.jsx)("h1", {
+              className: "FullyFancyText",
+              children: UU("giftCard:heading")
+            }), (0, WU.jsx)("p", {
+              className: "SmallTextBold",
+              children: UU("giftCard:notSoldHere")
+            })]
+          })
+        })
+      })
+    }
+
+    function Bp() {
+      const {
+        t: UU
+      } = (0, cU.J)();
+      return null === (0, XU.d)() ? null : (0, WU.jsx)("li", {
+        children: UU("giftCard:what3")
+      })
+    }
+  },
+  40451: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU,
+      g: () => DU
+    });
+    const EU = aU.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
+      cU = aU.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
+      XU = aU.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
+      dU = aU.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
+      HU = aU.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
+      sU = new Map([
+        [2100, EU],
+        [5250, XU],
+        [11e3, dU],
+        [22e3, HU]
+      ]);
+
+    function hU(UU) {
+      return sU.get(UU)
+    }
+    const DU = cU
+  },
+  40174: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => dU,
+      f: () => cU,
+      h: () => HU
+    });
+    var EU = aU(40166);
+
+    function cU(UU) {
+      return new Date(UU).toLocaleString(void 0, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      })
+    }
+
+    function XU(UU) {
+      const pU = new Date(UU);
+      return pU.toDateString() === (new Date).toDateString() ? pU.toLocaleTimeString(void 0, {
+        timeStyle: "short"
+      }) : cU(UU)
+    }
+
+    function dU(UU, pU) {
+      switch (pU.reason) {
+        case "notYetRedeemable":
+          return UU("giftCardRedeem:notYetRedeemable", {
+            time: cU(pU.redeemableAt)
+          });
+        case "verifyHuman":
+          return UU("accountRecovery:verifyHuman");
+        case "tooFast":
+          return UU(EU.j);
+        case "rateLimited":
+        case "dailyLimit":
+          return UU(`giftCardRedeem:${pU.reason}`, {
+            time: XU(pU.retryAt)
+          });
+        case "invalid":
+        case "loginRequired":
+        case "notEligible":
+        case "unavailable":
+        case "failed":
+          return UU(`giftCardRedeem:${pU.reason}`)
+      }
+    }
+
+    function HU(UU) {
+      return "invalid" === UU.reason || "notYetRedeemable" === UU.reason
+    }
+  },
+  40449: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU
+    });
+    var EU = aU(1455);
+
+    function cU(UU) {
+      let {
+        title: pU
+      } = UU;
+      return (0, EU.jsx)("h2", {
+        className: "StoreSectionDivider",
+        children: (0, EU.jsx)("span", {
+          className: "StoreSectionDividerTitle",
+          children: pU
+        })
+      })
+    }
+  },
+  40578: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU
+    });
+    var EU = aU(5157),
+      cU = aU(1609),
+      XU = aU(5155),
+      dU = aU(2018),
+      HU = aU(1455);
+
+    function sU(UU) {
+      let {
+        text: pU,
+        shareLabel: aU
+      } = UU;
+      const {
+        t: sU
+      } = (0, cU.J)(), [hU, DU] = (0, XU.l)(), vU = void 0 !== aU && (0, XU.f)();
+      return (0, HU.jsxs)("div", {
+        className: "CopyTextRow",
+        children: [(0, HU.jsx)("div", {
+          className: "CopyTextRowText",
+          children: pU
+        }), (0, HU.jsx)(dU.c, {
+          className: "CopyTextRowButton",
+          onClick: () => {
+            vU ? (0, XU.j)(pU, {
+              useShareSheet: !0,
+              onOutcome: UU => {
+                "copied" === UU && DU()
+              }
+            }) : (0, EU.h)(pU).then(DU, (UU => {
+              console.error("Failed to copy text:", UU)
+            }))
+          },
+          disabled: hU,
+          children: hU ? sU("general:copied") : vU ? aU : sU("general:copy")
+        })]
+      })
+    }
+  },
+  40545: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
+    });
+    var EU = aU(76);
+
+    function cU(UU, pU) {
+      (0, EU.useLayoutEffect)((() => {
+        if (!pU) return;
+        const aU = document.documentElement.classList;
+        return aU.add(UU), () => {
+          aU.remove(UU)
+        }
+      }), [UU, pU])
+    }
+  },
+  40166: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => cU,
+      i: () => EU,
+      j: () => XU,
+      k: () => HU,
+      m: () => dU
+    });
+    const EU = "/index/gift-cards/redeem",
+      cU = "/index/gift-cards/purchased",
+      XU = "giftCardRedeem:tooFast";
+
+    function dU(UU) {
+      return "notRequired" !== (null === UU || void 0 === UU ? void 0 : UU.cancellationWaiver)
+    }
+    const HU = {
+      cancellationWaiver: "1"
+    }
+  },
+  40178: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      e: () => HU,
+      h: () => dU
+    });
+    const EU = "0123456789ABCDEFGHJKMNPQRSTVWXYZ",
+      cU = 16,
+      XU = 4;
+
+    function dU(UU) {
+      const pU = UU.toUpperCase().replace(/[\s-]/g, "").replace(/O/g, "0").replace(/[IL]/g, "1");
+      if (pU.length !== cU) return null;
+      for (const aU of pU)
+        if (!EU.includes(aU)) return null;
+      return pU
+    }
+
+    function HU(UU) {
+      const pU = [];
+      for (let aU = 0; aU < UU.length; aU += XU) pU.push(UU.slice(aU, aU + XU));
+      return pU.join("-")
+    }
+  },
+  43717: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

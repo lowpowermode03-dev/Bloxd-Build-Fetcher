@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  66370: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      default: () => cD
+  66784: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      default: () => EU
     });
-    const cD = function(DD, ED, aD) {
-      let cD;
+    const EU = function(UU, pU, aU) {
+      let EU;
       return {
-        onCreate: DD => {
-          cD = DD
+        onCreate: UU => {
+          EU = UU
         },
-        onPlayerAltAction: (DD, ED, aD, mD, kD, TD) => {
-          TD && "Mesh" === cD.getEntityType(TD) && ("Permanent Upgrades" === cD.getEntityName(TD) ? cD.openShop(DD, !1, "Upgrades") : "Items" === cD.getEntityName(TD) ? cD.openShop(DD, !1, "Items") : "Prestige" === cD.getEntityName(TD) && cD.openShop(DD, !1, "Prestige"))
+        onPlayerAltAction: (UU, pU, aU, cU, XU, dU) => {
+          dU && "Mesh" === EU.getEntityType(dU) && ("Permanent Upgrades" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Upgrades") : "Items" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Items") : "Prestige" === EU.getEntityName(dU) && EU.openShop(UU, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

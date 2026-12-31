@@ -1,176 +1,180 @@
 export const id = 383;
 export const ids = [383];
 export const modules = {
-  55566: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      _TGATextureLoader: () => gm
+  56231: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      _HDRTextureLoader: () => AU
     });
-    var am = Qm(43756);
-
-    function Xm(mm) {
-      let xm = 0;
-      return {
-        id_length: mm[xm++],
-        colormap_type: mm[xm++],
-        image_type: mm[xm++],
-        colormap_index: mm[xm++] | mm[xm++] << 8,
-        colormap_length: mm[xm++] | mm[xm++] << 8,
-        colormap_size: mm[xm++],
-        origin: [mm[xm++] | mm[xm++] << 8, mm[xm++] | mm[xm++] << 8],
-        width: mm[xm++] | mm[xm++] << 8,
-        height: mm[xm++] | mm[xm++] << 8,
-        pixel_size: mm[xm++],
-        flags: mm[17]
+    var EU = aU(44459);
+    class cU {
+      static ConvertPanoramaToCubemap(UU, pU, aU, EU) {
+        let cU, XU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          dU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!UU) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (UU.length != pU * aU * 3) {
+          if (UU.length != pU * aU * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          cU = 4
+        } else cU = 3;
+        return {
+          front: this.CreateCubemapTexture(EU, this.FACE_FRONT, UU, pU, aU, XU, dU, cU),
+          back: this.CreateCubemapTexture(EU, this.FACE_BACK, UU, pU, aU, XU, dU, cU),
+          left: this.CreateCubemapTexture(EU, this.FACE_LEFT, UU, pU, aU, XU, dU, cU),
+          right: this.CreateCubemapTexture(EU, this.FACE_RIGHT, UU, pU, aU, XU, dU, cU),
+          up: this.CreateCubemapTexture(EU, this.FACE_UP, UU, pU, aU, XU, dU, cU),
+          down: this.CreateCubemapTexture(EU, this.FACE_DOWN, UU, pU, aU, XU, dU, cU),
+          size: EU,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(UU, pU, aU, EU, cU, XU, dU, HU) {
+        const sU = new ArrayBuffer(UU * UU * 4 * 3),
+          hU = new Float32Array(sU),
+          DU = XU ? Math.max(1, Math.round(EU / 4 / UU)) : 1,
+          vU = 1 / DU,
+          AU = vU * vU,
+          nU = pU[1].subtract(pU[0]).scale(vU / UU),
+          MU = pU[3].subtract(pU[2]).scale(vU / UU),
+          KU = 1 / UU;
+        let VU = 0;
+        for (let bU = 0; bU < UU; bU++)
+          for (let XU = 0; XU < DU; XU++) {
+            let XU = pU[0],
+              sU = pU[2];
+            for (let pU = 0; pU < UU; pU++)
+              for (let vU = 0; vU < DU; vU++) {
+                const DU = sU.subtract(XU).scale(VU).add(XU);
+                DU.normalize();
+                const vU = this.CalcProjectionSpherical(DU, aU, EU, cU, HU, dU);
+                hU[bU * UU * 3 + 3 * pU + 0] += vU.r * AU, hU[bU * UU * 3 + 3 * pU + 1] += vU.g * AU, hU[bU * UU * 3 + 3 * pU + 2] += vU.b * AU, XU = XU.add(nU), sU = sU.add(MU)
+              }
+            VU += KU * vU
+          }
+        return hU
+      }
+      static CalcProjectionSpherical(UU, pU, aU, EU, cU, XU) {
+        let dU = Math.atan2(UU.z, UU.x);
+        const HU = Math.acos(UU.y);
+        for (; dU < -Math.PI;) dU += 2 * Math.PI;
+        for (; dU > Math.PI;) dU -= 2 * Math.PI;
+        let sU = dU / Math.PI;
+        const hU = HU / Math.PI;
+        sU = .5 * sU + .5;
+        let DU = Math.round(sU * aU);
+        DU < 0 ? DU = 0 : DU >= aU && (DU = aU - 1);
+        let vU = Math.round(hU * EU);
+        vU < 0 ? vU = 0 : vU >= EU && (vU = EU - 1);
+        const AU = XU ? EU - vU - 1 : vU;
+        return {
+          r: pU[AU * aU * cU + DU * cU + 0],
+          g: pU[AU * aU * cU + DU * cU + 1],
+          b: pU[AU * aU * cU + DU * cU + 2]
+        }
       }
     }
 
-    function Om(mm, xm) {
-      if (xm.length < 19) return void am.c.Error("Unable to load TGA file - Not enough data to contain header");
-      let Qm = 18;
-      const Om = Xm(xm);
-      if (Om.id_length + Qm > xm.length) return void am.c.Error("Unable to load TGA file - Not enough data");
-      Qm += Om.id_length;
-      let gm, Ym = !1,
-        cm = !1,
-        Km = !1;
-      switch (Om.image_type) {
-        case 9:
-          Ym = !0;
-        case 1:
-          cm = !0;
-          break;
-        case 10:
-          Ym = !0;
-        case 2:
-          break;
-        case 11:
-          Ym = !0;
-        case 3:
-          Km = !0
-      }
-      const ym = Om.pixel_size >> 3,
-        em = Om.width * Om.height * ym;
-      let Fm, bm, Vm, Dm, um, Pm, tm;
-      if (cm && (Fm = xm.subarray(Qm, Qm += Om.colormap_length * (Om.colormap_size >> 3))), Ym) {
-        let mm, am, Xm;
-        gm = new Uint8Array(em);
-        let Om = 0;
-        const nm = new Uint8Array(ym);
-        for (; Qm < em && Om < em;)
-          if (mm = xm[Qm++], am = 1 + (127 & mm), 128 & mm) {
-            for (Xm = 0; Xm < ym; ++Xm) nm[Xm] = xm[Qm++];
-            for (Xm = 0; Xm < am; ++Xm) gm.set(nm, Om + Xm * ym);
-            Om += ym * am
-          } else {
-            for (am *= ym, Xm = 0; Xm < am; ++Xm) gm[Om + Xm] = xm[Qm++];
-            Om += am
-          }
-      } else gm = xm.subarray(Qm, Qm + (cm ? Om.width * Om.height : em));
-      switch ((48 & Om.flags) >> 4) {
-        default:
-        case 2:
-          bm = 0, Dm = 1, tm = Om.width, Vm = 0, um = 1, Pm = Om.height;
-          break;
-        case 0:
-          bm = 0, Dm = 1, tm = Om.width, Vm = Om.height - 1, um = -1, Pm = -1;
-          break;
-        case 3:
-          bm = Om.width - 1, Dm = -1, tm = -1, Vm = 0, um = 1, Pm = Om.height;
-          break;
-        case 1:
-          bm = Om.width - 1, Dm = -1, tm = -1, Vm = Om.height - 1, um = -1, Pm = -1
-      }
-      const Jm = "_getImageData" + (Km ? "Grey" : "") + Om.pixel_size + "bits",
-        Am = nm[Jm](Om, Fm, gm, Vm, um, Pm, bm, Dm, tm);
-      mm.mD()._uploadDataToTextureDirectly(mm, Am)
+    function XU(UU, pU) {
+      return pU > 1023 ? UU * Math.pow(2, 1023) * Math.pow(2, pU - 1023) : pU < -1074 ? UU * Math.pow(2, -1074) * Math.pow(2, pU + 1074) : UU * Math.pow(2, pU)
     }
-    const nm = {
-      GetTGAHeader: Xm,
-      UploadContent: Om,
-      _getImageData8bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = xm,
-          ym = mm.width,
-          em = mm.height;
-        let Fm, bm, Vm, Dm = 0;
-        const um = new Uint8Array(ym * em * 4);
-        for (Vm = am; Vm !== Om; Vm += Xm)
-          for (bm = nm; bm !== Ym; bm += gm, Dm++) Fm = cm[Dm], um[4 * (bm + ym * Vm) + 3] = 255, um[4 * (bm + ym * Vm) + 2] = Km[3 * Fm + 0], um[4 * (bm + ym * Vm) + 1] = Km[3 * Fm + 1], um[4 * (bm + ym * Vm) + 0] = Km[3 * Fm + 2];
-        return um
-      },
-      _getImageData16bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = mm.width,
-          ym = mm.height;
-        let em, Fm, bm, Vm = 0;
-        const Dm = new Uint8Array(Km * ym * 4);
-        for (bm = am; bm !== Om; bm += Xm)
-          for (Fm = nm; Fm !== Ym; Fm += gm, Vm += 2) {
-            em = cm[Vm + 0] + (cm[Vm + 1] << 8);
-            const mm = 255 * ((31744 & em) >> 10) / 31 | 0,
-              xm = 255 * ((992 & em) >> 5) / 31 | 0,
-              Qm = 255 * (31 & em) / 31 | 0;
-            Dm[4 * (Fm + Km * bm) + 0] = mm, Dm[4 * (Fm + Km * bm) + 1] = xm, Dm[4 * (Fm + Km * bm) + 2] = Qm, Dm[4 * (Fm + Km * bm) + 3] = 32768 & em ? 0 : 255
-          }
-        return Dm
-      },
-      _getImageData24bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = mm.width,
-          ym = mm.height;
-        let em, Fm, bm = 0;
-        const Vm = new Uint8Array(Km * ym * 4);
-        for (Fm = am; Fm !== Om; Fm += Xm)
-          for (em = nm; em !== Ym; em += gm, bm += 3) Vm[4 * (em + Km * Fm) + 3] = 255, Vm[4 * (em + Km * Fm) + 2] = cm[bm + 0], Vm[4 * (em + Km * Fm) + 1] = cm[bm + 1], Vm[4 * (em + Km * Fm) + 0] = cm[bm + 2];
-        return Vm
-      },
-      _getImageData32bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = mm.width,
-          ym = mm.height;
-        let em, Fm, bm = 0;
-        const Vm = new Uint8Array(Km * ym * 4);
-        for (Fm = am; Fm !== Om; Fm += Xm)
-          for (em = nm; em !== Ym; em += gm, bm += 4) Vm[4 * (em + Km * Fm) + 2] = cm[bm + 0], Vm[4 * (em + Km * Fm) + 1] = cm[bm + 1], Vm[4 * (em + Km * Fm) + 0] = cm[bm + 2], Vm[4 * (em + Km * Fm) + 3] = cm[bm + 3];
-        return Vm
-      },
-      _getImageDataGrey8bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = mm.width,
-          ym = mm.height;
-        let em, Fm, bm, Vm = 0;
-        const Dm = new Uint8Array(Km * ym * 4);
-        for (bm = am; bm !== Om; bm += Xm)
-          for (Fm = nm; Fm !== Ym; Fm += gm, Vm++) em = cm[Vm], Dm[4 * (Fm + Km * bm) + 0] = em, Dm[4 * (Fm + Km * bm) + 1] = em, Dm[4 * (Fm + Km * bm) + 2] = em, Dm[4 * (Fm + Km * bm) + 3] = 255;
-        return Dm
-      },
-      _getImageDataGrey16bits: function(mm, xm, Qm, am, Xm, Om, nm, gm, Ym) {
-        const cm = Qm,
-          Km = mm.width,
-          ym = mm.height;
-        let em, Fm, bm = 0;
-        const Vm = new Uint8Array(Km * ym * 4);
-        for (Fm = am; Fm !== Om; Fm += Xm)
-          for (em = nm; em !== Ym; em += gm, bm += 2) Vm[4 * (em + Km * Fm) + 0] = cm[bm + 0], Vm[4 * (em + Km * Fm) + 1] = cm[bm + 0], Vm[4 * (em + Km * Fm) + 2] = cm[bm + 0], Vm[4 * (em + Km * Fm) + 3] = cm[bm + 1];
-        return Vm
+
+    function dU(UU, pU, aU, EU, cU, dU) {
+      cU > 0 ? (cU = XU(1, cU - 136), UU[dU + 0] = pU * cU, UU[dU + 1] = aU * cU, UU[dU + 2] = EU * cU) : (UU[dU + 0] = 0, UU[dU + 1] = 0, UU[dU + 2] = 0)
+    }
+
+    function HU(UU, pU) {
+      let aU, EU = "";
+      for (let cU = pU; cU < UU.length - pU && (aU = String.fromCharCode(UU[cU]), "\n" != aU); cU++) EU += aU;
+      return EU
+    }
+
+    function sU(UU) {
+      let pU = HU(UU, 0);
+      if ("#" != pU[0] || "?" != pU[1]) throw "Bad HDR Format.";
+      let aU = !1,
+        EU = !1,
+        cU = 0;
+      do {
+        cU += pU.length + 1, pU = HU(UU, cU), "FORMAT=32-bit_rle_rgbe" == pU ? EU = !0 : 0 == pU.length && (aU = !0)
+      } while (!aU);
+      if (!EU) throw "HDR Bad header format, unsupported FORMAT";
+      cU += pU.length + 1, pU = HU(UU, cU);
+      const XU = /^-Y (.*) \+X (.*)$/g.exec(pU);
+      if (!XU || XU.length < 3) throw "HDR Bad header format, no size";
+      const dU = parseInt(XU[2]),
+        sU = parseInt(XU[1]);
+      if (dU < 8 || dU > 32767) throw "HDR Bad header format, unsupported size";
+      return cU += pU.length + 1, {
+        height: sU,
+        width: dU,
+        dataPosition: cU
       }
-    };
-    class gm {
+    }
+
+    function hU(UU, pU) {
+      return DU(UU, pU)
+    }
+
+    function DU(UU, pU) {
+      let aU = pU.height;
+      const EU = pU.width;
+      let cU, XU, HU, sU, hU, DU, AU, nU, MU = pU.dataPosition;
+      const KU = new ArrayBuffer(4 * EU),
+        VU = new Uint8Array(KU),
+        bU = new ArrayBuffer(pU.width * pU.height * 4 * 3),
+        CU = new Float32Array(bU);
+      for (; aU > 0;) {
+        if (cU = UU[MU++], XU = UU[MU++], HU = UU[MU++], sU = UU[MU++], 2 != cU || 2 != XU || 128 & HU || pU.width < 8 || pU.width > 32767) return vU(UU, pU);
+        if ((HU << 8 | sU) != EU) throw "HDR Bad header format, wrong scan line width";
+        for (DU = 0, nU = 0; nU < 4; nU++)
+          for (AU = (nU + 1) * EU; DU < AU;)
+            if (cU = UU[MU++], XU = UU[MU++], cU > 128) {
+              if (hU = cU - 128, 0 == hU || hU > AU - DU) throw "HDR Bad Format, bad scanline data (run)";
+              for (; hU-- > 0;) VU[DU++] = XU
+            } else {
+              if (hU = cU, 0 == hU || hU > AU - DU) throw "HDR Bad Format, bad scanline data (non-run)";
+              if (VU[DU++] = XU, --hU > 0)
+                for (let pU = 0; pU < hU; pU++) VU[DU++] = UU[MU++]
+            } for (nU = 0; nU < EU; nU++) cU = VU[nU], XU = VU[nU + EU], HU = VU[nU + 2 * EU], sU = VU[nU + 3 * EU], dU(CU, cU, XU, HU, sU, (pU.height - aU) * EU * 3 + 3 * nU);
+        aU--
+      }
+      return CU
+    }
+
+    function vU(UU, pU) {
+      let aU = pU.height;
+      const EU = pU.width;
+      let cU, XU, HU, sU, hU, DU = pU.dataPosition;
+      const vU = new ArrayBuffer(pU.width * pU.height * 4 * 3),
+        AU = new Float32Array(vU);
+      for (; aU > 0;) {
+        for (hU = 0; hU < pU.width; hU++) cU = UU[DU++], XU = UU[DU++], HU = UU[DU++], sU = UU[DU++], dU(AU, cU, XU, HU, sU, (pU.height - aU) * EU * 3 + 3 * hU);
+        aU--
+      }
+      return AU
+    }
+    cU.FACE_LEFT = [new EU.t(-1, -1, -1), new EU.t(1, -1, -1), new EU.t(-1, 1, -1), new EU.t(1, 1, -1)], cU.FACE_RIGHT = [new EU.t(1, -1, 1), new EU.t(-1, -1, 1), new EU.t(1, 1, 1), new EU.t(-1, 1, 1)], cU.FACE_FRONT = [new EU.t(1, -1, -1), new EU.t(1, -1, 1), new EU.t(1, 1, -1), new EU.t(1, 1, 1)], cU.FACE_BACK = [new EU.t(-1, -1, 1), new EU.t(-1, -1, -1), new EU.t(-1, 1, 1), new EU.t(-1, 1, -1)], cU.FACE_DOWN = [new EU.t(1, 1, -1), new EU.t(1, 1, 1), new EU.t(-1, 1, -1), new EU.t(-1, 1, 1)], cU.FACE_UP = [new EU.t(-1, -1, -1), new EU.t(-1, -1, 1), new EU.t(1, -1, -1), new EU.t(1, -1, 1)];
+    class AU {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".env not supported in Cube."
+        throw ".hdr not supported in Cube."
       }
-      loadData(mm, xm, Qm) {
-        const am = new Uint8Array(mm.buffer, mm.byteOffset, mm.byteLength),
-          nm = Xm(am);
-        Qm(nm.width, nm.height, xm.generateMipMaps, !1, (() => {
-          Om(xm, am)
+      loadData(UU, pU, aU) {
+        const EU = new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength),
+          cU = sU(EU),
+          XU = hU(EU, cU),
+          dU = cU.width * cU.height,
+          HU = new Float32Array(4 * dU);
+        for (let sU = 0; sU < dU; sU += 1) HU[4 * sU] = XU[3 * sU], HU[4 * sU + 1] = XU[3 * sU + 1], HU[4 * sU + 2] = XU[3 * sU + 2], HU[4 * sU + 3] = 1;
+        aU(cU.width, cU.height, pU.generateMipMaps, !1, (() => {
+          const UU = pU.KV();
+          pU.type = 1, pU.format = 5, pU._gammaSpace = !1, UU._uploadDataToTextureDirectly(pU, HU)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);

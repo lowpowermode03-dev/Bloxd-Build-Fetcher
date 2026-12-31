@@ -1,107 +1,107 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  44034: (DD, ED, aD) => {
-    var cD = aD(44040);
+  44266: (UU, pU, aU) => {
+    var EU = aU(44272);
 
-    function mD(DD) {
-      for (var ED, aD, mD = 0, kD = DD.length, TD = 0; TD < DD.length;) {
-        for (ED = DD[TD], aD = 0; TD < kD && DD[TD] === ED;) ++TD, ++aD;
-        mD += cD.log2(aD) / 7 | 0, mD += cD.log2(ED >>> 0) / 7 | 0, mD += 2
+    function cU(UU) {
+      for (var pU, aU, cU = 0, XU = UU.length, dU = 0; dU < UU.length;) {
+        for (pU = UU[dU], aU = 0; dU < XU && UU[dU] === pU;) ++dU, ++aU;
+        cU += EU.log2(aU) / 7 | 0, cU += EU.log2(pU >>> 0) / 7 | 0, cU += 2
       }
-      return mD
+      return cU
     }
-    ED.size = mD, ED.encode = function(DD, ED) {
-      ED || (ED = new Uint8Array(mD(DD)));
-      for (var aD, cD, kD = 0, TD = ED.length, vD = 0; vD < DD.length;) {
-        for (aD = DD[vD], cD = 0; vD < DD.length && DD[vD] === aD;) ++vD, ++cD;
-        for (; kD < TD && cD >= 128;) ED[kD++] = 128 + (127 & cD), cD >>>= 7;
-        if (kD >= TD) throw new Error("RLE buffer overflow");
-        for (ED[kD++] = cD, aD >>>= 0; kD < TD && aD >= 128;) ED[kD++] = 128 + (127 & aD), aD >>>= 7;
-        if (kD >= TD) throw new Error("RLE buffer overflow");
-        ED[kD++] = aD
+    pU.size = cU, pU.encode = function(UU, pU) {
+      pU || (pU = new Uint8Array(cU(UU)));
+      for (var aU, EU, XU = 0, dU = pU.length, HU = 0; HU < UU.length;) {
+        for (aU = UU[HU], EU = 0; HU < UU.length && UU[HU] === aU;) ++HU, ++EU;
+        for (; XU < dU && EU >= 128;) pU[XU++] = 128 + (127 & EU), EU >>>= 7;
+        if (XU >= dU) throw new Error("RLE buffer overflow");
+        for (pU[XU++] = EU, aU >>>= 0; XU < dU && aU >= 128;) pU[XU++] = 128 + (127 & aU), aU >>>= 7;
+        if (XU >= dU) throw new Error("RLE buffer overflow");
+        pU[XU++] = aU
       }
-      return ED
-    }, ED.decode = function(DD, ED) {
-      for (var aD, cD, mD, kD, TD = ED.length, vD = DD.length, nD = 0, sD = 0; sD < vD;) {
-        for (aD = 0, cD = 0; sD < vD && DD[sD] >= 128;) aD += (127 & DD[sD++]) << cD, cD += 7;
-        if (aD += DD[sD++] << cD, sD >= vD) throw new Error("RLE buffer underrun");
-        if (nD + aD > TD) throw new Error("Chunk buffer overflow");
-        for (mD = 0, cD = 0; sD < vD && DD[sD] >= 128;) mD += (127 & DD[sD++]) << cD, cD += 7;
-        if (sD >= vD) throw new Error("RLE buffer underrun");
-        for (mD += DD[sD++] << cD, kD = 0; kD < aD; ++kD) ED[nD++] = mD
+      return pU
+    }, pU.decode = function(UU, pU) {
+      for (var aU, EU, cU, XU, dU = pU.length, HU = UU.length, sU = 0, hU = 0; hU < HU;) {
+        for (aU = 0, EU = 0; hU < HU && UU[hU] >= 128;) aU += (127 & UU[hU++]) << EU, EU += 7;
+        if (aU += UU[hU++] << EU, hU >= HU) throw new Error("RLE buffer underrun");
+        if (sU + aU > dU) throw new Error("Chunk buffer overflow");
+        for (cU = 0, EU = 0; hU < HU && UU[hU] >= 128;) cU += (127 & UU[hU++]) << EU, EU += 7;
+        if (hU >= HU) throw new Error("RLE buffer underrun");
+        for (cU += UU[hU++] << EU, XU = 0; XU < aU; ++XU) pU[sU++] = cU
       }
-      return ED
+      return pU
     }
   },
-  44040: (DD, ED) => {
-    function aD(DD) {
-      var ED = 32;
-      return (DD &= -DD) && ED--, 65535 & DD && (ED -= 16), 16711935 & DD && (ED -= 8), 252645135 & DD && (ED -= 4), 858993459 & DD && (ED -= 2), 1431655765 & DD && (ED -= 1), ED
+  44272: (UU, pU) => {
+    function aU(UU) {
+      var pU = 32;
+      return (UU &= -UU) && pU--, 65535 & UU && (pU -= 16), 16711935 & UU && (pU -= 8), 252645135 & UU && (pU -= 4), 858993459 & UU && (pU -= 2), 1431655765 & UU && (pU -= 1), pU
     }
-    ED.INT_BITS = 32, ED.INT_MAX = 2147483647, ED.INT_MIN = -1 << 31, ED.sign = function(DD) {
-      return (DD > 0) - (DD < 0)
-    }, ED.abs = function(DD) {
-      var ED = DD >> 31;
-      return (DD ^ ED) - ED
-    }, ED.min = function(DD, ED) {
-      return ED ^ (DD ^ ED) & -(DD < ED)
-    }, ED.max = function(DD, ED) {
-      return DD ^ (DD ^ ED) & -(DD < ED)
-    }, ED.isPow2 = function(DD) {
-      return !(DD & DD - 1) && !!DD
-    }, ED.log2 = function(DD) {
-      var ED, aD;
-      return ED = (DD > 65535) << 4, ED |= aD = ((DD >>>= ED) > 255) << 3, ED |= aD = ((DD >>>= aD) > 15) << 2, (ED |= aD = ((DD >>>= aD) > 3) << 1) | (DD >>>= aD) >> 1
-    }, ED.log10 = function(DD) {
-      return DD >= 1e9 ? 9 : DD >= 1e8 ? 8 : DD >= 1e7 ? 7 : DD >= 1e6 ? 6 : DD >= 1e5 ? 5 : DD >= 1e4 ? 4 : DD >= 1e3 ? 3 : DD >= 100 ? 2 : DD >= 10 ? 1 : 0
-    }, ED.popCount = function(DD) {
-      return 16843009 * ((DD = (858993459 & (DD -= DD >>> 1 & 1431655765)) + (DD >>> 2 & 858993459)) + (DD >>> 4) & 252645135) >>> 24
-    }, ED.countTrailingZeros = aD, ED.nextPow2 = function(DD) {
-      return DD += 0 === DD, --DD, DD |= DD >>> 1, DD |= DD >>> 2, DD |= DD >>> 4, DD |= DD >>> 8, (DD |= DD >>> 16) + 1
-    }, ED.prevPow2 = function(DD) {
-      return DD |= DD >>> 1, DD |= DD >>> 2, DD |= DD >>> 4, DD |= DD >>> 8, (DD |= DD >>> 16) - (DD >>> 1)
-    }, ED.parity = function(DD) {
-      return DD ^= DD >>> 16, DD ^= DD >>> 8, DD ^= DD >>> 4, 27030 >>> (DD &= 15) & 1
+    pU.INT_BITS = 32, pU.INT_MAX = 2147483647, pU.INT_MIN = -1 << 31, pU.sign = function(UU) {
+      return (UU > 0) - (UU < 0)
+    }, pU.abs = function(UU) {
+      var pU = UU >> 31;
+      return (UU ^ pU) - pU
+    }, pU.min = function(UU, pU) {
+      return pU ^ (UU ^ pU) & -(UU < pU)
+    }, pU.max = function(UU, pU) {
+      return UU ^ (UU ^ pU) & -(UU < pU)
+    }, pU.isPow2 = function(UU) {
+      return !(UU & UU - 1) && !!UU
+    }, pU.log2 = function(UU) {
+      var pU, aU;
+      return pU = (UU > 65535) << 4, pU |= aU = ((UU >>>= pU) > 255) << 3, pU |= aU = ((UU >>>= aU) > 15) << 2, (pU |= aU = ((UU >>>= aU) > 3) << 1) | (UU >>>= aU) >> 1
+    }, pU.log10 = function(UU) {
+      return UU >= 1e9 ? 9 : UU >= 1e8 ? 8 : UU >= 1e7 ? 7 : UU >= 1e6 ? 6 : UU >= 1e5 ? 5 : UU >= 1e4 ? 4 : UU >= 1e3 ? 3 : UU >= 100 ? 2 : UU >= 10 ? 1 : 0
+    }, pU.popCount = function(UU) {
+      return 16843009 * ((UU = (858993459 & (UU -= UU >>> 1 & 1431655765)) + (UU >>> 2 & 858993459)) + (UU >>> 4) & 252645135) >>> 24
+    }, pU.countTrailingZeros = aU, pU.nextPow2 = function(UU) {
+      return UU += 0 === UU, --UU, UU |= UU >>> 1, UU |= UU >>> 2, UU |= UU >>> 4, UU |= UU >>> 8, (UU |= UU >>> 16) + 1
+    }, pU.prevPow2 = function(UU) {
+      return UU |= UU >>> 1, UU |= UU >>> 2, UU |= UU >>> 4, UU |= UU >>> 8, (UU |= UU >>> 16) - (UU >>> 1)
+    }, pU.parity = function(UU) {
+      return UU ^= UU >>> 16, UU ^= UU >>> 8, UU ^= UU >>> 4, 27030 >>> (UU &= 15) & 1
     };
-    var cD = new Array(256);
-    ! function(DD) {
-      for (var ED = 0; ED < 256; ++ED) {
-        var aD = ED,
-          cD = ED,
-          mD = 7;
-        for (aD >>>= 1; aD; aD >>>= 1) cD <<= 1, cD |= 1 & aD, --mD;
-        DD[ED] = cD << mD & 255
+    var EU = new Array(256);
+    ! function(UU) {
+      for (var pU = 0; pU < 256; ++pU) {
+        var aU = pU,
+          EU = pU,
+          cU = 7;
+        for (aU >>>= 1; aU; aU >>>= 1) EU <<= 1, EU |= 1 & aU, --cU;
+        UU[pU] = EU << cU & 255
       }
-    }(cD), ED.reverse = function(DD) {
-      return cD[255 & DD] << 24 | cD[DD >>> 8 & 255] << 16 | cD[DD >>> 16 & 255] << 8 | cD[DD >>> 24 & 255]
-    }, ED.interleave2 = function(DD, ED) {
-      return (DD = 1431655765 & ((DD = 858993459 & ((DD = 252645135 & ((DD = 16711935 & ((DD &= 65535) | DD << 8)) | DD << 4)) | DD << 2)) | DD << 1)) | (ED = 1431655765 & ((ED = 858993459 & ((ED = 252645135 & ((ED = 16711935 & ((ED &= 65535) | ED << 8)) | ED << 4)) | ED << 2)) | ED << 1)) << 1
-    }, ED.deinterleave2 = function(DD, ED) {
-      return (DD = 65535 & ((DD = 16711935 & ((DD = 252645135 & ((DD = 858993459 & ((DD = DD >>> ED & 1431655765) | DD >>> 1)) | DD >>> 2)) | DD >>> 4)) | DD >>> 16)) << 16 >> 16
-    }, ED.interleave3 = function(DD, ED, aD) {
-      return DD = 1227133513 & ((DD = 3272356035 & ((DD = 251719695 & ((DD = 4278190335 & ((DD &= 1023) | DD << 16)) | DD << 8)) | DD << 4)) | DD << 2), (DD |= (ED = 1227133513 & ((ED = 3272356035 & ((ED = 251719695 & ((ED = 4278190335 & ((ED &= 1023) | ED << 16)) | ED << 8)) | ED << 4)) | ED << 2)) << 1) | (aD = 1227133513 & ((aD = 3272356035 & ((aD = 251719695 & ((aD = 4278190335 & ((aD &= 1023) | aD << 16)) | aD << 8)) | aD << 4)) | aD << 2)) << 2
-    }, ED.deinterleave3 = function(DD, ED) {
-      return (DD = 1023 & ((DD = 4278190335 & ((DD = 251719695 & ((DD = 3272356035 & ((DD = DD >>> ED & 1227133513) | DD >>> 2)) | DD >>> 4)) | DD >>> 8)) | DD >>> 16)) << 22 >> 22
-    }, ED.nextCombination = function(DD) {
-      var ED = DD | DD - 1;
-      return ED + 1 | (~ED & -~ED) - 1 >>> aD(DD) + 1
+    }(EU), pU.reverse = function(UU) {
+      return EU[255 & UU] << 24 | EU[UU >>> 8 & 255] << 16 | EU[UU >>> 16 & 255] << 8 | EU[UU >>> 24 & 255]
+    }, pU.interleave2 = function(UU, pU) {
+      return (UU = 1431655765 & ((UU = 858993459 & ((UU = 252645135 & ((UU = 16711935 & ((UU &= 65535) | UU << 8)) | UU << 4)) | UU << 2)) | UU << 1)) | (pU = 1431655765 & ((pU = 858993459 & ((pU = 252645135 & ((pU = 16711935 & ((pU &= 65535) | pU << 8)) | pU << 4)) | pU << 2)) | pU << 1)) << 1
+    }, pU.deinterleave2 = function(UU, pU) {
+      return (UU = 65535 & ((UU = 16711935 & ((UU = 252645135 & ((UU = 858993459 & ((UU = UU >>> pU & 1431655765) | UU >>> 1)) | UU >>> 2)) | UU >>> 4)) | UU >>> 16)) << 16 >> 16
+    }, pU.interleave3 = function(UU, pU, aU) {
+      return UU = 1227133513 & ((UU = 3272356035 & ((UU = 251719695 & ((UU = 4278190335 & ((UU &= 1023) | UU << 16)) | UU << 8)) | UU << 4)) | UU << 2), (UU |= (pU = 1227133513 & ((pU = 3272356035 & ((pU = 251719695 & ((pU = 4278190335 & ((pU &= 1023) | pU << 16)) | pU << 8)) | pU << 4)) | pU << 2)) << 1) | (aU = 1227133513 & ((aU = 3272356035 & ((aU = 251719695 & ((aU = 4278190335 & ((aU &= 1023) | aU << 16)) | aU << 8)) | aU << 4)) | aU << 2)) << 2
+    }, pU.deinterleave3 = function(UU, pU) {
+      return (UU = 1023 & ((UU = 4278190335 & ((UU = 251719695 & ((UU = 3272356035 & ((UU = UU >>> pU & 1227133513) | UU >>> 2)) | UU >>> 4)) | UU >>> 8)) | UU >>> 16)) << 22 >> 22
+    }, pU.nextCombination = function(UU) {
+      var pU = UU | UU - 1;
+      return pU + 1 | (~pU & -~pU) - 1 >>> aU(UU) + 1
     }
   },
-  44027: (DD, ED, aD) => {
-    aD.r(ED), aD.d(ED, {
-      emptyColumnHeight: () => bD,
-      loadHeatmapSchematic: () => WD,
-      readSchematicBlocks: () => wD
+  44258: (UU, pU, aU) => {
+    aU.r(pU), aU.d(pU, {
+      emptyColumnHeight: () => rU,
+      loadHeatmapSchematic: () => TU,
+      readSchematicBlocks: () => fU
     });
-    var cD = aD(4208),
-      mD = aD.n(cD),
-      kD = aD(4174),
-      TD = aD(44034),
-      vD = aD(879),
-      nD = aD(10504),
-      sD = aD(44046);
-    const ID = [{
+    var EU = aU(4293),
+      cU = aU.n(EU),
+      XU = aU(4260),
+      dU = aU(44266),
+      HU = aU(951),
+      sU = aU(10610),
+      hU = aU(44279);
+    const DU = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      uD = [{
+      vU = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: ID
+          fields: DU
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: ID
+          fields: DU
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...ID, {
+            fields: [...DU, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      yD = mD().Type.forSchema({
+      AU = cU().Type.forSchema({
         type: "record",
-        fields: uD
+        fields: vU
       }),
-      SD = mD().Type.forSchema({
+      nU = cU().Type.forSchema({
         type: "record",
-        fields: [...uD, {
+        fields: [...vU, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...ID, {
+              fields: [...DU, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,224 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: ID
+            fields: DU
           }
         }]
       }),
-      CD = 2,
-      FD = 6,
-      jD = 16,
-      VD = 4096,
-      eD = vD.f.Sy,
-      bD = -2147483648;
-    async function WD(DD) {
-      const ED = await (0, sD.e)(),
-        aD = await wD(new Uint8Array(await DD.arrayBuffer()), (DD => ED.get(DD)));
+      MU = 2,
+      KU = 6,
+      VU = 16,
+      bU = 4096,
+      CU = HU.f.vA,
+      rU = -2147483648;
+    async function TU(UU) {
+      const pU = await (0, hU.b)(),
+        aU = await fU(new Uint8Array(await UU.arrayBuffer()), (UU => pU.get(UU)));
       return {
-        surface: aD.surface,
-        topDown: AD(aD.columnTops)
+        surface: aU.surface,
+        topDown: qU(aU.columnTops)
       }
     }
-    async function wD(DD, ED) {
-      var aD;
-      if (DD.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const cD = new DataView(DD.buffer, DD.byteOffset, DD.byteLength).getUint32(0, !0);
-      if (cD > FD) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const mD = (cD >= CD ? SD : yD).decode(kD.du.from(DD.subarray(4)), 0).value;
-      if (!mD) throw new Error("The file isn't a schematic.");
-      if (0 === mD.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const vD = null !== (aD = mD.pasteOffset) && void 0 !== aD ? aD : {
+    async function fU(UU, pU) {
+      var aU;
+      if (UU.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const EU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength).getUint32(0, !0);
+      if (EU > KU) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const cU = (EU >= MU ? nU : AU).decode(XU.UA.from(UU.subarray(4)), 0).value;
+      if (!cU) throw new Error("The file isn't a schematic.");
+      if (0 === cU.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const HU = null !== (aU = cU.pasteOffset) && void 0 !== aU ? aU : {
           x: 0,
           y: 0,
           z: 0
         },
-        nD = [vD.x, vD.y, vD.z].map((DD => Math.floor(DD / eD))),
-        sD = mD.chunkData.map((DD => ({
-          x: DD.x + nD[0],
-          y: DD.y + nD[1],
-          z: DD.z + nD[2],
-          rle: DD.rle
+        sU = [HU.x, HU.y, HU.z].map((UU => Math.floor(UU / CU))),
+        hU = cU.chunkData.map((UU => ({
+          x: UU.x + sU[0],
+          y: UU.y + sU[1],
+          z: UU.z + sU[2],
+          rle: UU.rle
         }))),
-        ID = new Map;
-      for (const [kD, yD] of sD.entries()) {
-        const DD = new Uint16Array(eD ** 3);
-        TD.decode(yD.rle, DD), ID.set(`${yD.x},${yD.y},${yD.z}`, DD), kD % jD === jD - 1 && await PD()
+        DU = new Map;
+      for (const [XU, AU] of hU.entries()) {
+        const UU = new Uint16Array(CU ** 3);
+        dU.decode(AU.rle, UU), DU.set(`${AU.x},${AU.y},${AU.z}`, UU), XU % VU === VU - 1 && await lU()
       }
-      const uD = (DD, ED, aD) => DD * eD * eD + ED * eD + aD,
-        VD = (DD, ED, aD) => {
-          var cD, mD;
-          const kD = Math.floor(DD / eD),
-            TD = Math.floor(ED / eD),
-            vD = Math.floor(aD / eD);
-          return null !== (cD = null === (mD = ID.get(`${kD},${TD},${vD}`)) || void 0 === mD ? void 0 : mD[uD(DD - kD * eD, ED - TD * eD, aD - vD * eD)]) && void 0 !== cD ? cD : 0
+      const vU = (UU, pU, aU) => UU * CU * CU + pU * CU + aU,
+        bU = (UU, pU, aU) => {
+          var EU, cU;
+          const XU = Math.floor(UU / CU),
+            dU = Math.floor(pU / CU),
+            HU = Math.floor(aU / CU);
+          return null !== (EU = null === (cU = DU.get(`${XU},${dU},${HU}`)) || void 0 === cU ? void 0 : cU[vU(UU - XU * CU, pU - dU * CU, aU - HU * CU)]) && void 0 !== EU ? EU : 0
         },
-        WD = new Map,
-        wD = [],
-        AD = [];
-      for (const [kD, TD] of sD.entries()) {
-        const DD = ID.get(`${TD.x},${TD.y},${TD.z}`),
-          aD = [TD.x * eD, TD.y * eD, TD.z * eD],
-          cD = (ED, cD, mD) => ED < 0 || cD < 0 || mD < 0 || ED >= eD || cD >= eD || mD >= eD ? VD(aD[0] + ED, aD[1] + cD, aD[2] + mD) : DD[uD(ED, cD, mD)],
-          mD = `${TD.x},${TD.z}`;
-        let vD = WD.get(mD);
-        void 0 === vD && (vD = {
-          chunkX: TD.x,
-          chunkZ: TD.z,
-          heights: new Int32Array(eD * eD).fill(bD),
-          colours: new Uint8Array(eD * eD * 3)
-        }, WD.set(mD, vD));
-        for (let kD = 0; kD < eD; kD++)
-          for (let mD = 0; mD < eD; mD++)
-            for (let TD = 0; TD < eD; TD++) {
-              const nD = DD[uD(kD, mD, TD)];
-              if (0 === nD) continue;
-              const sD = aD[0] + kD,
-                ID = aD[1] + mD,
-                yD = aD[2] + TD,
-                SD = ED(nD);
-              if (null === SD) continue;
-              const CD = TD * eD + kD;
-              ID > vD.heights[CD] && (vD.heights[CD] = ID, vD.colours.set(SD, 3 * CD));
-              !MD(nD) && (MD(cD(kD + 1, mD, TD)) || MD(cD(kD - 1, mD, TD)) || MD(cD(kD, mD + 1, TD)) || MD(cD(kD, mD - 1, TD)) || MD(cD(kD, mD, TD + 1)) || MD(cD(kD, mD, TD - 1))) && (wD.push(sD, ID, yD), AD.push(SD[0], SD[1], SD[2]))
+        TU = new Map,
+        fU = [],
+        qU = [];
+      for (const [XU, dU] of hU.entries()) {
+        const UU = DU.get(`${dU.x},${dU.y},${dU.z}`),
+          aU = [dU.x * CU, dU.y * CU, dU.z * CU],
+          EU = (pU, EU, cU) => pU < 0 || EU < 0 || cU < 0 || pU >= CU || EU >= CU || cU >= CU ? bU(aU[0] + pU, aU[1] + EU, aU[2] + cU) : UU[vU(pU, EU, cU)],
+          cU = `${dU.x},${dU.z}`;
+        let HU = TU.get(cU);
+        void 0 === HU && (HU = {
+          chunkX: dU.x,
+          chunkZ: dU.z,
+          heights: new Int32Array(CU * CU).fill(rU),
+          colours: new Uint8Array(CU * CU * 3)
+        }, TU.set(cU, HU));
+        for (let XU = 0; XU < CU; XU++)
+          for (let cU = 0; cU < CU; cU++)
+            for (let dU = 0; dU < CU; dU++) {
+              const sU = UU[vU(XU, cU, dU)];
+              if (0 === sU) continue;
+              const hU = aU[0] + XU,
+                DU = aU[1] + cU,
+                AU = aU[2] + dU,
+                nU = pU(sU);
+              if (null === nU) continue;
+              const MU = dU * CU + XU;
+              DU > HU.heights[MU] && (HU.heights[MU] = DU, HU.colours.set(nU, 3 * MU));
+              !WU(sU) && (WU(EU(XU + 1, cU, dU)) || WU(EU(XU - 1, cU, dU)) || WU(EU(XU, cU + 1, dU)) || WU(EU(XU, cU - 1, dU)) || WU(EU(XU, cU, dU + 1)) || WU(EU(XU, cU, dU - 1))) && (fU.push(hU, DU, AU), qU.push(nU[0], nU[1], nU[2]))
             }
-        kD % jD === jD - 1 && await PD()
+        XU % VU === VU - 1 && await lU()
       }
-      if (0 === wD.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === fU.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: mD.name,
+        name: cU.name,
         surface: {
-          positions: Int32Array.from(wD),
-          colours: Uint8Array.from(AD),
-          count: wD.length / 3
+          positions: Int32Array.from(fU),
+          colours: Uint8Array.from(qU),
+          count: fU.length / 3
         },
-        columnTops: [...WD.values()]
+        columnTops: [...TU.values()]
       }
     }
 
-    function MD(DD) {
-      if (0 === DD) return !0;
-      const ED = nD.m[DD];
-      return void 0 === ED || ED.xy || ED.transTex || !1 === ED.solid
+    function WU(UU) {
+      if (0 === UU) return !0;
+      const pU = sU.l[UU];
+      return void 0 === pU || pU.YA || pU.transTex || !1 === pU.solid
     }
 
-    function AD(DD) {
-      let ED = 1 / 0,
-        aD = -1 / 0,
-        cD = 1 / 0,
-        mD = -1 / 0;
+    function qU(UU) {
+      let pU = 1 / 0,
+        aU = -1 / 0,
+        EU = 1 / 0,
+        cU = -1 / 0;
       for (const {
-          chunkX: CD,
-          chunkZ: FD,
-          heights: jD
+          chunkX: MU,
+          chunkZ: KU,
+          heights: VU
         }
-        of DD) jD.forEach(((DD, kD) => {
-        if (DD === bD) return;
-        const TD = CD * eD + kD % eD,
-          vD = FD * eD + Math.floor(kD / eD);
-        ED = Math.min(ED, TD), aD = Math.max(aD, TD), cD = Math.min(cD, vD), mD = Math.max(mD, vD)
+        of UU) VU.forEach(((UU, XU) => {
+        if (UU === rU) return;
+        const dU = MU * CU + XU % CU,
+          HU = KU * CU + Math.floor(XU / CU);
+        pU = Math.min(pU, dU), aU = Math.max(aU, dU), EU = Math.min(EU, HU), cU = Math.max(cU, HU)
       }));
-      const kD = aD - ED + 1,
-        TD = mD - cD + 1,
-        vD = Math.max(1, Math.ceil(kD / VD), Math.ceil(TD / VD)),
-        nD = Math.ceil(kD / vD),
-        sD = Math.ceil(TD / vD),
-        ID = document.createElement("canvas");
-      ID.width = nD, ID.height = sD;
-      const uD = ID.getContext("2d");
-      if (!uD) throw new Error("Couldn't draw the schematic from above.");
-      const yD = uD.createImageData(nD, sD),
-        SD = new Int32Array(nD * sD).fill(bD);
+      const XU = aU - pU + 1,
+        dU = cU - EU + 1,
+        HU = Math.max(1, Math.ceil(XU / bU), Math.ceil(dU / bU)),
+        sU = Math.ceil(XU / HU),
+        hU = Math.ceil(dU / HU),
+        DU = document.createElement("canvas");
+      DU.width = sU, DU.height = hU;
+      const vU = DU.getContext("2d");
+      if (!vU) throw new Error("Couldn't draw the schematic from above.");
+      const AU = vU.createImageData(sU, hU),
+        nU = new Int32Array(sU * hU).fill(rU);
       for (const {
-          chunkX: CD,
-          chunkZ: FD,
-          heights: jD,
-          colours: VD
+          chunkX: MU,
+          chunkZ: KU,
+          heights: VU,
+          colours: bU
         }
-        of DD) jD.forEach(((DD, ED) => {
-        const mD = CD * eD + ED % eD,
-          kD = FD * eD + Math.floor(ED / eD),
-          TD = Math.floor((kD - cD) / vD) * nD + Math.floor((aD - mD) / vD);
-        DD === bD || DD <= SD[TD] || (SD[TD] = DD, yD.data.set(VD.subarray(3 * ED, 3 * ED + 3), 4 * TD), yD.data[4 * TD + 3] = 255)
+        of UU) VU.forEach(((UU, pU) => {
+        const cU = MU * CU + pU % CU,
+          XU = KU * CU + Math.floor(pU / CU),
+          dU = Math.floor((XU - EU) / HU) * sU + Math.floor((aU - cU) / HU);
+        UU === rU || UU <= nU[dU] || (nU[dU] = UU, AU.data.set(bU.subarray(3 * pU, 3 * pU + 3), 4 * dU), AU.data[4 * dU + 3] = 255)
       }));
-      return uD.putImageData(yD, 0, 0), {
-        maxX: aD,
-        minZ: cD,
-        width: nD * vD,
-        depth: sD * vD,
-        canvas: ID
+      return vU.putImageData(AU, 0, 0), {
+        maxX: aU,
+        minZ: EU,
+        width: sU * HU,
+        depth: hU * HU,
+        canvas: DU
       }
     }
 
-    function PD() {
-      return new Promise((DD => {
-        setTimeout(DD, 0)
+    function lU() {
+      return new Promise((UU => {
+        setTimeout(UU, 0)
       }))
     }
   },
-  44046: (DD, ED, aD) => {
-    aD.d(ED, {
-      e: () => mD
+  44279: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => cU
     });
-    var cD = aD(44052);
-    async function mD() {
+    var EU = aU(44283);
+    async function cU() {
       const {
-        averageColors: DD
-      } = await aD.e(9).then((() => aD(40331)));
-      return new cD.b(DD)
+        averageColors: UU
+      } = await aU.e(9).then((() => aU(40599)));
+      return new EU.c(UU)
     }
   },
-  44052: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => vD,
-      f: () => TD
+  44283: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => sU,
+      g: () => HU
     });
-    var cD = aD(10504);
-    const mD = {
+    var EU = aU(10610);
+
+    function cU(UU, pU, aU) {
+      const EU = UU - pU + (UU - aU);
+      return Math.max(.65, Math.min(1.2, .97 + .055 * EU))
+    }
+    const XU = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      kD = [150, 150, 150],
-      TD = -2147483648;
-    class vD {
-      constructor(DD) {
-        this.averages = DD, this.byId = new Map
+      dU = [150, 150, 150],
+      HU = -2147483648;
+    class sU {
+      constructor(UU) {
+        this.averages = UU, this.byId = new Map
       }
-      get(DD) {
-        var ED, aD, TD, vD, nD;
-        const sD = this.byId.get(DD);
-        if (void 0 !== sD) return sD;
-        const ID = null !== (ED = null === (aD = cD.m[DD]) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : "",
-          uD = ID.split("|")[0],
-          yD = null !== (TD = this.averages[ID]) && void 0 !== TD ? TD : this.averages[uD],
-          SD = null !== (vD = null !== (nD = null === yD || void 0 === yD ? void 0 : yD[0]) && void 0 !== nD ? nD : mD[uD]) && void 0 !== vD ? vD : 0 === (null === yD || void 0 === yD ? void 0 : yD.length) ? null : kD;
-        return this.byId.set(DD, SD), SD
+      get(UU) {
+        var pU, aU, cU, HU, sU;
+        const hU = this.byId.get(UU);
+        if (void 0 !== hU) return hU;
+        const DU = null !== (pU = null === (aU = EU.l[UU]) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : "",
+          vU = DU.split("|")[0],
+          AU = null !== (cU = this.averages[DU]) && void 0 !== cU ? cU : this.averages[vU],
+          nU = null !== (HU = null !== (sU = null === AU || void 0 === AU ? void 0 : AU[0]) && void 0 !== sU ? sU : XU[vU]) && void 0 !== HU ? HU : 0 === (null === AU || void 0 === AU ? void 0 : AU.length) ? null : dU;
+        return this.byId.set(UU, nU), nU
       }
       getDrawnIds() {
-        const DD = new Uint8Array(65536);
-        for (let ED = 1; ED < 65536; ED++) void 0 !== cD.m[ED] && null !== this.get(ED) && (DD[ED] = 1);
-        return DD
+        const UU = new Uint8Array(65536);
+        for (let pU = 1; pU < 65536; pU++) void 0 !== EU.l[pU] && null !== this.get(pU) && (UU[pU] = 1);
+        return UU
       }
-      drawPixel(DD, ED, aD, cD, mD, kD) {
-        const vD = function(DD, ED, aD) {
-            const cD = DD - ED + (DD - aD);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * cD))
-          }(cD, mD === TD ? cD : mD, kD === TD ? cD : kD),
-          nD = this.get(aD);
-        DD[ED] = nD[0] * vD, DD[ED + 1] = nD[1] * vD, DD[ED + 2] = nD[2] * vD, DD[ED + 3] = 255
+      drawPixel(UU, pU, aU, EU, XU, dU) {
+        const sU = cU(EU, XU === HU ? EU : XU, dU === HU ? EU : dU),
+          hU = this.get(aU);
+        UU[pU] = hU[0] * sU, UU[pU + 1] = hU[1] * sU, UU[pU + 2] = hU[2] * sU, UU[pU + 3] = 255
       }
     }
   },
-  10632: (DD, ED, aD) => {
-    aD.d(ED, {
-      b: () => mD,
-      f: () => kD
+  10752: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => cU,
+      d: () => XU
     });
-    var cD = aD(10551);
-    const mD = "Air",
-      kD = new cD.f(mD, 0, "", (0, cD.k)(""))
+    var EU = aU(10663);
+    const cU = "Air",
+      XU = new EU.d(cU, 0, "", (0, EU.o)(""))
   }
 };
 Object.freeze(modules);
-for (const DD in modules) Object.freeze(modules[DD]);
+for (const UU in modules) Object.freeze(modules[UU]);

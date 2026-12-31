@@ -1,72 +1,72 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  8532: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      $: () => nm,
-      B: () => um,
-      Bb: () => Um,
-      Cc: () => Hm,
-      Db: () => cm,
-      F: () => fm,
-      Fc: () => xx,
-      Hb: () => Tm,
-      I: () => Yx,
-      Jc: () => Qx,
-      Kc: () => Em,
-      L: () => bm,
-      Lb: () => Sm,
-      N: () => Im,
-      Nb: () => Mm,
-      Nc: () => Bm,
-      P: () => gx,
-      Qb: () => Wm,
-      R: () => Dm,
-      Rc: () => nx,
-      Sb: () => jm,
-      Tc: () => Xm,
-      V: () => wm,
-      Vb: () => im,
-      Wc: () => cx,
-      Yb: () => qm,
-      Z: () => Nm,
-      ac: () => Ox,
-      b: () => om,
-      bb: () => gm,
-      bc: () => ax,
-      e: () => km,
-      eb: () => am,
-      fc: () => mx,
-      gb: () => Om,
-      gc: () => zm,
-      h: () => Am,
-      i: () => Zm,
-      ic: () => Rm,
-      jc: () => Lm,
-      kb: () => hm,
-      m: () => tm,
-      mb: () => Kx,
-      mc: () => rm,
-      n: () => Jm,
-      nb: () => em,
-      nc: () => dm,
-      o: () => Vm,
-      oc: () => lm,
-      rb: () => Fm,
-      rc: () => pm,
-      s: () => Gm,
-      t: () => sm,
-      ub: () => ym,
-      v: () => vx,
-      vc: () => Cm,
-      wb: () => Km,
-      x: () => Pm,
-      yb: () => Ym,
-      zc: () => Xx
+  8673: (UU, pU, aU) => {
+    aU.d(pU, {
+      $b: () => JU,
+      B: () => ZU,
+      Bb: () => nU,
+      Dc: () => Ep,
+      Eb: () => vU,
+      F: () => sp,
+      Fc: () => wU,
+      G: () => CU,
+      Gb: () => DU,
+      H: () => bU,
+      Ic: () => Up,
+      Jb: () => sU,
+      Kc: () => pp,
+      L: () => zU,
+      Lc: () => GU,
+      M: () => Hp,
+      Nb: () => uU,
+      Oc: () => SU,
+      Q: () => MU,
+      Qb: () => hU,
+      Qc: () => Xp,
+      Sb: () => FU,
+      Sc: () => cU,
+      Tc: () => hp,
+      U: () => LU,
+      Vb: () => RU,
+      W: () => dp,
+      Wb: () => eU,
+      X: () => VU,
+      Yb: () => tU,
+      _: () => NU,
+      ac: () => QU,
+      cb: () => YU,
+      cc: () => yU,
+      e: () => lU,
+      fc: () => cp,
+      g: () => qU,
+      gb: () => dU,
+      gc: () => ap,
+      i: () => fU,
+      jc: () => OU,
+      kb: () => HU,
+      lb: () => EU,
+      lc: () => kU,
+      m: () => WU,
+      mb: () => XU,
+      mc: () => mU,
+      oc: () => oU,
+      pb: () => BU,
+      q: () => rU,
+      qc: () => PU,
+      rc: () => IU,
+      s: () => TU,
+      tb: () => Dp,
+      uc: () => jU,
+      v: () => KU,
+      vc: () => iU,
+      xb: () => AU,
+      z: () => xU,
+      zc: () => gU
     });
-    const am = 42,
-      Xm = 33.333333333333336,
-      Om = {
+    const EU = 42,
+      cU = 33.333333333333336,
+      XU = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      nm = {
+      dU = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      gm = {
+      HU = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Ym = {
+      sU = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      cm = {
+      hU = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      Km = {
+      DU = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      ym = {
+      vU = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      em = 22,
-      Fm = {
+      AU = 22,
+      nU = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      bm = {
+      MU = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      Vm = {
+      KU = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      Dm = {
+      VU = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      um = {
+      bU = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Pm = {
+      CU = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      tm = {
+      rU = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      Jm = {
+      TU = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      Am = {
+      fU = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      Zm = 16,
-      km = 524288,
-      om = 1048576,
-      Sm = 8,
-      Tm = 1,
-      rm = {
+      WU = 16,
+      qU = 524288,
+      lU = 1048576,
+      RU = 8,
+      FU = 1,
+      PU = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      dm = {
+      IU = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      sm = 6,
-      Gm = 1,
-      fm = {
+      ZU = 6,
+      xU = 1,
+      zU = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      hm = {
+      BU = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Um = {
+      uU = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      Nm = {
+      YU = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      wm = {
+      NU = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Im = 4,
-      Em = 4,
-      Bm = 65535,
-      pm = {
+      LU = 4,
+      GU = 4,
+      SU = 65535,
+      iU = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      lm = {
+      jU = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      Mm = 88,
-      im = 0,
-      Wm = 24,
-      jm = 48,
-      qm = 80,
-      zm = {
+      eU = 88,
+      QU = 0,
+      tU = 24,
+      JU = 48,
+      yU = 80,
+      kU = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Lm = {
+      oU = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Cm = {
+      gU = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Rm = {
+      mU = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Hm = {
+      wU = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      mx = 65535,
-      xx = {
+      OU = 65535,
+      Up = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      Qx = {
+      pp = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      ax = 2,
-      Xx = {
+      ap = 2,
+      Ep = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Ox = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      nx = {
+      cp = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Xp = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      gx = {
+      dp = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Yx = {
+      Hp = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      vx = 8,
-      cx = {
+      sp = 8,
+      hp = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,670 +688,674 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Kx = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Dp = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  44394: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => tm,
-      l: () => Pm,
-      m: () => Dm
+  44932: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => KU,
+      d: () => fU,
+      g: () => TU,
+      k: () => bU
     });
-    var am = Qm(23),
-      Xm = Qm(44397),
-      Om = Qm(42310),
-      nm = Qm(44401),
-      gm = Qm(44387),
-      Ym = Qm(44409),
-      cm = Qm(44428);
+    var EU = aU(31),
+      cU = aU(44936),
+      XU = aU(42927),
+      dU = aU(44940),
+      HU = aU(44930),
+      sU = aU(44945),
+      hU = aU(44963);
 
-    function Km(mm) {
-      var xm, Qm;
-      const am = (0, Om.g)();
-      return am ? null === (xm = (0, Xm.d)(am.api, mm[0], mm[1], mm[2])) || void 0 === xm || null === (Qm = xm.persisted) || void 0 === Qm ? void 0 : Qm.shared : void 0
+    function DU(UU) {
+      var pU, aU;
+      const EU = (0, XU.j)();
+      return EU ? null === (pU = (0, cU.c)(EU.api, UU[0], UU[1], UU[2])) || void 0 === pU || null === (aU = pU.persisted) || void 0 === aU ? void 0 : aU.shared : void 0
     }
 
-    function ym(mm) {
-      return `${mm[0]},${mm[1]},${mm[2]}`
+    function vU(UU) {
+      return `${UU[0]},${UU[1]},${UU[2]}`
     }
-    const em = new Map;
-    let Fm = null,
-      bm = 0;
+    const AU = new Map;
+    let nU = null,
+      MU = 0;
 
-    function Vm() {
-      return bm
+    function KU() {
+      return MU
     }
 
-    function Dm(mm) {
-      const xm = null !== Fm && Fm.key === ym(mm.pos) ? Fm.type : null;
-      if (null === xm) return mm;
-      let Qm = null;
-      if ("Iron" === xm) {
+    function VU(UU) {
+      var pU;
+      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DU(UU);
+      const EU = vU(UU),
+        cU = AU.get(EU);
+      return cU ? cU.lastOpened < (null !== (pU = null === aU || void 0 === aU ? void 0 : aU.passkeyLastUpdated) && void 0 !== pU ? pU : 0) ? (AU.delete(EU), null) : [...cU.pH] : null
+    }
+
+    function bU(UU) {
+      const pU = null !== nU && nU.key === vU(UU.pos) ? nU.type : null;
+      if (null === pU) return UU;
+      let aU = null;
+      if ("Iron" === pU) {
         const {
-          cachedPasskey: xm,
-          ...am
-        } = um(mm.pos);
-        Qm = {
-          Lg: null !== xm && void 0 !== xm ? xm : [0, 0, 0, 0],
-          ...am
+          cachedPasskey: pU,
+          ...EU
+        } = CU(UU.pos);
+        aU = {
+          pH: null !== pU && void 0 !== pU ? pU : [0, 0, 0, 0],
+          ...EU
         }
       }
       return {
-        ...mm,
-        type: xm,
-        ironChest: Qm
+        ...UU,
+        type: pU,
+        ironChest: aU
       }
     }
 
-    function um(mm) {
-      const xm = Km(mm),
-        Qm = null === xm || void 0 === xm ? void 0 : xm.ownerDbId,
-        am = function(mm) {
-          var xm;
-          let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Km(mm);
-          const am = ym(mm),
-            Xm = em.get(am);
-          return Xm ? Xm.lastOpened < (null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.passkeyLastUpdated) && void 0 !== xm ? xm : 0) ? (em.delete(am), null) : [...Xm.Lg] : null
-        }(mm, xm);
-      return void 0 === Qm ? {
-        cachedPasskey: am
+    function CU(UU) {
+      const pU = DU(UU),
+        aU = null === pU || void 0 === pU ? void 0 : pU.ownerDbId,
+        EU = VU(UU, pU);
+      return void 0 === aU ? {
+        cachedPasskey: EU
       } : {
-        ownerDbId: Qm,
-        cachedPasskey: am
+        ownerDbId: aU,
+        cachedPasskey: EU
       }
-    }(0, cm.k)(nm.c, (mm => {
-      const xm = (0, Ym.f)(nm.c, mm);
-      if (!(0, Ym.b)(xm) || xm.fQ) return;
-      if (bm++, !xm.TQ || null === xm.sQ) return void(Fm = null);
-      const Qm = ym(xm.sQ);
-      Fm = {
-        key: Qm,
-        type: xm.dQ
-      }, null !== xm.GQ && em.set(Qm, {
-        Lg: [...xm.GQ],
+    }
+
+    function rU(UU) {
+      return {
+        pos: UU,
+        ...CU(UU)
+      }
+    }(0, hU.p)(dU.b, (UU => {
+      const pU = (0, sU.f)(dU.b, UU);
+      if (!(0, sU.e)(pU) || pU.Vd) return;
+      if (MU++, !pU.vd || null === pU.Md) return void(nU = null);
+      const aU = vU(pU.Md);
+      nU = {
+        key: aU,
+        type: pU.nd
+      }, null !== pU.Kd && AU.set(aU, {
+        pH: [...pU.Kd],
         lastOpened: Date.now()
       })
-    })), (0, cm.e)((() => {
-      em.clear(), Fm = null, bm++
-    })), (0, cm.i)((() => {
-      am.k.LK("gameConnectionResumed"), null !== Fm && (Fm = null, bm++, am.k.LK("chestToggleFromServer", !1, !0))
+    })), (0, hU.i)((() => {
+      AU.clear(), nU = null, MU++
+    })), (0, hU.l)((() => {
+      EU.n.Ov("gameConnectionResumed"), null !== nU && (nU = null, MU++, EU.n.Ov("chestToggleFromServer", !1, !0))
     }));
-    const Pm = {
+    const TU = {
         boardEditRequested: {
-          watch: mm => (0, am.n)("EditBoard", (xm => {
+          watch: UU => (0, EU.o)("EditBoard", (pU => {
             let {
-              pos: Qm
-            } = xm;
-            if (null === Qm) return void mm(null);
-            const am = (0, Om.g)(),
-              Xm = (0, Om.q)();
-            am && Xm && mm(Xm.readBoardToEdit(am.api, am.chunks, Qm))
+              pos: aU
+            } = pU;
+            if (null === aU) return void UU(null);
+            const EU = (0, XU.j)(),
+              cU = (0, XU.x)();
+            EU && cU && UU(cU.readBoardToEdit(EU.api, EU.chunks, aU))
           }))
         },
         ironChestOpenRequested: {
-          watch: mm => (0, am.n)("OpenIronChest", (xm => {
+          watch: UU => (0, EU.o)("OpenIronChest", (pU => {
             let {
-              pos: Qm
-            } = xm;
-            mm(function(mm) {
-              return {
-                pos: mm,
-                ...um(mm)
-              }
-            }(Qm))
+              pos: aU
+            } = pU;
+            UU(rU(aU))
           }))
         }
       },
-      tm = {
-        writeOnBoard(mm) {
-          var xm;
+      fU = {
+        writeOnBoard(UU) {
+          var pU;
           let {
-            pos: Qm,
-            text: am,
-            zn: Xm,
-            textSize: nm
-          } = mm;
-          null === (xm = (0, Om.g)()) || void 0 === xm || xm.send(gm.e.UpdateBoard, (0, gm.lb)({
-            jn: Qm,
-            qn: am,
-            zn: Xm,
-            Ln: nm
+            pos: aU,
+            text: EU,
+            Mh: cU,
+            textSize: dU
+          } = UU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateBoard, (0, HU.gb)({
+            Ah: aU,
+            nh: EU,
+            Mh: cU,
+            Kh: dU
           }))
         },
-        writeBook(mm) {
-          var xm;
+        writeBook(UU) {
+          var pU;
           let {
-            pages: Qm,
-            title: am,
-            published: Xm
-          } = mm;
-          null === (xm = (0, Om.g)()) || void 0 === xm || xm.send(gm.e.UpdateBook, (0, gm.pb)({
-            EK: Qm,
-            BK: am,
-            pK: Xm
+            pages: aU,
+            title: EU,
+            published: cU
+          } = UU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateBook, (0, HU.hb)({
+            hH: aU,
+            DH: EU,
+            vH: cU
           }))
         },
-        writeNameTag(mm) {
-          var xm;
-          null === (xm = (0, Om.g)()) || void 0 === xm || xm.send(gm.e.UpdateNameTag, mm)
+        writeNameTag(UU) {
+          var pU;
+          null === (pU = (0, XU.j)()) || void 0 === pU || pU.send(HU.c.UpdateNameTag, UU)
         },
-        setCustomLobbyBlock(mm) {
+        setCustomLobbyBlock(UU) {
           let {
-            pos: xm,
-            blockName: Qm
-          } = mm;
-          const am = (0, Om.q)(),
-            Xm = (0, Om.g)();
-          am && Xm && Xm.send(gm.e.SetCustomLobbyBlock, (0, gm.X)({
-            qY: am.blockIdOf(Qm),
-            jY: xm
+            pos: pU,
+            blockName: aU
+          } = UU;
+          const EU = (0, XU.x)(),
+            cU = (0, XU.j)();
+          EU && cU && cU.send(HU.c.SetCustomLobbyBlock, (0, HU.X)({
+            fH: EU.blockIdOf(aU),
+            TH: pU
           }))
         }
       }
   },
-  44433: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => ym,
-      h: () => nm,
-      l: () => Km
+  44976: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => vU,
+      e: () => dU,
+      h: () => DU
     });
-    var am = Qm(44376),
-      Xm = Qm(8514),
-      Om = Qm(42310);
+    var EU = aU(44920),
+      cU = aU(8660),
+      XU = aU(42927);
 
-    function nm() {
-      var mm;
-      const xm = null === (mm = (0, Om.g)()) || void 0 === mm ? void 0 : mm.api.localId;
-      return void 0 === xm || xm === am.gd ? null : String(xm)
+    function dU() {
+      var UU;
+      const pU = null === (UU = (0, XU.j)()) || void 0 === UU ? void 0 : UU.api.localId;
+      return void 0 === pU || pU === EU.id ? null : String(pU)
     }
-    const gm = new Set;
-    let Ym = null;
+    const HU = new Set;
+    let sU = null;
 
-    function cm() {
-      const mm = (0, Om.g)();
-      if (null === mm) return;
-      let xm = null;
-      for (const am of gm) try {
-        am.follow(mm)
-      } catch (Qm) {
-        xm ??= {
-          error: Qm
+    function hU() {
+      const UU = (0, XU.j)();
+      if (null === UU) return;
+      let pU = null;
+      for (const EU of HU) try {
+        EU.follow(UU)
+      } catch (aU) {
+        pU ??= {
+          error: aU
         }
       }
-      if (null !== xm) throw xm.error
+      if (null !== pU) throw pU.error
     }
 
-    function Km(mm) {
-      let xm = null,
-        Qm = null,
-        am = !1;
-      const nm = {
-        follow(Xm) {
-          if (am || Xm === xm) return;
-          const Om = Qm;
-          if (xm = Xm, Qm = null, null === Om || void 0 === Om || Om(), am) return;
-          const nm = mm(Xm);
-          am ? nm() : Qm = nm
+    function DU(UU) {
+      let pU = null,
+        aU = null,
+        EU = !1;
+      const dU = {
+        follow(cU) {
+          if (EU || cU === pU) return;
+          const XU = aU;
+          if (pU = cU, aU = null, null === XU || void 0 === XU || XU(), EU) return;
+          const dU = UU(cU);
+          EU ? dU() : aU = dU
         }
       };
-      gm.add(nm), Ym ??= (0, Xm.m)(cm);
-      const Km = () => {
-          var mm;
-          (am = !0, gm.delete(nm), 0 === gm.size) && (null === (mm = Ym) || void 0 === mm || mm(), Ym = null);
-          const Xm = Qm;
-          xm = null, Qm = null, null === Xm || void 0 === Xm || Xm()
+      HU.add(dU), sU ??= (0, cU.A)(hU);
+      const DU = () => {
+          var UU;
+          (EU = !0, HU.delete(dU), 0 === HU.size) && (null === (UU = sU) || void 0 === UU || UU(), sU = null);
+          const cU = aU;
+          pU = null, aU = null, null === cU || void 0 === cU || cU()
         },
-        ym = (0, Om.g)();
-      if (null !== ym) try {
-        nm.follow(ym)
-      } catch (em) {
-        throw Km(), em
+        vU = (0, XU.j)();
+      if (null !== vU) try {
+        dU.follow(vU)
+      } catch (AU) {
+        throw DU(), AU
       }
-      return Km
+      return DU
     }
 
-    function ym(mm, xm, Qm) {
+    function vU(UU, pU, aU) {
       return {
         current: () => {
-          const Qm = (0, Om.g)();
-          return null === Qm ? xm : mm(Qm)()
+          const aU = (0, XU.j)();
+          return null === aU ? pU : UU(aU)()
         },
-        watch: xm => Km((am => {
-          const Xm = mm(am);
-          let Om = Xm();
-          return xm(Om), Qm((() => {
-            const mm = Xm();
-            mm !== Om && (Om = mm, xm(mm))
+        watch: pU => DU((EU => {
+          const cU = UU(EU);
+          let XU = cU();
+          return pU(XU), aU((() => {
+            const UU = cU();
+            UU !== XU && (XU = UU, pU(UU))
           }))
         }))
       }
     }
   },
-  44430: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm
+  44967: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => hU
     });
-    var am = Qm(42310),
-      Xm = Qm(44433),
-      Om = Qm(44439);
+    var EU = aU(42927),
+      cU = aU(44976),
+      XU = aU(44984);
 
-    function nm() {
-      var mm, xm;
-      return null !== (mm = null === (xm = (0, am.g)()) || void 0 === xm ? void 0 : xm.itemBridgeSources) && void 0 !== mm ? mm : Om.d
+    function dU() {
+      var UU, pU;
+      return null !== (UU = null === (pU = (0, EU.j)()) || void 0 === pU ? void 0 : pU.itemBridgeSources) && void 0 !== UU ? UU : XU.e
     }
 
-    function gm(mm) {
+    function HU(UU) {
       return {
-        current: () => nm().states[mm].current(),
-        watch: xm => (0, Xm.l)((Qm => {
-          const am = Qm.itemBridgeSources.states[mm];
-          return xm(am.current()), am.watch(xm)
+        current: () => dU().states[UU].current(),
+        watch: pU => (0, cU.h)((aU => {
+          const EU = aU.itemBridgeSources.states[UU];
+          return pU(EU.current()), EU.watch(pU)
         }))
       }
     }
 
-    function Ym(mm) {
+    function sU(UU) {
       return {
-        watch: xm => (0, Xm.l)((Qm => Qm.itemBridgeSources.events[mm].watch(xm)))
+        watch: pU => (0, cU.h)((aU => aU.itemBridgeSources.events[UU].watch(pU)))
       }
     }
-    const cm = {
+    const hU = {
       states: {
-        inventory: gm("inventory"),
-        hotbar: gm("hotbar"),
-        crafting: gm("crafting"),
-        heldItemAim: gm("heldItemAim")
+        inventory: HU("inventory"),
+        hotbar: HU("hotbar"),
+        crafting: HU("crafting"),
+        heldItemAim: HU("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Ym("hotbarSlotRequested"),
-        hotbarScrolled: Ym("hotbarScrolled"),
-        numberKeyPressed: Ym("numberKeyPressed"),
-        inventoryDropRequested: Ym("inventoryDropRequested"),
-        chestToggled: Ym("chestToggled"),
-        chestRefreshed: Ym("chestRefreshed"),
-        inventorySynced: Ym("inventorySynced"),
-        enchantingTableOpened: Ym("enchantingTableOpened")
+        hotbarSlotRequested: sU("hotbarSlotRequested"),
+        hotbarScrolled: sU("hotbarScrolled"),
+        numberKeyPressed: sU("numberKeyPressed"),
+        inventoryDropRequested: sU("inventoryDropRequested"),
+        chestToggled: sU("chestToggled"),
+        chestRefreshed: sU("chestRefreshed"),
+        inventorySynced: sU("inventorySynced"),
+        enchantingTableOpened: sU("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: mm => nm().commands.selectHotbarSlot(mm),
-        removeInventoryItem: mm => nm().commands.removeInventoryItem(mm),
-        swapInventorySlots: mm => nm().commands.swapInventorySlots(mm),
-        moveInventoryItem: mm => nm().commands.moveInventoryItem(mm),
-        quickMoveInventoryItem: mm => nm().commands.quickMoveInventoryItem(mm),
-        closeChest: mm => nm().commands.closeChest(mm),
-        focusCrafting: mm => nm().commands.focusCrafting(mm),
-        craftRecipe: mm => nm().commands.craftRecipe(mm),
-        salvageItem: mm => nm().commands.salvageItem(mm),
-        enchantItem: mm => nm().commands.enchantItem(mm)
+        selectHotbarSlot: UU => dU().commands.selectHotbarSlot(UU),
+        removeInventoryItem: UU => dU().commands.removeInventoryItem(UU),
+        swapInventorySlots: UU => dU().commands.swapInventorySlots(UU),
+        moveInventoryItem: UU => dU().commands.moveInventoryItem(UU),
+        quickMoveInventoryItem: UU => dU().commands.quickMoveInventoryItem(UU),
+        closeChest: UU => dU().commands.closeChest(UU),
+        focusCrafting: UU => dU().commands.focusCrafting(UU),
+        craftRecipe: UU => dU().commands.craftRecipe(UU),
+        salvageItem: UU => dU().commands.salvageItem(UU),
+        enchantItem: UU => dU().commands.enchantItem(UU)
       },
       queries: {
-        enchantingOffer: mm => nm().queries.enchantingOffer(mm)
+        enchantingOffer: UU => dU().queries.enchantingOffer(UU)
       }
     }
   },
-  44379: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Sm,
-      h: () => om,
-      k: () => Tm,
-      m: () => km,
-      q: () => Am
+  44928: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => RU,
+      d: () => lU,
+      h: () => FU,
+      i: () => qU,
+      l: () => fU
     });
-    var am = Qm(44454),
-      Xm = Qm(715),
-      Om = Qm(2724),
-      nm = Qm(2742),
-      gm = Qm(6955),
-      Ym = Qm(42876),
-      cm = Qm(1747),
-      Km = Qm(42310),
-      ym = Qm(8336),
-      em = Qm(5031),
-      Fm = Qm(44387),
-      bm = Qm(44394),
-      Vm = Qm(44430);
-    let Dm = null;
+    var EU = aU(44992),
+      cU = aU(768),
+      XU = aU(2791),
+      dU = aU(2801),
+      HU = aU(7096),
+      sU = aU(43478),
+      hU = aU(1846),
+      DU = aU(42927),
+      vU = aU(8477),
+      AU = aU(5061),
+      nU = aU(44930),
+      MU = aU(44932),
+      KU = aU(44967);
+    let VU = null;
 
-    function um(mm) {
-      const xm = new Map,
-        Qm = Qm => {
-          if ("string" !== typeof Qm) return;
-          let am = xm.get(Qm);
-          return void 0 === am && (am = mm(Qm), void 0 !== am && xm.set(Qm, am)), am
+    function bU(UU) {
+      const pU = new Map,
+        aU = aU => {
+          if ("string" !== typeof aU) return;
+          let EU = pU.get(aU);
+          return void 0 === EU && (EU = UU(aU), void 0 !== EU && pU.set(aU, EU)), EU
         };
       return new Proxy({}, {
-        get: (mm, xm) => Qm(xm),
-        has: (mm, xm) => void 0 !== Qm(xm)
+        get: (UU, pU) => aU(pU),
+        has: (UU, pU) => void 0 !== aU(pU)
       })
     }
 
-    function Pm(mm) {
-      const xm = (0, gm.e)(mm);
-      return void 0 !== xm && (0, gm.f)(xm) === mm
+    function CU(UU) {
+      const pU = (0, HU.e)(UU);
+      return void 0 !== pU && (0, HU.h)(pU) === UU
     }
 
-    function tm(mm) {
-      var xm;
-      const Qm = null === (xm = (0, Km.g)()) || void 0 === xm ? void 0 : xm.tables;
-      if (void 0 === Qm || !Pm(mm)) return;
-      const am = {
-          displayName: Qm.getDisplayName(mm)
+    function rU(UU) {
+      var pU;
+      const aU = null === (pU = (0, DU.j)()) || void 0 === pU ? void 0 : pU.tables;
+      if (void 0 === aU || !CU(UU)) return;
+      const EU = {
+          displayName: aU.getDisplayName(UU)
         },
-        Xm = Qm.getItemStat(mm, "description");
-      void 0 !== Xm && null !== Xm && (am.description = Xm);
+        cU = aU.getItemStat(UU, "description");
+      void 0 !== cU && null !== cU && (EU.description = cU);
       const {
-        rootName: Om
-      } = Qm.getMetaInfo(mm);
-      Om !== mm && (am.rootName = Om);
-      const nm = Qm.getItemStat(mm, "armourReduction");
-      return void 0 !== nm && null !== nm && (am.armourReduction = nm), am
-    }(0, Km.t)((mm => {
-      Dm = mm
+        rootName: XU
+      } = aU.getMetaInfo(UU);
+      XU !== UU && (EU.rootName = XU);
+      const dU = aU.getItemStat(UU, "armourReduction");
+      return void 0 !== dU && null !== dU && (EU.armourReduction = dU), EU
+    }(0, DU.z)((UU => {
+      VU = UU
     }));
-    const Jm = (0, nm.c)("DisplayName", "Description");
+    const TU = (0, dU.f)("DisplayName", "Description");
 
-    function Am() {
-      return Boolean(Om.d.get("useInventory") && Om.d.get("useFullInventory"))
+    function fU() {
+      return Boolean(XU.e.get("useInventory") && XU.e.get("useFullInventory"))
     }
-    let Zm = null;
-    const km = {
+    let WU = null;
+    const qU = {
         inventory: function() {
-          const mm = Vm.d.states.inventory;
-          let xm = null;
-          const Qm = mm => {
-            var Qm;
-            return null === mm.chest ? mm : ((null === (Qm = xm) || void 0 === Qm ? void 0 : Qm.from) === mm && xm.chestVersion === (0, bm.d)() || (xm = {
-              from: mm,
-              chestVersion: (0, bm.d)(),
+          const UU = KU.e.states.inventory;
+          let pU = null;
+          const aU = UU => {
+            var aU;
+            return null === UU.chest ? UU : ((null === (aU = pU) || void 0 === aU ? void 0 : aU.from) === UU && pU.chestVersion === (0, MU.c)() || (pU = {
+              from: UU,
+              chestVersion: (0, MU.c)(),
               view: {
-                ...mm,
-                chest: (0, bm.m)(mm.chest)
+                ...UU,
+                chest: (0, MU.k)(UU.chest)
               }
-            }), xm.view)
+            }), pU.view)
           };
           return {
-            current: () => Qm(mm.current()),
-            watch: xm => mm.watch((mm => {
-              xm(Qm(mm))
+            current: () => aU(UU.current()),
+            watch: pU => UU.watch((UU => {
+              pU(aU(UU))
             }))
           }
         }(),
-        crafting: Vm.d.states.crafting,
+        crafting: KU.e.states.crafting,
         stationItems: {
           current() {
-            var mm;
-            return (null === (mm = Zm) || void 0 === mm ? void 0 : mm.namesVersion) !== (0, gm.j)() && (Zm = {
-              namesVersion: (0, gm.j)(),
+            var UU;
+            return (null === (UU = WU) || void 0 === UU ? void 0 : UU.namesVersion) !== (0, HU.k)() && (WU = {
+              namesVersion: (0, HU.k)(),
               items: {
-                enchantable: um((mm => {
-                  const xm = (0, gm.e)(mm);
-                  return void 0 !== xm && null !== Dm && Dm.enchantmentPerksOf(xm).length > 0 || void 0
+                enchantable: bU((UU => {
+                  const pU = (0, HU.e)(UU);
+                  return void 0 !== pU && null !== VU && VU.enchantmentPerksOf(pU).length > 0 || void 0
                 })),
-                salvageable: um((mm => !(!Pm(mm) || null === (0, Ym.e)(mm)) || void 0))
+                salvageable: bU((UU => !(!CU(UU) || null === (0, sU.b)(UU)) || void 0))
               }
-            }), Zm.items
+            }), WU.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let mm = null;
-          const xm = () => {
-            var xm;
-            return (null === (xm = mm) || void 0 === xm ? void 0 : xm.namesVersion) !== (0, gm.j)() && (mm = {
-              namesVersion: (0, gm.j)(),
-              infos: um(tm)
-            }), mm.infos
+          let UU = null;
+          const pU = () => {
+            var pU;
+            return (null === (pU = UU) || void 0 === pU ? void 0 : pU.namesVersion) !== (0, HU.k)() && (UU = {
+              namesVersion: (0, HU.k)(),
+              infos: bU(rU)
+            }), UU.infos
           };
           return {
-            current: xm,
-            watch: Qm => (0, nm.i)((am => {
-              am.some(Jm) && (mm = null, Qm(xm()))
+            current: pU,
+            watch: aU => (0, dU.r)((EU => {
+              EU.some(TU) && (UU = null, aU(pU()))
             }))
           }
         }(),
-        creativeVisibility: (0, nm.f)((function() {
-          const mm = {};
-          for (const Xm of null !== (xm = null === (Qm = Dm) || void 0 === Qm ? void 0 : Qm.creativeItemIds()) && void 0 !== xm ? xm : []) {
-            var xm, Qm, nm, Ym;
-            const cm = (0, gm.f)(Xm);
-            if (void 0 === cm) continue;
-            const Km = null !== (nm = Om.d.get((0, am.h)(cm, "showInCreativeInven"))) && void 0 !== nm ? nm : null === (Ym = Dm) || void 0 === Ym ? void 0 : Ym.showInCreativeInvenOf(Xm);
-            "boolean" === typeof Km && (mm[cm] = Km)
+        creativeVisibility: (0, dU.m)((function() {
+          const UU = {};
+          for (const cU of null !== (pU = null === (aU = VU) || void 0 === aU ? void 0 : aU.creativeItemIds()) && void 0 !== pU ? pU : []) {
+            var pU, aU, dU, sU;
+            const hU = (0, HU.h)(cU);
+            if (void 0 === hU) continue;
+            const DU = null !== (dU = XU.e.get((0, EU.d)(hU, "showInCreativeInven"))) && void 0 !== dU ? dU : null === (sU = VU) || void 0 === sU ? void 0 : sU.showInCreativeInvenOf(cU);
+            "boolean" === typeof DU && (UU[hU] = DU)
           }
           return {
-            publicLobby: (0, Xm.w)((0, cm.e)().lobbyName),
-            shownInGame: mm
+            publicLobby: (0, cU.y)((0, hU.b)().lobbyName),
+            shownInGame: UU
           }
-        }), ["connectedGameChanged"], (0, nm.c)("ShowInCreativeInven")),
-        fullInventory: (0, nm.f)(Am, [], (0, nm.d)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, dU.f)("ShowInCreativeInven")),
+        fullInventory: (0, dU.m)(fU, [], (0, dU.j)("useInventory", "useFullInventory"))
       },
-      om = {
-        inventoryDropRequested: Vm.d.events.inventoryDropRequested,
-        chestToggled: Vm.d.events.chestToggled,
-        chestRefreshed: Vm.d.events.chestRefreshed,
-        inventorySynced: Vm.d.events.inventorySynced,
-        enchantingTableOpened: Vm.d.events.enchantingTableOpened
+      lU = {
+        inventoryDropRequested: KU.e.events.inventoryDropRequested,
+        chestToggled: KU.e.events.chestToggled,
+        chestRefreshed: KU.e.events.chestRefreshed,
+        inventorySynced: KU.e.events.inventorySynced,
+        enchantingTableOpened: KU.e.events.enchantingTableOpened
       },
-      Sm = {
-        removeInventoryItem: Vm.d.commands.removeInventoryItem,
-        swapInventorySlots: Vm.d.commands.swapInventorySlots,
-        moveInventoryItem: Vm.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: Vm.d.commands.quickMoveInventoryItem,
-        closeChest: Vm.d.commands.closeChest,
-        setInventoryOpen(mm) {
-          (0, ym.e)(em.t.InventoryOpen, mm ? em.t.InventoryOpen : 0)
+      RU = {
+        removeInventoryItem: KU.e.commands.removeInventoryItem,
+        swapInventorySlots: KU.e.commands.swapInventorySlots,
+        moveInventoryItem: KU.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: KU.e.commands.quickMoveInventoryItem,
+        closeChest: KU.e.commands.closeChest,
+        setInventoryOpen(UU) {
+          (0, vU.i)(AU.s.InventoryOpen, UU ? AU.s.InventoryOpen : 0)
         },
-        focusCrafting: Vm.d.commands.focusCrafting,
-        craftRecipe: Vm.d.commands.craftRecipe,
-        salvageItem: Vm.d.commands.salvageItem,
-        enchantItem: Vm.d.commands.enchantItem,
-        changeIronChestPasskey(mm) {
-          var xm;
+        focusCrafting: KU.e.commands.focusCrafting,
+        craftRecipe: KU.e.commands.craftRecipe,
+        salvageItem: KU.e.commands.salvageItem,
+        enchantItem: KU.e.commands.enchantItem,
+        changeIronChestPasskey(UU) {
+          var pU;
           let {
-            pos: Qm,
-            Lg: am
-          } = mm;
-          null === (xm = (0, Km.g)()) || void 0 === xm || xm.send(Fm.e.ChangeIronChestPasskey, (0, Fm.l)({
-            sQ: Qm,
-            Lg: am
+            pos: aU,
+            pH: EU
+          } = UU;
+          null === (pU = (0, DU.j)()) || void 0 === pU || pU.send(nU.c.ChangeIronChestPasskey, (0, nU.n)({
+            Md: aU,
+            pH: EU
           }))
         },
-        openIronChest(mm) {
-          var xm;
+        openIronChest(UU) {
+          var pU;
           let {
-            pos: Qm,
-            Lg: am
-          } = mm;
-          null === (xm = (0, Km.g)()) || void 0 === xm || xm.send(Fm.e.OpenIronChest, (0, Fm.R)({
-            sQ: Qm,
-            Lg: am
+            pos: aU,
+            pH: EU
+          } = UU;
+          null === (pU = (0, DU.j)()) || void 0 === pU || pU.send(nU.c.OpenIronChest, (0, nU.O)({
+            Md: aU,
+            pH: EU
           }))
         }
       },
-      Tm = {
-        enchantingOffer: Vm.d.queries.enchantingOffer
+      FU = {
+        enchantingOffer: KU.e.queries.enchantingOffer
       }
   },
-  44397: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm,
-      e: () => Ym,
-      i: () => gm
+  44936: (UU, pU, aU) => {
+    aU.d(pU, {
+      c: () => hU,
+      e: () => sU,
+      i: () => HU
     });
-    var am = Qm(1518),
-      Xm = Qm(44376);
-    const Om = new TextDecoder,
-      nm = new TextEncoder;
+    var EU = aU(1641),
+      cU = aU(44920);
+    const XU = new TextDecoder,
+      dU = new TextEncoder;
 
-    function gm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const nm = mm.queries.entityName(xm);
-      if (nm === Xm.Nc) return;
-      const gm = mm.memoryData(mm.scratch(), 4 + nm, 4, "entity_name's answer");
-      if (!gm) return;
-      const Ym = gm.getUint32(0, !0),
-        cm = Om.decode(new Uint8Array(gm.buffer, gm.byteOffset + 4, nm));
-      return (0, am.b)(cm, Qm, Ym === Xm.Zd ? null : Ym)
+    function HU(UU, pU) {
+      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const dU = UU.queries.entityName(pU);
+      if (dU === cU.Tc) return;
+      const HU = UU.memoryData(UU.scratch(), 4 + dU, 4, "entity_name's answer");
+      if (!HU) return;
+      const sU = HU.getUint32(0, !0),
+        hU = XU.decode(new Uint8Array(HU.buffer, HU.byteOffset + 4, dU));
+      return (0, EU.b)(hU, aU, sU === cU.ke ? null : sU)
     }
 
-    function Ym(mm, xm, Qm) {
-      const am = nm.encode(Qm);
-      if (am.length > Xm.Jb) return !1;
-      const Om = mm.memoryView(Uint8Array, mm.scratch(), am.length, "has_effect's name");
-      return !!Om && (Om.set(am), 1 === mm.queries.hasEffect(xm, am.length))
+    function sU(UU, pU, aU) {
+      const EU = dU.encode(aU);
+      if (EU.length > cU.Cb) return !1;
+      const XU = UU.memoryView(Uint8Array, UU.scratch(), EU.length, "has_effect's name");
+      return !!XU && (XU.set(EU), 1 === UU.queries.hasEffect(pU, EU.length))
     }
 
-    function cm(mm, xm, Qm, am) {
-      const nm = mm.queries.blockData(xm, Qm, am);
-      if (nm === Xm.Nc) return;
-      const gm = mm.memoryView(Uint8Array, mm.scratch(), nm, "block_data's answer");
-      return gm ? JSON.parse(Om.decode(gm)) : void 0
+    function hU(UU, pU, aU, EU) {
+      const dU = UU.queries.blockData(pU, aU, EU);
+      if (dU === cU.Tc) return;
+      const HU = UU.memoryView(Uint8Array, UU.scratch(), dU, "block_data's answer");
+      return HU ? JSON.parse(XU.decode(HU)) : void 0
     }
   },
-  42277: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      h: () => Km,
-      k: () => nm,
-      l: () => Xm,
-      o: () => gm,
-      p: () => cm
+  42873: (UU, pU, aU) => {
+    aU.d(pU, {
+      e: () => EU,
+      g: () => DU,
+      h: () => dU,
+      l: () => cU,
+      m: () => HU,
+      o: () => hU
     });
-    class am extends Error {
+    class EU extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Xm(mm) {
-      return mm instanceof RangeError && /call stack/i.test(mm.message) || mm instanceof Error && "InternalError" === mm.name && /recursion/i.test(mm.message)
+    function cU(UU) {
+      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
     }
-    const Om = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const XU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function nm(mm) {
-      var xm;
-      return mm instanceof WebAssembly.RuntimeError || mm instanceof am || Xm(mm) && Om.test(null !== (xm = mm.stack) && void 0 !== xm ? xm : "")
-    }
-
-    function gm(mm, xm) {
-      if (nm(mm)) throw mm;
-      console.error(xm, mm)
+    function dU(UU) {
+      var pU;
+      return UU instanceof WebAssembly.RuntimeError || UU instanceof EU || cU(UU) && XU.test(null !== (pU = UU.stack) && void 0 !== pU ? pU : "")
     }
 
-    function Ym(mm, xm, Qm, Xm, Om) {
-      if (xm % Xm !== 0 || xm + Qm > mm.byteLength) throw new am(`${Om}: ${Qm} bytes at ${xm}, ${Xm}-aligned, outside ${mm.byteLength} bytes of memory`)
+    function HU(UU, pU) {
+      if (dU(UU)) throw UU;
+      console.error(pU, UU)
     }
 
-    function cm(mm, xm, Qm, am, Xm) {
-      return 0 === Qm ? null : (Ym(xm, Qm, am * mm.BYTES_PER_ELEMENT, mm.BYTES_PER_ELEMENT, Xm), new mm(xm, Qm, am))
+    function sU(UU, pU, aU, cU, XU) {
+      if (pU % cU !== 0 || pU + aU > UU.byteLength) throw new EU(`${XU}: ${aU} bytes at ${pU}, ${cU}-aligned, outside ${UU.byteLength} bytes of memory`)
     }
 
-    function Km(mm, xm, Qm, am, Xm) {
-      return 0 === xm ? null : (Ym(mm, xm, Qm, am, Xm), new DataView(mm, xm, Qm))
+    function hU(UU, pU, aU, EU, cU) {
+      return 0 === aU ? null : (sU(pU, aU, EU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, cU), new UU(pU, aU, EU))
+    }
+
+    function DU(UU, pU, aU, EU, cU) {
+      return 0 === pU ? null : (sU(UU, pU, aU, EU, cU), new DataView(UU, pU, aU))
     }
   },
-  42310: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am,
-      f: () => um,
-      g: () => Vm,
-      h: () => Dm,
-      l: () => em,
-      m: () => Fm,
-      q: () => Km,
-      t: () => ym,
-      x: () => bm
+  42927: (UU, pU, aU) => {
+    aU.d(pU, {
+      D: () => MU,
+      d: () => EU,
+      f: () => bU,
+      j: () => KU,
+      m: () => VU,
+      q: () => AU,
+      t: () => nU,
+      x: () => DU,
+      z: () => vU
     });
-    class am extends Error {
-      constructor(mm) {
-        super(`the join's code did not load: ${mm instanceof Error?mm.message:String(mm)}`, {
-          cause: mm
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === mm || void 0 === mm ? void 0 : mm.request
+    class EU extends Error {
+      constructor(UU) {
+        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
+          cause: UU
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
       }
     }
-    let Xm = null,
-      Om = null,
-      nm = null;
-    const gm = [];
-    let Ym = null;
+    let cU = null,
+      XU = null,
+      dU = null;
+    const HU = [];
+    let sU = null;
 
-    function cm(mm, xm) {
+    function hU(UU, pU) {
       try {
-        mm(xm)
-      } catch (Qm) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Qm)
+        UU(pU)
+      } catch (aU) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", aU)
       }
     }
 
-    function Km() {
-      return Ym
+    function DU() {
+      return sU
     }
 
-    function ym(mm) {
-      null === Ym ? gm.push(mm) : cm(mm, Ym)
+    function vU(UU) {
+      null === sU ? HU.push(UU) : hU(UU, sU)
     }
 
-    function em(mm) {
-      return Xm ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(140), Qm.e(228), Qm.e(107), Qm.e(267), Qm.e(310), Qm.e(167), Qm.e(293), Qm.e(137), Qm.e(314), Qm.e(349), Qm.e(350), Qm.e(112), Qm.e(114), Qm.e(292), Qm.e(171), Qm.e(271), Qm.e(60), Qm.e(128), Qm.e(351), Qm.e(337), Qm.e(324), Qm.e(309), Qm.e(82)]).then((() => Qm(45683))).then((xm => {
-        xm.loadAudio(mm), Ym = xm;
-        for (const mm of gm.splice(0)) cm(mm, xm);
-        return xm
-      })).catch((mm => {
-        throw Xm = null, mm
-      })), Xm
+    function AU(UU) {
+      return cU ??= Promise.all([aU.e(103), aU.e(102), aU.e(140), aU.e(230), aU.e(107), aU.e(268), aU.e(311), aU.e(166), aU.e(294), aU.e(137), aU.e(315), aU.e(293), aU.e(351), aU.e(352), aU.e(113), aU.e(114), aU.e(170), aU.e(272), aU.e(60), aU.e(128), aU.e(353), aU.e(339), aU.e(325), aU.e(310), aU.e(193), aU.e(82)]).then((() => aU(46344))).then((pU => {
+        pU.loadAudio(UU), sU = pU;
+        for (const UU of HU.splice(0)) hU(UU, pU);
+        return pU
+      })).catch((UU => {
+        throw cU = null, UU
+      })), cU
     }
-    async function Fm(mm, xm) {
+    async function nU(UU, pU) {
       try {
-        const Qm = await em(mm);
-        await Qm.loadClientGame(xm)
-      } catch (Qm) {
-        throw new am(Qm)
+        const aU = await AU(UU);
+        await aU.loadClientGame(pU)
+      } catch (aU) {
+        throw new EU(aU)
       }
     }
 
-    function bm(mm, xm) {
-      Om = {
-        running: mm,
-        shell: xm
+    function MU(UU, pU) {
+      XU = {
+        running: UU,
+        shell: pU
       }
     }
 
-    function Vm() {
-      return nm
+    function KU() {
+      return dU
     }
-    async function Dm(mm) {
-      const xm = Om;
-      if ((null === xm || void 0 === xm ? void 0 : xm.running) !== mm) throw new Error("the core's session has ended");
-      const Qm = await em(xm.shell.audio).catch((mm => {
-        throw new am(mm)
+    async function VU(UU) {
+      const pU = XU;
+      if ((null === pU || void 0 === pU ? void 0 : pU.running) !== UU) throw new Error("the core's session has ended");
+      const aU = await AU(pU.shell.audio).catch((UU => {
+        throw new EU(UU)
       }));
-      if (null !== nm) return nm;
-      if (Om !== xm || mm.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (nm = Qm.startGameHost(mm, xm.shell), null === nm) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return nm
+      if (null !== dU) return dU;
+      if (XU !== pU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (dU = aU.startGameHost(UU, pU.shell), null === dU) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return dU
     }
 
-    function um() {
-      null !== nm && (null !== Ym ? Ym.endGameHost(nm) : nm.closeGame()), nm = null, Om = null
+    function bU() {
+      null !== dU && (null !== sU ? sU.endGameHost(dU) : dU.closeGame()), dU = null, XU = null
     }
   },
-  44454: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om,
-      h: () => gm
+  44992: (UU, pU, aU) => {
+    aU.d(pU, {
+      b: () => XU,
+      d: () => HU
     });
-    var am = Qm(135),
-      Xm = Qm(10523);
-    const Om = new Set(Xm.j),
-      nm = new Map;
+    var EU = aU(153),
+      cU = aU(10695);
+    const XU = new Set(cU.l),
+      dU = new Map;
 
-    function gm(mm, xm) {
-      let Qm = nm.get(xm);
-      void 0 === Qm && (Qm = new Map, nm.set(xm, Qm));
-      let Xm = Qm.get(mm);
-      return void 0 === Xm && (Xm = `${mm}${(0,am.l)(xm)}`, Qm.set(mm, Xm)), Xm
+    function HU(UU, pU) {
+      let aU = dU.get(pU);
+      void 0 === aU && (aU = new Map, dU.set(pU, aU));
+      let cU = aU.get(UU);
+      return void 0 === cU && (cU = `${UU}${(0,EU.s)(pU)}`, aU.set(UU, cU)), cU
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const UU in modules) Object.freeze(modules[UU]);
