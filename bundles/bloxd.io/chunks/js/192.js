@@ -1,689 +1,689 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  11057: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU
+  11162: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => wC
     });
-    var EU = aU(11064);
+    var IC = zC(11166);
 
-    function cU() {
-      return (0, EU.d)("Leave current game and play recording?")
+    function wC() {
+      return (0, IC.f)("Leave current game and play recording?")
     }
   },
-  11053: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => MU,
-      D: () => KU,
-      G: () => nU,
-      I: () => sU,
-      M: () => VU,
-      P: () => vU,
-      S: () => HU,
-      e: () => cU,
-      i: () => EU,
-      l: () => XU,
-      p: () => dU,
-      s: () => hU,
-      w: () => DU,
-      y: () => AU
+  11154: (CC, FC, zC) => {
+    zC.d(FC, {
+      B: () => NC,
+      C: () => iC,
+      D: () => MC,
+      E: () => kC,
+      F: () => tC,
+      J: () => pC,
+      N: () => yC,
+      e: () => wC,
+      h: () => IC,
+      k: () => cC,
+      o: () => gC,
+      s: () => GC,
+      v: () => vC,
+      y: () => nC
     });
-    const EU = [1, 2, 4, 8, 16, 32, 64],
-      cU = 5;
+    const IC = [1, 2, 4, 8, 16, 32, 64],
+      wC = 5;
 
-    function XU(UU, pU) {
-      return Math.max(0, Math.min(UU, pU))
+    function cC(CC, FC) {
+      return Math.max(0, Math.min(CC, FC))
     }
 
-    function dU(UU) {
-      const pU = UU.maxTick + 1,
-        aU = Math.max(1, Math.ceil(pU / UU.zoomLevel)),
-        EU = Math.floor(aU / 2);
-      let cU = UU.centerTick - EU;
-      cU = Math.max(0, Math.min(cU, UU.maxTick - aU + 1));
+    function gC(CC) {
+      const FC = CC.maxTick + 1,
+        zC = Math.max(1, Math.ceil(FC / CC.zoomLevel)),
+        IC = Math.floor(zC / 2);
+      let wC = CC.centerTick - IC;
+      wC = Math.max(0, Math.min(wC, CC.maxTick - zC + 1));
       return {
-        viewStart: cU,
-        viewEnd: Math.min(UU.maxTick, cU + aU - 1)
+        viewStart: wC,
+        viewEnd: Math.min(CC.maxTick, wC + zC - 1)
       }
     }
 
-    function HU(UU, pU, aU) {
-      return aU <= pU ? 0 : (UU - pU) / (aU - pU) * 100
+    function yC(CC, FC, zC) {
+      return zC <= FC ? 0 : (CC - FC) / (zC - FC) * 100
     }
 
-    function sU(UU, pU, aU) {
-      const EU = aU - pU;
-      return Math.round(pU + UU / 100 * EU)
+    function kC(CC, FC, zC) {
+      const IC = zC - FC;
+      return Math.round(FC + CC / 100 * IC)
     }
 
-    function hU(UU, pU) {
-      const aU = Math.floor(UU / pU / 60),
-        EU = Math.floor(UU / pU % 60),
-        cU = UU % pU;
-      return `${aU.toString().padStart(2,"0")}:${EU.toString().padStart(2,"0")}:${cU.toString().padStart(2,"0")}`
+    function GC(CC, FC) {
+      const zC = Math.floor(CC / FC / 60),
+        IC = Math.floor(CC / FC % 60),
+        wC = CC % FC;
+      return `${zC.toString().padStart(2,"0")}:${IC.toString().padStart(2,"0")}:${wC.toString().padStart(2,"0")}`
     }
 
-    function DU(UU) {
-      return Number.isInteger(UU) || EU.includes(UU) ? `${Math.round(UU)}\xd7` : `${UU.toFixed(1)}\xd7`
+    function vC(CC) {
+      return Number.isInteger(CC) || IC.includes(CC) ? `${Math.round(CC)}\xd7` : `${CC.toFixed(1)}\xd7`
     }
 
-    function vU(UU, pU) {
-      const aU = EU.indexOf(UU);
-      if (-1 !== aU) return "in" === pU ? EU[Math.min(aU + 1, EU.length - 1)] : EU[Math.max(aU - 1, 0)];
-      if ("in" === pU) {
-        for (const pU of EU)
-          if (pU >= UU) return pU;
-        return UU
+    function pC(CC, FC) {
+      const zC = IC.indexOf(CC);
+      if (-1 !== zC) return "in" === FC ? IC[Math.min(zC + 1, IC.length - 1)] : IC[Math.max(zC - 1, 0)];
+      if ("in" === FC) {
+        for (const FC of IC)
+          if (FC >= CC) return FC;
+        return CC
       }
-      for (let cU = EU.length - 1; cU >= 0; cU--)
-        if (EU[cU] <= UU) return EU[cU];
-      return EU[0]
+      for (let wC = IC.length - 1; wC >= 0; wC--)
+        if (IC[wC] <= CC) return IC[wC];
+      return IC[0]
     }
 
-    function AU(UU, pU) {
-      const aU = pU.getBoundingClientRect();
-      if (aU.width <= 0) return 0;
-      const EU = (UU - aU.left) / aU.width * 100;
-      return Math.max(0, Math.min(100, EU))
+    function nC(CC, FC) {
+      const zC = FC.getBoundingClientRect();
+      if (zC.width <= 0) return 0;
+      const IC = (CC - zC.left) / zC.width * 100;
+      return Math.max(0, Math.min(100, IC))
     }
 
-    function nU(UU, pU) {
-      return pU <= 0 ? 0 : UU / pU * 100
+    function MC(CC, FC) {
+      return FC <= 0 ? 0 : CC / FC * 100
     }
 
-    function MU(UU, pU, aU) {
-      const EU = [];
-      let cU = Math.ceil(UU / aU) * aU;
-      for (; cU <= pU;) EU.push(cU), cU += aU;
-      return EU
+    function NC(CC, FC, zC) {
+      const IC = [];
+      let wC = Math.ceil(CC / zC) * zC;
+      for (; wC <= FC;) IC.push(wC), wC += zC;
+      return IC
     }
 
-    function KU(UU, pU) {
-      return null !== UU && null !== pU && UU.inTick === pU.inTick && UU.outTick === pU.outTick
+    function iC(CC, FC) {
+      return null !== CC && null !== FC && CC.inTick === FC.inTick && CC.outTick === FC.outTick
     }
 
-    function VU(UU, pU, aU, EU) {
-      const cU = null !== aU && (UU < aU.inTick || UU > aU.outTick),
-        XU = KU(aU, EU);
+    function tC(CC, FC, zC, IC) {
+      const wC = null !== zC && (CC < zC.inTick || CC > zC.outTick),
+        cC = iC(zC, IC);
       return {
-        rA: Math.max(0, UU - 3 * pU),
-        clearMark: cU && XU,
-        pastMark: cU && !XU
+        tn: Math.max(0, CC - 3 * FC),
+        clearMark: wC && cC,
+        pastMark: wC && !cC
       }
     }
   },
-  11042: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => VU,
-      c: () => CU,
-      g: () => bU,
-      h: () => TU
+  11135: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => tC,
+      g: () => fC,
+      j: () => JC,
+      k: () => SC
     });
-    var EU = aU(76),
-      cU = aU(2760),
-      XU = aU(11045),
-      dU = aU(11048),
-      HU = aU(153);
-    const sU = "Someone";
-    class hU {
-      constructor(UU, pU) {
-        this.found = UU, this.scope = pU, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = UU.me, this.myTeam = null === UU.me ? void 0 : UU.teams.get(UU.me), this.subject = UU.ownRecording || "me" === pU ? UU.me : null
+    var IC = zC(81),
+      wC = zC(2744),
+      cC = zC(11144),
+      gC = zC(11150),
+      yC = zC(169);
+    const kC = "Someone";
+    class GC {
+      constructor(CC, FC) {
+        this.found = CC, this.scope = FC, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = CC.me, this.myTeam = null === CC.me ? void 0 : CC.teams.get(CC.me), this.subject = CC.ownRecording || "me" === FC ? CC.me : null
       }
-      shows(UU) {
+      shows(CC) {
         const {
-          me: pU,
-          myTeam: aU
-        } = this, EU = "me" === this.scope;
-        switch (UU.kind) {
+          me: FC,
+          myTeam: zC
+        } = this, IC = "me" === this.scope;
+        switch (CC.kind) {
           case "kill":
-            return !EU || UU.killer === pU || UU.victim === pU;
+            return !IC || CC.killer === FC || CC.victim === FC;
           case "death":
-            return !EU || UU.victim === pU;
+            return !IC || CC.victim === FC;
           case "bed":
-            return !EU || UU.breaker === pU || UU.team === aU;
+            return !IC || CC.breaker === FC || CC.team === zC;
           case "feed":
-            return !EU || UU.actor === pU || UU.targetId === pU;
+            return !IC || CC.actor === FC || CC.targetId === FC;
           case "armour":
-            return !EU && !this.found.ownRecording || UU.player === pU;
+            return !IC && !this.found.ownRecording || CC.player === FC;
           case "upgrade":
-            return !EU && !this.found.ownRecording || UU.team === aU
+            return !IC && !this.found.ownRecording || CC.team === zC
         }
       }
-      marker(UU) {
+      marker(CC) {
         const {
-          subject: pU
-        } = this, aU = null === pU ? void 0 : this.myTeam;
-        switch (UU.kind) {
+          subject: FC
+        } = this, zC = null === FC ? void 0 : this.myTeam;
+        switch (CC.kind) {
           case "kill": {
-            const aU = UU.streak > 0 ? ` \xb7 ${UU.streak} kill streak` : "",
-              EU = `${UU.finalKill?"Final kill: ":""}${this.name(UU.killer)} eliminated ${this.name(UU.victim,"you")}${aU}`;
-            if (UU.victim === pU) return {
-              rA: UU.rA,
+            const zC = CC.streak > 0 ? ` \xb7 ${CC.streak} kill streak` : "",
+              IC = `${CC.finalKill?"Final kill: ":""}${this.name(CC.killer)} eliminated ${this.name(CC.victim,"you")}${zC}`;
+            if (CC.victim === FC) return {
+              tn: CC.tn,
               icon: "skull",
               tone: "bad",
-              label: EU
+              label: IC
             };
-            const cU = UU.finalKill ? "star" : UU.streak > 0 ? "fire" : "swords";
+            const wC = CC.finalKill ? "star" : CC.streak > 0 ? "fire" : "swords";
             return {
-              rA: UU.rA,
-              icon: cU,
-              tone: UU.killer === pU ? "good" : "neutral",
-              label: EU
+              tn: CC.tn,
+              icon: wC,
+              tone: CC.killer === FC ? "good" : "neutral",
+              label: IC
             }
           }
           case "death":
             return {
-              rA: UU.rA, icon: "skull", tone: UU.victim === pU ? "bad" : "neutral", label: `${this.name(UU.victim)} died`
+              tn: CC.tn, icon: "skull", tone: CC.victim === FC ? "bad" : "neutral", label: `${this.name(CC.victim)} died`
             };
           case "bed": {
-            var EU;
-            const cU = null === UU.breaker ? null !== (EU = UU.breakerName) && void 0 !== EU ? EU : "Something" : this.name(UU.breaker),
-              XU = UU.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,HU.A)(UU.team)} bed`,
-              dU = UU.team === aU ? "bad" : UU.breaker === pU && null !== pU ? "good" : "neutral";
+            var IC;
+            const wC = null === CC.breaker ? null !== (IC = CC.breakerName) && void 0 !== IC ? IC : "Something" : this.name(CC.breaker),
+              cC = CC.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,yC.C)(CC.team)} bed`,
+              gC = CC.team === zC ? "bad" : CC.breaker === FC && null !== FC ? "good" : "neutral";
             return {
-              rA: UU.rA,
+              tn: CC.tn,
               icon: "hammer",
-              tone: dU,
-              label: `${cU} broke ${XU}`
+              tone: gC,
+              label: `${wC} broke ${cC}`
             }
           }
           case "feed": {
-            const pU = null === UU.targetId ? UU.targetName : this.name(UU.targetId, "you"),
-              aU = null === pU ? "" : ` \u2192 ${pU}`,
-              EU = "" === UU.withItem ? "" : ` (${UU.withItem})`;
+            const FC = null === CC.targetId ? CC.targetName : this.name(CC.targetId, "you"),
+              zC = null === FC ? "" : ` \u2192 ${FC}`,
+              IC = "" === CC.withItem ? "" : ` (${CC.withItem})`;
             return {
-              rA: UU.rA,
+              tn: CC.tn,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(UU.actor)}${aU}${EU}`
+              label: `${this.name(CC.actor)}${zC}${IC}`
             }
           }
           case "armour":
             return {
-              rA: UU.rA, icon: "shield", tone: UU.player === pU ? "good" : "neutral", label: `${this.name(UU.player)} got ${UU.material} armour`
+              tn: CC.tn, icon: "shield", tone: CC.player === FC ? "good" : "neutral", label: `${this.name(CC.player)} got ${CC.material} armour`
             };
           case "upgrade": {
-            const pU = UU.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,HU.A)(UU.team)} team`;
+            const FC = CC.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,yC.C)(CC.team)} team`;
             return {
-              rA: UU.rA,
+              tn: CC.tn,
               icon: "angles-up",
-              tone: UU.team === aU ? "good" : "neutral",
-              label: `${pU} upgraded armour to ${UU.tier}`
+              tone: CC.team === zC ? "good" : "neutral",
+              label: `${FC} upgraded armour to ${CC.tier}`
             }
           }
         }
       }
-      name(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return UU === this.me && this.found.ownRecording ? pU : this.found.names.get(UU) || sU
+      name(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return CC === this.me && this.found.ownRecording ? FC : this.found.names.get(CC) || kC
       }
     }
 
-    function DU(UU, pU) {
-      const aU = new hU(UU, null === UU.me ? "all" : pU);
-      return UU.moments.filter((UU => aU.shows(UU))).map((UU => aU.marker(UU)))
+    function vC(CC, FC) {
+      const zC = new GC(CC, null === CC.me ? "all" : FC);
+      return CC.moments.filter((CC => zC.shows(CC))).map((CC => zC.marker(CC)))
     }
 
-    function vU(UU, pU, aU) {
-      const EU = UU.moments.filter((UU => UU.rA >= pU && UU.rA <= aU)).map((UU => ({
-        ...UU,
-        rA: UU.rA - pU
+    function pC(CC, FC, zC) {
+      const IC = CC.moments.filter((CC => CC.tn >= FC && CC.tn <= zC)).map((CC => ({
+        ...CC,
+        tn: CC.tn - FC
       })));
       return {
-        ...UU,
-        moments: EU
+        ...CC,
+        moments: IC
       }
     }
-    var AU = aU(1709);
-    var nU = aU(11053);
-    const MU = new class {
-      constructor(UU, pU, aU) {
-        this.scan = UU, this.replayId = pU, this.playbackMark = aU, this.listeners = new AU.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var nC = zC(1697);
+    var MC = zC(11154);
+    const NC = new class {
+      constructor(CC, FC, zC) {
+        this.scan = CC, this.replayId = FC, this.playbackMark = zC, this.listeners = new nC.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(UU, pU) {
-        var aU, EU;
-        let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const XU = ++this.opens;
-        this.opening.add(XU), this.crop = null;
-        const dU = this.startScan(UU, XU, cU);
+      async open(CC, FC) {
+        var zC, IC;
+        let wC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const cC = ++this.opens;
+        this.opening.add(cC), this.crop = null;
+        const gC = this.startScan(CC, cC, wC);
         try {
-          await pU()
-        } catch (DU) {
-          var HU;
-          throw this.opening.delete(XU), null === (HU = this.scanning.get(XU)) || void 0 === HU || HU.abort(), this.showSettled(), DU
+          await FC()
+        } catch (vC) {
+          var yC;
+          throw this.opening.delete(cC), null === (yC = this.scanning.get(cC)) || void 0 === yC || yC.abort(), this.showSettled(), vC
         }
-        this.opening.delete(XU);
-        const sU = this.replayId(),
-          hU = this.playbackMark();
-        null !== sU && XU > (null !== (aU = null === (EU = this.settled) || void 0 === EU ? void 0 : EU.open) && void 0 !== aU ? aU : this.shownOpen) && (this.settled = {
-          open: XU,
-          replayId: sU,
-          scan: dU,
-          openedMark: hU
+        this.opening.delete(cC);
+        const kC = this.replayId(),
+          GC = this.playbackMark();
+        null !== kC && cC > (null !== (zC = null === (IC = this.settled) || void 0 === IC ? void 0 : IC.open) && void 0 !== zC ? zC : this.shownOpen) && (this.settled = {
+          open: cC,
+          replayId: kC,
+          scan: gC,
+          openedMark: GC
         }), this.showSettled()
       }
-      noteCrop(UU, pU, aU) {
-        var EU;
-        const cU = (null === (EU = this.shown) || void 0 === EU ? void 0 : EU.replayId) === UU ? this.shown : null;
-        this.crop = cU && {
-          fromId: UU,
-          scan: cU.scan,
-          crops: [...cU.crops, {
-            start: pU,
-            end: aU
+      noteCrop(CC, FC, zC) {
+        var IC;
+        const wC = (null === (IC = this.shown) || void 0 === IC ? void 0 : IC.replayId) === CC ? this.shown : null;
+        this.crop = wC && {
+          fromId: CC,
+          scan: wC.scan,
+          crops: [...wC.crops, {
+            start: FC,
+            end: zC
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(UU) {
+      noteReplayId(CC) {
         const {
-          crop: pU
+          crop: FC
         } = this;
-        null !== pU && null !== UU && UU !== pU.fromId && (this.crop = null, this.show(UU, pU.scan, pU.crops, null))
+        null !== FC && null !== CC && CC !== FC.fromId && (this.crop = null, this.show(CC, FC.scan, FC.crops, null))
       }
-      momentsFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.moments : null
+      momentsFor(CC) {
+        return null !== this.shown && this.shown.replayId === CC ? this.shown.moments : null
       }
-      scopeFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.scan.scope : null
+      scopeFor(CC) {
+        return null !== this.shown && this.shown.replayId === CC ? this.shown.scan.scope : null
       }
-      openedMarkFor(UU) {
-        return null !== this.shown && this.shown.replayId === UU ? this.shown.openedMark : null
+      openedMarkFor(CC) {
+        return null !== this.shown && this.shown.replayId === CC ? this.shown.openedMark : null
       }
-      followedFor(UU) {
-        var pU;
-        if (null === this.shown || this.shown.replayId !== UU) return null;
+      followedFor(CC) {
+        var FC;
+        if (null === this.shown || this.shown.replayId !== CC) return null;
         const {
-          crops: aU,
-          scan: EU
+          crops: zC,
+          scan: IC
         } = this.shown;
-        return 0 === aU.length || !0 === (null === (pU = EU.followed) || void 0 === pU ? void 0 : pU.whole) ? EU.followed : null
+        return 0 === zC.length || !0 === (null === (FC = IC.followed) || void 0 === FC ? void 0 : FC.whole) ? IC.followed : null
       }
-      chooseScope(UU, pU) {
-        var aU;
-        (null === (aU = this.shown) || void 0 === aU ? void 0 : aU.replayId) === UU && (this.shown.scan.scope = pU, this.changed())
+      chooseScope(CC, FC) {
+        var zC;
+        (null === (zC = this.shown) || void 0 === zC ? void 0 : zC.replayId) === CC && (this.shown.scan.scope = FC, this.changed())
       }
-      subscribe(UU) {
-        return this.listeners.add(UU)
+      subscribe(CC) {
+        return this.listeners.add(CC)
       }
-      startScan(UU, pU, aU) {
-        const EU = {
+      startScan(CC, FC, zC) {
+        const IC = {
             found: null,
             scope: null,
-            followed: aU
+            followed: zC
           },
-          cU = new AbortController;
-        return this.scanning.set(pU, cU), this.scan(UU, cU.signal).then((UU => {
-          var pU;
-          EU.found = UU, (null === (pU = this.shown) || void 0 === pU ? void 0 : pU.scan) === EU && this.show(this.shown.replayId, EU, this.shown.crops, this.shown.openedMark)
-        }), (UU => {
-          console.error(UU)
+          wC = new AbortController;
+        return this.scanning.set(FC, wC), this.scan(CC, wC.signal).then((CC => {
+          var FC;
+          IC.found = CC, (null === (FC = this.shown) || void 0 === FC ? void 0 : FC.scan) === IC && this.show(this.shown.replayId, IC, this.shown.crops, this.shown.openedMark)
+        }), (CC => {
+          console.error(CC)
         })).finally((() => {
-          this.scanning.delete(pU)
-        })), EU
+          this.scanning.delete(FC)
+        })), IC
       }
       showSettled() {
         const {
-          settled: UU
+          settled: CC
         } = this;
-        if (null !== UU && ![...this.opening].some((pU => pU > UU.open)) && (this.settled = null, this.replayId() === UU.replayId)) {
-          for (const [pU, aU] of this.scanning) pU < UU.open && aU.abort();
-          this.shownOpen = UU.open, this.show(UU.replayId, UU.scan, [], UU.openedMark)
+        if (null !== CC && ![...this.opening].some((FC => FC > CC.open)) && (this.settled = null, this.replayId() === CC.replayId)) {
+          for (const [FC, zC] of this.scanning) FC < CC.open && zC.abort();
+          this.shownOpen = CC.open, this.show(CC.replayId, CC.scan, [], CC.openedMark)
         }
       }
-      show(UU, pU, aU, EU) {
-        const cU = pU.found && aU.reduce(((UU, pU) => vU(UU, pU.start, pU.end)), pU.found);
+      show(CC, FC, zC, IC) {
+        const wC = FC.found && zC.reduce(((CC, FC) => pC(CC, FC.start, FC.end)), FC.found);
         this.shown = {
-          replayId: UU,
-          scan: pU,
-          crops: aU,
-          moments: cU,
-          openedMark: EU
+          replayId: CC,
+          scan: FC,
+          crops: zC,
+          moments: wC,
+          openedMark: IC
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((UU => {
-          UU()
+        this.listeners.forEach((CC => {
+          CC()
         }))
       }
-    }((async function(UU, pU) {
-      var EU;
-      if (UU.byteLength > (null !== (EU = (0, XU.b)().maxBytes) && void 0 !== EU ? EU : 1 / 0)) return null;
-      const cU = UU.slice(),
-        dU = await aU.e(306).then((() => aU(44842)));
-      if (pU.aborted) return null;
-      const HU = new dU.default;
-      return new Promise(((UU, aU) => {
-        pU.addEventListener("abort", (() => {
-          HU.terminate(), UU(null)
-        })), HU.onmessage = pU => {
-          HU.terminate(), UU(pU.data)
-        }, HU.onerror = UU => {
-          HU.terminate(), aU(new Error(`Reading the replay's moments failed: ${UU.message}`))
-        }, HU.postMessage(cU, [cU.buffer])
+    }((async function(CC, FC) {
+      var IC;
+      if (CC.byteLength > (null !== (IC = (0, cC.e)().maxBytes) && void 0 !== IC ? IC : 1 / 0)) return null;
+      const wC = CC.slice(),
+        gC = await zC.e(306).then((() => zC(44628)));
+      if (FC.aborted) return null;
+      const yC = new gC.default;
+      return new Promise(((CC, zC) => {
+        FC.addEventListener("abort", (() => {
+          yC.terminate(), CC(null)
+        })), yC.onmessage = FC => {
+          yC.terminate(), CC(FC.data)
+        }, yC.onerror = CC => {
+          yC.terminate(), zC(new Error(`Reading the replay's moments failed: ${CC.message}`))
+        }, yC.postMessage(wC, [wC.buffer])
       }))
     }), (() => {
-      var UU, pU;
-      return null !== (UU = null === (pU = cU.gameBridge.latest("replay")) || void 0 === pU ? void 0 : pU.id) && void 0 !== UU ? UU : null
+      var CC, FC;
+      return null !== (CC = null === (FC = wC.gameBridge.latest("replay")) || void 0 === FC ? void 0 : FC.id) && void 0 !== CC ? CC : null
     }), (() => {
-      var UU, pU;
-      return null !== (UU = null === (pU = cU.gameBridge.latest("replayEdits")) || void 0 === pU ? void 0 : pU.playbackMark) && void 0 !== UU ? UU : null
+      var CC, FC;
+      return null !== (CC = null === (FC = wC.gameBridge.latest("replayEdits")) || void 0 === FC ? void 0 : FC.playbackMark) && void 0 !== CC ? CC : null
     }));
-    let KU = !1;
+    let iC = !1;
 
-    function VU() {
-      return KU
+    function tC() {
+      return iC
     }
-    async function bU(UU, pU) {
-      const aU = KU;
-      KU = void 0 !== pU.matchKey;
+    async function JC(CC, FC) {
+      const zC = iC;
+      iC = void 0 !== FC.matchKey;
       try {
-        await MU.open(UU, (() => (0, XU.b)().open(UU, pU)), (0, dU.c)(UU, pU))
-      } catch (EU) {
-        throw KU = aU, EU
+        await NC.open(CC, (() => (0, cC.e)().open(CC, FC)), (0, gC.d)(CC, FC))
+      } catch (IC) {
+        throw iC = zC, IC
       }
     }
 
-    function CU(UU, pU, aU) {
-      MU.noteCrop(UU, pU, aU)
+    function fC(CC, FC, zC) {
+      NC.noteCrop(CC, FC, zC)
     }
 
-    function rU(UU, pU, aU, EU) {
-      return null !== pU && UU.names.has(pU.Uc) && (pU.whole || null === EU || (0, nU.D)(aU, EU)) ? {
-        ...UU,
-        me: pU.Uc
-      } : UU
+    function UC(CC, FC, zC, IC) {
+      return null !== FC && CC.names.has(FC.Fw) && (FC.whole || null === IC || (0, MC.C)(zC, IC)) ? {
+        ...CC,
+        me: FC.Fw
+      } : CC
     }
 
-    function TU(UU, pU) {
-      const [, aU] = (0, EU.useReducer)((UU => UU + 1), 0);
-      (0, EU.useEffect)((() => (aU(), MU.subscribe(aU))), []), (0, EU.useEffect)((() => {
-        MU.noteReplayId(UU)
-      }), [UU]);
-      const cU = MU.momentsFor(UU),
-        XU = MU.openedMarkFor(UU),
-        dU = MU.followedFor(UU),
-        HU = (0, EU.useMemo)((() => null === cU ? null : rU(cU, dU, pU, XU)), [cU, dU, pU, XU]),
-        hU = MU.scopeFor(UU),
-        vU = null === HU || null === HU.me ? "all" : null !== hU && void 0 !== hU ? hU : HU.ownRecording ? "me" : "all",
-        AU = (0, EU.useMemo)((() => null === HU ? [] : DU(HU, vU)), [HU, vU]),
-        nU = (0, EU.useCallback)((pU => {
-          null !== UU && MU.chooseScope(UU, pU)
-        }), [UU]);
-      return (0, EU.useMemo)((() => {
-        if (null === HU || 0 === HU.moments.length) return null;
-        const UU = null === HU.me ? null : HU.ownRecording ? "Me" : HU.names.get(HU.me) || sU,
-          pU = HU.ownRecording ? null : XU;
+    function SC(CC, FC) {
+      const [, zC] = (0, IC.useReducer)((CC => CC + 1), 0);
+      (0, IC.useEffect)((() => (zC(), NC.subscribe(zC))), []), (0, IC.useEffect)((() => {
+        NC.noteReplayId(CC)
+      }), [CC]);
+      const wC = NC.momentsFor(CC),
+        cC = NC.openedMarkFor(CC),
+        gC = NC.followedFor(CC),
+        yC = (0, IC.useMemo)((() => null === wC ? null : UC(wC, gC, FC, cC)), [wC, gC, FC, cC]),
+        GC = NC.scopeFor(CC),
+        pC = null === yC || null === yC.me ? "all" : null !== GC && void 0 !== GC ? GC : yC.ownRecording ? "me" : "all",
+        nC = (0, IC.useMemo)((() => null === yC ? [] : vC(yC, pC)), [yC, pC]),
+        MC = (0, IC.useCallback)((FC => {
+          null !== CC && NC.chooseScope(CC, FC)
+        }), [CC]);
+      return (0, IC.useMemo)((() => {
+        if (null === yC || 0 === yC.moments.length) return null;
+        const CC = null === yC.me ? null : yC.ownRecording ? "Me" : yC.names.get(yC.me) || kC,
+          FC = yC.ownRecording ? null : cC;
         return {
-          markers: AU,
-          followed: UU,
-          scope: vU,
-          onScopeChange: nU,
-          gameMark: pU
+          markers: nC,
+          followed: CC,
+          scope: pC,
+          onScopeChange: MC,
+          gameMark: FC
         }
-      }), [HU, AU, nU, XU, vU])
+      }), [yC, nC, MC, cC, pC])
     }
   },
-  11017: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => CU,
-      e: () => TU,
-      i: () => MU,
-      l: () => KU,
-      o: () => VU
+  11113: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => fC,
+      h: () => SC,
+      i: () => NC,
+      l: () => iC,
+      o: () => tC
     });
-    var EU = aU(2760),
-      cU = aU(2791),
-      XU = aU(11024),
-      dU = aU(11029),
-      HU = aU(7397),
-      sU = aU(11042),
-      hU = aU(11057),
-      DU = aU(11066),
-      vU = aU(2231);
-    let AU = !1;
-    const nU = new Set;
+    var IC = zC(2744),
+      wC = zC(2778),
+      cC = zC(11122),
+      gC = zC(11124),
+      yC = zC(7404),
+      kC = zC(11135),
+      GC = zC(11162),
+      vC = zC(11172),
+      pC = zC(2229);
+    let nC = !1;
+    const MC = new Set;
 
-    function MU(UU) {
-      return nU.has(UU)
+    function NC(CC) {
+      return MC.has(CC)
     }
-    async function KU(UU, pU) {
-      const aU = await (0, XU.b)(UU).catch((pU => {
-          throw pU instanceof Error && pU.message === dU.b.matchNotKept.text && nU.add(UU), pU
+    async function iC(CC, FC) {
+      const zC = await (0, cC.c)(CC).catch((FC => {
+          throw FC instanceof Error && FC.message === gC.d.matchNotKept.text && MC.add(CC), FC
         })),
         {
-          followEntityId: EU
-        } = pU;
-      await rU(null === EU ? aU : {
-        bytes: aU.bytes,
+          followEntityId: IC
+        } = FC;
+      await UC(null === IC ? zC : {
+        bytes: zC.bytes,
         source: {
-          ...aU.source,
-          followEntityId: EU
+          ...zC.source,
+          followEntityId: IC
         }
       }, {
-        fromStart: "start" === pU.from
+        fromStart: "start" === FC.from
       })
     }
-    async function VU(UU, pU) {
-      if (!AU && bU(UU)) {
-        AU = !0;
+    async function tC(CC, FC) {
+      if (!nC && JC(CC)) {
+        nC = !0;
         try {
-          if (!await (0, hU.d)() || !bU(UU)) return;
-          const EU = await (0, XU.b)(UU).catch((pU => {
-            var aU;
-            pU instanceof Error && pU.message === dU.b.matchNotKept.text && (nU.add(UU), (null === (aU = cU.e.values.matchReplay) || void 0 === aU ? void 0 : aU.key) === UU && cU.e.apply({
+          if (!await (0, GC.e)() || !JC(CC)) return;
+          const IC = await (0, cC.c)(CC).catch((FC => {
+            var zC;
+            FC instanceof Error && FC.message === gC.d.matchNotKept.text && (MC.add(CC), (null === (zC = wC.d.values.matchReplay) || void 0 === zC ? void 0 : zC.key) === CC && wC.d.apply({
               matchReplay: null
             }));
-            throw pU
+            throw FC
           }));
-          if (!bU(UU)) return;
-          (0, vU.l)();
+          if (!JC(CC)) return;
+          (0, pC.i)();
           const {
-            pathname: HU,
-            search: sU
+            pathname: yC,
+            search: kC
           } = window.location;
-          HU.startsWith("/play/") && (0, DU.j)(HU + sU);
+          yC.startsWith("/play/") && (0, vC.i)(yC + kC);
           try {
-            await rU({
-              bytes: EU.bytes,
+            await UC({
+              bytes: IC.bytes,
               source: {
-                ...EU.source,
-                followEntityId: pU
+                ...IC.source,
+                followEntityId: FC
               }
             }, {
               fromStart: !1
             })
-          } catch (aU) {
-            throw CU() && (0, DU.j)("/"), aU
+          } catch (zC) {
+            throw fC() && (0, vC.i)("/"), zC
           }
         } finally {
-          AU = !1
+          nC = !1
         }
       }
     }
 
-    function bU(UU) {
-      var pU;
-      return (null === (pU = cU.e.values.matchReplay) || void 0 === pU ? void 0 : pU.key) === UU && CU() && !(0, HU.d)()
+    function JC(CC) {
+      var FC;
+      return (null === (FC = wC.d.values.matchReplay) || void 0 === FC ? void 0 : FC.key) === CC && fC() && !(0, yC.h)()
     }
 
-    function CU() {
+    function fC() {
       const {
-        websocketUrl: UU,
-        replay: pU
-      } = EU.gameBridge.latest("connectedGame");
-      return null !== UU && !pU
+        websocketUrl: CC,
+        replay: FC
+      } = IC.gameBridge.latest("connectedGame");
+      return null !== CC && !FC
     }
-    async function rU(UU, pU) {
+    async function UC(CC, FC) {
       let {
-        fromStart: aU
-      } = pU;
-      await fU({
-        bytes: UU.bytes,
-        source: aU ? {
-          ...UU.source,
-          fromStart: aU
-        } : UU.source
-      }), EU.gameBridge.send("setReplayPlaying", !0)
+        fromStart: zC
+      } = FC;
+      await PC({
+        bytes: CC.bytes,
+        source: zC ? {
+          ...CC.source,
+          fromStart: zC
+        } : CC.source
+      }), IC.gameBridge.send("setReplayPlaying", !0)
     }
-    async function TU(UU) {
-      await fU(UU);
+    async function SC(CC) {
+      await PC(CC);
       const {
-        fromStart: pU,
-        followEntityId: aU,
-        matchKey: cU
-      } = UU.source;
-      !0 !== pU && null === (null !== aU && void 0 !== aU ? aU : null) && void 0 === cU || EU.gameBridge.send("setReplayPlaying", !0)
+        fromStart: FC,
+        followEntityId: zC,
+        matchKey: wC
+      } = CC.source;
+      !0 !== FC && null === (null !== zC && void 0 !== zC ? zC : null) && void 0 === wC || IC.gameBridge.send("setReplayPlaying", !0)
     }
-    async function fU(UU) {
+    async function PC(CC) {
       let {
-        bytes: pU,
-        source: aU
-      } = UU;
-      (0, HU.j)(!0), await (0, sU.g)(pU, aU), !0 === aU.fromStart && EU.gameBridge.send("playReplayFromStart", null)
+        bytes: FC,
+        source: zC
+      } = CC;
+      (0, yC.k)(!0), await (0, kC.j)(FC, zC), !0 === zC.fromStart && IC.gameBridge.send("playReplayFromStart", null)
     }
   },
-  11024: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => VU,
-      e: () => KU,
-      h: () => MU,
-      k: () => vU,
-      n: () => nU
+  11122: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => tC,
+      e: () => iC,
+      h: () => NC,
+      j: () => pC,
+      m: () => MC
     });
-    var EU = aU(11034),
-      cU = aU(434),
-      XU = aU(2056),
-      dU = aU(116),
-      HU = aU(1484),
-      sU = aU(11029);
-    const hU = "~potg",
-      DU = "~start";
+    var IC = zC(11126),
+      wC = zC(453),
+      cC = zC(2052),
+      gC = zC(125),
+      yC = zC(1479),
+      kC = zC(11124);
+    const GC = "~potg",
+      vC = "~start";
 
-    function vU(UU, pU) {
+    function pC(CC, FC) {
       const {
-        from: aU,
-        followEntityId: cU
-      } = pU, XU = null !== cU && EU.c.test(cU) ? `~${cU}` : "";
-      return "start" === aU ? "" === XU ? UU : `${UU}${DU}${XU}` : `${UU}${hU}${XU}`
+        from: zC,
+        followEntityId: wC
+      } = FC, cC = null !== wC && IC.d.test(wC) ? `~${wC}` : "";
+      return "start" === zC ? "" === cC ? CC : `${CC}${vC}${cC}` : `${CC}${GC}${cC}`
     }
 
-    function AU(UU) {
-      const pU = UU.includes(DU),
-        aU = pU ? DU : hU,
-        cU = UU.indexOf(aU),
-        XU = cU < 0 ? UU : UU.slice(0, cU);
-      if (!(0, EU.o)(XU)) return null;
-      if (cU < 0) return {
-        key: XU,
+    function nC(CC) {
+      const FC = CC.includes(vC),
+        zC = FC ? vC : GC,
+        wC = CC.indexOf(zC),
+        cC = wC < 0 ? CC : CC.slice(0, wC);
+      if (!(0, IC.n)(cC)) return null;
+      if (wC < 0) return {
+        key: cC,
         start: {
           from: "start",
           followEntityId: null
         }
       };
-      const dU = UU.slice(cU + aU.length);
-      if ("" !== dU && !dU.startsWith("~")) return null;
+      const gC = CC.slice(wC + zC.length);
+      if ("" !== gC && !gC.startsWith("~")) return null;
       return {
-        key: XU,
+        key: cC,
         start: {
-          from: pU ? "start" : "playOfTheGame",
-          followEntityId: EU.c.test(dU.slice(1)) ? dU.slice(1) : null
+          from: FC ? "start" : "playOfTheGame",
+          followEntityId: IC.d.test(gC.slice(1)) ? gC.slice(1) : null
         }
       }
     }
 
-    function nU() {
-      const UU = dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM);
-      return null === UU ? null : (dU.currentUrl.removeSearchParam(dU.MATCH_REPLAY_PARAM), AU(UU))
+    function MC() {
+      const CC = gC.currentUrl.getSearchParam(gC.MATCH_REPLAY_PARAM);
+      return null === CC ? null : (gC.currentUrl.removeSearchParam(gC.MATCH_REPLAY_PARAM), nC(CC))
     }
 
-    function MU() {
-      return dU.currentUrl.getSearchParam(dU.MATCH_REPLAY_PARAM)
+    function NC() {
+      return gC.currentUrl.getSearchParam(gC.MATCH_REPLAY_PARAM)
     }
 
-    function KU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MU();
-      if (null === pU) return UU;
-      const aU = new URL(UU, window.location.origin);
-      return aU.searchParams.set(dU.MATCH_REPLAY_PARAM, pU), aU.pathname + aU.search + aU.hash
+    function iC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NC();
+      if (null === FC) return CC;
+      const zC = new URL(CC, window.location.origin);
+      return zC.searchParams.set(gC.MATCH_REPLAY_PARAM, FC), zC.pathname + zC.search + zC.hash
     }
-    async function VU(UU) {
-      (0, sU.g)(sU.b.matchDownloading);
+    async function tC(CC) {
+      (0, kC.h)(kC.d.matchDownloading);
       try {
         return {
-          bytes: await XU.e.getMatchReplay(await HU.userContextManager.getCurrentUserContext(), UU),
+          bytes: await cC.d.getMatchReplay(await yC.userContextManager.getCurrentUserContext(), CC),
           source: {
-            fileName: UU.slice(UU.lastIndexOf("/") + 1),
-            matchKey: UU
+            fileName: CC.slice(CC.lastIndexOf("/") + 1),
+            matchKey: CC
           }
         }
-      } catch (pU) {
-        const UU = pU instanceof cU.c && 435 === pU.httpCode && (0, EU.k)(pU.responseBody) ? sU.b.matchNotKept : sU.b.matchDownloadFailed;
-        throw new Error(UU.text, {
-          cause: pU
+      } catch (FC) {
+        const CC = FC instanceof wC.b && 435 === FC.httpCode && (0, IC.j)(FC.responseBody) ? kC.d.matchNotKept : kC.d.matchDownloadFailed;
+        throw new Error(CC.text, {
+          cause: FC
         })
       } finally {
-        (0, sU.e)(sU.b.matchDownloading)
+        (0, kC.f)(kC.d.matchDownloading)
       }
     }
   },
-  11066: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => HU,
-      g: () => XU,
-      j: () => cU
+  11172: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC,
+      g: () => cC,
+      i: () => wC
     });
-    let EU = "/";
+    let IC = "/";
 
-    function cU(UU) {
-      EU = UU
+    function wC(CC) {
+      IC = CC
     }
 
-    function XU() {
-      return EU
+    function cC() {
+      return IC
     }
-    let dU = !1;
-    async function HU(UU, pU) {
-      if (!dU) {
-        dU = !0;
+    let gC = !1;
+    async function yC(CC, FC) {
+      if (!gC) {
+        gC = !0;
         try {
           const [{
-            reloadBloxd: EU
+            reloadBloxd: IC
           }, {
-            NotificationProvider: cU
-          }] = await Promise.all([Promise.resolve().then((() => aU(2485))), Promise.resolve().then((() => aU(1897)))]);
-          if (!UU || !0 === await cU.showPromptPopup({
+            NotificationProvider: wC
+          }] = await Promise.all([Promise.resolve().then((() => zC(2470))), Promise.resolve().then((() => zC(1874)))]);
+          if (!CC || !0 === await wC.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void EU(pU)
-        } catch (EU) {
-          console.error("Leaving the replay failed", EU)
+            }).getResult()) return void IC(FC)
+        } catch (IC) {
+          console.error("Leaving the replay failed", IC)
         }
-        dU = !1
+        gC = !1
       }
     }
   },
-  11064: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => XU,
-      d: () => dU
+  11166: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => cC,
+      f: () => gC
     });
-    var EU = aU(2760),
-      cU = aU(1897);
-    async function XU(UU) {
-      return !0 === await cU.NotificationProvider.showPromptPopup({
-        title: UU,
+    var IC = zC(2744),
+      wC = zC(1874);
+    async function cC(CC) {
+      return !0 === await wC.NotificationProvider.showPromptPopup({
+        title: CC,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function dU(UU) {
-      return null === EU.gameBridge.latest("connectedGame").websocketUrl || XU(UU)
+    async function gC(CC) {
+      return null === IC.gameBridge.latest("connectedGame").websocketUrl || cC(CC)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

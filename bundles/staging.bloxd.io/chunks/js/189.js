@@ -1,194 +1,194 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  10981: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => TU
+  11076: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => SC
     });
-    var EU = aU(76),
-      cU = aU(2082),
-      XU = aU(2760),
-      dU = aU(1428),
-      HU = aU(1609),
-      sU = aU(2027),
-      hU = aU(2071),
-      DU = aU(8121),
-      vU = aU(1482),
-      AU = aU(3855),
-      nU = aU(10985),
-      MU = aU(11106),
-      KU = aU(8118),
-      VU = aU(11108),
-      bU = aU(3945),
-      CU = aU(11095),
-      rU = aU(1455);
+    var IC = zC(81),
+      wC = zC(2081),
+      cC = zC(2744),
+      gC = zC(1426),
+      yC = zC(1598),
+      kC = zC(2009),
+      GC = zC(2068),
+      vC = zC(8140),
+      pC = zC(1473),
+      nC = zC(3882),
+      MC = zC(11079),
+      NC = zC(11216),
+      iC = zC(8131),
+      tC = zC(11218),
+      JC = zC(3969),
+      fC = zC(11201),
+      UC = zC(1449);
 
-    function TU() {
-      var UU;
+    function SC() {
+      var CC;
       const {
-        t: pU
-      } = (0, HU.J)(), aU = (0, hU.useNavigatePreserveSearch)(), TU = (0, cU.u)(), {
-        urlId: fU = ""
-      } = (0, cU.B)(), {
-        userContext: WU,
-        isUserContextUpdating: qU
-      } = (0, vU.d)(), [lU, RU] = (0, EU.useState)({
+        t: FC
+      } = (0, yC.D)(), zC = (0, GC.useNavigatePreserveSearch)(), SC = (0, wC.t)(), {
+        urlId: PC = ""
+      } = (0, wC.C)(), {
+        userContext: WC,
+        isUserContextUpdating: VC
+      } = (0, pC.d)(), [aC, HC] = (0, IC.useState)({
         status: "loading"
-      }), [FU, PU] = (0, EU.useState)(0), [IU] = (0, EU.useState)(Date.now);
-      (0, EU.useEffect)((() => {
-        XU.gameBridge.send("leaveGame", {
+      }), [RC, OC] = (0, IC.useState)(0), [bC] = (0, IC.useState)(Date.now);
+      (0, IC.useEffect)((() => {
+        cC.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), dU.d.close({
+        }), gC.f.close({
           gameState: "landingPage"
         })
-      }), [TU.key]), (0, EU.useEffect)((() => {
-        if (qU) return;
-        let UU = !1;
-        return RU({
+      }), [SC.key]), (0, IC.useEffect)((() => {
+        if (VC) return;
+        let CC = !1;
+        return HC({
           status: "loading"
-        }), AU.e.get(WU, {
-          urlId: fU
-        }).then((pU => {
-          UU || RU({
+        }), nC.g.get(WC, {
+          urlId: PC
+        }).then((FC => {
+          CC || HC({
             status: "loaded",
-            profile: pU
+            profile: FC
           })
-        }), (pU => {
-          console.warn("Failed to load the profile of a Match history page", pU), UU || RU({
+        }), (FC => {
+          console.warn("Failed to load the profile of a Match history page", FC), CC || HC({
             status: "failed",
-            error: pU
+            error: FC
           })
         })), () => {
-          UU = !0
+          CC = !0
         }
-      }), [fU, WU, qU, FU]);
-      const ZU = "loaded" !== lU.status || qU ? null : lU.profile,
-        xU = null !== (UU = null === ZU || void 0 === ZU ? void 0 : ZU.player.name) && void 0 !== UU ? UU : null,
-        zU = null !== xU && WU.getPlayerName().toLowerCase() === xU.toLowerCase(),
-        BU = (0, bU.c)("matchHistory"),
-        uU = (0, EU.useMemo)((() => null === xU ? null : (0, VU.c)(WU, {
-          urlId: fU
-        }, zU, BU)), [xU, fU, WU, zU, BU]),
-        YU = (0, KU.j)(TU.pathname),
-        NU = (0, DU.n)(YU);
-      return (0, rU.jsxs)(MU.g, {
-        title: pU("matchHistory:title"),
-        owner: null === xU || zU ? null : xU,
-        goBack: NU,
-        children: ["failed" === lU.status && (0, rU.jsx)(MU.e, {
-          error: lU.error,
+      }), [PC, WC, VC, RC]);
+      const xC = "loaded" !== aC.status || VC ? null : aC.profile,
+        ZC = null !== (CC = null === xC || void 0 === xC ? void 0 : xC.player.name) && void 0 !== CC ? CC : null,
+        EC = null !== ZC && WC.getPlayerName().toLowerCase() === ZC.toLowerCase(),
+        QC = (0, JC.d)("matchHistory"),
+        DC = (0, IC.useMemo)((() => null === ZC ? null : (0, tC.b)(WC, {
+          urlId: PC
+        }, EC, QC)), [ZC, PC, WC, EC, QC]),
+        uC = (0, iC.i)(SC.pathname),
+        qC = (0, vC.i)(uC);
+      return (0, UC.jsxs)(NC.i, {
+        title: FC("matchHistory:title"),
+        owner: null === ZC || EC ? null : ZC,
+        goBack: qC,
+        children: ["failed" === aC.status && (0, UC.jsx)(NC.c, {
+          error: aC.error,
           onRetry: () => {
-            PU(FU + 1)
+            OC(RC + 1)
           }
-        }), "failed" !== lU.status && (null === xU || null === uU) && (0, rU.jsx)(MU.f, {
-          children: (0, rU.jsx)(sU.c, {})
-        }), null !== xU && null !== uU && (0, rU.jsx)(CU.e, {
-          texts: (0, nU.b)(pU, xU, zU),
-          source: uU,
-          now: IU,
-          onOpen: UU => {
-            null !== xU && null !== uU && (0, nU.c)({
-              name: xU,
-              isOwnProfile: zU,
-              source: uU,
+        }), "failed" !== aC.status && (null === ZC || null === DC) && (0, UC.jsx)(NC.g, {
+          children: (0, UC.jsx)(kC.b, {})
+        }), null !== ZC && null !== DC && (0, UC.jsx)(fC.b, {
+          texts: (0, MC.c)(FC, ZC, EC),
+          source: DC,
+          now: bC,
+          onOpen: CC => {
+            null !== ZC && null !== DC && (0, MC.g)({
+              name: ZC,
+              isOwnProfile: EC,
+              source: DC,
               start: {
                 kind: "match",
-                entry: UU
+                entry: CC
               },
-              goTo: aU
+              goTo: zC
             })
           }
-        }, `${fU}:${String(zU)}:${String(BU)}`)]
+        }, `${PC}:${String(EC)}:${String(QC)}`)]
       })
     }
   },
-  11106: (UU, pU, aU) => {
-    aU.d(pU, {
-      g: () => nU,
-      e: () => KU,
-      f: () => MU
+  11216: (CC, FC, zC) => {
+    zC.d(FC, {
+      i: () => MC,
+      c: () => iC,
+      g: () => NC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(8060),
-      dU = aU(8067),
-      HU = aU(1609),
-      sU = aU(3279),
-      hU = aU(1932),
-      DU = aU(2018),
-      vU = aU(7844),
-      AU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(8065),
+      gC = zC(8070),
+      yC = zC(1598),
+      kC = zC(3281),
+      GC = zC(1918),
+      vC = zC(1992),
+      pC = zC(7872),
+      nC = zC(1449);
 
-    function nU(UU) {
+    function MC(CC) {
       let {
-        title: pU,
-        owner: aU,
-        goBack: EU,
-        children: sU
-      } = UU;
+        title: FC,
+        owner: zC,
+        goBack: IC,
+        children: kC
+      } = CC;
       const {
-        t: hU
-      } = (0, HU.J)();
-      return (0, vU.c)(EU), (0, AU.jsxs)("div", {
-        className: cU()("MatchListPage", (0, XU.k)()),
-        children: [(0, AU.jsx)("div", {
+        t: GC
+      } = (0, yC.D)();
+      return (0, pC.d)(IC), (0, nC.jsxs)("div", {
+        className: wC()("MatchListPage", (0, cC.l)()),
+        children: [(0, nC.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, AU.jsx)("div", {
+          children: (0, nC.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${dU})`
+              backgroundImage: `url(${gC})`
             }
           })
-        }), (0, AU.jsx)("div", {
+        }), (0, nC.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, AU.jsx)(DU.b, {
+          children: (0, nC.jsx)(vC.d, {
             padBack: !0,
-            onClick: EU,
-            children: hU("general:back")
+            onClick: IC,
+            children: GC("general:back")
           })
-        }), (0, AU.jsxs)("div", {
+        }), (0, nC.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, AU.jsxs)("h1", {
+          children: [(0, nC.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [pU, null !== aU && (0, AU.jsx)("span", {
+            children: [FC, null !== zC && (0, nC.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: aU
+              children: zC
             })]
-          }), sU]
+          }), kC]
         })]
       })
     }
 
-    function MU(UU) {
+    function NC(CC) {
       let {
-        children: pU
-      } = UU;
-      return (0, AU.jsx)("div", {
+        children: FC
+      } = CC;
+      return (0, nC.jsx)("div", {
         className: "MatchListPageMessage",
-        children: pU
+        children: FC
       })
     }
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        error: pU,
-        onRetry: aU
-      } = UU;
+        error: FC,
+        onRetry: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, HU.J)(), cU = (0, sU.g)(pU);
-      return (0, AU.jsxs)(MU, {
-        children: [(0, AU.jsx)(hU.d, {
+        t: IC
+      } = (0, yC.D)(), wC = (0, kC.h)(FC);
+      return (0, nC.jsxs)(NC, {
+        children: [(0, nC.jsx)(GC.d, {
           name: "face-dizzy"
-        }), (0, AU.jsx)("div", {
-          children: EU(cU ? "socialBar:playerDeletedAccount" : "matchHistory:loadFailed")
-        }), !cU && (0, AU.jsx)(DU.c, {
-          onClick: aU,
-          children: EU("general:tryAgain")
+        }), (0, nC.jsx)("div", {
+          children: IC(wC ? "socialBar:playerDeletedAccount" : "matchHistory:loadFailed")
+        }), !wC && (0, nC.jsx)(vC.h, {
+          onClick: zC,
+          children: IC("general:tryAgain")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

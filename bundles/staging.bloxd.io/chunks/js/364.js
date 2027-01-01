@@ -1,42 +1,42 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  55635: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      checkShaderPackPreset: () => cU,
-      parseShaderPack: () => XU
+  55276: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      checkShaderPackPreset: () => wC,
+      parseShaderPack: () => cC
     });
-    var EU = aU(6598);
+    var IC = zC(6603);
 
-    function cU(UU) {
-      if (!UU.has("shaderPackPreset")) return;
-      if (null === (0, EU.r)(UU)) throw new Error(`Unknown shaderPackPreset "${UU.get("shaderPackPreset")}" - use ${EU.c.join(", ")}`);
-      const pU = (0, EU.j)(UU);
-      if (void 0 !== pU) throw new Error(`shaderPackPreset= runs its own pack: drop ${pU}`)
+    function wC(CC) {
+      if (!CC.has("shaderPackPreset")) return;
+      if (null === (0, IC.r)(CC)) throw new Error(`Unknown shaderPackPreset "${CC.get("shaderPackPreset")}" - use ${IC.d.join(", ")}`);
+      const FC = (0, IC.k)(CC);
+      if (void 0 !== FC) throw new Error(`shaderPackPreset= runs its own pack: drop ${FC}`)
     }
 
-    function XU(UU) {
-      var pU;
-      const aU = UU.get("shaderPackUrl"),
-        cU = null !== (pU = UU.get("shaderPackMode")) && void 0 !== pU ? pU : "strict";
-      if (null === aU) {
-        if (UU.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function cC(CC) {
+      var FC;
+      const zC = CC.get("shaderPackUrl"),
+        wC = null !== (FC = CC.get("shaderPackMode")) && void 0 !== FC ? FC : "strict";
+      if (null === zC) {
+        if (CC.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== UU.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
-      if (!dU(cU)) throw new Error(`Unknown shaderPackMode "${cU}" - use strict or allow`);
-      const XU = (0, EU.m)(UU);
-      if (void 0 !== XU) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${XU.trim()}`);
+      if ("lite" !== CC.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
+      if (!gC(wC)) throw new Error(`Unknown shaderPackMode "${wC}" - use strict or allow`);
+      const cC = (0, IC.l)(CC);
+      if (void 0 !== cC) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${cC.trim()}`);
       return {
-        url: aU,
-        mode: cU
+        url: zC,
+        mode: wC
       }
     }
 
-    function dU(UU) {
-      return "strict" === UU || "allow" === UU
+    function gC(CC) {
+      return "strict" === CC || "allow" === CC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,165 +1,165 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  56606: (UU, pU, aU) => {
-    aU.d(pU, {
-      startPlayerCountDebug: () => HU
+  56135: (CC, FC, zC) => {
+    zC.d(FC, {
+      startPlayerCountDebug: () => yC
     });
-    var EU = aU(45322),
-      cU = aU(2387);
-    let XU = 0,
-      dU = !1;
+    var IC = zC(45083),
+      wC = zC(2370);
+    let cC = 0,
+      gC = !1;
 
-    function HU() {
-      dU || (dU = !0, (0, EU.e)((UU => {
-        "reset" !== UU.kind || UU.resume || (XU = 0), sU()
-      })), sU())
+    function yC() {
+      gC || (gC = !0, (0, IC.b)((CC => {
+        "reset" !== CC.kind || CC.resume || (cC = 0), kC()
+      })), kC())
     }
 
-    function sU() {
-      const UU = EU.f.ids().length;
-      0 !== UU && UU !== XU && (XU = UU, (0, cU.h)("playercount", `players ${UU}`))
+    function kC() {
+      const CC = IC.c.ids().length;
+      0 !== CC && CC !== cC && (cC = CC, (0, wC.l)("playercount", `players ${CC}`))
     }
   },
-  45322: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => AU,
-      f: () => sU,
-      j: () => DU
+  45083: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => nC,
+      c: () => kC,
+      e: () => vC
     });
-    var EU = aU(2766),
-      cU = aU(1709),
-      XU = aU(44940),
-      dU = aU(44945),
-      HU = aU(44963);
-    const sU = new class {
+    var IC = zC(2753),
+      wC = zC(1697),
+      cC = zC(44700),
+      gC = zC(44704),
+      yC = zC(44725);
+    const kC = new class {
       constructor() {
         this.members = new Map
       }
-      apply(UU) {
-        const pU = {
+      apply(CC) {
+        const FC = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const EU of UU.Xd) {
-          let UU = this.members.get(EU.dd);
-          if (UU || (UU = {
+        for (const IC of CC.kg) {
+          let CC = this.members.get(IC.Gg);
+          if (CC || (CC = {
               name: null,
               settings: {}
-            }, this.members.set(EU.dd, UU), pU.added.push(EU.dd)), null !== EU.Hd && (UU.name = EU.Hd), null !== EU.sd || EU.hd.length > 0) {
-            const aU = null === EU.sd ? {} : JSON.parse(EU.sd);
-            Object.assign(UU.settings, aU);
-            for (const pU of EU.hd) delete UU.settings[pU], aU[pU] = void 0;
-            pU.settingChanges.push({
-              playerId: EU.dd,
-              settings: aU
+            }, this.members.set(IC.Gg, CC), FC.added.push(IC.Gg)), null !== IC.vg && (CC.name = IC.vg), null !== IC.pg || IC.ng.length > 0) {
+            const zC = null === IC.pg ? {} : JSON.parse(IC.pg);
+            Object.assign(CC.settings, zC);
+            for (const FC of IC.ng) delete CC.settings[FC], zC[FC] = void 0;
+            FC.settingChanges.push({
+              playerId: IC.Gg,
+              settings: zC
             })
           }
         }
-        for (const EU of UU.Dd) {
-          const UU = this.members.get(EU);
-          var aU;
-          if (UU) this.members.delete(EU), pU.removed.push({
-            playerId: EU,
-            name: null !== (aU = UU.name) && void 0 !== aU ? aU : void 0
+        for (const IC of CC.Mg) {
+          const CC = this.members.get(IC);
+          var zC;
+          if (CC) this.members.delete(IC), FC.removed.push({
+            playerId: IC,
+            name: null !== (zC = CC.name) && void 0 !== zC ? zC : void 0
           })
         }
-        return pU
+        return FC
       }
-      has(UU) {
-        return this.members.has(UU)
+      has(CC) {
+        return this.members.has(CC)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(UU) {
-        var pU, aU;
-        return null !== (pU = null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : void 0
+      getName(CC) {
+        var FC, zC;
+        return null !== (FC = null === (zC = this.members.get(CC)) || void 0 === zC ? void 0 : zC.name) && void 0 !== FC ? FC : void 0
       }
-      getSettings(UU) {
-        var pU;
-        return null === (pU = this.members.get(UU)) || void 0 === pU ? void 0 : pU.settings
+      getSettings(CC) {
+        var FC;
+        return null === (FC = this.members.get(CC)) || void 0 === FC ? void 0 : FC.settings
       }
-      getSetting(UU, pU) {
-        var aU;
-        return null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.settings[pU]
+      getSetting(CC, FC) {
+        var zC;
+        return null === (zC = this.members.get(CC)) || void 0 === zC ? void 0 : zC.settings[FC]
       }
       clear() {
         this.members.clear()
       }
     };
-    let hU = {};
+    let GC = {};
 
-    function DU(UU) {
-      return hU[UU]
+    function vC(CC) {
+      return GC[CC]
     }
-    const vU = new cU.b;
+    const pC = new wC.b;
 
-    function AU(UU) {
-      return vU.add(UU)
-    }
-
-    function nU(UU) {
-      vU.callEach(UU, "a roster listener")
+    function nC(CC) {
+      return pC.add(CC)
     }
 
-    function MU() {
-      const UU = new Map;
-      for (const pU of sU.ids()) {
-        const aU = sU.getName(pU),
-          EU = sU.getSetting(pU, "hideNameSeed");
-        void 0 !== aU && void 0 !== EU && null !== EU && UU.set(aU, EU)
+    function MC(CC) {
+      pC.callEach(CC, "a roster listener")
+    }
+
+    function NC() {
+      const CC = new Map;
+      for (const FC of kC.ids()) {
+        const zC = kC.getName(FC),
+          IC = kC.getSetting(FC, "hideNameSeed");
+        void 0 !== zC && void 0 !== IC && null !== IC && CC.set(zC, IC)
       }
-      EU.c.replaceAll(UU)
-    }(0, HU.p)(XU.eb, (UU => {
-      const pU = (0, dU.f)(XU.eb, UU);
-      if (void 0 === pU) return;
-      const aU = pU.Xd.some((UU => {
+      IC.d.replaceAll(CC)
+    }(0, yC.j)(cC.cb, (CC => {
+      const FC = (0, gC.g)(cC.cb, CC);
+      if (void 0 === FC) return;
+      const zC = FC.kg.some((CC => {
           let {
-            dd: pU,
-            Hd: aU
-          } = UU;
-          return null !== aU && sU.has(pU) && sU.getName(pU) !== aU
+            Gg: FC,
+            vg: zC
+          } = CC;
+          return null !== zC && kC.has(FC) && kC.getName(FC) !== zC
         })),
         {
-          added: EU,
-          removed: cU,
-          settingChanges: HU
-        } = sU.apply(pU),
-        hU = new Set;
-      for (const XU of HU)
-        for (const UU in XU.settings) hU.add(UU);
-      const DU = aU || EU.length > 0 || cU.length > 0;
-      (DU || hU.has("hideNameSeed")) && MU(), nU({
+          added: IC,
+          removed: wC,
+          settingChanges: yC
+        } = kC.apply(FC),
+        GC = new Set;
+      for (const cC of yC)
+        for (const CC in cC.settings) GC.add(CC);
+      const vC = zC || IC.length > 0 || wC.length > 0;
+      (vC || GC.has("hideNameSeed")) && NC(), MC({
         kind: "roster",
-        members: DU,
-        settings: hU
+        members: vC,
+        settings: GC
       })
-    })), (0, HU.p)(XU.S, (UU => {
-      const pU = (0, dU.f)(XU.S, UU);
-      if (void 0 !== pU) {
+    })), (0, yC.j)(cC.R, (CC => {
+      const FC = (0, gC.g)(cC.R, CC);
+      if (void 0 !== FC) {
         for (const {
-            CX: UU,
-            rX: aU,
-            TX: EU
+            Sc: CC,
+            Pc: zC,
+            Wc: IC
           }
-          of pU) hU[UU] = {
-          ...hU[UU],
-          [aU]: EU
+          of FC) GC[CC] = {
+          ...GC[CC],
+          [zC]: IC
         };
-        nU({
+        MC({
           kind: "cosmetics",
-          updates: pU
+          updates: FC
         })
       }
-    })), (0, HU.i)((() => {
-      sU.clear(), hU = {}, EU.c.clear(), nU({
+    })), (0, yC.e)((() => {
+      kC.clear(), GC = {}, IC.d.clear(), MC({
         kind: "reset",
         resume: !1
       })
-    })), (0, HU.l)((() => {
-      sU.clear(), nU({
+    })), (0, yC.g)((() => {
+      kC.clear(), MC({
         kind: "reset",
         resume: !0
       })
@@ -167,4 +167,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

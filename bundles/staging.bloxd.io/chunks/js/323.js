@@ -1,151 +1,151 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  43099: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      getPlayerAchievementsRequest: () => lU,
-      invalidatePlayerAchievements: () => VU,
-      prefetchPlayerAchievements: () => RU,
-      usePlayerAchievements: () => FU
+  42835: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      getPlayerAchievementsRequest: () => aC,
+      invalidatePlayerAchievements: () => tC,
+      prefetchPlayerAchievements: () => HC,
+      usePlayerAchievements: () => RC
     });
-    var EU = aU(76),
-      cU = aU(2302),
-      XU = aU.n(cU),
-      dU = aU(434),
-      HU = aU(455),
-      sU = aU(2526),
-      hU = aU(2056),
-      DU = aU(2322),
-      vU = aU(2314),
-      AU = aU(1482);
+    var IC = zC(81),
+      wC = zC(2279),
+      cC = zC.n(wC),
+      gC = zC(453),
+      yC = zC(467),
+      kC = zC(2511),
+      GC = zC(2052),
+      vC = zC(2289),
+      pC = zC(2285),
+      nC = zC(1473);
 
-    function nU(UU) {
-      var pU, aU;
-      return null === UU.achView ? UU : {
-        ...UU,
-        achReleasedScopes: null !== (pU = UU.achReleasedScopes) && void 0 !== pU ? pU : [],
-        achOwnAll: null !== (aU = UU.achOwnAll) && void 0 !== aU ? aU : null
+    function MC(CC) {
+      var FC, zC;
+      return null === CC.achView ? CC : {
+        ...CC,
+        achReleasedScopes: null !== (FC = CC.achReleasedScopes) && void 0 !== FC ? FC : [],
+        achOwnAll: null !== (zC = CC.achOwnAll) && void 0 !== zC ? zC : null
       }
     }
-    const MU = new(XU())({
+    const NC = new(cC())({
         ttl: 6e4,
         max: 100
       }),
-      KU = new Set;
+      iC = new Set;
 
-    function VU() {
-      MU.clear();
-      for (const UU of KU) UU()
+    function tC() {
+      NC.clear();
+      for (const CC of iC) CC()
     }
 
-    function bU(UU) {
-      var pU, aU, EU;
-      return `${null!==(pU=UU.playerUrlId)&&void 0!==pU?pU:""}|${null!==(aU=UU.playerLowerCaseName)&&void 0!==aU?aU:""}|${null!==(EU=UU.achScope)&&void 0!==EU?EU:""}|${!0===UU.achAll}`
+    function JC(CC) {
+      var FC, zC, IC;
+      return `${null!==(FC=CC.playerUrlId)&&void 0!==FC?FC:""}|${null!==(zC=CC.playerLowerCaseName)&&void 0!==zC?zC:""}|${null!==(IC=CC.achScope)&&void 0!==IC?IC:""}|${!0===CC.achAll}`
     }
-    const CU = new Set([420, 435]),
-      rU = new WeakSet;
+    const fC = new Set([420, 435]),
+      UC = new WeakSet;
 
-    function TU(UU) {
-      UU instanceof dU.c && CU.has(UU.httpCode) || UU instanceof Error && rU.has(UU) || (0, sU.reportClientError)("uncaught", UU, `achievements_${(0,vU.i)(UU)}`)
+    function SC(CC) {
+      CC instanceof gC.b && fC.has(CC.httpCode) || CC instanceof Error && UC.has(CC) || (0, kC.reportClientError)("uncaught", CC, `achievements_${(0,pC.i)(CC)}`)
     }
-    const fU = 1500;
-    async function WU(UU, pU) {
+    const PC = 1500;
+    async function WC(CC, FC) {
       try {
-        return await UU()
-      } catch (EU) {
-        var aU;
-        if (!(EU instanceof dU.c) || 429 !== EU.httpCode) throw EU;
-        if (await (0, HU.N)((0, DU.g)(Math.max(fU, null !== (aU = EU.retryAfterMs) && void 0 !== aU ? aU : 0))), !pU()) throw rU.add(EU), EU;
-        return UU()
+        return await CC()
+      } catch (IC) {
+        var zC;
+        if (!(IC instanceof gC.b) || 429 !== IC.httpCode) throw IC;
+        if (await (0, yC.I)((0, vC.m)(Math.max(PC, null !== (zC = IC.retryAfterMs) && void 0 !== zC ? zC : 0))), !FC()) throw UC.add(IC), IC;
+        return CC()
       }
     }
 
-    function qU(UU, pU) {
-      const aU = bU(pU),
-        EU = MU.get(aU);
-      if ((null === EU || void 0 === EU ? void 0 : EU.userContext) === UU) return EU.response;
-      const cU = WU((() => hU.e.makeSocialApiRequest("/social/get-player-achievements", UU, pU)), (() => {
-        var UU;
-        return (null === (UU = MU.get(aU)) || void 0 === UU ? void 0 : UU.response) === cU
-      })).then((UU => nU(UU)));
-      return MU.set(aU, {
-        userContext: UU,
-        response: cU
-      }), cU.catch((UU => {
-        var pU;
-        TU(UU), (null === (pU = MU.get(aU)) || void 0 === pU ? void 0 : pU.response) === cU && MU.delete(aU)
-      })), cU
+    function VC(CC, FC) {
+      const zC = JC(FC),
+        IC = NC.get(zC);
+      if ((null === IC || void 0 === IC ? void 0 : IC.userContext) === CC) return IC.response;
+      const wC = WC((() => GC.d.makeSocialApiRequest("/social/get-player-achievements", CC, FC)), (() => {
+        var CC;
+        return (null === (CC = NC.get(zC)) || void 0 === CC ? void 0 : CC.response) === wC
+      })).then((CC => MC(CC)));
+      return NC.set(zC, {
+        userContext: CC,
+        response: wC
+      }), wC.catch((CC => {
+        var FC;
+        SC(CC), (null === (FC = NC.get(zC)) || void 0 === FC ? void 0 : FC.response) === wC && NC.delete(zC)
+      })), wC
     }
 
-    function lU(UU) {
-      return UU.urlId ? {
-        playerUrlId: UU.urlId
+    function aC(CC) {
+      return CC.urlId ? {
+        playerUrlId: CC.urlId
       } : {
-        playerLowerCaseName: UU.name.toLowerCase()
+        playerLowerCaseName: CC.name.toLowerCase()
       }
     }
 
-    function RU(UU, pU) {
-      qU(UU, lU(pU))
+    function HC(CC, FC) {
+      VC(CC, aC(FC))
     }
 
-    function FU(UU) {
+    function RC(CC) {
       const {
-        userContext: pU,
-        isUserContextUpdating: aU
-      } = (0, AU.d)(), cU = null === UU || void 0 === UU ? void 0 : UU.playerUrlId, XU = null === UU || void 0 === UU ? void 0 : UU.playerLowerCaseName, dU = null === UU || void 0 === UU ? void 0 : UU.achScope, HU = null === UU || void 0 === UU ? void 0 : UU.achAll, sU = UU && bU(UU), [hU, DU] = (0, EU.useState)({
+        userContext: FC,
+        isUserContextUpdating: zC
+      } = (0, nC.d)(), wC = null === CC || void 0 === CC ? void 0 : CC.playerUrlId, cC = null === CC || void 0 === CC ? void 0 : CC.playerLowerCaseName, gC = null === CC || void 0 === CC ? void 0 : CC.achScope, yC = null === CC || void 0 === CC ? void 0 : CC.achAll, kC = CC && JC(CC), [GC, vC] = (0, IC.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [vU, nU] = (0, EU.useState)(0);
-      return (0, EU.useEffect)((() => {
-        const UU = () => {
-          nU((UU => UU + 1))
+      }), [pC, MC] = (0, IC.useState)(0);
+      return (0, IC.useEffect)((() => {
+        const CC = () => {
+          MC((CC => CC + 1))
         };
-        return KU.add(UU), () => {
-          KU.delete(UU)
+        return iC.add(CC), () => {
+          iC.delete(CC)
         }
-      }), []), (0, EU.useEffect)((() => {
-        if (null === sU || aU) return;
-        let UU = !0;
-        return DU((UU => UU.key === sU && UU.userContext === pU && "loaded" === UU.state.status ? UU : {
-          key: sU,
-          userContext: pU,
+      }), []), (0, IC.useEffect)((() => {
+        if (null === kC || zC) return;
+        let CC = !0;
+        return vC((CC => CC.key === kC && CC.userContext === FC && "loaded" === CC.state.status ? CC : {
+          key: kC,
+          userContext: FC,
           state: {
             status: "loading"
           }
-        })), qU(pU, {
-          playerUrlId: cU,
-          playerLowerCaseName: XU,
-          achScope: dU,
-          achAll: HU
-        }).then((aU => {
-          UU && DU({
-            key: sU,
-            userContext: pU,
+        })), VC(FC, {
+          playerUrlId: wC,
+          playerLowerCaseName: cC,
+          achScope: gC,
+          achAll: yC
+        }).then((zC => {
+          CC && vC({
+            key: kC,
+            userContext: FC,
             state: {
               status: "loaded",
-              response: aU
+              response: zC
             }
           })
-        })).catch((aU => {
-          console.error("Failed to load player achievements", aU), UU && DU({
-            key: sU,
-            userContext: pU,
+        })).catch((zC => {
+          console.error("Failed to load player achievements", zC), CC && vC({
+            key: kC,
+            userContext: FC,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          UU = !1
+          CC = !1
         }
-      }), [sU, aU, pU, vU]), hU.key === sU ? hU.state : {
+      }), [kC, zC, FC, pC]), GC.key === kC ? GC.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

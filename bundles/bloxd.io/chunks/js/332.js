@@ -1,137 +1,137 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  45085: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      reportLowDroppedToClassic: () => nU,
-      reportShaderPackCouldntRun: () => vU,
-      reportShaderPackFailedInGame: () => AU,
-      reportShaderPackSession: () => MU
+  44834: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      reportLowDroppedToClassic: () => MC,
+      reportShaderPackCouldntRun: () => pC,
+      reportShaderPackFailedInGame: () => nC,
+      reportShaderPackSession: () => NC
     });
-    var EU = aU(434),
-      cU = aU(945),
-      XU = aU(2044),
-      dU = aU(2526),
-      HU = aU(2056),
-      sU = aU(43231),
-      hU = aU(1274),
-      DU = aU(43220);
+    var IC = zC(453),
+      wC = zC(984),
+      cC = zC(2040),
+      gC = zC(2511),
+      yC = zC(2052),
+      kC = zC(42964),
+      GC = zC(1312),
+      vC = zC(42955);
 
-    function vU(UU) {
-      (0, dU.reportClientError)("matchmake_failed", UU, EU.l[EU.l.SHADER_PACK])
+    function pC(CC) {
+      (0, gC.reportClientError)("matchmake_failed", CC, IC.l[IC.l.SHADER_PACK])
     }
 
-    function AU() {
-      vU("shaderPack:failedToCompile"), DU.shaderPackPage.loadActivePreset().then((async UU => {
-        if (null !== UU && void 0 !== UU && UU.presetCopy) {
+    function nC() {
+      pC("shaderPack:failedToCompile"), vC.shaderPackPage.loadActivePreset().then((async CC => {
+        if (null !== CC && void 0 !== CC && CC.presetCopy) {
           const {
-            turnOffFailedPreset: pU
-          } = await aU.e(204).then((() => aU(11259)));
-          await pU(UU.presetCopy)
-        } else if (null !== UU && void 0 !== UU && UU.fromTestArm) {
+            turnOffFailedPreset: FC
+          } = await zC.e(204).then((() => zC(11384)));
+          await FC(CC.presetCopy)
+        } else if (null !== CC && void 0 !== CC && CC.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: UU
-          } = await Promise.resolve().then((() => aU(6617)));
-          UU()
+            noteShaderPackPresetV2LowFailed: CC
+          } = await Promise.resolve().then((() => zC(6619)));
+          CC()
         }
-      })).catch((UU => {
-        console.error("Failed to turn off the shader pack preset", UU)
+      })).catch((CC => {
+        console.error("Failed to turn off the shader pack preset", CC)
       }))
     }
 
-    function nU() {
-      vU("shaderPack:lowDroppedToClassic"), DU.shaderPackPage.loadActivePreset().then((async UU => {
-        if (null !== UU && void 0 !== UU && UU.presetCopy) {
+    function MC() {
+      pC("shaderPack:lowDroppedToClassic"), vC.shaderPackPage.loadActivePreset().then((async CC => {
+        if (null !== CC && void 0 !== CC && CC.presetCopy) {
           const {
-            turnOffFailedPreset: pU
-          } = await aU.e(204).then((() => aU(11259)));
-          await pU(UU.presetCopy)
-        } else if (null !== UU && void 0 !== UU && UU.fromTestArm) {
+            turnOffFailedPreset: FC
+          } = await zC.e(204).then((() => zC(11384)));
+          await FC(CC.presetCopy)
+        } else if (null !== CC && void 0 !== CC && CC.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: UU
-          } = await Promise.resolve().then((() => aU(6617)));
-          UU()
+            noteShaderPackPresetV2LowDroppedOnGl: CC
+          } = await Promise.resolve().then((() => zC(6619)));
+          CC()
         }
-      })).catch((UU => {
-        console.error("Failed to turn off the Low WebGL2 dropped", UU)
+      })).catch((CC => {
+        console.error("Failed to turn off the Low WebGL2 dropped", CC)
       }))
     }
-    async function MU(UU, pU) {
-      var aU;
-      const EU = null === (aU = await DU.shaderPackPage.preload()) || void 0 === aU ? void 0 : aU.listing,
-        dU = (0, sU.e)();
-      EU && null !== dU && await HU.e.reportShaderPackSession(UU, {
-        packId: EU.packId,
-        sourceHash: EU.sourceHash,
-        game: (0, XU.f)(pU, cU.P, "other"),
-        playSessionId: dU,
-        visitSessionId: (0, hU.l)()
+    async function NC(CC, FC) {
+      var zC;
+      const IC = null === (zC = await vC.shaderPackPage.preload()) || void 0 === zC ? void 0 : zC.listing,
+        gC = (0, kC.e)();
+      IC && null !== gC && await yC.d.reportShaderPackSession(CC, {
+        packId: IC.packId,
+        sourceHash: IC.sourceHash,
+        game: (0, cC.i)(FC, wC.K, "other"),
+        playSessionId: gC,
+        visitSessionId: (0, GC.j)()
       })
     }
   },
-  43231: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => VU,
-      f: () => DU,
-      g: () => bU,
-      k: () => AU
+  42964: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => tC,
+      i: () => vC,
+      m: () => JC,
+      p: () => nC
     });
-    var EU = aU(153),
-      cU = aU(1177),
-      XU = aU(1282),
-      dU = aU(43);
-    const HU = {
+    var IC = zC(169),
+      wC = zC(1221),
+      cC = zC(1316),
+      gC = zC(53);
+    const yC = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      sU = "playSessionGameNameWithVariation",
-      hU = "wasMatchmakePlayer";
+      kC = "playSessionGameNameWithVariation",
+      GC = "wasMatchmakePlayer";
 
-    function DU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j;
-      (0, XU.i)(UU, HU)
+    function vC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gC.m;
+      (0, cC.i)(CC, yC)
     }
 
-    function vU(UU, pU, aU) {
-      const cU = (0, EU.Mb)(UU),
-        XU = (0, EU.Mb)(pU),
-        dU = (0, EU.Gb)(UU),
-        HU = (0, EU.Gb)(pU);
-      return !(cU !== XU || !aU) || cU === XU && dU === HU
+    function pC(CC, FC, zC) {
+      const wC = (0, IC.Ab)(CC),
+        cC = (0, IC.Ab)(FC),
+        gC = (0, IC.xb)(CC),
+        yC = (0, IC.xb)(FC);
+      return !(wC !== cC || !zC) || wC === cC && gC === yC
     }
 
-    function AU() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).setItem(hU, !0)
+    function nC() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gC.m).setItem(GC, !0)
     }
 
-    function nU() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).removeItem(hU)
+    function MC() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gC.m).removeItem(GC)
     }
 
-    function MU() {
-      return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j).getItem(hU)
+    function NC() {
+      return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gC.m).getItem(GC)
     }
 
-    function KU(UU) {
-      const pU = UU.getItem(sU);
-      return "string" !== typeof pU ? null : pU
+    function iC(CC) {
+      const FC = CC.getItem(kC);
+      return "string" !== typeof FC ? null : FC
     }
 
-    function VU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dU.j;
-      return (0, XU.e)(UU, HU)
+    function tC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gC.m;
+      return (0, cC.d)(CC, yC)
     }
 
-    function bU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU.j;
-      const aU = (0, XU.e)(pU, HU),
-        EU = KU(pU),
-        hU = MU(pU);
-      let DU;
-      return DU = null !== aU && null !== EU && (0, XU.f)(pU, HU) && vU(EU, UU, hU) ? aU : (0, cU.d)(), (0, XU.j)(pU, HU, DU), pU.setItem(sU, UU), nU(pU), DU
+    function JC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gC.m;
+      const zC = (0, cC.d)(FC, yC),
+        IC = iC(FC),
+        GC = NC(FC);
+      let vC;
+      return vC = null !== zC && null !== IC && (0, cC.h)(FC, yC) && pC(IC, CC, GC) ? zC : (0, wC.h)(), (0, cC.m)(FC, yC, vC), FC.setItem(kC, CC), MC(FC), vC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

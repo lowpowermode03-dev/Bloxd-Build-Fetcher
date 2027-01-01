@@ -1,603 +1,603 @@
 export const id = 235;
 export const ids = [235];
 export const modules = {
-  40550: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => RU,
-      d: () => PU,
-      e: () => FU
+  40240: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => HC,
+      g: () => OC,
+      k: () => RC
     });
-    var EU = aU(76),
-      cU = aU(467),
-      XU = aU(5093),
-      dU = aU(1651),
-      HU = aU(2018),
-      sU = aU(1932),
-      hU = aU(1609),
-      DU = aU(28),
-      vU = aU(1436),
-      AU = aU(40552),
-      nU = aU(11017),
-      MU = aU(40554);
-    const KU = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var IC = zC(81),
+      wC = zC(481),
+      cC = zC(5096),
+      gC = zC(1644),
+      yC = zC(1992),
+      kC = zC(1918),
+      GC = zC(1598),
+      vC = zC(29),
+      pC = zC(1435),
+      nC = zC(40249),
+      MC = zC(11113),
+      NC = zC(40254);
+    const iC = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function VU(UU, pU) {
-      const aU = 0 === UU.kills ? null : pU(1 === UU.kills && UU.finalKill ? "postMatch:potgFinalKill" : KU[Math.min(UU.kills, KU.length - 1)]);
-      if (0 === UU.beds) return null !== aU && void 0 !== aU ? aU : "";
-      if (null === aU) return 1 === UU.beds ? pU("postMatch:potgBedBreak") : pU("postMatch:potgBedBreaks", {
-        count: String(UU.beds)
+    function tC(CC, FC) {
+      const zC = 0 === CC.kills ? null : FC(1 === CC.kills && CC.finalKill ? "postMatch:potgFinalKill" : iC[Math.min(CC.kills, iC.length - 1)]);
+      if (0 === CC.beds) return null !== zC && void 0 !== zC ? zC : "";
+      if (null === zC) return 1 === CC.beds ? FC("postMatch:potgBedBreak") : FC("postMatch:potgBedBreaks", {
+        count: String(CC.beds)
       });
-      const EU = 1 === UU.beds ? pU("postMatch:potgBedBreakJoined") : pU("postMatch:potgBedBreaks", {
-        count: String(UU.beds)
+      const IC = 1 === CC.beds ? FC("postMatch:potgBedBreakJoined") : FC("postMatch:potgBedBreaks", {
+        count: String(CC.beds)
       });
-      return pU("postMatch:potgKillsAndBeds", {
-        kills: aU,
-        beds: EU
+      return FC("postMatch:potgKillsAndBeds", {
+        kills: zC,
+        beds: IC
       })
     }
-    var bU = aU(40561),
-      CU = aU(1455);
-    let rU = null;
-    const TU = new Set;
+    var JC = zC(40261),
+      fC = zC(1449);
+    let UC = null;
+    const SC = new Set;
 
-    function fU(UU) {
-      rU = UU;
-      for (const pU of TU) pU()
+    function PC(CC) {
+      UC = CC;
+      for (const FC of SC) FC()
     }
 
-    function WU() {
-      const [UU, pU] = (0, EU.useState)(rU);
-      return (0, EU.useEffect)((() => {
-        const UU = () => {
-          pU(rU)
+    function WC() {
+      const [CC, FC] = (0, IC.useState)(UC);
+      return (0, IC.useEffect)((() => {
+        const CC = () => {
+          FC(UC)
         };
-        return TU.add(UU), UU(), () => {
-          TU.delete(UU)
+        return SC.add(CC), CC(), () => {
+          SC.delete(CC)
         }
-      }), []), UU
+      }), []), CC
     }
 
-    function qU() {
-      const UU = FU(),
-        pU = WU(),
-        aU = (0, bU.e)(),
-        EU = (0, AU.i)(),
+    function VC() {
+      const CC = RC(),
+        FC = WC(),
+        zC = (0, JC.j)(),
+        IC = (0, nC.g)(),
         {
-          isUiHidden: cU
-        } = (0, DU.o)(["isUiHidden"]);
-      return null === UU || pU === UU.key || aU || EU || cU ? null : UU
+          isUiHidden: wC
+        } = (0, vC.q)(["isUiHidden"]);
+      return null === CC || FC === CC.key || zC || IC || wC ? null : CC
     }
 
-    function lU() {
+    function aC() {
       const {
-        isTouchScreen: UU,
-        menuStack: pU
-      } = (0, DU.o)(["isTouchScreen", "menuStack"]);
-      return !UU && (0, vU.h)(pU) && !(0, vU.m)(pU, cU.t.SHOP) && !(0, vU.m)(pU, cU.t.WORLD_CODE)
+        isTouchScreen: CC,
+        menuStack: FC
+      } = (0, vC.q)(["isTouchScreen", "menuStack"]);
+      return !CC && (0, pC.g)(FC) && !(0, pC.k)(FC, wC.v.SHOP) && !(0, pC.k)(FC, wC.v.WORLD_CODE)
     }
 
-    function RU() {
-      const UU = qU(),
-        pU = lU(),
+    function HC() {
+      const CC = VC(),
+        FC = aC(),
         {
-          crosshairGameView: aU
-        } = (0, DU.o)(["crosshairGameView"]);
-      return null === UU || !pU || aU ? null : (0, CU.jsx)("div", {
+          crosshairGameView: zC
+        } = (0, vC.q)(["crosshairGameView"]);
+      return null === CC || !FC || zC ? null : (0, fC.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, CU.jsx)(PU, {
-          offer: UU,
+        children: (0, fC.jsx)(OC, {
+          offer: CC,
           close: () => {
-            fU(UU.key)
+            PC(CC.key)
           }
         })
       })
     }
 
-    function FU() {
-      const UU = (0, XU.h)("matchReplay");
-      return null !== UU && (0, nU.i)(UU.key) ? null : UU
+    function RC() {
+      const CC = (0, cC.l)("matchReplay");
+      return null !== CC && (0, MC.i)(CC.key) ? null : CC
     }
 
-    function PU(UU) {
+    function OC(CC) {
       let {
-        offer: pU,
-        close: aU
-      } = UU;
+        offer: FC,
+        close: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, hU.J)();
-      return (0, CU.jsxs)(dU.e, {
+        t: IC
+      } = (0, GC.D)();
+      return (0, fC.jsxs)(gC.d, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== pU.play && (0, CU.jsxs)("div", {
+        children: [null !== FC.play && (0, fC.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, CU.jsx)("div", {
+          children: [(0, fC.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: EU("postMatch:playOfTheGame", {
-              name: pU.play.name
+            children: IC("postMatch:playOfTheGame", {
+              name: FC.play.name
             })
-          }), (0, CU.jsx)("div", {
+          }), (0, fC.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: VU(pU.play, EU)
+            children: tC(FC.play, IC)
           })]
-        }), (0, CU.jsxs)(HU.e, {
+        }), (0, fC.jsxs)(yC.k, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var UU, aU;
-            (0, nU.o)(pU.key, null !== (UU = null === (aU = pU.play) || void 0 === aU ? void 0 : aU.playerEntityId) && void 0 !== UU ? UU : null).catch(MU.c)
+            var CC, zC;
+            (0, MC.o)(FC.key, null !== (CC = null === (zC = FC.play) || void 0 === zC ? void 0 : zC.playerEntityId) && void 0 !== CC ? CC : null).catch(NC.h)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, CU.jsx)(sU.d, {
+          children: [(0, fC.jsx)(kC.d, {
             name: "play"
-          }), " ", null !== pU.play ? EU("postMatch:watch") : EU("postMatch:watchMatch")]
-        }), void 0 !== aU && (0, CU.jsx)(HU.f, {
+          }), " ", null !== FC.play ? IC("postMatch:watch") : IC("postMatch:watchMatch")]
+        }), void 0 !== zC && (0, fC.jsx)(yC.m, {
           className: "MatchReplayCardClose",
-          onClick: aU,
+          onClick: zC,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  40561: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => VU,
-      c: () => bU,
-      e: () => sU,
-      i: () => DU,
-      k: () => AU,
-      n: () => KU
+  40261: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => tC,
+      f: () => JC,
+      j: () => kC,
+      k: () => vC,
+      m: () => nC,
+      n: () => iC
     });
-    var EU = aU(76),
-      cU = aU(1709),
-      XU = aU(28);
-    let dU = !1;
-    const HU = new cU.b;
+    var IC = zC(81),
+      wC = zC(1697),
+      cC = zC(29);
+    let gC = !1;
+    const yC = new wC.b;
 
-    function sU() {
-      const [UU, pU] = (0, EU.useState)(dU);
-      return (0, EU.useEffect)((() => (pU(dU), HU.add(pU))), []), UU
+    function kC() {
+      const [CC, FC] = (0, IC.useState)(gC);
+      return (0, IC.useEffect)((() => (FC(gC), yC.add(FC))), []), CC
     }
-    const hU = 800;
+    const GC = 800;
 
-    function DU(UU) {
-      return rU(UU + hU)
+    function vC(CC) {
+      return UC(CC + GC)
     }
-    const vU = 600;
+    const pC = 600;
 
-    function AU(UU) {
-      return rU(UU + vU)
+    function nC(CC) {
+      return UC(CC + pC)
     }
-    let nU = 0,
-      MU = 0;
+    let MC = 0,
+      NC = 0;
 
-    function KU(UU) {
-      (0, EU.useEffect)((() => {
-        if (UU) return CU(nU + 1, MU), () => {
-          CU(nU - 1, MU)
+    function iC(CC) {
+      (0, IC.useEffect)((() => {
+        if (CC) return fC(MC + 1, NC), () => {
+          fC(MC - 1, NC)
         }
-      }), [UU])
+      }), [CC])
     }
 
-    function VU(UU) {
-      (0, EU.useEffect)((() => {
-        if (UU) return XU.e.set({
+    function tC(CC) {
+      (0, IC.useEffect)((() => {
+        if (CC) return cC.b.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          XU.e.set({
+          cC.b.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [UU])
+      }), [CC])
     }
 
-    function bU(UU) {
-      (0, EU.useEffect)((() => {
-        if (UU) return CU(nU, MU + 1), () => {
-          CU(nU, MU - 1)
+    function JC(CC) {
+      (0, IC.useEffect)((() => {
+        if (CC) return fC(MC, NC + 1), () => {
+          fC(MC, NC - 1)
         }
-      }), [UU])
+      }), [CC])
     }
 
-    function CU(UU, pU) {
-      nU = UU, MU = pU, XU.e.set({
-        isUiHiddenByPostMatch: UU > 0
+    function fC(CC, FC) {
+      MC = CC, NC = FC, cC.b.set({
+        isUiHiddenByPostMatch: CC > 0
       });
-      const aU = UU + pU > 0;
-      aU !== dU && (dU = aU, HU.forEach((UU => {
-        UU(aU)
+      const zC = CC + FC > 0;
+      zC !== gC && (gC = zC, yC.forEach((CC => {
+        CC(zC)
       })))
     }
 
-    function rU(UU) {
-      const [pU, aU] = (0, EU.useState)(null);
-      return (0, EU.useEffect)((() => {
-        const pU = UU - performance.now();
-        if (pU <= 0) return void aU(UU);
-        const EU = window.setTimeout((() => {
-          aU(UU)
-        }), pU);
+    function UC(CC) {
+      const [FC, zC] = (0, IC.useState)(null);
+      return (0, IC.useEffect)((() => {
+        const FC = CC - performance.now();
+        if (FC <= 0) return void zC(CC);
+        const IC = window.setTimeout((() => {
+          zC(CC)
+        }), FC);
         return () => {
-          window.clearTimeout(EU)
+          window.clearTimeout(IC)
         }
-      }), [UU]), pU === UU || performance.now() >= UU
+      }), [CC]), FC === CC || performance.now() >= CC
     }
   },
-  40554: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => XU,
-      c: () => HU,
-      e: () => dU
+  40254: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => cC,
+      h: () => yC,
+      k: () => gC
     });
-    var EU = aU(1897),
-      cU = aU(11029);
-    const XU = "Failed to load recording";
+    var IC = zC(1874),
+      wC = zC(11124);
+    const cC = "Failed to load recording";
 
-    function dU(UU, pU, aU) {
-      var XU;
-      console.error(pU), EU.NotificationProvider.showAlertPopup({
-        title: UU,
-        subtitle: null !== (XU = (0, cU.k)(pU)) && void 0 !== XU ? XU : aU,
+    function gC(CC, FC, zC) {
+      var cC;
+      console.error(FC), IC.NotificationProvider.showAlertPopup({
+        title: CC,
+        subtitle: null !== (cC = (0, wC.l)(FC)) && void 0 !== cC ? cC : zC,
         confirmText: "OK"
       })
     }
 
-    function HU(UU) {
-      dU(XU, UU, cU.b.cantOpen.text)
+    function yC(CC) {
+      gC(cC, CC, wC.d.cantOpen.text)
     }
   },
-  40552: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU,
-      i: () => dU
+  40249: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      g: () => gC
     });
-    var EU = aU(2820),
-      cU = aU(5625),
-      XU = aU(7397);
+    var IC = zC(2808),
+      wC = zC(5607),
+      cC = zC(7404);
 
-    function dU() {
-      const UU = (0, XU.n)(),
-        pU = (0, EU.j)("replay", (UU => null !== UU));
-      return UU || pU
+    function gC() {
+      const CC = (0, cC.o)(),
+        FC = (0, IC.j)("replay", (CC => null !== CC));
+      return CC || FC
     }
 
-    function HU() {
-      const UU = dU(),
-        pU = (0, cU.d)(XU.h),
-        aU = (0, EU.j)("connectedGame", (UU => UU.replay));
-      return UU || pU || aU
+    function yC() {
+      const CC = gC(),
+        FC = (0, wC.h)(cC.j),
+        zC = (0, IC.j)("connectedGame", (CC => CC.replay));
+      return CC || FC || zC
     }
   },
-  43424: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => dU
+  43159: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => gC
     });
-    var EU = aU(76),
-      cU = aU(13798),
-      XU = aU(2820);
+    var IC = zC(81),
+      wC = zC(13803),
+      cC = zC(2808);
 
-    function dU(UU) {
-      (0, XU.b)("shotDamageToShow", UU);
-      const pU = (0, EU.useRef)(UU);
-      (0, EU.useLayoutEffect)((() => {
-        pU.current = UU
-      })), (0, EU.useEffect)((() => (0, cU.j)((() => {
-        pU.current()
+    function gC(CC) {
+      (0, cC.e)("shotDamageToShow", CC);
+      const FC = (0, IC.useRef)(CC);
+      (0, IC.useLayoutEffect)((() => {
+        FC.current = CC
+      })), (0, IC.useEffect)((() => (0, wC.k)((() => {
+        FC.current()
       }))), [])
     }
   },
-  43379: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => sU
+  43111: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => kC
     });
-    var EU = aU(118),
-      cU = aU(28),
-      XU = aU(2820),
-      dU = aU(1832),
-      HU = aU(2071);
+    var IC = zC(134),
+      wC = zC(29),
+      cC = zC(2808),
+      gC = zC(1812),
+      yC = zC(2068);
 
-    function sU() {
-      const UU = (0, HU.useNavigatePreserveSearch)(),
+    function kC() {
+      const CC = (0, yC.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: pU,
-          review: aU
-        } = (0, XU.l)("connectedGame");
+          gameNameWithVariation: FC,
+          review: zC
+        } = (0, cC.k)("connectedGame");
       return () => {
-        aU ? (0, HU.navigateToHomePage)() : (0, dU.hb)((() => {
-          (0, cU.m)("inGameReplay"), UU((0, EU.e)(pU))
+        zC ? (0, yC.navigateToHomePage)() : (0, gC.kb)((() => {
+          (0, wC.m)("inGameReplay"), CC((0, IC.c)(FC))
         }), "video_start")
       }
     }
   },
-  13963: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => HU
+  13956: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC
     });
-    var EU = aU(28),
-      cU = aU(3233),
-      XU = aU(1897),
-      dU = aU(1944);
-    const HU = async () => {
-      if ((0, dU.m)()) {
-        if (!0 !== await XU.NotificationProvider.showPromptPopup({
+    var IC = zC(29),
+      wC = zC(3225),
+      cC = zC(1874),
+      gC = zC(1930);
+    const yC = async () => {
+      if ((0, gC.n)()) {
+        if (!0 !== await cC.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== EU.e.get("gameState")) return
-      }(0, cU.f)()
+          }).getResult() || "inGame" !== IC.b.get("gameState")) return
+      }(0, wC.g)()
     }
   },
-  66668: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => Aa
+  65991: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => pz
     });
-    var EU = aU(76);
-    const cU = "bedwarsLobby";
-    var XU = aU(5128),
-      dU = aU(66675),
-      HU = aU(1423),
-      sU = aU.n(HU),
-      hU = aU(467),
-      DU = aU(768),
-      vU = aU(428),
-      AU = aU(1428),
-      nU = aU(13963),
-      MU = aU(2820),
-      KU = aU(1932),
-      VU = aU(2716),
-      bU = aU(2018),
-      CU = aU(1609),
-      rU = aU(66690),
-      TU = aU(66694),
-      fU = aU(2926),
-      WU = aU(43388),
-      qU = aU(66698),
-      lU = aU(40396),
-      RU = aU(1455);
-    const FU = "bedwarsOverlays:",
-      PU = {
-        void: `${FU}diedVoid`,
-        fall: `${FU}diedFall`,
-        mob: `${FU}diedMob`,
+    var IC = zC(81);
+    const wC = "bedwarsLobby";
+    var cC = zC(5129),
+      gC = zC(65994),
+      yC = zC(1420),
+      kC = zC.n(yC),
+      GC = zC(481),
+      vC = zC(810),
+      pC = zC(450),
+      nC = zC(1426),
+      MC = zC(13956),
+      NC = zC(2808),
+      iC = zC(1918),
+      tC = zC(2715),
+      JC = zC(1992),
+      fC = zC(1598),
+      UC = zC(66009),
+      SC = zC(66014),
+      PC = zC(2925),
+      WC = zC(43119),
+      VC = zC(66019),
+      aC = zC(40091),
+      HC = zC(1449);
+    const RC = "bedwarsOverlays:",
+      OC = {
+        void: `${RC}diedVoid`,
+        fall: `${RC}diedFall`,
+        mob: `${RC}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function IU(UU, pU) {
-      return UU(PU["player" === pU ? "other" : pU])
+    function bC(CC, FC) {
+      return CC(OC["player" === FC ? "other" : FC])
     }
 
-    function ZU(UU, pU) {
-      const [, aU, EU, cU, XU] = pU;
-      return "spectated" === aU ? "" === cU ? UU(`${FU}matchOver`) : UU(`${FU}teamWins`, {
-        team: (0, lU.l)(UU, cU)
-      }) : "win" === aU ? UU(`${FU}victory`) : 0 === EU || XU.length <= 2 ? UU(`${FU}defeat`) : UU(`${FU}placeTitle`, {
-        place: String(EU)
+    function xC(CC, FC) {
+      const [, zC, IC, wC, cC] = FC;
+      return "spectated" === zC ? "" === wC ? CC(`${RC}matchOver`) : CC(`${RC}teamWins`, {
+        team: (0, aC.n)(CC, wC)
+      }) : "win" === zC ? CC(`${RC}victory`) : 0 === IC || cC.length <= 2 ? CC(`${RC}defeat`) : CC(`${RC}placeTitle`, {
+        place: String(IC)
       })
     }
 
-    function xU(UU) {
-      var pU;
-      const aU = null === (pU = (0, qU.h)(UU, "hud").wire) || void 0 === pU ? void 0 : pU[0],
+    function ZC(CC) {
+      var FC;
+      const zC = null === (FC = (0, VC.d)(CC, "hud").wire) || void 0 === FC ? void 0 : FC[0],
         {
-          wire: EU,
-          lobbyAt: cU
-        } = (0, qU.h)(UU, "roundEnd"),
-        XU = (0, WU.g)(cU) > 0;
-      return "ended" === aU && "roundEnd" === EU[0] && "spectated" !== EU[1] && XU ? EU : null
+          wire: IC,
+          lobbyAt: wC
+        } = (0, VC.d)(CC, "roundEnd"),
+        cC = (0, WC.h)(wC) > 0;
+      return "ended" === zC && "roundEnd" === IC[0] && "spectated" !== IC[1] && cC ? IC : null
     }
 
-    function zU(UU) {
+    function EC(CC) {
       let {
-        result: pU
-      } = UU;
+        result: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, CU.J)(), EU = pU[3];
-      return (0, RU.jsxs)("div", {
-        className: sU()("BedwarsResultHeading", {
-          Won: "win" === pU[1]
+        t: zC
+      } = (0, fC.D)(), IC = FC[3];
+      return (0, HC.jsxs)("div", {
+        className: kC()("BedwarsResultHeading", {
+          Won: "win" === FC[1]
         }),
-        children: [(0, RU.jsx)("div", {
+        children: [(0, HC.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: ZU(aU, pU)
-        }), "" !== EU && (0, RU.jsx)("div", {
+          children: xC(zC, FC)
+        }), "" !== IC && (0, HC.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, lU.p)(EU),
-          children: aU(`${FU}teamWins`, {
-            team: (0, lU.l)(aU, EU)
+          style: (0, aC.p)(IC),
+          children: zC(`${RC}teamWins`, {
+            team: (0, aC.n)(zC, IC)
           })
         })]
       })
     }
 
-    function BU(UU) {
+    function QC(CC) {
       let {
-        team: pU,
-        gone: aU = !1
-      } = UU;
-      return (0, RU.jsx)("span", {
-        className: sU()("BedwarsBedIcon", {
-          Gone: aU
+        team: FC,
+        gone: zC = !1
+      } = CC;
+      return (0, HC.jsx)("span", {
+        className: kC()("BedwarsBedIcon", {
+          Gone: zC
         }),
-        children: (0, RU.jsx)(fU.d, {
-          itemName: (0, lU.h)(pU),
+        children: (0, HC.jsx)(PC.b, {
+          itemName: (0, aC.i)(FC),
           amount: 0
         })
       })
     }
 
-    function uU(UU) {
-      var pU;
+    function DC(CC) {
+      var FC;
       let {
-        store: aU,
-        titleKey: EU
-      } = UU;
+        store: zC,
+        titleKey: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, CU.J)(), dU = (0, qU.h)(aU, "leaderboard"), HU = (0, qU.h)(aU, "spectators"), DU = (0, TU.u)(), [, vU = "", MU = "", VU = "", , fU = []] = null !== (pU = (0, qU.h)(aU, "hud").wire) && void 0 !== pU ? pU : [], WU = fU.filter((UU => UU[3] > 0)), PU = (0, lU.D)(WU, VU);
-      return (0, RU.jsx)(rU.e, {
+        t: wC
+      } = (0, fC.D)(), gC = (0, VC.d)(zC, "leaderboard"), yC = (0, VC.d)(zC, "spectators"), vC = (0, SC.q)(), [, pC = "", NC = "", tC = "", , PC = []] = null !== (FC = (0, VC.d)(zC, "hud").wire) && void 0 !== FC ? FC : [], WC = PC.filter((CC => CC[3] > 0)), OC = (0, aC.C)(WC, tC);
+      return (0, HC.jsx)(UC.e, {
         titleId: "bedwarsBoardTitle",
-        title: cU(`${FU}${EU}`),
-        className: sU()("BedwarsBoard", {
-          BedwarsBoardCols3: NU(fU.length)
+        title: wC(`${RC}${IC}`),
+        className: kC()("BedwarsBoard", {
+          BedwarsBoardCols3: qC(PC.length)
         }),
-        leading: (0, RU.jsxs)(bU.K, {
+        leading: (0, HC.jsxs)(JC.V, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, nU.b)()
+            (0, MC.c)()
           },
-          children: [(0, RU.jsx)(KU.d, {
+          children: [(0, HC.jsx)(iC.d, {
             name: "arrow-left"
-          }), " ", cU(`${FU}leave`)]
+          }), " ", wC(`${RC}leave`)]
         }),
-        meta: (0, RU.jsxs)(RU.Fragment, {
-          children: [vU && (0, RU.jsx)("span", {
-            children: vU
-          }), MU && (0, RU.jsx)("span", {
+        meta: (0, HC.jsxs)(HC.Fragment, {
+          children: [pC && (0, HC.jsx)("span", {
+            children: pC
+          }), NC && (0, HC.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: MU
+            children: NC
           })]
         }),
-        footer: (0, RU.jsxs)(RU.Fragment, {
-          children: [(0, RU.jsx)("span", {
+        footer: (0, HC.jsxs)(HC.Fragment, {
+          children: [(0, HC.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: HU.length > 0 && (0, RU.jsxs)(RU.Fragment, {
-              children: [(0, RU.jsx)(KU.d, {
+            children: yC.length > 0 && (0, HC.jsxs)(HC.Fragment, {
+              children: [(0, HC.jsx)(iC.d, {
                 name: "eye"
-              }), " ", cU(`${FU}watching`, {
-                count: HU.length
-              }), " ", (0, RU.jsx)("span", {
+              }), " ", wC(`${RC}watching`, {
+                count: yC.length
+              }), " ", (0, HC.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: HU.map(DU).join(", ")
+                children: yC.map(vC).join(", ")
               })]
             })
-          }), (0, RU.jsx)(bU.c, {
+          }), (0, HC.jsx)(JC.h, {
             onClick: () => {
-              (0, XU.n)(), AU.d.openPage(hU.t.LOBBY_LEADERBOARD)
+              (0, cC.l)(), nC.f.openPage(GC.v.LOBBY_LEADERBOARD)
             },
-            children: cU(`${FU}lobbyAndPlayers`)
+            children: wC(`${RC}lobbyAndPlayers`)
           })]
         }),
-        children: PU.map((UU => (0, RU.jsx)(YU, {
-          team: UU,
-          mine: UU[0] === VU,
-          rows: dU.filter((pU => pU[2] === UU[0]))
-        }, UU[0])))
+        children: OC.map((CC => (0, HC.jsx)(uC, {
+          team: CC,
+          mine: CC[0] === tC,
+          rows: gC.filter((FC => FC[2] === CC[0]))
+        }, CC[0])))
       })
     }
 
-    function YU(UU) {
+    function uC(CC) {
       let {
-        team: [pU, aU, EU, , cU],
-        mine: XU,
-        rows: dU
-      } = UU;
+        team: [FC, zC, IC, , wC],
+        mine: cC,
+        rows: gC
+      } = CC;
       const {
-        t: HU
-      } = (0, CU.J)(), hU = (0, TU.u)(), DU = (0, TU.m)(), vU = (0, MU.l)("lobbyLeaderboardRows"), AU = (0, MU.l)("players"), nU = [{
+        t: yC
+      } = (0, fC.D)(), GC = (0, SC.q)(), vC = (0, SC.l)(), pC = (0, NC.k)("lobbyLeaderboardRows"), nC = (0, NC.k)("players"), MC = [{
         key: "name",
-        header: (0, RU.jsxs)("span", {
+        header: (0, HC.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, RU.jsxs)("span", {
+          children: [(0, HC.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, RU.jsx)(BU, {
-              team: pU,
-              gone: "gone" === aU
-            }), (0, lU.l)(HU, pU), XU && (0, RU.jsxs)("span", {
+            children: [(0, HC.jsx)(QC, {
+              team: FC,
+              gone: "gone" === zC
+            }), (0, aC.n)(yC, FC), cC && (0, HC.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", HU(`${FU}you`)]
+              children: [" \xb7 ", yC(`${RC}you`)]
             })]
-          }), (0, RU.jsxs)("span", {
+          }), (0, HC.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== aU && (0, RU.jsxs)(RU.Fragment, {
-              children: [(0, RU.jsx)(KU.d, {
+            children: ["gone" !== zC && (0, HC.jsxs)(HC.Fragment, {
+              children: [(0, HC.jsx)(iC.d, {
                 name: "check"
-              }), " ", HU(`${FU}bed`)]
-            }), "gone" === aU && !cU && HU(`${FU}alive`, {
-              players: String(EU)
-            }), "gone" === aU && cU && HU(`${FU}out`)]
+              }), " ", yC(`${RC}bed`)]
+            }), "gone" === zC && !wC && yC(`${RC}alive`, {
+              players: String(IC)
+            }), "gone" === zC && wC && yC(`${RC}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, RU.jsx)("abbr", {
-          title: HU(`${FU}kills`),
-          children: HU(`${FU}killsShort`)
+        header: (0, HC.jsx)("abbr", {
+          title: yC(`${RC}kills`),
+          children: yC(`${RC}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, RU.jsx)("abbr", {
-          title: HU(`${FU}finalKills`),
-          children: HU(`${FU}finalKillsShort`)
+        header: (0, HC.jsx)("abbr", {
+          title: yC(`${RC}finalKills`),
+          children: yC(`${RC}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, RU.jsx)("abbr", {
-          title: HU(`${FU}bedsBroken`),
-          children: HU(`${FU}bedsShort`)
+        header: (0, HC.jsx)("abbr", {
+          title: yC(`${RC}bedsBroken`),
+          children: yC(`${RC}bedsShort`)
         })
       }];
-      return (0, RU.jsx)(rU.d, {
+      return (0, HC.jsx)(UC.d, {
         card: !0,
-        className: sU()("BedwarsBoardCard", {
-          Mine: XU
+        className: kC()("BedwarsBoardCard", {
+          Mine: cC
         }),
-        columns: nU,
-        teamStyle: (0, lU.p)(pU),
-        rows: dU,
-        getRowKey: UU => UU[0],
-        renderRow: UU => {
-          let [pU, aU, , EU, cU, XU, dU] = UU;
-          return (0, RU.jsx)(rU.c, {
-            playerId: pU,
-            name: LU(AU.byId[pU], hU(aU)),
-            mine: pU === DU,
-            dead: "alive" !== dU,
-            note: GU(vU[pU]),
-            values: [EU, cU, XU]
+        columns: MC,
+        teamStyle: (0, aC.p)(FC),
+        rows: gC,
+        getRowKey: CC => CC[0],
+        renderRow: CC => {
+          let [FC, zC, , IC, wC, cC, gC] = CC;
+          return (0, HC.jsx)(UC.b, {
+            playerId: FC,
+            name: dC(nC.byId[FC], GC(zC)),
+            mine: FC === vC,
+            dead: "alive" !== gC,
+            note: hC(pC[FC]),
+            values: [IC, wC, cC]
           })
         }
       })
     }
 
-    function NU(UU) {
-      return 3 === UU || 5 === UU || 6 === UU
+    function qC(CC) {
+      return 3 === CC || 5 === CC || 6 === CC
     }
 
-    function LU(UU, pU) {
-      var aU;
-      if ((null === UU || void 0 === UU ? void 0 : UU.name) !== pU) return pU;
-      const EU = null === (aU = UU.cosmetics) || void 0 === aU ? void 0 : aU.nameColour;
-      return (0, RU.jsx)(VU.c, {
-        text: (0, DU.o)(UU.ranks, pU, EU === vU.b ? void 0 : EU)
+    function dC(CC, FC) {
+      var zC;
+      if ((null === CC || void 0 === CC ? void 0 : CC.name) !== FC) return FC;
+      const IC = null === (zC = CC.cosmetics) || void 0 === zC ? void 0 : zC.nameColour;
+      return (0, HC.jsx)(tC.d, {
+        text: (0, vC.r)(CC.ranks, FC, IC === pC.c ? void 0 : IC)
       })
     }
 
-    function GU(UU) {
-      var pU, aU;
-      const EU = null === UU || void 0 === UU || null === (pU = UU.values) || void 0 === pU ? void 0 : pU.rank,
-        cU = null === UU || void 0 === UU || null === (aU = UU.values) || void 0 === aU ? void 0 : aU.mmrDisplay;
-      return void 0 === EU || void 0 === cU ? null : (0, RU.jsxs)(RU.Fragment, {
-        children: [(0, RU.jsx)(VU.c, {
-          text: EU
-        }), " \xb7 ", (0, RU.jsx)(VU.c, {
-          text: cU
+    function hC(CC) {
+      var FC, zC;
+      const IC = null === CC || void 0 === CC || null === (FC = CC.values) || void 0 === FC ? void 0 : FC.rank,
+        wC = null === CC || void 0 === CC || null === (zC = CC.values) || void 0 === zC ? void 0 : zC.mmrDisplay;
+      return void 0 === IC || void 0 === wC ? null : (0, HC.jsxs)(HC.Fragment, {
+        children: [(0, HC.jsx)(tC.d, {
+          text: IC
+        }), " \xb7 ", (0, HC.jsx)(tC.d, {
+          text: wC
         })]
       })
     }
-    var SU = aU(66706);
-    const iU = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var TC = zC(66023);
+    const BC = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function jU(UU) {
-      return `bedwars:${UU}`
+    function XC(CC) {
+      return `bedwars:${CC}`
     }
-    class eU extends qU.e {
+    class mC extends VC.b {
       constructor() {
-        super(jU, {
+        super(XC, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -623,1445 +623,1445 @@ export const modules = {
           death: null
         })
       }
-      bA(UU, pU) {
-        switch (UU) {
+      Mn(CC, FC) {
+        switch (CC) {
           case "bedwarsHud":
-            return this.receiveHud(pU), !0;
-          case cU: {
-            const UU = pU;
+            return this.receiveHud(FC), !0;
+          case wC: {
+            const CC = FC;
             return this.set("lobby", {
-              wire: UU,
-              startsAt: "lobby" === UU[0] ? (0, SU.e)(UU[2], this.get("lobby").startsAt) : 0
+              wire: CC,
+              startsAt: "lobby" === CC[0] ? (0, TC.e)(CC[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const UU = pU;
+            const CC = FC;
             return this.set("roundEnd", {
-              wire: UU,
-              lobbyAt: "roundEnd" === UU[0] ? performance.now() + UU[9] : 0
+              wire: CC,
+              lobbyAt: "roundEnd" === CC[0] ? performance.now() + CC[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [UU, aU] = pU;
-            return this.set("leaderboard", UU), this.set("spectators", aU), !0
+            const [CC, zC] = FC;
+            return this.set("leaderboard", CC), this.set("spectators", zC), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(pU), !0;
+            return this.receiveEvent(FC), !0;
           default:
             return !1
         }
       }
-      receiveHud(UU) {
-        var pU, aU;
-        const EU = this.get("hud"),
-          cU = (null === (pU = EU.wire) || void 0 === pU ? void 0 : pU[0]) === UU[0];
-        if (EU.wire && !cU && "lobby" === UU[0]) {
-          for (const UU of iU) this.set(UU, null);
+      receiveHud(CC) {
+        var FC, zC;
+        const IC = this.get("hud"),
+          wC = (null === (FC = IC.wire) || void 0 === FC ? void 0 : FC[0]) === CC[0];
+        if (IC.wire && !wC && "lobby" === CC[0]) {
+          for (const CC of BC) this.set(CC, null);
           this.set("eliminations", [])
         }
-        const XU = new Map(cU && EU.wire ? EU.wire[6].map(((UU, pU) => {
-            let [aU] = UU;
-            return [aU, EU.scheduleAt[pU]]
+        const cC = new Map(wC && IC.wire ? IC.wire[6].map(((CC, FC) => {
+            let [zC] = CC;
+            return [zC, IC.scheduleAt[FC]]
           })) : []),
-          [dU, HU] = UU[7],
-          sU = UU[8],
-          hU = cU ? null === (aU = EU.wire) || void 0 === aU ? void 0 : aU[8] : null,
-          DU = null !== sU && (null === hU || void 0 === hU ? void 0 : hU[0]) === sU[0] && hU[1] === sU[1];
+          [gC, yC] = CC[7],
+          kC = CC[8],
+          GC = wC ? null === (zC = IC.wire) || void 0 === zC ? void 0 : zC[8] : null,
+          vC = null !== kC && (null === GC || void 0 === GC ? void 0 : GC[0]) === kC[0] && GC[1] === kC[1];
         this.set("hud", {
-          wire: UU,
-          scheduleAt: UU[6].map((UU => {
-            var pU;
-            let [aU, EU] = UU;
-            return (0, SU.e)(EU, null !== (pU = XU.get(aU)) && void 0 !== pU ? pU : 0)
+          wire: CC,
+          scheduleAt: CC[6].map((CC => {
+            var FC;
+            let [zC, IC] = CC;
+            return (0, TC.e)(IC, null !== (FC = cC.get(zC)) && void 0 !== FC ? FC : 0)
           })),
-          shrinkAt: "scheduled" === dU ? (0, SU.e)(HU, EU.shrinkAt) : 0,
-          matchEventAt: null === sU ? 0 : (0, SU.e)(sU[2], DU ? EU.matchEventAt : 0)
+          shrinkAt: "scheduled" === gC ? (0, TC.e)(yC, IC.shrinkAt) : 0,
+          matchEventAt: null === kC ? 0 : (0, TC.e)(kC[2], vC ? IC.matchEventAt : 0)
         })
       }
-      receiveEvent(UU) {
-        switch (UU[0]) {
+      receiveEvent(CC) {
+        switch (CC[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(UU)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(CC)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(UU));
+            this.set("bedDestroyed", this.entry(CC));
             break;
           case "teamEliminated": {
-            const pU = this.entry(UU);
-            this.set("teamEliminated", pU), this.set("eliminations", [...this.get("eliminations"), pU]);
+            const FC = this.entry(CC);
+            this.set("teamEliminated", FC), this.set("eliminations", [...this.get("eliminations"), FC]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(UU));
+            this.set("upgrade", this.entry(CC));
             break;
           case "alarm":
-            this.set("alarm", this.entry(UU));
+            this.set("alarm", this.entry(CC));
             break;
           case "death":
-            this.set("death", this.entry(UU))
+            this.set("death", this.entry(CC))
         }
       }
     }
-    var QU = aU(66714),
-      tU = aU(66717),
-      JU = aU(66736);
+    var LC = zC(66025),
+      lC = zC(66033),
+      eC = zC(66059);
 
-    function yU(UU) {
+    function sC(CC) {
       let {
-        store: pU,
-        votes: aU,
-        mode: EU
-      } = UU;
-      const cU = (0, qU.h)(pU, "lobby");
-      if ("lobby" !== cU.wire[0]) return null;
-      const XU = cU.wire;
-      return (0, RU.jsx)(QU.b, {
-        status: (0, RU.jsx)(kU, {
-          wire: XU,
-          startsAt: cU.startsAt
+        store: FC,
+        votes: zC,
+        mode: IC
+      } = CC;
+      const wC = (0, VC.d)(FC, "lobby");
+      if ("lobby" !== wC.wire[0]) return null;
+      const cC = wC.wire;
+      return (0, HC.jsx)(LC.d, {
+        status: (0, HC.jsx)(jC, {
+          wire: cC,
+          startsAt: wC.startsAt
         }),
-        cards: XU[7].length > 0 && (0, RU.jsx)(JU.c, {
-          maps: XU[7],
-          myVoteWeight: XU[8],
-          mapAdd: XU[9],
-          votes: aU,
-          imageDir: EU.mapImageDir,
+        cards: cC[7].length > 0 && (0, HC.jsx)(eC.c, {
+          maps: cC[7],
+          myVoteWeight: cC[8],
+          mapAdd: cC[9],
+          votes: zC,
+          imageDir: IC.mapImageDir,
           className: "BedwarsVoteStrip",
-          mutationLabel: UU => "" === UU ? null : UU
+          mutationLabel: CC => "" === CC ? null : CC
         })
       })
     }
-    const kU = (0, EU.memo)((function(UU) {
+    const jC = (0, IC.memo)((function(CC) {
       let {
-        wire: pU,
-        startsAt: aU
-      } = UU;
-      const [, EU, , cU, XU, dU, HU] = pU, {
-        t: sU
-      } = (0, CU.J)();
-      return (0, RU.jsxs)(tU.j, {
-        waiting: "waiting" === EU,
-        startsAt: aU,
-        children: [dU.length > 0 && (0, RU.jsxs)("span", {
+        wire: FC,
+        startsAt: zC
+      } = CC;
+      const [, IC, , wC, cC, gC, yC] = FC, {
+        t: kC
+      } = (0, fC.D)();
+      return (0, HC.jsxs)(lC.g, {
+        waiting: "waiting" === IC,
+        startsAt: zC,
+        children: [gC.length > 0 && (0, HC.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, RU.jsx)("span", {
+          children: [(0, HC.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: dU.map((UU => {
-              let [pU, aU, EU] = UU;
-              return (0, RU.jsx)(tU.d, {
+            children: gC.map((CC => {
+              let [FC, zC, IC] = CC;
+              return (0, HC.jsx)(lC.c, {
                 className: "BedwarsLobbyPad",
-                label: HU === pU ? (0, lU.l)(sU, pU) : void 0,
-                title: (0, lU.l)(sU, pU),
-                count: aU,
-                cap: EU,
-                mine: HU === pU,
-                style: (0, lU.p)(pU)
-              }, pU)
+                label: yC === FC ? (0, aC.n)(kC, FC) : void 0,
+                title: (0, aC.n)(kC, FC),
+                count: zC,
+                cap: IC,
+                mine: yC === FC,
+                style: (0, aC.p)(FC)
+              }, FC)
             }))
-          }), (0, RU.jsx)(tU.l, {
-            onPad: "" !== HU
+          }), (0, HC.jsx)(lC.h, {
+            onPad: "" !== yC
           })]
-        }), 0 === dU.length && (0, RU.jsx)(tU.g, {
-          count: cU,
-          max: XU
+        }), 0 === gC.length && (0, HC.jsx)(lC.f, {
+          count: wC,
+          max: cC
         })]
       })
     }));
-    var oU = aU(2010),
-      gU = aU(43300),
-      mU = aU(28),
-      wU = aU(2914),
-      OU = aU(1651),
-      Up = aU(7462),
-      pp = aU(1473),
-      ap = aU(1199),
-      Ep = aU(66745),
-      cp = aU(66721),
-      Xp = aU(4855);
-    const dp = "--bedwarsStatusEnd",
-      Hp = "data-bedwars-beside";
+    var KC = zC(1981),
+      YC = zC(43036),
+      rC = zC(29),
+      AC = zC(2911),
+      oC = zC(1644),
+      CF = zC(7477),
+      FF = zC(1470),
+      zF = zC(1245),
+      IF = zC(66066),
+      wF = zC(66037),
+      cF = zC(4870);
+    const gF = "--bedwarsStatusEnd",
+      yF = "data-bedwars-beside";
 
-    function sp(UU, pU) {
-      const aU = null !== UU;
-      (0, EU.useLayoutEffect)((() => aU ? (0, gU.v)() : void 0), [aU]), (0, EU.useLayoutEffect)((() => {
-        if (!UU) return;
-        const pU = [...UU.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
-        let aU = 0;
-        const EU = () => {
-          aU = Math.max(aU, ...pU.map((UU => Math.ceil(UU.getBoundingClientRect().right)))), document.body.style.setProperty(dp, `${aU}px`)
+    function kF(CC, FC) {
+      const zC = null !== CC;
+      (0, IC.useLayoutEffect)((() => zC ? (0, YC.y)() : void 0), [zC]), (0, IC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const FC = [...CC.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
+        let zC = 0;
+        const IC = () => {
+          zC = Math.max(zC, ...FC.map((CC => Math.ceil(CC.getBoundingClientRect().right)))), document.body.style.setProperty(gF, `${zC}px`)
         };
-        document.body.toggleAttribute(Hp, !0), EU();
-        const cU = new ResizeObserver(EU);
-        for (const UU of pU) cU.observe(UU);
-        const XU = (0, Xp.k)((() => {
-          aU = 0, EU()
+        document.body.toggleAttribute(yF, !0), IC();
+        const wC = new ResizeObserver(IC);
+        for (const CC of FC) wC.observe(CC);
+        const cC = (0, cF.n)((() => {
+          zC = 0, IC()
         }));
         return () => {
-          cU.disconnect(), XU(), document.body.toggleAttribute(Hp, !1), document.body.style.removeProperty(dp)
+          wC.disconnect(), cC(), document.body.toggleAttribute(yF, !1), document.body.style.removeProperty(gF)
         }
-      }), [UU, pU])
+      }), [CC, FC])
     }
-    var hp = aU(66749);
+    var GF = zC(66071);
 
-    function Dp(UU) {
+    function vF(CC) {
       let {
-        moments: pU
-      } = UU;
+        moments: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, CU.J)(), {
-        isTouchScreen: EU
-      } = (0, mU.o)(["isTouchScreen"]), {
-        bedLost: cU,
-        stamp: XU
-      } = pU;
-      return (0, RU.jsxs)(RU.Fragment, {
-        children: [null !== cU && (0, RU.jsx)("div", {
+        t: zC
+      } = (0, fC.D)(), {
+        isTouchScreen: IC
+      } = (0, rC.q)(["isTouchScreen"]), {
+        bedLost: wC,
+        stamp: cC
+      } = FC;
+      return (0, HC.jsxs)(HC.Fragment, {
+        children: [null !== wC && (0, HC.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, cU), null !== XU && (0, RU.jsx)(hp.c, {
-          place: EU ? "BelowCrosshair" : "OverHotbar",
-          children: (0, RU.jsxs)("div", {
+        }, wC), null !== cC && (0, HC.jsx)(GF.e, {
+          place: IC ? "BelowCrosshair" : "OverHotbar",
+          children: (0, HC.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, RU.jsxs)(OU.e, {
+            children: [(0, HC.jsxs)(oC.d, {
               as: "b",
               level: 3,
               className: "BedwarsFinalKillLabel SmallTextBold",
-              children: [(0, RU.jsx)(KU.d, {
+              children: [(0, HC.jsx)(iC.d, {
                 name: "skull"
-              }), aU(`${lU.d}finalKill`)]
-            }), (0, RU.jsx)("span", {
+              }), zC(`${aC.f}finalKill`)]
+            }), (0, HC.jsx)("span", {
               className: "SmallTextBold",
-              children: XU.victimName
+              children: cC.victimName
             })]
-          }, XU.id)
+          }, cC.id)
         })]
       })
     }
 
-    function vp(UU) {
+    function pF(CC) {
       let {
-        myTeam: pU
-      } = UU;
+        myTeam: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, CU.J)();
-      return (0, RU.jsxs)("div", {
+        t: zC
+      } = (0, fC.D)();
+      return (0, HC.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, RU.jsxs)("div", {
+        children: [(0, HC.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, RU.jsx)("span", {
+          children: [(0, HC.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, RU.jsx)(fU.d, {
-              itemName: (0, lU.h)(pU),
+            children: (0, HC.jsx)(PC.b, {
+              itemName: (0, aC.i)(FC),
               amount: 0
             })
-          }), aU(`${lU.d}yourBedDestroyed`)]
-        }), (0, RU.jsx)("div", {
+          }), zC(`${aC.f}yourBedDestroyed`)]
+        }), (0, HC.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: aU(`${lU.d}noMoreRespawns`)
+          children: zC(`${aC.f}noMoreRespawns`)
         })]
       })
     }
 
-    function Ap(UU) {
-      var pU;
+    function nF(CC) {
+      var FC;
       let {
-        hud: aU,
-        wire: cU,
-        moments: XU,
-        matchEvents: dU,
-        onToastsUnder: HU
-      } = UU;
-      const [hU, DU] = (0, EU.useState)(null), [vU, AU] = (0, EU.useState)(null), {
-        top: nU
-      } = (0, Up.N)(vU, hU), {
-        isTouchScreen: MU
-      } = (0, mU.o)(["isTouchScreen"]), KU = (0, ap.m)(pp.o) && MU, [, , , VU, , bU, CU, rU, TU] = cU, fU = (0, ap.m)(pp.y) && MU && 2 === bU.length;
-      (0, Ep.d)(vU, fU ? null : nU), sp(fU ? vU : null, null === (pU = CU[0]) || void 0 === pU ? void 0 : pU[0]), (0, cp.e)(vU, nU, HU);
-      const WU = null !== XU.toast && (0, RU.jsx)(Cp, {
-          toast: XU.toast
-        }, `toast-${XU.toast.id}`),
-        qU = "scheduled" === rU[0] && (0 === CU.length || aU.shrinkAt < aU.scheduleAt[0]);
-      return (0, RU.jsxs)("div", {
-        ref: DU,
+        hud: zC,
+        wire: wC,
+        moments: cC,
+        matchEvents: gC,
+        onToastsUnder: yC
+      } = CC;
+      const [GC, vC] = (0, IC.useState)(null), [pC, nC] = (0, IC.useState)(null), {
+        top: MC
+      } = (0, CF.cb)(pC, GC), {
+        isTouchScreen: NC
+      } = (0, rC.q)(["isTouchScreen"]), iC = (0, zF.q)(FF.r) && NC, [, , , tC, , JC, fC, UC, SC] = wC, PC = (0, zF.q)(FF.x) && NC && 2 === JC.length;
+      (0, IF.d)(pC, PC ? null : MC), kF(PC ? pC : null, null === (FC = fC[0]) || void 0 === FC ? void 0 : FC[0]), (0, wF.b)(pC, MC, yC);
+      const WC = null !== cC.toast && (0, HC.jsx)(fF, {
+          toast: cC.toast
+        }, `toast-${cC.toast.id}`),
+        VC = "scheduled" === UC[0] && (0 === fC.length || zC.shrinkAt < zC.scheduleAt[0]);
+      return (0, HC.jsxs)("div", {
+        ref: vC,
         className: "BedwarsTopHud",
-        style: null === nU ? void 0 : {
-          top: nU
+        style: null === MC ? void 0 : {
+          top: MC
         },
-        children: [(0, RU.jsxs)("div", {
-          ref: AU,
-          className: sU()("BedwarsTopStatus", {
-            Beside: fU
+        children: [(0, HC.jsxs)("div", {
+          ref: nC,
+          className: kC()("BedwarsTopStatus", {
+            Beside: PC
           }),
-          children: [(0, RU.jsx)("div", {
+          children: [(0, HC.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, lU.D)(bU, VU).map((UU => (0, RU.jsx)(np, {
-              team: UU,
-              mine: UU[0] === VU,
-              flashing: XU.flashes.has(UU[0])
-            }, UU[0])))
-          }), (0, RU.jsxs)("div", {
-            className: sU()("BedwarsPhaseRow", {
-              Events: dU
+            children: (0, aC.C)(JC, tC).map((CC => (0, HC.jsx)(MF, {
+              team: CC,
+              mine: CC[0] === tC,
+              flashing: cC.flashes.has(CC[0])
+            }, CC[0])))
+          }), (0, HC.jsxs)("div", {
+            className: kC()("BedwarsPhaseRow", {
+              Events: gC
             }),
-            children: [CU.length > 0 && !qU && (0, RU.jsx)(Mp, {
-              phase: CU[0][0],
-              endsAt: aU.scheduleAt[0]
-            }), "collapsing" === rU[0] && (0, RU.jsx)(Vp, {
+            children: [fC.length > 0 && !VC && (0, HC.jsx)(NF, {
+              phase: fC[0][0],
+              endsAt: zC.scheduleAt[0]
+            }), "collapsing" === UC[0] && (0, HC.jsx)(tF, {
               endsAt: 0
-            }), qU && (0, RU.jsx)(Vp, {
-              endsAt: aU.shrinkAt
-            }), null !== TU && (0, RU.jsx)(Kp, {
-              matchEvent: TU,
-              endsAt: aU.matchEventAt
+            }), VC && (0, HC.jsx)(tF, {
+              endsAt: zC.shrinkAt
+            }), null !== SC && (0, HC.jsx)(iF, {
+              matchEvent: SC,
+              endsAt: zC.matchEventAt
             })]
-          }), KU && (0, RU.jsxs)("div", {
+          }), iC && (0, HC.jsxs)("div", {
             className: "BedwarsToastSlot",
-            children: [(0, RU.jsx)(Cp, {
-              toast: bp,
+            children: [(0, HC.jsx)(fF, {
+              toast: JF,
               sizer: !0
-            }), WU]
+            }), WC]
           })]
-        }), null !== XU.bedLost && (0, RU.jsx)(vp, {
-          myTeam: VU
-        }, `bed-${XU.bedLost}`), !KU && WU]
+        }), null !== cC.bedLost && (0, HC.jsx)(pF, {
+          myTeam: tC
+        }, `bed-${cC.bedLost}`), !iC && WC]
       })
     }
 
-    function np(UU) {
+    function MF(CC) {
       let {
-        team: pU,
-        mine: aU,
-        flashing: EU
-      } = UU;
+        team: FC,
+        mine: zC,
+        flashing: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, CU.J)(), {
-        isTouchScreen: XU
-      } = (0, mU.o)(["isTouchScreen"]), [dU, HU, hU, DU, vU] = pU, AU = "gone" !== HU;
-      return (0, RU.jsxs)(OU.e, {
+        t: wC
+      } = (0, fC.D)(), {
+        isTouchScreen: cC
+      } = (0, rC.q)(["isTouchScreen"]), [gC, yC, GC, vC, pC] = FC, nC = "gone" !== yC;
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
-        className: sU()("BedwarsTeamChip", {
-          Mine: aU,
-          Out: vU,
-          NoBed: !AU && !vU,
-          Flash: EU
+        className: kC()("BedwarsTeamChip", {
+          Mine: zC,
+          Out: pC,
+          NoBed: !nC && !pC,
+          Flash: IC
         }),
-        style: (0, lU.p)(dU),
-        children: [vU && (0, RU.jsx)(KU.d, {
+        style: (0, aC.p)(gC),
+        children: [pC && (0, HC.jsx)(iC.d, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !vU && AU && (0, RU.jsx)("span", {
+        }), !pC && nC && (0, HC.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, RU.jsx)(fU.d, {
-            itemName: (0, lU.h)(dU),
+          children: (0, HC.jsx)(PC.b, {
+            itemName: (0, aC.i)(gC),
             amount: 0
           })
-        }), !vU && !AU && (0, RU.jsx)("span", {
+        }), !pC && !nC && (0, HC.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: hU
-        }), !vU && DU > 1 && (0, RU.jsx)("span", {
+          children: GC
+        }), !pC && vC > 1 && (0, HC.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: DU
-          }, ((UU, pU) => (0, RU.jsx)("i", {
-            className: sU()({
-              On: pU < hU
+            length: vC
+          }, ((CC, FC) => (0, HC.jsx)("i", {
+            className: kC()({
+              On: FC < GC
             })
-          }, pU)))
-        }), aU && !XU && (0, RU.jsx)("span", {
+          }, FC)))
+        }), zC && !cC && (0, HC.jsx)("span", {
           className: "BedwarsYouTag",
-          children: cU(`${lU.d}you`)
+          children: wC(`${aC.f}you`)
         })]
       })
     }
 
-    function Mp(UU) {
+    function NF(CC) {
       let {
-        phase: pU,
-        endsAt: aU
-      } = UU;
+        phase: FC,
+        endsAt: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, CU.J)(), cU = (0, WU.g)(aU), XU = (0, lU.y)(pU);
-      return (0, RU.jsxs)(OU.e, {
+        t: IC
+      } = (0, fC.D)(), wC = (0, WC.h)(zC), cC = (0, aC.A)(FC);
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
         surface: "hud",
-        className: sU()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === pU,
-          Pulse: cU <= 10
+        className: kC()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === FC,
+          Pulse: wC <= 10
         }),
-        children: [null !== XU && (0, RU.jsx)("span", {
+        children: [null !== cC && (0, HC.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, RU.jsx)(fU.d, {
-            itemName: XU,
+          children: (0, HC.jsx)(PC.b, {
+            itemName: cC,
             amount: 0
           })
-        }), null === XU && (0, RU.jsx)(KU.d, {
-          name: (0, lU.u)(pU),
+        }), null === cC && (0, HC.jsx)(iC.d, {
+          name: (0, aC.w)(FC),
           className: "BedwarsPhaseIcon"
-        }), (0, RU.jsx)("span", {
-          children: (0, lU.j)(EU, pU)
-        }), (0, RU.jsx)("b", {
-          children: (0, WU.c)(cU)
+        }), (0, HC.jsx)("span", {
+          children: (0, aC.k)(IC, FC)
+        }), (0, HC.jsx)("b", {
+          children: (0, WC.b)(wC)
         })]
       })
     }
 
-    function Kp(UU) {
+    function iF(CC) {
       let {
-        matchEvent: pU,
-        endsAt: aU
-      } = UU;
+        matchEvent: FC,
+        endsAt: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, CU.J)(), cU = (0, WU.g)(aU), [XU, dU, , HU, hU] = pU, DU = EU(`${lU.d}matchEvent_${XU}`), vU = "running" === dU;
-      return (0, RU.jsxs)(OU.e, {
+        t: IC
+      } = (0, fC.D)(), wC = (0, WC.h)(zC), [cC, gC, , yC, GC] = FC, vC = IC(`${aC.f}matchEvent_${cC}`), pC = "running" === gC;
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
         surface: "hud",
-        className: sU()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !vU && cU <= 10
+        className: kC()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !pC && wC <= 10
         }),
         style: {
-          "--event": hU
+          "--event": GC
         },
-        children: [(0, RU.jsx)("span", {
+        children: [(0, HC.jsx)("span", {
           className: "BedwarsEventIcon",
-          children: (0, RU.jsx)(wU.c, {
-            icon: HU,
+          children: (0, HC.jsx)(AC.b, {
+            icon: yC,
             style: {
-              color: hU,
+              color: GC,
               fontSize: "1em"
             }
           })
-        }), !vU && (0, RU.jsx)("span", {
-          children: EU(`${lU.d}matchEventIn`, {
-            name: DU
+        }), !pC && (0, HC.jsx)("span", {
+          children: IC(`${aC.f}matchEventIn`, {
+            name: vC
           })
-        }), vU && (0, RU.jsxs)(RU.Fragment, {
-          children: [(0, RU.jsx)("span", {
+        }), pC && (0, HC.jsxs)(HC.Fragment, {
+          children: [(0, HC.jsx)("span", {
             className: "BedwarsEventName",
-            children: DU
-          }), (0, RU.jsx)(KU.d, {
+            children: vC
+          }), (0, HC.jsx)(iC.d, {
             name: "shield-halved",
             className: "BedwarsEventSafeIcon"
-          }), (0, RU.jsx)("span", {
+          }), (0, HC.jsx)("span", {
             className: "BedwarsEventSafe",
-            children: EU(`${lU.d}bedsSafe`)
+            children: IC(`${aC.f}bedsSafe`)
           })]
-        }), (0, RU.jsx)("b", {
-          children: (0, WU.c)(cU)
+        }), (0, HC.jsx)("b", {
+          children: (0, WC.b)(wC)
         })]
       })
     }
 
-    function Vp(UU) {
+    function tF(CC) {
       let {
-        endsAt: pU
-      } = UU;
+        endsAt: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, CU.J)(), EU = (0, WU.g)(pU);
-      return (0, RU.jsxs)(OU.e, {
+        t: zC
+      } = (0, fC.D)(), IC = (0, WC.h)(FC);
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
         surface: "hud",
-        className: sU()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== pU && EU <= 10
+        className: kC()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== FC && IC <= 10
         }),
-        children: [(0, RU.jsx)(KU.d, {
+        children: [(0, HC.jsx)(iC.d, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, RU.jsx)("span", {
-          children: aU(0 === pU ? `${lU.d}arenaCollapsing` : `${lU.d}arenaCollapse`)
-        }), 0 !== pU && (0, RU.jsx)("b", {
-          children: (0, WU.c)(EU)
+        }), (0, HC.jsx)("span", {
+          children: zC(0 === FC ? `${aC.f}arenaCollapsing` : `${aC.f}arenaCollapse`)
+        }), 0 !== FC && (0, HC.jsx)("b", {
+          children: (0, WC.b)(IC)
         })]
       })
     }
-    const bp = {
+    const JF = {
       id: 0,
       at: 0,
       accent: {
         tone: "Red"
       },
-      iconItem: (0, lU.h)("Red"),
+      iconItem: (0, aC.i)("Red"),
       title: "\xa0",
       sub: ""
     };
 
-    function Cp(UU) {
+    function fF(CC) {
       let {
-        toast: pU,
-        sizer: aU = !1
-      } = UU;
+        toast: FC,
+        sizer: zC = !1
+      } = CC;
       const {
-        accent: EU,
-        iconItem: cU,
-        icon: XU = "arrow-up",
-        title: dU,
-        sub: HU
-      } = pU, hU = "team" in EU ? EU.team : null;
-      return (0, RU.jsxs)(OU.e, {
+        accent: IC,
+        iconItem: wC,
+        icon: cC = "arrow-up",
+        title: gC,
+        sub: yC
+      } = FC, GC = "team" in IC ? IC.team : null;
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
         surface: "hud",
-        className: sU()("BedwarsToast SmallTextBold", "tone" in EU ? EU.tone : "Team", {
-          BedwarsToastSizer: aU
+        className: kC()("BedwarsToast SmallTextBold", "tone" in IC ? IC.tone : "Team", {
+          BedwarsToastSizer: zC
         }),
-        style: null === hU ? void 0 : (0, lU.p)(hU),
-        "aria-hidden": aU || void 0,
-        children: [null !== cU && (0, RU.jsx)("span", {
+        style: null === GC ? void 0 : (0, aC.p)(GC),
+        "aria-hidden": zC || void 0,
+        children: [null !== wC && (0, HC.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, RU.jsx)(fU.d, {
-            itemName: cU,
+          children: (0, HC.jsx)(PC.b, {
+            itemName: wC,
             amount: 0
           })
-        }), null === cU && (0, RU.jsx)(KU.d, {
-          name: XU,
+        }), null === wC && (0, HC.jsx)(iC.d, {
+          name: cC,
           className: "BedwarsToastIcon"
-        }), (0, RU.jsx)("span", {
+        }), (0, HC.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: dU
-        }), "" !== HU && (0, RU.jsx)("span", {
+          children: gC
+        }), "" !== yC && (0, HC.jsx)("span", {
           className: "BedwarsToastSub",
-          children: HU
+          children: yC
         })]
       })
     }
-    var rp = aU(1436),
-      Tp = aU(5093),
-      fp = aU(43370),
-      Wp = aU(66753);
-    const qp = "BedwarsWalletAboveBars";
-    let lp = 1;
+    var UF = zC(1435),
+      SF = zC(5096),
+      PF = zC(43102),
+      WF = zC(66078);
+    const VF = "BedwarsWalletAboveBars";
+    let aF = 1;
 
-    function Rp() {
-      const UU = (0, Tp.h)("currencyAmounts");
-      return UU ? (0, RU.jsx)(fp.d, {
+    function HF() {
+      const CC = (0, SF.l)("currencyAmounts");
+      return CC ? (0, HC.jsx)(PF.e, {
         placement: "statBars",
-        children: (0, RU.jsx)(Fp, {
-          currencies: UU
+        children: (0, HC.jsx)(RF, {
+          currencies: CC
         })
       }) : null
     }
 
-    function Fp(UU) {
+    function RF(CC) {
       let {
-        currencies: pU
-      } = UU;
-      const [aU, cU] = (0, EU.useState)(null), [XU, dU] = (0, EU.useState)(null), HU = Zp(aU, XU), hU = Pp(pU), DU = Ip((0, EU.useMemo)((() => (0, lU.E)(pU, null)), [pU]));
-      return (0, RU.jsxs)(RU.Fragment, {
-        children: [(0, RU.jsx)("span", {
-          ref: dU,
+        currencies: FC
+      } = CC;
+      const [zC, wC] = (0, IC.useState)(null), [cC, gC] = (0, IC.useState)(null), yC = xF(zC, cC), GC = OF(FC), vC = bF((0, IC.useMemo)((() => (0, aC.F)(FC, null)), [FC]));
+      return (0, HC.jsxs)(HC.Fragment, {
+        children: [(0, HC.jsx)("span", {
+          ref: gC,
           className: "BedwarsWalletReach"
-        }), (0, RU.jsx)("div", {
-          ref: cU,
-          className: sU()("BedwarsWallet", {
-            AboveBars: HU
+        }), (0, HC.jsx)("div", {
+          ref: wC,
+          className: kC()("BedwarsWallet", {
+            AboveBars: yC
           }),
-          children: lU.c.map((UU => {
-            const pU = hU[UU];
-            return (0, RU.jsxs)(OU.e, {
+          children: aC.e.map((CC => {
+            const FC = GC[CC];
+            return (0, HC.jsxs)(oC.d, {
               level: 3,
               surface: "hud",
-              className: sU()("BedwarsWalletChip", {
-                Zero: 0 === pU
+              className: kC()("BedwarsWalletChip", {
+                Zero: 0 === FC
               }),
-              children: [(0, RU.jsx)("span", {
+              children: [(0, HC.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, RU.jsx)(fU.d, {
-                  itemName: UU,
+                children: (0, HC.jsx)(PC.b, {
+                  itemName: CC,
                   amount: 0
                 })
-              }), (0, RU.jsx)("span", {
+              }), (0, HC.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: pU
-              }), DU.filter((pU => pU.currency === UU)).map((UU => (0, RU.jsx)("span", {
+                children: FC
+              }), vC.filter((FC => FC.currency === CC)).map((CC => (0, HC.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${UU.amount}`
-              }, UU.id)))]
-            }, UU)
+                children: `+${CC.amount}`
+              }, CC.id)))]
+            }, CC)
           }))
         })]
       })
     }
 
-    function Pp(UU) {
-      const pU = (0, MU.j)("inventory", lU.s),
-        aU = (0, EU.useRef)(!1);
-      null === pU ? aU.current = !1 : !aU.current && (0, lU.t)(UU, pU) && (aU.current = !0);
-      const cU = aU.current ? pU : null;
-      return (0, EU.useMemo)((() => (0, lU.E)(UU, cU)), [UU, cU])
+    function OF(CC) {
+      const FC = (0, NC.j)("inventory", aC.t),
+        zC = (0, IC.useRef)(!1);
+      null === FC ? zC.current = !1 : !zC.current && (0, aC.v)(CC, FC) && (zC.current = !0);
+      const wC = zC.current ? FC : null;
+      return (0, IC.useMemo)((() => (0, aC.F)(CC, wC)), [CC, wC])
     }
 
-    function Ip(UU) {
-      var pU, aU;
-      const cU = (0, rp.m)((0, AU.n)(), hU.t.SHOP),
-        [XU, dU] = (0, EU.useState)([]),
-        HU = (0, EU.useRef)({}),
-        sU = (0, EU.useRef)({}),
-        DU = (0, EU.useRef)(0);
-      (0, EU.useEffect)((() => {
-        let pU = !1;
-        for (const EU of lU.c) {
-          const XU = UU[EU],
-            dU = HU.current[EU];
-          var aU;
-          if (HU.current[EU] = XU, void 0 !== dU && XU > dU && !cU) sU.current[EU] = (null !== (aU = sU.current[EU]) && void 0 !== aU ? aU : 0) + XU - dU, pU = !0
+    function bF(CC) {
+      var FC, zC;
+      const wC = (0, UF.k)((0, nC.l)(), GC.v.SHOP),
+        [cC, gC] = (0, IC.useState)([]),
+        yC = (0, IC.useRef)({}),
+        kC = (0, IC.useRef)({}),
+        vC = (0, IC.useRef)(0);
+      (0, IC.useEffect)((() => {
+        let FC = !1;
+        for (const IC of aC.e) {
+          const cC = CC[IC],
+            gC = yC.current[IC];
+          var zC;
+          if (yC.current[IC] = cC, void 0 !== gC && cC > gC && !wC) kC.current[IC] = (null !== (zC = kC.current[IC]) && void 0 !== zC ? zC : 0) + cC - gC, FC = !0
         }
-        pU && (window.clearTimeout(DU.current), DU.current = window.setTimeout((() => {
-          const UU = performance.now(),
-            pU = lU.c.flatMap((pU => {
-              var aU;
-              const EU = null !== (aU = sU.current[pU]) && void 0 !== aU ? aU : 0;
-              return EU > 0 ? [{
-                id: lp++,
-                currency: pU,
-                amount: EU,
-                until: UU + 1200
+        FC && (window.clearTimeout(vC.current), vC.current = window.setTimeout((() => {
+          const CC = performance.now(),
+            FC = aC.e.flatMap((FC => {
+              var zC;
+              const IC = null !== (zC = kC.current[FC]) && void 0 !== zC ? zC : 0;
+              return IC > 0 ? [{
+                id: aF++,
+                currency: FC,
+                amount: IC,
+                until: CC + 1200
               }] : []
             }));
-          sU.current = {}, dU((aU => [...aU.filter((pU => {
+          kC.current = {}, gC((zC => [...zC.filter((FC => {
             let {
-              until: aU
-            } = pU;
-            return aU > UU
-          })), ...pU]))
+              until: zC
+            } = FC;
+            return zC > CC
+          })), ...FC]))
         }), 600))
-      }), [UU, cU]), (0, EU.useEffect)((() => () => {
-        window.clearTimeout(DU.current)
+      }), [CC, wC]), (0, IC.useEffect)((() => () => {
+        window.clearTimeout(vC.current)
       }), []);
-      const vU = performance.now(),
-        nU = XU.filter((UU => {
+      const pC = performance.now(),
+        MC = cC.filter((CC => {
           let {
-            until: pU
-          } = UU;
-          return pU > vU
+            until: FC
+          } = CC;
+          return FC > pC
         }));
-      return (0, Wp.e)(null !== (pU = null === (aU = nU[0]) || void 0 === aU ? void 0 : aU.until) && void 0 !== pU ? pU : 0), nU
+      return (0, WF.c)(null !== (FC = null === (zC = MC[0]) || void 0 === zC ? void 0 : zC.until) && void 0 !== FC ? FC : 0), MC
     }
 
-    function Zp(UU, pU) {
-      const [aU, cU] = (0, EU.useState)(!1);
-      return (0, EU.useLayoutEffect)((() => {
-        const aU = null === UU || void 0 === UU ? void 0 : UU.closest(".BottomScreenStatBarList");
-        if (!UU || !pU || !aU) return;
-        const EU = () => {
-          const EU = aU.getBoundingClientRect(),
-            XU = aU.querySelector(".BottomScreenStatBarWrapper"),
-            dU = EU.left + pU.getBoundingClientRect().width,
-            HU = XU ? XU.getBoundingClientRect().left - 8 : EU.right;
-          cU(HU - dU < UU.scrollWidth)
+    function xF(CC, FC) {
+      const [zC, wC] = (0, IC.useState)(!1);
+      return (0, IC.useLayoutEffect)((() => {
+        const zC = null === CC || void 0 === CC ? void 0 : CC.closest(".BottomScreenStatBarList");
+        if (!CC || !FC || !zC) return;
+        const IC = () => {
+          const IC = zC.getBoundingClientRect(),
+            cC = zC.querySelector(".BottomScreenStatBarWrapper"),
+            gC = IC.left + FC.getBoundingClientRect().width,
+            yC = cC ? cC.getBoundingClientRect().left - 8 : IC.right;
+          wC(yC - gC < CC.scrollWidth)
         };
-        EU();
-        const XU = new ResizeObserver(EU);
-        XU.observe(aU), XU.observe(UU), XU.observe(pU);
-        const dU = new MutationObserver(EU);
-        return dU.observe(aU, {
+        IC();
+        const cC = new ResizeObserver(IC);
+        cC.observe(zC), cC.observe(CC), cC.observe(FC);
+        const gC = new MutationObserver(IC);
+        return gC.observe(zC, {
           childList: !0
         }), () => {
-          XU.disconnect(), dU.disconnect()
+          cC.disconnect(), gC.disconnect()
         }
-      }), [UU, pU]), (0, EU.useEffect)((() => (document.body.classList.toggle(qp, aU), () => {
-        document.body.classList.remove(qp)
-      })), [aU]), aU
+      }), [CC, FC]), (0, IC.useEffect)((() => (document.body.classList.toggle(VF, zC), () => {
+        document.body.classList.remove(VF)
+      })), [zC]), zC
     }
-    var xp = aU(43424),
-      zp = aU(66761);
-    const Bp = {
+    var ZF = zC(43159),
+      EF = zC(66083);
+    const QF = {
       shown: null,
       waiting: []
     };
 
-    function Yp(UU) {
-      if (UU.length <= 4) return UU;
-      const pU = UU.reduce(((UU, pU) => pU.at < UU.at ? pU : UU));
-      return UU.filter((UU => UU !== pU))
+    function DF(CC) {
+      if (CC.length <= 4) return CC;
+      const FC = CC.reduce(((CC, FC) => FC.at < CC.at ? FC : CC));
+      return CC.filter((CC => CC !== FC))
     }
 
-    function Np(UU, pU) {
+    function uF(CC, FC) {
       return {
-        ...UU,
-        waiting: Yp([...UU.waiting, pU])
+        ...CC,
+        waiting: DF([...CC.waiting, FC])
       }
     }
 
-    function Lp(UU, pU) {
+    function qF(CC, FC) {
       return {
         shown: {
-          toast: pU,
-          until: pU.at + 3e3
+          toast: FC,
+          until: FC.at + 3e3
         },
-        waiting: UU.waiting
+        waiting: CC.waiting
       }
     }
 
-    function Gp(UU, pU, aU) {
+    function dF(CC, FC, zC) {
       const {
-        shown: EU,
-        waiting: cU
-      } = UU, XU = null !== EU && EU.until > pU;
-      if (aU > pU) return XU ? {
+        shown: IC,
+        waiting: wC
+      } = CC, cC = null !== IC && IC.until > FC;
+      if (zC > FC) return cC ? {
         shown: null,
-        waiting: Yp([EU.toast, ...cU])
-      } : UU;
-      if (XU) return UU;
-      const dU = cU.filter((UU => {
+        waiting: DF([IC.toast, ...wC])
+      } : CC;
+      if (cC) return CC;
+      const gC = wC.filter((CC => {
         let {
-          at: EU
-        } = UU;
-        return pU - Math.max(EU, aU) < 15e3
+          at: IC
+        } = CC;
+        return FC - Math.max(IC, zC) < 15e3
       }));
-      if (0 === dU.length) return null === EU && 0 === cU.length ? UU : Bp;
-      const [HU, ...sU] = dU;
+      if (0 === gC.length) return null === IC && 0 === wC.length ? CC : QF;
+      const [yC, ...kC] = gC;
       return {
         shown: {
-          toast: HU,
-          until: pU + (sU.length > 0 ? 2e3 : 3e3)
+          toast: yC,
+          until: FC + (kC.length > 0 ? 2e3 : 3e3)
         },
-        waiting: sU
+        waiting: kC
       }
     }
-    let Sp = 1;
+    let hF = 1;
 
-    function ip(UU, pU) {
-      var aU, cU;
+    function TF(CC, FC) {
+      var zC, wC;
       const {
-        t: XU
-      } = (0, CU.J)(), dU = (0, TU.u)(), HU = (0, TU.m)(), [sU, hU] = (0, EU.useState)(Bp), DU = (0, EU.useRef)(0), vU = (0, EU.useRef)(0);
-      (0, EU.useEffect)((() => {
-        if (pU) return () => {
-          vU.current = performance.now()
+        t: cC
+      } = (0, fC.D)(), gC = (0, SC.q)(), yC = (0, SC.l)(), [kC, GC] = (0, IC.useState)(QF), vC = (0, IC.useRef)(0), pC = (0, IC.useRef)(0);
+      (0, IC.useEffect)((() => {
+        if (FC) return () => {
+          pC.current = performance.now()
         }
-      }), [pU]);
-      const [, AU] = (0, EU.useReducer)((UU => UU + 1), 0), [nU, KU] = (0, EU.useState)(new Map), [VU, bU] = (0, EU.useState)(null), [rU, fU] = (0, EU.useState)(null), WU = (0, EU.useRef)(null);
-      WU.current ??= jp(UU.get("hud"));
-      const qU = UU => {
-        const pU = performance.now();
-        hU((aU => Np(aU, {
-          ...UU,
-          id: Sp++,
-          at: pU
+      }), [FC]);
+      const [, nC] = (0, IC.useReducer)((CC => CC + 1), 0), [MC, iC] = (0, IC.useState)(new Map), [tC, JC] = (0, IC.useState)(null), [UC, PC] = (0, IC.useState)(null), WC = (0, IC.useRef)(null);
+      WC.current ??= BF(CC.get("hud"));
+      const VC = CC => {
+        const FC = performance.now();
+        GC((zC => uF(zC, {
+          ...CC,
+          id: hF++,
+          at: FC
         })))
       };
-      (0, xp.c)((() => {
-        const UU = performance.now(),
-          pU = DU.current <= UU;
-        DU.current = UU + 4e3, pU && AU()
+      (0, ZF.c)((() => {
+        const CC = performance.now(),
+          FC = vC.current <= CC;
+        vC.current = CC + 4e3, FC && nC()
       }));
-      const RU = UU => {
-          KU((pU => new Map(pU).set(UU, performance.now() + 1600)))
+      const HC = CC => {
+          iC((FC => new Map(FC).set(CC, performance.now() + 1600)))
         },
-        PU = (0, EU.useRef)(null);
-      (0, MU.b)("localPlayerAliveSet", (pU => {
-        var aU;
-        if (!pU) return void(PU.current ??= performance.now());
-        const EU = UU.get("death"),
-          cU = PU.current;
-        if (PU.current = null, null === cU || !EU || !(0, zp.c)(EU.at, cU)) return;
-        const [, HU, sU, vU, AU, nU, , , MU] = EU.wire;
-        if (MU || "match" !== (null === (aU = UU.get("hud").wire) || void 0 === aU ? void 0 : aU[0])) return;
-        const KU = "player" === HU && "" !== sU,
-          VU = {
-            id: Sp++,
+        OC = (0, IC.useRef)(null);
+      (0, NC.e)("localPlayerAliveSet", (FC => {
+        var zC;
+        if (!FC) return void(OC.current ??= performance.now());
+        const IC = CC.get("death"),
+          wC = OC.current;
+        if (OC.current = null, null === wC || !IC || !(0, EF.e)(IC.at, wC)) return;
+        const [, yC, kC, pC, nC, MC, , , NC] = IC.wire;
+        if (NC || "match" !== (null === (zC = CC.get("hud").wire) || void 0 === zC ? void 0 : zC[0])) return;
+        const iC = "player" === yC && "" !== kC,
+          tC = {
+            id: hF++,
             at: performance.now(),
-            accent: KU ? {
-              team: AU
+            accent: iC ? {
+              team: nC
             } : {
               tone: "Red"
             },
-            iconItem: KU && "" !== nU ? nU : null,
+            iconItem: iC && "" !== MC ? MC : null,
             icon: "skull",
-            title: KU ? XU("respawnPage:killedBy", {
-              name: dU(vU)
-            }) : IU(XU, HU),
-            sub: KU ? nU : "" === vU ? "" : XU(`${FU}lastHitBy`, {
-              name: dU(vU)
+            title: iC ? cC("respawnPage:killedBy", {
+              name: gC(pC)
+            }) : bC(cC, yC),
+            sub: iC ? MC : "" === pC ? "" : cC(`${RC}lastHitBy`, {
+              name: gC(pC)
             })
           };
-        DU.current = 0, hU((UU => Lp(UU, VU)))
-      })), (0, oU.c)(jU("bedDestroyed"), (UU => {
-        if (!UU) return;
-        const [, pU, aU, , EU, , cU] = UU.wire;
-        cU ? bU({
+        vC.current = 0, GC((CC => qF(CC, tC)))
+      })), (0, KC.d)(XC("bedDestroyed"), (CC => {
+        if (!CC) return;
+        const [, FC, zC, , IC, , wC] = CC.wire;
+        wC ? JC({
           until: performance.now() + 2500,
-          value: UU.seq
-        }) : (RU(pU), "phase" !== aU && qU({
+          value: CC.seq
+        }) : (HC(FC), "phase" !== zC && VC({
           accent: {
-            team: pU
+            team: FC
           },
-          iconItem: (0, lU.h)(pU),
-          title: XU(`${lU.d}bedDestroyed`, {
-            team: (0, lU.l)(XU, pU)
+          iconItem: (0, aC.i)(FC),
+          title: cC(`${aC.f}bedDestroyed`, {
+            team: (0, aC.n)(cC, FC)
           }),
-          sub: "" === EU ? "" : XU(`${lU.d}byPlayer`, {
-            name: dU(EU)
+          sub: "" === IC ? "" : cC(`${aC.f}byPlayer`, {
+            name: gC(IC)
           })
         }))
-      })), (0, oU.c)(jU("teamEliminated"), (pU => {
-        var aU;
-        const EU = null === (aU = UU.get("hud").wire) || void 0 === aU ? void 0 : aU[3];
-        if (!pU || pU.wire[1] === EU) return;
-        const cU = pU.wire[1];
-        RU(cU), qU({
+      })), (0, KC.d)(XC("teamEliminated"), (FC => {
+        var zC;
+        const IC = null === (zC = CC.get("hud").wire) || void 0 === zC ? void 0 : zC[3];
+        if (!FC || FC.wire[1] === IC) return;
+        const wC = FC.wire[1];
+        HC(wC), VC({
           accent: {
-            team: cU
+            team: wC
           },
-          iconItem: (0, lU.h)(cU),
-          title: XU(`${lU.d}teamEliminated`, {
-            team: (0, lU.l)(XU, cU)
+          iconItem: (0, aC.i)(wC),
+          title: cC(`${aC.f}teamEliminated`, {
+            team: (0, aC.n)(cC, wC)
           }),
           sub: ""
         })
-      })), (0, oU.c)(jU("finalKills"), (UU => {
-        const pU = UU.at(-1);
-        pU && pU.wire[1] === HU && fU({
+      })), (0, KC.d)(XC("finalKills"), (CC => {
+        const FC = CC.at(-1);
+        FC && FC.wire[1] === yC && PC({
           until: performance.now() + 1800,
           value: {
-            id: pU.seq,
-            victimName: dU(pU.wire[5])
+            id: FC.seq,
+            victimName: gC(FC.wire[5])
           }
         })
-      })), (0, oU.c)(jU("upgrade"), (UU => {
-        if (!UU) return;
-        const [, pU, aU, EU, cU] = UU.wire;
-        if (pU === HU) return;
-        const sU = (0, lU.q)(XU, EU, cU);
-        qU({
+      })), (0, KC.d)(XC("upgrade"), (CC => {
+        if (!CC) return;
+        const [, FC, zC, IC, wC] = CC.wire;
+        if (FC === yC) return;
+        const kC = (0, aC.s)(cC, IC, wC);
+        VC({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === pU ? XU(`${lU.d}upgradeFree`, {
-            upgrade: sU
-          }) : XU(`${lU.d}upgradeBought`, {
-            name: dU(aU),
-            upgrade: sU
+          title: "" === FC ? cC(`${aC.f}upgradeFree`, {
+            upgrade: kC
+          }) : cC(`${aC.f}upgradeBought`, {
+            name: gC(zC),
+            upgrade: kC
           }),
           sub: ""
         })
-      })), (0, oU.c)(jU("hud"), (UU => {
-        var pU;
-        const aU = jp(UU),
-          EU = performance.now();
-        if ("match" === (null === (pU = UU.wire) || void 0 === pU ? void 0 : pU[0]))
-          for (const [dU, HU] of null !== (cU = WU.current) && void 0 !== cU ? cU : []) {
-            var cU;
-            !aU.has(dU) && HU <= EU + 2e3 && qU({
+      })), (0, KC.d)(XC("hud"), (CC => {
+        var FC;
+        const zC = BF(CC),
+          IC = performance.now();
+        if ("match" === (null === (FC = CC.wire) || void 0 === FC ? void 0 : FC[0]))
+          for (const [gC, yC] of null !== (wC = WC.current) && void 0 !== wC ? wC : []) {
+            var wC;
+            !zC.has(gC) && yC <= IC + 2e3 && VC({
               accent: {
-                tone: "bedsGone" === dU ? "Red" : "Cyan"
+                tone: "bedsGone" === gC ? "Red" : "Cyan"
               },
-              iconItem: (0, lU.y)(dU),
-              title: (0, lU.j)(XU, dU),
-              sub: XU(`${lU.d}phaseReached_${dU}`)
+              iconItem: (0, aC.A)(gC),
+              title: (0, aC.k)(cC, gC),
+              sub: cC(`${aC.f}phaseReached_${gC}`)
             })
           }
-        WU.current = aU
+        WC.current = zC
       }));
-      const ZU = performance.now(),
-        xU = DU.current > ZU,
-        zU = xU || pU,
+      const xC = performance.now(),
+        ZC = vC.current > xC,
+        EC = ZC || FC,
         {
-          shown: BU
-        } = sU,
-        uU = null !== BU && BU.until > ZU;
-      (0, EU.useEffect)((() => {
-        const UU = performance.now();
-        hU((aU => Gp(aU, UU, pU ? 1 / 0 : Math.max(DU.current, vU.current))))
-      }), [sU, uU, xU, pU]);
-      const YU = new Map([...nU].filter((UU => {
-          let [, pU] = UU;
-          return pU > ZU
+          shown: QC
+        } = kC,
+        DC = null !== QC && QC.until > xC;
+      (0, IC.useEffect)((() => {
+        const CC = performance.now();
+        GC((zC => dF(zC, CC, FC ? 1 / 0 : Math.max(vC.current, pC.current))))
+      }), [kC, DC, ZC, FC]);
+      const uC = new Map([...MC].filter((CC => {
+          let [, FC] = CC;
+          return FC > xC
         }))),
-        NU = [uU ? BU.until : 0, ...YU.values(), null !== (aU = null === VU || void 0 === VU ? void 0 : VU.until) && void 0 !== aU ? aU : 0, null !== (cU = null === rU || void 0 === rU ? void 0 : rU.until) && void 0 !== cU ? cU : 0, xU && sU.waiting.length > 0 ? DU.current : 0].filter((UU => UU > ZU));
-      return (0, Wp.e)(NU.length > 0 ? Math.min(...NU) : 0), {
-        toast: uU && !zU ? BU.toast : null,
-        flashes: YU,
-        bedLost: VU && VU.until > ZU ? VU.value : null,
-        stamp: rU && rU.until > ZU ? rU.value : null
+        qC = [DC ? QC.until : 0, ...uC.values(), null !== (zC = null === tC || void 0 === tC ? void 0 : tC.until) && void 0 !== zC ? zC : 0, null !== (wC = null === UC || void 0 === UC ? void 0 : UC.until) && void 0 !== wC ? wC : 0, ZC && kC.waiting.length > 0 ? vC.current : 0].filter((CC => CC > xC));
+      return (0, WF.c)(qC.length > 0 ? Math.min(...qC) : 0), {
+        toast: DC && !EC ? QC.toast : null,
+        flashes: uC,
+        bedLost: tC && tC.until > xC ? tC.value : null,
+        stamp: UC && UC.until > xC ? UC.value : null
       }
     }
 
-    function jp(UU) {
-      var pU, aU;
-      return new Map((null !== (pU = null === (aU = UU.wire) || void 0 === aU ? void 0 : aU[6]) && void 0 !== pU ? pU : []).map(((pU, aU) => {
-        let [EU] = pU;
-        return [EU, UU.scheduleAt[aU]]
+    function BF(CC) {
+      var FC, zC;
+      return new Map((null !== (FC = null === (zC = CC.wire) || void 0 === zC ? void 0 : zC[6]) && void 0 !== FC ? FC : []).map(((FC, zC) => {
+        let [IC] = FC;
+        return [IC, CC.scheduleAt[zC]]
       })))
     }
 
-    function ep(UU, pU, aU, EU) {
-      const cU = null === pU.victim.id ? (0, lU.C)(pU.withItem) : null;
-      if (null !== cU) return {
+    function XF(CC, FC, zC, IC) {
+      const wC = null === FC.victim.id ? (0, aC.B)(FC.withItem) : null;
+      if (null !== wC) return {
         tag: null,
         className: "BedwarsBedRow",
-        victimName: EU(`${lU.d}bedRow`, {
-          team: (0, lU.l)(EU, cU)
+        victimName: IC(`${aC.f}bedRow`, {
+          team: (0, aC.n)(IC, wC)
         })
       };
-      const XU = pU.killer.id !== pU.victim.id && UU.get("leaderboard").some((UU => {
-        let [aU] = UU;
-        return aU === pU.killer.id
+      const cC = FC.killer.id !== FC.victim.id && CC.get("leaderboard").some((CC => {
+        let [zC] = CC;
+        return zC === FC.killer.id
       }));
-      return UU.get("finalKills").some((UU => {
+      return CC.get("finalKills").some((CC => {
         let {
-          at: EU,
-          wire: cU
-        } = UU;
-        return cU[4] === pU.victim.id && (!XU || cU[1] === pU.killer.id) && Math.abs(EU - aU) < 1e3
+          at: IC,
+          wire: wC
+        } = CC;
+        return wC[4] === FC.victim.id && (!cC || wC[1] === FC.killer.id) && Math.abs(IC - zC) < 1e3
       })) ? {
-        tag: EU(`${lU.d}finalTag`),
+        tag: IC(`${aC.f}finalTag`),
         className: null,
         victimName: null
       } : null
     }
 
-    function Qp(UU) {
+    function mF(CC) {
       let {
-        store: pU,
-        mode: aU
-      } = UU;
-      const cU = (0, qU.h)(pU, "hud"),
-        XU = (0, TU.q)(),
-        [dU, HU] = (0, EU.useState)(!1),
-        sU = ip(pU, dU),
+        store: FC,
+        mode: zC
+      } = CC;
+      const wC = (0, VC.d)(FC, "hud"),
+        cC = (0, SC.m)(),
+        [gC, yC] = (0, IC.useState)(!1),
+        kC = TF(FC, gC),
         {
-          t: hU
-        } = (0, CU.J)();
-      tp(pU, hU);
-      const DU = cU.wire;
-      if (!DU || "match" !== DU[0] || XU) return null;
-      const vU = DU[4];
-      return (0, RU.jsxs)("div", {
+          t: GC
+        } = (0, fC.D)();
+      LF(FC, GC);
+      const vC = wC.wire;
+      if (!vC || "match" !== vC[0] || cC) return null;
+      const pC = vC[4];
+      return (0, HC.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, RU.jsx)(Ap, {
-          hud: cU,
-          wire: DU,
-          moments: sU,
-          matchEvents: aU.matchEvents,
-          onToastsUnder: HU
-        }), !vU && (0, RU.jsxs)(RU.Fragment, {
-          children: [aU.wallet && (0, RU.jsx)(Rp, {}), (0, RU.jsx)(Dp, {
-            moments: sU
+        children: [(0, HC.jsx)(nF, {
+          hud: wC,
+          wire: vC,
+          moments: kC,
+          matchEvents: zC.matchEvents,
+          onToastsUnder: yC
+        }), !pC && (0, HC.jsxs)(HC.Fragment, {
+          children: [zC.wallet && (0, HC.jsx)(HF, {}), (0, HC.jsx)(vF, {
+            moments: kC
           })]
         })]
       })
     }
 
-    function tp(UU, pU) {
-      (0, EU.useEffect)((() => (0, gU.s)({
-        mark: (aU, EU) => ep(UU, aU, EU, pU)
-      })), [UU, pU]), (0, oU.c)(jU("finalKills"), gU.o)
+    function LF(CC, FC) {
+      (0, IC.useEffect)((() => (0, YC.x)({
+        mark: (zC, IC) => XF(CC, zC, IC, FC)
+      })), [CC, FC]), (0, KC.d)(XC("finalKills"), YC.q)
     }
-    var Jp = aU(66765),
-      yp = aU(40561),
-      kp = aU(66774);
+    var lF = zC(66091),
+      eF = zC(40261),
+      sF = zC(66099);
 
-    function op(UU) {
-      var pU;
+    function jF(CC) {
+      var FC;
       let {
-        store: aU,
-        state: EU,
-        noTierLossKey: cU
-      } = UU;
+        store: zC,
+        state: IC,
+        noTierLossKey: wC
+      } = CC;
       const {
-        t: XU
-      } = (0, CU.J)(), dU = (0, TU.u)(), HU = (0, zp.e)((0, qU.h)(aU, "death"), EU.alive), hU = (0, qU.h)(aU, "hud").wire, DU = xU(aU);
-      (0, yp.c)(EU.showing);
-      const [, vU = "other", AU = "", nU = "", MU = "", KU = "", VU = []] = null !== HU && void 0 !== HU ? HU : [], bU = "player" === vU && "" !== AU, rU = null === hU || void 0 === hU || null === (pU = hU[5].find((UU => {
-        let [pU] = UU;
-        return pU === hU[3]
-      }))) || void 0 === pU ? void 0 : pU[1], WU = bU && (0, RU.jsxs)(RU.Fragment, {
-        children: [KU && (0, RU.jsxs)(RU.Fragment, {
-          children: [(0, RU.jsx)("span", {
+        t: cC
+      } = (0, fC.D)(), gC = (0, SC.q)(), yC = (0, EF.f)((0, VC.d)(zC, "death"), IC.alive), GC = (0, VC.d)(zC, "hud").wire, vC = ZC(zC);
+      (0, eF.f)(IC.showing);
+      const [, pC = "other", nC = "", MC = "", NC = "", iC = "", tC = []] = null !== yC && void 0 !== yC ? yC : [], JC = "player" === pC && "" !== nC, UC = null === GC || void 0 === GC || null === (FC = GC[5].find((CC => {
+        let [FC] = CC;
+        return FC === GC[3]
+      }))) || void 0 === FC ? void 0 : FC[1], WC = JC && (0, HC.jsxs)(HC.Fragment, {
+        children: [iC && (0, HC.jsxs)(HC.Fragment, {
+          children: [(0, HC.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, RU.jsx)(fU.d, {
-              itemName: KU,
+            children: (0, HC.jsx)(PC.b, {
+              itemName: iC,
               amount: 0
             })
-          }), (0, RU.jsx)("span", {
+          }), (0, HC.jsx)("span", {
             className: "BedwarsDeathWeapon",
-            children: KU
-          }), (0, RU.jsx)("span", {
+            children: iC
+          }), (0, HC.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, RU.jsx)(BU, {
-          team: MU
-        }), (0, RU.jsx)("span", {
-          children: (0, lU.l)(XU, MU)
+        }), (0, HC.jsx)(QC, {
+          team: NC
+        }), (0, HC.jsx)("span", {
+          children: (0, aC.n)(cC, NC)
         })]
-      }), PU = !bU && "" !== nU && XU(`${FU}lastHitBy`, {
-        name: dU(nU)
+      }), OC = !JC && "" !== MC && cC(`${RC}lastHitBy`, {
+        name: gC(MC)
       });
-      return (0, RU.jsxs)("div", {
+      return (0, HC.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: bU ? (0, lU.p)(MU) : void 0,
-        children: [DU && (0, RU.jsx)(OU.e, {
+        style: JC ? (0, aC.p)(NC) : void 0,
+        children: [vC && (0, HC.jsx)(oC.d, {
           level: 3,
           surface: "panel",
           className: "BedwarsDeathResult",
-          children: (0, RU.jsx)(zU, {
-            result: DU
+          children: (0, HC.jsx)(EC, {
+            result: vC
           })
-        }), (0, RU.jsx)(kp.d, {
-          killerId: bU ? AU : null,
-          eyebrow: bU && XU(`${FU}killedBy`),
-          title: bU ? dU(nU) : IU(XU, vU),
-          detail: WU || PU,
-          state: EU
-        }), (0, RU.jsxs)("div", {
+        }), (0, HC.jsx)(sF.d, {
+          killerId: JC ? nC : null,
+          eyebrow: JC && cC(`${RC}killedBy`),
+          title: JC ? gC(MC) : bC(cC, pC),
+          detail: WC || OC,
+          state: IC
+        }), (0, HC.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [hU && rU && (0, RU.jsxs)(OU.e, {
+          children: [GC && UC && (0, HC.jsxs)(oC.d, {
             as: "span",
             level: 3,
             surface: "card",
-            className: sU()("BedwarsDeathChip SmallTextBold", "gone" === rU ? "Bad" : "Good"),
-            children: [(0, RU.jsx)(BU, {
-              team: hU[3],
-              gone: "gone" === rU
-            }), XU("gone" === rU ? `${FU}bedGoneLastLife` : `${FU}bedSafe`)]
-          }), HU && VU.map((UU => (0, RU.jsx)(gp, {
-            loss: UU
-          }, UU[0]))), HU && 0 === VU.length && (0, RU.jsx)(OU.e, {
+            className: kC()("BedwarsDeathChip SmallTextBold", "gone" === UC ? "Bad" : "Good"),
+            children: [(0, HC.jsx)(QC, {
+              team: GC[3],
+              gone: "gone" === UC
+            }), cC("gone" === UC ? `${RC}bedGoneLastLife` : `${RC}bedSafe`)]
+          }), yC && tC.map((CC => (0, HC.jsx)(KF, {
+            loss: CC
+          }, CC[0]))), yC && 0 === tC.length && (0, HC.jsx)(oC.d, {
             as: "span",
             level: 3,
             surface: "card",
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: XU(`${FU}${cU}`)
+            children: cC(`${RC}${wC}`)
           })]
-        }), (0, RU.jsx)("div", {
+        }), (0, HC.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: EU.status
+          children: IC.status
         })]
       })
     }
 
-    function gp(UU) {
+    function KF(CC) {
       let {
-        loss: [pU, aU, EU]
-      } = UU;
+        loss: [FC, zC, IC]
+      } = CC;
       const {
-        t: cU
-      } = (0, CU.J)();
-      return (0, RU.jsxs)(OU.e, {
+        t: wC
+      } = (0, fC.D)();
+      return (0, HC.jsxs)(oC.d, {
         as: "span",
         level: 3,
         surface: "card",
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== EU && (0, RU.jsx)("span", {
+        children: ["" !== IC && (0, HC.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, RU.jsx)(fU.d, {
-            itemName: `${EU} ${pU}`,
+          children: (0, HC.jsx)(PC.b, {
+            itemName: `${IC} ${FC}`,
             amount: 0
           })
-        }), cU(`${FU}tool_${pU}`), ": ", (0, RU.jsx)("s", {
-          children: aU
-        }), "" !== EU && ` \u2192 ${EU}`]
+        }), wC(`${RC}tool_${FC}`), ": ", (0, HC.jsx)("s", {
+          children: zC
+        }), "" !== IC && ` \u2192 ${IC}`]
       })
     }
 
-    function mp(UU) {
-      var pU;
+    function YF(CC) {
+      var FC;
       let {
-        store: aU,
-        actions: cU,
-        showing: XU
-      } = UU;
+        store: zC,
+        actions: wC,
+        showing: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, CU.J)(), HU = (0, qU.h)(aU, "hud").wire, sU = (0, qU.h)(aU, "eliminations"), hU = (0, qU.h)(aU, "leaderboard"), DU = xU(aU), vU = (0, TU.m)(), [AU, nU] = (0, EU.useState)(null);
-      (0, EU.useLayoutEffect)((() => {
-        const UU = null === AU || void 0 === AU ? void 0 : AU.parentElement;
-        if (!AU || !UU) return;
-        const pU = () => {
-          UU.style.setProperty("--bwCardWidth", `${AU.offsetWidth+1}px`);
-          const pU = [...UU.querySelectorAll(".RespawnActionLabel")].some((UU => UU.offsetHeight > 1.6 * parseFloat(getComputedStyle(UU).fontSize)));
-          UU.classList.toggle("BedwarsEliminatedWrapped", pU)
+        t: gC
+      } = (0, fC.D)(), yC = (0, VC.d)(zC, "hud").wire, kC = (0, VC.d)(zC, "eliminations"), GC = (0, VC.d)(zC, "leaderboard"), vC = ZC(zC), pC = (0, SC.l)(), [nC, MC] = (0, IC.useState)(null);
+      (0, IC.useLayoutEffect)((() => {
+        const CC = null === nC || void 0 === nC ? void 0 : nC.parentElement;
+        if (!nC || !CC) return;
+        const FC = () => {
+          CC.style.setProperty("--bwCardWidth", `${nC.offsetWidth+1}px`);
+          const FC = [...CC.querySelectorAll(".RespawnActionLabel")].some((CC => CC.offsetHeight > 1.6 * parseFloat(getComputedStyle(CC).fontSize)));
+          CC.classList.toggle("BedwarsEliminatedWrapped", FC)
         };
-        pU();
-        const aU = new ResizeObserver(pU);
-        aU.observe(AU), aU.observe(UU);
-        const EU = UU.querySelector(".BedwarsEliminatedActions");
-        return EU && aU.observe(EU), () => {
-          aU.disconnect()
+        FC();
+        const zC = new ResizeObserver(FC);
+        zC.observe(nC), zC.observe(CC);
+        const IC = CC.querySelector(".BedwarsEliminatedActions");
+        return IC && zC.observe(IC), () => {
+          zC.disconnect()
         }
-      }), [AU]);
-      const MU = null !== HU && (null !== DU || "match" === HU[0] && HU[4]) && "" !== HU[3];
-      if ((0, yp.c)(XU && MU), !HU || !MU) return (0, RU.jsx)(RU.Fragment, {
-        children: cU
+      }), [nC]);
+      const NC = null !== yC && (null !== vC || "match" === yC[0] && yC[4]) && "" !== yC[3];
+      if ((0, eF.f)(cC && NC), !yC || !NC) return (0, HC.jsx)(HC.Fragment, {
+        children: wC
       });
-      const VU = HU[3],
-        bU = null === (pU = sU.find((UU => UU.wire[1] === VU))) || void 0 === pU ? void 0 : pU.wire,
-        rU = hU.find((UU => UU[0] === vU));
-      return (0, RU.jsxs)("div", {
+      const tC = yC[3],
+        JC = null === (FC = kC.find((CC => CC.wire[1] === tC))) || void 0 === FC ? void 0 : FC.wire,
+        UC = GC.find((CC => CC[0] === pC));
+      return (0, HC.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, RU.jsxs)(OU.e, {
+        children: [(0, HC.jsxs)(oC.d, {
           level: 3,
           surface: "panel",
-          ref: nU,
+          ref: MC,
           className: "BedwarsEliminatedCard",
-          children: [DU && (0, RU.jsx)(zU, {
-            result: DU
-          }), !DU && (0, RU.jsxs)(RU.Fragment, {
-            children: [(0, RU.jsxs)("div", {
+          children: [vC && (0, HC.jsx)(EC, {
+            result: vC
+          }), !vC && (0, HC.jsxs)(HC.Fragment, {
+            children: [(0, HC.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, RU.jsx)(KU.d, {
+              children: [(0, HC.jsx)(iC.d, {
                 name: "skull"
-              }), dU(`${FU}eliminated`)]
-            }), (0, RU.jsxs)("div", {
+              }), gC(`${RC}eliminated`)]
+            }), (0, HC.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [bU && (0, RU.jsxs)(RU.Fragment, {
-                children: ["#", bU[2], " ", (0, RU.jsx)("span", {
-                  children: dU(`${FU}ofTeams`, {
-                    teams: String(bU[3])
+              children: [JC && (0, HC.jsxs)(HC.Fragment, {
+                children: ["#", JC[2], " ", (0, HC.jsx)("span", {
+                  children: gC(`${RC}ofTeams`, {
+                    teams: String(JC[3])
                   })
                 })]
-              }), !bU && (0, RU.jsx)("span", {
-                children: dU(`${FU}teamPlaysOn`)
+              }), !JC && (0, HC.jsx)("span", {
+                children: gC(`${RC}teamPlaysOn`)
               })]
             })]
-          }), rU && (0, RU.jsxs)("div", {
+          }), UC && (0, HC.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, RU.jsx)(TU.j, {
+            children: [(0, HC.jsx)(SC.k, {
               surface: "card",
-              value: String(rU[4]),
-              label: dU(`${FU}finalKills`)
-            }), (0, RU.jsx)(TU.j, {
+              value: String(UC[4]),
+              label: gC(`${RC}finalKills`)
+            }), (0, HC.jsx)(SC.k, {
               surface: "card",
-              value: String(rU[5]),
-              label: dU(`${FU}bedsBroken`)
-            }), (0, RU.jsx)(TU.j, {
+              value: String(UC[5]),
+              label: gC(`${RC}bedsBroken`)
+            }), (0, HC.jsx)(SC.k, {
               surface: "card",
-              value: String(rU[3]),
-              label: dU(`${FU}kills`)
+              value: String(UC[3]),
+              label: gC(`${RC}kills`)
             })]
           })]
-        }), (0, RU.jsx)("div", {
+        }), (0, HC.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: cU
+          children: wC
         })]
       })
     }
-    var wp = aU(3233),
-      Op = aU(40550),
-      Ua = aU(7468),
-      pa = aU(43379),
-      aa = aU(40325),
-      Ea = aU(7812),
-      ca = aU(66779);
+    var rF = zC(3225),
+      AF = zC(40240),
+      oF = zC(7479),
+      Cz = zC(43111),
+      Fz = zC(40037),
+      zz = zC(7836),
+      Iz = zC(66108);
 
-    function Xa(UU) {
-      var pU;
+    function wz(CC) {
+      var FC;
       let {
-        store: aU
-      } = UU;
-      const cU = (0, qU.h)(aU, "roundEnd"),
-        [XU, , , dU = ""] = null !== (pU = (0, qU.h)(aU, "hud").wire) && void 0 !== pU ? pU : [],
-        HU = (0, MU.l)("localPlayerAlive"),
-        sU = (0, WU.g)(cU.lobbyAt),
-        hU = (0, TU.q)(),
-        [DU, vU] = (0, EU.useState)(0),
+        store: zC
+      } = CC;
+      const wC = (0, VC.d)(zC, "roundEnd"),
+        [cC, , , gC = ""] = null !== (FC = (0, VC.d)(zC, "hud").wire) && void 0 !== FC ? FC : [],
+        yC = (0, NC.k)("localPlayerAlive"),
+        kC = (0, WC.h)(wC.lobbyAt),
+        GC = (0, SC.m)(),
+        [vC, pC] = (0, IC.useState)(0),
         {
-          isUiHidden: AU
-        } = (0, mU.o)(["isUiHidden"]),
-        nU = !1 === (0, Ua.l)(),
-        KU = "roundEnd" === cU.wire[0] && "ended" === XU && HU && sU > 0 && !hU && DU !== cU.lobbyAt && !AU && nU;
-      return (0, yp.n)(KU), (0, RU.jsx)(aa.c, {
-        showing: KU,
+          isUiHidden: nC
+        } = (0, rC.q)(["isUiHidden"]),
+        MC = !1 === (0, oF.j)(),
+        iC = "roundEnd" === wC.wire[0] && "ended" === cC && yC && kC > 0 && !GC && vC !== wC.lobbyAt && !nC && MC;
+      return (0, eF.n)(iC), (0, HC.jsx)(Fz.e, {
+        showing: iC,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === cU.wire[0] && (0, RU.jsx)(da, {
-          wire: cU.wire,
-          myTeam: dU,
-          secondsLeft: sU,
+        children: "roundEnd" === wC.wire[0] && (0, HC.jsx)(cz, {
+          wire: wC.wire,
+          myTeam: gC,
+          secondsLeft: kC,
           close: () => {
-            vU(cU.lobbyAt)
+            pC(wC.lobbyAt)
           }
         })
       })
     }
 
-    function da(UU) {
+    function cz(CC) {
       let {
-        wire: pU,
-        myTeam: aU,
-        secondsLeft: cU,
-        close: XU
-      } = UU;
+        wire: FC,
+        myTeam: zC,
+        secondsLeft: wC,
+        close: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, CU.J)(), HU = (0, pa.b)(), hU = (0, Op.e)(), [DU] = (0, EU.useState)((() => performance.now())), vU = (0, yp.i)(DU), [, AU, , nU, MU, VU, rU, fU, WU, qU] = pU;
-      return (0, RU.jsx)(Ea.e, {
-        close: XU,
+        t: gC
+      } = (0, fC.D)(), yC = (0, Cz.d)(), GC = (0, AF.k)(), [vC] = (0, IC.useState)((() => performance.now())), pC = (0, eF.k)(vC), [, nC, , MC, NC, tC, UC, PC, WC, VC] = FC;
+      return (0, HC.jsx)(zz.e, {
+        close: cC,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, RU.jsxs)("section", {
-          className: sU()("BedwarsResults", "win" === AU ? "Won" : "Lost"),
+        children: (0, HC.jsxs)("section", {
+          className: kC()("BedwarsResults", "win" === nC ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, RU.jsxs)("header", {
+          children: [(0, HC.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, RU.jsx)(TU.i, {
-              children: ZU(dU, pU)
-            }), "spectated" !== AU && "" !== nU && (0, RU.jsx)("div", {
+            children: [(0, HC.jsx)(SC.h, {
+              children: xC(gC, FC)
+            }), "spectated" !== nC && "" !== MC && (0, HC.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, lU.p)(nU),
-              children: dU(`${FU}teamWins`, {
-                team: (0, lU.l)(dU, nU)
+              style: (0, aC.p)(MC),
+              children: gC(`${RC}teamWins`, {
+                team: (0, aC.n)(gC, MC)
               })
             })]
-          }), (0, RU.jsxs)("div", {
+          }), (0, HC.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [VU && (0, RU.jsx)(Ha, {
-              mvp: VU
-            }), "spectated" !== AU && (0, RU.jsxs)("div", {
+            children: [tC && (0, HC.jsx)(gz, {
+              mvp: tC
+            }), "spectated" !== nC && (0, HC.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, RU.jsx)(TU.j, {
+              children: [(0, HC.jsx)(SC.k, {
                 surface: "hud",
-                value: String(fU),
-                label: dU(`${FU}finalKills`)
-              }), (0, RU.jsx)(TU.j, {
+                value: String(PC),
+                label: gC(`${RC}finalKills`)
+              }), (0, HC.jsx)(SC.k, {
                 surface: "hud",
-                value: String(WU),
-                label: dU(`${FU}bedsBroken`)
-              }), (0, RU.jsx)(TU.j, {
+                value: String(WC),
+                label: gC(`${RC}bedsBroken`)
+              }), (0, HC.jsx)(SC.k, {
                 surface: "hud",
-                value: String(rU),
-                label: dU(`${FU}kills`)
+                value: String(UC),
+                label: gC(`${RC}kills`)
               })]
-            }), MU.length > 0 && (0, RU.jsx)("ol", {
+            }), NC.length > 0 && (0, HC.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: MU.map((UU => (0, RU.jsx)(sa, {
-                entry: UU,
-                mine: UU[0] === aU && "spectated" !== AU
-              }, UU[0])))
+              children: NC.map((CC => (0, HC.jsx)(yz, {
+                entry: CC,
+                mine: CC[0] === zC && "spectated" !== nC
+              }, CC[0])))
             })]
-          }), (0, RU.jsxs)("div", {
+          }), (0, HC.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, RU.jsxs)(bU.K, {
-              onClick: wp.f,
-              disabled: !vU,
+            children: [(0, HC.jsxs)(JC.V, {
+              onClick: rF.g,
+              disabled: !pC,
               touchPressOn: "pointerup",
-              children: [(0, RU.jsx)(KU.d, {
+              children: [(0, HC.jsx)(iC.d, {
                 name: "door-open"
-              }), " ", dU(`${FU}leave`)]
-            }), (0, RU.jsx)(bU.c, {
-              onClick: XU,
-              disabled: !vU,
+              }), " ", gC(`${RC}leave`)]
+            }), (0, HC.jsx)(JC.h, {
+              onClick: cC,
+              disabled: !pC,
               touchPressOn: "pointerup",
-              children: dU("sessionBasedGame:stayInLobby")
-            }), (0, RU.jsxs)(bU.j, {
+              children: gC("sessionBasedGame:stayInLobby")
+            }), (0, HC.jsxs)(JC.q, {
               className: "BedwarsResultsPlayAgain",
-              onClick: HU,
-              disabled: !vU,
+              onClick: yC,
+              disabled: !pC,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, RU.jsx)(ca.b, {
-                secondsLeft: cU,
-                totalSeconds: Math.round(qU / 1e3),
+              children: [(0, HC.jsx)(Iz.e, {
+                secondsLeft: wC,
+                totalSeconds: Math.round(VC / 1e3),
                 done: !1
-              }), dU("respawnPage:playAgain")]
+              }), gC("respawnPage:playAgain")]
             })]
-          }), null !== hU && (0, RU.jsx)(Op.d, {
-            offer: hU
+          }), null !== GC && (0, HC.jsx)(AF.g, {
+            offer: GC
           })]
         })
       })
     }
 
-    function Ha(UU) {
+    function gz(CC) {
       let {
-        mvp: [pU, aU, EU, , , cU, XU]
-      } = UU;
+        mvp: [FC, zC, IC, , , wC, cC]
+      } = CC;
       const {
-        t: dU
-      } = (0, CU.J)(), HU = (0, TU.u)();
-      return (0, RU.jsxs)(OU.e, {
+        t: gC
+      } = (0, fC.D)(), yC = (0, SC.q)();
+      return (0, HC.jsxs)(oC.d, {
         level: 3,
         surface: "panel",
         className: "BedwarsResultsMvp",
-        style: (0, lU.p)(EU),
-        children: [(0, RU.jsx)("span", {
+        style: (0, aC.p)(IC),
+        children: [(0, HC.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, RU.jsx)(KU.d, {
+          children: (0, HC.jsx)(iC.d, {
             name: "crown"
           })
-        }), (0, RU.jsx)("div", {
+        }), (0, HC.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, RU.jsx)(TU.e, {
-            playerId: pU
+          children: (0, HC.jsx)(SC.d, {
+            playerId: FC
           })
-        }), (0, RU.jsx)("div", {
+        }), (0, HC.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: dU(`${FU}mvp`)
-        }), (0, RU.jsx)("div", {
+          children: gC(`${RC}mvp`)
+        }), (0, HC.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: HU(aU)
-        }), (0, RU.jsx)("div", {
+          children: yC(zC)
+        }), (0, HC.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: dU(`${FU}mvpStats`, {
-            finalKills: String(cU),
-            beds: String(XU)
+          children: gC(`${RC}mvpStats`, {
+            finalKills: String(wC),
+            beds: String(cC)
           })
         })]
       })
     }
 
-    function sa(UU) {
+    function yz(CC) {
       let {
-        entry: [pU, aU],
-        mine: EU
-      } = UU;
+        entry: [FC, zC],
+        mine: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, CU.J)();
-      return (0, RU.jsxs)("li", {
-        className: sU()("BedwarsResultsPlace SmallTextBold", {
-          Mine: EU
+        t: wC
+      } = (0, fC.D)();
+      return (0, HC.jsxs)("li", {
+        className: kC()("BedwarsResultsPlace SmallTextBold", {
+          Mine: IC
         }),
-        style: (0, lU.p)(pU),
-        children: [(0, RU.jsxs)("span", {
+        style: (0, aC.p)(FC),
+        children: [(0, HC.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", aU]
-        }), (0, RU.jsx)(BU, {
-          team: pU
-        }), (0, RU.jsx)("span", {
+          children: ["#", zC]
+        }), (0, HC.jsx)(QC, {
+          team: FC
+        }), (0, HC.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, lU.l)(cU, pU)
+          children: (0, aC.n)(wC, FC)
         })]
       })
     }
 
-    function ha(UU) {
-      var pU, aU;
+    function kz(CC) {
+      var FC, zC;
       let {
-        store: cU,
-        mode: dU
-      } = UU;
-      const HU = "lobby" !== (null !== (pU = null === (aU = (0, qU.h)(cU, "hud").wire) || void 0 === aU ? void 0 : aU[0]) && void 0 !== pU ? pU : "lobby");
-      return (0, Jp.c)(HU), (0, EU.useEffect)((() => {
-        const UU = (0, XU.O)((UU => (0, RU.jsx)(op, {
-            store: cU,
-            state: UU,
-            noTierLossKey: dU.noTierLossKey
+        store: wC,
+        mode: gC
+      } = CC;
+      const yC = "lobby" !== (null !== (FC = null === (zC = (0, VC.d)(wC, "hud").wire) || void 0 === zC ? void 0 : zC[0]) && void 0 !== FC ? FC : "lobby");
+      return (0, lF.b)(yC), (0, IC.useEffect)((() => {
+        const CC = (0, cC.N)((CC => (0, HC.jsx)(jF, {
+            store: wC,
+            state: CC,
+            noTierLossKey: gC.noTierLossKey
           })), {
             closesOnRespawn: !0
           }),
-          pU = (0, XU.F)(((UU, pU) => (0, RU.jsx)(mp, {
-            store: cU,
-            actions: UU,
-            showing: pU
+          FC = (0, cC.I)(((CC, FC) => (0, HC.jsx)(YF, {
+            store: wC,
+            actions: CC,
+            showing: FC
           })));
         return () => {
-          UU(), pU()
+          CC(), FC()
         }
-      }), [cU, dU.noTierLossKey]), (0, RU.jsx)(Xa, {
-        store: cU
+      }), [wC, gC.noTierLossKey]), (0, HC.jsx)(wz, {
+        store: wC
       })
     }
 
-    function Da(UU) {
-      return (0, RU.jsxs)(RU.Fragment, {
-        children: [(0, RU.jsx)(Qp, {
-          ...UU
-        }), (0, RU.jsx)(ha, {
-          ...UU
-        }), (0, RU.jsx)(yU, {
-          ...UU
+    function Gz(CC) {
+      return (0, HC.jsxs)(HC.Fragment, {
+        children: [(0, HC.jsx)(mF, {
+          ...CC
+        }), (0, HC.jsx)(kz, {
+          ...CC
+        }), (0, HC.jsx)(sC, {
+          ...CC
         })]
       })
     }
-    const va = "BedwarsUi";
-    class Aa {
-      constructor(UU) {
-        this.mode = UU, this.store = new eU, this.votes = null, this.unregisterUi = null
+    const vz = "BedwarsUi";
+    class pz {
+      constructor(CC) {
+        this.mode = CC, this.store = new mC, this.votes = null, this.unregisterUi = null
       }
-      open(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(va);
-        const aU = (0, dU.e)(UU);
-        this.votes = aU, this.unregisterUi = (0, XU.R)((0, EU.createElement)(EU.Fragment, null, (0, EU.createElement)(Da, {
+      open(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(vz);
+        const zC = (0, gC.i)(CC);
+        this.votes = zC, this.unregisterUi = (0, cC.R)((0, IC.createElement)(IC.Fragment, null, (0, IC.createElement)(Gz, {
           store: this.store,
-          votes: aU,
+          votes: zC,
           mode: this.mode
-        }), pU), {
-          content: (0, EU.createElement)(uU, {
+        }), FC), {
+          content: (0, IC.createElement)(DC, {
             store: this.store,
             titleKey: this.mode.boardTitleKey
           })
         })
       }
       close() {
-        var UU, pU;
-        document.body.classList.remove(va), null === (UU = this.unregisterUi) || void 0 === UU || UU.call(this), this.unregisterUi = null, null === (pU = this.votes) || void 0 === pU || pU.dispose(), this.votes = null
+        var CC, FC;
+        document.body.classList.remove(vz), null === (CC = this.unregisterUi) || void 0 === CC || CC.call(this), this.unregisterUi = null, null === (FC = this.votes) || void 0 === FC || FC.dispose(), this.votes = null
       }
-      bA(UU, pU) {
-        if (this.store.bA(UU, pU) && UU === cU) {
-          var aU;
-          const UU = this.store.get("lobby").wire;
-          null === (aU = this.votes) || void 0 === aU || aU.onCards("lobby" === UU[0] ? UU[7] : [])
+      Mn(CC, FC) {
+        if (this.store.Mn(CC, FC) && CC === wC) {
+          var zC;
+          const CC = this.store.get("lobby").wire;
+          null === (zC = this.votes) || void 0 === zC || zC.onCards("lobby" === CC[0] ? CC[7] : [])
         }
       }
     }
   },
-  40396: (UU, pU, aU) => {
-    aU.d(pU, {
-      C: () => sU,
-      D: () => DU,
-      E: () => CU,
-      c: () => XU,
-      d: () => cU,
-      h: () => HU,
-      j: () => vU,
-      l: () => hU,
-      p: () => dU,
-      q: () => KU,
-      s: () => VU,
-      t: () => rU,
-      u: () => nU,
-      y: () => AU
+  40091: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => nC,
+      B: () => kC,
+      C: () => vC,
+      F: () => fC,
+      e: () => cC,
+      f: () => wC,
+      i: () => yC,
+      k: () => pC,
+      n: () => GC,
+      p: () => gC,
+      s: () => iC,
+      t: () => tC,
+      v: () => UC,
+      w: () => MC
     });
-    var EU = aU(153);
-    const cU = "bedwarsHud:",
-      XU = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var IC = zC(169);
+    const wC = "bedwarsHud:",
+      cC = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function dU(UU) {
-      if ("" !== UU) return {
-        "--team": (0, EU.J)(UU),
-        "--teamText": (0, EU.N)(UU)
+    function gC(CC) {
+      if ("" !== CC) return {
+        "--team": (0, IC.K)(CC),
+        "--teamText": (0, IC.O)(CC)
       }
     }
 
-    function HU(UU) {
-      return `${(0,EU.H)(UU)} Bed`
+    function yC(CC) {
+      return `${(0,IC.J)(CC)} Bed`
     }
 
-    function sU(UU) {
-      const pU = /^_?(\w+) Bed$/.exec(UU);
-      return pU ? (0, EU.A)(pU[1]) : null
+    function kC(CC) {
+      const FC = /^_?(\w+) Bed$/.exec(CC);
+      return FC ? (0, IC.C)(FC[1]) : null
     }
 
-    function hU(UU, pU) {
-      return UU(`${cU}team_${pU}`)
+    function GC(CC, FC) {
+      return CC(`${wC}team_${FC}`)
     }
 
-    function DU(UU, pU) {
-      return [...UU.filter((UU => {
-        let [aU] = UU;
-        return aU === pU
-      })), ...UU.filter((UU => {
-        let [aU] = UU;
-        return aU !== pU
+    function vC(CC, FC) {
+      return [...CC.filter((CC => {
+        let [zC] = CC;
+        return zC === FC
+      })), ...CC.filter((CC => {
+        let [zC] = CC;
+        return zC !== FC
       }))]
     }
 
-    function vU(UU, pU) {
-      return UU(`${cU}phase_${pU}`)
+    function pC(CC, FC) {
+      return CC(`${wC}phase_${FC}`)
     }
 
-    function AU(UU) {
-      switch (UU) {
+    function nC(CC) {
+      switch (CC) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -2080,97 +2080,97 @@ export const modules = {
       }
     }
 
-    function nU(UU) {
-      return "slowerRespawns" === UU ? "hourglass" : "shield-halved"
+    function MC(CC) {
+      return "slowerRespawns" === CC ? "hourglass" : "shield-halved"
     }
-    const MU = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const NC = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function KU(UU, pU, aU) {
-      return MU.has(pU) ? UU(`${cU}upgrade_${pU}`, {
-        level: (0, EU.B)(aU)
-      }) : UU("alarm" === pU && aU >= 2 ? `${cU}upgrade_recallAlarm` : `${cU}upgrade_${pU}`)
+    function iC(CC, FC, zC) {
+      return NC.has(FC) ? CC(`${wC}upgrade_${FC}`, {
+        level: (0, IC.E)(zC)
+      }) : CC("alarm" === FC && zC >= 2 ? `${wC}upgrade_recallAlarm` : `${wC}upgrade_${FC}`)
     }
 
-    function VU(UU) {
-      return UU.chest ? null : XU.map((pU => {
-        let aU = 0;
-        for (const cU of UU.player) {
-          var EU;
-          if ((null === cU || void 0 === cU ? void 0 : cU.name) === pU) aU += null !== (EU = cU.amount) && void 0 !== EU ? EU : 1
+    function tC(CC) {
+      return CC.chest ? null : cC.map((FC => {
+        let zC = 0;
+        for (const wC of CC.player) {
+          var IC;
+          if ((null === wC || void 0 === wC ? void 0 : wC.name) === FC) zC += null !== (IC = wC.amount) && void 0 !== IC ? IC : 1
         }
-        return aU
+        return zC
       })).join(",")
     }
 
-    function bU(UU) {
-      return UU.split(",").map(Number)
+    function JC(CC) {
+      return CC.split(",").map(Number)
     }
 
-    function CU(UU, pU) {
-      const aU = null === pU ? void 0 : bU(pU);
-      return Object.fromEntries(XU.map(((pU, EU) => {
-        var cU;
-        const XU = UU[pU],
-          dU = null !== (cU = null === XU || void 0 === XU ? void 0 : XU.amount) && void 0 !== cU ? cU : 0,
-          HU = null === XU || void 0 === XU ? void 0 : XU.inventoryAmount;
-        return [pU, aU && void 0 !== HU ? Math.max(0, dU + aU[EU] - HU) : dU]
+    function fC(CC, FC) {
+      const zC = null === FC ? void 0 : JC(FC);
+      return Object.fromEntries(cC.map(((FC, IC) => {
+        var wC;
+        const cC = CC[FC],
+          gC = null !== (wC = null === cC || void 0 === cC ? void 0 : cC.amount) && void 0 !== wC ? wC : 0,
+          yC = null === cC || void 0 === cC ? void 0 : cC.inventoryAmount;
+        return [FC, zC && void 0 !== yC ? Math.max(0, gC + zC[IC] - yC) : gC]
       })))
     }
 
-    function rU(UU, pU) {
-      const aU = bU(pU);
-      return XU.every(((pU, EU) => {
-        var cU;
-        return (null === (cU = UU[pU]) || void 0 === cU ? void 0 : cU.inventoryAmount) === aU[EU]
+    function UC(CC, FC) {
+      const zC = JC(FC);
+      return cC.every(((FC, IC) => {
+        var wC;
+        return (null === (wC = CC[FC]) || void 0 === wC ? void 0 : wC.inventoryAmount) === zC[IC]
       }))
     }
   },
-  66659: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => HU
+  65987: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yC
     });
-    var EU = aU(153),
-      cU = aU(43643),
-      XU = aU(42670);
-    const dU = ["Leaf Bed", "_Leaf Bed Head", ...EU.Kc.flatMap((UU => [`${UU} Bed`, `_${UU} Bed Head`, `${UU} Strongbed`, `_${UU} Strongbed Head`]))];
+    var IC = zC(169),
+      wC = zC(43390),
+      cC = zC(42432);
+    const gC = ["Leaf Bed", "_Leaf Bed Head", ...IC.tc.flatMap((CC => [`${CC} Bed`, `_${CC} Bed Head`, `${CC} Strongbed`, `_${CC} Strongbed Head`]))];
 
-    function HU() {
-      let UU;
+    function yC() {
+      let CC;
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
-        altVetoBlocks: dU,
-        onPlayerAttemptAltAction(pU, aU, EU, dU, HU, sU) {
-          var hU;
-          if ((0, cU.b)(UU.getMetaInfo(HU).rootName) && !UU.isEntityInteractable(sU) && (0, XU.e)(null === (hU = UU.rY(pU)) || void 0 === hU ? void 0 : hU.typeObj.type)) return "preventAction"
+        altVetoBlocks: gC,
+        onPlayerAttemptAltAction(FC, zC, IC, gC, yC, kC) {
+          var GC;
+          if ((0, wC.e)(CC.getMetaInfo(yC).rootName) && !CC.isEntityInteractable(kC) && (0, cC.d)(null === (GC = CC.Zq(FC)) || void 0 === GC ? void 0 : GC.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  43643: (UU, pU, aU) => {
-    function EU(UU) {
-      return UU.includes("Leaf Bed")
+  43390: (CC, FC, zC) => {
+    function IC(CC) {
+      return CC.includes("Leaf Bed")
     }
 
-    function cU(UU) {
-      return / Bed(?: Head)?(?:\||$)/.test(UU) && !EU(UU)
+    function wC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !IC(CC)
     }
 
-    function XU(UU) {
-      return UU.includes(" Strongbed")
+    function cC(CC) {
+      return CC.includes(" Strongbed")
     }
 
-    function dU(UU) {
-      return EU(UU) || cU(UU) || XU(UU)
+    function gC(CC) {
+      return IC(CC) || wC(CC) || cC(CC)
     }
-    aU.d(pU, {
-      b: () => dU,
-      e: () => EU,
-      g: () => XU,
-      h: () => cU
+    zC.d(FC, {
+      e: () => gC,
+      g: () => IC,
+      j: () => cC,
+      l: () => wC
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,170 +1,170 @@
 export const id = 57;
 export const ids = [57];
 export const modules = {
-  8579: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      startMemoryDebug: () => FU
+  8597: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      startMemoryDebug: () => RC
     });
-    var EU = aU(4231),
-      cU = aU(2387);
-    const XU = 6e4,
-      dU = 5,
-      HU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    var IC = zC(4226),
+      wC = zC(2370);
+    const cC = 6e4,
+      gC = 5,
+      yC = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "recorderMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
 
-    function sU(UU) {
+    function kC(CC) {
       let {
-        client: pU,
-        playedS: aU,
-        hidden: EU,
-        snapshot: cU
-      } = UU;
-      const XU = [`client=${null!==pU&&void 0!==pU?pU:"none"}`];
-      null !== aU && XU.push(`playedS=${aU}`);
-      const dU = cU.pageAgeS;
-      "number" === typeof dU && XU.push(`pageAgeS=${dU}`), XU.push("hidden=" + (EU ? 1 : 0));
-      for (const hU of HU) {
-        const UU = cU[hU];
-        "number" === typeof UU && Number.isFinite(UU) && XU.push(`${hU}=${UU}`)
+        client: FC,
+        playedS: zC,
+        hidden: IC,
+        snapshot: wC
+      } = CC;
+      const cC = [`client=${null!==FC&&void 0!==FC?FC:"none"}`];
+      null !== zC && cC.push(`playedS=${zC}`);
+      const gC = wC.pageAgeS;
+      "number" === typeof gC && cC.push(`pageAgeS=${gC}`), cC.push("hidden=" + (IC ? 1 : 0));
+      for (const GC of yC) {
+        const CC = wC[GC];
+        "number" === typeof CC && Number.isFinite(CC) && cC.push(`${GC}=${CC}`)
       }
-      const sU = cU.recState;
-      return "string" === typeof sU && XU.push(`recState=${sU}`), XU.join(" ")
+      const kC = wC.recState;
+      return "string" === typeof kC && cC.push(`recState=${kC}`), cC.join(" ")
     }
-    const hU = 900,
-      DU = 30;
+    const GC = 900,
+      vC = 30;
 
-    function vU(UU) {
+    function pC(CC) {
       let {
-        client: pU,
-        playedS: aU,
-        hidden: EU,
-        snapshot: cU
-      } = UU;
-      return "home" === pU && !0 === cU.afterJoin && !EU && null !== aU && aU < hU
+        client: FC,
+        playedS: zC,
+        hidden: IC,
+        snapshot: wC
+      } = CC;
+      return "home" === FC && !0 === wC.afterJoin && !IC && null !== zC && zC < GC
     }
-    const AU = 2e3,
-      nU = 20,
-      MU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    const nC = 2e3,
+      MC = 20,
+      NC = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
 
-    function KU(UU, pU, aU, EU) {
-      return EU.loading(pU) && !EU.loading(UU) ? aU ? "restart" : "start" : aU ? EU.inGame(pU) ? "inGame" : EU.loading(pU) ? null : "end" : null
+    function iC(CC, FC, zC, IC) {
+      return IC.loading(FC) && !IC.loading(CC) ? zC ? "restart" : "start" : zC ? IC.inGame(FC) ? "inGame" : IC.loading(FC) ? null : "end" : null
     }
-    class VU {
-      constructor(UU) {
-        this.startMs = UU, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    class tC {
+      constructor(CC) {
+        this.startMs = CC, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(UU) {
+      sample(CC) {
         this.samples++;
-        for (const aU of MU) {
-          const EU = bU(UU[aU]);
-          var pU;
-          if (null !== EU) this.peak.set(aU, Math.max(null !== (pU = this.peak.get(aU)) && void 0 !== pU ? pU : EU, EU))
+        for (const zC of NC) {
+          const IC = JC(CC[zC]);
+          var FC;
+          if (null !== IC) this.peak.set(zC, Math.max(null !== (FC = this.peak.get(zC)) && void 0 !== FC ? FC : IC, IC))
         }
       }
-      inGame(UU, pU) {
-        this.sample(pU), null === this.inGameMs && (this.inGameMs = UU, this.inGameFootprintMiB = bU(pU.footprintMiB), this.inGameGpuMiB = bU(pU.gpuMiB))
+      inGame(CC, FC) {
+        this.sample(FC), null === this.inGameMs && (this.inGameMs = CC, this.inGameFootprintMiB = JC(FC.footprintMiB), this.inGameGpuMiB = JC(FC.gpuMiB))
       }
-      due(UU) {
-        return null !== this.inGameMs ? UU - this.inGameMs >= 6e4 ? "settled" : null : UU - this.startMs >= 3e5 ? "unplayable" : null
+      due(CC) {
+        return null !== this.inGameMs ? CC - this.inGameMs >= 6e4 ? "settled" : null : CC - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(UU, pU) {
-        const aU = [`join peak (${UU}): joinS=${CU(pU-this.startMs)}`];
-        null !== this.inGameMs && aU.push(`inGameS=${CU(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && aU.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && aU.push(`inGameGpuMiB=${this.inGameGpuMiB}`), aU.push(`samples=${this.samples}`);
-        for (const EU of MU) {
-          const UU = this.peak.get(EU);
-          void 0 !== UU && aU.push(`${EU}=${UU}`)
+      line(CC, FC) {
+        const zC = [`join peak (${CC}): joinS=${fC(FC-this.startMs)}`];
+        null !== this.inGameMs && zC.push(`inGameS=${fC(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && zC.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && zC.push(`inGameGpuMiB=${this.inGameGpuMiB}`), zC.push(`samples=${this.samples}`);
+        for (const IC of NC) {
+          const CC = this.peak.get(IC);
+          void 0 !== CC && zC.push(`${IC}=${CC}`)
         }
-        return aU.join(" ")
+        return zC.join(" ")
       }
     }
 
-    function bU(UU) {
-      return "number" === typeof UU && Number.isFinite(UU) ? UU : null
+    function JC(CC) {
+      return "number" === typeof CC && Number.isFinite(CC) ? CC : null
     }
 
-    function CU(UU) {
-      return Math.round(UU / 100) / 10
+    function fC(CC) {
+      return Math.round(CC / 100) / 10
     }
-    var rU = aU(28),
-      TU = aU(1265),
-      fU = aU(31);
-    const WU = [];
-    let qU = 0,
-      lU = null,
-      RU = 0;
+    var UC = zC(29),
+      SC = zC(1310),
+      PC = zC(37);
+    const WC = [];
+    let VC = 0,
+      aC = null,
+      HC = 0;
 
-    function FU() {
-      (0, cU.o)() && (0, cU.t)(ZU), IU(), setInterval(IU, XU), xU()
+    function RC() {
+      (0, wC.r)() && (0, wC.u)(xC), bC(), setInterval(bC, cC), ZC()
     }
 
-    function PU() {
-      var UU;
+    function OC() {
+      var CC;
       const {
-        client: pU,
-        playedS: aU,
-        snapshot: EU
-      } = (0, TU.r)(), cU = null !== (UU = EU.wasmMainMiB) && void 0 !== UU ? UU : YU();
+        client: FC,
+        playedS: zC,
+        snapshot: IC
+      } = (0, SC.t)(), wC = null !== (CC = IC.wasmMainMiB) && void 0 !== CC ? CC : uC();
       return {
-        client: pU,
-        playedS: aU,
+        client: FC,
+        playedS: zC,
         hidden: document.hidden,
         snapshot: {
-          ...EU,
-          wasmMainMiB: cU
+          ...IC,
+          wasmMainMiB: wC
         }
       }
     }
 
-    function IU() {
-      const UU = PU(),
-        pU = sU(UU);
-      if (!(0, cU.o)()) return void(0, cU.h)("memory", pU);
-      WU.push(pU);
-      const aU = qU < DU && vU(UU);
-      aU && qU++, (aU || WU.length >= dU) && ZU()
+    function bC() {
+      const CC = OC(),
+        FC = kC(CC);
+      if (!(0, wC.r)()) return void(0, wC.l)("memory", FC);
+      WC.push(FC);
+      const zC = VC < vC && pC(CC);
+      zC && VC++, (zC || WC.length >= gC) && xC()
     }
 
-    function ZU() {
-      for (const UU of WU.splice(0))(0, cU.h)("memory", UU)
+    function xC() {
+      for (const CC of WC.splice(0))(0, wC.l)("memory", CC)
     }
 
-    function xU() {
-      let UU = rU.e.get("gameState");
-      (0, rU.j)(UU) && BU(), fU.n.subscribe("appManagerUpdated|gameState", (pU => {
-        const aU = KU(UU, pU, null !== lU, zU);
-        if (UU = pU, "restart" !== aU && "end" !== aU || uU("left"), "start" === aU || "restart" === aU) BU();
-        else if ("inGame" === aU) {
-          var EU;
-          null === (EU = lU) || void 0 === EU || EU.peak.inGame(performance.now(), PU().snapshot)
+    function ZC() {
+      let CC = UC.b.get("gameState");
+      (0, UC.i)(CC) && QC(), PC.k.subscribe("appManagerUpdated|gameState", (FC => {
+        const zC = iC(CC, FC, null !== aC, EC);
+        if (CC = FC, "restart" !== zC && "end" !== zC || DC("left"), "start" === zC || "restart" === zC) QC();
+        else if ("inGame" === zC) {
+          var IC;
+          null === (IC = aC) || void 0 === IC || IC.peak.inGame(performance.now(), OC().snapshot)
         }
       }))
     }
-    const zU = {
-      loading: rU.j,
-      inGame: UU => "inGame" === UU
+    const EC = {
+      loading: UC.i,
+      inGame: CC => "inGame" === CC
     };
 
-    function BU() {
-      if (RU >= nU) return;
-      const UU = new VU(performance.now());
-      UU.sample(PU().snapshot);
-      const pU = setInterval((() => {
-        UU.sample(PU().snapshot);
-        const pU = UU.due(performance.now());
-        null !== pU && uU(pU)
-      }), AU);
-      lU = {
-        peak: UU,
-        timer: pU
+    function QC() {
+      if (HC >= MC) return;
+      const CC = new tC(performance.now());
+      CC.sample(OC().snapshot);
+      const FC = setInterval((() => {
+        CC.sample(OC().snapshot);
+        const FC = CC.due(performance.now());
+        null !== FC && DC(FC)
+      }), nC);
+      aC = {
+        peak: CC,
+        timer: FC
       }
     }
 
-    function uU(UU) {
-      null !== lU && (clearInterval(lU.timer), RU++, (0, cU.h)("memory", lU.peak.line(UU, performance.now())), lU = null)
+    function DC(CC) {
+      null !== aC && (clearInterval(aC.timer), HC++, (0, wC.l)("memory", aC.peak.line(CC, performance.now())), aC = null)
     }
 
-    function YU() {
+    function uC() {
       try {
-        return (0, TU.Z)((0, EU.p)().buffer.byteLength)
+        return (0, SC.ab)((0, IC.j)().buffer.byteLength)
       } catch {
         return null
       }
@@ -172,4 +172,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

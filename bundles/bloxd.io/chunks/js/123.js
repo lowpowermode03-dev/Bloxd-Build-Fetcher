@@ -1,137 +1,137 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  8668: (UU, pU, aU) => {
-    aU.d(pU, {
-      $: () => EU.M,
-      $d: () => EU.Sc,
-      $e: () => LU,
-      Bc: () => hp,
-      Bd: () => EU.uc,
-      Be: () => kU,
-      C: () => FU,
-      Cb: () => jU,
-      Ec: () => TU,
-      Fb: () => sp,
-      Fc: () => Kp,
-      Fd: () => EU.vc,
-      Fe: () => yU,
-      G: () => lU,
-      Gd: () => EU.zc,
-      Hc: () => cU.g,
-      He: () => Dp,
-      I: () => EU.F,
-      Ib: () => DU,
-      Kd: () => EU.Fc,
-      Lc: () => CU,
-      Ld: () => EU.Ic,
-      Le: () => rp,
-      M: () => Vp,
-      Mb: () => EU.pb,
-      Md: () => EU.Kc,
-      Ne: () => fU,
-      Oc: () => dp,
-      Oe: () => oU,
-      Pd: () => AU,
-      Q: () => ZU,
-      Qb: () => tU,
-      Qc: () => EU.Wb,
-      Qe: () => NU,
-      Rb: () => ap,
-      Rd: () => PU,
-      Re: () => YU,
-      S: () => dU,
-      Ub: () => mU,
-      Uc: () => EU.Yb,
-      Ud: () => EU.Lc,
-      Ue: () => uU,
-      Vb: () => EU.xb,
-      W: () => BU,
-      X: () => bp,
-      Xc: () => EU.$b,
-      Xd: () => EU.Oc,
-      Yd: () => pp,
-      Ye: () => sU,
-      Zb: () => Ep,
-      _: () => wU,
-      _c: () => EU.ac,
-      ac: () => Xp,
-      bb: () => hU,
-      bc: () => EU.Bb,
-      bd: () => EU.cc,
-      bf: () => Tp,
-      c: () => EU.e,
-      d: () => EU.g,
-      de: () => XU,
-      e: () => EU.i,
-      eb: () => EU.Q,
-      ec: () => np,
-      f: () => EU.m,
-      fd: () => EU.jc,
-      ff: () => MU,
-      gb: () => Up,
-      hc: () => EU.Jb,
-      he: () => bU,
-      i: () => cp,
-      id: () => Cp,
-      kb: () => EU.U,
-      kc: () => cU.e,
-      ke: () => vp,
-      l: () => VU,
-      lb: () => gU,
-      lc: () => RU,
-      ld: () => Mp,
-      nb: () => EU.cb,
-      ne: () => iU,
-      o: () => EU.q,
-      ob: () => EU.gb,
-      oc: () => GU,
-      pd: () => Hp,
-      pe: () => eU,
-      qb: () => EU.kb,
-      qc: () => xU,
-      r: () => EU.s,
-      rc: () => IU,
-      sc: () => EU.Nb,
-      sd: () => EU.lc,
-      tb: () => vU,
-      te: () => SU,
-      ue: () => JU,
-      v: () => KU,
-      vb: () => rU,
-      vd: () => EU.mc,
-      wc: () => zU,
-      wd: () => EU.oc,
-      xb: () => EU.lb,
-      xd: () => OU,
-      y: () => Ap,
-      yb: () => EU.mb,
-      yc: () => WU,
-      ye: () => QU
+  8707: (CC, FC, zC) => {
+    zC.d(FC, {
+      $: () => GC,
+      $d: () => eC,
+      Ac: () => WC,
+      Ae: () => dC,
+      B: () => nF,
+      Bc: () => GF,
+      Bd: () => IC.Dc,
+      Cb: () => IC.Z,
+      Cc: () => SC,
+      Eb: () => IC.bb,
+      Ec: () => iF,
+      Ee: () => SF,
+      F: () => RC,
+      Fc: () => wC.n,
+      Fd: () => IC.Fc,
+      Hb: () => XC,
+      Hc: () => fC,
+      Hd: () => FF,
+      Ie: () => NC,
+      J: () => aC,
+      Jb: () => kF,
+      Kc: () => gF,
+      L: () => IC.A,
+      Lb: () => vC,
+      Lc: () => IC.Ab,
+      Ld: () => IC.Ic,
+      M: () => tF,
+      Mb: () => IC.eb,
+      Md: () => cC,
+      Nc: () => IC.Bb,
+      Nd: () => JC,
+      O: () => xC,
+      Ob: () => lC,
+      P: () => gC,
+      Pb: () => zF,
+      Pc: () => IC.Db,
+      R: () => QC,
+      Rb: () => rC,
+      Rd: () => pF,
+      S: () => JF,
+      Sb: () => IC.jb,
+      Tc: () => IC.Hb,
+      Uc: () => IC.Jb,
+      Vb: () => IF,
+      Vd: () => BC,
+      W: () => AC,
+      Wc: () => IC.Pb,
+      Xb: () => cF,
+      Yc: () => fF,
+      Yd: () => mC,
+      Zc: () => NF,
+      Zd: () => TC,
+      _: () => IC.G,
+      _b: () => IC.lb,
+      _c: () => yF,
+      ab: () => IC.H,
+      ac: () => MF,
+      ad: () => IC.Sb,
+      bd: () => IC.Wb,
+      cd: () => IC.Xb,
+      ce: () => LC,
+      e: () => IC.e,
+      eb: () => CF,
+      ec: () => IC.pb,
+      ed: () => oC,
+      ee: () => jC,
+      f: () => IC.f,
+      fe: () => sC,
+      gc: () => wC.i,
+      gd: () => IC.ec,
+      hb: () => IC.I,
+      id: () => IC.ic,
+      j: () => IC.i,
+      je: () => vF,
+      kc: () => HC,
+      lb: () => YC,
+      md: () => IC.mc,
+      n: () => IC.l,
+      nc: () => hC,
+      ne: () => UF,
+      o: () => wF,
+      ob: () => IC.T,
+      oe: () => PC,
+      pb: () => IC.X,
+      pd: () => IC.uc,
+      pe: () => KC,
+      rc: () => ZC,
+      rd: () => IC.xc,
+      s: () => tC,
+      sb: () => IC.Y,
+      sc: () => bC,
+      sd: () => IC.Bc,
+      se: () => qC,
+      u: () => IC.m,
+      ud: () => nC,
+      ue: () => uC,
+      w: () => IC.q,
+      wb: () => pC,
+      wc: () => IC.qb,
+      xe: () => DC,
+      yb: () => UC,
+      yc: () => EC,
+      yd: () => OC,
+      z: () => iC,
+      ze: () => kC
     });
-    var EU = aU(8673),
-      cU = aU(5061);
-    const XU = Math.round(1e3 / EU.Sc),
-      dU = 4,
-      HU = 2;
+    var IC = zC(8710),
+      wC = zC(5071);
+    const cC = Math.round(1e3 / IC.Ic),
+      gC = 4,
+      yC = 2;
 
-    function sU() {
-      return crypto.getRandomValues(new Uint32Array(HU))
+    function kC() {
+      return crypto.getRandomValues(new Uint32Array(yC))
     }
-    const hU = {
+    const GC = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      DU = 16,
-      vU = {
+      vC = 16,
+      pC = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4,
         Covered: 8
       },
-      AU = 3,
-      nU = {
+      nC = 3,
+      MC = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -139,17 +139,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function MU(UU) {
-      return (UU.nametagsHidden ? qU.NametagsHidden : 0) | (UU.crouchToggle ? qU.CrouchToggle : 0) | (UU.bhopDisabled ? qU.BhopDisabled : 0) | (UU.disableBobbing ? qU.DisableBobbing : 0) | (UU.ezTowering ? qU.EzTowering | qU.EzTowerJump : 0) | (UU.ezBridging ? qU.EzBridging : 0) | (UU.showChunkBorders ? qU.ShowChunkBorders : 0) | (UU.touchWalk ? qU.TouchWalk : 0) | (UU.edgeGuard ? qU.EdgeGuard : 0) | (UU.plainOthers ? qU.PlainOthers : 0)
+    function NC(CC) {
+      return (CC.nametagsHidden ? VC.NametagsHidden : 0) | (CC.crouchToggle ? VC.CrouchToggle : 0) | (CC.bhopDisabled ? VC.BhopDisabled : 0) | (CC.disableBobbing ? VC.DisableBobbing : 0) | (CC.ezTowering ? VC.EzTowering | VC.EzTowerJump : 0) | (CC.ezBridging ? VC.EzBridging : 0) | (CC.showChunkBorders ? VC.ShowChunkBorders : 0) | (CC.touchWalk ? VC.TouchWalk : 0) | (CC.edgeGuard ? VC.EdgeGuard : 0) | (CC.plainOthers ? VC.PlainOthers : 0)
     }
-    const KU = {
+    const iC = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      VU = {
+      tC = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -157,7 +157,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      bU = {
+      JC = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -166,7 +166,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      CU = {
+      fC = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -175,25 +175,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      rU = 5,
-      TU = 4294967295;
+      UC = 5,
+      SC = 4294967295;
 
-    function fU(UU) {
-      const pU = {
+    function PC(CC) {
+      const FC = {
         off: 0,
-        lit: nU.CellLight,
-        all: nU.CellLight | nU.CellLightUnlit
-      } [UU.cellLight];
-      return (UU.showFog ? nU.ShowFog : 0) | (UU.lighting ? nU.Lighting : 0) | (UU.chunkFade ? nU.ChunkFade : 0) | pU
+        lit: MC.CellLight,
+        all: MC.CellLight | MC.CellLightUnlit
+      } [CC.cellLight];
+      return (CC.showFog ? MC.ShowFog : 0) | (CC.lighting ? MC.Lighting : 0) | (CC.chunkFade ? MC.ChunkFade : 0) | FC
     }
-    const WU = {
+    const WC = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      qU = {
+      VC = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -208,50 +208,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      lU = {
+      aC = {
         Release: 1,
         KeepTouches: 2
       },
-      RU = {
+      HC = {
         Point: 1,
         Stamped: 2
       },
-      FU = {
+      RC = {
         Add: 1,
         Clear: 2
       },
-      PU = 1,
-      IU = 8,
-      ZU = 16777215,
-      xU = 4,
-      zU = {
+      OC = 1,
+      bC = 8,
+      xC = 16777215,
+      ZC = 4,
+      EC = {
         Resume: 1
       },
-      BU = {
+      QC = {
         Held: 1
       };
 
-    function uU(UU, pU) {
-      return (UU | pU << 8) >>> 0
+    function DC(CC, FC) {
+      return (CC | FC << 8) >>> 0
     }
 
-    function YU(UU) {
-      return 255 & UU
+    function uC(CC) {
+      return 255 & CC
     }
 
-    function NU(UU) {
-      return UU >>> 8
+    function qC(CC) {
+      return CC >>> 8
     }
 
-    function LU(UU) {
-      return UU + 3 & -4
+    function dC(CC) {
+      return CC + 3 & -4
     }
-    const GU = 16777216,
-      SU = 20;
-    const iU = 8,
-      jU = 8,
-      eU = 16777216,
-      QU = {
+    const hC = 16777216,
+      TC = 20;
+    const BC = 8,
+      XC = 8,
+      mC = 16777216,
+      LC = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -259,19 +259,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      tU = {
+      lC = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      JU = 16,
-      yU = {
+      eC = 16,
+      sC = {
         Lost: 0,
         Gone: 1
       },
-      kU = {
+      jC = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -279,18 +279,18 @@ export const modules = {
         Retire: 5
       };
 
-    function oU(UU) {
-      return UU === kU.WorldgenSeed || UU === kU.Generate
+    function KC(CC) {
+      return CC === jC.WorldgenSeed || CC === jC.Generate
     }
-    const gU = 4,
-      mU = 99,
-      wU = {
+    const YC = 4,
+      rC = 99,
+      AC = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      OU = {
+      oC = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -299,7 +299,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      Up = {
+      CF = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -309,11 +309,11 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      pp = {
+      FF = {
         STORE_SHIFT: 24,
         ROWS: 16777215
       },
-      ap = {
+      zF = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -321,45 +321,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      Ep = 12,
-      cp = 16,
-      Xp = 4,
-      dp = 12,
-      Hp = {
+      IF = 12,
+      wF = 16,
+      cF = 4,
+      gF = 12,
+      yF = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      sp = 4,
-      hp = 8,
-      Dp = 8,
-      vp = {
+      kF = 4,
+      GF = 8,
+      vF = 8,
+      pF = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      Ap = {
+      nF = {
         Crit: 1,
         HitSelf: 2
       },
-      np = {
+      MF = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      Mp = {
+      NF = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      Kp = {
+      iF = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      Vp = 12,
-      bp = {
+      tF = 12,
+      JF = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -368,56 +368,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      Cp = 67108864;
+      fF = 67108864;
 
-    function rp(UU) {
-      for (const [pU, aU] of Object.entries(EU.M))
-        if (aU === UU) return pU;
-      return `Unknown${UU}`
+    function UF(CC) {
+      for (const [FC, zC] of Object.entries(IC.G))
+        if (zC === CC) return FC;
+      return `Unknown${CC}`
     }
 
-    function Tp(UU) {
+    function SF(CC) {
       return {
-        status: UU[EU.mb.Status],
-        lastError: UU[EU.mb.LastError],
-        lastErrorDetail: UU[EU.mb.LastErrorDetail],
-        errorCount: UU[EU.mb.ErrorCount],
-        frameIndex: UU[EU.mb.FrameIndex],
-        tickIndex: UU[EU.mb.TickIndex],
-        renderPending: UU[EU.mb.RenderPending],
-        firstView: UU[EU.mb.FirstView],
-        chunksCancelled: UU[EU.mb.ChunksCancelled]
+        status: CC[IC.bb.Status],
+        lastError: CC[IC.bb.LastError],
+        lastErrorDetail: CC[IC.bb.LastErrorDetail],
+        errorCount: CC[IC.bb.ErrorCount],
+        frameIndex: CC[IC.bb.FrameIndex],
+        tickIndex: CC[IC.bb.TickIndex],
+        renderPending: CC[IC.bb.RenderPending],
+        firstView: CC[IC.bb.FirstView],
+        chunksCancelled: CC[IC.bb.ChunksCancelled]
       }
     }
   },
-  8662: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => dU,
-      h: () => XU,
-      i: () => cU
+  8702: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      c: () => cC,
+      e: () => wC
     });
-    var EU = aU(8668);
+    var IC = zC(8707);
 
-    function cU(UU) {
-      return "none" !== UU
+    function wC(CC) {
+      return "none" !== CC
     }
 
-    function XU(UU, pU) {
-      if (!UU) return "none";
-      switch (pU) {
-        case EU.qb.Drawn:
+    function cC(CC, FC) {
+      if (!CC) return "none";
+      switch (FC) {
+        case IC.sb.Drawn:
           return "drawn";
-        case EU.qb.Paced:
+        case IC.sb.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function dU(UU) {
-      return "drawn" === UU
+    function gC(CC) {
+      return "drawn" === CC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

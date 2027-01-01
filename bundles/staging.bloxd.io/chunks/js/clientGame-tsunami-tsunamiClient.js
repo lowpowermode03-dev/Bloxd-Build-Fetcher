@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  67420: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => HU
+  66704: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => yC
     });
-    var EU = aU(10837);
-    const cU = 1e3 / 3;
+    var IC = zC(10923);
+    const wC = 1e3 / 3;
 
-    function XU(UU, pU, aU) {
-      if ("parenthetical-seconds" === pU) return ` (${UU}s)`;
-      const EU = `${Math.floor(UU/60)}:${(UU%60).toString().padStart(2,"0")}`;
-      return aU ? `${aU}${EU}` : EU
+    function cC(CC, FC, zC) {
+      if ("parenthetical-seconds" === FC) return ` (${CC}s)`;
+      const IC = `${Math.floor(CC/60)}:${(CC%60).toString().padStart(2,"0")}`;
+      return zC ? `${zC}${IC}` : IC
     }
 
-    function dU(UU, pU, aU, cU, XU) {
-      var dU;
-      const HU = {
-        ...cU.baseNametag
+    function gC(CC, FC, zC, wC, cC) {
+      var gC;
+      const yC = {
+        ...wC.baseNametag
       };
-      HU.content = [...null !== (dU = cU.baseNametag.content) && void 0 !== dU ? dU : [], {
+      yC.content = [...null !== (gC = wC.baseNametag.content) && void 0 !== gC ? gC : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,EU.e)(XU)}`
-      }], UU.setOtherEntitySetting(pU, aU, "nameTagInfo", HU)
+        str: `: ${(0,IC.b)(cC)}`
+      }], CC.setOtherEntitySetting(FC, zC, "nameTagInfo", yC)
     }
-    const HU = function(UU, pU, aU, EU) {
-      let HU, {
-        localPlayerId: sU
-      } = EU;
-      const hU = new Map,
-        DU = new Map;
-      let vU = 0,
-        AU = 0;
+    const yC = function(CC, FC, zC, IC) {
+      let yC, {
+        localPlayerId: kC
+      } = IC;
+      const GC = new Map,
+        vC = new Map;
+      let pC = 0,
+        nC = 0;
       return {
-        onCreate: UU => {
-          HU = UU
+        onCreate: CC => {
+          yC = CC
         },
-        rA: UU => {
-          const pU = Date.now();
-          for (const [EU, cU] of hU) {
-            const UU = Math.floor((pU - cU.startTime) / 1e3),
-              dU = Math.max(0, cU.remainingSeconds - UU);
-            if (dU === cU.lastRenderedSecond) continue;
-            cU.lastRenderedSecond = dU;
-            const DU = {
-                str: XU(dU, cU.format, cU.prefix),
-                style: cU.style
+        tn: CC => {
+          const FC = Date.now();
+          for (const [IC, wC] of GC) {
+            const CC = Math.floor((FC - wC.startTime) / 1e3),
+              gC = Math.max(0, wC.remainingSeconds - CC);
+            if (gC === wC.lastRenderedSecond) continue;
+            wC.lastRenderedSecond = gC;
+            const vC = {
+                str: cC(gC, wC.format, wC.prefix),
+                style: wC.style
               },
-              vU = {
-                ...cU.baseNametag
+              pC = {
+                ...wC.baseNametag
               };
-            var aU;
-            if ("content" === cU.location) vU.content = [...null !== (aU = cU.baseNametag.content) && void 0 !== aU ? aU : [], DU];
-            else vU.subtitle = [DU];
-            HU.setOtherEntitySetting(sU, EU, "nameTagInfo", vU), dU <= 0 && hU.delete(EU)
+            var zC;
+            if ("content" === wC.location) pC.content = [...null !== (zC = wC.baseNametag.content) && void 0 !== zC ? zC : [], vC];
+            else pC.subtitle = [vC];
+            yC.setOtherEntitySetting(kC, IC, "nameTagInfo", pC), gC <= 0 && GC.delete(IC)
           }
-          if (DU.size > 0 && pU - vU >= cU) {
-            vU = pU, AU = (AU + 1) % 3;
-            let UU = 0;
-            for (const [aU, EU] of DU) {
-              if (UU++ % 3 !== AU) continue;
-              const cU = Math.floor((pU - EU.startTime) / 1e3);
-              if (cU === EU.lastRenderedSecond) continue;
-              EU.lastRenderedSecond = cU;
-              const XU = EU.accumulatedIncome + EU.incomePerSecond * BigInt(cU);
-              dU(HU, sU, aU, EU, XU)
+          if (vC.size > 0 && FC - pC >= wC) {
+            pC = FC, nC = (nC + 1) % 3;
+            let CC = 0;
+            for (const [zC, IC] of vC) {
+              if (CC++ % 3 !== nC) continue;
+              const wC = Math.floor((FC - IC.startTime) / 1e3);
+              if (wC === IC.lastRenderedSecond) continue;
+              IC.lastRenderedSecond = wC;
+              const cC = IC.accumulatedIncome + IC.incomePerSecond * BigInt(wC);
+              gC(yC, kC, zC, IC, cC)
             }
           }
         },
-        onReceivedMessageFromServer: (UU, pU) => {
-          if ("startCountdown" === UU) hU.set(pU.eId, {
-            baseNametag: pU.baseNametag,
-            remainingSeconds: pU.remainingSeconds,
+        onReceivedMessageFromServer: (CC, FC) => {
+          if ("startCountdown" === CC) GC.set(FC.eId, {
+            baseNametag: FC.baseNametag,
+            remainingSeconds: FC.remainingSeconds,
             startTime: Date.now(),
-            format: pU.format,
-            location: pU.location,
-            prefix: pU.prefix,
-            style: pU.style,
+            format: FC.format,
+            location: FC.location,
+            prefix: FC.prefix,
+            style: FC.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === UU) hU.delete(pU.eId);
-          else if ("startIncomeTicking" === UU) {
-            const UU = {
-              baseNametag: pU.baseNametag,
-              accumulatedIncome: BigInt(pU.accumulatedIncome),
-              incomePerSecond: BigInt(pU.incomePerSecond),
+          else if ("stopCountdown" === CC) GC.delete(FC.eId);
+          else if ("startIncomeTicking" === CC) {
+            const CC = {
+              baseNametag: FC.baseNametag,
+              accumulatedIncome: BigInt(FC.accumulatedIncome),
+              incomePerSecond: BigInt(FC.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            DU.set(pU.eId, UU), dU(HU, sU, pU.eId, UU, UU.accumulatedIncome)
-          } else "stopIncomeTicking" === UU && DU.delete(pU.eId) && HU.setOtherEntitySetting(sU, pU.eId, "nameTagInfo", {
+            vC.set(FC.eId, CC), gC(yC, kC, FC.eId, CC, CC.accumulatedIncome)
+          } else "stopIncomeTicking" === CC && vC.delete(FC.eId) && yC.setOtherEntitySetting(kC, FC.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (UU, pU, aU, EU, cU, XU) => {
-          if (XU && "Mesh" === HU.getEntityType(XU)) {
-            const pU = HU.getEntityName(XU);
-            "Upgrades" === pU ? HU.openShop(UU, !1, "Upgrades") : "Items" === pU ? HU.openShop(UU, !1, "Items") : "Prestige" === pU ? HU.openShop(UU, !1, "Prestige") : "Collections" === pU ? HU.openShop(UU, !1, "Collections") : "Base Skins" === pU ? HU.openShop(UU, !1, "Base Skins") : "Gauntlet" === pU ? HU.openShop(UU, !1, "Gauntlet") : "Diamond Shop" === pU && HU.openShop(UU, !1, "Diamond Shop")
+        onPlayerAltAction: (CC, FC, zC, IC, wC, cC) => {
+          if (cC && "Mesh" === yC.getEntityType(cC)) {
+            const FC = yC.getEntityName(cC);
+            "Upgrades" === FC ? yC.openShop(CC, !1, "Upgrades") : "Items" === FC ? yC.openShop(CC, !1, "Items") : "Prestige" === FC ? yC.openShop(CC, !1, "Prestige") : "Collections" === FC ? yC.openShop(CC, !1, "Collections") : "Base Skins" === FC ? yC.openShop(CC, !1, "Base Skins") : "Gauntlet" === FC ? yC.openShop(CC, !1, "Gauntlet") : "Diamond Shop" === FC && yC.openShop(CC, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  10837: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      g: () => dU
+  10923: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC,
+      e: () => gC
     });
-    const EU = [{
+    const IC = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function cU(UU) {
-      let pU, aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof UU) {
-        if (!Number.isFinite(UU)) return "0";
-        if (Math.abs(UU) < 100) {
-          const pU = UU < 0 ? "-" : "",
-            aU = Math.abs(UU);
-          return aU >= 10 ? `${pU}${aU.toFixed(1).replace(/\.0$/,"")}` : `${pU}${aU.toFixed(2).replace(/\.?0+$/,"")}`
+    function wC(CC) {
+      let FC, zC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof CC) {
+        if (!Number.isFinite(CC)) return "0";
+        if (Math.abs(CC) < 100) {
+          const FC = CC < 0 ? "-" : "",
+            zC = Math.abs(CC);
+          return zC >= 10 ? `${FC}${zC.toFixed(1).replace(/\.0$/,"")}` : `${FC}${zC.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        pU = BigInt(Math.floor(UU))
-      } else pU = UU;
-      const cU = pU < 0n ? -pU : pU,
-        XU = pU < 0n ? "-" : "",
-        dU = cU.toString();
-      if (dU.length <= aU) return `${XU}${dU}`;
-      const HU = 3 * Math.floor((dU.length - 1) / 3);
-      if (HU < 3) return `${XU}${dU}`;
-      if (HU > 3 * EU.length) {
-        const UU = dU[0],
-          pU = dU.slice(1, 3).replace(/0+$/, "");
-        return `${XU}${pU?`${UU}.${pU}`:UU}e${dU.length-1}`
+        FC = BigInt(Math.floor(CC))
+      } else FC = CC;
+      const wC = FC < 0n ? -FC : FC,
+        cC = FC < 0n ? "-" : "",
+        gC = wC.toString();
+      if (gC.length <= zC) return `${cC}${gC}`;
+      const yC = 3 * Math.floor((gC.length - 1) / 3);
+      if (yC < 3) return `${cC}${gC}`;
+      if (yC > 3 * IC.length) {
+        const CC = gC[0],
+          FC = gC.slice(1, 3).replace(/0+$/, "");
+        return `${cC}${FC?`${CC}.${FC}`:CC}e${gC.length-1}`
       }
       const {
-        threshold: sU,
-        suffix: hU
-      } = EU[EU.length - HU / 3], DU = cU / sU, vU = Number(1000n * (cU % sU) / sU), AU = Number(DU) + vU / 1e3;
-      let nU;
-      return nU = AU >= 100 ? Math.floor(AU).toString() : AU >= 10 ? AU.toFixed(1).replace(/\.0$/, "") : AU.toFixed(2).replace(/\.?0+$/, ""), `${XU}${nU}${hU}`
+        threshold: kC,
+        suffix: GC
+      } = IC[IC.length - yC / 3], vC = wC / kC, pC = Number(1000n * (wC % kC) / kC), nC = Number(vC) + pC / 1e3;
+      let MC;
+      return MC = nC >= 100 ? Math.floor(nC).toString() : nC >= 10 ? nC.toFixed(1).replace(/\.0$/, "") : nC.toFixed(2).replace(/\.?0+$/, ""), `${cC}${MC}${GC}`
     }
-    const XU = EU.map((UU => {
+    const cC = IC.map((CC => {
       let {
-        threshold: pU,
-        suffix: aU
-      } = UU;
+        threshold: FC,
+        suffix: zC
+      } = CC;
       return {
-        threshold: Number(pU),
-        suffix: aU
+        threshold: Number(FC),
+        suffix: zC
       }
-    })).filter((UU => {
+    })).filter((CC => {
       let {
-        threshold: pU
-      } = UU;
-      return Number.isFinite(pU)
+        threshold: FC
+      } = CC;
+      return Number.isFinite(FC)
     }));
 
-    function dU(UU) {
-      const pU = Math.abs(UU),
-        aU = UU < 0 ? "-" : "";
+    function gC(CC) {
+      const FC = Math.abs(CC),
+        zC = CC < 0 ? "-" : "";
       for (const {
-          threshold: EU,
-          suffix: cU
+          threshold: IC,
+          suffix: wC
         }
-        of XU)
-        if (pU >= EU) {
-          const UU = pU / EU;
-          if (UU >= 1e3) return `${aU}${pU.toExponential(2).replace("e+","e")}`;
-          let XU;
-          return XU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${aU}${XU}${cU}`
-        } return `${aU}${pU}`
+        of cC)
+        if (FC >= IC) {
+          const CC = FC / IC;
+          if (CC >= 1e3) return `${zC}${FC.toExponential(2).replace("e+","e")}`;
+          let cC;
+          return cC = CC >= 100 ? Math.floor(CC).toString() : CC >= 10 ? CC.toFixed(1).replace(/\.0$/, "") : CC.toFixed(2).replace(/\.?0+$/, ""), `${zC}${cC}${wC}`
+        } return `${zC}${FC}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

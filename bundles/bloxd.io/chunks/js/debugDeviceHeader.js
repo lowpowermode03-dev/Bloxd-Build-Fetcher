@@ -1,56 +1,56 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  14410: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      clientHintsRead: () => vU,
-      debugDeviceLines: () => nU
+  14486: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      clientHintsRead: () => pC,
+      debugDeviceLines: () => MC
     });
-    var EU = aU(2597),
-      cU = aU(106),
-      XU = aU(871),
-      dU = aU(840),
-      HU = aU(14415),
-      sU = aU(1120),
-      hU = aU(14422);
-    let DU = "pending";
-    const vU = (0, HU.e)().then((UU => {
-      DU = UU
+    var IC = zC(2593),
+      wC = zC(119),
+      cC = zC(921),
+      gC = zC(884),
+      yC = zC(14495),
+      kC = zC(1156),
+      GC = zC(14500);
+    let vC = "pending";
+    const pC = (0, yC.d)().then((CC => {
+      vC = CC
     }));
 
-    function AU() {
-      const UU = (0, dU.u)(),
-        pU = null !== UU && void 0 !== UU ? UU : (0, dU.l)(),
-        aU = (0, dU.j)();
-      return [pU ? `webgl ${pU.vendor} / ${pU.renderer} (${UU?"the renderer's context":"a probe"})` : "webgl ?", aU ? `webgpu adapter ${aU.vendor||"?"}/${aU.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function nC() {
+      const CC = (0, gC.x)(),
+        FC = null !== CC && void 0 !== CC ? CC : (0, gC.l)(),
+        zC = (0, gC.i)();
+      return [FC ? `webgl ${FC.vendor} / ${FC.renderer} (${CC?"the renderer's context":"a probe"})` : "webgl ?", zC ? `webgpu adapter ${zC.vendor||"?"}/${zC.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function nU() {
-      var UU, pU, aU, dU, HU, vU;
-      const nU = (0, cU.getUserAgentDetails)(),
-        MU = (0, cU.getOperatingSystem)(),
-        KU = (0, hU.i)({
-          os: MU,
+    function MC() {
+      var CC, FC, zC, gC, yC, pC;
+      const MC = (0, wC.getUserAgentDetails)(),
+        NC = (0, wC.getOperatingSystem)(),
+        iC = (0, GC.i)({
+          os: NC,
           userAgent: navigator.userAgent,
-          agent: nU,
-          appIosVersion: sU.m,
-          hintsPlatformVersion: "string" === typeof DU ? void 0 : DU.platformVersion
+          agent: MC,
+          appIosVersion: kC.o,
+          hintsPlatformVersion: "string" === typeof vC ? void 0 : vC.platformVersion
         }),
-        VU = (0, EU.o)(navigator.platform, navigator.maxTouchPoints, XU.siteUsed, (0, cU.getWebGpuSupported)());
-      return [`os ${MU} ${KU}; user agent's ${null!==(UU=nU.os.name)&&void 0!==UU?UU:"?"} ${null!==(pU=nU.os.version)&&void 0!==pU?pU:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,cU.getPlatformType)()}`, `browser ${null!==(aU=nU.browser.name)&&void 0!==aU?aU:"?"} ${null!==(dU=nU.browser.version)&&void 0!==dU?dU:"?"}, engine ${null!==(HU=nU.engine.name)&&void 0!==HU?HU:"?"} ${null!==(vU=nU.engine.version)&&void 0!==vU?vU:"?"}`, `client hints ${"string"===typeof DU?DU:(0,hU.f)(DU)}`, `gpu ${AU()}`, `client ${EU.n.client} (${EU.n.reason})`, `surface site ${XU.siteUsed}, subsite ${XU.subsiteUsed}${XU.isIframed?", iframed":""}, device surface ${null!==VU&&void 0!==VU?VU:"none"}`]
+        tC = (0, IC.q)(navigator.platform, navigator.maxTouchPoints, cC.siteUsed, (0, wC.getWebGpuSupported)());
+      return [`os ${NC} ${iC}; user agent's ${null!==(CC=MC.os.name)&&void 0!==CC?CC:"?"} ${null!==(FC=MC.os.version)&&void 0!==FC?FC:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,wC.getPlatformType)()}`, `browser ${null!==(zC=MC.browser.name)&&void 0!==zC?zC:"?"} ${null!==(gC=MC.browser.version)&&void 0!==gC?gC:"?"}, engine ${null!==(yC=MC.engine.name)&&void 0!==yC?yC:"?"} ${null!==(pC=MC.engine.version)&&void 0!==pC?pC:"?"}`, `client hints ${"string"===typeof vC?vC:(0,GC.g)(vC)}`, `gpu ${nC()}`, `client ${IC.n.client} (${IC.n.reason})`, `surface site ${cC.siteUsed}, subsite ${cC.subsiteUsed}${cC.isIframed?", iframed":""}, device surface ${null!==tC&&void 0!==tC?tC:"none"}`]
     }
   },
-  14422: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => vU,
-      f: () => AU,
-      i: () => HU,
-      k: () => dU,
-      l: () => hU
+  14500: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => pC,
+      g: () => nC,
+      i: () => yC,
+      m: () => gC,
+      q: () => GC
     });
-    var EU = aU(1104);
-    const cU = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      XU = {
+    var IC = zC(1150);
+    const wC = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      cC = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,117 +59,117 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function dU(UU) {
-      if ("ios" === UU.os) return sU(UU);
-      const pU = UU.hintsPlatformVersion;
-      if (pU) return {
-        version: pU,
+    function gC(CC) {
+      if ("ios" === CC.os) return kC(CC);
+      const FC = CC.hintsPlatformVersion;
+      if (FC) return {
+        version: FC,
         source: "client_hints"
       };
-      const aU = UU.agent.os.version;
-      return aU ? {
-        version: aU,
-        source: cU.has(aU) ? "frozen_user_agent" : "user_agent"
+      const zC = CC.agent.os.version;
+      return zC ? {
+        version: zC,
+        source: wC.has(zC) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function HU(UU) {
-      const pU = dU(UU);
-      if ("none" === pU.source) return pU.why ? `? (${pU.why})` : "?";
-      const aU = "client_hints" === pU.source && "windows" === UU.os ? `${hU(pU.version)}, ` : "";
-      return `${pU.version} (${aU}${XU[pU.source]})`
+    function yC(CC) {
+      const FC = gC(CC);
+      if ("none" === FC.source) return FC.why ? `? (${FC.why})` : "?";
+      const zC = "client_hints" === FC.source && "windows" === CC.os ? `${GC(FC.version)}, ` : "";
+      return `${FC.version} (${zC}${cC[FC.source]})`
     }
 
-    function sU(UU) {
-      if (null !== UU.appIosVersion) return {
-        version: UU.appIosVersion,
+    function kC(CC) {
+      if (null !== CC.appIosVersion) return {
+        version: CC.appIosVersion,
         source: "ios_app"
       };
-      const pU = (0, EU.g)(UU.userAgent);
-      if (null !== pU) return {
-        version: pU,
+      const FC = (0, IC.h)(CC.userAgent);
+      if (null !== FC) return {
+        version: FC,
         source: "in_app_browser"
       };
       const {
-        browser: aU,
-        os: cU
-      } = UU.agent;
-      if ("Safari" === aU.name && aU.version) return {
-        version: aU.version,
+        browser: zC,
+        os: wC
+      } = CC.agent;
+      if ("Safari" === zC.name && zC.version) return {
+        version: zC.version,
         source: "safari"
       };
-      const XU = cU.version;
-      if ("iOS" !== cU.name || !XU) return {
+      const cC = wC.version;
+      if ("iOS" !== wC.name || !cC) return {
         source: "none",
         why: "a desktop user agent"
       };
-      const [dU, HU = 0] = XU.split(".").map(Number);
-      return dU < 18 || 18 === dU && HU < 6 ? {
-        version: XU,
+      const [gC, yC = 0] = cC.split(".").map(Number);
+      return gC < 18 || 18 === gC && yC < 6 ? {
+        version: cC,
         source: "user_agent"
       } : {
         source: "none",
-        why: `the user agent says ${XU}, frozen from iOS 26`
+        why: `the user agent says ${cC}, frozen from iOS 26`
       }
     }
 
-    function hU(UU) {
-      const pU = parseInt(UU, 10);
-      return pU >= 13 ? "Windows 11" : pU >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function GC(CC) {
+      const FC = parseInt(CC, 10);
+      return FC >= 13 ? "Windows 11" : FC >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function DU(UU) {
-      var pU;
-      return (null !== (pU = UU.fullVersionList) && void 0 !== pU ? pU : []).filter((UU => {
+    function vC(CC) {
+      var FC;
+      return (null !== (FC = CC.fullVersionList) && void 0 !== FC ? FC : []).filter((CC => {
         let {
-          brand: pU
-        } = UU;
-        return !/not.a.brand/i.test(pU)
+          brand: FC
+        } = CC;
+        return !/not.a.brand/i.test(FC)
       }))
     }
 
-    function vU(UU) {
-      var pU;
-      const aU = DU(UU),
-        EU = null !== (pU = aU.find((UU => {
+    function pC(CC) {
+      var FC;
+      const zC = vC(CC),
+        IC = null !== (FC = zC.find((CC => {
           let {
-            brand: pU
-          } = UU;
-          return "Chromium" !== pU
-        }))) && void 0 !== pU ? pU : aU[0];
-      return null !== EU && void 0 !== EU ? EU : null
+            brand: FC
+          } = CC;
+          return "Chromium" !== FC
+        }))) && void 0 !== FC ? FC : zC[0];
+      return null !== IC && void 0 !== IC ? IC : null
     }
 
-    function AU(UU) {
-      const pU = DU(UU).map((UU => {
+    function nC(CC) {
+      const FC = vC(CC).map((CC => {
         let {
-          brand: pU,
-          version: aU
-        } = UU;
-        return `${pU} ${aU}`
+          brand: FC,
+          version: zC
+        } = CC;
+        return `${FC} ${zC}`
       }));
-      return `${UU.platform} ${UU.platformVersion||"?"}, ${pU.join(", ")||"?"}, ${UU.architecture||"?"} ${UU.bitness||"?"}-bit, model ${UU.model||"?"}, mobile ${UU.mobile}`
+      return `${CC.platform} ${CC.platformVersion||"?"}, ${FC.join(", ")||"?"}, ${CC.architecture||"?"} ${CC.bitness||"?"}-bit, model ${CC.model||"?"}, mobile ${CC.mobile}`
     }
   },
-  14415: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU
+  14495: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => wC
     });
-    let EU = null;
+    let IC = null;
 
-    function cU() {
-      return EU ??= (async () => {
+    function wC() {
+      return IC ??= (async () => {
         try {
-          const UU = navigator.userAgentData;
-          return void 0 === UU ? "none (the browser has none)" : await UU.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (UU) {
-          return `failed (${String(UU)})`
+          const CC = navigator.userAgentData;
+          return void 0 === CC ? "none (the browser has none)" : await CC.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (CC) {
+          return `failed (${String(CC)})`
         }
-      })(), EU
+      })(), IC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

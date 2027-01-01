@@ -1,41 +1,41 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  45046: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => cU
+  44800: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC
     });
-    var EU = aU(851);
-    const cU = (XU = function(UU) {
-      const pU = new URLSearchParams(UU).get("wasmFill");
-      return "any" === pU || "cores" === pU ? pU : null
-    }("undefined" === typeof window ? "" : window.location.search), dU = EU.b.wasm_fill_any_cores_v1, null !== XU ? "any" === XU : "any_cores" === dU);
-    var XU, dU
+    var IC = zC(895);
+    const wC = (cC = function(CC) {
+      const FC = new URLSearchParams(CC).get("wasmFill");
+      return "any" === FC || "cores" === FC ? FC : null
+    }("undefined" === typeof window ? "" : window.location.search), gC = IC.d.wasm_fill_any_cores_v1, null !== cC ? "any" === cC : "any_cores" === gC);
+    var cC, gC
   },
-  42682: (UU, pU, aU) => {
-    function EU() {
-      return aU(42688)
+  42447: (CC, FC, zC) => {
+    function IC() {
+      return zC(42454)
     }
 
-    function cU() {
-      return aU(42693)
+    function wC() {
+      return zC(42457)
     }
 
-    function XU(UU) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(UU)
+    function cC(CC) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(CC)
     }
-    aU.d(pU, {
-      d: () => XU,
-      e: () => EU,
-      h: () => cU
+    zC.d(FC, {
+      c: () => cC,
+      e: () => IC,
+      g: () => wC
     })
   },
-  42688: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  42454: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  42693: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  42457: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

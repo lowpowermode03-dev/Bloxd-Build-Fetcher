@@ -1,198 +1,198 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  45322: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => AU,
-      f: () => sU,
-      j: () => DU
+  45083: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => nC,
+      c: () => kC,
+      e: () => vC
     });
-    var EU = aU(2766),
-      cU = aU(1709),
-      XU = aU(44940),
-      dU = aU(44945),
-      HU = aU(44963);
-    const sU = new class {
+    var IC = zC(2753),
+      wC = zC(1697),
+      cC = zC(44700),
+      gC = zC(44704),
+      yC = zC(44725);
+    const kC = new class {
       constructor() {
         this.members = new Map
       }
-      apply(UU) {
-        const pU = {
+      apply(CC) {
+        const FC = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const EU of UU.Xd) {
-          let UU = this.members.get(EU.dd);
-          if (UU || (UU = {
+        for (const IC of CC.kg) {
+          let CC = this.members.get(IC.Gg);
+          if (CC || (CC = {
               name: null,
               settings: {}
-            }, this.members.set(EU.dd, UU), pU.added.push(EU.dd)), null !== EU.Hd && (UU.name = EU.Hd), null !== EU.sd || EU.hd.length > 0) {
-            const aU = null === EU.sd ? {} : JSON.parse(EU.sd);
-            Object.assign(UU.settings, aU);
-            for (const pU of EU.hd) delete UU.settings[pU], aU[pU] = void 0;
-            pU.settingChanges.push({
-              playerId: EU.dd,
-              settings: aU
+            }, this.members.set(IC.Gg, CC), FC.added.push(IC.Gg)), null !== IC.vg && (CC.name = IC.vg), null !== IC.pg || IC.ng.length > 0) {
+            const zC = null === IC.pg ? {} : JSON.parse(IC.pg);
+            Object.assign(CC.settings, zC);
+            for (const FC of IC.ng) delete CC.settings[FC], zC[FC] = void 0;
+            FC.settingChanges.push({
+              playerId: IC.Gg,
+              settings: zC
             })
           }
         }
-        for (const EU of UU.Dd) {
-          const UU = this.members.get(EU);
-          var aU;
-          if (UU) this.members.delete(EU), pU.removed.push({
-            playerId: EU,
-            name: null !== (aU = UU.name) && void 0 !== aU ? aU : void 0
+        for (const IC of CC.Mg) {
+          const CC = this.members.get(IC);
+          var zC;
+          if (CC) this.members.delete(IC), FC.removed.push({
+            playerId: IC,
+            name: null !== (zC = CC.name) && void 0 !== zC ? zC : void 0
           })
         }
-        return pU
+        return FC
       }
-      has(UU) {
-        return this.members.has(UU)
+      has(CC) {
+        return this.members.has(CC)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(UU) {
-        var pU, aU;
-        return null !== (pU = null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.name) && void 0 !== pU ? pU : void 0
+      getName(CC) {
+        var FC, zC;
+        return null !== (FC = null === (zC = this.members.get(CC)) || void 0 === zC ? void 0 : zC.name) && void 0 !== FC ? FC : void 0
       }
-      getSettings(UU) {
-        var pU;
-        return null === (pU = this.members.get(UU)) || void 0 === pU ? void 0 : pU.settings
+      getSettings(CC) {
+        var FC;
+        return null === (FC = this.members.get(CC)) || void 0 === FC ? void 0 : FC.settings
       }
-      getSetting(UU, pU) {
-        var aU;
-        return null === (aU = this.members.get(UU)) || void 0 === aU ? void 0 : aU.settings[pU]
+      getSetting(CC, FC) {
+        var zC;
+        return null === (zC = this.members.get(CC)) || void 0 === zC ? void 0 : zC.settings[FC]
       }
       clear() {
         this.members.clear()
       }
     };
-    let hU = {};
+    let GC = {};
 
-    function DU(UU) {
-      return hU[UU]
+    function vC(CC) {
+      return GC[CC]
     }
-    const vU = new cU.b;
+    const pC = new wC.b;
 
-    function AU(UU) {
-      return vU.add(UU)
-    }
-
-    function nU(UU) {
-      vU.callEach(UU, "a roster listener")
+    function nC(CC) {
+      return pC.add(CC)
     }
 
-    function MU() {
-      const UU = new Map;
-      for (const pU of sU.ids()) {
-        const aU = sU.getName(pU),
-          EU = sU.getSetting(pU, "hideNameSeed");
-        void 0 !== aU && void 0 !== EU && null !== EU && UU.set(aU, EU)
+    function MC(CC) {
+      pC.callEach(CC, "a roster listener")
+    }
+
+    function NC() {
+      const CC = new Map;
+      for (const FC of kC.ids()) {
+        const zC = kC.getName(FC),
+          IC = kC.getSetting(FC, "hideNameSeed");
+        void 0 !== zC && void 0 !== IC && null !== IC && CC.set(zC, IC)
       }
-      EU.c.replaceAll(UU)
-    }(0, HU.p)(XU.eb, (UU => {
-      const pU = (0, dU.f)(XU.eb, UU);
-      if (void 0 === pU) return;
-      const aU = pU.Xd.some((UU => {
+      IC.d.replaceAll(CC)
+    }(0, yC.j)(cC.cb, (CC => {
+      const FC = (0, gC.g)(cC.cb, CC);
+      if (void 0 === FC) return;
+      const zC = FC.kg.some((CC => {
           let {
-            dd: pU,
-            Hd: aU
-          } = UU;
-          return null !== aU && sU.has(pU) && sU.getName(pU) !== aU
+            Gg: FC,
+            vg: zC
+          } = CC;
+          return null !== zC && kC.has(FC) && kC.getName(FC) !== zC
         })),
         {
-          added: EU,
-          removed: cU,
-          settingChanges: HU
-        } = sU.apply(pU),
-        hU = new Set;
-      for (const XU of HU)
-        for (const UU in XU.settings) hU.add(UU);
-      const DU = aU || EU.length > 0 || cU.length > 0;
-      (DU || hU.has("hideNameSeed")) && MU(), nU({
+          added: IC,
+          removed: wC,
+          settingChanges: yC
+        } = kC.apply(FC),
+        GC = new Set;
+      for (const cC of yC)
+        for (const CC in cC.settings) GC.add(CC);
+      const vC = zC || IC.length > 0 || wC.length > 0;
+      (vC || GC.has("hideNameSeed")) && NC(), MC({
         kind: "roster",
-        members: DU,
-        settings: hU
+        members: vC,
+        settings: GC
       })
-    })), (0, HU.p)(XU.S, (UU => {
-      const pU = (0, dU.f)(XU.S, UU);
-      if (void 0 !== pU) {
+    })), (0, yC.j)(cC.R, (CC => {
+      const FC = (0, gC.g)(cC.R, CC);
+      if (void 0 !== FC) {
         for (const {
-            CX: UU,
-            rX: aU,
-            TX: EU
+            Sc: CC,
+            Pc: zC,
+            Wc: IC
           }
-          of pU) hU[UU] = {
-          ...hU[UU],
-          [aU]: EU
+          of FC) GC[CC] = {
+          ...GC[CC],
+          [zC]: IC
         };
-        nU({
+        MC({
           kind: "cosmetics",
-          updates: pU
+          updates: FC
         })
       }
-    })), (0, HU.i)((() => {
-      sU.clear(), hU = {}, EU.c.clear(), nU({
+    })), (0, yC.e)((() => {
+      kC.clear(), GC = {}, IC.d.clear(), MC({
         kind: "reset",
         resume: !1
       })
-    })), (0, HU.l)((() => {
-      sU.clear(), nU({
+    })), (0, yC.g)((() => {
+      kC.clear(), MC({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  56617: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      packetTapSource: () => AU
+  56148: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      packetTapSource: () => nC
     });
-    var EU = aU(2791),
-      cU = aU(44920),
-      XU = aU(8660),
-      dU = aU(45322),
-      HU = aU(42927),
-      sU = aU(28),
-      hU = (aU(1846), aU(43353), aU(8668));
+    var IC = zC(2778),
+      wC = zC(44675),
+      cC = zC(8695),
+      gC = zC(45083),
+      yC = zC(42653),
+      kC = zC(29),
+      GC = (zC(1817), zC(43086), zC(8707));
 
-    function DU(UU) {
-      const pU = UU.host(),
-        aU = [],
-        EU = [NaN, NaN, NaN];
-      let XU = Number.MAX_SAFE_INTEGER,
-        dU = !1;
-      if (null !== pU && void 0 !== pU && pU.isCoreRunning)
-        if (pU.api.readPosition(pU.api.localId, EU)) {
-          dU = pU.chunks.isLoaded(EU[0], EU[1], EU[2]);
-          const UU = pU.api.apiView;
-          XU = Math.max(Math.abs(cU.x.localVel(UU, 0, 0)), Math.abs(cU.x.localVel(UU, 0, 1)), Math.abs(cU.x.localVel(UU, 0, 2))), dU || aU.push("the player's chunk isn't stored")
-        } else aU.push("the local player hasn't spawned");
-      else aU.push("no game session");
-      const HU = UU.header();
-      let DU = !0;
-      if (UU.rendererBound()) {
-        var vU, AU;
-        const UU = null !== (vU = null === HU || void 0 === HU ? void 0 : HU.firstView) && void 0 !== vU ? vU : hU.ob.NotYet,
-          pU = null !== (AU = null === HU || void 0 === HU ? void 0 : HU.renderPending) && void 0 !== AU ? AU : 0;
-        UU === hU.ob.NotYet && (DU = !1, aU.push("the first view hasn't drawn")), 0 !== pU && (DU = !1, aU.push(`${pU} renderer jobs pending`))
+    function vC(CC) {
+      const FC = CC.host(),
+        zC = [],
+        IC = [NaN, NaN, NaN];
+      let cC = Number.MAX_SAFE_INTEGER,
+        gC = !1;
+      if (null !== FC && void 0 !== FC && FC.isCoreRunning)
+        if (FC.api.readPosition(FC.api.localId, IC)) {
+          gC = FC.chunks.isLoaded(IC[0], IC[1], IC[2]);
+          const CC = FC.api.apiView;
+          cC = Math.max(Math.abs(wC.B.localVel(CC, 0, 0)), Math.abs(wC.B.localVel(CC, 0, 1)), Math.abs(wC.B.localVel(CC, 0, 2))), gC || zC.push("the player's chunk isn't stored")
+        } else zC.push("the local player hasn't spawned");
+      else zC.push("no game session");
+      const yC = CC.header();
+      let vC = !0;
+      if (CC.rendererBound()) {
+        var pC, nC;
+        const CC = null !== (pC = null === yC || void 0 === yC ? void 0 : yC.firstView) && void 0 !== pC ? pC : GC.pb.NotYet,
+          FC = null !== (nC = null === yC || void 0 === yC ? void 0 : yC.renderPending) && void 0 !== nC ? nC : 0;
+        CC === GC.pb.NotYet && (vC = !1, zC.push("the first view hasn't drawn")), 0 !== FC && (vC = !1, zC.push(`${FC} renderer jobs pending`))
       }
-      const nU = dU ? 0 : 1;
+      const MC = gC ? 0 : 1;
       return {
-        gameState: sU.e.get("gameState"),
-        playerChunkReady: dU,
-        pendingChunks: nU,
+        gameState: kC.b.get("gameState"),
+        playerChunkReady: gC,
+        pendingChunks: MC,
         pendingByQueue: {
-          playerChunk: nU
+          playerChunk: MC
         },
-        sceneReady: DU,
-        notReady: aU,
-        playerPosition: EU,
-        playerSpeed: XU
+        sceneReady: vC,
+        notReady: zC,
+        playerPosition: IC,
+        playerSpeed: cC
       }
     }
-    const vU = [
+    const pC = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -202,80 +202,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function AU(UU) {
-      const pU = () => {
-          const UU = (0, HU.j)();
-          return null !== UU && void 0 !== UU && UU.isCoreRunning ? UU : null
+    function nC(CC) {
+      const FC = () => {
+          const CC = (0, yC.h)();
+          return null !== CC && void 0 !== CC && CC.isCoreRunning ? CC : null
         },
-        aU = [0, 0, 0];
+        zC = [0, 0, 0];
       return {
         loadState: () => {
-          const aU = DU({
-              host: HU.j,
-              ...UU
+          const zC = vC({
+              host: yC.h,
+              ...CC
             }),
-            EU = pU(),
-            [XU, dU, sU] = aU.playerPosition;
-          let hU = 0;
-          if (EU && Number.isFinite(XU) && Number.isFinite(dU) && Number.isFinite(sU))
-            for (const [UU, pU, HU] of vU) EU.chunks.isLoaded(XU + UU * cU.K, dU + pU * cU.K, sU + HU * cU.K) || hU++;
-          else hU = 1;
+            IC = FC(),
+            [cC, gC, kC] = zC.playerPosition;
+          let GC = 0;
+          if (IC && Number.isFinite(cC) && Number.isFinite(gC) && Number.isFinite(kC))
+            for (const [CC, FC, yC] of pC) IC.chunks.isLoaded(cC + CC * wC.K, gC + FC * wC.K, kC + yC * wC.K) || GC++;
+          else GC = 1;
           return {
-            ...aU,
-            pendingChunks: hU,
+            ...zC,
+            pendingChunks: GC,
             pendingByQueue: {
-              ...aU.pendingByQueue,
-              toRequest: hU,
+              ...zC.pendingByQueue,
+              toRequest: GC,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var pU, aU;
-          return null !== (pU = null === (aU = UU.header()) || void 0 === aU ? void 0 : aU.tickIndex) && void 0 !== pU ? pU : null
+          var FC, zC;
+          return null !== (FC = null === (zC = CC.header()) || void 0 === zC ? void 0 : zC.tickIndex) && void 0 !== FC ? FC : null
         },
         pose: () => {
-          const UU = pU();
-          if (null === UU || void 0 === UU || !UU.api.readPosition(UU.api.localId, aU)) return null;
-          const EU = UU.api.apiView;
+          const CC = FC();
+          if (null === CC || void 0 === CC || !CC.api.readPosition(CC.api.localId, zC)) return null;
+          const IC = CC.api.apiView;
           return {
-            p: [aU[0], aU[1], aU[2]],
-            h: cU.x.heading(EU, 0),
-            pi: cU.x.pitch(EU, 0)
+            p: [zC[0], zC[1], zC[2]],
+            h: wC.B.heading(IC, 0),
+            pi: wC.B.pitch(IC, 0)
           }
         },
         eye: () => {
-          const UU = pU();
-          if (!UU) return null;
-          const aU = UU.api.apiView;
-          return [cU.x.PUU(aU, 0, 0), cU.x.PUU(aU, 0, 1), cU.x.PUU(aU, 0, 2)]
+          const CC = FC();
+          if (!CC) return null;
+          const zC = CC.api.apiView;
+          return [wC.B.pFC(zC, 0, 0), wC.B.pFC(zC, 0, 1), wC.B.pFC(zC, 0, 2)]
         },
-        look: UU => {
-          const aU = pU();
-          return !!aU && (aU.clientApi.turnCamera([UU[0], UU[1], UU[2]], 0), !0)
+        look: CC => {
+          const zC = FC();
+          return !!zC && (zC.clientApi.turnCamera([CC[0], CC[1], CC[2]], 0), !0)
         },
-        move: UU => {
-          var aU;
-          const EU = pU();
-          return null !== (aU = null === EU || void 0 === EU ? void 0 : EU.padMove(UU.x, UU.y, UU.speed, UU.headingOffset, UU.padBits, 0)) && void 0 !== aU && aU
+        move: CC => {
+          var zC;
+          const IC = FC();
+          return null !== (zC = null === IC || void 0 === IC ? void 0 : IC.padMove(CC.x, CC.y, CC.speed, CC.headingOffset, CC.padBits, 0)) && void 0 !== zC && zC
         },
-        blockAt: (UU, aU, EU) => {
-          const cU = pU();
-          return cU ? cU.chunks.fH(UU, aU, EU) : null
+        blockAt: (CC, zC, IC) => {
+          const wC = FC();
+          return wC ? wC.chunks.Vy(CC, zC, IC) : null
         },
-        roomPlayers: () => dU.f.ids().length,
+        roomPlayers: () => gC.c.ids().length,
         otherPlayerNames: () => {
-          var UU;
-          const aU = null === (UU = pU()) || void 0 === UU ? void 0 : UU.api.localId;
-          return dU.f.ids().filter((UU => +UU !== aU)).map((UU => dU.f.getName(UU))).filter((UU => !!UU))
+          var CC;
+          const zC = null === (CC = FC()) || void 0 === CC ? void 0 : CC.api.localId;
+          return gC.c.ids().filter((CC => +CC !== zC)).map((CC => gC.c.getName(CC))).filter((CC => !!CC))
         },
-        clientOption: UU => EU.e.values[UU],
-        onTicks: UU => (0, XU.F)((pU => {
-          pU > 0 && UU()
+        clientOption: CC => IC.d.values[CC],
+        onTicks: CC => (0, cC.A)((FC => {
+          FC > 0 && CC()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

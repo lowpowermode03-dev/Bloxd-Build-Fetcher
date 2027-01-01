@@ -1,127 +1,127 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  10421: (UU, pU, aU) => {
-    function EU(UU) {
-      return new Promise((pU => {
-        let aU = UU.length;
-        for (const EU of UU) EU.then((UU => {
-          aU--, null === UU && 0 !== aU || pU(UU)
+  10481: (CC, FC, zC) => {
+    function IC(CC) {
+      return new Promise((FC => {
+        let zC = CC.length;
+        for (const IC of CC) IC.then((CC => {
+          zC--, null === CC && 0 !== zC || FC(CC)
         }))
       }))
     }
-    aU.d(pU, {
-      d: () => EU
+    zC.d(FC, {
+      e: () => IC
     })
   },
-  10419: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => fU,
-      f: () => ZU,
-      i: () => IU,
-      m: () => PU
+  10472: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => PC,
+      g: () => xC,
+      h: () => bC,
+      j: () => OC
     });
-    var EU = aU(10437),
-      cU = aU(1690),
-      XU = aU(43),
-      dU = aU(871),
-      HU = aU(10421),
-      sU = aU(1572),
-      hU = aU(2437),
-      DU = aU(10423),
-      vU = aU(10439),
-      AU = aU(10426),
-      nU = aU(2560),
-      MU = aU(1821),
-      KU = aU(1566),
-      VU = aU(8138),
-      bU = aU(10432);
-    const CU = 1728e5,
-      rU = 216e5,
-      TU = 12e4,
-      fU = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      WU = new Set(["socket_closed", "socket_timeout"]),
-      qU = vU.g + 500,
-      lU = "gameServerRoute";
+    var IC = zC(10497),
+      wC = zC(1684),
+      cC = zC(53),
+      gC = zC(921),
+      yC = zC(10481),
+      kC = zC(1555),
+      GC = zC(2418),
+      vC = zC(10484),
+      pC = zC(10505),
+      nC = zC(10489),
+      MC = zC(2549),
+      NC = zC(1798),
+      iC = zC(1546),
+      tC = zC(8160),
+      JC = zC(10494);
+    const fC = 1728e5,
+      UC = 216e5,
+      SC = 12e4,
+      PC = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      WC = new Set(["socket_closed", "socket_timeout"]),
+      VC = pC.c + 500,
+      aC = "gameServerRoute";
 
-    function RU(UU) {
-      if ("object" !== typeof UU || null === UU) return null;
+    function HC(CC) {
+      if ("object" !== typeof CC || null === CC) return null;
       const {
-        route: pU,
-        until: aU,
-        directTries: EU,
-        silent: cU
-      } = UU;
-      if ("cloudflare" !== pU && "direct" !== pU || "number" !== typeof aU) return null;
+        route: FC,
+        until: zC,
+        directTries: IC,
+        silent: wC
+      } = CC;
+      if ("cloudflare" !== FC && "direct" !== FC || "number" !== typeof zC) return null;
       return {
-        route: pU,
-        until: aU,
-        ..."object" === typeof EU && null !== EU ? {
-          directTries: EU
+        route: FC,
+        until: zC,
+        ..."object" === typeof IC && null !== IC ? {
+          directTries: IC
         } : {},
-        ...!0 === cU ? {
-          silent: cU
+        ...!0 === wC ? {
+          silent: wC
         } : {}
       }
     }
 
-    function FU(UU) {
-      return UU.toLowerCase()
+    function RC(CC) {
+      return CC.toLowerCase()
     }
 
-    function PU(UU, pU) {
-      return UU.replace(/\/\/[^/:?]+/, `//${pU}`)
+    function OC(CC, FC) {
+      return CC.replace(/\/\/[^/:?]+/, `//${FC}`)
     }
 
-    function IU(UU) {
-      return new URL(UU).hostname
+    function bC(CC) {
+      return new URL(CC).hostname
     }
-    const ZU = new class {
-      constructor(UU) {
-        this.deps = UU, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1, this.moved = null, this.quickMovesOver = !1
+    const xC = new class {
+      constructor(CC) {
+        this.deps = CC, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1, this.moved = null, this.quickMovesOver = !1
       }
-      hostFor(UU) {
-        return (0, EU.j)(UU) && this.holdsAlias() && !this.triesDirect(UU) ? (0, EU.c)(UU) : UU
+      hostFor(CC) {
+        return (0, IC.q)(CC) && this.holdsAlias() && !this.triesDirect(CC) ? (0, IC.g)(CC) : CC
       }
-      async afterJoinFailed(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const cU = IU(UU);
-        if ((0, EU.f)(cU)) return await this.afterAliasJoinFailed(cU, pU, aU);
+        const wC = bC(CC);
+        if ((0, IC.o)(wC)) return await this.afterAliasJoinFailed(wC, FC, zC);
         const {
-          gameServerUnreachable: XU,
-          joinFailure: dU
-        } = pU;
-        return this.triesDirect(cU) && void 0 !== dU && "refused" !== dU.at ? (this.endDirectTry(cU), void 0 === XU || WU.has(dU.at) ? null : "reroute") : void 0 !== XU && this.checksJoinsTo(cU) && this.settle(cU, await this.check(cU)) ? "reroute" : null
+          gameServerUnreachable: cC,
+          joinFailure: gC
+        } = FC;
+        return this.triesDirect(wC) && void 0 !== gC && "refused" !== gC.at ? (this.endDirectTry(wC), void 0 === cC || WC.has(gC.at) ? null : "reroute") : void 0 !== cC && this.checksJoinsTo(wC) && this.settle(wC, await this.check(wC)) ? "reroute" : null
       }
-      afterAttemptFailed(UU, pU) {
+      afterAttemptFailed(CC, FC) {
         let {
-          joinFailure: aU
-        } = pU;
-        this.deps.enabled && void 0 !== aU && "refused" !== aU.at && (0, EU.j)(IU(UU)) && this.deps.report("game_server_route", `direct_join_failed:${aU.at}`, aU.code)
+          joinFailure: zC
+        } = FC;
+        this.deps.enabled && void 0 !== zC && "refused" !== zC.at && (0, IC.q)(bC(CC)) && this.deps.report("game_server_route", `direct_join_failed:${zC.at}`, zC.code)
       }
-      async afterEarlySilence(UU, pU) {
-        const aU = IU(UU);
-        this.triesDirect(aU) && this.endDirectTry(aU);
-        const cU = this.stored();
-        if ((0, EU.f)(aU) && "cloudflare" === (null === cU || void 0 === cU ? void 0 : cU.route) && cU.until - this.deps.now() <= rU && this.deps.storage.removeItem(lU), !this.deps.enabled || !(0, EU.j)(aU)) return null;
-        const XU = (0, EU.c)(aU),
-          dU = this.probeHost(XU, 4e3);
+      async afterEarlySilence(CC, FC) {
+        const zC = bC(CC);
+        this.triesDirect(zC) && this.endDirectTry(zC);
+        const wC = this.stored();
+        if ((0, IC.o)(zC) && "cloudflare" === (null === wC || void 0 === wC ? void 0 : wC.route) && wC.until - this.deps.now() <= UC && this.deps.storage.removeItem(aC), !this.deps.enabled || !(0, IC.q)(zC)) return null;
+        const cC = (0, IC.g)(zC),
+          gC = this.probeHost(cC, 4e3);
         if (await this.deps.silenceSwitchOff()) return null;
         const {
-          answer: HU
-        } = await dU;
-        return "ours" !== HU ? "none" === HU ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", pU), PU(UU, XU))
+          answer: yC
+        } = await gC;
+        return "ours" !== yC ? "none" === yC ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", FC), OC(CC, cC))
       }
-      afterCarried(UU) {
-        this.deps.report("game_server_route", "early_silence_carried", UU);
-        const pU = this.deps.now(),
-          aU = this.aliasHold(),
-          EU = null !== aU && aU.until - pU > TU ? aU : null;
+      afterCarried(CC) {
+        this.deps.report("game_server_route", "early_silence_carried", CC);
+        const FC = this.deps.now(),
+          zC = this.aliasHold(),
+          IC = null !== zC && zC.until - FC > SC ? zC : null;
         this.store({
-          ...null !== EU && void 0 !== EU ? EU : {
+          ...null !== IC && void 0 !== IC ? IC : {
             route: "cloudflare",
-            until: pU + rU
+            until: FC + UC
           },
           silent: !0
         })
@@ -138,269 +138,269 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(UU) {
-        const pU = 1e3 + 2e3 * this.deps.random();
-        return await this.wait(pU, UU)
+      async waitToRetry(CC) {
+        const FC = 1e3 + 2e3 * this.deps.random();
+        return await this.wait(FC, CC)
       }
-      async wait(UU, pU) {
-        return await this.deps.sleep(UU, pU).then((() => !0), (() => !1))
+      async wait(CC, FC) {
+        return await this.deps.sleep(CC, FC).then((() => !0), (() => !1))
       }
-      async waitForLeave(UU) {
-        return await this.wait(qU, UU)
+      async waitForLeave(CC) {
+        return await this.wait(VC, CC)
       }
-      afterAutoRetryJoined(UU) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", UU)
+      afterAutoRetryJoined(CC) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", CC)
       }
-      afterAutoRetryFailed(UU) {
+      afterAutoRetryFailed(CC) {
         if (!this.deps.enabled) return;
-        if (null === UU) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === CC) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: pU
-        } = UU;
-        void 0 === pU ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === pU.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", pU.code) : this.deps.report("game_server_route", `cf_retry_failed:${pU.at}`, pU.code)
+          joinFailure: FC
+        } = CC;
+        void 0 === FC ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === FC.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", FC.code) : this.deps.report("game_server_route", `cf_retry_failed:${FC.at}`, FC.code)
       }
-      afterMatchmade(UU) {
+      afterMatchmade(CC) {
         if (this.moved = null, !this.deps.enabled || null === this.aliasFailedAt) return;
-        const pU = (0, EU.f)(IU(UU));
-        this.deps.report("game_server_route", pU ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const FC = (0, IC.o)(bC(CC));
+        this.deps.report("game_server_route", FC ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => UU,
-          cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        this.deps.quickMove.country = cU;
-        const XU = IU(UU),
-          dU = this.silentTriesEnd(pU),
-          sU = this.checkDirectTry(pU, EU, dU);
-        return this.deps.enabled && this.checksJoinsTo(XU) ? await (0, HU.d)([sU, this.moveQuickly(pU, EU), this.checkSlowJoin(XU, pU, aU, EU, dU)]) : await sU
+      async checkStalledJoin(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => CC,
+          wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        this.deps.quickMove.country = wC;
+        const cC = bC(CC),
+          gC = this.silentTriesEnd(FC),
+          kC = this.checkDirectTry(FC, IC, gC);
+        return this.deps.enabled && this.checksJoinsTo(cC) ? await (0, yC.e)([kC, this.moveQuickly(FC, IC), this.checkSlowJoin(cC, FC, zC, IC, gC)]) : await kC
       }
-      async silentTriesEnd(UU) {
+      async silentTriesEnd(CC) {
         if (!this.holdsAlias()) return !1;
-        const pU = new Promise((pU => {
-          UU.addEventListener("abort", (() => {
-            pU(!1)
+        const FC = new Promise((FC => {
+          CC.addEventListener("abort", (() => {
+            FC(!1)
           }), {
             once: !0
           })
         }));
-        return await Promise.race([this.deps.silentTriesEnd(), pU])
+        return await Promise.race([this.deps.silentTriesEnd(), FC])
       }
-      async checkDirectTry(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.silentTriesEnd(UU);
-        if (!await aU) return null;
-        for (; this.holdsAlias() && !UU.aborted;) {
-          const aU = new sU.d(UU),
-            EU = await Promise.race([this.deps.seatLegs.whenSlow(aU.signal).then((() => "blocked")), this.deps.silentRooms.whenSlow(aU.signal).then((() => "silent_room"))]);
-          if (aU.controller.abort(), aU.unfollow(), UU.aborted) return null;
-          const cU = IU(pU());
-          if (this.triesDirect(cU) && ("blocked" === EU || "trying" === this.directTryOf(cU))) return "silent_room" === EU && this.deps.report("game_server_route", "direct_try_silent_room", 0), this.endDirectTry(cU, "silent_room" === EU), EU;
-          await this.deps.sleep(1e3, UU).catch((() => {}))
+      async checkDirectTry(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.silentTriesEnd(CC);
+        if (!await zC) return null;
+        for (; this.holdsAlias() && !CC.aborted;) {
+          const zC = new kC.b(CC),
+            IC = await Promise.race([this.deps.seatLegs.whenSlow(zC.signal).then((() => "blocked")), this.deps.silentRooms.whenSlow(zC.signal).then((() => "silent_room"))]);
+          if (zC.controller.abort(), zC.unfollow(), CC.aborted) return null;
+          const wC = bC(FC());
+          if (this.triesDirect(wC) && ("blocked" === IC || "trying" === this.directTryOf(wC))) return "silent_room" === IC && this.deps.report("game_server_route", "direct_try_silent_room", 0), this.endDirectTry(wC, "silent_room" === IC), IC;
+          await this.deps.sleep(1e3, CC).catch((() => {}))
         }
         return null
       }
-      async checkSlowJoin(UU, pU, aU, EU, cU) {
-        const XU = this.triesDirect(UU);
-        if (!await this.deps.seatLegs.whenSlow(pU)) return null;
-        if (XU && this.triesDirect(UU) && await cU) return null;
-        if (this.triesDirect(UU)) return IU(EU()) !== UU ? null : (this.endDirectTry(UU), "blocked");
-        const dU = this.deps.seatLegs.answered,
-          HU = await this.check(UU);
-        return aU() ? this.settle(UU, HU) ? "blocked" : "reported" : "blocked" !== HU.outcome || pU.aborted || this.deps.seatLegs.answered !== dU ? null : (this.settle(UU, HU), "blocked")
+      async checkSlowJoin(CC, FC, zC, IC, wC) {
+        const cC = this.triesDirect(CC);
+        if (!await this.deps.seatLegs.whenSlow(FC)) return null;
+        if (cC && this.triesDirect(CC) && await wC) return null;
+        if (this.triesDirect(CC)) return bC(IC()) !== CC ? null : (this.endDirectTry(CC), "blocked");
+        const gC = this.deps.seatLegs.answered,
+          yC = await this.check(CC);
+        return zC() ? this.settle(CC, yC) ? "blocked" : "reported" : "blocked" !== yC.outcome || FC.aborted || this.deps.seatLegs.answered !== gC ? null : (this.settle(CC, yC), "blocked")
       }
-      async moveQuickly(UU, pU) {
-        const aU = this.deps.now(),
-          EU = await this.deps.quickMove.silentAddress((() => {
-            const UU = IU(pU());
-            return !this.quickMovesOver && this.checksJoinsTo(UU) ? UU : null
-          }), UU);
-        if (null === EU) return null;
-        if (this.triesDirect(EU.host)) return this.endDirectTry(EU.host), "moved";
-        const cU = this.deps.now();
-        this.deps.report("game_server_route", "quick_cf", cU - aU);
-        const XU = {
-          placedAt: aU,
-          until: cU + TU,
+      async moveQuickly(CC, FC) {
+        const zC = this.deps.now(),
+          IC = await this.deps.quickMove.silentAddress((() => {
+            const CC = bC(FC());
+            return !this.quickMovesOver && this.checksJoinsTo(CC) ? CC : null
+          }), CC);
+        if (null === IC) return null;
+        if (this.triesDirect(IC.host)) return this.endDirectTry(IC.host), "moved";
+        const wC = this.deps.now();
+        this.deps.report("game_server_route", "quick_cf", wC - zC);
+        const cC = {
+          placedAt: zC,
+          until: wC + SC,
           ownAnswered: !1
         };
-        return this.moved = XU, null === this.aliasHold() && this.store({
+        return this.moved = cC, null === this.aliasHold() && this.store({
           route: "cloudflare",
-          until: XU.until
-        }), this.settleMove(XU, EU), "moved"
+          until: cC.until
+        }), this.settleMove(cC, IC), "moved"
       }
-      async settleMove(UU, pU) {
+      async settleMove(CC, FC) {
         let {
-          host: aU,
-          later: EU,
-          aliasMs: cU
-        } = pU;
-        const XU = await EU;
-        if ("unknown" === XU) return;
-        const dU = this.stored(),
-          HU = (null === dU || void 0 === dU ? void 0 : dU.until) === UU.until ? dU : null;
-        if ("answered" === XU) return UU.ownAnswered = !0, this.quickMovesOver = !0, this.deps.report("game_server_route", "quick_own_late", this.deps.now() - UU.placedAt), void(null !== HU && this.deps.storage.removeItem(lU));
-        this.reportBlocked(aU, cU), null !== HU && this.store({
-          ...HU,
-          until: this.deps.now() + CU
+          host: zC,
+          later: IC,
+          aliasMs: wC
+        } = FC;
+        const cC = await IC;
+        if ("unknown" === cC) return;
+        const gC = this.stored(),
+          yC = (null === gC || void 0 === gC ? void 0 : gC.until) === CC.until ? gC : null;
+        if ("answered" === cC) return CC.ownAnswered = !0, this.quickMovesOver = !0, this.deps.report("game_server_route", "quick_own_late", this.deps.now() - CC.placedAt), void(null !== yC && this.deps.storage.removeItem(aC));
+        this.reportBlocked(zC, wC), null !== yC && this.store({
+          ...yC,
+          until: this.deps.now() + fC
         })
       }
       movedWrongly() {
-        var UU;
-        return !0 === (null === (UU = this.moved) || void 0 === UU ? void 0 : UU.ownAnswered) && null === this.aliasHold()
+        var CC;
+        return !0 === (null === (CC = this.moved) || void 0 === CC ? void 0 : CC.ownAnswered) && null === this.aliasHold()
       }
-      afterAliasJoinLeft(UU) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", UU)
+      afterAliasJoinLeft(CC) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", CC)
       }
-      afterJoined(UU) {
+      afterJoined(CC) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const pU = IU(UU),
-          aU = (0, EU.f)(pU);
-        if (!aU && !(0, EU.j)(pU)) return;
-        aU ? (this.deps.report("game_server_route", "cf_join", 0), null !== this.moved && this.deps.report("game_server_route", "quick_cf_joined", this.deps.now() - this.moved.placedAt)) : this.triesDirect(pU) && this.deps.report("game_server_route", "direct_try_joined", 0), this.moved = null;
-        const cU = aU || this.deps.random() < .01,
-          XU = this.deps.sampledPage && !this.directRttTimed;
-        if (!cU && !XU) return;
+        const FC = bC(CC),
+          zC = (0, IC.o)(FC);
+        if (!zC && !(0, IC.q)(FC)) return;
+        zC ? (this.deps.report("game_server_route", "cf_join", 0), null !== this.moved && this.deps.report("game_server_route", "quick_cf_joined", this.deps.now() - this.moved.placedAt)) : this.triesDirect(FC) && this.deps.report("game_server_route", "direct_try_joined", 0), this.moved = null;
+        const wC = zC || this.deps.random() < .01,
+          cC = this.deps.sampledPage && !this.directRttTimed;
+        if (!wC && !cC) return;
         this.directRttTimed = !0;
-        const dU = aU ? (0, EU.e)(pU) : pU;
+        const gC = zC ? (0, IC.k)(FC) : FC;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(dU, "direct", "direct_failed"), cU && await this.reportRtt((0, EU.c)(dU), "cf", "cf_failed")
+          await this.reportRtt(gC, "direct", "direct_failed"), wC && await this.reportRtt((0, IC.g)(gC), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(UU, pU, aU) {
-        var cU;
+      async afterAliasJoinFailed(CC, FC, zC) {
+        var wC;
         let {
-          gameServerUnreachable: XU,
-          joinFailure: dU
-        } = pU;
-        if (void 0 === dU) return null;
-        if ("refused" === dU.at) return this.deps.report("game_server_route", "cf_join_refused", dU.code), null;
-        if (this.deps.report("game_server_route", `cf_join_failed:${dU.at}`, dU.code), null !== aU && this.deps.report("game_server_route", "cf_failed_since_route", aU), this.aliasFailedAt = this.deps.now(), void 0 === XU) return null;
-        const HU = !this.movedWrongly() && "cloudflare" === (null === (cU = this.stored()) || void 0 === cU ? void 0 : cU.route) && "ours" === (await this.probeHost(UU)).answer;
-        return this.movedWrongly() ? WU.has(dU.at) ? null : "retry" : HU ? ("seat_lost" === dU.at && this.checkDirect((0, EU.e)(UU)), "cloudflare" === this.heldRoute() && fU.has(dU.at) ? "retry" : null) : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
+          gameServerUnreachable: cC,
+          joinFailure: gC
+        } = FC;
+        if (void 0 === gC) return null;
+        if ("refused" === gC.at) return this.deps.report("game_server_route", "cf_join_refused", gC.code), null;
+        if (this.deps.report("game_server_route", `cf_join_failed:${gC.at}`, gC.code), null !== zC && this.deps.report("game_server_route", "cf_failed_since_route", zC), this.aliasFailedAt = this.deps.now(), void 0 === cC) return null;
+        const yC = !this.movedWrongly() && "cloudflare" === (null === (wC = this.stored()) || void 0 === wC ? void 0 : wC.route) && "ours" === (await this.probeHost(CC)).answer;
+        return this.movedWrongly() ? WC.has(gC.at) ? null : "retry" : yC ? ("seat_lost" === gC.at && this.checkDirect((0, IC.k)(CC)), "cloudflare" === this.heldRoute() && PC.has(gC.at) ? "retry" : null) : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null)
       }
-      async checkDirect(UU) {
-        const pU = this.directTryOf(UU);
-        if ("unchecked" !== pU && "silent" !== pU) return;
+      async checkDirect(CC) {
+        const FC = this.directTryOf(CC);
+        if ("unchecked" !== FC && "silent" !== FC) return;
         const {
-          answer: aU,
-          ms: EU
-        } = await this.probeHost(UU, 4e3);
-        if (this.directTryOf(UU) !== pU) return;
-        const cU = "ours" === aU;
-        this.recordDirectTry(UU, cU ? "silent" === pU ? "trying_again" : "trying" : "spent"), cU && this.deps.report("game_server_route", "direct_try", EU)
+          answer: zC,
+          ms: IC
+        } = await this.probeHost(CC, 4e3);
+        if (this.directTryOf(CC) !== FC) return;
+        const wC = "ours" === zC;
+        this.recordDirectTry(CC, wC ? "silent" === FC ? "trying_again" : "trying" : "spent"), wC && this.deps.report("game_server_route", "direct_try", IC)
       }
-      triesDirect(UU) {
-        const pU = this.directTryOf(UU);
-        return this.deps.enabled && ("trying" === pU || "trying_again" === pU)
+      triesDirect(CC) {
+        const FC = this.directTryOf(CC);
+        return this.deps.enabled && ("trying" === FC || "trying_again" === FC)
       }
-      directTryOf(UU) {
-        var pU, aU;
-        const EU = this.aliasHold();
-        return null === EU || !0 === EU.silent ? null : null !== (pU = null === (aU = EU.directTries) || void 0 === aU ? void 0 : aU[FU(UU)]) && void 0 !== pU ? pU : "unchecked"
+      directTryOf(CC) {
+        var FC, zC;
+        const IC = this.aliasHold();
+        return null === IC || !0 === IC.silent ? null : null !== (FC = null === (zC = IC.directTries) || void 0 === zC ? void 0 : zC[RC(CC)]) && void 0 !== FC ? FC : "unchecked"
       }
-      endDirectTry(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.recordDirectTry(UU, pU ? "silent" : "spent"), this.deps.report("game_server_route", "direct_try_failed", 0)
+      endDirectTry(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.recordDirectTry(CC, FC ? "silent" : "spent"), this.deps.report("game_server_route", "direct_try_failed", 0)
       }
-      recordDirectTry(UU, pU) {
-        const aU = this.aliasHold();
-        null !== aU && this.store({
-          ...aU,
+      recordDirectTry(CC, FC) {
+        const zC = this.aliasHold();
+        null !== zC && this.store({
+          ...zC,
           directTries: {
-            ...aU.directTries,
-            [FU(UU)]: pU
+            ...zC.directTries,
+            [RC(CC)]: FC
           }
         })
       }
-      checksJoinsTo(UU) {
-        return (0, EU.j)(UU) && "direct" !== this.heldRoute()
+      checksJoinsTo(CC) {
+        return (0, IC.q)(CC) && "direct" !== this.heldRoute()
       }
-      settle(UU, pU) {
+      settle(CC, FC) {
         let {
-          outcome: aU,
-          cfMs: EU
-        } = pU;
-        return "blocked" !== aU ? (this.deps.report("game_server_route", aU, EU), !1) : (this.reportBlocked(UU, EU), this.store({
+          outcome: zC,
+          cfMs: IC
+        } = FC;
+        return "blocked" !== zC ? (this.deps.report("game_server_route", zC, IC), !1) : (this.reportBlocked(CC, IC), this.store({
           route: "cloudflare",
-          until: this.deps.now() + CU
+          until: this.deps.now() + fC
         }), !0)
       }
-      reportBlocked(UU, pU) {
-        this.deps.report("game_server_route", "blocked", pU), this.deps.quickMove.isOn() && this.deps.report("game_server_route", "blocked_server", (0, VU.b)(UU) >>> 1)
+      reportBlocked(CC, FC) {
+        this.deps.report("game_server_route", "blocked", FC), this.deps.quickMove.isOn() && this.deps.report("game_server_route", "blocked_server", (0, tC.d)(CC) >>> 1)
       }
-      async check(UU) {
-        const pU = this.probeHost((0, EU.c)(UU));
-        if ("none" !== (await this.probeHost(UU)).answer) return {
+      async check(CC) {
+        const FC = this.probeHost((0, IC.g)(CC));
+        if ("none" !== (await this.probeHost(CC)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: aU,
-          ms: cU
-        } = await pU;
-        return "ours" !== aU && "ipv6Refused" !== aU ? {
+          answer: zC,
+          ms: wC
+        } = await FC;
+        return "ours" !== zC && "ipv6Refused" !== zC ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(UU)).answer ? {
+        } : "none" !== (await this.probeHost(CC)).answer ? {
           outcome: "direct_reachable",
-          cfMs: cU
+          cfMs: wC
         } : {
-          outcome: "ipv6Refused" === aU ? "blocked_ipv6" : "blocked",
-          cfMs: cU
+          outcome: "ipv6Refused" === zC ? "blocked_ipv6" : "blocked",
+          cfMs: wC
         }
       }
-      async reportRtt(UU, pU, aU) {
-        const EU = "ours" === (await this.probeHost(UU)).answer ? await this.probeHost(UU) : null;
-        "ours" === (null === EU || void 0 === EU ? void 0 : EU.answer) ? this.deps.report("game_server_rtt", pU, EU.ms): this.deps.report("game_server_rtt", aU, 0)
+      async reportRtt(CC, FC, zC) {
+        const IC = "ours" === (await this.probeHost(CC)).answer ? await this.probeHost(CC) : null;
+        "ours" === (null === IC || void 0 === IC ? void 0 : IC.answer) ? this.deps.report("game_server_rtt", FC, IC.ms): this.deps.report("game_server_rtt", zC, 0)
       }
-      probeHost(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
-        return this.deps.probe((0, bU.h)(UU), pU)
+      probeHost(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
+        return this.deps.probe((0, JC.h)(CC), FC)
       }
       stored() {
-        return RU(this.deps.storage.getItem(lU))
+        return HC(this.deps.storage.getItem(aC))
       }
       heldRoute() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.hold()) || void 0 === pU ? void 0 : pU.route) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.hold()) || void 0 === FC ? void 0 : FC.route) && void 0 !== CC ? CC : null
       }
       aliasHold() {
-        const UU = this.hold();
-        return "cloudflare" === (null === UU || void 0 === UU ? void 0 : UU.route) ? UU : null
+        const CC = this.hold();
+        return "cloudflare" === (null === CC || void 0 === CC ? void 0 : CC.route) ? CC : null
       }
       hold() {
-        const UU = this.stored();
-        return null !== UU && UU.until > this.deps.now() ? UU : null
+        const CC = this.stored();
+        return null !== CC && CC.until > this.deps.now() ? CC : null
       }
-      store(UU) {
-        this.deps.storage.setItem(lU, UU)
+      store(CC) {
+        this.deps.storage.setItem(aC, CC)
       }
     }({
-      storage: XU.g,
-      silenceSwitchOff: () => (0, KU.c)(cU.i, {
+      storage: cC.k,
+      silenceSwitchOff: () => (0, iC.b)(wC.l, {
         maxAgeMs: 0,
         timeoutMs: 4e3
       }),
-      silentTriesEnd: async () => !1 === await (0, KU.B)(cU.wb, {
+      silentTriesEnd: async () => !1 === await (0, iC.v)(wC.Cb, {
         maxAgeMs: 3e4
       }),
-      probe: bU.d,
-      report: nU.N,
-      sampledPage: MU.e,
-      enabled: !(0, dU.isDiscordClient)(),
+      probe: JC.d,
+      report: MC.V,
+      sampledPage: NC.d,
+      enabled: !(0, gC.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: UU => new Promise((pU => {
-        setTimeout(pU, UU)
+      delay: CC => new Promise((FC => {
+        setTimeout(FC, CC)
       })),
-      sleep: hU.b,
-      seatLegs: AU.L,
-      silentRooms: AU.I,
-      quickMove: (0, DU.i)()
+      sleep: GC.e,
+      seatLegs: nC.F,
+      silentRooms: nC.D,
+      quickMove: (0, vC.d)()
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

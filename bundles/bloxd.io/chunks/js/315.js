@@ -1,42 +1,42 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  45232: (UU, pU, aU) => {
-    function EU(UU) {
-      return `hidden ${UU.changes} changes, ${Math.round(UU.hiddenMs)} ms`
+  44983: (CC, FC, zC) => {
+    function IC(CC) {
+      return `hidden ${CC.changes} changes, ${Math.round(CC.hiddenMs)} ms`
     }
-    aU.d(pU, {
-      c: () => cU,
-      f: () => EU
+    zC.d(FC, {
+      b: () => wC,
+      f: () => IC
     });
-    class cU {
+    class wC {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(UU) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = UU : this.hiddenSinceMs >= 0 && (this.hiddenMs += UU - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(CC) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = CC : this.hiddenSinceMs >= 0 && (this.hiddenMs += CC - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(UU) {
+      totals(CC) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? UU - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? CC - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  45239: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => MU,
-      g: () => nU,
-      h: () => DU,
-      k: () => vU,
-      m: () => sU,
-      p: () => hU,
-      q: () => HU
+  44992: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => NC,
+      d: () => MC,
+      h: () => vC,
+      l: () => pC,
+      m: () => kC,
+      p: () => GC,
+      r: () => yC
     });
-    var EU = aU(2387),
-      cU = aU(31);
-    const XU = {
+    var IC = zC(2370),
+      wC = zC(37);
+    const cC = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -49,423 +49,423 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function dU() {
-      return (0, EU.m)("frame")
+    function gC() {
+      return (0, IC.o)("frame")
     }
 
-    function HU(UU, pU) {
-      if (!dU()) return pU();
-      const aU = performance.now();
+    function yC(CC, FC) {
+      if (!gC()) return FC();
+      const zC = performance.now();
       try {
-        return pU()
+        return FC()
       } finally {
-        const pU = performance.now() - aU;
-        XU[UU] += pU, XU.maxMs = Math.max(XU.maxMs, pU)
+        const FC = performance.now() - zC;
+        cC[CC] += FC, cC.maxMs = Math.max(cC.maxMs, FC)
       }
     }
 
-    function sU(UU) {
-      dU() && (UU ? XU.modelPageDraws++ : XU.pageDraws++)
+    function kC(CC) {
+      gC() && (CC ? cC.modelPageDraws++ : cC.pageDraws++)
     }
 
-    function hU() {
-      dU() && XU.workerDraws++
+    function GC() {
+      gC() && cC.workerDraws++
     }
 
-    function DU() {
-      dU() && XU.workerAskedMs < 0 && (XU.workerAskedMs = performance.now())
+    function vC() {
+      gC() && cC.workerAskedMs < 0 && (cC.workerAskedMs = performance.now())
     }
 
-    function vU() {
-      dU() && XU.workerStartedMs < 0 && (XU.workerStartedMs = performance.now())
+    function pC() {
+      gC() && cC.workerStartedMs < 0 && (cC.workerStartedMs = performance.now())
     }
-    let AU = null;
+    let nC = null;
 
-    function nU() {
-      return AU
+    function MC() {
+      return nC
     }
 
-    function MU() {
+    function NC() {
       return {
-        ...XU
+        ...cC
       }
     }
-    cU.n.subscribe("gameJoined", (() => {
-      dU() && (XU.maxMs = 0, AU = {
-        atJoin: MU(),
+    wC.k.subscribe("gameJoined", (() => {
+      gC() && (cC.maxMs = 0, nC = {
+        atJoin: NC(),
         joinedMs: performance.now()
       })
     }))
   },
-  45215: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => gU,
-      d: () => mU,
-      g: () => NU,
-      k: () => uU,
-      o: () => oU,
-      q: () => xU,
-      s: () => zU,
-      w: () => YU
+  44978: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => YC,
+      h: () => rC,
+      l: () => qC,
+      n: () => DC,
+      p: () => KC,
+      q: () => ZC,
+      r: () => EC,
+      t: () => uC
     });
-    var EU = aU(851),
-      cU = aU(106);
-    const XU = new(aU(42577).b)(new URL(aU.p + aU.u(2), aU.b), {
+    var IC = zC(895),
+      wC = zC(119);
+    const cC = new(zC(42332).c)(new URL(zC.p + zC.u(2), zC.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    async function dU() {
-      return await XU.ready(), XU.start()
+    async function gC() {
+      return await cC.ready(), cC.start()
     }
-    var HU = aU(45223),
-      sU = aU(1182),
-      hU = aU(3244),
-      DU = aU(45237),
-      vU = aU(45239);
-    const AU = 1e4,
-      nU = 3e4,
-      MU = 2e3,
-      KU = 1e4;
-    let VU = null,
-      bU = null,
-      CU = null,
-      rU = 0,
-      TU = !1,
-      fU = 0,
-      WU = null,
-      qU = -1;
-    const lU = new Map;
-    let RU = null;
-    const FU = new Map,
-      PU = new Map,
-      IU = new Map,
-      ZU = new Map;
+    var yC = zC(44981),
+      kC = zC(1229),
+      GC = zC(3234),
+      vC = zC(44986),
+      pC = zC(44992);
+    const nC = 1e4,
+      MC = 3e4,
+      NC = 2e3,
+      iC = 1e4;
+    let tC = null,
+      JC = null,
+      fC = null,
+      UC = 0,
+      SC = !1,
+      PC = 0,
+      WC = null,
+      VC = -1;
+    const aC = new Map;
+    let HC = null;
+    const RC = new Map,
+      OC = new Map,
+      bC = new Map,
+      xC = new Map;
 
-    function xU(UU) {
-      const pU = new Promise(((pU, aU) => {
-        const EU = new Image;
-        EU.crossOrigin = "anonymous", EU.fetchPriority = "high", EU.onload = () => {
-          pU(EU)
-        }, EU.onerror = () => {
-          aU(new Error(`A block icon's texture did not load: ${UU.slice(0,100)}`))
-        }, EU.src = UU
+    function ZC(CC) {
+      const FC = new Promise(((FC, zC) => {
+        const IC = new Image;
+        IC.crossOrigin = "anonymous", IC.fetchPriority = "high", IC.onload = () => {
+          FC(IC)
+        }, IC.onerror = () => {
+          zC(new Error(`A block icon's texture did not load: ${CC.slice(0,100)}`))
+        }, IC.src = CC
       }));
-      return (0, hU.e)(pU)
+      return (0, GC.h)(FC)
     }
 
-    function zU(UU) {
-      let pU = ZU.get(UU);
-      if (void 0 === pU) {
-        pU = (0, sU.l)(xU(UU), KU, "the block atlas sheet timed out"), ZU.set(UU, pU);
-        const aU = () => {
-          ZU.delete(UU)
+    function EC(CC) {
+      let FC = xC.get(CC);
+      if (void 0 === FC) {
+        FC = (0, kC.p)(ZC(CC), iC, "the block atlas sheet timed out"), xC.set(CC, FC);
+        const zC = () => {
+          xC.delete(CC)
         };
-        pU.then(aU, aU)
+        FC.then(zC, zC)
       }
-      return pU
+      return FC
     }
 
-    function BU(UU) {
-      var pU, aU;
-      TU || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${UU}`), TU = !0, null === (pU = VU) || void 0 === pU || pU.terminate(), VU = null, bU = null, FU.clear(), IU.clear(), PU.clear();
+    function QC(CC) {
+      var FC, zC;
+      SC || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${CC}`), SC = !0, null === (FC = tC) || void 0 === FC || FC.terminate(), tC = null, JC = null, RC.clear(), bC.clear(), OC.clear();
       for (const {
-          answer: EU
+          answer: IC
         }
-        of lU.values()) EU(null);
-      lU.clear(), null === (aU = RU) || void 0 === aU || aU()
+        of aC.values()) IC(null);
+      aC.clear(), null === (zC = HC) || void 0 === zC || zC()
     }
 
-    function uU() {
-      return null !== bU
+    function DC() {
+      return null !== JC
     }
 
-    function YU() {
-      return (0, vU.h)(), CU ??= LU(), CU
+    function uC() {
+      return (0, pC.h)(), fC ??= dC(), fC
     }
 
-    function NU() {
-      return TU ? {
+    function qC() {
+      return SC ? {
         worker: "stopped",
-        workerStartMs: qU
-      } : null !== bU ? {
+        workerStartMs: VC
+      } : null !== JC ? {
         worker: "started",
-        workerStartMs: qU
-      } : null !== WU ? {
+        workerStartMs: VC
+      } : null !== WC ? {
         worker: "starting",
-        workerStartMs: performance.now() - WU
+        workerStartMs: performance.now() - WC
       } : {
         worker: "none",
-        workerStartMs: qU
+        workerStartMs: VC
       }
     }
-    async function LU() {
+    async function dC() {
       if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-      if ("page" === EU.b.ios_icon_worker_v1 && (0, cU.isWebKit)()) return;
-      const UU = performance.now();
-      WU = UU;
+      if ("page" === IC.d.ios_icon_worker_v1 && (0, wC.isWebKit)()) return;
+      const CC = performance.now();
+      WC = CC;
       try {
-        VU = await dU()
-      } catch (hU) {
-        return void BU(`did not start (${String(hU)})`)
+        tC = await gC()
+      } catch (GC) {
+        return void QC(`did not start (${String(GC)})`)
       }
-      let pU = () => {};
-      const aU = new Promise((UU => {
-        pU = UU
+      let FC = () => {};
+      const zC = new Promise((CC => {
+        FC = CC
       }));
-      VU.onmessage = aU => {
+      tC.onmessage = zC => {
         let {
-          data: EU
-        } = aU;
-        if ("started" === EU.type) bU = VU, qU = performance.now() - UU, (0, vU.k)(), pU();
-        else if ("failed" === EU.type) BU(`failed a draw (${EU.message})`);
+          data: IC
+        } = zC;
+        if ("started" === IC.type) JC = tC, VC = performance.now() - CC, (0, pC.l)(), FC();
+        else if ("failed" === IC.type) QC(`failed a draw (${IC.message})`);
         else {
-          var cU;
-          const UU = lU.get(EU.id);
-          UU && (UU.icon && ((0, HU.c)(EU.id), (0, vU.p)()), UU.answer(EU), lU.delete(EU.id)), null === (cU = RU) || void 0 === cU || cU()
+          var wC;
+          const CC = aC.get(IC.id);
+          CC && (CC.icon && ((0, yC.g)(IC.id), (0, pC.p)()), CC.answer(IC), aC.delete(IC.id)), null === (wC = HC) || void 0 === wC || wC()
         }
-      }, VU.onerror = UU => {
-        UU.preventDefault(), BU(`stopped (${UU.message||"its script did not load or run"})`), pU()
+      }, tC.onerror = CC => {
+        CC.preventDefault(), QC(`stopped (${CC.message||"its script did not load or run"})`), FC()
       };
-      const XU = `did not start in ${nU/1e3} s`;
-      await (0, sU.l)(aU, nU, XU).catch((() => {
-        BU(XU)
+      const cC = `did not start in ${MC/1e3} s`;
+      await (0, kC.p)(zC, MC, cC).catch((() => {
+        QC(cC)
       }))
     }
 
-    function GU() {
-      if (null !== RU || 0 === lU.size) return;
-      const UU = new Promise((UU => {
-          RU = UU
+    function hC() {
+      if (null !== HC || 0 === aC.size) return;
+      const CC = new Promise((CC => {
+          HC = CC
         })),
-        pU = `did not answer in ${AU/1e3} s`;
-      (0, sU.l)(UU, AU, pU).then((() => {
-        RU = null, GU()
+        FC = `did not answer in ${nC/1e3} s`;
+      (0, kC.p)(CC, nC, FC).then((() => {
+        HC = null, hC()
       }), (() => {
-        RU = null, BU(pU)
+        HC = null, QC(FC)
       }))
     }
 
-    function SU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      UU.postMessage(pU, aU)
+    function TC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      CC.postMessage(FC, zC)
     }
 
-    function iU(UU, pU, aU) {
-      let EU = UU.get(pU);
-      return void 0 === EU && (EU = aU(), EU.catch((() => {
-        UU.get(pU) === EU && UU.delete(pU)
-      })), UU.set(pU, EU)), EU
+    function BC(CC, FC, zC) {
+      let IC = CC.get(FC);
+      return void 0 === IC && (IC = zC(), IC.catch((() => {
+        CC.get(FC) === IC && CC.delete(FC)
+      })), CC.set(FC, IC)), IC
     }
-    async function jU(UU, pU, aU) {
+    async function XC(CC, FC, zC) {
       try {
-        const EU = await createImageBitmap(pU);
-        SU(UU, aU(EU), [EU])
-      } catch (EU) {
-        BU(`could not take an image (${String(EU)})`)
+        const IC = await createImageBitmap(FC);
+        TC(CC, zC(IC), [IC])
+      } catch (IC) {
+        QC(`could not take an image (${String(IC)})`)
       }
     }
 
-    function eU(UU, pU) {
-      const aU = (0, DU.e)(pU);
-      return iU(FU, aU, (async () => {
-        if ("string" !== typeof pU) try {
-          return void await QU(UU, pU)
+    function mC(CC, FC) {
+      const zC = (0, vC.c)(FC);
+      return BC(RC, zC, (async () => {
+        if ("string" !== typeof FC) try {
+          return void await LC(CC, FC)
         } catch {}
-        const EU = await xU("string" === typeof pU ? pU : pU.fileUrl);
-        await jU(UU, EU, (UU => ({
+        const IC = await ZC("string" === typeof FC ? FC : FC.fileUrl);
+        await XC(CC, IC, (CC => ({
           type: "texture",
-          key: aU,
-          bitmap: UU
+          key: zC,
+          bitmap: CC
         })))
       }))
     }
 
-    function QU(UU, pU) {
+    function LC(CC, FC) {
       let {
-        sheetUrl: aU,
-        key: EU,
-        top: cU,
-        size: XU
-      } = pU, dU = IU.get(aU);
-      if (void 0 === dU) {
-        const pU = [];
-        dU = {
-          cells: pU,
-          sent: tU(UU, aU, pU)
-        }, IU.set(aU, dU)
+        sheetUrl: zC,
+        key: IC,
+        top: wC,
+        size: cC
+      } = FC, gC = bC.get(zC);
+      if (void 0 === gC) {
+        const FC = [];
+        gC = {
+          cells: FC,
+          sent: lC(CC, zC, FC)
+        }, bC.set(zC, gC)
       }
-      return dU.cells.push({
-        key: EU,
-        top: cU,
-        size: XU
-      }), dU.sent
+      return gC.cells.push({
+        key: IC,
+        top: wC,
+        size: cC
+      }), gC.sent
     }
-    async function tU(UU, pU, aU) {
+    async function lC(CC, FC, zC) {
       try {
-        const EU = await createImageBitmap(await zU(pU));
-        SU(UU, {
+        const IC = await createImageBitmap(await EC(FC));
+        TC(CC, {
           type: "sheet",
-          bitmap: EU,
-          cells: aU
-        }, [EU])
+          bitmap: IC,
+          cells: zC
+        }, [IC])
       } finally {
-        IU.delete(pU)
+        bC.delete(FC)
       }
     }
 
-    function JU(UU, pU, aU) {
-      return iU(PU, pU, (async () => {
+    function eC(CC, FC, zC) {
+      return BC(OC, FC, (async () => {
         const {
-          texture: EU,
-          ...cU
-        } = await aU();
-        await jU(UU, await xU(EU), (UU => ({
+          texture: IC,
+          ...wC
+        } = await zC();
+        await XC(CC, await ZC(IC), (CC => ({
           type: "model",
-          name: pU,
-          bitmap: UU,
-          geometry: cU
+          name: FC,
+          bitmap: CC,
+          geometry: wC
         })))
       }))
     }
-    async function yU(UU, pU) {
-      YU();
-      const aU = bU;
-      if (null === aU) return null;
-      if (await UU(aU), bU !== aU) return null;
-      const EU = await kU(aU, pU);
-      return "drawn" === (null === EU || void 0 === EU ? void 0 : EU.type) ? EU.url : null
+    async function sC(CC, FC) {
+      uC();
+      const zC = JC;
+      if (null === zC) return null;
+      if (await CC(zC), JC !== zC) return null;
+      const IC = await jC(zC, FC);
+      return "drawn" === (null === IC || void 0 === IC ? void 0 : IC.type) ? IC.url : null
     }
 
-    function kU(UU, pU, aU) {
-      const EU = ++fU;
-      return new Promise((cU => {
-        const XU = pU(EU);
-        lU.set(EU, {
-          icon: "draw" === XU.type || "drawModel" === XU.type,
-          answer: cU
-        }), SU(UU, XU, aU), GU()
+    function jC(CC, FC, zC) {
+      const IC = ++PC;
+      return new Promise((wC => {
+        const cC = FC(IC);
+        aC.set(IC, {
+          icon: "draw" === cC.type || "drawModel" === cC.type,
+          answer: wC
+        }), TC(CC, cC, zC), hC()
       }))
     }
-    async function oU(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const cU = YU();
-      if (TU) return "no_worker";
-      if (rU > 0) return "late";
-      let XU = !1;
-      const dU = (async () => {
-        var dU;
-        if (null === bU && await cU, null === bU || XU) return "no_worker";
-        const sU = UU.slice();
-        if ((0, HU.e)(), null !== EU) {
-          const UU = [...lU.values()].filter((UU => {
+    async function KC(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const wC = uC();
+      if (SC) return "no_worker";
+      if (UC > 0) return "late";
+      let cC = !1;
+      const gC = (async () => {
+        var gC;
+        if (null === JC && await wC, null === JC || cC) return "no_worker";
+        const kC = CC.slice();
+        if ((0, yC.j)(), null !== IC) {
+          const CC = [...aC.values()].filter((CC => {
             let {
-              icon: pU
-            } = UU;
-            return pU
+              icon: FC
+            } = CC;
+            return FC
           })).length;
-          EU.markSent(fU, UU, lU.size - UU)
+          IC.markSent(PC, CC, aC.size - CC)
         }
-        const hU = await kU(bU, (UU => ({
+        const GC = await jC(JC, (CC => ({
           type: "levels",
-          id: UU,
-          png: sU,
-          flipY: pU,
-          bleed: aU
-        })), [sU.buffer]);
-        return "levels" !== (null === hU || void 0 === hU ? void 0 : hU.type) ? "no_worker" : null !== (dU = hU.image) && void 0 !== dU ? dU : "unread"
+          id: CC,
+          png: kC,
+          flipY: FC,
+          bleed: zC
+        })), [kC.buffer]);
+        return "levels" !== (null === GC || void 0 === GC ? void 0 : GC.type) ? "no_worker" : null !== (gC = GC.image) && void 0 !== gC ? gC : "unread"
       })();
       try {
-        return await (0, sU.l)(dU, MU, `no levels in ${MU/1e3} s`)
-      } catch (hU) {
-        if (!(hU instanceof sU.f)) throw null === EU || void 0 === EU || EU.markUnsent(), hU;
-        XU = !0, rU++;
-        const UU = () => {
-          rU--
+        return await (0, kC.p)(gC, NC, `no levels in ${NC/1e3} s`)
+      } catch (GC) {
+        if (!(GC instanceof kC.i)) throw null === IC || void 0 === IC || IC.markUnsent(), GC;
+        cC = !0, UC++;
+        const CC = () => {
+          UC--
         };
-        return dU.then(UU, UU), "late"
+        return gC.then(CC, CC), "late"
       }
     }
 
-    function gU(UU, pU, aU) {
-      return yU((pU => Promise.all([UU.top, UU.left, UU.right].map((UU => eU(pU, UU))))), (EU => {
+    function YC(CC, FC, zC) {
+      return sC((FC => Promise.all([CC.top, CC.left, CC.right].map((CC => mC(FC, CC))))), (IC => {
         const {
-          top: cU,
-          left: XU,
-          right: dU,
-          itemType: HU
-        } = UU;
+          top: wC,
+          left: cC,
+          right: gC,
+          itemType: yC
+        } = CC;
         return {
           type: "draw",
-          id: EU,
-          top: (0, DU.e)(cU),
-          left: (0, DU.e)(XU),
-          right: (0, DU.e)(dU),
-          itemType: HU,
-          size: pU,
-          outlineWidth: aU
+          id: IC,
+          top: (0, vC.c)(wC),
+          left: (0, vC.c)(cC),
+          right: (0, vC.c)(gC),
+          itemType: yC,
+          size: FC,
+          outlineWidth: zC
         }
       }))
     }
 
-    function mU(UU, pU, aU, EU) {
-      return yU((aU => JU(aU, UU, pU)), (pU => ({
+    function rC(CC, FC, zC, IC) {
+      return sC((zC => eC(zC, CC, FC)), (FC => ({
         type: "drawModel",
-        id: pU,
-        name: UU,
-        size: aU,
-        outlineWidth: EU
+        id: FC,
+        name: CC,
+        size: zC,
+        outlineWidth: IC
       })))
     }
   },
-  45223: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => nU,
-      c: () => DU,
-      e: () => vU
+  44981: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => MC,
+      g: () => vC,
+      j: () => pC
     });
-    var EU = aU(1790),
-      cU = aU(45232);
-    const XU = -1,
-      dU = new Set;
-    let HU = null;
+    var IC = zC(1765),
+      wC = zC(44983);
+    const cC = -1,
+      gC = new Set;
+    let yC = null;
 
-    function sU(UU) {
+    function kC(CC) {
       let {
-        startTime: pU,
-        duration: aU
-      } = UU;
-      for (const EU of dU) EU.addLongTask(pU, pU + aU)
+        startTime: FC,
+        duration: zC
+      } = CC;
+      for (const IC of gC) IC.addLongTask(FC, FC + zC)
     }
 
-    function hU() {
-      for (const UU of dU) UU.noteVisibility()
+    function GC() {
+      for (const CC of gC) CC.noteVisibility()
     }
 
-    function DU(UU) {
-      for (const pU of dU) pU.addIconAnswered(UU)
+    function vC(CC) {
+      for (const FC of gC) FC.addIconAnswered(CC)
     }
 
-    function vU() {
-      for (const UU of dU) UU.addPictureSent()
+    function pC() {
+      for (const CC of gC) CC.addPictureSent()
     }
 
-    function AU() {
-      var UU;
-      dU.clear(), document.removeEventListener("visibilitychange", hU), null === (UU = HU) || void 0 === UU || UU.disconnect(), HU = null
+    function nC() {
+      var CC;
+      gC.clear(), document.removeEventListener("visibilitychange", GC), null === (CC = yC) || void 0 === CC || CC.disconnect(), yC = null
     }
-    class nU {
+    class MC {
       constructor() {
-        this.hidden = new cU.c, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === dU.size && (document.addEventListener("visibilitychange", hU), HU = (0, EU.g)("longtask", sU)), dU.add(this)
+        this.hidden = new wC.b, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === gC.size && (document.addEventListener("visibilitychange", GC), yC = (0, IC.i)("longtask", kC)), gC.add(this)
       }
-      markSent(UU, pU, aU) {
+      markSent(CC, FC, zC) {
         this.sent = {
           atMs: performance.now(),
-          lastId: UU,
-          iconsAhead: pU,
-          iconsAheadLeft: pU,
-          iconsAheadMs: XU,
+          lastId: CC,
+          iconsAhead: FC,
+          iconsAheadLeft: FC,
+          iconsAheadMs: cC,
           iconsDrawn: 0,
-          otherPictures: aU
+          otherPictures: zC
         }
       }
       markUnsent() {
@@ -477,85 +477,85 @@ export const modules = {
       addPictureSent() {
         null !== this.sent && this.sent.otherPictures++
       }
-      addIconAnswered(UU) {
-        null !== this.sent && (this.sent.iconsDrawn++, UU <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
+      addIconAnswered(CC) {
+        null !== this.sent && (this.sent.iconsDrawn++, CC <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
       }
-      addLongTask(UU, pU) {
-        this.stallMs += Math.max(pU - Math.max(UU, this.askedMs), 0)
+      addLongTask(CC, FC) {
+        this.stallMs += Math.max(FC - Math.max(CC, this.askedMs), 0)
       }
-      report(UU) {
-        var pU;
+      report(CC) {
+        var FC;
         let {
-          worker: aU,
-          workerStartMs: EU
-        } = UU;
-        null === (pU = HU) || void 0 === pU || pU.takeRecords().forEach(sU);
-        const cU = performance.now(),
-          dU = {
-            waitedMs: cU - this.askedMs,
-            hiddenMs: this.hidden.totals(cU).hiddenMs,
-            workerStartMs: EU,
-            ...this.sentNumbers(cU),
-            stallMs: null === HU ? XU : this.stallMs
+          worker: zC,
+          workerStartMs: IC
+        } = CC;
+        null === (FC = yC) || void 0 === FC || FC.takeRecords().forEach(kC);
+        const wC = performance.now(),
+          gC = {
+            waitedMs: wC - this.askedMs,
+            hiddenMs: this.hidden.totals(wC).hiddenMs,
+            workerStartMs: IC,
+            ...this.sentNumbers(wC),
+            stallMs: null === yC ? cC : this.stallMs
           };
-        AU();
-        const hU = {
-          worker: aU
+        nC();
+        const GC = {
+          worker: zC
         };
-        for (const [XU, HU] of Object.entries(dU)) hU[XU] = String(Math.round(HU));
-        return hU
+        for (const [cC, yC] of Object.entries(gC)) GC[cC] = String(Math.round(yC));
+        return GC
       }
-      sentNumbers(UU) {
+      sentNumbers(CC) {
         if (null === this.sent) return {
-          sentAfterMs: XU,
-          iconsAhead: XU,
-          iconsAheadMs: XU,
-          iconsDrawn: XU,
-          otherPictures: XU
+          sentAfterMs: cC,
+          iconsAhead: cC,
+          iconsAheadMs: cC,
+          iconsDrawn: cC,
+          otherPictures: cC
         };
         const {
-          atMs: pU,
-          iconsAhead: aU,
-          iconsAheadLeft: EU,
-          iconsAheadMs: cU,
-          iconsDrawn: dU,
-          otherPictures: HU
+          atMs: FC,
+          iconsAhead: zC,
+          iconsAheadLeft: IC,
+          iconsAheadMs: wC,
+          iconsDrawn: gC,
+          otherPictures: yC
         } = this.sent;
         return {
-          sentAfterMs: pU - this.askedMs,
-          iconsAhead: aU,
-          iconsAheadMs: EU > 0 ? UU - pU : cU,
-          iconsDrawn: dU,
-          otherPictures: HU
+          sentAfterMs: FC - this.askedMs,
+          iconsAhead: zC,
+          iconsAheadMs: IC > 0 ? CC - FC : wC,
+          iconsDrawn: gC,
+          otherPictures: yC
         }
       }
       end() {
-        dU.delete(this), 0 === dU.size && AU()
+        gC.delete(this), 0 === gC.size && nC()
       }
     }
   },
-  42577: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => cU
+  42332: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC
     });
-    const EU = {
-      wait: function(UU) {
-        return new Promise((pU => {
-          setTimeout(pU, UU)
+    const IC = {
+      wait: function(CC) {
+        return new Promise((FC => {
+          setTimeout(FC, CC)
         }))
       },
       stallMs: 2e4
     };
-    class cU {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EU;
-        this.url = UU, this.options = pU, this.timing = aU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+    class wC {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : IC;
+        this.url = CC, this.options = FC, this.timing = zC, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = CC
       }
       ready() {
         if (null === this.fetched) {
-          const UU = new AbortController;
-          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((pU => (this.fetchAbort === UU && (this.fetchAbort = null), pU)))
+          const CC = new AbortController;
+          this.fetchAbort = CC, this.fetched = this.fetchWithRetries(CC.signal).then((FC => (this.fetchAbort === CC && (this.fetchAbort = null), FC)))
         }
         return this.fetched
       }
@@ -571,51 +571,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(UU) {
-        for (let pU = 0;; pU++) {
-          const aU = new URL(this.url);
-          if (pU > 0 && aU.searchParams.set("cache-bust", `${Date.now()}-${pU}`), await this.fetchWhole(aU, UU)) return this.scriptUrl = aU, !0;
-          if (pU >= 3 || UU.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** pU), UU.aborted) return !1
+      async fetchWithRetries(CC) {
+        for (let FC = 0;; FC++) {
+          const zC = new URL(this.url);
+          if (FC > 0 && zC.searchParams.set("cache-bust", `${Date.now()}-${FC}`), await this.fetchWhole(zC, CC)) return this.scriptUrl = zC, !0;
+          if (FC >= 3 || CC.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** FC), CC.aborted) return !1
         }
       }
-      async fetchWhole(UU, pU) {
-        const aU = new AbortController;
-        let EU;
-        const cU = () => {
-            clearTimeout(EU), EU = setTimeout((() => {
-              aU.abort()
+      async fetchWhole(CC, FC) {
+        const zC = new AbortController;
+        let IC;
+        const wC = () => {
+            clearTimeout(IC), IC = setTimeout((() => {
+              zC.abort()
             }), this.timing.stallMs)
           },
-          XU = () => {
-            aU.abort()
+          cC = () => {
+            zC.abort()
           };
-        pU.addEventListener("abort", XU, {
+        FC.addEventListener("abort", cC, {
           once: !0
-        }), cU();
+        }), wC();
         try {
-          var dU;
-          const pU = await fetch(UU, {
-            signal: aU.signal
+          var gC;
+          const FC = await fetch(CC, {
+            signal: zC.signal
           });
-          if (!pU.ok) return !1;
-          const EU = null === (dU = pU.body) || void 0 === dU ? void 0 : dU.getReader();
-          if (!EU) return !1;
+          if (!FC.ok) return !1;
+          const IC = null === (gC = FC.body) || void 0 === gC ? void 0 : gC.getReader();
+          if (!IC) return !1;
           for (;;) {
             const {
-              done: UU
-            } = await EU.read();
-            if (UU) return !0;
-            cU()
+              done: CC
+            } = await IC.read();
+            if (CC) return !0;
+            wC()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(EU), pU.removeEventListener("abort", XU)
+          clearTimeout(IC), FC.removeEventListener("abort", cC)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

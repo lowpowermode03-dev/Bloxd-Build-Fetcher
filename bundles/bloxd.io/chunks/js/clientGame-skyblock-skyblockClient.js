@@ -1,163 +1,163 @@
 export const id = 33;
 export const ids = [33, 70];
 export const modules = {
-  67324: (UU, pU, aU) => {
-    var EU = {
-      "./combat_1.png": 67326,
-      "./dungeon_crumbling_crypt.png": 67328,
-      "./dungeon_frozen_hollow.png": 67335,
-      "./dungeon_wildwood_grove.png": 67343,
-      "./dungeons.png": 67351,
-      "./farming_1.png": 67358,
-      "./fishing_1.png": 67366,
-      "./hub.png": 67370,
-      "./island.png": 67378,
-      "./mining_1.png": 67383,
-      "./mining_1_bridge.png": 67389,
-      "./mining_1_gallery.png": 67394,
-      "./mining_1_hollow.png": 67401,
-      "./mining_1_village.png": 67410
+  66634: (CC, FC, zC) => {
+    var IC = {
+      "./combat_1.png": 66636,
+      "./dungeon_crumbling_crypt.png": 66642,
+      "./dungeon_frozen_hollow.png": 66644,
+      "./dungeon_wildwood_grove.png": 66650,
+      "./dungeons.png": 66654,
+      "./farming_1.png": 66656,
+      "./fishing_1.png": 66662,
+      "./hub.png": 66665,
+      "./island.png": 66670,
+      "./mining_1.png": 66676,
+      "./mining_1_bridge.png": 66678,
+      "./mining_1_gallery.png": 66684,
+      "./mining_1_hollow.png": 66690,
+      "./mining_1_village.png": 66694
     };
 
-    function cU(UU) {
-      var pU = XU(UU);
-      return aU(pU)
+    function wC(CC) {
+      var FC = cC(CC);
+      return zC(FC)
     }
 
-    function XU(UU) {
-      if (!aU.o(EU, UU)) {
-        var pU = new Error("Cannot find module '" + UU + "'");
-        throw pU.code = "MODULE_NOT_FOUND", pU
+    function cC(CC) {
+      if (!zC.o(IC, CC)) {
+        var FC = new Error("Cannot find module '" + CC + "'");
+        throw FC.code = "MODULE_NOT_FOUND", FC
       }
-      return EU[UU]
+      return IC[CC]
     }
-    cU.keys = function() {
-      return Object.keys(EU)
-    }, cU.resolve = XU, UU.exports = cU, cU.id = 67324
+    wC.keys = function() {
+      return Object.keys(IC)
+    }, wC.resolve = cC, CC.exports = wC, wC.id = 66634
   },
-  8711: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => VU,
-      d: () => bU
+  8761: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => tC,
+      h: () => JC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(76),
-      dU = aU(1609),
-      HU = aU(8716),
-      sU = aU(2716),
-      hU = aU(5093),
-      DU = aU(8721),
-      vU = aU(1455);
-    const AU = new WeakMap;
-    let nU = 0;
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(81),
+      gC = zC(1598),
+      yC = zC(8768),
+      kC = zC(2715),
+      GC = zC(5096),
+      vC = zC(8774),
+      pC = zC(1449);
+    const nC = new WeakMap;
+    let MC = 0;
 
-    function MU(UU) {
-      let pU = AU.get(UU);
-      return void 0 === pU && (pU = nU++, AU.set(UU, pU)), pU
+    function NC(CC) {
+      let FC = nC.get(CC);
+      return void 0 === FC && (FC = MC++, nC.set(CC, FC)), FC
     }
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        piece: pU
-      } = UU;
-      return "space" === pU.kind ? (0, vU.jsx)(vU.Fragment, {
-        children: pU.text
-      }) : (0, vU.jsx)("span", {
+        piece: FC
+      } = CC;
+      return "space" === FC.kind ? (0, pC.jsx)(pC.Fragment, {
+        children: FC.text
+      }) : (0, pC.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${pU.delayMs}ms`
+          "--word-delay": `${FC.delayMs}ms`
         },
-        children: (0, vU.jsx)(HU.e, {
-          text: "icon" === pU.kind ? `[[${pU.icon}]]` : pU.text
+        children: (0, pC.jsx)(yC.c, {
+          text: "icon" === FC.kind ? `[[${FC.icon}]]` : FC.text
         })
       })
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        display: pU
-      } = UU;
+        display: FC
+      } = CC;
       const {
-        selectedLanguage: aU
-      } = (0, dU.J)(), EU = (0, XU.useMemo)((() => (0, DU.b)((0, DU.d)(pU).plan.pieces)), [pU, aU.code]);
-      return (0, vU.jsxs)("div", {
-        className: cU()("Dialogue", {
-          DialogueAnimateIn: !1 !== pU.animateIn
+        selectedLanguage: zC
+      } = (0, gC.D)(), IC = (0, cC.useMemo)((() => (0, vC.b)((0, vC.d)(FC).plan.pieces)), [FC, zC.code]);
+      return (0, pC.jsxs)("div", {
+        className: wC()("Dialogue", {
+          DialogueAnimateIn: !1 !== FC.animateIn
         }),
-        children: [pU.speakerName && (0, vU.jsx)(sU.c, {
-          text: pU.speakerName,
+        children: [FC.speakerName && (0, pC.jsx)(kC.d, {
+          text: FC.speakerName,
           className: "DialogueSpeaker"
-        }), (0, vU.jsx)("p", {
+        }), (0, pC.jsx)("p", {
           className: "DialogueLine",
-          children: EU.map(((UU, pU) => 1 === UU.length && "space" === UU[0].kind ? UU[0].text : (0, vU.jsx)("span", {
+          children: IC.map(((CC, FC) => 1 === CC.length && "space" === CC[0].kind ? CC[0].text : (0, pC.jsx)("span", {
             className: "DialogueGlue",
-            children: UU.map(((UU, pU) => (0, vU.jsx)(KU, {
-              piece: UU
-            }, pU)))
-          }, pU)))
+            children: CC.map(((CC, FC) => (0, pC.jsx)(iC, {
+              piece: CC
+            }, FC)))
+          }, FC)))
         })]
       })
     }
-    const bU = (0, XU.memo)((function() {
-      const UU = (0, hU.h)("dialogue");
-      return (0, vU.jsx)("div", {
+    const JC = (0, cC.memo)((function() {
+      const CC = (0, GC.l)("dialogue");
+      return (0, pC.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: UU && (0, vU.jsx)(VU, {
-          display: UU
-        }, MU(UU))
+        children: CC && (0, pC.jsx)(tC, {
+          display: CC
+        }, NC(CC))
       })
     }))
   },
-  8716: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU
+  8768: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC
     });
-    var EU = aU(76),
-      cU = aU(467),
-      XU = aU(2926),
-      dU = aU(1455);
+    var IC = zC(81),
+      wC = zC(481),
+      cC = zC(2925),
+      gC = zC(1449);
 
-    function HU(UU) {
+    function yC(CC) {
       let {
-        text: pU
-      } = UU;
-      const aU = [];
-      let HU = "";
-      return (0, cU.Fc)(pU).forEach(((UU, pU) => {
-        if ("string" === typeof UU || !(0, XU.h)(UU.icon)) return void(HU += "string" === typeof UU ? UU : UU.icon);
-        const cU = Math.max(0, HU.trimEnd().search(/\S{1,12}$/));
-        aU.push((0, dU.jsxs)(EU.Fragment, {
-          children: [HU.slice(0, cU), (0, dU.jsxs)("span", {
+        text: FC
+      } = CC;
+      const zC = [];
+      let yC = "";
+      return (0, wC.Gc)(FC).forEach(((CC, FC) => {
+        if ("string" === typeof CC || !(0, cC.d)(CC.icon)) return void(yC += "string" === typeof CC ? CC : CC.icon);
+        const wC = Math.max(0, yC.trimEnd().search(/\S{1,12}$/));
+        zC.push((0, gC.jsxs)(IC.Fragment, {
+          children: [yC.slice(0, wC), (0, gC.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [HU.slice(cU), (0, dU.jsx)("span", {
+            children: [yC.slice(wC), (0, gC.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": UU.icon,
-              children: (0, dU.jsx)(XU.d, {
-                itemName: UU.icon,
+              "aria-label": CC.icon,
+              children: (0, gC.jsx)(cC.b, {
+                itemName: CC.icon,
                 amount: 0
               })
             })]
           })]
-        }, pU)), HU = ""
-      })), aU.push(HU), (0, dU.jsx)(dU.Fragment, {
-        children: aU
+        }, FC)), yC = ""
+      })), zC.push(yC), (0, gC.jsx)(gC.Fragment, {
+        children: zC
       })
     }
   },
-  67016: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => EU
+  66338: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => IC
     });
-    class EU {
-      constructor(UU, pU, aU) {
-        this.Ov = UU, this.beforeOpen = pU, this.afterClose = aU, this.open = !1, this.gM = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.gM && (this.open = !0, this.beforeOpen(this), this.emit())
+    class IC {
+      constructor(CC, FC, zC) {
+        this.sp = CC, this.beforeOpen = FC, this.afterClose = zC, this.open = !1, this.zi = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.zi && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -170,180 +170,180 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(UU) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(UU)
+      closePanel(CC) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(CC)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.gM = !0
+        this.open = !1, this.emit(), this.zi = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.gM || (this.snapshot = this.buildSnapshot(), this.Ov(this.snapshot))
+        this.zi || (this.snapshot = this.buildSnapshot(), this.sp(this.snapshot))
       }
     }
   },
-  66641: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      SkyblockEntityFacing: () => HU,
-      needsSkyblockEntityFacing: () => dU
+  65967: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      SkyblockEntityFacing: () => yC,
+      needsSkyblockEntityFacing: () => gC
     });
-    var EU = aU(447),
-      cU = aU(4816),
-      XU = aU(55280);
+    var IC = zC(462),
+      wC = zC(4830),
+      cC = zC(54923);
 
-    function dU(UU, pU) {
-      if (UU.metaInfo === EU.b || "Iron Guardian" === UU.type || "Gold Guardian" === UU.type) return !0;
-      if ("Pig" === UU.type) return "sitting" === UU.pose;
-      if ("Person" !== UU.meshKind || void 0 === UU.meshOpts) return !1;
-      let aU = null === pU || void 0 === pU ? void 0 : pU.get(UU.meshOpts);
-      if (void 0 === aU) {
-        var XU, dU;
-        const EU = (0, cU.f)(UU);
-        aU = !1, "pig_napoleon" === (null === EU || void 0 === EU || null === (XU = EU.opts.textures) || void 0 === XU ? void 0 : XU.head) ? aU = !0 : "npc_pig_head" === (null === EU || void 0 === EU || null === (dU = EU.opts.textures) || void 0 === dU ? void 0 : dU.head) && (aU = "sitting" === EU.opts.pose || "sitting"), pU && (pU.size >= 256 && pU.clear(), pU.set(UU.meshOpts, aU))
+    function gC(CC, FC) {
+      if (CC.metaInfo === IC.c || "Iron Guardian" === CC.type || "Gold Guardian" === CC.type) return !0;
+      if ("Pig" === CC.type) return "sitting" === CC.pose;
+      if ("Person" !== CC.meshKind || void 0 === CC.meshOpts) return !1;
+      let zC = null === FC || void 0 === FC ? void 0 : FC.get(CC.meshOpts);
+      if (void 0 === zC) {
+        var cC, gC;
+        const IC = (0, wC.g)(CC);
+        zC = !1, "pig_napoleon" === (null === IC || void 0 === IC || null === (cC = IC.opts.textures) || void 0 === cC ? void 0 : cC.head) ? zC = !0 : "npc_pig_head" === (null === IC || void 0 === IC || null === (gC = IC.opts.textures) || void 0 === gC ? void 0 : gC.head) && (zC = "sitting" === IC.opts.pose || "sitting"), FC && (FC.size >= 256 && FC.clear(), FC.set(CC.meshOpts, zC))
       }
-      return "sitting" === aU ? "sitting" === UU.pose : aU
-    }(0, XU.h)("skyblock", ((UU, pU) => {
-      pU.setFacingTolerance(dU(UU) ? 0 : null)
+      return "sitting" === zC ? "sitting" === CC.pose : zC
+    }(0, cC.h)("skyblock", ((CC, FC) => {
+      FC.setFacingTolerance(gC(CC) ? 0 : null)
     }));
-    class HU {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = UU, this.alsoVisit = pU, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = UU => {
-          var pU;
-          const aU = this.api.getEntityInfo(UU);
-          aU && (dU(aU, this.meshFacingCache) && (this.api.setFacingTolerance(UU, 0), this.nextFacing.add(UU)), null === (pU = this.alsoVisit) || void 0 === pU || pU.call(this, UU, aU))
+    class yC {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = CC, this.alsoVisit = FC, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = CC => {
+          var FC;
+          const zC = this.api.getEntityInfo(CC);
+          zC && (gC(zC, this.meshFacingCache) && (this.api.setFacingTolerance(CC, 0), this.nextFacing.add(CC)), null === (FC = this.alsoVisit) || void 0 === FC || FC.call(this, CC, zC))
         }
       }
-      rA() {
+      tn() {
         const {
-          api: UU
-        } = this, pU = this.nextFacing;
-        UU.forEachEntity(this.visit);
-        for (const aU of this.facing) pU.has(aU) || UU.setFacingTolerance(aU, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = pU
+          api: CC
+        } = this, FC = this.nextFacing;
+        CC.forEachEntity(this.visit);
+        for (const zC of this.facing) FC.has(zC) || CC.setFacingTolerance(zC, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = FC
       }
       dispose() {
-        for (const UU of this.facing) this.api.setFacingTolerance(UU, null);
+        for (const CC of this.facing) this.api.setFacingTolerance(CC, null);
         this.facing.clear(), this.meshFacingCache.clear()
       }
     }
   },
-  67319: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => Fs
+  66625: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => ak
     });
-    var EU = aU(46357);
-    const cU = "island";
-    var XU = aU(67302);
+    var IC = zC(46025);
+    const wC = "island";
+    var cC = zC(66605);
 
-    function dU(UU, pU, aU) {
-      const EU = "local" === pU,
-        dU = UU.background,
-        sU = pU => dU ? (0, XU.d)(pU[0] - UU.mapOrigin[0], pU[2] - UU.mapOrigin[2], dU.bounds) : [50, 50],
-        hU = (UU.insideDungeon ? [] : UU.landmarks).map((UU => {
-          var pU, EU;
+    function gC(CC, FC, zC) {
+      const IC = "local" === FC,
+        gC = CC.background,
+        kC = FC => gC ? (0, cC.e)(FC[0] - CC.mapOrigin[0], FC[2] - CC.mapOrigin[2], gC.bounds) : [50, 50],
+        GC = (CC.insideDungeon ? [] : CC.landmarks).map((CC => {
+          var FC, IC;
           return {
-            id: UU.id,
-            name: aU(UU.visited && UU.nameKey ? null !== (pU = UU.mapLabelKey) && void 0 !== pU ? pU : UU.nameKey : "skyblockGame:mapUnknown"),
-            icon: UU.visited && null !== (EU = UU.icon) && void 0 !== EU ? EU : "unknown",
-            visited: UU.visited,
+            id: CC.id,
+            name: zC(CC.visited && CC.nameKey ? null !== (FC = CC.mapLabelKey) && void 0 !== FC ? FC : CC.nameKey : "skyblockGame:mapUnknown"),
+            icon: CC.visited && null !== (IC = CC.icon) && void 0 !== IC ? IC : "unknown",
+            visited: CC.visited,
             current: !1,
-            position: sU(UU.position),
+            position: kC(CC.position),
             travelKind: "landmark",
-            travelId: UU.id
+            travelId: CC.id
           }
         })),
-        DU = UU.zones.map((pU => {
-          var EU;
+        vC = CC.zones.map((FC => {
+          var IC;
           return {
-            id: pU.id,
-            name: aU(pU.visited && pU.nameKey ? pU.nameKey : "skyblockGame:mapUnknown"),
-            icon: pU.visited && null !== (EU = pU.icon) && void 0 !== EU ? EU : "unknown",
-            visited: pU.visited,
-            current: pU.id === UU.zoneId,
-            position: pU.position,
-            thumbnail: pU.visited ? pU.id : void 0,
+            id: FC.id,
+            name: zC(FC.visited && FC.nameKey ? FC.nameKey : "skyblockGame:mapUnknown"),
+            icon: FC.visited && null !== (IC = FC.icon) && void 0 !== IC ? IC : "unknown",
+            visited: FC.visited,
+            current: FC.id === CC.zoneId,
+            position: FC.position,
+            thumbnail: FC.visited ? FC.id : void 0,
             travelKind: "zone",
-            travelId: pU.id
+            travelId: FC.id
           }
         })),
-        vU = UU.insideDungeon || !dU ? [] : UU.portals.map((UU => {
-          var pU;
+        pC = CC.insideDungeon || !gC ? [] : CC.portals.map((CC => {
+          var FC;
           return {
-            id: UU.id,
-            name: aU(null !== (pU = UU.nameKey) && void 0 !== pU ? pU : "skyblockGame:mapUnknown"),
-            icon: UU.visited ? "dungeons" === UU.destination ? "portal_orange" : "portal" : "unknown",
-            visited: UU.visited,
+            id: CC.id,
+            name: zC(null !== (FC = CC.nameKey) && void 0 !== FC ? FC : "skyblockGame:mapUnknown"),
+            icon: CC.visited ? "dungeons" === CC.destination ? "portal_orange" : "portal" : "unknown",
+            visited: CC.visited,
             current: !1,
-            position: sU(UU.position),
-            colour: UU.colour,
+            position: kC(CC.position),
+            colour: CC.colour,
             travelKind: "zone",
-            travelId: UU.destination
+            travelId: CC.destination
           }
         })),
-        AU = EU ? hU : DU,
-        nU = AU.filter((UU => UU.visited)).length,
-        MU = dU ? (dU.bounds.mapMaxX - dU.bounds.mapMinX) / (dU.bounds.mapMaxZ - dU.bounds.mapMinZ) : 2,
-        KU = dU ? JSON.stringify([dU.bounds, UU.mapOrigin]) : "";
+        nC = IC ? GC : vC,
+        MC = nC.filter((CC => CC.visited)).length,
+        NC = gC ? (gC.bounds.mapMaxX - gC.bounds.mapMinX) / (gC.bounds.mapMaxZ - gC.bounds.mapMinZ) : 2,
+        iC = gC ? JSON.stringify([gC.bounds, CC.mapOrigin]) : "";
       return {
-        local: EU,
-        points: AU,
-        portals: EU ? vU : [],
-        progress: AU.length ? aU("skyblockGame:mapDiscovered", {
-          current: String(nU),
-          total: String(AU.length)
+        local: IC,
+        points: nC,
+        portals: IC ? pC : [],
+        progress: nC.length ? zC("skyblockGame:mapDiscovered", {
+          current: String(MC),
+          total: String(nC.length)
         }) : null,
-        percent: AU.length ? 100 * nU / AU.length : 0,
-        canTravel: [...AU, ...EU ? vU : []].some((UU => UU.visited && !UU.current)),
-        noLandmarks: EU && !UU.insideDungeon && 0 === hU.length,
-        background: dU ? {
-          imageKey: dU.imageKey,
-          fallbackImageKey: UU.zoneId,
-          geometryKey: KU,
-          label: aU(dU.labelKey),
-          colour: dU.backgroundColour,
-          ratio: MU
+        percent: nC.length ? 100 * MC / nC.length : 0,
+        canTravel: [...nC, ...IC ? pC : []].some((CC => CC.visited && !CC.current)),
+        noLandmarks: IC && !CC.insideDungeon && 0 === GC.length,
+        background: gC ? {
+          imageKey: gC.imageKey,
+          fallbackImageKey: CC.zoneId,
+          geometryKey: iC,
+          label: zC(gC.labelKey),
+          colour: gC.backgroundColour,
+          ratio: NC
         } : null,
-        connections: HU(UU.zones),
-        minimap: dU ? {
-          imageKey: dU.imageKey,
-          fallbackImageKey: UU.zoneId,
-          geometryKey: KU,
-          label: aU(dU.labelKey),
-          colour: dU.backgroundColour,
-          caption: aU(UU.zoneId === cU ? "skyblockGame:zoneIsland" : dU.labelKey),
-          width: (dU.bounds.mapMaxX - dU.bounds.mapMinX) / dU.minimapSpan * 100 + "%",
-          height: (dU.bounds.mapMaxZ - dU.bounds.mapMinZ) / dU.minimapSpan * 100 + "%",
-          markers: [...hU, ...vU]
+        connections: yC(CC.zones),
+        minimap: gC ? {
+          imageKey: gC.imageKey,
+          fallbackImageKey: CC.zoneId,
+          geometryKey: iC,
+          label: zC(gC.labelKey),
+          colour: gC.backgroundColour,
+          caption: zC(CC.zoneId === wC ? "skyblockGame:zoneIsland" : gC.labelKey),
+          width: (gC.bounds.mapMaxX - gC.bounds.mapMinX) / gC.minimapSpan * 100 + "%",
+          height: (gC.bounds.mapMaxZ - gC.bounds.mapMinZ) / gC.minimapSpan * 100 + "%",
+          markers: [...GC, ...pC]
         } : null
       }
     }
 
-    function HU(UU) {
-      const pU = new Set;
-      return UU.flatMap((aU => aU.connections.flatMap((EU => {
-        const cU = UU.find((UU => UU.id === EU)),
-          XU = [aU.id, EU].sort().join("|");
-        return !cU || pU.has(XU) ? [] : (pU.add(XU), [{
-          id: `${aU.id}-${EU}`,
-          start: aU.position,
-          end: cU.position,
-          explored: aU.visited && cU.visited
+    function yC(CC) {
+      const FC = new Set;
+      return CC.flatMap((zC => zC.connections.flatMap((IC => {
+        const wC = CC.find((CC => CC.id === IC)),
+          cC = [zC.id, IC].sort().join("|");
+        return !wC || FC.has(cC) ? [] : (FC.add(cC), [{
+          id: `${zC.id}-${IC}`,
+          start: zC.position,
+          end: wC.position,
+          explored: zC.visited && wC.visited
         }])
       }))))
     }
-    var sU = aU(67016);
-    class hU extends sU.e {}
-    const DU = "skyblockMapView";
-    class vU extends hU {
-      constructor(UU, pU, aU) {
-        let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
-        super(UU, cU, XU), this.requestTravel = pU, this.translate = aU, this.now = dU, this.entities = [], this.map = null, this.tab = "local", this.pending = null, this.nextRequestId = 0, this.feedbackKey = "", this.snapshot = {
+    var kC = zC(66338);
+    class GC extends kC.e {}
+    const vC = "skyblockMapView";
+    class pC extends GC {
+      constructor(CC, FC, zC) {
+        let wC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          cC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          gC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
+        super(CC, wC, cC), this.requestTravel = FC, this.translate = zC, this.now = gC, this.entities = [], this.map = null, this.tab = "local", this.pending = null, this.nextRequestId = 0, this.feedbackKey = "", this.snapshot = {
           presentation: null,
           enabled: !1,
           open: !1,
@@ -353,25 +353,25 @@ export const modules = {
           feedback: ""
         }, this.showLocal = () => {
           this.selectTab("local"), this.show()
-        }, this.selectTab = UU => {
-          this.tab = UU, this.feedbackKey = "", this.emit()
-        }, this.travel = (UU, pU) => {
-          if (!this.map || this.pending || this.gM) return;
-          const aU = ("zone" === UU ? this.map.zones : this.map.landmarks).find((UU => UU.id === pU));
-          if (aU) {
+        }, this.selectTab = CC => {
+          this.tab = CC, this.feedbackKey = "", this.emit()
+        }, this.travel = (CC, FC) => {
+          if (!this.map || this.pending || this.zi) return;
+          const zC = ("zone" === CC ? this.map.zones : this.map.landmarks).find((CC => CC.id === FC));
+          if (zC) {
             if (this.map.insideDungeon) this.feedbackKey = "skyblockGame:mapDungeonTravelDisabled";
-            else if ("fastTravelEnabled" in aU && !aU.fastTravelEnabled) this.feedbackKey = "skyblockGame:mapLandmarkTravelDisabled";
-            else if (aU.visited)
-              if ("zone" === UU && pU === this.map.zoneId) this.feedbackKey = "skyblockGame:mapAlreadyHere";
+            else if ("fastTravelEnabled" in zC && !zC.fastTravelEnabled) this.feedbackKey = "skyblockGame:mapLandmarkTravelDisabled";
+            else if (zC.visited)
+              if ("zone" === CC && FC === this.map.zoneId) this.feedbackKey = "skyblockGame:mapAlreadyHere";
               else {
-                const aU = ++this.nextRequestId;
+                const zC = ++this.nextRequestId;
                 this.pending = {
-                  requestId: aU,
-                  expiresAt: this.now() + EU.c
+                  requestId: zC,
+                  expiresAt: this.now() + IC.d
                 }, this.feedbackKey = "skyblockGame:mapTravelling", this.requestTravel({
-                  mapTravelKind: UU,
-                  mapTravelTargetId: pU,
-                  mapTravelRequestId: aU
+                  mapTravelKind: CC,
+                  mapTravelTargetId: FC,
+                  mapTravelRequestId: zC
                 })
               }
             else this.feedbackKey = "skyblockGame:mapVisitFirst";
@@ -382,28 +382,28 @@ export const modules = {
       getEntities() {
         return this.entities
       }
-      setTranslator(UU) {
-        this.translate = UU, this.emit()
+      setTranslator(CC) {
+        this.translate = CC, this.emit()
       }
-      bA(UU) {
-        var pU;
-        if (!this.gM)
-          if ("entities" !== UU.kind)
-            if ("open" !== UU.kind) {
-              var aU, EU;
-              if ("snapshot" === UU.kind)(null === (aU = UU.snapshot) || void 0 === aU ? void 0 : aU.zoneId) !== (null === (EU = this.map) || void 0 === EU ? void 0 : EU.zoneId) && (this.pending = null, this.feedbackKey = ""), this.map = UU.snapshot, !this.map && this.open && this.close();
-              else if ("travelQueued" === UU.kind) {
-                var cU;
-                UU.requestId === (null === (cU = this.pending) || void 0 === cU ? void 0 : cU.requestId) && (this.pending.expiresAt = 1 / 0, this.close())
-              } else if (UU.requestId === (null === (pU = this.pending) || void 0 === pU ? void 0 : pU.requestId)) {
-                var XU;
-                this.pending = null, this.feedbackKey = null !== (XU = UU.errorKey) && void 0 !== XU ? XU : "", null === UU.errorKey && this.close()
+      Mn(CC) {
+        var FC;
+        if (!this.zi)
+          if ("entities" !== CC.kind)
+            if ("open" !== CC.kind) {
+              var zC, IC;
+              if ("snapshot" === CC.kind)(null === (zC = CC.snapshot) || void 0 === zC ? void 0 : zC.zoneId) !== (null === (IC = this.map) || void 0 === IC ? void 0 : IC.zoneId) && (this.pending = null, this.feedbackKey = ""), this.map = CC.snapshot, !this.map && this.open && this.close();
+              else if ("travelQueued" === CC.kind) {
+                var wC;
+                CC.requestId === (null === (wC = this.pending) || void 0 === wC ? void 0 : wC.requestId) && (this.pending.expiresAt = 1 / 0, this.close())
+              } else if (CC.requestId === (null === (FC = this.pending) || void 0 === FC ? void 0 : FC.requestId)) {
+                var cC;
+                this.pending = null, this.feedbackKey = null !== (cC = CC.errorKey) && void 0 !== cC ? cC : "", null === CC.errorKey && this.close()
               }
               this.emit()
             } else this.show();
-        else this.entities = UU.entities
+        else this.entities = CC.entities
       }
-      rA() {
+      tn() {
         this.pending && this.now() >= this.pending.expiresAt && (this.pending = null, this.feedbackKey = "skyblockGame:mapTravelTimeout", this.emit())
       }
       dispose() {
@@ -414,7 +414,7 @@ export const modules = {
       }
       buildSnapshot() {
         return {
-          presentation: this.map ? dU(this.map, this.tab, this.translate) : null,
+          presentation: this.map ? gC(this.map, this.tab, this.translate) : null,
           enabled: this.isEnabled(),
           open: this.open,
           tab: this.tab,
@@ -424,228 +424,228 @@ export const modules = {
         }
       }
     }
-    var AU = aU(153);
-    const nU = 67.5 * Math.PI / 180;
+    var nC = zC(169);
+    const MC = 67.5 * Math.PI / 180;
 
-    function MU(UU) {
-      const pU = UU.trackHalfWidth;
-      if (pU <= 0) return null;
-      const aU = UU.screenHalfWidth / (UU.tanHalfFovX * Math.max(.5, Math.cos(UU.pitch))),
-        EU = Math.min(Math.atan(.6 * pU / aU), .75 * nU),
-        cU = aU * Math.tan(EU),
-        XU = nU - EU;
+    function NC(CC) {
+      const FC = CC.trackHalfWidth;
+      if (FC <= 0) return null;
+      const zC = CC.screenHalfWidth / (CC.tanHalfFovX * Math.max(.5, Math.cos(CC.pitch))),
+        IC = Math.min(Math.atan(.6 * FC / zC), .75 * MC),
+        wC = zC * Math.tan(IC),
+        cC = MC - IC;
       return {
-        half: pU,
-        pixelsPerTan: aU,
-        knee: EU,
-        kneeDistance: cU,
-        span: XU,
-        bend: Math.max(0, aU * XU / (Math.cos(EU) ** 2 * (pU - cU)) - 1)
+        half: FC,
+        pixelsPerTan: zC,
+        knee: IC,
+        kneeDistance: wC,
+        span: cC,
+        bend: Math.max(0, zC * cC / (Math.cos(IC) ** 2 * (FC - wC)) - 1)
       }
     }
 
-    function KU(UU, pU) {
-      const aU = Math.abs(UU);
-      if (aU > nU || !pU) return null;
+    function iC(CC, FC) {
+      const zC = Math.abs(CC);
+      if (zC > MC || !FC) return null;
       const {
-        half: EU,
-        pixelsPerTan: cU,
-        knee: XU,
-        kneeDistance: dU,
-        span: HU,
-        bend: sU
-      } = pU;
-      let hU;
-      if (aU <= XU) hU = cU * Math.tan(aU);
+        half: IC,
+        pixelsPerTan: wC,
+        knee: cC,
+        kneeDistance: gC,
+        span: yC,
+        bend: kC
+      } = FC;
+      let GC;
+      if (zC <= cC) GC = wC * Math.tan(zC);
       else {
-        const UU = (aU - XU) / HU;
-        hU = dU + (EU - dU) * (1 + sU) * UU / (1 + sU * UU)
+        const CC = (zC - cC) / yC;
+        GC = gC + (IC - gC) * (1 + kC) * CC / (1 + kC * CC)
       }
-      return 50 + Math.sign(UU) * hU * 50 / EU
+      return 50 + Math.sign(CC) * GC * 50 / IC
     }
-    class VU {
-      constructor(UU, pU) {
-        this.map = UU, this.visited = pU, this.id = void 0, this.enabled = !0, this.range = 96, this.limit = 40, this.id = pU ? "landmarks" : "unknownLandmarks"
+    class tC {
+      constructor(CC, FC) {
+        this.map = CC, this.visited = FC, this.id = void 0, this.enabled = !0, this.range = 96, this.limit = 40, this.id = FC ? "landmarks" : "unknownLandmarks"
       }
       getPoints() {
-        const UU = this.map.getSnapshot().map;
-        return !UU || UU.insideDungeon ? [] : UU.landmarks.filter((UU => UU.visited === this.visited)).map((UU => {
-          var pU, aU;
+        const CC = this.map.getSnapshot().map;
+        return !CC || CC.insideDungeon ? [] : CC.landmarks.filter((CC => CC.visited === this.visited)).map((CC => {
+          var FC, zC;
           return {
-            id: `landmark:${UU.id}`,
-            position: UU.position,
-            icon: null !== (pU = UU.icon) && void 0 !== pU ? pU : "unknown",
-            nameKey: null !== (aU = UU.nameKey) && void 0 !== aU ? aU : "skyblockGame:compassUnknown",
+            id: `landmark:${CC.id}`,
+            position: CC.position,
+            icon: null !== (FC = CC.icon) && void 0 !== FC ? FC : "unknown",
+            nameKey: null !== (zC = CC.nameKey) && void 0 !== zC ? zC : "skyblockGame:compassUnknown",
             kind: this.visited ? "landmark" : "unknown"
           }
         }))
       }
     }
-    class bU {
-      constructor(UU, pU, aU, EU) {
-        this.map = UU, this.kind = pU, this.position = aU, this.alive = EU, this.id = void 0, this.enabled = !0, this.range = void 0, this.limit = void 0, this.id = pU, this.range = "enemy" === pU ? 48 : 64, this.limit = 12
+    class JC {
+      constructor(CC, FC, zC, IC) {
+        this.map = CC, this.kind = FC, this.position = zC, this.alive = IC, this.id = void 0, this.enabled = !0, this.range = void 0, this.limit = void 0, this.id = FC, this.range = "enemy" === FC ? 48 : 64, this.limit = 12
       }
-      uC(UU) {
-        if ("enemy" !== this.kind || this.alive(UU.Uc)) return this.position(UU.Uc)
+      wW(CC) {
+        if ("enemy" !== this.kind || this.alive(CC.Fw)) return this.position(CC.Fw)
       }
       getPoints() {
-        const UU = [];
-        for (const EU of this.map.getEntities()) {
-          if (EU.kind !== this.kind || "enemy" === this.kind && !this.alive(EU.compassEntityId)) continue;
-          const cU = this.position(EU.compassEntityId);
-          var pU, aU;
-          if (cU) UU.push({
-            id: `${this.kind}:${EU.compassEntityId}`,
-            Uc: EU.compassEntityId,
+        const CC = [];
+        for (const IC of this.map.getEntities()) {
+          if (IC.kind !== this.kind || "enemy" === this.kind && !this.alive(IC.compassEntityId)) continue;
+          const wC = this.position(IC.compassEntityId);
+          var FC, zC;
+          if (wC) CC.push({
+            id: `${this.kind}:${IC.compassEntityId}`,
+            Fw: IC.compassEntityId,
             kind: this.kind,
-            icon: null !== (pU = EU.icon) && void 0 !== pU ? pU : EU.npcSkin ? `npc_${EU.npcSkin}` : this.kind,
-            displayName: EU.displayName,
-            position: cU,
-            nameKey: null !== (aU = EU.nameKey) && void 0 !== aU ? aU : "enemy" === this.kind ? "skyblockGame:compassEnemy" : "skyblockGame:compassNpc"
+            icon: null !== (FC = IC.icon) && void 0 !== FC ? FC : IC.npcSkin ? `npc_${IC.npcSkin}` : this.kind,
+            displayName: IC.displayName,
+            position: wC,
+            nameKey: null !== (zC = IC.nameKey) && void 0 !== zC ? zC : "enemy" === this.kind ? "skyblockGame:compassEnemy" : "skyblockGame:compassNpc"
           })
         }
-        return UU
+        return CC
       }
     }
-    class CU {
-      constructor(UU) {
-        this.map = UU, this.id = "portals", this.enabled = !0, this.range = 96, this.limit = 12
+    class fC {
+      constructor(CC) {
+        this.map = CC, this.id = "portals", this.enabled = !0, this.range = 96, this.limit = 12
       }
       getPoints() {
-        const UU = this.map.getSnapshot().map;
-        return !UU || UU.insideDungeon ? [] : UU.portals.map((UU => {
-          var pU;
+        const CC = this.map.getSnapshot().map;
+        return !CC || CC.insideDungeon ? [] : CC.portals.map((CC => {
+          var FC;
           return {
-            id: "portal:" + UU.id,
+            id: "portal:" + CC.id,
             kind: "portal",
-            position: UU.position,
-            nameKey: null !== (pU = UU.nameKey) && void 0 !== pU ? pU : "skyblockGame:compassUnvisitedZone",
-            icon: UU.visited ? "dungeons" === UU.destination ? "portal_orange" : "portal" : "unknown",
-            colour: UU.colour
+            position: CC.position,
+            nameKey: null !== (FC = CC.nameKey) && void 0 !== FC ? FC : "skyblockGame:compassUnvisitedZone",
+            icon: CC.visited ? "dungeons" === CC.destination ? "portal_orange" : "portal" : "unknown",
+            colour: CC.colour
           }
         }))
       }
     }
-    class rU {
-      constructor(UU) {
-        this.target = UU, this.id = "quest", this.enabled = !0, this.range = 1 / 0, this.limit = 1
+    class UC {
+      constructor(CC) {
+        this.target = CC, this.id = "quest", this.enabled = !0, this.range = 1 / 0, this.limit = 1
       }
       getPoints() {
-        const UU = this.target();
-        return UU ? [{
+        const CC = this.target();
+        return CC ? [{
           id: "quest",
           kind: "quest",
           icon: "quest",
-          position: UU.position,
-          nameKey: UU.nameKey
+          position: CC.position,
+          nameKey: CC.nameKey
         }] : []
       }
     }
 
-    function TU(UU, pU, aU) {
-      return AU.e.computeShortestRotation(aU, (0, AU.zb)([UU[0] - pU[0], 0, UU[2] - pU[2]]))
+    function SC(CC, FC, zC) {
+      return nC.e.computeShortestRotation(zC, (0, nC.ub)([CC[0] - FC[0], 0, CC[2] - FC[2]]))
     }
 
-    function fU(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.position,
-        cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : TU(EU, pU, aU);
+    function PC(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC.position,
+        wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : SC(IC, FC, zC);
       return {
-        ...UU,
-        position: EU,
-        offset: cU,
-        distance: Math.hypot(EU[0] - pU[0], EU[1] - pU[1], EU[2] - pU[2])
+        ...CC,
+        position: IC,
+        offset: wC,
+        distance: Math.hypot(IC[0] - FC[0], IC[1] - FC[1], IC[2] - FC[2])
       }
     }
 
-    function WU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 36,
-        aU = null;
-      for (const EU of UU) Math.abs(EU.offset) <= pU && (!aU || EU.distance < aU.distance || EU.distance === aU.distance && Math.abs(EU.offset) < Math.abs(aU.offset)) && (aU = EU);
-      return aU
+    function WC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 36,
+        zC = null;
+      for (const IC of CC) Math.abs(IC.offset) <= FC && (!zC || IC.distance < zC.distance || IC.distance === zC.distance && Math.abs(IC.offset) < Math.abs(zC.offset)) && (zC = IC);
+      return zC
     }
-    let qU;
+    let VC;
 
-    function lU(UU, pU) {
-      var aU;
-      return (null === (aU = qU) || void 0 === aU ? void 0 : aU.locale) !== pU && (qU = {
-        locale: pU,
-        near: new Intl.NumberFormat(pU, {
+    function aC(CC, FC) {
+      var zC;
+      return (null === (zC = VC) || void 0 === zC ? void 0 : zC.locale) !== FC && (VC = {
+        locale: FC,
+        near: new Intl.NumberFormat(FC, {
           minimumFractionDigits: 1,
           maximumFractionDigits: 1
         }),
-        far: new Intl.NumberFormat(pU, {
+        far: new Intl.NumberFormat(FC, {
           minimumFractionDigits: 0,
           maximumFractionDigits: 0
         })
-      }), (UU < 10 ? qU.near : qU.far).format(UU)
+      }), (CC < 10 ? VC.near : VC.far).format(CC)
     }
 
-    function RU(UU, pU) {
-      const aU = [],
-        EU = UU => "quest" === UU.kind ? UU.distance - 1 : UU.distance,
-        cU = [...UU].sort(((UU, pU) => EU(UU) - EU(pU) || UU.id.localeCompare(pU.id)));
-      for (const XU of cU) {
-        let UU = !1;
-        if ("quest" !== XU.kind)
-          for (const EU of aU)
-            if (Math.abs(EU.left - XU.left) < pU) {
-              UU = !0;
+    function HC(CC, FC) {
+      const zC = [],
+        IC = CC => "quest" === CC.kind ? CC.distance - 1 : CC.distance,
+        wC = [...CC].sort(((CC, FC) => IC(CC) - IC(FC) || CC.id.localeCompare(FC.id)));
+      for (const cC of wC) {
+        let CC = !1;
+        if ("quest" !== cC.kind)
+          for (const IC of zC)
+            if (Math.abs(IC.left - cC.left) < FC) {
+              CC = !0;
               break
-            } UU || aU.push(XU)
+            } CC || zC.push(cC)
       }
-      return aU
+      return zC
     }
-    class FU {
+    class RC {
       constructor() {
         this.providers = new Map, this.candidates = [], this.refreshAt = 0
       }
-      register(UU) {
-        return this.providers.set(UU.id, UU), this.refreshAt = 0, () => {
-          this.providers.get(UU.id) === UU && (this.providers.delete(UU.id), this.refreshAt = 0)
+      register(CC) {
+        return this.providers.set(CC.id, CC), this.refreshAt = 0, () => {
+          this.providers.get(CC.id) === CC && (this.providers.delete(CC.id), this.refreshAt = 0)
         }
       }
-      frame(UU, pU, aU) {
-        if (aU >= this.refreshAt) {
-          this.refreshAt = aU + 200, this.candidates = [];
-          for (const pU of this.providers.values()) {
-            if (!pU.enabled) continue;
-            const aU = pU.getPoints().map((pU => {
-              const aU = pU.position;
+      frame(CC, FC, zC) {
+        if (zC >= this.refreshAt) {
+          this.refreshAt = zC + 200, this.candidates = [];
+          for (const FC of this.providers.values()) {
+            if (!FC.enabled) continue;
+            const zC = FC.getPoints().map((FC => {
+              const zC = FC.position;
               return {
-                point: pU,
-                distance: Math.hypot(aU[0] - UU[0], aU[1] - UU[1], aU[2] - UU[2])
+                point: FC,
+                distance: Math.hypot(zC[0] - CC[0], zC[1] - CC[1], zC[2] - CC[2])
               }
-            })).filter((UU => UU.distance <= pU.range)).sort(((UU, pU) => UU.distance - pU.distance)).slice(0, pU.limit);
+            })).filter((CC => CC.distance <= FC.range)).sort(((CC, FC) => CC.distance - FC.distance)).slice(0, FC.limit);
             for (const {
-                point: UU
+                point: CC
               }
-              of aU) this.candidates.push({
-              provider: pU,
-              point: UU
+              of zC) this.candidates.push({
+              provider: FC,
+              point: CC
             })
           }
         }
-        const EU = [];
+        const IC = [];
         for (const {
-            point: cU,
-            provider: XU
+            point: wC,
+            provider: cC
           }
           of this.candidates) {
-          if (!XU.enabled) continue;
-          const aU = XU.uC ? XU.uC(cU) : cU.position;
-          if (!aU) continue;
-          const dU = TU(aU, UU, pU);
-          Math.abs(dU) <= nU && EU.push(fU(cU, UU, pU, aU, dU))
+          if (!cC.enabled) continue;
+          const zC = cC.wW ? cC.wW(wC) : wC.position;
+          if (!zC) continue;
+          const gC = SC(zC, CC, FC);
+          Math.abs(gC) <= MC && IC.push(PC(wC, CC, FC, zC, gC))
         }
-        return EU
+        return IC
       }
       dispose() {
         this.providers.clear(), this.candidates = []
       }
     }
-    var PU = aU(5131),
-      IU = aU(76);
-    const ZU = [{
+    var OC = zC(5138),
+      bC = zC(81);
+    const xC = [{
         dailyRewardCoins: 1e3,
         dailyRewardItems: []
       }, {
@@ -676,41 +676,41 @@ export const modules = {
           dailyRewardItemAmount: 1
         }]
       }],
-      xU = ZU.length;
+      ZC = xC.length;
 
-    function zU(UU) {
-      return UU >= xU ? 1 : UU + 1
+    function EC(CC) {
+      return CC >= ZC ? 1 : CC + 1
     }
-    const BU = "skyblockQuests",
-      uU = Object.freeze({
+    const QC = "skyblockQuests",
+      DC = Object.freeze({
         easy: "skyblockGame:difficultyEasy",
         medium: "skyblockGame:difficultyMedium",
         hard: "skyblockGame:difficultyHard",
         insane: "skyblockGame:difficultyInsane"
       }),
-      YU = Object.freeze({
+      uC = Object.freeze({
         easy: "#77b326",
         medium: "#eac03d",
         hard: "#df7622",
         insane: "#e74d4d"
       });
 
-    function NU(UU) {
-      let pU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      const aU = Math.max(0, Math.floor(UU)),
-        EU = Math.floor(aU % 1e3 / 100),
-        cU = Math.floor(aU / 1e3),
-        XU = cU % 60,
-        dU = Math.floor(cU / 60),
-        HU = dU % 60,
-        sU = Math.floor(dU / 60),
-        hU = UU => UU < 10 ? `0${UU}` : String(UU),
-        DU = pU ? `.${EU}` : "";
-      return sU > 0 ? `${sU}:${hU(HU)}:${hU(XU)}${DU}` : `${HU}:${hU(XU)}${DU}`
+    function qC(CC) {
+      let FC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      const zC = Math.max(0, Math.floor(CC)),
+        IC = Math.floor(zC % 1e3 / 100),
+        wC = Math.floor(zC / 1e3),
+        cC = wC % 60,
+        gC = Math.floor(wC / 60),
+        yC = gC % 60,
+        kC = Math.floor(gC / 60),
+        GC = CC => CC < 10 ? `0${CC}` : String(CC),
+        vC = FC ? `.${IC}` : "";
+      return kC > 0 ? `${kC}:${GC(yC)}:${GC(cC)}${vC}` : `${yC}:${GC(cC)}${vC}`
     }
-    const LU = "skyblockDevQuests",
-      GU = "none",
-      SU = {
+    const dC = "skyblockDevQuests",
+      hC = "none",
+      TC = {
         hub: {
           farming_1: {
             min: [4, 16, 90],
@@ -748,8 +748,8 @@ export const modules = {
           }
         }
       },
-      iU = "Compressed Messy Stone",
-      jU = {
+      BC = "Compressed Messy Stone",
+      XC = {
         "Grass Block": "Useless Soil",
         "Pine Grass Block": "Useless Soil",
         "Jungle Grass Block": "Useless Soil",
@@ -762,9 +762,9 @@ export const modules = {
         Sand: "Sandstone",
         Gravel: "Smooth Andesite"
       },
-      eU = ["Stone", "Diorite", "Andesite", "Granite"],
-      QU = new Set(eU),
-      tU = (Object.keys(jU), {
+      mC = ["Stone", "Diorite", "Andesite", "Granite"],
+      LC = new Set(mC),
+      lC = (Object.keys(XC), {
         "Pure Coal Ore": "Coal Ore",
         "Pure Iron Ore": "Iron Ore",
         "Pure Gold Ore": "Gold Ore",
@@ -772,133 +772,133 @@ export const modules = {
         "Pure Moonstone Ore": "Moonstone Ore"
       });
 
-    function JU(UU, pU) {
-      if ("hub" === pU || "farming_1" === pU || "mining_1" === pU) return !QU.has(UU) || "hub" !== pU && "mining_1" !== pU ? Object.hasOwn(jU, UU) ? jU[UU] : void 0 : iU
+    function eC(CC, FC) {
+      if ("hub" === FC || "farming_1" === FC || "mining_1" === FC) return !LC.has(CC) || "hub" !== FC && "mining_1" !== FC ? Object.hasOwn(XC, CC) ? XC[CC] : void 0 : BC
     }
-    const yU = ["Magmasteel Helmet", "Magmasteel Chestplate", "Magmasteel Gauntlets", "Magmasteel Leggings", "Magmasteel Boots"];
+    const sC = ["Magmasteel Helmet", "Magmasteel Chestplate", "Magmasteel Gauntlets", "Magmasteel Leggings", "Magmasteel Boots"];
 
-    function kU(UU, pU) {
-      const aU = Math.floor(5 * UU / (2 * pU + 1));
-      return Math.min(4, Math.max(0, aU))
-    }
-
-    function oU(UU, pU, aU, EU, cU, XU) {
-      const dU = 4 - kU(Math.floor(cU) - (UU - aU), aU);
-      return 5 * kU(Math.floor(XU) - (pU - EU), EU) + dU
+    function jC(CC, FC) {
+      const zC = Math.floor(5 * CC / (2 * FC + 1));
+      return Math.min(4, Math.max(0, zC))
     }
 
-    function gU(UU, pU, aU, EU, cU, XU, dU) {
-      return ((cU - UU) / (aU + dU)) ** 2 + ((XU - pU) / (EU + dU)) ** 2 <= 1
+    function KC(CC, FC, zC, IC, wC, cC) {
+      const gC = 4 - jC(Math.floor(wC) - (CC - zC), zC);
+      return 5 * jC(Math.floor(cC) - (FC - IC), IC) + gC
     }
 
-    function mU(UU) {
-      let pU = 0;
-      for (let aU = UU >>> 0; 0 !== aU; aU &= aU - 1) pU++;
-      return pU
-    }
-    var wU = aU(789);
-    var OU = aU(14237);
-    var Up = aU(66581),
-      pp = aU(66573),
-      ap = aU(5128),
-      Ep = aU(31),
-      cp = aU(14002);
-    const Xp = ["foraging", "combat", "mining", "farming", "fishing", "exploration"],
-      dp = 1e3;
-
-    function Hp(UU) {
-      return Math.max(0, UU)
+    function YC(CC, FC, zC, IC, wC, cC, gC) {
+      return ((wC - CC) / (zC + gC)) ** 2 + ((cC - FC) / (IC + gC)) ** 2 <= 1
     }
 
-    function sp(UU) {
-      return 1 + .01 * Hp(UU)
+    function rC(CC) {
+      let FC = 0;
+      for (let zC = CC >>> 0; 0 !== zC; zC &= zC - 1) FC++;
+      return FC
+    }
+    var AC = zC(830);
+    var oC = zC(14303);
+    var CF = zC(65920),
+      FF = zC(65916),
+      zF = zC(5129),
+      IF = zC(37),
+      wF = zC(14011);
+    const cF = ["foraging", "combat", "mining", "farming", "fishing", "exploration"],
+      gF = 1e3;
+
+    function yF(CC) {
+      return Math.max(0, CC)
     }
 
-    function hp(UU) {
-      return 1 + .005 * Hp(UU)
+    function kF(CC) {
+      return 1 + .01 * yF(CC)
     }
 
-    function Dp(UU) {
-      return 1 + .005 * Hp(UU)
+    function GF(CC) {
+      return 1 + .005 * yF(CC)
     }
 
-    function vp(UU) {
-      return .01 * Hp(UU)
+    function vF(CC) {
+      return 1 + .005 * yF(CC)
     }
 
-    function Ap(UU) {
-      return 150 / (150 + Hp(UU))
+    function pF(CC) {
+      return .01 * yF(CC)
     }
 
-    function np(UU) {
-      return 1 + .002 * Hp(UU)
+    function nF(CC) {
+      return 150 / (150 + yF(CC))
     }
 
-    function Mp(UU) {
-      return Math.round(10 * UU) / 10
+    function MF(CC) {
+      return 1 + .002 * yF(CC)
     }
 
-    function Kp(UU, pU) {
-      switch (UU) {
+    function NF(CC) {
+      return Math.round(10 * CC) / 10
+    }
+
+    function iF(CC, FC) {
+      switch (CC) {
         case "foraging":
           return {
-            translationKey: "skyblockGame:foragingBenefit", percent: Mp(100 * (hp(pU) - 1))
+            translationKey: "skyblockGame:foragingBenefit", percent: NF(100 * (GF(FC) - 1))
           };
         case "combat":
           return {
-            translationKey: "skyblockGame:combatBenefit", percent: Mp(100 * (sp(pU) - 1))
+            translationKey: "skyblockGame:combatBenefit", percent: NF(100 * (kF(FC) - 1))
           };
         case "mining":
           return {
-            translationKey: "skyblockGame:miningBenefit", percent: Mp(100 * (Dp(pU) - 1))
+            translationKey: "skyblockGame:miningBenefit", percent: NF(100 * (vF(FC) - 1))
           };
         case "farming":
           return {
-            translationKey: "skyblockGame:farmingBenefit", percent: Mp(100 * vp(pU))
+            translationKey: "skyblockGame:farmingBenefit", percent: NF(100 * pF(FC))
           };
         case "fishing":
           return {
-            translationKey: "skyblockGame:fishingBenefit", percent: Mp(100 * (1 - Ap(pU)))
+            translationKey: "skyblockGame:fishingBenefit", percent: NF(100 * (1 - nF(FC)))
           };
         case "exploration":
           return {
-            translationKey: "skyblockGame:explorationBenefit", percent: Mp(100 * (np(pU) - 1))
+            translationKey: "skyblockGame:explorationBenefit", percent: NF(100 * (MF(FC) - 1))
           }
       }
     }
 
-    function Vp(UU) {
-      return "farming" === UU ? 200 : 100
+    function tF(CC) {
+      return "farming" === CC ? 200 : 100
     }
 
-    function bp(UU, pU) {
-      return Vp(UU) * pU * (pU + 1) / 2
+    function JF(CC, FC) {
+      return tF(CC) * FC * (FC + 1) / 2
     }
 
-    function Cp(UU, pU) {
-      if (!Number.isSafeInteger(UU) || UU < 0) throw new Error("Skill XP must be a non-negative safe integer");
-      const aU = Vp(pU),
-        EU = UU => bp(pU, UU);
-      let cU = Math.min(dp, Math.floor((Math.sqrt(8 * UU / aU + 1) - 1) / 2));
-      return cU < dp && EU(cU + 1) <= UU ? cU++ : EU(cU) > UU && cU--, {
-        totalXp: UU,
-        level: cU,
-        xpIntoLevel: UU - EU(cU),
-        xpForNextLevel: cU === dp ? null : aU * (cU + 1)
+    function fF(CC, FC) {
+      if (!Number.isSafeInteger(CC) || CC < 0) throw new Error("Skill XP must be a non-negative safe integer");
+      const zC = tF(FC),
+        IC = CC => JF(FC, CC);
+      let wC = Math.min(gF, Math.floor((Math.sqrt(8 * CC / zC + 1) - 1) / 2));
+      return wC < gF && IC(wC + 1) <= CC ? wC++ : IC(wC) > CC && wC--, {
+        totalXp: CC,
+        level: wC,
+        xpIntoLevel: CC - IC(wC),
+        xpForNextLevel: wC === gF ? null : zC * (wC + 1)
       }
     }
-    const rp = new Set(["Apple Block", "Plum Block", "Coconut Block", "Pear Block", "Cherry Block", "Mango Block", "Banana Block"]);
+    const UF = new Set(["Apple Block", "Plum Block", "Coconut Block", "Pear Block", "Cherry Block", "Mango Block", "Banana Block"]);
 
-    function Tp(UU) {
-      return rp.has(UU)
+    function SF(CC) {
+      return UF.has(CC)
     }
-    const fp = new Set(AU.mb);
+    const PF = new Set(nC.lb);
 
-    function Wp(UU) {
-      return fp.has(UU)
+    function WF(CC) {
+      return PF.has(CC)
     }
     new Set(["Watermelon", "Melon", "Wheat|FreshlyGrown", "Rice|FreshlyGrown", "Corn Plant|FreshlyGrown", "Chili Pepper Plant|FreshlyGrown", "Chili Pepper Plant|Lava|FreshlyGrown", "Tomato Plant|FreshlyGrown", "Tomato Plant|Top|FreshlyGrown", "Carrot Plant|FreshlyGrown", "Potato Plant|FreshlyGrown", "Sugar Cane Plant|FreshlyGrown", "Sugar Cane Plant|Top|FreshlyGrown", "Coffee Plant|FreshlyGrown", "Lettuce Plant|FreshlyGrown", "Cauliflower Plant|FreshlyGrown", "Parsnip Plant|FreshlyGrown", "Red Cabbage Plant|FreshlyGrown", "Beetroot Plant|FreshlyGrown"]);
-    const qp = {
+    const VF = {
         "Maple Log": 10,
         "Pine Log": 10,
         "Plum Log": 10,
@@ -911,7 +911,7 @@ export const modules = {
         "Spectral Log": 10,
         "Mango Log": 10
       },
-      lp = {
+      aF = {
         Stone: 2,
         Diorite: 18,
         Granite: 18,
@@ -924,14 +924,14 @@ export const modules = {
         "Block of Coal": 15,
         "Block of Gold": 30
       },
-      Rp = {
-        ...lp,
-        ...Object.fromEntries(Object.entries(tU).map((UU => {
-          let [pU, aU] = UU;
-          return [pU, 9 * lp[aU]]
+      HF = {
+        ...aF,
+        ...Object.fromEntries(Object.entries(lC).map((CC => {
+          let [FC, zC] = CC;
+          return [FC, 9 * aF[zC]]
         })))
       },
-      Fp = {
+      RF = {
         Watermelon: 10,
         Melon: 10,
         "Wheat|FreshlyGrown": 10,
@@ -952,7 +952,7 @@ export const modules = {
         "Red Cabbage Plant|FreshlyGrown": 10,
         "Beetroot Plant|FreshlyGrown": 10
       },
-      Pp = {
+      OF = {
         Wheatfish: 25,
         Darter: 25,
         "Sunset Minnow": 25,
@@ -1017,29 +1017,29 @@ export const modules = {
         "Game Dev Fish": 50
       };
 
-    function Ip(UU, pU) {
-      const aU = UU.split("|")[0];
-      return "Air" === pU || pU === `Barkless ${UU}` ? Object.hasOwn(qp, aU) ? {
+    function bF(CC, FC) {
+      const zC = CC.split("|")[0];
+      return "Air" === FC || FC === `Barkless ${CC}` ? Object.hasOwn(VF, zC) ? {
         skill: "foraging",
-        amount: qp[aU]
-      } : "Air" !== pU ? null : Object.hasOwn(Rp, UU) ? {
+        amount: VF[zC]
+      } : "Air" !== FC ? null : Object.hasOwn(HF, CC) ? {
         skill: "mining",
-        amount: Rp[UU]
-      } : Tp(UU) ? {
+        amount: HF[CC]
+      } : SF(CC) ? {
         skill: "farming",
         amount: 10
-      } : Wp(UU) ? {
+      } : WF(CC) ? {
         skill: "foraging",
         amount: 2
-      } : Object.hasOwn(Fp, UU) ? {
+      } : Object.hasOwn(RF, CC) ? {
         skill: "farming",
-        amount: Fp[UU]
-      } : Object.hasOwn(jU, UU) ? {
+        amount: RF[CC]
+      } : Object.hasOwn(XC, CC) ? {
         skill: "farming",
         amount: 2
       } : null : null
     }
-    const Zp = {
+    const xF = {
         foraging: "Iron Axe",
         combat: "Iron Sword",
         mining: "Iron Pickaxe",
@@ -1047,7 +1047,7 @@ export const modules = {
         fishing: "Rusty Rod",
         exploration: "Compass"
       },
-      xp = {
+      ZF = {
         foraging: [80, 220, 100],
         combat: [240, 70, 70],
         mining: [60, 220, 240],
@@ -1056,112 +1056,112 @@ export const modules = {
         exploration: [255, 180, 70]
       };
 
-    function zp(UU) {
-      return `rgb(${xp[UU].join(", ")})`
+    function EF(CC) {
+      return `rgb(${ZF[CC].join(", ")})`
     }
 
-    function Bp(UU, pU, aU) {
-      if (!aU) return UU(pU);
-      const EU = {};
-      for (const [cU, XU] of Object.entries(aU)) EU[cU] = "string" === typeof XU ? XU : UU(XU.translationKey);
-      return UU(pU, EU)
+    function QF(CC, FC, zC) {
+      if (!zC) return CC(FC);
+      const IC = {};
+      for (const [wC, cC] of Object.entries(zC)) IC[wC] = "string" === typeof cC ? cC : CC(cC.translationKey);
+      return CC(FC, IC)
     }
-    class Yp {
-      constructor(UU, pU) {
-        this.now = UU, this.getJournal = pU, this.pending = [], this.current = null, this.followUp = null, this.shownAt = 0, this.expiresAt = 0, this.token = 0, this.held = !1, this.onShown = () => {}
+    class DF {
+      constructor(CC, FC) {
+        this.now = CC, this.getJournal = FC, this.pending = [], this.current = null, this.followUp = null, this.shownAt = 0, this.expiresAt = 0, this.token = 0, this.held = !1, this.onShown = () => {}
       }
-      enqueue(UU) {
-        const pU = Np(UU);
-        if (pU) this.pending.push(UU);
+      enqueue(CC) {
+        const FC = uF(CC);
+        if (FC) this.pending.push(CC);
         else {
-          const pU = this.pending.findIndex(Np);
-          this.pending.splice(-1 === pU ? this.pending.length : pU, 0, UU)
+          const FC = this.pending.findIndex(uF);
+          this.pending.splice(-1 === FC ? this.pending.length : FC, 0, CC)
         }
-        return (null === this.current || null !== this.followUp && !pU) && (this.advance(), !0)
+        return (null === this.current || null !== this.followUp && !FC) && (this.advance(), !0)
       }
-      setHeld(UU) {
-        return this.held = UU, !UU && null === this.current && this.pending.length > 0 && (this.advance(), !0)
+      setHeld(CC) {
+        return this.held = CC, !CC && null === this.current && this.pending.length > 0 && (this.advance(), !0)
       }
-      rA() {
-        const UU = this.getJournal(),
-          pU = this.followUp;
-        if (null !== this.current && this.now() >= this.expiresAt) return this.showFollowUp(null === pU ? this.findFollowUp(this.current) : null), !0;
-        if ("explore" === (null === pU || void 0 === pU ? void 0 : pU.kind) && UU && UU.active.length > 0) return this.showFollowUp(this.findFollowUp(this.current)), !0;
-        if ("step" === (null === pU || void 0 === pU ? void 0 : pU.kind)) {
-          const UU = this.findFollowUp(this.current);
-          if ("step" !== (null === UU || void 0 === UU ? void 0 : UU.kind) || UU.questId !== pU.questId || UU.step.id !== pU.step.id) return this.showFollowUp(UU, this.expiresAt), !0
+      tn() {
+        const CC = this.getJournal(),
+          FC = this.followUp;
+        if (null !== this.current && this.now() >= this.expiresAt) return this.showFollowUp(null === FC ? this.findFollowUp(this.current) : null), !0;
+        if ("explore" === (null === FC || void 0 === FC ? void 0 : FC.kind) && CC && CC.active.length > 0) return this.showFollowUp(this.findFollowUp(this.current)), !0;
+        if ("step" === (null === FC || void 0 === FC ? void 0 : FC.kind)) {
+          const CC = this.findFollowUp(this.current);
+          if ("step" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || CC.questId !== FC.questId || CC.step.id !== FC.step.id) return this.showFollowUp(CC, this.expiresAt), !0
         }
         return !1
       }
       clear() {
         this.pending = [], this.current = null, this.followUp = null, this.expiresAt = 0
       }
-      getView(UU, pU, aU) {
-        var EU, cU, XU, dU;
+      getView(CC, FC, zC) {
+        var IC, wC, cC, gC;
         if (null === this.current) return null;
-        if ("skillLevel" === this.current.questCompletionKind) return this.getSkillLevelView(this.current, UU, aU);
-        if ("landmark" === this.current.questCompletionKind) return this.getLandmarkView(this.current, UU);
-        if ("npcNote" === this.current.questCompletionKind) return this.getNpcNoteView(this.current, UU, pU);
+        if ("skillLevel" === this.current.questCompletionKind) return this.getSkillLevelView(this.current, CC, zC);
+        if ("landmark" === this.current.questCompletionKind) return this.getLandmarkView(this.current, CC);
+        if ("npcNote" === this.current.questCompletionKind) return this.getNpcNoteView(this.current, CC, FC);
         const {
-          questCompletionKind: HU,
-          questCompletionNameKey: sU
-        } = this.current, hU = "step" === this.current.questCompletionKind ? this.current.questCompletionNameParams : void 0, DU = "quest" === this.current.questCompletionKind ? this.current.questCompletionCoins : 0, vU = "step" === (null === (EU = this.followUp) || void 0 === EU ? void 0 : EU.kind) ? this.followUp : null, AU = "explore" === (null === (cU = this.followUp) || void 0 === cU ? void 0 : cU.kind);
-        let nU;
-        return nU = AU ? UU("skyblockGame:questExploreTitle") : null !== vU ? "quest" === HU ? UU("skyblockGame:questNextQuestTitle", {
-          quest: UU(vU.questNameKey)
-        }) : UU("skyblockGame:questNextStepTitle") : UU("started" === HU ? "skyblockGame:questStartedTitle" : "quest" === HU ? "skyblockGame:questCompletedTitle" : "skyblockGame:subquestCompletedTitle"), {
+          questCompletionKind: yC,
+          questCompletionNameKey: kC
+        } = this.current, GC = "step" === this.current.questCompletionKind ? this.current.questCompletionNameParams : void 0, vC = "quest" === this.current.questCompletionKind ? this.current.questCompletionCoins : 0, pC = "step" === (null === (IC = this.followUp) || void 0 === IC ? void 0 : IC.kind) ? this.followUp : null, nC = "explore" === (null === (wC = this.followUp) || void 0 === wC ? void 0 : wC.kind);
+        let MC;
+        return MC = nC ? CC("skyblockGame:questExploreTitle") : null !== pC ? "quest" === yC ? CC("skyblockGame:questNextQuestTitle", {
+          quest: CC(pC.questNameKey)
+        }) : CC("skyblockGame:questNextStepTitle") : CC("started" === yC ? "skyblockGame:questStartedTitle" : "quest" === yC ? "skyblockGame:questCompletedTitle" : "skyblockGame:subquestCompletedTitle"), {
           token: this.token,
-          kind: null === this.followUp ? HU : "step",
+          kind: null === this.followUp ? yC : "step",
           phase: null === this.followUp ? "completion" : "next",
-          title: nU,
-          name: AU ? pU("skyblockGame:questExploreName") : null !== vU ? Bp(pU, vU.step.nameKey, vU.step.nameParams) : Bp(pU, sU, hU),
-          description: AU ? pU("skyblockGame:questExploreDescription") : null === vU ? null : Bp(pU, vU.step.descriptionKey, vU.step.descriptionParams),
-          reward: null === this.followUp && DU > 0 ? pU("skyblockGame:questCoinRewardSuffix", {
-            amount: DU.toLocaleString(aU)
+          title: MC,
+          name: nC ? FC("skyblockGame:questExploreName") : null !== pC ? QF(FC, pC.step.nameKey, pC.step.nameParams) : QF(FC, kC, GC),
+          description: nC ? FC("skyblockGame:questExploreDescription") : null === pC ? null : QF(FC, pC.step.descriptionKey, pC.step.descriptionParams),
+          reward: null === this.followUp && vC > 0 ? FC("skyblockGame:questCoinRewardSuffix", {
+            amount: vC.toLocaleString(zC)
           }) : null,
-          iconItem: null !== (XU = null === vU || void 0 === vU ? void 0 : vU.step.questIconItem) && void 0 !== XU ? XU : null,
+          iconItem: null !== (cC = null === pC || void 0 === pC ? void 0 : pC.step.questIconItem) && void 0 !== cC ? cC : null,
           accent: null,
           durationMs: this.expiresAt - this.shownAt,
-          waypointNameKey: null !== vU && (null === (dU = this.getJournal()) || void 0 === dU ? void 0 : dU.trackedQuestId) === vU.questId ? vU.step.nameKey : null
+          waypointNameKey: null !== pC && (null === (gC = this.getJournal()) || void 0 === gC ? void 0 : gC.trackedQuestId) === pC.questId ? pC.step.nameKey : null
         }
       }
-      getSkillLevelView(UU, pU, aU) {
+      getSkillLevelView(CC, FC, zC) {
         let {
-          skill: EU,
-          beforeLevel: cU,
-          level: XU
-        } = UU;
-        const dU = Kp(EU, cU),
-          HU = Kp(EU, XU);
+          skill: IC,
+          beforeLevel: wC,
+          level: cC
+        } = CC;
+        const gC = iF(IC, wC),
+          yC = iF(IC, cC);
         return {
           token: this.token,
           kind: "skillLevel",
           phase: "completion",
-          title: pU(`skyblockGame:${EU}`),
-          name: pU("skyblockGame:skillLevelUp", {
-            to: XU.toLocaleString(aU)
+          title: FC(`skyblockGame:${IC}`),
+          name: FC("skyblockGame:skillLevelUp", {
+            to: cC.toLocaleString(zC)
           }),
-          description: dU.percent === HU.percent ? null : pU(`${HU.translationKey}Change`, {
-            before: dU.percent.toLocaleString(aU),
-            after: HU.percent.toLocaleString(aU)
+          description: gC.percent === yC.percent ? null : FC(`${yC.translationKey}Change`, {
+            before: gC.percent.toLocaleString(zC),
+            after: yC.percent.toLocaleString(zC)
           }),
           reward: null,
-          iconItem: Zp[EU],
-          accent: zp(EU),
+          iconItem: xF[IC],
+          accent: EF(IC),
           durationMs: this.expiresAt - this.shownAt,
           waypointNameKey: null
         }
       }
-      getLandmarkView(UU, pU) {
+      getLandmarkView(CC, FC) {
         let {
-          landmarkNameKey: aU
-        } = UU;
+          landmarkNameKey: zC
+        } = CC;
         return {
           token: this.token,
           kind: "landmark",
           phase: "completion",
-          title: pU("skyblockGame:landmarkDiscovered"),
-          name: pU(aU),
+          title: FC("skyblockGame:landmarkDiscovered"),
+          name: FC(zC),
           description: null,
           reward: null,
           iconItem: null,
@@ -1170,36 +1170,36 @@ export const modules = {
           waypointNameKey: null
         }
       }
-      getNpcNoteView(UU, pU, aU) {
+      getNpcNoteView(CC, FC, zC) {
         let {
-          titleKey: EU,
-          textKey: cU,
-          params: XU = {},
-          nameKeys: dU = {},
-          iconItem: HU = null
-        } = UU;
-        const sU = {
-          ...XU
+          titleKey: IC,
+          textKey: wC,
+          params: cC = {},
+          nameKeys: gC = {},
+          iconItem: yC = null
+        } = CC;
+        const kC = {
+          ...cC
         };
-        for (const [hU, DU] of Object.entries(dU)) sU[hU] = pU(DU);
+        for (const [GC, vC] of Object.entries(gC)) kC[GC] = FC(vC);
         return {
           token: this.token,
           kind: "npcNote",
           phase: "completion",
-          title: pU(EU),
-          name: aU(cU, sU),
+          title: FC(IC),
+          name: zC(wC, kC),
           description: null,
           reward: null,
-          iconItem: HU,
+          iconItem: yC,
           accent: null,
           durationMs: this.expiresAt - this.shownAt,
           waypointNameKey: null
         }
       }
       durationMs() {
-        var UU;
+        var CC;
         if (null !== this.followUp) return 5600;
-        switch (null === (UU = this.current) || void 0 === UU ? void 0 : UU.questCompletionKind) {
+        switch (null === (CC = this.current) || void 0 === CC ? void 0 : CC.questCompletionKind) {
           case "quest":
             return 4800;
           case "started":
@@ -1214,75 +1214,75 @@ export const modules = {
             return 2400
         }
       }
-      showFollowUp(UU, pU) {
-        null === UU || this.held ? this.advance() : (this.followUp = UU, this.token++, this.shownAt = this.now(), this.expiresAt = null !== pU && void 0 !== pU ? pU : this.shownAt + this.durationMs())
+      showFollowUp(CC, FC) {
+        null === CC || this.held ? this.advance() : (this.followUp = CC, this.token++, this.shownAt = this.now(), this.expiresAt = null !== FC && void 0 !== FC ? FC : this.shownAt + this.durationMs())
       }
-      findFollowUp(UU) {
-        var pU;
-        const aU = this.getJournal();
-        if (!aU || this.hasPendingQuestPopup() || Np(UU)) return null;
-        const EU = "started" === UU.questCompletionKind ? aU.active.some((pU => pU.id === UU.questCompletionQuestId)) : "quest" === UU.questCompletionKind ? aU.completed.some((pU => pU.id === UU.questCompletionQuestId)) : [...aU.active, ...aU.completed].some((pU => pU.id === UU.questCompletionQuestId && pU.subquests.some((pU => pU.id === UU.questCompletionStepId && "completed" === pU.status))));
-        if (!EU) return null;
-        if ("quest" === UU.questCompletionKind && 0 === aU.active.length && !this.hasPendingQuestPopup()) return {
+      findFollowUp(CC) {
+        var FC;
+        const zC = this.getJournal();
+        if (!zC || this.hasPendingQuestPopup() || uF(CC)) return null;
+        const IC = "started" === CC.questCompletionKind ? zC.active.some((FC => FC.id === CC.questCompletionQuestId)) : "quest" === CC.questCompletionKind ? zC.completed.some((FC => FC.id === CC.questCompletionQuestId)) : [...zC.active, ...zC.completed].some((FC => FC.id === CC.questCompletionQuestId && FC.subquests.some((FC => FC.id === CC.questCompletionStepId && "completed" === FC.status))));
+        if (!IC) return null;
+        if ("quest" === CC.questCompletionKind && 0 === zC.active.length && !this.hasPendingQuestPopup()) return {
           kind: "explore"
         };
-        const cU = aU.active.find((UU => UU.id === aU.trackedQuestId)),
-          XU = null !== (pU = null === cU || void 0 === cU ? void 0 : cU.subquests.find((UU => "ready" === UU.status))) && void 0 !== pU ? pU : null === cU || void 0 === cU ? void 0 : cU.subquests.find((UU => "active" === UU.status));
-        return XU ? {
+        const wC = zC.active.find((CC => CC.id === zC.trackedQuestId)),
+          cC = null !== (FC = null === wC || void 0 === wC ? void 0 : wC.subquests.find((CC => "ready" === CC.status))) && void 0 !== FC ? FC : null === wC || void 0 === wC ? void 0 : wC.subquests.find((CC => "active" === CC.status));
+        return cC ? {
           kind: "step",
-          questId: cU.id,
-          questNameKey: cU.nameKey,
-          step: XU
+          questId: wC.id,
+          questNameKey: wC.nameKey,
+          step: cC
         } : null
       }
       hasPendingQuestPopup() {
-        return this.pending.some((UU => !Np(UU)))
+        return this.pending.some((CC => !uF(CC)))
       }
       advance() {
-        var UU;
-        this.current = this.held ? null : null !== (UU = this.pending.shift()) && void 0 !== UU ? UU : null, this.followUp = null, null !== this.current && (this.token++, this.shownAt = this.now(), this.expiresAt = this.shownAt + this.durationMs(), this.onShown(this.current.questCompletionKind))
+        var CC;
+        this.current = this.held ? null : null !== (CC = this.pending.shift()) && void 0 !== CC ? CC : null, this.followUp = null, null !== this.current && (this.token++, this.shownAt = this.now(), this.expiresAt = this.shownAt + this.durationMs(), this.onShown(this.current.questCompletionKind))
       }
     }
 
-    function Np(UU) {
-      return Lp(UU.questCompletionKind)
+    function uF(CC) {
+      return qF(CC.questCompletionKind)
     }
 
-    function Lp(UU) {
-      return "skillLevel" === UU || "landmark" === UU || "npcNote" === UU
+    function qF(CC) {
+      return "skillLevel" === CC || "landmark" === CC || "npcNote" === CC
     }
-    var Gp = aU(67066),
-      Sp = aU(67132);
-    const ip = "undefined" !== typeof window && "changed" === new URLSearchParams(window.location.search).get("skyNavWrites");
-    class jp {
-      constructor(UU, pU) {
-        this.element = UU, this.changedOnly = pU, this.written = new Map
+    var dF = zC(66367),
+      hF = zC(66421);
+    const TF = "undefined" !== typeof window && "changed" === new URLSearchParams(window.location.search).get("skyNavWrites");
+    class BF {
+      constructor(CC, FC) {
+        this.element = CC, this.changedOnly = FC, this.written = new Map
       }
-      repeats(UU, pU) {
-        return !!this.changedOnly && (this.written.get(UU) === pU || (this.written.set(UU, pU), !1))
+      repeats(CC, FC) {
+        return !!this.changedOnly && (this.written.get(CC) === FC || (this.written.set(CC, FC), !1))
       }
-      style(UU, pU) {
-        this.repeats(UU, pU) || (this.element.style[UU] = pU)
+      style(CC, FC) {
+        this.repeats(CC, FC) || (this.element.style[CC] = FC)
       }
-      variable(UU, pU) {
-        this.repeats(UU, pU) || this.element.style.setProperty(UU, pU)
+      variable(CC, FC) {
+        this.repeats(CC, FC) || this.element.style.setProperty(CC, FC)
       }
-      toggleClass(UU, pU) {
-        this.repeats(UU, pU) || this.element.classList.toggle(UU, pU)
+      toggleClass(CC, FC) {
+        this.repeats(CC, FC) || this.element.classList.toggle(CC, FC)
       }
-      hidden(UU) {
-        this.repeats("hidden", UU) || this.element.hidden === UU || (this.element.hidden = UU)
+      hidden(CC) {
+        this.repeats("hidden", CC) || this.element.hidden === CC || (this.element.hidden = CC)
       }
-      text(UU) {
-        this.repeats("text", UU) || this.element.textContent === UU || (this.element.textContent = UU)
+      text(CC) {
+        this.repeats("text", CC) || this.element.textContent === CC || (this.element.textContent = CC)
       }
-      title(UU) {
-        this.repeats("title", UU) || this.element.title === UU || (this.element.title = UU)
+      title(CC) {
+        this.repeats("title", CC) || this.element.title === CC || (this.element.title = CC)
       }
     }
-    var ep = aU(66826),
-      Qp = aU(4822);
-    const tp = [{
+    var XF = zC(66162),
+      mF = zC(4837);
+    const LF = [{
       lobes: [3, 4],
       amount: [.04, .055]
     }, {
@@ -1290,56 +1290,56 @@ export const modules = {
       amount: [.025, .035]
     }];
 
-    function Jp(UU) {
-      const pU = new Qp.j(UU);
+    function lF(CC) {
+      const FC = new mF.g(CC);
       return {
         radius: 45,
         squareness: 3,
-        wobbles: tp.map((UU => {
+        wobbles: LF.map((CC => {
           let {
-            lobes: aU,
-            amount: EU
-          } = UU;
+            lobes: zC,
+            amount: IC
+          } = CC;
           return {
-            lobes: aU[Math.floor(pU.next() * aU.length)],
-            amount: EU[0] + pU.next() * (EU[1] - EU[0]),
-            phase: 2 * pU.next() * Math.PI
+            lobes: zC[Math.floor(FC.next() * zC.length)],
+            amount: IC[0] + FC.next() * (IC[1] - IC[0]),
+            phase: 2 * FC.next() * Math.PI
           }
         })),
         samples: 160
       }
     }
 
-    function yp(UU) {
+    function eF(CC) {
       let {
-        radius: pU,
-        squareness: aU,
-        wobbles: EU,
-        samples: cU
-      } = UU;
-      const XU = [];
-      for (let dU = 0; dU < cU; dU++) {
-        const UU = 2 * Math.PI * dU / cU,
-          HU = Math.cos(UU),
-          sU = Math.sin(UU),
-          hU = pU * (Math.abs(HU) ** aU + Math.abs(sU) ** aU) ** (-1 / aU) * EU.reduce(((pU, aU) => {
+        radius: FC,
+        squareness: zC,
+        wobbles: IC,
+        samples: wC
+      } = CC;
+      const cC = [];
+      for (let gC = 0; gC < wC; gC++) {
+        const CC = 2 * Math.PI * gC / wC,
+          yC = Math.cos(CC),
+          kC = Math.sin(CC),
+          GC = FC * (Math.abs(yC) ** zC + Math.abs(kC) ** zC) ** (-1 / zC) * IC.reduce(((FC, zC) => {
             let {
-              lobes: EU,
-              amount: cU,
-              phase: XU
-            } = aU;
-            return pU + cU * Math.sin(EU * UU + XU)
+              lobes: IC,
+              amount: wC,
+              phase: cC
+            } = zC;
+            return FC + wC * Math.sin(IC * CC + cC)
           }), 1);
-        XU.push(`${(50+hU*HU).toFixed(2)} ${(50+hU*sU).toFixed(2)}`)
+        cC.push(`${(50+GC*yC).toFixed(2)} ${(50+GC*kC).toFixed(2)}`)
       }
-      return `M${XU.join("L")}Z`
+      return `M${cC.join("L")}Z`
     }
-    var kp = aU(3847);
-    const op = `${aU(7462).s}, .TopRightElementsLeft > :not(.TopRightAlerts), .TopRightAlerts > *, .TopRightElementsRight > *, .MiddleTextTopContainer`;
-    class gp {
+    var sF = zC(3872);
+    const jF = `${zC(7477).G}, .TopRightElementsLeft > :not(.TopRightAlerts), .TopRightAlerts > *, .TopRightElementsRight > *, .MiddleTextTopContainer`;
+    class KF {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ip;
-        this.changedOnly = UU, this.compassSpacing = 1, this.compassSize = {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TF;
+        this.changedOnly = CC, this.compassSpacing = 1, this.compassSize = {
           trackHalfWidth: 0,
           screenHalfWidth: 0
         }, this.compass = null, this.terrain = null, this.terrainShown = !0, this.stopTerrain = null, this.searchAreaPath = {
@@ -1358,584 +1358,584 @@ export const modules = {
         }, this.viewport = {
           width: 0,
           height: 0
-        }, this.stopLayout = null, this.stopWaypoint = null, this.stopWaypointOrigin = null, this.waypointOriginToken = null, this.waypointLaunch = null, this.markers = new Map, this.compassFrames = 0, this.cardinals = [], this.frame = null, this.gM = !1, this.mountCompass = UU => {
-          var pU;
-          if (null === (pU = this.stopLayout) || void 0 === pU || pU.call(this), this.stopLayout = null, this.markers.clear(), this.cardinals = [], this.compass = null, !UU || this.gM) return;
-          const aU = UU.querySelector(".SkyblockCompassTrack");
+        }, this.stopLayout = null, this.stopWaypoint = null, this.stopWaypointOrigin = null, this.waypointOriginToken = null, this.waypointLaunch = null, this.markers = new Map, this.compassFrames = 0, this.cardinals = [], this.frame = null, this.zi = !1, this.mountCompass = CC => {
+          var FC;
+          if (null === (FC = this.stopLayout) || void 0 === FC || FC.call(this), this.stopLayout = null, this.markers.clear(), this.cardinals = [], this.compass = null, !CC || this.zi) return;
+          const zC = CC.querySelector(".SkyblockCompassTrack");
           this.compass = {
-            root: this.part(UU),
-            track: aU,
-            label: this.part(UU.querySelector(".SkyblockCompassLabel"))
-          }, aU.replaceChildren();
-          for (let cU = 0; cU < 4; cU++) {
-            const UU = document.createElement("span");
-            UU.className = "SkyblockCompassCardinal", aU.appendChild(UU), this.cardinals.push(this.part(UU))
+            root: this.part(CC),
+            track: zC,
+            label: this.part(CC.querySelector(".SkyblockCompassLabel"))
+          }, zC.replaceChildren();
+          for (let wC = 0; wC < 4; wC++) {
+            const CC = document.createElement("span");
+            CC.className = "SkyblockCompassCardinal", zC.appendChild(CC), this.cardinals.push(this.part(CC))
           }
-          const EU = (0, ep.e)(op, [UU], this.layout);
+          const IC = (0, XF.c)(jF, [CC], this.layout);
           this.stopLayout = () => {
-            EU(), aU.replaceChildren()
+            IC(), zC.replaceChildren()
           }, this.render(this.frame)
-        }, this.mountTerrain = UU => {
-          var pU;
-          if (null === (pU = this.stopTerrain) || void 0 === pU || pU.call(this), this.stopTerrain = null, this.terrain = null, this.terrainShown = !this.changedOnly, UU && !this.gM && (this.terrain = this.part(UU), this.changedOnly)) {
-            const pU = new ResizeObserver((() => {
-              this.terrainShown = UU.offsetWidth > 0, this.render(this.frame)
+        }, this.mountTerrain = CC => {
+          var FC;
+          if (null === (FC = this.stopTerrain) || void 0 === FC || FC.call(this), this.stopTerrain = null, this.terrain = null, this.terrainShown = !this.changedOnly, CC && !this.zi && (this.terrain = this.part(CC), this.changedOnly)) {
+            const FC = new ResizeObserver((() => {
+              this.terrainShown = CC.offsetWidth > 0, this.render(this.frame)
             }));
-            pU.observe(UU), this.stopTerrain = () => {
-              pU.disconnect()
+            FC.observe(CC), this.stopTerrain = () => {
+              FC.disconnect()
             }
           }
           this.render(this.frame)
-        }, this.mountMinimapSearchArea = UU => {
-          this.mountSearchArea("minimap", UU)
-        }, this.mountMapSearchArea = UU => {
-          this.mountSearchArea("map", UU)
-        }, this.mountPlayer = UU => {
-          this.player = UU && !this.gM ? this.part(UU) : null, this.render(this.frame)
-        }, this.mountWaypoint = UU => {
-          var pU, aU;
-          if (null === (pU = this.stopWaypoint) || void 0 === pU || pU.call(this), this.stopWaypoint = null, this.waypoint = null, this.markerIcon = null, !UU || this.gM) return;
-          const EU = UU.querySelector(".SkyblockQuestWaypointMarker");
-          EU.replaceChildren((0, Sp.e)("quest")), this.markerIcon = "quest", this.waypoint = {
-            root: this.part(UU),
-            marker: this.part(EU),
-            clip: this.part(UU.querySelector(".SkyblockQuestWaypointTextClip")),
-            text: this.part(UU.querySelector(".SkyblockQuestWaypointText")),
-            label: this.part(UU.querySelector(".SkyblockQuestWaypointLabel")),
-            distance: this.part(UU.querySelector(".SkyblockQuestWaypointDistance")),
-            hint: this.part(UU.querySelector(".SkyblockQuestWaypointHint"))
+        }, this.mountMinimapSearchArea = CC => {
+          this.mountSearchArea("minimap", CC)
+        }, this.mountMapSearchArea = CC => {
+          this.mountSearchArea("map", CC)
+        }, this.mountPlayer = CC => {
+          this.player = CC && !this.zi ? this.part(CC) : null, this.render(this.frame)
+        }, this.mountWaypoint = CC => {
+          var FC, zC;
+          if (null === (FC = this.stopWaypoint) || void 0 === FC || FC.call(this), this.stopWaypoint = null, this.waypoint = null, this.markerIcon = null, !CC || this.zi) return;
+          const IC = CC.querySelector(".SkyblockQuestWaypointMarker");
+          IC.replaceChildren((0, hF.c)("quest")), this.markerIcon = "quest", this.waypoint = {
+            root: this.part(CC),
+            marker: this.part(IC),
+            clip: this.part(CC.querySelector(".SkyblockQuestWaypointTextClip")),
+            text: this.part(CC.querySelector(".SkyblockQuestWaypointText")),
+            label: this.part(CC.querySelector(".SkyblockQuestWaypointLabel")),
+            distance: this.part(CC.querySelector(".SkyblockQuestWaypointDistance")),
+            hint: this.part(CC.querySelector(".SkyblockQuestWaypointHint"))
           };
-          const cU = () => {
+          const wC = () => {
               this.waypointMarkerSize = {
-                width: EU.offsetWidth,
-                height: EU.offsetHeight
+                width: IC.offsetWidth,
+                height: IC.offsetHeight
               }, this.waypointInset = {
-                x: EU.offsetWidth / 2 + 8,
-                top: EU.offsetHeight + 8,
+                x: IC.offsetWidth / 2 + 8,
+                top: IC.offsetHeight + 8,
                 bottom: 8
               }
             },
-            XU = new ResizeObserver((() => {
-              cU(), this.render(this.frame)
+            cC = new ResizeObserver((() => {
+              wC(), this.render(this.frame)
             }));
-          XU.observe(EU, {
+          cC.observe(IC, {
             box: "border-box"
           });
-          const dU = () => {
+          const gC = () => {
             this.viewport = {
               width: window.innerWidth,
               height: window.innerHeight
             }
           };
-          window.addEventListener("resize", dU), null === (aU = window.visualViewport) || void 0 === aU || aU.addEventListener("resize", dU), this.stopWaypoint = () => {
-            var UU;
-            XU.disconnect(), window.removeEventListener("resize", dU), null === (UU = window.visualViewport) || void 0 === UU || UU.removeEventListener("resize", dU)
-          }, dU(), cU(), this.render(this.frame)
-        }, this.mountWaypointOrigin = UU => {
-          var pU;
-          if (null === (pU = this.stopWaypointOrigin) || void 0 === pU || pU.call(this), this.stopWaypointOrigin = null, this.waypointLaunch = null, this.waypointOriginToken = UU && !this.gM ? Number(UU.dataset.notificationToken) : null, UU && !this.gM && !(0, kp.b)()) {
-            const pU = {
-              nameKey: UU.dataset.waypointNameKey,
+          window.addEventListener("resize", gC), null === (zC = window.visualViewport) || void 0 === zC || zC.addEventListener("resize", gC), this.stopWaypoint = () => {
+            var CC;
+            cC.disconnect(), window.removeEventListener("resize", gC), null === (CC = window.visualViewport) || void 0 === CC || CC.removeEventListener("resize", gC)
+          }, gC(), wC(), this.render(this.frame)
+        }, this.mountWaypointOrigin = CC => {
+          var FC;
+          if (null === (FC = this.stopWaypointOrigin) || void 0 === FC || FC.call(this), this.stopWaypointOrigin = null, this.waypointLaunch = null, this.waypointOriginToken = CC && !this.zi ? Number(CC.dataset.notificationToken) : null, CC && !this.zi && !(0, sF.b)()) {
+            const FC = {
+              nameKey: CC.dataset.waypointNameKey,
               x: 0,
               y: 0,
               startedAt: null
             };
-            this.waypointLaunch = pU;
-            const aU = () => {
-                const aU = UU.getBoundingClientRect();
-                pU.x = (aU.left + aU.width / 2) / window.innerWidth * 100, pU.y = (aU.top + aU.height / 2) / window.innerHeight * 100
+            this.waypointLaunch = FC;
+            const zC = () => {
+                const zC = CC.getBoundingClientRect();
+                FC.x = (zC.left + zC.width / 2) / window.innerWidth * 100, FC.y = (zC.top + zC.height / 2) / window.innerHeight * 100
               },
-              EU = new ResizeObserver(aU);
-            EU.observe(UU.parentElement), EU.observe(UU), window.addEventListener("resize", aU), this.stopWaypointOrigin = () => {
-              EU.disconnect(), window.removeEventListener("resize", aU)
-            }, aU()
+              IC = new ResizeObserver(zC);
+            IC.observe(CC.parentElement), IC.observe(CC), window.addEventListener("resize", zC), this.stopWaypointOrigin = () => {
+              IC.disconnect(), window.removeEventListener("resize", zC)
+            }, zC()
           }
           this.render(this.frame)
         }, this.layout = () => {
           if (!this.compass) return;
-          const UU = this.compass.root.element,
-            pU = getComputedStyle(UU),
-            aU = getComputedStyle(document.documentElement),
-            EU = parseFloat(aU.fontSize),
-            cU = parseFloat(pU.getPropertyValue("--compass-icon-size")) * EU,
-            XU = "1" === pU.getPropertyValue("--compass-fit-top").trim(),
-            dU = XU ? 1 : 8,
-            HU = Array.from(document.querySelectorAll(op), (UU => {
-              var pU;
-              return (null !== (pU = UU.querySelector(".MiddleTextTop")) && void 0 !== pU ? pU : UU).getBoundingClientRect()
-            })).filter((UU => UU.width > 0 && UU.height > 0));
-          let sU = (parseFloat(aU.getPropertyValue("--notchTop")) || 0) + dU,
-            hU = "";
-          if (XU) {
-            const pU = window.innerWidth / 2,
-              aU = UU.getBoundingClientRect().height,
-              XU = [sU, ...HU.map((UU => Math.max(sU, UU.bottom + dU)))].sort(((UU, pU) => UU - pU));
-            for (const UU of XU) {
-              let XU = pU - 8;
-              for (const EU of HU) EU.bottom + dU <= UU || EU.top >= UU + aU + dU || (XU = Math.min(XU, EU.right <= pU ? pU - EU.right - 8 : EU.left - pU - 8));
-              const DU = 2 * XU - cU;
-              if (DU >= 16 * EU) {
-                hU = `${DU}px`, sU = UU;
+          const CC = this.compass.root.element,
+            FC = getComputedStyle(CC),
+            zC = getComputedStyle(document.documentElement),
+            IC = parseFloat(zC.fontSize),
+            wC = parseFloat(FC.getPropertyValue("--compass-icon-size")) * IC,
+            cC = "1" === FC.getPropertyValue("--compass-fit-top").trim(),
+            gC = cC ? 1 : 8,
+            yC = Array.from(document.querySelectorAll(jF), (CC => {
+              var FC;
+              return (null !== (FC = CC.querySelector(".MiddleTextTop")) && void 0 !== FC ? FC : CC).getBoundingClientRect()
+            })).filter((CC => CC.width > 0 && CC.height > 0));
+          let kC = (parseFloat(zC.getPropertyValue("--notchTop")) || 0) + gC,
+            GC = "";
+          if (cC) {
+            const FC = window.innerWidth / 2,
+              zC = CC.getBoundingClientRect().height,
+              cC = [kC, ...yC.map((CC => Math.max(kC, CC.bottom + gC)))].sort(((CC, FC) => CC - FC));
+            for (const CC of cC) {
+              let cC = FC - 8;
+              for (const IC of yC) IC.bottom + gC <= CC || IC.top >= CC + zC + gC || (cC = Math.min(cC, IC.right <= FC ? FC - IC.right - 8 : IC.left - FC - 8));
+              const vC = 2 * cC - wC;
+              if (vC >= 16 * IC) {
+                GC = `${vC}px`, kC = CC;
                 break
               }
             }
           }
-          UU.style.maxWidth !== hU && (UU.style.maxWidth = hU);
-          const DU = UU.getBoundingClientRect(),
-            vU = this.compassSize.trackHalfWidth;
-          if (DU.width > 0) {
-            const UU = this.compass.track.getBoundingClientRect();
+          CC.style.maxWidth !== GC && (CC.style.maxWidth = GC);
+          const vC = CC.getBoundingClientRect(),
+            pC = this.compassSize.trackHalfWidth;
+          if (vC.width > 0) {
+            const CC = this.compass.track.getBoundingClientRect();
             this.compassSize = {
-              trackHalfWidth: UU.width / 2,
+              trackHalfWidth: CC.width / 2,
               screenHalfWidth: window.innerWidth / 2
-            }, this.compassSpacing = 4 * cU / UU.width
+            }, this.compassSpacing = 4 * wC / CC.width
           }
-          if (!hU)
-            for (const AU of HU) AU.right > DU.left - 8 && AU.left < DU.right + 8 && (sU = Math.max(sU, AU.bottom + dU));
-          UU.style.top = `${sU}px`, this.compassSize.trackHalfWidth !== vU && this.render(this.frame)
+          if (!GC)
+            for (const nC of yC) nC.right > vC.left - 8 && nC.left < vC.right + 8 && (kC = Math.max(kC, nC.bottom + gC));
+          CC.style.top = `${kC}px`, this.compassSize.trackHalfWidth !== pC && this.render(this.frame)
         }
       }
-      part(UU) {
-        return new jp(UU, this.changedOnly)
+      part(CC) {
+        return new BF(CC, this.changedOnly)
       }
-      mountSearchArea(UU, pU) {
-        this.searchAreas[UU] = pU && !this.gM ? this.part(pU) : null, this.render(this.frame)
+      mountSearchArea(CC, FC) {
+        this.searchAreas[CC] = FC && !this.zi ? this.part(FC) : null, this.render(this.frame)
       }
-      render(UU) {
-        if (this.gM) return;
-        if (this.frame = UU, this.compass && (this.compass.root.hidden(!UU), UU)) {
-          const pU = this.compassSize.trackHalfWidth / 50;
-          UU.compass.cardinals.forEach(((UU, aU) => {
-            const EU = this.cardinals[aU];
-            EU.text(UU.name), EU.hidden(UU.hidden), UU.hidden || EU.style("translate", UU.left * pU + "px")
+      render(CC) {
+        if (this.zi) return;
+        if (this.frame = CC, this.compass && (this.compass.root.hidden(!CC), CC)) {
+          const FC = this.compassSize.trackHalfWidth / 50;
+          CC.compass.cardinals.forEach(((CC, zC) => {
+            const IC = this.cardinals[zC];
+            IC.text(CC.name), IC.hidden(CC.hidden), CC.hidden || IC.style("translate", CC.left * FC + "px")
           }));
-          const aU = ++this.compassFrames;
-          UU.compass.markers.forEach(((EU, cU) => {
-            var XU;
-            let dU = this.markers.get(EU.id);
-            if (!dU) {
-              const UU = document.createElement("span");
-              UU.className = "SkyblockCompassMarker", dU = {
-                part: this.part(UU),
+          const zC = ++this.compassFrames;
+          CC.compass.markers.forEach(((IC, wC) => {
+            var cC;
+            let gC = this.markers.get(IC.id);
+            if (!gC) {
+              const CC = document.createElement("span");
+              CC.className = "SkyblockCompassMarker", gC = {
+                part: this.part(CC),
                 icon: "",
-                seen: aU
-              }, this.markers.set(EU.id, dU), this.compass.track.appendChild(UU)
+                seen: zC
+              }, this.markers.set(IC.id, gC), this.compass.track.appendChild(CC)
             }
-            dU.seen = aU;
+            gC.seen = zC;
             const {
-              part: HU
-            } = dU;
-            dU.icon !== EU.icon && (dU.icon = EU.icon, HU.element.dataset.icon = EU.icon, HU.element.replaceChildren((0, Sp.e)(EU.icon))), HU.style("color", null !== (XU = EU.colour) && void 0 !== XU ? XU : ""), HU.style("translate", EU.left * pU + "px"), HU.style("zIndex", String(UU.compass.markers.length - cU)), HU.title(EU.name)
+              part: yC
+            } = gC;
+            gC.icon !== IC.icon && (gC.icon = IC.icon, yC.element.dataset.icon = IC.icon, yC.element.replaceChildren((0, hF.c)(IC.icon))), yC.style("color", null !== (cC = IC.colour) && void 0 !== cC ? cC : ""), yC.style("translate", IC.left * FC + "px"), yC.style("zIndex", String(CC.compass.markers.length - wC)), yC.title(IC.name)
           }));
-          for (const [UU, EU] of this.markers) EU.seen !== aU && (EU.part.element.remove(), this.markers.delete(UU));
-          this.compass.label.text(UU.compass.label)
+          for (const [CC, IC] of this.markers) IC.seen !== zC && (IC.part.element.remove(), this.markers.delete(CC));
+          this.compass.label.text(CC.compass.label)
         }
-        this.terrain && (this.terrain.hidden(!(null !== UU && void 0 !== UU && UU.player)), null !== UU && void 0 !== UU && UU.player && this.terrainShown && (this.terrain.style("transform", (0, XU.k)(UU.player)), this.terrain.variable("--minimap-icon-rotation", -UU.player.rotation + "rad")));
-        const pU = null === UU || void 0 === UU ? void 0 : UU.searchArea;
-        for (const aU of [this.terrainShown ? this.searchAreas.minimap : null, this.searchAreas.map])
-          if (aU && (aU.hidden(!pU), pU)) {
-            this.searchAreaPath.seed !== pU.shapeSeed && (this.searchAreaPath = {
-              seed: pU.shapeSeed,
-              d: yp(Jp(pU.shapeSeed))
+        this.terrain && (this.terrain.hidden(!(null !== CC && void 0 !== CC && CC.player)), null !== CC && void 0 !== CC && CC.player && this.terrainShown && (this.terrain.style("transform", (0, cC.j)(CC.player)), this.terrain.variable("--minimap-icon-rotation", -CC.player.rotation + "rad")));
+        const FC = null === CC || void 0 === CC ? void 0 : CC.searchArea;
+        for (const zC of [this.terrainShown ? this.searchAreas.minimap : null, this.searchAreas.map])
+          if (zC && (zC.hidden(!FC), FC)) {
+            this.searchAreaPath.seed !== FC.shapeSeed && (this.searchAreaPath = {
+              seed: FC.shapeSeed,
+              d: eF(lF(FC.shapeSeed))
             });
             const {
-              element: UU
-            } = aU;
-            if (UU.dataset.shapeSeed !== pU.shapeSeed) {
-              UU.dataset.shapeSeed = pU.shapeSeed;
-              for (const pU of UU.querySelectorAll("path")) pU.setAttribute("d", this.searchAreaPath.d)
+              element: CC
+            } = zC;
+            if (CC.dataset.shapeSeed !== FC.shapeSeed) {
+              CC.dataset.shapeSeed = FC.shapeSeed;
+              for (const FC of CC.querySelectorAll("path")) FC.setAttribute("d", this.searchAreaPath.d)
             }
-            aU.style("left", `${pU.left}%`), aU.style("top", `${pU.top}%`), aU.style("width", `${pU.width}%`), aU.style("height", `${pU.height}%`)
-          } if (this.player && (this.player.hidden(!(null !== UU && void 0 !== UU && UU.player) || UU.player.hidden), null !== UU && void 0 !== UU && UU.player && (this.player.style("left", `${UU.player.left}%`), this.player.style("top", `${UU.player.top}%`), this.player.variable("--map-player-rotation", -UU.player.rotation + "rad"))), this.waypoint) {
+            zC.style("left", `${FC.left}%`), zC.style("top", `${FC.top}%`), zC.style("width", `${FC.width}%`), zC.style("height", `${FC.height}%`)
+          } if (this.player && (this.player.hidden(!(null !== CC && void 0 !== CC && CC.player) || CC.player.hidden), null !== CC && void 0 !== CC && CC.player && (this.player.style("left", `${CC.player.left}%`), this.player.style("top", `${CC.player.top}%`), this.player.variable("--map-player-rotation", -CC.player.rotation + "rad"))), this.waypoint) {
           const {
-            root: pU,
-            marker: aU,
-            clip: EU,
-            text: cU,
-            label: XU,
-            distance: dU,
-            hint: HU
-          } = this.waypoint, sU = !(null !== UU && void 0 !== UU && UU.waypoint) || null !== UU.waypoint.popupToken && UU.waypoint.popupToken !== this.waypointOriginToken;
-          pU.hidden(sU);
-          let hU = 1;
-          const DU = this.waypointLaunch;
-          if (!sU && DU && UU.waypoint.nameKey === DU.nameKey) {
-            const UU = performance.now();
-            DU.startedAt ??= UU, hU = Math.min(1, Math.max(0, (UU - DU.startedAt - 450) / 1e3)), aU.style("opacity", String(Math.min(1, (UU - DU.startedAt) / 150))), 1 === hU && (this.waypointLaunch = null)
-          } else aU.style("opacity", ""), DU && null !== DU.startedAt && (this.waypointLaunch = null);
-          if (pU.toggleClass("Launching", hU < 1), null !== UU && void 0 !== UU && UU.waypoint) {
-            const pU = this.waypointInset,
-              sU = "quest_talk" === UU.waypoint.markerIcon ? Op(UU.waypoint, this.waypointMarkerSize, this.viewport) : UU.waypoint,
-              vU = (0, Gp.d)(sU, pU, this.viewport),
-              AU = hU * hU * (3 - 2 * hU),
-              nU = hU < 1 ? DU.x + (vU.x - DU.x) * AU : vU.x,
-              MU = hU < 1 ? DU.y + (vU.y - DU.y) * AU : vU.y;
-            aU.style("translate", `${nU}vw ${MU}vh`), EU.style("clipPath", `inset(${pU.top}px ${pU.x}px ${pU.bottom}px)`), cU.hidden(hU < 1 || !UU.waypoint.text), cU.style("opacity", String(1 - UU.waypoint.nearness)), UU.waypoint.text && cU.style("translate", `${UU.waypoint.text.x}vw ${UU.waypoint.text.y}vh`), XU.text(UU.waypoint.name), this.markerIcon !== UU.waypoint.markerIcon && (this.markerIcon = UU.waypoint.markerIcon, aU.element.replaceChildren((0, Sp.e)(this.markerIcon))), dU.text(UU.waypoint.distance), HU.hidden(null === UU.waypoint.hint), null !== UU.waypoint.hint && HU.text(UU.waypoint.hint)
+            root: FC,
+            marker: zC,
+            clip: IC,
+            text: wC,
+            label: cC,
+            distance: gC,
+            hint: yC
+          } = this.waypoint, kC = !(null !== CC && void 0 !== CC && CC.waypoint) || null !== CC.waypoint.popupToken && CC.waypoint.popupToken !== this.waypointOriginToken;
+          FC.hidden(kC);
+          let GC = 1;
+          const vC = this.waypointLaunch;
+          if (!kC && vC && CC.waypoint.nameKey === vC.nameKey) {
+            const CC = performance.now();
+            vC.startedAt ??= CC, GC = Math.min(1, Math.max(0, (CC - vC.startedAt - 450) / 1e3)), zC.style("opacity", String(Math.min(1, (CC - vC.startedAt) / 150))), 1 === GC && (this.waypointLaunch = null)
+          } else zC.style("opacity", ""), vC && null !== vC.startedAt && (this.waypointLaunch = null);
+          if (FC.toggleClass("Launching", GC < 1), null !== CC && void 0 !== CC && CC.waypoint) {
+            const FC = this.waypointInset,
+              kC = "quest_talk" === CC.waypoint.markerIcon ? AF(CC.waypoint, this.waypointMarkerSize, this.viewport) : CC.waypoint,
+              pC = (0, dF.c)(kC, FC, this.viewport),
+              nC = GC * GC * (3 - 2 * GC),
+              MC = GC < 1 ? vC.x + (pC.x - vC.x) * nC : pC.x,
+              NC = GC < 1 ? vC.y + (pC.y - vC.y) * nC : pC.y;
+            zC.style("translate", `${MC}vw ${NC}vh`), IC.style("clipPath", `inset(${FC.top}px ${FC.x}px ${FC.bottom}px)`), wC.hidden(GC < 1 || !CC.waypoint.text), wC.style("opacity", String(1 - CC.waypoint.nearness)), CC.waypoint.text && wC.style("translate", `${CC.waypoint.text.x}vw ${CC.waypoint.text.y}vh`), cC.text(CC.waypoint.name), this.markerIcon !== CC.waypoint.markerIcon && (this.markerIcon = CC.waypoint.markerIcon, zC.element.replaceChildren((0, hF.c)(this.markerIcon))), gC.text(CC.waypoint.distance), yC.hidden(null === CC.waypoint.hint), null !== CC.waypoint.hint && yC.text(CC.waypoint.hint)
           }
         }
       }
       dispose() {
-        var UU, pU, aU;
-        this.mountWaypointOrigin(null), this.render(null), null === (UU = this.stopLayout) || void 0 === UU || UU.call(this), this.stopLayout = null, null === (pU = this.stopWaypoint) || void 0 === pU || pU.call(this), this.stopWaypoint = null, this.compass = null, null === (aU = this.stopTerrain) || void 0 === aU || aU.call(this), this.stopTerrain = null, this.terrain = null, this.searchAreas = {
+        var CC, FC, zC;
+        this.mountWaypointOrigin(null), this.render(null), null === (CC = this.stopLayout) || void 0 === CC || CC.call(this), this.stopLayout = null, null === (FC = this.stopWaypoint) || void 0 === FC || FC.call(this), this.stopWaypoint = null, this.compass = null, null === (zC = this.stopTerrain) || void 0 === zC || zC.call(this), this.stopTerrain = null, this.terrain = null, this.searchAreas = {
           minimap: null,
           map: null
-        }, this.player = null, this.waypoint = null, this.markers.clear(), this.cardinals = [], this.gM = !0
+        }, this.player = null, this.waypoint = null, this.markers.clear(), this.cardinals = [], this.zi = !0
       }
     }
-    const mp = .55,
-      wp = .6;
+    const YF = .55,
+      rF = .6;
 
-    function Op(UU, pU, aU) {
-      if (!UU.text || null === UU.blockHeight || 0 === UU.nearness) return UU;
-      const EU = UU.blockHeight / 100 * aU.height,
-        cU = -UU.nearness * (mp * EU + pU.width / 2),
-        XU = UU.nearness * (wp * EU + pU.height / 2);
+    function AF(CC, FC, zC) {
+      if (!CC.text || null === CC.blockHeight || 0 === CC.nearness) return CC;
+      const IC = CC.blockHeight / 100 * zC.height,
+        wC = -CC.nearness * (YF * IC + FC.width / 2),
+        cC = CC.nearness * (rF * IC + FC.height / 2);
       return {
-        ...UU,
+        ...CC,
         text: {
-          x: UU.text.x + cU / aU.width * 100,
-          y: UU.text.y + XU / aU.height * 100
+          x: CC.text.x + wC / zC.width * 100,
+          y: CC.text.y + cC / zC.height * 100
         }
       }
     }
-    var Ua = aU(67296);
-    const pa = {
+    var oF = zC(66601);
+    const Cz = {
       talk: "quest_talk",
       search: "quest_search"
     };
-    class aa {
-      constructor(UU, pU, aU, EU) {
-        this.map = UU, this.quests = pU, this.compass = aU, this.display = new gp, this.translate = void 0, this.locale = "en-GB", this.metresFormat = new Intl.NumberFormat(this.locale), this.gM = !1, this.snapshot = null, this.texts = new Map, this.distanceTexts = {
+    class Fz {
+      constructor(CC, FC, zC, IC) {
+        this.map = CC, this.quests = FC, this.compass = zC, this.display = new KF, this.translate = void 0, this.locale = "en-GB", this.metresFormat = new Intl.NumberFormat(this.locale), this.zi = !1, this.snapshot = null, this.texts = new Map, this.distanceTexts = {
           metres: new Map,
           tenths: new Map
-        }, this.translate = EU
+        }, this.translate = IC
       }
-      setTranslator(UU, pU) {
-        this.translate = UU, this.locale = pU, this.metresFormat = new Intl.NumberFormat(pU), this.texts.clear(), this.distanceTexts.metres.clear(), this.distanceTexts.tenths.clear()
+      setTranslator(CC, FC) {
+        this.translate = CC, this.locale = FC, this.metresFormat = new Intl.NumberFormat(FC), this.texts.clear(), this.distanceTexts.metres.clear(), this.distanceTexts.tenths.clear()
       }
-      translateCached(UU) {
-        let pU = this.texts.get(UU);
-        return void 0 === pU && (pU = this.translate(UU), this.texts.set(UU, pU)), pU
+      translateCached(CC) {
+        let FC = this.texts.get(CC);
+        return void 0 === FC && (FC = this.translate(CC), this.texts.set(CC, FC)), FC
       }
-      distanceText(UU, pU) {
-        const aU = this.distanceTexts[pU],
-          EU = Math.round("tenths" === pU ? 10 * UU : UU);
-        let cU = aU.get(EU);
-        if (void 0 === cU) {
-          aU.size >= 500 && aU.clear();
-          const XU = "tenths" === pU ? lU(UU, this.locale) : this.metresFormat.format(EU);
-          cU = this.translate("skyblockGame:waypointDistance", {
-            distance: XU
-          }), aU.set(EU, cU)
+      distanceText(CC, FC) {
+        const zC = this.distanceTexts[FC],
+          IC = Math.round("tenths" === FC ? 10 * CC : CC);
+        let wC = zC.get(IC);
+        if (void 0 === wC) {
+          zC.size >= 500 && zC.clear();
+          const cC = "tenths" === FC ? aC(CC, this.locale) : this.metresFormat.format(IC);
+          wC = this.translate("skyblockGame:waypointDistance", {
+            distance: cC
+          }), zC.set(IC, wC)
         }
-        return cU
+        return wC
       }
       getSnapshot() {
         return this.snapshot
       }
-      afterRender(UU, pU, aU) {
-        if (this.gM) return;
-        if (!UU) return this.snapshot = null, void this.display.render(null);
-        const EU = this.map.getSnapshot().map,
-          cU = aU.cameraHeading,
-          dU = MU({
+      afterRender(CC, FC, zC) {
+        if (this.zi) return;
+        if (!CC) return this.snapshot = null, void this.display.render(null);
+        const IC = this.map.getSnapshot().map,
+          wC = zC.cameraHeading,
+          gC = NC({
             ...this.display.compassSize,
-            tanHalfFovX: aU.tanHalfFovX,
-            pitch: aU.cameraPitch
+            tanHalfFovX: zC.tanHalfFovX,
+            pitch: zC.cameraPitch
           }),
-          HU = [];
-        if (EU)
-          for (const XU of this.compass.frame(UU, cU, pU)) {
-            const UU = KU(XU.offset, dU);
-            null !== UU && HU.push({
-              ...XU,
-              left: UU
+          yC = [];
+        if (IC)
+          for (const cC of this.compass.frame(CC, wC, FC)) {
+            const CC = iC(cC.offset, gC);
+            null !== CC && yC.push({
+              ...cC,
+              left: CC
             })
           }
-        const sU = RU(HU, this.display.compassSpacing),
-          hU = WU(sU),
-          DU = UU => {
-            var pU;
-            return null !== (pU = UU.displayName) && void 0 !== pU ? pU : this.translateCached(UU.nameKey)
+        const kC = HC(yC, this.display.compassSpacing),
+          GC = WC(kC),
+          vC = CC => {
+            var FC;
+            return null !== (FC = CC.displayName) && void 0 !== FC ? FC : this.translateCached(CC.nameKey)
           },
-          vU = {
+          pC = {
             compass: {
-              markers: sU.map((UU => ({
-                id: UU.id,
-                icon: UU.icon,
-                colour: UU.colour,
-                name: DU(UU),
-                left: UU.left
+              markers: kC.map((CC => ({
+                id: CC.id,
+                icon: CC.icon,
+                colour: CC.colour,
+                name: vC(CC),
+                left: CC.left
               }))),
-              cardinals: Ua.b.map((UU => {
+              cardinals: oF.c.map((CC => {
                 let {
-                  name: pU,
-                  bearing: aU
-                } = UU;
-                const EU = KU(AU.e.computeShortestRotation(cU, aU), dU);
+                  name: FC,
+                  bearing: zC
+                } = CC;
+                const IC = iC(nC.e.computeShortestRotation(wC, zC), gC);
                 return {
-                  name: pU,
-                  left: null !== EU && void 0 !== EU ? EU : 0,
-                  hidden: null === EU
+                  name: FC,
+                  left: null !== IC && void 0 !== IC ? IC : 0,
+                  hidden: null === IC
                 }
               })),
-              label: hU ? `${DU(hU)} \xb7 ${this.distanceText(hU.distance,hU.distance<10?"tenths":"metres")}` : ""
+              label: GC ? `${vC(GC)} \xb7 ${this.distanceText(GC.distance,GC.distance<10?"tenths":"metres")}` : ""
             },
             searchArea: null,
             player: null,
             waypoint: null
           };
-        if (null !== EU && void 0 !== EU && EU.background) {
-          const pU = UU[0] - EU.mapOrigin[0],
-            aU = UU[2] - EU.mapOrigin[2],
-            [dU, HU] = (0, XU.d)(pU, aU, EU.background.bounds);
-          vU.player = {
-            left: dU,
-            top: HU,
-            hidden: dU < 0 || HU < 0 || dU > 100 || HU > 100,
-            rotation: (0, XU.g)(cU)
+        if (null !== IC && void 0 !== IC && IC.background) {
+          const FC = CC[0] - IC.mapOrigin[0],
+            zC = CC[2] - IC.mapOrigin[2],
+            [gC, yC] = (0, cC.e)(FC, zC, IC.background.bounds);
+          pC.player = {
+            left: gC,
+            top: yC,
+            hidden: gC < 0 || yC < 0 || gC > 100 || yC > 100,
+            rotation: (0, cC.h)(wC)
           }
         }
         const {
-          waypoint: nU
+          waypoint: MC
         } = this.quests.getSnapshot();
-        if ("search" === (null === nU || void 0 === nU ? void 0 : nU.questMarkerIcon) && null !== EU && void 0 !== EU && EU.background) {
+        if ("search" === (null === MC || void 0 === MC ? void 0 : MC.questMarkerIcon) && null !== IC && void 0 !== IC && IC.background) {
           const {
-            bounds: UU
-          } = EU.background, [pU, aU] = (0, XU.d)(nU.position[0] - EU.mapOrigin[0], nU.position[2] - EU.mapOrigin[2], UU);
-          vU.searchArea = {
-            left: pU,
-            top: aU,
-            width: 6400 / (UU.mapMaxX - UU.mapMinX),
-            height: 6400 / (UU.mapMaxZ - UU.mapMinZ),
-            shapeSeed: nU.nameKey
+            bounds: CC
+          } = IC.background, [FC, zC] = (0, cC.e)(MC.position[0] - IC.mapOrigin[0], MC.position[2] - IC.mapOrigin[2], CC);
+          pC.searchArea = {
+            left: FC,
+            top: zC,
+            width: 6400 / (CC.mapMaxX - CC.mapMinX),
+            height: 6400 / (CC.mapMaxZ - CC.mapMinZ),
+            shapeSeed: MC.nameKey
           }
         }
-        const VU = this.quests.getNotificationSnapshot(),
-          bU = "completion" === (null === VU || void 0 === VU ? void 0 : VU.phase) && !Lp(VU.kind);
-        if (nU && !bU) {
+        const tC = this.quests.getNotificationSnapshot(),
+          JC = "completion" === (null === tC || void 0 === tC ? void 0 : tC.phase) && !qF(tC.kind);
+        if (MC && !JC) {
           const {
-            position: pU
-          } = nU, EU = Math.hypot(pU[0] - UU[0], pU[1] - UU[1], pU[2] - UU[2]), cU = "talk" === nU.questMarkerIcon ? Math.min(1, Math.max(0, (10 - EU) / 5)) : 0, XU = aU.projectWorldPosToViewport(pU), dU = cU > 0 && XU ? aU.projectWorldPosToViewport([pU[0], pU[1] - 1, pU[2]]) : null, {
-            x: HU,
-            y: sU
-          } = null !== XU && void 0 !== XU ? XU : aU.projectWorldPosToScreenPos(pU);
-          vU.waypoint = {
-            x: HU,
-            y: sU,
-            text: XU,
-            nearness: cU * cU * (3 - 2 * cU),
-            blockHeight: XU && dU ? dU.y - XU.y : null,
-            name: this.translateCached(nU.nameKey),
-            nameKey: nU.nameKey,
-            markerIcon: nU.questMarkerIcon ? pa[nU.questMarkerIcon] : "quest",
-            popupToken: (null === VU || void 0 === VU ? void 0 : VU.waypointNameKey) === nU.nameKey ? VU.token : null,
-            distance: this.distanceText(EU, "metres"),
-            hint: "search" === nU.questMarkerIcon && Math.hypot(pU[0] - UU[0], pU[2] - UU[2]) <= 32 ? this.translateCached("skyblockGame:waypointSearchHint") : null
+            position: FC
+          } = MC, IC = Math.hypot(FC[0] - CC[0], FC[1] - CC[1], FC[2] - CC[2]), wC = "talk" === MC.questMarkerIcon ? Math.min(1, Math.max(0, (10 - IC) / 5)) : 0, cC = zC.projectWorldPosToViewport(FC), gC = wC > 0 && cC ? zC.projectWorldPosToViewport([FC[0], FC[1] - 1, FC[2]]) : null, {
+            x: yC,
+            y: kC
+          } = null !== cC && void 0 !== cC ? cC : zC.projectWorldPosToScreenPos(FC);
+          pC.waypoint = {
+            x: yC,
+            y: kC,
+            text: cC,
+            nearness: wC * wC * (3 - 2 * wC),
+            blockHeight: cC && gC ? gC.y - cC.y : null,
+            name: this.translateCached(MC.nameKey),
+            nameKey: MC.nameKey,
+            markerIcon: MC.questMarkerIcon ? Cz[MC.questMarkerIcon] : "quest",
+            popupToken: (null === tC || void 0 === tC ? void 0 : tC.waypointNameKey) === MC.nameKey ? tC.token : null,
+            distance: this.distanceText(IC, "metres"),
+            hint: "search" === MC.questMarkerIcon && Math.hypot(FC[0] - CC[0], FC[2] - CC[2]) <= 32 ? this.translateCached("skyblockGame:waypointSearchHint") : null
           }
         }
-        this.snapshot = vU, this.display.render(vU)
+        this.snapshot = pC, this.display.render(pC)
       }
       dispose() {
-        this.gM = !0, this.snapshot = null, this.display.dispose()
+        this.zi = !0, this.snapshot = null, this.display.dispose()
       }
     }
-    const Ea = "skyblockSkillsView";
-    class ca extends hU {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU,
-          EU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
-          cU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU => UU;
-        super(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.now = pU, this.translate = aU, this.locale = EU, this.itemName = cU, this.progress = null, this.selected = "foraging", this.pending = new Map, this.recent = null, this.nextLevelUpToken = 0, this.onLevelUp = () => {}, this.skillText = new Map, this.sourceText = new Map, this.numberFormat = void 0, this.snapshot = {
+    const zz = "skyblockSkillsView";
+    class Iz extends GC {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          zC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC => CC,
+          IC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
+          wC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : CC => CC;
+        super(CC, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.now = FC, this.translate = zC, this.locale = IC, this.itemName = wC, this.progress = null, this.selected = "foraging", this.pending = new Map, this.recent = null, this.nextLevelUpToken = 0, this.onLevelUp = () => {}, this.skillText = new Map, this.sourceText = new Map, this.numberFormat = void 0, this.snapshot = {
           enabled: !1,
           open: !1,
           skills: [],
           detail: null,
           overallLevel: null,
           hud: null
-        }, this.select = UU => {
-          this.selected = UU, this.emit()
+        }, this.select = CC => {
+          this.selected = CC, this.emit()
         }, this.numberFormat = new Intl.NumberFormat(this.locale)
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, pU !== this.locale && (this.numberFormat = new Intl.NumberFormat(pU)), this.locale = pU, this.itemName = aU, this.skillText.clear(), this.sourceText.clear(), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, FC !== this.locale && (this.numberFormat = new Intl.NumberFormat(FC)), this.locale = FC, this.itemName = zC, this.skillText.clear(), this.sourceText.clear(), this.emit()
       }
-      text(UU) {
-        let pU = this.skillText.get(UU);
-        return pU || (pU = {
-          label: this.translate(`skyblockGame:${UU}`),
-          description: this.translate(`skyblockGame:${UU}Description`)
-        }, this.skillText.set(UU, pU)), pU
+      text(CC) {
+        let FC = this.skillText.get(CC);
+        return FC || (FC = {
+          label: this.translate(`skyblockGame:${CC}`),
+          description: this.translate(`skyblockGame:${CC}Description`)
+        }, this.skillText.set(CC, FC)), FC
       }
-      sources(UU) {
-        if ("mining" === UU || "fishing" === UU) return this.buildSources(UU);
-        let pU = this.sourceText.get(UU);
-        return pU || (pU = this.buildSources(UU), this.sourceText.set(UU, pU)), pU
+      sources(CC) {
+        if ("mining" === CC || "fishing" === CC) return this.buildSources(CC);
+        let FC = this.sourceText.get(CC);
+        return FC || (FC = this.buildSources(CC), this.sourceText.set(CC, FC)), FC
       }
-      buildSources(UU) {
-        const pU = this.translate;
-        return "exploration" === UU ? [pU("skyblockGame:explorationZoneSource", {
+      buildSources(CC) {
+        const FC = this.translate;
+        return "exploration" === CC ? [FC("skyblockGame:explorationZoneSource", {
           xp: this.number(100)
-        }), pU("skyblockGame:explorationLandmarkSource", {
+        }), FC("skyblockGame:explorationLandmarkSource", {
           xp: this.number(50)
-        })] : "foraging" === UU ? [pU("skyblockGame:logSource", {
-          xp: this.number(qp["Maple Log"])
-        })] : "combat" === UU ? [pU("skyblockGame:creatureKillSource"), pU("skyblockGame:noEnvironmentalXp")] : "farming" === UU ? [pU("skyblockGame:cropSource", {
-          xp: this.number(Fp["Wheat|FreshlyGrown"])
-        }), pU("skyblockGame:terrainFarmingSource", {
+        })] : "foraging" === CC ? [FC("skyblockGame:logSource", {
+          xp: this.number(VF["Maple Log"])
+        })] : "combat" === CC ? [FC("skyblockGame:creatureKillSource"), FC("skyblockGame:noEnvironmentalXp")] : "farming" === CC ? [FC("skyblockGame:cropSource", {
+          xp: this.number(RF["Wheat|FreshlyGrown"])
+        }), FC("skyblockGame:terrainFarmingSource", {
           xp: this.number(2)
-        }), pU("skyblockGame:noYoungCropXp")] : Object.entries("mining" === UU ? Rp : Pp).map((UU => {
-          let [aU, EU] = UU;
-          return pU("skyblockGame:itemXpSource", {
-            item: this.itemName(aU),
-            xp: this.number(EU)
+        }), FC("skyblockGame:noYoungCropXp")] : Object.entries("mining" === CC ? HF : OF).map((CC => {
+          let [zC, IC] = CC;
+          return FC("skyblockGame:itemXpSource", {
+            item: this.itemName(zC),
+            xp: this.number(IC)
           })
         }))
       }
-      number(UU) {
-        return this.numberFormat.format(UU)
+      number(CC) {
+        return this.numberFormat.format(CC)
       }
-      benefit(UU, pU) {
-        const aU = Kp(UU, pU);
-        return this.translate(aU.translationKey, {
-          bonus: this.number(aU.percent)
+      benefit(CC, FC) {
+        const zC = iF(CC, FC);
+        return this.translate(zC.translationKey, {
+          bonus: this.number(zC.percent)
         })
       }
-      bA(UU) {
-        if (!this.gM) {
-          if ("snapshot" === UU.kind) this.progress = UU.progress, this.pending.clear(), this.recent = null;
-          else if ("award" === UU.kind && this.progress) {
+      Mn(CC) {
+        if (!this.zi) {
+          if ("snapshot" === CC.kind) this.progress = CC.progress, this.pending.clear(), this.recent = null;
+          else if ("award" === CC.kind && this.progress) {
             const {
-              award: pU
-            } = UU;
+              award: FC
+            } = CC;
             this.progress = {
               ...this.progress,
-              [pU.skill]: pU.after
+              [FC.skill]: FC.after
             };
-            for (const [UU, EU] of this.pending) EU.skill === pU.skill && this.pending.delete(UU);
-            const aU = pU.after.level > pU.before.level;
-            this.recordGain(pU.skill, pU.amount, aU ? ++this.nextLevelUpToken : null), aU && this.onLevelUp({
+            for (const [CC, IC] of this.pending) IC.skill === FC.skill && this.pending.delete(CC);
+            const zC = FC.after.level > FC.before.level;
+            this.recordGain(FC.skill, FC.amount, zC ? ++this.nextLevelUpToken : null), zC && this.onLevelUp({
               questCompletionKind: "skillLevel",
-              skill: pU.skill,
-              beforeLevel: pU.before.level,
-              level: pU.after.level
+              skill: FC.skill,
+              beforeLevel: FC.before.level,
+              level: FC.after.level
             })
           } else {
-            if ("rejectBlock" === UU.kind) return void this.rejectBlock(UU.position);
-            if ("open" === UU.kind) return void this.show()
+            if ("rejectBlock" === CC.kind) return void this.rejectBlock(CC.position);
+            if ("open" === CC.kind) return void this.show()
           }
           this.emit()
         }
       }
-      predictBlock(UU, pU, aU) {
-        if (!this.progress || this.gM || aU) return;
-        const EU = Ip(pU, "Air");
-        if (!EU) return;
-        const cU = UU.join(",");
-        if (this.pending.has(cU)) return;
-        const XU = this.predictedProgress(EU.skill).totalXp + EU.amount;
-        Number.isSafeInteger(XU) && (this.pending.set(cU, {
-          ...EU,
+      predictBlock(CC, FC, zC) {
+        if (!this.progress || this.zi || zC) return;
+        const IC = bF(FC, "Air");
+        if (!IC) return;
+        const wC = CC.join(",");
+        if (this.pending.has(wC)) return;
+        const cC = this.predictedProgress(IC.skill).totalXp + IC.amount;
+        Number.isSafeInteger(cC) && (this.pending.set(wC, {
+          ...IC,
           expires: this.now() + 2e3
-        }), this.recordGain(EU.skill, 0), this.emit())
+        }), this.recordGain(IC.skill, 0), this.emit())
       }
-      rejectBlock(UU) {
-        this.pending.delete(UU.join(",")) && this.emit()
+      rejectBlock(CC) {
+        this.pending.delete(CC.join(",")) && this.emit()
       }
-      rA() {
-        if (this.gM) return;
-        let UU = !1;
-        for (const [pU, aU] of this.pending) aU.expires <= this.now() && (this.pending.delete(pU), UU = !0);
-        this.recent && this.recent.expires <= this.now() && (this.recent = null, UU = !0), UU && this.emit()
+      tn() {
+        if (this.zi) return;
+        let CC = !1;
+        for (const [FC, zC] of this.pending) zC.expires <= this.now() && (this.pending.delete(FC), CC = !0);
+        this.recent && this.recent.expires <= this.now() && (this.recent = null, CC = !0), CC && this.emit()
       }
       dispose() {
         this.progress = null, this.pending.clear(), this.recent = null, super.dispose()
       }
-      recordGain(UU, pU) {
-        var aU, EU;
-        let cU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const XU = (null === (aU = this.recent) || void 0 === aU ? void 0 : aU.skill) === UU && this.recent.expires > this.now() ? this.recent.confirmed : 0,
-          dU = (null === (EU = this.recent) || void 0 === EU ? void 0 : EU.skill) === UU && this.recent.expires > this.now() ? this.recent.levelUpToken : null;
+      recordGain(CC, FC) {
+        var zC, IC;
+        let wC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const cC = (null === (zC = this.recent) || void 0 === zC ? void 0 : zC.skill) === CC && this.recent.expires > this.now() ? this.recent.confirmed : 0,
+          gC = (null === (IC = this.recent) || void 0 === IC ? void 0 : IC.skill) === CC && this.recent.expires > this.now() ? this.recent.levelUpToken : null;
         this.recent = {
-          skill: UU,
-          confirmed: XU + pU,
+          skill: CC,
+          confirmed: cC + FC,
           expires: this.now() + 3e3,
-          levelUpToken: null !== cU && void 0 !== cU ? cU : dU
+          levelUpToken: null !== wC && void 0 !== wC ? wC : gC
         }
       }
-      pendingXp(UU) {
-        let pU = 0;
-        for (const aU of this.pending.values()) aU.skill === UU && (pU += aU.amount);
-        return pU
+      pendingXp(CC) {
+        let FC = 0;
+        for (const zC of this.pending.values()) zC.skill === CC && (FC += zC.amount);
+        return FC
       }
-      predictedProgress(UU) {
-        const pU = this.progress[UU],
-          aU = this.pendingXp(UU);
-        return aU ? Cp(pU.totalXp + aU, UU) : pU
+      predictedProgress(CC) {
+        const FC = this.progress[CC],
+          zC = this.pendingXp(CC);
+        return zC ? fF(FC.totalXp + zC, CC) : FC
       }
       isEnabled() {
         return null !== this.progress
       }
       buildSnapshot() {
-        var UU, pU, aU;
-        const EU = this.progress ? Xp.map((UU => {
-            const pU = this.predictedProgress(UU);
+        var CC, FC, zC;
+        const IC = this.progress ? cF.map((CC => {
+            const FC = this.predictedProgress(CC);
             return {
-              ...this.text(UU),
-              icon: Zp[UU],
-              benefit: this.benefit(UU, pU.level),
-              sources: this.sources(UU),
-              id: UU,
-              selected: UU === this.selected,
+              ...this.text(CC),
+              icon: xF[CC],
+              benefit: this.benefit(CC, FC.level),
+              sources: this.sources(CC),
+              id: CC,
+              selected: CC === this.selected,
               level: this.translate("skyblockGame:level", {
-                level: this.number(pU.level)
+                level: this.number(FC.level)
               }),
-              xp: null === pU.xpForNextLevel ? this.translate("skyblockGame:max") : this.translate("skyblockGame:xpProgress", {
-                current: this.number(pU.xpIntoLevel),
-                target: this.number(pU.xpForNextLevel)
+              xp: null === FC.xpForNextLevel ? this.translate("skyblockGame:max") : this.translate("skyblockGame:xpProgress", {
+                current: this.number(FC.xpIntoLevel),
+                target: this.number(FC.xpForNextLevel)
               }),
-              percent: null === pU.xpForNextLevel ? 100 : Math.min(100, pU.xpIntoLevel / pU.xpForNextLevel * 100)
+              percent: null === FC.xpForNextLevel ? 100 : Math.min(100, FC.xpIntoLevel / FC.xpForNextLevel * 100)
             }
           })) : [],
-          cU = EU.find((UU => {
-            var pU;
-            return UU.id === (null === (pU = this.recent) || void 0 === pU ? void 0 : pU.skill)
+          wC = IC.find((CC => {
+            var FC;
+            return CC.id === (null === (FC = this.recent) || void 0 === FC ? void 0 : FC.skill)
           })),
-          XU = this.recent ? this.recent.confirmed + this.pendingXp(this.recent.skill) : 0;
+          cC = this.recent ? this.recent.confirmed + this.pendingXp(this.recent.skill) : 0;
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          skills: EU,
-          detail: null !== (UU = EU.find((UU => UU.selected))) && void 0 !== UU ? UU : null,
-          overallLevel: this.progress ? Xp.reduce(((UU, pU) => UU + this.predictedProgress(pU).level), 0) : null,
-          hud: cU && XU > 0 ? {
-            skill: cU,
+          skills: IC,
+          detail: null !== (CC = IC.find((CC => CC.selected))) && void 0 !== CC ? CC : null,
+          overallLevel: this.progress ? cF.reduce(((CC, FC) => CC + this.predictedProgress(FC).level), 0) : null,
+          hud: wC && cC > 0 ? {
+            skill: wC,
             gain: this.translate("skyblockGame:xpGain", {
-              xp: this.number(XU)
+              xp: this.number(cC)
             }),
-            levelUpToken: null !== (pU = null === (aU = this.recent) || void 0 === aU ? void 0 : aU.levelUpToken) && void 0 !== pU ? pU : null,
-            colour: zp(cU.id)
+            levelUpToken: null !== (FC = null === (zC = this.recent) || void 0 === zC ? void 0 : zC.levelUpToken) && void 0 !== FC ? FC : null,
+            colour: EF(wC.id)
           } : null
         }
       }
     }
-    const Xa = Math.max(1600, 600, 950) + 400,
-      da = {
+    const wz = Math.max(1600, 600, 950) + 400,
+      cz = {
         "--quest-step-flash": "1600ms",
         "--quest-step-pop": "600ms",
         "--quest-step-unlock": "500ms",
         "--quest-step-unlock-delay": "450ms"
       },
-      Ha = "skyblockQuestsView",
-      sa = "skyblockQuestNotificationView";
-    class ha extends hU {
-      constructor(UU, pU, aU) {
-        let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          XU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now,
-          dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "en-GB",
-          HU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {};
-        super(UU, cU, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.requestTracking = pU, this.translate = aU, this.now = XU, this.locale = dU, this.publishNotification = HU, this.notifications = void 0, this.notificationSnapshot = null, this.authoritative = null, this.receivedAt = 0, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.compassTarget = null, this.waypoint = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, this.onTrackedStepFinished = () => {}, this.onViewDialogue = null, this.translateWithIcons = null, this.snapshot = {
+      gz = "skyblockQuestsView",
+      yz = "skyblockQuestNotificationView";
+    class kz extends GC {
+      constructor(CC, FC, zC) {
+        let wC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          cC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now,
+          gC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "en-GB",
+          yC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {};
+        super(CC, wC, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {}), this.requestTracking = FC, this.translate = zC, this.now = cC, this.locale = gC, this.publishNotification = yC, this.notifications = void 0, this.notificationSnapshot = null, this.authoritative = null, this.receivedAt = 0, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.compassTarget = null, this.waypoint = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, this.onTrackedStepFinished = () => {}, this.onViewDialogue = null, this.translateWithIcons = null, this.snapshot = {
           enabled: !1,
           open: !1,
           active: [],
@@ -1947,189 +1947,189 @@ export const modules = {
           waypoint: null,
           compassTarget: null
         }, this.getNotificationSnapshot = () => this.notificationSnapshot, this.showTracked = () => {
-          var UU, pU;
-          this.selected = null !== (UU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.trackedQuestId) && void 0 !== UU ? UU : null, this.show()
-        }, this.select = UU => {
-          this.selected = UU, this.emit()
+          var CC, FC;
+          this.selected = null !== (CC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.trackedQuestId) && void 0 !== CC ? CC : null, this.show()
+        }, this.select = CC => {
+          this.selected = CC, this.emit()
         }, this.toggleCompleted = () => {
           this.completedExpanded = !this.completedExpanded, this.emit()
         }, this.trackSelected = () => {
-          const UU = this.snapshot.detail;
-          !this.gM && null !== UU && void 0 !== UU && UU.canTrack && (this.trackReplyDeadline = this.now() + EU.c, this.requestTracking(UU.id), this.emit())
+          const CC = this.snapshot.detail;
+          !this.zi && null !== CC && void 0 !== CC && CC.canTrack && (this.trackReplyDeadline = this.now() + IC.d, this.requestTracking(CC.id), this.emit())
         }, this.viewDialogue = () => {
-          const UU = this.snapshot.detail;
-          var pU;
-          UU && (null === (pU = this.onViewDialogue) || void 0 === pU || pU.call(this, UU.id))
-        }, this.notifications = new Yp(XU, (() => this.authoritative))
+          const CC = this.snapshot.detail;
+          var FC;
+          CC && (null === (FC = this.onViewDialogue) || void 0 === FC || FC.call(this, CC.id))
+        }, this.notifications = new DF(cC, (() => this.authoritative))
       }
       getTrackedQuestId() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.trackedQuestId) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.trackedQuestId) && void 0 !== CC ? CC : null
       }
-      notify(UU) {
-        !this.gM && this.notifications.enqueue(UU) && this.emitNotification()
+      notify(CC) {
+        !this.zi && this.notifications.enqueue(CC) && this.emitNotification()
       }
-      setNotificationsHeld(UU) {
-        (this.notifications.setHeld(UU) || UU) && this.emitNotification()
+      setNotificationsHeld(CC) {
+        (this.notifications.setHeld(CC) || CC) && this.emitNotification()
       }
-      rA() {
-        var UU, pU;
-        if (this.gM) return;
-        this.notifications.rA() && this.emitNotification();
-        let aU = !1;
-        null !== this.trackReplyDeadline && this.now() >= this.trackReplyDeadline && (this.trackReplyDeadline = null, aU = !0), this.trackedChange && this.now() >= this.trackedChange.expiresAt && (this.trackedChange = null, aU = !0);
-        const EU = Da(this.authoritative);
-        null !== EU && void 0 !== EU && null !== (UU = EU.questClock) && void 0 !== UU && UU.running && this.clockText(EU) !== (null === (pU = this.snapshot.tracked) || void 0 === pU ? void 0 : pU.clock) && (aU = !0), aU && this.emit()
+      tn() {
+        var CC, FC;
+        if (this.zi) return;
+        this.notifications.tn() && this.emitNotification();
+        let zC = !1;
+        null !== this.trackReplyDeadline && this.now() >= this.trackReplyDeadline && (this.trackReplyDeadline = null, zC = !0), this.trackedChange && this.now() >= this.trackedChange.expiresAt && (this.trackedChange = null, zC = !0);
+        const IC = Gz(this.authoritative);
+        null !== IC && void 0 !== IC && null !== (CC = IC.questClock) && void 0 !== CC && CC.running && this.clockText(IC) !== (null === (FC = this.snapshot.tracked) || void 0 === FC ? void 0 : FC.clock) && (zC = !0), zC && this.emit()
       }
-      setTranslator(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.translate = UU, this.locale = pU, this.emitNotification(), this.emit()
+      setTranslator(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.translate = CC, this.locale = FC, this.emitNotification(), this.emit()
       }
-      bA(UU) {
-        if (!this.gM)
-          if ("completion" === UU.kind) this.notify(UU.questCompletion);
-          else if ("landmark" === UU.kind) this.notify({
+      Mn(CC) {
+        if (!this.zi)
+          if ("completion" === CC.kind) this.notify(CC.questCompletion);
+          else if ("landmark" === CC.kind) this.notify({
           questCompletionKind: "landmark",
-          landmarkNameKey: UU.landmarkDiscoveredNameKey
+          landmarkNameKey: CC.landmarkDiscoveredNameKey
         });
-        else if ("npcNote" === UU.kind) {
-          var pU, aU, EU;
+        else if ("npcNote" === CC.kind) {
+          var FC, zC, IC;
           this.notify({
             questCompletionKind: "npcNote",
-            titleKey: UU.npcNoteTitleKey,
-            textKey: UU.npcNoteTextKey,
-            params: null !== (pU = UU.npcNoteParams) && void 0 !== pU ? pU : {},
-            nameKeys: null !== (aU = UU.npcNoteNameKeys) && void 0 !== aU ? aU : {},
-            iconItem: null !== (EU = UU.npcNoteIconItem) && void 0 !== EU ? EU : null
+            titleKey: CC.npcNoteTitleKey,
+            textKey: CC.npcNoteTextKey,
+            params: null !== (FC = CC.npcNoteParams) && void 0 !== FC ? FC : {},
+            nameKeys: null !== (zC = CC.npcNoteNameKeys) && void 0 !== zC ? zC : {},
+            iconItem: null !== (IC = CC.npcNoteIconItem) && void 0 !== IC ? IC : null
           })
-        } else if ("open" === UU.kind) this.show();
-        else if ("guidance" === UU.kind) this.waypoint = UU.waypoint, this.compassTarget = UU.compassTarget, this.snapshot = {
+        } else if ("open" === CC.kind) this.show();
+        else if ("guidance" === CC.kind) this.waypoint = CC.waypoint, this.compassTarget = CC.compassTarget, this.snapshot = {
           ...this.snapshot,
           waypoint: this.waypoint,
           compassTarget: this.compassTarget
         };
-        else if ("snapshot" === UU.kind) {
-          this.authoritative = UU.snapshot, this.notifications.rA() && this.emitNotification(), this.receivedAt = this.now(), this.trackReplyDeadline = null;
-          const pU = this.trackedStepPulse;
-          this.updateTrackedStepPulse(UU.snapshot), this.emit(), this.trackedStepPulse > pU && this.onTrackedStepFinished()
+        else if ("snapshot" === CC.kind) {
+          this.authoritative = CC.snapshot, this.notifications.tn() && this.emitNotification(), this.receivedAt = this.now(), this.trackReplyDeadline = null;
+          const FC = this.trackedStepPulse;
+          this.updateTrackedStepPulse(CC.snapshot), this.emit(), this.trackedStepPulse > FC && this.onTrackedStepFinished()
         }
       }
       dispose() {
         this.notifications.clear(), this.emitNotification(), this.authoritative = null, this.selected = null, this.completedExpanded = !1, this.trackReplyDeadline = null, this.waypoint = null, this.compassTarget = null, this.trackedSteps = null, this.trackedStepPulse = 0, this.trackedChange = null, super.dispose()
       }
       emitNotification() {
-        this.gM || (this.notificationSnapshot = this.notifications.getView(this.translate, this.questTextTranslator(), this.locale), this.publishNotification(this.notificationSnapshot))
+        this.zi || (this.notificationSnapshot = this.notifications.getView(this.translate, this.questTextTranslator(), this.locale), this.publishNotification(this.notificationSnapshot))
       }
       questTextTranslator() {
-        var UU;
-        return null !== (UU = this.translateWithIcons) && void 0 !== UU ? UU : this.translate
+        var CC;
+        return null !== (CC = this.translateWithIcons) && void 0 !== CC ? CC : this.translate
       }
-      clockText(UU) {
-        const pU = UU.questClock;
-        if (!pU) return null;
-        const aU = pU.elapsedMs + (pU.running ? this.now() - this.receivedAt : 0);
-        return void 0 === pU.countdownFromMs ? NU(aU, !1) : NU(1e3 * Math.ceil(Math.max(0, pU.countdownFromMs - aU) / 1e3), !1)
+      clockText(CC) {
+        const FC = CC.questClock;
+        if (!FC) return null;
+        const zC = FC.elapsedMs + (FC.running ? this.now() - this.receivedAt : 0);
+        return void 0 === FC.countdownFromMs ? qC(zC, !1) : qC(1e3 * Math.ceil(Math.max(0, FC.countdownFromMs - zC) / 1e3), !1)
       }
-      updateTrackedStepPulse(UU) {
-        var pU, aU, EU;
-        const cU = Da(UU);
-        if (!cU) return this.trackedSteps = null, this.trackedStepPulse = 0, void(this.trackedChange = null);
-        const XU = UU => cU.subquests.filter((pU => UU(pU.status))).map((UU => UU.id)),
-          dU = XU((UU => "completed" === UU || "skipped" === UU)),
-          HU = XU((UU => "locked" !== UU)),
-          sU = (null === (pU = this.trackedSteps) || void 0 === pU ? void 0 : pU.questId) === cU.id && cU.progress >= this.trackedSteps.progress ? this.trackedSteps : null;
-        if (sU) {
-          const UU = dU.filter((UU => !sU.finished.has(UU))),
-            pU = XU((UU => "active" === UU || "ready" === UU)).filter((UU => !sU.unlocked.has(UU)));
-          UU.length > 0 && this.trackedStepPulse++, (UU.length > 0 || pU.length > 0) && (this.trackedChange = {
-            finished: new Set(UU),
-            unlocked: new Set(pU),
-            expiresAt: this.now() + Xa
+      updateTrackedStepPulse(CC) {
+        var FC, zC, IC;
+        const wC = Gz(CC);
+        if (!wC) return this.trackedSteps = null, this.trackedStepPulse = 0, void(this.trackedChange = null);
+        const cC = CC => wC.subquests.filter((FC => CC(FC.status))).map((CC => CC.id)),
+          gC = cC((CC => "completed" === CC || "skipped" === CC)),
+          yC = cC((CC => "locked" !== CC)),
+          kC = (null === (FC = this.trackedSteps) || void 0 === FC ? void 0 : FC.questId) === wC.id && wC.progress >= this.trackedSteps.progress ? this.trackedSteps : null;
+        if (kC) {
+          const CC = gC.filter((CC => !kC.finished.has(CC))),
+            FC = cC((CC => "active" === CC || "ready" === CC)).filter((CC => !kC.unlocked.has(CC)));
+          CC.length > 0 && this.trackedStepPulse++, (CC.length > 0 || FC.length > 0) && (this.trackedChange = {
+            finished: new Set(CC),
+            unlocked: new Set(FC),
+            expiresAt: this.now() + wz
           })
         } else {
-          var hU;
-          this.trackedStepPulse = (null === (hU = this.trackedSteps) || void 0 === hU ? void 0 : hU.questId) === cU.id ? this.trackedStepPulse : 0, this.trackedChange = null
+          var GC;
+          this.trackedStepPulse = (null === (GC = this.trackedSteps) || void 0 === GC ? void 0 : GC.questId) === wC.id ? this.trackedStepPulse : 0, this.trackedChange = null
         }
         this.trackedSteps = {
-          questId: cU.id,
-          progress: cU.progress,
-          finished: new Set([...null !== (aU = null === sU || void 0 === sU ? void 0 : sU.finished) && void 0 !== aU ? aU : [], ...dU]),
-          unlocked: new Set([...null !== (EU = null === sU || void 0 === sU ? void 0 : sU.unlocked) && void 0 !== EU ? EU : [], ...HU])
+          questId: wC.id,
+          progress: wC.progress,
+          finished: new Set([...null !== (zC = null === kC || void 0 === kC ? void 0 : kC.finished) && void 0 !== zC ? zC : [], ...gC]),
+          unlocked: new Set([...null !== (IC = null === kC || void 0 === kC ? void 0 : kC.unlocked) && void 0 !== IC ? IC : [], ...yC])
         }
       }
-      entry(UU, pU) {
-        var aU, EU;
-        const cU = UU.id === (null === (aU = this.authoritative) || void 0 === aU ? void 0 : aU.trackedQuestId),
-          XU = null !== this.trackReplyDeadline,
-          dU = this.questTextTranslator(),
-          HU = UU.subquests.map((pU => {
-            var aU, EU, XU, HU, sU, hU;
-            const DU = null !== (aU = pU.handInNpcName) && void 0 !== aU ? aU : UU.giverName,
-              vU = this.translate("skyblockGame:progress", {
-                current: pU.progress.toLocaleString(this.locale),
-                target: pU.target.toLocaleString(this.locale)
+      entry(CC, FC) {
+        var zC, IC;
+        const wC = CC.id === (null === (zC = this.authoritative) || void 0 === zC ? void 0 : zC.trackedQuestId),
+          cC = null !== this.trackReplyDeadline,
+          gC = this.questTextTranslator(),
+          yC = CC.subquests.map((FC => {
+            var zC, IC, cC, yC, kC, GC;
+            const vC = null !== (zC = FC.handInNpcName) && void 0 !== zC ? zC : CC.giverName,
+              pC = this.translate("skyblockGame:progress", {
+                current: FC.progress.toLocaleString(this.locale),
+                target: FC.target.toLocaleString(this.locale)
               }),
-              AU = {
+              nC = {
                 active: null,
                 locked: "skyblockGame:subquestLocked",
-                ready: DU ? "skyblockGame:subquestReady" : "skyblockGame:subquestReadyNoNpc",
+                ready: vC ? "skyblockGame:subquestReady" : "skyblockGame:subquestReadyNoNpc",
                 completed: "skyblockGame:completed",
                 skipped: "skyblockGame:subquestSkipped"
-              } [pU.status],
-              nU = "active" === pU.status || "ready" === pU.status;
+              } [FC.status],
+              MC = "active" === FC.status || "ready" === FC.status;
             return {
-              id: pU.id,
-              name: Bp(dU, pU.nameKey, pU.nameParams),
-              description: Bp(dU, pU.descriptionKey, pU.descriptionParams),
-              progress: vU,
-              status: pU.status,
-              statusLabel: AU ? this.translate(AU, {
-                npc: DU
-              }) : vU,
-              iconItem: nU && null !== (EU = pU.questIconItem) && void 0 !== EU ? EU : null,
-              barPercent: "active" === pU.status && pU.showsProgressBar ? Math.min(100, 100 * pU.progress / pU.target) : null,
-              justFinished: cU && null !== (XU = null === (HU = this.trackedChange) || void 0 === HU ? void 0 : HU.finished.has(pU.id)) && void 0 !== XU && XU,
-              justUnlocked: cU && null !== (sU = null === (hU = this.trackedChange) || void 0 === hU ? void 0 : hU.unlocked.has(pU.id)) && void 0 !== sU && sU
+              id: FC.id,
+              name: QF(gC, FC.nameKey, FC.nameParams),
+              description: QF(gC, FC.descriptionKey, FC.descriptionParams),
+              progress: pC,
+              status: FC.status,
+              statusLabel: nC ? this.translate(nC, {
+                npc: vC
+              }) : pC,
+              iconItem: MC && null !== (IC = FC.questIconItem) && void 0 !== IC ? IC : null,
+              barPercent: "active" === FC.status && FC.showsProgressBar ? Math.min(100, 100 * FC.progress / FC.target) : null,
+              justFinished: wC && null !== (cC = null === (yC = this.trackedChange) || void 0 === yC ? void 0 : yC.finished.has(FC.id)) && void 0 !== cC && cC,
+              justUnlocked: wC && null !== (kC = null === (GC = this.trackedChange) || void 0 === GC ? void 0 : GC.unlocked.has(FC.id)) && void 0 !== kC && kC
             }
           }));
         return {
-          id: UU.id,
-          name: Bp(dU, UU.nameKey, UU.nameParams),
-          description: Bp(dU, UU.descriptionKey, UU.descriptionParams),
-          progress: pU ? this.translate("skyblockGame:completed") : this.translate("skyblockGame:stepsProgress", {
-            current: UU.progress.toLocaleString(this.locale),
-            target: UU.target.toLocaleString(this.locale)
+          id: CC.id,
+          name: QF(gC, CC.nameKey, CC.nameParams),
+          description: QF(gC, CC.descriptionKey, CC.descriptionParams),
+          progress: FC ? this.translate("skyblockGame:completed") : this.translate("skyblockGame:stepsProgress", {
+            current: CC.progress.toLocaleString(this.locale),
+            target: CC.target.toLocaleString(this.locale)
           }),
-          completed: pU,
-          tracked: cU,
-          selected: UU.id === this.selected,
-          canTrack: !pU && !cU && !XU,
-          trackLabel: this.translate(cU ? "skyblockGame:trackingQuest" : XU ? "skyblockGame:updating" : "skyblockGame:trackQuest"),
-          canViewDialogue: null !== this.onViewDialogue && "dungeon_run" !== UU.id,
-          subquests: HU,
-          focusStep: null !== (EU = HU.find((UU => null !== UU.barPercent))) && void 0 !== EU ? EU : null,
-          clock: this.clockText(UU)
+          completed: FC,
+          tracked: wC,
+          selected: CC.id === this.selected,
+          canTrack: !FC && !wC && !cC,
+          trackLabel: this.translate(wC ? "skyblockGame:trackingQuest" : cC ? "skyblockGame:updating" : "skyblockGame:trackQuest"),
+          canViewDialogue: null !== this.onViewDialogue && "dungeon_run" !== CC.id,
+          subquests: yC,
+          focusStep: null !== (IC = yC.find((CC => null !== CC.barPercent))) && void 0 !== IC ? IC : null,
+          clock: this.clockText(CC)
         }
       }
       isEnabled() {
         return null !== this.authoritative
       }
       buildSnapshot() {
-        var UU, pU, aU, EU, cU, XU, dU, HU, sU, hU;
-        const DU = [...null !== (UU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.active) && void 0 !== UU ? UU : [], ...null !== (aU = null === (EU = this.authoritative) || void 0 === EU ? void 0 : EU.completed) && void 0 !== aU ? aU : []];
-        var vU, AU, nU, MU;
-        DU.some((UU => UU.id === this.selected)) || (this.selected = null !== (vU = null !== (AU = null === (nU = this.authoritative) || void 0 === nU ? void 0 : nU.trackedQuestId) && void 0 !== AU ? AU : null === (MU = DU[0]) || void 0 === MU ? void 0 : MU.id) && void 0 !== vU ? vU : null);
-        const KU = null !== (cU = null === (XU = this.authoritative) || void 0 === XU ? void 0 : XU.active.map((UU => this.entry(UU, !1)))) && void 0 !== cU ? cU : [];
-        KU.sort(((UU, pU) => Number(pU.tracked) - Number(UU.tracked)));
-        const VU = null !== (dU = null === (HU = this.authoritative) || void 0 === HU ? void 0 : HU.completed.map((UU => this.entry(UU, !0)))) && void 0 !== dU ? dU : [];
+        var CC, FC, zC, IC, wC, cC, gC, yC, kC, GC;
+        const vC = [...null !== (CC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.active) && void 0 !== CC ? CC : [], ...null !== (zC = null === (IC = this.authoritative) || void 0 === IC ? void 0 : IC.completed) && void 0 !== zC ? zC : []];
+        var pC, nC, MC, NC;
+        vC.some((CC => CC.id === this.selected)) || (this.selected = null !== (pC = null !== (nC = null === (MC = this.authoritative) || void 0 === MC ? void 0 : MC.trackedQuestId) && void 0 !== nC ? nC : null === (NC = vC[0]) || void 0 === NC ? void 0 : NC.id) && void 0 !== pC ? pC : null);
+        const iC = null !== (wC = null === (cC = this.authoritative) || void 0 === cC ? void 0 : cC.active.map((CC => this.entry(CC, !1)))) && void 0 !== wC ? wC : [];
+        iC.sort(((CC, FC) => Number(FC.tracked) - Number(CC.tracked)));
+        const tC = null !== (gC = null === (yC = this.authoritative) || void 0 === yC ? void 0 : yC.completed.map((CC => this.entry(CC, !0)))) && void 0 !== gC ? gC : [];
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          active: KU,
-          completed: VU,
+          active: iC,
+          completed: tC,
           completedExpanded: this.completedExpanded,
-          detail: null !== (sU = [...KU, ...VU].find((UU => UU.selected))) && void 0 !== sU ? sU : null,
-          tracked: null !== (hU = KU.find((UU => UU.tracked))) && void 0 !== hU ? hU : null,
+          detail: null !== (kC = [...iC, ...tC].find((CC => CC.selected))) && void 0 !== kC ? kC : null,
+          tracked: null !== (GC = iC.find((CC => CC.tracked))) && void 0 !== GC ? GC : null,
           trackedStepPulse: this.trackedStepPulse,
           waypoint: this.waypoint,
           compassTarget: this.compassTarget
@@ -2137,40 +2137,40 @@ export const modules = {
       }
     }
 
-    function Da(UU) {
-      var pU;
-      return null !== (pU = null === UU || void 0 === UU ? void 0 : UU.active.find((pU => pU.id === UU.trackedQuestId))) && void 0 !== pU ? pU : null
+    function Gz(CC) {
+      var FC;
+      return null !== (FC = null === CC || void 0 === CC ? void 0 : CC.active.find((FC => FC.id === CC.trackedQuestId))) && void 0 !== FC ? FC : null
     }
-    const va = "skyblockDungeonsView";
-    class Aa extends hU {
-      constructor(UU, pU) {
-        let aU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB",
-          EU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {};
-        super(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {}), this.translate = pU, this.locale = aU, this.requestEnter = EU, this.authoritative = null, this.selected = null, this.pickerDungeonId = null, this.pageIndex = 0, this.snapshot = {
+    const vz = "skyblockDungeonsView";
+    class pz extends GC {
+      constructor(CC, FC) {
+        let zC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB",
+          IC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {};
+        super(CC, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {}), this.translate = FC, this.locale = zC, this.requestEnter = IC, this.authoritative = null, this.selected = null, this.pickerDungeonId = null, this.pageIndex = 0, this.snapshot = {
           enabled: !1,
           open: !1,
           dungeons: [],
           detail: null,
           picker: null
-        }, this.select = UU => {
-          this.selected = UU, this.emit()
+        }, this.select = CC => {
+          this.selected = CC, this.emit()
         }, this.previous = () => {
           this.turnTo(this.pageIndex - 1)
         }, this.next = () => {
           this.turnTo(this.pageIndex + 1)
         }, this.enter = () => {
-          const UU = this.pickerEntry(),
-            pU = null === UU || void 0 === UU ? void 0 : UU.difficulties[this.pageIndex];
-          void 0 !== pU && null !== pU.unlockedBoss && (this.close(), this.requestEnter(UU.id, pU.difficulty))
+          const CC = this.pickerEntry(),
+            FC = null === CC || void 0 === CC ? void 0 : CC.difficulties[this.pageIndex];
+          void 0 !== FC && null !== FC.unlockedBoss && (this.close(), this.requestEnter(CC.id, FC.difficulty))
         }
       }
-      setTranslator(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.translate = UU, this.locale = pU, this.emit()
+      setTranslator(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.translate = CC, this.locale = FC, this.emit()
       }
-      bA(UU) {
-        var pU, aU;
-        if (!this.gM) return "open" === UU.kind ? (this.pickerDungeonId = null, void this.show()) : void("choose" !== UU.kind ? "snapshot" === UU.kind && (this.authoritative = UU.snapshot, this.pageIndex = Math.min(this.pageIndex, Math.max(0, (null !== (pU = null === (aU = this.pickerEntry()) || void 0 === aU ? void 0 : aU.difficulties.length) && void 0 !== pU ? pU : 1) - 1)), null === UU.snapshot && this.open ? this.close() : this.emit()) : this.choose(UU.chooseDungeonId))
+      Mn(CC) {
+        var FC, zC;
+        if (!this.zi) return "open" === CC.kind ? (this.pickerDungeonId = null, void this.show()) : void("choose" !== CC.kind ? "snapshot" === CC.kind && (this.authoritative = CC.snapshot, this.pageIndex = Math.min(this.pageIndex, Math.max(0, (null !== (FC = null === (zC = this.pickerEntry()) || void 0 === zC ? void 0 : zC.difficulties.length) && void 0 !== FC ? FC : 1) - 1)), null === CC.snapshot && this.open ? this.close() : this.emit()) : this.choose(CC.chooseDungeonId))
       }
       dispose() {
         this.authoritative = null, this.selected = null, this.pickerDungeonId = null, super.dispose()
@@ -2178,133 +2178,133 @@ export const modules = {
       onClosed() {
         this.pickerDungeonId = null
       }
-      choose(UU) {
-        var pU;
-        const aU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.dungeons.find((pU => pU.id === UU));
-        void 0 !== aU ? this.open && this.pickerDungeonId === UU || (this.pickerDungeonId = UU, this.pageIndex = Math.max(0, aU.difficulties.findLastIndex((UU => null !== UU.unlockedBoss))), this.showOrRefresh()) : console.warn(`Skyblock dungeons: asked to choose a boss in unknown dungeon ${UU}`)
+      choose(CC) {
+        var FC;
+        const zC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.dungeons.find((FC => FC.id === CC));
+        void 0 !== zC ? this.open && this.pickerDungeonId === CC || (this.pickerDungeonId = CC, this.pageIndex = Math.max(0, zC.difficulties.findLastIndex((CC => null !== CC.unlockedBoss))), this.showOrRefresh()) : console.warn(`Skyblock dungeons: asked to choose a boss in unknown dungeon ${CC}`)
       }
-      turnTo(UU) {
-        var pU, aU;
-        const EU = null !== (pU = null === (aU = this.pickerEntry()) || void 0 === aU ? void 0 : aU.difficulties.length) && void 0 !== pU ? pU : 0;
-        UU < 0 || UU >= EU || UU === this.pageIndex || (this.pageIndex = UU, this.emit())
+      turnTo(CC) {
+        var FC, zC;
+        const IC = null !== (FC = null === (zC = this.pickerEntry()) || void 0 === zC ? void 0 : zC.difficulties.length) && void 0 !== FC ? FC : 0;
+        CC < 0 || CC >= IC || CC === this.pageIndex || (this.pageIndex = CC, this.emit())
       }
       pickerEntry() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.dungeons.find((UU => UU.id === this.pickerDungeonId))) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.dungeons.find((CC => CC.id === this.pickerDungeonId))) && void 0 !== CC ? CC : null
       }
-      difficulty(UU) {
-        const pU = UU.completions > 0,
-          aU = null === UU.bestMs ? null : NU(UU.bestMs);
+      difficulty(CC) {
+        const FC = CC.completions > 0,
+          zC = null === CC.bestMs ? null : qC(CC.bestMs);
         return {
-          difficulty: UU.difficulty,
-          label: this.translate(uU[UU.difficulty]),
-          colour: YU[UU.difficulty],
-          beaten: pU,
-          bestTime: aU,
-          completions: UU.completions,
-          summary: pU ? [null === aU ? null : this.translate("skyblockGame:dungeonBestTime", {
-            time: aU
+          difficulty: CC.difficulty,
+          label: this.translate(DC[CC.difficulty]),
+          colour: uC[CC.difficulty],
+          beaten: FC,
+          bestTime: zC,
+          completions: CC.completions,
+          summary: FC ? [null === zC ? null : this.translate("skyblockGame:dungeonBestTime", {
+            time: zC
           }), this.translate("skyblockGame:dungeonCompletions", {
-            completions: UU.completions.toLocaleString(this.locale)
-          })].filter((UU => null !== UU)).join(" \xb7 ") : this.translate("skyblockGame:dungeonNotCompleted")
+            completions: CC.completions.toLocaleString(this.locale)
+          })].filter((CC => null !== CC)).join(" \xb7 ") : this.translate("skyblockGame:dungeonNotCompleted")
         }
       }
-      entry(UU) {
-        const pU = UU.difficulties.map((UU => this.difficulty(UU))),
-          aU = pU.filter((UU => UU.beaten)).length;
+      entry(CC) {
+        const FC = CC.difficulties.map((CC => this.difficulty(CC))),
+          zC = FC.filter((CC => CC.beaten)).length;
         return {
-          id: UU.id,
-          name: this.translate(UU.nameKey),
-          selected: UU.id === this.selected,
-          beatenSummary: `${aU} / ${pU.length}`,
-          difficulties: pU
+          id: CC.id,
+          name: this.translate(CC.nameKey),
+          selected: CC.id === this.selected,
+          beatenSummary: `${zC} / ${FC.length}`,
+          difficulties: FC
         }
       }
       picker() {
-        const UU = this.pickerEntry();
-        if (null === UU || 0 === UU.difficulties.length) return null;
-        const pU = UU.difficulties.map(((pU, aU) => {
-          var EU, cU, XU, dU;
-          const HU = pU.unlockedBoss,
-            sU = null === HU ? this.lockedHint(UU, aU) : null;
+        const CC = this.pickerEntry();
+        if (null === CC || 0 === CC.difficulties.length) return null;
+        const FC = CC.difficulties.map(((FC, zC) => {
+          var IC, wC, cC, gC;
+          const yC = FC.unlockedBoss,
+            kC = null === yC ? this.lockedHint(CC, zC) : null;
           return {
-            ...this.difficulty(pU),
-            unlocked: null !== HU,
-            bossName: null === HU ? null : this.translate(HU.bossNameKey),
-            bossMobType: null !== (EU = null === HU || void 0 === HU ? void 0 : HU.bossMobType) && void 0 !== EU ? EU : null,
-            bossMobVariation: null !== (cU = null === HU || void 0 === HU ? void 0 : HU.bossMobVariation) && void 0 !== cU ? cU : null,
-            lockedHint: null !== (XU = null === sU || void 0 === sU ? void 0 : sU.text) && void 0 !== XU ? XU : null,
-            lockedHintHighlight: null !== (dU = null === sU || void 0 === sU ? void 0 : sU.highlight) && void 0 !== dU ? dU : null,
-            current: aU === this.pageIndex
+            ...this.difficulty(FC),
+            unlocked: null !== yC,
+            bossName: null === yC ? null : this.translate(yC.bossNameKey),
+            bossMobType: null !== (IC = null === yC || void 0 === yC ? void 0 : yC.bossMobType) && void 0 !== IC ? IC : null,
+            bossMobVariation: null !== (wC = null === yC || void 0 === yC ? void 0 : yC.bossMobVariation) && void 0 !== wC ? wC : null,
+            lockedHint: null !== (cC = null === kC || void 0 === kC ? void 0 : kC.text) && void 0 !== cC ? cC : null,
+            lockedHintHighlight: null !== (gC = null === kC || void 0 === kC ? void 0 : kC.highlight) && void 0 !== gC ? gC : null,
+            current: zC === this.pageIndex
           }
         }));
         return {
-          dungeonName: this.translate(UU.nameKey),
-          pages: pU,
-          page: pU[this.pageIndex],
+          dungeonName: this.translate(CC.nameKey),
+          pages: FC,
+          page: FC[this.pageIndex],
           canPrevious: this.pageIndex > 0,
-          canNext: this.pageIndex < pU.length - 1
+          canNext: this.pageIndex < FC.length - 1
         }
       }
-      lockedHint(UU, pU) {
-        var aU, EU, cU;
-        if (0 === pU && "number" === typeof UU.combatLevelLock) {
-          const pU = this.translate("skyblockGame:dungeonBossLockedCombatLevel", {
-            level: UU.combatLevelLock
+      lockedHint(CC, FC) {
+        var zC, IC, wC;
+        if (0 === FC && "number" === typeof CC.combatLevelLock) {
+          const FC = this.translate("skyblockGame:dungeonBossLockedCombatLevel", {
+            level: CC.combatLevelLock
           });
           return this.hintHighlighting("skyblockGame:dungeonBossLockedCombat", {}, "skill", {
-            name: pU,
-            colour: zp("combat"),
-            icon: Zp.combat
+            name: FC,
+            colour: EF("combat"),
+            icon: xF.combat
           })
         }
-        const XU = null !== (aU = null === (EU = this.authoritative) || void 0 === EU ? void 0 : EU.dungeons) && void 0 !== aU ? aU : [],
-          dU = pU > 0 ? UU : null !== (cU = XU[XU.indexOf(UU) - 1]) && void 0 !== cU ? cU : null,
-          HU = pU > 0 ? UU.difficulties[pU - 1] : null === dU || void 0 === dU ? void 0 : dU.difficulties[0];
-        if (null === dU || void 0 === HU) return null;
-        const sU = this.translate(dU.nameKey);
-        if (null === HU.unlockedBoss) return dU === UU ? this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseen", {}, HU.difficulty) : this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseenElsewhere", {
-          dungeon: sU
-        }, HU.difficulty);
-        const hU = this.translate(HU.unlockedBoss.bossNameKey);
-        return dU === UU ? this.hintNamingDifficulty("skyblockGame:dungeonBossLocked", {
-          boss: hU
-        }, HU.difficulty) : {
+        const cC = null !== (zC = null === (IC = this.authoritative) || void 0 === IC ? void 0 : IC.dungeons) && void 0 !== zC ? zC : [],
+          gC = FC > 0 ? CC : null !== (wC = cC[cC.indexOf(CC) - 1]) && void 0 !== wC ? wC : null,
+          yC = FC > 0 ? CC.difficulties[FC - 1] : null === gC || void 0 === gC ? void 0 : gC.difficulties[0];
+        if (null === gC || void 0 === yC) return null;
+        const kC = this.translate(gC.nameKey);
+        if (null === yC.unlockedBoss) return gC === CC ? this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseen", {}, yC.difficulty) : this.hintNamingDifficulty("skyblockGame:dungeonBossLockedUnseenElsewhere", {
+          dungeon: kC
+        }, yC.difficulty);
+        const GC = this.translate(yC.unlockedBoss.bossNameKey);
+        return gC === CC ? this.hintNamingDifficulty("skyblockGame:dungeonBossLocked", {
+          boss: GC
+        }, yC.difficulty) : {
           text: this.translate("skyblockGame:dungeonBossLockedElsewhere", {
-            boss: hU,
-            dungeon: sU
+            boss: GC,
+            dungeon: kC
           }),
           highlight: null
         }
       }
-      hintNamingDifficulty(UU, pU, aU) {
-        return this.hintHighlighting(UU, pU, "difficulty", {
-          name: this.translate(uU[aU]),
-          colour: YU[aU],
+      hintNamingDifficulty(CC, FC, zC) {
+        return this.hintHighlighting(CC, FC, "difficulty", {
+          name: this.translate(DC[zC]),
+          colour: uC[zC],
           icon: null
         })
       }
-      hintHighlighting(UU, pU, aU, EU) {
+      hintHighlighting(CC, FC, zC, IC) {
         let {
-          name: cU,
-          colour: XU,
-          icon: dU
-        } = EU;
-        const HU = this.translate(UU, {
-          ...pU,
-          [aU]: "\x01"
+          name: wC,
+          colour: cC,
+          icon: gC
+        } = IC;
+        const yC = this.translate(CC, {
+          ...FC,
+          [zC]: "\x01"
         }).split("\x01");
         return {
-          text: this.translate(UU, {
-            ...pU,
-            [aU]: cU
+          text: this.translate(CC, {
+            ...FC,
+            [zC]: wC
           }),
-          highlight: 2 === HU.length ? {
-            before: HU[0],
-            name: cU,
-            after: HU[1],
-            colour: XU,
-            icon: dU
+          highlight: 2 === yC.length ? {
+            before: yC[0],
+            name: wC,
+            after: yC[1],
+            colour: cC,
+            icon: gC
           } : null
         }
       }
@@ -2312,49 +2312,49 @@ export const modules = {
         return null !== this.authoritative
       }
       buildSnapshot() {
-        var UU, pU, aU;
-        const EU = null !== (UU = null === (pU = this.authoritative) || void 0 === pU ? void 0 : pU.dungeons) && void 0 !== UU ? UU : [];
-        var cU, XU;
-        EU.some((UU => UU.id === this.selected)) || (this.selected = null !== (cU = null === (XU = EU[0]) || void 0 === XU ? void 0 : XU.id) && void 0 !== cU ? cU : null);
-        const dU = EU.map((UU => this.entry(UU)));
+        var CC, FC, zC;
+        const IC = null !== (CC = null === (FC = this.authoritative) || void 0 === FC ? void 0 : FC.dungeons) && void 0 !== CC ? CC : [];
+        var wC, cC;
+        IC.some((CC => CC.id === this.selected)) || (this.selected = null !== (wC = null === (cC = IC[0]) || void 0 === cC ? void 0 : cC.id) && void 0 !== wC ? wC : null);
+        const gC = IC.map((CC => this.entry(CC)));
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          dungeons: dU,
-          detail: null !== (aU = dU.find((UU => UU.selected))) && void 0 !== aU ? aU : null,
+          dungeons: gC,
+          detail: null !== (zC = gC.find((CC => CC.selected))) && void 0 !== zC ? zC : null,
           picker: null === this.pickerDungeonId ? null : this.picker()
         }
       }
     }
-    const na = ["mining", "farming", "foraging", "fishing", "combat"],
-      Ma = [25, 50, 100, 200, 400, 750, 1250, 2e3, 3e3],
-      Ka = [20, 40, 80, 150, 300, 500, 800, 1200, 2e3];
+    const nz = ["mining", "farming", "foraging", "fishing", "combat"],
+      Mz = [25, 50, 100, 200, 400, 750, 1250, 2e3, 3e3],
+      Nz = [20, 40, 80, 150, 300, 500, 800, 1200, 2e3];
 
-    function Va() {
-      for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-      return pU.map(((UU, pU) => ({
-        amount: UU,
-        coins: Ma[pU],
-        xp: Ka[pU]
+    function iz() {
+      for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+      return FC.map(((CC, FC) => ({
+        amount: CC,
+        coins: Mz[FC],
+        xp: Nz[FC]
       })))
     }
-    const ba = Va(100, 250, 500, 1e3, 2500, 5e3, 1e4, 25e3, 5e4),
-      Ca = Va(50, 100, 250, 1e3, 2500, 5e3, 1e4, 25e3),
-      ra = Va(50, 100, 250, 500, 1e3, 2500, 5e3),
-      Ta = Va(25, 50, 100, 250, 500, 1e3),
-      fa = Va(10, 25, 50, 100, 250, 500, 1e3),
-      Wa = Va(1, 5, 10, 25, 50);
+    const tz = iz(100, 250, 500, 1e3, 2500, 5e3, 1e4, 25e3, 5e4),
+      Jz = iz(50, 100, 250, 1e3, 2500, 5e3, 1e4, 25e3),
+      fz = iz(50, 100, 250, 500, 1e3, 2500, 5e3),
+      Uz = iz(25, 50, 100, 250, 500, 1e3),
+      Sz = iz(10, 25, 50, 100, 250, 500, 1e3),
+      Pz = iz(1, 5, 10, 25, 50);
 
-    function qa(UU, pU) {
+    function Wz(CC, FC) {
       return {
-        id: UU,
+        id: CC,
         category: "fishing",
-        item: pU,
-        drops: [pU],
-        tiers: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fa
+        item: FC,
+        drops: [FC],
+        tiers: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Sz
       }
     }
-    const la = [{
+    const Vz = [{
         id: "coal",
         category: "mining",
         item: "Coal",
@@ -2363,7 +2363,7 @@ export const modules = {
           "Pure Coal Ore": 9,
           "Block of Coal": 3
         },
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "iron",
         category: "mining",
@@ -2372,7 +2372,7 @@ export const modules = {
           "Iron Ore": 1,
           "Pure Iron Ore": 9
         },
-        tiers: ra
+        tiers: fz
       }, {
         id: "gold",
         category: "mining",
@@ -2381,7 +2381,7 @@ export const modules = {
           "Gold Ore": 1,
           "Pure Gold Ore": 9
         },
-        tiers: ra
+        tiers: fz
       }, {
         id: "diamond",
         category: "mining",
@@ -2390,7 +2390,7 @@ export const modules = {
           "Diamond Ore": 1,
           "Pure Diamond Ore": 9
         },
-        tiers: Ta
+        tiers: Uz
       }, {
         id: "moonstone",
         category: "mining",
@@ -2399,7 +2399,7 @@ export const modules = {
           "Moonstone Ore": 1,
           "Pure Moonstone Ore": 9
         },
-        tiers: Ta
+        tiers: Uz
       }, {
         id: "stone",
         category: "mining",
@@ -2407,7 +2407,7 @@ export const modules = {
         blocks: {
           Stone: 1
         },
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "wheat",
         category: "farming",
@@ -2415,7 +2415,7 @@ export const modules = {
         blocks: {
           "Wheat|FreshlyGrown": 1
         },
-        tiers: ba
+        tiers: tz
       }, {
         id: "carrot",
         category: "farming",
@@ -2423,7 +2423,7 @@ export const modules = {
         blocks: {
           "Carrot Plant|FreshlyGrown": 1
         },
-        tiers: ba
+        tiers: tz
       }, {
         id: "potato",
         category: "farming",
@@ -2431,7 +2431,7 @@ export const modules = {
         blocks: {
           "Potato Plant|FreshlyGrown": 1
         },
-        tiers: ba
+        tiers: tz
       }, {
         id: "beetroot",
         category: "farming",
@@ -2439,7 +2439,7 @@ export const modules = {
         blocks: {
           "Beetroot Plant|FreshlyGrown": 1
         },
-        tiers: ra
+        tiers: fz
       }, {
         id: "melon",
         category: "farming",
@@ -2447,7 +2447,7 @@ export const modules = {
         blocks: {
           Melon: 1
         },
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "watermelon",
         category: "farming",
@@ -2455,7 +2455,7 @@ export const modules = {
         blocks: {
           Watermelon: 1
         },
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "maple_log",
         category: "foraging",
@@ -2463,7 +2463,7 @@ export const modules = {
         blocks: {
           "Maple Log": 1
         },
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "pear_log",
         category: "foraging",
@@ -2471,7 +2471,7 @@ export const modules = {
         blocks: {
           "Pear Log": 1
         },
-        tiers: ra
+        tiers: fz
       }, {
         id: "palm_log",
         category: "foraging",
@@ -2479,78 +2479,78 @@ export const modules = {
         blocks: {
           "Palm Log": 1
         },
-        tiers: ra
-      }, qa("wheatfish", "Wheatfish"), qa("darter", "Darter"), qa("sunset_minnow", "Sunset Minnow"), qa("root_flounder", "Root Flounder"), qa("greenfin_loach", "Greenfin Loach"), qa("red_strongfish", "Red Strongfish"), qa("green_strongfish", "Green Strongfish"), qa("boomerang_fish", "Boomerang Fish"), qa("seahorse", "Seahorse"), qa("spined_stickleback", "Spined Stickleback"), qa("moon_strongfish", "Moon Strongfish"), qa("boulder_bass", "Boulder Bass"), qa("grass_snapper", "Grass Snapper"), qa("crystal_wheatfish", "Crystalized Wheatfish", Wa), qa("moonstone_pupfish", "Moonstone Pupfish", Wa), qa("reedglass_minnow", "Reedglass Minnow"), qa("mangrove_herring", "Mangrove Herring"), qa("mudline_perch", "Mudline Perch"), qa("coastal_mullet", "Coastal Mullet"), qa("reef_sardine", "Reef Sardine"), qa("root_perch", "Root Perch"), qa("driftwood_catfish", "Driftwood Catfish"), qa("aether_minnow", "Aether Minnow"), qa("needlefish", "Tri-Pointed Needlefish"), qa("threadfin_bream", "Threadfin Bream"), qa("mudbelly_tilapia", "Mudbelly Tilapia"), qa("rotslab_eel", "Rotslab Eel"), qa("polarflash_electron", "Polarflash Electron"), qa("mireback_carp", "Mireback Carp"), qa("blackwater_bream", "Blackwater Bream"), qa("stone_grouper", "Stone Grouper"), qa("shadeback_ray", "Shadeback Ray"), qa("glacial_silverfish", "Glacial Silverfish"), qa("hatchetfish", "Hatchetfish"), qa("moonlit_boomerang", "Moonlit Boomerang Fish"), qa("murkborne_ray", "Murkborne Ray"), qa("bamboo_catfish", "Bamboo Catfish"), qa("mossback_arapaima", "Mossback Arapaima"), qa("murk_stingray", "Murk Stingray"), qa("channel_sawfish", "Channel Sawfish"), qa("boned_sturgeon", "Boned Sturgeon"), qa("oarfish", "Oarfish"), qa("snakehead", "Snakehead", Wa), qa("eldertide_leviathan", "Eldertide Leviathan", Wa), qa("pithead", "Pithead"), qa("electric_eel", "Electric Eel"), qa("shadow_darter", "Shadow Darter"), qa("abyss_carp", "Abyss Carp"), qa("nomai_moray", "Nomai Moray"), qa("silver_dragonfish", "Silver Dragonfish"), qa("giant_moray", "Giant Moray"), qa("coelacanth", "Coelacanth", Wa), qa("frost_herring", "Frost Herring"), qa("permafrost_halibut", "Permafrost Halibut"), qa("glacial_lanternfish", "Glacial Lanternfish"), qa("frozen_grenadier", "Frozen Grenadier"), qa("blackfin_icefish", "Blackfin Icefish"), qa("moonfish", "Moonfish"), qa("alpha_strongfish", "Alpha Moon Strongfish"), qa("deep_lanternfish", "Deepwater Lanternfish", Wa), qa("pearlescent_moonfish", "Pearlescent Moonfish", Wa), {
+        tiers: fz
+      }, Wz("wheatfish", "Wheatfish"), Wz("darter", "Darter"), Wz("sunset_minnow", "Sunset Minnow"), Wz("root_flounder", "Root Flounder"), Wz("greenfin_loach", "Greenfin Loach"), Wz("red_strongfish", "Red Strongfish"), Wz("green_strongfish", "Green Strongfish"), Wz("boomerang_fish", "Boomerang Fish"), Wz("seahorse", "Seahorse"), Wz("spined_stickleback", "Spined Stickleback"), Wz("moon_strongfish", "Moon Strongfish"), Wz("boulder_bass", "Boulder Bass"), Wz("grass_snapper", "Grass Snapper"), Wz("crystal_wheatfish", "Crystalized Wheatfish", Pz), Wz("moonstone_pupfish", "Moonstone Pupfish", Pz), Wz("reedglass_minnow", "Reedglass Minnow"), Wz("mangrove_herring", "Mangrove Herring"), Wz("mudline_perch", "Mudline Perch"), Wz("coastal_mullet", "Coastal Mullet"), Wz("reef_sardine", "Reef Sardine"), Wz("root_perch", "Root Perch"), Wz("driftwood_catfish", "Driftwood Catfish"), Wz("aether_minnow", "Aether Minnow"), Wz("needlefish", "Tri-Pointed Needlefish"), Wz("threadfin_bream", "Threadfin Bream"), Wz("mudbelly_tilapia", "Mudbelly Tilapia"), Wz("rotslab_eel", "Rotslab Eel"), Wz("polarflash_electron", "Polarflash Electron"), Wz("mireback_carp", "Mireback Carp"), Wz("blackwater_bream", "Blackwater Bream"), Wz("stone_grouper", "Stone Grouper"), Wz("shadeback_ray", "Shadeback Ray"), Wz("glacial_silverfish", "Glacial Silverfish"), Wz("hatchetfish", "Hatchetfish"), Wz("moonlit_boomerang", "Moonlit Boomerang Fish"), Wz("murkborne_ray", "Murkborne Ray"), Wz("bamboo_catfish", "Bamboo Catfish"), Wz("mossback_arapaima", "Mossback Arapaima"), Wz("murk_stingray", "Murk Stingray"), Wz("channel_sawfish", "Channel Sawfish"), Wz("boned_sturgeon", "Boned Sturgeon"), Wz("oarfish", "Oarfish"), Wz("snakehead", "Snakehead", Pz), Wz("eldertide_leviathan", "Eldertide Leviathan", Pz), Wz("pithead", "Pithead"), Wz("electric_eel", "Electric Eel"), Wz("shadow_darter", "Shadow Darter"), Wz("abyss_carp", "Abyss Carp"), Wz("nomai_moray", "Nomai Moray"), Wz("silver_dragonfish", "Silver Dragonfish"), Wz("giant_moray", "Giant Moray"), Wz("coelacanth", "Coelacanth", Pz), Wz("frost_herring", "Frost Herring"), Wz("permafrost_halibut", "Permafrost Halibut"), Wz("glacial_lanternfish", "Glacial Lanternfish"), Wz("frozen_grenadier", "Frozen Grenadier"), Wz("blackfin_icefish", "Blackfin Icefish"), Wz("moonfish", "Moonfish"), Wz("alpha_strongfish", "Alpha Moon Strongfish"), Wz("deep_lanternfish", "Deepwater Lanternfish", Pz), Wz("pearlescent_moonfish", "Pearlescent Moonfish", Pz), {
         id: "rotten_flesh",
         category: "combat",
         item: "Rotten Flesh",
         drops: ["Rotten Flesh"],
-        tiers: Ca
+        tiers: Jz
       }, {
         id: "rotten_brain",
         category: "combat",
         item: "Rotten Brain",
         drops: ["Rotten Brain"],
-        tiers: Ta
+        tiers: Uz
       }, {
         id: "iron_fragment",
         category: "combat",
         item: "Iron Fragment",
         drops: ["Iron Fragment"],
-        tiers: Ta
+        tiers: Uz
       }],
-      Ra = (new Map(la.map((UU => [UU.id, UU]))), new Map),
-      Fa = new Map;
-    for (const Ps of la) {
-      for (const [UU, pU] of Object.entries(null !== (Pa = Ps.blocks) && void 0 !== Pa ? Pa : {})) {
-        var Pa;
-        Ra.set(UU, {
-          collection: Ps,
-          amount: pU
+      az = (new Map(Vz.map((CC => [CC.id, CC]))), new Map),
+      Hz = new Map;
+    for (const Hk of Vz) {
+      for (const [CC, FC] of Object.entries(null !== (Rz = Hk.blocks) && void 0 !== Rz ? Rz : {})) {
+        var Rz;
+        az.set(CC, {
+          collection: Hk,
+          amount: FC
         })
       }
-      for (const UU of null !== (Ia = Ps.drops) && void 0 !== Ia ? Ia : []) {
-        var Ia;
-        Fa.set(UU, Ps)
+      for (const CC of null !== (Oz = Hk.drops) && void 0 !== Oz ? Oz : []) {
+        var Oz;
+        Hz.set(CC, Hk)
       }
     }
 
-    function Za(UU, pU) {
-      let aU = 0;
-      for (; aU < UU.tiers.length && pU >= UU.tiers[aU].amount;) aU++;
-      return aU
+    function bz(CC, FC) {
+      let zC = 0;
+      for (; zC < CC.tiers.length && FC >= CC.tiers[zC].amount;) zC++;
+      return zC
     }
-    const xa = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
+    const xz = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
 
-    function za(UU) {
-      return xa[UU - 1]
+    function Zz(CC) {
+      return xz[CC - 1]
     }
-    const Ba = "skyblockCollectionsView";
-    class ua extends hU {
-      constructor(UU, pU) {
-        let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
-          EU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU => UU;
-        super(UU, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {}), this.translate = pU, this.locale = aU, this.itemName = EU, this.counts = null, this.category = "mining", this.selected = la[0].id, this.snapshot = {
+    const Ez = "skyblockCollectionsView";
+    class Qz extends GC {
+      constructor(CC, FC) {
+        let zC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "en-GB",
+          IC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : CC => CC;
+        super(CC, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {}), this.translate = FC, this.locale = zC, this.itemName = IC, this.counts = null, this.category = "mining", this.selected = Vz[0].id, this.snapshot = {
           enabled: !1,
           open: !1,
           categories: [],
           collections: [],
           detail: null,
           tiersUnlocked: ""
-        }, this.selectCategory = UU => {
-          this.category = UU, this.selected = this.inCategory(UU)[0].id, this.emit()
-        }, this.select = UU => {
-          this.selected = UU, this.emit()
+        }, this.selectCategory = CC => {
+          this.category = CC, this.selected = this.inCategory(CC)[0].id, this.emit()
+        }, this.select = CC => {
+          this.selected = CC, this.emit()
         }
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, this.locale = pU, this.itemName = aU, this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, this.locale = FC, this.itemName = zC, this.emit()
       }
-      bA(UU) {
-        if (!this.gM)
-          if ("collOpen" !== UU.kind) {
-            (UU.collFull || null === this.counts) && (this.counts = new Map);
-            for (const [pU, aU] of UU.collCounts) this.counts.set(pU, aU);
+      Mn(CC) {
+        if (!this.zi)
+          if ("collOpen" !== CC.kind) {
+            (CC.collFull || null === this.counts) && (this.counts = new Map);
+            for (const [FC, zC] of CC.collCounts) this.counts.set(FC, zC);
             this.emit()
           } else this.show()
       }
@@ -2561,7 +2561,7 @@ export const modules = {
         return null !== this.counts
       }
       buildSnapshot() {
-        var UU;
+        var CC;
         if (null === this.counts) return {
           enabled: !1,
           open: this.open,
@@ -2570,353 +2570,353 @@ export const modules = {
           detail: null,
           tiersUnlocked: ""
         };
-        const pU = this.inCategory(this.category).map((UU => this.collectionView(UU))),
-          aU = la.reduce(((UU, pU) => UU + this.tierOf(pU)), 0);
+        const FC = this.inCategory(this.category).map((CC => this.collectionView(CC))),
+          zC = Vz.reduce(((CC, FC) => CC + this.tierOf(FC)), 0);
         return {
           enabled: !0,
           open: this.open,
-          categories: na.map((UU => this.categoryView(UU))),
-          collections: pU,
-          detail: null !== (UU = pU.find((UU => UU.selected))) && void 0 !== UU ? UU : null,
+          categories: nz.map((CC => this.categoryView(CC))),
+          collections: FC,
+          detail: null !== (CC = FC.find((CC => CC.selected))) && void 0 !== CC ? CC : null,
           tiersUnlocked: this.translate("skyblockGame:collectionTiersUnlocked", {
-            count: this.number(aU)
+            count: this.number(zC)
           })
         }
       }
-      categoryView(UU) {
-        const pU = this.inCategory(UU),
-          aU = pU.reduce(((UU, pU) => UU + this.tierOf(pU)), 0),
-          EU = pU.reduce(((UU, pU) => UU + pU.tiers.length), 0);
+      categoryView(CC) {
+        const FC = this.inCategory(CC),
+          zC = FC.reduce(((CC, FC) => CC + this.tierOf(FC)), 0),
+          IC = FC.reduce(((CC, FC) => CC + FC.tiers.length), 0);
         return {
-          id: UU,
-          label: this.translate(`skyblockGame:${UU}`),
-          icon: Zp[UU],
+          id: CC,
+          label: this.translate(`skyblockGame:${CC}`),
+          icon: xF[CC],
           tiers: this.translate("skyblockGame:collectionProgress", {
-            current: this.number(aU),
-            target: this.number(EU)
+            current: this.number(zC),
+            target: this.number(IC)
           }),
-          selected: UU === this.category
+          selected: CC === this.category
         }
       }
-      collectionView(UU) {
-        var pU, aU;
-        const EU = null !== (pU = this.counts.get(UU.id)) && void 0 !== pU ? pU : 0,
-          cU = Za(UU, EU),
-          XU = null !== (aU = UU.tiers[cU]) && void 0 !== aU ? aU : null,
-          dU = 0 === cU ? 0 : UU.tiers[cU - 1].amount;
+      collectionView(CC) {
+        var FC, zC;
+        const IC = null !== (FC = this.counts.get(CC.id)) && void 0 !== FC ? FC : 0,
+          wC = bz(CC, IC),
+          cC = null !== (zC = CC.tiers[wC]) && void 0 !== zC ? zC : null,
+          gC = 0 === wC ? 0 : CC.tiers[wC - 1].amount;
         return {
-          id: UU.id,
-          name: this.itemName(UU.item),
-          icon: UU.item,
-          selected: UU.id === this.selected,
-          locked: 0 === EU,
+          id: CC.id,
+          name: this.itemName(CC.item),
+          icon: CC.item,
+          selected: CC.id === this.selected,
+          locked: 0 === IC,
           count: this.translate("skyblockGame:collectionCount", {
-            count: this.number(EU)
+            count: this.number(IC)
           }),
-          tier: 0 === cU ? this.translate("skyblockGame:collectionNoTier") : this.tierLabel(cU),
-          percent: null === XU ? 100 : Math.min(100, (EU - dU) / (XU.amount - dU) * 100),
-          progress: null === XU ? this.translate("skyblockGame:max") : this.translate("skyblockGame:collectionProgress", {
-            current: this.number(EU),
-            target: this.number(XU.amount)
+          tier: 0 === wC ? this.translate("skyblockGame:collectionNoTier") : this.tierLabel(wC),
+          percent: null === cC ? 100 : Math.min(100, (IC - gC) / (cC.amount - gC) * 100),
+          progress: null === cC ? this.translate("skyblockGame:max") : this.translate("skyblockGame:collectionProgress", {
+            current: this.number(IC),
+            target: this.number(cC.amount)
           }),
-          nextReward: null === XU ? null : this.reward(UU, XU.coins, XU.xp)
+          nextReward: null === cC ? null : this.reward(CC, cC.coins, cC.xp)
         }
       }
-      reward(UU, pU, aU) {
+      reward(CC, FC, zC) {
         return this.translate("skyblockGame:collectionReward", {
-          coins: this.number(pU),
-          xp: this.number(aU),
-          skill: this.translate(`skyblockGame:${UU.category}`)
+          coins: this.number(FC),
+          xp: this.number(zC),
+          skill: this.translate(`skyblockGame:${CC.category}`)
         })
       }
-      tierLabel(UU) {
+      tierLabel(CC) {
         return this.translate("skyblockGame:collectionTier", {
-          tier: za(UU)
+          tier: Zz(CC)
         })
       }
-      tierOf(UU) {
-        var pU;
-        return Za(UU, null !== (pU = this.counts.get(UU.id)) && void 0 !== pU ? pU : 0)
+      tierOf(CC) {
+        var FC;
+        return bz(CC, null !== (FC = this.counts.get(CC.id)) && void 0 !== FC ? FC : 0)
       }
-      inCategory(UU) {
-        return la.filter((pU => pU.category === UU))
+      inCategory(CC) {
+        return Vz.filter((FC => FC.category === CC))
       }
-      number(UU) {
-        return UU.toLocaleString(this.locale)
+      number(CC) {
+        return CC.toLocaleString(this.locale)
       }
     }
-    const Ya = "skyblockPortalTransitView",
-      Na = "skyblockPortalArrival";
-    class La {
-      constructor(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.Ov = UU, this.storage = pU, this.now = aU, this.view = null, this.token = 0, this.hideTimer = null
+    const Dz = "skyblockPortalTransitView",
+      uz = "skyblockPortalArrival";
+    class qz {
+      constructor(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.sp = CC, this.storage = FC, this.now = zC, this.view = null, this.token = 0, this.hideTimer = null
       }
       getSnapshot() {
         return this.view
       }
-      bA(UU) {
-        const pU = {
-          zoneNameKey: UU.transitZoneNameKey,
-          variation: UU.transitZoneVariation,
-          colour: UU.transitColour,
+      Mn(CC) {
+        const FC = {
+          zoneNameKey: CC.transitZoneNameKey,
+          variation: CC.transitZoneVariation,
+          colour: CC.transitColour,
           departedAt: this.now()
         };
-        this.storage.setItem(Na, pU), this.show("departure", pU.zoneNameKey, pU.colour, UU.transitDurationMs, UU.transitDurationMs + 1500, (() => {
-          this.storage.removeItem(Na)
+        this.storage.setItem(uz, FC), this.show("departure", FC.zoneNameKey, FC.colour, CC.transitDurationMs, CC.transitDurationMs + 1500, (() => {
+          this.storage.removeItem(uz)
         }))
       }
-      resumeArrival(UU) {
-        const pU = this.storage.getItem(Na);
-        this.storage.removeItem(Na), null === pU || pU.variation !== UU || this.now() - pU.departedAt > 3e4 || this.show("arrival", pU.zoneNameKey, pU.colour, 3200, 2e4)
+      resumeArrival(CC) {
+        const FC = this.storage.getItem(uz);
+        this.storage.removeItem(uz), null === FC || FC.variation !== CC || this.now() - FC.departedAt > 3e4 || this.show("arrival", FC.zoneNameKey, FC.colour, 3200, 2e4)
       }
-      finishArrival(UU) {
-        var pU;
-        "arrival" === (null === (pU = this.view) || void 0 === pU ? void 0 : pU.phase) && this.view.token === UU && (this.clearTimer(), this.view = null, this.Ov(null))
+      finishArrival(CC) {
+        var FC;
+        "arrival" === (null === (FC = this.view) || void 0 === FC ? void 0 : FC.phase) && this.view.token === CC && (this.clearTimer(), this.view = null, this.sp(null))
       }
       dispose() {
         this.clearTimer()
       }
-      show(UU, pU, aU, EU, cU, XU) {
+      show(CC, FC, zC, IC, wC, cC) {
         this.clearTimer(), this.view = {
           token: ++this.token,
-          phase: UU,
-          zoneNameKey: pU,
-          colour: aU,
-          durationMs: EU
-        }, this.Ov(this.view), this.hideTimer = setTimeout((() => {
-          this.hideTimer = null, this.view = null, this.Ov(null), null === XU || void 0 === XU || XU()
-        }), cU)
+          phase: CC,
+          zoneNameKey: FC,
+          colour: zC,
+          durationMs: IC
+        }, this.sp(this.view), this.hideTimer = setTimeout((() => {
+          this.hideTimer = null, this.view = null, this.sp(null), null === cC || void 0 === cC || cC()
+        }), wC)
       }
       clearTimer() {
         null !== this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    const Ga = "skyblockDailyRewardView",
-      Sa = "skyblockDailyRewardCoin";
-    class ia {
-      constructor(UU, pU, aU, EU) {
-        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          XU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
-          dU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {},
-          HU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {},
-          sU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : performance.now.bind(performance);
-        this.Ov = UU, this.isBusy = pU, this.holdQuestPopups = aU, this.onHeldCoinsChanged = EU, this.onCoinLanded = cU, this.onStarted = XU, this.onFinished = dU, this.onItemLanded = HU, this.now = sU, this.held = [], this.queue = [], this.playing = null, this.token = 0
+    const dz = "skyblockDailyRewardView",
+      hz = "skyblockDailyRewardCoin";
+    class Tz {
+      constructor(CC, FC, zC, IC) {
+        let wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          cC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
+          gC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : () => {},
+          yC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : () => {},
+          kC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : performance.now.bind(performance);
+        this.sp = CC, this.isBusy = FC, this.holdQuestPopups = zC, this.onHeldCoinsChanged = IC, this.onCoinLanded = wC, this.onStarted = cC, this.onFinished = gC, this.onItemLanded = yC, this.now = kC, this.held = [], this.queue = [], this.playing = null, this.token = 0
       }
       getSnapshot() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.playing) || void 0 === pU ? void 0 : pU.view) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.playing) || void 0 === FC ? void 0 : FC.view) && void 0 !== CC ? CC : null
       }
       getHeldCoins() {
-        var UU, pU;
-        let aU = 0;
-        for (const EU of this.held) aU += EU.coins;
-        return aU - (null !== (UU = null === (pU = this.playing) || void 0 === pU ? void 0 : pU.released) && void 0 !== UU ? UU : 0)
+        var CC, FC;
+        let zC = 0;
+        for (const IC of this.held) zC += IC.coins;
+        return zC - (null !== (CC = null === (FC = this.playing) || void 0 === FC ? void 0 : FC.released) && void 0 !== CC ? CC : 0)
       }
-      bA(UU) {
-        "dailyRewardClaimed" !== UU.kind ? (this.queue.push(UU), this.rA()) : this.held.push({
-          coins: UU.dailyRewardCoins,
+      Mn(CC) {
+        "dailyRewardClaimed" !== CC.kind ? (this.queue.push(CC), this.tn()) : this.held.push({
+          coins: CC.dailyRewardCoins,
           receivedAt: this.now()
         })
       }
-      rA() {
-        const UU = this.now();
-        if (null === this.playing) return this.releaseUnshown(UU), void this.startNext(UU);
-        const pU = this.playing,
-          aU = UU - pU.startedAt,
-          EU = pU.view.flyingCoins,
-          cU = ta(aU, EU);
-        if (cU !== pU.landed) {
-          for (let UU = cU - pU.landed > 2 ? cU - 1 : pU.landed; UU < cU; UU++) this.onCoinLanded(UU, EU);
-          pU.landed = cU, pU.released = Math.round(pU.view.coins * cU / EU), this.onHeldCoinsChanged()
+      tn() {
+        const CC = this.now();
+        if (null === this.playing) return this.releaseUnshown(CC), void this.startNext(CC);
+        const FC = this.playing,
+          zC = CC - FC.startedAt,
+          IC = FC.view.flyingCoins,
+          wC = Lz(zC, IC);
+        if (wC !== FC.landed) {
+          for (let CC = wC - FC.landed > 2 ? wC - 1 : FC.landed; CC < wC; CC++) this.onCoinLanded(CC, IC);
+          FC.landed = wC, FC.released = Math.round(FC.view.coins * wC / IC), this.onHeldCoinsChanged()
         }
-        for (; pU.itemsLanded < pU.view.items.length && 2e3 + 160 * pU.itemsLanded + 630 <= aU;) this.onItemLanded(pU.itemsLanded), pU.itemsLanded++;
-        aU >= pU.view.durationMs && (this.finish(), this.startNext(UU))
+        for (; FC.itemsLanded < FC.view.items.length && 2e3 + 160 * FC.itemsLanded + 630 <= zC;) this.onItemLanded(FC.itemsLanded), FC.itemsLanded++;
+        zC >= FC.view.durationMs && (this.finish(), this.startNext(CC))
       }
       dispose() {
-        null !== this.playing && this.holdQuestPopups(!1), this.playing = null, this.queue = [], this.held = [], this.Ov(null)
+        null !== this.playing && this.holdQuestPopups(!1), this.playing = null, this.queue = [], this.held = [], this.sp(null)
       }
-      startNext(UU) {
+      startNext(CC) {
         if (0 === this.queue.length || this.isBusy()) return;
-        const pU = this.queue.shift();
+        const FC = this.queue.shift();
         this.token++;
-        const aU = {
+        const zC = {
           token: this.token,
-          day: pU.dailyRewardDay,
-          coins: pU.dailyRewardCoins,
-          items: pU.dailyRewardItems,
+          day: FC.dailyRewardDay,
+          coins: FC.dailyRewardCoins,
+          items: FC.dailyRewardItems,
           durationMs: 5e3,
-          flyingCoins: pU.dailyRewardDay === xU ? 24 : 14
+          flyingCoins: FC.dailyRewardDay === ZC ? 24 : 14
         };
         this.playing = {
-          view: aU,
-          startedAt: UU,
+          view: zC,
+          startedAt: CC,
           landed: 0,
           released: 0,
           itemsLanded: 0
-        }, this.holdQuestPopups(!0), this.Ov(aU), this.onStarted(aU)
+        }, this.holdQuestPopups(!0), this.sp(zC), this.onStarted(zC)
       }
       finish() {
-        this.held.shift(), this.playing = null, this.holdQuestPopups(!1), this.Ov(null), this.onHeldCoinsChanged(), this.onFinished()
+        this.held.shift(), this.playing = null, this.holdQuestPopups(!1), this.sp(null), this.onHeldCoinsChanged(), this.onFinished()
       }
-      releaseUnshown(UU) {
+      releaseUnshown(CC) {
         if (this.queue.length > 0 || 0 === this.held.length) return;
-        const pU = this.held.length;
-        this.held = this.held.filter((pU => UU - pU.receivedAt < 6e4)), this.held.length !== pU && this.onHeldCoinsChanged()
+        const FC = this.held.length;
+        this.held = this.held.filter((FC => CC - FC.receivedAt < 6e4)), this.held.length !== FC && this.onHeldCoinsChanged()
       }
     }
 
-    function ja(UU, pU) {
-      return 450 + 715 * UU / (pU - 1)
+    function Bz(CC, FC) {
+      return 450 + 715 * CC / (FC - 1)
     }
 
-    function ea(UU, pU) {
-      return ja(UU, pU) + 650
+    function Xz(CC, FC) {
+      return Bz(CC, FC) + 650
     }
 
-    function Qa(UU, pU) {
-      const aU = ja(UU, pU) + ea(UU, pU);
-      return Math.ceil(aU / 420)
+    function mz(CC, FC) {
+      const zC = Bz(CC, FC) + Xz(CC, FC);
+      return Math.ceil(zC / 420)
     }
 
-    function ta(UU, pU) {
-      let aU = 0;
-      for (; aU < pU && ea(aU, pU) <= UU;) aU++;
-      return aU
+    function Lz(CC, FC) {
+      let zC = 0;
+      for (; zC < FC && Xz(zC, FC) <= CC;) zC++;
+      return zC
     }
-    const Ja = "skyblockMailboxView";
-    class ya {
-      constructor(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
-          EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : performance.now.bind(performance);
-        this.Ov = UU, this.isBusy = pU, this.onStarted = aU, this.now = EU, this.waiting = [], this.playing = null, this.token = 0, this.itemName = UU => UU
+    const lz = "skyblockMailboxView";
+    class ez {
+      constructor(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
+          IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : performance.now.bind(performance);
+        this.sp = CC, this.isBusy = FC, this.onStarted = zC, this.now = IC, this.waiting = [], this.playing = null, this.token = 0, this.itemName = CC => CC
       }
       getSnapshot() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.playing) || void 0 === pU ? void 0 : pU.view) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.playing) || void 0 === FC ? void 0 : FC.view) && void 0 !== CC ? CC : null
       }
-      setItemName(UU) {
-        this.itemName = UU
+      setItemName(CC) {
+        this.itemName = CC
       }
-      bA(UU) {
-        this.waiting.push(...UU.mailLetters), this.rA()
+      Mn(CC) {
+        this.waiting.push(...CC.mailLetters), this.tn()
       }
-      rA() {
-        const UU = this.now();
-        null !== this.playing && UU - this.playing.startedAt >= this.playing.view.durationMs && (this.playing = null, this.Ov(null)), null === this.playing && this.waiting.length > 0 && !this.isBusy() && this.start(UU)
+      tn() {
+        const CC = this.now();
+        null !== this.playing && CC - this.playing.startedAt >= this.playing.view.durationMs && (this.playing = null, this.sp(null)), null === this.playing && this.waiting.length > 0 && !this.isBusy() && this.start(CC)
       }
       dispose() {
-        this.playing = null, this.waiting = [], this.Ov(null)
+        this.playing = null, this.waiting = [], this.sp(null)
       }
-      start(UU) {
-        const pU = this.waiting.slice(0, 3);
+      start(CC) {
+        const FC = this.waiting.slice(0, 3);
         this.token++;
-        const aU = {
+        const zC = {
           token: this.token,
-          letters: pU.map((UU => this.toView(UU))),
-          more: this.waiting.length - pU.length,
-          durationMs: 4500 + 700 * pU.length
+          letters: FC.map((CC => this.toView(CC))),
+          more: this.waiting.length - FC.length,
+          durationMs: 4500 + 700 * FC.length
         };
         this.waiting = [], this.playing = {
-          view: aU,
-          startedAt: UU
-        }, this.Ov(aU), this.onStarted(aU)
+          view: zC,
+          startedAt: CC
+        }, this.sp(zC), this.onStarted(zC)
       }
-      toView(UU) {
+      toView(CC) {
         return {
-          coins: UU.mailCoins,
-          items: UU.mailItems.map((UU => {
-            var pU;
+          coins: CC.mailCoins,
+          items: CC.mailItems.map((CC => {
+            var FC;
             return {
-              itemName: UU.mailItemName,
-              amount: UU.mailItemAmount,
-              label: null !== (pU = UU.mailItemLabel) && void 0 !== pU ? pU : this.itemName(UU.mailItemName)
+              itemName: CC.mailItemName,
+              amount: CC.mailItemAmount,
+              label: null !== (FC = CC.mailItemLabel) && void 0 !== FC ? FC : this.itemName(CC.mailItemName)
             }
           })),
-          reasonKey: UU.mailReasonKey,
-          reasonParams: UU.mailReasonParams
+          reasonKey: CC.mailReasonKey,
+          reasonParams: CC.mailReasonParams
         }
       }
     }
-    const ka = "skyblockQuestGraphView",
-      oa = "skyblockDevQuestJump";
+    const sz = "skyblockQuestGraphView",
+      jz = "skyblockDevQuestJump";
 
-    function ga(UU) {
-      if (0 === UU.length) return "";
-      const pU = [`M ${UU[0].x} ${UU[0].y}`];
-      for (let EU = 1; EU < UU.length - 1; EU++) {
-        const aU = UU[EU + 1];
-        pU.push(`Q ${UU[EU].x} ${UU[EU].y} ${(UU[EU].x+aU.x)/2} ${(UU[EU].y+aU.y)/2}`)
+    function Kz(CC) {
+      if (0 === CC.length) return "";
+      const FC = [`M ${CC[0].x} ${CC[0].y}`];
+      for (let IC = 1; IC < CC.length - 1; IC++) {
+        const zC = CC[IC + 1];
+        FC.push(`Q ${CC[IC].x} ${CC[IC].y} ${(CC[IC].x+zC.x)/2} ${(CC[IC].y+zC.y)/2}`)
       }
-      const aU = UU[UU.length - 1];
-      return pU.push(`L ${aU.x} ${aU.y}`), pU.join(" ")
+      const zC = CC[CC.length - 1];
+      return FC.push(`L ${zC.x} ${zC.y}`), FC.join(" ")
     }
 
-    function ma(UU, pU) {
-      return UU < pU ? `${UU}|${pU}` : `${pU}|${UU}`
+    function Yz(CC, FC) {
+      return CC < FC ? `${CC}|${FC}` : `${FC}|${CC}`
     }
 
-    function wa(UU, pU, aU) {
-      var EU, cU;
-      const XU = new UU.graphlib.Graph;
-      XU.setGraph({
+    function rz(CC, FC, zC) {
+      var IC, wC;
+      const cC = new CC.graphlib.Graph;
+      cC.setGraph({
         rankdir: "LR",
         ranksep: 70,
         nodesep: 14,
         marginx: 24,
         marginy: 24
-      }), XU.setDefaultEdgeLabel((() => ({})));
-      const dU = new Set;
-      for (const DU of pU) dU.add(DU.graphQuestId), XU.setNode(DU.graphQuestId, {
+      }), cC.setDefaultEdgeLabel((() => ({})));
+      const gC = new Set;
+      for (const vC of FC) gC.add(vC.graphQuestId), cC.setNode(vC.graphQuestId, {
         width: 190,
         height: 52
       });
-      const HU = aU.filter((UU => dU.has(UU.graphFromId) && dU.has(UU.graphToId) && UU.graphFromId !== UU.graphToId)),
-        sU = new Map;
-      for (const DU of [...HU].sort(((UU, pU) => Number("awaits" === UU.graphEdgeKind) - Number("awaits" === pU.graphEdgeKind)))) {
-        const UU = ma(DU.graphFromId, DU.graphToId);
-        sU.has(UU) || (sU.set(UU, DU), XU.setEdge(DU.graphFromId, DU.graphToId))
+      const yC = zC.filter((CC => gC.has(CC.graphFromId) && gC.has(CC.graphToId) && CC.graphFromId !== CC.graphToId)),
+        kC = new Map;
+      for (const vC of [...yC].sort(((CC, FC) => Number("awaits" === CC.graphEdgeKind) - Number("awaits" === FC.graphEdgeKind)))) {
+        const CC = Yz(vC.graphFromId, vC.graphToId);
+        kC.has(CC) || (kC.set(CC, vC), cC.setEdge(vC.graphFromId, vC.graphToId))
       }
-      UU.layout(XU);
-      const hU = XU.graph();
+      CC.layout(cC);
+      const GC = cC.graph();
       return {
-        width: Math.ceil(null !== (EU = hU.width) && void 0 !== EU ? EU : 0),
-        height: Math.ceil(null !== (cU = hU.height) && void 0 !== cU ? cU : 0),
-        nodes: pU.map((UU => {
-          var pU, aU;
-          const EU = XU.node(UU.graphQuestId);
+        width: Math.ceil(null !== (IC = GC.width) && void 0 !== IC ? IC : 0),
+        height: Math.ceil(null !== (wC = GC.height) && void 0 !== wC ? wC : 0),
+        nodes: FC.map((CC => {
+          var FC, zC;
+          const IC = cC.node(CC.graphQuestId);
           return {
-            node: UU,
-            left: (null !== (pU = EU.x) && void 0 !== pU ? pU : 0) - 95,
-            top: (null !== (aU = EU.y) && void 0 !== aU ? aU : 0) - 26
+            node: CC,
+            left: (null !== (FC = IC.x) && void 0 !== FC ? FC : 0) - 95,
+            top: (null !== (zC = IC.y) && void 0 !== zC ? zC : 0) - 26
           }
         })),
-        edges: HU.map((UU => {
-          var pU;
-          const aU = sU.get(ma(UU.graphFromId, UU.graphToId)),
-            EU = null !== (pU = XU.edge(aU.graphFromId, aU.graphToId).points) && void 0 !== pU ? pU : [];
+        edges: yC.map((CC => {
+          var FC;
+          const zC = kC.get(Yz(CC.graphFromId, CC.graphToId)),
+            IC = null !== (FC = cC.edge(zC.graphFromId, zC.graphToId).points) && void 0 !== FC ? FC : [];
           return {
-            edge: UU,
-            key: `${UU.graphFromId}|${UU.graphToId}|${UU.graphEdgeKind}`,
-            path: ga(aU.graphFromId === UU.graphFromId ? EU : [...EU].reverse())
+            edge: CC,
+            key: `${CC.graphFromId}|${CC.graphToId}|${CC.graphEdgeKind}`,
+            path: Kz(zC.graphFromId === CC.graphFromId ? IC : [...IC].reverse())
           }
         })),
-        plans: new Map(pU.map((UU => [UU.graphQuestId, new Set([UU.graphQuestId, ...UU.graphPlanIds])])))
+        plans: new Map(FC.map((CC => [CC.graphQuestId, new Set([CC.graphQuestId, ...CC.graphPlanIds])])))
       }
     }
-    class Oa extends hU {
-      constructor(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
-          EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
-          cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
-          XU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
-          dU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
+    class Az extends GC {
+      constructor(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {},
+          IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => {},
+          wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {},
+          cC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : () => {},
+          gC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
             getItem: () => null,
             setItem: () => {},
             removeItem: () => {}
           },
-          HU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Date.now;
-        super(UU, aU, EU), this.translate = pU, this.requestJump = cU, this.requestArrive = XU, this.storage = dU, this.now = HU, this.layout = null, this.hoveredId = null, this.graphCount = 0, this.snapshot = {
+          yC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Date.now;
+        super(CC, zC, IC), this.translate = FC, this.requestJump = wC, this.requestArrive = cC, this.storage = gC, this.now = yC, this.layout = null, this.hoveredId = null, this.graphCount = 0, this.snapshot = {
           enabled: !1,
           open: !1,
           width: 0,
@@ -2924,42 +2924,42 @@ export const modules = {
           nodes: [],
           edges: [],
           planning: !1
-        }, this.hover = UU => {
-          UU !== this.hoveredId && (this.hoveredId = UU, this.emit())
-        }, this.jump = UU => {
-          this.close(), this.requestJump(UU)
+        }, this.hover = CC => {
+          CC !== this.hoveredId && (this.hoveredId = CC, this.emit())
+        }, this.jump = CC => {
+          this.close(), this.requestJump(CC)
         }
       }
-      bA(UU) {
-        if (!this.gM)
-          if ("graph" !== UU.kind) {
-            if ("jumping" === UU.kind) {
-              const pU = {
-                questId: UU.graphQuestId,
-                variation: UU.graphVariation,
-                completes: UU.graphCompletesOnArrival,
+      Mn(CC) {
+        if (!this.zi)
+          if ("graph" !== CC.kind) {
+            if ("jumping" === CC.kind) {
+              const FC = {
+                questId: CC.graphQuestId,
+                variation: CC.graphVariation,
+                completes: CC.graphCompletesOnArrival,
                 departedAt: this.now()
               };
-              this.storage.setItem(oa, pU)
+              this.storage.setItem(jz, FC)
             }
           } else {
-            const pU = ++this.graphCount;
-            aU.e(168).then((() => aU(10335))).then((aU => {
+            const FC = ++this.graphCount;
+            zC.e(168).then((() => zC(10375))).then((zC => {
               let {
-                default: EU
-              } = aU;
-              this.gM || pU !== this.graphCount || (this.layout = wa(EU, UU.graphNodes, UU.graphEdges), this.show())
-            })).catch((UU => {
-              console.error("The quest graph could not be laid out", UU)
+                default: IC
+              } = zC;
+              this.zi || FC !== this.graphCount || (this.layout = rz(IC, CC.graphNodes, CC.graphEdges), this.show())
+            })).catch((CC => {
+              console.error("The quest graph could not be laid out", CC)
             }))
           }
       }
-      resumeJump(UU) {
-        const pU = this.storage.getItem(oa);
-        this.storage.removeItem(oa), null === pU || pU.variation !== UU || this.now() - pU.departedAt > 6e4 || this.requestArrive(pU.questId, pU.completes)
+      resumeJump(CC) {
+        const FC = this.storage.getItem(jz);
+        this.storage.removeItem(jz), null === FC || FC.variation !== CC || this.now() - FC.departedAt > 6e4 || this.requestArrive(FC.questId, FC.completes)
       }
-      setTranslator(UU) {
-        this.translate = UU, this.emit()
+      setTranslator(CC) {
+        this.translate = CC, this.emit()
       }
       dispose() {
         this.layout = null, this.hoveredId = null, super.dispose()
@@ -2971,12 +2971,12 @@ export const modules = {
         return null !== this.layout
       }
       getPlan() {
-        var UU, pU;
-        return null !== (UU = null === this.hoveredId || null === (pU = this.layout) || void 0 === pU ? void 0 : pU.plans.get(this.hoveredId)) && void 0 !== UU ? UU : new Set
+        var CC, FC;
+        return null !== (CC = null === this.hoveredId || null === (FC = this.layout) || void 0 === FC ? void 0 : FC.plans.get(this.hoveredId)) && void 0 !== CC ? CC : new Set
       }
       buildSnapshot() {
-        const UU = this.layout;
-        if (null === UU) return {
+        const CC = this.layout;
+        if (null === CC) return {
           enabled: !1,
           open: this.open,
           width: 0,
@@ -2985,239 +2985,239 @@ export const modules = {
           edges: [],
           planning: !1
         };
-        const pU = this.getPlan();
+        const FC = this.getPlan();
         return {
           enabled: !0,
           open: this.open,
-          width: UU.width,
-          height: UU.height,
-          nodes: UU.nodes.map((UU => {
+          width: CC.width,
+          height: CC.height,
+          nodes: CC.nodes.map((CC => {
             let {
-              node: aU,
-              left: EU,
-              top: cU
-            } = UU;
+              node: zC,
+              left: IC,
+              top: wC
+            } = CC;
             return {
-              id: aU.graphQuestId,
-              name: this.translate(aU.graphNameKey),
-              detail: null === aU.graphGiverName ? aU.graphZoneId : `${aU.graphGiverName} \xb7 ${aU.graphZoneId}`,
-              state: aU.graphState,
-              left: EU,
-              top: cU,
-              inPlan: pU.has(aU.graphQuestId),
-              hovered: aU.graphQuestId === this.hoveredId
+              id: zC.graphQuestId,
+              name: this.translate(zC.graphNameKey),
+              detail: null === zC.graphGiverName ? zC.graphZoneId : `${zC.graphGiverName} \xb7 ${zC.graphZoneId}`,
+              state: zC.graphState,
+              left: IC,
+              top: wC,
+              inPlan: FC.has(zC.graphQuestId),
+              hovered: zC.graphQuestId === this.hoveredId
             }
           })),
-          edges: UU.edges.map((UU => {
+          edges: CC.edges.map((CC => {
             let {
-              edge: aU,
-              key: EU,
-              path: cU
-            } = UU;
+              edge: zC,
+              key: IC,
+              path: wC
+            } = CC;
             return {
-              key: EU,
-              kind: aU.graphEdgeKind,
-              path: cU,
-              inPlan: pU.has(aU.graphFromId) && pU.has(aU.graphToId)
+              key: IC,
+              kind: zC.graphEdgeKind,
+              path: wC,
+              inPlan: FC.has(zC.graphFromId) && FC.has(zC.graphToId)
             }
           })),
-          planning: pU.size > 0
+          planning: FC.size > 0
         }
       }
     }
-    var UE = aU(10773);
-    const pE = 250,
-      aE = 2150,
-      EE = -2.8,
-      cE = 2.2,
-      XE = -27,
-      dE = {
+    var oz = zC(10845);
+    const CI = 250,
+      FI = 2150,
+      zI = -2.8,
+      II = 2.2,
+      wI = -27,
+      cI = {
         zeta: .34,
         period: .7,
         lead: .1,
         rush: .04
       },
-      HE = {
+      gI = {
         zeta: .45,
         period: .55,
         delay: .12,
         to: 1.25
       },
-      sE = Math.round(50 + 1e3 * (HE.delay + HE.period / 2)),
-      hE = "\u16a0\u16a2\u16a6\u16a8\u16b1\u16b2\u16b7\u16b9\u16ba\u16be\u16c1\u16c3\u16c7\u16c8\u16c9\u16ca\u16cf\u16d2\u16d6\u16d7\u16da\u16dc\u16de\u16df",
-      DE = Array.from({
+      yI = Math.round(50 + 1e3 * (gI.delay + gI.period / 2)),
+      kI = "\u16a0\u16a2\u16a6\u16a8\u16b1\u16b2\u16b7\u16b9\u16ba\u16be\u16c1\u16c3\u16c7\u16c8\u16c9\u16ca\u16cf\u16d2\u16d6\u16d7\u16da\u16dc\u16de\u16df",
+      GI = Array.from({
         length: 26
-      }, ((UU, pU) => {
-        const aU = 2.39996 * pU,
-          EU = .5 + .618034 * pU % 1 * .23,
-          cU = pU % 3 !== 2;
+      }, ((CC, FC) => {
+        const zC = 2.39996 * FC,
+          IC = .5 + .618034 * FC % 1 * .23,
+          wC = FC % 3 !== 2;
         return {
-          rune: cU ? hE[7 * pU % 24] : "",
+          rune: wC ? kI[7 * FC % 24] : "",
           style: {
-            "--from-x": `calc(var(--sword-size) * ${(Math.cos(aU)*EU).toFixed(3)})`,
-            "--from-y": `calc(var(--sword-size) * ${(Math.sin(aU)*EU).toFixed(3)})`,
-            "--spin": 40 * (pU % 5 - 2) + "deg",
-            "--size": (cU ? 1 + pU % 4 * .2 : .3 + pU % 2 * .15) + "rem",
-            "--duration": `${(1.8+7*pU%5*.35).toFixed(2)}s`,
-            "--delay": `${(-.83*pU%3).toFixed(2)}s`
+            "--from-x": `calc(var(--sword-size) * ${(Math.cos(zC)*IC).toFixed(3)})`,
+            "--from-y": `calc(var(--sword-size) * ${(Math.sin(zC)*IC).toFixed(3)})`,
+            "--spin": 40 * (FC % 5 - 2) + "deg",
+            "--size": (wC ? 1 + FC % 4 * .2 : .3 + FC % 2 * .15) + "rem",
+            "--duration": `${(1.8+7*FC%5*.35).toFixed(2)}s`,
+            "--delay": `${(-.83*FC%3).toFixed(2)}s`
           }
         }
       }));
 
-    function vE(UU, pU) {
+    function vI(CC, FC) {
       return Array.from({
-        length: 30 + 3 * UU + (pU ? 10 : 0)
-      }, ((UU, pU) => {
-        const aU = pU < 4,
-          EU = aU ? "#fff" : Math.random() < .25 ? "#ff922b" : "#ffe08a",
-          cU = aU ? 7 + 3 * Math.random() : 3.5 + 5 * Math.random(),
-          XU = aU ? 2.2 : .6 + Math.random(),
-          dU = aU ? .3 : Math.random() < .5 ? .16 : .24,
-          HU = aU ? 600 + 100 * Math.random() : 280 + 280 * Math.random();
+        length: 30 + 3 * CC + (FC ? 10 : 0)
+      }, ((CC, FC) => {
+        const zC = FC < 4,
+          IC = zC ? "#fff" : Math.random() < .25 ? "#ff922b" : "#ffe08a",
+          wC = zC ? 7 + 3 * Math.random() : 3.5 + 5 * Math.random(),
+          cC = zC ? 2.2 : .6 + Math.random(),
+          gC = zC ? .3 : Math.random() < .5 ? .16 : .24,
+          yC = zC ? 600 + 100 * Math.random() : 280 + 280 * Math.random();
         return {
-          "--c": EU,
+          "--c": IC,
           "--angle": `${Math.round(220*(Math.random()-.5)+15)}deg`,
-          "--distance": `${cU.toFixed(2)}rem`,
-          "--length": `${XU.toFixed(2)}rem`,
-          "--width": `${dU}rem`,
-          "--duration": `${Math.round(HU)}ms`,
+          "--distance": `${wC.toFixed(2)}rem`,
+          "--length": `${cC.toFixed(2)}rem`,
+          "--width": `${gC}rem`,
+          "--duration": `${Math.round(yC)}ms`,
           "--delay": `${Math.round(40*Math.random())}ms`,
           "--fall": `${(1+Math.random()).toFixed(2)}rem`
         }
       }))
     }
 
-    function AE(UU) {
+    function pI(CC) {
       let {
-        zeta: pU,
-        period: aU
-      } = UU;
-      const EU = 2 * Math.PI / aU;
+        zeta: FC,
+        period: zC
+      } = CC;
+      const IC = 2 * Math.PI / zC;
       return {
-        w: EU,
-        decay: pU * EU / Math.sqrt(1 - pU * pU)
+        w: IC,
+        decay: FC * IC / Math.sqrt(1 - FC * FC)
       }
     }
 
-    function nE() {
-      const UU = AE(dE),
-        pU = AE(HE),
-        aU = pU => Math.exp(-UU.decay * pU) * Math.sin(UU.w * pU),
-        EU = aU(Math.atan(UU.w / UU.decay) / UU.w),
-        cU = .25,
-        XU = 2.15,
-        dU = Math.round(215),
-        HU = [];
-      for (let sU = 0; sU <= dU; sU++) {
-        const UU = sU / dU * XU;
-        let hU = Math.sin(Math.min(UU, cU) / cU * Math.PI / 2) ** 2,
-          DU = 0,
-          vU = 1,
-          AU = 1 - .2 * hU,
-          nU = 1;
-        if (UU >= cU) {
-          const dU = UU - cU,
-            HU = Math.max(0, dU - .05);
-          hU = Math.exp(-HU / .05), DU = aU(HU + dE.lead * (1 - Math.exp(-HU / dE.rush))) / EU;
-          const sU = HU - HE.delay,
-            MU = sU <= 0 ? 0 : 1 - Math.exp(-pU.decay * sU) * (Math.cos(pU.w * sU) + pU.decay / pU.w * Math.sin(pU.w * sU)),
-            KU = Math.max(0, (UU - 1.77) / (XU - 1.77));
-          vU = (1 + (HE.to - 1) * MU) * (1 + .08 * KU), AU = 1.1 + 1.5 * Math.exp(-dU / .07) + .3 * Math.exp(-(((1e3 * dU - sE) / 100) ** 2)) + .8 * KU, nU = 1 - KU ** 1.5
+    function nI() {
+      const CC = pI(cI),
+        FC = pI(gI),
+        zC = FC => Math.exp(-CC.decay * FC) * Math.sin(CC.w * FC),
+        IC = zC(Math.atan(CC.w / CC.decay) / CC.w),
+        wC = .25,
+        cC = 2.15,
+        gC = Math.round(215),
+        yC = [];
+      for (let kC = 0; kC <= gC; kC++) {
+        const CC = kC / gC * cC;
+        let GC = Math.sin(Math.min(CC, wC) / wC * Math.PI / 2) ** 2,
+          vC = 0,
+          pC = 1,
+          nC = 1 - .2 * GC,
+          MC = 1;
+        if (CC >= wC) {
+          const gC = CC - wC,
+            yC = Math.max(0, gC - .05);
+          GC = Math.exp(-yC / .05), vC = zC(yC + cI.lead * (1 - Math.exp(-yC / cI.rush))) / IC;
+          const kC = yC - gI.delay,
+            NC = kC <= 0 ? 0 : 1 - Math.exp(-FC.decay * kC) * (Math.cos(FC.w * kC) + FC.decay / FC.w * Math.sin(FC.w * kC)),
+            iC = Math.max(0, (CC - 1.77) / (cC - 1.77));
+          pC = (1 + (gI.to - 1) * NC) * (1 + .08 * iC), nC = 1.1 + 1.5 * Math.exp(-gC / .07) + .3 * Math.exp(-(((1e3 * gC - yI) / 100) ** 2)) + .8 * iC, MC = 1 - iC ** 1.5
         }
-        const MU = .15 * hU + EE * DU,
-          KU = -.1 * hU + cE * DU,
-          VU = 3 * hU + XE * DU;
-        HU.push(`${(sU/dU*100).toFixed(3)}% { opacity: ${nU.toFixed(3)}; transform: translate(${MU.toFixed(3)}rem, ${KU.toFixed(3)}rem) rotate(${VU.toFixed(2)}deg) scale(${vU.toFixed(3)}); filter: brightness(${AU.toFixed(2)}) drop-shadow(0 0 0.8rem color-mix(in srgb, var(--tier) 55%, transparent)); }`)
+        const NC = .15 * GC + zI * vC,
+          iC = -.1 * GC + II * vC,
+          tC = 3 * GC + wI * vC;
+        yC.push(`${(kC/gC*100).toFixed(3)}% { opacity: ${MC.toFixed(3)}; transform: translate(${NC.toFixed(3)}rem, ${iC.toFixed(3)}rem) rotate(${tC.toFixed(2)}deg) scale(${pC.toFixed(3)}); filter: brightness(${nC.toFixed(2)}) drop-shadow(0 0 0.8rem color-mix(in srgb, var(--tier) 55%, transparent)); }`)
       }
-      return `@keyframes SkyblockForgeSwordBurst { ${HU.join(" ")} }`
+      return `@keyframes SkyblockForgeSwordBurst { ${yC.join(" ")} }`
     }
-    let ME = !1;
+    let MI = !1;
 
-    function KE() {
-      if (ME) return;
-      ME = !0;
-      const UU = document.createElement("style");
-      UU.textContent = nE(), document.head.append(UU)
+    function NI() {
+      if (MI) return;
+      MI = !0;
+      const CC = document.createElement("style");
+      CC.textContent = nI(), document.head.append(CC)
     }
 
-    function VE(UU) {
-      const pU = null === UU ? "none" : getComputedStyle(UU).transform,
-        aU = new DOMMatrixReadOnly("none" === pU ? void 0 : pU);
+    function iI(CC) {
+      const FC = null === CC ? "none" : getComputedStyle(CC).transform,
+        zC = new DOMMatrixReadOnly("none" === FC ? void 0 : FC);
       return {
-        "--settle-y": `${aU.f.toFixed(2)}px`,
-        "--settle-turn": `${(180*Math.atan2(aU.b,aU.a)/Math.PI).toFixed(2)}deg`
+        "--settle-y": `${zC.f.toFixed(2)}px`,
+        "--settle-turn": `${(180*Math.atan2(zC.b,zC.a)/Math.PI).toFixed(2)}deg`
       }
     }
-    const bE = "skyblockForgeView",
-      CE = {
+    const tI = "skyblockForgeView",
+      JI = {
         Blade: "skyblockGame:forgeSlotBlade",
         Guard: "skyblockGame:forgeSlotGuard",
         Handle: "skyblockGame:forgeSlotHandle"
       };
-    class rE extends hU {
-      constructor(UU, pU, aU, cU, XU) {
-        super(UU, aU, cU), this.translate = pU, this.requestForge = XU, this.snapshot = void 0, this.owned = {}, this.coal = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.forging = null, this.forgeId = 0, this.arriving = null, this.selected = {
+    class fI extends GC {
+      constructor(CC, FC, zC, wC, cC) {
+        super(CC, zC, wC), this.translate = FC, this.requestForge = cC, this.snapshot = void 0, this.owned = {}, this.coal = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.forging = null, this.forgeId = 0, this.arriving = null, this.selected = {
           Blade: null,
           Guard: null,
           Handle: null
-        }, this.onForgeStarted = null, this.onPartSelected = null, this.onOpened = null, this.select = (UU, pU) => {
-          var aU, EU;
-          null !== this.forging || (null !== (aU = this.owned[(0, UE.s)(pU, UU)]) && void 0 !== aU ? aU : 0) <= 0 || (this.selected[UU] = this.selected[UU] === pU ? null : pU, this.status = null, null === (EU = this.onPartSelected) || void 0 === EU || EU.call(this), this.emit())
-        }, this.forge = UU => {
-          var pU, aU;
-          const cU = this.selectedParts();
-          if (null === cU || this.awaitingReply || null !== this.forging || !this.open) return;
-          const XU = (0, UE.o)(cU);
-          if (null === XU || XU.coalCost > this.coal) return;
-          const dU = this.preview(XU),
-            HU = null !== (pU = null === (aU = this.onForgeStarted) || void 0 === aU ? void 0 : aU.call(this, dU.tier, dU.named, UU)) && void 0 !== pU ? pU : () => {};
-          if (this.dropArrival(), UU) {
-            const UU = {
+        }, this.onForgeStarted = null, this.onPartSelected = null, this.onOpened = null, this.select = (CC, FC) => {
+          var zC, IC;
+          null !== this.forging || (null !== (zC = this.owned[(0, oz.j)(FC, CC)]) && void 0 !== zC ? zC : 0) <= 0 || (this.selected[CC] = this.selected[CC] === FC ? null : FC, this.status = null, null === (IC = this.onPartSelected) || void 0 === IC || IC.call(this), this.emit())
+        }, this.forge = CC => {
+          var FC, zC;
+          const wC = this.selectedParts();
+          if (null === wC || this.awaitingReply || null !== this.forging || !this.open) return;
+          const cC = (0, oz.i)(wC);
+          if (null === cC || cC.coalCost > this.coal) return;
+          const gC = this.preview(cC),
+            yC = null !== (FC = null === (zC = this.onForgeStarted) || void 0 === zC ? void 0 : zC.call(this, gC.tier, gC.named, CC)) && void 0 !== FC ? FC : () => {};
+          if (this.dropArrival(), CC) {
+            const CC = {
               id: ++this.forgeId,
-              preview: dU,
+              preview: gC,
               timers: [],
-              stopSounds: HU,
+              stopSounds: yC,
               landed: !1,
               reply: null
             };
-            UU.timers.push(setTimeout((() => {
-              UU.landed = !0, null !== UU.reply && (this.apply(UU.reply), UU.reply = null, this.emit())
-            }), pE), setTimeout((() => {
-              this.finishForge(UU)
-            }), aE)), this.forging = UU
+            CC.timers.push(setTimeout((() => {
+              CC.landed = !0, null !== CC.reply && (this.apply(CC.reply), CC.reply = null, this.emit())
+            }), CI), setTimeout((() => {
+              this.finishForge(CC)
+            }), FI)), this.forging = CC
           }
           this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), EU.c), this.emit(), this.requestForge(cU)
+          }), IC.d), this.emit(), this.requestForge(wC)
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        var pU;
-        if (this.received = !0, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === UU.forgeMessageKind) return this.dropForge(), this.apply(UU), this.status = null, this.show(), void(null === (pU = this.onOpened) || void 0 === pU || pU.call(this));
-        const aU = this.forging;
-        if (null !== aU && null !== UU.forgeRefusalKey) this.dropForge();
-        else if (null !== aU && !aU.landed) return void(aU.reply = UU);
-        this.apply(UU), this.emit()
+      Mn(CC) {
+        var FC;
+        if (this.received = !0, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === CC.forgeMessageKind) return this.dropForge(), this.apply(CC), this.status = null, this.show(), void(null === (FC = this.onOpened) || void 0 === FC || FC.call(this));
+        const zC = this.forging;
+        if (null !== zC && null !== CC.forgeRefusalKey) this.dropForge();
+        else if (null !== zC && !zC.landed) return void(zC.reply = CC);
+        this.apply(CC), this.emit()
       }
-      apply(UU) {
-        if (this.owned = UU.forgeOwnedParts, this.coal = UU.forgeCoalOwned, this.keepSelectionOwned("open" === UU.forgeMessageKind), null !== UU.forgeForgedSwordId) {
-          var pU;
-          const aU = (0, UE.o)(UU.forgeForgedSwordId);
+      apply(CC) {
+        if (this.owned = CC.forgeOwnedParts, this.coal = CC.forgeCoalOwned, this.keepSelectionOwned("open" === CC.forgeMessageKind), null !== CC.forgeForgedSwordId) {
+          var FC;
+          const zC = (0, oz.i)(CC.forgeForgedSwordId);
           this.status = {
             tone: "forged",
             key: "skyblockGame:forgeForged",
             params: {
-              sword: null !== (pU = null === aU || void 0 === aU ? void 0 : aU.displayName) && void 0 !== pU ? pU : ""
+              sword: null !== (FC = null === zC || void 0 === zC ? void 0 : zC.displayName) && void 0 !== FC ? FC : ""
             }
           }
-        } else null !== UU.forgeRefusalKey && (this.status = {
+        } else null !== CC.forgeRefusalKey && (this.status = {
           tone: "refused",
-          key: UU.forgeRefusalKey,
+          key: CC.forgeRefusalKey,
           params: {}
         })
       }
-      setTranslator(UU) {
-        this.translate = UU, this.emit()
+      setTranslator(CC) {
+        this.translate = CC, this.emit()
       }
       isEnabled() {
         return this.received
@@ -3225,25 +3225,25 @@ export const modules = {
       onClosed() {
         this.dropForge(), this.dropArrival(), this.status = null, this.awaitingReply = !1, this.clearReplyTimeout()
       }
-      finishForge(UU) {
-        var pU;
+      finishForge(CC) {
+        var FC;
         this.forging = null;
-        const aU = this.selectedParts(),
-          EU = setTimeout((() => {
+        const zC = this.selectedParts(),
+          IC = setTimeout((() => {
             this.arriving = null, this.emit()
           }), 400);
         this.arriving = {
-          id: UU.id,
-          sameSword: null !== aU && (null === (pU = (0, UE.o)(aU)) || void 0 === pU ? void 0 : pU.displayName) === UU.preview.name,
-          timer: EU
+          id: CC.id,
+          sameSword: null !== zC && (null === (FC = (0, oz.i)(zC)) || void 0 === FC ? void 0 : FC.displayName) === CC.preview.name,
+          timer: IC
         }, this.emit()
       }
       dropForge() {
-        const UU = this.forging;
-        if (null !== UU) {
+        const CC = this.forging;
+        if (null !== CC) {
           this.forging = null;
-          for (const pU of UU.timers) clearTimeout(pU);
-          UU.stopSounds(), null !== UU.reply && this.apply(UU.reply)
+          for (const FC of CC.timers) clearTimeout(FC);
+          CC.stopSounds(), null !== CC.reply && this.apply(CC.reply)
         }
       }
       dropArrival() {
@@ -3253,23 +3253,23 @@ export const modules = {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
       }
       buildSnapshot() {
-        var UU, pU, aU;
-        const EU = this.selectedParts(),
-          cU = null === EU ? null : (0, UE.o)(EU),
-          XU = null !== (UU = null === (pU = this.forging) || void 0 === pU ? void 0 : pU.preview) && void 0 !== UU ? UU : null === cU ? null : this.preview(cU);
+        var CC, FC, zC;
+        const IC = this.selectedParts(),
+          wC = null === IC ? null : (0, oz.i)(IC),
+          cC = null !== (CC = null === (FC = this.forging) || void 0 === FC ? void 0 : FC.preview) && void 0 !== CC ? CC : null === wC ? null : this.preview(wC);
         return {
           enabled: this.received,
           open: this.open,
-          slots: UE.n.map((UU => ({
-            kind: UU,
-            label: this.translate(CE[UU]),
-            parts: this.partsFor(UU)
+          slots: oz.h.map((CC => ({
+            kind: CC,
+            label: this.translate(JI[CC]),
+            parts: this.partsFor(CC)
           }))),
           coalOwned: this.coal,
-          preview: XU,
-          unformedSword: UE.k[null !== (aU = this.selected.Blade) && void 0 !== aU ? aU : "Iron"].baseSword,
-          anyParts: Object.values(this.owned).some((UU => UU > 0)),
-          canForge: null !== XU && !XU.coalShort && !this.awaitingReply && null === this.forging,
+          preview: cC,
+          unformedSword: oz.g[null !== (zC = this.selected.Blade) && void 0 !== zC ? zC : "Iron"].baseSword,
+          anyParts: Object.values(this.owned).some((CC => CC > 0)),
+          canForge: null !== cC && !cC.coalShort && !this.awaitingReply && null === this.forging,
           status: null === this.status ? null : {
             tone: this.status.tone,
             text: this.translate(this.status.key, this.status.params)
@@ -3284,142 +3284,142 @@ export const modules = {
           }
         }
       }
-      preview(UU) {
+      preview(CC) {
         return {
-          name: UU.displayName,
-          lore: UU.lore,
-          baseSword: UU.baseSword,
-          enchantmentTier: UU.enchantmentTier,
-          tier: Number(UU.enchantmentTier.slice(-1)),
-          named: UU.named,
-          stats: this.stats(UU),
-          effects: UU.effects,
-          coalCost: UU.coalCost,
-          coalShort: null === this.forging && UU.coalCost > this.coal
+          name: CC.displayName,
+          lore: CC.lore,
+          baseSword: CC.baseSword,
+          enchantmentTier: CC.enchantmentTier,
+          tier: Number(CC.enchantmentTier.slice(-1)),
+          named: CC.named,
+          stats: this.stats(CC),
+          effects: CC.effects,
+          coalCost: CC.coalCost,
+          coalShort: null === this.forging && CC.coalCost > this.coal
         }
       }
-      partsFor(UU) {
-        const pU = [];
-        for (const EU of UE.g) {
-          var aU;
-          const cU = (0, UE.s)(EU, UU),
-            XU = null !== (aU = this.owned[cU]) && void 0 !== aU ? aU : 0;
-          XU > 0 && pU.push({
-            material: EU,
-            itemName: cU,
-            owned: XU,
-            selected: this.selected[UU] === EU,
+      partsFor(CC) {
+        const FC = [];
+        for (const IC of oz.f) {
+          var zC;
+          const wC = (0, oz.j)(IC, CC),
+            cC = null !== (zC = this.owned[wC]) && void 0 !== zC ? zC : 0;
+          cC > 0 && FC.push({
+            material: IC,
+            itemName: wC,
+            owned: cC,
+            selected: this.selected[CC] === IC,
             placeholder: !1
           })
         }
-        if (0 === pU.length) {
-          const aU = UE.g[0];
-          pU.push({
-            material: aU,
-            itemName: (0, UE.s)(aU, UU),
+        if (0 === FC.length) {
+          const zC = oz.f[0];
+          FC.push({
+            material: zC,
+            itemName: (0, oz.j)(zC, CC),
             owned: 0,
             selected: !1,
             placeholder: !0
           })
         }
-        return pU
+        return FC
       }
-      stats(UU) {
-        const pU = [{
+      stats(CC) {
+        const FC = [{
           label: this.translate("skyblockGame:forgeStatPower"),
-          value: `\xd7${UU.powerMultiplier.toFixed(2)}`,
-          better: UU.powerMultiplier > 1
+          value: `\xd7${CC.powerMultiplier.toFixed(2)}`,
+          better: CC.powerMultiplier > 1
         }, {
           label: this.translate("skyblockGame:forgeStatDamage"),
-          value: `\xd7${UU.damageMultiplier.toFixed(2)}`,
-          better: UU.damageMultiplier > 1
+          value: `\xd7${CC.damageMultiplier.toFixed(2)}`,
+          better: CC.damageMultiplier > 1
         }, {
           label: this.translate("skyblockGame:forgeStatSpeed"),
-          value: `\xd7${(1/UU.cooldownMultiplier).toFixed(2)}`,
-          better: UU.cooldownMultiplier < 1
+          value: `\xd7${(1/CC.cooldownMultiplier).toFixed(2)}`,
+          better: CC.cooldownMultiplier < 1
         }, {
           label: this.translate("skyblockGame:forgeStatKnockback"),
-          value: `\xd7${UU.knockbackMultiplier.toFixed(2)}`,
-          better: UU.knockbackMultiplier > 1
+          value: `\xd7${CC.knockbackMultiplier.toFixed(2)}`,
+          better: CC.knockbackMultiplier > 1
         }];
-        return UU.reachBonus > 0 && pU.push({
+        return CC.reachBonus > 0 && FC.push({
           label: this.translate("skyblockGame:forgeStatReach"),
-          value: `+${UU.reachBonus.toFixed(1)}`,
+          value: `+${CC.reachBonus.toFixed(1)}`,
           better: !0
-        }), UU.damageReduction > 0 && pU.push({
+        }), CC.damageReduction > 0 && FC.push({
           label: this.translate("skyblockGame:forgeStatDefence"),
-          value: `${Math.round(100*UU.damageReduction)}%`,
+          value: `${Math.round(100*CC.damageReduction)}%`,
           better: !0
-        }), pU
+        }), FC
       }
       selectedParts() {
         const {
-          Blade: UU,
-          Guard: pU,
-          Handle: aU
+          Blade: CC,
+          Guard: FC,
+          Handle: zC
         } = this.selected;
-        return null === UU || null === pU || null === aU ? null : {
-          blade: UU,
-          guard: pU,
-          handle: aU
+        return null === CC || null === FC || null === zC ? null : {
+          blade: CC,
+          guard: FC,
+          handle: zC
         }
       }
-      keepSelectionOwned(UU) {
-        for (const aU of UE.n) {
-          var pU;
-          const EU = this.selected[aU];
-          if (null !== EU && (null !== (pU = this.owned[(0, UE.s)(EU, aU)]) && void 0 !== pU ? pU : 0) > 0) continue;
-          if (!UU) {
-            this.selected[aU] = null;
+      keepSelectionOwned(CC) {
+        for (const zC of oz.h) {
+          var FC;
+          const IC = this.selected[zC];
+          if (null !== IC && (null !== (FC = this.owned[(0, oz.j)(IC, zC)]) && void 0 !== FC ? FC : 0) > 0) continue;
+          if (!CC) {
+            this.selected[zC] = null;
             continue
           }
-          const cU = [...UE.g].reverse().find((UU => {
-            var pU;
-            return (null !== (pU = this.owned[(0, UE.s)(UU, aU)]) && void 0 !== pU ? pU : 0) > 0
+          const wC = [...oz.f].reverse().find((CC => {
+            var FC;
+            return (null !== (FC = this.owned[(0, oz.j)(CC, zC)]) && void 0 !== FC ? FC : 0) > 0
           }));
-          this.selected[aU] = null !== cU && void 0 !== cU ? cU : null
+          this.selected[zC] = null !== wC && void 0 !== wC ? wC : null
         }
       }
       dispose() {
         this.received = !1, this.dropForge(), this.dropArrival(), this.clearReplyTimeout(), super.dispose()
       }
     }
-    const TE = "skyblockSmugglerView",
-      fE = {
+    const UI = "skyblockSmugglerView",
+      SI = {
         "Red Firecracker Pebble": "skyblockGame:mortarStrike",
         "Purple Firecracker Pebble": "skyblockGame:interdimensionalStrike"
       };
-    class WE extends hU {
-      constructor(UU, pU, aU, cU, XU) {
-        super(UU, aU, cU), this.translate = pU, this.requestBuy = XU, this.snapshot = void 0, this.day = 0, this.deals = [], this.rivets = 0, this.crests = 0, this.soldOut = new Set, this.rotatesAtMs = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.boughtSlot = null, this.boughtCount = 0, this.itemName = UU => UU, this.onBought = null, this.buy = UU => {
-          const pU = this.deals[UU];
-          void 0 !== pU && !this.awaitingReply && this.open && !this.soldOut.has(UU) && this.canAfford(pU) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
+    class PI extends GC {
+      constructor(CC, FC, zC, wC, cC) {
+        super(CC, zC, wC), this.translate = FC, this.requestBuy = cC, this.snapshot = void 0, this.day = 0, this.deals = [], this.rivets = 0, this.crests = 0, this.soldOut = new Set, this.rotatesAtMs = 0, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.boughtSlot = null, this.boughtCount = 0, this.itemName = CC => CC, this.onBought = null, this.buy = CC => {
+          const FC = this.deals[CC];
+          void 0 !== FC && !this.awaitingReply && this.open && !this.soldOut.has(CC) && this.canAfford(FC) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), EU.c), this.emit(), this.requestBuy(this.day, UU))
+          }), IC.d), this.emit(), this.requestBuy(this.day, CC))
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        if (this.received = !0, this.day = UU.smugglerDay, this.deals = UU.smugglerDeals, this.rivets = UU.smugglerRivetsOwned, this.crests = UU.smugglerCrestsOwned, this.soldOut = new Set(UU.smugglerSoldOutSlots), this.rotatesAtMs = Date.now() + UU.smugglerRotatesInMs, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === UU.smugglerMessageKind) return this.status = null, this.boughtSlot = null, void this.show();
-        if (this.boughtSlot = UU.smugglerBoughtSlot, null !== UU.smugglerBoughtSlot) {
-          var pU, aU;
-          const EU = this.deals[UU.smugglerBoughtSlot];
+      Mn(CC) {
+        if (this.received = !0, this.day = CC.smugglerDay, this.deals = CC.smugglerDeals, this.rivets = CC.smugglerRivetsOwned, this.crests = CC.smugglerCrestsOwned, this.soldOut = new Set(CC.smugglerSoldOutSlots), this.rotatesAtMs = Date.now() + CC.smugglerRotatesInMs, this.awaitingReply = !1, this.clearReplyTimeout(), "open" === CC.smugglerMessageKind) return this.status = null, this.boughtSlot = null, void this.show();
+        if (this.boughtSlot = CC.smugglerBoughtSlot, null !== CC.smugglerBoughtSlot) {
+          var FC, zC;
+          const IC = this.deals[CC.smugglerBoughtSlot];
           this.status = {
             tone: "bought",
             key: "skyblockGame:smugglerBought",
             params: {
-              item: void 0 === EU ? "" : this.dealName(EU),
-              amount: String(null !== (pU = null === EU || void 0 === EU ? void 0 : EU.smugglerDealAmount) && void 0 !== pU ? pU : 0)
+              item: void 0 === IC ? "" : this.dealName(IC),
+              amount: String(null !== (FC = null === IC || void 0 === IC ? void 0 : IC.smugglerDealAmount) && void 0 !== FC ? FC : 0)
             }
-          }, this.boughtCount++, null === (aU = this.onBought) || void 0 === aU || aU.call(this)
-        } else null !== UU.smugglerRefusalKey && (this.status = {
+          }, this.boughtCount++, null === (zC = this.onBought) || void 0 === zC || zC.call(this)
+        } else null !== CC.smugglerRefusalKey && (this.status = {
           tone: "refused",
-          key: UU.smugglerRefusalKey,
+          key: CC.smugglerRefusalKey,
           params: {}
         });
         this.emit()
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, void 0 !== aU && (this.itemName = aU), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, void 0 !== zC && (this.itemName = zC), this.emit()
       }
       isEnabled() {
         return this.received
@@ -3427,13 +3427,13 @@ export const modules = {
       onClosed() {
         this.status = null, this.boughtSlot = null, this.awaitingReply = !1, this.clearReplyTimeout(), this.boughtCount = 0
       }
-      dealName(UU) {
-        if (null !== UU.smugglerDealUniqueName) return UU.smugglerDealUniqueName;
-        const pU = fE[UU.smugglerDealItem];
-        return void 0 === pU ? this.itemName(UU.smugglerDealItem) : this.translate(pU)
+      dealName(CC) {
+        if (null !== CC.smugglerDealUniqueName) return CC.smugglerDealUniqueName;
+        const FC = SI[CC.smugglerDealItem];
+        return void 0 === FC ? this.itemName(CC.smugglerDealItem) : this.translate(FC)
       }
-      canAfford(UU) {
-        return UU.smugglerDealRivets <= this.rivets && UU.smugglerDealCrests <= this.crests
+      canAfford(CC) {
+        return CC.smugglerDealRivets <= this.rivets && CC.smugglerDealCrests <= this.crests
       }
       clearReplyTimeout() {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
@@ -3442,16 +3442,16 @@ export const modules = {
         return {
           enabled: this.received,
           open: this.open,
-          deals: this.deals.map(((UU, pU) => ({
-            slot: pU,
-            itemName: UU.smugglerDealItem,
-            displayName: this.dealName(UU),
-            enchantmentTier: UU.smugglerDealEnchantmentTier,
-            amount: UU.smugglerDealAmount,
-            rivets: UU.smugglerDealRivets,
-            crests: UU.smugglerDealCrests,
-            soldOut: this.soldOut.has(pU),
-            justBought: this.boughtSlot === pU
+          deals: this.deals.map(((CC, FC) => ({
+            slot: FC,
+            itemName: CC.smugglerDealItem,
+            displayName: this.dealName(CC),
+            enchantmentTier: CC.smugglerDealEnchantmentTier,
+            amount: CC.smugglerDealAmount,
+            rivets: CC.smugglerDealRivets,
+            crests: CC.smugglerDealCrests,
+            soldOut: this.soldOut.has(FC),
+            justBought: this.boughtSlot === FC
           }))),
           rivetsOwned: this.rivets,
           crestsOwned: this.crests,
@@ -3468,56 +3468,56 @@ export const modules = {
         this.received = !1, this.clearReplyTimeout(), super.dispose()
       }
     }
-    const qE = "skyblockPassageView",
-      lE = {
+    const WI = "skyblockPassageView",
+      VI = {
         new: "skyblockGame:passagePhaseNew",
         waxing: "skyblockGame:passagePhaseWaxing",
         full: "skyblockGame:passagePhaseFull",
         waning: "skyblockGame:passagePhaseWaning"
       };
 
-    function RE(UU, pU) {
-      return UU(lE[pU])
+    function aI(CC, FC) {
+      return CC(VI[FC])
     }
 
-    function FE(UU, pU, aU, EU) {
-      const cU = Math.ceil((aU - EU) / 864e5),
-        XU = RE(UU, pU);
-      return cU > 1 ? UU("skyblockGame:passageNextDays", {
-        phase: XU,
-        days: String(cU)
-      }) : UU("skyblockGame:passageNextSoon", {
-        phase: XU
+    function HI(CC, FC, zC, IC) {
+      const wC = Math.ceil((zC - IC) / 864e5),
+        cC = aI(CC, FC);
+      return wC > 1 ? CC("skyblockGame:passageNextDays", {
+        phase: cC,
+        days: String(wC)
+      }) : CC("skyblockGame:passageNextSoon", {
+        phase: cC
       })
     }
-    class PE extends hU {
-      constructor(UU, pU, aU, EU) {
-        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
-        super(UU, aU, EU), this.translate = pU, this.now = cU, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.itemName = UU => UU, this.toggle = () => {
+    class RI extends GC {
+      constructor(CC, FC, zC, IC) {
+        let wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
+        super(CC, zC, IC), this.translate = FC, this.now = wC, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.itemName = CC => CC, this.toggle = () => {
           this.open ? this.dismiss() : this.show()
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        this.message = UU, this.receivedAtMs = this.now(), this.emit()
+      Mn(CC) {
+        this.message = CC, this.receivedAtMs = this.now(), this.emit()
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, void 0 !== aU && (this.itemName = aU), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, void 0 !== zC && (this.itemName = zC), this.emit()
       }
       isEnabled() {
         return null !== this.message
       }
-      describe(UU) {
+      describe(CC) {
         return {
-          itemName: UU.passageFish,
-          displayName: this.itemName(UU.passageFish),
+          itemName: CC.passageFish,
+          displayName: this.itemName(CC.passageFish),
           where: this.translate("skyblockGame:passageInWater", {
-            water: this.translate(UU.passageFishWaterKey)
+            water: this.translate(CC.passageFishWaterKey)
           })
         }
       }
       buildSnapshot() {
-        const UU = this.message;
-        return null === UU ? {
+        const CC = this.message;
+        return null === CC ? {
           enabled: !1,
           open: !1,
           phase: "new",
@@ -3529,39 +3529,39 @@ export const modules = {
         } : {
           enabled: !0,
           open: this.open,
-          phase: UU.passagePhase,
-          phaseName: RE(this.translate, UU.passagePhase),
-          visitors: UU.passageVisitors.map((UU => this.describe(UU))),
-          resting: this.describe(UU.passageResting),
-          nextPhase: UU.passageNextPhase,
-          next: FE(this.translate, UU.passageNextPhase, UU.passageTurnsInMs, this.now() - this.receivedAtMs)
+          phase: CC.passagePhase,
+          phaseName: aI(this.translate, CC.passagePhase),
+          visitors: CC.passageVisitors.map((CC => this.describe(CC))),
+          resting: this.describe(CC.passageResting),
+          nextPhase: CC.passageNextPhase,
+          next: HI(this.translate, CC.passageNextPhase, CC.passageTurnsInMs, this.now() - this.receivedAtMs)
         }
       }
       dispose() {
         this.message = null, super.dispose()
       }
     }
-    const IE = "skyblockKeepersChairView";
-    class ZE extends hU {
-      constructor(UU, pU, aU, cU, XU) {
-        let dU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
-        super(UU, aU, cU), this.translate = pU, this.requestAim = XU, this.now = dU, this.snapshot = void 0, this.islands = [], this.favoured = null, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.aimedCount = 0, this.passage = null, this.passageReceivedAtMs = 0, this.atChair = !0, this.itemName = UU => UU, this.aim = UU => {
-          !this.awaitingReply && this.open && this.atChair && UU !== this.favoured && (null === UU || this.islands.some((pU => pU.keepersChairIslandId === UU && pU.keepersChairIslandRelit))) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
+    const OI = "skyblockKeepersChairView";
+    class bI extends GC {
+      constructor(CC, FC, zC, wC, cC) {
+        let gC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now;
+        super(CC, zC, wC), this.translate = FC, this.requestAim = cC, this.now = gC, this.snapshot = void 0, this.islands = [], this.favoured = null, this.received = !1, this.awaitingReply = !1, this.replyTimeout = null, this.status = null, this.aimedCount = 0, this.passage = null, this.passageReceivedAtMs = 0, this.atChair = !0, this.itemName = CC => CC, this.aim = CC => {
+          !this.awaitingReply && this.open && this.atChair && CC !== this.favoured && (null === CC || this.islands.some((FC => FC.keepersChairIslandId === CC && FC.keepersChairIslandRelit))) && (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), EU.c), this.emit(), this.requestAim(UU))
+          }), IC.d), this.emit(), this.requestAim(CC))
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        var pU, aU;
+      Mn(CC) {
+        var FC, zC;
         this.received = !0;
-        const EU = this.favoured,
-          cU = this.atChair;
-        var XU;
-        return this.islands = UU.keepersChairIslands, this.favoured = UU.keepersChairFavoured, this.passage = null !== (pU = UU.keepersChairPassage) && void 0 !== pU ? pU : null, this.passageReceivedAtMs = this.now(), this.atChair = null === (aU = UU.keepersChairAtChair) || void 0 === aU || aU, "place" === UU.keepersChairMessageKind ? (!cU && this.atChair && "refused" === (null === (XU = this.status) || void 0 === XU ? void 0 : XU.tone) && (this.status = null), void this.emit()) : (this.awaitingReply = !1, this.clearReplyTimeout(), "open" === UU.keepersChairMessageKind ? (this.status = null, void this.show()) : void(this.open ? (null !== UU.keepersChairRefusalKey ? this.status = {
+        const IC = this.favoured,
+          wC = this.atChair;
+        var cC;
+        return this.islands = CC.keepersChairIslands, this.favoured = CC.keepersChairFavoured, this.passage = null !== (FC = CC.keepersChairPassage) && void 0 !== FC ? FC : null, this.passageReceivedAtMs = this.now(), this.atChair = null === (zC = CC.keepersChairAtChair) || void 0 === zC || zC, "place" === CC.keepersChairMessageKind ? (!wC && this.atChair && "refused" === (null === (cC = this.status) || void 0 === cC ? void 0 : cC.tone) && (this.status = null), void this.emit()) : (this.awaitingReply = !1, this.clearReplyTimeout(), "open" === CC.keepersChairMessageKind ? (this.status = null, void this.show()) : void(this.open ? (null !== CC.keepersChairRefusalKey ? this.status = {
           tone: "refused",
-          key: UU.keepersChairRefusalKey,
+          key: CC.keepersChairRefusalKey,
           island: null
-        } : this.favoured !== EU && (this.status = null === this.favoured ? {
+        } : this.favoured !== IC && (this.status = null === this.favoured ? {
           tone: "aimed",
           key: "skyblockGame:keepersChairRestedStatus",
           island: null
@@ -3574,11 +3574,11 @@ export const modules = {
       isAtChair() {
         return this.atChair
       }
-      receivePassage(UU) {
-        this.received && (this.passage = UU, this.passageReceivedAtMs = this.now(), this.emit())
+      receivePassage(CC) {
+        this.received && (this.passage = CC, this.passageReceivedAtMs = this.now(), this.emit())
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, void 0 !== aU && (this.itemName = aU), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, void 0 !== zC && (this.itemName = zC), this.emit()
       }
       isEnabled() {
         return this.received
@@ -3589,47 +3589,47 @@ export const modules = {
       clearReplyTimeout() {
         null !== this.replyTimeout && (clearTimeout(this.replyTimeout), this.replyTimeout = null)
       }
-      islandName(UU) {
-        const pU = this.islands.find((pU => pU.keepersChairIslandId === UU));
-        return void 0 === pU ? UU : this.translate(pU.keepersChairIslandNameKey)
+      islandName(CC) {
+        const FC = this.islands.find((FC => FC.keepersChairIslandId === CC));
+        return void 0 === FC ? CC : this.translate(FC.keepersChairIslandNameKey)
       }
       buildSnapshot() {
-        const UU = this.atChair ? this.status : {
+        const CC = this.atChair ? this.status : {
             tone: "refused",
             key: "skyblockGame:keepersChairTooFar",
             island: null
           },
-          pU = this.passage;
+          FC = this.passage;
         return {
           enabled: this.received,
           open: this.open,
-          islands: this.islands.map((UU => {
-            const pU = UU.keepersChairFeaturedFish;
+          islands: this.islands.map((CC => {
+            const FC = CC.keepersChairFeaturedFish;
             return {
-              id: UU.keepersChairIslandId,
-              name: this.translate(UU.keepersChairIslandNameKey),
-              relit: UU.keepersChairIslandRelit,
-              featuredFish: null === pU ? null : {
-                itemName: pU,
-                displayName: this.itemName(pU)
+              id: CC.keepersChairIslandId,
+              name: this.translate(CC.keepersChairIslandNameKey),
+              relit: CC.keepersChairIslandRelit,
+              featuredFish: null === FC ? null : {
+                itemName: FC,
+                displayName: this.itemName(FC)
               },
-              favoured: UU.keepersChairIslandId === this.favoured
+              favoured: CC.keepersChairIslandId === this.favoured
             }
           })),
           aimed: null !== this.favoured,
           canAim: this.atChair && !this.awaitingReply,
-          status: null === UU ? null : {
-            tone: UU.tone,
-            text: this.translate(UU.key, null === UU.island ? void 0 : {
-              island: this.islandName(UU.island)
+          status: null === CC ? null : {
+            tone: CC.tone,
+            text: this.translate(CC.key, null === CC.island ? void 0 : {
+              island: this.islandName(CC.island)
             })
           },
           aimedCount: this.aimedCount,
-          almanac: null === pU ? null : {
-            phase: pU.keepersChairPassagePhase,
-            phaseName: RE(this.translate, pU.keepersChairPassagePhase),
-            nextPhase: pU.keepersChairPassageNextPhase,
-            next: FE(this.translate, pU.keepersChairPassageNextPhase, pU.keepersChairPassageTurnsInMs, this.now() - this.passageReceivedAtMs)
+          almanac: null === FC ? null : {
+            phase: FC.keepersChairPassagePhase,
+            phaseName: aI(this.translate, FC.keepersChairPassagePhase),
+            nextPhase: FC.keepersChairPassageNextPhase,
+            next: HI(this.translate, FC.keepersChairPassageNextPhase, FC.keepersChairPassageTurnsInMs, this.now() - this.passageReceivedAtMs)
           }
         }
       }
@@ -3637,60 +3637,60 @@ export const modules = {
         this.received = !1, this.passage = null, this.atChair = !0, this.clearReplyTimeout(), super.dispose()
       }
     }
-    const xE = "skyblockReachLogView",
-      zE = ["skyblockGame:reachLogBronze", "skyblockGame:reachLogSilver", "skyblockGame:reachLogGold"],
-      BE = "Caught Fish",
-      uE = [1, 2, 4];
+    const xI = "skyblockReachLogView",
+      ZI = ["skyblockGame:reachLogBronze", "skyblockGame:reachLogSilver", "skyblockGame:reachLogGold"],
+      EI = "Caught Fish",
+      QI = [1, 2, 4];
 
-    function YE(UU, pU) {
-      return UU.map((UU => ({
-        ...UU,
-        reachLogPageFish: UU.reachLogPageFish.map((UU => ({
-          ...UU,
-          reachLogFishFresh: pU(UU)
+    function DI(CC, FC) {
+      return CC.map((CC => ({
+        ...CC,
+        reachLogPageFish: CC.reachLogPageFish.map((CC => ({
+          ...CC,
+          reachLogFishFresh: FC(CC)
         })))
       })))
     }
-    class NE extends hU {
-      constructor(UU, pU, aU, cU, XU) {
-        super(UU, aU, cU), this.translate = pU, this.requestOpen = XU, this.snapshot = void 0, this.pages = [], this.pagesCurrent = !1, this.serverFresh = 0, this.passagePhase = null, this.heldFresh = new Set, this.shown = !1, this.received = !1, this.selected = null, this.letGoShown = !1, this.awaitingReply = !1, this.replyTimeout = null, this.newsToken = 0, this.news = !1, this.pageViews = null, this.newsTimeout = null, this.itemName = UU => UU, this.ask = () => {
+    class uI extends GC {
+      constructor(CC, FC, zC, wC, cC) {
+        super(CC, zC, wC), this.translate = FC, this.requestOpen = cC, this.snapshot = void 0, this.pages = [], this.pagesCurrent = !1, this.serverFresh = 0, this.passagePhase = null, this.heldFresh = new Set, this.shown = !1, this.received = !1, this.selected = null, this.letGoShown = !1, this.awaitingReply = !1, this.replyTimeout = null, this.newsToken = 0, this.news = !1, this.pageViews = null, this.newsTimeout = null, this.itemName = CC => CC, this.ask = () => {
           !this.received || this.open || this.awaitingReply || (this.pagesCurrent && 0 === this.serverFresh ? this.showPages() : (this.awaitingReply = !0, this.replyTimeout = setTimeout((() => {
             this.replyTimeout = null, this.awaitingReply = !1, this.emit()
-          }), EU.c), this.emit(), this.requestOpen()))
-        }, this.selectPage = UU => {
-          this.pages.some((pU => pU.reachLogIslandId === UU)) && (this.selected = UU, this.emit())
+          }), IC.d), this.emit(), this.requestOpen()))
+        }, this.selectPage = CC => {
+          this.pages.some((FC => FC.reachLogIslandId === CC)) && (this.selected = CC, this.emit())
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        if (this.received = !0, "status" === UU.reachLogMessageKind) return !0 === UU.reachLogNews && this.markNews(), this.serverFresh = UU.reachLogFreshCount, this.pagesCurrent = !1, void this.emit();
-        const pU = this.awaitingReply;
-        if (this.awaitingReply = !1, this.clearReplyTimeout(), "unavailable" !== UU.reachLogMessageKind)
-          if (this.pageViews = null, this.pages = YE(UU.reachLogPages, (UU => UU.reachLogFishFresh || this.heldFresh.has(UU.reachLogFishItem))), this.letGoShown = UU.reachLogLetGoRibbonShown, this.pagesCurrent = !0, this.serverFresh = 0, pU) this.showPages();
+      Mn(CC) {
+        if (this.received = !0, "status" === CC.reachLogMessageKind) return !0 === CC.reachLogNews && this.markNews(), this.serverFresh = CC.reachLogFreshCount, this.pagesCurrent = !1, void this.emit();
+        const FC = this.awaitingReply;
+        if (this.awaitingReply = !1, this.clearReplyTimeout(), "unavailable" !== CC.reachLogMessageKind)
+          if (this.pageViews = null, this.pages = DI(CC.reachLogPages, (CC => CC.reachLogFishFresh || this.heldFresh.has(CC.reachLogFishItem))), this.letGoShown = CC.reachLogLetGoRibbonShown, this.pagesCurrent = !0, this.serverFresh = 0, FC) this.showPages();
           else {
-            for (const UU of this.pages)
-              for (const pU of UU.reachLogPageFish) pU.reachLogFishFresh && this.heldFresh.add(pU.reachLogFishItem);
+            for (const CC of this.pages)
+              for (const FC of CC.reachLogPageFish) FC.reachLogFishFresh && this.heldFresh.add(FC.reachLogFishItem);
             this.emit()
           }
         else this.emit()
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, this.pageViews = null, void 0 !== aU && (this.itemName = aU), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, this.pageViews = null, void 0 !== zC && (this.itemName = zC), this.emit()
       }
       isEnabled() {
         return this.received
       }
       onClosed() {
-        this.shown && (this.shown = !1, this.pageViews = null, this.pages = YE(this.pages, (() => !1)))
+        this.shown && (this.shown = !1, this.pageViews = null, this.pages = DI(this.pages, (() => !1)))
       }
       showPages() {
         this.heldFresh.clear(), this.selected = this.pickPage(), this.show(), this.shown = this.isOpen()
       }
       pickPage() {
-        var UU, pU, aU, EU;
-        const cU = this.pages.find((UU => UU.reachLogPageFish.some((UU => UU.reachLogFishFresh))));
-        if (void 0 !== cU) return cU.reachLogIslandId;
-        if (null !== this.selected && this.pages.some((UU => UU.reachLogIslandId === this.selected))) return this.selected;
-        return null !== (UU = null !== (pU = null === (aU = this.pages.filter((UU => UU.reachLogIslandAwake)).at(-1)) || void 0 === aU ? void 0 : aU.reachLogIslandId) && void 0 !== pU ? pU : null === (EU = this.pages[0]) || void 0 === EU ? void 0 : EU.reachLogIslandId) && void 0 !== UU ? UU : null
+        var CC, FC, zC, IC;
+        const wC = this.pages.find((CC => CC.reachLogPageFish.some((CC => CC.reachLogFishFresh))));
+        if (void 0 !== wC) return wC.reachLogIslandId;
+        if (null !== this.selected && this.pages.some((CC => CC.reachLogIslandId === this.selected))) return this.selected;
+        return null !== (CC = null !== (FC = null === (zC = this.pages.filter((CC => CC.reachLogIslandAwake)).at(-1)) || void 0 === zC ? void 0 : zC.reachLogIslandId) && void 0 !== FC ? FC : null === (IC = this.pages[0]) || void 0 === IC ? void 0 : IC.reachLogIslandId) && void 0 !== CC ? CC : null
       }
       markNews() {
         this.newsToken++, this.news = !0, this.clearNewsTimeout(), this.newsTimeout = setTimeout((() => {
@@ -3717,116 +3717,116 @@ export const modules = {
         }
       }
       buildPages() {
-        return this.pages.map((UU => {
-          var pU;
+        return this.pages.map((CC => {
+          var FC;
           return {
-            id: UU.reachLogIslandId,
-            name: this.translate(UU.reachLogIslandNameKey),
-            awake: UU.reachLogIslandAwake,
-            gold: UU.reachLogPageGold,
-            caught: UU.reachLogPageFish.filter((UU => UU.reachLogFishCaught && !UU.reachLogFishVisitor)).length,
-            total: UU.reachLogPageFish.filter((UU => !UU.reachLogFishVisitor)).length,
-            fish: UU.reachLogPageFish.map((UU => {
-              const pU = UU.reachLogFishBestKg;
+            id: CC.reachLogIslandId,
+            name: this.translate(CC.reachLogIslandNameKey),
+            awake: CC.reachLogIslandAwake,
+            gold: CC.reachLogPageGold,
+            caught: CC.reachLogPageFish.filter((CC => CC.reachLogFishCaught && !CC.reachLogFishVisitor)).length,
+            total: CC.reachLogPageFish.filter((CC => !CC.reachLogFishVisitor)).length,
+            fish: CC.reachLogPageFish.map((CC => {
+              const FC = CC.reachLogFishBestKg;
               return {
-                itemName: UU.reachLogFishItem,
-                name: UU.reachLogFishCaught ? this.itemName(UU.reachLogFishItem) : this.translate("skyblockGame:reachLogUnknownFish"),
-                caught: UU.reachLogFishCaught,
+                itemName: CC.reachLogFishItem,
+                name: CC.reachLogFishCaught ? this.itemName(CC.reachLogFishItem) : this.translate("skyblockGame:reachLogUnknownFish"),
+                caught: CC.reachLogFishCaught,
                 chance: this.translate("skyblockGame:reachLogChance", {
-                  count: Math.max(1, Math.round(1 / UU.reachLogFishChance))
+                  count: Math.max(1, Math.round(1 / CC.reachLogFishChance))
                 }),
-                best: UU.reachLogFishCaught ? null === pU ? this.translate("skyblockGame:reachLogNoSize") : this.translate("skyblockGame:reachLogBest", {
-                  kg: pU.toFixed(1)
+                best: CC.reachLogFishCaught ? null === FC ? this.translate("skyblockGame:reachLogNoSize") : this.translate("skyblockGame:reachLogBest", {
+                  kg: FC.toFixed(1)
                 }) : this.translate("skyblockGame:reachLogNotCaught"),
-                marks: UU.reachLogFishMarks,
-                ribbons: uE.map((pU => 0 !== (UU.reachLogFishRibbons & pU))),
-                glimmer: 0 !== (8 & UU.reachLogFishRibbons),
-                halo: 0 !== (32 & UU.reachLogFishRibbons),
-                fresh: UU.reachLogFishFresh,
-                visitor: UU.reachLogFishVisitor
+                marks: CC.reachLogFishMarks,
+                ribbons: QI.map((FC => 0 !== (CC.reachLogFishRibbons & FC))),
+                glimmer: 0 !== (8 & CC.reachLogFishRibbons),
+                halo: 0 !== (32 & CC.reachLogFishRibbons),
+                fresh: CC.reachLogFishFresh,
+                visitor: CC.reachLogFishVisitor
               }
             })),
-            returner: this.buildReturner(null !== (pU = UU.reachLogPageReturner) && void 0 !== pU ? pU : null)
+            returner: this.buildReturner(null !== (FC = CC.reachLogPageReturner) && void 0 !== FC ? FC : null)
           }
         }))
       }
-      buildReturner(UU) {
-        return null === UU ? null : {
-          itemName: UU.reachLogReturnerFishItem,
-          line: this.translate(UU.reachLogReturnerLineKey, {
-            name: this.translate(UU.reachLogReturnerNameKey),
-            trinket: this.translate(UU.reachLogReturnerTrinketKey)
+      buildReturner(CC) {
+        return null === CC ? null : {
+          itemName: CC.reachLogReturnerFishItem,
+          line: this.translate(CC.reachLogReturnerLineKey, {
+            name: this.translate(CC.reachLogReturnerNameKey),
+            trinket: this.translate(CC.reachLogReturnerTrinketKey)
           }),
-          back: UU.reachLogReturnerBack
+          back: CC.reachLogReturnerBack
         }
       }
-      receivePassagePhase(UU) {
-        null !== this.passagePhase && this.passagePhase !== UU && (this.pagesCurrent = !1), this.passagePhase = UU
+      receivePassagePhase(CC) {
+        null !== this.passagePhase && this.passagePhase !== CC && (this.pagesCurrent = !1), this.passagePhase = CC
       }
       dispose() {
         this.received = !1, this.pagesCurrent = !1, this.passagePhase = null, this.heldFresh.clear(), this.clearReplyTimeout(), this.clearNewsTimeout(), super.dispose()
       }
     }
-    const LE = "skyblockLampLightView";
-    class GE {
-      constructor(UU, pU, aU) {
-        this.Ov = UU, this.translate = pU, this.requestCommand = aU, this.snapshot = void 0, this.message = null, this.shop = null, this.situation = "open", this.pending = null, this.pendingOff = null, this.lastTag = 0, this.refusalKey = null, this.gainedCount = 0, this.lastGained = 0, this.atChair = !0, this.sparkle = null, this.locale = "en", this.gM = !1, this.getSnapshot = () => this.snapshot, this.setRelease = UU => {
-          UU ? this.send("releaseCatches", "on") : null === this.pendingOff && (this.pendingOff = this.request("releaseCatches", "off", (() => {
+    const qI = "skyblockLampLightView";
+    class dI {
+      constructor(CC, FC, zC) {
+        this.sp = CC, this.translate = FC, this.requestCommand = zC, this.snapshot = void 0, this.message = null, this.shop = null, this.situation = "open", this.pending = null, this.pendingOff = null, this.lastTag = 0, this.refusalKey = null, this.gainedCount = 0, this.lastGained = 0, this.atChair = !0, this.sparkle = null, this.locale = "en", this.zi = !1, this.getSnapshot = () => this.snapshot, this.setRelease = CC => {
+          CC ? this.send("releaseCatches", "on") : null === this.pendingOff && (this.pendingOff = this.request("releaseCatches", "off", (() => {
             this.pendingOff = null
           })), this.emit())
-        }, this.buy = UU => {
-          this.send("buy", UU)
-        }, this.socket = UU => {
-          this.send("socket", null !== UU && void 0 !== UU ? UU : GU)
-        }, this.wearTint = UU => {
-          this.send("tint", null !== UU && void 0 !== UU ? UU : GU)
-        }, this.setSituation = UU => {
-          this.situation = UU, this.emit()
+        }, this.buy = CC => {
+          this.send("buy", CC)
+        }, this.socket = CC => {
+          this.send("socket", null !== CC && void 0 !== CC ? CC : hC)
+        }, this.wearTint = CC => {
+          this.send("tint", null !== CC && void 0 !== CC ? CC : hC)
+        }, this.setSituation = CC => {
+          this.situation = CC, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        if (this.message = UU, null !== UU.lampLightShop && (this.shop = UU.lampLightShop), "open" === UU.lampLightKind && (this.refusalKey = null), "reply" === UU.lampLightKind) {
-          var pU, aU;
-          const XU = UU.lampLightReplyTag,
-            dU = null !== XU && XU === (null === (pU = this.pendingOff) || void 0 === pU ? void 0 : pU.tag);
-          var EU, cU;
-          if (dU ? this.settleOff() : null !== XU && XU === (null === (aU = this.pending) || void 0 === aU ? void 0 : aU.tag) && this.settleReply(), this.refusalKey = UU.lampLightRefusalKey, null !== UU.lampLightBought && !dU) this.sparkle = {
-            id: UU.lampLightBought,
-            count: (null !== (EU = null === (cU = this.sparkle) || void 0 === cU ? void 0 : cU.count) && void 0 !== EU ? EU : 0) + 1
+      Mn(CC) {
+        if (this.message = CC, null !== CC.lampLightShop && (this.shop = CC.lampLightShop), "open" === CC.lampLightKind && (this.refusalKey = null), "reply" === CC.lampLightKind) {
+          var FC, zC;
+          const cC = CC.lampLightReplyTag,
+            gC = null !== cC && cC === (null === (FC = this.pendingOff) || void 0 === FC ? void 0 : FC.tag);
+          var IC, wC;
+          if (gC ? this.settleOff() : null !== cC && cC === (null === (zC = this.pending) || void 0 === zC ? void 0 : zC.tag) && this.settleReply(), this.refusalKey = CC.lampLightRefusalKey, null !== CC.lampLightBought && !gC) this.sparkle = {
+            id: CC.lampLightBought,
+            count: (null !== (IC = null === (wC = this.sparkle) || void 0 === wC ? void 0 : wC.count) && void 0 !== IC ? IC : 0) + 1
           }
         }
-        UU.lampLightReleasing || (this.settleOff(), this.gainedCount = 0), "released" === UU.lampLightKind && (this.lastGained = UU.lampLightGained, this.gainedCount++), this.emit()
+        CC.lampLightReleasing || (this.settleOff(), this.gainedCount = 0), "released" === CC.lampLightKind && (this.lastGained = CC.lampLightGained, this.gainedCount++), this.emit()
       }
-      setAtChair(UU) {
-        UU !== this.atChair && (this.atChair = UU, UU && (this.refusalKey = null), this.emit())
+      setAtChair(CC) {
+        CC !== this.atChair && (this.atChair = CC, CC && (this.refusalKey = null), this.emit())
       }
-      setTranslator(UU, pU) {
-        this.translate = UU, this.locale = null !== pU && void 0 !== pU ? pU : this.locale, this.emit()
+      setTranslator(CC, FC) {
+        this.translate = CC, this.locale = null !== FC && void 0 !== FC ? FC : this.locale, this.emit()
       }
       onChairClosed() {
         this.refusalKey = null, this.emit()
       }
       dispose() {
-        this.settleReply(), this.settleOff(), this.message = null, this.shop = null, this.emit(), this.gM = !0
+        this.settleReply(), this.settleOff(), this.message = null, this.shop = null, this.emit(), this.zi = !0
       }
-      send(UU, pU) {
-        var aU;
-        null === this.pending && "ready" === (null === (aU = this.message) || void 0 === aU ? void 0 : aU.lampLightStatus) && this.atChair && (this.pending = this.request(UU, pU, (() => {
+      send(CC, FC) {
+        var zC;
+        null === this.pending && "ready" === (null === (zC = this.message) || void 0 === zC ? void 0 : zC.lampLightStatus) && this.atChair && (this.pending = this.request(CC, FC, (() => {
           this.pending = null
         })), this.emit())
       }
-      request(UU, pU, aU) {
-        const cU = ++this.lastTag,
-          XU = setTimeout((() => {
-            aU(), this.emit()
-          }), EU.c);
+      request(CC, FC, zC) {
+        const wC = ++this.lastTag,
+          cC = setTimeout((() => {
+            zC(), this.emit()
+          }), IC.d);
         return this.requestCommand({
-          lampLightVerb: UU,
-          lampLightChoice: pU,
-          lampLightCommandTag: cU
+          lampLightVerb: CC,
+          lampLightChoice: FC,
+          lampLightCommandTag: wC
         }), {
-          tag: cU,
-          timeout: XU
+          tag: wC,
+          timeout: cC
         }
       }
       settleOff() {
@@ -3836,424 +3836,424 @@ export const modules = {
         null !== this.pending && (clearTimeout(this.pending.timeout), this.pending = null)
       }
       emit() {
-        this.gM || (this.snapshot = this.buildSnapshot(), this.Ov(this.snapshot))
+        this.zi || (this.snapshot = this.buildSnapshot(), this.sp(this.snapshot))
       }
-      formatLight(UU) {
-        return Math.floor(UU).toLocaleString(this.locale)
+      formatLight(CC) {
+        return Math.floor(CC).toLocaleString(this.locale)
       }
-      formatPercent(UU) {
-        const pU = 100 * UU;
-        return pU >= 10 ? Math.round(pU).toLocaleString(this.locale) : pU.toLocaleString(this.locale, {
+      formatPercent(CC) {
+        const FC = 100 * CC;
+        return FC >= 10 ? Math.round(FC).toLocaleString(this.locale) : FC.toLocaleString(this.locale, {
           maximumFractionDigits: 1
         })
       }
-      formatOdds(UU, pU) {
-        if ("bite" === UU) return this.translate("skyblockGame:lampLightBite", {
-          seconds: (pU.lampLightBiteMs / 1e3).toLocaleString(this.locale, {
+      formatOdds(CC, FC) {
+        if ("bite" === CC) return this.translate("skyblockGame:lampLightBite", {
+          seconds: (FC.lampLightBiteMs / 1e3).toLocaleString(this.locale, {
             maximumFractionDigits: 1
           })
         });
-        if ("rare" === UU) return this.translate("skyblockGame:lampLightRare", {
-          percent: this.formatPercent(pU.lampLightRareChance)
+        if ("rare" === CC) return this.translate("skyblockGame:lampLightRare", {
+          percent: this.formatPercent(FC.lampLightRareChance)
         });
-        if ("notice" === UU) return null === pU.lampLightNoticeChance ? null : this.translate("skyblockGame:lampLightNotice", {
-          percent: this.formatPercent(pU.lampLightNoticeChance)
+        if ("notice" === CC) return null === FC.lampLightNoticeChance ? null : this.translate("skyblockGame:lampLightNotice", {
+          percent: this.formatPercent(FC.lampLightNoticeChance)
         });
-        const aU = "meter" === UU ? pU.lampLightMeterCatches : pU.lampLightBloomCatches;
-        return null === aU ? null : this.translate("meter" === UU ? "skyblockGame:lampLightMeter" : "skyblockGame:lampLightBloomLasts", {
-          catches: String(Math.round(aU))
+        const zC = "meter" === CC ? FC.lampLightMeterCatches : FC.lampLightBloomCatches;
+        return null === zC ? null : this.translate("meter" === CC ? "skyblockGame:lampLightMeter" : "skyblockGame:lampLightBloomLasts", {
+          catches: String(Math.round(zC))
         })
       }
-      oddsLines(UU, pU) {
-        const aU = (UU, pU) => {
-            var aU;
-            return null !== (aU = {
-              bite: pU.lampLightBiteMs,
-              rare: pU.lampLightRareChance,
-              meter: pU.lampLightMeterCatches,
-              bloom: pU.lampLightBloomCatches,
-              notice: pU.lampLightNoticeChance
-            } [UU]) && void 0 !== aU ? aU : 0
+      oddsLines(CC, FC) {
+        const zC = (CC, FC) => {
+            var zC;
+            return null !== (zC = {
+              bite: FC.lampLightBiteMs,
+              rare: FC.lampLightRareChance,
+              meter: FC.lampLightMeterCatches,
+              bloom: FC.lampLightBloomCatches,
+              notice: FC.lampLightNoticeChance
+            } [CC]) && void 0 !== zC ? zC : 0
           },
-          EU = {
+          IC = {
             bite: !0,
             rare: !1,
             meter: !0,
             bloom: !1,
             notice: !1
           },
-          cU = [];
-        for (const XU of ["bite", "rare", "meter", "bloom", "notice"]) {
-          const dU = this.formatOdds(XU, UU),
-            HU = this.formatOdds(XU, pU);
-          if (null === dU || null === HU || "bite" !== XU && "rare" !== XU && dU === HU) continue;
-          const sU = aU(XU, pU) - aU(XU, UU),
-            hU = EU[XU] ? sU < 0 : sU > 0;
-          cU.push({
-            label: XU,
-            before: dU,
-            after: HU,
-            tone: dU === HU ? "same" : hU ? "better" : "worse"
+          wC = [];
+        for (const cC of ["bite", "rare", "meter", "bloom", "notice"]) {
+          const gC = this.formatOdds(cC, CC),
+            yC = this.formatOdds(cC, FC);
+          if (null === gC || null === yC || "bite" !== cC && "rare" !== cC && gC === yC) continue;
+          const kC = zC(cC, FC) - zC(cC, CC),
+            GC = IC[cC] ? kC < 0 : kC > 0;
+          wC.push({
+            label: cC,
+            before: gC,
+            after: yC,
+            tone: gC === yC ? "same" : GC ? "better" : "worse"
           })
         }
-        return cU
+        return wC
       }
-      charmView(UU, pU, aU) {
-        const EU = UU.lampLightCharmId.charAt(0).toUpperCase() + UU.lampLightCharmId.slice(1),
-          cU = "bloom" === this.situation;
+      charmView(CC, FC, zC) {
+        const IC = CC.lampLightCharmId.charAt(0).toUpperCase() + CC.lampLightCharmId.slice(1),
+          wC = "bloom" === this.situation;
         return {
-          id: UU.lampLightCharmId,
-          name: this.translate(`skyblockGame:lampLightCharm${EU}`),
-          effect: this.translate(`skyblockGame:lampLightCharm${EU}Effect`),
+          id: CC.lampLightCharmId,
+          name: this.translate(`skyblockGame:lampLightCharm${IC}`),
+          effect: this.translate(`skyblockGame:lampLightCharm${IC}Effect`),
           cost: this.translate("skyblockGame:lampLightCost", {
-            light: this.formatLight(UU.lampLightCharmCost)
+            light: this.formatLight(CC.lampLightCharmCost)
           }),
-          owned: UU.lampLightCharmOwned,
-          affordable: aU >= UU.lampLightCharmCost,
-          socketed: pU.lampLightSocketed === UU.lampLightCharmId,
-          lines: this.oddsLines(cU ? pU.lampLightBareBloom : pU.lampLightBareOpen, cU ? UU.lampLightCharmBloom : UU.lampLightCharmOpen)
+          owned: CC.lampLightCharmOwned,
+          affordable: zC >= CC.lampLightCharmCost,
+          socketed: FC.lampLightSocketed === CC.lampLightCharmId,
+          lines: this.oddsLines(wC ? FC.lampLightBareBloom : FC.lampLightBareOpen, wC ? CC.lampLightCharmBloom : CC.lampLightCharmOpen)
         }
       }
       buildSnapshot() {
-        var UU, pU, aU, EU;
-        const cU = this.message,
-          XU = "ready" === (null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) ? this.shop : null,
-          dU = null !== (UU = null === cU || void 0 === cU ? void 0 : cU.lampLightBalance) && void 0 !== UU ? UU : 0,
-          HU = this.atChair,
-          sU = "loading" === (null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) ? "skyblockGame:lampLightLoading" : "unreadable" === (null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) ? "skyblockGame:lampLightUnreadable" : null,
-          hU = "ready" !== (null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) || HU ? null !== (pU = this.refusalKey) && void 0 !== pU ? pU : sU : "skyblockGame:lampLightTooFar";
+        var CC, FC, zC, IC;
+        const wC = this.message,
+          cC = "ready" === (null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) ? this.shop : null,
+          gC = null !== (CC = null === wC || void 0 === wC ? void 0 : wC.lampLightBalance) && void 0 !== CC ? CC : 0,
+          yC = this.atChair,
+          kC = "loading" === (null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) ? "skyblockGame:lampLightLoading" : "unreadable" === (null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) ? "skyblockGame:lampLightUnreadable" : null,
+          GC = "ready" !== (null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) || yC ? null !== (FC = this.refusalKey) && void 0 !== FC ? FC : kC : "skyblockGame:lampLightTooFar";
         return {
-          enabled: null !== cU && "locked" !== cU.lampLightStatus,
-          status: null !== (aU = null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) && void 0 !== aU ? aU : "loading",
+          enabled: null !== wC && "locked" !== wC.lampLightStatus,
+          status: null !== (zC = null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) && void 0 !== zC ? zC : "loading",
           balance: this.translate("skyblockGame:lampLightBalance", {
-            light: this.formatLight(dU)
+            light: this.formatLight(gC)
           }),
-          releasing: null !== (EU = null === cU || void 0 === cU ? void 0 : cU.lampLightReleasing) && void 0 !== EU && EU,
-          gained: null === cU || 0 === this.gainedCount ? null : {
+          releasing: null !== (IC = null === wC || void 0 === wC ? void 0 : wC.lampLightReleasing) && void 0 !== IC && IC,
+          gained: null === wC || 0 === this.gainedCount ? null : {
             text: this.translate("skyblockGame:lampLightGained", {
               light: this.formatLight(this.lastGained)
             }),
             count: this.gainedCount
           },
-          canCommand: "ready" === (null === cU || void 0 === cU ? void 0 : cU.lampLightStatus) && HU && null === this.pending,
+          canCommand: "ready" === (null === wC || void 0 === wC ? void 0 : wC.lampLightStatus) && yC && null === this.pending,
           situation: this.situation,
-          shop: null === XU ? null : {
+          shop: null === cC ? null : {
             oddsFor: this.translate("skyblockGame:lampLightOddsFor", {
-              rod: XU.lampLightOddsRod,
-              island: this.translate(XU.lampLightIslandNameKey)
+              rod: cC.lampLightOddsRod,
+              island: this.translate(cC.lampLightIslandNameKey)
             }),
-            heldRod: null !== XU.lampLightHeldRod,
-            charms: XU.lampLightCharms.map((UU => this.charmView(UU, XU, dU))),
-            tints: XU.lampLightTints.map((UU => {
-              const pU = UU.lampLightTintId,
-                [aU, EU, cU] = UU.lampLightTintColour;
+            heldRod: null !== cC.lampLightHeldRod,
+            charms: cC.lampLightCharms.map((CC => this.charmView(CC, cC, gC))),
+            tints: cC.lampLightTints.map((CC => {
+              const FC = CC.lampLightTintId,
+                [zC, IC, wC] = CC.lampLightTintColour;
               return {
-                id: pU,
-                name: this.translate(`skyblockGame:lampLightTint${pU.charAt(0).toUpperCase()}${pU.slice(1)}`),
+                id: FC,
+                name: this.translate(`skyblockGame:lampLightTint${FC.charAt(0).toUpperCase()}${FC.slice(1)}`),
                 cost: this.translate("skyblockGame:lampLightCost", {
-                  light: this.formatLight(UU.lampLightTintCost)
+                  light: this.formatLight(CC.lampLightTintCost)
                 }),
-                owned: UU.lampLightTintOwned,
-                affordable: dU >= UU.lampLightTintCost,
-                wearing: XU.lampLightTint === pU,
-                colour: `rgb(${aU}, ${EU}, ${cU})`
+                owned: CC.lampLightTintOwned,
+                affordable: gC >= CC.lampLightTintCost,
+                wearing: cC.lampLightTint === FC,
+                colour: `rgb(${zC}, ${IC}, ${wC})`
               }
             })),
-            wearingIslandColours: null === XU.lampLightTint
+            wearingIslandColours: null === cC.lampLightTint
           },
-          notice: null === hU ? null : this.translate(hU),
+          notice: null === GC ? null : this.translate(GC),
           sparkle: this.sparkle
         }
       }
     }
-    const SE = "skyblockMagmawardView";
-    class iE {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.Ov = UU, this.now = pU, this.snapshot = null, this.pulseToken = 0, this.pulseAt = -1 / 0, this.flareToken = 0, this.flareAt = -1 / 0, this.setLitToken = 0, this.setLitAt = -1 / 0, this.wornTokens = yU.map((() => 0)), this.wornAt = yU.map((() => -1 / 0))
+    const hI = "skyblockMagmawardView";
+    class TI {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.sp = CC, this.now = FC, this.snapshot = null, this.pulseToken = 0, this.pulseAt = -1 / 0, this.flareToken = 0, this.flareAt = -1 / 0, this.setLitToken = 0, this.setLitAt = -1 / 0, this.wornTokens = sC.map((() => 0)), this.wornAt = sC.map((() => -1 / 0))
       }
       getSnapshot() {
         return this.snapshot
       }
-      bA(UU) {
-        var pU, aU;
-        const EU = yU.map(((pU, aU) => !0 === UU.magmawardPiecesWorn[aU]));
-        if (!EU.includes(!0)) return this.snapshot = null, void this.Ov(null);
-        const cU = this.now(),
-          XU = this.snapshot;
-        null === XU && (this.wornTokens.fill(0), this.wornAt.fill(-1 / 0), this.setLitAt = -1 / 0);
-        const dU = UU.magmawardFuelCarried,
-          HU = !EU.includes(!1);
-        let sU = null !== (pU = null === XU || void 0 === XU ? void 0 : XU.pulse) && void 0 !== pU ? pU : null,
-          hU = null !== (aU = null === XU || void 0 === XU ? void 0 : XU.flare) && void 0 !== aU ? aU : null;
-        UU.magmawardFuelBurned ? (sU = "burn", hU = "burn", this.pulseToken++, this.flareToken++, this.pulseAt = cU, this.flareAt = cU) : null !== XU && dU > XU.fuel && (sU = "gain", this.pulseToken++, this.pulseAt = cU), HU && null !== XU && !XU.fullSet && (hU = "fullSet", this.flareToken++, this.setLitToken++, this.flareAt = cU, this.setLitAt = cU);
-        const DU = yU.map(((UU, pU) => (EU[pU] && null !== XU && !XU.pieces[pU].worn && (this.wornTokens[pU]++, this.wornAt[pU] = cU), {
-          itemName: UU,
-          worn: EU[pU],
-          wornToken: this.wornTokens[pU],
-          justWorn: EU[pU] && this.isPlaying(this.wornAt[pU], cU)
+      Mn(CC) {
+        var FC, zC;
+        const IC = sC.map(((FC, zC) => !0 === CC.magmawardPiecesWorn[zC]));
+        if (!IC.includes(!0)) return this.snapshot = null, void this.sp(null);
+        const wC = this.now(),
+          cC = this.snapshot;
+        null === cC && (this.wornTokens.fill(0), this.wornAt.fill(-1 / 0), this.setLitAt = -1 / 0);
+        const gC = CC.magmawardFuelCarried,
+          yC = !IC.includes(!1);
+        let kC = null !== (FC = null === cC || void 0 === cC ? void 0 : cC.pulse) && void 0 !== FC ? FC : null,
+          GC = null !== (zC = null === cC || void 0 === cC ? void 0 : cC.flare) && void 0 !== zC ? zC : null;
+        CC.magmawardFuelBurned ? (kC = "burn", GC = "burn", this.pulseToken++, this.flareToken++, this.pulseAt = wC, this.flareAt = wC) : null !== cC && gC > cC.fuel && (kC = "gain", this.pulseToken++, this.pulseAt = wC), yC && null !== cC && !cC.fullSet && (GC = "fullSet", this.flareToken++, this.setLitToken++, this.flareAt = wC, this.setLitAt = wC);
+        const vC = sC.map(((CC, FC) => (IC[FC] && null !== cC && !cC.pieces[FC].worn && (this.wornTokens[FC]++, this.wornAt[FC] = wC), {
+          itemName: CC,
+          worn: IC[FC],
+          wornToken: this.wornTokens[FC],
+          justWorn: IC[FC] && this.isPlaying(this.wornAt[FC], wC)
         })));
         this.snapshot = {
-          pieces: DU,
-          wornCount: EU.filter(Boolean).length,
-          fullSet: HU,
-          fuel: dU,
-          fuelState: dU <= 0 ? "empty" : dU <= 3 ? "low" : "ok",
-          pulse: this.isPlaying(this.pulseAt, cU) ? sU : null,
+          pieces: vC,
+          wornCount: IC.filter(Boolean).length,
+          fullSet: yC,
+          fuel: gC,
+          fuelState: gC <= 0 ? "empty" : gC <= 3 ? "low" : "ok",
+          pulse: this.isPlaying(this.pulseAt, wC) ? kC : null,
           pulseToken: this.pulseToken,
-          flare: this.isPlaying(this.flareAt, cU) ? hU : null,
+          flare: this.isPlaying(this.flareAt, wC) ? GC : null,
           flareToken: this.flareToken,
-          setLit: HU && this.isPlaying(this.setLitAt, cU),
+          setLit: yC && this.isPlaying(this.setLitAt, wC),
           setLitToken: this.setLitToken
-        }, this.Ov(this.snapshot)
+        }, this.sp(this.snapshot)
       }
       dispose() {
-        this.snapshot = null, this.Ov(null)
+        this.snapshot = null, this.sp(null)
       }
-      isPlaying(UU, pU) {
-        return pU - UU < 1200
+      isPlaying(CC, FC) {
+        return FC - CC < 1200
       }
     }
-    const jE = "skyblockGlowtideView";
-    class eE {
-      constructor(UU) {
-        this.Ov = UU, this.bloom = null, this.snapshot = null, this.inRangeToken = 0, this.arrow = null, this.arrowTurn = NaN, this.mountArrow = UU => {
-          this.arrow = UU, this.arrowTurn = NaN
+    const BI = "skyblockGlowtideView";
+    class XI {
+      constructor(CC) {
+        this.sp = CC, this.bloom = null, this.snapshot = null, this.inRangeToken = 0, this.arrow = null, this.arrowTurn = NaN, this.mountArrow = CC => {
+          this.arrow = CC, this.arrowTurn = NaN
         }
       }
       getSnapshot() {
         return this.snapshot
       }
-      bA(UU) {
-        this.bloom = UU.glowtideBloom, null === this.bloom && null !== this.snapshot && (this.snapshot = null, this.Ov(null))
+      Mn(CC) {
+        this.bloom = CC.glowtideBloom, null === this.bloom && null !== this.snapshot && (this.snapshot = null, this.sp(null))
       }
-      afterRender(UU, pU) {
-        const aU = this.bloom;
-        if (null === aU || null === UU) return;
-        const EU = aU.glowtideBloomX - UU[0],
-          cU = aU.glowtideBloomZ - UU[2],
-          XU = Math.hypot(EU, cU),
-          dU = this.snapshot,
-          HU = null !== dU && void 0 !== dU && dU.inRange ? 1 : 0,
-          sU = XU <= 12.5 + HU && UU[1] - aU.glowtideBloomY <= 10 + HU;
-        !sU || null !== dU && void 0 !== dU && dU.inRange || this.inRangeToken++;
-        const hU = {
-          colour: aU.glowtideBloomColour,
-          inRange: sU,
-          distance: Math.round(XU),
+      afterRender(CC, FC) {
+        const zC = this.bloom;
+        if (null === zC || null === CC) return;
+        const IC = zC.glowtideBloomX - CC[0],
+          wC = zC.glowtideBloomZ - CC[2],
+          cC = Math.hypot(IC, wC),
+          gC = this.snapshot,
+          yC = null !== gC && void 0 !== gC && gC.inRange ? 1 : 0,
+          kC = cC <= 12.5 + yC && CC[1] - zC.glowtideBloomY <= 10 + yC;
+        !kC || null !== gC && void 0 !== gC && gC.inRange || this.inRangeToken++;
+        const GC = {
+          colour: zC.glowtideBloomColour,
+          inRange: kC,
+          distance: Math.round(cC),
           inRangeToken: this.inRangeToken
         };
-        (null === dU || hU.colour !== dU.colour || hU.inRange !== dU.inRange || !sU && hU.distance !== dU.distance) && (this.snapshot = hU, this.Ov(hU));
-        const DU = AU.e.computeShortestRotation(pU, (0, AU.zb)([EU, 0, cU]));
-        null === this.arrow || Math.abs(DU - this.arrowTurn) < .01 || (this.arrow.style.transform = `rotate(${DU}rad)`, this.arrowTurn = DU)
+        (null === gC || GC.colour !== gC.colour || GC.inRange !== gC.inRange || !kC && GC.distance !== gC.distance) && (this.snapshot = GC, this.sp(GC));
+        const vC = nC.e.computeShortestRotation(FC, (0, nC.ub)([IC, 0, wC]));
+        null === this.arrow || Math.abs(vC - this.arrowTurn) < .01 || (this.arrow.style.transform = `rotate(${vC}rad)`, this.arrowTurn = vC)
       }
       dispose() {
-        this.bloom = null, this.arrow = null, this.snapshot = null, this.Ov(null)
+        this.bloom = null, this.arrow = null, this.snapshot = null, this.sp(null)
       }
     }
-    const QE = "skyblockGlowMeterView";
-    class tE {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.Ov = UU, this.now = pU, this.snapshot = null, this.fullToken = 0, this.fullAt = -1 / 0, this.burstToken = 0, this.burstAt = -1 / 0, this.gainToken = 0, this.gainAt = -1 / 0
+    const mI = "skyblockGlowMeterView";
+    class LI {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.sp = CC, this.now = FC, this.snapshot = null, this.fullToken = 0, this.fullAt = -1 / 0, this.burstToken = 0, this.burstAt = -1 / 0, this.gainToken = 0, this.gainAt = -1 / 0
       }
       getSnapshot() {
         return this.snapshot
       }
-      bA(UU) {
-        const pU = this.now(),
+      Mn(CC) {
+        const FC = this.now(),
           {
-            glowMeterFill: aU,
-            glowMeterCapacity: EU
-          } = UU,
-          cU = aU >= EU,
-          XU = this.snapshot;
-        null !== XU && (cU && !XU.full && (this.fullToken++, this.fullAt = pU), XU.full && !cU ? (this.burstToken++, this.burstAt = pU) : aU > XU.fill && (this.gainToken++, this.gainAt = pU)), this.snapshot = {
-          fill: aU,
-          capacity: EU,
-          ratio: Math.min(1, Math.max(0, aU / EU)),
-          full: cU,
-          rares: UU.glowMeterRares,
-          ready: cU && this.isPlaying(this.fullAt, pU),
+            glowMeterFill: zC,
+            glowMeterCapacity: IC
+          } = CC,
+          wC = zC >= IC,
+          cC = this.snapshot;
+        null !== cC && (wC && !cC.full && (this.fullToken++, this.fullAt = FC), cC.full && !wC ? (this.burstToken++, this.burstAt = FC) : zC > cC.fill && (this.gainToken++, this.gainAt = FC)), this.snapshot = {
+          fill: zC,
+          capacity: IC,
+          ratio: Math.min(1, Math.max(0, zC / IC)),
+          full: wC,
+          rares: CC.glowMeterRares,
+          ready: wC && this.isPlaying(this.fullAt, FC),
           fullToken: this.fullToken,
-          burst: this.isPlaying(this.burstAt, pU),
+          burst: this.isPlaying(this.burstAt, FC),
           burstToken: this.burstToken,
-          gained: this.isPlaying(this.gainAt, pU),
+          gained: this.isPlaying(this.gainAt, FC),
           gainToken: this.gainToken
-        }, this.Ov(this.snapshot)
+        }, this.sp(this.snapshot)
       }
       dispose() {
-        this.snapshot = null, this.Ov(null)
+        this.snapshot = null, this.sp(null)
       }
-      isPlaying(UU, pU) {
-        return pU - UU < 2e3
+      isPlaying(CC, FC) {
+        return FC - CC < 2e3
       }
     }
-    const JE = "skyblockHushWaitView";
-    class yE {
-      constructor(UU) {
-        this.Ov = UU, this.snapshot = null, this.token = 0, this.timers = []
+    const lI = "skyblockHushWaitView";
+    class eI {
+      constructor(CC) {
+        this.sp = CC, this.snapshot = null, this.token = 0, this.timers = []
       }
       getSnapshot() {
         return this.snapshot
       }
-      bA(UU) {
+      Mn(CC) {
         let {
-          hushWaitMs: pU,
-          hushWaitTotalMs: aU,
-          hushWaitLines: EU
-        } = UU;
-        if (this.clearTimers(), this.token++, 0 === EU.length) return console.warn("Skyblock: a Hush wait message came without a line"), void this.show(null);
-        if (pU <= 0) return this.show({
+          hushWaitMs: FC,
+          hushWaitTotalMs: zC,
+          hushWaitLines: IC
+        } = CC;
+        if (this.clearTimers(), this.token++, 0 === IC.length) return console.warn("Skyblock: a Hush wait message came without a line"), void this.show(null);
+        if (FC <= 0) return this.show({
           token: this.token,
           phase: "abandoned",
           waitMs: 3500,
           elapsedMs: 0,
-          line: EU[0],
+          line: IC[0],
           lineIndex: 0
         }), void this.later(3500, (() => {
           this.show(null)
         }));
-        const cU = Math.max(null !== aU && void 0 !== aU ? aU : pU, pU),
-          XU = cU - pU,
-          dU = UU => cU * UU / EU.length,
-          HU = UU => {
+        const wC = Math.max(null !== zC && void 0 !== zC ? zC : FC, FC),
+          cC = wC - FC,
+          gC = CC => wC * CC / IC.length,
+          yC = CC => {
             this.show({
               token: this.token,
               phase: "waiting",
-              waitMs: cU,
-              elapsedMs: XU,
-              line: EU[UU],
-              lineIndex: UU
+              waitMs: wC,
+              elapsedMs: cC,
+              line: IC[CC],
+              lineIndex: CC
             })
           };
-        let sU = 0;
-        for (; sU + 1 < EU.length && dU(sU + 1) <= XU;) sU++;
-        HU(sU);
-        for (let hU = sU + 1; hU < EU.length; hU++) this.later(dU(hU) - XU, (() => {
-          HU(hU)
+        let kC = 0;
+        for (; kC + 1 < IC.length && gC(kC + 1) <= cC;) kC++;
+        yC(kC);
+        for (let GC = kC + 1; GC < IC.length; GC++) this.later(gC(GC) - cC, (() => {
+          yC(GC)
         }));
-        this.later(pU, (() => {
+        this.later(FC, (() => {
           this.show(null)
         }))
       }
       dispose() {
         this.clearTimers(), this.show(null)
       }
-      show(UU) {
-        this.snapshot = UU, this.Ov(UU)
+      show(CC) {
+        this.snapshot = CC, this.sp(CC)
       }
-      later(UU, pU) {
-        this.timers.push(setTimeout(pU, UU))
+      later(CC, FC) {
+        this.timers.push(setTimeout(FC, CC))
       }
       clearTimers() {
-        for (const UU of this.timers) clearTimeout(UU);
+        for (const CC of this.timers) clearTimeout(CC);
         this.timers = []
       }
     }
-    const kE = "skyblockTideChartsView",
-      oE = 36e5,
-      gE = 864e5;
+    const sI = "skyblockTideChartsView",
+      jI = 36e5,
+      KI = 864e5;
 
-    function mE(UU, pU, aU) {
-      const [EU, cU, XU, dU] = UU.tideChartArea, HU = Math.floor(pU), sU = Math.floor(aU);
-      return HU >= EU && HU <= XU && sU >= cU && sU <= dU
+    function YI(CC, FC, zC) {
+      const [IC, wC, cC, gC] = CC.tideChartArea, yC = Math.floor(FC), kC = Math.floor(zC);
+      return yC >= IC && yC <= cC && kC >= wC && kC <= gC
     }
 
-    function wE(UU, pU, aU) {
-      const [EU, cU, XU, dU] = UU.tideChartWater;
-      return oU(EU, cU, XU, dU, pU, aU)
+    function rI(CC, FC, zC) {
+      const [IC, wC, cC, gC] = CC.tideChartWater;
+      return KC(IC, wC, cC, gC, FC, zC)
     }
 
-    function OE(UU, pU, aU) {
-      const [EU, cU, XU, dU] = UU.tideChartWater;
-      return gU(EU, cU, XU, dU, pU, aU, 2) ? wE(UU, pU, aU) : -1
+    function AI(CC, FC, zC) {
+      const [IC, wC, cC, gC] = CC.tideChartWater;
+      return YC(IC, wC, cC, gC, FC, zC, 2) ? rI(CC, FC, zC) : -1
     }
 
-    function Uc(UU, pU, aU) {
-      const EU = UU.tideCharts;
-      for (let cU = 0; cU < EU.length; cU++)
-        if (mE(EU[cU], pU, aU)) return EU[cU];
+    function oI(CC, FC, zC) {
+      const IC = CC.tideCharts;
+      for (let wC = 0; wC < IC.length; wC++)
+        if (YI(IC[wC], FC, zC)) return IC[wC];
       return null
     }
 
-    function pc(UU, pU, aU) {
-      const EU = Math.max(0, pU - aU);
-      return EU > gE ? UU("skyblockGame:tideChartsTurnDays", {
-        days: String(Math.ceil(EU / gE))
-      }) : EU > oE ? UU("skyblockGame:tideChartsTurnHours", {
-        hours: String(Math.ceil(EU / oE))
-      }) : UU("skyblockGame:tideChartsTurnSoon")
+    function Cw(CC, FC, zC) {
+      const IC = Math.max(0, FC - zC);
+      return IC > KI ? CC("skyblockGame:tideChartsTurnDays", {
+        days: String(Math.ceil(IC / KI))
+      }) : IC > jI ? CC("skyblockGame:tideChartsTurnHours", {
+        hours: String(Math.ceil(IC / jI))
+      }) : CC("skyblockGame:tideChartsTurnSoon")
     }
-    class ac extends hU {
-      constructor(UU, pU, aU, EU) {
-        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
-        super(UU, aU, EU), this.translate = pU, this.now = cU, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.hereIsland = null, this.hereCell = -1, this.lastX = Number.NaN, this.lastZ = Number.NaN, this.picked = null, this.lastIsland = null, this.pulse = {
+    class Fw extends GC {
+      constructor(CC, FC, zC, IC) {
+        let wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Date.now;
+        super(CC, zC, IC), this.translate = FC, this.now = wC, this.snapshot = void 0, this.message = null, this.receivedAtMs = 0, this.hereIsland = null, this.hereCell = -1, this.lastX = Number.NaN, this.lastZ = Number.NaN, this.picked = null, this.lastIsland = null, this.pulse = {
           island: "",
           cells: 0,
           token: 0,
           atMs: 0
         }, this.cast = null, this.castToken = 0, this.turnsCheckedAtMs = 0, this.toggle = () => {
           this.open ? this.dismiss() : (this.picked = null, this.show())
-        }, this.mM = UU => {
-          this.picked = UU, this.emit()
+        }, this.Ii = CC => {
+          this.picked = CC, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        const pU = this.message;
-        if (null !== pU)
-          for (const EU of UU.tideCharts) {
-            var aU;
-            const UU = pU.tideCharts.find((UU => UU.tideChartIsland === EU.tideChartIsland)),
-              cU = EU.tideChartLit & ~(null !== (aU = null === UU || void 0 === UU ? void 0 : UU.tideChartLit) && void 0 !== aU ? aU : 0);
-            void 0 !== UU && 0 !== cU && (this.pulse = {
-              island: EU.tideChartIsland,
-              cells: cU,
+      Mn(CC) {
+        const FC = this.message;
+        if (null !== FC)
+          for (const IC of CC.tideCharts) {
+            var zC;
+            const CC = FC.tideCharts.find((CC => CC.tideChartIsland === IC.tideChartIsland)),
+              wC = IC.tideChartLit & ~(null !== (zC = null === CC || void 0 === CC ? void 0 : CC.tideChartLit) && void 0 !== zC ? zC : 0);
+            void 0 !== CC && 0 !== wC && (this.pulse = {
+              island: IC.tideChartIsland,
+              cells: wC,
               token: this.pulse.token + 1,
               atMs: this.now()
             })
           }
-        this.message = UU, this.receivedAtMs = this.now(), this.locate(this.lastX, this.lastZ), this.emit()
+        this.message = CC, this.receivedAtMs = this.now(), this.locate(this.lastX, this.lastZ), this.emit()
       }
-      locate(UU, pU) {
-        var aU;
-        const EU = null === this.message || Number.isNaN(UU) ? null : Uc(this.message, UU, pU),
-          cU = null !== (aU = null === EU || void 0 === EU ? void 0 : EU.tideChartIsland) && void 0 !== aU ? aU : null,
-          XU = null === EU ? -1 : OE(EU, UU, pU);
-        return (cU !== this.hereIsland || XU !== this.hereCell) && (this.hereIsland = cU, this.hereCell = XU, null !== cU && (this.lastIsland = cU), !0)
+      locate(CC, FC) {
+        var zC;
+        const IC = null === this.message || Number.isNaN(CC) ? null : oI(this.message, CC, FC),
+          wC = null !== (zC = null === IC || void 0 === IC ? void 0 : IC.tideChartIsland) && void 0 !== zC ? zC : null,
+          cC = null === IC ? -1 : AI(IC, CC, FC);
+        return (wC !== this.hereIsland || cC !== this.hereCell) && (this.hereIsland = wC, this.hereCell = cC, null !== wC && (this.lastIsland = wC), !0)
       }
-      afterRender(UU) {
+      afterRender(CC) {
         if (null === this.message) return;
-        this.lastX = null === UU ? Number.NaN : UU[0], this.lastZ = null === UU ? Number.NaN : UU[2];
-        const pU = this.locate(this.lastX, this.lastZ),
-          aU = this.expirePulses();
-        (pU || aU || this.turnsChanged()) && this.emit()
+        this.lastX = null === CC ? Number.NaN : CC[0], this.lastZ = null === CC ? Number.NaN : CC[2];
+        const FC = this.locate(this.lastX, this.lastZ),
+          zC = this.expirePulses();
+        (FC || zC || this.turnsChanged()) && this.emit()
       }
       turnsChanged() {
-        const UU = this.now();
-        return !(!this.open || UU - this.turnsCheckedAtMs < 3e4 || null === this.message) && (this.turnsCheckedAtMs = UU, pc(this.translate, this.message.tideChartTurnsInMs, UU - this.receivedAtMs) !== this.snapshot.turnsText)
+        const CC = this.now();
+        return !(!this.open || CC - this.turnsCheckedAtMs < 3e4 || null === this.message) && (this.turnsCheckedAtMs = CC, Cw(this.translate, this.message.tideChartTurnsInMs, CC - this.receivedAtMs) !== this.snapshot.turnsText)
       }
-      castLanded(UU, pU) {
-        const aU = null === this.message ? null : Uc(this.message, UU, pU);
-        if (null === aU) return;
-        const EU = wE(aU, UU, pU);
-        0 === (aU.tideChartPreBlank & 1 << EU) && (this.cast = {
-          island: aU.tideChartIsland,
-          cell: EU,
+      castLanded(CC, FC) {
+        const zC = null === this.message ? null : oI(this.message, CC, FC);
+        if (null === zC) return;
+        const IC = rI(zC, CC, FC);
+        0 === (zC.tideChartPreBlank & 1 << IC) && (this.cast = {
+          island: zC.tideChartIsland,
+          cell: IC,
           token: ++this.castToken,
           atMs: this.now()
         }, this.emit())
       }
       expirePulses() {
-        const UU = this.now();
-        let pU = !1;
-        return 0 !== this.pulse.cells && UU - this.pulse.atMs >= 1500 && (this.pulse = {
+        const CC = this.now();
+        let FC = !1;
+        return 0 !== this.pulse.cells && CC - this.pulse.atMs >= 1500 && (this.pulse = {
           ...this.pulse,
           cells: 0
-        }, pU = !0), null !== this.cast && UU - this.cast.atMs >= 1500 && (this.cast = null, pU = !0), pU
+        }, FC = !0), null !== this.cast && CC - this.cast.atMs >= 1500 && (this.cast = null, FC = !0), FC
       }
-      setTranslator(UU) {
-        this.translate = UU, this.emit()
+      setTranslator(CC) {
+        this.translate = CC, this.emit()
       }
       isEnabled() {
         return null !== this.message && this.message.tideCharts.length > 0
@@ -4261,58 +4261,58 @@ export const modules = {
       onClosed() {
         this.picked = null
       }
-      findChart(UU, pU) {
-        var aU;
-        return null !== (aU = UU.tideCharts.find((UU => UU.tideChartIsland === pU))) && void 0 !== aU ? aU : null
+      findChart(CC, FC) {
+        var zC;
+        return null !== (zC = CC.tideCharts.find((CC => CC.tideChartIsland === FC))) && void 0 !== zC ? zC : null
       }
-      describe(UU) {
-        var pU, aU, EU;
-        const cU = UU.tideChartIsland,
-          XU = [];
-        for (let nU = 0; nU < 25; nU++) {
-          const pU = 1 << nU;
-          0 !== (UU.tideChartLit & pU) ? XU.push("lit") : 0 !== (UU.tideChartClear & pU) ? XU.push("clear") : 0 !== (UU.tideChartPreBlank & pU) ? XU.push("shore") : XU.push("water")
+      describe(CC) {
+        var FC, zC, IC;
+        const wC = CC.tideChartIsland,
+          cC = [];
+        for (let MC = 0; MC < 25; MC++) {
+          const FC = 1 << MC;
+          0 !== (CC.tideChartLit & FC) ? cC.push("lit") : 0 !== (CC.tideChartClear & FC) ? cC.push("clear") : 0 !== (CC.tideChartPreBlank & FC) ? cC.push("shore") : cC.push("water")
         }
-        const dU = mU(UU.tideChartLit),
-          HU = UU.tideChartInkCount,
-          sU = this.translate(UU.tideChartIslandNameKey),
-          hU = this.translate("skyblockGame:tideChartsLit", {
-            lit: String(dU),
-            ink: String(HU)
+        const gC = rC(CC.tideChartLit),
+          yC = CC.tideChartInkCount,
+          kC = this.translate(CC.tideChartIslandNameKey),
+          GC = this.translate("skyblockGame:tideChartsLit", {
+            lit: String(gC),
+            ink: String(yC)
           }),
-          DU = null === UU.tideChartPictureNameKey ? null : this.translate(UU.tideChartPictureNameKey),
-          vU = this.hereIsland === cU && -1 !== this.hereCell ? this.hereCell : null,
-          AU = [`${sU}: ${hU}.`];
-        if (null !== DU && AU.push(this.translate("skyblockGame:tideChartsPictureRevealed", {
-            picture: DU
-          })), null !== vU) {
-          const UU = Math.floor(vU / 5) + 1,
-            pU = vU % 5 + 1;
-          AU.push(this.translate("skyblockGame:tideChartsHereCell", {
-            row: String(UU),
-            column: String(pU)
+          vC = null === CC.tideChartPictureNameKey ? null : this.translate(CC.tideChartPictureNameKey),
+          pC = this.hereIsland === wC && -1 !== this.hereCell ? this.hereCell : null,
+          nC = [`${kC}: ${GC}.`];
+        if (null !== vC && nC.push(this.translate("skyblockGame:tideChartsPictureRevealed", {
+            picture: vC
+          })), null !== pC) {
+          const CC = Math.floor(pC / 5) + 1,
+            FC = pC % 5 + 1;
+          nC.push(this.translate("skyblockGame:tideChartsHereCell", {
+            row: String(CC),
+            column: String(FC)
           }))
         }
         return {
-          island: cU,
-          islandName: sU,
-          cells: XU,
-          hereCell: vU,
-          lit: dU,
-          ink: HU,
-          litText: hU,
-          pictureName: DU,
-          gridLabel: AU.join(" "),
-          pulseCells: this.pulse.island === cU ? this.pulse.cells : 0,
+          island: wC,
+          islandName: kC,
+          cells: cC,
+          hereCell: pC,
+          lit: gC,
+          ink: yC,
+          litText: GC,
+          pictureName: vC,
+          gridLabel: nC.join(" "),
+          pulseCells: this.pulse.island === wC ? this.pulse.cells : 0,
           pulseToken: this.pulse.token,
-          castCell: (null === (pU = this.cast) || void 0 === pU ? void 0 : pU.island) === cU ? this.cast.cell : null,
-          castToken: null !== (aU = null === (EU = this.cast) || void 0 === EU ? void 0 : EU.token) && void 0 !== aU ? aU : 0
+          castCell: (null === (FC = this.cast) || void 0 === FC ? void 0 : FC.island) === wC ? this.cast.cell : null,
+          castToken: null !== (zC = null === (IC = this.cast) || void 0 === IC ? void 0 : IC.token) && void 0 !== zC ? zC : 0
         }
       }
       buildSnapshot() {
-        var UU, pU, aU;
-        const EU = this.message;
-        if (null === EU || 0 === EU.tideCharts.length) return {
+        var CC, FC, zC;
+        const IC = this.message;
+        if (null === IC || 0 === IC.tideCharts.length) return {
           enabled: !1,
           open: !1,
           chip: null,
@@ -4321,22 +4321,22 @@ export const modules = {
           bookText: "",
           tabs: []
         };
-        const cU = this.findChart(EU, this.hereIsland),
-          XU = null !== (UU = null !== (pU = null !== (aU = this.findChart(EU, this.open ? this.picked : null)) && void 0 !== aU ? aU : cU) && void 0 !== pU ? pU : this.findChart(EU, this.lastIsland)) && void 0 !== UU ? UU : EU.tideCharts[0],
-          dU = null === cU ? null : this.describe(cU);
+        const wC = this.findChart(IC, this.hereIsland),
+          cC = null !== (CC = null !== (FC = null !== (zC = this.findChart(IC, this.open ? this.picked : null)) && void 0 !== zC ? zC : wC) && void 0 !== FC ? FC : this.findChart(IC, this.lastIsland)) && void 0 !== CC ? CC : IC.tideCharts[0],
+          gC = null === wC ? null : this.describe(wC);
         return this.turnsCheckedAtMs = this.now(), {
           enabled: !0,
           open: this.open,
-          chip: dU,
-          card: XU === cU ? dU : this.describe(XU),
-          turnsText: pc(this.translate, EU.tideChartTurnsInMs, this.now() - this.receivedAtMs),
+          chip: gC,
+          card: cC === wC ? gC : this.describe(cC),
+          turnsText: Cw(this.translate, IC.tideChartTurnsInMs, this.now() - this.receivedAtMs),
           bookText: this.translate("skyblockGame:tideChartsBook", {
-            count: String(EU.tideChartBookCount)
+            count: String(IC.tideChartBookCount)
           }),
-          tabs: EU.tideCharts.map((UU => ({
-            island: UU.tideChartIsland,
-            name: this.translate(UU.tideChartIslandNameKey),
-            selected: UU.tideChartIsland === XU.tideChartIsland
+          tabs: IC.tideCharts.map((CC => ({
+            island: CC.tideChartIsland,
+            name: this.translate(CC.tideChartIslandNameKey),
+            selected: CC.tideChartIsland === cC.tideChartIsland
           })))
         }
       }
@@ -4344,174 +4344,174 @@ export const modules = {
         this.message = null, this.hereIsland = null, this.hereCell = -1, this.cast = null, super.dispose()
       }
     }
-    const Ec = "skyblockRegularsView",
-      cc = {
+    const zw = "skyblockRegularsView",
+      Iw = {
         goal: "skyblockGame:regularsGiftTint",
         given: "skyblockGame:regularsGiftTint",
         owed: "skyblockGame:regularsGiftTintOwed"
       },
-      Xc = {
+      ww = {
         goal: "skyblockGame:regularsCharmGoal",
         given: "skyblockGame:regularsCharmGiven",
         owed: "skyblockGame:regularsCharmOwed"
       };
 
-    function dc(UU, pU) {
-      return "given" === UU ? pU.given : "owed" === UU ? pU.owed : pU.goal
+    function gw(CC, FC) {
+      return "given" === CC ? FC.given : "owed" === CC ? FC.owed : FC.goal
     }
-    class Hc extends hU {
-      constructor(UU, pU, aU, EU) {
-        super(UU, aU, EU), this.translate = pU, this.snapshot = void 0, this.message = null, this.selected = "", this.openedFromReachLog = !1, this.itemName = UU => UU, this.openIsland = UU => {
-          this.selected = UU, this.openedFromReachLog = !0, this.show()
-        }, this.selectIsland = UU => {
-          this.selected = UU, this.emit()
+    class yw extends GC {
+      constructor(CC, FC, zC, IC) {
+        super(CC, zC, IC), this.translate = FC, this.snapshot = void 0, this.message = null, this.selected = "", this.openedFromReachLog = !1, this.itemName = CC => CC, this.openIsland = CC => {
+          this.selected = CC, this.openedFromReachLog = !0, this.show()
+        }, this.selectIsland = CC => {
+          this.selected = CC, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        this.message = UU, this.emit()
+      Mn(CC) {
+        this.message = CC, this.emit()
       }
       isOverReachLog() {
         return this.open && this.openedFromReachLog
       }
       takeReturnToReachLog() {
-        const UU = this.openedFromReachLog;
-        return this.openedFromReachLog = !1, UU
+        const CC = this.openedFromReachLog;
+        return this.openedFromReachLog = !1, CC
       }
-      setTranslator(UU, pU, aU) {
-        this.translate = UU, void 0 !== aU && (this.itemName = aU), this.emit()
+      setTranslator(CC, FC, zC) {
+        this.translate = CC, void 0 !== zC && (this.itemName = zC), this.emit()
       }
       isEnabled() {
         return null !== this.message
       }
-      describeGift(UU, pU, aU) {
+      describeGift(CC, FC, zC) {
         return {
-          text: this.translate(dc(UU, pU), aU),
-          given: "given" === UU
+          text: this.translate(gw(CC, FC), zC),
+          given: "given" === CC
         }
       }
-      describeRegular(UU, pU) {
-        const aU = this.translate,
-          EU = null !== UU.regularKg,
-          cU = UU.regularMeetings,
-          XU = EU ? 0 === cU ? aU("skyblockGame:regularsNotMet") : 1 === cU ? aU("skyblockGame:regularsMeetingsOne") : aU("skyblockGame:regularsMeetings", {
-            count: cU
+      describeRegular(CC, FC) {
+        const zC = this.translate,
+          IC = null !== CC.regularKg,
+          wC = CC.regularMeetings,
+          cC = IC ? 0 === wC ? zC("skyblockGame:regularsNotMet") : 1 === wC ? zC("skyblockGame:regularsMeetingsOne") : zC("skyblockGame:regularsMeetings", {
+            count: wC
           }) : "";
         return {
-          id: UU.regularId,
-          name: aU(UU.regularNameKey),
-          line: aU(UU.regularLineKey),
-          itemName: UU.regularFishItem,
-          fishName: this.itemName(UU.regularFishItem),
-          tagged: EU,
-          size: null === UU.regularKg ? aU("skyblockGame:regularsNotTagged") : aU("skyblockGame:regularsSize", {
-            kg: UU.regularKg.toFixed(1)
+          id: CC.regularId,
+          name: zC(CC.regularNameKey),
+          line: zC(CC.regularLineKey),
+          itemName: CC.regularFishItem,
+          fishName: this.itemName(CC.regularFishItem),
+          tagged: IC,
+          size: null === CC.regularKg ? zC("skyblockGame:regularsNotTagged") : zC("skyblockGame:regularsSize", {
+            kg: CC.regularKg.toFixed(1)
           }),
-          meetings: XU,
-          chance: aU("skyblockGame:regularsChance", {
-            count: UU.regularOneInCasts
+          meetings: cC,
+          chance: zC("skyblockGame:regularsChance", {
+            count: CC.regularOneInCasts
           }),
-          resting: UU.regularRestingToday,
+          resting: CC.regularRestingToday,
           gifts: [{
-            text: aU("skyblockGame:regularsGiftFlare"),
-            given: cU >= 3
-          }, this.describeGift(UU.regularTintGift, cc, {
-            tint: aU(UU.regularTintNameKey)
+            text: zC("skyblockGame:regularsGiftFlare"),
+            given: wC >= 3
+          }, this.describeGift(CC.regularTintGift, Iw, {
+            tint: zC(CC.regularTintNameKey)
           })],
-          history: [...UU.regularHistory].reverse().map((UU => {
-            const EU = UU.regularMeetingKg.toFixed(1),
-              cU = pU - UU.regularMeetingDay;
-            return cU <= 0 ? aU("skyblockGame:regularsToday", {
-              kg: EU
-            }) : aU("skyblockGame:regularsDaysAgo", {
-              days: cU,
-              kg: EU
+          history: [...CC.regularHistory].reverse().map((CC => {
+            const IC = CC.regularMeetingKg.toFixed(1),
+              wC = FC - CC.regularMeetingDay;
+            return wC <= 0 ? zC("skyblockGame:regularsToday", {
+              kg: IC
+            }) : zC("skyblockGame:regularsDaysAgo", {
+              days: wC,
+              kg: IC
             })
           }))
         }
       }
-      describeIsland(UU, pU) {
+      describeIsland(CC, FC) {
         return {
-          id: UU.regularsIslandId,
-          name: this.translate(UU.regularsIslandNameKey),
-          charm: this.describeGift(UU.regularsCharmGift, Xc, {
-            charm: this.translate(UU.regularsCharmNameKey)
+          id: CC.regularsIslandId,
+          name: this.translate(CC.regularsIslandNameKey),
+          charm: this.describeGift(CC.regularsCharmGift, ww, {
+            charm: this.translate(CC.regularsCharmNameKey)
           }),
-          regulars: UU.regularsList.map((UU => this.describeRegular(UU, pU)))
+          regulars: CC.regularsList.map((CC => this.describeRegular(CC, FC)))
         }
       }
       buildSnapshot() {
-        var UU, pU, aU, EU;
-        const cU = this.message;
-        if (null === cU) return {
+        var CC, FC, zC, IC;
+        const wC = this.message;
+        if (null === wC) return {
           enabled: !1,
           open: !1,
           selected: "",
           islands: []
         };
-        const XU = cU.regularsIslands.map((UU => this.describeIsland(UU, cU.regularsToday))),
-          dU = null !== (UU = null !== (pU = null === (aU = XU.find((UU => UU.id === this.selected))) || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null === (EU = XU[0]) || void 0 === EU ? void 0 : EU.id) && void 0 !== UU ? UU : "";
+        const cC = wC.regularsIslands.map((CC => this.describeIsland(CC, wC.regularsToday))),
+          gC = null !== (CC = null !== (FC = null === (zC = cC.find((CC => CC.id === this.selected))) || void 0 === zC ? void 0 : zC.id) && void 0 !== FC ? FC : null === (IC = cC[0]) || void 0 === IC ? void 0 : IC.id) && void 0 !== CC ? CC : "";
         return {
           enabled: !0,
           open: this.open,
-          selected: dU,
-          islands: XU
+          selected: gC,
+          islands: cC
         }
       }
       dispose() {
         this.message = null, super.dispose()
       }
     }
-    const sc = "skyblockHiddenWatersView";
+    const kw = "skyblockHiddenWatersView";
 
-    function hc(UU) {
-      const [pU, aU] = UU.hiddenWatersMapSize, EU = (UU, EU) => ({
-        left: 1 - UU / pU,
-        top: EU / aU
-      }), cU = new Map;
-      for (const [dU, HU] of UU.hiddenWatersGlimpses) {
-        var XU;
-        const UU = null !== (XU = cU.get(dU)) && void 0 !== XU ? XU : [];
-        UU.push(HU), cU.set(dU, UU)
+    function Gw(CC) {
+      const [FC, zC] = CC.hiddenWatersMapSize, IC = (CC, IC) => ({
+        left: 1 - CC / FC,
+        top: IC / zC
+      }), wC = new Map;
+      for (const [gC, yC] of CC.hiddenWatersGlimpses) {
+        var cC;
+        const CC = null !== (cC = wC.get(gC)) && void 0 !== cC ? cC : [];
+        CC.push(yC), wC.set(gC, CC)
       }
       return {
-        found: UU.hiddenWatersFound,
-        total: UU.hiddenWatersTotal,
-        aspect: aU / pU,
-        pins: UU.hiddenWatersPins.map((UU => {
-          let [pU, aU] = UU;
-          return EU(pU, aU)
+        found: CC.hiddenWatersFound,
+        total: CC.hiddenWatersTotal,
+        aspect: zC / FC,
+        pins: CC.hiddenWatersPins.map((CC => {
+          let [FC, zC] = CC;
+          return IC(FC, zC)
         })),
-        islands: UU.hiddenWatersIslands.map((UU => {
-          let [cU, XU, dU, HU] = UU;
+        islands: CC.hiddenWatersIslands.map((CC => {
+          let [wC, cC, gC, yC] = CC;
           const {
-            left: sU,
-            top: hU
-          } = EU(dU + 1, XU);
+            left: kC,
+            top: GC
+          } = IC(gC + 1, cC);
           return {
-            left: sU,
-            top: hU,
-            width: (dU + 1 - cU) / pU,
-            height: (HU + 1 - XU) / aU
+            left: kC,
+            top: GC,
+            width: (gC + 1 - wC) / FC,
+            height: (yC + 1 - cC) / zC
           }
         })),
-        glimpses: cU
+        glimpses: wC
       }
     }
-    class Dc {
-      constructor(UU) {
-        this.Ov = UU, this.snapshot = null
+    class vw {
+      constructor(CC) {
+        this.sp = CC, this.snapshot = null
       }
       getSnapshot() {
         return this.snapshot
       }
-      bA(UU) {
-        this.snapshot = hc(UU), this.Ov(this.snapshot)
+      Mn(CC) {
+        this.snapshot = Gw(CC), this.sp(this.snapshot)
       }
     }
-    const vc = "skyblockDialogueView";
-    class Ac extends hU {
-      constructor(UU, pU, aU, EU, cU) {
-        super(UU, aU, EU), this.translate = pU, this.requestDialogue = cU, this.snapshot = void 0, this.enabled = !1, this.scripts = [], this.speakers = new Map, this.received = !1, this.selection = {
+    const pw = "skyblockDialogueView";
+    class nw extends GC {
+      constructor(CC, FC, zC, IC, wC) {
+        super(CC, zC, IC), this.translate = FC, this.requestDialogue = wC, this.snapshot = void 0, this.enabled = !1, this.scripts = [], this.speakers = new Map, this.received = !1, this.selection = {
           kind: "character",
           npcId: null
         }, this.showCharacters = () => {
@@ -4519,118 +4519,118 @@ export const modules = {
             kind: "character",
             npcId: "character" === this.selection.kind ? this.selection.npcId : null
           }, this.requestDialogue(), this.show()
-        }, this.showQuest = UU => {
+        }, this.showQuest = CC => {
           this.selection = {
             kind: "quest",
-            questId: UU
+            questId: CC
           }, this.requestDialogue(), this.show()
-        }, this.selectCharacter = UU => {
+        }, this.selectCharacter = CC => {
           this.selection = {
             kind: "character",
-            npcId: UU
+            npcId: CC
           }, this.emit()
         }, this.snapshot = this.buildSnapshot()
       }
-      bA(UU) {
-        this.received = !0, this.scripts = UU.questDialogueScripts, this.speakers = new Map(UU.questDialogueSpeakers.map((UU => [UU.dialogueSpeakerId, UU]))), this.emit()
+      Mn(CC) {
+        this.received = !0, this.scripts = CC.questDialogueScripts, this.speakers = new Map(CC.questDialogueSpeakers.map((CC => [CC.dialogueSpeakerId, CC]))), this.emit()
       }
-      setTranslator(UU) {
-        this.translate = UU, this.emit()
+      setTranslator(CC) {
+        this.translate = CC, this.emit()
       }
       isEnabled() {
         return this.enabled
       }
       buildSnapshot() {
-        var UU;
-        const pU = {
+        var CC;
+        const FC = {
           enabled: this.enabled,
           open: this.open,
           loading: !this.received,
           completedLabel: this.translate("skyblockDialogue:completed")
         };
         if (!this.open) return {
-          ...pU,
+          ...FC,
           characters: [],
           questFocus: null,
           conversations: []
         };
-        const aU = this.selection;
-        if ("quest" === aU.kind) {
-          const UU = this.scripts.find((UU => UU.dialogueQuestId === aU.questId));
+        const zC = this.selection;
+        if ("quest" === zC.kind) {
+          const CC = this.scripts.find((CC => CC.dialogueQuestId === zC.questId));
           return {
-            ...pU,
+            ...FC,
             characters: [],
-            questFocus: aU.questId,
-            conversations: UU ? [this.conversation(UU)] : []
+            questFocus: zC.questId,
+            conversations: CC ? [this.conversation(CC)] : []
           }
         }
-        const EU = [];
-        for (let XU = this.scripts.length - 1; XU >= 0; XU--) {
-          const UU = this.scripts[XU].dialogueLines;
-          for (let pU = UU.length - 1; pU >= 0; pU--) EU.includes(UU[pU].dialogueSpeakerId) || EU.push(UU[pU].dialogueSpeakerId)
+        const IC = [];
+        for (let cC = this.scripts.length - 1; cC >= 0; cC--) {
+          const CC = this.scripts[cC].dialogueLines;
+          for (let FC = CC.length - 1; FC >= 0; FC--) IC.includes(CC[FC].dialogueSpeakerId) || IC.push(CC[FC].dialogueSpeakerId)
         }
-        const cU = null !== aU.npcId && EU.includes(aU.npcId) ? aU.npcId : null !== (UU = EU[0]) && void 0 !== UU ? UU : null;
+        const wC = null !== zC.npcId && IC.includes(zC.npcId) ? zC.npcId : null !== (CC = IC[0]) && void 0 !== CC ? CC : null;
         return {
-          ...pU,
-          characters: EU.map((UU => {
-            var pU, aU;
+          ...FC,
+          characters: IC.map((CC => {
+            var FC, zC;
             return {
-              id: UU,
-              styling: null !== (pU = null === (aU = this.speakers.get(UU)) || void 0 === aU ? void 0 : aU.dialogueSpeakerStyling) && void 0 !== pU ? pU : UU,
-              selected: UU === cU
+              id: CC,
+              styling: null !== (FC = null === (zC = this.speakers.get(CC)) || void 0 === zC ? void 0 : zC.dialogueSpeakerStyling) && void 0 !== FC ? FC : CC,
+              selected: CC === wC
             }
           })),
           questFocus: null,
-          conversations: this.scripts.filter((UU => UU.dialogueLines.some((UU => UU.dialogueSpeakerId === cU)))).map((UU => this.conversation(UU))).reverse()
+          conversations: this.scripts.filter((CC => CC.dialogueLines.some((CC => CC.dialogueSpeakerId === wC)))).map((CC => this.conversation(CC))).reverse()
         }
       }
-      conversation(UU) {
-        let pU = null;
+      conversation(CC) {
+        let FC = null;
         return {
-          questId: UU.dialogueQuestId,
-          questName: this.translate(UU.dialogueQuestNameKey),
-          completed: UU.dialogueQuestCompleted,
-          lines: UU.dialogueLines.map(((UU, aU) => {
-            var EU;
-            const cU = UU.dialogueSpeakerId === pU || null === (EU = this.speakers.get(UU.dialogueSpeakerId)) || void 0 === EU ? void 0 : EU.dialogueSpeakerStyling;
-            return pU = UU.dialogueSpeakerId, {
-              key: aU,
+          questId: CC.dialogueQuestId,
+          questName: this.translate(CC.dialogueQuestNameKey),
+          completed: CC.dialogueQuestCompleted,
+          lines: CC.dialogueLines.map(((CC, zC) => {
+            var IC;
+            const wC = CC.dialogueSpeakerId === FC || null === (IC = this.speakers.get(CC.dialogueSpeakerId)) || void 0 === IC ? void 0 : IC.dialogueSpeakerStyling;
+            return FC = CC.dialogueSpeakerId, {
+              key: zC,
               display: {
                 line: {
-                  translationKey: UU.dialogueLineKey,
-                  params: this.params(UU.dialogueLineParams)
+                  translationKey: CC.dialogueLineKey,
+                  params: this.params(CC.dialogueLineParams)
                 },
-                speakerName: cU,
+                speakerName: wC,
                 animateIn: !1
               }
             }
           }))
         }
       }
-      params(UU) {
-        if (void 0 !== UU) return Object.fromEntries(Object.entries(UU).map((UU => {
-          let [pU, aU] = UU;
-          return [pU, "string" === typeof aU ? aU : this.translate(aU.translationKey)]
+      params(CC) {
+        if (void 0 !== CC) return Object.fromEntries(Object.entries(CC).map((CC => {
+          let [FC, zC] = CC;
+          return [FC, "string" === typeof zC ? zC : this.translate(zC.translationKey)]
         })))
       }
     }
-    var nc = aU(428),
-      Mc = aU(1641),
-      Kc = aU(106);
-    const Vc = "skyblockAutographsView";
+    var Mw = zC(450),
+      Nw = zC(1631),
+      iw = zC(119);
+    const tw = "skyblockAutographsView";
 
-    function bc(UU) {
-      const pU = nc.f[UU];
+    function Jw(CC) {
+      const FC = Mw.k[CC];
       return {
-        label: pU.chatTag.map((UU => UU.str)).join(""),
-        icon: pU.icon,
-        colour: pU.mainRGB
+        label: FC.chatTag.map((CC => CC.str)).join(""),
+        icon: FC.icon,
+        colour: FC.mainRGB
       }
     }
-    class Cc extends hU {
-      constructor(UU) {
-        let pU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB";
-        super(UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {}, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}), this.locale = pU, this.signatures = null, this.snapshot = {
+    class fw extends GC {
+      constructor(CC) {
+        let FC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "en-GB";
+        super(CC, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {}, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {}), this.locale = FC, this.signatures = null, this.snapshot = {
           enabled: !1,
           open: !1,
           entries: [],
@@ -4638,12 +4638,12 @@ export const modules = {
           rankTotal: 0
         }
       }
-      bA(UU) {
-        this.signatures = UU.autographSignatures, UU.autographOpen ? this.show() : this.emit()
+      Mn(CC) {
+        this.signatures = CC.autographSignatures, CC.autographOpen ? this.show() : this.emit()
       }
-      setTranslator(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
-        this.locale = pU, this.emit()
+      setTranslator(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.locale;
+        this.locale = FC, this.emit()
       }
       dispose() {
         this.signatures = null, super.dispose()
@@ -4652,309 +4652,309 @@ export const modules = {
         return null !== this.signatures
       }
       buildSnapshot() {
-        var UU;
-        const pU = null !== (UU = this.signatures) && void 0 !== UU ? UU : [],
-          aU = new Intl.DateTimeFormat(this.locale, {
+        var CC;
+        const FC = null !== (CC = this.signatures) && void 0 !== CC ? CC : [],
+          zC = new Intl.DateTimeFormat(this.locale, {
             dateStyle: "medium"
           }),
-          EU = [...pU].sort(((UU, pU) => Number(null !== pU.autographRank) - Number(null !== UU.autographRank) || pU.autographSignedAtMs - UU.autographSignedAtMs)).map((UU => ({
-            key: `${UU.autographSignedAtMs}|${UU.autographSignerName}`,
-            name: (0, Mc.b)(UU.autographSignerName, !Kc.featureFlags.canSeeRealPlayerNames),
-            rank: null === UU.autographRank ? null : bc(UU.autographRank),
-            signedOn: aU.format(UU.autographSignedAtMs)
+          IC = [...FC].sort(((CC, FC) => Number(null !== FC.autographRank) - Number(null !== CC.autographRank) || FC.autographSignedAtMs - CC.autographSignedAtMs)).map((CC => ({
+            key: `${CC.autographSignedAtMs}|${CC.autographSignerName}`,
+            name: (0, Nw.d)(CC.autographSignerName, !iw.featureFlags.canSeeRealPlayerNames),
+            rank: null === CC.autographRank ? null : Jw(CC.autographRank),
+            signedOn: zC.format(CC.autographSignedAtMs)
           })));
         return {
           enabled: this.isEnabled(),
           open: this.open,
-          entries: EU,
-          total: EU.length,
-          rankTotal: EU.filter((UU => null !== UU.rank)).length
+          entries: IC,
+          total: IC.length,
+          rankTotal: IC.filter((CC => null !== CC.rank)).length
         }
       }
     }
-    const rc = "skyblockHudView",
-      Tc = () => {},
-      fc = {
+    const Uw = "skyblockHudView",
+      Sw = () => {},
+      Pw = {
         getItem: () => null,
-        setItem: Tc,
-        removeItem: Tc
+        setItem: Sw,
+        removeItem: Sw
       };
-    class Wc {
-      constructor(UU) {
+    class Ww {
+      constructor(CC) {
         let {
-          translate: pU,
-          translateWithIcons: aU,
-          setMenuOpen: EU = Tc,
-          dismissMenu: cU = () => {
-            EU(!1)
+          translate: FC,
+          translateWithIcons: zC,
+          setMenuOpen: IC = Sw,
+          dismissMenu: wC = () => {
+            IC(!1)
           },
-          publishSkills: XU = Tc,
-          publishQuests: dU = Tc,
-          publishQuestNotification: HU = Tc,
-          publishDungeons: sU = Tc,
-          publishCollections: hU = Tc,
-          publishMap: DU = Tc,
-          publishHud: AU = Tc,
-          publishPortalTransit: nU = Tc,
-          publishDailyReward: MU = Tc,
-          publishMailbox: KU = Tc,
-          publishQuestGraph: VU = Tc,
-          publishForge: bU = Tc,
-          publishSmuggler: CU = Tc,
-          publishKeepersChair: rU = Tc,
-          publishReachLog: TU = Tc,
-          publishLampLight: fU = Tc,
-          publishMagmaward: WU = Tc,
-          publishGlowtide: qU = Tc,
-          publishGlowMeter: lU = Tc,
-          publishHushWait: RU = Tc,
-          publishPassage: PU = Tc,
-          publishTideCharts: IU = Tc,
-          publishRegulars: ZU = Tc,
-          publishHiddenWaters: xU = Tc,
-          publishDialogue: zU = Tc,
-          publishAutographs: BU = Tc,
-          isLoadingScreenUp: uU = () => !1,
-          onDailyRewardCoinLanded: YU = Tc,
-          onDailyRewardStarted: NU = Tc,
-          onDailyRewardFinished: LU = Tc,
-          onDailyRewardItemLanded: GU = Tc,
-          onMailboxStarted: SU = Tc,
-          journeyStorage: iU = fc,
-          requestTracking: jU = Tc,
-          requestTravel: eU = Tc,
-          requestDungeonEnter: QU = Tc,
-          requestQuestJump: tU = Tc,
-          requestQuestArrive: JU = Tc,
-          requestForge: yU = Tc,
-          requestSmuggle: kU = Tc,
-          requestKeepersChairAim: oU = Tc,
-          requestReachLogOpen: gU = Tc,
-          requestLampLight: mU = Tc,
-          requestDialogue: wU = Tc
-        } = UU;
-        this.navigation = void 0, this.map = void 0, this.compass = new FU, this.skills = void 0, this.quests = void 0, this.dungeons = void 0, this.collections = void 0, this.questGraph = void 0, this.forge = void 0, this.smuggler = void 0, this.keepersChair = void 0, this.reachLog = void 0, this.lampLight = void 0, this.passage = void 0, this.tideCharts = void 0, this.regulars = void 0, this.hiddenWaters = void 0, this.autographs = void 0, this.portalTransit = void 0, this.dailyReward = void 0, this.mailbox = void 0, this.magmaward = void 0, this.glowtide = void 0, this.glowMeter = void 0, this.hushWait = void 0, this.dialogue = void 0, this.panels = void 0, this.setMenuOpen = void 0, this.hudSnapshot = null, this.openingPanel = null, this.publishHud = void 0, this.resolveItemName = UU => UU, this.close = () => {
-          for (const UU of this.panels) UU.close()
-        }, this.setMenuOpen = EU, this.publishHud = AU, this.portalTransit = new La(nU, iU), this.magmaward = new iE(WU), this.glowtide = new eE(qU), this.glowMeter = new tE(lU), this.hushWait = new yE(RU), this.dailyReward = new ia(MU, (() => uU() || null !== this.portalTransit.getSnapshot() || null !== this.quests.getNotificationSnapshot() || null !== this.mailbox.getSnapshot()), (UU => {
-          this.quests.setNotificationsHeld(UU)
+          publishSkills: cC = Sw,
+          publishQuests: gC = Sw,
+          publishQuestNotification: yC = Sw,
+          publishDungeons: kC = Sw,
+          publishCollections: GC = Sw,
+          publishMap: vC = Sw,
+          publishHud: nC = Sw,
+          publishPortalTransit: MC = Sw,
+          publishDailyReward: NC = Sw,
+          publishMailbox: iC = Sw,
+          publishQuestGraph: tC = Sw,
+          publishForge: JC = Sw,
+          publishSmuggler: fC = Sw,
+          publishKeepersChair: UC = Sw,
+          publishReachLog: SC = Sw,
+          publishLampLight: PC = Sw,
+          publishMagmaward: WC = Sw,
+          publishGlowtide: VC = Sw,
+          publishGlowMeter: aC = Sw,
+          publishHushWait: HC = Sw,
+          publishPassage: OC = Sw,
+          publishTideCharts: bC = Sw,
+          publishRegulars: xC = Sw,
+          publishHiddenWaters: ZC = Sw,
+          publishDialogue: EC = Sw,
+          publishAutographs: QC = Sw,
+          isLoadingScreenUp: DC = () => !1,
+          onDailyRewardCoinLanded: uC = Sw,
+          onDailyRewardStarted: qC = Sw,
+          onDailyRewardFinished: dC = Sw,
+          onDailyRewardItemLanded: hC = Sw,
+          onMailboxStarted: TC = Sw,
+          journeyStorage: BC = Pw,
+          requestTracking: XC = Sw,
+          requestTravel: mC = Sw,
+          requestDungeonEnter: LC = Sw,
+          requestQuestJump: lC = Sw,
+          requestQuestArrive: eC = Sw,
+          requestForge: sC = Sw,
+          requestSmuggle: jC = Sw,
+          requestKeepersChairAim: KC = Sw,
+          requestReachLogOpen: YC = Sw,
+          requestLampLight: rC = Sw,
+          requestDialogue: AC = Sw
+        } = CC;
+        this.navigation = void 0, this.map = void 0, this.compass = new RC, this.skills = void 0, this.quests = void 0, this.dungeons = void 0, this.collections = void 0, this.questGraph = void 0, this.forge = void 0, this.smuggler = void 0, this.keepersChair = void 0, this.reachLog = void 0, this.lampLight = void 0, this.passage = void 0, this.tideCharts = void 0, this.regulars = void 0, this.hiddenWaters = void 0, this.autographs = void 0, this.portalTransit = void 0, this.dailyReward = void 0, this.mailbox = void 0, this.magmaward = void 0, this.glowtide = void 0, this.glowMeter = void 0, this.hushWait = void 0, this.dialogue = void 0, this.panels = void 0, this.setMenuOpen = void 0, this.hudSnapshot = null, this.openingPanel = null, this.publishHud = void 0, this.resolveItemName = CC => CC, this.close = () => {
+          for (const CC of this.panels) CC.close()
+        }, this.setMenuOpen = IC, this.publishHud = nC, this.portalTransit = new qz(MC, BC), this.magmaward = new TI(WC), this.glowtide = new XI(VC), this.glowMeter = new LI(aC), this.hushWait = new eI(HC), this.dailyReward = new Tz(NC, (() => DC() || null !== this.portalTransit.getSnapshot() || null !== this.quests.getNotificationSnapshot() || null !== this.mailbox.getSnapshot()), (CC => {
+          this.quests.setNotificationsHeld(CC)
         }), (() => {
           null !== this.hudSnapshot && this.publishHud(this.getHudSnapshot())
-        }), YU, NU, LU, GU);
-        const OU = UU => {
-          this.panels.some((UU => UU.isOpen())) || (UU ? cU() : this.setMenuOpen(!1))
+        }), uC, qC, dC, hC);
+        const oC = CC => {
+          this.panels.some((CC => CC.isOpen())) || (CC ? wC() : this.setMenuOpen(!1))
         };
-        this.skills = new ca(XU, Date.now, (() => {
+        this.skills = new Iz(cC, Date.now, (() => {
           this.beforePanelOpen(this.skills)
-        }), pU, void 0, void 0, OU), this.quests = new ha(dU, jU, pU, (() => {
+        }), FC, void 0, void 0, oC), this.quests = new kz(gC, XC, FC, (() => {
           this.beforePanelOpen(this.quests)
-        }), void 0, void 0, OU, HU), this.dungeons = new Aa(sU, pU, (() => {
+        }), void 0, void 0, oC, yC), this.dungeons = new pz(kC, FC, (() => {
           this.beforePanelOpen(this.dungeons)
-        }), void 0, OU, QU), this.collections = new ua(hU, pU, (() => {
+        }), void 0, oC, LC), this.collections = new Qz(GC, FC, (() => {
           this.beforePanelOpen(this.collections)
-        }), OU), this.map = new vU(DU, eU, pU, (() => {
+        }), oC), this.map = new pC(vC, mC, FC, (() => {
           this.beforePanelOpen(this.map)
-        }), OU), this.questGraph = new Oa(VU, pU, (() => {
+        }), oC), this.questGraph = new Az(tC, FC, (() => {
           this.beforePanelOpen(this.questGraph)
-        }), OU, tU, JU, iU), this.forge = new rE(bU, pU, (() => {
+        }), oC, lC, eC, BC), this.forge = new fI(JC, FC, (() => {
           this.beforePanelOpen(this.forge)
-        }), OU, yU), this.smuggler = new WE(CU, pU, (() => {
+        }), oC, sC), this.smuggler = new PI(fC, FC, (() => {
           this.beforePanelOpen(this.smuggler)
-        }), OU, kU), this.lampLight = new GE(fU, pU, mU), this.keepersChair = new ZE(rU, pU, (() => {
+        }), oC, jC), this.lampLight = new dI(PC, FC, rC), this.keepersChair = new bI(UC, FC, (() => {
           this.beforePanelOpen(this.keepersChair)
-        }), (UU => {
-          this.lampLight.onChairClosed(), OU(UU)
-        }), oU), this.reachLog = new NE(TU, pU, (() => {
+        }), (CC => {
+          this.lampLight.onChairClosed(), oC(CC)
+        }), KC), this.reachLog = new uI(SC, FC, (() => {
           this.beforePanelOpen(this.reachLog)
-        }), OU, gU), this.passage = new PE(PU, pU, (() => {
+        }), oC, YC), this.passage = new RI(OC, FC, (() => {
           this.beforePanelOpen(this.passage)
-        }), OU), this.tideCharts = new ac(IU, pU, (() => {
+        }), oC), this.tideCharts = new Fw(bC, FC, (() => {
           this.beforePanelOpen(this.tideCharts)
-        }), OU), this.regulars = new Hc(ZU, pU, (() => {
+        }), oC), this.regulars = new yw(xC, FC, (() => {
           this.beforePanelOpen(this.regulars)
-        }), (UU => {
-          this.regulars.takeReturnToReachLog() && !UU && null === this.openingPanel && this.reachLog.isOpen() && this.reachLog.close(), OU(UU)
-        })), this.hiddenWaters = new Dc(xU), this.dialogue = new Ac(zU, pU, (() => {
+        }), (CC => {
+          this.regulars.takeReturnToReachLog() && !CC && null === this.openingPanel && this.reachLog.isOpen() && this.reachLog.close(), oC(CC)
+        })), this.hiddenWaters = new vw(ZC), this.dialogue = new nw(EC, FC, (() => {
           this.beforePanelOpen(this.dialogue)
-        }), OU, wU), this.autographs = new Cc(BU, (() => {
+        }), oC, AC), this.autographs = new fw(QC, (() => {
           this.beforePanelOpen(this.autographs)
-        }), OU), this.mailbox = new ya(KU, (() => uU() || null !== this.portalTransit.getSnapshot() || null !== this.dailyReward.getSnapshot()), SU), this.quests.translateWithIcons = null !== aU && void 0 !== aU ? aU : null, this.skills.onLevelUp = UU => {
-          this.quests.notify(UU)
-        }, this.panels = [this.map, this.skills, this.quests, this.dungeons, this.collections, this.questGraph, this.forge, this.smuggler, this.keepersChair, this.reachLog, this.passage, this.tideCharts, this.regulars, this.dialogue, this.autographs], this.navigation = new aa(this.map, this.quests, this.compass, pU)
+        }), oC), this.mailbox = new ez(iC, (() => DC() || null !== this.portalTransit.getSnapshot() || null !== this.dailyReward.getSnapshot()), TC), this.quests.translateWithIcons = null !== zC && void 0 !== zC ? zC : null, this.skills.onLevelUp = CC => {
+          this.quests.notify(CC)
+        }, this.panels = [this.map, this.skills, this.quests, this.dungeons, this.collections, this.questGraph, this.forge, this.smuggler, this.keepersChair, this.reachLog, this.passage, this.tideCharts, this.regulars, this.dialogue, this.autographs], this.navigation = new Fz(this.map, this.quests, this.compass, FC)
       }
       getHudSnapshot() {
-        const UU = this.hudSnapshot,
-          pU = this.dailyReward.getHeldCoins();
-        return null === UU || pU <= 0 || !("hudPurseCoins" in UU) ? UU : {
-          ...UU,
-          hudPurseCoins: Math.max(0, UU.hudPurseCoins - pU)
+        const CC = this.hudSnapshot,
+          FC = this.dailyReward.getHeldCoins();
+        return null === CC || FC <= 0 || !("hudPurseCoins" in CC) ? CC : {
+          ...CC,
+          hudPurseCoins: Math.max(0, CC.hudPurseCoins - FC)
         }
       }
-      receiveHud(UU) {
-        this.hudSnapshot = UU, this.publishHud(this.getHudSnapshot())
+      receiveHud(CC) {
+        this.hudSnapshot = CC, this.publishHud(this.getHudSnapshot())
       }
-      beforePanelOpen(UU) {
+      beforePanelOpen(CC) {
         this.setMenuOpen(!0);
-        const pU = UU === this.regulars && this.regulars.isOverReachLog();
-        this.openingPanel = UU;
-        for (const aU of this.panels) aU === UU || pU && aU === this.reachLog || aU.close();
+        const FC = CC === this.regulars && this.regulars.isOverReachLog();
+        this.openingPanel = CC;
+        for (const zC of this.panels) zC === CC || FC && zC === this.reachLog || zC.close();
         this.openingPanel = null
       }
-      setTranslator(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pU => this.resolveItemName(pU, UU);
-        this.quests.translateWithIcons = null !== aU && void 0 !== aU ? aU : null, this.navigation.setTranslator(UU, pU), this.lampLight.setTranslator(UU, pU), this.mailbox.setItemName(EU);
-        for (const cU of this.panels) cU.setTranslator(UU, pU, EU)
+      setTranslator(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FC => this.resolveItemName(FC, CC);
+        this.quests.translateWithIcons = null !== zC && void 0 !== zC ? zC : null, this.navigation.setTranslator(CC, FC), this.lampLight.setTranslator(CC, FC), this.mailbox.setItemName(IC);
+        for (const wC of this.panels) wC.setTranslator(CC, FC, IC)
       }
       dispose() {
         this.navigation.dispose(), this.compass.dispose(), this.portalTransit.dispose(), this.dailyReward.dispose(), this.mailbox.dispose(), this.magmaward.dispose(), this.glowtide.dispose(), this.glowMeter.dispose(), this.hushWait.dispose(), this.lampLight.dispose();
-        for (const UU of this.panels) UU.dispose()
+        for (const CC of this.panels) CC.dispose()
       }
     }
-    var qc = aU(1423),
-      lc = aU.n(qc),
-      Rc = aU(28),
-      Fc = aU(43370),
-      Pc = aU(7209),
-      Ic = aU(2926),
-      Zc = aU(2716),
-      xc = aU(10837),
-      zc = aU(1609),
-      Bc = aU(2010),
-      uc = aU(2378);
-    const Yc = ".SkyblockQuestChecklist",
-      Nc = "data-tight",
-      Lc = "--steps-spare",
-      Gc = [null, "address", "clock"];
+    var Vw = zC(1420),
+      aw = zC.n(Vw),
+      Hw = zC(29),
+      Rw = zC(43102),
+      Ow = zC(7226),
+      bw = zC(2925),
+      xw = zC(2715),
+      Zw = zC(10923),
+      Ew = zC(1598),
+      Qw = zC(1981),
+      Dw = zC(2365);
+    const uw = ".SkyblockQuestChecklist",
+      qw = "data-tight",
+      dw = "--steps-spare",
+      hw = [null, "address", "clock"];
 
-    function Sc(UU) {
-      const pU = () => {
-        var pU, aU;
-        const EU = UU.querySelector(Yc),
-          cU = [...null !== (pU = null === EU || void 0 === EU ? void 0 : EU.querySelectorAll(".SkyblockQuestStep.active, .SkyblockQuestStep.ready")) && void 0 !== pU ? pU : []],
-          XU = null !== (aU = null === EU || void 0 === EU ? void 0 : EU.querySelector(".SkyblockQuestStep.ready")) && void 0 !== aU ? aU : cU[0];
-        if (UU.removeAttribute(Nc), !EU) return;
-        const dU = (pU, aU) => {
-          EU.style.removeProperty(Lc);
-          const cU = Gc.some((cU => (null !== cU && UU.setAttribute(Nc, cU), aU.getBoundingClientRect().bottom - pU.getBoundingClientRect().top <= EU.clientHeight + 1))),
-            XU = EU.getBoundingClientRect().top - EU.scrollTop,
-            dU = aU.getBoundingClientRect().bottom - XU - EU.clientHeight,
-            HU = UU => UU.getBoundingClientRect().top - XU,
-            sU = [...EU.children].map(HU).filter((UU => UU >= dU)),
-            hU = dU > uc.c ? Math.min(HU(pU), ...sU) : 0,
-            DU = Math.ceil(hU - (EU.scrollHeight - EU.clientHeight));
-          return hU > 0 && DU > 0 && EU.style.setProperty(Lc, `${DU}px`), EU.scrollTop = hU, cU
+    function Tw(CC) {
+      const FC = () => {
+        var FC, zC;
+        const IC = CC.querySelector(uw),
+          wC = [...null !== (FC = null === IC || void 0 === IC ? void 0 : IC.querySelectorAll(".SkyblockQuestStep.active, .SkyblockQuestStep.ready")) && void 0 !== FC ? FC : []],
+          cC = null !== (zC = null === IC || void 0 === IC ? void 0 : IC.querySelector(".SkyblockQuestStep.ready")) && void 0 !== zC ? zC : wC[0];
+        if (CC.removeAttribute(qw), !IC) return;
+        const gC = (FC, zC) => {
+          IC.style.removeProperty(dw);
+          const wC = hw.some((wC => (null !== wC && CC.setAttribute(qw, wC), zC.getBoundingClientRect().bottom - FC.getBoundingClientRect().top <= IC.clientHeight + 1))),
+            cC = IC.getBoundingClientRect().top - IC.scrollTop,
+            gC = zC.getBoundingClientRect().bottom - cC - IC.clientHeight,
+            yC = CC => CC.getBoundingClientRect().top - cC,
+            kC = [...IC.children].map(yC).filter((CC => CC >= gC)),
+            GC = gC > Dw.e ? Math.min(yC(FC), ...kC) : 0,
+            vC = Math.ceil(GC - (IC.scrollHeight - IC.clientHeight));
+          return GC > 0 && vC > 0 && IC.style.setProperty(dw, `${vC}px`), IC.scrollTop = GC, wC
         };
-        XU ? dU(cU[0], cU[cU.length - 1]) || dU(XU, cU[cU.length - 1]) : (EU.style.removeProperty(Lc), EU.scrollTop = 0)
+        cC ? gC(wC[0], wC[wC.length - 1]) || gC(cC, wC[wC.length - 1]) : (IC.style.removeProperty(dw), IC.scrollTop = 0)
       };
-      let aU = 0;
-      const EU = new MutationObserver((() => {
-          cancelAnimationFrame(aU), aU = requestAnimationFrame(pU)
+      let zC = 0;
+      const IC = new MutationObserver((() => {
+          cancelAnimationFrame(zC), zC = requestAnimationFrame(FC)
         })),
-        cU = new ResizeObserver(pU);
-      return cU.observe(UU.parentElement), EU.observe(UU, {
+        wC = new ResizeObserver(FC);
+      return wC.observe(CC.parentElement), IC.observe(CC, {
         subtree: !0,
         childList: !0,
         characterData: !0,
         attributeFilter: ["class"]
       }), {
-        layout: pU,
+        layout: FC,
         clear: () => {
-          EU.disconnect(), cU.disconnect(), cancelAnimationFrame(aU), UU.removeAttribute(Nc);
-          const pU = UU.querySelector(Yc);
-          null === pU || void 0 === pU || pU.style.removeProperty(Lc), null === pU || void 0 === pU || pU.scrollTo(0, 0)
+          IC.disconnect(), wC.disconnect(), cancelAnimationFrame(zC), CC.removeAttribute(qw);
+          const FC = CC.querySelector(uw);
+          null === FC || void 0 === FC || FC.style.removeProperty(dw), null === FC || void 0 === FC || FC.scrollTo(0, 0)
         }
       }
     }
-    var ic = aU(1455);
-    const jc = {
+    var Bw = zC(1449);
+    const Xw = {
       leastRem: 14,
       leastWidthShare: .75,
       belowSelector: ".SkyblockMinimap",
       belowMenuIconsRem: 22
     };
 
-    function ec(UU, pU) {
-      if (null === UU || "function" !== typeof UU.animate) return;
-      const aU = pU ? 1.35 : 1.15;
-      UU.animate([{
+    function mw(CC, FC) {
+      if (null === CC || "function" !== typeof CC.animate) return;
+      const zC = FC ? 1.35 : 1.15;
+      CC.animate([{
         transform: "scale(1)"
       }, {
-        transform: `scale(${aU})`
+        transform: `scale(${zC})`
       }, {
         transform: "scale(1)"
       }], {
-        duration: pU ? 320 : 160,
+        duration: FC ? 320 : 160,
         easing: "ease-out"
-      }), UU.classList.toggle("Receiving", !pU), pU && (UU.classList.remove("Shine"), UU.offsetWidth, UU.classList.add("Shine"))
+      }), CC.classList.toggle("Receiving", !FC), FC && (CC.classList.remove("Shine"), CC.offsetWidth, CC.classList.add("Shine"))
     }
 
-    function Qc(UU) {
+    function Lw(CC) {
       let {
-        controller: pU,
-        minimap: aU,
-        children: EU
-      } = UU;
-      const cU = (0, Bc.e)(rc, pU.getHudSnapshot()),
-        [XU, dU] = (0, IU.useState)(pU.skills.getSnapshot().overallLevel);
-      (0, Bc.c)(Ea, (UU => {
-        dU(UU.overallLevel)
+        controller: FC,
+        minimap: zC,
+        children: IC
+      } = CC;
+      const wC = (0, Qw.g)(Uw, FC.getHudSnapshot()),
+        [cC, gC] = (0, bC.useState)(FC.skills.getSnapshot().overallLevel);
+      (0, Qw.d)(zz, (CC => {
+        gC(CC.overallLevel)
       }));
-      const HU = (0, IU.useRef)(null);
-      (0, Bc.c)(Sa, (UU => {
-        ec(HU.current, UU)
+      const yC = (0, bC.useRef)(null);
+      (0, Qw.d)(hz, (CC => {
+        mw(yC.current, CC)
       }));
       const {
-        t: sU
-      } = (0, zc.J)(), {
-        isTouchScreen: hU
-      } = (0, Rc.o)(["isTouchScreen"]), [DU, vU] = (0, IU.useState)(null);
-      return (0, Pc.u)(DU, ".SkyblockRightHud", ".SkyblockRightHud", jc), (0, Pc.y)(DU, Sc), null !== cU || aU ? (0, ic.jsx)(Fc.d, {
+        t: kC
+      } = (0, Ew.D)(), {
+        isTouchScreen: GC
+      } = (0, Hw.q)(["isTouchScreen"]), [vC, pC] = (0, bC.useState)(null);
+      return (0, Ow.y)(vC, ".SkyblockRightHud", ".SkyblockRightHud", Xw), (0, Ow.z)(vC, Tw), null !== wC || zC ? (0, Bw.jsx)(Rw.e, {
         placement: "topRight",
-        children: (0, ic.jsxs)("div", {
-          className: lc()("SkyblockRightHud", {
-            TouchScreen: hU
+        children: (0, Bw.jsxs)("div", {
+          className: aw()("SkyblockRightHud", {
+            TouchScreen: GC
           }),
-          children: [aU, null !== cU && (0, ic.jsxs)("div", {
-            ref: vU,
+          children: [zC, null !== wC && (0, Bw.jsxs)("div", {
+            ref: pC,
             className: "SkyblockRightHudCard",
-            children: ["hudHelpText" in cU ? (0, ic.jsx)("div", {
+            children: ["hudHelpText" in wC ? (0, Bw.jsx)("div", {
               className: "SkyblockHudHelp",
-              children: cU.hudHelpText
-            }) : (0, ic.jsxs)(ic.Fragment, {
-              children: [(0, ic.jsxs)("div", {
+              children: wC.hudHelpText
+            }) : (0, Bw.jsxs)(Bw.Fragment, {
+              children: [(0, Bw.jsxs)("div", {
                 className: "SkyblockHudStatus",
-                children: [(0, ic.jsxs)("span", {
+                children: [(0, Bw.jsxs)("span", {
                   className: "SkyblockHudIdentity",
-                  children: [(0, ic.jsx)("strong", {
+                  children: [(0, Bw.jsx)("strong", {
                     style: {
-                      color: AU.y.cyanUiText
+                      color: nC.x.cyanUiText
                     },
-                    children: sU(cU.hudZoneNameKey)
-                  }), null !== XU && (0, ic.jsx)("span", {
+                    children: kC(wC.hudZoneNameKey)
+                  }), null !== cC && (0, Bw.jsx)("span", {
                     style: {
-                      color: AU.y.goldUiText
+                      color: nC.x.goldUiText
                     },
-                    children: sU("skyblockGame:level", {
-                      level: (0, xc.g)(XU)
+                    children: kC("skyblockGame:level", {
+                      level: (0, Zw.e)(cC)
                     })
                   })]
-                }), (0, ic.jsxs)("span", {
+                }), (0, Bw.jsxs)("span", {
                   className: "SkyblockHudCoins",
-                  ref: HU,
-                  children: [(0, ic.jsx)("span", {
+                  ref: yC,
+                  children: [(0, Bw.jsx)("span", {
                     "aria-hidden": "true",
-                    children: (0, ic.jsx)(Ic.d, {
+                    children: (0, Bw.jsx)(bw.b, {
                       itemName: "Gold Coin",
                       amount: 0
                     })
-                  }), (0, xc.g)(cU.hudPurseCoins)]
+                  }), (0, Zw.e)(wC.hudPurseCoins)]
                 })]
-              }), cU.hudClockText.length > 0 && (0, ic.jsx)("div", {
+              }), wC.hudClockText.length > 0 && (0, Bw.jsx)("div", {
                 className: "SkyblockHudClock",
-                children: (0, ic.jsx)(Zc.c, {
-                  text: cU.hudClockText
+                children: (0, Bw.jsx)(xw.d, {
+                  text: wC.hudClockText
                 })
               })]
-            }), EU, "hudZoneNameKey" in cU && (0, ic.jsx)("div", {
+            }), IC, "hudZoneNameKey" in wC && (0, Bw.jsx)("div", {
               className: "SkyblockHudAddress",
               children: "www.bloxd.io"
             })]
@@ -4962,671 +4962,671 @@ export const modules = {
         })
       }) : null
     }
-    var tc = aU(67125);
+    var lw = zC(66418);
 
-    function Jc(UU) {
+    function ew(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)();
-      return (0, ic.jsx)("div", {
+        t: zC
+      } = (0, Ew.D)();
+      return (0, Bw.jsx)("div", {
         className: "SkyblockMapPlayer",
-        ref: pU.display.mountPlayer,
-        title: aU("skyblockGame:mapYouAreHere"),
-        children: (0, ic.jsx)(tc.c, {
+        ref: FC.display.mountPlayer,
+        title: zC("skyblockGame:mapYouAreHere"),
+        children: (0, Bw.jsx)(lw.c, {
           icon: "player"
         })
       })
     }
-    const yc = aU(67324),
-      kc = Object.fromEntries(yc.keys().map((UU => [UU.replace(/^\.\/(.*)\.png$/, "$1"), yc(UU)])));
+    const sw = zC(66634),
+      jw = Object.fromEntries(sw.keys().map((CC => [CC.replace(/^\.\/(.*)\.png$/, "$1"), sw(CC)])));
 
-    function oc(UU, pU) {
-      var aU;
-      return null !== (aU = kc[UU]) && void 0 !== aU ? aU : kc[pU]
+    function Kw(CC, FC) {
+      var zC;
+      return null !== (zC = jw[CC]) && void 0 !== zC ? zC : jw[FC]
     }
 
-    function gc(UU, pU) {
+    function Yw(CC, FC) {
       return [{
         id: 0,
-        imageKey: UU,
-        geometryKey: pU,
+        imageKey: CC,
+        geometryKey: FC,
         phase: "shown"
       }]
     }
 
-    function mc(UU, pU, aU) {
-      const EU = UU[UU.length - 1];
-      if (EU.imageKey === pU && EU.geometryKey === aU) return UU;
-      const cU = {
-        id: EU.id + 1,
-        imageKey: pU,
-        geometryKey: aU,
+    function rw(CC, FC, zC) {
+      const IC = CC[CC.length - 1];
+      if (IC.imageKey === FC && IC.geometryKey === zC) return CC;
+      const wC = {
+        id: IC.id + 1,
+        imageKey: FC,
+        geometryKey: zC,
         phase: "entering"
       };
-      return EU.geometryKey === aU ? [{
-        ...EU,
+      return IC.geometryKey === zC ? [{
+        ...IC,
         phase: "leaving"
-      }, cU] : [cU]
+      }, wC] : [wC]
     }
 
-    function wc(UU, pU) {
-      return UU.flatMap((UU => UU.id !== pU ? [UU] : "leaving" === UU.phase ? [] : [{
-        ...UU,
+    function Aw(CC, FC) {
+      return CC.flatMap((CC => CC.id !== FC ? [CC] : "leaving" === CC.phase ? [] : [{
+        ...CC,
         phase: "shown"
       }]))
     }
 
-    function Oc(UU) {
+    function ow(CC) {
       let {
-        imageKey: pU,
-        fallbackImageKey: aU,
-        geometryKey: EU,
-        alt: cU,
-        className: XU
-      } = UU;
-      const [dU, HU] = (0, IU.useState)((() => gc(pU, EU))), sU = mc(dU, pU, EU);
-      return sU !== dU && HU(sU), (0, ic.jsx)(ic.Fragment, {
-        children: sU.map((UU => (0, ic.jsx)("img", {
-          className: lc()("SkyblockMapTerrainImage", XU, {
-            Entering: "entering" === UU.phase,
-            Leaving: "leaving" === UU.phase
+        imageKey: FC,
+        fallbackImageKey: zC,
+        geometryKey: IC,
+        alt: wC,
+        className: cC
+      } = CC;
+      const [gC, yC] = (0, bC.useState)((() => Yw(FC, IC))), kC = rw(gC, FC, IC);
+      return kC !== gC && yC(kC), (0, Bw.jsx)(Bw.Fragment, {
+        children: kC.map((CC => (0, Bw.jsx)("img", {
+          className: aw()("SkyblockMapTerrainImage", cC, {
+            Entering: "entering" === CC.phase,
+            Leaving: "leaving" === CC.phase
           }),
-          src: oc(UU.imageKey, aU),
-          alt: "leaving" === UU.phase ? "" : cU,
+          src: Kw(CC.imageKey, zC),
+          alt: "leaving" === CC.phase ? "" : wC,
           onAnimationEnd: () => {
-            HU((pU => wc(pU, UU.id)))
+            yC((FC => Aw(FC, CC.id)))
           }
-        }, UU.id)))
+        }, CC.id)))
       })
     }
-    var UX = aU(7812),
-      pX = aU(2018);
+    var Cc = zC(7836),
+      Fc = zC(1992);
 
-    function aX(UU) {
-      if ("Tab" !== UU.key) return;
-      const pU = Array.from(UU.currentTarget.querySelectorAll('[role="button"][tabindex="0"], button:not(:disabled)')),
-        aU = pU.indexOf(document.activeElement);
-      var EU;
-      if (UU.shiftKey && aU <= 0) UU.preventDefault(), null === (EU = pU.at(-1)) || void 0 === EU || EU.focus();
-      else if (!UU.shiftKey && (-1 === aU || aU === pU.length - 1)) {
-        var cU;
-        UU.preventDefault(), null === (cU = pU[0]) || void 0 === cU || cU.focus()
+    function zc(CC) {
+      if ("Tab" !== CC.key) return;
+      const FC = Array.from(CC.currentTarget.querySelectorAll('[role="button"][tabindex="0"], button:not(:disabled)')),
+        zC = FC.indexOf(document.activeElement);
+      var IC;
+      if (CC.shiftKey && zC <= 0) CC.preventDefault(), null === (IC = FC.at(-1)) || void 0 === IC || IC.focus();
+      else if (!CC.shiftKey && (-1 === zC || zC === FC.length - 1)) {
+        var wC;
+        CC.preventDefault(), null === (wC = FC[0]) || void 0 === wC || wC.focus()
       }
     }
 
-    function EX() {
-      const UU = (0, IU.useRef)(null);
-      return (0, IU.useCallback)((pU => {
-        var aU;
-        pU ? (UU.current = document.activeElement, pU.focus()) : null === (aU = UU.current) || void 0 === aU || aU.focus()
+    function Ic() {
+      const CC = (0, bC.useRef)(null);
+      return (0, bC.useCallback)((FC => {
+        var zC;
+        FC ? (CC.current = document.activeElement, FC.focus()) : null === (zC = CC.current) || void 0 === zC || zC.focus()
       }), [])
     }
 
-    function cX(UU) {
+    function wc(CC) {
       let {
-        percent: pU,
-        label: aU,
-        levelUpToken: EU,
-        colour: cU
-      } = UU;
-      return (0, ic.jsxs)("div", {
+        percent: FC,
+        label: zC,
+        levelUpToken: IC,
+        colour: wC
+      } = CC;
+      return (0, Bw.jsxs)("div", {
         className: "SkillProgressBar",
         role: "progressbar",
-        "aria-label": aU,
+        "aria-label": zC,
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": pU,
-        "aria-valuetext": aU,
-        children: [(0, ic.jsx)("div", {
+        "aria-valuenow": FC,
+        "aria-valuetext": zC,
+        children: [(0, Bw.jsx)("div", {
           className: "SkillProgressBarFill",
           style: {
-            transform: `scaleX(${pU/100})`
+            transform: `scaleX(${FC/100})`
           }
-        }), null !== EU && void 0 !== EU && (0, ic.jsx)("div", {
+        }), null !== IC && void 0 !== IC && (0, Bw.jsx)("div", {
           className: "SkillProgressBarLevelUp",
           style: {
-            "--skill-colour": cU
+            "--skill-colour": wC
           }
-        }, EU)]
+        }, IC)]
       })
     }
 
-    function XX(UU) {
+    function cc(CC) {
       let {
-        mount: pU
-      } = UU;
-      return (0, ic.jsx)("div", {
+        mount: FC
+      } = CC;
+      return (0, Bw.jsx)("div", {
         className: "SkyblockSearchArea",
-        ref: pU,
+        ref: FC,
         hidden: !0,
-        children: (0, ic.jsxs)("svg", {
+        children: (0, Bw.jsxs)("svg", {
           viewBox: "0 0 100 100",
           preserveAspectRatio: "none",
-          children: [(0, ic.jsx)("path", {
+          children: [(0, Bw.jsx)("path", {
             className: "SkyblockSearchAreaShadow"
-          }), (0, ic.jsx)("path", {
+          }), (0, Bw.jsx)("path", {
             className: "SkyblockSearchAreaDashes"
           })]
         })
       })
     }
 
-    function dX(UU, pU, aU) {
-      const EU = [],
-        cU = [...UU].sort(((UU, pU) => Number(pU.portal) - Number(UU.portal) || UU.id.localeCompare(pU.id)));
-      for (const XU of cU) {
-        const UU = UU => Math.max(XU.width / 2, Math.min(pU - XU.width / 2, UU)),
-          cU = UU => Math.max(XU.height / 2, Math.min(aU - XU.height / 2, UU)),
-          dU = [UU(XU.x)],
-          HU = [cU(XU.y)];
-        for (const pU of EU) dU.push(UU(pU.x - (pU.width + XU.width) / 2 - 4), UU(pU.x + (pU.width + XU.width) / 2 + 4)), HU.push(cU(pU.y - (pU.height + XU.height) / 2 - 4), cU(pU.y + (pU.height + XU.height) / 2 + 4));
-        let sU = {
-            ...XU,
-            x: dU[0],
-            y: HU[0]
+    function gc(CC, FC, zC) {
+      const IC = [],
+        wC = [...CC].sort(((CC, FC) => Number(FC.portal) - Number(CC.portal) || CC.id.localeCompare(FC.id)));
+      for (const cC of wC) {
+        const CC = CC => Math.max(cC.width / 2, Math.min(FC - cC.width / 2, CC)),
+          wC = CC => Math.max(cC.height / 2, Math.min(zC - cC.height / 2, CC)),
+          gC = [CC(cC.x)],
+          yC = [wC(cC.y)];
+        for (const FC of IC) gC.push(CC(FC.x - (FC.width + cC.width) / 2 - 4), CC(FC.x + (FC.width + cC.width) / 2 + 4)), yC.push(wC(FC.y - (FC.height + cC.height) / 2 - 4), wC(FC.y + (FC.height + cC.height) / 2 + 4));
+        let kC = {
+            ...cC,
+            x: gC[0],
+            y: yC[0]
           },
-          hU = 1 / 0,
-          DU = 1 / 0;
-        for (const pU of new Set(dU))
-          for (const UU of new Set(HU)) {
-            let aU = 0;
-            for (const dU of EU) aU += Math.max(0, (XU.width + dU.width) / 2 + 4 - Math.abs(pU - dU.x)) * Math.max(0, (XU.height + dU.height) / 2 + 4 - Math.abs(UU - dU.y));
-            const cU = (pU - XU.x) ** 2 + (UU - XU.y) ** 2;
-            (aU < hU || aU === hU && cU < DU) && (sU = {
-              ...XU,
-              x: pU,
-              y: UU
-            }, hU = aU, DU = cU)
+          GC = 1 / 0,
+          vC = 1 / 0;
+        for (const FC of new Set(gC))
+          for (const CC of new Set(yC)) {
+            let zC = 0;
+            for (const gC of IC) zC += Math.max(0, (cC.width + gC.width) / 2 + 4 - Math.abs(FC - gC.x)) * Math.max(0, (cC.height + gC.height) / 2 + 4 - Math.abs(CC - gC.y));
+            const wC = (FC - cC.x) ** 2 + (CC - cC.y) ** 2;
+            (zC < GC || zC === GC && wC < vC) && (kC = {
+              ...cC,
+              x: FC,
+              y: CC
+            }, GC = zC, vC = wC)
           }
-        EU.push(sU)
+        IC.push(kC)
       }
-      return EU
+      return IC
     }
 
-    function HX(UU, pU, aU, EU) {
-      (0, IU.useLayoutEffect)((() => {
-        const cU = UU.current;
-        if (!aU || null === pU || void 0 === pU || !pU.local || !cU) return;
-        const XU = Array.from(cU.querySelectorAll(".SkyblockMapNode")),
-          dU = [...pU.points, ...pU.portals],
-          HU = () => {
-            const UU = cU.clientWidth,
-              aU = cU.clientHeight,
-              HU = XU.map(((cU, XU) => {
-                const HU = dU[XU];
+    function yc(CC, FC, zC, IC) {
+      (0, bC.useLayoutEffect)((() => {
+        const wC = CC.current;
+        if (!zC || null === FC || void 0 === FC || !FC.local || !wC) return;
+        const cC = Array.from(wC.querySelectorAll(".SkyblockMapNode")),
+          gC = [...FC.points, ...FC.portals],
+          yC = () => {
+            const CC = wC.clientWidth,
+              zC = wC.clientHeight,
+              yC = cC.map(((wC, cC) => {
+                const yC = gC[cC];
                 return {
-                  id: HU.id,
-                  portal: XU >= pU.points.length,
-                  x: HU.position[0] * UU / 100,
-                  y: HU.position[1] * aU / 100,
-                  width: cU.offsetWidth / EU,
-                  height: cU.offsetHeight / EU
+                  id: yC.id,
+                  portal: cC >= FC.points.length,
+                  x: yC.position[0] * CC / 100,
+                  y: yC.position[1] * zC / 100,
+                  width: wC.offsetWidth / IC,
+                  height: wC.offsetHeight / IC
                 }
               })),
-              sU = new Map(dU.map(((UU, pU) => [UU.id, XU[pU]])));
-            for (const pU of dX(HU, UU, aU)) {
-              const UU = sU.get(pU.id);
-              UU.style.left = `${pU.x}px`, UU.style.top = `${pU.y}px`
+              kC = new Map(gC.map(((CC, FC) => [CC.id, cC[FC]])));
+            for (const FC of gc(yC, CC, zC)) {
+              const CC = kC.get(FC.id);
+              CC.style.left = `${FC.x}px`, CC.style.top = `${FC.y}px`
             }
           };
-        HU();
-        const sU = new ResizeObserver(HU);
-        sU.observe(cU);
-        for (const UU of XU) sU.observe(UU);
+        yC();
+        const kC = new ResizeObserver(yC);
+        kC.observe(wC);
+        for (const CC of cC) kC.observe(CC);
         return () => {
-          sU.disconnect()
+          kC.disconnect()
         }
-      }), [UU, pU, aU, EU])
+      }), [CC, FC, zC, IC])
     }
-    var sX = aU(67115),
-      hX = aU(67100);
+    var kc = zC(66410),
+      Gc = zC(66398);
 
-    function DX(UU) {
-      var pU, aU, EU, cU;
+    function vc(CC) {
+      var FC, zC, IC, wC;
       let {
-        controller: XU,
-        navigation: dU
-      } = UU;
-      const HU = (0, Bc.e)(DU, XU.getSnapshot()),
+        controller: cC,
+        navigation: gC
+      } = CC;
+      const yC = (0, Qw.g)(vC, cC.getSnapshot()),
         {
-          t: sU
-        } = (0, zc.J)(),
-        hU = EX(),
-        vU = HU.presentation,
-        AU = (0, IU.useRef)(null),
-        nU = (0, IU.useRef)(null),
-        MU = Boolean(HU.open && (null === vU || void 0 === vU ? void 0 : vU.local) && vU.background),
-        KU = (0, sX.d)(AU, MU, `${HU.open}|${HU.tab}|${null===vU||void 0===vU||null===(pU=vU.background)||void 0===pU?void 0:pU.geometryKey}`, null !== (aU = null === vU || void 0 === vU || null === (EU = vU.background) || void 0 === EU ? void 0 : EU.ratio) && void 0 !== aU ? aU : 2);
-      if (HX(nU, vU, HU.open, KU.view.zoom), !vU || !HU.open) return null;
-      const VU = vU.local ? vU.background : null,
-        bU = {
-          "--map-ratio": String(null !== (cU = null === VU || void 0 === VU ? void 0 : VU.ratio) && void 0 !== cU ? cU : 2),
-          backgroundColor: null === VU || void 0 === VU ? void 0 : VU.colour
+          t: kC
+        } = (0, Ew.D)(),
+        GC = Ic(),
+        pC = yC.presentation,
+        nC = (0, bC.useRef)(null),
+        MC = (0, bC.useRef)(null),
+        NC = Boolean(yC.open && (null === pC || void 0 === pC ? void 0 : pC.local) && pC.background),
+        iC = (0, kc.e)(nC, NC, `${yC.open}|${yC.tab}|${null===pC||void 0===pC||null===(FC=pC.background)||void 0===FC?void 0:FC.geometryKey}`, null !== (zC = null === pC || void 0 === pC || null === (IC = pC.background) || void 0 === IC ? void 0 : IC.ratio) && void 0 !== zC ? zC : 2);
+      if (yc(MC, pC, yC.open, iC.view.zoom), !pC || !yC.open) return null;
+      const tC = pC.local ? pC.background : null,
+        JC = {
+          "--map-ratio": String(null !== (wC = null === tC || void 0 === tC ? void 0 : tC.ratio) && void 0 !== wC ? wC : 2),
+          backgroundColor: null === tC || void 0 === tC ? void 0 : tC.colour
         },
-        CU = {
-          "--map-zoom": String(KU.view.zoom),
-          transform: `translate(${100*KU.view.x}%, ${100*KU.view.y}%) scale(${KU.view.zoom})`
+        fC = {
+          "--map-zoom": String(iC.view.zoom),
+          transform: `translate(${100*iC.view.x}%, ${100*iC.view.y}%) scale(${iC.view.zoom})`
         };
-      return (0, ic.jsx)(UX.e, {
-        show: HU.open,
-        close: XU.dismiss,
+      return (0, Bw.jsx)(Cc.e, {
+        show: yC.open,
+        close: cC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockMapPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockMapTitle",
           tabIndex: -1,
-          ref: hU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: GC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
+            children: [(0, Bw.jsxs)("div", {
               className: "SkyblockMapTitle",
-              children: [(0, ic.jsx)("h2", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockMapTitle",
-                children: sU("skyblockGame:map")
-              }), vU.minimap && (0, ic.jsx)("p", {
-                children: vU.minimap.caption
+                children: kC("skyblockGame:map")
+              }), pC.minimap && (0, Bw.jsx)("p", {
+                children: pC.minimap.caption
               })]
-            }), (0, ic.jsx)("div", {
+            }), (0, Bw.jsx)("div", {
               className: "SkyblockMapTabs",
               "data-pad-tabs": "1",
-              children: ["local", "world"].map((UU => (0, ic.jsx)("button", {
+              children: ["local", "world"].map((CC => (0, Bw.jsx)("button", {
                 type: "button",
                 "data-pad-tab": !0,
-                "data-pad-selected": UU === HU.tab ? "true" : void 0,
-                className: lc()({
-                  Selected: UU === HU.tab
+                "data-pad-selected": CC === yC.tab ? "true" : void 0,
+                className: aw()({
+                  Selected: CC === yC.tab
                 }),
-                "aria-pressed": UU === HU.tab,
+                "aria-pressed": CC === yC.tab,
                 onClick: () => {
-                  XU.selectTab(UU)
+                  cC.selectTab(CC)
                 },
-                children: sU("local" === UU ? "skyblockGame:mapLocal" : "skyblockGame:mapWorld")
-              }, UU)))
-            }), (0, ic.jsx)(pX.f, {
+                children: kC("local" === CC ? "skyblockGame:mapLocal" : "skyblockGame:mapWorld")
+              }, CC)))
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: XU.dismiss
+              onClick: cC.dismiss
             })]
-          }), (0, ic.jsx)("div", {
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockMapBody",
             "data-pad-tab-panel": !0,
-            children: (0, ic.jsxs)("div", {
-              ref: AU,
-              className: lc()("SkyblockMapCanvas", {
-                Local: vU.local,
-                Overview: !vU.local,
-                Zoomed: KU.view.zoom > 1
+            children: (0, Bw.jsxs)("div", {
+              ref: nC,
+              className: aw()("SkyblockMapCanvas", {
+                Local: pC.local,
+                Overview: !pC.local,
+                Zoomed: iC.view.zoom > 1
               }),
-              style: bU,
-              children: [(0, ic.jsx)("div", {
+              style: JC,
+              children: [(0, Bw.jsx)("div", {
                 className: "SkyblockMapZoomLayer",
-                style: MU ? CU : void 0,
-                children: (0, ic.jsxs)("div", {
+                style: NC ? fC : void 0,
+                children: (0, Bw.jsxs)("div", {
                   className: "SkyblockMapArea",
-                  ref: nU,
-                  children: [VU && (0, ic.jsx)(Oc, {
+                  ref: MC,
+                  children: [tC && (0, Bw.jsx)(ow, {
                     className: "SkyblockMapTerrain",
-                    imageKey: VU.imageKey,
-                    fallbackImageKey: VU.fallbackImageKey,
-                    geometryKey: VU.geometryKey,
-                    alt: VU.label
-                  }), vU.local && (0, ic.jsx)(XX, {
-                    mount: dU.display.mountMapSearchArea
-                  }), !vU.local && (0, ic.jsx)("svg", {
+                    imageKey: tC.imageKey,
+                    fallbackImageKey: tC.fallbackImageKey,
+                    geometryKey: tC.geometryKey,
+                    alt: tC.label
+                  }), pC.local && (0, Bw.jsx)(cc, {
+                    mount: gC.display.mountMapSearchArea
+                  }), !pC.local && (0, Bw.jsx)("svg", {
                     className: "SkyblockMapConnections",
                     viewBox: "0 0 100 100",
                     preserveAspectRatio: "none",
                     "aria-hidden": "true",
-                    children: vU.connections.map((UU => (0, ic.jsx)("line", {
-                      className: lc()({
-                        Explored: UU.explored
+                    children: pC.connections.map((CC => (0, Bw.jsx)("line", {
+                      className: aw()({
+                        Explored: CC.explored
                       }),
-                      x1: UU.start[0],
-                      y1: UU.start[1],
-                      x2: UU.end[0],
-                      y2: UU.end[1]
-                    }, UU.id)))
-                  }), vU.points.map((UU => {
-                    const pU = !vU.local && UU.thumbnail ? kc[UU.thumbnail] : void 0;
-                    return (0, ic.jsxs)("div", {
-                      className: lc()("SkyblockMapNode", {
-                        Current: UU.current
+                      x1: CC.start[0],
+                      y1: CC.start[1],
+                      x2: CC.end[0],
+                      y2: CC.end[1]
+                    }, CC.id)))
+                  }), pC.points.map((CC => {
+                    const FC = !pC.local && CC.thumbnail ? jw[CC.thumbnail] : void 0;
+                    return (0, Bw.jsxs)("div", {
+                      className: aw()("SkyblockMapNode", {
+                        Current: CC.current
                       }),
                       style: {
-                        left: `${UU.position[0]}%`,
-                        top: `${UU.position[1]}%`
+                        left: `${CC.position[0]}%`,
+                        top: `${CC.position[1]}%`
                       },
-                      children: [(0, ic.jsxs)(pX.c, {
-                        className: lc()("SkyblockMapPin", {
-                          Unknown: !UU.visited,
-                          Current: UU.current
+                      children: [(0, Bw.jsxs)(Fc.h, {
+                        className: aw()("SkyblockMapPin", {
+                          Unknown: !CC.visited,
+                          Current: CC.current
                         }),
-                        disabled: HU.pending,
+                        disabled: yC.pending,
                         onClick: () => {
-                          XU.travel(UU.travelKind, UU.travelId)
+                          cC.travel(CC.travelKind, CC.travelId)
                         },
-                        children: [pU && (0, ic.jsx)("img", {
+                        children: [FC && (0, Bw.jsx)("img", {
                           className: "SkyblockMapZoneThumbnail",
-                          src: pU,
+                          src: FC,
                           alt: ""
-                        }), !pU && (0, ic.jsx)("span", {
+                        }), !FC && (0, Bw.jsx)("span", {
                           className: "SkyblockMapPinSymbol",
                           "aria-hidden": "true",
-                          children: (0, ic.jsx)(tc.c, {
-                            icon: UU.icon
+                          children: (0, Bw.jsx)(lw.c, {
+                            icon: CC.icon
                           })
-                        }), (0, ic.jsx)("span", {
+                        }), (0, Bw.jsx)("span", {
                           className: "SkyblockMapPinName",
-                          children: UU.name
+                          children: CC.name
                         })]
-                      }), UU.current && (0, ic.jsx)("span", {
-                        className: lc()("SkyblockMapHereBadge", {
-                          Above: UU.position[1] > 50
+                      }), CC.current && (0, Bw.jsx)("span", {
+                        className: aw()("SkyblockMapHereBadge", {
+                          Above: CC.position[1] > 50
                         }),
-                        children: sU("skyblockGame:mapYouAreHere")
+                        children: kC("skyblockGame:mapYouAreHere")
                       })]
-                    }, UU.id)
-                  })), vU.portals.map((UU => (0, ic.jsx)("div", {
+                    }, CC.id)
+                  })), pC.portals.map((CC => (0, Bw.jsx)("div", {
                     className: "SkyblockMapNode",
                     style: {
-                      left: `clamp(3rem, ${UU.position[0]}%, calc(100% - 3rem))`,
-                      top: `clamp(2rem, ${UU.position[1]}%, calc(100% - 2rem))`
+                      left: `clamp(3rem, ${CC.position[0]}%, calc(100% - 3rem))`,
+                      top: `clamp(2rem, ${CC.position[1]}%, calc(100% - 2rem))`
                     },
-                    children: (0, ic.jsxs)(pX.c, {
+                    children: (0, Bw.jsxs)(Fc.h, {
                       className: "SkyblockMapPin",
-                      disabled: HU.pending,
+                      disabled: yC.pending,
                       onClick: () => {
-                        XU.travel(UU.travelKind, UU.travelId)
+                        cC.travel(CC.travelKind, CC.travelId)
                       },
-                      children: [(0, ic.jsx)("span", {
+                      children: [(0, Bw.jsx)("span", {
                         className: "SkyblockMapPinSymbol",
                         style: {
-                          color: UU.colour
+                          color: CC.colour
                         },
                         "aria-hidden": "true",
-                        children: (0, ic.jsx)(tc.c, {
-                          icon: UU.icon
+                        children: (0, Bw.jsx)(lw.c, {
+                          icon: CC.icon
                         })
-                      }), (0, ic.jsx)("span", {
+                      }), (0, Bw.jsx)("span", {
                         className: "SkyblockMapPinName",
-                        children: UU.name
+                        children: CC.name
                       })]
                     })
-                  }, UU.id))), vU.local && (0, ic.jsx)(Jc, {
-                    controller: dU
+                  }, CC.id))), pC.local && (0, Bw.jsx)(ew, {
+                    controller: gC
                   })]
                 })
-              }), MU && (0, ic.jsx)(hX.e, {
-                zoom: KU,
-                zoomInLabel: sU("skyblockGame:mapZoomIn"),
-                zoomOutLabel: sU("skyblockGame:mapZoomOut")
-              }), (0, ic.jsx)("div", {
+              }), NC && (0, Bw.jsx)(Gc.c, {
+                zoom: iC,
+                zoomInLabel: kC("skyblockGame:mapZoomIn"),
+                zoomOutLabel: kC("skyblockGame:mapZoomOut")
+              }), (0, Bw.jsx)("div", {
                 className: "SkyblockMapFeedback",
                 role: "status",
                 "aria-live": "polite",
-                children: HU.feedback
+                children: yC.feedback
               })]
             })
-          }), (0, ic.jsxs)("footer", {
+          }), (0, Bw.jsxs)("footer", {
             className: "SkyblockMapFooter",
-            children: [vU.progress && (0, ic.jsxs)("div", {
+            children: [pC.progress && (0, Bw.jsxs)("div", {
               className: "SkyblockMapProgress",
-              children: [(0, ic.jsx)("span", {
-                children: vU.progress
-              }), (0, ic.jsx)(cX, {
-                percent: vU.percent,
-                label: vU.progress
+              children: [(0, Bw.jsx)("span", {
+                children: pC.progress
+              }), (0, Bw.jsx)(wc, {
+                percent: pC.percent,
+                label: pC.progress
               })]
-            }), vU.noLandmarks && (0, ic.jsx)("span", {
-              children: sU("skyblockGame:mapNoLandmarks")
-            }), vU.canTravel && (0, ic.jsx)("span", {
+            }), pC.noLandmarks && (0, Bw.jsx)("span", {
+              children: kC("skyblockGame:mapNoLandmarks")
+            }), pC.canTravel && (0, Bw.jsx)("span", {
               className: "SkyblockMapHint",
-              children: sU("skyblockGame:mapTravelHint")
+              children: kC("skyblockGame:mapTravelHint")
             })]
           })]
         })
       })
     }
 
-    function vX(UU) {
+    function pc(CC) {
       let {
-        view: pU,
-        controller: aU,
-        navigation: EU
-      } = UU;
+        view: FC,
+        controller: zC,
+        navigation: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, zc.J)(), {
-        isTouchScreen: XU
-      } = (0, Rc.o)(["isTouchScreen"]);
-      return (0, ic.jsxs)("aside", {
+        t: wC
+      } = (0, Ew.D)(), {
+        isTouchScreen: cC
+      } = (0, Hw.q)(["isTouchScreen"]);
+      return (0, Bw.jsxs)("aside", {
         className: "SkyblockMinimap",
-        "aria-label": cU("skyblockGame:mapLocal"),
-        children: [XU && (0, ic.jsx)(pX.c, {
+        "aria-label": wC("skyblockGame:mapLocal"),
+        children: [cC && (0, Bw.jsx)(Fc.h, {
           className: "SkyblockMinimapOpen",
-          onClick: aU.showLocal,
-          children: cU("skyblockGame:map")
-        }), (0, ic.jsxs)("div", {
+          onClick: zC.showLocal,
+          children: wC("skyblockGame:map")
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockMinimapFrame",
           style: {
-            backgroundColor: pU.colour
+            backgroundColor: FC.colour
           },
-          children: [(0, ic.jsxs)("div", {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockMinimapTerrain",
-            ref: EU.display.mountTerrain,
+            ref: IC.display.mountTerrain,
             style: {
-              width: pU.width,
-              height: pU.height
+              width: FC.width,
+              height: FC.height
             },
-            children: [(0, ic.jsx)(Oc, {
-              imageKey: pU.imageKey,
-              fallbackImageKey: pU.fallbackImageKey,
-              geometryKey: pU.geometryKey,
-              alt: pU.label
-            }), (0, ic.jsx)(XX, {
-              mount: EU.display.mountMinimapSearchArea
-            }), pU.markers.map((UU => (0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)(ow, {
+              imageKey: FC.imageKey,
+              fallbackImageKey: FC.fallbackImageKey,
+              geometryKey: FC.geometryKey,
+              alt: FC.label
+            }), (0, Bw.jsx)(cc, {
+              mount: IC.display.mountMinimapSearchArea
+            }), FC.markers.map((CC => (0, Bw.jsx)("span", {
               className: "SkyblockMinimapLandmark",
               style: {
-                left: `${UU.position[0]}%`,
-                top: `${UU.position[1]}%`,
-                color: UU.colour
+                left: `${CC.position[0]}%`,
+                top: `${CC.position[1]}%`,
+                color: CC.colour
               },
-              title: UU.name,
-              children: (0, ic.jsx)(tc.c, {
-                icon: UU.icon
+              title: CC.name,
+              children: (0, Bw.jsx)(lw.c, {
+                icon: CC.icon
               })
-            }, UU.id)))]
-          }), (0, ic.jsx)("div", {
+            }, CC.id)))]
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockMinimapPlayer",
-            title: cU("skyblockGame:mapYouAreHere"),
-            children: (0, ic.jsx)(tc.c, {
+            title: wC("skyblockGame:mapYouAreHere"),
+            children: (0, Bw.jsx)(lw.c, {
               icon: "player"
             })
           })]
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockMinimapCaption",
-          children: pU.caption
+          children: FC.caption
         })]
       })
     }
 
-    function AX(UU) {
+    function nc(CC) {
       let {
-        controller: pU
-      } = UU;
-      return (0, ic.jsxs)("div", {
+        controller: FC
+      } = CC;
+      return (0, Bw.jsxs)("div", {
         className: "SkyblockCompass",
-        ref: pU.display.mountCompass,
-        children: [(0, ic.jsx)("span", {
+        ref: FC.display.mountCompass,
+        children: [(0, Bw.jsx)("span", {
           className: "SkyblockCompassArrow",
           "aria-hidden": "true",
           children: "\u25bc"
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockCompassTrack",
           "aria-hidden": "true"
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockCompassLabel"
         })]
       })
     }
 
-    function nX(UU) {
+    function Mc(CC) {
       let {
-        controller: pU,
-        surface: aU
-      } = UU;
+        controller: FC,
+        surface: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)(), cU = (0, Bc.e)(Ea, pU.getSnapshot()), XU = EX();
-      return cU.enabled ? (0, ic.jsxs)(ic.Fragment, {
-        children: ["hud" === aU && (0, ic.jsx)(Fc.d, {
+        t: IC
+      } = (0, Ew.D)(), wC = (0, Qw.g)(zz, FC.getSnapshot()), cC = Ic();
+      return wC.enabled ? (0, Bw.jsxs)(Bw.Fragment, {
+        children: ["hud" === zC && (0, Bw.jsx)(Rw.e, {
           placement: "statBars",
-          children: cU.hud && (0, ic.jsxs)("div", {
+          children: wC.hud && (0, Bw.jsxs)("div", {
             className: "SkyblockSkillsHudCompact",
             style: {
-              "--skill-colour": cU.hud.colour
+              "--skill-colour": wC.hud.colour
             },
-            children: [(0, ic.jsx)(cX, {
-              percent: cU.hud.skill.percent,
-              label: cU.hud.skill.xp,
-              levelUpToken: cU.hud.levelUpToken,
-              colour: cU.hud.colour
-            }), (0, ic.jsxs)("div", {
+            children: [(0, Bw.jsx)(wc, {
+              percent: wC.hud.skill.percent,
+              label: wC.hud.skill.xp,
+              levelUpToken: wC.hud.levelUpToken,
+              colour: wC.hud.colour
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockSkillsHudCompactText SmallTextBold",
-              children: [(0, ic.jsxs)("span", {
-                children: [cU.hud.skill.label, " \xb7 ", cU.hud.skill.level]
-              }), (0, ic.jsx)("span", {
-                children: cU.hud.gain
+              children: [(0, Bw.jsxs)("span", {
+                children: [wC.hud.skill.label, " \xb7 ", wC.hud.skill.level]
+              }), (0, Bw.jsx)("span", {
+                children: wC.hud.gain
               })]
             })]
           })
-        }), "hud" === aU && (0, ic.jsx)(Fc.d, {
-          children: cU.hud && (0, ic.jsxs)("div", {
+        }), "hud" === zC && (0, Bw.jsx)(Rw.e, {
+          children: wC.hud && (0, Bw.jsxs)("div", {
             className: "SkyblockSkillsHud",
-            children: [(0, ic.jsxs)("div", {
+            children: [(0, Bw.jsxs)("div", {
               className: "SkyblockSkillsHudHeading",
-              children: [(0, ic.jsx)("strong", {
-                children: cU.hud.skill.label
-              }), (0, ic.jsx)("span", {
-                children: cU.hud.gain
+              children: [(0, Bw.jsx)("strong", {
+                children: wC.hud.skill.label
+              }), (0, Bw.jsx)("span", {
+                children: wC.hud.gain
               })]
-            }), (0, ic.jsx)(cX, {
-              percent: cU.hud.skill.percent,
-              label: cU.hud.skill.xp,
-              levelUpToken: cU.hud.levelUpToken,
-              colour: cU.hud.colour
-            }), (0, ic.jsxs)("div", {
+            }), (0, Bw.jsx)(wc, {
+              percent: wC.hud.skill.percent,
+              label: wC.hud.skill.xp,
+              levelUpToken: wC.hud.levelUpToken,
+              colour: wC.hud.colour
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockSkillsHudProgress",
-              children: [(0, ic.jsx)("span", {
-                children: cU.hud.skill.level
-              }), (0, ic.jsx)("span", {
-                children: cU.hud.skill.xp
+              children: [(0, Bw.jsx)("span", {
+                children: wC.hud.skill.level
+              }), (0, Bw.jsx)("span", {
+                children: wC.hud.skill.xp
               })]
             })]
           })
-        }), "menu" === aU && (0, ic.jsx)(UX.e, {
-          show: cU.open,
-          close: pU.dismiss,
+        }), "menu" === zC && (0, Bw.jsx)(Cc.e, {
+          show: wC.open,
+          close: FC.dismiss,
           togglePointerLock: !1,
           className: "SkyblockSkillsOverlay",
-          children: (0, ic.jsxs)("section", {
+          children: (0, Bw.jsxs)("section", {
             className: "SkyblockSkillsPanel",
             role: "dialog",
             "aria-modal": "true",
             "aria-labelledby": "skyblockSkillsTitle",
             tabIndex: -1,
-            ref: XU,
-            onKeyDown: aX,
-            children: [(0, ic.jsxs)("header", {
+            ref: cC,
+            onKeyDown: zc,
+            children: [(0, Bw.jsxs)("header", {
               className: "SkyblockSkillsHeader",
-              children: [(0, ic.jsxs)("div", {
-                children: [(0, ic.jsx)("h2", {
+              children: [(0, Bw.jsxs)("div", {
+                children: [(0, Bw.jsx)("h2", {
                   id: "skyblockSkillsTitle",
-                  children: EU("skyblockGame:skills")
-                }), (0, ic.jsx)("p", {
-                  children: EU("skyblockGame:skillsIntro")
+                  children: IC("skyblockGame:skills")
+                }), (0, Bw.jsx)("p", {
+                  children: IC("skyblockGame:skillsIntro")
                 })]
-              }), (0, ic.jsx)(pX.f, {
+              }), (0, Bw.jsx)(Fc.m, {
                 padIgnore: !0,
-                onClick: pU.dismiss
+                onClick: FC.dismiss
               })]
-            }), (0, ic.jsxs)("div", {
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockSkillsBody",
-              children: [(0, ic.jsx)("div", {
+              children: [(0, Bw.jsx)("div", {
                 className: "SkyblockSkillsList",
                 "data-pad-select-on-focus": !0,
-                children: cU.skills.map((UU => (0, ic.jsxs)(pX.c, {
-                  className: lc()("SkyblockSkillCard", {
-                    Selected: UU.selected
+                children: wC.skills.map((CC => (0, Bw.jsxs)(Fc.h, {
+                  className: aw()("SkyblockSkillCard", {
+                    Selected: CC.selected
                   }),
-                  ariaPressed: UU.selected,
+                  ariaPressed: CC.selected,
                   onClick: () => {
-                    pU.select(UU.id)
+                    FC.select(CC.id)
                   },
-                  children: [(0, ic.jsx)("div", {
+                  children: [(0, Bw.jsx)("div", {
                     className: "SkyblockSkillIcon",
-                    children: (0, ic.jsx)(Ic.d, {
-                      itemName: UU.icon,
+                    children: (0, Bw.jsx)(bw.b, {
+                      itemName: CC.icon,
                       amount: 0
                     })
-                  }), (0, ic.jsxs)("div", {
+                  }), (0, Bw.jsxs)("div", {
                     className: "SkyblockSkillSummary",
-                    children: [(0, ic.jsxs)("div", {
+                    children: [(0, Bw.jsxs)("div", {
                       className: "SkyblockSkillTitle",
-                      children: [(0, ic.jsx)("strong", {
-                        children: UU.label
-                      }), (0, ic.jsx)("span", {
-                        children: UU.level
+                      children: [(0, Bw.jsx)("strong", {
+                        children: CC.label
+                      }), (0, Bw.jsx)("span", {
+                        children: CC.level
                       })]
-                    }), (0, ic.jsx)(cX, {
-                      percent: UU.percent,
-                      label: `${UU.label}: ${UU.xp}`
-                    }), (0, ic.jsx)("span", {
+                    }), (0, Bw.jsx)(wc, {
+                      percent: CC.percent,
+                      label: `${CC.label}: ${CC.xp}`
+                    }), (0, Bw.jsx)("span", {
                       className: "SkyblockSkillXp",
-                      children: UU.xp
+                      children: CC.xp
                     })]
                   })]
-                }, UU.id)))
-              }), cU.detail && (0, ic.jsxs)("div", {
+                }, CC.id)))
+              }), wC.detail && (0, Bw.jsxs)("div", {
                 className: "SkyblockSkillDetail",
-                children: [(0, ic.jsx)("div", {
+                children: [(0, Bw.jsx)("div", {
                   className: "SkyblockSkillDetailIcon",
-                  children: (0, ic.jsx)(Ic.d, {
-                    itemName: cU.detail.icon,
+                  children: (0, Bw.jsx)(bw.b, {
+                    itemName: wC.detail.icon,
                     amount: 0
                   })
-                }), (0, ic.jsx)("h3", {
-                  children: cU.detail.label
-                }), (0, ic.jsx)("strong", {
+                }), (0, Bw.jsx)("h3", {
+                  children: wC.detail.label
+                }), (0, Bw.jsx)("strong", {
                   className: "SkyblockSkillDetailLevel",
-                  children: cU.detail.level
-                }), (0, ic.jsx)("p", {
-                  children: cU.detail.description
-                }), (0, ic.jsxs)("div", {
+                  children: wC.detail.level
+                }), (0, Bw.jsx)("p", {
+                  children: wC.detail.description
+                }), (0, Bw.jsxs)("div", {
                   className: "SkyblockSkillBenefit",
-                  children: [(0, ic.jsx)("strong", {
-                    children: EU("skyblockGame:currentBenefit")
-                  }), (0, ic.jsx)("span", {
-                    children: cU.detail.benefit
+                  children: [(0, Bw.jsx)("strong", {
+                    children: IC("skyblockGame:currentBenefit")
+                  }), (0, Bw.jsx)("span", {
+                    children: wC.detail.benefit
                   })]
-                }), (0, ic.jsx)(cX, {
-                  percent: cU.detail.percent,
-                  label: cU.detail.xp
-                }), (0, ic.jsx)("p", {
-                  children: cU.detail.xp
-                }), (0, ic.jsx)("h4", {
-                  children: EU("skyblockGame:earnXp")
-                }), (0, ic.jsx)("ul", {
-                  children: cU.detail.sources.map((UU => (0, ic.jsx)("li", {
-                    children: UU
-                  }, UU)))
+                }), (0, Bw.jsx)(wc, {
+                  percent: wC.detail.percent,
+                  label: wC.detail.xp
+                }), (0, Bw.jsx)("p", {
+                  children: wC.detail.xp
+                }), (0, Bw.jsx)("h4", {
+                  children: IC("skyblockGame:earnXp")
+                }), (0, Bw.jsx)("ul", {
+                  children: wC.detail.sources.map((CC => (0, Bw.jsx)("li", {
+                    children: CC
+                  }, CC)))
                 })]
               })]
             })]
@@ -5634,274 +5634,274 @@ export const modules = {
         })]
       }) : null
     }
-    var MX = aU(1906),
-      KX = aU(8716),
-      VX = aU(467);
+    var Nc = zC(1889),
+      ic = zC(8768),
+      tc = zC(481);
 
-    function bX(UU) {
+    function Jc(CC) {
       let {
-        item: pU
-      } = UU;
-      return (0, ic.jsx)("span", {
+        item: FC
+      } = CC;
+      return (0, Bw.jsx)("span", {
         className: "SkyblockQuestStepIcon",
         "aria-hidden": "true",
-        children: (0, ic.jsx)(Ic.d, {
-          itemName: pU,
+        children: (0, Bw.jsx)(bw.b, {
+          itemName: FC,
           amount: 0
         })
       })
     }
 
-    function CX(UU) {
+    function fc(CC) {
       let {
-        name: pU,
-        percent: aU,
-        progress: EU
-      } = UU;
-      return (0, ic.jsxs)("span", {
+        name: FC,
+        percent: zC,
+        progress: IC
+      } = CC;
+      return (0, Bw.jsxs)("span", {
         className: "SkyblockQuestStepBar",
-        children: [(0, ic.jsx)(cX, {
-          percent: aU,
-          label: `${(0,VX.Sb)(pU)}: ${EU}`
-        }), (0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)(wc, {
+          percent: zC,
+          label: `${(0,tc.Gb)(FC)}: ${IC}`
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockQuestStepBarLabel",
-          children: EU
+          children: IC
         })]
       })
     }
 
-    function rX(UU) {
+    function Uc(CC) {
       let {
-        subquests: pU,
-        showDescriptions: aU = !1
-      } = UU;
-      return (0, ic.jsx)("ul", {
+        subquests: FC,
+        showDescriptions: zC = !1
+      } = CC;
+      return (0, Bw.jsx)("ul", {
         className: "SkyblockQuestChecklist",
-        children: pU.map((UU => {
-          const pU = aU && "completed" === UU.status,
-            EU = (0, ic.jsxs)("li", {
-              className: lc()("SkyblockQuestStep", UU.status, {
-                JustFinished: UU.justFinished,
-                JustUnlocked: UU.justUnlocked
+        children: FC.map((CC => {
+          const FC = zC && "completed" === CC.status,
+            IC = (0, Bw.jsxs)("li", {
+              className: aw()("SkyblockQuestStep", CC.status, {
+                JustFinished: CC.justFinished,
+                JustUnlocked: CC.justUnlocked
               }),
-              tabIndex: pU ? 0 : void 0,
-              children: [null !== UU.iconItem && (0, ic.jsx)(bX, {
-                item: UU.iconItem
-              }), null === UU.iconItem && (0, ic.jsx)("span", {
+              tabIndex: FC ? 0 : void 0,
+              children: [null !== CC.iconItem && (0, Bw.jsx)(Jc, {
+                item: CC.iconItem
+              }), null === CC.iconItem && (0, Bw.jsx)("span", {
                 className: "SkyblockQuestStepMark",
                 "aria-hidden": "true",
-                children: "completed" === UU.status ? "\u2713" : "skipped" === UU.status ? "\u2212" : "\u25cb"
-              }), (0, ic.jsxs)("span", {
+                children: "completed" === CC.status ? "\u2713" : "skipped" === CC.status ? "\u2212" : "\u25cb"
+              }), (0, Bw.jsxs)("span", {
                 className: "SkyblockQuestStepBody",
-                children: [(0, ic.jsx)("strong", {
-                  children: (0, ic.jsx)(KX.e, {
-                    text: UU.name
+                children: [(0, Bw.jsx)("strong", {
+                  children: (0, Bw.jsx)(ic.c, {
+                    text: CC.name
                   })
-                }), aU && !pU && (0, ic.jsx)("span", {
-                  children: (0, ic.jsx)(KX.e, {
-                    text: UU.description
+                }), zC && !FC && (0, Bw.jsx)("span", {
+                  children: (0, Bw.jsx)(ic.c, {
+                    text: CC.description
                   })
-                }), null !== UU.barPercent && (0, ic.jsx)(CX, {
-                  name: UU.name,
-                  percent: UU.barPercent,
-                  progress: UU.progress
-                }), null === UU.barPercent && !pU && (0, ic.jsx)("span", {
+                }), null !== CC.barPercent && (0, Bw.jsx)(fc, {
+                  name: CC.name,
+                  percent: CC.barPercent,
+                  progress: CC.progress
+                }), null === CC.barPercent && !FC && (0, Bw.jsx)("span", {
                   className: "SkyblockQuestStepStatus",
-                  children: UU.statusLabel
+                  children: CC.statusLabel
                 })]
               })]
-            }, UU.id);
-          return pU ? (0, ic.jsx)(MX.g, {
+            }, CC.id);
+          return FC ? (0, Bw.jsx)(Nc.g, {
             delayShow: 200,
-            tooltipInner: (0, ic.jsxs)("div", {
+            tooltipInner: (0, Bw.jsxs)("div", {
               className: "SkyblockQuestStepTooltip",
-              children: [(0, ic.jsx)("span", {
-                children: (0, ic.jsx)(KX.e, {
-                  text: UU.description
+              children: [(0, Bw.jsx)("span", {
+                children: (0, Bw.jsx)(ic.c, {
+                  text: CC.description
                 })
-              }), (0, ic.jsx)("strong", {
-                children: UU.statusLabel
+              }), (0, Bw.jsx)("strong", {
+                children: CC.statusLabel
               })]
             }),
-            children: EU
-          }, UU.id) : EU
+            children: IC
+          }, CC.id) : IC
         }))
       })
     }
 
-    function TX(UU) {
+    function Sc(CC) {
       let {
-        quest: pU,
-        select: aU
-      } = UU;
+        quest: FC,
+        select: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)(), cU = pU.focusStep;
-      return (0, ic.jsxs)(pX.c, {
-        className: lc()("SkyblockQuestCard", {
-          Selected: pU.selected,
-          Tracked: pU.tracked
+        t: IC
+      } = (0, Ew.D)(), wC = FC.focusStep;
+      return (0, Bw.jsxs)(Fc.h, {
+        className: aw()("SkyblockQuestCard", {
+          Selected: FC.selected,
+          Tracked: FC.tracked
         }),
         onClick: () => {
-          aU(pU.id)
+          zC(FC.id)
         },
-        children: [(0, ic.jsxs)("div", {
+        children: [(0, Bw.jsxs)("div", {
           className: "SkyblockQuestCardTitle",
-          children: [(0, ic.jsx)("strong", {
-            children: (0, ic.jsx)(KX.e, {
-              text: pU.name
+          children: [(0, Bw.jsx)("strong", {
+            children: (0, Bw.jsx)(ic.c, {
+              text: FC.name
             })
-          }), pU.tracked && (0, ic.jsx)("span", {
+          }), FC.tracked && (0, Bw.jsx)("span", {
             className: "SkyblockQuestTrackingBadge",
-            children: EU("skyblockGame:currentQuest")
+            children: IC("skyblockGame:currentQuest")
           })]
-        }), cU && (0, ic.jsxs)("div", {
+        }), wC && (0, Bw.jsxs)("div", {
           className: "SkyblockQuestCardStep",
-          children: [null !== cU.iconItem && (0, ic.jsx)(bX, {
-            item: cU.iconItem
-          }), (0, ic.jsx)(CX, {
-            name: cU.name,
-            percent: cU.barPercent,
-            progress: cU.progress
+          children: [null !== wC.iconItem && (0, Bw.jsx)(Jc, {
+            item: wC.iconItem
+          }), (0, Bw.jsx)(fc, {
+            name: wC.name,
+            percent: wC.barPercent,
+            progress: wC.progress
           })]
-        }), (0, ic.jsx)("span", {
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockQuestProgress",
-          children: pU.progress
+          children: FC.progress
         })]
       })
     }
 
-    function fX(UU) {
+    function Pc(CC) {
       let {
-        controller: pU,
-        surface: aU
-      } = UU;
-      const EU = (0, Bc.e)(Ha, pU.getSnapshot()),
+        controller: FC,
+        surface: zC
+      } = CC;
+      const IC = (0, Qw.g)(gz, FC.getSnapshot()),
         {
-          t: cU
-        } = (0, zc.J)(),
-        XU = EX();
-      return EU.enabled ? (0, ic.jsxs)(ic.Fragment, {
-        children: ["hud" === aU && (0, ic.jsx)(ic.Fragment, {
-          children: EU.tracked && (0, ic.jsx)("div", {
+          t: wC
+        } = (0, Ew.D)(),
+        cC = Ic();
+      return IC.enabled ? (0, Bw.jsxs)(Bw.Fragment, {
+        children: ["hud" === zC && (0, Bw.jsx)(Bw.Fragment, {
+          children: IC.tracked && (0, Bw.jsx)("div", {
             className: "SkyblockQuestTracker",
-            style: da,
-            children: (0, ic.jsxs)("div", {
+            style: cz,
+            children: (0, Bw.jsxs)("div", {
               className: "SkyblockQuestTrackerBody",
-              children: [EU.trackedStepPulse > 0 && (0, ic.jsx)("span", {
+              children: [IC.trackedStepPulse > 0 && (0, Bw.jsx)("span", {
                 className: "SkyblockQuestTrackerPulse",
                 "aria-hidden": "true"
-              }, EU.trackedStepPulse), (0, ic.jsx)("span", {
+              }, IC.trackedStepPulse), (0, Bw.jsx)("span", {
                 className: "SkyblockQuestEyebrow",
-                children: cU("skyblockGame:currentQuest")
-              }), (0, ic.jsxs)("span", {
+                children: wC("skyblockGame:currentQuest")
+              }), (0, Bw.jsxs)("span", {
                 className: "SkyblockQuestTrackerTitle",
-                children: [(0, ic.jsx)("strong", {
-                  children: (0, ic.jsx)(KX.e, {
-                    text: EU.tracked.name
+                children: [(0, Bw.jsx)("strong", {
+                  children: (0, Bw.jsx)(ic.c, {
+                    text: IC.tracked.name
                   })
-                }), null !== EU.tracked.clock && (0, ic.jsx)("span", {
+                }), null !== IC.tracked.clock && (0, Bw.jsx)("span", {
                   className: "SkyblockQuestClock",
-                  children: EU.tracked.clock
+                  children: IC.tracked.clock
                 })]
-              }), (0, ic.jsx)(rX, {
-                subquests: EU.tracked.subquests
+              }), (0, Bw.jsx)(Uc, {
+                subquests: IC.tracked.subquests
               })]
             })
           })
-        }), "menu" === aU && (0, ic.jsx)(UX.e, {
-          show: EU.open,
-          close: pU.dismiss,
+        }), "menu" === zC && (0, Bw.jsx)(Cc.e, {
+          show: IC.open,
+          close: FC.dismiss,
           togglePointerLock: !1,
           className: "SkyblockSkillsOverlay",
-          children: (0, ic.jsxs)("section", {
+          children: (0, Bw.jsxs)("section", {
             className: "SkyblockSkillsPanel SkyblockQuestsPanel",
             role: "dialog",
             "aria-modal": "true",
             "aria-labelledby": "skyblockQuestsTitle",
             tabIndex: -1,
-            ref: XU,
-            onKeyDown: aX,
-            children: [(0, ic.jsxs)("header", {
+            ref: cC,
+            onKeyDown: zc,
+            children: [(0, Bw.jsxs)("header", {
               className: "SkyblockSkillsHeader",
-              children: [(0, ic.jsx)("div", {
-                children: (0, ic.jsx)("h2", {
+              children: [(0, Bw.jsx)("div", {
+                children: (0, Bw.jsx)("h2", {
                   id: "skyblockQuestsTitle",
-                  children: cU("skyblockGame:quests")
+                  children: wC("skyblockGame:quests")
                 })
-              }), (0, ic.jsx)(pX.f, {
+              }), (0, Bw.jsx)(Fc.m, {
                 padIgnore: !0,
-                onClick: pU.dismiss
+                onClick: FC.dismiss
               })]
-            }), (0, ic.jsxs)("div", {
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockSkillsBody SkyblockQuestsBody",
-              children: [(0, ic.jsxs)("div", {
+              children: [(0, Bw.jsxs)("div", {
                 className: "SkyblockQuestList",
-                children: [(0, ic.jsx)("h3", {
-                  children: cU("skyblockGame:current")
-                }), 0 === EU.active.length && (0, ic.jsx)("p", {
+                children: [(0, Bw.jsx)("h3", {
+                  children: wC("skyblockGame:current")
+                }), 0 === IC.active.length && (0, Bw.jsx)("p", {
                   className: "SkyblockQuestEmpty",
-                  children: cU("skyblockGame:noActiveQuests")
-                }), EU.active.map((UU => (0, ic.jsx)(TX, {
-                  quest: UU,
-                  select: pU.select
-                }, UU.id))), (0, ic.jsx)("h3", {
-                  children: (0, ic.jsxs)("button", {
+                  children: wC("skyblockGame:noActiveQuests")
+                }), IC.active.map((CC => (0, Bw.jsx)(Sc, {
+                  quest: CC,
+                  select: FC.select
+                }, CC.id))), (0, Bw.jsx)("h3", {
+                  children: (0, Bw.jsxs)("button", {
                     type: "button",
-                    className: lc()("SkyblockQuestSectionToggle", {
-                      Expanded: EU.completedExpanded
+                    className: aw()("SkyblockQuestSectionToggle", {
+                      Expanded: IC.completedExpanded
                     }),
-                    "aria-expanded": EU.completedExpanded,
-                    onClick: pU.toggleCompleted,
-                    children: [(0, ic.jsx)("span", {
+                    "aria-expanded": IC.completedExpanded,
+                    onClick: FC.toggleCompleted,
+                    children: [(0, Bw.jsx)("span", {
                       className: "SkyblockQuestSectionCaret",
                       "aria-hidden": "true"
-                    }), cU("skyblockGame:completed"), (0, ic.jsx)("span", {
+                    }), wC("skyblockGame:completed"), (0, Bw.jsx)("span", {
                       className: "SkyblockQuestSectionCount",
-                      children: EU.completed.length
+                      children: IC.completed.length
                     })]
                   })
-                }), EU.completedExpanded && 0 === EU.completed.length && (0, ic.jsx)("p", {
+                }), IC.completedExpanded && 0 === IC.completed.length && (0, Bw.jsx)("p", {
                   className: "SkyblockQuestEmpty",
-                  children: cU("skyblockGame:noCompletedQuests")
-                }), EU.completedExpanded && EU.completed.map((UU => (0, ic.jsx)(TX, {
-                  quest: UU,
-                  select: pU.select
-                }, UU.id)))]
-              }), EU.detail && (0, ic.jsxs)("div", {
+                  children: wC("skyblockGame:noCompletedQuests")
+                }), IC.completedExpanded && IC.completed.map((CC => (0, Bw.jsx)(Sc, {
+                  quest: CC,
+                  select: FC.select
+                }, CC.id)))]
+              }), IC.detail && (0, Bw.jsxs)("div", {
                 className: "SkyblockQuestDetail",
-                children: [EU.detail.completed && (0, ic.jsx)("span", {
+                children: [IC.detail.completed && (0, Bw.jsx)("span", {
                   className: "SkyblockQuestEyebrow",
-                  children: cU("skyblockGame:completedQuest")
-                }), (0, ic.jsx)("h3", {
-                  children: (0, ic.jsx)(KX.e, {
-                    text: EU.detail.name
+                  children: wC("skyblockGame:completedQuest")
+                }), (0, Bw.jsx)("h3", {
+                  children: (0, Bw.jsx)(ic.c, {
+                    text: IC.detail.name
                   })
-                }), (0, ic.jsx)("p", {
+                }), (0, Bw.jsx)("p", {
                   className: "SkyblockQuestDescription",
-                  children: (0, ic.jsx)(KX.e, {
-                    text: EU.detail.description
+                  children: (0, Bw.jsx)(ic.c, {
+                    text: IC.detail.description
                   })
-                }), (0, ic.jsxs)("p", {
+                }), (0, Bw.jsxs)("p", {
                   className: "SkyblockQuestProgress",
-                  children: [EU.detail.progress, null !== EU.detail.clock && (0, ic.jsx)("span", {
+                  children: [IC.detail.progress, null !== IC.detail.clock && (0, Bw.jsx)("span", {
                     className: "SkyblockQuestClock",
-                    children: EU.detail.clock
+                    children: IC.detail.clock
                   })]
-                }), (0, ic.jsx)(rX, {
-                  subquests: EU.detail.subquests,
+                }), (0, Bw.jsx)(Uc, {
+                  subquests: IC.detail.subquests,
                   showDescriptions: !0
-                }), EU.detail.tracked && (0, ic.jsx)("p", {
+                }), IC.detail.tracked && (0, Bw.jsx)("p", {
                   className: "SkyblockQuestTrackingStatus",
-                  children: EU.detail.trackLabel
-                }), !EU.detail.completed && !EU.detail.tracked && (0, ic.jsx)(pX.j, {
-                  onClick: pU.trackSelected,
-                  disabled: !EU.detail.canTrack,
-                  children: EU.detail.trackLabel
-                }), EU.detail.canViewDialogue && (0, ic.jsx)(pX.c, {
+                  children: IC.detail.trackLabel
+                }), !IC.detail.completed && !IC.detail.tracked && (0, Bw.jsx)(Fc.q, {
+                  onClick: FC.trackSelected,
+                  disabled: !IC.detail.canTrack,
+                  children: IC.detail.trackLabel
+                }), IC.detail.canViewDialogue && (0, Bw.jsx)(Fc.h, {
                   className: "SkyblockQuestViewDialogue",
-                  onClick: pU.viewDialogue,
-                  children: cU("skyblockDialogue:viewDialogue")
+                  onClick: FC.viewDialogue,
+                  children: wC("skyblockDialogue:viewDialogue")
                 })]
               })]
             })]
@@ -5909,35 +5909,35 @@ export const modules = {
         })]
       }) : null
     }
-    var WX = aU(1932),
-      qX = aU(1882);
+    var Wc = zC(1918),
+      Vc = zC(1858);
 
-    function lX(UU, pU, aU, EU, cU) {
-      const XU = UU => "linear" === cU ? UU : {
-          Kc: cU,
-          point: UU
+    function ac(CC, FC, zC, IC, wC) {
+      const cC = CC => "linear" === wC ? CC : {
+          iw: wC,
+          point: CC
         },
-        dU = {};
-      for (const [HU, sU] of EU)
-        for (const [pU, aU] of Object.entries(UU(HU, sU, XU))) dU[pU] ??= {
+        gC = {};
+      for (const [yC, kC] of IC)
+        for (const [FC, zC] of Object.entries(CC(yC, kC, cC))) gC[FC] ??= {
           timeline: []
-        }, dU[pU].timeline.push(aU);
+        }, gC[FC].timeline.push(zC);
       return {
-        Dc: pU,
-        loop: aU,
-        Ac: dU
+        Gw: FC,
+        loop: zC,
+        nw: gC
       }
     }
-    const RX = .547,
-      FX = .022,
-      PX = {
+    const Hc = .547,
+      Rc = .022,
+      Oc = {
         drop: -.03,
         torso: -.28,
         nod: -.4,
         arms: -2.85,
         spread: .18
       },
-      IX = {
+      bc = {
         drop: .22,
         torso: .7,
         nod: -.25,
@@ -5946,169 +5946,169 @@ export const modules = {
         spread: .12
       };
 
-    function ZX(UU, pU, aU) {
+    function xc(CC, FC, zC) {
       const {
-        drop: EU = 0,
-        shift: cU = 0,
-        torso: XU = 0,
-        nod: dU = 0,
-        tilt: HU = 0,
-        legs: sU = [0, 0],
-        arms: hU = 0,
-        spread: DU = 0
-      } = pU, vU = RX * Math.cos(XU) - FX * Math.sin(XU), AU = RX * Math.sin(XU) + FX * Math.cos(XU), nU = aU([0, -EU, cU]);
+        drop: IC = 0,
+        shift: wC = 0,
+        torso: cC = 0,
+        nod: gC = 0,
+        tilt: yC = 0,
+        legs: kC = [0, 0],
+        arms: GC = 0,
+        spread: vC = 0
+      } = FC, pC = Hc * Math.cos(cC) - Rc * Math.sin(cC), nC = Hc * Math.sin(cC) + Rc * Math.cos(cC), MC = zC([0, -IC, wC]);
       return {
         LowerBody: {
-          timeFraction: UU,
-          position: nU,
-          rotation: aU([0, 0, 0])
+          timeFraction: CC,
+          position: MC,
+          rotation: zC([0, 0, 0])
         },
         UpperBody: {
-          timeFraction: UU,
-          position: nU,
-          rotation: aU([XU, 0, HU])
+          timeFraction: CC,
+          position: MC,
+          rotation: zC([cC, 0, yC])
         },
         HeadMesh: {
-          timeFraction: UU,
-          position: aU([0, vU - RX - EU, AU - FX + cU]),
-          rotation: aU([XU + dU, 0, HU])
+          timeFraction: CC,
+          position: zC([0, pC - Hc - IC, nC - Rc + wC]),
+          rotation: zC([cC + gC, 0, yC])
         },
         LegLeftMesh: {
-          timeFraction: UU,
-          rotation: aU([sU[0], 0, 0])
+          timeFraction: CC,
+          rotation: zC([kC[0], 0, 0])
         },
         LegRightMesh: {
-          timeFraction: UU,
-          rotation: aU([sU[1], 0, 0])
+          timeFraction: CC,
+          rotation: zC([kC[1], 0, 0])
         },
         ArmLeftMesh: {
-          timeFraction: UU,
-          rotation: aU([hU, 0, DU])
+          timeFraction: CC,
+          rotation: zC([GC, 0, vC])
         },
         ArmRightMesh: {
-          timeFraction: UU,
-          rotation: aU([hU, 0, -DU])
+          timeFraction: CC,
+          rotation: zC([GC, 0, -vC])
         }
       }
     }
 
-    function xX(UU, pU, aU) {
-      return lX(ZX, UU, pU, aU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+    function Zc(CC, FC, zC) {
+      return ac(xc, CC, FC, zC, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
     }
 
-    function zX(UU) {
-      return "number" === typeof UU ? [UU, UU] : UU
+    function Ec(CC) {
+      return "number" === typeof CC ? [CC, CC] : CC
     }
 
-    function BX(UU, pU, aU) {
+    function Qc(CC, FC, zC) {
       const {
-        rise: EU = 0,
-        shift: cU = 0,
-        torso: XU = 0,
-        twist: dU = 0,
-        tilt: HU = 0,
-        nod: sU = 0,
-        cock: hU = 0,
-        arms: DU = 0,
-        spread: vU = 0
-      } = pU, [AU, nU] = zX(DU), [MU, KU] = zX(vU);
+        rise: IC = 0,
+        shift: wC = 0,
+        torso: cC = 0,
+        twist: gC = 0,
+        tilt: yC = 0,
+        nod: kC = 0,
+        cock: GC = 0,
+        arms: vC = 0,
+        spread: pC = 0
+      } = FC, [nC, MC] = Ec(vC), [NC, iC] = Ec(pC);
       return {
         TorsoNode: {
-          timeFraction: UU,
-          position: aU([0, EU, cU]),
-          rotation: aU([XU, dU, HU])
+          timeFraction: CC,
+          position: zC([0, IC, wC]),
+          rotation: zC([cC, gC, yC])
         },
         HeadMesh: {
-          timeFraction: UU,
-          rotation: aU([sU, 0, hU])
+          timeFraction: CC,
+          rotation: zC([kC, 0, GC])
         },
         ArmLeftMesh: {
-          timeFraction: UU,
-          rotation: aU([AU, 0, MU])
+          timeFraction: CC,
+          rotation: zC([nC, 0, NC])
         },
         ArmRightMesh: {
-          timeFraction: UU,
-          rotation: aU([nU, 0, -KU])
+          timeFraction: CC,
+          rotation: zC([MC, 0, -iC])
         }
       }
     }
-    const uX = [1.0625, -1, 0];
+    const Dc = [1.0625, -1, 0];
 
-    function YX(UU) {
-      return "number" === typeof UU ? [UU, UU] : UU
+    function uc(CC) {
+      return "number" === typeof CC ? [CC, CC] : CC
     }
 
-    function NX(UU, pU) {
-      const [aU, EU, cU] = [-uX[0], uX[1], -uX[2]], XU = aU * Math.cos(pU) - EU * Math.sin(pU), dU = aU * Math.sin(pU) + EU * Math.cos(pU);
-      return [XU - aU, -(dU * Math.cos(UU) - cU * Math.sin(UU) - EU), dU * Math.sin(UU) + cU * Math.cos(UU) - cU]
+    function qc(CC, FC) {
+      const [zC, IC, wC] = [-Dc[0], Dc[1], -Dc[2]], cC = zC * Math.cos(FC) - IC * Math.sin(FC), gC = zC * Math.sin(FC) + IC * Math.cos(FC);
+      return [cC - zC, -(gC * Math.cos(CC) - wC * Math.sin(CC) - IC), gC * Math.sin(CC) + wC * Math.cos(CC) - wC]
     }
 
-    function LX(UU, pU, aU) {
+    function dc(CC, FC, zC) {
       const {
-        drop: EU = 0,
-        shift: cU = 0,
-        torso: XU = 0,
-        tilt: dU = 0,
-        nod: HU = 0,
-        cock: sU = 0,
-        legs: hU = [0, 0],
-        arms: DU = 0,
-        spread: vU = 0
-      } = pU, [AU, nU] = YX(DU), [MU, KU] = YX(vU), VU = -XU, bU = -dU, [CU, rU, TU] = NX(VU, bU), fU = aU([0, -EU, cU]);
+        drop: IC = 0,
+        shift: wC = 0,
+        torso: cC = 0,
+        tilt: gC = 0,
+        nod: yC = 0,
+        cock: kC = 0,
+        legs: GC = [0, 0],
+        arms: vC = 0,
+        spread: pC = 0
+      } = FC, [nC, MC] = uc(vC), [NC, iC] = uc(pC), tC = -cC, JC = -gC, [fC, UC, SC] = qc(tC, JC), PC = zC([0, -IC, wC]);
       return {
         TorsoNode: {
-          timeFraction: UU,
-          position: aU([CU, rU - EU, TU + cU]),
-          rotation: aU([VU, 0, bU])
+          timeFraction: CC,
+          position: zC([fC, UC - IC, SC + wC]),
+          rotation: zC([tC, 0, JC])
         },
         HeadMesh: {
-          timeFraction: UU,
-          rotation: aU([-HU, 0, -sU])
+          timeFraction: CC,
+          rotation: zC([-yC, 0, -kC])
         },
         ArmLeftMesh: {
-          timeFraction: UU,
-          rotation: aU([-AU, 0, -MU])
+          timeFraction: CC,
+          rotation: zC([-nC, 0, -NC])
         },
         ArmRightMesh: {
-          timeFraction: UU,
-          rotation: aU([-nU, 0, KU])
+          timeFraction: CC,
+          rotation: zC([-MC, 0, iC])
         },
         LegLeftMesh: {
-          timeFraction: UU,
-          position: fU,
-          rotation: aU([-hU[0], 0, 0])
+          timeFraction: CC,
+          position: PC,
+          rotation: zC([-GC[0], 0, 0])
         },
         LegRightMesh: {
-          timeFraction: UU,
-          position: fU,
-          rotation: aU([-hU[1], 0, 0])
+          timeFraction: CC,
+          position: PC,
+          rotation: zC([-GC[1], 0, 0])
         }
       }
     }
-    var GX = aU(43191),
-      SX = aU(66832),
-      iX = aU(43185);
+    var hc = zC(42926),
+      Tc = zC(66167),
+      Bc = zC(42922);
 
-    function jX(UU, pU, aU) {
-      var EU, cU;
-      const XU = function() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          return UU + ((arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0) - UU) * aU
+    function Xc(CC, FC, zC) {
+      var IC, wC;
+      const cC = function() {
+          let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          return CC + ((arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0) - CC) * zC
         },
-        [dU, HU] = null !== (EU = UU.legs) && void 0 !== EU ? EU : [0, 0],
-        [sU, hU] = null !== (cU = pU.legs) && void 0 !== cU ? cU : [0, 0];
+        [gC, yC] = null !== (IC = CC.legs) && void 0 !== IC ? IC : [0, 0],
+        [kC, GC] = null !== (wC = FC.legs) && void 0 !== wC ? wC : [0, 0];
       return {
-        drop: XU(UU.drop, pU.drop),
-        shift: XU(UU.shift, pU.shift),
-        torso: XU(UU.torso, pU.torso),
-        nod: XU(UU.nod, pU.nod),
-        tilt: XU(UU.tilt, pU.tilt),
-        legs: [XU(dU, sU), XU(HU, hU)],
-        arms: XU(UU.arms, pU.arms),
-        spread: XU(UU.spread, pU.spread)
+        drop: cC(CC.drop, FC.drop),
+        shift: cC(CC.shift, FC.shift),
+        torso: cC(CC.torso, FC.torso),
+        nod: cC(CC.nod, FC.nod),
+        tilt: cC(CC.tilt, FC.tilt),
+        legs: [cC(gC, kC), cC(yC, GC)],
+        arms: cC(CC.arms, FC.arms),
+        spread: cC(CC.spread, FC.spread)
       }
     }
-    const eX = {
+    const mc = {
         drop: .1,
         torso: .22,
         nod: -.32,
@@ -6116,44 +6116,44 @@ export const modules = {
         arms: -.75,
         spread: .32
       },
-      QX = xX(4400, !0, [
-        [0, eX],
+      Lc = Zc(4400, !0, [
+        [0, mc],
         [.16, {
-          ...eX,
+          ...mc,
           drop: .06,
           torso: .16,
           arms: -.85
         }],
-        [.3, eX],
+        [.3, mc],
         [.44, {
-          ...eX,
+          ...mc,
           drop: .06,
           torso: .16,
           arms: -.85
         }],
-        [.56, jX(eX, PX, .7)],
-        [.66, jX(eX, PX, .78)],
-        [.74, jX(eX, IX, .65)],
+        [.56, Xc(mc, Oc, .7)],
+        [.66, Xc(mc, Oc, .78)],
+        [.74, Xc(mc, bc, .65)],
         [.86, {
-          ...eX,
+          ...mc,
           drop: .14
         }],
-        [1, eX]
+        [1, mc]
       ], "catmull-rom-spline"),
-      tX = {
-        ...eX,
+      lc = {
+        ...mc,
         drop: .14,
         torso: .3,
         spread: .4
       },
-      JX = {
+      ec = {
         rise: .15,
         torso: .15,
         nod: -.25,
         arms: -.6,
         spread: .35
       },
-      yX = {
+      sc = {
         drop: .06,
         torso: .18,
         nod: -.25,
@@ -6161,62 +6161,62 @@ export const modules = {
         arms: -.45,
         spread: .45
       },
-      kX = {
-        caveGolem: QX,
-        magmaGolem: xX(3600, !0, [
-          [0, tX],
+      jc = {
+        caveGolem: Lc,
+        magmaGolem: Zc(3600, !0, [
+          [0, lc],
           [.12, {
-            ...tX,
+            ...lc,
             tilt: .08,
             drop: .11
           }],
           [.26, {
-            ...tX,
+            ...lc,
             tilt: -.08
           }],
           [.4, {
-            ...tX,
+            ...lc,
             tilt: .06,
             drop: .11
           }],
-          [.52, jX(tX, PX, .9)],
-          [.62, jX(tX, IX, .8)],
-          [.7, jX(tX, IX, .45)],
-          [.78, jX(tX, IX, .85)],
+          [.52, Xc(lc, Oc, .9)],
+          [.62, Xc(lc, bc, .8)],
+          [.7, Xc(lc, bc, .45)],
+          [.78, Xc(lc, bc, .85)],
           [.9, {
-            ...tX,
+            ...lc,
             drop: .17
           }],
-          [1, tX]
+          [1, lc]
         ], "catmull-rom-spline"),
-        frostWraith: function(UU, pU, aU) {
-          return lX(BX, UU, pU, aU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+        frostWraith: function(CC, FC, zC) {
+          return ac(Qc, CC, FC, zC, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
         }(4800, !0, [
-          [0, JX],
+          [0, ec],
           [.14, {
-            ...JX,
+            ...ec,
             rise: .25,
             tilt: .06
           }],
           [.28, {
-            ...JX,
+            ...ec,
             rise: .12,
             tilt: -.04
           }],
           [.42, {
-            ...JX,
+            ...ec,
             rise: .24,
             tilt: .04
           }],
           [.54, {
-            ...JX,
+            ...ec,
             rise: .22,
             twist: .2,
             arms: [-.3, -1.6],
             spread: [.4, .05]
           }],
           [.64, {
-            ...JX,
+            ...ec,
             rise: .26,
             twist: .2,
             torso: .05,
@@ -6224,7 +6224,7 @@ export const modules = {
             spread: [.4, .05]
           }],
           [.72, {
-            ...JX,
+            ...ec,
             rise: .1,
             twist: .22,
             torso: .35,
@@ -6233,26 +6233,26 @@ export const modules = {
             spread: [.4, -.05]
           }],
           [.86, {
-            ...JX,
+            ...ec,
             rise: .16,
             tilt: -.04
           }],
-          [1, JX]
+          [1, ec]
         ], "catmull-rom-spline"),
-        tikiTerror: function(UU, pU, aU) {
-          return lX(LX, UU, pU, aU, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
+        tikiTerror: function(CC, FC, zC) {
+          return ac(dc, CC, FC, zC, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "linear")
         }(4400, !0, [
-          [0, yX],
+          [0, sc],
           [.16, {
-            ...yX,
+            ...sc,
             drop: .02,
             torso: .12,
             arms: -.55,
             spread: .52
           }],
-          [.3, yX],
+          [.3, sc],
           [.44, {
-            ...yX,
+            ...sc,
             drop: .02,
             torso: .12,
             arms: -.55,
@@ -6285,273 +6285,273 @@ export const modules = {
             spread: 1.1
           }],
           [.86, {
-            ...yX,
+            ...sc,
             drop: .1
           }],
-          [1, yX]
+          [1, sc]
         ], "catmull-rom-spline")
       },
-      oX = {
+      Kc = {
         golem: "caveGolem",
         wraith: "frostWraith",
         tiki: "tikiTerror"
       },
-      gX = {
+      Yc = {
         "Cave Golem": "caveGolem",
         "Magma Golem": "magmaGolem"
       },
-      mX = Object.fromEntries(Object.entries(kX).map((UU => {
-        let [pU, aU] = UU;
-        return [pU, (0, iX.e)((0, GX.d)(aU), pU)]
+      rc = Object.fromEntries(Object.entries(jc).map((CC => {
+        let [FC, zC] = CC;
+        return [FC, (0, Bc.e)((0, hc.b)(zC), FC)]
       })));
 
-    function wX(UU) {
-      var pU;
-      const aU = (0, SX.d)(UU).poseRig;
-      return null !== (pU = gX[UU]) && void 0 !== pU ? pU : void 0 === aU ? null : oX[aU]
+    function Ac(CC) {
+      var FC;
+      const zC = (0, Tc.b)(CC).poseRig;
+      return null !== (FC = Yc[CC]) && void 0 !== FC ? FC : void 0 === zC ? null : Kc[zC]
     }
 
-    function OX(UU) {
-      const pU = wX(UU);
-      return null === pU ? null : mX[pU]
+    function oc(CC) {
+      const FC = Ac(CC);
+      return null === FC ? null : rc[FC]
     }
 
-    function Ud(UU) {
+    function Cg(CC) {
       return {
-        "--difficulty-colour": UU
+        "--difficulty-colour": CC
       }
     }
-    const pd = (0, IU.lazy)((() => (0, qX.c)(aU.e(297).then((() => aU(69410))), (UU => UU.MobPreview))));
+    const Fg = (0, bC.lazy)((() => (0, Vc.b)(zC.e(297).then((() => zC(68679))), (CC => CC.MobPreview))));
 
-    function Ed(UU) {
-      var pU, aU, EU;
+    function zg(CC) {
+      var FC, zC, IC;
       let {
-        picker: cU,
-        controller: XU
-      } = UU;
+        picker: wC,
+        controller: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, zc.J)(), HU = EX(), {
-        page: sU
-      } = cU;
-      return (0, ic.jsxs)("section", {
+        t: gC
+      } = (0, Ew.D)(), yC = Ic(), {
+        page: kC
+      } = wC;
+      return (0, Bw.jsxs)("section", {
         className: "SkyblockSkillsPanel SkyblockBossPicker",
         role: "dialog",
         "aria-modal": "true",
         "aria-labelledby": "skyblockBossPickerTitle",
         tabIndex: -1,
-        ref: HU,
-        onKeyDown: UU => {
-          "ArrowLeft" === UU.key ? (UU.preventDefault(), UU.stopPropagation(), XU.previous()) : "ArrowRight" === UU.key ? (UU.preventDefault(), UU.stopPropagation(), XU.next()) : aX(UU)
+        ref: yC,
+        onKeyDown: CC => {
+          "ArrowLeft" === CC.key ? (CC.preventDefault(), CC.stopPropagation(), cC.previous()) : "ArrowRight" === CC.key ? (CC.preventDefault(), CC.stopPropagation(), cC.next()) : zc(CC)
         },
-        style: Ud(sU.colour),
-        children: [(0, ic.jsxs)("header", {
+        style: Cg(kC.colour),
+        children: [(0, Bw.jsxs)("header", {
           className: "SkyblockSkillsHeader",
-          children: [(0, ic.jsx)("h2", {
+          children: [(0, Bw.jsx)("h2", {
             id: "skyblockBossPickerTitle",
-            children: cU.dungeonName
-          }), (0, ic.jsx)(pX.f, {
+            children: wC.dungeonName
+          }), (0, Bw.jsx)(Fc.m, {
             padIgnore: !0,
-            onClick: XU.dismiss
+            onClick: cC.dismiss
           })]
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockBossPickerBody",
-          children: [(0, ic.jsxs)("div", {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockBossPickerStage",
-            children: [(0, ic.jsx)(pX.c, {
+            children: [(0, Bw.jsx)(Fc.h, {
               className: "SkyblockBossPickerTurn Previous",
-              disabled: !cU.canPrevious,
-              onClick: XU.previous,
-              children: (0, ic.jsx)("span", {
+              disabled: !wC.canPrevious,
+              onClick: cC.previous,
+              children: (0, Bw.jsx)("span", {
                 className: "SkyblockBossPickerChevron",
-                children: (0, ic.jsx)(WX.d, {
+                children: (0, Bw.jsx)(Wc.d, {
                   name: "angle-up"
                 })
               })
-            }), (0, ic.jsxs)("div", {
-              className: lc()("SkyblockBossPickerBoss", {
-                Locked: !sU.unlocked
+            }), (0, Bw.jsxs)("div", {
+              className: aw()("SkyblockBossPickerBoss", {
+                Locked: !kC.unlocked
               }),
-              children: [null !== sU.bossMobType && (0, ic.jsx)(IU.Suspense, {
-                fallback: (0, ic.jsx)("div", {
+              children: [null !== kC.bossMobType && (0, Bw.jsx)(bC.Suspense, {
+                fallback: (0, Bw.jsx)("div", {
                   className: "SkyblockBossPickerModel"
                 }),
-                children: (0, ic.jsx)(pd, {
+                children: (0, Bw.jsx)(Fg, {
                   className: "SkyblockBossPickerModel",
-                  mobType: sU.bossMobType,
-                  variation: sU.bossMobVariation,
-                  animation: null !== (pU = OX(sU.bossMobType)) && void 0 !== pU ? pU : void 0
+                  mobType: kC.bossMobType,
+                  variation: kC.bossMobVariation,
+                  animation: null !== (FC = oc(kC.bossMobType)) && void 0 !== FC ? FC : void 0
                 })
-              }), null === sU.bossMobType && (0, ic.jsx)("div", {
+              }), null === kC.bossMobType && (0, Bw.jsx)("div", {
                 className: "SkyblockBossPickerModel SkyblockBossPickerUnknown",
                 "aria-hidden": "true",
                 children: "?"
               })]
-            }), (0, ic.jsx)(pX.c, {
+            }), (0, Bw.jsx)(Fc.h, {
               className: "SkyblockBossPickerTurn Next",
-              disabled: !cU.canNext,
-              onClick: XU.next,
-              children: (0, ic.jsx)("span", {
+              disabled: !wC.canNext,
+              onClick: cC.next,
+              children: (0, Bw.jsx)("span", {
                 className: "SkyblockBossPickerChevron",
-                children: (0, ic.jsx)(WX.d, {
+                children: (0, Bw.jsx)(Wc.d, {
                   name: "angle-up"
                 })
               })
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockBossPickerCaption",
-            children: [(0, ic.jsxs)("span", {
+            children: [(0, Bw.jsxs)("span", {
               className: "SkyblockBossPickerDifficulty",
-              children: [sU.beaten && (0, ic.jsx)("span", {
+              children: [kC.beaten && (0, Bw.jsx)("span", {
                 "aria-hidden": "true",
                 children: "\u2713 "
-              }), sU.label]
-            }), (0, ic.jsx)("strong", {
+              }), kC.label]
+            }), (0, Bw.jsx)("strong", {
               className: "SkyblockBossPickerName",
-              children: null !== (aU = sU.bossName) && void 0 !== aU ? aU : "???"
-            }), (0, ic.jsxs)("span", {
-              className: lc()("SkyblockBossPickerRecord", {
-                Locked: null !== sU.lockedHint
+              children: null !== (zC = kC.bossName) && void 0 !== zC ? zC : "???"
+            }), (0, Bw.jsxs)("span", {
+              className: aw()("SkyblockBossPickerRecord", {
+                Locked: null !== kC.lockedHint
               }),
-              children: [null !== sU.lockedHintHighlight && (0, ic.jsxs)(ic.Fragment, {
-                children: [sU.lockedHintHighlight.before, (0, ic.jsxs)("span", {
+              children: [null !== kC.lockedHintHighlight && (0, Bw.jsxs)(Bw.Fragment, {
+                children: [kC.lockedHintHighlight.before, (0, Bw.jsxs)("span", {
                   className: "SkyblockDifficulty",
-                  style: Ud(sU.lockedHintHighlight.colour),
-                  children: [null !== sU.lockedHintHighlight.icon && (0, ic.jsx)("span", {
+                  style: Cg(kC.lockedHintHighlight.colour),
+                  children: [null !== kC.lockedHintHighlight.icon && (0, Bw.jsx)("span", {
                     className: "SkyblockBossPickerHintIcon",
                     "aria-hidden": "true",
-                    children: (0, ic.jsx)(Ic.d, {
-                      itemName: sU.lockedHintHighlight.icon,
+                    children: (0, Bw.jsx)(bw.b, {
+                      itemName: kC.lockedHintHighlight.icon,
                       amount: 0
                     })
-                  }), sU.lockedHintHighlight.name]
-                }), sU.lockedHintHighlight.after]
-              }), null === sU.lockedHintHighlight && (null !== (EU = sU.lockedHint) && void 0 !== EU ? EU : sU.summary)]
+                  }), kC.lockedHintHighlight.name]
+                }), kC.lockedHintHighlight.after]
+              }), null === kC.lockedHintHighlight && (null !== (IC = kC.lockedHint) && void 0 !== IC ? IC : kC.summary)]
             })]
-          }), (0, ic.jsx)("div", {
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockBossPickerDots",
             "aria-hidden": "true",
-            children: cU.pages.map((UU => (0, ic.jsx)("span", {
-              className: lc()("SkyblockBossPickerDot", {
-                Current: UU.current,
-                Locked: !UU.unlocked
+            children: wC.pages.map((CC => (0, Bw.jsx)("span", {
+              className: aw()("SkyblockBossPickerDot", {
+                Current: CC.current,
+                Locked: !CC.unlocked
               }),
-              style: Ud(UU.colour)
-            }, UU.difficulty)))
-          }), (0, ic.jsx)(pX.m, {
+              style: Cg(CC.colour)
+            }, CC.difficulty)))
+          }), (0, Bw.jsx)(Fc.w, {
             className: "SkyblockBossPickerFight",
-            disabled: !sU.unlocked,
-            onClick: XU.enter,
-            children: dU("skyblockGame:dungeonFight")
+            disabled: !kC.unlocked,
+            onClick: cC.enter,
+            children: gC("skyblockGame:dungeonFight")
           })]
         })]
       })
     }
 
-    function cd(UU) {
+    function Ig(CC) {
       let {
-        dungeon: pU,
-        select: aU
-      } = UU;
-      return (0, ic.jsxs)(pX.c, {
-        className: lc()("SkyblockDungeonCard", {
-          Selected: pU.selected
+        dungeon: FC,
+        select: zC
+      } = CC;
+      return (0, Bw.jsxs)(Fc.h, {
+        className: aw()("SkyblockDungeonCard", {
+          Selected: FC.selected
         }),
         onClick: () => {
-          aU(pU.id)
+          zC(FC.id)
         },
-        children: [(0, ic.jsxs)("div", {
+        children: [(0, Bw.jsxs)("div", {
           className: "SkyblockDungeonCardTitle",
-          children: [(0, ic.jsx)("strong", {
-            children: pU.name
-          }), (0, ic.jsx)("span", {
-            children: pU.beatenSummary
+          children: [(0, Bw.jsx)("strong", {
+            children: FC.name
+          }), (0, Bw.jsx)("span", {
+            children: FC.beatenSummary
           })]
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockDungeonChips",
-          children: pU.difficulties.map((UU => (0, ic.jsxs)("span", {
-            className: lc()("SkyblockDungeonChip", "SkyblockDifficulty", {
-              Beaten: UU.beaten
+          children: FC.difficulties.map((CC => (0, Bw.jsxs)("span", {
+            className: aw()("SkyblockDungeonChip", "SkyblockDifficulty", {
+              Beaten: CC.beaten
             }),
-            style: Ud(UU.colour),
-            title: UU.summary,
-            children: [UU.beaten && (0, ic.jsx)("span", {
+            style: Cg(CC.colour),
+            title: CC.summary,
+            children: [CC.beaten && (0, Bw.jsx)("span", {
               "aria-hidden": "true",
               children: "\u2713 "
-            }), UU.label]
-          }, UU.difficulty)))
+            }), CC.label]
+          }, CC.difficulty)))
         })]
       })
     }
 
-    function Xd(UU) {
+    function wg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(va, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(vz, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX();
-      return aU.enabled ? (0, ic.jsxs)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic();
+      return zC.enabled ? (0, Bw.jsxs)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: [aU.picker && (0, ic.jsx)(Ed, {
-          picker: aU.picker,
-          controller: pU
-        }), !aU.picker && (0, ic.jsxs)("section", {
+        children: [zC.picker && (0, Bw.jsx)(zg, {
+          picker: zC.picker,
+          controller: FC
+        }), !zC.picker && (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockDungeonsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockDungeonsTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockDungeonsTitle",
-                children: EU("skyblockGame:dungeons")
-              }), (0, ic.jsx)("p", {
-                children: EU("skyblockGame:dungeonsIntro")
+                children: IC("skyblockGame:dungeons")
+              }), (0, Bw.jsx)("p", {
+                children: IC("skyblockGame:dungeonsIntro")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: pU.dismiss
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockSkillsBody SkyblockDungeonsBody",
-            children: [(0, ic.jsx)("div", {
+            children: [(0, Bw.jsx)("div", {
               className: "SkyblockDungeonList",
-              children: aU.dungeons.map((UU => (0, ic.jsx)(cd, {
-                dungeon: UU,
-                select: pU.select
-              }, UU.id)))
-            }), aU.detail && (0, ic.jsxs)("div", {
+              children: zC.dungeons.map((CC => (0, Bw.jsx)(Ig, {
+                dungeon: CC,
+                select: FC.select
+              }, CC.id)))
+            }), zC.detail && (0, Bw.jsxs)("div", {
               className: "SkyblockDungeonDetail",
-              children: [(0, ic.jsx)("h3", {
-                children: aU.detail.name
-              }), (0, ic.jsx)("ul", {
+              children: [(0, Bw.jsx)("h3", {
+                children: zC.detail.name
+              }), (0, Bw.jsx)("ul", {
                 className: "SkyblockDungeonRecords",
-                children: aU.detail.difficulties.map((UU => (0, ic.jsxs)("li", {
-                  className: lc()("SkyblockDungeonRecord", {
-                    Beaten: UU.beaten
+                children: zC.detail.difficulties.map((CC => (0, Bw.jsxs)("li", {
+                  className: aw()("SkyblockDungeonRecord", {
+                    Beaten: CC.beaten
                   }),
-                  children: [(0, ic.jsxs)("span", {
+                  children: [(0, Bw.jsxs)("span", {
                     className: "SkyblockDungeonRecordName SkyblockDifficulty",
-                    style: Ud(UU.colour),
-                    children: [UU.beaten && (0, ic.jsx)("span", {
+                    style: Cg(CC.colour),
+                    children: [CC.beaten && (0, Bw.jsx)("span", {
                       "aria-hidden": "true",
                       children: "\u2713 "
-                    }), UU.label]
-                  }), (0, ic.jsx)("span", {
+                    }), CC.label]
+                  }), (0, Bw.jsx)("span", {
                     className: "SkyblockDungeonRecordSummary",
-                    children: UU.summary
+                    children: CC.summary
                   })]
-                }, UU.difficulty)))
+                }, CC.difficulty)))
               })]
             })]
           })]
@@ -6559,237 +6559,237 @@ export const modules = {
       }) : null
     }
 
-    function dd(UU) {
+    function cg(CC) {
       let {
-        collection: pU,
-        select: aU
-      } = UU;
-      return (0, ic.jsxs)(pX.c, {
-        className: lc()("SkyblockSkillCard", "SkyblockCollectionCard", {
-          Selected: pU.selected,
-          Locked: pU.locked
+        collection: FC,
+        select: zC
+      } = CC;
+      return (0, Bw.jsxs)(Fc.h, {
+        className: aw()("SkyblockSkillCard", "SkyblockCollectionCard", {
+          Selected: FC.selected,
+          Locked: FC.locked
         }),
-        ariaPressed: pU.selected,
+        ariaPressed: FC.selected,
         onClick: () => {
-          aU(pU.id)
+          zC(FC.id)
         },
-        children: [(0, ic.jsx)("div", {
+        children: [(0, Bw.jsx)("div", {
           className: "SkyblockSkillIcon",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: pU.icon,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: FC.icon,
             amount: 0
           })
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockSkillSummary",
-          children: [(0, ic.jsxs)("div", {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockSkillTitle",
-            children: [(0, ic.jsx)("strong", {
-              children: pU.name
-            }), (0, ic.jsx)("span", {
-              children: pU.tier
+            children: [(0, Bw.jsx)("strong", {
+              children: FC.name
+            }), (0, Bw.jsx)("span", {
+              children: FC.tier
             })]
-          }), (0, ic.jsx)(cX, {
-            percent: pU.percent,
-            label: `${pU.name}: ${pU.progress}`
-          }), (0, ic.jsx)("span", {
+          }), (0, Bw.jsx)(wc, {
+            percent: FC.percent,
+            label: `${FC.name}: ${FC.progress}`
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockSkillXp",
-            children: pU.progress
+            children: FC.progress
           })]
         })]
       })
     }
 
-    function Hd(UU) {
+    function gg(CC) {
       let {
-        collection: pU
-      } = UU;
+        collection: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("div", {
+        t: zC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("div", {
         className: "SkyblockSkillDetail SkyblockCollectionDetail",
-        children: [(0, ic.jsx)("div", {
+        children: [(0, Bw.jsx)("div", {
           className: "SkyblockSkillDetailIcon",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: pU.icon,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: FC.icon,
             amount: 0
           })
-        }), (0, ic.jsx)("h3", {
-          children: pU.name
-        }), (0, ic.jsx)("strong", {
+        }), (0, Bw.jsx)("h3", {
+          children: FC.name
+        }), (0, Bw.jsx)("strong", {
           className: "SkyblockSkillDetailLevel",
-          children: pU.tier
-        }), (0, ic.jsx)("p", {
-          children: pU.locked ? aU("skyblockGame:collectionLocked") : pU.count
-        }), null !== pU.nextReward && (0, ic.jsxs)("div", {
+          children: FC.tier
+        }), (0, Bw.jsx)("p", {
+          children: FC.locked ? zC("skyblockGame:collectionLocked") : FC.count
+        }), null !== FC.nextReward && (0, Bw.jsxs)("div", {
           className: "SkyblockSkillBenefit",
-          children: [(0, ic.jsx)("strong", {
-            children: aU("skyblockGame:collectionNextReward")
-          }), (0, ic.jsx)("span", {
-            children: pU.nextReward
+          children: [(0, Bw.jsx)("strong", {
+            children: zC("skyblockGame:collectionNextReward")
+          }), (0, Bw.jsx)("span", {
+            children: FC.nextReward
           })]
-        }), (0, ic.jsx)(cX, {
-          percent: pU.percent,
-          label: pU.progress
-        }), (0, ic.jsx)("p", {
-          children: pU.progress
+        }), (0, Bw.jsx)(wc, {
+          percent: FC.percent,
+          label: FC.progress
+        }), (0, Bw.jsx)("p", {
+          children: FC.progress
         })]
       })
     }
 
-    function sd(UU) {
+    function yg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(Ba, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(Ez, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX();
-      return aU.enabled ? (0, ic.jsx)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic();
+      return zC.enabled ? (0, Bw.jsx)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockCollectionsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockCollectionsTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockCollectionsTitle",
-                children: EU("skyblockGame:collections")
-              }), (0, ic.jsxs)("p", {
-                children: [EU("skyblockGame:collectionsIntro"), " ", aU.tiersUnlocked]
+                children: IC("skyblockGame:collections")
+              }), (0, Bw.jsxs)("p", {
+                children: [IC("skyblockGame:collectionsIntro"), " ", zC.tiersUnlocked]
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: pU.dismiss
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsx)("div", {
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockCollectionCategories",
             "data-pad-tabs": "1",
-            children: aU.categories.map((UU => (0, ic.jsxs)(pX.c, {
-              className: lc()("SkyblockCollectionCategory", {
-                Selected: UU.selected
+            children: zC.categories.map((CC => (0, Bw.jsxs)(Fc.h, {
+              className: aw()("SkyblockCollectionCategory", {
+                Selected: CC.selected
               }),
-              ariaPressed: UU.selected,
-              padTabSelected: UU.selected,
+              ariaPressed: CC.selected,
+              padTabSelected: CC.selected,
               onClick: () => {
-                pU.selectCategory(UU.id)
+                FC.selectCategory(CC.id)
               },
-              children: [(0, ic.jsx)("span", {
+              children: [(0, Bw.jsx)("span", {
                 className: "SkyblockCollectionCategoryIcon",
-                children: (0, ic.jsx)(Ic.d, {
-                  itemName: UU.icon,
+                children: (0, Bw.jsx)(bw.b, {
+                  itemName: CC.icon,
                   amount: 0
                 })
-              }), (0, ic.jsxs)("span", {
+              }), (0, Bw.jsxs)("span", {
                 className: "SkyblockCollectionCategoryText",
-                children: [(0, ic.jsx)("strong", {
-                  children: UU.label
-                }), (0, ic.jsx)("span", {
-                  children: UU.tiers
+                children: [(0, Bw.jsx)("strong", {
+                  children: CC.label
+                }), (0, Bw.jsx)("span", {
+                  children: CC.tiers
                 })]
               })]
-            }, UU.id)))
-          }), (0, ic.jsxs)("div", {
+            }, CC.id)))
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockSkillsBody",
             "data-pad-tab-panel": !0,
-            children: [(0, ic.jsx)("div", {
+            children: [(0, Bw.jsx)("div", {
               className: "SkyblockSkillsList",
               "data-pad-select-on-focus": !0,
-              children: aU.collections.map((UU => (0, ic.jsx)(dd, {
-                collection: UU,
-                select: pU.select
-              }, UU.id)))
-            }), aU.detail && (0, ic.jsx)(Hd, {
-              collection: aU.detail
+              children: zC.collections.map((CC => (0, Bw.jsx)(cg, {
+                collection: CC,
+                select: FC.select
+              }, CC.id)))
+            }), zC.detail && (0, Bw.jsx)(gg, {
+              collection: zC.detail
             })]
           })]
         })
       }) : null
     }
-    const hd = ["completed", "active", "available", "locked"],
-      Dd = ["prerequisite", "acceptFirst", "sends", "awaits"];
+    const kg = ["completed", "active", "available", "locked"],
+      Gg = ["prerequisite", "acceptFirst", "sends", "awaits"];
 
-    function vd(UU) {
+    function vg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(ka, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(sz, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX();
-      return aU.enabled ? (0, ic.jsx)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic();
+      return zC.enabled ? (0, Bw.jsx)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockQuestGraphPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockQuestGraphTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockQuestGraphTitle",
-                children: EU("skyblockDevQuests:title")
-              }), (0, ic.jsx)("p", {
-                children: EU("skyblockDevQuests:intro")
+                children: IC("skyblockDevQuests:title")
+              }), (0, Bw.jsx)("p", {
+                children: IC("skyblockDevQuests:intro")
               })]
-            }), (0, ic.jsx)(pX.f, {
-              onClick: pU.dismiss
+            }), (0, Bw.jsx)(Fc.m, {
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockQuestGraphLegend",
-            children: [hd.map((UU => (0, ic.jsx)("span", {
-              className: lc()("SkyblockQuestGraphLegendState", UU),
-              children: EU(`skyblockDevQuests:state_${UU}`)
-            }, UU))), Dd.map((UU => (0, ic.jsxs)("span", {
+            children: [kg.map((CC => (0, Bw.jsx)("span", {
+              className: aw()("SkyblockQuestGraphLegendState", CC),
+              children: IC(`skyblockDevQuests:state_${CC}`)
+            }, CC))), Gg.map((CC => (0, Bw.jsxs)("span", {
               className: "SkyblockQuestGraphLegendEdge",
-              children: [(0, ic.jsx)("svg", {
+              children: [(0, Bw.jsx)("svg", {
                 width: "28",
                 height: "8",
                 "aria-hidden": "true",
-                children: (0, ic.jsx)("line", {
-                  className: lc()("SkyblockQuestGraphEdge", UU),
+                children: (0, Bw.jsx)("line", {
+                  className: aw()("SkyblockQuestGraphEdge", CC),
                   x1: "0",
                   y1: "4",
                   x2: "28",
                   y2: "4"
                 })
-              }), EU(`skyblockDevQuests:edge_${UU}`)]
-            }, UU)))]
-          }), (0, ic.jsx)("div", {
+              }), IC(`skyblockDevQuests:edge_${CC}`)]
+            }, CC)))]
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockQuestGraphScroll",
-            children: (0, ic.jsxs)("div", {
-              className: lc()("SkyblockQuestGraphCanvas", {
-                Planning: aU.planning
+            children: (0, Bw.jsxs)("div", {
+              className: aw()("SkyblockQuestGraphCanvas", {
+                Planning: zC.planning
               }),
               style: {
-                width: aU.width,
-                height: aU.height
+                width: zC.width,
+                height: zC.height
               },
-              children: [(0, ic.jsxs)("svg", {
+              children: [(0, Bw.jsxs)("svg", {
                 className: "SkyblockQuestGraphEdges",
-                width: aU.width,
-                height: aU.height,
+                width: zC.width,
+                height: zC.height,
                 "aria-hidden": "true",
-                children: [(0, ic.jsx)("defs", {
-                  children: (0, ic.jsx)("marker", {
+                children: [(0, Bw.jsx)("defs", {
+                  children: (0, Bw.jsx)("marker", {
                     id: "skyblockQuestGraphArrow",
                     viewBox: "0 0 8 8",
                     refX: "7",
@@ -6797,579 +6797,579 @@ export const modules = {
                     markerWidth: "6",
                     markerHeight: "6",
                     orient: "auto-start-reverse",
-                    children: (0, ic.jsx)("path", {
+                    children: (0, Bw.jsx)("path", {
                       className: "SkyblockQuestGraphArrow",
                       d: "M 0 0 L 8 4 L 0 8 z"
                     })
                   })
-                }), aU.edges.map((UU => (0, ic.jsx)("path", {
-                  className: lc()("SkyblockQuestGraphEdge", UU.kind, {
-                    InPlan: UU.inPlan
+                }), zC.edges.map((CC => (0, Bw.jsx)("path", {
+                  className: aw()("SkyblockQuestGraphEdge", CC.kind, {
+                    InPlan: CC.inPlan
                   }),
-                  d: UU.path,
+                  d: CC.path,
                   markerEnd: "url(#skyblockQuestGraphArrow)"
-                }, UU.key)))]
-              }), aU.nodes.map((UU => (0, ic.jsxs)("button", {
+                }, CC.key)))]
+              }), zC.nodes.map((CC => (0, Bw.jsxs)("button", {
                 type: "button",
-                className: lc()("SkyblockQuestGraphNode", UU.state, {
-                  InPlan: UU.inPlan,
-                  Hovered: UU.hovered
+                className: aw()("SkyblockQuestGraphNode", CC.state, {
+                  InPlan: CC.inPlan,
+                  Hovered: CC.hovered
                 }),
                 style: {
-                  left: UU.left,
-                  top: UU.top,
+                  left: CC.left,
+                  top: CC.top,
                   width: 190,
                   height: 52
                 },
-                title: UU.id,
+                title: CC.id,
                 onMouseEnter: () => {
-                  pU.hover(UU.id)
+                  FC.hover(CC.id)
                 },
                 onMouseLeave: () => {
-                  pU.hover(null)
+                  FC.hover(null)
                 },
                 onFocus: () => {
-                  pU.hover(UU.id)
+                  FC.hover(CC.id)
                 },
                 onBlur: () => {
-                  pU.hover(null)
+                  FC.hover(null)
                 },
                 onClick: () => {
-                  pU.jump(UU.id)
+                  FC.jump(CC.id)
                 },
-                children: [(0, ic.jsx)("strong", {
-                  children: UU.name
-                }), (0, ic.jsx)("span", {
-                  children: UU.detail
+                children: [(0, Bw.jsx)("strong", {
+                  children: CC.name
+                }), (0, Bw.jsx)("span", {
+                  children: CC.detail
                 })]
-              }, UU.id)))]
+              }, CC.id)))]
             })
           })]
         })
       }) : null
     }
-    const Ad = ["skyblockGame:forgeStatPower", "skyblockGame:forgeStatDamage", "skyblockGame:forgeStatSpeed", "skyblockGame:forgeStatKnockback"],
-      nd = {
+    const pg = ["skyblockGame:forgeStatPower", "skyblockGame:forgeStatDamage", "skyblockGame:forgeStatSpeed", "skyblockGame:forgeStatKnockback"],
+      ng = {
         "--impact": "250ms",
         "--hold": "50ms",
-        "--pop-at": `${sE}ms`,
+        "--pop-at": `${yI}ms`,
         "--forge-duration": "2150ms"
       },
-      Md = Array.from({
+      Mg = Array.from({
         length: 18
-      }, ((UU, pU) => ({
-        "--ember-left": `${(4+92*(.618034*pU%1)).toFixed(1)}%`,
-        "--ember-size": 3 + pU % 3 * 2 + "px",
-        "--ember-drift": 14 * (pU % 5 - 2) + "px",
-        "--ember-duration": `${(5.5+7*pU%5*.9).toFixed(1)}s`,
-        "--ember-delay": `${(-1.37*pU%8).toFixed(2)}s`
+      }, ((CC, FC) => ({
+        "--ember-left": `${(4+92*(.618034*FC%1)).toFixed(1)}%`,
+        "--ember-size": 3 + FC % 3 * 2 + "px",
+        "--ember-drift": 14 * (FC % 5 - 2) + "px",
+        "--ember-duration": `${(5.5+7*FC%5*.9).toFixed(1)}s`,
+        "--ember-delay": `${(-1.37*FC%8).toFixed(2)}s`
       })));
 
-    function Kd(UU) {
-      if (UU.style.removeProperty("--part-size"), null === UU.parentElement || "wrap" === getComputedStyle(UU.parentElement).flexWrap) return;
-      const pU = [...UU.children],
-        aU = getComputedStyle(UU),
-        EU = parseFloat(aU.getPropertyValue("--part-size")) * parseFloat(getComputedStyle(document.documentElement).fontSize),
-        cU = (UU.clientHeight - parseFloat(aU.rowGap) * (pU.length - 1)) / pU.length,
-        XU = pU.map((UU => {
-          const pU = getComputedStyle(UU),
-            aU = UU.querySelector("h3"),
-            XU = UU.querySelector(".SkyblockForgeParts");
-          if (null === aU || null === XU) return EU;
-          const dU = cU - parseFloat(pU.paddingTop) - parseFloat(pU.paddingBottom) - aU.offsetHeight - parseFloat(getComputedStyle(aU).marginBottom),
-            HU = parseFloat(getComputedStyle(XU).columnGap),
-            sU = XU.children.length;
-          let hU = 0;
-          for (let EU = 1; EU <= sU; EU++) {
-            const UU = Math.ceil(sU / EU);
-            hU = Math.max(hU, Math.min((XU.clientWidth - HU * (EU - 1)) / EU, (dU - HU * (UU - 1)) / UU))
+    function Ng(CC) {
+      if (CC.style.removeProperty("--part-size"), null === CC.parentElement || "wrap" === getComputedStyle(CC.parentElement).flexWrap) return;
+      const FC = [...CC.children],
+        zC = getComputedStyle(CC),
+        IC = parseFloat(zC.getPropertyValue("--part-size")) * parseFloat(getComputedStyle(document.documentElement).fontSize),
+        wC = (CC.clientHeight - parseFloat(zC.rowGap) * (FC.length - 1)) / FC.length,
+        cC = FC.map((CC => {
+          const FC = getComputedStyle(CC),
+            zC = CC.querySelector("h3"),
+            cC = CC.querySelector(".SkyblockForgeParts");
+          if (null === zC || null === cC) return IC;
+          const gC = wC - parseFloat(FC.paddingTop) - parseFloat(FC.paddingBottom) - zC.offsetHeight - parseFloat(getComputedStyle(zC).marginBottom),
+            yC = parseFloat(getComputedStyle(cC).columnGap),
+            kC = cC.children.length;
+          let GC = 0;
+          for (let IC = 1; IC <= kC; IC++) {
+            const CC = Math.ceil(kC / IC);
+            GC = Math.max(GC, Math.min((cC.clientWidth - yC * (IC - 1)) / IC, (gC - yC * (CC - 1)) / CC))
           }
-          return hU
+          return GC
         }));
-      UU.style.setProperty("--part-size", `${Math.floor(Math.max(EU,Math.min(...XU)))}px`)
+      CC.style.setProperty("--part-size", `${Math.floor(Math.max(IC,Math.min(...cC)))}px`)
     }
 
-    function Vd() {
-      const UU = (0, IU.useRef)(null),
-        pU = (0, IU.useRef)(null);
-      return (0, IU.useLayoutEffect)((() => {
-        null !== UU.current && Kd(UU.current)
-      })), (0, IU.useCallback)((aU => {
-        var EU;
-        null === (EU = pU.current) || void 0 === EU || EU.disconnect(), pU.current = null, UU.current = aU, null !== aU && (pU.current = new ResizeObserver((() => {
-          Kd(aU)
-        })), pU.current.observe(aU))
+    function ig() {
+      const CC = (0, bC.useRef)(null),
+        FC = (0, bC.useRef)(null);
+      return (0, bC.useLayoutEffect)((() => {
+        null !== CC.current && Ng(CC.current)
+      })), (0, bC.useCallback)((zC => {
+        var IC;
+        null === (IC = FC.current) || void 0 === IC || IC.disconnect(), FC.current = null, CC.current = zC, null !== zC && (FC.current = new ResizeObserver((() => {
+          Ng(zC)
+        })), FC.current.observe(zC))
       }), [])
     }
 
-    function bd(UU) {
-      const pU = (0, IU.useRef)(null);
-      return (0, IU.useLayoutEffect)((() => {
-        const UU = pU.current;
-        if (null !== UU) {
-          UU.style.removeProperty("font-size");
-          for (let pU = 1.7; pU > 1.1 && UU.scrollWidth > UU.clientWidth; pU -= .1) UU.style.fontSize = pU - .1 + "rem"
+    function tg(CC) {
+      const FC = (0, bC.useRef)(null);
+      return (0, bC.useLayoutEffect)((() => {
+        const CC = FC.current;
+        if (null !== CC) {
+          CC.style.removeProperty("font-size");
+          for (let FC = 1.7; FC > 1.1 && CC.scrollWidth > CC.clientWidth; FC -= .1) CC.style.fontSize = FC - .1 + "rem"
         }
-      }), [UU]), (0, IU.useCallback)((UU => {
-        pU.current = UU
+      }), [CC]), (0, bC.useCallback)((CC => {
+        FC.current = CC
       }), [])
     }
 
-    function Cd(UU) {
-      var pU, aU, EU, cU, XU;
+    function Jg(CC) {
+      var FC, zC, IC, wC, cC;
       let {
-        controller: dU
-      } = UU;
-      const HU = (0, Bc.e)(bE, dU.getSnapshot()),
+        controller: gC
+      } = CC;
+      const yC = (0, Qw.g)(tI, gC.getSnapshot()),
         {
-          t: sU
-        } = (0, zc.J)(),
-        hU = EX(),
-        DU = Vd(),
-        vU = bd(null === (pU = HU.preview) || void 0 === pU ? void 0 : pU.name),
-        nU = (0, IU.useRef)(null),
-        MU = (0, IU.useRef)({}),
-        KU = HU.forging,
-        VU = null !== (aU = null === KU || void 0 === KU ? void 0 : KU.preview.tier) && void 0 !== aU ? aU : 0,
-        bU = null !== (EU = null === KU || void 0 === KU ? void 0 : KU.preview.named) && void 0 !== EU && EU,
-        CU = (0, IU.useMemo)((() => {
-          return null === KU ? null : {
-            flames: (UU = VU, pU = bU, Array.from({
-              length: 26 + 6 * UU + (pU ? 20 : 0)
-            }, ((UU, pU) => {
-              const aU = pU < 6,
-                EU = Math.random() * Math.PI * 2,
-                cU = aU ? 5 + 3 * Math.random() : 6 + Math.random() ** 1.3 * 8,
-                XU = Math.cos(EU) * cU,
-                dU = Math.sin(EU) * cU - 2 - 3 * Math.random(),
-                HU = Math.random(),
-                [sU, hU, DU] = aU ? ["var(--ember-glow)", .8 + .2 * Math.random(), 1100 + 200 * Math.random()] : HU < .15 ? ["#fff6c2", .3 + .2 * Math.random(), 350 + 150 * Math.random()] : HU < .45 ? ["var(--tier)", .35 + .45 * Math.random(), 500 + 300 * Math.random()] : [HU < .7 ? "var(--ember)" : "var(--ember-glow)", .35 + .5 * Math.random(), 500 + 300 * Math.random()];
+          t: kC
+        } = (0, Ew.D)(),
+        GC = Ic(),
+        vC = ig(),
+        pC = tg(null === (FC = yC.preview) || void 0 === FC ? void 0 : FC.name),
+        MC = (0, bC.useRef)(null),
+        NC = (0, bC.useRef)({}),
+        iC = yC.forging,
+        tC = null !== (zC = null === iC || void 0 === iC ? void 0 : iC.preview.tier) && void 0 !== zC ? zC : 0,
+        JC = null !== (IC = null === iC || void 0 === iC ? void 0 : iC.preview.named) && void 0 !== IC && IC,
+        fC = (0, bC.useMemo)((() => {
+          return null === iC ? null : {
+            flames: (CC = tC, FC = JC, Array.from({
+              length: 26 + 6 * CC + (FC ? 20 : 0)
+            }, ((CC, FC) => {
+              const zC = FC < 6,
+                IC = Math.random() * Math.PI * 2,
+                wC = zC ? 5 + 3 * Math.random() : 6 + Math.random() ** 1.3 * 8,
+                cC = Math.cos(IC) * wC,
+                gC = Math.sin(IC) * wC - 2 - 3 * Math.random(),
+                yC = Math.random(),
+                [kC, GC, vC] = zC ? ["var(--ember-glow)", .8 + .2 * Math.random(), 1100 + 200 * Math.random()] : yC < .15 ? ["#fff6c2", .3 + .2 * Math.random(), 350 + 150 * Math.random()] : yC < .45 ? ["var(--tier)", .35 + .45 * Math.random(), 500 + 300 * Math.random()] : [yC < .7 ? "var(--ember)" : "var(--ember-glow)", .35 + .5 * Math.random(), 500 + 300 * Math.random()];
               return {
-                "--c": sU,
-                "--x0": `${(.15*XU).toFixed(2)}rem`,
-                "--y0": `${(.15*dU).toFixed(2)}rem`,
-                "--x": `${XU.toFixed(2)}rem`,
-                "--y": `${dU.toFixed(2)}rem`,
+                "--c": kC,
+                "--x0": `${(.15*cC).toFixed(2)}rem`,
+                "--y0": `${(.15*gC).toFixed(2)}rem`,
+                "--x": `${cC.toFixed(2)}rem`,
+                "--y": `${gC.toFixed(2)}rem`,
                 "--spin": `${Math.round(360*(Math.random()-.5))}deg`,
-                "--size": `${hU.toFixed(2)}rem`,
-                "--duration": `${Math.round(DU)}ms`,
+                "--size": `${GC.toFixed(2)}rem`,
+                "--duration": `${Math.round(vC)}ms`,
                 "--delay": `${Math.round(80*Math.random())}ms`
               }
             }))),
-            sparks: vE(VU, bU)
+            sparks: vI(tC, JC)
           };
-          var UU, pU
-        }), [null === KU || void 0 === KU ? void 0 : KU.id]);
-      if (!HU.enabled) return null;
-      const rU = HU.preview,
-        TU = HU.arriving,
-        fU = null !== TU && !TU.sameSword,
-        WU = null !== rU && (0, ic.jsx)(Ic.d, {
-          itemName: rU.baseSword,
+          var CC, FC
+        }), [null === iC || void 0 === iC ? void 0 : iC.id]);
+      if (!yC.enabled) return null;
+      const UC = yC.preview,
+        SC = yC.arriving,
+        PC = null !== SC && !SC.sameSword,
+        WC = null !== UC && (0, Bw.jsx)(bw.b, {
+          itemName: UC.baseSword,
           amount: 0,
-          enchantmentTier: rU.enchantmentTier
+          enchantmentTier: UC.enchantmentTier
         });
-      return (0, ic.jsx)(UX.e, {
-        show: HU.open,
-        close: dU.dismiss,
+      return (0, Bw.jsx)(Cc.e, {
+        show: yC.open,
+        close: gC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockForgePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockForgeTitle",
           tabIndex: -1,
-          ref: hU,
-          onKeyDown: aX,
-          children: [(0, ic.jsx)("div", {
+          ref: GC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsx)("div", {
             className: "SkyblockForgeEmbers",
             "aria-hidden": "true",
-            children: Md.map(((UU, pU) => (0, ic.jsx)("span", {
-              style: UU
-            }, pU)))
-          }), (0, ic.jsxs)("header", {
+            children: Mg.map(((CC, FC) => (0, Bw.jsx)("span", {
+              style: CC
+            }, FC)))
+          }), (0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockForgeTitle",
-                children: sU("skyblockGame:forgeTitle")
-              }), (0, ic.jsx)("p", {
-                children: sU("skyblockGame:forgeIntro")
+                children: kC("skyblockGame:forgeTitle")
+              }), (0, Bw.jsx)("p", {
+                children: kC("skyblockGame:forgeIntro")
               })]
-            }), (0, ic.jsx)(pX.f, {
-              onClick: dU.dismiss
+            }), (0, Bw.jsx)(Fc.m, {
+              onClick: gC.dismiss
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockForgeBody",
-            children: [(0, ic.jsx)("div", {
-              ref: DU,
-              className: lc()("SkyblockForgeSlots", {
-                Locked: null !== KU
+            children: [(0, Bw.jsx)("div", {
+              ref: vC,
+              className: aw()("SkyblockForgeSlots", {
+                Locked: null !== iC
               }),
-              children: HU.slots.map((UU => (0, ic.jsxs)("div", {
+              children: yC.slots.map((CC => (0, Bw.jsxs)("div", {
                 className: "SkyblockForgeSlot",
-                children: [(0, ic.jsx)("h3", {
-                  children: UU.label
-                }), (0, ic.jsx)("div", {
+                children: [(0, Bw.jsx)("h3", {
+                  children: CC.label
+                }), (0, Bw.jsx)("div", {
                   className: "SkyblockForgeParts",
-                  children: UU.parts.map((pU => (0, ic.jsx)("button", {
+                  children: CC.parts.map((FC => (0, Bw.jsx)("button", {
                     type: "button",
-                    className: lc()("SkyblockForgePart", {
-                      Selected: pU.selected,
-                      Missing: pU.placeholder
+                    className: aw()("SkyblockForgePart", {
+                      Selected: FC.selected,
+                      Missing: FC.placeholder
                     }),
-                    disabled: pU.placeholder,
-                    title: pU.placeholder ? sU("skyblockGame:forgePickParts") : pU.itemName,
-                    "aria-pressed": pU.selected,
+                    disabled: FC.placeholder,
+                    title: FC.placeholder ? kC("skyblockGame:forgePickParts") : FC.itemName,
+                    "aria-pressed": FC.selected,
                     onClick: () => {
-                      dU.select(UU.kind, pU.material)
+                      gC.select(CC.kind, FC.material)
                     },
-                    children: (0, ic.jsx)(Ic.d, {
-                      itemName: pU.itemName,
-                      amount: pU.owned
+                    children: (0, Bw.jsx)(bw.b, {
+                      itemName: FC.itemName,
+                      amount: FC.owned
                     })
-                  }, pU.material)))
+                  }, FC.material)))
                 })]
-              }, UU.kind)))
-            }), (0, ic.jsxs)("div", {
-              className: lc()("SkyblockForgeAnvil", {
-                Named: null === rU || void 0 === rU ? void 0 : rU.named
+              }, CC.kind)))
+            }), (0, Bw.jsxs)("div", {
+              className: aw()("SkyblockForgeAnvil", {
+                Named: null === UC || void 0 === UC ? void 0 : UC.named
               }),
               style: {
-                "--tier": null === rU ? "transparent" : AU.gb[rU.enchantmentTier]
+                "--tier": null === UC ? "transparent" : nC.gb[UC.enchantmentTier]
               },
-              children: [(0, ic.jsxs)("div", {
-                className: lc()("SkyblockForgeAltar", {
-                  Forging: null !== KU
+              children: [(0, Bw.jsxs)("div", {
+                className: aw()("SkyblockForgeAltar", {
+                  Forging: null !== iC
                 }),
-                style: null === KU ? void 0 : nd,
-                children: [(0, ic.jsxs)("div", {
-                  className: lc()("SkyblockForgeMount", {
-                    Arrive: null !== TU
+                style: null === iC ? void 0 : ng,
+                children: [(0, Bw.jsxs)("div", {
+                  className: aw()("SkyblockForgeMount", {
+                    Arrive: null !== SC
                   }),
-                  children: [null === rU && (0, ic.jsx)("div", {
+                  children: [null === UC && (0, Bw.jsx)("div", {
                     className: "SkyblockForgeSword Unformed",
-                    children: (0, ic.jsx)(Ic.d, {
-                      itemName: HU.unformedSword,
+                    children: (0, Bw.jsx)(bw.b, {
+                      itemName: yC.unformedSword,
                       amount: 0
                     })
-                  }), null !== rU && (0, ic.jsx)("div", {
+                  }), null !== UC && (0, Bw.jsx)("div", {
                     className: "SkyblockForgeGlow"
-                  }), null !== rU && null === KU && (0, ic.jsx)("div", {
-                    ref: nU,
+                  }), null !== UC && null === iC && (0, Bw.jsx)("div", {
+                    ref: MC,
                     className: "SkyblockForgeFloat",
-                    children: (0, ic.jsx)("div", {
+                    children: (0, Bw.jsx)("div", {
                       className: "SkyblockForgeSword",
-                      children: WU
+                      children: WC
                     })
-                  }), null !== rU && (0, ic.jsx)("div", {
+                  }), null !== UC && (0, Bw.jsx)("div", {
                     className: "SkyblockForgeAura",
                     "aria-hidden": "true",
-                    children: DE.map(((UU, pU) => (0, ic.jsx)("span", {
-                      className: lc()({
-                        Rune: "" !== UU.rune
+                    children: GI.map(((CC, FC) => (0, Bw.jsx)("span", {
+                      className: aw()({
+                        Rune: "" !== CC.rune
                       }),
-                      style: UU.style,
-                      children: UU.rune
-                    }, pU)))
-                  }), null !== KU && null !== CU && (0, ic.jsxs)(ic.Fragment, {
-                    children: [(0, ic.jsx)("div", {
+                      style: CC.style,
+                      children: CC.rune
+                    }, FC)))
+                  }), null !== iC && null !== fC && (0, Bw.jsxs)(Bw.Fragment, {
+                    children: [(0, Bw.jsx)("div", {
                       className: "SkyblockForgeFlash"
-                    }), (0, ic.jsx)("div", {
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeFlames",
-                      children: CU.flames.map(((UU, pU) => (0, ic.jsx)("span", {
-                        style: UU
-                      }, pU)))
-                    }), (0, ic.jsx)("div", {
+                      children: fC.flames.map(((CC, FC) => (0, Bw.jsx)("span", {
+                        style: CC
+                      }, FC)))
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeSettle",
-                      style: MU.current,
-                      children: (0, ic.jsx)("div", {
+                      style: NC.current,
+                      children: (0, Bw.jsx)("div", {
                         className: "SkyblockForgeSword",
-                        children: WU
+                        children: WC
                       })
-                    }), (0, ic.jsx)("div", {
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeHitFlash"
-                    }), (0, ic.jsx)("div", {
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeShock"
-                    }), (VU >= 4 || bU) && (0, ic.jsx)("div", {
+                    }), (tC >= 4 || JC) && (0, Bw.jsx)("div", {
                       className: "SkyblockForgeShock Echo"
-                    }), (0, ic.jsx)("div", {
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeSparks",
-                      children: CU.sparks.map(((UU, pU) => (0, ic.jsx)("span", {
-                        style: UU
-                      }, pU)))
-                    }), (0, ic.jsx)("div", {
+                      children: fC.sparks.map(((CC, FC) => (0, Bw.jsx)("span", {
+                        style: CC
+                      }, FC)))
+                    }), (0, Bw.jsx)("div", {
                       className: "SkyblockForgeSwing"
                     })]
                   })]
-                }), (0, ic.jsx)("p", {
-                  className: lc()("SkyblockForgeStatus", null === (cU = HU.status) || void 0 === cU ? void 0 : cU.tone),
-                  children: null === (XU = HU.status) || void 0 === XU ? void 0 : XU.text
+                }), (0, Bw.jsx)("p", {
+                  className: aw()("SkyblockForgeStatus", null === (wC = yC.status) || void 0 === wC ? void 0 : wC.tone),
+                  children: null === (cC = yC.status) || void 0 === cC ? void 0 : cC.text
                 })]
-              }), null === rU && (0, ic.jsx)("p", {
-                className: lc()("SkyblockForgeName Waiting", {
-                  ArriveText: fU
+              }), null === UC && (0, Bw.jsx)("p", {
+                className: aw()("SkyblockForgeName Waiting", {
+                  ArriveText: PC
                 }),
-                children: sU(HU.anyParts ? "skyblockGame:forgePickToPreview" : "skyblockGame:forgePickParts")
-              }), null !== rU && (0, ic.jsx)("h3", {
-                ref: vU,
-                className: lc()("SkyblockForgeName", {
-                  ArriveText: fU
+                children: kC(yC.anyParts ? "skyblockGame:forgePickToPreview" : "skyblockGame:forgePickParts")
+              }), null !== UC && (0, Bw.jsx)("h3", {
+                ref: pC,
+                className: aw()("SkyblockForgeName", {
+                  ArriveText: PC
                 }),
-                title: rU.name,
-                children: rU.name
-              }), (null === rU || void 0 === rU ? void 0 : rU.named) && (0, ic.jsx)("span", {
+                title: UC.name,
+                children: UC.name
+              }), (null === UC || void 0 === UC ? void 0 : UC.named) && (0, Bw.jsx)("span", {
                 className: "SkyblockForgeSecret",
-                children: sU("skyblockGame:forgeSecret")
-              }), (0, ic.jsxs)(pX.m, {
+                children: kC("skyblockGame:forgeSecret")
+              }), (0, Bw.jsxs)(Fc.w, {
                 className: "SkyblockForgeButton",
-                disabled: !HU.canForge,
-                title: null === rU ? void 0 : sU("skyblockGame:forgeCoalOwned", {
-                  owned: String(HU.coalOwned)
+                disabled: !yC.canForge,
+                title: null === UC ? void 0 : kC("skyblockGame:forgeCoalOwned", {
+                  owned: String(yC.coalOwned)
                 }),
                 onClick: () => {
-                  MU.current = VE(nU.current), KE(), dU.forge(!(0, kp.b)())
+                  NC.current = iI(MC.current), NI(), gC.forge(!(0, sF.b)())
                 },
-                children: [sU("skyblockGame:forgeButton"), null !== rU && (0, ic.jsxs)("span", {
-                  className: lc()("SkyblockForgeCost", {
-                    Short: rU.coalShort
+                children: [kC("skyblockGame:forgeButton"), null !== UC && (0, Bw.jsxs)("span", {
+                  className: aw()("SkyblockForgeCost", {
+                    Short: UC.coalShort
                   }),
-                  children: [(0, ic.jsx)("span", {
+                  children: [(0, Bw.jsx)("span", {
                     className: "SkyblockForgeCoal",
-                    children: (0, ic.jsx)(Ic.d, {
-                      itemName: UE.d,
+                    children: (0, Bw.jsx)(bw.b, {
+                      itemName: oz.d,
                       amount: 0
                     })
-                  }), rU.coalCost]
+                  }), UC.coalCost]
                 })]
               })]
-            }), (0, ic.jsxs)("div", {
-              className: lc()("SkyblockForgeDetails", {
-                Named: null === rU || void 0 === rU ? void 0 : rU.named
+            }), (0, Bw.jsxs)("div", {
+              className: aw()("SkyblockForgeDetails", {
+                Named: null === UC || void 0 === UC ? void 0 : UC.named
               }),
-              children: [(0, ic.jsx)("p", {
-                className: lc()("SkyblockForgeLore", {
-                  ArriveText: fU
+              children: [(0, Bw.jsx)("p", {
+                className: aw()("SkyblockForgeLore", {
+                  ArriveText: PC
                 }),
-                title: null === rU || void 0 === rU ? void 0 : rU.lore,
-                children: null === rU || void 0 === rU ? void 0 : rU.lore
-              }), (0, ic.jsxs)("dl", {
-                className: lc()("SkyblockForgeStats", {
-                  ArriveText: fU
+                title: null === UC || void 0 === UC ? void 0 : UC.lore,
+                children: null === UC || void 0 === UC ? void 0 : UC.lore
+              }), (0, Bw.jsxs)("dl", {
+                className: aw()("SkyblockForgeStats", {
+                  ArriveText: PC
                 }),
-                children: [null === rU && Ad.map((UU => (0, ic.jsxs)("div", {
+                children: [null === UC && pg.map((CC => (0, Bw.jsxs)("div", {
                   className: "SkyblockForgeStat Empty",
-                  children: [(0, ic.jsx)("dt", {
-                    children: sU(UU)
-                  }), (0, ic.jsx)("dd", {
+                  children: [(0, Bw.jsx)("dt", {
+                    children: kC(CC)
+                  }), (0, Bw.jsx)("dd", {
                     children: "\u2013"
                   })]
-                }, UU))), null === rU || void 0 === rU ? void 0 : rU.stats.map((UU => (0, ic.jsxs)("div", {
-                  className: lc()("SkyblockForgeStat", {
-                    Better: UU.better
+                }, CC))), null === UC || void 0 === UC ? void 0 : UC.stats.map((CC => (0, Bw.jsxs)("div", {
+                  className: aw()("SkyblockForgeStat", {
+                    Better: CC.better
                   }),
-                  children: [(0, ic.jsx)("dt", {
-                    children: UU.label
-                  }), (0, ic.jsx)("dd", {
-                    children: UU.value
+                  children: [(0, Bw.jsx)("dt", {
+                    children: CC.label
+                  }), (0, Bw.jsx)("dd", {
+                    children: CC.value
                   })]
-                }, UU.label)))]
-              }), (0, ic.jsx)("ul", {
-                className: lc()("SkyblockForgeEffects", {
-                  ArriveText: fU
+                }, CC.label)))]
+              }), (0, Bw.jsx)("ul", {
+                className: aw()("SkyblockForgeEffects", {
+                  ArriveText: PC
                 }),
-                children: null === rU || void 0 === rU ? void 0 : rU.effects.map((UU => (0, ic.jsx)("li", {
-                  children: UU
-                }, UU)))
+                children: null === UC || void 0 === UC ? void 0 : UC.effects.map((CC => (0, Bw.jsx)("li", {
+                  children: CC
+                }, CC)))
               })]
             })]
           })]
         })
       })
     }
-    var rd = aU(67169);
+    var fg = zC(66447);
 
-    function Td(UU) {
+    function Ug(CC) {
       let {
-        itemName: pU,
-        amount: aU,
-        owned: EU
-      } = UU;
-      return (0, ic.jsxs)("span", {
-        className: lc()("SmugglerPackPrice", {
-          Short: aU > EU
+        itemName: FC,
+        amount: zC,
+        owned: IC
+      } = CC;
+      return (0, Bw.jsxs)("span", {
+        className: aw()("SmugglerPackPrice", {
+          Short: zC > IC
         }),
-        children: [(0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)("span", {
           className: "SmugglerPackPriceIcon",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: pU,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: FC,
             amount: 0
           })
-        }), (0, ic.jsx)("span", {
-          children: (0, xc.g)(aU)
+        }), (0, Bw.jsx)("span", {
+          children: (0, Zw.e)(zC)
         })]
       })
     }
 
-    function fd(UU) {
-      return UU.prices.every((UU => {
+    function Sg(CC) {
+      return CC.prices.every((CC => {
         let {
-          amount: pU,
-          owned: aU
-        } = UU;
-        return pU <= aU
+          amount: FC,
+          owned: zC
+        } = CC;
+        return FC <= zC
       }))
     }
 
-    function Wd(UU, pU) {
-      return pU.justBought ? UU.justBought : pU.soldOut ? UU.soldOut : UU.buy
+    function Pg(CC, FC) {
+      return FC.justBought ? CC.justBought : FC.soldOut ? CC.soldOut : CC.buy
     }
 
-    function qd(UU) {
+    function Wg(CC) {
       let {
-        keys: pU,
-        deal: aU,
-        pending: EU,
-        boughtCount: cU,
-        onBuy: XU
-      } = UU;
+        keys: FC,
+        deal: zC,
+        pending: IC,
+        boughtCount: wC,
+        onBuy: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, zc.J)(), HU = fd(aU);
-      return (0, ic.jsxs)("div", {
-        className: lc()("SmugglerPackPocket", {
-          Bought: aU.justBought,
-          Unaffordable: !HU,
-          SoldOut: aU.soldOut && !aU.justBought
+        t: gC
+      } = (0, Ew.D)(), yC = Sg(zC);
+      return (0, Bw.jsxs)("div", {
+        className: aw()("SmugglerPackPocket", {
+          Bought: zC.justBought,
+          Unaffordable: !yC,
+          SoldOut: zC.soldOut && !zC.justBought
         }),
-        children: [(0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)("span", {
           className: "SmugglerPackBuckle",
           "aria-hidden": "true"
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsxs)("div", {
           className: "SmugglerPackGoods",
-          children: [(0, ic.jsx)(Ic.d, {
-            itemName: aU.itemName,
+          children: [(0, Bw.jsx)(bw.b, {
+            itemName: zC.itemName,
             amount: 0,
-            enchantmentTier: aU.enchantmentTier
-          }), aU.amount > 1 && (0, ic.jsx)("span", {
+            enchantmentTier: zC.enchantmentTier
+          }), zC.amount > 1 && (0, Bw.jsx)("span", {
             className: "SmugglerPackAmount",
-            children: dU(pU.amount, {
-              amount: aU.amount
+            children: gC(FC.amount, {
+              amount: zC.amount
             })
           })]
-        }), (0, ic.jsx)("h3", {
-          children: aU.displayName
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsx)("h3", {
+          children: zC.displayName
+        }), (0, Bw.jsxs)("div", {
           className: "SmugglerPackDeal",
-          children: [(0, ic.jsx)("div", {
+          children: [(0, Bw.jsx)("div", {
             className: "SmugglerPackPrices",
-            children: aU.prices.map((UU => (0, ic.jsx)(Td, {
-              ...UU
-            }, UU.itemName)))
-          }), (0, ic.jsx)(pX.c, {
+            children: zC.prices.map((CC => (0, Bw.jsx)(Ug, {
+              ...CC
+            }, CC.itemName)))
+          }), (0, Bw.jsx)(Fc.h, {
             className: "SmugglerPackBuy",
-            disabled: aU.soldOut || !HU || EU,
+            disabled: zC.soldOut || !yC || IC,
             onClick: () => {
-              XU(aU.slot)
+              cC(zC.slot)
             },
-            children: dU(Wd(pU, aU))
+            children: gC(Pg(FC, zC))
           })]
         })]
-      }, aU.justBought ? cU : 0)
+      }, zC.justBought ? wC : 0)
     }
 
-    function ld(UU) {
+    function Vg(CC) {
       let {
-        keys: pU,
-        open: aU,
-        onDismiss: EU,
-        wallet: cU,
-        deals: XU,
-        rotatesAtMs: dU,
-        status: HU,
-        pending: sU,
-        boughtCount: hU,
-        onBuy: DU,
-        panelRef: vU,
-        onKeyDown: AU
-      } = UU;
+        keys: FC,
+        open: zC,
+        onDismiss: IC,
+        wallet: wC,
+        deals: cC,
+        rotatesAtMs: gC,
+        status: yC,
+        pending: kC,
+        boughtCount: GC,
+        onBuy: vC,
+        panelRef: pC,
+        onKeyDown: nC
+      } = CC;
       const {
-        t: nU
-      } = (0, zc.J)(), MU = (0, rd.c)(pU, dU, aU);
-      return (0, ic.jsx)(UX.e, {
-        show: aU,
-        close: EU,
+        t: MC
+      } = (0, Ew.D)(), NC = (0, fg.e)(FC, gC, zC);
+      return (0, Bw.jsx)(Cc.e, {
+        show: zC,
+        close: IC,
         togglePointerLock: !1,
         ignorePressesAsShown: !0,
         className: "SmugglerPackOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SmugglerPackPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "smugglerPackTitle",
           tabIndex: -1,
-          ref: vU,
-          onKeyDown: AU,
-          children: [(0, ic.jsx)("span", {
+          ref: pC,
+          onKeyDown: nC,
+          children: [(0, Bw.jsx)("span", {
             className: "SmugglerPackStrap Left",
             "aria-hidden": "true"
-          }), (0, ic.jsx)("span", {
+          }), (0, Bw.jsx)("span", {
             className: "SmugglerPackStrap Right",
             "aria-hidden": "true"
-          }), (0, ic.jsxs)("header", {
+          }), (0, Bw.jsxs)("header", {
             className: "SmugglerPackFlap",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "smugglerPackTitle",
-                children: nU(pU.title)
-              }), (0, ic.jsx)("p", {
-                children: nU(pU.intro)
+                children: MC(FC.title)
+              }), (0, Bw.jsx)("p", {
+                children: MC(FC.intro)
               })]
-            }), (0, ic.jsxs)("div", {
+            }), (0, Bw.jsxs)("div", {
               className: "SmugglerPackFlapActions",
-              children: [(0, ic.jsx)("div", {
+              children: [(0, Bw.jsx)("div", {
                 className: "SmugglerPackWallet",
-                children: cU.map((UU => {
+                children: wC.map((CC => {
                   let {
-                    itemName: pU,
-                    amount: aU
-                  } = UU;
-                  return (0, ic.jsx)(Td, {
-                    itemName: pU,
-                    amount: aU,
-                    owned: aU
-                  }, pU)
+                    itemName: FC,
+                    amount: zC
+                  } = CC;
+                  return (0, Bw.jsx)(Ug, {
+                    itemName: FC,
+                    amount: zC,
+                    owned: zC
+                  }, FC)
                 }))
-              }), (0, ic.jsx)(pX.f, {
-                onClick: EU
+              }), (0, Bw.jsx)(Fc.m, {
+                onClick: IC
               })]
             })]
-          }), (0, ic.jsx)("div", {
+          }), (0, Bw.jsx)("div", {
             className: "SmugglerPackPockets",
-            children: XU.map((UU => (0, ic.jsx)(qd, {
-              keys: pU,
-              deal: UU,
-              pending: sU,
-              boughtCount: hU,
-              onBuy: DU
-            }, UU.slot)))
-          }), (0, ic.jsxs)("footer", {
+            children: cC.map((CC => (0, Bw.jsx)(Wg, {
+              keys: FC,
+              deal: CC,
+              pending: kC,
+              boughtCount: GC,
+              onBuy: vC
+            }, CC.slot)))
+          }), (0, Bw.jsxs)("footer", {
             className: "SmugglerPackBedroll",
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SmugglerPackRotates",
-              children: MU
-            }), null !== HU && (0, ic.jsx)("span", {
-              className: lc()("SmugglerPackStatus", HU.tone),
-              children: HU.text
+              children: NC
+            }), null !== yC && (0, Bw.jsx)("span", {
+              className: aw()("SmugglerPackStatus", yC.tone),
+              children: yC.text
             })]
           })]
         })
       })
     }
-    const Rd = "Doom Rivet",
-      Fd = "Doom Crest",
-      Pd = {
+    const ag = "Doom Rivet",
+      Hg = "Doom Crest",
+      Rg = {
         title: "skyblockGame:smugglerTitle",
         intro: "skyblockGame:smugglerIntro",
         buy: "skyblockGame:smugglerBuy",
@@ -7381,188 +7381,188 @@ export const modules = {
         rotatesHours: "skyblockGame:smugglerRotatesHours"
       };
 
-    function Id(UU) {
+    function Og(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(TE, pU.getSnapshot()),
-        EU = EX();
-      return aU.enabled ? (0, ic.jsx)(ld, {
-        keys: Pd,
-        open: aU.open,
-        onDismiss: pU.dismiss,
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(UI, FC.getSnapshot()),
+        IC = Ic();
+      return zC.enabled ? (0, Bw.jsx)(Vg, {
+        keys: Rg,
+        open: zC.open,
+        onDismiss: FC.dismiss,
         wallet: [{
-          itemName: Rd,
-          amount: aU.rivetsOwned
+          itemName: ag,
+          amount: zC.rivetsOwned
         }, {
-          itemName: Fd,
-          amount: aU.crestsOwned
+          itemName: Hg,
+          amount: zC.crestsOwned
         }],
-        deals: aU.deals.map((UU => ({
-          ...UU,
+        deals: zC.deals.map((CC => ({
+          ...CC,
           prices: [{
-            itemName: Rd,
-            amount: UU.rivets,
-            owned: aU.rivetsOwned
+            itemName: ag,
+            amount: CC.rivets,
+            owned: zC.rivetsOwned
           }, {
-            itemName: Fd,
-            amount: UU.crests,
-            owned: aU.crestsOwned
-          }].filter((UU => {
+            itemName: Hg,
+            amount: CC.crests,
+            owned: zC.crestsOwned
+          }].filter((CC => {
             let {
-              amount: pU
-            } = UU;
-            return pU > 0
+              amount: FC
+            } = CC;
+            return FC > 0
           }))
         }))),
-        rotatesAtMs: aU.rotatesAtMs,
-        status: aU.status,
-        pending: aU.pending,
-        boughtCount: aU.boughtCount,
-        onBuy: pU.buy,
-        panelRef: EU,
-        onKeyDown: aX
+        rotatesAtMs: zC.rotatesAtMs,
+        status: zC.status,
+        pending: zC.pending,
+        boughtCount: zC.boughtCount,
+        onBuy: FC.buy,
+        panelRef: IC,
+        onKeyDown: zc
       }) : null
     }
 
-    function Zd(UU) {
+    function bg(CC) {
       let {
-        phase: pU,
-        className: aU
-      } = UU;
-      return (0, ic.jsx)("span", {
-        className: lc()("SkyblockMoon", `Moon-${pU}`, aU),
+        phase: FC,
+        className: zC
+      } = CC;
+      return (0, Bw.jsx)("span", {
+        className: aw()("SkyblockMoon", `Moon-${FC}`, zC),
         "aria-hidden": "true"
       })
     }
 
-    function xd(UU) {
+    function xg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(qE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(WI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)();
-      return aU.enabled ? (0, ic.jsx)(Fc.d, {
+          t: IC
+        } = (0, Ew.D)();
+      return zC.enabled ? (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsx)("button", {
+        children: (0, Bw.jsx)("button", {
           type: "button",
           tabIndex: -1,
-          className: lc()("SkyblockPassageChip", aU.open && "Open"),
-          "aria-label": EU("skyblockGame:passageChipLabel", {
-            phase: aU.phaseName
+          className: aw()("SkyblockPassageChip", zC.open && "Open"),
+          "aria-label": IC("skyblockGame:passageChipLabel", {
+            phase: zC.phaseName
           }),
-          title: EU("skyblockGame:passageChipLabel", {
-            phase: aU.phaseName
+          title: IC("skyblockGame:passageChipLabel", {
+            phase: zC.phaseName
           }),
-          onMouseDown: UU => {
-            UU.preventDefault()
+          onMouseDown: CC => {
+            CC.preventDefault()
           },
-          onClick: pU.toggle,
-          children: (0, ic.jsx)(Zd, {
-            phase: aU.phase
-          }, aU.phase)
+          onClick: FC.toggle,
+          children: (0, Bw.jsx)(bg, {
+            phase: zC.phase
+          }, zC.phase)
         })
       }) : null
     }
 
-    function zd(UU) {
+    function Zg(CC) {
       let {
-        fish: pU
-      } = UU;
-      return (0, ic.jsxs)("li", {
+        fish: FC
+      } = CC;
+      return (0, Bw.jsxs)("li", {
         className: "SkyblockPassageFish",
-        children: [(0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)("span", {
           className: "SkyblockPassageFishIcon",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: pU.itemName,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: FC.itemName,
             amount: 0
           })
-        }), (0, ic.jsxs)("span", {
+        }), (0, Bw.jsxs)("span", {
           className: "SkyblockPassageFishText",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockPassageFishName",
-            children: pU.displayName
-          }), (0, ic.jsx)("span", {
+            children: FC.displayName
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockPassageFishWhere",
-            children: pU.where
+            children: FC.where
           })]
         })]
       })
     }
 
-    function Bd(UU) {
+    function Eg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(qE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(WI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX();
-      return aU.enabled ? (0, ic.jsx)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic();
+      return zC.enabled ? (0, Bw.jsx)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockPassagePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockPassageTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockPassageHeader",
-            children: [(0, ic.jsx)(Zd, {
-              phase: aU.phase,
+            children: [(0, Bw.jsx)(bg, {
+              phase: zC.phase,
               className: "SkyblockPassageHeaderMoon"
-            }), (0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            }), (0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockPassageTitle",
-                children: EU("skyblockGame:passageTitle")
-              }), (0, ic.jsx)("p", {
+                children: IC("skyblockGame:passageTitle")
+              }), (0, Bw.jsx)("p", {
                 className: "SkyblockPassagePhase",
-                children: aU.phaseName
+                children: zC.phaseName
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: pU.dismiss
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsx)("p", {
+          }), (0, Bw.jsx)("p", {
             className: "SkyblockPassageIntro",
-            children: EU("skyblockGame:passageIntro")
-          }), (0, ic.jsxs)("div", {
+            children: IC("skyblockGame:passageIntro")
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockPassageBody",
-            children: [(0, ic.jsxs)("section", {
+            children: [(0, Bw.jsxs)("section", {
               className: "SkyblockPassageColumn",
-              children: [(0, ic.jsx)("h3", {
-                children: EU("skyblockGame:passageVisiting")
-              }), (0, ic.jsx)("ul", {
+              children: [(0, Bw.jsx)("h3", {
+                children: IC("skyblockGame:passageVisiting")
+              }), (0, Bw.jsx)("ul", {
                 className: "SkyblockPassageList",
-                children: aU.visitors.map((UU => (0, ic.jsx)(zd, {
-                  fish: UU
-                }, UU.itemName)))
+                children: zC.visitors.map((CC => (0, Bw.jsx)(Zg, {
+                  fish: CC
+                }, CC.itemName)))
               })]
-            }), (0, ic.jsxs)("section", {
+            }), (0, Bw.jsxs)("section", {
               className: "SkyblockPassageColumn",
-              children: [null !== aU.resting && (0, ic.jsxs)(ic.Fragment, {
-                children: [(0, ic.jsx)("h3", {
-                  children: EU("skyblockGame:passageResting")
-                }), (0, ic.jsx)("ul", {
+              children: [null !== zC.resting && (0, Bw.jsxs)(Bw.Fragment, {
+                children: [(0, Bw.jsx)("h3", {
+                  children: IC("skyblockGame:passageResting")
+                }), (0, Bw.jsx)("ul", {
                   className: "SkyblockPassageList Resting",
-                  children: (0, ic.jsx)(zd, {
-                    fish: aU.resting
+                  children: (0, Bw.jsx)(Zg, {
+                    fish: zC.resting
                   })
                 })]
-              }), (0, ic.jsxs)("p", {
+              }), (0, Bw.jsxs)("p", {
                 className: "SkyblockPassageNext",
-                children: [(0, ic.jsx)(Zd, {
-                  phase: aU.nextPhase
-                }), (0, ic.jsx)("span", {
-                  children: aU.next
+                children: [(0, Bw.jsx)(bg, {
+                  phase: zC.nextPhase
+                }), (0, Bw.jsx)("span", {
+                  children: zC.next
                 })]
               })]
             })]
@@ -7571,669 +7571,669 @@ export const modules = {
       }) : null
     }
 
-    function ud() {
-      return (0, ic.jsx)("span", {
+    function Qg() {
+      return (0, Bw.jsx)("span", {
         className: "SkyblockLampLightSparkle",
         "aria-hidden": "true",
-        children: [0, 1, 2, 3, 4, 5].map((UU => (0, ic.jsx)("i", {
+        children: [0, 1, 2, 3, 4, 5].map((CC => (0, Bw.jsx)("i", {
           style: {
-            "--sparkle-index": UU
+            "--sparkle-index": CC
           }
-        }, UU)))
+        }, CC)))
       })
     }
 
-    function Yd(UU) {
-      var pU;
+    function Dg(CC) {
+      var FC;
       let {
-        charm: aU,
-        view: EU,
-        controller: cU
-      } = UU;
+        charm: zC,
+        view: IC,
+        controller: wC
+      } = CC;
       const {
-        t: XU
-      } = (0, zc.J)(), dU = EU.shop, HU = (null === (pU = EU.sparkle) || void 0 === pU ? void 0 : pU.id) === aU.id;
-      return (0, ic.jsxs)("li", {
-        className: lc()("SkyblockLampLightCharm", aU.owned && "Owned", aU.socketed && "Socketed"),
-        children: [HU && (0, ic.jsx)(ud, {}, EU.sparkle.count), (0, ic.jsx)("h4", {
-          children: aU.name
-        }), (0, ic.jsx)("p", {
+        t: cC
+      } = (0, Ew.D)(), gC = IC.shop, yC = (null === (FC = IC.sparkle) || void 0 === FC ? void 0 : FC.id) === zC.id;
+      return (0, Bw.jsxs)("li", {
+        className: aw()("SkyblockLampLightCharm", zC.owned && "Owned", zC.socketed && "Socketed"),
+        children: [yC && (0, Bw.jsx)(Qg, {}, IC.sparkle.count), (0, Bw.jsx)("h4", {
+          children: zC.name
+        }), (0, Bw.jsx)("p", {
           className: "SkyblockLampLightEffect",
-          children: aU.effect
-        }), (0, ic.jsx)("ul", {
+          children: zC.effect
+        }), (0, Bw.jsx)("ul", {
           className: "SkyblockLampLightOdds",
-          children: aU.lines.map((UU => (0, ic.jsxs)("li", {
-            className: lc()("SkyblockLampLightOddsLine", "better" === UU.tone ? "Better" : "worse" === UU.tone ? "Worse" : "Same"),
-            children: [(0, ic.jsx)("span", {
+          children: zC.lines.map((CC => (0, Bw.jsxs)("li", {
+            className: aw()("SkyblockLampLightOddsLine", "better" === CC.tone ? "Better" : "worse" === CC.tone ? "Worse" : "Same"),
+            children: [(0, Bw.jsx)("span", {
               className: "Before",
-              children: UU.before
-            }), (0, ic.jsx)("span", {
+              children: CC.before
+            }), (0, Bw.jsx)("span", {
               className: "Arrow",
               children: "\u2192"
-            }), (0, ic.jsx)("span", {
+            }), (0, Bw.jsx)("span", {
               className: "After",
-              children: UU.after
+              children: CC.after
             })]
-          }, UU.label)))
-        }), (0, ic.jsx)("div", {
+          }, CC.label)))
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockLampLightCharmAction",
-          children: aU.owned ? aU.socketed ? (0, ic.jsxs)(ic.Fragment, {
-            children: [(0, ic.jsx)("span", {
+          children: zC.owned ? zC.socketed ? (0, Bw.jsxs)(Bw.Fragment, {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockLampLightBadge",
-              children: XU("skyblockGame:lampLightSocketed")
-            }), (0, ic.jsx)(pX.V, {
-              disabled: !EU.canCommand,
-              ariaLabel: XU("skyblockGame:lampLightRemoveLabel", {
-                charm: aU.name
+              children: cC("skyblockGame:lampLightSocketed")
+            }), (0, Bw.jsx)(Fc.bb, {
+              disabled: !IC.canCommand,
+              ariaLabel: cC("skyblockGame:lampLightRemoveLabel", {
+                charm: zC.name
               }),
               onClick: () => {
-                cU.socket(null)
+                wC.socket(null)
               },
-              children: XU("skyblockGame:lampLightRemove")
+              children: cC("skyblockGame:lampLightRemove")
             })]
-          }) : (0, ic.jsx)(pX.c, {
-            disabled: !EU.canCommand || !dU.heldRod,
-            ariaLabel: XU("skyblockGame:lampLightSocketLabel", {
-              charm: aU.name
+          }) : (0, Bw.jsx)(Fc.h, {
+            disabled: !IC.canCommand || !gC.heldRod,
+            ariaLabel: cC("skyblockGame:lampLightSocketLabel", {
+              charm: zC.name
             }),
             onClick: () => {
-              cU.socket(aU.id)
+              wC.socket(zC.id)
             },
-            children: XU("skyblockGame:lampLightSocket")
-          }) : (0, ic.jsx)(pX.c, {
-            disabled: !EU.canCommand || !aU.affordable,
-            ariaLabel: XU("skyblockGame:lampLightBuyLabel", {
-              item: aU.name,
-              cost: aU.cost
+            children: cC("skyblockGame:lampLightSocket")
+          }) : (0, Bw.jsx)(Fc.h, {
+            disabled: !IC.canCommand || !zC.affordable,
+            ariaLabel: cC("skyblockGame:lampLightBuyLabel", {
+              item: zC.name,
+              cost: zC.cost
             }),
             onClick: () => {
-              cU.buy(aU.id)
+              wC.buy(zC.id)
             },
-            children: aU.cost
+            children: zC.cost
           })
         })]
       })
     }
 
-    function Nd(UU) {
-      var pU;
+    function ug(CC) {
+      var FC;
       let {
-        tint: aU,
-        view: EU,
-        controller: cU
-      } = UU;
+        tint: zC,
+        view: IC,
+        controller: wC
+      } = CC;
       const {
-        t: XU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("li", {
-        className: lc()("SkyblockLampLightTint", aU.wearing && "Wearing"),
+        t: cC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("li", {
+        className: aw()("SkyblockLampLightTint", zC.wearing && "Wearing"),
         style: {
-          "--tint-colour": aU.colour
+          "--tint-colour": zC.colour
         },
-        children: [(null === (pU = EU.sparkle) || void 0 === pU ? void 0 : pU.id) === aU.id && (0, ic.jsx)(ud, {}, EU.sparkle.count), (0, ic.jsx)("span", {
+        children: [(null === (FC = IC.sparkle) || void 0 === FC ? void 0 : FC.id) === zC.id && (0, Bw.jsx)(Qg, {}, IC.sparkle.count), (0, Bw.jsx)("span", {
           className: "SkyblockLampLightSwatch",
           "aria-hidden": "true"
-        }), (0, ic.jsx)("span", {
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockLampLightTintName",
-          children: aU.name
-        }), aU.wearing ? (0, ic.jsx)("span", {
+          children: zC.name
+        }), zC.wearing ? (0, Bw.jsx)("span", {
           className: "SkyblockLampLightBadge",
-          children: XU("skyblockGame:lampLightWearing")
-        }) : (0, ic.jsx)(pX.c, {
-          disabled: !EU.canCommand || !aU.owned && !aU.affordable,
-          ariaLabel: aU.owned ? XU("skyblockGame:lampLightWearLabel", {
-            tint: aU.name
-          }) : XU("skyblockGame:lampLightBuyLabel", {
-            item: aU.name,
-            cost: aU.cost
+          children: cC("skyblockGame:lampLightWearing")
+        }) : (0, Bw.jsx)(Fc.h, {
+          disabled: !IC.canCommand || !zC.owned && !zC.affordable,
+          ariaLabel: zC.owned ? cC("skyblockGame:lampLightWearLabel", {
+            tint: zC.name
+          }) : cC("skyblockGame:lampLightBuyLabel", {
+            item: zC.name,
+            cost: zC.cost
           }),
           onClick: () => {
-            aU.owned ? cU.wearTint(aU.id) : cU.buy(aU.id)
+            zC.owned ? wC.wearTint(zC.id) : wC.buy(zC.id)
           },
-          children: aU.owned ? XU("skyblockGame:lampLightWear") : aU.cost
+          children: zC.owned ? cC("skyblockGame:lampLightWear") : zC.cost
         })]
       })
     }
 
-    function Ld(UU) {
+    function qg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(LE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(qI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = aU.shop;
-      return (0, ic.jsxs)("div", {
+          t: IC
+        } = (0, Ew.D)(),
+        wC = zC.shop;
+      return (0, Bw.jsxs)("div", {
         className: "SkyblockLampLightTab",
-        children: [(0, ic.jsxs)("div", {
+        children: [(0, Bw.jsxs)("div", {
           className: "SkyblockLampLightTop",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockLampLightBalance",
-            children: aU.balance
-          }), (0, ic.jsxs)("button", {
+            children: zC.balance
+          }), (0, Bw.jsxs)("button", {
             type: "button",
             role: "switch",
-            "aria-checked": aU.releasing,
-            className: lc()("SkyblockLampLightSwitch", aU.releasing && "On"),
-            disabled: aU.releasing ? "ready" !== aU.status : !aU.canCommand,
+            "aria-checked": zC.releasing,
+            className: aw()("SkyblockLampLightSwitch", zC.releasing && "On"),
+            disabled: zC.releasing ? "ready" !== zC.status : !zC.canCommand,
             onClick: () => {
-              pU.setRelease(!aU.releasing)
+              FC.setRelease(!zC.releasing)
             },
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockLampLightSwitchTrack",
               "aria-hidden": "true",
-              children: (0, ic.jsx)("span", {
+              children: (0, Bw.jsx)("span", {
                 className: "SkyblockLampLightSwitchKnob"
               })
-            }), EU("skyblockGame:lampLightRelease")]
-          }), (0, ic.jsx)("span", {
+            }), IC("skyblockGame:lampLightRelease")]
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockLampLightHint",
-            children: EU("skyblockGame:lampLightReleaseHint")
+            children: IC("skyblockGame:lampLightReleaseHint")
           })]
-        }), null !== aU.notice && (0, ic.jsx)("p", {
+        }), null !== zC.notice && (0, Bw.jsx)("p", {
           className: "SkyblockLampLightNotice",
           role: "status",
-          children: aU.notice
-        }), null !== cU && (0, ic.jsxs)(ic.Fragment, {
-          children: [(0, ic.jsxs)("div", {
+          children: zC.notice
+        }), null !== wC && (0, Bw.jsxs)(Bw.Fragment, {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockLampLightSectionHead",
-            children: [(0, ic.jsx)("h3", {
-              children: EU("skyblockGame:lampLightCharms")
-            }), (0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("h3", {
+              children: IC("skyblockGame:lampLightCharms")
+            }), (0, Bw.jsx)("span", {
               className: "SkyblockLampLightOddsFor",
-              children: cU.oddsFor
-            }), (0, ic.jsx)("div", {
+              children: wC.oddsFor
+            }), (0, Bw.jsx)("div", {
               className: "SkyblockLampLightSituations",
               role: "group",
-              children: ["open", "bloom"].map((UU => (0, ic.jsx)("button", {
+              children: ["open", "bloom"].map((CC => (0, Bw.jsx)("button", {
                 type: "button",
-                "aria-pressed": aU.situation === UU,
-                className: lc()("SkyblockLampLightSituation", aU.situation === UU && "Selected"),
+                "aria-pressed": zC.situation === CC,
+                className: aw()("SkyblockLampLightSituation", zC.situation === CC && "Selected"),
                 onClick: () => {
-                  pU.setSituation(UU)
+                  FC.setSituation(CC)
                 },
-                children: EU("open" === UU ? "skyblockGame:lampLightOpenWater" : "skyblockGame:lampLightInBloom")
-              }, UU)))
+                children: IC("open" === CC ? "skyblockGame:lampLightOpenWater" : "skyblockGame:lampLightInBloom")
+              }, CC)))
             })]
-          }), !cU.heldRod && (0, ic.jsx)("p", {
+          }), !wC.heldRod && (0, Bw.jsx)("p", {
             className: "SkyblockLampLightHoldRod",
-            children: EU("skyblockGame:lampLightHoldRod")
-          }), (0, ic.jsx)("ul", {
+            children: IC("skyblockGame:lampLightHoldRod")
+          }), (0, Bw.jsx)("ul", {
             className: "SkyblockLampLightCharms",
-            children: cU.charms.map((UU => (0, ic.jsx)(Yd, {
-              charm: UU,
-              view: aU,
-              controller: pU
-            }, UU.id)))
-          }), (0, ic.jsx)("div", {
+            children: wC.charms.map((CC => (0, Bw.jsx)(Dg, {
+              charm: CC,
+              view: zC,
+              controller: FC
+            }, CC.id)))
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockLampLightSectionHead",
-            children: (0, ic.jsx)("h3", {
-              children: EU("skyblockGame:lampLightTints")
+            children: (0, Bw.jsx)("h3", {
+              children: IC("skyblockGame:lampLightTints")
             })
-          }), (0, ic.jsxs)("ul", {
+          }), (0, Bw.jsxs)("ul", {
             className: "SkyblockLampLightTints",
-            children: [(0, ic.jsxs)("li", {
-              className: lc()("SkyblockLampLightTint", "Islands", cU.wearingIslandColours && "Wearing"),
-              children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsxs)("li", {
+              className: aw()("SkyblockLampLightTint", "Islands", wC.wearingIslandColours && "Wearing"),
+              children: [(0, Bw.jsx)("span", {
                 className: "SkyblockLampLightSwatch",
                 "aria-hidden": "true"
-              }), (0, ic.jsx)("span", {
+              }), (0, Bw.jsx)("span", {
                 className: "SkyblockLampLightTintName",
-                children: EU("skyblockGame:lampLightIslandColours")
-              }), cU.wearingIslandColours ? (0, ic.jsx)("span", {
+                children: IC("skyblockGame:lampLightIslandColours")
+              }), wC.wearingIslandColours ? (0, Bw.jsx)("span", {
                 className: "SkyblockLampLightBadge",
-                children: EU("skyblockGame:lampLightWearing")
-              }) : (0, ic.jsx)(pX.c, {
-                disabled: !aU.canCommand,
-                ariaLabel: EU("skyblockGame:lampLightWearLabel", {
-                  tint: EU("skyblockGame:lampLightIslandColours")
+                children: IC("skyblockGame:lampLightWearing")
+              }) : (0, Bw.jsx)(Fc.h, {
+                disabled: !zC.canCommand,
+                ariaLabel: IC("skyblockGame:lampLightWearLabel", {
+                  tint: IC("skyblockGame:lampLightIslandColours")
                 }),
                 onClick: () => {
-                  pU.wearTint(null)
+                  FC.wearTint(null)
                 },
-                children: EU("skyblockGame:lampLightWear")
+                children: IC("skyblockGame:lampLightWear")
               })]
-            }), cU.tints.map((UU => (0, ic.jsx)(Nd, {
-              tint: UU,
-              view: aU,
-              controller: pU
-            }, UU.id)))]
+            }), wC.tints.map((CC => (0, Bw.jsx)(ug, {
+              tint: CC,
+              view: zC,
+              controller: FC
+            }, CC.id)))]
           })]
         })]
       })
     }
 
-    function Gd(UU) {
+    function dg(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(LE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(qI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)();
-      return aU.releasing ? (0, ic.jsx)(Fc.d, {
-        children: (0, ic.jsxs)("button", {
+          t: IC
+        } = (0, Ew.D)();
+      return zC.releasing ? (0, Bw.jsx)(Rw.e, {
+        children: (0, Bw.jsxs)("button", {
           type: "button",
           className: "SkyblockLampLightPill",
           onClick: () => {
-            pU.setRelease(!1)
+            FC.setRelease(!1)
           },
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockLampLightPillOrb",
             "aria-hidden": "true"
-          }), (0, ic.jsxs)("span", {
+          }), (0, Bw.jsxs)("span", {
             className: "SkyblockLampLightPillText SmallTextBold",
-            children: [EU("skyblockGame:lampLightReleasing"), " \xb7 ", aU.balance]
-          }), (0, ic.jsx)("span", {
+            children: [IC("skyblockGame:lampLightReleasing"), " \xb7 ", zC.balance]
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockLampLightPillStop SmallTextBold",
-            children: EU("skyblockGame:lampLightKeepCatches")
-          }), null !== aU.gained && (0, ic.jsx)("span", {
+            children: IC("skyblockGame:lampLightKeepCatches")
+          }), null !== zC.gained && (0, Bw.jsx)("span", {
             className: "SkyblockLampLightPillGain SmallTextBold",
             "aria-hidden": "true",
-            children: aU.gained.text
-          }, aU.gained.count)]
+            children: zC.gained.text
+          }, zC.gained.count)]
         })
       }) : null
     }
 
-    function Sd(UU) {
+    function hg(CC) {
       let {
-        island: pU,
-        view: aU,
-        aim: EU
-      } = UU;
+        island: FC,
+        view: zC,
+        aim: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, zc.J)(), XU = pU.featuredFish;
-      return (0, ic.jsxs)("li", {
-        className: lc()("SkyblockKeepersChairIsland", `Island-${pU.id}`, pU.favoured && "Aimed", !pU.relit && "Dark"),
-        children: [(0, ic.jsx)("h3", {
-          children: pU.name
-        }), pU.relit && null !== XU ? (0, ic.jsxs)("div", {
+        t: wC
+      } = (0, Ew.D)(), cC = FC.featuredFish;
+      return (0, Bw.jsxs)("li", {
+        className: aw()("SkyblockKeepersChairIsland", `Island-${FC.id}`, FC.favoured && "Aimed", !FC.relit && "Dark"),
+        children: [(0, Bw.jsx)("h3", {
+          children: FC.name
+        }), FC.relit && null !== cC ? (0, Bw.jsxs)("div", {
           className: "SkyblockKeepersChairNotice",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairNoticeLabel",
-            children: cU("skyblockGame:keepersChairTideNotice")
-          }), (0, ic.jsx)("span", {
+            children: wC("skyblockGame:keepersChairTideNotice")
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairFish",
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: XU.itemName,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: cC.itemName,
               amount: 0
             })
-          }), (0, ic.jsx)("span", {
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairFishName",
-            children: XU.displayName
+            children: cC.displayName
           })]
-        }) : (0, ic.jsx)("div", {
+        }) : (0, Bw.jsx)("div", {
           className: "SkyblockKeepersChairNotice",
-          children: (0, ic.jsx)("span", {
+          children: (0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairDarkLens",
-            children: cU("skyblockGame:keepersChairDark")
+            children: wC("skyblockGame:keepersChairDark")
           })
-        }), pU.relit && (pU.favoured ? (0, ic.jsx)("span", {
+        }), FC.relit && (FC.favoured ? (0, Bw.jsx)("span", {
           className: "SkyblockKeepersChairAimedBadge",
-          children: cU("skyblockGame:keepersChairAimed")
-        }) : (0, ic.jsx)(pX.c, {
+          children: wC("skyblockGame:keepersChairAimed")
+        }) : (0, Bw.jsx)(Fc.h, {
           className: "SkyblockKeepersChairAim",
-          disabled: !aU.canAim,
-          ariaLabel: cU("skyblockGame:keepersChairAimLabel", {
-            island: pU.name
+          disabled: !zC.canAim,
+          ariaLabel: wC("skyblockGame:keepersChairAimLabel", {
+            island: FC.name
           }),
           onClick: () => {
-            EU(pU.id)
+            IC(FC.id)
           },
-          children: cU("skyblockGame:keepersChairAim")
+          children: wC("skyblockGame:keepersChairAim")
         }))]
-      }, pU.favoured ? aU.aimedCount : 0)
+      }, FC.favoured ? zC.aimedCount : 0)
     }
 
-    function jd(UU) {
+    function Tg(CC) {
       let {
-        controller: pU,
-        lampLight: aU
-      } = UU;
-      const EU = (0, Bc.e)(IE, pU.getSnapshot()),
-        cU = (0, Bc.e)(LE, aU.getSnapshot()),
-        [XU, dU] = (0, IU.useState)("lamp"),
+        controller: FC,
+        lampLight: zC
+      } = CC;
+      const IC = (0, Qw.g)(OI, FC.getSnapshot()),
+        wC = (0, Qw.g)(qI, zC.getSnapshot()),
+        [cC, gC] = (0, bC.useState)("lamp"),
         {
-          t: HU
-        } = (0, zc.J)(),
-        sU = EX();
-      if (!EU.enabled) return null;
-      const hU = "light" === XU && cU.enabled;
-      return (0, ic.jsx)(UX.e, {
-        show: EU.open,
-        close: pU.dismiss,
+          t: yC
+        } = (0, Ew.D)(),
+        kC = Ic();
+      if (!IC.enabled) return null;
+      const GC = "light" === cC && wC.enabled;
+      return (0, Bw.jsx)(Cc.e, {
+        show: IC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
-          className: lc()("SkyblockSkillsPanel", "SkyblockKeepersChairPanel", hU && "OnLampLight"),
+        children: (0, Bw.jsxs)("section", {
+          className: aw()("SkyblockSkillsPanel", "SkyblockKeepersChairPanel", GC && "OnLampLight"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockKeepersChairTitle",
           tabIndex: -1,
-          ref: sU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: kC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockKeepersChairHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockKeepersChairTitle",
-                children: HU("skyblockGame:keepersChairTitle")
-              }), (0, ic.jsx)("p", {
-                children: HU(hU ? "skyblockGame:keeperWickLampLightWelcome" : "skyblockGame:keeperWickKeepersChairWelcome")
+                children: yC("skyblockGame:keepersChairTitle")
+              }), (0, Bw.jsx)("p", {
+                children: yC(GC ? "skyblockGame:keeperWickLampLightWelcome" : "skyblockGame:keeperWickKeepersChairWelcome")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              ariaLabel: HU("skyblockGame:keepersChairClose"),
-              onClick: pU.dismiss
+              ariaLabel: yC("skyblockGame:keepersChairClose"),
+              onClick: FC.dismiss
             })]
-          }), cU.enabled && (0, ic.jsx)("div", {
+          }), wC.enabled && (0, Bw.jsx)("div", {
             className: "SkyblockKeepersChairTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: ["lamp", "light"].map((UU => (0, ic.jsxs)("button", {
+            children: ["lamp", "light"].map((CC => (0, Bw.jsxs)("button", {
               type: "button",
               role: "tab",
-              "aria-selected": "light" === UU === hU,
+              "aria-selected": "light" === CC === GC,
               "data-pad-tab": !0,
-              "data-pad-selected": "light" === UU === hU ? "true" : void 0,
-              className: lc()("SkyblockKeepersChairTab", "light" === UU === hU && "Selected"),
+              "data-pad-selected": "light" === CC === GC ? "true" : void 0,
+              className: aw()("SkyblockKeepersChairTab", "light" === CC === GC && "Selected"),
               onClick: () => {
-                dU(UU)
+                gC(CC)
               },
-              children: [HU("lamp" === UU ? "skyblockGame:lampLightChairTab" : "skyblockGame:lampLightTab"), "light" === UU && (0, ic.jsx)("span", {
+              children: [yC("lamp" === CC ? "skyblockGame:lampLightChairTab" : "skyblockGame:lampLightTab"), "light" === CC && (0, Bw.jsx)("span", {
                 className: "SkyblockKeepersChairTabBalance",
-                children: cU.balance
+                children: wC.balance
               })]
-            }, UU)))
-          }), (0, ic.jsx)("div", {
+            }, CC)))
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockKeepersChairTabPanel",
             "data-pad-tab-panel": !0,
-            children: hU ? (0, ic.jsx)(Ld, {
-              controller: aU
-            }) : (0, ic.jsx)(ed, {
-              view: EU,
-              controller: pU
+            children: GC ? (0, Bw.jsx)(qg, {
+              controller: zC
+            }) : (0, Bw.jsx)(Bg, {
+              view: IC,
+              controller: FC
             })
           })]
         })
       })
     }
 
-    function ed(UU) {
+    function Bg(CC) {
       let {
-        view: pU,
-        controller: aU
-      } = UU;
+        view: FC,
+        controller: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)(ic.Fragment, {
-        children: [(0, ic.jsx)("ul", {
+        t: IC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)(Bw.Fragment, {
+        children: [(0, Bw.jsx)("ul", {
           className: "SkyblockKeepersChairIslands",
-          children: pU.islands.map((UU => (0, ic.jsx)(Sd, {
-            island: UU,
-            view: pU,
-            aim: aU.aim
-          }, UU.id)))
-        }), null !== pU.almanac && (0, ic.jsxs)("div", {
+          children: FC.islands.map((CC => (0, Bw.jsx)(hg, {
+            island: CC,
+            view: FC,
+            aim: zC.aim
+          }, CC.id)))
+        }), null !== FC.almanac && (0, Bw.jsxs)("div", {
           className: "SkyblockKeepersChairAlmanac",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairAlmanacLabel",
-            children: EU("skyblockGame:passageTitle")
-          }), (0, ic.jsxs)("span", {
+            children: IC("skyblockGame:passageTitle")
+          }), (0, Bw.jsxs)("span", {
             className: "SkyblockKeepersChairAlmanacWeek",
-            children: [(0, ic.jsx)(Zd, {
-              phase: pU.almanac.phase
-            }), pU.almanac.phaseName]
-          }), (0, ic.jsxs)("span", {
+            children: [(0, Bw.jsx)(bg, {
+              phase: FC.almanac.phase
+            }), FC.almanac.phaseName]
+          }), (0, Bw.jsxs)("span", {
             className: "SkyblockKeepersChairAlmanacWeek Next",
-            children: [(0, ic.jsx)(Zd, {
-              phase: pU.almanac.nextPhase
-            }), pU.almanac.next]
+            children: [(0, Bw.jsx)(bg, {
+              phase: FC.almanac.nextPhase
+            }), FC.almanac.next]
           })]
-        }), (0, ic.jsxs)("footer", {
+        }), (0, Bw.jsxs)("footer", {
           className: "SkyblockKeepersChairFooter",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockKeepersChairFavour",
-            children: EU("skyblockGame:keepersChairFavour")
-          }), pU.aimed && (0, ic.jsx)(pX.V, {
+            children: IC("skyblockGame:keepersChairFavour")
+          }), FC.aimed && (0, Bw.jsx)(Fc.bb, {
             className: "SkyblockKeepersChairRest",
-            disabled: !pU.canAim,
+            disabled: !FC.canAim,
             onClick: () => {
-              aU.aim(null)
+              zC.aim(null)
             },
-            children: EU("skyblockGame:keepersChairRest")
+            children: IC("skyblockGame:keepersChairRest")
           })]
-        }), null !== pU.status && (0, ic.jsx)("p", {
-          className: lc()("SkyblockKeepersChairStatus", "refused" === pU.status.tone ? "Refused" : "Shines"),
+        }), null !== FC.status && (0, Bw.jsx)("p", {
+          className: aw()("SkyblockKeepersChairStatus", "refused" === FC.status.tone ? "Refused" : "Shines"),
           role: "status",
-          children: pU.status.text
+          children: FC.status.text
         })]
       })
     }
 
-    function Qd(UU) {
+    function Xg(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(xE, pU.getSnapshot());
-      if (!EU.enabled) return null;
-      const cU = EU.freshCount > 0 ? aU("skyblockGame:reachLogOpenNews", {
-        count: EU.freshCount
-      }) : aU("skyblockGame:reachLogOpen");
-      return (0, ic.jsx)(Fc.d, {
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(xI, FC.getSnapshot());
+      if (!IC.enabled) return null;
+      const wC = IC.freshCount > 0 ? zC("skyblockGame:reachLogOpenNews", {
+        count: IC.freshCount
+      }) : zC("skyblockGame:reachLogOpen");
+      return (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsxs)("button", {
+        children: (0, Bw.jsxs)("button", {
           type: "button",
-          className: lc()("SkyblockReachLogButton", EU.freshCount > 0 && "HasNews", EU.pending && "Pending"),
-          "aria-label": cU,
-          title: cU,
-          onClick: pU.ask,
-          children: [EU.news && (0, ic.jsx)("span", {
+          className: aw()("SkyblockReachLogButton", IC.freshCount > 0 && "HasNews", IC.pending && "Pending"),
+          "aria-label": wC,
+          title: wC,
+          onClick: FC.ask,
+          children: [IC.news && (0, Bw.jsx)("span", {
             className: "SkyblockReachLogPulse",
             "aria-hidden": "true"
-          }, `pulse:${EU.newsToken}`), (0, ic.jsx)("span", {
-            className: lc()("SkyblockReachLogIcon", EU.news && "Jump"),
+          }, `pulse:${IC.newsToken}`), (0, Bw.jsx)("span", {
+            className: aw()("SkyblockReachLogIcon", IC.news && "Jump"),
             "aria-hidden": "true",
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: BE,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: EI,
               amount: 0
             })
-          }, `icon:${EU.newsToken}`), EU.freshCount > 0 && (0, ic.jsx)("span", {
+          }, `icon:${IC.newsToken}`), IC.freshCount > 0 && (0, Bw.jsx)("span", {
             className: "SkyblockReachLogBadge",
-            children: EU.freshCount
+            children: IC.freshCount
           })]
         })
       })
     }
 
-    function td(UU) {
+    function mg(CC) {
       let {
-        gift: pU
-      } = UU;
-      return (0, ic.jsx)("li", {
-        className: lc()("SkyblockRegularsGift", pU.given && "Given"),
-        children: pU.text
+        gift: FC
+      } = CC;
+      return (0, Bw.jsx)("li", {
+        className: aw()("SkyblockRegularsGift", FC.given && "Given"),
+        children: FC.text
       })
     }
 
-    function Jd(UU) {
+    function Lg(CC) {
       let {
-        regular: pU
-      } = UU;
+        regular: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("li", {
-        className: lc()("SkyblockRegularsCard", pU.tagged ? "Tagged" : "Untagged", pU.resting && "Resting"),
-        children: [(0, ic.jsxs)("div", {
+        t: zC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("li", {
+        className: aw()("SkyblockRegularsCard", FC.tagged ? "Tagged" : "Untagged", FC.resting && "Resting"),
+        children: [(0, Bw.jsxs)("div", {
           className: "SkyblockRegularsCardTop",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockRegularsIcon",
-            title: pU.fishName,
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: pU.itemName,
+            title: FC.fishName,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: FC.itemName,
               amount: 0
             })
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockRegularsNames",
-            children: [(0, ic.jsx)("h3", {
-              children: pU.name
-            }), (0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("h3", {
+              children: FC.name
+            }), (0, Bw.jsx)("span", {
               className: "SkyblockRegularsFish",
-              children: pU.fishName
+              children: FC.fishName
             })]
           })]
-        }), (0, ic.jsx)("p", {
+        }), (0, Bw.jsx)("p", {
           className: "SkyblockRegularsLine",
-          children: pU.line
-        }), (0, ic.jsxs)("p", {
+          children: FC.line
+        }), (0, Bw.jsxs)("p", {
           className: "SkyblockRegularsStats",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockRegularsSize",
-            children: pU.size
-          }), pU.tagged && (0, ic.jsx)("span", {
+            children: FC.size
+          }), FC.tagged && (0, Bw.jsx)("span", {
             className: "SkyblockRegularsMeetings",
-            children: pU.resting ? aU("skyblockGame:regularsResting") : pU.meetings
+            children: FC.resting ? zC("skyblockGame:regularsResting") : FC.meetings
           })]
-        }), (0, ic.jsx)("p", {
+        }), (0, Bw.jsx)("p", {
           className: "SkyblockRegularsChance",
-          children: pU.chance
-        }), (0, ic.jsx)("ul", {
+          children: FC.chance
+        }), (0, Bw.jsx)("ul", {
           className: "SkyblockRegularsGifts",
-          children: pU.gifts.map((UU => (0, ic.jsx)(td, {
-            gift: UU
-          }, UU.text)))
-        }), pU.history.length > 0 && (0, ic.jsx)("ul", {
+          children: FC.gifts.map((CC => (0, Bw.jsx)(mg, {
+            gift: CC
+          }, CC.text)))
+        }), FC.history.length > 0 && (0, Bw.jsx)("ul", {
           className: "SkyblockRegularsHistory",
-          children: pU.history.map(((UU, pU) => (0, ic.jsx)("li", {
-            children: UU
-          }, pU)))
+          children: FC.history.map(((CC, FC) => (0, Bw.jsx)("li", {
+            children: CC
+          }, FC)))
         })]
       })
     }
 
-    function yd(UU) {
+    function lg(CC) {
       let {
-        controller: pU,
-        island: aU
-      } = UU;
+        controller: FC,
+        island: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)(), cU = (0, Bc.e)(Ec, pU.getSnapshot()), XU = cU.islands.find((UU => UU.id === aU));
-      if (!cU.enabled || void 0 === XU) return null;
-      const dU = EU("skyblockGame:regularsOpen");
-      return (0, ic.jsxs)("button", {
+        t: IC
+      } = (0, Ew.D)(), wC = (0, Qw.g)(zw, FC.getSnapshot()), cC = wC.islands.find((CC => CC.id === zC));
+      if (!wC.enabled || void 0 === cC) return null;
+      const gC = IC("skyblockGame:regularsOpen");
+      return (0, Bw.jsxs)("button", {
         type: "button",
         className: "SkyblockRegularsStrip",
-        "aria-label": dU,
-        title: dU,
+        "aria-label": gC,
+        title: gC,
         onClick: () => {
-          pU.openIsland(aU)
+          FC.openIsland(zC)
         },
-        children: [(0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)("span", {
           className: "SkyblockRegularsStripTitle",
-          children: EU("skyblockGame:regularsTitle")
-        }), XU.regulars.map((UU => (0, ic.jsx)("span", {
-          className: lc()("SkyblockRegularsStripIcon", UU.tagged && "Tagged"),
-          title: UU.name,
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: UU.itemName,
+          children: IC("skyblockGame:regularsTitle")
+        }), cC.regulars.map((CC => (0, Bw.jsx)("span", {
+          className: aw()("SkyblockRegularsStripIcon", CC.tagged && "Tagged"),
+          title: CC.name,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: CC.itemName,
             amount: 0
           })
-        }, UU.id)))]
+        }, CC.id)))]
       })
     }
 
-    function kd(UU) {
-      var pU;
+    function eg(CC) {
+      var FC;
       let {
-        controller: aU
-      } = UU;
-      const EU = (0, Bc.e)(Ec, aU.getSnapshot()),
+        controller: zC
+      } = CC;
+      const IC = (0, Qw.g)(zw, zC.getSnapshot()),
         {
-          t: cU
-        } = (0, zc.J)(),
-        XU = EX();
-      if (!EU.enabled) return null;
-      const dU = null !== (pU = EU.islands.find((UU => UU.id === EU.selected))) && void 0 !== pU ? pU : null;
-      return (0, ic.jsx)(UX.e, {
-        show: EU.open,
-        close: aU.dismiss,
+          t: wC
+        } = (0, Ew.D)(),
+        cC = Ic();
+      if (!IC.enabled) return null;
+      const gC = null !== (FC = IC.islands.find((CC => CC.id === IC.selected))) && void 0 !== FC ? FC : null;
+      return (0, Bw.jsx)(Cc.e, {
+        show: IC.open,
+        close: zC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockReachLogPanel SkyblockRegularsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockRegularsTitle",
           tabIndex: -1,
-          ref: XU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: cC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockReachLogHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockRegularsTitle",
-                children: cU("skyblockGame:regularsTitle")
-              }), (0, ic.jsx)("p", {
-                children: cU("skyblockGame:pimRegularsLedgerWelcome")
+                children: wC("skyblockGame:regularsTitle")
+              }), (0, Bw.jsx)("p", {
+                children: wC("skyblockGame:pimRegularsLedgerWelcome")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: aU.dismiss
+              onClick: zC.dismiss
             })]
-          }), (0, ic.jsx)("nav", {
+          }), (0, Bw.jsx)("nav", {
             className: "SkyblockReachLogTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: EU.islands.map((UU => {
-              const pU = UU.id === EU.selected;
-              return (0, ic.jsx)("button", {
+            children: IC.islands.map((CC => {
+              const FC = CC.id === IC.selected;
+              return (0, Bw.jsx)("button", {
                 type: "button",
                 role: "tab",
-                "aria-selected": pU,
+                "aria-selected": FC,
                 "data-pad-tab": !0,
-                "data-pad-selected": pU ? "true" : void 0,
-                className: lc()("SkyblockReachLogTab", `Island-${UU.id}`, pU && "Selected", UU.charm.given && "GoldPage"),
+                "data-pad-selected": FC ? "true" : void 0,
+                className: aw()("SkyblockReachLogTab", `Island-${CC.id}`, FC && "Selected", CC.charm.given && "GoldPage"),
                 onClick: () => {
-                  aU.selectIsland(UU.id)
+                  zC.selectIsland(CC.id)
                 },
-                children: (0, ic.jsx)("span", {
+                children: (0, Bw.jsx)("span", {
                   className: "SkyblockReachLogTabName",
-                  children: UU.name
+                  children: CC.name
                 })
-              }, UU.id)
+              }, CC.id)
             }))
-          }), (0, ic.jsxs)("div", {
-            className: lc()("SkyblockRegularsPage", null !== dU && `Island-${dU.id}`),
+          }), (0, Bw.jsxs)("div", {
+            className: aw()("SkyblockRegularsPage", null !== gC && `Island-${gC.id}`),
             role: "tabpanel",
             "data-pad-tab-panel": !0,
-            children: [(0, ic.jsx)("p", {
+            children: [(0, Bw.jsx)("p", {
               className: "SkyblockRegularsHow",
-              children: cU("skyblockGame:regularsHow")
-            }), null !== dU && (0, ic.jsx)("ul", {
+              children: wC("skyblockGame:regularsHow")
+            }), null !== gC && (0, Bw.jsx)("ul", {
               className: "SkyblockRegularsGrid",
-              children: dU.regulars.map((UU => (0, ic.jsx)(Jd, {
-                regular: UU
-              }, UU.id)))
+              children: gC.regulars.map((CC => (0, Bw.jsx)(Lg, {
+                regular: CC
+              }, CC.id)))
             })]
-          }), null !== dU && (0, ic.jsx)("footer", {
+          }), null !== gC && (0, Bw.jsx)("footer", {
             className: "SkyblockRegularsFooter",
-            children: (0, ic.jsx)("span", {
-              className: lc()("SkyblockRegularsCharm", dU.charm.given && "Given"),
-              children: dU.charm.text
+            children: (0, Bw.jsx)("span", {
+              className: aw()("SkyblockRegularsCharm", gC.charm.given && "Given"),
+              children: gC.charm.text
             })
           })]
         })
       })
     }
-    const od = [{
+    const sg = [{
         "--left": "12%",
         "--tilt": "14deg",
         "--duration": "11s",
@@ -8244,124 +8244,124 @@ export const modules = {
         "--duration": "14s",
         "--delay": "-9s"
       }],
-      gd = Array.from({
+      jg = Array.from({
         length: 6
-      }, ((UU, pU) => ({
-        "--x": `${(88*(.618034*pU%1)).toFixed(1)}%`,
-        "--y": `${(10+37*pU%70).toFixed(1)}%`,
-        "--size": 7 + pU % 3 * 3 + "rem",
-        "--drift-x": 3 * (pU % 3 - 1) + "rem",
-        "--drift-y": 2 * (pU % 2 === 0 ? -1 : 1) + "rem",
-        "--duration": 14 + pU % 4 * 3 + "s",
-        "--delay": 2.5 * -pU + "s"
+      }, ((CC, FC) => ({
+        "--x": `${(88*(.618034*FC%1)).toFixed(1)}%`,
+        "--y": `${(10+37*FC%70).toFixed(1)}%`,
+        "--size": 7 + FC % 3 * 3 + "rem",
+        "--drift-x": 3 * (FC % 3 - 1) + "rem",
+        "--drift-y": 2 * (FC % 2 === 0 ? -1 : 1) + "rem",
+        "--duration": 14 + FC % 4 * 3 + "s",
+        "--delay": 2.5 * -FC + "s"
       }))),
-      md = Array.from({
+      Kg = Array.from({
         length: 14
-      }, ((UU, pU) => ({
-        "--left": `${(3+94*((.618034*pU+.3)%1)).toFixed(1)}%`,
-        "--size": 4 + pU % 4 * 2 + "px",
-        "--sway": pU % 3 * 3 + 3 + "px",
-        "--duration": `${(8+7*pU%6*1.1).toFixed(1)}s`,
-        "--delay": `${(-1.73*pU%12).toFixed(2)}s`
+      }, ((CC, FC) => ({
+        "--left": `${(3+94*((.618034*FC+.3)%1)).toFixed(1)}%`,
+        "--size": 4 + FC % 4 * 2 + "px",
+        "--sway": FC % 3 * 3 + 3 + "px",
+        "--duration": `${(8+7*FC%6*1.1).toFixed(1)}s`,
+        "--delay": `${(-1.73*FC%12).toFixed(2)}s`
       }))),
-      wd = (0, IU.memo)((function(UU) {
+      Yg = (0, bC.memo)((function(CC) {
         let {
-          island: pU
-        } = UU;
-        return (0, ic.jsxs)("div", {
-          className: lc()("SkyblockReachLogDepths", null !== pU && `Island-${pU}`),
+          island: FC
+        } = CC;
+        return (0, Bw.jsxs)("div", {
+          className: aw()("SkyblockReachLogDepths", null !== FC && `Island-${FC}`),
           "aria-hidden": "true",
-          children: [od.map(((UU, pU) => (0, ic.jsx)("span", {
+          children: [sg.map(((CC, FC) => (0, Bw.jsx)("span", {
             className: "SkyblockReachLogShaft",
-            style: UU
-          }, `shaft${pU}`))), gd.map(((UU, pU) => (0, ic.jsx)("span", {
-            className: lc()("SkyblockReachLogMote", pU % 2 === 1 && "Violet"),
-            style: UU
-          }, `mote${pU}`))), md.map(((UU, pU) => (0, ic.jsx)("span", {
+            style: CC
+          }, `shaft${FC}`))), jg.map(((CC, FC) => (0, Bw.jsx)("span", {
+            className: aw()("SkyblockReachLogMote", FC % 2 === 1 && "Violet"),
+            style: CC
+          }, `mote${FC}`))), Kg.map(((CC, FC) => (0, Bw.jsx)("span", {
             className: "SkyblockReachLogBubble",
-            style: UU
-          }, `bubble${pU}`)))]
+            style: CC
+          }, `bubble${FC}`)))]
         })
       })),
-      Od = 100;
+      rg = 100;
 
-    function UH(UU) {
-      return (0, Bc.e)(sc, UU.getSnapshot())
+    function Ag(CC) {
+      return (0, Qw.g)(kw, CC.getSnapshot())
     }
 
-    function pH(UU) {
+    function og(CC) {
       let {
-        view: pU
-      } = UU;
+        view: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)();
-      if (null === pU || 0 === pU.total) return null;
-      const EU = Od * pU.aspect,
-        cU = aU("skyblockGame:hiddenWatersCount", {
-          found: pU.found,
-          total: pU.total
+        t: zC
+      } = (0, Ew.D)();
+      if (null === FC || 0 === FC.total) return null;
+      const IC = rg * FC.aspect,
+        wC = zC("skyblockGame:hiddenWatersCount", {
+          found: FC.found,
+          total: FC.total
         });
-      return (0, ic.jsxs)("div", {
+      return (0, Bw.jsxs)("div", {
         className: "SkyblockHiddenWatersStrip",
-        title: `${aU("skyblockGame:hiddenWatersTitle")}: ${cU}`,
-        children: [(0, ic.jsxs)("svg", {
+        title: `${zC("skyblockGame:hiddenWatersTitle")}: ${wC}`,
+        children: [(0, Bw.jsxs)("svg", {
           className: "SkyblockHiddenWatersOutline",
-          viewBox: `0 0 100 ${EU}`,
+          viewBox: `0 0 100 ${IC}`,
           "aria-hidden": "true",
-          children: [pU.islands.map(((UU, pU) => (0, ic.jsx)("ellipse", {
+          children: [FC.islands.map(((CC, FC) => (0, Bw.jsx)("ellipse", {
             className: "SkyblockHiddenWatersIsland",
-            cx: (UU.left + UU.width / 2) * Od,
-            cy: (UU.top + UU.height / 2) * EU,
-            rx: UU.width / 2 * Od,
-            ry: UU.height / 2 * EU
-          }, pU))), pU.pins.map(((UU, pU) => (0, ic.jsx)("circle", {
+            cx: (CC.left + CC.width / 2) * rg,
+            cy: (CC.top + CC.height / 2) * IC,
+            rx: CC.width / 2 * rg,
+            ry: CC.height / 2 * IC
+          }, FC))), FC.pins.map(((CC, FC) => (0, Bw.jsx)("circle", {
             className: "SkyblockHiddenWatersPin",
-            cx: UU.left * Od,
-            cy: UU.top * EU,
+            cx: CC.left * rg,
+            cy: CC.top * IC,
             r: 13
-          }, pU)))]
-        }), (0, ic.jsxs)("span", {
+          }, FC)))]
+        }), (0, Bw.jsxs)("span", {
           className: "SkyblockHiddenWatersText",
-          children: [(0, ic.jsx)("span", {
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockHiddenWatersTitle",
-            children: aU("skyblockGame:hiddenWatersTitle")
-          }), (0, ic.jsx)("span", {
-            className: pU.found === pU.total ? "SkyblockHiddenWatersCount AllFound" : "SkyblockHiddenWatersCount",
-            children: cU
+            children: zC("skyblockGame:hiddenWatersTitle")
+          }), (0, Bw.jsx)("span", {
+            className: FC.found === FC.total ? "SkyblockHiddenWatersCount AllFound" : "SkyblockHiddenWatersCount",
+            children: wC
           })]
         })]
       })
     }
 
-    function aH(UU) {
+    function Cy(CC) {
       let {
-        view: pU,
-        island: aU
-      } = UU;
+        view: FC,
+        island: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)(), cU = null === pU || void 0 === pU ? void 0 : pU.glimpses.get(aU);
-      return void 0 === cU || 0 === cU.length ? null : (0, ic.jsxs)("div", {
+        t: IC
+      } = (0, Ew.D)(), wC = null === FC || void 0 === FC ? void 0 : FC.glimpses.get(zC);
+      return void 0 === wC || 0 === wC.length ? null : (0, Bw.jsxs)("div", {
         className: "SkyblockHiddenWatersGlimpses",
-        children: [(0, ic.jsx)("span", {
+        children: [(0, Bw.jsx)("span", {
           className: "SkyblockHiddenWatersGlimpsesTitle",
-          children: EU("skyblockGame:hiddenWatersGlimpsed")
-        }), (0, ic.jsx)("span", {
+          children: IC("skyblockGame:hiddenWatersGlimpsed")
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockHiddenWatersGlimpsesRow",
-          children: cU.map((UU => (0, ic.jsx)("span", {
+          children: wC.map((CC => (0, Bw.jsx)("span", {
             className: "SkyblockHiddenWatersSilhouette",
             "aria-hidden": "true",
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: UU,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: CC,
               amount: 0
             })
-          }, UU)))
+          }, CC)))
         })]
       })
     }
-    const EH = ["Bronze", "Silver", "Gold"],
-      cH = [{
+    const Fy = ["Bronze", "Silver", "Gold"],
+      zy = [{
         className: "Bloom",
         titleKey: "skyblockGame:reachLogRibbonBloomTitle",
         legendKey: "skyblockGame:reachLogLegendBloom"
@@ -8374,480 +8374,480 @@ export const modules = {
         titleKey: "skyblockGame:reachLogRibbonLetGoTitle",
         legendKey: "skyblockGame:reachLogLegendLetGo"
       }],
-      XH = cH.slice(0, 2);
+      Iy = zy.slice(0, 2);
 
-    function dH(UU) {
-      return UU ? cH : XH
+    function wy(CC) {
+      return CC ? zy : Iy
     }
 
-    function HH(UU) {
+    function cy(CC) {
       let {
-        fish: pU,
-        letGoShown: aU
-      } = UU;
+        fish: FC,
+        letGoShown: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("span", {
+        t: IC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("span", {
         className: "SkyblockReachLogMarks",
-        children: [EH.map(((UU, aU) => {
-          const cU = aU < pU.marks;
-          return (0, ic.jsx)("span", {
-            className: lc()("SkyblockReachLogPip", UU, cU && "Earned", cU && pU.fresh && aU === pU.marks - 1 && "Newest"),
-            title: EU(zE[aU])
-          }, UU)
-        })), (0, ic.jsx)("span", {
+        children: [Fy.map(((CC, zC) => {
+          const wC = zC < FC.marks;
+          return (0, Bw.jsx)("span", {
+            className: aw()("SkyblockReachLogPip", CC, wC && "Earned", wC && FC.fresh && zC === FC.marks - 1 && "Newest"),
+            title: IC(ZI[zC])
+          }, CC)
+        })), (0, Bw.jsx)("span", {
           className: "SkyblockReachLogDivider"
-        }), dH(aU).map(((UU, aU) => (0, ic.jsx)("span", {
-          className: lc()("SkyblockReachLogRibbon", UU.className, !0 === pU.ribbons[aU] && "Earned"),
-          title: EU(UU.titleKey)
-        }, UU.className)))]
+        }), wy(zC).map(((CC, zC) => (0, Bw.jsx)("span", {
+          className: aw()("SkyblockReachLogRibbon", CC.className, !0 === FC.ribbons[zC] && "Earned"),
+          title: IC(CC.titleKey)
+        }, CC.className)))]
       })
     }
 
-    function sH(UU) {
+    function gy(CC) {
       let {
-        letGoShown: pU,
-        haloShown: aU
-      } = UU;
+        letGoShown: FC,
+        haloShown: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("span", {
+        t: IC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("span", {
         className: "SkyblockReachLogLegend",
-        children: [(0, ic.jsxs)("span", {
+        children: [(0, Bw.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: EU("skyblockGame:reachLogMarks"),
-          children: [(0, ic.jsx)("span", {
+          title: IC("skyblockGame:reachLogMarks"),
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockReachLogPip Gold Earned"
-          }), EU("skyblockGame:reachLogLegendMarks")]
-        }), dH(pU).map((UU => (0, ic.jsxs)("span", {
+          }), IC("skyblockGame:reachLogLegendMarks")]
+        }), wy(FC).map((CC => (0, Bw.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: EU(UU.titleKey),
-          children: [(0, ic.jsx)("span", {
-            className: lc()("SkyblockReachLogRibbon", UU.className, "Earned")
-          }), EU(UU.legendKey)]
-        }, UU.className))), (0, ic.jsxs)("span", {
+          title: IC(CC.titleKey),
+          children: [(0, Bw.jsx)("span", {
+            className: aw()("SkyblockReachLogRibbon", CC.className, "Earned")
+          }), IC(CC.legendKey)]
+        }, CC.className))), (0, Bw.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: EU("skyblockGame:reachLogGlimmerTitle"),
-          children: [(0, ic.jsx)("span", {
+          title: IC("skyblockGame:reachLogGlimmerTitle"),
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockReachLogGlimmer"
-          }), EU("skyblockGame:reachLogLegendGlimmer")]
-        }), aU && (0, ic.jsxs)("span", {
+          }), IC("skyblockGame:reachLogLegendGlimmer")]
+        }), zC && (0, Bw.jsxs)("span", {
           className: "SkyblockReachLogLegendItem",
-          title: EU("skyblockGame:reachLogHaloTitle"),
-          children: [(0, ic.jsx)("span", {
+          title: IC("skyblockGame:reachLogHaloTitle"),
+          children: [(0, Bw.jsx)("span", {
             className: "SkyblockReachLogHalo"
-          }), EU("skyblockGame:reachLogLegendHalo")]
+          }), IC("skyblockGame:reachLogLegendHalo")]
         })]
       })
     }
 
-    function hH(UU) {
+    function yy(CC) {
       let {
-        returner: pU
-      } = UU;
-      return (0, ic.jsxs)("div", {
-        className: lc()("SkyblockReachLogReturner", pU.back && "Back"),
-        children: [(0, ic.jsx)("span", {
+        returner: FC
+      } = CC;
+      return (0, Bw.jsxs)("div", {
+        className: aw()("SkyblockReachLogReturner", FC.back && "Back"),
+        children: [(0, Bw.jsx)("span", {
           className: "SkyblockReachLogReturnerIcon",
           "aria-hidden": "true",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: pU.itemName,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: FC.itemName,
             amount: 0
           })
-        }), (0, ic.jsx)("span", {
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockReachLogReturnerLine",
-          children: pU.line
+          children: FC.line
         })]
       })
     }
 
-    function DH(UU) {
+    function ky(CC) {
       let {
-        fish: pU,
-        letGoShown: aU
-      } = UU;
+        fish: FC,
+        letGoShown: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, zc.J)();
-      return (0, ic.jsxs)("li", {
-        className: lc()("SkyblockReachLogCard", pU.caught ? "Caught" : "Unknown", pU.marks >= 3 && "GoldCard", pU.fresh && "Fresh", pU.visitor && "Visitor"),
-        children: [pU.visitor && (0, ic.jsx)("span", {
+        t: IC
+      } = (0, Ew.D)();
+      return (0, Bw.jsxs)("li", {
+        className: aw()("SkyblockReachLogCard", FC.caught ? "Caught" : "Unknown", FC.marks >= 3 && "GoldCard", FC.fresh && "Fresh", FC.visitor && "Visitor"),
+        children: [FC.visitor && (0, Bw.jsx)("span", {
           className: "SkyblockReachLogVisitorTag",
-          children: EU("skyblockGame:reachLogVisitor")
-        }), pU.fresh && Array.from({
+          children: IC("skyblockGame:reachLogVisitor")
+        }), FC.fresh && Array.from({
           length: 4
-        }, ((UU, pU) => (0, ic.jsx)("span", {
+        }, ((CC, FC) => (0, Bw.jsx)("span", {
           className: "SkyblockReachLogSparkle"
-        }, pU))), (0, ic.jsxs)("span", {
+        }, FC))), (0, Bw.jsxs)("span", {
           className: "SkyblockReachLogFishIcon",
           "aria-hidden": "true",
-          children: [pU.halo && (0, ic.jsx)("span", {
+          children: [FC.halo && (0, Bw.jsx)("span", {
             className: "SkyblockReachLogHalo",
-            title: EU("skyblockGame:reachLogHaloTitle")
-          }), (0, ic.jsx)(Ic.d, {
-            itemName: pU.itemName,
+            title: IC("skyblockGame:reachLogHaloTitle")
+          }), (0, Bw.jsx)(bw.b, {
+            itemName: FC.itemName,
             amount: 0
-          }), pU.glimmer && (0, ic.jsx)("span", {
+          }), FC.glimmer && (0, Bw.jsx)("span", {
             className: "SkyblockReachLogGlimmer",
-            title: EU("skyblockGame:reachLogGlimmerTitle")
+            title: IC("skyblockGame:reachLogGlimmerTitle")
           })]
-        }), (0, ic.jsx)("span", {
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockReachLogFishName",
-          children: pU.name
-        }), (0, ic.jsx)("span", {
+          children: FC.name
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockReachLogFishChance",
-          children: pU.chance
-        }), (0, ic.jsx)("span", {
+          children: FC.chance
+        }), (0, Bw.jsx)("span", {
           className: "SkyblockReachLogFishBest",
-          children: pU.best
-        }), (0, ic.jsx)(HH, {
-          fish: pU,
-          letGoShown: aU
+          children: FC.best
+        }), (0, Bw.jsx)(cy, {
+          fish: FC,
+          letGoShown: zC
         })]
       })
     }
 
-    function vH(UU) {
+    function Gy(CC) {
       let {
-        page: pU,
-        letGoShown: aU,
-        hiddenWaters: EU
-      } = UU;
+        page: FC,
+        letGoShown: zC,
+        hiddenWaters: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, zc.J)();
-      return pU.awake ? (0, ic.jsx)("ul", {
+        t: wC
+      } = (0, Ew.D)();
+      return FC.awake ? (0, Bw.jsx)("ul", {
         className: "SkyblockReachLogGrid",
-        children: pU.fish.map((UU => (0, ic.jsx)(DH, {
-          fish: UU,
-          letGoShown: aU
-        }, UU.itemName)))
-      }) : (0, ic.jsxs)(ic.Fragment, {
-        children: [(0, ic.jsx)("p", {
+        children: FC.fish.map((CC => (0, Bw.jsx)(ky, {
+          fish: CC,
+          letGoShown: zC
+        }, CC.itemName)))
+      }) : (0, Bw.jsxs)(Bw.Fragment, {
+        children: [(0, Bw.jsx)("p", {
           className: "SkyblockReachLogAsleep",
-          children: cU("skyblockGame:reachLogAsleep")
-        }), (0, ic.jsx)(aH, {
-          view: EU,
-          island: pU.id
+          children: wC("skyblockGame:reachLogAsleep")
+        }), (0, Bw.jsx)(Cy, {
+          view: IC,
+          island: FC.id
         })]
       })
     }
 
-    function AH(UU) {
-      var pU, aU;
+    function vy(CC) {
+      var FC, zC;
       let {
-        controller: EU,
-        regulars: cU,
-        hiddenWaters: XU
-      } = UU;
-      const dU = (0, Bc.e)(xE, EU.getSnapshot()),
-        HU = UH(XU),
-        sU = (0, Bc.e)(Ec, cU.getSnapshot()),
+        controller: IC,
+        regulars: wC,
+        hiddenWaters: cC
+      } = CC;
+      const gC = (0, Qw.g)(xI, IC.getSnapshot()),
+        yC = Ag(cC),
+        kC = (0, Qw.g)(zw, wC.getSnapshot()),
         {
-          t: hU
-        } = (0, zc.J)(),
-        DU = EX();
-      if (!dU.enabled) return null;
-      const vU = null !== (pU = dU.pages.find((UU => UU.id === dU.selected))) && void 0 !== pU ? pU : null;
-      return (0, ic.jsx)(UX.e, {
-        show: dU.open,
-        close: EU.dismiss,
+          t: GC
+        } = (0, Ew.D)(),
+        vC = Ic();
+      if (!gC.enabled) return null;
+      const pC = null !== (FC = gC.pages.find((CC => CC.id === gC.selected))) && void 0 !== FC ? FC : null;
+      return (0, Bw.jsx)(Cc.e, {
+        show: gC.open,
+        close: IC.dismiss,
         togglePointerLock: !1,
-        className: lc()("SkyblockSkillsOverlay", sU.open && "SkyblockReachLogUnderLedger"),
-        children: (0, ic.jsxs)("section", {
+        className: aw()("SkyblockSkillsOverlay", kC.open && "SkyblockReachLogUnderLedger"),
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockReachLogPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockReachLogTitle",
           tabIndex: -1,
-          ref: DU,
-          onKeyDown: aX,
-          children: [(0, ic.jsx)(wd, {
-            island: null !== (aU = null === vU || void 0 === vU ? void 0 : vU.id) && void 0 !== aU ? aU : null
-          }), (0, ic.jsxs)("header", {
+          ref: vC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsx)(Yg, {
+            island: null !== (zC = null === pC || void 0 === pC ? void 0 : pC.id) && void 0 !== zC ? zC : null
+          }), (0, Bw.jsxs)("header", {
             className: "SkyblockReachLogHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockReachLogTitle",
-                children: hU("skyblockGame:reachLogTitle")
-              }), (0, ic.jsx)("p", {
-                children: hU("skyblockGame:keeperWickReachLogWelcome")
+                children: GC("skyblockGame:reachLogTitle")
+              }), (0, Bw.jsx)("p", {
+                children: GC("skyblockGame:keeperWickReachLogWelcome")
               })]
-            }), (0, ic.jsx)(pH, {
-              view: HU
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(og, {
+              view: yC
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: EU.dismiss
+              onClick: IC.dismiss
             })]
-          }), (0, ic.jsx)("nav", {
+          }), (0, Bw.jsx)("nav", {
             className: "SkyblockReachLogTabs",
             role: "tablist",
             "data-pad-tabs": "1",
-            children: dU.pages.map((UU => {
-              const pU = UU.id === dU.selected,
-                aU = UU.fish.some((UU => UU.fresh));
-              return (0, ic.jsxs)("button", {
+            children: gC.pages.map((CC => {
+              const FC = CC.id === gC.selected,
+                zC = CC.fish.some((CC => CC.fresh));
+              return (0, Bw.jsxs)("button", {
                 type: "button",
                 role: "tab",
-                "aria-selected": pU,
+                "aria-selected": FC,
                 "data-pad-tab": !0,
-                "data-pad-selected": pU ? "true" : void 0,
-                className: lc()("SkyblockReachLogTab", `Island-${UU.id}`, pU && "Selected", !UU.awake && "Asleep", UU.gold && "GoldPage", aU && "HasNews"),
+                "data-pad-selected": FC ? "true" : void 0,
+                className: aw()("SkyblockReachLogTab", `Island-${CC.id}`, FC && "Selected", !CC.awake && "Asleep", CC.gold && "GoldPage", zC && "HasNews"),
                 onClick: () => {
-                  EU.selectPage(UU.id)
+                  IC.selectPage(CC.id)
                 },
-                children: [(0, ic.jsx)("span", {
+                children: [(0, Bw.jsx)("span", {
                   className: "SkyblockReachLogTabName",
-                  children: UU.name
-                }), UU.awake && (0, ic.jsx)("span", {
+                  children: CC.name
+                }), CC.awake && (0, Bw.jsx)("span", {
                   className: "SkyblockReachLogTabCount",
-                  children: hU("skyblockGame:reachLogCaughtCount", {
-                    caught: UU.caught,
-                    total: UU.total
+                  children: GC("skyblockGame:reachLogCaughtCount", {
+                    caught: CC.caught,
+                    total: CC.total
                   })
                 })]
-              }, UU.id)
+              }, CC.id)
             }))
-          }), (0, ic.jsxs)("div", {
-            className: lc()("SkyblockReachLogPage", null !== vU && `Island-${vU.id}`),
+          }), (0, Bw.jsxs)("div", {
+            className: aw()("SkyblockReachLogPage", null !== pC && `Island-${pC.id}`),
             role: "tabpanel",
             "data-pad-tab-panel": !0,
-            children: [null !== vU && (0, ic.jsx)(vH, {
-              page: vU,
-              letGoShown: dU.letGoShown,
-              hiddenWaters: HU
-            }), !0 === (null === vU || void 0 === vU ? void 0 : vU.awake) && null !== vU.returner && (0, ic.jsx)(hH, {
-              returner: vU.returner
-            }), !0 === (null === vU || void 0 === vU ? void 0 : vU.awake) && (0, ic.jsx)(yd, {
-              controller: cU,
-              island: vU.id
+            children: [null !== pC && (0, Bw.jsx)(Gy, {
+              page: pC,
+              letGoShown: gC.letGoShown,
+              hiddenWaters: yC
+            }), !0 === (null === pC || void 0 === pC ? void 0 : pC.awake) && null !== pC.returner && (0, Bw.jsx)(yy, {
+              returner: pC.returner
+            }), !0 === (null === pC || void 0 === pC ? void 0 : pC.awake) && (0, Bw.jsx)(lg, {
+              controller: wC,
+              island: pC.id
             })]
-          }), (0, ic.jsx)("footer", {
-            className: lc()("SkyblockReachLogFooter", null !== vU && `Island-${vU.id}`, !0 === (null === vU || void 0 === vU ? void 0 : vU.gold) && "GoldPage"),
-            children: !0 === (null === vU || void 0 === vU ? void 0 : vU.gold) ? (0, ic.jsx)("span", {
+          }), (0, Bw.jsx)("footer", {
+            className: aw()("SkyblockReachLogFooter", null !== pC && `Island-${pC.id}`, !0 === (null === pC || void 0 === pC ? void 0 : pC.gold) && "GoldPage"),
+            children: !0 === (null === pC || void 0 === pC ? void 0 : pC.gold) ? (0, Bw.jsx)("span", {
               className: "SkyblockReachLogGoldLine",
-              children: hU("skyblockGame:keeperWickReachLogPageGold")
-            }) : (0, ic.jsxs)(ic.Fragment, {
-              children: [(0, ic.jsx)(sH, {
-                letGoShown: dU.letGoShown,
-                haloShown: !0 === (null === vU || void 0 === vU ? void 0 : vU.fish.some((UU => UU.halo)))
-              }), (0, ic.jsx)("span", {
+              children: GC("skyblockGame:keeperWickReachLogPageGold")
+            }) : (0, Bw.jsxs)(Bw.Fragment, {
+              children: [(0, Bw.jsx)(gy, {
+                letGoShown: gC.letGoShown,
+                haloShown: !0 === (null === pC || void 0 === pC ? void 0 : pC.fish.some((CC => CC.halo)))
+              }), (0, Bw.jsx)("span", {
                 className: "SkyblockReachLogReward",
-                children: hU("skyblockGame:reachLogPageReward")
+                children: GC("skyblockGame:reachLogPageReward")
               })]
             })
           })]
         })
       })
     }
-    var nH = aU(8711);
+    var py = zC(8761);
 
-    function MH(UU) {
+    function ny(CC) {
       let {
-        conversation: pU,
-        completedLabel: aU
-      } = UU;
-      return (0, ic.jsxs)("article", {
+        conversation: FC,
+        completedLabel: zC
+      } = CC;
+      return (0, Bw.jsxs)("article", {
         className: "SkyblockDialogueConversation",
-        children: [(0, ic.jsxs)("header", {
-          children: [(0, ic.jsx)("h3", {
-            children: pU.questName
-          }), pU.completed && (0, ic.jsx)("span", {
+        children: [(0, Bw.jsxs)("header", {
+          children: [(0, Bw.jsx)("h3", {
+            children: FC.questName
+          }), FC.completed && (0, Bw.jsx)("span", {
             className: "SkyblockDialogueCompleted",
-            children: aU
+            children: zC
           })]
-        }), pU.lines.map((UU => (0, ic.jsx)(nH.b, {
-          display: UU.display
-        }, UU.key)))]
+        }), FC.lines.map((CC => (0, Bw.jsx)(py.e, {
+          display: CC.display
+        }, CC.key)))]
       })
     }
 
-    function KH(UU) {
+    function My(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(vc, pU.getSnapshot()), cU = EX();
-      if (!EU.enabled) return null;
-      const XU = !EU.loading && 0 === EU.conversations.length;
-      return (0, ic.jsx)(UX.e, {
-        show: EU.open,
-        close: pU.dismiss,
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(pw, FC.getSnapshot()), wC = Ic();
+      if (!IC.enabled) return null;
+      const cC = !IC.loading && 0 === IC.conversations.length;
+      return (0, Bw.jsx)(Cc.e, {
+        show: IC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockDialoguePanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockDialogueTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockDialogueTitle",
-                children: aU("skyblockDialogue:title")
-              }), (0, ic.jsx)("p", {
-                children: aU("skyblockDialogue:intro")
+                children: zC("skyblockDialogue:title")
+              }), (0, Bw.jsx)("p", {
+                children: zC("skyblockDialogue:intro")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: pU.dismiss
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsxs)("div", {
-            className: lc()("SkyblockDialogueBody", {
-              SingleColumn: null !== EU.questFocus || 0 === EU.characters.length
+          }), (0, Bw.jsxs)("div", {
+            className: aw()("SkyblockDialogueBody", {
+              SingleColumn: null !== IC.questFocus || 0 === IC.characters.length
             }),
-            children: [null === EU.questFocus && EU.characters.length > 0 && (0, ic.jsx)("nav", {
+            children: [null === IC.questFocus && IC.characters.length > 0 && (0, Bw.jsx)("nav", {
               className: "SkyblockDialogueCharacters",
-              children: EU.characters.map((UU => (0, ic.jsx)(pX.c, {
-                className: lc()("SkyblockDialogueCharacter", {
-                  Selected: UU.selected
+              children: IC.characters.map((CC => (0, Bw.jsx)(Fc.h, {
+                className: aw()("SkyblockDialogueCharacter", {
+                  Selected: CC.selected
                 }),
                 onClick: () => {
-                  pU.selectCharacter(UU.id)
+                  FC.selectCharacter(CC.id)
                 },
-                children: (0, ic.jsx)(Zc.c, {
-                  text: UU.styling
+                children: (0, Bw.jsx)(xw.d, {
+                  text: CC.styling
                 })
-              }, UU.id)))
-            }), (0, ic.jsxs)("div", {
+              }, CC.id)))
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockDialogueConversations",
-              children: [null !== EU.questFocus && (0, ic.jsx)(pX.c, {
+              children: [null !== IC.questFocus && (0, Bw.jsx)(Fc.h, {
                 className: "SkyblockDialogueBack",
-                onClick: pU.showCharacters,
-                children: aU("skyblockDialogue:allCharacters")
-              }), EU.loading && (0, ic.jsx)("p", {
+                onClick: FC.showCharacters,
+                children: zC("skyblockDialogue:allCharacters")
+              }), IC.loading && (0, Bw.jsx)("p", {
                 className: "SkyblockDialogueEmpty",
-                children: aU("skyblockDialogue:loading")
-              }), XU && (0, ic.jsx)("p", {
+                children: zC("skyblockDialogue:loading")
+              }), cC && (0, Bw.jsx)("p", {
                 className: "SkyblockDialogueEmpty",
-                children: aU(null === EU.questFocus ? "skyblockDialogue:empty" : "skyblockDialogue:questEmpty")
-              }), EU.conversations.map((UU => (0, ic.jsx)(MH, {
-                conversation: UU,
-                completedLabel: EU.completedLabel
-              }, UU.questId)))]
+                children: zC(null === IC.questFocus ? "skyblockDialogue:empty" : "skyblockDialogue:questEmpty")
+              }), IC.conversations.map((CC => (0, Bw.jsx)(ny, {
+                conversation: CC,
+                completedLabel: IC.completedLabel
+              }, CC.questId)))]
             })]
           })]
         })
       })
     }
 
-    function VH(UU) {
+    function Ny(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(Vc, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(tw, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX();
-      return aU.enabled ? (0, ic.jsx)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic();
+      return zC.enabled ? (0, Bw.jsx)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockAutographsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockAutographsTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockSkillsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockAutographsTitle",
-                children: EU("skyblockGame:autographBook")
-              }), (0, ic.jsx)("p", {
-                children: EU("skyblockGame:autographBookIntro")
+                children: IC("skyblockGame:autographBook")
+              }), (0, Bw.jsx)("p", {
+                children: IC("skyblockGame:autographBookIntro")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              onClick: pU.dismiss
+              onClick: FC.dismiss
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockAutographsBody",
-            children: [(0, ic.jsxs)("div", {
+            children: [(0, Bw.jsxs)("div", {
               className: "SkyblockAutographTotals",
-              children: [(0, ic.jsxs)("div", {
+              children: [(0, Bw.jsxs)("div", {
                 className: "SkyblockAutographTotal",
-                children: [(0, ic.jsx)("strong", {
-                  children: aU.total
-                }), (0, ic.jsx)("span", {
-                  children: EU("skyblockGame:autographTotal")
+                children: [(0, Bw.jsx)("strong", {
+                  children: zC.total
+                }), (0, Bw.jsx)("span", {
+                  children: IC("skyblockGame:autographTotal")
                 })]
-              }), (0, ic.jsxs)("div", {
+              }), (0, Bw.jsxs)("div", {
                 className: "SkyblockAutographTotal Ranked",
-                children: [(0, ic.jsx)("strong", {
-                  children: aU.rankTotal
-                }), (0, ic.jsx)("span", {
-                  children: EU("skyblockGame:autographRankTotal")
+                children: [(0, Bw.jsx)("strong", {
+                  children: zC.rankTotal
+                }), (0, Bw.jsx)("span", {
+                  children: IC("skyblockGame:autographRankTotal")
                 })]
               })]
-            }), 0 === aU.entries.length ? (0, ic.jsx)("p", {
+            }), 0 === zC.entries.length ? (0, Bw.jsx)("p", {
               className: "SkyblockAutographsEmpty",
-              children: EU("skyblockGame:autographBookEmpty")
-            }) : (0, ic.jsx)("ul", {
+              children: IC("skyblockGame:autographBookEmpty")
+            }) : (0, Bw.jsx)("ul", {
               className: "SkyblockAutographList",
-              children: aU.entries.map((UU => (0, ic.jsxs)("li", {
-                className: lc()("SkyblockAutograph", {
-                  Ranked: null !== UU.rank
+              children: zC.entries.map((CC => (0, Bw.jsxs)("li", {
+                className: aw()("SkyblockAutograph", {
+                  Ranked: null !== CC.rank
                 }),
-                style: null === UU.rank ? void 0 : {
-                  color: UU.rank.colour
+                style: null === CC.rank ? void 0 : {
+                  color: CC.rank.colour
                 },
-                children: [null !== UU.rank && (0, ic.jsx)(WX.d, {
+                children: [null !== CC.rank && (0, Bw.jsx)(Wc.d, {
                   className: "SkyblockAutographRankIcon",
-                  name: UU.rank.icon,
-                  kit: (0, WX.e)(UU.rank.icon)
-                }), (0, ic.jsxs)("div", {
+                  name: CC.rank.icon,
+                  kit: (0, Wc.h)(CC.rank.icon)
+                }), (0, Bw.jsxs)("div", {
                   className: "SkyblockAutographText",
-                  children: [(0, ic.jsx)("span", {
+                  children: [(0, Bw.jsx)("span", {
                     className: "SkyblockAutographName",
-                    children: UU.name
-                  }), (0, ic.jsxs)("span", {
+                    children: CC.name
+                  }), (0, Bw.jsxs)("span", {
                     className: "SkyblockAutographDetails",
-                    children: [null !== UU.rank && (0, ic.jsx)("span", {
+                    children: [null !== CC.rank && (0, Bw.jsx)("span", {
                       className: "SkyblockAutographRank",
-                      children: UU.rank.label
-                    }), (0, ic.jsx)("span", {
+                      children: CC.rank.label
+                    }), (0, Bw.jsx)("span", {
                       className: "SkyblockAutographDate",
-                      children: UU.signedOn
+                      children: CC.signedOn
                     })]
                   })]
                 })]
-              }, UU.key)))
+              }, CC.key)))
             })]
           })]
         })
       }) : null
     }
-    const bH = (0, IU.memo)((function(UU) {
+    const iy = (0, bC.memo)((function(CC) {
         let {
-          controller: pU
-        } = UU;
-        return (0, ic.jsxs)("div", {
+          controller: FC
+        } = CC;
+        return (0, Bw.jsxs)("div", {
           className: "SkyblockQuestWaypoint",
-          ref: pU.display.mountWaypoint,
-          children: [(0, ic.jsx)("div", {
+          ref: FC.display.mountWaypoint,
+          children: [(0, Bw.jsx)("div", {
             className: "SkyblockQuestWaypointMarker"
-          }), (0, ic.jsx)("div", {
+          }), (0, Bw.jsx)("div", {
             className: "SkyblockQuestWaypointTextClip",
-            children: (0, ic.jsxs)("div", {
+            children: (0, Bw.jsxs)("div", {
               className: "SkyblockQuestWaypointText",
-              children: [(0, ic.jsx)("span", {
+              children: [(0, Bw.jsx)("span", {
                 className: "SkyblockQuestWaypointLabel"
-              }), (0, ic.jsx)("span", {
+              }), (0, Bw.jsx)("span", {
                 className: "SkyblockQuestWaypointDistance"
-              }), (0, ic.jsx)("span", {
+              }), (0, Bw.jsx)("span", {
                 className: "SkyblockQuestWaypointHint",
                 hidden: !0
               })]
@@ -8855,7 +8855,7 @@ export const modules = {
           })]
         })
       })),
-      CH = {
+      ty = {
         started: "!",
         quest: "\u2605",
         step: "\u2713",
@@ -8864,631 +8864,631 @@ export const modules = {
         npcNote: "\u2709\ufe0e"
       };
 
-    function rH(UU) {
-      return "next" === UU.phase ? "\u2192" : CH[UU.kind]
+    function Jy(CC) {
+      return "next" === CC.phase ? "\u2192" : ty[CC.kind]
     }
-    const TH = (0, IU.memo)((function(UU) {
+    const fy = (0, bC.memo)((function(CC) {
       let {
-        controller: pU,
-        display: aU
-      } = UU;
-      const EU = (0, Bc.e)(sa, pU.getNotificationSnapshot()),
-        [cU, XU] = (0, IU.useState)(!1);
-      return (0, Bc.c)("qteStateUpdated", (UU => {
-        XU(UU.isActive)
-      })), (0, ic.jsxs)("div", {
-        className: "SkyblockQuestNotificationAnchor" + (cU ? " UnderQte" : ""),
+        controller: FC,
+        display: zC
+      } = CC;
+      const IC = (0, Qw.g)(yz, FC.getNotificationSnapshot()),
+        [wC, cC] = (0, bC.useState)(!1);
+      return (0, Qw.d)("qteStateUpdated", (CC => {
+        cC(CC.isActive)
+      })), (0, Bw.jsxs)("div", {
+        className: "SkyblockQuestNotificationAnchor" + (wC ? " UnderQte" : ""),
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: [EU && (0, ic.jsxs)("div", {
-          className: `SkyblockQuestNotification ${EU.kind} ${EU.phase}`,
+        children: [IC && (0, Bw.jsxs)("div", {
+          className: `SkyblockQuestNotification ${IC.kind} ${IC.phase}`,
           style: {
-            "--quest-notification-duration": `${EU.durationMs}ms`,
-            ...EU.accent && {
-              "--quest-notification-accent": EU.accent
+            "--quest-notification-duration": `${IC.durationMs}ms`,
+            ...IC.accent && {
+              "--quest-notification-accent": IC.accent
             }
           },
-          children: [(0, ic.jsxs)("div", {
-            className: "SkyblockQuestNotificationSymbols" + (EU.iconItem ? " WithIcon" : ""),
+          children: [(0, Bw.jsxs)("div", {
+            className: "SkyblockQuestNotificationSymbols" + (IC.iconItem ? " WithIcon" : ""),
             "aria-hidden": "true",
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockQuestNotificationMark",
-              children: rH(EU)
-            }), EU.iconItem && (0, ic.jsx)("span", {
+              children: Jy(IC)
+            }), IC.iconItem && (0, Bw.jsx)("span", {
               className: "SkyblockQuestNotificationIcon",
-              children: (0, ic.jsx)(Ic.d, {
-                itemName: EU.iconItem,
+              children: (0, Bw.jsx)(bw.b, {
+                itemName: IC.iconItem,
                 amount: 0
               })
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockQuestNotificationText",
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockQuestNotificationTitle",
-              children: EU.title
-            }), (0, ic.jsx)("strong", {
+              children: IC.title
+            }), (0, Bw.jsx)("strong", {
               className: "SkyblockQuestNotificationName",
-              children: (0, ic.jsx)(KX.e, {
-                text: EU.name
+              children: (0, Bw.jsx)(ic.c, {
+                text: IC.name
               })
-            }), EU.description && (0, ic.jsx)("span", {
+            }), IC.description && (0, Bw.jsx)("span", {
               className: "SkyblockQuestNotificationDescription",
-              children: (0, ic.jsx)(KX.e, {
-                text: EU.description
+              children: (0, Bw.jsx)(ic.c, {
+                text: IC.description
               })
-            }), EU.reward && (0, ic.jsx)("span", {
+            }), IC.reward && (0, Bw.jsx)("span", {
               className: "SkyblockQuestNotificationReward",
-              children: (0, ic.jsx)(KX.e, {
-                text: EU.reward
+              children: (0, Bw.jsx)(ic.c, {
+                text: IC.reward
               })
             })]
           })]
-        }, EU.token), (null === EU || void 0 === EU ? void 0 : EU.waypointNameKey) && (0, ic.jsx)("div", {
+        }, IC.token), (null === IC || void 0 === IC ? void 0 : IC.waypointNameKey) && (0, Bw.jsx)("div", {
           className: "SkyblockQuestNotificationWaypointOrigin",
-          "data-waypoint-name-key": EU.waypointNameKey,
-          "data-notification-token": EU.token,
-          ref: aU.mountWaypointOrigin,
+          "data-waypoint-name-key": IC.waypointNameKey,
+          "data-notification-token": IC.token,
+          ref: zC.mountWaypointOrigin,
           "aria-hidden": "true"
-        }, `waypoint-${EU.token}`)]
+        }, `waypoint-${IC.token}`)]
       })
     }));
 
-    function fH(UU) {
-      const pU = parseInt(UU.replace("#", ""), 16);
-      return `${pU>>16&255}, ${pU>>8&255}, ${255&pU}`
+    function Uy(CC) {
+      const FC = parseInt(CC.replace("#", ""), 16);
+      return `${FC>>16&255}, ${FC>>8&255}, ${255&FC}`
     }
-    const WH = (0, IU.memo)((function(UU) {
+    const Sy = (0, bC.memo)((function(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(Ya, pU.getSnapshot());
-      if (!EU) return null;
-      const cU = "arrival" === EU.phase;
-      return (0, ic.jsxs)("div", {
-        className: lc()("SkyblockPortalTransit", {
-          Departure: !cU,
-          Arrival: cU
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(Dz, FC.getSnapshot());
+      if (!IC) return null;
+      const wC = "arrival" === IC.phase;
+      return (0, Bw.jsxs)("div", {
+        className: aw()("SkyblockPortalTransit", {
+          Departure: !wC,
+          Arrival: wC
         }),
         style: {
-          "--portal-rgb": fH(EU.colour),
-          "--portal-duration": `${EU.durationMs}ms`
+          "--portal-rgb": Uy(IC.colour),
+          "--portal-duration": `${IC.durationMs}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: [(0, ic.jsx)("div", {
+        children: [(0, Bw.jsx)("div", {
           className: "SkyblockPortalTransitVeil",
           "aria-hidden": "true"
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockPortalTransitRim",
           "aria-hidden": "true",
           onAnimationEnd: () => {
-            pU.finishArrival(EU.token)
+            FC.finishArrival(IC.token)
           }
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockPortalTransitTitle",
-          children: [(0, ic.jsx)("div", {
+          children: [(0, Bw.jsx)("div", {
             className: "SkyblockPortalTransitBand",
             "aria-hidden": "true"
-          }), !cU && (0, ic.jsx)("span", {
+          }), !wC && (0, Bw.jsx)("span", {
             className: "SkyblockPortalTransitEyebrow",
-            children: aU("skyblockGame:portalTransitHeading")
-          }), (0, ic.jsx)("strong", {
+            children: zC("skyblockGame:portalTransitHeading")
+          }), (0, Bw.jsx)("strong", {
             className: "SkyblockPortalTransitZone",
-            children: aU(EU.zoneNameKey)
+            children: zC(IC.zoneNameKey)
           })]
         })]
-      }, EU.token)
+      }, IC.token)
     }));
 
-    function qH(UU, pU) {
-      const [aU, EU] = (0, IU.useState)((() => (0, kp.b)() ? UU : 0));
-      return (0, IU.useEffect)((() => {
-        if ((0, kp.b)()) return;
-        const aU = performance.now();
-        let cU = 0;
-        const XU = dU => {
-          const HU = Math.min(Math.max((dU - aU) / pU, 0), 1);
-          EU(Math.round(UU * (1 - (1 - HU) ** 3))), HU < 1 && (cU = requestAnimationFrame(XU))
+    function Py(CC, FC) {
+      const [zC, IC] = (0, bC.useState)((() => (0, sF.b)() ? CC : 0));
+      return (0, bC.useEffect)((() => {
+        if ((0, sF.b)()) return;
+        const zC = performance.now();
+        let wC = 0;
+        const cC = gC => {
+          const yC = Math.min(Math.max((gC - zC) / FC, 0), 1);
+          IC(Math.round(CC * (1 - (1 - yC) ** 3))), yC < 1 && (wC = requestAnimationFrame(cC))
         };
-        return cU = requestAnimationFrame(XU), () => {
-          cancelAnimationFrame(cU)
+        return wC = requestAnimationFrame(cC), () => {
+          cancelAnimationFrame(wC)
         }
-      }), [UU, pU]), aU
+      }), [CC, FC]), zC
     }
 
-    function lH() {
-      const UU = document.querySelector(".SkyblockHudCoins"),
-        pU = null === UU || void 0 === UU ? void 0 : UU.getBoundingClientRect();
-      return pU && pU.width > 0 ? {
-        x: pU.left + Math.min(pU.width, 24) / 2,
-        y: pU.top + pU.height / 2
+    function Wy() {
+      const CC = document.querySelector(".SkyblockHudCoins"),
+        FC = null === CC || void 0 === CC ? void 0 : CC.getBoundingClientRect();
+      return FC && FC.width > 0 ? {
+        x: FC.left + Math.min(FC.width, 24) / 2,
+        y: FC.top + FC.height / 2
       } : {
         x: window.innerWidth - 48,
         y: 48
       }
     }
 
-    function RH(UU) {
+    function Vy(CC) {
       return {
-        x: UU.left + UU.width / 2,
-        y: UU.top + UU.height / 2
+        x: CC.left + CC.width / 2,
+        y: CC.top + CC.height / 2
       }
     }
 
-    function FH() {
-      var UU;
-      const pU = null === (UU = document.querySelector(".HotBar")) || void 0 === UU ? void 0 : UU.getBoundingClientRect();
-      return pU && pU.width > 0 ? RH(pU) : {
+    function ay() {
+      var CC;
+      const FC = null === (CC = document.querySelector(".HotBar")) || void 0 === CC ? void 0 : CC.getBoundingClientRect();
+      return FC && FC.width > 0 ? Vy(FC) : {
         x: window.innerWidth / 2,
         y: window.innerHeight - 40
       }
     }
 
-    function PH(UU) {
+    function Hy(CC) {
       let {
-        items: pU,
-        origins: aU,
-        target: EU
-      } = UU;
-      return (0, ic.jsx)("div", {
+        items: FC,
+        origins: zC,
+        target: IC
+      } = CC;
+      return (0, Bw.jsx)("div", {
         className: "SkyblockDailyRewardFlyingItems",
-        children: pU.map(((UU, pU) => {
-          const cU = aU[pU];
-          return (0, ic.jsx)("span", {
+        children: FC.map(((CC, FC) => {
+          const wC = zC[FC];
+          return (0, Bw.jsx)("span", {
             className: "SkyblockDailyRewardFlyingItem",
             style: {
-              left: `${cU.x}px`,
-              top: `${cU.y}px`,
-              "--item-dx": EU.x - cU.x + "px",
-              "--item-dy": EU.y - cU.y + "px",
-              "--item-delay": 2e3 + 160 * pU + "ms",
+              left: `${wC.x}px`,
+              top: `${wC.y}px`,
+              "--item-dx": IC.x - wC.x + "px",
+              "--item-dy": IC.y - wC.y + "px",
+              "--item-delay": 2e3 + 160 * FC + "ms",
               "--item-flight": "700ms"
             },
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: UU.dailyRewardItemName,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: CC.dailyRewardItemName,
               amount: 0
             })
-          }, UU.dailyRewardItemName)
+          }, CC.dailyRewardItemName)
         }))
       })
     }
 
-    function IH(UU, pU) {
-      const aU = -Math.PI / 2 + 1.25 * (UU / (pU - 1) * 2 - 1),
-        EU = 70 + UU % 3 * 22;
+    function Ry(CC, FC) {
+      const zC = -Math.PI / 2 + 1.25 * (CC / (FC - 1) * 2 - 1),
+        IC = 70 + CC % 3 * 22;
       return {
-        x: Math.cos(aU) * EU,
-        y: Math.sin(aU) * EU * .7
+        x: Math.cos(zC) * IC,
+        y: Math.sin(zC) * IC * .7
       }
     }
 
-    function ZH(UU) {
+    function Oy(CC) {
       let {
-        origin: pU,
-        target: aU,
-        count: EU
-      } = UU;
-      const cU = [];
-      for (let XU = 0; XU < EU; XU++) {
-        const UU = IH(XU, EU);
-        cU.push((0, ic.jsx)("span", {
+        origin: FC,
+        target: zC,
+        count: IC
+      } = CC;
+      const wC = [];
+      for (let cC = 0; cC < IC; cC++) {
+        const CC = Ry(cC, IC);
+        wC.push((0, Bw.jsx)("span", {
           className: "SkyblockDailyRewardCoin",
           style: {
-            left: `${pU.x}px`,
-            top: `${pU.y}px`,
-            "--coin-bx": `${UU.x}px`,
-            "--coin-by": `${UU.y}px`,
-            "--coin-dx": aU.x - pU.x + "px",
-            "--coin-dy": aU.y - pU.y + "px",
-            "--coin-delay": `${ja(XU,EU)}ms`,
+            left: `${FC.x}px`,
+            top: `${FC.y}px`,
+            "--coin-bx": `${CC.x}px`,
+            "--coin-by": `${CC.y}px`,
+            "--coin-dx": zC.x - FC.x + "px",
+            "--coin-dy": zC.y - FC.y + "px",
+            "--coin-delay": `${Bz(cC,IC)}ms`,
             "--coin-flight": "650ms",
             "--coin-spin": "420ms",
-            "--coin-spins": Qa(XU, EU)
+            "--coin-spins": mz(cC, IC)
           },
-          children: (0, ic.jsx)(Ic.d, {
+          children: (0, Bw.jsx)(bw.b, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }, XU))
+        }, cC))
       }
-      return (0, ic.jsx)("div", {
+      return (0, Bw.jsx)("div", {
         className: "SkyblockDailyRewardCoins",
-        children: cU
+        children: wC
       })
     }
 
-    function xH(UU) {
+    function by(CC) {
       let {
-        day: pU
-      } = UU;
-      const aU = ZU[pU - 1];
-      return (0, ic.jsxs)(ic.Fragment, {
-        children: [(0, ic.jsxs)("span", {
+        day: FC
+      } = CC;
+      const zC = xC[FC - 1];
+      return (0, Bw.jsxs)(Bw.Fragment, {
+        children: [(0, Bw.jsxs)("span", {
           className: "SkyblockDailyRewardFooterReward",
-          children: [(0, ic.jsx)(Ic.d, {
+          children: [(0, Bw.jsx)(bw.b, {
             itemName: "Gold Coin",
             amount: 0
-          }), (0, xc.g)(aU.dailyRewardCoins)]
-        }), aU.dailyRewardItems.map((UU => (0, ic.jsxs)("span", {
+          }), (0, Zw.e)(zC.dailyRewardCoins)]
+        }), zC.dailyRewardItems.map((CC => (0, Bw.jsxs)("span", {
           className: "SkyblockDailyRewardFooterReward",
-          children: [(0, ic.jsx)(Ic.d, {
-            itemName: UU.dailyRewardItemName,
+          children: [(0, Bw.jsx)(bw.b, {
+            itemName: CC.dailyRewardItemName,
             amount: 0
-          }), "\xd7", UU.dailyRewardItemAmount]
-        }, UU.dailyRewardItemName)))]
+          }), "\xd7", CC.dailyRewardItemAmount]
+        }, CC.dailyRewardItemName)))]
       })
     }
 
-    function zH(UU) {
+    function xy(CC) {
       let {
-        day: pU
-      } = UU;
-      const aU = zU(pU);
-      return (0, ic.jsx)("ol", {
+        day: FC
+      } = CC;
+      const zC = EC(FC);
+      return (0, Bw.jsx)("ol", {
         className: "SkyblockDailyRewardStrip",
-        children: ZU.map(((UU, EU) => {
-          const cU = EU + 1;
-          return (0, ic.jsxs)("li", {
-            className: lc()("SkyblockDailyRewardTile", {
-              Claimed: cU < pU && cU !== aU,
-              Today: cU === pU,
-              Tomorrow: cU === aU,
-              Jackpot: cU === xU
+        children: xC.map(((CC, IC) => {
+          const wC = IC + 1;
+          return (0, Bw.jsxs)("li", {
+            className: aw()("SkyblockDailyRewardTile", {
+              Claimed: wC < FC && wC !== zC,
+              Today: wC === FC,
+              Tomorrow: wC === zC,
+              Jackpot: wC === ZC
             }),
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockDailyRewardTileDay",
-              children: cU
-            }), (0, ic.jsxs)("span", {
+              children: wC
+            }), (0, Bw.jsxs)("span", {
               className: "SkyblockDailyRewardTileReward SkyblockDailyRewardTileCoins",
-              children: [(0, ic.jsx)(Ic.d, {
+              children: [(0, Bw.jsx)(bw.b, {
                 itemName: "Gold Coin",
                 amount: 0
-              }), (0, xc.g)(UU.dailyRewardCoins)]
-            }), UU.dailyRewardItems.map((UU => (0, ic.jsxs)("span", {
+              }), (0, Zw.e)(CC.dailyRewardCoins)]
+            }), CC.dailyRewardItems.map((CC => (0, Bw.jsxs)("span", {
               className: "SkyblockDailyRewardTileReward",
-              children: [(0, ic.jsx)(Ic.d, {
-                itemName: UU.dailyRewardItemName,
+              children: [(0, Bw.jsx)(bw.b, {
+                itemName: CC.dailyRewardItemName,
                 amount: 0
-              }), "\xd7", UU.dailyRewardItemAmount]
-            }, UU.dailyRewardItemName)))]
-          }, cU)
+              }), "\xd7", CC.dailyRewardItemAmount]
+            }, CC.dailyRewardItemName)))]
+          }, wC)
         }))
       })
     }
 
-    function BH(UU) {
+    function Zy(CC) {
       let {
-        view: pU
-      } = UU;
+        view: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, IU.useRef)(null), cU = (0, IU.useRef)(null), [XU, dU] = (0, IU.useState)(null);
-      (0, IU.useLayoutEffect)((() => {
-        var UU;
-        const pU = null === (UU = EU.current) || void 0 === UU ? void 0 : UU.getBoundingClientRect();
-        if (pU) {
-          var aU, XU;
-          const UU = Array.from(null !== (aU = null === (XU = cU.current) || void 0 === XU ? void 0 : XU.children) && void 0 !== aU ? aU : [], (UU => RH(UU.getBoundingClientRect())));
-          dU({
-            origin: RH(pU),
-            target: lH(),
-            itemOrigins: UU,
-            itemTarget: FH()
+        t: zC
+      } = (0, Ew.D)(), IC = (0, bC.useRef)(null), wC = (0, bC.useRef)(null), [cC, gC] = (0, bC.useState)(null);
+      (0, bC.useLayoutEffect)((() => {
+        var CC;
+        const FC = null === (CC = IC.current) || void 0 === CC ? void 0 : CC.getBoundingClientRect();
+        if (FC) {
+          var zC, cC;
+          const CC = Array.from(null !== (zC = null === (cC = wC.current) || void 0 === cC ? void 0 : cC.children) && void 0 !== zC ? zC : [], (CC => Vy(CC.getBoundingClientRect())));
+          gC({
+            origin: Vy(FC),
+            target: Wy(),
+            itemOrigins: CC,
+            itemTarget: ay()
           })
         }
       }), []);
-      const HU = zU(pU.day),
-        sU = qH(pU.coins, 450);
-      return (0, ic.jsxs)("div", {
-        className: lc()("SkyblockDailyReward", {
-          Jackpot: pU.day === xU
+      const yC = EC(FC.day),
+        kC = Py(FC.coins, 450);
+      return (0, Bw.jsxs)("div", {
+        className: aw()("SkyblockDailyReward", {
+          Jackpot: FC.day === ZC
         }),
         style: {
-          "--daily-duration": `${pU.durationMs}ms`
+          "--daily-duration": `${FC.durationMs}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: [(0, ic.jsx)("div", {
+        children: [(0, Bw.jsx)("div", {
           className: "SkyblockDailyRewardGlow",
           "aria-hidden": "true"
-        }), (0, ic.jsxs)("div", {
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockDailyRewardCard",
-          children: [(0, ic.jsxs)("div", {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockDailyRewardHeading",
-            children: [(0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)("span", {
               className: "SkyblockDailyRewardTitle",
-              children: aU("skyblockGame:dailyRewardTitle")
-            }), (0, ic.jsx)("span", {
+              children: zC("skyblockGame:dailyRewardTitle")
+            }), (0, Bw.jsx)("span", {
               className: "SkyblockDailyRewardDay",
-              children: aU("skyblockGame:dailyRewardDay", {
-                day: String(pU.day)
+              children: zC("skyblockGame:dailyRewardDay", {
+                day: String(FC.day)
               })
             })]
-          }), (0, ic.jsxs)("div", {
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockDailyRewardAmount",
-            ref: EU,
-            children: [(0, ic.jsx)(Ic.d, {
+            ref: IC,
+            children: [(0, Bw.jsx)(bw.b, {
               itemName: "Gold Coin",
               amount: 0
-            }), (0, ic.jsxs)("span", {
-              children: ["+", (0, xc.g)(sU)]
+            }), (0, Bw.jsxs)("span", {
+              children: ["+", (0, Zw.e)(kC)]
             })]
-          }), pU.items.length > 0 && (0, ic.jsx)("div", {
+          }), FC.items.length > 0 && (0, Bw.jsx)("div", {
             className: "SkyblockDailyRewardItems",
-            ref: cU,
-            children: pU.items.map((UU => (0, ic.jsxs)("span", {
+            ref: wC,
+            children: FC.items.map((CC => (0, Bw.jsxs)("span", {
               className: "SkyblockDailyRewardItem",
-              children: [(0, ic.jsx)(Ic.d, {
-                itemName: UU.dailyRewardItemName,
+              children: [(0, Bw.jsx)(bw.b, {
+                itemName: CC.dailyRewardItemName,
                 amount: 0
-              }), "\xd7", UU.dailyRewardItemAmount]
-            }, UU.dailyRewardItemName)))
-          }), (0, ic.jsx)(zH, {
-            day: pU.day
-          }), (0, ic.jsxs)("div", {
+              }), "\xd7", CC.dailyRewardItemAmount]
+            }, CC.dailyRewardItemName)))
+          }), (0, Bw.jsx)(xy, {
+            day: FC.day
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockDailyRewardFooter",
-            children: [aU("skyblockGame:dailyRewardComeBack"), (0, ic.jsx)(xH, {
-              day: HU
+            children: [zC("skyblockGame:dailyRewardComeBack"), (0, Bw.jsx)(by, {
+              day: yC
             })]
           })]
-        }), null !== XU && (0, ic.jsx)(ZH, {
-          origin: XU.origin,
-          target: XU.target,
-          count: pU.flyingCoins
-        }), null !== XU && XU.itemOrigins.length === pU.items.length && (0, ic.jsx)(PH, {
-          items: pU.items,
-          origins: XU.itemOrigins,
-          target: XU.itemTarget
+        }), null !== cC && (0, Bw.jsx)(Oy, {
+          origin: cC.origin,
+          target: cC.target,
+          count: FC.flyingCoins
+        }), null !== cC && cC.itemOrigins.length === FC.items.length && (0, Bw.jsx)(Hy, {
+          items: FC.items,
+          origins: cC.itemOrigins,
+          target: cC.itemTarget
         })]
       })
     }
-    const uH = (0, IU.memo)((function(UU) {
+    const Ey = (0, bC.memo)((function(CC) {
         let {
-          controller: pU
-        } = UU;
-        const aU = (0, Bc.e)(Ga, pU.getSnapshot());
-        return aU ? (0, ic.jsx)(BH, {
-          view: aU
-        }, aU.token) : null
+          controller: FC
+        } = CC;
+        const zC = (0, Qw.g)(dz, FC.getSnapshot());
+        return zC ? (0, Bw.jsx)(Zy, {
+          view: zC
+        }, zC.token) : null
       })),
-      YH = "Gold Coin";
+      Qy = "Gold Coin";
 
-    function NH(UU) {
-      return 650 + 220 * UU
+    function Dy(CC) {
+      return 650 + 220 * CC
     }
 
-    function LH(UU) {
+    function uy(CC) {
       return {
-        "--letter-delay": `${NH(UU)}ms`,
-        "--letter-land": `${NH(UU)+300}ms`
+        "--letter-delay": `${Dy(CC)}ms`,
+        "--letter-land": `${Dy(CC)+300}ms`
       }
     }
 
-    function GH(UU) {
+    function qy(CC) {
       let {
-        letterCount: pU
-      } = UU;
-      return (0, ic.jsxs)("div", {
+        letterCount: FC
+      } = CC;
+      return (0, Bw.jsxs)("div", {
         className: "SkyblockMailboxArt",
         "aria-hidden": "true",
-        children: [(0, ic.jsx)("img", {
+        children: [(0, Bw.jsx)("img", {
           className: "SkyblockMailboxFrame",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgGBTgPxbMgKHoU7Y/Cr7hqI9VMVji8yqV//8veYHxPC0l7ApBEugYp/UgXBNljteN6BrIBwC4hzWhsgbVSgAAAABJRU5ErkJggg==",
           alt: ""
-        }), (0, ic.jsx)("img", {
+        }), (0, Bw.jsx)("img", {
           className: "SkyblockMailboxFrame SkyblockMailboxFrameFlag",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgIBP8h2L8iv5f8gJjQor/f16lAlOEU/H/T9n+YIUgGoRvOOpjVQyWACkE0SA8T0sJu0KQBDrGaT0I10SZ43UjugbyAQAsw0ABFINz6QAAAABJRU5ErkJggg==",
           alt: ""
-        }), (0, ic.jsx)("img", {
+        }), (0, Bw.jsx)("img", {
           className: "SkyblockMailboxFrame SkyblockMailboxFrameOpen",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8h2L8iv5f8gJjQor/f16lAlOEjBlQFH3K9gcrBNEgHGyt9P//rwMYiv/fcNQHKwTRIPzh8SEwxlA4T0sJBYNMBJmM1XoQrokyx+tGdA3kAwD3jUzPjfodhAAAAABJRU5ErkJggg==",
           alt: ""
         }), Array.from({
-          length: pU
-        }, ((UU, pU) => (0, ic.jsx)("img", {
+          length: FC
+        }, ((CC, FC) => (0, Bw.jsx)("img", {
           className: "SkyblockMailboxFlyingLetter",
-          style: LH(pU),
+          style: uy(FC),
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoCX4jwOjgP//fx1AwZ+y/f/fcNTHUPz/w+NDKBikaJ6WEnaFa7qCwBhZA0ETcSkEKybGM9QDAOtbYxX7UuH5AAAAAElFTkSuQmCC",
           alt: ""
-        }, pU)))]
+        }, FC)))]
       })
     }
 
-    function SH(UU) {
-      var pU, aU, EU;
+    function dy(CC) {
+      var FC, zC, IC;
       let {
-        letter: cU,
-        index: XU
-      } = UU;
+        letter: wC,
+        index: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, zc.J)(), HU = null !== (pU = null === (aU = cU.items[0]) || void 0 === aU ? void 0 : aU.itemName) && void 0 !== pU ? pU : YH;
-      return (0, ic.jsxs)("li", {
+        t: gC
+      } = (0, Ew.D)(), yC = null !== (FC = null === (zC = wC.items[0]) || void 0 === zC ? void 0 : zC.itemName) && void 0 !== FC ? FC : Qy;
+      return (0, Bw.jsxs)("li", {
         className: "SkyblockMailboxLetter",
-        style: LH(XU),
-        children: [(0, ic.jsx)("div", {
+        style: uy(cC),
+        children: [(0, Bw.jsx)("div", {
           className: "SkyblockMailboxStamp",
           "aria-hidden": "true",
-          children: (0, ic.jsx)(Ic.d, {
-            itemName: HU,
+          children: (0, Bw.jsx)(bw.b, {
+            itemName: yC,
             amount: 0
           })
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockMailboxReason",
-          children: dU(cU.reasonKey, null !== (EU = cU.reasonParams) && void 0 !== EU ? EU : void 0)
-        }), (0, ic.jsxs)("div", {
+          children: gC(wC.reasonKey, null !== (IC = wC.reasonParams) && void 0 !== IC ? IC : void 0)
+        }), (0, Bw.jsxs)("div", {
           className: "SkyblockMailboxContents",
-          children: [cU.coins > 0 && (0, ic.jsxs)("span", {
+          children: [wC.coins > 0 && (0, Bw.jsxs)("span", {
             className: "SkyblockMailboxGift SkyblockMailboxCoins",
-            children: [(0, ic.jsx)(Ic.d, {
-              itemName: YH,
+            children: [(0, Bw.jsx)(bw.b, {
+              itemName: Qy,
               amount: 0
-            }), "+", (0, xc.g)(cU.coins)]
-          }), cU.items.map(((UU, pU) => (0, ic.jsxs)("span", {
+            }), "+", (0, Zw.e)(wC.coins)]
+          }), wC.items.map(((CC, FC) => (0, Bw.jsxs)("span", {
             className: "SkyblockMailboxGift",
-            children: [(0, ic.jsx)(Ic.d, {
-              itemName: UU.itemName,
+            children: [(0, Bw.jsx)(bw.b, {
+              itemName: CC.itemName,
               amount: 0
-            }), UU.label, " \xd7", UU.amount]
-          }, pU)))]
+            }), CC.label, " \xd7", CC.amount]
+          }, FC)))]
         })]
       })
     }
 
-    function iH(UU) {
+    function hy(CC) {
       let {
-        view: pU
-      } = UU;
+        view: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)();
-      return (0, ic.jsx)("div", {
+        t: zC
+      } = (0, Ew.D)();
+      return (0, Bw.jsx)("div", {
         className: "SkyblockMailbox",
         style: {
-          "--mail-duration": `${pU.durationMs}ms`,
+          "--mail-duration": `${FC.durationMs}ms`,
           "--flag-up": "300ms",
           "--door-open": "500ms",
-          "--more-land": `${NH(pU.letters.length)+300}ms`
+          "--more-land": `${Dy(FC.letters.length)+300}ms`
         },
         role: "status",
         "aria-live": "polite",
-        children: (0, ic.jsxs)("div", {
+        children: (0, Bw.jsxs)("div", {
           className: "SkyblockMailboxCard",
-          children: [(0, ic.jsxs)("div", {
+          children: [(0, Bw.jsxs)("div", {
             className: "SkyblockMailboxHeading",
-            children: [(0, ic.jsx)(GH, {
-              letterCount: pU.letters.length
-            }), (0, ic.jsx)("span", {
+            children: [(0, Bw.jsx)(qy, {
+              letterCount: FC.letters.length
+            }), (0, Bw.jsx)("span", {
               className: "SkyblockMailboxTitle",
-              children: aU("skyblockGame:mailboxTitle")
+              children: zC("skyblockGame:mailboxTitle")
             })]
-          }), (0, ic.jsx)("ol", {
+          }), (0, Bw.jsx)("ol", {
             className: "SkyblockMailboxLetters",
-            children: pU.letters.map(((UU, pU) => (0, ic.jsx)(SH, {
-              letter: UU,
-              index: pU
-            }, pU)))
-          }), pU.more > 0 && (0, ic.jsx)("div", {
+            children: FC.letters.map(((CC, FC) => (0, Bw.jsx)(dy, {
+              letter: CC,
+              index: FC
+            }, FC)))
+          }), FC.more > 0 && (0, Bw.jsx)("div", {
             className: "SkyblockMailboxMore",
-            children: aU("skyblockGame:mailboxMore", {
-              count: String(pU.more)
+            children: zC("skyblockGame:mailboxMore", {
+              count: String(FC.more)
             })
           })]
         })
       })
     }
-    const jH = (0, IU.memo)((function(UU) {
+    const Ty = (0, bC.memo)((function(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(Ja, pU.getSnapshot());
-      return aU ? (0, ic.jsx)(iH, {
-        view: aU
-      }, aU.token) : null
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(lz, FC.getSnapshot());
+      return zC ? (0, Bw.jsx)(hy, {
+        view: zC
+      }, zC.token) : null
     }));
 
-    function eH(UU) {
+    function By(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(SE, pU.getSnapshot());
-      if (null === EU) return null;
-      const cU = EU.fullSet ? "empty" === EU.fuelState ? {
-        text: aU("skyblockGame:magmawardHudNoFuel"),
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(hI, FC.getSnapshot());
+      if (null === IC) return null;
+      const wC = IC.fullSet ? "empty" === IC.fuelState ? {
+        text: zC("skyblockGame:magmawardHudNoFuel"),
         tone: "empty"
       } : null : {
-        text: aU("skyblockGame:magmawardHudFullSet", {
-          worn: String(EU.wornCount)
+        text: zC("skyblockGame:magmawardHudFullSet", {
+          worn: String(IC.wornCount)
         }),
         tone: "partial"
       };
-      return (0, ic.jsx)(Fc.d, {
+      return (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsxs)("div", {
-          className: lc()("SkyblockMagmawardHud", `SkyblockMagmawardHud-${EU.fuelState}`, {
-            "SkyblockMagmawardHud-partial": !EU.fullSet,
-            "SkyblockMagmawardHud-armed": EU.fullSet && "empty" !== EU.fuelState
+        children: (0, Bw.jsxs)("div", {
+          className: aw()("SkyblockMagmawardHud", `SkyblockMagmawardHud-${IC.fuelState}`, {
+            "SkyblockMagmawardHud-partial": !IC.fullSet,
+            "SkyblockMagmawardHud-armed": IC.fullSet && "empty" !== IC.fuelState
           }),
-          children: [null !== EU.flare && (0, ic.jsx)("div", {
-            className: `SkyblockMagmawardFlare SkyblockMagmawardFlare-${EU.flare}`
-          }, `flare:${EU.flareToken}`), (0, ic.jsx)("div", {
-            className: lc()("SkyblockMagmawardPieces", {
-              SkyblockMagmawardPiecesComplete: EU.setLit
+          children: [null !== IC.flare && (0, Bw.jsx)("div", {
+            className: `SkyblockMagmawardFlare SkyblockMagmawardFlare-${IC.flare}`
+          }, `flare:${IC.flareToken}`), (0, Bw.jsx)("div", {
+            className: aw()("SkyblockMagmawardPieces", {
+              SkyblockMagmawardPiecesComplete: IC.setLit
             }),
-            children: EU.pieces.map(((UU, pU) => (0, ic.jsx)("div", {
-              className: lc()("SkyblockMagmawardPiece", {
-                SkyblockMagmawardPieceWorn: UU.worn,
-                SkyblockMagmawardPieceJustWorn: UU.justWorn
+            children: IC.pieces.map(((CC, FC) => (0, Bw.jsx)("div", {
+              className: aw()("SkyblockMagmawardPiece", {
+                SkyblockMagmawardPieceWorn: CC.worn,
+                SkyblockMagmawardPieceJustWorn: CC.justWorn
               }),
-              children: (0, ic.jsx)(Ic.d, {
-                itemName: UU.itemName,
+              children: (0, Bw.jsx)(bw.b, {
+                itemName: CC.itemName,
                 amount: 0
               })
-            }, `${pU}:${UU.wornToken}`)))
-          }, `pieces:${EU.setLitToken}`), (0, ic.jsxs)("div", {
+            }, `${FC}:${CC.wornToken}`)))
+          }, `pieces:${IC.setLitToken}`), (0, Bw.jsxs)("div", {
             className: "SkyblockMagmawardFuel",
-            children: [(0, ic.jsx)("div", {
+            children: [(0, Bw.jsx)("div", {
               className: "SkyblockMagmawardLowGlow"
-            }), (0, ic.jsxs)("div", {
-              className: lc()("SkyblockMagmawardFuelCounter", EU.pulse && `SkyblockMagmawardFuelCounter-${EU.pulse}`),
-              children: [(0, ic.jsx)("div", {
+            }), (0, Bw.jsxs)("div", {
+              className: aw()("SkyblockMagmawardFuelCounter", IC.pulse && `SkyblockMagmawardFuelCounter-${IC.pulse}`),
+              children: [(0, Bw.jsx)("div", {
                 className: "SkyblockMagmawardFuelIcon",
-                children: (0, ic.jsx)(Ic.d, {
+                children: (0, Bw.jsx)(bw.b, {
                   itemName: "Magmaward Fuel",
                   amount: 0
                 })
-              }), (0, ic.jsx)("span", {
+              }), (0, Bw.jsx)("span", {
                 className: "SkyblockMagmawardFuelCount SmallTextBold",
-                children: EU.fuel
+                children: IC.fuel
               })]
-            }, `counter:${EU.pulseToken}`), "burn" === EU.pulse && (0, ic.jsx)("span", {
+            }, `counter:${IC.pulseToken}`), "burn" === IC.pulse && (0, Bw.jsx)("span", {
               className: "SkyblockMagmawardEmber SmallTextBold",
               children: "-1"
-            }, `ember:${EU.pulseToken}`)]
-          }), cU && (0, ic.jsx)("div", {
-            className: `SkyblockMagmawardCaption SkyblockMagmawardCaption-${cU.tone} SmallTextBold`,
-            children: cU.text
+            }, `ember:${IC.pulseToken}`)]
+          }), wC && (0, Bw.jsx)("div", {
+            className: `SkyblockMagmawardCaption SkyblockMagmawardCaption-${wC.tone} SmallTextBold`,
+            children: wC.text
           })]
         })
       })
     }
 
-    function QH(UU) {
+    function Xy(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU,
-        selectedLanguage: EU
-      } = (0, zc.J)(), cU = (0, Bc.e)(jE, pU.getSnapshot());
-      return null === cU ? null : (0, ic.jsx)(Fc.d, {
+        t: zC,
+        selectedLanguage: IC
+      } = (0, Ew.D)(), wC = (0, Qw.g)(BI, FC.getSnapshot());
+      return null === wC ? null : (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsxs)("div", {
-          className: lc()("SkyblockGlowtideChip", {
-            SkyblockGlowtideChipInRange: cU.inRange
+        children: (0, Bw.jsxs)("div", {
+          className: aw()("SkyblockGlowtideChip", {
+            SkyblockGlowtideChipInRange: wC.inRange
           }),
           style: {
-            "--glowtide-colour": cU.colour
+            "--glowtide-colour": wC.colour
           },
-          "aria-label": aU("skyblockGame:glowtideChipLabel"),
-          children: [(0, ic.jsx)("div", {
+          "aria-label": zC("skyblockGame:glowtideChipLabel"),
+          children: [(0, Bw.jsx)("div", {
             className: "SkyblockGlowtideChipOrb"
-          }), cU.inRange ? (0, ic.jsx)("span", {
+          }), wC.inRange ? (0, Bw.jsx)("span", {
             className: "SkyblockGlowtideChipCall SmallTextBold",
-            children: aU("skyblockGame:glowtideChipInRange")
-          }, `call:${cU.inRangeToken}`) : (0, ic.jsxs)(ic.Fragment, {
-            children: [(0, ic.jsx)("div", {
-              ref: pU.mountArrow,
+            children: zC("skyblockGame:glowtideChipInRange")
+          }, `call:${wC.inRangeToken}`) : (0, Bw.jsxs)(Bw.Fragment, {
+            children: [(0, Bw.jsx)("div", {
+              ref: FC.mountArrow,
               className: "SkyblockGlowtideChipArrow"
-            }), (0, ic.jsx)("span", {
+            }), (0, Bw.jsx)("span", {
               className: "SkyblockGlowtideChipDistance SmallTextBold",
-              children: aU("skyblockGame:waypointDistance", {
-                distance: lU(cU.distance, EU.code)
+              children: zC("skyblockGame:waypointDistance", {
+                distance: aC(wC.distance, IC.code)
               })
             })]
           })]
@@ -9496,266 +9496,266 @@ export const modules = {
       })
     }
 
-    function tH(UU) {
+    function my(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(QE, pU.getSnapshot());
-      return null === EU ? null : (0, ic.jsx)(Fc.d, {
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(mI, FC.getSnapshot());
+      return null === IC ? null : (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsxs)("div", {
-          className: lc()("SkyblockGlowMeter", {
-            SkyblockGlowMeterFull: EU.full
+        children: (0, Bw.jsxs)("div", {
+          className: aw()("SkyblockGlowMeter", {
+            SkyblockGlowMeterFull: IC.full
           }),
-          "aria-label": aU("skyblockGame:glowMeterLabel", {
-            fill: String(EU.fill),
-            capacity: String(EU.capacity)
+          "aria-label": zC("skyblockGame:glowMeterLabel", {
+            fill: String(IC.fill),
+            capacity: String(IC.capacity)
           }),
-          children: [EU.burst && (0, ic.jsx)("div", {
+          children: [IC.burst && (0, Bw.jsx)("div", {
             className: "SkyblockGlowMeterBurst"
-          }, `burst:${EU.burstToken}`), (0, ic.jsxs)("div", {
+          }, `burst:${IC.burstToken}`), (0, Bw.jsxs)("div", {
             className: "SkyblockGlowMeterVial",
-            children: [(0, ic.jsx)("div", {
+            children: [(0, Bw.jsx)("div", {
               className: "SkyblockGlowMeterLiquid",
               style: {
-                transform: `scaleX(${EU.ratio})`
+                transform: `scaleX(${IC.ratio})`
               }
-            }), EU.gained && (0, ic.jsx)("div", {
+            }), IC.gained && (0, Bw.jsx)("div", {
               className: "SkyblockGlowMeterGlint"
-            }, `gain:${EU.gainToken}`), EU.full && Array.from({
+            }, `gain:${IC.gainToken}`), IC.full && Array.from({
               length: 5
-            }, ((UU, pU) => (0, ic.jsx)("span", {
+            }, ((CC, FC) => (0, Bw.jsx)("span", {
               className: "SkyblockGlowMeterSparkle"
-            }, pU)))]
-          }), EU.full && EU.rares.map((UU => (0, ic.jsx)("div", {
+            }, FC)))]
+          }), IC.full && IC.rares.map((CC => (0, Bw.jsx)("div", {
             className: "SkyblockGlowMeterRare",
-            children: (0, ic.jsx)(Ic.d, {
-              itemName: UU,
+            children: (0, Bw.jsx)(bw.b, {
+              itemName: CC,
               amount: 0
             })
-          }, UU))), EU.ready && (0, ic.jsx)("div", {
+          }, CC))), IC.ready && (0, Bw.jsx)("div", {
             className: "SkyblockGlowMeterReady SmallTextBold",
-            children: (0, ic.jsx)("span", {
-              children: aU("skyblockGame:glowMeterReady")
+            children: (0, Bw.jsx)("span", {
+              children: zC("skyblockGame:glowMeterReady")
             })
-          }, `ready:${EU.fullToken}`)]
+          }, `ready:${IC.fullToken}`)]
         })
       })
     }
 
-    function JH(UU) {
+    function Ly(CC) {
       let {
-        controller: pU
-      } = UU;
+        controller: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, zc.J)(), EU = (0, Bc.e)(JE, pU.getSnapshot());
-      if (null === EU) return null;
-      const cU = "waiting" === EU.phase,
-        XU = {
-          animationDuration: `${EU.waitMs}ms`,
-          animationDelay: -EU.elapsedMs + "ms"
+        t: zC
+      } = (0, Ew.D)(), IC = (0, Qw.g)(lI, FC.getSnapshot());
+      if (null === IC) return null;
+      const wC = "waiting" === IC.phase,
+        cC = {
+          animationDuration: `${IC.waitMs}ms`,
+          animationDelay: -IC.elapsedMs + "ms"
         },
-        dU = cU ? void 0 : {
-          animationDuration: `${EU.waitMs}ms`
+        gC = wC ? void 0 : {
+          animationDuration: `${IC.waitMs}ms`
         };
-      return (0, ic.jsxs)("div", {
-        className: cU ? "SkyblockHushWait" : "SkyblockHushWait SkyblockHushWaitAbandoned",
-        children: [cU && (0, ic.jsxs)("div", {
+      return (0, Bw.jsxs)("div", {
+        className: wC ? "SkyblockHushWait" : "SkyblockHushWait SkyblockHushWaitAbandoned",
+        children: [wC && (0, Bw.jsxs)("div", {
           className: "SkyblockHushWaitRing",
           children: [Array.from({
             length: 3
-          }, ((UU, pU) => (0, ic.jsx)("span", {
+          }, ((CC, FC) => (0, Bw.jsx)("span", {
             className: "SkyblockHushWaitRipple"
-          }, pU))), (0, ic.jsx)("span", {
+          }, FC))), (0, Bw.jsx)("span", {
             className: "SkyblockHushWaitClosing",
-            style: XU
-          }), (0, ic.jsxs)("svg", {
+            style: cC
+          }), (0, Bw.jsxs)("svg", {
             className: "SkyblockHushWaitProgress",
             viewBox: "0 0 100 100",
-            children: [(0, ic.jsx)("circle", {
+            children: [(0, Bw.jsx)("circle", {
               className: "SkyblockHushWaitTrack",
               cx: "50",
               cy: "50",
               r: 46
-            }), (0, ic.jsx)("circle", {
+            }), (0, Bw.jsx)("circle", {
               className: "SkyblockHushWaitArc",
               cx: "50",
               cy: "50",
               r: 46,
               pathLength: 100,
-              style: XU
+              style: cC
             })]
-          }), (0, ic.jsx)("span", {
+          }), (0, Bw.jsx)("span", {
             className: "SkyblockHushWaitMoon"
           })]
-        }), (0, ic.jsx)("div", {
+        }), (0, Bw.jsx)("div", {
           className: "SkyblockHushWaitLine SmallTextBold",
-          style: dU,
-          children: aU(EU.line)
-        }, EU.lineIndex)]
-      }, EU.token)
+          style: gC,
+          children: zC(IC.line)
+        }, IC.lineIndex)]
+      }, IC.token)
     }
 
-    function yH(UU) {
+    function ly(CC) {
       let {
-        chart: pU,
-        showHere: aU,
-        className: EU
-      } = UU;
-      return (0, ic.jsx)("div", {
-        className: lc()("SkyblockTideChartGrid", EU, null !== pU.pictureName && "Complete"),
+        chart: FC,
+        showHere: zC,
+        className: IC
+      } = CC;
+      return (0, Bw.jsx)("div", {
+        className: aw()("SkyblockTideChartGrid", IC, null !== FC.pictureName && "Complete"),
         "aria-hidden": "true",
-        children: pU.cells.map(((UU, EU) => {
-          const cU = 0 !== (pU.pulseCells & 1 << EU),
-            XU = pU.castCell === EU;
-          return (0, ic.jsx)("span", {
-            className: lc()("SkyblockTideChartCell", `Cell-${UU}`, cU && "Pulse", XU && "Cast", aU && pU.hereCell === EU && "Here")
-          }, `${EU}:${cU?`p${pU.pulseToken}`:""}:${XU?`c${pU.castToken}`:""}`)
+        children: FC.cells.map(((CC, IC) => {
+          const wC = 0 !== (FC.pulseCells & 1 << IC),
+            cC = FC.castCell === IC;
+          return (0, Bw.jsx)("span", {
+            className: aw()("SkyblockTideChartCell", `Cell-${CC}`, wC && "Pulse", cC && "Cast", zC && FC.hereCell === IC && "Here")
+          }, `${IC}:${wC?`p${FC.pulseToken}`:""}:${cC?`c${FC.castToken}`:""}`)
         }))
       })
     }
 
-    function kH(UU) {
+    function ey(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(kE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(sI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = aU.chip;
-      if (!aU.enabled || null === cU) return null;
-      const XU = EU("skyblockGame:tideChartsChipLabel", {
-        island: cU.islandName,
-        lit: String(cU.lit),
-        ink: String(cU.ink)
+          t: IC
+        } = (0, Ew.D)(),
+        wC = zC.chip;
+      if (!zC.enabled || null === wC) return null;
+      const cC = IC("skyblockGame:tideChartsChipLabel", {
+        island: wC.islandName,
+        lit: String(wC.lit),
+        ink: String(wC.ink)
       });
-      return (0, ic.jsx)(Fc.d, {
+      return (0, Bw.jsx)(Rw.e, {
         placement: "statBars",
-        children: (0, ic.jsxs)("button", {
+        children: (0, Bw.jsxs)("button", {
           type: "button",
           tabIndex: -1,
-          className: lc()("SkyblockTideChartsChip", aU.open && "Open", null !== cU.pictureName && "Complete"),
-          "aria-label": XU,
-          title: XU,
-          onMouseDown: UU => {
-            UU.preventDefault()
+          className: aw()("SkyblockTideChartsChip", zC.open && "Open", null !== wC.pictureName && "Complete"),
+          "aria-label": cC,
+          title: cC,
+          onMouseDown: CC => {
+            CC.preventDefault()
           },
-          onClick: pU.toggle,
-          children: [(0, ic.jsx)(yH, {
-            chart: cU,
+          onClick: FC.toggle,
+          children: [(0, Bw.jsx)(ly, {
+            chart: wC,
             showHere: !1,
             className: "Mini"
-          }), (0, ic.jsxs)("span", {
+          }), (0, Bw.jsxs)("span", {
             className: "SkyblockTideChartsChipCount SmallTextBold",
-            children: [cU.lit, "/", cU.ink]
+            children: [wC.lit, "/", wC.ink]
           })]
         })
       })
     }
 
-    function oH(UU) {
+    function sy(CC) {
       let {
-        controller: pU
-      } = UU;
-      const aU = (0, Bc.e)(kE, pU.getSnapshot()),
+        controller: FC
+      } = CC;
+      const zC = (0, Qw.g)(sI, FC.getSnapshot()),
         {
-          t: EU
-        } = (0, zc.J)(),
-        cU = EX(),
-        XU = aU.card;
-      return aU.enabled && null !== XU ? (0, ic.jsx)(UX.e, {
-        show: aU.open,
-        close: pU.dismiss,
+          t: IC
+        } = (0, Ew.D)(),
+        wC = Ic(),
+        cC = zC.card;
+      return zC.enabled && null !== cC ? (0, Bw.jsx)(Cc.e, {
+        show: zC.open,
+        close: FC.dismiss,
         togglePointerLock: !1,
         className: "SkyblockSkillsOverlay",
-        children: (0, ic.jsxs)("section", {
+        children: (0, Bw.jsxs)("section", {
           className: "SkyblockSkillsPanel SkyblockTideChartsPanel",
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "skyblockTideChartsTitle",
           tabIndex: -1,
-          ref: cU,
-          onKeyDown: aX,
-          children: [(0, ic.jsxs)("header", {
+          ref: wC,
+          onKeyDown: zc,
+          children: [(0, Bw.jsxs)("header", {
             className: "SkyblockTideChartsHeader",
-            children: [(0, ic.jsxs)("div", {
-              children: [(0, ic.jsx)("h2", {
+            children: [(0, Bw.jsxs)("div", {
+              children: [(0, Bw.jsx)("h2", {
                 id: "skyblockTideChartsTitle",
-                children: EU("skyblockGame:tideChartsTitle")
-              }), (0, ic.jsx)("p", {
+                children: IC("skyblockGame:tideChartsTitle")
+              }), (0, Bw.jsx)("p", {
                 className: "SkyblockTideChartsIntro",
-                children: EU("skyblockGame:tideChartsIntro")
+                children: IC("skyblockGame:tideChartsIntro")
               })]
-            }), (0, ic.jsx)(pX.f, {
+            }), (0, Bw.jsx)(Fc.m, {
               padIgnore: !0,
-              ariaLabel: EU("skyblockGame:tideChartsClose"),
-              onClick: pU.dismiss
+              ariaLabel: IC("skyblockGame:tideChartsClose"),
+              onClick: FC.dismiss
             })]
-          }), aU.tabs.length > 1 && (0, ic.jsx)("div", {
+          }), zC.tabs.length > 1 && (0, Bw.jsx)("div", {
             className: "SkyblockTideChartsTabs",
             role: "group",
-            "aria-label": EU("skyblockGame:tideChartsIslands"),
-            children: aU.tabs.map((UU => (0, ic.jsx)("button", {
+            "aria-label": IC("skyblockGame:tideChartsIslands"),
+            children: zC.tabs.map((CC => (0, Bw.jsx)("button", {
               type: "button",
-              className: lc()("SkyblockTideChartsTab", UU.selected && "Selected"),
-              "aria-pressed": UU.selected,
+              className: aw()("SkyblockTideChartsTab", CC.selected && "Selected"),
+              "aria-pressed": CC.selected,
               onClick: () => {
-                pU.mM(UU.island)
+                FC.Ii(CC.island)
               },
-              children: UU.name
-            }, UU.island)))
-          }), (0, ic.jsxs)("div", {
+              children: CC.name
+            }, CC.island)))
+          }), (0, Bw.jsxs)("div", {
             className: "SkyblockTideChartsBody",
-            children: [(0, ic.jsx)("div", {
+            children: [(0, Bw.jsx)("div", {
               className: "SkyblockTideChartsMap",
               role: "img",
-              "aria-label": XU.gridLabel,
-              children: (0, ic.jsx)(yH, {
-                chart: XU,
+              "aria-label": cC.gridLabel,
+              children: (0, Bw.jsx)(ly, {
+                chart: cC,
                 showHere: !0,
                 className: "Large"
               })
-            }), (0, ic.jsxs)("div", {
+            }), (0, Bw.jsxs)("div", {
               className: "SkyblockTideChartsInfo",
-              children: [(0, ic.jsx)("h3", {
-                children: XU.islandName
-              }), (0, ic.jsx)("p", {
+              children: [(0, Bw.jsx)("h3", {
+                children: cC.islandName
+              }), (0, Bw.jsx)("p", {
                 className: "SkyblockTideChartsLit",
-                children: XU.litText
-              }), null === XU.pictureName ? (0, ic.jsx)("p", {
+                children: cC.litText
+              }), null === cC.pictureName ? (0, Bw.jsx)("p", {
                 className: "SkyblockTideChartsPicture",
-                children: EU("skyblockGame:tideChartsPictureHidden")
-              }) : (0, ic.jsx)("p", {
+                children: IC("skyblockGame:tideChartsPictureHidden")
+              }) : (0, Bw.jsx)("p", {
                 className: "SkyblockTideChartsPicture Revealed",
-                children: EU("skyblockGame:tideChartsPictureRevealed", {
-                  picture: XU.pictureName
+                children: IC("skyblockGame:tideChartsPictureRevealed", {
+                  picture: cC.pictureName
                 })
-              }, XU.pictureName), (0, ic.jsxs)("ul", {
+              }, cC.pictureName), (0, Bw.jsxs)("ul", {
                 className: "SkyblockTideChartsLegend",
                 "aria-hidden": "true",
-                children: [(0, ic.jsxs)("li", {
-                  children: [(0, ic.jsx)("span", {
+                children: [(0, Bw.jsxs)("li", {
+                  children: [(0, Bw.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-lit"
-                  }), EU("skyblockGame:tideChartsLegendLit")]
-                }), (0, ic.jsxs)("li", {
-                  children: [(0, ic.jsx)("span", {
+                  }), IC("skyblockGame:tideChartsLegendLit")]
+                }), (0, Bw.jsxs)("li", {
+                  children: [(0, Bw.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-clear"
-                  }), EU("skyblockGame:tideChartsLegendClear")]
-                }), null !== XU.hereCell && (0, ic.jsxs)("li", {
-                  children: [(0, ic.jsx)("span", {
+                  }), IC("skyblockGame:tideChartsLegendClear")]
+                }), null !== cC.hereCell && (0, Bw.jsxs)("li", {
+                  children: [(0, Bw.jsx)("span", {
                     className: "SkyblockTideChartCell Cell-water Here"
-                  }), EU("skyblockGame:tideChartsLegendHere")]
+                  }), IC("skyblockGame:tideChartsLegendHere")]
                 })]
-              }), (0, ic.jsxs)("p", {
+              }), (0, Bw.jsxs)("p", {
                 className: "SkyblockTideChartsFooter",
-                children: [(0, ic.jsx)("span", {
-                  children: aU.turnsText
-                }), (0, ic.jsx)("span", {
-                  children: aU.bookText
+                children: [(0, Bw.jsx)("span", {
+                  children: zC.turnsText
+                }), (0, Bw.jsx)("span", {
+                  children: zC.bookText
                 })]
               })]
             })]
@@ -9763,144 +9763,144 @@ export const modules = {
         })
       }) : null
     }
-    var gH = aU(1428);
+    var jy = zC(1426);
 
-    function mH(UU) {
-      var pU;
+    function Ky(CC) {
+      var FC;
       let {
-        controller: aU
-      } = UU;
+        controller: zC
+      } = CC;
       const {
-        selectedLanguage: EU
-      } = (0, zc.J)(), cU = EU.code;
-      (0, IU.useEffect)((() => {
-        aU.setTranslator(((UU, pU) => (0, zc.G)(cU, UU, pU)), cU, ((UU, pU) => (0, zc.A)(cU, UU, pU)))
-      }), [aU, cU]);
-      const XU = (0, Bc.e)(DU, aU.map.getSnapshot()),
-        dU = null !== (0, gH.q)();
-      return (0, ic.jsxs)(ic.Fragment, {
-        children: [(0, ic.jsx)(TH, {
-          controller: aU.quests,
-          display: aU.navigation.display
-        }), XU.enabled && !dU && (0, ic.jsx)(AX, {
-          controller: aU.navigation
-        }), (0, ic.jsx)(Qc, {
-          controller: aU,
-          minimap: XU.enabled && (null === (pU = XU.presentation) || void 0 === pU ? void 0 : pU.minimap) && (0, ic.jsx)(vX, {
-            view: XU.presentation.minimap,
-            navigation: aU.navigation,
-            controller: aU.map
+        selectedLanguage: IC
+      } = (0, Ew.D)(), wC = IC.code;
+      (0, bC.useEffect)((() => {
+        zC.setTranslator(((CC, FC) => (0, Ew.x)(wC, CC, FC)), wC, ((CC, FC) => (0, Ew.s)(wC, CC, FC)))
+      }), [zC, wC]);
+      const cC = (0, Qw.g)(vC, zC.map.getSnapshot()),
+        gC = null !== (0, jy.o)();
+      return (0, Bw.jsxs)(Bw.Fragment, {
+        children: [(0, Bw.jsx)(fy, {
+          controller: zC.quests,
+          display: zC.navigation.display
+        }), cC.enabled && !gC && (0, Bw.jsx)(nc, {
+          controller: zC.navigation
+        }), (0, Bw.jsx)(Lw, {
+          controller: zC,
+          minimap: cC.enabled && (null === (FC = cC.presentation) || void 0 === FC ? void 0 : FC.minimap) && (0, Bw.jsx)(pc, {
+            view: cC.presentation.minimap,
+            navigation: zC.navigation,
+            controller: zC.map
           }),
-          children: (0, ic.jsx)(fX, {
-            controller: aU.quests,
+          children: (0, Bw.jsx)(Pc, {
+            controller: zC.quests,
             surface: "hud"
           })
-        }), (0, ic.jsx)(bH, {
-          controller: aU.navigation
-        }), (0, ic.jsx)(WH, {
-          controller: aU.portalTransit
-        }), (0, ic.jsx)(uH, {
-          controller: aU.dailyReward
-        }), (0, ic.jsx)(jH, {
-          controller: aU.mailbox
-        }), (0, ic.jsx)(eH, {
-          controller: aU.magmaward
-        }), (0, ic.jsx)(QH, {
-          controller: aU.glowtide
-        }), (0, ic.jsx)(xd, {
-          controller: aU.passage
-        }), (0, ic.jsx)(kH, {
-          controller: aU.tideCharts
-        }), (0, ic.jsx)(tH, {
-          controller: aU.glowMeter
-        }), (0, ic.jsx)(Qd, {
-          controller: aU.reachLog
-        }), (0, ic.jsx)(JH, {
-          controller: aU.hushWait
-        }), (0, ic.jsx)(Gd, {
-          controller: aU.lampLight
-        }), (0, ic.jsx)(nX, {
-          controller: aU.skills,
+        }), (0, Bw.jsx)(iy, {
+          controller: zC.navigation
+        }), (0, Bw.jsx)(Sy, {
+          controller: zC.portalTransit
+        }), (0, Bw.jsx)(Ey, {
+          controller: zC.dailyReward
+        }), (0, Bw.jsx)(Ty, {
+          controller: zC.mailbox
+        }), (0, Bw.jsx)(By, {
+          controller: zC.magmaward
+        }), (0, Bw.jsx)(Xy, {
+          controller: zC.glowtide
+        }), (0, Bw.jsx)(xg, {
+          controller: zC.passage
+        }), (0, Bw.jsx)(ey, {
+          controller: zC.tideCharts
+        }), (0, Bw.jsx)(my, {
+          controller: zC.glowMeter
+        }), (0, Bw.jsx)(Xg, {
+          controller: zC.reachLog
+        }), (0, Bw.jsx)(Ly, {
+          controller: zC.hushWait
+        }), (0, Bw.jsx)(dg, {
+          controller: zC.lampLight
+        }), (0, Bw.jsx)(Mc, {
+          controller: zC.skills,
           surface: "hud"
         })]
       })
     }
 
-    function wH(UU) {
+    function Yy(CC) {
       let {
-        controller: pU
-      } = UU;
-      return (0, ic.jsxs)(ic.Fragment, {
-        children: [(0, ic.jsx)(DX, {
-          controller: pU.map,
-          navigation: pU.navigation
-        }), (0, ic.jsx)(nX, {
-          controller: pU.skills,
+        controller: FC
+      } = CC;
+      return (0, Bw.jsxs)(Bw.Fragment, {
+        children: [(0, Bw.jsx)(vc, {
+          controller: FC.map,
+          navigation: FC.navigation
+        }), (0, Bw.jsx)(Mc, {
+          controller: FC.skills,
           surface: "menu"
-        }), (0, ic.jsx)(fX, {
-          controller: pU.quests,
+        }), (0, Bw.jsx)(Pc, {
+          controller: FC.quests,
           surface: "menu"
-        }), (0, ic.jsx)(Xd, {
-          controller: pU.dungeons
-        }), (0, ic.jsx)(sd, {
-          controller: pU.collections
-        }), (0, ic.jsx)(vd, {
-          controller: pU.questGraph
-        }), (0, ic.jsx)(Cd, {
-          controller: pU.forge
-        }), (0, ic.jsx)(Id, {
-          controller: pU.smuggler
-        }), (0, ic.jsx)(jd, {
-          controller: pU.keepersChair,
-          lampLight: pU.lampLight
-        }), (0, ic.jsx)(AH, {
-          controller: pU.reachLog,
-          regulars: pU.regulars,
-          hiddenWaters: pU.hiddenWaters
-        }), (0, ic.jsx)(kd, {
-          controller: pU.regulars
-        }), (0, ic.jsx)(Bd, {
-          controller: pU.passage
-        }), (0, ic.jsx)(oH, {
-          controller: pU.tideCharts
-        }), (0, ic.jsx)(KH, {
-          controller: pU.dialogue
-        }), (0, ic.jsx)(VH, {
-          controller: pU.autographs
+        }), (0, Bw.jsx)(wg, {
+          controller: FC.dungeons
+        }), (0, Bw.jsx)(yg, {
+          controller: FC.collections
+        }), (0, Bw.jsx)(vg, {
+          controller: FC.questGraph
+        }), (0, Bw.jsx)(Jg, {
+          controller: FC.forge
+        }), (0, Bw.jsx)(Og, {
+          controller: FC.smuggler
+        }), (0, Bw.jsx)(Tg, {
+          controller: FC.keepersChair,
+          lampLight: FC.lampLight
+        }), (0, Bw.jsx)(vy, {
+          controller: FC.reachLog,
+          regulars: FC.regulars,
+          hiddenWaters: FC.hiddenWaters
+        }), (0, Bw.jsx)(eg, {
+          controller: FC.regulars
+        }), (0, Bw.jsx)(Eg, {
+          controller: FC.passage
+        }), (0, Bw.jsx)(sy, {
+          controller: FC.tideCharts
+        }), (0, Bw.jsx)(My, {
+          controller: FC.dialogue
+        }), (0, Bw.jsx)(Ny, {
+          controller: FC.autographs
         })]
       })
     }
-    var OH = aU(14390);
-    const Us = pE + sE;
+    var ry = zC(14459);
+    const Ay = CI + yI;
 
-    function ps(UU, pU) {
-      const aU = [{
+    function oy(CC, FC) {
+      const zC = [{
         sound: "rpgKnifeSlice1",
-        beat: pE,
+        beat: CI,
         lead: 260,
         volume: .5,
         rate: 1
       }, {
         sound: "sweep6",
-        beat: pE,
+        beat: CI,
         lead: 140,
         volume: .35,
         rate: .85
       }, {
         sound: "rpgMetalPot1",
-        beat: pE,
+        beat: CI,
         lead: 100,
         volume: 1,
         rate: .78 + .04 * Math.random()
       }, {
         sound: "hit1",
-        beat: pE,
+        beat: CI,
         lead: 0,
         volume: .8,
         rate: .7
       }, {
         sound: "lowDrum1",
-        beat: pE,
+        beat: CI,
         lead: 60,
         volume: .6,
         rate: 1
@@ -9912,7 +9912,7 @@ export const modules = {
         rate: 1.3
       }, {
         sound: "firecracker",
-        mM: !0,
+        Ii: !0,
         beat: 420,
         lead: 160,
         volume: .25,
@@ -9920,125 +9920,125 @@ export const modules = {
         cutAfter: 500
       }, {
         sound: "fireBurn",
-        beat: Us + 150,
+        beat: Ay + 150,
         lead: 400,
         volume: .6,
         rate: 1.2
       }, {
         sound: "bigDrumSwish",
-        mM: !0,
-        beat: Us + 80,
+        Ii: !0,
+        beat: Ay + 80,
         lead: 480,
         volume: .35,
         rate: 1,
         cutAfter: 1400
       }, {
         sound: "magicAccent2",
-        beat: Us + 60,
+        beat: Ay + 60,
         lead: 180,
-        volume: .5 + .06 * UU,
-        rate: .82 + .07 * UU
+        volume: .5 + .06 * CC,
+        rate: .82 + .07 * CC
       }];
-      return UU >= 4 && aU.push({
+      return CC >= 4 && zC.push({
         sound: "exp_levelup",
-        beat: Us + 120,
+        beat: Ay + 120,
         lead: 60,
         volume: .35,
         rate: 1
-      }), pU && aU.push({
+      }), FC && zC.push({
         sound: "trumpetFlare",
-        beat: Us + 40,
+        beat: Ay + 40,
         lead: 20,
         volume: .8,
         rate: 1
-      }), aU.push({
+      }), zC.push({
         sound: "harp_pling",
-        beat: aE,
+        beat: FI,
         lead: 40,
         volume: .2,
         rate: 1.5
-      }), aU
+      }), zC
     }
 
-    function as(UU) {
-      UU.preloadSounds(ps(4, !0).map((UU => UU.sound)))
+    function Ck(CC) {
+      CC.preloadSounds(oy(4, !0).map((CC => CC.sound)))
     }
 
-    function Es(UU, pU, aU, EU, cU) {
-      const XU = [],
-        dU = [],
-        HU = aU => {
-          const EU = UU.playSound(pU, aU.mM ? (0, OH.e)(aU.sound) : aU.sound, aU.volume, aU.rate);
-          EU && (dU.push(EU), void 0 !== aU.cutAfter && XU.push(setTimeout((() => {
-            EU.fade(EU.getVolume(), 0, 300)
-          }), aU.cutAfter)))
+    function Fk(CC, FC, zC, IC, wC) {
+      const cC = [],
+        gC = [],
+        yC = zC => {
+          const IC = CC.playSound(FC, zC.Ii ? (0, ry.c)(zC.sound) : zC.sound, zC.volume, zC.rate);
+          IC && (gC.push(IC), void 0 !== zC.cutAfter && cC.push(setTimeout((() => {
+            IC.fade(IC.getVolume(), 0, 300)
+          }), zC.cutAfter)))
         };
-      for (const sU of ps(aU, EU)) cU ? XU.push(setTimeout((() => {
-        HU(sU)
-      }), Math.max(0, sU.beat - sU.lead / sU.rate))) : sU.beat !== pE && "magicAccent2" !== sU.sound && "trumpetFlare" !== sU.sound || HU(sU);
+      for (const kC of oy(zC, IC)) wC ? cC.push(setTimeout((() => {
+        yC(kC)
+      }), Math.max(0, kC.beat - kC.lead / kC.rate))) : kC.beat !== CI && "magicAccent2" !== kC.sound && "trumpetFlare" !== kC.sound || yC(kC);
       return () => {
-        for (const UU of XU) clearTimeout(UU);
-        for (const UU of dU) UU.fade(UU.getVolume(), 0, 120)
+        for (const CC of cC) clearTimeout(CC);
+        for (const CC of gC) CC.fade(CC.getVolume(), 0, 120)
       }
     }
-    class cs {
-      constructor(UU) {
-        this.deps = UU, this.pending = new Map, this.localHook = null
+    class zk {
+      constructor(CC) {
+        this.deps = CC, this.pending = new Map, this.localHook = null
       }
-      hookWaiting(UU, pU) {
-        this.pending.delete(UU);
-        const aU = this.deps.now();
-        if (null === pU) {
-          var EU;
-          if ((null === (EU = this.localHook) || void 0 === EU ? void 0 : EU.hookId) === UU) {
-            const UU = aU >= this.localHook.biteAtMs - 300;
-            this.localHook = null, this.deps.onLocalWaitEnded(UU)
+      hookWaiting(CC, FC) {
+        this.pending.delete(CC);
+        const zC = this.deps.now();
+        if (null === FC) {
+          var IC;
+          if ((null === (IC = this.localHook) || void 0 === IC ? void 0 : IC.hookId) === CC) {
+            const CC = zC >= this.localHook.biteAtMs - 300;
+            this.localHook = null, this.deps.onLocalWaitEnded(CC)
           }
           return
         }
-        const cU = aU + pU;
-        this.settle(UU, cU) || (this.pending.size >= 16 && this.pending.delete(this.pending.keys().next().value), this.pending.set(UU, {
-          untilMs: aU + 1e3,
-          biteAtMs: cU
+        const wC = zC + FC;
+        this.settle(CC, wC) || (this.pending.size >= 16 && this.pending.delete(this.pending.keys().next().value), this.pending.set(CC, {
+          untilMs: zC + 1e3,
+          biteAtMs: wC
         }))
       }
       getLocalHook() {
-        var UU, pU;
-        return null !== (UU = null === (pU = this.localHook) || void 0 === pU ? void 0 : pU.hookId) && void 0 !== UU ? UU : null
+        var CC, FC;
+        return null !== (CC = null === (FC = this.localHook) || void 0 === FC ? void 0 : FC.hookId) && void 0 !== CC ? CC : null
       }
       afterRender() {
         if (0 === this.pending.size) return;
-        const UU = this.deps.now();
-        for (const [pU, {
-            untilMs: aU,
-            biteAtMs: EU
-          }] of this.pending)(this.settle(pU, EU) || UU > aU) && this.pending.delete(pU)
+        const CC = this.deps.now();
+        for (const [FC, {
+            untilMs: zC,
+            biteAtMs: IC
+          }] of this.pending)(this.settle(FC, IC) || CC > zC) && this.pending.delete(FC)
       }
       dispose() {
         this.pending.clear(), this.localHook = null
       }
-      settle(UU, pU) {
-        const aU = this.deps.getLineOwner(UU);
-        if (null === aU) return !1;
-        if (!this.deps.isLocalPlayer(aU)) return !0;
+      settle(CC, FC) {
+        const zC = this.deps.getLineOwner(CC);
+        if (null === zC) return !1;
+        if (!this.deps.isLocalPlayer(zC)) return !0;
         if (this.localHook = {
-            hookId: UU,
-            biteAtMs: pU
+            hookId: CC,
+            biteAtMs: FC
           }, !this.deps.isHushWaiting()) {
-          const [pU, aU] = this.deps.getHookPosition(UU);
-          this.deps.onCastLanded(pU, aU)
+          const [FC, zC] = this.deps.getHookPosition(CC);
+          this.deps.onCastLanded(FC, zC)
         }
         return this.deps.onLocalHookSettled(), !0
       }
     }
-    var Xs = aU(4816);
-    const ds = {
+    var Ik = zC(4830);
+    const wk = {
         0: [15],
         1: [40, 60, 40],
         2: [40, 60, 40, 60, 60],
         3: [30, 50, 30, 50, 90]
       },
-      Hs = {
+      ck = {
         1: {
           count: 24,
           rise: 2.5,
@@ -10055,16 +10055,16 @@ export const modules = {
           colour: [206, 145, 206]
         }
       };
-    class ss {
-      constructor(UU) {
-        this.deps = UU, this.tell = null
+    class gk {
+      constructor(CC) {
+        this.deps = CC, this.tell = null
       }
-      receiveTell(UU) {
+      receiveTell(CC) {
         let {
-          biteTellTier: pU
-        } = UU;
+          biteTellTier: FC
+        } = CC;
         this.tell = {
-          tier: pU,
+          tier: FC,
           atMs: this.deps.now(),
           burst: !1
         }, this.burstAtHook()
@@ -10072,39 +10072,39 @@ export const modules = {
       onLocalHookSettled() {
         null !== this.tell && this.deps.now() - this.tell.atMs <= 500 && this.burstAtHook()
       }
-      onLocalWaitEnded(UU) {
-        const pU = this.tell;
-        if (this.tell = null, !UU) return;
-        const aU = null !== pU && this.deps.now() - pU.atMs <= 3e3 ? pU.tier : 0;
-        this.deps.vibrate(ds[aU])
+      onLocalWaitEnded(CC) {
+        const FC = this.tell;
+        if (this.tell = null, !CC) return;
+        const zC = null !== FC && this.deps.now() - FC.atMs <= 3e3 ? FC.tier : 0;
+        this.deps.vibrate(wk[zC])
       }
       burstAtHook() {
-        const UU = this.tell,
-          pU = this.deps.getLocalHookPosition();
-        null === UU || UU.burst || null === pU || (UU.burst = !0, this.deps.playParticles(hs(UU.tier, pU)))
+        const CC = this.tell,
+          FC = this.deps.getLocalHookPosition();
+        null === CC || CC.burst || null === FC || (CC.burst = !0, this.deps.playParticles(yk(CC.tier, FC)))
       }
     }
 
-    function hs(UU, pU) {
-      let [aU, EU, cU] = pU;
+    function yk(CC, FC) {
+      let [zC, IC, wC] = FC;
       const {
-        count: XU,
-        rise: dU,
-        colour: HU
-      } = Hs[UU], [sU, hU, DU] = HU;
+        count: cC,
+        rise: gC,
+        colour: yC
+      } = ck[CC], [kC, GC, vC] = yC;
       return {
         texture: "glint",
-        pos1: [aU - .3, EU, cU - .3],
-        pos2: [aU + .3, EU + .2, cU + .3],
-        dir1: [-.6, dU, -.6],
-        dir2: [.6, 1.4 * dU, .6],
+        pos1: [zC - .3, IC, wC - .3],
+        pos2: [zC + .3, IC + .2, wC + .3],
+        dir1: [-.6, gC, -.6],
+        dir2: [.6, 1.4 * gC, .6],
         minLifeTime: .5,
         maxLifeTime: .9,
         minEmitPower: 1,
         maxEmitPower: 1.6,
         minSize: .12,
         maxSize: .3,
-        manualEmitCount: XU,
+        manualEmitCount: cC,
         gravity: [0, -4, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -10117,93 +10117,93 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [sU, hU, DU, 1],
+          minColor: [kC, GC, vC, 1],
           maxColor: [255, 255, 255, 1]
         }, {
           timeFraction: 1,
-          minColor: [sU, hU, DU, 0],
-          maxColor: [sU, hU, DU, 0]
+          minColor: [kC, GC, vC, 0],
+          maxColor: [kC, GC, vC, 0]
         }],
-        blendMode: Xs.e.Add,
+        blendMode: Ik.e.Add,
         hideDist: 48
       }
     }
-    var Ds = aU(1628),
-      vs = aU(2766),
-      As = aU(43),
-      ns = aU(67090),
-      Ms = aU(951);
-    const Ks = Ms.f.QM * Ms.f.playerEyeToHeightRatio;
-    class Vs {
-      constructor(UU) {
-        this.host = UU, this.lava = [], this.loop = null, this.nextUpdateAt = 0
+    var kk = zC(1623),
+      Gk = zC(2753),
+      vk = zC(53),
+      pk = zC(66385),
+      nk = zC(990);
+    const Mk = nk.j.rN * nk.j.playerEyeToHeightRatio;
+    class Nk {
+      constructor(CC) {
+        this.host = CC, this.lava = [], this.loop = null, this.nextUpdateAt = 0
       }
       get listsLava() {
         return this.lava.length > 0
       }
-      bA(UU) {
-        this.lava = UU, this.nextUpdateAt = 0
+      Mn(CC) {
+        this.lava = CC, this.nextUpdateAt = 0
       }
-      rA() {
-        var UU;
-        const pU = this.host.now();
-        if (pU < this.nextUpdateAt) return;
-        this.nextUpdateAt = pU + 250;
-        const aU = this.host.playerPosition(),
-          EU = aU && this.findNearest([aU[0], aU[1] + Ks, aU[2]]);
-        if (!EU || EU.distance >= 40) return void this.stop();
-        const cU = .5 * Math.min(1, (40 - EU.distance) / 8);
-        this.loop ? this.loop.setRelativeVolume(cU) : this.loop = this.host.play("lavaFlow", cU, EU.position, 40 + Ks, 9, !0), null === (UU = this.loop) || void 0 === UU || UU.setPosition(EU.position)
+      tn() {
+        var CC;
+        const FC = this.host.now();
+        if (FC < this.nextUpdateAt) return;
+        this.nextUpdateAt = FC + 250;
+        const zC = this.host.playerPosition(),
+          IC = zC && this.findNearest([zC[0], zC[1] + Mk, zC[2]]);
+        if (!IC || IC.distance >= 40) return void this.stop();
+        const wC = .5 * Math.min(1, (40 - IC.distance) / 8);
+        this.loop ? this.loop.setRelativeVolume(wC) : this.loop = this.host.play("lavaFlow", wC, IC.position, 40 + Mk, 9, !0), null === (CC = this.loop) || void 0 === CC || CC.setPosition(IC.position)
       }
       dispose() {
         this.stop(), this.lava = []
       }
       stop() {
-        var UU;
-        null === (UU = this.loop) || void 0 === UU || UU.stop(), this.loop = null
+        var CC;
+        null === (CC = this.loop) || void 0 === CC || CC.stop(), this.loop = null
       }
-      findNearest(UU) {
-        let pU = -1,
-          aU = 1 / 0;
-        for (let EU = 0; EU < this.lava.length; EU += 3) {
-          const cU = this.lava[EU] - UU[0],
-            XU = this.lava[EU + 1] - UU[1],
-            dU = this.lava[EU + 2] - UU[2],
-            HU = cU * cU + XU * XU + dU * dU;
-          HU < aU && (aU = HU, pU = EU)
+      findNearest(CC) {
+        let FC = -1,
+          zC = 1 / 0;
+        for (let IC = 0; IC < this.lava.length; IC += 3) {
+          const wC = this.lava[IC] - CC[0],
+            cC = this.lava[IC + 1] - CC[1],
+            gC = this.lava[IC + 2] - CC[2],
+            yC = wC * wC + cC * cC + gC * gC;
+          yC < zC && (zC = yC, FC = IC)
         }
-        return pU < 0 ? null : {
-          position: [this.lava[pU], this.lava[pU + 1], this.lava[pU + 2]],
-          distance: Math.sqrt(aU)
+        return FC < 0 ? null : {
+          position: [this.lava[FC], this.lava[FC + 1], this.lava[FC + 2]],
+          distance: Math.sqrt(zC)
         }
       }
     }
-    var bs = aU(2922),
-      Cs = aU(66641);
-    const rs = {
+    var ik = zC(2923),
+      tk = zC(65967);
+    const Jk = {
       "Grey Portal": "Gray"
     };
-    for (const Ps of AU.Kc) rs[`${Ps} Portal`] = Ps;
-    const Ts = Object.keys(rs),
-      fs = Object.fromEntries(Ts.map((UU => [UU, (0, AU.D)(AU.y[`${(0,AU.Ed)(rs[UU])}Team`])])));
-    Object.fromEntries(Ts.map((UU => [UU, AU.y[`${(0,AU.Ed)(rs[UU])}UiText`]])));
-    class Ws {
-      constructor(UU, pU) {
-        this.presentation = UU, this.portal = pU, this.unlocked = void 0
+    for (const Hk of nC.tc) Jk[`${Hk} Portal`] = Hk;
+    const fk = Object.keys(Jk),
+      Uk = Object.fromEntries(fk.map((CC => [CC, (0, nC.F)(nC.x[`${(0,nC.jd)(Jk[CC])}Team`])])));
+    Object.fromEntries(fk.map((CC => [CC, nC.x[`${(0,nC.jd)(Jk[CC])}UiText`]])));
+    class Sk {
+      constructor(CC, FC) {
+        this.presentation = CC, this.portal = FC, this.unlocked = void 0
       }
-      bA(UU) {
-        const pU = !1 === this.unlocked && UU;
-        this.unlocked = UU, this.rA();
+      Mn(CC) {
+        const FC = !1 === this.unlocked && CC;
+        this.unlocked = CC, this.tn();
         const {
-          min: aU,
-          max: EU,
-          unlockedBlock: cU
+          min: zC,
+          max: IC,
+          unlockedBlock: wC
         } = this.portal;
-        if (pU && this.presentation.hasChunk(...aU)) {
-          const [UU, pU, XU] = fs[cU];
+        if (FC && this.presentation.hasChunk(...zC)) {
+          const [CC, FC, cC] = Uk[wC];
           this.presentation.playParticles({
-            pos1: [...aU],
-            pos2: EU.map((UU => UU + 1)),
+            pos1: [...zC],
+            pos2: IC.map((CC => CC + 1)),
             dir1: [-1, 0, -1],
             dir2: [1, 1, 1],
             texture: "glint",
@@ -10218,8 +10218,8 @@ export const modules = {
             gravity: [0, .5, 0],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [UU, pU, XU, 1],
-              maxColor: [Math.min(255, UU + 55), Math.min(255, pU + 55), Math.min(255, XU + 90), 1]
+              minColor: [CC, FC, cC, 1],
+              maxColor: [Math.min(255, CC + 55), Math.min(255, FC + 55), Math.min(255, cC + 90), 1]
             }],
             velocityGradients: [{
               timeFraction: 0,
@@ -10230,331 +10230,331 @@ export const modules = {
           })
         }
       }
-      rA() {
-        var UU;
-        const pU = this.unlocked ? this.portal.unlockedBlock : null !== (UU = this.portal.lockedBlock) && void 0 !== UU ? UU : "Light Gray Portal",
+      tn() {
+        var CC;
+        const FC = this.unlocked ? this.portal.unlockedBlock : null !== (CC = this.portal.lockedBlock) && void 0 !== CC ? CC : "Light Gray Portal",
           {
-            min: aU,
-            max: EU
+            min: zC,
+            max: IC
           } = this.portal;
-        for (let cU = aU[0]; cU <= EU[0]; cU++)
-          for (let UU = aU[1]; UU <= EU[1]; UU++)
-            for (let XU = aU[2]; XU <= EU[2]; XU++) this.presentation.hasChunk(cU, UU, XU) && this.presentation.tV(cU, UU, XU) !== pU && this.presentation.jA(cU, UU, XU, pU)
+        for (let wC = zC[0]; wC <= IC[0]; wC++)
+          for (let CC = zC[1]; CC <= IC[1]; CC++)
+            for (let cC = zC[2]; cC <= IC[2]; cC++) this.presentation.hasChunk(wC, CC, cC) && this.presentation.aU(wC, CC, cC) !== FC && this.presentation.Ln(wC, CC, cC, FC)
       }
     }
-    var qs = aU(1436),
-      ls = aU(67143);
-    aU(67134);
-    const Rs = {
+    var Pk = zC(1435),
+      Wk = zC(66437);
+    zC(66425);
+    const Vk = {
         farming_1: {
-          raises: UU => "NPC" === UU.type && "chef" === UU.variation,
+          raises: CC => "NPC" === CC.type && "chef" === CC.variation,
           rise: .4
         },
         fishing_1: {
-          raises: UU => "Draugr Warper" === UU.type,
+          raises: CC => "Draugr Warper" === CC.type,
           rise: .4
         }
       },
-      Fs = (UU, pU, aU, EU) => {
+      ak = (CC, FC, zC, IC) => {
         let {
-          localPlayerId: XU
-        } = EU;
-        const dU = new Wc({
-          translate: (UU, pU) => (0, zc.G)(Ds.f.get().getCurrentLanguageCode(), UU, pU),
-          translateWithIcons: (UU, pU) => (0, zc.A)(Ds.f.get().getCurrentLanguageCode(), UU, pU),
-          setMenuOpen: UU => {
-            UU ? (0, ap.D)() : (0, ap.n)()
+          localPlayerId: cC
+        } = IC;
+        const gC = new Ww({
+          translate: (CC, FC) => (0, Ew.x)(kk.e.get().getCurrentLanguageCode(), CC, FC),
+          translateWithIcons: (CC, FC) => (0, Ew.s)(kk.e.get().getCurrentLanguageCode(), CC, FC),
+          setMenuOpen: CC => {
+            CC ? (0, zF.F)() : (0, zF.l)()
           },
-          dismissMenu: ap.p,
-          publishSkills: UU => {
-            Ep.n.Ov(Ea, UU, !0)
+          dismissMenu: zF.o,
+          publishSkills: CC => {
+            IF.k.sp(zz, CC, !0)
           },
-          publishQuests: UU => {
-            Ep.n.Ov(Ha, UU, !0)
+          publishQuests: CC => {
+            IF.k.sp(gz, CC, !0)
           },
-          publishQuestNotification: UU => {
-            Ep.n.Ov(sa, UU, !0)
+          publishQuestNotification: CC => {
+            IF.k.sp(yz, CC, !0)
           },
-          publishDungeons: UU => {
-            Ep.n.Ov(va, UU, !0)
+          publishDungeons: CC => {
+            IF.k.sp(vz, CC, !0)
           },
-          publishCollections: UU => {
-            Ep.n.Ov(Ba, UU, !0)
+          publishCollections: CC => {
+            IF.k.sp(Ez, CC, !0)
           },
-          publishMap: UU => {
-            Ep.n.Ov(DU, UU, !0)
+          publishMap: CC => {
+            IF.k.sp(vC, CC, !0)
           },
-          publishHud: UU => {
-            Ep.n.Ov(rc, UU, !0)
+          publishHud: CC => {
+            IF.k.sp(Uw, CC, !0)
           },
-          publishPortalTransit: UU => {
-            Ep.n.Ov(Ya, UU, !0)
+          publishPortalTransit: CC => {
+            IF.k.sp(Dz, CC, !0)
           },
-          isLoadingScreenUp: () => Rc.e.get("loadingOverlayVisible"),
-          publishDailyReward: UU => {
-            Ep.n.Ov(Ga, UU, !0)
+          isLoadingScreenUp: () => Hw.b.get("loadingOverlayVisible"),
+          publishDailyReward: CC => {
+            IF.k.sp(dz, CC, !0)
           },
-          publishMailbox: UU => {
-            Ep.n.Ov(Ja, UU, !0)
+          publishMailbox: CC => {
+            IF.k.sp(lz, CC, !0)
           },
-          publishQuestGraph: UU => {
-            Ep.n.Ov(ka, UU, !0)
+          publishQuestGraph: CC => {
+            IF.k.sp(sz, CC, !0)
           },
-          publishForge: UU => {
-            Ep.n.Ov(bE, UU, !0)
+          publishForge: CC => {
+            IF.k.sp(tI, CC, !0)
           },
-          publishSmuggler: UU => {
-            Ep.n.Ov(TE, UU, !0)
+          publishSmuggler: CC => {
+            IF.k.sp(UI, CC, !0)
           },
-          publishKeepersChair: UU => {
-            Ep.n.Ov(IE, UU, !0)
+          publishKeepersChair: CC => {
+            IF.k.sp(OI, CC, !0)
           },
-          publishReachLog: UU => {
-            Ep.n.Ov(xE, UU, !0)
+          publishReachLog: CC => {
+            IF.k.sp(xI, CC, !0)
           },
-          publishLampLight: UU => {
-            Ep.n.Ov(LE, UU, !0)
+          publishLampLight: CC => {
+            IF.k.sp(qI, CC, !0)
           },
-          publishMagmaward: UU => {
-            Ep.n.Ov(SE, UU, !0)
+          publishMagmaward: CC => {
+            IF.k.sp(hI, CC, !0)
           },
-          publishGlowtide: UU => {
-            Ep.n.Ov(jE, UU, !0)
+          publishGlowtide: CC => {
+            IF.k.sp(BI, CC, !0)
           },
-          publishGlowMeter: UU => {
-            Ep.n.Ov(QE, UU, !0)
+          publishGlowMeter: CC => {
+            IF.k.sp(mI, CC, !0)
           },
-          publishHushWait: UU => {
-            Ep.n.Ov(JE, UU, !0)
+          publishHushWait: CC => {
+            IF.k.sp(lI, CC, !0)
           },
-          publishPassage: UU => {
-            Ep.n.Ov(qE, UU, !0)
+          publishPassage: CC => {
+            IF.k.sp(WI, CC, !0)
           },
-          publishTideCharts: UU => {
-            Ep.n.Ov(kE, UU, !0)
+          publishTideCharts: CC => {
+            IF.k.sp(sI, CC, !0)
           },
-          publishRegulars: UU => {
-            Ep.n.Ov(Ec, UU, !0)
+          publishRegulars: CC => {
+            IF.k.sp(zw, CC, !0)
           },
-          publishHiddenWaters: UU => {
-            Ep.n.Ov(sc, UU, !0)
+          publishHiddenWaters: CC => {
+            IF.k.sp(kw, CC, !0)
           },
-          publishDialogue: UU => {
-            Ep.n.Ov(vc, UU, !0)
+          publishDialogue: CC => {
+            IF.k.sp(pw, CC, !0)
           },
-          publishAutographs: UU => {
-            Ep.n.Ov(Vc, UU, !0)
+          publishAutographs: CC => {
+            IF.k.sp(tw, CC, !0)
           },
-          onDailyRewardStarted: UU => {
-            FU.playSound(XU, UU.day === xU ? "trumpetFlare" : "chestOpen", .8, 1)
+          onDailyRewardStarted: CC => {
+            RC.playSound(cC, CC.day === ZC ? "trumpetFlare" : "chestOpen", .8, 1)
           },
-          onDailyRewardCoinLanded: (UU, pU) => {
-            FU.playSound(XU, "exp_collect", .35, 1 + .6 * UU / (pU - 1)), Ep.n.Ov(Sa, UU === pU - 1)
+          onDailyRewardCoinLanded: (CC, FC) => {
+            RC.playSound(cC, "exp_collect", .35, 1 + .6 * CC / (FC - 1)), IF.k.sp(hz, CC === FC - 1)
           },
-          onDailyRewardItemLanded: UU => {
-            FU.playSound(XU, "pickUp", .6, 1 + .15 * UU)
+          onDailyRewardItemLanded: CC => {
+            RC.playSound(cC, "pickUp", .6, 1 + .15 * CC)
           },
           onMailboxStarted: () => {
-            FU.playSound(XU, "rpgMetalClick", .6, 1), FU.playSound(XU, "rpgBookFlip1", .7, 1)
+            RC.playSound(cC, "rpgMetalClick", .6, 1), RC.playSound(cC, "rpgBookFlip1", .7, 1)
           },
           onDailyRewardFinished: () => {
-            FU.sendMessageToServer("skyblockDailyRewardDone", null)
+            RC.sendMessageToServer("skyblockDailyRewardDone", null)
           },
-          journeyStorage: As.j,
-          requestTracking: UU => {
-            FU.sendMessageToServer("skyblockQuestTrack", {
-              questTrackId: UU
+          journeyStorage: vk.m,
+          requestTracking: CC => {
+            RC.sendMessageToServer("skyblockQuestTrack", {
+              questTrackId: CC
             })
           },
-          requestDungeonEnter: (UU, pU) => {
-            FU.sendMessageToServer("skyblockDungeonEnter", {
-              dungeonEnterId: UU,
-              dungeonEnterDifficulty: pU
+          requestDungeonEnter: (CC, FC) => {
+            RC.sendMessageToServer("skyblockDungeonEnter", {
+              dungeonEnterId: CC,
+              dungeonEnterDifficulty: FC
             })
           },
-          requestQuestJump: UU => {
-            FU.sendMessageToServer(LU, {
+          requestQuestJump: CC => {
+            RC.sendMessageToServer(dC, {
               devQuestsAction: "jump",
-              devQuestsQuestId: UU
+              devQuestsQuestId: CC
             })
           },
-          requestQuestArrive: (UU, pU) => {
-            FU.sendMessageToServer(LU, {
+          requestQuestArrive: (CC, FC) => {
+            RC.sendMessageToServer(dC, {
               devQuestsAction: "arrive",
-              devQuestsQuestId: UU,
-              devQuestsCompletes: pU
+              devQuestsQuestId: CC,
+              devQuestsCompletes: FC
             })
           },
-          requestForge: UU => {
+          requestForge: CC => {
             let {
-              blade: pU,
-              guard: aU,
-              handle: EU
-            } = UU;
-            FU.sendMessageToServer("skyblockForgeSword", {
-              forgeBlade: pU,
-              forgeGuard: aU,
-              forgeHandle: EU
+              blade: FC,
+              guard: zC,
+              handle: IC
+            } = CC;
+            RC.sendMessageToServer("skyblockForgeSword", {
+              forgeBlade: FC,
+              forgeGuard: zC,
+              forgeHandle: IC
             })
           },
           requestDialogue: () => {
-            FU.sendMessageToServer("skyblockQuestDialogue", null)
+            RC.sendMessageToServer("skyblockQuestDialogue", null)
           },
-          requestSmuggle: (UU, pU) => {
-            FU.sendMessageToServer("skyblockSmugglerBuy", {
-              smugglerDay: UU,
-              smugglerSlot: pU
+          requestSmuggle: (CC, FC) => {
+            RC.sendMessageToServer("skyblockSmugglerBuy", {
+              smugglerDay: CC,
+              smugglerSlot: FC
             })
           },
-          requestKeepersChairAim: UU => {
-            FU.sendMessageToServer("skyblockKeepersChairAim", {
-              keepersChairAimIsland: UU
+          requestKeepersChairAim: CC => {
+            RC.sendMessageToServer("skyblockKeepersChairAim", {
+              keepersChairAimIsland: CC
             })
           },
           requestReachLogOpen: () => {
-            FU.sendMessageToServer("skyblockReachLogOpen", null)
+            RC.sendMessageToServer("skyblockReachLogOpen", null)
           },
-          requestLampLight: UU => {
-            FU.sendMessageToServer("skyblockLampLightCommand", UU)
+          requestLampLight: CC => {
+            RC.sendMessageToServer("skyblockLampLightCommand", CC)
           },
-          requestTravel: UU => {
-            FU.sendMessageToServer("skyblockMapTravel", UU)
+          requestTravel: CC => {
+            RC.sendMessageToServer("skyblockMapTravel", CC)
           }
         });
-        let HU, sU, hU, vU, nU, MU, KU, TU, fU, WU, qU, lU, RU, FU, ZU = null;
-        const zU = Rs[null !== aU && void 0 !== aU ? aU : ""],
-          uU = (UU, pU) => {
-            null !== zU && void 0 !== zU && zU.raises(pU) && FU.setNametagOffset(UU, zU.rise)
+        let yC, kC, GC, pC, MC, NC, iC, SC, PC, WC, VC, aC, HC, RC, xC = null;
+        const EC = Vk[null !== zC && void 0 !== zC ? zC : ""],
+          DC = (CC, FC) => {
+            null !== EC && void 0 !== EC && EC.raises(FC) && RC.setNametagOffset(CC, EC.rise)
           },
-          YU = new ss({
+          uC = new gk({
             getLocalHookPosition: () => {
-              const UU = NU.getLocalHook();
-              return null !== UU && FU.checkValid(UU) ? FU.uC(UU) : null
+              const CC = qC.getLocalHook();
+              return null !== CC && RC.checkValid(CC) ? RC.wW(CC) : null
             },
-            playParticles: UU => {
-              FU.playParticleEffect(UU)
+            playParticles: CC => {
+              RC.playParticleEffect(CC)
             },
-            vibrate: UU => {
-              cp.f.play("fishBite", UU)
+            vibrate: CC => {
+              wF.h.play("fishBite", CC)
             },
             now: () => performance.now()
           }),
-          NU = new cs({
-            getLineOwner: UU => FU.checkValid(UU) ? FU.getLineOwner(UU) : null,
-            isLocalPlayer: UU => FU.isLocalPlayer(UU),
-            getHookPosition: UU => {
-              const [pU, , aU] = FU.uC(UU);
-              return [pU, aU]
+          qC = new zk({
+            getLineOwner: CC => RC.checkValid(CC) ? RC.getLineOwner(CC) : null,
+            isLocalPlayer: CC => RC.isLocalPlayer(CC),
+            getHookPosition: CC => {
+              const [FC, , zC] = RC.wW(CC);
+              return [FC, zC]
             },
             isHushWaiting: () => {
-              var UU;
-              return "waiting" === (null === (UU = dU.hushWait.getSnapshot()) || void 0 === UU ? void 0 : UU.phase)
+              var CC;
+              return "waiting" === (null === (CC = gC.hushWait.getSnapshot()) || void 0 === CC ? void 0 : CC.phase)
             },
-            onCastLanded: (UU, pU) => {
-              dU.tideCharts.castLanded(UU, pU)
+            onCastLanded: (CC, FC) => {
+              gC.tideCharts.castLanded(CC, FC)
             },
             onLocalHookSettled: () => {
-              YU.onLocalHookSettled()
+              uC.onLocalHookSettled()
             },
-            onLocalWaitEnded: UU => {
-              YU.onLocalWaitEnded(UU)
+            onLocalWaitEnded: CC => {
+              uC.onLocalWaitEnded(CC)
             },
             now: () => performance.now()
           }),
-          GU = new Vs({
+          hC = new Nk({
             now: () => performance.now(),
-            playerPosition: () => FU.checkValid(XU) ? FU.uC(XU) : null,
-            play: (UU, pU, aU, EU, cU, dU) => FU.playSound(XU, UU, pU, 1, {
-              vp: aU,
-              maxHearDist: EU,
-              refDistance: cU
-            }, dU)
+            playerPosition: () => RC.checkValid(cC) ? RC.wW(cC) : null,
+            play: (CC, FC, zC, IC, wC, gC) => RC.playSound(cC, CC, FC, 1, {
+              iF: zC,
+              maxHearDist: IC,
+              refDistance: wC
+            }, gC)
           }),
-          jU = new Map;
-        let eU;
+          XC = new Map;
+        let mC;
         return {
           plugins: {
-            lavaParticles: (0, Up.b)(XU, (() => !GU.listsLava)),
-            magnetLoot: (0, pp.e)((() => !1))
+            lavaParticles: (0, CF.d)(cC, (() => !hC.listsLava)),
+            magnetLoot: (0, FF.d)((() => !1))
           },
-          onCreate: UU => {
-            FU = UU, ZU = new Cs.SkyblockEntityFacing(UU, zU ? uU : null), dU.portalTransit.resumeArrival(null !== aU && void 0 !== aU ? aU : null), (null !== aU && void 0 !== aU ? aU : cU) === cU && (eU = Ep.n.subscribe("appManagerUpdated|menuStack", (UU => {
-              const pU = (0, qs.J)(UU);
-              "inventory" === (null === pU || void 0 === pU ? void 0 : pU.menu) && "Workbench" === pU.opt && "cross_to_hub" === dU.quests.getTrackedQuestId() && FU.sendMessageToServer("skyblockWorkbenchOpened", null)
+          onCreate: CC => {
+            RC = CC, xC = new tk.SkyblockEntityFacing(CC, EC ? DC : null), gC.portalTransit.resumeArrival(null !== zC && void 0 !== zC ? zC : null), (null !== zC && void 0 !== zC ? zC : wC) === wC && (mC = IF.k.subscribe("appManagerUpdated|menuStack", (CC => {
+              const FC = (0, Pk.D)(CC);
+              "inventory" === (null === FC || void 0 === FC ? void 0 : FC.menu) && "Workbench" === FC.opt && "cross_to_hub" === gC.quests.getTrackedQuestId() && RC.sendMessageToServer("skyblockWorkbenchOpened", null)
             })));
-            for (const [EU, cU] of Object.entries(null !== (pU = SU[null !== aU && void 0 !== aU ? aU : ""]) && void 0 !== pU ? pU : {})) {
-              var pU;
-              jU.set(EU, new Ws({
-                hasChunk: (pU, aU, EU) => UU.isBlockInLoadedChunk(pU, aU, EU),
-                tV: (pU, aU, EU) => UU.blockIdToBlockName(UU.getBlockId(pU, aU, EU)),
-                jA: (pU, aU, EU, cU) => {
-                  UU.jA(pU, aU, EU, cU)
+            for (const [IC, wC] of Object.entries(null !== (FC = TC[null !== zC && void 0 !== zC ? zC : ""]) && void 0 !== FC ? FC : {})) {
+              var FC;
+              XC.set(IC, new Sk({
+                hasChunk: (FC, zC, IC) => CC.isBlockInLoadedChunk(FC, zC, IC),
+                aU: (FC, zC, IC) => CC.blockIdToBlockName(CC.getBlockId(FC, zC, IC)),
+                Ln: (FC, zC, IC, wC) => {
+                  CC.Ln(FC, zC, IC, wC)
                 },
-                playParticles: pU => {
-                  UU.playParticleEffect(pU)
+                playParticles: FC => {
+                  CC.playParticleEffect(FC)
                 }
-              }, cU))
+              }, wC))
             }
-            RU = (0, bs.f)((UU => (0, Sp.i)(UU) ? (0, Sp.e)(UU) : null)), dU.resolveItemName = (pU, aU) => {
-              const EU = UU.getItemStat(XU, pU, "displayName");
-              return EU && "object" === typeof EU && "translationKey" in EU ? aU(EU.translationKey, (0, zc.w)(EU.params, vs.c.shown)) : "string" === typeof EU ? aU(EU) : pU
-            }, dU.quests.notifications.onShown = UU => {
-              "quest" === UU ? FU.playSound(XU, "magicAccent1", 1, 1) : "skillLevel" === UU ? FU.playSound(XU, "magicAccent1", 1, .6) : "landmark" === UU ? FU.playSound(XU, "trumpetFlare", 1, .6) : "npcNote" === UU ? FU.playSound(XU, "magicAccent2", .8, 1.1) : "started" === UU ? FU.playSound(XU, (0, OH.e)("bigDrumSwish"), 1, 1) : FU.playSound(XU, (0, OH.e)("rpgHandleSmallLeather"), 1, 1)
-            }, dU.forge.onPartSelected = () => {
-              FU.playSound(XU, "rpgMetalClick", .6, .9 + .2 * Math.random())
-            }, dU.forge.onOpened = () => {
-              as(UU)
-            }, dU.forge.onForgeStarted = (pU, aU, EU) => Es(UU, XU, pU, aU, EU), dU.smuggler.onBought = () => {
-              (0, ns.c)(FU, XU)
-            }, dU.compass.register(new VU(dU.map, !0)), dU.compass.register(new VU(dU.map, !1)), dU.compass.register(new CU(dU.map)), dU.compass.register(new rU((() => dU.quests.getSnapshot().compassTarget)));
-            for (const aU of ["enemy", "npc"]) dU.compass.register(new bU(dU.map, aU, (pU => UU.checkValid(pU) ? UU.uC(pU) : void 0), (pU => UU.isAlive(pU))))
+            HC = (0, ik.f)((CC => (0, hF.g)(CC) ? (0, hF.c)(CC) : null)), gC.resolveItemName = (FC, zC) => {
+              const IC = CC.getItemStat(cC, FC, "displayName");
+              return IC && "object" === typeof IC && "translationKey" in IC ? zC(IC.translationKey, (0, Ew.r)(IC.params, Gk.d.shown)) : "string" === typeof IC ? zC(IC) : FC
+            }, gC.quests.notifications.onShown = CC => {
+              "quest" === CC ? RC.playSound(cC, "magicAccent1", 1, 1) : "skillLevel" === CC ? RC.playSound(cC, "magicAccent1", 1, .6) : "landmark" === CC ? RC.playSound(cC, "trumpetFlare", 1, .6) : "npcNote" === CC ? RC.playSound(cC, "magicAccent2", .8, 1.1) : "started" === CC ? RC.playSound(cC, (0, ry.c)("bigDrumSwish"), 1, 1) : RC.playSound(cC, (0, ry.c)("rpgHandleSmallLeather"), 1, 1)
+            }, gC.forge.onPartSelected = () => {
+              RC.playSound(cC, "rpgMetalClick", .6, .9 + .2 * Math.random())
+            }, gC.forge.onOpened = () => {
+              Ck(CC)
+            }, gC.forge.onForgeStarted = (FC, zC, IC) => Fk(CC, cC, FC, zC, IC), gC.smuggler.onBought = () => {
+              (0, pk.e)(RC, cC)
+            }, gC.compass.register(new tC(gC.map, !0)), gC.compass.register(new tC(gC.map, !1)), gC.compass.register(new fC(gC.map)), gC.compass.register(new UC((() => gC.quests.getSnapshot().compassTarget)));
+            for (const zC of ["enemy", "npc"]) gC.compass.register(new JC(gC.map, zC, (FC => CC.checkValid(FC) ? CC.wW(FC) : void 0), (FC => CC.isAlive(FC))))
           },
-          onAfterRender: (UU, pU) => {
-            const aU = FU.checkValid(XU) ? FU.uC(XU) : null;
-            dU.navigation.afterRender(aU, performance.now(), pU), dU.glowtide.afterRender(aU, pU.cameraHeading), dU.tideCharts.afterRender(aU), NU.afterRender()
+          onAfterRender: (CC, FC) => {
+            const zC = RC.checkValid(cC) ? RC.wW(cC) : null;
+            gC.navigation.afterRender(zC, performance.now(), FC), gC.glowtide.afterRender(zC, FC.cameraHeading), gC.tideCharts.afterRender(zC), qC.afterRender()
           },
           onClose: () => {
-            var UU, pU, aU, EU, cU, XU, DU, AU, MU, VU, bU, CU, rU, FU, PU;
-            eU && Ep.n.unsubscribe(eU), null === (UU = RU) || void 0 === UU || UU(), GU.dispose(), null === (pU = ZU) || void 0 === pU || pU.dispose(), NU.dispose(), dU.dispose(), null === (aU = HU) || void 0 === aU || aU(), null === (EU = sU) || void 0 === EU || EU(), null === (cU = hU) || void 0 === cU || cU(), null === (XU = vU) || void 0 === XU || XU(), null === (DU = nU) || void 0 === DU || DU(), null === (AU = KU) || void 0 === AU || AU(), null === (MU = undefined) || void 0 === MU || MU(), null === (VU = TU) || void 0 === VU || VU(), null === (bU = fU) || void 0 === bU || bU(), null === (CU = WU) || void 0 === CU || CU(), null === (rU = qU) || void 0 === rU || rU(), null === (FU = undefined) || void 0 === FU || FU(), null === (PU = lU) || void 0 === PU || PU()
+            var CC, FC, zC, IC, wC, cC, vC, nC, NC, tC, JC, fC, UC, RC, OC;
+            mC && IF.k.unsubscribe(mC), null === (CC = HC) || void 0 === CC || CC(), hC.dispose(), null === (FC = xC) || void 0 === FC || FC.dispose(), qC.dispose(), gC.dispose(), null === (zC = yC) || void 0 === zC || zC(), null === (IC = kC) || void 0 === IC || IC(), null === (wC = GC) || void 0 === wC || wC(), null === (cC = pC) || void 0 === cC || cC(), null === (vC = MC) || void 0 === vC || vC(), null === (nC = iC) || void 0 === nC || nC(), null === (NC = undefined) || void 0 === NC || NC(), null === (tC = SC) || void 0 === tC || tC(), null === (JC = PC) || void 0 === JC || JC(), null === (fC = WC) || void 0 === fC || fC(), null === (UC = VC) || void 0 === UC || UC(), null === (RC = undefined) || void 0 === RC || RC(), null === (OC = aC) || void 0 === OC || OC()
           },
-          onPlayerChangeBlock: (UU, pU, EU, cU, HU, sU) => {
-            if (UU === XU && "Air" === sU) {
-              const UU = FU.getClientOption(XU, "creative");
-              dU.skills.predictBlock([pU, EU, cU], HU, UU);
-              const sU = JU(HU, aU),
-                hU = ("hub" === aU || "mining_1" === aU) && (AU.$c.some((UU => UU === HU)) || Object.hasOwn(tU, HU) || "mining_1" === aU && "Block of Coal" === HU);
-              UU || void 0 === sU && !hU || FU.jA(pU, EU, cU, null !== sU && void 0 !== sU ? sU : iU)
+          onPlayerChangeBlock: (CC, FC, IC, wC, yC, kC) => {
+            if (CC === cC && "Air" === kC) {
+              const CC = RC.getClientOption(cC, "creative");
+              gC.skills.predictBlock([FC, IC, wC], yC, CC);
+              const kC = eC(yC, zC),
+                GC = ("hub" === zC || "mining_1" === zC) && (nC.Kc.some((CC => CC === yC)) || Object.hasOwn(lC, yC) || "mining_1" === zC && "Block of Coal" === yC);
+              CC || void 0 === kC && !GC || RC.Ln(FC, IC, wC, null !== kC && void 0 !== kC ? kC : BC)
             }
           },
-          onPlayerAttackEntity: (UU, pU) => {
-            if (UU !== XU || "Player" !== FU.getEntityType(pU)) return;
-            const [aU, EU, cU] = FU.uC(pU);
-            FU.burstParticlePreset("critical", [aU, EU + 1, cU], 10)
+          onPlayerAttackEntity: (CC, FC) => {
+            if (CC !== cC || "Player" !== RC.getEntityType(FC)) return;
+            const [zC, IC, wC] = RC.wW(FC);
+            RC.burstParticlePreset("critical", [zC, IC + 1, wC], 10)
           },
-          onChangeBlockFail: UU => {
+          onChangeBlockFail: CC => {
             for (const {
-                hE: pU
+                vI: FC
               }
-              of UU) dU.skills.rejectBlock(pU)
+              of CC) gC.skills.rejectBlock(FC)
           },
-          onReceivedMessageFromServer: (UU, pU) => {
-            if ("skyblockGatedPortal" === UU) {
-              var aU;
-              const [UU, EU] = pU;
-              return void(null === (aU = jU.get(UU)) || void 0 === aU || aU.bA(EU))
+          onReceivedMessageFromServer: (CC, FC) => {
+            if ("skyblockGatedPortal" === CC) {
+              var zC;
+              const [CC, IC] = FC;
+              return void(null === (zC = XC.get(CC)) || void 0 === zC || zC.Mn(IC))
             }
-            if ("skyblockDailyReward" === UU) return void dU.dailyReward.bA(pU);
-            if ("skyblockMailbox" === UU) return void dU.mailbox.bA(pU);
-            if ("skyblockPortalTransit" === UU) return void dU.portalTransit.bA(pU);
-            if ("skyblockLava" === UU) return void GU.bA(pU);
-            if ("skyblockForge" === UU) return void dU.forge.bA(pU);
-            if ("skyblockMagmaward" === UU) return void dU.magmaward.bA(pU);
-            if ("skyblockGlowtide" === UU) return void dU.glowtide.bA(pU);
-            if ("skyblockGlowMeter" === UU) return void dU.glowMeter.bA(pU);
-            if ("skyblockHushWait" === UU) return void dU.hushWait.bA(pU);
-            if ("skyblockPassage" === UU) {
-              const UU = pU;
-              return dU.passage.bA(UU), dU.reachLog.receivePassagePhase(UU.passagePhase), WU ??= (0, PU.s)({
+            if ("skyblockDailyReward" === CC) return void gC.dailyReward.Mn(FC);
+            if ("skyblockMailbox" === CC) return void gC.mailbox.Mn(FC);
+            if ("skyblockPortalTransit" === CC) return void gC.portalTransit.Mn(FC);
+            if ("skyblockLava" === CC) return void hC.Mn(FC);
+            if ("skyblockForge" === CC) return void gC.forge.Mn(FC);
+            if ("skyblockMagmaward" === CC) return void gC.magmaward.Mn(FC);
+            if ("skyblockGlowtide" === CC) return void gC.glowtide.Mn(FC);
+            if ("skyblockGlowMeter" === CC) return void gC.glowMeter.Mn(FC);
+            if ("skyblockHushWait" === CC) return void gC.hushWait.Mn(FC);
+            if ("skyblockPassage" === CC) {
+              const CC = FC;
+              return gC.passage.Mn(CC), gC.reachLog.receivePassagePhase(CC.passagePhase), WC ??= (0, OC.p)({
                 id: "skyblockPassage",
                 order: 5,
                 labelKey: "skyblockGame:passageButton",
@@ -10563,16 +10563,16 @@ export const modules = {
                   name: "Moonfish"
                 },
                 panel: !0,
-                onClick: dU.passage.show
-              }), void dU.keepersChair.receivePassage({
-                keepersChairPassagePhase: UU.passagePhase,
-                keepersChairPassageNextPhase: UU.passageNextPhase,
-                keepersChairPassageTurnsInMs: UU.passageTurnsInMs
+                onClick: gC.passage.show
+              }), void gC.keepersChair.receivePassage({
+                keepersChairPassagePhase: CC.passagePhase,
+                keepersChairPassageNextPhase: CC.passageNextPhase,
+                keepersChairPassageTurnsInMs: CC.passageTurnsInMs
               })
             }
-            if ("skyblockTideCharts" === UU) {
-              const UU = pU;
-              return dU.tideCharts.bA(UU), void(UU.tideCharts.length > 0 && (qU ??= (0, PU.s)({
+            if ("skyblockTideCharts" === CC) {
+              const CC = FC;
+              return gC.tideCharts.Mn(CC), void(CC.tideCharts.length > 0 && (VC ??= (0, OC.p)({
                 id: "skyblockTideCharts",
                 order: 8,
                 labelKey: "skyblockGame:tideChartsTitle",
@@ -10581,24 +10581,24 @@ export const modules = {
                   name: "Chunk Map"
                 },
                 panel: !0,
-                onClick: dU.tideCharts.show
+                onClick: gC.tideCharts.show
               })))
             }
-            if (UU === wU.q) {
-              var EU;
+            if (CC === AC.t) {
+              var IC;
               const {
-                hookId: UU,
-                waiting: aU
-              } = pU;
-              return void NU.hookWaiting(UU, null !== (EU = null === aU || void 0 === aU ? void 0 : aU.remainingMs) && void 0 !== EU ? EU : null)
+                hookId: CC,
+                waiting: zC
+              } = FC;
+              return void qC.hookWaiting(CC, null !== (IC = null === zC || void 0 === zC ? void 0 : zC.remainingMs) && void 0 !== IC ? IC : null)
             }
-            if ("skyblockBiteTell" === UU) return void YU.receiveTell(pU);
-            if ("skyblockSmuggler" === UU) return void dU.smuggler.bA(pU);
-            if ("skyblockKeepersChair" === UU) return dU.keepersChair.bA(pU), void dU.lampLight.setAtChair(dU.keepersChair.isAtChair());
-            if ("skyblockLampLight" === UU) {
-              const UU = pU;
-              var cU;
-              if (dU.lampLight.bA(UU), UU.lampLightReleasing) fU ??= (0, PU.s)({
+            if ("skyblockBiteTell" === CC) return void uC.receiveTell(FC);
+            if ("skyblockSmuggler" === CC) return void gC.smuggler.Mn(FC);
+            if ("skyblockKeepersChair" === CC) return gC.keepersChair.Mn(FC), void gC.lampLight.setAtChair(gC.keepersChair.isAtChair());
+            if ("skyblockLampLight" === CC) {
+              const CC = FC;
+              var wC;
+              if (gC.lampLight.Mn(CC), CC.lampLightReleasing) PC ??= (0, OC.p)({
                 id: "skyblockLampLightKeepCatches",
                 order: 7,
                 labelKey: "skyblockGame:lampLightKeepCatches",
@@ -10607,42 +10607,42 @@ export const modules = {
                   name: "Bucket"
                 },
                 onClick: () => {
-                  dU.lampLight.setRelease(!1)
+                  gC.lampLight.setRelease(!1)
                 }
               });
-              else null === (cU = fU) || void 0 === cU || cU(), fU = void 0;
+              else null === (wC = PC) || void 0 === wC || wC(), PC = void 0;
               return
             }
-            if ("skyblockRegulars" === UU) return void dU.regulars.bA(pU);
-            if ("skyblockHiddenWaters" === UU) return void dU.hiddenWaters.bA(pU);
-            if ("skyblockReachLog" === UU) return dU.reachLog.bA(pU), void(TU ??= (0, PU.s)({
+            if ("skyblockRegulars" === CC) return void gC.regulars.Mn(FC);
+            if ("skyblockHiddenWaters" === CC) return void gC.hiddenWaters.Mn(FC);
+            if ("skyblockReachLog" === CC) return gC.reachLog.Mn(FC), void(SC ??= (0, OC.p)({
               id: "skyblockReachLog",
               order: 6,
               labelKey: "skyblockGame:reachLogTitle",
               icon: {
                 kind: "item",
-                name: BE
+                name: EI
               },
-              onClick: dU.reachLog.ask
+              onClick: gC.reachLog.ask
             }));
-            if ("skyblockBurrowDoor" === UU) {
-              for (const [UU, aU, EU, cU] of pU) FU.jA(UU, aU, EU, cU);
+            if ("skyblockBurrowDoor" === CC) {
+              for (const [CC, zC, IC, wC] of FC) RC.Ln(CC, zC, IC, wC);
               return
             }
-            if ("skyblockHud" === UU) dU.receiveHud(pU);
-            else if ("skyblockMap" === UU) dU.map.bA(pU);
-            else if (UU === OU.h) dU.skills.bA(pU);
-            else if (UU === BU && "dialogue" === pU.kind) dU.dialogue.bA(pU);
-            else if (UU === BU) dU.quests.bA(pU);
-            else if ("skyblockDungeons" === UU) dU.dungeons.bA(pU);
-            else if ("sbCollections" === UU) dU.collections.bA(pU);
-            else if ("skyblockQuestGraph" === UU) dU.questGraph.bA(pU);
+            if ("skyblockHud" === CC) gC.receiveHud(FC);
+            else if ("skyblockMap" === CC) gC.map.Mn(FC);
+            else if (CC === oC.d) gC.skills.Mn(FC);
+            else if (CC === QC && "dialogue" === FC.kind) gC.dialogue.Mn(FC);
+            else if (CC === QC) gC.quests.Mn(FC);
+            else if ("skyblockDungeons" === CC) gC.dungeons.Mn(FC);
+            else if ("sbCollections" === CC) gC.collections.Mn(FC);
+            else if ("skyblockQuestGraph" === CC) gC.questGraph.Mn(FC);
             else {
-              if ("skyblockAutographs" !== UU) return;
-              dU.autographs.bA(pU)
+              if ("skyblockAutographs" !== CC) return;
+              gC.autographs.Mn(FC)
             }
-            if (!sU && dU.map.getSnapshot().enabled) {
-              const UU = (0, PU.s)({
+            if (!kC && gC.map.getSnapshot().enabled) {
+              const CC = (0, OC.p)({
                   id: "skyblockMap",
                   order: 3,
                   labelKey: "skyblockGame:map",
@@ -10651,13 +10651,13 @@ export const modules = {
                     name: "Compass"
                   },
                   panel: !0,
-                  onClick: dU.map.show
+                  onClick: gC.map.show
                 }),
-                pU = (0, ap.L)(dU.map.show);
-              sU = () => {
-                UU(), pU()
+                FC = (0, zF.M)(gC.map.show);
+              kC = () => {
+                CC(), FC()
               }
-            }!hU && dU.skills.getSnapshot().enabled && (hU = (0, PU.s)({
+            }!GC && gC.skills.getSnapshot().enabled && (GC = (0, OC.p)({
               id: "skyblockSkills",
               order: 0,
               labelKey: "skyblockGame:skills",
@@ -10666,8 +10666,8 @@ export const modules = {
                 name: "Iron Sword"
               },
               panel: !0,
-              onClick: dU.skills.show
-            })), !KU && dU.collections.getSnapshot().enabled && (KU = (0, PU.s)({
+              onClick: gC.skills.show
+            })), !iC && gC.collections.getSnapshot().enabled && (iC = (0, OC.p)({
               id: "skyblockCollections",
               order: 2.5,
               labelKey: "skyblockGame:collections",
@@ -10676,8 +10676,8 @@ export const modules = {
                 name: "Coal"
               },
               panel: !0,
-              onClick: dU.collections.show
-            })), !vU && dU.quests.getSnapshot().enabled && (vU = (0, PU.s)({
+              onClick: gC.collections.show
+            })), !pC && gC.quests.getSnapshot().enabled && (pC = (0, OC.p)({
               id: "skyblockQuests",
               order: 1,
               labelKey: "skyblockGame:quests",
@@ -10686,8 +10686,8 @@ export const modules = {
                 name: "Book"
               },
               panel: !0,
-              onClick: dU.quests.show
-            })), !lU && dU.autographs.getSnapshot().enabled && (lU = (0, PU.s)({
+              onClick: gC.quests.show
+            })), !aC && gC.autographs.getSnapshot().enabled && (aC = (0, OC.p)({
               id: "skyblockAutographs",
               order: 5,
               labelKey: "skyblockGame:autographs",
@@ -10696,138 +10696,138 @@ export const modules = {
                 name: "Name Tag"
               },
               panel: !0,
-              onClick: dU.autographs.show
+              onClick: gC.autographs.show
             }));
-            const XU = dU.dungeons.getSnapshot().enabled;
-            var DU;
-            (hU || vU || XU) && MU !== XU && (MU = XU, null === (DU = nU) || void 0 === DU || DU(), nU = (0, PU.s)({
+            const cC = gC.dungeons.getSnapshot().enabled;
+            var vC;
+            (GC || pC || cC) && NC !== cC && (NC = cC, null === (vC = MC) || void 0 === vC || vC(), MC = (0, OC.p)({
               id: "skyblockDungeons",
               order: 2,
               labelKey: "skyblockGame:dungeons",
               icon: {
                 kind: "image",
-                src: ls
+                src: Wk
               },
-              disabled: !XU,
+              disabled: !cC,
               panel: !0,
-              onClick: dU.dungeons.show
+              onClick: gC.dungeons.show
             }));
-            HU || (HU = (0, ap.R)((0, IU.createElement)(mH, {
-              controller: dU
+            yC || (yC = (0, zF.R)((0, bC.createElement)(Ky, {
+              controller: gC
             }), {
-              content: (0, IU.createElement)(wH, {
-                controller: dU
+              content: (0, bC.createElement)(Yy, {
+                controller: gC
               }),
-              onClose: dU.close
+              onClose: gC.close
             }))
           },
-          rA: () => {
-            var UU;
-            for (const pU of jU.values()) pU.rA();
-            GU.rA(), null === (UU = ZU) || void 0 === UU || UU.rA(), dU.skills.rA(), dU.quests.rA(), dU.dailyReward.rA(), dU.mailbox.rA(), dU.map.rA()
+          tn: () => {
+            var CC;
+            for (const FC of XC.values()) FC.tn();
+            hC.tn(), null === (CC = xC) || void 0 === CC || CC.tn(), gC.skills.tn(), gC.quests.tn(), gC.dailyReward.tn(), gC.mailbox.tn(), gC.map.tn()
           }
         }
       }
   },
-  67296: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => XU,
-      c: () => cU
+  66601: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => cC,
+      e: () => wC
     });
-    var EU = aU(153);
-    const cU = (0, EU.zb)([0, 0, -1]),
-      XU = [{
+    var IC = zC(169);
+    const wC = (0, IC.ub)([0, 0, -1]),
+      cC = [{
         name: "S",
-        bearing: (0, EU.zb)([0, 0, 1])
+        bearing: (0, IC.ub)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, EU.zb)([-1, 0, 0])
+        bearing: (0, IC.ub)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: cU
+        bearing: wC
       }, {
         name: "W",
-        bearing: (0, EU.zb)([1, 0, 0])
+        bearing: (0, IC.ub)([1, 0, 0])
       }]
   },
-  66826: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU
+  66162: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC
     });
-    var EU = aU(4855);
+    var IC = zC(4870);
 
-    function cU(UU, pU, aU) {
-      const cU = new Set,
-        dU = new ResizeObserver(aU),
-        HU = () => {
-          const pU = new Set(document.querySelectorAll(UU));
-          let EU = !1;
-          for (const UU of cU) pU.has(UU) || (dU.unobserve(UU), cU.delete(UU), EU = !0);
-          for (const UU of pU) cU.has(UU) || (dU.observe(UU), sU.observe(UU, {
+    function wC(CC, FC, zC) {
+      const wC = new Set,
+        gC = new ResizeObserver(zC),
+        yC = () => {
+          const FC = new Set(document.querySelectorAll(CC));
+          let IC = !1;
+          for (const CC of wC) FC.has(CC) || (gC.unobserve(CC), wC.delete(CC), IC = !0);
+          for (const CC of FC) wC.has(CC) || (gC.observe(CC), kC.observe(CC, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), cU.add(UU));
-          EU && aU()
+          }), wC.add(CC));
+          IC && zC()
         },
-        sU = new MutationObserver((pU => {
-          pU.some((UU => "attributes" === UU.type)) && aU(), pU.some((pU => XU(pU, UU, cU))) && HU()
+        kC = new MutationObserver((FC => {
+          FC.some((CC => "attributes" === CC.type)) && zC(), FC.some((FC => cC(FC, CC, wC))) && yC()
         }));
-      sU.observe(document.body, {
+      kC.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const EU of pU) dU.observe(EU);
-      const hU = (0, EU.k)(aU);
-      return HU(), aU(), () => {
-        dU.disconnect(), sU.disconnect(), hU()
+      for (const IC of FC) gC.observe(IC);
+      const GC = (0, IC.n)(zC);
+      return yC(), zC(), () => {
+        gC.disconnect(), kC.disconnect(), GC()
       }
     }
 
-    function XU(UU, pU, aU) {
-      if ("childList" !== UU.type) return !1;
-      for (const EU of UU.addedNodes)
-        if (EU instanceof Element && (EU.matches(pU) || EU.querySelector(pU))) return !0;
-      for (const EU of UU.removedNodes)
-        if (EU instanceof Element)
-          for (const UU of aU)
-            if (EU.contains(UU)) return !0;
+    function cC(CC, FC, zC) {
+      if ("childList" !== CC.type) return !1;
+      for (const IC of CC.addedNodes)
+        if (IC instanceof Element && (IC.matches(FC) || IC.querySelector(FC))) return !0;
+      for (const IC of CC.removedNodes)
+        if (IC instanceof Element)
+          for (const CC of zC)
+            if (IC.contains(CC)) return !0;
       return !1
     }
   },
-  67302: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU,
-      g: () => XU,
-      k: () => dU
+  66605: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => wC,
+      h: () => cC,
+      j: () => gC
     });
-    var EU = aU(67296);
+    var IC = zC(66601);
 
-    function cU(UU, pU, aU) {
-      return [100 * (aU.mapMaxX - UU) / (aU.mapMaxX - aU.mapMinX), 100 * (pU - aU.mapMinZ) / (aU.mapMaxZ - aU.mapMinZ)]
+    function wC(CC, FC, zC) {
+      return [100 * (zC.mapMaxX - CC) / (zC.mapMaxX - zC.mapMinX), 100 * (FC - zC.mapMinZ) / (zC.mapMaxZ - zC.mapMinZ)]
     }
 
-    function XU(UU) {
-      return EU.c - UU
+    function cC(CC) {
+      return IC.e - CC
     }
 
-    function dU(UU) {
+    function gC(CC) {
       let {
-        left: pU,
-        top: aU,
-        rotation: EU
-      } = UU;
-      return `rotate(${EU}rad) translate(-${pU}%, -${aU}%)`
+        left: FC,
+        top: zC,
+        rotation: IC
+      } = CC;
+      return `rotate(${IC}rad) translate(-${FC}%, -${zC}%)`
     }
   },
-  14002: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU,
-      f: () => sU
+  14011: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      h: () => kC
     });
-    var EU = aU(28),
-      cU = aU(1846),
-      XU = aU(106);
-    const dU = {
+    var IC = zC(29),
+      wC = zC(1817),
+      cC = zC(119);
+    const gC = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -10875,38 +10875,38 @@ export const modules = {
       }
     };
 
-    function HU() {
-      return (0, XU.isMobile)() && "function" === typeof navigator.vibrate
+    function yC() {
+      return (0, cC.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const sU = new class {
-      constructor(UU) {
-        this.deps = UU, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const kC = new class {
+      constructor(CC) {
+        this.deps = CC, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(UU, pU) {
-        var aU;
+      play(CC, FC) {
+        var zC;
         if (!this.deps.enabled()) return;
-        const EU = dU[UU],
-          cU = null !== pU && void 0 !== pU ? pU : EU.pattern;
-        if (null === cU) return void console.warn("No vibration pattern for", UU);
-        const XU = this.deps.now();
-        XU - this.lastAnyAt < 40 && EU.priority < this.playingPriority || XU - (null !== (aU = this.lastAt.get(UU)) && void 0 !== aU ? aU : -1 / 0) < EU.minGapMs || XU < this.playingUntil && EU.priority < this.playingPriority || (this.lastAt.set(UU, XU), this.lastAnyAt = XU, this.playingUntil = XU + cU.reduce(((UU, pU) => UU + pU), 0), this.playingPriority = EU.priority, this.deps.vibrate(cU))
+        const IC = gC[CC],
+          wC = null !== FC && void 0 !== FC ? FC : IC.pattern;
+        if (null === wC) return void console.warn("No vibration pattern for", CC);
+        const cC = this.deps.now();
+        cC - this.lastAnyAt < 40 && IC.priority < this.playingPriority || cC - (null !== (zC = this.lastAt.get(CC)) && void 0 !== zC ? zC : -1 / 0) < IC.minGapMs || cC < this.playingUntil && IC.priority < this.playingPriority || (this.lastAt.set(CC, cC), this.lastAnyAt = cC, this.playingUntil = cC + wC.reduce(((CC, FC) => CC + FC), 0), this.playingPriority = IC.priority, this.deps.vibrate(wC))
       }
     }({
-      vibrate: UU => {
-        navigator.vibrate([...UU])
+      vibrate: CC => {
+        navigator.vibrate([...CC])
       },
       now: () => performance.now(),
-      enabled: () => HU() && EU.e.get("isTouchScreen") && EU.e.get("clientEscMenuOptions").vibration && !(0, cU.f)()
+      enabled: () => yC() && IC.b.get("isTouchScreen") && IC.b.get("clientEscMenuOptions").vibration && !(0, wC.e)()
     })
   },
-  66832: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => MU
+  66167: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => NC
     });
-    var EU = aU(951),
-      cU = aU(55253);
-    const XU = 1.2,
-      dU = {
+    var IC = zC(990),
+      wC = zC(54894);
+    const cC = 1.2,
+      gC = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -10918,10 +10918,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      HU = {
+      yC = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -10932,24 +10932,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      sU = {
+      kC = {
         physicsBodyDimensions: {
-          width: EU.f.eM,
-          height: EU.f.QM
+          width: IC.j.YN,
+          height: IC.j.rN
         },
         hitBoxDimensions: {
-          width: EU.f.eM + .4,
-          height: EU.f.QM + .6
+          width: IC.j.YN + .4,
+          height: IC.j.rN + .6
         },
-        eyeHeight: EU.f.QM * EU.f.playerEyeToHeightRatio,
-        rideHeight: EU.f.QM - .3,
-        Fh: .5,
-        qpU: !1
+        eyeHeight: IC.j.rN * IC.j.playerEyeToHeightRatio,
+        rideHeight: IC.j.rN - .3,
+        SG: .5,
+        pzC: !1
       },
-      hU = {
+      GC = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -10960,10 +10960,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      DU = {
+      vC = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -10974,10 +10974,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      vU = {
+      pC = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -10988,10 +10988,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      AU = {
+      nC = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -11002,24 +11002,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        Fh: .5,
-        qpU: !1
+        SG: .5,
+        pzC: !1
       },
-      nU = {
+      MC = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: EU.f.eM,
-            height: EU.f.QM
+            width: IC.j.YN,
+            height: IC.j.rN
           },
           hitBoxDimensions: {
-            width: EU.f.eM + .4,
-            height: EU.f.QM + .6
+            width: IC.j.YN + .4,
+            height: IC.j.rN + .6
           },
-          eyeHeight: EU.f.QM * EU.f.playerEyeToHeightRatio,
-          rideHeight: EU.f.QM - .1,
-          Fh: cU.e.Fh,
-          qpU: !0
+          eyeHeight: IC.j.rN * IC.j.playerEyeToHeightRatio,
+          rideHeight: IC.j.rN - .1,
+          SG: wC.d.SG,
+          pzC: !0
         },
         Pig: {
           poseNameRise: {
@@ -11035,8 +11035,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -11049,8 +11049,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -11063,8 +11063,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -11077,11 +11077,11 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Camel: {
-          modelScale: XU,
+          modelScale: cC,
           physicsBodyDimensions: {
             width: .6,
             height: 2.52
@@ -11092,8 +11092,8 @@ export const modules = {
           },
           eyeHeight: 2.52,
           rideHeight: 1.7999999999999998,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -11106,37 +11106,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        "Cave Golem": dU,
+        "Cave Golem": gC,
         "Draugr Zombie": {
-          ...sU,
+          ...kC,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": sU,
-        "Frost Golem": dU,
+        "Draugr Skeleton": kC,
+        "Frost Golem": gC,
         "Frost Zombie": {
-          ...sU,
+          ...kC,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": sU,
+        "Frost Skeleton": kC,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: EU.f.eM,
-            height: EU.f.QM
+            width: IC.j.YN,
+            height: IC.j.rN
           },
           hitBoxDimensions: {
-            width: EU.f.eM + .4,
+            width: IC.j.YN + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        Wolf: hU,
-        Bear: DU,
+        Wolf: GC,
+        Bear: vC,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -11148,10 +11148,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        Stag: vU,
+        Stag: pC,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -11163,10 +11163,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        Gorilla: AU,
+        Gorilla: nC,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -11178,16 +11178,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        "Draugr Huntress": sU,
-        "Magma Golem": dU,
-        "Spirit Golem": dU,
-        "Spirit Wolf": hU,
-        "Spirit Bear": DU,
-        "Spirit Stag": vU,
-        "Spirit Gorilla": AU,
+        "Draugr Huntress": kC,
+        "Magma Golem": gC,
+        "Spirit Golem": gC,
+        "Spirit Wolf": GC,
+        "Spirit Bear": vC,
+        "Spirit Stag": pC,
+        "Spirit Gorilla": nC,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -11199,8 +11199,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -11214,8 +11214,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -11228,22 +11228,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: EU.f.eM,
-            height: EU.f.QM
+            width: IC.j.YN,
+            height: IC.j.rN
           },
           hitBoxDimensions: {
-            width: EU.f.eM + .4,
-            height: EU.f.QM + .6
+            width: IC.j.YN + .4,
+            height: IC.j.rN + .6
           },
-          eyeHeight: EU.f.QM * EU.f.playerEyeToHeightRatio,
-          rideHeight: EU.f.QM - .1,
-          Fh: .5,
-          qpU: !1
+          eyeHeight: IC.j.rN * IC.j.playerEyeToHeightRatio,
+          rideHeight: IC.j.rN - .1,
+          SG: .5,
+          pzC: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -11256,22 +11256,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: EU.f.eM,
-            height: EU.f.QM
+            width: IC.j.YN,
+            height: IC.j.rN
           },
           hitBoxDimensions: {
-            width: EU.f.eM + .4,
-            height: EU.f.QM + .6
+            width: IC.j.YN + .4,
+            height: IC.j.rN + .6
           },
-          eyeHeight: EU.f.QM * EU.f.playerEyeToHeightRatio,
-          rideHeight: EU.f.QM - .1,
-          Fh: .5,
-          qpU: !1
+          eyeHeight: IC.j.rN * IC.j.playerEyeToHeightRatio,
+          rideHeight: IC.j.rN - .1,
+          SG: .5,
+          pzC: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -11284,8 +11284,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -11298,8 +11298,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -11312,8 +11312,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -11326,8 +11326,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -11340,8 +11340,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -11354,8 +11354,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -11368,8 +11368,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -11382,16 +11382,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Zombie: {
-          ...sU,
+          ...kC,
           defaultPose: "zombie"
         },
-        Skeleton: sU,
+        Skeleton: kC,
         Mummy: {
-          ...sU,
+          ...kC,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -11405,8 +11405,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -11419,8 +11419,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -11433,8 +11433,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -11447,8 +11447,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -11461,8 +11461,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -11476,17 +11476,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         },
-        "Iron Guardian": HU,
-        "Gold Guardian": HU,
-        "Diamond Guardian": HU,
-        "Moonstone Guardian": HU,
-        "Iron Goofy Golem": HU,
-        "Gold Goofy Golem": HU,
-        "Diamond Goofy Golem": HU,
-        "Moonstone Goofy Golem": HU,
+        "Iron Guardian": yC,
+        "Gold Guardian": yC,
+        "Diamond Guardian": yC,
+        "Moonstone Guardian": yC,
+        "Iron Goofy Golem": yC,
+        "Gold Goofy Golem": yC,
+        "Diamond Goofy Golem": yC,
+        "Moonstone Goofy Golem": yC,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -11499,20 +11499,20 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          Fh: .5,
-          qpU: !1
+          SG: .5,
+          pzC: !1
         }
       };
 
-    function MU(UU) {
-      return nU[UU]
+    function NC(CC) {
+      return MC[CC]
     }
   },
-  10776: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU
+  10852: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = {
+    const IC = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -11672,56 +11672,56 @@ export const modules = {
       }
     }
   },
-  14237: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      h: () => EU
+  14303: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      d: () => IC
     });
-    const EU = "skyblockSkills",
-      cU = "skills_test_gym"
+    const IC = "skyblockSkills",
+      wC = "skills_test_gym"
   },
-  67326: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/combat_1.72ac23641446e4f80923.png"
+  66636: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/combat_1.72ac23641446e4f80923.png"
   },
-  67328: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/dungeon_crumbling_crypt.39389aef74bd36e64180.png"
+  66642: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/dungeon_crumbling_crypt.39389aef74bd36e64180.png"
   },
-  67335: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/dungeon_frozen_hollow.042bf06d2cfd2c68c7e6.png"
+  66644: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/dungeon_frozen_hollow.042bf06d2cfd2c68c7e6.png"
   },
-  67343: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/dungeon_wildwood_grove.d5115bf7a4d3fc811ff4.png"
+  66650: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/dungeon_wildwood_grove.d5115bf7a4d3fc811ff4.png"
   },
-  67351: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/dungeons.6836b40c30687755a545.png"
+  66654: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/dungeons.6836b40c30687755a545.png"
   },
-  67358: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/farming_1.88c6a10630aed3ef8195.png"
+  66656: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/farming_1.88c6a10630aed3ef8195.png"
   },
-  67366: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/fishing_1.c63e97744abce5bb9af7.png"
+  66662: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/fishing_1.c63e97744abce5bb9af7.png"
   },
-  67370: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/hub.2531ead8f8a327f34b1c.png"
+  66665: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/hub.2531ead8f8a327f34b1c.png"
   },
-  67378: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/island.205bb9973a65f87b60a3.png"
+  66670: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/island.205bb9973a65f87b60a3.png"
   },
-  67383: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/mining_1.98c7a7e3424532a89b98.png"
+  66676: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/mining_1.98c7a7e3424532a89b98.png"
   },
-  67389: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/mining_1_bridge.65d4e676030492359993.png"
+  66678: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/mining_1_bridge.65d4e676030492359993.png"
   },
-  67394: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/mining_1_gallery.f9f2baffc0a921cd9ffe.png"
+  66684: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/mining_1_gallery.f9f2baffc0a921cd9ffe.png"
   },
-  67401: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/mining_1_hollow.82ed2e9c753519918230.png"
+  66690: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/mining_1_hollow.82ed2e9c753519918230.png"
   },
-  67410: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/mining_1_village.855cb5fdab046ca65e04.png"
+  66694: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/mining_1_village.855cb5fdab046ca65e04.png"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

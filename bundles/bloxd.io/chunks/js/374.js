@@ -1,95 +1,95 @@
 export const id = 374;
 export const ids = [374];
 export const modules = {
-  56127: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      handleLobbyPromoMessage: () => TU
+  55710: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      handleLobbyPromoMessage: () => SC
     });
-    var EU = aU(1690),
-      cU = aU(43509),
-      XU = aU(996),
-      dU = aU(2865),
-      HU = aU(2760),
-      sU = aU(1566),
-      hU = aU(1849),
-      DU = aU(5715),
-      vU = aU(851);
-    let AU = null;
+    var IC = zC(1684),
+      wC = zC(43246),
+      cC = zC(1031),
+      gC = zC(2846),
+      yC = zC(2744),
+      kC = zC(1546),
+      GC = zC(1821),
+      vC = zC(5682),
+      pC = zC(895);
+    let nC = null;
 
-    function nU() {
-      MU();
-      let UU = !1,
-        pU = null;
+    function MC() {
+      NC();
+      let CC = !1,
+        FC = null;
       const {
-        websocketUrl: aU,
-        lobbyName: EU
-      } = HU.gameBridge.latest("connectedGame"), cU = HU.gameBridge.subscribe("connectedGame", (UU => {
-        UU.websocketUrl === aU && UU.lobbyName === EU || XU()
+        websocketUrl: zC,
+        lobbyName: IC
+      } = yC.gameBridge.latest("connectedGame"), wC = yC.gameBridge.subscribe("connectedGame", (CC => {
+        CC.websocketUrl === zC && CC.lobbyName === IC || cC()
       }));
 
-      function XU() {
-        var aU;
-        UU = !0, null === (aU = pU) || void 0 === aU || aU(), cU()
+      function cC() {
+        var zC;
+        CC = !0, null === (zC = FC) || void 0 === zC || zC(), wC()
       }
-      return AU = XU, () => {
-        if (UU) return;
-        (0, vU.k)("lobby_promo_v1"), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-        const aU = performance.now();
-        pU = (0, hU.n)((UU => {
+      return nC = cC, () => {
+        if (CC) return;
+        (0, pC.g)("lobby_promo_v1"), (0, vC.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+        const zC = performance.now();
+        FC = (0, GC.m)((CC => {
           let {
-            fps: pU,
-            startMs: EU
-          } = UU;
-          EU >= aU && (XU(), (0, DU.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", pU.toFixed(1)))
+            fps: FC,
+            startMs: IC
+          } = CC;
+          IC >= zC && (cC(), (0, vC.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", FC.toFixed(1)))
         }))
       }
     }
 
-    function MU() {
-      var UU;
-      null === (UU = AU) || void 0 === UU || UU(), AU = null
+    function NC() {
+      var CC;
+      null === (CC = nC) || void 0 === CC || CC(), nC = null
     }
-    const KU = 6e5,
-      VU = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
+    const iC = 6e5,
+      tC = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function bU(UU) {
-      if (null === (0, cU.m)(UU)) return;
-      const pU = nU();
-      (0, sU.E)(EU.W, {
-        maxAgeMs: KU
-      }).catch((() => null)).then((UU => {
-        if (null === UU) return;
-        const aU = (0, XU.x)(),
-          EU = null !== aU && VU.has(aU),
-          cU = UU && (0, dU.purchasesAllowed)() && !EU;
-        HU.gameBridge.send("setLobbyPromoShown", cU && "display" === vU.b.lobby_promo_v1), cU && pU()
+    function JC(CC) {
+      if (null === (0, wC.j)(CC)) return;
+      const FC = MC();
+      (0, kC.y)(IC.W, {
+        maxAgeMs: iC
+      }).catch((() => null)).then((CC => {
+        if (null === CC) return;
+        const zC = (0, cC.w)(),
+          IC = null !== zC && tC.has(zC),
+          wC = CC && (0, gC.purchasesAllowed)() && !IC;
+        yC.gameBridge.send("setLobbyPromoShown", wC && "display" === pC.d.lobby_promo_v1), wC && FC()
       }))
     }
-    let CU = !1;
+    let fC = !1;
 
-    function rU(UU) {
-      const pU = (0, cU.m)(UU);
-      null !== pU && (CU = !0, aU.e(271).then((() => aU(67444))).then((UU => {
+    function UC(CC) {
+      const FC = (0, wC.j)(CC);
+      null !== FC && (fC = !0, zC.e(271).then((() => zC(66729))).then((CC => {
         let {
-          openLobbyPromoPopup: aU
-        } = UU;
-        aU(pU.pack)
-      })).catch((UU => {
-        console.error("Lobby promo popup failed to load", UU)
+          openLobbyPromoPopup: zC
+        } = CC;
+        zC(FC.pack)
+      })).catch((CC => {
+        console.error("Lobby promo popup failed to load", CC)
       })))
     }
 
-    function TU(UU, pU) {
-      UU === cU.g ? bU(pU) : UU === cU.h ? rU(pU) : UU === cU.d && (MU(), CU && aU.e(271).then((() => aU(67444))).then((UU => {
+    function SC(CC, FC) {
+      CC === wC.c ? JC(FC) : CC === wC.e ? UC(FC) : CC === wC.b && (NC(), fC && zC.e(271).then((() => zC(66729))).then((CC => {
         let {
-          closeLobbyPromoPopup: pU
-        } = UU;
-        pU()
-      })).catch((UU => {
-        console.error("Lobby promo popup failed to load", UU)
+          closeLobbyPromoPopup: FC
+        } = CC;
+        FC()
+      })).catch((CC => {
+        console.error("Lobby promo popup failed to load", CC)
       })))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

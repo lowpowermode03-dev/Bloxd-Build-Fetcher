@@ -1,699 +1,699 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  40085: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      MetaInventoryTutorial: () => YU
+  39773: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      MetaInventoryTutorial: () => uC
     });
-    aU(10845);
-    var EU = aU(76),
-      cU = aU(89),
-      XU = aU(2082),
-      dU = aU(28),
-      HU = aU(13796),
-      sU = aU(1609),
-      hU = aU(2018),
-      DU = aU(1906),
-      vU = aU(40092),
-      AU = aU(1482),
-      nU = aU(7481),
-      MU = aU(467),
-      KU = aU(1428),
-      VU = aU(1436),
-      bU = aU(1897),
-      CU = aU(5467);
+    zC(10936);
+    var IC = zC(81),
+      wC = zC(98),
+      cC = zC(2081),
+      gC = zC(29),
+      yC = zC(13797),
+      kC = zC(1598),
+      GC = zC(1992),
+      vC = zC(1889),
+      pC = zC(39776),
+      nC = zC(1473),
+      MC = zC(7492),
+      NC = zC(481),
+      iC = zC(1426),
+      tC = zC(1435),
+      JC = zC(1874),
+      fC = zC(5459);
 
-    function rU() {
-      const [UU, pU] = (0, EU.useState)((() => bU.NotificationProvider.hasPopup()));
-      return (0, EU.useEffect)((() => {
-        const UU = () => {
-          pU(bU.NotificationProvider.hasPopup())
+    function UC() {
+      const [CC, FC] = (0, IC.useState)((() => JC.NotificationProvider.hasPopup()));
+      return (0, IC.useEffect)((() => {
+        const CC = () => {
+          FC(JC.NotificationProvider.hasPopup())
         };
-        return UU(), bU.NotificationProvider.subscribePopupChanges(UU)
-      }), []), UU
+        return CC(), JC.NotificationProvider.subscribePopupChanges(CC)
+      }), []), CC
     }
 
-    function TU() {
-      const UU = (0, KU.n)();
-      if (rU()) return "other";
-      if (0 === UU.length) return null;
-      if ((0, VU.r)(UU)) return "hub";
-      const pU = (0, VU.B)(UU);
-      return pU === MU.t.SETTINGS ? "settings" : pU === MU.t.SEASON_PASS && (0, CU.B)() ? "blockPass" : "other"
+    function SC() {
+      const CC = (0, iC.l)();
+      if (UC()) return "other";
+      if (0 === CC.length) return null;
+      if ((0, tC.p)(CC)) return "hub";
+      const FC = (0, tC.x)(CC);
+      return FC === NC.v.SETTINGS ? "settings" : FC === NC.v.SEASON_PASS && (0, fC.F)() ? "blockPass" : "other"
     }
-    var fU = aU(8400),
-      WU = aU(1455);
-    const qU = {
+    var PC = zC(8421),
+      WC = zC(1449);
+    const VC = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      lU = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      RU = ".PauseMenuHub .PauseMenuSettings",
-      FU = ".EverythingMenuCloseButton",
-      PU = ".AccountSettingsViewProfile",
-      IU = '[data-menu-tab="account"]',
-      ZU = ".MenuBarTabsDropdown",
-      xU = "[data-meta-inventory-row]";
-    let zU = !1;
+      aC = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      HC = ".PauseMenuHub .PauseMenuSettings",
+      RC = ".EverythingMenuCloseButton",
+      OC = ".AccountSettingsViewProfile",
+      bC = '[data-menu-tab="account"]',
+      xC = ".MenuBarTabsDropdown",
+      ZC = "[data-meta-inventory-row]";
+    let EC = !1;
 
-    function BU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const aU of document.querySelectorAll(UU)) {
-        const UU = aU.getBoundingClientRect(),
-          EU = UU.width > 0 && UU.height > 0 && (pU || UU.bottom > 0 && UU.right > 0 && UU.top < window.innerHeight && UU.left < window.innerWidth),
-          cU = "function" !== typeof aU.checkVisibility || aU.checkVisibility({
+    function QC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const zC of document.querySelectorAll(CC)) {
+        const CC = zC.getBoundingClientRect(),
+          IC = CC.width > 0 && CC.height > 0 && (FC || CC.bottom > 0 && CC.right > 0 && CC.top < window.innerHeight && CC.left < window.innerWidth),
+          wC = "function" !== typeof zC.checkVisibility || zC.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (EU && cU) return aU
+        if (IC && wC) return zC
       }
       return null
     }
 
-    function uU(UU) {
-      var pU;
-      if ("blockPass" === UU) {
-        const UU = BU(FU, !0);
-        return UU && {
-          element: UU,
+    function DC(CC) {
+      var FC;
+      if ("blockPass" === CC) {
+        const CC = QC(RC, !0);
+        return CC && {
+          element: CC,
           step: "blockPassExit"
         }
       }
-      if ("hub" === UU) {
-        const UU = BU(RU, !0);
-        return UU && {
-          element: UU,
+      if ("hub" === CC) {
+        const CC = QC(HC, !0);
+        return CC && {
+          element: CC,
           step: "hubSettings"
         }
       }
-      if ("settings" === UU) {
-        var aU;
-        const UU = BU(PU, !0);
-        if (UU) return {
-          element: UU,
+      if ("settings" === CC) {
+        var zC;
+        const CC = QC(OC, !0);
+        if (CC) return {
+          element: CC,
           step: "viewProfile"
         };
-        const pU = null !== (aU = BU(IU, !0)) && void 0 !== aU ? aU : BU(ZU, !0);
-        return pU && {
-          element: pU,
+        const FC = null !== (zC = QC(bC, !0)) && void 0 !== zC ? zC : QC(xC, !0);
+        return FC && {
+          element: FC,
           step: "accountTab"
         }
       }
-      const EU = BU(xU, !0);
-      if (EU) return {
-        element: EU,
+      const IC = QC(ZC, !0);
+      if (IC) return {
+        element: IC,
         step: "row"
       };
-      const cU = BU(lU);
-      return cU && {
-        element: null !== (pU = cU.closest("[data-pad-reticle-box]")) && void 0 !== pU ? pU : cU,
+      const wC = QC(aC);
+      return wC && {
+        element: null !== (FC = wC.closest("[data-pad-reticle-box]")) && void 0 !== FC ? FC : wC,
         step: "opener"
       }
     }
 
-    function YU() {
-      var UU;
+    function uC() {
+      var CC;
       const {
-        t: pU
-      } = (0, sU.J)(), {
-        userContext: aU
-      } = (0, AU.d)(), MU = (0, CU.z)(aU), {
-        pathname: KU
-      } = (0, XU.u)(), {
-        gameState: VU
-      } = (0, dU.o)(["gameState"]), bU = TU(), [rU, lU] = (0, EU.useState)(null), [RU, FU] = (0, EU.useState)(!1), PU = (0, EU.useRef)(null), [IU, ZU] = (0, EU.useState)(zU), xU = null !== (UU = null === MU || void 0 === MU ? void 0 : MU.items[MU.items.length - 1]) && void 0 !== UU ? UU : null, BU = !IU && null !== MU && !MU.tutorialSeen && null !== xU && "landingPage" === VU && KU !== fU.b && "other" !== bU;
-      (0, EU.useEffect)((() => {
-        if (lU(null), FU(!1), !BU) return;
-        let UU = 0;
-        const pU = () => {
-          const pU = uU(bU);
-          lU((UU => null !== UU && null !== pU && UU.element === pU.element && UU.step === pU.step ? UU : pU)), UU++, null === pU && UU >= 6 && FU(!0)
+        t: FC
+      } = (0, kC.D)(), {
+        userContext: zC
+      } = (0, nC.d)(), NC = (0, fC.B)(zC), {
+        pathname: iC
+      } = (0, cC.t)(), {
+        gameState: tC
+      } = (0, gC.q)(["gameState"]), JC = SC(), [UC, aC] = (0, IC.useState)(null), [HC, RC] = (0, IC.useState)(!1), OC = (0, IC.useRef)(null), [bC, xC] = (0, IC.useState)(EC), ZC = null !== (CC = null === NC || void 0 === NC ? void 0 : NC.items[NC.items.length - 1]) && void 0 !== CC ? CC : null, QC = !bC && null !== NC && !NC.tutorialSeen && null !== ZC && "landingPage" === tC && iC !== PC.b && "other" !== JC;
+      (0, IC.useEffect)((() => {
+        if (aC(null), RC(!1), !QC) return;
+        let CC = 0;
+        const FC = () => {
+          const FC = DC(JC);
+          aC((CC => null !== CC && null !== FC && CC.element === FC.element && CC.step === FC.step ? CC : FC)), CC++, null === FC && CC >= 6 && RC(!0)
         };
-        pU();
-        const aU = setInterval(pU, 500);
+        FC();
+        const zC = setInterval(FC, 500);
         return () => {
-          clearInterval(aU)
+          clearInterval(zC)
         }
-      }), [BU, bU, KU]);
-      const YU = BU && null !== xU && (null !== rU || null === rU && RU && null === bU),
-        NU = null === rU || "row" === rU.step,
-        LU = NU ? () => {
-          (0, CU.k)(aU, !0)
+      }), [QC, JC, iC]);
+      const uC = QC && null !== ZC && (null !== UC || null === UC && HC && null === JC),
+        qC = null === UC || "row" === UC.step,
+        dC = qC ? () => {
+          (0, fC.g)(zC, !0)
         } : () => {
-          zU = !0, ZU(!0)
+          EC = !0, xC(!0)
         },
-        GU = null !== rU && "blockPassExit" === rU.step;
-      if ((0, HU.n)("popup", PU, LU, YU && !GU), !YU) return null;
-      let SU;
-      SU = null === rU ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialWhere")}` : "opener" === rU.step ? `${pU(qU[xU.kind])} ${pU("metaInventory:tutorialOpener")}` : "blockPassExit" === rU.step ? `${pU(qU.xpBoost)} ${pU("metaInventory:tutorialOpener")}` : "hubSettings" === rU.step ? pU("metaInventory:tutorialOpener") : "accountTab" === rU.step ? pU("metaInventory:tutorialAccount") : "viewProfile" === rU.step ? pU("metaInventory:tutorialViewProfile") : pU("metaInventory:tutorialRow");
-      const iU = (0, WU.jsxs)(WU.Fragment, {
-        children: [(0, WU.jsxs)("div", {
+        hC = null !== UC && "blockPassExit" === UC.step;
+      if ((0, yC.l)("popup", OC, dC, uC && !hC), !uC) return null;
+      let TC;
+      TC = null === UC ? `${FC(VC[ZC.kind])} ${FC("metaInventory:tutorialWhere")}` : "opener" === UC.step ? `${FC(VC[ZC.kind])} ${FC("metaInventory:tutorialOpener")}` : "blockPassExit" === UC.step ? `${FC(VC.xpBoost)} ${FC("metaInventory:tutorialOpener")}` : "hubSettings" === UC.step ? FC("metaInventory:tutorialOpener") : "accountTab" === UC.step ? FC("metaInventory:tutorialAccount") : "viewProfile" === UC.step ? FC("metaInventory:tutorialViewProfile") : FC("metaInventory:tutorialRow");
+      const BC = (0, WC.jsxs)(WC.Fragment, {
+        children: [(0, WC.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== rU && (0, WU.jsx)(nU.e, {}), (0, WU.jsx)("span", {
-            children: SU
+          children: [null !== UC && (0, WC.jsx)(MC.c, {}), (0, WC.jsx)("span", {
+            children: TC
           })]
-        }), (0, WU.jsx)("div", {
+        }), (0, WC.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, WU.jsx)(hU.e, {
+          children: (0, WC.jsx)(GC.k, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: LU,
-            children: pU(NU ? "tutorial:done" : "metaInventory:later")
+            onClick: dC,
+            children: FC(qC ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === rU ? (0, cU.createPortal)((0, WU.jsx)("div", {
+      return null === UC ? (0, wC.createPortal)((0, WC.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, WU.jsxs)("div", {
-          ref: PU,
+        children: (0, WC.jsxs)("div", {
+          ref: OC,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, WU.jsx)(nU.e, {
+          children: [(0, WC.jsx)(MC.c, {
             className: "MetaInventoryTutorialIcon"
-          }), iU]
+          }), BC]
         })
-      }), (0, DU.j)()) : (0, WU.jsx)(vU.f, {
-        target: rU.element,
-        placement: "row" === rU.step ? "top" : "accountTab" === rU.step ? "bottom-start" : "bottom",
-        boxRef: PU,
-        spotlight: !GU,
-        children: iU
+      }), (0, vC.j)()) : (0, WC.jsx)(pC.f, {
+        target: UC.element,
+        placement: "row" === UC.step ? "top" : "accountTab" === UC.step ? "bottom-start" : "bottom",
+        boxRef: OC,
+        spotlight: !hC,
+        children: BC
       })
     }
   },
-  40092: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => RU,
-      f: () => qU,
-      g: () => lU,
-      j: () => MU
+  39776: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => HC,
+      f: () => VC,
+      h: () => aC,
+      l: () => NC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(76),
-      dU = aU(89),
-      HU = aU(1910),
-      sU = aU(2018),
-      hU = aU(1906),
-      DU = aU(1673),
-      vU = aU(1609),
-      AU = aU(40095),
-      nU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(81),
+      gC = zC(98),
+      yC = zC(1895),
+      kC = zC(1992),
+      GC = zC(1889),
+      vC = zC(1654),
+      pC = zC(1598),
+      nC = zC(39784),
+      MC = zC(1449);
 
-    function MU(UU) {
-      const [pU, aU] = (0, XU.useState)((() => (0, AU.m)(UU)));
-      return (0, XU.useEffect)((() => (aU((0, AU.m)(UU)), (0, AU.O)((() => {
-        aU((0, AU.m)(UU))
-      })))), [UU]), pU
+    function NC(CC) {
+      const [FC, zC] = (0, cC.useState)((() => (0, nC.o)(CC)));
+      return (0, cC.useEffect)((() => (zC((0, nC.o)(CC)), (0, nC.P)((() => {
+        zC((0, nC.o)(CC))
+      })))), [CC]), FC
     }
 
-    function KU(UU, pU) {
-      "function" === typeof UU ? UU(pU) : UU && (UU.current = pU)
+    function iC(CC, FC) {
+      "function" === typeof CC ? CC(FC) : CC && (CC.current = FC)
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        tutorial: pU,
-        step: aU,
-        enabled: EU = !0
-      } = UU;
-      const cU = MU(pU);
-      return EU && cU === aU
+        tutorial: FC,
+        step: zC,
+        enabled: IC = !0
+      } = CC;
+      const wC = NC(FC);
+      return IC && wC === zC
     }
 
-    function bU(UU, pU) {
-      const aU = (0, AU.o)(UU),
-        EU = aU.indexOf(pU);
-      return !aU.slice(EU + 1).some((pU => (0, AU.y)(UU, pU)))
+    function JC(CC, FC) {
+      const zC = (0, nC.q)(CC),
+        IC = zC.indexOf(FC);
+      return !zC.slice(IC + 1).some((FC => (0, nC.B)(CC, FC)))
     }
 
-    function CU(UU, pU, aU, EU) {
+    function fC(CC, FC, zC, IC) {
       let {
-        tutorial: cU,
-        step: XU,
-        waitForClick: dU = !1,
-        onPrevious: HU
-      } = UU;
-      const sU = pU && (0, AU.u)(cU, XU),
-        hU = pU && !bU(cU, XU),
-        vU = dU ? EU : aU;
-      let nU = null;
-      sU ? nU = () => {
-        null === HU || void 0 === HU || HU(), (0, AU.s)(cU, XU)
-      } : hU && (nU = () => {
-        (0, AU.l)(cU)
-      }), (0, DU.x)("popup", null !== vU && void 0 !== vU ? vU : aU, nU, pU && null !== vU, null, sU ? void 0 : "controller:menusSkipTutorial")
+        tutorial: wC,
+        step: cC,
+        waitForClick: gC = !1,
+        onPrevious: yC
+      } = CC;
+      const kC = FC && (0, nC.x)(wC, cC),
+        GC = FC && !JC(wC, cC),
+        pC = gC ? IC : zC;
+      let MC = null;
+      kC ? MC = () => {
+        null === yC || void 0 === yC || yC(), (0, nC.t)(wC, cC)
+      } : GC && (MC = () => {
+        (0, nC.k)(wC)
+      }), (0, vC.j)("popup", null !== pC && void 0 !== pC ? pC : zC, MC, FC && null !== pC, null, kC ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function rU(UU) {
+    function UC(CC) {
       let {
-        tutorial: pU,
-        step: aU,
-        text: EU,
-        waitForClick: cU = !1,
-        onPrevious: XU
-      } = UU;
+        tutorial: FC,
+        step: zC,
+        text: IC,
+        waitForClick: wC = !1,
+        onPrevious: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, vU.J)(), HU = bU(pU, aU);
-      return (0, nU.jsxs)(nU.Fragment, {
-        children: [(0, nU.jsx)("div", {
+        t: gC
+      } = (0, pC.D)(), yC = JC(FC, zC);
+      return (0, MC.jsxs)(MC.Fragment, {
+        children: [(0, MC.jsx)("div", {
           className: "TutorialStepText",
-          children: EU
-        }), (0, nU.jsxs)("div", {
+          children: IC
+        }), (0, MC.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, AU.u)(pU, aU) && (0, nU.jsx)(sU.e, {
+          children: [(0, nC.x)(FC, zC) && (0, MC.jsx)(kC.k, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === XU || void 0 === XU || XU(), (0, AU.s)(pU, aU)
+              null === cC || void 0 === cC || cC(), (0, nC.t)(FC, zC)
             },
-            children: dU("tutorial:back")
-          }), !cU && (0, nU.jsx)(sU.c, {
+            children: gC("tutorial:back")
+          }), !wC && (0, MC.jsx)(kC.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, AU.i)(aU)
+              (0, nC.d)(zC)
             },
             padDefaultFocus: !0,
-            children: dU(HU ? "tutorial:done" : "tutorial:next")
-          }), !HU && (0, nU.jsx)(sU.e, {
+            children: gC(yC ? "tutorial:done" : "tutorial:next")
+          }), !yC && (0, MC.jsx)(kC.k, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, AU.l)(pU)
+              (0, nC.k)(FC)
             },
-            children: dU("tutorial:skip")
+            children: gC("tutorial:skip")
           })]
         })]
       })
     }
-    const TU = 6;
+    const SC = 6;
 
-    function fU(UU, pU) {
-      const [aU, EU] = (0, XU.useState)(null);
-      return (0, XU.useEffect)((() => {
-        if (!pU || !UU) return void EU(null);
-        let aU = 0,
-          cU = null;
-        const XU = () => {
-          const pU = UU.getBoundingClientRect();
-          cU && pU.left === cU.left && pU.top === cU.top && pU.width === cU.width && pU.height === cU.height || (cU = pU, EU(pU)), aU = requestAnimationFrame(XU)
+    function PC(CC, FC) {
+      const [zC, IC] = (0, cC.useState)(null);
+      return (0, cC.useEffect)((() => {
+        if (!FC || !CC) return void IC(null);
+        let zC = 0,
+          wC = null;
+        const cC = () => {
+          const FC = CC.getBoundingClientRect();
+          wC && FC.left === wC.left && FC.top === wC.top && FC.width === wC.width && FC.height === wC.height || (wC = FC, IC(FC)), zC = requestAnimationFrame(cC)
         };
-        return XU(), () => {
-          cancelAnimationFrame(aU)
+        return cC(), () => {
+          cancelAnimationFrame(zC)
         }
-      }), [UU, pU]), aU
+      }), [CC, FC]), zC
     }
 
-    function WU(UU) {
+    function WC(CC) {
       let {
-        rect: pU,
-        margin: aU
-      } = UU;
-      const EU = Math.max(0, pU.top - aU),
-        cU = pU.bottom + aU,
-        XU = Math.max(0, pU.left - aU),
-        dU = pU.right + aU;
-      return (0, nU.jsxs)(nU.Fragment, {
-        children: [(0, nU.jsx)("div", {
+        rect: FC,
+        margin: zC
+      } = CC;
+      const IC = Math.max(0, FC.top - zC),
+        wC = FC.bottom + zC,
+        cC = Math.max(0, FC.left - zC),
+        gC = FC.right + zC;
+      return (0, MC.jsxs)(MC.Fragment, {
+        children: [(0, MC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: EU
+            height: IC
           }
-        }), (0, nU.jsx)("div", {
+        }), (0, MC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: cU,
+            top: wC,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, nU.jsx)("div", {
+        }), (0, MC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: EU,
+            top: IC,
             left: 0,
-            width: XU,
-            height: cU - EU
+            width: cC,
+            height: wC - IC
           }
-        }), (0, nU.jsx)("div", {
+        }), (0, MC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: EU,
-            left: dU,
+            top: IC,
+            left: gC,
             right: 0,
-            height: cU - EU
+            height: wC - IC
           }
         })]
       })
     }
 
-    function qU(UU) {
+    function VC(CC) {
       let {
-        target: pU,
-        placement: aU,
-        boxRef: EU,
-        className: sU,
-        spotlight: DU = !0,
-        spotlightMargin: vU = TU,
-        children: AU
-      } = UU;
+        target: FC,
+        placement: zC,
+        boxRef: IC,
+        className: kC,
+        spotlight: vC = !0,
+        spotlightMargin: pC = SC,
+        children: nC
+      } = CC;
       const {
-        getArrowProps: MU,
-        getTooltipProps: KU,
-        setTooltipRef: VU,
-        setTriggerRef: bU,
-        update: CU
-      } = (0, HU.b)({
-        placement: aU,
+        getArrowProps: NC,
+        getTooltipProps: iC,
+        setTooltipRef: tC,
+        setTriggerRef: JC,
+        update: fC
+      } = (0, yC.b)({
+        placement: zC,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, vU]
+        offset: [0, pC]
       });
-      (0, XU.useLayoutEffect)((() => {
-        bU(pU)
-      }), [pU, bU]);
-      const rU = fU(pU, DU);
-      (0, XU.useEffect)((() => {
-        null === CU || void 0 === CU || CU()
-      }), [rU, CU]), (0, XU.useEffect)((() => {
-        if (DU || !pU || !CU) return;
-        const UU = new ResizeObserver((() => {
-          CU()
+      (0, cC.useLayoutEffect)((() => {
+        JC(FC)
+      }), [FC, JC]);
+      const UC = PC(FC, vC);
+      (0, cC.useEffect)((() => {
+        null === fC || void 0 === fC || fC()
+      }), [UC, fC]), (0, cC.useEffect)((() => {
+        if (vC || !FC || !fC) return;
+        const CC = new ResizeObserver((() => {
+          fC()
         }));
-        return UU.observe(pU), pU.parentElement && UU.observe(pU.parentElement), () => {
-          UU.disconnect()
+        return CC.observe(FC), FC.parentElement && CC.observe(FC.parentElement), () => {
+          CC.disconnect()
         }
-      }), [pU, DU, CU]), (0, XU.useEffect)((() => {
-        DU && (null === pU || void 0 === pU || pU.scrollIntoView({
+      }), [FC, vC, fC]), (0, cC.useEffect)((() => {
+        vC && (null === FC || void 0 === FC || FC.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [pU, DU]);
-      const qU = (0, XU.useCallback)((UU => {
-        VU(UU), EU && (EU.current = UU)
-      }), [VU, EU]);
-      return (0, dU.createPortal)((0, nU.jsxs)(nU.Fragment, {
-        children: [rU && (0, nU.jsx)(WU, {
-          rect: rU,
-          margin: vU
-        }), (0, nU.jsxs)("div", {
-          ref: qU,
-          ...KU({
-            className: cU()("tooltip-container SmallTextLight TutorialStep", sU)
+      }), [FC, vC]);
+      const VC = (0, cC.useCallback)((CC => {
+        tC(CC), IC && (IC.current = CC)
+      }), [tC, IC]);
+      return (0, gC.createPortal)((0, MC.jsxs)(MC.Fragment, {
+        children: [UC && (0, MC.jsx)(WC, {
+          rect: UC,
+          margin: pC
+        }), (0, MC.jsxs)("div", {
+          ref: VC,
+          ...iC({
+            className: wC()("tooltip-container SmallTextLight TutorialStep", kC)
           }),
-          children: [AU, (0, nU.jsx)("div", {
-            ...MU({
+          children: [nC, (0, MC.jsx)("div", {
+            ...NC({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, hU.j)())
+      }), (0, GC.j)())
     }
-    const lU = (0, XU.forwardRef)((function(UU, pU) {
+    const aC = (0, cC.forwardRef)((function(CC, FC) {
       let {
-        placement: aU = "right",
-        children: EU,
-        ...cU
-      } = UU;
-      const dU = VU(cU),
-        HU = (0, XU.useRef)(null),
-        sU = (0, XU.useRef)(null);
-      CU(cU, dU, HU, sU);
-      const [hU, DU] = (0, XU.useState)(null), vU = EU.ref, AU = (0, XU.useCallback)((UU => {
-        sU.current = UU, DU(UU), KU(pU, UU), KU(vU, UU)
-      }), [pU, vU]);
-      return (0, nU.jsxs)(nU.Fragment, {
-        children: [(0, XU.cloneElement)(EU, {
-          ref: AU
-        }), dU && (0, nU.jsx)(qU, {
-          target: hU,
-          placement: aU,
-          boxRef: HU,
-          children: (0, nU.jsx)(rU, {
-            ...cU
+        placement: zC = "right",
+        children: IC,
+        ...wC
+      } = CC;
+      const gC = tC(wC),
+        yC = (0, cC.useRef)(null),
+        kC = (0, cC.useRef)(null);
+      fC(wC, gC, yC, kC);
+      const [GC, vC] = (0, cC.useState)(null), pC = IC.ref, nC = (0, cC.useCallback)((CC => {
+        kC.current = CC, vC(CC), iC(FC, CC), iC(pC, CC)
+      }), [FC, pC]);
+      return (0, MC.jsxs)(MC.Fragment, {
+        children: [(0, cC.cloneElement)(IC, {
+          ref: nC
+        }), gC && (0, MC.jsx)(VC, {
+          target: GC,
+          placement: zC,
+          boxRef: yC,
+          children: (0, MC.jsx)(UC, {
+            ...wC
           })
         })]
       })
     }));
 
-    function RU(UU) {
-      const pU = VU(UU),
-        aU = (0, XU.useRef)(null);
-      return CU(UU, pU, aU, null), pU ? (0, dU.createPortal)((0, nU.jsx)("div", {
+    function HC(CC) {
+      const FC = tC(CC),
+        zC = (0, cC.useRef)(null);
+      return fC(CC, FC, zC, null), FC ? (0, gC.createPortal)((0, MC.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, nU.jsx)("div", {
-          ref: aU,
+        children: (0, MC.jsx)("div", {
+          ref: zC,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, nU.jsx)(rU, {
-            ...UU
+          children: (0, MC.jsx)(UC, {
+            ...CC
           })
         })
-      }), (0, hU.j)()) : null
+      }), (0, GC.j)()) : null
     }
   },
-  13796: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => MU,
-      f: () => nU,
-      g: () => cU.n,
-      j: () => cU.r,
-      k: () => cU.u,
-      n: () => cU.x
+  13797: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => NC,
+      d: () => MC,
+      e: () => wC.e,
+      i: () => wC.f,
+      j: () => wC.g,
+      l: () => wC.j
     });
-    var EU = aU(3384),
-      cU = aU(1673);
-    const XU = UU => {
-        const pU = [];
-        let aU = UU;
-        for (; aU && aU !== document.body;) {
-          const UU = getComputedStyle(aU).zIndex;
-          "auto" !== UU && pU.push(Number(UU) || 0), aU = aU.parentElement
+    var IC = zC(3391),
+      wC = zC(1654);
+    const cC = CC => {
+        const FC = [];
+        let zC = CC;
+        for (; zC && zC !== document.body;) {
+          const CC = getComputedStyle(zC).zIndex;
+          "auto" !== CC && FC.push(Number(CC) || 0), zC = zC.parentElement
         }
-        return pU.reverse()
+        return FC.reverse()
       },
-      dU = (UU, pU) => {
-        const aU = Math.max(UU.length, pU.length);
-        for (let XU = 0; XU < aU; XU++) {
-          var EU, cU;
-          const aU = (null !== (EU = UU[XU]) && void 0 !== EU ? EU : 0) - (null !== (cU = pU[XU]) && void 0 !== cU ? cU : 0);
-          if (0 !== aU) return aU
+      gC = (CC, FC) => {
+        const zC = Math.max(CC.length, FC.length);
+        for (let cC = 0; cC < zC; cC++) {
+          var IC, wC;
+          const zC = (null !== (IC = CC[cC]) && void 0 !== IC ? IC : 0) - (null !== (wC = FC[cC]) && void 0 !== wC ? wC : 0);
+          if (0 !== zC) return zC
         }
         return 0
       },
-      HU = (UU, pU) => {
-        const aU = dU(XU(UU), XU(pU));
-        if (0 !== aU) return aU > 0;
-        if (UU.contains(pU)) return !1;
-        if (pU.contains(UU)) return !0;
-        const EU = UU.compareDocumentPosition(pU);
-        return !!(EU & Node.DOCUMENT_POSITION_PRECEDING) || !(EU & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      yC = (CC, FC) => {
+        const zC = gC(cC(CC), cC(FC));
+        if (0 !== zC) return zC > 0;
+        if (CC.contains(FC)) return !1;
+        if (FC.contains(CC)) return !0;
+        const IC = CC.compareDocumentPosition(FC);
+        return !!(IC & Node.DOCUMENT_POSITION_PRECEDING) || !(IC & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      sU = (UU, pU) => {
-        var aU;
-        return null !== (aU = HU(UU.root, pU.root)) && void 0 !== aU ? aU : UU.order > pU.order
+      kC = (CC, FC) => {
+        var zC;
+        return null !== (zC = yC(CC.root, FC.root)) && void 0 !== zC ? zC : CC.order > FC.order
       },
-      hU = (UU, pU) => pU.some((pU => !pU.contains(UU) && !UU.contains(pU) && !0 === HU(pU, UU)));
-    let DU = null,
-      vU = null,
-      AU = -1;
-    const nU = () => {
-        var UU;
-        const pU = null === (UU = document.timeline) || void 0 === UU ? void 0 : UU.currentTime,
-          aU = "number" === typeof pU ? pU : null;
-        if (null !== aU && aU === vU && AU === (0, cU.c)()) return DU;
-        let XU = null;
-        const dU = [],
-          HU = [...document.querySelectorAll("[data-pad-covers]")].filter(EU.p);
-        for (const DU of (0, cU.f)()) {
-          const UU = DU.getRoot(),
-            pU = !!UU && (0, EU.p)(UU) && !hU(UU, HU);
-          if (DU.shown && !pU && dU.push(DU), DU.shown = pU, !UU || !pU) continue;
-          const aU = {
-            layer: DU,
-            root: UU,
-            order: DU.order
+      GC = (CC, FC) => FC.some((FC => !FC.contains(CC) && !CC.contains(FC) && !0 === yC(FC, CC)));
+    let vC = null,
+      pC = null,
+      nC = -1;
+    const MC = () => {
+        var CC;
+        const FC = null === (CC = document.timeline) || void 0 === CC ? void 0 : CC.currentTime,
+          zC = "number" === typeof FC ? FC : null;
+        if (null !== zC && zC === pC && nC === (0, wC.b)()) return vC;
+        let cC = null;
+        const gC = [],
+          yC = [...document.querySelectorAll("[data-pad-covers]")].filter(IC.p);
+        for (const vC of (0, wC.c)()) {
+          const CC = vC.getRoot(),
+            FC = !!CC && (0, IC.p)(CC) && !GC(CC, yC);
+          if (vC.shown && !FC && gC.push(vC), vC.shown = FC, !CC || !FC) continue;
+          const zC = {
+            layer: vC,
+            root: CC,
+            order: vC.order
           };
-          XU && !sU(aU, XU) || (XU = aU)
+          cC && !kC(zC, cC) || (cC = zC)
         }
-        DU = XU, vU = aU, AU = (0, cU.c)();
-        for (const EU of dU)(0, cU.j)(EU);
-        return DU
+        vC = cC, pC = zC, nC = (0, wC.b)();
+        for (const IC of gC)(0, wC.d)(IC);
+        return vC
       },
-      MU = () => {
-        const UU = nU();
-        return !(null === UU || void 0 === UU || !UU.layer.close) && (UU.layer.close(), vU = null, !0)
+      NC = () => {
+        const CC = MC();
+        return !(null === CC || void 0 === CC || !CC.layer.close) && (CC.layer.close(), pC = null, !0)
       }
   },
-  40095: (UU, pU, aU) => {
-    aU.d(pU, {
-      A: () => NU,
-      D: () => LU,
-      G: () => GU,
-      K: () => YU,
-      O: () => SU,
-      e: () => sU,
-      i: () => ZU,
-      j: () => HU,
-      l: () => uU,
-      m: () => PU,
-      o: () => WU,
-      s: () => BU,
-      u: () => zU,
-      y: () => FU
+  39784: (CC, FC, zC) => {
+    zC.d(FC, {
+      B: () => RC,
+      D: () => qC,
+      G: () => dC,
+      K: () => hC,
+      O: () => uC,
+      P: () => TC,
+      c: () => kC,
+      d: () => xC,
+      g: () => yC,
+      k: () => DC,
+      o: () => OC,
+      q: () => WC,
+      t: () => QC,
+      x: () => EC
     });
-    var EU = aU(43);
-    const cU = {
+    var IC = zC(53);
+    const wC = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      XU = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      dU = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      HU = XU.filter((UU => "docsButton" !== UU)),
-      sU = dU.filter((UU => "aiHelperButton" !== UU)),
-      hU = "codeEditorTutorials",
-      DU = {
+      cC = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      gC = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      yC = cC.filter((CC => "docsButton" !== CC)),
+      kC = gC.filter((CC => "aiHelperButton" !== CC)),
+      GC = "codeEditorTutorials",
+      vC = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      vU = {
+      pC = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let AU = null,
-      nU = null;
-    const MU = new Set,
-      KU = new Set;
-    let VU = null;
-    const bU = new Set,
-      CU = new Set;
+    let nC = null,
+      MC = null;
+    const NC = new Set,
+      iC = new Set;
+    let tC = null;
+    const JC = new Set,
+      fC = new Set;
 
-    function rU() {
-      CU.forEach((UU => {
-        UU()
+    function UC() {
+      fC.forEach((CC => {
+        CC()
       }))
     }
 
-    function TU() {
-      if (!AU) {
-        const UU = EU.g.getItem(hU);
-        AU = {
+    function SC() {
+      if (!nC) {
+        const CC = IC.k.getItem(GC);
+        nC = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof UU && null !== UU ? UU : {}
+          ..."object" === typeof CC && null !== CC ? CC : {}
         }
       }
-      return AU
+      return nC
     }
 
-    function fU(UU) {
-      const pU = TU();
-      pU[UU] || (AU = {
-        ...pU,
-        [UU]: !0
-      }, EU.g.setItem(hU, AU))
+    function PC(CC) {
+      const FC = SC();
+      FC[CC] || (nC = {
+        ...FC,
+        [CC]: !0
+      }, IC.k.setItem(GC, nC))
     }
 
-    function WU(UU) {
-      return "docsOverview" === UU ? XU : "aiHelperOverview" === UU ? dU : nU ? cU[nU] : []
+    function WC(CC) {
+      return "docsOverview" === CC ? cC : "aiHelperOverview" === CC ? gC : MC ? wC[MC] : []
     }
 
-    function qU(UU) {
-      return ("worldCodeButton" !== UU || !TU().worldCodeIntroShown) && !bU.has(UU)
+    function VC(CC) {
+      return ("worldCodeButton" !== CC || !SC().worldCodeIntroShown) && !JC.has(CC)
     }
 
-    function lU(UU) {
-      return VU ? VU.name === UU : "welcome" === UU
+    function aC(CC) {
+      return tC ? tC.name === CC : "welcome" === CC
     }
 
-    function RU(UU) {
-      var pU;
-      return (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU ? VU.stepsDone : MU
+    function HC(CC) {
+      var FC;
+      return (null === (FC = tC) || void 0 === FC ? void 0 : FC.name) === CC ? tC.stepsDone : NC
     }
 
-    function FU(UU, pU) {
-      if (!lU(UU) || !qU(pU) || RU(UU).has(pU)) return !1;
-      if (VU) return !0;
-      const aU = DU[pU];
-      return aU ? !TU()[aU] || KU.has(pU) : !TU()[vU[UU]]
+    function RC(CC, FC) {
+      if (!aC(CC) || !VC(FC) || HC(CC).has(FC)) return !1;
+      if (tC) return !0;
+      const zC = vC[FC];
+      return zC ? !SC()[zC] || iC.has(FC) : !SC()[pC[CC]]
     }
 
-    function PU(UU) {
-      var pU;
-      return null !== (pU = WU(UU).find((pU => FU(UU, pU)))) && void 0 !== pU ? pU : null
+    function OC(CC) {
+      var FC;
+      return null !== (FC = WC(CC).find((FC => RC(CC, FC)))) && void 0 !== FC ? FC : null
     }
 
-    function IU(UU) {
-      var pU;
-      fU(vU[UU]), (null === (pU = VU) || void 0 === pU ? void 0 : pU.name) === UU && (VU = null)
+    function bC(CC) {
+      var FC;
+      PC(pC[CC]), (null === (FC = tC) || void 0 === FC ? void 0 : FC.name) === CC && (tC = null)
     }
 
-    function ZU(UU) {
-      const pU = (VU ? [VU.name] : ["welcome", "docsOverview"]).find((pU => PU(pU) === UU));
-      if (!pU) return;
-      RU(pU).add(UU);
-      const aU = DU[UU];
-      aU && (fU(aU), VU || KU.add(UU)), null === PU(pU) && IU(pU), rU()
+    function xC(CC) {
+      const FC = (tC ? [tC.name] : ["welcome", "docsOverview"]).find((FC => OC(FC) === CC));
+      if (!FC) return;
+      HC(FC).add(CC);
+      const zC = vC[CC];
+      zC && (PC(zC), tC || iC.add(CC)), null === OC(FC) && bC(FC), UC()
     }
 
-    function xU(UU, pU) {
-      const aU = WU(UU),
-        EU = RU(UU);
-      for (let cU = aU.indexOf(pU) - 1; cU >= 0; cU--)
-        if (EU.has(aU[cU]) && qU(aU[cU])) return aU[cU];
+    function ZC(CC, FC) {
+      const zC = WC(CC),
+        IC = HC(CC);
+      for (let wC = zC.indexOf(FC) - 1; wC >= 0; wC--)
+        if (IC.has(zC[wC]) && VC(zC[wC])) return zC[wC];
       return null
     }
 
-    function zU(UU, pU) {
-      return null !== xU(UU, pU)
+    function EC(CC, FC) {
+      return null !== ZC(CC, FC)
     }
 
-    function BU(UU, pU) {
-      const aU = xU(UU, pU);
-      aU && (RU(UU).delete(aU), rU())
+    function QC(CC, FC) {
+      const zC = ZC(CC, FC);
+      zC && (HC(CC).delete(zC), UC())
     }
 
-    function uU(UU) {
-      IU(UU), "welcome" === UU && WU("welcome").forEach((UU => {
-        const pU = DU[UU];
-        pU && fU(pU)
-      })), rU()
+    function DC(CC) {
+      bC(CC), "welcome" === CC && WC("welcome").forEach((CC => {
+        const FC = vC[CC];
+        FC && PC(FC)
+      })), UC()
     }
 
-    function YU(UU) {
-      VU = {
-        name: UU,
+    function uC(CC) {
+      tC = {
+        name: CC,
         stepsDone: new Set
-      }, rU()
+      }, UC()
     }
 
-    function NU() {
-      (VU || 0 !== MU.size || 0 !== KU.size) && (VU = null, MU.clear(), KU.clear(), rU())
+    function qC() {
+      (tC || 0 !== NC.size || 0 !== iC.size) && (tC = null, NC.clear(), iC.clear(), UC())
     }
 
-    function LU(UU, pU) {
-      const aU = pU ? UU : nU === UU ? null : nU;
-      aU !== nU && (nU = aU, rU())
+    function dC(CC, FC) {
+      const zC = FC ? CC : MC === CC ? null : MC;
+      zC !== MC && (MC = zC, UC())
     }
 
-    function GU(UU, pU) {
-      bU.has(UU) === pU && (pU ? bU.delete(UU) : bU.add(UU), rU())
+    function hC(CC, FC) {
+      JC.has(CC) === FC && (FC ? JC.delete(CC) : JC.add(CC), UC())
     }
 
-    function SU(UU) {
-      return CU.add(UU), () => {
-        CU.delete(UU)
+    function TC(CC) {
+      return fC.add(CC), () => {
+        fC.delete(CC)
       }
     }
   },
-  10845: () => {}
+  10936: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

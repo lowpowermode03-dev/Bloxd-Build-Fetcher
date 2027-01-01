@@ -1,384 +1,384 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  8721: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => YU,
-      d: () => uU
+  8774: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => uC,
+      d: () => DC
     });
-    var EU = aU(8728),
-      cU = aU(467);
-    const XU = 120,
-      dU = 260,
-      HU = 1.15,
-      sU = 1.2,
-      hU = 2,
-      DU = 1.08,
-      vU = .8,
-      AU = .95,
-      nU = 8,
-      MU = "[\"')\\]\u300d\u300f\uff09]*",
-      KU = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${MU}$`),
-      VU = new RegExp(`[?\uff1f]${MU}$`),
-      bU = new RegExp(`[!\uff01]${MU}$`),
-      CU = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      rU = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      TU = new RegExp(`[${rU}]`),
-      fU = new RegExp(`[${rU}]|[^${rU}]+`, "g"),
-      WU = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var IC = zC(8778),
+      wC = zC(481);
+    const cC = 120,
+      gC = 260,
+      yC = 1.15,
+      kC = 1.2,
+      GC = 2,
+      vC = 1.08,
+      pC = .8,
+      nC = .95,
+      MC = 8,
+      NC = "[\"')\\]\u300d\u300f\uff09]*",
+      iC = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${NC}$`),
+      tC = new RegExp(`[?\uff1f]${NC}$`),
+      JC = new RegExp(`[!\uff01]${NC}$`),
+      fC = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      UC = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      SC = new RegExp(`[${UC}]`),
+      PC = new RegExp(`[${UC}]|[^${UC}]+`, "g"),
+      WC = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function qU(UU) {
-      let pU = 2166136261;
-      for (let aU = 0; aU < UU.length; aU++) pU ^= UU.charCodeAt(aU), pU = Math.imul(pU, 16777619);
-      return (pU >>> 0) / 4294967295 * 2 - 1
+    function VC(CC) {
+      let FC = 2166136261;
+      for (let zC = 0; zC < CC.length; zC++) FC ^= CC.charCodeAt(zC), FC = Math.imul(FC, 16777619);
+      return (FC >>> 0) / 4294967295 * 2 - 1
     }
 
-    function lU(UU) {
-      var pU;
-      if (TU.test(UU)) return 1;
-      const aU = UU.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        EU = aU.replace(/[^0-9]/g, "");
-      if (EU.length > 0 && !/\p{L}/u.test(aU)) return Math.min(EU.length, 4);
-      const cU = null !== (pU = aU.match(WU)) && void 0 !== pU ? pU : [];
-      if (0 === cU.length) {
-        var XU, dU;
-        const UU = null !== (XU = null === (dU = aU.match(/\p{L}/gu)) || void 0 === dU ? void 0 : dU.length) && void 0 !== XU ? XU : 0;
-        return 0 === UU ? 0 : Math.min(Math.max(1, Math.round(UU / 2.5)), nU)
+    function aC(CC) {
+      var FC;
+      if (SC.test(CC)) return 1;
+      const zC = CC.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        IC = zC.replace(/[^0-9]/g, "");
+      if (IC.length > 0 && !/\p{L}/u.test(zC)) return Math.min(IC.length, 4);
+      const wC = null !== (FC = zC.match(WC)) && void 0 !== FC ? FC : [];
+      if (0 === wC.length) {
+        var cC, gC;
+        const CC = null !== (cC = null === (gC = zC.match(/\p{L}/gu)) || void 0 === gC ? void 0 : gC.length) && void 0 !== cC ? cC : 0;
+        return 0 === CC ? 0 : Math.min(Math.max(1, Math.round(CC / 2.5)), MC)
       }
-      const HU = aU.replace(/[^\p{L}]/gu, ""),
-        sU = cU.length > 1 && "e" === cU.at(-1) && HU.endsWith("e") && !HU.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(UU.replace(/[^\p{L}]/gu, ""));
-      return Math.min(cU.length - (sU ? 1 : 0), nU)
+      const yC = zC.replace(/[^\p{L}]/gu, ""),
+        kC = wC.length > 1 && "e" === wC.at(-1) && yC.endsWith("e") && !yC.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(CC.replace(/[^\p{L}]/gu, ""));
+      return Math.min(wC.length - (kC ? 1 : 0), MC)
     }
 
-    function RU(UU) {
-      return UU.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function HC(CC) {
+      return CC.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function FU(UU) {
-      const pU = UU.replace(/[^\p{L}]/gu, "");
-      return pU.length >= 2 && pU === pU.toUpperCase() && pU !== pU.toLowerCase()
+    function RC(CC) {
+      const FC = CC.replace(/[^\p{L}]/gu, "");
+      return FC.length >= 2 && FC === FC.toUpperCase() && FC !== FC.toLowerCase()
     }
 
-    function PU(UU) {
-      const pU = [];
-      for (const EU of (0, cU.Fc)(UU))
-        if ("string" === typeof EU)
-          for (const UU of EU.split(/(\s+)/)) {
-            if ("" === UU) continue;
-            if (/^\s+$/.test(UU)) {
-              pU.push({
+    function OC(CC) {
+      const FC = [];
+      for (const IC of (0, wC.Gc)(CC))
+        if ("string" === typeof IC)
+          for (const CC of IC.split(/(\s+)/)) {
+            if ("" === CC) continue;
+            if (/^\s+$/.test(CC)) {
+              FC.push({
                 kind: "space",
-                text: UU
+                text: CC
               });
               continue
             }
-            if (!TU.test(UU)) {
-              pU.push({
+            if (!SC.test(CC)) {
+              FC.push({
                 kind: "word",
-                text: UU,
+                text: CC,
                 delayMs: 0
               });
               continue
             }
-            let EU = !0;
-            for (const cU of null !== (aU = UU.match(fU)) && void 0 !== aU ? aU : []) {
-              var aU;
-              const UU = pU.at(-1);
-              EU || "word" !== (null === UU || void 0 === UU ? void 0 : UU.kind) || TU.test(cU) || /[\p{L}\p{N}]/u.test(cU) ? (EU || pU.push({
+            let IC = !0;
+            for (const wC of null !== (zC = CC.match(PC)) && void 0 !== zC ? zC : []) {
+              var zC;
+              const CC = FC.at(-1);
+              IC || "word" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || SC.test(wC) || /[\p{L}\p{N}]/u.test(wC) ? (IC || FC.push({
                 kind: "space",
                 text: "\u200b"
-              }), pU.push({
+              }), FC.push({
                 kind: "word",
-                text: cU,
+                text: wC,
                 delayMs: 0
-              }), EU = !1) : UU.text += cU
+              }), IC = !1) : CC.text += wC
             }
-          } else pU.push({
+          } else FC.push({
             kind: "icon",
-            text: EU.icon,
+            text: IC.icon,
             delayMs: 0
           });
-      return pU
+      return FC
     }
 
-    function IU(UU, pU) {
-      var aU;
-      const cU = pU && (0, EU.k)(pU),
-        nU = null !== (aU = null === cU || void 0 === cU ? void 0 : cU.syllableMs) && void 0 !== aU ? aU : EU.e,
-        MU = PU(UU),
-        rU = [];
-      let TU = [];
-      for (const EU of MU) "space" !== EU.kind && (TU.push(EU), KU.test(EU.text) && (rU.push(TU), TU = []));
-      rU.push(TU);
-      const fU = [];
-      let WU = 0;
-      for (const EU of rU) {
-        var IU, ZU;
-        const UU = null !== (IU = null === (ZU = EU.at(-1)) || void 0 === ZU ? void 0 : ZU.text) && void 0 !== IU ? IU : "",
-          pU = VU.test(UU),
-          aU = bU.test(UU),
-          MU = EU.map((UU => "word" === UU.kind ? lU(UU.text) : 1)),
-          rU = MU.findLastIndex((UU => UU > 0));
-        for (const [VU, bU] of EU.entries()) {
-          const UU = "word" === bU.kind,
-            EU = MU[VU];
-          bU.delayMs = WU;
-          for (let XU = 0; cU && XU < EU; XU++) {
+    function bC(CC, FC) {
+      var zC;
+      const wC = FC && (0, IC.m)(FC),
+        MC = null !== (zC = null === wC || void 0 === wC ? void 0 : wC.syllableMs) && void 0 !== zC ? zC : IC.d,
+        NC = OC(CC),
+        UC = [];
+      let SC = [];
+      for (const IC of NC) "space" !== IC.kind && (SC.push(IC), iC.test(IC.text) && (UC.push(SC), SC = []));
+      UC.push(SC);
+      const PC = [];
+      let WC = 0;
+      for (const IC of UC) {
+        var bC, xC;
+        const CC = null !== (bC = null === (xC = IC.at(-1)) || void 0 === xC ? void 0 : xC.text) && void 0 !== bC ? bC : "",
+          FC = tC.test(CC),
+          zC = JC.test(CC),
+          NC = IC.map((CC => "word" === CC.kind ? aC(CC.text) : 1)),
+          UC = NC.findLastIndex((CC => CC > 0));
+        for (const [tC, JC] of IC.entries()) {
+          const CC = "word" === JC.kind,
+            IC = NC[tC];
+          JC.delayMs = WC;
+          for (let cC = 0; wC && cC < IC; cC++) {
             const {
-              intonation: dU
-            } = cU;
-            let MU = rU > 0 ? -dU.declineSemitones * (VU / rU) : 0;
-            MU += qU(`${RU(bU.text)}|${XU}`) * dU.variationSemitones;
-            const KU = Math.min(1, dU.variationSemitones);
-            let CU = cU.glideSemitones,
-              TU = 1;
-            aU && (MU += dU.exclaimLiftSemitones, TU *= HU), pU && VU === rU && (MU += dU.questionRiseSemitones * (EU > 1 ? .5 + .5 * XU / (EU - 1) : 1), XU === EU - 1 && (CU = Math.abs(CU) + dU.questionRiseSemitones / 2)), UU && FU(bU.text) && (MU += hU * KU, TU *= sU), EU > 1 && 0 === XU && (MU += vU * KU, TU *= DU), fU.push({
-              atMs: WU + XU * nU,
-              semitones: MU,
-              glideSemitones: CU,
-              durationMs: XU < EU - 1 ? Math.min(cU.durationMs, nU * AU) : cU.durationMs,
-              level: TU
+              intonation: gC
+            } = wC;
+            let NC = UC > 0 ? -gC.declineSemitones * (tC / UC) : 0;
+            NC += VC(`${HC(JC.text)}|${cC}`) * gC.variationSemitones;
+            const iC = Math.min(1, gC.variationSemitones);
+            let fC = wC.glideSemitones,
+              SC = 1;
+            zC && (NC += gC.exclaimLiftSemitones, SC *= yC), FC && tC === UC && (NC += gC.questionRiseSemitones * (IC > 1 ? .5 + .5 * cC / (IC - 1) : 1), cC === IC - 1 && (fC = Math.abs(fC) + gC.questionRiseSemitones / 2)), CC && RC(JC.text) && (NC += GC * iC, SC *= kC), IC > 1 && 0 === cC && (NC += pC * iC, SC *= vC), PC.push({
+              atMs: WC + cC * MC,
+              semitones: NC,
+              glideSemitones: fC,
+              durationMs: cC < IC - 1 ? Math.min(wC.durationMs, MC * nC) : wC.durationMs,
+              level: SC
             })
           }
-          WU += EU * nU + (KU.test(bU.text) ? dU : CU.test(bU.text) ? XU : 0)
+          WC += IC * MC + (iC.test(JC.text) ? gC : fC.test(JC.text) ? cC : 0)
         }
       }
       return {
-        pieces: MU.map((UU => "space" === UU.kind ? UU : "icon" === UU.kind ? {
+        pieces: NC.map((CC => "space" === CC.kind ? CC : "icon" === CC.kind ? {
           kind: "icon",
-          icon: UU.text,
-          delayMs: UU.delayMs
+          icon: CC.text,
+          delayMs: CC.delayMs
         } : {
           kind: "word",
-          text: UU.text,
-          delayMs: UU.delayMs
+          text: CC.text,
+          delayMs: CC.delayMs
         })),
-        blips: fU
+        blips: PC
       }
     }
-    var ZU = aU(1609),
-      xU = aU(1628),
-      zU = aU(2766);
+    var xC = zC(1598),
+      ZC = zC(1623),
+      EC = zC(2753);
 
-    function BU(UU) {
-      if ("string" === typeof UU) return UU;
-      const pU = xU.f.get().getCurrentLanguageCode();
-      return (0, ZU.A)(pU, UU.translationKey, (0, ZU.w)(UU.params, zU.c.shown))
+    function QC(CC) {
+      if ("string" === typeof CC) return CC;
+      const FC = ZC.e.get().getCurrentLanguageCode();
+      return (0, xC.s)(FC, CC.translationKey, (0, xC.r)(CC.params, EC.d.shown))
     }
 
-    function uU(UU) {
-      const pU = void 0 === UU.voice ? null : (0, EU.m)(UU.voice),
-        aU = pU && (0, EU.k)(pU);
+    function DC(CC) {
+      const FC = void 0 === CC.voice ? null : (0, IC.o)(CC.voice),
+        zC = FC && (0, IC.m)(FC);
       return {
-        plan: IU(BU(UU.line), aU),
-        synth: aU
+        plan: bC(QC(CC.line), zC),
+        synth: zC
       }
     }
 
-    function YU(UU) {
-      const pU = [];
-      let aU = [];
-      for (const [cU, XU] of UU.entries()) {
-        var EU;
-        "space" === XU.kind && (" " !== XU.text || "icon" !== (null === (EU = UU[cU + 1]) || void 0 === EU ? void 0 : EU.kind)) ? (aU.length > 0 && pU.push(aU), pU.push([XU]), aU = []) : aU.push(XU)
+    function uC(CC) {
+      const FC = [];
+      let zC = [];
+      for (const [wC, cC] of CC.entries()) {
+        var IC;
+        "space" === cC.kind && (" " !== cC.text || "icon" !== (null === (IC = CC[wC + 1]) || void 0 === IC ? void 0 : IC.kind)) ? (zC.length > 0 && FC.push(zC), FC.push([cC]), zC = []) : zC.push(cC)
       }
-      return aU.length > 0 && pU.push(aU), pU
+      return zC.length > 0 && FC.push(zC), FC
     }
   },
-  66581: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => Bp
+  65920: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => QF
     });
-    var EU = aU(45175),
-      cU = aU(4816),
-      XU = aU(10706),
-      dU = aU(10610);
-    const HU = XU.o.map((UU => {
-        const pU = (0, XU.j)(UU.source, UU.reach).map((UU => dU.l[UU].id)),
-          aU = "water" === UU.family;
+    var IC = zC(44935),
+      wC = zC(4830),
+      cC = zC(10792),
+      gC = zC(10683);
+    const yC = cC.t.map((CC => {
+        const FC = (0, cC.l)(CC.source, CC.reach).map((CC => gC.h[CC].id)),
+          zC = "water" === CC.family;
         return Object.freeze({
-          name: UU.kind,
-          family: UU.family,
-          reach: UU.reach,
-          stepTicks: aU ? 5 : 10,
-          slopeDistance: aU ? 4 : 2,
-          sourceId: dU.l[UU.source].id,
-          fallingId: dU.l[(0, XU.h)(UU.source)].id,
-          flowingIds: Object.freeze(pU),
-          makesSources: "placedWater" === UU.kind,
-          stillId: dU.l[UU.still].id
+          name: CC.kind,
+          family: CC.family,
+          reach: CC.reach,
+          stepTicks: zC ? 5 : 10,
+          slopeDistance: zC ? 4 : 2,
+          sourceId: gC.h[CC.source].id,
+          fallingId: gC.h[(0, cC.k)(CC.source)].id,
+          flowingIds: Object.freeze(FC),
+          makesSources: "placedWater" === CC.kind,
+          stillId: gC.h[CC.still].id
         })
       })),
-      sU = new Map;
-    for (const Yp of HU) sU.set(Yp.sourceId, Object.freeze({
-      kind: Yp,
+      kC = new Map;
+    for (const DF of yC) kC.set(DF.sourceId, Object.freeze({
+      kind: DF,
       state: "source",
       distance: 0
-    })), sU.set(Yp.fallingId, Object.freeze({
-      kind: Yp,
+    })), kC.set(DF.fallingId, Object.freeze({
+      kind: DF,
       state: "falling",
       distance: 0
-    })), Yp.flowingIds.forEach(((UU, pU) => {
-      sU.set(UU, Object.freeze({
-        kind: Yp,
+    })), DF.flowingIds.forEach(((CC, FC) => {
+      kC.set(CC, Object.freeze({
+        kind: DF,
         state: "flowing",
-        distance: pU + 1
+        distance: FC + 1
       }))
     }));
-    const hU = new Uint8Array(65536);
-    for (const [Yp, Np] of sU) hU[Yp] = "source" === Np.state ? 1 : 2;
-    const DU = new Map;
-    for (const Yp of HU) DU.set(Yp.stillId, Yp.family);
-    dU.l.Obsidian.id, dU.l["Messy Stone"].id;
+    const GC = new Uint8Array(65536);
+    for (const [DF, uF] of kC) GC[DF] = "source" === uF.state ? 1 : 2;
+    const vC = new Map;
+    for (const DF of yC) vC.set(DF.stillId, DF.family);
+    gC.h.Obsidian.id, gC.h["Messy Stone"].id;
 
-    function vU(UU, pU) {
-      return pU && "water" === UU ? 2 : 0
+    function pC(CC, FC) {
+      return FC && "water" === CC ? 2 : 0
     }
 
-    function AU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nU() + 1,
-        pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XU.e,
-        aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : XU.b;
-      const EU = new Uint8Array(UU);
-      for (const XU of HU) {
-        const dU = ("water" === XU.family ? 1 : 2) << 4,
-          HU = pU && "water" === XU.family ? 128 : 0,
-          hU = dU | HU | vU(XU.family, pU);
-        for (const pU of [XU.stillId, XU.sourceId]) pU < UU && (EU[pU] = hU);
-        for (const pU of [XU.fallingId, ...XU.flowingIds]) pU < UU && (EU[pU] = aU ? dU | HU | 64 | ("flowing" !== (cU = sU.get(pU)).state ? 0 : 2 + Math.round(12 * cU.distance / cU.kind.reach)) : hU)
+    function nC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : MC() + 1,
+        FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cC.i,
+        zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cC.e;
+      const IC = new Uint8Array(CC);
+      for (const cC of yC) {
+        const gC = ("water" === cC.family ? 1 : 2) << 4,
+          yC = FC && "water" === cC.family ? 128 : 0,
+          GC = gC | yC | pC(cC.family, FC);
+        for (const FC of [cC.stillId, cC.sourceId]) FC < CC && (IC[FC] = GC);
+        for (const FC of [cC.fallingId, ...cC.flowingIds]) FC < CC && (IC[FC] = zC ? gC | yC | 64 | ("flowing" !== (wC = kC.get(FC)).state ? 0 : 2 + Math.round(12 * wC.distance / wC.kind.reach)) : GC)
       }
-      var cU;
-      return EU
+      var wC;
+      return IC
     }
 
-    function nU() {
-      let UU = 0;
-      for (const pU of HU) UU = Math.max(UU, pU.stillId, pU.sourceId, pU.fallingId, ...pU.flowingIds);
-      return UU
+    function MC() {
+      let CC = 0;
+      for (const FC of yC) CC = Math.max(CC, FC.stillId, FC.sourceId, FC.fallingId, ...FC.flowingIds);
+      return CC
     }
-    var MU = aU(66559),
-      KU = aU(46353);
-    class VU {
+    var NC = zC(65908),
+      iC = zC(46016);
+    class tC {
       constructor() {
-        this.bounds = new Int32Array(6 * KU.e), this.next = new Float64Array(4 * KU.e), this.sent = new Float64Array(4 * KU.e), this.Kx = 0, this.midX = 0, this.midY = 0, this.midZ = 0
+        this.bounds = new Int32Array(6 * iC.i), this.next = new Float64Array(4 * iC.i), this.sent = new Float64Array(4 * iC.i), this.zD = 0, this.midX = 0, this.midY = 0, this.midZ = 0
       }
-      nA(UU, pU, aU, EU, cU) {
-        this.midX = UU + EU / 2, this.midY = pU + cU / 2, this.midZ = aU + EU / 2;
-        const XU = this.bounds;
-        for (let dU = 0; dU < XU.length; dU += 6) XU[dU] = XU[dU + 1] = XU[dU + 2] = 2147483647, XU[dU + 3] = XU[dU + 4] = XU[dU + 5] = -2147483648
+      Gn(CC, FC, zC, IC, wC) {
+        this.midX = CC + IC / 2, this.midY = FC + wC / 2, this.midZ = zC + IC / 2;
+        const cC = this.bounds;
+        for (let gC = 0; gC < cC.length; gC += 6) cC[gC] = cC[gC + 1] = cC[gC + 2] = 2147483647, cC[gC + 3] = cC[gC + 4] = cC[gC + 5] = -2147483648
       }
-      add(UU, pU, aU, EU) {
-        const cU = (UU >= this.midX ? 1 : 0) | (aU >= this.midY ? 2 : 0) | (EU >= this.midZ ? 4 : 0),
-          XU = this.bounds,
-          dU = 6 * cU;
-        XU[dU] = Math.min(XU[dU], UU), XU[dU + 1] = Math.min(XU[dU + 1], pU), XU[dU + 2] = Math.min(XU[dU + 2], EU), XU[dU + 3] = Math.max(XU[dU + 3], UU), XU[dU + 4] = Math.max(XU[dU + 4], aU), XU[dU + 5] = Math.max(XU[dU + 5], EU)
+      add(CC, FC, zC, IC) {
+        const wC = (CC >= this.midX ? 1 : 0) | (zC >= this.midY ? 2 : 0) | (IC >= this.midZ ? 4 : 0),
+          cC = this.bounds,
+          gC = 6 * wC;
+        cC[gC] = Math.min(cC[gC], CC), cC[gC + 1] = Math.min(cC[gC + 1], FC), cC[gC + 2] = Math.min(cC[gC + 2], IC), cC[gC + 3] = Math.max(cC[gC + 3], CC), cC[gC + 4] = Math.max(cC[gC + 4], zC), cC[gC + 5] = Math.max(cC[gC + 5], IC)
       }
-      finish(UU) {
-        const pU = this.bounds,
-          aU = this.next;
-        aU.fill(0);
-        let EU = 0;
-        for (let cU = 0; cU < pU.length; cU += 6) {
-          if (pU[cU] > pU[cU + 3]) continue;
-          const UU = pU[cU + 3] + 1 - pU[cU],
-            XU = pU[cU + 4] + 1 - pU[cU + 1],
-            dU = pU[cU + 5] + 1 - pU[cU + 2],
-            HU = 4 * EU;
-          aU[HU] = pU[cU] + UU / 2, aU[HU + 1] = pU[cU + 1] + XU / 2, aU[HU + 2] = pU[cU + 2] + dU / 2, aU[HU + 3] = Math.sqrt(UU * UU + XU * XU + dU * dU) / 2 + 8, EU++
+      finish(CC) {
+        const FC = this.bounds,
+          zC = this.next;
+        zC.fill(0);
+        let IC = 0;
+        for (let wC = 0; wC < FC.length; wC += 6) {
+          if (FC[wC] > FC[wC + 3]) continue;
+          const CC = FC[wC + 3] + 1 - FC[wC],
+            cC = FC[wC + 4] + 1 - FC[wC + 1],
+            gC = FC[wC + 5] + 1 - FC[wC + 2],
+            yC = 4 * IC;
+          zC[yC] = FC[wC] + CC / 2, zC[yC + 1] = FC[wC + 1] + cC / 2, zC[yC + 2] = FC[wC + 2] + gC / 2, zC[yC + 3] = Math.sqrt(CC * CC + cC * cC + gC * gC) / 2 + 8, IC++
         }
-        this.send(UU, EU)
+        this.send(CC, IC)
       }
-      clear(UU) {
-        this.next.fill(0), this.send(UU, 0)
+      clear(CC) {
+        this.next.fill(0), this.send(CC, 0)
       }
-      send(UU, pU) {
+      send(CC, FC) {
         const {
-          next: aU,
-          sent: EU
+          next: zC,
+          sent: IC
         } = this;
-        let cU = pU === this.Kx;
-        for (let XU = 0; cU && XU < aU.length; XU++) cU = aU[XU] === EU[XU];
-        cU || (EU.set(aU), this.Kx = pU, UU.setLavaLights(EU, pU))
+        let wC = FC === this.zD;
+        for (let cC = 0; wC && cC < zC.length; cC++) wC = zC[cC] === IC[cC];
+        wC || (IC.set(zC), this.zD = FC, CC.setLavaLights(IC, FC))
       }
     }
-    var bU = aU(66590);
-    const CU = 16,
-      rU = Math.sqrt(16 / 24),
-      TU = .05,
-      fU = [
+    var JC = zC(65926);
+    const fC = 16,
+      UC = Math.sqrt(16 / 24),
+      SC = .05,
+      PC = [
         [240, 110, 32],
         [232, 98, 26]
       ],
-      WU = {
+      WC = {
         power: [0, 0],
         lift: 0,
         spread: 0,
         count: 1,
-        blendMode: cU.e.Standard,
+        blendMode: wC.e.Standard,
         soft: !1
       },
-      qU = {
-        colours: fU,
+      VC = {
+        colours: PC,
         alpha: 1,
         size: [.08, .09],
         life: [2, 2],
-        ...WU,
+        ...WC,
         hold: .95
       },
-      lU = {
-        ...qU,
-        life: [rU, rU],
+      aC = {
+        ...VC,
+        life: [UC, UC],
         lift: -24,
         hold: .7
       };
 
-    function RU(UU) {
-      return Math.sqrt(2 * (UU / 4 - TU) / 24)
+    function HC(CC) {
+      return Math.sqrt(2 * (CC / 4 - SC) / 24)
     }
 
-    function FU(UU) {
-      if (0 === UU) return lU;
-      const pU = RU(UU) + .05;
+    function RC(CC) {
+      if (0 === CC) return aC;
+      const FC = HC(CC) + .05;
       return {
-        ...lU,
-        life: [pU, pU],
+        ...aC,
+        life: [FC, FC],
         hold: .9
       }
     }
 
-    function PU(UU) {
-      const pU = dU.l[UU];
-      return 0 !== UU && !pU.model && !pU.YA && !pU.transTex
+    function OC(CC) {
+      const FC = gC.h[CC];
+      return 0 !== CC && !FC.model && !FC.dn && !FC.transTex
     }
-    const IU = [(0, MU.h)(0, ...fU), (0, MU.h)(.35, [228, 92, 24], [220, 84, 22]), (0, MU.h)(.85, [206, 70, 18], [198, 64, 16]), (0, MU.h)(1, [196, 62, 16], [188, 56, 14])],
-      ZU = {
-        ...WU,
-        ramp: IU,
+    const bC = [(0, NC.g)(0, ...PC), (0, NC.g)(.35, [228, 92, 24], [220, 84, 22]), (0, NC.g)(.85, [206, 70, 18], [198, 64, 16]), (0, NC.g)(1, [196, 62, 16], [188, 56, 14])],
+      xC = {
+        ...WC,
+        ramp: bC,
         size: [.09, .12],
         life: [.8, 1.4],
         shrinkFrom: .82
       },
-      xU = [0, 0, 0];
-    var zU = function(UU) {
-      return UU[UU.Free = 0] = "Free", UU[UU.Hanging = 1] = "Hanging", UU[UU.Falling = 2] = "Falling", UU
-    }(zU || {});
+      ZC = [0, 0, 0];
+    var EC = function(CC) {
+      return CC[CC.Free = 0] = "Free", CC[CC.Hanging = 1] = "Hanging", CC[CC.Falling = 2] = "Falling", CC
+    }(EC || {});
 
-    function BU() {
+    function QC() {
       return {
-        xs: new Int32Array(CU),
-        ys: new Int32Array(CU),
-        zs: new Int32Array(CU),
-        ceilings: new Uint16Array(CU)
+        xs: new Int32Array(fC),
+        ys: new Int32Array(fC),
+        zs: new Int32Array(fC),
+        ceilings: new Uint16Array(fC)
       }
     }
-    class uU {
-      constructor(UU, pU) {
-        this.lava = UU, this.fluidColumn = pU, this.hang = new MU.f(qU, 4, xU), this.land = new MU.f(ZU, 4, xU), this.falls = Array.from({
+    class DC {
+      constructor(CC, FC) {
+        this.lava = CC, this.fluidColumn = FC, this.hang = new NC.e(VC, 4, ZC), this.land = new NC.e(xC, 4, ZC), this.falls = Array.from({
           length: 33
-        }, ((UU, pU) => new MU.f(FU(pU), 4, xU))), this.live = BU(), this.count = 0, this.next = BU(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+        }, ((CC, FC) => new NC.e(RC(FC), 4, ZC))), this.live = QC(), this.count = 0, this.next = QC(), this.seen = 0, this.budget = 0, this.drips = Array.from({
           length: 4
         }, (() => ({
-          phase: zU.Free,
+          phase: EC.Free,
           timer: 0,
           at: [0, 0, 0],
           drop: 0,
@@ -391,103 +391,103 @@ export const modules = {
       beginSweep() {
         this.seen = 0
       }
-      consider(UU, pU, aU, EU) {
-        let cU = aU;
-        for (; cU > aU - 2 + 1 && this.lava[UU.getBlockId(pU, cU - 1, EU)];) cU--;
-        const XU = cU - 1,
-          dU = UU.getBlockId(pU, XU, EU);
-        if (!(0, bU.g)(dU) || !this.dripsUnder(UU, pU, XU, EU)) return;
+      consider(CC, FC, zC, IC) {
+        let wC = zC;
+        for (; wC > zC - 2 + 1 && this.lava[CC.getBlockId(FC, wC - 1, IC)];) wC--;
+        const cC = wC - 1,
+          gC = CC.getBlockId(FC, cC, IC);
+        if (!(0, JC.d)(gC) || !this.dripsUnder(CC, FC, cC, IC)) return;
         this.seen++;
-        const HU = this.seen <= CU ? this.seen - 1 : Math.floor(Math.random() * this.seen);
-        if (HU < CU) {
-          const UU = this.next;
-          UU.xs[HU] = pU, UU.ys[HU] = XU, UU.zs[HU] = EU, UU.ceilings[HU] = dU
+        const yC = this.seen <= fC ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (yC < fC) {
+          const CC = this.next;
+          CC.xs[yC] = FC, CC.ys[yC] = cC, CC.zs[yC] = IC, CC.ceilings[yC] = gC
         }
       }
       endSweep() {
-        this.count = Math.min(this.seen, CU);
-        const UU = this.next;
-        this.next = this.live, this.live = UU
+        this.count = Math.min(this.seen, fC);
+        const CC = this.next;
+        this.next = this.live, this.live = CC
       }
-      update(UU, pU, aU) {
-        this.active > 0 && this.step(UU, pU, aU), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * pU, 1), this.budget >= 1 && this.active < 4 && this.start(UU, aU) && this.budget--) : this.budget = 0
+      update(CC, FC, zC) {
+        this.active > 0 && this.step(CC, FC, zC), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * FC, 1), this.budget >= 1 && this.active < 4 && this.start(CC, zC) && this.budget--) : this.budget = 0
       }
       reset() {
         this.count = 0, this.budget = 0;
-        for (const UU of this.drips) UU.phase = zU.Free;
+        for (const CC of this.drips) CC.phase = EC.Free;
         this.active = 0, this.hang.dispose(), this.land.dispose();
-        for (const UU of this.falls) UU.dispose()
+        for (const CC of this.falls) CC.dispose()
       }
-      dripsUnder(UU, pU, aU, EU) {
-        return 0 === UU.getBlockId(pU, aU - 1, EU) && UU.isBlockInLoadedChunk(pU, aU - 1, EU)
+      dripsUnder(CC, FC, zC, IC) {
+        return 0 === CC.getBlockId(FC, zC - 1, IC) && CC.isBlockInLoadedChunk(FC, zC - 1, IC)
       }
-      start(UU, pU) {
-        const aU = Math.floor(Math.random() * this.count),
-          EU = this.live,
-          cU = EU.xs[aU],
-          XU = EU.ys[aU],
-          HU = EU.zs[aU];
-        if (UU.getBlockId(cU, XU, HU) !== EU.ceilings[aU] || !this.lava[UU.getBlockId(cU, XU + 1, HU)] || !this.dripsUnder(UU, cU, XU, HU)) return !1;
-        const sU = this.drips.find((UU => UU.phase === zU.Free)),
-          hU = sU.at;
-        if (hU[0] = cU + .5 + .35 * (2 * Math.random() - 1), hU[1] = XU - TU, hU[2] = HU + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(UU, hU, pU)) return !1;
-        sU.phase = zU.Hanging, sU.timer = 2, sU.drop = 0, sU.speck = !1;
-        let DU = 0;
-        for (let vU = XU - 2; vU > XU - 1 - 8; vU--) {
-          const pU = UU.getBlockId(cU, vU, HU);
-          if (0 !== pU) {
-            if (dU.l[pU].YA) {
-              const aU = !PU(DU) && pU < this.fluidColumn.length && UU.drawsLoweredFluidTops() ? 15 & this.fluidColumn[pU] : 0;
-              sU.drop = Math.ceil((16 * (XU - vU - 1) + aU) / 4);
+      start(CC, FC) {
+        const zC = Math.floor(Math.random() * this.count),
+          IC = this.live,
+          wC = IC.xs[zC],
+          cC = IC.ys[zC],
+          yC = IC.zs[zC];
+        if (CC.getBlockId(wC, cC, yC) !== IC.ceilings[zC] || !this.lava[CC.getBlockId(wC, cC + 1, yC)] || !this.dripsUnder(CC, wC, cC, yC)) return !1;
+        const kC = this.drips.find((CC => CC.phase === EC.Free)),
+          GC = kC.at;
+        if (GC[0] = wC + .5 + .35 * (2 * Math.random() - 1), GC[1] = cC - SC, GC[2] = yC + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(CC, GC, FC)) return !1;
+        kC.phase = EC.Hanging, kC.timer = 2, kC.drop = 0, kC.speck = !1;
+        let vC = 0;
+        for (let pC = cC - 2; pC > cC - 1 - 8; pC--) {
+          const FC = CC.getBlockId(wC, pC, yC);
+          if (0 !== FC) {
+            if (gC.h[FC].dn) {
+              const zC = !OC(vC) && FC < this.fluidColumn.length && CC.drawsLoweredFluidTops() ? 15 & this.fluidColumn[FC] : 0;
+              kC.drop = Math.ceil((16 * (cC - pC - 1) + zC) / 4);
               break
             }
-            if (UU.isSolidToPlayerBlockId(pU)) {
-              sU.speck = (0, bU.g)(pU), sU.drop = 4 * (XU - vU - (sU.speck ? 1 : 0));
+            if (CC.isSolidToPlayerBlockId(FC)) {
+              kC.speck = (0, JC.d)(FC), kC.drop = 4 * (cC - pC - (kC.speck ? 1 : 0));
               break
             }
-            DU = pU
-          } else DU = pU
+            vC = FC
+          } else vC = FC
         }
         return this.active++, !0
       }
-      step(UU, pU, aU) {
-        for (const EU of this.drips) {
-          if (EU.phase === zU.Free) continue;
-          if (EU.timer -= pU, EU.timer > 0) continue;
-          if (EU.phase === zU.Hanging) {
-            this.falls[EU.drop].emit(UU, EU.at, aU) && (EU.phase = zU.Falling, EU.timer = EU.drop ? RU(EU.drop) + .05 : rU);
+      step(CC, FC, zC) {
+        for (const IC of this.drips) {
+          if (IC.phase === EC.Free) continue;
+          if (IC.timer -= FC, IC.timer > 0) continue;
+          if (IC.phase === EC.Hanging) {
+            this.falls[IC.drop].emit(CC, IC.at, zC) && (IC.phase = EC.Falling, IC.timer = IC.drop ? HC(IC.drop) + .05 : UC);
             continue
           }
-          const cU = this.at;
-          cU[0] = EU.at[0], cU[1] = EU.at[1] + TU - EU.drop / 4 + .03, cU[2] = EU.at[2], EU.speck && !this.land.emit(UU, cU, aU) || (EU.phase = zU.Free, this.active--)
+          const wC = this.at;
+          wC[0] = IC.at[0], wC[1] = IC.at[1] + SC - IC.drop / 4 + .03, wC[2] = IC.at[2], IC.speck && !this.land.emit(CC, wC, zC) || (IC.phase = EC.Free, this.active--)
         }
       }
     }
-    class YU {
+    class uC {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
-        this.marginMs = UU, this.dryMs = pU, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
+        this.marginMs = CC, this.dryMs = FC, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
       get isIn() {
         return this.in
       }
-      update(UU, pU, aU) {
-        if (UU === this.in) return !1;
-        if (this.in = UU, UU) {
-          const UU = aU - this.outSinceMs;
-          return this.fresh = Number.isNaN(UU) || UU >= this.dryMs - this.marginMs, this.inSinceMs = aU, !1
+      update(CC, FC, zC) {
+        if (CC === this.in) return !1;
+        if (this.in = CC, CC) {
+          const CC = zC - this.outSinceMs;
+          return this.fresh = Number.isNaN(CC) || CC >= this.dryMs - this.marginMs, this.inSinceMs = zC, !1
         }
-        const EU = aU - this.inSinceMs;
-        this.outSinceMs = aU;
-        const cU = this.marginMs;
-        return pU && EU >= 250 - cU && (this.fresh || EU >= 1500 - cU)
+        const IC = zC - this.inSinceMs;
+        this.outSinceMs = zC;
+        const wC = this.marginMs;
+        return FC && IC >= 250 - wC && (this.fresh || IC >= 1500 - wC)
       }
       reset() {
         this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
     }
-    class NU {
+    class qC {
       constructor() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
@@ -497,19 +497,19 @@ export const modules = {
       get busy() {
         return this.held || this.inSinceMs !== 1 / 0
       }
-      update(UU, pU, aU) {
-        return UU ? (this.outSinceMs = -1 / 0, this.redip && aU - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = aU), aU - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = aU), aU - this.outSinceMs >= (pU ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = aU), !1))
+      update(CC, FC, zC) {
+        return CC ? (this.outSinceMs = -1 / 0, this.redip && zC - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = zC), zC - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = zC), zC - this.outSinceMs >= (FC ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = zC), !1))
       }
-      lift(UU) {
-        this.reset(), this.redip = !0, this.dryFromMs = UU
+      lift(CC) {
+        this.reset(), this.redip = !0, this.dryFromMs = CC
       }
       reset() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
     }
-    class LU {
-      constructor(UU, pU) {
-        this.localPlayerId = UU, this.lava = pU, this.hold = new NU, this.surface = new YU(100, 800)
+    class dC {
+      constructor(CC, FC) {
+        this.localPlayerId = CC, this.lava = FC, this.hold = new qC, this.surface = new uC(100, 800)
       }
       get isInside() {
         return this.hold.isIn
@@ -517,298 +517,298 @@ export const modules = {
       get busy() {
         return this.hold.busy
       }
-      update(UU, pU) {
-        const aU = this.inLava(UU);
-        if (this.surface.update(aU, !0, pU) && this.hold.isIn) return this.hold.lift(pU), UU.setLavaMuffle(!1), !0;
-        const EU = !aU && this.hold.isIn && UU.isAlive(this.localPlayerId) && this.bodyInLava(UU);
-        return !!this.hold.update(aU, EU, pU) && (UU.setLavaMuffle(this.hold.isIn), !0)
+      update(CC, FC) {
+        const zC = this.inLava(CC);
+        if (this.surface.update(zC, !0, FC) && this.hold.isIn) return this.hold.lift(FC), CC.setLavaMuffle(!1), !0;
+        const IC = !zC && this.hold.isIn && CC.isAlive(this.localPlayerId) && this.bodyInLava(CC);
+        return !!this.hold.update(zC, IC, FC) && (CC.setLavaMuffle(this.hold.isIn), !0)
       }
-      reset(UU) {
-        this.hold.isIn && UU.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
+      reset(CC) {
+        this.hold.isIn && CC.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
       }
-      inLava(UU) {
-        const pU = UU.getCameraPosition(),
-          aU = Math.floor(pU[0]),
-          EU = Math.floor(pU[1]),
-          cU = Math.floor(pU[2]);
-        return !!(Number.isFinite(aU) && Number.isFinite(EU) && Number.isFinite(cU)) && (0 !== this.lava[UU.getBlockId(aU, EU, cU)] && UU.isAlive(this.localPlayerId))
+      inLava(CC) {
+        const FC = CC.getCameraPosition(),
+          zC = Math.floor(FC[0]),
+          IC = Math.floor(FC[1]),
+          wC = Math.floor(FC[2]);
+        return !!(Number.isFinite(zC) && Number.isFinite(IC) && Number.isFinite(wC)) && (0 !== this.lava[CC.getBlockId(zC, IC, wC)] && CC.isAlive(this.localPlayerId))
       }
-      bodyInLava(UU) {
-        const pU = UU.getPositionView(this.localPlayerId);
-        if (!pU) return !1;
-        const aU = Math.floor(pU[0]),
-          EU = Math.floor(pU[1]),
-          cU = Math.floor(pU[2]);
-        return 0 !== this.lava[UU.getBlockId(aU, EU, cU)] || 0 !== this.lava[UU.getBlockId(aU, EU + 1, cU)]
+      bodyInLava(CC) {
+        const FC = CC.getPositionView(this.localPlayerId);
+        if (!FC) return !1;
+        const zC = Math.floor(FC[0]),
+          IC = Math.floor(FC[1]),
+          wC = Math.floor(FC[2]);
+        return 0 !== this.lava[CC.getBlockId(zC, IC, wC)] || 0 !== this.lava[CC.getBlockId(zC, IC + 1, wC)]
       }
     }
-    var GU = aU(153),
-      SU = aU(951);
-    const iU = 20,
-      jU = 400,
-      eU = 17 / 7,
-      QU = 17 / 3,
-      tU = 64,
-      JU = Math.ceil(5) + 1,
-      yU = Math.ceil(2) + 1,
-      kU = JU * yU * JU;
+    var hC = zC(169),
+      TC = zC(990);
+    const BC = 20,
+      XC = 400,
+      mC = 17 / 7,
+      LC = 17 / 3,
+      lC = 64,
+      eC = Math.ceil(5) + 1,
+      sC = Math.ceil(2) + 1,
+      jC = eC * sC * eC;
 
-    function oU(UU, pU, aU, EU) {
-      const cU = pU - UU[0],
-        XU = gU(aU - UU[1]),
-        dU = EU - UU[2];
-      return cU * cU + XU * XU + dU * dU
+    function KC(CC, FC, zC, IC) {
+      const wC = FC - CC[0],
+        cC = YC(zC - CC[1]),
+        gC = IC - CC[2];
+      return wC * wC + cC * cC + gC * gC
     }
 
-    function gU(UU) {
-      const pU = Math.abs(UU);
-      return pU <= 3 ? pU : 3 + (pU - 3) * (UU > 0 ? QU : eU)
+    function YC(CC) {
+      const FC = Math.abs(CC);
+      return FC <= 3 ? FC : 3 + (FC - 3) * (CC > 0 ? LC : mC)
     }
-    const mU = new Uint8Array(65536);
-    for (const Yp of function(UU) {
-        return HU.filter((pU => pU.family === UU)).flatMap((UU => [UU.stillId, UU.sourceId, UU.fallingId, ...UU.flowingIds]))
-      }("lava")) mU[Yp] = 1;
-    class wU {
-      constructor(UU) {
-        this.ear = UU, this.cubes = new Int32Array(3 * kU).fill(2147483647), this.versions = new Float64Array(kU).fill(-1), this.readAt = new Float64Array(kU).fill(-1 / 0), this.counts = new Uint8Array(kU), this.tops = new Int8Array(kU * tU).fill(-1), this.ids = new Uint16Array(tU), this.heights = new Int32Array(tU), this.next = kU, this.roundMs = -1 / 0, this.hasReread = !1, this.bestSlot = -1, this.bestColumn = 0, this.bestSq = 0
+    const rC = new Uint8Array(65536);
+    for (const DF of function(CC) {
+        return yC.filter((FC => FC.family === CC)).flatMap((CC => [CC.stillId, CC.sourceId, CC.fallingId, ...CC.flowingIds]))
+      }("lava")) rC[DF] = 1;
+    class AC {
+      constructor(CC) {
+        this.ear = CC, this.cubes = new Int32Array(3 * jC).fill(2147483647), this.versions = new Float64Array(jC).fill(-1), this.readAt = new Float64Array(jC).fill(-1 / 0), this.counts = new Uint8Array(jC), this.tops = new Int8Array(jC * lC).fill(-1), this.ids = new Uint16Array(lC), this.heights = new Int32Array(lC), this.next = jC, this.roundMs = -1 / 0, this.hasReread = !1, this.bestSlot = -1, this.bestColumn = 0, this.bestSq = 0
       }
       beginSweep() {
         this.hasReread = !1
       }
-      step(UU, pU) {
-        if (this.next === kU) {
-          if (pU - this.roundMs < 500) return;
-          this.next = 0, this.roundMs = pU
+      step(CC, FC) {
+        if (this.next === jC) {
+          if (FC - this.roundMs < 500) return;
+          this.next = 0, this.roundMs = FC
         }
         const {
-          ear: aU
-        } = this, EU = Math.floor((aU[0] - iU) / 8), cU = Math.floor((aU[1] - 10 - 1) / 8), XU = Math.floor((aU[2] - iU) / 8);
-        for (let dU = 0; dU < 12 && this.next < kU; dU++) {
-          const aU = this.next++,
-            dU = EU + aU % JU,
-            HU = XU + Math.floor(aU / JU) % JU,
-            sU = cU + Math.floor(aU / (JU * JU));
-          if (this.cubeSq(dU, sU, HU) < jU && this.refresh(UU, dU, sU, HU, pU)) return
+          ear: zC
+        } = this, IC = Math.floor((zC[0] - BC) / 8), wC = Math.floor((zC[1] - 10 - 1) / 8), cC = Math.floor((zC[2] - BC) / 8);
+        for (let gC = 0; gC < 12 && this.next < jC; gC++) {
+          const zC = this.next++,
+            gC = IC + zC % eC,
+            yC = cC + Math.floor(zC / eC) % eC,
+            kC = wC + Math.floor(zC / (eC * eC));
+          if (this.cubeSq(gC, kC, yC) < XC && this.refresh(CC, gC, kC, yC, FC)) return
         }
       }
-      nearest(UU, pU, aU, EU, cU) {
-        for (let XU = 0; XU < 6; XU++) {
-          this.bestSlot = -1, this.bestSq = pU;
-          let XU = -1,
-            dU = pU;
-          for (let UU = 0; UU < kU; UU++) {
-            const pU = 0 === this.counts[UU] ? 1 / 0 : this.slotSq(UU);
-            pU < dU && (dU = pU, XU = UU)
+      nearest(CC, FC, zC, IC, wC) {
+        for (let cC = 0; cC < 6; cC++) {
+          this.bestSlot = -1, this.bestSq = FC;
+          let cC = -1,
+            gC = FC;
+          for (let CC = 0; CC < jC; CC++) {
+            const FC = 0 === this.counts[CC] ? 1 / 0 : this.slotSq(CC);
+            FC < gC && (gC = FC, cC = CC)
           }
-          if (XU < 0) return pU;
-          this.searchCube(XU, aU, EU);
-          for (let UU = 0; UU < kU; UU++) UU !== XU && 0 !== this.counts[UU] && this.slotSq(UU) < this.bestSq && this.searchCube(UU, aU, EU);
-          const HU = this.bestSlot;
-          if (HU < 0) return pU;
-          const sU = HU * tU + this.bestColumn,
-            hU = 8 * this.cubes[3 * HU] + this.bestColumn % 8,
-            DU = 8 * this.cubes[3 * HU + 1] + this.tops[sU],
-            vU = 8 * this.cubes[3 * HU + 2] + Math.floor(this.bestColumn / 8);
-          if (cU.id = UU.getBlockId(hU, DU, vU), 0 !== mU[cU.id] && 0 === UU.getBlockId(hU, DU + 1, vU)) return cU.cell[0] = hU, cU.cell[1] = DU, cU.cell[2] = vU, this.bestSq;
-          this.markUnread(HU), this.hasReread ? (this.tops[sU] = -1, this.counts[HU]--) : (this.hasReread = !0, this.refresh(UU, this.cubes[3 * HU], this.cubes[3 * HU + 1], this.cubes[3 * HU + 2], performance.now()))
+          if (cC < 0) return FC;
+          this.searchCube(cC, zC, IC);
+          for (let CC = 0; CC < jC; CC++) CC !== cC && 0 !== this.counts[CC] && this.slotSq(CC) < this.bestSq && this.searchCube(CC, zC, IC);
+          const yC = this.bestSlot;
+          if (yC < 0) return FC;
+          const kC = yC * lC + this.bestColumn,
+            GC = 8 * this.cubes[3 * yC] + this.bestColumn % 8,
+            vC = 8 * this.cubes[3 * yC + 1] + this.tops[kC],
+            pC = 8 * this.cubes[3 * yC + 2] + Math.floor(this.bestColumn / 8);
+          if (wC.id = CC.getBlockId(GC, vC, pC), 0 !== rC[wC.id] && 0 === CC.getBlockId(GC, vC + 1, pC)) return wC.cell[0] = GC, wC.cell[1] = vC, wC.cell[2] = pC, this.bestSq;
+          this.markUnread(yC), this.hasReread ? (this.tops[kC] = -1, this.counts[yC]--) : (this.hasReread = !0, this.refresh(CC, this.cubes[3 * yC], this.cubes[3 * yC + 1], this.cubes[3 * yC + 2], performance.now()))
         }
-        return pU
+        return FC
       }
       reset() {
-        this.roundMs !== -1 / 0 && (this.versions.fill(-1), this.readAt.fill(-1 / 0), this.counts.fill(0), this.next = kU, this.roundMs = -1 / 0)
+        this.roundMs !== -1 / 0 && (this.versions.fill(-1), this.readAt.fill(-1 / 0), this.counts.fill(0), this.next = jC, this.roundMs = -1 / 0)
       }
-      searchCube(UU, pU, aU) {
-        const EU = 8 * this.cubes[3 * UU],
-          cU = 8 * this.cubes[3 * UU + 1],
-          XU = 8 * this.cubes[3 * UU + 2];
-        for (let dU = 0; dU < tU; dU++) {
-          const HU = this.tops[UU * tU + dU];
-          if (HU < 0) continue;
-          const sU = EU + dU % 8,
-            hU = cU + HU,
-            DU = XU + Math.floor(dU / 8),
-            vU = oU(this.ear, sU + .5, hU + 1, DU + .5);
-          vU < this.bestSq && (sU + .5 - pU[0]) ** 2 + (hU + 1 - pU[1]) ** 2 + (DU + .5 - pU[2]) ** 2 >= aU * aU && (this.bestSq = vU, this.bestSlot = UU, this.bestColumn = dU)
+      searchCube(CC, FC, zC) {
+        const IC = 8 * this.cubes[3 * CC],
+          wC = 8 * this.cubes[3 * CC + 1],
+          cC = 8 * this.cubes[3 * CC + 2];
+        for (let gC = 0; gC < lC; gC++) {
+          const yC = this.tops[CC * lC + gC];
+          if (yC < 0) continue;
+          const kC = IC + gC % 8,
+            GC = wC + yC,
+            vC = cC + Math.floor(gC / 8),
+            pC = KC(this.ear, kC + .5, GC + 1, vC + .5);
+          pC < this.bestSq && (kC + .5 - FC[0]) ** 2 + (GC + 1 - FC[1]) ** 2 + (vC + .5 - FC[2]) ** 2 >= zC * zC && (this.bestSq = pC, this.bestSlot = CC, this.bestColumn = gC)
         }
       }
-      refresh(UU, pU, aU, EU, cU) {
-        var XU;
-        const dU = GU.e.mod(pU, JU) + JU * (GU.e.mod(EU, JU) + JU * GU.e.mod(aU, yU)),
-          HU = this.cubes[3 * dU] === pU && this.cubes[3 * dU + 1] === aU && this.cubes[3 * dU + 2] === EU,
-          sU = SU.f.vA / 8,
-          hU = Math.floor(pU / sU),
-          DU = Math.floor(aU / sU),
-          vU = Math.floor(EU / sU),
-          AU = UU.getChunkVersion(hU, DU, vU);
-        if (null === AU) return this.counts[dU] = 0, this.markUnread(dU), !1;
-        const nU = GU.e.mod(aU, sU) === sU - 1 ? AU + (null !== (XU = UU.getChunkVersion(hU, DU + 1, vU)) && void 0 !== XU ? XU : 0) : AU;
-        if (HU && (this.versions[dU] === nU || cU - this.readAt[dU] < 5e3)) return !1;
-        this.cubes[3 * dU] = pU, this.cubes[3 * dU + 1] = aU, this.cubes[3 * dU + 2] = EU, this.versions[dU] = nU, this.readAt[dU] = cU;
-        const MU = 8 * pU,
-          KU = 8 * aU,
-          VU = 8 * EU,
+      refresh(CC, FC, zC, IC, wC) {
+        var cC;
+        const gC = hC.e.mod(FC, eC) + eC * (hC.e.mod(IC, eC) + eC * hC.e.mod(zC, sC)),
+          yC = this.cubes[3 * gC] === FC && this.cubes[3 * gC + 1] === zC && this.cubes[3 * gC + 2] === IC,
+          kC = TC.j.yn / 8,
+          GC = Math.floor(FC / kC),
+          vC = Math.floor(zC / kC),
+          pC = Math.floor(IC / kC),
+          nC = CC.getChunkVersion(GC, vC, pC);
+        if (null === nC) return this.counts[gC] = 0, this.markUnread(gC), !1;
+        const MC = hC.e.mod(zC, kC) === kC - 1 ? nC + (null !== (cC = CC.getChunkVersion(GC, vC + 1, pC)) && void 0 !== cC ? cC : 0) : nC;
+        if (yC && (this.versions[gC] === MC || wC - this.readAt[gC] < 5e3)) return !1;
+        this.cubes[3 * gC] = FC, this.cubes[3 * gC + 1] = zC, this.cubes[3 * gC + 2] = IC, this.versions[gC] = MC, this.readAt[gC] = wC;
+        const NC = 8 * FC,
+          iC = 8 * zC,
+          tC = 8 * IC,
           {
-            ids: bU,
-            heights: CU,
-            tops: rU
+            ids: JC,
+            heights: fC,
+            tops: UC
           } = this;
-        UU.readColumnTops(MU, VU, MU + 8, VU + 8, KU, KU + 8, mU, bU, CU);
-        let TU = 0;
-        for (let fU = 0; fU < tU; fU++) {
-          let pU = -1;
-          if (0 !== bU[fU]) {
-            const aU = MU + fU % 8,
-              EU = CU[fU],
-              cU = VU + Math.floor(fU / 8);
-            UU.isBlockInLoadedChunk(aU, EU + 1, cU) && 0 === UU.getBlockId(aU, EU + 1, cU) && (pU = EU - KU, TU++)
+        CC.readColumnTops(NC, tC, NC + 8, tC + 8, iC, iC + 8, rC, JC, fC);
+        let SC = 0;
+        for (let PC = 0; PC < lC; PC++) {
+          let FC = -1;
+          if (0 !== JC[PC]) {
+            const zC = NC + PC % 8,
+              IC = fC[PC],
+              wC = tC + Math.floor(PC / 8);
+            CC.isBlockInLoadedChunk(zC, IC + 1, wC) && 0 === CC.getBlockId(zC, IC + 1, wC) && (FC = IC - iC, SC++)
           }
-          rU[dU * tU + fU] = pU
+          UC[gC * lC + PC] = FC
         }
-        return this.counts[dU] = TU, !0
+        return this.counts[gC] = SC, !0
       }
-      markUnread(UU) {
-        this.versions[UU] = -1, this.readAt[UU] = -1 / 0
+      markUnread(CC) {
+        this.versions[CC] = -1, this.readAt[CC] = -1 / 0
       }
-      slotSq(UU) {
-        return this.cubeSq(this.cubes[3 * UU], this.cubes[3 * UU + 1], this.cubes[3 * UU + 2])
+      slotSq(CC) {
+        return this.cubeSq(this.cubes[3 * CC], this.cubes[3 * CC + 1], this.cubes[3 * CC + 2])
       }
-      cubeSq(UU, pU, aU) {
+      cubeSq(CC, FC, zC) {
         const {
-          ear: EU
+          ear: IC
         } = this;
-        return oU(EU, GU.e.clamp(EU[0], 8 * UU + .5, 8 * (UU + 1) - .5), GU.e.clamp(EU[1], 8 * pU + 1, 8 * (pU + 1)), GU.e.clamp(EU[2], 8 * aU + .5, 8 * (aU + 1) - .5))
+        return KC(IC, hC.e.clamp(IC[0], 8 * CC + .5, 8 * (CC + 1) - .5), hC.e.clamp(IC[1], 8 * FC + 1, 8 * (FC + 1)), hC.e.clamp(IC[2], 8 * zC + .5, 8 * (zC + 1) - .5))
       }
     }
-    var OU = aU(14390);
-    const Up = [.5, .75],
-      pp = [.9, 1.1],
-      ap = SU.f.QM * SU.f.playerEyeToHeightRatio;
-    class Ep {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xp;
-        this.localPlayerId = UU, this.ambientLoops = pU, this.loops = [null, null], this.levels = [0, 0], this.quietAt = [1 / 0, 1 / 0], this.placed = [
+    var oC = zC(14459);
+    const CF = [.5, .75],
+      FF = [.9, 1.1],
+      zF = TC.j.rN * TC.j.playerEyeToHeightRatio;
+    class IF {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cF;
+        this.localPlayerId = CC, this.ambientLoops = FC, this.loops = [null, null], this.levels = [0, 0], this.quietAt = [1 / 0, 1 / 0], this.placed = [
           [0, 0, 0],
           [0, 0, 0]
-        ], this.ear = [0, 0, 0], this.far = new wU(this.ear), this.nearest = [0, 0, 0], this.nearestSq = jU, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.found = {
+        ], this.ear = [0, 0, 0], this.far = new AC(this.ear), this.nearest = [0, 0, 0], this.nearestSq = XC, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.found = {
           cell: [0, 0, 0],
           id: 0
         }, this.popAt = [0, 0, 0], this.popSettings = {
-          vp: this.popAt,
+          iF: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0
       }
-      readAhead(UU, pU) {
-        this.loopsOn && this.far.step(UU, pU)
+      readAhead(CC, FC) {
+        this.loopsOn && this.far.step(CC, FC)
       }
-      beginSweep(UU) {
-        hp(this.ear, UU[0], UU[1] + ap, UU[2]), this.far.beginSweep(), this.nearestSq = jU, this.loopsOn = this.ambientLoops()
+      beginSweep(CC) {
+        GF(this.ear, CC[0], CC[1] + zF, CC[2]), this.far.beginSweep(), this.nearestSq = XC, this.loopsOn = this.ambientLoops()
       }
-      offer(UU, pU, aU, EU) {
+      offer(CC, FC, zC, IC) {
         if (!this.loopsOn) return;
-        const cU = oU(this.ear, UU + .5, pU + 1, aU + .5);
-        cU < this.nearestSq && (this.nearestSq = cU, hp(this.nearestCell, UU, pU, aU), sp(this.nearest, this.nearestCell), this.nearestId = EU)
+        const wC = KC(this.ear, CC + .5, FC + 1, zC + .5);
+        wC < this.nearestSq && (this.nearestSq = wC, GF(this.nearestCell, CC, FC, zC), kF(this.nearest, this.nearestCell), this.nearestId = IC)
       }
-      endSweep(UU, pU, aU, EU) {
-        const cU = this.loopsOn ? this.far.nearest(UU, this.nearestSq, this.ear, 0, this.found) : this.nearestSq;
-        cU < this.nearestSq && (this.nearestSq = cU, Hp(this.nearestCell, this.found.cell), sp(this.nearest, this.nearestCell), this.nearestId = this.found.id);
-        const XU = this.nearestSq < jU;
-        if (!this.loopsOn || !XU && !EU) return this.quieten(0), void this.quieten(1);
-        XU || (hp(this.nearest, this.ear[0], this.ear[1] - ap, this.ear[2]), this.nearestId = -1), this.loops[1] && dp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < dp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), this.quietAt.reverse(), Hp(this.secondCell, this.firstCell), this.secondId = this.firstId, Hp(this.second, this.placed[1])), this.place(UU, 0, this.nearest, EU ? .5 : 0), Hp(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(UU, pU, aU) ? this.place(UU, 1, this.second) : this.quieten(1)
+      endSweep(CC, FC, zC, IC) {
+        const wC = this.loopsOn ? this.far.nearest(CC, this.nearestSq, this.ear, 0, this.found) : this.nearestSq;
+        wC < this.nearestSq && (this.nearestSq = wC, yF(this.nearestCell, this.found.cell), kF(this.nearest, this.nearestCell), this.nearestId = this.found.id);
+        const cC = this.nearestSq < XC;
+        if (!this.loopsOn || !cC && !IC) return this.quieten(0), void this.quieten(1);
+        cC || (GF(this.nearest, this.ear[0], this.ear[1] - zF, this.ear[2]), this.nearestId = -1), this.loops[1] && gF(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < gF(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), this.quietAt.reverse(), yF(this.secondCell, this.firstCell), this.secondId = this.firstId, yF(this.second, this.placed[1])), this.place(CC, 0, this.nearest, IC ? .5 : 0), yF(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(CC, FC, zC) ? this.place(CC, 1, this.second) : this.quieten(1)
       }
-      pop(UU, pU) {
-        var aU;
-        if (dp(pU[0], pU[1], pU[2], this.ear) > 36) return;
-        const EU = (0, OU.e)("lavaPop");
-        EU && (Hp(this.popAt, pU), null === (aU = UU.playSound(this.localPlayerId, EU, Dp(Up), Dp(pp), this.popSettings)) || void 0 === aU || aU.setPannerAttr(cp))
+      pop(CC, FC) {
+        var zC;
+        if (gF(FC[0], FC[1], FC[2], this.ear) > 36) return;
+        const IC = (0, oC.c)("lavaPop");
+        IC && (yF(this.popAt, FC), null === (zC = CC.playSound(this.localPlayerId, IC, vF(CF), vF(FF), this.popSettings)) || void 0 === zC || zC.setPannerAttr(wF))
       }
-      loopAt(UU) {
-        return this.loops[UU] ? this.placed[UU] : null
+      loopAt(CC) {
+        return this.loops[CC] ? this.placed[CC] : null
       }
       stop() {
         this.stopLoop(0), this.stopLoop(1), this.far.reset()
       }
-      pickSecond(UU, pU, aU) {
+      pickSecond(CC, FC, zC) {
         let {
-          xs: EU,
-          ys: cU,
-          zs: XU,
-          blockIds: dU
-        } = pU, HU = -1, sU = jU;
-        for (let bU = 0; bU < aU; bU++) {
-          const UU = EU[bU] + .5,
-            pU = cU[bU] + 1,
-            aU = XU[bU] + .5;
-          if (dp(UU, pU, aU, this.nearest) < 25) continue;
-          const dU = oU(this.ear, UU, pU, aU);
-          dU < sU && (sU = dU, HU = bU)
+          xs: IC,
+          ys: wC,
+          zs: cC,
+          blockIds: gC
+        } = FC, yC = -1, kC = XC;
+        for (let JC = 0; JC < zC; JC++) {
+          const CC = IC[JC] + .5,
+            FC = wC[JC] + 1,
+            zC = cC[JC] + .5;
+          if (gF(CC, FC, zC, this.nearest) < 25) continue;
+          const gC = KC(this.ear, CC, FC, zC);
+          gC < kC && (kC = gC, yC = JC)
         }
-        const hU = this.far.nearest(UU, sU, this.nearest, 5, this.found),
-          DU = hU < sU;
-        sU = hU;
-        const [vU, AU, nU] = this.secondCell, [MU, KU, VU] = this.second;
-        if (this.loops[1] && UU.getBlockId(vU, AU, nU) === this.secondId && 0 === UU.getBlockId(vU, AU + 1, nU) && dp(MU, KU, VU, this.nearest) >= 25 && Math.sqrt(oU(this.ear, MU, KU, VU)) < Math.min(iU, Math.sqrt(sU) + 2)) return !0;
-        if (DU) Hp(this.secondCell, this.found.cell), this.secondId = this.found.id;
+        const GC = this.far.nearest(CC, kC, this.nearest, 5, this.found),
+          vC = GC < kC;
+        kC = GC;
+        const [pC, nC, MC] = this.secondCell, [NC, iC, tC] = this.second;
+        if (this.loops[1] && CC.getBlockId(pC, nC, MC) === this.secondId && 0 === CC.getBlockId(pC, nC + 1, MC) && gF(NC, iC, tC, this.nearest) >= 25 && Math.sqrt(KC(this.ear, NC, iC, tC)) < Math.min(BC, Math.sqrt(kC) + 2)) return !0;
+        if (vC) yF(this.secondCell, this.found.cell), this.secondId = this.found.id;
         else {
-          if (!(HU >= 0)) return !1;
-          hp(this.secondCell, EU[HU], cU[HU], XU[HU]), this.secondId = dU[HU]
+          if (!(yC >= 0)) return !1;
+          GF(this.secondCell, IC[yC], wC[yC], cC[yC]), this.secondId = gC[yC]
         }
-        return sp(this.second, this.secondCell), !0
+        return kF(this.second, this.secondCell), !0
       }
-      place(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const cU = Math.sqrt(oU(this.ear, aU[0], aU[1], aU[2])),
-          XU = Math.max(EU, .5 * Math.max(0, 1 - cU / iU) ** 1.5);
-        Hp(this.placed[pU], aU), this.quietAt[pU] = 1 / 0;
-        let dU = this.loops[pU];
-        var HU;
-        (dU || (dU = this.loops[pU] = UU.playSound(this.localPlayerId, "lavaNear", 0, 1, void 0, !0), this.levels[pU] = 0), Math.abs(XU - this.levels[pU]) > .002) && (this.levels[pU] = XU, null === (HU = dU) || void 0 === HU || HU.fadeRelativeVolume(XU, 550))
+      place(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const wC = Math.sqrt(KC(this.ear, zC[0], zC[1], zC[2])),
+          cC = Math.max(IC, .5 * Math.max(0, 1 - wC / BC) ** 1.5);
+        yF(this.placed[FC], zC), this.quietAt[FC] = 1 / 0;
+        let gC = this.loops[FC];
+        var yC;
+        (gC || (gC = this.loops[FC] = CC.playSound(this.localPlayerId, "lavaNear", 0, 1, void 0, !0), this.levels[FC] = 0), Math.abs(cC - this.levels[FC]) > .002) && (this.levels[FC] = cC, null === (yC = gC) || void 0 === yC || yC.fadeRelativeVolume(cC, 550))
       }
-      quieten(UU) {
-        const pU = this.loops[UU];
-        if (!pU) return;
-        const aU = performance.now();
-        this.quietAt[UU] === 1 / 0 ? (this.quietAt[UU] = aU, this.levels[UU] = 0, pU.fadeRelativeVolume(0, 550)) : aU - this.quietAt[UU] >= 550 && this.stopLoop(UU)
+      quieten(CC) {
+        const FC = this.loops[CC];
+        if (!FC) return;
+        const zC = performance.now();
+        this.quietAt[CC] === 1 / 0 ? (this.quietAt[CC] = zC, this.levels[CC] = 0, FC.fadeRelativeVolume(0, 550)) : zC - this.quietAt[CC] >= 550 && this.stopLoop(CC)
       }
-      stopLoop(UU) {
-        var pU;
-        null === (pU = this.loops[UU]) || void 0 === pU || pU.stop(), this.loops[UU] = null, this.levels[UU] = 0, this.quietAt[UU] = 1 / 0
+      stopLoop(CC) {
+        var FC;
+        null === (FC = this.loops[CC]) || void 0 === FC || FC.stop(), this.loops[CC] = null, this.levels[CC] = 0, this.quietAt[CC] = 1 / 0
       }
     }
-    const cp = {
+    const wF = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function Xp() {
+    function cF() {
       return !0
     }
 
-    function dp(UU, pU, aU, EU) {
-      return (UU - EU[0]) ** 2 + (pU - EU[1]) ** 2 + (aU - EU[2]) ** 2
+    function gF(CC, FC, zC, IC) {
+      return (CC - IC[0]) ** 2 + (FC - IC[1]) ** 2 + (zC - IC[2]) ** 2
     }
 
-    function Hp(UU, pU) {
-      UU[0] = pU[0], UU[1] = pU[1], UU[2] = pU[2]
+    function yF(CC, FC) {
+      CC[0] = FC[0], CC[1] = FC[1], CC[2] = FC[2]
     }
 
-    function sp(UU, pU) {
-      hp(UU, pU[0] + .5, pU[1] + 1, pU[2] + .5)
+    function kF(CC, FC) {
+      GF(CC, FC[0] + .5, FC[1] + 1, FC[2] + .5)
     }
 
-    function hp(UU, pU, aU, EU) {
-      UU[0] = pU, UU[1] = aU, UU[2] = EU
+    function GF(CC, FC, zC, IC) {
+      CC[0] = FC, CC[1] = zC, CC[2] = IC
     }
 
-    function Dp(UU) {
-      let [pU, aU] = UU;
-      return pU + Math.random() * (aU - pU)
+    function vF(CC) {
+      let [FC, zC] = CC;
+      return FC + Math.random() * (zC - FC)
     }
-    const vp = 17,
-      Ap = Math.ceil(4.25),
-      np = 64,
-      Mp = 6 - .3 * Math.SQRT2,
-      Kp = {
+    const pF = 17,
+      nF = Math.ceil(4.25),
+      MF = 64,
+      NF = 6 - .3 * Math.SQRT2,
+      iF = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -820,10 +820,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: cU.e.Add,
+        blendMode: wC.e.Add,
         soft: !1
       },
-      Vp = {
+      tF = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -835,10 +835,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: cU.e.Add,
+        blendMode: wC.e.Add,
         soft: !1
       },
-      bp = {
+      JF = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -850,48 +850,48 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: cU.e.Standard,
+        blendMode: wC.e.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      Cp = {
-        ...bp,
+      fF = {
+        ...JF,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      rp = [.45, 0, .45],
-      Tp = [.04, 0, .04],
-      fp = [.08, 0, .08],
-      Wp = [.35, 0, .35];
+      UF = [.45, 0, .45],
+      SF = [.04, 0, .04],
+      PF = [.08, 0, .08],
+      WF = [.35, 0, .35];
 
-    function qp(UU, pU) {
-      return Math.ceil((pU * UU.life[1] + 1) * UU.count)
+    function VF(CC, FC) {
+      return Math.ceil((FC * CC.life[1] + 1) * CC.count)
     }
-    const lp = qp(Kp, 4),
-      Rp = qp(Vp, .5),
-      Fp = qp(bp, .5),
-      Pp = qp(Cp, .6);
+    const aF = VF(iF, 4),
+      HF = VF(tF, .5),
+      RF = VF(JF, .5),
+      OF = VF(fF, .6);
 
-    function Ip(UU, pU, aU, EU, cU, XU, dU) {
-      UU.xs[pU] = aU, UU.ys[pU] = EU, UU.zs[pU] = cU, UU.blockIds[pU] = XU, UU.surfaceYs[pU] = dU
+    function bF(CC, FC, zC, IC, wC, cC, gC) {
+      CC.xs[FC] = zC, CC.ys[FC] = IC, CC.zs[FC] = wC, CC.blockIds[FC] = cC, CC.surfaceYs[FC] = gC
     }
 
-    function Zp() {
+    function xF() {
       return {
-        xs: new Int32Array(np),
-        ys: new Int32Array(np),
-        zs: new Int32Array(np),
-        blockIds: new Uint16Array(np),
-        surfaceYs: new Float32Array(np)
+        xs: new Int32Array(MF),
+        ys: new Int32Array(MF),
+        zs: new Int32Array(MF),
+        blockIds: new Uint16Array(MF),
+        surfaceYs: new Float32Array(MF)
       }
     }
-    class xp {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = UU, this.sounds = pU, this.lava = mU, this.fluidColumn = AU(), this.embers = new MU.f(Kp, lp, rp), this.pops = new MU.f(Vp, Rp, Tp), this.popSmoke = new MU.f(bp, Fp, fp), this.smoke = new MU.f(Cp, Pp, Wp), this.drips = new uU(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = Zp(), this.count = 0, this.next = Zp(), this.seen = 0, this.nearLive = Zp(), this.nearCount = 0, this.nearNext = Zp(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Ap * vp), this.heights = new Int32Array(Ap * vp), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new VU, this.eye = pU ? new LU(UU, this.lava) : null
+    class ZF {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = CC, this.sounds = FC, this.lava = rC, this.fluidColumn = nC(), this.embers = new NC.e(iF, aF, UF), this.pops = new NC.e(tF, HF, SF), this.popSmoke = new NC.e(JF, RF, PF), this.smoke = new NC.e(fF, OF, WF), this.drips = new DC(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = xF(), this.count = 0, this.next = xF(), this.seen = 0, this.nearLive = xF(), this.nearCount = 0, this.nearNext = xF(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(nF * pF), this.heights = new Int32Array(nF * pF), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new tC, this.eye = FC ? new dC(CC, this.lava) : null
       }
       get sourceCount() {
         return this.count
@@ -899,135 +899,135 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(UU, pU) {
+      onAfterRender(CC, FC) {
         this.frame++;
-        const aU = UU.particlesEnabled();
-        if (!aU && !this.sounds) return void this.reset(UU);
-        const EU = this.eye;
-        EU && (this.lavaNear || EU.busy) && EU.update(UU, performance.now()) && (this.lastSweepMs = -1 / 0);
-        const cU = aU && this.drawsParticles;
-        if (this.dripping && !cU && this.drips.reset(), this.dripping = cU, this.band < 4) {
-          var XU;
-          if (this.sweepBand(UU), pU >= 50) null === (XU = this.sounds) || void 0 === XU || XU.readAhead(UU, performance.now())
+        const zC = CC.particlesEnabled();
+        if (!zC && !this.sounds) return void this.reset(CC);
+        const IC = this.eye;
+        IC && (this.lavaNear || IC.busy) && IC.update(CC, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const wC = zC && this.drawsParticles;
+        if (this.dripping && !wC && this.drips.reset(), this.dripping = wC, this.band < 4) {
+          var cC;
+          if (this.sweepBand(CC), FC >= 50) null === (cC = this.sounds) || void 0 === cC || cC.readAhead(CC, performance.now())
         } else {
-          const pU = performance.now();
-          if (pU - this.lastSweepMs >= 500) {
-            const aU = UU.getPositionView(this.localPlayerId);
-            if (!aU) return void this.reset(UU);
-            this.lastSweepMs = pU, this.startSweep(aU), this.sweepBand(UU)
+          const FC = performance.now();
+          if (FC - this.lastSweepMs >= 500) {
+            const zC = CC.getPositionView(this.localPlayerId);
+            if (!zC) return void this.reset(CC);
+            this.lastSweepMs = FC, this.startSweep(zC), this.sweepBand(CC)
           } else {
-            var dU;
-            null === (dU = this.sounds) || void 0 === dU || dU.readAhead(UU, pU)
+            var gC;
+            null === (gC = this.sounds) || void 0 === gC || gC.readAhead(CC, FC)
           }
         }
-        const HU = Math.min(pU, 250) / 1e3;
-        this.emit(UU, HU, aU), cU && this.drips.update(UU, HU, this.frame)
+        const yC = Math.min(FC, 250) / 1e3;
+        this.emit(CC, yC, zC), wC && this.drips.update(CC, yC, this.frame)
       }
-      dispose(UU) {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(UU)
+      dispose(CC) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(CC)
       }
-      reset(UU) {
-        var pU, aU;
-        this.lights.clear(UU), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (pU = this.eye) || void 0 === pU || pU.reset(UU), null === (aU = this.sounds) || void 0 === aU || aU.stop()
+      reset(CC) {
+        var FC, zC;
+        this.lights.clear(CC), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (FC = this.eye) || void 0 === FC || FC.reset(CC), null === (zC = this.sounds) || void 0 === zC || zC.stop()
       }
-      startSweep(UU) {
-        var pU;
-        this.x0 = Math.floor(UU[0]) - 8, this.y0 = Math.floor(UU[1]) - 5, this.z0 = Math.floor(UU[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = UU[0], this.ear[1] = UU[1] + ap, this.ear[2] = UU[2], this.feetY = UU[1], this.band = 0, this.lights.nA(this.x0, this.y0, this.z0, vp, 9), this.drips.beginSweep(), null === (pU = this.sounds) || void 0 === pU || pU.beginSweep(UU)
+      startSweep(CC) {
+        var FC;
+        this.x0 = Math.floor(CC[0]) - 8, this.y0 = Math.floor(CC[1]) - 5, this.z0 = Math.floor(CC[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = CC[0], this.ear[1] = CC[1] + zF, this.ear[2] = CC[2], this.feetY = CC[1], this.band = 0, this.lights.Gn(this.x0, this.y0, this.z0, pF, 9), this.drips.beginSweep(), null === (FC = this.sounds) || void 0 === FC || FC.beginSweep(CC)
       }
-      sweepBand(UU) {
+      sweepBand(CC) {
         const {
-          ids: pU,
-          heights: aU,
-          next: EU,
-          nearNext: cU,
-          ear: XU,
-          x0: dU,
-          y0: HU
-        } = this, sU = this.z0 + this.band * Ap, hU = Math.min(sU + Ap, this.z0 + vp), DU = (hU - sU) * vp;
-        UU.readColumnTops(dU, sU, dU + vp, hU, HU, HU + 9, this.lava, pU, aU);
-        const vU = UU.drawsLoweredFluidTops();
-        for (let VU = 0; VU < DU; VU++) {
-          var AU;
-          const hU = pU[VU];
-          if (0 === hU) continue;
+          ids: FC,
+          heights: zC,
+          next: IC,
+          nearNext: wC,
+          ear: cC,
+          x0: gC,
+          y0: yC
+        } = this, kC = this.z0 + this.band * nF, GC = Math.min(kC + nF, this.z0 + pF), vC = (GC - kC) * pF;
+        CC.readColumnTops(gC, kC, gC + pF, GC, yC, yC + 9, this.lava, FC, zC);
+        const pC = CC.drawsLoweredFluidTops();
+        for (let tC = 0; tC < vC; tC++) {
+          var nC;
+          const GC = FC[tC];
+          if (0 === GC) continue;
           this.lavaSeen = !0;
-          const DU = dU + VU % vp,
-            nU = aU[VU],
-            MU = sU + Math.floor(VU / vp);
-          if (this.lights.add(DU, HU, nU, MU), this.dripping && this.drips.consider(UU, DU, nU, MU), !UU.isBlockInLoadedChunk(DU, nU + 1, MU) || 0 !== UU.getBlockId(DU, nU + 1, MU)) continue;
-          null === (AU = this.sounds) || void 0 === AU || AU.offer(DU, nU, MU, hU), this.seen++;
-          const KU = this.seen <= np ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            bU = nU + 1 - (vU ? (15 & this.fluidColumn[hU]) / 16 : 0);
-          KU < np && Ip(EU, KU, DU, nU, MU, hU, bU);
-          const CU = DU + .5 - XU[0],
-            rU = MU + .5 - XU[2],
-            TU = Math.max(Math.abs(bU - XU[1]), Math.abs(bU - this.feetY));
-          if (CU * CU + TU * TU + rU * rU <= Mp * Mp) {
+          const vC = gC + tC % pF,
+            MC = zC[tC],
+            NC = kC + Math.floor(tC / pF);
+          if (this.lights.add(vC, yC, MC, NC), this.dripping && this.drips.consider(CC, vC, MC, NC), !CC.isBlockInLoadedChunk(vC, MC + 1, NC) || 0 !== CC.getBlockId(vC, MC + 1, NC)) continue;
+          null === (nC = this.sounds) || void 0 === nC || nC.offer(vC, MC, NC, GC), this.seen++;
+          const iC = this.seen <= MF ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            JC = MC + 1 - (pC ? (15 & this.fluidColumn[GC]) / 16 : 0);
+          iC < MF && bF(IC, iC, vC, MC, NC, GC, JC);
+          const fC = vC + .5 - cC[0],
+            UC = NC + .5 - cC[2],
+            SC = Math.max(Math.abs(JC - cC[1]), Math.abs(JC - this.feetY));
+          if (fC * fC + SC * SC + UC * UC <= NF * NF) {
             this.nearSeen++;
-            const UU = this.nearSeen <= np ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            UU < np && Ip(cU, UU, DU, nU, MU, hU, bU)
+            const CC = this.nearSeen <= MF ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            CC < MF && bF(wC, CC, vC, MC, NC, GC, JC)
           }
         }
-        var nU, MU, KU;
-        (this.band++, 4 === this.band) && (this.lights.finish(UU), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, np), this.next = this.live, this.live = EU, this.nearCount = Math.min(this.nearSeen, np), this.nearNext = this.nearLive, this.nearLive = cU, this.drips.endSweep(), null === (nU = this.sounds) || void 0 === nU || nU.endSweep(UU, EU, this.count, null !== (MU = null === (KU = this.eye) || void 0 === KU ? void 0 : KU.isInside) && void 0 !== MU && MU))
+        var MC, NC, iC;
+        (this.band++, 4 === this.band) && (this.lights.finish(CC), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, MF), this.next = this.live, this.live = IC, this.nearCount = Math.min(this.nearSeen, MF), this.nearNext = this.nearLive, this.nearLive = wC, this.drips.endSweep(), null === (MC = this.sounds) || void 0 === MC || MC.endSweep(CC, IC, this.count, null !== (NC = null === (iC = this.eye) || void 0 === iC ? void 0 : iC.isInside) && void 0 !== NC && NC))
       }
-      emit(UU, pU, aU) {
-        const EU = this.count;
-        if (0 === EU) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var cU;
-        (this.emberBudget = zp(this.emberBudget, EU, 3, 4, pU), this.popBudget = zp(this.popBudget, this.nearCount, 14, .5, pU), this.smokeBudget = zp(this.smokeBudget, EU, 6, .6, pU), aU && this.emberBudget >= 1 && this.pickCell(UU, this.live, EU, 0) && this.embers.emit(UU, this.centre, this.frame) && this.emberBudget--, aU && this.smokeBudget >= 1 && this.pickCell(UU, this.live, EU, 0) && this.smoke.emit(UU, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(UU, this.nearLive, this.nearCount, .3) && (!aU || this.pops.emit(UU, this.centre, this.frame))) && (aU && this.popSmoke.emit(UU, this.centre, this.frame), null === (cU = this.sounds) || void 0 === cU || cU.pop(UU, this.centre), this.popBudget--)
+      emit(CC, FC, zC) {
+        const IC = this.count;
+        if (0 === IC) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var wC;
+        (this.emberBudget = EF(this.emberBudget, IC, 3, 4, FC), this.popBudget = EF(this.popBudget, this.nearCount, 14, .5, FC), this.smokeBudget = EF(this.smokeBudget, IC, 6, .6, FC), zC && this.emberBudget >= 1 && this.pickCell(CC, this.live, IC, 0) && this.embers.emit(CC, this.centre, this.frame) && this.emberBudget--, zC && this.smokeBudget >= 1 && this.pickCell(CC, this.live, IC, 0) && this.smoke.emit(CC, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(CC, this.nearLive, this.nearCount, .3) && (!zC || this.pops.emit(CC, this.centre, this.frame))) && (zC && this.popSmoke.emit(CC, this.centre, this.frame), null === (wC = this.sounds) || void 0 === wC || wC.pop(CC, this.centre), this.popBudget--)
       }
-      pickCell(UU, pU, aU, EU) {
-        const cU = Math.floor(Math.random() * aU),
-          XU = pU.xs[cU],
-          dU = pU.ys[cU],
-          HU = pU.zs[cU];
-        if (UU.getBlockId(XU, dU, HU) !== pU.blockIds[cU] || 0 !== UU.getBlockId(XU, dU + 1, HU)) return !1;
-        const sU = this.centre;
-        return sU[0] = XU + .5 + EU * (2 * Math.random() - 1), sU[1] = pU.surfaceYs[cU], sU[2] = HU + .5 + EU * (2 * Math.random() - 1), !0
+      pickCell(CC, FC, zC, IC) {
+        const wC = Math.floor(Math.random() * zC),
+          cC = FC.xs[wC],
+          gC = FC.ys[wC],
+          yC = FC.zs[wC];
+        if (CC.getBlockId(cC, gC, yC) !== FC.blockIds[wC] || 0 !== CC.getBlockId(cC, gC + 1, yC)) return !1;
+        const kC = this.centre;
+        return kC[0] = cC + .5 + IC * (2 * Math.random() - 1), kC[1] = FC.surfaceYs[wC], kC[2] = yC + .5 + IC * (2 * Math.random() - 1), !0
       }
     }
 
-    function zp(UU, pU, aU, EU, cU) {
-      return Math.min(UU + Math.min(pU / aU, EU) * cU, 2)
+    function EF(CC, FC, zC, IC, wC) {
+      return Math.min(CC + Math.min(FC / zC, IC) * wC, 2)
     }
 
-    function Bp(UU, pU) {
-      let aU;
-      const cU = new xp(UU, new Ep(UU, pU));
+    function QF(CC, FC) {
+      let zC;
+      const wC = new ZF(CC, new IF(CC, FC));
       return {
-        onCreate(UU) {
-          aU = UU, (0, EU.e)() && cU.drawNoParticles()
+        onCreate(CC) {
+          zC = CC, (0, IC.d)() && wC.drawNoParticles()
         },
-        onAfterRender(UU) {
-          cU.onAfterRender(aU, UU)
+        onAfterRender(CC) {
+          wC.onAfterRender(zC, CC)
         },
         onClose() {
-          cU.dispose(aU)
+          wC.dispose(zC)
         }
       }
     }
   },
-  66573: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => MU
+  65916: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => NC
     });
-    const EU = "skyblockLoot";
-    var cU = aU(3344),
-      XU = aU(4816);
+    const IC = "skyblockLoot";
+    var wC = zC(3348),
+      cC = zC(4830);
 
-    function dU(UU, pU) {
+    function gC(CC, FC) {
       return [{
         timeFraction: 0,
-        minColor: [255 * UU[0], 255 * UU[1], 255 * UU[2], 1],
-        maxColor: [255 * pU[0], 255 * pU[1], 255 * pU[2], 1]
+        minColor: [255 * CC[0], 255 * CC[1], 255 * CC[2], 1],
+        maxColor: [255 * FC[0], 255 * FC[1], 255 * FC[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const HU = [0, 0, 0],
-      sU = {
+    const yC = [0, 0, 0],
+      kC = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1038,20 +1038,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: HU,
-        dir2: HU,
-        blendMode: XU.e.OneOne
+        dir1: yC,
+        dir2: yC,
+        blendMode: cC.e.OneOne
       },
-      hU = {
-        ...sU,
-        colorGradients: dU([1, .88, .38], [1, .65, .15])
+      GC = {
+        ...kC,
+        colorGradients: gC([1, .88, .38], [1, .65, .15])
       },
-      DU = {
-        ...sU,
-        colorGradients: dU([.55, .95, 1], [.9, 1, 1])
+      vC = {
+        ...kC,
+        colorGradients: gC([.55, .95, 1], [.9, 1, 1])
       },
-      vU = [.5, .5, .5],
-      AU = {
+      pC = [.5, .5, .5],
+      nC = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1062,24 +1062,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: dU([1, .12, .12], [1, .35, .2]),
-        blendMode: XU.e.OneOne
+        colorGradients: gC([1, .12, .12], [1, .35, .2]),
+        blendMode: cC.e.OneOne
       };
-    class nU {
-      constructor(UU) {
-        this.onlyOwn = UU, this.drops = new Map
+    class MC {
+      constructor(CC) {
+        this.onlyOwn = CC, this.drops = new Map
       }
-      bA(UU, pU) {
-        if ("overflowFlash" === pU.kind) {
-          const [aU, EU, cU] = pU.position, XU = UU.createParticles(AU, {
-            pos: [aU, EU, cU],
-            half: vU
+      Mn(CC, FC) {
+        if ("overflowFlash" === FC.kind) {
+          const [zC, IC, wC] = FC.position, cC = CC.createParticles(nC, {
+            pos: [zC, IC, wC],
+            half: pC
           });
-          return XU.emit(18), void XU.stop()
+          return cC.emit(18), void cC.stop()
         }
-        this.drops.has(pU.itemId) || !UU.isLocalPlayer(pU.owner) && this.onlyOwn() || this.drops.set(pU.itemId, {
-          owner: pU.owner,
-          cosmetic: pU.cosmetic,
+        this.drops.has(FC.itemId) || !CC.isLocalPlayer(FC.owner) && this.onlyOwn() || this.drops.set(FC.itemId, {
+          owner: FC.owner,
+          cosmetic: FC.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1088,233 +1088,233 @@ export const modules = {
           particles: null
         })
       }
-      rA(UU) {
+      tn(CC) {
         if (0 === this.drops.size) return;
-        const pU = performance.now(),
-          aU = UU.getCameraPosition();
-        let EU = 0;
-        for (const XU of this.drops.values()) null !== XU.particles && EU++;
-        for (const [XU, dU] of this.drops) {
-          const HU = UU.getPositionView(XU);
-          if (null === HU) {
-            var cU;
-            if (dU.seen || pU - dU.markedAt > 5e3) null !== dU.particles && EU--, null === (cU = dU.particles) || void 0 === cU || cU.stop(), this.drops.delete(XU);
+        const FC = performance.now(),
+          zC = CC.getCameraPosition();
+        let IC = 0;
+        for (const cC of this.drops.values()) null !== cC.particles && IC++;
+        for (const [cC, gC] of this.drops) {
+          const yC = CC.getPositionView(cC);
+          if (null === yC) {
+            var wC;
+            if (gC.seen || FC - gC.markedAt > 5e3) null !== gC.particles && IC--, null === (wC = gC.particles) || void 0 === wC || wC.stop(), this.drops.delete(cC);
             continue
           }
-          dU.cosmetic || !UU.isLocalPlayer(dU.owner) || dU.pickupDelayCleared || (UU.clearPickupDelay(XU), dU.pickupDelayCleared = !0);
-          const sU = dU.lastPosition,
-            vU = dU.seen && (HU[0] - sU[0]) ** 2 + (HU[1] - sU[1]) ** 2 + (HU[2] - sU[2]) ** 2 > 4e-4,
-            AU = (HU[0] - aU[0]) ** 2 + (HU[1] - aU[1]) ** 2 + (HU[2] - aU[2]) ** 2 < 2025;
-          dU.seen = !0, sU[0] = HU[0], sU[1] = HU[1], sU[2] = HU[2], vU && (dU.lastMovingAt = pU), null !== dU.particles && (!AU || pU - dU.lastMovingAt > 500) && (dU.particles.stop(), dU.particles = null, EU--), vU && AU && null === dU.particles && EU < 32 && (dU.particles = UU.createParticles(dU.cosmetic ? DU : hU, {
-            pos: HU
-          }), EU++), null !== dU.particles && (dU.particles.moveTo(HU), dU.particles.setEmitRate(vU ? 12 : 0)), !vU && null === dU.particles && pU - Math.max(dU.lastMovingAt, dU.markedAt) > 2e3 && this.drops.delete(XU)
+          gC.cosmetic || !CC.isLocalPlayer(gC.owner) || gC.pickupDelayCleared || (CC.clearPickupDelay(cC), gC.pickupDelayCleared = !0);
+          const kC = gC.lastPosition,
+            pC = gC.seen && (yC[0] - kC[0]) ** 2 + (yC[1] - kC[1]) ** 2 + (yC[2] - kC[2]) ** 2 > 4e-4,
+            nC = (yC[0] - zC[0]) ** 2 + (yC[1] - zC[1]) ** 2 + (yC[2] - zC[2]) ** 2 < 2025;
+          gC.seen = !0, kC[0] = yC[0], kC[1] = yC[1], kC[2] = yC[2], pC && (gC.lastMovingAt = FC), null !== gC.particles && (!nC || FC - gC.lastMovingAt > 500) && (gC.particles.stop(), gC.particles = null, IC--), pC && nC && null === gC.particles && IC < 32 && (gC.particles = CC.createParticles(gC.cosmetic ? vC : GC, {
+            pos: yC
+          }), IC++), null !== gC.particles && (gC.particles.moveTo(yC), gC.particles.setEmitRate(pC ? 12 : 0)), !pC && null === gC.particles && FC - Math.max(gC.lastMovingAt, gC.markedAt) > 2e3 && this.drops.delete(cC)
         }
       }
       dispose() {
-        for (const pU of this.drops.values()) {
-          var UU;
-          null === (UU = pU.particles) || void 0 === UU || UU.stop()
+        for (const FC of this.drops.values()) {
+          var CC;
+          null === (CC = FC.particles) || void 0 === CC || CC.stop()
         }
         this.drops.clear()
       }
     }
 
-    function MU() {
-      let UU, pU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cU.f;
-      const aU = new nU(pU);
+    function NC() {
+      let CC, FC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wC.e;
+      const zC = new MC(FC);
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
-        onReceivedMessageFromServer(pU, cU) {
-          pU === EU && aU.bA(UU, cU)
+        onReceivedMessageFromServer(FC, wC) {
+          FC === IC && zC.Mn(CC, wC)
         },
-        rA() {
-          aU.rA(UU)
+        tn() {
+          zC.tn(CC)
         },
         onClose() {
-          aU.dispose()
+          zC.dispose()
         }
       }
     }
   },
-  66559: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU,
-      f: () => sU,
-      h: () => cU
+  65908: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      e: () => kC,
+      g: () => wC
     });
-    const EU = 1 / .6;
+    const IC = 1 / .6;
 
-    function cU(UU, pU, aU) {
+    function wC(CC, FC, zC) {
       return {
-        at: UU,
-        colours: [pU, aU],
+        at: CC,
+        colours: [FC, zC],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const XU = {
+    const cC = {
       kind: "smokePuff"
     };
 
-    function dU(UU, pU) {
-      var aU, cU;
+    function gC(CC, FC) {
+      var zC, wC;
       return {
-        texture: null !== (aU = UU.texture) && void 0 !== aU ? aU : UU.soft ? XU : "square_particle",
-        capacity: pU,
-        minLifeTime: UU.life[0] / EU,
-        maxLifeTime: UU.life[1] / EU,
-        minEmitPower: UU.power[0] * EU,
-        maxEmitPower: UU.power[1] * EU,
-        minSize: UU.size[0],
-        maxSize: UU.size[1],
+        texture: null !== (zC = CC.texture) && void 0 !== zC ? zC : CC.soft ? cC : "square_particle",
+        capacity: FC,
+        minLifeTime: CC.life[0] / IC,
+        maxLifeTime: CC.life[1] / IC,
+        minEmitPower: CC.power[0] * IC,
+        maxEmitPower: CC.power[1] * IC,
+        minSize: CC.size[0],
+        maxSize: CC.size[1],
         emitRate: 0,
-        gravity: [0, UU.lift * EU * EU, 0],
-        dir1: [-UU.spread, 1, -UU.spread],
-        dir2: [UU.spread, 1, UU.spread],
-        colorGradients: UU.ramp ? (cU = UU.ramp, cU.map((UU => {
+        gravity: [0, CC.lift * IC * IC, 0],
+        dir1: [-CC.spread, 1, -CC.spread],
+        dir2: [CC.spread, 1, CC.spread],
+        colorGradients: CC.ramp ? (wC = CC.ramp, wC.map((CC => {
           let {
-            at: pU,
+            at: FC,
             colours: [
-              [aU, EU, cU],
-              [XU, dU, HU]
+              [zC, IC, wC],
+              [cC, gC, yC]
             ],
-            alpha: sU
-          } = UU;
+            alpha: kC
+          } = CC;
           return {
-            timeFraction: pU,
-            minColor: [aU, EU, cU, sU],
-            maxColor: [XU, dU, HU, sU]
+            timeFraction: FC,
+            minColor: [zC, IC, wC, kC],
+            maxColor: [cC, gC, yC, kC]
           }
-        }))) : HU(UU),
-        blendMode: UU.blendMode,
-        shrinkFrom: UU.shrinkFrom
+        }))) : yC(CC),
+        blendMode: CC.blendMode,
+        shrinkFrom: CC.shrinkFrom
       }
     }
 
-    function HU(UU) {
+    function yC(CC) {
       const [
-        [pU, aU, EU],
-        [cU, XU, dU]
-      ] = UU.colours, [HU, sU] = "number" === typeof UU.alpha ? [UU.alpha, UU.alpha] : UU.alpha, hU = {
-        minColor: [pU, aU, EU, HU],
-        maxColor: [cU, XU, dU, sU]
-      }, DU = [{
+        [FC, zC, IC],
+        [wC, cC, gC]
+      ] = CC.colours, [yC, kC] = "number" === typeof CC.alpha ? [CC.alpha, CC.alpha] : CC.alpha, GC = {
+        minColor: [FC, zC, IC, yC],
+        maxColor: [wC, cC, gC, kC]
+      }, vC = [{
         timeFraction: 0,
-        ...hU
+        ...GC
       }];
-      return UU.hold && DU.push({
-        timeFraction: UU.hold,
-        ...hU
-      }), DU.push({
+      return CC.hold && vC.push({
+        timeFraction: CC.hold,
+        ...GC
+      }), vC.push({
         timeFraction: 1,
-        minColor: [pU, aU, EU, 0],
-        maxColor: [cU, XU, dU, 0]
-      }), DU
+        minColor: [FC, zC, IC, 0],
+        maxColor: [wC, cC, gC, 0]
+      }), vC
     }
-    class sU {
-      constructor(UU, pU, aU) {
-        this.style = UU, this.capacity = pU, this.half = aU, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class kC {
+      constructor(CC, FC, zC) {
+        this.style = CC, this.capacity = FC, this.half = zC, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(UU, pU, aU) {
-        var EU;
-        let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (aU === this.lastFrame) return !1;
-        if (this.lastFrame = aU, this.hidden) return !0;
+      emit(CC, FC, zC) {
+        var IC;
+        let wC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (zC === this.lastFrame) return !1;
+        if (this.lastFrame = zC, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const XU = null !== (EU = this.particles) && void 0 !== EU ? EU : this.make(UU, pU, aU);
-        return XU && (XU.moveTo(pU, this.half), XU.emit(cU)), !0
+        const cC = null !== (IC = this.particles) && void 0 !== IC ? IC : this.make(CC, FC, zC);
+        return cC && (cC.moveTo(FC, this.half), cC.emit(wC)), !0
       }
-      make(UU, pU, aU) {
-        if (aU - this.failedFrame < this.retryFrames && aU >= this.failedFrame) return null;
-        const EU = UU.createParticles(dU(this.style, this.capacity), {
-          pos: pU,
+      make(CC, FC, zC) {
+        if (zC - this.failedFrame < this.retryFrames && zC >= this.failedFrame) return null;
+        const IC = CC.createParticles(gC(this.style, this.capacity), {
+          pos: FC,
           half: this.half
         });
-        return EU.isLive() ? (this.retryFrames = 0, this.particles = EU, EU) : (EU.dispose(), this.failedFrame = aU, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return IC.isLive() ? (this.retryFrames = 0, this.particles = IC, IC) : (IC.dispose(), this.failedFrame = zC, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var UU;
-        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.retryFrames = 0
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  45175: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => dU
+  44935: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC
     });
-    var EU = aU(996),
-      cU = aU(106);
-    const XU = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
+    var IC = zC(1031),
+      wC = zC(119);
+    const cC = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
 
-    function dU() {
-      return "undefined" !== typeof window && (UU = (0, cU.isMobile)(), pU = (0, EU.e)(), UU && null !== pU && XU.has(pU));
-      var UU, pU
+    function gC() {
+      return "undefined" !== typeof window && (CC = (0, wC.isMobile)(), FC = (0, IC.b)(), CC && null !== FC && cC.has(FC));
+      var CC, FC
     }
   },
-  66590: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => hU,
-      g: () => HU
+  65926: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => GC,
+      d: () => yC
     });
-    var EU = aU(10610),
-      cU = aU(10666),
-      XU = aU(10673);
-    const dU = cU.n.map((UU => {
+    var IC = zC(10683),
+      wC = zC(10731),
+      cC = zC(10738);
+    const gC = wC.o.map((CC => {
       let {
-        dx: pU,
-        dz: aU
-      } = UU;
-      return [pU, 0, aU]
+        dx: FC,
+        dz: zC
+      } = CC;
+      return [FC, 0, zC]
     }));
 
-    function HU(UU) {
-      const pU = EU.l[UU];
-      return !!pU && UU !== EU.e && !pU.model && !pU.YA && !1 !== pU.solid && !pU.lN
+    function yC(CC) {
+      const FC = IC.h[CC];
+      return !!FC && CC !== IC.e && !FC.model && !FC.dn && !1 !== FC.solid && !FC.CB
     }
 
-    function sU(UU, pU) {
-      const aU = EU.l[UU];
-      return (0, XU.r)(aU) && (0, XU.p)(aU.meta.rot) === (0 !== cU.n[pU].dx)
+    function kC(CC, FC) {
+      const zC = IC.h[CC];
+      return (0, cC.l)(zC) && (0, cC.i)(zC.meta.rot) === (0 !== wC.o[FC].dx)
     }
-    class hU {
-      constructor(UU) {
-        this.model = UU, this.reshapeOffsets = [...dU, [0, -1, 0]]
+    class GC {
+      constructor(CC) {
+        this.model = CC, this.reshapeOffsets = [...gC, [0, -1, 0]]
       }
-      handles(UU) {
-        const pU = EU.l[UU];
-        return (null === pU || void 0 === pU ? void 0 : pU.model) === this.model && void 0 !== pU.attachedTop
+      handles(CC) {
+        const FC = IC.h[CC];
+        return (null === FC || void 0 === FC ? void 0 : FC.model) === this.model && void 0 !== FC.attachedTop
       }
-      affects(UU) {
-        return this.handles(UU) || HU(UU) || (0, XU.r)(EU.l[UU])
+      affects(CC) {
+        return this.handles(CC) || yC(CC) || (0, cC.l)(IC.h[CC])
       }
-      shape(UU, pU, aU, XU, dU) {
-        let hU = this.handles(UU(pU, aU + 1, XU)) ? cU.i : 0;
-        return cU.n.forEach(((EU, cU) => {
+      shape(CC, FC, zC, cC, gC) {
+        let GC = this.handles(CC(FC, zC + 1, cC)) ? wC.k : 0;
+        return wC.o.forEach(((IC, wC) => {
           let {
-            dx: dU,
-            dz: DU
-          } = EU;
-          const vU = UU(pU + dU, aU, XU + DU);
-          (this.handles(vU) || HU(vU) || sU(vU, cU)) && (hU |= 1 << cU)
-        })), (0, EU.n)((0, cU.m)(EU.l[dU].meta.rootName, hU))
+            dx: gC,
+            dz: vC
+          } = IC;
+          const pC = CC(FC + gC, zC, cC + vC);
+          (this.handles(pC) || yC(pC) || kC(pC, wC)) && (GC |= 1 << wC)
+        })), (0, IC.j)((0, wC.l)(IC.h[gC].meta.rootName, GC))
       }
     }
   },
-  8728: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      i: () => EU,
-      j: () => XU,
-      k: () => sU,
-      m: () => dU
+  8778: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => wC,
+      f: () => IC,
+      j: () => cC,
+      m: () => kC,
+      o: () => gC
     });
-    const EU = ["sine", "triangle", "square", "sawtooth"],
-      cU = 55,
-      XU = {
+    const IC = ["sine", "triangle", "square", "sawtooth"],
+      wC = 55,
+      cC = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1453,39 +1453,39 @@ export const modules = {
         }
       };
 
-    function dU(UU) {
-      return "string" !== typeof UU ? UU : Object.hasOwn(XU, UU) ? XU[UU] : null
+    function gC(CC) {
+      return "string" !== typeof CC ? CC : Object.hasOwn(cC, CC) ? cC[CC] : null
     }
 
-    function HU(UU, pU, aU) {
-      return Math.min(aU, Math.max(pU, UU))
+    function yC(CC, FC, zC) {
+      return Math.min(zC, Math.max(FC, CC))
     }
 
-    function sU(UU) {
-      const pU = HU(UU.durationMs, 10, 500),
-        aU = HU(UU.attackMs, 0, pU),
+    function kC(CC) {
+      const FC = yC(CC.durationMs, 10, 500),
+        zC = yC(CC.attackMs, 0, FC),
         {
-          intonation: cU
-        } = UU;
+          intonation: wC
+        } = CC;
       return {
-        waveform: EU.includes(UU.waveform) ? UU.waveform : "sine",
-        pitchHz: HU(UU.pitchHz, 20, 4e3),
-        glideSemitones: HU(UU.glideSemitones, -24, 24),
-        durationMs: pU,
-        attackMs: aU,
-        releaseMs: HU(UU.releaseMs, 0, pU - aU),
-        lowpassHz: null === UU.lowpassHz ? null : HU(UU.lowpassHz, 20, 2e4),
-        volume: HU(UU.volume, 0, 2),
+        waveform: IC.includes(CC.waveform) ? CC.waveform : "sine",
+        pitchHz: yC(CC.pitchHz, 20, 4e3),
+        glideSemitones: yC(CC.glideSemitones, -24, 24),
+        durationMs: FC,
+        attackMs: zC,
+        releaseMs: yC(CC.releaseMs, 0, FC - zC),
+        lowpassHz: null === CC.lowpassHz ? null : yC(CC.lowpassHz, 20, 2e4),
+        volume: yC(CC.volume, 0, 2),
         intonation: {
-          variationSemitones: HU(cU.variationSemitones, 0, 6),
-          declineSemitones: HU(cU.declineSemitones, 0, 12),
-          questionRiseSemitones: HU(cU.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: HU(cU.exclaimLiftSemitones, 0, 12)
+          variationSemitones: yC(wC.variationSemitones, 0, 6),
+          declineSemitones: yC(wC.declineSemitones, 0, 12),
+          questionRiseSemitones: yC(wC.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: yC(wC.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: HU(UU.syllableMs, 25, 200)
+        syllableMs: yC(CC.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,332 +1,332 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  45367: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => XU,
-      e: () => dU
+  45131: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => cC,
+      f: () => gC
     });
-    var EU = aU(2770);
-    let cU = !1;
+    var IC = zC(2757);
+    let wC = !1;
 
-    function XU() {
-      cU = !0
+    function cC() {
+      wC = !0
     }
 
-    function dU() {
-      cU && (cU = !1, (0, EU.c)())
+    function gC() {
+      wC && (wC = !1, (0, IC.e)())
     }
   },
-  45114: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => cU
+  44863: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC
     });
-    let EU = null;
+    let IC = null;
 
-    function cU() {
-      return EU ??= aU.e(78).then((() => aU(56658))).then((UU => {
+    function wC() {
+      return IC ??= zC.e(78).then((() => zC(56194))).then((CC => {
         let {
-          TEXTURE_NAMES: pU
-        } = UU;
-        return pU
-      }), (UU => {
-        throw EU = null, UU
-      })), EU
+          TEXTURE_NAMES: FC
+        } = CC;
+        return FC
+      }), (CC => {
+        throw IC = null, CC
+      })), IC
     }
   },
-  45237: (UU, pU, aU) => {
-    function EU(UU) {
-      return "string" === typeof UU ? UU : UU.key
+  44986: (CC, FC, zC) => {
+    function IC(CC) {
+      return "string" === typeof CC ? CC : CC.key
     }
-    aU.d(pU, {
-      d: () => cU,
-      e: () => EU
+    zC.d(FC, {
+      b: () => wC,
+      c: () => IC
     });
-    class cU {
-      constructor(UU, pU) {
-        this.layout = pU, this.layers = new Map;
-        const aU = UU.split("\n"),
-          EU = pU.imagesPerAtlas.reduce(((UU, pU) => UU + pU), 0);
-        aU.length === EU && pU.blockAtlasUrls.length === pU.imagesPerAtlas.length ? aU.forEach(((UU, pU) => {
-          this.layers.set(UU, pU)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${aU.length} texture names for the built atlas's ${EU} layers`)
+    class wC {
+      constructor(CC, FC) {
+        this.layout = FC, this.layers = new Map;
+        const zC = CC.split("\n"),
+          IC = FC.imagesPerAtlas.reduce(((CC, FC) => CC + FC), 0);
+        zC.length === IC && FC.blockAtlasUrls.length === FC.imagesPerAtlas.length ? zC.forEach(((CC, FC) => {
+          this.layers.set(CC, FC)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${zC.length} texture names for the built atlas's ${IC} layers`)
       }
-      cell(UU, pU) {
-        const aU = this.layers.get(UU);
-        if (void 0 === aU) return null;
+      cell(CC, FC) {
+        const zC = this.layers.get(CC);
+        if (void 0 === zC) return null;
         const {
-          blockAtlasUrls: EU,
-          imagesPerAtlas: cU,
-          blockAtlasWidth: XU
+          blockAtlasUrls: IC,
+          imagesPerAtlas: wC,
+          blockAtlasWidth: cC
         } = this.layout;
-        let dU = 0,
-          HU = aU;
-        for (; HU >= cU[dU];) HU -= cU[dU], dU++;
+        let gC = 0,
+          yC = zC;
+        for (; yC >= wC[gC];) yC -= wC[gC], gC++;
         return {
-          key: `atlas:${aU}`,
-          sheetUrl: EU[dU],
-          top: HU * XU,
-          size: XU,
-          fileUrl: pU
+          key: `atlas:${zC}`,
+          sheetUrl: IC[gC],
+          top: yC * cC,
+          size: cC,
+          fileUrl: FC
         }
       }
     }
   },
-  14201: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => XU
+  14256: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC
     });
-    let EU = null,
-      cU = null;
+    let IC = null,
+      wC = null;
 
-    function XU() {
-      return EU ??= Promise.all([aU.e(315), aU.e(1)]).then((() => aU(45477))).then((UU => (cU = UU, UU)), (UU => {
-        throw EU = null, UU
-      })), EU
+    function cC() {
+      return IC ??= Promise.all([zC.e(315), zC.e(1)]).then((() => zC(45243))).then((CC => (wC = CC, CC)), (CC => {
+        throw IC = null, CC
+      })), IC
     }
   },
-  45360: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => iU,
-      d: () => OU,
-      wasmIconQueries: () => wU
+  45122: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => BC,
+      g: () => oC,
+      wasmIconQueries: () => AC
     });
-    var EU = aU(10594),
-      cU = aU(10720),
-      XU = aU(8705);
-    const dU = "particle-",
-      HU = new Set(XU.c);
+    var IC = zC(10672),
+      wC = zC(10805),
+      cC = zC(8752);
+    const gC = "particle-",
+      yC = new Set(cC.b);
 
-    function sU(UU) {
-      return HU.has(UU)
+    function kC(CC) {
+      return yC.has(CC)
     }
-    var hU = aU(45367),
-      DU = aU(2770),
-      vU = aU(2760),
-      AU = aU(42673),
-      nU = aU(7096),
-      MU = aU(7092),
-      KU = aU(14201);
-    let VU = null,
-      bU = null;
+    var GC = zC(45131),
+      vC = zC(2757),
+      pC = zC(2744),
+      nC = zC(42436),
+      MC = zC(7106),
+      NC = zC(7099),
+      iC = zC(14256);
+    let tC = null,
+      JC = null;
 
-    function CU(UU) {
-      return null !== bU && bU.hasBlockModelIcon(UU)
-    }
-
-    function rU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = bU) || void 0 === aU ? void 0 : aU.blockModelIconModels(UU)) && void 0 !== pU ? pU : [UU]
+    function fC(CC) {
+      return null !== JC && JC.hasBlockModelIcon(CC)
     }
 
-    function TU(UU, pU, aU) {
-      return null !== bU && bU.hasBlockModelIcon(UU) ? bU.getBlockModelIconUrl(UU, pU, aU) : null
+    function UC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = JC) || void 0 === zC ? void 0 : zC.blockModelIconModels(CC)) && void 0 !== FC ? FC : [CC]
     }
 
-    function fU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = bU) || void 0 === aU ? void 0 : aU.drawnBlockModelIconUrl(UU)) && void 0 !== pU ? pU : null
+    function SC(CC, FC, zC) {
+      return null !== JC && JC.hasBlockModelIcon(CC) ? JC.getBlockModelIconUrl(CC, FC, zC) : null
     }
-    var WU = aU(45114),
-      qU = aU(45237);
-    let lU = null,
-      RU = !1,
-      FU = null,
-      PU = null,
-      IU = null;
 
-    function ZU() {
-      return lU ??= aU.e(9).then((() => aU(40599))).then((UU => (RU && (RU = !1, (0, DU.c)()), {
-        rotated: UU.rotatedBlockTextures,
-        animated: UU.animatedBlockTextures,
-        layout: UU
-      })), (UU => (lU = null, RU = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", UU), null))), lU
+    function PC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = JC) || void 0 === zC ? void 0 : zC.drawnBlockModelIconUrl(CC)) && void 0 !== FC ? FC : null
     }
-    async function xU() {
+    var WC = zC(44863),
+      VC = zC(44986);
+    let aC = null,
+      HC = !1,
+      RC = null,
+      OC = null,
+      bC = null;
+
+    function xC() {
+      return aC ??= zC.e(9).then((() => zC(40297))).then((CC => (HC && (HC = !1, (0, vC.e)()), {
+        rotated: CC.rotatedBlockTextures,
+        animated: CC.animatedBlockTextures,
+        layout: CC
+      })), (CC => (aC = null, HC = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", CC), null))), aC
+    }
+    async function ZC() {
       try {
-        const [UU, pU] = await Promise.all([ZU(), (0, WU.b)()]);
-        null !== UU && (FU = new qU.d(pU, UU.layout))
-      } catch (UU) {
-        console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", UU)
+        const [CC, FC] = await Promise.all([xC(), (0, WC.b)()]);
+        null !== CC && (RC = new VC.b(FC, CC.layout))
+      } catch (CC) {
+        console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", CC)
       }
     }
-    async function zU() {
-      if (null === FU) {
-        PU ??= xU();
-        const UU = PU;
-        IU ??= new Promise((pU => {
-          const aU = setTimeout(pU, 250);
-          UU.then((() => {
-            clearTimeout(aU), pU()
+    async function EC() {
+      if (null === RC) {
+        OC ??= ZC();
+        const CC = OC;
+        bC ??= new Promise((FC => {
+          const zC = setTimeout(FC, 250);
+          CC.then((() => {
+            clearTimeout(zC), FC()
           }))
-        })), await IU
+        })), await bC
       }
-      return FU
+      return RC
     }
-    var BU = aU(42680),
-      uU = aU(42700);
-    const YU = "item:";
-    let NU = null,
-      LU = null,
-      GU = null,
-      SU = !1;
+    var QC = zC(42445),
+      DC = zC(42459);
+    const uC = "item:";
+    let qC = null,
+      dC = null,
+      hC = null,
+      TC = !1;
 
-    function iU() {
-      return SU || (SU = !0, (VU ??= Promise.all([aU.e(315), aU.e(3)]).then((() => aU(66530))).then((UU => (bU = UU, !0)), (UU => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", UU), !1))), VU).then((UU => {
-        UU && (0, DU.c)()
-      }))), GU ??= Promise.all([(0, MU.d)(), (0, AU.g)(), (0, uU.c)(), aU.e(294).then((() => aU(40373)))]).then((UU => {
-        let [, , pU, aU] = UU;
-        pU.followBundledTextures(), NU = pU, LU = aU, (0, DU.c)()
-      }), (UU => {
-        GU = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", UU)
-      })), GU
-    }
-
-    function jU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = (0, BU.h)()) || void 0 === aU ? void 0 : aU.textureUrl(UU)) && void 0 !== pU ? pU : NU.itemSpriteUrl(UU)
+    function BC() {
+      return TC || (TC = !0, (tC ??= Promise.all([zC.e(315), zC.e(3)]).then((() => zC(65877))).then((CC => (JC = CC, !0)), (CC => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", CC), !1))), tC).then((CC => {
+        CC && (0, vC.e)()
+      }))), hC ??= Promise.all([(0, NC.g)(), (0, nC.c)(), (0, DC.f)(), zC.e(294).then((() => zC(40069)))]).then((CC => {
+        let [, , FC, zC] = CC;
+        FC.followBundledTextures(), qC = FC, dC = zC, (0, vC.e)()
+      }), (CC => {
+        hC = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", CC)
+      })), hC
     }
 
-    function eU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = (0, BU.h)()) || void 0 === aU ? void 0 : aU.textureUrl(UU)) && void 0 !== pU ? pU : null
+    function XC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = (0, QC.f)()) || void 0 === zC ? void 0 : zC.textureUrl(CC)) && void 0 !== FC ? FC : qC.itemSpriteUrl(CC)
     }
 
-    function QU(UU) {
-      var pU;
-      return null !== (pU = eU(UU)) && void 0 !== pU ? pU : NU.blockTextureUrl(UU)
+    function mC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = (0, QC.f)()) || void 0 === zC ? void 0 : zC.textureUrl(CC)) && void 0 !== FC ? FC : null
     }
 
-    function tU(UU) {
-      var pU;
-      return null !== (pU = (0, MU.c)(UU)) && void 0 !== pU ? pU : UU
+    function LC(CC) {
+      var FC;
+      return null !== (FC = mC(CC)) && void 0 !== FC ? FC : qC.blockTextureUrl(CC)
     }
 
-    function JU(UU) {
-      const pU = (0, BU.h)();
-      return null !== pU && (null !== pU.textureUrl(tU(UU)) || rU(UU).some((UU => null !== pU.modelUrl(UU))))
+    function lC(CC) {
+      var FC;
+      return null !== (FC = (0, NC.e)(CC)) && void 0 !== FC ? FC : CC
     }
 
-    function yU(UU, pU) {
-      var aU, EU, cU;
-      return null !== (aU = null !== (EU = null !== (cU = QU(UU)) && void 0 !== cU ? cU : null === pU || void 0 === pU ? void 0 : pU.rotated[UU]) && void 0 !== EU ? EU : null === pU || void 0 === pU ? void 0 : pU.animated[UU]) && void 0 !== aU ? aU : NU.notFoundUrl()
+    function eC(CC) {
+      const FC = (0, QC.f)();
+      return null !== FC && (null !== FC.textureUrl(lC(CC)) || UC(CC).some((CC => null !== FC.modelUrl(CC))))
     }
 
-    function kU(UU) {
-      return void 0 !== (0, nU.e)(UU) ? UU : /^[1-9][0-9]*$/.test(UU) ? (0, nU.h)(Number(UU)) : void 0
+    function sC(CC, FC) {
+      var zC, IC, wC;
+      return null !== (zC = null !== (IC = null !== (wC = LC(CC)) && void 0 !== wC ? wC : null === FC || void 0 === FC ? void 0 : FC.rotated[CC]) && void 0 !== IC ? IC : null === FC || void 0 === FC ? void 0 : FC.animated[CC]) && void 0 !== zC ? zC : qC.notFoundUrl()
     }
 
-    function oU(UU) {
-      var pU;
-      if (UU.startsWith(YU)) {
-        var aU;
-        const pU = (0, MU.c)(UU.slice(5));
-        return null !== (aU = void 0 === pU ? null : jU(pU)) && void 0 !== aU ? aU : NU.notFoundUrl()
+    function jC(CC) {
+      return void 0 !== (0, MC.e)(CC) ? CC : /^[1-9][0-9]*$/.test(CC) ? (0, MC.h)(Number(CC)) : void 0
+    }
+
+    function KC(CC) {
+      var FC;
+      if (CC.startsWith(uC)) {
+        var zC;
+        const FC = (0, NC.e)(CC.slice(5));
+        return null !== (zC = void 0 === FC ? null : XC(FC)) && void 0 !== zC ? zC : qC.notFoundUrl()
       }
-      return null !== (pU = NU.particleUrl(UU)) && void 0 !== pU ? pU : NU.notFoundUrl()
+      return null !== (FC = qC.particleUrl(CC)) && void 0 !== FC ? FC : qC.notFoundUrl()
     }
 
-    function gU(UU) {
-      var pU;
-      return null !== (pU = jU(tU(UU))) && void 0 !== pU ? pU : NU.notFoundUrl()
+    function YC(CC) {
+      var FC;
+      return null !== (FC = XC(lC(CC))) && void 0 !== FC ? FC : qC.notFoundUrl()
     }
 
-    function mU(UU, pU, aU) {
+    function rC(CC, FC, zC) {
       let {
-        half: EU,
-        pane: XU
-      } = aU;
-      return XU ? (0, cU.db)(UU) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === pU ? pU : EU ? "SlabBlock" : "CubeBlock"
+        half: IC,
+        pane: cC
+      } = zC;
+      return cC ? (0, wC.ab)(CC) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === FC ? FC : IC ? "SlabBlock" : "CubeBlock"
     }
-    const wU = {
-        async blockIcon(UU) {
-          var pU;
+    const AC = {
+        async blockIcon(CC) {
+          var FC;
           let {
-            name: aU,
-            size: EU,
-            lineWidth: cU
-          } = UU;
-          await iU();
-          const XU = null !== (pU = kU(aU)) && void 0 !== pU ? pU : aU,
-            dU = TU(XU, EU, cU);
-          if (null !== dU) return dU;
-          const HU = (0, AU.e)(XU),
-            sU = (0, nU.e)(XU),
-            hU = void 0 === sU || null === LU ? void 0 : LU.itemTypeNameOf(sU);
-          if (null === NU || void 0 === HU) return "";
-          const DU = await zU(),
-            vU = [HU.top, HU.left, HU.right].some((UU => null === QU(UU))),
-            MU = vU ? await ZU() : null;
-          if (vU && null === MU) return "";
-          const VU = UU => {
-              var pU;
-              const aU = eU(UU);
-              if (null !== aU) return aU;
-              const EU = yU(UU, MU);
-              return null !== (pU = null === DU || void 0 === DU ? void 0 : DU.cell(UU, EU)) && void 0 !== pU ? pU : EU
+            name: zC,
+            size: IC,
+            lineWidth: wC
+          } = CC;
+          await BC();
+          const cC = null !== (FC = jC(zC)) && void 0 !== FC ? FC : zC,
+            gC = SC(cC, IC, wC);
+          if (null !== gC) return gC;
+          const yC = (0, nC.b)(cC),
+            kC = (0, MC.e)(cC),
+            GC = void 0 === kC || null === dC ? void 0 : dC.itemTypeNameOf(kC);
+          if (null === qC || void 0 === yC) return "";
+          const vC = await EC(),
+            pC = [yC.top, yC.left, yC.right].some((CC => null === LC(CC))),
+            NC = pC ? await xC() : null;
+          if (pC && null === NC) return "";
+          const tC = CC => {
+              var FC;
+              const zC = mC(CC);
+              if (null !== zC) return zC;
+              const IC = sC(CC, NC);
+              return null !== (FC = null === vC || void 0 === vC ? void 0 : vC.cell(CC, IC)) && void 0 !== FC ? FC : IC
             },
-            bU = {
-              top: VU(HU.top),
-              left: VU(HU.left),
-              right: VU(HU.right),
-              itemType: mU(XU, hU, HU)
+            JC = {
+              top: tC(yC.top),
+              left: tC(yC.left),
+              right: tC(yC.right),
+              itemType: rC(cC, GC, yC)
             },
-            CU = (0, BU.g)(),
-            rU = 0 === CU ? XU : `${XU}#${CU}`;
-          return (await (0, KU.b)()).drawBlockIconUrl(rU, EU, cU, (() => bU))
+            fC = (0, QC.e)(),
+            UC = 0 === fC ? cC : `${cC}#${fC}`;
+          return (await (0, iC.e)()).drawBlockIconUrl(UC, IC, wC, (() => JC))
         }
       },
-      OU = {
-        itemIcon: function(UU) {
-          var pU, aU, cU, XU;
-          if (null === NU) return iU(), vU.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(UU);
-          if (sU(UU)) return {
+      oC = {
+        itemIcon: function(CC) {
+          var FC, zC, wC, cC;
+          if (null === qC) return BC(), pC.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(CC);
+          if (kC(CC)) return {
             kind: "icon",
-            url: null !== (aU = null !== (cU = null === (XU = (0, BU.h)()) || void 0 === XU ? void 0 : XU.textureUrl(UU)) && void 0 !== cU ? cU : NU.ingameIconUrl(UU)) && void 0 !== aU ? aU : NU.notFoundUrl()
+            url: null !== (zC = null !== (wC = null === (cC = (0, QC.f)()) || void 0 === cC ? void 0 : cC.textureUrl(CC)) && void 0 !== wC ? wC : qC.ingameIconUrl(CC)) && void 0 !== zC ? zC : qC.notFoundUrl()
           };
-          if (UU.startsWith(dU)) return {
+          if (CC.startsWith(gC)) return {
             kind: "icon",
-            url: oU(UU.slice(9))
+            url: KC(CC.slice(9))
           };
-          if (0 === (0, nU.k)()) return (0, hU.c)(), vU.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(UU);
-          const HU = null !== (pU = kU(UU)) && void 0 !== pU ? pU : UU,
-            DU = (0, nU.e)(HU),
-            MU = void 0 === DU ? void 0 : LU.itemTypeNameOf(DU);
-          if (void 0 !== (0, AU.e)(HU)) return {
+          if (0 === (0, MC.i)()) return (0, GC.c)(), pC.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(CC);
+          const yC = null !== (FC = jC(CC)) && void 0 !== FC ? FC : CC,
+            vC = (0, MC.e)(yC),
+            NC = void 0 === vC ? void 0 : dC.itemTypeNameOf(vC);
+          if (void 0 !== (0, nC.b)(yC)) return {
             kind: "drawnBlock"
           };
-          const KU = gU(HU);
-          if (CU(HU) && !JU(HU)) return {
+          const iC = YC(yC);
+          if (fC(yC) && !eC(yC)) return {
             kind: "model",
-            url: KU,
-            drawn: fU(HU)
+            url: iC,
+            drawn: PC(yC)
           };
-          if ("Gun" === MU) return {
+          if ("Gun" === NC) return {
             kind: "gun",
-            url: KU
+            url: iC
           };
-          if (void 0 !== DU && "GrayscaleArmour" === LU.itemTypeOf(DU) || Object.hasOwn(EU.b, HU)) {
-            var VU;
-            const pU = null !== (VU = (0, EU.c)(UU)) && void 0 !== VU ? VU : (0, EU.c)(HU);
-            if (pU) return {
+          if (void 0 !== vC && "GrayscaleArmour" === dC.itemTypeOf(vC) || Object.hasOwn(IC.b, yC)) {
+            var tC;
+            const FC = null !== (tC = (0, IC.e)(CC)) && void 0 !== tC ? tC : (0, IC.e)(yC);
+            if (FC) return {
               kind: "item",
-              url: KU,
-              tint: pU
+              url: iC,
+              tint: FC
             }
           }
           return {
             kind: "item",
-            url: KU
+            url: iC
           }
         },
-        hasIcon: function(UU) {
-          return void 0 !== kU(UU) || sU(UU) || UU.startsWith(dU)
+        hasIcon: function(CC) {
+          return void 0 !== jC(CC) || kC(CC) || CC.startsWith(gC)
         },
-        isItemName: function(UU) {
-          return void 0 !== kU(UU)
+        isItemName: function(CC) {
+          return void 0 !== jC(CC)
         }
       }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

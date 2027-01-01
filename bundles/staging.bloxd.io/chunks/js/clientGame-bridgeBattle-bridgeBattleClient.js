@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  66784: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => EU
+  66112: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => IC
     });
-    const EU = function(UU, pU, aU) {
-      let EU;
+    const IC = function(CC, FC, zC) {
+      let IC;
       return {
-        onCreate: UU => {
-          EU = UU
+        onCreate: CC => {
+          IC = CC
         },
-        onPlayerAltAction: (UU, pU, aU, cU, XU, dU) => {
-          dU && "Mesh" === EU.getEntityType(dU) && ("Permanent Upgrades" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Upgrades") : "Items" === EU.getEntityName(dU) ? EU.openShop(UU, !1, "Items") : "Prestige" === EU.getEntityName(dU) && EU.openShop(UU, !1, "Prestige"))
+        onPlayerAltAction: (CC, FC, zC, wC, cC, gC) => {
+          gC && "Mesh" === IC.getEntityType(gC) && ("Permanent Upgrades" === IC.getEntityName(gC) ? IC.openShop(CC, !1, "Upgrades") : "Items" === IC.getEntityName(gC) ? IC.openShop(CC, !1, "Items") : "Prestige" === IC.getEntityName(gC) && IC.openShop(CC, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,42 +1,42 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  11072: (UU, pU, aU) => {
-    aU.d(pU, {
-      A: () => ZU,
-      E: () => IU,
-      G: () => xU,
-      J: () => rU,
-      N: () => WU,
-      O: () => qU,
-      Q: () => zU,
-      T: () => lU,
-      e: () => CU,
-      h: () => MU,
-      j: () => RU,
-      l: () => KU,
-      m: () => fU,
-      q: () => bU,
-      r: () => VU,
-      t: () => PU,
-      u: () => TU,
-      w: () => FU
+  11175: (CC, FC, zC) => {
+    zC.d(FC, {
+      C: () => RC,
+      E: () => xC,
+      G: () => bC,
+      K: () => ZC,
+      O: () => UC,
+      P: () => WC,
+      S: () => VC,
+      W: () => EC,
+      Y: () => aC,
+      e: () => fC,
+      g: () => NC,
+      i: () => HC,
+      l: () => iC,
+      n: () => PC,
+      p: () => JC,
+      r: () => tC,
+      u: () => OC,
+      y: () => SC
     });
-    var EU = aU(153),
-      cU = aU(139),
-      XU = aU(434),
-      dU = aU(11034),
-      HU = aU(118),
-      sU = aU(125),
-      hU = aU(11024),
-      DU = aU(11003),
-      vU = aU(11012);
-    const AU = {
+    var IC = zC(169),
+      wC = zC(156),
+      cC = zC(453),
+      gC = zC(11126),
+      yC = zC(134),
+      kC = zC(142),
+      GC = zC(11122),
+      vC = zC(11098),
+      pC = zC(11110);
+    const nC = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      nU = {
+      MC = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -49,237 +49,237 @@ export const modules = {
         }
       };
 
-    function MU(UU) {
-      const pU = null === UU.team ? void 0 : (0, EU.kb)(UU.team),
-        aU = void 0 === pU ? null : (0, vU.b)(pU);
+    function NC(CC) {
+      const FC = null === CC.team ? void 0 : (0, IC.hb)(CC.team),
+        zC = void 0 === FC ? null : (0, pC.d)(FC);
       return {
-        result: UU.result,
-        resultKey: null === UU.result ? null : AU[UU.result],
-        teamColour: aU,
-        teamName: null === aU ? null : UU.team,
-        place: UU.left ? null : UU.place,
-        kd: (XU = UU.kills, dU = UU.deaths, null === XU || null === dU ? null : {
-          kills: XU,
-          deaths: dU,
-          ratio: 0 === dU ? 0 === XU ? "0.00" : null : (XU / dU).toFixed(2)
+        result: CC.result,
+        resultKey: null === CC.result ? null : nC[CC.result],
+        teamColour: zC,
+        teamName: null === zC ? null : CC.team,
+        place: CC.left ? null : CC.place,
+        kd: (cC = CC.kills, gC = CC.deaths, null === cC || null === gC ? null : {
+          kills: cC,
+          deaths: gC,
+          ratio: 0 === gC ? 0 === cC ? "0.00" : null : (cC / gC).toFixed(2)
         }),
-        stats: UU.stats.flatMap((UU => {
-          const pU = (0, cU.c)(nU, UU.key);
-          return void 0 === pU ? [] : [{
-            key: UU.key,
-            value: UU.value,
-            ...pU
+        stats: CC.stats.flatMap((CC => {
+          const FC = (0, wC.b)(MC, CC.key);
+          return void 0 === FC ? [] : [{
+            key: CC.key,
+            value: CC.value,
+            ...FC
           }]
         })),
-        award: UU.award,
-        potg: null !== UU.potgEntityId,
-        saved: UU.saved,
-        left: UU.left
+        award: CC.award,
+        potg: null !== CC.potgEntityId,
+        saved: CC.saved,
+        left: CC.left
       };
-      var XU, dU
+      var cC, gC
     }
 
-    function KU(UU) {
-      return Array.isArray(null === UU || void 0 === UU ? void 0 : UU.entries)
+    function iC(CC) {
+      return Array.isArray(null === CC || void 0 === CC ? void 0 : CC.entries)
     }
 
-    function VU(UU) {
-      const pU = UU,
-        aU = null === pU || void 0 === pU ? void 0 : pU.report;
-      return void 0 !== (null === pU || void 0 === pU ? void 0 : pU.potg) && [null === aU || void 0 === aU ? void 0 : aU.players, null === aU || void 0 === aU ? void 0 : aU.winnerIndices, null === aU || void 0 === aU ? void 0 : aU.svpIndices, null === aU || void 0 === aU ? void 0 : aU.columns, null === aU || void 0 === aU ? void 0 : aU.advanced].every((UU => Array.isArray(UU)))
+    function tC(CC) {
+      const FC = CC,
+        zC = null === FC || void 0 === FC ? void 0 : FC.report;
+      return void 0 !== (null === FC || void 0 === FC ? void 0 : FC.potg) && [null === zC || void 0 === zC ? void 0 : zC.players, null === zC || void 0 === zC ? void 0 : zC.winnerIndices, null === zC || void 0 === zC ? void 0 : zC.svpIndices, null === zC || void 0 === zC ? void 0 : zC.columns, null === zC || void 0 === zC ? void 0 : zC.advanced].every((CC => Array.isArray(CC)))
     }
 
-    function bU(UU) {
-      return UU instanceof XU.c && 435 === UU.httpCode && (0, dU.k)(UU.responseBody)
+    function JC(CC) {
+      return CC instanceof cC.b && 435 === CC.httpCode && (0, gC.j)(CC.responseBody)
     }
 
-    function CU(UU) {
-      const pU = Math.max(0, Math.round(UU / 1e3)),
-        aU = Math.floor(pU / 3600),
-        EU = Math.floor(pU % 3600 / 60),
-        cU = String(pU % 60).padStart(2, "0");
-      return aU > 0 ? `${aU}:${String(EU).padStart(2,"0")}:${cU}` : `${EU}:${cU}`
+    function fC(CC) {
+      const FC = Math.max(0, Math.round(CC / 1e3)),
+        zC = Math.floor(FC / 3600),
+        IC = Math.floor(FC % 3600 / 60),
+        wC = String(FC % 60).padStart(2, "0");
+      return zC > 0 ? `${zC}:${String(IC).padStart(2,"0")}:${wC}` : `${IC}:${wC}`
     }
 
-    function rU(UU, pU, aU) {
-      return (0, EU.T)(UU, pU, aU)
+    function UC(CC, FC, zC) {
+      return (0, IC.Y)(CC, FC, zC)
     }
 
-    function TU(UU) {
-      var pU, aU;
-      const EU = sU.e,
-        XU = null !== (pU = (0, cU.c)(EU, UU)) && void 0 !== pU ? pU : (0, cU.c)(EU, UU.split("_")[0]);
-      return null !== (aU = null === XU || void 0 === XU ? void 0 : XU.title) && void 0 !== aU ? aU : null
+    function SC(CC) {
+      var FC, zC;
+      const IC = kC.e,
+        cC = null !== (FC = (0, wC.b)(IC, CC)) && void 0 !== FC ? FC : (0, wC.b)(IC, CC.split("_")[0]);
+      return null !== (zC = null === cC || void 0 === cC ? void 0 : cC.title) && void 0 !== zC ? zC : null
     }
 
-    function fU(UU, pU, aU) {
-      return !pU && UU + dU.g < aU
+    function PC(CC, FC, zC) {
+      return !FC && CC + gC.g < zC
     }
 
-    function WU(UU, pU) {
-      return null !== pU && void 0 !== pU ? pU : UU
+    function WC(CC, FC) {
+      return null !== FC && void 0 !== FC ? FC : CC
     }
 
-    function qU(UU, pU, aU) {
-      var EU;
-      const cU = null !== (EU = aU.saved.get(UU)) && void 0 !== EU ? EU : pU;
-      return null !== cU && aU.removed.has(cU) ? null : cU
+    function VC(CC, FC, zC) {
+      var IC;
+      const wC = null !== (IC = zC.saved.get(CC)) && void 0 !== IC ? IC : FC;
+      return null !== wC && zC.removed.has(wC) ? null : wC
     }
 
-    function lU(UU, pU) {
-      const aU = qU(UU.key, UU.savedKey, pU),
-        EU = null !== aU;
-      return EU === UU.saved && aU === UU.savedKey ? UU : {
-        ...UU,
-        saved: EU,
-        savedKey: aU
+    function aC(CC, FC) {
+      const zC = VC(CC.key, CC.savedKey, FC),
+        IC = null !== zC;
+      return IC === CC.saved && zC === CC.savedKey ? CC : {
+        ...CC,
+        saved: IC,
+        savedKey: zC
       }
     }
 
-    function RU(UU) {
-      var pU;
-      const aU = null === UU.viewerIndex || UU.viewerIndex === UU.ownerIndex ? void 0 : UU.report.players[UU.viewerIndex];
-      return (0, DU.i)(UU.report, FU(UU), null !== (pU = null === aU || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null)
+    function HC(CC) {
+      var FC;
+      const zC = null === CC.viewerIndex || CC.viewerIndex === CC.ownerIndex ? void 0 : CC.report.players[CC.viewerIndex];
+      return (0, vC.l)(CC.report, RC(CC), null !== (FC = null === zC || void 0 === zC ? void 0 : zC.id) && void 0 !== FC ? FC : null)
     }
 
-    function FU(UU) {
-      var pU, aU;
-      return null === UU.ownerIndex ? null : null !== (pU = null === (aU = UU.report.players[UU.ownerIndex]) || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null
+    function RC(CC) {
+      var FC, zC;
+      return null === CC.ownerIndex ? null : null !== (FC = null === (zC = CC.report.players[CC.ownerIndex]) || void 0 === zC ? void 0 : zC.id) && void 0 !== FC ? FC : null
     }
 
-    function PU(UU) {
-      return null !== UU.potg && null !== UU.potg.playerIndex && UU.potg.playerIndex === UU.viewerIndex
+    function OC(CC) {
+      return null !== CC.potg && null !== CC.potg.playerIndex && CC.potg.playerIndex === CC.viewerIndex
     }
 
-    function IU(UU) {
-      var pU, aU, EU, cU;
-      const XU = null !== (pU = null === (aU = UU.potg) || void 0 === aU ? void 0 : aU.playerIndex) && void 0 !== pU ? pU : null;
-      return null === XU ? null : null !== (EU = null === (cU = UU.report.players[XU]) || void 0 === cU ? void 0 : cU.name) && void 0 !== EU ? EU : null
+    function bC(CC) {
+      var FC, zC, IC, wC;
+      const cC = null !== (FC = null === (zC = CC.potg) || void 0 === zC ? void 0 : zC.playerIndex) && void 0 !== FC ? FC : null;
+      return null === cC ? null : null !== (IC = null === (wC = CC.report.players[cC]) || void 0 === wC ? void 0 : wC.name) && void 0 !== IC ? IC : null
     }
 
-    function ZU(UU) {
-      var pU;
-      return null === UU.potg ? null : null !== (pU = Reflect.get(UU.potg, "entityId")) && void 0 !== pU ? pU : null
+    function xC(CC) {
+      var FC;
+      return null === CC.potg ? null : null !== (FC = Reflect.get(CC.potg, "entityId")) && void 0 !== FC ? FC : null
     }
 
-    function xU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function ZC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, hU.e)((0, HU.e)(pU), (0, hU.k)(UU, aU))
+      return (0, GC.e)((0, yC.c)(FC), (0, GC.j)(CC, zC))
     }
 
-    function zU(UU) {
-      return void 0 === UU.highlights || !0 === UU.savedMatchesHidden ? null : UU.highlights
+    function EC(CC) {
+      return void 0 === CC.highlights || !0 === CC.savedMatchesHidden ? null : CC.highlights
     }
   },
-  11108: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => bU,
-      e: () => CU
+  11218: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => JC,
+      e: () => fC
     });
-    var EU = aU(76),
-      cU = aU(3945),
-      XU = aU(11080),
-      dU = aU(2056),
-      HU = aU(11072),
-      sU = aU(11086);
-    const hU = {
-      save: XU.i,
-      remove: XU.g
+    var IC = zC(81),
+      wC = zC(3969),
+      cC = zC(11184),
+      gC = zC(2052),
+      yC = zC(11175),
+      kC = zC(11192);
+    const GC = {
+      save: cC.i,
+      remove: cC.h
     };
 
-    function DU(UU) {
-      const pU = new Error(`Social answered with no ${UU}`);
-      return console.error(pU), pU
+    function vC(CC) {
+      const FC = new Error(`Social answered with no ${CC}`);
+      return console.error(FC), FC
     }
 
-    function vU(UU, pU, aU) {
+    function pC(CC, FC, zC) {
       return {
-        async getPage(aU, EU) {
-          const cU = await dU.e.getMatchHistory(UU, pU, aU, EU);
-          if (!(0, HU.l)(cU)) throw DU("match history page");
-          return cU
+        async getPage(zC, IC) {
+          const wC = await gC.d.getMatchHistory(CC, FC, zC, IC);
+          if (!(0, yC.l)(wC)) throw vC("match history page");
+          return wC
         },
-        async getReport(EU) {
-          const cU = await dU.e.getMatchReport(UU, EU, aU ? null : pU);
-          if (!(0, HU.r)(cU)) throw DU("match report");
-          return cU
+        async getReport(IC) {
+          const wC = await gC.d.getMatchReport(CC, IC, zC ? null : FC);
+          if (!(0, yC.r)(wC)) throw vC("match report");
+          return wC
         },
-        saver: aU && (0, sU.d)(UU.type) ? hU : null
+        saver: zC && (0, kC.e)(CC.type) ? GC : null
       }
     }
 
-    function AU() {
+    function nC() {
       return Promise.reject(new Error("No sample data in player builds"))
     }
-    const nU = [];
+    const MC = [];
 
-    function MU(UU) {
-      return "ok" in UU && UU.ok && nU.unshift(UU.clip), UU
+    function NC(CC) {
+      return "ok" in CC && CC.ok && MC.unshift(CC.clip), CC
     }
-    const KU = {
-      save: UU => AU().then((pU => pU.labMatchSaver().save(UU))).then(MU),
-      remove: UU => AU().then((pU => pU.labMatchSaver().remove(UU))).then((pU => {
-        const aU = nU.findIndex((pU => pU.clipId === UU));
-        return pU && aU >= 0 && nU.splice(aU, 1), pU
+    const iC = {
+      save: CC => nC().then((FC => FC.labMatchSaver().save(CC))).then(NC),
+      remove: CC => nC().then((FC => FC.labMatchSaver().remove(CC))).then((FC => {
+        const zC = MC.findIndex((FC => FC.clipId === CC));
+        return FC && zC >= 0 && MC.splice(zC, 1), FC
       }))
     };
 
-    function VU() {
-      const UU = Date.now();
-      let pU = null;
-      const aU = () => (pU ??= AU().then((pU => pU.labMatchHistorySource("matches", UU))), pU);
+    function tC() {
+      const CC = Date.now();
+      let FC = null;
+      const zC = () => (FC ??= nC().then((FC => FC.labMatchHistorySource("matches", CC))), FC);
       return {
-        getPage: (UU, pU) => aU().then((aU => aU.getPage(UU, pU))),
-        getReport: UU => aU().then((pU => pU.getReport(UU))),
-        saver: KU
+        getPage: (CC, FC) => zC().then((zC => zC.getPage(CC, FC))),
+        getReport: CC => zC().then((FC => FC.getReport(CC))),
+        saver: iC
       }
     }
 
-    function bU(UU, pU, aU, EU) {
-      return aU && EU ? VU() : vU(UU, pU, aU)
+    function JC(CC, FC, zC, IC) {
+      return zC && IC ? tC() : pC(CC, FC, zC)
     }
 
-    function CU(UU, pU) {
-      const aU = (0, cU.c)("matchHistory") && UU,
-        [dU, HU] = (0, EU.useState)(null),
-        sU = (0, XU.m)().version;
-      return (0, EU.useEffect)((() => {
-        if (!aU) return;
-        let UU = !1;
-        return AU().then((pU => {
-          UU || HU([...nU, ...pU.labSavedClips(Date.now())])
-        }), (UU => {
-          console.warn("Failed to load sample saved matches", UU)
+    function fC(CC, FC) {
+      const zC = (0, wC.d)("matchHistory") && CC,
+        [gC, yC] = (0, IC.useState)(null),
+        kC = (0, cC.m)().version;
+      return (0, IC.useEffect)((() => {
+        if (!zC) return;
+        let CC = !1;
+        return nC().then((FC => {
+          CC || yC([...MC, ...FC.labSavedClips(Date.now())])
+        }), (CC => {
+          console.warn("Failed to load sample saved matches", CC)
         })), () => {
-          UU = !0
+          CC = !0
         }
-      }), [aU, sU]), aU ? {
-        clips: dU,
-        saver: KU,
-        sample: aU
+      }), [zC, kC]), zC ? {
+        clips: gC,
+        saver: iC,
+        sample: zC
       } : {
-        clips: pU,
-        saver: UU ? hU : null,
-        sample: aU
+        clips: FC,
+        saver: CC ? GC : null,
+        sample: zC
       }
     }
   },
-  11086: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU,
-      e: () => XU
+  11192: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => wC,
+      g: () => cC
     });
-    var EU = aU(1243);
+    var IC = zC(1289);
 
-    function cU(UU) {
-      return null !== UU && UU !== EU.c.ANONYMOUS
+    function wC(CC) {
+      return null !== CC && CC !== IC.e.ANONYMOUS
     }
 
-    function XU(UU) {
-      switch (UU) {
+    function cC(CC) {
+      switch (CC) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -319,78 +319,78 @@ export const modules = {
       }
     }
   },
-  11080: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => hU,
-      e: () => DU,
-      g: () => HU,
-      i: () => dU,
-      m: () => vU
+  11184: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => GC,
+      f: () => vC,
+      h: () => yC,
+      i: () => gC,
+      m: () => pC
     });
-    var EU = aU(2056),
-      cU = aU(1484),
-      XU = aU(5625);
-    async function dU(UU) {
+    var IC = zC(2052),
+      wC = zC(1479),
+      cC = zC(5607);
+    async function gC(CC) {
       try {
-        return await EU.e.saveMatchHighlight(await cU.userContextManager.getCurrentUserContext(), UU)
-      } catch (pU) {
-        return console.warn("Couldn't save the match", pU), {
+        return await IC.d.saveMatchHighlight(await wC.userContextManager.getCurrentUserContext(), CC)
+      } catch (FC) {
+        return console.warn("Couldn't save the match", FC), {
           error: "failed"
         }
       }
     }
-    async function HU(UU) {
+    async function yC(CC) {
       try {
-        return await EU.e.removeMatchHighlight(await cU.userContextManager.getCurrentUserContext(), UU), !0
-      } catch (pU) {
-        return console.warn("Couldn't remove the saved match", pU), !1
+        return await IC.d.removeMatchHighlight(await wC.userContextManager.getCurrentUserContext(), CC), !0
+      } catch (FC) {
+        return console.warn("Couldn't remove the saved match", FC), !1
       }
     }
-    const sU = new XU.c({
+    const kC = new cC.d({
       saved: new Map,
       removed: new Set,
       version: 0
     });
 
-    function hU(UU, pU) {
+    function GC(CC, FC) {
       const {
-        saved: aU,
-        removed: EU,
-        version: cU
-      } = sU.get(), XU = new Set(EU);
-      XU.delete(pU), sU.set({
-        saved: new Map(aU).set(UU, pU),
-        removed: XU,
-        version: cU + 1
+        saved: zC,
+        removed: IC,
+        version: wC
+      } = kC.get(), cC = new Set(IC);
+      cC.delete(FC), kC.set({
+        saved: new Map(zC).set(CC, FC),
+        removed: cC,
+        version: wC + 1
       })
     }
 
-    function DU(UU) {
+    function vC(CC) {
       const {
-        saved: pU,
-        removed: aU,
-        version: EU
-      } = sU.get();
-      sU.set({
-        saved: pU,
-        removed: new Set(aU).add(UU),
-        version: EU + 1
+        saved: FC,
+        removed: zC,
+        version: IC
+      } = kC.get();
+      kC.set({
+        saved: FC,
+        removed: new Set(zC).add(CC),
+        version: IC + 1
       })
     }
 
-    function vU() {
-      return (0, XU.d)(sU)
+    function pC() {
+      return (0, cC.h)(kC)
     }
   },
-  11103: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => cU,
-      d: () => EU
+  11209: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC,
+      c: () => IC
     });
-    const EU = 3,
-      cU = 20
+    const IC = 3,
+      wC = 20
   },
-  10988: () => {}
+  11083: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

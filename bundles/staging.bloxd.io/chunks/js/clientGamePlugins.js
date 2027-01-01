@@ -1,236 +1,236 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  43361: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => HU,
-      f: () => sU
+  43097: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      h: () => kC
     });
-    var EU = aU(76),
-      cU = aU(31),
-      XU = aU(2010);
-    const dU = "crouchKeyHint";
+    var IC = zC(81),
+      wC = zC(37),
+      cC = zC(1981);
+    const gC = "crouchKeyHint";
 
-    function HU(UU) {
-      cU.n.Ov(dU, UU)
+    function yC(CC) {
+      wC.k.sp(gC, CC)
     }
 
-    function sU() {
-      const [UU, pU] = (0, EU.useState)(!1), aU = (0, EU.useRef)(null);
-      return (0, XU.c)("crouchKeyHint", (UU => {
-        null !== aU.current && clearTimeout(aU.current), pU(UU > 0), aU.current = UU > 0 ? setTimeout((() => {
-          pU(!1)
-        }), UU) : null
-      })), (0, EU.useEffect)((() => () => {
-        null !== aU.current && clearTimeout(aU.current)
-      }), []), UU
+    function kC() {
+      const [CC, FC] = (0, IC.useState)(!1), zC = (0, IC.useRef)(null);
+      return (0, cC.d)("crouchKeyHint", (CC => {
+        null !== zC.current && clearTimeout(zC.current), FC(CC > 0), zC.current = CC > 0 ? setTimeout((() => {
+          FC(!1)
+        }), CC) : null
+      })), (0, IC.useEffect)((() => () => {
+        null !== zC.current && clearTimeout(zC.current)
+      }), []), CC
     }
   },
-  66599: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => hU,
-      g: () => EU,
-      k: () => HU,
-      l: () => cU,
-      n: () => dU
+  65934: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => GC,
+      f: () => IC,
+      j: () => yC,
+      n: () => wC,
+      r: () => gC
     });
-    const EU = 1.001,
-      cU = .501,
-      XU = .025,
-      dU = .75;
-    const HU = .08,
-      sU = 4;
+    const IC = 1.001,
+      wC = .501,
+      cC = .025,
+      gC = .75;
+    const yC = .08,
+      kC = 4;
 
-    function hU() {
-      const UU = cU,
-        pU = XU,
-        aU = UU - pU / 2,
-        EU = (2 * UU - 2 * pU) / (2 * sU - 1),
-        dU = [];
-      for (const cU of [-aU, aU])
-        for (const XU of [-aU, aU])
-          for (let aU = 0; aU < sU; aU++) {
-            const HU = -UU + pU + EU * (2 * aU + .5);
-            dU.push([EU, pU, pU, HU, cU, XU]), dU.push([pU, EU, pU, cU, HU, XU]), dU.push([pU, pU, EU, cU, XU, HU])
+    function GC() {
+      const CC = wC,
+        FC = cC,
+        zC = CC - FC / 2,
+        IC = (2 * CC - 2 * FC) / (2 * kC - 1),
+        gC = [];
+      for (const wC of [-zC, zC])
+        for (const cC of [-zC, zC])
+          for (let zC = 0; zC < kC; zC++) {
+            const yC = -CC + FC + IC * (2 * zC + .5);
+            gC.push([IC, FC, FC, yC, wC, cC]), gC.push([FC, IC, FC, wC, yC, cC]), gC.push([FC, FC, IC, wC, cC, yC])
           }
-      for (const cU of [-aU, aU])
-        for (const UU of [-aU, aU])
-          for (const EU of [-aU, aU]) dU.push([pU, pU, pU, cU, UU, EU]);
-      return dU
+      for (const wC of [-zC, zC])
+        for (const CC of [-zC, zC])
+          for (const IC of [-zC, zC]) gC.push([FC, FC, FC, wC, CC, IC]);
+      return gC
     }
   },
-  55682: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => XU,
-      g: () => dU
+  55314: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC,
+      f: () => gC
     });
-    var EU = aU(4816);
+    var IC = zC(4830);
 
-    function cU(UU) {
-      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
+    function wC(CC) {
+      return void 0 === CC ? void 0 : [CC[0], CC[1], CC[2]]
     }
 
-    function XU(UU) {
-      const pU = UU.particles;
+    function cC(CC) {
+      const FC = CC.particles;
       return {
         opts: {
-          texture: pU.texture,
-          capacity: pU.capacity,
-          minLifeTime: pU.minLifeTime,
-          maxLifeTime: pU.maxLifeTime,
-          minSize: pU.minSize,
-          maxSize: pU.maxSize,
-          minEmitPower: pU.minEmitPower,
-          maxEmitPower: pU.maxEmitPower,
-          emitRate: pU.emitRate,
-          gravity: cU(pU.gravity),
-          dir1: cU(pU.dir1),
-          dir2: cU(pU.dir2),
-          colorGradients: pU.colorGradients,
-          blendMode: pU.blendMode
+          texture: FC.texture,
+          capacity: FC.capacity,
+          minLifeTime: FC.minLifeTime,
+          maxLifeTime: FC.maxLifeTime,
+          minSize: FC.minSize,
+          maxSize: FC.maxSize,
+          minEmitPower: FC.minEmitPower,
+          maxEmitPower: FC.maxEmitPower,
+          emitRate: FC.emitRate,
+          gravity: wC(FC.gravity),
+          dir1: wC(FC.dir1),
+          dir2: wC(FC.dir2),
+          colorGradients: FC.colorGradients,
+          blendMode: FC.blendMode
         },
-        half: [pU.width / 2, pU.height / 2, pU.depth / 2]
+        half: [FC.width / 2, FC.height / 2, FC.depth / 2]
       }
     }
 
-    function dU(UU, pU) {
-      const aU = aU => {
-        switch (UU.blendMode) {
-          case EU.e.OneOne:
-            return [aU[0] * pU, aU[1] * pU, aU[2] * pU, aU[3]];
-          case EU.e.Multiply:
-            return [255 - (255 - aU[0]) * pU, 255 - (255 - aU[1]) * pU, 255 - (255 - aU[2]) * pU, aU[3]];
+    function gC(CC, FC) {
+      const zC = zC => {
+        switch (CC.blendMode) {
+          case IC.e.OneOne:
+            return [zC[0] * FC, zC[1] * FC, zC[2] * FC, zC[3]];
+          case IC.e.Multiply:
+            return [255 - (255 - zC[0]) * FC, 255 - (255 - zC[1]) * FC, 255 - (255 - zC[2]) * FC, zC[3]];
           default:
-            return [aU[0], aU[1], aU[2], aU[3] * pU]
+            return [zC[0], zC[1], zC[2], zC[3] * FC]
         }
       };
       return {
-        ...UU,
-        colorGradients: UU.colorGradients.map((UU => ({
-          ...UU,
-          minColor: aU(UU.minColor),
-          ...UU.maxColor && {
-            maxColor: aU(UU.maxColor)
+        ...CC,
+        colorGradients: CC.colorGradients.map((CC => ({
+          ...CC,
+          minColor: zC(CC.minColor),
+          ...CC.maxColor && {
+            maxColor: zC(CC.maxColor)
           }
         })))
       }
     }
   },
-  8730: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => DU,
-      h: () => vU
+  8783: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => vC,
+      f: () => pC
     });
-    var EU = aU(8734),
-      cU = aU(28);
-    const XU = .25,
-      dU = .85,
-      HU = .02,
-      sU = .01;
+    var IC = zC(8789),
+      wC = zC(29);
+    const cC = .25,
+      gC = .85,
+      yC = .02,
+      kC = .01;
 
-    function hU(UU, pU, aU, EU, cU, XU, HU) {
+    function GC(CC, FC, zC, IC, wC, cC, yC) {
       const {
-        waveform: sU,
-        pitchHz: hU,
-        attackMs: DU,
-        releaseMs: vU,
-        lowpassHz: AU
-      } = aU, nU = cU + EU.durationMs / 1e3, MU = hU * 2 ** (EU.semitones / 12), KU = UU.createOscillator();
-      KU.type = sU, KU.frequency.setValueAtTime(MU, cU), KU.frequency.exponentialRampToValueAtTime(MU * 2 ** (EU.glideSemitones / 12), nU);
-      const VU = cU + Math.min(DU, EU.durationMs) / 1e3,
-        bU = UU.createGain();
-      bU.gain.setValueAtTime(0, cU), bU.gain.linearRampToValueAtTime(XU, VU), bU.gain.linearRampToValueAtTime(XU * dU, Math.max(VU, nU - vU / 1e3)), bU.gain.linearRampToValueAtTime(0, nU);
-      const CU = [KU];
-      if (null !== AU) {
-        const pU = UU.createBiquadFilter();
-        pU.type = "lowpass", pU.frequency.value = AU, CU.push(pU)
+        waveform: kC,
+        pitchHz: GC,
+        attackMs: vC,
+        releaseMs: pC,
+        lowpassHz: nC
+      } = zC, MC = wC + IC.durationMs / 1e3, NC = GC * 2 ** (IC.semitones / 12), iC = CC.createOscillator();
+      iC.type = kC, iC.frequency.setValueAtTime(NC, wC), iC.frequency.exponentialRampToValueAtTime(NC * 2 ** (IC.glideSemitones / 12), MC);
+      const tC = wC + Math.min(vC, IC.durationMs) / 1e3,
+        JC = CC.createGain();
+      JC.gain.setValueAtTime(0, wC), JC.gain.linearRampToValueAtTime(cC, tC), JC.gain.linearRampToValueAtTime(cC * gC, Math.max(tC, MC - pC / 1e3)), JC.gain.linearRampToValueAtTime(0, MC);
+      const fC = [iC];
+      if (null !== nC) {
+        const FC = CC.createBiquadFilter();
+        FC.type = "lowpass", FC.frequency.value = nC, fC.push(FC)
       }
-      CU.push(bU, pU);
-      for (let dU = 1; dU < CU.length; dU++) CU[dU - 1].connect(CU[dU]);
-      return KU.onended = () => {
-        for (const UU of CU.slice(0, -1)) UU.disconnect();
-        HU()
-      }, KU.start(cU), KU.stop(nU), KU
+      fC.push(JC, FC);
+      for (let gC = 1; gC < fC.length; gC++) fC[gC - 1].connect(fC[gC]);
+      return iC.onended = () => {
+        for (const CC of fC.slice(0, -1)) CC.disconnect();
+        yC()
+      }, iC.start(wC), iC.stop(MC), iC
     }
 
-    function DU(UU, pU, aU, EU, cU, dU) {
-      if (0 === EU.length) return dU(), () => {};
-      const DU = XU * aU.volume * cU,
-        vU = UU.createGain();
-      vU.connect(pU);
-      const AU = UU.currentTime + HU,
-        nU = new Set;
-      for (const XU of EU) {
-        const pU = hU(UU, vU, aU, XU, AU + XU.atMs / 1e3, DU * XU.level, (() => {
-          nU.delete(pU), 0 === nU.size && (vU.disconnect(), dU())
+    function vC(CC, FC, zC, IC, wC, gC) {
+      if (0 === IC.length) return gC(), () => {};
+      const vC = cC * zC.volume * wC,
+        pC = CC.createGain();
+      pC.connect(FC);
+      const nC = CC.currentTime + yC,
+        MC = new Set;
+      for (const cC of IC) {
+        const FC = GC(CC, pC, zC, cC, nC + cC.atMs / 1e3, vC * cC.level, (() => {
+          MC.delete(FC), 0 === MC.size && (pC.disconnect(), gC())
         }));
-        nU.add(pU)
+        MC.add(FC)
       }
       return () => {
-        const pU = UU.currentTime;
-        vU.gain.setTargetAtTime(0, pU, sU);
-        for (const UU of nU) try {
-          UU.stop(pU + 5 * sU)
+        const FC = CC.currentTime;
+        pC.gain.setTargetAtTime(0, FC, kC);
+        for (const CC of MC) try {
+          CC.stop(FC + 5 * kC)
         } catch {}
       }
     }
 
-    function vU(UU, pU) {
-      var aU;
-      const XU = EU.Howler.ctx,
-        dU = EU.Howler.masterGain;
-      if (!XU || !dU || !cU.e.get("soundOnFromAd")) return () => {};
-      const HU = EU.Howler;
-      return null === (aU = HU._autoResume) || void 0 === aU || aU.call(HU), DU(XU, dU, UU, pU, cU.e.get("soundVolume"), (() => {
-        var UU;
-        null === (UU = HU._autoSuspend) || void 0 === UU || UU.call(HU)
+    function pC(CC, FC) {
+      var zC;
+      const cC = IC.Howler.ctx,
+        gC = IC.Howler.masterGain;
+      if (!cC || !gC || !wC.b.get("soundOnFromAd")) return () => {};
+      const yC = IC.Howler;
+      return null === (zC = yC._autoResume) || void 0 === zC || zC.call(yC), vC(cC, gC, CC, FC, wC.b.get("soundVolume"), (() => {
+        var CC;
+        null === (CC = yC._autoSuspend) || void 0 === CC || CC.call(yC)
       }))
     }
   },
-  66556: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      closeClientGame: () => Da,
-      createDefaultClientPlugins: () => ha
+  65902: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      closeClientGame: () => Gz,
+      createDefaultClientPlugins: () => kz
     });
-    var EU = aU(153);
+    var IC = zC(169);
 
-    function cU() {
-      let UU;
+    function wC() {
+      let CC;
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(pU, aU, cU, XU, dU, HU) {
-          var sU, hU;
-          if ("Iron Chest" !== UU.getMetaInfo(dU).rootName) return;
-          if (!UU.hasEffect(pU, "Thief")) return;
-          const DU = UU.getBlockData(aU, cU, XU);
-          return UU.getPlayerDbId(pU) !== (null === DU || void 0 === DU || null === (sU = DU.persisted) || void 0 === sU || null === (hU = sU.shared) || void 0 === hU ? void 0 : hU.ownerDbId) ? (UU.sendMessage(pU, [{
+        onPlayerAttemptAltAction(FC, zC, wC, cC, gC, yC) {
+          var kC, GC;
+          if ("Iron Chest" !== CC.getMetaInfo(gC).rootName) return;
+          if (!CC.hasEffect(FC, "Thief")) return;
+          const vC = CC.getBlockData(zC, wC, cC);
+          return CC.getPlayerDbId(FC) !== (null === vC || void 0 === vC || null === (kC = vC.persisted) || void 0 === kC || null === (GC = kC.shared) || void 0 === GC ? void 0 : GC.ownerDbId) ? (CC.sendMessage(FC, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: EU.y.redUiText
+              color: IC.x.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var XU = aU(4816),
-      dU = aU(789);
-    const HU = 8.4,
-      sU = 1e-4,
-      hU = .15,
-      DU = .04,
-      vU = [.12, .04, .12],
-      AU = 26,
-      nU = {
+    var cC = zC(4830),
+      gC = zC(830);
+    const yC = 8.4,
+      kC = 1e-4,
+      GC = .15,
+      vC = .04,
+      pC = [.12, .04, .12],
+      nC = 26,
+      MC = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: sU,
-        maxLifeTime: sU,
+        minLifeTime: kC,
+        maxLifeTime: kC,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -243,9 +243,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: XU.e.Standard
+        blendMode: cC.e.Standard
       },
-      MU = {
+      NC = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -255,7 +255,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: AU,
+        emitRate: nC,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -269,161 +269,161 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: XU.e.Standard
+        blendMode: cC.e.Standard
       },
-      KU = [0, 0, 0],
-      VU = [0, 0, 0];
+      iC = [0, 0, 0],
+      tC = [0, 0, 0];
 
-    function bU(UU) {
-      const pU = new Map;
-      let aU = null;
+    function JC(CC) {
+      const FC = new Map;
+      let zC = null;
 
-      function EU(UU) {
-        var pU, aU;
-        null === (pU = UU.bubbles) || void 0 === pU || pU.stop(), null === (aU = UU.fish) || void 0 === aU || aU.stop()
+      function IC(CC) {
+        var FC, zC;
+        null === (FC = CC.bubbles) || void 0 === FC || FC.stop(), null === (zC = CC.fish) || void 0 === zC || zC.stop()
       }
 
-      function cU(aU) {
-        if (!aU.readDrawnPosition(UU, VU)) {
-          for (const UU of pU.values()) {
-            var EU;
-            null === (EU = UU.bubbles) || void 0 === EU || EU.setEmitRate(0)
+      function wC(zC) {
+        if (!zC.readDrawnPosition(CC, tC)) {
+          for (const CC of FC.values()) {
+            var IC;
+            null === (IC = CC.bubbles) || void 0 === IC || IC.setEmitRate(0)
           }
           return
         }
-        const cU = performance.now();
-        for (const [UU, dU] of pU) {
-          var XU;
-          if (null === (XU = dU.bubbles) || void 0 === XU || XU.setEmitRate(0), !aU.readDrawnPosition(UU, KU)) continue;
-          if (!((KU[0] - VU[0]) ** 2 + (KU[1] - VU[1]) ** 2 + (KU[2] - VU[2]) ** 2 < 900)) continue;
-          const pU = Math.max(0, dU.biteAt - cU),
-            EU = dU.approachDurationMs > 0 ? Math.min(1, 1 - pU / dU.approachDurationMs) : 1,
-            sU = (dU.approachDurationMs - pU) / 1e3,
-            bU = dU.phase + .25 * Math.sin(1.7 * sU + dU.phase),
-            CU = Math.min(dU.approachDurationMs / 3e3 * 2.8, HU) * (1 - EU) * (1 + .15 * Math.sin(2.1 * sU + dU.phase)),
-            rU = Math.min(1, 4 * (1 - EU)),
-            TU = (.45 * Math.sin(4.1 * sU + dU.phase) + .18 * Math.sin(9.7 * sU + 2 * dU.phase)) * rU,
-            fU = KU[0] + Math.cos(bU) * CU - Math.sin(bU) * TU,
-            WU = Math.ceil(dU.surfaceY),
-            qU = KU[2] + Math.sin(bU) * CU + Math.cos(bU) * TU,
+        const wC = performance.now();
+        for (const [CC, gC] of FC) {
+          var cC;
+          if (null === (cC = gC.bubbles) || void 0 === cC || cC.setEmitRate(0), !zC.readDrawnPosition(CC, iC)) continue;
+          if (!((iC[0] - tC[0]) ** 2 + (iC[1] - tC[1]) ** 2 + (iC[2] - tC[2]) ** 2 < 900)) continue;
+          const FC = Math.max(0, gC.biteAt - wC),
+            IC = gC.approachDurationMs > 0 ? Math.min(1, 1 - FC / gC.approachDurationMs) : 1,
+            kC = (gC.approachDurationMs - FC) / 1e3,
+            JC = gC.phase + .25 * Math.sin(1.7 * kC + gC.phase),
+            fC = Math.min(gC.approachDurationMs / 3e3 * 2.8, yC) * (1 - IC) * (1 + .15 * Math.sin(2.1 * kC + gC.phase)),
+            UC = Math.min(1, 4 * (1 - IC)),
+            SC = (.45 * Math.sin(4.1 * kC + gC.phase) + .18 * Math.sin(9.7 * kC + 2 * gC.phase)) * UC,
+            PC = iC[0] + Math.cos(JC) * fC - Math.sin(JC) * SC,
+            WC = Math.ceil(gC.surfaceY),
+            VC = iC[2] + Math.sin(JC) * fC + Math.cos(JC) * SC,
             {
-              fishAt: lU,
-              bubblesAt: RU
-            } = dU;
-          lU[0] = RU[0] = fU, lU[1] = WU + hU, RU[1] = WU + DU, lU[2] = RU[2] = qU, dU.fish ??= aU.createParticles(nU, {
-            pos: lU
-          }), dU.fish.moveTo(lU), dU.fish.emit(1), dU.bubbles ??= aU.createParticles(MU, {
-            pos: RU,
-            half: vU
-          }), dU.bubbles.moveTo(RU), dU.bubbles.setEmitRate(AU + 32 * (.5 + .5 * Math.sin(9 * sU + dU.phase)) ** 4 + 13 * EU)
+              fishAt: aC,
+              bubblesAt: HC
+            } = gC;
+          aC[0] = HC[0] = PC, aC[1] = WC + GC, HC[1] = WC + vC, aC[2] = HC[2] = VC, gC.fish ??= zC.createParticles(MC, {
+            pos: aC
+          }), gC.fish.moveTo(aC), gC.fish.emit(1), gC.bubbles ??= zC.createParticles(NC, {
+            pos: HC,
+            half: pC
+          }), gC.bubbles.moveTo(HC), gC.bubbles.setEmitRate(nC + 32 * (.5 + .5 * Math.sin(9 * kC + gC.phase)) ** 4 + 13 * IC)
         }
       }
       return {
-        onCreate(UU) {
-          aU = UU
+        onCreate(CC) {
+          zC = CC
         },
         onAfterRender() {
-          aU && cU(aU)
+          zC && wC(zC)
         },
         onClose() {
-          for (const UU of pU.values()) EU(UU);
-          pU.clear(), aU = null
+          for (const CC of FC.values()) IC(CC);
+          FC.clear(), zC = null
         },
-        onReceivedMessageFromServer(UU, aU) {
-          if (UU !== dU.q) return;
+        onReceivedMessageFromServer(CC, zC) {
+          if (CC !== gC.t) return;
           const {
-            hookId: cU,
-            waiting: XU
-          } = aU;
-          if (XU) pU.has(cU) || pU.set(cU, {
+            hookId: wC,
+            waiting: cC
+          } = zC;
+          if (cC) FC.has(wC) || FC.set(wC, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + XU.remainingMs,
-            approachDurationMs: XU.durationMs,
-            surfaceY: XU.surfaceY,
+            biteAt: performance.now() + cC.remainingMs,
+            approachDurationMs: cC.durationMs,
+            surfaceY: cC.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const UU = pU.get(cU);
-            UU && EU(UU), pU.delete(cU)
+            const CC = FC.get(wC);
+            CC && IC(CC), FC.delete(wC)
           }
         }
       }
     }
-    var CU = aU(8730),
-      rU = aU(8721);
+    var fC = zC(8783),
+      UC = zC(8774);
 
-    function TU(UU) {
-      let pU, aU = null,
-        EU = null;
-      const cU = () => {
-        var UU;
-        null === (UU = EU) || void 0 === UU || UU(), EU = null
+    function SC(CC) {
+      let FC, zC = null,
+        IC = null;
+      const wC = () => {
+        var CC;
+        null === (CC = IC) || void 0 === CC || CC(), IC = null
       };
       return {
-        onCreate(EU) {
-          pU = EU, aU = pU.getClientOption(UU, "dialogue")
+        onCreate(IC) {
+          FC = IC, zC = FC.getClientOption(CC, "dialogue")
         },
         onAfterRender() {
-          if (!pU) return;
-          const XU = pU.getClientOption(UU, "dialogue");
-          if (XU === aU) return;
-          if (aU = XU, cU(), !XU || !1 === XU.animateIn) return;
+          if (!FC) return;
+          const cC = FC.getClientOption(CC, "dialogue");
+          if (cC === zC) return;
+          if (zC = cC, wC(), !cC || !1 === cC.animateIn) return;
           const {
-            plan: dU,
-            synth: HU
-          } = (0, rU.d)(XU);
-          HU && (EU = (0, CU.h)(HU, dU.blips))
+            plan: gC,
+            synth: yC
+          } = (0, UC.d)(cC);
+          yC && (IC = (0, fC.f)(yC, gC.blips))
         },
-        onClose: cU
+        onClose: wC
       }
     }
-    var fU = aU(10736),
-      WU = aU(66559);
-    const qU = [
+    var PC = zC(10817),
+      WC = zC(65908);
+    const VC = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      lU = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      RU = [0, 1, 2, 0, 2, 3];
+      aC = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      HC = [0, 1, 2, 0, 2, 3];
 
-    function FU(UU, pU, aU) {
-      var EU;
-      let [cU, XU, dU] = pU;
-      if (UU.hasPackModel("Furnace")) return null;
-      const HU = ((null !== (EU = UU.getMetaInfo(aU).rot) && void 0 !== EU ? EU : 1) - 1) * Math.PI / 2,
-        sU = Math.PI + HU,
-        hU = Math.cos(sU),
-        DU = Math.sin(sU),
-        vU = [];
-      for (const [MU, KU] of qU) vU.push(MU * hU, KU, -MU * DU);
-      const AU = {
-          positions: vU,
-          indices: RU,
-          uvs: lU
+    function RC(CC, FC, zC) {
+      var IC;
+      let [wC, cC, gC] = FC;
+      if (CC.hasPackModel("Furnace")) return null;
+      const yC = ((null !== (IC = CC.getMetaInfo(zC).rot) && void 0 !== IC ? IC : 1) - 1) * Math.PI / 2,
+        kC = Math.PI + yC,
+        GC = Math.cos(kC),
+        vC = Math.sin(kC),
+        pC = [];
+      for (const [NC, iC] of VC) pC.push(NC * GC, iC, -NC * vC);
+      const nC = {
+          positions: pC,
+          indices: HC,
+          uvs: aC
         },
-        nU = [cU + .5 + .51 * Math.sin(HU), XU + .375, dU + .5 + .51 * Math.cos(HU)];
-      return UU.createGameMesh(AU, {
+        MC = [wC + .5 + .51 * Math.sin(yC), cC + .375, gC + .5 + .51 * Math.cos(yC)];
+      return CC.createGameMesh(nC, {
         kind: "furnaceFire"
-      }, nU)
+      }, MC)
     }
 
-    function PU(UU) {
-      return Math.floor(UU / 200) % 3
+    function OC(CC) {
+      return Math.floor(CC / 200) % 3
     }
 
-    function IU(UU, pU, aU) {
-      UU.setGameMesh(pU, {
-        uvOffset: [0, aU / 3]
+    function bC(CC, FC, zC) {
+      CC.setGameMesh(FC, {
+        uvOffset: [0, zC / 3]
       })
     }
-    const ZU = [.12, .025, .12],
-      xU = fU.d,
-      zU = [{
+    const xC = [.12, .025, .12],
+      ZC = PC.e,
+      EC = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -436,7 +436,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: XU.e.Standard,
+          blendMode: cC.e.Standard,
           soft: !0
         },
         perSecond: 7
@@ -453,125 +453,125 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: XU.e.Add,
+          blendMode: cC.e.Add,
           soft: !1
         },
         perSecond: 6
       }];
 
-    function BU(UU, pU) {
-      var aU;
-      const EU = UU.getMetaInfo(pU);
-      return "Furnace" === EU.rootName ? null !== (aU = EU.rot) && void 0 !== aU ? aU : 1 : null
+    function QC(CC, FC) {
+      var zC;
+      const IC = CC.getMetaInfo(FC);
+      return "Furnace" === IC.rootName ? null !== (zC = IC.rot) && void 0 !== zC ? zC : 1 : null
     }
-    class uU {
+    class DC {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(UU, pU) {
-        const aU = UU.getBlockId(pU[0], pU[1], pU[2]),
-          EU = BU(UU, aU);
-        if (null === EU) return;
-        const cU = performance.now();
-        let XU = this.smokes.find((UU => UU.pos[0] === pU[0] && UU.pos[1] === pU[1] && UU.pos[2] === pU[2] && UU.rot === EU));
-        if (XU || (XU = {
-            pos: [pU[0], pU[1], pU[2]],
-            rot: EU,
-            endMs: cU,
+      start(CC, FC) {
+        const zC = CC.getBlockId(FC[0], FC[1], FC[2]),
+          IC = QC(CC, zC);
+        if (null === IC) return;
+        const wC = performance.now();
+        let cC = this.smokes.find((CC => CC.pos[0] === FC[0] && CC.pos[1] === FC[1] && CC.pos[2] === FC[2] && CC.rot === IC));
+        if (cC || (cC = {
+            pos: [FC[0], FC[1], FC[2]],
+            rot: IC,
+            endMs: wC,
             lastBurstMs: -1 / 0,
-            pending: new Array(zU.length).fill(0),
-            fire: FU(UU, pU, aU)
-          }, this.smokes.push(XU), null !== XU.fire && (IU(UU, XU.fire, PU(cU)), this.shownFireFrame = -1)), XU.endMs = cU + xU, this.smokes.length > 4) {
-          const pU = this.smokes.reduce(((UU, pU) => pU.endMs < UU.endMs ? pU : UU));
-          YU(UU, pU), this.smokes.splice(this.smokes.indexOf(pU), 1)
+            pending: new Array(EC.length).fill(0),
+            fire: RC(CC, FC, zC)
+          }, this.smokes.push(cC), null !== cC.fire && (bC(CC, cC.fire, OC(wC)), this.shownFireFrame = -1)), cC.endMs = wC + ZC, this.smokes.length > 4) {
+          const FC = this.smokes.reduce(((CC, FC) => FC.endMs < CC.endMs ? FC : CC));
+          uC(CC, FC), this.smokes.splice(this.smokes.indexOf(FC), 1)
         }
-        cU - XU.lastBurstMs >= 300 && (XU.lastBurstMs = cU, zU.forEach(((UU, pU) => {
-          XU.pending[pU] += UU.style.count
+        wC - cC.lastBurstMs >= 300 && (cC.lastBurstMs = wC, EC.forEach(((CC, FC) => {
+          cC.pending[FC] += CC.style.count
         })))
       }
-      onAfterRender(UU, pU) {
+      onAfterRender(CC, FC) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const aU = performance.now();
-        this.smokes = this.smokes.filter((pU => {
-          const [EU, cU, XU] = pU.pos, dU = aU < pU.endMs && BU(UU, UU.getBlockId(EU, cU, XU)) === pU.rot;
-          return dU || YU(UU, pU), dU
+        const zC = performance.now();
+        this.smokes = this.smokes.filter((FC => {
+          const [IC, wC, cC] = FC.pos, gC = zC < FC.endMs && QC(CC, CC.getBlockId(IC, wC, cC)) === FC.rot;
+          return gC || uC(CC, FC), gC
         }));
-        const EU = PU(aU);
-        if (EU !== this.shownFireFrame) {
-          this.shownFireFrame = EU;
-          for (const pU of this.smokes) null !== pU.fire && IU(UU, pU.fire, EU)
+        const IC = OC(zC);
+        if (IC !== this.shownFireFrame) {
+          this.shownFireFrame = IC;
+          for (const FC of this.smokes) null !== FC.fire && bC(CC, FC.fire, IC)
         }
-        if (!UU.particlesEnabled()) {
-          for (const UU of this.smokes) UU.pending.fill(0);
+        if (!CC.particlesEnabled()) {
+          for (const CC of this.smokes) CC.pending.fill(0);
           return
         }
-        const cU = Math.min(pU, 250) / 1e3;
-        for (const XU of this.smokes) {
-          const [pU, EU, dU] = XU.pos;
-          if (0 !== UU.getBlockId(pU, EU + 1, dU)) {
-            XU.pending.fill(0);
+        const wC = Math.min(FC, 250) / 1e3;
+        for (const cC of this.smokes) {
+          const [FC, IC, gC] = cC.pos;
+          if (0 !== CC.getBlockId(FC, IC + 1, gC)) {
+            cC.pending.fill(0);
             continue
           }
-          const HU = (XU.endMs - aU) / xU,
-            sU = this.centre;
-          sU[0] = pU + .5, sU[1] = EU + 1.275, sU[2] = dU + .5, zU.forEach(((pU, aU) => {
-            XU.pending[aU] += pU.perSecond * HU * cU;
-            const EU = Math.floor(XU.pending[aU]);
-            EU > 0 && this.emit(UU, aU, sU, EU) && (XU.pending[aU] -= EU)
+          const yC = (cC.endMs - zC) / ZC,
+            kC = this.centre;
+          kC[0] = FC + .5, kC[1] = IC + 1.275, kC[2] = gC + .5, EC.forEach(((FC, zC) => {
+            cC.pending[zC] += FC.perSecond * yC * wC;
+            const IC = Math.floor(cC.pending[zC]);
+            IC > 0 && this.emit(CC, zC, kC, IC) && (cC.pending[zC] -= IC)
           }))
         }
       }
-      dispose(UU) {
-        for (const aU of this.smokes) YU(UU, aU);
+      dispose(CC) {
+        for (const zC of this.smokes) uC(CC, zC);
         this.smokes = [];
-        for (const aU of null !== (pU = this.puffers) && void 0 !== pU ? pU : []) {
-          var pU;
-          aU.dispose()
+        for (const zC of null !== (FC = this.puffers) && void 0 !== FC ? FC : []) {
+          var FC;
+          zC.dispose()
         }
         this.puffers = null
       }
-      emit(UU, pU, aU, EU) {
-        return this.puffers ??= zU.map((UU => {
+      emit(CC, FC, zC, IC) {
+        return this.puffers ??= EC.map((CC => {
           let {
-            style: pU,
-            perSecond: aU
-          } = UU;
-          const EU = (pU.count / .3 + aU) * pU.life[1];
-          return new WU.f(pU, Math.ceil(4 * EU), ZU)
-        })), this.puffers[pU].emit(UU, aU, this.renderFrame, EU)
+            style: FC,
+            perSecond: zC
+          } = CC;
+          const IC = (FC.count / .3 + zC) * FC.life[1];
+          return new WC.e(FC, Math.ceil(4 * IC), xC)
+        })), this.puffers[FC].emit(CC, zC, this.renderFrame, IC)
       }
     }
 
-    function YU(UU, pU) {
-      null !== pU.fire && (UU.disposeGameMesh(pU.fire), pU.fire = null)
+    function uC(CC, FC) {
+      null !== FC.fire && (CC.disposeGameMesh(FC.fire), FC.fire = null)
     }
 
-    function NU() {
-      let UU;
-      const pU = new uU;
+    function qC() {
+      let CC;
+      const FC = new DC;
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
-        onReceivedMessageFromServer(aU, EU) {
-          aU === dU.u && pU.start(UU, EU)
+        onReceivedMessageFromServer(zC, IC) {
+          zC === gC.u && FC.start(CC, IC)
         },
-        onAfterRender(aU) {
-          pU.onAfterRender(UU, aU)
+        onAfterRender(zC) {
+          FC.onAfterRender(CC, zC)
         },
         onClose() {
-          pU.dispose(UU)
+          FC.dispose(CC)
         }
       }
     }
-    var LU = aU(951),
-      GU = aU(55285),
-      SU = aU(40413),
-      iU = aU(139),
-      jU = aU(3791),
-      eU = aU(3838);
-    const QU = {
+    var dC = zC(990),
+      hC = zC(54935),
+      TC = zC(40106),
+      BC = zC(156),
+      XC = zC(3822),
+      mC = zC(3865);
+    const LC = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -695,138 +695,138 @@ export const modules = {
           head_21_4: 131
         }
       },
-      tU = ["hat", "head"];
-    class JU {
+      lC = ["hat", "head"];
+    class eC {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = UU, this.pose = {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = CC, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.wR = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.Ix = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(UU) {
-        var pU;
+      step(CC) {
+        var FC;
         const {
-          feet: aU,
-          heading: EU,
-          tuning: cU
-        } = UU, XU = Math.min(Math.max(UU.dt, 0), .1), {
-          pose: dU,
-          wR: HU,
-          target: sU
+          feet: zC,
+          heading: IC,
+          tuning: wC
+        } = CC, cC = Math.min(Math.max(CC.dt, 0), .1), {
+          pose: gC,
+          Ix: yC,
+          target: kC
         } = this;
-        if (this.started && XU > 0) {
-          const UU = Math.hypot(aU[0] - this.lastFeet[0], aU[1] - this.lastFeet[1], aU[2] - this.lastFeet[2]);
-          this.speed += (UU / XU - this.speed) * Math.min(XU / .15, 1)
+        if (this.started && cC > 0) {
+          const CC = Math.hypot(zC[0] - this.lastFeet[0], zC[1] - this.lastFeet[1], zC[2] - this.lastFeet[2]);
+          this.speed += (CC / cC - this.speed) * Math.min(cC / .15, 1)
         }
-        this.lastFeet[0] = aU[0], this.lastFeet[1] = aU[1], this.lastFeet[2] = aU[2];
-        const hU = this.speed > .3;
-        this.stillS = hU ? 0 : this.stillS + XU;
-        const DU = this.stillS >= .6 && !this.tricking(cU) ? "perched" : "flying";
-        "flying" === DU && "perched" === dU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += XU, this.stepTrick(cU, "flying" === DU && hU && this.sinceTakeOffS >= .4, XU), dU.mode = DU, dU.moving = hU;
-        const vU = Math.sin(EU),
-          AU = Math.cos(EU);
-        "perched" === DU ? (gU(sU, aU, cU.perchOffset, vU, AU), sU[1] += UU.headTopY - aU[1]) : (gU(sU, aU, cU.followOffset, vU, AU), sU[1] += yU(cU, UU.timeS));
+        this.lastFeet[0] = zC[0], this.lastFeet[1] = zC[1], this.lastFeet[2] = zC[2];
+        const GC = this.speed > .3;
+        this.stillS = GC ? 0 : this.stillS + cC;
+        const vC = this.stillS >= .6 && !this.tricking(wC) ? "perched" : "flying";
+        "flying" === vC && "perched" === gC.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += cC, this.stepTrick(wC, "flying" === vC && GC && this.sinceTakeOffS >= .4, cC), gC.mode = vC, gC.moving = GC;
+        const pC = Math.sin(IC),
+          nC = Math.cos(IC);
+        "perched" === vC ? (YC(kC, zC, wC.perchOffset, pC, nC), kC[1] += CC.headTopY - zC[1]) : (YC(kC, zC, wC.followOffset, pC, nC), kC[1] += sC(wC, CC.timeS));
         const {
-          pos: nU
-        } = dU, MU = Math.hypot(sU[0] - nU[0], sU[1] - nU[1], sU[2] - nU[2]);
-        if (!this.started || MU > 8 || "perched" === DU && (this.perchLocked || MU < .05)) this.perchLocked = this.started && "perched" === DU, nU[0] = sU[0], nU[1] = sU[1], nU[2] = sU[2], HU[0] = HU[1] = HU[2] = 0;
+          pos: MC
+        } = gC, NC = Math.hypot(kC[0] - MC[0], kC[1] - MC[1], kC[2] - MC[2]);
+        if (!this.started || NC > 8 || "perched" === vC && (this.perchLocked || NC < .05)) this.perchLocked = this.started && "perched" === vC, MC[0] = kC[0], MC[1] = kC[1], MC[2] = kC[2], yC[0] = yC[1] = yC[2] = 0;
         else {
-          const UU = cU.followStiffness;
-          for (let pU = 0; pU < 3; pU++) HU[pU] += (UU * UU * (sU[pU] - nU[pU]) - 2 * UU * HU[pU]) * XU, nU[pU] += HU[pU] * XU
+          const CC = wC.followStiffness;
+          for (let FC = 0; FC < 3; FC++) yC[FC] += (CC * CC * (kC[FC] - MC[FC]) - 2 * CC * yC[FC]) * cC, MC[FC] += yC[FC] * cC
         }
-        const KU = EU + cU.yawOffset;
-        var VU;
-        return this.started ? dU.yaw += ((VU = KU - dU.yaw) - 2 * Math.PI * Math.round(VU / (2 * Math.PI))) * Math.min(8 * XU, 1) : dU.yaw = KU, this.started = !0, dU.seated = "perched" === DU && this.perchLocked, dU.clip = null === (pU = cU.clips) || void 0 === pU ? void 0 : pU[this.Hc(DU, cU)], dU
+        const iC = IC + wC.yawOffset;
+        var tC;
+        return this.started ? gC.yaw += ((tC = iC - gC.yaw) - 2 * Math.PI * Math.round(tC / (2 * Math.PI))) * Math.min(8 * cC, 1) : gC.yaw = iC, this.started = !0, gC.seated = "perched" === vC && this.perchLocked, gC.clip = null === (FC = wC.clips) || void 0 === FC ? void 0 : FC[this.gw(vC, wC)], gC
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(UU) {
-        return void 0 !== UU.trick && this.trickS < UU.trick.lengthS
+      tricking(CC) {
+        return void 0 !== CC.trick && this.trickS < CC.trick.lengthS
       }
-      stepTrick(UU, pU, aU) {
-        var EU;
-        this.trickS += aU;
+      stepTrick(CC, FC, zC) {
+        var IC;
+        this.trickS += zC;
         const {
-          trick: cU
-        } = UU;
-        cU && void 0 !== (null === (EU = UU.clips) || void 0 === EU ? void 0 : EU.trick) && pU && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(cU)), this.untilTrickS -= aU, this.untilTrickS <= 0 && !this.tricking(UU) && (this.trickS = 0, this.untilTrickS = this.trickGap(cU)))
+          trick: wC
+        } = CC;
+        wC && void 0 !== (null === (IC = CC.clips) || void 0 === IC ? void 0 : IC.trick) && FC && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(wC)), this.untilTrickS -= zC, this.untilTrickS <= 0 && !this.tricking(CC) && (this.trickS = 0, this.untilTrickS = this.trickGap(wC)))
       }
-      trickGap(UU) {
+      trickGap(CC) {
         let {
-          minGapS: pU,
-          maxGapS: aU
-        } = UU;
-        return pU + (aU - pU) * this.random()
+          minGapS: FC,
+          maxGapS: zC
+        } = CC;
+        return FC + (zC - FC) * this.random()
       }
-      Hc(UU, pU) {
-        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.tricking(pU) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      gw(CC, FC) {
+        return "perched" === CC ? this.perchLocked ? "perch" : "land" : this.tricking(FC) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function yU(UU, pU) {
-      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * pU)
+    function sC(CC, FC) {
+      return CC.bobAmplitude * Math.sin(2 * Math.PI * CC.bobHz * FC)
     }
 
-    function kU(UU, pU) {
-      let aU = eU.g;
-      for (const EU of tU) {
-        const cU = UU[EU];
-        if (void 0 === cU) continue;
-        const XU = (0, iU.c)(QU[EU], cU);
-        void 0 !== XU && XU > aU && !oU((0, iU.c)(jU.e[EU], cU), pU) && (aU = XU)
+    function jC(CC, FC) {
+      let zC = mC.f;
+      for (const IC of lC) {
+        const wC = CC[IC];
+        if (void 0 === wC) continue;
+        const cC = (0, BC.b)(LC[IC], wC);
+        void 0 !== cC && cC > zC && !KC((0, BC.b)(XC.d[IC], wC), FC) && (zC = cC)
       }
-      return (aU - eU.g) / 64
+      return (zC - mC.f) / 64
     }
 
-    function oU(UU, pU) {
-      var aU;
-      const EU = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== aU ? aU : [];
-      return EU.length > 0 && EU.every((UU => {
-        var aU, EU;
-        return null !== (aU = null === (EU = UU.hideOnArmourPartsEquip) || void 0 === EU ? void 0 : EU.some(pU)) && void 0 !== aU && aU
+    function KC(CC, FC) {
+      var zC;
+      const IC = null !== (zC = null === CC || void 0 === CC ? void 0 : CC.attachments) && void 0 !== zC ? zC : [];
+      return IC.length > 0 && IC.every((CC => {
+        var zC, IC;
+        return null !== (zC = null === (IC = CC.hideOnArmourPartsEquip) || void 0 === IC ? void 0 : IC.some(FC)) && void 0 !== zC && zC
       }))
     }
 
-    function gU(UU, pU, aU, EU, cU) {
-      const [XU, dU, HU] = aU;
-      UU[0] = pU[0] + XU * cU + HU * EU, UU[1] = pU[1] + dU, UU[2] = pU[2] - XU * EU + HU * cU
+    function YC(CC, FC, zC, IC, wC) {
+      const [cC, gC, yC] = zC;
+      CC[0] = FC[0] + cC * wC + yC * IC, CC[1] = FC[1] + gC, CC[2] = FC[2] - cC * IC + yC * wC
     }
-    var mU = aU(55682);
-    class wU {
-      constructor(UU, pU, aU) {
-        this.api = UU, this.wearer = pU, this.name = aU, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new JU, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new pp(UU, {
+    var rC = zC(55314);
+    class AC {
+      constructor(CC, FC, zC) {
+        this.api = CC, this.wearer = FC, this.name = zC, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new eC, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new FF(CC, {
           local: !1
         })
       }
-      update(UU) {
-        var pU;
-        const aU = (0, SU.k)(this.name);
-        if (!aU) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === aU.model && this.madeFrom.scale === aU.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(aU.model, aU.scale), this.madeFrom = aU, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (this.model.setOpacity(UU.opacity), !UU.petShown) return this.trail.update(this.trailOf(aU, UU.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const EU = this.motion.step({
-          dt: UU.dt,
-          feet: UU.feet,
-          heading: UU.heading,
-          headTopY: UU.headTopY + this.rise,
-          tuning: aU,
-          timeS: UU.timeS
+      update(CC) {
+        var FC;
+        const zC = (0, TC.j)(this.name);
+        if (!zC) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === zC.model && this.madeFrom.scale === zC.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(zC.model, zC.scale), this.madeFrom = zC, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (this.model.setOpacity(CC.opacity), !CC.petShown) return this.trail.update(this.trailOf(zC, CC.opacity), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const IC = this.motion.step({
+          dt: CC.dt,
+          feet: CC.feet,
+          heading: CC.heading,
+          headTopY: CC.headTopY + this.rise,
+          tuning: zC,
+          timeS: CC.timeS
         });
-        this.model.setPose(EU.pos, EU.yaw + Math.PI), this.model.setClip(null !== (pU = EU.clip) && void 0 !== pU ? pU : null);
-        const cU = EU.seated && UU.onDrawnHead ? aU : null;
-        cU !== this.perchedWith && (this.perchedWith = cU, this.setPerch()), this.setShown(!0), this.raiseNametag(aU.nametagRaise + this.rise), this.trail.update(this.trailOf(aU, UU.opacity), "flying" === EU.mode && EU.moving ? EU.pos : null, EU.yaw)
+        this.model.setPose(IC.pos, IC.yaw + Math.PI), this.model.setClip(null !== (FC = IC.clip) && void 0 !== FC ? FC : null);
+        const wC = IC.seated && CC.onDrawnHead ? zC : null;
+        wC !== this.perchedWith && (this.perchedWith = wC, this.setPerch()), this.setShown(!0), this.raiseNametag(zC.nametagRaise + this.rise), this.trail.update(this.trailOf(zC, CC.opacity), "flying" === IC.mode && IC.moving ? IC.pos : null, IC.yaw)
       }
-      allowTrail(UU) {
-        this.trailAllowed = UU
+      allowTrail(CC) {
+        this.trailAllowed = CC
       }
-      wearOver(UU) {
-        UU !== this.rise && (this.rise = UU, this.setPerch())
+      wearOver(CC) {
+        CC !== this.rise && (this.rise = CC, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -834,115 +834,115 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(UU, pU) {
-        return this.trailAllowed && UU.trail ? Up(UU.trail, pU) : null
+      trailOf(CC, FC) {
+        return this.trailAllowed && CC.trail ? CF(CC.trail, FC) : null
       }
-      raiseNametag(UU) {
-        UU !== this.raised && (this.raised = UU, this.api.setNametagOffset(this.wearer, UU))
+      raiseNametag(CC) {
+        CC !== this.raised && (this.raised = CC, this.api.setNametagOffset(this.wearer, CC))
       }
       freeModel() {
-        var UU;
-        null === (UU = this.model) || void 0 === UU || UU.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var CC;
+        null === (CC = this.model) || void 0 === CC || CC.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var UU;
-        const pU = this.perchedWith;
-        var aU;
-        if (!pU) return void(null === (aU = this.model) || void 0 === aU || aU.setPerch(null));
-        const [EU, cU, XU] = pU.perchOffset;
-        null === (UU = this.model) || void 0 === UU || UU.setPerch({
-          Uc: this.wearer,
-          offset: [EU, cU + this.rise, XU],
-          yaw: pU.yawOffset
+        var CC;
+        const FC = this.perchedWith;
+        var zC;
+        if (!FC) return void(null === (zC = this.model) || void 0 === zC || zC.setPerch(null));
+        const [IC, wC, cC] = FC.perchOffset;
+        null === (CC = this.model) || void 0 === CC || CC.setPerch({
+          Fw: this.wearer,
+          offset: [IC, wC + this.rise, cC],
+          yaw: FC.yawOffset
         })
       }
-      setShown(UU) {
-        this.model && UU !== this.shown && (this.shown = UU, this.model.setVisible(UU))
+      setShown(CC) {
+        this.model && CC !== this.shown && (this.shown = CC, this.model.setVisible(CC))
       }
     }
-    const OU = new WeakMap;
+    const oC = new WeakMap;
 
-    function Up(UU, pU) {
-      if (pU >= 1) return UU;
-      let aU = OU.get(UU);
-      aU || (aU = new Map, OU.set(UU, aU));
-      let EU = aU.get(pU);
-      return EU || (EU = {
-        particles: (0, mU.g)(UU.particles, pU),
-        offset: UU.offset
-      }, aU.set(pU, EU)), EU
+    function CF(CC, FC) {
+      if (FC >= 1) return CC;
+      let zC = oC.get(CC);
+      zC || (zC = new Map, oC.set(CC, zC));
+      let IC = zC.get(FC);
+      return IC || (IC = {
+        particles: (0, rC.f)(CC.particles, FC),
+        offset: CC.offset
+      }, zC.set(FC, IC)), IC
     }
-    class pp {
-      constructor(UU, pU) {
-        this.api = UU, this.opts = pU, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class FF {
+      constructor(CC, FC) {
+        this.api = CC, this.opts = FC, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== pU;
-        if (UU !== this.madeFrom && this.stop(), !UU) return;
-        const cU = EU && null !== pU;
-        if (pU) {
+      update(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== FC;
+        if (CC !== this.madeFrom && this.stop(), !CC) return;
+        const wC = IC && null !== FC;
+        if (FC) {
           const {
-            centre: EU
+            centre: IC
           } = this;
-          if (gU(EU, pU, UU.offset, Math.sin(aU), Math.cos(aU)), this.particles) this.particles.moveTo(EU, this.half);
-          else if (cU) {
-            const pU = (0, mU.e)(UU);
-            this.half = pU.half, this.particles = this.api.createParticles({
-              ...pU.opts,
+          if (YC(IC, FC, CC.offset, Math.sin(zC), Math.cos(zC)), this.particles) this.particles.moveTo(IC, this.half);
+          else if (wC) {
+            const FC = (0, rC.e)(CC);
+            this.half = FC.half, this.particles = this.api.createParticles({
+              ...FC.opts,
               isLocal: this.opts.local
             }, {
-              pos: EU,
-              half: pU.half
-            }), this.madeFrom = UU, this.emitting = !0
+              pos: IC,
+              half: FC.half
+            }), this.madeFrom = CC, this.emitting = !0
           }
         }
-        this.particles && cU !== this.emitting && (this.emitting = cU, this.particles.setEmitRate(cU ? UU.particles.emitRate : 0))
+        this.particles && wC !== this.emitting && (this.emitting = wC, this.particles.setEmitRate(wC ? CC.particles.emitRate : 0))
       }
       stop() {
-        var UU;
-        null === (UU = this.particles) || void 0 === UU || UU.stop(), this.particles = null, this.madeFrom = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class ap {
-      constructor(UU, pU) {
-        this.name = pU, this.particles = void 0, this.particles = new pp(UU, {
+    class zF {
+      constructor(CC, FC) {
+        this.name = FC, this.particles = void 0, this.particles = new FF(CC, {
           local: !0
         })
       }
-      update(UU) {
-        const pU = (0, SU.h)(this.name),
-          aU = null !== pU && UU.auraShown;
-        this.particles.update(pU && Up(pU, UU.opacity), UU.placed ? UU.feet : null, UU.heading, aU)
+      update(CC) {
+        const FC = (0, TC.i)(this.name),
+          zC = null !== FC && CC.auraShown;
+        this.particles.update(FC && CF(FC, CC.opacity), CC.placed ? CC.feet : null, CC.heading, zC)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Ep = .25,
-      cp = 48,
-      Xp = 4,
-      dp = 24,
-      Hp = 12,
-      sp = 12,
-      hp = .6,
-      Dp = 1 / LU.f.playerEyeToHeightRatio;
+    const IF = .25,
+      wF = 48,
+      cF = 4,
+      gF = 24,
+      yF = 12,
+      kF = 12,
+      GF = .6,
+      vF = 1 / dC.j.playerEyeToHeightRatio;
 
-    function vp(UU, pU, aU) {
-      const EU = UU.filter((UU => UU[pU] <= cp));
-      return EU.sort(((UU, aU) => UU[pU] - aU[pU])), new Set(EU.slice(0, aU).map((UU => UU.id)))
+    function pF(CC, FC, zC) {
+      const IC = CC.filter((CC => CC[FC] <= wF));
+      return IC.sort(((CC, zC) => CC[FC] - zC[FC])), new Set(IC.slice(0, zC).map((CC => CC.id)))
     }
 
-    function Ap() {
-      let UU;
-      const pU = new Map;
-      let aU = 0,
-        EU = 0;
-      const cU = [0, 0, 0],
-        XU = (0, GU.e)();
-      let dU = !1,
-        HU = 0;
-      const sU = {
-        feet: cU,
+    function nF() {
+      let CC;
+      const FC = new Map;
+      let zC = 0,
+        IC = 0;
+      const wC = [0, 0, 0],
+        cC = (0, hC.g)();
+      let gC = !1,
+        yC = 0;
+      const kC = {
+        feet: wC,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -954,591 +954,591 @@ export const modules = {
         timeS: 0
       };
 
-      function hU(aU) {
-        const EU = [];
-        (0, GU.b)(XU);
-        for (const dU of UU.getPlayerIds()) {
-          const HU = UU.getPlayerCosmetics(dU);
-          if (!HU || !UU.readDrawnPosition(dU, cU)) continue;
-          const sU = (0, SU.d)(HU, "pet"),
-            hU = (0, SU.d)(HU, "aura"),
-            DU = Math.hypot(cU[0] - aU[0], cU[1] - aU[1], cU[2] - aU[2]);
-          if (DU <= cp && UU.isAlive(dU) && (UU.isLocalPlayer(dU) || UU.isEntityDrawn(dU)) && (0, GU.l)(XU, HU, null !== hU, null !== sU), null === sU && null === hU) continue;
-          const vU = pU.get(dU);
-          EU.push({
-            id: dU,
-            pet: sU,
-            aura: hU,
-            rise: null === sU ? 0 : kU(HU, (pU => UU.isArmourPartWorn(dU, pU))),
-            petDist: null === sU ? 1 / 0 : DU - (null !== vU && void 0 !== vU && vU.pet ? Xp : 0),
-            auraDist: null === hU ? 1 / 0 : DU - (null !== vU && void 0 !== vU && vU.aura ? Xp : 0)
+      function GC(zC) {
+        const IC = [];
+        (0, hC.c)(cC);
+        for (const gC of CC.getPlayerIds()) {
+          const yC = CC.getPlayerCosmetics(gC);
+          if (!yC || !CC.readDrawnPosition(gC, wC)) continue;
+          const kC = (0, TC.e)(yC, "pet"),
+            GC = (0, TC.e)(yC, "aura"),
+            vC = Math.hypot(wC[0] - zC[0], wC[1] - zC[1], wC[2] - zC[2]);
+          if (vC <= wF && CC.isAlive(gC) && (CC.isLocalPlayer(gC) || CC.isEntityDrawn(gC)) && (0, hC.o)(cC, yC, null !== GC, null !== kC), null === kC && null === GC) continue;
+          const pC = FC.get(gC);
+          IC.push({
+            id: gC,
+            pet: kC,
+            aura: GC,
+            rise: null === kC ? 0 : jC(yC, (FC => CC.isArmourPartWorn(gC, FC))),
+            petDist: null === kC ? 1 / 0 : vC - (null !== pC && void 0 !== pC && pC.pet ? cF : 0),
+            auraDist: null === GC ? 1 / 0 : vC - (null !== pC && void 0 !== pC && pC.aura ? cF : 0)
           })
         }
-        const HU = vp(EU, "petDist", dp),
-          sU = UU.particlesEnabled(),
-          hU = sU ? vp(EU, "auraDist", Hp) : new Set,
-          vU = sU ? vp(EU.filter((UU => {
-            var pU;
-            return null !== UU.pet && HU.has(UU.id) && void 0 !== (null === (pU = (0, SU.k)(UU.pet)) || void 0 === pU ? void 0 : pU.trail)
-          })), "petDist", sp) : new Set,
-          AU = new Set;
+        const yC = pF(IC, "petDist", gF),
+          kC = CC.particlesEnabled(),
+          GC = kC ? pF(IC, "auraDist", yF) : new Set,
+          pC = kC ? pF(IC.filter((CC => {
+            var FC;
+            return null !== CC.pet && yC.has(CC.id) && void 0 !== (null === (FC = (0, TC.j)(CC.pet)) || void 0 === FC ? void 0 : FC.trail)
+          })), "petDist", kF) : new Set,
+          nC = new Set;
         for (const {
-            id: cU,
-            pet: XU,
-            aura: dU,
-            rise: DU
+            id: wC,
+            pet: cC,
+            aura: gC,
+            rise: vC
           }
-          of EU) {
-          var nU, MU, KU, VU, bU;
-          const aU = null !== (nU = pU.get(cU)) && void 0 !== nU ? nU : {
-              id: cU,
+          of IC) {
+          var MC, NC, iC, tC, JC;
+          const zC = null !== (MC = FC.get(wC)) && void 0 !== MC ? MC : {
+              id: wC,
               pet: null,
               aura: null,
               opacity: 1
             },
-            EU = HU.has(cU) ? XU : null,
-            sU = hU.has(cU) ? dU : null;
-          var CU, rU, TU;
-          if ((null === (MU = aU.pet) || void 0 === MU ? void 0 : MU.name) !== EU) null === (CU = aU.pet) || void 0 === CU || CU.dispose(), aU.pet = null === EU ? null : new wU(UU, cU, EU);
-          else null === (rU = aU.pet) || void 0 === rU || rU.refreshNametag();
-          if (null === (KU = aU.pet) || void 0 === KU || KU.wearOver(DU), null === (VU = aU.pet) || void 0 === VU || VU.allowTrail(vU.has(cU)), (null === (bU = aU.aura) || void 0 === bU ? void 0 : bU.name) !== sU) null === (TU = aU.aura) || void 0 === TU || TU.stop(), aU.aura = null === sU ? null : new ap(UU, sU);
-          (aU.pet || aU.aura) && (pU.set(cU, aU), AU.add(cU))
+            IC = yC.has(wC) ? cC : null,
+            kC = GC.has(wC) ? gC : null;
+          var fC, UC, SC;
+          if ((null === (NC = zC.pet) || void 0 === NC ? void 0 : NC.name) !== IC) null === (fC = zC.pet) || void 0 === fC || fC.dispose(), zC.pet = null === IC ? null : new AC(CC, wC, IC);
+          else null === (UC = zC.pet) || void 0 === UC || UC.refreshNametag();
+          if (null === (iC = zC.pet) || void 0 === iC || iC.wearOver(vC), null === (tC = zC.pet) || void 0 === tC || tC.allowTrail(pC.has(wC)), (null === (JC = zC.aura) || void 0 === JC ? void 0 : JC.name) !== kC) null === (SC = zC.aura) || void 0 === SC || SC.stop(), zC.aura = null === kC ? null : new zF(CC, kC);
+          (zC.pet || zC.aura) && (FC.set(wC, zC), nC.add(wC))
         }
-        for (const [UU, cU] of pU) AU.has(UU) || (DU(cU), pU.delete(UU));
-        dU = !0
+        for (const [CC, wC] of FC) nC.has(CC) || (vC(wC), FC.delete(CC));
+        gC = !0
       }
 
-      function DU(UU) {
-        var pU, aU;
-        null === (pU = UU.pet) || void 0 === pU || pU.dispose(), null === (aU = UU.aura) || void 0 === aU || aU.stop()
+      function vC(CC) {
+        var FC, zC;
+        null === (FC = CC.pet) || void 0 === FC || FC.dispose(), null === (zC = CC.aura) || void 0 === zC || zC.stop()
       }
 
-      function vU(pU, aU) {
-        var EU, XU;
+      function pC(FC, zC) {
+        var IC, cC;
         const {
-          id: dU
-        } = pU, hU = UU.readDrawnPosition(dU, cU) ? UU.getDrawnHeading(dU) : null, DU = null === hU ? null : UU.getDrawnEyeHeight(dU);
-        sU.placed = null !== hU && null !== DU, sU.petShown = !1, sU.auraShown = !1;
-        let vU = !1;
-        if (null !== hU && null !== DU) {
-          const EU = aU.cameraPosition;
-          sU.heading = hU, sU.headTopY = cU[1] + DU * Dp;
-          const XU = UU.isAlive(dU);
-          if (vU = XU && UU.isLocalPlayer(dU) && Math.hypot(EU[0] - cU[0], EU[1] - cU[1] - DU, EU[2] - cU[2]) < hp, sU.onDrawnHead = !vU, vU) sU.heading = aU.cameraHeading, sU.petShown = null !== pU.pet && UU.showOwnInFirstPerson(pU.pet.name), sU.auraShown = null !== pU.aura && UU.showOwnInFirstPerson(pU.aura.name);
+          id: gC
+        } = FC, GC = CC.readDrawnPosition(gC, wC) ? CC.getDrawnHeading(gC) : null, vC = null === GC ? null : CC.getDrawnEyeHeight(gC);
+        kC.placed = null !== GC && null !== vC, kC.petShown = !1, kC.auraShown = !1;
+        let pC = !1;
+        if (null !== GC && null !== vC) {
+          const IC = zC.cameraPosition;
+          kC.heading = GC, kC.headTopY = wC[1] + vC * vF;
+          const cC = CC.isAlive(gC);
+          if (pC = cC && CC.isLocalPlayer(gC) && Math.hypot(IC[0] - wC[0], IC[1] - wC[1] - vC, IC[2] - wC[2]) < GF, kC.onDrawnHead = !pC, pC) kC.heading = zC.cameraHeading, kC.petShown = null !== FC.pet && CC.showOwnInFirstPerson(FC.pet.name), kC.auraShown = null !== FC.aura && CC.showOwnInFirstPerson(FC.aura.name);
           else {
-            const aU = XU && UU.isEntityDrawn(dU);
-            sU.petShown = aU, sU.auraShown = aU, aU && (pU.opacity = UU.getServerOpacity(dU))
+            const zC = cC && CC.isEntityDrawn(gC);
+            kC.petShown = zC, kC.auraShown = zC, zC && (FC.opacity = CC.getServerOpacity(gC))
           }
         }
-        sU.opacity = vU ? 1 : pU.opacity, null === (EU = pU.pet) || void 0 === EU || EU.update(sU), null === (XU = pU.aura) || void 0 === XU || XU.update(sU), HU += (pU.pet && sU.petShown ? 1 : 0) + (pU.aura && sU.auraShown ? 1 : 0)
+        kC.opacity = pC ? 1 : FC.opacity, null === (IC = FC.pet) || void 0 === IC || IC.update(kC), null === (cC = FC.aura) || void 0 === cC || cC.update(kC), yC += (FC.pet && kC.petShown ? 1 : 0) + (FC.aura && kC.auraShown ? 1 : 0)
       }
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
-        onAfterRender(UU, cU) {
-          const DU = UU / 1e3;
-          EU += DU, aU -= DU, aU <= 0 && (aU = Ep, hU(cU.cameraPosition)), sU.dt = DU, sU.timeS = EU, HU = 0;
-          for (const aU of pU.values()) vU(aU, cU);
-          dU && (dU = !1, (0, GU.g)(XU, HU))
+        onAfterRender(CC, wC) {
+          const vC = CC / 1e3;
+          IC += vC, zC -= vC, zC <= 0 && (zC = IF, GC(wC.cameraPosition)), kC.dt = vC, kC.timeS = IC, yC = 0;
+          for (const zC of FC.values()) pC(zC, wC);
+          gC && (gC = !1, (0, hC.h)(cC, yC))
         },
         onClose() {
-          for (const UU of pU.values()) DU(UU);
-          pU.clear()
+          for (const CC of FC.values()) vC(CC);
+          FC.clear()
         }
       }
     }
-    var np = aU(13802),
-      Mp = aU(10610),
-      Kp = aU(66568),
-      Vp = aU(10713),
-      bp = aU(1690),
-      Cp = aU(2733),
-      rp = aU(28),
-      Tp = aU(2791),
-      fp = aU(1944),
-      Wp = aU(43361),
-      qp = aU(2728),
-      lp = aU(1566),
-      Rp = aU(31),
-      Fp = aU(43);
-    const Pp = 10,
-      Ip = "glassJoinCount",
-      Zp = "glassCrouchTipSeen",
-      xp = 5e3,
-      zp = 2e3,
-      Bp = 3,
-      Yp = 3e5;
-    let Np = !1,
-      Lp = null,
-      Gp = !1,
-      Sp = 0;
+    var MF = zC(13810),
+      NF = zC(10683),
+      iF = zC(65912),
+      tF = zC(10798),
+      JF = zC(1684),
+      fF = zC(2726),
+      UF = zC(29),
+      SF = zC(2778),
+      PF = zC(1930),
+      WF = zC(43097),
+      VF = zC(2722),
+      aF = zC(1546),
+      HF = zC(37),
+      RF = zC(53);
+    const OF = 10,
+      bF = "glassJoinCount",
+      xF = "glassCrouchTipSeen",
+      ZF = 5e3,
+      EF = 2e3,
+      QF = 3,
+      DF = 3e5;
+    let uF = !1,
+      qF = null,
+      dF = !1,
+      hF = 0;
 
-    function ip() {
-      return Np || !0 !== Fp.g.getItem(Zp) || (Np = !0), Np
+    function TF() {
+      return uF || !0 !== RF.k.getItem(xF) || (uF = !0), uF
     }
 
-    function jp() {
-      Np = !0, Fp.g.setItem(Zp, !0)
+    function BF() {
+      uF = !0, RF.k.setItem(xF, !0)
     }
 
-    function ep(UU) {
-      ip() || ("separate" !== UU ? (Lp ??= Number(Fp.g.getItem(Ip)) || 0, Lp < Pp && (Lp++, Fp.g.setItem(Ip, Lp)), Lp < Pp || Gp || !1 === Tp.e.values.canCrouch || yp() || (Gp = !0, (0, lp.v)(bp.y, {
-        maxAgeMs: Yp
-      }).then((UU => {
-        !0 !== UU || ip() || yp() ? Gp = !1 : Jp()
-      })))) : jp())
+    function XF(CC) {
+      TF() || ("separate" !== CC ? (qF ??= Number(RF.k.getItem(bF)) || 0, qF < OF && (qF++, RF.k.setItem(bF, qF)), qF < OF || dF || !1 === SF.d.values.canCrouch || eF() || (dF = !0, (0, aF.p)(JF.z, {
+        maxAgeMs: DF
+      }).then((CC => {
+        !0 !== CC || TF() || eF() ? dF = !1 : lF()
+      })))) : BF())
     }
 
-    function Qp() {
-      var UU;
-      if ((0, fp.m)()) return "";
-      const pU = null === (UU = qp.D.crouch) || void 0 === UU ? void 0 : UU.find((UU => !(0, Cp.d)(UU) && "ControlLeft" !== UU && "ControlRight" !== UU));
-      return (0, qp.q)(null !== pU && void 0 !== pU ? pU : (0, qp.t)("crouch"))
+    function mF() {
+      var CC;
+      if ((0, PF.n)()) return "";
+      const FC = null === (CC = VF.B.crouch) || void 0 === CC ? void 0 : CC.find((CC => !(0, fF.e)(CC) && "ControlLeft" !== CC && "ControlRight" !== CC));
+      return (0, VF.n)(null !== FC && void 0 !== FC ? FC : (0, VF.p)("crouch"))
     }
 
-    function tp() {
-      if (rp.e.get("isTouchScreen")) return Rp.n.Ov("showBottomMessage", {
+    function LF() {
+      if (UF.b.get("isTouchScreen")) return HF.k.sp("showBottomMessage", {
         message: [{
           translationKey: "glassTip:crouchTouch"
         }],
-        timeoutLength: xp,
+        timeoutLength: ZF,
         type: "Warning",
         raised: !0
-      }), (0, Wp.b)(xp), !0;
-      const UU = Qp();
-      return Rp.n.Ov("showBottomMessage", {
-        message: [UU ? {
+      }), (0, WF.d)(ZF), !0;
+      const CC = mF();
+      return HF.k.sp("showBottomMessage", {
+        message: [CC ? {
           translationKey: "glassTip:crouchKey",
           params: {
-            key: UU
+            key: CC
           }
         } : {
           translationKey: "glassTip:crouch"
         }],
-        timeoutLength: xp,
+        timeoutLength: ZF,
         type: "Warning"
       }), !1
     }
 
-    function Jp() {
-      if (tp()) {
-        const UU = (0, Rp.o)("showBottomMessage", (() => {
-            clearTimeout(pU), UU(), (0, Wp.b)(0)
+    function lF() {
+      if (LF()) {
+        const CC = (0, HF.o)("showBottomMessage", (() => {
+            clearTimeout(FC), CC(), (0, WF.d)(0)
           })),
-          pU = setTimeout(UU, xp)
+          FC = setTimeout(CC, ZF)
       }
-      const UU = (0, Rp.o)("showBottomMessage", (() => {
-          clearTimeout(pU), UU(), Sp++, Sp >= Bp && jp(), Gp = !1
+      const CC = (0, HF.o)("showBottomMessage", (() => {
+          clearTimeout(FC), CC(), hF++, hF >= QF && BF(), dF = !1
         })),
-        pU = setTimeout((() => {
-          UU(), yp() || jp(), Gp = !1
-        }), zp)
+        FC = setTimeout((() => {
+          CC(), eF() || BF(), dF = !1
+        }), EF)
     }
 
-    function yp() {
-      return rp.e.get("isUiHiddenByCamera") || rp.e.get("isUiHiddenByPostMatch")
+    function eF() {
+      return UF.b.get("isUiHiddenByCamera") || UF.b.get("isUiHiddenByPostMatch")
     }
 
-    function kp(UU) {
-      let pU;
+    function sF(CC) {
+      let FC;
       return {
-        onCreate(UU) {
-          pU = UU
+        onCreate(CC) {
+          FC = CC
         },
-        onPlayerChangeBlock(aU, EU, cU, XU, dU, HU) {
-          if (aU !== UU || !(HU in Mp.l)) return;
-          const sU = (0, Mp.n)(HU);
-          if (void 0 === (0, Kp.w)(sU) || 0 !== (0, Kp.l)(sU)) return;
-          const hU = (0, Kp.f)(sU),
-            DU = (0, Kp.h)(sU);
-          if (0 === (hU & DU)) return void ep("separate");
-          Vp.h.some(((UU, aU) => {
-            let [dU, HU, vU] = UU;
-            const AU = pU.getBlockId(EU + dU, cU + HU, XU + vU);
-            return 0 !== (hU & DU & 1 << aU) && (0, Kp.B)(sU, AU) && 0 !== ((0, Kp.f)(AU) & 1 << (0, Vp.q)(aU))
-          })) && ep("joined")
+        onPlayerChangeBlock(zC, IC, wC, cC, gC, yC) {
+          if (zC !== CC || !(yC in NF.h)) return;
+          const kC = (0, NF.j)(yC);
+          if (void 0 === (0, iF.B)(kC) || 0 !== (0, iF.n)(kC)) return;
+          const GC = (0, iF.i)(kC),
+            vC = (0, iF.j)(kC);
+          if (0 === (GC & vC)) return void XF("separate");
+          tF.d.some(((CC, zC) => {
+            let [gC, yC, pC] = CC;
+            const nC = FC.getBlockId(IC + gC, wC + yC, cC + pC);
+            return 0 !== (GC & vC & 1 << zC) && (0, iF.F)(kC, nC) && 0 !== ((0, iF.i)(nC) & 1 << (0, tF.m)(zC))
+          })) && XF("joined")
         }
       }
     }
-    var op = aU(66573),
-      gp = aU(66581),
-      mp = aU(43585);
-    const wp = "worldBuilderSelection";
-    var Op = aU(66599),
-      Ua = aU(66608);
-    const pa = .06,
-      aa = .02,
-      Ea = {
+    var jF = zC(65916),
+      KF = zC(65920),
+      YF = zC(43319);
+    const rF = "worldBuilderSelection";
+    var AF = zC(65934),
+      oF = zC(65940);
+    const Cz = .06,
+      Fz = .02,
+      zz = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      ca = {
+      Iz = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      Xa = (Op.l + aa) / Op.l,
-      da = (0, Op.c)().map((UU => {
-        let [pU, aU, EU, cU, XU, dU] = UU;
-        return [pU * Xa, aU * Xa, EU * Xa, cU * Xa, XU * Xa, dU * Xa]
+      wz = (AF.n + Fz) / AF.n,
+      cz = (0, AF.c)().map((CC => {
+        let [FC, zC, IC, wC, cC, gC] = CC;
+        return [FC * wz, zC * wz, IC * wz, wC * wz, cC * wz, gC * wz]
       })),
-      Ha = [{
+      gz = [{
         rgb: [1, .45, .35],
-        alpha: Op.n
+        alpha: AF.r
       }, {
         rgb: [.35, .65, 1],
-        alpha: Op.n
+        alpha: AF.r
       }];
 
-    function sa() {
-      let UU, pU = [];
-      const aU = [null, null];
+    function yz() {
+      let CC, FC = [];
+      const zC = [null, null];
 
-      function cU(pU, EU) {
-        const cU = aU[pU];
-        null !== cU ? UU.setGameMesh(cU, EU ? {
-          anchor: EU,
+      function wC(FC, IC) {
+        const wC = zC[FC];
+        null !== wC ? CC.setGameMesh(wC, IC ? {
+          anchor: IC,
           visible: !0
         } : {
           visible: !1
-        }) : EU && (aU[pU] = (0, Ua.j)(UU, da, Ha[pU], EU))
+        }) : IC && (zC[FC] = (0, oF.s)(CC, cz, gz[FC], IC))
       }
 
-      function XU(aU) {
-        let [XU, dU] = aU;
-        for (const EU of pU) UU.disposeGameMesh(EU);
-        if (pU = [], XU && dU) {
+      function cC(zC) {
+        let [cC, gC] = zC;
+        for (const IC of FC) CC.disposeGameMesh(IC);
+        if (FC = [], cC && gC) {
           const {
-            low: aU,
-            high: cU
-          } = (0, EU.Rb)(XU, dU), HU = [cU[0] + 1, cU[1] + 1, cU[2] + 1], sU = [(aU[0] + HU[0]) / 2, (aU[1] + HU[1]) / 2, (aU[2] + HU[2]) / 2], hU = [HU[0] - aU[0] + 2 * aa, HU[1] - aU[1] + 2 * aa, HU[2] - aU[2] + 2 * aa];
-          pU = [(0, Ua.i)(UU, [
-            [sU, hU]
-          ], ca), (0, Ua.i)(UU, (0, Ua.l)(aU, HU, pa), Ea)]
+            low: zC,
+            high: wC
+          } = (0, IC.Cb)(cC, gC), yC = [wC[0] + 1, wC[1] + 1, wC[2] + 1], kC = [(zC[0] + yC[0]) / 2, (zC[1] + yC[1]) / 2, (zC[2] + yC[2]) / 2], GC = [yC[0] - zC[0] + 2 * Fz, yC[1] - zC[1] + 2 * Fz, yC[2] - zC[2] + 2 * Fz];
+          FC = [(0, oF.o)(CC, [
+            [kC, GC]
+          ], Iz), (0, oF.o)(CC, (0, oF.u)(zC, yC, Cz), zz)]
         }
-        cU(0, XU), cU(1, (0, mp.e)(XU, dU) ? null : dU)
+        wC(0, cC), wC(1, (0, YF.i)(cC, gC) ? null : gC)
       }
       return {
-        onCreate(pU) {
-          UU = pU
+        onCreate(FC) {
+          CC = FC
         },
-        onReceivedMessageFromServer(UU, pU) {
-          UU === wp && XU(pU)
+        onReceivedMessageFromServer(CC, FC) {
+          CC === rF && cC(FC)
         }
       }
     }
 
-    function ha(UU, pU, aU, EU) {
+    function kz(CC, FC, zC, IC) {
       return {
-        cosmeticCompanions: Ap(),
-        dialogue: TU(EU.localPlayerId),
-        fishing: bU(EU.localPlayerId),
-        furnaceSmoke: NU(),
-        glassCrouchTip: kp(EU.localPlayerId),
-        ironChest: cU(),
-        lavaParticles: (0, gp.b)(EU.localPlayerId),
-        localBlockBroken: (0, np.c)(),
-        magnetLoot: (0, op.e)(),
-        worldBuilderSelection: sa()
+        cosmeticCompanions: nF(),
+        dialogue: SC(IC.localPlayerId),
+        fishing: JC(IC.localPlayerId),
+        furnaceSmoke: qC(),
+        glassCrouchTip: sF(IC.localPlayerId),
+        ironChest: wC(),
+        lavaParticles: (0, KF.d)(IC.localPlayerId),
+        localBlockBroken: (0, MF.e)(),
+        magnetLoot: (0, jF.d)(),
+        worldBuilderSelection: yz()
       }
     }
 
-    function Da(UU, pU) {
-      for (const cU of [UU, ...null !== pU && void 0 !== pU ? pU : []]) try {
-        var aU;
-        null === cU || void 0 === cU || null === (aU = cU.onClose) || void 0 === aU || aU.call(cU)
-      } catch (EU) {
-        console.error("Error in client onClose callback", EU)
+    function Gz(CC, FC) {
+      for (const wC of [CC, ...null !== FC && void 0 !== FC ? FC : []]) try {
+        var zC;
+        null === wC || void 0 === wC || null === (zC = wC.onClose) || void 0 === zC || zC.call(wC)
+      } catch (IC) {
+        console.error("Error in client onClose callback", IC)
       }
     }
   },
-  66608: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU,
-      e: () => dU,
-      f: () => HU,
-      g: () => hU,
-      i: () => vU,
-      j: () => AU,
-      l: () => DU
+  65940: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => kC,
+      f: () => gC,
+      h: () => yC,
+      l: () => GC,
+      o: () => pC,
+      s: () => nC,
+      u: () => vC
     });
-    const EU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      cU = [0, 1, 2, 0, 2, 3],
-      XU = [4, 5];
+    const IC = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      wC = [0, 1, 2, 0, 2, 3],
+      cC = [4, 5];
 
-    function dU(UU, pU, aU, EU, cU) {
-      for (let dU = 0; dU < 6; dU++) XU.includes(dU) === cU && nU(UU, pU, aU, EU, dU)
+    function gC(CC, FC, zC, IC, wC) {
+      for (let gC = 0; gC < 6; gC++) cC.includes(gC) === wC && MC(CC, FC, zC, IC, gC)
     }
 
-    function HU(UU, pU, aU, EU) {
-      for (let cU = 0; cU < 6; cU++) nU(UU, pU, aU, EU, cU)
+    function yC(CC, FC, zC, IC) {
+      for (let wC = 0; wC < 6; wC++) MC(CC, FC, zC, IC, wC)
     }
 
-    function sU(UU, pU, aU, EU, cU) {
-      for (let XU = 0; XU < 3; XU++) {
-        const [dU, sU] = [(XU + 1) % 3, (XU + 2) % 3];
-        for (const hU of [-1, 1])
-          for (const DU of [-1, 1]) {
-            const vU = [aU[0], aU[1], aU[2]];
-            vU[dU] += hU * EU[dU] / 2, vU[sU] += DU * EU[sU] / 2;
-            const AU = [cU, cU, cU];
-            AU[XU] = EU[XU] + cU, HU(UU, pU, vU, AU)
+    function kC(CC, FC, zC, IC, wC) {
+      for (let cC = 0; cC < 3; cC++) {
+        const [gC, kC] = [(cC + 1) % 3, (cC + 2) % 3];
+        for (const GC of [-1, 1])
+          for (const vC of [-1, 1]) {
+            const pC = [zC[0], zC[1], zC[2]];
+            pC[gC] += GC * IC[gC] / 2, pC[kC] += vC * IC[kC] / 2;
+            const nC = [wC, wC, wC];
+            nC[cC] = IC[cC] + wC, yC(CC, FC, pC, nC)
           }
       }
     }
 
-    function hU(UU, pU, aU, XU, dU) {
-      for (let HU = 0; HU < 6; HU++)
-        for (const sU of [0, 1]) {
-          const [hU, DU, vU] = [sU + 2, sU + 1, (sU + 3) % 4], AU = UU.length / 3;
-          for (const [pU, cU] of [
-              [sU, DU],
-              [hU, DU],
-              [hU, vU],
-              [sU, vU]
+    function GC(CC, FC, zC, cC, gC) {
+      for (let yC = 0; yC < 6; yC++)
+        for (const kC of [0, 1]) {
+          const [GC, vC, pC] = [kC + 2, kC + 1, (kC + 3) % 4], nC = CC.length / 3;
+          for (const [FC, wC] of [
+              [kC, vC],
+              [GC, vC],
+              [GC, pC],
+              [kC, pC]
             ])
-            for (let sU = 0; sU < 3; sU++) {
-              const hU = EU[3 * (4 * HU + pU) + sU],
-                DU = EU[3 * (4 * HU + cU) + sU];
-              UU.push((hU + (DU - hU) * dU) * XU / 2 + aU[sU])
+            for (let kC = 0; kC < 3; kC++) {
+              const GC = IC[3 * (4 * yC + FC) + kC],
+                vC = IC[3 * (4 * yC + wC) + kC];
+              CC.push((GC + (vC - GC) * gC) * cC / 2 + zC[kC])
             }
-          for (const UU of cU) pU.push(AU + UU)
+          for (const CC of wC) FC.push(nC + CC)
         }
     }
 
-    function DU(UU, pU, aU) {
-      const EU = [pU[0] - UU[0], pU[1] - UU[1], pU[2] - UU[2]],
-        cU = [(UU[0] + pU[0]) / 2, (UU[1] + pU[1]) / 2, (UU[2] + pU[2]) / 2],
-        XU = [];
-      for (let dU = 0; dU < 3; dU++) {
-        const HU = (dU + 1) % 3,
-          sU = (dU + 2) % 3;
-        for (const hU of [UU[HU], pU[HU]])
-          for (const DU of [UU[sU], pU[sU]]) {
-            const UU = [0, 0, 0],
-              pU = [aU, aU, aU];
-            UU[dU] = cU[dU], pU[dU] = EU[dU] + aU, UU[HU] = hU, UU[sU] = DU, XU.push([UU, pU])
+    function vC(CC, FC, zC) {
+      const IC = [FC[0] - CC[0], FC[1] - CC[1], FC[2] - CC[2]],
+        wC = [(CC[0] + FC[0]) / 2, (CC[1] + FC[1]) / 2, (CC[2] + FC[2]) / 2],
+        cC = [];
+      for (let gC = 0; gC < 3; gC++) {
+        const yC = (gC + 1) % 3,
+          kC = (gC + 2) % 3;
+        for (const GC of [CC[yC], FC[yC]])
+          for (const vC of [CC[kC], FC[kC]]) {
+            const CC = [0, 0, 0],
+              FC = [zC, zC, zC];
+            CC[gC] = wC[gC], FC[gC] = IC[gC] + zC, CC[yC] = GC, CC[kC] = vC, cC.push([CC, FC])
           }
       }
-      return XU
+      return cC
     }
 
-    function vU(UU, pU, aU) {
-      const EU = pU[0][0],
-        cU = [],
-        XU = [];
-      for (const [dU, sU] of pU) HU(cU, XU, [dU[0] - EU[0], dU[1] - EU[1], dU[2] - EU[2]], sU);
-      return UU.createGameMesh({
-        positions: cU,
-        indices: XU
-      }, aU, EU)
+    function pC(CC, FC, zC) {
+      const IC = FC[0][0],
+        wC = [],
+        cC = [];
+      for (const [gC, kC] of FC) yC(wC, cC, [gC[0] - IC[0], gC[1] - IC[1], gC[2] - IC[2]], kC);
+      return CC.createGameMesh({
+        positions: wC,
+        indices: cC
+      }, zC, IC)
     }
 
-    function AU(UU, pU, aU, EU) {
-      const cU = [],
-        XU = [];
-      for (const [dU, sU, hU, DU, vU, AU] of pU) HU(cU, XU, [DU + .5, vU + .5, AU + .5], [dU, sU, hU]);
-      return UU.createGameMesh({
-        positions: cU,
-        indices: XU
-      }, aU, EU)
+    function nC(CC, FC, zC, IC) {
+      const wC = [],
+        cC = [];
+      for (const [gC, kC, GC, vC, pC, nC] of FC) yC(wC, cC, [vC + .5, pC + .5, nC + .5], [gC, kC, GC]);
+      return CC.createGameMesh({
+        positions: wC,
+        indices: cC
+      }, zC, IC)
     }
 
-    function nU(UU, pU, aU, XU, dU) {
-      let [HU, sU, hU] = aU, [DU, vU, AU] = XU;
-      const nU = UU.length / 3;
-      for (let cU = 4 * dU; cU < 4 * dU + 4; cU++) UU.push(EU[3 * cU] * DU / 2 + HU, EU[3 * cU + 1] * vU / 2 + sU, EU[3 * cU + 2] * AU / 2 + hU);
-      for (const EU of cU) pU.push(nU + EU)
+    function MC(CC, FC, zC, cC, gC) {
+      let [yC, kC, GC] = zC, [vC, pC, nC] = cC;
+      const MC = CC.length / 3;
+      for (let wC = 4 * gC; wC < 4 * gC + 4; wC++) CC.push(IC[3 * wC] * vC / 2 + yC, IC[3 * wC + 1] * pC / 2 + kC, IC[3 * wC + 2] * nC / 2 + GC);
+      for (const IC of wC) FC.push(MC + IC)
     }
   },
-  13802: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => XU,
-      d: () => cU
+  13810: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC,
+      f: () => wC
     });
-    var EU = aU(31);
-    const cU = "localBlockBroken";
+    var IC = zC(37);
+    const wC = "localBlockBroken";
 
-    function XU() {
+    function cC() {
       return {
-        onPlayerChangeBlock(UU, pU, aU, XU, dU, HU) {
-          "Air" === HU && EU.n.Ov(cU)
+        onPlayerChangeBlock(CC, FC, zC, cC, gC, yC) {
+          "Air" === yC && IC.k.sp(wC)
         }
       }
     }
   },
-  43585: (UU, pU, aU) => {
-    function EU(UU, pU) {
-      return null === UU || null === pU ? UU === pU : UU[0] === pU[0] && UU[1] === pU[1] && UU[2] === pU[2]
+  43319: (CC, FC, zC) => {
+    function IC(CC, FC) {
+      return null === CC || null === FC ? CC === FC : CC[0] === FC[0] && CC[1] === FC[1] && CC[2] === FC[2]
     }
 
-    function cU(UU) {
-      return [UU[0] + .5, UU[1] + .5, UU[2] + .5]
+    function wC(CC) {
+      return [CC[0] + .5, CC[1] + .5, CC[2] + .5]
     }
-    aU.d(pU, {
-      b: () => cU,
-      e: () => EU
+    zC.d(FC, {
+      e: () => wC,
+      i: () => IC
     })
   },
-  66568: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => fU,
-      c: () => MU,
-      f: () => vU,
-      h: () => nU,
-      l: () => KU,
-      m: () => bU,
-      n: () => VU,
-      p: () => CU,
-      s: () => rU,
-      w: () => DU,
-      x: () => TU
+  65912: (CC, FC, zC) => {
+    zC.d(FC, {
+      B: () => vC,
+      D: () => SC,
+      F: () => PC,
+      e: () => NC,
+      i: () => pC,
+      j: () => MC,
+      n: () => iC,
+      r: () => JC,
+      u: () => tC,
+      y: () => fC,
+      z: () => UC
     });
-    var EU = aU(10610),
-      cU = aU(10713),
-      XU = aU(10720),
-      dU = aU(10728);
-    let HU;
+    var IC = zC(10683),
+      wC = zC(10798),
+      cC = zC(10805),
+      gC = zC(10809);
+    let yC;
 
-    function sU(UU, pU, aU) {
-      return 64 * (UU - 1 + Number(UU === XU.l && void 0 !== aU && (0, XU.Z)(pU, aU))) + pU
+    function kC(CC, FC, zC) {
+      return 64 * (CC - 1 + Number(CC === cC.m && void 0 !== zC && (0, cC.V)(FC, zC))) + FC
     }
 
-    function hU() {
-      if (HU) return HU;
-      let UU = 0;
-      for (const cU of Object.keys(EU.l)) UU = Math.max(UU, EU.l[cU].id);
-      const pU = {
-          rootOf: new Uint16Array(UU + 1),
-          maskOf: new Int8Array(UU + 1).fill(-1),
+    function GC() {
+      if (yC) return yC;
+      let CC = 0;
+      for (const wC of Object.keys(IC.h)) CC = Math.max(CC, IC.h[wC].id);
+      const FC = {
+          rootOf: new Uint16Array(CC + 1),
+          maskOf: new Int8Array(CC + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(UU + 1),
-          fixedOf: new Uint8Array(UU + 1),
-          paneAxisOf: new Uint8Array(UU + 1),
-          paneRootOf: new Uint16Array(UU + 1),
-          paneArmsOf: new Uint8Array(UU + 1),
-          paneSheetOf: new Uint8Array(UU + 1),
+          joinableOf: new Uint8Array(CC + 1),
+          fixedOf: new Uint8Array(CC + 1),
+          paneAxisOf: new Uint8Array(CC + 1),
+          paneRootOf: new Uint16Array(CC + 1),
+          paneArmsOf: new Uint8Array(CC + 1),
+          paneSheetOf: new Uint8Array(CC + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(UU + 1)
+          lookOf: new Uint16Array(CC + 1)
         },
-        aU = (UU, aU, cU, dU, HU, hU, DU) => {
-          const vU = (0, EU.n)(HU);
-          pU.paneAxisOf[vU] = cU, pU.paneRootOf[vU] = UU, cU === XU.l && (pU.paneArmsOf[vU] = dU & XU.b), pU.paneSheetOf[vU] = null !== DU && void 0 !== DU ? DU : 0, pU.lookOf[vU] = aU, hU && (pU.rootOf[vU] = UU, pU.maskOf[vU] = dU, pU.joinableOf[vU] = cU === XU.l ? 0 : (0, XU.M)(cU));
-          let AU = pU.paneVariants.get(UU);
-          AU || (AU = [], pU.paneVariants.set(UU, AU)), AU[sU(cU, dU, DU)] = vU
+        zC = (CC, zC, wC, gC, yC, GC, vC) => {
+          const pC = (0, IC.j)(yC);
+          FC.paneAxisOf[pC] = wC, FC.paneRootOf[pC] = CC, wC === cC.m && (FC.paneArmsOf[pC] = gC & cC.d), FC.paneSheetOf[pC] = null !== vC && void 0 !== vC ? vC : 0, FC.lookOf[pC] = zC, GC && (FC.rootOf[pC] = CC, FC.maskOf[pC] = gC, FC.joinableOf[pC] = wC === cC.m ? 0 : (0, cC.H)(wC));
+          let nC = FC.paneVariants.get(CC);
+          nC || (nC = [], FC.paneVariants.set(CC, nC)), nC[kC(wC, gC, vC)] = pC
         },
-        hU = (UU, pU, EU, cU, dU) => {
-          const HU = (0, XU.Q)(EU);
-          for (const sU of (0, XU._)(EU) ? [HU, (0, XU.eb)(HU)] : [(0, XU.I)(EU)]) aU(UU, pU, XU.l, EU, (0, XU.Y)(cU, XU.l, EU, sU), dU, sU)
+        GC = (CC, FC, IC, wC, gC) => {
+          const yC = (0, cC.I)(IC);
+          for (const kC of (0, cC.X)(IC) ? [yC, (0, cC.cb)(yC)] : [(0, cC.F)(IC)]) zC(CC, FC, cC.m, IC, (0, cC.U)(wC, cC.m, IC, kC), gC, kC)
         };
-      for (const dU of Object.keys(EU.l)) {
-        const UU = EU.l[dU];
-        if (Number.isNaN(Number(dU)) && "" === UU.meta.metaStr)
-          if ((0, cU.s)(dU, EU.l)) {
-            const HU = [];
-            for (let aU = 0; aU <= cU.b; aU++) {
-              const XU = (0, EU.n)((0, cU.r)(dU, aU));
-              HU.push(XU), pU.rootOf[XU] = UU.id, pU.maskOf[XU] = aU, pU.joinableOf[XU] = cU.b, XU !== UU.id && 0 !== aU && (pU.lookOf[XU] = UU.id)
+      for (const gC of Object.keys(IC.h)) {
+        const CC = IC.h[gC];
+        if (Number.isNaN(Number(gC)) && "" === CC.meta.metaStr)
+          if ((0, wC.t)(gC, IC.h)) {
+            const yC = [];
+            for (let zC = 0; zC <= wC.b; zC++) {
+              const cC = (0, IC.j)((0, wC.p)(gC, zC));
+              yC.push(cC), FC.rootOf[cC] = CC.id, FC.maskOf[cC] = zC, FC.joinableOf[cC] = wC.b, cC !== CC.id && 0 !== zC && (FC.lookOf[cC] = CC.id)
             }
-            pU.variants.set(UU.id, HU);
-            const sU = (0, EU.n)((0, XU.U)(dU), !0);
-            if (null !== sU) {
-              for (const pU of [XU.f, XU.e])
-                for (const EU of (0, XU.T)(pU)) aU(sU, UU.id, pU, EU, (0, XU.Y)((0, XU.U)(dU), pU, EU), !0, pU);
-              for (const pU of XU.i)
-                for (const aU of XU.s) hU(sU, UU.id, pU | aU, (0, XU.U)(dU), !0)
+            FC.variants.set(CC.id, yC);
+            const kC = (0, IC.j)((0, cC.P)(gC), !0);
+            if (null !== kC) {
+              for (const FC of [cC.h, cC.e])
+                for (const IC of (0, cC.M)(FC)) zC(kC, CC.id, FC, IC, (0, cC.U)((0, cC.P)(gC), FC, IC), !0, FC);
+              for (const FC of cC.i)
+                for (const zC of cC.s) GC(kC, CC.id, FC | zC, (0, cC.P)(gC), !0)
             }
-          } else if ((0, XU.$)(dU)) {
-          const pU = (0, XU.U)(dU),
-            cU = (0, EU.n)(pU, !0);
-          if (null !== cU) {
-            for (const EU of [XU.f, XU.e]) aU(cU, UU.id, EU, 0, (0, XU.gb)(pU, EU), !1, EU);
-            for (const aU of XU.i) hU(cU, UU.id, aU, pU, !1)
+          } else if ((0, cC._)(gC)) {
+          const FC = (0, cC.P)(gC),
+            wC = (0, IC.j)(FC, !0);
+          if (null !== wC) {
+            for (const IC of [cC.h, cC.e]) zC(wC, CC.id, IC, 0, (0, cC.gb)(FC, IC), !1, IC);
+            for (const zC of cC.i) GC(wC, CC.id, zC, FC, !1)
           }
         }
       }
-      for (const XU of Object.keys(EU.l)) {
-        var DU;
-        const UU = EU.l[XU];
-        if (!Number.isNaN(Number(XU)) || !0 !== UU.connectedTexture || !((0, dU.x)(XU) in EU.l)) continue;
-        const aU = (0, dU.p)(null !== (DU = UU.texturePerSide) && void 0 !== DU ? DU : []),
-          HU = [];
-        for (let sU = 0; sU < 16; sU++) {
-          const hU = (0, dU.t)(aU, sU),
-            DU = (0, EU.n)((0, dU.z)(XU, hU, aU));
-          HU[hU] = DU, pU.rootOf[DU] = UU.id, pU.maskOf[DU] = hU, pU.joinableOf[DU] = cU.b & ~aU, pU.fixedOf[DU] = aU
+      for (const cC of Object.keys(IC.h)) {
+        var vC;
+        const CC = IC.h[cC];
+        if (!Number.isNaN(Number(cC)) || !0 !== CC.connectedTexture || !((0, gC.A)(cC) in IC.h)) continue;
+        const zC = (0, gC.v)(null !== (vC = CC.texturePerSide) && void 0 !== vC ? vC : []),
+          yC = [];
+        for (let kC = 0; kC < 16; kC++) {
+          const GC = (0, gC.w)(zC, kC),
+            vC = (0, IC.j)((0, gC.B)(cC, GC, zC));
+          yC[GC] = vC, FC.rootOf[vC] = CC.id, FC.maskOf[vC] = GC, FC.joinableOf[vC] = wC.b & ~zC, FC.fixedOf[vC] = zC
         }
-        pU.variants.set(UU.id, HU)
+        FC.variants.set(CC.id, yC)
       }
-      return HU = pU, pU
+      return yC = FC, FC
     }
 
-    function DU(UU) {
-      return hU().rootOf[UU] || void 0
+    function vC(CC) {
+      return GC().rootOf[CC] || void 0
     }
 
-    function vU(UU) {
-      var pU;
-      return null !== (pU = hU().maskOf[UU]) && void 0 !== pU ? pU : -1
+    function pC(CC) {
+      var FC;
+      return null !== (FC = GC().maskOf[CC]) && void 0 !== FC ? FC : -1
     }
 
-    function AU(UU, pU) {
-      var aU;
-      const EU = null === (aU = hU().variants.get(UU)) || void 0 === aU ? void 0 : aU[pU];
-      if (void 0 === EU) throw new Error(`No connected glass variant of ${UU} with joins ${pU}`);
-      return EU
+    function nC(CC, FC) {
+      var zC;
+      const IC = null === (zC = GC().variants.get(CC)) || void 0 === zC ? void 0 : zC[FC];
+      if (void 0 === IC) throw new Error(`No connected glass variant of ${CC} with joins ${FC}`);
+      return IC
     }
 
-    function nU(UU) {
-      var pU;
-      return null !== (pU = hU().joinableOf[UU]) && void 0 !== pU ? pU : 0
+    function MC(CC) {
+      var FC;
+      return null !== (FC = GC().joinableOf[CC]) && void 0 !== FC ? FC : 0
     }
 
-    function MU(UU) {
-      var pU;
-      return null !== (pU = hU().fixedOf[UU]) && void 0 !== pU ? pU : 0
+    function NC(CC) {
+      var FC;
+      return null !== (FC = GC().fixedOf[CC]) && void 0 !== FC ? FC : 0
     }
 
-    function KU(UU) {
-      var pU;
-      return null !== (pU = hU().paneAxisOf[UU]) && void 0 !== pU ? pU : 0
+    function iC(CC) {
+      var FC;
+      return null !== (FC = GC().paneAxisOf[CC]) && void 0 !== FC ? FC : 0
     }
 
-    function VU(UU) {
-      return hU().paneRootOf[UU] || void 0
+    function tC(CC) {
+      return GC().paneRootOf[CC] || void 0
     }
 
-    function bU(UU) {
-      var pU;
-      return null !== (pU = hU().paneArmsOf[UU]) && void 0 !== pU ? pU : 0
+    function JC(CC) {
+      var FC;
+      return null !== (FC = GC().paneArmsOf[CC]) && void 0 !== FC ? FC : 0
     }
 
-    function CU(UU) {
-      return hU().paneSheetOf[UU] || void 0
+    function fC(CC) {
+      return GC().paneSheetOf[CC] || void 0
     }
 
-    function rU(UU, pU, aU, EU) {
-      var cU;
-      if (pU === XU.l && (0, XU._)(aU) && void 0 === EU) throw new Error(`The L of ${UU} with joins ${aU} needs its sheet`);
-      const dU = 0 === (aU & ~(pU === XU.l ? 63 : (0, XU.M)(pU))) ? null === (cU = hU().paneVariants.get(UU)) || void 0 === cU ? void 0 : cU[sU(pU, aU, EU)] : void 0;
-      if (void 0 === dU) throw new Error(`No glass pane variant of ${UU} across ${pU} with joins ${aU}`);
-      return dU
+    function UC(CC, FC, zC, IC) {
+      var wC;
+      if (FC === cC.m && (0, cC.X)(zC) && void 0 === IC) throw new Error(`The L of ${CC} with joins ${zC} needs its sheet`);
+      const gC = 0 === (zC & ~(FC === cC.m ? 63 : (0, cC.H)(FC))) ? null === (wC = GC().paneVariants.get(CC)) || void 0 === wC ? void 0 : wC[kC(FC, zC, IC)] : void 0;
+      if (void 0 === gC) throw new Error(`No glass pane variant of ${CC} across ${FC} with joins ${zC}`);
+      return gC
     }
 
-    function TU(UU, pU) {
-      const aU = DU(UU),
-        EU = KU(UU);
-      if (void 0 === aU) throw new Error(`${UU} is no connected glass`);
-      return 0 === EU ? AU(aU, pU) : rU(aU, EU, pU, CU(UU))
+    function SC(CC, FC) {
+      const zC = vC(CC),
+        IC = iC(CC);
+      if (void 0 === zC) throw new Error(`${CC} is no connected glass`);
+      return 0 === IC ? nC(zC, FC) : UC(zC, IC, FC, fC(CC))
     }
 
-    function fU(UU, pU) {
-      const aU = DU(UU),
-        EU = KU(UU);
-      return void 0 !== aU && EU !== XU.l && DU(pU) === aU && KU(pU) === EU
+    function PC(CC, FC) {
+      const zC = vC(CC),
+        IC = iC(CC);
+      return void 0 !== zC && IC !== cC.m && vC(FC) === zC && iC(FC) === IC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

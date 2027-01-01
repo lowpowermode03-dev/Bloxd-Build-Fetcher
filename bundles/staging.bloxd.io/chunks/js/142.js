@@ -1,29 +1,29 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  55805: UU => {
-    function pU(UU) {
-      var pU = new Error("Cannot find module '" + UU + "'");
-      throw pU.code = "MODULE_NOT_FOUND", pU
+  55439: CC => {
+    function FC(CC) {
+      var FC = new Error("Cannot find module '" + CC + "'");
+      throw FC.code = "MODULE_NOT_FOUND", FC
     }
-    pU.keys = () => [], pU.resolve = pU, pU.id = 55805, UU.exports = pU
+    FC.keys = () => [], FC.resolve = FC, FC.id = 55439, CC.exports = FC
   },
-  55879: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU,
-      f: () => cU
+  55498: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      e: () => wC
     });
-    const EU = "Sends one question to the AI",
-      cU = {
-        title: EU,
+    const IC = "Sends one question to the AI",
+      wC = {
+        title: IC,
         "data-asks-ai": !0
       }
   },
-  55777: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU
+  55415: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = String.raw`
+    const IC = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4457,112 +4457,112 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8745: (UU, pU, aU) => {
-    function EU(UU) {
+  8795: (CC, FC, zC) => {
+    function IC(CC) {
       return {
-        notAfter: UU
+        notAfter: CC
       }
     }
-    aU.d(pU, {
-      c: () => sU,
-      e: () => DU,
-      i: () => HU,
-      l: () => EU,
-      n: () => cU,
-      r: () => XU,
-      v: () => dU,
-      x: () => vU,
-      z: () => AU
+    zC.d(FC, {
+      A: () => nC,
+      c: () => kC,
+      g: () => vC,
+      i: () => yC,
+      l: () => IC,
+      m: () => wC,
+      q: () => cC,
+      s: () => gC,
+      w: () => pC
     });
-    const cU = EU("\\w$."),
-      XU = EU("\\w.,");
+    const wC = IC("\\w$."),
+      cC = IC("\\w.,");
 
-    function dU(UU) {
-      return pU => sU(pU, UU)
+    function gC(CC) {
+      return FC => kC(FC, CC)
     }
 
-    function HU(UU) {
-      return pU => !UU.test(pU.input.slice(0, pU.index))
+    function yC(CC) {
+      return FC => !CC.test(FC.input.slice(0, FC.index))
     }
 
-    function sU(UU, pU) {
-      return UU.index > 0 && new RegExp(`[${pU}]`).test(UU.input[UU.index - 1])
+    function kC(CC, FC) {
+      return CC.index > 0 && new RegExp(`[${FC}]`).test(CC.input[CC.index - 1])
     }
 
-    function hU(UU) {
-      return void 0 !== UU && "function" !== typeof UU
+    function GC(CC) {
+      return void 0 !== CC && "function" !== typeof CC
     }
 
-    function DU(UU, pU, aU) {
-      return hU(aU) ? KU(UU, pU, aU.notAfter) : MU(UU, pU, aU)
+    function vC(CC, FC, zC) {
+      return GC(zC) ? iC(CC, FC, zC.notAfter) : NC(CC, FC, zC)
     }
 
-    function vU(UU, pU, aU, EU) {
-      let cU = "",
-        XU = 0;
-      for (const dU of DU(UU, pU, aU)) cU += UU.slice(XU, dU.index) + EU(dU), XU = dU.index + dU[0].length;
-      return cU + UU.slice(XU)
+    function pC(CC, FC, zC, IC) {
+      let wC = "",
+        cC = 0;
+      for (const gC of vC(CC, FC, zC)) wC += CC.slice(cC, gC.index) + IC(gC), cC = gC.index + gC[0].length;
+      return wC + CC.slice(cC)
     }
 
-    function AU(UU, pU, aU) {
-      const EU = [];
-      let cU = 0;
-      for (const XU of DU(UU, pU, aU)) EU.push(UU.slice(cU, XU.index)), cU = XU.index + XU[0].length;
-      return [...EU, UU.slice(cU)]
+    function nC(CC, FC, zC) {
+      const IC = [];
+      let wC = 0;
+      for (const cC of vC(CC, FC, zC)) IC.push(CC.slice(wC, cC.index)), wC = cC.index + cC[0].length;
+      return [...IC, CC.slice(wC)]
     }
 
-    function nU(UU, pU, aU) {
-      var EU;
-      return aU + (pU.unicode && (null !== (EU = UU.codePointAt(aU)) && void 0 !== EU ? EU : 0) > 65535 ? 2 : 1)
+    function MC(CC, FC, zC) {
+      var IC;
+      return zC + (FC.unicode && (null !== (IC = CC.codePointAt(zC)) && void 0 !== IC ? IC : 0) > 65535 ? 2 : 1)
     }
 
-    function MU(UU, pU, aU) {
-      const EU = new RegExp(pU.source, `${pU.flags.replace(/[gy]/g,"")}g`),
-        cU = [];
-      for (let XU = EU.exec(UU); XU; XU = EU.exec(UU))
-        if (!aU || aU(XU)) {
-          if (cU.push(XU), !pU.global) break;
-          "" === XU[0] && (EU.lastIndex = nU(UU, pU, EU.lastIndex))
-        } else EU.lastIndex = nU(UU, pU, XU.index);
-      return cU
+    function NC(CC, FC, zC) {
+      const IC = new RegExp(FC.source, `${FC.flags.replace(/[gy]/g,"")}g`),
+        wC = [];
+      for (let cC = IC.exec(CC); cC; cC = IC.exec(CC))
+        if (!zC || zC(cC)) {
+          if (wC.push(cC), !FC.global) break;
+          "" === cC[0] && (IC.lastIndex = MC(CC, FC, IC.lastIndex))
+        } else IC.lastIndex = MC(CC, FC, cC.index);
+      return wC
     }
 
-    function KU(UU, pU, aU) {
-      const EU = pU.flags.replace(/[gy]/g, ""),
-        cU = new RegExp(`[^${aU}](?:${pU.source})`, `${EU}g`),
-        XU = [],
-        dU = aU => {
-          const EU = aU.index + aU[0].length;
-          return ("" === aU[0] ? nU(UU, pU, EU) : EU) - 1
+    function iC(CC, FC, zC) {
+      const IC = FC.flags.replace(/[gy]/g, ""),
+        wC = new RegExp(`[^${zC}](?:${FC.source})`, `${IC}g`),
+        cC = [],
+        gC = zC => {
+          const IC = zC.index + zC[0].length;
+          return ("" === zC[0] ? MC(CC, FC, IC) : IC) - 1
         },
-        HU = new RegExp(`(?:${pU.source})`, `${EU}y`).exec(UU);
-      if (HU) {
-        if (XU.push(HU), !pU.global) return XU;
-        cU.lastIndex = dU(HU)
+        yC = new RegExp(`(?:${FC.source})`, `${IC}y`).exec(CC);
+      if (yC) {
+        if (cC.push(yC), !FC.global) return cC;
+        wC.lastIndex = gC(yC)
       }
-      for (let sU = cU.exec(UU); sU; sU = cU.exec(UU)) {
-        const aU = nU(UU, pU, sU.index) - sU.index;
-        if (sU[0] = sU[0].slice(aU), sU.index += aU, XU.push(sU), !pU.global) break;
-        cU.lastIndex = dU(sU)
+      for (let kC = wC.exec(CC); kC; kC = wC.exec(CC)) {
+        const zC = MC(CC, FC, kC.index) - kC.index;
+        if (kC[0] = kC[0].slice(zC), kC.index += zC, cC.push(kC), !FC.global) break;
+        wC.lastIndex = gC(kC)
       }
-      return XU
+      return cC
     }
   },
-  55852: UU => {
-    function pU(UU) {
-      var pU = new Error("Cannot find module '" + UU + "'");
-      throw pU.code = "MODULE_NOT_FOUND", pU
+  55484: CC => {
+    function FC(CC) {
+      var FC = new Error("Cannot find module '" + CC + "'");
+      throw FC.code = "MODULE_NOT_FOUND", FC
     }
-    pU.keys = () => [], pU.resolve = pU, pU.id = 55852, UU.exports = pU
+    FC.keys = () => [], FC.resolve = FC, FC.id = 55484, CC.exports = FC
   },
-  55797: () => {},
-  55836: () => {},
-  55819: () => {},
-  55861: () => {},
-  55829: () => {},
-  55827: () => {},
-  55812: () => {},
-  55844: () => {}
+  55436: () => {},
+  55466: () => {},
+  55448: () => {},
+  55488: () => {},
+  55459: () => {},
+  55454: () => {},
+  55444: () => {},
+  55475: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

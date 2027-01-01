@@ -1,72 +1,72 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  45379: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      iconPackKib: () => AU,
-      loadIconPack: () => sU,
-      packedBlockTexture: () => DU,
-      packedItemSprite: () => vU
+  45141: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      iconPackKib: () => nC,
+      loadIconPack: () => kC,
+      packedBlockTexture: () => vC,
+      packedItemSprite: () => pC
     });
-    let EU = null,
-      cU = null,
-      XU = null;
-    const dU = new Map,
-      HU = new Set;
+    let IC = null,
+      wC = null,
+      cC = null;
+    const gC = new Map,
+      yC = new Set;
 
-    function sU() {
-      const UU = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return XU ??= (async () => {
-        const pU = await fetch(`${aU.p}${UU}`, {
+    function kC() {
+      const CC = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return cC ??= (async () => {
+        const FC = await fetch(`${zC.p}${CC}`, {
           priority: "low"
         });
-        if (!pU.ok) throw new Error(`HTTP ${pU.status}`);
-        const XU = await pU.blob(),
-          dU = new DataView(await XU.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          HU = JSON.parse(await XU.slice(4, 4 + dU).text());
-        let sU = 4 + dU;
-        const hU = UU => {
-            const pU = new Map;
-            for (const [aU, EU] of UU) pU.set(aU, {
-              start: sU,
-              end: sU + EU
-            }), sU += EU;
-            return pU
+        if (!FC.ok) throw new Error(`HTTP ${FC.status}`);
+        const cC = await FC.blob(),
+          gC = new DataView(await cC.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          yC = JSON.parse(await cC.slice(4, 4 + gC).text());
+        let kC = 4 + gC;
+        const GC = CC => {
+            const FC = new Map;
+            for (const [zC, IC] of CC) FC.set(zC, {
+              start: kC,
+              end: kC + IC
+            }), kC += IC;
+            return FC
           },
-          DU = hU(HU.blocks),
-          vU = hU(HU.items);
-        if (sU !== XU.size) throw new Error(`its header lists ${sU} bytes of its ${XU.size}`);
-        return EU = XU, cU = {
-          blocks: DU,
-          items: vU
+          vC = GC(yC.blocks),
+          pC = GC(yC.items);
+        if (kC !== cC.size) throw new Error(`its header lists ${kC} bytes of its ${cC.size}`);
+        return IC = cC, wC = {
+          blocks: vC,
+          items: pC
         }, !0
-      })().catch((UU => (XU = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", UU), !1))), XU
+      })().catch((CC => (cC = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", CC), !1))), cC
     }
 
-    function hU(UU, pU, aU) {
-      if (null === aU) return null;
-      const XU = `${UU}/${pU}`;
-      if (null === EU || null === cU) return HU.add(XU), aU;
-      const sU = dU.get(XU);
-      if (void 0 !== sU) return sU;
-      const hU = cU[UU].get(pU);
-      if (void 0 === hU || HU.has(XU)) return aU;
-      const DU = URL.createObjectURL(EU.slice(hU.start, hU.end, "image/png"));
-      return dU.set(XU, DU), DU
+    function GC(CC, FC, zC) {
+      if (null === zC) return null;
+      const cC = `${CC}/${FC}`;
+      if (null === IC || null === wC) return yC.add(cC), zC;
+      const kC = gC.get(cC);
+      if (void 0 !== kC) return kC;
+      const GC = wC[CC].get(FC);
+      if (void 0 === GC || yC.has(cC)) return zC;
+      const vC = URL.createObjectURL(IC.slice(GC.start, GC.end, "image/png"));
+      return gC.set(cC, vC), vC
     }
 
-    function DU(UU, pU) {
-      return hU("blocks", UU, pU)
+    function vC(CC, FC) {
+      return GC("blocks", CC, FC)
     }
 
-    function vU(UU, pU) {
-      return hU("items", UU, pU)
+    function pC(CC, FC) {
+      return GC("items", CC, FC)
     }
 
-    function AU() {
-      return null === EU ? 0 : Math.round(EU.size / 1024)
+    function nC() {
+      return null === IC ? 0 : Math.round(IC.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

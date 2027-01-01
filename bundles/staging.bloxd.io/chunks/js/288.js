@@ -1,291 +1,291 @@
 export const id = 288;
 export const ids = [288];
 export const modules = {
-  40061: function(UU) {
-    var pU;
-    "undefined" !== typeof self && self, pU = function() {
-      return function(UU) {
-        var pU = {};
+  39752: function(CC) {
+    var FC;
+    "undefined" !== typeof self && self, FC = function() {
+      return function(CC) {
+        var FC = {};
 
-        function aU(EU) {
-          if (pU[EU]) return pU[EU].exports;
-          var cU = pU[EU] = {
-            i: EU,
+        function zC(IC) {
+          if (FC[IC]) return FC[IC].exports;
+          var wC = FC[IC] = {
+            i: IC,
             l: !1,
             exports: {}
           };
-          return UU[EU].call(cU.exports, cU, cU.exports, aU), cU.l = !0, cU.exports
+          return CC[IC].call(wC.exports, wC, wC.exports, zC), wC.l = !0, wC.exports
         }
-        return aU.m = UU, aU.c = pU, aU.d = function(UU, pU, EU) {
-          aU.o(UU, pU) || Object.defineProperty(UU, pU, {
+        return zC.m = CC, zC.c = FC, zC.d = function(CC, FC, IC) {
+          zC.o(CC, FC) || Object.defineProperty(CC, FC, {
             configurable: !1,
             enumerable: !0,
-            get: EU
+            get: IC
           })
-        }, aU.n = function(UU) {
-          var pU = UU && UU.__esModule ? function() {
-            return UU.default
+        }, zC.n = function(CC) {
+          var FC = CC && CC.__esModule ? function() {
+            return CC.default
           } : function() {
-            return UU
+            return CC
           };
-          return aU.d(pU, "a", pU), pU
-        }, aU.o = function(UU, pU) {
-          return Object.prototype.hasOwnProperty.call(UU, pU)
-        }, aU.p = "", aU(aU.s = 3)
-      }([function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+          return zC.d(FC, "a", FC), FC
+        }, zC.o = function(CC, FC) {
+          return Object.prototype.hasOwnProperty.call(CC, FC)
+        }, zC.p = "", zC(zC.s = 3)
+      }([function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = function() {
-          function UU(UU, pU) {
-            this.width = pU, this.height = UU.length / pU, this.data = UU
+        var IC = function() {
+          function CC(CC, FC) {
+            this.width = FC, this.height = CC.length / FC, this.data = CC
           }
-          return UU.createEmpty = function(pU, aU) {
-            return new UU(new Uint8ClampedArray(pU * aU), pU)
-          }, UU.prototype.get = function(UU, pU) {
-            return !(UU < 0 || UU >= this.width || pU < 0 || pU >= this.height) && !!this.data[pU * this.width + UU]
-          }, UU.prototype.set = function(UU, pU, aU) {
-            this.data[pU * this.width + UU] = aU ? 1 : 0
-          }, UU.prototype.setRegion = function(UU, pU, aU, EU, cU) {
-            for (var XU = pU; XU < pU + EU; XU++)
-              for (var dU = UU; dU < UU + aU; dU++) this.set(dU, XU, !!cU)
-          }, UU
+          return CC.createEmpty = function(FC, zC) {
+            return new CC(new Uint8ClampedArray(FC * zC), FC)
+          }, CC.prototype.get = function(CC, FC) {
+            return !(CC < 0 || CC >= this.width || FC < 0 || FC >= this.height) && !!this.data[FC * this.width + CC]
+          }, CC.prototype.set = function(CC, FC, zC) {
+            this.data[FC * this.width + CC] = zC ? 1 : 0
+          }, CC.prototype.setRegion = function(CC, FC, zC, IC, wC) {
+            for (var cC = FC; cC < FC + IC; cC++)
+              for (var gC = CC; gC < CC + zC; gC++) this.set(gC, cC, !!wC)
+          }, CC
         }();
-        pU.BitMatrix = EU
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+        FC.BitMatrix = IC
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(2);
-        pU.addOrSubtractGF = function(UU, pU) {
-          return UU ^ pU
+        var IC = zC(2);
+        FC.addOrSubtractGF = function(CC, FC) {
+          return CC ^ FC
         };
-        var cU = function() {
-          function UU(UU, pU, aU) {
-            this.primitive = UU, this.size = pU, this.generatorBase = aU, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var cU = 1, XU = 0; XU < this.size; XU++) this.expTable[XU] = cU, (cU *= 2) >= this.size && (cU = (cU ^ this.primitive) & this.size - 1);
-            for (XU = 0; XU < this.size - 1; XU++) this.logTable[this.expTable[XU]] = XU;
-            this.zero = new EU.default(this, Uint8ClampedArray.from([0])), this.one = new EU.default(this, Uint8ClampedArray.from([1]))
+        var wC = function() {
+          function CC(CC, FC, zC) {
+            this.primitive = CC, this.size = FC, this.generatorBase = zC, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var wC = 1, cC = 0; cC < this.size; cC++) this.expTable[cC] = wC, (wC *= 2) >= this.size && (wC = (wC ^ this.primitive) & this.size - 1);
+            for (cC = 0; cC < this.size - 1; cC++) this.logTable[this.expTable[cC]] = cC;
+            this.zero = new IC.default(this, Uint8ClampedArray.from([0])), this.one = new IC.default(this, Uint8ClampedArray.from([1]))
           }
-          return UU.prototype.multiply = function(UU, pU) {
-            return 0 === UU || 0 === pU ? 0 : this.expTable[(this.logTable[UU] + this.logTable[pU]) % (this.size - 1)]
-          }, UU.prototype.inverse = function(UU) {
-            if (0 === UU) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[UU] - 1]
-          }, UU.prototype.buildMonomial = function(UU, pU) {
-            if (UU < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === pU) return this.zero;
-            var aU = new Uint8ClampedArray(UU + 1);
-            return aU[0] = pU, new EU.default(this, aU)
-          }, UU.prototype.log = function(UU) {
-            if (0 === UU) throw new Error("Can't take log(0)");
-            return this.logTable[UU]
-          }, UU.prototype.exp = function(UU) {
-            return this.expTable[UU]
-          }, UU
+          return CC.prototype.multiply = function(CC, FC) {
+            return 0 === CC || 0 === FC ? 0 : this.expTable[(this.logTable[CC] + this.logTable[FC]) % (this.size - 1)]
+          }, CC.prototype.inverse = function(CC) {
+            if (0 === CC) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[CC] - 1]
+          }, CC.prototype.buildMonomial = function(CC, FC) {
+            if (CC < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === FC) return this.zero;
+            var zC = new Uint8ClampedArray(CC + 1);
+            return zC[0] = FC, new IC.default(this, zC)
+          }, CC.prototype.log = function(CC) {
+            if (0 === CC) throw new Error("Can't take log(0)");
+            return this.logTable[CC]
+          }, CC.prototype.exp = function(CC) {
+            return this.expTable[CC]
+          }, CC
         }();
-        pU.default = cU
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+        FC.default = wC
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(1),
-          cU = function() {
-            function UU(UU, pU) {
-              if (0 === pU.length) throw new Error("No coefficients.");
-              this.field = UU;
-              var aU = pU.length;
-              if (aU > 1 && 0 === pU[0]) {
-                for (var EU = 1; EU < aU && 0 === pU[EU];) EU++;
-                if (EU === aU) this.coefficients = UU.zero.coefficients;
+        var IC = zC(1),
+          wC = function() {
+            function CC(CC, FC) {
+              if (0 === FC.length) throw new Error("No coefficients.");
+              this.field = CC;
+              var zC = FC.length;
+              if (zC > 1 && 0 === FC[0]) {
+                for (var IC = 1; IC < zC && 0 === FC[IC];) IC++;
+                if (IC === zC) this.coefficients = CC.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(aU - EU);
-                  for (var cU = 0; cU < this.coefficients.length; cU++) this.coefficients[cU] = pU[EU + cU]
+                  this.coefficients = new Uint8ClampedArray(zC - IC);
+                  for (var wC = 0; wC < this.coefficients.length; wC++) this.coefficients[wC] = FC[IC + wC]
                 }
-              } else this.coefficients = pU
+              } else this.coefficients = FC
             }
-            return UU.prototype.degree = function() {
+            return CC.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, UU.prototype.isZero = function() {
+            }, CC.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, UU.prototype.getCoefficient = function(UU) {
-              return this.coefficients[this.coefficients.length - 1 - UU]
-            }, UU.prototype.addOrSubtract = function(pU) {
-              var aU;
-              if (this.isZero()) return pU;
-              if (pU.isZero()) return this;
-              var cU = this.coefficients,
-                XU = pU.coefficients;
-              cU.length > XU.length && (cU = (aU = [XU, cU])[0], XU = aU[1]);
-              for (var dU = new Uint8ClampedArray(XU.length), HU = XU.length - cU.length, sU = 0; sU < HU; sU++) dU[sU] = XU[sU];
-              for (sU = HU; sU < XU.length; sU++) dU[sU] = EU.addOrSubtractGF(cU[sU - HU], XU[sU]);
-              return new UU(this.field, dU)
-            }, UU.prototype.multiply = function(pU) {
-              if (0 === pU) return this.field.zero;
-              if (1 === pU) return this;
-              for (var aU = this.coefficients.length, EU = new Uint8ClampedArray(aU), cU = 0; cU < aU; cU++) EU[cU] = this.field.multiply(this.coefficients[cU], pU);
-              return new UU(this.field, EU)
-            }, UU.prototype.multiplyPoly = function(pU) {
-              if (this.isZero() || pU.isZero()) return this.field.zero;
-              for (var aU = this.coefficients, cU = aU.length, XU = pU.coefficients, dU = XU.length, HU = new Uint8ClampedArray(cU + dU - 1), sU = 0; sU < cU; sU++)
-                for (var hU = aU[sU], DU = 0; DU < dU; DU++) HU[sU + DU] = EU.addOrSubtractGF(HU[sU + DU], this.field.multiply(hU, XU[DU]));
-              return new UU(this.field, HU)
-            }, UU.prototype.multiplyByMonomial = function(pU, aU) {
-              if (pU < 0) throw new Error("Invalid degree less than 0");
-              if (0 === aU) return this.field.zero;
-              for (var EU = this.coefficients.length, cU = new Uint8ClampedArray(EU + pU), XU = 0; XU < EU; XU++) cU[XU] = this.field.multiply(this.coefficients[XU], aU);
-              return new UU(this.field, cU)
-            }, UU.prototype.evaluateAt = function(UU) {
-              var pU = 0;
-              if (0 === UU) return this.getCoefficient(0);
-              var aU = this.coefficients.length;
-              if (1 === UU) return this.coefficients.forEach((function(UU) {
-                pU = EU.addOrSubtractGF(pU, UU)
-              })), pU;
-              pU = this.coefficients[0];
-              for (var cU = 1; cU < aU; cU++) pU = EU.addOrSubtractGF(this.field.multiply(UU, pU), this.coefficients[cU]);
-              return pU
-            }, UU
+            }, CC.prototype.getCoefficient = function(CC) {
+              return this.coefficients[this.coefficients.length - 1 - CC]
+            }, CC.prototype.addOrSubtract = function(FC) {
+              var zC;
+              if (this.isZero()) return FC;
+              if (FC.isZero()) return this;
+              var wC = this.coefficients,
+                cC = FC.coefficients;
+              wC.length > cC.length && (wC = (zC = [cC, wC])[0], cC = zC[1]);
+              for (var gC = new Uint8ClampedArray(cC.length), yC = cC.length - wC.length, kC = 0; kC < yC; kC++) gC[kC] = cC[kC];
+              for (kC = yC; kC < cC.length; kC++) gC[kC] = IC.addOrSubtractGF(wC[kC - yC], cC[kC]);
+              return new CC(this.field, gC)
+            }, CC.prototype.multiply = function(FC) {
+              if (0 === FC) return this.field.zero;
+              if (1 === FC) return this;
+              for (var zC = this.coefficients.length, IC = new Uint8ClampedArray(zC), wC = 0; wC < zC; wC++) IC[wC] = this.field.multiply(this.coefficients[wC], FC);
+              return new CC(this.field, IC)
+            }, CC.prototype.multiplyPoly = function(FC) {
+              if (this.isZero() || FC.isZero()) return this.field.zero;
+              for (var zC = this.coefficients, wC = zC.length, cC = FC.coefficients, gC = cC.length, yC = new Uint8ClampedArray(wC + gC - 1), kC = 0; kC < wC; kC++)
+                for (var GC = zC[kC], vC = 0; vC < gC; vC++) yC[kC + vC] = IC.addOrSubtractGF(yC[kC + vC], this.field.multiply(GC, cC[vC]));
+              return new CC(this.field, yC)
+            }, CC.prototype.multiplyByMonomial = function(FC, zC) {
+              if (FC < 0) throw new Error("Invalid degree less than 0");
+              if (0 === zC) return this.field.zero;
+              for (var IC = this.coefficients.length, wC = new Uint8ClampedArray(IC + FC), cC = 0; cC < IC; cC++) wC[cC] = this.field.multiply(this.coefficients[cC], zC);
+              return new CC(this.field, wC)
+            }, CC.prototype.evaluateAt = function(CC) {
+              var FC = 0;
+              if (0 === CC) return this.getCoefficient(0);
+              var zC = this.coefficients.length;
+              if (1 === CC) return this.coefficients.forEach((function(CC) {
+                FC = IC.addOrSubtractGF(FC, CC)
+              })), FC;
+              FC = this.coefficients[0];
+              for (var wC = 1; wC < zC; wC++) FC = IC.addOrSubtractGF(this.field.multiply(CC, FC), this.coefficients[wC]);
+              return FC
+            }, CC
           }();
-        pU.default = cU
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+        FC.default = wC
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(4),
-          cU = aU(5),
-          XU = aU(11),
-          dU = aU(12);
+        var IC = zC(4),
+          wC = zC(5),
+          cC = zC(11),
+          gC = zC(12);
 
-        function HU(UU) {
-          var pU = dU.locate(UU);
-          if (!pU) return null;
-          for (var aU = 0, EU = pU; aU < EU.length; aU++) {
-            var HU = EU[aU],
-              sU = XU.extract(UU, HU),
-              hU = cU.decode(sU.matrix);
-            if (hU) return {
-              binaryData: hU.bytes,
-              data: hU.text,
-              chunks: hU.chunks,
-              version: hU.version,
+        function yC(CC) {
+          var FC = gC.locate(CC);
+          if (!FC) return null;
+          for (var zC = 0, IC = FC; zC < IC.length; zC++) {
+            var yC = IC[zC],
+              kC = cC.extract(CC, yC),
+              GC = wC.decode(kC.matrix);
+            if (GC) return {
+              binaryData: GC.bytes,
+              data: GC.text,
+              chunks: GC.chunks,
+              version: GC.version,
               location: {
-                topRightCorner: sU.mappingFunction(HU.dimension, 0),
-                topLeftCorner: sU.mappingFunction(0, 0),
-                bottomRightCorner: sU.mappingFunction(HU.dimension, HU.dimension),
-                bottomLeftCorner: sU.mappingFunction(0, HU.dimension),
-                topRightFinderPattern: HU.topRight,
-                topLeftFinderPattern: HU.topLeft,
-                bottomLeftFinderPattern: HU.bottomLeft,
-                bottomRightAlignmentPattern: HU.alignmentPattern
+                topRightCorner: kC.mappingFunction(yC.dimension, 0),
+                topLeftCorner: kC.mappingFunction(0, 0),
+                bottomRightCorner: kC.mappingFunction(yC.dimension, yC.dimension),
+                bottomLeftCorner: kC.mappingFunction(0, yC.dimension),
+                topRightFinderPattern: yC.topRight,
+                topLeftFinderPattern: yC.topLeft,
+                bottomLeftFinderPattern: yC.bottomLeft,
+                bottomRightAlignmentPattern: yC.alignmentPattern
               }
             }
           }
           return null
         }
-        var sU = {
+        var kC = {
           inversionAttempts: "attemptBoth"
         };
 
-        function hU(UU, pU, aU, cU) {
-          void 0 === cU && (cU = {});
-          var XU = sU;
-          Object.keys(XU || {}).forEach((function(UU) {
-            XU[UU] = cU[UU] || XU[UU]
+        function GC(CC, FC, zC, wC) {
+          void 0 === wC && (wC = {});
+          var cC = kC;
+          Object.keys(cC || {}).forEach((function(CC) {
+            cC[CC] = wC[CC] || cC[CC]
           }));
-          var dU = "attemptBoth" === XU.inversionAttempts || "invertFirst" === XU.inversionAttempts,
-            hU = "onlyInvert" === XU.inversionAttempts || "invertFirst" === XU.inversionAttempts,
-            DU = EU.binarize(UU, pU, aU, dU),
-            vU = DU.binarized,
-            AU = DU.inverted,
-            nU = HU(hU ? AU : vU);
-          return nU || "attemptBoth" !== XU.inversionAttempts && "invertFirst" !== XU.inversionAttempts || (nU = HU(hU ? vU : AU)), nU
+          var gC = "attemptBoth" === cC.inversionAttempts || "invertFirst" === cC.inversionAttempts,
+            GC = "onlyInvert" === cC.inversionAttempts || "invertFirst" === cC.inversionAttempts,
+            vC = IC.binarize(CC, FC, zC, gC),
+            pC = vC.binarized,
+            nC = vC.inverted,
+            MC = yC(GC ? nC : pC);
+          return MC || "attemptBoth" !== cC.inversionAttempts && "invertFirst" !== cC.inversionAttempts || (MC = yC(GC ? pC : nC)), MC
         }
-        hU.default = hU, pU.default = hU
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+        GC.default = GC, FC.default = GC
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(0);
+        var IC = zC(0);
 
-        function cU(UU, pU, aU) {
-          return UU < pU ? pU : UU > aU ? aU : UU
+        function wC(CC, FC, zC) {
+          return CC < FC ? FC : CC > zC ? zC : CC
         }
-        var XU = function() {
-          function UU(UU, pU) {
-            this.width = UU, this.data = new Uint8ClampedArray(UU * pU)
+        var cC = function() {
+          function CC(CC, FC) {
+            this.width = CC, this.data = new Uint8ClampedArray(CC * FC)
           }
-          return UU.prototype.get = function(UU, pU) {
-            return this.data[pU * this.width + UU]
-          }, UU.prototype.set = function(UU, pU, aU) {
-            this.data[pU * this.width + UU] = aU
-          }, UU
+          return CC.prototype.get = function(CC, FC) {
+            return this.data[FC * this.width + CC]
+          }, CC.prototype.set = function(CC, FC, zC) {
+            this.data[FC * this.width + CC] = zC
+          }, CC
         }();
-        pU.binarize = function(UU, pU, aU, dU) {
-          if (UU.length !== pU * aU * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var HU = new XU(pU, aU), sU = 0; sU < pU; sU++)
-            for (var hU = 0; hU < aU; hU++) {
-              var DU = UU[4 * (hU * pU + sU) + 0],
-                vU = UU[4 * (hU * pU + sU) + 1],
-                AU = UU[4 * (hU * pU + sU) + 2];
-              HU.set(sU, hU, .2126 * DU + .7152 * vU + .0722 * AU)
+        FC.binarize = function(CC, FC, zC, gC) {
+          if (CC.length !== FC * zC * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var yC = new cC(FC, zC), kC = 0; kC < FC; kC++)
+            for (var GC = 0; GC < zC; GC++) {
+              var vC = CC[4 * (GC * FC + kC) + 0],
+                pC = CC[4 * (GC * FC + kC) + 1],
+                nC = CC[4 * (GC * FC + kC) + 2];
+              yC.set(kC, GC, .2126 * vC + .7152 * pC + .0722 * nC)
             }
-          for (var nU = Math.ceil(pU / 8), MU = Math.ceil(aU / 8), KU = new XU(nU, MU), VU = 0; VU < MU; VU++)
-            for (var bU = 0; bU < nU; bU++) {
-              var CU = 0,
-                rU = 1 / 0,
-                TU = 0;
-              for (hU = 0; hU < 8; hU++)
-                for (sU = 0; sU < 8; sU++) {
-                  var fU = HU.get(8 * bU + sU, 8 * VU + hU);
-                  CU += fU, rU = Math.min(rU, fU), TU = Math.max(TU, fU)
+          for (var MC = Math.ceil(FC / 8), NC = Math.ceil(zC / 8), iC = new cC(MC, NC), tC = 0; tC < NC; tC++)
+            for (var JC = 0; JC < MC; JC++) {
+              var fC = 0,
+                UC = 1 / 0,
+                SC = 0;
+              for (GC = 0; GC < 8; GC++)
+                for (kC = 0; kC < 8; kC++) {
+                  var PC = yC.get(8 * JC + kC, 8 * tC + GC);
+                  fC += PC, UC = Math.min(UC, PC), SC = Math.max(SC, PC)
                 }
-              var WU = CU / Math.pow(8, 2);
-              if (TU - rU <= 24 && (WU = rU / 2, VU > 0 && bU > 0)) {
-                var qU = (KU.get(bU, VU - 1) + 2 * KU.get(bU - 1, VU) + KU.get(bU - 1, VU - 1)) / 4;
-                rU < qU && (WU = qU)
+              var WC = fC / Math.pow(8, 2);
+              if (SC - UC <= 24 && (WC = UC / 2, tC > 0 && JC > 0)) {
+                var VC = (iC.get(JC, tC - 1) + 2 * iC.get(JC - 1, tC) + iC.get(JC - 1, tC - 1)) / 4;
+                UC < VC && (WC = VC)
               }
-              KU.set(bU, VU, WU)
+              iC.set(JC, tC, WC)
             }
-          var lU = EU.BitMatrix.createEmpty(pU, aU),
-            RU = null;
-          for (dU && (RU = EU.BitMatrix.createEmpty(pU, aU)), VU = 0; VU < MU; VU++)
-            for (bU = 0; bU < nU; bU++) {
-              for (var FU = cU(bU, 2, nU - 3), PU = cU(VU, 2, MU - 3), IU = (CU = 0, -2); IU <= 2; IU++)
-                for (var ZU = -2; ZU <= 2; ZU++) CU += KU.get(FU + IU, PU + ZU);
-              var xU = CU / 25;
-              for (IU = 0; IU < 8; IU++)
-                for (ZU = 0; ZU < 8; ZU++) {
-                  sU = 8 * bU + IU, hU = 8 * VU + ZU;
-                  var zU = HU.get(sU, hU);
-                  lU.set(sU, hU, zU <= xU), dU && RU.set(sU, hU, !(zU <= xU))
+          var aC = IC.BitMatrix.createEmpty(FC, zC),
+            HC = null;
+          for (gC && (HC = IC.BitMatrix.createEmpty(FC, zC)), tC = 0; tC < NC; tC++)
+            for (JC = 0; JC < MC; JC++) {
+              for (var RC = wC(JC, 2, MC - 3), OC = wC(tC, 2, NC - 3), bC = (fC = 0, -2); bC <= 2; bC++)
+                for (var xC = -2; xC <= 2; xC++) fC += iC.get(RC + bC, OC + xC);
+              var ZC = fC / 25;
+              for (bC = 0; bC < 8; bC++)
+                for (xC = 0; xC < 8; xC++) {
+                  kC = 8 * JC + bC, GC = 8 * tC + xC;
+                  var EC = yC.get(kC, GC);
+                  aC.set(kC, GC, EC <= ZC), gC && HC.set(kC, GC, !(EC <= ZC))
                 }
             }
-          return dU ? {
-            binarized: lU,
-            inverted: RU
+          return gC ? {
+            binarized: aC,
+            inverted: HC
           } : {
-            binarized: lU
+            binarized: aC
           }
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(0),
-          cU = aU(6),
-          XU = aU(9),
-          dU = aU(10);
+        var IC = zC(0),
+          wC = zC(6),
+          cC = zC(9),
+          gC = zC(10);
 
-        function HU(UU, pU) {
-          for (var aU = UU ^ pU, EU = 0; aU;) EU++, aU &= aU - 1;
-          return EU
+        function yC(CC, FC) {
+          for (var zC = CC ^ FC, IC = 0; zC;) IC++, zC &= zC - 1;
+          return IC
         }
 
-        function sU(UU, pU) {
-          return pU << 1 | UU
+        function kC(CC, FC) {
+          return FC << 1 | CC
         }
-        var hU = [{
+        var GC = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,303 +478,303 @@ export const modules = {
               dataMask: 7
             }
           }],
-          DU = [function(UU) {
-            return (UU.y + UU.x) % 2 === 0
-          }, function(UU) {
-            return UU.y % 2 === 0
-          }, function(UU) {
-            return UU.x % 3 === 0
-          }, function(UU) {
-            return (UU.y + UU.x) % 3 === 0
-          }, function(UU) {
-            return (Math.floor(UU.y / 2) + Math.floor(UU.x / 3)) % 2 === 0
-          }, function(UU) {
-            return UU.x * UU.y % 2 + UU.x * UU.y % 3 === 0
-          }, function(UU) {
-            return (UU.y * UU.x % 2 + UU.y * UU.x % 3) % 2 === 0
-          }, function(UU) {
-            return ((UU.y + UU.x) % 2 + UU.y * UU.x % 3) % 2 === 0
+          vC = [function(CC) {
+            return (CC.y + CC.x) % 2 === 0
+          }, function(CC) {
+            return CC.y % 2 === 0
+          }, function(CC) {
+            return CC.x % 3 === 0
+          }, function(CC) {
+            return (CC.y + CC.x) % 3 === 0
+          }, function(CC) {
+            return (Math.floor(CC.y / 2) + Math.floor(CC.x / 3)) % 2 === 0
+          }, function(CC) {
+            return CC.x * CC.y % 2 + CC.x * CC.y % 3 === 0
+          }, function(CC) {
+            return (CC.y * CC.x % 2 + CC.y * CC.x % 3) % 2 === 0
+          }, function(CC) {
+            return ((CC.y + CC.x) % 2 + CC.y * CC.x % 3) % 2 === 0
           }];
 
-        function vU(UU) {
-          var pU = 17 + 4 * UU.versionNumber,
-            aU = EU.BitMatrix.createEmpty(pU, pU);
-          aU.setRegion(0, 0, 9, 9, !0), aU.setRegion(pU - 8, 0, 8, 9, !0), aU.setRegion(0, pU - 8, 9, 8, !0);
-          for (var cU = 0, XU = UU.alignmentPatternCenters; cU < XU.length; cU++)
-            for (var dU = XU[cU], HU = 0, sU = UU.alignmentPatternCenters; HU < sU.length; HU++) {
-              var hU = sU[HU];
-              6 === dU && 6 === hU || 6 === dU && hU === pU - 7 || dU === pU - 7 && 6 === hU || aU.setRegion(dU - 2, hU - 2, 5, 5, !0)
+        function pC(CC) {
+          var FC = 17 + 4 * CC.versionNumber,
+            zC = IC.BitMatrix.createEmpty(FC, FC);
+          zC.setRegion(0, 0, 9, 9, !0), zC.setRegion(FC - 8, 0, 8, 9, !0), zC.setRegion(0, FC - 8, 9, 8, !0);
+          for (var wC = 0, cC = CC.alignmentPatternCenters; wC < cC.length; wC++)
+            for (var gC = cC[wC], yC = 0, kC = CC.alignmentPatternCenters; yC < kC.length; yC++) {
+              var GC = kC[yC];
+              6 === gC && 6 === GC || 6 === gC && GC === FC - 7 || gC === FC - 7 && 6 === GC || zC.setRegion(gC - 2, GC - 2, 5, 5, !0)
             }
-          return aU.setRegion(6, 9, 1, pU - 17, !0), aU.setRegion(9, 6, pU - 17, 1, !0), UU.versionNumber > 6 && (aU.setRegion(pU - 11, 0, 3, 6, !0), aU.setRegion(0, pU - 11, 6, 3, !0)), aU
+          return zC.setRegion(6, 9, 1, FC - 17, !0), zC.setRegion(9, 6, FC - 17, 1, !0), CC.versionNumber > 6 && (zC.setRegion(FC - 11, 0, 3, 6, !0), zC.setRegion(0, FC - 11, 6, 3, !0)), zC
         }
 
-        function AU(UU, pU, aU) {
-          for (var EU = DU[aU.dataMask], cU = UU.height, XU = vU(pU), dU = [], HU = 0, hU = 0, AU = !0, nU = cU - 1; nU > 0; nU -= 2) {
-            6 === nU && nU--;
-            for (var MU = 0; MU < cU; MU++)
-              for (var KU = AU ? cU - 1 - MU : MU, VU = 0; VU < 2; VU++) {
-                var bU = nU - VU;
-                if (!XU.get(bU, KU)) {
-                  hU++;
-                  var CU = UU.get(bU, KU);
-                  EU({
-                    y: KU,
-                    x: bU
-                  }) && (CU = !CU), HU = sU(CU, HU), 8 === hU && (dU.push(HU), hU = 0, HU = 0)
+        function nC(CC, FC, zC) {
+          for (var IC = vC[zC.dataMask], wC = CC.height, cC = pC(FC), gC = [], yC = 0, GC = 0, nC = !0, MC = wC - 1; MC > 0; MC -= 2) {
+            6 === MC && MC--;
+            for (var NC = 0; NC < wC; NC++)
+              for (var iC = nC ? wC - 1 - NC : NC, tC = 0; tC < 2; tC++) {
+                var JC = MC - tC;
+                if (!cC.get(JC, iC)) {
+                  GC++;
+                  var fC = CC.get(JC, iC);
+                  IC({
+                    y: iC,
+                    x: JC
+                  }) && (fC = !fC), yC = kC(fC, yC), 8 === GC && (gC.push(yC), GC = 0, yC = 0)
                 }
               }
-            AU = !AU
+            nC = !nC
           }
-          return dU
+          return gC
         }
 
-        function nU(UU) {
-          var pU = UU.height,
-            aU = Math.floor((pU - 17) / 4);
-          if (aU <= 6) return dU.VERSIONS[aU - 1];
-          for (var EU = 0, cU = 5; cU >= 0; cU--)
-            for (var XU = pU - 9; XU >= pU - 11; XU--) EU = sU(UU.get(XU, cU), EU);
-          var hU = 0;
-          for (XU = 5; XU >= 0; XU--)
-            for (cU = pU - 9; cU >= pU - 11; cU--) hU = sU(UU.get(XU, cU), hU);
-          for (var DU, vU = 1 / 0, AU = 0, nU = dU.VERSIONS; AU < nU.length; AU++) {
-            var MU = nU[AU];
-            if (MU.infoBits === EU || MU.infoBits === hU) return MU;
-            var KU = HU(EU, MU.infoBits);
-            KU < vU && (DU = MU, vU = KU), (KU = HU(hU, MU.infoBits)) < vU && (DU = MU, vU = KU)
+        function MC(CC) {
+          var FC = CC.height,
+            zC = Math.floor((FC - 17) / 4);
+          if (zC <= 6) return gC.VERSIONS[zC - 1];
+          for (var IC = 0, wC = 5; wC >= 0; wC--)
+            for (var cC = FC - 9; cC >= FC - 11; cC--) IC = kC(CC.get(cC, wC), IC);
+          var GC = 0;
+          for (cC = 5; cC >= 0; cC--)
+            for (wC = FC - 9; wC >= FC - 11; wC--) GC = kC(CC.get(cC, wC), GC);
+          for (var vC, pC = 1 / 0, nC = 0, MC = gC.VERSIONS; nC < MC.length; nC++) {
+            var NC = MC[nC];
+            if (NC.infoBits === IC || NC.infoBits === GC) return NC;
+            var iC = yC(IC, NC.infoBits);
+            iC < pC && (vC = NC, pC = iC), (iC = yC(GC, NC.infoBits)) < pC && (vC = NC, pC = iC)
           }
-          return vU <= 3 ? DU : void 0
+          return pC <= 3 ? vC : void 0
         }
 
-        function MU(UU) {
-          for (var pU = 0, aU = 0; aU <= 8; aU++) 6 !== aU && (pU = sU(UU.get(aU, 8), pU));
-          for (var EU = 7; EU >= 0; EU--) 6 !== EU && (pU = sU(UU.get(8, EU), pU));
-          var cU = UU.height,
-            XU = 0;
-          for (EU = cU - 1; EU >= cU - 7; EU--) XU = sU(UU.get(8, EU), XU);
-          for (aU = cU - 8; aU < cU; aU++) XU = sU(UU.get(aU, 8), XU);
-          for (var dU = 1 / 0, DU = null, vU = 0, AU = hU; vU < AU.length; vU++) {
-            var nU = AU[vU],
-              MU = nU.bits,
-              KU = nU.formatInfo;
-            if (MU === pU || MU === XU) return KU;
-            var VU = HU(pU, MU);
-            VU < dU && (DU = KU, dU = VU), pU !== XU && (VU = HU(XU, MU)) < dU && (DU = KU, dU = VU)
+        function NC(CC) {
+          for (var FC = 0, zC = 0; zC <= 8; zC++) 6 !== zC && (FC = kC(CC.get(zC, 8), FC));
+          for (var IC = 7; IC >= 0; IC--) 6 !== IC && (FC = kC(CC.get(8, IC), FC));
+          var wC = CC.height,
+            cC = 0;
+          for (IC = wC - 1; IC >= wC - 7; IC--) cC = kC(CC.get(8, IC), cC);
+          for (zC = wC - 8; zC < wC; zC++) cC = kC(CC.get(zC, 8), cC);
+          for (var gC = 1 / 0, vC = null, pC = 0, nC = GC; pC < nC.length; pC++) {
+            var MC = nC[pC],
+              NC = MC.bits,
+              iC = MC.formatInfo;
+            if (NC === FC || NC === cC) return iC;
+            var tC = yC(FC, NC);
+            tC < gC && (vC = iC, gC = tC), FC !== cC && (tC = yC(cC, NC)) < gC && (vC = iC, gC = tC)
           }
-          return dU <= 3 ? DU : null
+          return gC <= 3 ? vC : null
         }
 
-        function KU(UU, pU, aU) {
-          var EU = pU.errorCorrectionLevels[aU],
-            cU = [],
-            XU = 0;
-          if (EU.ecBlocks.forEach((function(UU) {
-              for (var pU = 0; pU < UU.numBlocks; pU++) cU.push({
-                numDataCodewords: UU.dataCodewordsPerBlock,
+        function iC(CC, FC, zC) {
+          var IC = FC.errorCorrectionLevels[zC],
+            wC = [],
+            cC = 0;
+          if (IC.ecBlocks.forEach((function(CC) {
+              for (var FC = 0; FC < CC.numBlocks; FC++) wC.push({
+                numDataCodewords: CC.dataCodewordsPerBlock,
                 codewords: []
-              }), XU += UU.dataCodewordsPerBlock + EU.ecCodewordsPerBlock
-            })), UU.length < XU) return null;
-          UU = UU.slice(0, XU);
-          for (var dU = EU.ecBlocks[0].dataCodewordsPerBlock, HU = 0; HU < dU; HU++)
-            for (var sU = 0, hU = cU; sU < hU.length; sU++) hU[sU].codewords.push(UU.shift());
-          if (EU.ecBlocks.length > 1) {
-            var DU = EU.ecBlocks[0].numBlocks,
-              vU = EU.ecBlocks[1].numBlocks;
-            for (HU = 0; HU < vU; HU++) cU[DU + HU].codewords.push(UU.shift())
+              }), cC += CC.dataCodewordsPerBlock + IC.ecCodewordsPerBlock
+            })), CC.length < cC) return null;
+          CC = CC.slice(0, cC);
+          for (var gC = IC.ecBlocks[0].dataCodewordsPerBlock, yC = 0; yC < gC; yC++)
+            for (var kC = 0, GC = wC; kC < GC.length; kC++) GC[kC].codewords.push(CC.shift());
+          if (IC.ecBlocks.length > 1) {
+            var vC = IC.ecBlocks[0].numBlocks,
+              pC = IC.ecBlocks[1].numBlocks;
+            for (yC = 0; yC < pC; yC++) wC[vC + yC].codewords.push(CC.shift())
           }
-          for (; UU.length > 0;)
-            for (var AU = 0, nU = cU; AU < nU.length; AU++) nU[AU].codewords.push(UU.shift());
-          return cU
+          for (; CC.length > 0;)
+            for (var nC = 0, MC = wC; nC < MC.length; nC++) MC[nC].codewords.push(CC.shift());
+          return wC
         }
 
-        function VU(UU) {
-          var pU = nU(UU);
-          if (!pU) return null;
-          var aU = MU(UU);
-          if (!aU) return null;
-          var EU = KU(AU(UU, pU, aU), pU, aU.errorCorrectionLevel);
-          if (!EU) return null;
-          for (var dU = EU.reduce((function(UU, pU) {
-              return UU + pU.numDataCodewords
-            }), 0), HU = new Uint8ClampedArray(dU), sU = 0, hU = 0, DU = EU; hU < DU.length; hU++) {
-            var vU = DU[hU],
-              VU = XU.decode(vU.codewords, vU.codewords.length - vU.numDataCodewords);
-            if (!VU) return null;
-            for (var bU = 0; bU < vU.numDataCodewords; bU++) HU[sU++] = VU[bU]
+        function tC(CC) {
+          var FC = MC(CC);
+          if (!FC) return null;
+          var zC = NC(CC);
+          if (!zC) return null;
+          var IC = iC(nC(CC, FC, zC), FC, zC.errorCorrectionLevel);
+          if (!IC) return null;
+          for (var gC = IC.reduce((function(CC, FC) {
+              return CC + FC.numDataCodewords
+            }), 0), yC = new Uint8ClampedArray(gC), kC = 0, GC = 0, vC = IC; GC < vC.length; GC++) {
+            var pC = vC[GC],
+              tC = cC.decode(pC.codewords, pC.codewords.length - pC.numDataCodewords);
+            if (!tC) return null;
+            for (var JC = 0; JC < pC.numDataCodewords; JC++) yC[kC++] = tC[JC]
           }
           try {
-            return cU.decode(HU, pU.versionNumber)
-          } catch (CU) {
+            return wC.decode(yC, FC.versionNumber)
+          } catch (fC) {
             return null
           }
         }
-        pU.decode = function(UU) {
-          if (null == UU) return null;
-          var pU = VU(UU);
-          if (pU) return pU;
-          for (var aU = 0; aU < UU.width; aU++)
-            for (var EU = aU + 1; EU < UU.height; EU++) UU.get(aU, EU) !== UU.get(EU, aU) && (UU.set(aU, EU, !UU.get(aU, EU)), UU.set(EU, aU, !UU.get(EU, aU)));
-          return VU(UU)
+        FC.decode = function(CC) {
+          if (null == CC) return null;
+          var FC = tC(CC);
+          if (FC) return FC;
+          for (var zC = 0; zC < CC.width; zC++)
+            for (var IC = zC + 1; IC < CC.height; IC++) CC.get(zC, IC) !== CC.get(IC, zC) && (CC.set(zC, IC, !CC.get(zC, IC)), CC.set(IC, zC, !CC.get(IC, zC)));
+          return tC(CC)
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU, cU, XU = aU(7),
-          dU = aU(8);
+        var IC, wC, cC = zC(7),
+          gC = zC(8);
 
-        function HU(UU, pU) {
-          for (var aU = [], EU = "", cU = [10, 12, 14][pU], XU = UU.readBits(cU); XU >= 3;) {
-            if ((hU = UU.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var dU = Math.floor(hU / 100),
-              HU = Math.floor(hU / 10) % 10,
-              sU = hU % 10;
-            aU.push(48 + dU, 48 + HU, 48 + sU), EU += dU.toString() + HU.toString() + sU.toString(), XU -= 3
+        function yC(CC, FC) {
+          for (var zC = [], IC = "", wC = [10, 12, 14][FC], cC = CC.readBits(wC); cC >= 3;) {
+            if ((GC = CC.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var gC = Math.floor(GC / 100),
+              yC = Math.floor(GC / 10) % 10,
+              kC = GC % 10;
+            zC.push(48 + gC, 48 + yC, 48 + kC), IC += gC.toString() + yC.toString() + kC.toString(), cC -= 3
           }
-          if (2 === XU) {
-            if ((hU = UU.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            dU = Math.floor(hU / 10), HU = hU % 10, aU.push(48 + dU, 48 + HU), EU += dU.toString() + HU.toString()
-          } else if (1 === XU) {
-            var hU;
-            if ((hU = UU.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            aU.push(48 + hU), EU += hU.toString()
+          if (2 === cC) {
+            if ((GC = CC.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            gC = Math.floor(GC / 10), yC = GC % 10, zC.push(48 + gC, 48 + yC), IC += gC.toString() + yC.toString()
+          } else if (1 === cC) {
+            var GC;
+            if ((GC = CC.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            zC.push(48 + GC), IC += GC.toString()
           }
           return {
-            bytes: aU,
-            text: EU
+            bytes: zC,
+            text: IC
           }
-        }! function(UU) {
-          UU.Numeric = "numeric", UU.Alphanumeric = "alphanumeric", UU.Byte = "byte", UU.Kanji = "kanji", UU.ECI = "eci"
-        }(EU = pU.Mode || (pU.Mode = {})),
-        function(UU) {
-          UU[UU.Terminator = 0] = "Terminator", UU[UU.Numeric = 1] = "Numeric", UU[UU.Alphanumeric = 2] = "Alphanumeric", UU[UU.Byte = 4] = "Byte", UU[UU.Kanji = 8] = "Kanji", UU[UU.ECI = 7] = "ECI"
-        }(cU || (cU = {}));
-        var sU = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(CC) {
+          CC.Numeric = "numeric", CC.Alphanumeric = "alphanumeric", CC.Byte = "byte", CC.Kanji = "kanji", CC.ECI = "eci"
+        }(IC = FC.Mode || (FC.Mode = {})),
+        function(CC) {
+          CC[CC.Terminator = 0] = "Terminator", CC[CC.Numeric = 1] = "Numeric", CC[CC.Alphanumeric = 2] = "Alphanumeric", CC[CC.Byte = 4] = "Byte", CC[CC.Kanji = 8] = "Kanji", CC[CC.ECI = 7] = "ECI"
+        }(wC || (wC = {}));
+        var kC = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function hU(UU, pU) {
-          for (var aU = [], EU = "", cU = [9, 11, 13][pU], XU = UU.readBits(cU); XU >= 2;) {
-            var dU = UU.readBits(11),
-              HU = Math.floor(dU / 45),
-              hU = dU % 45;
-            aU.push(sU[HU].charCodeAt(0), sU[hU].charCodeAt(0)), EU += sU[HU] + sU[hU], XU -= 2
+        function GC(CC, FC) {
+          for (var zC = [], IC = "", wC = [9, 11, 13][FC], cC = CC.readBits(wC); cC >= 2;) {
+            var gC = CC.readBits(11),
+              yC = Math.floor(gC / 45),
+              GC = gC % 45;
+            zC.push(kC[yC].charCodeAt(0), kC[GC].charCodeAt(0)), IC += kC[yC] + kC[GC], cC -= 2
           }
-          return 1 === XU && (HU = UU.readBits(6), aU.push(sU[HU].charCodeAt(0)), EU += sU[HU]), {
-            bytes: aU,
-            text: EU
+          return 1 === cC && (yC = CC.readBits(6), zC.push(kC[yC].charCodeAt(0)), IC += kC[yC]), {
+            bytes: zC,
+            text: IC
           }
         }
 
-        function DU(UU, pU) {
-          for (var aU = [], EU = "", cU = [8, 16, 16][pU], XU = UU.readBits(cU), dU = 0; dU < XU; dU++) {
-            var HU = UU.readBits(8);
-            aU.push(HU)
+        function vC(CC, FC) {
+          for (var zC = [], IC = "", wC = [8, 16, 16][FC], cC = CC.readBits(wC), gC = 0; gC < cC; gC++) {
+            var yC = CC.readBits(8);
+            zC.push(yC)
           }
           try {
-            EU += decodeURIComponent(aU.map((function(UU) {
-              return "%" + ("0" + UU.toString(16)).substr(-2)
+            IC += decodeURIComponent(zC.map((function(CC) {
+              return "%" + ("0" + CC.toString(16)).substr(-2)
             })).join(""))
-          } catch (sU) {}
+          } catch (kC) {}
           return {
-            bytes: aU,
-            text: EU
+            bytes: zC,
+            text: IC
           }
         }
 
-        function vU(UU, pU) {
-          for (var aU = [], EU = "", cU = [8, 10, 12][pU], XU = UU.readBits(cU), HU = 0; HU < XU; HU++) {
-            var sU = UU.readBits(13),
-              hU = Math.floor(sU / 192) << 8 | sU % 192;
-            hU += hU < 7936 ? 33088 : 49472, aU.push(hU >> 8, 255 & hU), EU += String.fromCharCode(dU.shiftJISTable[hU])
+        function pC(CC, FC) {
+          for (var zC = [], IC = "", wC = [8, 10, 12][FC], cC = CC.readBits(wC), yC = 0; yC < cC; yC++) {
+            var kC = CC.readBits(13),
+              GC = Math.floor(kC / 192) << 8 | kC % 192;
+            GC += GC < 7936 ? 33088 : 49472, zC.push(GC >> 8, 255 & GC), IC += String.fromCharCode(gC.shiftJISTable[GC])
           }
           return {
-            bytes: aU,
-            text: EU
+            bytes: zC,
+            text: IC
           }
         }
-        pU.decode = function(UU, pU) {
-          for (var aU, dU, sU, AU, nU = new XU.BitStream(UU), MU = pU <= 9 ? 0 : pU <= 26 ? 1 : 2, KU = {
+        FC.decode = function(CC, FC) {
+          for (var zC, gC, kC, nC, MC = new cC.BitStream(CC), NC = FC <= 9 ? 0 : FC <= 26 ? 1 : 2, iC = {
               text: "",
               bytes: [],
               chunks: [],
-              version: pU
-            }; nU.available() >= 4;) {
-            var VU = nU.readBits(4);
-            if (VU === cU.Terminator) return KU;
-            if (VU === cU.ECI) 0 === nU.readBits(1) ? KU.chunks.push({
-              type: EU.ECI,
-              assignmentNumber: nU.readBits(7)
-            }) : 0 === nU.readBits(1) ? KU.chunks.push({
-              type: EU.ECI,
-              assignmentNumber: nU.readBits(14)
-            }) : 0 === nU.readBits(1) ? KU.chunks.push({
-              type: EU.ECI,
-              assignmentNumber: nU.readBits(21)
-            }) : KU.chunks.push({
-              type: EU.ECI,
+              version: FC
+            }; MC.available() >= 4;) {
+            var tC = MC.readBits(4);
+            if (tC === wC.Terminator) return iC;
+            if (tC === wC.ECI) 0 === MC.readBits(1) ? iC.chunks.push({
+              type: IC.ECI,
+              assignmentNumber: MC.readBits(7)
+            }) : 0 === MC.readBits(1) ? iC.chunks.push({
+              type: IC.ECI,
+              assignmentNumber: MC.readBits(14)
+            }) : 0 === MC.readBits(1) ? iC.chunks.push({
+              type: IC.ECI,
+              assignmentNumber: MC.readBits(21)
+            }) : iC.chunks.push({
+              type: IC.ECI,
               assignmentNumber: -1
             });
-            else if (VU === cU.Numeric) {
-              var bU = HU(nU, MU);
-              KU.text += bU.text, (aU = KU.bytes).push.apply(aU, bU.bytes), KU.chunks.push({
-                type: EU.Numeric,
-                text: bU.text
+            else if (tC === wC.Numeric) {
+              var JC = yC(MC, NC);
+              iC.text += JC.text, (zC = iC.bytes).push.apply(zC, JC.bytes), iC.chunks.push({
+                type: IC.Numeric,
+                text: JC.text
               })
-            } else if (VU === cU.Alphanumeric) {
-              var CU = hU(nU, MU);
-              KU.text += CU.text, (dU = KU.bytes).push.apply(dU, CU.bytes), KU.chunks.push({
-                type: EU.Alphanumeric,
-                text: CU.text
+            } else if (tC === wC.Alphanumeric) {
+              var fC = GC(MC, NC);
+              iC.text += fC.text, (gC = iC.bytes).push.apply(gC, fC.bytes), iC.chunks.push({
+                type: IC.Alphanumeric,
+                text: fC.text
               })
-            } else if (VU === cU.Byte) {
-              var rU = DU(nU, MU);
-              KU.text += rU.text, (sU = KU.bytes).push.apply(sU, rU.bytes), KU.chunks.push({
-                type: EU.Byte,
-                bytes: rU.bytes,
-                text: rU.text
+            } else if (tC === wC.Byte) {
+              var UC = vC(MC, NC);
+              iC.text += UC.text, (kC = iC.bytes).push.apply(kC, UC.bytes), iC.chunks.push({
+                type: IC.Byte,
+                bytes: UC.bytes,
+                text: UC.text
               })
-            } else if (VU === cU.Kanji) {
-              var TU = vU(nU, MU);
-              KU.text += TU.text, (AU = KU.bytes).push.apply(AU, TU.bytes), KU.chunks.push({
-                type: EU.Kanji,
-                bytes: TU.bytes,
-                text: TU.text
+            } else if (tC === wC.Kanji) {
+              var SC = pC(MC, NC);
+              iC.text += SC.text, (nC = iC.bytes).push.apply(nC, SC.bytes), iC.chunks.push({
+                type: IC.Kanji,
+                bytes: SC.bytes,
+                text: SC.text
               })
             }
           }
-          if (0 === nU.available() || 0 === nU.readBits(nU.available())) return KU
+          if (0 === MC.available() || 0 === MC.readBits(MC.available())) return iC
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = function() {
-          function UU(UU) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = UU
+        var IC = function() {
+          function CC(CC) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = CC
           }
-          return UU.prototype.readBits = function(UU) {
-            if (UU < 1 || UU > 32 || UU > this.available()) throw new Error("Cannot read " + UU.toString() + " bits");
-            var pU = 0;
+          return CC.prototype.readBits = function(CC) {
+            if (CC < 1 || CC > 32 || CC > this.available()) throw new Error("Cannot read " + CC.toString() + " bits");
+            var FC = 0;
             if (this.bitOffset > 0) {
-              var aU = 8 - this.bitOffset,
-                EU = UU < aU ? UU : aU,
-                cU = 255 >> 8 - EU << (XU = aU - EU);
-              pU = (this.bytes[this.byteOffset] & cU) >> XU, UU -= EU, this.bitOffset += EU, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var zC = 8 - this.bitOffset,
+                IC = CC < zC ? CC : zC,
+                wC = 255 >> 8 - IC << (cC = zC - IC);
+              FC = (this.bytes[this.byteOffset] & wC) >> cC, CC -= IC, this.bitOffset += IC, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (UU > 0) {
-              for (; UU >= 8;) pU = pU << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, UU -= 8;
-              var XU;
-              if (UU > 0) cU = 255 >> (XU = 8 - UU) << XU, pU = pU << UU | (this.bytes[this.byteOffset] & cU) >> XU, this.bitOffset += UU
+            if (CC > 0) {
+              for (; CC >= 8;) FC = FC << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, CC -= 8;
+              var cC;
+              if (CC > 0) wC = 255 >> (cC = 8 - CC) << cC, FC = FC << CC | (this.bytes[this.byteOffset] & wC) >> cC, this.bitOffset += CC
             }
-            return pU
-          }, UU.prototype.available = function() {
+            return FC
+          }, CC.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, UU
+          }, CC
         }();
-        pU.BitStream = EU
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+        FC.BitStream = IC
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
-        }), pU.shiftJISTable = {
+        }), FC.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7813,72 +7813,72 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(1),
-          cU = aU(2);
+        var IC = zC(1),
+          wC = zC(2);
 
-        function XU(UU, pU, aU, EU) {
-          var cU;
-          pU.degree() < aU.degree() && (pU = (cU = [aU, pU])[0], aU = cU[1]);
-          for (var XU = pU, dU = aU, HU = UU.zero, sU = UU.one; dU.degree() >= EU / 2;) {
-            var hU = XU,
-              DU = HU;
-            if (HU = sU, (XU = dU).isZero()) return null;
-            dU = hU;
-            for (var vU = UU.zero, AU = XU.getCoefficient(XU.degree()), nU = UU.inverse(AU); dU.degree() >= XU.degree() && !dU.isZero();) {
-              var MU = dU.degree() - XU.degree(),
-                KU = UU.multiply(dU.getCoefficient(dU.degree()), nU);
-              vU = vU.addOrSubtract(UU.buildMonomial(MU, KU)), dU = dU.addOrSubtract(XU.multiplyByMonomial(MU, KU))
+        function cC(CC, FC, zC, IC) {
+          var wC;
+          FC.degree() < zC.degree() && (FC = (wC = [zC, FC])[0], zC = wC[1]);
+          for (var cC = FC, gC = zC, yC = CC.zero, kC = CC.one; gC.degree() >= IC / 2;) {
+            var GC = cC,
+              vC = yC;
+            if (yC = kC, (cC = gC).isZero()) return null;
+            gC = GC;
+            for (var pC = CC.zero, nC = cC.getCoefficient(cC.degree()), MC = CC.inverse(nC); gC.degree() >= cC.degree() && !gC.isZero();) {
+              var NC = gC.degree() - cC.degree(),
+                iC = CC.multiply(gC.getCoefficient(gC.degree()), MC);
+              pC = pC.addOrSubtract(CC.buildMonomial(NC, iC)), gC = gC.addOrSubtract(cC.multiplyByMonomial(NC, iC))
             }
-            if (sU = vU.multiplyPoly(HU).addOrSubtract(DU), dU.degree() >= XU.degree()) return null
+            if (kC = pC.multiplyPoly(yC).addOrSubtract(vC), gC.degree() >= cC.degree()) return null
           }
-          var VU = sU.getCoefficient(0);
-          if (0 === VU) return null;
-          var bU = UU.inverse(VU);
-          return [sU.multiply(bU), dU.multiply(bU)]
+          var tC = kC.getCoefficient(0);
+          if (0 === tC) return null;
+          var JC = CC.inverse(tC);
+          return [kC.multiply(JC), gC.multiply(JC)]
         }
 
-        function dU(UU, pU) {
-          var aU = pU.degree();
-          if (1 === aU) return [pU.getCoefficient(1)];
-          for (var EU = new Array(aU), cU = 0, XU = 1; XU < UU.size && cU < aU; XU++) 0 === pU.evaluateAt(XU) && (EU[cU] = UU.inverse(XU), cU++);
-          return cU !== aU ? null : EU
+        function gC(CC, FC) {
+          var zC = FC.degree();
+          if (1 === zC) return [FC.getCoefficient(1)];
+          for (var IC = new Array(zC), wC = 0, cC = 1; cC < CC.size && wC < zC; cC++) 0 === FC.evaluateAt(cC) && (IC[wC] = CC.inverse(cC), wC++);
+          return wC !== zC ? null : IC
         }
 
-        function HU(UU, pU, aU) {
-          for (var cU = aU.length, XU = new Array(cU), dU = 0; dU < cU; dU++) {
-            for (var HU = UU.inverse(aU[dU]), sU = 1, hU = 0; hU < cU; hU++) dU !== hU && (sU = UU.multiply(sU, EU.addOrSubtractGF(1, UU.multiply(aU[hU], HU))));
-            XU[dU] = UU.multiply(pU.evaluateAt(HU), UU.inverse(sU)), 0 !== UU.generatorBase && (XU[dU] = UU.multiply(XU[dU], HU))
+        function yC(CC, FC, zC) {
+          for (var wC = zC.length, cC = new Array(wC), gC = 0; gC < wC; gC++) {
+            for (var yC = CC.inverse(zC[gC]), kC = 1, GC = 0; GC < wC; GC++) gC !== GC && (kC = CC.multiply(kC, IC.addOrSubtractGF(1, CC.multiply(zC[GC], yC))));
+            cC[gC] = CC.multiply(FC.evaluateAt(yC), CC.inverse(kC)), 0 !== CC.generatorBase && (cC[gC] = CC.multiply(cC[gC], yC))
           }
-          return XU
+          return cC
         }
-        pU.decode = function(UU, pU) {
-          var aU = new Uint8ClampedArray(UU.length);
-          aU.set(UU);
-          for (var sU = new EU.default(285, 256, 0), hU = new cU.default(sU, aU), DU = new Uint8ClampedArray(pU), vU = !1, AU = 0; AU < pU; AU++) {
-            var nU = hU.evaluateAt(sU.exp(AU + sU.generatorBase));
-            DU[DU.length - 1 - AU] = nU, 0 !== nU && (vU = !0)
+        FC.decode = function(CC, FC) {
+          var zC = new Uint8ClampedArray(CC.length);
+          zC.set(CC);
+          for (var kC = new IC.default(285, 256, 0), GC = new wC.default(kC, zC), vC = new Uint8ClampedArray(FC), pC = !1, nC = 0; nC < FC; nC++) {
+            var MC = GC.evaluateAt(kC.exp(nC + kC.generatorBase));
+            vC[vC.length - 1 - nC] = MC, 0 !== MC && (pC = !0)
           }
-          if (!vU) return aU;
-          var MU = new cU.default(sU, DU),
-            KU = XU(sU, sU.buildMonomial(pU, 1), MU, pU);
-          if (null === KU) return null;
-          var VU = dU(sU, KU[0]);
-          if (null == VU) return null;
-          for (var bU = HU(sU, KU[1], VU), CU = 0; CU < VU.length; CU++) {
-            var rU = aU.length - 1 - sU.log(VU[CU]);
-            if (rU < 0) return null;
-            aU[rU] = EU.addOrSubtractGF(aU[rU], bU[CU])
+          if (!pC) return zC;
+          var NC = new wC.default(kC, vC),
+            iC = cC(kC, kC.buildMonomial(FC, 1), NC, FC);
+          if (null === iC) return null;
+          var tC = gC(kC, iC[0]);
+          if (null == tC) return null;
+          for (var JC = yC(kC, iC[1], tC), fC = 0; fC < tC.length; fC++) {
+            var UC = zC.length - 1 - kC.log(tC[fC]);
+            if (UC < 0) return null;
+            zC[UC] = IC.addOrSubtractGF(zC[UC], JC[fC])
           }
-          return aU
+          return zC
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
-        }), pU.VERSIONS = [{
+        }), FC.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9423,427 +9423,427 @@ export const modules = {
             }]
           }]
         }]
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = aU(0);
+        var IC = zC(0);
 
-        function cU(UU, pU, aU, EU) {
-          var cU = UU.x - pU.x + aU.x - EU.x,
-            XU = UU.y - pU.y + aU.y - EU.y;
-          if (0 === cU && 0 === XU) return {
-            a11: pU.x - UU.x,
-            a12: pU.y - UU.y,
+        function wC(CC, FC, zC, IC) {
+          var wC = CC.x - FC.x + zC.x - IC.x,
+            cC = CC.y - FC.y + zC.y - IC.y;
+          if (0 === wC && 0 === cC) return {
+            a11: FC.x - CC.x,
+            a12: FC.y - CC.y,
             a13: 0,
-            a21: aU.x - pU.x,
-            a22: aU.y - pU.y,
+            a21: zC.x - FC.x,
+            a22: zC.y - FC.y,
             a23: 0,
-            a31: UU.x,
-            a32: UU.y,
+            a31: CC.x,
+            a32: CC.y,
             a33: 1
           };
-          var dU = pU.x - aU.x,
-            HU = EU.x - aU.x,
-            sU = pU.y - aU.y,
-            hU = EU.y - aU.y,
-            DU = dU * hU - HU * sU,
-            vU = (cU * hU - HU * XU) / DU,
-            AU = (dU * XU - cU * sU) / DU;
+          var gC = FC.x - zC.x,
+            yC = IC.x - zC.x,
+            kC = FC.y - zC.y,
+            GC = IC.y - zC.y,
+            vC = gC * GC - yC * kC,
+            pC = (wC * GC - yC * cC) / vC,
+            nC = (gC * cC - wC * kC) / vC;
           return {
-            a11: pU.x - UU.x + vU * pU.x,
-            a12: pU.y - UU.y + vU * pU.y,
-            a13: vU,
-            a21: EU.x - UU.x + AU * EU.x,
-            a22: EU.y - UU.y + AU * EU.y,
-            a23: AU,
-            a31: UU.x,
-            a32: UU.y,
+            a11: FC.x - CC.x + pC * FC.x,
+            a12: FC.y - CC.y + pC * FC.y,
+            a13: pC,
+            a21: IC.x - CC.x + nC * IC.x,
+            a22: IC.y - CC.y + nC * IC.y,
+            a23: nC,
+            a31: CC.x,
+            a32: CC.y,
             a33: 1
           }
         }
 
-        function XU(UU, pU, aU, EU) {
-          var XU = cU(UU, pU, aU, EU);
+        function cC(CC, FC, zC, IC) {
+          var cC = wC(CC, FC, zC, IC);
           return {
-            a11: XU.a22 * XU.a33 - XU.a23 * XU.a32,
-            a12: XU.a13 * XU.a32 - XU.a12 * XU.a33,
-            a13: XU.a12 * XU.a23 - XU.a13 * XU.a22,
-            a21: XU.a23 * XU.a31 - XU.a21 * XU.a33,
-            a22: XU.a11 * XU.a33 - XU.a13 * XU.a31,
-            a23: XU.a13 * XU.a21 - XU.a11 * XU.a23,
-            a31: XU.a21 * XU.a32 - XU.a22 * XU.a31,
-            a32: XU.a12 * XU.a31 - XU.a11 * XU.a32,
-            a33: XU.a11 * XU.a22 - XU.a12 * XU.a21
+            a11: cC.a22 * cC.a33 - cC.a23 * cC.a32,
+            a12: cC.a13 * cC.a32 - cC.a12 * cC.a33,
+            a13: cC.a12 * cC.a23 - cC.a13 * cC.a22,
+            a21: cC.a23 * cC.a31 - cC.a21 * cC.a33,
+            a22: cC.a11 * cC.a33 - cC.a13 * cC.a31,
+            a23: cC.a13 * cC.a21 - cC.a11 * cC.a23,
+            a31: cC.a21 * cC.a32 - cC.a22 * cC.a31,
+            a32: cC.a12 * cC.a31 - cC.a11 * cC.a32,
+            a33: cC.a11 * cC.a22 - cC.a12 * cC.a21
           }
         }
-        pU.extract = function(UU, pU) {
-          for (var aU, dU, HU = XU({
+        FC.extract = function(CC, FC) {
+          for (var zC, gC, yC = cC({
               x: 3.5,
               y: 3.5
             }, {
-              x: pU.dimension - 3.5,
+              x: FC.dimension - 3.5,
               y: 3.5
             }, {
-              x: pU.dimension - 6.5,
-              y: pU.dimension - 6.5
+              x: FC.dimension - 6.5,
+              y: FC.dimension - 6.5
             }, {
               x: 3.5,
-              y: pU.dimension - 3.5
-            }), sU = cU(pU.topLeft, pU.topRight, pU.alignmentPattern, pU.bottomLeft), hU = (dU = HU, {
-              a11: (aU = sU).a11 * dU.a11 + aU.a21 * dU.a12 + aU.a31 * dU.a13,
-              a12: aU.a12 * dU.a11 + aU.a22 * dU.a12 + aU.a32 * dU.a13,
-              a13: aU.a13 * dU.a11 + aU.a23 * dU.a12 + aU.a33 * dU.a13,
-              a21: aU.a11 * dU.a21 + aU.a21 * dU.a22 + aU.a31 * dU.a23,
-              a22: aU.a12 * dU.a21 + aU.a22 * dU.a22 + aU.a32 * dU.a23,
-              a23: aU.a13 * dU.a21 + aU.a23 * dU.a22 + aU.a33 * dU.a23,
-              a31: aU.a11 * dU.a31 + aU.a21 * dU.a32 + aU.a31 * dU.a33,
-              a32: aU.a12 * dU.a31 + aU.a22 * dU.a32 + aU.a32 * dU.a33,
-              a33: aU.a13 * dU.a31 + aU.a23 * dU.a32 + aU.a33 * dU.a33
-            }), DU = EU.BitMatrix.createEmpty(pU.dimension, pU.dimension), vU = function(UU, pU) {
-              var aU = hU.a13 * UU + hU.a23 * pU + hU.a33;
+              y: FC.dimension - 3.5
+            }), kC = wC(FC.topLeft, FC.topRight, FC.alignmentPattern, FC.bottomLeft), GC = (gC = yC, {
+              a11: (zC = kC).a11 * gC.a11 + zC.a21 * gC.a12 + zC.a31 * gC.a13,
+              a12: zC.a12 * gC.a11 + zC.a22 * gC.a12 + zC.a32 * gC.a13,
+              a13: zC.a13 * gC.a11 + zC.a23 * gC.a12 + zC.a33 * gC.a13,
+              a21: zC.a11 * gC.a21 + zC.a21 * gC.a22 + zC.a31 * gC.a23,
+              a22: zC.a12 * gC.a21 + zC.a22 * gC.a22 + zC.a32 * gC.a23,
+              a23: zC.a13 * gC.a21 + zC.a23 * gC.a22 + zC.a33 * gC.a23,
+              a31: zC.a11 * gC.a31 + zC.a21 * gC.a32 + zC.a31 * gC.a33,
+              a32: zC.a12 * gC.a31 + zC.a22 * gC.a32 + zC.a32 * gC.a33,
+              a33: zC.a13 * gC.a31 + zC.a23 * gC.a32 + zC.a33 * gC.a33
+            }), vC = IC.BitMatrix.createEmpty(FC.dimension, FC.dimension), pC = function(CC, FC) {
+              var zC = GC.a13 * CC + GC.a23 * FC + GC.a33;
               return {
-                x: (hU.a11 * UU + hU.a21 * pU + hU.a31) / aU,
-                y: (hU.a12 * UU + hU.a22 * pU + hU.a32) / aU
+                x: (GC.a11 * CC + GC.a21 * FC + GC.a31) / zC,
+                y: (GC.a12 * CC + GC.a22 * FC + GC.a32) / zC
               }
-            }, AU = 0; AU < pU.dimension; AU++)
-            for (var nU = 0; nU < pU.dimension; nU++) {
-              var MU = vU(nU + .5, AU + .5);
-              DU.set(nU, AU, UU.get(Math.floor(MU.x), Math.floor(MU.y)))
+            }, nC = 0; nC < FC.dimension; nC++)
+            for (var MC = 0; MC < FC.dimension; MC++) {
+              var NC = pC(MC + .5, nC + .5);
+              vC.set(MC, nC, CC.get(Math.floor(NC.x), Math.floor(NC.y)))
             }
           return {
-            matrix: DU,
-            mappingFunction: vU
+            matrix: vC,
+            mappingFunction: pC
           }
         }
-      }, function(UU, pU, aU) {
-        Object.defineProperty(pU, "__esModule", {
+      }, function(CC, FC, zC) {
+        Object.defineProperty(FC, "__esModule", {
           value: !0
         });
-        var EU = function(UU, pU) {
-          return Math.sqrt(Math.pow(pU.x - UU.x, 2) + Math.pow(pU.y - UU.y, 2))
+        var IC = function(CC, FC) {
+          return Math.sqrt(Math.pow(FC.x - CC.x, 2) + Math.pow(FC.y - CC.y, 2))
         };
 
-        function cU(UU) {
-          return UU.reduce((function(UU, pU) {
-            return UU + pU
+        function wC(CC) {
+          return CC.reduce((function(CC, FC) {
+            return CC + FC
           }))
         }
 
-        function XU(UU, pU, aU) {
-          var cU, XU, dU, HU, sU, hU, DU, vU = EU(UU, pU),
-            AU = EU(pU, aU),
-            nU = EU(UU, aU);
-          return AU >= vU && AU >= nU ? (sU = (cU = [pU, UU, aU])[0], hU = cU[1], DU = cU[2]) : nU >= AU && nU >= vU ? (sU = (XU = [UU, pU, aU])[0], hU = XU[1], DU = XU[2]) : (sU = (dU = [UU, aU, pU])[0], hU = dU[1], DU = dU[2]), (DU.x - hU.x) * (sU.y - hU.y) - (DU.y - hU.y) * (sU.x - hU.x) < 0 && (sU = (HU = [DU, sU])[0], DU = HU[1]), {
-            bottomLeft: sU,
-            topLeft: hU,
-            topRight: DU
+        function cC(CC, FC, zC) {
+          var wC, cC, gC, yC, kC, GC, vC, pC = IC(CC, FC),
+            nC = IC(FC, zC),
+            MC = IC(CC, zC);
+          return nC >= pC && nC >= MC ? (kC = (wC = [FC, CC, zC])[0], GC = wC[1], vC = wC[2]) : MC >= nC && MC >= pC ? (kC = (cC = [CC, FC, zC])[0], GC = cC[1], vC = cC[2]) : (kC = (gC = [CC, zC, FC])[0], GC = gC[1], vC = gC[2]), (vC.x - GC.x) * (kC.y - GC.y) - (vC.y - GC.y) * (kC.x - GC.x) < 0 && (kC = (yC = [vC, kC])[0], vC = yC[1]), {
+            bottomLeft: kC,
+            topLeft: GC,
+            topRight: vC
           }
         }
 
-        function dU(UU, pU, aU, XU) {
-          var dU = (cU(sU(UU, aU, XU, 5)) / 7 + cU(sU(UU, pU, XU, 5)) / 7 + cU(sU(aU, UU, XU, 5)) / 7 + cU(sU(pU, UU, XU, 5)) / 7) / 4;
-          if (dU < 1) throw new Error("Invalid module size");
-          var HU = Math.round(EU(UU, pU) / dU),
-            hU = Math.round(EU(UU, aU) / dU),
-            DU = Math.floor((HU + hU) / 2) + 7;
-          switch (DU % 4) {
+        function gC(CC, FC, zC, cC) {
+          var gC = (wC(kC(CC, zC, cC, 5)) / 7 + wC(kC(CC, FC, cC, 5)) / 7 + wC(kC(zC, CC, cC, 5)) / 7 + wC(kC(FC, CC, cC, 5)) / 7) / 4;
+          if (gC < 1) throw new Error("Invalid module size");
+          var yC = Math.round(IC(CC, FC) / gC),
+            GC = Math.round(IC(CC, zC) / gC),
+            vC = Math.floor((yC + GC) / 2) + 7;
+          switch (vC % 4) {
             case 0:
-              DU++;
+              vC++;
               break;
             case 2:
-              DU--
+              vC--
           }
           return {
-            dimension: DU,
-            moduleSize: dU
+            dimension: vC,
+            moduleSize: gC
           }
         }
 
-        function HU(UU, pU, aU, cU) {
-          var XU, dU, HU, sU, hU = [{
-              x: Math.floor(UU.x),
-              y: Math.floor(UU.y)
+        function yC(CC, FC, zC, wC) {
+          var cC, gC, yC, kC, GC = [{
+              x: Math.floor(CC.x),
+              y: Math.floor(CC.y)
             }],
-            DU = Math.abs(pU.y - UU.y) > Math.abs(pU.x - UU.x);
-          DU ? (XU = Math.floor(UU.y), dU = Math.floor(UU.x), HU = Math.floor(pU.y), sU = Math.floor(pU.x)) : (XU = Math.floor(UU.x), dU = Math.floor(UU.y), HU = Math.floor(pU.x), sU = Math.floor(pU.y));
-          for (var vU = Math.abs(HU - XU), AU = Math.abs(sU - dU), nU = Math.floor(-vU / 2), MU = XU < HU ? 1 : -1, KU = dU < sU ? 1 : -1, VU = !0, bU = XU, CU = dU; bU !== HU + MU; bU += MU) {
-            var rU = DU ? CU : bU,
-              TU = DU ? bU : CU;
-            if (aU.get(rU, TU) !== VU && (VU = !VU, hU.push({
-                x: rU,
-                y: TU
-              }), hU.length === cU + 1)) break;
-            if ((nU += AU) > 0) {
-              if (CU === sU) break;
-              CU += KU, nU -= vU
+            vC = Math.abs(FC.y - CC.y) > Math.abs(FC.x - CC.x);
+          vC ? (cC = Math.floor(CC.y), gC = Math.floor(CC.x), yC = Math.floor(FC.y), kC = Math.floor(FC.x)) : (cC = Math.floor(CC.x), gC = Math.floor(CC.y), yC = Math.floor(FC.x), kC = Math.floor(FC.y));
+          for (var pC = Math.abs(yC - cC), nC = Math.abs(kC - gC), MC = Math.floor(-pC / 2), NC = cC < yC ? 1 : -1, iC = gC < kC ? 1 : -1, tC = !0, JC = cC, fC = gC; JC !== yC + NC; JC += NC) {
+            var UC = vC ? fC : JC,
+              SC = vC ? JC : fC;
+            if (zC.get(UC, SC) !== tC && (tC = !tC, GC.push({
+                x: UC,
+                y: SC
+              }), GC.length === wC + 1)) break;
+            if ((MC += nC) > 0) {
+              if (fC === kC) break;
+              fC += iC, MC -= pC
             }
           }
-          for (var fU = [], WU = 0; WU < cU; WU++) hU[WU] && hU[WU + 1] ? fU.push(EU(hU[WU], hU[WU + 1])) : fU.push(0);
-          return fU
+          for (var PC = [], WC = 0; WC < wC; WC++) GC[WC] && GC[WC + 1] ? PC.push(IC(GC[WC], GC[WC + 1])) : PC.push(0);
+          return PC
         }
 
-        function sU(UU, pU, aU, EU) {
-          var cU, XU = pU.y - UU.y,
-            dU = pU.x - UU.x,
-            sU = HU(UU, pU, aU, Math.ceil(EU / 2)),
-            hU = HU(UU, {
-              x: UU.x - dU,
-              y: UU.y - XU
-            }, aU, Math.ceil(EU / 2)),
-            DU = sU.shift() + hU.shift() - 1;
-          return (cU = hU.concat(DU)).concat.apply(cU, sU)
+        function kC(CC, FC, zC, IC) {
+          var wC, cC = FC.y - CC.y,
+            gC = FC.x - CC.x,
+            kC = yC(CC, FC, zC, Math.ceil(IC / 2)),
+            GC = yC(CC, {
+              x: CC.x - gC,
+              y: CC.y - cC
+            }, zC, Math.ceil(IC / 2)),
+            vC = kC.shift() + GC.shift() - 1;
+          return (wC = GC.concat(vC)).concat.apply(wC, kC)
         }
 
-        function hU(UU, pU) {
-          var aU = cU(UU) / cU(pU),
-            EU = 0;
-          return pU.forEach((function(pU, cU) {
-            EU += Math.pow(UU[cU] - pU * aU, 2)
+        function GC(CC, FC) {
+          var zC = wC(CC) / wC(FC),
+            IC = 0;
+          return FC.forEach((function(FC, wC) {
+            IC += Math.pow(CC[wC] - FC * zC, 2)
           })), {
-            averageSize: aU,
-            error: EU
+            averageSize: zC,
+            error: IC
           }
         }
 
-        function DU(UU, pU, aU) {
+        function vC(CC, FC, zC) {
           try {
-            var EU = sU(UU, {
+            var IC = kC(CC, {
                 x: -1,
-                y: UU.y
-              }, aU, pU.length),
-              cU = sU(UU, {
-                x: UU.x,
+                y: CC.y
+              }, zC, FC.length),
+              wC = kC(CC, {
+                x: CC.x,
                 y: -1
-              }, aU, pU.length),
-              XU = sU(UU, {
-                x: Math.max(0, UU.x - UU.y) - 1,
-                y: Math.max(0, UU.y - UU.x) - 1
-              }, aU, pU.length),
-              dU = sU(UU, {
-                x: Math.min(aU.width, UU.x + UU.y) + 1,
-                y: Math.min(aU.height, UU.y + UU.x) + 1
-              }, aU, pU.length),
-              HU = hU(EU, pU),
-              DU = hU(cU, pU),
-              vU = hU(XU, pU),
-              AU = hU(dU, pU),
-              nU = Math.sqrt(HU.error * HU.error + DU.error * DU.error + vU.error * vU.error + AU.error * AU.error),
-              MU = (HU.averageSize + DU.averageSize + vU.averageSize + AU.averageSize) / 4;
-            return nU + (Math.pow(HU.averageSize - MU, 2) + Math.pow(DU.averageSize - MU, 2) + Math.pow(vU.averageSize - MU, 2) + Math.pow(AU.averageSize - MU, 2)) / MU
-          } catch (KU) {
+              }, zC, FC.length),
+              cC = kC(CC, {
+                x: Math.max(0, CC.x - CC.y) - 1,
+                y: Math.max(0, CC.y - CC.x) - 1
+              }, zC, FC.length),
+              gC = kC(CC, {
+                x: Math.min(zC.width, CC.x + CC.y) + 1,
+                y: Math.min(zC.height, CC.y + CC.x) + 1
+              }, zC, FC.length),
+              yC = GC(IC, FC),
+              vC = GC(wC, FC),
+              pC = GC(cC, FC),
+              nC = GC(gC, FC),
+              MC = Math.sqrt(yC.error * yC.error + vC.error * vC.error + pC.error * pC.error + nC.error * nC.error),
+              NC = (yC.averageSize + vC.averageSize + pC.averageSize + nC.averageSize) / 4;
+            return MC + (Math.pow(yC.averageSize - NC, 2) + Math.pow(vC.averageSize - NC, 2) + Math.pow(pC.averageSize - NC, 2) + Math.pow(nC.averageSize - NC, 2)) / NC
+          } catch (iC) {
             return 1 / 0
           }
         }
 
-        function vU(UU, pU) {
-          for (var aU = Math.round(pU.x); UU.get(aU, Math.round(pU.y));) aU--;
-          for (var EU = Math.round(pU.x); UU.get(EU, Math.round(pU.y));) EU++;
-          for (var cU = (aU + EU) / 2, XU = Math.round(pU.y); UU.get(Math.round(cU), XU);) XU--;
-          for (var dU = Math.round(pU.y); UU.get(Math.round(cU), dU);) dU++;
+        function pC(CC, FC) {
+          for (var zC = Math.round(FC.x); CC.get(zC, Math.round(FC.y));) zC--;
+          for (var IC = Math.round(FC.x); CC.get(IC, Math.round(FC.y));) IC++;
+          for (var wC = (zC + IC) / 2, cC = Math.round(FC.y); CC.get(Math.round(wC), cC);) cC--;
+          for (var gC = Math.round(FC.y); CC.get(Math.round(wC), gC);) gC++;
           return {
-            x: cU,
-            y: (XU + dU) / 2
+            x: wC,
+            y: (cC + gC) / 2
           }
         }
 
-        function AU(UU, pU, aU, XU, HU) {
-          var sU, hU, vU;
+        function nC(CC, FC, zC, cC, yC) {
+          var kC, GC, pC;
           try {
-            hU = (sU = dU(XU, aU, HU, UU)).dimension, vU = sU.moduleSize
-          } catch (CU) {
+            GC = (kC = gC(cC, zC, yC, CC)).dimension, pC = kC.moduleSize
+          } catch (fC) {
             return null
           }
-          var AU = aU.x - XU.x + HU.x,
-            nU = aU.y - XU.y + HU.y,
-            MU = (EU(XU, HU) + EU(XU, aU)) / 2 / vU,
-            KU = 1 - 3 / MU,
-            VU = {
-              x: XU.x + KU * (AU - XU.x),
-              y: XU.y + KU * (nU - XU.y)
+          var nC = zC.x - cC.x + yC.x,
+            MC = zC.y - cC.y + yC.y,
+            NC = (IC(cC, yC) + IC(cC, zC)) / 2 / pC,
+            iC = 1 - 3 / NC,
+            tC = {
+              x: cC.x + iC * (nC - cC.x),
+              y: cC.y + iC * (MC - cC.y)
             },
-            bU = pU.map((function(pU) {
-              var aU = (pU.top.startX + pU.top.endX + pU.bottom.startX + pU.bottom.endX) / 4,
-                XU = (pU.top.y + pU.bottom.y + 1) / 2;
-              if (UU.get(Math.floor(aU), Math.floor(XU))) {
-                var dU = [pU.top.endX - pU.top.startX, pU.bottom.endX - pU.bottom.startX, pU.bottom.y - pU.top.y + 1];
-                return cU(dU), {
-                  x: aU,
-                  y: XU,
-                  score: DU({
-                    x: Math.floor(aU),
-                    y: Math.floor(XU)
-                  }, [1, 1, 1], UU) + EU({
-                    x: aU,
-                    y: XU
-                  }, VU)
+            JC = FC.map((function(FC) {
+              var zC = (FC.top.startX + FC.top.endX + FC.bottom.startX + FC.bottom.endX) / 4,
+                cC = (FC.top.y + FC.bottom.y + 1) / 2;
+              if (CC.get(Math.floor(zC), Math.floor(cC))) {
+                var gC = [FC.top.endX - FC.top.startX, FC.bottom.endX - FC.bottom.startX, FC.bottom.y - FC.top.y + 1];
+                return wC(gC), {
+                  x: zC,
+                  y: cC,
+                  score: vC({
+                    x: Math.floor(zC),
+                    y: Math.floor(cC)
+                  }, [1, 1, 1], CC) + IC({
+                    x: zC,
+                    y: cC
+                  }, tC)
                 }
               }
-            })).filter((function(UU) {
-              return !!UU
-            })).sort((function(UU, pU) {
-              return UU.score - pU.score
+            })).filter((function(CC) {
+              return !!CC
+            })).sort((function(CC, FC) {
+              return CC.score - FC.score
             }));
           return {
-            alignmentPattern: MU >= 15 && bU.length ? bU[0] : VU,
-            dimension: hU
+            alignmentPattern: NC >= 15 && JC.length ? JC[0] : tC,
+            dimension: GC
           }
         }
-        pU.locate = function(UU) {
-          for (var pU = [], aU = [], EU = [], dU = [], HU = function(XU) {
-              for (var HU = 0, sU = !1, hU = [0, 0, 0, 0, 0], DU = function(pU) {
-                  var EU = UU.get(pU, XU);
-                  if (EU === sU) HU++;
+        FC.locate = function(CC) {
+          for (var FC = [], zC = [], IC = [], gC = [], yC = function(cC) {
+              for (var yC = 0, kC = !1, GC = [0, 0, 0, 0, 0], vC = function(FC) {
+                  var IC = CC.get(FC, cC);
+                  if (IC === kC) yC++;
                   else {
-                    hU = [hU[1], hU[2], hU[3], hU[4], HU], HU = 1, sU = EU;
-                    var DU = cU(hU) / 7,
-                      vU = Math.abs(hU[0] - DU) < DU && Math.abs(hU[1] - DU) < DU && Math.abs(hU[2] - 3 * DU) < 3 * DU && Math.abs(hU[3] - DU) < DU && Math.abs(hU[4] - DU) < DU && !EU,
-                      AU = cU(hU.slice(-3)) / 3,
-                      nU = Math.abs(hU[2] - AU) < AU && Math.abs(hU[3] - AU) < AU && Math.abs(hU[4] - AU) < AU && EU;
-                    if (vU) {
-                      var MU = pU - hU[3] - hU[4],
-                        KU = MU - hU[2],
-                        VU = {
-                          startX: KU,
-                          endX: MU,
-                          y: XU
+                    GC = [GC[1], GC[2], GC[3], GC[4], yC], yC = 1, kC = IC;
+                    var vC = wC(GC) / 7,
+                      pC = Math.abs(GC[0] - vC) < vC && Math.abs(GC[1] - vC) < vC && Math.abs(GC[2] - 3 * vC) < 3 * vC && Math.abs(GC[3] - vC) < vC && Math.abs(GC[4] - vC) < vC && !IC,
+                      nC = wC(GC.slice(-3)) / 3,
+                      MC = Math.abs(GC[2] - nC) < nC && Math.abs(GC[3] - nC) < nC && Math.abs(GC[4] - nC) < nC && IC;
+                    if (pC) {
+                      var NC = FC - GC[3] - GC[4],
+                        iC = NC - GC[2],
+                        tC = {
+                          startX: iC,
+                          endX: NC,
+                          y: cC
                         };
-                      (bU = aU.filter((function(UU) {
-                        return KU >= UU.bottom.startX && KU <= UU.bottom.endX || MU >= UU.bottom.startX && KU <= UU.bottom.endX || KU <= UU.bottom.startX && MU >= UU.bottom.endX && hU[2] / (UU.bottom.endX - UU.bottom.startX) < 1.5 && hU[2] / (UU.bottom.endX - UU.bottom.startX) > .5
-                      }))).length > 0 ? bU[0].bottom = VU : aU.push({
-                        top: VU,
-                        bottom: VU
+                      (JC = zC.filter((function(CC) {
+                        return iC >= CC.bottom.startX && iC <= CC.bottom.endX || NC >= CC.bottom.startX && iC <= CC.bottom.endX || iC <= CC.bottom.startX && NC >= CC.bottom.endX && GC[2] / (CC.bottom.endX - CC.bottom.startX) < 1.5 && GC[2] / (CC.bottom.endX - CC.bottom.startX) > .5
+                      }))).length > 0 ? JC[0].bottom = tC : zC.push({
+                        top: tC,
+                        bottom: tC
                       })
                     }
-                    if (nU) {
-                      var bU, CU = pU - hU[4],
-                        rU = CU - hU[3];
-                      VU = {
-                        startX: rU,
-                        y: XU,
-                        endX: CU
-                      }, (bU = dU.filter((function(UU) {
-                        return rU >= UU.bottom.startX && rU <= UU.bottom.endX || CU >= UU.bottom.startX && rU <= UU.bottom.endX || rU <= UU.bottom.startX && CU >= UU.bottom.endX && hU[2] / (UU.bottom.endX - UU.bottom.startX) < 1.5 && hU[2] / (UU.bottom.endX - UU.bottom.startX) > .5
-                      }))).length > 0 ? bU[0].bottom = VU : dU.push({
-                        top: VU,
-                        bottom: VU
+                    if (MC) {
+                      var JC, fC = FC - GC[4],
+                        UC = fC - GC[3];
+                      tC = {
+                        startX: UC,
+                        y: cC,
+                        endX: fC
+                      }, (JC = gC.filter((function(CC) {
+                        return UC >= CC.bottom.startX && UC <= CC.bottom.endX || fC >= CC.bottom.startX && UC <= CC.bottom.endX || UC <= CC.bottom.startX && fC >= CC.bottom.endX && GC[2] / (CC.bottom.endX - CC.bottom.startX) < 1.5 && GC[2] / (CC.bottom.endX - CC.bottom.startX) > .5
+                      }))).length > 0 ? JC[0].bottom = tC : gC.push({
+                        top: tC,
+                        bottom: tC
                       })
                     }
                   }
-                }, vU = -1; vU <= UU.width; vU++) DU(vU);
-              pU.push.apply(pU, aU.filter((function(UU) {
-                return UU.bottom.y !== XU && UU.bottom.y - UU.top.y >= 2
-              }))), aU = aU.filter((function(UU) {
-                return UU.bottom.y === XU
-              })), EU.push.apply(EU, dU.filter((function(UU) {
-                return UU.bottom.y !== XU
-              }))), dU = dU.filter((function(UU) {
-                return UU.bottom.y === XU
+                }, pC = -1; pC <= CC.width; pC++) vC(pC);
+              FC.push.apply(FC, zC.filter((function(CC) {
+                return CC.bottom.y !== cC && CC.bottom.y - CC.top.y >= 2
+              }))), zC = zC.filter((function(CC) {
+                return CC.bottom.y === cC
+              })), IC.push.apply(IC, gC.filter((function(CC) {
+                return CC.bottom.y !== cC
+              }))), gC = gC.filter((function(CC) {
+                return CC.bottom.y === cC
               }))
-            }, sU = 0; sU <= UU.height; sU++) HU(sU);
-          pU.push.apply(pU, aU.filter((function(UU) {
-            return UU.bottom.y - UU.top.y >= 2
-          }))), EU.push.apply(EU, dU);
-          var hU = pU.filter((function(UU) {
-            return UU.bottom.y - UU.top.y >= 2
-          })).map((function(pU) {
-            var aU = (pU.top.startX + pU.top.endX + pU.bottom.startX + pU.bottom.endX) / 4,
-              EU = (pU.top.y + pU.bottom.y + 1) / 2;
-            if (UU.get(Math.round(aU), Math.round(EU))) {
-              var XU = [pU.top.endX - pU.top.startX, pU.bottom.endX - pU.bottom.startX, pU.bottom.y - pU.top.y + 1],
-                dU = cU(XU) / XU.length;
+            }, kC = 0; kC <= CC.height; kC++) yC(kC);
+          FC.push.apply(FC, zC.filter((function(CC) {
+            return CC.bottom.y - CC.top.y >= 2
+          }))), IC.push.apply(IC, gC);
+          var GC = FC.filter((function(CC) {
+            return CC.bottom.y - CC.top.y >= 2
+          })).map((function(FC) {
+            var zC = (FC.top.startX + FC.top.endX + FC.bottom.startX + FC.bottom.endX) / 4,
+              IC = (FC.top.y + FC.bottom.y + 1) / 2;
+            if (CC.get(Math.round(zC), Math.round(IC))) {
+              var cC = [FC.top.endX - FC.top.startX, FC.bottom.endX - FC.bottom.startX, FC.bottom.y - FC.top.y + 1],
+                gC = wC(cC) / cC.length;
               return {
-                score: DU({
-                  x: Math.round(aU),
-                  y: Math.round(EU)
-                }, [1, 1, 3, 1, 1], UU),
-                x: aU,
-                y: EU,
-                size: dU
+                score: vC({
+                  x: Math.round(zC),
+                  y: Math.round(IC)
+                }, [1, 1, 3, 1, 1], CC),
+                x: zC,
+                y: IC,
+                size: gC
               }
             }
-          })).filter((function(UU) {
-            return !!UU
-          })).sort((function(UU, pU) {
-            return UU.score - pU.score
-          })).map((function(UU, pU, aU) {
-            if (pU > 4) return null;
-            var EU = aU.filter((function(UU, aU) {
-              return pU !== aU
-            })).map((function(pU) {
+          })).filter((function(CC) {
+            return !!CC
+          })).sort((function(CC, FC) {
+            return CC.score - FC.score
+          })).map((function(CC, FC, zC) {
+            if (FC > 4) return null;
+            var IC = zC.filter((function(CC, zC) {
+              return FC !== zC
+            })).map((function(FC) {
               return {
-                x: pU.x,
-                y: pU.y,
-                score: pU.score + Math.pow(pU.size - UU.size, 2) / UU.size,
-                size: pU.size
+                x: FC.x,
+                y: FC.y,
+                score: FC.score + Math.pow(FC.size - CC.size, 2) / CC.size,
+                size: FC.size
               }
-            })).sort((function(UU, pU) {
-              return UU.score - pU.score
+            })).sort((function(CC, FC) {
+              return CC.score - FC.score
             }));
-            if (EU.length < 2) return null;
-            var cU = UU.score + EU[0].score + EU[1].score;
+            if (IC.length < 2) return null;
+            var wC = CC.score + IC[0].score + IC[1].score;
             return {
-              points: [UU].concat(EU.slice(0, 2)),
-              score: cU
+              points: [CC].concat(IC.slice(0, 2)),
+              score: wC
             }
-          })).filter((function(UU) {
-            return !!UU
-          })).sort((function(UU, pU) {
-            return UU.score - pU.score
+          })).filter((function(CC) {
+            return !!CC
+          })).sort((function(CC, FC) {
+            return CC.score - FC.score
           }));
-          if (0 === hU.length) return null;
-          var nU = XU(hU[0].points[0], hU[0].points[1], hU[0].points[2]),
-            MU = nU.topRight,
-            KU = nU.topLeft,
-            VU = nU.bottomLeft,
-            bU = AU(UU, EU, MU, KU, VU),
-            CU = [];
-          bU && CU.push({
+          if (0 === GC.length) return null;
+          var MC = cC(GC[0].points[0], GC[0].points[1], GC[0].points[2]),
+            NC = MC.topRight,
+            iC = MC.topLeft,
+            tC = MC.bottomLeft,
+            JC = nC(CC, IC, NC, iC, tC),
+            fC = [];
+          JC && fC.push({
             alignmentPattern: {
-              x: bU.alignmentPattern.x,
-              y: bU.alignmentPattern.y
+              x: JC.alignmentPattern.x,
+              y: JC.alignmentPattern.y
             },
             bottomLeft: {
-              x: VU.x,
-              y: VU.y
+              x: tC.x,
+              y: tC.y
             },
-            dimension: bU.dimension,
+            dimension: JC.dimension,
             topLeft: {
-              x: KU.x,
-              y: KU.y
+              x: iC.x,
+              y: iC.y
             },
             topRight: {
-              x: MU.x,
-              y: MU.y
+              x: NC.x,
+              y: NC.y
             }
           });
-          var rU = vU(UU, MU),
-            TU = vU(UU, KU),
-            fU = vU(UU, VU),
-            WU = AU(UU, EU, rU, TU, fU);
-          return WU && CU.push({
+          var UC = pC(CC, NC),
+            SC = pC(CC, iC),
+            PC = pC(CC, tC),
+            WC = nC(CC, IC, UC, SC, PC);
+          return WC && fC.push({
             alignmentPattern: {
-              x: WU.alignmentPattern.x,
-              y: WU.alignmentPattern.y
+              x: WC.alignmentPattern.x,
+              y: WC.alignmentPattern.y
             },
             bottomLeft: {
-              x: fU.x,
-              y: fU.y
+              x: PC.x,
+              y: PC.y
             },
             topLeft: {
-              x: TU.x,
-              y: TU.y
+              x: SC.x,
+              y: SC.y
             },
             topRight: {
-              x: rU.x,
-              y: rU.y
+              x: UC.x,
+              y: UC.y
             },
-            dimension: WU.dimension
-          }), 0 === CU.length ? null : CU
+            dimension: WC.dimension
+          }), 0 === fC.length ? null : fC
         }
       }]).default
-    }, UU.exports = pU()
+    }, CC.exports = FC()
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

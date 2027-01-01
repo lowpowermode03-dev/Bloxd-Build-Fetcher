@@ -1,521 +1,521 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  8768: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => AU
+  8811: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => nC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(1932),
-      dU = aU(2027),
-      HU = aU(6115),
-      sU = aU(871),
-      hU = aU(6086),
-      DU = aU(7324),
-      vU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(1918),
+      gC = zC(2009),
+      yC = zC(6104),
+      kC = zC(921),
+      GC = zC(6071),
+      vC = zC(7335),
+      pC = zC(1449);
 
-    function AU(UU) {
+    function nC(CC) {
       let {
-        game: pU,
-        defer: aU = !1
-      } = UU;
-      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        AU = (0, hU.g)(pU, EU),
-        nU = (0, HU.g)(AU, {
-          defer: aU
+        game: FC,
+        defer: zC = !1
+      } = CC;
+      const IC = (0, kC.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        nC = (0, GC.h)(FC, IC),
+        MC = (0, yC.e)(nC, {
+          defer: zC
         }),
-        MU = void 0 !== nU.blurhash;
-      return (0, vU.jsxs)("div", {
+        NC = void 0 !== MC.blurhash;
+      return (0, pC.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
+        children: [MC.isLoading && !NC && (0, pC.jsx)(gC.b, {
           loaderType: "Secondary"
-        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
-          className: cU()("SchematicImage", DU.h, {
-            SchematicImageFadeIn: nU.fadeIn && !MU
+        }), !MC.failed && (null !== MC.src || NC) && (0, pC.jsx)("div", {
+          className: wC()("SchematicImage", vC.j, {
+            SchematicImageFadeIn: MC.fadeIn && !NC
           }),
-          style: (0, DU.f)(nU),
-          children: (0, vU.jsx)(DU.b, {
-            image: nU
+          style: (0, vC.h)(MC),
+          children: (0, pC.jsx)(vC.d, {
+            image: MC
           })
-        }), nU.failed && (0, vU.jsx)("div", {
+        }), MC.failed && (0, pC.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, vU.jsx)(XU.d, {
+          children: (0, pC.jsx)(cC.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10484: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => KU,
-      g: () => vU,
-      h: () => MU,
-      l: () => nU,
-      p: () => AU
+  10559: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => iC,
+      f: () => pC,
+      j: () => NC,
+      k: () => MC,
+      m: () => nC
     });
-    aU(10490);
-    var EU = aU(76),
-      cU = aU(2078),
-      XU = aU(1609),
-      dU = aU(1932),
-      HU = aU(2071),
-      sU = aU(1482),
-      hU = aU(10498),
-      DU = aU(1455);
-    const vU = (0, EU.createContext)(!1);
+    zC(10566);
+    var IC = zC(81),
+      wC = zC(2076),
+      cC = zC(1598),
+      gC = zC(1918),
+      yC = zC(2068),
+      kC = zC(1473),
+      GC = zC(10574),
+      vC = zC(1449);
+    const pC = (0, IC.createContext)(!1);
 
-    function AU() {
-      return (0, EU.useContext)(vU)
+    function nC() {
+      return (0, IC.useContext)(pC)
     }
 
-    function nU() {
+    function MC() {
       const {
-        userContext: UU
-      } = (0, sU.d)(), [pU] = (0, cU.f)();
-      return pU.get(hU.m) === hU.k && UU.playerHasRank("developer")
+        userContext: CC
+      } = (0, kC.d)(), [FC] = (0, wC.j)();
+      return FC.get(GC.m) === GC.k && CC.playerHasRank("developer")
     }
 
-    function MU(UU) {
+    function NC(CC) {
       let {
-        to: pU
-      } = UU;
+        to: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)();
-      return (0, DU.jsxs)(HU.LinkPreserveSearch, {
+        t: zC
+      } = (0, cC.D)();
+      return (0, vC.jsxs)(yC.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: pU,
-        children: [(0, DU.jsx)(dU.d, {
+        to: FC,
+        children: [(0, vC.jsx)(gC.d, {
           name: "eye"
-        }), aU("creatorMonetise:viewAsCreator")]
+        }), zC("creatorMonetise:viewAsCreator")]
       })
     }
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        name: pU,
-        exitTo: aU,
-        tabTo: EU
-      } = UU;
+        name: FC,
+        exitTo: zC,
+        tabTo: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, XU.J)(), [sU, hU] = cU("creatorMonetise:viewingAs", {
+        t: wC
+      } = (0, cC.D)(), [kC, GC] = wC("creatorMonetise:viewingAs", {
         name: "\x01"
       }).split("\x01");
-      return (0, DU.jsxs)("div", {
+      return (0, vC.jsxs)("div", {
         className: "CreatorViewBar",
-        children: [(0, DU.jsxs)("span", {
+        children: [(0, vC.jsxs)("span", {
           className: "CreatorViewBarText",
-          children: [(0, DU.jsx)(dU.d, {
+          children: [(0, vC.jsx)(gC.d, {
             name: "eye"
-          }), null === pU && cU("creatorMonetise:viewingAsCreator"), null !== pU && (0, DU.jsxs)("span", {
-            children: [sU, void 0 === EU ? pU : (0, DU.jsx)(HU.LinkPreserveSearch, {
+          }), null === FC && wC("creatorMonetise:viewingAsCreator"), null !== FC && (0, vC.jsxs)("span", {
+            children: [kC, void 0 === IC ? FC : (0, vC.jsx)(yC.LinkPreserveSearch, {
               className: "StudioMonetiseLink",
-              to: EU,
-              children: pU
-            }), hU]
+              to: IC,
+              children: FC
+            }), GC]
           })]
-        }), (0, DU.jsx)(HU.LinkPreserveSearch, {
+        }), (0, vC.jsx)(yC.LinkPreserveSearch, {
           className: "StudioMonetiseLink",
-          to: aU,
-          children: cU("creatorMonetise:viewingAsExit")
+          to: zC,
+          children: wC("creatorMonetise:viewingAsExit")
         })]
       })
     }
   },
-  10498: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU,
-      f: () => HU,
-      h: () => hU,
-      k: () => dU,
-      m: () => XU
+  10574: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => kC,
+      f: () => yC,
+      h: () => GC,
+      k: () => gC,
+      m: () => cC
     });
-    var EU = aU(1398),
-      cU = aU(2097);
-    const XU = "viewAs",
-      dU = "creator";
+    var IC = zC(1398),
+      wC = zC(2099);
+    const cC = "viewAs",
+      gC = "creator";
 
-    function HU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const aU = (0, cU.t)((0, EU.d)(UU), "monetise");
-      return pU ? `${aU}&${XU}=${dU}` : aU
+    function yC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const zC = (0, wC.p)((0, IC.b)(CC), "monetise");
+      return FC ? `${zC}&${cC}=${gC}` : zC
     }
 
-    function sU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const aU = `${cU.A.monetise}/${encodeURIComponent(UU)}`;
-      return pU ? `${aU}?${XU}=${dU}` : aU
+    function kC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const zC = `${wC.u.monetise}/${encodeURIComponent(CC)}`;
+      return FC ? `${zC}?${cC}=${gC}` : zC
     }
-    const hU = "/docs/how-to-monetise-your-game"
+    const GC = "/docs/how-to-monetise-your-game"
   },
-  10457: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU
+  10529: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => kC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(768),
-      dU = aU(1609),
-      HU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(810),
+      gC = zC(1598),
+      yC = zC(1449);
 
-    function sU(UU) {
+    function kC(CC) {
       let {
-        ccu: pU
-      } = UU;
+        ccu: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, dU.J)();
-      return (0, HU.jsxs)("div", {
-        className: cU()("StudioLiveCcu", {
-          StudioLiveCcuUnknown: null === pU
+        t: zC
+      } = (0, gC.D)();
+      return (0, yC.jsxs)("div", {
+        className: wC()("StudioLiveCcu", {
+          StudioLiveCcuUnknown: null === FC
         }),
-        children: [(0, HU.jsx)("span", {
+        children: [(0, yC.jsx)("span", {
           className: "StudioLiveCcuDot"
-        }), aU("studio:liveCcu", {
-          players: null === pU ? "-" : (0, XU.H)(pU)
+        }), zC("studio:liveCcu", {
+          players: null === FC ? "-" : (0, cC.J)(FC)
         })]
       })
     }
   },
-  10333: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => dU,
-      e: () => XU,
-      h: () => cU
+  10368: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      d: () => cC,
+      h: () => wC
     });
-    var EU = aU(76);
+    var IC = zC(81);
 
-    function cU(UU, pU, aU, cU) {
+    function wC(CC, FC, zC, wC) {
       let {
-        keepOnReload: XU,
-        keepOnFailedReload: dU = !1
+        keepOnReload: cC,
+        keepOnFailedReload: gC = !1
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [HU, sU] = (0, EU.useState)({
+      const [yC, kC] = (0, IC.useState)({
         status: "loading"
       });
-      (0, EU.useEffect)((() => {
-        if (!aU) return;
-        let pU = !1;
-        return sU((UU => "loaded" === UU.status && !0 === (null === XU || void 0 === XU ? void 0 : XU(UU.data)) ? UU : {
+      (0, IC.useEffect)((() => {
+        if (!zC) return;
+        let FC = !1;
+        return kC((CC => "loaded" === CC.status && !0 === (null === cC || void 0 === cC ? void 0 : cC(CC.data)) ? CC : {
           status: "loading"
-        })), UU().then((UU => {
-          pU || sU({
+        })), CC().then((CC => {
+          FC || kC({
             status: "loaded",
-            data: UU
+            data: CC
           })
-        })).catch((UU => {
-          console.error(cU, UU), pU || sU((UU => dU && "loaded" === UU.status ? UU : {
+        })).catch((CC => {
+          console.error(wC, CC), FC || kC((CC => gC && "loaded" === CC.status ? CC : {
             status: "error"
           }))
         })), () => {
-          pU = !0
+          FC = !0
         }
-      }), [aU, ...pU]);
-      return [HU, (0, EU.useCallback)((UU => {
-        sU((pU => "loaded" === pU.status ? {
+      }), [zC, ...FC]);
+      return [yC, (0, IC.useCallback)((CC => {
+        kC((FC => "loaded" === FC.status ? {
           status: "loaded",
-          data: UU(pU.data)
-        } : pU))
+          data: CC(FC.data)
+        } : FC))
       }), [])]
     }
 
-    function XU(UU, pU, aU, EU) {
-      return cU(UU, pU, aU, EU)[0]
+    function cC(CC, FC, zC, IC) {
+      return wC(CC, FC, zC, IC)[0]
     }
 
-    function dU() {
-      for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-      return pU.some((UU => "error" === UU.status)) ? "error" : pU.some((UU => "loading" === UU.status)) ? "loading" : "ready"
+    function gC() {
+      for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+      return FC.some((CC => "error" === CC.status)) ? "error" : FC.some((CC => "loading" === CC.status)) ? "loading" : "ready"
     }
   },
-  8745: (UU, pU, aU) => {
-    function EU(UU) {
+  8795: (CC, FC, zC) => {
+    function IC(CC) {
       return {
-        notAfter: UU
+        notAfter: CC
       }
     }
-    aU.d(pU, {
-      c: () => sU,
-      e: () => DU,
-      i: () => HU,
-      l: () => EU,
-      n: () => cU,
-      r: () => XU,
-      v: () => dU,
-      x: () => vU,
-      z: () => AU
+    zC.d(FC, {
+      A: () => nC,
+      c: () => kC,
+      g: () => vC,
+      i: () => yC,
+      l: () => IC,
+      m: () => wC,
+      q: () => cC,
+      s: () => gC,
+      w: () => pC
     });
-    const cU = EU("\\w$."),
-      XU = EU("\\w.,");
+    const wC = IC("\\w$."),
+      cC = IC("\\w.,");
 
-    function dU(UU) {
-      return pU => sU(pU, UU)
+    function gC(CC) {
+      return FC => kC(FC, CC)
     }
 
-    function HU(UU) {
-      return pU => !UU.test(pU.input.slice(0, pU.index))
+    function yC(CC) {
+      return FC => !CC.test(FC.input.slice(0, FC.index))
     }
 
-    function sU(UU, pU) {
-      return UU.index > 0 && new RegExp(`[${pU}]`).test(UU.input[UU.index - 1])
+    function kC(CC, FC) {
+      return CC.index > 0 && new RegExp(`[${FC}]`).test(CC.input[CC.index - 1])
     }
 
-    function hU(UU) {
-      return void 0 !== UU && "function" !== typeof UU
+    function GC(CC) {
+      return void 0 !== CC && "function" !== typeof CC
     }
 
-    function DU(UU, pU, aU) {
-      return hU(aU) ? KU(UU, pU, aU.notAfter) : MU(UU, pU, aU)
+    function vC(CC, FC, zC) {
+      return GC(zC) ? iC(CC, FC, zC.notAfter) : NC(CC, FC, zC)
     }
 
-    function vU(UU, pU, aU, EU) {
-      let cU = "",
-        XU = 0;
-      for (const dU of DU(UU, pU, aU)) cU += UU.slice(XU, dU.index) + EU(dU), XU = dU.index + dU[0].length;
-      return cU + UU.slice(XU)
+    function pC(CC, FC, zC, IC) {
+      let wC = "",
+        cC = 0;
+      for (const gC of vC(CC, FC, zC)) wC += CC.slice(cC, gC.index) + IC(gC), cC = gC.index + gC[0].length;
+      return wC + CC.slice(cC)
     }
 
-    function AU(UU, pU, aU) {
-      const EU = [];
-      let cU = 0;
-      for (const XU of DU(UU, pU, aU)) EU.push(UU.slice(cU, XU.index)), cU = XU.index + XU[0].length;
-      return [...EU, UU.slice(cU)]
+    function nC(CC, FC, zC) {
+      const IC = [];
+      let wC = 0;
+      for (const cC of vC(CC, FC, zC)) IC.push(CC.slice(wC, cC.index)), wC = cC.index + cC[0].length;
+      return [...IC, CC.slice(wC)]
     }
 
-    function nU(UU, pU, aU) {
-      var EU;
-      return aU + (pU.unicode && (null !== (EU = UU.codePointAt(aU)) && void 0 !== EU ? EU : 0) > 65535 ? 2 : 1)
+    function MC(CC, FC, zC) {
+      var IC;
+      return zC + (FC.unicode && (null !== (IC = CC.codePointAt(zC)) && void 0 !== IC ? IC : 0) > 65535 ? 2 : 1)
     }
 
-    function MU(UU, pU, aU) {
-      const EU = new RegExp(pU.source, `${pU.flags.replace(/[gy]/g,"")}g`),
-        cU = [];
-      for (let XU = EU.exec(UU); XU; XU = EU.exec(UU))
-        if (!aU || aU(XU)) {
-          if (cU.push(XU), !pU.global) break;
-          "" === XU[0] && (EU.lastIndex = nU(UU, pU, EU.lastIndex))
-        } else EU.lastIndex = nU(UU, pU, XU.index);
-      return cU
+    function NC(CC, FC, zC) {
+      const IC = new RegExp(FC.source, `${FC.flags.replace(/[gy]/g,"")}g`),
+        wC = [];
+      for (let cC = IC.exec(CC); cC; cC = IC.exec(CC))
+        if (!zC || zC(cC)) {
+          if (wC.push(cC), !FC.global) break;
+          "" === cC[0] && (IC.lastIndex = MC(CC, FC, IC.lastIndex))
+        } else IC.lastIndex = MC(CC, FC, cC.index);
+      return wC
     }
 
-    function KU(UU, pU, aU) {
-      const EU = pU.flags.replace(/[gy]/g, ""),
-        cU = new RegExp(`[^${aU}](?:${pU.source})`, `${EU}g`),
-        XU = [],
-        dU = aU => {
-          const EU = aU.index + aU[0].length;
-          return ("" === aU[0] ? nU(UU, pU, EU) : EU) - 1
+    function iC(CC, FC, zC) {
+      const IC = FC.flags.replace(/[gy]/g, ""),
+        wC = new RegExp(`[^${zC}](?:${FC.source})`, `${IC}g`),
+        cC = [],
+        gC = zC => {
+          const IC = zC.index + zC[0].length;
+          return ("" === zC[0] ? MC(CC, FC, IC) : IC) - 1
         },
-        HU = new RegExp(`(?:${pU.source})`, `${EU}y`).exec(UU);
-      if (HU) {
-        if (XU.push(HU), !pU.global) return XU;
-        cU.lastIndex = dU(HU)
+        yC = new RegExp(`(?:${FC.source})`, `${IC}y`).exec(CC);
+      if (yC) {
+        if (cC.push(yC), !FC.global) return cC;
+        wC.lastIndex = gC(yC)
       }
-      for (let sU = cU.exec(UU); sU; sU = cU.exec(UU)) {
-        const aU = nU(UU, pU, sU.index) - sU.index;
-        if (sU[0] = sU[0].slice(aU), sU.index += aU, XU.push(sU), !pU.global) break;
-        cU.lastIndex = dU(sU)
+      for (let kC = wC.exec(CC); kC; kC = wC.exec(CC)) {
+        const zC = MC(CC, FC, kC.index) - kC.index;
+        if (kC[0] = kC[0].slice(zC), kC.index += zC, cC.push(kC), !FC.global) break;
+        wC.lastIndex = gC(kC)
       }
-      return XU
+      return cC
     }
   },
-  10408: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => dU,
-      i: () => HU,
-      m: () => XU,
-      p: () => cU
+  10447: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => gC,
+      d: () => yC,
+      e: () => cC,
+      g: () => wC
     });
-    var EU = aU(10341);
+    var IC = zC(10386);
 
-    function cU(UU) {
-      return UU.split(" / ").pop()
+    function wC(CC) {
+      return CC.split(" / ").pop()
     }
 
-    function XU(UU, pU) {
-      return /^-?\d+$/.test(pU) ? `${UU} ${pU}` : pU
+    function cC(CC, FC) {
+      return /^-?\d+$/.test(FC) ? `${CC} ${FC}` : FC
     }
 
-    function dU(UU, pU) {
-      for (const [aU, cU] of Object.entries(UU))
-        if (aU !== EU.b)
-          for (const [UU, EU] of Object.entries(cU)) pU(aU, UU, EU)
+    function gC(CC, FC) {
+      for (const [zC, wC] of Object.entries(CC))
+        if (zC !== IC.e)
+          for (const [CC, IC] of Object.entries(wC)) FC(zC, CC, IC)
     }
 
-    function HU(UU, pU) {
-      dU(UU, ((UU, aU, EU) => {
-        for (const [cU, XU] of Object.entries(EU)) pU(UU, aU, cU, XU)
+    function yC(CC, FC) {
+      gC(CC, ((CC, zC, IC) => {
+        for (const [wC, cC] of Object.entries(IC)) FC(CC, zC, wC, cC)
       }))
     }
   },
-  10412: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => DU,
-      f: () => hU,
-      j: () => sU,
-      k: () => HU,
-      n: () => vU
+  10452: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => vC,
+      e: () => GC,
+      f: () => kC,
+      j: () => yC,
+      l: () => pC
     });
-    var EU = aU(10346),
-      cU = aU(10408);
-    const XU = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      dU = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var IC = zC(10394),
+      wC = zC(10447);
+    const cC = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      gC = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function HU(UU) {
-      return (0, EU.D)(UU).some((UU => XU.test(UU)))
+    function yC(CC) {
+      return (0, IC.C)(CC).some((CC => cC.test(CC)))
     }
 
-    function sU(UU, pU, aU) {
-      const EU = new Map(UU.map((UU => [UU.name, UU]))),
-        XU = EU.get((0, cU.p)(pU)),
-        dU = EU.get((0, cU.p)(aU)),
-        sU = new Map,
-        hU = UU.filter((UU => {
-          const pU = sU.get(UU.type),
-            aU = null !== pU && void 0 !== pU ? pU : HU(UU.type);
-          return sU.set(UU.type, aU), aU
-        })).sort(((UU, pU) => {
-          var aU, EU;
-          return (null !== (aU = pU.players) && void 0 !== aU ? aU : -1) - (null !== (EU = UU.players) && void 0 !== EU ? EU : -1) || UU.timeMs - pU.timeMs || UU.name.localeCompare(pU.name)
+    function kC(CC, FC, zC) {
+      const IC = new Map(CC.map((CC => [CC.name, CC]))),
+        cC = IC.get((0, wC.g)(FC)),
+        gC = IC.get((0, wC.g)(zC)),
+        kC = new Map,
+        GC = CC.filter((CC => {
+          const FC = kC.get(CC.type),
+            zC = null !== FC && void 0 !== FC ? FC : yC(CC.type);
+          return kC.set(CC.type, zC), zC
+        })).sort(((CC, FC) => {
+          var zC, IC;
+          return (null !== (zC = FC.players) && void 0 !== zC ? zC : -1) - (null !== (IC = CC.players) && void 0 !== IC ? IC : -1) || CC.timeMs - FC.timeMs || CC.name.localeCompare(FC.name)
         }));
-      if (void 0 === XU || void 0 === dU || XU.timeMs > dU.timeMs) return {
+      if (void 0 === cC || void 0 === gC || cC.timeMs > gC.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const DU = UU => {
-          var pU, aU;
-          const EU = null === (pU = XU.categories) || void 0 === pU ? void 0 : pU.find((pU => {
+      const vC = CC => {
+          var FC, zC;
+          const IC = null === (FC = cC.categories) || void 0 === FC ? void 0 : FC.find((FC => {
               let {
-                name: aU
-              } = pU;
-              return aU === UU
+                name: zC
+              } = FC;
+              return zC === CC
             })),
-            cU = null === (aU = dU.categories) || void 0 === aU ? void 0 : aU.find((pU => {
+            wC = null === (zC = gC.categories) || void 0 === zC ? void 0 : zC.find((FC => {
               let {
-                name: aU
-              } = pU;
-              return aU === UU
+                name: zC
+              } = FC;
+              return zC === CC
             }));
-          return void 0 !== EU && void 0 !== cU && EU.timeMs <= cU.timeMs ? [EU.timeMs, cU.timeMs] : [XU.timeMs, dU.timeMs]
+          return void 0 !== IC && void 0 !== wC && IC.timeMs <= wC.timeMs ? [IC.timeMs, wC.timeMs] : [cC.timeMs, gC.timeMs]
         },
-        vU = UU => {
-          var pU;
-          return (null !== (pU = UU.categories) && void 0 !== pU ? pU : [{
-            ...UU,
+        pC = CC => {
+          var FC;
+          return (null !== (FC = CC.categories) && void 0 !== FC ? FC : [{
+            ...CC,
             name: null
-          }]).some((UU => {
+          }]).some((CC => {
             let {
-              name: pU,
-              timeMs: aU
-            } = UU;
-            const [EU, cU] = DU(pU);
-            return aU >= EU && aU <= cU
+              name: FC,
+              timeMs: zC
+            } = CC;
+            const [IC, wC] = vC(FC);
+            return zC >= IC && zC <= wC
           }))
         },
-        AU = hU.filter((UU => !vU(UU)));
+        nC = GC.filter((CC => !pC(CC)));
       return {
         window: {
-          from: XU,
-          to: dU
+          from: cC,
+          to: gC
         },
-        atStep: hU.filter(vU),
-        elsewhere: AU
+        atStep: GC.filter(pC),
+        elsewhere: nC
       }
     }
 
-    function hU(UU) {
-      var pU, aU;
-      const [EU] = UU.atStep, [cU] = UU.elsewhere;
-      return void 0 === EU ? null : void 0 === cU || (null !== (pU = EU.players) && void 0 !== pU ? pU : -1) >= (null !== (aU = cU.players) && void 0 !== aU ? aU : -1) ? EU : null
+    function GC(CC) {
+      var FC, zC;
+      const [IC] = CC.atStep, [wC] = CC.elsewhere;
+      return void 0 === IC ? null : void 0 === wC || (null !== (FC = IC.players) && void 0 !== FC ? FC : -1) >= (null !== (zC = wC.players) && void 0 !== zC ? zC : -1) ? IC : null
     }
 
-    function DU(UU) {
-      const pU = UU => {
-          const pU = UU.name.length > UU.type.length ? (0, EU.D)(UU.name.slice(UU.type.length)).slice(0, 1) : [];
-          return (pU.length > 0 ? pU : (0, EU.D)(UU.type)).filter((UU => !XU.test(UU) && !dU.test(UU) && !/^\d+$/.test(UU))).map(vU)
+    function vC(CC) {
+      const FC = CC => {
+          const FC = CC.name.length > CC.type.length ? (0, IC.C)(CC.name.slice(CC.type.length)).slice(0, 1) : [];
+          return (FC.length > 0 ? FC : (0, IC.C)(CC.type)).filter((CC => !cC.test(CC) && !gC.test(CC) && !/^\d+$/.test(CC))).map(pC)
         },
-        aU = new Set(UU.atStep.flatMap(pU));
-      return new Set(UU.elsewhere.flatMap(pU).filter((UU => !aU.has(UU))))
+        zC = new Set(CC.atStep.flatMap(FC));
+      return new Set(CC.elsewhere.flatMap(FC).filter((CC => !zC.has(CC))))
     }
 
-    function vU(UU) {
-      return UU.length > 3 && UU.endsWith("s") && !UU.endsWith("ss") ? UU.slice(0, -1) : UU
+    function pC(CC) {
+      return CC.length > 3 && CC.endsWith("s") && !CC.endsWith("ss") ? CC.slice(0, -1) : CC
     }
   },
-  10341: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU,
-      e: () => XU,
-      g: () => dU,
-      i: () => cU,
-      k: () => HU,
-      m: () => DU,
-      n: () => sU
+  10386: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => IC,
+      g: () => cC,
+      j: () => gC,
+      l: () => wC,
+      p: () => yC,
+      t: () => vC,
+      w: () => kC
     });
-    const EU = "All Game Categories",
-      cU = 120,
-      XU = 200,
-      dU = 500;
+    const IC = "All Game Categories",
+      wC = 120,
+      cC = 200,
+      gC = 500;
 
-    function HU(UU) {
-      return JSON.stringify([UU.game_category_id, UU.event_type, UU.event_value])
+    function yC(CC) {
+      return JSON.stringify([CC.game_category_id, CC.event_type, CC.event_value])
     }
 
-    function sU(UU, pU) {
-      const aU = new Map,
-        EU = new Map;
-      UU.forEach((UU => {
-        aU.set(UU, 0), EU.set(UU, [])
-      })), pU.forEach((UU => {
-        var pU, cU;
-        aU.set(UU.toKey, (null !== (pU = aU.get(UU.toKey)) && void 0 !== pU ? pU : 0) + 1), null === (cU = EU.get(UU.fromKey)) || void 0 === cU || cU.push(UU.toKey)
+    function kC(CC, FC) {
+      const zC = new Map,
+        IC = new Map;
+      CC.forEach((CC => {
+        zC.set(CC, 0), IC.set(CC, [])
+      })), FC.forEach((CC => {
+        var FC, wC;
+        zC.set(CC.toKey, (null !== (FC = zC.get(CC.toKey)) && void 0 !== FC ? FC : 0) + 1), null === (wC = IC.get(CC.fromKey)) || void 0 === wC || wC.push(CC.toKey)
       }));
-      const cU = UU.filter((UU => 0 === aU.get(UU))),
-        XU = [];
-      for (let HU = 0; HU < cU.length; HU++) {
-        var dU;
-        const UU = cU[HU];
-        XU.push(UU), null === (dU = EU.get(UU)) || void 0 === dU || dU.forEach((UU => {
-          const pU = aU.get(UU) - 1;
-          aU.set(UU, pU), 0 === pU && cU.push(UU)
+      const wC = CC.filter((CC => 0 === zC.get(CC))),
+        cC = [];
+      for (let yC = 0; yC < wC.length; yC++) {
+        var gC;
+        const CC = wC[yC];
+        cC.push(CC), null === (gC = IC.get(CC)) || void 0 === gC || gC.forEach((CC => {
+          const FC = zC.get(CC) - 1;
+          zC.set(CC, FC), 0 === FC && wC.push(CC)
         }))
       }
-      return XU.length === aU.size ? XU : null
+      return cC.length === zC.size ? cC : null
     }
 
-    function hU(UU) {
-      let pU = 3735928559,
-        aU = 1103547991;
-      for (let EU = 0; EU < UU.length; EU++) {
-        const cU = UU.charCodeAt(EU);
-        pU = Math.imul(pU ^ cU, 2654435761), aU = Math.imul(aU ^ cU, 1597334677)
+    function GC(CC) {
+      let FC = 3735928559,
+        zC = 1103547991;
+      for (let IC = 0; IC < CC.length; IC++) {
+        const wC = CC.charCodeAt(IC);
+        FC = Math.imul(FC ^ wC, 2654435761), zC = Math.imul(zC ^ wC, 1597334677)
       }
-      return pU = Math.imul(pU ^ pU >>> 16, 2246822507) ^ Math.imul(aU ^ aU >>> 13, 3266489909), aU = Math.imul(aU ^ aU >>> 16, 2246822507) ^ Math.imul(pU ^ pU >>> 13, 3266489909), (4294967296 * (2097151 & aU) + (pU >>> 0)).toString(36)
+      return FC = Math.imul(FC ^ FC >>> 16, 2246822507) ^ Math.imul(zC ^ zC >>> 13, 3266489909), zC = Math.imul(zC ^ zC >>> 16, 2246822507) ^ Math.imul(FC ^ FC >>> 13, 3266489909), (4294967296 * (2097151 & zC) + (FC >>> 0)).toString(36)
     }
 
-    function DU(UU, pU) {
-      const aU = new Map;
-      UU.forEach((UU => {
-        aU.set(UU, [])
-      })), pU.forEach((UU => {
-        var pU;
-        null === (pU = aU.get(UU.toKey)) || void 0 === pU || pU.push(UU.fromKey)
+    function vC(CC, FC) {
+      const zC = new Map;
+      CC.forEach((CC => {
+        zC.set(CC, [])
+      })), FC.forEach((CC => {
+        var FC;
+        null === (FC = zC.get(CC.toKey)) || void 0 === FC || FC.push(CC.fromKey)
       }));
-      const EU = new Map;
-      for (const dU of null !== (cU = sU(UU, pU)) && void 0 !== cU ? cU : []) {
-        var cU, XU;
-        const UU = (null !== (XU = aU.get(dU)) && void 0 !== XU ? XU : []).map((UU => EU.get(UU))).sort();
-        EU.set(dU, hU(JSON.stringify([dU, UU])))
+      const IC = new Map;
+      for (const gC of null !== (wC = kC(CC, FC)) && void 0 !== wC ? wC : []) {
+        var wC, cC;
+        const CC = (null !== (cC = zC.get(gC)) && void 0 !== cC ? cC : []).map((CC => IC.get(CC))).sort();
+        IC.set(gC, GC(JSON.stringify([gC, CC])))
       }
-      return EU
+      return IC
     }
   },
-  10490: () => {},
-  8759: () => {}
+  10566: () => {},
+  8806: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

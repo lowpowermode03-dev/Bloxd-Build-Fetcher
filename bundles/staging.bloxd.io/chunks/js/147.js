@@ -1,461 +1,461 @@
 export const id = 147;
 export const ids = [147, 151];
 export const modules = {
-  8855: (UU, pU, aU) => {
-    var EU = aU(8862);
+  8909: (CC, FC, zC) => {
+    var IC = zC(8913);
 
-    function cU() {}
+    function wC() {}
 
-    function XU() {}
-    XU.resetWarningCache = cU, UU.exports = function() {
-      function UU(UU, pU, aU, cU, XU, dU) {
-        if (dU !== EU) {
-          var HU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw HU.name = "Invariant Violation", HU
+    function cC() {}
+    cC.resetWarningCache = wC, CC.exports = function() {
+      function CC(CC, FC, zC, wC, cC, gC) {
+        if (gC !== IC) {
+          var yC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw yC.name = "Invariant Violation", yC
         }
       }
 
-      function pU() {
-        return UU
+      function FC() {
+        return CC
       }
-      UU.isRequired = UU;
-      var aU = {
-        array: UU,
-        bigint: UU,
-        bool: UU,
-        func: UU,
-        number: UU,
-        object: UU,
-        string: UU,
-        symbol: UU,
-        any: UU,
-        arrayOf: pU,
-        element: UU,
-        elementType: UU,
-        instanceOf: pU,
-        node: UU,
-        objectOf: pU,
-        oneOf: pU,
-        oneOfType: pU,
-        shape: pU,
-        exact: pU,
-        checkPropTypes: XU,
-        resetWarningCache: cU
+      CC.isRequired = CC;
+      var zC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: FC,
+        element: CC,
+        elementType: CC,
+        instanceOf: FC,
+        node: CC,
+        objectOf: FC,
+        oneOf: FC,
+        oneOfType: FC,
+        shape: FC,
+        exact: FC,
+        checkPropTypes: cC,
+        resetWarningCache: wC
       };
-      return aU.PropTypes = aU, aU
+      return zC.PropTypes = zC, zC
     }
   },
-  8846: (UU, pU, aU) => {
-    UU.exports = aU(8855)()
+  8902: (CC, FC, zC) => {
+    CC.exports = zC(8909)()
   },
-  8862: UU => {
-    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8913: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  39953: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => AU,
-      d: () => MU
+  39633: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => nC,
+      e: () => NC
     });
-    var EU = aU(76),
-      cU = aU(1897),
-      XU = aU(1609),
-      dU = aU(2027),
-      HU = aU(7295),
-      sU = aU(8781),
-      hU = aU(1651),
-      DU = aU(1702),
-      vU = aU(1455);
+    var IC = zC(81),
+      wC = zC(1874),
+      cC = zC(1598),
+      gC = zC(2009),
+      yC = zC(7304),
+      kC = zC(8828),
+      GC = zC(1644),
+      vC = zC(1692),
+      pC = zC(1449);
 
-    function AU(UU) {
+    function nC(CC) {
       let {
-        loading: pU,
-        schematics: aU,
-        onSchematicPicked: EU,
-        selectedSchematicIdList: cU = [],
-        disableAutoExport: sU
-      } = UU;
+        loading: FC,
+        schematics: zC,
+        onSchematicPicked: IC,
+        selectedSchematicIdList: wC = [],
+        disableAutoExport: kC
+      } = CC;
       const {
-        t: hU
-      } = (0, XU.J)();
-      return (0, vU.jsxs)("div", {
+        t: GC
+      } = (0, cC.D)();
+      return (0, pC.jsxs)("div", {
         className: "SchematicList",
-        children: [pU && (0, vU.jsx)(dU.c, {}), !pU && 0 === aU.length && (0, vU.jsx)("div", {
+        children: [FC && (0, pC.jsx)(gC.b, {}), !FC && 0 === zC.length && (0, pC.jsx)("div", {
           className: "NoSchematicsText",
-          children: hU("worldBuilder:noSavedSchematic")
-        }), !pU && aU.map((UU => (0, vU.jsx)(HU.d, {
+          children: GC("worldBuilder:noSavedSchematic")
+        }), !FC && zC.map((CC => (0, pC.jsx)(yC.g, {
           source: {
             type: "schematic",
-            schematic: UU
+            schematic: CC
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            EU(UU)
+            IC(CC)
           },
-          isSelected: cU.includes(UU.schematicId),
+          isSelected: wC.includes(CC.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: UU.isAutoExported && sU,
+          disabled: CC.isAutoExported && kC,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, UU.schematicId)))]
+        }, CC.schematicId)))]
       })
     }
 
-    function nU(UU) {
+    function MC(CC) {
       let {
-        ownedSchematics: pU,
-        currentWorldSchematicId: aU,
-        onClose: cU
-      } = UU;
+        ownedSchematics: FC,
+        currentWorldSchematicId: zC,
+        onClose: wC
+      } = CC;
       const {
-        t: dU
-      } = (0, XU.J)(), [HU, nU] = (0, EU.useState)(null);
-      return (0, vU.jsxs)("div", {
+        t: gC
+      } = (0, cC.D)(), [yC, MC] = (0, IC.useState)(null);
+      return (0, pC.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === HU && (0, vU.jsxs)(vU.Fragment, {
-          children: [(0, vU.jsx)(DU.c, {
+        children: [null === yC && (0, pC.jsxs)(pC.Fragment, {
+          children: [(0, pC.jsx)(vC.c, {
             role: "heading",
             "aria-level": 1,
-            children: dU("worldBuilder:schematicList")
-          }), (0, vU.jsxs)("div", {
+            children: gC("worldBuilder:schematicList")
+          }), (0, pC.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, vU.jsx)("h2", {
+            children: [(0, pC.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: dU("worldBuilder:clickSchematicForOptions")
-            }), (0, vU.jsx)(hU.e, {
+              children: gC("worldBuilder:clickSchematicForOptions")
+            }), (0, pC.jsx)(GC.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, vU.jsx)(AU, {
+              children: (0, pC.jsx)(nC, {
                 loading: !1,
-                schematics: pU,
-                onSchematicPicked: UU => {
-                  nU(UU)
+                schematics: FC,
+                onSchematicPicked: CC => {
+                  MC(CC)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== HU && (0, vU.jsx)(sU.d, {
-          schematic: HU,
-          inSourceWorld: HU.schematicId === aU,
-          onSchematicUpdate: UU => {
-            nU(UU)
+        }), null !== yC && (0, pC.jsx)(kC.h, {
+          schematic: yC,
+          inSourceWorld: yC.schematicId === zC,
+          onSchematicUpdate: CC => {
+            MC(CC)
           },
           onClose: () => {
-            nU(null), cU()
+            MC(null), wC()
           }
         })]
       })
     }
 
-    function MU(UU) {
+    function NC(CC) {
       let {
-        ownedSchematics: pU,
-        currentWorldSchematicId: aU,
-        onClose: EU
-      } = UU;
-      cU.NotificationProvider.showCustomPopup({
-        body: UU => (0, vU.jsx)(nU, {
-          ownedSchematics: pU,
-          currentWorldSchematicId: aU,
-          onClose: UU
+        ownedSchematics: FC,
+        currentWorldSchematicId: zC,
+        onClose: IC
+      } = CC;
+      wC.NotificationProvider.showCustomPopup({
+        body: CC => (0, pC.jsx)(MC, {
+          ownedSchematics: FC,
+          currentWorldSchematicId: zC,
+          onClose: CC
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: EU,
+        onClose: IC,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8768: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => AU
+  8811: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => nC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(1932),
-      dU = aU(2027),
-      HU = aU(6115),
-      sU = aU(871),
-      hU = aU(6086),
-      DU = aU(7324),
-      vU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(1918),
+      gC = zC(2009),
+      yC = zC(6104),
+      kC = zC(921),
+      GC = zC(6071),
+      vC = zC(7335),
+      pC = zC(1449);
 
-    function AU(UU) {
+    function nC(CC) {
       let {
-        game: pU,
-        defer: aU = !1
-      } = UU;
-      const EU = (0, sU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        AU = (0, hU.g)(pU, EU),
-        nU = (0, HU.g)(AU, {
-          defer: aU
+        game: FC,
+        defer: zC = !1
+      } = CC;
+      const IC = (0, kC.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        nC = (0, GC.h)(FC, IC),
+        MC = (0, yC.e)(nC, {
+          defer: zC
         }),
-        MU = void 0 !== nU.blurhash;
-      return (0, vU.jsxs)("div", {
+        NC = void 0 !== MC.blurhash;
+      return (0, pC.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [nU.isLoading && !MU && (0, vU.jsx)(dU.c, {
+        children: [MC.isLoading && !NC && (0, pC.jsx)(gC.b, {
           loaderType: "Secondary"
-        }), !nU.failed && (null !== nU.src || MU) && (0, vU.jsx)("div", {
-          className: cU()("SchematicImage", DU.h, {
-            SchematicImageFadeIn: nU.fadeIn && !MU
+        }), !MC.failed && (null !== MC.src || NC) && (0, pC.jsx)("div", {
+          className: wC()("SchematicImage", vC.j, {
+            SchematicImageFadeIn: MC.fadeIn && !NC
           }),
-          style: (0, DU.f)(nU),
-          children: (0, vU.jsx)(DU.b, {
-            image: nU
+          style: (0, vC.h)(MC),
+          children: (0, pC.jsx)(vC.d, {
+            image: MC
           })
-        }), nU.failed && (0, vU.jsx)("div", {
+        }), MC.failed && (0, pC.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, vU.jsx)(XU.d, {
+          children: (0, pC.jsx)(cC.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8892: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => bU
+  8933: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => JC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(8840),
-      HU = aU(2027),
-      sU = aU(1609),
-      hU = aU(6955),
-      DU = aU(7111),
-      vU = aU(1932),
-      AU = aU(6957),
-      nU = aU(8895),
-      MU = aU(8916),
-      KU = aU(1455);
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(8895),
+      yC = zC(2009),
+      kC = zC(1598),
+      GC = zC(6964),
+      vC = zC(7118),
+      pC = zC(1918),
+      nC = zC(6969),
+      MC = zC(8940),
+      NC = zC(8958),
+      iC = zC(1449);
 
-    function VU(UU, pU) {
-      const EU = UU.modelOverrides;
-      EU && aU.e(304).then((() => aU(40594))).then((aU => {
+    function tC(CC, FC) {
+      const IC = CC.modelOverrides;
+      IC && zC.e(304).then((() => zC(40288))).then((zC => {
         let {
-          packDisplayName: cU,
-          refusedPackModels: XU,
-          packModelSummary: dU
-        } = aU;
-        const HU = cU(UU.metaData),
-          sU = dU(HU, XU(HU, EU, !1));
-        sU && pU(sU)
-      })).catch((UU => {
-        console.error("Checking the texture pack's models failed:", UU)
+          packDisplayName: wC,
+          refusedPackModels: cC,
+          packModelSummary: gC
+        } = zC;
+        const yC = wC(CC.metaData),
+          kC = gC(yC, cC(yC, IC, !1));
+        kC && FC(kC)
+      })).catch((CC => {
+        console.error("Checking the texture pack's models failed:", CC)
       }))
     }
 
-    function bU(UU) {
+    function JC(CC) {
       let {
-        folderName: pU,
-        onTexturePackUpdated: aU,
-        disabled: cU = !1,
-        maxFileSizeMb: bU,
-        packOwner: CU
-      } = UU;
+        folderName: FC,
+        onTexturePackUpdated: zC,
+        disabled: wC = !1,
+        maxFileSizeMb: JC,
+        packOwner: fC
+      } = CC;
       const {
-        t: rU
-      } = (0, sU.J)(), [TU, fU] = (0, EU.useState)(!1), [WU, qU] = (0, EU.useState)(null), [lU, RU] = (0, EU.useState)([]), FU = (0, EU.useRef)(null);
-      async function PU(UU) {
-        fU(!0), RU([]), FU.current = null;
+        t: UC
+      } = (0, kC.D)(), [SC, PC] = (0, IC.useState)(!1), [WC, VC] = (0, IC.useState)(null), [aC, HC] = (0, IC.useState)([]), RC = (0, IC.useRef)(null);
+      async function OC(CC) {
+        PC(!0), HC([]), RC.current = null;
         try {
           const {
-            texturePackJson: pU,
-            warnings: EU
-          } = await (0, hU.p)(UU);
-          if ("customGame" === CU && (0, DU.m)(pU)) return void qU(rU(DU.c));
-          if (void 0 !== bU) {
-            const UU = JSON.stringify(pU).length / 1048576;
-            if (UU > bU) return void qU(rU("customTexturePack:packTooBig", {
-              size: UU.toFixed(1),
-              max: bU
+            texturePackJson: FC,
+            warnings: IC
+          } = await (0, GC.k)(CC);
+          if ("customGame" === fC && (0, vC.m)(FC)) return void VC(UC(vC.e));
+          if (void 0 !== JC) {
+            const CC = JSON.stringify(FC).length / 1048576;
+            if (CC > JC) return void VC(UC("customTexturePack:packTooBig", {
+              size: CC.toFixed(1),
+              max: JC
             }))
           }
-          qU(null);
-          const cU = EU.map((UU => {
+          VC(null);
+          const wC = IC.map((CC => {
             let {
-              translationKey: pU,
-              params: aU
-            } = UU;
-            return (0, nU.l)(rU, pU, aU)
+              translationKey: FC,
+              params: zC
+            } = CC;
+            return (0, MC.g)(UC, FC, zC)
           }));
-          RU(cU), aU(pU), FU.current = pU, VU(pU, (UU => {
-            FU.current === pU && RU([...cU, UU])
+          HC(wC), zC(FC), RC.current = FC, tC(FC, (CC => {
+            RC.current === FC && HC([...wC, CC])
           }))
-        } catch (pU) {
-          if (pU instanceof AU.e) {
-            const UU = "customTexturePack:invalidPack" !== pU.translationKey || (0, MU.f)() ? pU.translationKey : "customTexturePack:invalidPackZip";
-            qU((0, nU.l)(rU, UU, pU.params))
-          } else console.error("Couldn't read the texture pack", pU), qU(rU("customTexturePack:errorTitle"))
+        } catch (FC) {
+          if (FC instanceof nC.b) {
+            const CC = "customTexturePack:invalidPack" !== FC.translationKey || (0, NC.d)() ? FC.translationKey : "customTexturePack:invalidPackZip";
+            VC((0, MC.g)(UC, CC, FC.params))
+          } else console.error("Couldn't read the texture pack", FC), VC(UC("customTexturePack:errorTitle"))
         } finally {
-          fU(!1)
+          PC(!1)
         }
       }
       const {
-        getRootProps: IU,
-        getInputProps: ZU,
-        isDragActive: xU,
-        open: zU
-      } = (0, dU.e)({
-        onDrop: PU,
+        getRootProps: bC,
+        getInputProps: xC,
+        isDragActive: ZC,
+        open: EC
+      } = (0, gC.e)({
+        onDrop: OC,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: cU
+        disabled: wC
       });
-      return (0, KU.jsxs)("div", {
+      return (0, iC.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, iC.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [rU("settingsMenu:customTextureWarning"), ".", (0, KU.jsx)("br", {}), rU("settingsMenu:viewDocumentation"), ":", " ", (0, KU.jsx)("a", {
+          children: [UC("settingsMenu:customTextureWarning"), ".", (0, iC.jsx)("br", {}), UC("settingsMenu:viewDocumentation"), ":", " ", (0, iC.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), WU && (0, KU.jsxs)("div", {
+        }), WC && (0, iC.jsxs)("div", {
           className: "CustomTextureError",
-          children: [rU("general:error"), ": ", WU]
-        }), lU.length > 0 && (0, KU.jsxs)("div", {
+          children: [UC("general:error"), ": ", WC]
+        }), aC.length > 0 && (0, iC.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, KU.jsx)("div", {
-            children: rU("customTexturePack:loadedWithSkips")
-          }), lU.map((UU => (0, KU.jsx)("div", {
-            children: UU
-          }, UU)))]
-        }), (0, KU.jsxs)("div", {
-          ...IU({
-            className: XU()("CustomTextureFolderUpload", {
-              ActiveDrag: xU,
-              Disabled: cU
+          children: [(0, iC.jsx)("div", {
+            children: UC("customTexturePack:loadedWithSkips")
+          }), aC.map((CC => (0, iC.jsx)("div", {
+            children: CC
+          }, CC)))]
+        }), (0, iC.jsxs)("div", {
+          ...bC({
+            className: cC()("CustomTextureFolderUpload", {
+              ActiveDrag: ZC,
+              Disabled: wC
             })
           }),
-          children: [(0, KU.jsx)("input", {
-            ...ZU({
+          children: [(0, iC.jsx)("input", {
+            ...xC({
               webkitdirectory: "true"
             })
-          }), TU && (0, KU.jsx)("div", {
+          }), SC && (0, iC.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, KU.jsx)(HU.c, {})
-          }), !TU && !xU && pU && (0, KU.jsxs)(KU.Fragment, {
-            children: [(0, KU.jsx)("div", {
+            children: (0, iC.jsx)(yC.b, {})
+          }), !SC && !ZC && FC && (0, iC.jsxs)(iC.Fragment, {
+            children: [(0, iC.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, KU.jsx)(vU.d, {
+              children: (0, iC.jsx)(pC.d, {
                 name: "folder-image"
               })
-            }), (0, KU.jsx)("div", {
+            }), (0, iC.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: pU
+              children: FC
             })]
-          }), !TU && (xU || !pU) && (0, KU.jsxs)(KU.Fragment, {
-            children: [(0, KU.jsx)("div", {
+          }), !SC && (ZC || !FC) && (0, iC.jsxs)(iC.Fragment, {
+            children: [(0, iC.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, KU.jsx)(vU.d, {
+              children: (0, iC.jsx)(pC.d, {
                 name: "up-from-bracket"
               })
-            }), (0, KU.jsx)("div", {
+            }), (0, iC.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: rU((0, MU.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: UC((0, NC.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !TU && (0, KU.jsx)(MU.e, {
-            disabled: cU,
-            openFolderPicker: zU,
-            onFiles: UU => {
-              PU(UU)
+          }), !SC && (0, iC.jsx)(NC.b, {
+            disabled: wC,
+            openFolderPicker: EC,
+            onFiles: CC => {
+              OC(CC)
             }
           })]
         })]
       })
     }
   },
-  8916: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => DU,
-      f: () => hU
+  8958: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => vC,
+      d: () => GC
     });
-    var EU = aU(76),
-      cU = aU(2018),
-      XU = aU(1609),
-      dU = aU(106),
-      HU = aU(6898),
-      sU = aU(1455);
+    var IC = zC(81),
+      wC = zC(1992),
+      cC = zC(1598),
+      gC = zC(119),
+      yC = zC(6899),
+      kC = zC(1449);
 
-    function hU() {
-      return !(0, dU.isMobile)()
+    function GC() {
+      return !(0, gC.isMobile)()
     }
 
-    function DU(UU) {
+    function vC(CC) {
       let {
-        disabled: pU,
-        openFolderPicker: aU,
-        onFiles: dU
-      } = UU;
+        disabled: FC,
+        openFolderPicker: zC,
+        onFiles: gC
+      } = CC;
       const {
-        t: DU
-      } = (0, XU.J)(), vU = (0, EU.useRef)(null);
-      return (0, sU.jsxs)("div", {
+        t: vC
+      } = (0, cC.D)(), pC = (0, IC.useRef)(null);
+      return (0, kC.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, sU.jsx)("input", {
-          ref: vU,
+        children: [(0, kC.jsx)("input", {
+          ref: pC,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(UU) {
-            const pU = Array.from(UU.target.files);
-            UU.target.value = "", dU(pU)
+          onChange: function(CC) {
+            const FC = Array.from(CC.target.files);
+            CC.target.value = "", gC(FC)
           }
-        }), hU() && (0, sU.jsx)(cU.c, {
-          disabled: pU,
-          onClick: aU,
-          children: DU("general:chooseFolder")
-        }), (0, sU.jsx)(cU.c, {
-          disabled: pU,
+        }), GC() && (0, kC.jsx)(wC.h, {
+          disabled: FC,
+          onClick: zC,
+          children: vC("general:chooseFolder")
+        }), (0, kC.jsx)(wC.h, {
+          disabled: FC,
           onClick: () => {
-            (0, HU.g)(vU.current)
+            (0, yC.f)(pC.current)
           },
-          children: DU("general:chooseZip")
+          children: vC("general:chooseZip")
         })]
       })
     }
   },
-  8885: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => KU,
-      g: () => VU
+  8928: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => iC,
+      f: () => tC
     });
-    var EU = aU(6955),
-      cU = aU(3255),
-      XU = aU(76),
-      dU = aU(1423),
-      HU = aU.n(dU),
-      sU = aU(1651),
-      hU = aU(2027),
-      DU = aU(6952),
-      vU = aU(1897),
-      AU = aU(8892),
-      nU = aU(8919),
-      MU = aU(1455);
+    var IC = zC(6964),
+      wC = zC(3244),
+      cC = zC(81),
+      gC = zC(1420),
+      yC = zC.n(gC),
+      kC = zC(1644),
+      GC = zC(2009),
+      vC = zC(6956),
+      pC = zC(1874),
+      nC = zC(8933),
+      MC = zC(8961),
+      NC = zC(1449);
 
-    function KU() {
-      var UU;
-      const [, pU] = (0, XU.useReducer)((UU => UU + 1), 0);
+    function iC() {
+      var CC;
+      const [, FC] = (0, cC.useReducer)((CC => CC + 1), 0);
 
-      function aU(UU) {
-        DU.d.setFromJson(UU, "player");
-        const aU = DU.d.saveTexturePack(),
-          EU = DU.d.toJson();
-        aU.then((UU => {
-          UU && (0, nU.d)(EU)
-        })), pU()
+      function zC(CC) {
+        vC.c.setFromJson(CC, "player");
+        const zC = vC.c.saveTexturePack(),
+          IC = vC.c.toJson();
+        zC.then((CC => {
+          CC && (0, MC.e)(IC)
+        })), FC()
       }
-      async function dU(UU) {
-        if (DU.d.getId() !== UU.metaData.id) {
-          if (DU.d.getId() === cU.u.CUSTOM && DU.d.getFromFolderName()) {
-            const UU = vU.NotificationProvider.showPromptPopup({
+      async function gC(CC) {
+        if (vC.c.getId() !== CC.metaData.id) {
+          if (vC.c.getId() === wC.l.CUSTOM && vC.c.getFromFolderName()) {
+            const CC = pC.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -464,27 +464,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await UU.getResult()) return
+            if (!0 !== await CC.getResult()) return
           }
-          aU(UU)
+          zC(CC)
         }
       }
-      const HU = EU.e,
-        sU = [HU, ...Object.values(cU.u).filter((UU => UU !== HU))];
-      return (0, MU.jsx)(MU.Fragment, {
-        children: (0, MU.jsxs)("div", {
+      const yC = IC.e,
+        kC = [yC, ...Object.values(wC.l).filter((CC => CC !== yC))];
+      return (0, NC.jsx)(NC.Fragment, {
+        children: (0, NC.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, MU.jsx)("div", {
+          children: [(0, NC.jsx)("div", {
             className: "TexturePackList",
-            children: sU.map((UU => (0, MU.jsx)(VU, {
-              id: UU,
-              isSelected: UU === DU.d.getId(),
-              setSelected: dU
-            }, UU)))
-          }), DU.d.getId() === cU.u.CUSTOM && (0, MU.jsx)(AU.e, {
-            folderName: null !== (UU = DU.d.getFromFolderName()) && void 0 !== UU ? UU : null,
-            onTexturePackUpdated: function(UU) {
-              aU(UU)
+            children: kC.map((CC => (0, NC.jsx)(tC, {
+              id: CC,
+              isSelected: CC === vC.c.getId(),
+              setSelected: gC
+            }, CC)))
+          }), vC.c.getId() === wC.l.CUSTOM && (0, NC.jsx)(nC.d, {
+            folderName: null !== (CC = vC.c.getFromFolderName()) && void 0 !== CC ? CC : null,
+            onTexturePackUpdated: function(CC) {
+              zC(CC)
             },
             packOwner: "player"
           })]
@@ -492,235 +492,235 @@ export const modules = {
       })
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        id: pU,
-        isSelected: aU,
-        setSelected: dU,
-        disabled: DU = !1
-      } = UU;
-      const [vU, AU] = (0, XU.useState)(!0), [nU, KU] = (0, XU.useState)(""), [VU, bU] = (0, XU.useState)(""), [CU, rU] = (0, XU.useState)(""), TU = (0, XU.useRef)({});
-      return (0, XU.useEffect)((() => {
-        (0, EU.m)(pU).then((UU => {
-          var pU;
-          UU && (TU.current = UU, AU(!1), KU(TU.current.metaData.name), bU(TU.current.metaData.author), rU(null !== (pU = TU.current.metaData.previewImage) && void 0 !== pU ? pU : ""))
-        })).catch((UU => {
-          console.warn(`Failed to fetch texture pack ${pU}`, UU)
+        id: FC,
+        isSelected: zC,
+        setSelected: gC,
+        disabled: vC = !1
+      } = CC;
+      const [pC, nC] = (0, cC.useState)(!0), [MC, iC] = (0, cC.useState)(""), [tC, JC] = (0, cC.useState)(""), [fC, UC] = (0, cC.useState)(""), SC = (0, cC.useRef)({});
+      return (0, cC.useEffect)((() => {
+        (0, IC.i)(FC).then((CC => {
+          var FC;
+          CC && (SC.current = CC, nC(!1), iC(SC.current.metaData.name), JC(SC.current.metaData.author), UC(null !== (FC = SC.current.metaData.previewImage) && void 0 !== FC ? FC : ""))
+        })).catch((CC => {
+          console.warn(`Failed to fetch texture pack ${FC}`, CC)
         }))
-      }), [pU]), (0, MU.jsxs)(sU.e, {
+      }), [FC]), (0, NC.jsxs)(kC.d, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": DU || void 0,
-        className: HU()("TexturePack", {
-          Selected: aU,
-          Custom: pU === cU.u.CUSTOM,
-          Disabled: DU
+        "aria-disabled": vC || void 0,
+        className: yC()("TexturePack", {
+          Selected: zC,
+          Custom: FC === wC.l.CUSTOM,
+          Disabled: vC
         }),
         onClick: () => {
-          vU || DU || dU(TU.current)
+          pC || vC || gC(SC.current)
         },
-        children: [(0, MU.jsx)("div", {
+        children: [(0, NC.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: CU ? `url(${CU})` : void 0
+            backgroundImage: fC ? `url(${fC})` : void 0
           }
-        }), vU && (0, MU.jsx)("div", {
+        }), pC && (0, NC.jsx)("div", {
           className: "TexturePackName",
-          children: (0, MU.jsx)(hU.c, {})
-        }), !vU && nU && (0, MU.jsx)("div", {
+          children: (0, NC.jsx)(GC.b, {})
+        }), !pC && MC && (0, NC.jsx)("div", {
           className: "TexturePackName",
-          children: nU
-        }), !vU && VU && (0, MU.jsx)("div", {
+          children: MC
+        }), !pC && tC && (0, NC.jsx)("div", {
           className: "TexturePackAuthor",
-          children: VU
+          children: tC
         })]
       })
     }
   },
-  8895: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU,
-      h: () => dU,
-      l: () => XU
+  8940: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC,
+      e: () => gC,
+      g: () => cC
     });
-    var EU = aU(8898);
-    const cU = [UU => UU.strict ? "strict" : "nonStrict", UU => UU.program];
+    var IC = zC(8946);
+    const wC = [CC => CC.strict ? "strict" : "nonStrict", CC => CC.program];
 
-    function XU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const EU = {};
-      for (const cU in aU) EU[cU] = `\0${cU}\0`;
-      return UU(pU, EU).replace(/\0(\w+)\0/g, ((UU, pU) => aU[pU]))
+    function cC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const IC = {};
+      for (const wC in zC) IC[wC] = `\0${wC}\0`;
+      return CC(FC, IC).replace(/\0(\w+)\0/g, ((CC, FC) => zC[FC]))
     }
 
-    function dU(UU) {
-      return null === UU.file ? null : UU.line > 0 ? `${UU.file}:${UU.line}` : UU.file
+    function gC(CC) {
+      return null === CC.file ? null : CC.line > 0 ? `${CC.file}:${CC.line}` : CC.file
     }
 
-    function HU(UU) {
-      const pU = new Map(UU.map((UU => [sU(UU).join("."), UU])));
-      if (0 === pU.size) return [];
-      const aU = DU([...pU.values()]);
-      return 0 === aU[0].length ? [] : aU
+    function yC(CC) {
+      const FC = new Map(CC.map((CC => [kC(CC).join("."), CC])));
+      if (0 === FC.size) return [];
+      const zC = vC([...FC.values()]);
+      return 0 === zC[0].length ? [] : zC
     }
 
-    function sU(UU) {
-      return cU.map((pU => pU(UU)))
+    function kC(CC) {
+      return wC.map((FC => FC(CC)))
     }
-    const hU = cU.map((UU => new Set(EU.f.map(UU)).size));
+    const GC = wC.map((CC => new Set(IC.h.map(CC)).size));
 
-    function DU(UU) {
-      const pU = cU.map((pU => new Set(UU.map(pU)))),
-        aU = pU.reduce(((UU, pU) => UU * pU.size), 1),
-        EU = pU.every(((UU, pU) => 1 === UU.size || UU.size === hU[pU]));
-      if (aU === UU.length && EU) return [cU.filter(((UU, aU) => 1 === pU[aU].size)).map((pU => pU(UU[0])))];
-      let XU = null;
-      for (let dU = 0; dU < cU.length; dU++) {
-        if (1 === pU[dU].size) continue;
-        const aU = vU(UU, cU[dU]).flatMap(DU);
-        (null === XU || aU.length < XU.length) && (XU = aU)
+    function vC(CC) {
+      const FC = wC.map((FC => new Set(CC.map(FC)))),
+        zC = FC.reduce(((CC, FC) => CC * FC.size), 1),
+        IC = FC.every(((CC, FC) => 1 === CC.size || CC.size === GC[FC]));
+      if (zC === CC.length && IC) return [wC.filter(((CC, zC) => 1 === FC[zC].size)).map((FC => FC(CC[0])))];
+      let cC = null;
+      for (let gC = 0; gC < wC.length; gC++) {
+        if (1 === FC[gC].size) continue;
+        const zC = pC(CC, wC[gC]).flatMap(vC);
+        (null === cC || zC.length < cC.length) && (cC = zC)
       }
-      return XU
+      return cC
     }
 
-    function vU(UU, pU) {
-      const aU = new Map;
-      for (const cU of UU) {
-        var EU;
-        const UU = pU(cU);
-        aU.set(UU, [...null !== (EU = aU.get(UU)) && void 0 !== EU ? EU : [], cU])
+    function pC(CC, FC) {
+      const zC = new Map;
+      for (const wC of CC) {
+        var IC;
+        const CC = FC(wC);
+        zC.set(CC, [...null !== (IC = zC.get(CC)) && void 0 !== IC ? IC : [], wC])
       }
-      return [...aU.values()]
+      return [...zC.values()]
     }
   },
-  56150: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      runClientGameMessage: () => eU
+  55730: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      runClientGameMessage: () => mC
     });
-    var EU = aU(4260),
-      cU = aU(144),
-      XU = aU(4291),
-      dU = aU(1846),
-      HU = aU(39953),
-      sU = aU(8840),
-      hU = aU(1423),
-      DU = aU.n(hU),
-      vU = aU(76),
-      AU = aU(1897),
-      nU = aU(2018),
-      MU = aU(153),
-      KU = aU(1609),
-      VU = aU(1932),
-      bU = aU(1651),
-      CU = aU(1702),
-      rU = aU(1455);
+    var IC = zC(4263),
+      wC = zC(162),
+      cC = zC(4302),
+      gC = zC(1817),
+      yC = zC(39633),
+      kC = zC(8895),
+      GC = zC(1420),
+      vC = zC.n(GC),
+      pC = zC(81),
+      nC = zC(1874),
+      MC = zC(1992),
+      NC = zC(169),
+      iC = zC(1598),
+      tC = zC(1918),
+      JC = zC(1644),
+      fC = zC(1692),
+      UC = zC(1449);
 
-    function TU(UU) {
+    function SC(CC) {
       let {
-        onFilePicked: pU
-      } = UU;
+        onFilePicked: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, KU.J)(), [EU, cU] = (0, vU.useState)(null), {
-        getRootProps: XU,
-        getInputProps: dU,
-        isDragActive: HU
-      } = (0, sU.e)({
-        onDrop: UU => {
-          UU.length > 0 && cU(UU[0])
+        t: zC
+      } = (0, iC.D)(), [IC, wC] = (0, pC.useState)(null), {
+        getRootProps: cC,
+        getInputProps: gC,
+        isDragActive: yC
+      } = (0, kC.e)({
+        onDrop: CC => {
+          CC.length > 0 && wC(CC[0])
         },
         useFsAccessApi: !1
-      }), hU = EU && EU.size > 1024 * MU.Wc;
-      return (0, rU.jsxs)("div", {
+      }), GC = IC && IC.size > 1024 * NC.Ec;
+      return (0, UC.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, rU.jsxs)("div", {
-          ...XU({
-            className: DU()("SchematicUpload", {
-              ActiveDrag: HU
+        children: [(0, UC.jsxs)("div", {
+          ...cC({
+            className: vC()("SchematicUpload", {
+              ActiveDrag: yC
             })
           }),
-          children: [(0, rU.jsx)("input", {
-            ...dU({
+          children: [(0, UC.jsx)("input", {
+            ...gC({
               accept: ".bloxdschem"
             })
-          }), !HU && EU ? (0, rU.jsxs)(rU.Fragment, {
-            children: [(0, rU.jsx)("div", {
-              className: DU()("SchematicUploadIcon", "Active", {
-                TooBig: hU
+          }), !yC && IC ? (0, UC.jsxs)(UC.Fragment, {
+            children: [(0, UC.jsx)("div", {
+              className: vC()("SchematicUploadIcon", "Active", {
+                TooBig: GC
               }),
-              children: (0, rU.jsx)(VU.d, {
+              children: (0, UC.jsx)(tC.d, {
                 name: "file-lines"
               })
-            }), (0, rU.jsx)("div", {
+            }), (0, UC.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: EU.name
+              children: IC.name
             })]
-          }) : (0, rU.jsxs)(rU.Fragment, {
-            children: [(0, rU.jsx)("div", {
+          }) : (0, UC.jsxs)(UC.Fragment, {
+            children: [(0, UC.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, rU.jsx)(VU.d, {
+              children: (0, UC.jsx)(tC.d, {
                 name: "up-from-bracket"
               })
-            }), (0, rU.jsx)("div", {
+            }), (0, UC.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: aU("worldBuilder:dragAFileHere")
+              children: zC("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, rU.jsx)(nU.j, {
-          disabled: hU || !EU,
+        }), (0, UC.jsx)(MC.q, {
+          disabled: GC || !IC,
           className: "SchematicUploadButton",
           onClick: () => {
-            !hU && EU && pU(EU)
+            !GC && IC && FC(IC)
           },
-          children: hU ? aU("worldBuilder:fileTooBig", {
-            maxSizeKb: MU.Wc
-          }) : aU("worldBuilder:upload")
+          children: GC ? zC("worldBuilder:fileTooBig", {
+            maxSizeKb: NC.Ec
+          }) : zC("worldBuilder:upload")
         })]
       })
     }
 
-    function fU(UU) {
+    function PC(CC) {
       let {
-        ownedSchematics: pU,
-        onClose: aU,
-        onChosenPreset: EU,
-        onChosenFile: cU
-      } = UU;
+        ownedSchematics: FC,
+        onClose: zC,
+        onChosenPreset: IC,
+        onChosenFile: wC
+      } = CC;
       const {
-        t: XU
-      } = (0, KU.J)();
-      return (0, rU.jsxs)(rU.Fragment, {
-        children: [(0, rU.jsx)(CU.c, {
+        t: cC
+      } = (0, iC.D)();
+      return (0, UC.jsxs)(UC.Fragment, {
+        children: [(0, UC.jsx)(fC.c, {
           role: "heading",
           "aria-level": 1,
-          children: XU("worldBuilder:loadSchematic")
-        }), (0, rU.jsxs)("div", {
+          children: cC("worldBuilder:loadSchematic")
+        }), (0, UC.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: [(0, rU.jsx)("h2", {
+          children: [(0, UC.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: XU("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, rU.jsx)(bU.e, {
+            children: cC("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, UC.jsx)(JC.d, {
             level: 2,
             className: "SchematicPopupSchematicListContainer",
-            children: (0, rU.jsx)(HU.b, {
-              schematics: pU,
-              onSchematicPicked: UU => {
-                EU(UU.schematicId), aU()
+            children: (0, UC.jsx)(yC.c, {
+              schematics: FC,
+              onSchematicPicked: CC => {
+                IC(CC.schematicId), zC()
               },
               loading: !1,
               disableAutoExport: !0
             })
-          }), (0, rU.jsx)("h2", {
+          }), (0, UC.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: XU("worldBuilder:uploadNewSchematic")
-          }), (0, rU.jsx)(TU, {
-            onFilePicked: async UU => {
+            children: cC("worldBuilder:uploadNewSchematic")
+          }), (0, UC.jsx)(SC, {
+            onFilePicked: async CC => {
               try {
-                await cU(UU)
-              } catch (pU) {
-                console.warn("Schematic upload failed", pU)
+                await wC(CC)
+              } catch (FC) {
+                console.warn("Schematic upload failed", FC)
               } finally {
-                aU()
+                zC()
               }
             }
           })]
@@ -728,235 +728,235 @@ export const modules = {
       })
     }
 
-    function WU(UU) {
+    function WC(CC) {
       let {
-        ownedSchematics: pU,
-        onChosenFile: aU,
-        onChosenPreset: EU,
-        onClose: cU
-      } = UU;
-      AU.NotificationProvider.showCustomPopup({
-        body: UU => (0, rU.jsx)(fU, {
-          ownedSchematics: pU,
-          onChosenFile: aU,
-          onChosenPreset: EU,
-          onClose: UU
+        ownedSchematics: FC,
+        onChosenFile: zC,
+        onChosenPreset: IC,
+        onClose: wC
+      } = CC;
+      nC.NotificationProvider.showCustomPopup({
+        body: CC => (0, UC.jsx)(PC, {
+          ownedSchematics: FC,
+          onChosenFile: zC,
+          onChosenPreset: IC,
+          onClose: CC
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: cU,
+        onClose: wC,
         unlockPointerKey: "schematicLoaderPopup"
       })
     }
-    var qU = aU(8781),
-      lU = aU(2370),
-      RU = aU(7609),
-      FU = aU(768);
+    var VC = zC(8828),
+      aC = zC(2346),
+      HC = zC(7639),
+      RC = zC(810);
 
-    function PU(UU) {
-      var pU;
+    function OC(CC) {
+      var FC;
       let {
-        ownedSchematics: aU,
-        onClose: EU,
-        onChosenEdit: cU,
-        onChosenNew: XU,
-        onChosenDownload: dU
-      } = UU;
+        ownedSchematics: zC,
+        onClose: IC,
+        onChosenEdit: wC,
+        onChosenNew: cC,
+        onChosenDownload: gC
+      } = CC;
       const {
-        t: sU
-      } = (0, KU.J)(), [hU, DU] = (0, vU.useState)("choose"), [AU, MU] = (0, vU.useState)(null), [VU, TU] = (0, vU.useState)(null);
-      return (0, rU.jsxs)(rU.Fragment, {
-        children: [(0, rU.jsx)(CU.c, {
+        t: kC
+      } = (0, iC.D)(), [GC, vC] = (0, pC.useState)("choose"), [nC, NC] = (0, pC.useState)(null), [tC, SC] = (0, pC.useState)(null);
+      return (0, UC.jsxs)(UC.Fragment, {
+        children: [(0, UC.jsx)(fC.c, {
           role: "heading",
           "aria-level": 1,
-          children: sU("worldBuilder:saveSchematic")
-        }), (0, rU.jsxs)("div", {
+          children: kC("worldBuilder:saveSchematic")
+        }), (0, UC.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: ["choose" === hU && (0, rU.jsxs)(rU.Fragment, {
-            children: [(0, rU.jsx)("h2", {
+          children: ["choose" === GC && (0, UC.jsxs)(UC.Fragment, {
+            children: [(0, UC.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: sU("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, rU.jsx)(bU.e, {
+              children: kC("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, UC.jsx)(JC.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, rU.jsx)(HU.b, {
-                schematics: aU,
-                onSchematicPicked: UU => {
-                  MU(UU.schematicId), TU("existing"), DU("save")
+              children: (0, UC.jsx)(yC.c, {
+                schematics: zC,
+                onSchematicPicked: CC => {
+                  NC(CC.schematicId), SC("existing"), vC("save")
                 },
                 loading: !1,
                 disableAutoExport: !1
               })
-            }), (0, rU.jsx)("h2", {
+            }), (0, UC.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: sU("general:otherOptions")
-            }), (0, rU.jsxs)("div", {
+              children: kC("general:otherOptions")
+            }), (0, UC.jsxs)("div", {
               className: "OtherOptions",
-              children: [(0, rU.jsx)(nU.j, {
+              children: [(0, UC.jsx)(MC.q, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  TU("new"), DU("save")
+                  SC("new"), vC("save")
                 },
-                children: sU("worldBuilder:saveAsNewSchematic")
-              }), (0, rU.jsx)(nU.c, {
+                children: kC("worldBuilder:saveAsNewSchematic")
+              }), (0, UC.jsx)(MC.h, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  TU("file"), DU("save")
+                  SC("file"), vC("save")
                 },
-                children: sU("worldBuilder:downloadSchematic")
+                children: kC("worldBuilder:downloadSchematic")
               })]
             })]
-          }), "choose" !== hU && (0, rU.jsx)(IU, {
-            type: VU,
-            ownedSchematics: aU,
-            onSubmit: (UU, pU, aU) => {
-              "file" === VU ? dU(pU, UU) : "new" === VU ? XU(pU, aU, UU) : cU(AU, pU, aU, UU), EU()
+          }), "choose" !== GC && (0, UC.jsx)(bC, {
+            type: tC,
+            ownedSchematics: zC,
+            onSubmit: (CC, FC, zC) => {
+              "file" === tC ? gC(FC, CC) : "new" === tC ? cC(FC, zC, CC) : wC(nC, FC, zC, CC), IC()
             },
             onBack: () => {
-              DU("choose")
+              vC("choose")
             },
-            prepopName: "existing" === VU ? null === (pU = aU.find((UU => UU.schematicId === AU))) || void 0 === pU ? void 0 : pU.name : null
+            prepopName: "existing" === tC ? null === (FC = zC.find((CC => CC.schematicId === nC))) || void 0 === FC ? void 0 : FC.name : null
           })]
         })]
       })
     }
 
-    function IU(UU) {
+    function bC(CC) {
       let {
-        type: pU,
-        prepopName: aU,
-        ownedSchematics: EU,
-        onSubmit: cU,
-        onBack: XU
-      } = UU;
+        type: FC,
+        prepopName: zC,
+        ownedSchematics: IC,
+        onSubmit: wC,
+        onBack: cC
+      } = CC;
       const {
-        t: dU
-      } = (0, KU.J)(), [HU, sU] = (0, vU.useState)(""), [hU, AU] = (0, vU.useState)(""), [MU, VU] = (0, vU.useState)(null), [bU, CU] = (0, vU.useState)(!0), TU = UU => {
-        var cU;
-        UU = null !== (cU = UU) && void 0 !== cU ? cU : HU;
-        const XU = (0, FU.kb)(UU, "new" === pU || "existing" === pU && UU !== aU);
-        return XU ? (VU(dU(XU.translationKey, XU.params)), !1) : "new" === pU && EU.find((pU => pU.name === UU)) ? (VU(dU("worldBuilder:schematicAlreadyExists")), !1) : (VU(null), !0)
+        t: gC
+      } = (0, iC.D)(), [yC, kC] = (0, pC.useState)(""), [GC, nC] = (0, pC.useState)(""), [NC, tC] = (0, pC.useState)(null), [JC, fC] = (0, pC.useState)(!0), SC = CC => {
+        var wC;
+        CC = null !== (wC = CC) && void 0 !== wC ? wC : yC;
+        const cC = (0, RC.ob)(CC, "new" === FC || "existing" === FC && CC !== zC);
+        return cC ? (tC(gC(cC.translationKey, cC.params)), !1) : "new" === FC && IC.find((FC => FC.name === CC)) ? (tC(gC("worldBuilder:schematicAlreadyExists")), !1) : (tC(null), !0)
       };
-      return (0, rU.jsxs)("div", {
+      return (0, UC.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, rU.jsx)("h2", {
+        children: [(0, UC.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: dU("general:name")
-        }), (0, rU.jsx)(lU.e, {
-          className: DU()("SaveSchematicName", {
-            Error: MU
+          children: gC("general:name")
+        }), (0, UC.jsx)(aC.e, {
+          className: vC()("SaveSchematicName", {
+            Error: NC
           }),
-          forcedText: aU,
-          onValueChange: UU => {
-            sU(UU), TU(UU)
+          forcedText: zC,
+          onValueChange: CC => {
+            kC(CC), SC(CC)
           },
-          placeholderText: dU("worldBuilder:schematicNamePlaceholder"),
-          maxLength: FU.db
-        }), (0, rU.jsx)("h2", {
-          className: DU()("SaveSchematicError", {
-            Hidden: !MU
+          placeholderText: gC("worldBuilder:schematicNamePlaceholder"),
+          maxLength: RC.eb
+        }), (0, UC.jsx)("h2", {
+          className: vC()("SaveSchematicError", {
+            Hidden: !NC
           }),
-          children: MU
-        }), (0, rU.jsx)("h2", {
-          className: DU()("SchematicPopupSubtitle", {
-            Hidden: "file" === pU
+          children: NC
+        }), (0, UC.jsx)("h2", {
+          className: vC()("SchematicPopupSubtitle", {
+            Hidden: "file" === FC
           }),
-          children: dU("general:description")
-        }), (0, rU.jsx)(lU.e, {
-          className: DU()("SaveSchematicDescription", {
-            Hidden: "file" === pU
+          children: gC("general:description")
+        }), (0, UC.jsx)(aC.e, {
+          className: vC()("SaveSchematicDescription", {
+            Hidden: "file" === FC
           }),
-          onValueChange: AU,
-          placeholderText: dU("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: FU.bb,
+          onValueChange: nC,
+          placeholderText: gC("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: RC.ab,
           useTextarea: !0
-        }), (0, rU.jsxs)("div", {
-          className: DU()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === pU
+        }), (0, UC.jsxs)("div", {
+          className: vC()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === FC
           }),
-          children: [(0, rU.jsx)(RU.b, {
-            checked: bU,
-            onChange: UU => {
-              CU(UU.target.checked)
+          children: [(0, UC.jsx)(HC.c, {
+            checked: JC,
+            onChange: CC => {
+              fC(CC.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, rU.jsx)("h1", {
+          }), (0, UC.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: dU("existing" === pU ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: gC("existing" === FC ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === pU && (0, rU.jsx)("div", {
+        }), "existing" === FC && (0, UC.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: dU("worldBuilder:lobbyCodeWarning")
-        }), (0, rU.jsxs)("div", {
+          children: gC("worldBuilder:lobbyCodeWarning")
+        }), (0, UC.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, rU.jsx)(nU.j, {
+          children: [(0, UC.jsx)(MC.q, {
             className: "SaveSchematicButton",
             onClick: () => {
-              TU() && cU(bU, HU, hU)
+              SC() && wC(JC, yC, GC)
             },
-            children: dU("file" === pU ? "general:download" : "general:save")
-          }), (0, rU.jsx)(nU.K, {
+            children: gC("file" === FC ? "general:download" : "general:save")
+          }), (0, UC.jsx)(MC.V, {
             className: "SaveSchematicButton",
-            onClick: XU,
-            children: dU("general:cancel")
+            onClick: cC,
+            children: gC("general:cancel")
           })]
         })]
       })
     }
 
-    function ZU(UU) {
+    function xC(CC) {
       let {
-        ownedSchematics: pU,
-        onChosenDownload: aU,
-        onChosenEdit: EU,
-        onChosenNew: cU,
-        onClose: XU
-      } = UU;
-      AU.NotificationProvider.showCustomPopup({
-        body: UU => (0, rU.jsx)(PU, {
-          ownedSchematics: pU,
-          onChosenDownload: aU,
-          onChosenEdit: EU,
-          onChosenNew: cU,
-          onClose: UU
+        ownedSchematics: FC,
+        onChosenDownload: zC,
+        onChosenEdit: IC,
+        onChosenNew: wC,
+        onClose: cC
+      } = CC;
+      nC.NotificationProvider.showCustomPopup({
+        body: CC => (0, UC.jsx)(OC, {
+          ownedSchematics: FC,
+          onChosenDownload: zC,
+          onChosenEdit: IC,
+          onChosenNew: wC,
+          onClose: CC
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: XU,
+        onClose: cC,
         unlockPointerKey: "schematicSaverPopup"
       })
     }
-    var xU = aU(2056),
-      zU = aU(1628),
-      BU = aU(1484);
+    var ZC = zC(2052),
+      EC = zC(1623),
+      QC = zC(1479);
 
-    function uU(UU) {
+    function DC(CC) {
       let {
-        lobbies: pU,
-        players: aU
-      } = UU;
-      return pU > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : aU > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        lobbies: FC,
+        players: zC
+      } = CC;
+      return FC > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : zC > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
     }
-    async function YU(UU) {
-      var pU;
-      let aU;
+    async function uC(CC) {
+      var FC;
+      let zC;
       try {
-        const pU = await BU.userContextManager.getCurrentUserContext();
-        aU = await xU.e.makeSocialApiRequest("/social/get-custom-game-live-counts", pU, {
-          schematicId: UU
+        const FC = await QC.userContextManager.getCurrentUserContext();
+        zC = await ZC.d.makeSocialApiRequest("/social/get-custom-game-live-counts", FC, {
+          schematicId: CC
         })
-      } catch (XU) {
-        return console.warn("Couldn't count a custom game's players before saving over it", XU), !0
+      } catch (cC) {
+        return console.warn("Couldn't count a custom game's players before saving over it", cC), !0
       }
-      if (!((null === (pU = aU) || void 0 === pU ? void 0 : pU.players) >= 1)) return !0;
-      const EU = uU(aU),
-        cU = (0, KU.s)(zU.f.get().getCurrentLanguageCode(), EU);
-      return !0 === await AU.NotificationProvider.showPromptPopup({
+      if (!((null === (FC = zC) || void 0 === FC ? void 0 : FC.players) >= 1)) return !0;
+      const IC = DC(zC),
+        wC = (0, iC.q)(EC.e.get().getCurrentLanguageCode(), IC);
+      return !0 === await nC.NotificationProvider.showPromptPopup({
         icon: "rocket-launch",
-        title: EU,
+        title: IC,
         textOpts: {
           title: {
-            lobbies: aU.lobbies.toLocaleString(cU),
-            players: aU.players.toLocaleString(cU)
+            lobbies: zC.lobbies.toLocaleString(wC),
+            players: zC.players.toLocaleString(wC)
           }
         },
         confirmText: "general:save",
@@ -966,245 +966,245 @@ export const modules = {
         middleScreenPopupContainerClassName: "GameUpdatePrompt"
       }).getResult()
     }
-    var NU = aU(2760),
-      LU = aU(1577),
-      GU = aU(2485),
-      SU = aU(43503);
-    let iU = null;
+    var qC = zC(2744),
+      dC = zC(1558),
+      hC = zC(2470),
+      TC = zC(43231);
+    let BC = null;
 
-    function jU(UU) {
-      NU.gameBridge.send("sendChatMessage", {
-        KH: `//export ${UU}`,
+    function XC(CC) {
+      qC.gameBridge.send("sendChatMessage", {
+        ty: `//export ${CC}`,
         channelName: null
       })
     }
 
-    function eU(UU, pU) {
-      if ("devDownloadJson" !== UU) QU(UU, pU);
+    function mC(CC, FC) {
+      if ("devDownloadJson" !== CC) LC(CC, FC);
       else {
-        const UU = JSON.stringify(pU.data, null, 2);
-        (0, GU.downloadBlob)(new Blob([UU], {
+        const CC = JSON.stringify(FC.data, null, 2);
+        (0, hC.downloadBlob)(new Blob([CC], {
           type: "application/json"
-        }), pU.filename)
+        }), FC.filename)
       }
     }
 
-    function QU(UU, pU) {
-      const aU = LU.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, dU.b)().websocketUrl);
-      let sU = !1;
-      const hU = async (UU, pU) => {
-        if (sU) return;
-        sU = !0;
+    function LC(CC, FC) {
+      const zC = dC.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, gC.b)().websocketUrl);
+      let kC = !1;
+      const GC = async (CC, FC) => {
+        if (kC) return;
+        kC = !0;
         const {
-          gameNameWithVariation: EU,
-          lobbyName: cU
-        } = (0, dU.b)(), HU = {
-          gameNameWithVariation: EU,
-          lobbyName: cU
+          gameNameWithVariation: IC,
+          lobbyName: wC
+        } = (0, gC.b)(), yC = {
+          gameNameWithVariation: IC,
+          lobbyName: wC
         };
-        return await (0, BU.postJsonWithMetricsCookiesAndJsonResponse)(`${aU}/schematic/${UU}`, XU.r[UU].toBuffer({
-          ...HU,
-          ...pU
+        return await (0, QC.postJsonWithMetricsCookiesAndJsonResponse)(`${zC}/schematic/${CC}`, cC.j[CC].toBuffer({
+          ...yC,
+          ...FC
         }), {
           retries: 1
         })
       };
-      if ("Plugin|WorldBuilder|SaveSchematic" === UU) {
-        let UU = !1;
-        ZU({
-          ownedSchematics: pU,
-          onChosenDownload: (UU, pU) => {
-            hU("download-schematic", {
-              name: UU,
-              includeLobbyCode: pU
-            }).then((pU => {
+      if ("Plugin|WorldBuilder|SaveSchematic" === CC) {
+        let CC = !1;
+        xC({
+          ownedSchematics: FC,
+          onChosenDownload: (CC, FC) => {
+            GC("download-schematic", {
+              name: CC,
+              includeLobbyCode: FC
+            }).then((FC => {
               let {
                 buffer: {
-                  data: aU
+                  data: zC
                 }
-              } = pU;
-              const cU = EU.UA.from(aU);
-              (0, GU.downloadBlob)(new Blob([cU], {
+              } = FC;
+              const wC = IC.jp.from(zC);
+              (0, hC.downloadBlob)(new Blob([wC], {
                 type: "application/octet-stream"
-              }), `${UU}.bloxdschem`)
+              }), `${CC}.bloxdschem`)
             }))
           },
           onClose: () => {
-            if (UU) return;
-            hU("cancel", {})
+            if (CC) return;
+            GC("cancel", {})
           },
-          onChosenEdit: (pU, aU, EU, cU) => {
-            const XU = {
-              schematicId: pU,
-              name: aU,
-              description: EU,
-              includeLobbyCode: cU
+          onChosenEdit: (FC, zC, IC, wC) => {
+            const cC = {
+              schematicId: FC,
+              name: zC,
+              description: IC,
+              includeLobbyCode: wC
             };
-            UU = !0, YU(pU).then((UU => {
-              if (UU) hU("save-to-profile", XU);
+            CC = !0, uC(FC).then((CC => {
+              if (CC) GC("save-to-profile", cC);
               else {
-                hU("cancel", {})
+                GC("cancel", {})
               }
             }))
           },
-          onChosenNew: (UU, pU, aU) => {
-            hU("save-to-profile", {
+          onChosenNew: (CC, FC, zC) => {
+            GC("save-to-profile", {
               schematicId: null,
-              name: UU,
-              description: pU,
-              includeLobbyCode: aU
+              name: CC,
+              description: FC,
+              includeLobbyCode: zC
             })
           }
         })
-      } else if ("Plugin|WorldBuilder|LoadSchematic" === UU) WU({
-        ownedSchematics: pU,
-        onChosenFile: async UU => {
-          const pU = EU.UA.from(await UU.arrayBuffer()),
+      } else if ("Plugin|WorldBuilder|LoadSchematic" === CC) WC({
+        ownedSchematics: FC,
+        onChosenFile: async CC => {
+          const FC = IC.jp.from(await CC.arrayBuffer()),
             {
-              gameNameWithVariation: cU,
-              lobbyName: HU
-            } = (0, dU.b)();
-          await (0, BU.postBinaryWithMetricsCookiesAndCustomResponse)(`${aU}/schematic/upload-schematic`, XU.r["upload-schematic"].toBuffer({
-            gameNameWithVariation: cU,
-            lobbyName: HU,
-            schematic: pU
+              gameNameWithVariation: wC,
+              lobbyName: yC
+            } = (0, gC.b)();
+          await (0, QC.postBinaryWithMetricsCookiesAndCustomResponse)(`${zC}/schematic/upload-schematic`, cC.j["upload-schematic"].toBuffer({
+            gameNameWithVariation: wC,
+            lobbyName: yC,
+            schematic: FC
           }), {
             retries: 1
-          }, BU.HttpPayloadType.json)
+          }, QC.HttpPayloadType.json)
         },
-        onChosenPreset: UU => {
-          hU("load-from-profile", {
-            schematicId: UU
+        onChosenPreset: CC => {
+          GC("load-from-profile", {
+            schematicId: CC
           })
         },
         onClose: () => {
-          hU("cancel", {})
+          GC("cancel", {})
         }
       });
-      else if ("Plugin|WorldBuilder|ListSchematics" === UU)(0, HU.d)({
-        ownedSchematics: Array.isArray(pU) ? pU : pU.schematics,
-        currentWorldSchematicId: Array.isArray(pU) ? null : pU.currentWorldSchematicId,
+      else if ("Plugin|WorldBuilder|ListSchematics" === CC)(0, yC.e)({
+        ownedSchematics: Array.isArray(FC) ? FC : FC.schematics,
+        currentWorldSchematicId: Array.isArray(FC) ? null : FC.currentWorldSchematicId,
         onClose: () => {
-          hU("cancel", {})
+          GC("cancel", {})
         }
       });
-      else if ("Plugin|WorldBuilder|ExportWorld" === UU) {
-        var DU;
-        const UU = null !== (DU = pU.schematic) && void 0 !== DU ? DU : pU;
-        (0, qU.f)({
-          schematic: UU,
-          inSourceWorld: UU.schematicId === pU.currentWorldSchematicId,
-          presetGameCategory: (0, SU.i)(),
+      else if ("Plugin|WorldBuilder|ExportWorld" === CC) {
+        var vC;
+        const CC = null !== (vC = FC.schematic) && void 0 !== vC ? vC : FC;
+        (0, VC.j)({
+          schematic: CC,
+          inSourceWorld: CC.schematicId === FC.currentWorldSchematicId,
+          presetGameCategory: (0, TC.l)(),
           onClose: () => {
-            hU("cancel", {})
+            GC("cancel", {})
           }
         })
-      } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === UU) {
-        var vU;
-        if (!Array.isArray(pU) || "string" !== typeof pU[0] || "string" !== typeof pU[1]) return;
-        const [UU, aU] = pU;
-        if ((null === (vU = iU) || void 0 === vU ? void 0 : vU.token) === aU) return void(null !== iU.answer && jU(iU.answer));
-        const EU = {
-          token: aU,
+      } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === CC) {
+        var pC;
+        if (!Array.isArray(FC) || "string" !== typeof FC[0] || "string" !== typeof FC[1]) return;
+        const [CC, zC] = FC;
+        if ((null === (pC = BC) || void 0 === pC ? void 0 : pC.token) === zC) return void(null !== BC.answer && XC(BC.answer));
+        const IC = {
+          token: zC,
           answer: null
         };
-        iU = EU, YU(UU).then((UU => {
-          EU.answer = `${UU?cU.n:cU.m}${aU}`, jU(EU.answer)
+        BC = IC, uC(CC).then((CC => {
+          IC.answer = `${CC?wC.n:wC.l}${zC}`, XC(IC.answer)
         }))
-      } else console.error(`Unknown plugin message type ${UU}`)
+      } else console.error(`Unknown plugin message type ${CC}`)
     }
   },
-  8923: (UU, pU, aU) => {
-    function EU(UU, pU) {
-      return dU(UU, pU)
+  8963: (CC, FC, zC) => {
+    function IC(CC, FC) {
+      return gC(CC, FC)
     }
 
-    function cU(UU, pU) {
-      return dU(XU(UU), XU(pU))
+    function wC(CC, FC) {
+      return gC(cC(CC), cC(FC))
     }
 
-    function XU(UU) {
-      var pU, aU, EU, cU, XU;
+    function cC(CC) {
+      var FC, zC, IC, wC, cC;
       return {
-        textureOverrides: null !== (pU = UU.textureOverrides) && void 0 !== pU ? pU : {},
-        modelOverrides: null !== (aU = UU.modelOverrides) && void 0 !== aU ? aU : {},
-        skyBoxes: null !== (EU = UU.skyBoxes) && void 0 !== EU ? EU : {},
-        customCss: null !== (cU = UU.customCss) && void 0 !== cU ? cU : {
+        textureOverrides: null !== (FC = CC.textureOverrides) && void 0 !== FC ? FC : {},
+        modelOverrides: null !== (zC = CC.modelOverrides) && void 0 !== zC ? zC : {},
+        skyBoxes: null !== (IC = CC.skyBoxes) && void 0 !== IC ? IC : {},
+        customCss: null !== (wC = CC.customCss) && void 0 !== wC ? wC : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (XU = UU.animations) && void 0 !== XU ? XU : {}
+        animations: null !== (cC = CC.animations) && void 0 !== cC ? cC : {}
       }
     }
 
-    function dU(UU, pU) {
-      if (UU === pU) return !0;
-      if ("object" !== typeof UU || "object" !== typeof pU || null === UU || null === pU || Array.isArray(UU) !== Array.isArray(pU)) return !1;
-      const aU = UU,
-        EU = pU,
-        cU = Object.keys(aU);
-      return cU.length === Object.keys(EU).length && cU.every((UU => Object.prototype.hasOwnProperty.call(EU, UU) && dU(aU[UU], EU[UU])))
+    function gC(CC, FC) {
+      if (CC === FC) return !0;
+      if ("object" !== typeof CC || "object" !== typeof FC || null === CC || null === FC || Array.isArray(CC) !== Array.isArray(FC)) return !1;
+      const zC = CC,
+        IC = FC,
+        wC = Object.keys(zC);
+      return wC.length === Object.keys(IC).length && wC.every((CC => Object.prototype.hasOwnProperty.call(IC, CC) && gC(zC[CC], IC[CC])))
     }
-    aU.d(pU, {
-      d: () => cU,
-      g: () => EU
+    zC.d(FC, {
+      c: () => wC,
+      e: () => IC
     })
   },
-  8919: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => dU,
-      f: () => HU
+  8961: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => gC,
+      f: () => yC
     });
-    var EU = aU(3255),
-      cU = aU(8923);
-    let XU = null;
+    var IC = zC(3244),
+      wC = zC(8963);
+    let cC = null;
 
-    function dU(UU) {
-      XU = {
-        pack: UU.metaData.id === EU.e ? null : UU
+    function gC(CC) {
+      cC = {
+        pack: CC.metaData.id === IC.d ? null : CC
       }
     }
 
-    function HU(UU) {
-      return !(null === XU || !(0, cU.g)(XU.pack, UU)) && (XU = null, !0)
+    function yC(CC) {
+      return !(null === cC || !(0, wC.e)(cC.pack, CC)) && (cC = null, !0)
     }
   },
-  8806: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => KU,
-      D: () => XU,
-      F: () => HU,
-      G: () => hU,
-      e: () => dU,
-      h: () => cU,
-      i: () => vU,
-      m: () => AU,
-      p: () => VU,
-      t: () => sU,
-      w: () => EU,
-      x: () => nU,
-      z: () => MU
+  8861: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      c: () => wC,
+      d: () => pC,
+      h: () => nC,
+      i: () => tC,
+      j: () => kC,
+      k: () => IC,
+      m: () => MC,
+      n: () => NC,
+      o: () => iC,
+      s: () => cC,
+      t: () => yC,
+      v: () => GC
     });
-    const EU = ["public", "unlisted", "private"],
-      cU = {
+    const IC = ["public", "unlisted", "private"],
+      wC = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      XU = 20,
-      dU = {
+      cC = 20,
+      gC = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      HU = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      sU = ["default", "customSchematic"],
-      hU = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      DU = ["survival", "peaceful", "creative"],
-      vU = ["default", "flat", "twoDimensions", "skyGrid"],
-      AU = ["dayNight", "fallDamage", "survivalGuns"],
-      nU = {
+      yC = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      kC = ["default", "customSchematic"],
+      GC = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      vC = ["survival", "peaceful", "creative"],
+      pC = ["default", "flat", "twoDimensions", "skyGrid"],
+      nC = ["dayNight", "fallDamage", "survivalGuns"],
+      MC = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1214,15 +1214,15 @@ export const modules = {
         }
       };
 
-    function MU(UU) {
-      return DU.includes(UU)
+    function NC(CC) {
+      return vC.includes(CC)
     }
 
-    function KU(UU) {
-      return vU.includes(UU)
+    function iC(CC) {
+      return pC.includes(CC)
     }
-    const VU = ["global", "perLobby", "none"]
+    const tC = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

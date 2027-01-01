@@ -1,45 +1,45 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  66650: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => XU
+  65978: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => cC
     });
-    var EU = aU(66659),
-      cU = aU(66668);
-    const XU = function(UU, pU, aU) {
-      let XU;
-      const dU = new cU.b({
+    var IC = zC(65987),
+      wC = zC(65991);
+    const cC = function(CC, FC, zC) {
+      let cC;
+      const gC = new wC.e({
           wallet: !0,
           mapImageDir: "bedwars",
-          boardTitleKey: `mode_${null!==aU&&void 0!==aU?aU:"4v4v4v4"}`,
+          boardTitleKey: `mode_${null!==zC&&void 0!==zC?zC:"4v4v4v4"}`,
           noTierLossKey: "nothingLost",
           matchEvents: !1
         }),
-        HU = (UU, pU) => {
-          if (!pU || "Mesh" !== XU.getEntityType(pU)) return;
-          const aU = XU.getEntityName(pU);
-          "Upgrades" === aU ? XU.openShop(UU, !1, "Upgrades") : "Items" === aU && XU.openShop(UU, !1, "Recommended")
+        yC = (CC, FC) => {
+          if (!FC || "Mesh" !== cC.getEntityType(FC)) return;
+          const zC = cC.getEntityName(FC);
+          "Upgrades" === zC ? cC.openShop(CC, !1, "Upgrades") : "Items" === zC && cC.openShop(CC, !1, "Recommended")
         };
       return {
         plugins: {
-          placeAgainstBeds: (0, EU.d)()
+          placeAgainstBeds: (0, IC.b)()
         },
-        onCreate: UU => {
-          XU = UU, dU.open(XU)
+        onCreate: CC => {
+          cC = CC, gC.open(cC)
         },
         onClose: () => {
-          dU.close()
+          gC.close()
         },
-        onReceivedMessageFromServer: (UU, pU) => {
-          dU.bA(UU, pU)
+        onReceivedMessageFromServer: (CC, FC) => {
+          gC.Mn(CC, FC)
         },
-        onPlayerAltAction: (UU, pU, aU, EU, cU, XU) => {
-          HU(UU, XU)
+        onPlayerAltAction: (CC, FC, zC, IC, wC, cC) => {
+          yC(CC, cC)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,19 +1,19 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  10713: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => XU,
-      d: () => EU,
-      h: () => cU,
-      l: () => AU,
-      n: () => vU,
-      q: () => dU,
-      r: () => hU,
-      s: () => sU
+  10798: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => cC,
+      c: () => IC,
+      d: () => wC,
+      h: () => nC,
+      i: () => pC,
+      m: () => gC,
+      p: () => GC,
+      t: () => kC
     });
-    const EU = ["nx", "px", "ny", "py", "nz", "pz"],
-      cU = 56 == aU.j ? [
+    const IC = ["nx", "px", "ny", "py", "nz", "pz"],
+      wC = 56 == zC.j ? [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -21,305 +21,305 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ] : null,
-      XU = 63;
+      cC = 63;
 
-    function dU(UU) {
-      return 1 ^ UU
+    function gC(CC) {
+      return 1 ^ CC
     }
 
-    function HU(UU) {
-      return `${UU}|meta|single`
+    function yC(CC) {
+      return `${CC}|meta|single`
     }
 
-    function sU(UU, pU) {
-      return !0 === pU[UU].connectedTexture && HU(UU) in pU
+    function kC(CC, FC) {
+      return !0 === FC[CC].connectedTexture && yC(CC) in FC
     }
 
-    function hU(UU, pU) {
-      if (pU === XU) return UU;
-      if (0 === pU) return HU(UU);
-      return `${UU}|meta|conn|${EU.filter(((UU,aU)=>pU>>aU&1)).join("_")}`
+    function GC(CC, FC) {
+      if (FC === cC) return CC;
+      if (0 === FC) return yC(CC);
+      return `${CC}|meta|conn|${IC.filter(((CC,zC)=>FC>>zC&1)).join("_")}`
     }
 
-    function DU(UU) {
-      const pU = {
-        ...UU
+    function vC(CC) {
+      const FC = {
+        ...CC
       };
-      return delete pU.connectedTexture, pU
+      return delete FC.connectedTexture, FC
     }
 
-    function vU(UU) {
-      const pU = {};
-      for (const [aU, EU] of Object.entries(UU)) pU[HU(aU)] = DU(EU);
-      return pU
+    function pC(CC) {
+      const FC = {};
+      for (const [zC, IC] of Object.entries(CC)) FC[yC(zC)] = vC(IC);
+      return FC
     }
 
-    function AU(UU) {
-      const pU = {};
-      for (const [aU, EU] of Object.entries(UU))
-        for (let UU = 1; UU < XU; UU++) pU[hU(aU, UU)] = DU(EU);
-      return pU
+    function nC(CC) {
+      const FC = {};
+      for (const [zC, IC] of Object.entries(CC))
+        for (let CC = 1; CC < cC; CC++) FC[GC(zC, CC)] = vC(IC);
+      return FC
     }
   },
-  10720: (UU, pU, aU) => {
-    aU.d(pU, {
-      $: () => qU,
-      A: () => tU,
-      E: () => jU,
-      H: () => nU,
-      I: () => MU,
-      M: () => fU,
-      Q: () => VU,
-      T: () => RU,
-      U: () => WU,
-      W: () => TU,
-      Y: () => xU,
-      Z: () => rU,
-      _: () => bU,
-      b: () => hU,
-      db: () => lU,
-      e: () => XU,
-      eb: () => HU,
-      f: () => dU,
-      gb: () => zU,
-      i: () => vU,
-      l: () => sU,
-      p: () => DU,
-      s: () => NU,
-      v: () => QU,
-      x: () => iU
+  10805: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => XC,
+      B: () => MC,
+      F: () => NC,
+      H: () => PC,
+      I: () => tC,
+      M: () => HC,
+      P: () => WC,
+      T: () => SC,
+      U: () => ZC,
+      V: () => UC,
+      X: () => JC,
+      _: () => VC,
+      ab: () => aC,
+      cb: () => yC,
+      d: () => GC,
+      e: () => cC,
+      gb: () => EC,
+      h: () => gC,
+      i: () => pC,
+      m: () => kC,
+      o: () => vC,
+      s: () => qC,
+      t: () => LC,
+      u: () => BC,
+      x: () => lC
     });
-    var EU = aU(153),
-      cU = aU(10713);
-    const XU = 1,
-      dU = 2;
+    var IC = zC(169),
+      wC = zC(10798);
+    const cC = 1,
+      gC = 2;
 
-    function HU(UU) {
-      return UU === XU ? dU : XU
+    function yC(CC) {
+      return CC === cC ? gC : cC
     }
-    const sU = 3,
-      hU = 51,
-      DU = 12,
-      vU = [17, 33, 18, 34, 19, 35, 49, 50, 51];
+    const kC = 3,
+      GC = 51,
+      vC = 12,
+      pC = [17, 33, 18, 34, 19, 35, 49, 50, 51];
 
-    function AU(UU) {
-      return UU === dU ? 3 : 48
-    }
-
-    function nU(UU, pU) {
-      return UU === sU ? pU & hU : AU(UU)
+    function nC(CC) {
+      return CC === gC ? 3 : 48
     }
 
-    function MU(UU) {
-      const pU = 3 === (3 & UU);
-      return pU === (48 === (48 & UU)) ? void 0 : pU ? dU : XU
+    function MC(CC, FC) {
+      return CC === kC ? FC & GC : nC(CC)
     }
 
-    function KU(UU, pU) {
-      const aU = 1 === pU || 16 === pU;
-      return UU === XU ? aU ? 32 : 16 : aU ? 1 : 2
+    function NC(CC) {
+      const FC = 3 === (3 & CC);
+      return FC === (48 === (48 & CC)) ? void 0 : FC ? gC : cC
     }
 
-    function VU(UU) {
-      return 1 === (3 & UU) === (16 === (48 & UU)) ? dU : XU
+    function iC(CC, FC) {
+      const zC = 1 === FC || 16 === FC;
+      return CC === cC ? zC ? 32 : 16 : zC ? 1 : 2
     }
 
-    function bU(UU) {
-      const pU = 3 & UU,
-        aU = 48 & UU;
-      return (1 === pU || 2 === pU) && (16 === aU || 32 === aU)
-    }
-    const CU = vU.filter(bU);
-
-    function rU(UU, pU) {
-      return bU(UU) && pU !== VU(UU)
+    function tC(CC) {
+      return 1 === (3 & CC) === (16 === (48 & CC)) ? gC : cC
     }
 
-    function TU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const cU = pU & hU,
-        HU = bU(aU),
-        DU = UU => ({
-          kind: UU,
-          arms: AU(UU)
+    function JC(CC) {
+      const FC = 3 & CC,
+        zC = 48 & CC;
+      return (1 === FC || 2 === FC) && (16 === zC || 32 === zC)
+    }
+    const fC = pC.filter(JC);
+
+    function UC(CC, FC) {
+      return JC(CC) && FC !== tC(CC)
+    }
+
+    function SC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const wC = FC & GC,
+        yC = JC(zC),
+        vC = CC => ({
+          kind: CC,
+          arms: nC(CC)
         }),
-        vU = pU => bU(pU) ? {
-          kind: sU,
-          arms: pU,
-          sheet: null !== UU && void 0 !== UU ? UU : VU(pU)
+        pC = FC => JC(FC) ? {
+          kind: kC,
+          arms: FC,
+          sheet: null !== CC && void 0 !== CC ? CC : tC(FC)
         } : {
-          kind: sU,
-          arms: pU
+          kind: kC,
+          arms: FC
         };
-      if (0 === cU) return DU(null !== UU && void 0 !== UU ? UU : dU);
-      if (HU && 0 === (cU & ~aU) && 0 === (aU & ~cU & EU)) return vU(aU);
-      if (0 !== (3 & cU) && 0 !== (48 & cU)) return vU(cU);
-      const nU = 0 === (48 & cU) ? dU : XU;
-      return HU || void 0 === UU || UU === nU || cU === AU(nU) || 0 !== (KU(UU, cU) & EU) ? DU(nU) : vU(KU(UU, cU) | cU)
+      if (0 === wC) return vC(null !== CC && void 0 !== CC ? CC : gC);
+      if (yC && 0 === (wC & ~zC) && 0 === (zC & ~wC & IC)) return pC(zC);
+      if (0 !== (3 & wC) && 0 !== (48 & wC)) return pC(wC);
+      const MC = 0 === (48 & wC) ? gC : cC;
+      return yC || void 0 === CC || CC === MC || wC === nC(MC) || 0 !== (iC(CC, wC) & IC) ? vC(MC) : pC(iC(CC, wC) | wC)
     }
 
-    function fU(UU) {
-      return UU === dU ? 15 : UU === XU ? 60 : 12
+    function PC(CC) {
+      return CC === gC ? 15 : CC === cC ? 60 : 12
     }
 
-    function WU(UU) {
-      return `${UU} Pane`
+    function WC(CC) {
+      return `${CC} Pane`
     }
 
-    function qU(UU) {
-      return /^Patterned .+ Glass$/.test(UU)
+    function VC(CC) {
+      return /^Patterned .+ Glass$/.test(CC)
     }
 
-    function lU(UU) {
-      return /^Patterned .+ Glass Pane(\||$)/.test(UU)
+    function aC(CC) {
+      return /^Patterned .+ Glass Pane(\||$)/.test(CC)
     }
 
-    function RU(UU) {
-      const pU = UU === dU ? 0 : 2;
+    function HC(CC) {
+      const FC = CC === gC ? 0 : 2;
       return Array.from({
         length: 16
-      }, ((UU, aU) => aU << pU))
+      }, ((CC, zC) => zC << FC))
     }
 
-    function FU(UU) {
-      const pU = cU.d.filter(((pU, aU) => UU >> aU & 1));
-      return 0 === pU.length ? "none" : pU.join("_")
+    function RC(CC) {
+      const FC = wC.c.filter(((FC, zC) => CC >> zC & 1));
+      return 0 === FC.length ? "none" : FC.join("_")
     }
 
-    function PU(UU) {
-      return UU === dU ? "z" : "x"
+    function OC(CC) {
+      return CC === gC ? "z" : "x"
     }
 
-    function IU(UU, pU, aU) {
-      const EU = `${UU}|meta|arms|${FU(pU)}`;
-      return void 0 !== aU && rU(pU, aU) ? `${EU}|${PU(aU)}` : EU
+    function bC(CC, FC, zC) {
+      const IC = `${CC}|meta|arms|${RC(FC)}`;
+      return void 0 !== zC && UC(FC, zC) ? `${IC}|${OC(zC)}` : IC
     }
 
-    function ZU(UU) {
-      return 0 === (-64 & UU) && vU.includes(UU & hU)
+    function xC(CC) {
+      return 0 === (-64 & CC) && pC.includes(CC & GC)
     }
 
-    function xU(UU, pU, aU, EU) {
-      if (pU === sU) {
-        if (!ZU(aU)) throw new Error(`Glass pane joins ${aU} are no corner`);
-        return IU(UU, aU, EU)
+    function ZC(CC, FC, zC, IC) {
+      if (FC === kC) {
+        if (!xC(zC)) throw new Error(`Glass pane joins ${zC} are no corner`);
+        return bC(CC, zC, IC)
       }
-      const cU = fU(pU);
-      if (0 !== (aU & ~cU)) throw new Error(`Glass pane joins ${aU} leave its plane`);
-      return pU === dU && aU === cU ? UU : `${UU}|meta|${PU(pU)}|${FU(aU)}`
+      const wC = PC(FC);
+      if (0 !== (zC & ~wC)) throw new Error(`Glass pane joins ${zC} leave its plane`);
+      return FC === gC && zC === wC ? CC : `${CC}|meta|${OC(FC)}|${RC(zC)}`
     }
 
-    function zU(UU, pU) {
-      return pU === dU ? UU : `${UU}|meta|x`
+    function EC(CC, FC) {
+      return FC === gC ? CC : `${CC}|meta|x`
     }
-    const BU = {
-      [dU]: [0, 0, 7 / 16, 1, 1, 9 / 16],
-      [XU]: [7 / 16, 0, 0, 9 / 16, 1, 1]
+    const QC = {
+      [gC]: [0, 0, 7 / 16, 1, 1, 9 / 16],
+      [cC]: [7 / 16, 0, 0, 9 / 16, 1, 1]
     };
 
-    function uU(UU) {
-      const pU = (UU, pU) => [UU ? 0 : 7 / 16, pU ? 1 : 9 / 16],
-        [aU, EU] = pU(0 !== (1 & UU), 0 !== (2 & UU)),
-        [cU, XU] = pU(0 !== (16 & UU), 0 !== (32 & UU));
-      return [aU, 0, 7 / 16, EU, 1, 9 / 16, 7 / 16, 0, cU, 9 / 16, 1, XU]
+    function DC(CC) {
+      const FC = (CC, FC) => [CC ? 0 : 7 / 16, FC ? 1 : 9 / 16],
+        [zC, IC] = FC(0 !== (1 & CC), 0 !== (2 & CC)),
+        [wC, cC] = FC(0 !== (16 & CC), 0 !== (32 & CC));
+      return [zC, 0, 7 / 16, IC, 1, 9 / 16, 7 / 16, 0, wC, 9 / 16, 1, cC]
     }
-    const YU = new Map(vU.map((UU => [UU, uU(UU)]))),
-      NU = [0, 4, 8, 12];
+    const uC = new Map(pC.map((CC => [CC, DC(CC)]))),
+      qC = [0, 4, 8, 12];
 
-    function LU(UU) {
-      if ("string" !== typeof UU.textureInfo) throw new Error("A glass pane's glass needs one texture");
-      return `${UU.textureInfo}_pane`
+    function dC(CC) {
+      if ("string" !== typeof CC.textureInfo) throw new Error("A glass pane's glass needs one texture");
+      return `${CC.textureInfo}_pane`
     }
-    const GU = new WeakMap;
+    const hC = new WeakMap;
 
-    function SU(UU, pU) {
-      const aU = GU.get(pU);
-      if (void 0 !== aU) return aU;
-      const cU = {
+    function TC(CC, FC) {
+      const zC = hC.get(FC);
+      if (void 0 !== zC) return zC;
+      const wC = {
         displayName: {
-          translationKey: `item:${(0,EU.Ed)(UU)}`
+          translationKey: `item:${(0,IC.jd)(CC)}`
         },
-        ttb: pU.ttb,
-        textureInfo: pU.textureInfo,
-        itemTexture: LU(pU),
+        ttb: FC.ttb,
+        textureInfo: FC.textureInfo,
+        itemTexture: dC(FC),
         transTex: !0,
-        harvestType: pU.harvestType,
-        soundType: pU.soundType,
+        harvestType: FC.harvestType,
+        soundType: FC.soundType,
         twoDBlockItem: !0,
         heldItemScale: .5
       };
-      return GU.set(pU, cU), cU
+      return hC.set(FC, wC), wC
     }
 
-    function iU(UU) {
-      const pU = {};
-      for (const [aU, EU] of Object.entries(UU)) {
-        const UU = WU(aU),
-          cU = SU(UU, EU);
-        pU[UU] = {
-          ...cU,
-          lN: BU[dU]
+    function BC(CC) {
+      const FC = {};
+      for (const [zC, IC] of Object.entries(CC)) {
+        const CC = WC(zC),
+          wC = TC(CC, IC);
+        FC[CC] = {
+          ...wC,
+          CB: QC[gC]
         };
-        for (const aU of [dU, XU])
-          for (const EU of RU(aU)) {
-            const XU = xU(UU, aU, EU);
-            XU !== UU && (pU[XU] = {
-              ...cU,
-              lN: BU[aU]
+        for (const zC of [gC, cC])
+          for (const IC of HC(zC)) {
+            const cC = ZC(CC, zC, IC);
+            cC !== CC && (FC[cC] = {
+              ...wC,
+              CB: QC[zC]
             })
           }
       }
-      return pU
+      return FC
     }
 
-    function jU(UU) {
-      const pU = {};
-      for (const [aU, EU] of Object.entries(UU)) {
-        const UU = WU(aU),
-          cU = SU(UU, EU);
-        pU[UU] = {
-          ...cU,
-          lN: BU[dU]
-        }, pU[zU(UU, XU)] = {
-          ...cU,
-          lN: BU[XU]
+    function XC(CC) {
+      const FC = {};
+      for (const [zC, IC] of Object.entries(CC)) {
+        const CC = WC(zC),
+          wC = TC(CC, IC);
+        FC[CC] = {
+          ...wC,
+          CB: QC[gC]
+        }, FC[EC(CC, cC)] = {
+          ...wC,
+          CB: QC[cC]
         }
       }
-      return pU
+      return FC
     }
 
-    function eU(UU, pU, aU) {
-      const EU = {};
-      for (const [cU, XU] of Object.entries(UU)) {
-        const UU = WU(cU),
-          dU = SU(UU, XU);
-        for (const XU of pU)
-          for (const pU of qU(cU) ? [0] : NU) {
-            EU[xU(UU, sU, XU | pU, null === aU || void 0 === aU ? void 0 : aU(XU))] = {
-              ...dU,
-              lN: YU.get(XU)
+    function mC(CC, FC, zC) {
+      const IC = {};
+      for (const [wC, cC] of Object.entries(CC)) {
+        const CC = WC(wC),
+          gC = TC(CC, cC);
+        for (const cC of FC)
+          for (const FC of VC(wC) ? [0] : qC) {
+            IC[ZC(CC, kC, cC | FC, null === zC || void 0 === zC ? void 0 : zC(cC))] = {
+              ...gC,
+              CB: uC.get(cC)
             }
           }
       }
-      return EU
+      return IC
     }
 
-    function QU(UU, pU) {
+    function LC(CC, FC) {
       return {
-        ...eU(UU, vU),
-        ...eU(pU, vU)
+        ...mC(CC, pC),
+        ...mC(FC, pC)
       }
     }
 
-    function tU(UU, pU) {
-      const aU = UU => HU(VU(UU));
+    function lC(CC, FC) {
+      const zC = CC => yC(tC(CC));
       return {
-        ...eU(UU, CU, aU),
-        ...eU(pU, CU, aU)
+        ...mC(CC, fC, zC),
+        ...mC(FC, fC, zC)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

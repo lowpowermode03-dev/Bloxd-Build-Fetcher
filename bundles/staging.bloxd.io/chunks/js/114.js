@@ -1,38 +1,38 @@
 export const id = 114;
 export const ids = [114, 299];
 export const modules = {
-  42670: (UU, pU, aU) => {
-    function EU(UU) {
-      return "CubeBlock" === UU || "SlabBlock" === UU || "StairsBlock" === UU
+  42432: (CC, FC, zC) => {
+    function IC(CC) {
+      return "CubeBlock" === CC || "SlabBlock" === CC || "StairsBlock" === CC
     }
 
-    function cU(UU) {
-      return EU(UU) || "TwoDBlock" === UU
+    function wC(CC) {
+      return IC(CC) || "TwoDBlock" === CC
     }
-    aU.d(pU, {
-      c: () => EU,
-      e: () => cU
+    zC.d(FC, {
+      b: () => IC,
+      d: () => wC
     })
   },
-  8565: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => HU,
-      e: () => sU,
-      h: () => nU,
-      k: () => dU,
-      n: () => MU,
-      q: () => KU
+  8587: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC,
+      e: () => kC,
+      g: () => MC,
+      k: () => gC,
+      n: () => NC,
+      o: () => iC
     });
-    var EU = aU(1846),
-      cU = aU(8573);
-    const XU = "skyblock_hub";
+    var IC = zC(1817),
+      wC = zC(8589);
+    const cC = "skyblock_hub";
 
-    function dU() {
-      var UU;
-      const pU = (0, EU.b)();
-      return pU.gameNameWithVariation !== XU || null === pU.websocketUrl ? null : `${pU.websocketUrl} ${null!==(UU=pU.lobbyName)&&void 0!==UU?UU:""}`
+    function gC() {
+      var CC;
+      const FC = (0, IC.b)();
+      return FC.gameNameWithVariation !== cC || null === FC.websocketUrl ? null : `${FC.websocketUrl} ${null!==(CC=FC.lobbyName)&&void 0!==CC?CC:""}`
     }
-    const HU = new Map([
+    const yC = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -40,34 +40,34 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      sU = "other",
-      hU = new Map;
-    let DU = null,
-      vU = new Map;
+      kC = "other",
+      GC = new Map;
+    let vC = null,
+      pC = new Map;
 
-    function AU(UU) {
-      var pU;
-      const aU = null === (pU = (0, cU.l)(UU, null)) || void 0 === pU ? void 0 : pU.leaderboard;
-      return "string" === typeof aU ? aU : ""
+    function nC(CC) {
+      var FC;
+      const zC = null === (FC = (0, wC.m)(CC, null)) || void 0 === FC ? void 0 : FC.leaderboard;
+      return "string" === typeof zC ? zC : ""
     }
 
-    function nU() {
-      hU.clear(), DU = null
+    function MC() {
+      GC.clear(), vC = null
     }
 
-    function MU(UU, pU, aU, EU) {
-      var XU, nU;
-      const MU = dU();
-      if (null === MU) return;
-      MU !== DU && (hU.clear(), DU = MU);
-      const KU = (0, cU.l)(UU, {}),
-        VU = "string" === typeof KU.opts ? KU.opts : null,
-        bU = "string" === typeof KU.top ? KU.top : null,
-        CU = JSON.stringify(null !== (XU = KU.around) && void 0 !== XU ? XU : null),
-        rU = AU(VU),
-        TU = null !== (nU = HU.get(rU)) && void 0 !== nU ? nU : sU;
-      let fU = vU.get(TU);
-      void 0 === fU && (fU = {
+    function NC(CC, FC, zC, IC) {
+      var cC, MC;
+      const NC = gC();
+      if (null === NC) return;
+      NC !== vC && (GC.clear(), vC = NC);
+      const iC = (0, wC.m)(CC, {}),
+        tC = "string" === typeof iC.opts ? iC.opts : null,
+        JC = "string" === typeof iC.top ? iC.top : null,
+        fC = JSON.stringify(null !== (cC = iC.around) && void 0 !== cC ? cC : null),
+        UC = nC(tC),
+        SC = null !== (MC = yC.get(UC)) && void 0 !== MC ? MC : kC;
+      let PC = pC.get(SC);
+      void 0 === PC && (PC = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -76,332 +76,332 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, vU.set(TU, fU)), fU.rasters++, fU.pixels += pU * aU, fU.ms += EU;
-      const WU = hU.get(rU);
-      void 0 === WU ? fU.first++ : WU.text === UU ? fU.same++ : WU.top !== bU ? fU.top++ : WU.around !== CU ? fU.around++ : fU.opts++, hU.set(rU, {
-        text: UU,
-        top: bU,
-        around: CU
+      }, pC.set(SC, PC)), PC.rasters++, PC.pixels += FC * zC, PC.ms += IC;
+      const WC = GC.get(UC);
+      void 0 === WC ? PC.first++ : WC.text === CC ? PC.same++ : WC.top !== JC ? PC.top++ : WC.around !== fC ? PC.around++ : PC.opts++, GC.set(UC, {
+        text: CC,
+        top: JC,
+        around: fC
       })
     }
 
-    function KU() {
-      const UU = vU;
-      return vU = new Map, UU
+    function iC() {
+      const CC = pC;
+      return pC = new Map, CC
     }
   },
-  42673: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => hU,
-      g: () => sU
+  42436: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => GC,
+      c: () => kC
     });
-    var EU = aU(7096),
-      cU = aU(7104);
-    let XU = null,
-      dU = null;
+    var IC = zC(7106),
+      wC = zC(7109);
+    let cC = null,
+      gC = null;
 
-    function HU(UU) {
-      const pU = UU.startsWith(cU.o),
-        aU = UU.startsWith(cU.q),
-        [EU, XU = EU, dU = EU] = (pU ? UU.slice(cU.o.length) : aU ? UU.slice(cU.q.length) : UU).split(cU.l);
+    function yC(CC) {
+      const FC = CC.startsWith(wC.l),
+        zC = CC.startsWith(wC.o),
+        [IC, cC = IC, gC = IC] = (FC ? CC.slice(wC.l.length) : zC ? CC.slice(wC.o.length) : CC).split(wC.i);
       return {
-        top: EU,
-        left: XU,
-        right: dU,
-        half: pU,
-        pane: aU
+        top: IC,
+        left: cC,
+        right: gC,
+        half: FC,
+        pane: zC
       }
     }
 
-    function sU() {
-      return dU ??= aU.e(0).then((() => aU(45597))).then((UU => {
+    function kC() {
+      return gC ??= zC.e(0).then((() => zC(45340))).then((CC => {
         let {
-          BLOCK_FACE_RUNS: pU,
-          BLOCK_FACES: aU,
-          MAX_FACE_ITEM_ID: EU
-        } = UU;
-        XU = {
-          codes: (0, cU.H)(pU, EU + 1),
-          pool: aU.split(cU.y).map(HU)
+          BLOCK_FACE_RUNS: FC,
+          BLOCK_FACES: zC,
+          MAX_FACE_ITEM_ID: IC
+        } = CC;
+        cC = {
+          codes: (0, wC.I)(FC, IC + 1),
+          pool: zC.split(wC.z).map(yC)
         }
-      }), (UU => {
-        throw dU = null, UU
-      })), dU
+      }), (CC => {
+        throw gC = null, CC
+      })), gC
     }
 
-    function hU(UU) {
-      const pU = null === XU ? void 0 : (0, EU.e)(UU),
-        aU = void 0 === pU ? 0 : XU.codes[pU];
-      return 0 === aU ? void 0 : XU.pool[aU - 1]
+    function GC(CC) {
+      const FC = null === cC ? void 0 : (0, IC.e)(CC),
+        zC = void 0 === FC ? 0 : cC.codes[FC];
+      return 0 === zC ? void 0 : cC.pool[zC - 1]
     }
   },
-  42707: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU,
-      h: () => HU
+  42468: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => kC,
+      e: () => yC
     });
-    var EU = aU(7104);
-    let cU = null,
-      XU = null;
+    var IC = zC(7109);
+    let wC = null,
+      cC = null;
 
-    function dU(UU, pU, aU) {
-      const cU = new Set,
-        XU = (0, EU.D)(pU);
-      let dU = 0;
-      for (const [EU, HU] of UU.entries()) EU === XU[dU] ? dU++ : cU.add(HU);
-      if ("" !== aU)
-        for (const HU of aU.split(EU.y)) cU.add(HU);
-      return cU
+    function gC(CC, FC, zC) {
+      const wC = new Set,
+        cC = (0, IC.H)(FC);
+      let gC = 0;
+      for (const [IC, yC] of CC.entries()) IC === cC[gC] ? gC++ : wC.add(yC);
+      if ("" !== zC)
+        for (const yC of zC.split(IC.z)) wC.add(yC);
+      return wC
     }
 
-    function HU() {
-      return XU ??= aU.e(312).then((() => aU(42538))).then((UU => {
+    function yC() {
+      return cC ??= zC.e(312).then((() => zC(42299))).then((CC => {
         let {
-          ITEM_SPRITES: pU,
-          ITEM_SPRITES_WITHOUT_FILE: aU,
-          ITEM_FILES_WITHOUT_SPRITE: XU
-        } = UU;
-        cU = dU(pU.split(EU.y), aU, XU)
-      }), (UU => {
-        throw XU = null, UU
-      })), XU
+          ITEM_SPRITES: FC,
+          ITEM_SPRITES_WITHOUT_FILE: zC,
+          ITEM_FILES_WITHOUT_SPRITE: cC
+        } = CC;
+        wC = gC(FC.split(IC.z), zC, cC)
+      }), (CC => {
+        throw cC = null, CC
+      })), cC
     }
 
-    function sU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = cU) || void 0 === aU ? void 0 : aU.has(UU)) && void 0 !== pU && pU
+    function kC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = wC) || void 0 === zC ? void 0 : zC.has(CC)) && void 0 !== FC && FC
     }
   },
-  8573: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => KU,
-      g: () => MU,
-      h: () => AU,
-      l: () => DU,
-      m: () => vU
+  8589: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => iC,
+      f: () => NC,
+      j: () => nC,
+      m: () => vC,
+      o: () => pC
     });
-    var EU = aU(4816),
-      cU = aU(153);
-    const XU = 1024,
-      dU = 1536,
-      HU = 2 * EU.j + 1,
-      sU = new Intl.NumberFormat("en", {
+    var IC = zC(4830),
+      wC = zC(169);
+    const cC = 1024,
+      gC = 1536,
+      yC = 2 * IC.i + 1,
+      kC = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      hU = 1.5;
+      GC = 1.5;
 
-    function DU(UU, pU, aU) {
-      if ("string" !== typeof UU) return pU;
+    function vC(CC, FC, zC) {
+      if ("string" !== typeof CC) return FC;
       try {
-        const aU = JSON.parse(UU);
-        return aU && "object" === typeof aU ? aU : pU
-      } catch (EU) {
-        return void 0 !== aU && console.error(`Couldn't parse ${aU}`, EU), pU
+        const zC = JSON.parse(CC);
+        return zC && "object" === typeof zC ? zC : FC
+      } catch (IC) {
+        return void 0 !== zC && console.error(`Couldn't parse ${zC}`, IC), FC
       }
     }
 
-    function vU(UU) {
-      return DU(UU, null, "a leaderboard's rows")
+    function pC(CC) {
+      return vC(CC, null, "a leaderboard's rows")
     }
 
-    function AU(UU, pU) {
-      var aU, EU;
-      return null !== pU && void 0 !== pU ? pU : {
-        status: null !== (aU = UU.status) && void 0 !== aU ? aU : "loading",
-        entries: null !== (EU = UU.entries) && void 0 !== EU ? EU : []
+    function nC(CC, FC) {
+      var zC, IC;
+      return null !== FC && void 0 !== FC ? FC : {
+        status: null !== (zC = CC.status) && void 0 !== zC ? zC : "loading",
+        entries: null !== (IC = CC.entries) && void 0 !== IC ? IC : []
       }
     }
 
-    function nU(UU, pU) {
-      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? UU : pU
+    function MC(CC, FC) {
+      return "number" === typeof CC && Number.isFinite(CC) && CC > 0 ? CC : FC
     }
 
-    function MU(UU, pU) {
-      const aU = nU(UU.size, 1);
-      let EU = nU(UU.width, nU(2.5 * aU, 2.5)),
-        cU = nU(UU.height, nU(3.75 * aU, 3.75));
-      Number.isFinite(XU * cU / EU) && Number.isFinite(dU * EU / cU) || (EU = 2.5, cU = 3.75);
-      const HU = cU / EU,
-        sU = Math.max(1, Math.min(XU, pU / HU));
+    function NC(CC, FC) {
+      const zC = MC(CC.size, 1);
+      let IC = MC(CC.width, MC(2.5 * zC, 2.5)),
+        wC = MC(CC.height, MC(3.75 * zC, 3.75));
+      Number.isFinite(cC * wC / IC) && Number.isFinite(gC * IC / wC) || (IC = 2.5, wC = 3.75);
+      const yC = wC / IC,
+        kC = Math.max(1, Math.min(cC, FC / yC));
       return {
-        width: EU,
-        height: cU,
-        layoutWidth: Math.max(XU, dU / HU),
-        layoutHeight: Math.max(dU, XU * HU),
-        pixelWidth: Math.round(sU),
-        pixelHeight: Math.round(Math.max(1, Math.min(pU, sU * HU)))
+        width: IC,
+        height: wC,
+        layoutWidth: Math.max(cC, gC / yC),
+        layoutHeight: Math.max(gC, cC * yC),
+        pixelWidth: Math.round(kC),
+        pixelHeight: Math.round(Math.max(1, Math.min(FC, kC * yC)))
       }
     }
 
-    function KU(UU, pU, aU, EU, dU, HU) {
-      UU.setTransform(1, 0, 0, 1, 0, 0), UU.fillStyle = cU.y.defaultNameTagBackground, UU.fillRect(0, 0, pU, aU), UU.scale(pU / EU.layoutWidth, aU / EU.layoutHeight), UU.translate((EU.layoutWidth - XU) / 2, 0), rU(UU, dU, HU, EU.layoutHeight)
+    function iC(CC, FC, zC, IC, gC, yC) {
+      CC.setTransform(1, 0, 0, 1, 0, 0), CC.fillStyle = wC.x.defaultNameTagBackground, CC.fillRect(0, 0, FC, zC), CC.scale(FC / IC.layoutWidth, zC / IC.layoutHeight), CC.translate((IC.layoutWidth - cC) / 2, 0), UC(CC, gC, yC, IC.layoutHeight)
     }
 
-    function VU(UU, pU) {
-      return Array.isArray(UU) ? UU.slice(0, pU).filter((UU => UU && Number.isFinite(UU.rank) && Number.isFinite(UU.value))) : []
+    function tC(CC, FC) {
+      return Array.isArray(CC) ? CC.slice(0, FC).filter((CC => CC && Number.isFinite(CC.rank) && Number.isFinite(CC.value))) : []
     }
 
-    function bU(UU) {
-      const pU = UU;
-      return pU && Number.isFinite(pU.rank) && Number.isFinite(pU.tied) && Number.isFinite(pU.total) ? pU : null
+    function JC(CC) {
+      const FC = CC;
+      return FC && Number.isFinite(FC.rank) && Number.isFinite(FC.tied) && Number.isFinite(FC.total) ? FC : null
     }
 
-    function CU(UU, pU) {
-      const aU = [];
-      let EU = !1;
-      return UU.forEach(((cU, XU) => {
-        if (null !== pU && cU.value === pU.value) return void aU.push(pU.rank);
-        const dU = XU > 0 && cU.value === UU[XU - 1].value;
-        dU || (EU = 0 === XU && 1 !== cU.rank), aU.push(dU && !EU ? aU[XU - 1] : cU.rank)
-      })), aU
+    function fC(CC, FC) {
+      const zC = [];
+      let IC = !1;
+      return CC.forEach(((wC, cC) => {
+        if (null !== FC && wC.value === FC.value) return void zC.push(FC.rank);
+        const gC = cC > 0 && wC.value === CC[cC - 1].value;
+        gC || (IC = 0 === cC && 1 !== wC.rank), zC.push(gC && !IC ? zC[cC - 1] : wC.rank)
+      })), zC
     }
 
-    function rU(UU, pU, aU, XU) {
-      var dU, DU, vU, AU;
+    function UC(CC, FC, zC, cC) {
+      var gC, vC, pC, nC;
       const {
-        top: nU,
-        around: MU,
-        showPlayerText: KU,
-        localPlayerDbId: rU
-      } = aU, {
-        whiteUiText: TU,
-        grayUiText: fU,
-        yellowUiText: WU
-      } = cU.y;
-      UU.textBaseline = "middle";
-      const qU = function(pU, aU, EU, cU, XU, dU) {
-          let HU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-          UU.font = `bold ${cU}px 'Jetbrains Mono', monospace`, UU.fillStyle = XU, UU.textAlign = HU;
-          let sU = pU.replace(/[\r\n\t]/g, " ");
-          if (UU.measureText(sU).width > dU) {
-            for (; sU.length > 0 && UU.measureText(`${sU}\u2026`).width > dU;) sU = sU.slice(0, -1);
-            sU += "\u2026"
+        top: MC,
+        around: NC,
+        showPlayerText: iC,
+        localPlayerDbId: UC
+      } = zC, {
+        whiteUiText: SC,
+        grayUiText: PC,
+        yellowUiText: WC
+      } = wC.x;
+      CC.textBaseline = "middle";
+      const VC = function(FC, zC, IC, wC, cC, gC) {
+          let yC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+          CC.font = `bold ${wC}px 'Jetbrains Mono', monospace`, CC.fillStyle = cC, CC.textAlign = yC;
+          let kC = FC.replace(/[\r\n\t]/g, " ");
+          if (CC.measureText(kC).width > gC) {
+            for (; kC.length > 0 && CC.measureText(`${kC}\u2026`).width > gC;) kC = kC.slice(0, -1);
+            kC += "\u2026"
           }
-          UU.fillText(sU, aU, EU)
+          CC.fillText(kC, zC, IC)
         },
-        lU = pU => {
-          UU.fillStyle = TU, UU.globalAlpha = .15, UU.fillRect(24, pU, 976, 2), UU.globalAlpha = 1
+        aC = FC => {
+          CC.fillStyle = SC, CC.globalAlpha = .15, CC.fillRect(24, FC, 976, 2), CC.globalAlpha = 1
         },
-        RU = null === rU ? null : (0, cU.qc)(rU),
-        FU = UU => null !== RU && UU.playerHash === RU,
-        PU = VU(nU.entries, EU.k),
-        IU = "ready" === nU.status && PU.length > 0,
-        ZU = null === MU ? [] : VU(MU.entries, HU),
-        xU = PU.some(FU),
-        zU = null === MU ? null : bU(MU.standing),
-        BU = ZU.find(FU),
-        uU = PU.find(FU),
-        YU = null === zU || void 0 === BU ? null : {
-          value: BU.value,
-          rank: zU.rank
+        HC = null === UC ? null : (0, wC._b)(UC),
+        RC = CC => null !== HC && CC.playerHash === HC,
+        OC = tC(MC.entries, IC.k),
+        bC = "ready" === MC.status && OC.length > 0,
+        xC = null === NC ? [] : tC(NC.entries, yC),
+        ZC = OC.some(RC),
+        EC = null === NC ? null : JC(NC.standing),
+        QC = xC.find(RC),
+        DC = OC.find(RC),
+        uC = null === EC || void 0 === QC ? null : {
+          value: QC.value,
+          rank: EC.rank
         },
-        NU = CU(PU, void 0 === uU || uU.value === (null === YU || void 0 === YU ? void 0 : YU.value) ? YU : null),
-        LU = CU(ZU, YU),
-        GU = (UU, pU) => {
-          const aU = UU.findIndex(FU);
-          return aU >= 0 ? pU[aU] : null
+        qC = fC(OC, void 0 === DC || DC.value === (null === uC || void 0 === uC ? void 0 : uC.value) ? uC : null),
+        dC = fC(xC, uC),
+        hC = (CC, FC) => {
+          const zC = CC.findIndex(RC);
+          return zC >= 0 ? FC[zC] : null
         },
-        SU = null !== (dU = null !== (DU = null === zU || void 0 === zU ? void 0 : zU.rank) && void 0 !== DU ? DU : GU(ZU, LU)) && void 0 !== dU ? dU : GU(PU, NU);
-      UU.font = "bold 34px 'Jetbrains Mono', monospace";
-      const iU = [...IU ? NU : [], ...xU ? [] : LU],
-        jU = Math.min(280, Math.max(0, ...iU.map((pU => UU.measureText(sU.format(pU)).width)))),
-        eU = jU <= 80,
-        QU = eU ? 80 : 32 + jU,
-        tU = eU ? 148 : QU + 28,
-        JU = 660 - tU;
-      qU(`TOP ${EU.k}  /  ALL TIME`, 24, 52, 28, fU, 976), qU(KU ? String(null !== (vU = pU.title) && void 0 !== vU ? vU : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, TU, 976), qU("RANK", 32, 174, 28, fU, tU - 40), qU("PLAYER", tU, 174, 28, fU, JU), qU(KU ? String(null !== (AU = pU.scoreLabel) && void 0 !== AU ? AU : "Score").slice(0, 24) : "Score", 992, 174, 28, fU, 304, "right"), lU(202);
-      const yU = (XU - 232) / (EU.k + hU + HU),
-        kU = 208 + EU.k * yU,
-        oU = kU + hU * yU,
-        gU = (pU, aU, EU, cU) => {
-          const XU = FU(pU);
-          UU.fillStyle = XU ? WU : TU, UU.globalAlpha = XU ? .15 : cU ? .035 : 0, UU.fillRect(24, EU - yU / 2 + 1, 976, yU - 2), UU.globalAlpha = 1;
-          const dU = XU ? WU : TU;
-          qU(sU.format(aU), QU, EU, 34, dU, eU ? 80 : jU, eU ? "center" : "right"), qU(KU ? String(pU.name).slice(0, 64) : "Player", tU, EU, 34, dU, JU);
-          const HU = sU.format(pU.value);
-          qU(UU.measureText(HU).width > 304 ? pU.value.toExponential(6) : HU, 992, EU, 34, dU, 304, "right")
+        TC = null !== (gC = null !== (vC = null === EC || void 0 === EC ? void 0 : EC.rank) && void 0 !== vC ? vC : hC(xC, dC)) && void 0 !== gC ? gC : hC(OC, qC);
+      CC.font = "bold 34px 'Jetbrains Mono', monospace";
+      const BC = [...bC ? qC : [], ...ZC ? [] : dC],
+        XC = Math.min(280, Math.max(0, ...BC.map((FC => CC.measureText(kC.format(FC)).width)))),
+        mC = XC <= 80,
+        LC = mC ? 80 : 32 + XC,
+        lC = mC ? 148 : LC + 28,
+        eC = 660 - lC;
+      VC(`TOP ${IC.k}  /  ALL TIME`, 24, 52, 28, PC, 976), VC(iC ? String(null !== (pC = FC.title) && void 0 !== pC ? pC : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, SC, 976), VC("RANK", 32, 174, 28, PC, lC - 40), VC("PLAYER", lC, 174, 28, PC, eC), VC(iC ? String(null !== (nC = FC.scoreLabel) && void 0 !== nC ? nC : "Score").slice(0, 24) : "Score", 992, 174, 28, PC, 304, "right"), aC(202);
+      const sC = (cC - 232) / (IC.k + GC + yC),
+        jC = 208 + IC.k * sC,
+        KC = jC + GC * sC,
+        YC = (FC, zC, IC, wC) => {
+          const cC = RC(FC);
+          CC.fillStyle = cC ? WC : SC, CC.globalAlpha = cC ? .15 : wC ? .035 : 0, CC.fillRect(24, IC - sC / 2 + 1, 976, sC - 2), CC.globalAlpha = 1;
+          const gC = cC ? WC : SC;
+          VC(kC.format(zC), LC, IC, 34, gC, mC ? 80 : XC, mC ? "center" : "right"), VC(iC ? String(FC.name).slice(0, 64) : "Player", lC, IC, 34, gC, eC);
+          const yC = kC.format(FC.value);
+          VC(CC.measureText(yC).width > 304 ? FC.value.toExponential(6) : yC, 992, IC, 34, gC, 304, "right")
         };
-      if (IU)
-        for (const [EU, cU] of PU.entries()) gU(cU, NU[EU], 208 + (EU + .5) * yU, EU % 2 === 0);
+      if (bC)
+        for (const [IC, wC] of OC.entries()) YC(wC, qC[IC], 208 + (IC + .5) * sC, IC % 2 === 0);
       else {
-        const UU = "error" === nU.status,
-          pU = UU ? "Couldn't load leaderboard" : "ready" === nU.status ? "No scores yet" : "Loading leaderboard\u2026",
-          aU = UU ? "Trying again shortly" : "ready" === nU.status ? "Be the first on the board!" : "Fetching the top players",
-          EU = (208 + kU) / 2;
-        qU(pU, 512, EU - 28, 40, UU ? cU.y.redUiText : TU, 960, "center"), qU(aU, 512, EU + 27, 30, fU, 960, "center")
+        const CC = "error" === MC.status,
+          FC = CC ? "Couldn't load leaderboard" : "ready" === MC.status ? "No scores yet" : "Loading leaderboard\u2026",
+          zC = CC ? "Trying again shortly" : "ready" === MC.status ? "Be the first on the board!" : "Fetching the top players",
+          IC = (208 + jC) / 2;
+        VC(FC, 512, IC - 28, 40, CC ? wC.x.redUiText : SC, 960, "center"), VC(zC, 512, IC + 27, 30, PC, 960, "center")
       }
-      const mU = kU + hU * yU / 2;
-      if (null === SU) lU(mU);
+      const rC = jC + GC * sC / 2;
+      if (null === TC) aC(rC);
       else {
-        const pU = null === zU ? 0 : zU.tied - 1,
-          aU = `YOUR RANK #${sU.format(SU)}${null===zU?"":` of ${sU.format(zU.total)}`}`;
-        UU.font = "bold 36px 'Jetbrains Mono', monospace";
-        const EU = Math.max(20, Math.min(36, Math.floor(34560 / UU.measureText(aU).width)));
-        qU(aU, 512, mU - (pU > 0 ? 15 : 0), EU, WU, 960, "center"), pU > 0 && qU(`Tied with ${sU.format(pU)} other${1===pU?"":"s"}`, 512, mU + 24, 24, fU, 960, "center")
+        const FC = null === EC ? 0 : EC.tied - 1,
+          zC = `YOUR RANK #${kC.format(TC)}${null===EC?"":` of ${kC.format(EC.total)}`}`;
+        CC.font = "bold 36px 'Jetbrains Mono', monospace";
+        const IC = Math.max(20, Math.min(36, Math.floor(34560 / CC.measureText(zC).width)));
+        VC(zC, 512, rC - (FC > 0 ? 15 : 0), IC, WC, 960, "center"), FC > 0 && VC(`Tied with ${kC.format(FC)} other${1===FC?"":"s"}`, 512, rC + 24, 24, PC, 960, "center")
       }
-      if (null === MU) return;
-      const wU = oU + HU * yU / 2;
-      if (xU) qU(`You're in the top ${EU.k}!`, 512, wU, 40, WU, 960, "center");
-      else if (0 === ZU.length) qU("You're not on this board yet", 512, wU, 34, fU, 960, "center");
+      if (null === NC) return;
+      const AC = KC + yC * sC / 2;
+      if (ZC) VC(`You're in the top ${IC.k}!`, 512, AC, 40, WC, 960, "center");
+      else if (0 === xC.length) VC("You're not on this board yet", 512, AC, 34, PC, 960, "center");
       else
-        for (const [EU, cU] of ZU.entries()) gU(cU, LU[EU], oU + (EU + .5) * yU, EU % 2 === 0)
+        for (const [IC, wC] of xC.entries()) YC(wC, dC[IC], KC + (IC + .5) * sC, IC % 2 === 0)
     }
   },
-  42612: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => WU,
-      d: () => PU,
-      f: () => IU,
-      i: () => ZU
+  42369: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => WC,
+      e: () => OC,
+      f: () => bC,
+      h: () => xC
     });
-    var EU = aU(42620),
-      cU = aU(11620),
-      XU = aU(11708),
-      dU = aU(42627),
-      HU = aU(42630),
-      sU = aU(42637),
-      hU = aU(12067),
-      DU = aU(12204),
-      vU = aU(42643),
-      AU = aU(12446),
-      nU = aU(11465),
-      MU = aU(12744),
-      KU = aU(42645),
-      VU = aU(42648),
-      bU = aU(12764),
-      CU = aU(42652),
-      rU = aU(42656),
-      TU = aU(153);
-    const fU = {
-        redTeam: XU.d,
-        blueTeam: VU.f,
-        greenTeam: rU.f,
-        yellowTeam: bU.i,
-        cyanTeam: sU.h,
-        whiteTeam: nU.faPlus,
-        pinkTeam: DU.c,
-        grayTeam: vU.e,
-        blackTeam: KU.g,
-        orangeTeam: CU.f,
-        lilacTeam: dU.f,
-        purpleTeam: AU.e,
-        magentaTeam: HU.f,
-        brownTeam: EU.h,
-        limeTeam: cU.faBolt,
-        lightGrayTeam: hU.f,
-        lightBlueTeam: MU.g
+    var IC = zC(42377),
+      wC = zC(11744),
+      cC = zC(11836),
+      gC = zC(42381),
+      yC = zC(42387),
+      kC = zC(42394),
+      GC = zC(12175),
+      vC = zC(12313),
+      pC = zC(42396),
+      nC = zC(12537),
+      MC = zC(11581),
+      NC = zC(12789),
+      iC = zC(42403),
+      tC = zC(42406),
+      JC = zC(12811),
+      fC = zC(42412),
+      UC = zC(42416),
+      SC = zC(169);
+    const PC = {
+        redTeam: cC.h,
+        blueTeam: tC.c,
+        greenTeam: UC.g,
+        yellowTeam: JC.g,
+        cyanTeam: kC.e,
+        whiteTeam: MC.faPlus,
+        pinkTeam: vC.g,
+        grayTeam: pC.e,
+        blackTeam: iC.f,
+        orangeTeam: fC.f,
+        lilacTeam: gC.g,
+        purpleTeam: nC.e,
+        magentaTeam: yC.h,
+        brownTeam: IC.g,
+        limeTeam: wC.faBolt,
+        lightGrayTeam: GC.g,
+        lightBlueTeam: NC.f
       },
-      WU = Object.fromEntries(Object.values(fU).map((UU => [qU(UU), UU])));
+      WC = Object.fromEntries(Object.values(PC).map((CC => [VC(CC), CC])));
 
-    function qU(UU) {
-      return `team-${UU.iconName}`
+    function VC(CC) {
+      return `team-${CC.iconName}`
     }
-    const lU = new Map;
-    for (const [xU, zU] of Object.entries(fU)) {
-      const UU = qU(zU),
-        pU = TU.y[xU];
-      pU && lU.set(pU.toLowerCase(), {
-        icon: UU,
+    const aC = new Map;
+    for (const [ZC, EC] of Object.entries(PC)) {
+      const CC = VC(EC),
+        FC = SC.x[ZC];
+      FC && aC.set(FC.toLowerCase(), {
+        icon: CC,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -411,535 +411,535 @@ export const modules = {
         visible: !0
       })
     }
-    let RU = !1;
-    const FU = new Set;
+    let HC = !1;
+    const RC = new Set;
 
-    function PU(UU) {
-      if (UU !== RU) {
-        RU = UU;
-        for (const UU of FU) UU()
+    function OC(CC) {
+      if (CC !== HC) {
+        HC = CC;
+        for (const CC of RC) CC()
       }
     }
 
-    function IU(UU) {
-      var pU;
-      return "string" === typeof UU && RU && null !== (pU = lU.get(UU.toLowerCase())) && void 0 !== pU ? pU : null
+    function bC(CC) {
+      var FC;
+      return "string" === typeof CC && HC && null !== (FC = aC.get(CC.toLowerCase())) && void 0 !== FC ? FC : null
     }
 
-    function ZU(UU) {
-      return FU.add(UU), () => {
-        FU.delete(UU)
+    function xC(CC) {
+      return RC.add(CC), () => {
+        RC.delete(CC)
       }
     }
   },
-  42599: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => HU,
-      e: () => hU,
-      h: () => AU,
-      i: () => vU,
-      l: () => nU
+  42363: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      h: () => GC,
+      k: () => nC,
+      m: () => pC,
+      n: () => MC
     });
-    var EU = aU(12865),
-      cU = aU(10591),
-      XU = aU(42606),
-      dU = aU(1942);
+    var IC = zC(12905),
+      wC = zC(10663),
+      cC = zC(42367),
+      gC = zC(1925);
 
-    function HU(UU) {
-      const [pU, aU, , , EU] = UU.icon;
+    function yC(CC) {
+      const [FC, zC, , , IC] = CC.icon;
       return {
-        width: pU,
-        height: aU,
-        path: "string" === typeof EU ? EU : EU.join(" ")
+        width: FC,
+        height: zC,
+        path: "string" === typeof IC ? IC : IC.join(" ")
       }
     }
-    const sU = new Map([
-      ["trophy", HU(EU.f)]
+    const kC = new Map([
+      ["trophy", yC(IC.f)]
     ]);
 
-    function hU(UU) {
-      var pU;
-      return null !== (pU = sU.get(UU)) && void 0 !== pU ? pU : null
+    function GC(CC) {
+      var FC;
+      return null !== (FC = kC.get(CC)) && void 0 !== FC ? FC : null
     }
-    const DU = new Set(cU.c.filter((UU => UU !== XU.g)));
+    const vC = new Set(wC.d.filter((CC => CC !== cC.c)));
 
-    function vU(UU, pU) {
-      return DU.has(UU) && !pU(UU)
-    }
-
-    function AU() {
-      return void 0 !== (0, dU.h)("brands") && void 0 !== (0, dU.h)("solid")
+    function pC(CC, FC) {
+      return vC.has(CC) && !FC(CC)
     }
 
-    function nU(UU) {
-      const pU = (0, dU.f)(UU, (0, dU.i)(UU));
-      return pU ? HU(pU) : null
-    }
-  },
-  42680: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => DU,
-      g: () => sU,
-      h: () => HU,
-      l: () => hU
-    });
-    var EU = aU(2770);
-    let cU = null,
-      XU = 0;
-    const dU = new Set;
-
-    function HU() {
-      return cU
+    function nC() {
+      return void 0 !== (0, gC.f)("brands") && void 0 !== (0, gC.f)("solid")
     }
 
-    function sU() {
-      return XU
-    }
-
-    function hU(UU) {
-      cU = UU, XU++, (0, EU.c)();
-      for (const pU of dU) pU()
-    }
-
-    function DU(UU) {
-      dU.add(UU)
+    function MC(CC) {
+      const FC = (0, gC.c)(CC, (0, gC.h)(CC));
+      return FC ? yC(FC) : null
     }
   },
-  42700: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU,
-      c: () => HU
+  42445: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => vC,
+      e: () => kC,
+      f: () => yC,
+      j: () => GC
     });
-    var EU = aU(42707);
-    let cU = null,
-      XU = null;
+    var IC = zC(2757);
+    let wC = null,
+      cC = 0;
+    const gC = new Set;
 
-    function dU() {
-      return cU ??= aU.e(87).then((() => aU(45602))).catch((UU => {
-        throw cU = null, UU
-      })), cU
+    function yC() {
+      return wC
     }
 
-    function HU() {
-      return XU ??= Promise.all([dU(), (0, EU.h)()]).then((UU => {
-        let [pU] = UU;
-        return pU
-      }), (UU => {
-        throw XU = null, UU
-      })), XU
+    function kC() {
+      return cC
+    }
+
+    function GC(CC) {
+      wC = CC, cC++, (0, IC.e)();
+      for (const FC of gC) FC()
+    }
+
+    function vC(CC) {
+      gC.add(CC)
     }
   },
-  42668: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => Hp,
-      c: () => Tp,
-      f: () => ap,
-      i: () => cp,
-      k: () => Dp,
-      o: () => Xp,
-      p: () => dp,
-      t: () => Fp,
-      x: () => Ep,
-      y: () => Up
+  42459: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC,
+      f: () => yC
     });
-    var EU = aU(8705),
-      cU = aU(10594),
-      XU = aU(42670),
-      dU = aU(42673),
-      HU = aU(40373),
-      sU = aU(7096),
-      hU = aU(7092),
-      DU = aU(1942),
-      vU = aU(42591),
-      AU = aU(106),
-      nU = aU(1639),
-      MU = aU(42612),
-      KU = aU(42680),
-      VU = aU(153),
-      bU = aU(42682);
-    const CU = "Jetbrains Mono",
-      rU = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      TU = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var IC = zC(42468);
+    let wC = null,
+      cC = null;
 
-    function fU(UU) {
-      return UU.split(",").map((UU => {
-        const [pU, aU = pU] = UU.slice(2).split("-");
-        return [parseInt(pU, 16), parseInt(aU, 16)]
+    function gC() {
+      return wC ??= zC.e(87).then((() => zC(45344))).catch((CC => {
+        throw wC = null, CC
+      })), wC
+    }
+
+    function yC() {
+      return cC ??= Promise.all([gC(), (0, IC.e)()]).then((CC => {
+        let [FC] = CC;
+        return FC
+      }), (CC => {
+        throw cC = null, CC
+      })), cC
+    }
+  },
+  42428: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yF,
+      d: () => SF,
+      g: () => zF,
+      h: () => wF,
+      j: () => vF,
+      m: () => cF,
+      p: () => gF,
+      q: () => RF,
+      s: () => IF,
+      u: () => CF
+    });
+    var IC = zC(8752),
+      wC = zC(10672),
+      cC = zC(42432),
+      gC = zC(42436),
+      yC = zC(40069),
+      kC = zC(7106),
+      GC = zC(7099),
+      vC = zC(1925),
+      pC = zC(42361),
+      nC = zC(119),
+      MC = zC(1628),
+      NC = zC(42369),
+      iC = zC(42445),
+      tC = zC(169),
+      JC = zC(42447);
+    const fC = "Jetbrains Mono",
+      UC = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      SC = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+
+    function PC(CC) {
+      return CC.split(",").map((CC => {
+        const [FC, zC = FC] = CC.slice(2).split("-");
+        return [parseInt(FC, 16), parseInt(zC, 16)]
       }))
     }
-    const WU = {
-        latin: fU(rU),
-        rest: fU(TU)
+    const WC = {
+        latin: PC(UC),
+        rest: PC(SC)
       },
-      qU = new RegExp(`[${WU.rest.map((UU=>{let[pU,aU]=UU;return`\\u{${pU.toString(16)}}-\\u{${aU.toString(16)}}`})).join("")}]`, "u");
+      VC = new RegExp(`[${WC.rest.map((CC=>{let[FC,zC]=CC;return`\\u{${FC.toString(16)}}-\\u{${zC.toString(16)}}`})).join("")}]`, "u");
 
-    function lU(UU) {
-      return pU => {
-        console.warn(`[bloxd-wasm-client] the text font's ${UU} file did not load`, pU)
+    function aC(CC) {
+      return FC => {
+        console.warn(`[bloxd-wasm-client] the text font's ${CC} file did not load`, FC)
       }
     }
-    const RU = ["latin", "rest"];
-    const FU = new Set,
-      PU = new Set;
-    let IU = !1;
+    const HC = ["latin", "rest"];
+    const RC = new Set,
+      OC = new Set;
+    let bC = !1;
 
-    function ZU(UU, pU, aU) {
-      for (const EU of RU) aU.drawsWithout(EU, UU) && FU.add(EU);
-      !pU || IU || PU.has(UU) || (PU.add(UU), PU.size > 64 && (PU.clear(), IU = !0))
+    function xC(CC, FC, zC) {
+      for (const IC of HC) zC.drawsWithout(IC, CC) && RC.add(IC);
+      !FC || bC || OC.has(CC) || (OC.add(CC), OC.size > 64 && (OC.clear(), bC = !0))
     }
 
-    function xU(UU) {
-      return FU.has(UU)
+    function ZC(CC) {
+      return RC.has(CC)
     }
 
-    function zU(UU) {
-      if (IU) return !0;
-      const pU = UU.flatMap((UU => null === UU ? [] : [(0, VU.qc)(UU)]));
-      for (const aU of PU)
-        for (const UU of pU)
-          if (aU.includes(UU)) return !0;
+    function EC(CC) {
+      if (bC) return !0;
+      const FC = CC.flatMap((CC => null === CC ? [] : [(0, tC._b)(CC)]));
+      for (const zC of OC)
+        for (const CC of FC)
+          if (zC.includes(CC)) return !0;
       return !1
     }
-    var BU = aU(42700),
-      uU = aU(13188),
-      YU = aU(12540),
-      NU = aU(12750),
-      LU = aU(12888),
-      GU = aU(13014),
-      SU = aU(13036),
-      iU = aU(13057),
-      jU = aU(42599);
-    const eU = {
-        youtube: uU.d,
-        "person-military-pointing": YU.h,
-        sparkle: NU.d,
-        user: LU.f,
-        wifi: GU.faWifi,
-        wrench: SU.d,
-        zap: iU.e,
-        ...MU.c
+    var QC = zC(42459),
+      DC = zC(13215),
+      uC = zC(12624),
+      qC = zC(12794),
+      dC = zC(12925),
+      hC = zC(13047),
+      TC = zC(13066),
+      BC = zC(13080),
+      XC = zC(42363);
+    const mC = {
+        youtube: DC.h,
+        "person-military-pointing": uC.g,
+        sparkle: qC.i,
+        user: dC.f,
+        wifi: hC.faWifi,
+        wrench: TC.g,
+        zap: BC.g,
+        ...NC.d
       },
-      QU = new Map(Object.entries(eU).map((UU => {
-        let [pU, aU] = UU;
-        return [pU, (0, jU.c)(aU)]
+      LC = new Map(Object.entries(mC).map((CC => {
+        let [FC, zC] = CC;
+        return [FC, (0, XC.d)(zC)]
       })));
-    let tU = !1;
+    let lC = !1;
 
-    function JU() {
-      const UU = tU;
-      return tU = !1, UU
+    function eC() {
+      const CC = lC;
+      return lC = !1, CC
     }
-    const yU = new Set;
-    const kU = 397,
-      oU = 1,
-      gU = {
-        translate: UU => [UU],
-        keyBindingText: UU => UU,
+    const sC = new Set;
+    const jC = 397,
+      KC = 1,
+      YC = {
+        translate: CC => [CC],
+        keyBindingText: CC => CC,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let mU = null,
-      wU = 0,
-      OU = "none";
+    let rC = null,
+      AC = 0,
+      oC = "none";
 
-    function Up() {
-      return wU
+    function CF() {
+      return AC
     }
-    const pp = new Set;
+    const FF = new Set;
 
-    function ap(UU) {
-      return pp.add(UU), () => {
-        pp.delete(UU)
+    function zF(CC) {
+      return FF.add(CC), () => {
+        FF.delete(CC)
       }
     }
 
-    function Ep() {
-      wU++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (FU.clear(), PU.clear(), IU = !1, OU = "all") : "none" === OU && (OU = "notBoards");
-      for (const UU of pp) UU()
-    }(0, MU.i)((() => {
-      Ep(!1)
-    })), (0, DU.o)((() => {
-      JU() && Ep(!1)
+    function IF() {
+      AC++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (RC.clear(), OC.clear(), bC = !1, oC = "all") : "none" === oC && (oC = "notBoards");
+      for (const CC of FF) CC()
+    }(0, NC.h)((() => {
+      IF(!1)
+    })), (0, vC.l)((() => {
+      eC() && IF(!1)
     }));
-    const cp = new class {
-      constructor(UU) {
-        this.loaded = UU, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const wF = new class {
+      constructor(CC) {
+        this.loaded = CC, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(CU, `url(${(0,bU.e)()}) format("woff2")`, {
-            unicodeRange: rU
-          }).load().then((UU => {
-            document.fonts.add(UU), this.land("latin")
-          }), lU("Latin"));
-          const UU = new FontFace(CU, `url(${(0,bU.h)()}) format("woff2")`, {
-            unicodeRange: TU,
+          this.latin = new FontFace(fC, `url(${(0,JC.e)()}) format("woff2")`, {
+            unicodeRange: UC
+          }).load().then((CC => {
+            document.fonts.add(CC), this.land("latin")
+          }), aC("Latin"));
+          const CC = new FontFace(fC, `url(${(0,JC.g)()}) format("woff2")`, {
+            unicodeRange: SC,
             display: "swap"
           });
-          document.fonts.add(UU), UU.loaded.then((() => {
+          document.fonts.add(CC), CC.loaded.then((() => {
             this.land("rest")
-          }), lU("rest")), this.rest = UU, this.restWanted && UU.load()
+          }), aC("rest")), this.rest = CC, this.restWanted && CC.load()
         }
         return this.latin
       }
-      land(UU) {
-        this.landed.add(UU), this.loaded(UU)
+      land(CC) {
+        this.landed.add(CC), this.loaded(CC)
       }
-      drawsWithout(UU, pU) {
-        return !this.landed.has(UU) && ("latin" === UU || qU.test(pU) || pU.includes("\\u"))
+      drawsWithout(CC, FC) {
+        return !this.landed.has(CC) && ("latin" === CC || VC.test(FC) || FC.includes("\\u"))
       }
       loadRest() {
-        var UU;
-        this.restWanted || (this.restWanted = !0, null === (UU = this.rest) || void 0 === UU || UU.load())
+        var CC;
+        this.restWanted || (this.restWanted = !0, null === (CC = this.rest) || void 0 === CC || CC.load())
       }
-      async untilLoadedFor(UU) {
-        await this.load(), this.loadFor(UU), await document.fonts.load(`16px '${CU}'`, UU).catch((pU => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", UU, pU)
+      async untilLoadedFor(CC) {
+        await this.load(), this.loadFor(CC), await document.fonts.load(`16px '${fC}'`, CC).catch((FC => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", CC, FC)
         }))
       }
-      loadFor(UU) {
-        !this.restWanted && qU.test(UU) && this.loadRest()
+      loadFor(CC) {
+        !this.restWanted && VC.test(CC) && this.loadRest()
       }
-    }((UU => {
-      Ep(xU(UU))
+    }((CC => {
+      IF(ZC(CC))
     }));
 
-    function Xp(UU) {
-      Object.assign(gU, UU), gU.loadsFontRest && cp.loadRest(), Ep(!1)
+    function cF(CC) {
+      Object.assign(YC, CC), YC.loadsFontRest && wF.loadRest(), IF(!1)
     }
 
-    function dp(UU) {
-      if (UU === mU) return;
-      const pU = mU;
-      mU = UU, zU([pU, UU]) && Ep()
+    function gF(CC) {
+      if (CC === rC) return;
+      const FC = rC;
+      rC = CC, EC([FC, CC]) && IF()
     }
 
-    function Hp(UU) {
-      if ("none" === OU || null === UU) return;
-      UU(kU, "all" === OU ? 0 : oU, new Uint8Array(0)) && (OU = "none")
+    function yF(CC) {
+      if ("none" === oC || null === CC) return;
+      CC(jC, "all" === oC ? 0 : KC, new Uint8Array(0)) && (oC = "none")
     }
-    const sp = new Map,
-      hp = new Map;
+    const kF = new Map,
+      GF = new Map;
 
-    function Dp() {
-      hp.clear();
-      for (const [UU, {
-          image: pU
-        }] of sp) null !== pU && hp.set(UU, pU);
-      sp.clear(), Ep(!1)
+    function vF() {
+      GF.clear();
+      for (const [CC, {
+          image: FC
+        }] of kF) null !== FC && GF.set(CC, FC);
+      kF.clear(), IF(!1)
     }
 
-    function vp(UU, pU, aU) {
-      var EU;
-      const cU = aU ? `${UU}#${aU.join(",")}` : UU,
-        XU = sp.get(cU);
-      if (XU) return XU.image;
-      const dU = {
-        image: null !== (EU = hp.get(cU)) && void 0 !== EU ? EU : null
+    function pF(CC, FC, zC) {
+      var IC;
+      const wC = zC ? `${CC}#${zC.join(",")}` : CC,
+        cC = kF.get(wC);
+      if (cC) return cC.image;
+      const gC = {
+        image: null !== (IC = GF.get(wC)) && void 0 !== IC ? IC : null
       };
-      return sp.set(cU, dU), pU().then((async UU => {
-        if (null === UU) return null;
-        const pU = new Image;
-        pU.crossOrigin = "anonymous", pU.src = UU, await pU.decode();
-        const EU = await createImageBitmap(pU);
-        if (!aU) return EU;
+      return kF.set(wC, gC), FC().then((async CC => {
+        if (null === CC) return null;
+        const FC = new Image;
+        FC.crossOrigin = "anonymous", FC.src = CC, await FC.decode();
+        const IC = await createImageBitmap(FC);
+        if (!zC) return IC;
         try {
-          return Ap(EU, aU)
+          return nF(IC, zC)
         } finally {
-          EU.close()
+          IC.close()
         }
-      })).then((UU => {
-        sp.get(cU) === dU && hp.delete(cU), UU !== dU.image && (dU.image = UU, Ep(!1))
-      }), (pU => {
-        console.warn(`[bloxd-wasm-client] text icon ${UU} did not load`, pU), sp.get(cU) === dU && (sp.delete(cU), rp(), hp.delete(cU), null !== dU.image && Ep(!1))
-      })), dU.image
+      })).then((CC => {
+        kF.get(wC) === gC && GF.delete(wC), CC !== gC.image && (gC.image = CC, IF(!1))
+      }), (FC => {
+        console.warn(`[bloxd-wasm-client] text icon ${CC} did not load`, FC), kF.get(wC) === gC && (kF.delete(wC), UF(), GF.delete(wC), null !== gC.image && IF(!1))
+      })), gC.image
     }
 
-    function Ap(UU, pU) {
-      let [aU, EU, cU] = pU;
-      const XU = (0, vU.f)(UU.width, UU.height),
+    function nF(CC, FC) {
+      let [zC, IC, wC] = FC;
+      const cC = (0, pC.h)(CC.width, CC.height),
         {
-          canvas: dU
-        } = XU;
-      return XU.drawImage(UU, 0, 0), XU.globalCompositeOperation = "multiply", XU.fillStyle = `rgb(${aU}, ${EU}, ${cU})`, XU.fillRect(0, 0, dU.width, dU.height), XU.globalCompositeOperation = "destination-in", XU.drawImage(UU, 0, 0), dU
-    }(0, KU.c)(Dp);
-    const np = new Set(EU.c),
-      Mp = 2e3,
-      Kp = 6e4;
-    let Vp, bp = Mp,
-      Cp = -1 / 0;
+          canvas: gC
+        } = cC;
+      return cC.drawImage(CC, 0, 0), cC.globalCompositeOperation = "multiply", cC.fillStyle = `rgb(${zC}, ${IC}, ${wC})`, cC.fillRect(0, 0, gC.width, gC.height), cC.globalCompositeOperation = "destination-in", cC.drawImage(CC, 0, 0), gC
+    }(0, iC.c)(vF);
+    const MF = new Set(IC.b),
+      NF = 2e3,
+      iF = 6e4;
+    let tF, JF = NF,
+      fF = -1 / 0;
 
-    function rp() {
-      const UU = performance.now();
-      UU - Cp > 2 * Kp && (bp = Mp), Cp = UU, void 0 === Vp && (Vp = setTimeout((() => {
-        Vp = void 0;
-        for (const UU of [Wp, qp]) "failed" === UU.state && (UU.state = "unasked");
-        Ep(!1)
-      }), bp), bp = Math.min(2 * bp, Kp))
+    function UF() {
+      const CC = performance.now();
+      CC - fF > 2 * iF && (JF = NF), fF = CC, void 0 === tF && (tF = setTimeout((() => {
+        tF = void 0;
+        for (const CC of [WF, VF]) "failed" === CC.state && (CC.state = "unasked");
+        IF(!1)
+      }), JF), JF = Math.min(2 * JF, iF))
     }
 
-    function Tp() {
-      (0, BU.c)().catch((() => {}))
+    function SF() {
+      (0, QC.f)().catch((() => {}))
     }
 
-    function fp(UU) {
-      return np.has(UU) ? vp(`icon:${UU}`, (async () => {
-        var pU, aU;
-        return null !== (pU = null === (aU = (0, KU.h)()) || void 0 === aU ? void 0 : aU.textureUrl(UU)) && void 0 !== pU ? pU : (await (0, BU.b)()).ingameIconUrl(UU)
+    function PF(CC) {
+      return MF.has(CC) ? pF(`icon:${CC}`, (async () => {
+        var FC, zC;
+        return null !== (FC = null === (zC = (0, iC.f)()) || void 0 === zC ? void 0 : zC.textureUrl(CC)) && void 0 !== FC ? FC : (await (0, QC.d)()).ingameIconUrl(CC)
       })) : null
     }
-    const Wp = {
+    const WF = {
         state: "unasked",
-        load: hU.d
+        load: GC.g
       },
-      qp = {
+      VF = {
         state: "unasked",
-        load: dU.g
+        load: gC.c
       };
 
-    function lp(UU) {
-      return "unasked" === UU.state && (UU.state = "loading", UU.load().then((() => {
-        UU.state = "in", Ep(!1)
-      }), (pU => {
-        UU.state = "failed", rp(), console.warn("[bloxd-wasm-client] an item icon table did not load, so text icons that need it are blank until it does", pU)
-      }))), "in" === UU.state
+    function aF(CC) {
+      return "unasked" === CC.state && (CC.state = "loading", CC.load().then((() => {
+        CC.state = "in", IF(!1)
+      }), (FC => {
+        CC.state = "failed", UF(), console.warn("[bloxd-wasm-client] an item icon table did not load, so text icons that need it are blank until it does", FC)
+      }))), "in" === CC.state
     }
 
-    function Rp(UU, pU) {
-      const EU = Math.min(256, Math.max(1, Math.round(pU)));
-      return vp(`block:${EU}|${UU}`, (async () => {
+    function HF(CC, FC) {
+      const IC = Math.min(256, Math.max(1, Math.round(FC)));
+      return pF(`block:${IC}|${CC}`, (async () => {
         const {
-          wasmIconQueries: pU
-        } = await Promise.all([aU.e(103), aU.e(265)]).then((() => aU(45360))), cU = await pU.blockIcon({
-          name: UU,
-          size: EU,
+          wasmIconQueries: FC
+        } = await Promise.all([zC.e(103), zC.e(265)]).then((() => zC(45122))), wC = await FC.blockIcon({
+          name: CC,
+          size: IC,
           lineWidth: 1
         });
-        if ("" === cU) throw new Error("the page's item tables or the block atlas did not load");
-        return cU
+        if ("" === wC) throw new Error("the page's item tables or the block atlas did not load");
+        return wC
       }))
     }
-    const Fp = {
+    const RF = {
       get canSeeRealPlayerNames() {
-        return AU.featureFlags.canSeeRealPlayerNames
+        return nC.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return AU.featureFlags.canSeePlayerWrittenText
+        return nC.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return mU
+        return rC
       },
-      shownPlayerName: UU => (0, nU.d)(UU, gU.hiddenNames),
-      translate: (UU, pU) => {
-        const aU = "object" === typeof pU && null !== pU ? pU : void 0;
-        return gU.translate(UU, (0, nU.g)(aU, gU.hiddenNames))
+      shownPlayerName: CC => (0, MC.f)(CC, YC.hiddenNames),
+      translate: (CC, FC) => {
+        const zC = "object" === typeof FC && null !== FC ? FC : void 0;
+        return YC.translate(CC, (0, MC.j)(zC, YC.hiddenNames))
       },
-      keyBindingText: UU => gU.keyBindingText(UU),
-      socialBadge: UU => gU.socialBadge(UU, gU.hiddenNames),
-      iconImage: function(UU, pU) {
-        if (np.has(UU)) return fp(UU);
-        const aU = (0, sU.e)(UU),
-          EU = void 0 === aU ? void 0 : (0, HU.itemTypeNameOf)(aU);
-        if ("Gun" === EU) return null;
-        const DU = (0, XU.c)(EU);
-        if (DU) {
-          if (!lp(qp)) return null;
-          const aU = (0, dU.e)(UU);
-          if (void 0 !== aU && !aU.pane) return Rp(UU, pU)
+      keyBindingText: CC => YC.keyBindingText(CC),
+      socialBadge: CC => YC.socialBadge(CC, YC.hiddenNames),
+      iconImage: function(CC, FC) {
+        if (MF.has(CC)) return PF(CC);
+        const zC = (0, kC.e)(CC),
+          IC = void 0 === zC ? void 0 : (0, yC.itemTypeNameOf)(zC);
+        if ("Gun" === IC) return null;
+        const vC = (0, cC.b)(IC);
+        if (vC) {
+          if (!aF(VF)) return null;
+          const zC = (0, gC.b)(CC);
+          if (void 0 !== zC && !zC.pane) return HF(CC, FC)
         }
-        if (!lp(Wp)) return null;
-        const vU = (0, hU.c)(UU);
-        if (DU && void 0 === vU) return null;
-        const AU = void 0 !== aU && "GrayscaleArmour" === (0, HU.itemTypeOf)(aU) || Object.hasOwn(cU.b, UU),
-          nU = null !== vU && void 0 !== vU ? vU : UU;
-        return vp(`item:${nU}`, (async () => {
-          var UU, pU;
-          const aU = (0, KU.h)(),
-            EU = await (0, BU.c)();
-          return null !== (UU = null !== (pU = null === aU || void 0 === aU ? void 0 : aU.textureUrl(nU)) && void 0 !== pU ? pU : EU.itemSpriteUrl(nU)) && void 0 !== UU ? UU : EU.notFoundUrl()
-        }), AU ? (0, cU.c)(UU) : void 0)
+        if (!aF(WF)) return null;
+        const pC = (0, GC.e)(CC);
+        if (vC && void 0 === pC) return null;
+        const nC = void 0 !== zC && "GrayscaleArmour" === (0, yC.itemTypeOf)(zC) || Object.hasOwn(wC.b, CC),
+          MC = null !== pC && void 0 !== pC ? pC : CC;
+        return pF(`item:${MC}`, (async () => {
+          var CC, FC;
+          const zC = (0, iC.f)(),
+            IC = await (0, QC.f)();
+          return null !== (CC = null !== (FC = null === zC || void 0 === zC ? void 0 : zC.textureUrl(MC)) && void 0 !== FC ? FC : IC.itemSpriteUrl(MC)) && void 0 !== CC ? CC : IC.notFoundUrl()
+        }), nC ? (0, wC.e)(CC) : void 0)
       },
-      effectImage: fp,
-      rankIcon: function(UU) {
-        const pU = QU.get(UU);
-        if (pU) return pU;
-        const aU = (0, jU.l)(UU);
-        return aU ? (QU.set(UU, aU), aU) : ((0, jU.h)() ? yU.has(UU) || (yU.add(UU), console.warn(`[bloxd-wasm-client] unknown rank icon "${UU}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : tU = !0, null)
+      effectImage: PF,
+      rankIcon: function(CC) {
+        const FC = LC.get(CC);
+        if (FC) return FC;
+        const zC = (0, XC.n)(CC);
+        return zC ? (LC.set(CC, zC), zC) : ((0, XC.k)() ? sC.has(CC) || (sC.add(CC), console.warn(`[bloxd-wasm-client] unknown rank icon "${CC}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : lC = !0, null)
       },
-      isItemName: UU => void 0 !== (0, sU.e)(UU),
-      glyphsShown: UU => {
-        cp.loadFor(UU)
+      isItemName: CC => void 0 !== (0, kC.e)(CC),
+      glyphsShown: CC => {
+        wF.loadFor(CC)
       },
-      boardDrawn: (UU, pU) => {
-        ZU(UU, pU, cp)
+      boardDrawn: (CC, FC) => {
+        xC(CC, FC, wF)
       }
     }
   },
-  42682: (UU, pU, aU) => {
-    function EU() {
-      return aU(42688)
+  42447: (CC, FC, zC) => {
+    function IC() {
+      return zC(42454)
     }
 
-    function cU() {
-      return aU(42693)
+    function wC() {
+      return zC(42457)
     }
 
-    function XU(UU) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(UU)
+    function cC(CC) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(CC)
     }
-    aU.d(pU, {
-      d: () => XU,
-      e: () => EU,
-      h: () => cU
+    zC.d(FC, {
+      c: () => cC,
+      e: () => IC,
+      g: () => wC
     })
   },
-  42582: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU
+  42348: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = {
+    const IC = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  42588: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => la,
-      f: () => ha,
-      h: () => na
+  42356: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => Vz,
+      g: () => kz,
+      h: () => nz
     });
-    var EU = aU(42664),
-      cU = aU(8565),
-      XU = aU(2387),
-      dU = aU(42591);
-    const HU = 32;
+    var IC = zC(42425),
+      wC = zC(8587),
+      cC = zC(2370),
+      gC = zC(42361);
+    const yC = 32;
 
-    function sU(UU) {
-      const pU = [""];
-      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        EU = "";
-      const cU = () => {
-        pU.push(""), aU = 0, EU = ""
+    function kC(CC) {
+      const FC = [""];
+      let zC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        IC = "";
+      const wC = () => {
+        FC.push(""), zC = 0, IC = ""
       };
-      for (const XU of UU.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(XU)) cU();
-        else if (/^\s+$/.test(XU)) EU += XU;
-      else if (XU.length > 0) {
-        const UU = Array.from(XU);
-        aU > 0 && aU + EU.length + UU.length > HU && cU(), pU[pU.length - 1] += EU, aU += EU.length, EU = "";
-        for (const EU of UU) aU >= HU && cU(), pU[pU.length - 1] += EU, aU++
+      for (const cC of CC.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(cC)) wC();
+        else if (/^\s+$/.test(cC)) IC += cC;
+      else if (cC.length > 0) {
+        const CC = Array.from(cC);
+        zC > 0 && zC + IC.length + CC.length > yC && wC(), FC[FC.length - 1] += IC, zC += IC.length, IC = "";
+        for (const IC of CC) zC >= yC && wC(), FC[FC.length - 1] += IC, zC++
       }
-      return pU[pU.length - 1] += EU, pU
+      return FC[FC.length - 1] += IC, FC
     }
-    var hU = aU(428),
-      DU = aU(467),
-      vU = aU(2962),
-      AU = aU(2960),
-      nU = aU(42599);
-    const MU = {
+    var GC = zC(450),
+      vC = zC(481),
+      pC = zC(2965),
+      nC = zC(2960),
+      MC = zC(42363);
+    const NC = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -948,321 +948,321 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      KU = 41;
+      iC = 41;
 
-    function VU(UU) {
-      return (0, vU.j)(UU.size, UU.face)
+    function tC(CC) {
+      return (0, pC.o)(CC.size, CC.face)
     }
 
-    function bU(UU) {
-      return "object" === typeof UU && null !== UU
+    function JC(CC) {
+      return "object" === typeof CC && null !== CC
     }
 
-    function CU(UU, pU) {
-      const aU = "number" === typeof UU ? UU : "string" === typeof UU ? Number(UU.replace("px", "")) : NaN;
-      return Number.isFinite(aU) && aU > 0 ? aU : pU
+    function fC(CC, FC) {
+      const zC = "number" === typeof CC ? CC : "string" === typeof CC ? Number(CC.replace("px", "")) : NaN;
+      return Number.isFinite(zC) && zC > 0 ? zC : FC
     }
 
-    function rU(UU) {
-      return bU(UU) ? UU : void 0
+    function UC(CC) {
+      return JC(CC) ? CC : void 0
     }
 
-    function TU(UU) {
-      const pU = "number" === typeof UU ? hU.p[UU] : UU;
-      return "string" === typeof pU && Object.hasOwn(hU.f, pU) ? hU.f[pU] : void 0
+    function SC(CC) {
+      const FC = "number" === typeof CC ? GC.w[CC] : CC;
+      return "string" === typeof FC && Object.hasOwn(GC.k, FC) ? GC.k[FC] : void 0
     }
 
-    function fU(UU, pU) {
-      return "string" === typeof UU ? UU : bU(UU) ? "string" === typeof UU.translationKey ? pU.translate(UU.translationKey, UU.params).map((UU => "string" === typeof UU ? UU : UU.icon)).join("") : "string" === typeof UU.entityName ? pU.shownPlayerName(UU.entityName) : "" : void 0 === UU || null === UU ? "" : String(UU)
+    function PC(CC, FC) {
+      return "string" === typeof CC ? CC : JC(CC) ? "string" === typeof CC.translationKey ? FC.translate(CC.translationKey, CC.params).map((CC => "string" === typeof CC ? CC : CC.icon)).join("") : "string" === typeof CC.entityName ? FC.shownPlayerName(CC.entityName) : "" : void 0 === CC || null === CC ? "" : String(CC)
     }
 
-    function WU(UU, pU, aU, EU) {
-      if (!Array.isArray(UU)) return [];
-      const cU = [];
-      for (const AU of UU) {
-        var XU, dU, HU, sU, hU;
-        if (bU(AU) && "chatTag" in AU) {
-          cU.push({
+    function WC(CC, FC, zC, IC) {
+      if (!Array.isArray(CC)) return [];
+      const wC = [];
+      for (const nC of CC) {
+        var cC, gC, yC, kC, GC;
+        if (JC(nC) && "chatTag" in nC) {
+          wC.push({
             kind: "rank",
-            rank: AU
+            rank: nC
           });
           continue
         }
-        if (bU(AU) && "icon" in AU && !("mainRGB" in AU)) {
-          const UU = rU(AU.style);
-          cU.push({
+        if (JC(nC) && "icon" in nC && !("mainRGB" in nC)) {
+          const CC = UC(nC.style);
+          wC.push({
             kind: "icon",
-            icon: String(AU.icon),
-            size: CU(null === UU || void 0 === UU ? void 0 : UU.fontSize, MU.DEFAULT_FONT_SIZE),
-            colour: (0, DU.zc)(UU),
-            opacity: (0, vU.f)(null === UU || void 0 === UU ? void 0 : UU.opacity)
+            icon: String(nC.icon),
+            size: fC(null === CC || void 0 === CC ? void 0 : CC.fontSize, NC.DEFAULT_FONT_SIZE),
+            colour: (0, vC.xc)(CC),
+            opacity: (0, pC.i)(null === CC || void 0 === CC ? void 0 : CC.opacity)
           });
           continue
         }
-        if (bU(AU) && (0, DU.Yb)(AU)) {
-          const UU = AU;
-          cU.push({
+        if (JC(nC) && (0, vC.Lb)(nC)) {
+          const CC = nC;
+          wC.push({
             kind: "bar",
-            bar: UU,
-            ...(0, vU.t)(UU, pU)
+            bar: CC,
+            ...(0, pC.x)(CC, FC)
           });
           continue
         }
-        let UU, nU;
-        bU(AU) && (0, DU.Wb)(AU) ? (UU = aU.keyBindingText(String(AU.action)), nU = rU(AU.style)) : bU(AU) && "str" in AU ? (UU = AU.str, nU = rU(AU.style)) : (UU = AU, nU = bU(AU) && "entityName" in AU ? {
-          color: (0, DU.zc)(rU(AU.style))
+        let CC, MC;
+        JC(nC) && (0, vC.Ib)(nC) ? (CC = zC.keyBindingText(String(nC.action)), MC = UC(nC.style)) : JC(nC) && "str" in nC ? (CC = nC.str, MC = UC(nC.style)) : (CC = nC, MC = JC(nC) && "entityName" in nC ? {
+          color: (0, vC.xc)(UC(nC.style))
         } : void 0);
-        const KU = CU(null === (XU = nU) || void 0 === XU ? void 0 : XU.fontSize, pU),
-          VU = null !== (dU = (0, DU.zc)(nU)) && void 0 !== dU ? dU : EU,
-          TU = {
-            fontWeight: null === (HU = nU) || void 0 === HU ? void 0 : HU.fontWeight,
-            fontStyle: null === (sU = nU) || void 0 === sU ? void 0 : sU.fontStyle
+        const iC = fC(null === (cC = MC) || void 0 === cC ? void 0 : cC.fontSize, FC),
+          tC = null !== (gC = (0, vC.xc)(MC)) && void 0 !== gC ? gC : IC,
+          SC = {
+            fontWeight: null === (yC = MC) || void 0 === yC ? void 0 : yC.fontWeight,
+            fontStyle: null === (kC = MC) || void 0 === kC ? void 0 : kC.fontStyle
           },
-          WU = (0, vU.f)(null === (hU = nU) || void 0 === hU ? void 0 : hU.opacity);
-        if (bU(UU) && "string" === typeof UU.translationKey) {
-          const pU = aU.translate(UU.translationKey, UU.params);
-          if (pU.some((UU => "string" !== typeof UU))) {
-            for (const UU of pU) cU.push("string" === typeof UU ? {
+          WC = (0, pC.i)(null === (GC = MC) || void 0 === GC ? void 0 : GC.opacity);
+        if (JC(CC) && "string" === typeof CC.translationKey) {
+          const FC = zC.translate(CC.translationKey, CC.params);
+          if (FC.some((CC => "string" !== typeof CC))) {
+            for (const CC of FC) wC.push("string" === typeof CC ? {
               kind: "text",
-              text: UU,
-              size: KU,
-              colour: VU,
-              face: TU,
-              opacity: WU
+              text: CC,
+              size: iC,
+              colour: tC,
+              face: SC,
+              opacity: WC
             } : {
               kind: "icon",
-              icon: UU.icon,
-              size: KU,
-              opacity: WU
+              icon: CC.icon,
+              size: iC,
+              opacity: WC
             });
             continue
           }
         }
-        cU.push({
+        wC.push({
           kind: "text",
-          text: fU(UU, aU),
-          size: KU,
-          colour: VU,
-          face: TU,
-          opacity: WU
+          text: PC(CC, zC),
+          size: iC,
+          colour: tC,
+          face: SC,
+          opacity: WC
         })
       }
-      return cU
+      return wC
     }
 
-    function qU(UU) {
-      return void 0 !== UU && "rank" !== UU.kind
+    function VC(CC) {
+      return void 0 !== CC && "rank" !== CC.kind
     }
 
-    function lU(UU, pU) {
-      const aU = qU(UU),
-        EU = qU(pU);
-      return void 0 === UU && !EU || !aU && void 0 === pU ? 0 : aU !== EU ? .5 * MU.HORIZONTAL_PADDING : 0
+    function aC(CC, FC) {
+      const zC = VC(CC),
+        IC = VC(FC);
+      return void 0 === CC && !IC || !zC && void 0 === FC ? 0 : zC !== IC ? .5 * NC.HORIZONTAL_PADDING : 0
     }
 
-    function RU(UU) {
-      return "bar" === UU.kind ? UU.height : "rank" === UU.kind ? MU.DEFAULT_FONT_SIZE : UU.size
+    function HC(CC) {
+      return "bar" === CC.kind ? CC.height : "rank" === CC.kind ? NC.DEFAULT_FONT_SIZE : CC.size
     }
 
-    function FU(UU, pU) {
-      const aU = pU.rankIcon(UU.rank.icon);
-      return aU ? KU * (aU.width / aU.height) : KU
+    function RC(CC, FC) {
+      const zC = FC.rankIcon(CC.rank.icon);
+      return zC ? iC * (zC.width / zC.height) : iC
     }
 
-    function PU(UU, pU, aU) {
-      return "icon" === UU.kind ? UU.size : "bar" === UU.kind ? UU.width : "rank" === UU.kind ? UU.rank.icon === hU.i ? AU.c + MU.HORIZONTAL_PADDING : FU(UU, aU) + MU.HORIZONTAL_PADDING : (aU.glyphsShown(UU.text), pU.font = VU(UU), pU.measureText(UU.text).width)
+    function OC(CC, FC, zC) {
+      return "icon" === CC.kind ? CC.size : "bar" === CC.kind ? CC.width : "rank" === CC.kind ? CC.rank.icon === GC.n ? nC.b + NC.HORIZONTAL_PADDING : RC(CC, zC) + NC.HORIZONTAL_PADDING : (zC.glyphsShown(CC.text), FC.font = tC(CC), FC.measureText(CC.text).width)
     }
 
-    function IU(UU, pU, aU) {
-      if (0 === UU.length) return {
+    function bC(CC, FC, zC) {
+      if (0 === CC.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let EU = 0;
-      for (const dU of UU) EU = Math.max(EU, RU(dU));
-      const cU = [];
-      let XU = lU(void 0, UU[0]);
-      for (let dU = 0; dU < UU.length; dU++) {
-        const EU = XU;
-        XU += PU(UU[dU], pU, aU), XU += lU(UU[dU], UU[dU + 1]), cU.push({
-          x: EU,
-          width: XU - EU
+      let IC = 0;
+      for (const gC of CC) IC = Math.max(IC, HC(gC));
+      const wC = [];
+      let cC = aC(void 0, CC[0]);
+      for (let gC = 0; gC < CC.length; gC++) {
+        const IC = cC;
+        cC += OC(CC[gC], FC, zC), cC += aC(CC[gC], CC[gC + 1]), wC.push({
+          x: IC,
+          width: cC - IC
         })
       }
       return {
-        width: XU,
-        height: EU + MU.VERTICAL_PADDING,
-        sizes: cU
+        width: cC,
+        height: IC + NC.VERTICAL_PADDING,
+        sizes: wC
       }
     }
 
-    function ZU(UU, pU, aU, EU, cU, XU, dU) {
-      pU += lU(void 0, UU[0]);
-      for (let HU = 0; HU < UU.length; HU++) {
-        const sU = xU(UU[HU], pU, aU, EU, cU, XU, dU);
-        pU += 0 === sU ? 0 : sU + lU(UU[HU], UU[HU + 1])
+    function xC(CC, FC, zC, IC, wC, cC, gC) {
+      FC += aC(void 0, CC[0]);
+      for (let yC = 0; yC < CC.length; yC++) {
+        const kC = ZC(CC[yC], FC, zC, IC, wC, cC, gC);
+        FC += 0 === kC ? 0 : kC + aC(CC[yC], CC[yC + 1])
       }
     }
 
-    function xU(UU, pU, aU, EU, cU, XU, dU, HU) {
-      var sU;
-      if ("icon" === UU.kind) {
-        var hU;
-        const EU = aU + MU.VERTICAL_PADDING / 2,
-          HU = null !== (hU = UU.opacity) && void 0 !== hU ? hU : 1,
-          sU = (0, nU.e)(UU.icon);
-        var DU;
-        if (sU) return LU(sU, pU, EU, UU.size, null !== (DU = UU.colour) && void 0 !== DU ? DU : "white", HU, cU), UU.size;
-        if ((0, nU.i)(UU.icon, XU.isItemName)) {
-          const aU = XU.rankIcon(UU.icon);
-          var AU;
-          if (aU) LU(aU, pU, EU, UU.size, null !== (AU = UU.colour) && void 0 !== AU ? AU : "white", HU, cU);
-          return UU.size
+    function ZC(CC, FC, zC, IC, wC, cC, gC, yC) {
+      var kC;
+      if ("icon" === CC.kind) {
+        var GC;
+        const IC = zC + NC.VERTICAL_PADDING / 2,
+          yC = null !== (GC = CC.opacity) && void 0 !== GC ? GC : 1,
+          kC = (0, MC.h)(CC.icon);
+        var vC;
+        if (kC) return dC(kC, FC, IC, CC.size, null !== (vC = CC.colour) && void 0 !== vC ? vC : "white", yC, wC), CC.size;
+        if ((0, MC.m)(CC.icon, cC.isItemName)) {
+          const zC = cC.rankIcon(CC.icon);
+          var nC;
+          if (zC) dC(zC, FC, IC, CC.size, null !== (nC = CC.colour) && void 0 !== nC ? nC : "white", yC, wC);
+          return CC.size
         }
-        const vU = XU.iconImage(UU.icon, UU.size);
-        return vU && dU.push({
-          image: vU,
-          x: pU,
-          y: EU,
-          size: UU.size,
-          opacity: HU
-        }), UU.size
+        const pC = cC.iconImage(CC.icon, CC.size);
+        return pC && gC.push({
+          image: pC,
+          x: FC,
+          y: IC,
+          size: CC.size,
+          opacity: yC
+        }), CC.size
       }
-      if ("bar" === UU.kind) return (0, vU.n)(cU, UU.bar, {
-        x: pU,
-        y: aU + (EU - UU.height) / 2,
-        width: UU.width,
-        height: UU.height
-      }), UU.width;
-      if ("rank" === UU.kind) {
-        const dU = null !== HU && void 0 !== HU ? HU : PU(UU, cU, XU);
-        return NU(UU, pU, aU, dU, EU, cU, XU), dU
+      if ("bar" === CC.kind) return (0, pC.s)(wC, CC.bar, {
+        x: FC,
+        y: zC + (IC - CC.height) / 2,
+        width: CC.width,
+        height: CC.height
+      }), CC.width;
+      if ("rank" === CC.kind) {
+        const gC = null !== yC && void 0 !== yC ? yC : OC(CC, wC, cC);
+        return qC(CC, FC, zC, gC, IC, wC, cC), gC
       }
-      if (0 === UU.text.length) return 0;
-      const KU = VU(UU);
-      cU.font = KU;
-      const bU = null !== HU && void 0 !== HU ? HU : cU.measureText(UU.text).width;
-      return (0, vU.x)(cU, null !== (sU = UU.opacity) && void 0 !== sU ? sU : 1, (() => {
-        var XU;
-        YU(UU.text, pU, zU(aU, EU), KU, null !== (XU = UU.colour) && void 0 !== XU ? XU : "white", cU)
-      })), bU
+      if (0 === CC.text.length) return 0;
+      const iC = tC(CC);
+      wC.font = iC;
+      const JC = null !== yC && void 0 !== yC ? yC : wC.measureText(CC.text).width;
+      return (0, pC.E)(wC, null !== (kC = CC.opacity) && void 0 !== kC ? kC : 1, (() => {
+        var cC;
+        uC(CC.text, FC, EC(zC, IC), iC, null !== (cC = CC.colour) && void 0 !== cC ? cC : "white", wC)
+      })), JC
     }
 
-    function zU(UU, pU) {
-      return UU + pU - MU.VERTICAL_PADDING + 5
+    function EC(CC, FC) {
+      return CC + FC - NC.VERTICAL_PADDING + 5
     }
 
-    function BU(UU, pU, aU, EU) {
-      const cU = zU(pU, aU);
-      let XU = pU + aU;
-      for (const dU of UU) "text" === dU.kind && dU.text.length > 0 && (EU.font = VU(dU), XU = Math.max(XU, cU + Math.ceil(EU.measureText(dU.text).actualBoundingBoxDescent) + MU.TEXT_SHADOW_WIDTH + 1));
-      return XU
+    function QC(CC, FC, zC, IC) {
+      const wC = EC(FC, zC);
+      let cC = FC + zC;
+      for (const gC of CC) "text" === gC.kind && gC.text.length > 0 && (IC.font = tC(gC), cC = Math.max(cC, wC + Math.ceil(IC.measureText(gC.text).actualBoundingBoxDescent) + NC.TEXT_SHADOW_WIDTH + 1));
+      return cC
     }
 
-    function uU(UU, pU) {
+    function DC(CC, FC) {
       for (const {
-          image: aU,
-          x: EU,
-          y: cU,
-          size: XU,
-          opacity: dU
+          image: zC,
+          x: IC,
+          y: wC,
+          size: cC,
+          opacity: gC
         }
-        of UU) pU.imageSmoothingEnabled = !1, (0, vU.x)(pU, dU, (() => {
-        pU.drawImage(aU, EU, cU, XU, XU)
+        of CC) FC.imageSmoothingEnabled = !1, (0, pC.E)(FC, gC, (() => {
+        FC.drawImage(zC, IC, wC, cC, cC)
       }))
     }
 
-    function YU(UU, pU, aU, EU, cU, XU) {
-      const dU = MU.TEXT_SHADOW_WIDTH;
-      XU.font = EU, XU.fillStyle = "black";
-      for (const HU of [-1, 1])
-        for (const EU of [-1, 1]) XU.fillText(UU, pU + dU * HU, aU + dU * EU);
-      XU.fillStyle = cU, XU.fillText(UU, pU, aU)
+    function uC(CC, FC, zC, IC, wC, cC) {
+      const gC = NC.TEXT_SHADOW_WIDTH;
+      cC.font = IC, cC.fillStyle = "black";
+      for (const yC of [-1, 1])
+        for (const IC of [-1, 1]) cC.fillText(CC, FC + gC * yC, zC + gC * IC);
+      cC.fillStyle = wC, cC.fillText(CC, FC, zC)
     }
 
-    function NU(UU, pU, aU, EU, cU, XU, dU) {
-      var HU, sU;
+    function qC(CC, FC, zC, IC, wC, cC, gC) {
+      var yC, kC;
       const {
-        rank: DU
-      } = UU;
-      if (DU.icon === hU.i) return void(0, AU.h)(XU, pU, aU, EU, cU, ((UU, pU, aU, EU, cU, dU) => {
-        GU(XU, UU, pU, aU, EU, cU, dU)
+        rank: vC
+      } = CC;
+      if (vC.icon === GC.n) return void(0, nC.j)(cC, FC, zC, IC, wC, ((CC, FC, zC, IC, wC, gC) => {
+        hC(cC, CC, FC, zC, IC, wC, gC)
       }));
-      XU.fillStyle = DU.mainRGB, XU.fillRect(pU, aU, EU, cU);
-      const vU = dU.rankIcon(DU.icon);
-      if (!vU) return;
-      const nU = KU / vU.height,
-        MU = pU + (EU - vU.width * nU) / 2,
-        VU = aU + (cU - KU) / 2;
-      GU(XU, new Path2D(vU.path), MU, VU, nU, (null === (HU = DU.nameTag) || void 0 === HU ? void 0 : HU.iconRGB) || "white", (null === (sU = DU.nameTag) || void 0 === sU ? void 0 : sU.iconShadowRGB) || "black")
+      cC.fillStyle = vC.mainRGB, cC.fillRect(FC, zC, IC, wC);
+      const pC = gC.rankIcon(vC.icon);
+      if (!pC) return;
+      const MC = iC / pC.height,
+        NC = FC + (IC - pC.width * MC) / 2,
+        tC = zC + (wC - iC) / 2;
+      hC(cC, new Path2D(pC.path), NC, tC, MC, (null === (yC = vC.nameTag) || void 0 === yC ? void 0 : yC.iconRGB) || "white", (null === (kC = vC.nameTag) || void 0 === kC ? void 0 : kC.iconShadowRGB) || "black")
     }
 
-    function LU(UU, pU, aU, EU, cU, XU, dU) {
-      const HU = EU / Math.max(UU.width, UU.height);
-      (0, vU.x)(dU, XU, (() => {
-        GU(dU, new Path2D(UU.path), pU + (EU - UU.width * HU) / 2, aU + (EU - UU.height * HU) / 2, HU, cU, "black")
+    function dC(CC, FC, zC, IC, wC, cC, gC) {
+      const yC = IC / Math.max(CC.width, CC.height);
+      (0, pC.E)(gC, cC, (() => {
+        hC(gC, new Path2D(CC.path), FC + (IC - CC.width * yC) / 2, zC + (IC - CC.height * yC) / 2, yC, wC, "black")
       }))
     }
 
-    function GU(UU, pU, aU, EU, cU, XU, dU) {
-      const HU = MU.TEXT_SHADOW_WIDTH;
-      for (const sU of [-1, 1])
-        for (const XU of [-1, 1]) SU(UU, pU, aU + HU * sU, EU + HU * XU, cU, dU);
-      SU(UU, pU, aU, EU, cU, XU)
+    function hC(CC, FC, zC, IC, wC, cC, gC) {
+      const yC = NC.TEXT_SHADOW_WIDTH;
+      for (const kC of [-1, 1])
+        for (const cC of [-1, 1]) TC(CC, FC, zC + yC * kC, IC + yC * cC, wC, gC);
+      TC(CC, FC, zC, IC, wC, cC)
     }
 
-    function SU(UU, pU, aU, EU, cU, XU) {
-      UU.save(), UU.translate(aU, EU), UU.scale(cU, cU), UU.fillStyle = XU, UU.fill(pU), UU.restore()
+    function TC(CC, FC, zC, IC, wC, cC) {
+      CC.save(), CC.translate(zC, IC), CC.scale(wC, wC), CC.fillStyle = cC, CC.fill(FC), CC.restore()
     }
 
-    function iU(UU, pU, aU) {
-      const EU = "object" === typeof UU && null !== UU ? UU : {},
-        cU = jU(EU.content, pU, aU);
-      let XU = 0,
-        dU = MU.VERTICAL_PADDING,
-        HU = 0;
-      for (const hU of cU) {
-        XU = Math.max(XU, hU.width + 2 * MU.HORIZONTAL_PADDING), dU += hU.height + MU.LINE_SPACING;
-        for (const UU of hU.items) HU += UU.chars
+    function BC(CC, FC, zC) {
+      const IC = "object" === typeof CC && null !== CC ? CC : {},
+        wC = XC(IC.content, FC, zC);
+      let cC = 0,
+        gC = NC.VERTICAL_PADDING,
+        yC = 0;
+      for (const GC of wC) {
+        cC = Math.max(cC, GC.width + 2 * NC.HORIZONTAL_PADDING), gC += GC.height + NC.LINE_SPACING;
+        for (const CC of GC.items) yC += CC.chars
       }
-      const sU = "string" === typeof EU.backgroundColor ? EU.backgroundColor : "#22283b";
+      const kC = "string" === typeof IC.backgroundColor ? IC.backgroundColor : "#22283b";
       return {
-        width: XU,
-        height: dU,
-        chars: HU,
-        draw: (UU, pU) => {
-          const EU = [];
-          if (UU.fillStyle = sU, UU.fillRect(0, 0, XU, dU), null === pU)
-            for (const XU of cU) XU.items.length > 0 && ZU(XU.items.map((UU => UU.content)), 0, XU.y, XU.height, UU, aU, EU);
+        width: cC,
+        height: gC,
+        chars: yC,
+        draw: (CC, FC) => {
+          const IC = [];
+          if (CC.fillStyle = kC, CC.fillRect(0, 0, cC, gC), null === FC)
+            for (const cC of wC) cC.items.length > 0 && xC(cC.items.map((CC => CC.content)), 0, cC.y, cC.height, CC, zC, IC);
           else {
-            let XU = 0;
-            for (const dU of cU)
-              for (const cU of dU.items) {
-                if (XU >= pU) break;
-                xU("text" === cU.content.kind ? {
-                  ...cU.content,
-                  text: cU.content.text.substring(0, pU - XU)
-                } : cU.content, cU.size.x, dU.y, dU.height, UU, aU, EU, cU.size.width), XU += cU.chars
+            let cC = 0;
+            for (const gC of wC)
+              for (const wC of gC.items) {
+                if (cC >= FC) break;
+                ZC("text" === wC.content.kind ? {
+                  ...wC.content,
+                  text: wC.content.text.substring(0, FC - cC)
+                } : wC.content, wC.size.x, gC.y, gC.height, CC, zC, IC, wC.size.width), cC += wC.chars
               }
           }
-          uU(EU, UU)
+          DC(IC, CC)
         }
       }
     }
 
-    function jU(UU, pU, aU) {
-      if (!Array.isArray(UU) || 0 === UU.length) return [];
-      const EU = [{
+    function XC(CC, FC, zC) {
+      if (!Array.isArray(CC) || 0 === CC.length) return [];
+      const IC = [{
         width: 0,
         height: 0,
         y: 0,
         items: []
       }];
-      for (const XU of WU(UU, MU.DEFAULT_FONT_SIZE, aU)) {
-        if ("text" !== XU.kind) {
-          EU[EU.length - 1].items.push({
-            content: XU,
+      for (const cC of WC(CC, NC.DEFAULT_FONT_SIZE, zC)) {
+        if ("text" !== cC.kind) {
+          IC[IC.length - 1].items.push({
+            content: cC,
             chars: 1,
             size: {
               x: 0,
@@ -1271,23 +1271,23 @@ export const modules = {
           });
           continue
         }
-        if (0 === XU.text.length) continue;
-        const UU = EU[EU.length - 1].items.reduce(((UU, pU) => {
-          return UU + ("text" === pU.content.kind ? (aU = pU.content.text, Array.from(aU).length) : pU.chars);
-          var aU
+        if (0 === cC.text.length) continue;
+        const CC = IC[IC.length - 1].items.reduce(((CC, FC) => {
+          return CC + ("text" === FC.content.kind ? (zC = FC.content.text, Array.from(zC).length) : FC.chars);
+          var zC
         }), 0);
-        sU(XU.text, UU).forEach(((UU, pU) => {
-          pU > 0 && EU.push({
+        kC(cC.text, CC).forEach(((CC, FC) => {
+          FC > 0 && IC.push({
             width: 0,
             height: 0,
             y: 0,
             items: []
-          }), UU.length > 0 && EU[EU.length - 1].items.push({
+          }), CC.length > 0 && IC[IC.length - 1].items.push({
             content: {
-              ...XU,
-              text: UU
+              ...cC,
+              text: CC
             },
-            chars: UU.length,
+            chars: CC.length,
             size: {
               x: 0,
               width: 0
@@ -1295,21 +1295,21 @@ export const modules = {
           })
         }))
       }
-      let cU = MU.VERTICAL_PADDING / 2;
-      for (const XU of EU) {
-        if (0 === XU.items.length) continue;
+      let wC = NC.VERTICAL_PADDING / 2;
+      for (const cC of IC) {
+        if (0 === cC.items.length) continue;
         const {
-          width: UU,
-          height: EU,
-          sizes: dU
-        } = IU(XU.items.map((UU => UU.content)), pU, aU);
-        XU.items.forEach(((UU, pU) => {
-          UU.size = dU[pU]
-        })), XU.width = UU, XU.height = EU, XU.y = cU, cU += EU + MU.LINE_SPACING
+          width: CC,
+          height: IC,
+          sizes: gC
+        } = bC(cC.items.map((CC => CC.content)), FC, zC);
+        cC.items.forEach(((CC, FC) => {
+          CC.size = gC[FC]
+        })), cC.width = CC, cC.height = IC, cC.y = wC, wC += IC + NC.LINE_SPACING
       }
-      return EU
+      return IC
     }
-    const eU = [{
+    const mC = [{
       healthFraction: .25,
       colour: "#ff0000"
     }, {
@@ -1320,362 +1320,362 @@ export const modules = {
       colour: "#00ff00"
     }];
 
-    function QU(UU, pU) {
-      const aU = null === UU || void 0 === UU ? void 0 : UU.foregroundColour;
-      if ("string" === typeof aU) return aU;
-      const EU = [...Array.isArray(aU) && aU.length > 0 ? aU : eU].sort(((UU, pU) => UU.healthFraction - pU.healthFraction)),
-        cU = EU.find((UU => pU <= UU.healthFraction));
-      return (null !== cU && void 0 !== cU ? cU : EU[EU.length - 1]).colour
+    function LC(CC, FC) {
+      const zC = null === CC || void 0 === CC ? void 0 : CC.foregroundColour;
+      if ("string" === typeof zC) return zC;
+      const IC = [...Array.isArray(zC) && zC.length > 0 ? zC : mC].sort(((CC, FC) => CC.healthFraction - FC.healthFraction)),
+        wC = IC.find((CC => FC <= CC.healthFraction));
+      return (null !== wC && void 0 !== wC ? wC : IC[IC.length - 1]).colour
     }
 
-    function tU(UU, pU) {
-      const aU = ["#000000", "#ffffff"].map((aU => (pU.fillStyle = aU, pU.fillStyle = UU, pU.fillStyle)));
-      return aU[0] === aU[1] && /^#[0-9a-f]{6}$/.test(aU[0]) ? parseInt(`${aU[0].slice(1)}ff`, 16) : null
+    function lC(CC, FC) {
+      const zC = ["#000000", "#ffffff"].map((zC => (FC.fillStyle = zC, FC.fillStyle = CC, FC.fillStyle)));
+      return zC[0] === zC[1] && /^#[0-9a-f]{6}$/.test(zC[0]) ? parseInt(`${zC[0].slice(1)}ff`, 16) : null
     }
 
-    function JU(UU) {
-      return "number" === typeof UU ? Math.max(0, Math.min(1, UU)) : null
+    function eC(CC) {
+      return "number" === typeof CC ? Math.max(0, Math.min(1, CC)) : null
     }
-    const yU = '],"health":';
+    const sC = '],"health":';
 
-    function kU(UU) {
-      const pU = UU.lastIndexOf(yU) + yU.length,
-        aU = UU.indexOf(",", pU),
-        EU = UU.slice(pU, aU),
-        cU = "null" === EU ? null : Number(EU);
-      return pU < yU.length || aU < 0 || Number.isNaN(cU) ? {
-        rest: UU,
-        health: JU(JSON.parse(UU).health)
+    function jC(CC) {
+      const FC = CC.lastIndexOf(sC) + sC.length,
+        zC = CC.indexOf(",", FC),
+        IC = CC.slice(FC, zC),
+        wC = "null" === IC ? null : Number(IC);
+      return FC < sC.length || zC < 0 || Number.isNaN(wC) ? {
+        rest: CC,
+        health: eC(JSON.parse(CC).health)
       } : {
-        rest: UU.slice(0, pU) + UU.slice(aU),
-        health: JU(cU)
+        rest: CC.slice(0, FC) + CC.slice(zC),
+        health: eC(wC)
       }
     }
-    var oU = aU(8705),
-      gU = aU(1641),
-      mU = aU(2969);
-    const wU = "#22283b",
-      OU = "#1a1e2d",
-      Up = 10,
-      pp = 3,
-      ap = 3;
-    var Ep = aU(2834),
-      cp = aU(42612);
-    const Xp = 64,
-      dp = 69;
+    var KC = zC(8752),
+      YC = zC(1631),
+      rC = zC(2974);
+    const AC = "#22283b",
+      oC = "#1a1e2d",
+      CF = 10,
+      FF = 3,
+      zF = 3;
+    var IF = zC(2821),
+      wF = zC(42369);
+    const cF = 64,
+      gF = 69;
 
-    function Hp(UU) {
-      return "object" !== typeof UU || null === UU || Array.isArray(UU) ? void 0 : UU
+    function yF(CC) {
+      return "object" !== typeof CC || null === CC || Array.isArray(CC) ? void 0 : CC
     }
-    const sp = new Set(oU.c);
+    const kF = new Set(KC.b);
 
-    function hp(UU, pU) {
-      return "string" === typeof UU ? CU(UU, pU) : pU
-    }
-
-    function Dp(UU) {
-      return hp(UU.width, pp)
+    function GF(CC, FC) {
+      return "string" === typeof CC ? fC(CC, FC) : FC
     }
 
-    function vp(UU, pU) {
-      var aU;
-      const EU = null !== (aU = UU.applyTo) && void 0 !== aU ? aU : "both";
-      return "both" === EU || EU === pU
+    function vF(CC) {
+      return GF(CC.width, FF)
     }
 
-    function Ap(UU) {
-      const pU = Dp(UU);
-      return "glow" === UU.style ? pU * ap : Math.ceil(pU / 2) + 1
+    function pF(CC, FC) {
+      var zC;
+      const IC = null !== (zC = CC.applyTo) && void 0 !== zC ? zC : "both";
+      return "both" === IC || IC === FC
     }
 
-    function np(UU, pU, aU) {
-      var EU, cU;
-      const XU = null !== (EU = Hp(UU.info)) && void 0 !== EU ? EU : {},
-        dU = "string" === typeof UU.name ? UU.name : "",
-        HU = XU.subtitle;
-      if (Array.isArray(XU.content) && 0 === XU.content.length && !(Array.isArray(HU) && HU.length > 0)) return null;
-      const sU = "number" === typeof UU.hideNameSeed ? UU.hideNameSeed : null,
-        DU = "" === dU || !0 === UU.mesh ? dU : (0, gU.b)(dU, !aU.canSeeRealPlayerNames, sU);
-      if (!DU && !XU.content) return null;
-      const AU = "string" === typeof UU.colour ? UU.colour : "default",
-        nU = Object.hasOwn(hU.o, AU) ? hU.o[AU] : void 0,
-        KU = XU.content ? WU(XU.content, MU.DEFAULT_FONT_SIZE, aU, nU) : [{
+    function nF(CC) {
+      const FC = vF(CC);
+      return "glow" === CC.style ? FC * zF : Math.ceil(FC / 2) + 1
+    }
+
+    function MF(CC, FC, zC) {
+      var IC, wC;
+      const cC = null !== (IC = yF(CC.info)) && void 0 !== IC ? IC : {},
+        gC = "string" === typeof CC.name ? CC.name : "",
+        yC = cC.subtitle;
+      if (Array.isArray(cC.content) && 0 === cC.content.length && !(Array.isArray(yC) && yC.length > 0)) return null;
+      const kC = "number" === typeof CC.hideNameSeed ? CC.hideNameSeed : null,
+        vC = "" === gC || !0 === CC.mesh ? gC : (0, YC.d)(gC, !zC.canSeeRealPlayerNames, kC);
+      if (!vC && !cC.content) return null;
+      const nC = "string" === typeof CC.colour ? CC.colour : "default",
+        MC = Object.hasOwn(GC.v, nC) ? GC.v[nC] : void 0,
+        iC = cC.content ? WC(cC.content, NC.DEFAULT_FONT_SIZE, zC, MC) : [{
           kind: "text",
-          text: DU,
-          size: MU.DEFAULT_FONT_SIZE,
-          colour: nU
+          text: vC,
+          size: NC.DEFAULT_FONT_SIZE,
+          colour: MC
         }],
-        VU = [],
-        bU = "boolean" === typeof UU.player ? UU.player : Array.isArray(UU.ranks),
-        CU = bU ? (0, cp.f)(XU.backgroundColor) : null;
-      CU && VU.push({
+        tC = [],
+        JC = "boolean" === typeof CC.player ? CC.player : Array.isArray(CC.ranks),
+        fC = JC ? (0, wF.f)(cC.backgroundColor) : null;
+      fC && tC.push({
         kind: "rank",
-        rank: CU
+        rank: fC
       });
-      for (const hU of Array.isArray(UU.ranks) ? UU.ranks : []) {
-        const UU = TU(hU);
-        null !== UU && void 0 !== UU && UU.nameTag && UU.visible && VU.push({
+      for (const GC of Array.isArray(CC.ranks) ? CC.ranks : []) {
+        const CC = SC(GC);
+        null !== CC && void 0 !== CC && CC.nameTag && CC.visible && tC.push({
           kind: "rank",
-          rank: UU
+          rank: CC
         })
       }
-      VU.push(...KU);
-      const rU = bU && "" !== dU ? aU.socialBadge(dU) : null;
-      null !== rU && VU.push({
+      tC.push(...iC);
+      const UC = JC && "" !== gC ? zC.socialBadge(gC) : null;
+      null !== UC && tC.push({
         kind: "rank",
-        rank: Ep.g[rU]
-      }), "number" === typeof UU.bs && VU.push({
+        rank: IF.i[UC]
+      }), "number" === typeof CC.Sk && tC.push({
         kind: "text",
-        text: ` ${UU.bs}m`,
-        size: MU.DEFAULT_FONT_SIZE,
+        text: ` ${CC.Sk}m`,
+        size: NC.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const fU = HU ? WU(HU, MU.DEFAULT_SUBTITLE_FONT_SIZE, aU) : null,
-        qU = Hp(XU.healthbar),
-        lU = Hp(XU.border),
-        RU = Array.isArray(UU.effects) ? UU.effects.filter((UU => "string" === typeof UU && sp.has(UU))) : [],
-        FU = IU(VU, pU, aU),
-        PU = IU(null !== fU && void 0 !== fU ? fU : [], pU, aU),
-        xU = {
-          width: MU.EFFECT_ICON_SIZE * RU.length,
-          height: RU.length > 0 ? MU.EFFECT_ICON_SIZE : 0
+      const PC = yC ? WC(yC, NC.DEFAULT_SUBTITLE_FONT_SIZE, zC) : null,
+        VC = yF(cC.healthbar),
+        aC = yF(cC.border),
+        HC = Array.isArray(CC.effects) ? CC.effects.filter((CC => "string" === typeof CC && kF.has(CC))) : [],
+        RC = bC(tC, FC, zC),
+        OC = bC(null !== PC && void 0 !== PC ? PC : [], FC, zC),
+        ZC = {
+          width: NC.EFFECT_ICON_SIZE * HC.length,
+          height: HC.length > 0 ? NC.EFFECT_ICON_SIZE : 0
         },
-        zU = lU && vp(lU, "nametag") ? Ap(lU) : 0,
-        YU = hp(null === qU || void 0 === qU ? void 0 : qU.height, Up),
-        NU = lU && vp(lU, "healthbar") ? Ap(lU) : 0,
-        LU = "never" === (null !== (cU = null === qU || void 0 === qU ? void 0 : qU.display) && void 0 !== cU ? cU : "onDamage") ? 0 : YU + NU,
-        GU = Math.max(xU.height, zU),
-        SU = Math.max(MU.VERTICAL_PADDING, LU, zU);
-      let iU = Math.max(FU.width, PU.width, xU.width);
-      if (lU) {
-        const UU = Ap(lU) + MU.HORIZONTAL_PADDING / 2;
-        iU = Math.max(iU, Math.max(FU.width, PU.width) + MU.HORIZONTAL_PADDING + 2 * UU)
+        EC = aC && pF(aC, "nametag") ? nF(aC) : 0,
+        uC = GF(null === VC || void 0 === VC ? void 0 : VC.height, CF),
+        qC = aC && pF(aC, "healthbar") ? nF(aC) : 0,
+        dC = "never" === (null !== (wC = null === VC || void 0 === VC ? void 0 : VC.display) && void 0 !== wC ? wC : "onDamage") ? 0 : uC + qC,
+        hC = Math.max(ZC.height, EC),
+        TC = Math.max(NC.VERTICAL_PADDING, dC, EC);
+      let BC = Math.max(RC.width, OC.width, ZC.width);
+      if (aC) {
+        const CC = nF(aC) + NC.HORIZONTAL_PADDING / 2;
+        BC = Math.max(BC, Math.max(RC.width, OC.width) + NC.HORIZONTAL_PADDING + 2 * CC)
       }
-      const jU = FU.height + PU.height + GU + SU,
-        eU = FU.width + MU.HORIZONTAL_PADDING,
-        JU = PU.width + MU.HORIZONTAL_PADDING,
-        yU = Math.max(eU, JU),
-        kU = (iU - yU) / 2,
-        oU = Math.max(xU.height, zU),
-        mU = {
-          y: jU - YU - NU,
-          height: YU
+      const XC = RC.height + OC.height + hC + TC,
+        mC = RC.width + NC.HORIZONTAL_PADDING,
+        eC = OC.width + NC.HORIZONTAL_PADDING,
+        sC = Math.max(mC, eC),
+        jC = (BC - sC) / 2,
+        KC = Math.max(ZC.height, EC),
+        rC = {
+          y: XC - uC - qC,
+          height: uC
         },
-        pp = UU => ({
-          filled: Math.round(yU * UU),
-          fill: QU(qU, UU),
-          back: null === qU || void 0 === qU ? void 0 : qU.backgroundColour
+        FF = CC => ({
+          filled: Math.round(sC * CC),
+          fill: LC(VC, CC),
+          back: null === VC || void 0 === VC ? void 0 : VC.backgroundColour
         });
-      let ap = !1;
-      const Dp = UU => (ap &&= null !== UU, UU),
-        np = {
-          ...aU,
-          iconImage: (UU, pU) => Dp(aU.iconImage(UU, pU)),
-          effectImage: UU => Dp(aU.effectImage(UU))
+      let zF = !1;
+      const vF = CC => (zF &&= null !== CC, CC),
+        MF = {
+          ...zC,
+          iconImage: (CC, FC) => vF(zC.iconImage(CC, FC)),
+          effectImage: CC => vF(zC.effectImage(CC))
         };
-      let Kp = null;
+      let iF = null;
       return {
-        width: iU,
-        height: jU,
-        draw: (UU, pU) => {
-          ap = !0;
-          const aU = [],
-            EU = {
-              x: kU,
-              y: oU,
-              width: yU,
-              height: FU.height
+        width: BC,
+        height: XC,
+        draw: (CC, FC) => {
+          zF = !0;
+          const zC = [],
+            IC = {
+              x: jC,
+              y: KC,
+              width: sC,
+              height: RC.height
             };
-          if ((0, vU.q)(UU, XU.backgroundColor, EU, wU), ZU(VU, (iU - eU) / 2 + MU.HORIZONTAL_PADDING / 2, oU, FU.height, UU, np, aU), fU) {
-            const pU = oU + FU.height,
-              EU = {
-                x: kU,
-                y: pU,
-                width: yU,
-                height: PU.height
+          if ((0, pC.t)(CC, cC.backgroundColor, IC, AC), xC(tC, (BC - mC) / 2 + NC.HORIZONTAL_PADDING / 2, KC, RC.height, CC, MF, zC), PC) {
+            const FC = KC + RC.height,
+              IC = {
+                x: jC,
+                y: FC,
+                width: sC,
+                height: OC.height
               };
-            (0, vU.q)(UU, XU.subtitleBackgroundColor, EU, OU), ZU(fU, (iU - JU) / 2 + MU.HORIZONTAL_PADDING / 2, pU, PU.height, UU, np, aU)
+            (0, pC.t)(CC, cC.subtitleBackgroundColor, IC, oC), xC(PC, (BC - eC) / 2 + NC.HORIZONTAL_PADDING / 2, FC, OC.height, CC, MF, zC)
           }
-          let cU = null;
-          if (null !== pU) {
+          let wC = null;
+          if (null !== FC) {
             const {
-              filled: aU,
-              fill: EU,
-              back: XU
-            } = pp(pU);
-            XU && (UU.fillStyle = XU, UU.fillRect(kU, mU.y, yU, mU.height)), UU.fillStyle = EU, UU.fillRect(kU, mU.y, aU, mU.height), cU = {
-              x: kU,
-              y: mU.y,
-              width: yU,
-              height: mU.height
+              filled: zC,
+              fill: IC,
+              back: cC
+            } = FF(FC);
+            cC && (CC.fillStyle = cC, CC.fillRect(jC, rC.y, sC, rC.height)), CC.fillStyle = IC, CC.fillRect(jC, rC.y, zC, rC.height), wC = {
+              x: jC,
+              y: rC.y,
+              width: sC,
+              height: rC.height
             }
           }
-          if (lU) {
-            const pU = [];
-            vp(lU, "nametag") && pU.push({
-              x: kU,
-              y: oU,
-              width: yU,
-              height: FU.height + (fU ? PU.height : 0)
-            }), cU && vp(lU, "healthbar") && pU.push(cU), pU.length > 0 && Mp(UU, lU, pU)
+          if (aC) {
+            const FC = [];
+            pF(aC, "nametag") && FC.push({
+              x: jC,
+              y: KC,
+              width: sC,
+              height: RC.height + (PC ? OC.height : 0)
+            }), wC && pF(aC, "healthbar") && FC.push(wC), FC.length > 0 && NF(CC, aC, FC)
           }
-          uU(aU, UU);
-          for (let XU = 0; XU < RU.length; XU++) {
-            const pU = np.effectImage(RU[XU]);
-            pU && (UU.imageSmoothingEnabled = !1, UU.drawImage(pU, 5 + dp * XU, 5, Xp, Xp))
+          DC(zC, CC);
+          for (let cC = 0; cC < HC.length; cC++) {
+            const FC = MF.effectImage(HC[cC]);
+            FC && (CC.imageSmoothingEnabled = !1, CC.drawImage(FC, 5 + gF * cC, 5, cF, cF))
           }
         },
-        bar: (UU, pU) => {
+        bar: (CC, FC) => {
           const {
-            y: aU
-          } = mU, EU = Math.round(kU);
-          if (!ap || lU || "never" === (null === qU || void 0 === qU ? void 0 : qU.display) || Math.abs(EU - kU) > 1e-6 || !Number.isInteger(aU) || !Number.isInteger(jU)) return null;
-          if (YU <= 0 || EU > 0 || EU + yU < Math.ceil(iU)) return null;
-          if (Kp ??= Math.max(BU(VU, oU, FU.height, pU), BU(null !== fU && void 0 !== fU ? fU : [], oU + FU.height, PU.height, pU)), !(Kp <= aU)) return null;
-          const cU = {
-            top: aU,
-            rows: YU
+            y: zC
+          } = rC, IC = Math.round(jC);
+          if (!zF || aC || "never" === (null === VC || void 0 === VC ? void 0 : VC.display) || Math.abs(IC - jC) > 1e-6 || !Number.isInteger(zC) || !Number.isInteger(XC)) return null;
+          if (uC <= 0 || IC > 0 || IC + sC < Math.ceil(BC)) return null;
+          if (iF ??= Math.max(QC(tC, KC, RC.height, FC), QC(null !== PC && void 0 !== PC ? PC : [], KC + RC.height, OC.height, FC)), !(iF <= zC)) return null;
+          const wC = {
+            top: zC,
+            rows: uC
           };
-          if (null === UU) return {
-            ...cU,
+          if (null === CC) return {
+            ...wC,
             split: 0,
             fill: 0,
             back: 0
           };
-          const XU = pp(UU),
-            dU = tU(XU.fill, pU),
-            HU = XU.back ? tU(XU.back, pU) : 0;
-          return null === dU || null === HU ? null : {
-            ...cU,
-            split: Math.max(0, EU + XU.filled),
-            fill: dU,
-            back: HU
+          const cC = FF(CC),
+            gC = lC(cC.fill, FC),
+            yC = cC.back ? lC(cC.back, FC) : 0;
+          return null === gC || null === yC ? null : {
+            ...wC,
+            split: Math.max(0, IC + cC.filled),
+            fill: gC,
+            back: yC
           }
         }
       }
     }
 
-    function Mp(UU, pU, aU) {
-      const EU = Dp(pU),
-        cU = EU / 2,
-        XU = UU => UU.width > 0 && UU.height > 0,
-        dU = aU.map((UU => ({
-          x: UU.x + cU,
-          y: UU.y + cU,
-          width: UU.width - EU,
-          height: UU.height - EU
-        }))).filter(XU);
-      if (0 === dU.length) return;
-      const HU = pU => {
-        const aU = pU.filter(XU);
-        if (0 !== aU.length) {
-          UU.beginPath();
-          for (const pU of aU) UU.rect(pU.x, pU.y, pU.width, pU.height);
-          UU.stroke()
+    function NF(CC, FC, zC) {
+      const IC = vF(FC),
+        wC = IC / 2,
+        cC = CC => CC.width > 0 && CC.height > 0,
+        gC = zC.map((CC => ({
+          x: CC.x + wC,
+          y: CC.y + wC,
+          width: CC.width - IC,
+          height: CC.height - IC
+        }))).filter(cC);
+      if (0 === gC.length) return;
+      const yC = FC => {
+        const zC = FC.filter(cC);
+        if (0 !== zC.length) {
+          CC.beginPath();
+          for (const FC of zC) CC.rect(FC.x, FC.y, FC.width, FC.height);
+          CC.stroke()
         }
       };
-      var sU;
-      if (UU.save(), (0, vU.w)(UU, "strokeStyle", (0, vU.i)(UU, pU.colour, (0, vU.e)(dU), "black"), "black"), UU.lineWidth = EU, UU.lineJoin = "round", "glow" === pU.style)(0, vU.w)(UU, "shadowColor", null !== (sU = (0, mU.h)(pU.colour)) && void 0 !== sU ? sU : "black", "black"), UU.shadowBlur = EU * ap, HU(dU), HU(dU);
-      else if ("double" === pU.style) {
-        HU(dU);
-        const UU = EU + 2;
-        HU(dU.map((pU => ({
-          x: pU.x + UU,
-          y: pU.y + UU,
-          width: pU.width - 2 * UU,
-          height: pU.height - 2 * UU
+      var kC;
+      if (CC.save(), (0, pC.B)(CC, "strokeStyle", (0, pC.l)(CC, FC.colour, (0, pC.g)(gC), "black"), "black"), CC.lineWidth = IC, CC.lineJoin = "round", "glow" === FC.style)(0, pC.B)(CC, "shadowColor", null !== (kC = (0, rC.g)(FC.colour)) && void 0 !== kC ? kC : "black", "black"), CC.shadowBlur = IC * zF, yC(gC), yC(gC);
+      else if ("double" === FC.style) {
+        yC(gC);
+        const CC = IC + 2;
+        yC(gC.map((FC => ({
+          x: FC.x + CC,
+          y: FC.y + CC,
+          width: FC.width - 2 * CC,
+          height: FC.height - 2 * CC
         }))))
-      } else HU(dU);
-      UU.restore()
+      } else yC(gC);
+      CC.restore()
     }
-    var Kp = aU(768);
-    const Vp = /[\u3041-\u3096\u30a1-\u30fa\uff66-\uff6f\uff71-\uff9d]/g,
-      bp = 3,
-      Cp = "\u3001\u3002\uff0c\uff0e\uff64\uff61\u300d\u300f\u3011\uff09\uff3d\uff5d\u3015\u3009\u300b\uff63)\u30fc\uff70\uff9e\uff9f\u309b\u309c\u3041\u3043\u3045\u3047\u3049\u3063\u3083\u3085\u3087\u308e\u3095\u3096\u30a1\u30a3\u30a5\u30a7\u30a9\u30c3\u30e3\u30e5\u30e7\u30ee\u30f5\u30f6\uff67\uff68\uff69\uff6a\uff6b\uff6c\uff6d\uff6e\uff6f",
-      rp = new RegExp(`^(?:[${Cp}\u30fb\uff1a\uff1b\uff01\uff1f?!,.:;\\]}\uff65\u30fd\u30fe\u309d\u309e\u3005\uff5e\u301c\u2026\u2025\\udc00-\\udfff]|\\u200d|\\p{M}|\\p{Emoji_Modifier})`, "u"),
-      Tp = /[\uff08\uff3b\uff5b\u3014\u3008\u300a\u300c\u300e\u3010([{\uff62]|\u200d/,
-      fp = /[0-9A-Za-z\u00c0-\u024f'\u2019_@#$%\uff10-\uff19\uff21-\uff3a\uff41-\uff5a]/,
-      Wp = new RegExp(`${fp.source}[.,:/&=+-]{0,3}$`),
-      qp = new RegExp(`^(?:${fp.source}|[/&=+-])`),
-      lp = /[\u3041-\u3096\u30a1-\u30fa\uff66-\uff6f\uff71-\uff9d]|\p{Script=Han}/u,
-      Rp = new RegExp(`^[${Cp}]{1,2}(?![${Cp}])`),
-      Fp = /(?:^|\P{RI})(?:\p{RI}{2})*\p{RI}$/u;
+    var iF = zC(810);
+    const tF = /[\u3041-\u3096\u30a1-\u30fa\uff66-\uff6f\uff71-\uff9d]/g,
+      JF = 3,
+      fF = "\u3001\u3002\uff0c\uff0e\uff64\uff61\u300d\u300f\u3011\uff09\uff3d\uff5d\u3015\u3009\u300b\uff63)\u30fc\uff70\uff9e\uff9f\u309b\u309c\u3041\u3043\u3045\u3047\u3049\u3063\u3083\u3085\u3087\u308e\u3095\u3096\u30a1\u30a3\u30a5\u30a7\u30a9\u30c3\u30e3\u30e5\u30e7\u30ee\u30f5\u30f6\uff67\uff68\uff69\uff6a\uff6b\uff6c\uff6d\uff6e\uff6f",
+      UF = new RegExp(`^(?:[${fF}\u30fb\uff1a\uff1b\uff01\uff1f?!,.:;\\]}\uff65\u30fd\u30fe\u309d\u309e\u3005\uff5e\u301c\u2026\u2025\\udc00-\\udfff]|\\u200d|\\p{M}|\\p{Emoji_Modifier})`, "u"),
+      SF = /[\uff08\uff3b\uff5b\u3014\u3008\u300a\u300c\u300e\u3010([{\uff62]|\u200d/,
+      PF = /[0-9A-Za-z\u00c0-\u024f'\u2019_@#$%\uff10-\uff19\uff21-\uff3a\uff41-\uff5a]/,
+      WF = new RegExp(`${PF.source}[.,:/&=+-]{0,3}$`),
+      VF = new RegExp(`^(?:${PF.source}|[/&=+-])`),
+      aF = /[\u3041-\u3096\u30a1-\u30fa\uff66-\uff6f\uff71-\uff9d]|\p{Script=Han}/u,
+      HF = new RegExp(`^[${fF}]{1,2}(?![${fF}])`),
+      RF = /(?:^|\P{RI})(?:\p{RI}{2})*\p{RI}$/u;
 
-    function Pp(UU) {
-      return UU.split("\n").some((UU => new Set(UU.match(Vp)).size >= bp))
-    }
-
-    function Ip(UU, pU) {
-      const [aU, EU] = [UU[pU - 1], UU[pU]];
-      return aU === EU && aU === UU[pU - 2] && aU === UU[pU - 3] && !fp.test(EU) || !rp.test(UU.slice(pU, pU + 2)) && !Tp.test(aU) && !(qp.test(EU) && Wp.test(UU.slice(Math.max(0, pU - 4), pU))) && !Fp.test(UU.slice(0, pU))
+    function OF(CC) {
+      return CC.split("\n").some((CC => new Set(CC.match(tF)).size >= JF))
     }
 
-    function Zp(UU, pU) {
-      const aU = Math.max(UU.lastIndexOf(" ", pU), UU.lastIndexOf("\u3000", pU));
-      if (aU >= .6 * pU) return aU;
-      for (let EU = pU; EU > 0; EU--)
-        if (Ip(UU, EU)) return EU;
-      return pU > 1 && /[\udc00-\udfff]/.test(UU[pU]) ? pU - 1 : pU
+    function bF(CC, FC) {
+      const [zC, IC] = [CC[FC - 1], CC[FC]];
+      return zC === IC && zC === CC[FC - 2] && zC === CC[FC - 3] && !PF.test(IC) || !UF.test(CC.slice(FC, FC + 2)) && !SF.test(zC) && !(VF.test(IC) && WF.test(CC.slice(Math.max(0, FC - 4), FC))) && !RF.test(CC.slice(0, FC))
     }
 
-    function xp(UU, pU) {
-      const aU = [];
-      let EU = UU.trim();
+    function xF(CC, FC) {
+      const zC = Math.max(CC.lastIndexOf(" ", FC), CC.lastIndexOf("\u3000", FC));
+      if (zC >= .6 * FC) return zC;
+      for (let IC = FC; IC > 0; IC--)
+        if (bF(CC, IC)) return IC;
+      return FC > 1 && /[\udc00-\udfff]/.test(CC[FC]) ? FC - 1 : FC
+    }
+
+    function ZF(CC, FC) {
+      const zC = [];
+      let IC = CC.trim();
       for (;
-        "" !== EU && !pU(EU);) {
-        let UU = 1;
-        for (; UU < EU.length && pU(EU.slice(0, UU + 1).trimEnd());) UU++;
-        const cU = Zp(EU, UU);
-        aU.push(EU.slice(0, cU).trimEnd()), EU = EU.slice(cU).trimStart()
+        "" !== IC && !FC(IC);) {
+        let CC = 1;
+        for (; CC < IC.length && FC(IC.slice(0, CC + 1).trimEnd());) CC++;
+        const wC = xF(IC, CC);
+        zC.push(IC.slice(0, wC).trimEnd()), IC = IC.slice(wC).trimStart()
       }
-      return "" === EU && aU.length > 0 ? aU : [...aU, EU]
+      return "" === IC && zC.length > 0 ? zC : [...zC, IC]
     }
 
-    function zp(UU, pU) {
-      if (!Pp(UU)) return UU;
-      const aU = UU.split("\n");
-      return aU.map(((UU, EU) => {
-        var cU;
-        const XU = EU > 0 && aU[EU - 1].length === pU && (null === (cU = Rp.exec(UU)) || void 0 === cU ? void 0 : cU[0]) || "",
-          dU = UU.slice(XU.length);
-        return 0 === EU ? UU : `${XU}${""!==XU&&""===dU?"":"\n"}${dU}`
+    function EF(CC, FC) {
+      if (!OF(CC)) return CC;
+      const zC = CC.split("\n");
+      return zC.map(((CC, IC) => {
+        var wC;
+        const cC = IC > 0 && zC[IC - 1].length === FC && (null === (wC = HF.exec(CC)) || void 0 === wC ? void 0 : wC[0]) || "",
+          gC = CC.slice(cC.length);
+        return 0 === IC ? CC : `${cC}${""!==cC&&""===gC?"":"\n"}${gC}`
       })).join("")
     }
 
-    function Bp(UU) {
-      const pU = /(\d*\.?\d+)px/.exec(UU);
-      return pU ? Number(pU[1]) : null
+    function QF(CC) {
+      const FC = /(\d*\.?\d+)px/.exec(CC);
+      return FC ? Number(FC[1]) : null
     }
 
-    function Yp(UU, pU, aU) {
-      for (const EU of pU) {
-        UU.font = EU;
-        const pU = Bp(UU.font),
-          cU = Np(EU);
-        if (null !== pU && Math.abs(pU - aU) <= .5 && UU.font.toLowerCase().includes(cU.toLowerCase())) return EU
+    function DF(CC, FC, zC) {
+      for (const IC of FC) {
+        CC.font = IC;
+        const FC = QF(CC.font),
+          wC = uF(IC);
+        if (null !== FC && Math.abs(FC - zC) <= .5 && CC.font.toLowerCase().includes(wC.toLowerCase())) return IC
       }
       return null
     }
 
-    function Np(UU) {
-      return UU.split(/[\s,]+/).pop()
+    function uF(CC) {
+      return CC.split(/[\s,]+/).pop()
     }
-    let Lp = !1;
+    let qF = !1;
 
-    function Gp(UU, pU, EU) {
-      Lp || (Lp = !0, Promise.resolve().then((() => aU(1718))).then((aU => {
+    function dF(CC, FC, IC) {
+      qF || (qF = !0, Promise.resolve().then((() => zC(1707))).then((zC => {
         let {
-          bC: cU
-        } = aU;
-        cU(new Error("A canvas didn't take canvasTxt's font"), {
-          font: UU,
-          pA: pU,
-          drawnWith: null !== EU && void 0 !== EU ? EU : "the kept font, scaled"
+          bS: wC
+        } = zC;
+        wC(new Error("A canvas didn't take canvasTxt's font"), {
+          font: CC,
+          Kp: FC,
+          drawnWith: null !== IC && void 0 !== IC ? IC : "the kept font, scaled"
         })
       })).catch((() => {})))
     }
-    const Sp = /^[^\P{Emoji_Presentation}\p{Regional_Indicator}\p{Emoji_Modifier}]+$/u,
-      ip = {
+    const hF = /^[^\P{Emoji_Presentation}\p{Regional_Indicator}\p{Emoji_Modifier}]+$/u,
+      TF = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -1686,524 +1686,524 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(UU, pU, aU, EU, cU, XU) {
-          if (cU <= 0 || XU <= 0 || this.fontSize <= 0) return {
+        drawText: function(CC, FC, zC, IC, wC, cC) {
+          if (wC <= 0 || cC <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            contextPx: dU,
-            scale: HU
-          } = this.setFont(UU);
-          if (1 !== HU) {
-            UU.save();
+            contextPx: gC,
+            scale: yC
+          } = this.setFont(CC);
+          if (1 !== yC) {
+            CC.save();
             try {
-              return UU.scale(HU, HU), {
-                height: this.drawLines(UU, pU, aU / HU, EU / HU, cU / HU, XU / HU, dU).height * HU
+              return CC.scale(yC, yC), {
+                height: this.drawLines(CC, FC, zC / yC, IC / yC, wC / yC, cC / yC, gC).height * yC
               }
             } finally {
-              UU.restore()
+              CC.restore()
             }
           }
-          return this.drawLines(UU, pU, aU, EU, cU, XU, dU)
+          return this.drawLines(CC, FC, zC, IC, wC, cC, gC)
         },
-        setFont: function(UU) {
+        setFont: function(CC) {
           const {
-            fontStyle: pU,
-            fontVariant: aU,
-            fontWeight: EU,
-            fontSize: cU,
-            font: XU
-          } = this, dU = [pU, aU, EU, `${cU}px`, XU].filter(Boolean).join(" "), HU = [
-            [EU, `${cU}px`, Np(XU)].filter(Boolean).join(" "), `${cU}px sans-serif`
-          ], sU = UU.font, hU = Yp(UU, [dU, ...HU], cU);
-          hU !== dU && Gp(dU, sU, hU);
-          const DU = Bp(UU.font);
-          return null === hU && null !== DU && DU > 0 ? {
-            contextPx: DU,
-            scale: cU / DU
+            fontStyle: FC,
+            fontVariant: zC,
+            fontWeight: IC,
+            fontSize: wC,
+            font: cC
+          } = this, gC = [FC, zC, IC, `${wC}px`, cC].filter(Boolean).join(" "), yC = [
+            [IC, `${wC}px`, uF(cC)].filter(Boolean).join(" "), `${wC}px sans-serif`
+          ], kC = CC.font, GC = DF(CC, [gC, ...yC], wC);
+          GC !== gC && dF(gC, kC, GC);
+          const vC = QF(CC.font);
+          return null === GC && null !== vC && vC > 0 ? {
+            contextPx: vC,
+            scale: wC / vC
           } : {
-            contextPx: cU,
+            contextPx: wC,
             scale: 1
           }
         },
-        shrinkToFit: function(UU, pU, aU, EU) {
-          let cU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        shrinkToFit: function(CC, FC, zC, IC) {
+          let wC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
           const {
-            scale: XU
-          } = this.setFont(UU), dU = pU => pU.split("\n").reduce(((pU, aU) => Math.max(pU, UU.measureText(aU).width * XU)), 0);
-          if (dU((0, Kp.K)(pU)) <= aU) return 1;
+            scale: cC
+          } = this.setFont(CC), gC = FC => FC.split("\n").reduce(((FC, zC) => Math.max(FC, CC.measureText(zC).width * cC)), 0);
+          if (gC((0, iF.M)(FC)) <= zC) return 1;
           const {
-            text: HU,
-            rows: sU,
-            rowHeight: hU
-          } = this.wrapLines(UU, pU, aU / XU), DU = HU.split("\n"), vU = UU => (UU + 1) * hU * XU, AU = UU => "" !== UU.trim(), nU = sU.findIndex(AU), MU = [...sU].reverse().findIndex(AU), KU = vU(sU.length - 2 * nU) > EU + .8 * this.fontSize, VU = vU(sU.length - 2 * MU - 2) > EU - .2 * this.fontSize;
-          if (sU.length === DU.length || !KU && !VU) return 1;
-          const bU = DU.map((UU => UU.trim()));
-          if (1 === new Set(bU.join("").replaceAll("\ufe0f", "")).size) return 1;
-          const CU = Math.max(.4, Math.min(.99 * aU / dU(HU), EU / vU(DU.length)));
-          if (cU && HU.length <= 200)
-            for (let rU = .98; rU >= 1.25 * CU; rU -= .02) {
-              if (vU(this.wrapLines(UU, HU, .99 * aU / XU / rU).rows.length) * rU <= EU) return rU
+            text: yC,
+            rows: kC,
+            rowHeight: GC
+          } = this.wrapLines(CC, FC, zC / cC), vC = yC.split("\n"), pC = CC => (CC + 1) * GC * cC, nC = CC => "" !== CC.trim(), MC = kC.findIndex(nC), NC = [...kC].reverse().findIndex(nC), iC = pC(kC.length - 2 * MC) > IC + .8 * this.fontSize, tC = pC(kC.length - 2 * NC - 2) > IC - .2 * this.fontSize;
+          if (kC.length === vC.length || !iC && !tC) return 1;
+          const JC = vC.map((CC => CC.trim()));
+          if (1 === new Set(JC.join("").replaceAll("\ufe0f", "")).size) return 1;
+          const fC = Math.max(.4, Math.min(.99 * zC / gC(yC), IC / pC(vC.length)));
+          if (wC && yC.length <= 200)
+            for (let UC = .98; UC >= 1.25 * fC; UC -= .02) {
+              if (pC(this.wrapLines(CC, yC, .99 * zC / cC / UC).rows.length) * UC <= IC) return UC
             }
-          return CU
+          return fC
         },
-        evenEmojiRows: function(UU, pU, aU, EU, cU, XU) {
-          const dU = {
-              text: pU,
+        evenEmojiRows: function(CC, FC, zC, IC, wC, cC) {
+          const gC = {
+              text: FC,
               shrink: 1
             },
             {
-              fontSize: HU
+              fontSize: yC
             } = this,
             {
-              scale: sU
-            } = this.setFont(UU),
-            hU = pU => UU.measureText(pU).width * sU / EU,
-            DU = Math.ceil(XU / 2),
-            vU = [],
-            AU = pU.split("\n").map((UU => {
-              var pU;
-              if (!(UU.length === XU || UU.length === XU - 1 && /[\udc00-\udfff]$/.test(UU)) || !Sp.test(UU) || hU(UU) <= 1) return UU;
-              const aU = null !== (pU = UU.match(new RegExp(`.{1,${DU}}`, "gu"))) && void 0 !== pU ? pU : [];
-              return vU.push(...aU), aU.join("\n")
+              scale: kC
+            } = this.setFont(CC),
+            GC = FC => CC.measureText(FC).width * kC / IC,
+            vC = Math.ceil(cC / 2),
+            pC = [],
+            nC = FC.split("\n").map((CC => {
+              var FC;
+              if (!(CC.length === cC || CC.length === cC - 1 && /[\udc00-\udfff]$/.test(CC)) || !hF.test(CC) || GC(CC) <= 1) return CC;
+              const zC = null !== (FC = CC.match(new RegExp(`.{1,${vC}}`, "gu"))) && void 0 !== FC ? FC : [];
+              return pC.push(...zC), zC.join("\n")
             })).join("\n");
-          if (0 === vU.length) return dU;
-          const nU = Math.max(...vU.map(hU)),
-            MU = nU > 1 ? .99 / nU : 1;
-          if (MU < .85) return dU;
-          const KU = this.measureRows(UU, pU, aU, EU, cU);
-          this.fontSize = HU * MU;
-          const VU = this.measureRows(UU, AU, aU * MU, EU, cU),
+          if (0 === pC.length) return gC;
+          const MC = Math.max(...pC.map(GC)),
+            NC = MC > 1 ? .99 / MC : 1;
+          if (NC < .85) return gC;
+          const iC = this.measureRows(CC, FC, zC, IC, wC);
+          this.fontSize = yC * NC;
+          const tC = this.measureRows(CC, nC, zC * NC, IC, wC),
             {
-              scale: bU
-            } = this.setFont(UU),
-            CU = vU.every((pU => UU.measureText(pU).width * bU <= EU));
-          if (this.fontSize = HU, !CU) return dU;
-          const rU = VU.numRows < KU.numRows,
-            TU = 1 === MU && VU.numRows === KU.numRows,
-            fU = TU ? Math.max(1, .01 * KU.numInView) : 0;
-          return !rU && !TU || VU.unevenness >= KU.unevenness || VU.numInView < KU.numInView - fU ? dU : {
-            text: AU,
-            shrink: MU
+              scale: JC
+            } = this.setFont(CC),
+            fC = pC.every((FC => CC.measureText(FC).width * JC <= IC));
+          if (this.fontSize = yC, !fC) return gC;
+          const UC = tC.numRows < iC.numRows,
+            SC = 1 === NC && tC.numRows === iC.numRows,
+            PC = SC ? Math.max(1, .01 * iC.numInView) : 0;
+          return !UC && !SC || tC.unevenness >= iC.unevenness || tC.numInView < iC.numInView - PC ? gC : {
+            text: nC,
+            shrink: NC
           }
         },
-        measureRows: function(UU, pU, aU, EU, cU) {
+        measureRows: function(CC, FC, zC, IC, wC) {
           const {
-            scale: XU
-          } = this.setFont(UU), {
-            rows: dU,
-            rowHeight: HU
-          } = this.wrapLines(UU, pU, EU / XU), sU = aU + (cU + this.fontSize - HU * XU * (dU.length - 1)) / 2;
-          let hU = 0,
-            DU = 0,
-            vU = null;
-          for (const [AU, nU] of dU.entries()) {
-            const pU = nU.trim(),
+            scale: cC
+          } = this.setFont(CC), {
+            rows: gC,
+            rowHeight: yC
+          } = this.wrapLines(CC, FC, IC / cC), kC = zC + (wC + this.fontSize - yC * cC * (gC.length - 1)) / 2;
+          let GC = 0,
+            vC = 0,
+            pC = null;
+          for (const [nC, MC] of gC.entries()) {
+            const FC = MC.trim(),
               {
-                width: aU,
-                actualBoundingBoxAscent: EU,
-                actualBoundingBoxDescent: dU
-              } = UU.measureText(pU),
-              MU = sU + AU * HU * XU;
-            MU - EU * XU > -1 && MU + dU * XU < cU + 1 && (hU += pU.replace(/[\udc00-\udfff]|\ufe0f/g, "").length), DU += null === vU ? 0 : Math.abs(aU - vU) * XU / this.fontSize, vU = aU
+                width: zC,
+                actualBoundingBoxAscent: IC,
+                actualBoundingBoxDescent: gC
+              } = CC.measureText(FC),
+              NC = kC + nC * yC * cC;
+            NC - IC * cC > -1 && NC + gC * cC < wC + 1 && (GC += FC.replace(/[\udc00-\udfff]|\ufe0f/g, "").length), vC += null === pC ? 0 : Math.abs(zC - pC) * cC / this.fontSize, pC = zC
           }
           return {
-            numRows: dU.length,
-            numInView: hU,
-            unevenness: DU
+            numRows: gC.length,
+            numInView: GC,
+            unevenness: vC
           }
         },
-        drawLines: function(UU, pU, aU, EU, cU, XU, dU) {
-          const HU = aU + cU,
-            sU = EU + XU;
-          let hU, DU = EU + XU / 2 + dU / 2;
-          "right" === this.align ? (hU = HU, UU.textAlign = "right") : "left" === this.align ? (hU = aU, UU.textAlign = "left") : (hU = aU + cU / 2, UU.textAlign = "center");
+        drawLines: function(CC, FC, zC, IC, wC, cC, gC) {
+          const yC = zC + wC,
+            kC = IC + cC;
+          let GC, vC = IC + cC / 2 + gC / 2;
+          "right" === this.align ? (GC = yC, CC.textAlign = "right") : "left" === this.align ? (GC = zC, CC.textAlign = "left") : (GC = zC + wC / 2, CC.textAlign = "center");
           const {
-            rows: vU,
-            rowHeight: AU
-          } = this.wrapLines(UU, pU, cU), nU = AU * (vU.length - 1), MU = nU / 2;
-          let KU = EU;
-          "top" === this.vAlign ? DU = EU + dU : "bottom" === this.vAlign ? (DU = sU - nU, KU = sU) : (KU = EU + XU / 2, DU -= MU), vU.forEach((pU => {
-            pU = pU.trim(), UU.fillText(pU, hU, DU), DU += AU
-          })), this.debug && (UU.lineWidth = 3, UU.strokeStyle = "#00909e", UU.strokeRect(aU, EU, cU, XU), UU.lineWidth = 2, UU.strokeStyle = "#f6d743", UU.beginPath(), UU.moveTo(hU, EU), UU.lineTo(hU, sU), UU.stroke(), UU.strokeStyle = "#ff6363", UU.beginPath(), UU.moveTo(aU, KU), UU.lineTo(HU, KU), UU.stroke());
+            rows: pC,
+            rowHeight: nC
+          } = this.wrapLines(CC, FC, wC), MC = nC * (pC.length - 1), NC = MC / 2;
+          let iC = IC;
+          "top" === this.vAlign ? vC = IC + gC : "bottom" === this.vAlign ? (vC = kC - MC, iC = kC) : (iC = IC + cC / 2, vC -= NC), pC.forEach((FC => {
+            FC = FC.trim(), CC.fillText(FC, GC, vC), vC += nC
+          })), this.debug && (CC.lineWidth = 3, CC.strokeStyle = "#00909e", CC.strokeRect(zC, IC, wC, cC), CC.lineWidth = 2, CC.strokeStyle = "#f6d743", CC.beginPath(), CC.moveTo(GC, IC), CC.lineTo(GC, kC), CC.stroke(), CC.strokeStyle = "#ff6363", CC.beginPath(), CC.moveTo(zC, iC), CC.lineTo(yC, iC), CC.stroke());
           return {
-            height: nU + AU
+            height: MC + nC
           }
         },
-        wrapLines: function(UU, pU, aU) {
-          for (const HU of new Set(pU)) {
-            UU.measureText(HU).width >= aU && (pU = pU.replaceAll(HU, ""))
+        wrapLines: function(CC, FC, zC) {
+          for (const yC of new Set(FC)) {
+            CC.measureText(yC).width >= zC && (FC = FC.replaceAll(yC, ""))
           }
-          pU = (0, Kp.K)(pU);
-          const EU = [],
-            cU = pU.split("\n"),
-            XU = this.justify ? UU.measureText("\u200a").width : 0,
-            dU = Pp(pU);
-          return cU.forEach((pU => {
-            let cU = UU.measureText(pU).width;
-            if (cU <= aU) EU.push(pU);
-            else if (dU && (HU = pU, lp.test(HU))) EU.push(...xp(pU, (pU => UU.measureText(pU).width <= aU)));
+          FC = (0, iF.M)(FC);
+          const IC = [],
+            wC = FC.split("\n"),
+            cC = this.justify ? CC.measureText("\u200a").width : 0,
+            gC = OF(FC);
+          return wC.forEach((FC => {
+            let wC = CC.measureText(FC).width;
+            if (wC <= zC) IC.push(FC);
+            else if (gC && (yC = FC, aF.test(yC))) IC.push(...ZF(FC, (FC => CC.measureText(FC).width <= zC)));
             else {
-              let dU = pU;
-              const HU = aU;
-              let sU, hU, DU;
-              for (cU = UU.measureText(dU).width; cU > HU;) {
-                for (sU = 0, hU = 0, DU = ""; hU < HU;) sU++, DU = dU.substr(0, sU), hU = UU.measureText(DU).width;
-                sU--, DU = DU.substr(0, sU);
-                const pU = sU;
-                if (" " !== dU.substr(sU, 1)) {
+              let gC = FC;
+              const yC = zC;
+              let kC, GC, vC;
+              for (wC = CC.measureText(gC).width; wC > yC;) {
+                for (kC = 0, GC = 0, vC = ""; GC < yC;) kC++, vC = gC.substr(0, kC), GC = CC.measureText(vC).width;
+                kC--, vC = vC.substr(0, kC);
+                const FC = kC;
+                if (" " !== gC.substr(kC, 1)) {
                   for (;
-                    " " !== dU.substr(sU, 1) && 0 !== sU;) sU--;
-                  0 === sU && (sU = pU), DU = dU.substr(0, sU)
+                    " " !== gC.substr(kC, 1) && 0 !== kC;) kC--;
+                  0 === kC && (kC = FC), vC = gC.substr(0, kC)
                 }
-                DU = this.justify ? this.justifyLine(UU, DU, XU, "\u200a", aU) : DU, dU = dU.substr(sU), cU = UU.measureText(dU).width, EU.push(DU)
+                vC = this.justify ? this.justifyLine(CC, vC, cC, "\u200a", zC) : vC, gC = gC.substr(kC), wC = CC.measureText(gC).width, IC.push(vC)
               }
-              cU > 0 && EU.push(dU)
+              wC > 0 && IC.push(gC)
             }
-            var HU
+            var yC
           })), {
-            text: pU,
-            rows: EU,
-            rowHeight: this.lineHeight ? this.lineHeight : this.getTextHeight(UU, pU)
+            text: FC,
+            rows: IC,
+            rowHeight: this.lineHeight ? this.lineHeight : this.getTextHeight(CC, FC)
           }
         },
-        getTextHeight: function(UU, pU) {
-          const aU = UU.textBaseline;
-          UU.textBaseline = "bottom";
+        getTextHeight: function(CC, FC) {
+          const zC = CC.textBaseline;
+          CC.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: EU
-          } = UU.measureText(pU);
-          return UU.textBaseline = aU, EU
+            actualBoundingBoxAscent: IC
+          } = CC.measureText(FC);
+          return CC.textBaseline = zC, IC
         },
-        justifyLine: function(UU, pU, aU, EU, cU) {
-          const XU = pU.trim(),
-            dU = UU.measureText(XU).width,
-            HU = XU.split(/\s+/).length - 1,
-            sU = Math.floor((cU - dU) / aU);
-          if (HU <= 0 || sU <= 0) return XU;
-          const hU = Math.floor(sU / HU);
-          let DU = sU - HU * hU,
-            vU = [];
-          for (let AU = 0; AU < hU; AU++) vU.push(EU);
-          vU = vU.join("");
-          return XU.replace(/\s+/g, (UU => {
-            const pU = DU > 0 ? vU + EU : vU;
-            return DU--, UU + pU
+        justifyLine: function(CC, FC, zC, IC, wC) {
+          const cC = FC.trim(),
+            gC = CC.measureText(cC).width,
+            yC = cC.split(/\s+/).length - 1,
+            kC = Math.floor((wC - gC) / zC);
+          if (yC <= 0 || kC <= 0) return cC;
+          const GC = Math.floor(kC / yC);
+          let vC = kC - yC * GC,
+            pC = [];
+          for (let nC = 0; nC < GC; nC++) pC.push(IC);
+          pC = pC.join("");
+          return cC.replace(/\s+/g, (CC => {
+            const FC = vC > 0 ? pC + IC : pC;
+            return vC--, CC + FC
           }))
         }
       },
-      jp = 256,
-      ep = 1024,
-      Qp = {
+      BF = 256,
+      XF = 1024,
+      mF = {
         width: 1,
         height: 7 / 8
       };
 
-    function tp(UU, pU) {
-      var aU;
-      if (!pU.canSeePlayerWrittenText) return null;
+    function LF(CC, FC) {
+      var zC;
+      if (!FC.canSeePlayerWrittenText) return null;
       const {
-        shared: cU,
-        w: XU = 0,
-        h: dU = 0
-      } = UU, HU = !XU;
-      let sU;
-      if (HU) {
-        var hU, DU;
-        sU = null !== (hU = null === cU || void 0 === cU || null === (DU = cU.text) || void 0 === DU ? void 0 : DU.toString()) && void 0 !== hU ? hU : ""
+        shared: wC,
+        w: cC = 0,
+        h: gC = 0
+      } = CC, yC = !cC;
+      let kC;
+      if (yC) {
+        var GC, vC;
+        kC = null !== (GC = null === wC || void 0 === wC || null === (vC = wC.text) || void 0 === vC ? void 0 : vC.toString()) && void 0 !== GC ? GC : ""
       } else {
-        if ("string" !== typeof(null === cU || void 0 === cU ? void 0 : cU.text)) return null;
-        sU = cU.text
+        if ("string" !== typeof(null === wC || void 0 === wC ? void 0 : wC.text)) return null;
+        kC = wC.text
       }
-      if ("" === sU.trim()) return null;
-      const vU = null !== (aU = null === cU || void 0 === cU ? void 0 : cU.textSize) && void 0 !== aU ? aU : 0,
-        AU = EU.c[vU].ingameFontSize;
-      let nU = Qp,
-        MU = jp;
-      HU || (sU = (0, EU.t)(sU, vU, XU, dU), nU = (0, EU.A)(XU, dU), MU = Math.min(jp, ep / Math.max(nU.width, nU.height)));
-      const KU = Math.round(MU * nU.width),
-        VU = Math.round(MU * nU.height),
-        bU = MU / jp,
+      if ("" === kC.trim()) return null;
+      const pC = null !== (zC = null === wC || void 0 === wC ? void 0 : wC.textSize) && void 0 !== zC ? zC : 0,
+        nC = IC.b[pC].ingameFontSize;
+      let MC = mF,
+        NC = BF;
+      yC || (kC = (0, IC.n)(kC, pC, cC, gC), MC = (0, IC.v)(cC, gC), NC = Math.min(BF, XF / Math.max(MC.width, MC.height)));
+      const iC = Math.round(NC * MC.width),
+        tC = Math.round(NC * MC.height),
+        JC = NC / BF,
         {
-          charsPerLine: CU
-        } = HU ? EU.c[vU] : (0, EU.C)(XU, dU, vU);
-      sU = zp(sU, CU);
-      const rU = !HU || Pp(sU);
+          charsPerLine: fC
+        } = yC ? IC.b[pC] : (0, IC.x)(cC, gC, pC);
+      kC = EF(kC, fC);
+      const UC = !yC || OF(kC);
       return {
-        width: KU,
-        height: VU,
-        draw: UU => {
-          ip.fontSize = AU * bU, ip.fontWeight = "bold", ip.font = "'Jetbrains Mono', monospace";
-          let pU = rU ? ip.shrinkToFit(UU, sU, KU, VU, HU) : 1;
-          const aU = (-10 - 7 * vU) * bU;
-          let EU = sU;
-          if (!HU && 1 === pU) {
-            const cU = ip.evenEmojiRows(UU, sU, aU, KU, VU, CU);
-            EU = cU.text, pU = cU.shrink
+        width: iC,
+        height: tC,
+        draw: CC => {
+          TF.fontSize = nC * JC, TF.fontWeight = "bold", TF.font = "'Jetbrains Mono', monospace";
+          let FC = UC ? TF.shrinkToFit(CC, kC, iC, tC, yC) : 1;
+          const zC = (-10 - 7 * pC) * JC;
+          let IC = kC;
+          if (!yC && 1 === FC) {
+            const wC = TF.evenEmojiRows(CC, kC, zC, iC, tC, fC);
+            IC = wC.text, FC = wC.shrink
           }
-          ip.fontSize = AU * bU * pU, ip.drawText(UU, EU, 0, aU * pU, KU, VU)
+          TF.fontSize = nC * JC * FC, TF.drawText(CC, IC, 0, zC * FC, iC, tC)
         }
       }
     }
-    var Jp = aU(8573);
-    const yp = {
+    var lF = zC(8589);
+    const eF = {
       leaderboard: ""
     };
 
-    function kp(UU, pU, aU) {
-      var EU;
-      const cU = (0, Jp.l)(UU.opts, yp),
-        XU = (0, Jp.g)(cU, aU),
-        dU = {
-          top: (0, Jp.h)(cU, (0, Jp.m)(UU.top)),
-          around: null !== (EU = UU.around) && void 0 !== EU ? EU : null,
-          showPlayerText: pU.canSeePlayerWrittenText,
-          localPlayerDbId: pU.localPlayerDbId
+    function sF(CC, FC, zC) {
+      var IC;
+      const wC = (0, lF.m)(CC.opts, eF),
+        cC = (0, lF.f)(wC, zC),
+        gC = {
+          top: (0, lF.j)(wC, (0, lF.o)(CC.top)),
+          around: null !== (IC = CC.around) && void 0 !== IC ? IC : null,
+          showPlayerText: FC.canSeePlayerWrittenText,
+          localPlayerDbId: FC.localPlayerDbId
         };
       return {
-        width: XU.pixelWidth,
-        height: XU.pixelHeight,
-        draw: UU => {
+        width: cC.pixelWidth,
+        height: cC.pixelHeight,
+        draw: CC => {
           const {
-            a: pU,
-            d: aU
-          } = UU.getTransform();
-          (0, Jp.d)(UU, Math.round(XU.pixelWidth * pU), Math.round(XU.pixelHeight * aU), XU, cU, dU)
+            a: FC,
+            d: zC
+          } = CC.getTransform();
+          (0, lF.d)(CC, Math.round(cC.pixelWidth * FC), Math.round(cC.pixelHeight * zC), cC, wC, gC)
         }
       }
     }
-    var op = aU(42668),
-      gp = aU(42582);
-    const mp = 2048,
-      wp = 256,
-      Op = 10,
-      Ua = 4,
-      pa = 65536,
-      aa = new TextDecoder;
-    let Ea = op.t,
-      ca = -1;
-    const Xa = new Map,
-      da = new Map;
-    let Ha = 0;
-    const sa = new TextEncoder;
+    var jF = zC(42428),
+      KF = zC(42348);
+    const YF = 2048,
+      rF = 256,
+      AF = 10,
+      oF = 4,
+      Cz = 65536,
+      Fz = new TextDecoder;
+    let zz = jF.q,
+      Iz = -1;
+    const wz = new Map,
+      cz = new Map;
+    let gz = 0;
+    const yz = new TextEncoder;
 
-    function ha(UU, pU) {
-      const aU = sa.encode(JSON.stringify(pU)),
-        EU = new Uint8Array(aU.length + 1);
-      return EU[0] = UU, EU.set(aU, 1), EU
+    function kz(CC, FC) {
+      const zC = yz.encode(JSON.stringify(FC)),
+        IC = new Uint8Array(zC.length + 1);
+      return IC[0] = CC, IC.set(zC, 1), IC
     }
-    const Da = {
+    const Gz = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        bs: null,
+        Sk: null,
         hideNameSeed: null
       },
-      va = [ha(gp.d.Nametag, Da), ha(gp.d.Nametag, {
-        ...Da,
+      vz = [kz(KF.b.Nametag, Gz), kz(KF.b.Nametag, {
+        ...Gz,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), ha(gp.d.MultilineText, {
+      }), kz(KF.b.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...EU.c.map(((UU, pU) => ha(gp.d.Board, {
+      }), ...IC.b.map(((CC, FC) => kz(KF.b.Board, {
         shared: {
           text: "Ag",
-          textSize: pU
+          textSize: FC
         },
         w: 0,
         h: 0
       })))];
 
-    function Aa(UU) {
-      const pU = va.map((pU => la(pU, UU)));
-      return Pa(va[0], Ra()), pU
+    function pz(CC) {
+      const FC = vz.map((FC => Vz(FC, CC)));
+      return Rz(vz[0], az()), FC
     }
 
-    function na(UU) {
-      op.i.load().then((() => {
-        if (UU()) return;
-        const pU = "undefined" === typeof document ? (0, dU.f)(1, 1, {
+    function nz(CC) {
+      jF.h.load().then((() => {
+        if (CC()) return;
+        const FC = "undefined" === typeof document ? (0, gC.h)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        pU && Aa(pU.canvas)
+        FC && pz(FC.canvas)
       }))
     }
-    let Ma = op.y;
+    let Mz = jF.u;
 
-    function Ka() {
-      Xa.clear(), da.clear()
+    function Nz() {
+      wz.clear(), cz.clear()
     }
 
-    function Va(UU, pU) {
-      const aU = UU.get(pU);
-      return void 0 !== aU && (UU.delete(pU), UU.set(pU, aU)), aU
+    function iz(CC, FC) {
+      const zC = CC.get(FC);
+      return void 0 !== zC && (CC.delete(FC), CC.set(FC, zC)), zC
     }
 
-    function ba(UU, pU, aU) {
-      UU.set(pU, aU), UU.size > wp && UU.delete(UU.keys().next().value)
+    function tz(CC, FC, zC) {
+      CC.set(FC, zC), CC.size > rF && CC.delete(CC.keys().next().value)
     }
 
-    function Ca(UU, pU) {
+    function Jz(CC, FC) {
       const {
-        rest: aU,
-        health: EU
-      } = kU(UU);
-      let cU = Va(Xa, aU);
-      return void 0 === cU && (cU = np(JSON.parse(UU), pU, Ea), ba(Xa, aU, cU)), {
-        layout: cU,
-        health: EU
+        rest: zC,
+        health: IC
+      } = jC(CC);
+      let wC = iz(wz, zC);
+      return void 0 === wC && (wC = MF(JSON.parse(CC), FC, zz), tz(wz, zC, wC)), {
+        layout: wC,
+        health: IC
       }
     }
 
-    function ra(UU, pU, aU) {
-      if (UU === gp.d.Nametag) {
+    function fz(CC, FC, zC) {
+      if (CC === KF.b.Nametag) {
         const {
-          layout: UU,
-          health: EU
-        } = Ca(pU, aU);
-        return UU && {
-          width: UU.width,
-          height: UU.height,
-          draw: pU => {
-            UU.draw(pU, EU)
+          layout: CC,
+          health: IC
+        } = Jz(FC, zC);
+        return CC && {
+          width: CC.width,
+          height: CC.height,
+          draw: FC => {
+            CC.draw(FC, IC)
           }
         }
       }
-      if (UU === gp.d.MultilineText) {
-        var EU;
-        const UU = JSON.parse(pU),
-          cU = JSON.stringify(null !== (EU = UU.box) && void 0 !== EU ? EU : null),
-          XU = "number" === typeof UU.shown ? UU.shown : null;
-        let dU = Va(da, cU);
-        void 0 === dU && (dU = iU(UU.box, aU, Ea), ba(da, cU, dU));
-        const HU = null === XU ? null : Math.min(Math.max(0, Math.floor(XU)), dU.chars),
-          sU = dU;
+      if (CC === KF.b.MultilineText) {
+        var IC;
+        const CC = JSON.parse(FC),
+          wC = JSON.stringify(null !== (IC = CC.box) && void 0 !== IC ? IC : null),
+          cC = "number" === typeof CC.shown ? CC.shown : null;
+        let gC = iz(cz, wC);
+        void 0 === gC && (gC = BC(CC.box, zC, zz), tz(cz, wC, gC));
+        const yC = null === cC ? null : Math.min(Math.max(0, Math.floor(cC)), gC.chars),
+          kC = gC;
         return {
-          width: sU.width,
-          height: sU.height,
-          draw: UU => {
-            sU.draw(UU, HU)
+          width: kC.width,
+          height: kC.height,
+          draw: CC => {
+            kC.draw(CC, yC)
           }
         }
       }
-      if (UU === gp.d.Board) return tp(JSON.parse(pU), Ea);
-      if (UU === gp.d.Leaderboard) return kp(JSON.parse(pU), Ea, mp);
-      throw new Error(`unknown text plane kind ${UU}`)
+      if (CC === KF.b.Board) return LF(JSON.parse(FC), zz);
+      if (CC === KF.b.Leaderboard) return sF(JSON.parse(FC), zz, YF);
+      throw new Error(`unknown text plane kind ${CC}`)
     }
 
-    function Ta(UU, pU) {
-      Ha < Op && (Ha++, console.warn(`[bloxd-wasm-client] ${UU}`, pU))
+    function Uz(CC, FC) {
+      gz < AF && (gz++, console.warn(`[bloxd-wasm-client] ${CC}`, FC))
     }
-    const fa = 2 ** Math.floor(Math.log2(mp));
+    const Sz = 2 ** Math.floor(Math.log2(YF));
 
-    function Wa(UU) {
-      const pU = 2 ** Math.ceil(Math.log2(UU));
-      return Math.min(fa, pU - UU > UU - pU / 2 ? pU / 2 : pU)
-    }
-
-    function qa(UU, pU, aU, EU, cU) {
-      const XU = Math.max(UU.width, aU),
-        dU = Math.max(UU.height, EU),
-        HU = cU || XU * dU > Math.max(Ua * aU * EU, pa),
-        [sU, hU] = HU ? [aU, EU] : [XU, dU];
-      sU === UU.width && hU === UU.height ? pU.clearRect(0, 0, sU, hU) : (UU.width = sU, UU.height = hU)
+    function Pz(CC) {
+      const FC = 2 ** Math.ceil(Math.log2(CC));
+      return Math.min(Sz, FC - CC > CC - FC / 2 ? FC / 2 : FC)
     }
 
-    function la(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        EU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function Wz(CC, FC, zC, IC, wC) {
+      const cC = Math.max(CC.width, zC),
+        gC = Math.max(CC.height, IC),
+        yC = wC || cC * gC > Math.max(oF * zC * IC, Cz),
+        [kC, GC] = yC ? [zC, IC] : [cC, gC];
+      kC === CC.width && GC === CC.height ? FC.clearRect(0, 0, kC, GC) : (CC.width = kC, CC.height = GC)
+    }
+
+    function Vz(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        IC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (UU.length < 2) return [0, 0];
-        const sU = (0, dU.b)(pU);
-        if (!sU) return [0, 0];
-        const hU = Ma();
-        hU !== ca && (ca = hU, Ka());
-        const [DU] = UU, vU = aa.decode(UU.subarray(1));
-        DU !== gp.d.Board && DU !== gp.d.Leaderboard || (Ea.boardDrawn(vU, DU === gp.d.Leaderboard), Ea.canSeePlayerWrittenText && Ea.glyphsShown(vU));
-        const AU = DU === gp.d.Leaderboard && (0, XU.m)("boards") ? performance.now() : null;
-        let nU;
-        sU.save();
+        if (CC.length < 2) return [0, 0];
+        const kC = (0, gC.d)(FC);
+        if (!kC) return [0, 0];
+        const GC = Mz();
+        GC !== Iz && (Iz = GC, Nz());
+        const [vC] = CC, pC = Fz.decode(CC.subarray(1));
+        vC !== KF.b.Board && vC !== KF.b.Leaderboard || (zz.boardDrawn(pC, vC === KF.b.Leaderboard), zz.canSeePlayerWrittenText && zz.glyphsShown(pC));
+        const nC = vC === KF.b.Leaderboard && (0, cC.o)("boards") ? performance.now() : null;
+        let MC;
+        kC.save();
         try {
-          nU = ra(DU, vU, sU)
+          MC = fz(vC, pC, kC)
         } finally {
-          sU.restore()
+          kC.restore()
         }
-        if (null === nU || !(nU.width > 0 && nU.height > 0)) return [0, 0];
-        const MU = Math.min(1, mp / nU.width, mp / nU.height),
-          KU = UU => EU ? Wa(UU) : Math.min(mp, Math.ceil(UU * MU)),
-          [VU, bU] = [KU(nU.width), KU(nU.height)];
-        qa(pU, sU, VU, bU, aU), sU.save();
+        if (null === MC || !(MC.width > 0 && MC.height > 0)) return [0, 0];
+        const NC = Math.min(1, YF / MC.width, YF / MC.height),
+          iC = CC => IC ? Pz(CC) : Math.min(YF, Math.ceil(CC * NC)),
+          [tC, JC] = [iC(MC.width), iC(MC.height)];
+        Wz(FC, kC, tC, JC, zC), kC.save();
         try {
-          const [UU, pU] = EU ? [VU / nU.width, bU / nU.height] : [MU, MU];
-          1 === UU && 1 === pU || sU.scale(UU, pU), nU.draw(sU)
+          const [CC, FC] = IC ? [tC / MC.width, JC / MC.height] : [NC, NC];
+          1 === CC && 1 === FC || kC.scale(CC, FC), MC.draw(kC)
         } finally {
-          sU.restore()
+          kC.restore()
         }
-        if (null !== AU) try {
-          (0, cU.n)(vU, VU, bU, performance.now() - AU)
-        } catch (HU) {
-          Ta("could not count a leaderboard raster", HU)
+        if (null !== nC) try {
+          (0, wC.n)(pC, tC, JC, performance.now() - nC)
+        } catch (yC) {
+          Uz("could not count a leaderboard raster", yC)
         }
-        return [VU, bU]
-      } catch (HU) {
-        Ta("could not raster a text plane", HU);
+        return [tC, JC]
+      } catch (yC) {
+        Uz("could not raster a text plane", yC);
         try {
-          pU.width = 1
+          FC.width = 1
         } catch {}
         return [0, 0]
       }
     }
 
-    function Ra() {
-      return Ma() >>> 0
+    function az() {
+      return Mz() >>> 0
     }
-    let Fa = null;
+    let Hz = null;
 
-    function Pa(UU, pU) {
+    function Rz(CC, FC) {
       try {
-        if (pU !== Ra() || pU !== ca >>> 0) return null;
-        if (Fa ??= (0, dU.f)(1, 1), !Fa) return null;
+        if (FC !== az() || FC !== Iz >>> 0) return null;
+        if (Hz ??= (0, gC.h)(1, 1), !Hz) return null;
         const {
-          layout: aU,
-          health: EU
-        } = Ca(aa.decode(UU.subarray(1)), Fa);
-        if (!aU || aU.width > mp || aU.height > mp) return null;
-        const cU = aU.bar(EU, Fa);
-        return cU && Uint32Array.of(cU.top, cU.rows, cU.split, cU.fill, cU.back)
-      } catch (aU) {
-        return Ta("could not work out a health bar", aU), null
+          layout: zC,
+          health: IC
+        } = Jz(Fz.decode(CC.subarray(1)), Hz);
+        if (!zC || zC.width > YF || zC.height > YF) return null;
+        const wC = zC.bar(IC, Hz);
+        return wC && Uint32Array.of(wC.top, wC.rows, wC.split, wC.fill, wC.back)
+      } catch (zC) {
+        return Uz("could not work out a health bar", zC), null
       }
     }
-    la.barRows = Pa, la.textStamp = Ra
+    Vz.barRows = Rz, Vz.textStamp = az
   },
-  10594: (UU, pU, aU) => {
-    function EU(UU) {
-      let pU = XU[UU];
-      const aU = UU.split(" ");
-      if (aU.splice(aU.length - 2, 2), aU.length > 0) {
-        const UU = aU.join(" "),
-          EU = cU[UU];
-        EU && (pU = EU)
+  10672: (CC, FC, zC) => {
+    function IC(CC) {
+      let FC = cC[CC];
+      const zC = CC.split(" ");
+      if (zC.splice(zC.length - 2, 2), zC.length > 0) {
+        const CC = zC.join(" "),
+          IC = wC[CC];
+        IC && (FC = IC)
       }
-      return pU
+      return FC
     }
-    aU.d(pU, {
-      b: () => XU,
-      c: () => EU
+    zC.d(FC, {
+      b: () => cC,
+      e: () => IC
     });
-    const cU = {
+    const wC = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -2221,7 +2221,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      XU = {
+      cC = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -2229,25 +2229,25 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  42664: (UU, pU, aU) => {
-    aU.d(pU, {
-      A: () => KU,
-      C: () => VU,
-      G: () => lU,
-      H: () => WU,
-      J: () => qU,
-      L: () => FU,
-      c: () => cU,
-      f: () => rU,
-      j: () => dU,
-      n: () => TU,
-      p: () => RU,
-      t: () => bU,
-      u: () => PU,
-      x: () => XU
+  42425: (CC, FC, zC) => {
+    zC.d(FC, {
+      C: () => WC,
+      F: () => VC,
+      I: () => RC,
+      b: () => wC,
+      c: () => UC,
+      f: () => gC,
+      i: () => SC,
+      l: () => HC,
+      n: () => JC,
+      q: () => OC,
+      r: () => cC,
+      v: () => iC,
+      x: () => tC,
+      y: () => aC
     });
-    var EU = aU(2708);
-    const cU = [{
+    var IC = zC(2707);
+    const wC = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -2264,92 +2264,92 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function XU(UU) {
-      return (0, EU.r)(UU.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function cC(CC) {
+      return (0, IC.i)(CC.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function dU(UU, pU) {
-      return vU(UU, cU[pU])
+    function gC(CC, FC) {
+      return pC(CC, wC[FC])
     }
-    const HU = "\v",
-      sU = `${HU}\n`;
+    const yC = "\v",
+      kC = `${yC}\n`;
 
-    function hU(UU) {
-      return UU.replaceAll(sU, "").replaceAll(HU, "")
+    function GC(CC) {
+      return CC.replaceAll(kC, "").replaceAll(yC, "")
     }
-    const DU = 2;
+    const vC = 2;
 
-    function vU(UU, pU) {
+    function pC(CC, FC) {
       let {
-        numLines: aU,
-        charsPerLine: EU
-      } = pU;
-      const cU = hU(UU);
-      if (cU === UU || "" === cU.trim()) return ZU(cU, aU, EU, !1);
-      const XU = UU => ZU(UU, 1 / 0, EU, !1).split("\n"),
-        dU = UU.split(sU).map((UU => UU.replaceAll(HU, ""))).join(HU).split("\n").flatMap((UU => UU.includes(HU) ? UU.replaceAll(HU, sU) : XU(UU))).join("\n"),
-        vU = dU.split("\n").map(hU),
-        AU = XU(cU).length <= aU,
-        nU = vU.length <= DU * aU && vU.every((UU => UU.length <= DU * EU));
-      return AU && nU ? dU : ZU(cU, aU, EU, !1)
+        numLines: zC,
+        charsPerLine: IC
+      } = FC;
+      const wC = GC(CC);
+      if (wC === CC || "" === wC.trim()) return xC(wC, zC, IC, !1);
+      const cC = CC => xC(CC, 1 / 0, IC, !1).split("\n"),
+        gC = CC.split(kC).map((CC => CC.replaceAll(yC, ""))).join(yC).split("\n").flatMap((CC => CC.includes(yC) ? CC.replaceAll(yC, kC) : cC(CC))).join("\n"),
+        pC = gC.split("\n").map(GC),
+        nC = cC(wC).length <= zC,
+        MC = pC.length <= vC * zC && pC.every((CC => CC.length <= vC * IC));
+      return nC && MC ? gC : xC(wC, zC, IC, !1)
     }
-    const AU = 7 / 8,
-      nU = .25,
-      MU = 8;
+    const nC = 7 / 8,
+      MC = .25,
+      NC = 8;
 
-    function KU(UU, pU) {
+    function iC(CC, FC) {
       return {
-        width: Math.min(UU, MU) - 2 * nU,
-        height: Math.min(pU, MU) - 2 * nU
+        width: Math.min(CC, NC) - 2 * MC,
+        height: Math.min(FC, NC) - 2 * MC
       }
     }
 
-    function VU(UU, pU, aU) {
-      const EU = KU(UU, pU),
+    function tC(CC, FC, zC) {
+      const IC = iC(CC, FC),
         {
-          numLines: XU,
-          charsPerLine: dU
-        } = cU[aU];
+          numLines: cC,
+          charsPerLine: gC
+        } = wC[zC];
       return {
-        numLines: Math.max(1, Math.floor(XU / AU * EU.height)),
-        charsPerLine: Math.max(1, Math.floor(dU * EU.width))
+        numLines: Math.max(1, Math.floor(cC / nC * IC.height)),
+        charsPerLine: Math.max(1, Math.floor(gC * IC.width))
       }
     }
 
-    function bU(UU, pU, aU, EU) {
-      return vU(UU, VU(aU, EU, pU))
+    function JC(CC, FC, zC, IC) {
+      return pC(CC, tC(zC, IC, FC))
     }
-    const CU = Math.max(...cU.map(((UU, pU) => {
+    const fC = Math.max(...wC.map(((CC, FC) => {
         const {
-          numLines: aU,
-          charsPerLine: EU
-        } = VU(MU, MU, pU);
-        return aU * (3 * EU + DU * sU.length)
+          numLines: zC,
+          charsPerLine: IC
+        } = tC(NC, NC, FC);
+        return zC * (3 * IC + vC * kC.length)
       }))),
-      rU = (Math.max(17e3, CU + 1e3), 32e3);
+      UC = (Math.max(17e3, fC + 1e3), 32e3);
 
-    function TU(UU) {
-      return UU.slice(0, rU)
+    function SC(CC) {
+      return CC.slice(0, UC)
     }
-    const fU = 512e3,
-      WU = 64,
-      qU = fU;
+    const PC = 512e3,
+      WC = 64,
+      VC = PC;
 
-    function lU(UU) {
-      const pU = Math.max(0, qU - UU);
-      return Math.min(fU, pU)
+    function aC(CC) {
+      const FC = Math.max(0, VC - CC);
+      return Math.min(PC, FC)
     }
 
-    function RU(UU, pU) {
-      return UU.slice(0, lU(pU))
+    function HC(CC, FC) {
+      return CC.slice(0, aC(FC))
     }
-    const FU = {
+    const RC = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      DH: {
+      ny: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -2361,73 +2361,73 @@ export const modules = {
       }
     };
 
-    function PU(UU, pU) {
+    function OC(CC, FC) {
       const {
-        numLines: aU,
-        charsPerLine: EU
-      } = FU[pU];
-      return ZU(UU, aU, EU, !1)
+        numLines: zC,
+        charsPerLine: IC
+      } = RC[FC];
+      return xC(CC, zC, IC, !1)
     }
 
-    function IU(UU, pU) {
-      var aU;
-      return (null !== (aU = UU.codePointAt(pU)) && void 0 !== aU ? aU : 0) > 65535
+    function bC(CC, FC) {
+      var zC;
+      return (null !== (zC = CC.codePointAt(FC)) && void 0 !== zC ? zC : 0) > 65535
     }
 
-    function ZU(UU, pU, aU, EU, cU) {
-      (cU || EU) && (UU = UU.slice(0, null !== cU && void 0 !== cU ? cU : pU * aU));
-      const XU = UU.split("\n");
-      if (XU.length > pU && XU.splice(pU, XU.length - pU), !EU)
-        for (let dU = 0; dU < XU.length; dU++) {
-          const UU = XU[dU];
-          if (UU.length > aU) {
-            const EU = aU > 1 && IU(UU, aU - 1) ? aU - 1 : aU;
-            XU[dU] = UU.substring(0, EU), XU.length < pU && XU.splice(dU + 1, 0, UU.substring(EU))
+    function xC(CC, FC, zC, IC, wC) {
+      (wC || IC) && (CC = CC.slice(0, null !== wC && void 0 !== wC ? wC : FC * zC));
+      const cC = CC.split("\n");
+      if (cC.length > FC && cC.splice(FC, cC.length - FC), !IC)
+        for (let gC = 0; gC < cC.length; gC++) {
+          const CC = cC[gC];
+          if (CC.length > zC) {
+            const IC = zC > 1 && bC(CC, zC - 1) ? zC - 1 : zC;
+            cC[gC] = CC.substring(0, IC), cC.length < FC && cC.splice(gC + 1, 0, CC.substring(IC))
           }
         }
-      return XU.join("\n")
+      return cC.join("\n")
     }
   },
-  42606: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      g: () => VU,
-      j: () => KU,
-      m: () => vU
+  42367: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC,
+      c: () => tC,
+      f: () => iC,
+      j: () => pC
     });
-    var EU = aU(40494);
-    const cU = !1,
-      XU = 12e3,
-      dU = 101,
-      HU = EU.d,
-      sU = (() => {
-        const UU = (XU / 1e3) ** (1 / (dU - 2)),
-          pU = 1e3 / HU,
-          aU = [0, 0];
-        for (let EU = 2; EU <= dU; EU++) aU.push(aU[EU - 1] + Math.round(pU * UU ** (EU - 2)) * HU);
-        return aU
+    var IC = zC(40189);
+    const wC = !1,
+      cC = 12e3,
+      gC = 101,
+      yC = IC.e,
+      kC = (() => {
+        const CC = (cC / 1e3) ** (1 / (gC - 2)),
+          FC = 1e3 / yC,
+          zC = [0, 0];
+        for (let IC = 2; IC <= gC; IC++) zC.push(zC[IC - 1] + Math.round(FC * CC ** (IC - 2)) * yC);
+        return zC
       })();
 
-    function hU(UU) {
-      return UU < dU ? sU[UU + 1] - sU[UU] : XU
+    function GC(CC) {
+      return CC < gC ? kC[CC + 1] - kC[CC] : cC
     }
 
-    function DU(UU) {
-      return UU <= dU ? sU[Math.max(UU, 1)] : sU[dU] + (UU - dU) * XU
+    function vC(CC) {
+      return CC <= gC ? kC[Math.max(CC, 1)] : kC[gC] + (CC - gC) * cC
     }
 
-    function vU(UU) {
-      let pU;
-      if (UU >= sU[dU]) pU = dU + Math.floor((UU - sU[dU]) / XU);
+    function pC(CC) {
+      let FC;
+      if (CC >= kC[gC]) FC = gC + Math.floor((CC - kC[gC]) / cC);
       else
-        for (pU = 1; sU[pU + 1] <= UU;) pU++;
+        for (FC = 1; kC[FC + 1] <= CC;) FC++;
       return {
-        level: pU,
-        xpIntoLevel: UU - DU(pU),
-        xpForNextLevel: hU(pU)
+        level: FC,
+        xpIntoLevel: CC - vC(FC),
+        xpForNextLevel: GC(FC)
       }
     }
-    const AU = [
+    const nC = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -2437,7 +2437,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      nU = {
+      MC = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -2448,45 +2448,45 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function MU(UU) {
-      var pU;
-      return (null !== (pU = AU.findLast((pU => {
-        let [, aU] = pU;
-        return UU >= aU
-      }))) && void 0 !== pU ? pU : AU[0])[0]
+    function NC(CC) {
+      var FC;
+      return (null !== (FC = nC.findLast((FC => {
+        let [, zC] = FC;
+        return CC >= zC
+      }))) && void 0 !== FC ? FC : nC[0])[0]
     }
 
-    function KU(UU) {
-      return nU[MU(UU)]
+    function iC(CC) {
+      return MC[NC(CC)]
     }
-    const VU = "trophy"
+    const tC = "trophy"
   },
-  10591: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU,
-      f: () => cU
+  10663: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => IC,
+      e: () => wC
     });
-    const EU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      cU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const IC = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      wC = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   },
-  40494: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU
+  40189: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => IC
     });
-    const EU = 10
+    const IC = 10
   },
-  8705: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU
+  8752: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const IC = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   },
-  42688: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  42454: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  42693: (UU, pU, aU) => {
-    UU.exports = aU.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  42457: (CC, FC, zC) => {
+    CC.exports = zC.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

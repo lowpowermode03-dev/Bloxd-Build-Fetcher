@@ -1,17 +1,17 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  8528: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => vU,
-      h: () => hU,
-      j: () => KU,
-      k: () => AU
+  8552: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => pC,
+      f: () => GC,
+      h: () => iC,
+      k: () => nC
     });
-    var EU = aU(7729),
-      cU = aU(8500),
-      XU = aU(5271);
-    const dU = [{
+    var IC = zC(7758),
+      wC = zC(8522),
+      cC = zC(5257);
+    const gC = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -24,1209 +24,1209 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      HU = ".HotBarContainer.Touch .TouchInventoryKeys";
+      yC = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function sU(UU) {
-      return dU.find((pU => UU.matches(pU.key)))
+    function kC(CC) {
+      return gC.find((FC => CC.matches(FC.key)))
     }
 
-    function hU(UU) {
-      var pU, aU;
-      return null !== (pU = null === (aU = sU(UU)) || void 0 === aU ? void 0 : aU.id) && void 0 !== pU ? pU : null
+    function GC(CC) {
+      var FC, zC;
+      return null !== (FC = null === (zC = kC(CC)) || void 0 === zC ? void 0 : zC.id) && void 0 !== FC ? FC : null
     }
 
-    function DU(UU) {
-      var pU;
-      const aU = sU(UU),
-        EU = null === (pU = UU.parentElement) || void 0 === pU ? void 0 : pU.style;
-      return aU && EU ? {
-        x: parseFloat(EU.getPropertyValue(aU.x)) || 0,
-        y: parseFloat(EU.getPropertyValue(aU.y)) || 0
+    function vC(CC) {
+      var FC;
+      const zC = kC(CC),
+        IC = null === (FC = CC.parentElement) || void 0 === FC ? void 0 : FC.style;
+      return zC && IC ? {
+        x: parseFloat(IC.getPropertyValue(zC.x)) || 0,
+        y: parseFloat(IC.getPropertyValue(zC.y)) || 0
       } : {
         x: 0,
         y: 0
       }
     }
 
-    function vU(UU) {
-      const pU = UU.getBoundingClientRect(),
-        aU = DU(UU);
+    function pC(CC) {
+      const FC = CC.getBoundingClientRect(),
+        zC = vC(CC);
       return {
-        left: pU.left - aU.x,
-        top: pU.top - aU.y,
-        right: pU.right - aU.x,
-        bottom: pU.bottom - aU.y,
-        width: pU.width,
-        height: pU.height,
-        move: aU
+        left: FC.left - zC.x,
+        top: FC.top - zC.y,
+        right: FC.right - zC.x,
+        bottom: FC.bottom - zC.y,
+        width: FC.width,
+        height: FC.height,
+        move: zC
       }
     }
 
-    function AU(UU, pU) {
-      return UU.classList.contains((0, XU.K)(pU))
+    function nC(CC, FC) {
+      return CC.classList.contains((0, cC.E)(FC))
     }
 
-    function nU(UU, pU) {
-      return ["hotbar", "inventory", pU].some((pU => UU.classList.contains((0, XU.K)(pU)) || "" !== UU.style.getPropertyValue((0, XU.T)(pU))))
+    function MC(CC, FC) {
+      return ["hotbar", "inventory", FC].some((FC => CC.classList.contains((0, cC.E)(FC)) || "" !== CC.style.getPropertyValue((0, cC.M)(FC))))
     }
 
-    function MU(UU) {
-      return Math.abs(UU) < 1 ? 0 : Math.round(UU)
+    function NC(CC) {
+      return Math.abs(CC) < 1 ? 0 : Math.round(CC)
     }
 
-    function KU(UU) {
-      var pU, aU;
-      let XU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bU(UU);
-      const sU = UU.querySelector(HU),
-        hU = UU.defaultView;
-      if (!sU || !hU || null === XU || sU.classList.contains("InventoryOpen") || sU.closest(".TouchInventoryOpen") || sU.querySelector("[data-pressing]")) return;
-      const DU = EU.b.heldHudSize(),
-        KU = (0, cU.K)(null !== (pU = null === DU || void 0 === DU ? void 0 : DU.width) && void 0 !== pU ? pU : hU.innerWidth, null !== (aU = null === DU || void 0 === DU ? void 0 : DU.height) && void 0 !== aU ? aU : hU.innerHeight, XU),
-        VU = dU.map((pU => {
-          var aU;
-          const EU = sU.querySelector(pU.key),
-            cU = EU ? vU(EU) : null;
+    function iC(CC) {
+      var FC, zC;
+      let cC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JC(CC);
+      const kC = CC.querySelector(yC),
+        GC = CC.defaultView;
+      if (!kC || !GC || null === cC || kC.classList.contains("InventoryOpen") || kC.closest(".TouchInventoryOpen") || kC.querySelector("[data-pressing]")) return;
+      const vC = IC.d.heldHudSize(),
+        iC = (0, wC.D)(null !== (FC = null === vC || void 0 === vC ? void 0 : vC.width) && void 0 !== FC ? FC : GC.innerWidth, null !== (zC = null === vC || void 0 === vC ? void 0 : vC.height) && void 0 !== zC ? zC : GC.innerHeight, cC),
+        tC = gC.map((FC => {
+          var zC;
+          const IC = kC.querySelector(FC.key),
+            wC = IC ? pC(IC) : null;
           return {
-            vars: pU,
-            was: null !== (aU = null === cU || void 0 === cU ? void 0 : cU.move) && void 0 !== aU ? aU : {
+            vars: FC,
+            was: null !== (zC = null === wC || void 0 === wC ? void 0 : wC.move) && void 0 !== zC ? zC : {
               x: 0,
               y: 0
             },
-            box: cU && cU.width > 0 && cU.height > 0 ? cU : null,
-            placed: nU(UU.documentElement, pU.id),
-            ownMove: AU(UU.documentElement, pU.id)
+            box: wC && wC.width > 0 && wC.height > 0 ? wC : null,
+            placed: MC(CC.documentElement, FC.id),
+            ownMove: nC(CC.documentElement, FC.id)
           }
         })),
-        [CU, rU] = VU,
-        TU = CU.box && rU.box && !CU.ownMove && !rU.ownMove && (CU.placed || rU.placed) && CU.box.left < rU.box.right && rU.box.left < CU.box.right ? (0, cU.Q)([CU.box, rU.box]) : null;
+        [fC, UC] = tC,
+        SC = fC.box && UC.box && !fC.ownMove && !UC.ownMove && (fC.placed || UC.placed) && fC.box.left < UC.box.right && UC.box.left < fC.box.right ? (0, wC.I)([fC.box, UC.box]) : null;
       for (const {
-          vars: EU,
-          was: dU,
-          box: HU,
-          placed: vU
+          vars: IC,
+          was: gC,
+          box: yC,
+          placed: pC
         }
-        of VU) {
-        let UU = {
+        of tC) {
+        let CC = {
           x: 0,
           y: 0
         };
-        if (vU && !HU) continue;
-        const pU = null !== TU && void 0 !== TU ? TU : vU ? HU : null;
-        if (pU) {
-          const aU = (0, cU.O)(pU, KU);
-          UU = {
-            x: MU(aU.x),
-            y: MU(aU.y)
+        if (pC && !yC) continue;
+        const FC = null !== SC && void 0 !== SC ? SC : pC ? yC : null;
+        if (FC) {
+          const zC = (0, wC.H)(FC, iC);
+          CC = {
+            x: NC(zC.x),
+            y: NC(zC.y)
           }
         }
-        UU.x === dU.x && UU.y === dU.y || (0 === UU.x && 0 === UU.y ? (sU.style.removeProperty(EU.x), sU.style.removeProperty(EU.y), EU.on && sU.style.removeProperty(EU.on)) : (sU.style.setProperty(EU.x, `${UU.x}px`), sU.style.setProperty(EU.y, `${UU.y}px`), EU.on && sU.style.setProperty(EU.on, "1")))
+        CC.x === gC.x && CC.y === gC.y || (0 === CC.x && 0 === CC.y ? (kC.style.removeProperty(IC.x), kC.style.removeProperty(IC.y), IC.on && kC.style.removeProperty(IC.on)) : (kC.style.setProperty(IC.x, `${CC.x}px`), kC.style.setProperty(IC.y, `${CC.y}px`), IC.on && kC.style.setProperty(IC.on, "1")))
       }
     }
-    const VU = new WeakMap;
+    const tC = new WeakMap;
 
-    function bU(UU) {
-      var pU;
-      const aU = UU.defaultView;
-      if (!aU || !UU.body) return null;
-      let EU = VU.get(UU);
-      null !== (pU = EU) && void 0 !== pU && pU.isConnected || (EU = UU.createElement("div"), EU.setAttribute("aria-hidden", "true"), EU.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", UU.body.appendChild(EU), VU.set(UU, EU));
-      const cU = EU.getBoundingClientRect();
-      return cU.width <= 0 || cU.height <= 0 ? null : {
-        top: cU.top,
-        right: aU.innerWidth - cU.right,
-        bottom: aU.innerHeight - cU.bottom,
-        left: cU.left
+    function JC(CC) {
+      var FC;
+      const zC = CC.defaultView;
+      if (!zC || !CC.body) return null;
+      let IC = tC.get(CC);
+      null !== (FC = IC) && void 0 !== FC && FC.isConnected || (IC = CC.createElement("div"), IC.setAttribute("aria-hidden", "true"), IC.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", CC.body.appendChild(IC), tC.set(CC, IC));
+      const wC = IC.getBoundingClientRect();
+      return wC.width <= 0 || wC.height <= 0 ? null : {
+        top: wC.top,
+        right: zC.innerWidth - wC.right,
+        bottom: zC.innerHeight - wC.bottom,
+        left: wC.left
       }
     }
   },
-  8526: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => sU,
-      D: () => TU,
-      H: () => VU,
-      L: () => MU,
-      N: () => hU,
-      Q: () => KU,
-      U: () => lU,
-      X: () => RU,
-      Y: () => DU,
-      d: () => cU,
-      g: () => XU,
-      j: () => bU,
-      m: () => HU,
-      q: () => dU,
-      t: () => fU,
-      v: () => vU,
-      y: () => qU
+  8549: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => kC,
+      C: () => SC,
+      F: () => tC,
+      H: () => NC,
+      K: () => GC,
+      O: () => iC,
+      P: () => aC,
+      S: () => HC,
+      W: () => vC,
+      d: () => wC,
+      h: () => cC,
+      j: () => JC,
+      l: () => yC,
+      p: () => gC,
+      t: () => PC,
+      v: () => pC,
+      z: () => VC
     });
-    var EU = aU(8509);
-    const cU = 6,
-      XU = 4,
-      dU = ["HudMove-inventory", "HudLocked-inventory"],
-      HU = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
+    var IC = zC(8529);
+    const wC = 6,
+      cC = 4,
+      gC = ["HudMove-inventory", "HudLocked-inventory"],
+      yC = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"];
 
-    function sU(UU) {
-      return UU.contains("TouchHotbar") && !UU.contains("TouchHotbarKeysAbove") && !dU.some((pU => UU.contains(pU)))
+    function kC(CC) {
+      return CC.contains("TouchHotbar") && !CC.contains("TouchHotbarKeysAbove") && !gC.some((FC => CC.contains(FC)))
     }
 
-    function hU(UU) {
+    function GC(CC) {
       let {
-        left: pU,
-        right: aU,
-        height: EU,
-        rowTop: dU,
-        besideBottom: HU,
-        obstacles: sU
-      } = UU;
-      const hU = sU.filter((UU => UU.left < aU + cU && UU.right > pU - cU));
-      let DU = HU;
-      for (let cU = 0; cU <= hU.length; cU++) {
-        const UU = hU.filter((UU => UU.top < DU + XU && UU.bottom > DU - EU - XU));
-        if (0 === UU.length) break;
-        DU = Math.min(...UU.map((UU => UU.top))) - XU
+        left: FC,
+        right: zC,
+        height: IC,
+        rowTop: gC,
+        besideBottom: yC,
+        obstacles: kC
+      } = CC;
+      const GC = kC.filter((CC => CC.left < zC + wC && CC.right > FC - wC));
+      let vC = yC;
+      for (let wC = 0; wC <= GC.length; wC++) {
+        const CC = GC.filter((CC => CC.top < vC + cC && CC.bottom > vC - IC - cC));
+        if (0 === CC.length) break;
+        vC = Math.min(...CC.map((CC => CC.top))) - cC
       }
-      return DU === HU ? null : Math.ceil(dU - DU)
+      return vC === yC ? null : Math.ceil(gC - vC)
     }
 
-    function DU(UU) {
+    function vC(CC) {
       let {
-        start: pU,
-        end: aU,
-        width: EU,
-        zoneRight: XU
-      } = UU;
-      const dU = Math.max(0, Math.floor(aU - pU - EU));
-      return null === XU ? 0 : Math.min(dU, Math.max(0, Math.ceil(XU + cU - pU)))
+        start: FC,
+        end: zC,
+        width: IC,
+        zoneRight: cC
+      } = CC;
+      const gC = Math.max(0, Math.floor(zC - FC - IC));
+      return null === cC ? 0 : Math.min(gC, Math.max(0, Math.ceil(cC + wC - FC)))
     }
 
-    function vU(UU) {
-      var pU;
-      const aU = UU.querySelector(".JoystickZone"),
-        EU = null === aU || void 0 === aU ? void 0 : aU.getBoundingClientRect();
-      if (!aU || !EU || 0 === EU.width) return null;
-      const cU = null === (pU = aU.parentElement) || void 0 === pU ? void 0 : pU.getBoundingClientRect();
-      return cU && cU.width > 0 ? Math.min(EU.right, cU.left + cU.width * AU) : EU.right
+    function pC(CC) {
+      var FC;
+      const zC = CC.querySelector(".JoystickZone"),
+        IC = null === zC || void 0 === zC ? void 0 : zC.getBoundingClientRect();
+      if (!zC || !IC || 0 === IC.width) return null;
+      const wC = null === (FC = zC.parentElement) || void 0 === FC ? void 0 : FC.getBoundingClientRect();
+      return wC && wC.width > 0 ? Math.min(IC.right, wC.left + wC.width * nC) : IC.right
     }
-    const AU = .35;
+    const nC = .35;
 
-    function nU(UU) {
-      const pU = [],
-        aU = (UU, EU) => {
-          const cU = UU.getBoundingClientRect();
-          if (cU.width > 0 && cU.height > 0) pU.push(UU);
-          else if (EU < 2)
-            for (const pU of Array.from(UU.children)) aU(pU, EU + 1)
+    function MC(CC) {
+      const FC = [],
+        zC = (CC, IC) => {
+          const wC = CC.getBoundingClientRect();
+          if (wC.width > 0 && wC.height > 0) FC.push(CC);
+          else if (IC < 2)
+            for (const FC of Array.from(CC.children)) zC(FC, IC + 1)
         };
-      for (const EU of UU) aU(EU, 0);
-      return pU
+      for (const IC of CC) zC(IC, 0);
+      return FC
     }
 
-    function MU(UU) {
-      return Array.from(UU.children).filter((UU => !UU.classList.contains("HotBarRow")))
+    function NC(CC) {
+      return Array.from(CC.children).filter((CC => !CC.classList.contains("HotBarRow")))
     }
 
-    function KU(UU, pU, aU, EU) {
-      let cU = UU;
-      for (let XU = 0; XU < pU.length; XU++) {
-        const UU = aU(cU),
-          XU = pU.filter((pU => pU.left < UU.right && pU.right > UU.left && pU.top < UU.bottom && pU.bottom > UU.top));
-        if (0 === XU.length) break;
-        cU = EU(Math.min(...XU.map((UU => UU.top))))
+    function iC(CC, FC, zC, IC) {
+      let wC = CC;
+      for (let cC = 0; cC < FC.length; cC++) {
+        const CC = zC(wC),
+          cC = FC.filter((FC => FC.left < CC.right && FC.right > CC.left && FC.top < CC.bottom && FC.bottom > CC.top));
+        if (0 === cC.length) break;
+        wC = IC(Math.min(...cC.map((CC => CC.top))))
       }
-      return cU
+      return wC
     }
 
-    function VU(UU) {
-      return nU(MU(UU).flatMap((UU => UU.classList.contains("AuraBarWrapper") ? [] : UU.classList.contains("BottomScreenStatBarList") ? Array.from(UU.children) : [UU]))).filter((UU => !UU.matches(bU)))
+    function tC(CC) {
+      return MC(NC(CC).flatMap((CC => CC.classList.contains("AuraBarWrapper") ? [] : CC.classList.contains("BottomScreenStatBarList") ? Array.from(CC.children) : [CC]))).filter((CC => !CC.matches(JC)))
     }
-    const bU = "[data-over-keys]",
-      CU = 8;
+    const JC = "[data-over-keys]",
+      fC = 8;
 
-    function rU(UU, pU, aU) {
-      const EU = (UU.top + UU.bottom) / 2;
-      let cU = UU.bottom;
-      for (let dU = 0; dU <= pU.length; dU++) {
-        const aU = cU - (UU.bottom - UU.top),
-          XU = pU.filter((pU => pU.left < UU.right && pU.right > UU.left && pU.top < cU + CU && pU.bottom > aU));
-        if (0 === XU.length) break;
-        const dU = XU.reduce(((UU, pU) => pU.top < UU.top ? pU : UU));
-        if (dU.top < EU && dU.bottom < UU.bottom) return 0;
-        cU = dU.top - CU
+    function UC(CC, FC, zC) {
+      const IC = (CC.top + CC.bottom) / 2;
+      let wC = CC.bottom;
+      for (let gC = 0; gC <= FC.length; gC++) {
+        const zC = wC - (CC.bottom - CC.top),
+          cC = FC.filter((FC => FC.left < CC.right && FC.right > CC.left && FC.top < wC + fC && FC.bottom > zC));
+        if (0 === cC.length) break;
+        const gC = cC.reduce(((CC, FC) => FC.top < CC.top ? FC : CC));
+        if (gC.top < IC && gC.bottom < CC.bottom) return 0;
+        wC = gC.top - fC
       }
-      const XU = Math.ceil(UU.bottom - cU);
-      return UU.top - XU < aU ? 0 : XU
+      const cC = Math.ceil(CC.bottom - wC);
+      return CC.top - cC < zC ? 0 : cC
     }
 
-    function TU(UU) {
-      const pU = UU.querySelector(".BottomMiddleElements"),
-        aU = pU ? Array.from(pU.querySelectorAll(bU)) : [];
-      if (0 === aU.length || UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const cU = Array.from(UU.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(EU.d).filter((UU => null !== UU));
-      for (const EU of aU) {
-        const UU = EU.getBoundingClientRect(),
-          pU = parseFloat(EU.style.getPropertyValue("--over-keys-lift")) || 0,
-          aU = UU.width > 0 ? rU({
-            left: UU.left,
-            top: UU.top + pU,
-            right: UU.right,
-            bottom: UU.bottom + pU
-          }, cU, 0) : 0;
-        aU !== pU && (0 === aU ? EU.style.removeProperty("--over-keys-lift") : EU.style.setProperty("--over-keys-lift", `${aU}px`))
+    function SC(CC) {
+      const FC = CC.querySelector(".BottomMiddleElements"),
+        zC = FC ? Array.from(FC.querySelectorAll(JC)) : [];
+      if (0 === zC.length || CC.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const wC = Array.from(CC.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(IC.e).filter((CC => null !== CC));
+      for (const IC of zC) {
+        const CC = IC.getBoundingClientRect(),
+          FC = parseFloat(IC.style.getPropertyValue("--over-keys-lift")) || 0,
+          zC = CC.width > 0 ? UC({
+            left: CC.left,
+            top: CC.top + FC,
+            right: CC.right,
+            bottom: CC.bottom + FC
+          }, wC, 0) : 0;
+        zC !== FC && (0 === zC ? IC.style.removeProperty("--over-keys-lift") : IC.style.setProperty("--over-keys-lift", `${zC}px`))
       }
     }
 
-    function fU(UU, pU) {
-      var aU;
-      const EU = null === (aU = UU.querySelector(":scope > .AuraBarWrapper")) || void 0 === aU ? void 0 : aU.getBoundingClientRect();
-      return (EU && EU.height > 0 ? EU.top : pU) - XU
+    function PC(CC, FC) {
+      var zC;
+      const IC = null === (zC = CC.querySelector(":scope > .AuraBarWrapper")) || void 0 === zC ? void 0 : zC.getBoundingClientRect();
+      return (IC && IC.height > 0 ? IC.top : FC) - cC
     }
-    const WU = ".BottomScreenMessage, [data-passing-over-row]";
+    const WC = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function qU(UU, pU, aU, EU, cU) {
-      const XU = UU => UU.map((UU => UU.getBoundingClientRect())),
-        dU = hU({
-          ...aU,
-          obstacles: XU(aU.obstacles.filter((UU => !UU.matches(WU))))
+    function VC(CC, FC, zC, IC, wC) {
+      const cC = CC => CC.map((CC => CC.getBoundingClientRect())),
+        gC = GC({
+          ...zC,
+          obstacles: cC(zC.obstacles.filter((CC => !CC.matches(WC))))
         }),
-        HU = pU.ownerDocument.defaultView,
-        sU = `${null===HU||void 0===HU?void 0:HU.innerWidth}x${null===HU||void 0===HU?void 0:HU.innerHeight}:${EU}:${Math.round(aU.rowTop)}`,
-        DU = UU.get(pU),
-        vU = (null === DU || void 0 === DU ? void 0 : DU.at) === sU ? (AU = DU.rise, nU = dU, null === AU ? nU : null === nU ? AU : Math.max(AU, nU)) : dU;
-      var AU, nU;
-      const MU = hU({
-        ...aU,
-        besideBottom: null === vU ? aU.besideBottom : aU.rowTop - vU,
-        obstacles: XU(aU.obstacles)
+        yC = FC.ownerDocument.defaultView,
+        kC = `${null===yC||void 0===yC?void 0:yC.innerWidth}x${null===yC||void 0===yC?void 0:yC.innerHeight}:${IC}:${Math.round(zC.rowTop)}`,
+        vC = CC.get(FC),
+        pC = (null === vC || void 0 === vC ? void 0 : vC.at) === kC ? (nC = vC.rise, MC = gC, null === nC ? MC : null === MC ? nC : Math.max(nC, MC)) : gC;
+      var nC, MC;
+      const NC = GC({
+        ...zC,
+        besideBottom: null === pC ? zC.besideBottom : zC.rowTop - pC,
+        obstacles: cC(zC.obstacles)
       });
-      return cU && UU.set(pU, {
-        at: sU,
-        rise: vU
-      }), null !== MU && void 0 !== MU ? MU : vU
+      return wC && CC.set(FC, {
+        at: kC,
+        rise: pC
+      }), null !== NC && void 0 !== NC ? NC : pC
     }
 
-    function lU(UU, pU, aU, EU) {
-      var cU;
-      return (null === pU || void 0 === pU ? void 0 : pU.shift) !== aU.shift && UU.style.setProperty(EU.shift, `${aU.shift}px`), (null === pU || void 0 === pU ? void 0 : pU.rise) !== aU.rise && RU(UU, EU.riseClass, EU.rise, aU.rise), (null !== (cU = null === pU || void 0 === pU ? void 0 : pU.shift) && void 0 !== cU ? cU : 0) !== aU.shift
+    function aC(CC, FC, zC, IC) {
+      var wC;
+      return (null === FC || void 0 === FC ? void 0 : FC.shift) !== zC.shift && CC.style.setProperty(IC.shift, `${zC.shift}px`), (null === FC || void 0 === FC ? void 0 : FC.rise) !== zC.rise && HC(CC, IC.riseClass, IC.rise, zC.rise), (null !== (wC = null === FC || void 0 === FC ? void 0 : FC.shift) && void 0 !== wC ? wC : 0) !== zC.shift
     }
 
-    function RU(UU, pU, aU, EU) {
-      UU.classList.toggle(pU, null !== EU), null === EU ? UU.style.removeProperty(aU) : UU.style.setProperty(aU, `${EU}px`)
+    function HC(CC, FC, zC, IC) {
+      CC.classList.toggle(FC, null !== IC), null === IC ? CC.style.removeProperty(zC) : CC.style.setProperty(zC, `${IC}px`)
     }
   },
-  8535: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => AU
+  8560: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => nC
     });
-    var EU = aU(8526),
-      cU = aU(5271),
-      XU = aU(1473),
-      dU = aU(8528);
-    const HU = new WeakMap,
-      sU = new WeakMap,
-      hU = new WeakMap,
-      DU = 1.9;
+    var IC = zC(8549),
+      wC = zC(5257),
+      cC = zC(1470),
+      gC = zC(8552);
+    const yC = new WeakMap,
+      kC = new WeakMap,
+      GC = new WeakMap,
+      vC = 1.9;
 
-    function vU(UU, pU) {
-      const aU = UU.getBoundingClientRect();
-      if (0 === aU.width) return null;
-      const EU = [aU, ...Array.from(UU.children).filter((UU => {
-        const aU = (0, dU.h)(UU);
-        return null !== aU && !(0, dU.k)(pU, aU)
-      })).map((UU => (0, dU.d)(UU))).filter((UU => UU.width > 0))];
+    function pC(CC, FC) {
+      const zC = CC.getBoundingClientRect();
+      if (0 === zC.width) return null;
+      const IC = [zC, ...Array.from(CC.children).filter((CC => {
+        const zC = (0, gC.f)(CC);
+        return null !== zC && !(0, gC.k)(FC, zC)
+      })).map((CC => (0, gC.e)(CC))).filter((CC => CC.width > 0))];
       return {
-        left: Math.min(...EU.map((UU => UU.left))),
-        top: Math.min(...EU.map((UU => UU.top))),
-        right: Math.max(...EU.map((UU => UU.right))),
-        bottom: Math.max(...EU.map((UU => UU.bottom)))
+        left: Math.min(...IC.map((CC => CC.left))),
+        top: Math.min(...IC.map((CC => CC.top))),
+        right: Math.max(...IC.map((CC => CC.right))),
+        bottom: Math.max(...IC.map((CC => CC.bottom)))
       }
     }
 
-    function AU(UU) {
-      nU(UU) && nU(UU)
+    function nC(CC) {
+      MC(CC) && MC(CC)
     }
 
-    function nU(UU) {
-      var pU, aU, AU;
-      const nU = UU.documentElement,
-        MU = nU.classList;
-      if (!MU.contains("TouchHotbar") || !MU.contains("TouchHotbarKeysAbove") || EU.q.some((UU => MU.contains(UU))) || !1 !== (null === (pU = UU.defaultView) || void 0 === pU || null === (aU = pU.matchMedia) || void 0 === aU ? void 0 : aU.call(pU, XU.d).matches)) return !1;
-      const KU = UU.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        VU = null === KU || void 0 === KU ? void 0 : KU.closest(".BottomMiddleElements"),
-        bU = null === KU || void 0 === KU ? void 0 : KU.parentElement,
-        CU = null === bU || void 0 === bU ? void 0 : bU.querySelector(".HotBarGameItemsContainer");
-      if (!KU || !VU || !bU || !CU || VU.classList.contains("TouchInventoryOpen") || KU.querySelector("[data-pressing]")) return !1;
-      const rU = vU(KU, nU),
-        TU = sU.get(VU),
-        fU = {
+    function MC(CC) {
+      var FC, zC, nC;
+      const MC = CC.documentElement,
+        NC = MC.classList;
+      if (!NC.contains("TouchHotbar") || !NC.contains("TouchHotbarKeysAbove") || IC.p.some((CC => NC.contains(CC))) || !1 !== (null === (FC = CC.defaultView) || void 0 === FC || null === (zC = FC.matchMedia) || void 0 === zC ? void 0 : zC.call(FC, cC.f).matches)) return !1;
+      const iC = CC.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        tC = null === iC || void 0 === iC ? void 0 : iC.closest(".BottomMiddleElements"),
+        JC = null === iC || void 0 === iC ? void 0 : iC.parentElement,
+        fC = null === JC || void 0 === JC ? void 0 : JC.querySelector(".HotBarGameItemsContainer");
+      if (!iC || !tC || !JC || !fC || tC.classList.contains("TouchInventoryOpen") || iC.querySelector("[data-pressing]")) return !1;
+      const UC = pC(iC, MC),
+        SC = kC.get(tC),
+        PC = {
           shift: 0,
           rise: null
         };
-      let WU = 0;
-      if (rU) {
-        var qU;
-        const pU = CU.getBoundingClientRect(),
-          aU = rU.right - rU.left,
-          XU = rU.bottom - rU.top;
-        fU.shift = (0, EU.Y)({
-          start: pU.left,
-          end: pU.right,
-          width: aU,
-          zoneRight: (0, EU.v)(UU)
+      let WC = 0;
+      if (UC) {
+        var VC;
+        const FC = fC.getBoundingClientRect(),
+          zC = UC.right - UC.left,
+          cC = UC.bottom - UC.top;
+        PC.shift = (0, IC.W)({
+          start: FC.left,
+          end: FC.right,
+          width: zC,
+          zoneRight: (0, IC.v)(CC)
         });
-        const sU = bU.getBoundingClientRect().top,
-          hU = (0, EU.t)(VU, sU),
-          vU = (0, EU.H)(VU).filter((UU => !UU.classList.contains("BottomScreenMessage"))),
-          AU = pU.left + fU.shift;
-        if (fU.rise = (0, EU.y)(HU, VU, {
-            left: AU,
-            right: AU + aU,
-            height: XU,
-            rowTop: sU,
-            besideBottom: hU,
-            obstacles: vU
-          }, `${Math.round(pU.left)}+${fU.shift}:${Math.round(aU)}x${Math.round(XU)}`, (null !== (qU = null === TU || void 0 === TU ? void 0 : TU.shift) && void 0 !== qU ? qU : 0) === fU.shift), (0, dU.k)(nU, "shop") || (0, dU.k)(nU, "bag")) {
-          const pU = DU * (0, cU._)(UU),
-            aU = null !== fU.rise ? sU - fU.rise : sU - EU.g - (KU.classList.contains("NoAuraBar") ? 0 : pU);
-          WU = Math.round(sU - EU.g - pU - aU)
+        const kC = JC.getBoundingClientRect().top,
+          GC = (0, IC.t)(tC, kC),
+          pC = (0, IC.F)(tC).filter((CC => !CC.classList.contains("BottomScreenMessage"))),
+          nC = FC.left + PC.shift;
+        if (PC.rise = (0, IC.z)(yC, tC, {
+            left: nC,
+            right: nC + zC,
+            height: cC,
+            rowTop: kC,
+            besideBottom: GC,
+            obstacles: pC
+          }, `${Math.round(FC.left)}+${PC.shift}:${Math.round(zC)}x${Math.round(cC)}`, (null !== (VC = null === SC || void 0 === SC ? void 0 : SC.shift) && void 0 !== VC ? VC : 0) === PC.shift), (0, gC.k)(MC, "shop") || (0, gC.k)(MC, "bag")) {
+          const FC = vC * (0, wC.V)(CC),
+            zC = null !== PC.rise ? kC - PC.rise : kC - IC.h - (iC.classList.contains("NoAuraBar") ? 0 : FC);
+          WC = Math.round(kC - IC.h - FC - zC)
         }
       }
-      return sU.set(VU, fU), (null !== (AU = hU.get(VU)) && void 0 !== AU ? AU : 0) !== WU && (0 === WU ? VU.style.removeProperty("--touch-keys-above-moved-drop") : VU.style.setProperty("--touch-keys-above-moved-drop", `${WU}px`), hU.set(VU, WU)), (0, EU.U)(VU, TU, fU, {
+      return kC.set(tC, PC), (null !== (nC = GC.get(tC)) && void 0 !== nC ? nC : 0) !== WC && (0 === WC ? tC.style.removeProperty("--touch-keys-above-moved-drop") : tC.style.setProperty("--touch-keys-above-moved-drop", `${WC}px`), GC.set(tC, WC)), (0, IC.P)(tC, SC, PC, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  8491: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => xU,
-      d: () => FU
+  8516: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => ZC,
+      c: () => RC
     });
-    var EU = aU(8500),
-      cU = aU(8509),
-      XU = aU(1473),
-      dU = aU(8526),
-      HU = aU(8528);
-    const sU = 6;
+    var IC = zC(8522),
+      wC = zC(8529),
+      cC = zC(1470),
+      gC = zC(8549),
+      yC = zC(8552);
+    const kC = 6;
 
-    function hU(UU, pU) {
-      var aU;
-      return !(!UU.contains("TouchHotbar") || !UU.contains("TouchHotbarBagOnly")) && (dU.q.some((pU => UU.contains(pU))) || UU.contains("HudMove-shop") && !0 === (null === pU || void 0 === pU || null === (aU = pU.matchMedia) || void 0 === aU ? void 0 : aU.call(pU, XU.d).matches))
+    function GC(CC, FC) {
+      var zC;
+      return !(!CC.contains("TouchHotbar") || !CC.contains("TouchHotbarBagOnly")) && (gC.p.some((FC => CC.contains(FC))) || CC.contains("HudMove-shop") && !0 === (null === FC || void 0 === FC || null === (zC = FC.matchMedia) || void 0 === zC ? void 0 : zC.call(FC, cC.f).matches))
     }
 
-    function DU(UU) {
-      const pU = UU.querySelector(".BagKey"),
-        aU = pU.offsetHeight;
-      if (0 === aU) return null;
-      const EU = UU.getBoundingClientRect(),
-        cU = Math.max(0, pU.getBoundingClientRect().height - aU);
+    function vC(CC) {
+      const FC = CC.querySelector(".BagKey"),
+        zC = FC.offsetHeight;
+      if (0 === zC) return null;
+      const IC = CC.getBoundingClientRect(),
+        wC = Math.max(0, FC.getBoundingClientRect().height - zC);
       return {
-        right: EU.right,
-        bottom: EU.bottom - aU - sU,
-        lift: cU
+        right: IC.right,
+        bottom: IC.bottom - zC - kC,
+        lift: wC
       }
     }
-    var vU = aU(8535);
-    const AU = 8,
-      nU = 10,
-      MU = 6.5;
+    var pC = zC(8560);
+    const nC = 8,
+      MC = 10,
+      NC = 6.5;
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        slotsLeft: pU,
-        slotsRight: aU,
-        slotsTop: EU,
-        reach: cU,
-        minRoom: XU,
-        boxes: dU
-      } = UU, HU = aU + AU;
-      for (const hU of dU) hU.left < aU && hU.right > pU && hU.top < EU && hU.bottom > EU - cU && (HU = Math.min(HU, hU.left));
-      const sU = Math.floor(HU - AU - pU);
-      return sU >= XU ? sU : null
+        slotsLeft: FC,
+        slotsRight: zC,
+        slotsTop: IC,
+        reach: wC,
+        minRoom: cC,
+        boxes: gC
+      } = CC, yC = zC + nC;
+      for (const GC of gC) GC.left < zC && GC.right > FC && GC.top < IC && GC.bottom > IC - wC && (yC = Math.min(yC, GC.left));
+      const kC = Math.floor(yC - nC - FC);
+      return kC >= cC ? kC : null
     }
 
-    function VU(UU) {
-      var pU, aU, EU, XU;
-      const HU = UU.querySelector(".BottomMiddleElements"),
-        sU = null === HU || void 0 === HU || null === (pU = HU.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === pU ? void 0 : pU.getBoundingClientRect();
-      if (!HU || !sU || 0 === sU.width || HU.classList.contains("TouchInventoryOpen")) return;
-      const hU = null === (aU = HU.querySelector(":scope > .AuraBarWrapper")) || void 0 === aU ? void 0 : aU.getBoundingClientRect(),
-        DU = parseFloat(null !== (EU = null === (XU = UU.defaultView) || void 0 === XU ? void 0 : XU.getComputedStyle(UU.documentElement).fontSize) && void 0 !== EU ? EU : "") || 16,
-        vU = [...(0, dU.H)(HU), ...Array.from(HU.querySelectorAll(dU.j)), ...Array.from(HU.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((UU => UU.classList.contains("TouchInventoryKey") ? (0, cU.d)(UU) : UU.getBoundingClientRect())).filter((UU => null !== UU && UU.right > UU.left && UU.bottom > UU.top)),
-        AU = hU && hU.height > 0 ? null : KU({
-          slotsLeft: sU.left,
-          slotsRight: sU.right,
-          slotsTop: sU.top,
-          reach: MU * DU,
-          minRoom: nU * DU,
-          boxes: vU
+    function tC(CC) {
+      var FC, zC, IC, cC;
+      const yC = CC.querySelector(".BottomMiddleElements"),
+        kC = null === yC || void 0 === yC || null === (FC = yC.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === FC ? void 0 : FC.getBoundingClientRect();
+      if (!yC || !kC || 0 === kC.width || yC.classList.contains("TouchInventoryOpen")) return;
+      const GC = null === (zC = yC.querySelector(":scope > .AuraBarWrapper")) || void 0 === zC ? void 0 : zC.getBoundingClientRect(),
+        vC = parseFloat(null !== (IC = null === (cC = CC.defaultView) || void 0 === cC ? void 0 : cC.getComputedStyle(CC.documentElement).fontSize) && void 0 !== IC ? IC : "") || 16,
+        pC = [...(0, gC.F)(yC), ...Array.from(yC.querySelectorAll(gC.j)), ...Array.from(yC.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((CC => CC.classList.contains("TouchInventoryKey") ? (0, wC.e)(CC) : CC.getBoundingClientRect())).filter((CC => null !== CC && CC.right > CC.left && CC.bottom > CC.top)),
+        nC = GC && GC.height > 0 ? null : iC({
+          slotsLeft: kC.left,
+          slotsRight: kC.right,
+          slotsTop: kC.top,
+          reach: NC * vC,
+          minRoom: MC * vC,
+          boxes: pC
         }),
-        VU = null === AU ? "" : `${AU}px`;
-      HU.style.getPropertyValue("--selected-name-room") !== VU && (0, dU.X)(HU, "NameOverSlots", "--selected-name-room", AU)
+        tC = null === nC ? "" : `${nC}px`;
+      yC.style.getPropertyValue("--selected-name-room") !== tC && (0, gC.S)(yC, "NameOverSlots", "--selected-name-room", nC)
     }
-    var bU = aU(8540);
+    var JC = zC(8564);
 
-    function CU(UU) {
-      var pU, aU, EU, cU;
-      let XU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU => (0, dU.N)({
-        ...UU,
-        ...pU
+    function fC(CC) {
+      var FC, zC, IC, wC;
+      let cC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FC => (0, gC.K)({
+        ...CC,
+        ...FC
       });
-      if (UU.shopMoved) return {
+      if (CC.shopMoved) return {
         overSlots: !0,
-        shift: (0, dU.Y)({
-          start: UU.slotsLeft,
-          end: UU.slotsRight,
-          width: UU.width,
-          zoneRight: UU.zoneRight
+        shift: (0, gC.W)({
+          start: CC.slotsLeft,
+          end: CC.slotsRight,
+          width: CC.width,
+          zoneRight: CC.zoneRight
         }),
         rise: null
       };
-      const HU = null !== (pU = UU.endLift) && void 0 !== pU ? pU : 0,
-        sU = Math.min(null !== (aU = UU.roomWidth) && void 0 !== aU ? aU : UU.width, UU.width),
-        hU = Math.min(null !== (EU = UU.roomHeight) && void 0 !== EU ? EU : UU.height, UU.height),
-        DU = HU > 0 || sU !== UU.width || hU !== UU.height,
-        vU = {
-          left: UU.endRight - sU,
-          right: UU.endRight,
-          height: hU,
-          besideBottom: UU.endBottom,
-          judge: DU
+      const yC = null !== (FC = CC.endLift) && void 0 !== FC ? FC : 0,
+        kC = Math.min(null !== (zC = CC.roomWidth) && void 0 !== zC ? zC : CC.width, CC.width),
+        GC = Math.min(null !== (IC = CC.roomHeight) && void 0 !== IC ? IC : CC.height, CC.height),
+        vC = yC > 0 || kC !== CC.width || GC !== CC.height,
+        pC = {
+          left: CC.endRight - kC,
+          right: CC.endRight,
+          height: GC,
+          besideBottom: CC.endBottom,
+          judge: vC
         },
-        AU = TU(UU, vU, XU(vU), XU);
-      if (!DU) return {
+        nC = SC(CC, pC, cC(pC), cC);
+      if (!vC) return {
         overSlots: !1,
         shift: 0,
-        rise: rU(UU, fU(UU, vU, AU, XU))
+        rise: UC(CC, PC(CC, pC, nC, cC))
       };
-      const nU = UU.endBottom - HU,
-        MU = null === AU ? nU : Math.min(nU, UU.rowTop - AU),
-        KU = {
-          left: UU.endRight - UU.width,
-          right: UU.endRight,
-          height: UU.height,
-          besideBottom: MU
+      const MC = CC.endBottom - yC,
+        NC = null === nC ? MC : Math.min(MC, CC.rowTop - nC),
+        iC = {
+          left: CC.endRight - CC.width,
+          right: CC.endRight,
+          height: CC.height,
+          besideBottom: NC
         },
-        VU = MU === nU ? XU(KU) : null !== (cU = XU(KU)) && void 0 !== cU ? cU : Math.ceil(UU.rowTop - MU);
+        tC = NC === MC ? cC(iC) : null !== (wC = cC(iC)) && void 0 !== wC ? wC : Math.ceil(CC.rowTop - NC);
       return {
         overSlots: !1,
         shift: 0,
-        rise: rU(UU, fU(UU, KU, VU, XU))
+        rise: UC(CC, PC(CC, iC, tC, cC))
       }
     }
 
-    function rU(UU, pU) {
-      return null === pU ? null : Math.min(pU, Math.max(0, Math.floor(UU.rowTop - UU.height)))
+    function UC(CC, FC) {
+      return null === FC ? null : Math.min(FC, Math.max(0, Math.floor(CC.rowTop - CC.height)))
     }
 
-    function TU(UU, pU, aU, EU) {
-      const cU = dU.d;
-      return WU(UU, pU, aU, EU, UU.touchKeys, cU, (UU => ({
-        left: pU.left - cU,
-        top: UU - pU.height - cU,
-        right: pU.right + cU,
-        bottom: UU + cU
+    function SC(CC, FC, zC, IC) {
+      const wC = gC.d;
+      return WC(CC, FC, zC, IC, CC.touchKeys, wC, (CC => ({
+        left: FC.left - wC,
+        top: CC - FC.height - wC,
+        right: FC.right + wC,
+        bottom: CC + wC
       })))
     }
 
-    function fU(UU, pU, aU, EU) {
-      var cU;
-      const XU = pU.right - Math.max(UU.width, qU);
-      return WU(UU, pU, aU, EU, null !== (cU = UU.keyFaces) && void 0 !== cU ? cU : [], dU.g, (aU => ({
-        left: XU,
-        top: aU - Math.max(UU.height, qU),
-        right: pU.right,
-        bottom: aU
+    function PC(CC, FC, zC, IC) {
+      var wC;
+      const cC = FC.right - Math.max(CC.width, VC);
+      return WC(CC, FC, zC, IC, null !== (wC = CC.keyFaces) && void 0 !== wC ? wC : [], gC.h, (zC => ({
+        left: cC,
+        top: zC - Math.max(CC.height, VC),
+        right: FC.right,
+        bottom: zC
       })))
     }
 
-    function WU(UU, pU, aU, EU, cU, XU, HU) {
-      return (0, dU.Q)(aU, cU, (aU => HU(null === aU ? pU.besideBottom : UU.rowTop - aU)), (aU => {
-        var cU;
-        const dU = aU - XU;
-        return null !== (cU = EU({
-          ...pU,
-          besideBottom: dU,
+    function WC(CC, FC, zC, IC, wC, cC, yC) {
+      return (0, gC.O)(zC, wC, (zC => yC(null === zC ? FC.besideBottom : CC.rowTop - zC)), (zC => {
+        var wC;
+        const gC = zC - cC;
+        return null !== (wC = IC({
+          ...FC,
+          besideBottom: gC,
           judge: !0
-        })) && void 0 !== cU ? cU : Math.ceil(UU.rowTop - dU)
+        })) && void 0 !== wC ? wC : Math.ceil(CC.rowTop - gC)
       }))
     }
-    const qU = 36,
-      lU = new WeakMap,
-      RU = new WeakMap;
+    const VC = 36,
+      aC = new WeakMap,
+      HC = new WeakMap;
 
-    function FU(UU) {
+    function RC(CC) {
       let {
-        inGame: pU = !0
+        inGame: FC = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      PU(UU) && PU(UU), (0, vU.b)(UU), (0, bU.o)(UU), pU && (0, HU.j)(UU), (0, dU.D)(UU), VU(UU)
+      OC(CC) && OC(CC), (0, pC.c)(CC), (0, JC.n)(CC), FC && (0, yC.h)(CC), (0, gC.C)(CC), tC(CC)
     }
 
-    function PU(UU) {
-      var pU, aU;
-      const cU = UU.documentElement.classList,
-        sU = (0, HU.k)(UU.documentElement, "shop"),
-        vU = UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        AU = null === vU || void 0 === vU ? void 0 : vU.parentElement,
-        nU = null === vU || void 0 === vU ? void 0 : vU.closest(".BottomMiddleElements"),
-        MU = null === nU || void 0 === nU ? void 0 : nU.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!vU || !AU || !nU || !MU || nU.classList.contains("TouchInventoryOpen")) return !1;
-      const KU = lU.get(nU);
-      if (hU(cU, UU.defaultView)) return IU(nU, KU, {
+    function OC(CC) {
+      var FC, zC;
+      const wC = CC.documentElement.classList,
+        kC = (0, yC.k)(CC.documentElement, "shop"),
+        pC = CC.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        nC = null === pC || void 0 === pC ? void 0 : pC.parentElement,
+        MC = null === pC || void 0 === pC ? void 0 : pC.closest(".BottomMiddleElements"),
+        NC = null === MC || void 0 === MC ? void 0 : MC.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!pC || !nC || !MC || !NC || MC.classList.contains("TouchInventoryOpen")) return !1;
+      const iC = aC.get(MC);
+      if (GC(wC, CC.defaultView)) return bC(MC, iC, {
         shift: 0,
         rise: null,
         overSlots: !1
       });
-      if (!(0, dU.B)(cU) || sU && (null === (pU = UU.defaultView) || void 0 === pU || null === (aU = pU.matchMedia) || void 0 === aU || !aU.call(pU, XU.c).matches)) return !1;
-      const VU = vU.getBoundingClientRect(),
-        bU = DU(AU);
-      if (0 === VU.width || null === bU) return !1;
-      const rU = MU.getBoundingClientRect(),
-        TU = AU.getBoundingClientRect().top,
-        fU = (0, dU.H)(nU),
-        WU = CU({
-          slotsLeft: rU.left,
-          slotsRight: rU.right,
-          width: VU.width,
-          height: VU.height,
-          roomWidth: vU.offsetWidth || VU.width,
-          roomHeight: vU.offsetHeight || VU.height,
-          zoneRight: (0, dU.v)(UU),
-          rowTop: TU,
+      if (!(0, gC.A)(wC) || kC && (null === (FC = CC.defaultView) || void 0 === FC || null === (zC = FC.matchMedia) || void 0 === zC || !zC.call(FC, cC.c).matches)) return !1;
+      const tC = pC.getBoundingClientRect(),
+        JC = vC(nC);
+      if (0 === tC.width || null === JC) return !1;
+      const UC = NC.getBoundingClientRect(),
+        SC = nC.getBoundingClientRect().top,
+        PC = (0, gC.F)(MC),
+        WC = fC({
+          slotsLeft: UC.left,
+          slotsRight: UC.right,
+          width: tC.width,
+          height: tC.height,
+          roomWidth: pC.offsetWidth || tC.width,
+          roomHeight: pC.offsetHeight || tC.height,
+          zoneRight: (0, gC.v)(CC),
+          rowTop: SC,
           obstacles: [],
-          endRight: bU.right,
-          endBottom: bU.bottom,
-          endLift: bU.lift,
-          touchKeys: (0, EU.w)(UU.querySelectorAll(xU)),
-          keyFaces: ZU(UU),
-          shopMoved: sU
-        }, (UU => {
-          var pU, aU;
-          return (0, dU.y)(RU, nU, {
-            ...UU,
-            rowTop: TU,
-            obstacles: fU
-          }, `end ${Math.round(bU.bottom-UU.besideBottom)}:${Math.round(UU.right-UU.left)}x${Math.round(UU.height)}`, !(null !== (pU = UU.judge) && void 0 !== pU && pU) && !(null !== (aU = null === KU || void 0 === KU ? void 0 : KU.overSlots) && void 0 !== aU && aU))
+          endRight: JC.right,
+          endBottom: JC.bottom,
+          endLift: JC.lift,
+          touchKeys: (0, IC.r)(CC.querySelectorAll(ZC)),
+          keyFaces: xC(CC),
+          shopMoved: kC
+        }, (CC => {
+          var FC, zC;
+          return (0, gC.z)(HC, MC, {
+            ...CC,
+            rowTop: SC,
+            obstacles: PC
+          }, `end ${Math.round(JC.bottom-CC.besideBottom)}:${Math.round(CC.right-CC.left)}x${Math.round(CC.height)}`, !(null !== (FC = CC.judge) && void 0 !== FC && FC) && !(null !== (zC = null === iC || void 0 === iC ? void 0 : iC.overSlots) && void 0 !== zC && zC))
         }));
-      return IU(nU, KU, WU)
+      return bC(MC, iC, WC)
     }
 
-    function IU(UU, pU, aU) {
-      var EU;
-      lU.set(UU, aU), (null === pU || void 0 === pU ? void 0 : pU.overSlots) !== aU.overSlots && UU.classList.toggle("ShopOverSlots", aU.overSlots);
-      return (0, dU.U)(UU, pU, aU, {
+    function bC(CC, FC, zC) {
+      var IC;
+      aC.set(CC, zC), (null === FC || void 0 === FC ? void 0 : FC.overSlots) !== zC.overSlots && CC.classList.toggle("ShopOverSlots", zC.overSlots);
+      return (0, gC.P)(CC, FC, zC, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (EU = null === pU || void 0 === pU ? void 0 : pU.overSlots) && void 0 !== EU && EU) !== aU.overSlots
+      }) || (null !== (IC = null === FC || void 0 === FC ? void 0 : FC.overSlots) && void 0 !== IC && IC) !== zC.overSlots
     }
 
-    function ZU(UU) {
-      return Array.from(UU.querySelectorAll(xU)).flatMap((UU => {
-        const pU = UU.firstElementChild ? (0, cU.c)(UU) : null;
-        return pU && pU.right > pU.left && pU.bottom > pU.top ? [pU] : []
+    function xC(CC) {
+      return Array.from(CC.querySelectorAll(ZC)).flatMap((CC => {
+        const FC = CC.firstElementChild ? (0, wC.c)(CC) : null;
+        return FC && FC.right > FC.left && FC.bottom > FC.top ? [FC] : []
       }))
     }
-    const xU = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
+    const ZC = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)"
   },
-  8540: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => fU,
-      e: () => WU,
-      i: () => CU,
-      k: () => rU,
-      o: () => lU,
-      q: () => qU
+  8564: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => PC,
+      g: () => WC,
+      i: () => fC,
+      m: () => UC,
+      n: () => aC,
+      p: () => VC
     });
-    var EU = aU(8500),
-      cU = aU(8526),
-      XU = aU(8528),
-      dU = aU(1473),
-      HU = aU(7696),
-      sU = aU(8467);
-    const hU = 36;
+    var IC = zC(8522),
+      wC = zC(8549),
+      cC = zC(8552),
+      gC = zC(1470),
+      yC = zC(7742),
+      kC = zC(8490);
+    const GC = 36;
 
-    function DU(UU) {
+    function vC(CC) {
       let {
-        resting: pU,
-        shown: aU,
-        placed: EU
-      } = UU;
-      return pU ? aU ? "drawn" : "none" : aU ? EU ? "hold" : "drawn" : "placeholder"
+        resting: FC,
+        shown: zC,
+        placed: IC
+      } = CC;
+      return FC ? zC ? "drawn" : "none" : zC ? IC ? "hold" : "drawn" : "placeholder"
     }
 
-    function vU(UU) {
+    function pC(CC) {
       return {
-        box: UU,
-        gap: sU.c.minGap
+        box: CC,
+        gap: kC.d.minGap
       }
     }
 
-    function AU(UU, pU, aU, cU, XU) {
-      var dU, HU, sU;
-      const hU = pU.map((UU => {
+    function nC(CC, FC, zC, wC, cC) {
+      var gC, yC, kC;
+      const GC = FC.map((CC => {
           let {
-            box: pU,
-            gap: aU
-          } = UU;
-          return (0, EU.B)(pU, aU)
+            box: FC,
+            gap: zC
+          } = CC;
+          return (0, IC.z)(FC, zC)
         })),
-        DU = pU => ({
-          left: UU.left + pU.x,
-          top: UU.top + pU.y,
-          right: UU.right + pU.x,
-          bottom: UU.bottom + pU.y
+        vC = FC => ({
+          left: CC.left + FC.x,
+          top: CC.top + FC.y,
+          right: CC.right + FC.x,
+          bottom: CC.bottom + FC.y
         }),
-        vU = (UU, pU) => !UU.some((UU => (0, EU.m)(DU(pU), UU, 0)));
-      if (vU(hU, {
+        pC = (CC, FC) => !CC.some((CC => (0, IC.j)(vC(FC), CC, 0)));
+      if (pC(GC, {
           x: 0,
           y: 0
         })) return {
         x: 0,
         y: 0
       };
-      const AU = hU.flatMap((pU => [{
+      const nC = GC.flatMap((FC => [{
           x: 0,
-          y: pU.top - UU.bottom
+          y: FC.top - CC.bottom
         }, {
           x: 0,
-          y: pU.bottom - UU.top
+          y: FC.bottom - CC.top
         }, {
-          x: pU.left - UU.right,
+          x: FC.left - CC.right,
           y: 0
         }, {
-          x: pU.right - UU.left,
+          x: FC.right - CC.left,
           y: 0
-        }])).sort(((UU, pU) => Math.abs(UU.x) + Math.abs(UU.y) - (Math.abs(pU.x) + Math.abs(pU.y)))),
-        nU = UU => {
-          const pU = DU(UU);
-          return pU.left >= aU.left && pU.top >= aU.top && pU.right <= aU.right && pU.bottom <= aU.bottom
+        }])).sort(((CC, FC) => Math.abs(CC.x) + Math.abs(CC.y) - (Math.abs(FC.x) + Math.abs(FC.y)))),
+        MC = CC => {
+          const FC = vC(CC);
+          return FC.left >= zC.left && FC.top >= zC.top && FC.right <= zC.right && FC.bottom <= zC.bottom
         },
-        MU = null !== (dU = null !== (HU = null !== (sU = AU.find((UU => vU(hU, UU) && nU(UU) && vU(cU, UU) && vU(XU, UU)))) && void 0 !== sU ? sU : AU.find((UU => vU(hU, UU) && nU(UU) && vU(cU, UU)))) && void 0 !== HU ? HU : AU.find(nU)) && void 0 !== dU ? dU : AU[0];
+        NC = null !== (gC = null !== (yC = null !== (kC = nC.find((CC => pC(GC, CC) && MC(CC) && pC(wC, CC) && pC(cC, CC)))) && void 0 !== kC ? kC : nC.find((CC => pC(GC, CC) && MC(CC) && pC(wC, CC)))) && void 0 !== yC ? yC : nC.find(MC)) && void 0 !== gC ? gC : nC[0];
       return {
-        x: Math.round(MU.x),
-        y: Math.round(MU.y)
+        x: Math.round(NC.x),
+        y: Math.round(NC.y)
       }
     }
 
-    function nU(UU, pU, aU, XU) {
-      if (!pU || !(0, EU.m)(UU, (0, EU.B)(pU, cU.d), 0)) return {
+    function MC(CC, FC, zC, cC) {
+      if (!FC || !(0, IC.j)(CC, (0, IC.z)(FC, wC.d), 0)) return {
         x: 0,
         y: 0
       };
-      const dU = (0, cU.Q)(Math.floor(pU.top - cU.d - UU.bottom), XU, (pU => ({
-        left: UU.left,
-        top: UU.top + pU,
-        right: UU.right,
-        bottom: UU.bottom + pU
-      })), (pU => Math.floor(pU - cU.d - UU.bottom)));
-      return UU.top + dU >= aU.top ? {
+      const gC = (0, wC.O)(Math.floor(FC.top - wC.d - CC.bottom), cC, (FC => ({
+        left: CC.left,
+        top: CC.top + FC,
+        right: CC.right,
+        bottom: CC.bottom + FC
+      })), (FC => Math.floor(FC - wC.d - CC.bottom)));
+      return CC.top + gC >= zC.top ? {
         x: 0,
-        y: dU
+        y: gC
       } : {
         x: 0,
         y: 0
       }
     }
-    const MU = new WeakMap,
-      KU = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const NC = new WeakMap,
+      iC = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function VU(UU, pU) {
-      var aU;
-      const EU = `${pU.x},${pU.y}`;
-      if ((null !== (aU = MU.get(UU)) && void 0 !== aU ? aU : "0,0") !== EU) {
-        MU.set(UU, EU);
-        for (const [aU, cU] of [
-            [KU[0], 0 === pU.x ? "" : `${pU.x}px`],
-            [KU[1], 0 === pU.y ? "" : `${pU.y}px`],
-            [KU[2], "0,0" === EU ? "" : "1"]
-          ]) "" === cU ? UU.style.removeProperty(aU) : UU.style.setProperty(aU, cU)
+    function tC(CC, FC) {
+      var zC;
+      const IC = `${FC.x},${FC.y}`;
+      if ((null !== (zC = NC.get(CC)) && void 0 !== zC ? zC : "0,0") !== IC) {
+        NC.set(CC, IC);
+        for (const [zC, wC] of [
+            [iC[0], 0 === FC.x ? "" : `${FC.x}px`],
+            [iC[1], 0 === FC.y ? "" : `${FC.y}px`],
+            [iC[2], "0,0" === IC ? "" : "1"]
+          ]) "" === wC ? CC.style.removeProperty(zC) : CC.style.setProperty(zC, wC)
       }
     }
-    const bU = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
-      CU = ".LeftCentre",
-      rU = `${CU} .CustomIcon`,
-      TU = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
-      fU = ".InGameHeaderAndChat",
-      WU = `${fU} > .Chat`;
+    const JC = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", "),
+      fC = ".LeftCentre",
+      UC = `${fC} .CustomIcon`,
+      SC = ".ChatIconWrapper:not(.HudPreviewGhost), .QuickChatIconWrapper:not(.HudPreviewGhost)",
+      PC = ".InGameHeaderAndChat",
+      WC = `${PC} > .Chat`;
 
-    function qU(UU) {
+    function VC(CC) {
       const {
-        classList: pU,
-        style: aU
-      } = UU, EU = pU.contains("Resting") || pU.contains("AutorunHome");
-      return [pU.contains("Resting"), EU, aU.display, aU.width, EU ? aU.transform : "" !== aU.transform].join("|")
+        classList: FC,
+        style: zC
+      } = CC, IC = FC.contains("Resting") || FC.contains("AutorunHome");
+      return [FC.contains("Resting"), IC, zC.display, zC.width, IC ? zC.transform : "" !== zC.transform].join("|")
     }
 
-    function lU(UU) {
-      var pU;
-      const aU = UU.documentElement.classList,
-        HU = UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        sU = null === HU || void 0 === HU ? void 0 : HU.closest(".BottomMiddleElements"),
-        DU = null !== sU && void 0 !== sU ? sU : UU.querySelector(".BottomMiddleElements"),
-        MU = UU.defaultView,
-        KU = (0, XU.k)(UU.documentElement, "shop"),
-        CU = (0, cU.B)(aU) && !KU;
-      if (!HU || !sU || !MU || !aU.contains("TouchHotbar") || KU || !CU && (!aU.contains("TouchHotbarKeysAbove") || !0 !== (null === (pU = MU.matchMedia) || void 0 === pU ? void 0 : pU.call(MU, dU.d).matches)) || "hidden" === getComputedStyle(HU).visibility) return void(DU && VU(DU, {
+    function aC(CC) {
+      var FC;
+      const zC = CC.documentElement.classList,
+        yC = CC.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        kC = null === yC || void 0 === yC ? void 0 : yC.closest(".BottomMiddleElements"),
+        vC = null !== kC && void 0 !== kC ? kC : CC.querySelector(".BottomMiddleElements"),
+        NC = CC.defaultView,
+        iC = (0, cC.k)(CC.documentElement, "shop"),
+        fC = (0, wC.A)(zC) && !iC;
+      if (!yC || !kC || !NC || !zC.contains("TouchHotbar") || iC || !fC && (!zC.contains("TouchHotbarKeysAbove") || !0 !== (null === (FC = NC.matchMedia) || void 0 === FC ? void 0 : FC.call(NC, gC.f).matches)) || "hidden" === getComputedStyle(yC).visibility) return void(vC && tC(vC, {
         x: 0,
         y: 0
       }));
-      if (HU.closest(".InventoryOpen") || UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const fU = RU(UU, MU);
-      if ("hold" === fU) return;
-      VU(sU, {
+      if (yC.closest(".InventoryOpen") || CC.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const PC = HC(CC, NC);
+      if ("hold" === PC) return;
+      tC(kC, {
         x: 0,
         y: 0
       });
-      const WU = (0, XU.d)(HU);
-      if (0 === WU.width) return;
-      const qU = {
-          left: Math.min(WU.left, WU.right - hU),
-          top: Math.min(WU.top, WU.bottom - hU),
-          right: WU.right,
-          bottom: WU.bottom
+      const WC = (0, cC.e)(yC);
+      if (0 === WC.width) return;
+      const VC = {
+          left: Math.min(WC.left, WC.right - GC),
+          top: Math.min(WC.top, WC.bottom - GC),
+          right: WC.right,
+          bottom: WC.bottom
         },
-        lU = UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        FU = lU && "hidden" !== getComputedStyle(lU).visibility ? (0, XU.d)(lU) : null,
-        PU = FU && FU.width > 0 && FU.height > 0 ? [{
-          left: FU.left,
-          top: Math.min(FU.top, FU.bottom - hU),
-          right: Math.max(FU.right, FU.left + hU),
-          bottom: FU.bottom
+        aC = CC.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        RC = aC && "hidden" !== getComputedStyle(aC).visibility ? (0, cC.e)(aC) : null,
+        OC = RC && RC.width > 0 && RC.height > 0 ? [{
+          left: RC.left,
+          top: Math.min(RC.top, RC.bottom - GC),
+          right: Math.max(RC.right, RC.left + GC),
+          bottom: RC.bottom
         }] : [],
-        IU = CU ? (0, cU.H)(sU) : [],
-        ZU = (0, EU.w)([...UU.querySelectorAll(bU), ...IU]),
-        xU = {
+        bC = fC ? (0, wC.F)(kC) : [],
+        xC = (0, IC.r)([...CC.querySelectorAll(JC), ...bC]),
+        ZC = {
           left: 0,
           top: 0,
-          right: MU.innerWidth,
-          bottom: MU.innerHeight
+          right: NC.innerWidth,
+          bottom: NC.innerHeight
         };
-      if (CU) return void VU(sU, nU(qU, fU, xU, PU.concat(ZU)));
-      var zU;
-      VU(sU, AU(qU, (fU ? [(zU = fU, {
-        box: zU,
-        gap: cU.d
-      })] : []).concat((0, EU.w)(UU.querySelectorAll(rU)).map(vU)), xU, PU, ZU.concat((0, EU.w)(UU.querySelectorAll(TU)))))
+      if (fC) return void tC(kC, MC(VC, PC, ZC, OC.concat(xC)));
+      var EC;
+      tC(kC, nC(VC, (PC ? [(EC = PC, {
+        box: EC,
+        gap: wC.d
+      })] : []).concat((0, IC.r)(CC.querySelectorAll(UC)).map(pC)), ZC, OC, xC.concat((0, IC.r)(CC.querySelectorAll(SC)))))
     }
 
-    function RU(UU, pU) {
-      const aU = UU.querySelector(".JoystickZone .Joystick"),
-        cU = null === aU || void 0 === aU ? void 0 : aU.closest(".JoystickZone");
-      if (!aU || !cU) return null;
-      const XU = aU.classList.contains("Resting"),
-        dU = XU && UU.documentElement.classList.contains(HU.e),
-        sU = DU({
-          resting: XU || aU.classList.contains("AutorunHome"),
-          shown: !dU && "none" !== pU.getComputedStyle(aU).display,
-          placed: "" !== aU.style.transform
+    function HC(CC, FC) {
+      const zC = CC.querySelector(".JoystickZone .Joystick"),
+        wC = null === zC || void 0 === zC ? void 0 : zC.closest(".JoystickZone");
+      if (!zC || !wC) return null;
+      const cC = zC.classList.contains("Resting"),
+        gC = cC && CC.documentElement.classList.contains(yC.d),
+        kC = vC({
+          resting: cC || zC.classList.contains("AutorunHome"),
+          shown: !gC && "none" !== FC.getComputedStyle(zC).display,
+          placed: "" !== zC.style.transform
         });
-      if ("hold" === sU || "none" === sU) return "hold" === sU ? "hold" : null;
-      const hU = cU.getBoundingClientRect();
-      if (0 === hU.width || 0 === hU.height) return null;
-      const vU = "drawn" === sU && (XU || aU.classList.contains("AutorunHome")) ? FU(aU, hU) : null;
-      if (vU) return vU;
-      if ("drawn" === sU) {
-        var AU;
-        const UU = (null !== (AU = aU.querySelector(".JoystickBase")) && void 0 !== AU ? AU : aU).getBoundingClientRect();
-        return UU.width > 0 ? (0, EU.i)(UU) : null
+      if ("hold" === kC || "none" === kC) return "hold" === kC ? "hold" : null;
+      const GC = wC.getBoundingClientRect();
+      if (0 === GC.width || 0 === GC.height) return null;
+      const pC = "drawn" === kC && (cC || zC.classList.contains("AutorunHome")) ? RC(zC, GC) : null;
+      if (pC) return pC;
+      if ("drawn" === kC) {
+        var nC;
+        const CC = (null !== (nC = zC.querySelector(".JoystickBase")) && void 0 !== nC ? nC : zC).getBoundingClientRect();
+        return CC.width > 0 ? (0, IC.h)(CC) : null
       }
-      const nU = parseFloat(aU.style.width);
-      if (!(nU > 0)) return null;
-      const MU = hU.left + .15 * pU.innerWidth,
-        KU = hU.top + .5 * pU.innerHeight;
+      const MC = parseFloat(zC.style.width);
+      if (!(MC > 0)) return null;
+      const NC = GC.left + .15 * FC.innerWidth,
+        iC = GC.top + .5 * FC.innerHeight;
       return {
-        left: MU,
-        top: KU,
-        right: MU + nU,
-        bottom: KU + nU
+        left: NC,
+        top: iC,
+        right: NC + MC,
+        bottom: iC + MC
       }
     }
 
-    function FU(UU, pU) {
-      const aU = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(UU.style.transform),
-        EU = parseFloat(UU.style.width);
-      if (!aU || !(EU > 0)) return null;
-      const cU = pU.left + Number(aU[1]),
-        XU = pU.top + Number(aU[2]);
+    function RC(CC, FC) {
+      const zC = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(CC.style.transform),
+        IC = parseFloat(CC.style.width);
+      if (!zC || !(IC > 0)) return null;
+      const wC = FC.left + Number(zC[1]),
+        cC = FC.top + Number(zC[2]);
       return {
-        left: cU,
-        top: XU,
-        right: cU + EU,
-        bottom: XU + EU
+        left: wC,
+        top: cC,
+        right: wC + IC,
+        bottom: cC + IC
       }
     }
   },
-  8543: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => AU,
-      e: () => nU,
-      g: () => MU,
-      h: () => TU
+  8568: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => nC,
+      h: () => MC,
+      j: () => NC,
+      n: () => SC
     });
-    var EU = aU(76),
-      cU = aU(28),
-      XU = aU(7729),
-      dU = aU(1199),
-      HU = aU(1473),
-      sU = aU(2010),
-      hU = aU(5098),
-      DU = aU(5182),
-      vU = aU(5271);
-    const AU = "--touch-hotbar-ends-spare";
+    var IC = zC(81),
+      wC = zC(29),
+      cC = zC(7758),
+      gC = zC(1245),
+      yC = zC(1470),
+      kC = zC(1981),
+      GC = zC(5099),
+      vC = zC(5176),
+      pC = zC(5257);
+    const nC = "--touch-hotbar-ends-spare";
 
-    function nU(UU, pU) {
-      return parseFloat(getComputedStyle(UU.documentElement).getPropertyValue(pU))
+    function MC(CC, FC) {
+      return parseFloat(getComputedStyle(CC.documentElement).getPropertyValue(FC))
     }
 
-    function MU(UU) {
-      var pU, aU;
-      if (nU(UU, AU) >= 0) return "ends";
-      const EU = UU.defaultView;
-      return (!0 === (null === EU || void 0 === EU || null === (pU = EU.matchMedia) || void 0 === pU ? void 0 : pU.call(EU, HU.c).matches) || !0 === (null === EU || void 0 === EU || null === (aU = EU.matchMedia) || void 0 === aU ? void 0 : aU.call(EU, HU.d).matches)) && !UU.documentElement.classList.contains(vU.j) && nU(UU, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
+    function NC(CC) {
+      var FC, zC;
+      if (MC(CC, nC) >= 0) return "ends";
+      const IC = CC.defaultView;
+      return (!0 === (null === IC || void 0 === IC || null === (FC = IC.matchMedia) || void 0 === FC ? void 0 : FC.call(IC, yC.c).matches) || !0 === (null === IC || void 0 === IC || null === (zC = IC.matchMedia) || void 0 === zC ? void 0 : zC.call(IC, yC.f).matches)) && !CC.documentElement.classList.contains(pC.n) && MC(CC, "--touch-hotbar-bag-only-spare") >= 0 ? "bagOnly" : "above"
     }
-    const [, KU, , VU] = vU.P, bU = new WeakMap;
+    const [, iC, , tC] = pC.J, JC = new WeakMap;
 
-    function CU() {
+    function fC() {
       const {
-        left: UU,
-        right: pU
-      } = cU.e.get("notchSize"), {
-        style: aU,
-        classList: EU
+        left: CC,
+        right: FC
+      } = wC.b.get("notchSize"), {
+        style: zC,
+        classList: IC
       } = document.documentElement;
-      return [...(0, dU.d)(((UU, pU) => [UU, (0, HU.h)(UU, pU), (0, HU.o)(UU, pU)])), cU.e.get("isTouchScreen"), Math.min(UU, pU), Math.max(UU, pU), aU.getPropertyValue("--ui-size"), aU.getPropertyValue(VU), aU.getPropertyValue(KU), EU.contains(vU.j)].join("|")
+      return [...(0, gC.g)(((CC, FC) => [CC, (0, yC.i)(CC, FC), (0, yC.r)(CC, FC)])), wC.b.get("isTouchScreen"), Math.min(CC, FC), Math.max(CC, FC), zC.getPropertyValue("--ui-size"), zC.getPropertyValue(tC), zC.getPropertyValue(iC), IC.contains(pC.n)].join("|")
     }
 
-    function rU(UU) {
-      var pU;
-      const aU = XU.b.isHeld(),
-        EU = (0, DU.q)(),
-        cU = null !== (pU = bU.get(EU)) && void 0 !== pU ? pU : new Map,
-        dU = CU(),
-        HU = cU.get(dU);
-      if (void 0 !== HU && ("ends" !== HU.place || HU.join === UU)) return HU.place;
-      const sU = MU(document);
-      return void 0 !== HU ? (HU.join = UU, aU || "bagOnly" !== sU || (HU.place = sU), HU.place) : (aU || Number.isNaN(nU(document, AU)) || bU.set(EU, cU.set(dU, {
-        place: sU,
-        join: UU
-      })), sU)
+    function UC(CC) {
+      var FC;
+      const zC = cC.d.isHeld(),
+        IC = (0, vC.p)(),
+        wC = null !== (FC = JC.get(IC)) && void 0 !== FC ? FC : new Map,
+        gC = fC(),
+        yC = wC.get(gC);
+      if (void 0 !== yC && ("ends" !== yC.place || yC.join === CC)) return yC.place;
+      const kC = NC(document);
+      return void 0 !== yC ? (yC.join = CC, zC || "bagOnly" !== kC || (yC.place = kC), yC.place) : (zC || Number.isNaN(MC(document, nC)) || JC.set(IC, wC.set(gC, {
+        place: kC,
+        join: CC
+      })), kC)
     }
 
-    function TU() {
-      const UU = (0, dU.m)(((UU, pU) => `${UU}:${(0,HU.h)(UU,pU)?"portrait":"landscape"}`)),
+    function SC() {
+      const CC = (0, gC.q)(((CC, FC) => `${CC}:${(0,yC.i)(CC,FC)?"portrait":"landscape"}`)),
         {
-          left: pU,
-          right: aU
-        } = (0, cU.o)(["notchSize"]).notchSize,
-        DU = (0, hU.k)(),
-        [AU, nU] = (0, EU.useState)((() => rU(DU))),
-        MU = (0, EU.useCallback)((() => {
-          XU.b.heldHudSize() || nU(rU(DU))
-        }), [DU]);
-      return (0, EU.useLayoutEffect)(MU, [MU, UU, pU, aU]), (0, sU.c)(vU.c, MU), (0, EU.useEffect)((() => XU.b.onRelease(MU)), [MU]), AU
+          left: FC,
+          right: zC
+        } = (0, wC.q)(["notchSize"]).notchSize,
+        vC = (0, GC.k)(),
+        [nC, MC] = (0, IC.useState)((() => UC(vC))),
+        NC = (0, IC.useCallback)((() => {
+          cC.d.heldHudSize() || MC(UC(vC))
+        }), [vC]);
+      return (0, IC.useLayoutEffect)(NC, [NC, CC, FC, zC]), (0, kC.d)(pC.i, NC), (0, IC.useEffect)((() => cC.d.onRelease(NC)), [NC]), nC
     }
   },
-  8509: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => MU,
-      d: () => nU,
-      f: () => bU
+  8529: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => NC,
+      e: () => MC,
+      i: () => JC
     });
-    var EU = aU(76),
-      cU = aU(31),
-      XU = aU(8500),
-      dU = aU(5271),
-      HU = aU(8513),
-      sU = aU(8516),
-      hU = aU(7209),
-      DU = aU(4855);
+    var IC = zC(81),
+      wC = zC(37),
+      cC = zC(8522),
+      gC = zC(5257),
+      yC = zC(8533),
+      kC = zC(8539),
+      GC = zC(7226),
+      vC = zC(4870);
 
-    function vU(UU, pU) {
-      const aU = [...pU],
-        EU = [],
-        cU = [];
+    function pC(CC, FC) {
+      const zC = [...FC],
+        IC = [],
+        wC = [];
       for (const {
-          face: HU,
-          slot: hU
+          face: yC,
+          slot: GC
         }
-        of UU) null !== HU && (aU.some((UU => (0, XU.m)(HU, UU, sU.c))) ? cU.push(hU) : (EU.push(hU), aU.push(HU)));
-      const dU = [...EU, ...cU];
-      return UU.map((UU => {
+        of CC) null !== yC && (zC.some((CC => (0, cC.j)(yC, CC, kC.e))) ? wC.push(GC) : (IC.push(GC), zC.push(yC)));
+      const gC = [...IC, ...wC];
+      return CC.map((CC => {
         let {
-          slot: pU,
-          face: aU
-        } = UU;
-        return null === aU ? pU : dU.shift()
+          slot: FC,
+          face: zC
+        } = CC;
+        return null === zC ? FC : gC.shift()
       }))
     }
 
-    function AU(UU) {
-      const pU = UU.getBoundingClientRect();
-      return pU.width > 0 && pU.height > 0 ? (0, XU.i)(pU) : null
+    function nC(CC) {
+      const FC = CC.getBoundingClientRect();
+      return FC.width > 0 && FC.height > 0 ? (0, cC.h)(FC) : null
     }
 
-    function nU(UU) {
-      if (UU.classList.contains("TouchInventoryKey") && UU.classList.contains("Hidden")) return null;
-      const pU = UU.ownerDocument.documentElement.classList,
-        aU = UU.classList.contains("ShopKey") ? "HudHide-shop" : UU.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== aU && (pU.contains(aU) || pU.contains("HudHide-inventory")) ? null : AU(UU)
+    function MC(CC) {
+      if (CC.classList.contains("TouchInventoryKey") && CC.classList.contains("Hidden")) return null;
+      const FC = CC.ownerDocument.documentElement.classList,
+        zC = CC.classList.contains("ShopKey") ? "HudHide-shop" : CC.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== zC && (FC.contains(zC) || FC.contains("HudHide-inventory")) ? null : nC(CC)
     }
 
-    function MU(UU) {
-      const pU = AU(UU),
-        aU = UU.firstElementChild;
-      if (null === pU) return null;
+    function NC(CC) {
+      const FC = nC(CC),
+        zC = CC.firstElementChild;
+      if (null === FC) return null;
       const {
-        x: EU,
-        y: cU
-      } = (0, XU.e)(pU), dU = aU.offsetWidth / 2, HU = aU.offsetHeight / 2;
+        x: IC,
+        y: wC
+      } = (0, cC.e)(FC), gC = zC.offsetWidth / 2, yC = zC.offsetHeight / 2;
       return {
-        left: EU - dU,
-        top: cU - HU,
-        right: EU + dU,
-        bottom: cU + HU
+        left: IC - gC,
+        top: wC - yC,
+        right: IC + gC,
+        bottom: wC + yC
       }
     }
-    const KU = `.TouchInventoryKey, .TouchSprintKey, ${dU.b}`;
+    const iC = `.TouchInventoryKey, .TouchSprintKey, ${gC.e}`;
 
-    function VU(UU, pU) {
-      const aU = pU.map((pU => {
-        const aU = UU.ownerDocument.createElement("div");
-        return aU.className = `TouchSlotProbe TouchSlot${pU}`, {
-          slot: pU,
-          probe: aU
+    function tC(CC, FC) {
+      const zC = FC.map((FC => {
+        const zC = CC.ownerDocument.createElement("div");
+        return zC.className = `TouchSlotProbe TouchSlot${FC}`, {
+          slot: FC,
+          probe: zC
         }
       }));
-      UU.append(...aU.map((UU => {
+      CC.append(...zC.map((CC => {
         let {
-          probe: pU
-        } = UU;
-        return pU
+          probe: FC
+        } = CC;
+        return FC
       })));
       try {
-        const EU = aU.map((UU => {
+        const IC = zC.map((CC => {
           let {
-            slot: pU,
-            probe: aU
-          } = UU;
+            slot: FC,
+            probe: zC
+          } = CC;
           return {
-            slot: pU,
-            face: AU(aU)
+            slot: FC,
+            face: nC(zC)
           }
         }));
-        if (EU.every((UU => {
+        if (IC.every((CC => {
             let {
-              face: pU
-            } = UU;
-            return null === pU
+              face: FC
+            } = CC;
+            return null === FC
           }))) return null;
-        const cU = [...UU.querySelectorAll(":scope > .TouchKeyHit")].filter((UU => UU.classList.contains("BoostKey") || !pU.some((pU => UU.classList.contains(`TouchSlot${pU}`))))).map(MU),
-          XU = [...UU.ownerDocument.querySelectorAll(KU)].map(nU);
-        return vU(EU, [...cU, ...XU].filter((UU => null !== UU)))
+        const wC = [...CC.querySelectorAll(":scope > .TouchKeyHit")].filter((CC => CC.classList.contains("BoostKey") || !FC.some((FC => CC.classList.contains(`TouchSlot${FC}`))))).map(NC),
+          cC = [...CC.ownerDocument.querySelectorAll(iC)].map(MC);
+        return pC(IC, [...wC, ...cC].filter((CC => null !== CC)))
       } finally {
         for (const {
-            probe: UU
+            probe: CC
           }
-          of aU) UU.remove()
+          of zC) CC.remove()
       }
     }
 
-    function bU(UU, pU) {
-      const [aU, XU] = (0, EU.useState)((() => (0, HU.i)(UU)));
-      return (0, EU.useLayoutEffect)((() => {
-        var aU;
-        const EU = pU.current;
-        if (!EU) return;
-        const sU = (0, HU.i)(UU),
-          vU = () => {
-            const UU = VU(EU, sU);
-            XU((pU => {
-              const aU = null !== UU && void 0 !== UU ? UU : pU.length === sU.length ? pU : sU;
-              return aU.join() === pU.join() ? pU : aU
+    function JC(CC, FC) {
+      const [zC, cC] = (0, IC.useState)((() => (0, yC.j)(CC)));
+      return (0, IC.useLayoutEffect)((() => {
+        var zC;
+        const IC = FC.current;
+        if (!IC) return;
+        const kC = (0, yC.j)(CC),
+          pC = () => {
+            const CC = tC(IC, kC);
+            cC((FC => {
+              const zC = null !== CC && void 0 !== CC ? CC : FC.length === kC.length ? FC : kC;
+              return zC.join() === FC.join() ? FC : zC
             }))
           };
-        vU();
-        const AU = (0, DU.k)(vU),
-          nU = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(vU);
-        null === nU || void 0 === nU || nU.observe(null !== (aU = EU.closest(".BottomRightElements")) && void 0 !== aU ? aU : EU);
-        const MU = [(0, cU.o)(dU.c, vU), (0, cU.o)(hU.d, vU), (0, cU.o)(dU.u, vU)];
+        pC();
+        const nC = (0, vC.n)(pC),
+          MC = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(pC);
+        null === MC || void 0 === MC || MC.observe(null !== (zC = IC.closest(".BottomRightElements")) && void 0 !== zC ? zC : IC);
+        const NC = [(0, wC.o)(gC.i, pC), (0, wC.o)(GC.c, pC), (0, wC.o)(gC.t, pC)];
         return () => {
-          AU(), null === nU || void 0 === nU || nU.disconnect();
-          for (const UU of MU) UU()
+          nC(), null === MC || void 0 === MC || MC.disconnect();
+          for (const CC of NC) CC()
         }
-      }), [UU, pU]), aU.length === (0, HU.i)(UU).length ? aU : (0, HU.i)(UU)
+      }), [CC, FC]), zC.length === (0, yC.j)(CC).length ? zC : (0, yC.j)(CC)
     }
   },
-  8500: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => HU,
-      D: () => DU,
-      G: () => MU,
-      K: () => vU,
-      O: () => VU,
-      Q: () => XU,
-      e: () => cU,
-      h: () => hU,
-      i: () => EU,
-      k: () => bU,
-      m: () => KU,
-      q: () => AU,
-      u: () => dU,
-      w: () => sU,
-      z: () => nU
+  8522: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => vC,
+      C: () => NC,
+      D: () => pC,
+      H: () => tC,
+      I: () => cC,
+      e: () => wC,
+      g: () => GC,
+      h: () => IC,
+      i: () => JC,
+      j: () => iC,
+      k: () => nC,
+      n: () => gC,
+      r: () => kC,
+      v: () => MC,
+      z: () => yC
     });
-    const EU = UU => ({
-      left: UU.left,
-      top: UU.top,
-      right: UU.right,
-      bottom: UU.bottom
+    const IC = CC => ({
+      left: CC.left,
+      top: CC.top,
+      right: CC.right,
+      bottom: CC.bottom
     });
 
-    function cU(UU) {
+    function wC(CC) {
       return {
-        x: (UU.left + UU.right) / 2,
-        y: (UU.top + UU.bottom) / 2
+        x: (CC.left + CC.right) / 2,
+        y: (CC.top + CC.bottom) / 2
       }
     }
 
-    function XU(UU) {
-      return 0 === UU.length ? null : UU.reduce(((UU, pU) => ({
-        left: Math.min(UU.left, pU.left),
-        top: Math.min(UU.top, pU.top),
-        right: Math.max(UU.right, pU.right),
-        bottom: Math.max(UU.bottom, pU.bottom)
+    function cC(CC) {
+      return 0 === CC.length ? null : CC.reduce(((CC, FC) => ({
+        left: Math.min(CC.left, FC.left),
+        top: Math.min(CC.top, FC.top),
+        right: Math.max(CC.right, FC.right),
+        bottom: Math.max(CC.bottom, FC.bottom)
       })))
     }
 
-    function dU(UU, pU) {
-      const aU = Math.max(0, (pU - (UU.right - UU.left)) / 2),
-        EU = Math.max(0, (pU - (UU.bottom - UU.top)) / 2);
+    function gC(CC, FC) {
+      const zC = Math.max(0, (FC - (CC.right - CC.left)) / 2),
+        IC = Math.max(0, (FC - (CC.bottom - CC.top)) / 2);
       return {
-        left: UU.left - aU,
-        top: UU.top - EU,
-        right: UU.right + aU,
-        bottom: UU.bottom + EU
+        left: CC.left - zC,
+        top: CC.top - IC,
+        right: CC.right + zC,
+        bottom: CC.bottom + IC
       }
     }
 
-    function HU(UU, pU) {
+    function yC(CC, FC) {
       return {
-        left: UU.left - pU,
-        top: UU.top - pU,
-        right: UU.right + pU,
-        bottom: UU.bottom + pU
+        left: CC.left - FC,
+        top: CC.top - FC,
+        right: CC.right + FC,
+        bottom: CC.bottom + FC
       }
     }
 
-    function sU(UU) {
-      return Array.from(UU).flatMap((UU => {
-        const pU = UU.getBoundingClientRect();
-        return pU.width > 0 && pU.height > 0 ? [EU(pU)] : []
+    function kC(CC) {
+      return Array.from(CC).flatMap((CC => {
+        const FC = CC.getBoundingClientRect();
+        return FC.width > 0 && FC.height > 0 ? [IC(FC)] : []
       }))
     }
 
-    function hU(UU, pU) {
-      return pU.x >= UU.left && pU.x <= UU.right && pU.y >= UU.top && pU.y <= UU.bottom
+    function GC(CC, FC) {
+      return FC.x >= CC.left && FC.x <= CC.right && FC.y >= CC.top && FC.y <= CC.bottom
     }
 
-    function DU(UU, pU, aU) {
-      let EU = null,
-        XU = 1 / 0;
+    function vC(CC, FC, zC) {
+      let IC = null,
+        cC = 1 / 0;
       for (const {
-          id: cU,
-          box: dU
+          id: wC,
+          box: gC
         }
-        of pU) {
-        const pU = (dU.right - dU.left) * (dU.bottom - dU.top);
-        hU(dU, UU) && pU < XU && (XU = pU, EU = cU)
+        of FC) {
+        const FC = (gC.right - gC.left) * (gC.bottom - gC.top);
+        GC(gC, CC) && FC < cC && (cC = FC, IC = wC)
       }
-      if (null !== EU) return EU;
-      let HU = 1 / 0;
+      if (null !== IC) return IC;
+      let yC = 1 / 0;
       for (const {
-          id: sU,
-          box: DU
+          id: kC,
+          box: vC
         }
-        of pU) {
-        if (!hU(dU(DU, aU), UU)) continue;
-        const pU = cU(DU),
-          XU = Math.hypot(UU.x - pU.x, UU.y - pU.y);
-        XU < HU && (HU = XU, EU = sU)
+        of FC) {
+        if (!GC(gC(vC, zC), CC)) continue;
+        const FC = wC(vC),
+          cC = Math.hypot(CC.x - FC.x, CC.y - FC.y);
+        cC < yC && (yC = cC, IC = kC)
       }
-      return EU
+      return IC
     }
 
-    function vU(UU, pU, aU) {
+    function pC(CC, FC, zC) {
       return {
-        left: aU.left,
-        top: aU.top,
-        right: UU - aU.right,
-        bottom: pU - aU.bottom
+        left: zC.left,
+        top: zC.top,
+        right: CC - zC.right,
+        bottom: FC - zC.bottom
       }
     }
 
-    function AU(UU, pU, aU, EU) {
-      const cU = (UU, pU, aU) => Math.max(Math.min(pU, 0), Math.min(Math.max(aU, 0), UU));
+    function nC(CC, FC, zC, IC) {
+      const wC = (CC, FC, zC) => Math.max(Math.min(FC, 0), Math.min(Math.max(zC, 0), CC));
       return {
-        x: cU(pU, EU.left - UU.left, EU.right - UU.right),
-        y: cU(aU, EU.top - UU.top, EU.bottom - UU.bottom)
+        x: wC(FC, IC.left - CC.left, IC.right - CC.right),
+        y: wC(zC, IC.top - CC.top, IC.bottom - CC.bottom)
       }
     }
 
-    function nU(UU, pU, aU, EU, cU) {
-      const XU = UU.dx * EU + pU,
-        dU = UU.dy * cU + aU,
-        HU = UU => Math.max(-1, Math.min(1, UU));
+    function MC(CC, FC, zC, IC, wC) {
+      const cC = CC.dx * IC + FC,
+        gC = CC.dy * wC + zC,
+        yC = CC => Math.max(-1, Math.min(1, CC));
       return {
-        dx: HU(XU / EU),
-        dy: HU(dU / cU)
+        dx: yC(cC / IC),
+        dy: yC(gC / wC)
       }
     }
 
-    function MU(UU, pU, aU, EU) {
-      return pU <= 0 || aU <= 0 ? 1 : Math.max(.05, Math.min(1, UU / pU, EU / aU))
+    function NC(CC, FC, zC, IC) {
+      return FC <= 0 || zC <= 0 ? 1 : Math.max(.05, Math.min(1, CC / FC, IC / zC))
     }
 
-    function KU(UU, pU, aU) {
-      return Math.min(UU.right, pU.right) - Math.max(UU.left, pU.left) > aU && Math.min(UU.bottom, pU.bottom) - Math.max(UU.top, pU.top) > aU
+    function iC(CC, FC, zC) {
+      return Math.min(CC.right, FC.right) - Math.max(CC.left, FC.left) > zC && Math.min(CC.bottom, FC.bottom) - Math.max(CC.top, FC.top) > zC
     }
 
-    function VU(UU, pU) {
-      const aU = (UU, pU, aU, EU) => pU - UU > EU - aU ? aU - UU > pU - EU ? EU - pU : aU - UU : UU < aU ? aU - UU : pU > EU ? EU - pU : 0;
+    function tC(CC, FC) {
+      const zC = (CC, FC, zC, IC) => FC - CC > IC - zC ? zC - CC > FC - IC ? IC - FC : zC - CC : CC < zC ? zC - CC : FC > IC ? IC - FC : 0;
       return {
-        x: aU(UU.left, UU.right, pU.left, pU.right),
-        y: aU(UU.top, UU.bottom, pU.top, pU.bottom)
+        x: zC(CC.left, CC.right, FC.left, FC.right),
+        y: zC(CC.top, CC.bottom, FC.top, FC.bottom)
       }
     }
 
-    function bU(UU, pU, aU) {
-      return KU(UU, {
+    function JC(CC, FC, zC) {
+      return iC(CC, {
         left: 0,
         top: 0,
-        right: pU,
-        bottom: aU
+        right: FC,
+        bottom: zC
       }, 0)
     }
   },
-  8518: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => KU,
-      b: () => vU,
-      e: () => FU,
-      g: () => RU,
-      i: () => AU,
-      l: () => CU,
-      n: () => MU,
-      q: () => lU,
-      t: () => ZU,
-      u: () => IU,
-      w: () => nU,
-      y: () => bU,
-      z: () => VU
+  8541: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => MC,
+      C: () => JC,
+      F: () => tC,
+      H: () => iC,
+      e: () => pC,
+      h: () => RC,
+      l: () => HC,
+      m: () => nC,
+      q: () => fC,
+      r: () => NC,
+      s: () => aC,
+      v: () => xC,
+      w: () => bC
     });
-    var EU = aU(8500),
-      cU = aU(5182);
-    const XU = {
+    var IC = zC(8522),
+      wC = zC(5176);
+    const cC = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1240,113 +1240,113 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(cU.H.map((UU => [UU, "menu"])))
+        ...Object.fromEntries(wC.M.map((CC => [CC, "menu"])))
       },
-      dU = {
-        ...XU,
-        ...Object.fromEntries(cU.W.map((UU => [UU, "menuRow"])))
+      gC = {
+        ...cC,
+        ...Object.fromEntries(wC.bb.map((CC => [CC, "menuRow"])))
       },
-      HU = ["menuRow", "menuChat", "social"],
-      sU = cU.A.filter((UU => !HU.includes(UU))),
-      hU = sU.filter((UU => !(0, cU.R)(UU, !0) && "chat" !== UU && "quickChat" !== UU)).flatMap((UU => "menu" === UU ? ["menuRow", ...cU.W] : [UU])),
-      DU = function(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const aU = pU ? dU : XU;
-        return (pU ? hU : sU).filter((pU => aU[pU] === UU))
+      yC = ["menuRow", "menuChat", "social"],
+      kC = wC.E.filter((CC => !yC.includes(CC))),
+      GC = kC.filter((CC => !(0, wC.X)(CC, !0) && "chat" !== CC && "quickChat" !== CC)).flatMap((CC => "menu" === CC ? ["menuRow", ...wC.bb] : [CC])),
+      vC = function(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const zC = FC ? gC : cC;
+        return (FC ? GC : kC).filter((FC => zC[FC] === CC))
       },
-      vU = new Set(DU("cluster")),
-      AU = new Set(DU("inventory")),
-      nU = UU => "inventory" === UU || AU.has(UU),
-      MU = function(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const aU = (pU ? dU : XU)[UU];
-        return void 0 === aU ? [] : [aU, ...MU(aU, pU)]
+      pC = new Set(vC("cluster")),
+      nC = new Set(vC("inventory")),
+      MC = CC => "inventory" === CC || nC.has(CC),
+      NC = function(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const zC = (FC ? gC : cC)[CC];
+        return void 0 === zC ? [] : [zC, ...NC(zC, FC)]
       },
-      KU = function(UU) {
-        return [UU, ...MU(UU, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
+      iC = function(CC) {
+        return [CC, ...NC(CC, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])]
       },
-      VU = (UU, pU, aU) => "bag" === UU && pU ? aU("inventory") ? ["inventory"] : aU("shop") ? [UU, "shop"] : [UU] : [UU],
-      bU = (UU, pU, aU, cU) => {
-        const XU = UU => {
-          const XU = pU[UU],
+      tC = (CC, FC, zC) => "bag" === CC && FC ? zC("inventory") ? ["inventory"] : zC("shop") ? [CC, "shop"] : [CC] : [CC],
+      JC = (CC, FC, zC, wC) => {
+        const cC = CC => {
+          const cC = FC[CC],
             {
-              x: dU,
-              y: HU
-            } = XU && cU(UU) ? (0, EU.O)(XU, aU) : {
+              x: gC,
+              y: yC
+            } = cC && wC(CC) ? (0, IC.H)(cC, zC) : {
               x: 0,
               y: 0
             };
-          return XU && {
-            left: XU.left + dU,
-            top: XU.top + HU,
-            right: XU.right + dU,
-            bottom: XU.bottom + HU
+          return cC && {
+            left: cC.left + gC,
+            top: cC.top + yC,
+            right: cC.right + gC,
+            bottom: cC.bottom + yC
           }
         };
-        return UU.flatMap((UU => {
-          const dU = pU[UU];
-          if ("inventory" !== UU || !dU || dU.right - dU.left <= aU.right - aU.left && dU.bottom - dU.top <= aU.bottom - aU.top) return [UU];
-          const [HU, sU] = [XU("shop"), XU("bag")];
-          return HU && sU && !(0, EU.m)(HU, sU, 0) ? ["shop", "bag"].filter(cU) : [UU]
+        return CC.flatMap((CC => {
+          const gC = FC[CC];
+          if ("inventory" !== CC || !gC || gC.right - gC.left <= zC.right - zC.left && gC.bottom - gC.top <= zC.bottom - zC.top) return [CC];
+          const [yC, kC] = [cC("shop"), cC("bag")];
+          return yC && kC && !(0, IC.j)(yC, kC, 0) ? ["shop", "bag"].filter(wC) : [CC]
         }))
       },
-      CU = new Map([
-        ["cluster", vU],
-        ["inventory", AU]
+      fC = new Map([
+        ["cluster", pC],
+        ["inventory", nC]
       ]),
-      rU = function(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      UC = function(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         return {
-          id: UU,
-          label: `hudLayout:${UU}`,
-          ...cU.z[UU],
-          parent: (pU ? dU : XU)[UU]
+          id: CC,
+          label: `hudLayout:${CC}`,
+          ...wC.A[CC],
+          parent: (FC ? gC : cC)[CC]
         }
       },
-      TU = ["cluster"],
-      fU = UU => {
-        const pU = UU ? dU : XU,
-          aU = pU => [pU, ...DU(pU, UU).flatMap(aU)],
-          EU = [...TU, ...(UU ? hU : sU).filter((UU => !TU.includes(UU) && !pU[UU]))];
-        return EU.flatMap(aU).map((pU => rU(pU, UU)))
+      SC = ["cluster"],
+      PC = CC => {
+        const FC = CC ? gC : cC,
+          zC = FC => [FC, ...vC(FC, CC).flatMap(zC)],
+          IC = [...SC, ...(CC ? GC : kC).filter((CC => !SC.includes(CC) && !FC[CC]))];
+        return IC.flatMap(zC).map((FC => UC(FC, CC)))
       },
-      WU = fU(!1),
-      qU = fU(!0),
-      lU = UU => UU ? qU : WU,
-      RU = Object.fromEntries(cU.A.map((UU => [UU, rU(UU)]))),
-      FU = "data-hud-el";
+      WC = PC(!1),
+      VC = PC(!0),
+      aC = CC => CC ? VC : WC,
+      HC = Object.fromEntries(wC.E.map((CC => [CC, UC(CC)]))),
+      RC = "data-hud-el";
 
-    function PU(UU, pU) {
-      return "attack" !== UU || pU ? RU[UU].label : "hudLayout:attackContext"
+    function OC(CC, FC) {
+      return "attack" !== CC || FC ? HC[CC].label : "hudLayout:attackContext"
     }
 
-    function IU(UU, pU, aU, EU) {
-      const cU = aU(PU(UU, pU)),
-        XU = EU[UU];
-      return XU ? aU("hudLayout:slotWithKey", {
-        slot: cU,
-        key: XU
-      }) : cU
+    function bC(CC, FC, zC, IC) {
+      const wC = zC(OC(CC, FC)),
+        cC = IC[CC];
+      return cC ? zC("hudLayout:slotWithKey", {
+        slot: wC,
+        key: cC
+      }) : wC
     }
 
-    function ZU(UU, pU, aU, EU) {
-      return UU.map((UU => IU(UU, pU, aU, EU))).join(", ")
+    function xC(CC, FC, zC, IC) {
+      return CC.map((CC => bC(CC, FC, zC, IC))).join(", ")
     }
   },
-  8513: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => dU,
-      e: () => cU,
-      g: () => EU,
-      i: () => XU,
-      k: () => vU,
-      m: () => sU,
-      q: () => DU,
-      t: () => hU,
-      v: () => HU
+  8533: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC,
+      f: () => wC,
+      g: () => IC,
+      j: () => cC,
+      m: () => pC,
+      o: () => kC,
+      r: () => vC,
+      t: () => GC,
+      x: () => yC
     });
-    const EU = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      cU = {
+    const IC = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      wC = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1358,10 +1358,10 @@ export const modules = {
         D: "drop"
       };
 
-    function XU(UU) {
-      return UU ? ["X"] : ["P", "X"]
+    function cC(CC) {
+      return CC ? ["X"] : ["P", "X"]
     }
-    const dU = Object.freeze({
+    const gC = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
@@ -1370,116 +1370,116 @@ export const modules = {
       items: null
     });
 
-    function HU(UU) {
-      const pU = UU.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!pU) return dU;
-      const aU = {},
-        cU = {};
-      for (const dU of EU) {
-        const UU = pU.querySelector(`.TouchSlot${dU} > .TouchKey`);
-        if (UU) {
-          var XU, HU;
-          aU[dU] = UU.cloneNode(!0);
-          const pU = (null !== (XU = null === (HU = UU.querySelector(".TouchKeyLabel")) || void 0 === HU ? void 0 : HU.textContent) && void 0 !== XU ? XU : "").split(/\s+/).filter((UU => !/[\d\xd7]/.test(UU))).join(" ");
-          pU && (cU[dU] = pU)
+    function yC(CC) {
+      const FC = CC.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!FC) return gC;
+      const zC = {},
+        wC = {};
+      for (const gC of IC) {
+        const CC = FC.querySelector(`.TouchSlot${gC} > .TouchKey`);
+        if (CC) {
+          var cC, yC;
+          zC[gC] = CC.cloneNode(!0);
+          const FC = (null !== (cC = null === (yC = CC.querySelector(".TouchKeyLabel")) || void 0 === yC ? void 0 : yC.textContent) && void 0 !== cC ? cC : "").split(/\s+/).filter((CC => !/[\d\xd7]/.test(CC))).join(" ");
+          FC && (wC[gC] = FC)
         }
       }
-      const sU = pU => {
-          const aU = UU.querySelector(`.InGameUi ${pU}`);
-          return null !== aU && !aU.classList.contains("Hidden")
+      const kC = FC => {
+          const zC = CC.querySelector(`.InGameUi ${FC}`);
+          return null !== zC && !zC.classList.contains("Hidden")
         },
-        hU = [...UU.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((UU => UU.cloneNode(!0)));
+        GC = [...CC.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((CC => CC.cloneNode(!0)));
       return {
-        faces: Object.keys(aU).length > 0 ? aU : null,
-        names: cU,
-        shop: sU(".TouchInventoryKey.ShopKey"),
-        bag: sU(".TouchInventoryKey.BagKey"),
-        sprint: sU(".TouchSprintHit"),
-        items: hU.length > 0 ? hU : null
+        faces: Object.keys(zC).length > 0 ? zC : null,
+        names: wC,
+        shop: kC(".TouchInventoryKey.ShopKey"),
+        bag: kC(".TouchInventoryKey.BagKey"),
+        sprint: kC(".TouchSprintHit"),
+        items: GC.length > 0 ? GC : null
       }
     }
 
-    function sU(UU, pU) {
+    function kC(CC, FC) {
       const {
-        faces: aU
-      } = UU;
-      return null === aU || EU.some((UU => cU[UU] === pU && void 0 !== aU[UU]))
+        faces: zC
+      } = CC;
+      return null === zC || IC.some((CC => wC[CC] === FC && void 0 !== zC[CC]))
     }
 
-    function hU(UU, pU) {
-      const aU = {};
-      for (const EU of [...XU(pU), "G"]) {
-        const pU = UU.names[EU];
-        pU && (aU[cU[EU]] = pU)
+    function GC(CC, FC) {
+      const zC = {};
+      for (const IC of [...cC(FC), "G"]) {
+        const FC = CC.names[IC];
+        FC && (zC[wC[IC]] = FC)
       }
-      return aU
+      return zC
     }
 
-    function DU(UU, pU) {
+    function vC(CC, FC) {
       const {
-        faces: aU
-      } = UU;
-      if (null === aU) return [];
-      const EU = new Set(Object.keys(aU).map((UU => cU[UU])));
-      return XU(pU).filter((UU => !EU.has(cU[UU])))
+        faces: zC
+      } = CC;
+      if (null === zC) return [];
+      const IC = new Set(Object.keys(zC).map((CC => wC[CC])));
+      return cC(FC).filter((CC => !IC.has(wC[CC])))
     }
 
-    function vU(UU, pU) {
-      UU.replaceChildren(...[...pU.childNodes].map((UU => UU.cloneNode(!0))))
+    function pC(CC, FC) {
+      CC.replaceChildren(...[...FC.childNodes].map((CC => CC.cloneNode(!0))))
     }
   },
-  8516: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => HU,
-      e: () => DU
+  8539: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => yC,
+      f: () => vC
     });
-    var EU = aU(8500),
-      cU = aU(8518),
-      XU = aU(5182),
-      dU = aU(5262);
-    const HU = 2,
-      sU = new Set(["effects"]),
-      hU = (UU, pU, aU, EU) => {
-        const HU = (0, cU.n)(pU, EU).includes(UU) ? UU : (0, cU.n)(UU, EU).includes(pU) ? pU : null;
-        if (null === HU || "joystick" === HU || "chat" === HU) return !1;
-        const sU = HU === UU ? pU : UU;
-        if ((0, XU.V)(HU)) return (0, dU.w)(sU, aU.hudElements[sU], EU);
-        if ("hotbar" !== HU || !(0, cU.w)(sU)) return !0;
-        if ((0, XU.O)(aU.hudElements[sU]) || (0, XU.O)(aU.hudElements.inventory)) return !1;
-        return !(aU.hudLocked.includes(sU) || aU.hudLocked.includes("inventory")) || (0, XU.M)(aU.hudElements.hotbar)
+    var IC = zC(8522),
+      wC = zC(8541),
+      cC = zC(5176),
+      gC = zC(5248);
+    const yC = 2,
+      kC = new Set(["effects"]),
+      GC = (CC, FC, zC, IC) => {
+        const yC = (0, wC.r)(FC, IC).includes(CC) ? CC : (0, wC.r)(CC, IC).includes(FC) ? FC : null;
+        if (null === yC || "joystick" === yC || "chat" === yC) return !1;
+        const kC = yC === CC ? FC : CC;
+        if ((0, cC._)(yC)) return (0, gC.x)(kC, zC.hudElements[kC], IC);
+        if ("hotbar" !== yC || !(0, wC.A)(kC)) return !0;
+        if ((0, cC.T)(zC.hudElements[kC]) || (0, cC.T)(zC.hudElements.inventory)) return !1;
+        return !(zC.hudLocked.includes(kC) || zC.hudLocked.includes("inventory")) || (0, cC.R)(zC.hudElements.hotbar)
       };
 
-    function DU(UU, pU, aU) {
-      let dU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const DU = UU => (0, cU.B)(UU, dU).some((UU => (0, XU.v)(aU.hudElements, UU)));
-      if (DU(UU) || sU.has(UU)) return [];
-      const vU = UU => {
-          var pU, EU;
-          return "shop" === UU && 1 !== (null !== (pU = null === (EU = aU.hudElements.bag) || void 0 === EU ? void 0 : EU[2]) && void 0 !== pU ? pU : 1) || (0, cU.B)(UU, dU).some((UU => void 0 !== aU.hudElements[UU]))
+    function vC(CC, FC, zC) {
+      let gC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const vC = CC => (0, wC.H)(CC, gC).some((CC => (0, cC.w)(zC.hudElements, CC)));
+      if (vC(CC) || kC.has(CC)) return [];
+      const pC = CC => {
+          var FC, IC;
+          return "shop" === CC && 1 !== (null !== (FC = null === (IC = zC.hudElements.bag) || void 0 === IC ? void 0 : IC[2]) && void 0 !== FC ? FC : 1) || (0, wC.H)(CC, gC).some((CC => void 0 !== zC.hudElements[CC]))
         },
-        AU = cU.l.get(UU),
-        nU = pU.filter((pU => {
+        nC = wC.q.get(CC),
+        MC = FC.filter((FC => {
           let {
-            id: aU
-          } = pU;
-          return AU ? AU.has(aU) && !DU(aU) : aU === UU
+            id: zC
+          } = FC;
+          return nC ? nC.has(zC) && !vC(zC) : zC === CC
         })),
-        MU = new Set;
-      for (const cU of pU) cU.id === UU || null !== AU && void 0 !== AU && AU.has(cU.id) || MU.has(cU.id) || DU(cU.id) || sU.has(cU.id) || nU.some((UU => {
+        NC = new Set;
+      for (const wC of FC) wC.id === CC || null !== nC && void 0 !== nC && nC.has(wC.id) || NC.has(wC.id) || vC(wC.id) || kC.has(wC.id) || MC.some((CC => {
         let {
-          id: pU,
-          box: XU
-        } = UU;
-        return !hU(pU, cU.id, aU, dU) && (vU(pU) || vU(cU.id)) && (0, EU.m)(XU, cU.box, HU)
-      })) && MU.add(cU.id);
-      return [...MU]
+          id: FC,
+          box: cC
+        } = CC;
+        return !GC(FC, wC.id, zC, gC) && (pC(FC) || pC(wC.id)) && (0, IC.j)(cC, wC.box, yC)
+      })) && NC.add(wC.id);
+      return [...NC]
     }
   },
-  8467: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU
+  8490: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => IC
     });
-    const EU = {
+    const IC = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -1489,4 +1489,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

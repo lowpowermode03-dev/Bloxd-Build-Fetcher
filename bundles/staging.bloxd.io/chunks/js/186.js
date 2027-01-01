@@ -1,274 +1,274 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  39981: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      prefetchStoreOffers: () => HU
+  39666: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      prefetchStoreOffers: () => yC
     });
-    var EU = aU(28),
-      cU = aU(5660),
-      XU = aU(2497),
-      dU = aU(10914);
+    var IC = zC(29),
+      wC = zC(5639),
+      cC = zC(2486),
+      gC = zC(11001);
 
-    function HU(UU) {
-      let pU = !1;
-      (0, XU.d)((() => {
-        (0, cU.i)();
-        (pU || void 0 === UU ? "landingPage" === EU.e.get("gameState") : UU) && (0, dU.d)()
-      })), pU = !0
+    function yC(CC) {
+      let FC = !1;
+      (0, cC.f)((() => {
+        (0, wC.l)();
+        (FC || void 0 === CC ? "landingPage" === IC.b.get("gameState") : CC) && (0, gC.b)()
+      })), FC = !0
     }
   },
-  10914: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => KU,
-      e: () => CU,
-      g: () => bU
+  11001: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => iC,
+      d: () => fC,
+      e: () => JC
     });
-    var EU = aU(76),
-      cU = aU(2894),
-      XU = aU(2865),
-      dU = aU(10871),
-      HU = aU(10880),
-      sU = aU(5660),
-      hU = aU(2056),
-      DU = aU(1484),
-      vU = aU(2891);
+    var IC = zC(81),
+      wC = zC(2883),
+      cC = zC(2846),
+      gC = zC(10954),
+      yC = zC(10961),
+      kC = zC(5639),
+      GC = zC(2052),
+      vC = zC(1479),
+      pC = zC(2874);
 
-    function AU(UU, pU) {
-      const [aU] = pU;
-      if (void 0 === aU) return null;
+    function nC(CC, FC) {
+      const [zC] = FC;
+      if (void 0 === zC) return null;
       return {
-        games: UU,
-        levels: pU.map((UU => {
+        games: CC,
+        levels: FC.map((CC => {
           let {
-            cores: pU
-          } = UU;
-          return pU
+            cores: FC
+          } = CC;
+          return FC
         })),
-        smallestPlan: aU.pkg
+        smallestPlan: zC.pkg
       }
     }
 
-    function nU(UU, pU) {
-      var aU;
-      const EU = null !== (aU = UU.settledGames) && void 0 !== aU ? aU : null;
-      if (null === EU) return null;
-      if (!pU) return UU.gamesOnly ??= {
-        games: EU,
+    function MC(CC, FC) {
+      var zC;
+      const IC = null !== (zC = CC.settledGames) && void 0 !== zC ? zC : null;
+      if (null === IC) return null;
+      if (!FC) return CC.gamesOnly ??= {
+        games: IC,
         plans: []
-      }, UU.gamesOnly;
-      const cU = UU.settledPlans;
-      return void 0 === cU ? null : (UU.withPlans ??= {
-        games: EU,
-        plans: cU
-      }, UU.withPlans)
+      }, CC.gamesOnly;
+      const wC = CC.settledPlans;
+      return void 0 === wC ? null : (CC.withPlans ??= {
+        games: IC,
+        plans: wC
+      }, CC.withPlans)
     }
-    const MU = new class {
-      constructor(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.fetchGames = UU, this.fetchPlans = pU, this.now = aU, this.current = null
+    const NC = new class {
+      constructor(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.fetchGames = CC, this.fetchPlans = FC, this.now = zC, this.current = null
       }
-      peek(UU) {
-        const pU = this.fresh();
-        return null === pU ? null : nU(pU, UU)
+      peek(CC) {
+        const FC = this.fresh();
+        return null === FC ? null : MC(FC, CC)
       }
-      async load(UU) {
-        var pU;
-        const aU = null !== (pU = this.fresh()) && void 0 !== pU ? pU : this.start();
-        return UU && (aU.plans ??= this.fetchPlans().then((UU => (aU.settledPlans = UU, UU)))), await Promise.all([aU.games, UU ? aU.plans : null]), nU(aU, UU)
+      async load(CC) {
+        var FC;
+        const zC = null !== (FC = this.fresh()) && void 0 !== FC ? FC : this.start();
+        return CC && (zC.plans ??= this.fetchPlans().then((CC => (zC.settledPlans = CC, CC)))), await Promise.all([zC.games, CC ? zC.plans : null]), MC(zC, CC)
       }
       fresh() {
         return null !== this.current && this.now() < this.current.staleAt ? this.current : null
       }
       start() {
-        const UU = {
-          staleAt: this.now() + vU.b,
-          games: this.fetchGames().then((pU => {
+        const CC = {
+          staleAt: this.now() + pC.c,
+          games: this.fetchGames().then((FC => {
             let {
-              games: aU
-            } = pU;
-            return UU.settledGames = aU, aU
-          }), (pU => (console.error("MemberCores: loading the games to spend MemberCores in failed:", pU), UU.settledGames = null, UU.staleAt = this.now() + 6e4, null)))
+              games: zC
+            } = FC;
+            return CC.settledGames = zC, zC
+          }), (FC => (console.error("MemberCores: loading the games to spend MemberCores in failed:", FC), CC.settledGames = null, CC.staleAt = this.now() + 6e4, null)))
         };
-        return this.current = UU, UU
+        return this.current = CC, CC
       }
-    }((async () => await hU.e.makeSocialApiRequest("/social/membercore-games", await DU.userContextManager.getCurrentUserContext(), {}, {
+    }((async () => await GC.d.makeSocialApiRequest("/social/membercore-games", await vC.userContextManager.getCurrentUserContext(), {}, {
       retries: 1,
       minTimeout: 3e3
-    })), (async () => (0, HU.m)(await (0, sU.g)(cU.U))));
+    })), (async () => (0, yC.f)(await (0, kC.j)(wC.I))));
 
-    function KU() {
-      if (!(0, XU.memberCorePlansSold)()) return;
-      MU.load(!0);
+    function iC() {
+      if (!(0, cC.memberCorePlansSold)()) return;
+      NC.load(!0);
       const {
-        data: UU,
-        failed: pU
-      } = dU.e.getState();
-      null !== UU || pU || dU.e.refreshUnlessFetching()
+        data: CC,
+        failed: FC
+      } = gC.d.getState();
+      null !== CC || FC || gC.d.refreshUnlessFetching()
     }
 
-    function VU(UU, pU) {
-      const [aU, cU] = (0, EU.useState)((() => UU ? MU.peek(pU) : null));
-      return (0, EU.useEffect)((() => {
-        if (!UU) return;
-        let aU = !1;
-        return MU.load(pU).then((UU => {
-          aU || cU(UU)
+    function tC(CC, FC) {
+      const [zC, wC] = (0, IC.useState)((() => CC ? NC.peek(FC) : null));
+      return (0, IC.useEffect)((() => {
+        if (!CC) return;
+        let zC = !1;
+        return NC.load(FC).then((CC => {
+          zC || wC(CC)
         })), () => {
-          aU = !0
+          zC = !0
         }
-      }), [UU, pU]), UU ? aU : null
+      }), [CC, FC]), CC ? zC : null
     }
 
-    function bU() {
-      let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      const pU = (0, XU.useMemberCorePlansSold)(),
-        aU = VU(UU && pU, !0);
-      return (0, EU.useMemo)((() => null === aU ? null : AU(aU.games, aU.plans)), [aU])
+    function JC() {
+      let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const FC = (0, cC.useMemberCorePlansSold)(),
+        zC = tC(CC && FC, !0);
+      return (0, IC.useMemo)((() => null === zC ? null : nC(zC.games, zC.plans)), [zC])
     }
 
-    function CU() {
-      var UU, pU;
-      return null !== (UU = null === (pU = VU(!0, !1)) || void 0 === pU ? void 0 : pU.games) && void 0 !== UU ? UU : null
+    function fC() {
+      var CC, FC;
+      return null !== (CC = null === (FC = tC(!0, !1)) || void 0 === FC ? void 0 : FC.games) && void 0 !== CC ? CC : null
     }
   },
-  10871: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => DU,
-      g: () => AU,
-      k: () => vU
+  10954: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => vC,
+      e: () => nC,
+      h: () => pC
     });
-    var EU = aU(76),
-      cU = aU(3436),
-      XU = aU(2056),
-      dU = aU(2243),
-      HU = aU(1482),
-      sU = aU(1484);
-    class hU extends cU.b {
+    var IC = zC(81),
+      wC = zC(3467),
+      cC = zC(2052),
+      gC = zC(2239),
+      yC = zC(1473),
+      kC = zC(1479);
+    class GC extends wC.d {
       constructor() {
-        super("MemberCore delegations", ((UU, pU) => XU.e.makeSocialApiRequest("/social/membercores/mine", UU, {}, {
-          retries: pU ? 0 : 1,
+        super("MemberCore delegations", ((CC, FC) => cC.d.makeSocialApiRequest("/social/membercores/mine", CC, {}, {
+          retries: FC ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(dU.e, "memberships")
+        return this.watchAccount(), this.refreshOnPush(gC.b, "memberships")
       }
-      async end(UU) {
-        const pU = {
-            delegationId: UU
+      async end(CC) {
+        const FC = {
+            delegationId: CC
           },
-          aU = await this.send("/social/membercores/end", pU);
-        return "ended" === aU.outcome && this.refresh(), aU
+          zC = await this.send("/social/membercores/end", FC);
+        return "ended" === zC.outcome && this.refresh(), zC
       }
-      async endLockNow(UU) {
-        const pU = {
-          delegationId: UU
+      async endLockNow(CC) {
+        const FC = {
+          delegationId: CC
         };
-        await this.send("/social/membercores/end-lock-now", pU), this.refresh()
+        await this.send("/social/membercores/end-lock-now", FC), this.refresh()
       }
-      async send(UU, pU) {
-        return await XU.e.makeSocialApiRequest(UU, await sU.userContextManager.getCurrentUserContext(), pU, {
+      async send(CC, FC) {
+        return await cC.d.makeSocialApiRequest(CC, await kC.userContextManager.getCurrentUserContext(), FC, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const DU = new hU;
+    const vC = new GC;
 
-    function vU() {
+    function pC() {
       const {
-        userContext: UU
-      } = (0, HU.d)();
-      (0, EU.useEffect)((() => DU.refetchWhileShown()), []);
-      const pU = (0, cU.f)(DU, !0);
-      return pU.accountId === UU.whamm ? pU : {
-        ...pU,
+        userContext: CC
+      } = (0, yC.d)();
+      (0, IC.useEffect)((() => vC.refetchWhileShown()), []);
+      const FC = (0, wC.k)(vC, !0);
+      return FC.accountId === CC.whamm ? FC : {
+        ...FC,
         data: null
       }
     }
 
-    function AU(UU, pU) {
-      return null !== UU && 0 === UU.ownedCores && pU.loaded && null === pU.subscription
+    function nC(CC, FC) {
+      return null !== CC && 0 === CC.ownedCores && FC.loaded && null === FC.subscription
     }
   },
-  10880: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => sU,
-      i: () => hU,
-      m: () => dU,
-      p: () => DU,
-      s: () => HU,
-      w: () => XU
+  10961: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => kC,
+      e: () => GC,
+      f: () => gC,
+      j: () => vC,
+      m: () => yC,
+      p: () => cC
     });
-    var EU = aU(2894),
-      cU = aU(10882);
+    var IC = zC(2883),
+      wC = zC(10963);
 
-    function XU(UU, pU) {
-      var aU;
-      return null !== (aU = UU.find((UU => UU.cores >= pU))) && void 0 !== aU ? aU : null
+    function cC(CC, FC) {
+      var zC;
+      return null !== (zC = CC.find((CC => CC.cores >= FC))) && void 0 !== zC ? zC : null
     }
 
-    function dU(UU) {
-      return UU.flatMap((UU => {
-        const pU = (0, EU.Q)(UU.productId);
-        return null === pU ? (console.warn(`Billing: the MemberCores placement sells ${UU.productId}, which is no MemberCore plan`), []) : [{
-          cores: pU,
-          pkg: UU
+    function gC(CC) {
+      return CC.flatMap((CC => {
+        const FC = (0, IC.F)(CC.productId);
+        return null === FC ? (console.warn(`Billing: the MemberCores placement sells ${CC.productId}, which is no MemberCore plan`), []) : [{
+          cores: FC,
+          pkg: CC
         }]
-      })).sort(((UU, pU) => UU.cores - pU.cores))
+      })).sort(((CC, FC) => CC.cores - FC.cores))
     }
-    const HU = {
-      entitlementId: EU.K,
-      placementId: EU.U
+    const yC = {
+      entitlementId: IC.C,
+      placementId: IC.I
     };
 
-    function sU(UU) {
-      return UU.flatMap((UU => {
-        const pU = (0, EU.Q)(UU);
-        return null === pU ? (console.warn(`Billing: a MemberCore subscription can change to ${UU}, which is no MemberCore plan`), []) : [pU]
+    function kC(CC) {
+      return CC.flatMap((CC => {
+        const FC = (0, IC.F)(CC);
+        return null === FC ? (console.warn(`Billing: a MemberCore subscription can change to ${CC}, which is no MemberCore plan`), []) : [FC]
       }))
     }
 
-    function hU(UU, pU) {
-      return UU.filter((UU => pU.includes(UU.cores)))
+    function GC(CC, FC) {
+      return CC.filter((CC => FC.includes(CC.cores)))
     }
 
-    function DU(UU, pU, aU) {
-      if (null === UU) return new Map;
-      let EU = [];
-      return UU.date.renews ? null !== pU && (EU = (0, cU.e)(aU, pU)) : EU = aU, new Map(EU.map((pU => {
+    function vC(CC, FC, zC) {
+      if (null === CC) return new Map;
+      let IC = [];
+      return CC.date.renews ? null !== FC && (IC = (0, wC.b)(zC, FC)) : IC = zC, new Map(IC.map((FC => {
         let {
-          delegationId: aU
-        } = pU;
-        return [aU, UU.date.at]
+          delegationId: zC
+        } = FC;
+        return [zC, CC.date.at]
       })))
     }
   },
-  10882: (UU, pU, aU) => {
-    function EU(UU) {
-      let pU = 0;
+  10963: (CC, FC, zC) => {
+    function IC(CC) {
+      let FC = 0;
       for (const {
-          cores: aU
+          cores: zC
         }
-        of UU) pU += aU;
-      return pU
+        of CC) FC += zC;
+      return FC
     }
 
-    function cU(UU, pU) {
-      let aU = EU(UU);
-      const cU = [],
-        XU = [...UU].sort(((UU, pU) => pU.startedAt - UU.startedAt));
-      for (const EU of XU) {
-        if (aU <= pU) break;
-        cU.push(EU), aU -= EU.cores
+    function wC(CC, FC) {
+      let zC = IC(CC);
+      const wC = [],
+        cC = [...CC].sort(((CC, FC) => FC.startedAt - CC.startedAt));
+      for (const IC of cC) {
+        if (zC <= FC) break;
+        wC.push(IC), zC -= IC.cores
       }
-      return cU
+      return wC
     }
-    aU.d(pU, {
-      e: () => cU
+    zC.d(FC, {
+      b: () => wC
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

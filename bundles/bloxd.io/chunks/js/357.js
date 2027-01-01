@@ -1,194 +1,194 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  45559: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      AchievementsMenuBody: () => PU,
-      AchievementsTabCount: () => fU,
-      AchievementsTabShown: () => RU,
-      default: () => qU
+  45305: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      AchievementsMenuBody: () => OC,
+      AchievementsTabCount: () => PC,
+      AchievementsTabShown: () => HC,
+      default: () => VC
     });
-    aU(43047);
-    var EU = aU(76),
-      cU = aU(467),
-      XU = aU(1428),
-      dU = aU(1609),
-      HU = aU(2038),
-      sU = aU(45428),
-      hU = aU(45423),
-      DU = aU(45519),
-      vU = aU(45529),
-      AU = aU(45488),
-      nU = aU(45538),
-      MU = aU(45499),
-      KU = aU(43099),
-      VU = aU(45568),
-      bU = aU(40111),
-      CU = aU(8060),
-      rU = aU(1455);
-    const TU = 9;
+    zC(42790);
+    var IC = zC(81),
+      wC = zC(481),
+      cC = zC(1426),
+      gC = zC(1598),
+      yC = zC(2028),
+      kC = zC(45192),
+      GC = zC(45185),
+      vC = zC(45277),
+      pC = zC(45284),
+      nC = zC(45263),
+      MC = zC(45292),
+      NC = zC(45268),
+      iC = zC(42835),
+      tC = zC(45309),
+      JC = zC(39802),
+      fC = zC(8065),
+      UC = zC(1449);
+    const SC = 9;
 
-    function fU() {
-      var UU, pU;
+    function PC() {
+      var CC, FC;
       const {
-        t: aU,
-        selectedLanguage: EU
-      } = (0, dU.J)(), {
-        claimable: cU
-      } = (0, hU.f)(), XU = (0, hU.g)(), HU = (0, KU.usePlayerAchievements)(XU ? null : MU.f), sU = (0, MU.g)("loaded" === HU.status ? HU.response : null, null), DU = XU ? cU.length : null !== (UU = null === (pU = sU.snapshot) || void 0 === pU ? void 0 : pU.claimable.length) && void 0 !== UU ? UU : 0, vU = EU.code;
-      return 0 === DU ? null : (0, rU.jsx)("span", {
+        t: zC,
+        selectedLanguage: IC
+      } = (0, gC.D)(), {
+        claimable: wC
+      } = (0, GC.e)(), cC = (0, GC.f)(), yC = (0, iC.usePlayerAchievements)(cC ? null : NC.g), kC = (0, NC.i)("loaded" === yC.status ? yC.response : null, null), vC = cC ? wC.length : null !== (CC = null === (FC = kC.snapshot) || void 0 === FC ? void 0 : FC.claimable.length) && void 0 !== CC ? CC : 0, pC = IC.code;
+      return 0 === vC ? null : (0, UC.jsx)("span", {
         className: "AchievementsTabCount",
         role: "img",
-        "aria-label": aU("achievements:toClaim", {
-          count: DU.toLocaleString(vU)
+        "aria-label": zC("achievements:toClaim", {
+          count: vC.toLocaleString(pC)
         }),
-        children: DU > TU ? `${TU.toLocaleString(vU)}+` : DU.toLocaleString(vU)
+        children: vC > SC ? `${SC.toLocaleString(pC)}+` : vC.toLocaleString(pC)
       })
     }
-    const WU = {
-      claim: async UU => {
-        if (!sU.achievementClientState.claim(UU)) throw new Error("The claim request wasn't sent");
-        (0, KU.invalidatePlayerAchievements)()
+    const WC = {
+      claim: async CC => {
+        if (!kC.achievementClientState.claim(CC)) throw new Error("The claim request wasn't sent");
+        (0, iC.invalidatePlayerAchievements)()
       },
       claimAll: async () => {
-        if (!sU.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, KU.invalidatePlayerAchievements)()
+        if (!kC.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, iC.invalidatePlayerAchievements)()
       }
     };
 
-    function qU() {
-      const UU = (0, hU.f)(),
-        pU = !0 === UU.hidden;
-      (0, EU.useEffect)((() => {
-        pU && XU.d.openPage(cU.t.SETTINGS)
-      }), [pU]);
-      const aU = (0, hU.g)(),
-        dU = (0, nU.g)(),
-        [sU] = (0, EU.useState)(VU.g);
-      (0, EU.useEffect)((() => {
-        (0, HU.reportAnalyticsClick)({
+    function VC() {
+      const CC = (0, GC.e)(),
+        FC = !0 === CC.hidden;
+      (0, IC.useEffect)((() => {
+        FC && cC.f.openPage(wC.v.SETTINGS)
+      }), [FC]);
+      const zC = (0, GC.f)(),
+        gC = (0, MC.g)(),
+        [kC] = (0, IC.useState)(tC.i);
+      (0, IC.useEffect)((() => {
+        (0, yC.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, VU.d)()
+        }), (0, tC.e)()
       }), []);
-      const DU = (0, KU.usePlayerAchievements)(aU ? null : MU.f),
-        vU = (0, MU.g)("loaded" === DU.status ? DU.response : null, MU.e);
-      return aU || null !== vU.snapshot ? (0, rU.jsx)(PU, {
-        snapshot: aU ? UU : vU.snapshot,
-        canChange: aU,
-        saveShowcase: aU ? FU : vU.saveShowcase,
-        claims: aU ? WU : vU.claims,
-        friends: dU,
-        openOnKey: sU
-      }) : "loading" === DU.status ? (0, rU.jsx)(CU.b, {}) : (0, rU.jsx)(lU, {})
+      const vC = (0, iC.usePlayerAchievements)(zC ? null : NC.g),
+        pC = (0, NC.i)("loaded" === vC.status ? vC.response : null, NC.e);
+      return zC || null !== pC.snapshot ? (0, UC.jsx)(OC, {
+        snapshot: zC ? CC : pC.snapshot,
+        canChange: zC,
+        saveShowcase: zC ? RC : pC.saveShowcase,
+        claims: zC ? WC : pC.claims,
+        friends: gC,
+        openOnKey: kC
+      }) : "loading" === vC.status ? (0, UC.jsx)(fC.e, {}) : (0, UC.jsx)(aC, {})
     }
 
-    function lU() {
+    function aC() {
       const {
-        t: UU
-      } = (0, dU.J)();
-      return (0, rU.jsx)(bU.c, {
+        t: CC
+      } = (0, gC.D)();
+      return (0, UC.jsx)(JC.e, {
         className: "AchievementsMenu",
-        children: (0, rU.jsx)("div", {
+        children: (0, UC.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, rU.jsx)("div", {
+          children: (0, UC.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: (0, rU.jsx)("span", {
+            children: (0, UC.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: UU("achievements:loadFailed")
+              children: CC("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function RU(UU) {
+    function HC(CC) {
       let {
-        children: pU
-      } = UU;
+        children: FC
+      } = CC;
       const {
-        hidden: aU
-      } = (0, hU.f)();
-      return !0 === aU ? null : (0, rU.jsx)(rU.Fragment, {
-        children: pU
+        hidden: zC
+      } = (0, GC.e)();
+      return !0 === zC ? null : (0, UC.jsx)(UC.Fragment, {
+        children: FC
       })
     }
-    async function FU(UU) {
-      if (!sU.achievementClientState.setShowcase(UU)) throw new Error("The showcase request wasn't sent")
+    async function RC(CC) {
+      if (!kC.achievementClientState.setShowcase(CC)) throw new Error("The showcase request wasn't sent")
     }
 
-    function PU(UU) {
+    function OC(CC) {
       let {
-        snapshot: pU,
-        canChange: aU,
-        saveShowcase: EU = (aU ? FU : null),
-        claims: cU = (aU ? WU : null),
-        friends: XU,
-        openOnKey: HU = null,
-        tabsInMenuBar: sU = !0
-      } = UU;
+        snapshot: FC,
+        canChange: zC,
+        saveShowcase: IC = (zC ? RC : null),
+        claims: wC = (zC ? WC : null),
+        friends: cC,
+        openOnKey: yC = null,
+        tabsInMenuBar: kC = !0
+      } = CC;
       const {
-        t: nU
-      } = (0, dU.J)(), MU = {
-        claims: cU,
-        saveShowcase: EU,
-        rarities: (0, hU.b)(),
-        friends: XU
+        t: MC
+      } = (0, gC.D)(), NC = {
+        claims: wC,
+        saveShowcase: IC,
+        rarities: (0, GC.d)(),
+        friends: cC
       };
-      return (0, rU.jsx)(bU.c, {
+      return (0, UC.jsx)(JC.e, {
         className: "AchievementsMenu",
-        children: (0, rU.jsxs)("div", {
+        children: (0, UC.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, rU.jsxs)("div", {
+          children: [(0, UC.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, rU.jsx)(AU.e, {
-              level: pU.level,
+            children: [(0, UC.jsx)(nC.d, {
+              level: FC.level,
               wide: !0
-            }), cU && (0, rU.jsx)(vU.b, {
-              snapshot: pU,
-              claims: cU,
+            }), wC && (0, UC.jsx)(pC.c, {
+              snapshot: FC,
+              claims: wC,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !pU.hasRecord && (0, rU.jsx)("span", {
+            }), !FC.hasRecord && (0, UC.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: nU("achievements:noRecordYet")
-            }), !aU && 0 === pU.claimable.length && pU.unclaimed.length > 0 && (0, rU.jsx)("span", {
+              children: MC("achievements:noRecordYet")
+            }), !zC && 0 === FC.claimable.length && FC.unclaimed.length > 0 && (0, UC.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: nU("achievements:readOnly")
+              children: MC("achievements:readOnly")
             })]
-          }), (0, rU.jsx)(DU.d, {
-            snapshot: pU,
-            context: MU,
-            openOnKey: HU,
-            tabsInMenuBar: sU
+          }), (0, UC.jsx)(vC.c, {
+            snapshot: FC,
+            context: NC,
+            openOnKey: yC,
+            tabsInMenuBar: kC
           })]
         })
       })
     }
   },
-  45568: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => HU,
-      g: () => dU,
-      j: () => XU
+  45309: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => yC,
+      i: () => gC,
+      l: () => cC
     });
-    const EU = 5e3;
-    let cU = null;
+    const IC = 5e3;
+    let wC = null;
 
-    function XU(UU) {
-      cU = {
-        key: UU,
+    function cC(CC) {
+      wC = {
+        key: CC,
         atMs: performance.now()
       }
     }
 
-    function dU() {
-      return cU && performance.now() - cU.atMs < EU ? cU.key : null
+    function gC() {
+      return wC && performance.now() - wC.atMs < IC ? wC.key : null
     }
 
-    function HU() {
-      cU = null
+    function yC() {
+      wC = null
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

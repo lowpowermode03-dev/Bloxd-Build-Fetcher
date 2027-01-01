@@ -1,192 +1,192 @@
 export const id = 84;
 export const ids = [84];
 export const modules = {
-  45012: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      prefetchWasmClient: () => xU,
-      probeWebgl2AheadOfJoin: () => bU.cb,
-      startJoinLoad: () => FU,
-      startLoadAheadOfJoin: () => IU
+  44766: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      prefetchWasmClient: () => ZC,
+      probeWebgl2AheadOfJoin: () => JC.ab,
+      startJoinLoad: () => RC,
+      startLoadAheadOfJoin: () => bC
     });
-    var EU = aU(4231),
-      cU = aU(45064),
-      XU = aU(1550),
-      dU = aU(45033),
-      HU = aU(45014),
-      sU = aU(1718),
-      hU = aU(42720),
-      DU = (aU(42877), aU(45028)),
-      vU = aU(43260),
-      AU = aU(45046),
-      nU = aU(1621),
-      MU = aU(106),
-      KU = aU(3351),
-      VU = aU(3253),
-      bU = aU(42715),
-      CU = aU(45055),
-      rU = aU(42682);
-    const TU = "[bloxd-wasm-client]";
-    let fU = null,
-      WU = null,
-      qU = null,
-      lU = null,
-      RU = null;
+    var IC = zC(4226),
+      wC = zC(44816),
+      cC = zC(1535),
+      gC = zC(44789),
+      yC = zC(44769),
+      kC = zC(1707),
+      GC = zC(42475),
+      vC = (zC(42606), zC(44783)),
+      pC = zC(42999),
+      nC = zC(44800),
+      MC = zC(1621),
+      NC = zC(119),
+      iC = zC(3357),
+      tC = zC(3236),
+      JC = zC(42471),
+      fC = zC(44808),
+      UC = zC(42447);
+    const SC = "[bloxd-wasm-client]";
+    let PC = null,
+      WC = null,
+      VC = null,
+      aC = null,
+      HC = null;
 
-    function FU() {
-      return lU ??= (async () => {
+    function RC() {
+      return aC ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const UU = await (0, bU.$)();
-        if (null === UU) return;
-        if ((0, hU.z)(UU)) return (0, bU.eb)("none"), void PU("none");
-        (0, bU.eb)(UU.backend);
-        const pU = await UU.load();
-        PU(pU.name);
-        const aU = "unloaded" === (0, EU.s)();
-        if (aU && (0, bU.v)(), !await (0, CU.e)(pU)) return void console.warn(`${TU} the join's early wasm load failed: the boot loads the client itself`);
-        if (!aU) return;
-        const XU = (0, cU.m)(pU.name);
-        void 0 !== XU ? (0, sU.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(XU.ms),
-          ...void 0 !== XU.aloneMs && {
-            alone_ms: Math.round(XU.aloneMs)
+        const CC = await (0, JC._)();
+        if (null === CC) return;
+        if ((0, GC.C)(CC)) return (0, JC.bb)("none"), void OC("none");
+        (0, JC.bb)(CC.backend);
+        const FC = await CC.load();
+        OC(FC.name);
+        const zC = "unloaded" === (0, IC.r)();
+        if (zC && (0, JC.z)(), !await (0, fC.c)(FC)) return void console.warn(`${SC} the join's early wasm load failed: the boot loads the client itself`);
+        if (!zC) return;
+        const cC = (0, wC.l)(FC.name);
+        void 0 !== cC ? (0, kC.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(cC.ms),
+          ...void 0 !== cC.aloneMs && {
+            alone_ms: Math.round(cC.aloneMs)
           }
         }, {
-          path: XU.path,
-          build: pU.name,
-          fill: AU.c ? "any_cores" : "control"
-        }) : console.warn(`${TU} the join's wasm load left no record of how it compiled ${pU.name}`)
-      })().catch((UU => {
-        console.warn(`${TU} the join's early wasm load did not start: the boot loads the client itself`, UU)
-      })), lU
+          path: cC.path,
+          build: FC.name,
+          fill: nC.b ? "any_cores" : "control"
+        }) : console.warn(`${SC} the join's wasm load left no record of how it compiled ${FC.name}`)
+      })().catch((CC => {
+        console.warn(`${SC} the join's early wasm load did not start: the boot loads the client itself`, CC)
+      })), aC
     }
 
-    function PU(UU) {
-      null !== RU && (0, sU.logClientMeasurement)("wasm_compile_ahead", {
-        hit: RU.name === UU ? 1 : 0
+    function OC(CC) {
+      null !== HC && (0, kC.logClientMeasurement)("wasm_compile_ahead", {
+        hit: HC.name === CC ? 1 : 0
       }, {
-        guessed: RU.name,
-        loaded: UU,
-        basis: RU.first ? "first" : "recorded"
+        guessed: HC.name,
+        loaded: CC,
+        basis: HC.first ? "first" : "recorded"
       })
     }
 
-    function IU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === qU) {
-        var pU;
-        const aU = performance.now();
-        (0, vU.d)({
+    function bC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === VC) {
+        var FC;
+        const zC = performance.now();
+        (0, pC.b)({
           step: "start"
         });
-        const EU = null !== (pU = UU.joinStarted) && void 0 !== pU ? pU : () => !1;
-        let dU, HU;
-        if ((0, XU.d)()) {
-          let pU = () => {};
-          const aU = new Promise((UU => {
-            pU = UU
+        const IC = null !== (FC = CC.joinStarted) && void 0 !== FC ? FC : () => !1;
+        let gC, yC;
+        if ((0, cC.e)()) {
+          let FC = () => {};
+          const zC = new Promise((CC => {
+            FC = CC
           }));
-          dU = ZU(EU, "high", pU), HU = Promise.race([aU, dU]).then((() => xU(UU)))
-        } else dU = ZU(EU, "low"), HU = xU(UU);
-        qU = Promise.all([HU, dU]).then((UU => {
-          let [pU, EU] = UU;
-          (0, vU.d)({
+          gC = xC(IC, "high", FC), yC = Promise.race([zC, gC]).then((() => ZC(CC)))
+        } else gC = xC(IC, "low"), yC = ZC(CC);
+        VC = Promise.all([yC, gC]).then((CC => {
+          let [FC, IC] = CC;
+          (0, pC.b)({
             step: "finish",
-            compile: EU,
-            files: pU,
-            ahead: (0, cU.k)(),
-            tookMs: performance.now() - aU
+            compile: IC,
+            files: FC,
+            ahead: (0, wC.k)(),
+            tookMs: performance.now() - zC
           })
         }))
       }
-      return qU
+      return VC
     }
 
-    function ZU(UU, pU, aU) {
-      return WU ??= (async () => {
+    function xC(CC, FC, zC) {
+      return WC ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, KU.j)()) return "ios_low_memory";
-        const XU = !(0, bU.l)(),
-          dU = await (0, bU.o)();
-        if (null === dU) return "no_build";
-        if (UU()) return "join_first";
-        if ("unloaded" !== (0, EU.s)()) return "load_started";
-        RU = {
-          name: dU.name,
-          first: XU
+        if ((0, iC.f)()) return "ios_low_memory";
+        const cC = !(0, JC.m)(),
+          gC = await (0, JC.s)();
+        if (null === gC) return "no_build";
+        if (CC()) return "join_first";
+        if ("unloaded" !== (0, IC.r)()) return "load_started";
+        HC = {
+          name: gC.name,
+          first: cC
         };
-        const sU = "desktop" === (0, MU.getPlatformType)();
-        return await (0, cU.e)([dU, HU.f], pU, {
-          onProgress: aU,
-          takeArriving: sU
-        }), dU.name
-      })().catch((UU => (console.warn(`${TU} the compile ahead of the join did not start: the join loads the client itself`, UU), "failed"))), WU
+        const kC = "desktop" === (0, NC.getPlatformType)();
+        return await (0, wC.f)([gC, yC.f], FC, {
+          onProgress: zC,
+          takeArriving: kC
+        }), gC.name
+      })().catch((CC => (console.warn(`${SC} the compile ahead of the join did not start: the join loads the client itself`, CC), "failed"))), WC
     }
 
-    function xU() {
+    function ZC() {
       let {
-        joinStarted: UU = () => !1,
-        language: pU = ""
+        joinStarted: CC = () => !1,
+        language: FC = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return fU ??= zU(UU, pU).catch((UU => (console.warn(`${TU} the prefetch failed: the join downloads the client itself`, UU), "failed"))), fU
+      return PC ??= EC(CC, FC).catch((CC => (console.warn(`${SC} the prefetch failed: the join downloads the client itself`, CC), "failed"))), PC
     }
-    async function zU(UU, pU) {
-      const aU = await BU(UU);
-      if ("done" !== aU && "list_failed" !== aU) return aU;
-      const EU = [(0, nU.e)((0, rU.e)())];
-      return (0, rU.d)(pU) && EU.push((0, nU.e)((0, rU.h)())), "undefined" !== typeof WebAssembly && ((0, DU.c)(), EU.push((0, dU.h)(HU.d))), await Promise.all(EU), aU
+    async function EC(CC, FC) {
+      const zC = await QC(CC);
+      if ("done" !== zC && "list_failed" !== zC) return zC;
+      const IC = [(0, MC.d)((0, UC.e)())];
+      return (0, UC.c)(FC) && IC.push((0, MC.d)((0, UC.g)())), "undefined" !== typeof WebAssembly && ((0, vC.i)(), IC.push((0, gC.k)(yC.e))), await Promise.all(IC), zC
     }
-    async function BU(UU) {
-      if (UU()) return "join_first";
-      let pU;
+    async function QC(CC) {
+      if (CC()) return "join_first";
+      let FC;
       try {
-        var aU;
-        const UU = await fetch((0, VU.f)("static/js/emduab.wasmJoinFiles.json"), {
-          ...VU.c,
+        var zC;
+        const CC = await fetch((0, tC.f)("static/js/uvb2m.wasmJoinFiles.json"), {
+          ...tC.d,
           priority: "low"
         });
-        if (UU.ok && /\bno-store\b/.test(null !== (aU = UU.headers.get("Cache-Control")) && void 0 !== aU ? aU : "")) return "no_store";
-        pU = await (0, VU.i)(UU)
-      } catch (cU) {
-        return console.warn(`${TU} the join's chunk list did not load: the join downloads its chunks itself`, cU), UU() ? "join_first" : "list_failed"
+        if (CC.ok && /\bno-store\b/.test(null !== (zC = CC.headers.get("Cache-Control")) && void 0 !== zC ? zC : "")) return "no_store";
+        FC = await (0, tC.h)(CC)
+      } catch (wC) {
+        return console.warn(`${SC} the join's chunk list did not load: the join downloads its chunks itself`, wC), CC() ? "join_first" : "list_failed"
       }
-      if (UU()) return "join_first";
-      const EU = document.createElement("link").relList.supports("prefetch");
-      for (const XU of pU) {
-        const UU = (0, VU.f)(XU);
-        EU ? uU(UU) : (0, nU.e)(UU).catch((pU => {
-          console.warn(`${TU} prefetching ${UU} failed`, pU)
+      if (CC()) return "join_first";
+      const IC = document.createElement("link").relList.supports("prefetch");
+      for (const cC of FC) {
+        const CC = (0, tC.f)(cC);
+        IC ? DC(CC) : (0, MC.d)(CC).catch((FC => {
+          console.warn(`${SC} prefetching ${CC} failed`, FC)
         }))
       }
       return "done"
     }
 
-    function uU(UU) {
-      const pU = document.createElement("link");
-      pU.rel = "prefetch", pU.href = UU, UU.endsWith(".js") && (pU.crossOrigin = "anonymous"), document.head.appendChild(pU)
+    function DC(CC) {
+      const FC = document.createElement("link");
+      FC.rel = "prefetch", FC.href = CC, CC.endsWith(".js") && (FC.crossOrigin = "anonymous"), document.head.appendChild(FC)
     }
   },
-  43260: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU
+  42999: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC
     });
-    var EU = aU(1718);
+    var IC = zC(1707);
 
-    function cU(UU) {
-      const pU = Math.round(performance.now());
-      if ("finish" === UU.step) {
+    function wC(CC) {
+      const FC = Math.round(performance.now());
+      if ("finish" === CC.step) {
         const {
-          tookMs: aU,
-          ...cU
-        } = UU;
-        (0, EU.logClientMeasurement)("wasm_load_ahead", {
-          ms: pU,
-          took: Math.round(aU)
-        }, cU)
-      } else(0, EU.logClientMeasurement)("wasm_load_ahead", {
-        ms: pU
-      }, UU)
+          tookMs: zC,
+          ...wC
+        } = CC;
+        (0, IC.logClientMeasurement)("wasm_load_ahead", {
+          ms: FC,
+          took: Math.round(zC)
+        }, wC)
+      } else(0, IC.logClientMeasurement)("wasm_load_ahead", {
+        ms: FC
+      }, CC)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

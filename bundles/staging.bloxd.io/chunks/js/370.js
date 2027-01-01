@@ -1,26 +1,26 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55793: (UU, pU, aU) => {
-    function EU() {
-      return EU = Object.assign ? Object.assign.bind() : function(UU) {
-        for (var pU = 1; pU < arguments.length; pU++) {
-          var aU = arguments[pU];
-          for (var EU in aU)({}).hasOwnProperty.call(aU, EU) && (UU[EU] = aU[EU])
+  55427: (CC, FC, zC) => {
+    function IC() {
+      return IC = Object.assign ? Object.assign.bind() : function(CC) {
+        for (var FC = 1; FC < arguments.length; FC++) {
+          var zC = arguments[FC];
+          for (var IC in zC)({}).hasOwnProperty.call(zC, IC) && (CC[IC] = zC[IC])
         }
-        return UU
-      }, EU.apply(null, arguments)
+        return CC
+      }, IC.apply(null, arguments)
     }
-    aU.d(pU, {
-      b: () => AU,
-      c: () => HU
+    zC.d(FC, {
+      e: () => nC,
+      h: () => yC
     });
-    var cU = !1;
+    var wC = !1;
     try {
-      cU = "undefined" !== typeof localStorage
-    } catch (KU) {}
-    var XU = "undefined" !== typeof process,
-      dU = cU && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || XU && {
+      wC = "undefined" !== typeof localStorage
+    } catch (iC) {}
+    var cC = "undefined" !== typeof process,
+      gC = wC && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || cC && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,100 +28,100 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(UU) {
+      }.DEBUG ? console.log : function(CC) {
         return ""
       };
 
-    function HU(UU, pU, aU, cU, XU) {
-      void 0 === cU && (cU = {});
-      var dU = EU({}, DU(aU), cU),
-        HU = MU(UU, pU, dU, aU, XU),
-        sU = HU.languageServiceHost,
-        hU = HU.updateFile,
-        vU = HU.deleteFile,
-        AU = aU.createLanguageService(sU),
-        KU = AU.getCompilerOptionsDiagnostics();
-      if (KU.length) {
-        var VU = nU(UU, cU, aU);
-        throw new Error(aU.formatDiagnostics(KU, VU.compilerHost))
+    function yC(CC, FC, zC, wC, cC) {
+      void 0 === wC && (wC = {});
+      var gC = IC({}, vC(zC), wC),
+        yC = NC(CC, FC, gC, zC, cC),
+        kC = yC.languageServiceHost,
+        GC = yC.updateFile,
+        pC = yC.deleteFile,
+        nC = zC.createLanguageService(kC),
+        iC = nC.getCompilerOptionsDiagnostics();
+      if (iC.length) {
+        var tC = MC(CC, wC, zC);
+        throw new Error(zC.formatDiagnostics(iC, tC.compilerHost))
       }
       return {
         name: "vfs",
-        sys: UU,
-        languageService: AU,
-        getSourceFile: function(UU) {
-          var pU;
-          return null == (pU = AU.getProgram()) ? void 0 : pU.getSourceFile(UU)
+        sys: CC,
+        languageService: nC,
+        getSourceFile: function(CC) {
+          var FC;
+          return null == (FC = nC.getProgram()) ? void 0 : FC.getSourceFile(CC)
         },
-        createFile: function(UU, pU) {
-          hU(aU.createSourceFile(UU, pU, dU.target, !1))
+        createFile: function(CC, FC) {
+          GC(zC.createSourceFile(CC, FC, gC.target, !1))
         },
-        updateFile: function(UU, pU, EU) {
-          var cU = AU.getProgram().getSourceFile(UU);
-          if (!cU) throw new Error("Did not find a source file for " + UU);
-          var XU = cU.text,
-            dU = null != EU ? EU : aU.createTextSpan(0, XU.length),
-            HU = XU.slice(0, dU.start) + pU + XU.slice(dU.start + dU.length),
-            sU = aU.updateSourceFile(cU, HU, {
-              span: dU,
-              newLength: pU.length
+        updateFile: function(CC, FC, IC) {
+          var wC = nC.getProgram().getSourceFile(CC);
+          if (!wC) throw new Error("Did not find a source file for " + CC);
+          var cC = wC.text,
+            gC = null != IC ? IC : zC.createTextSpan(0, cC.length),
+            yC = cC.slice(0, gC.start) + FC + cC.slice(gC.start + gC.length),
+            kC = zC.updateSourceFile(wC, yC, {
+              span: gC,
+              newLength: FC.length
             });
-          hU(sU)
+          GC(kC)
         },
-        deleteFile: function(UU) {
-          var pU = AU.getProgram().getSourceFile(UU);
-          pU && vU(pU)
+        deleteFile: function(CC) {
+          var FC = nC.getProgram().getSourceFile(CC);
+          FC && pC(FC)
         }
       }
     }
 
-    function sU(UU) {
-      throw new Error("Method '" + UU + "' is not implemented.")
+    function kC(CC) {
+      throw new Error("Method '" + CC + "' is not implemented.")
     }
 
-    function hU(UU, pU) {
+    function GC(CC, FC) {
       return function() {
-        for (var aU = arguments.length, EU = new Array(aU), cU = 0; cU < aU; cU++) EU[cU] = arguments[cU];
-        var XU = pU.apply(void 0, EU),
-          HU = "string" === typeof XU ? XU.slice(0, 80) + "..." : XU;
-        return dU.apply(void 0, ["> " + UU].concat(EU)), dU("< " + HU), XU
+        for (var zC = arguments.length, IC = new Array(zC), wC = 0; wC < zC; wC++) IC[wC] = arguments[wC];
+        var cC = FC.apply(void 0, IC),
+          yC = "string" === typeof cC ? cC.slice(0, 80) + "..." : cC;
+        return gC.apply(void 0, ["> " + CC].concat(IC)), gC("< " + yC), cC
       }
     }
-    var DU = function(UU) {
-        return EU({}, UU.getDefaultCompilerOptions(), {
-          jsx: UU.JsxEmit.React,
+    var vC = function(CC) {
+        return IC({}, CC.getDefaultCompilerOptions(), {
+          jsx: CC.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: UU.ModuleKind.ESNext,
+          module: CC.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, UU.versionMajorMinor && Number(UU.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, CC.versionMajorMinor && Number(CC.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: UU.ModuleResolutionKind.NodeJs
+          moduleResolution: CC.ModuleResolutionKind.NodeJs
         })
       },
-      vU = function(UU) {
-        return UU.replace("/", "/lib.").toLowerCase()
+      pC = function(CC) {
+        return CC.replace("/", "/lib.").toLowerCase()
       };
 
-    function AU(UU) {
+    function nC(CC) {
       return {
         args: [],
         createDirectory: function() {
-          return sU("createDirectory")
+          return kC("createDirectory")
         },
-        directoryExists: hU("directoryExists", (function(pU) {
-          return Array.from(UU.keys()).some((function(UU) {
-            return UU.startsWith(pU)
+        directoryExists: GC("directoryExists", (function(FC) {
+          return Array.from(CC.keys()).some((function(CC) {
+            return CC.startsWith(FC)
           }))
         })),
         exit: function() {
-          return sU("exit")
+          return kC("exit")
         },
-        fileExists: hU("fileExists", (function(pU) {
-          return UU.has(pU) || UU.has(vU(pU))
+        fileExists: GC("fileExists", (function(FC) {
+          return CC.has(FC) || CC.has(pC(FC))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -130,105 +130,105 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return sU("getExecutingFilePath")
+          return kC("getExecutingFilePath")
         },
-        readDirectory: hU("readDirectory", (function(pU) {
-          return "/" === pU ? Array.from(UU.keys()) : []
+        readDirectory: GC("readDirectory", (function(FC) {
+          return "/" === FC ? Array.from(CC.keys()) : []
         })),
-        readFile: hU("readFile", (function(pU) {
-          var aU;
-          return null != (aU = UU.get(pU)) ? aU : UU.get(vU(pU))
+        readFile: GC("readFile", (function(FC) {
+          var zC;
+          return null != (zC = CC.get(FC)) ? zC : CC.get(pC(FC))
         })),
-        resolvePath: function(UU) {
-          return UU
+        resolvePath: function(CC) {
+          return CC
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return sU("write")
+          return kC("write")
         },
-        writeFile: function(pU, aU) {
-          UU.set(pU, aU)
+        writeFile: function(FC, zC) {
+          CC.set(FC, zC)
         },
-        deleteFile: function(pU) {
-          UU.delete(pU)
+        deleteFile: function(FC) {
+          CC.delete(FC)
         }
       }
     }
 
-    function nU(UU, pU, aU) {
-      var cU = new Map;
+    function MC(CC, FC, zC) {
+      var wC = new Map;
       return {
-        compilerHost: EU({}, UU, {
-          getCanonicalFileName: function(UU) {
-            return UU
+        compilerHost: IC({}, CC, {
+          getCanonicalFileName: function(CC) {
+            return CC
           },
           getDefaultLibFileName: function() {
-            return "/" + aU.getDefaultLibFileName(pU)
+            return "/" + zC.getDefaultLibFileName(FC)
           },
           getNewLine: function() {
-            return UU.newLine
+            return CC.newLine
           },
-          getSourceFile: function(EU, XU) {
-            var dU, HU;
-            return cU.get(EU) || (HU = aU.createSourceFile(EU, UU.readFile(EU), null != (dU = null != XU ? XU : pU.target) ? dU : DU(aU).target, !1), cU.set(HU.fileName, HU), HU)
+          getSourceFile: function(IC, cC) {
+            var gC, yC;
+            return wC.get(IC) || (yC = zC.createSourceFile(IC, CC.readFile(IC), null != (gC = null != cC ? cC : FC.target) ? gC : vC(zC).target, !1), wC.set(yC.fileName, yC), yC)
           },
           useCaseSensitiveFileNames: function() {
-            return UU.useCaseSensitiveFileNames
+            return CC.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(pU) {
-          var aU = cU.has(pU.fileName);
-          return UU.writeFile(pU.fileName, pU.text), cU.set(pU.fileName, pU), aU
+        updateFile: function(FC) {
+          var zC = wC.has(FC.fileName);
+          return CC.writeFile(FC.fileName, FC.text), wC.set(FC.fileName, FC), zC
         },
-        deleteFile: function(pU) {
-          var aU = cU.has(pU.fileName);
-          return cU.delete(pU.fileName), UU.deleteFile(pU.fileName), aU
+        deleteFile: function(FC) {
+          var zC = wC.has(FC.fileName);
+          return wC.delete(FC.fileName), CC.deleteFile(FC.fileName), zC
         }
       }
     }
 
-    function MU(UU, pU, aU, cU, XU) {
-      var dU = [].concat(pU),
-        HU = nU(UU, aU, cU),
-        sU = HU.compilerHost,
-        hU = HU.updateFile,
-        DU = HU.deleteFile,
-        vU = new Map,
-        AU = 0;
+    function NC(CC, FC, zC, wC, cC) {
+      var gC = [].concat(FC),
+        yC = MC(CC, zC, wC),
+        kC = yC.compilerHost,
+        GC = yC.updateFile,
+        vC = yC.deleteFile,
+        pC = new Map,
+        nC = 0;
       return {
-        languageServiceHost: EU({}, sU, {
+        languageServiceHost: IC({}, kC, {
           getProjectVersion: function() {
-            return AU.toString()
+            return nC.toString()
           },
           getCompilationSettings: function() {
-            return aU
+            return zC
           },
           getCustomTransformers: function() {
-            return XU
+            return cC
           },
           getScriptFileNames: function() {
-            return dU.slice()
+            return gC.slice()
           },
-          getScriptSnapshot: function(pU) {
-            var aU = UU.readFile(pU);
-            if (aU && "string" === typeof aU) return cU.ScriptSnapshot.fromString(aU)
+          getScriptSnapshot: function(FC) {
+            var zC = CC.readFile(FC);
+            if (zC && "string" === typeof zC) return wC.ScriptSnapshot.fromString(zC)
           },
-          getScriptVersion: function(UU) {
-            return vU.get(UU) || "0"
+          getScriptVersion: function(CC) {
+            return pC.get(CC) || "0"
           },
-          writeFile: UU.writeFile
+          writeFile: CC.writeFile
         }),
-        updateFile: function(UU) {
-          AU++, vU.set(UU.fileName, AU.toString()), dU.includes(UU.fileName) || dU.push(UU.fileName), hU(UU)
+        updateFile: function(CC) {
+          nC++, pC.set(CC.fileName, nC.toString()), gC.includes(CC.fileName) || gC.push(CC.fileName), GC(CC)
         },
-        deleteFile: function(UU) {
-          AU++, vU.set(UU.fileName, AU.toString());
-          var pU = dU.indexOf(UU.fileName); - 1 !== pU && dU.splice(pU, 1), DU(UU)
+        deleteFile: function(CC) {
+          nC++, pC.set(CC.fileName, nC.toString());
+          var FC = gC.indexOf(CC.fileName); - 1 !== FC && gC.splice(FC, 1), vC(CC)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

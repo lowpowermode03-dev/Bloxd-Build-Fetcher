@@ -1,180 +1,180 @@
 export const id = 383;
 export const ids = [383];
 export const modules = {
-  56231: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      _HDRTextureLoader: () => AU
+  55813: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      _HDRTextureLoader: () => nC
     });
-    var EU = aU(44459);
-    class cU {
-      static ConvertPanoramaToCubemap(UU, pU, aU, EU) {
-        let cU, XU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          dU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!UU) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (UU.length != pU * aU * 3) {
-          if (UU.length != pU * aU * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          cU = 4
-        } else cU = 3;
+    var IC = zC(44210);
+    class wC {
+      static ConvertPanoramaToCubemap(CC, FC, zC, IC) {
+        let wC, cC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          gC = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!CC) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (CC.length != FC * zC * 3) {
+          if (CC.length != FC * zC * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          wC = 4
+        } else wC = 3;
         return {
-          front: this.CreateCubemapTexture(EU, this.FACE_FRONT, UU, pU, aU, XU, dU, cU),
-          back: this.CreateCubemapTexture(EU, this.FACE_BACK, UU, pU, aU, XU, dU, cU),
-          left: this.CreateCubemapTexture(EU, this.FACE_LEFT, UU, pU, aU, XU, dU, cU),
-          right: this.CreateCubemapTexture(EU, this.FACE_RIGHT, UU, pU, aU, XU, dU, cU),
-          up: this.CreateCubemapTexture(EU, this.FACE_UP, UU, pU, aU, XU, dU, cU),
-          down: this.CreateCubemapTexture(EU, this.FACE_DOWN, UU, pU, aU, XU, dU, cU),
-          size: EU,
+          front: this.CreateCubemapTexture(IC, this.FACE_FRONT, CC, FC, zC, cC, gC, wC),
+          back: this.CreateCubemapTexture(IC, this.FACE_BACK, CC, FC, zC, cC, gC, wC),
+          left: this.CreateCubemapTexture(IC, this.FACE_LEFT, CC, FC, zC, cC, gC, wC),
+          right: this.CreateCubemapTexture(IC, this.FACE_RIGHT, CC, FC, zC, cC, gC, wC),
+          up: this.CreateCubemapTexture(IC, this.FACE_UP, CC, FC, zC, cC, gC, wC),
+          down: this.CreateCubemapTexture(IC, this.FACE_DOWN, CC, FC, zC, cC, gC, wC),
+          size: IC,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(UU, pU, aU, EU, cU, XU, dU, HU) {
-        const sU = new ArrayBuffer(UU * UU * 4 * 3),
-          hU = new Float32Array(sU),
-          DU = XU ? Math.max(1, Math.round(EU / 4 / UU)) : 1,
-          vU = 1 / DU,
-          AU = vU * vU,
-          nU = pU[1].subtract(pU[0]).scale(vU / UU),
-          MU = pU[3].subtract(pU[2]).scale(vU / UU),
-          KU = 1 / UU;
-        let VU = 0;
-        for (let bU = 0; bU < UU; bU++)
-          for (let XU = 0; XU < DU; XU++) {
-            let XU = pU[0],
-              sU = pU[2];
-            for (let pU = 0; pU < UU; pU++)
-              for (let vU = 0; vU < DU; vU++) {
-                const DU = sU.subtract(XU).scale(VU).add(XU);
-                DU.normalize();
-                const vU = this.CalcProjectionSpherical(DU, aU, EU, cU, HU, dU);
-                hU[bU * UU * 3 + 3 * pU + 0] += vU.r * AU, hU[bU * UU * 3 + 3 * pU + 1] += vU.g * AU, hU[bU * UU * 3 + 3 * pU + 2] += vU.b * AU, XU = XU.add(nU), sU = sU.add(MU)
+      static CreateCubemapTexture(CC, FC, zC, IC, wC, cC, gC, yC) {
+        const kC = new ArrayBuffer(CC * CC * 4 * 3),
+          GC = new Float32Array(kC),
+          vC = cC ? Math.max(1, Math.round(IC / 4 / CC)) : 1,
+          pC = 1 / vC,
+          nC = pC * pC,
+          MC = FC[1].subtract(FC[0]).scale(pC / CC),
+          NC = FC[3].subtract(FC[2]).scale(pC / CC),
+          iC = 1 / CC;
+        let tC = 0;
+        for (let JC = 0; JC < CC; JC++)
+          for (let cC = 0; cC < vC; cC++) {
+            let cC = FC[0],
+              kC = FC[2];
+            for (let FC = 0; FC < CC; FC++)
+              for (let pC = 0; pC < vC; pC++) {
+                const vC = kC.subtract(cC).scale(tC).add(cC);
+                vC.normalize();
+                const pC = this.CalcProjectionSpherical(vC, zC, IC, wC, yC, gC);
+                GC[JC * CC * 3 + 3 * FC + 0] += pC.r * nC, GC[JC * CC * 3 + 3 * FC + 1] += pC.g * nC, GC[JC * CC * 3 + 3 * FC + 2] += pC.b * nC, cC = cC.add(MC), kC = kC.add(NC)
               }
-            VU += KU * vU
+            tC += iC * pC
           }
-        return hU
+        return GC
       }
-      static CalcProjectionSpherical(UU, pU, aU, EU, cU, XU) {
-        let dU = Math.atan2(UU.z, UU.x);
-        const HU = Math.acos(UU.y);
-        for (; dU < -Math.PI;) dU += 2 * Math.PI;
-        for (; dU > Math.PI;) dU -= 2 * Math.PI;
-        let sU = dU / Math.PI;
-        const hU = HU / Math.PI;
-        sU = .5 * sU + .5;
-        let DU = Math.round(sU * aU);
-        DU < 0 ? DU = 0 : DU >= aU && (DU = aU - 1);
-        let vU = Math.round(hU * EU);
-        vU < 0 ? vU = 0 : vU >= EU && (vU = EU - 1);
-        const AU = XU ? EU - vU - 1 : vU;
+      static CalcProjectionSpherical(CC, FC, zC, IC, wC, cC) {
+        let gC = Math.atan2(CC.z, CC.x);
+        const yC = Math.acos(CC.y);
+        for (; gC < -Math.PI;) gC += 2 * Math.PI;
+        for (; gC > Math.PI;) gC -= 2 * Math.PI;
+        let kC = gC / Math.PI;
+        const GC = yC / Math.PI;
+        kC = .5 * kC + .5;
+        let vC = Math.round(kC * zC);
+        vC < 0 ? vC = 0 : vC >= zC && (vC = zC - 1);
+        let pC = Math.round(GC * IC);
+        pC < 0 ? pC = 0 : pC >= IC && (pC = IC - 1);
+        const nC = cC ? IC - pC - 1 : pC;
         return {
-          r: pU[AU * aU * cU + DU * cU + 0],
-          g: pU[AU * aU * cU + DU * cU + 1],
-          b: pU[AU * aU * cU + DU * cU + 2]
+          r: FC[nC * zC * wC + vC * wC + 0],
+          g: FC[nC * zC * wC + vC * wC + 1],
+          b: FC[nC * zC * wC + vC * wC + 2]
         }
       }
     }
 
-    function XU(UU, pU) {
-      return pU > 1023 ? UU * Math.pow(2, 1023) * Math.pow(2, pU - 1023) : pU < -1074 ? UU * Math.pow(2, -1074) * Math.pow(2, pU + 1074) : UU * Math.pow(2, pU)
+    function cC(CC, FC) {
+      return FC > 1023 ? CC * Math.pow(2, 1023) * Math.pow(2, FC - 1023) : FC < -1074 ? CC * Math.pow(2, -1074) * Math.pow(2, FC + 1074) : CC * Math.pow(2, FC)
     }
 
-    function dU(UU, pU, aU, EU, cU, dU) {
-      cU > 0 ? (cU = XU(1, cU - 136), UU[dU + 0] = pU * cU, UU[dU + 1] = aU * cU, UU[dU + 2] = EU * cU) : (UU[dU + 0] = 0, UU[dU + 1] = 0, UU[dU + 2] = 0)
+    function gC(CC, FC, zC, IC, wC, gC) {
+      wC > 0 ? (wC = cC(1, wC - 136), CC[gC + 0] = FC * wC, CC[gC + 1] = zC * wC, CC[gC + 2] = IC * wC) : (CC[gC + 0] = 0, CC[gC + 1] = 0, CC[gC + 2] = 0)
     }
 
-    function HU(UU, pU) {
-      let aU, EU = "";
-      for (let cU = pU; cU < UU.length - pU && (aU = String.fromCharCode(UU[cU]), "\n" != aU); cU++) EU += aU;
-      return EU
+    function yC(CC, FC) {
+      let zC, IC = "";
+      for (let wC = FC; wC < CC.length - FC && (zC = String.fromCharCode(CC[wC]), "\n" != zC); wC++) IC += zC;
+      return IC
     }
 
-    function sU(UU) {
-      let pU = HU(UU, 0);
-      if ("#" != pU[0] || "?" != pU[1]) throw "Bad HDR Format.";
-      let aU = !1,
-        EU = !1,
-        cU = 0;
+    function kC(CC) {
+      let FC = yC(CC, 0);
+      if ("#" != FC[0] || "?" != FC[1]) throw "Bad HDR Format.";
+      let zC = !1,
+        IC = !1,
+        wC = 0;
       do {
-        cU += pU.length + 1, pU = HU(UU, cU), "FORMAT=32-bit_rle_rgbe" == pU ? EU = !0 : 0 == pU.length && (aU = !0)
-      } while (!aU);
-      if (!EU) throw "HDR Bad header format, unsupported FORMAT";
-      cU += pU.length + 1, pU = HU(UU, cU);
-      const XU = /^-Y (.*) \+X (.*)$/g.exec(pU);
-      if (!XU || XU.length < 3) throw "HDR Bad header format, no size";
-      const dU = parseInt(XU[2]),
-        sU = parseInt(XU[1]);
-      if (dU < 8 || dU > 32767) throw "HDR Bad header format, unsupported size";
-      return cU += pU.length + 1, {
-        height: sU,
-        width: dU,
-        dataPosition: cU
+        wC += FC.length + 1, FC = yC(CC, wC), "FORMAT=32-bit_rle_rgbe" == FC ? IC = !0 : 0 == FC.length && (zC = !0)
+      } while (!zC);
+      if (!IC) throw "HDR Bad header format, unsupported FORMAT";
+      wC += FC.length + 1, FC = yC(CC, wC);
+      const cC = /^-Y (.*) \+X (.*)$/g.exec(FC);
+      if (!cC || cC.length < 3) throw "HDR Bad header format, no size";
+      const gC = parseInt(cC[2]),
+        kC = parseInt(cC[1]);
+      if (gC < 8 || gC > 32767) throw "HDR Bad header format, unsupported size";
+      return wC += FC.length + 1, {
+        height: kC,
+        width: gC,
+        dataPosition: wC
       }
     }
 
-    function hU(UU, pU) {
-      return DU(UU, pU)
+    function GC(CC, FC) {
+      return vC(CC, FC)
     }
 
-    function DU(UU, pU) {
-      let aU = pU.height;
-      const EU = pU.width;
-      let cU, XU, HU, sU, hU, DU, AU, nU, MU = pU.dataPosition;
-      const KU = new ArrayBuffer(4 * EU),
-        VU = new Uint8Array(KU),
-        bU = new ArrayBuffer(pU.width * pU.height * 4 * 3),
-        CU = new Float32Array(bU);
-      for (; aU > 0;) {
-        if (cU = UU[MU++], XU = UU[MU++], HU = UU[MU++], sU = UU[MU++], 2 != cU || 2 != XU || 128 & HU || pU.width < 8 || pU.width > 32767) return vU(UU, pU);
-        if ((HU << 8 | sU) != EU) throw "HDR Bad header format, wrong scan line width";
-        for (DU = 0, nU = 0; nU < 4; nU++)
-          for (AU = (nU + 1) * EU; DU < AU;)
-            if (cU = UU[MU++], XU = UU[MU++], cU > 128) {
-              if (hU = cU - 128, 0 == hU || hU > AU - DU) throw "HDR Bad Format, bad scanline data (run)";
-              for (; hU-- > 0;) VU[DU++] = XU
+    function vC(CC, FC) {
+      let zC = FC.height;
+      const IC = FC.width;
+      let wC, cC, yC, kC, GC, vC, nC, MC, NC = FC.dataPosition;
+      const iC = new ArrayBuffer(4 * IC),
+        tC = new Uint8Array(iC),
+        JC = new ArrayBuffer(FC.width * FC.height * 4 * 3),
+        fC = new Float32Array(JC);
+      for (; zC > 0;) {
+        if (wC = CC[NC++], cC = CC[NC++], yC = CC[NC++], kC = CC[NC++], 2 != wC || 2 != cC || 128 & yC || FC.width < 8 || FC.width > 32767) return pC(CC, FC);
+        if ((yC << 8 | kC) != IC) throw "HDR Bad header format, wrong scan line width";
+        for (vC = 0, MC = 0; MC < 4; MC++)
+          for (nC = (MC + 1) * IC; vC < nC;)
+            if (wC = CC[NC++], cC = CC[NC++], wC > 128) {
+              if (GC = wC - 128, 0 == GC || GC > nC - vC) throw "HDR Bad Format, bad scanline data (run)";
+              for (; GC-- > 0;) tC[vC++] = cC
             } else {
-              if (hU = cU, 0 == hU || hU > AU - DU) throw "HDR Bad Format, bad scanline data (non-run)";
-              if (VU[DU++] = XU, --hU > 0)
-                for (let pU = 0; pU < hU; pU++) VU[DU++] = UU[MU++]
-            } for (nU = 0; nU < EU; nU++) cU = VU[nU], XU = VU[nU + EU], HU = VU[nU + 2 * EU], sU = VU[nU + 3 * EU], dU(CU, cU, XU, HU, sU, (pU.height - aU) * EU * 3 + 3 * nU);
-        aU--
+              if (GC = wC, 0 == GC || GC > nC - vC) throw "HDR Bad Format, bad scanline data (non-run)";
+              if (tC[vC++] = cC, --GC > 0)
+                for (let FC = 0; FC < GC; FC++) tC[vC++] = CC[NC++]
+            } for (MC = 0; MC < IC; MC++) wC = tC[MC], cC = tC[MC + IC], yC = tC[MC + 2 * IC], kC = tC[MC + 3 * IC], gC(fC, wC, cC, yC, kC, (FC.height - zC) * IC * 3 + 3 * MC);
+        zC--
       }
-      return CU
+      return fC
     }
 
-    function vU(UU, pU) {
-      let aU = pU.height;
-      const EU = pU.width;
-      let cU, XU, HU, sU, hU, DU = pU.dataPosition;
-      const vU = new ArrayBuffer(pU.width * pU.height * 4 * 3),
-        AU = new Float32Array(vU);
-      for (; aU > 0;) {
-        for (hU = 0; hU < pU.width; hU++) cU = UU[DU++], XU = UU[DU++], HU = UU[DU++], sU = UU[DU++], dU(AU, cU, XU, HU, sU, (pU.height - aU) * EU * 3 + 3 * hU);
-        aU--
+    function pC(CC, FC) {
+      let zC = FC.height;
+      const IC = FC.width;
+      let wC, cC, yC, kC, GC, vC = FC.dataPosition;
+      const pC = new ArrayBuffer(FC.width * FC.height * 4 * 3),
+        nC = new Float32Array(pC);
+      for (; zC > 0;) {
+        for (GC = 0; GC < FC.width; GC++) wC = CC[vC++], cC = CC[vC++], yC = CC[vC++], kC = CC[vC++], gC(nC, wC, cC, yC, kC, (FC.height - zC) * IC * 3 + 3 * GC);
+        zC--
       }
-      return AU
+      return nC
     }
-    cU.FACE_LEFT = [new EU.t(-1, -1, -1), new EU.t(1, -1, -1), new EU.t(-1, 1, -1), new EU.t(1, 1, -1)], cU.FACE_RIGHT = [new EU.t(1, -1, 1), new EU.t(-1, -1, 1), new EU.t(1, 1, 1), new EU.t(-1, 1, 1)], cU.FACE_FRONT = [new EU.t(1, -1, -1), new EU.t(1, -1, 1), new EU.t(1, 1, -1), new EU.t(1, 1, 1)], cU.FACE_BACK = [new EU.t(-1, -1, 1), new EU.t(-1, -1, -1), new EU.t(-1, 1, 1), new EU.t(-1, 1, -1)], cU.FACE_DOWN = [new EU.t(1, 1, -1), new EU.t(1, 1, 1), new EU.t(-1, 1, -1), new EU.t(-1, 1, 1)], cU.FACE_UP = [new EU.t(-1, -1, -1), new EU.t(-1, -1, 1), new EU.t(1, -1, -1), new EU.t(1, -1, 1)];
-    class AU {
+    wC.FACE_LEFT = [new IC.j(-1, -1, -1), new IC.j(1, -1, -1), new IC.j(-1, 1, -1), new IC.j(1, 1, -1)], wC.FACE_RIGHT = [new IC.j(1, -1, 1), new IC.j(-1, -1, 1), new IC.j(1, 1, 1), new IC.j(-1, 1, 1)], wC.FACE_FRONT = [new IC.j(1, -1, -1), new IC.j(1, -1, 1), new IC.j(1, 1, -1), new IC.j(1, 1, 1)], wC.FACE_BACK = [new IC.j(-1, -1, 1), new IC.j(-1, -1, -1), new IC.j(-1, 1, 1), new IC.j(-1, 1, -1)], wC.FACE_DOWN = [new IC.j(1, 1, -1), new IC.j(1, 1, 1), new IC.j(-1, 1, -1), new IC.j(-1, 1, 1)], wC.FACE_UP = [new IC.j(-1, -1, -1), new IC.j(-1, -1, 1), new IC.j(1, -1, -1), new IC.j(1, -1, 1)];
+    class nC {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(UU, pU, aU) {
-        const EU = new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength),
-          cU = sU(EU),
-          XU = hU(EU, cU),
-          dU = cU.width * cU.height,
-          HU = new Float32Array(4 * dU);
-        for (let sU = 0; sU < dU; sU += 1) HU[4 * sU] = XU[3 * sU], HU[4 * sU + 1] = XU[3 * sU + 1], HU[4 * sU + 2] = XU[3 * sU + 2], HU[4 * sU + 3] = 1;
-        aU(cU.width, cU.height, pU.generateMipMaps, !1, (() => {
-          const UU = pU.KV();
-          pU.type = 1, pU.format = 5, pU._gammaSpace = !1, UU._uploadDataToTextureDirectly(pU, HU)
+      loadData(CC, FC, zC) {
+        const IC = new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength),
+          wC = kC(IC),
+          cC = GC(IC, wC),
+          gC = wC.width * wC.height,
+          yC = new Float32Array(4 * gC);
+        for (let kC = 0; kC < gC; kC += 1) yC[4 * kC] = cC[3 * kC], yC[4 * kC + 1] = cC[3 * kC + 1], yC[4 * kC + 2] = cC[3 * kC + 2], yC[4 * kC + 3] = 1;
+        zC(wC.width, wC.height, FC.generateMipMaps, !1, (() => {
+          const CC = FC.AJ();
+          FC.type = 1, FC.format = 5, FC._gammaSpace = !1, CC._uploadDataToTextureDirectly(FC, yC)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

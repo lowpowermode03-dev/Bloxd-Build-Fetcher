@@ -1,45 +1,45 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  10523: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => Ta
+  10602: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => Uz
     });
-    aU(8759);
-    var EU = aU(76),
-      cU = aU(2082),
-      XU = aU(1609),
-      dU = aU(1932),
-      HU = aU(2027),
-      sU = aU(2018),
-      hU = aU(1473),
-      DU = aU(1482),
-      vU = aU(1199),
-      AU = aU(10531),
-      nU = aU(10536),
-      MU = aU(8126),
-      KU = aU(10546),
-      VU = aU(10484),
-      bU = aU(10498),
-      CU = (aU(10490), aU(467)),
-      rU = aU(1641),
-      TU = aU(768),
-      fU = aU(2056),
-      WU = aU(7848),
-      qU = aU(2071),
-      lU = aU(8768),
-      RU = aU(1651),
-      FU = aU(2370),
-      PU = aU(6514),
-      IU = aU(3212),
-      ZU = aU(1455);
-    const xU = 8,
-      zU = "q";
-    async function BU(UU, pU) {
-      const aU = await fU.e.getPublishedGamePreviews(UU, {
-        searchQuery: pU,
+    zC(8806);
+    var IC = zC(81),
+      wC = zC(2081),
+      cC = zC(1598),
+      gC = zC(1918),
+      yC = zC(2009),
+      kC = zC(1992),
+      GC = zC(1470),
+      vC = zC(1473),
+      pC = zC(1245),
+      nC = zC(10611),
+      MC = zC(10616),
+      NC = zC(8151),
+      iC = zC(10627),
+      tC = zC(10559),
+      JC = zC(10574),
+      fC = (zC(10566), zC(481)),
+      UC = zC(1631),
+      SC = zC(810),
+      PC = zC(2052),
+      WC = zC(7874),
+      VC = zC(2068),
+      aC = zC(8811),
+      HC = zC(1644),
+      RC = zC(2346),
+      OC = zC(6497),
+      bC = zC(3209),
+      xC = zC(1449);
+    const ZC = 8,
+      EC = "q";
+    async function QC(CC, FC) {
+      const zC = await PC.d.getPublishedGamePreviews(CC, {
+        searchQuery: FC,
         pageNumber: 1,
-        pageSize: xU,
+        pageSize: ZC,
         onlyFavouriteGames: !1,
         onlyOwnedGames: !1,
         onlyApprovedGames: !1,
@@ -47,652 +47,652 @@ export const modules = {
         gameCategories: [],
         upAndComing: !1
       });
-      return (0, CU.xb)(aU.results)
+      return (0, fC.ob)(zC.results)
     }
-    async function uU(UU, pU) {
-      const [aU, EU] = await Promise.allSettled([pU.length > rU.g ? null : (0, MU.n)(UU, pU), BU(UU, pU)]);
-      for (const cU of [aU, EU]) "rejected" === cU.status && console.error("Failed to search for a creator", cU.reason);
+    async function DC(CC, FC) {
+      const [zC, IC] = await Promise.allSettled([FC.length > UC.g ? null : (0, NC.k)(CC, FC), QC(CC, FC)]);
+      for (const wC of [zC, IC]) "rejected" === wC.status && console.error("Failed to search for a creator", wC.reason);
       return {
-        player: aU,
-        games: EU
+        player: zC,
+        games: IC
       }
     }
 
-    function YU(UU) {
-      var pU, aU;
+    function uC(CC) {
+      var FC, zC;
       let {
-        game: EU,
-        opening: cU,
-        dimmed: sU,
-        failed: hU,
-        onOpen: DU
-      } = UU;
+        game: IC,
+        opening: wC,
+        dimmed: kC,
+        failed: GC,
+        onOpen: vC
+      } = CC;
       const {
-        t: vU
-      } = (0, XU.J)();
-      return (0, ZU.jsxs)("li", {
-        children: [(0, ZU.jsxs)("button", {
+        t: pC
+      } = (0, cC.D)();
+      return (0, xC.jsxs)("li", {
+        children: [(0, xC.jsxs)("button", {
           type: "button",
           className: "StudioMonetiseGame",
-          "aria-disabled": cU || sU,
-          "aria-busy": cU,
-          onClick: DU,
-          children: [(0, ZU.jsx)("span", {
+          "aria-disabled": wC || kC,
+          "aria-busy": wC,
+          onClick: vC,
+          children: [(0, xC.jsx)("span", {
             className: "StudioMonetiseFoundThumbnail",
-            children: (0, ZU.jsx)(lU.c, {
-              game: EU
+            children: (0, xC.jsx)(aC.c, {
+              game: IC
             })
-          }), (0, ZU.jsxs)("span", {
+          }), (0, xC.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, ZU.jsx)("span", {
+            children: [(0, xC.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: EU.name
-            }), (0, ZU.jsxs)("span", {
+              children: IC.name
+            }), (0, xC.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [(0, ZU.jsx)("span", {
-                children: vU("studio:liveCcu", {
-                  players: (0, TU.H)(null !== (pU = EU.ccu) && void 0 !== pU ? pU : 0)
+              children: [(0, xC.jsx)("span", {
+                children: pC("studio:liveCcu", {
+                  players: (0, SC.J)(null !== (FC = IC.ccu) && void 0 !== FC ? FC : 0)
                 })
-              }), (0, ZU.jsxs)("span", {
-                title: vU("general:favourites"),
-                children: [(0, ZU.jsx)(dU.d, {
+              }), (0, xC.jsxs)("span", {
+                title: pC("general:favourites"),
+                children: [(0, xC.jsx)(gC.d, {
                   name: "heart"
-                }), " ", (0, TU.H)(null !== (aU = EU.favourites) && void 0 !== aU ? aU : 0)]
+                }), " ", (0, SC.J)(null !== (zC = IC.favourites) && void 0 !== zC ? zC : 0)]
               })]
             })]
-          }), cU ? (0, ZU.jsx)(HU.c, {
+          }), wC ? (0, xC.jsx)(yC.b, {
             loaderType: "Secondary"
-          }) : (0, ZU.jsx)(dU.d, {
+          }) : (0, xC.jsx)(gC.d, {
             name: "arrow-right"
           })]
-        }), (0, ZU.jsx)("div", {
+        }), (0, xC.jsx)("div", {
           className: "StudioMonetiseFoundFailed",
           role: "status",
-          children: hU && vU("creatorMonetise:findOpenFailed")
+          children: GC && pC("creatorMonetise:findOpenFailed")
         })]
       })
     }
 
-    function NU(UU) {
+    function qC(CC) {
       let {
-        games: pU
-      } = UU;
+        games: FC
+      } = CC;
       const {
-        userContext: aU
-      } = (0, DU.d)(), cU = (0, qU.useNavigatePreserveSearch)(), [XU, dU] = (0, EU.useState)(null), [HU, sU] = (0, EU.useState)(null), hU = (0, IU.b)(), vU = async UU => {
-        if (null === XU) {
-          dU(UU), sU(null);
+        userContext: zC
+      } = (0, vC.d)(), wC = (0, VC.useNavigatePreserveSearch)(), [cC, gC] = (0, IC.useState)(null), [yC, kC] = (0, IC.useState)(null), GC = (0, bC.c)(), pC = async CC => {
+        if (null === cC) {
+          gC(CC), kC(null);
           try {
             const {
-              ownerDbId: pU
-            } = await (0, KU.f)(aU, UU);
-            hU.current && cU((0, bU.d)(pU, !0))
-          } catch (pU) {
-            console.error("Failed to open a game's creator", pU), hU.current && (dU(null), sU(UU))
+              ownerDbId: FC
+            } = await (0, iC.d)(zC, CC);
+            GC.current && wC((0, JC.b)(FC, !0))
+          } catch (FC) {
+            console.error("Failed to open a game's creator", FC), GC.current && (gC(null), kC(CC))
           }
         }
       };
-      return (0, ZU.jsx)(ZU.Fragment, {
-        children: pU.map((UU => (0, ZU.jsx)(YU, {
-          game: UU,
-          opening: XU === UU.schematicId,
-          dimmed: null !== XU && XU !== UU.schematicId,
-          failed: HU === UU.schematicId,
+      return (0, xC.jsx)(xC.Fragment, {
+        children: FC.map((CC => (0, xC.jsx)(uC, {
+          game: CC,
+          opening: cC === CC.schematicId,
+          dimmed: null !== cC && cC !== CC.schematicId,
+          failed: yC === CC.schematicId,
           onOpen: () => {
-            vU(UU.schematicId)
+            pC(CC.schematicId)
           }
-        }, UU.schematicId)))
+        }, CC.schematicId)))
       })
     }
-    const LU = (0, EU.memo)((function(UU) {
-      var pU;
+    const dC = (0, IC.memo)((function(CC) {
+      var FC;
       let {
-        player: aU,
-        games: EU
-      } = UU;
+        player: zC,
+        games: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, XU.J)(), HU = "fulfilled" === aU.status ? aU.value : null, sU = "fulfilled" === EU.status ? EU.value : [], hU = null === HU && 0 === sU.length, DU = "rejected" === aU.status && "rejected" === EU.status, vU = [hU && !DU ? (AU = "rejected" === aU.status, nU = "rejected" === EU.status, AU ? "creatorMonetise:findNoGames" : nU ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === aU.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === EU.status ? "creatorMonetise:findGamesFailed" : null];
-      var AU, nU;
-      return (0, ZU.jsxs)(ZU.Fragment, {
-        children: [!hU && (0, ZU.jsxs)("ul", {
+        t: wC
+      } = (0, cC.D)(), yC = "fulfilled" === zC.status ? zC.value : null, kC = "fulfilled" === IC.status ? IC.value : [], GC = null === yC && 0 === kC.length, vC = "rejected" === zC.status && "rejected" === IC.status, pC = [GC && !vC ? (nC = "rejected" === zC.status, MC = "rejected" === IC.status, nC ? "creatorMonetise:findNoGames" : MC ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === zC.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === IC.status ? "creatorMonetise:findGamesFailed" : null];
+      var nC, MC;
+      return (0, xC.jsxs)(xC.Fragment, {
+        children: [!GC && (0, xC.jsxs)("ul", {
           className: "StudioMonetiseGames",
-          children: [null !== HU && (0, ZU.jsx)("li", {
-            children: (0, ZU.jsxs)(qU.LinkPreserveSearch, {
+          children: [null !== yC && (0, xC.jsx)("li", {
+            children: (0, xC.jsxs)(VC.LinkPreserveSearch, {
               className: "StudioMonetiseGame",
-              to: (0, bU.d)(HU.dbId, !0),
-              children: [(0, ZU.jsxs)("span", {
+              to: (0, JC.b)(yC.dbId, !0),
+              children: [(0, xC.jsxs)("span", {
                 className: "StudioMonetiseGameText",
-                children: [(0, ZU.jsx)("span", {
+                children: [(0, xC.jsx)("span", {
                   className: "StudioMonetiseGameTitle",
-                  children: null !== (pU = HU.name) && void 0 !== pU ? pU : HU.dbId
-                }), (0, ZU.jsx)("span", {
+                  children: null !== (FC = yC.name) && void 0 !== FC ? FC : yC.dbId
+                }), (0, xC.jsx)("span", {
                   className: "StudioMonetiseGameCounts",
-                  children: cU("creatorMonetise:findPlayer")
+                  children: wC("creatorMonetise:findPlayer")
                 })]
-              }), (0, ZU.jsx)(dU.d, {
+              }), (0, xC.jsx)(gC.d, {
                 name: "arrow-right"
               })]
             })
-          }), (0, ZU.jsx)(NU, {
-            games: sU
+          }), (0, xC.jsx)(qC, {
+            games: kC
           })]
-        }), vU.map((UU => null !== UU && (0, ZU.jsx)("div", {
+        }), pC.map((CC => null !== CC && (0, xC.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: cU(UU)
-        }, UU)))]
+          children: wC(CC)
+        }, CC)))]
       })
     }));
 
-    function GU() {
-      var UU, pU;
+    function hC() {
+      var CC, FC;
       const {
-        t: aU
-      } = (0, XU.J)(), {
-        userContext: cU
-      } = (0, DU.d)(), [HU, hU] = (0, WU.l)(), vU = null !== (UU = null === (pU = HU.get(zU)) || void 0 === pU ? void 0 : pU.trim()) && void 0 !== UU ? UU : "", [AU, nU] = (0, EU.useState)(vU), [MU, KU] = (0, EU.useState)(!1), [VU, bU] = (0, EU.useState)(null), CU = (0, EU.useRef)(0), rU = (0, EU.useRef)(null), TU = (0, EU.useRef)(null), fU = UU => {
-        const pU = ++CU.current;
-        KU(!0), uU(cU, UU).then((UU => {
-          pU === CU.current && (bU({
-            ...UU,
-            search: pU
-          }), KU(!1))
+        t: zC
+      } = (0, cC.D)(), {
+        userContext: wC
+      } = (0, vC.d)(), [yC, GC] = (0, WC.k)(), pC = null !== (CC = null === (FC = yC.get(EC)) || void 0 === FC ? void 0 : FC.trim()) && void 0 !== CC ? CC : "", [nC, MC] = (0, IC.useState)(pC), [NC, iC] = (0, IC.useState)(!1), [tC, JC] = (0, IC.useState)(null), fC = (0, IC.useRef)(0), UC = (0, IC.useRef)(null), SC = (0, IC.useRef)(null), PC = CC => {
+        const FC = ++fC.current;
+        iC(!0), DC(wC, CC).then((CC => {
+          FC === fC.current && (JC({
+            ...CC,
+            search: FC
+          }), iC(!1))
         }))
-      }, qU = () => {
-        const UU = AU.trim();
-        UU !== vU ? hU((pU => {
-          (0, WU.h)(pU, zU, "" === UU ? null : UU)
-        })) : "" === UU || MU || fU(UU)
+      }, VC = () => {
+        const CC = nC.trim();
+        CC !== pC ? GC((FC => {
+          (0, WC.f)(FC, EC, "" === CC ? null : CC)
+        })) : "" === CC || NC || PC(CC)
       };
-      return (0, EU.useEffect)((() => {
-        nU(vU), null !== rU.current && (rU.current.value = vU), "" === vU ? (CU.current++, bU(null), KU(!1)) : fU(vU)
-      }), [vU]), (0, PU.d)(TU, MU), (0, ZU.jsxs)(RU.e, {
+      return (0, IC.useEffect)((() => {
+        MC(pC), null !== UC.current && (UC.current.value = pC), "" === pC ? (fC.current++, JC(null), iC(!1)) : PC(pC)
+      }), [pC]), (0, OC.b)(SC, NC), (0, xC.jsxs)(HC.d, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseCreatorFinder",
-        children: [(0, ZU.jsxs)("h2", {
+        children: [(0, xC.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, ZU.jsx)(dU.d, {
+          children: [(0, xC.jsx)(gC.d, {
             name: "magnifying-glass"
-          }), aU("creatorMonetise:findTitle")]
-        }), (0, ZU.jsxs)("div", {
+          }), zC("creatorMonetise:findTitle")]
+        }), (0, xC.jsxs)("div", {
           className: "StudioMonetiseCreatorFinderSearch",
-          children: [(0, ZU.jsx)(FU.e, {
-            domRef: rU,
-            defaultValue: vU,
-            placeholderText: aU("creatorMonetise:findPlaceholder"),
-            ariaLabel: aU("creatorMonetise:findPlaceholder"),
-            onValueChange: nU,
-            onEnter: qU,
+          children: [(0, xC.jsx)(RC.e, {
+            domRef: UC,
+            defaultValue: pC,
+            placeholderText: zC("creatorMonetise:findPlaceholder"),
+            ariaLabel: zC("creatorMonetise:findPlaceholder"),
+            onValueChange: MC,
+            onEnter: VC,
             enterKeyHint: "search"
-          }), (0, ZU.jsx)(sU.c, {
-            disabled: "" === AU.trim() && "" === vU,
-            loading: MU,
-            onClick: qU,
-            children: aU("general:search")
+          }), (0, xC.jsx)(kC.h, {
+            disabled: "" === nC.trim() && "" === pC,
+            loading: NC,
+            onClick: VC,
+            children: zC("general:search")
           })]
-        }), null !== VU && (0, ZU.jsx)("div", {
-          ref: TU,
+        }), null !== tC && (0, xC.jsx)("div", {
+          ref: SC,
           className: "StudioMonetiseFound",
-          children: (0, ZU.jsx)(LU, {
-            player: VU.player,
-            games: VU.games
-          }, `${VU.search}|${MU}`)
+          children: (0, xC.jsx)(dC, {
+            player: tC.player,
+            games: tC.games
+          }, `${tC.search}|${NC}`)
         })]
       })
     }
-    var SU = aU(10562),
-      iU = aU(2097),
-      jU = aU(10568),
-      eU = aU(10553),
-      QU = aU(10785);
-    const tU = SU.l - 5;
+    var TC = zC(10637),
+      BC = zC(2099),
+      XC = zC(10642),
+      mC = zC(10631),
+      LC = zC(10862);
+    const lC = TC.p - 5;
 
-    function JU(UU) {
+    function eC(CC) {
       let {
-        canEdit: pU
-      } = UU;
+        canEdit: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)(), EU = (0, VU.p)(), cU = (0, ZU.jsxs)(ZU.Fragment, {
-        children: [aU("creatorMonetise:noGamesLink"), (0, ZU.jsx)(dU.d, {
+        t: zC
+      } = (0, cC.D)(), IC = (0, tC.m)(), wC = (0, xC.jsxs)(xC.Fragment, {
+        children: [zC("creatorMonetise:noGamesLink"), (0, xC.jsx)(gC.d, {
           name: "arrow-right"
         })]
       });
-      return (0, ZU.jsxs)(RU.e, {
+      return (0, xC.jsxs)(HC.d, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, ZU.jsx)(dU.d, {
+        children: [(0, xC.jsx)(gC.d, {
           name: "gamepad"
-        }), (0, ZU.jsx)("p", {
-          children: aU(pU ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), pU && EU && (0, ZU.jsx)("span", {
+        }), (0, xC.jsx)("p", {
+          children: zC(FC ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), FC && IC && (0, xC.jsx)("span", {
           className: "StudioMonetiseLink StudioMonetiseLinkOff StudioMonetiseNoGamesLink",
-          children: cU
-        }), pU && !EU && (0, ZU.jsx)(qU.LinkPreserveSearch, {
+          children: wC
+        }), FC && !IC && (0, xC.jsx)(VC.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: iU.A.myGames,
-          children: cU
+          to: BC.u.myGames,
+          children: wC
         })]
       })
     }
 
-    function yU(UU) {
+    function sC(CC) {
       let {
-        game: pU
-      } = UU;
+        game: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)(), EU = (0, VU.p)(), cU = pU.products.filter((UU => "membership" === UU.kind)).length, HU = pU.products.filter(SU.f).length, sU = pU.products.filter(QU.t).length;
-      return (0, ZU.jsx)("li", {
-        children: (0, ZU.jsxs)(qU.LinkPreserveSearch, {
+        t: zC
+      } = (0, cC.D)(), IC = (0, tC.m)(), wC = FC.products.filter((CC => "membership" === CC.kind)).length, yC = FC.products.filter(TC.k).length, kC = FC.products.filter(LC.u).length;
+      return (0, xC.jsx)("li", {
+        children: (0, xC.jsxs)(VC.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, bU.f)(pU.schematicId, EU),
-          children: [(0, ZU.jsxs)("span", {
+          to: (0, JC.f)(FC.schematicId, IC),
+          children: [(0, xC.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, ZU.jsx)("span", {
+            children: [(0, xC.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: pU.published ? pU.name : aU("creatorMonetise:gameDraft", {
-                name: pU.name
+              children: FC.published ? FC.name : zC("creatorMonetise:gameDraft", {
+                name: FC.name
               })
-            }), (0, ZU.jsxs)("span", {
+            }), (0, xC.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [aU("creatorMonetise:gameCounts", {
-                products: pU.products.length - cU,
-                memberships: cU
-              }), sU > 0 && (0, ZU.jsx)("span", {
+              children: [zC("creatorMonetise:gameCounts", {
+                products: FC.products.length - wC,
+                memberships: wC
+              }), kC > 0 && (0, xC.jsx)("span", {
                 className: "StudioMonetiseGameRejected",
-                children: aU("creatorMonetise:gameRejected", {
-                  count: sU
+                children: zC("creatorMonetise:gameRejected", {
+                  count: kC
                 })
-              }), HU > 0 && (0, ZU.jsx)("span", {
+              }), yC > 0 && (0, xC.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: aU("creatorMonetise:gameInReview", {
-                  count: HU
+                children: zC("creatorMonetise:gameInReview", {
+                  count: yC
                 })
               })]
             })]
-          }), (0, ZU.jsx)(dU.d, {
+          }), (0, xC.jsx)(gC.d, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function kU(UU) {
+    function jC(CC) {
       let {
-        owner: pU,
-        justAccepted: aU,
-        state: EU
-      } = UU;
+        owner: FC,
+        justAccepted: zC,
+        state: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, XU.J)(), sU = null === pU, hU = "loaded" === EU.status ? EU.data : null, DU = null === hU ? 0 : (0, eU.c)(hU);
-      return (0, ZU.jsxs)(ZU.Fragment, {
-        children: [aU && (0, ZU.jsxs)("div", {
+        t: wC
+      } = (0, cC.D)(), kC = null === FC, GC = "loaded" === IC.status ? IC.data : null, vC = null === GC ? 0 : (0, mC.b)(GC);
+      return (0, xC.jsxs)(xC.Fragment, {
+        children: [zC && (0, xC.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, ZU.jsx)(dU.d, {
+          children: [(0, xC.jsx)(gC.d, {
             name: "circle-check"
-          }), cU("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === pU || void 0 === pU ? void 0 : pU.tab) && (0, ZU.jsxs)("div", {
+          }), wC("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === FC || void 0 === FC ? void 0 : FC.tab) && (0, xC.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, ZU.jsx)(dU.d, {
+          children: [(0, xC.jsx)(gC.d, {
             name: "ban"
-          }), cU("creatorMonetise:offForCreator")]
-        }), "loading" === EU.status && (0, ZU.jsx)("div", {
+          }), wC("creatorMonetise:offForCreator")]
+        }), "loading" === IC.status && (0, xC.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, ZU.jsx)(HU.c, {})
-        }), "error" === EU.status && (0, ZU.jsx)("div", {
+          children: (0, xC.jsx)(yC.b, {})
+        }), "error" === IC.status && (0, xC.jsx)("div", {
           className: "StudioPageMessage",
-          children: cU("creatorMonetise:productsFailed")
-        }), null !== hU && 0 === hU.length && (0, ZU.jsx)(JU, {
-          canEdit: sU
-        }), null !== hU && hU.length > 0 && (0, ZU.jsxs)(RU.e, {
+          children: wC("creatorMonetise:productsFailed")
+        }), null !== GC && 0 === GC.length && (0, xC.jsx)(eC, {
+          canEdit: kC
+        }), null !== GC && GC.length > 0 && (0, xC.jsxs)(HC.d, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, ZU.jsxs)("h2", {
+          children: [(0, xC.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, ZU.jsx)(dU.d, {
+            children: [(0, xC.jsx)(gC.d, {
               name: "gamepad"
-            }), cU(sU ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), sU && DU >= tU && (0, ZU.jsxs)("div", {
+            }), wC(kC ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), kC && vC >= lC && (0, xC.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, ZU.jsx)(dU.d, {
+            children: [(0, xC.jsx)(gC.d, {
               name: "hourglass"
-            }), cU("creatorMonetise:reviewCap", {
-              ...jU.h,
-              count: DU
+            }), wC("creatorMonetise:reviewCap", {
+              ...XC.c,
+              count: vC
             })]
-          }), (0, ZU.jsx)("ul", {
+          }), (0, xC.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: hU.map((UU => (0, ZU.jsx)(yU, {
-              game: UU
-            }, UU.schematicId)))
+            children: GC.map((CC => (0, xC.jsx)(sC, {
+              game: CC
+            }, CC.schematicId)))
           })]
         })]
       })
     }
-    var oU = aU(8689),
-      gU = aU(10333),
-      mU = aU(10792);
+    var KC = zC(8731),
+      YC = zC(10368),
+      rC = zC(10865);
 
-    function wU(UU, pU) {
-      const aU = new Set(UU);
-      for (const EU of pU) aU.add(EU.product.schematicId);
-      return [...aU]
+    function AC(CC, FC) {
+      const zC = new Set(CC);
+      for (const IC of FC) zC.add(IC.product.schematicId);
+      return [...zC]
     }
 
-    function OU(UU) {
+    function oC(CC) {
       let {
-        items: pU,
-        games: aU
-      } = UU;
-      return aU.flatMap((UU => {
-        const aU = pU.filter((pU => pU.product.schematicId === UU));
-        return 0 === aU.length ? [] : [{
-          schematicId: UU,
-          items: aU
+        items: FC,
+        games: zC
+      } = CC;
+      return zC.flatMap((CC => {
+        const zC = FC.filter((FC => FC.product.schematicId === CC));
+        return 0 === zC.length ? [] : [{
+          schematicId: CC,
+          items: zC
         }]
       }))
     }
 
-    function Up(UU) {
-      var pU;
+    function CF(CC) {
+      var FC;
       let {
-        schematicId: aU,
-        items: EU
-      } = UU;
-      return null !== (pU = EU[0].gameName) && void 0 !== pU ? pU : aU
+        schematicId: zC,
+        items: IC
+      } = CC;
+      return null !== (FC = IC[0].gameName) && void 0 !== FC ? FC : zC
     }
 
-    function pp(UU) {
+    function FF(CC) {
       let {
-        items: pU,
-        gamesWithMore: aU,
-        cursor: EU
-      } = UU;
+        items: FC,
+        gamesWithMore: zC,
+        cursor: IC
+      } = CC;
       return {
-        games: OU({
-          items: pU,
-          games: wU([], pU)
-        }).map((UU => ({
-          ...UU,
-          more: aU.includes(UU.schematicId) ? {
+        games: oC({
+          items: FC,
+          games: AC([], FC)
+        }).map((CC => ({
+          ...CC,
+          more: zC.includes(CC.schematicId) ? {
             from: null
           } : null
         }))),
-        cursor: EU
+        cursor: IC
       }
     }
 
-    function ap(UU, pU, aU) {
-      if (UU.cursor !== pU) return UU;
+    function zF(CC, FC, zC) {
+      if (CC.cursor !== FC) return CC;
       const {
-        games: EU,
-        cursor: cU
-      } = pp(aU);
+        games: IC,
+        cursor: wC
+      } = FF(zC);
       return {
-        games: [...UU.games, ...EU],
-        cursor: cU
+        games: [...CC.games, ...IC],
+        cursor: wC
       }
     }
 
-    function Ep(UU, pU, aU, EU) {
-      const cU = UU.games.flatMap((UU => {
-        var cU;
-        if (UU.schematicId !== pU || (null === (cU = UU.more) || void 0 === cU ? void 0 : cU.from) !== aU) return [UU];
-        const XU = null === aU ? EU.items : [...UU.items, ...EU.items];
-        return 0 === XU.length ? [] : [{
-          schematicId: pU,
-          items: XU,
-          more: null === EU.cursor ? null : {
-            from: EU.cursor
+    function IF(CC, FC, zC, IC) {
+      const wC = CC.games.flatMap((CC => {
+        var wC;
+        if (CC.schematicId !== FC || (null === (wC = CC.more) || void 0 === wC ? void 0 : wC.from) !== zC) return [CC];
+        const cC = null === zC ? IC.items : [...CC.items, ...IC.items];
+        return 0 === cC.length ? [] : [{
+          schematicId: FC,
+          items: cC,
+          more: null === IC.cursor ? null : {
+            from: IC.cursor
           }
         }]
       }));
       return {
-        ...UU,
-        games: cU
+        ...CC,
+        games: wC
       }
     }
-    var cp = aU(10457),
-      Xp = aU(10801),
-      dp = aU(10828);
+    var wF = zC(10529),
+      cF = zC(10873),
+      gF = zC(10908);
 
-    function Hp() {}
-    const sp = (0, EU.memo)((function(UU) {
-      var pU, aU;
+    function yF() {}
+    const kF = (0, IC.memo)((function(CC) {
+      var FC, zC;
       let {
-        game: EU,
-        counts: cU,
-        players: HU,
-        assets: sU,
-        review: hU,
-        footer: DU
-      } = UU;
+        game: IC,
+        counts: wC,
+        players: yC,
+        assets: kC,
+        review: GC,
+        footer: vC
+      } = CC;
       const {
-        t: vU
-      } = (0, XU.J)(), {
-        schematicId: AU,
-        items: nU
-      } = EU, [{
-        product: MU,
-        ownerName: KU
-      }] = nU, VU = void 0 !== hU, CU = (null !== (pU = null === cU || void 0 === cU ? void 0 : cU.sold) && void 0 !== pU ? pU : 0) > 0 || nU.some((UU => "product" === UU.product.kind && null !== UU.product.live));
-      return (0, ZU.jsxs)("li", {
+        t: pC
+      } = (0, cC.D)(), {
+        schematicId: nC,
+        items: MC
+      } = IC, [{
+        product: NC,
+        ownerName: iC
+      }] = MC, tC = void 0 !== GC, fC = (null !== (FC = null === wC || void 0 === wC ? void 0 : wC.sold) && void 0 !== FC ? FC : 0) > 0 || MC.some((CC => "product" === CC.product.kind && null !== CC.product.live));
+      return (0, xC.jsxs)("li", {
         className: "StudioMonetiseProductGame",
-        children: [(0, ZU.jsxs)("div", {
+        children: [(0, xC.jsxs)("div", {
           className: "StudioMonetiseProductGameHead",
-          children: [(0, ZU.jsxs)(qU.LinkPreserveSearch, {
+          children: [(0, xC.jsxs)(VC.LinkPreserveSearch, {
             className: "StudioMonetiseLink StudioMonetiseArrowLink",
-            to: (0, bU.f)(AU),
-            children: [vU("creatorMonetise:queueOpen", {
-              game: Up(EU),
-              creator: null !== KU && void 0 !== KU ? KU : MU.ownerDbId
-            }), (0, ZU.jsx)(dU.d, {
+            to: (0, JC.f)(nC),
+            children: [pC("creatorMonetise:queueOpen", {
+              game: CF(IC),
+              creator: null !== iC && void 0 !== iC ? iC : NC.ownerDbId
+            }), (0, xC.jsx)(gC.d, {
               name: "arrow-right"
             })]
-          }), (0, ZU.jsxs)("div", {
+          }), (0, xC.jsxs)("div", {
             className: "StudioMonetiseProductGameSide",
-            children: [null !== HU && (0, ZU.jsx)(cp.d, {
-              ccu: HU
-            }), CU && (0, ZU.jsx)(dp.c, {
-              schematicId: AU,
-              name: Up(EU),
-              count: null !== (aU = null === cU || void 0 === cU ? void 0 : cU.sold) && void 0 !== aU ? aU : null
+            children: [null !== yC && (0, xC.jsx)(wF.b, {
+              ccu: yC
+            }), fC && (0, xC.jsx)(gF.e, {
+              schematicId: nC,
+              name: CF(IC),
+              count: null !== (zC = null === wC || void 0 === wC ? void 0 : wC.sold) && void 0 !== zC ? zC : null
             })]
           })]
-        }), (0, ZU.jsx)("ul", {
+        }), (0, xC.jsx)("ul", {
           className: "CreatorProductRows",
-          children: nU.map((UU => {
-            var pU, aU, EU;
-            const XU = null === cU || void 0 === cU ? void 0 : cU.bySku.find((pU => {
+          children: MC.map((CC => {
+            var FC, zC, IC;
+            const cC = null === wC || void 0 === wC ? void 0 : wC.bySku.find((FC => {
               let {
-                sku: aU
-              } = pU;
-              return aU === UU.product.sku
+                sku: zC
+              } = FC;
+              return zC === CC.product.sku
             }));
-            return (0, ZU.jsx)(Xp.b, {
-              product: UU.product,
-              count: null === cU ? null : null !== (pU = null === XU || void 0 === XU ? void 0 : XU.count) && void 0 !== pU ? pU : 0,
-              assets: sU,
-              isDeveloper: VU,
-              onProduct: null !== (aU = null === hU || void 0 === hU ? void 0 : hU.onProduct) && void 0 !== aU ? aU : Hp,
-              onDeleted: null !== (EU = null === hU || void 0 === hU ? void 0 : hU.onDeleted) && void 0 !== EU ? EU : Hp,
-              inReviewQueue: VU
-            }, UU.product.sku)
+            return (0, xC.jsx)(cF.e, {
+              product: CC.product,
+              count: null === wC ? null : null !== (FC = null === cC || void 0 === cC ? void 0 : cC.count) && void 0 !== FC ? FC : 0,
+              assets: kC,
+              isDeveloper: tC,
+              onProduct: null !== (zC = null === GC || void 0 === GC ? void 0 : GC.onProduct) && void 0 !== zC ? zC : yF,
+              onDeleted: null !== (IC = null === GC || void 0 === GC ? void 0 : GC.onDeleted) && void 0 !== IC ? IC : yF,
+              inReviewQueue: tC
+            }, CC.product.sku)
           }))
-        }), DU]
+        }), vC]
       })
     }));
 
-    function hp(UU) {
+    function GF(CC) {
       let {
-        icon: pU,
-        title: aU,
-        failed: EU,
-        empty: cU,
-        more: XU,
-        status: hU,
-        hasGames: DU,
-        loadingMore: vU,
-        onMore: AU,
-        children: nU
-      } = UU;
-      return (0, ZU.jsxs)(RU.e, {
+        icon: FC,
+        title: zC,
+        failed: IC,
+        empty: wC,
+        more: cC,
+        status: GC,
+        hasGames: vC,
+        loadingMore: pC,
+        onMore: nC,
+        children: MC
+      } = CC;
+      return (0, xC.jsxs)(HC.d, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseProductsByGame",
-        children: [(0, ZU.jsxs)("h2", {
+        children: [(0, xC.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, ZU.jsx)(dU.d, {
-            name: pU
-          }), aU]
-        }), "loading" === hU && (0, ZU.jsx)("div", {
+          children: [(0, xC.jsx)(gC.d, {
+            name: FC
+          }), zC]
+        }), "loading" === GC && (0, xC.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, ZU.jsx)(HU.c, {})
-        }), "error" === hU && (0, ZU.jsx)("div", {
+          children: (0, xC.jsx)(yC.b, {})
+        }), "error" === GC && (0, xC.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: EU
-        }), "loaded" === hU && !DU && null === AU && (0, ZU.jsx)("div", {
+          children: IC
+        }), "loaded" === GC && !vC && null === nC && (0, xC.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: cU
-        }), DU && (0, ZU.jsx)("ul", {
+          children: wC
+        }), vC && (0, xC.jsx)("ul", {
           className: "StudioMonetiseProductGames",
-          children: nU
-        }), null !== AU && (0, ZU.jsx)(sU.c, {
+          children: MC
+        }), null !== nC && (0, xC.jsx)(kC.h, {
           className: "StudioMonetiseProductsMore",
-          loading: vU,
-          onClick: AU,
-          children: XU
+          loading: pC,
+          onClick: nC,
+          children: cC
         })]
       })
     }
-    var Dp = aU(1897);
+    var vF = zC(1874);
 
-    function vp(UU) {
-      const [pU, aU] = (0, EU.useState)(!1);
-      return [pU, (0, EU.useCallback)((pU => {
-        aU(!0), pU.catch((pU => {
-          console.error(`Failed to load more: ${UU}`, pU), Dp.NotificationProvider.showAlertPopup({
-            title: UU
+    function pF(CC) {
+      const [FC, zC] = (0, IC.useState)(!1);
+      return [FC, (0, IC.useCallback)((FC => {
+        zC(!0), FC.catch((FC => {
+          console.error(`Failed to load more: ${CC}`, FC), vF.NotificationProvider.showAlertPopup({
+            title: CC
           })
         })).finally((() => {
-          aU(!1)
+          zC(!1)
         }))
-      }), [UU])]
+      }), [CC])]
     }
-    const Ap = 1500;
+    const nF = 1500;
 
-    function np(UU) {
+    function MF(CC) {
       const {
-        userContext: pU,
-        isUserContextUpdating: aU
-      } = (0, DU.d)(), [cU, XU] = (0, EU.useState)(0), [dU, HU] = (0, EU.useState)(0);
-      (0, EU.useEffect)((() => {
-        const UU = setTimeout((() => {
-          HU(cU)
-        }), Ap);
+        userContext: FC,
+        isUserContextUpdating: zC
+      } = (0, vC.d)(), [wC, cC] = (0, IC.useState)(0), [gC, yC] = (0, IC.useState)(0);
+      (0, IC.useEffect)((() => {
+        const CC = setTimeout((() => {
+          yC(wC)
+        }), nF);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(CC)
         }
-      }), [cU]);
-      const [sU, hU] = (0, gU.h)((async () => pp(await (0, KU.u)(pU, null))), [pU, dU], UU && !aU, "Failed to load creator products on sale", {
+      }), [wC]);
+      const [kC, GC] = (0, YC.h)((async () => FF(await (0, iC.q)(FC, null))), [FC, gC], CC && !zC, "Failed to load creator products on sale", {
         keepOnReload: () => !0,
         keepOnFailedReload: !0
-      }), vU = (0, EU.useCallback)((async UU => {
-        const aU = await (0, KU.u)(pU, UU);
-        hU((pU => ap(pU, UU, aU)))
-      }), [pU, hU]), AU = (0, EU.useCallback)((async (UU, aU) => {
-        const EU = await (0, KU.u)(pU, aU, UU);
-        hU((pU => Ep(pU, UU, aU, EU)))
-      }), [pU, hU]), nU = (0, EU.useCallback)((() => {
-        XU((UU => UU + 1))
+      }), pC = (0, IC.useCallback)((async CC => {
+        const zC = await (0, iC.q)(FC, CC);
+        GC((FC => zF(FC, CC, zC)))
+      }), [FC, GC]), nC = (0, IC.useCallback)((async (CC, zC) => {
+        const IC = await (0, iC.q)(FC, zC, CC);
+        GC((FC => IF(FC, CC, zC, IC)))
+      }), [FC, GC]), MC = (0, IC.useCallback)((() => {
+        cC((CC => CC + 1))
       }), []);
-      return (0, EU.useMemo)((() => ({
-        state: sU,
-        loadMoreGames: vU,
-        loadMoreOfGame: AU,
-        onReviewed: nU
-      })), [sU, vU, AU, nU])
+      return (0, IC.useMemo)((() => ({
+        state: kC,
+        loadMoreGames: pC,
+        loadMoreOfGame: nC,
+        onReviewed: MC
+      })), [kC, pC, nC, MC])
     }
-    const Mp = (0, EU.memo)((function(UU) {
+    const NF = (0, IC.memo)((function(CC) {
         let {
-          game: pU,
-          counts: aU,
-          players: EU,
-          assets: cU,
-          loadMoreOfGame: dU
-        } = UU;
+          game: FC,
+          counts: zC,
+          players: IC,
+          assets: wC,
+          loadMoreOfGame: gC
+        } = CC;
         const {
-          t: HU
-        } = (0, XU.J)(), [hU, DU] = vp("creatorMonetise:onSaleFailed"), {
-          schematicId: vU,
-          more: AU
-        } = pU;
-        return (0, ZU.jsx)(sp, {
-          game: pU,
-          counts: aU,
-          players: EU,
-          assets: cU,
-          footer: null !== AU && (0, ZU.jsx)(sU.c, {
+          t: yC
+        } = (0, cC.D)(), [GC, vC] = pF("creatorMonetise:onSaleFailed"), {
+          schematicId: pC,
+          more: nC
+        } = FC;
+        return (0, xC.jsx)(kF, {
+          game: FC,
+          counts: zC,
+          players: IC,
+          assets: wC,
+          footer: null !== nC && (0, xC.jsx)(kC.h, {
             className: "StudioMonetiseProductsMore",
-            loading: hU,
+            loading: GC,
             onClick: () => {
-              DU(dU(vU, AU.from))
+              vC(gC(pC, nC.from))
             },
-            children: HU("creatorMonetise:onSaleMoreOfGame", {
-              game: Up(pU)
+            children: yC("creatorMonetise:onSaleMoreOfGame", {
+              game: CF(FC)
             })
           })
         })
       })),
-      Kp = (0, EU.memo)((function(UU) {
+      iF = (0, IC.memo)((function(CC) {
         let {
           load: {
-            state: pU,
-            loadMoreGames: aU,
-            loadMoreOfGame: EU
+            state: FC,
+            loadMoreGames: zC,
+            loadMoreOfGame: IC
           }
-        } = UU;
+        } = CC;
         const {
-          t: cU
-        } = (0, XU.J)(), dU = (0, oU.c)(), [HU, sU] = vp("creatorMonetise:onSaleFailed"), hU = "loaded" === pU.status ? pU.data.games : [], DU = "loaded" === pU.status ? pU.data.cursor : null, vU = (0, mU.f)(hU);
-        return (0, ZU.jsx)(hp, {
+          t: wC
+        } = (0, cC.D)(), gC = (0, KC.d)(), [yC, kC] = pF("creatorMonetise:onSaleFailed"), GC = "loaded" === FC.status ? FC.data.games : [], vC = "loaded" === FC.status ? FC.data.cursor : null, pC = (0, rC.h)(GC);
+        return (0, xC.jsx)(GF, {
           icon: "store",
-          title: cU("creatorMonetise:onSaleTitle"),
-          failed: cU("creatorMonetise:onSaleFailed"),
-          empty: cU("creatorMonetise:onSaleEmpty"),
-          more: cU("creatorMonetise:onSaleMoreGames"),
-          status: pU.status,
-          hasGames: hU.length > 0,
-          loadingMore: HU,
-          onMore: null === DU ? null : () => {
-            sU(aU(DU))
+          title: wC("creatorMonetise:onSaleTitle"),
+          failed: wC("creatorMonetise:onSaleFailed"),
+          empty: wC("creatorMonetise:onSaleEmpty"),
+          more: wC("creatorMonetise:onSaleMoreGames"),
+          status: FC.status,
+          hasGames: GC.length > 0,
+          loadingMore: yC,
+          onMore: null === vC ? null : () => {
+            kC(zC(vC))
           },
-          children: hU.map((UU => (0, ZU.jsx)(Mp, {
-            game: UU,
-            ...vU(UU.schematicId),
-            assets: dU,
-            loadMoreOfGame: EU
-          }, UU.schematicId)))
+          children: GC.map((CC => (0, xC.jsx)(NF, {
+            game: CC,
+            ...pC(CC.schematicId),
+            assets: gC,
+            loadMoreOfGame: IC
+          }, CC.schematicId)))
         })
       }));
-    var Vp = aU(1423),
-      bp = aU.n(Vp),
-      Cp = aU(1428),
-      rp = aU(3125),
-      Tp = aU(5038),
-      fp = aU(4129);
-    const Wp = [{
+    var tF = zC(1420),
+      JF = zC.n(tF),
+      fF = zC(1426),
+      UF = zC(3131),
+      SF = zC(5043),
+      PF = zC(4117);
+    const WF = [{
       id: "Products",
-      icon: (0, ZU.jsx)("img", {
-        src: fp.d[0],
+      icon: (0, xC.jsx)("img", {
+        src: PF.d[0],
         alt: "",
         draggable: !1
       }),
@@ -700,175 +700,175 @@ export const modules = {
       bodyKey: "creatorMonetise:productsBody"
     }, {
       id: "Memberships",
-      icon: (0, ZU.jsx)(Tp.f, {}),
+      icon: (0, xC.jsx)(SF.e, {}),
       titleKey: "creatorMonetise:membershipsTitle",
       bodyKey: "creatorMonetise:membershipsBody"
     }];
 
-    function qp() {
+    function VF() {
       const {
-        t: UU
-      } = (0, XU.J)(), {
-        userContext: pU
-      } = (0, DU.d)(), aU = (0, VU.p)(), EU = pU.isLoggedIn();
-      return (0, ZU.jsx)(sU.V, {
+        t: CC
+      } = (0, cC.D)(), {
+        userContext: FC
+      } = (0, vC.d)(), zC = (0, tC.m)(), IC = FC.isLoggedIn();
+      return (0, xC.jsx)(kC.bb, {
         className: "StudioMonetiseFix",
-        disabled: aU,
-        onClick: aU ? void 0 : () => {
-          EU ? Cp.d.openAccountSettings() : (0, rp.d)({
+        disabled: zC,
+        onClick: zC ? void 0 : () => {
+          IC ? fF.f.openAccountSettings() : (0, UF.h)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: UU(EU ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: CC(IC ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function lp() {
+    function aF() {
       const {
-        t: UU
-      } = (0, XU.J)(), pU = (0, VU.p)();
-      return (0, ZU.jsx)(sU.V, {
+        t: CC
+      } = (0, cC.D)(), FC = (0, tC.m)();
+      return (0, xC.jsx)(kC.bb, {
         className: "StudioMonetiseFix",
-        disabled: pU,
-        href: iU.A.myGames,
+        disabled: FC,
+        href: BC.u.myGames,
         onClick: () => {
-          (0, qU.navigatePreserveSearch)(iU.A.myGames)
+          (0, VC.navigatePreserveSearch)(BC.u.myGames)
         },
-        children: UU("studio:myGames")
+        children: CC("studio:myGames")
       })
     }
 
-    function Rp(UU) {
+    function HF(CC) {
       let {
-        status: pU,
-        isOwn: aU
-      } = UU;
+        status: FC,
+        isOwn: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, XU.J)();
-      return (0, ZU.jsx)("ul", {
+        t: IC
+      } = (0, cC.D)();
+      return (0, xC.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: MU.i.map((UU => {
-          const cU = pU.requirements[UU];
-          return (0, ZU.jsxs)(RU.e, {
+        children: NC.f.map((CC => {
+          const wC = FC.requirements[CC];
+          return (0, xC.jsxs)(HC.d, {
             level: 2,
             surface: "card",
             as: "li",
-            className: bp()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: cU
+            className: JF()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: wC
             }),
-            children: [(0, ZU.jsx)("span", {
+            children: [(0, xC.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, ZU.jsx)(dU.d, {
-                name: cU ? "check" : "xmark"
+              children: (0, xC.jsx)(gC.d, {
+                name: wC ? "check" : "xmark"
               })
-            }), (0, ZU.jsxs)("div", {
+            }), (0, xC.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, ZU.jsx)("div", {
+              children: [(0, xC.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: EU(`creatorMonetise:${UU}`)
-              }), !cU && (0, ZU.jsx)("div", {
+                children: IC(`creatorMonetise:${CC}`)
+              }), !wC && (0, xC.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: EU(`creatorMonetise:${UU}How`)
+                children: IC(`creatorMonetise:${CC}How`)
               })]
-            }), !cU && aU && "accountLogin" === UU && (0, ZU.jsx)(qp, {}), !cU && aU && "creatorRank" === UU && (0, ZU.jsx)(lp, {})]
-          }, UU)
+            }), !wC && zC && "accountLogin" === CC && (0, xC.jsx)(VF, {}), !wC && zC && "creatorRank" === CC && (0, xC.jsx)(aF, {})]
+          }, CC)
         }))
       })
     }
 
-    function Fp(UU) {
-      return 0 === UU ? null : 1 === UU ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+    function RF(CC) {
+      return 0 === CC ? null : 1 === CC ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
     }
 
-    function Pp(UU) {
+    function OF(CC) {
       let {
-        status: pU,
-        isOwn: aU,
-        onAccepted: cU
-      } = UU;
+        status: FC,
+        isOwn: zC,
+        onAccepted: wC
+      } = CC;
       const {
-        t: HU
-      } = (0, XU.J)(), [hU, DU] = (0, EU.useState)(!1), vU = null !== pU.agreement, nU = (0, VU.p)(), {
-        unmetCount: KU,
-        canAccept: bU
-      } = (0, MU.u)(pU, aU && !nU), CU = Fp(KU);
-      return (0, ZU.jsxs)(ZU.Fragment, {
-        children: [(0, ZU.jsxs)(RU.e, {
+        t: yC
+      } = (0, cC.D)(), [GC, vC] = (0, IC.useState)(!1), pC = null !== FC.agreement, MC = (0, tC.m)(), {
+        unmetCount: iC,
+        canAccept: JC
+      } = (0, NC.s)(FC, zC && !MC), fC = RF(iC);
+      return (0, xC.jsxs)(xC.Fragment, {
+        children: [(0, xC.jsxs)(HC.d, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, ZU.jsx)(sU.G, {}), (0, ZU.jsxs)("header", {
+          children: [(0, xC.jsx)(kC.R, {}), (0, xC.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, ZU.jsx)("span", {
+            children: [(0, xC.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, ZU.jsx)(dU.d, {
+              children: (0, xC.jsx)(gC.d, {
                 name: "sparkle"
               })
-            }), (0, ZU.jsx)("h1", {
+            }), (0, xC.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: aU ? HU("creatorMonetise:onboardingTitle") : (0, MU.q)(HU, pU)
+              children: zC ? yC("creatorMonetise:onboardingTitle") : (0, NC.m)(yC, FC)
             })]
-          }), (0, ZU.jsx)("ul", {
+          }), (0, xC.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: Wp.map((UU => {
+            children: WF.map((CC => {
               let {
-                id: pU,
-                icon: aU,
-                titleKey: EU,
-                bodyKey: cU
-              } = UU;
-              return (0, ZU.jsxs)(RU.e, {
+                id: FC,
+                icon: zC,
+                titleKey: IC,
+                bodyKey: wC
+              } = CC;
+              return (0, xC.jsxs)(HC.d, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, ZU.jsx)("span", {
+                children: [(0, xC.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: aU
-                }), (0, ZU.jsx)("h2", {
+                  children: zC
+                }), (0, xC.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: HU(EU)
-                }), (0, ZU.jsx)("p", {
+                  children: yC(IC)
+                }), (0, xC.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: HU(cU)
+                  children: yC(wC)
                 })]
-              }, pU)
+              }, FC)
             }))
-          }), aU && vU && (0, ZU.jsx)("p", {
+          }), zC && pC && (0, xC.jsx)("p", {
             className: "StudioMonetiseReaccept",
-            children: HU("creatorMonetise:reacceptLine")
-          }), !vU && (KU > 0 || !aU) && (0, ZU.jsx)(Rp, {
-            status: pU,
-            isOwn: aU
-          }), aU && (0, ZU.jsx)("div", {
+            children: yC("creatorMonetise:reacceptLine")
+          }), !pC && (iC > 0 || !zC) && (0, xC.jsx)(HF, {
+            status: FC,
+            isOwn: zC
+          }), zC && (0, xC.jsx)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: (0, ZU.jsxs)(sU.j, {
+            children: (0, xC.jsxs)(kC.q, {
               className: "StudioMonetiseAccept",
-              disabled: !bU,
-              onClick: nU ? void 0 : () => {
-                DU(!0)
+              disabled: !JC,
+              onClick: MC ? void 0 : () => {
+                vC(!0)
               },
-              children: [(0, ZU.jsx)(dU.d, {
-                name: 0 === KU ? MU.r.icon : "lock"
-              }), HU(null !== CU && void 0 !== CU ? CU : MU.r.labelKey)]
+              children: [(0, xC.jsx)(gC.d, {
+                name: 0 === iC ? NC.o.icon : "lock"
+              }), yC(null !== fC && void 0 !== fC ? fC : NC.o.labelKey)]
             })
           })]
-        }), hU && (0, ZU.jsx)(AU.b, {
+        }), GC && (0, xC.jsx)(nC.b, {
           close: () => {
-            DU(!1)
+            vC(!1)
           },
           mode: {
             kind: "accept",
-            onAccepted: cU
+            onAccepted: wC
           }
         })]
       })
     }
-    var Ip = aU(1901),
-      Zp = aU(8824);
-    const xp = [{
+    var bF = zC(1880),
+      xF = zC(8875);
+    const ZF = [{
       icon: "store",
       key: "creatorPayout:helpStores"
     }, {
@@ -882,66 +882,66 @@ export const modules = {
       key: "creatorPayout:helpTeam"
     }];
 
-    function zp() {
+    function EF() {
       const {
-        t: UU
-      } = (0, XU.J)(), [pU, aU] = (0, EU.useState)(!1), cU = () => {
-        aU(!1)
+        t: CC
+      } = (0, cC.D)(), [FC, zC] = (0, IC.useState)(!1), wC = () => {
+        zC(!1)
       };
-      return (0, ZU.jsxs)(ZU.Fragment, {
-        children: [(0, ZU.jsx)("button", {
+      return (0, xC.jsxs)(xC.Fragment, {
+        children: [(0, xC.jsx)("button", {
           type: "button",
           className: "CreatorPayoutHelpButton",
-          "aria-label": UU("creatorPayout:help"),
+          "aria-label": CC("creatorPayout:help"),
           onClick: () => {
-            aU(!0)
+            zC(!0)
           },
-          children: (0, ZU.jsx)(dU.d, {
+          children: (0, xC.jsx)(gC.d, {
             name: "circle-question"
           })
-        }), pU && (0, ZU.jsx)(Ip.g, {
-          close: cU,
+        }), FC && (0, xC.jsx)(bF.f, {
+          close: wC,
           exitButton: !0,
           tone: "neutral",
           title: "creatorPayout:helpTitle",
           className: "CreatorPayoutHelpPopup",
           confirm: {
             text: "creatorPayout:gotIt",
-            onClick: cU
+            onClick: wC
           },
-          children: (0, ZU.jsxs)(Zp.d, {
+          children: (0, xC.jsxs)(xF.c, {
             className: "CreatorPayoutHelpBody",
-            children: [(0, ZU.jsx)("p", {
-              children: UU("creatorPayout:helpIntro")
-            }), (0, ZU.jsx)("ul", {
-              children: xp.map((pU => {
+            children: [(0, xC.jsx)("p", {
+              children: CC("creatorPayout:helpIntro")
+            }), (0, xC.jsx)("ul", {
+              children: ZF.map((FC => {
                 let {
-                  icon: aU,
-                  key: EU
-                } = pU;
-                return (0, ZU.jsxs)("li", {
-                  children: [(0, ZU.jsx)(dU.d, {
-                    name: aU
-                  }), UU(EU)]
-                }, EU)
+                  icon: zC,
+                  key: IC
+                } = FC;
+                return (0, xC.jsxs)("li", {
+                  children: [(0, xC.jsx)(gC.d, {
+                    name: zC
+                  }), CC(IC)]
+                }, IC)
               }))
-            }), (0, ZU.jsx)("p", {
+            }), (0, xC.jsx)("p", {
               className: "CreatorPayoutHelpYours",
-              children: UU("creatorPayout:helpYours")
-            }), (0, ZU.jsx)("p", {
+              children: CC("creatorPayout:helpYours")
+            }), (0, xC.jsx)("p", {
               className: "CreatorPayoutHelpSmall",
-              children: UU("creatorPayout:helpDiscounts")
+              children: CC("creatorPayout:helpDiscounts")
             })]
           })
         })]
       })
     }
-    var Bp = aU(7997);
-    const Yp = 110.01100110011001,
-      Np = Yp / .23,
-      Lp = 5.99;
-    const Gp = [50, 100, 150, 250, 500, 750, 1e3],
-      Sp = [{
+    var QF = zC(8003);
+    const DF = 110.01100110011001,
+      uF = DF / .23,
+      qF = 5.99;
+    const dF = [50, 100, 150, 250, 500, 750, 1e3],
+      hF = [{
         fromUsd: 1e3,
         stepUsd: 250
       }, {
@@ -949,232 +949,232 @@ export const modules = {
         stepUsd: 1e3
       }];
 
-    function ip(UU) {
-      const pU = Gp.find((pU => pU > UU));
-      if (void 0 !== pU) return pU;
+    function TF(CC) {
+      const FC = dF.find((FC => FC > CC));
+      if (void 0 !== FC) return FC;
       const {
-        fromUsd: aU,
-        stepUsd: EU
-      } = Sp.reduce(((pU, aU) => aU.fromUsd <= UU ? aU : pU));
-      return aU + (Math.floor((UU - aU) / EU) + 1) * EU
+        fromUsd: zC,
+        stepUsd: IC
+      } = hF.reduce(((FC, zC) => zC.fromUsd <= CC ? zC : FC));
+      return zC + (Math.floor((CC - zC) / IC) + 1) * IC
     }
 
-    function jp(UU) {
-      return Math.round(UU * Np)
+    function BF(CC) {
+      return Math.round(CC * uF)
     }
 
-    function ep(UU) {
-      const pU = [];
-      for (let aU = ip(0);; aU = ip(aU)) {
-        const EU = jp(aU),
-          cU = UU >= EU;
-        if (pU.push({
-            payoutUsd: aU,
-            barSuperGems: EU,
-            reached: cU
-          }), !cU) return pU
+    function XF(CC) {
+      const FC = [];
+      for (let zC = TF(0);; zC = TF(zC)) {
+        const IC = BF(zC),
+          wC = CC >= IC;
+        if (FC.push({
+            payoutUsd: zC,
+            barSuperGems: IC,
+            reached: wC
+          }), !wC) return FC
       }
     }
-    var Qp = aU(2708),
-      tp = aU(10837);
-    const Jp = {
+    var mF = zC(2707),
+      LF = zC(10923);
+    const lF = {
       superGems: 0,
       memberCoreDays: 0,
       barPosition: 0,
       rolledOver: 0,
       periodStart: null,
-      milestones: ep(0),
+      milestones: XF(0),
       transactions: []
     };
 
-    function yp(UU, pU) {
+    function eF(CC, FC) {
       let {
-        visible: aU,
-        fading: EU
-      } = pU;
+        visible: zC,
+        fading: IC
+      } = FC;
       const {
-        milestones: cU,
-        rolledOver: XU,
-        barPosition: dU
-      } = UU, HU = cU.length - 1, sU = Math.max(0, HU - (aU - 1)), hU = 0 === sU ? 0 : cU[sU - 1].payoutUsd, DU = 0 === sU ? 0 : cU[sU - 1].barSuperGems, vU = aU + EU, AU = [];
-      for (let qU = sU, lU = hU; AU.length < vU; qU++) {
-        var nU, MU;
-        const UU = qU < cU.length ? cU[qU] : null;
-        lU = null !== (nU = null === UU || void 0 === UU ? void 0 : UU.payoutUsd) && void 0 !== nU ? nU : ip(lU);
-        const pU = qU < HU ? "reached" : qU === HU ? "next" : "ahead",
-          EU = Math.max(0, AU.length + 1 - aU);
-        AU.push({
-          usd: lU,
-          barSuperGems: null !== (MU = null === UU || void 0 === UU ? void 0 : UU.barSuperGems) && void 0 !== MU ? MU : jp(lU),
-          state: pU,
-          distance: EU
+        milestones: wC,
+        rolledOver: cC,
+        barPosition: gC
+      } = CC, yC = wC.length - 1, kC = Math.max(0, yC - (zC - 1)), GC = 0 === kC ? 0 : wC[kC - 1].payoutUsd, vC = 0 === kC ? 0 : wC[kC - 1].barSuperGems, pC = zC + IC, nC = [];
+      for (let VC = kC, aC = GC; nC.length < pC; VC++) {
+        var MC, NC;
+        const CC = VC < wC.length ? wC[VC] : null;
+        aC = null !== (MC = null === CC || void 0 === CC ? void 0 : CC.payoutUsd) && void 0 !== MC ? MC : TF(aC);
+        const FC = VC < yC ? "reached" : VC === yC ? "next" : "ahead",
+          IC = Math.max(0, nC.length + 1 - zC);
+        nC.push({
+          usd: aC,
+          barSuperGems: null !== (NC = null === CC || void 0 === CC ? void 0 : CC.barSuperGems) && void 0 !== NC ? NC : BF(aC),
+          state: FC,
+          distance: IC
         })
       }
-      const KU = UU => {
-          let pU = DU;
-          for (const [aU, EU] of AU.entries()) {
-            if (UU < EU.barSuperGems) return (0, Qp.e)((aU + (UU - pU) / (EU.barSuperGems - pU)) / vU, 0, 1);
-            pU = EU.barSuperGems
+      const iC = CC => {
+          let FC = vC;
+          for (const [zC, IC] of nC.entries()) {
+            if (CC < IC.barSuperGems) return (0, mF.c)((zC + (CC - FC) / (IC.barSuperGems - FC)) / pC, 0, 1);
+            FC = IC.barSuperGems
           }
           return 1
         },
-        VU = KU(dU),
-        bU = Math.min(VU, KU(XU)),
-        CU = Math.max(0, UU.superGems),
-        rU = (TU = UU.memberCoreDays, Math.round(TU * Lp * Yp / 7));
-      var TU;
-      const fU = CU + rU === 0 ? 0 : rU / (CU + rU),
-        WU = VU - bU;
+        tC = iC(gC),
+        JC = Math.min(tC, iC(cC)),
+        fC = Math.max(0, CC.superGems),
+        UC = (SC = CC.memberCoreDays, Math.round(SC * qF * DF / 7));
+      var SC;
+      const PC = fC + UC === 0 ? 0 : UC / (fC + UC),
+        WC = tC - JC;
       return {
-        startUsd: hU,
-        milestones: AU,
-        fadeFrom: aU / vU,
-        filled: VU,
+        startUsd: GC,
+        milestones: nC,
+        fadeFrom: zC / pC,
+        filled: tC,
         fill: {
-          rolledOver: bU,
-          superGems: WU * (1 - fU),
-          memberCores: WU * fU
+          rolledOver: JC,
+          superGems: WC * (1 - PC),
+          memberCores: WC * PC
         },
-        unlockedUsd: 0 === HU ? 0 : cU[HU - 1].payoutUsd,
-        nextUsd: cU[HU].payoutUsd
+        unlockedUsd: 0 === yC ? 0 : wC[yC - 1].payoutUsd,
+        nextUsd: wC[yC].payoutUsd
       }
     }
 
-    function kp(UU) {
-      return UU < 1e4 ? UU.toLocaleString() : (0, tp.e)(UU)
+    function sF(CC) {
+      return CC < 1e4 ? CC.toLocaleString() : (0, LF.b)(CC)
     }
 
-    function op(UU) {
-      return null !== UU.priceSuperGems && UU.barSuperGems < UU.priceSuperGems ? UU.priceSuperGems : null
+    function jF(CC) {
+      return null !== CC.priceSuperGems && CC.barSuperGems < CC.priceSuperGems ? CC.priceSuperGems : null
     }
-    var gp = aU(10831),
-      mp = aU(10807);
+    var KF = zC(10911),
+      YF = zC(10884);
 
-    function wp(UU) {
+    function rF(CC) {
       let {
-        line: pU
-      } = UU;
+        line: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)(), EU = op(pU);
-      return (0, ZU.jsxs)("span", {
-        className: bp()("CreatorPayoutLineCount", {
-          CreatorPayoutLineCountLost: null !== EU && pU.barSuperGems <= 0
+        t: zC
+      } = (0, cC.D)(), IC = jF(FC);
+      return (0, xC.jsxs)("span", {
+        className: JF()("CreatorPayoutLineCount", {
+          CreatorPayoutLineCountLost: null !== IC && FC.barSuperGems <= 0
         }),
-        children: [(0, ZU.jsx)(Tp.n, {}), null !== EU && (0, ZU.jsx)("s", {
+        children: [(0, xC.jsx)(SF.h, {}), null !== IC && (0, xC.jsx)("s", {
           className: "CreatorPayoutLineStruck",
-          children: EU.toLocaleString()
-        }), pU.barSuperGems.toLocaleString(), null !== pU.reason && (0, ZU.jsx)("span", {
+          children: IC.toLocaleString()
+        }), FC.barSuperGems.toLocaleString(), null !== FC.reason && (0, xC.jsx)("span", {
           className: "CreatorPayoutLineReason",
-          children: aU(`creatorPayout:reason_${pU.reason}`)
+          children: zC(`creatorPayout:reason_${FC.reason}`)
         })]
       })
     }
 
-    function Op(UU, pU) {
-      var aU, EU;
-      switch (pU.kind) {
+    function AF(CC, FC) {
+      var zC, IC;
+      switch (FC.kind) {
         case "adjustment":
-          return null !== (aU = pU.note) && void 0 !== aU ? aU : UU("creatorPayout:lineAdjustment");
+          return null !== (zC = FC.note) && void 0 !== zC ? zC : CC("creatorPayout:lineAdjustment");
         case "superGemSale":
-          return null !== (EU = pU.productName) && void 0 !== EU ? EU : pU.sku
+          return null !== (IC = FC.productName) && void 0 !== IC ? IC : FC.sku
       }
     }
-    const Ua = (0, EU.memo)((function(UU) {
-        var pU, aU;
+    const oF = (0, IC.memo)((function(CC) {
+        var FC, zC;
         let {
-          line: EU,
-          isOwn: cU
-        } = UU;
+          line: IC,
+          isOwn: wC
+        } = CC;
         const {
-          t: dU,
-          selectedLanguage: HU
-        } = (0, XU.J)(), sU = (0, gp.d)(HU.code, null !== (pU = null === (aU = EU.purchase) || void 0 === aU ? void 0 : aU.at) && void 0 !== pU ? pU : EU.at);
-        return (0, ZU.jsxs)(RU.e, {
+          t: gC,
+          selectedLanguage: yC
+        } = (0, cC.D)(), kC = (0, KF.e)(yC.code, null !== (FC = null === (zC = IC.purchase) || void 0 === zC ? void 0 : zC.at) && void 0 !== FC ? FC : IC.at);
+        return (0, xC.jsxs)(HC.d, {
           level: 2,
           surface: "card",
           as: "li",
           className: "CreatorPayoutLine",
-          children: [(0, ZU.jsxs)("span", {
+          children: [(0, xC.jsxs)("span", {
             className: "CreatorPayoutLineText",
-            children: [(0, ZU.jsx)("span", {
+            children: [(0, xC.jsx)("span", {
               className: "CreatorPayoutLineTitle",
-              children: Op(dU, EU)
-            }), (0, ZU.jsxs)("span", {
+              children: AF(gC, IC)
+            }), (0, xC.jsxs)("span", {
               className: "CreatorPayoutLineWhere",
-              children: [(null !== EU.gameName || null !== EU.purchase) && (0, ZU.jsxs)("span", {
+              children: [(null !== IC.gameName || null !== IC.purchase) && (0, xC.jsxs)("span", {
                 className: "CreatorPayoutLineWho",
-                children: [null !== EU.gameName && (0, ZU.jsx)("span", {
+                children: [null !== IC.gameName && (0, xC.jsx)("span", {
                   className: "CreatorPayoutLineGame",
-                  children: EU.gameName
-                }), null !== EU.purchase && (0, ZU.jsx)("span", {
+                  children: IC.gameName
+                }), null !== IC.purchase && (0, xC.jsx)("span", {
                   className: "CreatorPayoutLineBuyer",
-                  children: (0, mp.e)(dU, EU.purchase.buyerName, EU.purchase.byCreator, cU)
+                  children: (0, YF.e)(gC, IC.purchase.buyerName, IC.purchase.byCreator, wC)
                 })]
-              }), (0, ZU.jsx)("span", {
+              }), (0, xC.jsx)("span", {
                 className: "CreatorPayoutLineWhen",
-                children: sU
+                children: kC
               })]
             })]
-          }), (0, ZU.jsx)(wp, {
-            line: EU
+          }), (0, xC.jsx)(rF, {
+            line: IC
           })]
         })
       })),
-      pa = 5,
-      aa = 10;
+      Cz = 5,
+      Fz = 10;
 
-    function Ea(UU) {
+    function zz(CC) {
       let {
-        children: pU
-      } = UU;
-      return (0, ZU.jsx)(ZU.Fragment, {
-        children: (0, Bp.e)() && pU
+        children: FC
+      } = CC;
+      return (0, xC.jsx)(xC.Fragment, {
+        children: (0, QF.c)() && FC
       })
     }
 
-    function ca(UU, pU, aU) {
-      return (0, ZU.jsx)(Ua, {
-        line: UU,
-        isOwn: aU
-      }, pU)
+    function Iz(CC, FC, zC) {
+      return (0, xC.jsx)(oF, {
+        line: CC,
+        isOwn: zC
+      }, FC)
     }
 
-    function Xa(UU) {
+    function wz(CC) {
       let {
-        progress: pU,
-        isOwn: aU
-      } = UU;
+        progress: FC,
+        isOwn: zC
+      } = CC;
       const {
-        t: cU
-      } = (0, XU.J)(), [HU, sU] = (0, EU.useState)(!1), {
-        transactions: hU
-      } = pU, DU = hU.slice(0, HU ? aa : pa);
-      return (0, ZU.jsxs)("div", {
+        t: wC
+      } = (0, cC.D)(), [yC, kC] = (0, IC.useState)(!1), {
+        transactions: GC
+      } = FC, vC = GC.slice(0, yC ? Fz : Cz);
+      return (0, xC.jsxs)("div", {
         className: "CreatorPayoutSales",
-        children: [(0, ZU.jsx)("h3", {
+        children: [(0, xC.jsx)("h3", {
           className: "CreatorPayoutSubTitle",
-          children: cU(null === pU.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
-        }), 0 === hU.length && (0, ZU.jsx)("p", {
+          children: wC(null === FC.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
+        }), 0 === GC.length && (0, xC.jsx)("p", {
           className: "CreatorPayoutSalesNone",
-          children: cU("creatorPayout:salesNone")
-        }), hU.length > 0 && (0, ZU.jsxs)(ZU.Fragment, {
-          children: [(0, ZU.jsxs)("ul", {
+          children: wC("creatorPayout:salesNone")
+        }), GC.length > 0 && (0, xC.jsxs)(xC.Fragment, {
+          children: [(0, xC.jsxs)("ul", {
             className: "CreatorPayoutLines",
-            children: [DU.map(((UU, pU) => ca(UU, pU, aU))), HU && (0, ZU.jsx)(Ea, {
-              children: hU.slice(aa).map(((UU, pU) => ca(UU, aa + pU, aU)))
+            children: [vC.map(((CC, FC) => Iz(CC, FC, zC))), yC && (0, xC.jsx)(zz, {
+              children: GC.slice(Fz).map(((CC, FC) => Iz(CC, Fz + FC, zC)))
             })]
-          }), !HU && DU.length < hU.length && (0, ZU.jsx)("div", {
+          }), !yC && vC.length < GC.length && (0, xC.jsx)("div", {
             className: "CreatorPayoutSalesFoot",
-            children: (0, ZU.jsxs)("button", {
+            children: (0, xC.jsxs)("button", {
               type: "button",
               className: "StudioMonetiseLink StudioMonetiseArrowLink",
               onClick: () => {
-                sU(!0)
+                kC(!0)
               },
-              children: [cU("creatorPayout:showMore", {
-                count: hU.length - DU.length
-              }), (0, ZU.jsx)(dU.d, {
+              children: [wC("creatorPayout:showMore", {
+                count: GC.length - vC.length
+              }), (0, xC.jsx)(gC.d, {
                 name: "angle-down"
               })]
             })
@@ -1182,547 +1182,547 @@ export const modules = {
         })]
       })
     }
-    const da = {
+    const cz = {
       rolledOver: "CreatorPayoutSwatch CreatorPayoutSwatchRolledOver",
       gems: "CreatorPayoutSwatch CreatorPayoutSwatchGems",
       cores: "CreatorPayoutSwatch CreatorPayoutSwatchCores"
     };
 
-    function Ha(UU) {
+    function gz(CC) {
       let {
-        part: pU
-      } = UU;
-      return (0, ZU.jsx)("span", {
-        className: da[pU]
+        part: FC
+      } = CC;
+      return (0, xC.jsx)("span", {
+        className: cz[FC]
       })
     }
-    var sa = aU(2032);
-    const ha = 4,
-      Da = {
+    var yz = zC(2014);
+    const kz = 4,
+      Gz = {
         visible: 7,
         fading: 2
       },
-      va = {
+      vz = {
         visible: 3,
         fading: 1
       },
-      Aa = 992;
+      pz = 992;
 
-    function na(UU, pU) {
-      return (0, hU.k)(UU, pU) || (0, hU.h)(UU, pU) && UU < Aa
+    function nz(CC, FC) {
+      return (0, GC.k)(CC, FC) || (0, GC.i)(CC, FC) && CC < pz
     }
-    const Ma = (0, EU.memo)((function(UU) {
+    const Mz = (0, IC.memo)((function(CC) {
       let {
-        usd: pU,
-        barSuperGems: aU,
-        state: cU,
-        leftPercent: HU,
-        distance: sU
-      } = UU;
+        usd: FC,
+        barSuperGems: zC,
+        state: wC,
+        leftPercent: yC,
+        distance: kC
+      } = CC;
       const {
-        t: hU
-      } = (0, XU.J)(), DU = (0, EU.useRef)(null), vU = "next" === cU;
-      return (0, sa.c)(DU, vU), (0, ZU.jsxs)("li", {
-        ref: DU,
-        className: bp()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${cU}`, sU > 0 && `CreatorPayoutTrackMilestone_far${sU}`),
+        t: GC
+      } = (0, cC.D)(), vC = (0, IC.useRef)(null), pC = "next" === wC;
+      return (0, yz.e)(vC, pC), (0, xC.jsxs)("li", {
+        ref: vC,
+        className: JF()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${wC}`, kC > 0 && `CreatorPayoutTrackMilestone_far${kC}`),
         style: {
-          left: `${HU}%`
+          left: `${yC}%`
         },
-        children: [vU && (0, ZU.jsx)("span", {
+        children: [pC && (0, xC.jsx)("span", {
           className: "CreatorPayoutTrackRays"
-        }), (0, ZU.jsx)("span", {
+        }), (0, xC.jsx)("span", {
           className: "CreatorPayoutTrackUsd",
-          children: hU("creatorPayout:usd", {
-            amount: kp(pU)
+          children: GC("creatorPayout:usd", {
+            amount: sF(FC)
           })
-        }), (0, ZU.jsx)("span", {
+        }), (0, xC.jsx)("span", {
           className: "CreatorPayoutTrackMarker",
-          children: "reached" === cU && (0, ZU.jsx)(dU.d, {
+          children: "reached" === wC && (0, xC.jsx)(gC.d, {
             name: "check"
           })
-        }), (0, ZU.jsxs)("span", {
+        }), (0, xC.jsxs)("span", {
           className: "CreatorPayoutTrackGems",
-          children: [(0, ZU.jsx)(Tp.n, {}), (0, tp.e)(aU)]
+          children: [(0, xC.jsx)(SF.h, {}), (0, LF.b)(zC)]
         })]
       })
     }));
 
-    function Ka(UU) {
+    function Nz(CC) {
       let {
-        track: pU
-      } = UU;
+        track: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)(), {
-        milestones: EU,
-        fill: cU,
-        filled: HU,
-        startUsd: sU,
-        fadeFrom: hU,
-        nextUsd: DU
-      } = pU, vU = EU.length, AU = {
-        transform: `translateX(${0===HU?"-100%":`max(${100*(HU-1)}%, -100% + ${ha}px)`})`
+        t: zC
+      } = (0, cC.D)(), {
+        milestones: IC,
+        fill: wC,
+        filled: yC,
+        startUsd: kC,
+        fadeFrom: GC,
+        nextUsd: vC
+      } = FC, pC = IC.length, nC = {
+        transform: `translateX(${0===yC?"-100%":`max(${100*(yC-1)}%, -100% + ${kz}px)`})`
       };
-      return (0, ZU.jsx)("div", {
+      return (0, xC.jsx)("div", {
         className: "CreatorPayoutTrack",
-        children: (0, ZU.jsxs)("div", {
+        children: (0, xC.jsxs)("div", {
           className: "CreatorPayoutTrackRoad",
-          children: [HU > 0 && (0, ZU.jsx)("div", {
+          children: [yC > 0 && (0, xC.jsx)("div", {
             className: "CreatorPayoutTrackGlow",
             style: {
-              width: `max(${100*HU}%, ${ha}px)`
+              width: `max(${100*yC}%, ${kz}px)`
             }
-          }), (0, ZU.jsx)("div", {
+          }), (0, xC.jsx)("div", {
             className: "CreatorPayoutTrackBar",
             role: "progressbar",
-            "aria-label": aU("creatorPayout:title"),
+            "aria-label": zC("creatorPayout:title"),
             "aria-valuemin": 0,
             "aria-valuemax": 100,
-            "aria-valuenow": Math.round(100 * HU),
-            "aria-valuetext": aU("creatorPayout:progressNext", {
-              amount: DU.toLocaleString()
+            "aria-valuenow": Math.round(100 * yC),
+            "aria-valuetext": zC("creatorPayout:progressNext", {
+              amount: vC.toLocaleString()
             }),
-            children: (0, ZU.jsxs)("div", {
+            children: (0, xC.jsxs)("div", {
               className: "CreatorPayoutTrackFill",
-              style: AU,
-              children: [cU.rolledOver > 0 && (0, ZU.jsx)("span", {
+              style: nC,
+              children: [wC.rolledOver > 0 && (0, xC.jsx)("span", {
                 className: "CreatorPayoutFillRolledOver",
                 style: {
-                  width: 100 * cU.rolledOver + "%"
+                  width: 100 * wC.rolledOver + "%"
                 }
-              }), cU.memberCores > 0 && (0, ZU.jsx)("span", {
+              }), wC.memberCores > 0 && (0, xC.jsx)("span", {
                 className: "CreatorPayoutFillCores",
                 style: {
-                  width: 100 * cU.memberCores + "%"
+                  width: 100 * wC.memberCores + "%"
                 }
-              }), cU.superGems > 0 && (0, ZU.jsx)("span", {
+              }), wC.superGems > 0 && (0, xC.jsx)("span", {
                 className: "CreatorPayoutFillGems",
                 style: {
-                  width: 100 * cU.superGems + "%"
+                  width: 100 * wC.superGems + "%"
                 }
               })]
             })
-          }), (0, ZU.jsx)("div", {
+          }), (0, xC.jsx)("div", {
             className: "CreatorPayoutTrackRunner",
-            style: AU,
-            children: (0, ZU.jsx)("span", {
+            style: nC,
+            children: (0, xC.jsx)("span", {
               className: "CreatorPayoutTrackTraveller",
-              children: (0, ZU.jsx)(dU.d, {
+              children: (0, xC.jsx)(gC.d, {
                 name: "person-running"
               })
             })
-          }), (0, ZU.jsxs)("ol", {
+          }), (0, xC.jsxs)("ol", {
             className: "CreatorPayoutTrackMilestones",
-            children: [(0, ZU.jsx)("li", {
-              className: bp()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
-                CreatorPayoutTrackMilestone_reached: sU > 0
+            children: [(0, xC.jsx)("li", {
+              className: JF()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
+                CreatorPayoutTrackMilestone_reached: kC > 0
               }),
-              children: (0, ZU.jsx)("span", {
+              children: (0, xC.jsx)("span", {
                 className: "CreatorPayoutTrackUsd",
-                children: aU("creatorPayout:usd", {
-                  amount: kp(sU)
+                children: zC("creatorPayout:usd", {
+                  amount: sF(kC)
                 })
               })
-            }), EU.map(((UU, pU) => {
+            }), IC.map(((CC, FC) => {
               let {
-                usd: aU,
-                barSuperGems: EU,
-                state: cU,
-                distance: XU
-              } = UU;
-              return (0, ZU.jsx)(Ma, {
-                usd: aU,
-                barSuperGems: EU,
-                state: cU,
-                distance: XU,
-                leftPercent: (pU + 1) / vU * 100
-              }, aU)
+                usd: zC,
+                barSuperGems: IC,
+                state: wC,
+                distance: cC
+              } = CC;
+              return (0, xC.jsx)(Mz, {
+                usd: zC,
+                barSuperGems: IC,
+                state: wC,
+                distance: cC,
+                leftPercent: (FC + 1) / pC * 100
+              }, zC)
             }))]
-          }), (0, ZU.jsx)("div", {
+          }), (0, xC.jsx)("div", {
             className: "CreatorPayoutTrackFade",
             style: {
-              left: 100 * hU + "%"
+              left: 100 * GC + "%"
             }
           })]
         })
       })
     }
 
-    function Va(UU) {
+    function iz(CC) {
       let {
-        progress: pU,
-        joined: aU
-      } = UU;
+        progress: FC,
+        joined: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, XU.J)(), cU = yp(pU, (0, vU.m)(na) ? va : Da), {
-        fill: HU,
-        unlockedUsd: hU
-      } = cU;
-      return (0, ZU.jsxs)(ZU.Fragment, {
-        children: [(0, ZU.jsx)(Ka, {
-          track: cU
-        }), aU && (0, ZU.jsxs)("div", {
+        t: IC
+      } = (0, cC.D)(), wC = eF(FC, (0, pC.q)(nz) ? vz : Gz), {
+        fill: yC,
+        unlockedUsd: GC
+      } = wC;
+      return (0, xC.jsxs)(xC.Fragment, {
+        children: [(0, xC.jsx)(Nz, {
+          track: wC
+        }), zC && (0, xC.jsxs)("div", {
           className: "CreatorPayoutFoot",
-          children: [(0, ZU.jsxs)("span", {
+          children: [(0, xC.jsxs)("span", {
             className: "CreatorPayoutLegend",
-            children: [HU.rolledOver > 0 && (0, ZU.jsxs)("span", {
+            children: [yC.rolledOver > 0 && (0, xC.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, ZU.jsx)(Ha, {
+              children: [(0, xC.jsx)(gz, {
                 part: "rolledOver"
-              }), EU("creatorPayout:legendRolledOver")]
-            }), (0, ZU.jsxs)("span", {
+              }), IC("creatorPayout:legendRolledOver")]
+            }), (0, xC.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, ZU.jsx)(Ha, {
+              children: [(0, xC.jsx)(gz, {
                 part: "gems"
-              }), EU(1 === pU.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
-                amount: pU.superGems.toLocaleString()
+              }), IC(1 === FC.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
+                amount: FC.superGems.toLocaleString()
               })]
-            }), (0, ZU.jsxs)("span", {
+            }), (0, xC.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, ZU.jsx)(Ha, {
+              children: [(0, xC.jsx)(gz, {
                 part: "cores"
-              }), EU(1 === pU.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
-                amount: pU.memberCoreDays.toLocaleString()
+              }), IC(1 === FC.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
+                amount: FC.memberCoreDays.toLocaleString()
               })]
             })]
-          }), (0, ZU.jsxs)("div", {
+          }), (0, xC.jsxs)("div", {
             className: "CreatorPayoutWithdraw",
-            children: [(0, ZU.jsxs)(sU.j, {
+            children: [(0, xC.jsxs)(kC.q, {
               className: "CreatorPayoutWithdrawButton",
               disabled: !0,
-              children: [(0, ZU.jsx)(dU.d, {
+              children: [(0, xC.jsx)(gC.d, {
                 name: "lock"
-              }), hU > 0 ? EU("creatorPayout:withdrawAmount", {
-                amount: hU.toLocaleString()
-              }) : EU("creatorPayout:withdraw")]
-            }), (0, ZU.jsxs)("span", {
+              }), GC > 0 ? IC("creatorPayout:withdrawAmount", {
+                amount: GC.toLocaleString()
+              }) : IC("creatorPayout:withdraw")]
+            }), (0, xC.jsxs)("span", {
               className: "CreatorPayoutWithdrawNote",
-              children: [(0, ZU.jsx)(dU.d, {
+              children: [(0, xC.jsx)(gC.d, {
                 name: "calendar"
-              }), EU("creatorPayout:withdrawNote")]
+              }), IC("creatorPayout:withdrawNote")]
             })]
           })]
         })]
       })
     }
 
-    function ba(UU) {
+    function tz(CC) {
       let {
-        isOwn: pU,
-        joined: aU,
-        state: EU
-      } = UU;
+        isOwn: FC,
+        joined: zC,
+        state: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, XU.J)();
-      let sU = Jp;
-      return aU && (sU = "loaded" === EU.status ? EU.data : null), (0, ZU.jsxs)(RU.e, {
+        t: wC
+      } = (0, cC.D)();
+      let kC = lF;
+      return zC && (kC = "loaded" === IC.status ? IC.data : null), (0, xC.jsxs)(HC.d, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetisePayout",
-        children: [(0, ZU.jsxs)("div", {
+        children: [(0, xC.jsxs)("div", {
           className: "CreatorPayoutTitleRow",
-          children: [(0, ZU.jsxs)("h2", {
+          children: [(0, xC.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, ZU.jsx)(dU.d, {
+            children: [(0, xC.jsx)(gC.d, {
               name: "coins"
-            }), cU(pU ? "creatorPayout:title" : "creatorPayout:titleDev")]
-          }), (0, ZU.jsx)(zp, {})]
-        }), (0, ZU.jsx)("p", {
+            }), wC(FC ? "creatorPayout:title" : "creatorPayout:titleDev")]
+          }), (0, xC.jsx)(EF, {})]
+        }), (0, xC.jsx)("p", {
           className: "StudioMonetiseSectionIntro",
-          children: cU(aU ? "creatorPayout:intro" : "creatorPayout:introNotYet")
-        }), aU && "loading" === EU.status && (0, ZU.jsx)("div", {
+          children: wC(zC ? "creatorPayout:intro" : "creatorPayout:introNotYet")
+        }), zC && "loading" === IC.status && (0, xC.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, ZU.jsx)(HU.c, {})
-        }), aU && "error" === EU.status && (0, ZU.jsx)("p", {
+          children: (0, xC.jsx)(yC.b, {})
+        }), zC && "error" === IC.status && (0, xC.jsx)("p", {
           className: "StudioMonetiseSectionNone",
-          children: cU("creatorPayout:failedToLoad")
-        }), null !== sU && (0, ZU.jsxs)(ZU.Fragment, {
-          children: [(0, ZU.jsx)(Va, {
-            progress: sU,
-            joined: aU
-          }), aU && (0, ZU.jsx)(Xa, {
-            progress: sU,
-            isOwn: pU
+          children: wC("creatorPayout:failedToLoad")
+        }), null !== kC && (0, xC.jsxs)(xC.Fragment, {
+          children: [(0, xC.jsx)(iz, {
+            progress: kC,
+            joined: zC
+          }), zC && (0, xC.jsx)(wz, {
+            progress: kC,
+            isOwn: FC
           })]
         })]
       })
     }
 
-    function Ca(UU, pU) {
+    function Jz(CC, FC) {
       const {
-        userContext: aU,
-        isUserContextUpdating: cU
-      } = (0, DU.d)(), [XU, dU] = (0, gU.h)((async () => {
-        const UU = await (0, KU.s)(aU, null);
+        userContext: zC,
+        isUserContextUpdating: wC
+      } = (0, vC.d)(), [cC, gC] = (0, YC.h)((async () => {
+        const CC = await (0, iC.p)(zC, null);
         return {
-          ...UU,
-          games: wU([], UU.items)
+          ...CC,
+          games: AC([], CC.items)
         }
-      }), [aU], UU && !cU, "Failed to load the creator product review queue", {
+      }), [zC], CC && !wC, "Failed to load the creator product review queue", {
         keepOnReload: () => !0
-      }), [HU, sU] = vp("creatorMonetise:queueFailed");
+      }), [yC, kC] = pF("creatorMonetise:queueFailed");
       return {
-        state: XU,
-        loadingMore: HU,
-        loadMore: UU => {
-          sU((0, KU.s)(aU, UU).then((UU => {
-            dU((pU => ({
-              items: [...pU.items, ...UU.items],
-              cursor: UU.cursor,
-              games: wU(pU.games, UU.items)
+        state: cC,
+        loadingMore: yC,
+        loadMore: CC => {
+          kC((0, iC.p)(zC, CC).then((CC => {
+            gC((FC => ({
+              items: [...FC.items, ...CC.items],
+              cursor: CC.cursor,
+              games: AC(FC.games, CC.items)
             })))
           })))
         },
-        onProduct: (0, EU.useCallback)((UU => {
-          dU((pU => {
-            const aU = pU.items.flatMap((pU => pU.product.schematicId !== UU.schematicId || pU.product.sku !== UU.sku ? [pU] : (0, SU.f)(UU) ? [{
-              ...pU,
-              product: UU
+        onProduct: (0, IC.useCallback)((CC => {
+          gC((FC => {
+            const zC = FC.items.flatMap((FC => FC.product.schematicId !== CC.schematicId || FC.product.sku !== CC.sku ? [FC] : (0, TC.k)(CC) ? [{
+              ...FC,
+              product: CC
             }] : []));
             return {
-              ...pU,
-              items: aU
+              ...FC,
+              items: zC
             }
-          })), pU(UU)
-        }), [dU, pU]),
-        onDeleted: (0, EU.useCallback)((UU => {
-          dU((pU => {
-            const aU = pU.items.filter((pU => pU.product.schematicId !== UU.schematicId || pU.product.sku !== UU.sku));
+          })), FC(CC)
+        }), [gC, FC]),
+        onDeleted: (0, IC.useCallback)((CC => {
+          gC((FC => {
+            const zC = FC.items.filter((FC => FC.product.schematicId !== CC.schematicId || FC.product.sku !== CC.sku));
             return {
-              ...pU,
-              items: aU
+              ...FC,
+              items: zC
             }
           }))
-        }), [dU])
+        }), [gC])
       }
     }
 
-    function ra(UU) {
-      var pU;
+    function fz(CC) {
+      var FC;
       let {
         load: {
-          state: aU,
-          loadingMore: cU,
-          loadMore: dU,
-          onProduct: HU,
-          onDeleted: sU
+          state: zC,
+          loadingMore: wC,
+          loadMore: gC,
+          onProduct: yC,
+          onDeleted: kC
         }
-      } = UU;
+      } = CC;
       const {
-        t: hU
-      } = (0, XU.J)(), DU = (0, oU.c)(), vU = "loaded" === aU.status ? aU.data : null, AU = (0, EU.useMemo)((() => null === vU ? [] : OU(vU)), [vU]), nU = (0, mU.f)(AU), MU = (0, EU.useMemo)((() => ({
-        onProduct: HU,
-        onDeleted: sU
-      })), [HU, sU]), KU = null !== (pU = null === vU || void 0 === vU ? void 0 : vU.cursor) && void 0 !== pU ? pU : null;
-      return (0, ZU.jsx)(hp, {
+        t: GC
+      } = (0, cC.D)(), vC = (0, KC.d)(), pC = "loaded" === zC.status ? zC.data : null, nC = (0, IC.useMemo)((() => null === pC ? [] : oC(pC)), [pC]), MC = (0, rC.h)(nC), NC = (0, IC.useMemo)((() => ({
+        onProduct: yC,
+        onDeleted: kC
+      })), [yC, kC]), iC = null !== (FC = null === pC || void 0 === pC ? void 0 : pC.cursor) && void 0 !== FC ? FC : null;
+      return (0, xC.jsx)(GF, {
         icon: "shield-halved",
-        title: hU("creatorMonetise:queueTitle"),
-        failed: hU("creatorMonetise:queueFailed"),
-        empty: hU("creatorMonetise:queueEmpty"),
-        more: hU("creatorMonetise:queueMore"),
-        status: aU.status,
-        hasGames: AU.length > 0,
-        loadingMore: cU,
-        onMore: null === KU ? null : () => {
-          dU(KU)
+        title: GC("creatorMonetise:queueTitle"),
+        failed: GC("creatorMonetise:queueFailed"),
+        empty: GC("creatorMonetise:queueEmpty"),
+        more: GC("creatorMonetise:queueMore"),
+        status: zC.status,
+        hasGames: nC.length > 0,
+        loadingMore: wC,
+        onMore: null === iC ? null : () => {
+          gC(iC)
         },
-        children: AU.map((UU => (0, ZU.jsx)(sp, {
-          game: UU,
-          ...nU(UU.schematicId),
-          assets: DU,
-          review: MU
-        }, UU.schematicId)))
+        children: nC.map((CC => (0, xC.jsx)(kF, {
+          game: CC,
+          ...MC(CC.schematicId),
+          assets: vC,
+          review: NC
+        }, CC.schematicId)))
       })
     }
 
-    function Ta() {
+    function Uz() {
       const {
-        dbId: UU
-      } = (0, cU.B)(), pU = (0, VU.l)() && void 0 !== UU;
-      return (0, ZU.jsx)(VU.g.Provider, {
-        value: pU,
-        children: (0, ZU.jsx)(fa, {
-          dbId: UU
-        }, `${pU}|${UU}`)
+        dbId: CC
+      } = (0, wC.C)(), FC = (0, tC.k)() && void 0 !== CC;
+      return (0, xC.jsx)(tC.f.Provider, {
+        value: FC,
+        children: (0, xC.jsx)(Sz, {
+          dbId: CC
+        }, `${FC}|${CC}`)
       })
     }
 
-    function fa(UU) {
+    function Sz(CC) {
       let {
-        dbId: pU
-      } = UU;
+        dbId: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, XU.J)(), cU = (0, VU.p)(), {
-        userContext: CU
-      } = (0, DU.d)(), rU = (0, MU.w)(pU, {
+        t: zC
+      } = (0, cC.D)(), wC = (0, tC.m)(), {
+        userContext: fC
+      } = (0, vC.d)(), UC = (0, NC.w)(FC, {
         refresh: !0
-      }), [TU, fU] = (0, EU.useState)(!1), [WU, qU] = (0, EU.useState)(!1), lU = (0, EU.useRef)(null), RU = () => {
-        lU.current ??= MU.g.prefetch(CU)
+      }), [SC, PC] = (0, IC.useState)(!1), [WC, VC] = (0, IC.useState)(!1), aC = (0, IC.useRef)(null), HC = () => {
+        aC.current ??= NC.e.prefetch(fC)
       };
-      (0, EU.useEffect)((() => () => {
-        var UU;
-        null === (UU = lU.current) || void 0 === UU || UU.call(lU)
+      (0, IC.useEffect)((() => () => {
+        var CC;
+        null === (CC = aC.current) || void 0 === CC || CC.call(aC)
       }), []);
-      const FU = void 0 === pU,
-        PU = FU || cU,
-        IU = "loaded" === rU.kind ? rU.status.tab : null,
-        xU = "loaded" === rU.kind && "monetiseOnboarding" === IU && null !== rU.status.agreement,
-        zU = "monetiseManage" === IU || "monetiseRevoked" === IU || xU,
-        BU = "monetiseManage" === IU || "monetiseRevoked" === IU && !PU,
-        uU = (0, KU.K)(pU, BU),
-        YU = (0, KU.N)(pU, zU),
-        [NU, LU] = (0, EU.useState)(null);
-      null === NU && "loading" !== YU.status && LU("loaded" === YU.status && YU.data.transactions.length > 0);
-      const SU = (0, vU.m)(hU.o),
-        iU = SU && !1 === NU,
-        jU = SU && BU && null === NU,
-        eU = CU.playerHasRank("developer"),
-        QU = FU && eU,
-        tU = np(QU),
+      const RC = void 0 === FC,
+        OC = RC || wC,
+        bC = "loaded" === UC.kind ? UC.status.tab : null,
+        ZC = "loaded" === UC.kind && "monetiseOnboarding" === bC && null !== UC.status.agreement,
+        EC = "monetiseManage" === bC || "monetiseRevoked" === bC || ZC,
+        QC = "monetiseManage" === bC || "monetiseRevoked" === bC && !OC,
+        DC = (0, iC.C)(FC, QC),
+        uC = (0, iC.G)(FC, EC),
+        [qC, dC] = (0, IC.useState)(null);
+      null === qC && "loading" !== uC.status && dC("loaded" === uC.status && uC.data.transactions.length > 0);
+      const TC = (0, pC.q)(GC.r),
+        BC = TC && !1 === qC,
+        XC = TC && QC && null === qC,
+        mC = fC.playerHasRank("developer"),
+        LC = RC && mC,
+        lC = MF(LC),
         {
-          onProduct: JU
-        } = uU,
+          onProduct: eC
+        } = DC,
         {
-          onReviewed: yU
-        } = tU,
-        oU = Ca(QU, (0, EU.useCallback)((UU => {
-          JU(UU), yU()
-        }), [JU, yU])),
-        [gU, mU] = (0, EU.useState)(!1);
-      !gU && "loaded" === oU.state.status && oU.state.data.games.length > 0 && mU(!0);
-      const wU = (0, ZU.jsxs)(ZU.Fragment, {
-        children: [cU && void 0 !== pU && (0, ZU.jsx)(VU.e, {
-          name: "loaded" === rU.kind ? rU.status.name : null,
-          exitTo: (0, bU.d)(pU)
-        }), !PU && eU && (0, ZU.jsx)(VU.h, {
-          to: (0, bU.d)(pU, !0)
+          onReviewed: sC
+        } = lC,
+        KC = Jz(LC, (0, IC.useCallback)((CC => {
+          eC(CC), sC()
+        }), [eC, sC])),
+        [YC, rC] = (0, IC.useState)(!1);
+      !YC && "loaded" === KC.state.status && KC.state.data.games.length > 0 && rC(!0);
+      const AC = (0, xC.jsxs)(xC.Fragment, {
+        children: [wC && void 0 !== FC && (0, xC.jsx)(tC.d, {
+          name: "loaded" === UC.kind ? UC.status.name : null,
+          exitTo: (0, JC.b)(FC)
+        }), !OC && mC && (0, xC.jsx)(tC.j, {
+          to: (0, JC.b)(FC, !0)
         })]
       });
-      if ("loading" === rU.kind || QU && "loading" === oU.state.status || jU) return (0, ZU.jsxs)("div", {
+      if ("loading" === UC.kind || LC && "loading" === KC.state.status || XC) return (0, xC.jsxs)("div", {
         className: "StudioPage",
-        children: [wU, (0, ZU.jsx)("div", {
+        children: [AC, (0, xC.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, ZU.jsx)(HU.c, {})
+          children: (0, xC.jsx)(yC.b, {})
         })]
       });
-      if ("error" === rU.kind) return (0, ZU.jsxs)("div", {
+      if ("error" === UC.kind) return (0, xC.jsxs)("div", {
         className: "StudioPage",
-        children: [wU, (0, ZU.jsx)("div", {
+        children: [AC, (0, xC.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: aU("creatorMonetise:failedToLoad")
+          children: zC("creatorMonetise:failedToLoad")
         })]
       });
       const {
-        status: OU
-      } = rU, Up = PU && "monetiseManage" === OU.tab ? OU.agreement : null, pp = {
-        onPointerEnter: RU,
-        onPointerDown: RU,
+        status: oC
+      } = UC, CF = OC && "monetiseManage" === oC.tab ? oC.agreement : null, FF = {
+        onPointerEnter: HC,
+        onPointerDown: HC,
         onClick: () => {
-          RU(), lU.current = null, qU(!0)
+          HC(), aC.current = null, VC(!0)
         }
-      }, ap = (0, ZU.jsxs)(ZU.Fragment, {
-        children: [(0, ZU.jsx)(dU.d, {
+      }, zF = (0, xC.jsxs)(xC.Fragment, {
+        children: [(0, xC.jsx)(gC.d, {
           name: "file-lines"
-        }), aU("creatorMonetise:agreementTitle")]
-      }), Ep = (0, ZU.jsx)(ra, {
-        load: oU
-      }), cp = BU && (0, ZU.jsx)(kU, {
-        owner: PU ? null : OU,
-        justAccepted: FU && TU,
-        state: uU.state
+        }), zC("creatorMonetise:agreementTitle")]
+      }), IF = (0, xC.jsx)(fz, {
+        load: KC
+      }), wF = QC && (0, xC.jsx)(jC, {
+        owner: OC ? null : oC,
+        justAccepted: RC && SC,
+        state: DC.state
       });
-      return (0, ZU.jsxs)("div", {
+      return (0, xC.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [wU, BU && (0, ZU.jsxs)("div", {
+        children: [AC, QC && (0, xC.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, ZU.jsx)("h1", {
+          children: [(0, xC.jsx)("h1", {
             className: "StudioPageTitle",
-            children: PU ? aU("creatorMonetise:tab") : (0, MU.q)(aU, OU)
-          }), Up && !cU && (0, ZU.jsx)(sU.e, {
-            ...pp,
-            children: ap
-          }), Up && cU && (0, ZU.jsxs)("div", {
+            children: OC ? zC("creatorMonetise:tab") : (0, NC.m)(zC, oC)
+          }), CF && !wC && (0, xC.jsx)(kC.k, {
+            ...FF,
+            children: zF
+          }), CF && wC && (0, xC.jsxs)("div", {
             className: "CreatorViewAgreement",
-            children: [(0, ZU.jsx)(sU.e, {
+            children: [(0, xC.jsx)(kC.k, {
               disabled: !0,
-              children: ap
-            }), (0, ZU.jsx)("span", {
+              children: zF
+            }), (0, xC.jsx)("span", {
               className: "CreatorViewNote",
-              children: aU("creatorMonetise:viewAgreementOff")
+              children: zC("creatorMonetise:viewAgreementOff")
             })]
           })]
-        }), QU && (0, ZU.jsx)(GU, {}), QU && gU && Ep, "monetiseOnboarding" === OU.tab && (0, ZU.jsx)(Pp, {
-          status: OU,
-          isOwn: PU,
+        }), LC && (0, xC.jsx)(hC, {}), LC && YC && IF, "monetiseOnboarding" === oC.tab && (0, xC.jsx)(OF, {
+          status: oC,
+          isOwn: OC,
           onAccepted: () => {
-            fU(!0)
+            PC(!0)
           }
-        }), "monetiseRevoked" === OU.tab && PU && (0, ZU.jsx)(nU.d, {
-          status: OU
-        }), iU && cp, (zU || "monetiseOnboarding" === OU.tab && PU) && (0, ZU.jsx)(ba, {
-          isOwn: PU,
-          joined: zU,
-          state: YU
-        }), !iU && cp, QU && !gU && Ep, QU && (0, ZU.jsx)(Kp, {
-          load: tU
-        }), WU && Up && (0, ZU.jsx)(AU.b, {
+        }), "monetiseRevoked" === oC.tab && OC && (0, xC.jsx)(MC.b, {
+          status: oC
+        }), BC && wF, (EC || "monetiseOnboarding" === oC.tab && OC) && (0, xC.jsx)(tz, {
+          isOwn: OC,
+          joined: EC,
+          state: uC
+        }), !BC && wF, LC && !YC && IF, LC && (0, xC.jsx)(iF, {
+          load: lC
+        }), WC && CF && (0, xC.jsx)(nC.b, {
           close: () => {
-            qU(!1)
+            VC(!1)
           },
           mode: {
             kind: "read",
-            accepted: Up
+            accepted: CF
           }
         })]
       })
     }
   },
-  8824: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU
+  8875: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => kC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(2378),
-      HU = aU(1455);
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(2365),
+      yC = zC(1449);
 
-    function sU(UU) {
+    function kC(CC) {
       let {
-        children: pU,
-        className: aU,
-        padDefaultFocus: cU = !1,
-        onScrolledToEnd: sU
-      } = UU;
-      const hU = (0, EU.useRef)(null),
+        children: FC,
+        className: zC,
+        padDefaultFocus: wC = !1,
+        onScrolledToEnd: kC
+      } = CC;
+      const GC = (0, IC.useRef)(null),
         {
-          after: DU
-        } = (0, dU.i)(hU, "y");
-      return (0, EU.useEffect)((() => {
-        DU || null === sU || void 0 === sU || sU()
-      }), [DU, sU]), (0, HU.jsx)("div", {
-        ref: hU,
-        className: XU()("ScrollToEndText", aU, {
-          ScrollToEndTextMoreBelow: DU
+          after: vC
+        } = (0, gC.j)(GC, "y");
+      return (0, IC.useEffect)((() => {
+        vC || null === kC || void 0 === kC || kC()
+      }), [vC, kC]), (0, yC.jsx)("div", {
+        ref: GC,
+        className: cC()("ScrollToEndText", zC, {
+          ScrollToEndTextMoreBelow: vC
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
         "data-click-sound": "off",
-        "data-pad-default-focus": cU || void 0,
-        children: pU
+        "data-pad-default-focus": wC || void 0,
+        children: FC
       })
     }
   },
-  10837: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      g: () => dU
+  10923: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC,
+      e: () => gC
     });
-    const EU = [{
+    const IC = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -1904,166 +1904,166 @@ export const modules = {
       suffix: "K"
     }];
 
-    function cU(UU) {
-      let pU, aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof UU) {
-        if (!Number.isFinite(UU)) return "0";
-        if (Math.abs(UU) < 100) {
-          const pU = UU < 0 ? "-" : "",
-            aU = Math.abs(UU);
-          return aU >= 10 ? `${pU}${aU.toFixed(1).replace(/\.0$/,"")}` : `${pU}${aU.toFixed(2).replace(/\.?0+$/,"")}`
+    function wC(CC) {
+      let FC, zC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof CC) {
+        if (!Number.isFinite(CC)) return "0";
+        if (Math.abs(CC) < 100) {
+          const FC = CC < 0 ? "-" : "",
+            zC = Math.abs(CC);
+          return zC >= 10 ? `${FC}${zC.toFixed(1).replace(/\.0$/,"")}` : `${FC}${zC.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        pU = BigInt(Math.floor(UU))
-      } else pU = UU;
-      const cU = pU < 0n ? -pU : pU,
-        XU = pU < 0n ? "-" : "",
-        dU = cU.toString();
-      if (dU.length <= aU) return `${XU}${dU}`;
-      const HU = 3 * Math.floor((dU.length - 1) / 3);
-      if (HU < 3) return `${XU}${dU}`;
-      if (HU > 3 * EU.length) {
-        const UU = dU[0],
-          pU = dU.slice(1, 3).replace(/0+$/, "");
-        return `${XU}${pU?`${UU}.${pU}`:UU}e${dU.length-1}`
+        FC = BigInt(Math.floor(CC))
+      } else FC = CC;
+      const wC = FC < 0n ? -FC : FC,
+        cC = FC < 0n ? "-" : "",
+        gC = wC.toString();
+      if (gC.length <= zC) return `${cC}${gC}`;
+      const yC = 3 * Math.floor((gC.length - 1) / 3);
+      if (yC < 3) return `${cC}${gC}`;
+      if (yC > 3 * IC.length) {
+        const CC = gC[0],
+          FC = gC.slice(1, 3).replace(/0+$/, "");
+        return `${cC}${FC?`${CC}.${FC}`:CC}e${gC.length-1}`
       }
       const {
-        threshold: sU,
-        suffix: hU
-      } = EU[EU.length - HU / 3], DU = cU / sU, vU = Number(1000n * (cU % sU) / sU), AU = Number(DU) + vU / 1e3;
-      let nU;
-      return nU = AU >= 100 ? Math.floor(AU).toString() : AU >= 10 ? AU.toFixed(1).replace(/\.0$/, "") : AU.toFixed(2).replace(/\.?0+$/, ""), `${XU}${nU}${hU}`
+        threshold: kC,
+        suffix: GC
+      } = IC[IC.length - yC / 3], vC = wC / kC, pC = Number(1000n * (wC % kC) / kC), nC = Number(vC) + pC / 1e3;
+      let MC;
+      return MC = nC >= 100 ? Math.floor(nC).toString() : nC >= 10 ? nC.toFixed(1).replace(/\.0$/, "") : nC.toFixed(2).replace(/\.?0+$/, ""), `${cC}${MC}${GC}`
     }
-    const XU = EU.map((UU => {
+    const cC = IC.map((CC => {
       let {
-        threshold: pU,
-        suffix: aU
-      } = UU;
+        threshold: FC,
+        suffix: zC
+      } = CC;
       return {
-        threshold: Number(pU),
-        suffix: aU
+        threshold: Number(FC),
+        suffix: zC
       }
-    })).filter((UU => {
+    })).filter((CC => {
       let {
-        threshold: pU
-      } = UU;
-      return Number.isFinite(pU)
+        threshold: FC
+      } = CC;
+      return Number.isFinite(FC)
     }));
 
-    function dU(UU) {
-      const pU = Math.abs(UU),
-        aU = UU < 0 ? "-" : "";
+    function gC(CC) {
+      const FC = Math.abs(CC),
+        zC = CC < 0 ? "-" : "";
       for (const {
-          threshold: EU,
-          suffix: cU
+          threshold: IC,
+          suffix: wC
         }
-        of XU)
-        if (pU >= EU) {
-          const UU = pU / EU;
-          if (UU >= 1e3) return `${aU}${pU.toExponential(2).replace("e+","e")}`;
-          let XU;
-          return XU = UU >= 100 ? Math.floor(UU).toString() : UU >= 10 ? UU.toFixed(1).replace(/\.0$/, "") : UU.toFixed(2).replace(/\.?0+$/, ""), `${aU}${XU}${cU}`
-        } return `${aU}${pU}`
+        of cC)
+        if (FC >= IC) {
+          const CC = FC / IC;
+          if (CC >= 1e3) return `${zC}${FC.toExponential(2).replace("e+","e")}`;
+          let cC;
+          return cC = CC >= 100 ? Math.floor(CC).toString() : CC >= 10 ? CC.toFixed(1).replace(/\.0$/, "") : CC.toFixed(2).replace(/\.?0+$/, ""), `${zC}${cC}${wC}`
+        } return `${zC}${FC}`
     }
   },
-  10346: (UU, pU, aU) => {
-    aU.d(pU, {
-      C: () => WU,
-      D: () => VU,
-      E: () => rU,
-      I: () => fU,
-      J: () => CU,
-      K: () => vU,
-      N: () => hU,
-      P: () => nU,
-      e: () => MU,
-      g: () => HU,
-      j: () => dU,
-      n: () => KU,
-      o: () => AU,
-      r: () => DU,
-      v: () => XU,
-      x: () => cU,
-      z: () => TU
+  10394: (CC, FC, zC) => {
+    zC.d(FC, {
+      C: () => tC,
+      E: () => UC,
+      G: () => PC,
+      I: () => fC,
+      M: () => pC,
+      Q: () => GC,
+      R: () => MC,
+      e: () => NC,
+      f: () => yC,
+      i: () => gC,
+      m: () => iC,
+      n: () => nC,
+      q: () => vC,
+      t: () => cC,
+      u: () => wC,
+      x: () => SC,
+      y: () => WC
     });
-    var EU = aU(8745);
-    const cU = 2e3,
-      XU = 2e4;
+    var IC = zC(8795);
+    const wC = 2e3,
+      cC = 2e4;
 
-    function dU(UU) {
-      return UU.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function gC(CC) {
+      return CC.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function HU(UU) {
-      return UU.replace(/\$/g, "\\$")
+    function yC(CC) {
+      return CC.replace(/\$/g, "\\$")
     }
-    const sU = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const kC = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function hU(UU, pU) {
-      sU.lastIndex = pU;
-      const aU = sU.exec(UU);
-      return aU.index + aU[0].length
-    }
-
-    function DU(UU) {
-      return (0, EU.z)(UU, /\s+/g, (0, EU.v)(".!?")).flatMap((UU => UU.split("\n")))
+    function GC(CC, FC) {
+      kC.lastIndex = FC;
+      const zC = kC.exec(CC);
+      return zC.index + zC[0].length
     }
 
-    function vU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pU;
-      const EU = [...UU.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((UU => UU.index)),
-        cU = EU.filter((UU => UU < pU)),
-        XU = EU.find((UU => UU >= aU));
-      return [0 === cU.length ? 0 : cU.at(-1) + 1, void 0 === XU ? UU.length : XU + 1]
+    function vC(CC) {
+      return (0, IC.A)(CC, /\s+/g, (0, IC.s)(".!?")).flatMap((CC => CC.split("\n")))
     }
 
-    function AU(UU, pU) {
-      const aU = UU.charCodeAt(pU - 1);
-      return UU.slice(0, pU > 0 && pU < UU.length && aU >= 55296 && aU <= 56319 ? pU - 1 : pU)
+    function pC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FC;
+      const IC = [...CC.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((CC => CC.index)),
+        wC = IC.filter((CC => CC < FC)),
+        cC = IC.find((CC => CC >= zC));
+      return [0 === wC.length ? 0 : wC.at(-1) + 1, void 0 === cC ? CC.length : cC + 1]
     }
 
-    function nU(UU, pU) {
-      return `${pU}${UU.replace(/\\/g,"\\\\").split(pU).join(`\\${pU}`)}${pU}`
+    function nC(CC, FC) {
+      const zC = CC.charCodeAt(FC - 1);
+      return CC.slice(0, FC > 0 && FC < CC.length && zC >= 55296 && zC <= 56319 ? FC - 1 : FC)
     }
 
-    function MU(UU) {
-      return UU.charAt(0).toUpperCase() + UU.slice(1)
+    function MC(CC, FC) {
+      return `${FC}${CC.replace(/\\/g,"\\\\").split(FC).join(`\\${FC}`)}${FC}`
     }
 
-    function KU(UU) {
-      return Math.round(UU).toLocaleString("en-US")
+    function NC(CC) {
+      return CC.charAt(0).toUpperCase() + CC.slice(1)
     }
 
-    function VU(UU) {
-      return UU.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((UU => "" !== UU))
-    }
-    const bU = 3;
-
-    function CU(UU, pU) {
-      return VU(UU).filter((UU => UU.length >= bU && !/\d/.test(UU))).map((UU => `${UU} ${pU}`))
+    function iC(CC) {
+      return Math.round(CC).toLocaleString("en-US")
     }
 
-    function rU(UU) {
-      return UU.split(/[\s:_]+/).filter((UU => "" !== UU)).map(dU).join("[`:_\\s]+")
+    function tC(CC) {
+      return CC.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((CC => "" !== CC))
+    }
+    const JC = 3;
+
+    function fC(CC, FC) {
+      return tC(CC).filter((CC => CC.length >= JC && !/\d/.test(CC))).map((CC => `${CC} ${FC}`))
     }
 
-    function TU(UU) {
-      return VU(UU.split(".").pop())
+    function UC(CC) {
+      return CC.split(/[\s:_]+/).filter((CC => "" !== CC)).map(gC).join("[`:_\\s]+")
     }
 
-    function fU(UU) {
-      return UU.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function SC(CC) {
+      return tC(CC.split(".").pop())
     }
 
-    function WU(UU) {
-      let pU = null;
+    function PC(CC) {
+      return CC.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function WC(CC) {
+      let FC = null;
       return () => {
-        const aU = pU ??= UU();
-        return aU.catch((() => {
-          pU === aU && (pU = null)
-        })), aU
+        const zC = FC ??= CC();
+        return zC.catch((() => {
+          FC === zC && (FC = null)
+        })), zC
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

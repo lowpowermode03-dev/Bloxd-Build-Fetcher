@@ -1,172 +1,172 @@
 export const id = 44;
 export const ids = [44];
 export const modules = {
-  66648: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      EXTRA_LINES_JOINS: () => Pp,
-      FIRST_SUMMARIES_FOR_MS: () => Wp,
-      FIRST_SUMMARY_MS: () => fp,
-      FrameDebugLog: () => Yp,
-      JOIN_EXTRA_LINES: () => Fp,
-      OUTLIER_BURST: () => lp,
-      OUTLIER_MS: () => qp,
-      OUTLIER_REFILL_MS: () => Rp,
-      SUMMARY_MS: () => Tp,
-      startFrameDebug: () => Lp
+  65975: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      EXTRA_LINES_JOINS: () => OF,
+      FIRST_SUMMARIES_FOR_MS: () => WF,
+      FIRST_SUMMARY_MS: () => PF,
+      FrameDebugLog: () => DF,
+      JOIN_EXTRA_LINES: () => RF,
+      OUTLIER_BURST: () => aF,
+      OUTLIER_MS: () => VF,
+      OUTLIER_REFILL_MS: () => HF,
+      SUMMARY_MS: () => SF,
+      startFrameDebug: () => qF
     });
-    var EU = aU(8673),
-      cU = aU(8662),
-      XU = aU(13939),
-      dU = aU(2387),
-      HU = aU(8471),
-      sU = aU(1436),
-      hU = aU(1428),
-      DU = aU(1787),
-      vU = aU(1784),
-      AU = aU(31),
-      nU = aU(45303);
+    var IC = zC(8710),
+      wC = zC(8702),
+      cC = zC(13928),
+      gC = zC(2370),
+      yC = zC(8499),
+      kC = zC(1435),
+      GC = zC(1426),
+      vC = zC(1762),
+      pC = zC(1757),
+      nC = zC(37),
+      MC = zC(45059);
 
-    function MU(UU, pU) {
-      const aU = (0, DU.f)(UU),
-        EU = [`loaf split: render start ${UU.renderStart>0?`${Math.round(UU.renderStart-UU.startTime)} ms`:"none"}, first UI event ${null===aU?"none":`${aU} ms`}, scripts (start ms type)`];
-      for (const cU of (0, DU.n)(UU, pU, 40)) {
-        const UU = `${EU[EU.length-1]}, ${cU}`;
-        UU.length <= 340 ? EU[EU.length - 1] = UU : EU.push(`loaf split: ${cU}`)
+    function NC(CC, FC) {
+      const zC = (0, vC.h)(CC),
+        IC = [`loaf split: render start ${CC.renderStart>0?`${Math.round(CC.renderStart-CC.startTime)} ms`:"none"}, first UI event ${null===zC?"none":`${zC} ms`}, scripts (start ms type)`];
+      for (const wC of (0, vC.q)(CC, FC, 40)) {
+        const CC = `${IC[IC.length-1]}, ${wC}`;
+        CC.length <= 340 ? IC[IC.length - 1] = CC : IC.push(`loaf split: ${wC}`)
       }
-      return EU
+      return IC
     }
-    class KU {
-      constructor(UU) {
-        this.log = UU, this.unread = new Set
+    class iC {
+      constructor(CC) {
+        this.log = CC, this.unread = new Set
       }
-      freeze(UU, pU) {
-        for (const cU of MU(UU, pU)) this.log(cU);
-        const aU = `loaf press (frame at ${Math.round(UU.startTime)} ms)`,
-          EU = new DU.d(UU, (UU => {
-            this.unread.delete(EU), UU.slice(0, 6).forEach((UU => {
-              this.log(`${aU}: ${UU}`)
-            })), 0 === UU.length ? this.log(`${aU}: none reported yet`) : UU.length > 6 && this.log(`${aU}: ${UU.length-6} more`)
+      freeze(CC, FC) {
+        for (const wC of NC(CC, FC)) this.log(wC);
+        const zC = `loaf press (frame at ${Math.round(CC.startTime)} ms)`,
+          IC = new vC.e(CC, (CC => {
+            this.unread.delete(IC), CC.slice(0, 6).forEach((CC => {
+              this.log(`${zC}: ${CC}`)
+            })), 0 === CC.length ? this.log(`${zC}: none reported yet`) : CC.length > 6 && this.log(`${zC}: ${CC.length-6} more`)
           }));
-        this.unread.add(EU)
+        this.unread.add(IC)
       }
       hide() {
-        for (const UU of this.unread) UU.read()
+        for (const CC of this.unread) CC.read()
       }
     }
-    const VU = 9e4;
+    const tC = 9e4;
 
-    function bU(UU) {
+    function JC(CC) {
       requestAnimationFrame((() => {
-        setTimeout(UU, 0)
+        setTimeout(CC, 0)
       }))
     }
 
-    function CU(UU) {
-      return performance.getEntriesByName(UU, "mark").map((UU => UU.startTime))
+    function fC(CC) {
+      return performance.getEntriesByName(CC, "mark").map((CC => CC.startTime))
     }
 
-    function rU(UU) {
-      if (UU.length <= 70) return UU;
-      const pU = Math.floor(33.5);
-      return `${UU.slice(0,pU)}...${UU.slice(UU.length-(67-pU))}`
+    function UC(CC) {
+      if (CC.length <= 70) return CC;
+      const FC = Math.floor(33.5);
+      return `${CC.slice(0,FC)}...${CC.slice(CC.length-(67-FC))}`
     }
 
-    function TU(UU) {
-      return rU(UU.replace(/^https?:\/\//, ""))
+    function SC(CC) {
+      return UC(CC.replace(/^https?:\/\//, ""))
     }
 
-    function fU(UU) {
+    function PC(CC) {
       return {
-        source: (0, vU.v)(UU.sourceURL, 1 / 0),
-        invoker: (0, vU.n)(UU.invoker, UU.invokerType, 1 / 0)
+        source: (0, pC.o)(CC.sourceURL, 1 / 0),
+        invoker: (0, pC.g)(CC.invoker, CC.invokerType, 1 / 0)
       }
     }
 
-    function WU(UU) {
+    function WC(CC) {
       const {
-        source: pU,
-        invoker: aU
-      } = fU(UU), EU = [UU.invokerType || "-"];
-      aU !== pU && EU.push(TU(aU)), EU.push(`src ${""===pU?"-":TU(pU)}`), UU.sourceCharPosition >= 0 && EU.push(`@${UU.sourceCharPosition}`);
-      const cU = (0, vU.j)(UU.sourceFunctionName).slice(0, 70);
-      return "" !== cU && EU.push(`fn ${cU}`), EU.join(" ")
+        source: FC,
+        invoker: zC
+      } = PC(CC), IC = [CC.invokerType || "-"];
+      zC !== FC && IC.push(SC(zC)), IC.push(`src ${""===FC?"-":SC(FC)}`), CC.sourceCharPosition >= 0 && IC.push(`@${CC.sourceCharPosition}`);
+      const wC = (0, pC.d)(CC.sourceFunctionName).slice(0, 70);
+      return "" !== wC && IC.push(`fn ${wC}`), IC.join(" ")
     }
 
-    function qU(UU) {
+    function VC(CC) {
       const {
-        source: pU,
-        invoker: aU
-      } = fU(UU);
-      return [UU.invokerType, aU, pU, UU.sourceFunctionName, UU.sourceCharPosition].join("\n")
+        source: FC,
+        invoker: zC
+      } = PC(CC);
+      return [CC.invokerType, zC, FC, CC.sourceFunctionName, CC.sourceCharPosition].join("\n")
     }
 
-    function lU(UU, pU) {
-      const aU = pU.startTime + pU.duration;
-      return aU > UU.joinMs && aU <= UU.untilMs && (null === UU.endedAtMs || pU.startTime <= UU.endedAtMs)
+    function aC(CC, FC) {
+      const zC = FC.startTime + FC.duration;
+      return zC > CC.joinMs && zC <= CC.untilMs && (null === CC.endedAtMs || FC.startTime <= CC.endedAtMs)
     }
-    class RU {
-      constructor(UU) {
-        var pU, aU;
-        this.deps = UU, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.freezes = void 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
-          const UU = this.window;
-          if (null === UU) return;
-          UU.endedAtMs = performance.now();
-          const pU = () => {
-            this.window === UU && this.close()
+    class HC {
+      constructor(CC) {
+        var FC, zC;
+        this.deps = CC, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.freezes = void 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
+          const CC = this.window;
+          if (null === CC) return;
+          CC.endedAtMs = performance.now();
+          const FC = () => {
+            this.window === CC && this.close()
           };
-          UU.timer = setTimeout(pU, 15e3), this.afterNextFrame(pU)
-        }, this.marks = null !== (pU = UU.marks) && void 0 !== pU ? pU : CU, this.afterNextFrame = null !== (aU = UU.afterNextFrame) && void 0 !== aU ? aU : bU, this.freezes = new KU(UU.log)
+          CC.timer = setTimeout(FC, 15e3), this.afterNextFrame(FC)
+        }, this.marks = null !== (FC = CC.marks) && void 0 !== FC ? FC : fC, this.afterNextFrame = null !== (zC = CC.afterNextFrame) && void 0 !== zC ? zC : JC, this.freezes = new iC(CC.log)
       }
-      onEntry(UU) {
-        const pU = UU.startTime + UU.duration,
-          aU = this.window,
-          EU = this.cutWindow,
-          cU = this.loggedWindow;
-        if (null !== EU && lU(EU, UU) ? this.addToWindow(EU, UU) : null !== aU && lU(aU, UU) ? this.addToWindow(aU, UU) : null !== cU && lU(cU, UU) && cU.lateFrames < 3 && (cU.lateFrames++, this.logLateFrame(cU, UU)), Math.max(UU.blockingDuration, (0, vU.s)(UU)) < 1e3) return;
-        const XU = this.marks(nU.f)[0];
-        void 0 === XU || pU <= XU || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(UU)))
+      onEntry(CC) {
+        const FC = CC.startTime + CC.duration,
+          zC = this.window,
+          IC = this.cutWindow,
+          wC = this.loggedWindow;
+        if (null !== IC && aC(IC, CC) ? this.addToWindow(IC, CC) : null !== zC && aC(zC, CC) ? this.addToWindow(zC, CC) : null !== wC && aC(wC, CC) && wC.lateFrames < 3 && (wC.lateFrames++, this.logLateFrame(wC, CC)), Math.max(CC.blockingDuration, (0, pC.k)(CC)) < 1e3) return;
+        const cC = this.marks(MC.e)[0];
+        void 0 === cC || FC <= cC || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(CC)))
       }
       get dropped() {
         return this.droppedFrames
       }
-      joined(UU) {
-        var pU;
-        const aU = null !== (pU = this.marks(nU.f).at(-1)) && void 0 !== pU ? pU : UU;
-        if (aU === this.lastOpenedJoinMs) return;
-        const EU = this.window;
-        this.open(aU, UU, !1), null !== EU && (clearTimeout(EU.timer), EU.untilMs = aU, this.cutWindow = EU, this.deps.drain(), this.cutWindow = null, this.logWindow(EU, "cut by join"))
+      joined(CC) {
+        var FC;
+        const zC = null !== (FC = this.marks(MC.e).at(-1)) && void 0 !== FC ? FC : CC;
+        if (zC === this.lastOpenedJoinMs) return;
+        const IC = this.window;
+        this.open(zC, CC, !1), null !== IC && (clearTimeout(IC.timer), IC.untilMs = zC, this.cutWindow = IC, this.deps.drain(), this.cutWindow = null, this.logWindow(IC, "cut by join"))
       }
-      playable(UU) {
-        const pU = this.window;
-        if (null === pU || null !== pU.firstView || null !== pU.endedAtMs) return;
-        const aU = this.marks(nU.c).at(-1);
-        this.setFirstView(pU, void 0 !== aU && aU > pU.joinMs ? {
-          atMs: aU,
+      playable(CC) {
+        const FC = this.window;
+        if (null === FC || null !== FC.firstView || null !== FC.endedAtMs) return;
+        const zC = this.marks(MC.c).at(-1);
+        this.setFirstView(FC, void 0 !== zC && zC > FC.joinMs ? {
+          atMs: zC,
           anchor: "mark"
         } : {
-          atMs: UU,
+          atMs: CC,
           anchor: "playable event"
-        }, UU)
+        }, CC)
       }
-      lateStart(UU) {
-        const pU = this.marks(nU.f).at(-1);
-        if (void 0 === pU || pU === this.lastOpenedJoinMs || UU - pU >= VU) return;
-        const aU = this.open(pU, UU, !0),
-          EU = this.marks(nU.c).at(-1);
-        void 0 !== EU && EU > pU && this.setFirstView(aU, {
-          atMs: EU,
+      lateStart(CC) {
+        const FC = this.marks(MC.e).at(-1);
+        if (void 0 === FC || FC === this.lastOpenedJoinMs || CC - FC >= tC) return;
+        const zC = this.open(FC, CC, !0),
+          IC = this.marks(MC.c).at(-1);
+        void 0 !== IC && IC > FC && this.setFirstView(zC, {
+          atMs: IC,
           anchor: "mark"
-        }, UU)
+        }, CC)
       }
       hide() {
-        const UU = this.window;
-        null === UU || UU.hiddenLogged || (UU.hiddenLogged = !0, this.deps.drain(), this.logWindow(UU, "so far, tab hidden")), this.freezes.hide()
+        const CC = this.window;
+        null === CC || CC.hiddenLogged || (CC.hiddenLogged = !0, this.deps.drain(), this.logWindow(CC, "so far, tab hidden")), this.freezes.hide()
       }
-      open(UU, pU, aU) {
-        this.lastOpenedJoinMs = UU;
-        const EU = {
-          joinMs: UU,
-          lateStart: aU,
+      open(CC, FC, zC) {
+        this.lastOpenedJoinMs = CC;
+        const IC = {
+          joinMs: CC,
+          lateStart: zC,
           firstView: null,
           frames: 0,
           durationMs: 0,
@@ -174,351 +174,351 @@ export const modules = {
           scriptMs: 0,
           keys: new Map,
           otherMs: 0,
-          timer: setTimeout(this.timedOut, Math.max(0, UU + VU - pU)),
+          timer: setTimeout(this.timedOut, Math.max(0, CC + tC - FC)),
           hiddenLogged: !1,
           endedAtMs: null,
           untilMs: 1 / 0,
           lateFrames: 0
         };
-        return this.window = EU, EU
+        return this.window = IC, IC
       }
-      setFirstView(UU, pU, aU) {
-        UU.firstView = pU, clearTimeout(UU.timer);
-        const EU = Math.min(pU.atMs + 2e4, UU.joinMs + VU);
-        UU.timer = setTimeout(this.timedOut, Math.max(0, EU - aU))
+      setFirstView(CC, FC, zC) {
+        CC.firstView = FC, clearTimeout(CC.timer);
+        const IC = Math.min(FC.atMs + 2e4, CC.joinMs + tC);
+        CC.timer = setTimeout(this.timedOut, Math.max(0, IC - zC))
       }
-      addToWindow(UU, pU) {
-        UU.frames++, UU.durationMs += pU.duration, UU.blockingMs += pU.blockingDuration, UU.scriptMs += (0, vU.s)(pU);
-        for (const aU of pU.scripts) {
-          const pU = qU(aU),
-            EU = UU.keys.get(pU);
-          void 0 !== EU ? (EU.ms += aU.duration, EU.count++) : UU.keys.size < 64 ? UU.keys.set(pU, {
-            ms: aU.duration,
+      addToWindow(CC, FC) {
+        CC.frames++, CC.durationMs += FC.duration, CC.blockingMs += FC.blockingDuration, CC.scriptMs += (0, pC.k)(FC);
+        for (const zC of FC.scripts) {
+          const FC = VC(zC),
+            IC = CC.keys.get(FC);
+          void 0 !== IC ? (IC.ms += zC.duration, IC.count++) : CC.keys.size < 64 ? CC.keys.set(FC, {
+            ms: zC.duration,
             count: 1,
-            names: WU(aU)
-          }) : UU.otherMs += aU.duration
+            names: WC(zC)
+          }) : CC.otherMs += zC.duration
         }
       }
       close() {
         this.deps.drain();
-        const UU = this.window;
-        null !== UU && (this.window = null, clearTimeout(UU.timer), this.logWindow(UU, null), this.loggedWindow = UU)
+        const CC = this.window;
+        null !== CC && (this.window = null, clearTimeout(CC.timer), this.logWindow(CC, null), this.loggedWindow = CC)
       }
-      logLateFrame(UU, pU) {
-        this.deps.log(`join late frame (window from ${Math.round(UU.joinMs)} ms): ${Math.round(pU.duration)} ms at ${Math.round(pU.startTime)} ms, blocking ${Math.round(pU.blockingDuration)}, script ${Math.round((0,vU.s)(pU))}`);
-        const aU = (0, DU.m)(pU.scripts)[0];
-        void 0 !== aU && this.deps.log(`join late s1 ${Math.round(aU.duration)} ms ${WU(aU)}`)
+      logLateFrame(CC, FC) {
+        this.deps.log(`join late frame (window from ${Math.round(CC.joinMs)} ms): ${Math.round(FC.duration)} ms at ${Math.round(FC.startTime)} ms, blocking ${Math.round(FC.blockingDuration)}, script ${Math.round((0,pC.k)(FC))}`);
+        const zC = (0, vC.p)(FC.scripts)[0];
+        void 0 !== zC && this.deps.log(`join late s1 ${Math.round(zC.duration)} ms ${WC(zC)}`)
       }
-      logWindow(UU, pU) {
-        var aU;
-        const EU = null !== (aU = UU.endedAtMs) && void 0 !== aU ? aU : performance.now(),
-          cU = [null === UU.firstView ? "no first view yet" : `first view +${((UU.firstView.atMs-UU.joinMs)/1e3).toFixed(1)} s (${UU.firstView.anchor})`, `window ${((EU-UU.joinMs)/1e3).toFixed(1)} s`, `${UU.frames} frames ${Math.round(UU.durationMs)} ms, blocking ${Math.round(UU.blockingMs)}, script ${Math.round(UU.scriptMs)}`, `keys ${UU.keys.size} (other ${Math.round(UU.otherMs)} ms)`];
-        null !== pU && cU.push(pU), this.deps.log(`join loafs${UU.lateStart?" (late start)":""}: ${cU.join(", ")}`);
-        [...UU.keys.values()].sort(((UU, pU) => pU.ms - UU.ms)).slice(0, 5).forEach(((UU, pU) => {
-          this.deps.log(`join s${pU+1} ${Math.round(UU.ms)} ms x${UU.count} ${UU.names}`)
+      logWindow(CC, FC) {
+        var zC;
+        const IC = null !== (zC = CC.endedAtMs) && void 0 !== zC ? zC : performance.now(),
+          wC = [null === CC.firstView ? "no first view yet" : `first view +${((CC.firstView.atMs-CC.joinMs)/1e3).toFixed(1)} s (${CC.firstView.anchor})`, `window ${((IC-CC.joinMs)/1e3).toFixed(1)} s`, `${CC.frames} frames ${Math.round(CC.durationMs)} ms, blocking ${Math.round(CC.blockingMs)}, script ${Math.round(CC.scriptMs)}`, `keys ${CC.keys.size} (other ${Math.round(CC.otherMs)} ms)`];
+        null !== FC && wC.push(FC), this.deps.log(`join loafs${CC.lateStart?" (late start)":""}: ${wC.join(", ")}`);
+        [...CC.keys.values()].sort(((CC, FC) => FC.ms - CC.ms)).slice(0, 5).forEach(((CC, FC) => {
+          this.deps.log(`join s${FC+1} ${Math.round(CC.ms)} ms x${CC.count} ${CC.names}`)
         }))
       }
-      logLongFrame(UU) {
-        const pU = UU.startTime + UU.duration,
-          aU = UU.renderStart > 0 ? pU - UU.renderStart : 0,
-          EU = UU.styleAndLayoutStart > 0 ? pU - UU.styleAndLayoutStart : 0;
-        this.deps.log(`loaf ${Math.round(UU.duration)} ms at ${Math.round(UU.startTime)} ms: blocking ${Math.round(UU.blockingDuration)}, script ${Math.round((0,vU.s)(UU))}, render ${Math.round(aU)}, style/layout ${Math.round(EU)}, ${UU.scripts.length} scripts, menus ${this.deps.openMenus()}`);
-        (0, DU.m)(UU.scripts).slice(0, 3).forEach(((UU, pU) => {
-          this.deps.log(`loaf s${pU+1} ${Math.round(UU.duration)} ms forced ${Math.round(UU.forcedStyleAndLayoutDuration)} ${WU(UU)}`)
-        })), (0, DU.j)(UU) && this.freezes.freeze(UU, 3)
+      logLongFrame(CC) {
+        const FC = CC.startTime + CC.duration,
+          zC = CC.renderStart > 0 ? FC - CC.renderStart : 0,
+          IC = CC.styleAndLayoutStart > 0 ? FC - CC.styleAndLayoutStart : 0;
+        this.deps.log(`loaf ${Math.round(CC.duration)} ms at ${Math.round(CC.startTime)} ms: blocking ${Math.round(CC.blockingDuration)}, script ${Math.round((0,pC.k)(CC))}, render ${Math.round(zC)}, style/layout ${Math.round(IC)}, ${CC.scripts.length} scripts, menus ${this.deps.openMenus()}`);
+        (0, vC.p)(CC.scripts).slice(0, 3).forEach(((CC, FC) => {
+          this.deps.log(`loaf s${FC+1} ${Math.round(CC.duration)} ms forced ${Math.round(CC.forcedStyleAndLayoutDuration)} ${WC(CC)}`)
+        })), (0, vC.k)(CC) && this.freezes.freeze(CC, 3)
       }
     }
 
-    function FU(UU, pU) {
-      const aU = new RU({
-        openMenus: pU,
-        log: UU => {
-          (0, dU.h)("frame", UU)
+    function RC(CC, FC) {
+      const zC = new HC({
+        openMenus: FC,
+        log: CC => {
+          (0, gC.l)("frame", CC)
         },
         drain: () => {
-          UU.drain()
+          CC.drain()
         }
       });
-      return "loaf" !== UU.kind || (UU.listen((UU => {
-        aU.onEntry(UU)
-      })), AU.n.subscribe("gameJoined", (() => {
-        aU.joined(performance.now())
-      })), AU.n.subscribe("gamePlayable", (() => {
-        aU.playable(performance.now())
-      })), (0, dU.t)((() => {
-        aU.hide()
-      })), aU.lateStart(performance.now())), aU
+      return "loaf" !== CC.kind || (CC.listen((CC => {
+        zC.onEntry(CC)
+      })), nC.k.subscribe("gameJoined", (() => {
+        zC.joined(performance.now())
+      })), nC.k.subscribe("gamePlayable", (() => {
+        zC.playable(performance.now())
+      })), (0, gC.u)((() => {
+        zC.hide()
+      })), zC.lateStart(performance.now())), zC
     }
-    var PU = aU(1790);
-    class IU {
+    var OC = zC(1765);
+    class bC {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.scripts = [], this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = UU => {
-          var pU;
-          const aU = UU;
-          this.add(aU.startTime, aU.duration, aU.blockingDuration, (0, vU.s)(aU), aU.scripts), null === (pU = this.listener) || void 0 === pU || pU.call(this, aU)
-        }, this.onLongTask = UU => {
-          this.add(UU.startTime, UU.duration, 0, 0)
-        }, this.loafObserver = (0, PU.e)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, PU.e)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.scripts = [], this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = CC => {
+          var FC;
+          const zC = CC;
+          this.add(zC.startTime, zC.duration, zC.blockingDuration, (0, pC.k)(zC), zC.scripts), null === (FC = this.listener) || void 0 === FC || FC.call(this, zC)
+        }, this.onLongTask = CC => {
+          this.add(CC.startTime, CC.duration, 0, 0)
+        }, this.loafObserver = (0, OC.e)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, OC.e)("longtask", this.onLongTask) ? "longtask" : null
       }
-      listen(UU) {
-        this.listener = UU
+      listen(CC) {
+        this.listener = CC
       }
       drain() {
-        var UU;
-        null === (UU = this.loafObserver) || void 0 === UU || UU.takeRecords().forEach(this.onLongFrame)
+        var CC;
+        null === (CC = this.loafObserver) || void 0 === CC || CC.takeRecords().forEach(this.onLongFrame)
       }
-      add(UU, pU, aU, EU) {
-        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : [];
-        this.scripts[this.next] = cU, this.entries.set([UU, pU, aU, EU], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(CC, FC, zC, IC) {
+        let wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : [];
+        this.scripts[this.next] = wC, this.entries.set([CC, FC, zC, IC], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(UU, pU) {
+      describe(CC, FC) {
         if (null === this.kind) return "long tasks n/a";
-        let aU = 0,
-          EU = 0,
-          cU = 0,
-          XU = 0;
-        for (let HU = 0; HU < this.size; HU++) {
-          const dU = 4 * HU,
-            sU = this.entries[dU] + this.entries[dU + 1];
-          sU > UU && sU <= pU + 2 && (aU++, EU += this.entries[dU + 1], cU += this.entries[dU + 2], XU += this.entries[dU + 3])
+        let zC = 0,
+          IC = 0,
+          wC = 0,
+          cC = 0;
+        for (let yC = 0; yC < this.size; yC++) {
+          const gC = 4 * yC,
+            kC = this.entries[gC] + this.entries[gC + 1];
+          kC > CC && kC <= FC + 2 && (zC++, IC += this.entries[gC + 1], wC += this.entries[gC + 2], cC += this.entries[gC + 3])
         }
-        const dU = "loaf" === this.kind && aU > 0 ? ` (blocking ${cU.toFixed(0)}, script ${XU.toFixed(0)})` : "";
-        return `${aU} ${this.kind} ${EU.toFixed(0)} ms${dU}`
+        const gC = "loaf" === this.kind && zC > 0 ? ` (blocking ${wC.toFixed(0)}, script ${cC.toFixed(0)})` : "";
+        return `${zC} ${this.kind} ${IC.toFixed(0)} ms${gC}`
       }
-      describeStraddler(UU, pU) {
-        for (let aU = 0; aU < this.size; aU++) {
-          const EU = 4 * aU,
-            cU = this.entries[EU],
-            XU = this.entries[EU + 1];
-          if (cU < pU && cU + XU > pU + 2) {
-            const EU = pU - Math.max(cU, UU);
-            let dU = 0;
-            for (const cU of this.scripts[aU]) dU += Math.max(0, Math.min(cU.startTime + cU.duration, pU) - Math.max(cU.startTime, UU));
-            const HU = "loaf" === this.kind ? ` (script ${dU.toFixed(0)})` : "";
-            return `${this.kind} past end ${XU.toFixed(0)} ms, ${EU.toFixed(0)} in it${HU}`
+      describeStraddler(CC, FC) {
+        for (let zC = 0; zC < this.size; zC++) {
+          const IC = 4 * zC,
+            wC = this.entries[IC],
+            cC = this.entries[IC + 1];
+          if (wC < FC && wC + cC > FC + 2) {
+            const IC = FC - Math.max(wC, CC);
+            let gC = 0;
+            for (const wC of this.scripts[zC]) gC += Math.max(0, Math.min(wC.startTime + wC.duration, FC) - Math.max(wC.startTime, CC));
+            const yC = "loaf" === this.kind ? ` (script ${gC.toFixed(0)})` : "";
+            return `${this.kind} past end ${cC.toFixed(0)} ms, ${IC.toFixed(0)} in it${yC}`
           }
         }
         return null
       }
     }
-    var ZU = aU(2760),
-      xU = aU(7096),
-      zU = aU(2938);
-    const BU = ["cube", "model", "sprite"],
-      uU = 5e3;
+    var xC = zC(2744),
+      ZC = zC(7106),
+      EC = zC(2946);
+    const QC = ["cube", "model", "sprite"],
+      DC = 5e3;
 
-    function YU(UU) {
-      return BU.map((pU => {
-        const aU = UU.filter((UU => UU.kind === pU)).length;
-        return `${pU} ${aU}`
+    function uC(CC) {
+      return QC.map((FC => {
+        const zC = CC.filter((CC => CC.kind === FC)).length;
+        return `${FC} ${zC}`
       })).join(", ")
     }
-    class NU {
+    class qC {
       constructor() {
         this.icons = [], this.doneMs = new Map
       }
-      see(UU, pU) {
-        if (null === UU || 0 === UU.length) return null;
-        this.icons = UU;
-        for (const EU of BU) {
-          const aU = UU.filter((UU => UU.kind === EU));
-          aU.every((UU => {
+      see(CC, FC) {
+        if (null === CC || 0 === CC.length) return null;
+        this.icons = CC;
+        for (const IC of QC) {
+          const zC = CC.filter((CC => CC.kind === IC));
+          zC.every((CC => {
             let {
-              drawn: pU
-            } = UU;
-            return pU
-          })) ? aU.length > 0 && !this.doneMs.has(EU) && this.doneMs.set(EU, pU) : this.doneMs.delete(EU)
+              drawn: FC
+            } = CC;
+            return FC
+          })) ? zC.length > 0 && !this.doneMs.has(IC) && this.doneMs.set(IC, FC) : this.doneMs.delete(IC)
         }
         if (this.blank().length > 0) return null;
-        const aU = [...this.doneMs].map((UU => {
-          let [pU, aU] = UU;
-          return `${pU} ${Math.round(aU)} ms`
+        const zC = [...this.doneMs].map((CC => {
+          let [FC, zC] = CC;
+          return `${FC} ${Math.round(zC)} ms`
         }));
-        return `creative list open to all ${UU.length} visible icons drawn: ${Math.round(pU)} ms (${YU(UU)}; last ${aU.join(", ")})`
+        return `creative list open to all ${CC.length} visible icons drawn: ${Math.round(FC)} ms (${uC(CC)}; last ${zC.join(", ")})`
       }
-      closed(UU) {
-        const pU = this.blank();
-        return 0 === pU.length ? null : `creative list closed after ${Math.round(UU)} ms, ${pU.length} of ${this.icons.length} visible icons not drawn (${YU(pU)})`
+      closed(CC) {
+        const FC = this.blank();
+        return 0 === FC.length ? null : `creative list closed after ${Math.round(CC)} ms, ${FC.length} of ${this.icons.length} visible icons not drawn (${uC(FC)})`
       }
       blank() {
-        return this.icons.filter((UU => {
+        return this.icons.filter((CC => {
           let {
-            drawn: pU
-          } = UU;
-          return !pU
+            drawn: FC
+          } = CC;
+          return !FC
         }))
       }
     }
-    const LU = new Map;
+    const dC = new Map;
 
-    function GU(UU) {
-      if (void 0 === LU.get(UU)) {
-        LU.set(UU, UU.startsWith("data:"));
-        const pU = new Image,
-          aU = () => {
-            LU.set(UU, !0)
+    function hC(CC) {
+      if (void 0 === dC.get(CC)) {
+        dC.set(CC, CC.startsWith("data:"));
+        const FC = new Image,
+          zC = () => {
+            dC.set(CC, !0)
           };
-        pU.onload = aU, pU.onerror = aU, pU.src = UU
+        FC.onload = zC, FC.onerror = zC, FC.src = CC
       }
-      return !0 === LU.get(UU)
+      return !0 === dC.get(CC)
     }
 
-    function SU(UU) {
-      const pU = document.querySelector(".CreativeItemSlots");
-      if (null === pU || !(0, zU.b)(pU)) return null;
-      const aU = pU.getBoundingClientRect(),
-        EU = ZU.gameBridge.latest("inventory").player.length,
-        cU = [];
-      for (const sU of pU.querySelectorAll(".LazyLoadedItemWrapper")) {
-        var XU, dU, HU;
+    function TC(CC) {
+      const FC = document.querySelector(".CreativeItemSlots");
+      if (null === FC || !(0, EC.d)(FC)) return null;
+      const zC = FC.getBoundingClientRect(),
+        IC = xC.gameBridge.latest("inventory").player.length,
+        wC = [];
+      for (const kC of FC.querySelectorAll(".LazyLoadedItemWrapper")) {
+        var cC, gC, yC;
         const {
-          top: pU,
-          bottom: hU,
-          height: DU
-        } = sU.getBoundingClientRect();
-        if (0 === DU || hU <= aU.top || pU >= aU.bottom) continue;
-        const vU = sU.querySelector("[data-inven-idx]");
-        if (null === vU) return null;
-        const AU = ZU.gameBridge.lookup("itemIcon", null !== (XU = (0, xU.h)(UU[Number(vU.dataset.invenIdx) - EU])) && void 0 !== XU ? XU : ""),
-          nU = null !== (dU = null === (HU = vU.querySelector(".DrawnBlockIcon")) || void 0 === HU ? void 0 : HU.style.backgroundImage) && void 0 !== dU ? dU : "";
-        "drawnBlock" === AU.kind ? cU.push({
+          top: FC,
+          bottom: GC,
+          height: vC
+        } = kC.getBoundingClientRect();
+        if (0 === vC || GC <= zC.top || FC >= zC.bottom) continue;
+        const pC = kC.querySelector("[data-inven-idx]");
+        if (null === pC) return null;
+        const nC = xC.gameBridge.lookup("itemIcon", null !== (cC = (0, ZC.h)(CC[Number(pC.dataset.invenIdx) - IC])) && void 0 !== cC ? cC : ""),
+          MC = null !== (gC = null === (yC = pC.querySelector(".DrawnBlockIcon")) || void 0 === yC ? void 0 : yC.style.backgroundImage) && void 0 !== gC ? gC : "";
+        "drawnBlock" === nC.kind ? wC.push({
           kind: "cube",
-          drawn: "" !== nU
-        }) : "model" === AU.kind ? cU.push({
+          drawn: "" !== MC
+        }) : "model" === nC.kind ? wC.push({
           kind: "model",
-          drawn: "" !== nU && !nU.includes(AU.url)
-        }) : cU.push({
+          drawn: "" !== MC && !MC.includes(nC.url)
+        }) : wC.push({
           kind: "sprite",
-          drawn: GU(AU.url)
+          drawn: hC(nC.url)
         })
       }
-      return cU
+      return wC
     }
 
-    function iU(UU, pU, aU) {
-      const EU = new NU;
-      let cU = !1;
-      const XU = () => {
-        const HU = performance.now() - pU;
-        if (!aU()) {
-          const UU = EU.closed(HU);
-          return void(null !== UU && (0, dU.h)("frame", UU))
+    function BC(CC, FC, zC) {
+      const IC = new qC;
+      let wC = !1;
+      const cC = () => {
+        const yC = performance.now() - FC;
+        if (!zC()) {
+          const CC = IC.closed(yC);
+          return void(null !== CC && (0, gC.l)("frame", CC))
         }
-        const sU = SU(UU.creativeItemIds());
-        cU ||= null !== sU;
-        const hU = EU.see(sU, HU);
-        null !== hU ? (0, dU.h)("frame", hU) : (cU || HU < uU) && requestAnimationFrame(XU)
+        const kC = TC(CC.creativeItemIds());
+        wC ||= null !== kC;
+        const GC = IC.see(kC, yC);
+        null !== GC ? (0, gC.l)("frame", GC) : (wC || yC < DC) && requestAnimationFrame(cC)
       };
-      XU()
+      cC()
     }
-    let jU = !1;
+    let XC = !1;
 
-    function eU() {
-      if (jU) return;
-      jU = !0;
-      let UU = 0,
-        pU = !1;
-      AU.n.subscribe("appManagerUpdated|menuStack", (EU => {
-        const cU = "inventory" === (0, sU.y)(EU);
-        if (cU && !pU) {
-          const EU = ++UU,
-            cU = performance.now();
-          Promise.resolve().then((() => aU(40373))).then((aU => {
-            iU(aU, cU, (() => pU && UU === EU))
+    function mC() {
+      if (XC) return;
+      XC = !0;
+      let CC = 0,
+        FC = !1;
+      nC.k.subscribe("appManagerUpdated|menuStack", (IC => {
+        const wC = "inventory" === (0, kC.t)(IC);
+        if (wC && !FC) {
+          const IC = ++CC,
+            wC = performance.now();
+          Promise.resolve().then((() => zC(40069))).then((zC => {
+            BC(zC, wC, (() => FC && CC === IC))
           }))
         }
-        pU = cU
+        FC = wC
       }))
     }
-    var QU = aU(45239);
-    const tU = 1e4;
+    var LC = zC(44992);
+    const lC = 1e4;
 
-    function JU(UU) {
-      return Math.round(UU).toString()
+    function eC(CC) {
+      return Math.round(CC).toString()
     }
 
-    function yU(UU, pU) {
-      return UU < 0 ? "not yet" : UU < pU ? "before the join" : `+${((UU-pU)/1e3).toFixed(1)} s`
+    function sC(CC, FC) {
+      return CC < 0 ? "not yet" : CC < FC ? "before the join" : `+${((CC-FC)/1e3).toFixed(1)} s`
     }
 
-    function kU(UU, pU, aU, EU, cU) {
-      const XU = aU.textureMs - pU.textureMs,
-        dU = aU.rasterMs - pU.rasterMs,
-        HU = aU.encodeMs - pU.encodeMs,
-        sU = aU.modelMs - pU.modelMs,
-        hU = aU.pageDraws - pU.pageDraws,
-        DU = aU.modelPageDraws - pU.modelPageDraws;
-      return `icons ${UU} (${yU(cU,EU)}): page ${hU+DU} drawn (models ${DU}), ${JU(XU+dU+HU+sU)} ms main thread (textures ${JU(XU)}, raster ${JU(dU)}, encode ${JU(HU)}, models ${JU(sU)}), longest piece ${JU(aU.maxMs)} ms; worker ${aU.workerDraws-pU.workerDraws} drawn, asked ${yU(aU.workerAskedMs,EU)}, started ${yU(aU.workerStartedMs,EU)}`
+    function jC(CC, FC, zC, IC, wC) {
+      const cC = zC.textureMs - FC.textureMs,
+        gC = zC.rasterMs - FC.rasterMs,
+        yC = zC.encodeMs - FC.encodeMs,
+        kC = zC.modelMs - FC.modelMs,
+        GC = zC.pageDraws - FC.pageDraws,
+        vC = zC.modelPageDraws - FC.modelPageDraws;
+      return `icons ${CC} (${sC(wC,IC)}): page ${GC+vC} drawn (models ${vC}), ${eC(cC+gC+yC+kC)} ms main thread (textures ${eC(cC)}, raster ${eC(gC)}, encode ${eC(yC)}, models ${eC(kC)}), longest piece ${eC(zC.maxMs)} ms; worker ${zC.workerDraws-FC.workerDraws} drawn, asked ${sC(zC.workerAskedMs,IC)}, started ${sC(zC.workerStartedMs,IC)}`
     }
-    let oU = !1,
-      gU = null;
+    let KC = !1,
+      YC = null;
 
-    function mU(UU, pU, aU) {
-      (0, dU.h)("frame", kU(UU, pU, (0, QU.d)(), aU, performance.now()))
+    function rC(CC, FC, zC) {
+      (0, gC.l)("frame", jC(CC, FC, (0, LC.b)(), zC, performance.now()))
     }
-    var wU = aU(13921),
-      OU = aU(3971);
-    const Up = 250,
-      pp = 40,
-      ap = 240,
-      Ep = "ChatInput";
-    let cp = !1;
+    var AC = zC(13921),
+      oC = zC(3988);
+    const CF = 250,
+      FF = 40,
+      zF = 240,
+      IF = "ChatInput";
+    let wF = !1;
 
-    function Xp(UU) {
-      let pU = 0;
-      return aU => {
-        pU >= UU || (pU++, (0, dU.h)("frame", `${aU}${pU===UU?" (last of these lines)":""}`))
+    function cF(CC) {
+      let FC = 0;
+      return zC => {
+        FC >= CC || (FC++, (0, gC.l)("frame", `${zC}${FC===CC?" (last of these lines)":""}`))
       }
     }
 
-    function dp() {
-      if (cp) return;
-      cp = !0;
-      const UU = Xp(pp),
-        pU = Xp(pp),
-        aU = Xp(ap);
-      let EU = 0,
-        cU = !1,
-        dU = 0,
-        HU = 0,
-        sU = 0,
-        hU = 0,
-        DU = null;
+    function gF() {
+      if (wF) return;
+      wF = !0;
+      const CC = cF(FF),
+        FC = cF(FF),
+        zC = cF(zF);
+      let IC = 0,
+        wC = !1,
+        gC = 0,
+        yC = 0,
+        kC = 0,
+        GC = 0,
+        vC = null;
 
-      function vU() {
-        null !== DU && (clearTimeout(DU), DU = null), 0 !== sU && (aU(`chat keys ${sU} in ${(0,XU.b)(performance.now()-hU)} ms from ${(0,XU.b)(hU)} ms`), sU = 0, HU++)
+      function pC() {
+        null !== vC && (clearTimeout(vC), vC = null), 0 !== kC && (zC(`chat keys ${kC} in ${(0,cC.b)(performance.now()-GC)} ms from ${(0,cC.b)(GC)} ms`), kC = 0, yC++)
       }
 
-      function AU() {
-        let pU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        EU = performance.now(), cU = !1, dU = 0, HU = 0, UU(`chat ${pU?"already open":"opened"} at ${(0,XU.b)(EU)} ms`)
+      function nC() {
+        let FC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        IC = performance.now(), wC = !1, gC = 0, yC = 0, CC(`chat ${FC?"already open":"opened"} at ${(0,cC.b)(IC)} ms`)
       }
 
-      function nU() {
-        vU();
-        const UU = performance.now();
-        pU(`chat closed (${cU?"sent":"not sent"}) at ${(0,XU.b)(UU)} ms: open ${(0,XU.b)(UU-EU)} ms, ${dU} keys in ${HU} batches`)
-      }(0, OU.m)((() => {
-        (0, OU.d)() ? AU(): nU()
-      })), (0, OU.o)((() => {
-        (0, OU.d)() && (cU = !0)
-      })), document.addEventListener("input", (UU => {
-        (0, OU.d)() && UU.target instanceof HTMLElement && UU.target.classList.contains(Ep) && (dU++, 0 === sU && (hU = performance.now(), DU = setTimeout(vU, Up)), sU++)
+      function MC() {
+        pC();
+        const CC = performance.now();
+        FC(`chat closed (${wC?"sent":"not sent"}) at ${(0,cC.b)(CC)} ms: open ${(0,cC.b)(CC-IC)} ms, ${gC} keys in ${yC} batches`)
+      }(0, oC.g)((() => {
+        (0, oC.b)() ? nC(): MC()
+      })), (0, oC.i)((() => {
+        (0, oC.b)() && (wC = !0)
+      })), document.addEventListener("input", (CC => {
+        (0, oC.b)() && CC.target instanceof HTMLElement && CC.target.classList.contains(IF) && (gC++, 0 === kC && (GC = performance.now(), vC = setTimeout(pC, CF)), kC++)
       }), {
         capture: !0,
         passive: !0
-      }), (0, OU.d)() && AU(!0)
+      }), (0, oC.b)() && nC(!0)
     }
-    var Hp = aU(45232),
-      sp = aU(55282);
+    var yF = zC(44983),
+      kF = zC(54931);
 
-    function hp(UU, pU) {
-      const aU = [`chunks +${(0,sp.b)(UU.chunksReceived,pU.chunksReceived)} got`, `+${(0,sp.b)(UU.chunksCancelled,pU.chunksCancelled)} cancelled`];
-      UU.chunksStored >= 0 && aU.push(`${UU.chunksStored} stored`);
-      const EU = `jobs +${(0,sp.b)(UU.jobsSent,pU.jobsSent)} sent, +${(0,sp.b)(UU.jobsDone,pU.jobsDone)} done, ${UU.jobsInFlight} in flight`;
-      return `${aU.join(", ")}; ${EU}; workers ${UU.workersLive} live, ${UU.workersRetired} retired`
+    function GF(CC, FC) {
+      const zC = [`chunks +${(0,kF.d)(CC.chunksReceived,FC.chunksReceived)} got`, `+${(0,kF.d)(CC.chunksCancelled,FC.chunksCancelled)} cancelled`];
+      CC.chunksStored >= 0 && zC.push(`${CC.chunksStored} stored`);
+      const IC = `jobs +${(0,kF.d)(CC.jobsSent,FC.jobsSent)} sent, +${(0,kF.d)(CC.jobsDone,FC.jobsDone)} done, ${CC.jobsInFlight} in flight`;
+      return `${zC.join(", ")}; ${IC}; workers ${CC.workersLive} live, ${CC.workersRetired} retired`
     }
-    class Dp {
+    class vF {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -538,15 +538,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new Hp.c, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new yF.b, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(UU) {
-        this.source = UU
+      setSource(CC) {
+        this.source = CC
       }
-      start(UU) {
+      start(CC) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -556,120 +556,120 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = UU
+        }, this.lastMs = CC
       }
-      take(UU) {
-        var pU;
-        const aU = [];
-        if (!0 === (null === (pU = this.source) || void 0 === pU ? void 0 : pU.call(this, this.now)) && (EU = this.now, cU = this.before, EU.chunksReceived !== cU.chunksReceived || EU.chunksCancelled !== cU.chunksCancelled || EU.chunksStored !== cU.chunksStored || EU.jobsSent !== cU.jobsSent || EU.jobsDone !== cU.jobsDone || EU.jobsInFlight !== cU.jobsInFlight || EU.workersLive !== cU.workersLive || EU.workersRetired !== cU.workersRetired)) {
-          aU.push(hp(this.now, this.before));
-          const UU = this.before;
-          this.before = this.now, this.now = UU
+      take(CC) {
+        var FC;
+        const zC = [];
+        if (!0 === (null === (FC = this.source) || void 0 === FC ? void 0 : FC.call(this, this.now)) && (IC = this.now, wC = this.before, IC.chunksReceived !== wC.chunksReceived || IC.chunksCancelled !== wC.chunksCancelled || IC.chunksStored !== wC.chunksStored || IC.jobsSent !== wC.jobsSent || IC.jobsDone !== wC.jobsDone || IC.jobsInFlight !== wC.jobsInFlight || IC.workersLive !== wC.workersLive || IC.workersRetired !== wC.workersRetired)) {
+          zC.push(GF(this.now, this.before));
+          const CC = this.before;
+          this.before = this.now, this.now = CC
         }
-        var EU, cU;
-        const XU = this.hidden.totals(UU),
-          dU = XU.changes - this.hiddenBefore.changes,
-          HU = XU.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((dU > 0 || HU > 0) && (aU.push((0, Hp.f)({
-            changes: dU,
-            hiddenMs: HU
-          })), this.hiddenBefore = XU), 0 === aU.length) return null;
-        const sU = `load ${Math.round((UU-this.lastMs)/1e3)}s: ${aU.join("; ")}`;
-        return this.lastMs = UU, sU
+        var IC, wC;
+        const cC = this.hidden.totals(CC),
+          gC = cC.changes - this.hiddenBefore.changes,
+          yC = cC.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((gC > 0 || yC > 0) && (zC.push((0, yF.f)({
+            changes: gC,
+            hiddenMs: yC
+          })), this.hiddenBefore = cC), 0 === zC.length) return null;
+        const kC = `load ${Math.round((CC-this.lastMs)/1e3)}s: ${zC.join("; ")}`;
+        return this.lastMs = CC, kC
       }
     }
-    class vp {
+    class pF {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(UU, pU, aU) {
-        this.count++, "paced" === UU ? this.paced++ : "skipped" === UU && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = pU, this.longestAhead = aU)
+      add(CC, FC, zC) {
+        this.count++, "paced" === CC ? this.paced++ : "skipped" === CC && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = FC, this.longestAhead = zC)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const UU = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${UU} other, longest ${this.longest} in ${(0,XU.b)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const CC = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${CC} other, longest ${this.longest} in ${(0,cC.b)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const Ap = 4294967295,
-      np = 6e4;
+    const nF = 4294967295,
+      MF = 6e4;
 
-    function Mp(UU) {
-      return UU.total = -1, UU.images = -1, UU.largest = -1, UU.growth = -1, UU
+    function NF(CC) {
+      return CC.total = -1, CC.images = -1, CC.largest = -1, CC.growth = -1, CC
     }
 
-    function Kp(UU) {
-      return UU >= 0 ? Math.ceil(UU / 1024) : "n/a"
+    function iF(CC) {
+      return CC >= 0 ? Math.ceil(CC / 1024) : "n/a"
     }
 
-    function Vp(UU, pU, aU) {
-      null === pU ? (0, dU.h)("frame", UU) : UU.length + 2 + pU.length <= 360 ? (0, dU.h)("frame", `${UU}; ${pU}`) : ((0, dU.h)("frame", UU), (0, dU.h)("frame", `${aU}: ${pU}`))
+    function tF(CC, FC, zC) {
+      null === FC ? (0, gC.l)("frame", CC) : CC.length + 2 + FC.length <= 360 ? (0, gC.l)("frame", `${CC}; ${FC}`) : ((0, gC.l)("frame", CC), (0, gC.l)("frame", `${zC}: ${FC}`))
     }
 
-    function bp(UU) {
-      return `uploaded ${UU.opened.total} bytes, frame before ${pU=UU.before.total,pU>=0?pU:"n/a"}`;
-      var pU
+    function JF(CC) {
+      return `uploaded ${CC.opened.total} bytes, frame before ${FC=CC.before.total,FC>=0?FC:"n/a"}`;
+      var FC
     }
 
-    function Cp(UU) {
+    function fF(CC) {
       const {
-        opened: pU,
-        before: aU
-      } = UU, EU = UU.join > 0 ? `${Math.round(UU.sinceJoinMs)} ms into join ${UU.join}` : "join n/a";
-      return `KiB images ${Kp(pU.images)}+${Kp(aU.images)}, largest ${Kp(Math.max(pU.largest,aU.largest))}, growth ${Kp(pU.growth)}+${Kp(aU.growth)}, after ${Kp(UU.after)}; ${EU}`
+        opened: FC,
+        before: zC
+      } = CC, IC = CC.join > 0 ? `${Math.round(CC.sinceJoinMs)} ms into join ${CC.join}` : "join n/a";
+      return `KiB images ${iF(FC.images)}+${iF(zC.images)}, largest ${iF(Math.max(FC.largest,zC.largest))}, growth ${iF(FC.growth)}+${iF(zC.growth)}, after ${iF(CC.after)}; ${IC}`
     }
-    class rp {
+    class UF {
       constructor() {
-        this.current = Mp({}), this.before = Mp({}), this.pause = null, this.sizes = [0, 0, 0, 0, 0], this.join = 0, this.joinedMs = 0, this.missedMs = 0, this.joinBytes = -1, this.joinFrames = 0, this.joinOpen = !1
+        this.current = NF({}), this.before = NF({}), this.pause = null, this.sizes = [0, 0, 0, 0, 0], this.join = 0, this.joinedMs = 0, this.missedMs = 0, this.joinBytes = -1, this.joinFrames = 0, this.joinOpen = !1
       }
-      joined(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
-        return this.endJoin(UU), this.join++, this.joinedMs = pU, this.missedMs = UU - pU, this.joinBytes = -1, this.joinFrames = 0, this.joinOpen = !0, this.sizes.fill(0), this.join
+      joined(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
+        return this.endJoin(CC), this.join++, this.joinedMs = FC, this.missedMs = CC - FC, this.joinBytes = -1, this.joinFrames = 0, this.joinOpen = !0, this.sizes.fill(0), this.join
       }
-      inJoinWindow(UU) {
-        return this.join > 0 && UU - this.joinedMs < np
+      inJoinWindow(CC) {
+        return this.join > 0 && CC - this.joinedMs < MF
       }
       counted() {
         return this.current.total >= 0
       }
-      endJoin(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const aU = UU - this.joinedMs;
-        if (this.joinOpen && !(pU && aU < np) && (this.joinOpen = !1, this.joinBytes >= 0)) {
-          const UU = this.missedMs > 0 ? `, its first ${(0,XU.b)(this.missedMs/1e3)} s not counted` : "";
-          (0, dU.h)("frame", `join ${this.join} uploaded ${this.joinBytes} bytes in ${this.joinFrames} drawn frames, first ${(0,XU.b)(Math.min(aU,np)/1e3)} s${UU}`)
+      endJoin(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const zC = CC - this.joinedMs;
+        if (this.joinOpen && !(FC && zC < MF) && (this.joinOpen = !1, this.joinBytes >= 0)) {
+          const CC = this.missedMs > 0 ? `, its first ${(0,cC.b)(this.missedMs/1e3)} s not counted` : "";
+          (0, gC.l)("frame", `join ${this.join} uploaded ${this.joinBytes} bytes in ${this.joinFrames} drawn frames, first ${(0,cC.b)(Math.min(zC,MF)/1e3)} s${CC}`)
         }
       }
-      drawn(UU) {
-        const pU = this.current;
-        this.current = Mp(this.before), this.before = UU ? pU : Mp(pU), UU || (this.pause = null)
+      drawn(CC) {
+        const FC = this.current;
+        this.current = NF(this.before), this.before = CC ? FC : NF(FC), CC || (this.pause = null)
       }
-      frame(UU, pU, aU, cU) {
-        const XU = null === UU ? Ap : UU.headerWord(EU.mb.UploadBytes);
-        if (null === UU || XU === Ap) return;
-        if (this.joinOpen && this.inJoinWindow(pU) && (this.joinBytes = Math.max(this.joinBytes, 0) + XU, aU && this.joinFrames++), !cU) return;
-        const dU = this.current;
-        dU.total = Math.max(dU.total, 0) + XU, dU.images = Math.max(dU.images, 0) + UU.headerWord(EU.mb.UploadImageBytes), dU.largest = Math.max(dU.largest, UU.headerWord(EU.mb.UploadLargestImage)), dU.growth = Math.max(dU.growth, 0) + UU.headerWord(EU.mb.GrowthCopyBytes), null !== this.pause && (this.pause.after = dU.total)
+      frame(CC, FC, zC, wC) {
+        const cC = null === CC ? nF : CC.headerWord(IC.bb.UploadBytes);
+        if (null === CC || cC === nF) return;
+        if (this.joinOpen && this.inJoinWindow(FC) && (this.joinBytes = Math.max(this.joinBytes, 0) + cC, zC && this.joinFrames++), !wC) return;
+        const gC = this.current;
+        gC.total = Math.max(gC.total, 0) + cC, gC.images = Math.max(gC.images, 0) + CC.headerWord(IC.bb.UploadImageBytes), gC.largest = Math.max(gC.largest, CC.headerWord(IC.bb.UploadLargestImage)), gC.growth = Math.max(gC.growth, 0) + CC.headerWord(IC.bb.GrowthCopyBytes), null !== this.pause && (this.pause.after = gC.total)
       }
-      closed(UU, pU) {
+      closed(CC, FC) {
         this.pause = null;
         const {
-          current: aU,
-          before: EU
+          current: zC,
+          before: IC
         } = this;
-        if (UU >= 2e3 || aU.total < 0 || EU.total < 0 || !this.inJoinWindow(pU)) return;
-        const cU = (aU.total + EU.total) / 1048576;
-        this.sizes[cU < .5 ? 0 : cU <= 2 ? 1 : cU <= 4 ? 2 : cU <= 8 ? 3 : 4]++
+        if (CC >= 2e3 || zC.total < 0 || IC.total < 0 || !this.inJoinWindow(FC)) return;
+        const wC = (zC.total + IC.total) / 1048576;
+        this.sizes[wC < .5 ? 0 : wC <= 2 ? 1 : wC <= 4 ? 2 : wC <= 8 ? 3 : 4]++
       }
-      longFrame(UU, pU) {
+      longFrame(CC, FC) {
         if (!this.counted()) return null;
-        const aU = Math.max(0, pU - UU - this.joinedMs);
+        const zC = Math.max(0, FC - CC - this.joinedMs);
         return this.pause = {
           opened: {
             ...this.current
@@ -679,103 +679,103 @@ export const modules = {
           },
           after: -1,
           join: this.join,
-          sinceJoinMs: aU
+          sinceJoinMs: zC
         }, this.pause
       }
       takeSizes() {
         const {
-          sizes: UU
-        } = this, pU = UU.some((UU => UU > 0)) ? `upload MiB .5/2/4/8: ${UU.join("/")}` : null;
-        return UU.fill(0), pU
+          sizes: CC
+        } = this, FC = CC.some((CC => CC > 0)) ? `upload MiB .5/2/4/8: ${CC.join("/")}` : null;
+        return CC.fill(0), FC
       }
     }
-    const Tp = 2e4,
-      fp = 5e3,
-      Wp = 6e4,
-      qp = 250,
-      lp = 10,
-      Rp = 6e4,
-      Fp = 40,
-      Pp = 2,
-      Ip = 8192;
+    const SF = 2e4,
+      PF = 5e3,
+      WF = 6e4,
+      VF = 250,
+      aF = 10,
+      HF = 6e4,
+      RF = 40,
+      OF = 2,
+      bF = 8192;
 
-    function Zp(UU) {
-      return UU.mainMs = 0, UU.renderMs = 0, UU.ticks = 0, UU.tickMs = 0, UU.rafs = 0, UU.pendingBefore = -1, UU.pendingMax = -1, UU.pendingAfter = -1, UU
+    function xF(CC) {
+      return CC.mainMs = 0, CC.renderMs = 0, CC.ticks = 0, CC.tickMs = 0, CC.rafs = 0, CC.pendingBefore = -1, CC.pendingMax = -1, CC.pendingAfter = -1, CC
     }
 
-    function xp() {
-      return Zp({})
+    function ZF() {
+      return xF({})
     }
-    class zp {
+    class EF {
       constructor() {
-        this.intervals = new Float64Array(Ip), this.totals = xp(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new vp, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(bF), this.totals = ZF(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new pF, this.shown = 0, this.dropped = 0
       }
       reset() {
-        Zp(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        xF(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
 
-    function Bp() {
-      var UU, pU;
-      const aU = hU.d.stack();
-      return [null !== (UU = null === (pU = (0, HU.g)(aU)) || void 0 === pU ? void 0 : pU.toLowerCase()) && void 0 !== UU ? UU : null, (0, sU.y)(aU)].filter((UU => null !== UU)).join("+") || "none"
+    function QF() {
+      var CC, FC;
+      const zC = GC.f.stack();
+      return [null !== (CC = null === (FC = (0, yC.h)(zC)) || void 0 === FC ? void 0 : FC.toLowerCase()) && void 0 !== CC ? CC : null, (0, kC.t)(zC)].filter((CC => null !== CC)).join("+") || "none"
     }
-    class Yp {
+    class DF {
       constructor() {
-        this.longTasks = new IU, this.loafScripts = FU(this.longTasks, Bp), this.summary = new zp, this.current = xp(), this.uploads = new rp, this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = lp, this.joinLines = 0, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new Dp, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+        this.longTasks = new bC, this.loafScripts = RC(this.longTasks, QF), this.summary = new EF, this.current = ZF(), this.uploads = new UF, this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = aF, this.joinLines = 0, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new vF, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (UU, pU, aU, cU, XU, dU) => {
-          this.ahead = UU.headerWord(EU.mb.Pacing) & EU.Qb.AheadMask, this.frame(pU, aU, cU, XU, UU.headerWord(EU.mb.RenderUs) / 1e3, UU.headerWord(EU.mb.TicksRun), dU, UU.headerWord(EU.mb.RenderPending), UU)
-        }, this.wasmPeekPaced = UU => {
-          const pU = performance.now();
-          this.frame(pU, pU, "paced", UU, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (UU, pU, aU) => {
-          this.frame(UU, pU, "drawn", aU, pU - UU, 0, 0, -1)
-        }, this.jsTick = UU => {
-          this.current.mainMs += UU, this.current.ticks++, this.current.tickMs += UU
+        }, this.wasmFrame = (CC, FC, zC, wC, cC, gC) => {
+          this.ahead = CC.headerWord(IC.bb.Pacing) & IC.ub.AheadMask, this.frame(FC, zC, wC, cC, CC.headerWord(IC.bb.RenderUs) / 1e3, CC.headerWord(IC.bb.TicksRun), gC, CC.headerWord(IC.bb.RenderPending), CC)
+        }, this.wasmPeekPaced = CC => {
+          const FC = performance.now();
+          this.frame(FC, FC, "paced", CC, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (CC, FC, zC) => {
+          this.frame(CC, FC, "drawn", zC, FC - CC, 0, 0, -1)
+        }, this.jsTick = CC => {
+          this.current.mainMs += CC, this.current.ticks++, this.current.tickMs += CC
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const UU = performance.now();
-          let pU = 0;
+          const CC = performance.now();
+          let FC = 0;
           this.longTasks.drain();
-          for (const aU of this.waiting) {
-            if (aU.dueMs > UU) {
-              this.waiting[pU++] = aU;
+          for (const zC of this.waiting) {
+            if (zC.dueMs > CC) {
+              this.waiting[FC++] = zC;
               continue
             }
-            const EU = [`long frame ${(0,XU.b)(aU.intervalMs)} ms ending at ${(0,XU.b)(aU.endMs)} ms: main ${(0,XU.b)(aU.mainMs)} (render ${(0,XU.b)(aU.renderMs)}, ${aU.ticks} ticks ${(0,XU.b)(aU.tickMs)}), outside ${(0,XU.b)(aU.intervalMs-aU.mainMs)}`, `${aU.rafs} rafs`];
-            aU.pendingBefore >= 0 && EU.push(`pending ${aU.pendingBefore} -> ${aU.pendingAfter} (max ${aU.pendingMax})`), EU.push(this.longTasks.describe(aU.endMs - aU.intervalMs, aU.endMs));
-            const cU = this.longTasks.describeStraddler(aU.endMs - aU.intervalMs, aU.endMs);
-            null !== cU && EU.push(cU), null !== aU.uploads && EU.push(bp(aU.uploads)), Vp(EU.join("; "), aU.uploads && Cp(aU.uploads), `long frame ending at ${(0,XU.b)(aU.endMs)} ms`)
+            const IC = [`long frame ${(0,cC.b)(zC.intervalMs)} ms ending at ${(0,cC.b)(zC.endMs)} ms: main ${(0,cC.b)(zC.mainMs)} (render ${(0,cC.b)(zC.renderMs)}, ${zC.ticks} ticks ${(0,cC.b)(zC.tickMs)}), outside ${(0,cC.b)(zC.intervalMs-zC.mainMs)}`, `${zC.rafs} rafs`];
+            zC.pendingBefore >= 0 && IC.push(`pending ${zC.pendingBefore} -> ${zC.pendingAfter} (max ${zC.pendingMax})`), IC.push(this.longTasks.describe(zC.endMs - zC.intervalMs, zC.endMs));
+            const wC = this.longTasks.describeStraddler(zC.endMs - zC.intervalMs, zC.endMs);
+            null !== wC && IC.push(wC), null !== zC.uploads && IC.push(JF(zC.uploads)), tF(IC.join("; "), zC.uploads && fF(zC.uploads), `long frame ending at ${(0,cC.b)(zC.endMs)} ms`)
           }
-          this.waiting.length = pU, pU > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - UU))
+          this.waiting.length = FC, FC > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - CC))
         }, this.flush = () => {
           this.flushTimer = null;
-          const UU = performance.now(),
-            pU = Math.round((UU - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = UU, this.scheduleFlush();
-          if (this.logSummary(pU) || this.inGameSinceFlush) {
-            const pU = this.loadLine.take(UU);
-            null !== pU && (0, dU.h)("frame", pU)
+          const CC = performance.now(),
+            FC = Math.round((CC - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = CC, this.scheduleFlush();
+          if (this.logSummary(FC) || this.inGameSinceFlush) {
+            const FC = this.loadLine.take(CC);
+            null !== FC && (0, gC.l)("frame", FC)
           }
-          this.uploads.endJoin(UU, !0), this.inGameSinceFlush = !1, this.summary.reset()
+          this.uploads.endJoin(CC, !0), this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(UU, pU) {
-        var aU;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, dU.h)("frame", `start: ${UU} client, ${pU}, dpr ${window.devicePixelRatio}, long tasks ${null!==(aU=this.longTasks.kind)&&void 0!==aU?aU:"n/a"}; a summary each ${Tp/1e3} s in game (${fp/1e3} s for the first ${Wp/1e3} s), outliers over ${qp} ms`)
+      start(CC, FC) {
+        var zC;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, gC.l)("frame", `start: ${CC} client, ${FC}, dpr ${window.devicePixelRatio}, long tasks ${null!==(zC=this.longTasks.kind)&&void 0!==zC?zC:"n/a"}; a summary each ${SF/1e3} s in game (${PF/1e3} s for the first ${WF/1e3} s), outliers over ${VF} ms`)
       }
-      setLoadCounts(UU) {
-        this.loadLine.setSource(UU)
+      setLoadCounts(CC) {
+        this.loadLine.setSource(CC)
       }
       joined() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.startedMs = performance.now(), UU && (this.joinLines = this.uploads.joined(this.startedMs, pU) <= Pp ? Fp : 0), this.scheduleFlush()
+        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.startedMs = performance.now(), CC && (this.joinLines = this.uploads.joined(this.startedMs, FC) <= OF ? RF : 0), this.scheduleFlush()
       }
       left() {
         this.uploads.endJoin(performance.now())
@@ -785,159 +785,159 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const UU = performance.now() - this.startedMs < Wp;
-        this.flushTimer = setTimeout(this.flush, UU ? fp : Tp)
+        const CC = performance.now() - this.startedMs < WF;
+        this.flushTimer = setTimeout(this.flush, CC ? PF : SF)
       }
-      frame(UU, pU, aU, EU, XU, dU, HU, sU) {
-        let hU = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-        const DU = (0, cU.e)(aU);
-        if (!EU) return this.uploads.frame(hU, UU, DU, !1), this.restart(), void(this.lastPending = sU);
-        const vU = this.current;
-        if (DU) {
-          const pU = this.lastDrawnStartMs >= 0;
-          pU && (vU.pendingAfter = this.lastPending, this.closeInterval(UU - this.lastDrawnStartMs, UU)), this.lastDrawnStartMs = UU, Zp(vU).pendingBefore = this.lastPending, this.uploads.drawn(pU), this.summary.undrawn.drawn()
-        } else this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(aU, pU - this.lastDrawnStartMs, this.ahead);
-        this.uploads.frame(hU, UU, DU, !0), vU.mainMs += pU - UU, vU.renderMs += XU, vU.ticks += dU, vU.tickMs += HU, vU.pendingMax = Math.max(vU.pendingMax, sU), this.lastPending = sU, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, sU)
+      frame(CC, FC, zC, IC, cC, gC, yC, kC) {
+        let GC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+        const vC = (0, wC.b)(zC);
+        if (!IC) return this.uploads.frame(GC, CC, vC, !1), this.restart(), void(this.lastPending = kC);
+        const pC = this.current;
+        if (vC) {
+          const FC = this.lastDrawnStartMs >= 0;
+          FC && (pC.pendingAfter = this.lastPending, this.closeInterval(CC - this.lastDrawnStartMs, CC)), this.lastDrawnStartMs = CC, xF(pC).pendingBefore = this.lastPending, this.uploads.drawn(FC), this.summary.undrawn.drawn()
+        } else this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(zC, FC - this.lastDrawnStartMs, this.ahead);
+        this.uploads.frame(GC, CC, vC, !0), pC.mainMs += FC - CC, pC.renderMs += cC, pC.ticks += gC, pC.tickMs += yC, pC.pendingMax = Math.max(pC.pendingMax, kC), this.lastPending = kC, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, kC)
       }
-      closeInterval(UU, pU) {
-        const aU = this.summary,
-          EU = this.current;
-        aU.frames < Ip && (aU.intervals[aU.frames] = UU), aU.frames++, aU.maxMs = Math.max(aU.maxMs, UU), (0, wU.v)(UU), this.uploads.closed(UU, pU);
-        const cU = aU.totals;
-        cU.mainMs += EU.mainMs, cU.renderMs += EU.renderMs, cU.ticks += EU.ticks, cU.tickMs += EU.tickMs, cU.rafs += EU.rafs, UU > 50 && aU.slow++, UU > qp && this.outlier(UU, pU)
+      closeInterval(CC, FC) {
+        const zC = this.summary,
+          IC = this.current;
+        zC.frames < bF && (zC.intervals[zC.frames] = CC), zC.frames++, zC.maxMs = Math.max(zC.maxMs, CC), (0, AC.z)(CC), this.uploads.closed(CC, FC);
+        const wC = zC.totals;
+        wC.mainMs += IC.mainMs, wC.renderMs += IC.renderMs, wC.ticks += IC.ticks, wC.tickMs += IC.tickMs, wC.rafs += IC.rafs, CC > 50 && zC.slow++, CC > VF && this.outlier(CC, FC)
       }
-      outlier(UU, pU) {
-        const aU = Math.floor((pU - this.lastRefillMs) / Rp);
-        if (aU > 0 && (this.tokens = Math.min(lp, this.tokens + aU), this.lastRefillMs += aU * Rp), this.tokens > 0) this.tokens--;
+      outlier(CC, FC) {
+        const zC = Math.floor((FC - this.lastRefillMs) / HF);
+        if (zC > 0 && (this.tokens = Math.min(aF, this.tokens + zC), this.lastRefillMs += zC * HF), this.tokens > 0) this.tokens--;
         else {
-          if (!(this.joinLines > 0 && this.uploads.counted() && this.uploads.inJoinWindow(pU))) return void this.summary.dropped++;
+          if (!(this.joinLines > 0 && this.uploads.counted() && this.uploads.inJoinWindow(FC))) return void this.summary.dropped++;
           this.joinLines--
         }
         this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: pU,
-          intervalMs: UU,
+          endMs: FC,
+          intervalMs: CC,
           dueMs: performance.now() + 1e3,
-          uploads: this.uploads.longFrame(UU, pU)
+          uploads: this.uploads.longFrame(CC, FC)
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)
       }
-      logSummary(UU) {
-        const pU = this.summary,
-          aU = pU.totals;
-        if (0 === pU.frames) return pU.undrawn.count > 0 && (0, dU.h)("frame", `${UU}s: no frames drawn, ${pU.undrawn.describe()}; pending max ${aU.pendingMax}`), pU.undrawn.count > 0;
-        const EU = pU.intervals.subarray(0, Math.min(pU.frames, Ip)).sort(),
-          cU = [`${pU.frames} frames, median ${(0,XU.b)((0,XU.d)(EU,.5))} p95 ${(0,XU.b)((0,XU.d)(EU,.95))} max ${(0,XU.b)(pU.maxMs)} ms, ${pU.slow} over 50, ${pU.shown+pU.dropped} over ${qp}`, `${aU.rafs} rafs, ${pU.undrawn.describe()}`, `main ${(0,XU.b)(aU.mainMs)} ms (render ${(0,XU.b)(aU.renderMs)}, ${aU.ticks} ticks ${(0,XU.b)(aU.tickMs)})`];
-        return aU.pendingMax >= 0 && cU.push(`pending max ${aU.pendingMax}`), this.ahead >= 0 && cU.push(`${this.ahead} frames ahead`), cU.push(`outliers ${pU.shown} logged, ${pU.dropped} dropped`), this.loafScripts.dropped > 0 && cU.push(`loaf lines dropped ${this.loafScripts.dropped}`), Vp(`${UU}s: ${cU.join("; ")}`, this.uploads.takeSizes(), `${UU}s`), !0
+      logSummary(CC) {
+        const FC = this.summary,
+          zC = FC.totals;
+        if (0 === FC.frames) return FC.undrawn.count > 0 && (0, gC.l)("frame", `${CC}s: no frames drawn, ${FC.undrawn.describe()}; pending max ${zC.pendingMax}`), FC.undrawn.count > 0;
+        const IC = FC.intervals.subarray(0, Math.min(FC.frames, bF)).sort(),
+          wC = [`${FC.frames} frames, median ${(0,cC.b)((0,cC.c)(IC,.5))} p95 ${(0,cC.b)((0,cC.c)(IC,.95))} max ${(0,cC.b)(FC.maxMs)} ms, ${FC.slow} over 50, ${FC.shown+FC.dropped} over ${VF}`, `${zC.rafs} rafs, ${FC.undrawn.describe()}`, `main ${(0,cC.b)(zC.mainMs)} ms (render ${(0,cC.b)(zC.renderMs)}, ${zC.ticks} ticks ${(0,cC.b)(zC.tickMs)})`];
+        return zC.pendingMax >= 0 && wC.push(`pending max ${zC.pendingMax}`), this.ahead >= 0 && wC.push(`${this.ahead} frames ahead`), wC.push(`outliers ${FC.shown} logged, ${FC.dropped} dropped`), this.loafScripts.dropped > 0 && wC.push(`loaf lines dropped ${this.loafScripts.dropped}`), tF(`${CC}s: ${wC.join("; ")}`, this.uploads.takeSizes(), `${CC}s`), !0
       }
     }
-    let Np = null;
+    let uF = null;
 
-    function Lp(UU, pU) {
-      return Np ??= new Yp, (0, wU.J)(pU.split(",", 1)[0]), oU || (oU = !0, AU.n.subscribe("gameJoined", (() => {
-        null !== gU && (clearTimeout(gU), gU = null)
-      })), AU.n.subscribe("gamePlayable", (() => {
-        const UU = (0, QU.g)();
-        null !== UU ? (mU("at playable", UU.atJoin, UU.joinedMs), gU = setTimeout((() => {
-          gU = null, mU(tU / 1e3 + " s after playable", UU.atJoin, UU.joinedMs)
-        }), tU)) : (0, dU.h)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
-      }))), eU(), (0, wU.L)(), dp(), Np.start(UU, pU), Np
+    function qF(CC, FC) {
+      return uF ??= new DF, (0, AC.K)(FC.split(",", 1)[0]), KC || (KC = !0, nC.k.subscribe("gameJoined", (() => {
+        null !== YC && (clearTimeout(YC), YC = null)
+      })), nC.k.subscribe("gamePlayable", (() => {
+        const CC = (0, LC.d)();
+        null !== CC ? (rC("at playable", CC.atJoin, CC.joinedMs), YC = setTimeout((() => {
+          YC = null, rC(lC / 1e3 + " s after playable", CC.atJoin, CC.joinedMs)
+        }), lC)) : (0, gC.l)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
+      }))), mC(), (0, AC.L)(), gF(), uF.start(CC, FC), uF
     }
   },
-  8471: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => nU,
-      g: () => hU,
-      j: () => MU
+  8499: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => MC,
+      h: () => GC,
+      j: () => NC
     });
-    var EU = aU(1685),
-      cU = aU(1436);
-    const XU = 300,
-      dU = 2e3,
-      HU = 500,
-      sU = 40;
+    var IC = zC(1670),
+      wC = zC(1435);
+    const cC = 300,
+      gC = 2e3,
+      yC = 500,
+      kC = 40;
 
-    function hU(UU) {
-      const pU = UU.findLast((UU => "dialog" !== UU.kind));
-      return void 0 === pU ? null : (0, cU.x)(pU)
+    function GC(CC) {
+      const FC = CC.findLast((CC => "dialog" !== CC.kind));
+      return void 0 === FC ? null : (0, wC.s)(FC)
     }
 
-    function DU(UU) {
-      const pU = (null !== UU && void 0 !== UU ? UU : "").trim().replace(/[\s=,:]+/g, ".").slice(0, sU);
-      return "" === pU ? "-" : pU
+    function vC(CC) {
+      const FC = (null !== CC && void 0 !== CC ? CC : "").trim().replace(/[\s=,:]+/g, ".").slice(0, kC);
+      return "" === FC ? "-" : FC
     }
 
-    function vU(UU, pU) {
-      const aU = [...UU].filter((UU => {
-        let [, aU] = UU;
-        return pU - aU <= dU
-      })).sort(((UU, pU) => pU[1] - UU[1])).map((UU => {
-        let [aU, EU] = UU;
-        return `${aU}:${Math.max(0,Math.round(pU-EU))}`
+    function pC(CC, FC) {
+      const zC = [...CC].filter((CC => {
+        let [, zC] = CC;
+        return FC - zC <= gC
+      })).sort(((CC, FC) => FC[1] - CC[1])).map((CC => {
+        let [zC, IC] = CC;
+        return `${zC}:${Math.max(0,Math.round(FC-IC))}`
       }));
-      return aU.length > 0 ? `recent=${aU.join(",")}` : "via=programmatic"
+      return zC.length > 0 ? `recent=${zC.join(",")}` : "via=programmatic"
     }
 
-    function AU(UU) {
-      return UU ? "1" : "0"
+    function nC(CC) {
+      return CC ? "1" : "0"
     }
 
-    function nU(UU) {
-      const pU = new Map;
-      let aU = 0,
-        EU = UU.everythingMenu(),
-        cU = UU.inGameMenu(),
-        dU = "inventory" === cU && UU.chestOpen(),
-        sU = null,
-        hU = !1;
-      const nU = pU => {
-          if (!hU) {
-            if (aU === XU) return hU = !0, void UU.log(`menu line cap reached: ${XU} lines logged this page load`);
-            aU++, UU.log(pU)
+    function MC(CC) {
+      const FC = new Map;
+      let zC = 0,
+        IC = CC.everythingMenu(),
+        wC = CC.inGameMenu(),
+        gC = "inventory" === wC && CC.chestOpen(),
+        kC = null,
+        GC = !1;
+      const MC = FC => {
+          if (!GC) {
+            if (zC === cC) return GC = !0, void CC.log(`menu line cap reached: ${cC} lines logged this page load`);
+            zC++, CC.log(FC)
           }
         },
-        MU = () => {
-          const pU = UU.page();
-          return `locked=${AU(pU.locked)} hidden=${AU(pU.hidden)} focus=${AU(pU.focused)}`
+        NC = () => {
+          const FC = CC.page();
+          return `locked=${nC(FC.locked)} hidden=${nC(FC.hidden)} focus=${nC(FC.focused)}`
         },
-        KU = aU => {
-          UU.defer((() => {
-            nU(`${aU} ${vU(pU,UU.now())} ${MU()}`)
+        iC = zC => {
+          CC.defer((() => {
+            MC(`${zC} ${pC(FC,CC.now())} ${NC()}`)
           }))
         };
       return {
-        signal: aU => {
-          pU.set(aU, UU.now())
+        signal: zC => {
+          FC.set(zC, CC.now())
         },
-        everythingMenuChanged: UU => {
-          const pU = EU;
-          EU = UU, null === pU && null !== UU ? KU(`menu open name=${DU(UU)}`) : null !== pU && null === UU && KU(`menu close name=${DU(pU)}`)
+        everythingMenuChanged: CC => {
+          const FC = IC;
+          IC = CC, null === FC && null !== CC ? iC(`menu open name=${vC(CC)}`) : null !== FC && null === CC && iC(`menu close name=${vC(FC)}`)
         },
-        inGameMenuChanged: pU => {
-          const aU = cU;
-          if (cU = pU, "inventory" === pU) return void(dU = UU.chestOpen() || null !== sU && UU.now() - sU <= HU);
-          const EU = "inventory" === aU && (dU || UU.chestOpen());
-          dU = !1, EU && KU(`chest close to=${DU(pU)} menu=${DU(UU.everythingMenu())} alive=${AU(UU.alive())}`)
+        inGameMenuChanged: FC => {
+          const zC = wC;
+          if (wC = FC, "inventory" === FC) return void(gC = CC.chestOpen() || null !== kC && CC.now() - kC <= yC);
+          const IC = "inventory" === zC && (gC || CC.chestOpen());
+          gC = !1, IC && iC(`chest close to=${vC(FC)} menu=${vC(CC.everythingMenu())} alive=${nC(CC.alive())}`)
         },
-        chestToggled: aU => {
-          if (!aU) return void pU.set("serverClose", UU.now());
-          sU = UU.now();
-          KU(`chest open again=${AU("inventory"===cU)}`)
+        chestToggled: zC => {
+          if (!zC) return void FC.set("serverClose", CC.now());
+          kC = CC.now();
+          iC(`chest open again=${nC("inventory"===wC)}`)
         }
       }
     }
 
-    function MU(UU) {
-      return "Escape" === UU.key ? "escape" : (0, EU.h)(UU.target) ? null : "Tab" === UU.key ? "tab" : "key"
+    function NC(CC) {
+      return "Escape" === CC.key ? "escape" : (0, IC.i)(CC.target) ? null : "Tab" === CC.key ? "tab" : "key"
     }
   },
-  45303: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => cU,
-      f: () => EU
+  45059: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      e: () => IC
     });
-    const EU = "bloxd-wasm-joined",
-      cU = "bloxd-wasm-first-view"
+    const IC = "bloxd-wasm-joined",
+      wC = "bloxd-wasm-first-view"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

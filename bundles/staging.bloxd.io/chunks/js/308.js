@@ -1,278 +1,278 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  42514: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU,
-      e: () => cU,
-      i: () => XU
+  42280: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      d: () => wC,
+      g: () => cC
     });
-    const EU = 1024,
-      cU = 1024 * EU;
+    const IC = 1024,
+      wC = 1024 * IC;
 
-    function XU(UU) {
-      return (UU / cU).toFixed(1)
+    function cC(CC) {
+      return (CC / wC).toFixed(1)
     }
   },
-  42784: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => ZU,
-      g: () => kU,
-      j: () => yU,
-      l: () => JU,
-      p: () => GU,
-      q: () => tU,
-      r: () => eU
+  42531: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => xC,
+      i: () => jC,
+      j: () => sC,
+      l: () => eC,
+      n: () => hC,
+      r: () => lC,
+      u: () => mC
     });
-    var EU = aU(951),
-      cU = aU(106),
-      XU = aU(871),
-      dU = aU(1002),
-      HU = aU(6715),
-      sU = aU(7653),
-      hU = aU(1265),
-      DU = aU(1729),
-      vU = aU(7661),
-      AU = aU(3351),
-      nU = aU(7669),
-      MU = aU(42790),
-      KU = aU(42798),
-      VU = aU(42805);
-    const bU = 1048576,
-      CU = 1024 * bU,
-      rU = 400 * bU,
-      TU = 147456,
-      fU = .5,
-      WU = 1.5 * CU,
-      qU = 768 * bU,
-      lU = 560 * bU;
+    var IC = zC(990),
+      wC = zC(119),
+      cC = zC(921),
+      gC = zC(1037),
+      yC = zC(6720),
+      kC = zC(7706),
+      GC = zC(1310),
+      vC = zC(1719),
+      pC = zC(7712),
+      nC = zC(3357),
+      MC = zC(7717),
+      NC = zC(42540),
+      iC = zC(42549),
+      tC = zC(42551);
+    const JC = 1048576,
+      fC = 1024 * JC,
+      UC = 400 * JC,
+      SC = 147456,
+      PC = .5,
+      WC = 1.5 * fC,
+      VC = 768 * JC,
+      aC = 560 * JC;
 
-    function RU(UU, pU) {
+    function HC(CC, FC) {
       const {
-        os: aU,
-        deviceMemory: EU
-      } = UU;
-      if (UU.oldIosLowMem) return {
-        footprintBytes: lU,
+        os: zC,
+        deviceMemory: IC
+      } = CC;
+      if (CC.oldIosLowMem) return {
+        footprintBytes: aC,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === aU) switch ((0, dU.c)(UU)) {
+      if ("ios" === zC) switch ((0, gC.g)(CC)) {
         case "ipad_m":
           return {
-            footprintBytes: PU(MU.d, pU), basis: "ipad-m", namesLimit: !1
+            footprintBytes: OC(NC.c, FC), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: qU, basis: "ipad", namesLimit: !0
+            footprintBytes: VC, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: WU, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: WC, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: qU, basis: "iphone", namesLimit: !0
+            footprintBytes: VC, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof EU && Number.isFinite(EU) && EU > 0 ? {
-        footprintBytes: EU * CU * fU,
-        basis: `memory-${EU}`,
+      return "number" === typeof IC && Number.isFinite(IC) && IC > 0 ? {
+        footprintBytes: IC * fC * PC,
+        basis: `memory-${IC}`,
         namesLimit: !0
-      } : "android" === aU ? {
-        footprintBytes: qU,
+      } : "android" === zC ? {
+        footprintBytes: VC,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: PU(MU.l, pU),
+        footprintBytes: OC(NC.k, FC),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function FU(UU) {
-      var pU;
-      return rU + (0, KU.i)(null !== (pU = UU.jsFloor) && void 0 !== pU ? pU : null) - KU.h
+    function RC(CC) {
+      var FC;
+      return UC + (0, iC.g)(null !== (FC = CC.jsFloor) && void 0 !== FC ? FC : null) - iC.e
     }
 
-    function PU(UU) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rU) + UU * TU
+    function OC(CC) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UC) + CC * SC
     }
 
-    function IU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rU;
-      const aU = Math.floor((UU - pU) / TU);
-      return Math.min(MU.d, Math.max(MU.j, aU))
+    function bC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UC;
+      const zC = Math.floor((CC - FC) / SC);
+      return Math.min(NC.c, Math.max(NC.g, zC))
     }
 
-    function ZU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NU(),
-        pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XU.siteUsed;
-      if ("android" !== UU.os || "mobileAndroid" === pU) return !0;
+    function xC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qC(),
+        FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cC.siteUsed;
+      if ("android" !== CC.os || "mobileAndroid" === FC) return !0;
       const {
-        footprintBytes: aU,
-        basis: EU
-      } = RU(UU, FU(UU));
-      return "android" === EU || aU > 2 * CU
+        footprintBytes: zC,
+        basis: IC
+      } = HC(CC, RC(CC));
+      return "android" === IC || zC > 2 * fC
     }
 
-    function xU(UU, pU) {
-      const aU = Math.min(UU, PU(MU.d, pU));
-      return pU + Math.max(0, aU - pU) / 2
+    function ZC(CC, FC) {
+      const zC = Math.min(CC, OC(NC.c, FC));
+      return FC + Math.max(0, zC - FC) / 2
     }
 
-    function zU(UU, pU, aU) {
-      var cU, XU, dU, sU;
-      let hU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const DU = FU(UU);
+    function EC(CC, FC, zC) {
+      var wC, cC, gC, kC;
+      let GC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const vC = RC(CC);
       let {
-        footprintBytes: AU,
-        basis: KU,
-        namesLimit: VU
-      } = RU(UU, DU);
-      aU && (AU = xU(AU, DU), KU += "+killed", VU = !0), null !== pU && PU(pU, DU) < AU && (AU = PU(pU, DU), KU += "+learned", VU = !0), KU += (UU.x32 ? `+${nU.e}` : "") + (0, vU.h)(null !== (cU = UU.lowRam) && void 0 !== cU ? cU : null) + (0, HU.h)(null !== (XU = UU.jsFloor) && void 0 !== XU ? XU : null), hU && (AU = xU(AU, DU), KU += "+refused", VU = !0);
-      const bU = IU(AU, DU),
-        CU = VU && bU < MU.d ? Math.min(bU, MU.f) : bU,
-        rU = (0, MU.n)(CU);
+        footprintBytes: nC,
+        basis: iC,
+        namesLimit: tC
+      } = HC(CC, vC);
+      zC && (nC = ZC(nC, vC), iC += "+killed", tC = !0), null !== FC && OC(FC, vC) < nC && (nC = OC(FC, vC), iC += "+learned", tC = !0), iC += (CC.x32 ? `+${MC.e}` : "") + (0, pC.h)(null !== (wC = CC.lowRam) && void 0 !== wC ? wC : null) + (0, yC.f)(null !== (cC = CC.jsFloor) && void 0 !== cC ? cC : null), GC && (nC = ZC(nC, vC), iC += "+refused", tC = !0);
+      const JC = bC(nC, vC),
+        fC = tC && JC < NC.c ? Math.min(JC, NC.d) : JC,
+        UC = (0, NC.p)(fC);
       return {
-        footprintBytes: AU,
-        shedFootprintBytes: VU ? Math.max(AU, PU(CU, DU)) : null,
-        chunkCap: CU,
-        maxHorizDistance: null !== (dU = null === rU || void 0 === rU ? void 0 : rU.horizontal) && void 0 !== dU ? dU : EU.f.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (sU = null === rU || void 0 === rU ? void 0 : rU.vertical) && void 0 !== sU ? sU : EU.f.maxChunkVertAddDistance,
-        basis: KU
+        footprintBytes: nC,
+        shedFootprintBytes: tC ? Math.max(nC, OC(fC, vC)) : null,
+        chunkCap: fC,
+        maxHorizDistance: null !== (gC = null === UC || void 0 === UC ? void 0 : UC.horizontal) && void 0 !== gC ? gC : IC.j.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (kC = null === UC || void 0 === UC ? void 0 : UC.vertical) && void 0 !== kC ? kC : IC.j.maxChunkVertAddDistance,
+        basis: iC
       }
     }
-    let BU = null,
-      uU = null,
-      YU = null;
+    let QC = null,
+      DC = null,
+      uC = null;
 
-    function NU() {
-      var UU, pU;
-      return BU ??= {
-        os: (0, cU.getOperatingSystem)(),
+    function qC() {
+      var CC, FC;
+      return QC ??= {
+        os: (0, wC.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, dU.g)(),
-        oldIosLowMem: (0, AU.j)()
+        ...(0, gC.h)(),
+        oldIosLowMem: (0, nC.f)()
       }, {
-        ...BU,
-        x32: (0, nU.r)(),
-        lowRam: null !== (UU = (0, vU.g)()) && void 0 !== UU ? UU : void 0,
-        jsFloor: null !== (pU = (0, HU.d)()) && void 0 !== pU ? pU : void 0
+        ...QC,
+        x32: (0, MC.t)(),
+        lowRam: null !== (CC = (0, pC.d)()) && void 0 !== CC ? CC : void 0,
+        jsFloor: null !== (FC = (0, yC.e)()) && void 0 !== FC ? FC : void 0
       }
     }
 
-    function LU() {
-      return zU(NU(), (0, sU.e)(), (0, hU.V)("wasm").length > 0, eU())
+    function dC() {
+      return EC(qC(), (0, kC.h)(), (0, GC.X)("wasm").length > 0, mC())
     }
 
-    function GU() {
-      return YU ??= (0, VU.k)(zU(NU(), null, !1, eU()).chunkCap), YU
+    function hC() {
+      return uC ??= (0, tC.m)(EC(qC(), null, !1, mC()).chunkCap), uC
     }
-    const SU = "wasmMemoryRecord",
-      iU = {
+    const TC = "wasmMemoryRecord",
+      BC = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function jU() {
-      let UU = null;
+    function XC() {
+      let CC = null;
       try {
-        var pU;
-        UU = JSON.parse(null !== (pU = (0, DU.n)((0, DU.u)(), SU)) && void 0 !== pU ? pU : "null")
+        var FC;
+        CC = JSON.parse(null !== (FC = (0, vC.o)((0, vC.w)(), TC)) && void 0 !== FC ? FC : "null")
       } catch {
-        return iU
+        return BC
       }
-      if ("object" !== typeof UU || null === UU) return iU;
+      if ("object" !== typeof CC || null === CC) return BC;
       const {
-        halvedAt: aU,
-        reloadSpent: EU
-      } = UU;
+        halvedAt: zC,
+        reloadSpent: IC
+      } = CC;
       return {
-        halvedAt: "number" === typeof aU && Number.isFinite(aU) ? aU : null,
-        reloadSpent: !0 === EU
+        halvedAt: "number" === typeof zC && Number.isFinite(zC) ? zC : null,
+        reloadSpent: !0 === IC
       }
     }
 
-    function eU() {
-      return null !== jU().halvedAt
+    function mC() {
+      return null !== XC().halvedAt
     }
 
-    function QU(UU) {
-      const pU = (0, DU.u)(),
-        aU = JSON.stringify(UU);
+    function LC(CC) {
+      const FC = (0, vC.w)(),
+        zC = JSON.stringify(CC);
       try {
-        null === pU || void 0 === pU || pU.setItem(SU, aU)
+        null === FC || void 0 === FC || FC.setItem(TC, zC)
       } catch {
         return !1
       }
-      return (0, DU.n)(pU, SU) === aU
+      return (0, vC.o)(FC, TC) === zC
     }
 
-    function tU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const aU = jU();
-      return null === aU.halvedAt ? QU({
-        halvedAt: UU,
-        reloadSpent: pU
-      }) ? (YU = null, uU = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : aU.reloadSpent ? "spent" : QU({
-        ...aU,
+    function lC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const zC = XC();
+      return null === zC.halvedAt ? LC({
+        halvedAt: CC,
+        reloadSpent: FC
+      }) ? (uC = null, DC = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : zC.reloadSpent ? "spent" : LC({
+        ...zC,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function JU() {
-      return uU ??= LU(), uU
+    function eC() {
+      return DC ??= dC(), DC
     }
 
-    function yU() {
-      var UU;
-      return (null !== (UU = uU) && void 0 !== UU ? UU : LU()).basis
+    function sC() {
+      var CC;
+      return (null !== (CC = DC) && void 0 !== CC ? CC : dC()).basis
     }
 
-    function kU(UU, pU) {
-      return UU.setChunkCap(pU.chunkCap)
+    function jC(CC, FC) {
+      return CC.setChunkCap(FC.chunkCap)
     }
   },
-  42798: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => vU,
-      h: () => dU,
-      i: () => DU,
-      k: () => hU
+  42549: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => pC,
+      e: () => gC,
+      g: () => vC,
+      k: () => GC
     });
-    var EU = aU(42514);
-    const cU = 216 * EU.e,
-      XU = 92 * EU.b,
-      dU = 64 * EU.e,
-      HU = 136 * EU.e,
-      sU = 16 * EU.e;
+    var IC = zC(42280);
+    const wC = 216 * IC.d,
+      cC = 92 * IC.b,
+      gC = 64 * IC.d,
+      yC = 136 * IC.d,
+      kC = 16 * IC.d;
 
-    function hU() {
-      var UU, pU;
-      return null !== (UU = null === (pU = performance.memory) || void 0 === pU ? void 0 : pU.pC) && void 0 !== UU ? UU : null
+    function GC() {
+      var CC, FC;
+      return null !== (CC = null === (FC = performance.memory) || void 0 === FC ? void 0 : FC.rU) && void 0 !== CC ? CC : null
     }
 
-    function DU(UU) {
-      return "floor" === UU ? HU : dU
+    function vC(CC) {
+      return "floor" === CC ? yC : gC
     }
-    class vU {
-      constructor(UU, pU) {
-        this.budgetBytes = UU, this.reads = pU, this.estimate = null, this.shedAt = null
+    class pC {
+      constructor(CC, FC) {
+        this.budgetBytes = CC, this.reads = FC, this.estimate = null, this.shedAt = null
       }
-      read(UU) {
-        var pU;
-        const aU = this.reads.storedChunks(),
-          EU = this.reads.gpuBytes(),
-          dU = Math.max(null !== (pU = this.reads.jsHeapBytes()) && void 0 !== pU ? pU : 0, this.reads.jsHeapFloorBytes),
-          HU = cU + UU + dU + EU + aU * XU;
+      read(CC) {
+        var FC;
+        const zC = this.reads.storedChunks(),
+          IC = this.reads.gpuBytes(),
+          gC = Math.max(null !== (FC = this.reads.jsHeapBytes()) && void 0 !== FC ? FC : 0, this.reads.jsHeapFloorBytes),
+          yC = wC + CC + gC + IC + zC * cC;
         this.estimate = {
-          wasmBytes: UU,
-          jsHeapBytes: dU,
-          gpuBytes: EU,
-          storedChunks: aU,
-          totalBytes: HU
+          wasmBytes: CC,
+          jsHeapBytes: gC,
+          gpuBytes: IC,
+          storedChunks: zC,
+          totalBytes: yC
         }
       }
       last() {
@@ -280,36 +280,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: UU,
-          budgetBytes: pU,
-          shedAt: aU
+          estimate: CC,
+          budgetBytes: FC,
+          shedAt: zC
         } = this;
-        return !(null === UU || null === pU || UU.totalBytes < pU || null !== aU && UU.totalBytes < aU + sU) && (this.shedAt = UU.totalBytes, !0)
+        return !(null === CC || null === FC || CC.totalBytes < FC || null !== zC && CC.totalBytes < zC + kC) && (this.shedAt = CC.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: UU,
-          budgetBytes: pU
+          estimate: CC,
+          budgetBytes: FC
         } = this;
-        return null === UU ? null : `estimate ${(0,EU.i)(UU.totalBytes)} MiB of budget ${null===pU?"none":(0,EU.i)(pU)}: wasm ${(0,EU.i)(UU.wasmBytes)} js ${(0,EU.i)(UU.jsHeapBytes)} gpu ${(0,EU.i)(UU.gpuBytes)} chunks ${UU.storedChunks}`
+        return null === CC ? null : `estimate ${(0,IC.g)(CC.totalBytes)} MiB of budget ${null===FC?"none":(0,IC.g)(FC)}: wasm ${(0,IC.g)(CC.wasmBytes)} js ${(0,IC.g)(CC.jsHeapBytes)} gpu ${(0,IC.g)(CC.gpuBytes)} chunks ${CC.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: UU,
-          budgetBytes: pU
+          estimate: CC,
+          budgetBytes: FC
         } = this;
         return {
-          ...null === UU ? {} : {
-            footprintMiB: Number((0, EU.i)(UU.totalBytes)),
-            footprintJsMiB: Number((0, EU.i)(UU.jsHeapBytes)),
-            gpuMiB: Number((0, EU.i)(UU.gpuBytes)),
-            storedChunks: UU.storedChunks
+          ...null === CC ? {} : {
+            footprintMiB: Number((0, IC.g)(CC.totalBytes)),
+            footprintJsMiB: Number((0, IC.g)(CC.jsHeapBytes)),
+            gpuMiB: Number((0, IC.g)(CC.gpuBytes)),
+            storedChunks: CC.storedChunks
           },
-          footprintBudgetMiB: null === pU ? -1 : Number((0, EU.i)(pU))
+          footprintBudgetMiB: null === FC ? -1 : Number((0, IC.g)(FC))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,146 +1,146 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  42514: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU,
-      e: () => cU,
-      i: () => XU
+  42280: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      d: () => wC,
+      g: () => cC
     });
-    const EU = 1024,
-      cU = 1024 * EU;
+    const IC = 1024,
+      wC = 1024 * IC;
 
-    function XU(UU) {
-      return (UU / cU).toFixed(1)
+    function cC(CC) {
+      return (CC / wC).toFixed(1)
     }
   },
-  42873: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => EU,
-      g: () => DU,
-      h: () => dU,
-      l: () => cU,
-      m: () => HU,
-      o: () => hU
+  42602: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      e: () => vC,
+      i: () => gC,
+      k: () => wC,
+      m: () => yC,
+      p: () => GC
     });
-    class EU extends Error {
+    class IC extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function cU(UU) {
-      return UU instanceof RangeError && /call stack/i.test(UU.message) || UU instanceof Error && "InternalError" === UU.name && /recursion/i.test(UU.message)
+    function wC(CC) {
+      return CC instanceof RangeError && /call stack/i.test(CC.message) || CC instanceof Error && "InternalError" === CC.name && /recursion/i.test(CC.message)
     }
-    const XU = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const cC = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function dU(UU) {
-      var pU;
-      return UU instanceof WebAssembly.RuntimeError || UU instanceof EU || cU(UU) && XU.test(null !== (pU = UU.stack) && void 0 !== pU ? pU : "")
-    }
-
-    function HU(UU, pU) {
-      if (dU(UU)) throw UU;
-      console.error(pU, UU)
+    function gC(CC) {
+      var FC;
+      return CC instanceof WebAssembly.RuntimeError || CC instanceof IC || wC(CC) && cC.test(null !== (FC = CC.stack) && void 0 !== FC ? FC : "")
     }
 
-    function sU(UU, pU, aU, cU, XU) {
-      if (pU % cU !== 0 || pU + aU > UU.byteLength) throw new EU(`${XU}: ${aU} bytes at ${pU}, ${cU}-aligned, outside ${UU.byteLength} bytes of memory`)
+    function yC(CC, FC) {
+      if (gC(CC)) throw CC;
+      console.error(FC, CC)
     }
 
-    function hU(UU, pU, aU, EU, cU) {
-      return 0 === aU ? null : (sU(pU, aU, EU * UU.BYTES_PER_ELEMENT, UU.BYTES_PER_ELEMENT, cU), new UU(pU, aU, EU))
+    function kC(CC, FC, zC, wC, cC) {
+      if (FC % wC !== 0 || FC + zC > CC.byteLength) throw new IC(`${cC}: ${zC} bytes at ${FC}, ${wC}-aligned, outside ${CC.byteLength} bytes of memory`)
     }
 
-    function DU(UU, pU, aU, EU, cU) {
-      return 0 === pU ? null : (sU(UU, pU, aU, EU, cU), new DataView(UU, pU, aU))
+    function GC(CC, FC, zC, IC, wC) {
+      return 0 === zC ? null : (kC(FC, zC, IC * CC.BYTES_PER_ELEMENT, CC.BYTES_PER_ELEMENT, wC), new CC(FC, zC, IC))
+    }
+
+    function vC(CC, FC, zC, IC, wC) {
+      return 0 === FC ? null : (kC(CC, FC, zC, IC, wC), new DataView(CC, FC, zC))
     }
   },
-  42927: (UU, pU, aU) => {
-    aU.d(pU, {
-      D: () => MU,
-      d: () => EU,
-      f: () => bU,
-      j: () => KU,
-      m: () => VU,
-      q: () => AU,
-      t: () => nU,
-      x: () => DU,
-      z: () => vU
+  42653: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => IC,
+      g: () => JC,
+      h: () => iC,
+      k: () => tC,
+      l: () => nC,
+      m: () => MC,
+      n: () => vC,
+      q: () => pC,
+      r: () => NC
     });
-    class EU extends Error {
-      constructor(UU) {
-        super(`the join's code did not load: ${UU instanceof Error?UU.message:String(UU)}`, {
-          cause: UU
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === UU || void 0 === UU ? void 0 : UU.request
+    class IC extends Error {
+      constructor(CC) {
+        super(`the join's code did not load: ${CC instanceof Error?CC.message:String(CC)}`, {
+          cause: CC
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === CC || void 0 === CC ? void 0 : CC.request
       }
     }
-    let cU = null,
-      XU = null,
-      dU = null;
-    const HU = [];
-    let sU = null;
+    let wC = null,
+      cC = null,
+      gC = null;
+    const yC = [];
+    let kC = null;
 
-    function hU(UU, pU) {
+    function GC(CC, FC) {
       try {
-        UU(pU)
-      } catch (aU) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", aU)
+        CC(FC)
+      } catch (zC) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", zC)
       }
     }
 
-    function DU() {
-      return sU
+    function vC() {
+      return kC
     }
 
-    function vU(UU) {
-      null === sU ? HU.push(UU) : hU(UU, sU)
+    function pC(CC) {
+      null === kC ? yC.push(CC) : GC(CC, kC)
     }
 
-    function AU(UU) {
-      return cU ??= Promise.all([aU.e(103), aU.e(102), aU.e(140), aU.e(230), aU.e(107), aU.e(268), aU.e(311), aU.e(166), aU.e(294), aU.e(137), aU.e(315), aU.e(293), aU.e(351), aU.e(352), aU.e(113), aU.e(114), aU.e(170), aU.e(272), aU.e(60), aU.e(128), aU.e(353), aU.e(339), aU.e(325), aU.e(310), aU.e(193), aU.e(82)]).then((() => aU(46344))).then((pU => {
-        pU.loadAudio(UU), sU = pU;
-        for (const UU of HU.splice(0)) hU(UU, pU);
-        return pU
-      })).catch((UU => {
-        throw cU = null, UU
-      })), cU
+    function nC(CC) {
+      return wC ??= Promise.all([zC.e(103), zC.e(102), zC.e(140), zC.e(230), zC.e(107), zC.e(268), zC.e(311), zC.e(166), zC.e(294), zC.e(137), zC.e(315), zC.e(293), zC.e(351), zC.e(352), zC.e(113), zC.e(114), zC.e(170), zC.e(272), zC.e(60), zC.e(128), zC.e(353), zC.e(339), zC.e(325), zC.e(310), zC.e(193), zC.e(82)]).then((() => zC(46013))).then((FC => {
+        FC.loadAudio(CC), kC = FC;
+        for (const CC of yC.splice(0)) GC(CC, FC);
+        return FC
+      })).catch((CC => {
+        throw wC = null, CC
+      })), wC
     }
-    async function nU(UU, pU) {
+    async function MC(CC, FC) {
       try {
-        const aU = await AU(UU);
-        await aU.loadClientGame(pU)
-      } catch (aU) {
-        throw new EU(aU)
+        const zC = await nC(CC);
+        await zC.loadClientGame(FC)
+      } catch (zC) {
+        throw new IC(zC)
       }
     }
 
-    function MU(UU, pU) {
-      XU = {
-        running: UU,
-        shell: pU
+    function NC(CC, FC) {
+      cC = {
+        running: CC,
+        shell: FC
       }
     }
 
-    function KU() {
-      return dU
+    function iC() {
+      return gC
     }
-    async function VU(UU) {
-      const pU = XU;
-      if ((null === pU || void 0 === pU ? void 0 : pU.running) !== UU) throw new Error("the core's session has ended");
-      const aU = await AU(pU.shell.audio).catch((UU => {
-        throw new EU(UU)
+    async function tC(CC) {
+      const FC = cC;
+      if ((null === FC || void 0 === FC ? void 0 : FC.running) !== CC) throw new Error("the core's session has ended");
+      const zC = await nC(FC.shell.audio).catch((CC => {
+        throw new IC(CC)
       }));
-      if (null !== dU) return dU;
-      if (XU !== pU || UU.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (dU = aU.startGameHost(UU, pU.shell), null === dU) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return dU
+      if (null !== gC) return gC;
+      if (cC !== FC || CC.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (gC = zC.startGameHost(CC, FC.shell), null === gC) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return gC
     }
 
-    function bU() {
-      null !== dU && (null !== sU ? sU.endGameHost(dU) : dU.closeGame()), dU = null, XU = null
+    function JC() {
+      null !== gC && (null !== kC ? kC.endGameHost(gC) : gC.closeGame()), gC = null, cC = null
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

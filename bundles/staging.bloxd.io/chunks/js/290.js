@@ -1,14 +1,14 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  40144: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      coreDevTools: () => cU,
-      devTools: () => XU
+  39836: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      coreDevTools: () => wC,
+      devTools: () => cC
     });
-    var EU = aU(1715);
-    const cU = {
-      tools: aU(40150).b,
+    var IC = zC(1701);
+    const wC = {
+      tools: zC(39843).c,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -19,30 +19,30 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const XU = new class {
+    const cC = new class {
       constructor() {
-        this.host = cU
+        this.host = wC
       }
-      setHost(UU) {
-        this.host = null !== UU && void 0 !== UU ? UU : cU
+      setHost(CC) {
+        this.host = null !== CC && void 0 !== CC ? CC : wC
       }
-      supports(UU) {
-        return this.host.tools.has(UU)
+      supports(CC) {
+        return this.host.tools.has(CC)
       }
-      downloadScene(UU, pU) {
-        return this.host.downloadScene(UU, pU)
+      downloadScene(CC, FC) {
+        return this.host.downloadScene(CC, FC)
       }
-      setAmbientLightIntensity(UU) {
-        return this.host.setAmbientLightIntensity(UU)
+      setAmbientLightIntensity(CC) {
+        return this.host.setAmbientLightIntensity(CC)
       }
-      capturePhoto(UU, pU, aU) {
-        return this.host.capturePhoto(UU, pU, aU)
+      capturePhoto(CC, FC, zC) {
+        return this.host.capturePhoto(CC, FC, zC)
       }
     };
-    (0, EU.ub)((() => {
-      XU.setHost(cU)
+    (0, IC.qb)((() => {
+      cC.setHost(wC)
     }))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

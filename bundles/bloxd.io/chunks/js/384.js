@@ -1,310 +1,310 @@
 export const id = 384;
 export const ids = [384];
 export const modules = {
-  56240: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      _KTXTextureLoader: () => VU
+  55818: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      _KTXTextureLoader: () => tC
     });
-    var EU = aU(44317);
-    class cU {
-      constructor(UU, pU) {
-        if (this.data = UU, this.isInvalid = !1, !cU.IsValid(UU)) return this.isInvalid = !0, void EU.b.Error("texture missing KTX identifier");
-        const aU = Uint32Array.BYTES_PER_ELEMENT,
-          XU = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * aU),
-          dU = 67305985 === XU.getUint32(0, !0);
-        return this.glType = XU.getUint32(1 * aU, dU), this.glTypeSize = XU.getUint32(2 * aU, dU), this.glFormat = XU.getUint32(3 * aU, dU), this.glInternalFormat = XU.getUint32(4 * aU, dU), this.glBaseInternalFormat = XU.getUint32(5 * aU, dU), this.pixelWidth = XU.getUint32(6 * aU, dU), this.pixelHeight = XU.getUint32(7 * aU, dU), this.pixelDepth = XU.getUint32(8 * aU, dU), this.numberOfArrayElements = XU.getUint32(9 * aU, dU), this.numberOfFaces = XU.getUint32(10 * aU, dU), this.numberOfMipmapLevels = XU.getUint32(11 * aU, dU), this.bytesOfKeyValueData = XU.getUint32(12 * aU, dU), 0 !== this.glType ? (EU.b.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (EU.b.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (EU.b.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== pU ? (EU.b.Error("number of faces expected" + pU + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = cU.COMPRESSED_2D))
+    var IC = zC(44084);
+    class wC {
+      constructor(CC, FC) {
+        if (this.data = CC, this.isInvalid = !1, !wC.IsValid(CC)) return this.isInvalid = !0, void IC.c.Error("texture missing KTX identifier");
+        const zC = Uint32Array.BYTES_PER_ELEMENT,
+          cC = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * zC),
+          gC = 67305985 === cC.getUint32(0, !0);
+        return this.glType = cC.getUint32(1 * zC, gC), this.glTypeSize = cC.getUint32(2 * zC, gC), this.glFormat = cC.getUint32(3 * zC, gC), this.glInternalFormat = cC.getUint32(4 * zC, gC), this.glBaseInternalFormat = cC.getUint32(5 * zC, gC), this.pixelWidth = cC.getUint32(6 * zC, gC), this.pixelHeight = cC.getUint32(7 * zC, gC), this.pixelDepth = cC.getUint32(8 * zC, gC), this.numberOfArrayElements = cC.getUint32(9 * zC, gC), this.numberOfFaces = cC.getUint32(10 * zC, gC), this.numberOfMipmapLevels = cC.getUint32(11 * zC, gC), this.bytesOfKeyValueData = cC.getUint32(12 * zC, gC), 0 !== this.glType ? (IC.c.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (IC.c.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (IC.c.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== FC ? (IC.c.Error("number of faces expected" + FC + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = wC.COMPRESSED_2D))
       }
-      uploadLevels(UU, pU) {
+      uploadLevels(CC, FC) {
         switch (this.loadType) {
-          case cU.COMPRESSED_2D:
-            this._upload2DCompressedLevels(UU, pU);
-          case cU.TEX_2D:
-          case cU.COMPRESSED_3D:
-          case cU.TEX_3D:
+          case wC.COMPRESSED_2D:
+            this._upload2DCompressedLevels(CC, FC);
+          case wC.TEX_2D:
+          case wC.COMPRESSED_3D:
+          case wC.TEX_3D:
         }
       }
-      _upload2DCompressedLevels(UU, pU) {
-        let aU = cU.HEADER_LEN + this.bytesOfKeyValueData,
-          EU = this.pixelWidth,
-          XU = this.pixelHeight;
-        const dU = pU ? this.numberOfMipmapLevels : 1;
-        for (let cU = 0; cU < dU; cU++) {
-          const pU = new Int32Array(this.data.buffer, this.data.byteOffset + aU, 1)[0];
-          aU += 4;
-          for (let dU = 0; dU < this.numberOfFaces; dU++) {
-            const HU = new Uint8Array(this.data.buffer, this.data.byteOffset + aU, pU);
-            UU.KV()._uploadCompressedDataToTextureDirectly(UU, UU.format, EU, XU, HU, dU, cU), aU += pU, aU += 3 - (pU + 3) % 4
+      _upload2DCompressedLevels(CC, FC) {
+        let zC = wC.HEADER_LEN + this.bytesOfKeyValueData,
+          IC = this.pixelWidth,
+          cC = this.pixelHeight;
+        const gC = FC ? this.numberOfMipmapLevels : 1;
+        for (let wC = 0; wC < gC; wC++) {
+          const FC = new Int32Array(this.data.buffer, this.data.byteOffset + zC, 1)[0];
+          zC += 4;
+          for (let gC = 0; gC < this.numberOfFaces; gC++) {
+            const yC = new Uint8Array(this.data.buffer, this.data.byteOffset + zC, FC);
+            CC.AJ()._uploadCompressedDataToTextureDirectly(CC, CC.format, IC, cC, yC, gC, wC), zC += FC, zC += 3 - (FC + 3) % 4
           }
-          EU = Math.max(1, .5 * EU), XU = Math.max(1, .5 * XU)
+          IC = Math.max(1, .5 * IC), cC = Math.max(1, .5 * cC)
         }
       }
-      static IsValid(UU) {
-        if (UU.byteLength >= 12) {
-          const pU = new Uint8Array(UU.buffer, UU.byteOffset, 12);
-          if (171 === pU[0] && 75 === pU[1] && 84 === pU[2] && 88 === pU[3] && 32 === pU[4] && 49 === pU[5] && 49 === pU[6] && 187 === pU[7] && 13 === pU[8] && 10 === pU[9] && 26 === pU[10] && 10 === pU[11]) return !0
+      static IsValid(CC) {
+        if (CC.byteLength >= 12) {
+          const FC = new Uint8Array(CC.buffer, CC.byteOffset, 12);
+          if (171 === FC[0] && 75 === FC[1] && 84 === FC[2] && 88 === FC[3] && 32 === FC[4] && 49 === FC[5] && 49 === FC[6] && 187 === FC[7] && 13 === FC[8] && 10 === FC[9] && 26 === FC[10] && 10 === FC[11]) return !0
         }
         return !1
       }
     }
-    cU.HEADER_LEN = 64, cU.COMPRESSED_2D = 0, cU.COMPRESSED_3D = 1, cU.TEX_2D = 2, cU.TEX_3D = 3;
-    class XU {
-      constructor(UU) {
-        this._pendingActions = new Array, this._workerInfos = UU.map((UU => ({
-          workerPromise: Promise.resolve(UU),
+    wC.HEADER_LEN = 64, wC.COMPRESSED_2D = 0, wC.COMPRESSED_3D = 1, wC.TEX_2D = 2, wC.TEX_3D = 3;
+    class cC {
+      constructor(CC) {
+        this._pendingActions = new Array, this._workerInfos = CC.map((CC => ({
+          workerPromise: Promise.resolve(CC),
           idle: !0
         })))
       }
       dispose() {
-        for (const UU of this._workerInfos) UU.workerPromise.then((UU => {
-          UU.terminate()
+        for (const CC of this._workerInfos) CC.workerPromise.then((CC => {
+          CC.terminate()
         }));
         this._workerInfos.length = 0, this._pendingActions.length = 0
       }
-      push(UU) {
-        this._executeOnIdleWorker(UU) || this._pendingActions.push(UU)
+      push(CC) {
+        this._executeOnIdleWorker(CC) || this._pendingActions.push(CC)
       }
-      _executeOnIdleWorker(UU) {
-        for (const pU of this._workerInfos)
-          if (pU.idle) return this._execute(pU, UU), !0;
+      _executeOnIdleWorker(CC) {
+        for (const FC of this._workerInfos)
+          if (FC.idle) return this._execute(FC, CC), !0;
         return !1
       }
-      _execute(UU, pU) {
-        UU.idle = !1, UU.workerPromise.then((aU => {
-          pU(aU, (() => {
-            const pU = this._pendingActions.shift();
-            pU ? this._execute(UU, pU) : UU.idle = !0
+      _execute(CC, FC) {
+        CC.idle = !1, CC.workerPromise.then((zC => {
+          FC(zC, (() => {
+            const FC = this._pendingActions.shift();
+            FC ? this._execute(CC, FC) : CC.idle = !0
           }))
         }))
       }
     }
-    class dU extends XU {
-      constructor(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dU.DefaultOptions;
-        super([]), this._maxWorkers = UU, this._createWorkerAsync = pU, this._options = aU
+    class gC extends cC {
+      constructor(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : gC.DefaultOptions;
+        super([]), this._maxWorkers = CC, this._createWorkerAsync = FC, this._options = zC
       }
-      push(UU) {
-        if (!this._executeOnIdleWorker(UU))
+      push(CC) {
+        if (!this._executeOnIdleWorker(CC))
           if (this._workerInfos.length < this._maxWorkers) {
-            const pU = {
+            const FC = {
               workerPromise: this._createWorkerAsync(),
               idle: !1
             };
-            this._workerInfos.push(pU), this._execute(pU, UU)
-          } else this._pendingActions.push(UU)
+            this._workerInfos.push(FC), this._execute(FC, CC)
+          } else this._pendingActions.push(CC)
       }
-      _execute(UU, pU) {
-        UU.timeoutId && (clearTimeout(UU.timeoutId), delete UU.timeoutId), super._execute(UU, ((aU, EU) => {
-          pU(aU, (() => {
-            EU(), UU.idle && (UU.timeoutId = setTimeout((() => {
-              UU.workerPromise.then((UU => {
-                UU.terminate()
+      _execute(CC, FC) {
+        CC.timeoutId && (clearTimeout(CC.timeoutId), delete CC.timeoutId), super._execute(CC, ((zC, IC) => {
+          FC(zC, (() => {
+            IC(), CC.idle && (CC.timeoutId = setTimeout((() => {
+              CC.workerPromise.then((CC => {
+                CC.terminate()
               }));
-              const pU = this._workerInfos.indexOf(UU); - 1 !== pU && this._workerInfos.splice(pU, 1)
+              const FC = this._workerInfos.indexOf(CC); - 1 !== FC && this._workerInfos.splice(FC, 1)
             }), this._options.idleTimeElapsedBeforeRelease))
           }))
         }))
       }
     }
-    dU.DefaultOptions = {
+    gC.DefaultOptions = {
       idleTimeElapsedBeforeRelease: 1e3
     };
-    var HU, sU, hU, DU = aU(44573);
+    var yC, kC, GC, vC = zC(44350);
 
-    function vU(UU, pU) {
-      const aU = pU?.jsDecoderModule || KTX2DECODER;
-      UU && (UU.wasmBaseUrl && (aU.Transcoder.WasmBaseUrl = UU.wasmBaseUrl), UU.wasmUASTCToASTC && (aU.LiteTranscoder_UASTC_ASTC.WasmModuleURL = UU.wasmUASTCToASTC), UU.wasmUASTCToBC7 && (aU.LiteTranscoder_UASTC_BC7.WasmModuleURL = UU.wasmUASTCToBC7), UU.wasmUASTCToRGBA_UNORM && (aU.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = UU.wasmUASTCToRGBA_UNORM), UU.wasmUASTCToRGBA_SRGB && (aU.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = UU.wasmUASTCToRGBA_SRGB), UU.wasmUASTCToR8_UNORM && (aU.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = UU.wasmUASTCToR8_UNORM), UU.wasmUASTCToRG8_UNORM && (aU.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = UU.wasmUASTCToRG8_UNORM), UU.jsMSCTranscoder && (aU.MSCTranscoder.JSModuleURL = UU.jsMSCTranscoder), UU.wasmMSCTranscoder && (aU.MSCTranscoder.WasmModuleURL = UU.wasmMSCTranscoder), UU.wasmZSTDDecoder && (aU.ZSTDDecoder.WasmModuleURL = UU.wasmZSTDDecoder)), pU && (pU.wasmUASTCToASTC && (aU.LiteTranscoder_UASTC_ASTC.WasmBinary = pU.wasmUASTCToASTC), pU.wasmUASTCToBC7 && (aU.LiteTranscoder_UASTC_BC7.WasmBinary = pU.wasmUASTCToBC7), pU.wasmUASTCToRGBA_UNORM && (aU.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = pU.wasmUASTCToRGBA_UNORM), pU.wasmUASTCToRGBA_SRGB && (aU.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = pU.wasmUASTCToRGBA_SRGB), pU.wasmUASTCToR8_UNORM && (aU.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = pU.wasmUASTCToR8_UNORM), pU.wasmUASTCToRG8_UNORM && (aU.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = pU.wasmUASTCToRG8_UNORM), pU.jsMSCTranscoder && (aU.MSCTranscoder.JSModule = pU.jsMSCTranscoder), pU.wasmMSCTranscoder && (aU.MSCTranscoder.WasmBinary = pU.wasmMSCTranscoder), pU.wasmZSTDDecoder && (aU.ZSTDDecoder.WasmBinary = pU.wasmZSTDDecoder))
+    function pC(CC, FC) {
+      const zC = FC?.jsDecoderModule || KTX2DECODER;
+      CC && (CC.wasmBaseUrl && (zC.Transcoder.WasmBaseUrl = CC.wasmBaseUrl), CC.wasmUASTCToASTC && (zC.LiteTranscoder_UASTC_ASTC.WasmModuleURL = CC.wasmUASTCToASTC), CC.wasmUASTCToBC7 && (zC.LiteTranscoder_UASTC_BC7.WasmModuleURL = CC.wasmUASTCToBC7), CC.wasmUASTCToRGBA_UNORM && (zC.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = CC.wasmUASTCToRGBA_UNORM), CC.wasmUASTCToRGBA_SRGB && (zC.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = CC.wasmUASTCToRGBA_SRGB), CC.wasmUASTCToR8_UNORM && (zC.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = CC.wasmUASTCToR8_UNORM), CC.wasmUASTCToRG8_UNORM && (zC.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = CC.wasmUASTCToRG8_UNORM), CC.jsMSCTranscoder && (zC.MSCTranscoder.JSModuleURL = CC.jsMSCTranscoder), CC.wasmMSCTranscoder && (zC.MSCTranscoder.WasmModuleURL = CC.wasmMSCTranscoder), CC.wasmZSTDDecoder && (zC.ZSTDDecoder.WasmModuleURL = CC.wasmZSTDDecoder)), FC && (FC.wasmUASTCToASTC && (zC.LiteTranscoder_UASTC_ASTC.WasmBinary = FC.wasmUASTCToASTC), FC.wasmUASTCToBC7 && (zC.LiteTranscoder_UASTC_BC7.WasmBinary = FC.wasmUASTCToBC7), FC.wasmUASTCToRGBA_UNORM && (zC.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = FC.wasmUASTCToRGBA_UNORM), FC.wasmUASTCToRGBA_SRGB && (zC.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = FC.wasmUASTCToRGBA_SRGB), FC.wasmUASTCToR8_UNORM && (zC.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = FC.wasmUASTCToR8_UNORM), FC.wasmUASTCToRG8_UNORM && (zC.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = FC.wasmUASTCToRG8_UNORM), FC.jsMSCTranscoder && (zC.MSCTranscoder.JSModule = FC.jsMSCTranscoder), FC.wasmMSCTranscoder && (zC.MSCTranscoder.WasmBinary = FC.wasmMSCTranscoder), FC.wasmZSTDDecoder && (zC.ZSTDDecoder.WasmBinary = FC.wasmZSTDDecoder))
     }
 
-    function AU(UU) {
-      let pU;
-      "undefined" === typeof UU && "undefined" !== typeof KTX2DECODER && (UU = KTX2DECODER), onmessage = aU => {
-        if (aU.data) switch (aU.data.action) {
+    function nC(CC) {
+      let FC;
+      "undefined" === typeof CC && "undefined" !== typeof KTX2DECODER && (CC = KTX2DECODER), onmessage = zC => {
+        if (zC.data) switch (zC.data.action) {
           case "init": {
-            const EU = aU.data.urls;
-            EU && (EU.jsDecoderModule && "undefined" === typeof UU && (importScripts(EU.jsDecoderModule), UU = KTX2DECODER), vU(EU)), aU.data.wasmBinaries && vU(void 0, {
-              ...aU.data.wasmBinaries,
-              jsDecoderModule: UU
-            }), pU = new UU.KTX2Decoder, postMessage({
+            const IC = zC.data.urls;
+            IC && (IC.jsDecoderModule && "undefined" === typeof CC && (importScripts(IC.jsDecoderModule), CC = KTX2DECODER), pC(IC)), zC.data.wasmBinaries && pC(void 0, {
+              ...zC.data.wasmBinaries,
+              jsDecoderModule: CC
+            }), FC = new CC.KTX2Decoder, postMessage({
               action: "init"
             });
             break
           }
           case "setDefaultDecoderOptions":
-            UU.KTX2Decoder.DefaultDecoderOptions = aU.data.options;
+            CC.KTX2Decoder.DefaultDecoderOptions = zC.data.options;
             break;
           case "decode":
-            pU.decode(aU.data.data, aU.data.caps, aU.data.options).then((UU => {
-              const pU = [];
-              for (let aU = 0; aU < UU.mipmaps.length; ++aU) {
-                const EU = UU.mipmaps[aU];
-                EU && EU.data && pU.push(EU.data.buffer)
+            FC.decode(zC.data.data, zC.data.caps, zC.data.options).then((CC => {
+              const FC = [];
+              for (let zC = 0; zC < CC.mipmaps.length; ++zC) {
+                const IC = CC.mipmaps[zC];
+                IC && IC.data && FC.push(IC.data.buffer)
               }
               postMessage({
                 action: "decoded",
                 success: !0,
-                decodedData: UU
-              }, pU)
-            })).catch((UU => {
+                decodedData: CC
+              }, FC)
+            })).catch((CC => {
               postMessage({
                 action: "decoded",
                 success: !1,
-                KH: UU
+                ty: CC
               })
             }))
         }
       }
     }
-    async function nU(UU, pU, aU) {
-        return await new Promise(((EU, cU) => {
-          const XU = pU => {
-              UU.removeEventListener("error", XU), UU.removeEventListener("message", dU), cU(pU)
+    async function MC(CC, FC, zC) {
+        return await new Promise(((IC, wC) => {
+          const cC = FC => {
+              CC.removeEventListener("error", cC), CC.removeEventListener("message", gC), wC(FC)
             },
-            dU = pU => {
-              "init" === pU.data.action && (UU.removeEventListener("error", XU), UU.removeEventListener("message", dU), EU(UU))
+            gC = FC => {
+              "init" === FC.data.action && (CC.removeEventListener("error", cC), CC.removeEventListener("message", gC), IC(CC))
             };
-          UU.addEventListener("error", XU), UU.addEventListener("message", dU), UU.postMessage({
+          CC.addEventListener("error", cC), CC.addEventListener("message", gC), CC.postMessage({
             action: "init",
-            urls: aU,
-            wasmBinaries: pU
+            urls: zC,
+            wasmBinaries: FC
           })
         }))
-      }! function(UU) {
-        UU[UU.ETC1S = 0] = "ETC1S", UU[UU.UASTC4x4 = 1] = "UASTC4x4", UU[UU.RGBA32 = 2] = "RGBA32"
-      }(HU || (HU = {})),
-      function(UU) {
-        UU[UU.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", UU[UU.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", UU[UU.BC7_RGBA = 1] = "BC7_RGBA", UU[UU.BC3_RGBA = 2] = "BC3_RGBA", UU[UU.BC1_RGB = 3] = "BC1_RGB", UU[UU.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", UU[UU.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", UU[UU.ETC2_RGBA = 6] = "ETC2_RGBA", UU[UU.ETC1_RGB = 7] = "ETC1_RGB", UU[UU.RGBA32 = 8] = "RGBA32", UU[UU.R8 = 9] = "R8", UU[UU.RG8 = 10] = "RG8"
-      }(sU || (sU = {})),
-      function(UU) {
-        UU[UU.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", UU[UU.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", UU[UU.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", UU[UU.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", UU[UU.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", UU[UU.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", UU[UU.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", UU[UU.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", UU[UU.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", UU[UU.RGBA8Format = 32856] = "RGBA8Format", UU[UU.R8Format = 33321] = "R8Format", UU[UU.RG8Format = 33323] = "RG8Format"
-      }(hU || (hU = {}));
-    class MU {
+      }! function(CC) {
+        CC[CC.ETC1S = 0] = "ETC1S", CC[CC.UASTC4x4 = 1] = "UASTC4x4", CC[CC.RGBA32 = 2] = "RGBA32"
+      }(yC || (yC = {})),
+      function(CC) {
+        CC[CC.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", CC[CC.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", CC[CC.BC7_RGBA = 1] = "BC7_RGBA", CC[CC.BC3_RGBA = 2] = "BC3_RGBA", CC[CC.BC1_RGB = 3] = "BC1_RGB", CC[CC.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", CC[CC.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", CC[CC.ETC2_RGBA = 6] = "ETC2_RGBA", CC[CC.ETC1_RGB = 7] = "ETC1_RGB", CC[CC.RGBA32 = 8] = "RGBA32", CC[CC.R8 = 9] = "R8", CC[CC.RG8 = 10] = "RG8"
+      }(kC || (kC = {})),
+      function(CC) {
+        CC[CC.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", CC[CC.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", CC[CC.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", CC[CC.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", CC[CC.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", CC[CC.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", CC[CC.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", CC[CC.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", CC[CC.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", CC[CC.RGBA8Format = 32856] = "RGBA8Format", CC[CC.R8Format = 33321] = "R8Format", CC[CC.RG8Format = 33323] = "RG8Format"
+      }(GC || (GC = {}));
+    class NC {
       static GetDefaultNumWorkers() {
         return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
       }
-      static _Initialize(UU) {
-        if (MU._WorkerPoolPromise || MU._DecoderModulePromise) return;
-        const pU = {
-          wasmBaseUrl: DU.g.ScriptBaseUrl,
-          jsDecoderModule: DU.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: DU.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: DU.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: DU.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: DU.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+      static _Initialize(CC) {
+        if (NC._WorkerPoolPromise || NC._DecoderModulePromise) return;
+        const FC = {
+          wasmBaseUrl: vC.g.ScriptBaseUrl,
+          jsDecoderModule: vC.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: vC.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: vC.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: vC.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: vC.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
         };
-        UU && "function" === typeof Worker && "undefined" !== typeof URL ? MU._WorkerPoolPromise = new Promise((aU => {
-          const EU = `${vU}(${AU})()`,
-            cU = URL.createObjectURL(new Blob([EU], {
+        CC && "function" === typeof Worker && "undefined" !== typeof URL ? NC._WorkerPoolPromise = new Promise((zC => {
+          const IC = `${pC}(${nC})()`,
+            wC = URL.createObjectURL(new Blob([IC], {
               type: "application/javascript"
             }));
-          aU(new dU(UU, (async () => await nU(new Worker(cU), void 0, pU))))
-        })) : "undefined" === typeof MU._KTX2DecoderModule ? MU._DecoderModulePromise = DU.g.LoadBabylonScriptAsync(pU.jsDecoderModule).then((() => (MU._KTX2DecoderModule = KTX2DECODER, MU._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, MU._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, vU(pU, MU._KTX2DecoderModule), new MU._KTX2DecoderModule.KTX2Decoder))) : (MU._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, MU._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, MU._DecoderModulePromise = Promise.resolve(new MU._KTX2DecoderModule.KTX2Decoder))
+          zC(new gC(CC, (async () => await MC(new Worker(wC), void 0, FC))))
+        })) : "undefined" === typeof NC._KTX2DecoderModule ? NC._DecoderModulePromise = vC.g.LoadBabylonScriptAsync(FC.jsDecoderModule).then((() => (NC._KTX2DecoderModule = KTX2DECODER, NC._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, NC._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, pC(FC, NC._KTX2DecoderModule), new NC._KTX2DecoderModule.KTX2Decoder))) : (NC._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, NC._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, NC._DecoderModulePromise = Promise.resolve(new NC._KTX2DecoderModule.KTX2Decoder))
       }
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MU.DefaultNumWorkers;
-        this._engine = UU;
-        const aU = "object" === typeof pU && pU.workerPool || MU.WorkerPool;
-        if (aU) MU._WorkerPoolPromise = Promise.resolve(aU);
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NC.DefaultNumWorkers;
+        this._engine = CC;
+        const zC = "object" === typeof FC && FC.workerPool || NC.WorkerPool;
+        if (zC) NC._WorkerPoolPromise = Promise.resolve(zC);
         else {
-          "object" === typeof pU ? MU._KTX2DecoderModule = pU?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (MU._KTX2DecoderModule = KTX2DECODER);
-          const UU = "number" === typeof pU ? pU : pU.numWorkers ?? MU.DefaultNumWorkers;
-          MU._Initialize(UU)
+          "object" === typeof FC ? NC._KTX2DecoderModule = FC?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (NC._KTX2DecoderModule = KTX2DECODER);
+          const CC = "number" === typeof FC ? FC : FC.numWorkers ?? NC.DefaultNumWorkers;
+          NC._Initialize(CC)
         }
       }
-      async _uploadAsync(UU, pU, aU) {
-        const EU = await this._decodeAsync(UU, aU);
-        this._createTexture(EU, pU, aU)
+      async _uploadAsync(CC, FC, zC) {
+        const IC = await this._decodeAsync(CC, zC);
+        this._createTexture(IC, FC, zC)
       }
-      async _decodeAsync(UU, pU) {
-        const aU = this._engine.getCaps(),
-          EU = {
-            astc: !!aU.astc,
-            bptc: !!aU.bptc,
-            s3tc: !!aU.s3tc,
-            pvrtc: !!aU.pvrtc,
-            etc2: !!aU.etc2,
-            etc1: !!aU.etc1
+      async _decodeAsync(CC, FC) {
+        const zC = this._engine.getCaps(),
+          IC = {
+            astc: !!zC.astc,
+            bptc: !!zC.bptc,
+            s3tc: !!zC.s3tc,
+            pvrtc: !!zC.pvrtc,
+            etc2: !!zC.etc2,
+            etc1: !!zC.etc1
           };
-        if (MU._WorkerPoolPromise) {
-          const aU = await MU._WorkerPoolPromise;
-          return await new Promise(((cU, XU) => {
-            aU.push(((aU, dU) => {
-              const HU = UU => {
-                  aU.removeEventListener("error", HU), aU.removeEventListener("message", sU), XU(UU), dU()
+        if (NC._WorkerPoolPromise) {
+          const zC = await NC._WorkerPoolPromise;
+          return await new Promise(((wC, cC) => {
+            zC.push(((zC, gC) => {
+              const yC = CC => {
+                  zC.removeEventListener("error", yC), zC.removeEventListener("message", kC), cC(CC), gC()
                 },
-                sU = UU => {
-                  "decoded" === UU.data.action && (aU.removeEventListener("error", HU), aU.removeEventListener("message", sU), UU.data.success ? cU(UU.data.decodedData) : XU({
-                    message: UU.data.KH
-                  }), dU())
+                kC = CC => {
+                  "decoded" === CC.data.action && (zC.removeEventListener("error", yC), zC.removeEventListener("message", kC), CC.data.success ? wC(CC.data.decodedData) : cC({
+                    message: CC.data.ty
+                  }), gC())
                 };
-              aU.addEventListener("error", HU), aU.addEventListener("message", sU), aU.postMessage({
+              zC.addEventListener("error", yC), zC.addEventListener("message", kC), zC.postMessage({
                 action: "setDefaultDecoderOptions",
-                options: MU.DefaultDecoderOptions._getKTX2DecoderOptions()
+                options: NC.DefaultDecoderOptions._getKTX2DecoderOptions()
               });
-              const hU = new Uint8Array(UU.byteLength);
-              hU.set(new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength)), aU.postMessage({
+              const GC = new Uint8Array(CC.byteLength);
+              GC.set(new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength)), zC.postMessage({
                 action: "decode",
-                data: hU,
-                caps: EU,
-                options: pU
-              }, [hU.buffer])
+                data: GC,
+                caps: IC,
+                options: FC
+              }, [GC.buffer])
             }))
           }))
         }
-        if (MU._DecoderModulePromise) {
-          const EU = await MU._DecoderModulePromise;
-          return MU.DefaultDecoderOptions.isDirty && (MU._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = MU.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((cU, XU) => {
-            EU.decode(UU, aU, pU).then((UU => {
-              cU(UU)
-            })).catch((UU => {
-              XU({
-                message: UU
+        if (NC._DecoderModulePromise) {
+          const IC = await NC._DecoderModulePromise;
+          return NC.DefaultDecoderOptions.isDirty && (NC._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = NC.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((wC, cC) => {
+            IC.decode(CC, zC, FC).then((CC => {
+              wC(CC)
+            })).catch((CC => {
+              cC({
+                message: CC
               })
             }))
           }))
         }
         throw new Error("KTX2 decoder module is not available")
       }
-      _createTexture(UU, pU, aU) {
-        if ((UU.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, pU), aU && (aU.transcodedFormat = UU.transcodedFormat, aU.isInGammaSpace = UU.isInGammaSpace, aU.hasAlpha = UU.hasAlpha, aU.transcoderName = UU.transcoderName);
-        let EU = !0;
-        switch (UU.transcodedFormat) {
+      _createTexture(CC, FC, zC) {
+        if ((CC.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, FC), zC && (zC.transcodedFormat = CC.transcodedFormat, zC.isInGammaSpace = CC.isInGammaSpace, zC.hasAlpha = CC.hasAlpha, zC.transcoderName = CC.transcoderName);
+        let IC = !0;
+        switch (CC.transcodedFormat) {
           case 32856:
-            pU.type = 0, pU.format = 5;
+            FC.type = 0, FC.format = 5;
             break;
           case 33321:
-            pU.type = 0, pU.format = 6;
+            FC.type = 0, FC.format = 6;
             break;
           case 33323:
-            pU.type = 0, pU.format = 7;
+            FC.type = 0, FC.format = 7;
             break;
           default:
-            pU.format = UU.transcodedFormat, EU = !1
+            FC.format = CC.transcodedFormat, IC = !1
         }
-        if (pU._gammaSpace = UU.isInGammaSpace, pU.generateMipMaps = UU.mipmaps.length > 1, pU.width = UU.mipmaps[0].width, pU.height = UU.mipmaps[0].height, UU.errors) throw new Error("KTX2 container - could not transcode the data. " + UU.errors);
-        for (let cU = 0; cU < UU.mipmaps.length; ++cU) {
-          const aU = UU.mipmaps[cU];
-          if (!aU || !aU.data) throw new Error("KTX2 container - could not transcode one of the image");
-          EU ? (pU.width = aU.width, pU.height = aU.height, this._engine._uploadDataToTextureDirectly(pU, aU.data, 0, cU, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(pU, UU.transcodedFormat, aU.width, aU.height, aU.data, 0, cU)
+        if (FC._gammaSpace = CC.isInGammaSpace, FC.generateMipMaps = CC.mipmaps.length > 1, FC.width = CC.mipmaps[0].width, FC.height = CC.mipmaps[0].height, CC.errors) throw new Error("KTX2 container - could not transcode the data. " + CC.errors);
+        for (let wC = 0; wC < CC.mipmaps.length; ++wC) {
+          const zC = CC.mipmaps[wC];
+          if (!zC || !zC.data) throw new Error("KTX2 container - could not transcode one of the image");
+          IC ? (FC.width = zC.width, FC.height = zC.height, this._engine._uploadDataToTextureDirectly(FC, zC.data, 0, wC, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(FC, CC.transcodedFormat, zC.width, zC.height, zC.data, 0, wC)
         }
-        pU._extension = ".ktx2", pU.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+        FC._extension = ".ktx2", FC.isReady = !0, this._engine._bindTextureDirectly(3553, null)
       }
-      static IsValid(UU) {
-        if (UU.byteLength >= 12) {
-          const pU = new Uint8Array(UU.buffer, UU.byteOffset, 12);
-          if (171 === pU[0] && 75 === pU[1] && 84 === pU[2] && 88 === pU[3] && 32 === pU[4] && 50 === pU[5] && 48 === pU[6] && 187 === pU[7] && 13 === pU[8] && 10 === pU[9] && 26 === pU[10] && 10 === pU[11]) return !0
+      static IsValid(CC) {
+        if (CC.byteLength >= 12) {
+          const FC = new Uint8Array(CC.buffer, CC.byteOffset, 12);
+          if (171 === FC[0] && 75 === FC[1] && 84 === FC[2] && 88 === FC[3] && 32 === FC[4] && 50 === FC[5] && 48 === FC[6] && 187 === FC[7] && 13 === FC[8] && 10 === FC[9] && 26 === FC[10] && 10 === FC[11]) return !0
         }
         return !1
       }
     }
 
-    function KU(UU) {
-      switch (UU) {
+    function iC(CC) {
+      switch (CC) {
         case 35916:
           return 33776;
         case 35918:
@@ -350,7 +350,7 @@ export const modules = {
       }
       return null
     }
-    MU.URLConfig = {
+    NC.URLConfig = {
       jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
       wasmUASTCToASTC: null,
       wasmUASTCToBC7: null,
@@ -361,7 +361,7 @@ export const modules = {
       jsMSCTranscoder: null,
       wasmMSCTranscoder: null,
       wasmZSTDDecoder: null
-    }, MU.DefaultNumWorkers = MU.GetDefaultNumWorkers(), MU.DefaultDecoderOptions = new class {
+    }, NC.DefaultNumWorkers = NC.GetDefaultNumWorkers(), NC.DefaultDecoderOptions = new class {
       constructor() {
         this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
       }
@@ -371,87 +371,87 @@ export const modules = {
       get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
         return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
       }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(UU) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== UU && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = UU, this._isDirty = !0)
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(CC) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== CC && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = CC, this._isDirty = !0)
       }
       get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
         return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
       }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(UU) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== UU && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = UU, this._isDirty = !0)
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(CC) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== CC && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = CC, this._isDirty = !0)
       }
       get forceRGBA() {
         return this._forceRGBA
       }
-      set forceRGBA(UU) {
-        this._forceRGBA !== UU && (this._forceRGBA = UU, this._isDirty = !0)
+      set forceRGBA(CC) {
+        this._forceRGBA !== CC && (this._forceRGBA = CC, this._isDirty = !0)
       }
       get forceR8() {
         return this._forceR8
       }
-      set forceR8(UU) {
-        this._forceR8 !== UU && (this._forceR8 = UU, this._isDirty = !0)
+      set forceR8(CC) {
+        this._forceR8 !== CC && (this._forceR8 = CC, this._isDirty = !0)
       }
       get forceRG8() {
         return this._forceRG8
       }
-      set forceRG8(UU) {
-        this._forceRG8 !== UU && (this._forceRG8 = UU, this._isDirty = !0)
+      set forceRG8(CC) {
+        this._forceRG8 !== CC && (this._forceRG8 = CC, this._isDirty = !0)
       }
       get bypassTranscoders() {
         return this._bypassTranscoders
       }
-      set bypassTranscoders(UU) {
-        this._bypassTranscoders !== UU && (this._bypassTranscoders = UU, this._isDirty = !0)
+      set bypassTranscoders(CC) {
+        this._bypassTranscoders !== CC && (this._bypassTranscoders = CC, this._isDirty = !0)
       }
       _getKTX2DecoderOptions() {
         if (!this._isDirty) return this._ktx2DecoderOptions;
         this._isDirty = !1;
-        const UU = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (UU.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (UU.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (UU.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (UU.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (UU.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (UU.transcodeFormatDecisionTree = {
+        const CC = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (CC.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (CC.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (CC.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (CC.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (CC.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (CC.transcodeFormatDecisionTree = {
           UASTC: {
-            transcodeFormat: [sU.BC1_RGB, sU.BC3_RGBA],
+            transcodeFormat: [kC.BC1_RGB, kC.BC3_RGBA],
             yes: {
-              transcodeFormat: sU.RGBA32,
+              transcodeFormat: kC.RGBA32,
               engineFormat: 32856,
               roundToMultiple4: !1
             }
           }
-        }), this._ktx2DecoderOptions = UU, UU
+        }), this._ktx2DecoderOptions = CC, CC
       }
     };
-    class VU {
+    class tC {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(UU, pU, aU, EU) {
-        if (Array.isArray(UU)) return;
-        pU._invertVScale = !pU.invertY;
-        const XU = pU.KV(),
-          dU = new cU(UU, 6),
-          HU = KU(dU.glInternalFormat);
-        null !== HU ? (pU.format = HU, pU._useSRGBBuffer = XU._getUseSRGBBuffer(!0, !pU.generateMipMaps), pU._gammaSpace = !0) : pU.format = dU.glInternalFormat;
-        const sU = dU.numberOfMipmapLevels > 1 && pU.generateMipMaps;
-        XU._unpackFlipY(!0), dU.uploadLevels(pU, pU.generateMipMaps), pU.width = dU.pixelWidth, pU.height = dU.pixelHeight, XU._setCubeMapTextureParams(pU, sU, dU.numberOfMipmapLevels - 1), pU.isReady = !0, pU.onLoadedObservable.notifyObservers(pU), pU.onLoadedObservable.clear(), EU && EU()
+      loadCubeData(CC, FC, zC, IC) {
+        if (Array.isArray(CC)) return;
+        FC._invertVScale = !FC.invertY;
+        const cC = FC.AJ(),
+          gC = new wC(CC, 6),
+          yC = iC(gC.glInternalFormat);
+        null !== yC ? (FC.format = yC, FC._useSRGBBuffer = cC._getUseSRGBBuffer(!0, !FC.generateMipMaps), FC._gammaSpace = !0) : FC.format = gC.glInternalFormat;
+        const kC = gC.numberOfMipmapLevels > 1 && FC.generateMipMaps;
+        cC._unpackFlipY(!0), gC.uploadLevels(FC, FC.generateMipMaps), FC.width = gC.pixelWidth, FC.height = gC.pixelHeight, cC._setCubeMapTextureParams(FC, kC, gC.numberOfMipmapLevels - 1), FC.isReady = !0, FC.onLoadedObservable.notifyObservers(FC), FC.onLoadedObservable.clear(), IC && IC()
       }
-      loadData(UU, pU, aU, XU) {
-        if (cU.IsValid(UU)) {
-          pU._invertVScale = !pU.invertY;
-          const EU = new cU(UU, 1),
-            XU = KU(EU.glInternalFormat);
-          null !== XU ? (pU.format = XU, pU._useSRGBBuffer = pU.KV()._getUseSRGBBuffer(!0, !pU.generateMipMaps), pU._gammaSpace = !0) : pU.format = EU.glInternalFormat, aU(EU.pixelWidth, EU.pixelHeight, pU.generateMipMaps, !0, (() => {
-            EU.uploadLevels(pU, pU.generateMipMaps)
-          }), EU.isInvalid)
-        } else if (MU.IsValid(UU)) {
-          new MU(pU.KV())._uploadAsync(UU, pU, XU).then((() => {
-            aU(pU.width, pU.height, pU.generateMipMaps, !0, (() => {}), !1)
-          }), (UU => {
-            EU.b.Warn(`Failed to load KTX2 texture data: ${UU.message}`), aU(0, 0, !1, !1, (() => {}), !0)
+      loadData(CC, FC, zC, cC) {
+        if (wC.IsValid(CC)) {
+          FC._invertVScale = !FC.invertY;
+          const IC = new wC(CC, 1),
+            cC = iC(IC.glInternalFormat);
+          null !== cC ? (FC.format = cC, FC._useSRGBBuffer = FC.AJ()._getUseSRGBBuffer(!0, !FC.generateMipMaps), FC._gammaSpace = !0) : FC.format = IC.glInternalFormat, zC(IC.pixelWidth, IC.pixelHeight, FC.generateMipMaps, !0, (() => {
+            IC.uploadLevels(FC, FC.generateMipMaps)
+          }), IC.isInvalid)
+        } else if (NC.IsValid(CC)) {
+          new NC(FC.AJ())._uploadAsync(CC, FC, cC).then((() => {
+            zC(FC.width, FC.height, FC.generateMipMaps, !0, (() => {}), !1)
+          }), (CC => {
+            IC.c.Warn(`Failed to load KTX2 texture data: ${CC.message}`), zC(0, 0, !1, !1, (() => {}), !0)
           }))
-        } else EU.b.Error("texture missing KTX identifier"), aU(0, 0, !1, !1, (() => {}), !0)
+        } else IC.c.Error("texture missing KTX identifier"), zC(0, 0, !1, !1, (() => {}), !0)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

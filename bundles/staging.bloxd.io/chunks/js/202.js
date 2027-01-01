@@ -1,325 +1,325 @@
 export const id = 202;
 export const ids = [202];
 export const modules = {
-  44857: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => nU,
-      installListedShaderPack: () => AU
+  44635: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => MC,
+      installListedShaderPack: () => nC
     });
-    var EU = aU(11153),
-      cU = aU(8907),
-      XU = aU(1577),
-      dU = aU(11217),
-      HU = aU(8898),
-      sU = aU(6604),
-      hU = aU(6617),
-      DU = aU(11263),
-      vU = aU(11252);
-    async function AU(UU) {
-      const pU = await (0, dU.loadPageShaderPackCompiler)();
-      if (null === pU) return {
+    var IC = zC(11280),
+      wC = zC(8952),
+      cC = zC(1558),
+      gC = zC(11343),
+      yC = zC(8946),
+      kC = zC(6608),
+      GC = zC(6619),
+      vC = zC(11392),
+      pC = zC(11376);
+    async function nC(CC) {
+      const FC = await (0, gC.loadPageShaderPackCompiler)();
+      if (null === FC) return {
         kind: "failed",
         reason: "compiler"
       };
-      const aU = await nU(UU, pU);
-      return "failed" === aU.kind ? aU : await (0, DU.saveShaderPack)(aU.stored, pU) ? ((0, sU.d)(), (0, hU.noteShaderPackPresetV2Changed)(), aU) : {
+      const zC = await MC(CC, FC);
+      return "failed" === zC.kind ? zC : await (0, vC.saveShaderPack)(zC.stored, FC) ? ((0, kC.e)(), (0, GC.noteShaderPackPresetV2Changed)(), zC) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function nU(UU, pU) {
-      const aU = await MU(UU);
-      if (null === aU) return {
+    async function MC(CC, FC) {
+      const zC = await NC(CC);
+      if (null === zC) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: XU,
-        keepCircleShadows: dU
-      } = aU;
-      if (!(0, HU.j)(XU)) return {
+        apiVersion: cC,
+        keepCircleShadows: gC
+      } = zC;
+      if (!(0, yC.k)(cC)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const sU = (0, cU.u)(aU.files);
-      if ("string" === typeof sU) return console.error(`A listed shader pack breaks the pack rules: ${sU}`), {
+      const kC = (0, wC.s)(zC.files);
+      if ("string" === typeof kC) return console.error(`A listed shader pack breaks the pack rules: ${kC}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const hU = await (0, vU.g)(pU, sU);
-      if (!1 === (null === hU || void 0 === hU ? void 0 : hU.ok)) return {
+      const GC = await (0, pC.h)(FC, kC);
+      if (!1 === (null === GC || void 0 === GC ? void 0 : GC.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const AU = {
-        manifest: (0, EU.t)(UU, {
-          apiVersion: XU,
-          keepCircleShadows: dU
+      const nC = {
+        manifest: (0, IC.p)(CC, {
+          apiVersion: cC,
+          keepCircleShadows: gC
         }),
-        files: sU
+        files: kC
       };
       return {
         kind: "loaded",
-        stored: (0, DU.toStoredShaderPack)(AU, hU, {
-          packId: UU.packId,
-          sourceHash: UU.sourceHash
+        stored: (0, vC.toStoredShaderPack)(nC, GC, {
+          packId: CC.packId,
+          sourceHash: CC.sourceHash
         })
       }
     }
-    async function MU(UU) {
+    async function NC(CC) {
       let {
-        packId: pU,
-        sourceHash: aU
-      } = UU;
+        packId: FC,
+        sourceHash: zC
+      } = CC;
       try {
-        const UU = await fetch(`${XU.clientSideServerUrls.s3Url}/${(0,EU.Q)(pU,aU)}`, {
+        const CC = await fetch(`${cC.clientSideServerUrls.s3Url}/${(0,IC.Q)(FC,zC)}`, {
           headers: {
             Accept: "application/json"
           }
         });
-        if (!UU.ok) return console.error(`Failed to download shader pack ${pU} (${UU.status})`), null;
-        const cU = await UU.json();
-        return "object" !== typeof cU || null === cU ? (console.error(`Shader pack ${pU}'s source isn't an object`), null) : cU
-      } catch (cU) {
-        return console.error(`Failed to download shader pack ${pU}`, cU), null
+        if (!CC.ok) return console.error(`Failed to download shader pack ${FC} (${CC.status})`), null;
+        const wC = await CC.json();
+        return "object" !== typeof wC || null === wC ? (console.error(`Shader pack ${FC}'s source isn't an object`), null) : wC
+      } catch (wC) {
+        return console.error(`Failed to download shader pack ${FC}`, wC), null
       }
     }
   },
-  55649: (UU, pU, aU) => {
-    aU.d(pU, {
-      followListingUpdates: () => KU
+  55293: (CC, FC, zC) => {
+    zC.d(FC, {
+      followListingUpdates: () => iC
     });
-    var EU = aU(139),
-      cU = aU(28),
-      XU = aU(2056),
-      dU = aU(1484),
-      HU = aU(11217),
-      sU = aU(8898),
-      hU = aU(6604),
-      DU = aU(44857),
-      vU = aU(11263),
-      AU = aU(11270);
-    const nU = ["apiVersion", "invalid", "errors"];
+    var IC = zC(156),
+      wC = zC(29),
+      cC = zC(2052),
+      gC = zC(1479),
+      yC = zC(11343),
+      kC = zC(8946),
+      GC = zC(6608),
+      vC = zC(44635),
+      pC = zC(11392),
+      nC = zC(11401);
+    const MC = ["apiVersion", "invalid", "errors"];
 
-    function MU(UU, pU, aU) {
-      var EU;
-      if (void 0 === aU || "unlisted" === aU.status) return {
+    function NC(CC, FC, zC) {
+      var IC;
+      if (void 0 === zC || "unlisted" === zC.status) return {
         kind: "none"
       };
-      if ("banned" === aU.status) return {
+      if ("banned" === zC.status) return {
         kind: "remove"
       };
-      if (!(0, sU.j)(aU.apiVersion)) return {
+      if (!(0, kC.k)(zC.apiVersion)) return {
         kind: "none"
       };
       const {
-        sourceHash: cU,
-        name: XU,
-        ownerName: dU,
-        description: HU
-      } = aU;
-      return cU !== pU.sourceHash && cU !== pU.rejectedSourceHash ? {
+        sourceHash: wC,
+        name: cC,
+        ownerName: gC,
+        description: yC
+      } = zC;
+      return wC !== FC.sourceHash && wC !== FC.rejectedSourceHash ? {
         kind: "update",
-        sourceHash: cU,
-        name: XU,
-        ownerName: dU,
-        description: HU
-      } : XU !== UU.manifest.name || dU !== UU.manifest.author || (HU || null) !== (null !== (EU = UU.manifest.description) && void 0 !== EU ? EU : null) ? {
+        sourceHash: wC,
+        name: cC,
+        ownerName: gC,
+        description: yC
+      } : cC !== CC.manifest.name || gC !== CC.manifest.author || (yC || null) !== (null !== (IC = CC.manifest.description) && void 0 !== IC ? IC : null) ? {
         kind: "rename",
-        name: XU,
-        ownerName: dU,
-        description: HU
+        name: cC,
+        ownerName: gC,
+        description: yC
       } : {
         kind: "none"
       }
     }
-    async function KU(UU, pU) {
-      const aU = await dU.userContextManager.getCurrentUserContext(),
-        sU = await XU.e.getShaderPackVersions(aU, [pU.packId]),
-        DU = MU(UU, pU, (0, EU.c)(sU, pU.packId));
-      if ("update" === DU.kind && "landingPage" !== cU.e.get("gameState")) return !1;
-      const nU = "update" === DU.kind || "rename" === DU.kind,
-        KU = nU ? await (0, HU.loadPageShaderPackCompiler)() : null;
-      if (nU && null === KU) return console.warn(`Didn't follow shader pack ${pU.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const bU = await VU(UU, pU, DU, KU);
-      return void 0 === bU || (await (0, vU.replaceShaderPack)(UU, bU, KU) ? (null !== bU && bU.files === UU.files || (0, hU.d)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, AU.e)()) === JSON.stringify(UU)))
+    async function iC(CC, FC) {
+      const zC = await gC.userContextManager.getCurrentUserContext(),
+        kC = await cC.d.getShaderPackVersions(zC, [FC.packId]),
+        vC = NC(CC, FC, (0, IC.b)(kC, FC.packId));
+      if ("update" === vC.kind && "landingPage" !== wC.b.get("gameState")) return !1;
+      const MC = "update" === vC.kind || "rename" === vC.kind,
+        iC = MC ? await (0, yC.loadPageShaderPackCompiler)() : null;
+      if (MC && null === iC) return console.warn(`Didn't follow shader pack ${FC.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const JC = await tC(CC, FC, vC, iC);
+      return void 0 === JC || (await (0, pC.replaceShaderPack)(CC, JC, iC) ? (null !== JC && JC.files === CC.files || (0, GC.e)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, nC.e)()) === JSON.stringify(CC)))
     }
-    async function VU(UU, pU, aU, EU) {
-      switch (aU.kind) {
+    async function tC(CC, FC, zC, IC) {
+      switch (zC.kind) {
         case "none":
           return;
         case "remove":
           return null;
         case "rename":
           return {
-            ...UU, manifest: {
-              ...UU.manifest,
-              name: aU.name,
-              author: aU.ownerName,
-              description: aU.description || null
+            ...CC, manifest: {
+              ...CC.manifest,
+              name: zC.name,
+              author: zC.ownerName,
+              description: zC.description || null
             }
           };
         case "update": {
-          if (null === EU) return;
+          if (null === IC) return;
           const {
-            sourceHash: cU,
-            name: XU,
-            ownerName: dU,
-            description: HU
-          } = aU, sU = await (0, DU.e)({
-            packId: pU.packId,
-            sourceHash: cU,
-            name: XU,
-            ownerName: dU,
-            description: HU
-          }, EU);
-          if ("loaded" === sU.kind && null !== sU.stored.validation) return sU.stored;
-          const hU = "failed" === sU.kind ? sU.reason : "no WebGPU device could check it";
-          return console.warn(`Didn't update shader pack ${pU.packId}: ${hU}`), "failed" === sU.kind && nU.includes(sU.reason) ? {
-            ...UU,
+            sourceHash: wC,
+            name: cC,
+            ownerName: gC,
+            description: yC
+          } = zC, kC = await (0, vC.b)({
+            packId: FC.packId,
+            sourceHash: wC,
+            name: cC,
+            ownerName: gC,
+            description: yC
+          }, IC);
+          if ("loaded" === kC.kind && null !== kC.stored.validation) return kC.stored;
+          const GC = "failed" === kC.kind ? kC.reason : "no WebGPU device could check it";
+          return console.warn(`Didn't update shader pack ${FC.packId}: ${GC}`), "failed" === kC.kind && MC.includes(kC.reason) ? {
+            ...CC,
             listing: {
-              ...pU,
-              rejectedSourceHash: cU
+              ...FC,
+              rejectedSourceHash: wC
             }
           } : void 0
         }
       }
     }
   },
-  11252: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => DU,
-      e: () => nU,
-      g: () => vU
+  11376: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => vC,
+      g: () => MC,
+      h: () => pC
     });
-    var EU = aU(6620),
-      cU = aU(11259),
-      XU = aU(11263),
-      dU = aU(11237),
-      HU = aU(829);
-    const sU = 100,
-      hU = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var IC = zC(6623),
+      wC = zC(11384),
+      cC = zC(11392),
+      gC = zC(11363),
+      yC = zC(871);
+    const kC = 100,
+      GC = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function DU(UU) {
-      var pU;
-      const aU = null !== (pU = UU.warnings) && void 0 !== pU ? pU : [],
-        EU = UU.errors.length > 0 && 0 === UU.moreErrors && UU.errors.every((UU => null !== UU.file && hU.some((pU => UU.message.includes(pU))) && aU.some((pU => pU.file === UU.file && pU.line === UU.line))));
-      return EU ? {
-        forWarnings: EU,
-        errors: aU,
+    function vC(CC) {
+      var FC;
+      const zC = null !== (FC = CC.warnings) && void 0 !== FC ? FC : [],
+        IC = CC.errors.length > 0 && 0 === CC.moreErrors && CC.errors.every((CC => null !== CC.file && GC.some((FC => CC.message.includes(FC))) && zC.some((FC => FC.file === CC.file && FC.line === CC.line))));
+      return IC ? {
+        forWarnings: IC,
+        errors: zC,
         warnings: []
       } : {
-        forWarnings: EU,
-        errors: UU.errors,
-        warnings: aU
+        forWarnings: IC,
+        errors: CC.errors,
+        warnings: zC
       }
     }
 
-    function vU(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, HU.E)();
-      return AU(UU, UU.yN(pU, (0, dU.shaderPackTextures)()), aU, EU)
+    function pC(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, yC.O)();
+      return nC(CC, CC.qB(FC, (0, gC.shaderPackTextures)()), zC, IC)
     }
-    async function AU(UU, pU, aU, cU) {
-      if (pU.errors.length > 0) return MU(UU, pU.errors, pU);
-      const XU = await KU(cU);
-      if (!XU) return null;
-      if (void 0 !== aU && (0, EU.s)(aU)) return MU(UU, [], pU);
-      const dU = await VU(XU);
-      if (!dU) return null;
-      let HU = !1;
-      dU.lost.then((() => {
-        HU = !0
+    async function nC(CC, FC, zC, wC) {
+      if (FC.errors.length > 0) return NC(CC, FC.errors, FC);
+      const cC = await iC(wC);
+      if (!cC) return null;
+      if (void 0 !== zC && (0, IC.v)(zC)) return NC(CC, [], FC);
+      const gC = await tC(cC);
+      if (!gC) return null;
+      let yC = !1;
+      gC.lost.then((() => {
+        yC = !0
       }));
       try {
-        const aU = await Promise.all(pU.validationModules.map((pU => bU(UU, dU, pU))));
-        return HU ? null : MU(UU, UU.kN(aU.flat()), pU)
-      } catch (sU) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", sU), null
+        const zC = await Promise.all(FC.validationModules.map((FC => JC(CC, gC, FC))));
+        return yC ? null : NC(CC, CC.jB(zC.flat()), FC)
+      } catch (kC) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", kC), null
       } finally {
-        dU.destroy()
+        gC.destroy()
       }
     }
-    async function nU(UU, pU) {
-      var aU, EU;
-      let sU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => pU.yN((0, XU.storedShaderPackFiles)(UU), (0, dU.shaderPackTextures)());
-      if (!(0, XU.shaderPackNeedsCheck)(UU, pU) || (0, XU.isOtherApiVersion)(UU) || null !== (aU = UU.validation) && void 0 !== aU && aU.failedInGame) return UU;
-      const hU = await AU(pU, sU(), (0, cU.shippedPresetOf)(UU), (0, HU.E)());
-      if (!hU) return UU;
-      const DU = !1 === (null === (EU = UU.validation) || void 0 === EU ? void 0 : EU.ok) && !UU.validation.fromRecheck,
-        vU = {
-          ...UU,
-          validation: DU ? hU : {
-            ...hU,
+    async function MC(CC, FC) {
+      var zC, IC;
+      let kC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => FC.qB((0, cC.storedShaderPackFiles)(CC), (0, gC.shaderPackTextures)());
+      if (!(0, cC.shaderPackNeedsCheck)(CC, FC) || (0, cC.isOtherApiVersion)(CC) || null !== (zC = CC.validation) && void 0 !== zC && zC.failedInGame) return CC;
+      const GC = await nC(FC, kC(), (0, wC.shippedPresetOf)(CC), (0, yC.O)());
+      if (!GC) return CC;
+      const vC = !1 === (null === (IC = CC.validation) || void 0 === IC ? void 0 : IC.ok) && !CC.validation.fromRecheck,
+        pC = {
+          ...CC,
+          validation: vC ? GC : {
+            ...GC,
             fromRecheck: !0
           }
         };
-      return await (0, XU.replaceShaderPack)(UU, vU, pU) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), vU
+      return await (0, cC.replaceShaderPack)(CC, pC, FC) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), pC
     }
 
-    function MU(UU, pU, aU) {
+    function NC(CC, FC, zC) {
       return {
-        headerVersion: (0, XU.pageShaderPackValidationVersion)(UU),
-        ok: 0 === pU.length,
-        errors: pU.slice(0, sU),
-        moreErrors: Math.max(0, pU.length - sU),
-        offInStrict: aU.offInStrict,
-        warnings: aU.warnings
+        headerVersion: (0, cC.pageShaderPackValidationVersion)(CC),
+        ok: 0 === FC.length,
+        errors: FC.slice(0, kC),
+        moreErrors: Math.max(0, FC.length - kC),
+        offInStrict: zC.offInStrict,
+        warnings: zC.warnings
       }
     }
 
-    function KU(UU) {
-      return (0, HU.d)(UU, "validate the shader pack")
+    function iC(CC) {
+      return (0, yC.e)(CC, "validate the shader pack")
     }
-    async function VU(UU) {
+    async function tC(CC) {
       try {
-        return await UU.requestDevice()
-      } catch (pU) {
-        return console.error("Couldn't get a WebGPU device to validate the shader pack.", pU), null
+        return await CC.requestDevice()
+      } catch (FC) {
+        return console.error("Couldn't get a WebGPU device to validate the shader pack.", FC), null
       }
     }
-    async function bU(UU, pU, aU) {
-      pU.pushErrorScope("validation");
-      const EU = pU.createShaderModule({
-          code: aU.code
+    async function JC(CC, FC, zC) {
+      FC.pushErrorScope("validation");
+      const IC = FC.createShaderModule({
+          code: zC.code
         }),
-        cU = pU.popErrorScope(),
+        wC = FC.popErrorScope(),
         {
-          messages: XU
-        } = await EU.getCompilationInfo(),
-        dU = XU.filter((UU => "error" === UU.type)).map((pU => UU.mapValidationMessage(aU, pU))),
-        HU = await cU;
-      return HU && 0 === dU.length && dU.push({
+          messages: cC
+        } = await IC.getCompilationInfo(),
+        gC = cC.filter((CC => "error" === CC.type)).map((FC => CC.mapValidationMessage(zC, FC))),
+        yC = await wC;
+      return yC && 0 === gC.length && gC.push({
         file: null,
         line: 0,
-        message: HU.message,
-        variants: [aU.key]
-      }), dU
+        message: yC.message,
+        variants: [zC.key]
+      }), gC
     }
   },
-  11153: (UU, pU, aU) => {
-    aU.d(pU, {
-      A: () => cU,
-      C: () => lU,
-      E: () => XU,
-      H: () => HU,
-      J: () => dU,
-      K: () => EU,
-      O: () => AU,
-      P: () => DU,
-      Q: () => fU,
-      U: () => vU,
-      W: () => hU,
-      e: () => KU,
-      h: () => bU,
-      l: () => VU,
-      n: () => nU,
-      p: () => TU,
-      t: () => MU,
-      u: () => RU,
-      y: () => sU
+  11280: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => aC,
+      B: () => cC,
+      C: () => yC,
+      F: () => gC,
+      I: () => IC,
+      M: () => nC,
+      O: () => vC,
+      Q: () => PC,
+      S: () => pC,
+      T: () => GC,
+      d: () => iC,
+      g: () => JC,
+      h: () => tC,
+      j: () => MC,
+      n: () => SC,
+      p: () => NC,
+      s: () => HC,
+      w: () => kC,
+      y: () => wC
     });
-    const EU = ["forest", "desert", "water", "night", "cave"];
-    const cU = {
+    const IC = ["forest", "desert", "water", "night", "cave"];
+    const wC = {
         full: {
           width: 3840,
           height: 2160
@@ -333,67 +333,67 @@ export const modules = {
           height: 360
         }
       },
-      XU = ["popular", "updated", "newest"],
-      dU = 3,
-      HU = 32,
-      sU = 300;
+      cC = ["popular", "updated", "newest"],
+      gC = 3,
+      yC = 32,
+      kC = 300;
 
-    function hU(UU, pU) {
-      return UU.slice(0, pU).replace(/[\uD800-\uDBFF]$/, "")
+    function GC(CC, FC) {
+      return CC.slice(0, FC).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const DU = 64,
-      vU = 512,
-      AU = 18e5;
+    const vC = 64,
+      pC = 512,
+      nC = 18e5;
 
-    function nU(UU) {
-      const pU = UU,
-        aU = null === pU || void 0 === pU ? void 0 : pU.files;
-      return "number" === typeof(null === pU || void 0 === pU ? void 0 : pU.apiVersion) && "string" === typeof pU.name && (null === pU.author || "string" === typeof pU.author) && (void 0 === pU.keepCircleShadows || "boolean" === typeof pU.keepCircleShadows) && "object" === typeof aU && null !== aU && Object.values(aU).every((UU => "string" === typeof UU))
+    function MC(CC) {
+      const FC = CC,
+        zC = null === FC || void 0 === FC ? void 0 : FC.files;
+      return "number" === typeof(null === FC || void 0 === FC ? void 0 : FC.apiVersion) && "string" === typeof FC.name && (null === FC.author || "string" === typeof FC.author) && (void 0 === FC.keepCircleShadows || "boolean" === typeof FC.keepCircleShadows) && "object" === typeof zC && null !== zC && Object.values(zC).every((CC => "string" === typeof CC))
     }
 
-    function MU(UU, pU) {
+    function NC(CC, FC) {
       return {
-        apiVersion: pU.apiVersion,
-        name: UU.name,
-        author: UU.ownerName,
-        description: UU.description || null,
-        keepCircleShadows: !0 === pU.keepCircleShadows
+        apiVersion: FC.apiVersion,
+        name: CC.name,
+        author: CC.ownerName,
+        description: CC.description || null,
+        keepCircleShadows: !0 === FC.keepCircleShadows
       }
     }
-    const KU = "Bloxdhub",
-      VU = "https://bloxdhub.com/shaders";
+    const iC = "Bloxdhub",
+      tC = "https://bloxdhub.com/shaders";
 
-    function bU(UU) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    function JC(CC) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(CC)}`
     }
-    const CU = "Screenshot generation failed.",
-      rU = "Its screenshots couldn't be generated:";
+    const fC = "Screenshot generation failed.",
+      UC = "Its screenshots couldn't be generated:";
 
-    function TU(UU) {
-      var pU;
-      return UU === CU || null !== (pU = null === UU || void 0 === UU ? void 0 : UU.startsWith(rU)) && void 0 !== pU && pU
-    }
-
-    function fU(UU, pU) {
-      return `shaderPacks/${UU}/${pU}.json`
+    function SC(CC) {
+      var FC;
+      return CC === fC || null !== (FC = null === CC || void 0 === CC ? void 0 : CC.startsWith(UC)) && void 0 !== FC && FC
     }
 
-    function WU(UU, pU, aU, EU) {
-      return `shaderPacks/${UU}/${pU}/${aU}-${EU}.webp`
+    function PC(CC, FC) {
+      return `shaderPacks/${CC}/${FC}.json`
     }
 
-    function qU(UU, pU, aU) {
-      return `shaderPacks/baseline/${UU}/${pU}-${aU}.webp`
+    function WC(CC, FC, zC, IC) {
+      return `shaderPacks/${CC}/${FC}/${zC}-${IC}.webp`
     }
 
-    function lU(UU, pU, aU, EU) {
-      return null === pU.renderId ? RU(UU, pU.baselineVersion, aU, EU) : `${UU}/${WU(pU.packId,pU.renderId,aU,EU)}`
+    function VC(CC, FC, zC) {
+      return `shaderPacks/baseline/${CC}/${FC}-${zC}.webp`
     }
 
-    function RU(UU, pU, aU, EU) {
-      return `${UU}/${qU(pU,aU,EU)}`
+    function aC(CC, FC, zC, IC) {
+      return null === FC.renderId ? HC(CC, FC.baselineVersion, zC, IC) : `${CC}/${WC(FC.packId,FC.renderId,zC,IC)}`
+    }
+
+    function HC(CC, FC, zC, IC) {
+      return `${CC}/${VC(FC,zC,IC)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

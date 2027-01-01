@@ -1,105 +1,105 @@
 export const id = 271;
 export const ids = [271];
 export const modules = {
-  67444: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      closeLobbyPromoPopup: () => RU,
-      openLobbyPromoPopup: () => lU
+  66729: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      closeLobbyPromoPopup: () => HC,
+      openLobbyPromoPopup: () => aC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(2116),
-      dU = aU(4990),
-      HU = aU(4186),
-      sU = aU(2038),
-      hU = aU(5869),
-      DU = aU(1609),
-      vU = aU(1897),
-      AU = aU(1932),
-      nU = aU(5038),
-      MU = aU(2018),
-      KU = aU(1482),
-      VU = aU(5908),
-      bU = aU(4129),
-      CU = aU(14433),
-      rU = aU(4122),
-      TU = aU(5902),
-      fU = aU(1455);
-    let WU = null;
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(2121),
+      gC = zC(4996),
+      yC = zC(4177),
+      kC = zC(2028),
+      GC = zC(5845),
+      vC = zC(1598),
+      pC = zC(1874),
+      nC = zC(1918),
+      MC = zC(5043),
+      NC = zC(1992),
+      iC = zC(1473),
+      tC = zC(5878),
+      JC = zC(4117),
+      fC = zC(14518),
+      UC = zC(4113),
+      SC = zC(5872),
+      PC = zC(1449);
+    let WC = null;
 
-    function qU(UU) {
-      var pU, aU;
+    function VC(CC) {
+      var FC, zC;
       let {
-        pack: EU,
-        close: vU
-      } = UU;
+        pack: IC,
+        close: pC
+      } = CC;
       const {
-        t: WU
-      } = (0, DU.J)(), {
-        userContext: qU
-      } = (0, KU.d)(), lU = XU.b[EU], RU = null !== (pU = null === (aU = (0, dU.g)((0, dU.b)(EU))) || void 0 === aU ? void 0 : aU.price) && void 0 !== pU ? pU : null, FU = (0, HU.x)(EU, qU.getOwnedCosmeticPacks()), PU = (0, bU.j)(EU);
-      return (0, fU.jsxs)("div", {
-        className: cU()("LobbyPromo", `LobbyPromo-${lU.tier}`),
-        children: [(0, fU.jsx)(MU.f, {
+        t: WC
+      } = (0, vC.D)(), {
+        userContext: VC
+      } = (0, iC.d)(), aC = cC.b[IC], HC = null !== (FC = null === (zC = (0, gC.m)((0, gC.e)(IC))) || void 0 === zC ? void 0 : zC.price) && void 0 !== FC ? FC : null, RC = (0, yC.C)(IC, VC.getOwnedCosmeticPacks()), OC = (0, JC.l)(IC);
+      return (0, PC.jsxs)("div", {
+        className: wC()("LobbyPromo", `LobbyPromo-${aC.tier}`),
+        children: [(0, PC.jsx)(NC.m, {
           className: "LobbyPromoExit",
-          onClick: vU
-        }), (0, fU.jsxs)("div", {
+          onClick: pC
+        }), (0, PC.jsxs)("div", {
           className: "LobbyPromoArt",
-          children: [(0, fU.jsx)("div", {
+          children: [(0, PC.jsx)("div", {
             className: "LobbyPromoGlow"
-          }), PU && (0, fU.jsx)("img", {
+          }), OC && (0, PC.jsx)("img", {
             className: "LobbyPromoFigure",
-            src: PU,
-            alt: lU.displayName,
+            src: OC,
+            alt: aC.displayName,
             draggable: !1
           })]
-        }), (0, fU.jsxs)("div", {
+        }), (0, PC.jsxs)("div", {
           className: "LobbyPromoInfo",
-          children: [(0, fU.jsx)(TU.c, {
-            tier: lU.tier,
+          children: [(0, PC.jsx)(SC.b, {
+            tier: aC.tier,
             className: "LobbyPromoTier"
-          }), (0, fU.jsx)("h2", {
+          }), (0, PC.jsx)("h2", {
             className: "LobbyPromoName",
-            children: lU.displayName
-          }), (0, fU.jsx)(VU.h, {
-            pack: EU,
+            children: aC.displayName
+          }), (0, PC.jsx)(tC.h, {
+            pack: IC,
             className: "LobbyPromoPerks",
             withAura: !0
-          }), FU ? (0, fU.jsxs)("div", {
+          }), RC ? (0, PC.jsxs)("div", {
             className: "LobbyPromoOwned",
-            children: [(0, fU.jsx)(AU.d, {
+            children: [(0, PC.jsx)(nC.d, {
               name: "check"
-            }), " ", WU("general:owned")]
-          }) : null !== RU && (0, fU.jsx)("div", {
+            }), " ", WC("general:owned")]
+          }) : null !== HC && (0, PC.jsx)("div", {
             className: "LobbyPromoBuy",
-            children: (0, fU.jsxs)(MU.j, {
+            children: (0, PC.jsxs)(NC.q, {
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
               onClick: function() {
-                (0, sU.reportAnalyticsClick)({
+                (0, kC.reportAnalyticsClick)({
                   id: "lobby_promo.buy",
-                  value: EU
-                }), (0, CU.e)(vU, {
-                  productId: (0, dU.b)(EU),
-                  logIn: (UU, pU) => {
-                    (0, rU.v)({
+                  value: IC
+                }), (0, fC.d)(pC, {
+                  productId: (0, gC.e)(IC),
+                  logIn: (CC, FC) => {
+                    (0, UC.o)({
                       mode: "self",
                       source: "lobbyPromo",
-                      openItem: EU,
-                      highlight: EU
-                    }), (0, hU.g)(UU, pU)
+                      openItem: IC,
+                      highlight: IC
+                    }), (0, GC.e)(CC, FC)
                   },
                   source: "lobbyPromo",
-                  doneValue: `self:${EU}`,
+                  doneValue: `self:${IC}`,
                   pointerKey: "lobbyPromoBuy",
                   failedPointerKey: "lobbyPromoBuyFailed"
                 })
               },
-              children: [(0, fU.jsxs)("span", {
+              children: [(0, PC.jsxs)("span", {
                 className: "LobbyPromoBuyLabel",
-                children: [WU("general:buy"), " \xb7"]
-              }), (0, fU.jsx)(nU.j, {
-                amount: RU
+                children: [WC("general:buy"), " \xb7"]
+              }), (0, PC.jsx)(MC.g, {
+                amount: HC
               })]
             })
           })]
@@ -107,75 +107,75 @@ export const modules = {
       })
     }
 
-    function lU(UU) {
-      if (null !== WU) return;
-      (0, sU.reportAnalyticsClick)({
+    function aC(CC) {
+      if (null !== WC) return;
+      (0, kC.reportAnalyticsClick)({
         id: "lobby_promo.shown",
-        value: UU
+        value: CC
       });
-      const pU = vU.NotificationProvider.showCustomPopup({
-        body: pU => (0, fU.jsx)(qU, {
-          pack: UU,
-          close: pU
+      const FC = pC.NotificationProvider.showCustomPopup({
+        body: FC => (0, PC.jsx)(VC, {
+          pack: CC,
+          close: FC
         }),
         middleScreenPopupClassName: "LobbyPromoPanel",
         disableExitButton: !0,
         unlockPointerKey: "lobbyPromo"
       });
-      WU = pU, pU.getResult().finally((() => {
-        WU === pU && (WU = null)
+      WC = FC, FC.getResult().finally((() => {
+        WC === FC && (WC = null)
       }))
     }
 
-    function RU() {
-      var UU;
-      null === (UU = WU) || void 0 === UU || UU.tearDownNotification()
+    function HC() {
+      var CC;
+      null === (CC = WC) || void 0 === CC || CC.tearDownNotification()
     }
   },
-  14433: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => vU
+  14518: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => pC
     });
-    var EU = aU(2038),
-      cU = aU(1705),
-      XU = aU(1897),
-      dU = aU(5559),
-      HU = aU(5647),
-      sU = aU(5863);
-    let hU = !1;
-    async function DU(UU) {
+    var IC = zC(2028),
+      wC = zC(1694),
+      cC = zC(1874),
+      gC = zC(5539),
+      yC = zC(5633),
+      kC = zC(5837);
+    let GC = !1;
+    async function vC(CC) {
       let {
-        productId: pU,
-        logIn: aU,
-        source: DU,
-        doneValue: vU,
-        pointerKey: AU,
-        failedPointerKey: nU,
-        onRefused: MU
-      } = UU;
-      hU = !0;
+        productId: FC,
+        logIn: zC,
+        source: vC,
+        doneValue: pC,
+        pointerKey: nC,
+        failedPointerKey: MC,
+        onRefused: NC
+      } = CC;
+      GC = !0;
       try {
-        const UU = await (0, HU.f)(pU, null, aU, DU);
-        if (!UU) return;
-        const cU = await dU.premiumCurrencyWalletStore.purchase(pU, null, UU, DU);
-        if (null !== cU) return null === MU || void 0 === MU || MU(cU), void XU.NotificationProvider.showAlertPopup({
-          title: cU,
+        const CC = await (0, yC.g)(FC, null, zC, vC);
+        if (!CC) return;
+        const wC = await gC.premiumCurrencyWalletStore.purchase(FC, null, CC, vC);
+        if (null !== wC) return null === NC || void 0 === NC || NC(wC), void cC.NotificationProvider.showAlertPopup({
+          title: wC,
           confirmText: "general:ok",
-          unlockPointerKey: nU
+          unlockPointerKey: MC
         });
-        (0, EU.reportAnalyticsClick)({
+        (0, IC.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: vU
-        }), (0, sU.b)(pU)
+          value: pC
+        }), (0, kC.b)(FC)
       } finally {
-        hU = !1, (0, cU.w)(AU)
+        GC = !1, (0, wC.t)(nC)
       }
     }
 
-    function vU(UU, pU) {
-      hU ? UU() : ((0, cU.A)(pU.pointerKey), UU(), DU(pU))
+    function pC(CC, FC) {
+      GC ? CC() : ((0, wC.v)(FC.pointerKey), CC(), vC(FC))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

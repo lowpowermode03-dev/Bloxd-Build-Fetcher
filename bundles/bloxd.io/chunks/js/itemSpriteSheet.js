@@ -1,149 +1,149 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  66550: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      MADE_ON_ASK_PER_FRAME: () => XU,
-      PacedItemSprites: () => dU,
-      SLICE_MS: () => cU
+  65893: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      MADE_ON_ASK_PER_FRAME: () => cC,
+      PacedItemSprites: () => gC,
+      SLICE_MS: () => wC
     });
-    var EU = aU(979);
-    const cU = 4,
-      XU = 8;
-    class dU {
-      constructor(UU) {
-        this.sheet = UU, this.cancelIdle = null, this.madeThisFrame = 0
+    var IC = zC(1021);
+    const wC = 4,
+      cC = 8;
+    class gC {
+      constructor(CC) {
+        this.sheet = CC, this.cancelIdle = null, this.madeThisFrame = 0
       }
-      url(UU) {
-        const pU = this.sheet.made(UU);
-        if (null !== pU || this.madeThisFrame >= XU) return pU;
-        const aU = this.sheet.make(UU);
-        return null !== aU && (0 === this.madeThisFrame && requestAnimationFrame((() => {
+      url(CC) {
+        const FC = this.sheet.made(CC);
+        if (null !== FC || this.madeThisFrame >= cC) return FC;
+        const zC = this.sheet.make(CC);
+        return null !== zC && (0 === this.madeThisFrame && requestAnimationFrame((() => {
           this.madeThisFrame = 0
-        })), this.madeThisFrame++), aU
+        })), this.madeThisFrame++), zC
       }
       resume() {
-        this.cancelIdle ??= (0, EU.i)((UU => {
+        this.cancelIdle ??= (0, IC.g)((CC => {
           this.cancelIdle = null;
-          const pU = !0 === UU.didTimeout ? cU : Math.min(cU, UU.timeRemaining()),
-            aU = performance.now();
-          let EU;
+          const FC = !0 === CC.didTimeout ? wC : Math.min(wC, CC.timeRemaining()),
+            zC = performance.now();
+          let IC;
           do {
-            EU = this.sheet.makeNext()
-          } while (EU && performance.now() - aU < pU);
-          EU && this.resume()
+            IC = this.sheet.makeNext()
+          } while (IC && performance.now() - zC < FC);
+          IC && this.resume()
         }), {
           timeoutMs: 500
         })
       }
       pause() {
-        var UU;
-        null === (UU = this.cancelIdle) || void 0 === UU || UU.call(this), this.cancelIdle = null
+        var CC;
+        null === (CC = this.cancelIdle) || void 0 === CC || CC.call(this), this.cancelIdle = null
       }
     }
   },
-  66544: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      readItemSpriteSheet: () => hU
+  65889: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      readItemSpriteSheet: () => GC
     });
-    const EU = [137, 80, 78, 71, 13, 10, 26, 10],
-      cU = Uint32Array.from({
+    const IC = [137, 80, 78, 71, 13, 10, 26, 10],
+      wC = Uint32Array.from({
         length: 256
-      }, ((UU, pU) => {
-        let aU = pU;
-        for (let EU = 0; EU < 8; EU++) aU = 1 & aU ? 3988292384 ^ aU >>> 1 : aU >>> 1;
-        return aU
+      }, ((CC, FC) => {
+        let zC = FC;
+        for (let IC = 0; IC < 8; IC++) zC = 1 & zC ? 3988292384 ^ zC >>> 1 : zC >>> 1;
+        return zC
       }));
 
-    function XU(UU) {
-      return [UU >>> 24, UU >>> 16 & 255, UU >>> 8 & 255, 255 & UU]
+    function cC(CC) {
+      return [CC >>> 24, CC >>> 16 & 255, CC >>> 8 & 255, 255 & CC]
     }
 
-    function dU(UU, pU, aU) {
-      UU.push(...XU(aU.length));
-      const EU = UU.length;
-      for (let cU = 0; cU < pU.length; cU++) UU.push(pU.charCodeAt(cU));
-      for (const cU of aU) UU.push(cU);
-      let dU = 4294967295;
-      for (let XU = EU; XU < UU.length; XU++) dU = cU[255 & (dU ^ UU[XU])] ^ dU >>> 8;
-      UU.push(...XU((4294967295 ^ dU) >>> 0))
+    function gC(CC, FC, zC) {
+      CC.push(...cC(zC.length));
+      const IC = CC.length;
+      for (let wC = 0; wC < FC.length; wC++) CC.push(FC.charCodeAt(wC));
+      for (const wC of zC) CC.push(wC);
+      let gC = 4294967295;
+      for (let cC = IC; cC < CC.length; cC++) gC = wC[255 & (gC ^ CC[cC])] ^ gC >>> 8;
+      CC.push(...cC((4294967295 ^ gC) >>> 0))
     }
 
-    function HU(UU) {
-      let pU = 1,
-        aU = 0;
-      for (const cU of UU) pU = (pU + cU) % 65521, aU = (aU + pU) % 65521;
+    function yC(CC) {
+      let FC = 1,
+        zC = 0;
+      for (const wC of CC) FC = (FC + wC) % 65521, zC = (zC + FC) % 65521;
       const {
-        length: EU
-      } = UU;
-      return [120, 1, 1, 255 & EU, EU >>> 8, 255 & ~EU, ~EU >>> 8 & 255, ...UU, ...XU((aU << 16 | pU) >>> 0)]
+        length: IC
+      } = CC;
+      return [120, 1, 1, 255 & IC, IC >>> 8, 255 & ~IC, ~IC >>> 8 & 255, ...CC, ...cC((zC << 16 | FC) >>> 0)]
     }
 
-    function sU(UU, pU) {
+    function kC(CC, FC) {
       let {
-        width: aU,
-        height: cU,
-        colours: sU,
-        srgb: hU,
-        paletteAt: DU,
-        pixelsAt: vU
-      } = pU;
-      const AU = [...EU];
-      dU(AU, "IHDR", [...XU(aU), ...XU(cU), 8, 3, 0, 0, 0]), hU && dU(AU, "sRGB", [0]);
-      const nU = [],
-        MU = [];
-      for (let EU = DU; EU < DU + 4 * sU; EU += 4) nU.push(UU[EU], UU[EU + 1], UU[EU + 2]), 255 !== UU[EU + 3] && MU.push(UU[EU + 3]);
-      dU(AU, "PLTE", nU), MU.length > 0 && dU(AU, "tRNS", MU);
-      const KU = [];
-      for (let EU = 0; EU < cU; EU++) {
-        KU.push(0);
-        for (let pU = 0; pU < aU; pU++) KU.push(UU[vU + EU * aU + pU])
+        width: zC,
+        height: wC,
+        colours: kC,
+        srgb: GC,
+        paletteAt: vC,
+        pixelsAt: pC
+      } = FC;
+      const nC = [...IC];
+      gC(nC, "IHDR", [...cC(zC), ...cC(wC), 8, 3, 0, 0, 0]), GC && gC(nC, "sRGB", [0]);
+      const MC = [],
+        NC = [];
+      for (let IC = vC; IC < vC + 4 * kC; IC += 4) MC.push(CC[IC], CC[IC + 1], CC[IC + 2]), 255 !== CC[IC + 3] && NC.push(CC[IC + 3]);
+      gC(nC, "PLTE", MC), NC.length > 0 && gC(nC, "tRNS", NC);
+      const iC = [];
+      for (let IC = 0; IC < wC; IC++) {
+        iC.push(0);
+        for (let FC = 0; FC < zC; FC++) iC.push(CC[pC + IC * zC + FC])
       }
-      return dU(AU, "IDAT", HU(KU)), dU(AU, "IEND", []), AU
+      return gC(nC, "IDAT", yC(iC)), gC(nC, "IEND", []), nC
     }
 
-    function hU(UU) {
-      const pU = 4 + new DataView(UU.buffer, UU.byteOffset).getUint32(0, !0),
-        aU = (new TextDecoder).decode(UU.subarray(4, pU)).split("\n"),
-        EU = new Map;
-      let cU = pU + 4 * aU.length;
-      for (const [sU, vU] of aU.entries()) {
-        const [aU, XU, dU, HU] = UU.subarray(pU + 4 * sU);
-        EU.set(vU, {
-          width: aU,
-          height: XU,
-          colours: dU + 1,
-          srgb: 1 === HU,
-          paletteAt: cU,
+    function GC(CC) {
+      const FC = 4 + new DataView(CC.buffer, CC.byteOffset).getUint32(0, !0),
+        zC = (new TextDecoder).decode(CC.subarray(4, FC)).split("\n"),
+        IC = new Map;
+      let wC = FC + 4 * zC.length;
+      for (const [kC, pC] of zC.entries()) {
+        const [zC, cC, gC, yC] = CC.subarray(FC + 4 * kC);
+        IC.set(pC, {
+          width: zC,
+          height: cC,
+          colours: gC + 1,
+          srgb: 1 === yC,
+          paletteAt: wC,
           pixelsAt: 0
-        }), cU += 4 * (dU + 1)
+        }), wC += 4 * (gC + 1)
       }
-      let XU = cU;
-      for (const sU of EU.values()) sU.pixelsAt = XU, XU += sU.width * sU.height;
-      if (XU !== UU.length) throw new Error(`the sheet's sprites end at ${XU} of its ${UU.length} bytes`);
-      const dU = new Map;
-      let HU = UU;
-      const hU = UU => {
-          const pU = EU.get(UU);
-          var aU;
-          if (void 0 === pU || null === HU) return null !== (aU = dU.get(UU)) && void 0 !== aU ? aU : null;
-          const cU = `data:image/png;base64,${btoa(String.fromCharCode(...sU(HU,pU)))}`;
-          return dU.set(UU, cU), EU.delete(UU), 0 === EU.size && (HU = null), cU
+      let cC = wC;
+      for (const kC of IC.values()) kC.pixelsAt = cC, cC += kC.width * kC.height;
+      if (cC !== CC.length) throw new Error(`the sheet's sprites end at ${cC} of its ${CC.length} bytes`);
+      const gC = new Map;
+      let yC = CC;
+      const GC = CC => {
+          const FC = IC.get(CC);
+          var zC;
+          if (void 0 === FC || null === yC) return null !== (zC = gC.get(CC)) && void 0 !== zC ? zC : null;
+          const wC = `data:image/png;base64,${btoa(String.fromCharCode(...kC(yC,FC)))}`;
+          return gC.set(CC, wC), IC.delete(CC), 0 === IC.size && (yC = null), wC
         },
-        DU = EU.keys();
+        vC = IC.keys();
       return {
-        made: UU => {
-          var pU;
-          return null !== (pU = dU.get(UU)) && void 0 !== pU ? pU : null
+        made: CC => {
+          var FC;
+          return null !== (FC = gC.get(CC)) && void 0 !== FC ? FC : null
         },
-        make: hU,
+        make: GC,
         makeNext: () => {
-          const UU = DU.next();
-          return !0 !== UU.done && hU(UU.value), EU.size > 0
+          const CC = vC.next();
+          return !0 !== CC.done && GC(CC.value), IC.size > 0
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

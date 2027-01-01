@@ -1,168 +1,168 @@
 export const id = 304;
 export const ids = [304];
 export const modules = {
-  40594: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      packDisplayName: () => VU,
-      packModelMessage: () => bU,
-      packModelSummary: () => rU,
-      refusedPackModels: () => CU
+  40288: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      packDisplayName: () => tC,
+      packModelMessage: () => JC,
+      packModelSummary: () => UC,
+      refusedPackModels: () => fC
     });
-    var EU = aU(7002),
-      cU = aU(7008);
-    const XU = "DRACO",
-      dU = 0,
-      HU = 1,
-      sU = 0,
-      hU = 1,
-      DU = 32768;
+    var IC = zC(7008),
+      wC = zC(7011);
+    const cC = "DRACO",
+      gC = 0,
+      yC = 1,
+      kC = 0,
+      GC = 1,
+      vC = 32768;
 
-    function vU(UU) {
-      const pU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
-      let aU = 0;
-      const EU = () => {
-          if (aU >= UU.byteLength) throw new RangeError("past the stream");
-          return UU[aU++]
+    function pC(CC) {
+      const FC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
+      let zC = 0;
+      const IC = () => {
+          if (zC >= CC.byteLength) throw new RangeError("past the stream");
+          return CC[zC++]
         },
-        cU = () => {
-          if (aU + 4 > UU.byteLength) throw new RangeError("past the stream");
-          const EU = pU.getUint32(aU, !0);
-          return aU += 4, EU
+        wC = () => {
+          if (zC + 4 > CC.byteLength) throw new RangeError("past the stream");
+          const IC = FC.getUint32(zC, !0);
+          return zC += 4, IC
         },
-        vU = () => {
-          let UU = 0;
-          for (let pU = 0; pU < 35; pU += 7) {
-            const aU = EU();
-            if (UU += (127 & aU) * 2 ** pU, 0 === (128 & aU)) return UU
+        pC = () => {
+          let CC = 0;
+          for (let FC = 0; FC < 35; FC += 7) {
+            const zC = IC();
+            if (CC += (127 & zC) * 2 ** FC, 0 === (128 & zC)) return CC
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let UU = 0; UU < XU.length; UU++)
-          if (EU() !== XU.charCodeAt(UU)) return null;
-        const pU = EU(),
-          nU = EU(),
-          MU = EU(),
-          KU = EU(),
-          VU = EU() | EU() << 8;
-        if (2 !== pU) return null;
-        0 !== (VU & DU) && AU(vU, (pU => {
-          if (aU + pU > UU.byteLength) throw new RangeError("past the stream");
-          aU += pU
-        }), EU);
-        const bU = nU < 2 ? cU : vU;
-        if (MU === dU) return {
+        for (let CC = 0; CC < cC.length; CC++)
+          if (IC() !== cC.charCodeAt(CC)) return null;
+        const FC = IC(),
+          MC = IC(),
+          NC = IC(),
+          iC = IC(),
+          tC = IC() | IC() << 8;
+        if (2 !== FC) return null;
+        0 !== (tC & vC) && nC(pC, (FC => {
+          if (zC + FC > CC.byteLength) throw new RangeError("past the stream");
+          zC += FC
+        }), IC);
+        const JC = MC < 2 ? wC : pC;
+        if (NC === gC) return {
           faces: 0,
-          vertices: cU(),
-          minor: nU
+          vertices: wC(),
+          minor: MC
         };
-        if (MU !== HU) return null;
-        if (KU === sU) {
+        if (NC !== yC) return null;
+        if (iC === kC) {
           return {
-            faces: bU(),
-            vertices: bU(),
-            minor: nU
+            faces: JC(),
+            vertices: JC(),
+            minor: MC
           }
         }
-        if (KU !== hU) return null;
-        EU(), nU < 2 && vU();
-        const CU = vU();
+        if (iC !== GC) return null;
+        IC(), MC < 2 && pC();
+        const fC = pC();
         return {
-          faces: vU(),
-          vertices: CU,
-          minor: nU
+          faces: pC(),
+          vertices: fC,
+          minor: MC
         }
       } catch {
         return null
       }
     }
 
-    function AU(UU, pU, aU) {
-      const EU = () => {
-          pU(aU())
+    function nC(CC, FC, zC) {
+      const IC = () => {
+          FC(zC())
         },
-        cU = () => {
-          let aU = 1,
-            cU = !0;
-          for (; aU > 0;) {
-            aU--, cU || EU(), cU = !1;
-            const XU = UU();
-            for (let aU = 0; aU < XU; aU++) EU(), pU(UU());
-            aU += UU()
+        wC = () => {
+          let zC = 1,
+            wC = !0;
+          for (; zC > 0;) {
+            zC--, wC || IC(), wC = !1;
+            const cC = CC();
+            for (let zC = 0; zC < cC; zC++) IC(), FC(CC());
+            zC += CC()
           }
         },
-        XU = UU();
-      for (let dU = 0; dU < XU; dU++) UU(), cU();
-      cU()
+        cC = CC();
+      for (let gC = 0; gC < cC; gC++) CC(), wC();
+      wC()
     }
 
-    function nU(UU, pU, aU) {
-      var EU, cU;
-      if (null === (EU = null === (cU = UU.extensionsUsed) || void 0 === cU ? void 0 : cU.includes("KHR_draco_mesh_compression")) || void 0 === EU || !EU) return null;
-      for (const nU of null !== (XU = UU.meshes) && void 0 !== XU ? XU : []) {
-        var XU;
-        for (const EU of nU.primitives) {
-          var dU, HU, sU, hU, DU, AU;
-          const cU = null === (dU = EU.extensions) || void 0 === dU ? void 0 : dU.KHR_draco_mesh_compression;
-          if ("object" !== typeof cU || null === cU) continue;
-          const XU = null === (HU = UU.bufferViews) || void 0 === HU ? void 0 : HU[cU.bufferView];
-          if (null === pU || void 0 === XU) return MU;
-          const nU = null !== (sU = XU.byteOffset) && void 0 !== sU ? sU : 0,
-            VU = vU(pU.subarray(nU, nU + XU.byteLength));
-          if (null === VU && !aU) continue;
-          const bU = null !== (hU = UU.accessors) && void 0 !== hU ? hU : [],
-            CU = null === (DU = bU[EU.attributes.POSITION]) || void 0 === DU ? void 0 : DU.count,
-            rU = void 0 === EU.indices ? 0 : null === (AU = bU[EU.indices]) || void 0 === AU ? void 0 : AU.count;
-          if (null === VU || void 0 === CU || void 0 === rU || 3 * VU.faces !== rU || VU.vertices > CU) return MU;
-          if (aU && VU.minor < 2) return KU
+    function MC(CC, FC, zC) {
+      var IC, wC;
+      if (null === (IC = null === (wC = CC.extensionsUsed) || void 0 === wC ? void 0 : wC.includes("KHR_draco_mesh_compression")) || void 0 === IC || !IC) return null;
+      for (const MC of null !== (cC = CC.meshes) && void 0 !== cC ? cC : []) {
+        var cC;
+        for (const IC of MC.primitives) {
+          var gC, yC, kC, GC, vC, nC;
+          const wC = null === (gC = IC.extensions) || void 0 === gC ? void 0 : gC.KHR_draco_mesh_compression;
+          if ("object" !== typeof wC || null === wC) continue;
+          const cC = null === (yC = CC.bufferViews) || void 0 === yC ? void 0 : yC[wC.bufferView];
+          if (null === FC || void 0 === cC) return NC;
+          const MC = null !== (kC = cC.byteOffset) && void 0 !== kC ? kC : 0,
+            tC = pC(FC.subarray(MC, MC + cC.byteLength));
+          if (null === tC && !zC) continue;
+          const JC = null !== (GC = CC.accessors) && void 0 !== GC ? GC : [],
+            fC = null === (vC = JC[IC.attributes.POSITION]) || void 0 === vC ? void 0 : vC.count,
+            UC = void 0 === IC.indices ? 0 : null === (nC = JC[IC.indices]) || void 0 === nC ? void 0 : nC.count;
+          if (null === tC || void 0 === fC || void 0 === UC || 3 * tC.faces !== UC || tC.vertices > fC) return NC;
+          if (zC && tC.minor < 2) return iC
         }
       }
       return null
     }
-    const MU = "has a Draco stream whose counts don't match its accessors",
-      KU = "has a Draco stream too old to decode: export it again";
+    const NC = "has a Draco stream whose counts don't match its accessors",
+      iC = "has a Draco stream too old to decode: export it again";
 
-    function VU(UU) {
-      var pU;
-      return null !== (pU = UU.name) && void 0 !== pU ? pU : UU.fromFolderName || UU.id
+    function tC(CC) {
+      var FC;
+      return null !== (FC = CC.name) && void 0 !== FC ? FC : CC.fromFolderName || CC.id
     }
 
-    function bU(UU, pU, aU) {
-      return `Texture pack "${UU}": model "${pU}" was not loaded because it ${aU}. The default model is used instead.`
+    function JC(CC, FC, zC) {
+      return `Texture pack "${CC}": model "${FC}" was not loaded because it ${zC}. The default model is used instead.`
     }
 
-    function CU(UU, pU, aU) {
+    function fC(CC, FC, zC) {
       let {
-        strictDraco: XU = !1
+        strictDraco: cC = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const dU = {};
-      for (const [HU, sU] of Object.entries(pU)) {
-        let pU;
-        if (sU.startsWith("data:")) try {
-          const UU = new Uint8Array((0, cU.u)(sU));
-          if (pU = (0, EU.c)(UU), null === pU) {
+      const gC = {};
+      for (const [yC, kC] of Object.entries(FC)) {
+        let FC;
+        if (kC.startsWith("data:")) try {
+          const CC = new Uint8Array((0, wC.t)(kC));
+          if (FC = (0, IC.e)(CC), null === FC) {
             const {
-              json: aU,
-              bin: EU
-            } = (0, cU.B)(UU);
-            pU = nU(aU, EU, XU)
+              json: zC,
+              bin: IC
+            } = (0, wC.A)(CC);
+            FC = MC(zC, IC, cC)
           }
         } catch {
-          pU = "is not a binary glTF 2.0 file"
-        } else pU = "loads data from outside the file";
-        pU && (dU[HU] = pU, aU && console.warn(bU(UU, HU, pU)))
+          FC = "is not a binary glTF 2.0 file"
+        } else FC = "loads data from outside the file";
+        FC && (gC[yC] = FC, zC && console.warn(JC(CC, yC, FC)))
       }
-      return dU
+      return gC
     }
 
-    function rU(UU, pU) {
-      const aU = Object.keys(pU);
-      if (0 === aU.length) return null;
-      if (1 === aU.length) return bU(UU, aU[0], pU[aU[0]]);
-      const EU = aU.map((UU => `"${UU}" ${pU[UU]}`)).join("; ");
-      return `Texture pack "${UU}": ${aU.length} models were not loaded (${EU}). The default models are used instead.`
+    function UC(CC, FC) {
+      const zC = Object.keys(FC);
+      if (0 === zC.length) return null;
+      if (1 === zC.length) return JC(CC, zC[0], FC[zC[0]]);
+      const IC = zC.map((CC => `"${CC}" ${FC[CC]}`)).join("; ");
+      return `Texture pack "${CC}": ${zC.length} models were not loaded (${IC}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

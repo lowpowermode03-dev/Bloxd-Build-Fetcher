@@ -1,11 +1,11 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  10368: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU
+  10415: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => IC
     });
-    const EU = {
+    const IC = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -173,7 +173,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: aU(2794).c,
+      _shopVersion: zC(2785).c,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -186,4 +186,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

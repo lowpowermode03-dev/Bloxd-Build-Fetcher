@@ -1,619 +1,619 @@
 export const id = 386;
 export const ids = [386];
 export const modules = {
-  56255: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      ReadExrDataAsync: () => Ip,
-      _ExrTextureLoader: () => Pp
+  55832: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      ReadExrDataAsync: () => bF,
+      _ExrTextureLoader: () => OF
     });
-    var EU = aU(44317),
-      cU = aU(44477),
-      XU = aU(44557);
-    const dU = 4,
-      HU = 4,
-      sU = 1,
-      hU = 2,
-      DU = 8,
-      vU = 65536,
-      AU = vU >> 3,
-      nU = 14,
-      MU = 65537,
-      KU = 1 << nU,
-      VU = KU - 1,
-      bU = 59,
-      CU = 63,
-      rU = 2 + CU - bU;
-    var TU, fU;
+    var IC = zC(44084),
+      wC = zC(44223),
+      cC = zC(44334);
+    const gC = 4,
+      yC = 4,
+      kC = 1,
+      GC = 2,
+      vC = 8,
+      pC = 65536,
+      nC = pC >> 3,
+      MC = 14,
+      NC = 65537,
+      iC = 1 << MC,
+      tC = iC - 1,
+      JC = 59,
+      fC = 63,
+      UC = 2 + fC - JC;
+    var SC, PC;
 
-    function WU(UU, pU) {
-      const aU = new Uint8Array(UU);
-      let EU = 0;
-      for (; 0 != aU[pU.value + EU];) EU += 1;
-      const cU = (new TextDecoder).decode(aU.slice(pU.value, pU.value + EU));
-      return pU.value = pU.value + EU + 1, cU
+    function WC(CC, FC) {
+      const zC = new Uint8Array(CC);
+      let IC = 0;
+      for (; 0 != zC[FC.value + IC];) IC += 1;
+      const wC = (new TextDecoder).decode(zC.slice(FC.value, FC.value + IC));
+      return FC.value = FC.value + IC + 1, wC
     }
 
-    function qU(UU, pU) {
-      const aU = UU.getInt32(pU.value, !0);
-      return pU.value += dU, aU
+    function VC(CC, FC) {
+      const zC = CC.getInt32(FC.value, !0);
+      return FC.value += gC, zC
     }
 
-    function lU(UU, pU) {
-      const aU = UU.getUint32(pU.value, !0);
-      return pU.value += dU, aU
+    function aC(CC, FC) {
+      const zC = CC.getUint32(FC.value, !0);
+      return FC.value += gC, zC
     }
 
-    function RU(UU, pU) {
-      const aU = UU.getUint8(pU.value);
-      return pU.value += sU, aU
+    function HC(CC, FC) {
+      const zC = CC.getUint8(FC.value);
+      return FC.value += kC, zC
     }
 
-    function FU(UU, pU) {
-      const aU = UU.getUint16(pU.value, !0);
-      return pU.value += hU, aU
+    function RC(CC, FC) {
+      const zC = CC.getUint16(FC.value, !0);
+      return FC.value += GC, zC
     }
 
-    function PU(UU, pU) {
-      const aU = UU[pU.value];
-      return pU.value += sU, aU
+    function OC(CC, FC) {
+      const zC = CC[FC.value];
+      return FC.value += kC, zC
     }
 
-    function IU(UU, pU) {
-      let aU;
-      return aU = "getBigInt64" in DataView.prototype ? Number(UU.getBigInt64(pU.value, !0)) : UU.getUint32(pU.value + 4, !0) + Number(UU.getUint32(pU.value, !0) << 32), pU.value += DU, aU
+    function bC(CC, FC) {
+      let zC;
+      return zC = "getBigInt64" in DataView.prototype ? Number(CC.getBigInt64(FC.value, !0)) : CC.getUint32(FC.value + 4, !0) + Number(CC.getUint32(FC.value, !0) << 32), FC.value += vC, zC
     }
 
-    function ZU(UU, pU) {
-      const aU = UU.getFloat32(pU.value, !0);
-      return pU.value += HU, aU
+    function xC(CC, FC) {
+      const zC = CC.getFloat32(FC.value, !0);
+      return FC.value += yC, zC
     }
 
-    function xU(UU, pU) {
-      return (0, XU.c)(FU(UU, pU))
+    function ZC(CC, FC) {
+      return (0, cC.b)(RC(CC, FC))
     }
 
-    function zU(UU, pU) {
-      return (0, XU.f)((0, cU.d)(ZU(UU, pU), -XU.d, XU.d))
+    function EC(CC, FC) {
+      return (0, cC.g)((0, wC.b)(xC(CC, FC), -cC.c, cC.c))
     }
 
-    function BU(UU, pU, aU) {
-      const EU = (new TextDecoder).decode(new Uint8Array(UU).slice(pU.value, pU.value + aU));
-      return pU.value = pU.value + aU, EU
+    function QC(CC, FC, zC) {
+      const IC = (new TextDecoder).decode(new Uint8Array(CC).slice(FC.value, FC.value + zC));
+      return FC.value = FC.value + zC, IC
     }
 
-    function uU(UU, pU) {
-      return [qU(UU, pU), lU(UU, pU)]
+    function DC(CC, FC) {
+      return [VC(CC, FC), aC(CC, FC)]
     }
 
-    function YU(UU, pU) {
-      return [lU(UU, pU), lU(UU, pU)]
+    function uC(CC, FC) {
+      return [aC(CC, FC), aC(CC, FC)]
     }
 
-    function NU(UU, pU) {
-      return [ZU(UU, pU), ZU(UU, pU)]
+    function qC(CC, FC) {
+      return [xC(CC, FC), xC(CC, FC)]
     }
 
-    function LU(UU, pU) {
-      return [ZU(UU, pU), ZU(UU, pU), ZU(UU, pU)]
+    function dC(CC, FC) {
+      return [xC(CC, FC), xC(CC, FC), xC(CC, FC)]
     }
 
-    function GU(UU, pU, aU) {
-      const EU = pU.value,
-        cU = [];
-      for (; pU.value < EU + aU - 1;) {
-        const aU = WU(UU.buffer, pU),
-          EU = qU(UU, pU),
-          XU = RU(UU, pU);
-        pU.value += 3;
-        const dU = qU(UU, pU),
-          HU = qU(UU, pU);
-        cU.push({
-          name: aU,
-          pixelType: EU,
-          pLinear: XU,
-          xSampling: dU,
-          ySampling: HU
+    function hC(CC, FC, zC) {
+      const IC = FC.value,
+        wC = [];
+      for (; FC.value < IC + zC - 1;) {
+        const zC = WC(CC.buffer, FC),
+          IC = VC(CC, FC),
+          cC = HC(CC, FC);
+        FC.value += 3;
+        const gC = VC(CC, FC),
+          yC = VC(CC, FC);
+        wC.push({
+          name: zC,
+          pixelType: IC,
+          pLinear: cC,
+          xSampling: gC,
+          ySampling: yC
         })
       }
-      return pU.value += 1, cU
+      return FC.value += 1, wC
     }
 
-    function SU(UU, pU) {
+    function TC(CC, FC) {
       return {
-        redX: ZU(UU, pU),
-        redY: ZU(UU, pU),
-        greenX: ZU(UU, pU),
-        greenY: ZU(UU, pU),
-        blueX: ZU(UU, pU),
-        blueY: ZU(UU, pU),
-        whiteX: ZU(UU, pU),
-        whiteY: ZU(UU, pU)
+        redX: xC(CC, FC),
+        redY: xC(CC, FC),
+        greenX: xC(CC, FC),
+        greenY: xC(CC, FC),
+        blueX: xC(CC, FC),
+        blueY: xC(CC, FC),
+        whiteX: xC(CC, FC),
+        whiteY: xC(CC, FC)
       }
     }
 
-    function iU(UU, pU) {
-      return RU(UU, pU)
+    function BC(CC, FC) {
+      return HC(CC, FC)
     }
 
-    function jU(UU, pU) {
+    function XC(CC, FC) {
       return {
-        xMin: qU(UU, pU),
-        yMin: qU(UU, pU),
-        xMax: qU(UU, pU),
-        yMax: qU(UU, pU)
+        xMin: VC(CC, FC),
+        yMin: VC(CC, FC),
+        xMax: VC(CC, FC),
+        yMax: VC(CC, FC)
       }
     }
 
-    function eU(UU, pU) {
-      const aU = RU(UU, pU);
-      return fU[aU]
+    function mC(CC, FC) {
+      const zC = HC(CC, FC);
+      return PC[zC]
     }
 
-    function QU(UU, pU, aU, EU) {
-      switch (aU) {
+    function LC(CC, FC, zC, IC) {
+      switch (zC) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return BU(UU.buffer, pU, EU);
+          return QC(CC.buffer, FC, IC);
         case "chlist":
-          return GU(UU, pU, EU);
+          return hC(CC, FC, IC);
         case "chromaticities":
-          return SU(UU, pU);
+          return TC(CC, FC);
         case "compression":
-          return iU(UU, pU);
+          return BC(CC, FC);
         case "box2i":
-          return jU(UU, pU);
+          return XC(CC, FC);
         case "lineOrder":
-          return eU(UU, pU);
+          return mC(CC, FC);
         case "float":
-          return ZU(UU, pU);
+          return xC(CC, FC);
         case "v2f":
-          return NU(UU, pU);
+          return qC(CC, FC);
         case "v3f":
-          return LU(UU, pU);
+          return dC(CC, FC);
         case "int":
-          return qU(UU, pU);
+          return VC(CC, FC);
         case "rational":
-          return uU(UU, pU);
+          return DC(CC, FC);
         case "timecode":
-          return YU(UU, pU);
+          return uC(CC, FC);
         case "preview":
-          return pU.value += EU, "skipped";
+          return FC.value += IC, "skipped";
         default:
-          return void(pU.value += EU)
+          return void(FC.value += IC)
       }
     }
 
-    function tU(UU) {
-      for (let pU = 1; pU < UU.length; pU++) {
-        const aU = UU[pU - 1] + UU[pU] - 128;
-        UU[pU] = aU
+    function lC(CC) {
+      for (let FC = 1; FC < CC.length; FC++) {
+        const zC = CC[FC - 1] + CC[FC] - 128;
+        CC[FC] = zC
       }
     }
 
-    function JU(UU, pU) {
-      let aU = 0,
-        EU = Math.floor((UU.length + 1) / 2),
-        cU = 0;
-      const XU = UU.length - 1;
-      for (; !(cU > XU) && (pU[cU++] = UU[aU++], !(cU > XU));) pU[cU++] = UU[EU++]
-    }! function(UU) {
-      UU[UU.NO_COMPRESSION = 0] = "NO_COMPRESSION", UU[UU.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", UU[UU.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", UU[UU.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", UU[UU.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", UU[UU.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(TU || (TU = {})),
-    function(UU) {
-      UU[UU.INCREASING_Y = 0] = "INCREASING_Y", UU[UU.DECREASING_Y = 1] = "DECREASING_Y"
-    }(fU || (fU = {}));
-    const yU = 20000630;
+    function eC(CC, FC) {
+      let zC = 0,
+        IC = Math.floor((CC.length + 1) / 2),
+        wC = 0;
+      const cC = CC.length - 1;
+      for (; !(wC > cC) && (FC[wC++] = CC[zC++], !(wC > cC));) FC[wC++] = CC[IC++]
+    }! function(CC) {
+      CC[CC.NO_COMPRESSION = 0] = "NO_COMPRESSION", CC[CC.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", CC[CC.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", CC[CC.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", CC[CC.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", CC[CC.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(SC || (SC = {})),
+    function(CC) {
+      CC[CC.INCREASING_Y = 0] = "INCREASING_Y", CC[CC.DECREASING_Y = 1] = "DECREASING_Y"
+    }(PC || (PC = {}));
+    const sC = 20000630;
 
-    function kU(UU, pU) {
-      if (UU.getUint32(0, !0) != yU) throw new Error("Incorrect OpenEXR format");
-      const aU = UU.getUint8(4),
-        cU = UU.getUint8(5),
-        XU = {
-          singleTile: !!(2 & cU),
-          longName: !!(4 & cU),
-          deepFormat: !!(8 & cU),
-          multiPart: !!(16 & cU)
+    function jC(CC, FC) {
+      if (CC.getUint32(0, !0) != sC) throw new Error("Incorrect OpenEXR format");
+      const zC = CC.getUint8(4),
+        wC = CC.getUint8(5),
+        cC = {
+          singleTile: !!(2 & wC),
+          longName: !!(4 & wC),
+          deepFormat: !!(8 & wC),
+          multiPart: !!(16 & wC)
         };
-      pU.value = 8;
-      const dU = {};
-      let HU = !0;
-      for (; HU;) {
-        const aU = WU(UU.buffer, pU);
-        if (aU) {
-          const cU = WU(UU.buffer, pU),
-            XU = QU(UU, pU, cU, lU(UU, pU));
-          void 0 === XU ? EU.b.Warn(`Unknown header attribute type ${cU}'.`) : dU[aU] = XU
-        } else HU = !1
+      FC.value = 8;
+      const gC = {};
+      let yC = !0;
+      for (; yC;) {
+        const zC = WC(CC.buffer, FC);
+        if (zC) {
+          const wC = WC(CC.buffer, FC),
+            cC = LC(CC, FC, wC, aC(CC, FC));
+          void 0 === cC ? IC.c.Warn(`Unknown header attribute type ${wC}'.`) : gC[zC] = cC
+        } else yC = !1
       }
-      if (0 != (-5 & cU)) throw new Error("Unsupported file format");
+      if (0 != (-5 & wC)) throw new Error("Unsupported file format");
       return {
-        version: aU,
-        spec: XU,
-        ...dU
+        version: zC,
+        spec: cC,
+        ...gC
       }
     }
-    const oU = 32768,
-      gU = 65535;
+    const KC = 32768,
+      YC = 65535;
 
-    function mU(UU, pU) {
-      let aU = 0;
-      for (let cU = 0; cU < vU; ++cU)(0 == cU || UU[cU >> 3] & 1 << (7 & cU)) && (pU[aU++] = cU);
-      const EU = aU - 1;
-      for (; aU < vU;) pU[aU++] = 0;
-      return EU
+    function rC(CC, FC) {
+      let zC = 0;
+      for (let wC = 0; wC < pC; ++wC)(0 == wC || CC[wC >> 3] & 1 << (7 & wC)) && (FC[zC++] = wC);
+      const IC = zC - 1;
+      for (; zC < pC;) FC[zC++] = 0;
+      return IC
     }
 
-    function wU(UU) {
-      for (let pU = 0; pU < KU; pU++) UU[pU] = {}, UU[pU].len = 0, UU[pU].lit = 0, UU[pU].p = null
+    function AC(CC) {
+      for (let FC = 0; FC < iC; FC++) CC[FC] = {}, CC[FC].len = 0, CC[FC].lit = 0, CC[FC].p = null
     }
 
-    function OU(UU, pU, aU, EU, cU) {
-      for (; aU < UU;) pU = pU << 8 | PU(EU, cU), aU += 8;
+    function oC(CC, FC, zC, IC, wC) {
+      for (; zC < CC;) FC = FC << 8 | OC(IC, wC), zC += 8;
       return {
-        l: pU >> (aU -= UU) & (1 << UU) - 1,
-        c: pU,
-        lc: aU
+        l: FC >> (zC -= CC) & (1 << CC) - 1,
+        c: FC,
+        lc: zC
       }
     }
 
-    function Up(UU, pU, aU, EU) {
+    function CF(CC, FC, zC, IC) {
       return {
-        c: UU = UU << 8 | PU(aU, EU),
-        lc: pU += 8
+        c: CC = CC << 8 | OC(zC, IC),
+        lc: FC += 8
       }
     }
 
-    function pp(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
-      if (UU == pU) {
-        if (EU < 8) {
-          const UU = Up(aU, EU, cU, XU);
-          aU = UU.c, EU = UU.lc
+    function FF(CC, FC, zC, IC, wC, cC, gC, yC, kC) {
+      if (CC == FC) {
+        if (IC < 8) {
+          const CC = CF(zC, IC, wC, cC);
+          zC = CC.c, IC = CC.lc
         }
-        let UU = aU >> (EU -= 8);
-        if (UU = new Uint8Array([UU])[0], HU.value + UU > sU) return null;
-        const pU = dU[HU.value - 1];
-        for (; UU-- > 0;) dU[HU.value++] = pU
+        let CC = zC >> (IC -= 8);
+        if (CC = new Uint8Array([CC])[0], yC.value + CC > kC) return null;
+        const FC = gC[yC.value - 1];
+        for (; CC-- > 0;) gC[yC.value++] = FC
       } else {
-        if (!(HU.value < sU)) return null;
-        dU[HU.value++] = UU
+        if (!(yC.value < kC)) return null;
+        gC[yC.value++] = CC
       }
       return {
-        c: aU,
-        lc: EU
+        c: zC,
+        lc: IC
       }
     }
-    const ap = new Array(59);
+    const zF = new Array(59);
 
-    function Ep(UU) {
-      for (let aU = 0; aU <= 58; ++aU) ap[aU] = 0;
-      for (let aU = 0; aU < MU; ++aU) ap[UU[aU]] += 1;
-      let pU = 0;
-      for (let aU = 58; aU > 0; --aU) {
-        const UU = pU + ap[aU] >> 1;
-        ap[aU] = pU, pU = UU
+    function IF(CC) {
+      for (let zC = 0; zC <= 58; ++zC) zF[zC] = 0;
+      for (let zC = 0; zC < NC; ++zC) zF[CC[zC]] += 1;
+      let FC = 0;
+      for (let zC = 58; zC > 0; --zC) {
+        const CC = FC + zF[zC] >> 1;
+        zF[zC] = FC, FC = CC
       }
-      for (let aU = 0; aU < MU; ++aU) {
-        const pU = UU[aU];
-        pU > 0 && (UU[aU] = pU | ap[pU]++ << 6)
+      for (let zC = 0; zC < NC; ++zC) {
+        const FC = CC[zC];
+        FC > 0 && (CC[zC] = FC | zF[FC]++ << 6)
       }
     }
 
-    function cp(UU, pU, aU, EU, cU, XU) {
-      const dU = pU;
-      let HU = 0,
-        sU = 0;
-      for (; EU <= cU; EU++) {
-        if (dU.value - pU.value > aU) return;
-        let hU = OU(6, HU, sU, UU, dU);
-        const DU = hU.l;
-        if (HU = hU.c, sU = hU.lc, XU[EU] = DU, DU == CU) {
-          if (dU.value - pU.value > aU) throw new Error("Error in HufUnpackEncTable");
-          hU = OU(8, HU, sU, UU, dU);
-          let DU = hU.l + rU;
-          if (HU = hU.c, sU = hU.lc, EU + DU > cU + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; DU--;) XU[EU++] = 0;
-          EU--
-        } else if (DU >= bU) {
-          let UU = DU - bU + 2;
-          if (EU + UU > cU + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; UU--;) XU[EU++] = 0;
-          EU--
+    function wF(CC, FC, zC, IC, wC, cC) {
+      const gC = FC;
+      let yC = 0,
+        kC = 0;
+      for (; IC <= wC; IC++) {
+        if (gC.value - FC.value > zC) return;
+        let GC = oC(6, yC, kC, CC, gC);
+        const vC = GC.l;
+        if (yC = GC.c, kC = GC.lc, cC[IC] = vC, vC == fC) {
+          if (gC.value - FC.value > zC) throw new Error("Error in HufUnpackEncTable");
+          GC = oC(8, yC, kC, CC, gC);
+          let vC = GC.l + UC;
+          if (yC = GC.c, kC = GC.lc, IC + vC > wC + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; vC--;) cC[IC++] = 0;
+          IC--
+        } else if (vC >= JC) {
+          let CC = vC - JC + 2;
+          if (IC + CC > wC + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; CC--;) cC[IC++] = 0;
+          IC--
         }
       }
-      Ep(XU)
+      IF(cC)
     }
 
-    function Xp(UU) {
-      return 63 & UU
+    function cF(CC) {
+      return 63 & CC
     }
 
-    function dp(UU) {
-      return UU >> 6
+    function gF(CC) {
+      return CC >> 6
     }
 
-    function Hp(UU, pU, aU, EU) {
-      for (; pU <= aU; pU++) {
-        const aU = dp(UU[pU]),
-          cU = Xp(UU[pU]);
-        if (aU >> cU) throw new Error("Invalid table entry");
-        if (cU > nU) {
-          const UU = EU[aU >> cU - nU];
-          if (UU.len) throw new Error("Invalid table entry");
-          if (UU.lit++, UU.p) {
-            const pU = UU.p;
-            UU.p = new Array(UU.lit);
-            for (let aU = 0; aU < UU.lit - 1; ++aU) UU.p[aU] = pU[aU]
-          } else UU.p = new Array(1);
-          UU.p[UU.lit - 1] = pU
-        } else if (cU) {
-          let UU = 0;
-          for (let XU = 1 << nU - cU; XU > 0; XU--) {
-            const XU = EU[(aU << nU - cU) + UU];
-            if (XU.len || XU.p) throw new Error("Invalid table entry");
-            XU.len = cU, XU.lit = pU, UU++
+    function yF(CC, FC, zC, IC) {
+      for (; FC <= zC; FC++) {
+        const zC = gF(CC[FC]),
+          wC = cF(CC[FC]);
+        if (zC >> wC) throw new Error("Invalid table entry");
+        if (wC > MC) {
+          const CC = IC[zC >> wC - MC];
+          if (CC.len) throw new Error("Invalid table entry");
+          if (CC.lit++, CC.p) {
+            const FC = CC.p;
+            CC.p = new Array(CC.lit);
+            for (let zC = 0; zC < CC.lit - 1; ++zC) CC.p[zC] = FC[zC]
+          } else CC.p = new Array(1);
+          CC.p[CC.lit - 1] = FC
+        } else if (wC) {
+          let CC = 0;
+          for (let cC = 1 << MC - wC; cC > 0; cC--) {
+            const cC = IC[(zC << MC - wC) + CC];
+            if (cC.len || cC.p) throw new Error("Invalid table entry");
+            cC.len = wC, cC.lit = FC, CC++
           }
         }
       }
       return !0
     }
 
-    function sp(UU, pU, aU, EU, cU, XU, dU, HU, sU) {
-      let hU = 0,
-        DU = 0;
-      const vU = dU,
-        AU = Math.trunc(EU.value + (cU + 7) / 8);
-      for (; EU.value < AU;) {
-        let cU = Up(hU, DU, aU, EU);
-        for (hU = cU.c, DU = cU.lc; DU >= nU;) {
-          const dU = pU[hU >> DU - nU & VU];
-          if (dU.len) {
-            DU -= dU.len;
-            const UU = pp(dU.lit, XU, hU, DU, aU, EU, HU, sU, vU);
-            UU && (hU = UU.c, DU = UU.lc)
+    function kF(CC, FC, zC, IC, wC, cC, gC, yC, kC) {
+      let GC = 0,
+        vC = 0;
+      const pC = gC,
+        nC = Math.trunc(IC.value + (wC + 7) / 8);
+      for (; IC.value < nC;) {
+        let wC = CF(GC, vC, zC, IC);
+        for (GC = wC.c, vC = wC.lc; vC >= MC;) {
+          const gC = FC[GC >> vC - MC & tC];
+          if (gC.len) {
+            vC -= gC.len;
+            const CC = FF(gC.lit, cC, GC, vC, zC, IC, yC, kC, pC);
+            CC && (GC = CC.c, vC = CC.lc)
           } else {
-            if (!dU.p) throw new Error("hufDecode issues");
-            let pU;
-            for (pU = 0; pU < dU.lit; pU++) {
-              const nU = Xp(UU[dU.p[pU]]);
-              for (; DU < nU && EU.value < AU;) cU = Up(hU, DU, aU, EU), hU = cU.c, DU = cU.lc;
-              if (DU >= nU && dp(UU[dU.p[pU]]) == (hU >> DU - nU & (1 << nU) - 1)) {
-                DU -= nU;
-                const UU = pp(dU.p[pU], XU, hU, DU, aU, EU, HU, sU, vU);
-                UU && (hU = UU.c, DU = UU.lc);
+            if (!gC.p) throw new Error("hufDecode issues");
+            let FC;
+            for (FC = 0; FC < gC.lit; FC++) {
+              const MC = cF(CC[gC.p[FC]]);
+              for (; vC < MC && IC.value < nC;) wC = CF(GC, vC, zC, IC), GC = wC.c, vC = wC.lc;
+              if (vC >= MC && gF(CC[gC.p[FC]]) == (GC >> vC - MC & (1 << MC) - 1)) {
+                vC -= MC;
+                const CC = FF(gC.p[FC], cC, GC, vC, zC, IC, yC, kC, pC);
+                CC && (GC = CC.c, vC = CC.lc);
                 break
               }
             }
-            if (pU == dU.lit) throw new Error("HufDecode issues")
+            if (FC == gC.lit) throw new Error("HufDecode issues")
           }
         }
       }
-      const MU = 8 - cU & 7;
-      for (hU >>= MU, DU -= MU; DU > 0;) {
-        const UU = pU[hU << nU - DU & VU];
-        if (!UU.len) throw new Error("HufDecode issues");
+      const NC = 8 - wC & 7;
+      for (GC >>= NC, vC -= NC; vC > 0;) {
+        const CC = FC[GC << MC - vC & tC];
+        if (!CC.len) throw new Error("HufDecode issues");
         {
-          DU -= UU.len;
-          const pU = pp(UU.lit, XU, hU, DU, aU, EU, HU, sU, vU);
-          pU && (hU = pU.c, DU = pU.lc)
+          vC -= CC.len;
+          const FC = FF(CC.lit, cC, GC, vC, zC, IC, yC, kC, pC);
+          FC && (GC = FC.c, vC = FC.lc)
         }
       }
       return !0
     }
 
-    function hp(UU, pU, aU, EU, cU, XU) {
-      const dU = aU.value,
-        HU = lU(pU, aU),
-        sU = lU(pU, aU);
-      aU.value += 4;
-      const hU = lU(pU, aU);
-      if (aU.value += 4, HU < 0 || HU >= MU || sU < 0 || sU >= MU) throw new Error("Wrong HUF_ENCSIZE");
-      const DU = new Array(MU),
-        vU = new Array(KU);
-      wU(vU);
-      if (cp(UU, aU, EU - (aU.value - dU), HU, sU, DU), hU > 8 * (EU - (aU.value - dU))) throw new Error("Wrong hufUncompress");
-      Hp(DU, HU, sU, vU), sp(DU, vU, UU, aU, hU, sU, XU, cU, {
+    function GF(CC, FC, zC, IC, wC, cC) {
+      const gC = zC.value,
+        yC = aC(FC, zC),
+        kC = aC(FC, zC);
+      zC.value += 4;
+      const GC = aC(FC, zC);
+      if (zC.value += 4, yC < 0 || yC >= NC || kC < 0 || kC >= NC) throw new Error("Wrong HUF_ENCSIZE");
+      const vC = new Array(NC),
+        pC = new Array(iC);
+      AC(pC);
+      if (wF(CC, zC, IC - (zC.value - gC), yC, kC, vC), GC > 8 * (IC - (zC.value - gC))) throw new Error("Wrong hufUncompress");
+      yF(vC, yC, kC, pC), kF(vC, pC, CC, zC, GC, kC, cC, wC, {
         value: 0
       })
     }
 
-    function Dp(UU) {
-      return 65535 & UU
+    function vF(CC) {
+      return 65535 & CC
     }
 
-    function vp(UU) {
-      const pU = Dp(UU);
-      return pU > 32767 ? pU - 65536 : pU
+    function pF(CC) {
+      const FC = vF(CC);
+      return FC > 32767 ? FC - 65536 : FC
     }
 
-    function Ap(UU, pU) {
-      const aU = vp(UU),
-        EU = vp(pU),
-        cU = aU + (1 & EU) + (EU >> 1);
+    function nF(CC, FC) {
+      const zC = pF(CC),
+        IC = pF(FC),
+        wC = zC + (1 & IC) + (IC >> 1);
       return {
-        a: cU,
-        b: cU - EU
+        a: wC,
+        b: wC - IC
       }
     }
 
-    function np(UU, pU) {
-      const aU = Dp(UU),
-        EU = Dp(pU),
-        cU = aU - (EU >> 1) & gU;
+    function MF(CC, FC) {
+      const zC = vF(CC),
+        IC = vF(FC),
+        wC = zC - (IC >> 1) & YC;
       return {
-        a: EU + cU - oU & gU,
-        b: cU
+        a: IC + wC - KC & YC,
+        b: wC
       }
     }
 
-    function Mp(UU, pU, aU, EU, cU, XU, dU) {
-      const HU = dU < 16384,
-        sU = aU > cU ? cU : aU;
-      let hU, DU, vU = 1;
-      for (; vU <= sU;) vU <<= 1;
-      for (vU >>= 1, hU = vU, vU >>= 1; vU >= 1;) {
-        DU = 0;
-        const dU = DU + XU * (cU - hU),
-          sU = XU * vU,
-          AU = XU * hU,
-          nU = EU * vU,
-          MU = EU * hU;
-        let KU, VU, bU, CU;
-        for (; DU <= dU; DU += AU) {
-          let cU = DU;
-          const XU = DU + EU * (aU - hU);
-          for (; cU <= XU; cU += MU) {
-            const aU = cU + nU,
-              EU = cU + sU,
-              XU = EU + nU;
-            if (HU) {
-              let dU = Ap(UU[cU + pU], UU[EU + pU]);
-              KU = dU.a, bU = dU.b, dU = Ap(UU[aU + pU], UU[XU + pU]), VU = dU.a, CU = dU.b, dU = Ap(KU, VU), UU[cU + pU] = dU.a, UU[aU + pU] = dU.b, dU = Ap(bU, CU), UU[EU + pU] = dU.a, UU[XU + pU] = dU.b
+    function NF(CC, FC, zC, IC, wC, cC, gC) {
+      const yC = gC < 16384,
+        kC = zC > wC ? wC : zC;
+      let GC, vC, pC = 1;
+      for (; pC <= kC;) pC <<= 1;
+      for (pC >>= 1, GC = pC, pC >>= 1; pC >= 1;) {
+        vC = 0;
+        const gC = vC + cC * (wC - GC),
+          kC = cC * pC,
+          nC = cC * GC,
+          MC = IC * pC,
+          NC = IC * GC;
+        let iC, tC, JC, fC;
+        for (; vC <= gC; vC += nC) {
+          let wC = vC;
+          const cC = vC + IC * (zC - GC);
+          for (; wC <= cC; wC += NC) {
+            const zC = wC + MC,
+              IC = wC + kC,
+              cC = IC + MC;
+            if (yC) {
+              let gC = nF(CC[wC + FC], CC[IC + FC]);
+              iC = gC.a, JC = gC.b, gC = nF(CC[zC + FC], CC[cC + FC]), tC = gC.a, fC = gC.b, gC = nF(iC, tC), CC[wC + FC] = gC.a, CC[zC + FC] = gC.b, gC = nF(JC, fC), CC[IC + FC] = gC.a, CC[cC + FC] = gC.b
             } else {
-              let dU = np(UU[cU + pU], UU[EU + pU]);
-              KU = dU.a, bU = dU.b, dU = np(UU[aU + pU], UU[XU + pU]), VU = dU.a, CU = dU.b, dU = np(KU, VU), UU[cU + pU] = dU.a, UU[aU + pU] = dU.b, dU = np(bU, CU), UU[EU + pU] = dU.a, UU[XU + pU] = dU.b
+              let gC = MF(CC[wC + FC], CC[IC + FC]);
+              iC = gC.a, JC = gC.b, gC = MF(CC[zC + FC], CC[cC + FC]), tC = gC.a, fC = gC.b, gC = MF(iC, tC), CC[wC + FC] = gC.a, CC[zC + FC] = gC.b, gC = MF(JC, fC), CC[IC + FC] = gC.a, CC[cC + FC] = gC.b
             }
           }
-          if (aU & vU) {
-            const aU = cU + sU;
-            let EU;
-            EU = HU ? Ap(UU[cU + pU], UU[aU + pU]) : np(UU[cU + pU], UU[aU + pU]), KU = EU.a, UU[aU + pU] = EU.b, UU[cU + pU] = KU
+          if (zC & pC) {
+            const zC = wC + kC;
+            let IC;
+            IC = yC ? nF(CC[wC + FC], CC[zC + FC]) : MF(CC[wC + FC], CC[zC + FC]), iC = IC.a, CC[zC + FC] = IC.b, CC[wC + FC] = iC
           }
         }
-        if (cU & vU) {
-          let cU = DU;
-          const XU = DU + EU * (aU - hU);
-          for (; cU <= XU; cU += MU) {
-            const aU = cU + nU;
-            let EU;
-            EU = HU ? Ap(UU[cU + pU], UU[aU + pU]) : np(UU[cU + pU], UU[aU + pU]), KU = EU.a, UU[aU + pU] = EU.b, UU[cU + pU] = KU
+        if (wC & pC) {
+          let wC = vC;
+          const cC = vC + IC * (zC - GC);
+          for (; wC <= cC; wC += NC) {
+            const zC = wC + MC;
+            let IC;
+            IC = yC ? nF(CC[wC + FC], CC[zC + FC]) : MF(CC[wC + FC], CC[zC + FC]), iC = IC.a, CC[zC + FC] = IC.b, CC[wC + FC] = iC
           }
         }
-        hU = vU, vU >>= 1
+        GC = pC, pC >>= 1
       }
-      return DU
+      return vC
     }
 
-    function Kp(UU, pU, aU) {
-      for (let EU = 0; EU < aU; ++EU) pU[EU] = UU[pU[EU]]
+    function iF(CC, FC, zC) {
+      for (let IC = 0; IC < zC; ++IC) FC[IC] = CC[FC[IC]]
     }
 
-    function Vp(UU) {
-      let pU = UU.byteLength;
-      const aU = [];
-      let EU = 0;
-      const cU = new DataView(UU);
-      for (; pU > 0;) {
-        const UU = cU.getInt8(EU++);
-        if (UU < 0) {
-          const XU = -UU;
-          pU -= XU + 1;
-          for (let UU = 0; UU < XU; UU++) aU.push(cU.getUint8(EU++))
+    function tF(CC) {
+      let FC = CC.byteLength;
+      const zC = [];
+      let IC = 0;
+      const wC = new DataView(CC);
+      for (; FC > 0;) {
+        const CC = wC.getInt8(IC++);
+        if (CC < 0) {
+          const cC = -CC;
+          FC -= cC + 1;
+          for (let CC = 0; CC < cC; CC++) zC.push(wC.getUint8(IC++))
         } else {
-          const XU = UU;
-          pU -= 2;
-          const dU = cU.getUint8(EU++);
-          for (let UU = 0; UU < XU + 1; UU++) aU.push(dU)
+          const cC = CC;
+          FC -= 2;
+          const gC = wC.getUint8(IC++);
+          for (let CC = 0; CC < cC + 1; CC++) zC.push(gC)
         }
       }
-      return aU
+      return zC
     }
 
-    function bp(UU) {
-      return new DataView(UU.array.buffer, UU.offset.value, UU.size)
+    function JF(CC) {
+      return new DataView(CC.array.buffer, CC.offset.value, CC.size)
     }
 
-    function Cp(UU) {
-      const pU = UU.viewer.buffer.slice(UU.offset.value, UU.offset.value + UU.size),
-        aU = new Uint8Array(Vp(pU)),
-        EU = new Uint8Array(aU.length);
-      return tU(aU), JU(aU, EU), new DataView(EU.buffer)
+    function fF(CC) {
+      const FC = CC.viewer.buffer.slice(CC.offset.value, CC.offset.value + CC.size),
+        zC = new Uint8Array(tF(FC)),
+        IC = new Uint8Array(zC.length);
+      return lC(zC), eC(zC, IC), new DataView(IC.buffer)
     }
 
-    function rp(UU) {
-      const pU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
-        aU = fflate.unzlibSync(pU),
-        EU = new Uint8Array(aU.length);
-      return tU(aU), JU(aU, EU), new DataView(EU.buffer)
+    function UF(CC) {
+      const FC = CC.array.slice(CC.offset.value, CC.offset.value + CC.size),
+        zC = fflate.unzlibSync(FC),
+        IC = new Uint8Array(zC.length);
+      return lC(zC), eC(zC, IC), new DataView(IC.buffer)
     }
 
-    function Tp(UU) {
-      const pU = UU.array.slice(UU.offset.value, UU.offset.value + UU.size),
-        aU = fflate.unzlibSync(pU),
-        EU = UU.lines * UU.channels * UU.width,
-        cU = 1 == UU.type ? new Uint16Array(EU) : new Uint32Array(EU);
-      let XU = 0,
-        dU = 0;
-      const HU = new Array(4);
-      for (let sU = 0; sU < UU.lines; sU++)
-        for (let pU = 0; pU < UU.channels; pU++) {
-          let pU = 0;
-          switch (UU.type) {
+    function SF(CC) {
+      const FC = CC.array.slice(CC.offset.value, CC.offset.value + CC.size),
+        zC = fflate.unzlibSync(FC),
+        IC = CC.lines * CC.channels * CC.width,
+        wC = 1 == CC.type ? new Uint16Array(IC) : new Uint32Array(IC);
+      let cC = 0,
+        gC = 0;
+      const yC = new Array(4);
+      for (let kC = 0; kC < CC.lines; kC++)
+        for (let FC = 0; FC < CC.channels; FC++) {
+          let FC = 0;
+          switch (CC.type) {
             case 1:
-              HU[0] = XU, HU[1] = HU[0] + UU.width, XU = HU[1] + UU.width;
-              for (let EU = 0; EU < UU.width; ++EU) {
-                pU += aU[HU[0]++] << 8 | aU[HU[1]++], cU[dU] = pU, dU++
+              yC[0] = cC, yC[1] = yC[0] + CC.width, cC = yC[1] + CC.width;
+              for (let IC = 0; IC < CC.width; ++IC) {
+                FC += zC[yC[0]++] << 8 | zC[yC[1]++], wC[gC] = FC, gC++
               }
               break;
             case 2:
-              HU[0] = XU, HU[1] = HU[0] + UU.width, HU[2] = HU[1] + UU.width, XU = HU[2] + UU.width;
-              for (let EU = 0; EU < UU.width; ++EU) {
-                pU += aU[HU[0]++] << 24 | aU[HU[1]++] << 16 | aU[HU[2]++] << 8, cU[dU] = pU, dU++
+              yC[0] = cC, yC[1] = yC[0] + CC.width, yC[2] = yC[1] + CC.width, cC = yC[2] + CC.width;
+              for (let IC = 0; IC < CC.width; ++IC) {
+                FC += zC[yC[0]++] << 24 | zC[yC[1]++] << 16 | zC[yC[2]++] << 8, wC[gC] = FC, gC++
               }
           }
         }
-      return new DataView(cU.buffer)
+      return new DataView(wC.buffer)
     }
 
-    function fp(UU) {
-      const pU = UU.viewer,
-        aU = {
-          value: UU.offset.value
+    function PF(CC) {
+      const FC = CC.viewer,
+        zC = {
+          value: CC.offset.value
         },
-        EU = new Uint16Array(UU.width * UU.scanlineBlockSize * (UU.channels * UU.type)),
-        cU = new Uint8Array(AU);
-      let XU = 0;
-      const dU = new Array(UU.channels);
-      for (let hU = 0; hU < UU.channels; hU++) dU[hU] = {}, dU[hU].start = XU, dU[hU].end = dU[hU].start, dU[hU].nx = UU.width, dU[hU].ny = UU.lines, dU[hU].size = UU.type, XU += dU[hU].nx * dU[hU].ny * dU[hU].size;
-      const HU = FU(pU, aU),
-        sU = FU(pU, aU);
-      if (sU >= AU) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (HU <= sU)
-        for (let hU = 0; hU < sU - HU + 1; hU++) cU[hU + HU] = RU(pU, aU);
-      const DU = new Uint16Array(vU),
-        nU = mU(cU, DU),
-        MU = lU(pU, aU);
-      hp(UU.array, pU, aU, MU, EU, XU);
-      for (let hU = 0; hU < UU.channels; ++hU) {
-        const UU = dU[hU];
-        for (let pU = 0; pU < dU[hU].size; ++pU) Mp(EU, UU.start + pU, UU.nx, UU.size, UU.ny, UU.nx * UU.size, nU)
+        IC = new Uint16Array(CC.width * CC.scanlineBlockSize * (CC.channels * CC.type)),
+        wC = new Uint8Array(nC);
+      let cC = 0;
+      const gC = new Array(CC.channels);
+      for (let GC = 0; GC < CC.channels; GC++) gC[GC] = {}, gC[GC].start = cC, gC[GC].end = gC[GC].start, gC[GC].nx = CC.width, gC[GC].ny = CC.lines, gC[GC].size = CC.type, cC += gC[GC].nx * gC[GC].ny * gC[GC].size;
+      const yC = RC(FC, zC),
+        kC = RC(FC, zC);
+      if (kC >= nC) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (yC <= kC)
+        for (let GC = 0; GC < kC - yC + 1; GC++) wC[GC + yC] = HC(FC, zC);
+      const vC = new Uint16Array(pC),
+        MC = rC(wC, vC),
+        NC = aC(FC, zC);
+      GF(CC.array, FC, zC, NC, IC, cC);
+      for (let GC = 0; GC < CC.channels; ++GC) {
+        const CC = gC[GC];
+        for (let FC = 0; FC < gC[GC].size; ++FC) NF(IC, CC.start + FC, CC.nx, CC.size, CC.ny, CC.nx * CC.size, MC)
       }
-      Kp(DU, EU, XU);
-      let KU = 0;
-      const VU = new Uint8Array(EU.buffer.byteLength);
-      for (let vU = 0; vU < UU.lines; vU++)
-        for (let pU = 0; pU < UU.channels; pU++) {
-          const UU = dU[pU],
-            aU = UU.nx * UU.size,
-            cU = new Uint8Array(EU.buffer, UU.end * hU, aU * hU);
-          VU.set(cU, KU), KU += aU * hU, UU.end += aU
+      iF(vC, IC, cC);
+      let iC = 0;
+      const tC = new Uint8Array(IC.buffer.byteLength);
+      for (let pC = 0; pC < CC.lines; pC++)
+        for (let FC = 0; FC < CC.channels; FC++) {
+          const CC = gC[FC],
+            zC = CC.nx * CC.size,
+            wC = new Uint8Array(IC.buffer, CC.end * GC, zC * GC);
+          tC.set(wC, iC), iC += zC * GC, CC.end += zC
         }
-      return new DataView(VU.buffer)
+      return new DataView(tC.buffer)
     }
-    var Wp, qp = aU(44573);
-    ! function(UU) {
-      UU[UU.Float = 0] = "Float", UU[UU.HalfFloat = 1] = "HalfFloat"
-    }(Wp || (Wp = {}));
-    class lp {}
-    async function Rp(UU, pU, aU, EU) {
-      const cU = {
+    var WF, VF = zC(44350);
+    ! function(CC) {
+      CC[CC.Float = 0] = "Float", CC[CC.HalfFloat = 1] = "HalfFloat"
+    }(WF || (WF = {}));
+    class aF {}
+    async function HF(CC, FC, zC, IC) {
+      const wC = {
         size: 0,
-        viewer: pU,
-        array: new Uint8Array(pU.buffer),
-        offset: aU,
-        width: UU.dataWindow.xMax - UU.dataWindow.xMin + 1,
-        height: UU.dataWindow.yMax - UU.dataWindow.yMin + 1,
-        channels: UU.channels.length,
+        viewer: FC,
+        array: new Uint8Array(FC.buffer),
+        offset: zC,
+        width: CC.dataWindow.xMax - CC.dataWindow.xMin + 1,
+        height: CC.dataWindow.yMax - CC.dataWindow.yMin + 1,
+        channels: CC.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -632,174 +632,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (UU.compression) {
-        case TU.NO_COMPRESSION:
-          cU.lines = 1, cU.uncompress = bp;
+      switch (CC.compression) {
+        case SC.NO_COMPRESSION:
+          wC.lines = 1, wC.uncompress = JF;
           break;
-        case TU.RLE_COMPRESSION:
-          cU.lines = 1, cU.uncompress = Cp;
+        case SC.RLE_COMPRESSION:
+          wC.lines = 1, wC.uncompress = fF;
           break;
-        case TU.ZIPS_COMPRESSION:
-          cU.lines = 1, cU.uncompress = rp, await qp.g.LoadScriptAsync(lp.FFLATEUrl);
+        case SC.ZIPS_COMPRESSION:
+          wC.lines = 1, wC.uncompress = UF, await VF.g.LoadScriptAsync(aF.FFLATEUrl);
           break;
-        case TU.ZIP_COMPRESSION:
-          cU.lines = 16, cU.uncompress = rp, await qp.g.LoadScriptAsync(lp.FFLATEUrl);
+        case SC.ZIP_COMPRESSION:
+          wC.lines = 16, wC.uncompress = UF, await VF.g.LoadScriptAsync(aF.FFLATEUrl);
           break;
-        case TU.PIZ_COMPRESSION:
-          cU.lines = 32, cU.uncompress = fp;
+        case SC.PIZ_COMPRESSION:
+          wC.lines = 32, wC.uncompress = PF;
           break;
-        case TU.PXR24_COMPRESSION:
-          cU.lines = 16, cU.uncompress = Tp, await qp.g.LoadScriptAsync(lp.FFLATEUrl);
+        case SC.PXR24_COMPRESSION:
+          wC.lines = 16, wC.uncompress = SF, await VF.g.LoadScriptAsync(aF.FFLATEUrl);
           break;
         default:
-          throw new Error(TU[UU.compression] + " is unsupported")
+          throw new Error(SC[CC.compression] + " is unsupported")
       }
-      cU.scanlineBlockSize = cU.lines;
-      const XU = {};
-      for (const HU of UU.channels) switch (HU.name) {
+      wC.scanlineBlockSize = wC.lines;
+      const cC = {};
+      for (const yC of CC.channels) switch (yC.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          XU[HU.name] = !0, cU.type = HU.pixelType
+          cC[yC.name] = !0, wC.type = yC.pixelType
       }
-      let dU = !1;
-      if (XU.R && XU.G && XU.B && XU.A) cU.outputChannels = 4, cU.decodeChannels = {
+      let gC = !1;
+      if (cC.R && cC.G && cC.B && cC.A) wC.outputChannels = 4, wC.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (XU.R && XU.G && XU.B) dU = !0, cU.outputChannels = 4, cU.decodeChannels = {
+      else if (cC.R && cC.G && cC.B) gC = !0, wC.outputChannels = 4, wC.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (XU.R && XU.G) cU.outputChannels = 2, cU.decodeChannels = {
+      else if (cC.R && cC.G) wC.outputChannels = 2, wC.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (XU.R) cU.outputChannels = 1, cU.decodeChannels = {
+      else if (cC.R) wC.outputChannels = 1, wC.decodeChannels = {
         R: 0
       };
       else {
-        if (!XU.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        cU.outputChannels = 1, cU.decodeChannels = {
+        if (!cC.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        wC.outputChannels = 1, wC.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === cU.type) switch (EU) {
-        case Wp.Float:
-          cU.getter = xU, cU.inputSize = hU;
+      if (1 === wC.type) switch (IC) {
+        case WF.Float:
+          wC.getter = ZC, wC.inputSize = GC;
           break;
-        case Wp.HalfFloat:
-          cU.getter = FU, cU.inputSize = hU
+        case WF.HalfFloat:
+          wC.getter = RC, wC.inputSize = GC
       } else {
-        if (2 !== cU.type) throw new Error("Unsupported pixelType " + cU.type + " for " + UU.compression);
-        switch (EU) {
-          case Wp.Float:
-            cU.getter = ZU, cU.inputSize = HU;
+        if (2 !== wC.type) throw new Error("Unsupported pixelType " + wC.type + " for " + CC.compression);
+        switch (IC) {
+          case WF.Float:
+            wC.getter = xC, wC.inputSize = yC;
             break;
-          case Wp.HalfFloat:
-            cU.getter = zU, cU.inputSize = HU
+          case WF.HalfFloat:
+            wC.getter = EC, wC.inputSize = yC
         }
       }
-      cU.blockCount = cU.height / cU.scanlineBlockSize;
-      for (let HU = 0; HU < cU.blockCount; HU++) IU(pU, aU);
-      const sU = cU.width * cU.height * cU.outputChannels;
-      switch (EU) {
-        case Wp.Float:
-          cU.byteArray = new Float32Array(sU), cU.textureType = 1, dU && cU.byteArray.fill(1, 0, sU);
+      wC.blockCount = wC.height / wC.scanlineBlockSize;
+      for (let yC = 0; yC < wC.blockCount; yC++) bC(FC, zC);
+      const kC = wC.width * wC.height * wC.outputChannels;
+      switch (IC) {
+        case WF.Float:
+          wC.byteArray = new Float32Array(kC), wC.textureType = 1, gC && wC.byteArray.fill(1, 0, kC);
           break;
-        case Wp.HalfFloat:
-          cU.byteArray = new Uint16Array(sU), cU.textureType = 2, dU && cU.byteArray.fill(15360, 0, sU);
+        case WF.HalfFloat:
+          wC.byteArray = new Uint16Array(kC), wC.textureType = 2, gC && wC.byteArray.fill(15360, 0, kC);
           break;
         default:
-          throw new Error("Unsupported type: " + EU)
+          throw new Error("Unsupported type: " + IC)
       }
-      let DU = 0;
-      for (const HU of UU.channels) void 0 !== cU.decodeChannels[HU.name] && (cU.channelLineOffsets[HU.name] = DU * cU.width), DU += 2 * HU.pixelType;
-      return cU.bytesPerLine = cU.width * DU, cU.outLineWidth = cU.width * cU.outputChannels, "INCREASING_Y" === UU.lineOrder ? cU.scanOrder = UU => UU : cU.scanOrder = UU => cU.height - 1 - UU, 4 == cU.outputChannels ? (cU.format = 5, cU.linearSpace = !0) : (cU.format = 6, cU.linearSpace = !1), cU
+      let vC = 0;
+      for (const yC of CC.channels) void 0 !== wC.decodeChannels[yC.name] && (wC.channelLineOffsets[yC.name] = vC * wC.width), vC += 2 * yC.pixelType;
+      return wC.bytesPerLine = wC.width * vC, wC.outLineWidth = wC.width * wC.outputChannels, "INCREASING_Y" === CC.lineOrder ? wC.scanOrder = CC => CC : wC.scanOrder = CC => wC.height - 1 - CC, 4 == wC.outputChannels ? (wC.format = 5, wC.linearSpace = !0) : (wC.format = 6, wC.linearSpace = !1), wC
     }
 
-    function Fp(UU, pU, aU, EU) {
-      const cU = {
+    function RF(CC, FC, zC, IC) {
+      const wC = {
         value: 0
       };
-      for (let XU = 0; XU < UU.height / UU.scanlineBlockSize; XU++) {
-        const dU = qU(aU, EU) - pU.dataWindow.yMin;
-        UU.size = lU(aU, EU), UU.lines = dU + UU.scanlineBlockSize > UU.height ? UU.height - dU : UU.scanlineBlockSize;
-        const HU = UU.size < UU.lines * UU.bytesPerLine && UU.uncompress ? UU.uncompress(UU) : bp(UU);
-        EU.value += UU.size;
-        for (let aU = 0; aU < UU.scanlineBlockSize; aU++) {
-          const EU = XU * UU.scanlineBlockSize,
-            dU = aU + UU.scanOrder(EU);
-          if (dU >= UU.height) continue;
-          const sU = aU * UU.bytesPerLine,
-            hU = (UU.height - 1 - dU) * UU.outLineWidth;
-          for (let aU = 0; aU < UU.channels; aU++) {
-            const EU = pU.channels[aU].name,
-              XU = UU.channelLineOffsets[EU],
-              dU = UU.decodeChannels[EU];
-            if (void 0 !== dU) {
-              cU.value = sU + XU;
-              for (let pU = 0; pU < UU.width; pU++) {
-                const aU = hU + pU * UU.outputChannels + dU;
-                UU.byteArray && (UU.byteArray[aU] = UU.getter(HU, cU))
+      for (let cC = 0; cC < CC.height / CC.scanlineBlockSize; cC++) {
+        const gC = VC(zC, IC) - FC.dataWindow.yMin;
+        CC.size = aC(zC, IC), CC.lines = gC + CC.scanlineBlockSize > CC.height ? CC.height - gC : CC.scanlineBlockSize;
+        const yC = CC.size < CC.lines * CC.bytesPerLine && CC.uncompress ? CC.uncompress(CC) : JF(CC);
+        IC.value += CC.size;
+        for (let zC = 0; zC < CC.scanlineBlockSize; zC++) {
+          const IC = cC * CC.scanlineBlockSize,
+            gC = zC + CC.scanOrder(IC);
+          if (gC >= CC.height) continue;
+          const kC = zC * CC.bytesPerLine,
+            GC = (CC.height - 1 - gC) * CC.outLineWidth;
+          for (let zC = 0; zC < CC.channels; zC++) {
+            const IC = FC.channels[zC].name,
+              cC = CC.channelLineOffsets[IC],
+              gC = CC.decodeChannels[IC];
+            if (void 0 !== gC) {
+              wC.value = kC + cC;
+              for (let FC = 0; FC < CC.width; FC++) {
+                const zC = GC + FC * CC.outputChannels + gC;
+                CC.byteArray && (CC.byteArray[zC] = CC.getter(yC, wC))
               }
             }
           }
         }
       }
     }
-    lp.DefaultOutputType = Wp.HalfFloat, lp.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class Pp {
+    aF.DefaultOutputType = WF.HalfFloat, aF.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class OF {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(UU, pU, aU, EU, cU) {
+      loadCubeData(CC, FC, zC, IC, wC) {
         throw ".exr not supported in Cube."
       }
-      loadData(UU, pU, aU) {
-        const cU = new DataView(UU.buffer),
-          XU = {
+      loadData(CC, FC, zC) {
+        const wC = new DataView(CC.buffer),
+          cC = {
             value: 0
           },
-          dU = kU(cU, XU);
-        Rp(dU, cU, XU, lp.DefaultOutputType).then((UU => {
-          Fp(UU, dU, cU, XU);
-          const EU = dU.dataWindow.xMax - dU.dataWindow.xMin + 1,
-            HU = dU.dataWindow.yMax - dU.dataWindow.yMin + 1;
-          aU(EU, HU, pU.generateMipMaps, !1, (() => {
-            const aU = pU.KV();
-            pU.format = dU.format, pU.type = UU.textureType, pU.invertY = !1, pU._gammaSpace = !dU.linearSpace, UU.byteArray && aU._uploadDataToTextureDirectly(pU, UU.byteArray, 0, 0, void 0, !0)
+          gC = jC(wC, cC);
+        HF(gC, wC, cC, aF.DefaultOutputType).then((CC => {
+          RF(CC, gC, wC, cC);
+          const IC = gC.dataWindow.xMax - gC.dataWindow.xMin + 1,
+            yC = gC.dataWindow.yMax - gC.dataWindow.yMin + 1;
+          zC(IC, yC, FC.generateMipMaps, !1, (() => {
+            const zC = FC.AJ();
+            FC.format = gC.format, FC.type = CC.textureType, FC.invertY = !1, FC._gammaSpace = !gC.linearSpace, CC.byteArray && zC._uploadDataToTextureDirectly(FC, CC.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((UU => {
-          EU.b.Error("Failed to load EXR texture: ", UU)
+        })).catch((CC => {
+          IC.c.Error("Failed to load EXR texture: ", CC)
         }))
       }
     }
-    async function Ip(UU) {
-      const pU = new DataView(UU),
-        aU = {
+    async function bF(CC) {
+      const FC = new DataView(CC),
+        zC = {
           value: 0
         },
-        cU = kU(pU, aU);
+        wC = jC(FC, zC);
       try {
-        const UU = await Rp(cU, pU, aU, Wp.Float);
-        return Fp(UU, cU, pU, aU), UU.byteArray ? {
-          width: cU.dataWindow.xMax - cU.dataWindow.xMin + 1,
-          height: cU.dataWindow.yMax - cU.dataWindow.yMin + 1,
-          data: new Float32Array(UU.byteArray)
-        } : (EU.b.Error("Failed to decode EXR data: No byte array available."), {
+        const CC = await HF(wC, FC, zC, WF.Float);
+        return RF(CC, wC, FC, zC), CC.byteArray ? {
+          width: wC.dataWindow.xMax - wC.dataWindow.xMin + 1,
+          height: wC.dataWindow.yMax - wC.dataWindow.yMin + 1,
+          data: new Float32Array(CC.byteArray)
+        } : (IC.c.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (XU) {
-        EU.b.Error("Failed to load EXR data: ", XU)
+      } catch (cC) {
+        IC.c.Error("Failed to load EXR data: ", cC)
       }
       return {
         width: 0,
@@ -810,4 +810,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

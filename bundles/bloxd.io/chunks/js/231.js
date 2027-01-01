@@ -1,613 +1,613 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  43370: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => VU,
-      d: () => CU,
-      e: () => nU,
-      g: () => TU,
-      j: () => AU,
-      k: () => rU,
-      l: () => bU
+  43102: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => tC,
+      e: () => fC,
+      g: () => MC,
+      i: () => SC,
+      m: () => nC,
+      o: () => UC,
+      q: () => JC
     });
-    var EU = aU(40325),
-      cU = aU(5128),
-      XU = aU(5131),
-      dU = aU(13782),
-      HU = aU(2010),
-      sU = aU(3955),
-      hU = aU(76),
-      DU = aU(89),
-      vU = aU(1455);
+    var IC = zC(40037),
+      wC = zC(5129),
+      cC = zC(5138),
+      gC = zC(13789),
+      yC = zC(1981),
+      kC = zC(3981),
+      GC = zC(81),
+      vC = zC(98),
+      pC = zC(1449);
 
-    function AU() {
-      var UU;
-      return (0, HU.e)(cU.h, (0, cU.B)()), (0, vU.jsx)(vU.Fragment, {
-        children: null === (UU = (0, cU.B)()) || void 0 === UU ? void 0 : UU.content
+    function nC() {
+      var CC;
+      return (0, yC.g)(wC.f, (0, wC.C)()), (0, pC.jsx)(pC.Fragment, {
+        children: null === (CC = (0, wC.C)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function nU(UU) {
-      var pU;
+    function MC(CC) {
+      var FC;
       let {
-        show: aU
-      } = UU;
-      (0, HU.e)(cU.h, (0, cU.B)());
-      const sU = null === (pU = (0, cU.B)()) || void 0 === pU ? void 0 : pU.menu;
-      return (0, hU.useEffect)((() => {
-        var UU;
-        aU || (null === sU || void 0 === sU || null === (UU = sU.onClose) || void 0 === UU || UU.call(sU), (0, XU.o)())
-      }), [aU, sU]), (0, hU.useEffect)((() => aU ? (0, dU.f)(XU.u, XU.h) : void 0), [aU]), (0, vU.jsx)(EU.c, {
-        showing: aU,
+        show: zC
+      } = CC;
+      (0, yC.g)(wC.f, (0, wC.C)());
+      const kC = null === (FC = (0, wC.C)()) || void 0 === FC ? void 0 : FC.menu;
+      return (0, GC.useEffect)((() => {
+        var CC;
+        zC || (null === kC || void 0 === kC || null === (CC = kC.onClose) || void 0 === CC || CC.call(kC), (0, cC.m)())
+      }), [zC, kC]), (0, GC.useEffect)((() => zC ? (0, gC.g)(cC.q, cC.d) : void 0), [zC]), (0, pC.jsx)(IC.e, {
+        showing: zC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === sU || void 0 === sU ? void 0 : sU.content
+        children: null === kC || void 0 === kC ? void 0 : kC.content
       })
     }
-    const MU = new Map;
+    const NC = new Map;
 
-    function KU(UU) {
-      let pU = MU.get(UU);
-      return pU || (pU = new sU.b, MU.set(UU, pU)), pU
+    function iC(CC) {
+      let FC = NC.get(CC);
+      return FC || (FC = new kC.e, NC.set(CC, FC)), FC
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        placement: pU = "bottom"
-      } = UU;
-      const aU = (0, hU.useRef)(null);
-      return (0, hU.useLayoutEffect)((() => KU(pU).claim(aU.current)), [pU]), (0, vU.jsx)("div", {
-        ref: aU,
-        id: `clientGameHud-${pU}`,
+        placement: FC = "bottom"
+      } = CC;
+      const zC = (0, GC.useRef)(null);
+      return (0, GC.useLayoutEffect)((() => iC(FC).claim(zC.current)), [FC]), (0, pC.jsx)("div", {
+        ref: zC,
+        id: `clientGameHud-${FC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function bU(UU) {
-      return (0, sU.d)(KU(UU))
+    function JC(CC) {
+      return (0, kC.f)(iC(CC))
     }
 
-    function CU(UU) {
+    function fC(CC) {
       let {
-        children: pU,
-        placement: aU = "bottom"
-      } = UU;
-      const EU = bU(aU);
-      return EU ? (0, DU.createPortal)(pU, EU) : null
+        children: FC,
+        placement: zC = "bottom"
+      } = CC;
+      const IC = JC(zC);
+      return IC ? (0, vC.createPortal)(FC, IC) : null
     }
-    const rU = new sU.b;
+    const UC = new kC.e;
 
-    function TU() {
-      const UU = (0, sU.d)(rU);
-      return (0, vU.jsx)("div", {
+    function SC() {
+      const CC = (0, kC.f)(UC);
+      return (0, pC.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === UU ? void 0 : {
-          "--top-hud-floor": `${UU}px`
+        style: null === CC ? void 0 : {
+          "--top-hud-floor": `${CC}px`
         },
-        children: (0, vU.jsx)(VU, {
+        children: (0, pC.jsx)(tC, {
           placement: "topCentre"
         })
       })
     }
   },
-  40325: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => XU
+  40037: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC
     });
-    var EU = aU(7820),
-      cU = aU(7807);
+    var IC = zC(7843),
+      wC = zC(7833);
 
-    function XU(UU) {
+    function cC(CC) {
       let {
-        children: pU,
-        showing: aU,
-        globallyUniqueKey: XU,
-        alwaysMountChildren: dU = !1,
-        doGameplayStartStopOnShow: HU = !0,
-        keepsMovement: sU = !1
-      } = UU;
-      return (0, cU.e)(!0, aU, XU, sU), (0, EU.b)(HU, aU), aU || dU ? pU : null
+        children: FC,
+        showing: zC,
+        globallyUniqueKey: cC,
+        alwaysMountChildren: gC = !1,
+        doGameplayStartStopOnShow: yC = !0,
+        keepsMovement: kC = !1
+      } = CC;
+      return (0, wC.b)(!0, zC, cC, kC), (0, IC.d)(yC, zC), zC || gC ? FC : null
     }
   },
-  43388: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => dU,
-      d: () => cU,
-      g: () => XU
+  43119: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      d: () => wC,
+      h: () => cC
     });
-    var EU = aU(76);
+    var IC = zC(81);
 
-    function cU(UU) {
-      return HU(UU, sU)
+    function wC(CC) {
+      return yC(CC, kC)
     }
 
-    function XU(UU) {
-      return HU(UU, hU)
+    function cC(CC) {
+      return yC(CC, GC)
     }
 
-    function dU(UU) {
-      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
+    function gC(CC) {
+      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
     }
 
-    function HU(UU, pU) {
-      const [, aU] = (0, EU.useState)(null);
-      return (0, EU.useEffect)((() => {
-        if (0 === UU) return;
-        const EU = window.setInterval((() => {
-          const EU = pU(UU);
-          aU((pU => (null === pU || void 0 === pU ? void 0 : pU.endsAt) === UU && pU.value === EU ? pU : {
-            endsAt: UU,
-            value: EU
+    function yC(CC, FC) {
+      const [, zC] = (0, IC.useState)(null);
+      return (0, IC.useEffect)((() => {
+        if (0 === CC) return;
+        const IC = window.setInterval((() => {
+          const IC = FC(CC);
+          zC((FC => (null === FC || void 0 === FC ? void 0 : FC.endsAt) === CC && FC.value === IC ? FC : {
+            endsAt: CC,
+            value: IC
           }))
         }), 250);
         return () => {
-          window.clearInterval(EU)
+          window.clearInterval(IC)
         }
-      }), [UU, pU]), pU(UU)
+      }), [CC, FC]), FC(CC)
     }
 
-    function sU(UU) {
-      return (UU - performance.now()) / 1e3
+    function kC(CC) {
+      return (CC - performance.now()) / 1e3
     }
 
-    function hU(UU) {
-      return Math.max(0, Math.ceil(sU(UU)))
+    function GC(CC) {
+      return Math.max(0, Math.ceil(kC(CC)))
     }
   },
-  13782: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => XU,
-      f: () => cU
+  13789: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC,
+      g: () => wC
     });
-    let EU = null;
-    const cU = function(UU) {
-        const pU = {
-          cycle: UU,
+    let IC = null;
+    const wC = function(CC) {
+        const FC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return EU = pU, () => {
-          EU === pU && (EU = null)
+        return IC = FC, () => {
+          IC === FC && (IC = null)
         }
       },
-      XU = () => {
-        var UU;
-        return null !== (UU = EU) && void 0 !== UU && UU.canCycle() ? EU.cycle : null
+      cC = () => {
+        var CC;
+        return null !== (CC = IC) && void 0 !== CC && CC.canCycle() ? IC.cycle : null
       }
   },
-  66706: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU
+  66023: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => wC
     });
-    const EU = 1e3;
+    const IC = 1e3;
 
-    function cU(UU, pU) {
-      const aU = performance.now() + UU;
-      return 0 !== pU && Math.abs(aU - pU) < EU ? pU : aU
+    function wC(CC, FC) {
+      const zC = performance.now() + CC;
+      return 0 !== FC && Math.abs(zC - FC) < IC ? FC : zC
     }
   },
-  66714: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU
+  66025: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC
     });
-    var EU = aU(2820),
-      cU = aU(66694),
-      XU = aU(1455);
+    var IC = zC(2808),
+      wC = zC(66014),
+      cC = zC(1449);
 
-    function dU(UU) {
+    function gC(CC) {
       let {
-        status: pU,
-        cards: aU
-      } = UU;
-      const dU = (0, EU.l)("localPlayerAlive");
-      return (0, cU.q)() ? null : (0, XU.jsxs)(XU.Fragment, {
-        children: [pU, dU && aU]
+        status: FC,
+        cards: zC
+      } = CC;
+      const gC = (0, IC.k)("localPlayerAlive");
+      return (0, wC.m)() ? null : (0, cC.jsxs)(cC.Fragment, {
+        children: [FC, gC && zC]
       })
     }
   },
-  66717: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => fU,
-      g: () => qU,
-      j: () => rU,
-      l: () => WU
+  66033: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => PC,
+      f: () => VC,
+      g: () => UC,
+      h: () => WC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(1932),
-      HU = aU(1651),
-      sU = aU(7462),
-      hU = aU(1473),
-      DU = aU(43388),
-      vU = aU(1199),
-      AU = aU(28),
-      nU = aU(1609),
-      MU = aU(31),
-      KU = aU(66721),
-      VU = aU(66732),
-      bU = aU(1455);
-    const CU = 10;
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(1918),
+      yC = zC(1644),
+      kC = zC(7477),
+      GC = zC(1470),
+      vC = zC(43119),
+      pC = zC(1245),
+      nC = zC(29),
+      MC = zC(1598),
+      NC = zC(37),
+      iC = zC(66037),
+      tC = zC(66051),
+      JC = zC(1449);
+    const fC = 10;
 
-    function rU(UU) {
+    function UC(CC) {
       let {
-        waiting: pU,
-        waitingFor: aU,
-        startsAt: cU,
-        lead: XU,
-        children: dU
-      } = UU;
-      const [DU, nU] = (0, EU.useState)(null), [CU, rU] = (0, EU.useState)(null), {
-        isTouchScreen: fU
-      } = (0, AU.o)(["isTouchScreen"]), WU = (0, vU.m)(hU.v) && fU, {
-        top: qU,
-        belowToasts: lU
-      } = (0, sU.N)(DU, CU, !1, WU);
-      (0, KU.e)(WU ? null : DU, qU);
-      const RU = null === lU ? qU : Math.max(null !== qU && void 0 !== qU ? qU : 0, lU);
-      return (0, EU.useLayoutEffect)((() => {
-        MU.n.Ov(VU.d)
-      }), [RU]), (0, bU.jsx)("div", {
-        ref: rU,
+        waiting: FC,
+        waitingFor: zC,
+        startsAt: wC,
+        lead: cC,
+        children: gC
+      } = CC;
+      const [vC, MC] = (0, IC.useState)(null), [fC, UC] = (0, IC.useState)(null), {
+        isTouchScreen: PC
+      } = (0, nC.q)(["isTouchScreen"]), WC = (0, pC.q)(GC.t) && PC, {
+        top: VC,
+        belowToasts: aC
+      } = (0, kC.cb)(vC, fC, !1, WC);
+      (0, iC.b)(WC ? null : vC, VC);
+      const HC = null === aC ? VC : Math.max(null !== VC && void 0 !== VC ? VC : 0, aC);
+      return (0, IC.useLayoutEffect)((() => {
+        NC.k.sp(tC.b)
+      }), [HC]), (0, JC.jsx)("div", {
+        ref: UC,
         className: "LobbyStatusContainer",
-        style: null === RU ? void 0 : {
-          top: RU
+        style: null === HC ? void 0 : {
+          top: HC
         },
-        children: (0, bU.jsxs)("div", {
-          ref: nU,
+        children: (0, JC.jsxs)("div", {
+          ref: MC,
           className: "LobbyStatus",
-          children: [(0, bU.jsx)(TU, {
-            waiting: pU,
-            waitingFor: aU,
-            startsAt: cU,
-            lead: XU
-          }), void 0 !== dU && (0, bU.jsx)(HU.e, {
+          children: [(0, JC.jsx)(SC, {
+            waiting: FC,
+            waitingFor: zC,
+            startsAt: wC,
+            lead: cC
+          }), void 0 !== gC && (0, JC.jsx)(yC.d, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: dU
+            children: gC
           })]
         })
       })
     }
 
-    function TU(UU) {
+    function SC(CC) {
       let {
-        waiting: pU,
-        waitingFor: aU,
-        startsAt: EU,
-        lead: cU
-      } = UU;
+        waiting: FC,
+        waitingFor: zC,
+        startsAt: IC,
+        lead: wC
+      } = CC;
       const {
-        t: dU
-      } = (0, nU.J)(), sU = (0, DU.g)(pU ? 0 : EU);
-      return (0, bU.jsxs)(HU.e, {
+        t: gC
+      } = (0, MC.D)(), kC = (0, vC.h)(FC ? 0 : IC);
+      return (0, JC.jsxs)(yC.d, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== cU && (0, bU.jsx)("span", {
+        children: [void 0 !== wC && (0, JC.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: cU
-        }), pU && (0, bU.jsx)("span", {
+          children: wC
+        }), FC && (0, JC.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === aU ? dU("clientGameLobby:waiting") : dU(1 === aU ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: aU
+          children: void 0 === zC ? gC("clientGameLobby:waiting") : gC(1 === zC ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: zC
           })
-        }), !pU && (0, bU.jsxs)(bU.Fragment, {
-          children: [(0, bU.jsx)("span", {
+        }), !FC && (0, JC.jsxs)(JC.Fragment, {
+          children: [(0, JC.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: dU("clientGameLobby:startingIn")
-          }), (0, bU.jsx)("span", {
-            className: XU()("LobbyCountdownTime", {
-              Soon: sU < CU
+            children: gC("clientGameLobby:startingIn")
+          }), (0, JC.jsx)("span", {
+            className: cC()("LobbyCountdownTime", {
+              Soon: kC < fC
             }),
-            children: (0, DU.c)(sU)
+            children: (0, vC.b)(kC)
           })]
         })]
       })
     }
 
-    function fU(UU) {
+    function PC(CC) {
       let {
-        count: pU,
-        cap: aU,
-        mine: EU,
-        style: cU,
-        label: dU,
-        className: HU,
-        title: sU
-      } = UU;
+        count: FC,
+        cap: zC,
+        mine: IC,
+        style: wC,
+        label: gC,
+        className: yC,
+        title: kC
+      } = CC;
       const {
-        t: hU
-      } = (0, nU.J)();
-      return (0, bU.jsxs)("span", {
-        className: XU()("LobbyPad", HU, {
-          Mine: EU,
-          Full: pU >= aU
+        t: GC
+      } = (0, MC.D)();
+      return (0, JC.jsxs)("span", {
+        className: cC()("LobbyPad", yC, {
+          Mine: IC,
+          Full: FC >= zC
         }),
-        style: cU,
-        title: sU,
-        children: [dU, (0, bU.jsx)("span", {
+        style: wC,
+        title: kC,
+        children: [gC, (0, JC.jsx)("span", {
           className: "LobbyPadCount",
-          children: hU("clientGameLobby:teamCount", {
-            count: pU,
-            cap: aU
+          children: GC("clientGameLobby:teamCount", {
+            count: FC,
+            cap: zC
           })
         })]
       })
     }
 
-    function WU(UU) {
+    function WC(CC) {
       let {
-        onPad: pU
-      } = UU;
+        onPad: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, nU.J)(), {
-        isTouchScreen: EU
-      } = (0, AU.o)(["isTouchScreen"]);
-      return (0, bU.jsx)("span", {
+        t: zC
+      } = (0, MC.D)(), {
+        isTouchScreen: IC
+      } = (0, nC.q)(["isTouchScreen"]);
+      return (0, JC.jsx)("span", {
         className: "LobbyTeamHint",
-        children: aU(EU ? "clientGameLobby:teamHintTouch" : pU ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: zC(IC ? "clientGameLobby:teamHintTouch" : FC ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function qU(UU) {
+    function VC(CC) {
       let {
-        count: pU,
-        max: aU
-      } = UU;
+        count: FC,
+        max: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, nU.J)();
-      return (0, bU.jsxs)("span", {
+        t: IC
+      } = (0, MC.D)();
+      return (0, JC.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, bU.jsx)(dU.d, {
+        children: [(0, JC.jsx)(gC.d, {
           name: "user-group"
-        }), EU("clientGameLobby:players", {
-          count: pU,
-          max: aU
+        }), IC("clientGameLobby:players", {
+          count: FC,
+          max: zC
         })]
       })
     }
   },
-  66732: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => vU,
-      h: () => rU
+  66051: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => pC,
+      f: () => UC
     });
-    var EU = aU(76),
-      cU = aU(5271),
-      XU = aU(2938),
-      dU = aU(7209),
-      HU = aU(4855),
-      sU = aU(7462),
-      hU = aU(1473),
-      DU = aU(31);
-    const vU = "lobbyStatusMoved",
-      AU = 4,
-      nU = 1e3,
-      MU = [".LobbyStatus"],
-      KU = [...MU, ".ChatIconWrapper", ".ChatInputWrapper"],
-      VU = [...KU, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      bU = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      CU = [...bU, ".HotBarContainer.Touch .TouchInventoryKey"];
+    var IC = zC(81),
+      wC = zC(5257),
+      cC = zC(2946),
+      gC = zC(7226),
+      yC = zC(4870),
+      kC = zC(7477),
+      GC = zC(1470),
+      vC = zC(37);
+    const pC = "lobbyStatusMoved",
+      nC = 4,
+      MC = 1e3,
+      NC = [".LobbyStatus"],
+      iC = [...NC, ".ChatIconWrapper", ".ChatInputWrapper"],
+      tC = [...iC, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      JC = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      fC = [...JC, ".HotBarContainer.Touch .TouchInventoryKey"];
 
-    function rU(UU, pU) {
-      const [aU, rU] = (0, EU.useState)(null), TU = (0, EU.useRef)(!1);
-      TU.current = null !== aU;
-      const fU = (0, EU.useRef)(null);
-      return (0, EU.useLayoutEffect)((() => {
-        if (!UU) return;
-        let aU = !1;
-        const EU = () => {
-            const pU = document.querySelector(sU.k);
-            return TU.current && null !== pU && (0, sU.G)(pU, UU.getBoundingClientRect(), AU)
+    function UC(CC, FC) {
+      const [zC, UC] = (0, IC.useState)(null), SC = (0, IC.useRef)(!1);
+      SC.current = null !== zC;
+      const PC = (0, IC.useRef)(null);
+      return (0, IC.useLayoutEffect)((() => {
+        if (!CC) return;
+        let zC = !1;
+        const IC = () => {
+            const FC = document.querySelector(kC.q);
+            return SC.current && null !== FC && (0, kC.V)(FC, CC.getBoundingClientRect(), nC)
           },
-          WU = () => {
-            const UU = document.querySelector(sU.k),
-              pU = UU && (0, sU.F)(UU);
-            return aU = null !== pU && (aU || EU()), aU ? pU : null
+          WC = () => {
+            const CC = document.querySelector(kC.q),
+              FC = CC && (0, kC.T)(CC);
+            return zC = null !== FC && (zC || IC()), zC ? FC : null
           };
-        let qU = [];
-        const lU = () => {
-          var aU;
-          qU = (0, sU.y)(PU, qU, [...document.querySelectorAll(`${sU.i}, ${sU.k}`)]);
-          const EU = UU.getBoundingClientRect(),
-            cU = UU => [...document.querySelectorAll(UU.join(","))].flatMap((UU => {
-              const pU = UU.getBoundingClientRect(),
-                aU = (pU.left + pU.right) / 2,
-                cU = (0, XU.b)(UU) && !UU.closest(".HudPreviewStage");
-              return pU.width > 0 && pU.height > 0 && aU > EU.left && aU < EU.right && cU ? [pU] : []
+        let VC = [];
+        const aC = () => {
+          var zC;
+          VC = (0, kC.O)(OC, VC, [...document.querySelectorAll(`${kC.o}, ${kC.q}`)]);
+          const IC = CC.getBoundingClientRect(),
+            wC = CC => [...document.querySelectorAll(CC.join(","))].flatMap((CC => {
+              const FC = CC.getBoundingClientRect(),
+                zC = (FC.left + FC.right) / 2,
+                wC = (0, cC.d)(CC) && !CC.closest(".HudPreviewStage");
+              return FC.width > 0 && FC.height > 0 && zC > IC.left && zC < IC.right && wC ? [FC] : []
             })),
-            dU = pU && matchMedia("(orientation: portrait)").matches,
-            HU = pU && ((0, hU.v)(window.innerWidth, window.innerHeight) || matchMedia(hU.c).matches);
-          let DU = dU ? KU : MU;
-          HU && (DU = VU);
-          let vU = null !== (aU = WU()) && void 0 !== aU ? aU : 0;
-          for (const UU of cU(DU)) vU = Math.max(vU, UU.bottom);
-          let nU = dU && !HU ? window.innerHeight / 2 : window.innerHeight;
-          for (const UU of cU(HU ? bU : CU)) nU = Math.min(nU, UU.top);
-          const TU = {
-            top: vU + AU,
-            bottom: Math.max(vU + AU, nU - AU)
+            gC = FC && matchMedia("(orientation: portrait)").matches,
+            yC = FC && ((0, GC.t)(window.innerWidth, window.innerHeight) || matchMedia(GC.c).matches);
+          let vC = gC ? iC : NC;
+          yC && (vC = tC);
+          let pC = null !== (zC = WC()) && void 0 !== zC ? zC : 0;
+          for (const CC of wC(vC)) pC = Math.max(pC, CC.bottom);
+          let MC = gC && !yC ? window.innerHeight / 2 : window.innerHeight;
+          for (const CC of wC(yC ? JC : fC)) MC = Math.min(MC, CC.top);
+          const SC = {
+            top: pC + nC,
+            bottom: Math.max(pC + nC, MC - nC)
           };
-          rU((UU => (null === UU || void 0 === UU ? void 0 : UU.top) === TU.top && UU.bottom === TU.bottom ? UU : TU))
+          UC((CC => (null === CC || void 0 === CC ? void 0 : CC.top) === SC.top && CC.bottom === SC.bottom ? CC : SC))
         };
-        let RU = 0;
-        const FU = () => {
-            cancelAnimationFrame(RU), RU = requestAnimationFrame(lU)
+        let HC = 0;
+        const RC = () => {
+            cancelAnimationFrame(HC), HC = requestAnimationFrame(aC)
           },
-          PU = new ResizeObserver(FU);
-        lU(), fU.current = () => {
-          !aU && EU() && lU()
+          OC = new ResizeObserver(RC);
+        aC(), PC.current = () => {
+          !zC && IC() && aC()
         };
-        const IU = (0, HU.d)(nU, lU),
-          ZU = (0, HU.k)(FU),
-          xU = [(0, DU.o)(cU.c, FU), (0, DU.o)(dU.d, FU), (0, DU.o)(vU, FU), (0, DU.o)(sU.f, FU)];
+        const bC = (0, yC.e)(MC, aC),
+          xC = (0, yC.n)(RC),
+          ZC = [(0, vC.o)(wC.i, RC), (0, vC.o)(gC.c, RC), (0, vC.o)(pC, RC), (0, vC.o)(kC.h, RC)];
         return () => {
-          fU.current = null, PU.disconnect(), IU(), cancelAnimationFrame(RU), ZU();
-          for (const UU of xU) UU()
+          PC.current = null, OC.disconnect(), bC(), cancelAnimationFrame(HC), xC();
+          for (const CC of ZC) CC()
         }
-      }), [UU, pU]), (0, EU.useLayoutEffect)((() => {
-        var UU;
-        null === (UU = fU.current) || void 0 === UU || UU.call(fU)
-      }), [aU]), aU
+      }), [CC, FC]), (0, IC.useLayoutEffect)((() => {
+        var CC;
+        null === (CC = PC.current) || void 0 === CC || CC.call(PC)
+      }), [zC]), zC
     }
   },
-  66694: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => AU,
-      i: () => VU,
-      j: () => KU,
-      m: () => nU,
-      q: () => MU,
-      u: () => vU
+  66014: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => nC,
+      h: () => tC,
+      k: () => iC,
+      l: () => MC,
+      m: () => NC,
+      q: () => pC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(2820),
-      HU = aU(3787),
-      sU = aU(1651),
-      hU = aU(1639),
-      DU = aU(1455);
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(2808),
+      yC = zC(3819),
+      kC = zC(1644),
+      GC = zC(1628),
+      vC = zC(1449);
 
-    function vU() {
-      const UU = (0, dU.l)("hiddenPlayerNames");
-      return (0, EU.useCallback)((pU => "" === pU ? "" : (0, hU.d)(pU, UU)), [UU])
+    function pC() {
+      const CC = (0, gC.k)("hiddenPlayerNames");
+      return (0, IC.useCallback)((FC => "" === FC ? "" : (0, GC.f)(FC, CC)), [CC])
     }
 
-    function AU(UU) {
-      var pU;
+    function nC(CC) {
+      var FC;
       let {
-        playerId: aU
-      } = UU;
-      const EU = null === (pU = (0, dU.l)("players").byId[aU]) || void 0 === pU ? void 0 : pU.cosmetics;
-      return (0, DU.jsx)(HU.e, {
-        cosmetics: null !== EU && void 0 !== EU ? EU : {}
+        playerId: zC
+      } = CC;
+      const IC = null === (FC = (0, gC.k)("players").byId[zC]) || void 0 === FC ? void 0 : FC.cosmetics;
+      return (0, vC.jsx)(yC.c, {
+        cosmetics: null !== IC && void 0 !== IC ? IC : {}
       })
     }
 
-    function nU() {
-      return (0, dU.j)("players", (UU => UU.localId))
+    function MC() {
+      return (0, gC.j)("players", (CC => CC.localId))
     }
 
-    function MU() {
-      return (0, dU.j)("connectedGame", (UU => UU.replay))
+    function NC() {
+      return (0, gC.j)("connectedGame", (CC => CC.replay))
     }
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        icon: pU,
-        value: aU,
-        label: EU,
-        gold: cU = !1,
-        surface: dU
-      } = UU;
-      return (0, DU.jsxs)(sU.e, {
+        icon: FC,
+        value: zC,
+        label: IC,
+        gold: wC = !1,
+        surface: gC
+      } = CC;
+      return (0, vC.jsxs)(kC.d, {
         level: 2,
-        surface: dU,
+        surface: gC,
         className: "MatchStat",
-        children: [(0, DU.jsxs)("b", {
-          className: XU()("FullyFancyText", {
-            Gold: cU
+        children: [(0, vC.jsxs)("b", {
+          className: cC()("FullyFancyText", {
+            Gold: wC
           }),
-          children: [pU, aU]
-        }), (0, DU.jsx)("span", {
+          children: [FC, zC]
+        }), (0, vC.jsx)("span", {
           className: "SmallTextBold",
-          children: EU
+          children: IC
         })]
       })
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        children: pU
-      } = UU;
-      return (0, DU.jsx)("div", {
+        children: FC
+      } = CC;
+      return (0, vC.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: pU
+        children: FC
       })
     }
   },
-  66725: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU
+  66043: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => kC
     });
-    var EU = aU(76),
-      cU = aU(7462),
-      XU = aU(31),
-      dU = aU(2485),
-      HU = aU(4855);
+    var IC = zC(81),
+      wC = zC(7477),
+      cC = zC(37),
+      gC = zC(2470),
+      yC = zC(4870);
 
-    function sU(UU, pU, aU, sU) {
-      const hU = (0, EU.useRef)(sU);
-      hU.current = sU, (0, EU.useLayoutEffect)((() => {
-        if (!UU) return;
+    function kC(CC, FC, zC, kC) {
+      const GC = (0, IC.useRef)(kC);
+      GC.current = kC, (0, IC.useLayoutEffect)((() => {
+        if (!CC) return;
         const {
-          offsetVar: pU,
-          gapRem: EU,
-          find: sU,
-          watch: DU
-        } = aU, vU = UU => {
-          const aU = null === UU ? "" : `${UU}px`;
-          document.body.style.getPropertyValue(pU) !== aU && (document.body.style.setProperty(pU, aU), XU.n.Ov(cU.f))
-        }, AU = new ResizeObserver((() => {
-          KU()
+          offsetVar: FC,
+          gapRem: IC,
+          find: kC,
+          watch: vC
+        } = zC, pC = CC => {
+          const zC = null === CC ? "" : `${CC}px`;
+          document.body.style.getPropertyValue(FC) !== zC && (document.body.style.setProperty(FC, zC), cC.k.sp(wC.h))
+        }, nC = new ResizeObserver((() => {
+          iC()
         }));
-        AU.observe(UU);
-        let nU = [];
-        const MU = () => {
-            const UU = [cU.i, ...void 0 === DU ? [] : [DU]].map((UU => document.querySelector(UU))).filter((UU => null !== UU));
-            nU = (0, cU.y)(AU, nU, UU)
+        nC.observe(CC);
+        let MC = [];
+        const NC = () => {
+            const CC = [wC.o, ...void 0 === vC ? [] : [vC]].map((CC => document.querySelector(CC))).filter((CC => null !== CC));
+            MC = (0, wC.O)(nC, MC, CC)
           },
-          KU = () => {
-            var pU;
-            MU();
-            const aU = UU.getBoundingClientRect(),
-              XU = sU(aU);
-            if (null === (pU = hU.current) || void 0 === pU || pU.call(hU, XU ? {
-                part: XU,
-                rect: aU
-              } : null), !XU) return void vU(null);
-            const HU = EU * (0, dU.getRemInPx)(),
-              DU = XU.getBoundingClientRect().top - parseFloat(getComputedStyle(XU).marginTop);
-            vU(Math.max(Math.ceil(HU), Math.ceil(aU.bottom + cU.n - DU)))
+          iC = () => {
+            var FC;
+            NC();
+            const zC = CC.getBoundingClientRect(),
+              cC = kC(zC);
+            if (null === (FC = GC.current) || void 0 === FC || FC.call(GC, cC ? {
+                part: cC,
+                rect: zC
+              } : null), !cC) return void pC(null);
+            const yC = IC * (0, gC.getRemInPx)(),
+              vC = cC.getBoundingClientRect().top - parseFloat(getComputedStyle(cC).marginTop);
+            pC(Math.max(Math.ceil(yC), Math.ceil(zC.bottom + wC.y - vC)))
           };
-        KU();
-        const VU = (0, HU.k)(KU),
-          bU = (0, HU.d)(cU.d, KU);
+        iC();
+        const tC = (0, yC.n)(iC),
+          JC = (0, yC.e)(wC.d, iC);
         return () => {
-          var UU;
-          bU(), AU.disconnect(), VU(), vU(null), null === (UU = hU.current) || void 0 === UU || UU.call(hU, null)
+          var CC;
+          JC(), nC.disconnect(), tC(), pC(null), null === (CC = GC.current) || void 0 === CC || CC.call(GC, null)
         }
-      }), [UU, pU, aU])
+      }), [CC, FC, zC])
     }
   },
-  66721: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => dU
+  66037: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC
     });
-    var EU = aU(7462),
-      cU = aU(66725);
-    const XU = {
+    var IC = zC(7477),
+      wC = zC(66043);
+    const cC = {
       offsetVar: "--clientGameToastsOffset",
       gapRem: .6,
-      find: UU => {
-        const pU = document.querySelector(EU.k);
-        return pU && (0, EU.B)(pU, UU) ? pU : null
+      find: CC => {
+        const FC = document.querySelector(IC.q);
+        return FC && (0, IC.Q)(FC, CC) ? FC : null
       },
-      watch: EU.k
+      watch: IC.q
     };
 
-    function dU(UU, pU, aU) {
-      (0, cU.d)(UU, pU, XU, aU && (UU => {
-        aU(null !== UU && (0, EU.I)(UU.part, UU.rect))
+    function gC(CC, FC, zC) {
+      (0, wC.c)(CC, FC, cC, zC && (CC => {
+        zC(null !== CC && (0, IC.Z)(CC.part, CC.rect))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,175 +1,175 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  56141: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      onCreatorPurchaseGameMessage: () => mp
+  55722: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      onCreatorPurchaseGameMessage: () => YF
     });
-    var EU = aU(2760),
-      cU = aU(43280),
-      XU = aU(1897),
-      dU = aU(2038),
-      HU = aU(5869),
-      sU = aU(4122),
-      hU = aU(6430);
-    aU(5602);
+    var IC = zC(2744),
+      wC = zC(43016),
+      cC = zC(1874),
+      gC = zC(2028),
+      yC = zC(5845),
+      kC = zC(4113),
+      GC = zC(6418);
+    zC(5583);
 
-    function DU(UU) {
-      return `creatorMembership:${UU}`
+    function vC(CC) {
+      return `creatorMembership:${CC}`
     }
-    var vU = aU(2865),
-      AU = aU(1609),
-      nU = aU(5559),
-      MU = aU(5038),
-      KU = aU(76),
-      VU = aU(1423),
-      bU = aU.n(VU),
-      CU = aU(2018),
-      rU = aU(40073),
-      TU = aU(40078),
-      fU = aU(1455);
-    const WU = 2100;
+    var pC = zC(2846),
+      nC = zC(1598),
+      MC = zC(5539),
+      NC = zC(5043),
+      iC = zC(81),
+      tC = zC(1420),
+      JC = zC.n(tC),
+      fC = zC(1992),
+      UC = zC(39759),
+      SC = zC(39766),
+      PC = zC(1449);
+    const WC = 2100;
 
-    function qU(UU) {
+    function VC(CC) {
       let {
-        disabled: pU = !1,
-        loading: aU = !1,
-        onBuy: EU,
-        analyticsClick: cU,
-        children: XU
-      } = UU;
-      const [HU] = (0, KU.useState)((() => new rU.b(WU, (() => performance.now())))), {
-        ready: sU,
-        wrapperProps: hU
-      } = (0, TU.b)(HU);
-      return (0, fU.jsxs)("div", {
-        className: bU()("CreatorPurchaseBuy", {
-          CreatorPurchaseBuyFilling: !sU
+        disabled: FC = !1,
+        loading: zC = !1,
+        onBuy: IC,
+        analyticsClick: wC,
+        children: cC
+      } = CC;
+      const [yC] = (0, iC.useState)((() => new UC.e(WC, (() => performance.now())))), {
+        ready: kC,
+        wrapperProps: GC
+      } = (0, SC.d)(yC);
+      return (0, PC.jsxs)("div", {
+        className: JC()("CreatorPurchaseBuy", {
+          CreatorPurchaseBuyFilling: !kC
         }),
-        ...hU,
-        children: [(0, fU.jsx)(CU.j, {
-          disabled: pU,
-          loading: aU,
+        ...GC,
+        children: [(0, PC.jsx)(fC.q, {
+          disabled: FC,
+          loading: zC,
           padDefaultFocus: !0,
           onClick: () => {
-            HU.takeClick() && null === document.pointerLockElement && (cU && (0, dU.reportAnalyticsClick)(cU), EU())
+            yC.takeClick() && !document.pointerLockElement && (wC && (0, gC.reportAnalyticsClick)(wC), IC())
           },
-          children: XU
-        }), (0, fU.jsx)("div", {
+          children: cC
+        }), (0, PC.jsx)("div", {
           className: "CreatorPurchaseBuyBar",
           style: {
-            animationDuration: `${WU}ms`
+            animationDuration: `${WC}ms`
           }
         })]
       })
     }
-    var lU = aU(5654),
-      RU = aU(5832),
-      FU = aU(5941),
-      PU = aU(5962),
-      IU = aU(3166),
-      ZU = aU(10582),
-      xU = aU(1702),
-      zU = aU(1932),
-      BU = aU(2926),
-      uU = aU(2027);
+    var aC = zC(5636),
+      HC = zC(5805),
+      RC = zC(5905),
+      OC = zC(5926),
+      bC = zC(3168),
+      xC = zC(10655),
+      ZC = zC(1692),
+      EC = zC(1918),
+      QC = zC(2925),
+      DC = zC(2009);
 
-    function YU(UU) {
+    function uC(CC) {
       let {
-        title: pU,
-        aside: aU
-      } = UU;
-      return (0, fU.jsxs)(xU.c, {
+        title: FC,
+        aside: zC
+      } = CC;
+      return (0, PC.jsxs)(ZC.c, {
         className: "CreatorPurchaseHeader",
-        children: [(0, fU.jsx)("span", {
+        children: [(0, PC.jsx)("span", {
           className: "CreatorPurchaseTitle",
-          children: pU
-        }), aU]
+          children: FC
+        }), zC]
       })
     }
 
-    function NU(UU) {
+    function qC(CC) {
       let {
-        kind: pU
-      } = UU;
+        kind: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, AU.J)();
-      return (0, fU.jsxs)("div", {
+        t: zC
+      } = (0, nC.D)();
+      return (0, PC.jsxs)("div", {
         className: "CreatorPurchaseTestNotice",
-        children: [(0, fU.jsx)("div", {
-          children: aU("creatorPurchase:testFree")
-        }), "membership" === pU && (0, fU.jsx)("div", {
-          children: aU("creatorPurchase:testMembershipEnds")
+        children: [(0, PC.jsx)("div", {
+          children: zC("creatorPurchase:testFree")
+        }), "membership" === FC && (0, PC.jsx)("div", {
+          children: zC("creatorPurchase:testMembershipEnds")
         })]
       })
     }
 
-    function LU(UU) {
+    function dC(CC) {
       let {
-        icon: pU,
-        className: aU
-      } = UU;
-      return (0, fU.jsxs)("div", {
-        className: aU,
-        children: [(0, ZU.j)(pU) && (0, fU.jsx)(zU.d, {
-          name: pU
-        }), !(0, ZU.j)(pU) && (0, fU.jsx)(BU.d, {
-          itemName: pU,
+        icon: FC,
+        className: zC
+      } = CC;
+      return (0, PC.jsxs)("div", {
+        className: zC,
+        children: [(0, xC.j)(FC) && (0, PC.jsx)(EC.d, {
+          name: FC
+        }), !(0, xC.j)(FC) && (0, PC.jsx)(QC.b, {
+          itemName: FC,
           amount: 0
         })]
       })
     }
 
-    function GU(UU) {
+    function hC(CC) {
       let {
-        prompt: pU,
-        price: aU
-      } = UU;
-      return (0, fU.jsxs)("div", {
-        className: bU()("PremiumCurrencyPurchaseCard", {
-          CreatorPurchaseCardPriced: Boolean(aU)
+        prompt: FC,
+        price: zC
+      } = CC;
+      return (0, PC.jsxs)("div", {
+        className: JC()("PremiumCurrencyPurchaseCard", {
+          CreatorPurchaseCardPriced: Boolean(zC)
         }),
-        children: [(0, fU.jsx)(LU, {
-          icon: pU.icon,
+        children: [(0, PC.jsx)(dC, {
+          icon: FC.icon,
           className: "PremiumCurrencyPurchaseIcon CreatorPurchaseIcon"
-        }), (0, fU.jsxs)("div", {
+        }), (0, PC.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, fU.jsx)("b", {
-            children: pU.name
-          }), "" !== pU.description && (0, fU.jsx)("span", {
+          children: [(0, PC.jsx)("b", {
+            children: FC.name
+          }), "" !== FC.description && (0, PC.jsx)("span", {
             className: "CreatorPurchaseDescription",
-            children: pU.description
+            children: FC.description
           })]
-        }), aU]
+        }), zC]
       })
     }
 
-    function SU(UU) {
+    function TC(CC) {
       let {
-        hint: pU,
-        label: aU
-      } = UU;
-      return (0, fU.jsxs)(fU.Fragment, {
-        children: [(0, fU.jsx)("div", {
+        hint: FC,
+        label: zC
+      } = CC;
+      return (0, PC.jsxs)(PC.Fragment, {
+        children: [(0, PC.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: pU
-        }), (0, fU.jsx)(CU.j, {
+          children: FC
+        }), (0, PC.jsx)(fC.q, {
           loading: !0,
           className: "CreatorPurchaseWait",
-          children: aU
+          children: zC
         })]
       })
     }
 
-    function iU(UU) {
+    function BC(CC) {
       let {
-        messageKey: pU,
-        onRetry: aU
-      } = UU;
-      return (0, fU.jsx)(PU.g, {
-        messageKey: pU,
-        retry: aU,
+        messageKey: FC,
+        onRetry: zC
+      } = CC;
+      return (0, PC.jsx)(OC.c, {
+        messageKey: FC,
+        retry: zC,
         unwrapped: !0,
         noticeClassName: "CreatorPurchaseNotice",
         buttonClassName: "CreatorPurchaseRetry",
@@ -177,206 +177,206 @@ export const modules = {
       })
     }
 
-    function jU() {
-      return (0, fU.jsx)("div", {
+    function XC() {
+      return (0, PC.jsx)("div", {
         className: "CreatorPurchaseBundlesLoading",
-        children: (0, fU.jsx)(uU.c, {})
+        children: (0, PC.jsx)(DC.b, {})
       })
     }
 
-    function eU(UU) {
+    function mC(CC) {
       let {
         ending: {
-          messageKey: pU,
-          tone: aU
+          messageKey: FC,
+          tone: zC
         },
-        item: EU
-      } = UU;
+        item: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, AU.J)();
-      return (0, fU.jsx)("div", {
-        className: bU()("CreatorPurchaseNotice", {
-          CreatorPurchaseFailed: "failed" === aU
+        t: wC
+      } = (0, nC.D)();
+      return (0, PC.jsx)("div", {
+        className: JC()("CreatorPurchaseNotice", {
+          CreatorPurchaseFailed: "failed" === zC
         }),
-        children: cU(pU, {
-          item: EU
+        children: wC(FC, {
+          item: IC
         })
       })
     }
 
-    function QU(UU) {
-      var pU;
+    function LC(CC) {
+      var FC;
       let {
-        shortBy: aU,
-        source: EU,
-        onPaid: cU,
-        onLogIn: XU,
-        onOpenStore: dU
-      } = UU;
+        shortBy: zC,
+        source: IC,
+        onPaid: wC,
+        onLogIn: cC,
+        onOpenStore: gC
+      } = CC;
       const {
-        t: HU
-      } = (0, AU.J)(), {
-        bundles: sU,
-        loadFailed: hU,
-        retry: DU,
-        purchaseUnderWay: vU,
-        notice: nU,
-        buyBundle: VU
-      } = (0, lU.c)(aU, XU, {
+        t: yC
+      } = (0, nC.D)(), {
+        bundles: kC,
+        loadFailed: GC,
+        retry: vC,
+        purchaseUnderWay: pC,
+        notice: MC,
+        buyBundle: tC
+      } = (0, aC.c)(zC, cC, {
         tagsShown: !1
-      }), [CU, rU] = (0, KU.useState)(null);
-      if (hU) return (0, fU.jsx)(iU, {
+      }), [fC, UC] = (0, iC.useState)(null);
+      if (GC) return (0, PC.jsx)(BC, {
         messageKey: "homePage:premiumCurrencyBundlesUnavailable",
-        onRetry: DU
+        onRetry: vC
       });
-      if (!sU) return (0, fU.jsx)(jU, {});
+      if (!kC) return (0, PC.jsx)(XC, {});
       const {
-        suggested: TU,
-        covers: WU
-      } = (0, RU.b)(sU, aU), ZU = null !== (pU = TU.find((UU => UU.sku === CU))) && void 0 !== pU ? pU : TU[0], xU = ZU.amount - aU, zU = WU ? ZU === TU[0] ? "covers" : "upsell" : "short";
-      async function BU(UU) {
-        const pU = await VU(UU, EU);
-        WU && "completed" === pU.kind && cU()
+        suggested: SC,
+        covers: WC
+      } = (0, HC.e)(kC, zC), xC = null !== (FC = SC.find((CC => CC.sku === fC))) && void 0 !== FC ? FC : SC[0], ZC = xC.amount - zC, EC = WC ? xC === SC[0] ? "covers" : "upsell" : "short";
+      async function QC(CC) {
+        const FC = await tC(CC, IC);
+        WC && "completed" === FC.kind && wC()
       }
-      return (0, fU.jsxs)(fU.Fragment, {
-        children: [(0, fU.jsx)("div", {
+      return (0, PC.jsxs)(PC.Fragment, {
+        children: [(0, PC.jsx)("div", {
           className: "CreatorPurchaseBundles",
-          children: TU.map((UU => {
-            const pU = UU === ZU;
-            return (0, fU.jsxs)("button", {
+          children: SC.map((CC => {
+            const FC = CC === xC;
+            return (0, PC.jsxs)("button", {
               type: "button",
-              className: bU()("CreatorPurchaseBundle", {
-                Selected: pU
+              className: JC()("CreatorPurchaseBundle", {
+                Selected: FC
               }),
-              "aria-pressed": pU,
-              disabled: vU,
+              "aria-pressed": FC,
+              disabled: pC,
               onClick: () => {
-                rU(UU.sku)
+                UC(CC.sku)
               },
-              children: [(0, fU.jsxs)("span", {
+              children: [(0, PC.jsxs)("span", {
                 className: "CreatorPurchaseBundleGems",
-                children: [(0, fU.jsx)(MU.j, {
-                  amount: UU.amount,
+                children: [(0, PC.jsx)(NC.g, {
+                  amount: CC.amount,
                   className: "CreatorPurchaseBundleAmount"
-                }), WU && UU !== TU[0] && (0, fU.jsx)("span", {
+                }), WC && CC !== SC[0] && (0, PC.jsx)("span", {
                   className: "CreatorPurchaseBundleRecommended",
-                  children: HU("creatorPurchase:recommended")
+                  children: yC("creatorPurchase:recommended")
                 })]
-              }), (0, fU.jsx)("span", {
+              }), (0, PC.jsx)("span", {
                 className: "CreatorPurchaseBundlePrice",
-                children: (0, FU.f)(UU.package)
+                children: (0, RC.d)(CC.package)
               })]
-            }, UU.sku)
+            }, CC.sku)
           }))
-        }), WU && xU > 0 && (0, fU.jsx)("div", {
+        }), WC && ZC > 0 && (0, PC.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: HU("creatorPurchase:leftOver", {
-            amount: xU.toLocaleString()
+          children: yC("creatorPurchase:leftOver", {
+            amount: ZC.toLocaleString()
           })
-        }), !WU && (0, fU.jsx)(IU.d, {
+        }), !WC && (0, PC.jsx)(bC.b, {
           className: "CreatorPurchaseMoreGems",
-          onClick: dU,
-          children: HU("creatorPurchase:getMoreGems")
-        }), (0, fU.jsx)(PU.c, {
-          notice: nU,
+          onClick: gC,
+          children: yC("creatorPurchase:getMoreGems")
+        }), (0, PC.jsx)(OC.b, {
+          notice: MC,
           className: "CreatorPurchaseNotice"
-        }), (0, fU.jsx)(qU, {
-          loading: vU,
+        }), (0, PC.jsx)(VC, {
+          loading: pC,
           analyticsClick: {
             id: "creator_purchase.bundle_suggestion",
-            value: `${ZU.sku}:${zU}`
+            value: `${xC.sku}:${EC}`
           },
           onBuy: () => {
-            BU(ZU)
+            QC(xC)
           },
-          children: HU("general:buy")
+          children: yC("general:buy")
         })]
       })
     }
-    var tU = aU(3212),
-      JU = aU(40443);
+    var lC = zC(3209),
+      eC = zC(40135);
 
-    function yU(UU) {
+    function sC(CC) {
       let {
-        prompt: pU,
-        buy: aU,
-        store: EU,
-        data: cU,
-        spendable: XU,
-        shortOutcome: dU,
-        endings: HU,
-        gaveUp: sU,
-        onShort: hU
-      } = UU;
-      const DU = (0, tU.b)(),
-        [vU, AU] = (0, KU.useState)({
+        prompt: FC,
+        buy: zC,
+        store: IC,
+        data: wC,
+        spendable: cC,
+        shortOutcome: gC,
+        endings: yC,
+        gaveUp: kC,
+        onShort: GC
+      } = CC;
+      const vC = (0, lC.c)(),
+        [pC, nC] = (0, iC.useState)({
           kind: "choose"
         }),
-        nU = (0, KU.useCallback)((() => {
+        MC = (0, iC.useCallback)((() => {
           (async () => {
-            let UU;
-            AU({
+            let CC;
+            nC({
               kind: "buying"
             });
             try {
-              UU = await aU(pU.price)
-            } catch (cU) {
-              console.error("Creator purchase: sending failed", pU.sku, cU), UU = "failed"
+              CC = await zC(FC.price)
+            } catch (wC) {
+              console.error("Creator purchase: sending failed", FC.sku, wC), CC = "failed"
             }
-            if ("purchased" !== UU) {
-              if (DU.current) UU === dU ? (await hU(), DU.current && AU({
+            if ("purchased" !== CC) {
+              if (vC.current) CC === gC ? (await GC(), vC.current && nC({
                 kind: "choose"
-              })) : AU({
+              })) : nC({
                 kind: "ended",
-                ending: HU[UU]
+                ending: yC[CC]
               })
-            } else pU.isTest || EU.refresh()
+            } else FC.isTest || IC.refresh()
           })()
-        }), [aU, HU, DU, hU, pU.isTest, pU.price, pU.sku, dU, EU]);
-      (0, JU.c)({
-        waiting: "awaiting" === vU.kind,
-        store: EU,
-        data: cU,
-        arrived: UU => null !== UU && XU(UU) >= pU.price,
-        onArrived: nU,
+        }), [zC, yC, vC, GC, FC.isTest, FC.price, FC.sku, gC, IC]);
+      (0, eC.d)({
+        waiting: "awaiting" === pC.kind,
+        store: IC,
+        data: wC,
+        arrived: CC => null !== CC && cC(CC) >= FC.price,
+        onArrived: MC,
         onGaveUp: () => {
-          AU({
+          nC({
             kind: "ended",
-            ending: sU
+            ending: kC
           })
         }
       });
-      const MU = (0, KU.useCallback)((() => {
-        AU((UU => "choose" === UU.kind ? {
+      const NC = (0, iC.useCallback)((() => {
+        nC((CC => "choose" === CC.kind ? {
           kind: "awaiting"
-        } : UU))
+        } : CC))
       }), []);
       return {
-        step: vU,
-        purchase: nU,
-        onPaid: MU
+        step: pC,
+        purchase: MC,
+        onPaid: NC
       }
     }
 
-    function kU(UU) {
+    function jC(CC) {
       let {
-        skip: pU = !1,
-        watch: aU
+        skip: FC = !1,
+        watch: zC
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const EU = (0, tU.b)(),
-        [cU, XU] = (0, KU.useState)(!pU),
-        dU = (0, KU.useCallback)((async () => {
-          XU(!0), await UU.refresh(), EU.current && XU(!1)
-        }), [EU, UU]);
-      return (0, KU.useEffect)((() => {
-        pU || dU()
-      }), [dU, pU]), (0, KU.useEffect)((() => pU || null === aU || void 0 === aU ? void 0 : aU()), [pU, aU]), {
-        reading: cU,
-        read: dU
+      const IC = (0, lC.c)(),
+        [wC, cC] = (0, iC.useState)(!FC),
+        gC = (0, iC.useCallback)((async () => {
+          cC(!0), await CC.refresh(), IC.current && cC(!1)
+        }), [IC, CC]);
+      return (0, iC.useEffect)((() => {
+        FC || gC()
+      }), [gC, FC]), (0, iC.useEffect)((() => FC || null === zC || void 0 === zC ? void 0 : zC()), [FC, zC]), {
+        reading: wC,
+        read: gC
       }
     }
-    const oU = {
+    const KC = {
         priceChanged: {
           messageKey: "creatorPurchase:priceChanged",
           tone: "failed"
@@ -390,271 +390,271 @@ export const modules = {
           tone: "failed"
         }
       },
-      gU = {
+      YC = {
         messageKey: "creatorPurchase:gemsOnTheWay",
         tone: "info"
       };
 
-    function mU() {
-      return nU.premiumCurrencyWalletStore.refresh()
+    function rC() {
+      return MC.premiumCurrencyWalletStore.refresh()
     }
 
-    function wU(UU) {
-      var pU, aU;
+    function AC(CC) {
+      var FC, zC;
       let {
-        prompt: EU,
-        buy: cU,
-        onLogIn: XU,
-        onOpenStore: dU
-      } = UU;
+        prompt: IC,
+        buy: wC,
+        onLogIn: cC,
+        onOpenStore: gC
+      } = CC;
       const {
-        t: HU
-      } = (0, AU.J)(), sU = (0, vU.usePurchasesAllowed)(), hU = (0, nU.usePremiumCurrencyWalletState)(), DU = null !== (pU = null === (aU = hU.data) || void 0 === aU ? void 0 : aU.balance) && void 0 !== pU ? pU : null, KU = kU(nU.premiumCurrencyWalletStore, {
-        skip: EU.isTest
+        t: yC
+      } = (0, nC.D)(), kC = (0, pC.usePurchasesAllowed)(), GC = (0, MC.usePremiumCurrencyWalletState)(), vC = null !== (FC = null === (zC = GC.data) || void 0 === zC ? void 0 : zC.balance) && void 0 !== FC ? FC : null, iC = jC(MC.premiumCurrencyWalletStore, {
+        skip: IC.isTest
       }), {
-        step: VU,
-        purchase: bU,
-        onPaid: CU
-      } = yU({
-        prompt: EU,
-        buy: cU,
-        store: nU.premiumCurrencyWalletStore,
-        data: hU.data,
-        spendable: UU => UU.balance,
+        step: tC,
+        purchase: JC,
+        onPaid: fC
+      } = sC({
+        prompt: IC,
+        buy: wC,
+        store: MC.premiumCurrencyWalletStore,
+        data: GC.data,
+        spendable: CC => CC.balance,
         shortOutcome: "notEnough",
-        endings: oU,
-        gaveUp: gU,
-        onShort: mU
-      }), rU = EU.isTest || null === DU ? 0 : EU.price - DU, TU = null === DU && !EU.isTest, WU = "choose" === VU.kind && TU && hU.failed && !KU.reading, lU = EU.name, RU = "choose" === VU.kind && rU <= 0 && !WU, FU = ("choose" === VU.kind || "awaiting" === VU.kind) && !RU;
-      return (0, fU.jsxs)("div", {
+        endings: KC,
+        gaveUp: YC,
+        onShort: rC
+      }), UC = IC.isTest || null === vC ? 0 : IC.price - vC, SC = null === vC && !IC.isTest, WC = "choose" === tC.kind && SC && GC.failed && !iC.reading, aC = IC.name, HC = "choose" === tC.kind && UC <= 0 && !WC, RC = ("choose" === tC.kind || "awaiting" === tC.kind) && !HC;
+      return (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, fU.jsx)(YU, {
-          title: HU("creatorPurchase:title", {
-            item: lU
+        children: [(0, PC.jsx)(uC, {
+          title: yC("creatorPurchase:title", {
+            item: aC
           }),
-          aside: !EU.isTest && !WU && (0, fU.jsx)(MU.j, {
-            amount: DU,
+          aside: !IC.isTest && !WC && (0, PC.jsx)(NC.g, {
+            amount: vC,
             className: "CreatorPurchaseBalance",
-            children: (0, fU.jsx)("span", {
-              children: HU("creatorPurchase:owned")
+            children: (0, PC.jsx)("span", {
+              children: yC("creatorPurchase:owned")
             })
           })
-        }), (0, fU.jsx)(GU, {
-          prompt: EU,
-          price: FU && (0, fU.jsx)(MU.j, {
-            amount: EU.price,
+        }), (0, PC.jsx)(hC, {
+          prompt: IC,
+          price: RC && (0, PC.jsx)(NC.g, {
+            amount: IC.price,
             className: "CreatorPurchasePrice"
           })
-        }), EU.isTest && (0, fU.jsx)(NU, {
+        }), IC.isTest && (0, PC.jsx)(qC, {
           kind: "product"
-        }), WU && (0, fU.jsx)(iU, {
+        }), WC && (0, PC.jsx)(BC, {
           messageKey: "creatorPurchase:balanceFailed",
           onRetry: () => {
-            KU.read()
+            iC.read()
           }
-        }), "choose" === VU.kind && rU > 0 && (0, fU.jsxs)(fU.Fragment, {
-          children: [(0, fU.jsx)("div", {
+        }), "choose" === tC.kind && UC > 0 && (0, PC.jsxs)(PC.Fragment, {
+          children: [(0, PC.jsx)("div", {
             className: "CreatorPurchaseShort SmallTextBold",
-            children: HU("creatorPurchase:shortBy", {
-              amount: rU.toLocaleString()
+            children: yC("creatorPurchase:shortBy", {
+              amount: UC.toLocaleString()
             })
-          }), sU && (0, fU.jsx)(QU, {
-            shortBy: rU,
-            source: (PU = EU.sku, `creatorProduct:${PU}`),
-            onPaid: CU,
-            onLogIn: XU,
-            onOpenStore: dU
+          }), kC && (0, PC.jsx)(LC, {
+            shortBy: UC,
+            source: (OC = IC.sku, `creatorProduct:${OC}`),
+            onPaid: fC,
+            onLogIn: cC,
+            onOpenStore: gC
           })]
-        }), RU && (0, fU.jsx)(qU, {
-          disabled: TU,
-          loading: TU,
+        }), HC && (0, PC.jsx)(VC, {
+          disabled: SC,
+          loading: SC,
           analyticsClick: {
             id: "creator_purchase.confirm",
-            value: EU.sku
+            value: IC.sku
           },
-          onBuy: bU,
-          children: (0, fU.jsxs)("span", {
+          onBuy: JC,
+          children: (0, PC.jsxs)("span", {
             className: "PremiumCurrencyPurchaseBuy",
-            children: [HU("general:buy"), (0, fU.jsx)("span", {
+            children: [yC("general:buy"), (0, PC.jsx)("span", {
               children: "\xb7"
-            }), (0, fU.jsx)(MU.j, {
-              amount: EU.price
+            }), (0, PC.jsx)(NC.g, {
+              amount: IC.price
             })]
           })
-        }, TU ? "awaitingBalance" : "ready"), ("awaiting" === VU.kind || "buying" === VU.kind) && (0, fU.jsx)(SU, {
-          hint: "awaiting" === VU.kind ? HU("creatorPurchase:awaitingGems") : HU("creatorPurchase:buying", {
-            item: lU
+        }, SC ? "awaitingBalance" : "ready"), ("awaiting" === tC.kind || "buying" === tC.kind) && (0, PC.jsx)(TC, {
+          hint: "awaiting" === tC.kind ? yC("creatorPurchase:awaitingGems") : yC("creatorPurchase:buying", {
+            item: aC
           }),
-          label: HU("general:buy")
-        }), "ended" === VU.kind && (0, fU.jsx)(eU, {
-          ending: VU.ending,
-          item: lU
+          label: yC("general:buy")
+        }), "ended" === tC.kind && (0, PC.jsx)(mC, {
+          ending: tC.ending,
+          item: aC
         })]
       });
-      var PU
+      var OC
     }
-    var OU = aU(2891),
-      Up = aU(10871),
-      pp = aU(3436),
-      ap = aU(6503),
-      Ep = aU(10922),
-      cp = aU(2894),
-      Xp = aU(3390),
-      dp = aU(10942),
-      Hp = aU(153),
-      sp = aU(6017),
-      hp = aU(6046),
-      Dp = aU(10880),
-      vp = aU(10887),
-      Ap = aU(10889),
-      np = aU(5005),
-      Mp = aU(6240),
-      Kp = aU(6010),
-      Vp = aU(6028);
+    var oC = zC(2874),
+      CF = zC(10954),
+      FF = zC(3467),
+      zF = zC(6477),
+      IF = zC(11010),
+      wF = zC(2883),
+      cF = zC(3403),
+      gF = zC(11026),
+      yF = zC(169),
+      kF = zC(5993),
+      GF = zC(6024),
+      vF = zC(10961),
+      pF = zC(10967),
+      nF = zC(10975),
+      MF = zC(5012),
+      NF = zC(6225),
+      iF = zC(5988),
+      tF = zC(6010);
 
-    function bp(UU) {
+    function JF(CC) {
       let {
-        item: pU,
-        coresNeeded: aU,
-        sku: EU,
-        upgrading: cU,
-        heldPlan: XU,
-        noPlan: dU,
-        tooFewSold: HU,
-        onPaid: sU,
-        onLogIn: hU
-      } = UU;
+        item: FC,
+        coresNeeded: zC,
+        sku: IC,
+        upgrading: wC,
+        heldPlan: cC,
+        noPlan: gC,
+        tooFewSold: yC,
+        onPaid: kC,
+        onLogIn: GC
+      } = CC;
       const {
-        t: vU
-      } = (0, AU.J)(), {
-        plans: nU,
-        loadFailed: MU,
-        retry: KU,
-        purchaseUnderWay: VU,
-        subscribeHeld: bU,
-        notice: CU,
-        subscribePlan: rU,
-        changePlan: TU
-      } = (0, vp.b)(hU, {
+        t: pC
+      } = (0, nC.D)(), {
+        plans: MC,
+        loadFailed: NC,
+        retry: iC,
+        purchaseUnderWay: tC,
+        subscribeHeld: JC,
+        notice: fC,
+        subscribePlan: UC,
+        changePlan: SC
+      } = (0, pF.b)(GC, {
         inPopup: !0
-      }), WU = (0, Ap.f)(Dp.s, null !== XU), lU = null !== WU.subscription && WU.subscription.info.currentPeriodEnd <= Date.now();
-      if (MU) return (0, fU.jsx)(iU, {
+      }), WC = (0, nF.g)(vF.m, null !== cC), aC = null !== WC.subscription && WC.subscription.info.currentPeriodEnd <= Date.now();
+      if (NC) return (0, PC.jsx)(BC, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: KU
+        onRetry: iC
       });
-      if (null === nU || WU.loading) return (0, fU.jsx)(jU, {});
-      if (null !== XU && lU) return XU;
-      const RU = null === cU ? (0, Dp.w)(nU, aU) : (0, Dp.w)((0, Dp.i)(nU, cU.from.levels), cU.cores);
-      if (null === RU) return 0 === nU.length ? dU : HU;
-      async function FU() {
-        const UU = DU(EU),
-          pU = await (null === cU ? rU(RU, UU) : TU(cU.from, RU, UU));
-        "completed" === (null === pU || void 0 === pU ? void 0 : pU.kind) && sU()
+      if (null === MC || WC.loading) return (0, PC.jsx)(XC, {});
+      if (null !== cC && aC) return cC;
+      const HC = null === wC ? (0, vF.p)(MC, zC) : (0, vF.p)((0, vF.e)(MC, wC.from.levels), wC.cores);
+      if (null === HC) return 0 === MC.length ? gC : yC;
+      async function RC() {
+        const CC = vC(IC),
+          FC = await (null === wC ? UC(HC, CC) : SC(wC.from, HC, CC));
+        "completed" === (null === FC || void 0 === FC ? void 0 : FC.kind) && kC()
       }
-      const IU = (0, sp.c)(vU, RU.pkg, "long"),
-        ZU = 1 === aU;
-      let xU = "creatorPurchase:planNeedsBigger";
-      return RU.cores === aU && (xU = ZU ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, fU.jsxs)(fU.Fragment, {
-        children: [null === cU && (0, fU.jsx)("div", {
+      const bC = (0, kF.g)(pC, HC.pkg, "long"),
+        xC = 1 === zC;
+      let ZC = "creatorPurchase:planNeedsBigger";
+      return HC.cores === zC && (ZC = xC ? "creatorPurchase:planNeeds_one" : "creatorPurchase:planNeeds_other"), (0, PC.jsxs)(PC.Fragment, {
+        children: [null === wC && (0, PC.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: vU(xU, {
-            item: pU,
-            count: aU,
-            cores: RU.cores,
-            price: IU,
-            lock: (0, Hp.Z)(OU.f)
+          children: pC(ZC, {
+            item: FC,
+            count: zC,
+            cores: HC.cores,
+            price: bC,
+            lock: (0, yF.bb)(oC.d)
           })
-        }), (0, fU.jsx)(PU.c, {
-          notice: CU,
+        }), (0, PC.jsx)(OC.b, {
+          notice: fC,
           className: "CreatorPurchaseNotice"
-        }), (null === CU || void 0 === CU ? void 0 : CU.offersRestore) && (0, fU.jsx)(Mp.d, {}), (0, fU.jsx)(qU, {
-          disabled: bU,
-          loading: VU,
+        }), (null === fC || void 0 === fC ? void 0 : fC.offersRestore) && (0, PC.jsx)(NF.e, {}), (0, PC.jsx)(VC, {
+          disabled: JC,
+          loading: tC,
           analyticsClick: {
             id: "creator_purchase.upgrade_cores",
-            value: `${EU}:${RU.cores}`
+            value: `${IC}:${HC.cores}`
           },
           onBuy: () => {
-            FU()
+            RC()
           },
-          children: vU(null === cU ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
-        }), null === cU && (0, fU.jsx)(Vp.c, {}), (0, Kp.e)() && (0, fU.jsx)(Kp.c, {
-          pkg: RU.pkg
+          children: pC(null === wC ? "creatorPurchase:subscribe" : "creatorPurchase:upgrade")
+        }), null === wC && (0, PC.jsx)(tF.d, {}), (0, iF.g)() && (0, PC.jsx)(iF.c, {
+          pkg: HC.pkg
         })]
       })
     }
 
-    function Cp(UU) {
-      var pU, aU;
+    function fF(CC) {
+      var FC, zC;
       let {
-        cores: EU,
-        appStorePlanChange: cU,
-        tooFewSold: XU,
-        ...dU
-      } = UU;
-      const HU = (0, Ap.f)(Dp.s, !0),
-        sU = (0, vp.i)(HU),
-        hU = null !== (pU = null === (aU = HU.subscription) || void 0 === aU ? void 0 : aU.storePage) && void 0 !== pU ? pU : null;
-      if (HU.loading) return (0, fU.jsx)(jU, {});
-      if (HU.loadFailed && !HU.loaded) return (0, fU.jsx)(iU, {
+        cores: IC,
+        appStorePlanChange: wC,
+        tooFewSold: cC,
+        ...gC
+      } = CC;
+      const yC = (0, nF.g)(vF.m, !0),
+        kC = (0, pF.j)(yC),
+        GC = null !== (FC = null === (zC = yC.subscription) || void 0 === zC ? void 0 : zC.storePage) && void 0 !== FC ? FC : null;
+      if (yC.loading) return (0, PC.jsx)(XC, {});
+      if (yC.loadFailed && !yC.loaded) return (0, PC.jsx)(BC, {
         messageKey: "creatorPurchase:planLoadFailed",
-        onRetry: HU.reload
+        onRetry: yC.reload
       });
-      if (null === sU) {
-        const UU = cU && (0, Kp.e)() && "appStore" === (null === hU || void 0 === hU ? void 0 : hU.store) ? hU.url : null;
-        return null === UU ? dU.noPlan : (0, fU.jsx)(rp, {
-          url: UU,
-          cores: EU,
-          sku: dU.sku,
-          tooFewSold: XU
+      if (null === kC) {
+        const CC = wC && (0, iF.g)() && "appStore" === (null === GC || void 0 === GC ? void 0 : GC.store) ? GC.url : null;
+        return null === CC ? gC.noPlan : (0, PC.jsx)(UF, {
+          url: CC,
+          cores: IC,
+          sku: gC.sku,
+          tooFewSold: cC
         })
       }
-      return (0, fU.jsx)(bp, {
-        ...dU,
+      return (0, PC.jsx)(JF, {
+        ...gC,
         upgrading: {
-          from: sU,
-          cores: EU
+          from: kC,
+          cores: IC
         },
         heldPlan: null,
-        tooFewSold: dU.noPlan
+        tooFewSold: gC.noPlan
       })
     }
 
-    function rp(UU) {
+    function UF(CC) {
       let {
-        url: pU,
-        cores: aU,
-        sku: EU,
-        tooFewSold: cU
-      } = UU;
+        url: FC,
+        cores: zC,
+        sku: IC,
+        tooFewSold: wC
+      } = CC;
       const {
-        t: XU
-      } = (0, AU.J)(), {
-        plans: dU,
-        loadFailed: sU,
-        retry: hU
-      } = (0, vp.b)(HU.c, {
+        t: cC
+      } = (0, nC.D)(), {
+        plans: gC,
+        loadFailed: kC,
+        retry: GC
+      } = (0, pF.b)(yC.c, {
         inPopup: !0
       });
-      return sU ? (0, fU.jsx)(iU, {
+      return kC ? (0, PC.jsx)(BC, {
         messageKey: "memberCores:plansLoadFailed",
-        onRetry: hU
-      }) : null === dU ? (0, fU.jsx)(jU, {}) : null === (0, Dp.w)(dU, aU) ? cU : (0, fU.jsx)(CU.V, {
+        onRetry: GC
+      }) : null === gC ? (0, PC.jsx)(XC, {}) : null === (0, vF.p)(gC, zC) ? wC : (0, PC.jsx)(fC.bb, {
         className: "CreatorPurchaseMemberCores",
         analyticsClick: {
           id: "creator_purchase.store_plan_page",
-          value: EU
+          value: IC
         },
         onClick: () => {
-          (0, np.f)(pU).catch((() => {}))
+          (0, MF.i)(FC).catch((() => {}))
         },
-        children: XU("memberCores:changePlanInStore", {
-          store: hp.p.appStore
+        children: cC("memberCores:changePlanInStore", {
+          store: GF.s.appStore
         })
       })
     }
-    var Tp = aU(10908);
-    const fp = {
+    var SF = zC(10994);
+    const PF = {
       more: {
         one: "creatorPurchase:shortByCores_one",
         other: "creatorPurchase:shortByCores_other"
@@ -673,109 +673,109 @@ export const modules = {
       }
     };
 
-    function Wp(UU) {
+    function WF(CC) {
       let {
-        shortfall: pU,
-        plural: aU
-      } = UU;
+        shortfall: FC,
+        plural: zC
+      } = CC;
       const {
-        t: EU,
-        selectedLanguage: cU
-      } = (0, AU.J)(), XU = fp.freeFrom[aU];
-      return (0, fU.jsx)("div", {
+        t: IC,
+        selectedLanguage: wC
+      } = (0, nC.D)(), cC = PF.freeFrom[zC];
+      return (0, PC.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: EU(XU, {
-          memberships: (0, dp.d)(cU.code, XU, pU.toEnd),
-          date: (0, Ep.c)(cU.code, XU, pU.until)
+        children: IC(cC, {
+          memberships: (0, gF.c)(wC.code, cC, FC.toEnd),
+          date: (0, IF.d)(wC.code, cC, FC.until)
         })
       })
     }
 
-    function qp(UU) {
+    function VF(CC) {
       let {
-        shortfall: pU,
-        price: aU,
-        item: EU,
-        sku: cU,
-        onOpenMemberCores: XU,
-        onPaid: dU,
-        onLogIn: HU
-      } = UU;
+        shortfall: FC,
+        price: zC,
+        item: IC,
+        sku: wC,
+        onOpenMemberCores: cC,
+        onPaid: gC,
+        onLogIn: yC
+      } = CC;
       const {
-        t: sU
-      } = (0, AU.J)(), hU = (0, vU.useMemberCorePlansSold)(), DU = 1 === pU.shortBy ? "one" : "other", nU = fp["ownTooFew" === pU.kind ? "more" : "free"][DU], MU = (0, fU.jsx)("div", {
+        t: kC
+      } = (0, nC.D)(), GC = (0, pC.useMemberCorePlansSold)(), vC = 1 === FC.shortBy ? "one" : "other", MC = PF["ownTooFew" === FC.kind ? "more" : "free"][vC], NC = (0, PC.jsx)("div", {
         className: "CreatorPurchaseShort SmallTextBold",
-        children: sU(nU, {
-          count: pU.shortBy
+        children: kC(MC, {
+          count: FC.shortBy
         })
-      }), KU = (0, fU.jsx)("div", {
+      }), iC = (0, PC.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: sU("creatorPurchase:coresNotSoldHere")
-      }), VU = hU && (0, Tp.e)(pU), bU = UU => (0, fU.jsx)("div", {
+        children: kC("creatorPurchase:coresNotSoldHere")
+      }), tC = GC && (0, SF.e)(FC), JC = CC => (0, PC.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: sU("creatorPurchase:noPlanGivesCores", {
-          cores: String(UU)
+        children: kC("creatorPurchase:noPlanGivesCores", {
+          cores: String(CC)
         })
-      }), rU = (0, fU.jsx)("div", {
+      }), UC = (0, PC.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: sU("creatorPurchase:coresRanOutHint")
-      }), TU = hU && pU.upgradeTo <= cp.G[cp.G.length - 1], WU = (0, fU.jsx)(CU.V, {
+        children: kC("creatorPurchase:coresRanOutHint")
+      }), SC = GC && FC.upgradeTo <= wF.x[wF.x.length - 1], WC = (0, PC.jsx)(fC.bb, {
         className: "CreatorPurchaseMemberCores",
-        href: Xp.g,
+        href: cF.h,
         showPress: !0,
         analyticsClick: {
           id: "creator_purchase.open_membercores",
-          value: cU
+          value: wC
         },
-        onClick: XU,
-        children: sU("memberCores:title")
-      }), qU = hU && "ownTooFew" === pU.kind && !VU, lU = (0, fU.jsxs)(fU.Fragment, {
-        children: [(0, fU.jsx)("div", {
+        onClick: cC,
+        children: kC("memberCores:title")
+      }), VC = GC && "ownTooFew" === FC.kind && !tC, aC = (0, PC.jsxs)(PC.Fragment, {
+        children: [(0, PC.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: sU("creatorPurchase:planCantGrow")
-        }), WU]
-      }), RU = (0, fU.jsxs)(fU.Fragment, {
-        children: ["locked" === pU.kind && (0, fU.jsx)(Wp, {
-          shortfall: pU,
-          plural: DU
-        }), "freeable" === pU.kind && (0, fU.jsx)("div", {
+          children: kC("creatorPurchase:planCantGrow")
+        }), WC]
+      }), HC = (0, PC.jsxs)(PC.Fragment, {
+        children: ["locked" === FC.kind && (0, PC.jsx)(WF, {
+          shortfall: FC,
+          plural: vC
+        }), "freeable" === FC.kind && (0, PC.jsx)("div", {
           className: "CreatorPurchaseHint",
-          children: sU(fp.freeHint[DU])
+          children: kC(PF.freeHint[vC])
         })]
       });
-      return (0, Tp.j)(pU, hU) ? (0, fU.jsx)(bp, {
-        item: EU,
-        coresNeeded: aU,
-        sku: cU,
+      return (0, SF.l)(FC, GC) ? (0, PC.jsx)(JF, {
+        item: IC,
+        coresNeeded: zC,
+        sku: wC,
         upgrading: null,
-        heldPlan: (0, fU.jsxs)(fU.Fragment, {
-          children: [MU, rU, WU]
+        heldPlan: (0, PC.jsxs)(PC.Fragment, {
+          children: [NC, UC, WC]
         }),
-        noPlan: (0, fU.jsxs)(fU.Fragment, {
-          children: [MU, KU]
+        noPlan: (0, PC.jsxs)(PC.Fragment, {
+          children: [NC, iC]
         }),
-        tooFewSold: (0, fU.jsxs)(fU.Fragment, {
-          children: [MU, bU(aU)]
+        tooFewSold: (0, PC.jsxs)(PC.Fragment, {
+          children: [NC, JC(zC)]
         }),
-        onPaid: dU,
-        onLogIn: HU
-      }) : (0, fU.jsxs)(fU.Fragment, {
-        children: [MU, "ownTooFew" === pU.kind && !hU && KU, !TU && RU, VU && rU, ("freeable" === pU.kind || "locked" === pU.kind || VU || qU && !TU) && WU, TU && (0, fU.jsx)(Cp, {
-          cores: pU.upgradeTo,
-          item: EU,
-          coresNeeded: aU,
-          sku: cU,
-          noPlan: qU ? lU : RU,
-          appStorePlanChange: !VU,
-          tooFewSold: (0, fU.jsxs)(fU.Fragment, {
-            children: [bU(pU.upgradeTo), qU && WU, !qU && RU]
+        onPaid: gC,
+        onLogIn: yC
+      }) : (0, PC.jsxs)(PC.Fragment, {
+        children: [NC, "ownTooFew" === FC.kind && !GC && iC, !SC && HC, tC && UC, ("freeable" === FC.kind || "locked" === FC.kind || tC || VC && !SC) && WC, SC && (0, PC.jsx)(fF, {
+          cores: FC.upgradeTo,
+          item: IC,
+          coresNeeded: zC,
+          sku: wC,
+          noPlan: VC ? aC : HC,
+          appStorePlanChange: !tC,
+          tooFewSold: (0, PC.jsxs)(PC.Fragment, {
+            children: [JC(FC.upgradeTo), VC && WC, !VC && HC]
           }),
-          onPaid: dU,
-          onLogIn: HU
+          onPaid: gC,
+          onLogIn: yC
         })]
       })
     }
-    const lp = {
+    const aF = {
         alreadyMember: {
           messageKey: "creatorPurchase:alreadyMember",
           tone: "info"
@@ -793,185 +793,185 @@ export const modules = {
           tone: "failed"
         }
       },
-      Rp = {
+      HF = {
         messageKey: "creatorPurchase:coresOnTheWay",
         tone: "info"
       },
-      Fp = {
+      RF = {
         messageKey: "creatorPurchase:membershipNotLaunched",
         tone: "info"
       };
 
-    function Pp() {
-      return Up.e.refetchWhileShown()
+    function OF() {
+      return CF.d.refetchWhileShown()
     }
 
-    function Ip(UU) {
+    function bF(CC) {
       let {
-        price: pU,
-        item: aU
-      } = UU;
+        price: FC,
+        item: zC
+      } = CC;
       const {
-        t: EU,
-        selectedLanguage: cU
-      } = (0, AU.J)(), XU = (0, ap.e)(6e4), dU = 1 === pU ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
-      return (0, fU.jsx)("div", {
+        t: IC,
+        selectedLanguage: wC
+      } = (0, nC.D)(), cC = (0, zF.e)(6e4), gC = 1 === FC ? "creatorPurchase:coresStay_one" : "creatorPurchase:coresStay_other";
+      return (0, PC.jsx)("div", {
         className: "CreatorPurchaseHint",
-        children: EU(dU, {
-          count: pU,
-          item: aU,
-          date: (0, Ep.c)(cU.code, dU, XU + OU.f)
+        children: IC(gC, {
+          count: FC,
+          item: zC,
+          date: (0, IF.d)(wC.code, gC, cC + oC.d)
         })
       })
     }
 
-    function Zp(UU) {
+    function xF(CC) {
       const {
-        t: pU
-      } = (0, AU.J)(), {
-        prompt: aU
-      } = UU;
-      return aU.isHeld ? (0, fU.jsx)(xp, {
-        prompt: aU,
-        title: pU("creatorPurchase:titleMember", {
-          item: aU.name
+        t: FC
+      } = (0, nC.D)(), {
+        prompt: zC
+      } = CC;
+      return zC.isHeld ? (0, PC.jsx)(ZF, {
+        prompt: zC,
+        title: FC("creatorPurchase:titleMember", {
+          item: zC.name
         }),
-        children: (0, fU.jsx)(CU.j, {
+        children: (0, PC.jsx)(fC.q, {
           className: "CreatorPurchaseOk",
           padDefaultFocus: !0,
-          onClick: UU.onClose,
-          children: pU("creatorPurchase:ok")
+          onClick: CC.onClose,
+          children: FC("creatorPurchase:ok")
         })
-      }) : aU.isTest || OU.h ? (0, fU.jsx)(zp, {
-        ...UU
-      }) : (0, fU.jsx)(xp, {
-        prompt: aU,
-        title: pU("creatorPurchase:titleJoin", {
-          item: aU.name
+      }) : zC.isTest || oC.e ? (0, PC.jsx)(EF, {
+        ...CC
+      }) : (0, PC.jsx)(ZF, {
+        prompt: zC,
+        title: FC("creatorPurchase:titleJoin", {
+          item: zC.name
         }),
-        children: (0, fU.jsx)(eU, {
-          ending: Fp,
-          item: aU.name
+        children: (0, PC.jsx)(mC, {
+          ending: RF,
+          item: zC.name
         })
       })
     }
 
-    function xp(UU) {
+    function ZF(CC) {
       let {
-        prompt: pU,
-        title: aU,
-        children: EU
-      } = UU;
-      return (0, fU.jsxs)("div", {
+        prompt: FC,
+        title: zC,
+        children: IC
+      } = CC;
+      return (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, fU.jsx)(YU, {
-          title: aU,
+        children: [(0, PC.jsx)(uC, {
+          title: zC,
           aside: null
-        }), (0, fU.jsx)(GU, {
-          prompt: pU,
+        }), (0, PC.jsx)(hC, {
+          prompt: FC,
           price: !1
-        }), EU]
+        }), IC]
       })
     }
 
-    function zp(UU) {
-      var pU, aU;
+    function EF(CC) {
+      var FC, zC;
       let {
-        prompt: EU,
-        buy: cU,
-        onOpenMemberCores: XU,
-        onLogIn: dU
-      } = UU;
+        prompt: IC,
+        buy: wC,
+        onOpenMemberCores: cC,
+        onLogIn: gC
+      } = CC;
       const {
-        t: HU
-      } = (0, AU.J)(), sU = (0, pp.f)(Up.e, !1), {
-        reading: hU,
-        read: DU
-      } = kU(Up.e, {
-        skip: EU.isTest,
-        watch: Pp
-      }), vU = (0, KU.useCallback)((() => {
-        DU()
-      }), [DU]), {
-        step: nU,
-        purchase: VU,
-        onPaid: bU
-      } = yU({
-        prompt: EU,
-        buy: cU,
-        store: Up.e,
-        data: sU.data,
-        spendable: UU => UU.freeCores,
+        t: yC
+      } = (0, nC.D)(), kC = (0, FF.k)(CF.d, !1), {
+        reading: GC,
+        read: vC
+      } = jC(CF.d, {
+        skip: IC.isTest,
+        watch: OF
+      }), pC = (0, iC.useCallback)((() => {
+        vC()
+      }), [vC]), {
+        step: MC,
+        purchase: tC,
+        onPaid: JC
+      } = sC({
+        prompt: IC,
+        buy: wC,
+        store: CF.d,
+        data: kC.data,
+        spendable: CC => CC.freeCores,
         shortOutcome: "notEnoughCores",
-        endings: lp,
-        gaveUp: Rp,
-        onShort: vU
-      }), CU = hU || sU.failed ? null : sU.data, rU = null === CU && !EU.isTest, TU = EU.isTest || null === CU ? null : (0, Tp.c)(CU, EU.price, Date.now()), WU = "choose" === nU.kind && rU && sU.failed && !hU, lU = EU.name, RU = EU.isTest || sU.failed && !hU || "ended" === nU.kind ? 0 : null !== (pU = null === (aU = sU.data) || void 0 === aU ? void 0 : aU.freeCores) && void 0 !== pU ? pU : 0, FU = "choose" === nU.kind && null === TU && !WU, PU = ("choose" === nU.kind || "awaiting" === nU.kind) && !FU;
-      return (0, fU.jsxs)("div", {
+        endings: aF,
+        gaveUp: HF,
+        onShort: pC
+      }), fC = GC || kC.failed ? null : kC.data, UC = null === fC && !IC.isTest, SC = IC.isTest || null === fC ? null : (0, SF.c)(fC, IC.price, Date.now()), WC = "choose" === MC.kind && UC && kC.failed && !GC, aC = IC.name, HC = IC.isTest || kC.failed && !GC || "ended" === MC.kind ? 0 : null !== (FC = null === (zC = kC.data) || void 0 === zC ? void 0 : zC.freeCores) && void 0 !== FC ? FC : 0, RC = "choose" === MC.kind && null === SC && !WC, OC = ("choose" === MC.kind || "awaiting" === MC.kind) && !RC;
+      return (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase CreatorPurchase",
-        children: [(0, fU.jsx)(YU, {
-          title: HU("creatorPurchase:titleJoin", {
-            item: lU
+        children: [(0, PC.jsx)(uC, {
+          title: yC("creatorPurchase:titleJoin", {
+            item: aC
           }),
-          aside: RU > 0 && (0, fU.jsx)(MU.c, {
-            amount: RU,
+          aside: HC > 0 && (0, PC.jsx)(NC.d, {
+            amount: HC,
             className: "CreatorPurchaseBalance"
           })
-        }), (0, fU.jsx)(GU, {
-          prompt: EU,
-          price: PU && (0, fU.jsx)(MU.c, {
-            amount: EU.price,
+        }), (0, PC.jsx)(hC, {
+          prompt: IC,
+          price: OC && (0, PC.jsx)(NC.d, {
+            amount: IC.price,
             className: "CreatorPurchasePrice"
           })
-        }), EU.isTest && (0, fU.jsx)(NU, {
+        }), IC.isTest && (0, PC.jsx)(qC, {
           kind: "membership"
-        }), WU && (0, fU.jsx)(iU, {
+        }), WC && (0, PC.jsx)(BC, {
           messageKey: "creatorPurchase:coresFailed",
           onRetry: () => {
-            DU()
+            vC()
           }
-        }), "choose" === nU.kind && null !== TU && (0, fU.jsx)(qp, {
-          shortfall: TU,
-          price: EU.price,
-          item: lU,
-          sku: EU.sku,
-          onOpenMemberCores: XU,
-          onPaid: bU,
-          onLogIn: dU
-        }), FU && (0, fU.jsxs)(fU.Fragment, {
-          children: [!EU.isTest && (0, fU.jsx)(Ip, {
-            price: EU.price,
-            item: lU
-          }), (0, fU.jsx)(qU, {
-            disabled: rU,
-            loading: rU,
+        }), "choose" === MC.kind && null !== SC && (0, PC.jsx)(VF, {
+          shortfall: SC,
+          price: IC.price,
+          item: aC,
+          sku: IC.sku,
+          onOpenMemberCores: cC,
+          onPaid: JC,
+          onLogIn: gC
+        }), RC && (0, PC.jsxs)(PC.Fragment, {
+          children: [!IC.isTest && (0, PC.jsx)(bF, {
+            price: IC.price,
+            item: aC
+          }), (0, PC.jsx)(VC, {
+            disabled: UC,
+            loading: UC,
             analyticsClick: {
               id: "creator_purchase.confirm",
-              value: EU.sku
+              value: IC.sku
             },
-            onBuy: VU,
-            children: (0, fU.jsxs)("span", {
+            onBuy: tC,
+            children: (0, PC.jsxs)("span", {
               className: "PremiumCurrencyPurchaseBuy",
-              children: [HU("creatorPurchase:join"), (0, fU.jsx)("span", {
+              children: [yC("creatorPurchase:join"), (0, PC.jsx)("span", {
                 children: "\xb7"
-              }), (0, fU.jsx)(MU.c, {
-                amount: EU.price
+              }), (0, PC.jsx)(NC.d, {
+                amount: IC.price
               })]
             })
-          }, rU ? "awaitingCores" : "ready")]
-        }), ("awaiting" === nU.kind || "buying" === nU.kind) && (0, fU.jsx)(SU, {
-          hint: "awaiting" === nU.kind ? HU("creatorPurchase:awaitingCores") : HU("creatorPurchase:joining", {
-            item: lU
+          }, UC ? "awaitingCores" : "ready")]
+        }), ("awaiting" === MC.kind || "buying" === MC.kind) && (0, PC.jsx)(TC, {
+          hint: "awaiting" === MC.kind ? yC("creatorPurchase:awaitingCores") : yC("creatorPurchase:joining", {
+            item: aC
           }),
-          label: HU("creatorPurchase:join")
-        }), "ended" === nU.kind && (0, fU.jsx)(eU, {
-          ending: nU.ending,
-          item: lU
+          label: yC("creatorPurchase:join")
+        }), "ended" === MC.kind && (0, PC.jsx)(mC, {
+          ending: MC.ending,
+          item: aC
         })]
       })
     }
-    const Bp = 600,
-      Yp = [{
+    const QF = 600,
+      DF = [{
         angle: 0,
         reach: 1.1,
         delayMs: 0,
@@ -1085,79 +1085,79 @@ export const modules = {
         spin: -600
       }];
 
-    function Np(UU) {
+    function uF(CC) {
       let {
-        prompt: pU,
-        gate: aU,
-        close: EU
-      } = UU;
+        prompt: FC,
+        gate: zC,
+        close: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, AU.J)(), {
-        wrapperProps: XU
-      } = (0, TU.b)(aU);
-      return (0, fU.jsxs)("div", {
+        t: wC
+      } = (0, nC.D)(), {
+        wrapperProps: cC
+      } = (0, SC.d)(zC);
+      return (0, PC.jsxs)("div", {
         className: "CreatorPurchaseSuccess",
         style: {
-          "--okDelay": `${Bp}ms`
+          "--okDelay": `${QF}ms`
         },
-        children: [(0, fU.jsx)(YU, {
-          title: cU("creatorPurchase:got", {
-            item: pU.name
+        children: [(0, PC.jsx)(uC, {
+          title: wC("creatorPurchase:got", {
+            item: FC.name
           }),
-          aside: pU.isTest && (0, fU.jsx)("span", {
+          aside: FC.isTest && (0, PC.jsx)("span", {
             className: "CreatorPurchaseTestBadge",
-            children: cU("creatorPurchase:testBadge")
+            children: wC("creatorPurchase:testBadge")
           })
-        }), (0, fU.jsxs)("div", {
+        }), (0, PC.jsxs)("div", {
           className: "CreatorPurchaseSuccessBody",
-          children: [(0, fU.jsxs)("div", {
+          children: [(0, PC.jsxs)("div", {
             className: "CreatorPurchaseSuccessStage",
-            children: [(0, fU.jsx)("div", {
+            children: [(0, PC.jsx)("div", {
               className: "CreatorPurchaseSuccessRays"
-            }), (0, fU.jsx)("div", {
+            }), (0, PC.jsx)("div", {
               className: "CreatorPurchaseSuccessConfetti",
               "aria-hidden": !0,
-              children: Yp.map(((UU, pU) => {
+              children: DF.map(((CC, FC) => {
                 let {
-                  angle: aU,
-                  reach: EU,
-                  delayMs: cU,
-                  colour: XU,
-                  size: dU,
-                  spin: HU
-                } = UU;
-                const sU = aU * Math.PI / 180;
-                return (0, fU.jsx)("i", {
-                  className: `CreatorPurchaseSuccessPiece Colour${XU}`,
+                  angle: zC,
+                  reach: IC,
+                  delayMs: wC,
+                  colour: cC,
+                  size: gC,
+                  spin: yC
+                } = CC;
+                const kC = zC * Math.PI / 180;
+                return (0, PC.jsx)("i", {
+                  className: `CreatorPurchaseSuccessPiece Colour${cC}`,
                   style: {
-                    "--x": Math.cos(sU) * EU,
-                    "--y": Math.sin(sU) * EU,
-                    "--angle": `${aU}deg`,
-                    "--delay": `${cU}ms`,
-                    "--size": dU,
-                    "--spin": `${HU}deg`
+                    "--x": Math.cos(kC) * IC,
+                    "--y": Math.sin(kC) * IC,
+                    "--angle": `${zC}deg`,
+                    "--delay": `${wC}ms`,
+                    "--size": gC,
+                    "--spin": `${yC}deg`
                   }
-                }, pU)
+                }, FC)
               }))
-            }), (0, fU.jsx)(LU, {
-              icon: pU.icon,
+            }), (0, PC.jsx)(dC, {
+              icon: FC.icon,
               className: "CreatorPurchaseSuccessIcon"
             })]
-          }), (0, fU.jsxs)("div", {
+          }), (0, PC.jsxs)("div", {
             className: "CreatorPurchaseSuccessText",
-            children: ["" !== pU.description && (0, fU.jsx)("div", {
+            children: ["" !== FC.description && (0, PC.jsx)("div", {
               className: "CreatorPurchaseSuccessDescription",
-              children: pU.description
-            }), (0, fU.jsx)("div", {
+              children: FC.description
+            }), (0, PC.jsx)("div", {
               className: "CreatorPurchaseSuccessOk",
-              ...XU,
-              children: (0, fU.jsx)(CU.j, {
+              ...cC,
+              children: (0, PC.jsx)(fC.q, {
                 padDefaultFocus: !0,
                 onClick: () => {
-                  aU.takeClick() && EU()
+                  zC.takeClick() && IC()
                 },
-                children: cU("creatorPurchase:ok")
+                children: wC("creatorPurchase:ok")
               })
             })]
           })]
@@ -1165,71 +1165,71 @@ export const modules = {
       })
     }
 
-    function Lp(UU) {
-      const pU = new rU.b(Bp, (() => performance.now())),
-        aU = XU.NotificationProvider.showCustomPopup({
-          body: aU => (0, fU.jsx)(Np, {
-            prompt: UU,
-            gate: pU,
-            close: aU
+    function qF(CC) {
+      const FC = new UC.e(QF, (() => performance.now())),
+        zC = cC.NotificationProvider.showCustomPopup({
+          body: zC => (0, PC.jsx)(uF, {
+            prompt: CC,
+            gate: FC,
+            close: zC
           }),
           middleScreenPopupContainerClassName: "CreatorPurchaseSuccessScreen",
           middleScreenPopupClassName: "CreatorPurchaseSuccessPopup",
           disableExitButton: !0,
           dismiss: () => {
-            pU.isReady() && aU.tearDownNotification()
+            FC.isReady() && zC.tearDownNotification()
           },
           unlockPointerKey: "CreatorPurchaseSuccess"
         });
-      return aU.tearDownNotification
+      return zC.tearDownNotification
     }
 
-    function Gp(UU) {
+    function dF(CC) {
       const {
-        prompt: pU
-      } = UU;
-      let aU = !1,
-        EU = !1,
-        cU = () => {},
-        DU = null;
-      const vU = () => {
-          DU ??= Lp(pU)
+        prompt: FC
+      } = CC;
+      let zC = !1,
+        IC = !1,
+        wC = () => {},
+        vC = null;
+      const pC = () => {
+          vC ??= qF(FC)
         },
-        AU = () => {
-          EU || cU()
+        nC = () => {
+          IC || wC()
         };
 
-      function nU(UU) {
-        return async pU => {
-          EU = !0;
+      function MC(CC) {
+        return async FC => {
+          IC = !0;
           try {
-            const EU = await UU(pU);
-            return "purchased" === EU && (aU = !0, vU(), cU()), EU
+            const IC = await CC(FC);
+            return "purchased" === IC && (zC = !0, pC(), wC()), IC
           } finally {
-            EU = !1
+            IC = !1
           }
         }
       }
-      const MU = XU.NotificationProvider.showCustomPopup({
-        body: pU => {
-          cU = pU;
-          const aU = () => {
-            pU(), (0, HU.c)()
+      const NC = cC.NotificationProvider.showCustomPopup({
+        body: FC => {
+          wC = FC;
+          const zC = () => {
+            FC(), (0, yC.c)()
           };
-          return "membership" === UU.kind ? (0, fU.jsx)(Zp, {
-            prompt: UU.prompt,
-            buy: nU(UU.buy),
+          return "membership" === CC.kind ? (0, PC.jsx)(xF, {
+            prompt: CC.prompt,
+            buy: MC(CC.buy),
             onOpenMemberCores: () => {
-              pU(), (0, hU.c)(UU.prompt)
+              FC(), (0, GC.b)(CC.prompt)
             },
-            onLogIn: aU,
-            onClose: pU
-          }) : (0, fU.jsx)(wU, {
-            prompt: UU.prompt,
-            buy: nU(UU.buy),
-            onLogIn: aU,
+            onLogIn: zC,
+            onClose: FC
+          }) : (0, PC.jsx)(AC, {
+            prompt: CC.prompt,
+            buy: MC(CC.buy),
+            onLogIn: zC,
             onOpenStore: () => {
-              pU(), (0, sU.v)({
+              FC(), (0, kC.o)({
                 mode: "self",
                 source: "creatorPurchase"
               })
@@ -1237,130 +1237,130 @@ export const modules = {
           })
         },
         middleScreenPopupClassName: "PremiumCurrencyPurchasePopup",
-        dismiss: AU,
-        onExitButton: AU,
+        dismiss: nC,
+        onExitButton: nC,
         unlockPointerKey: "CreatorPurchase"
       });
       return {
-        result: MU.getResult().then((() => (aU || pU.isHeld || (0, dU.reportAnalyticsClick)({
+        result: NC.getResult().then((() => (zC || FC.isHeld || (0, gC.reportAnalyticsClick)({
           id: "creator_purchase.decline",
-          value: pU.sku
-        }), aU ? "purchased" : "declined"))),
-        showSuccess: vU,
+          value: FC.sku
+        }), zC ? "purchased" : "declined"))),
+        showSuccess: pC,
         close: () => {
-          var UU;
-          MU.tearDownNotification(), null === (UU = DU) || void 0 === UU || UU()
+          var CC;
+          NC.tearDownNotification(), null === (CC = vC) || void 0 === CC || CC()
         }
       }
     }
-    const Sp = 24e4;
-    let ip = null;
+    const hF = 24e4;
+    let TF = null;
 
-    function jp(UU, pU) {
-      const aU = UU.waitingBuy;
-      UU.waitingBuy = null, null === aU || void 0 === aU || aU.settle(pU)
+    function BF(CC, FC) {
+      const zC = CC.waitingBuy;
+      CC.waitingBuy = null, null === zC || void 0 === zC || zC.settle(FC)
     }
 
-    function ep(UU, pU) {
-      EU.gameBridge.send("answerCreatorPurchase", {
-        YH: UU,
+    function XF(CC, FC) {
+      IC.gameBridge.send("answerCreatorPurchase", {
+        By: CC,
         accepted: !0,
-        NH: pU
+        Xy: FC
       })
     }
 
-    function Qp(UU) {
-      EU.gameBridge.send("answerCreatorPurchase", {
-        YH: UU,
+    function mF(CC) {
+      IC.gameBridge.send("answerCreatorPurchase", {
+        By: CC,
         accepted: !1,
-        NH: 0
+        Xy: 0
       })
     }
 
-    function tp(UU) {
-      return "notEnoughCores" === UU || "alreadyMember" === UU ? (console.warn(`Creator purchase: a product prompt got the membership state ${UU}`), "failed") : UU
+    function LF(CC) {
+      return "notEnoughCores" === CC || "alreadyMember" === CC ? (console.warn(`Creator purchase: a product prompt got the membership state ${CC}`), "failed") : CC
     }
 
-    function Jp(UU) {
-      return "notEnough" === UU ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : UU
+    function lF(CC) {
+      return "notEnough" === CC ? (console.warn("Creator purchase: a membership prompt got the product state notEnough"), "failed") : CC
     }
 
-    function yp(UU, pU, aU) {
-      return new Promise((EU => {
-        const cU = setTimeout((() => {
-          console.warn(`Creator purchase: no answer to Buy on prompt ${UU.YH}`), jp(UU, "failed")
-        }), Sp);
-        UU.waitingBuy = {
-          NH: pU,
-          settle: UU => {
-            clearTimeout(cU), EU(aU(UU))
+    function eF(CC, FC, zC) {
+      return new Promise((IC => {
+        const wC = setTimeout((() => {
+          console.warn(`Creator purchase: no answer to Buy on prompt ${CC.By}`), BF(CC, "failed")
+        }), hF);
+        CC.waitingBuy = {
+          Xy: FC,
+          settle: CC => {
+            clearTimeout(wC), IC(zC(CC))
           }
-        }, ep(UU.YH, pU)
+        }, XF(CC.By, FC)
       }))
     }
 
-    function kp(UU, pU) {
-      const aU = {
-          sku: UU.cpSku,
-          name: UU.cpName,
-          description: UU.cpDescription,
-          icon: UU.cpIcon,
-          price: UU.cpPrice,
-          gameName: UU.cpGameName,
-          isTest: UU.cpIsTest,
-          isHeld: UU.cpIsHeld
+    function sF(CC, FC) {
+      const zC = {
+          sku: CC.cpSku,
+          name: CC.cpName,
+          description: CC.cpDescription,
+          icon: CC.cpIcon,
+          price: CC.cpPrice,
+          gameName: CC.cpGameName,
+          isTest: CC.cpIsTest,
+          isHeld: CC.cpIsHeld
         },
-        EU = UU => aU => yp(pU, aU, UU);
-      return "product" === UU.cpProductKind ? {
+        IC = CC => zC => eF(FC, zC, CC);
+      return "product" === CC.cpProductKind ? {
         kind: "product",
-        prompt: aU,
-        buy: EU(tp)
+        prompt: zC,
+        buy: IC(LF)
       } : {
         kind: "membership",
-        prompt: aU,
-        buy: EU(Jp)
+        prompt: zC,
+        buy: IC(lF)
       }
     }
 
-    function op(UU) {
-      var pU;
-      if ((null === (pU = ip) || void 0 === pU ? void 0 : pU.YH) === UU.cpPromptId) return void(ip.declined ? Qp(ip.YH) : null !== ip.waitingBuy && ep(ip.YH, ip.waitingBuy.NH));
-      const aU = {
-          YH: UU.cpPromptId,
+    function jF(CC) {
+      var FC;
+      if ((null === (FC = TF) || void 0 === FC ? void 0 : FC.By) === CC.cpPromptId) return void(TF.declined ? mF(TF.By) : null !== TF.waitingBuy && XF(TF.By, TF.waitingBuy.Xy));
+      const zC = {
+          By: CC.cpPromptId,
           close: () => {},
           showSuccess: () => {},
           ended: !1,
           declined: !1,
           waitingBuy: null
         },
-        EU = Gp(kp(UU, aU));
-      aU.close = EU.close, aU.showSuccess = EU.showSuccess, ip = aU, (0, cU.e)((() => {
-        aU.ended = !0, EU.close(), jp(aU, "failed"), ip === aU && (ip = null)
-      })), EU.result.then((UU => {
-        "declined" !== UU || aU.ended || (aU.declined = !0, Qp(aU.YH))
+        IC = dF(sF(CC, zC));
+      zC.close = IC.close, zC.showSuccess = IC.showSuccess, TF = zC, (0, wC.c)((() => {
+        zC.ended = !0, IC.close(), BF(zC, "failed"), TF === zC && (TF = null)
+      })), IC.result.then((CC => {
+        "declined" !== CC || zC.ended || (zC.declined = !0, mF(zC.By))
       }))
     }
 
-    function gp(UU) {
+    function KF(CC) {
       const {
-        cpPromptId: pU,
-        cpState: aU
-      } = UU, EU = ip, cU = "notEnough" === aU || "notEnoughCores" === aU;
-      (null === EU || void 0 === EU ? void 0 : EU.YH) !== pU || EU.ended || cU && null === EU.waitingBuy || (cU || (EU.ended = !0), "closed" === aU || null === EU.waitingBuy ? EU.close() : "purchased" === aU && EU.showSuccess(), jp(EU, "closed" === aU ? "failed" : aU))
+        cpPromptId: FC,
+        cpState: zC
+      } = CC, IC = TF, wC = "notEnough" === zC || "notEnoughCores" === zC;
+      (null === IC || void 0 === IC ? void 0 : IC.By) !== FC || IC.ended || wC && null === IC.waitingBuy || (wC || (IC.ended = !0), "closed" === zC || null === IC.waitingBuy ? IC.close() : "purchased" === zC && IC.showSuccess(), BF(IC, "closed" === zC ? "failed" : zC))
     }
 
-    function mp(UU) {
-      const pU = UU;
-      "prompt" === pU.cpMsg ? op(pU) : "state" === pU.cpMsg ? gp(pU) : console.warn("Creator purchase: unknown game message", UU)
+    function YF(CC) {
+      const FC = CC;
+      "prompt" === FC.cpMsg ? jF(FC) : "state" === FC.cpMsg ? KF(FC) : console.warn("Creator purchase: unknown game message", CC)
     }
   },
-  40073: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU
+  39759: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => IC
     });
-    class EU {
-      constructor(UU, pU) {
-        this.delayMs = UU, this.now = pU, this.readyAt = null, this.pressStartedAt = null
+    class IC {
+      constructor(CC, FC) {
+        this.delayMs = CC, this.now = FC, this.readyAt = null, this.pressStartedAt = null
       }
       open() {
         this.readyAt = this.now() + this.delayMs
@@ -1372,561 +1372,561 @@ export const modules = {
         this.pressStartedAt = this.now()
       }
       takeClick() {
-        const UU = this.pressStartedAt;
-        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === UU || UU >= this.readyAt)
+        const CC = this.pressStartedAt;
+        return this.pressStartedAt = null, !(null === this.readyAt || !this.isReady()) && (null === CC || CC >= this.readyAt)
       }
     }
   },
-  10908: (UU, pU, aU) => {
-    function EU(UU, pU) {
-      return UU.active.reduce(((UU, pU) => UU + pU.cores), pU)
+  10994: (CC, FC, zC) => {
+    function IC(CC, FC) {
+      return CC.active.reduce(((CC, FC) => CC + FC.cores), FC)
     }
 
-    function cU(UU, pU, aU) {
-      const cU = pU - UU.freeCores;
-      if (cU <= 0) return null;
-      const XU = EU(UU, pU);
-      if (UU.ownedCores < pU) return {
-        shortBy: cU,
+    function wC(CC, FC, zC) {
+      const wC = FC - CC.freeCores;
+      if (wC <= 0) return null;
+      const cC = IC(CC, FC);
+      if (CC.ownedCores < FC) return {
+        shortBy: wC,
         kind: "ownTooFew",
-        owned: UU.ownedCores,
-        delegated: XU - pU,
-        upgradeTo: XU
+        owned: CC.ownedCores,
+        delegated: cC - FC,
+        upgradeTo: cC
       };
-      const dU = XU - UU.ownedCores;
-      let HU = 0;
-      const sU = [],
-        hU = [];
-      for (const EU of UU.active) EU.unlocked || EU.lockedUntil <= aU ? (HU += EU.cores, sU.push(EU)) : hU.push(EU);
-      if (HU >= dU) return {
-        shortBy: cU,
+      const gC = cC - CC.ownedCores;
+      let yC = 0;
+      const kC = [],
+        GC = [];
+      for (const IC of CC.active) IC.unlocked || IC.lockedUntil <= zC ? (yC += IC.cores, kC.push(IC)) : GC.push(IC);
+      if (yC >= gC) return {
+        shortBy: wC,
         kind: "freeable",
-        upgradeTo: XU
+        upgradeTo: cC
       };
-      hU.sort(((UU, pU) => UU.lockedUntil - pU.lockedUntil));
-      let DU = aU;
-      for (const EU of hU) {
-        if (HU >= dU && EU.lockedUntil > DU) break;
-        DU = EU.lockedUntil, sU.push(EU), HU += EU.cores
+      GC.sort(((CC, FC) => CC.lockedUntil - FC.lockedUntil));
+      let vC = zC;
+      for (const IC of GC) {
+        if (yC >= gC && IC.lockedUntil > vC) break;
+        vC = IC.lockedUntil, kC.push(IC), yC += IC.cores
       }
-      sU.sort(((UU, pU) => pU.cores - UU.cores));
-      const vU = [];
-      let AU = 0,
-        nU = 0;
-      for (const [EU, VU] of sU.entries()) {
-        if (AU >= dU) break;
-        vU.push(VU), AU += VU.cores, nU = EU
+      kC.sort(((CC, FC) => FC.cores - CC.cores));
+      const pC = [];
+      let nC = 0,
+        MC = 0;
+      for (const [IC, tC] of kC.entries()) {
+        if (nC >= gC) break;
+        pC.push(tC), nC += tC.cores, MC = IC
       }
-      const MU = vU[vU.length - 1],
-        KU = sU.findLast(((UU, pU) => pU > nU && AU - MU.cores + UU.cores >= dU));
-      return void 0 !== KU && (vU[vU.length - 1] = KU), {
-        shortBy: cU,
+      const NC = pC[pC.length - 1],
+        iC = kC.findLast(((CC, FC) => FC > MC && nC - NC.cores + CC.cores >= gC));
+      return void 0 !== iC && (pC[pC.length - 1] = iC), {
+        shortBy: wC,
         kind: "locked",
-        until: DU,
-        toEnd: vU,
-        upgradeTo: XU
+        until: vC,
+        toEnd: pC,
+        upgradeTo: cC
       }
     }
 
-    function XU(UU, pU) {
-      return pU && "ownTooFew" === (null === UU || void 0 === UU ? void 0 : UU.kind) && 0 === UU.owned && 0 === UU.delegated
+    function cC(CC, FC) {
+      return FC && "ownTooFew" === (null === CC || void 0 === CC ? void 0 : CC.kind) && 0 === CC.owned && 0 === CC.delegated
     }
 
-    function dU(UU) {
-      return "ownTooFew" === UU.kind && 0 === UU.owned && UU.delegated > 0
+    function gC(CC) {
+      return "ownTooFew" === CC.kind && 0 === CC.owned && CC.delegated > 0
     }
-    aU.d(pU, {
-      c: () => cU,
-      e: () => dU,
-      g: () => EU,
-      j: () => XU
+    zC.d(FC, {
+      c: () => wC,
+      e: () => gC,
+      h: () => IC,
+      l: () => cC
     })
   },
-  40443: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => dU
+  40135: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC
     });
-    var EU = aU(76);
-    const cU = 2e3,
-      XU = 10;
+    var IC = zC(81);
+    const wC = 2e3,
+      cC = 10;
 
-    function dU(UU) {
+    function gC(CC) {
       let {
-        waiting: pU,
-        store: aU,
-        data: dU,
-        arrived: HU,
-        onArrived: sU,
-        onGaveUp: hU
-      } = UU;
-      const DU = (0, EU.useRef)({
-        arrived: HU,
-        onArrived: sU,
-        onGaveUp: hU
+        waiting: FC,
+        store: zC,
+        data: gC,
+        arrived: yC,
+        onArrived: kC,
+        onGaveUp: GC
+      } = CC;
+      const vC = (0, IC.useRef)({
+        arrived: yC,
+        onArrived: kC,
+        onGaveUp: GC
       });
-      DU.current = {
-        arrived: HU,
-        onArrived: sU,
-        onGaveUp: hU
-      }, (0, EU.useEffect)((() => {
-        pU && DU.current.arrived(dU) && DU.current.onArrived()
-      }), [pU, dU]), (0, EU.useEffect)((() => {
-        if (!pU) return;
-        let UU, EU = !1,
-          dU = 0;
-        const HU = () => {
-            UU = setTimeout((() => {
-              sU()
-            }), cU)
+      vC.current = {
+        arrived: yC,
+        onArrived: kC,
+        onGaveUp: GC
+      }, (0, IC.useEffect)((() => {
+        FC && vC.current.arrived(gC) && vC.current.onArrived()
+      }), [FC, gC]), (0, IC.useEffect)((() => {
+        if (!FC) return;
+        let CC, IC = !1,
+          gC = 0;
+        const yC = () => {
+            CC = setTimeout((() => {
+              kC()
+            }), wC)
           },
-          sU = async () => {
-            dU++, await aU.refresh(), EU || DU.current.arrived(aU.getState().data) || (dU >= XU ? DU.current.onGaveUp() : HU())
+          kC = async () => {
+            gC++, await zC.refresh(), IC || vC.current.arrived(zC.getState().data) || (gC >= cC ? vC.current.onGaveUp() : yC())
           };
-        return HU(), () => {
-          EU = !0, clearTimeout(UU)
+        return yC(), () => {
+          IC = !0, clearTimeout(CC)
         }
-      }), [pU, aU])
+      }), [FC, zC])
     }
   },
-  40078: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => cU
+  39766: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => wC
     });
-    var EU = aU(76);
+    var IC = zC(81);
 
-    function cU(UU) {
-      const [pU, aU] = (0, EU.useState)(!1);
-      return (0, EU.useEffect)((() => {
-        UU.open();
-        const pU = setTimeout((() => {
-          aU(!0)
-        }), UU.delayMs);
+    function wC(CC) {
+      const [FC, zC] = (0, IC.useState)(!1);
+      return (0, IC.useEffect)((() => {
+        CC.open();
+        const FC = setTimeout((() => {
+          zC(!0)
+        }), CC.delayMs);
         return () => {
-          clearTimeout(pU)
+          clearTimeout(FC)
         }
-      }), [UU]), {
-        ready: pU,
+      }), [CC]), {
+        ready: FC,
         wrapperProps: {
-          "data-pad-arming": pU ? void 0 : "",
+          "data-pad-arming": FC ? void 0 : "",
           onPointerDownCapture: () => {
-            UU.pressStarted()
+            CC.pressStarted()
           },
-          onKeyDownCapture: pU => {
-            if ("Enter" === pU.key || " " === pU.key) return pU.repeat || !UU.isReady() ? (pU.preventDefault(), void pU.stopPropagation()) : void UU.pressStarted()
+          onKeyDownCapture: FC => {
+            if ("Enter" === FC.key || " " === FC.key) return FC.repeat || !CC.isReady() ? (FC.preventDefault(), void FC.stopPropagation()) : void CC.pressStarted()
           }
         }
       }
     }
   },
-  10922: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => XU
+  11010: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => cC
     });
-    var EU = aU(1609);
+    var IC = zC(1598);
 
-    function cU(UU) {
-      return 6e4 * Math.ceil(UU / 6e4)
+    function wC(CC) {
+      return 6e4 * Math.ceil(CC / 6e4)
     }
 
-    function XU(UU, pU, aU) {
-      return (0, EU.g)(UU, pU, cU(aU), {
+    function cC(CC, FC, zC) {
+      return (0, IC.i)(CC, FC, wC(zC), {
         month: "short",
         day: "numeric"
       })
     }
   },
-  10942: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU
+  11026: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC
     });
-    var EU = aU(1609);
+    var IC = zC(1598);
 
-    function cU(UU, pU, aU) {
-      const cU = (0, EU.s)(UU, pU),
-        XU = aU.map((UU => {
+    function wC(CC, FC, zC) {
+      const wC = (0, IC.q)(CC, FC),
+        cC = zC.map((CC => {
           let {
-            membershipName: pU,
-            game: aU
-          } = UU;
-          return null === aU ? pU : (0, EU.G)(cU, "memberCores:membershipInGame", {
-            membership: pU,
-            game: aU.name
+            membershipName: FC,
+            game: zC
+          } = CC;
+          return null === zC ? FC : (0, IC.x)(wC, "memberCores:membershipInGame", {
+            membership: FC,
+            game: zC.name
           })
         }));
-      return new Intl.ListFormat(cU, {
+      return new Intl.ListFormat(wC, {
         type: "conjunction"
-      }).format(XU)
+      }).format(cC)
     }
   },
-  10871: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => DU,
-      g: () => AU,
-      k: () => vU
+  10954: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => vC,
+      e: () => nC,
+      h: () => pC
     });
-    var EU = aU(76),
-      cU = aU(3436),
-      XU = aU(2056),
-      dU = aU(2243),
-      HU = aU(1482),
-      sU = aU(1484);
-    class hU extends cU.b {
+    var IC = zC(81),
+      wC = zC(3467),
+      cC = zC(2052),
+      gC = zC(2239),
+      yC = zC(1473),
+      kC = zC(1479);
+    class GC extends wC.d {
       constructor() {
-        super("MemberCore delegations", ((UU, pU) => XU.e.makeSocialApiRequest("/social/membercores/mine", UU, {}, {
-          retries: pU ? 0 : 1,
+        super("MemberCore delegations", ((CC, FC) => cC.d.makeSocialApiRequest("/social/membercores/mine", CC, {}, {
+          retries: FC ? 0 : 1,
           minTimeout: 3e3
         })))
       }
       refetchWhileShown() {
-        return this.watchAccount(), this.refreshOnPush(dU.e, "memberships")
+        return this.watchAccount(), this.refreshOnPush(gC.b, "memberships")
       }
-      async end(UU) {
-        const pU = {
-            delegationId: UU
+      async end(CC) {
+        const FC = {
+            delegationId: CC
           },
-          aU = await this.send("/social/membercores/end", pU);
-        return "ended" === aU.outcome && this.refresh(), aU
+          zC = await this.send("/social/membercores/end", FC);
+        return "ended" === zC.outcome && this.refresh(), zC
       }
-      async endLockNow(UU) {
-        const pU = {
-          delegationId: UU
+      async endLockNow(CC) {
+        const FC = {
+          delegationId: CC
         };
-        await this.send("/social/membercores/end-lock-now", pU), this.refresh()
+        await this.send("/social/membercores/end-lock-now", FC), this.refresh()
       }
-      async send(UU, pU) {
-        return await XU.e.makeSocialApiRequest(UU, await sU.userContextManager.getCurrentUserContext(), pU, {
+      async send(CC, FC) {
+        return await cC.d.makeSocialApiRequest(CC, await kC.userContextManager.getCurrentUserContext(), FC, {
           retries: 0,
           minTimeout: 3e3
         })
       }
     }
-    const DU = new hU;
+    const vC = new GC;
 
-    function vU() {
+    function pC() {
       const {
-        userContext: UU
-      } = (0, HU.d)();
-      (0, EU.useEffect)((() => DU.refetchWhileShown()), []);
-      const pU = (0, cU.f)(DU, !0);
-      return pU.accountId === UU.whamm ? pU : {
-        ...pU,
+        userContext: CC
+      } = (0, yC.d)();
+      (0, IC.useEffect)((() => vC.refetchWhileShown()), []);
+      const FC = (0, wC.k)(vC, !0);
+      return FC.accountId === CC.whamm ? FC : {
+        ...FC,
         data: null
       }
     }
 
-    function AU(UU, pU) {
-      return null !== UU && 0 === UU.ownedCores && pU.loaded && null === pU.subscription
+    function nC(CC, FC) {
+      return null !== CC && 0 === CC.ownedCores && FC.loaded && null === FC.subscription
     }
   },
-  10880: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => sU,
-      i: () => hU,
-      m: () => dU,
-      p: () => DU,
-      s: () => HU,
-      w: () => XU
+  10961: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => kC,
+      e: () => GC,
+      f: () => gC,
+      j: () => vC,
+      m: () => yC,
+      p: () => cC
     });
-    var EU = aU(2894),
-      cU = aU(10882);
+    var IC = zC(2883),
+      wC = zC(10963);
 
-    function XU(UU, pU) {
-      var aU;
-      return null !== (aU = UU.find((UU => UU.cores >= pU))) && void 0 !== aU ? aU : null
+    function cC(CC, FC) {
+      var zC;
+      return null !== (zC = CC.find((CC => CC.cores >= FC))) && void 0 !== zC ? zC : null
     }
 
-    function dU(UU) {
-      return UU.flatMap((UU => {
-        const pU = (0, EU.Q)(UU.productId);
-        return null === pU ? (console.warn(`Billing: the MemberCores placement sells ${UU.productId}, which is no MemberCore plan`), []) : [{
-          cores: pU,
-          pkg: UU
+    function gC(CC) {
+      return CC.flatMap((CC => {
+        const FC = (0, IC.F)(CC.productId);
+        return null === FC ? (console.warn(`Billing: the MemberCores placement sells ${CC.productId}, which is no MemberCore plan`), []) : [{
+          cores: FC,
+          pkg: CC
         }]
-      })).sort(((UU, pU) => UU.cores - pU.cores))
+      })).sort(((CC, FC) => CC.cores - FC.cores))
     }
-    const HU = {
-      entitlementId: EU.K,
-      placementId: EU.U
+    const yC = {
+      entitlementId: IC.C,
+      placementId: IC.I
     };
 
-    function sU(UU) {
-      return UU.flatMap((UU => {
-        const pU = (0, EU.Q)(UU);
-        return null === pU ? (console.warn(`Billing: a MemberCore subscription can change to ${UU}, which is no MemberCore plan`), []) : [pU]
+    function kC(CC) {
+      return CC.flatMap((CC => {
+        const FC = (0, IC.F)(CC);
+        return null === FC ? (console.warn(`Billing: a MemberCore subscription can change to ${CC}, which is no MemberCore plan`), []) : [FC]
       }))
     }
 
-    function hU(UU, pU) {
-      return UU.filter((UU => pU.includes(UU.cores)))
+    function GC(CC, FC) {
+      return CC.filter((CC => FC.includes(CC.cores)))
     }
 
-    function DU(UU, pU, aU) {
-      if (null === UU) return new Map;
-      let EU = [];
-      return UU.date.renews ? null !== pU && (EU = (0, cU.e)(aU, pU)) : EU = aU, new Map(EU.map((pU => {
+    function vC(CC, FC, zC) {
+      if (null === CC) return new Map;
+      let IC = [];
+      return CC.date.renews ? null !== FC && (IC = (0, wC.b)(zC, FC)) : IC = zC, new Map(IC.map((FC => {
         let {
-          delegationId: aU
-        } = pU;
-        return [aU, UU.date.at]
+          delegationId: zC
+        } = FC;
+        return [zC, CC.date.at]
       })))
     }
   },
-  10887: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => KU,
-      e: () => nU,
-      i: () => AU
+  10967: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => iC,
+      f: () => MC,
+      j: () => nC
     });
-    var EU = aU(76),
-      cU = aU(2894),
-      XU = aU(6010),
-      dU = aU(2865),
-      HU = aU(10871),
-      sU = aU(10880),
-      hU = aU(6235);
+    var IC = zC(81),
+      wC = zC(2883),
+      cC = zC(5988),
+      gC = zC(2846),
+      yC = zC(10954),
+      kC = zC(10961),
+      GC = zC(6223);
 
-    function DU(UU) {
-      return null !== UU && UU.info.store === (0, dU.getBillingStore)()
+    function vC(CC) {
+      return null !== CC && CC.info.store === (0, gC.getBillingStore)()
     }
 
-    function vU(UU) {
-      return (0, EU.useMemo)((() => null === UU ? [] : (0, sU.e)(UU)), [UU])
+    function pC(CC) {
+      return (0, IC.useMemo)((() => null === CC ? [] : (0, kC.b)(CC)), [CC])
     }
 
-    function AU(UU) {
+    function nC(CC) {
       let {
-        subscription: pU,
-        reload: aU
-      } = UU;
-      const EU = vU(DU(pU) && (0, dU.storeChangesPlansHere)() ? pU.actions.changeTo : null);
-      return null === pU || 0 === EU.length ? null : {
-        subscription: pU,
-        levels: EU,
-        reload: aU
+        subscription: FC,
+        reload: zC
+      } = CC;
+      const IC = pC(vC(FC) && (0, gC.storeChangesPlansHere)() ? FC.actions.changeTo : null);
+      return null === FC || 0 === IC.length ? null : {
+        subscription: FC,
+        levels: IC,
+        reload: zC
       }
     }
 
-    function nU(UU) {
+    function MC(CC) {
       let {
-        subscription: pU
-      } = UU;
-      const aU = DU(pU),
-        EU = vU(aU ? pU.actions.changeAtRenewalTo : null),
-        XU = aU ? pU.info.pendingProductId : null,
-        dU = null === XU ? null : (0, cU.Q)(XU);
-      return null === pU || 0 === EU.length && null === dU ? null : {
-        subscription: pU,
-        levels: EU,
-        movingTo: dU
+        subscription: FC
+      } = CC;
+      const zC = vC(FC),
+        IC = pC(zC ? FC.actions.changeAtRenewalTo : null),
+        cC = zC ? FC.info.pendingProductId : null,
+        gC = null === cC ? null : (0, wC.F)(cC);
+      return null === FC || 0 === IC.length && null === gC ? null : {
+        subscription: FC,
+        levels: IC,
+        movingTo: gC
       }
     }
-    const MU = {
-      placementId: cU.U,
+    const NC = {
+      placementId: wC.I,
       plan: {
-        item: cU.U
+        item: wC.I
       },
       loadPreview: null
     };
 
-    function KU(UU) {
+    function iC(CC) {
       let {
-        inPopup: pU = !1
+        inPopup: FC = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const aU = (0, dU.useMemberCorePlansSold)(),
+      const zC = (0, gC.useMemberCorePlansSold)(),
         {
-          offer: DU,
-          purchaseUnderWay: vU,
-          notice: AU,
-          subscribeHeld: nU,
-          mountedRef: KU,
-          checkOut: VU,
-          retry: bU
-        } = (0, hU.g)(MU, UU),
-        [CU, rU] = (0, EU.useState)(!1);
-      let TU = null;
-      async function fU(UU) {
-        if (!(0, XU.e)() || pU) return !0;
-        rU(!0);
-        const aU = await (0, XU.i)((0, cU.O)(UU.cores), UU.pkg);
-        return KU.current && rU(!1), aU && KU.current
+          offer: vC,
+          purchaseUnderWay: pC,
+          notice: nC,
+          subscribeHeld: MC,
+          mountedRef: iC,
+          checkOut: tC,
+          retry: JC
+        } = (0, GC.h)(NC, CC),
+        [fC, UC] = (0, IC.useState)(!1);
+      let SC = null;
+      async function PC(CC) {
+        if (!(0, cC.g)() || FC) return !0;
+        UC(!0);
+        const zC = await (0, cC.k)((0, wC.E)(CC.cores), CC.pkg);
+        return iC.current && UC(!1), zC && iC.current
       }
-      return aU && "unavailable" !== (null === DU || void 0 === DU ? void 0 : DU.kind) ? "loaded" === (null === DU || void 0 === DU ? void 0 : DU.kind) && (TU = (0, sU.m)(DU.packages)) : TU = [], {
-        plans: TU,
-        loadFailed: aU && "loadFailed" === (null === DU || void 0 === DU ? void 0 : DU.kind),
-        retry: bU,
-        purchaseUnderWay: vU || CU,
-        subscribeHeld: nU,
-        notice: AU,
-        subscribePlan: async function(UU, pU) {
-          if (!await fU(UU)) return null;
-          const aU = await VU(UU.pkg, pU);
-          return "completed" === (null === aU || void 0 === aU ? void 0 : aU.kind) && HU.e.refresh(), aU
+      return zC && "unavailable" !== (null === vC || void 0 === vC ? void 0 : vC.kind) ? "loaded" === (null === vC || void 0 === vC ? void 0 : vC.kind) && (SC = (0, kC.f)(vC.packages)) : SC = [], {
+        plans: SC,
+        loadFailed: zC && "loadFailed" === (null === vC || void 0 === vC ? void 0 : vC.kind),
+        retry: JC,
+        purchaseUnderWay: pC || fC,
+        subscribeHeld: MC,
+        notice: nC,
+        subscribePlan: async function(CC, FC) {
+          if (!await PC(CC)) return null;
+          const zC = await tC(CC.pkg, FC);
+          return "completed" === (null === zC || void 0 === zC ? void 0 : zC.kind) && yC.d.refresh(), zC
         },
-        changePlan: async function(UU, pU, aU) {
-          if (!await fU(pU)) return null;
-          const EU = await VU(pU.pkg, aU, UU.subscription.key);
-          return "completed" === (null === EU || void 0 === EU ? void 0 : EU.kind) && (HU.e.refresh(), KU.current && UU.reload()), EU
+        changePlan: async function(CC, FC, zC) {
+          if (!await PC(FC)) return null;
+          const IC = await tC(FC.pkg, zC, CC.subscription.key);
+          return "completed" === (null === IC || void 0 === IC ? void 0 : IC.kind) && (yC.d.refresh(), iC.current && CC.reload()), IC
         }
       }
     }
   },
-  10889: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => bU,
-      f: () => fU
+  10975: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => JC,
+      g: () => PC
     });
-    var EU = aU(76),
-      cU = aU(5699),
-      XU = aU(5691),
-      dU = aU(139),
-      HU = aU(1482),
-      sU = aU(2243),
-      hU = aU(2865),
-      DU = aU(5775),
-      vU = aU(6046),
-      AU = aU(6048),
-      nU = aU(6022),
-      MU = aU(5660),
-      KU = aU(5676);
+    var IC = zC(81),
+      wC = zC(5667),
+      cC = zC(5658),
+      gC = zC(156),
+      yC = zC(1473),
+      kC = zC(2239),
+      GC = zC(2846),
+      vC = zC(5745),
+      pC = zC(6024),
+      nC = zC(6032),
+      MC = zC(6004),
+      NC = zC(5639),
+      iC = zC(5645);
 
-    function VU(UU, pU) {
+    function tC(CC, FC) {
       let {
-        customerInfo: aU
-      } = UU;
-      const EU = (0, dU.c)(aU.entitlements, pU);
-      if (void 0 !== EU) return Object.entries(aU.subscriptions).find((UU => {
-        let [, pU] = UU;
-        return pU.productId === EU.productId && pU.store === EU.store && !(0, cU.l)(pU.status)
+        customerInfo: zC
+      } = CC;
+      const IC = (0, gC.b)(zC.entitlements, FC);
+      if (void 0 !== IC) return Object.entries(zC.subscriptions).find((CC => {
+        let [, FC] = CC;
+        return FC.productId === IC.productId && FC.store === IC.store && !(0, wC.g)(FC.status)
       }))
     }
 
-    function bU(UU) {
-      var pU;
-      return null !== (pU = UU.pendingProductId) && void 0 !== pU ? pU : UU.productId
+    function JC(CC) {
+      var FC;
+      return null !== (FC = CC.pendingProductId) && void 0 !== FC ? FC : CC.productId
     }
 
-    function CU(UU, pU, aU, EU) {
-      var cU, HU;
-      const sU = (0, nU.c)(UU.customerInfo, pU, EU),
-        DU = null === sU ? void 0 : VU(UU, pU);
-      if (null === sU || void 0 === DU) return null;
-      const [AU, MU] = DU, KU = (0, hU.getBillingStore)(), CU = (0, hU.getBillingSurface)(), rU = bU(MU), TU = MU.store === KU && null !== (cU = aU.find((UU => UU.productId === rU))) && void 0 !== cU ? cU : null;
+    function fC(CC, FC, zC, IC) {
+      var wC, yC;
+      const kC = (0, MC.b)(CC.customerInfo, FC, IC),
+        vC = null === kC ? void 0 : tC(CC, FC);
+      if (null === kC || void 0 === vC) return null;
+      const [nC, NC] = vC, iC = (0, GC.getBillingStore)(), fC = (0, GC.getBillingSurface)(), UC = JC(NC), SC = NC.store === iC && null !== (wC = zC.find((CC => CC.productId === UC))) && void 0 !== wC ? wC : null;
       return {
-        key: AU,
-        info: MU,
-        actions: (0, vU.l)(null !== (HU = (0, dU.c)(UU.actions, AU)) && void 0 !== HU ? HU : XU.r, MU, CU),
-        date: sU,
-        pkg: TU,
-        storePage: (0, vU.g)(MU, CU)
+        key: nC,
+        info: NC,
+        actions: (0, pC.q)(null !== (yC = (0, gC.b)(CC.actions, nC)) && void 0 !== yC ? yC : cC.n, NC, fC),
+        date: kC,
+        pkg: SC,
+        storePage: (0, pC.n)(NC, fC)
       }
     }
 
-    function rU(UU, pU) {
-      const aU = (0, KU.getBillingClient)();
-      switch (pU) {
+    function UC(CC, FC) {
+      const zC = (0, iC.getBillingClient)();
+      switch (FC) {
         case "cancel":
-          return aU.cancelSubscription(UU);
+          return zC.cancelSubscription(CC);
         case "resume":
-          return aU.resumeSubscription(UU);
+          return zC.resumeSubscription(CC);
         default:
-          return aU.changeSubscriptionAtRenewal(UU, pU.changeAtRenewalTo)
+          return zC.changeSubscriptionAtRenewal(CC, FC.changeAtRenewalTo)
       }
     }
-    async function TU(UU) {
-      var pU, aU;
-      const [EU, cU] = await Promise.all([(0, KU.getBillingClient)().getSubscriptions(), null === UU ? [] : (0, MU.g)(UU.placementId)]), XU = void 0 === (null === UU || void 0 === UU ? void 0 : UU.renewalPlacementIdOf) ? void 0 : VU(EU, UU.entitlementId), dU = void 0 === XU ? null : null !== (pU = null === UU || void 0 === UU || null === (aU = UU.renewalPlacementIdOf) || void 0 === aU ? void 0 : aU.call(UU, bU(XU[1]))) && void 0 !== pU ? pU : null;
-      return [EU, null === dU ? cU : await (0, MU.g)(dU)]
+    async function SC(CC) {
+      var FC, zC;
+      const [IC, wC] = await Promise.all([(0, iC.getBillingClient)().getSubscriptions(), null === CC ? [] : (0, NC.j)(CC.placementId)]), cC = void 0 === (null === CC || void 0 === CC ? void 0 : CC.renewalPlacementIdOf) ? void 0 : tC(IC, CC.entitlementId), gC = void 0 === cC ? null : null !== (FC = null === CC || void 0 === CC || null === (zC = CC.renewalPlacementIdOf) || void 0 === zC ? void 0 : zC.call(CC, JC(cC[1]))) && void 0 !== FC ? FC : null;
+      return [IC, null === gC ? wC : await (0, NC.j)(gC)]
     }
 
-    function fU(UU, pU) {
-      var aU;
+    function PC(CC, FC) {
+      var zC;
       const {
-        userContext: cU
-      } = (0, HU.d)(), XU = (0, hU.usePurchasesAllowed)(), dU = pU && XU, vU = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.placementId) && void 0 !== aU ? aU : null, nU = (0, EU.useRef)(UU);
-      nU.current = UU;
-      const [MU, KU] = (0, EU.useState)(null), [VU, bU] = (0, EU.useState)(!1), [fU, WU] = (0, EU.useState)(!1), [qU, lU] = (0, EU.useState)(null), [RU, FU] = (0, EU.useState)(0);
-      (0, EU.useEffect)((() => {
-        if (!dU) return;
-        let UU = !1;
-        const pU = () => {
-          TU(nU.current).then((pU => {
-            let [aU, EU] = pU;
-            UU || (KU({
-              for: cU,
-              answer: aU,
-              packages: EU
-            }), bU(!1))
-          }), (pU => {
-            console.error("Billing: loading the player's subscriptions failed:", pU), UU || bU(!0)
+        userContext: wC
+      } = (0, yC.d)(), cC = (0, GC.usePurchasesAllowed)(), gC = FC && cC, pC = null !== (zC = null === CC || void 0 === CC ? void 0 : CC.placementId) && void 0 !== zC ? zC : null, MC = (0, IC.useRef)(CC);
+      MC.current = CC;
+      const [NC, iC] = (0, IC.useState)(null), [tC, JC] = (0, IC.useState)(!1), [PC, WC] = (0, IC.useState)(!1), [VC, aC] = (0, IC.useState)(null), [HC, RC] = (0, IC.useState)(0);
+      (0, IC.useEffect)((() => {
+        if (!gC) return;
+        let CC = !1;
+        const FC = () => {
+          SC(MC.current).then((FC => {
+            let [zC, IC] = FC;
+            CC || (iC({
+              for: wC,
+              answer: zC,
+              packages: IC
+            }), JC(!1))
+          }), (FC => {
+            console.error("Billing: loading the player's subscriptions failed:", FC), CC || JC(!0)
           }))
         };
-        pU();
-        const aU = sU.e.addRefetchListener("billing", pU);
+        FC();
+        const zC = kC.b.addRefetchListener("billing", FC);
         return () => {
-          UU = !0, aU()
+          CC = !0, zC()
         }
-      }), [dU, cU, vU, RU]);
-      const PU = dU && null !== UU && null !== MU && MU.for === cU,
-        IU = PU ? CU(MU.answer, UU.entitlementId, MU.packages, Date.now()) : null;
-      const ZU = dU && null !== UU && VU;
+      }), [gC, wC, pC, HC]);
+      const OC = gC && null !== CC && null !== NC && NC.for === wC,
+        bC = OC ? fC(NC.answer, CC.entitlementId, NC.packages, Date.now()) : null;
+      const xC = gC && null !== CC && tC;
       return {
-        subscription: IU,
-        loaded: PU,
-        loading: dU && null !== UU && !PU && !ZU,
-        loadFailed: ZU,
-        busy: fU,
-        errorKey: qU,
-        change: async function(UU, pU) {
-          if (null === IU || fU || (0, AU.b)(cU)) return !1;
-          if (void 0 !== pU && !await pU()) return !1;
-          WU(!0), lU(null);
+        subscription: bC,
+        loaded: OC,
+        loading: gC && null !== CC && !OC && !xC,
+        loadFailed: xC,
+        busy: PC,
+        errorKey: VC,
+        change: async function(CC, FC) {
+          if (null === bC || PC || (0, nC.b)(wC)) return !1;
+          if (void 0 !== FC && !await FC()) return !1;
+          WC(!0), aC(null);
           try {
-            const pU = await rU(IU.key, UU);
-            return KU((UU => null === UU ? null : {
-              ...UU,
-              for: cU,
-              answer: pU
-            })), (0, DU.d)(), !1
-          } catch (aU) {
-            return (0, AU.g)(aU, lU), !0
+            const FC = await UC(bC.key, CC);
+            return iC((CC => null === CC ? null : {
+              ...CC,
+              for: wC,
+              answer: FC
+            })), (0, vC.f)(), !1
+          } catch (zC) {
+            return (0, nC.g)(zC, aC), !0
           } finally {
-            WU(!1)
+            WC(!1)
           }
         },
         openManagePage: async function() {
-          if (null !== IU && !fU && !(0, AU.b)(cU)) {
-            WU(!0), lU(null);
+          if (null !== bC && !PC && !(0, nC.b)(wC)) {
+            WC(!0), aC(null);
             try {
-              await (0, AU.d)(IU.key)
-            } catch (UU) {
-              (0, AU.g)(UU, lU)
+              await (0, nC.f)(bC.key)
+            } catch (CC) {
+              (0, nC.g)(CC, aC)
             } finally {
-              WU(!1)
+              WC(!1)
             }
           }
         },
         reload: function() {
-          bU(!1), FU((UU => UU + 1))
+          JC(!1), RC((CC => CC + 1))
         }
       }
     }
   },
-  10594: (UU, pU, aU) => {
-    function EU(UU) {
-      let pU = XU[UU];
-      const aU = UU.split(" ");
-      if (aU.splice(aU.length - 2, 2), aU.length > 0) {
-        const UU = aU.join(" "),
-          EU = cU[UU];
-        EU && (pU = EU)
+  10672: (CC, FC, zC) => {
+    function IC(CC) {
+      let FC = cC[CC];
+      const zC = CC.split(" ");
+      if (zC.splice(zC.length - 2, 2), zC.length > 0) {
+        const CC = zC.join(" "),
+          IC = wC[CC];
+        IC && (FC = IC)
       }
-      return pU
+      return FC
     }
-    aU.d(pU, {
-      b: () => XU,
-      c: () => EU
+    zC.d(FC, {
+      b: () => cC,
+      e: () => IC
     });
-    const cU = {
+    const wC = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1944,7 +1944,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      XU = {
+      cC = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1952,11 +1952,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  10776: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU
+  10852: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = {
+    const IC = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -2116,82 +2116,82 @@ export const modules = {
       }
     }
   },
-  10582: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => VU,
-      d: () => bU,
-      h: () => MU,
-      j: () => vU,
-      n: () => AU
+  10655: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => tC,
+      e: () => JC,
+      h: () => NC,
+      j: () => pC,
+      k: () => nC
     });
-    var EU = aU(10591),
-      cU = aU(10602),
-      XU = aU(10594),
-      dU = aU(139);
-    const HU = new Set(["Air", "Unloaded", "temp"]),
-      sU = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-      hU = new Set(EU.f);
+    var IC = zC(10663),
+      wC = zC(10675),
+      cC = zC(10672),
+      gC = zC(156);
+    const yC = new Set(["Air", "Unloaded", "temp"]),
+      kC = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      GC = new Set(IC.e);
 
-    function DU(UU) {
-      var pU;
-      return !HU.has(UU) && !sU.test(UU) && (null === (pU = (0, dU.c)(cU.i, UU)) || void 0 === pU ? void 0 : pU.name) === UU
+    function vC(CC) {
+      var FC;
+      return !yC.has(CC) && !kC.test(CC) && (null === (FC = (0, gC.b)(wC.g, CC)) || void 0 === FC ? void 0 : FC.name) === CC
     }
 
-    function vU(UU) {
-      return hU.has(UU)
+    function pC(CC) {
+      return GC.has(CC)
     }
 
-    function AU(UU) {
-      return DU(UU) || vU(UU)
+    function nC(CC) {
+      return vC(CC) || pC(CC)
     }
-    const nU = ["SuperGem", "MemberCore"];
+    const MC = ["SuperGem", "MemberCore"];
 
-    function MU(UU) {
-      return nU.includes(UU)
+    function NC(CC) {
+      return MC.includes(CC)
     }
-    let KU = null;
+    let iC = null;
 
-    function VU() {
-      return null === KU && (cU.h.finish(), KU = Object.keys(cU.i).filter(DU).sort(((UU, pU) => Number(void 0 === cU.i[UU].type) - Number(void 0 === cU.i[pU].type)))), KU
+    function tC() {
+      return null === iC && (wC.f.finish(), iC = Object.keys(wC.g).filter(vC).sort(((CC, FC) => Number(void 0 === wC.g[CC].type) - Number(void 0 === wC.g[FC].type)))), iC
     }
 
-    function bU(UU) {
-      var pU, aU;
-      return ("GrayscaleArmour" === (null === (pU = (0, dU.c)(cU.i, UU)) || void 0 === pU ? void 0 : pU.type) || Object.hasOwn(XU.b, UU)) && null !== (aU = (0, XU.c)(UU)) && void 0 !== aU ? aU : null
+    function JC(CC) {
+      var FC, zC;
+      return ("GrayscaleArmour" === (null === (FC = (0, gC.b)(wC.g, CC)) || void 0 === FC ? void 0 : FC.type) || Object.hasOwn(cC.b, CC)) && null !== (zC = (0, cC.e)(CC)) && void 0 !== zC ? zC : null
     }
   },
-  10882: (UU, pU, aU) => {
-    function EU(UU) {
-      let pU = 0;
+  10963: (CC, FC, zC) => {
+    function IC(CC) {
+      let FC = 0;
       for (const {
-          cores: aU
+          cores: zC
         }
-        of UU) pU += aU;
-      return pU
+        of CC) FC += zC;
+      return FC
     }
 
-    function cU(UU, pU) {
-      let aU = EU(UU);
-      const cU = [],
-        XU = [...UU].sort(((UU, pU) => pU.startedAt - UU.startedAt));
-      for (const EU of XU) {
-        if (aU <= pU) break;
-        cU.push(EU), aU -= EU.cores
+    function wC(CC, FC) {
+      let zC = IC(CC);
+      const wC = [],
+        cC = [...CC].sort(((CC, FC) => FC.startedAt - CC.startedAt));
+      for (const IC of cC) {
+        if (zC <= FC) break;
+        wC.push(IC), zC -= IC.cores
       }
-      return cU
+      return wC
     }
-    aU.d(pU, {
-      e: () => cU
+    zC.d(FC, {
+      b: () => wC
     })
   },
-  10591: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU,
-      f: () => cU
+  10663: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => IC,
+      e: () => wC
     });
-    const EU = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
-      cU = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
+    const IC = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "desktop", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "message-lines", "minus", "minus-square", "mitten", "mobile-screen-button", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "wand-magic-sparkles", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      wC = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "bookmark", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "desktop", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "message-lines", "minus", "mitten", "mobile-screen-button", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wand-magic-sparkles", "wifi", "wrench", "x", "xmark"]
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

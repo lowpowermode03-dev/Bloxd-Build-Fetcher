@@ -1,44 +1,44 @@
 export const id = 274;
 export const ids = [274, 275];
 export const modules = {
-  39968: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      logProfilePictureLayerFailure: () => XU
+  39655: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      logProfilePictureLayerFailure: () => cC
     });
-    var EU = aU(1718),
-      cU = aU(39972);
+    var IC = zC(1707),
+      wC = zC(39660);
 
-    function XU(UU, pU, aU, XU) {
-      (0, EU.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function cC(CC, FC, zC, cC) {
+      (0, IC.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: UU,
-        src: pU,
-        outcome: aU,
-        failures: String(XU),
-        ...(0, cU.deviceLogFields)()
+        layer: CC,
+        src: FC,
+        outcome: zC,
+        failures: String(cC),
+        ...(0, wC.deviceLogFields)()
       })
     }
   },
-  39972: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      deviceLogFields: () => dU
+  39660: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      deviceLogFields: () => gC
     });
-    var EU = aU(3344),
-      cU = aU(996);
+    var IC = zC(3348),
+      wC = zC(1031);
 
-    function XU(UU) {
-      return "number" === typeof UU && Number.isFinite(UU) && UU > 0 ? String(UU) : "unknown"
+    function cC(CC) {
+      return "number" === typeof CC && Number.isFinite(CC) && CC > 0 ? String(CC) : "unknown"
     }
 
-    function dU() {
-      var UU;
+    function gC() {
+      var CC;
       return {
-        gpu: null !== (UU = (0, cU.A)()) && void 0 !== UU ? UU : "unknown",
-        deviceMemory: XU((0, EU.w)()),
-        cores: XU(navigator.hardwareConcurrency)
+        gpu: null !== (CC = (0, wC.z)()) && void 0 !== CC ? CC : "unknown",
+        deviceMemory: cC((0, IC.u)()),
+        cores: cC(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

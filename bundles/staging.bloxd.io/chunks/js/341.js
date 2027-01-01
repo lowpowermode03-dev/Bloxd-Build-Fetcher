@@ -1,78 +1,78 @@
 export const id = 341;
 export const ids = [341];
 export const modules = {
-  43982: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      playDocsSound: () => sU
+  43771: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      playDocsSound: () => kC
     });
-    var EU = aU(8734),
-      cU = aU(14390),
-      XU = aU(1577),
-      dU = aU(14382);
-    const HU = new Map;
+    var IC = zC(8789),
+      wC = zC(14459),
+      cC = zC(1558),
+      gC = zC(14448);
+    const yC = new Map;
 
-    function sU(UU, pU, aU, sU, hU) {
-      let DU, vU = 0;
-      if (pU) DU = new EU.Howl({
-        src: [`${XU.clientSideServerUrls.staticUrl}/sounds/music/${UU}.mp3`],
+    function kC(CC, FC, zC, kC, GC) {
+      let vC, pC = 0;
+      if (FC) vC = new IC.Howl({
+        src: [`${cC.clientSideServerUrls.staticUrl}/sounds/music/${CC}.mp3`],
         html5: !0,
-        volume: aU
+        volume: zC
       });
       else {
-        const pU = (0, cU.u)(UU);
-        vU = pU.ms / 1e3, DU = HU.get(UU), DU || (DU = new EU.Howl({
-          src: [...pU.src],
+        const FC = (0, wC.l)(CC);
+        pC = FC.ms / 1e3, vC = yC.get(CC), vC || (vC = new IC.Howl({
+          src: [...FC.src],
           volume: 1
-        }), HU.set(UU, DU))
+        }), yC.set(CC, vC))
       }
-      const AU = pU ? DU.play() : (0, dU.b)(DU, aU);
-      sU > 0 && DU.seek(sU, AU);
-      const nU = () => {
-        const UU = DU.duration();
-        return pU || UU > 0 ? UU : vU
+      const nC = FC ? vC.play() : (0, gC.e)(vC, zC);
+      kC > 0 && vC.seek(kC, nC);
+      const MC = () => {
+        const CC = vC.duration();
+        return FC || CC > 0 ? CC : pC
       };
-      let MU = !1;
-      const KU = UU => {
-          MU || (MU = !0, DU.off("play", VU, AU), DU.off("end", bU, AU), DU.off("loaderror", rU), DU.off("playerror", CU, AU), pU && DU.unload(), hU.onEnd(UU))
+      let NC = !1;
+      const iC = CC => {
+          NC || (NC = !0, vC.off("play", tC, nC), vC.off("end", JC, nC), vC.off("loaderror", UC), vC.off("playerror", fC, nC), FC && vC.unload(), GC.onEnd(CC))
         },
-        VU = () => {
-          hU.onPlay(nU())
+        tC = () => {
+          GC.onPlay(MC())
         },
-        bU = () => {
-          KU(!1)
+        JC = () => {
+          iC(!1)
         },
-        CU = (pU, aU) => {
-          console.error(`Could not play docs sound ${UU}`, aU), KU(!0)
+        fC = (FC, zC) => {
+          console.error(`Could not play docs sound ${CC}`, zC), iC(!0)
         },
-        rU = (aU, EU) => {
-          pU || HU.get(UU) !== DU || (HU.delete(UU), DU.unload()), CU(aU, EU)
+        UC = (zC, IC) => {
+          FC || yC.get(CC) !== vC || (yC.delete(CC), vC.unload()), fC(zC, IC)
         };
-      return DU.on("play", VU, AU), DU.once("end", bU, AU), DU.once("loaderror", rU), DU.once("playerror", CU, AU), {
+      return vC.on("play", tC, nC), vC.once("end", JC, nC), vC.once("loaderror", UC), vC.once("playerror", fC, nC), {
         pause: () => {
-          DU.pause(AU)
+          vC.pause(nC)
         },
         resume: () => {
-          DU.play(AU)
+          vC.play(nC)
         },
-        seek: UU => {
-          const pU = nU(),
-            aU = Math.max(UU, 0);
-          DU.seek(pU > 0 ? Math.min(aU, pU) : aU, AU)
+        seek: CC => {
+          const FC = MC(),
+            zC = Math.max(CC, 0);
+          vC.seek(FC > 0 ? Math.min(zC, FC) : zC, nC)
         },
-        uC: () => {
-          const UU = DU.seek(AU);
-          return "number" === typeof UU ? Math.max(0, UU) : 0
+        wW: () => {
+          const CC = vC.seek(nC);
+          return "number" === typeof CC ? Math.max(0, CC) : 0
         },
-        getDuration: nU,
-        setVolume: UU => {
-          (0, dU.c)(DU, UU, AU)
+        getDuration: MC,
+        setVolume: CC => {
+          (0, gC.g)(vC, CC, nC)
         },
         stop: () => {
-          MU || (DU.stop(AU), KU(!1))
+          NC || (vC.stop(nC), iC(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

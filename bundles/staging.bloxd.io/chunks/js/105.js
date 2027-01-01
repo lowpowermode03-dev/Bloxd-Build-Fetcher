@@ -1,18 +1,18 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  10773: (UU, pU, aU) => {
-    if (aU.d(pU, {
-        d: () => sU,
-        g: () => cU,
-        k: () => dU,
-        n: () => XU,
-        o: () => lU,
-        s: () => bU
-      }), 56 == aU.j) var EU = aU(10776);
-    const cU = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      XU = ["Blade", "Guard", "Handle"],
-      dU = {
+  10845: (CC, FC, zC) => {
+    if (zC.d(FC, {
+        d: () => kC,
+        f: () => wC,
+        g: () => gC,
+        h: () => cC,
+        i: () => aC,
+        j: () => JC
+      }), 56 == zC.j) var IC = zC(10852);
+    const wC = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      cC = ["Blade", "Guard", "Handle"],
+      gC = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      HU = 4,
-      sU = "Coal",
-      hU = {
+      yC = 4,
+      kC = "Coal",
+      GC = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      DU = 1.15,
-      vU = 1.35,
-      AU = .06,
-      nU = {
+      vC = 1.15,
+      pC = 1.35,
+      nC = .06,
+      MC = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: UU => `${IU(.06*UU)} less damage taken`
+          describe: CC => `${bC(.06*CC)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: UU => `Mobs you slay drop ${Math.round(4*UU)}+ extra coins`
+          describe: CC => `Mobs you slay drop ${Math.round(4*CC)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: UU => `${IU(.12*UU)} chance to strike for +60% damage`
+          describe: CC => `${bC(.12*CC)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: UU => `+${IU(.2*UU)} damage to bosses`
+          describe: CC => `+${bC(.2*CC)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: UU => `${IU(.15*UU)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: CC => `${bC(.15*CC)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: UU => `Heal ${IU(.06*UU)} of the damage you deal`
+          describe: CC => `Heal ${bC(.06*CC)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: UU => `${IU(.1*UU)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: CC => `${bC(.1*CC)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      MU = {
+      NC = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,123 +225,123 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      KU = 56 == aU.j ? EU.d : null,
-      VU = "skyblock:forged:";
+      iC = 56 == zC.j ? IC.b : null,
+      tC = "skyblock:forged:";
 
-    function bU(UU, pU) {
-      return `${UU} ${pU}`
+    function JC(CC, FC) {
+      return `${CC} ${FC}`
     }
-    cU.flatMap((UU => XU.map((pU => bU(UU, pU)))));
+    wC.flatMap((CC => cC.map((FC => JC(CC, FC)))));
 
-    function CU(UU) {
+    function fC(CC) {
       let {
-        blade: pU,
-        guard: aU,
-        handle: EU
-      } = UU;
-      return `${VU}${pU.toLowerCase()}-${aU.toLowerCase()}-${EU.toLowerCase()}`
+        blade: FC,
+        guard: zC,
+        handle: IC
+      } = CC;
+      return `${tC}${FC.toLowerCase()}-${zC.toLowerCase()}-${IC.toLowerCase()}`
     }
 
-    function rU(UU) {
-      return "string" === typeof UU && UU.startsWith(VU)
+    function UC(CC) {
+      return "string" === typeof CC && CC.startsWith(tC)
     }
 
-    function TU(UU) {
-      if (!rU(UU)) return null;
-      const pU = UU.slice(VU.length).split("-").map((UU => cU.find((pU => pU.toLowerCase() === UU))));
-      return 3 !== pU.length || pU.includes(void 0) ? null : {
-        blade: pU[0],
-        guard: pU[1],
-        handle: pU[2]
+    function SC(CC) {
+      if (!UC(CC)) return null;
+      const FC = CC.slice(tC.length).split("-").map((CC => wC.find((FC => FC.toLowerCase() === CC))));
+      return 3 !== FC.length || FC.includes(void 0) ? null : {
+        blade: FC[0],
+        guard: FC[1],
+        handle: FC[2]
       }
     }
 
-    function fU(UU) {
+    function PC(CC) {
       let {
-        blade: pU,
-        guard: aU,
-        handle: EU
-      } = UU;
-      const cU = dU;
-      return HU * (cU[pU].value + cU[aU].value + cU[EU].value)
+        blade: FC,
+        guard: zC,
+        handle: IC
+      } = CC;
+      const wC = gC;
+      return yC * (wC[FC].value + wC[zC].value + wC[IC].value)
     }
 
-    function WU(UU) {
-      const pU = {},
-        aU = {};
-      for (const HU of XU) {
-        var EU, cU;
-        const XU = dU[FU(UU, HU)].trait;
-        null !== XU && (pU[XU] = (null !== (EU = pU[XU]) && void 0 !== EU ? EU : 0) + hU[HU], aU[XU] = (null !== (cU = aU[XU]) && void 0 !== cU ? cU : 0) + 1)
+    function WC(CC) {
+      const FC = {},
+        zC = {};
+      for (const yC of cC) {
+        var IC, wC;
+        const cC = gC[RC(CC, yC)].trait;
+        null !== cC && (FC[cC] = (null !== (IC = FC[cC]) && void 0 !== IC ? IC : 0) + GC[yC], zC[cC] = (null !== (wC = zC[cC]) && void 0 !== wC ? wC : 0) + 1)
       }
-      for (const XU of Object.keys(pU)) {
-        const UU = 3 === aU[XU] ? vU : 2 === aU[XU] ? DU : 1;
-        pU[XU] = PU(pU[XU] * UU)
+      for (const cC of Object.keys(FC)) {
+        const CC = 3 === zC[cC] ? pC : 2 === zC[cC] ? vC : 1;
+        FC[cC] = OC(FC[cC] * CC)
       }
-      return pU
+      return FC
     }
-    const qU = new Map;
+    const VC = new Map;
 
-    function lU(UU) {
-      var pU;
-      let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KU;
-      const EU = "string" === typeof UU ? TU(UU) : UU;
-      if (null === EU) return null;
-      const cU = CU(EU),
-        XU = aU === KU ? qU.get(cU) : void 0;
-      if (void 0 !== XU) return XU;
-      const dU = RU(EU, null !== (pU = aU[cU]) && void 0 !== pU ? pU : {});
-      return aU === KU && qU.set(cU, dU), dU
+    function aC(CC) {
+      var FC;
+      let zC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iC;
+      const IC = "string" === typeof CC ? SC(CC) : CC;
+      if (null === IC) return null;
+      const wC = fC(IC),
+        cC = zC === iC ? VC.get(wC) : void 0;
+      if (void 0 !== cC) return cC;
+      const gC = HC(IC, null !== (FC = zC[wC]) && void 0 !== FC ? FC : {});
+      return zC === iC && VC.set(wC, gC), gC
     }
 
-    function RU(UU, pU) {
-      var aU, EU, cU, XU, HU, sU, hU, DU, vU;
+    function HC(CC, FC) {
+      var zC, IC, wC, cC, yC, kC, GC, vC, pC;
       const {
-        blade: KU,
-        guard: VU,
-        handle: bU
-      } = UU, rU = dU, TU = KU === VU && VU === bU, qU = PU((1 + rU[KU].bladeDamage) * (TU ? 1 + AU : 1)), lU = null !== (aU = pU.damageMultiplier) && void 0 !== aU ? aU : qU, RU = null !== (EU = pU.cooldownMultiplier) && void 0 !== EU ? EU : rU[bU].handleCooldown, FU = null !== (cU = pU.knockbackMultiplier) && void 0 !== cU ? cU : PU(1 + rU[bU].handleKnockback), xU = null !== (XU = pU.reachBonus) && void 0 !== XU ? XU : rU[bU].handleReach, zU = null !== (HU = pU.damageReduction) && void 0 !== HU ? HU : rU[VU].guardReduction, BU = null !== (sU = pU.traits) && void 0 !== sU ? sU : WU(UU), uU = null !== (hU = pU.ability) && void 0 !== hU ? hU : null, YU = void 0 !== pU.name, NU = null !== (DU = pU.name) && void 0 !== DU ? DU : TU ? `Pure ${KU} Sword` : `${rU[VU].epithet} ${KU} Sword`, LU = null !== (vU = pU.lore) && void 0 !== vU ? vU : `Forged by the Forge Mother from a ${KU.toLowerCase()} blade, ${VU.toLowerCase()} guard and ${bU.toLowerCase()} handle.`, GU = fU(UU), SU = rU[KU].value + rU[VU].value + rU[bU].value, iU = YU ? "Tier 5" : SU <= 4 ? "Tier 1" : SU <= 8 ? "Tier 2" : SU <= 14 ? "Tier 3" : SU <= 22 ? "Tier 4" : "Tier 5", jU = [];
-      1 !== lU && jU.push(`${ZU(lU-1)} damage`), 1 !== RU && jU.push(`${IU(1/RU-1)} faster strikes`), 1 !== FU && jU.push(`${ZU(FU-1)} knockback`), xU > 0 && jU.push(`+${xU} reach`), zU > 0 && jU.push(`${IU(zU)} less damage taken while held`);
-      const eU = [];
-      for (const dU of Object.keys(BU)) eU.push(`${nU[dU].name}: ${nU[dU].describe(BU[dU])}`);
-      return null !== uU && eU.push(`${MU[uU].name}: ${MU[uU].description}`), jU.push(...eU), {
-        id: CU(UU),
-        parts: UU,
-        baseSword: rU[KU].baseSword,
-        displayName: NU,
-        lore: LU,
-        properties: jU,
-        effects: eU,
-        named: YU,
-        damageMultiplier: lU,
-        cooldownMultiplier: RU,
-        knockbackMultiplier: FU,
-        reachBonus: xU,
-        damageReduction: zU,
-        traits: BU,
-        ability: uU,
-        coalCost: GU,
-        enchantmentTier: iU,
-        powerMultiplier: PU(lU / RU)
+        blade: iC,
+        guard: tC,
+        handle: JC
+      } = CC, UC = gC, SC = iC === tC && tC === JC, VC = OC((1 + UC[iC].bladeDamage) * (SC ? 1 + nC : 1)), aC = null !== (zC = FC.damageMultiplier) && void 0 !== zC ? zC : VC, HC = null !== (IC = FC.cooldownMultiplier) && void 0 !== IC ? IC : UC[JC].handleCooldown, RC = null !== (wC = FC.knockbackMultiplier) && void 0 !== wC ? wC : OC(1 + UC[JC].handleKnockback), ZC = null !== (cC = FC.reachBonus) && void 0 !== cC ? cC : UC[JC].handleReach, EC = null !== (yC = FC.damageReduction) && void 0 !== yC ? yC : UC[tC].guardReduction, QC = null !== (kC = FC.traits) && void 0 !== kC ? kC : WC(CC), DC = null !== (GC = FC.ability) && void 0 !== GC ? GC : null, uC = void 0 !== FC.name, qC = null !== (vC = FC.name) && void 0 !== vC ? vC : SC ? `Pure ${iC} Sword` : `${UC[tC].epithet} ${iC} Sword`, dC = null !== (pC = FC.lore) && void 0 !== pC ? pC : `Forged by the Forge Mother from a ${iC.toLowerCase()} blade, ${tC.toLowerCase()} guard and ${JC.toLowerCase()} handle.`, hC = PC(CC), TC = UC[iC].value + UC[tC].value + UC[JC].value, BC = uC ? "Tier 5" : TC <= 4 ? "Tier 1" : TC <= 8 ? "Tier 2" : TC <= 14 ? "Tier 3" : TC <= 22 ? "Tier 4" : "Tier 5", XC = [];
+      1 !== aC && XC.push(`${xC(aC-1)} damage`), 1 !== HC && XC.push(`${bC(1/HC-1)} faster strikes`), 1 !== RC && XC.push(`${xC(RC-1)} knockback`), ZC > 0 && XC.push(`+${ZC} reach`), EC > 0 && XC.push(`${bC(EC)} less damage taken while held`);
+      const mC = [];
+      for (const gC of Object.keys(QC)) mC.push(`${MC[gC].name}: ${MC[gC].describe(QC[gC])}`);
+      return null !== DC && mC.push(`${NC[DC].name}: ${NC[DC].description}`), XC.push(...mC), {
+        id: fC(CC),
+        parts: CC,
+        baseSword: UC[iC].baseSword,
+        displayName: qC,
+        lore: dC,
+        properties: XC,
+        effects: mC,
+        named: uC,
+        damageMultiplier: aC,
+        cooldownMultiplier: HC,
+        knockbackMultiplier: RC,
+        reachBonus: ZC,
+        damageReduction: EC,
+        traits: QC,
+        ability: DC,
+        coalCost: hC,
+        enchantmentTier: BC,
+        powerMultiplier: OC(aC / HC)
       }
     }
 
-    function FU(UU, pU) {
-      return "Blade" === pU ? UU.blade : "Guard" === pU ? UU.guard : UU.handle
+    function RC(CC, FC) {
+      return "Blade" === FC ? CC.blade : "Guard" === FC ? CC.guard : CC.handle
     }
 
-    function PU(UU) {
-      return Math.round(100 * UU) / 100
+    function OC(CC) {
+      return Math.round(100 * CC) / 100
     }
 
-    function IU(UU) {
-      return `${Math.round(100*UU)}%`
+    function bC(CC) {
+      return `${Math.round(100*CC)}%`
     }
 
-    function ZU(UU) {
-      return `${UU>=0?"+":""}${IU(UU)}`
+    function xC(CC) {
+      return `${CC>=0?"+":""}${bC(CC)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

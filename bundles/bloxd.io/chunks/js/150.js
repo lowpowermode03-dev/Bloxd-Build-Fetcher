@@ -1,240 +1,240 @@
 export const id = 150;
 export const ids = [150, 151];
 export const modules = {
-  39959: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => sU
+  39647: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => kC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(76),
-      dU = aU(2378),
-      HU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(81),
+      gC = zC(2365),
+      yC = zC(1449);
 
-    function sU(UU) {
+    function kC(CC) {
       let {
-        locked: pU,
-        children: aU
-      } = UU;
-      const EU = (0, XU.useRef)(null),
-        sU = (0, dU.i)(EU, "y");
-      return (0, HU.jsx)("div", {
-        ref: EU,
-        className: cU()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: sU.before,
-          CreateCustomLobbyBodyMoreBelow: sU.after
+        locked: FC,
+        children: zC
+      } = CC;
+      const IC = (0, cC.useRef)(null),
+        kC = (0, gC.j)(IC, "y");
+      return (0, yC.jsx)("div", {
+        ref: IC,
+        className: wC()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: kC.before,
+          CreateCustomLobbyBodyMoreBelow: kC.after
         }),
-        "data-pad-ignore": pU || void 0,
-        children: aU
+        "data-pad-ignore": FC || void 0,
+        children: zC
       })
     }
   },
-  43162: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      showFirstWorldSetupPopup: () => KU
+  42897: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      showFirstWorldSetupPopup: () => iC
     });
-    aU(8794), aU(39949);
-    var EU = aU(8806),
-      cU = aU(76),
-      XU = aU(3308),
-      dU = aU(1609),
-      HU = aU(1897),
-      sU = aU(39959),
-      hU = aU(8801),
-      DU = aU(2018),
-      vU = aU(1702),
-      AU = aU(3212),
-      nU = aU(39955),
-      MU = aU(1455);
+    zC(8850), zC(39630);
+    var IC = zC(8861),
+      wC = zC(81),
+      cC = zC(3307),
+      gC = zC(1598),
+      yC = zC(1874),
+      kC = zC(39647),
+      GC = zC(8857),
+      vC = zC(1992),
+      pC = zC(1692),
+      nC = zC(3209),
+      MC = zC(39640),
+      NC = zC(1449);
 
-    function KU(UU) {
-      const pU = {
+    function iC(CC) {
+      const FC = {
         closed: !1
       };
-      HU.NotificationProvider.showCustomPopup({
-        body: aU => (0, MU.jsx)(VU, {
-          flow: pU,
-          close: aU,
-          ...UU
+      yC.NotificationProvider.showCustomPopup({
+        body: zC => (0, NC.jsx)(tC, {
+          flow: FC,
+          close: zC,
+          ...CC
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          pU.closed = !0
+          FC.closed = !0
         }
       })
     }
 
-    function VU(UU) {
+    function tC(CC) {
       let {
-        flow: pU,
-        close: aU,
-        onCreating: HU,
-        onCreated: KU,
-        onFailedClosed: VU,
-        join: bU
-      } = UU;
+        flow: FC,
+        close: zC,
+        onCreating: yC,
+        onCreated: iC,
+        onFailedClosed: tC,
+        join: JC
+      } = CC;
       const {
-        t: CU
-      } = (0, dU.J)(), [rU, TU] = (0, cU.useState)(EU.x), [fU, WU] = (0, cU.useState)(!1), [qU, lU] = (0, cU.useState)(""), RU = (0, AU.b)(), FU = UU => ({
-        isEnabled: () => rU.plugins[UU],
-        mq: pU => {
-          TU({
-            ...rU,
+        t: fC
+      } = (0, gC.D)(), [UC, SC] = (0, wC.useState)(IC.m), [PC, WC] = (0, wC.useState)(!1), [VC, aC] = (0, wC.useState)(""), HC = (0, nC.c)(), RC = CC => ({
+        isEnabled: () => UC.plugins[CC],
+        gR: FC => {
+          SC({
+            ...UC,
             plugins: {
-              ...rU.plugins,
-              [UU]: pU
+              ...UC.plugins,
+              [CC]: FC
             }
           })
         }
       });
-      return (0, MU.jsxs)("div", {
+      return (0, NC.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, MU.jsx)(vU.c, {
-          children: CU("homePage:myWorld")
-        }), (0, MU.jsx)(sU.c, {
-          locked: fU,
-          children: (0, MU.jsxs)("div", {
+        children: [(0, NC.jsx)(pC.c, {
+          children: fC("homePage:myWorld")
+        }), (0, NC.jsx)(kC.b, {
+          locked: PC,
+          children: (0, NC.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, MU.jsx)(nU.d, {
-              value: rU.defaultGamemode,
-              onChange: UU => {
-                (0, EU.z)(UU) && UU !== rU.defaultGamemode && TU({
-                  ...rU,
-                  defaultGamemode: UU
+            children: [(0, NC.jsx)(MC.b, {
+              value: UC.defaultGamemode,
+              onChange: CC => {
+                (0, IC.n)(CC) && CC !== UC.defaultGamemode && SC({
+                  ...UC,
+                  defaultGamemode: CC
                 })
               },
               showAll: !1,
-              disabled: fU
-            }), (0, MU.jsx)(nU.f, {
-              mapTypes: EU.i,
-              value: rU.mapType,
-              onChange: UU => {
-                (0, EU.B)(UU) && UU !== rU.mapType && TU({
-                  ...rU,
-                  mapType: UU
+              disabled: PC
+            }), (0, NC.jsx)(MC.d, {
+              mapTypes: IC.d,
+              value: UC.mapType,
+              onChange: CC => {
+                (0, IC.o)(CC) && CC !== UC.mapType && SC({
+                  ...UC,
+                  mapType: CC
                 })
               },
               showAll: !1,
-              disabled: fU
-            }), (0, MU.jsx)(hU.d, {
+              disabled: PC
+            }), (0, NC.jsx)(GC.d, {
               callbacks: {
-                dayNight: FU("dayNight"),
-                fallDamage: FU("fallDamage"),
-                survivalGuns: FU("survivalGuns")
+                dayNight: RC("dayNight"),
+                fallDamage: RC("fallDamage"),
+                survivalGuns: RC("survivalGuns")
               },
-              disabled: fU,
+              disabled: PC,
               advancedMode: !1
             })]
           })
-        }), (0, MU.jsxs)("div", {
+        }), (0, NC.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, MU.jsx)(DU.j, {
+          children: [(0, NC.jsx)(vC.q, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: fU,
+            loading: PC,
             onClick: () => {
-              WU(!0), HU(!0), lU(""), XU.d.createPersonalWorld(rU).then((UU => {
-                HU(!1), KU(UU), !pU.closed && RU.current && (aU(), bU(UU))
-              }), (UU => {
-                console.error("Failed to create personal world:", UU), HU(!1), !pU.closed && RU.current ? (lU(UU.message), WU(!1)) : VU(UU)
+              WC(!0), yC(!0), aC(""), cC.b.createPersonalWorld(UC).then((CC => {
+                yC(!1), iC(CC), !FC.closed && HC.current && (zC(), JC(CC))
+              }), (CC => {
+                console.error("Failed to create personal world:", CC), yC(!1), !FC.closed && HC.current ? (aC(CC.message), WC(!1)) : tC(CC)
               }))
             },
-            children: CU("general:play")
-          }), qU && (0, MU.jsx)("div", {
+            children: fC("general:play")
+          }), VC && (0, NC.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: qU
+            children: VC
           })]
         })]
       })
     }
   },
-  8801: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => DU
+  8857: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => vC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(8806),
-      dU = aU(1609),
-      HU = aU(1651),
-      sU = aU(1455);
-    const hU = [...XU.m, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(8861),
+      gC = zC(1598),
+      yC = zC(1644),
+      kC = zC(1449);
+    const GC = [...cC.h, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function DU(UU) {
+    function vC(CC) {
       const {
-        disabled: pU,
-        hideWrapper: aU
-      } = UU, {
-        t: EU
-      } = (0, dU.J)(), cU = (UU.advancedMode ? hU.map((pU => [pU, UU.callbacks[pU]])) : XU.m.map((pU => [pU, UU.callbacks[pU]]))).map((UU => {
-        let [aU, EU] = UU;
-        return (0, sU.jsx)(vU, {
-          plugin: aU,
-          callbacks: EU,
-          disabled: pU
-        }, aU)
+        disabled: FC,
+        hideWrapper: zC
+      } = CC, {
+        t: IC
+      } = (0, gC.D)(), wC = (CC.advancedMode ? GC.map((FC => [FC, CC.callbacks[FC]])) : cC.h.map((FC => [FC, CC.callbacks[FC]]))).map((CC => {
+        let [zC, IC] = CC;
+        return (0, kC.jsx)(pC, {
+          plugin: zC,
+          callbacks: IC,
+          disabled: FC
+        }, zC)
       }));
-      return aU ? (0, sU.jsx)("div", {
+      return zC ? (0, kC.jsx)("div", {
         className: "PluginsGrid",
-        children: cU
-      }) : (0, sU.jsxs)("div", {
+        children: wC
+      }) : (0, kC.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, sU.jsx)("div", {
+        children: [(0, kC.jsx)("div", {
           className: "SectionTitle",
-          children: EU("worldBuilder:pluginsSection")
-        }), (0, sU.jsx)(HU.e, {
+          children: IC("worldBuilder:pluginsSection")
+        }), (0, kC.jsx)(yC.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: cU
+          children: wC
         })]
       })
     }
 
-    function vU(UU) {
+    function pC(CC) {
       let {
-        plugin: pU,
+        plugin: FC,
         callbacks: {
-          isEnabled: aU,
-          mq: EU
+          isEnabled: zC,
+          gR: IC
         },
-        disabled: XU
-      } = UU;
+        disabled: cC
+      } = CC;
       const {
-        t: hU
-      } = (0, dU.J)(), DU = aU();
-      return (0, sU.jsxs)(HU.e, {
+        t: GC
+      } = (0, gC.D)(), vC = zC();
+      return (0, kC.jsxs)(yC.d, {
         level: 2,
-        className: cU()("PluginCard", {
-          PluginCardEnabled: DU,
-          PluginCardDisabledForm: XU
+        className: wC()("PluginCard", {
+          PluginCardEnabled: vC,
+          PluginCardDisabledForm: cC
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": XU || void 0,
+        "aria-disabled": cC || void 0,
         onClick: () => {
-          XU || EU(!DU)
+          cC || IC(!vC)
         },
-        children: [(0, sU.jsx)("div", {
+        children: [(0, kC.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, sU.jsx)("img", {
-            src: `/textures/games/classic/customGames/${pU}.png`,
-            alt: pU
+          children: (0, kC.jsx)("img", {
+            src: `/textures/games/classic/customGames/${FC}.png`,
+            alt: FC
           })
-        }), (0, sU.jsxs)("div", {
+        }), (0, kC.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, sU.jsx)("div", {
+          children: [(0, kC.jsx)("div", {
             className: "PluginCardTitle",
-            children: hU(AU[pU])
-          }), (0, sU.jsx)("div", {
+            children: GC(nC[FC])
+          }), (0, kC.jsx)("div", {
             className: "PluginCardDescription",
-            children: hU(nU[pU])
+            children: GC(MC[FC])
           })]
-        }), (0, sU.jsx)("span", {
+        }), (0, kC.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: hU(DU ? "general:on" : "general:off")
+          children: GC(vC ? "general:on" : "general:off")
         })]
       })
     }
-    const AU = {
+    const nC = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -243,7 +243,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      nU = {
+      MC = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -253,133 +253,133 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  39955: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => DU,
-      f: () => vU
+  39640: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => vC,
+      d: () => pC
     });
-    var EU = aU(1651),
-      cU = (aU(76), aU(1423)),
-      XU = aU.n(cU),
-      dU = aU(8806),
-      HU = aU(467),
-      sU = aU(1609),
-      hU = aU(1455);
+    var IC = zC(1644),
+      wC = (zC(81), zC(1420)),
+      cC = zC.n(wC),
+      gC = zC(8861),
+      yC = zC(481),
+      kC = zC(1598),
+      GC = zC(1449);
 
-    function DU(UU) {
+    function vC(CC) {
       let {
-        value: pU,
-        onChange: aU,
-        showAll: cU,
-        disabled: DU = !1
-      } = UU;
+        value: FC,
+        onChange: zC,
+        showAll: wC,
+        disabled: vC = !1
+      } = CC;
       const {
-        t: vU
-      } = (0, sU.J)();
-      return (0, hU.jsxs)("div", {
-        className: XU()("BloxdForm GamemodeForm", {
-          BasicOptions: !cU
+        t: pC
+      } = (0, kC.D)();
+      return (0, GC.jsxs)("div", {
+        className: cC()("BloxdForm GamemodeForm", {
+          BasicOptions: !wC
         }),
-        children: [(0, hU.jsx)("div", {
+        children: [(0, GC.jsx)("div", {
           className: "SectionTitle",
-          children: vU("classic:defaultGamemode")
-        }), (0, hU.jsx)(EU.e, {
+          children: pC("classic:defaultGamemode")
+        }), (0, GC.jsx)(IC.d, {
           level: 2,
           className: "SectionBody",
-          children: dU.F.map((UU => cU || (0, dU.z)(UU) ? (0, hU.jsx)("button", {
+          children: gC.t.map((CC => wC || (0, gC.n)(CC) ? (0, GC.jsx)("button", {
             type: "button",
-            className: XU()("WorldGamemode", {
-              Selected: pU === UU
+            className: cC()("WorldGamemode", {
+              Selected: FC === CC
             }),
-            disabled: DU,
+            disabled: vC,
             onClick: () => {
-              aU(UU)
+              zC(CC)
             },
             style: {
-              "--background-image": `url(${HU.F[UU]})`
+              "--background-image": `url(${yC.B[CC]})`
             },
-            children: HU.E[UU]
-          }, UU) : null))
+            children: yC.z[CC]
+          }, CC) : null))
         })]
       })
     }
 
-    function vU(UU) {
+    function pC(CC) {
       let {
-        mapTypes: pU,
-        value: aU,
-        onChange: cU,
-        showAll: DU,
-        disabled: vU = !1,
-        children: AU
-      } = UU;
+        mapTypes: FC,
+        value: zC,
+        onChange: wC,
+        showAll: vC,
+        disabled: pC = !1,
+        children: nC
+      } = CC;
       const {
-        t: nU
-      } = (0, sU.J)();
-      return (0, hU.jsxs)("div", {
-        className: XU()("BloxdForm MapTypeForm", {
-          BasicOptions: !DU
+        t: MC
+      } = (0, kC.D)();
+      return (0, GC.jsxs)("div", {
+        className: cC()("BloxdForm MapTypeForm", {
+          BasicOptions: !vC
         }),
-        children: [(0, hU.jsx)("div", {
+        children: [(0, GC.jsx)("div", {
           className: "SectionTitle",
-          children: nU("customLobby:mapType")
-        }), (0, hU.jsx)(EU.e, {
+          children: MC("customLobby:mapType")
+        }), (0, GC.jsx)(IC.d, {
           level: 2,
           className: "SectionBody",
-          children: pU.map((UU => DU || (0, dU.B)(UU) ? (0, hU.jsx)("button", {
+          children: FC.map((CC => vC || (0, gC.o)(CC) ? (0, GC.jsx)("button", {
             type: "button",
-            className: XU()("MapType", {
-              Selected: aU === UU
+            className: cC()("MapType", {
+              Selected: zC === CC
             }),
-            disabled: vU,
+            disabled: pC,
             onClick: () => {
-              cU(UU)
+              wC(CC)
             },
             style: {
-              "--background-image": `url(${HU.p[UU]})`
+              "--background-image": `url(${yC.r[CC]})`
             },
-            children: HU.n[UU]
-          }, UU) : null))
-        }), AU]
+            children: yC.n[CC]
+          }, CC) : null))
+        }), nC]
       })
     }
   },
-  8806: (UU, pU, aU) => {
-    aU.d(pU, {
-      B: () => KU,
-      D: () => XU,
-      F: () => HU,
-      G: () => hU,
-      e: () => dU,
-      h: () => cU,
-      i: () => vU,
-      m: () => AU,
-      p: () => VU,
-      t: () => sU,
-      w: () => EU,
-      x: () => nU,
-      z: () => MU
+  8861: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      c: () => wC,
+      d: () => pC,
+      h: () => nC,
+      i: () => tC,
+      j: () => kC,
+      k: () => IC,
+      m: () => MC,
+      n: () => NC,
+      o: () => iC,
+      s: () => cC,
+      t: () => yC,
+      v: () => GC
     });
-    const EU = ["public", "unlisted", "private"],
-      cU = {
+    const IC = ["public", "unlisted", "private"],
+      wC = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      XU = 20,
-      dU = {
+      cC = 20,
+      gC = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      HU = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      sU = ["default", "customSchematic"],
-      hU = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      DU = ["survival", "peaceful", "creative"],
-      vU = ["default", "flat", "twoDimensions", "skyGrid"],
-      AU = ["dayNight", "fallDamage", "survivalGuns"],
-      nU = {
+      yC = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      kC = ["default", "customSchematic"],
+      GC = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      vC = ["survival", "peaceful", "creative"],
+      pC = ["default", "flat", "twoDimensions", "skyGrid"],
+      nC = ["dayNight", "fallDamage", "survivalGuns"],
+      MC = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -389,17 +389,17 @@ export const modules = {
         }
       };
 
-    function MU(UU) {
-      return DU.includes(UU)
+    function NC(CC) {
+      return vC.includes(CC)
     }
 
-    function KU(UU) {
-      return vU.includes(UU)
+    function iC(CC) {
+      return pC.includes(CC)
     }
-    const VU = ["global", "perLobby", "none"]
+    const tC = ["global", "perLobby", "none"]
   },
-  8794: () => {},
-  39949: () => {}
+  8850: () => {},
+  39630: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

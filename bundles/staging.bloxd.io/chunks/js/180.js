@@ -1,90 +1,90 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  43989: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      getBlockFaces: () => AU,
-      getBlockTextureUrl: () => nU,
-      getIngameIconUrl: () => VU,
-      getItemIconUrl: () => KU,
-      getItemTextureUrl: () => MU,
-      getParticleTextureUrl: () => bU
+  43774: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      getBlockFaces: () => nC,
+      getBlockTextureUrl: () => MC,
+      getIngameIconUrl: () => tC,
+      getItemIconUrl: () => iC,
+      getItemTextureUrl: () => NC,
+      getParticleTextureUrl: () => JC
     });
-    var EU = aU(10695),
-      cU = aU(10602),
-      XU = aU(14441),
-      dU = aU(6955);
-    const HU = new Set,
-      sU = new Set;
-    let hU = null;
+    var IC = zC(10777),
+      wC = zC(10675),
+      cC = zC(14528),
+      gC = zC(6964);
+    const yC = new Set,
+      kC = new Set;
+    let GC = null;
 
-    function DU(UU) {
-      HU.has(UU) || (HU.add(UU), sU.add(UU), hU ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${sU.size} names`, [...sU]), sU.clear(), hU = null
+    function vC(CC) {
+      yC.has(CC) || (yC.add(CC), kC.add(CC), GC ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${kC.size} names`, [...kC]), kC.clear(), GC = null
       }), 1e3))
     }
 
-    function vU(UU, pU) {
+    function pC(CC, FC) {
       try {
-        return (0, XU.getDefaultTexture)(UU, pU).url
+        return (0, cC.getDefaultTexture)(CC, FC).url
       } catch {
-        return DU(UU), null
+        return vC(CC), null
       }
     }
 
-    function AU(UU) {
-      var pU, aU;
-      const XU = cU.i[UU];
-      if (!XU || XU.itemTexture || !XU.textureInfo) return null;
+    function nC(CC) {
+      var FC, zC;
+      const cC = wC.g[CC];
+      if (!cC || cC.itemTexture || !cC.textureInfo) return null;
       const {
-        textureInfo: HU,
-        texturePerSide: sU
-      } = XU, hU = UU => {
-        return "string" === typeof(pU = sU && Array.isArray(HU) ? HU[sU[UU]] : HU) ? vU(pU, dU.h.BLOCK) : pU && "object" === typeof pU && "animTextures" in pU ? vU((0, EU.i)(pU), dU.h.BLOCK) : null;
-        var pU
-      }, DU = hU(2);
-      return DU ? {
-        top: DU,
-        left: null !== (pU = hU(4)) && void 0 !== pU ? pU : DU,
-        right: null !== (aU = hU(0)) && void 0 !== aU ? aU : DU
+        textureInfo: yC,
+        texturePerSide: kC
+      } = cC, GC = CC => {
+        return "string" === typeof(FC = kC && Array.isArray(yC) ? yC[kC[CC]] : yC) ? pC(FC, gC.g.BLOCK) : FC && "object" === typeof FC && "animTextures" in FC ? pC((0, IC.h)(FC), gC.g.BLOCK) : null;
+        var FC
+      }, vC = GC(2);
+      return vC ? {
+        top: vC,
+        left: null !== (FC = GC(4)) && void 0 !== FC ? FC : vC,
+        right: null !== (zC = GC(0)) && void 0 !== zC ? zC : vC
       } : null
     }
 
-    function nU(UU) {
-      return vU(UU.replace(/\.png$/, ""), dU.h.BLOCK)
+    function MC(CC) {
+      return pC(CC.replace(/\.png$/, ""), gC.g.BLOCK)
     }
 
-    function MU(UU) {
-      var pU;
-      const aU = cU.i[UU];
-      return vU(null !== (pU = null === aU || void 0 === aU ? void 0 : aU.itemTexture) && void 0 !== pU ? pU : "string" === typeof(null === aU || void 0 === aU ? void 0 : aU.textureInfo) ? aU.textureInfo : UU, dU.h.ITEM)
+    function NC(CC) {
+      var FC;
+      const zC = wC.g[CC];
+      return pC(null !== (FC = null === zC || void 0 === zC ? void 0 : zC.itemTexture) && void 0 !== FC ? FC : "string" === typeof(null === zC || void 0 === zC ? void 0 : zC.textureInfo) ? zC.textureInfo : CC, gC.g.ITEM)
     }
 
-    function KU(UU) {
-      var pU, aU;
-      return cU.i[UU] ? null !== (pU = null === (aU = AU(UU)) || void 0 === aU ? void 0 : aU.top) && void 0 !== pU ? pU : MU(UU) : null
+    function iC(CC) {
+      var FC, zC;
+      return wC.g[CC] ? null !== (FC = null === (zC = nC(CC)) || void 0 === zC ? void 0 : zC.top) && void 0 !== FC ? FC : NC(CC) : null
     }
 
-    function VU(UU) {
-      return vU(UU, dU.h.ICON)
+    function tC(CC) {
+      return pC(CC, gC.g.ICON)
     }
 
-    function bU(UU) {
+    function JC(CC) {
       try {
         return Object(function() {
-          var UU = new Error("Cannot find module 'undefined'");
-          throw UU.code = "MODULE_NOT_FOUND", UU
+          var CC = new Error("Cannot find module 'undefined'");
+          throw CC.code = "MODULE_NOT_FOUND", CC
         }())
       } catch {
-        return DU(UU), null
+        return vC(CC), null
       }
     }
   },
-  10776: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU
+  10852: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = {
+    const IC = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

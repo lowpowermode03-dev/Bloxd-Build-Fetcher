@@ -1,237 +1,237 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42580: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      rasterNametag: () => dU
+  42341: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      rasterNametag: () => gC
     });
-    var EU = aU(42582),
-      cU = aU(42588),
-      XU = aU(42668);
-    async function dU(UU) {
-      var pU;
-      await XU.i.load();
-      const aU = {
-          name: UU.name,
+    var IC = zC(42348),
+      wC = zC(42356),
+      cC = zC(42428);
+    async function gC(CC) {
+      var FC;
+      await cC.h.load();
+      const zC = {
+          name: CC.name,
           info: null,
-          colour: null !== (pU = UU.nameColour) && void 0 !== pU ? pU : "default",
-          ranks: UU.ranks,
+          colour: null !== (FC = CC.nameColour) && void 0 !== FC ? FC : "default",
+          ranks: CC.ranks,
           effects: [],
           health: null,
-          bs: null,
+          Sk: null,
           hideNameSeed: null,
-          player: !UU.isYou && void 0 === UU.relation
+          player: !CC.isYou && void 0 === CC.relation
         },
-        dU = document.createElement("canvas");
-      dU.getContext("2d", {
+        gC = document.createElement("canvas");
+      gC.getContext("2d", {
         willReadFrequently: !0
       });
-      const [HU, sU] = (0, cU.e)((0, cU.f)(EU.d.Nametag, aU), dU, !0);
-      return 0 === HU || 0 === sU ? null : {
-        src: dU.toDataURL("image/png"),
-        width: HU,
-        height: sU
+      const [yC, kC] = (0, wC.c)((0, wC.g)(IC.b.Nametag, zC), gC, !0);
+      return 0 === yC || 0 === kC ? null : {
+        src: gC.toDataURL("image/png"),
+        width: yC,
+        height: kC
       }
     }
   },
-  42547: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      holdPreviewsLow: () => XU.e,
-      openLiveFigure: () => ZU,
-      pageRenderBackend: () => qU.O,
-      rasterNametag: () => WU.rasterNametag,
-      yoursOnly: () => lU
+  42305: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      holdPreviewsLow: () => cC.i,
+      openLiveFigure: () => xC,
+      pageRenderBackend: () => VC.Q,
+      rasterNametag: () => WC.rasterNametag,
+      yoursOnly: () => aC
     });
-    var EU = aU(3828),
-      cU = aU(40427),
-      XU = aU(42555),
-      dU = aU(42557),
-      HU = aU(6452),
-      sU = aU(7266);
-    var hU = aU(42563),
-      DU = aU(42568);
-    const vU = 16,
-      AU = 40;
-    let nU = null;
+    var IC = zC(3857),
+      wC = zC(40123),
+      cC = zC(42308),
+      gC = zC(42316),
+      yC = zC(6436),
+      kC = zC(7273);
+    var GC = zC(42320),
+      vC = zC(42328);
+    const pC = 16,
+      nC = 40;
+    let MC = null;
 
-    function MU(UU) {
-      const pU = VU({
-        canvas: UU,
+    function NC(CC) {
+      const FC = tC({
+        canvas: CC,
         x: 0,
-        width: UU.width
-      }, AU);
-      if (null === pU || !(0, DU.b)(pU.pixels)) return null;
-      const aU = new Uint8Array(pU.cols * pU.rows);
-      for (let EU = 0; EU < aU.length; EU++) aU[EU] = 0 !== pU.pixels[4 * EU + 3] ? 1 : 0;
+        width: CC.width
+      }, nC);
+      if (null === FC || !(0, vC.d)(FC.pixels)) return null;
+      const zC = new Uint8Array(FC.cols * FC.rows);
+      for (let IC = 0; IC < zC.length; IC++) zC[IC] = 0 !== FC.pixels[4 * IC + 3] ? 1 : 0;
       return {
-        cols: pU.cols,
-        rows: pU.rows,
-        drawn: aU
+        cols: FC.cols,
+        rows: FC.rows,
+        drawn: zC
       }
     }
 
-    function KU(UU) {
-      const pU = VU((0, hU.c)(UU), vU);
-      return null !== pU && (0, DU.b)(pU.pixels)
+    function iC(CC) {
+      const FC = tC((0, GC.e)(CC), pC);
+      return null !== FC && (0, vC.d)(FC.pixels)
     }
 
-    function VU(UU, pU) {
+    function tC(CC, FC) {
       let {
-        canvas: aU,
-        x: EU,
-        width: cU
-      } = UU;
-      if (0 === cU || 0 === aU.height) return null;
-      if (nU ??= document.createElement("canvas").getContext("2d", {
+        canvas: zC,
+        x: IC,
+        width: wC
+      } = CC;
+      if (0 === wC || 0 === zC.height) return null;
+      if (MC ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === nU) return null;
-      const XU = nU.canvas;
-      XU.height = Math.min(aU.height, pU), XU.width = Math.max(1, Math.round(cU * XU.height / aU.height));
-      const dU = nU;
-      return dU.imageSmoothingQuality = "high", dU.drawImage(aU, EU, 0, cU, aU.height, 0, 0, XU.width, XU.height), {
-        cols: XU.width,
-        rows: XU.height,
-        pixels: dU.getImageData(0, 0, XU.width, XU.height).data
+        }), null === MC) return null;
+      const cC = MC.canvas;
+      cC.height = Math.min(zC.height, FC), cC.width = Math.max(1, Math.round(wC * cC.height / zC.height));
+      const gC = MC;
+      return gC.imageSmoothingQuality = "high", gC.drawImage(zC, IC, 0, wC, zC.height, 0, 0, cC.width, cC.height), {
+        cols: cC.width,
+        rows: cC.height,
+        pixels: gC.getImageData(0, 0, cC.width, cC.height).data
       }
     }
-    var bU = aU(789),
-      CU = aU(5509);
-    const rU = 30,
-      TU = 1e4;
+    var JC = zC(830),
+      fC = zC(5500);
+    const UC = 30,
+      SC = 1e4;
 
-    function fU(UU, pU, aU) {
-      for (const dU of bU.o) {
-        var EU;
-        UU.setCosmetic(dU, null !== (EU = pU.cosmetics[dU]) && void 0 !== EU ? EU : (0, CU.b)(dU))
+    function PC(CC, FC, zC) {
+      for (const gC of JC.r) {
+        var IC;
+        CC.setCosmetic(gC, null !== (IC = FC.cosmetics[gC]) && void 0 !== IC ? IC : (0, fC.c)(gC))
       }
-      const cU = Promise.all(bU.o.map((pU => UU.untilDrawn(pU)))).then((() => {
-          var pU;
-          return null === (pU = UU.untilShown) || void 0 === pU ? void 0 : pU.call(UU)
+      const wC = Promise.all(JC.r.map((FC => CC.untilDrawn(FC)))).then((() => {
+          var FC;
+          return null === (FC = CC.untilShown) || void 0 === FC ? void 0 : FC.call(CC)
         })).then((() => !0)),
-        XU = new Promise((UU => {
+        cC = new Promise((CC => {
           setTimeout((() => {
-            aU((() => {
-              UU(!1)
+            zC((() => {
+              CC(!1)
             }))
-          }), TU)
+          }), SC)
         }));
-      return Promise.race([cU, XU])
+      return Promise.race([wC, cC])
     }
-    var WU = aU(42580),
-      qU = aU(42715);
-    const lU = !1,
-      RU = (FU = {
-        joinedAt: XU.E,
-        playable: XU.F
+    var WC = zC(42341),
+      VC = zC(42471);
+    const aC = !1,
+      HC = (RC = {
+        joinedAt: cC.E,
+        playable: cC.F
       }, {
         minGapMs: () => {
-          const UU = FU.joinedAt();
-          return null !== UU && PU() - UU >= 1500 && !FU.playable() ? 1e3 : 250
+          const CC = RC.joinedAt();
+          return null !== CC && OC() - CC >= 1500 && !RC.playable() ? 1e3 : 250
         },
-        now: PU = () => performance.now()
+        now: OC = () => performance.now()
       });
-    var FU, PU;
-    const IU = dU.d * sU.c / sU.b;
+    var RC, OC;
+    const bC = gC.c * kC.e / kC.d;
 
-    function ZU(UU, pU, aU, sU) {
-      const DU = cU.g.openCharacter(UU, "player");
-      let vU = !1,
-        AU = !1,
-        nU = null,
-        VU = {
-          alpha: EU.b.player.yaw,
-          beta: EU.b.player.pitch
+    function xC(CC, FC, zC, kC) {
+      const vC = wC.h.openCharacter(CC, "player");
+      let pC = !1,
+        nC = !1,
+        MC = null,
+        tC = {
+          alpha: IC.c.player.yaw,
+          beta: IC.c.player.pitch
         };
-      const bU = (UU, pU) => {
-        VU = (0, HU.i)(VU, UU, pU), DU.setOrbit({
-          yaw: VU.alpha,
-          pitch: VU.beta
+      const JC = (CC, FC) => {
+        tC = (0, yC.j)(tC, CC, FC), vC.setOrbit({
+          yaw: tC.alpha,
+          pitch: tC.beta
         })
       };
-      let CU = null,
-        TU = null,
-        WU = !1;
-      const qU = UU => pU => {
-          const aU = () => {
-            (0, XU.c)((() => {
-              const EU = DU.lastShown();
-              vU || !WU || "whole" === EU || UU && "capped" === EU ? pU() : aU()
+      let fC = null,
+        SC = null,
+        WC = !1;
+      const VC = CC => FC => {
+          const zC = () => {
+            (0, cC.e)((() => {
+              const IC = vC.lastShown();
+              pC || !WC || "whole" === IC || CC && "capped" === IC ? FC() : zC()
             }))
           };
-          aU()
+          zC()
         },
-        lU = async () => {
-          const UU = DU.dev.canvas(),
-            pU = await (EU = () => UU.isConnected && KU(UU), cU = qU(!0), XU = () => !vU && DU.isReady(), dU = RU, new Promise((UU => {
-              let pU = Number.NEGATIVE_INFINITY;
-              const aU = () => {
-                cU((() => {
+        aC = async () => {
+          const CC = vC.dev.canvas(),
+            FC = await (IC = () => CC.isConnected && iC(CC), wC = VC(!0), cC = () => !pC && vC.isReady(), gC = HC, new Promise((CC => {
+              let FC = Number.NEGATIVE_INFINITY;
+              const zC = () => {
+                wC((() => {
                   try {
-                    if (!XU()) return void UU(!1);
-                    const cU = dU.now(),
-                      HU = "function" === typeof dU.minGapMs ? dU.minGapMs() : dU.minGapMs;
-                    if (cU - pU >= HU && (pU = cU, EU())) return void UU(!0);
-                    aU()
-                  } catch (cU) {
-                    console.warn("[loading-character] couldn't read a figure's frame", cU), UU(!1)
+                    if (!cC()) return void CC(!1);
+                    const wC = gC.now(),
+                      yC = "function" === typeof gC.minGapMs ? gC.minGapMs() : gC.minGapMs;
+                    if (wC - FC >= yC && (FC = wC, IC())) return void CC(!0);
+                    zC()
+                  } catch (wC) {
+                    console.warn("[loading-character] couldn't read a figure's frame", wC), CC(!1)
                   }
                 }))
               };
-              aU()
+              zC()
             })));
-          var EU, cU, XU, dU;
-          return !pU || vU || AU || (AU = !0, aU(!0)), pU
+          var IC, wC, cC, gC;
+          return !FC || pC || nC || (nC = !0, zC(!0)), FC
         };
-      return DU.ready.then((() => !vU && fU(DU, pU, XU.c))).then((async UU => {
-        if (!vU && DU.isReady() && (WU = UU, await lU() && UU)) return (0, hU.e)(DU.dev.canvas(), (() => !vU && DU.isReady()), sU, rU, qU(!1))
-      })).catch((UU => {
-        console.warn("[loading-character] a figure couldn't draw", UU)
+      return vC.ready.then((() => !pC && PC(vC, FC, cC.e))).then((async CC => {
+        if (!pC && vC.isReady() && (WC = CC, await aC() && CC)) return (0, GC.h)(vC.dev.canvas(), (() => !pC && vC.isReady()), kC, UC, VC(!1))
+      })).catch((CC => {
+        console.warn("[loading-character] a figure couldn't draw", CC)
       })), {
-        resize: (UU, pU) => {
-          const EU = (0, dU.g)(UU, pU, window.devicePixelRatio, void 0, IU),
-            cU = null !== nU && (nU[0] !== EU[0] || nU[1] !== EU[1]);
-          nU = EU, DU.resize(UU, pU, IU), cU && AU && (AU = !1, aU(!1), lU())
+        resize: (CC, FC) => {
+          const IC = (0, gC.f)(CC, FC, window.devicePixelRatio, void 0, bC),
+            wC = null !== MC && (MC[0] !== IC[0] || MC[1] !== IC[1]);
+          MC = IC, vC.resize(CC, FC, bC), wC && nC && (nC = !1, zC(!1), aC())
         },
-        turn: (UU, pU) => {
-          !vU && DU.isReady() && bU(UU, pU)
+        turn: (CC, FC) => {
+          !pC && vC.isReady() && JC(CC, FC)
         },
         readHitMask: () => {
-          var UU;
-          null === (UU = TU) || void 0 === UU || UU();
-          const pU = UU => {
-            TU = (0, XU.c)((() => {
-              TU = null;
-              const aU = DU.dev.canvas(),
-                EU = !vU && DU.isReady() && aU.isConnected ? MU(aU) : null;
-              null !== EU ? CU = EU : UU > 1 && !vU && pU(UU - 1)
+          var CC;
+          null === (CC = SC) || void 0 === CC || CC();
+          const FC = CC => {
+            SC = (0, cC.e)((() => {
+              SC = null;
+              const zC = vC.dev.canvas(),
+                IC = !pC && vC.isReady() && zC.isConnected ? NC(zC) : null;
+              null !== IC ? fC = IC : CC > 1 && !pC && FC(CC - 1)
             }))
           };
-          pU(rU)
+          FC(UC)
         },
-        hitMask: () => CU,
+        hitMask: () => fC,
         close: () => {
-          var UU;
-          vU = !0, null === (UU = TU) || void 0 === UU || UU(), DU.close()
+          var CC;
+          pC = !0, null === (CC = SC) || void 0 === CC || CC(), vC.close()
         }
       }
     }
   },
-  42557: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => EU,
-      e: () => cU,
-      g: () => dU
+  42316: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => IC,
+      d: () => wC,
+      f: () => gC
     });
-    const EU = 4e5,
-      cU = 16e5,
-      XU = 2;
+    const IC = 4e5,
+      wC = 16e5,
+      cC = 2;
 
-    function dU(UU, pU, aU) {
-      let [cU, dU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, pU], HU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : EU, sU = Math.min(Number.isFinite(aU) && aU > 0 ? aU : 1, XU);
-      const hU = Math.max(0, cU, UU) * Math.max(0, dU, pU) * sU * sU;
-      return hU > HU && (sU *= Math.sqrt(HU / hU)), [Math.max(1, Math.floor(Math.max(0, UU) * sU)), Math.max(1, Math.floor(Math.max(0, pU) * sU))]
+    function gC(CC, FC, zC) {
+      let [wC, gC] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [CC, FC], yC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : IC, kC = Math.min(Number.isFinite(zC) && zC > 0 ? zC : 1, cC);
+      const GC = Math.max(0, wC, CC) * Math.max(0, gC, FC) * kC * kC;
+      return GC > yC && (kC *= Math.sqrt(yC / GC)), [Math.max(1, Math.floor(Math.max(0, CC) * kC)), Math.max(1, Math.floor(Math.max(0, FC) * kC))]
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

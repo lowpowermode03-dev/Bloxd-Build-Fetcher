@@ -1,196 +1,196 @@
 export const id = 159;
 export const ids = [159];
 export const modules = {
-  11311: (UU, pU, aU) => {
-    function EU(UU) {
-      return EU = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(UU) {
-        return typeof UU
-      } : function(UU) {
-        return UU && "function" == typeof Symbol && UU.constructor === Symbol && UU !== Symbol.prototype ? "symbol" : typeof UU
-      }, EU(UU)
+  11435: (CC, FC, zC) => {
+    function IC(CC) {
+      return IC = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
+        return typeof CC
+      } : function(CC) {
+        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
+      }, IC(CC)
     }
-    Object.defineProperty(pU, "__esModule", {
+    Object.defineProperty(FC, "__esModule", {
       value: !0
-    }), pU.default = void 0;
-    var cU = vU(aU(1423)),
-      XU = function(UU, pU) {
-        if (!pU && UU && UU.__esModule) return UU;
-        if (null === UU || "object" !== EU(UU) && "function" !== typeof UU) return {
-          default: UU
+    }), FC.default = void 0;
+    var wC = pC(zC(1420)),
+      cC = function(CC, FC) {
+        if (!FC && CC && CC.__esModule) return CC;
+        if (null === CC || "object" !== IC(CC) && "function" !== typeof CC) return {
+          default: CC
         };
-        var aU = DU(pU);
-        if (aU && aU.has(UU)) return aU.get(UU);
-        var cU = {},
-          XU = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var dU in UU)
-          if ("default" !== dU && Object.prototype.hasOwnProperty.call(UU, dU)) {
-            var HU = XU ? Object.getOwnPropertyDescriptor(UU, dU) : null;
-            HU && (HU.get || HU.set) ? Object.defineProperty(cU, dU, HU) : cU[dU] = UU[dU]
-          } cU.default = UU, aU && aU.set(UU, cU);
-        return cU
-      }(aU(76)),
-      dU = vU(aU(8846)),
-      HU = vU(aU(11315)),
-      sU = aU(11319),
-      hU = aU(1455);
+        var zC = vC(FC);
+        if (zC && zC.has(CC)) return zC.get(CC);
+        var wC = {},
+          cC = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var gC in CC)
+          if ("default" !== gC && Object.prototype.hasOwnProperty.call(CC, gC)) {
+            var yC = cC ? Object.getOwnPropertyDescriptor(CC, gC) : null;
+            yC && (yC.get || yC.set) ? Object.defineProperty(wC, gC, yC) : wC[gC] = CC[gC]
+          } wC.default = CC, zC && zC.set(CC, wC);
+        return wC
+      }(zC(81)),
+      gC = pC(zC(8902)),
+      yC = pC(zC(11444)),
+      kC = zC(11449),
+      GC = zC(1449);
 
-    function DU(UU) {
+    function vC(CC) {
       if ("function" !== typeof WeakMap) return null;
-      var pU = new WeakMap,
-        aU = new WeakMap;
-      return (DU = function(UU) {
-        return UU ? aU : pU
-      })(UU)
+      var FC = new WeakMap,
+        zC = new WeakMap;
+      return (vC = function(CC) {
+        return CC ? zC : FC
+      })(CC)
     }
 
-    function vU(UU) {
-      return UU && UU.__esModule ? UU : {
-        default: UU
+    function pC(CC) {
+      return CC && CC.__esModule ? CC : {
+        default: CC
       }
     }
 
-    function AU(UU, pU) {
-      var aU = "undefined" !== typeof Symbol && UU[Symbol.iterator] || UU["@@iterator"];
-      if (!aU) {
-        if (Array.isArray(UU) || (aU = nU(UU)) || pU && UU && "number" === typeof UU.length) {
-          aU && (UU = aU);
-          var EU = 0,
-            cU = function() {};
+    function nC(CC, FC) {
+      var zC = "undefined" !== typeof Symbol && CC[Symbol.iterator] || CC["@@iterator"];
+      if (!zC) {
+        if (Array.isArray(CC) || (zC = MC(CC)) || FC && CC && "number" === typeof CC.length) {
+          zC && (CC = zC);
+          var IC = 0,
+            wC = function() {};
           return {
-            s: cU,
+            s: wC,
             n: function() {
-              return EU >= UU.length ? {
+              return IC >= CC.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: UU[EU++]
+                value: CC[IC++]
               }
             },
-            e: function(UU) {
-              throw UU
+            e: function(CC) {
+              throw CC
             },
-            f: cU
+            f: wC
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var XU, dU = !0,
-        HU = !1;
+      var cC, gC = !0,
+        yC = !1;
       return {
         s: function() {
-          aU = aU.call(UU)
+          zC = zC.call(CC)
         },
         n: function() {
-          var UU = aU.next();
-          return dU = UU.done, UU
+          var CC = zC.next();
+          return gC = CC.done, CC
         },
-        e: function(UU) {
-          HU = !0, XU = UU
+        e: function(CC) {
+          yC = !0, cC = CC
         },
         f: function() {
           try {
-            dU || null == aU.return || aU.return()
+            gC || null == zC.return || zC.return()
           } finally {
-            if (HU) throw XU
+            if (yC) throw cC
           }
         }
       }
     }
 
-    function nU(UU, pU) {
-      if (UU) {
-        if ("string" === typeof UU) return MU(UU, pU);
-        var aU = Object.prototype.toString.call(UU).slice(8, -1);
-        return "Object" === aU && UU.constructor && (aU = UU.constructor.name), "Map" === aU || "Set" === aU ? Array.from(UU) : "Arguments" === aU || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(aU) ? MU(UU, pU) : void 0
+    function MC(CC, FC) {
+      if (CC) {
+        if ("string" === typeof CC) return NC(CC, FC);
+        var zC = Object.prototype.toString.call(CC).slice(8, -1);
+        return "Object" === zC && CC.constructor && (zC = CC.constructor.name), "Map" === zC || "Set" === zC ? Array.from(CC) : "Arguments" === zC || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(zC) ? NC(CC, FC) : void 0
       }
     }
 
-    function MU(UU, pU) {
-      (null == pU || pU > UU.length) && (pU = UU.length);
-      for (var aU = 0, EU = new Array(pU); aU < pU; aU++) EU[aU] = UU[aU];
-      return EU
+    function NC(CC, FC) {
+      (null == FC || FC > CC.length) && (FC = CC.length);
+      for (var zC = 0, IC = new Array(FC); zC < FC; zC++) IC[zC] = CC[zC];
+      return IC
     }
 
-    function KU(UU, pU) {
-      if (!(UU instanceof pU)) throw new TypeError("Cannot call a class as a function")
+    function iC(CC, FC) {
+      if (!(CC instanceof FC)) throw new TypeError("Cannot call a class as a function")
     }
 
-    function VU(UU, pU) {
-      for (var aU = 0; aU < pU.length; aU++) {
-        var EU = pU[aU];
-        EU.enumerable = EU.enumerable || !1, EU.configurable = !0, "value" in EU && (EU.writable = !0), Object.defineProperty(UU, EU.key, EU)
+    function tC(CC, FC) {
+      for (var zC = 0; zC < FC.length; zC++) {
+        var IC = FC[zC];
+        IC.enumerable = IC.enumerable || !1, IC.configurable = !0, "value" in IC && (IC.writable = !0), Object.defineProperty(CC, IC.key, IC)
       }
     }
 
-    function bU(UU, pU) {
-      if ("function" !== typeof pU && null !== pU) throw new TypeError("Super expression must either be null or a function");
-      Object.defineProperty(UU, "prototype", {
-        value: Object.create(pU && pU.prototype, {
+    function JC(CC, FC) {
+      if ("function" !== typeof FC && null !== FC) throw new TypeError("Super expression must either be null or a function");
+      Object.defineProperty(CC, "prototype", {
+        value: Object.create(FC && FC.prototype, {
           constructor: {
-            value: UU,
+            value: CC,
             writable: !0,
             configurable: !0
           }
         }),
         writable: !1
-      }), pU && CU(UU, pU)
+      }), FC && fC(CC, FC)
     }
 
-    function CU(UU, pU) {
-      return CU = Object.setPrototypeOf || function(UU, pU) {
-        return UU.__proto__ = pU, UU
-      }, CU(UU, pU)
+    function fC(CC, FC) {
+      return fC = Object.setPrototypeOf || function(CC, FC) {
+        return CC.__proto__ = FC, CC
+      }, fC(CC, FC)
     }
 
-    function rU(UU) {
-      var pU = WU();
+    function UC(CC) {
+      var FC = WC();
       return function() {
-        var aU, EU = qU(UU);
-        if (pU) {
-          var cU = qU(this).constructor;
-          aU = Reflect.construct(EU, arguments, cU)
-        } else aU = EU.apply(this, arguments);
-        return TU(this, aU)
+        var zC, IC = VC(CC);
+        if (FC) {
+          var wC = VC(this).constructor;
+          zC = Reflect.construct(IC, arguments, wC)
+        } else zC = IC.apply(this, arguments);
+        return SC(this, zC)
       }
     }
 
-    function TU(UU, pU) {
-      if (pU && ("object" === EU(pU) || "function" === typeof pU)) return pU;
-      if (void 0 !== pU) throw new TypeError("Derived constructors may only return object or undefined");
-      return fU(UU)
+    function SC(CC, FC) {
+      if (FC && ("object" === IC(FC) || "function" === typeof FC)) return FC;
+      if (void 0 !== FC) throw new TypeError("Derived constructors may only return object or undefined");
+      return PC(CC)
     }
 
-    function fU(UU) {
-      if (void 0 === UU) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return UU
+    function PC(CC) {
+      if (void 0 === CC) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return CC
     }
 
-    function WU() {
+    function WC() {
       if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
       if (Reflect.construct.sham) return !1;
       if ("function" === typeof Proxy) return !0;
       try {
         return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-      } catch (UU) {
+      } catch (CC) {
         return !1
       }
     }
 
-    function qU(UU) {
-      return qU = Object.setPrototypeOf ? Object.getPrototypeOf : function(UU) {
-        return UU.__proto__ || Object.getPrototypeOf(UU)
-      }, qU(UU)
+    function VC(CC) {
+      return VC = Object.setPrototypeOf ? Object.getPrototypeOf : function(CC) {
+        return CC.__proto__ || Object.getPrototypeOf(CC)
+      }, VC(CC)
     }
 
-    function lU(UU, pU, aU) {
-      return pU in UU ? Object.defineProperty(UU, pU, {
-        value: aU,
+    function aC(CC, FC, zC) {
+      return FC in CC ? Object.defineProperty(CC, FC, {
+        value: zC,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : UU[pU] = aU, UU
+      }) : CC[FC] = zC, CC
     }
-    var RU = {
+    var HC = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -206,244 +206,244 @@ export const modules = {
           }
         }
       },
-      FU = function(UU) {
-        bU(dU, UU);
-        var pU, aU, EU, XU = rU(dU);
+      RC = function(CC) {
+        JC(gC, CC);
+        var FC, zC, IC, cC = UC(gC);
 
-        function dU(UU, pU) {
-          var aU;
-          return KU(this, dU), lU(fU(aU = XU.call(this, UU, pU)), "handleFormat", (function(UU) {
-            var pU = aU.props.format;
-            return pU ? pU(UU) : UU
-          })), lU(fU(aU), "handleUpdate", (function() {
-            if (aU.slider) {
-              var UU = aU.props.orientation,
-                pU = (0, sU.capitalize)(RU.orientation[UU].dimension),
-                EU = aU.slider["offset".concat(pU)],
-                cU = aU.handle["offset".concat(pU)];
-              aU.setState({
-                limit: EU - cU,
-                grab: cU / 2
+        function gC(CC, FC) {
+          var zC;
+          return iC(this, gC), aC(PC(zC = cC.call(this, CC, FC)), "handleFormat", (function(CC) {
+            var FC = zC.props.format;
+            return FC ? FC(CC) : CC
+          })), aC(PC(zC), "handleUpdate", (function() {
+            if (zC.slider) {
+              var CC = zC.props.orientation,
+                FC = (0, kC.capitalize)(HC.orientation[CC].dimension),
+                IC = zC.slider["offset".concat(FC)],
+                wC = zC.handle["offset".concat(FC)];
+              zC.setState({
+                limit: IC - wC,
+                grab: wC / 2
               })
             }
-          })), lU(fU(aU), "handleStart", (function(UU) {
-            var pU = aU.props.onChangeStart;
-            document.addEventListener("mousemove", aU.handleDrag), document.addEventListener("mouseup", aU.handleEnd), aU.setState({
+          })), aC(PC(zC), "handleStart", (function(CC) {
+            var FC = zC.props.onChangeStart;
+            document.addEventListener("mousemove", zC.handleDrag), document.addEventListener("mouseup", zC.handleEnd), zC.setState({
               active: !0
             }, (function() {
-              pU && pU(UU)
+              FC && FC(CC)
             }))
-          })), lU(fU(aU), "handleDrag", (function(UU) {
-            UU.stopPropagation();
-            var pU = aU.props.onChange,
-              EU = UU.target,
-              cU = EU.className,
-              XU = EU.classList,
-              dU = EU.dataset;
-            if (pU && "rangeslider__labels" !== cU) {
-              var HU = aU.position(UU);
-              XU && XU.contains("rangeslider__label-item") && dU.value && (HU = parseFloat(dU.value)), pU && pU(HU, UU)
+          })), aC(PC(zC), "handleDrag", (function(CC) {
+            CC.stopPropagation();
+            var FC = zC.props.onChange,
+              IC = CC.target,
+              wC = IC.className,
+              cC = IC.classList,
+              gC = IC.dataset;
+            if (FC && "rangeslider__labels" !== wC) {
+              var yC = zC.position(CC);
+              cC && cC.contains("rangeslider__label-item") && gC.value && (yC = parseFloat(gC.value)), FC && FC(yC, CC)
             }
-          })), lU(fU(aU), "handleEnd", (function(UU) {
-            var pU = aU.props.onChangeComplete;
-            aU.setState({
+          })), aC(PC(zC), "handleEnd", (function(CC) {
+            var FC = zC.props.onChangeComplete;
+            zC.setState({
               active: !1
             }, (function() {
-              pU && pU(UU)
-            })), document.removeEventListener("mousemove", aU.handleDrag), document.removeEventListener("mouseup", aU.handleEnd)
-          })), lU(fU(aU), "handleKeyDown", (function(UU) {
-            UU.preventDefault();
-            var pU, EU = UU.keyCode,
-              cU = aU.props,
-              XU = cU.value,
-              dU = cU.min,
-              HU = cU.max,
-              sU = cU.step,
-              hU = cU.onChange;
-            switch (EU) {
+              FC && FC(CC)
+            })), document.removeEventListener("mousemove", zC.handleDrag), document.removeEventListener("mouseup", zC.handleEnd)
+          })), aC(PC(zC), "handleKeyDown", (function(CC) {
+            CC.preventDefault();
+            var FC, IC = CC.keyCode,
+              wC = zC.props,
+              cC = wC.value,
+              gC = wC.min,
+              yC = wC.max,
+              kC = wC.step,
+              GC = wC.onChange;
+            switch (IC) {
               case 38:
               case 39:
-                pU = XU + sU > HU ? HU : XU + sU, hU && hU(pU, UU);
+                FC = cC + kC > yC ? yC : cC + kC, GC && GC(FC, CC);
                 break;
               case 37:
               case 40:
-                pU = XU - sU < dU ? dU : XU - sU, hU && hU(pU, UU)
+                FC = cC - kC < gC ? gC : cC - kC, GC && GC(FC, CC)
             }
-          })), lU(fU(aU), "getPositionFromValue", (function(UU) {
-            var pU = aU.state.limit,
-              EU = aU.props,
-              cU = EU.min,
-              XU = (UU - cU) / (EU.max - cU);
-            return Math.round(XU * pU)
-          })), lU(fU(aU), "getValueFromPosition", (function(UU) {
-            var pU = aU.state.limit,
-              EU = aU.props,
-              cU = EU.orientation,
-              XU = EU.min,
-              dU = EU.max,
-              HU = EU.step,
-              hU = (0, sU.clamp)(UU, 0, pU) / (pU || 1),
-              DU = HU * Math.round(hU * (dU - XU) / HU),
-              vU = "horizontal" === cU ? DU + XU : dU - DU;
-            return (0, sU.clamp)(vU, XU, dU)
-          })), lU(fU(aU), "position", (function(UU) {
-            var pU = aU.state.grab,
-              EU = aU.props,
-              cU = EU.orientation,
-              XU = EU.reverse,
-              dU = aU.slider,
-              HU = RU.orientation[cU].coordinate,
-              hU = XU ? RU.orientation[cU].reverseDirection : RU.orientation[cU].direction,
-              DU = "client".concat((0, sU.capitalize)(HU)),
-              vU = UU.touches ? UU.touches[0][DU] : UU[DU],
-              AU = dU.getBoundingClientRect()[hU],
-              nU = XU ? AU - vU - pU : vU - AU - pU;
-            return aU.getValueFromPosition(nU)
-          })), lU(fU(aU), "coordinates", (function(UU) {
-            var pU = aU.state,
-              EU = pU.limit,
-              cU = pU.grab,
-              XU = aU.props.orientation,
-              dU = aU.getValueFromPosition(UU),
-              HU = aU.getPositionFromValue(dU),
-              sU = "horizontal" === XU ? HU + cU : HU;
+          })), aC(PC(zC), "getPositionFromValue", (function(CC) {
+            var FC = zC.state.limit,
+              IC = zC.props,
+              wC = IC.min,
+              cC = (CC - wC) / (IC.max - wC);
+            return Math.round(cC * FC)
+          })), aC(PC(zC), "getValueFromPosition", (function(CC) {
+            var FC = zC.state.limit,
+              IC = zC.props,
+              wC = IC.orientation,
+              cC = IC.min,
+              gC = IC.max,
+              yC = IC.step,
+              GC = (0, kC.clamp)(CC, 0, FC) / (FC || 1),
+              vC = yC * Math.round(GC * (gC - cC) / yC),
+              pC = "horizontal" === wC ? vC + cC : gC - vC;
+            return (0, kC.clamp)(pC, cC, gC)
+          })), aC(PC(zC), "position", (function(CC) {
+            var FC = zC.state.grab,
+              IC = zC.props,
+              wC = IC.orientation,
+              cC = IC.reverse,
+              gC = zC.slider,
+              yC = HC.orientation[wC].coordinate,
+              GC = cC ? HC.orientation[wC].reverseDirection : HC.orientation[wC].direction,
+              vC = "client".concat((0, kC.capitalize)(yC)),
+              pC = CC.touches ? CC.touches[0][vC] : CC[vC],
+              nC = gC.getBoundingClientRect()[GC],
+              MC = cC ? nC - pC - FC : pC - nC - FC;
+            return zC.getValueFromPosition(MC)
+          })), aC(PC(zC), "coordinates", (function(CC) {
+            var FC = zC.state,
+              IC = FC.limit,
+              wC = FC.grab,
+              cC = zC.props.orientation,
+              gC = zC.getValueFromPosition(CC),
+              yC = zC.getPositionFromValue(gC),
+              kC = "horizontal" === cC ? yC + wC : yC;
             return {
-              fill: "horizontal" === XU ? sU : EU - sU,
-              handle: sU,
-              label: sU
+              fill: "horizontal" === cC ? kC : IC - kC,
+              handle: kC,
+              label: kC
             }
-          })), lU(fU(aU), "renderLabels", (function(UU) {
-            return (0, hU.jsx)("ul", {
-              ref: function(UU) {
-                aU.labels = UU
+          })), aC(PC(zC), "renderLabels", (function(CC) {
+            return (0, GC.jsx)("ul", {
+              ref: function(CC) {
+                zC.labels = CC
               },
-              className: (0, cU.default)("rangeslider__labels"),
-              children: UU
+              className: (0, wC.default)("rangeslider__labels"),
+              children: CC
             })
-          })), aU.state = {
+          })), zC.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, aU
+          }, zC
         }
-        return pU = dU, (aU = [{
+        return FC = gC, (zC = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new HU.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new yC.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var UU = this,
-              pU = this.props,
-              aU = pU.value,
-              EU = pU.orientation,
-              XU = pU.className,
-              dU = pU.tooltip,
-              HU = pU.reverse,
-              sU = pU.labels,
-              DU = pU.min,
-              vU = pU.max,
-              nU = pU.handleLabel,
-              MU = this.state.active,
-              KU = RU.orientation[EU].dimension,
-              VU = HU ? RU.orientation[EU].reverseDirection : RU.orientation[EU].direction,
-              bU = this.getPositionFromValue(aU),
-              CU = this.coordinates(bU),
-              rU = lU({}, KU, "".concat(CU.fill, "px")),
-              TU = lU({}, VU, "".concat(CU.handle, "px")),
-              fU = dU && MU,
-              WU = [],
-              qU = Object.keys(sU);
-            if (qU.length > 0) {
-              var FU, PU = AU(qU = qU.sort((function(UU, pU) {
-                return HU ? UU - pU : pU - UU
+            var CC = this,
+              FC = this.props,
+              zC = FC.value,
+              IC = FC.orientation,
+              cC = FC.className,
+              gC = FC.tooltip,
+              yC = FC.reverse,
+              kC = FC.labels,
+              vC = FC.min,
+              pC = FC.max,
+              MC = FC.handleLabel,
+              NC = this.state.active,
+              iC = HC.orientation[IC].dimension,
+              tC = yC ? HC.orientation[IC].reverseDirection : HC.orientation[IC].direction,
+              JC = this.getPositionFromValue(zC),
+              fC = this.coordinates(JC),
+              UC = aC({}, iC, "".concat(fC.fill, "px")),
+              SC = aC({}, tC, "".concat(fC.handle, "px")),
+              PC = gC && NC,
+              WC = [],
+              VC = Object.keys(kC);
+            if (VC.length > 0) {
+              var RC, OC = nC(VC = VC.sort((function(CC, FC) {
+                return yC ? CC - FC : FC - CC
               })));
               try {
-                for (PU.s(); !(FU = PU.n()).done;) {
-                  var IU = FU.value,
-                    ZU = this.getPositionFromValue(IU),
-                    xU = this.coordinates(ZU),
-                    zU = lU({}, VU, "".concat(xU.label, "px"));
-                  WU.push((0, hU.jsx)("li", {
-                    className: (0, cU.default)("rangeslider__label-item"),
-                    "data-value": IU,
+                for (OC.s(); !(RC = OC.n()).done;) {
+                  var bC = RC.value,
+                    xC = this.getPositionFromValue(bC),
+                    ZC = this.coordinates(xC),
+                    EC = aC({}, tC, "".concat(ZC.label, "px"));
+                  WC.push((0, GC.jsx)("li", {
+                    className: (0, wC.default)("rangeslider__label-item"),
+                    "data-value": bC,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: zU,
-                    children: this.props.labels[IU]
-                  }, IU))
+                    style: EC,
+                    children: this.props.labels[bC]
+                  }, bC))
                 }
-              } catch (BU) {
-                PU.e(BU)
+              } catch (QC) {
+                OC.e(QC)
               } finally {
-                PU.f()
+                OC.f()
               }
             }
-            return (0, hU.jsxs)("div", {
-              ref: function(pU) {
-                UU.slider = pU
+            return (0, GC.jsxs)("div", {
+              ref: function(FC) {
+                CC.slider = FC
               },
-              className: (0, cU.default)("rangeslider", "rangeslider-".concat(EU), {
-                "rangeslider-reverse": HU
-              }, XU),
+              className: (0, wC.default)("rangeslider", "rangeslider-".concat(IC), {
+                "rangeslider-reverse": yC
+              }, cC),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": DU,
-              "aria-valuemax": vU,
-              "aria-valuenow": aU,
-              "aria-orientation": EU,
-              children: [(0, hU.jsx)("div", {
+              "aria-valuemin": vC,
+              "aria-valuemax": pC,
+              "aria-valuenow": zC,
+              "aria-orientation": IC,
+              children: [(0, GC.jsx)("div", {
                 className: "rangeslider__fill",
-                style: rU
-              }), (0, hU.jsxs)("div", {
-                ref: function(pU) {
-                  UU.handle = pU
+                style: UC
+              }), (0, GC.jsxs)("div", {
+                ref: function(FC) {
+                  CC.handle = FC
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: TU,
+                style: SC,
                 tabIndex: 0,
-                children: [fU && (0, hU.jsx)("div", {
-                  ref: function(pU) {
-                    UU.tooltip = pU
+                children: [PC && (0, GC.jsx)("div", {
+                  ref: function(FC) {
+                    CC.tooltip = FC
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, hU.jsx)("span", {
-                    children: this.handleFormat(aU)
+                  children: (0, GC.jsx)("span", {
+                    children: this.handleFormat(zC)
                   })
-                }), (0, hU.jsx)("div", {
+                }), (0, GC.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: nU
+                  children: MC
                 })]
-              }), sU && this.renderLabels(WU)]
+              }), kC && this.renderLabels(WC)]
             })
           }
-        }]) && VU(pU.prototype, aU), EU && VU(pU, EU), Object.defineProperty(pU, "prototype", {
+        }]) && tC(FC.prototype, zC), IC && tC(FC, IC), Object.defineProperty(FC, "prototype", {
           writable: !1
-        }), dU
-      }(XU.Component);
-    lU(FU, "propTypes", {
-      min: dU.default.number,
-      max: dU.default.number,
-      step: dU.default.number,
-      value: dU.default.number,
-      orientation: dU.default.string,
-      tooltip: dU.default.bool,
-      reverse: dU.default.bool,
-      labels: dU.default.object,
-      handleLabel: dU.default.string,
-      format: dU.default.func,
-      onChangeStart: dU.default.func,
-      onChange: dU.default.func,
-      onChangeComplete: dU.default.func
-    }), lU(FU, "defaultProps", {
+        }), gC
+      }(cC.Component);
+    aC(RC, "propTypes", {
+      min: gC.default.number,
+      max: gC.default.number,
+      step: gC.default.number,
+      value: gC.default.number,
+      orientation: gC.default.string,
+      tooltip: gC.default.bool,
+      reverse: gC.default.bool,
+      labels: gC.default.object,
+      handleLabel: gC.default.string,
+      format: gC.default.func,
+      onChangeStart: gC.default.func,
+      onChange: gC.default.func,
+      onChangeComplete: gC.default.func
+    }), aC(RC, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -454,365 +454,365 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var PU = FU;
-    pU.default = PU
+    var OC = RC;
+    FC.default = OC
   },
-  11302: (UU, pU, aU) => {
-    var EU;
-    pU.b = void 0;
-    var cU = ((EU = aU(11311)) && EU.__esModule ? EU : {
-      default: EU
+  11428: (CC, FC, zC) => {
+    var IC;
+    FC.b = void 0;
+    var wC = ((IC = zC(11435)) && IC.__esModule ? IC : {
+      default: IC
     }).default;
-    pU.b = cU
+    FC.b = wC
   },
-  11319: (UU, pU) => {
-    Object.defineProperty(pU, "__esModule", {
+  11449: (CC, FC) => {
+    Object.defineProperty(FC, "__esModule", {
       value: !0
-    }), pU.capitalize = function(UU) {
-      return UU.charAt(0).toUpperCase() + UU.substr(1)
-    }, pU.clamp = function(UU, pU, aU) {
-      return Math.min(Math.max(UU, pU), aU)
+    }), FC.capitalize = function(CC) {
+      return CC.charAt(0).toUpperCase() + CC.substr(1)
+    }, FC.clamp = function(CC, FC, zC) {
+      return Math.min(Math.max(CC, FC), zC)
     }
   },
-  8855: (UU, pU, aU) => {
-    var EU = aU(8862);
+  8909: (CC, FC, zC) => {
+    var IC = zC(8913);
 
-    function cU() {}
+    function wC() {}
 
-    function XU() {}
-    XU.resetWarningCache = cU, UU.exports = function() {
-      function UU(UU, pU, aU, cU, XU, dU) {
-        if (dU !== EU) {
-          var HU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw HU.name = "Invariant Violation", HU
+    function cC() {}
+    cC.resetWarningCache = wC, CC.exports = function() {
+      function CC(CC, FC, zC, wC, cC, gC) {
+        if (gC !== IC) {
+          var yC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw yC.name = "Invariant Violation", yC
         }
       }
 
-      function pU() {
-        return UU
+      function FC() {
+        return CC
       }
-      UU.isRequired = UU;
-      var aU = {
-        array: UU,
-        bigint: UU,
-        bool: UU,
-        func: UU,
-        number: UU,
-        object: UU,
-        string: UU,
-        symbol: UU,
-        any: UU,
-        arrayOf: pU,
-        element: UU,
-        elementType: UU,
-        instanceOf: pU,
-        node: UU,
-        objectOf: pU,
-        oneOf: pU,
-        oneOfType: pU,
-        shape: pU,
-        exact: pU,
-        checkPropTypes: XU,
-        resetWarningCache: cU
+      CC.isRequired = CC;
+      var zC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: FC,
+        element: CC,
+        elementType: CC,
+        instanceOf: FC,
+        node: CC,
+        objectOf: FC,
+        oneOf: FC,
+        oneOfType: FC,
+        shape: FC,
+        exact: FC,
+        checkPropTypes: cC,
+        resetWarningCache: wC
       };
-      return aU.PropTypes = aU, aU
+      return zC.PropTypes = zC, zC
     }
   },
-  8846: (UU, pU, aU) => {
-    UU.exports = aU(8855)()
+  8902: (CC, FC, zC) => {
+    CC.exports = zC(8909)()
   },
-  8862: UU => {
-    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8913: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  11315: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => IU
+  11444: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => bC
     });
-    var EU = function() {
+    var IC = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function UU(UU, pU) {
-          var aU = -1;
-          return UU.some((function(UU, EU) {
-            return UU[0] === pU && (aU = EU, !0)
-          })), aU
+        function CC(CC, FC) {
+          var zC = -1;
+          return CC.some((function(CC, IC) {
+            return CC[0] === FC && (zC = IC, !0)
+          })), zC
         }
         return function() {
-          function pU() {
+          function FC() {
             this.__entries__ = []
           }
-          return Object.defineProperty(pU.prototype, "size", {
+          return Object.defineProperty(FC.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), pU.prototype.get = function(pU) {
-            var aU = UU(this.__entries__, pU),
-              EU = this.__entries__[aU];
-            return EU && EU[1]
-          }, pU.prototype.set = function(pU, aU) {
-            var EU = UU(this.__entries__, pU);
-            ~EU ? this.__entries__[EU][1] = aU : this.__entries__.push([pU, aU])
-          }, pU.prototype.delete = function(pU) {
-            var aU = this.__entries__,
-              EU = UU(aU, pU);
-            ~EU && aU.splice(EU, 1)
-          }, pU.prototype.has = function(pU) {
-            return !!~UU(this.__entries__, pU)
-          }, pU.prototype.clear = function() {
+          }), FC.prototype.get = function(FC) {
+            var zC = CC(this.__entries__, FC),
+              IC = this.__entries__[zC];
+            return IC && IC[1]
+          }, FC.prototype.set = function(FC, zC) {
+            var IC = CC(this.__entries__, FC);
+            ~IC ? this.__entries__[IC][1] = zC : this.__entries__.push([FC, zC])
+          }, FC.prototype.delete = function(FC) {
+            var zC = this.__entries__,
+              IC = CC(zC, FC);
+            ~IC && zC.splice(IC, 1)
+          }, FC.prototype.has = function(FC) {
+            return !!~CC(this.__entries__, FC)
+          }, FC.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, pU.prototype.forEach = function(UU, pU) {
-            void 0 === pU && (pU = null);
-            for (var aU = 0, EU = this.__entries__; aU < EU.length; aU++) {
-              var cU = EU[aU];
-              UU.call(pU, cU[1], cU[0])
+          }, FC.prototype.forEach = function(CC, FC) {
+            void 0 === FC && (FC = null);
+            for (var zC = 0, IC = this.__entries__; zC < IC.length; zC++) {
+              var wC = IC[zC];
+              CC.call(FC, wC[1], wC[0])
             }
-          }, pU
+          }, FC
         }()
       }(),
-      cU = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      XU = "undefined" !== typeof aU.g && aU.g.Math === Math ? aU.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      dU = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(XU) : function(UU) {
+      wC = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      cC = "undefined" !== typeof zC.g && zC.g.Math === Math ? zC.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      gC = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(cC) : function(CC) {
         return setTimeout((function() {
-          return UU(Date.now())
+          return CC(Date.now())
         }), 1e3 / 60)
       };
 
-    function HU(UU, pU) {
-      var aU = !1,
-        EU = !1,
-        cU = 0;
+    function yC(CC, FC) {
+      var zC = !1,
+        IC = !1,
+        wC = 0;
 
-      function XU() {
-        aU && (aU = !1, UU()), EU && sU()
+      function cC() {
+        zC && (zC = !1, CC()), IC && kC()
       }
 
-      function HU() {
-        dU(XU)
+      function yC() {
+        gC(cC)
       }
 
-      function sU() {
-        var UU = Date.now();
-        if (aU) {
-          if (UU - cU < 2) return;
-          EU = !0
-        } else aU = !0, EU = !1, setTimeout(HU, pU);
-        cU = UU
+      function kC() {
+        var CC = Date.now();
+        if (zC) {
+          if (CC - wC < 2) return;
+          IC = !0
+        } else zC = !0, IC = !1, setTimeout(yC, FC);
+        wC = CC
       }
-      return sU
+      return kC
     }
-    var sU = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      hU = "undefined" !== typeof MutationObserver,
-      DU = function() {
-        function UU() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = HU(this.refresh.bind(this), 20)
+    var kC = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      GC = "undefined" !== typeof MutationObserver,
+      vC = function() {
+        function CC() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = yC(this.refresh.bind(this), 20)
         }
-        return UU.prototype.addObserver = function(UU) {
-          ~this.observers_.indexOf(UU) || this.observers_.push(UU), this.connected_ || this.connect_()
-        }, UU.prototype.removeObserver = function(UU) {
-          var pU = this.observers_,
-            aU = pU.indexOf(UU);
-          ~aU && pU.splice(aU, 1), !pU.length && this.connected_ && this.disconnect_()
-        }, UU.prototype.refresh = function() {
+        return CC.prototype.addObserver = function(CC) {
+          ~this.observers_.indexOf(CC) || this.observers_.push(CC), this.connected_ || this.connect_()
+        }, CC.prototype.removeObserver = function(CC) {
+          var FC = this.observers_,
+            zC = FC.indexOf(CC);
+          ~zC && FC.splice(zC, 1), !FC.length && this.connected_ && this.disconnect_()
+        }, CC.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, UU.prototype.updateObservers_ = function() {
-          var UU = this.observers_.filter((function(UU) {
-            return UU.gatherActive(), UU.hasActive()
+        }, CC.prototype.updateObservers_ = function() {
+          var CC = this.observers_.filter((function(CC) {
+            return CC.gatherActive(), CC.hasActive()
           }));
-          return UU.forEach((function(UU) {
-            return UU.broadcastActive()
-          })), UU.length > 0
-        }, UU.prototype.connect_ = function() {
-          cU && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), hU ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return CC.forEach((function(CC) {
+            return CC.broadcastActive()
+          })), CC.length > 0
+        }, CC.prototype.connect_ = function() {
+          wC && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), GC ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, UU.prototype.disconnect_ = function() {
-          cU && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, UU.prototype.onTransitionEnd_ = function(UU) {
-          var pU = UU.propertyName,
-            aU = void 0 === pU ? "" : pU;
-          sU.some((function(UU) {
-            return !!~aU.indexOf(UU)
+        }, CC.prototype.disconnect_ = function() {
+          wC && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, CC.prototype.onTransitionEnd_ = function(CC) {
+          var FC = CC.propertyName,
+            zC = void 0 === FC ? "" : FC;
+          kC.some((function(CC) {
+            return !!~zC.indexOf(CC)
           })) && this.refresh()
-        }, UU.getInstance = function() {
-          return this.instance_ || (this.instance_ = new UU), this.instance_
-        }, UU.instance_ = null, UU
+        }, CC.getInstance = function() {
+          return this.instance_ || (this.instance_ = new CC), this.instance_
+        }, CC.instance_ = null, CC
       }(),
-      vU = function(UU, pU) {
-        for (var aU = 0, EU = Object.keys(pU); aU < EU.length; aU++) {
-          var cU = EU[aU];
-          Object.defineProperty(UU, cU, {
-            value: pU[cU],
+      pC = function(CC, FC) {
+        for (var zC = 0, IC = Object.keys(FC); zC < IC.length; zC++) {
+          var wC = IC[zC];
+          Object.defineProperty(CC, wC, {
+            value: FC[wC],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return UU
+        return CC
       },
-      AU = function(UU) {
-        return UU && UU.ownerDocument && UU.ownerDocument.defaultView || XU
+      nC = function(CC) {
+        return CC && CC.ownerDocument && CC.ownerDocument.defaultView || cC
       },
-      nU = WU(0, 0, 0, 0);
+      MC = WC(0, 0, 0, 0);
 
-    function MU(UU) {
-      return parseFloat(UU) || 0
+    function NC(CC) {
+      return parseFloat(CC) || 0
     }
 
-    function KU(UU) {
-      for (var pU = [], aU = 1; aU < arguments.length; aU++) pU[aU - 1] = arguments[aU];
-      return pU.reduce((function(pU, aU) {
-        return pU + MU(UU["border-" + aU + "-width"])
+    function iC(CC) {
+      for (var FC = [], zC = 1; zC < arguments.length; zC++) FC[zC - 1] = arguments[zC];
+      return FC.reduce((function(FC, zC) {
+        return FC + NC(CC["border-" + zC + "-width"])
       }), 0)
     }
 
-    function VU(UU) {
-      for (var pU = {}, aU = 0, EU = ["top", "right", "bottom", "left"]; aU < EU.length; aU++) {
-        var cU = EU[aU],
-          XU = UU["padding-" + cU];
-        pU[cU] = MU(XU)
+    function tC(CC) {
+      for (var FC = {}, zC = 0, IC = ["top", "right", "bottom", "left"]; zC < IC.length; zC++) {
+        var wC = IC[zC],
+          cC = CC["padding-" + wC];
+        FC[wC] = NC(cC)
       }
-      return pU
+      return FC
     }
 
-    function bU(UU) {
-      var pU = UU.getBBox();
-      return WU(0, 0, pU.width, pU.height)
+    function JC(CC) {
+      var FC = CC.getBBox();
+      return WC(0, 0, FC.width, FC.height)
     }
 
-    function CU(UU) {
-      var pU = UU.clientWidth,
-        aU = UU.clientHeight;
-      if (!pU && !aU) return nU;
-      var EU = AU(UU).getComputedStyle(UU),
-        cU = VU(EU),
-        XU = cU.left + cU.right,
-        dU = cU.top + cU.bottom,
-        HU = MU(EU.width),
-        sU = MU(EU.height);
-      if ("border-box" === EU.boxSizing && (Math.round(HU + XU) !== pU && (HU -= KU(EU, "left", "right") + XU), Math.round(sU + dU) !== aU && (sU -= KU(EU, "top", "bottom") + dU)), !TU(UU)) {
-        var hU = Math.round(HU + XU) - pU,
-          DU = Math.round(sU + dU) - aU;
-        1 !== Math.abs(hU) && (HU -= hU), 1 !== Math.abs(DU) && (sU -= DU)
+    function fC(CC) {
+      var FC = CC.clientWidth,
+        zC = CC.clientHeight;
+      if (!FC && !zC) return MC;
+      var IC = nC(CC).getComputedStyle(CC),
+        wC = tC(IC),
+        cC = wC.left + wC.right,
+        gC = wC.top + wC.bottom,
+        yC = NC(IC.width),
+        kC = NC(IC.height);
+      if ("border-box" === IC.boxSizing && (Math.round(yC + cC) !== FC && (yC -= iC(IC, "left", "right") + cC), Math.round(kC + gC) !== zC && (kC -= iC(IC, "top", "bottom") + gC)), !SC(CC)) {
+        var GC = Math.round(yC + cC) - FC,
+          vC = Math.round(kC + gC) - zC;
+        1 !== Math.abs(GC) && (yC -= GC), 1 !== Math.abs(vC) && (kC -= vC)
       }
-      return WU(cU.left, cU.top, HU, sU)
+      return WC(wC.left, wC.top, yC, kC)
     }
-    var rU = "undefined" !== typeof SVGGraphicsElement ? function(UU) {
-      return UU instanceof AU(UU).SVGGraphicsElement
-    } : function(UU) {
-      return UU instanceof AU(UU).SVGElement && "function" === typeof UU.getBBox
+    var UC = "undefined" !== typeof SVGGraphicsElement ? function(CC) {
+      return CC instanceof nC(CC).SVGGraphicsElement
+    } : function(CC) {
+      return CC instanceof nC(CC).SVGElement && "function" === typeof CC.getBBox
     };
 
-    function TU(UU) {
-      return UU === AU(UU).document.documentElement
+    function SC(CC) {
+      return CC === nC(CC).document.documentElement
     }
 
-    function fU(UU) {
-      var pU = UU.x,
-        aU = UU.y,
-        EU = UU.width,
-        cU = UU.height,
-        XU = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-        dU = Object.create(XU.prototype);
-      return vU(dU, {
-        x: pU,
-        y: aU,
-        width: EU,
-        height: cU,
-        top: aU,
-        right: pU + EU,
-        bottom: cU + aU,
-        left: pU
-      }), dU
+    function PC(CC) {
+      var FC = CC.x,
+        zC = CC.y,
+        IC = CC.width,
+        wC = CC.height,
+        cC = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+        gC = Object.create(cC.prototype);
+      return pC(gC, {
+        x: FC,
+        y: zC,
+        width: IC,
+        height: wC,
+        top: zC,
+        right: FC + IC,
+        bottom: wC + zC,
+        left: FC
+      }), gC
     }
 
-    function WU(UU, pU, aU, EU) {
+    function WC(CC, FC, zC, IC) {
       return {
-        x: UU,
-        y: pU,
-        width: aU,
-        height: EU
+        x: CC,
+        y: FC,
+        width: zC,
+        height: IC
       }
     }
-    var qU = function() {
-        function UU(UU) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = WU(0, 0, 0, 0), this.target = UU
+    var VC = function() {
+        function CC(CC) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = WC(0, 0, 0, 0), this.target = CC
         }
-        return UU.prototype.isActive = function() {
-          var UU, pU = (UU = this.target, cU ? rU(UU) ? bU(UU) : CU(UU) : nU);
-          return this.contentRect_ = pU, pU.width !== this.broadcastWidth || pU.height !== this.broadcastHeight
-        }, UU.prototype.broadcastRect = function() {
-          var UU = this.contentRect_;
-          return this.broadcastWidth = UU.width, this.broadcastHeight = UU.height, UU
-        }, UU
+        return CC.prototype.isActive = function() {
+          var CC, FC = (CC = this.target, wC ? UC(CC) ? JC(CC) : fC(CC) : MC);
+          return this.contentRect_ = FC, FC.width !== this.broadcastWidth || FC.height !== this.broadcastHeight
+        }, CC.prototype.broadcastRect = function() {
+          var CC = this.contentRect_;
+          return this.broadcastWidth = CC.width, this.broadcastHeight = CC.height, CC
+        }, CC
       }(),
-      lU = function(UU, pU) {
-        var aU = fU(pU);
-        vU(this, {
-          target: UU,
-          contentRect: aU
+      aC = function(CC, FC) {
+        var zC = PC(FC);
+        pC(this, {
+          target: CC,
+          contentRect: zC
         })
       },
-      RU = function() {
-        function UU(UU, pU, aU) {
-          if (this.activeObservations_ = [], this.observations_ = new EU, "function" !== typeof UU) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = UU, this.controller_ = pU, this.callbackCtx_ = aU
+      HC = function() {
+        function CC(CC, FC, zC) {
+          if (this.activeObservations_ = [], this.observations_ = new IC, "function" !== typeof CC) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = CC, this.controller_ = FC, this.callbackCtx_ = zC
         }
-        return UU.prototype.observe = function(UU) {
+        return CC.prototype.observe = function(CC) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(UU instanceof AU(UU).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var pU = this.observations_;
-            pU.has(UU) || (pU.set(UU, new qU(UU)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(CC instanceof nC(CC).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var FC = this.observations_;
+            FC.has(CC) || (FC.set(CC, new VC(CC)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, UU.prototype.unobserve = function(UU) {
+        }, CC.prototype.unobserve = function(CC) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(UU instanceof AU(UU).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var pU = this.observations_;
-            pU.has(UU) && (pU.delete(UU), pU.size || this.controller_.removeObserver(this))
+            if (!(CC instanceof nC(CC).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var FC = this.observations_;
+            FC.has(CC) && (FC.delete(CC), FC.size || this.controller_.removeObserver(this))
           }
-        }, UU.prototype.disconnect = function() {
+        }, CC.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, UU.prototype.gatherActive = function() {
-          var UU = this;
-          this.clearActive(), this.observations_.forEach((function(pU) {
-            pU.isActive() && UU.activeObservations_.push(pU)
+        }, CC.prototype.gatherActive = function() {
+          var CC = this;
+          this.clearActive(), this.observations_.forEach((function(FC) {
+            FC.isActive() && CC.activeObservations_.push(FC)
           }))
-        }, UU.prototype.broadcastActive = function() {
+        }, CC.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var UU = this.callbackCtx_,
-              pU = this.activeObservations_.map((function(UU) {
-                return new lU(UU.target, UU.broadcastRect())
+            var CC = this.callbackCtx_,
+              FC = this.activeObservations_.map((function(CC) {
+                return new aC(CC.target, CC.broadcastRect())
               }));
-            this.callback_.call(UU, pU, UU), this.clearActive()
+            this.callback_.call(CC, FC, CC), this.clearActive()
           }
-        }, UU.prototype.clearActive = function() {
+        }, CC.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, UU.prototype.hasActive = function() {
+        }, CC.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, UU
+        }, CC
       }(),
-      FU = "undefined" !== typeof WeakMap ? new WeakMap : new EU,
-      PU = function UU(pU) {
-        if (!(this instanceof UU)) throw new TypeError("Cannot call a class as a function.");
+      RC = "undefined" !== typeof WeakMap ? new WeakMap : new IC,
+      OC = function CC(FC) {
+        if (!(this instanceof CC)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var aU = DU.getInstance(),
-          EU = new RU(pU, aU, this);
-        FU.set(this, EU)
+        var zC = vC.getInstance(),
+          IC = new HC(FC, zC, this);
+        RC.set(this, IC)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(UU) {
-      PU.prototype[UU] = function() {
-        var pU;
-        return (pU = FU.get(this))[UU].apply(pU, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(CC) {
+      OC.prototype[CC] = function() {
+        var FC;
+        return (FC = RC.get(this))[CC].apply(FC, arguments)
       }
     }));
-    const IU = "undefined" !== typeof XU.ResizeObserver ? XU.ResizeObserver : PU
+    const bC = "undefined" !== typeof cC.ResizeObserver ? cC.ResizeObserver : OC
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,45 +1,45 @@
 export const id = 193;
 export const ids = [193];
 export const modules = {
-  55269: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => XU,
-      h: () => cU
+  54916: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => cC,
+      d: () => wC
     });
-    const EU = 4;
+    const IC = 4;
 
-    function cU(UU, pU, aU) {
-      const cU = UU.length + aU.length;
-      let XU;
+    function wC(CC, FC, zC) {
+      const wC = CC.length + zC.length;
+      let cC;
       try {
-        XU = new Uint8Array(cU + EU + pU.length)
-      } catch (dU) {
-        return console.warn("No memory for a replay file's section, saved without it", dU), UU
+        cC = new Uint8Array(wC + IC + FC.length)
+      } catch (gC) {
+        return console.warn("No memory for a replay file's section, saved without it", gC), CC
       }
-      return XU.set(UU), XU.set(aU, UU.length), new DataView(XU.buffer).setUint32(cU, aU.length, !0), XU.set(pU, cU + EU), XU
+      return cC.set(CC), cC.set(zC, CC.length), new DataView(cC.buffer).setUint32(wC, zC.length, !0), cC.set(FC, wC + IC), cC
     }
 
-    function XU(UU, pU) {
-      const aU = UU.length - pU.length - EU;
-      if (!(aU >= 0 && pU.every(((pU, cU) => UU[aU + EU + cU] === pU)))) return null;
-      const cU = aU - new DataView(UU.buffer, UU.byteOffset, UU.length).getUint32(aU, !0);
-      return cU < 0 ? null : {
-        before: UU.subarray(0, cU),
-        payload: UU.subarray(cU, aU)
+    function cC(CC, FC) {
+      const zC = CC.length - FC.length - IC;
+      if (!(zC >= 0 && FC.every(((FC, wC) => CC[zC + IC + wC] === FC)))) return null;
+      const wC = zC - new DataView(CC.buffer, CC.byteOffset, CC.length).getUint32(zC, !0);
+      return wC < 0 ? null : {
+        before: CC.subarray(0, wC),
+        payload: CC.subarray(wC, zC)
       }
     }
   },
-  11029: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU,
-      e: () => hU,
-      g: () => DU,
-      k: () => sU
+  11124: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => gC,
+      f: () => GC,
+      h: () => vC,
+      l: () => kC
     });
-    var EU = aU(31);
-    const cU = 1500,
-      XU = 1e3,
-      dU = {
+    var IC = zC(37);
+    const wC = 1500,
+      cC = 1e3,
+      gC = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -148,284 +148,284 @@ export const modules = {
           type: "Error"
         }
       },
-      HU = new Set(Object.values(dU).filter((UU => "Error" === UU.type)).map((UU => UU.text)));
+      yC = new Set(Object.values(gC).filter((CC => "Error" === CC.type)).map((CC => CC.text)));
 
-    function sU(UU) {
-      return UU instanceof Error && HU.has(UU.message) ? UU.message : void 0
+    function kC(CC) {
+      return CC instanceof Error && yC.has(CC.message) ? CC.message : void 0
     }
 
-    function hU(UU) {
-      EU.n.Ov("hideBottomMessage", UU.text)
+    function GC(CC) {
+      IC.k.sp("hideBottomMessage", CC.text)
     }
 
-    function DU(UU) {
-      var pU;
-      const aU = null !== (pU = UU.timeoutMs) && void 0 !== pU ? pU : "Error" === UU.type ? cU : XU;
-      EU.n.Ov("showBottomMessage", {
-        message: UU.text,
-        timeoutLength: aU,
-        type: UU.type
+    function vC(CC) {
+      var FC;
+      const zC = null !== (FC = CC.timeoutMs) && void 0 !== FC ? FC : "Error" === CC.type ? wC : cC;
+      IC.k.sp("showBottomMessage", {
+        message: CC.text,
+        timeoutLength: zC,
+        type: CC.type
       })
     }
   },
-  55260: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => MU,
-      e: () => TU,
-      f: () => lU,
-      j: () => fU
+  54907: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => NC,
+      e: () => SC,
+      i: () => aC,
+      l: () => PC
     });
-    var EU = aU(467),
-      cU = aU(428),
-      XU = aU(469),
-      dU = aU(28),
-      HU = aU(2728),
-      sU = aU(1609),
-      hU = aU(1628),
-      DU = aU(1639),
-      vU = aU(55269),
-      AU = aU(55274);
-    const nU = (new TextEncoder).encode("BLXCHATS"),
-      MU = 1e4,
-      KU = 100,
-      VU = 1e3,
-      bU = 8388608,
-      CU = /^[\w \-']{1,60}$/;
+    var IC = zC(481),
+      wC = zC(450),
+      cC = zC(489),
+      gC = zC(29),
+      yC = zC(2722),
+      kC = zC(1598),
+      GC = zC(1623),
+      vC = zC(1628),
+      pC = zC(54916),
+      nC = zC(54921);
+    const MC = (new TextEncoder).encode("BLXCHATS"),
+      NC = 1e4,
+      iC = 100,
+      tC = 1e3,
+      JC = 8388608,
+      fC = /^[\w \-']{1,60}$/;
 
-    function rU(UU, pU) {
-      if ("object" !== typeof UU || null === UU) return "string" === typeof UU ? [{
-        str: UU
+    function UC(CC, FC) {
+      if ("object" !== typeof CC || null === CC) return "string" === typeof CC ? [{
+        str: CC
       }] : [];
-      const aU = "style" in UU ? (0, EU.zc)(UU.style) : void 0,
-        XU = void 0 === aU ? {} : {
+      const zC = "style" in CC ? (0, IC.xc)(CC.style) : void 0,
+        cC = void 0 === zC ? {} : {
           style: {
-            color: aU
+            color: zC
           }
         };
-      if ("icon" in UU) return [{
-        icon: UU.icon,
-        ...XU
+      if ("icon" in CC) return [{
+        icon: CC.icon,
+        ...cC
       }];
-      if ((0, EU.Wb)(UU)) {
-        const aU = dU.e.get("isTouchScreen"),
-          EU = (0, HU.u)(UU.action, aU);
-        if (null !== EU) return rU({
-          str: EU,
-          style: UU.style
-        }, pU);
-        const cU = (0, HU.t)(UU.action);
-        return aU || null === cU ? [] : [{
-          str: `[${(0,HU.q)(cU)}]`,
-          ...XU
+      if ((0, IC.Ib)(CC)) {
+        const zC = gC.b.get("isTouchScreen"),
+          IC = (0, yC.t)(CC.action, zC);
+        if (null !== IC) return UC({
+          str: IC,
+          style: CC.style
+        }, FC);
+        const wC = (0, yC.p)(CC.action);
+        return zC || null === wC ? [] : [{
+          str: `[${(0,yC.n)(wC)}]`,
+          ...cC
         }]
       }
-      const vU = "str" in UU ? UU.str : UU;
-      if ("string" === typeof vU) return [{
-        str: vU,
-        ...XU
+      const pC = "str" in CC ? CC.str : CC;
+      if ("string" === typeof pC) return [{
+        str: pC,
+        ...cC
       }];
-      if ("object" !== typeof vU || null === vU) return [];
-      if ("entityName" in vU) {
-        var AU;
-        return [...("entityName" in UU && null !== (AU = UU.ranks) && void 0 !== AU ? AU : []).flatMap((UU => {
+      if ("object" !== typeof pC || null === pC) return [];
+      if ("entityName" in pC) {
+        var nC;
+        return [...("entityName" in CC && null !== (nC = CC.ranks) && void 0 !== nC ? nC : []).flatMap((CC => {
           const {
-            visible: aU,
-            icon: EU,
-            mainRGB: XU
-          } = cU.f[UU];
-          return aU ? rU({
-            icon: EU,
+            visible: zC,
+            icon: IC,
+            mainRGB: cC
+          } = wC.k[CC];
+          return zC ? UC({
+            icon: IC,
             style: {
-              color: XU
+              color: cC
             }
-          }, pU) : []
+          }, FC) : []
         })), {
-          str: (0, DU.d)(vU.entityName, pU),
-          ...XU
+          str: (0, vC.f)(pC.entityName, FC),
+          ...cC
         }]
       }
-      if ("translationKey" in vU) {
-        const UU = hU.f.get().getCurrentLanguageCode();
-        return (0, sU.E)(UU, vU.translationKey, (0, DU.g)(vU.params, pU)).map((UU => "string" === typeof UU ? {
-          str: UU,
-          ...XU
+      if ("translationKey" in pC) {
+        const CC = GC.e.get().getCurrentLanguageCode();
+        return (0, kC.v)(CC, pC.translationKey, (0, vC.j)(pC.params, FC)).map((CC => "string" === typeof CC ? {
+          str: CC,
+          ...cC
         } : {
-          icon: UU.icon
+          icon: CC.icon
         }))
       }
       return []
     }
 
-    function TU(UU, pU) {
-      return UU.flatMap((UU => rU(UU, pU))).flatMap((UU => "icon" in UU ? [UU] : "" === UU.str ? [] : [{
-        ...UU,
-        str: UU.str.slice(0, VU)
-      }])).slice(-KU)
+    function SC(CC, FC) {
+      return CC.flatMap((CC => UC(CC, FC))).flatMap((CC => "icon" in CC ? [CC] : "" === CC.str ? [] : [{
+        ...CC,
+        str: CC.str.slice(0, tC)
+      }])).slice(-iC)
     }
 
-    function fU(UU, pU, aU) {
-      const EU = pU.slice(-MU);
-      if (0 === EU.length) return UU;
-      const cU = (new TextEncoder).encode(JSON.stringify(EU.map((UU => {
+    function PC(CC, FC, zC) {
+      const IC = FC.slice(-NC);
+      if (0 === IC.length) return CC;
+      const wC = (new TextEncoder).encode(JSON.stringify(IC.map((CC => {
         let {
-          rA: pU,
-          segments: EU,
-          fromPlayer: cU
-        } = UU;
-        return cU ? [aU - pU, EU] : [aU - pU, EU, 0]
+          tn: FC,
+          segments: IC,
+          fromPlayer: wC
+        } = CC;
+        return wC ? [zC - FC, IC] : [zC - FC, IC, 0]
       }))));
-      return cU.length > bU ? fU(UU, EU.slice(Math.ceil(EU.length / 2)), aU) : (0, vU.h)(UU, nU, cU)
+      return wC.length > JC ? PC(CC, IC.slice(Math.ceil(IC.length / 2)), zC) : (0, pC.d)(CC, MC, wC)
     }
 
-    function WU(UU) {
+    function WC(CC) {
       const {
-        str: pU,
-        icon: aU,
-        style: EU
-      } = null !== UU && void 0 !== UU ? UU : {}, cU = null === EU || void 0 === EU ? void 0 : EU.color, dU = (0, XU.b)(cU) ? {
+        str: FC,
+        icon: zC,
+        style: IC
+      } = null !== CC && void 0 !== CC ? CC : {}, wC = null === IC || void 0 === IC ? void 0 : IC.color, gC = (0, cC.d)(wC) ? {
         style: {
-          color: cU
+          color: wC
         }
       } : {};
-      return "string" === typeof pU ? "" === pU ? null : {
-        str: pU.slice(0, VU),
-        ...dU
-      } : "string" === typeof aU && CU.test(aU) ? {
-        icon: aU,
-        ...dU
+      return "string" === typeof FC ? "" === FC ? null : {
+        str: FC.slice(0, tC),
+        ...gC
+      } : "string" === typeof zC && fC.test(zC) ? {
+        icon: zC,
+        ...gC
       } : null
     }
 
-    function qU(UU) {
+    function VC(CC) {
       try {
-        const pU = JSON.parse((new TextDecoder).decode(UU));
-        return Array.isArray(pU) ? pU.slice(-MU) : []
+        const FC = JSON.parse((new TextDecoder).decode(CC));
+        return Array.isArray(FC) ? FC.slice(-NC) : []
       } catch {
         return []
       }
     }
 
-    function lU(UU, pU) {
-      var aU;
-      const EU = null === (aU = (0, vU.e)((0, AU.l)(UU), nU)) || void 0 === aU ? void 0 : aU.payload;
-      if (void 0 === EU || EU.length > bU) return [];
-      const cU = [];
-      for (const XU of qU(EU)) {
-        if (!Array.isArray(XU) || !Number.isSafeInteger(XU[0]) || !Array.isArray(XU[1])) continue;
-        const UU = pU - XU[0],
-          aU = XU[1].slice(-KU).flatMap((UU => {
-            var pU;
-            return null !== (pU = WU(UU)) && void 0 !== pU ? pU : []
+    function aC(CC, FC) {
+      var zC;
+      const IC = null === (zC = (0, pC.b)((0, nC.j)(CC), MC)) || void 0 === zC ? void 0 : zC.payload;
+      if (void 0 === IC || IC.length > JC) return [];
+      const wC = [];
+      for (const cC of VC(IC)) {
+        if (!Array.isArray(cC) || !Number.isSafeInteger(cC[0]) || !Array.isArray(cC[1])) continue;
+        const CC = FC - cC[0],
+          zC = cC[1].slice(-iC).flatMap((CC => {
+            var FC;
+            return null !== (FC = WC(CC)) && void 0 !== FC ? FC : []
           }));
-        UU >= 0 && UU <= pU && aU.length > 0 && cU.push({
-          rA: UU,
-          segments: aU,
-          fromPlayer: 0 !== XU[2]
+        CC >= 0 && CC <= FC && zC.length > 0 && wC.push({
+          tn: CC,
+          segments: zC,
+          fromPlayer: 0 !== cC[2]
         })
       }
-      return cU.sort(((UU, pU) => UU.rA - pU.rA))
+      return wC.sort(((CC, FC) => CC.tn - FC.tn))
     }
   },
-  11048: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => vU,
-      g: () => HU,
-      i: () => hU
+  11150: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => pC,
+      g: () => yC,
+      k: () => GC
     });
-    var EU = aU(11034);
-    const cU = (new TextEncoder).encode("BLXFOLLO"),
-      XU = "w",
-      dU = "m";
+    var IC = zC(11126);
+    const wC = (new TextEncoder).encode("BLXFOLLO"),
+      cC = "w",
+      gC = "m";
 
-    function HU(UU, pU) {
-      if (null === pU || !EU.c.test(pU.Uc)) return UU;
-      const aU = (new TextEncoder).encode(`${pU.whole?XU:dU}${pU.Uc}`),
-        HU = new Uint8Array(UU.length + aU.length + 1 + cU.length);
-      return HU.set(UU), HU.set(aU, UU.length), HU[UU.length + aU.length] = aU.length, HU.set(cU, UU.length + aU.length + 1), HU
+    function yC(CC, FC) {
+      if (null === FC || !IC.d.test(FC.Fw)) return CC;
+      const zC = (new TextEncoder).encode(`${FC.whole?cC:gC}${FC.Fw}`),
+        yC = new Uint8Array(CC.length + zC.length + 1 + wC.length);
+      return yC.set(CC), yC.set(zC, CC.length), yC[CC.length + zC.length] = zC.length, yC.set(wC, CC.length + zC.length + 1), yC
     }
 
-    function sU(UU) {
-      const pU = UU.length - cU.length - 1,
-        aU = cU.every(((aU, EU) => UU[pU + 1 + EU] === aU));
-      return pU < 0 || !aU || UU[pU] > pU ? -1 : pU
+    function kC(CC) {
+      const FC = CC.length - wC.length - 1,
+        zC = wC.every(((zC, IC) => CC[FC + 1 + IC] === zC));
+      return FC < 0 || !zC || CC[FC] > FC ? -1 : FC
     }
 
-    function hU(UU) {
-      const pU = sU(UU);
-      return pU < 0 ? UU : UU.subarray(0, pU - UU[pU])
+    function GC(CC) {
+      const FC = kC(CC);
+      return FC < 0 ? CC : CC.subarray(0, FC - CC[FC])
     }
 
-    function DU(UU) {
-      const pU = sU(UU);
-      if (pU < 0) return null;
-      const aU = (new TextDecoder).decode(UU.subarray(pU - UU[pU], pU)),
-        cU = aU.slice(1);
-      return (aU[0] === XU || aU[0] === dU) && EU.c.test(cU) ? {
-        Uc: cU,
-        whole: aU[0] === XU
+    function vC(CC) {
+      const FC = kC(CC);
+      if (FC < 0) return null;
+      const zC = (new TextDecoder).decode(CC.subarray(FC - CC[FC], FC)),
+        wC = zC.slice(1);
+      return (zC[0] === cC || zC[0] === gC) && IC.d.test(wC) ? {
+        Fw: wC,
+        whole: zC[0] === cC
       } : null
     }
 
-    function vU(UU, pU) {
-      var aU;
-      const EU = null !== (aU = pU.followEntityId) && void 0 !== aU ? aU : null;
-      return null !== EU ? {
-        Uc: EU,
-        whole: !0 === pU.fromStart
-      } : void 0 === pU.matchKey ? DU(UU) : null
+    function pC(CC, FC) {
+      var zC;
+      const IC = null !== (zC = FC.followEntityId) && void 0 !== zC ? zC : null;
+      return null !== IC ? {
+        Fw: IC,
+        whole: !0 === FC.fromStart
+      } : void 0 === FC.matchKey ? vC(CC) : null
     }
   },
-  55274: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU,
-      f: () => rU,
-      j: () => bU,
-      l: () => CU
+  54921: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      f: () => UC,
+      i: () => JC,
+      j: () => fC
     });
-    var EU = aU(55269),
-      cU = aU(11048);
-    const XU = (new TextEncoder).encode("BLXMARKS"),
-      dU = 8,
-      HU = 5e4,
-      sU = 0,
-      hU = 1,
-      DU = 2,
-      vU = 3,
-      AU = 65535,
-      nU = 2 * Math.PI;
+    var IC = zC(54916),
+      wC = zC(11150);
+    const cC = (new TextEncoder).encode("BLXMARKS"),
+      gC = 8,
+      yC = 5e4,
+      kC = 0,
+      GC = 1,
+      vC = 2,
+      pC = 3,
+      nC = 65535,
+      MC = 2 * Math.PI;
 
-    function MU(UU) {
-      return Math.round(2.54 * Math.min(100, Math.max(0, UU)))
+    function NC(CC) {
+      return Math.round(2.54 * Math.min(100, Math.max(0, CC)))
     }
 
-    function KU(UU) {
-      if ("hit" === UU.type) {
+    function iC(CC) {
+      if ("hit" === CC.type) {
         const {
-          screenPos: pU
-        } = UU;
-        return [UU.dU ? hU : sU, null === pU ? AU : MU(pU.x) | MU(pU.y) << 8]
+          screenPos: FC
+        } = CC;
+        return [CC.gC ? GC : kC, null === FC ? nC : NC(FC.x) | NC(FC.y) << 8]
       }
       const {
-        direction: pU
-      } = UU;
-      return null !== pU && Number.isFinite(pU) ? [DU, Math.round((pU % nU + nU) % nU * (65535 / nU))] : [vU, 0]
+        direction: FC
+      } = CC;
+      return null !== FC && Number.isFinite(FC) ? [vC, Math.round((FC % MC + MC) % MC * (65535 / MC))] : [pC, 0]
     }
 
-    function VU(UU, pU) {
-      switch (UU) {
-        case sU:
-        case hU:
+    function tC(CC, FC) {
+      switch (CC) {
+        case kC:
+        case GC:
           return {
-            type: "hit", dU: UU === hU, screenPos: pU === AU ? null : {
-              x: (255 & pU) / 2.54,
-              y: (pU >> 8) / 2.54
+            type: "hit", gC: CC === GC, screenPos: FC === nC ? null : {
+              x: (255 & FC) / 2.54,
+              y: (FC >> 8) / 2.54
             }
           };
-        case DU:
+        case vC:
           return {
-            type: "damage", direction: pU * (nU / 65535)
+            type: "damage", direction: FC * (MC / 65535)
           };
-        case vU:
+        case pC:
           return {
             type: "damage", direction: null
           };
@@ -434,146 +434,146 @@ export const modules = {
       }
     }
 
-    function bU(UU, pU, aU) {
-      const cU = pU.slice(-HU);
-      if (0 === cU.length) return UU;
-      const sU = new Uint8Array(cU.length * dU),
-        hU = new DataView(sU.buffer);
-      return cU.forEach(((UU, pU) => {
+    function JC(CC, FC, zC) {
+      const wC = FC.slice(-yC);
+      if (0 === wC.length) return CC;
+      const kC = new Uint8Array(wC.length * gC),
+        GC = new DataView(kC.buffer);
+      return wC.forEach(((CC, FC) => {
         let {
-          rA: EU,
-          mark: cU
-        } = UU;
-        const [XU, HU] = KU(cU);
-        hU.setUint32(pU * dU, aU - EU, !0), hU.setUint8(pU * dU + 4, XU), hU.setUint16(pU * dU + 6, HU, !0)
-      })), (0, EU.h)(UU, XU, sU)
+          tn: IC,
+          mark: wC
+        } = CC;
+        const [cC, yC] = iC(wC);
+        GC.setUint32(FC * gC, zC - IC, !0), GC.setUint8(FC * gC + 4, cC), GC.setUint16(FC * gC + 6, yC, !0)
+      })), (0, IC.d)(CC, cC, kC)
     }
 
-    function CU(UU) {
-      var pU, aU;
-      const dU = (0, cU.i)(UU);
-      return null !== (pU = null === (aU = (0, EU.e)(dU, XU)) || void 0 === aU ? void 0 : aU.before) && void 0 !== pU ? pU : dU
+    function fC(CC) {
+      var FC, zC;
+      const gC = (0, wC.k)(CC);
+      return null !== (FC = null === (zC = (0, IC.b)(gC, cC)) || void 0 === zC ? void 0 : zC.before) && void 0 !== FC ? FC : gC
     }
 
-    function rU(UU, pU) {
-      var aU;
-      const sU = null === (aU = (0, EU.e)((0, cU.i)(UU), XU)) || void 0 === aU ? void 0 : aU.payload;
-      if (void 0 === sU || sU.length % dU !== 0 || sU.length > HU * dU) return [];
-      const hU = new DataView(sU.buffer, sU.byteOffset, sU.length),
-        DU = [];
-      for (let EU = 0; EU < sU.length; EU += dU) {
-        const UU = pU - hU.getUint32(EU, !0),
-          aU = VU(hU.getUint8(EU + 4), hU.getUint16(EU + 6, !0));
-        UU >= 0 && null !== aU && DU.push({
-          rA: UU,
-          mark: aU
+    function UC(CC, FC) {
+      var zC;
+      const kC = null === (zC = (0, IC.b)((0, wC.k)(CC), cC)) || void 0 === zC ? void 0 : zC.payload;
+      if (void 0 === kC || kC.length % gC !== 0 || kC.length > yC * gC) return [];
+      const GC = new DataView(kC.buffer, kC.byteOffset, kC.length),
+        vC = [];
+      for (let IC = 0; IC < kC.length; IC += gC) {
+        const CC = FC - GC.getUint32(IC, !0),
+          zC = tC(GC.getUint8(IC + 4), GC.getUint16(IC + 6, !0));
+        CC >= 0 && null !== zC && vC.push({
+          tn: CC,
+          mark: zC
         })
       }
-      return DU.sort(((UU, pU) => UU.rA - pU.rA))
+      return vC.sort(((CC, FC) => CC.tn - FC.tn))
     }
   },
-  55255: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => EU,
-      g: () => cU
+  54900: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC,
+      c: () => wC
     });
-    const EU = ["recording", "freecam", "keyframe"];
+    const IC = ["recording", "freecam", "keyframe"];
 
-    function cU() {
-      const UU = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(UU[1]) << 32n | BigInt(UU[0])
+    function wC() {
+      const CC = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(CC[1]) << 32n | BigInt(CC[0])
     }
   },
-  40236: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => hU,
-      c: () => DU,
-      f: () => dU
+  39923: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => GC,
+      i: () => vC,
+      k: () => gC
     });
-    var EU = aU(106),
-      cU = aU(840),
-      XU = aU(6844);
+    var IC = zC(119),
+      wC = zC(884),
+      cC = zC(6839);
 
-    function dU(UU, pU, aU) {
-      if ("webgpu" === UU) return aU ? ((0, EU.seedGpuVendor)(aU), {
-        vendor: aU,
+    function gC(CC, FC, zC) {
+      if ("webgpu" === CC) return zC ? ((0, IC.seedGpuVendor)(zC), {
+        vendor: zC,
         renderer: ""
       }) : null;
       try {
-        const aU = vU(UU, pU);
-        "webgl" === UU && aU && (0, cU.B)(aU);
-        const dU = null === aU || void 0 === aU ? void 0 : aU.getExtension("WEBGL_debug_renderer_info");
-        if (aU && dU) {
-          const UU = String(aU.getParameter(dU.UNMASKED_VENDOR_WEBGL)),
-            pU = String(aU.getParameter(dU.UNMASKED_RENDERER_WEBGL));
-          return (0, EU.seedGpuVendor)(UU), (0, cU.G)(UU, pU), (0, XU.s)(pU), {
-            vendor: UU,
-            renderer: pU
+        const zC = pC(CC, FC);
+        "webgl" === CC && zC && (0, wC.B)(zC);
+        const gC = null === zC || void 0 === zC ? void 0 : zC.getExtension("WEBGL_debug_renderer_info");
+        if (zC && gC) {
+          const CC = String(zC.getParameter(gC.UNMASKED_VENDOR_WEBGL)),
+            FC = String(zC.getParameter(gC.UNMASKED_RENDERER_WEBGL));
+          return (0, IC.seedGpuVendor)(CC), (0, wC.F)(CC, FC), (0, cC.l)(FC), {
+            vendor: CC,
+            renderer: FC
           }
         }
-        aU && (0, cU.G)(String(aU.getParameter(aU.VENDOR)), String(aU.getParameter(aU.RENDERER)))
+        zC && (0, wC.F)(String(zC.getParameter(zC.VENDOR)), String(zC.getParameter(zC.RENDERER)))
       } catch {}
-      return (0, XU.C)(), null
+      return (0, cC.r)(), null
     }
-    const HU = !0;
-    let sU = !1;
+    const yC = !0;
+    let kC = !1;
 
-    function hU(UU) {
-      const pU = [];
+    function GC(CC) {
+      const FC = [];
       try {
-        const aU = vU("webgl", UU);
-        if (aU) {
-          const UU = aU.getExtension("WEBGL_debug_renderer_info"),
-            EU = [aU.VENDOR, aU.RENDERER, ...UU ? [UU.UNMASKED_VENDOR_WEBGL, UU.UNMASKED_RENDERER_WEBGL] : []];
-          pU.push(...EU.map((UU => String(aU.getParameter(UU)))))
+        const zC = pC("webgl", CC);
+        if (zC) {
+          const CC = zC.getExtension("WEBGL_debug_renderer_info"),
+            IC = [zC.VENDOR, zC.RENDERER, ...CC ? [CC.UNMASKED_VENDOR_WEBGL, CC.UNMASKED_RENDERER_WEBGL] : []];
+          FC.push(...IC.map((CC => String(zC.getParameter(CC)))))
         }
       } catch {}
-      const aU = pU.join(" ");
-      sU = HU && /PowerVR|Imagination/.test(aU) && aU.includes("ANGLE"), sU && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
+      const zC = FC.join(" ");
+      kC = yC && /PowerVR|Imagination/.test(zC) && zC.includes("ANGLE"), kC && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
     }
 
-    function DU() {
-      return sU
+    function vC() {
+      return kC
     }
 
-    function vU(UU, pU) {
-      return "transferControlToOffscreen" in pU ? "webgl" === UU ? pU.getContext("webgl2") : pU.getContext("webgl") : pU.getContext("webgl2")
+    function pC(CC, FC) {
+      return "transferControlToOffscreen" in FC ? "webgl" === CC ? FC.getContext("webgl2") : FC.getContext("webgl") : FC.getContext("webgl2")
     }
   },
-  11034: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => DU,
-      g: () => dU,
-      k: () => cU,
-      o: () => nU
+  11126: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => vC,
+      g: () => gC,
+      j: () => wC,
+      n: () => MC
     });
-    const EU = {
+    const IC = {
       reason: "matchNotKept"
     };
 
-    function cU(UU) {
-      return "object" === typeof UU && null !== UU && UU.reason === EU.reason
+    function wC(CC) {
+      return "object" === typeof CC && null !== CC && CC.reason === IC.reason
     }
-    const XU = "replays/m/",
-      dU = 7776e6,
-      HU = "A-Za-z0-9_",
-      sU = new RegExp(`^${XU.replace(/\//g,"\\/")}\\d{8}\\/[${HU}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const cC = "replays/m/",
+      gC = 7776e6,
+      yC = "A-Za-z0-9_",
+      kC = new RegExp(`^${cC.replace(/\//g,"\\/")}\\d{8}\\/[${yC}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function hU(UU) {
-      return "string" === typeof UU && sU.test(UU)
+    function GC(CC) {
+      return "string" === typeof CC && kC.test(CC)
     }
-    const DU = /^[0-9A-Za-z_-]{1,24}$/;
-    const vU = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${sU.source})|(${vU.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const vC = /^[0-9A-Za-z_-]{1,24}$/;
+    const pC = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${kC.source})|(${pC.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function AU(UU) {
-      return "string" === typeof UU && vU.test(UU)
+    function nC(CC) {
+      return "string" === typeof CC && pC.test(CC)
     }
 
-    function nU(UU) {
-      return hU(UU) || AU(UU)
+    function MC(CC) {
+      return GC(CC) || nC(CC)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

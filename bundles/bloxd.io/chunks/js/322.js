@@ -1,97 +1,97 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  43074: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => AU,
-      d: () => MU,
-      g: () => nU
+  42812: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => nC,
+      h: () => NC,
+      j: () => MC
     });
-    var EU = aU(5324);
+    var IC = zC(5305);
 
-    function cU(UU) {
-      return Number.isInteger(UU) && UU > 0 && UU <= EU.t
+    function wC(CC) {
+      return Number.isInteger(CC) && CC > 0 && CC <= IC.o
     }
 
-    function XU(UU, pU) {
-      return !pU && EU.v.includes(UU.currency) && EU.f.every((pU => {
-        var aU;
-        return cU(null === (aU = UU.byDifficulty) || void 0 === aU ? void 0 : aU[pU])
+    function cC(CC, FC) {
+      return !FC && IC.q.includes(CC.currency) && IC.e.every((FC => {
+        var zC;
+        return wC(null === (zC = CC.byDifficulty) || void 0 === zC ? void 0 : zC[FC])
       }))
     }
 
-    function dU(UU, pU, aU, XU) {
-      const dU = (0, EU.mb)(pU);
-      return void 0 === pU.reward || XU && cU(pU.reward) || dU.push(`reward must be an integer 1-${EU.t}, in a set with a reward`), (0, EU.jb)(UU) || dU.push(`id must match ${EU.i} and not be a prototype key`), pU.progress && (Object.hasOwn(aU, pU.progress.counter) || dU.push(`progress counter "${pU.progress.counter}" is not declared`), (0, EU.kb)(pU.progress.target, EU.F) || dU.push(`progress target must be an integer ${EU.F}-${EU.p}`)), void 0 === pU.xp || Number.isInteger(pU.xp) && pU.xp > 0 && pU.xp <= EU.z || dU.push(`xp must be an integer 1-${EU.z}`), void 0 === pU.category || EU.d.includes(pU.category) || dU.push(`category must be one of ${EU.d.join(", ")}`), void 0 !== pU.addedAt && Number.isNaN(Date.parse(pU.addedAt)) && dU.push("addedAt must be an ISO date"), sU(pU.retiresAt) || dU.push(HU), dU.map((pU => `${UU}: ${pU}`))
+    function gC(CC, FC, zC, cC) {
+      const gC = (0, IC.pb)(FC);
+      return void 0 === FC.reward || cC && wC(FC.reward) || gC.push(`reward must be an integer 1-${IC.o}, in a set with a reward`), (0, IC.ib)(CC) || gC.push(`id must match ${IC.f} and not be a prototype key`), FC.progress && (Object.hasOwn(zC, FC.progress.counter) || gC.push(`progress counter "${FC.progress.counter}" is not declared`), (0, IC.lb)(FC.progress.target, IC.z) || gC.push(`progress target must be an integer ${IC.z}-${IC.k}`)), void 0 === FC.xp || Number.isInteger(FC.xp) && FC.xp > 0 && FC.xp <= IC.r || gC.push(`xp must be an integer 1-${IC.r}`), void 0 === FC.category || IC.d.includes(FC.category) || gC.push(`category must be one of ${IC.d.join(", ")}`), void 0 !== FC.addedAt && Number.isNaN(Date.parse(FC.addedAt)) && gC.push("addedAt must be an ISO date"), kC(FC.retiresAt) || gC.push(yC), gC.map((FC => `${CC}: ${FC}`))
     }
-    const HU = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const yC = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function sU(UU) {
-      return void 0 === UU || /(Z|[+-]\d\d:\d\d)$/.test(UU) && !Number.isNaN(Date.parse(UU))
+    function kC(CC) {
+      return void 0 === CC || /(Z|[+-]\d\d:\d\d)$/.test(CC) && !Number.isNaN(Date.parse(CC))
     }
 
-    function hU(UU, pU) {
-      return void 0 === pU || void 0 !== UU.retiresAt && Date.parse(UU.retiresAt) <= Date.parse(pU) ? UU : {
-        ...UU,
-        retiresAt: pU
+    function GC(CC, FC) {
+      return void 0 === FC || void 0 !== CC.retiresAt && Date.parse(CC.retiresAt) <= Date.parse(FC) ? CC : {
+        ...CC,
+        retiresAt: FC
       }
     }
 
-    function DU(UU) {
-      const pU = [],
-        aU = UU.scope === EU.fb;
-      (0, EU.jb)(UU.scope) || pU.push(`scope must match ${EU.i} and not be a prototype key`), aU !== (UU.games === EU.A) ? pU.push(`games is "${EU.A}" exactly for the ${EU.fb} set`) : 0 === UU.games.length && pU.push("games must list at least one analytics id"), Number.isNaN(Date.parse(UU.launchedAt)) && pU.push("launchedAt must be an ISO date"), sU(UU.retiresAt) || pU.push(HU), void 0 === UU.killsPerVictim || Number.isInteger(UU.killsPerVictim) && UU.killsPerVictim > 0 || pU.push("killsPerVictim must be a positive integer");
+    function vC(CC) {
+      const FC = [],
+        zC = CC.scope === IC.db;
+      (0, IC.ib)(CC.scope) || FC.push(`scope must match ${IC.f} and not be a prototype key`), zC !== (CC.games === IC.t) ? FC.push(`games is "${IC.t}" exactly for the ${IC.db} set`) : 0 === CC.games.length && FC.push("games must list at least one analytics id"), Number.isNaN(Date.parse(CC.launchedAt)) && FC.push("launchedAt must be an ISO date"), kC(CC.retiresAt) || FC.push(yC), void 0 === CC.killsPerVictim || Number.isInteger(CC.killsPerVictim) && CC.killsPerVictim > 0 || FC.push("killsPerVictim must be a positive integer");
       const {
-        seedVersion: cU = null
-      } = UU;
-      null === cU || Number.isInteger(cU) && cU > 0 || pU.push("seedVersion must be a positive integer");
-      for (const XU in UU.counters) {
-        (0, EU.jb)(XU) || pU.push(`counter ${XU} must match ${EU.i} and not be a prototype key`);
+        seedVersion: wC = null
+      } = CC;
+      null === wC || Number.isInteger(wC) && wC > 0 || FC.push("seedVersion must be a positive integer");
+      for (const cC in CC.counters) {
+        (0, IC.ib)(cC) || FC.push(`counter ${cC} must match ${IC.f} and not be a prototype key`);
         const {
-          kind: cU = "sum",
-          mirrorsStat: dU,
-          mirrorsMatch: HU,
-          maxPerMinute: sU,
-          burstMinutes: hU,
-          counts: DU,
-          skipsCreative: vU,
-          showsMaxPerMinute: AU
-        } = UU.counters[XU];
-        vU && !aU && pU.push(`counter ${XU}: only the ${EU.fb} set's counters skip creative (achievementsPlugin)`), "derived" !== cU || aU && EU.D.includes(XU) || pU.push(`counter ${XU}: only the ${EU.fb} set has derived counters, named ${EU.D.join(", ")}`), void 0 === dU || !aU && "derived" !== cU && 0 !== dU.length || pU.push(`counter ${XU}: only a game set's stored counters mirror a stat`), void 0 === HU || !aU && "sum" === cU && "won" === HU === ("matchResults" === DU) || pU.push(`counter ${XU}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === sU ? aU && "sum" === cU : "sum" !== cU || !(Number.isInteger(sU) && sU > 0)) && pU.push(`counter ${XU}: the ${EU.fb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === hU || void 0 !== sU && Number.isInteger(hU) && hU >= 1 || pU.push(`counter ${XU}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), AU && void 0 === sU && pU.push(`counter ${XU}: only a counter with a maxPerMinute shows it`), void 0 !== DU && "sum" !== cU && pU.push(`counter ${XU}: only a "sum" counter counts events`)
+          kind: wC = "sum",
+          mirrorsStat: gC,
+          mirrorsMatch: yC,
+          maxPerMinute: kC,
+          burstMinutes: GC,
+          counts: vC,
+          skipsCreative: pC,
+          showsMaxPerMinute: nC
+        } = CC.counters[cC];
+        pC && !zC && FC.push(`counter ${cC}: only the ${IC.db} set's counters skip creative (achievementsPlugin)`), "derived" !== wC || zC && IC.w.includes(cC) || FC.push(`counter ${cC}: only the ${IC.db} set has derived counters, named ${IC.w.join(", ")}`), void 0 === gC || !zC && "derived" !== wC && 0 !== gC.length || FC.push(`counter ${cC}: only a game set's stored counters mirror a stat`), void 0 === yC || !zC && "sum" === wC && "won" === yC === ("matchResults" === vC) || FC.push(`counter ${cC}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === kC ? zC && "sum" === wC : "sum" !== wC || !(Number.isInteger(kC) && kC > 0)) && FC.push(`counter ${cC}: the ${IC.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === GC || void 0 !== kC && Number.isInteger(GC) && GC >= 1 || FC.push(`counter ${cC}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), nC && void 0 === kC && FC.push(`counter ${cC}: only a counter with a maxPerMinute shows it`), void 0 !== vC && "sum" !== wC && FC.push(`counter ${cC}: only a "sum" counter counts events`)
       }
-      return pU
+      return FC
     }
-    const vU = function(UU) {
-        var pU, aU, cU, HU, vU;
-        const AU = null !== (pU = UU.counters) && void 0 !== pU ? pU : {},
-          nU = DU(UU),
-          MU = null !== (aU = UU.reward) && void 0 !== aU ? aU : null,
-          KU = MU && XU(MU, UU.scope === EU.fb) ? MU : null;
-        null !== MU && null === KU && nU.push(`reward: only a game set pays one, in a known currency, an integer 1-${EU.t} for each difficulty`);
-        const VU = sU(UU.retiresAt) ? UU.retiresAt : void 0,
-          bU = {};
-        for (const EU in UU.achievements) {
-          const pU = dU(EU, UU.achievements[EU], AU, null !== MU);
-          0 === pU.length && (bU[EU] = hU(UU.achievements[EU], VU)), nU.push(...pU)
+    const pC = function(CC) {
+        var FC, zC, wC, yC, pC;
+        const nC = null !== (FC = CC.counters) && void 0 !== FC ? FC : {},
+          MC = vC(CC),
+          NC = null !== (zC = CC.reward) && void 0 !== zC ? zC : null,
+          iC = NC && cC(NC, CC.scope === IC.db) ? NC : null;
+        null !== NC && null === iC && MC.push(`reward: only a game set pays one, in a known currency, an integer 1-${IC.o} for each difficulty`);
+        const tC = kC(CC.retiresAt) ? CC.retiresAt : void 0,
+          JC = {};
+        for (const IC in CC.achievements) {
+          const FC = gC(IC, CC.achievements[IC], nC, null !== NC);
+          0 === FC.length && (JC[IC] = GC(CC.achievements[IC], tC)), MC.push(...FC)
         }
-        if (nU.length > 0) {
-          const pU = `Invalid achievement set "${UU.scope}":\n${nU.join("\n")}`;
-          0, console.error(pU)
+        if (MC.length > 0) {
+          const FC = `Invalid achievement set "${CC.scope}":\n${MC.join("\n")}`;
+          0, console.error(FC)
         }
         return {
-          scope: UU.scope,
-          games: UU.games,
-          earnIn: null !== (cU = UU.earnIn) && void 0 !== cU ? cU : "publicLobbies",
-          seedVersion: null !== (HU = UU.seedVersion) && void 0 !== HU ? HU : null,
-          killsPerVictim: null !== (vU = UU.killsPerVictim) && void 0 !== vU ? vU : 3,
-          reward: KU,
-          launchedAt: UU.launchedAt,
-          counters: AU,
-          achievements: bU
+          scope: CC.scope,
+          games: CC.games,
+          earnIn: null !== (wC = CC.earnIn) && void 0 !== wC ? wC : "publicLobbies",
+          seedVersion: null !== (yC = CC.seedVersion) && void 0 !== yC ? yC : null,
+          killsPerVictim: null !== (pC = CC.killsPerVictim) && void 0 !== pC ? pC : 3,
+          reward: iC,
+          launchedAt: CC.launchedAt,
+          counters: nC,
+          achievements: JC
         }
       }({
-        scope: EU.fb,
-        games: EU.A,
+        scope: IC.db,
+        games: IC.t,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -689,130 +689,130 @@ export const modules = {
           }
         }
       }),
-      AU = [{
-        set: vU
+      nC = [{
+        set: pC
       }],
-      nU = AU.map((UU => {
+      MC = nC.map((CC => {
         let {
-          set: pU
-        } = UU;
-        return pU.scope
+          set: FC
+        } = CC;
+        return FC.scope
       }));
 
-    function MU(UU, pU) {
-      var aU;
-      let EU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const cU = null === (aU = AU.find((pU => pU.set.scope === UU))) || void 0 === aU ? void 0 : aU.set;
-      return void 0 !== cU && Object.hasOwn("achievement" === EU ? cU.achievements : cU.counters, pU)
+    function NC(CC, FC) {
+      var zC;
+      let IC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const wC = null === (zC = nC.find((FC => FC.set.scope === CC))) || void 0 === zC ? void 0 : zC.set;
+      return void 0 !== wC && Object.hasOwn("achievement" === IC ? wC.achievements : wC.counters, FC)
     }
   },
-  43083: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => sU,
-      f: () => HU,
-      i: () => hU,
-      k: () => dU
+  42818: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => kC,
+      d: () => yC,
+      h: () => GC,
+      i: () => gC
     });
-    var EU = aU(2141),
-      cU = aU(5324);
+    var IC = zC(2141),
+      wC = zC(5305);
 
-    function XU(UU) {
-      return (0, EU.g)(UU)
+    function cC(CC) {
+      return (0, IC.i)(CC)
     }
 
-    function dU(UU) {
-      return null !== XU(UU)
+    function gC(CC) {
+      return null !== cC(CC)
     }
 
-    function HU(UU, pU) {
-      return dU(pU) ? (0, cU.bb)(UU) : 0
+    function yC(CC, FC) {
+      return gC(FC) ? (0, wC.X)(CC) : 0
     }
 
-    function sU(UU, pU, aU) {
-      return null !== pU || HU(UU, aU) > 0
+    function kC(CC, FC, zC) {
+      return null !== FC || yC(CC, zC) > 0
     }
 
-    function hU(UU) {
-      let pU = null;
+    function GC(CC) {
+      let FC = null;
       for (const {
-          startsAtMs: aU,
-          endsAtMs: cU
+          startsAtMs: zC,
+          endsAtMs: wC
         }
-        of EU.l)
-        for (const EU of [aU, cU]) EU > UU && (null === pU || EU < pU) && (pU = EU);
-      return pU
+        of IC.q)
+        for (const IC of [zC, wC]) IC > CC && (null === FC || IC < FC) && (FC = IC);
+      return FC
     }
   },
-  43069: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => HU,
-      h: () => sU
+  42808: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yC,
+      e: () => kC
     });
-    var EU = aU(5320),
-      cU = aU(5324),
-      XU = aU(43074),
-      dU = aU(43083);
-    class HU {
-      constructor(UU) {
-        this.sets = UU, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const pU = UU.filter((UU => UU.games === cU.A));
-        if (1 !== pU.length) throw new Error(`Expected one global achievement set, got ${pU.length}`);
-        this.globalSet = pU[0];
-        for (const aU of UU) this.add(aU);
-        for (const aU of this.setsByGame.values()) aU.sort(((UU, pU) => UU.games.length - pU.games.length))
+    var IC = zC(5296),
+      wC = zC(5305),
+      cC = zC(42812),
+      gC = zC(42818);
+    class yC {
+      constructor(CC) {
+        this.sets = CC, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const FC = CC.filter((CC => CC.games === wC.t));
+        if (1 !== FC.length) throw new Error(`Expected one global achievement set, got ${FC.length}`);
+        this.globalSet = FC[0];
+        for (const zC of CC) this.add(zC);
+        for (const zC of this.setsByGame.values()) zC.sort(((CC, FC) => CC.games.length - FC.games.length))
       }
-      add(UU) {
-        if (this.setByScope.has(UU.scope) || (0, EU.k)(UU.scope)) throw new Error(`Achievement set scope ${UU.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(UU.scope, UU), UU.games !== cU.A)
-          for (const aU of UU.games) {
-            var pU;
-            const EU = null !== (pU = this.setsByGame.get(aU)) && void 0 !== pU ? pU : [];
-            EU.push(UU), this.setsByGame.set(aU, EU)
+      add(CC) {
+        if (this.setByScope.has(CC.scope) || (0, IC.g)(CC.scope)) throw new Error(`Achievement set scope ${CC.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(CC.scope, CC), CC.games !== wC.t)
+          for (const zC of CC.games) {
+            var FC;
+            const IC = null !== (FC = this.setsByGame.get(zC)) && void 0 !== FC ? FC : [];
+            IC.push(CC), this.setsByGame.set(zC, IC)
           }
       }
-      getAchievementSet(UU) {
-        var pU;
-        return null !== (pU = this.setByScope.get(UU)) && void 0 !== pU ? pU : null
+      getAchievementSet(CC) {
+        var FC;
+        return null !== (FC = this.setByScope.get(CC)) && void 0 !== FC ? FC : null
       }
-      getAchievementSetsForGame(UU) {
-        var pU;
-        return null !== (pU = this.setsByGame.get(UU)) && void 0 !== pU ? pU : []
+      getAchievementSetsForGame(CC) {
+        var FC;
+        return null !== (FC = this.setsByGame.get(CC)) && void 0 !== FC ? FC : []
       }
-      getModeKey(UU) {
-        var pU, aU;
-        return null !== (pU = null === (aU = this.getAchievementSetsForGame(UU)[0]) || void 0 === aU ? void 0 : aU.scope) && void 0 !== pU ? pU : UU
+      getModeKey(CC) {
+        var FC, zC;
+        return null !== (FC = null === (zC = this.getAchievementSetsForGame(CC)[0]) || void 0 === zC ? void 0 : zC.scope) && void 0 !== FC ? FC : CC
       }
-      getDefinition(UU) {
-        const pU = (0, EU.l)(UU),
-          aU = pU && this.getAchievementSet(pU.scope);
-        return aU && Object.hasOwn(aU.achievements, pU.name) ? aU.achievements[pU.name] : null
+      getDefinition(CC) {
+        const FC = (0, IC.h)(CC),
+          zC = FC && this.getAchievementSet(FC.scope);
+        return zC && Object.hasOwn(zC.achievements, FC.name) ? zC.achievements[FC.name] : null
       }
-      getReward(UU) {
-        const pU = (0, EU.l)(UU),
-          aU = pU && this.getAchievementSet(pU.scope);
-        return aU ? (0, cU.V)(aU, pU.name) : null
+      getReward(CC) {
+        const FC = (0, IC.h)(CC),
+          zC = FC && this.getAchievementSet(FC.scope);
+        return zC ? (0, wC.S)(zC, FC.name) : null
       }
-      givesClaimAt(UU, pU) {
-        const aU = this.getDefinition(UU);
-        return null !== aU && (0, dU.e)(aU, this.getReward(UU), pU)
+      givesClaimAt(CC, FC) {
+        const zC = this.getDefinition(CC);
+        return null !== zC && (0, gC.c)(zC, this.getReward(CC), FC)
       }
-      isClaimableIn(UU, pU) {
-        var aU;
-        if (null === this.getReward(UU)) return !0;
-        const cU = null === (aU = (0, EU.l)(UU)) || void 0 === aU ? void 0 : aU.scope;
-        return void 0 !== cU && pU.includes(cU)
+      isClaimableIn(CC, FC) {
+        var zC;
+        if (null === this.getReward(CC)) return !0;
+        const wC = null === (zC = (0, IC.h)(CC)) || void 0 === zC ? void 0 : zC.scope;
+        return void 0 !== wC && FC.includes(wC)
       }
-      getKnownKeys(UU) {
-        return UU.filter((UU => null !== this.getDefinition(UU)))
+      getKnownKeys(CC) {
+        return CC.filter((CC => null !== this.getDefinition(CC)))
       }
     }
-    const sU = new HU(XU.c.map((UU => {
+    const kC = new yC(cC.e.map((CC => {
       let {
-        set: pU
-      } = UU;
-      return pU
-    })).sort(((UU, pU) => Number(pU.games === cU.A) - Number(UU.games === cU.A) || (UU.scope < pU.scope ? -1 : UU.scope > pU.scope ? 1 : 0))))
+        set: FC
+      } = CC;
+      return FC
+    })).sort(((CC, FC) => Number(FC.games === wC.t) - Number(CC.games === wC.t) || (CC.scope < FC.scope ? -1 : CC.scope > FC.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

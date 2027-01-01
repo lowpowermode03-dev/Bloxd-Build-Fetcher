@@ -1,482 +1,482 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var UU = __webpack_require__.u,
-        pU = __webpack_require__.e,
-        aU = {},
-        EU = {},
-        cU = function(UU) {
-          return 500 * Math.pow(2, UU) * (.75 + .5 * Math.random())
+      var CC = __webpack_require__.u,
+        FC = __webpack_require__.e,
+        zC = {},
+        IC = {},
+        wC = function(CC) {
+          return 500 * Math.pow(2, CC) * (.75 + .5 * Math.random())
         },
-        XU = function(UU) {
-          return (403 === UU.status || 429 === UU.status || UU.status >= 500) && UU.headers.has("cf-ray")
+        cC = function(CC) {
+          return (403 === CC.status || 429 === CC.status || CC.status >= 500) && CC.headers.has("cf-ray")
         },
-        dU = __webpack_require__.miniCssF;
-      dU && (__webpack_require__.miniCssF = function(UU) {
-        return dU(UU) + (aU.hasOwnProperty(UU) ? "?" + aU[UU] : "")
+        gC = __webpack_require__.miniCssF;
+      gC && (__webpack_require__.miniCssF = function(CC) {
+        return gC(CC) + (zC.hasOwnProperty(CC) ? "?" + zC[CC] : "")
       });
-      var HU = {},
-        sU = [],
-        hU = null,
-        DU = 0;
+      var yC = {},
+        kC = [],
+        GC = null,
+        vC = 0;
 
-      function AU() {
-        return "cache-bust=" + (DU = Math.max(Date.now(), DU + 1))
+      function nC() {
+        return "cache-bust=" + (vC = Math.max(Date.now(), vC + 1))
       }
-      var vU = {};
+      var pC = {};
 
-      function nU(UU) {
-        var pU = "cache-bust=" + Math.floor(Date.now() / 3e4);
-        return vU[UU] === pU ? AU() : (vU[UU] = pU, pU)
+      function MC(CC) {
+        var FC = "cache-bust=" + Math.floor(Date.now() / 3e4);
+        return pC[CC] === FC ? nC() : (pC[CC] = FC, FC)
       }
 
-      function MU(UU) {
-        return new Promise((function(pU) {
-          setTimeout(pU, UU)
+      function NC(CC) {
+        return new Promise((function(FC) {
+          setTimeout(FC, CC)
         }))
       }
 
-      function KU(UU) {
-        var pU = fetch(__webpack_require__.p + UU + "?" + AU(), {
+      function iC(CC) {
+        var FC = fetch(__webpack_require__.p + CC + "?" + nC(), {
           method: "HEAD",
           cache: "no-store"
-        }).then((function(UU) {
-          return XU(UU) ? "refused" : UU.ok ? "served" : 404 === UU.status ? "gone" : "answered " + UU.status
+        }).then((function(CC) {
+          return cC(CC) ? "refused" : CC.ok ? "served" : 404 === CC.status ? "gone" : "answered " + CC.status
         }), (function() {
           return "unanswered"
         }));
-        return Promise.race([pU, MU(1e4).then((function() {
+        return Promise.race([FC, NC(1e4).then((function() {
           return "unanswered"
         }))])
       }
 
-      function VU(UU) {
-        if (sU.push(UU), !hU) {
-          var pU = Date.now(),
-            aU = 0,
-            EU = 0,
-            cU = function() {
-              var UU = Date.now() - pU;
-              return MU(Math.min(Math.max(UU / 2, 5e3), 3e4) * (.75 + .5 * Math.random())).then((function() {
-                return KU(sU[aU++ % sU.length])
-              })).then((function(UU) {
-                return EU = "unanswered" === UU ? EU + 1 : 0, ("refused" === UU || 1 === EU) && Date.now() - pU < 3e5 ? cU() : (sU = [], hU = null, UU)
+      function tC(CC) {
+        if (kC.push(CC), !GC) {
+          var FC = Date.now(),
+            zC = 0,
+            IC = 0,
+            wC = function() {
+              var CC = Date.now() - FC;
+              return NC(Math.min(Math.max(CC / 2, 5e3), 3e4) * (.75 + .5 * Math.random())).then((function() {
+                return iC(kC[zC++ % kC.length])
+              })).then((function(CC) {
+                return IC = "unanswered" === CC ? IC + 1 : 0, ("refused" === CC || 1 === IC) && Date.now() - FC < 3e5 ? wC() : (kC = [], GC = null, CC)
               }))
             };
-          hU = cU()
+          GC = wC()
         }
-        return hU
+        return GC
       }
 
-      function bU(UU, pU) {
-        var aU = [];
-        return __webpack_require__.f[UU] && __webpack_require__.f[UU](pU, aU), Promise.all(aU)
+      function JC(CC, FC) {
+        var zC = [];
+        return __webpack_require__.f[CC] && __webpack_require__.f[CC](FC, zC), Promise.all(zC)
       }
 
-      function CU(pU, EU, cU) {
-        var XU = pU + EU;
-        if (HU[XU]) return HU[XU];
-        var sU = "miniCss" === pU,
-          hU = Date.now(),
-          DU = 0,
-          vU = !1,
-          CU = function(cU) {
-            var HU = sU ? dU(EU) : UU(EU);
-            return KU(HU).then((function(UU) {
-              var dU = ("refused" === UU || vU && "unanswered" === UU) && Date.now() - hU < 3e5;
-              if (!dU && !("served" === UU && DU++ < 2)) throw cU.message = "Loading " + (sU ? "CSS " : "") + "chunk " + EU + " failed after 4 retries.\n(" + HU + ") " + UU, cU.request = HU, aU[EU] = AU(), cU;
-              dU && (DU = 0, self.refusedChunks = (self.refusedChunks || 0) + (sU ? 0 : 1));
-              var KU = hU + 3e5 - Date.now();
-              return (dU ? Promise.race([VU(HU), MU(KU)]) : Promise.resolve()).then((function(UU) {
-                return dU && (vU = "unanswered" !== UU), MU(1e3 + 2e3 * Math.random())
+      function fC(FC, IC, wC) {
+        var cC = FC + IC;
+        if (yC[cC]) return yC[cC];
+        var kC = "miniCss" === FC,
+          GC = Date.now(),
+          vC = 0,
+          pC = !1,
+          fC = function(wC) {
+            var yC = kC ? gC(IC) : CC(IC);
+            return iC(yC).then((function(CC) {
+              var gC = ("refused" === CC || pC && "unanswered" === CC) && Date.now() - GC < 3e5;
+              if (!gC && !("served" === CC && vC++ < 2)) throw wC.message = "Loading " + (kC ? "CSS " : "") + "chunk " + IC + " failed after 4 retries.\n(" + yC + ") " + CC, wC.request = yC, zC[IC] = nC(), wC;
+              gC && (vC = 0, self.refusedChunks = (self.refusedChunks || 0) + (kC ? 0 : 1));
+              var iC = GC + 3e5 - Date.now();
+              return (gC ? Promise.race([tC(yC), NC(iC)]) : Promise.resolve()).then((function(CC) {
+                return gC && (pC = "unanswered" !== CC), NC(1e3 + 2e3 * Math.random())
               })).then((function() {
-                return dU && !sU && self.refusedChunks--, aU[EU] = nU(XU), bU(pU, EU).catch(CU)
+                return gC && !kC && self.refusedChunks--, zC[IC] = MC(cC), JC(FC, IC).catch(fC)
               }))
             }))
           },
-          rU = function() {
-            delete HU[XU]
+          UC = function() {
+            delete yC[cC]
           };
-        return HU[XU] = (cU ? Promise.reject(cU) : bU(pU, EU)).catch(CU), HU[XU].then(rU, rU), HU[XU]
+        return yC[cC] = (wC ? Promise.reject(wC) : JC(FC, IC)).catch(fC), yC[cC].then(UC, UC), yC[cC]
       }
 
-      function rU(UU, pU) {
-        aU[UU] = AU(), setTimeout((function() {
-          delete EU[UU]
+      function UC(CC, FC) {
+        zC[CC] = nC(), setTimeout((function() {
+          delete IC[CC]
         }), 0);
-        var cU = "CSS_CHUNK_LOAD_FAILED" === pU.code,
-          XU = CU("j", UU, cU ? void 0 : pU);
-        return CU("miniCss", UU, cU ? pU : void 0).catch((function(UU) {
-          XU.then((function() {
-            "function" === typeof reportError ? reportError(UU) : console.error(UU)
+        var wC = "CSS_CHUNK_LOAD_FAILED" === FC.code,
+          cC = fC("j", CC, wC ? void 0 : FC);
+        return fC("miniCss", CC, wC ? FC : void 0).catch((function(CC) {
+          cC.then((function() {
+            "function" === typeof reportError ? reportError(CC) : console.error(CC)
           }), (function() {}))
-        })), XU
+        })), cC
       }
-      __webpack_require__.u = function(pU) {
-        return UU(pU) + (aU.hasOwnProperty(pU) ? "?" + aU[pU] : "")
-      }, __webpack_require__.e = function(XU) {
-        return pU(XU).catch((function(pU) {
-          var dU = EU.hasOwnProperty(XU) ? EU[XU] : 4;
-          if (dU < 1) {
-            var HU = UU(XU);
-            return pU.message = "Loading chunk " + XU + " failed after 4 retries.\n(" + HU + ")", pU.request = HU, rU(XU, pU)
+      __webpack_require__.u = function(FC) {
+        return CC(FC) + (zC.hasOwnProperty(FC) ? "?" + zC[FC] : "")
+      }, __webpack_require__.e = function(cC) {
+        return FC(cC).catch((function(FC) {
+          var gC = IC.hasOwnProperty(cC) ? IC[cC] : 4;
+          if (gC < 1) {
+            var yC = CC(cC);
+            return FC.message = "Loading chunk " + cC + " failed after 4 retries.\n(" + yC + ")", FC.request = yC, UC(cC, FC)
           }
-          return new Promise((function(UU) {
-            var pU = 4 - dU + 1;
+          return new Promise((function(CC) {
+            var FC = 4 - gC + 1;
             setTimeout((function() {
-              var pU = AU();
-              aU[XU] = pU, EU[XU] = dU - 1, UU(__webpack_require__.e(XU))
-            }), cU(pU))
+              var FC = nC();
+              zC[cC] = FC, IC[cC] = gC - 1, CC(__webpack_require__.e(cC))
+            }), wC(FC))
           }))
         }))
       }
     }
   })();
 
-  function UU(UU) {
-    return UU instanceof Error ? UU.message : String(UU)
+  function CC(CC) {
+    return CC instanceof Error ? CC.message : String(CC)
   }
-  const pU = ArrayBuffer,
-    aU = Uint8Array,
-    EU = Uint16Array,
-    cU = Int16Array,
-    XU = Int32Array,
-    dU = (UU, pU, EU) => {
-      if (aU.prototype.slice) return aU.prototype.slice.call(UU, pU, EU);
-      (null == pU || pU < 0) && (pU = 0), (null == EU || EU > UU.length) && (EU = UU.length);
-      const cU = new aU(EU - pU);
-      return cU.set(UU.subarray(pU, EU)), cU
+  const FC = ArrayBuffer,
+    zC = Uint8Array,
+    IC = Uint16Array,
+    wC = Int16Array,
+    cC = Int32Array,
+    gC = (CC, FC, IC) => {
+      if (zC.prototype.slice) return zC.prototype.slice.call(CC, FC, IC);
+      (null == FC || FC < 0) && (FC = 0), (null == IC || IC > CC.length) && (IC = CC.length);
+      const wC = new zC(IC - FC);
+      return wC.set(CC.subarray(FC, IC)), wC
     },
-    HU = (UU, pU, EU, cU) => {
-      if (aU.prototype.fill) return aU.prototype.fill.call(UU, pU, EU, cU);
-      for ((null == EU || EU < 0) && (EU = 0), (null == cU || cU > UU.length) && (cU = UU.length); EU < cU; ++EU) UU[EU] = pU;
-      return UU
+    yC = (CC, FC, IC, wC) => {
+      if (zC.prototype.fill) return zC.prototype.fill.call(CC, FC, IC, wC);
+      for ((null == IC || IC < 0) && (IC = 0), (null == wC || wC > CC.length) && (wC = CC.length); IC < wC; ++IC) CC[IC] = FC;
+      return CC
     },
-    sU = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    hU = (UU, pU, aU) => {
-      const EU = new Error(pU || sU[UU]);
-      if (EU.code = UU, Error.captureStackTrace && Error.captureStackTrace(EU, hU), !aU) throw EU;
-      return EU
+    kC = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    GC = (CC, FC, zC) => {
+      const IC = new Error(FC || kC[CC]);
+      if (IC.code = CC, Error.captureStackTrace && Error.captureStackTrace(IC, GC), !zC) throw IC;
+      return IC
     },
-    DU = (UU, pU, aU) => {
-      let EU = 0,
-        cU = 0;
-      for (; EU < aU; ++EU) cU |= UU[pU++] << (EU << 3);
-      return cU
+    vC = (CC, FC, zC) => {
+      let IC = 0,
+        wC = 0;
+      for (; IC < zC; ++IC) wC |= CC[FC++] << (IC << 3);
+      return wC
     },
-    vU = (UU, pU) => {
-      const EU = UU[0] | UU[1] << 8 | UU[2] << 16;
-      if (3126568 == EU && 253 == UU[3]) {
-        const EU = UU[4],
-          cU = EU >> 5 & 1,
-          dU = EU >> 2 & 1,
-          HU = 3 & EU,
-          sU = EU >> 6;
-        8 & EU && hU(0);
-        let vU = 6 - cU;
-        const AU = 3 == HU ? 4 : HU,
-          nU = DU(UU, vU, AU);
-        vU += AU;
-        const MU = sU ? 1 << sU : cU,
-          KU = DU(UU, vU, MU) + (1 == sU && 256);
-        let VU = KU;
-        if (!cU) {
-          const pU = 1 << 10 + (UU[5] >> 3);
-          VU = pU + (pU >> 3) * (7 & UU[5])
+    pC = (CC, FC) => {
+      const IC = CC[0] | CC[1] << 8 | CC[2] << 16;
+      if (3126568 == IC && 253 == CC[3]) {
+        const IC = CC[4],
+          wC = IC >> 5 & 1,
+          gC = IC >> 2 & 1,
+          yC = 3 & IC,
+          kC = IC >> 6;
+        8 & IC && GC(0);
+        let pC = 6 - wC;
+        const nC = 3 == yC ? 4 : yC,
+          MC = vC(CC, pC, nC);
+        pC += nC;
+        const NC = kC ? 1 << kC : wC,
+          iC = vC(CC, pC, NC) + (1 == kC && 256);
+        let tC = iC;
+        if (!wC) {
+          const FC = 1 << 10 + (CC[5] >> 3);
+          tC = FC + (FC >> 3) * (7 & CC[5])
         }
-        VU > 2145386496 && hU(1);
-        const bU = new aU((1 == pU ? KU || VU : pU ? 0 : VU) + 12);
-        return bU[0] = 1, bU[4] = 4, bU[8] = 8, {
-          b: vU + MU,
+        tC > 2145386496 && GC(1);
+        const JC = new zC((1 == FC ? iC || tC : FC ? 0 : tC) + 12);
+        return JC[0] = 1, JC[4] = 4, JC[8] = 8, {
+          b: pC + NC,
           y: 0,
           l: 0,
-          d: nU,
-          w: pU && 1 != pU ? pU : bU.subarray(12),
-          e: VU,
-          o: new XU(bU.buffer, 0, 3),
-          u: KU,
-          c: dU,
-          m: Math.min(131072, VU)
+          d: MC,
+          w: FC && 1 != FC ? FC : JC.subarray(12),
+          e: tC,
+          o: new cC(JC.buffer, 0, 3),
+          u: iC,
+          c: gC,
+          m: Math.min(131072, tC)
         }
       }
-      if (25481893 == (EU >> 4 | UU[3] << 20)) return 8 + (((cU = UU)[dU = 4] | cU[dU + 1] << 8 | cU[dU + 2] << 16 | cU[dU + 3] << 24) >>> 0);
-      var cU, dU;
-      hU(0)
+      if (25481893 == (IC >> 4 | CC[3] << 20)) return 8 + (((wC = CC)[gC = 4] | wC[gC + 1] << 8 | wC[gC + 2] << 16 | wC[gC + 3] << 24) >>> 0);
+      var wC, gC;
+      GC(0)
     },
-    AU = UU => {
-      let pU = 0;
-      for (; 1 << pU <= UU; ++pU);
-      return pU - 1
+    nC = CC => {
+      let FC = 0;
+      for (; 1 << FC <= CC; ++FC);
+      return FC - 1
     },
-    nU = (UU, XU, dU) => {
-      let HU = 4 + (XU << 3);
-      const sU = 5 + (15 & UU[XU]);
-      sU > dU && hU(3);
-      const DU = 1 << sU;
-      let vU = DU,
-        nU = -1,
-        MU = -1,
-        KU = -1,
-        VU = DU;
-      const bU = new pU(512 + (DU << 2)),
-        CU = new cU(bU, 0, 256),
-        rU = new EU(bU, 0, 256),
-        TU = new EU(bU, 512, DU),
-        fU = 512 + (DU << 1),
-        WU = new aU(bU, fU, DU),
-        qU = new aU(bU, fU + DU);
-      for (; nU < 255 && vU > 0;) {
-        const pU = AU(vU + 1),
-          aU = HU >> 3,
-          EU = (1 << pU + 1) - 1;
-        let cU = (UU[aU] | UU[aU + 1] << 8 | UU[aU + 2] << 16) >> (7 & HU) & EU;
-        const XU = (1 << pU) - 1,
-          dU = EU - vU - 1,
-          sU = cU & XU;
-        if (sU < dU ? (HU += pU, cU = sU) : (HU += pU + 1, cU > XU && (cU -= dU)), CU[++nU] = --cU, -1 == cU ? (vU += cU, WU[--VU] = nU) : vU -= cU, !cU)
+    MC = (CC, cC, gC) => {
+      let yC = 4 + (cC << 3);
+      const kC = 5 + (15 & CC[cC]);
+      kC > gC && GC(3);
+      const vC = 1 << kC;
+      let pC = vC,
+        MC = -1,
+        NC = -1,
+        iC = -1,
+        tC = vC;
+      const JC = new FC(512 + (vC << 2)),
+        fC = new wC(JC, 0, 256),
+        UC = new IC(JC, 0, 256),
+        SC = new IC(JC, 512, vC),
+        PC = 512 + (vC << 1),
+        WC = new zC(JC, PC, vC),
+        VC = new zC(JC, PC + vC);
+      for (; MC < 255 && pC > 0;) {
+        const FC = nC(pC + 1),
+          zC = yC >> 3,
+          IC = (1 << FC + 1) - 1;
+        let wC = (CC[zC] | CC[zC + 1] << 8 | CC[zC + 2] << 16) >> (7 & yC) & IC;
+        const cC = (1 << FC) - 1,
+          gC = IC - pC - 1,
+          kC = wC & cC;
+        if (kC < gC ? (yC += FC, wC = kC) : (yC += FC + 1, wC > cC && (wC -= gC)), fC[++MC] = --wC, -1 == wC ? (pC += wC, WC[--tC] = MC) : pC -= wC, !wC)
           do {
-            const pU = HU >> 3;
-            MU = (UU[pU] | UU[pU + 1] << 8) >> (7 & HU) & 3, HU += 2, nU += MU
-          } while (3 == MU)
-      }(nU > 255 || vU) && hU(0);
-      let lU = 0;
-      const RU = (DU >> 1) + (DU >> 3) + 3,
-        FU = DU - 1;
-      for (let pU = 0; pU <= nU; ++pU) {
-        const UU = CU[pU];
-        if (UU < 1) rU[pU] = -UU;
+            const FC = yC >> 3;
+            NC = (CC[FC] | CC[FC + 1] << 8) >> (7 & yC) & 3, yC += 2, MC += NC
+          } while (3 == NC)
+      }(MC > 255 || pC) && GC(0);
+      let aC = 0;
+      const HC = (vC >> 1) + (vC >> 3) + 3,
+        RC = vC - 1;
+      for (let FC = 0; FC <= MC; ++FC) {
+        const CC = fC[FC];
+        if (CC < 1) UC[FC] = -CC;
         else
-          for (KU = 0; KU < UU; ++KU) {
-            WU[lU] = pU;
+          for (iC = 0; iC < CC; ++iC) {
+            WC[aC] = FC;
             do {
-              lU = lU + RU & FU
-            } while (lU >= VU)
+              aC = aC + HC & RC
+            } while (aC >= tC)
           }
       }
-      for (lU && hU(0), KU = 0; KU < DU; ++KU) {
-        const UU = rU[WU[KU]]++,
-          pU = qU[KU] = sU - AU(UU);
-        TU[KU] = (UU << pU) - DU
+      for (aC && GC(0), iC = 0; iC < vC; ++iC) {
+        const CC = UC[WC[iC]]++,
+          FC = VC[iC] = kC - nC(CC);
+        SC[iC] = (CC << FC) - vC
       }
-      return [HU + 7 >> 3, {
-        b: sU,
-        s: WU,
-        n: qU,
-        t: TU
+      return [yC + 7 >> 3, {
+        b: kC,
+        s: WC,
+        n: VC,
+        t: SC
       }]
     },
-    MU = (UU, pU) => {
-      let cU = 0,
-        XU = -1;
-      const dU = new aU(292),
-        sU = UU[pU],
-        DU = dU.subarray(0, 256),
-        vU = dU.subarray(256, 268),
-        MU = new EU(dU.buffer, 268);
-      if (sU < 128) {
-        const [aU, EU] = nU(UU, pU + 1, 6), cU = aU << 3, dU = UU[pU += sU];
-        dU || hU(0);
-        let HU = 0,
-          vU = 0,
-          MU = EU.b,
-          KU = MU,
-          VU = (++pU << 3) - 8 + AU(dU);
-        for (; XU > 254 && hU(0), VU -= MU, !(VU < cU);) {
-          let pU = VU >> 3;
-          if (HU += (UU[pU] | UU[pU + 1] << 8) >> (7 & VU) & (1 << MU) - 1, DU[++XU] = EU.s[HU], VU -= KU, VU < cU) break;
-          pU = VU >> 3, vU += (UU[pU] | UU[pU + 1] << 8) >> (7 & VU) & (1 << KU) - 1, DU[++XU] = EU.s[vU], MU = EU.n[HU], HU = EU.t[HU], KU = EU.n[vU], vU = EU.t[vU]
-        }++XU > 255 && hU(0)
+    NC = (CC, FC) => {
+      let wC = 0,
+        cC = -1;
+      const gC = new zC(292),
+        kC = CC[FC],
+        vC = gC.subarray(0, 256),
+        pC = gC.subarray(256, 268),
+        NC = new IC(gC.buffer, 268);
+      if (kC < 128) {
+        const [zC, IC] = MC(CC, FC + 1, 6), wC = zC << 3, gC = CC[FC += kC];
+        gC || GC(0);
+        let yC = 0,
+          pC = 0,
+          NC = IC.b,
+          iC = NC,
+          tC = (++FC << 3) - 8 + nC(gC);
+        for (; cC > 254 && GC(0), tC -= NC, !(tC < wC);) {
+          let FC = tC >> 3;
+          if (yC += (CC[FC] | CC[FC + 1] << 8) >> (7 & tC) & (1 << NC) - 1, vC[++cC] = IC.s[yC], tC -= iC, tC < wC) break;
+          FC = tC >> 3, pC += (CC[FC] | CC[FC + 1] << 8) >> (7 & tC) & (1 << iC) - 1, vC[++cC] = IC.s[pC], NC = IC.n[yC], yC = IC.t[yC], iC = IC.n[pC], pC = IC.t[pC]
+        }++cC > 255 && GC(0)
       } else {
-        for (XU = sU - 127; cU < XU; cU += 2) {
-          const aU = UU[++pU];
-          DU[cU] = aU >> 4, DU[cU + 1] = 15 & aU
-        }++pU
+        for (cC = kC - 127; wC < cC; wC += 2) {
+          const zC = CC[++FC];
+          vC[wC] = zC >> 4, vC[wC + 1] = 15 & zC
+        }++FC
       }
-      let KU = 0;
-      for (cU = 0; cU < XU; ++cU) {
-        const UU = DU[cU];
-        UU > 11 && hU(0), KU += UU && 1 << UU - 1
+      let iC = 0;
+      for (wC = 0; wC < cC; ++wC) {
+        const CC = vC[wC];
+        CC > 11 && GC(0), iC += CC && 1 << CC - 1
       }
-      const VU = AU(KU) + 1,
-        bU = 1 << VU,
-        CU = bU - KU;
-      for (CU & CU - 1 && hU(0), DU[XU++] = AU(CU) + 1, cU = 0; cU < XU; ++cU) {
-        const UU = DU[cU];
-        ++vU[DU[cU] = UU && VU + 1 - UU]
+      const tC = nC(iC) + 1,
+        JC = 1 << tC,
+        fC = JC - iC;
+      for (fC & fC - 1 && GC(0), vC[cC++] = nC(fC) + 1, wC = 0; wC < cC; ++wC) {
+        const CC = vC[wC];
+        ++pC[vC[wC] = CC && tC + 1 - CC]
       }
-      const rU = new aU(bU << 1),
-        TU = rU.subarray(0, bU),
-        fU = rU.subarray(bU);
-      for (MU[VU] = 0, cU = VU; cU > 0; --cU) {
-        const UU = MU[cU];
-        HU(fU, cU, UU, MU[cU - 1] = UU + vU[cU] * (1 << VU - cU))
+      const UC = new zC(JC << 1),
+        SC = UC.subarray(0, JC),
+        PC = UC.subarray(JC);
+      for (NC[tC] = 0, wC = tC; wC > 0; --wC) {
+        const CC = NC[wC];
+        yC(PC, wC, CC, NC[wC - 1] = CC + pC[wC] * (1 << tC - wC))
       }
-      for (MU[0] != bU && hU(0), cU = 0; cU < XU; ++cU) {
-        const UU = DU[cU];
-        if (UU) {
-          const pU = MU[UU];
-          HU(TU, cU, pU, MU[UU] = pU + (1 << VU - UU))
+      for (NC[0] != JC && GC(0), wC = 0; wC < cC; ++wC) {
+        const CC = vC[wC];
+        if (CC) {
+          const FC = NC[CC];
+          yC(SC, wC, FC, NC[CC] = FC + (1 << tC - CC))
         }
       }
-      return [pU, {
-        n: fU,
-        b: VU,
-        s: TU
+      return [FC, {
+        n: PC,
+        b: tC,
+        s: SC
       }]
     },
-    KU = nU(new aU([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    VU = nU(new aU([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    bU = nU(new aU([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    CU = (UU, pU) => {
-      const aU = UU.length,
-        EU = new XU(aU);
-      for (let cU = 0; cU < aU; ++cU) EU[cU] = pU, pU += 1 << UU[cU];
-      return EU
+    iC = MC(new zC([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    tC = MC(new zC([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    JC = MC(new zC([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    fC = (CC, FC) => {
+      const zC = CC.length,
+        IC = new cC(zC);
+      for (let wC = 0; wC < zC; ++wC) IC[wC] = FC, FC += 1 << CC[wC];
+      return IC
     },
-    rU = new aU(new XU([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    TU = CU(rU, 0),
-    fU = new aU(new XU([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    WU = CU(fU, 3),
-    qU = (UU, pU, aU) => {
-      const EU = UU.length,
-        cU = pU.length,
-        XU = UU[EU - 1],
-        dU = (1 << aU.b) - 1,
-        HU = -aU.b;
-      XU || hU(0);
-      let sU = 0,
-        DU = aU.b,
-        vU = (EU << 3) - 8 + AU(XU) - DU,
-        nU = -1;
-      for (; vU > HU && nU < cU;) {
-        const EU = vU >> 3;
-        sU = (sU << DU | (UU[EU] | UU[EU + 1] << 8 | UU[EU + 2] << 16) >> (7 & vU)) & dU, pU[++nU] = aU.s[sU], vU -= DU = aU.n[sU]
+    UC = new zC(new cC([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    SC = fC(UC, 0),
+    PC = new zC(new cC([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    WC = fC(PC, 3),
+    VC = (CC, FC, zC) => {
+      const IC = CC.length,
+        wC = FC.length,
+        cC = CC[IC - 1],
+        gC = (1 << zC.b) - 1,
+        yC = -zC.b;
+      cC || GC(0);
+      let kC = 0,
+        vC = zC.b,
+        pC = (IC << 3) - 8 + nC(cC) - vC,
+        MC = -1;
+      for (; pC > yC && MC < wC;) {
+        const IC = pC >> 3;
+        kC = (kC << vC | (CC[IC] | CC[IC + 1] << 8 | CC[IC + 2] << 16) >> (7 & pC)) & gC, FC[++MC] = zC.s[kC], pC -= vC = zC.n[kC]
       }
-      vU == HU && nU + 1 == cU || hU(0)
+      pC == yC && MC + 1 == wC || GC(0)
     },
-    lU = (UU, pU, aU) => {
-      let EU = 6;
-      const cU = pU.length + 3 >> 2,
-        XU = cU << 1,
-        dU = cU + XU;
-      qU(UU.subarray(EU, EU += UU[0] | UU[1] << 8), pU.subarray(0, cU), aU), qU(UU.subarray(EU, EU += UU[2] | UU[3] << 8), pU.subarray(cU, XU), aU), qU(UU.subarray(EU, EU += UU[4] | UU[5] << 8), pU.subarray(XU, dU), aU), qU(UU.subarray(EU), pU.subarray(dU), aU)
+    aC = (CC, FC, zC) => {
+      let IC = 6;
+      const wC = FC.length + 3 >> 2,
+        cC = wC << 1,
+        gC = wC + cC;
+      VC(CC.subarray(IC, IC += CC[0] | CC[1] << 8), FC.subarray(0, wC), zC), VC(CC.subarray(IC, IC += CC[2] | CC[3] << 8), FC.subarray(wC, cC), zC), VC(CC.subarray(IC, IC += CC[4] | CC[5] << 8), FC.subarray(cC, gC), zC), VC(CC.subarray(IC), FC.subarray(gC), zC)
     },
-    RU = (UU, pU, cU) => {
-      let XU = pU.b;
-      const sU = UU[XU],
-        DU = sU >> 1 & 3;
-      pU.l = 1 & sU;
-      const vU = sU >> 3 | UU[XU + 1] << 5 | UU[XU + 2] << 13,
-        CU = (XU += 3) + vU;
-      if (1 == DU) {
-        if (XU >= UU.length) return;
-        return pU.b = XU + 1, cU ? (HU(cU, UU[XU], pU.y, pU.y += vU), cU) : HU(new aU(vU), UU[XU])
+    HC = (CC, FC, wC) => {
+      let cC = FC.b;
+      const kC = CC[cC],
+        vC = kC >> 1 & 3;
+      FC.l = 1 & kC;
+      const pC = kC >> 3 | CC[cC + 1] << 5 | CC[cC + 2] << 13,
+        fC = (cC += 3) + pC;
+      if (1 == vC) {
+        if (cC >= CC.length) return;
+        return FC.b = cC + 1, wC ? (yC(wC, CC[cC], FC.y, FC.y += pC), wC) : yC(new zC(pC), CC[cC])
       }
-      if (!(CU > UU.length)) {
-        if (0 == DU) return pU.b = CU, cU ? (cU.set(UU.subarray(XU, CU), pU.y), pU.y += vU, cU) : dU(UU, XU, CU);
-        if (2 == DU) {
-          const sU = UU[XU],
-            DU = 3 & sU,
-            vU = sU >> 2 & 3;
-          let RU = sU >> 4,
-            FU = 0,
-            PU = 0;
-          DU < 2 ? 1 & vU ? RU |= UU[++XU] << 4 | (2 & vU && UU[++XU] << 12) : RU = sU >> 3 : (PU = vU, vU < 2 ? (RU |= (63 & UU[++XU]) << 4, FU = UU[XU] >> 6 | UU[++XU] << 2) : 2 == vU ? (RU |= UU[++XU] << 4 | (3 & UU[++XU]) << 12, FU = UU[XU] >> 2 | UU[++XU] << 6) : (RU |= UU[++XU] << 4 | (63 & UU[++XU]) << 12, FU = UU[XU] >> 6 | UU[++XU] << 2 | UU[++XU] << 10)), ++XU;
-          let IU = cU ? cU.subarray(pU.y, pU.y + pU.m) : new aU(pU.m),
-            ZU = IU.length - RU;
-          if (ZU < 0 && hU(0), 0 == DU) IU.set(UU.subarray(XU, XU += RU), ZU);
-          else if (1 == DU) HU(IU, UU[XU++], ZU);
+      if (!(fC > CC.length)) {
+        if (0 == vC) return FC.b = fC, wC ? (wC.set(CC.subarray(cC, fC), FC.y), FC.y += pC, wC) : gC(CC, cC, fC);
+        if (2 == vC) {
+          const kC = CC[cC],
+            vC = 3 & kC,
+            pC = kC >> 2 & 3;
+          let HC = kC >> 4,
+            RC = 0,
+            OC = 0;
+          vC < 2 ? 1 & pC ? HC |= CC[++cC] << 4 | (2 & pC && CC[++cC] << 12) : HC = kC >> 3 : (OC = pC, pC < 2 ? (HC |= (63 & CC[++cC]) << 4, RC = CC[cC] >> 6 | CC[++cC] << 2) : 2 == pC ? (HC |= CC[++cC] << 4 | (3 & CC[++cC]) << 12, RC = CC[cC] >> 2 | CC[++cC] << 6) : (HC |= CC[++cC] << 4 | (63 & CC[++cC]) << 12, RC = CC[cC] >> 6 | CC[++cC] << 2 | CC[++cC] << 10)), ++cC;
+          let bC = wC ? wC.subarray(FC.y, FC.y + FC.m) : new zC(FC.m),
+            xC = bC.length - HC;
+          if (xC < 0 && GC(0), 0 == vC) bC.set(CC.subarray(cC, cC += HC), xC);
+          else if (1 == vC) yC(bC, CC[cC++], xC);
           else {
-            let aU = pU.h;
-            if (2 == DU) {
-              const EU = MU(UU, XU);
-              FU += XU - (XU = EU[0]), pU.h = aU = EU[1]
-            } else aU || hU(0);
-            (PU ? lU : qU)(UU.subarray(XU, XU += FU), IU.subarray(ZU), aU)
+            let zC = FC.h;
+            if (2 == vC) {
+              const IC = NC(CC, cC);
+              RC += cC - (cC = IC[0]), FC.h = zC = IC[1]
+            } else zC || GC(0);
+            (OC ? aC : VC)(CC.subarray(cC, cC += RC), bC.subarray(xC), zC)
           }
-          let xU = UU[XU++];
-          if (xU) {
-            255 == xU ? xU = 32512 + (UU[XU++] | UU[XU++] << 8) : xU > 127 && (xU = xU - 128 << 8 | UU[XU++]);
-            const HU = UU[XU++];
-            3 & HU && hU(0);
-            const sU = [VU, bU, KU];
-            for (let cU = 2; cU > -1; --cU) {
-              const dU = HU >> 2 + (cU << 1) & 3;
-              if (1 == dU) {
-                const pU = new aU([0, 0, UU[XU++]]);
-                sU[cU] = {
-                  s: pU.subarray(2, 3),
-                  n: pU.subarray(0, 1),
-                  t: new EU(pU.buffer, 0, 1),
+          let ZC = CC[cC++];
+          if (ZC) {
+            255 == ZC ? ZC = 32512 + (CC[cC++] | CC[cC++] << 8) : ZC > 127 && (ZC = ZC - 128 << 8 | CC[cC++]);
+            const yC = CC[cC++];
+            3 & yC && GC(0);
+            const kC = [tC, JC, iC];
+            for (let wC = 2; wC > -1; --wC) {
+              const gC = yC >> 2 + (wC << 1) & 3;
+              if (1 == gC) {
+                const FC = new zC([0, 0, CC[cC++]]);
+                kC[wC] = {
+                  s: FC.subarray(2, 3),
+                  n: FC.subarray(0, 1),
+                  t: new IC(FC.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == dU ? [XU, sU[cU]] = nU(UU, XU, 9 - (1 & cU)) : 3 == dU && (pU.t || hU(0), sU[cU] = pU.t[cU])
+              } else 2 == gC ? [cC, kC[wC]] = MC(CC, cC, 9 - (1 & wC)) : 3 == gC && (FC.t || GC(0), kC[wC] = FC.t[wC])
             }
-            const [DU, vU, MU] = pU.t = sU, qU = UU[CU - 1];
-            qU || hU(0);
-            let lU = (CU << 3) - 8 + AU(qU) - MU.b,
-              RU = lU >> 3,
-              FU = 0,
-              PU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << MU.b) - 1;
-            RU = (lU -= vU.b) >> 3;
-            let zU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << vU.b) - 1;
-            RU = (lU -= DU.b) >> 3;
-            let BU = (UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << DU.b) - 1;
-            for (++xU; --xU;) {
-              const aU = MU.s[PU],
-                EU = MU.n[PU],
-                cU = DU.s[BU],
-                XU = DU.n[BU],
-                dU = vU.s[zU],
-                HU = vU.n[zU];
-              RU = (lU -= dU) >> 3;
-              const sU = 1 << dU;
-              let AU = sU + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16 | UU[RU + 3] << 24) >>> (7 & lU) & sU - 1);
-              RU = (lU -= fU[cU]) >> 3;
-              let nU = WU[cU] + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16) >> (7 & lU) & (1 << fU[cU]) - 1);
-              RU = (lU -= rU[aU]) >> 3;
-              const KU = TU[aU] + ((UU[RU] | UU[RU + 1] << 8 | UU[RU + 2] << 16) >> (7 & lU) & (1 << rU[aU]) - 1);
-              if ((lU < 0 || ZU + KU > IU.length || FU + KU + nU > IU.length) && hU(0), RU = (lU -= EU) >> 3, PU = MU.t[PU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << EU) - 1), RU = (lU -= XU) >> 3, BU = DU.t[BU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << XU) - 1), RU = (lU -= HU) >> 3, zU = vU.t[zU] + ((UU[RU] | UU[RU + 1] << 8) >> (7 & lU) & (1 << HU) - 1), AU > 3) pU.o[2] = pU.o[1], pU.o[1] = pU.o[0], pU.o[0] = AU -= 3;
+            const [vC, pC, NC] = FC.t = kC, VC = CC[fC - 1];
+            VC || GC(0);
+            let aC = (fC << 3) - 8 + nC(VC) - NC.b,
+              HC = aC >> 3,
+              RC = 0,
+              OC = (CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << NC.b) - 1;
+            HC = (aC -= pC.b) >> 3;
+            let EC = (CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << pC.b) - 1;
+            HC = (aC -= vC.b) >> 3;
+            let QC = (CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << vC.b) - 1;
+            for (++ZC; --ZC;) {
+              const zC = NC.s[OC],
+                IC = NC.n[OC],
+                wC = vC.s[QC],
+                cC = vC.n[QC],
+                gC = pC.s[EC],
+                yC = pC.n[EC];
+              HC = (aC -= gC) >> 3;
+              const kC = 1 << gC;
+              let nC = kC + ((CC[HC] | CC[HC + 1] << 8 | CC[HC + 2] << 16 | CC[HC + 3] << 24) >>> (7 & aC) & kC - 1);
+              HC = (aC -= PC[wC]) >> 3;
+              let MC = WC[wC] + ((CC[HC] | CC[HC + 1] << 8 | CC[HC + 2] << 16) >> (7 & aC) & (1 << PC[wC]) - 1);
+              HC = (aC -= UC[zC]) >> 3;
+              const iC = SC[zC] + ((CC[HC] | CC[HC + 1] << 8 | CC[HC + 2] << 16) >> (7 & aC) & (1 << UC[zC]) - 1);
+              if ((aC < 0 || xC + iC > bC.length || RC + iC + MC > bC.length) && GC(0), HC = (aC -= IC) >> 3, OC = NC.t[OC] + ((CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << IC) - 1), HC = (aC -= cC) >> 3, QC = vC.t[QC] + ((CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << cC) - 1), HC = (aC -= yC) >> 3, EC = pC.t[EC] + ((CC[HC] | CC[HC + 1] << 8) >> (7 & aC) & (1 << yC) - 1), nC > 3) FC.o[2] = FC.o[1], FC.o[1] = FC.o[0], FC.o[0] = nC -= 3;
               else {
-                const UU = AU - (0 != KU);
-                UU ? (AU = 3 == UU ? pU.o[0] - 1 : pU.o[UU], UU > 1 && (pU.o[2] = pU.o[1]), pU.o[1] = pU.o[0], pU.o[0] = AU) : AU = pU.o[0]
+                const CC = nC - (0 != iC);
+                CC ? (nC = 3 == CC ? FC.o[0] - 1 : FC.o[CC], CC > 1 && (FC.o[2] = FC.o[1]), FC.o[1] = FC.o[0], FC.o[0] = nC) : nC = FC.o[0]
               }
-              for (let UU = 0; UU < KU; ++UU) IU[FU + UU] = IU[ZU + UU];
-              FU += KU, ZU += KU;
-              let VU = FU - AU;
-              if (VU < 0) {
-                let UU = -VU;
-                const aU = pU.e + VU;
-                aU < 0 && hU(4), UU > nU && (UU = nU);
-                for (let EU = 0; EU < UU; ++EU) IU[FU + EU] = pU.w[aU + EU];
-                FU += UU, nU -= UU, VU = 0
+              for (let CC = 0; CC < iC; ++CC) bC[RC + CC] = bC[xC + CC];
+              RC += iC, xC += iC;
+              let tC = RC - nC;
+              if (tC < 0) {
+                let CC = -tC;
+                const zC = FC.e + tC;
+                zC < 0 && GC(4), CC > MC && (CC = MC);
+                for (let IC = 0; IC < CC; ++IC) bC[RC + IC] = FC.w[zC + IC];
+                RC += CC, MC -= CC, tC = 0
               }
-              for (let UU = 0; UU < nU; ++UU) IU[FU + UU] = IU[VU + UU];
-              FU += nU
+              for (let CC = 0; CC < MC; ++CC) bC[RC + CC] = bC[tC + CC];
+              RC += MC
             }
-            if (FU != ZU)
-              for (; ZU < IU.length;) IU[FU++] = IU[ZU++];
-            else FU = IU.length;
-            cU ? pU.y += FU : IU = dU(IU, 0, FU)
-          } else if (cU) {
-            if (pU.y += RU, ZU)
-              for (let UU = 0; UU < RU; ++UU) IU[UU] = IU[ZU + UU]
-          } else ZU && (IU = dU(IU, ZU));
-          return pU.b = CU, IU
+            if (RC != xC)
+              for (; xC < bC.length;) bC[RC++] = bC[xC++];
+            else RC = bC.length;
+            wC ? FC.y += RC : bC = gC(bC, 0, RC)
+          } else if (wC) {
+            if (FC.y += HC, xC)
+              for (let CC = 0; CC < HC; ++CC) bC[CC] = bC[xC + CC]
+          } else xC && (bC = gC(bC, xC));
+          return FC.b = fC, bC
         }
-        hU(2)
+        GC(2)
       }
     },
-    FU = (UU, pU) => {
-      if (1 == UU.length) return UU[0];
-      const EU = new aU(pU);
-      for (let aU = 0, cU = 0; aU < UU.length; ++aU) {
-        const pU = UU[aU];
-        EU.set(pU, cU), cU += pU.length
+    RC = (CC, FC) => {
+      if (1 == CC.length) return CC[0];
+      const IC = new zC(FC);
+      for (let zC = 0, wC = 0; zC < CC.length; ++zC) {
+        const FC = CC[zC];
+        IC.set(FC, wC), wC += FC.length
       }
-      return EU
+      return IC
     };
-  class PU {
+  class OC {
     output = null;
     decoded = 0;
     done = !1;
@@ -485,94 +485,94 @@
     held = 0;
     needed = 18;
     size;
-    constructor(UU) {
-      this.size = UU
+    constructor(CC) {
+      this.size = CC
     }
-    push(UU) {
+    push(CC) {
       if (this.done) return;
-      if (this.parts.push(UU), this.held += UU.length, this.held < this.needed) return;
-      const pU = FU(this.parts, this.held);
-      let EU = this.st;
-      if (!EU) {
-        const UU = vU(pU, new aU(0));
-        "number" != typeof UU && UU.u === this.size || hU(0, `not a zstd frame of ${this.size} bytes`), EU = this.st = vU(pU, 1), EU.e = 0, this.output = EU.w
+      if (this.parts.push(CC), this.held += CC.length, this.held < this.needed) return;
+      const FC = RC(this.parts, this.held);
+      let IC = this.st;
+      if (!IC) {
+        const CC = pC(FC, new zC(0));
+        "number" != typeof CC && CC.u === this.size || GC(0, `not a zstd frame of ${this.size} bytes`), IC = this.st = pC(FC, 1), IC.e = 0, this.output = IC.w
       }
       for (;;) {
-        const UU = pU.length - EU.b;
-        if (UU < 3) {
+        const CC = FC.length - IC.b;
+        if (CC < 3) {
           this.needed = 3;
           break
         }
-        const aU = pU[EU.b],
-          cU = aU >> 1 & 3;
-        3 == cU && hU(2);
-        const XU = aU >> 3 | pU[EU.b + 1] << 5 | pU[EU.b + 2] << 13;
-        XU > EU.m && hU(0), 0 == cU && EU.y + XU > EU.u && hU(0);
-        const dU = 1 == cU ? 4 : 3 + XU;
-        if (UU < dU) {
-          this.needed = dU;
+        const zC = FC[IC.b],
+          wC = zC >> 1 & 3;
+        3 == wC && GC(2);
+        const cC = zC >> 3 | FC[IC.b + 1] << 5 | FC[IC.b + 2] << 13;
+        cC > IC.m && GC(0), 0 == wC && IC.y + cC > IC.u && GC(0);
+        const gC = 1 == wC ? 4 : 3 + cC;
+        if (CC < gC) {
+          this.needed = gC;
           break
         }
-        if (RU(pU, EU, EU.w) || hU(5), EU.e = EU.y, (EU.y > EU.u || EU.l && EU.y != EU.u) && hU(0), EU.l) {
+        if (HC(FC, IC, IC.w) || GC(5), IC.e = IC.y, (IC.y > IC.u || IC.l && IC.y != IC.u) && GC(0), IC.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = EU.y;
-      const cU = pU.subarray(EU.b);
-      this.parts = cU.length ? [cU] : [], this.held = cU.length, EU.b = 0
+      this.decoded = IC.y;
+      const wC = FC.subarray(IC.b);
+      this.parts = wC.length ? [wC] : [], this.held = wC.length, IC.b = 0
     }
   }
-  class IU {
+  class bC {
     post;
     href = "";
-    XA = null;
+    Cn = null;
     given = 0;
     stopped = !1;
-    constructor(UU) {
-      this.post = UU
+    constructor(CC) {
+      this.post = CC
     }
-    take(pU) {
+    take(FC) {
       if (!this.stopped) try {
-        this.answer(pU)
-      } catch (aU) {
-        this.stop(aU instanceof RangeError ? `out of memory decoding ${this.href}: ${UU(aU)}` : `${this.href} did not decode: ${UU(aU)}`)
+        this.answer(FC)
+      } catch (zC) {
+        this.stop(zC instanceof RangeError ? `out of memory decoding ${this.href}: ${CC(zC)}` : `${this.href} did not decode: ${CC(zC)}`)
       }
     }
-    answer(UU) {
-      if (null === this.XA) {
-        const [pU, aU] = UU;
-        return this.href = pU, void(this.XA = new PU(aU))
+    answer(CC) {
+      if (null === this.Cn) {
+        const [FC, zC] = CC;
+        return this.href = FC, void(this.Cn = new OC(zC))
       }
-      if (null === UU) return void this.stop(`${this.href} ended before its module did`);
-      const pU = this.XA;
-      pU.push(UU);
+      if (null === CC) return void this.stop(`${this.href} ended before its module did`);
+      const FC = this.Cn;
+      FC.push(CC);
       const {
-        output: aU,
-        decoded: EU
-      } = pU;
-      if (null !== aU && EU > this.given) {
-        const UU = aU.slice(this.given, EU).buffer;
-        this.given = EU, this.post(UU, [UU])
+        output: zC,
+        decoded: IC
+      } = FC;
+      if (null !== zC && IC > this.given) {
+        const CC = zC.slice(this.given, IC).buffer;
+        this.given = IC, this.post(CC, [CC])
       }
-      pU.done && this.stop(!0)
+      FC.done && this.stop(!0)
     }
-    stop(UU) {
-      this.stopped = !0, this.post(UU)
+    stop(CC) {
+      this.stopped = !0, this.post(CC)
     }
   }
-  const ZU = globalThis.WorkerGlobalScope;
-  if (void 0 !== ZU && globalThis instanceof ZU) {
-    const UU = globalThis,
-      pU = new IU((function(pU) {
-        let aU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        UU.postMessage(pU, aU)
+  const xC = globalThis.WorkerGlobalScope;
+  if (void 0 !== xC && globalThis instanceof xC) {
+    const CC = globalThis,
+      FC = new bC((function(FC) {
+        let zC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        CC.postMessage(FC, zC)
       }));
-    UU.addEventListener("message", (UU => {
+    CC.addEventListener("message", (CC => {
       let {
-        data: aU
-      } = UU;
-      pU.take(aU)
+        data: zC
+      } = CC;
+      FC.take(zC)
     }))
   }
 })();

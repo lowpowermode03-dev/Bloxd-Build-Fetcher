@@ -1,2453 +1,2453 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  14370: (UU, pU) => {
-    pU.discordURLBuilder = function(UU) {
-      var pU;
-      const aU = (null === (pU = null === window || void 0 === window ? void 0 : window.location) || void 0 === pU ? void 0 : pU.hostname) || "localhost",
-        EU = UU.hostname.split("."),
-        cU = !UU.hostname.includes("trycloudflare.com") && !UU.hostname.includes("discordsays.com") && EU.length > 2 ? `/${EU[0]}` : "";
-      return UU.pathname.startsWith("/.proxy") ? `${UU.protocol}//${aU}${cU}${UU.pathname}${UU.search}` : `${UU.protocol}//${aU}/.proxy/colyseus${cU}${UU.pathname}${UU.search}`
+  14436: (CC, FC) => {
+    FC.discordURLBuilder = function(CC) {
+      var FC;
+      const zC = (null === (FC = null === window || void 0 === window ? void 0 : window.location) || void 0 === FC ? void 0 : FC.hostname) || "localhost",
+        IC = CC.hostname.split("."),
+        wC = !CC.hostname.includes("trycloudflare.com") && !CC.hostname.includes("discordsays.com") && IC.length > 2 ? `/${IC[0]}` : "";
+      return CC.pathname.startsWith("/.proxy") ? `${CC.protocol}//${zC}${wC}${CC.pathname}${CC.search}` : `${CC.protocol}//${zC}/.proxy/colyseus${wC}${CC.pathname}${CC.search}`
     }
   },
-  14360: (UU, pU, aU) => {
-    var EU, cU, XU, dU, HU = aU(14258),
-      sU = aU(14362),
-      hU = aU(14315);
-    EU = new WeakMap, cU = new WeakMap, XU = new WeakMap, dU = new WeakMap, pU.Auth = class {
-      constructor(UU) {
-        this.http = UU, this.settings = {
+  14427: (CC, FC, zC) => {
+    var IC, wC, cC, gC, yC = zC(14325),
+      kC = zC(14434),
+      GC = zC(14383);
+    IC = new WeakMap, wC = new WeakMap, cC = new WeakMap, gC = new WeakMap, FC.Auth = class {
+      constructor(CC) {
+        this.http = CC, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, EU.set(this, !1), cU.set(this, void 0), XU.set(this, void 0), dU.set(this, hU.createNanoEvents()), sU.getItem(this.settings.key, (UU => this.token = UU))
+        }, IC.set(this, !1), wC.set(this, void 0), cC.set(this, void 0), gC.set(this, GC.createNanoEvents()), kC.getItem(this.settings.key, (CC => this.token = CC))
       }
-      set token(UU) {
-        this.http.authToken = UU
+      set token(CC) {
+        this.http.authToken = CC
       }
       get token() {
         return this.http.authToken
       }
-      onChange(UU) {
-        const pU = HU.__classPrivateFieldGet(this, dU, "f").on("change", UU);
-        return HU.__classPrivateFieldGet(this, EU, "f") || HU.__classPrivateFieldSet(this, cU, new Promise(((UU, pU) => {
-          this.getUserData().then((UU => {
-            this.emitChange(Object.assign(Object.assign({}, UU), {
+      onChange(CC) {
+        const FC = yC.__classPrivateFieldGet(this, gC, "f").on("change", CC);
+        return yC.__classPrivateFieldGet(this, IC, "f") || yC.__classPrivateFieldSet(this, wC, new Promise(((CC, FC) => {
+          this.getUserData().then((CC => {
+            this.emitChange(Object.assign(Object.assign({}, CC), {
               token: this.token
             }))
-          })).catch((UU => {
+          })).catch((CC => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            UU()
+            CC()
           }))
-        })), "f"), HU.__classPrivateFieldSet(this, EU, !0, "f"), pU
+        })), "f"), yC.__classPrivateFieldSet(this, IC, !0, "f"), FC
       }
       getUserData() {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(UU, pU, aU) {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
-          const EU = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(CC, FC, zC) {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
+          const IC = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: UU,
-              password: pU,
-              options: aU
+              email: CC,
+              password: FC,
+              options: zC
             }
           })).data;
-          return this.emitChange(EU), EU
+          return this.emitChange(IC), IC
         }))
       }
-      signInWithEmailAndPassword(UU, pU) {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
-          const aU = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(CC, FC) {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
+          const zC = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: UU,
-              password: pU
+              email: CC,
+              password: FC
             }
           })).data;
-          return this.emitChange(aU), aU
+          return this.emitChange(zC), zC
         }))
       }
-      signInAnonymously(UU) {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
-          const pU = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(CC) {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
+          const FC = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: UU
+              options: CC
             }
           })).data;
-          return this.emitChange(pU), pU
+          return this.emitChange(FC), FC
         }))
       }
-      sendPasswordResetEmail(UU) {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(CC) {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: UU
+              email: CC
             }
           })).data
         }))
       }
-      signInWithProvider(UU) {
-        return HU.__awaiter(this, arguments, void 0, (function*(UU) {
-          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((aU, EU) => {
-            const cU = pU.width || 480,
-              dU = pU.height || 768,
-              sU = this.token ? `?token=${this.token}` : "",
-              hU = `Login with ${UU[0].toUpperCase()+UU.substring(1)}`,
-              DU = this.http.client.getHttpEndpoint(`${pU.prefix||`${this.settings.path}/provider`}/${UU}${sU}`),
-              vU = screen.width / 2 - cU / 2,
-              AU = screen.height / 2 - dU / 2;
-            HU.__classPrivateFieldSet(this, XU, window.open(DU, hU, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + cU + ", height=" + dU + ", top=" + AU + ", left=" + vU), "f");
-            const nU = UU => {
-                void 0 === UU.data.user && void 0 === UU.data.token || (clearInterval(MU), HU.__classPrivateFieldGet(this, XU, "f").close(), HU.__classPrivateFieldSet(this, XU, void 0, "f"), window.removeEventListener("message", nU), void 0 !== UU.data.error ? EU(UU.data.error) : (aU(UU.data), this.emitChange(UU.data)))
+      signInWithProvider(CC) {
+        return yC.__awaiter(this, arguments, void 0, (function*(CC) {
+          let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((zC, IC) => {
+            const wC = FC.width || 480,
+              gC = FC.height || 768,
+              kC = this.token ? `?token=${this.token}` : "",
+              GC = `Login with ${CC[0].toUpperCase()+CC.substring(1)}`,
+              vC = this.http.client.getHttpEndpoint(`${FC.prefix||`${this.settings.path}/provider`}/${CC}${kC}`),
+              pC = screen.width / 2 - wC / 2,
+              nC = screen.height / 2 - gC / 2;
+            yC.__classPrivateFieldSet(this, cC, window.open(vC, GC, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + wC + ", height=" + gC + ", top=" + nC + ", left=" + pC), "f");
+            const MC = CC => {
+                void 0 === CC.data.user && void 0 === CC.data.token || (clearInterval(NC), yC.__classPrivateFieldGet(this, cC, "f").close(), yC.__classPrivateFieldSet(this, cC, void 0, "f"), window.removeEventListener("message", MC), void 0 !== CC.data.error ? IC(CC.data.error) : (zC(CC.data), this.emitChange(CC.data)))
               },
-              MU = setInterval((() => {
-                HU.__classPrivateFieldGet(this, XU, "f") && !HU.__classPrivateFieldGet(this, XU, "f").closed || (HU.__classPrivateFieldSet(this, XU, void 0, "f"), EU("Fp"), window.removeEventListener("message", nU))
+              NC = setInterval((() => {
+                yC.__classPrivateFieldGet(this, cC, "f") && !yC.__classPrivateFieldGet(this, cC, "f").closed || (yC.__classPrivateFieldSet(this, cC, void 0, "f"), IC("EF"), window.removeEventListener("message", MC))
               }), 200);
-            window.addEventListener("message", nU)
+            window.addEventListener("message", MC)
           }))
         }))
       }
       signOut() {
-        return HU.__awaiter(this, void 0, void 0, (function*() {
+        return yC.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(UU) {
-        void 0 !== UU.token && (this.token = UU.token, null === UU.token ? sU.removeItem(this.settings.key) : sU.setItem(this.settings.key, UU.token)), HU.__classPrivateFieldGet(this, dU, "f").emit("change", UU)
+      emitChange(CC) {
+        void 0 !== CC.token && (this.token = CC.token, null === CC.token ? kC.removeItem(this.settings.key) : kC.setItem(this.settings.key, CC.token)), yC.__classPrivateFieldGet(this, gC, "f").emit("change", CC)
       }
     }
   },
-  14250: (UU, pU, aU) => {
-    var EU, cU = aU(14258),
-      XU = aU(14261),
-      dU = aU(14264),
-      HU = aU(14342),
-      sU = aU(14360),
-      hU = aU(14370);
-    class DU extends Error {
-      constructor(UU, pU) {
-        super(UU), this.code = pU, this.name = "MatchMakeError", Object.setPrototypeOf(this, DU.prototype)
+  14320: (CC, FC, zC) => {
+    var IC, wC = zC(14325),
+      cC = zC(14332),
+      gC = zC(14341),
+      yC = zC(14411),
+      kC = zC(14427),
+      GC = zC(14436);
+    class vC extends Error {
+      constructor(CC, FC) {
+        super(CC), this.code = FC, this.name = "MatchMakeError", Object.setPrototypeOf(this, vC.prototype)
       }
     }
-    const vU = "undefined" !== typeof window && "undefined" !== typeof(null === (EU = null === window || void 0 === window ? void 0 : window.location) || void 0 === EU ? void 0 : EU.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class AU {
+    const pC = "undefined" !== typeof window && "undefined" !== typeof(null === (IC = null === window || void 0 === window ? void 0 : window.location) || void 0 === IC ? void 0 : IC.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class nC {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vU,
-          pU = arguments.length > 1 ? arguments[1] : void 0;
-        var aU, EU;
-        if ("string" === typeof UU) {
-          const pU = UU.startsWith("/") ? new URL(UU, vU) : new URL(UU),
-            aU = "https:" === pU.protocol || "wss:" === pU.protocol,
-            EU = Number(pU.port || (aU ? 443 : 80));
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pC,
+          FC = arguments.length > 1 ? arguments[1] : void 0;
+        var zC, IC;
+        if ("string" === typeof CC) {
+          const FC = CC.startsWith("/") ? new URL(CC, pC) : new URL(CC),
+            zC = "https:" === FC.protocol || "wss:" === FC.protocol,
+            IC = Number(FC.port || (zC ? 443 : 80));
           this.settings = {
-            hostname: pU.hostname,
-            pathname: pU.pathname,
-            port: EU,
-            secure: aU,
-            searchParams: pU.searchParams.toString() || void 0
+            hostname: FC.hostname,
+            pathname: FC.pathname,
+            port: IC,
+            secure: zC,
+            searchParams: FC.searchParams.toString() || void 0
           }
-        } else void 0 === UU.port && (UU.port = UU.secure ? 443 : 80), void 0 === UU.pathname && (UU.pathname = ""), this.settings = UU;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new HU.HTTP(this, (null === pU || void 0 === pU ? void 0 : pU.headers) || {}), this.auth = new sU.Auth(this.http), this.urlBuilder = null === pU || void 0 === pU ? void 0 : pU.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (EU = null === (aU = null === window || void 0 === window ? void 0 : window.location) || void 0 === aU ? void 0 : aU.hostname) || void 0 === EU ? void 0 : EU.includes("discordsays.com")) && (this.urlBuilder = hU.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === CC.port && (CC.port = CC.secure ? 443 : 80), void 0 === CC.pathname && (CC.pathname = ""), this.settings = CC;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new yC.HTTP(this, (null === FC || void 0 === FC ? void 0 : FC.headers) || {}), this.auth = new kC.Auth(this.http), this.urlBuilder = null === FC || void 0 === FC ? void 0 : FC.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (IC = null === (zC = null === window || void 0 === window ? void 0 : window.location) || void 0 === zC ? void 0 : zC.hostname) || void 0 === IC ? void 0 : IC.includes("discordsays.com")) && (this.urlBuilder = GC.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(UU) {
-        return cU.__awaiter(this, arguments, void 0, (function*(UU) {
-          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            aU = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", UU, pU, aU)
+      joinOrCreate(CC) {
+        return wC.__awaiter(this, arguments, void 0, (function*(CC) {
+          let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            zC = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", CC, FC, zC)
         }))
       }
-      create(UU) {
-        return cU.__awaiter(this, arguments, void 0, (function*(UU) {
-          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            aU = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", UU, pU, aU)
+      create(CC) {
+        return wC.__awaiter(this, arguments, void 0, (function*(CC) {
+          let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            zC = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", CC, FC, zC)
         }))
       }
-      join(UU) {
-        return cU.__awaiter(this, arguments, void 0, (function*(UU) {
-          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            aU = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", UU, pU, aU)
+      join(CC) {
+        return wC.__awaiter(this, arguments, void 0, (function*(CC) {
+          let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            zC = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", CC, FC, zC)
         }))
       }
-      joinById(UU) {
-        return cU.__awaiter(this, arguments, void 0, (function*(UU) {
-          let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            aU = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", UU, pU, aU)
+      joinById(CC) {
+        return wC.__awaiter(this, arguments, void 0, (function*(CC) {
+          let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            zC = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", CC, FC, zC)
         }))
       }
-      reconnect(UU, pU) {
-        return cU.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof UU && "string" === typeof pU) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [aU, EU] = UU.split(":");
-          if (!aU || !EU) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", aU, {
-            reconnectionToken: EU
-          }, pU)
+      reconnect(CC, FC) {
+        return wC.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof CC && "string" === typeof FC) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [zC, IC] = CC.split(":");
+          if (!zC || !IC) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", zC, {
+            reconnectionToken: IC
+          }, FC)
         }))
       }
-      consumeSeatReservation(UU, pU, aU) {
-        return cU.__awaiter(this, void 0, void 0, (function*() {
-          const EU = this.createRoom(UU.room.name, pU);
-          EU.roomId = UU.room.roomId, EU.sessionId = UU.sessionId;
-          const dU = {
-            sessionId: EU.sessionId
+      consumeSeatReservation(CC, FC, zC) {
+        return wC.__awaiter(this, void 0, void 0, (function*() {
+          const IC = this.createRoom(CC.room.name, FC);
+          IC.roomId = CC.room.roomId, IC.sessionId = CC.sessionId;
+          const gC = {
+            sessionId: IC.sessionId
           };
-          UU.reconnectionToken && (dU.reconnectionToken = UU.reconnectionToken);
-          const HU = aU || EU;
-          return EU.connect(this.buildEndpoint(UU.room, dU, UU.protocol), UU.devMode && (() => cU.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${EU.roomId}'...`);
-            let aU = 0;
-            const XU = () => cU.__awaiter(this, void 0, void 0, (function*() {
-              aU++;
+          CC.reconnectionToken && (gC.reconnectionToken = CC.reconnectionToken);
+          const yC = zC || IC;
+          return IC.connect(this.buildEndpoint(CC.room, gC, CC.protocol), CC.devMode && (() => wC.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${IC.roomId}'...`);
+            let zC = 0;
+            const cC = () => wC.__awaiter(this, void 0, void 0, (function*() {
+              zC++;
               try {
-                yield this.consumeSeatReservation(UU, pU, HU), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${EU.roomId}'`)
-              } catch (cU) {
-                aU < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${aU} out of 8)`), setTimeout(XU, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(CC, FC, yC), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${IC.roomId}'`)
+              } catch (wC) {
+                zC < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${zC} out of 8)`), setTimeout(cC, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(XU, 2e3)
-          }))), HU, UU, this.http.headers), new Promise(((UU, pU) => {
-            const aU = (UU, aU) => pU(new XU.ServerError(UU, aU));
-            HU.onError.once(aU), HU.onJoin.once((() => {
-              HU.onError.remove(aU), setTimeout((() => {
+            setTimeout(cC, 2e3)
+          }))), yC, CC, this.http.headers), new Promise(((CC, FC) => {
+            const zC = (CC, zC) => FC(new cC.ServerError(CC, zC));
+            yC.onError.once(zC), yC.onJoin.once((() => {
+              yC.onError.remove(zC), setTimeout((() => {
                 try {
-                  const UU = [24, 41, 206, 74, 144, 44, 15, 221, 210, 34, 139, 201, 74, 254, 180, 226, 58, 154, 176, 228];
-                  UU && HU.Mq(128, new Uint8Array(UU))
+                  const CC = [24, 41, 206, 74, 144, 44, 15, 221, 210, 34, 139, 201, 74, 254, 180, 226, 58, 154, 176, 228];
+                  CC && yC.UH(128, new Uint8Array(CC))
                 } catch {}
-              }), 3e3), UU(HU)
+              }), 3e3), CC(yC)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(UU, pU) {
-        return cU.__awaiter(this, arguments, void 0, (function*(UU, pU) {
-          let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            EU = arguments.length > 3 ? arguments[3] : void 0,
-            cU = arguments.length > 4 ? arguments[4] : void 0;
-          const XU = (yield this.http.post(`matchmake/${UU}/${pU}`, {
+      createMatchMakeRequest(CC, FC) {
+        return wC.__awaiter(this, arguments, void 0, (function*(CC, FC) {
+          let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            IC = arguments.length > 3 ? arguments[3] : void 0,
+            wC = arguments.length > 4 ? arguments[4] : void 0;
+          const cC = (yield this.http.post(`matchmake/${CC}/${FC}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(aU)
+            body: JSON.stringify(zC)
           })).data;
-          if (XU.error) throw new DU(XU.error, XU.code);
-          return "reconnect" === UU && (XU.reconnectionToken = aU.reconnectionToken), yield this.consumeSeatReservation(XU, EU, cU)
+          if (cC.error) throw new vC(cC.error, cC.code);
+          return "reconnect" === CC && (cC.reconnectionToken = zC.reconnectionToken), yield this.consumeSeatReservation(cC, IC, wC)
         }))
       }
-      createRoom(UU, pU) {
-        return new dU.oM(UU, pU)
+      createRoom(CC, FC) {
+        return new gC.Fi(CC, FC)
       }
-      buildEndpoint(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          EU = this.settings.searchParams || "";
-        this.http.authToken && (pU._authToken = this.http.authToken);
-        for (const dU in pU) pU.hasOwnProperty(dU) && (EU += (EU ? "&" : "") + `${dU}=${pU[dU]}`);
-        "h3" === aU && (aU = "http");
-        let cU = this.settings.secure ? `${aU}s://` : `${aU}://`;
-        UU.publicAddress ? cU += `${UU.publicAddress}` : cU += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const XU = `${cU}/${UU.processId}/${UU.roomId}?${EU}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(XU)) : XU
+      buildEndpoint(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          IC = this.settings.searchParams || "";
+        this.http.authToken && (FC._authToken = this.http.authToken);
+        for (const gC in FC) FC.hasOwnProperty(gC) && (IC += (IC ? "&" : "") + `${gC}=${FC[gC]}`);
+        "h3" === zC && (zC = "http");
+        let wC = this.settings.secure ? `${zC}s://` : `${zC}://`;
+        CC.publicAddress ? wC += `${CC.publicAddress}` : wC += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const cC = `${wC}/${CC.processId}/${CC.roomId}?${IC}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(cC)) : cC
       }
       getHttpEndpoint() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const pU = UU.startsWith("/") ? UU : `/${UU}`;
-        let aU = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${pU}`;
-        return this.settings.searchParams && (aU += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(aU)) : aU
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const FC = CC.startsWith("/") ? CC : `/${CC}`;
+        let zC = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${FC}`;
+        return this.settings.searchParams && (zC += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(zC)) : zC
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    AU.VERSION = "0.16.22", pU.Client = AU, pU.MatchMakeError = DU
+    nC.VERSION = "0.16.22", FC.Client = nC, FC.MatchMakeError = vC
   },
-  14269: (UU, pU, aU) => {
-    var EU = aU(14274),
-      cU = aU(14289);
-    pU.Connection = class {
-      constructor(UU) {
-        if (this.events = {}, "h3" === UU) this.transport = new EU.H3TransportTransport(this.events);
-        else this.transport = new cU.WebSocketTransport(this.events)
+  14349: (CC, FC, zC) => {
+    var IC = zC(14354),
+      wC = zC(14363);
+    FC.Connection = class {
+      constructor(CC) {
+        if (this.events = {}, "h3" === CC) this.transport = new IC.H3TransportTransport(this.events);
+        else this.transport = new wC.WebSocketTransport(this.events)
       }
-      connect(UU, pU) {
-        this.transport.connect.call(this.transport, UU, pU)
+      connect(CC, FC) {
+        this.transport.connect.call(this.transport, CC, FC)
       }
-      send(UU) {
-        this.transport.send(UU)
+      send(CC) {
+        this.transport.send(CC)
       }
-      sendUnreliable(UU) {
-        this.transport.sendUnreliable(UU)
+      sendUnreliable(CC) {
+        this.transport.sendUnreliable(CC)
       }
-      close(UU, pU) {
-        this.transport.close(UU, pU)
+      close(CC, FC) {
+        this.transport.close(CC, FC)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  14342: (UU, pU, aU) => {
-    var EU = aU(14261);
+  14411: (CC, FC, zC) => {
+    var IC = zC(14332);
 
-    function cU(UU) {
-      var pU = Object.create(null);
-      return UU && Object.keys(UU).forEach((function(aU) {
-        if ("default" !== aU) {
-          var EU = Object.getOwnPropertyDescriptor(UU, aU);
-          Object.defineProperty(pU, aU, EU.get ? EU : {
+    function wC(CC) {
+      var FC = Object.create(null);
+      return CC && Object.keys(CC).forEach((function(zC) {
+        if ("default" !== zC) {
+          var IC = Object.getOwnPropertyDescriptor(CC, zC);
+          Object.defineProperty(FC, zC, IC.get ? IC : {
             enumerable: !0,
             get: function() {
-              return UU[aU]
+              return CC[zC]
             }
           })
         }
-      })), pU.default = UU, Object.freeze(pU)
+      })), FC.default = CC, Object.freeze(FC)
     }
-    var XU = cU(aU(14351));
-    pU.HTTP = class {
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = UU, this.headers = pU
+    var cC = wC(zC(14418));
+    FC.HTTP = class {
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = CC, this.headers = FC
       }
-      get(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", UU, pU)
+      get(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", CC, FC)
       }
-      post(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", UU, pU)
+      post(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", CC, FC)
       }
-      del(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", UU, pU)
+      del(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", CC, FC)
       }
-      put(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", UU, pU)
+      put(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", CC, FC)
       }
-      request(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return XU[UU](this.client.getHttpEndpoint(pU), this.getOptions(aU)).catch((UU => {
-          var pU;
-          if (UU.aborted) throw new EU.AbortError("Request aborted");
-          const aU = UU.statusCode,
-            cU = (null === (pU = UU.data) || void 0 === pU ? void 0 : pU.error) || UU.statusMessage || UU.message;
-          if (!aU && !cU) throw UU;
-          throw new EU.ServerError(aU, cU)
+      request(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return cC[CC](this.client.getHttpEndpoint(FC), this.getOptions(zC)).catch((CC => {
+          var FC;
+          if (CC.aborted) throw new IC.AbortError("Request aborted");
+          const zC = CC.statusCode,
+            wC = (null === (FC = CC.data) || void 0 === FC ? void 0 : FC.error) || CC.statusMessage || CC.message;
+          if (!zC && !wC) throw CC;
+          throw new IC.ServerError(zC, wC)
         }))
       }
-      getOptions(UU) {
-        return UU.headers = Object.assign({}, this.headers, UU.headers), this.authToken && (UU.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (UU.withCredentials = !0), UU
+      getOptions(CC) {
+        return CC.headers = Object.assign({}, this.headers, CC.headers), this.authToken && (CC.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (CC.withCredentials = !0), CC
       }
     }
   },
-  14302: (UU, pU) => {
-    var aU, EU;
-    pU.Protocol = void 0, (aU = pU.Protocol || (pU.Protocol = {}))[aU.HANDSHAKE = 9] = "HANDSHAKE", aU[aU.JOIN_ROOM = 10] = "JOIN_ROOM", aU[aU.ERROR = 11] = "ERROR", aU[aU.LEAVE_ROOM = 12] = "LEAVE_ROOM", aU[aU.ROOM_DATA = 13] = "ROOM_DATA", aU[aU.ROOM_STATE = 14] = "ROOM_STATE", aU[aU.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", aU[aU.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", aU[aU.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", pU.ErrorCode = void 0, (EU = pU.ErrorCode || (pU.ErrorCode = {}))[EU.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", EU[EU.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", EU[EU.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", EU[EU.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", EU[EU.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", EU[EU.AUTH_FAILED = 4215] = "AUTH_FAILED", EU[EU.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  14371: (CC, FC) => {
+    var zC, IC;
+    FC.Protocol = void 0, (zC = FC.Protocol || (FC.Protocol = {}))[zC.HANDSHAKE = 9] = "HANDSHAKE", zC[zC.JOIN_ROOM = 10] = "JOIN_ROOM", zC[zC.ERROR = 11] = "ERROR", zC[zC.LEAVE_ROOM = 12] = "LEAVE_ROOM", zC[zC.ROOM_DATA = 13] = "ROOM_DATA", zC[zC.ROOM_STATE = 14] = "ROOM_STATE", zC[zC.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", zC[zC.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", zC[zC.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", FC.ErrorCode = void 0, (IC = FC.ErrorCode || (FC.ErrorCode = {}))[IC.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", IC[IC.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", IC[IC.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", IC[IC.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", IC[IC.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", IC[IC.AUTH_FAILED = 4215] = "AUTH_FAILED", IC[IC.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  14264: (UU, pU, aU) => {
-    var EU = aU(14269),
-      cU = aU(14302),
-      XU = aU(14311),
-      dU = aU(14315),
-      HU = aU(14323),
-      sU = aU(14280),
-      hU = aU(14329),
-      DU = aU(14261),
-      vU = aU(14337);
-    class AU {
-      constructor(UU, pU) {
-        this.onStateChange = HU.createSignal(), this.onError = HU.createSignal(), this.JC = HU.createSignal(), this.onJoin = HU.createSignal(), this.hasJoined = !1, this.onMessageHandlers = dU.createNanoEvents(), this.roomId = null, this.name = UU, this.packr = new vU.Packr, this.packr.encode(void 0), pU && (this.jK = new(XU.getSerializer("schema")), this.rootSchema = pU, this.jK.state = new pU), this.onError(((UU, pU) => {
-          var aU;
-          return null === (aU = console.warn) || void 0 === aU ? void 0 : aU.call(console, `colyseus.js - onError => (${UU}) ${pU}`)
-        })), this.JC((() => this.GA()))
+  14341: (CC, FC, zC) => {
+    var IC = zC(14349),
+      wC = zC(14371),
+      cC = zC(14377),
+      gC = zC(14383),
+      yC = zC(14392),
+      kC = zC(14361),
+      GC = zC(14400),
+      vC = zC(14332),
+      pC = zC(14408);
+    class nC {
+      constructor(CC, FC) {
+        this.onStateChange = yC.createSignal(), this.onError = yC.createSignal(), this.iW = yC.createSignal(), this.onJoin = yC.createSignal(), this.hasJoined = !1, this.onMessageHandlers = gC.createNanoEvents(), this.roomId = null, this.name = CC, this.packr = new pC.Packr, this.packr.encode(void 0), FC && (this.LJ = new(cC.getSerializer("schema")), this.rootSchema = FC, this.LJ.state = new FC), this.onError(((CC, FC) => {
+          var zC;
+          return null === (zC = console.warn) || void 0 === zC ? void 0 : zC.call(console, `colyseus.js - onError => (${CC}) ${FC}`)
+        })), this.iW((() => this.Bn()))
       }
-      connect(UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          cU = arguments.length > 3 ? arguments[3] : void 0,
-          XU = arguments.length > 4 ? arguments[4] : void 0;
-        const dU = new EU.Connection(cU.protocol);
-        if (aU.connection = dU, dU.events.onmessage = AU.prototype.onMessageCallback.bind(aU), dU.events.onclose = function(UU) {
-            var EU;
-            if (!aU.hasJoined) return null === (EU = console.warn) || void 0 === EU || EU.call(console, `Room connection was closed unexpectedly (${UU.code}): ${UU.reason}`), void aU.onError.invoke(UU.code, UU.reason);
-            UU.code === DU.CloseCode.DEVMODE_RESTART && pU ? pU() : (aU.JC.invoke(UU.code, UU.reason), aU.destroy())
-          }, dU.events.onerror = function(UU) {
-            var pU;
-            null === (pU = console.warn) || void 0 === pU || pU.call(console, `Room, onError (${UU.code}): ${UU.reason}`), aU.onError.invoke(UU.code, UU.reason)
-          }, "h3" === cU.protocol) {
-          const pU = new URL(UU);
-          dU.connect(pU.origin, cU)
-        } else dU.connect(UU, XU)
+      connect(CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          wC = arguments.length > 3 ? arguments[3] : void 0,
+          cC = arguments.length > 4 ? arguments[4] : void 0;
+        const gC = new IC.Connection(wC.protocol);
+        if (zC.connection = gC, gC.events.onmessage = nC.prototype.onMessageCallback.bind(zC), gC.events.onclose = function(CC) {
+            var IC;
+            if (!zC.hasJoined) return null === (IC = console.warn) || void 0 === IC || IC.call(console, `Room connection was closed unexpectedly (${CC.code}): ${CC.reason}`), void zC.onError.invoke(CC.code, CC.reason);
+            CC.code === vC.CloseCode.DEVMODE_RESTART && FC ? FC() : (zC.iW.invoke(CC.code, CC.reason), zC.destroy())
+          }, gC.events.onerror = function(CC) {
+            var FC;
+            null === (FC = console.warn) || void 0 === FC || FC.call(console, `Room, onError (${CC.code}): ${CC.reason}`), zC.onError.invoke(CC.code, CC.reason)
+          }, "h3" === wC.protocol) {
+          const FC = new URL(CC);
+          gC.connect(FC.origin, wC)
+        } else gC.connect(CC, cC)
       }
       leave() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((pU => {
-          this.JC((UU => pU(UU))), this.connection ? UU ? (this.packr.buffer[0] = cU.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.JC.invoke(DU.CloseCode.CONSENTED)
+        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((FC => {
+          this.iW((CC => FC(CC))), this.connection ? CC ? (this.packr.buffer[0] = wC.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.iW.invoke(vC.CloseCode.CONSENTED)
         }))
       }
-      NA(UU, pU) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(UU), pU)
+      hn(CC, FC) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(CC), FC)
       }
-      send(UU, pU) {
-        const aU = {
+      send(CC, FC) {
+        const zC = {
           offset: 1
         };
-        this.packr.buffer[0] = cU.Protocol.ROOM_DATA, "string" === typeof UU ? sU.encode.string(this.packr.buffer, UU, aU) : sU.encode.number(this.packr.buffer, UU, aU), this.packr.position = 0;
-        const EU = void 0 !== pU ? this.packr.pack(pU, 2048 + aU.offset) : this.packr.buffer.subarray(0, aU.offset);
-        this.connection.send(EU)
+        this.packr.buffer[0] = wC.Protocol.ROOM_DATA, "string" === typeof CC ? kC.encode.string(this.packr.buffer, CC, zC) : kC.encode.number(this.packr.buffer, CC, zC), this.packr.position = 0;
+        const IC = void 0 !== FC ? this.packr.pack(FC, 2048 + zC.offset) : this.packr.buffer.subarray(0, zC.offset);
+        this.connection.send(IC)
       }
-      sendUnreliable(UU, pU) {
-        const aU = {
+      sendUnreliable(CC, FC) {
+        const zC = {
           offset: 1
         };
-        this.packr.buffer[0] = cU.Protocol.ROOM_DATA, "string" === typeof UU ? sU.encode.string(this.packr.buffer, UU, aU) : sU.encode.number(this.packr.buffer, UU, aU), this.packr.position = 0;
-        const EU = void 0 !== pU ? this.packr.pack(pU, 2048 + aU.offset) : this.packr.buffer.subarray(0, aU.offset);
-        this.connection.sendUnreliable(EU)
+        this.packr.buffer[0] = wC.Protocol.ROOM_DATA, "string" === typeof CC ? kC.encode.string(this.packr.buffer, CC, zC) : kC.encode.number(this.packr.buffer, CC, zC), this.packr.position = 0;
+        const IC = void 0 !== FC ? this.packr.pack(FC, 2048 + zC.offset) : this.packr.buffer.subarray(0, zC.offset);
+        this.connection.sendUnreliable(IC)
       }
-      Mq(UU, pU) {
-        const aU = {
+      UH(CC, FC) {
+        const zC = {
           offset: 1
         };
-        if (this.packr.buffer[0] = cU.Protocol.ROOM_DATA_BYTES, "string" === typeof UU ? sU.encode.string(this.packr.buffer, UU, aU) : sU.encode.number(this.packr.buffer, UU, aU), pU.byteLength + aU.offset > this.packr.buffer.byteLength) {
-          const UU = new Uint8Array(aU.offset + pU.byteLength);
-          UU.set(this.packr.buffer), this.packr.useBuffer(UU)
+        if (this.packr.buffer[0] = wC.Protocol.ROOM_DATA_BYTES, "string" === typeof CC ? kC.encode.string(this.packr.buffer, CC, zC) : kC.encode.number(this.packr.buffer, CC, zC), FC.byteLength + zC.offset > this.packr.buffer.byteLength) {
+          const CC = new Uint8Array(zC.offset + FC.byteLength);
+          CC.set(this.packr.buffer), this.packr.useBuffer(CC)
         }
-        this.packr.buffer.set(pU, aU.offset), this.connection.send(this.packr.buffer.subarray(0, aU.offset + pU.byteLength))
+        this.packr.buffer.set(FC, zC.offset), this.connection.send(this.packr.buffer.subarray(0, zC.offset + FC.byteLength))
       }
       get state() {
-        return this.jK.getState()
+        return this.LJ.getState()
       }
-      GA() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.JC.clear(), this.onMessageHandlers.events = {}, this.jK instanceof hU.uZ && (this.jK.XA.root.callbacks = {})
+      Bn() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.iW.clear(), this.onMessageHandlers.events = {}, this.LJ instanceof GC.lE && (this.LJ.Cn.root.callbacks = {})
       }
-      onMessageCallback(UU) {
-        const pU = new Uint8Array(UU.data),
-          aU = {
+      onMessageCallback(CC) {
+        const FC = new Uint8Array(CC.data),
+          zC = {
             offset: 1
           },
-          EU = pU[0];
-        if (EU === cU.Protocol.JOIN_ROOM) {
-          const UU = sU.decode.utf8Read(pU, aU, pU[aU.offset++]);
-          if (this.serializerId = sU.decode.utf8Read(pU, aU, pU[aU.offset++]), !this.jK) {
-            const UU = XU.getSerializer(this.serializerId);
-            this.jK = new UU
+          IC = FC[0];
+        if (IC === wC.Protocol.JOIN_ROOM) {
+          const CC = kC.decode.utf8Read(FC, zC, FC[zC.offset++]);
+          if (this.serializerId = kC.decode.utf8Read(FC, zC, FC[zC.offset++]), !this.LJ) {
+            const CC = cC.getSerializer(this.serializerId);
+            this.LJ = new CC
           }
-          pU.byteLength > aU.offset && this.jK.handshake && this.jK.handshake(pU, aU), this.reconnectionToken = `${this.roomId}:${UU}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = cU.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (EU === cU.Protocol.ERROR) {
-          const UU = sU.decode.number(pU, aU),
-            EU = sU.decode.string(pU, aU);
-          this.onError.invoke(UU, EU)
-        } else if (EU === cU.Protocol.LEAVE_ROOM) this.leave();
-        else if (EU === cU.Protocol.ROOM_STATE) this.jK.setState(pU, aU), this.onStateChange.invoke(this.jK.getState());
-        else if (EU === cU.Protocol.ROOM_STATE_PATCH) this.jK.patch(pU, aU), this.onStateChange.invoke(this.jK.getState());
-        else if (EU === cU.Protocol.ROOM_DATA) {
-          const UU = sU.decode.stringCheck(pU, aU) ? sU.decode.string(pU, aU) : sU.decode.number(pU, aU),
-            EU = pU.byteLength > aU.offset ? vU.unpack(pU, {
-              start: aU.offset
+          FC.byteLength > zC.offset && this.LJ.handshake && this.LJ.handshake(FC, zC), this.reconnectionToken = `${this.roomId}:${CC}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = wC.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (IC === wC.Protocol.ERROR) {
+          const CC = kC.decode.number(FC, zC),
+            IC = kC.decode.string(FC, zC);
+          this.onError.invoke(CC, IC)
+        } else if (IC === wC.Protocol.LEAVE_ROOM) this.leave();
+        else if (IC === wC.Protocol.ROOM_STATE) this.LJ.setState(FC, zC), this.onStateChange.invoke(this.LJ.getState());
+        else if (IC === wC.Protocol.ROOM_STATE_PATCH) this.LJ.patch(FC, zC), this.onStateChange.invoke(this.LJ.getState());
+        else if (IC === wC.Protocol.ROOM_DATA) {
+          const CC = kC.decode.stringCheck(FC, zC) ? kC.decode.string(FC, zC) : kC.decode.number(FC, zC),
+            IC = FC.byteLength > zC.offset ? pC.unpack(FC, {
+              start: zC.offset
             }) : void 0;
-          this.dispatchMessage(UU, EU)
-        } else if (EU === cU.Protocol.ROOM_DATA_BYTES) {
-          const UU = sU.decode.stringCheck(pU, aU) ? sU.decode.string(pU, aU) : sU.decode.number(pU, aU);
-          this.dispatchMessage(UU, pU.subarray(aU.offset))
+          this.dispatchMessage(CC, IC)
+        } else if (IC === wC.Protocol.ROOM_DATA_BYTES) {
+          const CC = kC.decode.stringCheck(FC, zC) ? kC.decode.string(FC, zC) : kC.decode.number(FC, zC);
+          this.dispatchMessage(CC, FC.subarray(zC.offset))
         }
       }
-      dispatchMessage(UU, pU) {
-        var aU;
-        const EU = this.getMessageHandlerKey(UU);
-        this.onMessageHandlers.events[EU] ? this.onMessageHandlers.emit(EU, pU) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", UU, pU) : null === (aU = console.warn) || void 0 === aU || aU.call(console, `colyseus.js: onMessage() not registered for type '${UU}'.`)
+      dispatchMessage(CC, FC) {
+        var zC;
+        const IC = this.getMessageHandlerKey(CC);
+        this.onMessageHandlers.events[IC] ? this.onMessageHandlers.emit(IC, FC) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", CC, FC) : null === (zC = console.warn) || void 0 === zC || zC.call(console, `colyseus.js: onMessage() not registered for type '${CC}'.`)
       }
       destroy() {
-        this.jK && this.jK.teardown()
+        this.LJ && this.LJ.teardown()
       }
-      getMessageHandlerKey(UU) {
-        switch (typeof UU) {
+      getMessageHandlerKey(CC) {
+        switch (typeof CC) {
           case "string":
-            return UU;
+            return CC;
           case "number":
-            return `i${UU}`;
+            return `i${CC}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    pU.oM = AU
+    FC.Fi = nC
   },
-  14362: (UU, pU, aU) => {
-    var EU = aU(14258);
-    let cU;
+  14434: (CC, FC, zC) => {
+    var IC = zC(14325);
+    let wC;
 
-    function XU() {
-      if (!cU) try {
-        cU = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (UU) {}
-      return cU || "undefined" === typeof globalThis.indexedDB || (cU = new dU), cU || (cU = {
+    function cC() {
+      if (!wC) try {
+        wC = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (CC) {}
+      return wC || "undefined" === typeof globalThis.indexedDB || (wC = new gC), wC || (wC = {
         cache: {},
-        setItem: function(UU, pU) {
-          this.cache[UU] = pU
+        setItem: function(CC, FC) {
+          this.cache[CC] = FC
         },
-        getItem: function(UU) {
-          this.cache[UU]
+        getItem: function(CC) {
+          this.cache[CC]
         },
-        removeItem: function(UU) {
-          delete this.cache[UU]
+        removeItem: function(CC) {
+          delete this.cache[CC]
         }
-      }), cU
+      }), wC
     }
-    class dU {
+    class gC {
       constructor() {
-        this.dbPromise = new Promise((UU => {
-          const pU = indexedDB.open("_colyseus_storage", 1);
-          pU.onupgradeneeded = () => pU.result.createObjectStore("store"), pU.onsuccess = () => UU(pU.result)
+        this.dbPromise = new Promise((CC => {
+          const FC = indexedDB.open("_colyseus_storage", 1);
+          FC.onupgradeneeded = () => FC.result.createObjectStore("store"), FC.onsuccess = () => CC(FC.result)
         }))
       }
-      tx(UU, pU) {
-        return EU.__awaiter(this, void 0, void 0, (function*() {
-          const aU = (yield this.dbPromise).transaction("store", UU).objectStore("store");
-          return pU(aU)
+      tx(CC, FC) {
+        return IC.__awaiter(this, void 0, void 0, (function*() {
+          const zC = (yield this.dbPromise).transaction("store", CC).objectStore("store");
+          return FC(zC)
         }))
       }
-      setItem(UU, pU) {
-        return this.tx("readwrite", (aU => aU.put(pU, UU))).then()
+      setItem(CC, FC) {
+        return this.tx("readwrite", (zC => zC.put(FC, CC))).then()
       }
-      getItem(UU) {
-        return EU.__awaiter(this, void 0, void 0, (function*() {
-          const pU = yield this.tx("readonly", (pU => pU.get(UU)));
-          return new Promise((UU => {
-            pU.onsuccess = () => UU(pU.result)
+      getItem(CC) {
+        return IC.__awaiter(this, void 0, void 0, (function*() {
+          const FC = yield this.tx("readonly", (FC => FC.get(CC)));
+          return new Promise((CC => {
+            FC.onsuccess = () => CC(FC.result)
           }))
         }))
       }
-      removeItem(UU) {
-        return this.tx("readwrite", (pU => pU.delete(UU))).then()
+      removeItem(CC) {
+        return this.tx("readwrite", (FC => FC.delete(CC))).then()
       }
     }
-    pU.getItem = function(UU, pU) {
-      const aU = XU().getItem(UU);
-      "undefined" !== typeof Promise && aU instanceof Promise ? aU.then((UU => pU(UU))) : pU(aU)
-    }, pU.removeItem = function(UU) {
-      XU().removeItem(UU)
-    }, pU.setItem = function(UU, pU) {
-      XU().setItem(UU, pU)
+    FC.getItem = function(CC, FC) {
+      const zC = cC().getItem(CC);
+      "undefined" !== typeof Promise && zC instanceof Promise ? zC.then((CC => FC(CC))) : FC(zC)
+    }, FC.removeItem = function(CC) {
+      cC().removeItem(CC)
+    }, FC.setItem = function(CC, FC) {
+      cC().setItem(CC, FC)
     }
   },
-  14315: (UU, pU) => {
-    pU.createNanoEvents = () => ({
-      emit(UU) {
-        let pU = this.events[UU] || [];
-        for (var aU = arguments.length, EU = new Array(aU > 1 ? aU - 1 : 0), cU = 1; cU < aU; cU++) EU[cU - 1] = arguments[cU];
-        for (let XU = 0, dU = pU.length; XU < dU; XU++) pU[XU](...EU)
+  14383: (CC, FC) => {
+    FC.createNanoEvents = () => ({
+      emit(CC) {
+        let FC = this.events[CC] || [];
+        for (var zC = arguments.length, IC = new Array(zC > 1 ? zC - 1 : 0), wC = 1; wC < zC; wC++) IC[wC - 1] = arguments[wC];
+        for (let cC = 0, gC = FC.length; cC < gC; cC++) FC[cC](...IC)
       },
       events: {},
-      on(UU, pU) {
-        var aU;
-        return (null === (aU = this.events[UU]) || void 0 === aU ? void 0 : aU.push(pU)) || (this.events[UU] = [pU]), () => {
-          var aU;
-          this.events[UU] = null === (aU = this.events[UU]) || void 0 === aU ? void 0 : aU.filter((UU => pU !== UU))
+      on(CC, FC) {
+        var zC;
+        return (null === (zC = this.events[CC]) || void 0 === zC ? void 0 : zC.push(FC)) || (this.events[CC] = [FC]), () => {
+          var zC;
+          this.events[CC] = null === (zC = this.events[CC]) || void 0 === zC ? void 0 : zC.filter((CC => FC !== CC))
         }
       }
     })
   },
-  14323: (UU, pU) => {
-    class aU {
+  14392: (CC, FC) => {
+    class zC {
       constructor() {
         this.handlers = []
       }
-      register(UU) {
-        return this.handlers.push(UU), this
+      register(CC) {
+        return this.handlers.push(CC), this
       }
       invoke() {
-        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-        this.handlers.forEach((UU => UU.apply(this, pU)))
+        for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+        this.handlers.forEach((CC => CC.apply(this, FC)))
       }
       invokeAsync() {
-        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-        return Promise.all(this.handlers.map((UU => UU.apply(this, pU))))
+        for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+        return Promise.all(this.handlers.map((CC => CC.apply(this, FC))))
       }
-      remove(UU) {
-        const pU = this.handlers.indexOf(UU);
-        this.handlers[pU] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(CC) {
+        const FC = this.handlers.indexOf(CC);
+        this.handlers[FC] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    pU.EventEmitter = aU, pU.createSignal = function() {
-      const UU = new aU;
+    FC.EventEmitter = zC, FC.createSignal = function() {
+      const CC = new zC;
 
-      function pU(pU) {
-        return UU.register(pU, null === this)
+      function FC(FC) {
+        return CC.register(FC, null === this)
       }
-      return pU.once = pU => {
-        const aU = function() {
-          for (var EU = arguments.length, cU = new Array(EU), XU = 0; XU < EU; XU++) cU[XU] = arguments[XU];
-          pU.apply(this, cU), UU.remove(aU)
+      return FC.once = FC => {
+        const zC = function() {
+          for (var IC = arguments.length, wC = new Array(IC), cC = 0; cC < IC; cC++) wC[cC] = arguments[cC];
+          FC.apply(this, wC), CC.remove(zC)
         };
-        UU.register(aU)
-      }, pU.remove = pU => UU.remove(pU), pU.invoke = function() {
-        return UU.invoke(...arguments)
-      }, pU.invokeAsync = function() {
-        return UU.invokeAsync(...arguments)
-      }, pU.clear = () => UU.clear(), pU
+        CC.register(zC)
+      }, FC.remove = FC => CC.remove(FC), FC.invoke = function() {
+        return CC.invoke(...arguments)
+      }, FC.invokeAsync = function() {
+        return CC.invokeAsync(...arguments)
+      }, FC.clear = () => CC.clear(), FC
     }
   },
-  14261: (UU, pU) => {
-    var aU;
-    pU.CloseCode = void 0, (aU = pU.CloseCode || (pU.CloseCode = {}))[aU.CONSENTED = 4e3] = "CONSENTED", aU[aU.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class EU extends Error {
-      constructor(UU, pU) {
-        super(pU), this.name = "ServerError", this.code = UU
+  14332: (CC, FC) => {
+    var zC;
+    FC.CloseCode = void 0, (zC = FC.CloseCode || (FC.CloseCode = {}))[zC.CONSENTED = 4e3] = "CONSENTED", zC[zC.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class IC extends Error {
+      constructor(CC, FC) {
+        super(FC), this.name = "ServerError", this.code = CC
       }
     }
-    class cU extends Error {
-      constructor(UU) {
-        super(UU), this.name = "AbortError"
+    class wC extends Error {
+      constructor(CC) {
+        super(CC), this.name = "AbortError"
       }
     }
-    pU.AbortError = cU, pU.ServerError = EU
+    FC.AbortError = wC, FC.ServerError = IC
   },
-  14244: (UU, pU, aU) => {
-    aU(14247);
-    var EU = aU(14250),
-      cU = aU(14302),
-      XU = aU(14264),
-      dU = aU(14360),
-      HU = aU(14261),
-      sU = aU(14329),
-      hU = aU(14372),
-      DU = aU(14311);
-    DU.registerSerializer("schema", sU.uZ), DU.registerSerializer("none", hU.NoneSerializer), pU.Client = EU.Client, pU.MatchMakeError = EU.MatchMakeError, Object.defineProperty(pU, "ErrorCode", {
+  14309: (CC, FC, zC) => {
+    zC(14315);
+    var IC = zC(14320),
+      wC = zC(14371),
+      cC = zC(14341),
+      gC = zC(14427),
+      yC = zC(14332),
+      kC = zC(14400),
+      GC = zC(14440),
+      vC = zC(14377);
+    vC.registerSerializer("schema", kC.lE), vC.registerSerializer("none", GC.NoneSerializer), FC.Client = IC.Client, FC.MatchMakeError = IC.MatchMakeError, Object.defineProperty(FC, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return cU.ErrorCode
+        return wC.ErrorCode
       }
-    }), Object.defineProperty(pU, "Protocol", {
+    }), Object.defineProperty(FC, "Protocol", {
       enumerable: !0,
       get: function() {
-        return cU.Protocol
+        return wC.Protocol
       }
-    }), pU.oM = XU.oM, pU.Auth = dU.Auth, pU.ServerError = HU.ServerError, pU.uZ = sU.uZ, pU.getStateCallbacks = sU.getStateCallbacks, pU.registerSerializer = DU.registerSerializer
+    }), FC.Fi = cC.Fi, FC.Auth = gC.Auth, FC.ServerError = yC.ServerError, FC.lE = kC.lE, FC.getStateCallbacks = kC.getStateCallbacks, FC.registerSerializer = vC.registerSerializer
   },
-  14247: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = UU => null !== UU && "object" === typeof UU && UU.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  14315: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = CC => null !== CC && "object" === typeof CC && CC.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  14372: (UU, pU) => {
-    pU.NoneSerializer = class {
-      setState(UU) {}
+  14440: (CC, FC) => {
+    FC.NoneSerializer = class {
+      setState(CC) {}
       getState() {
         return null
       }
-      patch(UU) {}
+      patch(CC) {}
       teardown() {}
-      handshake(UU) {}
+      handshake(CC) {}
     }
   },
-  14329: (UU, pU, aU) => {
-    var EU = aU(14280);
-    pU.uZ = class {
-      setState(UU, pU) {
-        this.XA.decode(UU, pU)
+  14400: (CC, FC, zC) => {
+    var IC = zC(14361);
+    FC.lE = class {
+      setState(CC, FC) {
+        this.Cn.decode(CC, FC)
       }
       getState() {
         return this.state
       }
-      patch(UU, pU) {
-        return this.XA.decode(UU, pU)
+      patch(CC, FC) {
+        return this.Cn.decode(CC, FC)
       }
       teardown() {
-        this.XA.root.clearRefs()
+        this.Cn.root.clearRefs()
       }
-      handshake(UU, pU) {
-        this.state ? (EU.Reflection.decode(UU, pU), this.XA = new EU.Decoder(this.state)) : (this.XA = EU.Reflection.decode(UU, pU), this.state = this.XA.state)
+      handshake(CC, FC) {
+        this.state ? (IC.Reflection.decode(CC, FC), this.Cn = new IC.Decoder(this.state)) : (this.Cn = IC.Reflection.decode(CC, FC), this.state = this.Cn.state)
       }
-    }, pU.getStateCallbacks = function(UU) {
+    }, FC.getStateCallbacks = function(CC) {
       try {
-        return EU.getDecoderStateCallbacks(UU.jK.XA)
-      } catch (pU) {
+        return IC.getDecoderStateCallbacks(CC.LJ.Cn)
+      } catch (FC) {
         return
       }
     }
   },
-  14311: (UU, pU) => {
-    const aU = {};
-    pU.getSerializer = function(UU) {
-      const pU = aU[UU];
-      if (!pU) throw new Error("missing serializer: " + UU);
-      return pU
-    }, pU.registerSerializer = function(UU, pU) {
-      aU[UU] = pU
+  14377: (CC, FC) => {
+    const zC = {};
+    FC.getSerializer = function(CC) {
+      const FC = zC[CC];
+      if (!FC) throw new Error("missing serializer: " + CC);
+      return FC
+    }, FC.registerSerializer = function(CC, FC) {
+      zC[CC] = FC
     }
   },
-  14274: (UU, pU, aU) => {
-    var EU = aU(14258),
-      cU = aU(14280);
-    pU.H3TransportTransport = class {
-      constructor(UU) {
-        this.events = UU, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  14354: (CC, FC, zC) => {
+    var IC = zC(14325),
+      wC = zC(14361);
+    FC.H3TransportTransport = class {
+      constructor(CC) {
+        this.events = CC, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const aU = pU.fingerprint && {
+      connect(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const zC = FC.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(pU.fingerprint).buffer
+            value: new Uint8Array(FC.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(UU, aU), this.wt.ready.then((UU => {
-          console.log("WebTransport ready!", UU), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((UU => {
-            this.reader = UU.value.readable.getReader(), this.writer = UU.value.writable.getWriter(), this.sendSeatReservation(pU.room.roomId, pU.sessionId, pU.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((UU => {
-            console.error("failed to read incoming stream", UU), console.error("TODO: close the connection")
+        this.wt = new WebTransport(CC, zC), this.wt.ready.then((CC => {
+          console.log("WebTransport ready!", CC), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((CC => {
+            this.reader = CC.value.readable.getReader(), this.writer = CC.value.writable.getWriter(), this.sendSeatReservation(FC.room.roomId, FC.sessionId, FC.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((CC => {
+            console.error("failed to read incoming stream", CC), console.error("TODO: close the connection")
           }))
-        })).catch((UU => {
-          console.log("WebTransport not ready!", UU), this._close()
-        })), this.wt.closed.then((UU => {
-          console.log("WebTransport closed w/ success", UU), this.events.onclose({
-            code: UU.closeCode,
-            reason: UU.reason
+        })).catch((CC => {
+          console.log("WebTransport not ready!", CC), this._close()
+        })), this.wt.closed.then((CC => {
+          console.log("WebTransport closed w/ success", CC), this.events.onclose({
+            code: CC.closeCode,
+            reason: CC.reason
           })
-        })).catch((UU => {
-          console.log("WebTransport closed w/ error", UU), this.events.onerror(UU), this.events.onclose({
-            code: UU.closeCode,
-            reason: UU.reason
+        })).catch((CC => {
+          console.log("WebTransport closed w/ error", CC), this.events.onerror(CC), this.events.onclose({
+            code: CC.closeCode,
+            reason: CC.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(UU) {
-        const pU = cU.encode.number(this.lengthPrefixBuffer, UU.length, {
+      send(CC) {
+        const FC = wC.encode.number(this.lengthPrefixBuffer, CC.length, {
             offset: 0
           }),
-          aU = new Uint8Array(pU + UU.length);
-        aU.set(this.lengthPrefixBuffer.subarray(0, pU), 0), aU.set(UU, pU), this.writer.write(aU)
+          zC = new Uint8Array(FC + CC.length);
+        zC.set(this.lengthPrefixBuffer.subarray(0, FC), 0), zC.set(CC, FC), this.writer.write(zC)
       }
-      sendUnreliable(UU) {
-        const pU = cU.encode.number(this.lengthPrefixBuffer, UU.length, {
+      sendUnreliable(CC) {
+        const FC = wC.encode.number(this.lengthPrefixBuffer, CC.length, {
             offset: 0
           }),
-          aU = new Uint8Array(pU + UU.length);
-        aU.set(this.lengthPrefixBuffer.subarray(0, pU), 0), aU.set(UU, pU), this.unreliableWriter.write(aU)
+          zC = new Uint8Array(FC + CC.length);
+        zC.set(this.lengthPrefixBuffer.subarray(0, FC), 0), zC.set(CC, FC), this.unreliableWriter.write(zC)
       }
-      close(UU, pU) {
+      close(CC, FC) {
         try {
           this.wt.close({
-            closeCode: UU,
-            reason: pU
+            closeCode: CC,
+            reason: FC
           })
-        } catch (aU) {
-          console.error(aU)
+        } catch (zC) {
+          console.error(zC)
         }
       }
       readIncomingData() {
-        return EU.__awaiter(this, void 0, void 0, (function*() {
-          let UU;
+        return IC.__awaiter(this, void 0, void 0, (function*() {
+          let CC;
           for (; this.isOpen;) {
             try {
-              UU = yield this.reader.read();
-              const pU = UU.value,
-                aU = {
+              CC = yield this.reader.read();
+              const FC = CC.value,
+                zC = {
                   offset: 0
                 };
               do {
-                const UU = cU.decode.number(pU, aU);
+                const CC = wC.decode.number(FC, zC);
                 this.events.onmessage({
-                  data: pU.subarray(aU.offset, aU.offset + UU)
-                }), aU.offset += UU
-              } while (aU.offset < pU.length)
-            } catch (pU) {
-              -1 === pU.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", pU);
+                  data: FC.subarray(zC.offset, zC.offset + CC)
+                }), zC.offset += CC
+              } while (zC.offset < FC.length)
+            } catch (FC) {
+              -1 === FC.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", FC);
               break
             }
-            if (UU.done) break
+            if (CC.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return EU.__awaiter(this, void 0, void 0, (function*() {
-          let UU;
+        return IC.__awaiter(this, void 0, void 0, (function*() {
+          let CC;
           for (; this.isOpen;) {
             try {
-              UU = yield this.unreliableReader.read();
-              const pU = UU.value,
-                aU = {
+              CC = yield this.unreliableReader.read();
+              const FC = CC.value,
+                zC = {
                   offset: 0
                 };
               do {
-                const UU = cU.decode.number(pU, aU);
+                const CC = wC.decode.number(FC, zC);
                 this.events.onmessage({
-                  data: pU.subarray(aU.offset, aU.offset + UU)
-                }), aU.offset += UU
-              } while (aU.offset < pU.length)
-            } catch (pU) {
-              -1 === pU.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", pU);
+                  data: FC.subarray(zC.offset, zC.offset + CC)
+                }), zC.offset += CC
+              } while (zC.offset < FC.length)
+            } catch (FC) {
+              -1 === FC.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", FC);
               break
             }
-            if (UU.done) break
+            if (CC.done) break
           }
         }))
       }
-      sendSeatReservation(UU, pU, aU) {
-        const EU = {
+      sendSeatReservation(CC, FC, zC) {
+        const IC = {
             offset: 0
           },
-          XU = [];
-        cU.encode.string(XU, UU, EU), cU.encode.string(XU, pU, EU), aU && cU.encode.string(XU, aU, EU), this.writer.write(new Uint8Array(XU).buffer)
+          cC = [];
+        wC.encode.string(cC, CC, IC), wC.encode.string(cC, FC, IC), zC && wC.encode.string(cC, zC, IC), this.writer.write(new Uint8Array(cC).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  14289: (UU, pU, aU) => {
-    var EU = aU(14293);
-    const cU = globalThis.WebSocket || EU;
-    pU.WebSocketTransport = class {
-      constructor(UU) {
-        this.events = UU
+  14363: (CC, FC, zC) => {
+    var IC = zC(14366);
+    const wC = globalThis.WebSocket || IC;
+    FC.WebSocketTransport = class {
+      constructor(CC) {
+        this.events = CC
       }
-      send(UU) {
-        this.ws.send(UU)
+      send(CC) {
+        this.ws.send(CC)
       }
-      sendUnreliable(UU) {
+      sendUnreliable(CC) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(UU, pU) {
+      connect(CC, FC) {
         try {
-          this.ws = new cU(UU, {
-            headers: pU,
+          this.ws = new wC(CC, {
+            headers: FC,
             protocols: this.protocols
           })
-        } catch (aU) {
-          this.ws = new cU(UU, this.protocols)
+        } catch (zC) {
+          this.ws = new wC(CC, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(UU, pU) {
-        this.ws.close(UU, pU)
+      close(CC, FC) {
+        this.ws.close(CC, FC)
       }
       get isOpen() {
-        return this.ws.readyState === cU.OPEN
+        return this.ws.readyState === wC.OPEN
       }
     }
   },
-  14293: UU => {
-    UU.exports = function() {
+  14366: CC => {
+    CC.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  14351: (UU, pU, aU) => {
-    function EU(UU, pU) {
-      pU.headers = UU.headers || {}, pU.statusMessage = UU.statusText, pU.statusCode = UU.status, pU.data = UU.response
+  14418: (CC, FC, zC) => {
+    function IC(CC, FC) {
+      FC.headers = CC.headers || {}, FC.statusMessage = CC.statusText, FC.statusCode = CC.status, FC.data = CC.response
     }
 
-    function cU(UU, pU, aU) {
-      return new Promise((function(cU, XU) {
-        aU = aU || {};
-        var dU, HU, sU, hU = new XMLHttpRequest,
-          DU = aU.body,
-          vU = aU.headers || {};
-        for (dU in aU.timeout && (hU.timeout = aU.timeout), hU.ontimeout = hU.onerror = function(UU) {
-            UU.timeout = "timeout" == UU.type, XU(UU)
-          }, hU.onabort = function(UU) {
-            UU.aborted = !0, XU(UU)
-          }, hU.open(UU, pU.href || pU), hU.onload = function() {
-            for (sU = hU.getAllResponseHeaders().trim().split(/[\r\n]+/), EU(hU, hU); HU = sU.shift();) HU = HU.split(": "), hU.headers[HU.shift().toLowerCase()] = HU.join(": ");
-            if ((HU = hU.headers["content-type"]) && ~HU.indexOf("application/json")) try {
-              hU.data = JSON.parse(hU.data, aU.reviver)
-            } catch (UU) {
-              return EU(hU, UU), XU(UU)
-            }(hU.status >= 400 ? XU : cU)(hU)
-          }, typeof FormData < "u" && DU instanceof FormData || DU && "object" == typeof DU && (vU["content-type"] = "application/json", DU = JSON.stringify(DU)), hU.withCredentials = !!aU.withCredentials, vU) hU.setRequestHeader(dU, vU[dU]);
-        hU.send(DU), aU.signal && aU.signal.addEventListener("abort", (function() {
-          hU.abort()
+    function wC(CC, FC, zC) {
+      return new Promise((function(wC, cC) {
+        zC = zC || {};
+        var gC, yC, kC, GC = new XMLHttpRequest,
+          vC = zC.body,
+          pC = zC.headers || {};
+        for (gC in zC.timeout && (GC.timeout = zC.timeout), GC.ontimeout = GC.onerror = function(CC) {
+            CC.timeout = "timeout" == CC.type, cC(CC)
+          }, GC.onabort = function(CC) {
+            CC.aborted = !0, cC(CC)
+          }, GC.open(CC, FC.href || FC), GC.onload = function() {
+            for (kC = GC.getAllResponseHeaders().trim().split(/[\r\n]+/), IC(GC, GC); yC = kC.shift();) yC = yC.split(": "), GC.headers[yC.shift().toLowerCase()] = yC.join(": ");
+            if ((yC = GC.headers["content-type"]) && ~yC.indexOf("application/json")) try {
+              GC.data = JSON.parse(GC.data, zC.reviver)
+            } catch (CC) {
+              return IC(GC, CC), cC(CC)
+            }(GC.status >= 400 ? cC : wC)(GC)
+          }, typeof FormData < "u" && vC instanceof FormData || vC && "object" == typeof vC && (pC["content-type"] = "application/json", vC = JSON.stringify(vC)), GC.withCredentials = !!zC.withCredentials, pC) GC.setRequestHeader(gC, pC[gC]);
+        GC.send(vC), zC.signal && zC.signal.addEventListener("abort", (function() {
+          GC.abort()
         }))
       }))
     }
-    aU.r(pU), aU.d(pU, {
-      del: () => sU,
-      get: () => XU,
-      patch: () => HU,
-      post: () => dU,
-      put: () => hU,
-      send: () => cU
+    zC.r(FC), zC.d(FC, {
+      del: () => kC,
+      get: () => cC,
+      patch: () => yC,
+      post: () => gC,
+      put: () => GC,
+      send: () => wC
     });
-    var XU = cU.bind(cU, "GET"),
-      dU = cU.bind(cU, "POST"),
-      HU = cU.bind(cU, "PATCH"),
-      sU = cU.bind(cU, "DELETE"),
-      hU = cU.bind(cU, "PUT")
+    var cC = wC.bind(wC, "GET"),
+      gC = wC.bind(wC, "POST"),
+      yC = wC.bind(wC, "PATCH"),
+      kC = wC.bind(wC, "DELETE"),
+      GC = wC.bind(wC, "PUT")
   },
-  14337: (UU, pU, aU) => {
-    var EU, cU, XU;
-    aU.r(pU), aU.d(pU, {
-      ALWAYS: () => gp,
-      C1: () => fU,
-      DECIMAL_FIT: () => wp,
-      DECIMAL_ROUND: () => mp,
-      Decoder: () => hp,
-      Encoder: () => kp,
-      FLOAT32_OPTIONS: () => Mp,
-      NEVER: () => op,
-      Packr: () => Np,
-      RESERVE_START_SPACE: () => pa,
-      RESET_BUFFER_MODE: () => Ua,
-      REUSE_BUFFER_MODE: () => Op,
-      Unpackr: () => PU,
-      addExtension: () => ep,
-      clearSource: () => dp,
-      decode: () => np,
-      decodeIter: () => ca,
-      encode: () => yp,
-      encodeIter: () => Xa,
-      isNativeAccelerationEnabled: () => iU,
-      mapsAsObjects: () => Ha,
-      pack: () => Jp,
-      roundFloat32: () => Tp,
-      unpack: () => vp,
-      unpackMultiple: () => Ap,
-      useRecords: () => da
+  14408: (CC, FC, zC) => {
+    var IC, wC, cC;
+    zC.r(FC), zC.d(FC, {
+      ALWAYS: () => KF,
+      C1: () => PC,
+      DECIMAL_FIT: () => rF,
+      DECIMAL_ROUND: () => YF,
+      Decoder: () => GF,
+      Encoder: () => sF,
+      FLOAT32_OPTIONS: () => NF,
+      NEVER: () => jF,
+      Packr: () => uF,
+      RESERVE_START_SPACE: () => Cz,
+      RESET_BUFFER_MODE: () => oF,
+      REUSE_BUFFER_MODE: () => AF,
+      Unpackr: () => OC,
+      addExtension: () => XF,
+      clearSource: () => gF,
+      decode: () => MF,
+      decodeIter: () => Iz,
+      encode: () => eF,
+      encodeIter: () => wz,
+      isNativeAccelerationEnabled: () => BC,
+      mapsAsObjects: () => gz,
+      pack: () => lF,
+      roundFloat32: () => SF,
+      unpack: () => pF,
+      unpackMultiple: () => nF,
+      useRecords: () => cz
     });
     try {
-      EU = new TextDecoder
-    } catch (sa) {}
-    var dU = 0;
-    const HU = [];
-    var sU, hU, DU, vU, AU, nU = HU,
-      MU = 0,
-      KU = {},
-      VU = 0,
-      bU = 0,
-      CU = [],
-      rU = {
+      IC = new TextDecoder
+    } catch (yz) {}
+    var gC = 0;
+    const yC = [];
+    var kC, GC, vC, pC, nC, MC = yC,
+      NC = 0,
+      iC = {},
+      tC = 0,
+      JC = 0,
+      fC = [],
+      UC = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class TU {}
-    const fU = new TU;
-    fU.name = "MessagePack 0xC1";
-    var WU, qU, lU, RU = !1,
-      FU = 2;
+    class SC {}
+    const PC = new SC;
+    PC.name = "MessagePack 0xC1";
+    var WC, VC, aC, HC = !1,
+      RC = 2;
     try {
       new Function("")
-    } catch (sa) {
-      FU = 1 / 0
+    } catch (yz) {
+      RC = 1 / 0
     }
-    class PU {
-      constructor(UU) {
-        UU && (!1 === UU.useRecords && void 0 === UU.mapsAsObjects && (UU.mapsAsObjects = !0), UU.sequential && !1 !== UU.trusted && (UU.trusted = !0, UU.structures || 0 == UU.useRecords || (UU.structures = [], UU.maxSharedStructures || (UU.maxSharedStructures = 0))), UU.structures ? UU.structures.sharedLength = UU.structures.length : UU.getStructures && ((UU.structures = []).uninitialized = !0, UU.structures.sharedLength = 0), UU.int64AsNumber && (UU.int64AsType = "number")), Object.assign(this, UU)
+    class OC {
+      constructor(CC) {
+        CC && (!1 === CC.useRecords && void 0 === CC.mapsAsObjects && (CC.mapsAsObjects = !0), CC.sequential && !1 !== CC.trusted && (CC.trusted = !0, CC.structures || 0 == CC.useRecords || (CC.structures = [], CC.maxSharedStructures || (CC.maxSharedStructures = 0))), CC.structures ? CC.structures.sharedLength = CC.structures.length : CC.getStructures && ((CC.structures = []).uninitialized = !0, CC.structures.sharedLength = 0), CC.int64AsNumber && (CC.int64AsType = "number")), Object.assign(this, CC)
       }
-      unpack(UU, pU) {
-        if (cU) return Xp((() => (dp(), this ? this.unpack(UU, pU) : PU.prototype.unpack.call(rU, UU, pU))));
-        UU.buffer || UU.constructor !== ArrayBuffer || (UU = "undefined" !== typeof Buffer ? Buffer.from(UU) : new Uint8Array(UU)), "object" === typeof pU ? (XU = pU.end || UU.length, dU = pU.start || 0) : (dU = 0, XU = pU > -1 ? pU : UU.length), MU = 0, bU = 0, hU = null, nU = HU, DU = null, cU = UU;
+      unpack(CC, FC) {
+        if (wC) return cF((() => (gF(), this ? this.unpack(CC, FC) : OC.prototype.unpack.call(UC, CC, FC))));
+        CC.buffer || CC.constructor !== ArrayBuffer || (CC = "undefined" !== typeof Buffer ? Buffer.from(CC) : new Uint8Array(CC)), "object" === typeof FC ? (cC = FC.end || CC.length, gC = FC.start || 0) : (gC = 0, cC = FC > -1 ? FC : CC.length), NC = 0, JC = 0, GC = null, MC = yC, vC = null, wC = CC;
         try {
-          AU = UU.dataView || (UU.dataView = new DataView(UU.buffer, UU.byteOffset, UU.byteLength))
-        } catch (sa) {
-          if (cU = null, UU instanceof Uint8Array) throw sa;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (UU && "object" == typeof UU ? UU.constructor.name : typeof UU))
+          nC = CC.dataView || (CC.dataView = new DataView(CC.buffer, CC.byteOffset, CC.byteLength))
+        } catch (yz) {
+          if (wC = null, CC instanceof Uint8Array) throw yz;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (CC && "object" == typeof CC ? CC.constructor.name : typeof CC))
         }
-        if (this instanceof PU) {
-          if (KU = this, this.structures) return sU = this.structures, IU(pU);
-          (!sU || sU.length > 0) && (sU = [])
-        } else KU = rU, (!sU || sU.length > 0) && (sU = []);
-        return IU(pU)
+        if (this instanceof OC) {
+          if (iC = this, this.structures) return kC = this.structures, bC(FC);
+          (!kC || kC.length > 0) && (kC = [])
+        } else iC = UC, (!kC || kC.length > 0) && (kC = []);
+        return bC(FC)
       }
-      unpackMultiple(UU, pU) {
-        let aU, EU = 0;
+      unpackMultiple(CC, FC) {
+        let zC, IC = 0;
         try {
-          RU = !0;
-          let cU = UU.length,
-            XU = this ? this.unpack(UU, cU) : Dp.unpack(UU, cU);
-          if (!pU) {
-            for (aU = [XU]; dU < cU;) EU = dU, aU.push(IU());
-            return aU
+          HC = !0;
+          let wC = CC.length,
+            cC = this ? this.unpack(CC, wC) : vF.unpack(CC, wC);
+          if (!FC) {
+            for (zC = [cC]; gC < wC;) IC = gC, zC.push(bC());
+            return zC
           }
-          if (!1 === pU(XU, EU, dU)) return;
-          for (; dU < cU;)
-            if (EU = dU, !1 === pU(IU(), EU, dU)) return
-        } catch (sa) {
-          throw sa.lastPosition = EU, sa.values = aU, sa
+          if (!1 === FC(cC, IC, gC)) return;
+          for (; gC < wC;)
+            if (IC = gC, !1 === FC(bC(), IC, gC)) return
+        } catch (yz) {
+          throw yz.lastPosition = IC, yz.values = zC, yz
         } finally {
-          RU = !1, dp()
+          HC = !1, gF()
         }
       }
-      _mergeStructures(UU, pU) {
-        qU && (UU = qU.call(this, UU)), UU = UU || [], Object.isFrozen(UU) && (UU = UU.map((UU => UU.slice(0))));
-        for (let aU = 0, EU = UU.length; aU < EU; aU++) {
-          let pU = UU[aU];
-          pU && (pU.isShared = !0, aU >= 32 && (pU.highByte = aU - 32 >> 5))
+      _mergeStructures(CC, FC) {
+        VC && (CC = VC.call(this, CC)), CC = CC || [], Object.isFrozen(CC) && (CC = CC.map((CC => CC.slice(0))));
+        for (let zC = 0, IC = CC.length; zC < IC; zC++) {
+          let FC = CC[zC];
+          FC && (FC.isShared = !0, zC >= 32 && (FC.highByte = zC - 32 >> 5))
         }
-        UU.sharedLength = UU.length;
-        for (let aU in pU || [])
-          if (aU >= 0) {
-            let EU = UU[aU],
-              cU = pU[aU];
-            cU && (EU && ((UU.restoreStructures || (UU.restoreStructures = []))[aU] = EU), UU[aU] = cU)
-          } return this.structures = UU
+        CC.sharedLength = CC.length;
+        for (let zC in FC || [])
+          if (zC >= 0) {
+            let IC = CC[zC],
+              wC = FC[zC];
+            wC && (IC && ((CC.restoreStructures || (CC.restoreStructures = []))[zC] = IC), CC[zC] = wC)
+          } return this.structures = CC
       }
-      decode(UU, pU) {
-        return this.unpack(UU, pU)
+      decode(CC, FC) {
+        return this.unpack(CC, FC)
       }
     }
 
-    function IU(UU) {
+    function bC(CC) {
       try {
-        if (!KU.trusted && !RU) {
-          let UU = sU.sharedLength || 0;
-          UU < sU.length && (sU.length = UU)
+        if (!iC.trusted && !HC) {
+          let CC = kC.sharedLength || 0;
+          CC < kC.length && (kC.length = CC)
         }
-        let pU;
-        if (KU.randomAccessStructure && cU[dU] < 64 && cU[dU] >= 32 && WU ? (pU = WU(cU, dU, XU, KU), cU = null, UU && UU.lazy || !pU || (pU = pU.toJSON()), dU = XU) : pU = xU(), DU && (dU = DU.postBundlePosition, DU = null), RU && (sU.restoreStructures = null), dU == XU) sU && sU.restoreStructures && ZU(), sU = null, cU = null, vU && (vU = null);
+        let FC;
+        if (iC.randomAccessStructure && wC[gC] < 64 && wC[gC] >= 32 && WC ? (FC = WC(wC, gC, cC, iC), wC = null, CC && CC.lazy || !FC || (FC = FC.toJSON()), gC = cC) : FC = ZC(), vC && (gC = vC.postBundlePosition, vC = null), HC && (kC.restoreStructures = null), gC == cC) kC && kC.restoreStructures && xC(), kC = null, wC = null, pC && (pC = null);
         else {
-          if (dU > XU) throw new Error("Unexpected end of MessagePack data");
-          if (!RU) {
-            let UU;
+          if (gC > cC) throw new Error("Unexpected end of MessagePack data");
+          if (!HC) {
+            let CC;
             try {
-              UU = JSON.stringify(pU, ((UU, pU) => "bigint" === typeof pU ? `${pU}n` : pU)).slice(0, 100)
-            } catch (sa) {
-              UU = "(JSON view not available " + sa + ")"
+              CC = JSON.stringify(FC, ((CC, FC) => "bigint" === typeof FC ? `${FC}n` : FC)).slice(0, 100)
+            } catch (yz) {
+              CC = "(JSON view not available " + yz + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + UU)
+            throw new Error("Data read, but end of buffer not reached " + CC)
           }
         }
-        return pU
-      } catch (sa) {
-        throw sU && sU.restoreStructures && ZU(), dp(), (sa instanceof RangeError || sa.message.startsWith("Unexpected end of buffer") || dU > XU) && (sa.incomplete = !0), sa
+        return FC
+      } catch (yz) {
+        throw kC && kC.restoreStructures && xC(), gF(), (yz instanceof RangeError || yz.message.startsWith("Unexpected end of buffer") || gC > cC) && (yz.incomplete = !0), yz
       }
     }
 
-    function ZU() {
-      for (let UU in sU.restoreStructures) sU[UU] = sU.restoreStructures[UU];
-      sU.restoreStructures = null
+    function xC() {
+      for (let CC in kC.restoreStructures) kC[CC] = kC.restoreStructures[CC];
+      kC.restoreStructures = null
     }
 
-    function xU() {
-      let UU = cU[dU++];
-      if (UU < 160) {
-        if (UU < 128) {
-          if (UU < 64) return UU;
+    function ZC() {
+      let CC = wC[gC++];
+      if (CC < 160) {
+        if (CC < 128) {
+          if (CC < 64) return CC;
           {
-            let pU = sU[63 & UU] || KU.getStructures && YU()[63 & UU];
-            return pU ? (pU.read || (pU.read = BU(pU, 63 & UU)), pU.read()) : UU
+            let FC = kC[63 & CC] || iC.getStructures && uC()[63 & CC];
+            return FC ? (FC.read || (FC.read = QC(FC, 63 & CC)), FC.read()) : CC
           }
         }
-        if (UU < 144) {
-          if (UU -= 128, KU.mapsAsObjects) {
-            let pU = {};
-            for (let aU = 0; aU < UU; aU++) {
-              let UU = wU();
-              "__proto__" === UU && (UU = "__proto_"), pU[UU] = xU()
+        if (CC < 144) {
+          if (CC -= 128, iC.mapsAsObjects) {
+            let FC = {};
+            for (let zC = 0; zC < CC; zC++) {
+              let CC = AC();
+              "__proto__" === CC && (CC = "__proto_"), FC[CC] = ZC()
             }
-            return pU
+            return FC
           } {
-            let pU = new Map;
-            for (let aU = 0; aU < UU; aU++) pU.set(xU(), xU());
-            return pU
+            let FC = new Map;
+            for (let zC = 0; zC < CC; zC++) FC.set(ZC(), ZC());
+            return FC
           }
         } {
-          UU -= 144;
-          let pU = new Array(UU);
-          for (let aU = 0; aU < UU; aU++) pU[aU] = xU();
-          return KU.freezeData ? Object.freeze(pU) : pU
+          CC -= 144;
+          let FC = new Array(CC);
+          for (let zC = 0; zC < CC; zC++) FC[zC] = ZC();
+          return iC.freezeData ? Object.freeze(FC) : FC
         }
       }
-      if (UU < 192) {
-        let pU = UU - 160;
-        if (bU >= dU) return hU.slice(dU - VU, (dU += pU) - VU);
-        if (0 == bU && XU < 140) {
-          let UU = pU < 16 ? yU(pU) : JU(pU);
-          if (null != UU) return UU
+      if (CC < 192) {
+        let FC = CC - 160;
+        if (JC >= gC) return GC.slice(gC - tC, (gC += FC) - tC);
+        if (0 == JC && cC < 140) {
+          let CC = FC < 16 ? sC(FC) : eC(FC);
+          if (null != CC) return CC
         }
-        return NU(pU)
+        return qC(FC)
       } {
-        let pU;
-        switch (UU) {
+        let FC;
+        switch (CC) {
           case 192:
             return null;
           case 193:
-            return DU ? (pU = xU(), pU > 0 ? DU[1].slice(DU.position1, DU.position1 += pU) : DU[0].slice(DU.position0, DU.position0 -= pU)) : fU;
+            return vC ? (FC = ZC(), FC > 0 ? vC[1].slice(vC.position1, vC.position1 += FC) : vC[0].slice(vC.position0, vC.position0 -= FC)) : PC;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (pU = cU[dU++], void 0 === pU) throw new Error("Unexpected end of buffer");
-            return oU(pU);
+            if (FC = wC[gC++], void 0 === FC) throw new Error("Unexpected end of buffer");
+            return KC(FC);
           case 197:
-            return pU = AU.getUint16(dU), dU += 2, oU(pU);
+            return FC = nC.getUint16(gC), gC += 2, KC(FC);
           case 198:
-            return pU = AU.getUint32(dU), dU += 4, oU(pU);
+            return FC = nC.getUint32(gC), gC += 4, KC(FC);
           case 199:
-            return gU(cU[dU++]);
+            return YC(wC[gC++]);
           case 200:
-            return pU = AU.getUint16(dU), dU += 2, gU(pU);
+            return FC = nC.getUint16(gC), gC += 2, YC(FC);
           case 201:
-            return pU = AU.getUint32(dU), dU += 4, gU(pU);
+            return FC = nC.getUint32(gC), gC += 4, YC(FC);
           case 202:
-            if (pU = AU.getFloat32(dU), KU.useFloat32 > 2) {
-              let UU = sp[(127 & cU[dU]) << 1 | cU[dU + 1] >> 7];
-              return dU += 4, (UU * pU + (pU > 0 ? .5 : -.5) | 0) / UU
+            if (FC = nC.getFloat32(gC), iC.useFloat32 > 2) {
+              let CC = kF[(127 & wC[gC]) << 1 | wC[gC + 1] >> 7];
+              return gC += 4, (CC * FC + (FC > 0 ? .5 : -.5) | 0) / CC
             }
-            return dU += 4, pU;
+            return gC += 4, FC;
           case 203:
-            return pU = AU.getFloat64(dU), dU += 8, pU;
+            return FC = nC.getFloat64(gC), gC += 8, FC;
           case 204:
-            return cU[dU++];
+            return wC[gC++];
           case 205:
-            return pU = AU.getUint16(dU), dU += 2, pU;
+            return FC = nC.getUint16(gC), gC += 2, FC;
           case 206:
-            return pU = AU.getUint32(dU), dU += 4, pU;
+            return FC = nC.getUint32(gC), gC += 4, FC;
           case 207:
-            return "number" === KU.int64AsType ? (pU = 4294967296 * AU.getUint32(dU), pU += AU.getUint32(dU + 4)) : "string" === KU.int64AsType ? pU = AU.getBigUint64(dU).toString() : "auto" === KU.int64AsType ? (pU = AU.getBigUint64(dU), pU <= BigInt(2) << BigInt(52) && (pU = Number(pU))) : pU = AU.getBigUint64(dU), dU += 8, pU;
+            return "number" === iC.int64AsType ? (FC = 4294967296 * nC.getUint32(gC), FC += nC.getUint32(gC + 4)) : "string" === iC.int64AsType ? FC = nC.getBigUint64(gC).toString() : "auto" === iC.int64AsType ? (FC = nC.getBigUint64(gC), FC <= BigInt(2) << BigInt(52) && (FC = Number(FC))) : FC = nC.getBigUint64(gC), gC += 8, FC;
           case 208:
-            return AU.getInt8(dU++);
+            return nC.getInt8(gC++);
           case 209:
-            return pU = AU.getInt16(dU), dU += 2, pU;
+            return FC = nC.getInt16(gC), gC += 2, FC;
           case 210:
-            return pU = AU.getInt32(dU), dU += 4, pU;
+            return FC = nC.getInt32(gC), gC += 4, FC;
           case 211:
-            return "number" === KU.int64AsType ? (pU = 4294967296 * AU.getInt32(dU), pU += AU.getUint32(dU + 4)) : "string" === KU.int64AsType ? pU = AU.getBigInt64(dU).toString() : "auto" === KU.int64AsType ? (pU = AU.getBigInt64(dU), pU >= BigInt(-2) << BigInt(52) && pU <= BigInt(2) << BigInt(52) && (pU = Number(pU))) : pU = AU.getBigInt64(dU), dU += 8, pU;
+            return "number" === iC.int64AsType ? (FC = 4294967296 * nC.getInt32(gC), FC += nC.getUint32(gC + 4)) : "string" === iC.int64AsType ? FC = nC.getBigInt64(gC).toString() : "auto" === iC.int64AsType ? (FC = nC.getBigInt64(gC), FC >= BigInt(-2) << BigInt(52) && FC <= BigInt(2) << BigInt(52) && (FC = Number(FC))) : FC = nC.getBigInt64(gC), gC += 8, FC;
           case 212:
-            if (pU = cU[dU++], 114 == pU) return Up(63 & cU[dU++]);
+            if (FC = wC[gC++], 114 == FC) return CF(63 & wC[gC++]);
             {
-              let UU = CU[pU];
-              if (UU) return UU.read ? (dU++, UU.read(xU())) : UU.noBuffer ? (dU++, UU()) : UU(cU.subarray(dU, ++dU));
-              throw new Error("Unknown extension " + pU)
+              let CC = fC[FC];
+              if (CC) return CC.read ? (gC++, CC.read(ZC())) : CC.noBuffer ? (gC++, CC()) : CC(wC.subarray(gC, ++gC));
+              throw new Error("Unknown extension " + FC)
             }
           case 213:
-            return pU = cU[dU], 114 == pU ? (dU++, Up(63 & cU[dU++], cU[dU++])) : gU(2);
+            return FC = wC[gC], 114 == FC ? (gC++, CF(63 & wC[gC++], wC[gC++])) : YC(2);
           case 214:
-            return gU(4);
+            return YC(4);
           case 215:
-            return gU(8);
+            return YC(8);
           case 216:
-            return gU(16);
+            return YC(16);
           case 217:
-            return pU = cU[dU++], bU >= dU ? hU.slice(dU - VU, (dU += pU) - VU) : LU(pU);
+            return FC = wC[gC++], JC >= gC ? GC.slice(gC - tC, (gC += FC) - tC) : dC(FC);
           case 218:
-            return pU = AU.getUint16(dU), bU >= (dU += 2) ? hU.slice(dU - VU, (dU += pU) - VU) : GU(pU);
+            return FC = nC.getUint16(gC), JC >= (gC += 2) ? GC.slice(gC - tC, (gC += FC) - tC) : hC(FC);
           case 219:
-            return pU = AU.getUint32(dU), bU >= (dU += 4) ? hU.slice(dU - VU, (dU += pU) - VU) : SU(pU);
+            return FC = nC.getUint32(gC), JC >= (gC += 4) ? GC.slice(gC - tC, (gC += FC) - tC) : TC(FC);
           case 220:
-            return pU = AU.getUint16(dU), dU += 2, eU(pU);
+            return FC = nC.getUint16(gC), gC += 2, mC(FC);
           case 221:
-            return pU = AU.getUint32(dU), dU += 4, eU(pU);
+            return FC = nC.getUint32(gC), gC += 4, mC(FC);
           case 222:
-            return pU = AU.getUint16(dU), dU += 2, QU(pU);
+            return FC = nC.getUint16(gC), gC += 2, LC(FC);
           case 223:
-            return pU = AU.getUint32(dU), dU += 4, QU(pU);
+            return FC = nC.getUint32(gC), gC += 4, LC(FC);
           default:
-            if (UU >= 224) return UU - 256;
-            if (void 0 === UU) {
-              let UU = new Error("Unexpected end of MessagePack data");
-              throw UU.incomplete = !0, UU
+            if (CC >= 224) return CC - 256;
+            if (void 0 === CC) {
+              let CC = new Error("Unexpected end of MessagePack data");
+              throw CC.incomplete = !0, CC
             }
-            throw new Error("Unknown MessagePack token " + UU)
+            throw new Error("Unknown MessagePack token " + CC)
         }
       }
     }
-    const zU = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const EC = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function BU(UU, pU) {
-      function aU() {
-        if (aU.count++ > FU) {
-          let aU = UU.read = new Function("r", "return function(){return " + (KU.freezeData ? "Object.freeze" : "") + "({" + UU.map((UU => "__proto__" === UU ? "__proto_:r()" : zU.test(UU) ? UU + ":r()" : "[" + JSON.stringify(UU) + "]:r()")).join(",") + "})}")(xU);
-          return 0 === UU.highByte && (UU.read = uU(pU, UU.read)), aU()
+    function QC(CC, FC) {
+      function zC() {
+        if (zC.count++ > RC) {
+          let zC = CC.read = new Function("r", "return function(){return " + (iC.freezeData ? "Object.freeze" : "") + "({" + CC.map((CC => "__proto__" === CC ? "__proto_:r()" : EC.test(CC) ? CC + ":r()" : "[" + JSON.stringify(CC) + "]:r()")).join(",") + "})}")(ZC);
+          return 0 === CC.highByte && (CC.read = DC(FC, CC.read)), zC()
         }
-        let EU = {};
-        for (let pU = 0, aU = UU.length; pU < aU; pU++) {
-          let aU = UU[pU];
-          "__proto__" === aU && (aU = "__proto_"), EU[aU] = xU()
+        let IC = {};
+        for (let FC = 0, zC = CC.length; FC < zC; FC++) {
+          let zC = CC[FC];
+          "__proto__" === zC && (zC = "__proto_"), IC[zC] = ZC()
         }
-        return KU.freezeData ? Object.freeze(EU) : EU
+        return iC.freezeData ? Object.freeze(IC) : IC
       }
-      return aU.count = 0, 0 === UU.highByte ? uU(pU, aU) : aU
+      return zC.count = 0, 0 === CC.highByte ? DC(FC, zC) : zC
     }
-    const uU = (UU, pU) => function() {
-      let aU = cU[dU++];
-      if (0 === aU) return pU();
-      let EU = UU < 32 ? -(UU + (aU << 5)) : UU + (aU << 5),
-        XU = sU[EU] || YU()[EU];
-      if (!XU) throw new Error("Record id is not defined for " + EU);
-      return XU.read || (XU.read = BU(XU, UU)), XU.read()
+    const DC = (CC, FC) => function() {
+      let zC = wC[gC++];
+      if (0 === zC) return FC();
+      let IC = CC < 32 ? -(CC + (zC << 5)) : CC + (zC << 5),
+        cC = kC[IC] || uC()[IC];
+      if (!cC) throw new Error("Record id is not defined for " + IC);
+      return cC.read || (cC.read = QC(cC, CC)), cC.read()
     };
 
-    function YU() {
-      let UU = Xp((() => (cU = null, KU.getStructures())));
-      return sU = KU._mergeStructures(UU, sU)
+    function uC() {
+      let CC = cF((() => (wC = null, iC.getStructures())));
+      return kC = iC._mergeStructures(CC, kC)
     }
-    var NU = jU,
-      LU = jU,
-      GU = jU,
-      SU = jU;
-    let iU = !1;
+    var qC = XC,
+      dC = XC,
+      hC = XC,
+      TC = XC;
+    let BC = !1;
 
-    function jU(UU) {
-      let pU;
-      if (UU < 16 && (pU = yU(UU))) return pU;
-      if (UU > 64 && EU) return EU.decode(cU.subarray(dU, dU += UU));
-      const aU = dU + UU,
-        XU = [];
-      for (pU = ""; dU < aU;) {
-        const UU = cU[dU++];
-        if (0 === (128 & UU)) XU.push(UU);
-        else if (192 === (224 & UU)) {
-          const pU = 63 & cU[dU++];
-          XU.push((31 & UU) << 6 | pU)
-        } else if (224 === (240 & UU)) {
-          const pU = 63 & cU[dU++],
-            aU = 63 & cU[dU++];
-          XU.push((31 & UU) << 12 | pU << 6 | aU)
-        } else if (240 === (248 & UU)) {
-          let pU = (7 & UU) << 18 | (63 & cU[dU++]) << 12 | (63 & cU[dU++]) << 6 | 63 & cU[dU++];
-          pU > 65535 && (pU -= 65536, XU.push(pU >>> 10 & 1023 | 55296), pU = 56320 | 1023 & pU), XU.push(pU)
-        } else XU.push(UU);
-        XU.length >= 4096 && (pU += tU.apply(String, XU), XU.length = 0)
+    function XC(CC) {
+      let FC;
+      if (CC < 16 && (FC = sC(CC))) return FC;
+      if (CC > 64 && IC) return IC.decode(wC.subarray(gC, gC += CC));
+      const zC = gC + CC,
+        cC = [];
+      for (FC = ""; gC < zC;) {
+        const CC = wC[gC++];
+        if (0 === (128 & CC)) cC.push(CC);
+        else if (192 === (224 & CC)) {
+          const FC = 63 & wC[gC++];
+          cC.push((31 & CC) << 6 | FC)
+        } else if (224 === (240 & CC)) {
+          const FC = 63 & wC[gC++],
+            zC = 63 & wC[gC++];
+          cC.push((31 & CC) << 12 | FC << 6 | zC)
+        } else if (240 === (248 & CC)) {
+          let FC = (7 & CC) << 18 | (63 & wC[gC++]) << 12 | (63 & wC[gC++]) << 6 | 63 & wC[gC++];
+          FC > 65535 && (FC -= 65536, cC.push(FC >>> 10 & 1023 | 55296), FC = 56320 | 1023 & FC), cC.push(FC)
+        } else cC.push(CC);
+        cC.length >= 4096 && (FC += lC.apply(String, cC), cC.length = 0)
       }
-      return XU.length > 0 && (pU += tU.apply(String, XU)), pU
+      return cC.length > 0 && (FC += lC.apply(String, cC)), FC
     }
 
-    function eU(UU) {
-      let pU = new Array(UU);
-      for (let aU = 0; aU < UU; aU++) pU[aU] = xU();
-      return KU.freezeData ? Object.freeze(pU) : pU
+    function mC(CC) {
+      let FC = new Array(CC);
+      for (let zC = 0; zC < CC; zC++) FC[zC] = ZC();
+      return iC.freezeData ? Object.freeze(FC) : FC
     }
 
-    function QU(UU) {
-      if (KU.mapsAsObjects) {
-        let pU = {};
-        for (let aU = 0; aU < UU; aU++) {
-          let UU = wU();
-          "__proto__" === UU && (UU = "__proto_"), pU[UU] = xU()
+    function LC(CC) {
+      if (iC.mapsAsObjects) {
+        let FC = {};
+        for (let zC = 0; zC < CC; zC++) {
+          let CC = AC();
+          "__proto__" === CC && (CC = "__proto_"), FC[CC] = ZC()
         }
-        return pU
+        return FC
       } {
-        let pU = new Map;
-        for (let aU = 0; aU < UU; aU++) pU.set(xU(), xU());
-        return pU
+        let FC = new Map;
+        for (let zC = 0; zC < CC; zC++) FC.set(ZC(), ZC());
+        return FC
       }
     }
-    var tU = String.fromCharCode;
+    var lC = String.fromCharCode;
 
-    function JU(UU) {
-      let pU = dU,
-        aU = new Array(UU);
-      for (let EU = 0; EU < UU; EU++) {
-        const UU = cU[dU++];
-        if ((128 & UU) > 0) return void(dU = pU);
-        aU[EU] = UU
+    function eC(CC) {
+      let FC = gC,
+        zC = new Array(CC);
+      for (let IC = 0; IC < CC; IC++) {
+        const CC = wC[gC++];
+        if ((128 & CC) > 0) return void(gC = FC);
+        zC[IC] = CC
       }
-      return tU.apply(String, aU)
+      return lC.apply(String, zC)
     }
 
-    function yU(UU) {
-      if (UU < 4) {
-        if (UU < 2) {
-          if (0 === UU) return "";
+    function sC(CC) {
+      if (CC < 4) {
+        if (CC < 2) {
+          if (0 === CC) return "";
           {
-            let UU = cU[dU++];
-            return (128 & UU) > 1 ? void(dU -= 1) : tU(UU)
+            let CC = wC[gC++];
+            return (128 & CC) > 1 ? void(gC -= 1) : lC(CC)
           }
         } {
-          let pU = cU[dU++],
-            aU = cU[dU++];
-          if ((128 & pU) > 0 || (128 & aU) > 0) return void(dU -= 2);
-          if (UU < 3) return tU(pU, aU);
-          let EU = cU[dU++];
-          return (128 & EU) > 0 ? void(dU -= 3) : tU(pU, aU, EU)
+          let FC = wC[gC++],
+            zC = wC[gC++];
+          if ((128 & FC) > 0 || (128 & zC) > 0) return void(gC -= 2);
+          if (CC < 3) return lC(FC, zC);
+          let IC = wC[gC++];
+          return (128 & IC) > 0 ? void(gC -= 3) : lC(FC, zC, IC)
         }
       } {
-        let pU = cU[dU++],
-          aU = cU[dU++],
-          EU = cU[dU++],
-          XU = cU[dU++];
-        if ((128 & pU) > 0 || (128 & aU) > 0 || (128 & EU) > 0 || (128 & XU) > 0) return void(dU -= 4);
-        if (UU < 6) {
-          if (4 === UU) return tU(pU, aU, EU, XU);
+        let FC = wC[gC++],
+          zC = wC[gC++],
+          IC = wC[gC++],
+          cC = wC[gC++];
+        if ((128 & FC) > 0 || (128 & zC) > 0 || (128 & IC) > 0 || (128 & cC) > 0) return void(gC -= 4);
+        if (CC < 6) {
+          if (4 === CC) return lC(FC, zC, IC, cC);
           {
-            let UU = cU[dU++];
-            return (128 & UU) > 0 ? void(dU -= 5) : tU(pU, aU, EU, XU, UU)
+            let CC = wC[gC++];
+            return (128 & CC) > 0 ? void(gC -= 5) : lC(FC, zC, IC, cC, CC)
           }
         }
-        if (UU < 8) {
-          let HU = cU[dU++],
-            sU = cU[dU++];
-          if ((128 & HU) > 0 || (128 & sU) > 0) return void(dU -= 6);
-          if (UU < 7) return tU(pU, aU, EU, XU, HU, sU);
-          let hU = cU[dU++];
-          return (128 & hU) > 0 ? void(dU -= 7) : tU(pU, aU, EU, XU, HU, sU, hU)
+        if (CC < 8) {
+          let yC = wC[gC++],
+            kC = wC[gC++];
+          if ((128 & yC) > 0 || (128 & kC) > 0) return void(gC -= 6);
+          if (CC < 7) return lC(FC, zC, IC, cC, yC, kC);
+          let GC = wC[gC++];
+          return (128 & GC) > 0 ? void(gC -= 7) : lC(FC, zC, IC, cC, yC, kC, GC)
         } {
-          let HU = cU[dU++],
-            sU = cU[dU++],
-            hU = cU[dU++],
-            DU = cU[dU++];
-          if ((128 & HU) > 0 || (128 & sU) > 0 || (128 & hU) > 0 || (128 & DU) > 0) return void(dU -= 8);
-          if (UU < 10) {
-            if (8 === UU) return tU(pU, aU, EU, XU, HU, sU, hU, DU);
+          let yC = wC[gC++],
+            kC = wC[gC++],
+            GC = wC[gC++],
+            vC = wC[gC++];
+          if ((128 & yC) > 0 || (128 & kC) > 0 || (128 & GC) > 0 || (128 & vC) > 0) return void(gC -= 8);
+          if (CC < 10) {
+            if (8 === CC) return lC(FC, zC, IC, cC, yC, kC, GC, vC);
             {
-              let UU = cU[dU++];
-              return (128 & UU) > 0 ? void(dU -= 9) : tU(pU, aU, EU, XU, HU, sU, hU, DU, UU)
+              let CC = wC[gC++];
+              return (128 & CC) > 0 ? void(gC -= 9) : lC(FC, zC, IC, cC, yC, kC, GC, vC, CC)
             }
           }
-          if (UU < 12) {
-            let vU = cU[dU++],
-              AU = cU[dU++];
-            if ((128 & vU) > 0 || (128 & AU) > 0) return void(dU -= 10);
-            if (UU < 11) return tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU);
-            let nU = cU[dU++];
-            return (128 & nU) > 0 ? void(dU -= 11) : tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU, nU)
+          if (CC < 12) {
+            let pC = wC[gC++],
+              nC = wC[gC++];
+            if ((128 & pC) > 0 || (128 & nC) > 0) return void(gC -= 10);
+            if (CC < 11) return lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC);
+            let MC = wC[gC++];
+            return (128 & MC) > 0 ? void(gC -= 11) : lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC, MC)
           } {
-            let vU = cU[dU++],
-              AU = cU[dU++],
-              nU = cU[dU++],
-              MU = cU[dU++];
-            if ((128 & vU) > 0 || (128 & AU) > 0 || (128 & nU) > 0 || (128 & MU) > 0) return void(dU -= 12);
-            if (UU < 14) {
-              if (12 === UU) return tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU, nU, MU);
+            let pC = wC[gC++],
+              nC = wC[gC++],
+              MC = wC[gC++],
+              NC = wC[gC++];
+            if ((128 & pC) > 0 || (128 & nC) > 0 || (128 & MC) > 0 || (128 & NC) > 0) return void(gC -= 12);
+            if (CC < 14) {
+              if (12 === CC) return lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC, MC, NC);
               {
-                let UU = cU[dU++];
-                return (128 & UU) > 0 ? void(dU -= 13) : tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU, nU, MU, UU)
+                let CC = wC[gC++];
+                return (128 & CC) > 0 ? void(gC -= 13) : lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC, MC, NC, CC)
               }
             } {
-              let KU = cU[dU++],
-                VU = cU[dU++];
-              if ((128 & KU) > 0 || (128 & VU) > 0) return void(dU -= 14);
-              if (UU < 15) return tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU, nU, MU, KU, VU);
-              let bU = cU[dU++];
-              return (128 & bU) > 0 ? void(dU -= 15) : tU(pU, aU, EU, XU, HU, sU, hU, DU, vU, AU, nU, MU, KU, VU, bU)
+              let iC = wC[gC++],
+                tC = wC[gC++];
+              if ((128 & iC) > 0 || (128 & tC) > 0) return void(gC -= 14);
+              if (CC < 15) return lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC, MC, NC, iC, tC);
+              let JC = wC[gC++];
+              return (128 & JC) > 0 ? void(gC -= 15) : lC(FC, zC, IC, cC, yC, kC, GC, vC, pC, nC, MC, NC, iC, tC, JC)
             }
           }
         }
       }
     }
 
-    function kU() {
-      let UU, pU = cU[dU++];
-      if (pU < 192) UU = pU - 160;
-      else switch (pU) {
+    function jC() {
+      let CC, FC = wC[gC++];
+      if (FC < 192) CC = FC - 160;
+      else switch (FC) {
         case 217:
-          UU = cU[dU++];
+          CC = wC[gC++];
           break;
         case 218:
-          UU = AU.getUint16(dU), dU += 2;
+          CC = nC.getUint16(gC), gC += 2;
           break;
         case 219:
-          UU = AU.getUint32(dU), dU += 4;
+          CC = nC.getUint32(gC), gC += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return jU(UU)
+      return XC(CC)
     }
 
-    function oU(UU) {
-      return KU.copyBuffers ? Uint8Array.prototype.slice.call(cU, dU, dU += UU) : cU.subarray(dU, dU += UU)
+    function KC(CC) {
+      return iC.copyBuffers ? Uint8Array.prototype.slice.call(wC, gC, gC += CC) : wC.subarray(gC, gC += CC)
     }
 
-    function gU(UU) {
-      let pU = cU[dU++];
-      if (CU[pU]) {
-        let aU;
-        return CU[pU](cU.subarray(dU, aU = dU += UU), (UU => {
-          dU = UU;
+    function YC(CC) {
+      let FC = wC[gC++];
+      if (fC[FC]) {
+        let zC;
+        return fC[FC](wC.subarray(gC, zC = gC += CC), (CC => {
+          gC = CC;
           try {
-            return xU()
+            return ZC()
           } finally {
-            dU = aU
+            gC = zC
           }
         }))
       }
-      throw new Error("Unknown extension type " + pU)
+      throw new Error("Unknown extension type " + FC)
     }
-    var mU = new Array(4096);
+    var rC = new Array(4096);
 
-    function wU() {
-      let UU = cU[dU++];
-      if (!(UU >= 160 && UU < 192)) return dU--, OU(xU());
-      if (UU -= 160, bU >= dU) return hU.slice(dU - VU, (dU += UU) - VU);
-      if (!(0 == bU && XU < 180)) return NU(UU);
-      let pU, aU = 4095 & (UU << 5 ^ (UU > 1 ? AU.getUint16(dU) : UU > 0 ? cU[dU] : 0)),
-        EU = mU[aU],
-        HU = dU,
-        sU = dU + UU - 3,
-        DU = 0;
-      if (EU && EU.bytes == UU) {
-        for (; HU < sU;) {
-          if (pU = AU.getUint32(HU), pU != EU[DU++]) {
-            HU = 1879048192;
+    function AC() {
+      let CC = wC[gC++];
+      if (!(CC >= 160 && CC < 192)) return gC--, oC(ZC());
+      if (CC -= 160, JC >= gC) return GC.slice(gC - tC, (gC += CC) - tC);
+      if (!(0 == JC && cC < 180)) return qC(CC);
+      let FC, zC = 4095 & (CC << 5 ^ (CC > 1 ? nC.getUint16(gC) : CC > 0 ? wC[gC] : 0)),
+        IC = rC[zC],
+        yC = gC,
+        kC = gC + CC - 3,
+        vC = 0;
+      if (IC && IC.bytes == CC) {
+        for (; yC < kC;) {
+          if (FC = nC.getUint32(yC), FC != IC[vC++]) {
+            yC = 1879048192;
             break
           }
-          HU += 4
+          yC += 4
         }
-        for (sU += 3; HU < sU;)
-          if (pU = cU[HU++], pU != EU[DU++]) {
-            HU = 1879048192;
+        for (kC += 3; yC < kC;)
+          if (FC = wC[yC++], FC != IC[vC++]) {
+            yC = 1879048192;
             break
-          } if (HU === sU) return dU = HU, EU.string;
-        sU -= 3, HU = dU
+          } if (yC === kC) return gC = yC, IC.string;
+        kC -= 3, yC = gC
       }
-      for (EU = [], mU[aU] = EU, EU.bytes = UU; HU < sU;) pU = AU.getUint32(HU), EU.push(pU), HU += 4;
-      for (sU += 3; HU < sU;) pU = cU[HU++], EU.push(pU);
-      let vU = UU < 16 ? yU(UU) : JU(UU);
-      return EU.string = null != vU ? vU : NU(UU)
+      for (IC = [], rC[zC] = IC, IC.bytes = CC; yC < kC;) FC = nC.getUint32(yC), IC.push(FC), yC += 4;
+      for (kC += 3; yC < kC;) FC = wC[yC++], IC.push(FC);
+      let pC = CC < 16 ? sC(CC) : eC(CC);
+      return IC.string = null != pC ? pC : qC(CC)
     }
 
-    function OU(UU) {
-      if ("string" === typeof UU) return UU;
-      if ("number" === typeof UU || "boolean" === typeof UU || "bigint" === typeof UU) return UU.toString();
-      if (null == UU) return UU + "";
-      if (KU.allowArraysInMapKeys && Array.isArray(UU) && UU.flat().every((UU => ["string", "number", "boolean", "bigint"].includes(typeof UU)))) return UU.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof UU)
+    function oC(CC) {
+      if ("string" === typeof CC) return CC;
+      if ("number" === typeof CC || "boolean" === typeof CC || "bigint" === typeof CC) return CC.toString();
+      if (null == CC) return CC + "";
+      if (iC.allowArraysInMapKeys && Array.isArray(CC) && CC.flat().every((CC => ["string", "number", "boolean", "bigint"].includes(typeof CC)))) return CC.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof CC)
     }
-    const Up = (UU, pU) => {
-      let aU = xU().map(OU),
-        EU = UU;
-      void 0 !== pU && (UU = UU < 32 ? -((pU << 5) + UU) : (pU << 5) + UU, aU.highByte = pU);
-      let cU = sU[UU];
-      return cU && (cU.isShared || RU) && ((sU.restoreStructures || (sU.restoreStructures = []))[UU] = cU), sU[UU] = aU, aU.read = BU(aU, EU), aU.read()
+    const CF = (CC, FC) => {
+      let zC = ZC().map(oC),
+        IC = CC;
+      void 0 !== FC && (CC = CC < 32 ? -((FC << 5) + CC) : (FC << 5) + CC, zC.highByte = FC);
+      let wC = kC[CC];
+      return wC && (wC.isShared || HC) && ((kC.restoreStructures || (kC.restoreStructures = []))[CC] = wC), kC[CC] = zC, zC.read = QC(zC, IC), zC.read()
     };
-    CU[0] = () => {}, CU[0].noBuffer = !0, CU[66] = UU => {
-      let pU = UU.length,
-        aU = BigInt(128 & UU[0] ? UU[0] - 256 : UU[0]);
-      for (let EU = 1; EU < pU; EU++) aU <<= BigInt(8), aU += BigInt(UU[EU]);
-      return aU
+    fC[0] = () => {}, fC[0].noBuffer = !0, fC[66] = CC => {
+      let FC = CC.length,
+        zC = BigInt(128 & CC[0] ? CC[0] - 256 : CC[0]);
+      for (let IC = 1; IC < FC; IC++) zC <<= BigInt(8), zC += BigInt(CC[IC]);
+      return zC
     };
-    let pp = {
+    let FF = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    CU[101] = () => {
-      let UU = xU();
-      return (pp[UU[0]] || Error)(UU[1], {
-        cause: UU[2]
+    fC[101] = () => {
+      let CC = ZC();
+      return (FF[CC[0]] || Error)(CC[1], {
+        cause: CC[2]
       })
-    }, CU[105] = UU => {
-      if (!1 === KU.structuredClone) throw new Error("Structured clone extension is disabled");
-      let pU = AU.getUint32(dU - 4);
-      vU || (vU = new Map);
-      let aU, EU = cU[dU];
-      aU = EU >= 144 && EU < 160 || 220 == EU || 221 == EU ? [] : {};
-      let XU = {
-        target: aU
+    }, fC[105] = CC => {
+      if (!1 === iC.structuredClone) throw new Error("Structured clone extension is disabled");
+      let FC = nC.getUint32(gC - 4);
+      pC || (pC = new Map);
+      let zC, IC = wC[gC];
+      zC = IC >= 144 && IC < 160 || 220 == IC || 221 == IC ? [] : {};
+      let cC = {
+        target: zC
       };
-      vU.set(pU, XU);
-      let HU = xU();
-      return XU.used ? Object.assign(aU, HU) : (XU.target = HU, HU)
-    }, CU[112] = UU => {
-      if (!1 === KU.structuredClone) throw new Error("Structured clone extension is disabled");
-      let pU = AU.getUint32(dU - 4),
-        aU = vU.get(pU);
-      return aU.used = !0, aU.target
-    }, CU[115] = () => new Set(xU());
-    const ap = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((UU => UU + "Array"));
-    let Ep = "object" === typeof globalThis ? globalThis : window;
-    CU[116] = UU => {
-      let pU = UU[0],
-        aU = ap[pU];
-      if (!aU) {
-        if (16 === pU) {
-          let pU = new ArrayBuffer(UU.length - 1);
-          return new Uint8Array(pU).set(UU.subarray(1)), pU
+      pC.set(FC, cC);
+      let yC = ZC();
+      return cC.used ? Object.assign(zC, yC) : (cC.target = yC, yC)
+    }, fC[112] = CC => {
+      if (!1 === iC.structuredClone) throw new Error("Structured clone extension is disabled");
+      let FC = nC.getUint32(gC - 4),
+        zC = pC.get(FC);
+      return zC.used = !0, zC.target
+    }, fC[115] = () => new Set(ZC());
+    const zF = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((CC => CC + "Array"));
+    let IF = "object" === typeof globalThis ? globalThis : window;
+    fC[116] = CC => {
+      let FC = CC[0],
+        zC = zF[FC];
+      if (!zC) {
+        if (16 === FC) {
+          let FC = new ArrayBuffer(CC.length - 1);
+          return new Uint8Array(FC).set(CC.subarray(1)), FC
         }
-        throw new Error("Could not find typed array for code " + pU)
+        throw new Error("Could not find typed array for code " + FC)
       }
-      return new Ep[aU](Uint8Array.prototype.slice.call(UU, 1).buffer)
-    }, CU[120] = () => {
-      let UU = xU();
-      return new RegExp(UU[0], UU[1])
+      return new IF[zC](Uint8Array.prototype.slice.call(CC, 1).buffer)
+    }, fC[120] = () => {
+      let CC = ZC();
+      return new RegExp(CC[0], CC[1])
     };
-    const cp = [];
+    const wF = [];
 
-    function Xp(UU) {
-      lU && lU();
-      let pU = XU,
-        aU = dU,
-        EU = MU,
-        HU = VU,
-        CU = bU,
-        rU = hU,
-        TU = nU,
-        fU = vU,
-        WU = DU,
-        qU = new Uint8Array(cU.slice(0, XU)),
-        FU = sU,
-        PU = sU.slice(0, sU.length),
-        IU = KU,
-        ZU = RU,
-        xU = UU();
-      return XU = pU, dU = aU, MU = EU, VU = HU, bU = CU, hU = rU, nU = TU, vU = fU, DU = WU, cU = qU, RU = ZU, (sU = FU).splice(0, sU.length, ...PU), KU = IU, AU = new DataView(cU.buffer, cU.byteOffset, cU.byteLength), xU
+    function cF(CC) {
+      aC && aC();
+      let FC = cC,
+        zC = gC,
+        IC = NC,
+        yC = tC,
+        fC = JC,
+        UC = GC,
+        SC = MC,
+        PC = pC,
+        WC = vC,
+        VC = new Uint8Array(wC.slice(0, cC)),
+        RC = kC,
+        OC = kC.slice(0, kC.length),
+        bC = iC,
+        xC = HC,
+        ZC = CC();
+      return cC = FC, gC = zC, NC = IC, tC = yC, JC = fC, GC = UC, MC = SC, pC = PC, vC = WC, wC = VC, HC = xC, (kC = RC).splice(0, kC.length, ...OC), iC = bC, nC = new DataView(wC.buffer, wC.byteOffset, wC.byteLength), ZC
     }
 
-    function dp() {
-      cU = null, vU = null, sU = null
+    function gF() {
+      wC = null, pC = null, kC = null
     }
 
-    function Hp(UU) {
-      UU.unpack ? CU[UU.type] = UU.unpack : CU[UU.type] = UU
+    function yF(CC) {
+      CC.unpack ? fC[CC.type] = CC.unpack : fC[CC.type] = CC
     }
-    CU[98] = UU => {
-      let pU = (UU[0] << 24) + (UU[1] << 16) + (UU[2] << 8) + UU[3],
-        aU = dU;
-      return dU += pU - UU.length, DU = cp, (DU = [kU(), kU()]).position0 = 0, DU.position1 = 0, DU.postBundlePosition = dU, dU = aU, xU()
-    }, CU[255] = UU => 4 == UU.length ? new Date(1e3 * (16777216 * UU[0] + (UU[1] << 16) + (UU[2] << 8) + UU[3])) : 8 == UU.length ? new Date(((UU[0] << 22) + (UU[1] << 14) + (UU[2] << 6) + (UU[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & UU[3]) + 16777216 * UU[4] + (UU[5] << 16) + (UU[6] << 8) + UU[7])) : 12 == UU.length ? new Date(((UU[0] << 24) + (UU[1] << 16) + (UU[2] << 8) + UU[3]) / 1e6 + 1e3 * ((128 & UU[4] ? -281474976710656 : 0) + 1099511627776 * UU[6] + 4294967296 * UU[7] + 16777216 * UU[8] + (UU[9] << 16) + (UU[10] << 8) + UU[11])) : new Date("invalid");
-    const sp = new Array(147);
-    for (let ha = 0; ha < 256; ha++) sp[ha] = +("1e" + Math.floor(45.15 - .30103 * ha));
-    const hp = PU;
-    var Dp = new PU({
+    fC[98] = CC => {
+      let FC = (CC[0] << 24) + (CC[1] << 16) + (CC[2] << 8) + CC[3],
+        zC = gC;
+      return gC += FC - CC.length, vC = wF, (vC = [jC(), jC()]).position0 = 0, vC.position1 = 0, vC.postBundlePosition = gC, gC = zC, ZC()
+    }, fC[255] = CC => 4 == CC.length ? new Date(1e3 * (16777216 * CC[0] + (CC[1] << 16) + (CC[2] << 8) + CC[3])) : 8 == CC.length ? new Date(((CC[0] << 22) + (CC[1] << 14) + (CC[2] << 6) + (CC[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & CC[3]) + 16777216 * CC[4] + (CC[5] << 16) + (CC[6] << 8) + CC[7])) : 12 == CC.length ? new Date(((CC[0] << 24) + (CC[1] << 16) + (CC[2] << 8) + CC[3]) / 1e6 + 1e3 * ((128 & CC[4] ? -281474976710656 : 0) + 1099511627776 * CC[6] + 4294967296 * CC[7] + 16777216 * CC[8] + (CC[9] << 16) + (CC[10] << 8) + CC[11])) : new Date("invalid");
+    const kF = new Array(147);
+    for (let kz = 0; kz < 256; kz++) kF[kz] = +("1e" + Math.floor(45.15 - .30103 * kz));
+    const GF = OC;
+    var vF = new OC({
       useRecords: !1
     });
-    const vp = Dp.unpack,
-      Ap = Dp.unpackMultiple,
-      np = Dp.unpack,
-      Mp = {
+    const pF = vF.unpack,
+      nF = vF.unpackMultiple,
+      MF = vF.unpack,
+      NF = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let Kp, Vp, bp, Cp = new Float32Array(1),
-      rp = new Uint8Array(Cp.buffer, 0, 4);
+    let iF, tF, JF, fF = new Float32Array(1),
+      UF = new Uint8Array(fF.buffer, 0, 4);
 
-    function Tp(UU) {
-      Cp[0] = UU;
-      let pU = sp[(127 & rp[3]) << 1 | rp[2] >> 7];
-      return (pU * UU + (UU > 0 ? .5 : -.5) | 0) / pU
+    function SF(CC) {
+      fF[0] = CC;
+      let FC = kF[(127 & UF[3]) << 1 | UF[2] >> 7];
+      return (FC * CC + (CC > 0 ? .5 : -.5) | 0) / FC
     }
     try {
-      Kp = new TextEncoder
-    } catch (sa) {}
-    const fp = "undefined" !== typeof Buffer,
-      Wp = fp ? function(UU) {
-        return Buffer.allocUnsafeSlow(UU)
+      iF = new TextEncoder
+    } catch (yz) {}
+    const PF = "undefined" !== typeof Buffer,
+      WF = PF ? function(CC) {
+        return Buffer.allocUnsafeSlow(CC)
       } : Uint8Array,
-      qp = fp ? Buffer : Uint8Array,
-      lp = fp ? 4294967296 : 2144337920;
-    let Rp, Fp, Pp, Ip, Zp, xp = 0,
-      zp = null;
-    const Bp = /[\u0080-\uFFFF]/,
-      Yp = Symbol("record-id");
-    class Np extends PU {
-      constructor(UU) {
-        let pU, aU, EU, cU;
-        super(UU), this.offset = 0;
-        let XU = qp.prototype.utf8Write ? function(UU, pU) {
-            return Rp.utf8Write(UU, pU, Rp.byteLength - pU)
-          } : !(!Kp || !Kp.encodeInto) && function(UU, pU) {
-            return Kp.encodeInto(UU, Rp.subarray(pU)).written
+      VF = PF ? Buffer : Uint8Array,
+      aF = PF ? 4294967296 : 2144337920;
+    let HF, RF, OF, bF, xF, ZF = 0,
+      EF = null;
+    const QF = /[\u0080-\uFFFF]/,
+      DF = Symbol("record-id");
+    class uF extends OC {
+      constructor(CC) {
+        let FC, zC, IC, wC;
+        super(CC), this.offset = 0;
+        let cC = VF.prototype.utf8Write ? function(CC, FC) {
+            return HF.utf8Write(CC, FC, HF.byteLength - FC)
+          } : !(!iF || !iF.encodeInto) && function(CC, FC) {
+            return iF.encodeInto(CC, HF.subarray(FC)).written
           },
-          dU = this;
-        UU || (UU = {});
-        let HU = UU && UU.sequential,
-          sU = UU.structures || UU.saveStructures,
-          hU = UU.maxSharedStructures;
-        if (null == hU && (hU = sU ? 32 : 0), hU > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        UU.structuredClone && void 0 == UU.moreTypes && (this.moreTypes = !0);
-        let DU = UU.maxOwnStructures;
-        null == DU && (DU = sU ? 32 : 64), this.structures || 0 == UU.useRecords || (this.structures = []);
-        let vU = hU > 32 || DU + hU > 64,
-          AU = hU + 64,
-          nU = hU + DU + 64;
-        if (nU > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let MU = [],
-          KU = 0,
-          VU = 0;
-        this.pack = this.encode = function(UU, XU) {
-          if (Rp || (Rp = new Wp(8192), Pp = Rp.dataView || (Rp.dataView = new DataView(Rp.buffer, 0, 8192)), xp = 0), Ip = Rp.length - 10, Ip - xp < 2048 ? (Rp = new Wp(Rp.length), Pp = Rp.dataView || (Rp.dataView = new DataView(Rp.buffer, 0, Rp.length)), Ip = Rp.length - 10, xp = 0) : xp = xp + 7 & 2147483640, pU = xp, XU & pa && (xp += 255 & XU), cU = dU.structuredClone ? new Map : null, dU.bundleStrings && "string" !== typeof UU ? (zp = [], zp.size = 1 / 0) : zp = null, EU = dU.structures, EU) {
-            EU.uninitialized && (EU = dU._mergeStructures(dU.getStructures()));
-            let UU = EU.sharedLength || 0;
-            if (UU > hU) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + EU.sharedLength);
-            if (!EU.transitions) {
-              EU.transitions = Object.create(null);
-              for (let pU = 0; pU < UU; pU++) {
-                let UU = EU[pU];
-                if (!UU) continue;
-                let aU, cU = EU.transitions;
-                for (let pU = 0, EU = UU.length; pU < EU; pU++) {
-                  let EU = UU[pU];
-                  aU = cU[EU], aU || (aU = cU[EU] = Object.create(null)), cU = aU
+          gC = this;
+        CC || (CC = {});
+        let yC = CC && CC.sequential,
+          kC = CC.structures || CC.saveStructures,
+          GC = CC.maxSharedStructures;
+        if (null == GC && (GC = kC ? 32 : 0), GC > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        CC.structuredClone && void 0 == CC.moreTypes && (this.moreTypes = !0);
+        let vC = CC.maxOwnStructures;
+        null == vC && (vC = kC ? 32 : 64), this.structures || 0 == CC.useRecords || (this.structures = []);
+        let pC = GC > 32 || vC + GC > 64,
+          nC = GC + 64,
+          MC = GC + vC + 64;
+        if (MC > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let NC = [],
+          iC = 0,
+          tC = 0;
+        this.pack = this.encode = function(CC, cC) {
+          if (HF || (HF = new WF(8192), OF = HF.dataView || (HF.dataView = new DataView(HF.buffer, 0, 8192)), ZF = 0), bF = HF.length - 10, bF - ZF < 2048 ? (HF = new WF(HF.length), OF = HF.dataView || (HF.dataView = new DataView(HF.buffer, 0, HF.length)), bF = HF.length - 10, ZF = 0) : ZF = ZF + 7 & 2147483640, FC = ZF, cC & Cz && (ZF += 255 & cC), wC = gC.structuredClone ? new Map : null, gC.bundleStrings && "string" !== typeof CC ? (EF = [], EF.size = 1 / 0) : EF = null, IC = gC.structures, IC) {
+            IC.uninitialized && (IC = gC._mergeStructures(gC.getStructures()));
+            let CC = IC.sharedLength || 0;
+            if (CC > GC) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + IC.sharedLength);
+            if (!IC.transitions) {
+              IC.transitions = Object.create(null);
+              for (let FC = 0; FC < CC; FC++) {
+                let CC = IC[FC];
+                if (!CC) continue;
+                let zC, wC = IC.transitions;
+                for (let FC = 0, IC = CC.length; FC < IC; FC++) {
+                  let IC = CC[FC];
+                  zC = wC[IC], zC || (zC = wC[IC] = Object.create(null)), wC = zC
                 }
-                cU[Yp] = pU + 64
+                wC[DF] = FC + 64
               }
-              this.lastNamedStructuresLength = UU
+              this.lastNamedStructuresLength = CC
             }
-            HU || (EU.nextId = UU + 64)
+            yC || (IC.nextId = CC + 64)
           }
-          let sU;
-          aU && (aU = !1);
+          let kC;
+          zC && (zC = !1);
           try {
-            dU.randomAccessStructure && UU && UU.constructor && UU.constructor === Object ? PU(UU) : rU(UU);
-            let aU = zp;
-            if (zp && jp(pU, rU, 0), cU && cU.idsToInsert) {
-              let UU = cU.idsToInsert.sort(((UU, pU) => UU.offset > pU.offset ? 1 : -1)),
-                EU = UU.length,
-                XU = -1;
-              for (; aU && EU > 0;) {
-                let cU = UU[--EU].offset + pU;
-                cU < aU.stringsPosition + pU && -1 === XU && (XU = 0), cU > aU.position + pU ? XU >= 0 && (XU += 6) : (XU >= 0 && (Pp.setUint32(aU.position + pU, Pp.getUint32(aU.position + pU) + XU), XU = -1), aU = aU.previous, EU++)
+            gC.randomAccessStructure && CC && CC.constructor && CC.constructor === Object ? OC(CC) : UC(CC);
+            let zC = EF;
+            if (EF && BF(FC, UC, 0), wC && wC.idsToInsert) {
+              let CC = wC.idsToInsert.sort(((CC, FC) => CC.offset > FC.offset ? 1 : -1)),
+                IC = CC.length,
+                cC = -1;
+              for (; zC && IC > 0;) {
+                let wC = CC[--IC].offset + FC;
+                wC < zC.stringsPosition + FC && -1 === cC && (cC = 0), wC > zC.position + FC ? cC >= 0 && (cC += 6) : (cC >= 0 && (OF.setUint32(zC.position + FC, OF.getUint32(zC.position + FC) + cC), cC = -1), zC = zC.previous, IC++)
               }
-              XU >= 0 && aU && Pp.setUint32(aU.position + pU, Pp.getUint32(aU.position + pU) + XU), xp += 6 * UU.length, xp > Ip && lU(xp), dU.offset = xp;
-              let HU = ip(Rp.subarray(pU, xp), UU);
-              return cU = null, HU
+              cC >= 0 && zC && OF.setUint32(zC.position + FC, OF.getUint32(zC.position + FC) + cC), ZF += 6 * CC.length, ZF > bF && aC(ZF), gC.offset = ZF;
+              let yC = TF(HF.subarray(FC, ZF), CC);
+              return wC = null, yC
             }
-            return dU.offset = xp, XU & Op ? (Rp.start = pU, Rp.end = xp, Rp) : Rp.subarray(pU, xp)
-          } catch (sa) {
-            throw sU = sa, sa
+            return gC.offset = ZF, cC & AF ? (HF.start = FC, HF.end = ZF, HF) : HF.subarray(FC, ZF)
+          } catch (yz) {
+            throw kC = yz, yz
           } finally {
-            if (EU && (bU(), aU && dU.saveStructures)) {
-              let aU = EU.sharedLength || 0,
-                cU = Rp.subarray(pU, xp),
-                HU = Qp(EU, dU);
-              if (!sU) return !1 === dU.saveStructures(HU, HU.isCompatible) ? dU.pack(UU, XU) : (dU.lastNamedStructuresLength = aU, Rp.length > 1073741824 && (Rp = null), cU)
+            if (IC && (JC(), zC && gC.saveStructures)) {
+              let zC = IC.sharedLength || 0,
+                wC = HF.subarray(FC, ZF),
+                yC = mF(IC, gC);
+              if (!kC) return !1 === gC.saveStructures(yC, yC.isCompatible) ? gC.pack(CC, cC) : (gC.lastNamedStructuresLength = zC, HF.length > 1073741824 && (HF = null), wC)
             }
-            Rp.length > 1073741824 && (Rp = null), XU & Ua && (xp = pU)
+            HF.length > 1073741824 && (HF = null), cC & oF && (ZF = FC)
           }
         };
-        const bU = () => {
-            VU < 10 && VU++;
-            let UU = EU.sharedLength || 0;
-            if (EU.length > UU && !HU && (EU.length = UU), KU > 1e4) EU.transitions = null, VU = 0, KU = 0, MU.length > 0 && (MU = []);
-            else if (MU.length > 0 && !HU) {
-              for (let UU = 0, pU = MU.length; UU < pU; UU++) MU[UU][Yp] = 0;
-              MU = []
+        const JC = () => {
+            tC < 10 && tC++;
+            let CC = IC.sharedLength || 0;
+            if (IC.length > CC && !yC && (IC.length = CC), iC > 1e4) IC.transitions = null, tC = 0, iC = 0, NC.length > 0 && (NC = []);
+            else if (NC.length > 0 && !yC) {
+              for (let CC = 0, FC = NC.length; CC < FC; CC++) NC[CC][DF] = 0;
+              NC = []
             }
           },
-          CU = UU => {
-            var pU = UU.length;
-            pU < 16 ? Rp[xp++] = 144 | pU : pU < 65536 ? (Rp[xp++] = 220, Rp[xp++] = pU >> 8, Rp[xp++] = 255 & pU) : (Rp[xp++] = 221, Pp.setUint32(xp, pU), xp += 4);
-            for (let aU = 0; aU < pU; aU++) rU(UU[aU])
+          fC = CC => {
+            var FC = CC.length;
+            FC < 16 ? HF[ZF++] = 144 | FC : FC < 65536 ? (HF[ZF++] = 220, HF[ZF++] = FC >> 8, HF[ZF++] = 255 & FC) : (HF[ZF++] = 221, OF.setUint32(ZF, FC), ZF += 4);
+            for (let zC = 0; zC < FC; zC++) UC(CC[zC])
           },
-          rU = UU => {
-            xp > Ip && (Rp = lU(xp));
-            var aU, EU = typeof UU;
-            if ("string" === EU) {
-              let EU, cU = UU.length;
-              if (zp && cU >= 4 && cU < 4096) {
-                if ((zp.size += cU) > 21760) {
-                  let UU, aU, EU = (zp[0] ? 3 * zp[0].length + zp[1].length : 0) + 10;
-                  xp + EU > Ip && (Rp = lU(xp + EU)), zp.position ? (aU = zp, Rp[xp] = 200, xp += 3, Rp[xp++] = 98, UU = xp - pU, xp += 4, jp(pU, rU, 0), Pp.setUint16(UU + pU - 3, xp - pU - UU)) : (Rp[xp++] = 214, Rp[xp++] = 98, UU = xp - pU, xp += 4), zp = ["", ""], zp.previous = aU, zp.size = 0, zp.position = UU
+          UC = CC => {
+            ZF > bF && (HF = aC(ZF));
+            var zC, IC = typeof CC;
+            if ("string" === IC) {
+              let IC, wC = CC.length;
+              if (EF && wC >= 4 && wC < 4096) {
+                if ((EF.size += wC) > 21760) {
+                  let CC, zC, IC = (EF[0] ? 3 * EF[0].length + EF[1].length : 0) + 10;
+                  ZF + IC > bF && (HF = aC(ZF + IC)), EF.position ? (zC = EF, HF[ZF] = 200, ZF += 3, HF[ZF++] = 98, CC = ZF - FC, ZF += 4, BF(FC, UC, 0), OF.setUint16(CC + FC - 3, ZF - FC - CC)) : (HF[ZF++] = 214, HF[ZF++] = 98, CC = ZF - FC, ZF += 4), EF = ["", ""], EF.previous = zC, EF.size = 0, EF.position = CC
                 }
-                let aU = Bp.test(UU);
-                return zp[aU ? 0 : 1] += UU, Rp[xp++] = 193, void rU(aU ? -cU : cU)
+                let zC = QF.test(CC);
+                return EF[zC ? 0 : 1] += CC, HF[ZF++] = 193, void UC(zC ? -wC : wC)
               }
-              EU = cU < 32 ? 1 : cU < 256 ? 2 : cU < 65536 ? 3 : 5;
-              let dU = 3 * cU;
-              if (xp + dU > Ip && (Rp = lU(xp + dU)), cU < 64 || !XU) {
-                let pU, XU, dU, HU = xp + EU;
-                for (pU = 0; pU < cU; pU++) XU = UU.charCodeAt(pU), XU < 128 ? Rp[HU++] = XU : XU < 2048 ? (Rp[HU++] = XU >> 6 | 192, Rp[HU++] = 63 & XU | 128) : 55296 === (64512 & XU) && 56320 === (64512 & (dU = UU.charCodeAt(pU + 1))) ? (XU = 65536 + ((1023 & XU) << 10) + (1023 & dU), pU++, Rp[HU++] = XU >> 18 | 240, Rp[HU++] = XU >> 12 & 63 | 128, Rp[HU++] = XU >> 6 & 63 | 128, Rp[HU++] = 63 & XU | 128) : (Rp[HU++] = XU >> 12 | 224, Rp[HU++] = XU >> 6 & 63 | 128, Rp[HU++] = 63 & XU | 128);
-                aU = HU - xp - EU
-              } else aU = XU(UU, xp + EU);
-              aU < 32 ? Rp[xp++] = 160 | aU : aU < 256 ? (EU < 2 && Rp.copyWithin(xp + 2, xp + 1, xp + 1 + aU), Rp[xp++] = 217, Rp[xp++] = aU) : aU < 65536 ? (EU < 3 && Rp.copyWithin(xp + 3, xp + 2, xp + 2 + aU), Rp[xp++] = 218, Rp[xp++] = aU >> 8, Rp[xp++] = 255 & aU) : (EU < 5 && Rp.copyWithin(xp + 5, xp + 3, xp + 3 + aU), Rp[xp++] = 219, Pp.setUint32(xp, aU), xp += 4), xp += aU
-            } else if ("number" === EU)
-              if (UU >>> 0 === UU) UU < 32 || UU < 128 && !1 === this.useRecords || UU < 64 && !this.randomAccessStructure ? Rp[xp++] = UU : UU < 256 ? (Rp[xp++] = 204, Rp[xp++] = UU) : UU < 65536 ? (Rp[xp++] = 205, Rp[xp++] = UU >> 8, Rp[xp++] = 255 & UU) : (Rp[xp++] = 206, Pp.setUint32(xp, UU), xp += 4);
-              else if ((UU | 0) === UU) UU >= -32 ? Rp[xp++] = 256 + UU : UU >= -128 ? (Rp[xp++] = 208, Rp[xp++] = UU + 256) : UU >= -32768 ? (Rp[xp++] = 209, Pp.setInt16(xp, UU), xp += 2) : (Rp[xp++] = 210, Pp.setInt32(xp, UU), xp += 4);
+              IC = wC < 32 ? 1 : wC < 256 ? 2 : wC < 65536 ? 3 : 5;
+              let gC = 3 * wC;
+              if (ZF + gC > bF && (HF = aC(ZF + gC)), wC < 64 || !cC) {
+                let FC, cC, gC, yC = ZF + IC;
+                for (FC = 0; FC < wC; FC++) cC = CC.charCodeAt(FC), cC < 128 ? HF[yC++] = cC : cC < 2048 ? (HF[yC++] = cC >> 6 | 192, HF[yC++] = 63 & cC | 128) : 55296 === (64512 & cC) && 56320 === (64512 & (gC = CC.charCodeAt(FC + 1))) ? (cC = 65536 + ((1023 & cC) << 10) + (1023 & gC), FC++, HF[yC++] = cC >> 18 | 240, HF[yC++] = cC >> 12 & 63 | 128, HF[yC++] = cC >> 6 & 63 | 128, HF[yC++] = 63 & cC | 128) : (HF[yC++] = cC >> 12 | 224, HF[yC++] = cC >> 6 & 63 | 128, HF[yC++] = 63 & cC | 128);
+                zC = yC - ZF - IC
+              } else zC = cC(CC, ZF + IC);
+              zC < 32 ? HF[ZF++] = 160 | zC : zC < 256 ? (IC < 2 && HF.copyWithin(ZF + 2, ZF + 1, ZF + 1 + zC), HF[ZF++] = 217, HF[ZF++] = zC) : zC < 65536 ? (IC < 3 && HF.copyWithin(ZF + 3, ZF + 2, ZF + 2 + zC), HF[ZF++] = 218, HF[ZF++] = zC >> 8, HF[ZF++] = 255 & zC) : (IC < 5 && HF.copyWithin(ZF + 5, ZF + 3, ZF + 3 + zC), HF[ZF++] = 219, OF.setUint32(ZF, zC), ZF += 4), ZF += zC
+            } else if ("number" === IC)
+              if (CC >>> 0 === CC) CC < 32 || CC < 128 && !1 === this.useRecords || CC < 64 && !this.randomAccessStructure ? HF[ZF++] = CC : CC < 256 ? (HF[ZF++] = 204, HF[ZF++] = CC) : CC < 65536 ? (HF[ZF++] = 205, HF[ZF++] = CC >> 8, HF[ZF++] = 255 & CC) : (HF[ZF++] = 206, OF.setUint32(ZF, CC), ZF += 4);
+              else if ((CC | 0) === CC) CC >= -32 ? HF[ZF++] = 256 + CC : CC >= -128 ? (HF[ZF++] = 208, HF[ZF++] = CC + 256) : CC >= -32768 ? (HF[ZF++] = 209, OF.setInt16(ZF, CC), ZF += 2) : (HF[ZF++] = 210, OF.setInt32(ZF, CC), ZF += 4);
             else {
-              let pU;
-              if ((pU = this.useFloat32) > 0 && UU < 4294967296 && UU >= -2147483648) {
-                let aU;
-                if (Rp[xp++] = 202, Pp.setFloat32(xp, UU), pU < 4 || ((aU = UU * sp[(127 & Rp[xp]) << 1 | Rp[xp + 1] >> 7]) | 0) === aU) return void(xp += 4);
-                xp--
+              let FC;
+              if ((FC = this.useFloat32) > 0 && CC < 4294967296 && CC >= -2147483648) {
+                let zC;
+                if (HF[ZF++] = 202, OF.setFloat32(ZF, CC), FC < 4 || ((zC = CC * kF[(127 & HF[ZF]) << 1 | HF[ZF + 1] >> 7]) | 0) === zC) return void(ZF += 4);
+                ZF--
               }
-              Rp[xp++] = 203, Pp.setFloat64(xp, UU), xp += 8
-            } else if ("object" === EU || "function" === EU)
-              if (UU) {
-                if (cU) {
-                  let aU = cU.get(UU);
-                  if (aU) {
-                    if (!aU.id) {
-                      let UU = cU.idsToInsert || (cU.idsToInsert = []);
-                      aU.id = UU.push(aU)
+              HF[ZF++] = 203, OF.setFloat64(ZF, CC), ZF += 8
+            } else if ("object" === IC || "function" === IC)
+              if (CC) {
+                if (wC) {
+                  let zC = wC.get(CC);
+                  if (zC) {
+                    if (!zC.id) {
+                      let CC = wC.idsToInsert || (wC.idsToInsert = []);
+                      zC.id = CC.push(zC)
                     }
-                    return Rp[xp++] = 214, Rp[xp++] = 112, Pp.setUint32(xp, aU.id), void(xp += 4)
+                    return HF[ZF++] = 214, HF[ZF++] = 112, OF.setUint32(ZF, zC.id), void(ZF += 4)
                   }
-                  cU.set(UU, {
-                    offset: xp - pU
+                  wC.set(CC, {
+                    offset: ZF - FC
                   })
                 }
-                let XU = UU.constructor;
-                if (XU === Object) qU(UU);
-                else if (XU === Array) CU(UU);
-                else if (XU === Map)
-                  if (this.mapAsEmptyObject) Rp[xp++] = 128;
+                let cC = CC.constructor;
+                if (cC === Object) VC(CC);
+                else if (cC === Array) fC(CC);
+                else if (cC === Map)
+                  if (this.mapAsEmptyObject) HF[ZF++] = 128;
                   else {
-                    (aU = UU.size) < 16 ? Rp[xp++] = 128 | aU : aU < 65536 ? (Rp[xp++] = 222, Rp[xp++] = aU >> 8, Rp[xp++] = 255 & aU) : (Rp[xp++] = 223, Pp.setUint32(xp, aU), xp += 4);
-                    for (let [pU, aU] of UU) rU(pU), rU(aU)
+                    (zC = CC.size) < 16 ? HF[ZF++] = 128 | zC : zC < 65536 ? (HF[ZF++] = 222, HF[ZF++] = zC >> 8, HF[ZF++] = 255 & zC) : (HF[ZF++] = 223, OF.setUint32(ZF, zC), ZF += 4);
+                    for (let [FC, zC] of CC) UC(FC), UC(zC)
                   }
                 else {
-                  for (let pU = 0, aU = Vp.length; pU < aU; pU++) {
-                    if (UU instanceof bp[pU]) {
-                      let aU = Vp[pU];
-                      if (aU.write) {
-                        aU.type && (Rp[xp++] = 212, Rp[xp++] = aU.type, Rp[xp++] = 0);
-                        let pU = aU.write.call(this, UU);
-                        return void(pU === UU ? Array.isArray(UU) ? CU(UU) : qU(UU) : rU(pU))
+                  for (let FC = 0, zC = tF.length; FC < zC; FC++) {
+                    if (CC instanceof JF[FC]) {
+                      let zC = tF[FC];
+                      if (zC.write) {
+                        zC.type && (HF[ZF++] = 212, HF[ZF++] = zC.type, HF[ZF++] = 0);
+                        let FC = zC.write.call(this, CC);
+                        return void(FC === CC ? Array.isArray(CC) ? fC(CC) : VC(CC) : UC(FC))
                       }
-                      let EU, cU = Rp,
-                        XU = Pp,
-                        dU = xp;
-                      Rp = null;
+                      let IC, wC = HF,
+                        cC = OF,
+                        gC = ZF;
+                      HF = null;
                       try {
-                        EU = aU.pack.call(this, UU, (UU => (Rp = cU, cU = null, xp += UU, xp > Ip && lU(xp), {
-                          target: Rp,
-                          targetView: Pp,
-                          position: xp - UU
-                        })), rU)
+                        IC = zC.pack.call(this, CC, (CC => (HF = wC, wC = null, ZF += CC, ZF > bF && aC(ZF), {
+                          target: HF,
+                          targetView: OF,
+                          position: ZF - CC
+                        })), UC)
                       } finally {
-                        cU && (Rp = cU, Pp = XU, xp = dU, Ip = Rp.length - 10)
+                        wC && (HF = wC, OF = cC, ZF = gC, bF = HF.length - 10)
                       }
-                      return void(EU && (EU.length + xp > Ip && lU(EU.length + xp), xp = Sp(EU, Rp, xp, aU.type)))
+                      return void(IC && (IC.length + ZF > bF && aC(IC.length + ZF), ZF = hF(IC, HF, ZF, zC.type)))
                     }
                   }
-                  if (Array.isArray(UU)) CU(UU);
+                  if (Array.isArray(CC)) fC(CC);
                   else {
-                    if (UU.toJSON) {
-                      const pU = UU.toJSON();
-                      if (pU !== UU) return rU(pU)
+                    if (CC.toJSON) {
+                      const FC = CC.toJSON();
+                      if (FC !== CC) return UC(FC)
                     }
-                    if ("function" === EU) return rU(this.writeFunction && this.writeFunction(UU));
-                    qU(UU)
+                    if ("function" === IC) return UC(this.writeFunction && this.writeFunction(CC));
+                    VC(CC)
                   }
                 }
-              } else Rp[xp++] = 192;
-            else if ("boolean" === EU) Rp[xp++] = UU ? 195 : 194;
-            else if ("bigint" === EU) {
-              if (UU < BigInt(1) << BigInt(63) && UU >= -(BigInt(1) << BigInt(63))) Rp[xp++] = 211, Pp.setBigInt64(xp, UU);
-              else if (UU < BigInt(1) << BigInt(64) && UU > 0) Rp[xp++] = 207, Pp.setBigUint64(xp, UU);
+              } else HF[ZF++] = 192;
+            else if ("boolean" === IC) HF[ZF++] = CC ? 195 : 194;
+            else if ("bigint" === IC) {
+              if (CC < BigInt(1) << BigInt(63) && CC >= -(BigInt(1) << BigInt(63))) HF[ZF++] = 211, OF.setBigInt64(ZF, CC);
+              else if (CC < BigInt(1) << BigInt(64) && CC > 0) HF[ZF++] = 207, OF.setBigUint64(ZF, CC);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return rU(UU.toString());
-                  if (this.useBigIntExtension && UU < BigInt(2) ** BigInt(1023) && UU > -(BigInt(2) ** BigInt(1023))) {
-                    Rp[xp++] = 199, xp++, Rp[xp++] = 66;
-                    let pU, aU = [];
+                  if (this.largeBigIntToString) return UC(CC.toString());
+                  if (this.useBigIntExtension && CC < BigInt(2) ** BigInt(1023) && CC > -(BigInt(2) ** BigInt(1023))) {
+                    HF[ZF++] = 199, ZF++, HF[ZF++] = 66;
+                    let FC, zC = [];
                     do {
-                      let EU = UU & BigInt(255);
-                      pU = (EU & BigInt(128)) === (UU < BigInt(0) ? BigInt(128) : BigInt(0)), aU.push(EU), UU >>= BigInt(8)
-                    } while (UU !== BigInt(0) && UU !== BigInt(-1) || !pU);
-                    Rp[xp - 2] = aU.length;
-                    for (let UU = aU.length; UU > 0;) Rp[xp++] = Number(aU[--UU]);
+                      let IC = CC & BigInt(255);
+                      FC = (IC & BigInt(128)) === (CC < BigInt(0) ? BigInt(128) : BigInt(0)), zC.push(IC), CC >>= BigInt(8)
+                    } while (CC !== BigInt(0) && CC !== BigInt(-1) || !FC);
+                    HF[ZF - 2] = zC.length;
+                    for (let CC = zC.length; CC > 0;) HF[ZF++] = Number(zC[--CC]);
                     return
                   }
-                  throw new RangeError(UU + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(CC + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                Rp[xp++] = 203, Pp.setFloat64(xp, Number(UU))
+                HF[ZF++] = 203, OF.setFloat64(ZF, Number(CC))
               }
-              xp += 8
+              ZF += 8
             } else {
-              if ("undefined" !== EU) throw new Error("Unknown type: " + EU);
-              this.encodeUndefinedAsNil ? Rp[xp++] = 192 : (Rp[xp++] = 212, Rp[xp++] = 0, Rp[xp++] = 0)
+              if ("undefined" !== IC) throw new Error("Unknown type: " + IC);
+              this.encodeUndefinedAsNil ? HF[ZF++] = 192 : (HF[ZF++] = 212, HF[ZF++] = 0, HF[ZF++] = 0)
             }
           },
-          TU = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? UU => {
-            let pU;
+          SC = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? CC => {
+            let FC;
             if (this.skipValues) {
-              pU = [];
-              for (let aU in UU) "function" === typeof UU.hasOwnProperty && !UU.hasOwnProperty(aU) || this.skipValues.includes(UU[aU]) || pU.push(aU)
-            } else pU = Object.keys(UU);
-            let aU, EU = pU.length;
-            if (EU < 16 ? Rp[xp++] = 128 | EU : EU < 65536 ? (Rp[xp++] = 222, Rp[xp++] = EU >> 8, Rp[xp++] = 255 & EU) : (Rp[xp++] = 223, Pp.setUint32(xp, EU), xp += 4), this.coercibleKeyAsNumber)
-              for (let cU = 0; cU < EU; cU++) {
-                aU = pU[cU];
-                let EU = Number(aU);
-                rU(isNaN(EU) ? aU : EU), rU(UU[aU])
+              FC = [];
+              for (let zC in CC) "function" === typeof CC.hasOwnProperty && !CC.hasOwnProperty(zC) || this.skipValues.includes(CC[zC]) || FC.push(zC)
+            } else FC = Object.keys(CC);
+            let zC, IC = FC.length;
+            if (IC < 16 ? HF[ZF++] = 128 | IC : IC < 65536 ? (HF[ZF++] = 222, HF[ZF++] = IC >> 8, HF[ZF++] = 255 & IC) : (HF[ZF++] = 223, OF.setUint32(ZF, IC), ZF += 4), this.coercibleKeyAsNumber)
+              for (let wC = 0; wC < IC; wC++) {
+                zC = FC[wC];
+                let IC = Number(zC);
+                UC(isNaN(IC) ? zC : IC), UC(CC[zC])
               } else
-                for (let cU = 0; cU < EU; cU++) rU(aU = pU[cU]), rU(UU[aU])
-          } : UU => {
-            Rp[xp++] = 222;
-            let aU = xp - pU;
-            xp += 2;
-            let EU = 0;
-            for (let pU in UU)("function" !== typeof UU.hasOwnProperty || UU.hasOwnProperty(pU)) && (rU(pU), rU(UU[pU]), EU++);
-            if (EU > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            Rp[aU++ + pU] = EU >> 8, Rp[aU + pU] = 255 & EU
+                for (let wC = 0; wC < IC; wC++) UC(zC = FC[wC]), UC(CC[zC])
+          } : CC => {
+            HF[ZF++] = 222;
+            let zC = ZF - FC;
+            ZF += 2;
+            let IC = 0;
+            for (let FC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(FC)) && (UC(FC), UC(CC[FC]), IC++);
+            if (IC > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            HF[zC++ + FC] = IC >> 8, HF[zC + FC] = 255 & IC
           },
-          fU = !1 === this.useRecords ? TU : UU.progressiveRecords && !vU ? UU => {
-            let aU, cU, XU = EU.transitions || (EU.transitions = Object.create(null)),
-              dU = xp++ - pU;
-            for (let HU in UU)
-              if ("function" !== typeof UU.hasOwnProperty || UU.hasOwnProperty(HU)) {
-                if (aU = XU[HU], aU) XU = aU;
+          PC = !1 === this.useRecords ? SC : CC.progressiveRecords && !pC ? CC => {
+            let zC, wC, cC = IC.transitions || (IC.transitions = Object.create(null)),
+              gC = ZF++ - FC;
+            for (let yC in CC)
+              if ("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(yC)) {
+                if (zC = cC[yC], zC) cC = zC;
                 else {
-                  let sU = Object.keys(UU),
-                    hU = XU;
-                  XU = EU.transitions;
-                  let DU = 0;
-                  for (let UU = 0, pU = sU.length; UU < pU; UU++) {
-                    let pU = sU[UU];
-                    aU = XU[pU], aU || (aU = XU[pU] = Object.create(null), DU++), XU = aU
+                  let kC = Object.keys(CC),
+                    GC = cC;
+                  cC = IC.transitions;
+                  let vC = 0;
+                  for (let CC = 0, FC = kC.length; CC < FC; CC++) {
+                    let FC = kC[CC];
+                    zC = cC[FC], zC || (zC = cC[FC] = Object.create(null), vC++), cC = zC
                   }
-                  dU + pU + 1 == xp ? (xp--, RU(XU, sU, DU)) : FU(XU, sU, dU, DU), cU = !0, XU = hU[HU]
+                  gC + FC + 1 == ZF ? (ZF--, HC(cC, kC, vC)) : RC(cC, kC, gC, vC), wC = !0, cC = GC[yC]
                 }
-                rU(UU[HU])
-              } if (!cU) {
-              let aU = XU[Yp];
-              aU ? Rp[dU + pU] = aU : FU(XU, Object.keys(UU), dU, 0)
+                UC(CC[yC])
+              } if (!wC) {
+              let zC = cC[DF];
+              zC ? HF[gC + FC] = zC : RC(cC, Object.keys(CC), gC, 0)
             }
-          } : UU => {
-            let pU, aU = EU.transitions || (EU.transitions = Object.create(null)),
-              cU = 0;
-            for (let EU in UU)("function" !== typeof UU.hasOwnProperty || UU.hasOwnProperty(EU)) && (pU = aU[EU], pU || (pU = aU[EU] = Object.create(null), cU++), aU = pU);
-            let XU = aU[Yp];
-            XU ? XU >= 96 && vU ? (Rp[xp++] = 96 + (31 & (XU -= 96)), Rp[xp++] = XU >> 5) : Rp[xp++] = XU : RU(aU, aU.__keys__ || Object.keys(UU), cU);
-            for (let EU in UU)("function" !== typeof UU.hasOwnProperty || UU.hasOwnProperty(EU)) && rU(UU[EU])
+          } : CC => {
+            let FC, zC = IC.transitions || (IC.transitions = Object.create(null)),
+              wC = 0;
+            for (let IC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(IC)) && (FC = zC[IC], FC || (FC = zC[IC] = Object.create(null), wC++), zC = FC);
+            let cC = zC[DF];
+            cC ? cC >= 96 && pC ? (HF[ZF++] = 96 + (31 & (cC -= 96)), HF[ZF++] = cC >> 5) : HF[ZF++] = cC : HC(zC, zC.__keys__ || Object.keys(CC), wC);
+            for (let IC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(IC)) && UC(CC[IC])
           },
-          WU = "function" == typeof this.useRecords && this.useRecords,
-          qU = WU ? UU => {
-            WU(UU) ? fU(UU) : TU(UU)
-          } : fU,
-          lU = UU => {
-            let aU;
-            if (UU > 16777216) {
-              if (UU - pU > lp) throw new Error("Packed buffer would be larger than maximum buffer size");
-              aU = Math.min(lp, 4096 * Math.round(Math.max((UU - pU) * (UU > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else aU = 1 + (Math.max(UU - pU << 2, Rp.length - 1) >> 12) << 12;
-            let EU = new Wp(aU);
-            return Pp = EU.dataView || (EU.dataView = new DataView(EU.buffer, 0, aU)), UU = Math.min(UU, Rp.length), Rp.copy ? Rp.copy(EU, 0, pU, UU) : EU.set(Rp.slice(pU, UU)), xp -= pU, pU = 0, Ip = EU.length - 10, Rp = EU
+          WC = "function" == typeof this.useRecords && this.useRecords,
+          VC = WC ? CC => {
+            WC(CC) ? PC(CC) : SC(CC)
+          } : PC,
+          aC = CC => {
+            let zC;
+            if (CC > 16777216) {
+              if (CC - FC > aF) throw new Error("Packed buffer would be larger than maximum buffer size");
+              zC = Math.min(aF, 4096 * Math.round(Math.max((CC - FC) * (CC > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else zC = 1 + (Math.max(CC - FC << 2, HF.length - 1) >> 12) << 12;
+            let IC = new WF(zC);
+            return OF = IC.dataView || (IC.dataView = new DataView(IC.buffer, 0, zC)), CC = Math.min(CC, HF.length), HF.copy ? HF.copy(IC, 0, FC, CC) : IC.set(HF.slice(FC, CC)), ZF -= FC, FC = 0, bF = IC.length - 10, HF = IC
           },
-          RU = (UU, pU, cU) => {
-            let XU = EU.nextId;
-            XU || (XU = 64), XU < AU && this.shouldShareStructure && !this.shouldShareStructure(pU) ? (XU = EU.nextOwnId, XU < nU || (XU = AU), EU.nextOwnId = XU + 1) : (XU >= nU && (XU = AU), EU.nextId = XU + 1);
-            let dU = pU.highByte = XU >= 96 && vU ? XU - 96 >> 5 : -1;
-            UU[Yp] = XU, UU.__keys__ = pU, EU[XU - 64] = pU, XU < AU ? (pU.isShared = !0, EU.sharedLength = XU - 63, aU = !0, dU >= 0 ? (Rp[xp++] = 96 + (31 & XU), Rp[xp++] = dU) : Rp[xp++] = XU) : (dU >= 0 ? (Rp[xp++] = 213, Rp[xp++] = 114, Rp[xp++] = 96 + (31 & XU), Rp[xp++] = dU) : (Rp[xp++] = 212, Rp[xp++] = 114, Rp[xp++] = XU), cU && (KU += VU * cU), MU.length >= DU && (MU.shift()[Yp] = 0), MU.push(UU), rU(pU))
+          HC = (CC, FC, wC) => {
+            let cC = IC.nextId;
+            cC || (cC = 64), cC < nC && this.shouldShareStructure && !this.shouldShareStructure(FC) ? (cC = IC.nextOwnId, cC < MC || (cC = nC), IC.nextOwnId = cC + 1) : (cC >= MC && (cC = nC), IC.nextId = cC + 1);
+            let gC = FC.highByte = cC >= 96 && pC ? cC - 96 >> 5 : -1;
+            CC[DF] = cC, CC.__keys__ = FC, IC[cC - 64] = FC, cC < nC ? (FC.isShared = !0, IC.sharedLength = cC - 63, zC = !0, gC >= 0 ? (HF[ZF++] = 96 + (31 & cC), HF[ZF++] = gC) : HF[ZF++] = cC) : (gC >= 0 ? (HF[ZF++] = 213, HF[ZF++] = 114, HF[ZF++] = 96 + (31 & cC), HF[ZF++] = gC) : (HF[ZF++] = 212, HF[ZF++] = 114, HF[ZF++] = cC), wC && (iC += tC * wC), NC.length >= vC && (NC.shift()[DF] = 0), NC.push(CC), UC(FC))
           },
-          FU = (UU, aU, EU, cU) => {
-            let XU = Rp,
-              dU = xp,
-              HU = Ip,
-              sU = pU;
-            Rp = Fp, xp = 0, pU = 0, Rp || (Fp = Rp = new Wp(8192)), Ip = Rp.length - 10, RU(UU, aU, cU), Fp = Rp;
-            let hU = xp;
-            if (Rp = XU, xp = dU, Ip = HU, pU = sU, hU > 1) {
-              let UU = xp + hU - 1;
-              UU > Ip && lU(UU);
-              let aU = EU + pU;
-              Rp.copyWithin(aU + hU, aU + 1, xp), Rp.set(Fp.slice(0, hU), aU), xp = UU
-            } else Rp[EU + pU] = Fp[0]
+          RC = (CC, zC, IC, wC) => {
+            let cC = HF,
+              gC = ZF,
+              yC = bF,
+              kC = FC;
+            HF = RF, ZF = 0, FC = 0, HF || (RF = HF = new WF(8192)), bF = HF.length - 10, HC(CC, zC, wC), RF = HF;
+            let GC = ZF;
+            if (HF = cC, ZF = gC, bF = yC, FC = kC, GC > 1) {
+              let CC = ZF + GC - 1;
+              CC > bF && aC(CC);
+              let zC = IC + FC;
+              HF.copyWithin(zC + GC, zC + 1, ZF), HF.set(RF.slice(0, GC), zC), ZF = CC
+            } else HF[IC + FC] = RF[0]
           },
-          PU = UU => {
-            let cU = Zp(UU, Rp, pU, xp, EU, lU, ((UU, pU, EU) => {
-              if (EU) return aU = !0;
-              xp = pU;
-              let cU = Rp;
-              return rU(UU), bU(), cU !== Rp ? {
-                position: xp,
-                targetView: Pp,
-                target: Rp
-              } : xp
+          OC = CC => {
+            let wC = xF(CC, HF, FC, ZF, IC, aC, ((CC, FC, IC) => {
+              if (IC) return zC = !0;
+              ZF = FC;
+              let wC = HF;
+              return UC(CC), JC(), wC !== HF ? {
+                position: ZF,
+                targetView: OF,
+                target: HF
+              } : ZF
             }), this);
-            if (0 === cU) return qU(UU);
-            xp = cU
+            if (0 === wC) return VC(CC);
+            ZF = wC
           }
       }
-      useBuffer(UU) {
-        Rp = UU, Pp = Rp.dataView || (Rp.dataView = new DataView(Rp.buffer, Rp.byteOffset, Rp.byteLength)), xp = 0
+      useBuffer(CC) {
+        HF = CC, OF = HF.dataView || (HF.dataView = new DataView(HF.buffer, HF.byteOffset, HF.byteLength)), ZF = 0
       }
-      set position(UU) {
-        xp = UU
+      set position(CC) {
+        ZF = CC
       }
       get position() {
-        return xp
+        return ZF
       }
-      set buffer(UU) {
-        Rp = UU
+      set buffer(CC) {
+        HF = CC
       }
       get buffer() {
-        return Rp
+        return HF
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function Lp(UU, pU, aU, EU) {
-      let cU = UU.byteLength;
-      if (cU + 1 < 256) {
+    function qF(CC, FC, zC, IC) {
+      let wC = CC.byteLength;
+      if (wC + 1 < 256) {
         var {
-          target: XU,
-          position: dU
-        } = aU(4 + cU);
-        XU[dU++] = 199, XU[dU++] = cU + 1
-      } else if (cU + 1 < 65536) {
+          target: cC,
+          position: gC
+        } = zC(4 + wC);
+        cC[gC++] = 199, cC[gC++] = wC + 1
+      } else if (wC + 1 < 65536) {
         var {
-          target: XU,
-          position: dU
-        } = aU(5 + cU);
-        XU[dU++] = 200, XU[dU++] = cU + 1 >> 8, XU[dU++] = cU + 1 & 255
+          target: cC,
+          position: gC
+        } = zC(5 + wC);
+        cC[gC++] = 200, cC[gC++] = wC + 1 >> 8, cC[gC++] = wC + 1 & 255
       } else {
         var {
-          target: XU,
-          position: dU,
-          targetView: HU
-        } = aU(7 + cU);
-        XU[dU++] = 201, HU.setUint32(dU, cU + 1), dU += 4
+          target: cC,
+          position: gC,
+          targetView: yC
+        } = zC(7 + wC);
+        cC[gC++] = 201, yC.setUint32(gC, wC + 1), gC += 4
       }
-      XU[dU++] = 116, XU[dU++] = pU, UU.buffer || (UU = new Uint8Array(UU)), XU.set(new Uint8Array(UU.buffer, UU.byteOffset, UU.byteLength), dU)
+      cC[gC++] = 116, cC[gC++] = FC, CC.buffer || (CC = new Uint8Array(CC)), cC.set(new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength), gC)
     }
 
-    function Gp(UU, pU) {
-      let aU = UU.byteLength;
-      var EU, cU;
-      if (aU < 256) {
+    function dF(CC, FC) {
+      let zC = CC.byteLength;
+      var IC, wC;
+      if (zC < 256) {
         var {
-          target: EU,
-          position: cU
-        } = pU(aU + 2);
-        EU[cU++] = 196, EU[cU++] = aU
-      } else if (aU < 65536) {
+          target: IC,
+          position: wC
+        } = FC(zC + 2);
+        IC[wC++] = 196, IC[wC++] = zC
+      } else if (zC < 65536) {
         var {
-          target: EU,
-          position: cU
-        } = pU(aU + 3);
-        EU[cU++] = 197, EU[cU++] = aU >> 8, EU[cU++] = 255 & aU
+          target: IC,
+          position: wC
+        } = FC(zC + 3);
+        IC[wC++] = 197, IC[wC++] = zC >> 8, IC[wC++] = 255 & zC
       } else {
         var {
-          target: EU,
-          position: cU,
-          targetView: XU
-        } = pU(aU + 5);
-        EU[cU++] = 198, XU.setUint32(cU, aU), cU += 4
+          target: IC,
+          position: wC,
+          targetView: cC
+        } = FC(zC + 5);
+        IC[wC++] = 198, cC.setUint32(wC, zC), wC += 4
       }
-      EU.set(UU, cU)
+      IC.set(CC, wC)
     }
 
-    function Sp(UU, pU, aU, EU) {
-      let cU = UU.length;
-      switch (cU) {
+    function hF(CC, FC, zC, IC) {
+      let wC = CC.length;
+      switch (wC) {
         case 1:
-          pU[aU++] = 212;
+          FC[zC++] = 212;
           break;
         case 2:
-          pU[aU++] = 213;
+          FC[zC++] = 213;
           break;
         case 4:
-          pU[aU++] = 214;
+          FC[zC++] = 214;
           break;
         case 8:
-          pU[aU++] = 215;
+          FC[zC++] = 215;
           break;
         case 16:
-          pU[aU++] = 216;
+          FC[zC++] = 216;
           break;
         default:
-          cU < 256 ? (pU[aU++] = 199, pU[aU++] = cU) : cU < 65536 ? (pU[aU++] = 200, pU[aU++] = cU >> 8, pU[aU++] = 255 & cU) : (pU[aU++] = 201, pU[aU++] = cU >> 24, pU[aU++] = cU >> 16 & 255, pU[aU++] = cU >> 8 & 255, pU[aU++] = 255 & cU)
+          wC < 256 ? (FC[zC++] = 199, FC[zC++] = wC) : wC < 65536 ? (FC[zC++] = 200, FC[zC++] = wC >> 8, FC[zC++] = 255 & wC) : (FC[zC++] = 201, FC[zC++] = wC >> 24, FC[zC++] = wC >> 16 & 255, FC[zC++] = wC >> 8 & 255, FC[zC++] = 255 & wC)
       }
-      return pU[aU++] = EU, pU.set(UU, aU), aU += cU
+      return FC[zC++] = IC, FC.set(CC, zC), zC += wC
     }
 
-    function ip(UU, pU) {
-      let aU, EU = 6 * pU.length,
-        cU = UU.length - EU;
-      for (; aU = pU.pop();) {
-        let pU = aU.offset,
-          XU = aU.id;
-        UU.copyWithin(pU + EU, pU, cU), EU -= 6;
-        let dU = pU + EU;
-        UU[dU++] = 214, UU[dU++] = 105, UU[dU++] = XU >> 24, UU[dU++] = XU >> 16 & 255, UU[dU++] = XU >> 8 & 255, UU[dU++] = 255 & XU, cU = pU
+    function TF(CC, FC) {
+      let zC, IC = 6 * FC.length,
+        wC = CC.length - IC;
+      for (; zC = FC.pop();) {
+        let FC = zC.offset,
+          cC = zC.id;
+        CC.copyWithin(FC + IC, FC, wC), IC -= 6;
+        let gC = FC + IC;
+        CC[gC++] = 214, CC[gC++] = 105, CC[gC++] = cC >> 24, CC[gC++] = cC >> 16 & 255, CC[gC++] = cC >> 8 & 255, CC[gC++] = 255 & cC, wC = FC
       }
-      return UU
+      return CC
     }
 
-    function jp(UU, pU, aU) {
-      if (zp.length > 0) {
-        Pp.setUint32(zp.position + UU, xp + aU - zp.position - UU), zp.stringsPosition = xp - UU;
-        let EU = zp;
-        zp = null, pU(EU[0]), pU(EU[1])
+    function BF(CC, FC, zC) {
+      if (EF.length > 0) {
+        OF.setUint32(EF.position + CC, ZF + zC - EF.position - CC), EF.stringsPosition = ZF - CC;
+        let IC = EF;
+        EF = null, FC(IC[0]), FC(IC[1])
       }
     }
 
-    function ep(UU) {
-      if (UU.Class) {
-        if (!UU.pack && !UU.write) throw new Error("Extension has no pack or write function");
-        if (UU.pack && !UU.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        bp.unshift(UU.Class), Vp.unshift(UU)
+    function XF(CC) {
+      if (CC.Class) {
+        if (!CC.pack && !CC.write) throw new Error("Extension has no pack or write function");
+        if (CC.pack && !CC.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        JF.unshift(CC.Class), tF.unshift(CC)
       }
-      Hp(UU)
+      yF(CC)
     }
 
-    function Qp(UU, pU) {
-      return UU.isCompatible = UU => {
-        let aU = !UU || (pU.lastNamedStructuresLength || 0) === UU.length;
-        return aU || pU._mergeStructures(UU), aU
-      }, UU
+    function mF(CC, FC) {
+      return CC.isCompatible = CC => {
+        let zC = !CC || (FC.lastNamedStructuresLength || 0) === CC.length;
+        return zC || FC._mergeStructures(CC), zC
+      }, CC
     }
-    bp = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, TU], Vp = [{
-      pack(UU, pU, aU) {
-        let EU = UU.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === UU.getMilliseconds()) && EU >= 0 && EU < 4294967296) {
+    JF = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, SC], tF = [{
+      pack(CC, FC, zC) {
+        let IC = CC.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === CC.getMilliseconds()) && IC >= 0 && IC < 4294967296) {
           let {
-            target: UU,
-            targetView: aU,
-            position: cU
-          } = pU(6);
-          UU[cU++] = 214, UU[cU++] = 255, aU.setUint32(cU, EU)
-        } else if (EU > 0 && EU < 4294967296) {
+            target: CC,
+            targetView: zC,
+            position: wC
+          } = FC(6);
+          CC[wC++] = 214, CC[wC++] = 255, zC.setUint32(wC, IC)
+        } else if (IC > 0 && IC < 4294967296) {
           let {
-            target: aU,
-            targetView: cU,
-            position: XU
-          } = pU(10);
-          aU[XU++] = 215, aU[XU++] = 255, cU.setUint32(XU, 4e6 * UU.getMilliseconds() + (EU / 1e3 / 4294967296 | 0)), cU.setUint32(XU + 4, EU)
-        } else if (isNaN(EU)) {
-          if (this.onInvalidDate) return pU(0), aU(this.onInvalidDate());
+            target: zC,
+            targetView: wC,
+            position: cC
+          } = FC(10);
+          zC[cC++] = 215, zC[cC++] = 255, wC.setUint32(cC, 4e6 * CC.getMilliseconds() + (IC / 1e3 / 4294967296 | 0)), wC.setUint32(cC + 4, IC)
+        } else if (isNaN(IC)) {
+          if (this.onInvalidDate) return FC(0), zC(this.onInvalidDate());
           let {
-            target: UU,
-            targetView: EU,
-            position: cU
-          } = pU(3);
-          UU[cU++] = 212, UU[cU++] = 255, UU[cU++] = 255
+            target: CC,
+            targetView: IC,
+            position: wC
+          } = FC(3);
+          CC[wC++] = 212, CC[wC++] = 255, CC[wC++] = 255
         } else {
           let {
-            target: aU,
-            targetView: cU,
-            position: XU
-          } = pU(15);
-          aU[XU++] = 199, aU[XU++] = 12, aU[XU++] = 255, cU.setUint32(XU, 1e6 * UU.getMilliseconds()), cU.setBigInt64(XU + 4, BigInt(Math.floor(EU)))
+            target: zC,
+            targetView: wC,
+            position: cC
+          } = FC(15);
+          zC[cC++] = 199, zC[cC++] = 12, zC[cC++] = 255, wC.setUint32(cC, 1e6 * CC.getMilliseconds()), wC.setBigInt64(cC + 4, BigInt(Math.floor(IC)))
         }
       }
     }, {
-      pack(UU, pU, aU) {
-        if (this.setAsEmptyObject) return pU(0), aU({});
-        let EU = Array.from(UU),
+      pack(CC, FC, zC) {
+        if (this.setAsEmptyObject) return FC(0), zC({});
+        let IC = Array.from(CC),
           {
-            target: cU,
-            position: XU
-          } = pU(this.moreTypes ? 3 : 0);
-        this.moreTypes && (cU[XU++] = 212, cU[XU++] = 115, cU[XU++] = 0), aU(EU)
+            target: wC,
+            position: cC
+          } = FC(this.moreTypes ? 3 : 0);
+        this.moreTypes && (wC[cC++] = 212, wC[cC++] = 115, wC[cC++] = 0), zC(IC)
       }
     }, {
-      pack(UU, pU, aU) {
+      pack(CC, FC, zC) {
         let {
-          target: EU,
-          position: cU
-        } = pU(this.moreTypes ? 3 : 0);
-        this.moreTypes && (EU[cU++] = 212, EU[cU++] = 101, EU[cU++] = 0), aU([UU.name, UU.message, UU.cause])
+          target: IC,
+          position: wC
+        } = FC(this.moreTypes ? 3 : 0);
+        this.moreTypes && (IC[wC++] = 212, IC[wC++] = 101, IC[wC++] = 0), zC([CC.name, CC.message, CC.cause])
       }
     }, {
-      pack(UU, pU, aU) {
+      pack(CC, FC, zC) {
         let {
-          target: EU,
-          position: cU
-        } = pU(this.moreTypes ? 3 : 0);
-        this.moreTypes && (EU[cU++] = 212, EU[cU++] = 120, EU[cU++] = 0), aU([UU.source, UU.flags])
+          target: IC,
+          position: wC
+        } = FC(this.moreTypes ? 3 : 0);
+        this.moreTypes && (IC[wC++] = 212, IC[wC++] = 120, IC[wC++] = 0), zC([CC.source, CC.flags])
       }
     }, {
-      pack(UU, pU) {
-        this.moreTypes ? Lp(UU, 16, pU) : Gp(fp ? Buffer.from(UU) : new Uint8Array(UU), pU)
+      pack(CC, FC) {
+        this.moreTypes ? qF(CC, 16, FC) : dF(PF ? Buffer.from(CC) : new Uint8Array(CC), FC)
       }
     }, {
-      pack(UU, pU) {
-        let aU = UU.constructor;
-        aU !== qp && this.moreTypes ? Lp(UU, ap.indexOf(aU.name), pU) : Gp(UU, pU)
+      pack(CC, FC) {
+        let zC = CC.constructor;
+        zC !== VF && this.moreTypes ? qF(CC, zF.indexOf(zC.name), FC) : dF(CC, FC)
       }
     }, {
-      pack(UU, pU) {
+      pack(CC, FC) {
         let {
-          target: aU,
-          position: EU
-        } = pU(1);
-        aU[EU] = 193
+          target: zC,
+          position: IC
+        } = FC(1);
+        zC[IC] = 193
       }
     }];
-    let tp = new Np({
+    let LF = new uF({
       useRecords: !1
     });
-    const Jp = tp.pack,
-      yp = tp.pack,
-      kp = Np,
+    const lF = LF.pack,
+      eF = LF.pack,
+      sF = uF,
       {
-        NEVER: op,
-        ALWAYS: gp,
-        DECIMAL_ROUND: mp,
-        DECIMAL_FIT: wp
-      } = Mp,
-      Op = 512,
-      Ua = 1024,
-      pa = 2048;
+        NEVER: jF,
+        ALWAYS: KF,
+        DECIMAL_ROUND: YF,
+        DECIMAL_FIT: rF
+      } = NF,
+      AF = 512,
+      oF = 1024,
+      Cz = 2048;
 
-    function* aa(UU, pU) {
-      const aU = new Np(pU);
-      for (const EU of UU) yield aU.pack(EU)
+    function* Fz(CC, FC) {
+      const zC = new uF(FC);
+      for (const IC of CC) yield zC.pack(IC)
     }
-    async function* Ea(UU, pU) {
-      const aU = new Np(pU);
-      for await (const EU of UU) yield aU.pack(EU)
+    async function* zz(CC, FC) {
+      const zC = new uF(FC);
+      for await (const IC of CC) yield zC.pack(IC)
     }
-    const ca = function(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!UU || "object" !== typeof UU) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const aU = new PU(pU);
-        let EU;
-        const cU = UU => {
-          let pU;
-          EU && (UU = Buffer.concat([EU, UU]), EU = void 0);
+    const Iz = function(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!CC || "object" !== typeof CC) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const zC = new OC(FC);
+        let IC;
+        const wC = CC => {
+          let FC;
+          IC && (CC = Buffer.concat([IC, CC]), IC = void 0);
           try {
-            pU = aU.unpackMultiple(UU)
-          } catch (cU) {
-            if (!cU.incomplete) throw cU;
-            EU = UU.slice(cU.lastPosition), pU = cU.values
+            FC = zC.unpackMultiple(CC)
+          } catch (wC) {
+            if (!wC.incomplete) throw wC;
+            IC = CC.slice(wC.lastPosition), FC = wC.values
           }
-          return pU
+          return FC
         };
-        return "function" === typeof UU[Symbol.iterator] ? function*() {
-          for (const pU of UU) yield* cU(pU)
-        }() : "function" === typeof UU[Symbol.asyncIterator] ? async function*() {
-          for await (const pU of UU) yield* cU(pU)
+        return "function" === typeof CC[Symbol.iterator] ? function*() {
+          for (const FC of CC) yield* wC(FC)
+        }() : "function" === typeof CC[Symbol.asyncIterator] ? async function*() {
+          for await (const FC of CC) yield* wC(FC)
         }(): void 0
       },
-      Xa = function(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (UU && "object" === typeof UU) {
-          if ("function" === typeof UU[Symbol.iterator]) return aa(UU, pU);
-          if ("function" === typeof UU.then || "function" === typeof UU[Symbol.asyncIterator]) return Ea(UU, pU);
+      wz = function(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (CC && "object" === typeof CC) {
+          if ("function" === typeof CC[Symbol.iterator]) return Fz(CC, FC);
+          if ("function" === typeof CC.then || "function" === typeof CC[Symbol.asyncIterator]) return zz(CC, FC);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      da = !1,
-      Ha = !0
+      cz = !1,
+      gz = !0
   },
-  14280: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      $changes: () => KU,
-      $childType: () => VU,
-      $decoder: () => DU,
-      $deleteByIndex: () => nU,
-      $encoder: () => hU,
-      $filter: () => vU,
-      $getByIndex: () => AU,
-      $numFields: () => FU,
-      $refId: () => HU,
-      $track: () => sU,
-      $values: () => fU,
-      ArraySchema: () => TE,
-      Callbacks: () => Fc,
-      ChangeTree: () => ya,
-      CollectionSchema: () => qE,
-      Decoder: () => Cc,
-      Encoder: () => Mc,
-      FieldBuilder: () => FE,
-      MapSchema: () => WE,
-      Metadata: () => Op,
-      OPERATION: () => cU,
-      Reflection: () => Wc,
-      ReflectionField: () => Tc,
-      ReflectionType: () => fc,
-      Root: () => ac,
-      Schema: () => Uc,
-      SetSchema: () => lE,
-      StateCallbackStrategy: () => Rc,
-      StateView: () => Hc,
-      StreamSchema: () => RE,
-      TypeContext: () => tp,
-      createPool: () => Ic,
-      decode: () => rp,
-      decodeKeyValueOperation: () => ME,
-      decodeSchemaOperation: () => nE,
-      defineCustomTypes: () => qp,
-      defineTypes: () => oE,
-      deprecated: () => yE,
-      dumpChanges: () => OE,
-      encode: () => pp,
-      encodeArray: () => pE,
-      encodeIndexedEntry: () => Oa,
-      encodeKeyValueOperation: () => UE,
-      encodeMapEntry: () => wa,
-      encodeSchemaOperation: () => ma,
-      SA: () => uE,
-      fullStateOnly: () => GE,
-      getDecoderStateCallbacks: () => qc,
-      getEncodeDescriptor: () => da,
-      getRawChangesCallback: () => lc,
-      isBuilder: () => PE,
-      patchOnly: () => LE,
-      registerType: () => Wp,
-      schema: () => mE,
-      t: () => zE,
-      type: () => SE,
-      unreliable: () => NE,
-      view: () => YE
+  14361: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      $changes: () => iC,
+      $childType: () => tC,
+      $decoder: () => vC,
+      $deleteByIndex: () => MC,
+      $encoder: () => GC,
+      $filter: () => pC,
+      $getByIndex: () => nC,
+      $numFields: () => RC,
+      $refId: () => yC,
+      $track: () => kC,
+      $values: () => PC,
+      ArraySchema: () => UI,
+      Callbacks: () => Rw,
+      ChangeTree: () => ez,
+      CollectionSchema: () => WI,
+      Decoder: () => fw,
+      Encoder: () => Nw,
+      FieldBuilder: () => HI,
+      MapSchema: () => PI,
+      Metadata: () => AF,
+      OPERATION: () => wC,
+      Reflection: () => Ww,
+      ReflectionField: () => Sw,
+      ReflectionType: () => Pw,
+      Root: () => Fw,
+      Schema: () => oI,
+      SetSchema: () => VI,
+      StateCallbackStrategy: () => Hw,
+      StateView: () => yw,
+      StreamSchema: () => aI,
+      TypeContext: () => LF,
+      createPool: () => bw,
+      decode: () => UF,
+      decodeKeyValueOperation: () => MI,
+      decodeSchemaOperation: () => nI,
+      defineCustomTypes: () => VF,
+      defineTypes: () => jI,
+      deprecated: () => eI,
+      dumpChanges: () => AI,
+      encode: () => FF,
+      encodeArray: () => CI,
+      encodeIndexedEntry: () => Az,
+      encodeKeyValueOperation: () => oz,
+      encodeMapEntry: () => rz,
+      encodeSchemaOperation: () => Yz,
+      Xn: () => QI,
+      fullStateOnly: () => dI,
+      getDecoderStateCallbacks: () => Vw,
+      getEncodeDescriptor: () => cz,
+      getRawChangesCallback: () => aw,
+      isBuilder: () => RI,
+      patchOnly: () => qI,
+      registerType: () => WF,
+      schema: () => YI,
+      t: () => ZI,
+      type: () => hI,
+      unreliable: () => uI,
+      view: () => DI
     });
-    const EU = 255;
-    var cU;
+    const IC = 255;
+    var wC;
 
-    function XU(UU) {
-      Object.defineProperty(UU, Symbol.metadata, {
+    function cC(CC) {
+      Object.defineProperty(CC, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(UU) {
-      UU[UU.ADD = 128] = "ADD", UU[UU.REPLACE = 0] = "REPLACE", UU[UU.DELETE = 64] = "DELETE", UU[UU.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", UU[UU.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", UU[UU.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", UU[UU.CLEAR = 10] = "CLEAR", UU[UU.REVERSE = 15] = "REVERSE", UU[UU.MOVE = 32] = "MOVE", UU[UU.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", UU[UU.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(cU || (cU = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const dU = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(CC) {
+      CC[CC.ADD = 128] = "ADD", CC[CC.REPLACE = 0] = "REPLACE", CC[CC.DELETE = 64] = "DELETE", CC[CC.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", CC[CC.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", CC[CC.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", CC[CC.CLEAR = 10] = "CLEAR", CC[CC.REVERSE = 15] = "REVERSE", CC[CC.MOVE = 32] = "MOVE", CC[CC.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", CC[CC.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(wC || (wC = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const gC = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const UU = "colyseus.symbolRegistry",
-        pU = dU[UU] || (dU[UU] = Object.create(null));
-      Symbol.for = function(UU) {
-        return pU[UU] || (pU[UU] = Symbol(UU))
-      }, Symbol.keyFor = function(UU) {
-        for (const aU in pU)
-          if (pU[aU] === UU) return aU
+      const CC = "colyseus.symbolRegistry",
+        FC = gC[CC] || (gC[CC] = Object.create(null));
+      Symbol.for = function(CC) {
+        return FC[CC] || (FC[CC] = Symbol(CC))
+      }, Symbol.keyFor = function(CC) {
+        for (const zC in FC)
+          if (FC[zC] === CC) return zC
       }
     }
-    const HU = Symbol.for("$refId"),
-      sU = "~track",
-      hU = "~encoder",
-      DU = "~decoder",
-      vU = "~filter",
-      AU = "~getByIndex",
-      nU = "~deleteByIndex",
-      MU = "~resyncPrune",
-      KU = Symbol.for("$changes"),
-      VU = Symbol.for("$childType"),
-      bU = Symbol.for("$proxyTarget"),
-      CU = "~onEncodeEnd",
-      rU = "~reset",
-      TU = "~onDecodeEnd",
-      fU = Symbol.for("$values"),
-      WU = "~builder",
-      qU = "~descriptors",
-      lU = "~__encodeDescriptor",
-      RU = "~encoders",
-      FU = "~__numFields",
-      PU = "~__refTypeFieldIndexes",
-      IU = "~__viewFieldIndexes",
-      ZU = "$__fieldIndexesByViewTag",
-      xU = "~__unreliableFieldIndexes",
-      zU = "~__patchOnlyFieldIndexes",
-      BU = "~__fullSyncSkipIndexes",
-      uU = "~__fullStateOnlyFieldIndexes",
-      YU = "~__streamFieldIndexes",
-      NU = "~__streamPriorities";
-    let LU;
+    const yC = Symbol.for("$refId"),
+      kC = "~track",
+      GC = "~encoder",
+      vC = "~decoder",
+      pC = "~filter",
+      nC = "~getByIndex",
+      MC = "~deleteByIndex",
+      NC = "~resyncPrune",
+      iC = Symbol.for("$changes"),
+      tC = Symbol.for("$childType"),
+      JC = Symbol.for("$proxyTarget"),
+      fC = "~onEncodeEnd",
+      UC = "~reset",
+      SC = "~onDecodeEnd",
+      PC = Symbol.for("$values"),
+      WC = "~builder",
+      VC = "~descriptors",
+      aC = "~__encodeDescriptor",
+      HC = "~encoders",
+      RC = "~__numFields",
+      OC = "~__refTypeFieldIndexes",
+      bC = "~__viewFieldIndexes",
+      xC = "$__fieldIndexesByViewTag",
+      ZC = "~__unreliableFieldIndexes",
+      EC = "~__patchOnlyFieldIndexes",
+      QC = "~__fullSyncSkipIndexes",
+      DC = "~__fullStateOnlyFieldIndexes",
+      uC = "~__streamFieldIndexes",
+      qC = "~__streamPriorities";
+    let dC;
     try {
-      LU = new TextEncoder
-    } catch (Zc) {}
-    const GU = new ArrayBuffer(8),
-      SU = new Int32Array(GU),
-      iU = new Float32Array(GU),
-      jU = new Float64Array(GU),
-      eU = new BigInt64Array(GU),
-      QU = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(UU, pU) {
-        for (var aU = 0, EU = 0, cU = 0, XU = UU.length; cU < XU; cU++)(aU = UU.charCodeAt(cU)) < 128 ? EU += 1 : aU < 2048 ? EU += 2 : aU < 55296 || aU >= 57344 ? EU += 3 : (cU++, EU += 4);
-        return EU
+      dC = new TextEncoder
+    } catch (xw) {}
+    const hC = new ArrayBuffer(8),
+      TC = new Int32Array(hC),
+      BC = new Float32Array(hC),
+      XC = new Float64Array(hC),
+      mC = new BigInt64Array(hC),
+      LC = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(CC, FC) {
+        for (var zC = 0, IC = 0, wC = 0, cC = CC.length; wC < cC; wC++)(zC = CC.charCodeAt(wC)) < 128 ? IC += 1 : zC < 2048 ? IC += 2 : zC < 55296 || zC >= 57344 ? IC += 3 : (wC++, IC += 4);
+        return IC
       };
 
-    function tU(UU, pU, aU) {
-      for (var EU = 0, cU = 0, XU = pU.length; cU < XU; cU++)(EU = pU.charCodeAt(cU)) < 128 ? UU[aU.offset++] = EU : EU < 2048 ? (UU[aU.offset] = 192 | EU >> 6, UU[aU.offset + 1] = 128 | 63 & EU, aU.offset += 2) : EU < 55296 || EU >= 57344 ? (UU[aU.offset] = 224 | EU >> 12, UU[aU.offset + 1] = 128 | EU >> 6 & 63, UU[aU.offset + 2] = 128 | 63 & EU, aU.offset += 3) : (cU++, EU = 65536 + ((1023 & EU) << 10 | 1023 & pU.charCodeAt(cU)), UU[aU.offset] = 240 | EU >> 18, UU[aU.offset + 1] = 128 | EU >> 12 & 63, UU[aU.offset + 2] = 128 | EU >> 6 & 63, UU[aU.offset + 3] = 128 | 63 & EU, aU.offset += 4)
+    function lC(CC, FC, zC) {
+      for (var IC = 0, wC = 0, cC = FC.length; wC < cC; wC++)(IC = FC.charCodeAt(wC)) < 128 ? CC[zC.offset++] = IC : IC < 2048 ? (CC[zC.offset] = 192 | IC >> 6, CC[zC.offset + 1] = 128 | 63 & IC, zC.offset += 2) : IC < 55296 || IC >= 57344 ? (CC[zC.offset] = 224 | IC >> 12, CC[zC.offset + 1] = 128 | IC >> 6 & 63, CC[zC.offset + 2] = 128 | 63 & IC, zC.offset += 3) : (wC++, IC = 65536 + ((1023 & IC) << 10 | 1023 & FC.charCodeAt(wC)), CC[zC.offset] = 240 | IC >> 18, CC[zC.offset + 1] = 128 | IC >> 12 & 63, CC[zC.offset + 2] = 128 | IC >> 6 & 63, CC[zC.offset + 3] = 128 | 63 & IC, zC.offset += 4)
     }
 
-    function JU(UU, pU, aU) {
-      UU[aU.offset++] = 255 & pU
+    function eC(CC, FC, zC) {
+      CC[zC.offset++] = 255 & FC
     }
 
-    function yU(UU, pU, aU) {
-      UU[aU.offset++] = 255 & pU, UU[aU.offset++] = pU >> 8 & 255
+    function sC(CC, FC, zC) {
+      CC[zC.offset++] = 255 & FC, CC[zC.offset++] = FC >> 8 & 255
     }
 
-    function kU(UU, pU, aU) {
-      UU[aU.offset++] = 255 & pU, UU[aU.offset++] = pU >> 8 & 255
+    function jC(CC, FC, zC) {
+      CC[zC.offset++] = 255 & FC, CC[zC.offset++] = FC >> 8 & 255
     }
 
-    function oU(UU, pU, aU) {
-      UU[aU.offset++] = 255 & pU, UU[aU.offset++] = pU >> 8 & 255, UU[aU.offset++] = pU >> 16 & 255, UU[aU.offset++] = pU >> 24 & 255
+    function KC(CC, FC, zC) {
+      CC[zC.offset++] = 255 & FC, CC[zC.offset++] = FC >> 8 & 255, CC[zC.offset++] = FC >> 16 & 255, CC[zC.offset++] = FC >> 24 & 255
     }
 
-    function gU(UU, pU, aU) {
-      const EU = pU >> 24,
-        cU = pU >> 16,
-        XU = pU >> 8,
-        dU = pU;
-      UU[aU.offset++] = 255 & dU, UU[aU.offset++] = 255 & XU, UU[aU.offset++] = 255 & cU, UU[aU.offset++] = 255 & EU
+    function YC(CC, FC, zC) {
+      const IC = FC >> 24,
+        wC = FC >> 16,
+        cC = FC >> 8,
+        gC = FC;
+      CC[zC.offset++] = 255 & gC, CC[zC.offset++] = 255 & cC, CC[zC.offset++] = 255 & wC, CC[zC.offset++] = 255 & IC
     }
 
-    function mU(UU, pU, aU) {
-      const EU = Math.floor(pU / Math.pow(2, 32));
-      gU(UU, pU >>> 0, aU), gU(UU, EU, aU)
+    function rC(CC, FC, zC) {
+      const IC = Math.floor(FC / Math.pow(2, 32));
+      YC(CC, FC >>> 0, zC), YC(CC, IC, zC)
     }
 
-    function wU(UU, pU, aU) {
-      const EU = pU / Math.pow(2, 32) | 0;
-      gU(UU, pU >>> 0, aU), gU(UU, EU, aU)
+    function AC(CC, FC, zC) {
+      const IC = FC / Math.pow(2, 32) | 0;
+      YC(CC, FC >>> 0, zC), YC(CC, IC, zC)
     }
 
-    function OU(UU, pU, aU) {
-      iU[0] = pU, oU(UU, SU[0], aU)
+    function oC(CC, FC, zC) {
+      BC[0] = FC, KC(CC, TC[0], zC)
     }
 
-    function Up(UU, pU, aU) {
-      jU[0] = pU, oU(UU, SU[0], aU), oU(UU, SU[1], aU)
+    function CF(CC, FC, zC) {
+      XC[0] = FC, KC(CC, TC[0], zC), KC(CC, TC[1], zC)
     }
-    const pp = {
-        int8: JU,
-        uint8: function(UU, pU, aU) {
-          UU[aU.offset++] = 255 & pU
+    const FF = {
+        int8: eC,
+        uint8: function(CC, FC, zC) {
+          CC[zC.offset++] = 255 & FC
         },
-        int16: yU,
-        uint16: kU,
-        int32: oU,
-        uint32: gU,
-        int64: mU,
-        uint64: wU,
-        bigint64: function(UU, pU, aU) {
-          eU[0] = BigInt.asIntN(64, pU), oU(UU, SU[0], aU), oU(UU, SU[1], aU)
+        int16: sC,
+        uint16: jC,
+        int32: KC,
+        uint32: YC,
+        int64: rC,
+        uint64: AC,
+        bigint64: function(CC, FC, zC) {
+          mC[0] = BigInt.asIntN(64, FC), KC(CC, TC[0], zC), KC(CC, TC[1], zC)
         },
-        biguint64: function(UU, pU, aU) {
-          eU[0] = BigInt.asIntN(64, pU), oU(UU, SU[0], aU), oU(UU, SU[1], aU)
+        biguint64: function(CC, FC, zC) {
+          mC[0] = BigInt.asIntN(64, FC), KC(CC, TC[0], zC), KC(CC, TC[1], zC)
         },
-        float32: OU,
-        float64: Up,
-        boolean: function(UU, pU, aU) {
-          UU[aU.offset++] = pU ? 1 : 0
+        float32: oC,
+        float64: CF,
+        boolean: function(CC, FC, zC) {
+          CC[zC.offset++] = FC ? 1 : 0
         },
-        string: function(UU, pU, aU) {
-          pU || (pU = "");
-          let EU = QU(pU, "utf8"),
-            cU = 0;
-          if (EU < 32) UU[aU.offset++] = 160 | EU, cU = 1;
-          else if (EU < 256) UU[aU.offset++] = 217, UU[aU.offset++] = EU, cU = 2;
-          else if (EU < 65536) UU[aU.offset++] = 218, kU(UU, EU, aU), cU = 3;
+        string: function(CC, FC, zC) {
+          FC || (FC = "");
+          let IC = LC(FC, "utf8"),
+            wC = 0;
+          if (IC < 32) CC[zC.offset++] = 160 | IC, wC = 1;
+          else if (IC < 256) CC[zC.offset++] = 217, CC[zC.offset++] = IC, wC = 2;
+          else if (IC < 65536) CC[zC.offset++] = 218, jC(CC, IC, zC), wC = 3;
           else {
-            if (!(EU < 4294967296)) throw new Error("String too long");
-            UU[aU.offset++] = 219, gU(UU, EU, aU), cU = 5
+            if (!(IC < 4294967296)) throw new Error("String too long");
+            CC[zC.offset++] = 219, YC(CC, IC, zC), wC = 5
           }
-          return tU(UU, pU, aU), cU + EU
+          return lC(CC, FC, zC), wC + IC
         },
-        number: function UU(pU, aU, EU) {
-          return isNaN(aU) ? UU(pU, 0, EU) : isFinite(aU) ? aU !== (0 | aU) ? Math.abs(aU) <= 34028235e31 && (iU[0] = aU, Math.abs(Math.abs(iU[0]) - Math.abs(aU)) < 1e-4) ? (pU[EU.offset++] = 202, OU(pU, aU, EU), 5) : (pU[EU.offset++] = 203, Up(pU, aU, EU), 9) : aU >= 0 ? aU < 128 ? (pU[EU.offset++] = 255 & aU, 1) : aU < 256 ? (pU[EU.offset++] = 204, pU[EU.offset++] = 255 & aU, 2) : aU < 65536 ? (pU[EU.offset++] = 205, kU(pU, aU, EU), 3) : aU < 4294967296 ? (pU[EU.offset++] = 206, gU(pU, aU, EU), 5) : (pU[EU.offset++] = 207, wU(pU, aU, EU), 9) : aU >= -32 ? (pU[EU.offset++] = 224 | aU + 32, 1) : aU >= -128 ? (pU[EU.offset++] = 208, JU(pU, aU, EU), 2) : aU >= -32768 ? (pU[EU.offset++] = 209, yU(pU, aU, EU), 3) : aU >= -2147483648 ? (pU[EU.offset++] = 210, oU(pU, aU, EU), 5) : (pU[EU.offset++] = 211, mU(pU, aU, EU), 9) : UU(pU, aU > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, EU)
+        number: function CC(FC, zC, IC) {
+          return isNaN(zC) ? CC(FC, 0, IC) : isFinite(zC) ? zC !== (0 | zC) ? Math.abs(zC) <= 34028235e31 && (BC[0] = zC, Math.abs(Math.abs(BC[0]) - Math.abs(zC)) < 1e-4) ? (FC[IC.offset++] = 202, oC(FC, zC, IC), 5) : (FC[IC.offset++] = 203, CF(FC, zC, IC), 9) : zC >= 0 ? zC < 128 ? (FC[IC.offset++] = 255 & zC, 1) : zC < 256 ? (FC[IC.offset++] = 204, FC[IC.offset++] = 255 & zC, 2) : zC < 65536 ? (FC[IC.offset++] = 205, jC(FC, zC, IC), 3) : zC < 4294967296 ? (FC[IC.offset++] = 206, YC(FC, zC, IC), 5) : (FC[IC.offset++] = 207, AC(FC, zC, IC), 9) : zC >= -32 ? (FC[IC.offset++] = 224 | zC + 32, 1) : zC >= -128 ? (FC[IC.offset++] = 208, eC(FC, zC, IC), 2) : zC >= -32768 ? (FC[IC.offset++] = 209, sC(FC, zC, IC), 3) : zC >= -2147483648 ? (FC[IC.offset++] = 210, KC(FC, zC, IC), 5) : (FC[IC.offset++] = 211, rC(FC, zC, IC), 9) : CC(FC, zC > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, IC)
         },
-        utf8Write: tU,
-        utf8Length: QU
+        utf8Write: lC,
+        utf8Length: LC
       },
-      ap = new ArrayBuffer(8),
-      Ep = new Int32Array(ap),
-      cp = new Float32Array(ap),
-      Xp = new Float64Array(ap),
-      dp = new BigUint64Array(ap),
-      Hp = new BigInt64Array(ap);
+      zF = new ArrayBuffer(8),
+      IF = new Int32Array(zF),
+      wF = new Float32Array(zF),
+      cF = new Float64Array(zF),
+      gF = new BigUint64Array(zF),
+      yF = new BigInt64Array(zF);
 
-    function sp(UU, pU, aU) {
-      aU > UU.length - pU.offset && (aU = UU.length - pU.offset);
-      for (var EU = "", cU = 0, XU = pU.offset, dU = pU.offset + aU; XU < dU; XU++) {
-        var HU = UU[XU];
-        if (0 !== (128 & HU))
-          if (192 !== (224 & HU))
-            if (224 !== (240 & HU)) {
-              if (240 !== (248 & HU)) {
-                console.error("decode.utf8Read(): Invalid byte " + HU + " at offset " + XU + ". Skip to end of string: " + (pU.offset + aU));
+    function kF(CC, FC, zC) {
+      zC > CC.length - FC.offset && (zC = CC.length - FC.offset);
+      for (var IC = "", wC = 0, cC = FC.offset, gC = FC.offset + zC; cC < gC; cC++) {
+        var yC = CC[cC];
+        if (0 !== (128 & yC))
+          if (192 !== (224 & yC))
+            if (224 !== (240 & yC)) {
+              if (240 !== (248 & yC)) {
+                console.error("decode.utf8Read(): Invalid byte " + yC + " at offset " + cC + ". Skip to end of string: " + (FC.offset + zC));
                 break
-              }(cU = (7 & HU) << 18 | (63 & UU[++XU]) << 12 | (63 & UU[++XU]) << 6 | 63 & UU[++XU]) >= 65536 ? (cU -= 65536, EU += String.fromCharCode(55296 + (cU >>> 10), 56320 + (1023 & cU))) : EU += String.fromCharCode(cU)
-            } else EU += String.fromCharCode((15 & HU) << 12 | (63 & UU[++XU]) << 6 | 63 & UU[++XU]);
-        else EU += String.fromCharCode((31 & HU) << 6 | 63 & UU[++XU]);
-        else EU += String.fromCharCode(HU)
+              }(wC = (7 & yC) << 18 | (63 & CC[++cC]) << 12 | (63 & CC[++cC]) << 6 | 63 & CC[++cC]) >= 65536 ? (wC -= 65536, IC += String.fromCharCode(55296 + (wC >>> 10), 56320 + (1023 & wC))) : IC += String.fromCharCode(wC)
+            } else IC += String.fromCharCode((15 & yC) << 12 | (63 & CC[++cC]) << 6 | 63 & CC[++cC]);
+        else IC += String.fromCharCode((31 & yC) << 6 | 63 & CC[++cC]);
+        else IC += String.fromCharCode(yC)
       }
-      return pU.offset += aU, EU
+      return FC.offset += zC, IC
     }
 
-    function hp(UU, pU) {
-      return Dp(UU, pU) << 24 >> 24
+    function GF(CC, FC) {
+      return vF(CC, FC) << 24 >> 24
     }
 
-    function Dp(UU, pU) {
-      return UU[pU.offset++]
+    function vF(CC, FC) {
+      return CC[FC.offset++]
     }
 
-    function vp(UU, pU) {
-      return Ap(UU, pU) << 16 >> 16
+    function pF(CC, FC) {
+      return nF(CC, FC) << 16 >> 16
     }
 
-    function Ap(UU, pU) {
-      return UU[pU.offset++] | UU[pU.offset++] << 8
+    function nF(CC, FC) {
+      return CC[FC.offset++] | CC[FC.offset++] << 8
     }
 
-    function np(UU, pU) {
-      return UU[pU.offset++] | UU[pU.offset++] << 8 | UU[pU.offset++] << 16 | UU[pU.offset++] << 24
+    function MF(CC, FC) {
+      return CC[FC.offset++] | CC[FC.offset++] << 8 | CC[FC.offset++] << 16 | CC[FC.offset++] << 24
     }
 
-    function Mp(UU, pU) {
-      return np(UU, pU) >>> 0
+    function NF(CC, FC) {
+      return MF(CC, FC) >>> 0
     }
 
-    function Kp(UU, pU) {
-      return Ep[0] = np(UU, pU), cp[0]
+    function iF(CC, FC) {
+      return IF[0] = MF(CC, FC), wF[0]
     }
 
-    function Vp(UU, pU) {
-      return Ep[0] = np(UU, pU), Ep[1] = np(UU, pU), Xp[0]
+    function tF(CC, FC) {
+      return IF[0] = MF(CC, FC), IF[1] = MF(CC, FC), cF[0]
     }
 
-    function bp(UU, pU) {
-      const aU = Mp(UU, pU);
-      return np(UU, pU) * Math.pow(2, 32) + aU
+    function JF(CC, FC) {
+      const zC = NF(CC, FC);
+      return MF(CC, FC) * Math.pow(2, 32) + zC
     }
 
-    function Cp(UU, pU) {
-      const aU = Mp(UU, pU);
-      return Mp(UU, pU) * Math.pow(2, 32) + aU
+    function fF(CC, FC) {
+      const zC = NF(CC, FC);
+      return NF(CC, FC) * Math.pow(2, 32) + zC
     }
-    const rp = {
-        utf8Read: sp,
-        int8: hp,
-        uint8: Dp,
-        int16: vp,
-        uint16: Ap,
-        int32: np,
-        uint32: Mp,
-        float32: Kp,
-        float64: Vp,
-        int64: bp,
-        uint64: Cp,
-        bigint64: function(UU, pU) {
-          return Ep[0] = np(UU, pU), Ep[1] = np(UU, pU), Hp[0]
+    const UF = {
+        utf8Read: kF,
+        int8: GF,
+        uint8: vF,
+        int16: pF,
+        uint16: nF,
+        int32: MF,
+        uint32: NF,
+        float32: iF,
+        float64: tF,
+        int64: JF,
+        uint64: fF,
+        bigint64: function(CC, FC) {
+          return IF[0] = MF(CC, FC), IF[1] = MF(CC, FC), yF[0]
         },
-        biguint64: function(UU, pU) {
-          return Ep[0] = np(UU, pU), Ep[1] = np(UU, pU), dp[0]
+        biguint64: function(CC, FC) {
+          return IF[0] = MF(CC, FC), IF[1] = MF(CC, FC), gF[0]
         },
-        boolean: function(UU, pU) {
-          return Dp(UU, pU) > 0
+        boolean: function(CC, FC) {
+          return vF(CC, FC) > 0
         },
-        string: function(UU, pU) {
-          const aU = UU[pU.offset++];
-          let EU;
-          return aU < 192 ? EU = 31 & aU : 217 === aU ? EU = Dp(UU, pU) : 218 === aU ? EU = Ap(UU, pU) : 219 === aU && (EU = Mp(UU, pU)), sp(UU, pU, EU)
+        string: function(CC, FC) {
+          const zC = CC[FC.offset++];
+          let IC;
+          return zC < 192 ? IC = 31 & zC : 217 === zC ? IC = vF(CC, FC) : 218 === zC ? IC = nF(CC, FC) : 219 === zC && (IC = NF(CC, FC)), kF(CC, FC, IC)
         },
-        number: function(UU, pU) {
-          const aU = UU[pU.offset++];
-          return aU < 128 ? aU : 202 === aU ? Kp(UU, pU) : 203 === aU ? Vp(UU, pU) : 204 === aU ? Dp(UU, pU) : 205 === aU ? Ap(UU, pU) : 206 === aU ? Mp(UU, pU) : 207 === aU ? Cp(UU, pU) : 208 === aU ? hp(UU, pU) : 209 === aU ? vp(UU, pU) : 210 === aU ? np(UU, pU) : 211 === aU ? bp(UU, pU) : aU > 223 ? -1 * (255 - aU + 1) : void 0
+        number: function(CC, FC) {
+          const zC = CC[FC.offset++];
+          return zC < 128 ? zC : 202 === zC ? iF(CC, FC) : 203 === zC ? tF(CC, FC) : 204 === zC ? vF(CC, FC) : 205 === zC ? nF(CC, FC) : 206 === zC ? NF(CC, FC) : 207 === zC ? fF(CC, FC) : 208 === zC ? GF(CC, FC) : 209 === zC ? pF(CC, FC) : 210 === zC ? MF(CC, FC) : 211 === zC ? JF(CC, FC) : zC > 223 ? -1 * (255 - zC + 1) : void 0
         },
-        stringCheck: function(UU, pU) {
-          const aU = UU[pU.offset];
-          return aU < 192 && aU > 160 || 217 === aU || 218 === aU || 219 === aU
+        stringCheck: function(CC, FC) {
+          const zC = CC[FC.offset];
+          return zC < 192 && zC > 160 || 217 === zC || 218 === zC || 219 === zC
         }
       },
-      Tp = {},
-      fp = new Map;
+      SF = {},
+      PF = new Map;
 
-    function Wp(UU, pU) {
-      pU.constructor && (Object.prototype.hasOwnProperty.call(pU, "constructor") && null == pU.constructor[Symbol.metadata] && XU(pU.constructor), fp.set(pU.constructor, UU), Tp[UU] = pU), pU.encode && (pp[UU] = pU.encode), pU.decode && (rp[UU] = pU.decode)
+    function WF(CC, FC) {
+      FC.constructor && (Object.prototype.hasOwnProperty.call(FC, "constructor") && null == FC.constructor[Symbol.metadata] && cC(FC.constructor), PF.set(FC.constructor, CC), SF[CC] = FC), FC.encode && (FF[CC] = FC.encode), FC.decode && (UF[CC] = FC.decode)
     }
 
-    function qp(UU) {
-      for (const pU in UU) Wp(pU, UU[pU]);
-      return UU => SE(UU)
+    function VF(CC) {
+      for (const FC in CC) WF(FC, CC[FC]);
+      return CC => hI(CC)
     }
-    const lp = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const aF = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function Rp() {
+    function HF() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2458,196 +2458,196 @@ export const modules = {
       }
     }
 
-    function Fp(UU) {
-      return UU._stream ??= Rp()
+    function RF(CC) {
+      return CC._stream ??= HF()
     }
 
-    function Pp(UU, pU, aU) {
-      0 === pU.activeViews.size && Fp(UU).broadcastPending.add(aU)
+    function OF(CC, FC, zC) {
+      0 === FC.activeViews.size && RF(CC).broadcastPending.add(zC)
     }
 
-    function Ip(UU, pU, aU, EU) {
-      const XU = UU._stream;
-      if (void 0 === XU) return !0;
-      let dU = !1;
-      return XU.broadcastPending.delete(EU) ? dU = !0 : XU.sentBroadcast.delete(EU) && XU.broadcastDeletes.add(EU), pU.forEachActiveView((UU => {
-        const pU = XU.pendingByView.get(UU.id);
-        if (pU?.has(EU)) return pU.delete(EU), void(dU = !0);
-        const HU = XU.sentByView.get(UU.id);
-        if (HU?.has(EU)) {
-          HU.delete(EU);
-          let pU = UU.changes.get(aU);
-          void 0 === pU && (pU = new Map, UU.changes.set(aU, pU)), pU.set(EU, cU.DELETE)
+    function bF(CC, FC, zC, IC) {
+      const cC = CC._stream;
+      if (void 0 === cC) return !0;
+      let gC = !1;
+      return cC.broadcastPending.delete(IC) ? gC = !0 : cC.sentBroadcast.delete(IC) && cC.broadcastDeletes.add(IC), FC.forEachActiveView((CC => {
+        const FC = cC.pendingByView.get(CC.id);
+        if (FC?.has(IC)) return FC.delete(IC), void(gC = !0);
+        const yC = cC.sentByView.get(CC.id);
+        if (yC?.has(IC)) {
+          yC.delete(IC);
+          let FC = CC.changes.get(zC);
+          void 0 === FC && (FC = new Map, CC.changes.set(zC, FC)), FC.set(IC, wC.DELETE)
         }
-      })), dU
+      })), gC
     }
 
-    function Zp(UU, pU, aU) {
-      const EU = UU._stream;
-      if (void 0 !== EU) {
-        EU.broadcastPending.clear();
-        for (const UU of EU.sentBroadcast) EU.broadcastDeletes.add(UU);
-        EU.sentBroadcast.clear(), pU.forEachActiveView((UU => {
-          EU.pendingByView.get(UU.id)?.clear();
-          const pU = EU.sentByView.get(UU.id);
-          if (void 0 !== pU && pU.size > 0) {
-            let EU = UU.changes.get(aU);
-            void 0 === EU && (EU = new Map, UU.changes.set(aU, EU));
-            for (const UU of pU) EU.set(UU, cU.DELETE);
-            pU.clear()
+    function xF(CC, FC, zC) {
+      const IC = CC._stream;
+      if (void 0 !== IC) {
+        IC.broadcastPending.clear();
+        for (const CC of IC.sentBroadcast) IC.broadcastDeletes.add(CC);
+        IC.sentBroadcast.clear(), FC.forEachActiveView((CC => {
+          IC.pendingByView.get(CC.id)?.clear();
+          const FC = IC.sentByView.get(CC.id);
+          if (void 0 !== FC && FC.size > 0) {
+            let IC = CC.changes.get(zC);
+            void 0 === IC && (IC = new Map, CC.changes.set(zC, IC));
+            for (const CC of FC) IC.set(CC, wC.DELETE);
+            FC.clear()
           }
         }))
       }
     }
 
-    function xp(UU, pU) {
-      const aU = UU._stream?.pendingByView;
-      if (void 0 === aU) return !1;
-      for (const [EU, cU] of aU)
-        if (cU.size > 0 && void 0 !== pU.activeViews.get(EU)?.deref()) return !0;
+    function ZF(CC, FC) {
+      const zC = CC._stream?.pendingByView;
+      if (void 0 === zC) return !1;
+      for (const [IC, wC] of zC)
+        if (wC.size > 0 && void 0 !== FC.activeViews.get(IC)?.deref()) return !0;
       return !1
     }
 
-    function zp(UU) {
-      const pU = UU._stream;
-      return void 0 !== pU && (pU.broadcastPending.size > 0 || pU.broadcastDeletes.size > 0)
+    function EF(CC) {
+      const FC = CC._stream;
+      return void 0 !== FC && (FC.broadcastPending.size > 0 || FC.broadcastDeletes.size > 0)
     }
 
-    function Bp(UU, pU, aU) {
-      const EU = Fp(UU);
-      let cU = EU.pendingByView.get(pU);
-      void 0 === cU && (cU = new Set, EU.pendingByView.set(pU, cU)), cU.add(aU)
+    function QF(CC, FC, zC) {
+      const IC = RF(CC);
+      let wC = IC.pendingByView.get(FC);
+      void 0 === wC && (wC = new Set, IC.pendingByView.set(FC, wC)), wC.add(zC)
     }
 
-    function Yp(UU, pU, aU, EU, XU) {
-      const dU = UU._stream;
-      if (void 0 === dU) return !1;
-      const HU = dU.pendingByView.get(pU);
-      if (HU?.has(EU)) return HU.delete(EU), !1;
-      const sU = dU.sentByView.get(pU);
-      if (sU?.has(EU)) {
-        sU.delete(EU);
-        let UU = XU.get(aU);
-        return void 0 === UU && (UU = new Map, XU.set(aU, UU)), UU.set(EU, cU.DELETE), !0
+    function DF(CC, FC, zC, IC, cC) {
+      const gC = CC._stream;
+      if (void 0 === gC) return !1;
+      const yC = gC.pendingByView.get(FC);
+      if (yC?.has(IC)) return yC.delete(IC), !1;
+      const kC = gC.sentByView.get(FC);
+      if (kC?.has(IC)) {
+        kC.delete(IC);
+        let CC = cC.get(zC);
+        return void 0 === CC && (CC = new Map, cC.set(zC, CC)), CC.set(IC, wC.DELETE), !0
       }
       return !1
     }
 
-    function Np(UU, pU) {
-      const aU = UU._stream;
-      void 0 !== aU && (aU.pendingByView.delete(pU), aU.sentByView.delete(pU), aU.priorityByView?.delete(pU))
+    function uF(CC, FC) {
+      const zC = CC._stream;
+      void 0 !== zC && (zC.pendingByView.delete(FC), zC.sentByView.delete(FC), zC.priorityByView?.delete(FC))
     }
-    const Lp = {
+    const qF = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function Gp(UU) {
-      if (null == UU || "object" !== typeof UU) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function dF(CC) {
+      if (null == CC || "object" !== typeof CC) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: pU,
-        max: aU
-      } = UU;
-      if ("number" !== typeof pU || "number" !== typeof aU || !(aU > pU) || !Number.isFinite(pU) || !Number.isFinite(aU)) throw new Error(`t.quantized(): require finite min < max (got min=${pU}, max=${aU}).`);
-      const EU = UU.bits ?? 16;
-      if (8 !== EU && 16 !== EU && 32 !== EU) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${EU}).`);
-      const cU = UU.mode ?? "clamp";
-      if ("clamp" !== cU && "wrap" !== cU) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(cU)}).`);
-      const XU = "wrap" === cU,
-        dU = Math.pow(2, EU);
+        min: FC,
+        max: zC
+      } = CC;
+      if ("number" !== typeof FC || "number" !== typeof zC || !(zC > FC) || !Number.isFinite(FC) || !Number.isFinite(zC)) throw new Error(`t.quantized(): require finite min < max (got min=${FC}, max=${zC}).`);
+      const IC = CC.bits ?? 16;
+      if (8 !== IC && 16 !== IC && 32 !== IC) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${IC}).`);
+      const wC = CC.mode ?? "clamp";
+      if ("clamp" !== wC && "wrap" !== wC) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(wC)}).`);
+      const cC = "wrap" === wC,
+        gC = Math.pow(2, IC);
       return {
-        min: pU,
-        max: aU,
-        bits: EU,
-        wrap: XU,
-        wire: Lp[EU],
-        range: aU - pU,
-        span: XU ? dU : pU === -aU ? dU - 2 : dU - 1
+        min: FC,
+        max: zC,
+        bits: IC,
+        wrap: cC,
+        wire: qF[IC],
+        range: zC - FC,
+        span: cC ? gC : FC === -zC ? gC - 2 : gC - 1
       }
     }
 
-    function Sp(UU) {
-      return null !== UU && "object" === typeof UU && void 0 !== UU.quantized
+    function hF(CC) {
+      return null !== CC && "object" === typeof CC && void 0 !== CC.quantized
     }
 
-    function ip(UU, pU) {
-      if (UU.wrap) {
-        if (!Number.isFinite(pU)) return 0;
-        const aU = UU.range;
-        let EU = (pU - UU.min) % aU;
-        EU < 0 && (EU += aU);
-        const cU = UU.span;
-        return Math.floor(EU / aU * cU + .5) % cU
+    function TF(CC, FC) {
+      if (CC.wrap) {
+        if (!Number.isFinite(FC)) return 0;
+        const zC = CC.range;
+        let IC = (FC - CC.min) % zC;
+        IC < 0 && (IC += zC);
+        const wC = CC.span;
+        return Math.floor(IC / zC * wC + .5) % wC
       }
-      if (pU !== pU) return 0;
-      const aU = pU < UU.min ? UU.min : pU > UU.max ? UU.max : pU;
-      return Math.floor((aU - UU.min) / UU.range * UU.span + .5)
+      if (FC !== FC) return 0;
+      const zC = FC < CC.min ? CC.min : FC > CC.max ? CC.max : FC;
+      return Math.floor((zC - CC.min) / CC.range * CC.span + .5)
     }
 
-    function jp(UU, pU) {
-      return UU.min + pU / UU.span * UU.range
+    function BF(CC, FC) {
+      return CC.min + FC / CC.span * CC.range
     }
 
-    function ep(UU) {
-      const pU = pp[UU.wire];
-      return (aU, EU, cU) => pU(aU, ip(UU, EU), cU)
+    function XF(CC) {
+      const FC = FF[CC.wire];
+      return (zC, IC, wC) => FC(zC, TF(CC, IC), wC)
     }
 
-    function Qp(UU, pU, aU) {
-      return jp(UU, (0, rp[UU.wire])(pU, aU))
+    function mF(CC, FC, zC) {
+      return BF(CC, (0, UF[CC.wire])(FC, zC))
     }
-    class tp {
+    class LF {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(UU) {
-        const pU = Object.getPrototypeOf(UU);
-        if (pU !== Uc) {
-          let aU = tp.inheritedTypes.get(pU);
-          aU || (aU = new Set, tp.inheritedTypes.set(pU, aU)), aU.add(UU)
+      static register(CC) {
+        const FC = Object.getPrototypeOf(CC);
+        if (FC !== oI) {
+          let zC = LF.inheritedTypes.get(FC);
+          zC || (zC = new Set, LF.inheritedTypes.set(FC, zC)), zC.add(CC)
         }
       }
-      static cache(UU) {
-        let pU = tp.cachedContexts.get(UU);
-        return pU || (pU = new tp(UU), tp.cachedContexts.set(UU, pU)), pU
+      static cache(CC) {
+        let FC = LF.cachedContexts.get(CC);
+        return FC || (FC = new LF(CC), LF.cachedContexts.set(CC, FC)), FC
       }
-      constructor(UU) {
-        UU && this.discoverTypes(UU)
+      constructor(CC) {
+        CC && this.discoverTypes(CC)
       }
-      has(UU) {
-        return this.schemas.has(UU)
+      has(CC) {
+        return this.schemas.has(CC)
       }
-      get(UU) {
-        return this.types[UU]
+      get(CC) {
+        return this.types[CC]
       }
-      add(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(UU) && (this.types[pU] = UU, null == UU[Symbol.metadata] && Op.initialize(UU), this.schemas.set(UU, pU), !0)
+      add(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(CC) && (this.types[FC] = CC, null == CC[Symbol.metadata] && AF.initialize(CC), this.schemas.set(CC, FC), !0)
       }
-      getTypeId(UU) {
-        return this.schemas.get(UU)
+      getTypeId(CC) {
+        return this.schemas.get(CC)
       }
-      discoverTypes(UU) {
-        if (!this.add(UU)) return;
-        tp.inheritedTypes.get(UU)?.forEach((UU => {
-          this.discoverTypes(UU)
+      discoverTypes(CC) {
+        if (!this.add(CC)) return;
+        LF.inheritedTypes.get(CC)?.forEach((CC => {
+          this.discoverTypes(CC)
         }));
-        let pU = UU;
+        let FC = CC;
         for (;
-          (pU = Object.getPrototypeOf(pU)) && pU !== Uc && pU !== Function.prototype;) this.discoverTypes(pU);
-        const aU = UU[Symbol.metadata];
-        (aU[IU] || aU[YU]) && (this.hasFilters = !0);
-        for (const EU in aU) {
-          const UU = aU[EU].type;
-          if ("string" !== typeof UU && !Sp(UU))
-            if ("function" === typeof UU) this.discoverTypes(UU);
+          (FC = Object.getPrototypeOf(FC)) && FC !== oI && FC !== Function.prototype;) this.discoverTypes(FC);
+        const zC = CC[Symbol.metadata];
+        (zC[bC] || zC[uC]) && (this.hasFilters = !0);
+        for (const IC in zC) {
+          const CC = zC[IC].type;
+          if ("string" !== typeof CC && !hF(CC))
+            if ("function" === typeof CC) this.discoverTypes(CC);
             else {
-              const pU = Object.values(UU)[0];
-              if ("string" === typeof pU) continue;
-              this.discoverTypes(pU)
+              const FC = Object.values(CC)[0];
+              if ("string" === typeof FC) continue;
+              this.discoverTypes(FC)
             }
         }
       }
@@ -2656,304 +2656,304 @@ export const modules = {
       }
     }
 
-    function Jp(UU) {
-      const pU = kp(UU);
-      return pU ? {
-        complexTypeKlass: Tp[pU],
-        childType: UU[pU]
+    function lF(CC) {
+      const FC = sF(CC);
+      return FC ? {
+        complexTypeKlass: SF[FC],
+        childType: CC[FC]
       } : {
         complexTypeKlass: !1,
-        childType: UU
+        childType: CC
       }
     }
 
-    function yp(UU, pU) {
-      const aU = op(UU),
-        EU = kp(aU),
-        cU = EU && kp(aU[EU]);
-      if (cU) throw new Error(`${pU?`${pU}: `:""}@colyseus/schema: nested collections are not supported ("${EU}" of "${cU}"). Collections can only hold primitive types or Schema classes, wrap the inner ${cU} in a Schema class.`);
-      return aU
+    function eF(CC, FC) {
+      const zC = jF(CC),
+        IC = sF(zC),
+        wC = IC && sF(zC[IC]);
+      if (wC) throw new Error(`${FC?`${FC}: `:""}@colyseus/schema: nested collections are not supported ("${IC}" of "${wC}"). Collections can only hold primitive types or Schema classes, wrap the inner ${wC} in a Schema class.`);
+      return zC
     }
 
-    function kp(UU) {
-      return "object" === typeof UU && null !== UU ? Object.keys(UU).find((UU => void 0 !== Tp[UU])) : void 0
+    function sF(CC) {
+      return "object" === typeof CC && null !== CC ? Object.keys(CC).find((CC => void 0 !== SF[CC])) : void 0
     }
 
-    function op(UU) {
-      if ("object" !== typeof UU || null === UU) return UU;
-      if (Array.isArray(UU)) return {
-        array: op(UU[0])
+    function jF(CC) {
+      if ("object" !== typeof CC || null === CC) return CC;
+      if (Array.isArray(CC)) return {
+        array: jF(CC[0])
       };
-      const pU = gp(UU);
-      if (pU) return pU;
-      if (Sp(UU)) return "string" === typeof UU.quantized.wire ? UU : {
-        quantized: Gp(UU.quantized)
+      const FC = KF(CC);
+      if (FC) return FC;
+      if (hF(CC)) return "string" === typeof CC.quantized.wire ? CC : {
+        quantized: dF(CC.quantized)
       };
-      if (void 0 !== UU.type) return op(UU.type);
-      const aU = kp(UU);
-      return aU && (UU[aU] = op(UU[aU])), UU
+      if (void 0 !== CC.type) return jF(CC.type);
+      const zC = sF(CC);
+      return zC && (CC[zC] = jF(CC[zC])), CC
     }
 
-    function gp(UU) {
-      const pU = Object.keys(UU),
-        aU = pU.filter((UU => /\d+/.test(UU)));
-      return aU.length > 0 && aU.length === pU.length / 2 && UU[UU[aU[0]]] == aU[0] ? "number" : pU.length > 0 && pU.every((pU => UU[pU] === pU)) ? "string" : void 0
+    function KF(CC) {
+      const FC = Object.keys(CC),
+        zC = FC.filter((CC => /\d+/.test(CC)));
+      return zC.length > 0 && zC.length === FC.length / 2 && CC[CC[zC[0]]] == zC[0] ? "number" : FC.length > 0 && FC.every((FC => CC[FC] === FC)) ? "string" : void 0
     }
-    const mp = [PU, xU, zU, BU, uU, YU, RU];
+    const YF = [OC, ZC, EC, QC, DC, uC, HC];
 
-    function wp(UU, pU, aU) {
-      UU[pU] || Object.defineProperty(UU, pU, {
+    function rF(CC, FC, zC) {
+      CC[FC] || Object.defineProperty(CC, FC, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), UU[pU].push(aU)
+      }), CC[FC].push(zC)
     }
-    const Op = {
-        addField(UU, pU, aU, EU, cU) {
-          if (pU >= 63) throw new Error(`Can't define field '${aU}'.\nSchema instances may only have up to 63 fields.`);
-          UU[pU] = Object.assign(UU[pU] || {}, {
-            type: EU,
-            index: pU,
-            name: aU
-          }), Object.defineProperty(UU, qU, {
-            value: UU[qU] || {},
+    const AF = {
+        addField(CC, FC, zC, IC, wC) {
+          if (FC >= 63) throw new Error(`Can't define field '${zC}'.\nSchema instances may only have up to 63 fields.`);
+          CC[FC] = Object.assign(CC[FC] || {}, {
+            type: IC,
+            index: FC,
+            name: zC
+          }), Object.defineProperty(CC, VC, {
+            value: CC[VC] || {},
             enumerable: !1,
             configurable: !0
-          }), UU[qU][aU] = cU || {
+          }), CC[VC][zC] = wC || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(UU, FU, {
-            value: pU,
+          }, Object.defineProperty(CC, RC, {
+            value: FC,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(UU, aU, {
-            value: pU,
+          }), Object.defineProperty(CC, zC, {
+            value: FC,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof UU[pU].type || Sp(UU[pU].type) || (void 0 === UU[PU] && Object.defineProperty(UU, PU, {
+          }), "string" === typeof CC[FC].type || hF(CC[FC].type) || (void 0 === CC[OC] && Object.defineProperty(CC, OC, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), UU[PU].push(pU));
-          const XU = UU[pU].type;
-          if (XU && "object" === typeof XU && void 0 !== XU.stream) {
-            if (void 0 !== XU.array) throw new Error(lp);
-            UU[pU].stream = !0, UU[YU] || Object.defineProperty(UU, YU, {
+          }), CC[OC].push(FC));
+          const cC = CC[FC].type;
+          if (cC && "object" === typeof cC && void 0 !== cC.stream) {
+            if (void 0 !== cC.array) throw new Error(aF);
+            CC[FC].stream = !0, CC[uC] || Object.defineProperty(CC, uC, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), UU[YU].includes(pU) || UU[YU].push(pU);
-            const cU = EU?.priority;
-            "function" === typeof cU && Op.setStreamPriority(UU, aU, cU)
+            }), CC[uC].includes(FC) || CC[uC].push(FC);
+            const wC = IC?.priority;
+            "function" === typeof wC && AF.setStreamPriority(CC, zC, wC)
           }
         },
-        setTag(UU, pU, aU) {
-          const EU = UU[pU];
-          if (UU[EU].tag = aU, UU[IU] || (Object.defineProperty(UU, IU, {
+        setTag(CC, FC, zC) {
+          const IC = CC[FC];
+          if (CC[IC].tag = zC, CC[bC] || (Object.defineProperty(CC, bC, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(UU, ZU, {
+            }), Object.defineProperty(CC, xC, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), UU[IU].push(EU), aU < 0) UU[ZU][aU] || (UU[ZU][aU] = []), UU[ZU][aU].push(EU);
+            })), CC[bC].push(IC), zC < 0) CC[xC][zC] || (CC[xC][zC] = []), CC[xC][zC].push(IC);
           else
-            for (let cU = aU; cU > 0; cU &= cU - 1) {
-              const pU = cU & -cU;
-              UU[ZU][pU] || (UU[ZU][pU] = []), UU[ZU][pU].push(EU)
+            for (let wC = zC; wC > 0; wC &= wC - 1) {
+              const FC = wC & -wC;
+              CC[xC][FC] || (CC[xC][FC] = []), CC[xC][FC].push(IC)
             }
         },
-        setUnreliable(UU, pU) {
-          const aU = UU[pU];
-          if ("string" !== typeof UU[aU].type) throw new Error(`@unreliable cannot be applied to ref-type field "${pU}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          UU[aU].unreliable = !0, UU[xU] || Object.defineProperty(UU, xU, {
+        setUnreliable(CC, FC) {
+          const zC = CC[FC];
+          if ("string" !== typeof CC[zC].type) throw new Error(`@unreliable cannot be applied to ref-type field "${FC}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          CC[zC].unreliable = !0, CC[ZC] || Object.defineProperty(CC, ZC, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), UU[xU].push(aU)
+          }), CC[ZC].push(zC)
         },
-        setPatchOnly(UU, pU) {
-          const aU = UU[pU];
-          if (UU[aU].fullStateOnly) throw new Error(`field "${pU}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          UU[aU].patchOnly = !0, wp(UU, zU, aU), wp(UU, BU, aU)
+        setPatchOnly(CC, FC) {
+          const zC = CC[FC];
+          if (CC[zC].fullStateOnly) throw new Error(`field "${FC}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          CC[zC].patchOnly = !0, rF(CC, EC, zC), rF(CC, QC, zC)
         },
-        setDeprecated(UU, pU) {
-          const aU = UU[pU];
-          UU[aU].deprecated = !0, wp(UU, BU, aU), Object.defineProperty(UU, aU, {
-            value: UU[aU],
+        setDeprecated(CC, FC) {
+          const zC = CC[FC];
+          CC[zC].deprecated = !0, rF(CC, QC, zC), Object.defineProperty(CC, zC, {
+            value: CC[zC],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(UU, pU) {
-          const aU = UU[pU];
-          if (UU[aU].patchOnly) throw new Error(`field "${pU}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          UU[aU].fullStateOnly = !0, wp(UU, uU, aU)
+        setFullStateOnly(CC, FC) {
+          const zC = CC[FC];
+          if (CC[zC].patchOnly) throw new Error(`field "${FC}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          CC[zC].fullStateOnly = !0, rF(CC, DC, zC)
         },
-        setStream(UU, pU) {
-          const aU = UU[pU];
-          UU[aU].stream = !0, UU[YU] || Object.defineProperty(UU, YU, {
+        setStream(CC, FC) {
+          const zC = CC[FC];
+          CC[zC].stream = !0, CC[uC] || Object.defineProperty(CC, uC, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), UU[YU].push(aU)
+          }), CC[uC].push(zC)
         },
-        setStreamPriority(UU, pU, aU) {
-          const EU = UU[pU];
-          UU[NU] || Object.defineProperty(UU, NU, {
+        setStreamPriority(CC, FC, zC) {
+          const IC = CC[FC];
+          CC[qC] || Object.defineProperty(CC, qC, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), UU[NU][EU] = aU
+          }), CC[qC][IC] = zC
         },
-        getStreamPriority: (UU, pU) => UU?.[NU]?.[pU],
-        defineField(UU, pU, aU, EU, cU) {
-          const XU = yp(cU, `${UU.name}.${EU}`),
+        getStreamPriority: (CC, FC) => CC?.[qC]?.[FC],
+        defineField(CC, FC, zC, IC, wC) {
+          const cC = eF(wC, `${CC.name}.${IC}`),
             {
-              complexTypeKlass: dU,
-              childType: HU
-            } = Jp(XU);
-          Op.addField(pU, aU, EU, XU, JE(EU, aU, HU, dU)), pU[qU][EU] && Object.defineProperty(UU.prototype, EU, pU[qU][EU]), ("string" === typeof XU || Sp(XU)) && (pU[RU] || Object.defineProperty(pU, RU, {
+              complexTypeKlass: gC,
+              childType: yC
+            } = lF(cC);
+          AF.addField(FC, zC, IC, cC, lI(IC, zC, yC, gC)), FC[VC][IC] && Object.defineProperty(CC.prototype, IC, FC[VC][IC]), ("string" === typeof cC || hF(cC)) && (FC[HC] || Object.defineProperty(FC, HC, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), pU[RU][aU] = "string" === typeof XU ? pp[XU] : ep(XU.quantized))
+          }), FC[HC][zC] = "string" === typeof cC ? FF[cC] : XF(cC.quantized))
         },
-        setFields(UU, pU) {
-          const aU = UU.prototype.constructor;
-          tp.register(aU);
-          const EU = Object.getPrototypeOf(aU),
-            cU = EU && EU[Symbol.metadata],
-            XU = Op.initialize(aU);
-          aU[sU] || (aU[sU] = Uc[sU]), aU[hU] || (aU[hU] = Uc[hU]), aU[DU] || (aU[DU] = Uc[DU]), aU.prototype.toJSON || (aU.prototype.toJSON = Uc.prototype.toJSON);
-          let dU = XU[FU] ?? (cU && cU[FU]) ?? -1;
-          dU++, XU[RU] || Object.defineProperty(XU, RU, {
-            value: cU?.[RU] ? [...cU[RU]] : [],
+        setFields(CC, FC) {
+          const zC = CC.prototype.constructor;
+          LF.register(zC);
+          const IC = Object.getPrototypeOf(zC),
+            wC = IC && IC[Symbol.metadata],
+            cC = AF.initialize(zC);
+          zC[kC] || (zC[kC] = oI[kC]), zC[GC] || (zC[GC] = oI[GC]), zC[vC] || (zC[vC] = oI[vC]), zC.prototype.toJSON || (zC.prototype.toJSON = oI.prototype.toJSON);
+          let gC = cC[RC] ?? (wC && wC[RC]) ?? -1;
+          gC++, cC[HC] || Object.defineProperty(cC, HC, {
+            value: wC?.[HC] ? [...wC[HC]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const HU in pU) {
-            if (void 0 !== XU[HU]) throw new Error(`@colyseus/schema: Duplicate '${HU}' definition on '${aU.name||"(anonymous)"}'.`);
-            Op.defineField(aU, XU, dU, HU, pU[HU]), dU++
+          for (const yC in FC) {
+            if (void 0 !== cC[yC]) throw new Error(`@colyseus/schema: Duplicate '${yC}' definition on '${zC.name||"(anonymous)"}'.`);
+            AF.defineField(zC, cC, gC, yC, FC[yC]), gC++
           }
-          return UU
+          return CC
         },
-        isDeprecated: (UU, pU) => !0 === UU[pU].deprecated,
-        initialize(UU) {
-          const pU = Object.getPrototypeOf(UU),
-            aU = pU[Symbol.metadata];
-          let EU = UU[Symbol.metadata] ?? Object.create(null);
-          if (pU !== Uc && EU === aU && (EU = Object.create(null), aU)) {
-            Object.setPrototypeOf(EU, aU), Object.defineProperty(EU, FU, {
-              value: aU[FU],
+        isDeprecated: (CC, FC) => !0 === CC[FC].deprecated,
+        initialize(CC) {
+          const FC = Object.getPrototypeOf(CC),
+            zC = FC[Symbol.metadata];
+          let IC = CC[Symbol.metadata] ?? Object.create(null);
+          if (FC !== oI && IC === zC && (IC = Object.create(null), zC)) {
+            Object.setPrototypeOf(IC, zC), Object.defineProperty(IC, RC, {
+              value: zC[RC],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== aU[IU] && (Object.defineProperty(EU, IU, {
-              value: [...aU[IU]],
+            }), void 0 !== zC[bC] && (Object.defineProperty(IC, bC, {
+              value: [...zC[bC]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(EU, ZU, {
+            }), Object.defineProperty(IC, xC, {
               value: {
-                ...aU[ZU]
+                ...zC[xC]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const UU of mp) {
-              const pU = aU[UU];
-              void 0 !== pU && Object.defineProperty(EU, UU, {
-                value: [...pU],
+            for (const CC of YF) {
+              const FC = zC[CC];
+              void 0 !== FC && Object.defineProperty(IC, CC, {
+                value: [...FC],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(EU, qU, {
+            Object.defineProperty(IC, VC, {
               value: {
-                ...aU[qU]
+                ...zC[VC]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(UU, Symbol.metadata, {
-            value: EU,
+          return Object.defineProperty(CC, Symbol.metadata, {
+            value: IC,
             writable: !1,
             configurable: !0
-          }), EU
+          }), IC
         },
-        isValidInstance: UU => UU.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(UU.constructor[Symbol.metadata], FU),
-        getFields(UU) {
-          const pU = UU[Symbol.metadata],
-            aU = {};
-          for (let EU = 0; EU <= pU[FU]; EU++) aU[pU[EU].name] = pU[EU].type;
-          return aU
+        isValidInstance: CC => CC.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(CC.constructor[Symbol.metadata], RC),
+        getFields(CC) {
+          const FC = CC[Symbol.metadata],
+            zC = {};
+          for (let IC = 0; IC <= FC[RC]; IC++) zC[FC[IC].name] = FC[IC].type;
+          return zC
         },
-        hasViewTagAtIndex: (UU, pU) => UU?.[IU]?.includes(pU),
-        hasUnreliableAtIndex: (UU, pU) => UU?.[xU]?.includes(pU),
-        hasPatchOnlyAtIndex: (UU, pU) => UU?.[zU]?.includes(pU),
-        hasFullStateOnlyAtIndex: (UU, pU) => UU?.[uU]?.includes(pU),
-        hasStreamAtIndex: (UU, pU) => UU?.[YU]?.includes(pU)
+        hasViewTagAtIndex: (CC, FC) => CC?.[bC]?.includes(FC),
+        hasUnreliableAtIndex: (CC, FC) => CC?.[ZC]?.includes(FC),
+        hasPatchOnlyAtIndex: (CC, FC) => CC?.[EC]?.includes(FC),
+        hasFullStateOnlyAtIndex: (CC, FC) => CC?.[DC]?.includes(FC),
+        hasStreamAtIndex: (CC, FC) => CC?.[uC]?.includes(FC)
       },
-      Ua = (UU, pU, aU) => UU(pU, aU);
-    class pa {
+      oF = (CC, FC, zC) => CC(FC, zC);
+    class Cz {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(UU) {
-        this.ops = new Uint8Array(Math.max(UU + 1, 1))
+      constructor(CC) {
+        this.ops = new Uint8Array(Math.max(CC + 1, 1))
       }
-      record(UU, pU) {
-        const aU = this.ops[UU];
-        0 === aU ? this.ops[UU] = pU : (aU === cU.DELETE || aU === cU.ADD && pU === cU.DELETE_AND_ADD) && (this.ops[UU] = cU.DELETE_AND_ADD), UU < 32 ? this.dirtyLow |= 1 << UU : this.dirtyHigh |= 1 << UU - 32
+      record(CC, FC) {
+        const zC = this.ops[CC];
+        0 === zC ? this.ops[CC] = FC : (zC === wC.DELETE || zC === wC.ADD && FC === wC.DELETE_AND_ADD) && (this.ops[CC] = wC.DELETE_AND_ADD), CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
       }
-      recordDelete(UU, pU) {
-        this.ops[UU] = pU, UU < 32 ? this.dirtyLow |= 1 << UU : this.dirtyHigh |= 1 << UU - 32
+      recordDelete(CC, FC) {
+        this.ops[CC] = FC, CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
       }
-      recordRaw(UU, pU) {
-        this.record(UU, pU)
+      recordRaw(CC, FC) {
+        this.record(CC, FC)
       }
-      operationAt(UU) {
-        const pU = this.ops[UU];
-        return 0 === pU ? void 0 : pU
+      operationAt(CC) {
+        const FC = this.ops[CC];
+        return 0 === FC ? void 0 : FC
       }
-      setOperationAt(UU, pU) {
-        this.ops[UU] = pU
+      setOperationAt(CC, FC) {
+        this.ops[CC] = FC
       }
-      forEach(UU) {
-        this.forEachWithCtx(UU, Ua)
+      forEach(CC) {
+        this.forEachWithCtx(CC, oF)
       }
-      forEachWithCtx(UU, pU) {
-        let aU = this.dirtyLow,
-          EU = this.dirtyHigh;
-        const cU = this.ops;
-        for (; 0 !== aU;) {
-          const EU = aU & -aU,
-            XU = 31 - Math.clz32(EU);
-          aU ^= EU, pU(UU, XU, cU[XU])
+      forEachWithCtx(CC, FC) {
+        let zC = this.dirtyLow,
+          IC = this.dirtyHigh;
+        const wC = this.ops;
+        for (; 0 !== zC;) {
+          const IC = zC & -zC,
+            cC = 31 - Math.clz32(IC);
+          zC ^= IC, FC(CC, cC, wC[cC])
         }
-        for (; 0 !== EU;) {
-          const aU = EU & -EU,
-            XU = 31 - Math.clz32(aU) + 32;
-          EU ^= aU, pU(UU, XU, cU[XU])
+        for (; 0 !== IC;) {
+          const zC = IC & -IC,
+            cC = 31 - Math.clz32(zC) + 32;
+          IC ^= zC, FC(CC, cC, wC[cC])
         }
       }
       size() {
-        return Ea(this.dirtyLow) + Ea(this.dirtyHigh)
+        return zz(this.dirtyLow) + zz(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2962,437 +2962,437 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class aa {
-      kF = new Map;
+    class Fz {
+      bZ = new Map;
       pureOps = [];
-      record(UU, pU) {
-        const aU = this.kF.get(UU);
-        void 0 === aU ? this.kF.set(UU, pU) : (aU === cU.DELETE || aU === cU.ADD && pU === cU.DELETE_AND_ADD) && this.kF.set(UU, cU.DELETE_AND_ADD)
+      record(CC, FC) {
+        const zC = this.bZ.get(CC);
+        void 0 === zC ? this.bZ.set(CC, FC) : (zC === wC.DELETE || zC === wC.ADD && FC === wC.DELETE_AND_ADD) && this.bZ.set(CC, wC.DELETE_AND_ADD)
       }
-      recordDelete(UU, pU) {
-        this.kF.set(UU, pU)
+      recordDelete(CC, FC) {
+        this.bZ.set(CC, FC)
       }
-      recordRaw(UU, pU) {
-        this.kF.set(UU, pU)
+      recordRaw(CC, FC) {
+        this.bZ.set(CC, FC)
       }
-      recordPure(UU) {
-        this.pureOps.push([this.kF.size, UU])
+      recordPure(CC) {
+        this.pureOps.push([this.bZ.size, CC])
       }
-      operationAt(UU) {
-        return this.kF.get(UU)
+      operationAt(CC) {
+        return this.bZ.get(CC)
       }
-      setOperationAt(UU, pU) {
-        this.kF.has(UU) && this.kF.set(UU, pU)
+      setOperationAt(CC, FC) {
+        this.bZ.has(CC) && this.bZ.set(CC, FC)
       }
-      forEach(UU) {
-        this.forEachWithCtx(UU, Ua)
+      forEach(CC) {
+        this.forEachWithCtx(CC, oF)
       }
-      forEachWithCtx(UU, pU) {
-        const aU = this.pureOps;
-        if (aU.length > 0) {
-          let EU = 0,
-            cU = 0;
-          for (const [XU, dU] of this.kF) {
-            for (; EU < aU.length && aU[EU][0] <= cU;) {
-              const cU = aU[EU++][1];
-              pU(UU, -cU, cU)
+      forEachWithCtx(CC, FC) {
+        const zC = this.pureOps;
+        if (zC.length > 0) {
+          let IC = 0,
+            wC = 0;
+          for (const [cC, gC] of this.bZ) {
+            for (; IC < zC.length && zC[IC][0] <= wC;) {
+              const wC = zC[IC++][1];
+              FC(CC, -wC, wC)
             }
-            pU(UU, XU, dU), cU++
+            FC(CC, cC, gC), wC++
           }
-          for (; EU < aU.length;) {
-            const cU = aU[EU++][1];
-            pU(UU, -cU, cU)
+          for (; IC < zC.length;) {
+            const wC = zC[IC++][1];
+            FC(CC, -wC, wC)
           }
         } else
-          for (const [EU, cU] of this.kF) pU(UU, EU, cU)
+          for (const [IC, wC] of this.bZ) FC(CC, IC, wC)
       }
       size() {
-        return this.kF.size + this.pureOps.length
+        return this.bZ.size + this.pureOps.length
       }
       has() {
-        return this.kF.size > 0 || this.pureOps.length > 0
+        return this.bZ.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.kF.clear(), this.pureOps.length = 0
+        this.bZ.clear(), this.pureOps.length = 0
       }
-      shift(UU) {
-        const pU = new Map;
-        for (const [aU, EU] of this.kF) pU.set(aU + UU, EU);
-        this.kF = pU
+      shift(CC) {
+        const FC = new Map;
+        for (const [zC, IC] of this.bZ) FC.set(zC + CC, IC);
+        this.bZ = FC
       }
     }
 
-    function Ea(UU) {
-      return 16843009 * ((UU = (858993459 & (UU -= UU >>> 1 & 1431655765)) + (UU >>> 2 & 858993459)) + (UU >>> 4) & 252645135) >>> 24
+    function zz(CC) {
+      return 16843009 * ((CC = (858993459 & (CC -= CC >>> 1 & 1431655765)) + (CC >>> 2 & 858993459)) + (CC >>> 4) & 252645135) >>> 24
     }
 
-    function ca(UU) {
-      if (void 0 === UU) return 0;
-      let pU = 0;
-      for (let aU = 0, EU = UU.length; aU < EU; aU++) {
-        const EU = UU[aU];
-        EU < 32 && (pU |= 1 << EU)
+    function Iz(CC) {
+      if (void 0 === CC) return 0;
+      let FC = 0;
+      for (let zC = 0, IC = CC.length; zC < IC; zC++) {
+        const IC = CC[zC];
+        IC < 32 && (FC |= 1 << IC)
       }
-      return pU
+      return FC
     }
 
-    function Xa(UU) {
-      const pU = [],
-        aU = [],
-        EU = [],
-        cU = [],
-        XU = UU?.[FU];
-      if (void 0 === XU) return {
-        names: pU,
-        types: aU,
-        tags: EU,
-        encoders: cU
+    function wz(CC) {
+      const FC = [],
+        zC = [],
+        IC = [],
+        wC = [],
+        cC = CC?.[RC];
+      if (void 0 === cC) return {
+        names: FC,
+        types: zC,
+        tags: IC,
+        encoders: wC
       };
-      const dU = UU[RU];
-      for (let HU = 0; HU <= XU; HU++) {
-        const XU = UU[HU];
-        void 0 !== XU ? (pU[HU] = XU.name, aU[HU] = XU.type, EU[HU] = XU.tag, cU[HU] = dU?.[HU]) : (pU[HU] = void 0, aU[HU] = void 0, EU[HU] = void 0, cU[HU] = void 0)
+      const gC = CC[HC];
+      for (let yC = 0; yC <= cC; yC++) {
+        const cC = CC[yC];
+        void 0 !== cC ? (FC[yC] = cC.name, zC[yC] = cC.type, IC[yC] = cC.tag, wC[yC] = gC?.[yC]) : (FC[yC] = void 0, zC[yC] = void 0, IC[yC] = void 0, wC[yC] = void 0)
       }
       return {
-        names: pU,
-        types: aU,
-        tags: EU,
-        encoders: cU
+        names: FC,
+        types: zC,
+        tags: IC,
+        encoders: wC
       }
     }
 
-    function da(UU) {
-      const pU = UU.constructor;
-      if (Object.prototype.hasOwnProperty.call(pU, lU)) return pU[lU];
-      const aU = pU[Symbol.metadata],
-        EU = Op.isValidInstance(UU),
-        cU = (aU?.[IU]?.length ?? 0) > 0,
-        XU = Xa(aU),
-        dU = EU && !cU ? void 0 : pU[vU],
-        HU = {
-          encoder: pU[hU],
-          filter: dU,
-          metadata: aU,
-          isSchema: EU,
-          filterBitmask: EU ? ca(aU?.[IU]) : 0,
-          hasAnyFullStateOnly: (aU?.[uU]?.length ?? 0) > 0,
-          hasAnyUnreliable: (aU?.[xU]?.length ?? 0) > 0,
-          hasAnyStream: (aU?.[YU]?.length ?? 0) > 0,
-          hasAnyView: cU,
-          fullStateOnlyBitmask: ca(aU?.[uU]),
-          unreliableBitmask: ca(aU?.[xU]),
-          streamBitmask: ca(aU?.[YU]),
-          names: XU.names,
-          types: XU.types,
-          tags: XU.tags,
-          encoders: XU.encoders
+    function cz(CC) {
+      const FC = CC.constructor;
+      if (Object.prototype.hasOwnProperty.call(FC, aC)) return FC[aC];
+      const zC = FC[Symbol.metadata],
+        IC = AF.isValidInstance(CC),
+        wC = (zC?.[bC]?.length ?? 0) > 0,
+        cC = wz(zC),
+        gC = IC && !wC ? void 0 : FC[pC],
+        yC = {
+          encoder: FC[GC],
+          filter: gC,
+          metadata: zC,
+          isSchema: IC,
+          filterBitmask: IC ? Iz(zC?.[bC]) : 0,
+          hasAnyFullStateOnly: (zC?.[DC]?.length ?? 0) > 0,
+          hasAnyUnreliable: (zC?.[ZC]?.length ?? 0) > 0,
+          hasAnyStream: (zC?.[uC]?.length ?? 0) > 0,
+          hasAnyView: wC,
+          fullStateOnlyBitmask: Iz(zC?.[DC]),
+          unreliableBitmask: Iz(zC?.[ZC]),
+          streamBitmask: Iz(zC?.[uC]),
+          names: cC.names,
+          types: cC.types,
+          tags: cC.tags,
+          encoders: cC.encoders
         };
-      return Object.defineProperty(pU, lU, {
-        value: HU,
+      return Object.defineProperty(FC, aC, {
+        value: yC,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), HU
+      }), yC
     }
 
-    function Ha(UU, pU, aU) {
-      if (UU.parentRef) {
-        if (UU.parentRef[KU] === pU[KU]) return void(UU._parentIndex = aU);
-        if (va(UU, ((UU, aU) => UU[KU] === pU[KU]))) return void(UU._parentIndex = aU)
+    function gz(CC, FC, zC) {
+      if (CC.parentRef) {
+        if (CC.parentRef[iC] === FC[iC]) return void(CC._parentIndex = zC);
+        if (vz(CC, ((CC, zC) => CC[iC] === FC[iC]))) return void(CC._parentIndex = zC)
       }
-      void 0 === UU.parentRef ? (UU.parentRef = pU, UU._parentIndex = aU) : (UU.extraParents = {
-        ref: UU.parentRef,
-        index: UU._parentIndex,
-        next: UU.extraParents
-      }, UU.parentRef = pU, UU._parentIndex = aU)
+      void 0 === CC.parentRef ? (CC.parentRef = FC, CC._parentIndex = zC) : (CC.extraParents = {
+        ref: CC.parentRef,
+        index: CC._parentIndex,
+        next: CC.extraParents
+      }, CC.parentRef = FC, CC._parentIndex = zC)
     }
 
-    function sa(UU, pU, aU) {
-      if (void 0 !== UU.extraParents)
-        if (UU.parentRef[KU] !== pU[KU]) {
-          for (let EU = UU.extraParents; void 0 !== EU; EU = EU.next)
-            if (EU.ref[KU] === pU[KU]) return void(EU.index = aU)
-        } else UU._parentIndex = aU;
-      else UU._parentIndex = aU
+    function yz(CC, FC, zC) {
+      if (void 0 !== CC.extraParents)
+        if (CC.parentRef[iC] !== FC[iC]) {
+          for (let IC = CC.extraParents; void 0 !== IC; IC = IC.next)
+            if (IC.ref[iC] === FC[iC]) return void(IC.index = zC)
+        } else CC._parentIndex = zC;
+      else CC._parentIndex = zC
     }
 
-    function ha(UU, pU) {
-      if (UU.parentRef && UU.parentRef[KU] === pU[KU]) return UU.extraParents ? (UU.parentRef = UU.extraParents.ref, UU._parentIndex = UU.extraParents.index, UU.extraParents = UU.extraParents.next) : (UU.parentRef = void 0, UU._parentIndex = void 0), !0;
-      let aU = UU.extraParents,
-        EU = null;
-      for (; aU;) {
-        if (aU.ref[KU] === pU[KU]) return EU ? EU.next = aU.next : UU.extraParents = aU.next, !0;
-        EU = aU, aU = aU.next
+    function kz(CC, FC) {
+      if (CC.parentRef && CC.parentRef[iC] === FC[iC]) return CC.extraParents ? (CC.parentRef = CC.extraParents.ref, CC._parentIndex = CC.extraParents.index, CC.extraParents = CC.extraParents.next) : (CC.parentRef = void 0, CC._parentIndex = void 0), !0;
+      let zC = CC.extraParents,
+        IC = null;
+      for (; zC;) {
+        if (zC.ref[iC] === FC[iC]) return IC ? IC.next = zC.next : CC.extraParents = zC.next, !0;
+        IC = zC, zC = zC.next
       }
-      return void 0 === UU.parentRef
+      return void 0 === CC.parentRef
     }
 
-    function Da(UU, pU) {
-      if (void 0 !== UU.parentRef && pU(UU.parentRef, UU._parentIndex)) return {
-        ref: UU.parentRef,
-        index: UU._parentIndex
+    function Gz(CC, FC) {
+      if (void 0 !== CC.parentRef && FC(CC.parentRef, CC._parentIndex)) return {
+        ref: CC.parentRef,
+        index: CC._parentIndex
       };
-      for (let aU = UU.extraParents; void 0 !== aU; aU = aU.next)
-        if (pU(aU.ref, aU.index)) return {
-          ref: aU.ref,
-          index: aU.index
+      for (let zC = CC.extraParents; void 0 !== zC; zC = zC.next)
+        if (FC(zC.ref, zC.index)) return {
+          ref: zC.ref,
+          index: zC.index
         }
     }
 
-    function va(UU, pU) {
-      if (void 0 !== UU.parentRef && pU(UU.parentRef, UU._parentIndex)) return !0;
-      for (let aU = UU.extraParents; void 0 !== aU; aU = aU.next)
-        if (pU(aU.ref, aU.index)) return !0;
+    function vz(CC, FC) {
+      if (void 0 !== CC.parentRef && FC(CC.parentRef, CC._parentIndex)) return !0;
+      for (let zC = CC.extraParents; void 0 !== zC; zC = zC.next)
+        if (FC(zC.ref, zC.index)) return !0;
       return !1
     }
 
-    function Aa(UU, pU) {
-      if (UU.parentRef && UU.parentRef[KU] === pU[KU]) return UU._parentIndex;
-      for (let aU = UU.extraParents; void 0 !== aU; aU = aU.next)
-        if (aU.ref[KU] === pU[KU]) return aU.index
+    function pz(CC, FC) {
+      if (CC.parentRef && CC.parentRef[iC] === FC[iC]) return CC._parentIndex;
+      for (let zC = CC.extraParents; void 0 !== zC; zC = zC.next)
+        if (zC.ref[iC] === FC[iC]) return zC.index
     }
 
-    function na(UU) {
-      const pU = [];
-      UU.parentRef && pU.push({
-        ref: UU.parentRef,
-        index: UU._parentIndex
+    function nz(CC) {
+      const FC = [];
+      CC.parentRef && FC.push({
+        ref: CC.parentRef,
+        index: CC._parentIndex
       });
-      let aU = UU.extraParents;
-      for (; aU;) pU.push({
-        ref: aU.ref,
-        index: aU.index
-      }), aU = aU.next;
-      return pU
+      let zC = CC.extraParents;
+      for (; zC;) FC.push({
+        ref: zC.ref,
+        index: zC.index
+      }), zC = zC.next;
+      return FC
     }
 
-    function Ma(UU, pU, aU) {
-      const EU = pU.refTarget;
-      if (pU.isArray) {
-        const pU = EU.items,
-          cU = pU[aU];
-        if (void 0 !== cU && cU[KU] === UU) return !0;
-        for (let aU = 0, EU = pU.length; aU < EU; aU++) {
-          const EU = pU[aU];
-          if (void 0 !== EU && EU[KU] === UU) return !0
+    function Mz(CC, FC, zC) {
+      const IC = FC.refTarget;
+      if (FC.isArray) {
+        const FC = IC.items,
+          wC = FC[zC];
+        if (void 0 !== wC && wC[iC] === CC) return !0;
+        for (let zC = 0, IC = FC.length; zC < IC; zC++) {
+          const IC = FC[zC];
+          if (void 0 !== IC && IC[iC] === CC) return !0
         }
         return !1
       }
-      const cU = pU.getValue(aU);
-      return void 0 !== cU && cU[KU] === UU
+      const wC = FC.getValue(zC);
+      return void 0 !== wC && wC[iC] === CC
     }
-    const Ka = (UU, pU) => {
-        UU.isFieldUnreliable(pU) ? UU.ensureUnreliableRecorder().record(pU, cU.ADD) : UU.record(pU, cU.ADD)
+    const Nz = (CC, FC) => {
+        CC.isFieldUnreliable(FC) ? CC.ensureUnreliableRecorder().record(FC, wC.ADD) : CC.record(FC, wC.ADD)
       },
-      Va = (UU, pU) => UU(pU);
+      iz = (CC, FC) => CC(FC);
 
-    function ba(UU, pU, aU) {
-      const EU = UU.refTarget;
-      if (void 0 !== EU[VU]) {
-        if (UU.isPatchOnly) return;
-        if (Array.isArray(EU.items)) {
-          const UU = EU.items;
-          for (let EU = 0, cU = UU.length; EU < cU; EU++) void 0 !== UU[EU] && aU(pU, EU)
-        } else if (void 0 !== EU.journal)
-          for (const [UU, cU] of EU.journal.keyByIndex) EU.$items.has(cU) && aU(pU, UU);
-        else if (void 0 !== EU.$items)
-          for (const UU of EU.$items.keys()) aU(pU, UU)
+    function tz(CC, FC, zC) {
+      const IC = CC.refTarget;
+      if (void 0 !== IC[tC]) {
+        if (CC.isPatchOnly) return;
+        if (Array.isArray(IC.items)) {
+          const CC = IC.items;
+          for (let IC = 0, wC = CC.length; IC < wC; IC++) void 0 !== CC[IC] && zC(FC, IC)
+        } else if (void 0 !== IC.journal)
+          for (const [CC, wC] of IC.journal.keyByIndex) IC.$items.has(wC) && zC(FC, CC);
+        else if (void 0 !== IC.$items)
+          for (const CC of IC.$items.keys()) zC(FC, CC)
       } else {
-        const cU = UU.metadata;
-        if (!cU) return;
-        const XU = cU[FU] ?? -1,
-          dU = cU[BU],
-          HU = UU.encDescriptor.names;
-        for (let UU = 0; UU <= XU; UU++) {
-          const cU = HU[UU];
-          if (void 0 === cU) continue;
-          if (dU && dU.includes(UU)) continue;
-          const XU = EU[cU];
-          void 0 !== XU && null !== XU && aU(pU, UU)
+        const wC = CC.metadata;
+        if (!wC) return;
+        const cC = wC[RC] ?? -1,
+          gC = wC[QC],
+          yC = CC.encDescriptor.names;
+        for (let CC = 0; CC <= cC; CC++) {
+          const wC = yC[CC];
+          if (void 0 === wC) continue;
+          if (gC && gC.includes(CC)) continue;
+          const cC = IC[wC];
+          void 0 !== cC && null !== cC && zC(FC, CC)
         }
       }
     }
 
-    function Ca(UU, pU, aU, EU) {
-      ra(UU, pU, aU), UU.isFullStateOnly || (UU.has() && UU.root?.enqueueChangeTree(UU), UU.unreliableRecorder?.has() && UU.root?.enqueueUnreliable(UU), UU.has() || UU.unreliableRecorder?.has() || UU.root?.enqueueChangeTree(UU))
+    function Jz(CC, FC, zC, IC) {
+      fz(CC, FC, zC), CC.isFullStateOnly || (CC.has() && CC.root?.enqueueChangeTree(CC), CC.unreliableRecorder?.has() && CC.root?.enqueueUnreliable(CC), CC.has() || CC.unreliableRecorder?.has() || CC.root?.enqueueChangeTree(CC))
     }
 
-    function ra(UU, pU, aU) {
-      if (!pU) return;
-      const EU = pU[KU],
-        cU = !EU._isSchema;
-      let XU;
-      cU ? (pU = EU.parent, aU = EU.parentIndex, XU = pU?.[KU].metadata) : XU = EU.metadata;
-      const dU = (XU?.[zU]?.includes(aU) ? ja : 0) | (XU?.[uU]?.includes(aU) ? ea : 0),
-        HU = EU.flags & Ja | dU,
-        sU = UU.flags;
-      UU.flags = sU | HU;
-      HU & ~sU & ea && (UU.reset(), UU.unreliableRecorder?.reset());
-      const hU = UU.root?.types;
-      if (!hU?.hasFilters) return;
-      const DU = XU?.[IU]?.includes(aU) ?? !1,
-        vU = XU?.[YU]?.includes(aU) ?? !1,
-        AU = EU.isFiltered || DU || vU;
-      if (UU.isFiltered = AU, vU && !cU) {
-        UU.isStreamCollection = !0;
-        const pU = Fp(UU.ref);
-        if (void 0 === pU.priority) {
-          const UU = Op.getStreamPriority(XU, aU);
-          void 0 !== UU && (pU.priority = UU)
+    function fz(CC, FC, zC) {
+      if (!FC) return;
+      const IC = FC[iC],
+        wC = !IC._isSchema;
+      let cC;
+      wC ? (FC = IC.parent, zC = IC.parentIndex, cC = FC?.[iC].metadata) : cC = IC.metadata;
+      const gC = (cC?.[EC]?.includes(zC) ? Bz : 0) | (cC?.[DC]?.includes(zC) ? Xz : 0),
+        yC = IC.flags & lz | gC,
+        kC = CC.flags;
+      CC.flags = kC | yC;
+      yC & ~kC & Xz && (CC.reset(), CC.unreliableRecorder?.reset());
+      const GC = CC.root?.types;
+      if (!GC?.hasFilters) return;
+      const vC = cC?.[bC]?.includes(zC) ?? !1,
+        pC = cC?.[uC]?.includes(zC) ?? !1,
+        nC = IC.isFiltered || vC || pC;
+      if (CC.isFiltered = nC, pC && !wC) {
+        CC.isStreamCollection = !0;
+        const FC = RF(CC.ref);
+        if (void 0 === FC.priority) {
+          const CC = AF.getStreamPriority(cC, zC);
+          void 0 !== CC && (FC.priority = CC)
         }
-        UU.root?.registerStream(UU.ref)
+        CC.root?.registerStream(CC.ref)
       }
-      if (AU) {
-        const pU = fa(UU);
-        UU.isVisibilitySharedWithParent = EU.isFiltered && pU && !vU && (!DU || cU && XU[aU].tag !== BE)
+      if (nC) {
+        const FC = Sz(CC);
+        CC.isVisibilitySharedWithParent = IC.isFiltered && FC && !pC && (!vC || wC && cC[zC].tag !== EI)
       }
     }
 
-    function Ta(UU) {
-      const pU = UU.pendingFilterRefresh;
-      for (let aU = 0; aU < pU.length; aU++) {
-        const UU = pU[aU];
-        0 !== (UU.flags & ta) && Wa(UU)
+    function Uz(CC) {
+      const FC = CC.pendingFilterRefresh;
+      for (let zC = 0; zC < FC.length; zC++) {
+        const CC = FC[zC];
+        0 !== (CC.flags & Lz) && Pz(CC)
       }
-      pU.length = 0
+      FC.length = 0
     }
 
-    function fa(UU) {
-      return UU._isSchema || "string" !== typeof UU.refTarget[VU]
+    function Sz(CC) {
+      return CC._isSchema || "string" !== typeof CC.refTarget[tC]
     }
 
-    function Wa(UU) {
-      UU.flags &= ~ta;
-      const pU = UU.root;
-      if (void 0 === pU || void 0 === UU.parentRef) return;
-      const aU = fa(UU);
-      let EU = Pa(UU, UU.parentRef, UU._parentIndex, aU);
-      for (let XU = UU.extraParents; void 0 !== XU && EU !== Fa; XU = XU.next) EU |= Pa(UU, XU.ref, XU.index, aU);
-      if (0 === EU) return;
-      UU.isVisibilitySharedWithParent = 0 !== (EU & Ra);
-      const cU = 0 === (EU & la);
-      cU !== UU.isFiltered && (UU.isFiltered = cU, cU || UU.isFullStateOnly || (UU.forEachLiveWithCtx(UU, Ka), UU.has() && pU.enqueueChangeTree(UU), UU.unreliableRecorder?.has() && pU.enqueueUnreliable(UU)), UU.forEachChildWithCtx(UU, Ia))
+    function Pz(CC) {
+      CC.flags &= ~Lz;
+      const FC = CC.root;
+      if (void 0 === FC || void 0 === CC.parentRef) return;
+      const zC = Sz(CC);
+      let IC = Rz(CC, CC.parentRef, CC._parentIndex, zC);
+      for (let cC = CC.extraParents; void 0 !== cC && IC !== Hz; cC = cC.next) IC |= Rz(CC, cC.ref, cC.index, zC);
+      if (0 === IC) return;
+      CC.isVisibilitySharedWithParent = 0 !== (IC & az);
+      const wC = 0 === (IC & Vz);
+      wC !== CC.isFiltered && (CC.isFiltered = wC, wC || CC.isFullStateOnly || (CC.forEachLiveWithCtx(CC, Nz), CC.has() && FC.enqueueChangeTree(CC), CC.unreliableRecorder?.has() && FC.enqueueUnreliable(CC)), CC.forEachChildWithCtx(CC, Oz))
     }
-    const qa = 1,
-      la = 2,
-      Ra = 4,
-      Fa = qa | la | Ra;
+    const Wz = 1,
+      Vz = 2,
+      az = 4,
+      Hz = Wz | Vz | az;
 
-    function Pa(UU, pU, aU, EU) {
-      const cU = pU[KU];
-      if (cU.root !== UU.root || !Ma(UU, cU, aU)) return 0;
-      cU.flags & ta && Wa(cU);
-      let XU = qa;
-      if (cU._isSchema) {
-        void 0 !== cU.encDescriptor.tags[aU] || cU.isFieldStream(aU) || (cU.isFiltered ? EU && (XU |= Ra) : XU |= la)
-      } else if (cU.isFiltered) {
-        if (EU && !cU.isStreamCollection) {
-          const UU = cU.parent?.[KU];
-          (UU?._isSchema ? UU.encDescriptor.tags[cU.parentIndex] : void 0) !== BE && (XU |= Ra)
+    function Rz(CC, FC, zC, IC) {
+      const wC = FC[iC];
+      if (wC.root !== CC.root || !Mz(CC, wC, zC)) return 0;
+      wC.flags & Lz && Pz(wC);
+      let cC = Wz;
+      if (wC._isSchema) {
+        void 0 !== wC.encDescriptor.tags[zC] || wC.isFieldStream(zC) || (wC.isFiltered ? IC && (cC |= az) : cC |= Vz)
+      } else if (wC.isFiltered) {
+        if (IC && !wC.isStreamCollection) {
+          const CC = wC.parent?.[iC];
+          (CC?._isSchema ? CC.encDescriptor.tags[wC.parentIndex] : void 0) !== EI && (cC |= az)
         }
-      } else XU |= la;
-      return XU
+      } else cC |= Vz;
+      return cC
     }
-    const Ia = (UU, pU, aU) => {
-      Wa(pU)
+    const Oz = (CC, FC, zC) => {
+      Pz(FC)
     };
 
-    function Za(UU, pU, aU, EU) {
-      const cU = UU.subscribedViews;
-      if (void 0 === cU) return;
-      const XU = UU.isStreamCollection,
-        dU = XU ? UU.ref : void 0,
-        HU = XU ? void 0 : aU[KU];
-      for (let sU = 0, hU = cU.length; sU < hU; sU++) {
-        let UU = cU[sU];
-        for (; 0 !== UU;) {
-          const aU = UU & -UU;
-          UU ^= aU;
-          const hU = 32 * sU + (31 - Math.clz32(aU)),
-            DU = EU.activeViews.get(hU),
-            vU = DU?.deref();
-          void 0 !== vU ? XU ? Bp(dU, hU, pU) : void 0 !== HU && vU.markVisible(HU) : cU[sU] &= ~aU
+    function bz(CC, FC, zC, IC) {
+      const wC = CC.subscribedViews;
+      if (void 0 === wC) return;
+      const cC = CC.isStreamCollection,
+        gC = cC ? CC.ref : void 0,
+        yC = cC ? void 0 : zC[iC];
+      for (let kC = 0, GC = wC.length; kC < GC; kC++) {
+        let CC = wC[kC];
+        for (; 0 !== CC;) {
+          const zC = CC & -CC;
+          CC ^= zC;
+          const GC = 32 * kC + (31 - Math.clz32(zC)),
+            vC = IC.activeViews.get(GC),
+            pC = vC?.deref();
+          void 0 !== pC ? cC ? QF(gC, GC, FC) : void 0 !== yC && pC.markVisible(yC) : wC[kC] &= ~zC
         }
       }
     }
 
-    function xa(UU, pU) {
-      UU.root = pU;
-      const aU = pU.add(UU);
-      Ca(UU, UU.parent, UU.parentIndex), aU && ua(UU, pU, Ya)
+    function xz(CC, FC) {
+      CC.root = FC;
+      const zC = FC.add(CC);
+      Jz(CC, CC.parent, CC.parentIndex), zC && Qz(CC, FC, Dz)
     }
 
-    function za(UU, pU, aU, EU) {
-      if (UU.addParent(pU, EU), !aU) return;
-      const cU = aU.add(UU);
-      aU !== UU.root && (UU.root = aU, Ca(UU, pU, EU));
-      const XU = pU?.[KU];
-      if (void 0 !== XU && void 0 !== XU.subscribedViews && void 0 !== pU[VU] && Za(XU, EU, UU.ref, aU), cU) {
-        let pU = Na[La];
-        void 0 === pU && (pU = {
+    function Zz(CC, FC, zC, IC) {
+      if (CC.addParent(FC, IC), !zC) return;
+      const wC = zC.add(CC);
+      zC !== CC.root && (CC.root = zC, Jz(CC, FC, IC));
+      const cC = FC?.[iC];
+      if (void 0 !== cC && void 0 !== cC.subscribedViews && void 0 !== FC[tC] && bz(cC, IC, CC.ref, zC), wC) {
+        let FC = uz[qz];
+        void 0 === FC && (FC = {
           parentRef: void 0,
           root: void 0
-        }, Na[La] = pU), pU.parentRef = UU.ref, pU.root = aU, La++, ua(UU, pU, Ga), La--
+        }, uz[qz] = FC), FC.parentRef = CC.ref, FC.root = zC, qz++, Qz(CC, FC, dz), qz--
       }
     }
 
-    function Ba(UU, pU, aU) {
-      UU(pU, aU)
+    function Ez(CC, FC, zC) {
+      CC(FC, zC)
     }
 
-    function ua(UU, pU, aU) {
-      const EU = UU.refTarget;
-      if (EU[VU]) {
-        if ("string" !== typeof EU[VU]) {
-          const UU = EU.items;
-          if (void 0 !== UU)
-            for (let EU = 0, cU = UU.length; EU < cU; EU++) {
-              const cU = UU[EU];
-              cU && aU(pU, cU[KU], EU)
+    function Qz(CC, FC, zC) {
+      const IC = CC.refTarget;
+      if (IC[tC]) {
+        if ("string" !== typeof IC[tC]) {
+          const CC = IC.items;
+          if (void 0 !== CC)
+            for (let IC = 0, wC = CC.length; IC < wC; IC++) {
+              const wC = CC[IC];
+              wC && zC(FC, wC[iC], IC)
             } else {
-              const UU = EU.$items,
-                cU = EU._collectionIndexes;
-              for (const EU of UU.keys()) {
-                const XU = UU.get(EU);
-                XU && aU(pU, XU[KU], cU?.[EU] ?? EU)
+              const CC = IC.$items,
+                wC = IC._collectionIndexes;
+              for (const IC of CC.keys()) {
+                const cC = CC.get(IC);
+                cC && zC(FC, cC[iC], wC?.[IC] ?? IC)
               }
             }
         }
       } else {
-        const cU = UU.metadata,
-          XU = cU?.[PU];
-        if (!XU) return;
-        const dU = UU.encDescriptor.names;
-        for (let UU = 0, HU = XU.length; UU < HU; UU++) {
-          const cU = XU[UU],
-            HU = EU[dU[cU]];
-          HU && aU(pU, HU[KU], cU)
+        const wC = CC.metadata,
+          cC = wC?.[OC];
+        if (!cC) return;
+        const gC = CC.encDescriptor.names;
+        for (let CC = 0, yC = cC.length; CC < yC; CC++) {
+          const wC = cC[CC],
+            yC = IC[gC[wC]];
+          yC && zC(FC, yC[iC], wC)
         }
       }
     }
 
-    function Ya(UU, pU, aU) {
-      pU.root !== UU ? pU.setRoot(UU) : UU.add(pU)
+    function Dz(CC, FC, zC) {
+      FC.root !== CC ? FC.setRoot(CC) : CC.add(FC)
     }
-    const Na = [];
-    let La = 0;
+    const uz = [];
+    let qz = 0;
 
-    function Ga(UU, pU, aU) {
-      if (pU.root === UU.root) return UU.root.add(pU), void UU.root.moveNextToParent(pU);
-      pU.setParent(UU.parentRef, UU.root, aU)
+    function dz(CC, FC, zC) {
+      if (FC.root === CC.root) return CC.root.add(FC), void CC.root.moveNextToParent(FC);
+      FC.setParent(CC.parentRef, CC.root, zC)
     }
 
-    function Sa(UU, pU, aU) {
-      const EU = (3 & aU) << 3;
-      return aU < 4 ? UU >>> EU & 255 : pU >>> EU & 255
+    function hz(CC, FC, zC) {
+      const IC = (3 & zC) << 3;
+      return zC < 4 ? CC >>> IC & 255 : FC >>> IC & 255
     }
-    const ia = (UU, pU, aU) => UU(pU, aU);
-    const ja = 16,
-      ea = 32,
-      Qa = 128,
-      ta = 256,
-      Ja = ja | ea;
-    class ya {
+    const Tz = (CC, FC, zC) => CC(FC, zC);
+    const Bz = 16,
+      Xz = 32,
+      mz = 128,
+      Lz = 256,
+      lz = Bz | Xz;
+    class ez {
       ref;
       refTarget;
       get isArray() {
@@ -3425,183 +3425,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(UU) {
-        this.flags = UU ? 1 | this.flags : -2 & this.flags
+      set isFiltered(CC) {
+        this.flags = CC ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(UU) {
-        this.flags = UU ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(CC) {
+        this.flags = CC ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(UU) {
-        this.flags = UU ? 4 | this.flags : -5 & this.flags
+      set isNew(CC) {
+        this.flags = CC ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(UU) {
-        this.flags = UU ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(CC) {
+        this.flags = CC ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & ja)
+        return 0 !== (this.flags & Bz)
       }
-      set isPatchOnly(UU) {
-        this.flags = UU ? this.flags | ja : this.flags & ~ja
+      set isPatchOnly(CC) {
+        this.flags = CC ? this.flags | Bz : this.flags & ~Bz
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & ea)
+        return 0 !== (this.flags & Xz)
       }
-      set isFullStateOnly(UU) {
-        this.flags = UU ? this.flags | ea : this.flags & ~ea
+      set isFullStateOnly(CC) {
+        this.flags = CC ? this.flags | Xz : this.flags & ~Xz
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(UU) {
-        this.flags = UU ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(CC) {
+        this.flags = CC ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & Qa)
+        return 0 !== (this.flags & mz)
       }
-      set needsRestage(UU) {
-        this.flags = UU ? this.flags | Qa : -129 & this.flags
+      set needsRestage(CC) {
+        this.flags = CC ? this.flags | mz : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new pa(this.metadata?.[FU] ?? 0) : new aa), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new Cz(this.metadata?.[RC] ?? 0) : new Fz), this.unreliableRecorder
       }
-      isFieldUnreliable(UU) {
-        const pU = this.encDescriptor;
-        return !!pU.hasAnyUnreliable && (UU < 32 ? 0 !== (pU.unreliableBitmask & 1 << UU) : Op.hasUnreliableAtIndex(this.metadata, UU))
+      isFieldUnreliable(CC) {
+        const FC = this.encDescriptor;
+        return !!FC.hasAnyUnreliable && (CC < 32 ? 0 !== (FC.unreliableBitmask & 1 << CC) : AF.hasUnreliableAtIndex(this.metadata, CC))
       }
-      isFieldFullStateOnly(UU) {
+      isFieldFullStateOnly(CC) {
         if (this.isFullStateOnly) return !0;
-        const pU = this.encDescriptor;
-        return !!pU.hasAnyFullStateOnly && (UU < 32 ? 0 !== (pU.fullStateOnlyBitmask & 1 << UU) : Op.hasFullStateOnlyAtIndex(this.metadata, UU))
+        const FC = this.encDescriptor;
+        return !!FC.hasAnyFullStateOnly && (CC < 32 ? 0 !== (FC.fullStateOnlyBitmask & 1 << CC) : AF.hasFullStateOnlyAtIndex(this.metadata, CC))
       }
-      isFieldStream(UU) {
-        const pU = this.encDescriptor;
-        return !!pU.hasAnyStream && (UU < 32 ? 0 !== (pU.streamBitmask & 1 << UU) : Op.hasStreamAtIndex(this.metadata, UU))
+      isFieldStream(CC) {
+        const FC = this.encDescriptor;
+        return !!FC.hasAnyStream && (CC < 32 ? 0 !== (FC.streamBitmask & 1 << CC) : AF.hasStreamAtIndex(this.metadata, CC))
       }
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
-        this.ref = UU, this.refTarget = pU;
-        const aU = da(UU);
-        this.encDescriptor = aU, this.metadata = aU.metadata;
-        const EU = aU.isSchema;
-        if (this._isSchema = EU, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, EU) {
-          const UU = this.metadata?.[FU] ?? 0;
-          UU > 7 && (this.ops = new Uint8Array(UU + 1))
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
+        this.ref = CC, this.refTarget = FC;
+        const zC = cz(CC);
+        this.encDescriptor = zC, this.metadata = zC.metadata;
+        const IC = zC.isSchema;
+        if (this._isSchema = IC, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, IC) {
+          const CC = this.metadata?.[RC] ?? 0;
+          CC > 7 && (this.ops = new Uint8Array(CC + 1))
         } else this.collDirty = new Map
       }
-      _opAt(UU) {
-        const pU = this.ops;
-        if (void 0 !== pU) return pU[UU];
-        const aU = (3 & UU) << 3;
-        return UU < 4 ? this.opsLow >>> aU & 255 : this.opsHigh >>> aU & 255
+      _opAt(CC) {
+        const FC = this.ops;
+        if (void 0 !== FC) return FC[CC];
+        const zC = (3 & CC) << 3;
+        return CC < 4 ? this.opsLow >>> zC & 255 : this.opsHigh >>> zC & 255
       }
-      _opPut(UU, pU) {
-        const aU = this.ops;
-        if (void 0 !== aU) return void(aU[UU] = pU);
-        const EU = (3 & UU) << 3,
-          cU = ~(255 << EU);
-        UU < 4 ? this.opsLow = this.opsLow & cU | pU << EU : this.opsHigh = this.opsHigh & cU | pU << EU
+      _opPut(CC, FC) {
+        const zC = this.ops;
+        if (void 0 !== zC) return void(zC[CC] = FC);
+        const IC = (3 & CC) << 3,
+          wC = ~(255 << IC);
+        CC < 4 ? this.opsLow = this.opsLow & wC | FC << IC : this.opsHigh = this.opsHigh & wC | FC << IC
       }
-      _markDirty(UU) {
-        UU < 32 ? this.dirtyLow |= 1 << UU : this.dirtyHigh |= 1 << UU - 32
+      _markDirty(CC) {
+        CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
       }
-      record(UU, pU) {
+      record(CC, FC) {
         if (this._isSchema) {
-          const aU = this._opAt(UU);
-          0 === aU ? this._opPut(UU, pU) : (aU === cU.DELETE || aU === cU.ADD && pU === cU.DELETE_AND_ADD) && this._opPut(UU, cU.DELETE_AND_ADD), this._markDirty(UU)
+          const zC = this._opAt(CC);
+          0 === zC ? this._opPut(CC, FC) : (zC === wC.DELETE || zC === wC.ADD && FC === wC.DELETE_AND_ADD) && this._opPut(CC, wC.DELETE_AND_ADD), this._markDirty(CC)
         } else {
-          const aU = this.collDirty,
-            EU = aU.get(UU);
-          let XU;
-          XU = void 0 === EU ? pU : EU === cU.DELETE || EU === cU.ADD && pU === cU.DELETE_AND_ADD ? cU.DELETE_AND_ADD : EU, aU.set(UU, XU)
+          const zC = this.collDirty,
+            IC = zC.get(CC);
+          let cC;
+          cC = void 0 === IC ? FC : IC === wC.DELETE || IC === wC.ADD && FC === wC.DELETE_AND_ADD ? wC.DELETE_AND_ADD : IC, zC.set(CC, cC)
         }
       }
-      recordDelete(UU, pU) {
-        this._isSchema ? (this._opPut(UU, pU), this._markDirty(UU)) : this.collDirty.set(UU, pU)
+      recordDelete(CC, FC) {
+        this._isSchema ? (this._opPut(CC, FC), this._markDirty(CC)) : this.collDirty.set(CC, FC)
       }
-      recordRaw(UU, pU) {
-        this._isSchema ? (this._opPut(UU, pU), this._markDirty(UU)) : this.collDirty.set(UU, pU)
+      recordRaw(CC, FC) {
+        this._isSchema ? (this._opPut(CC, FC), this._markDirty(CC)) : this.collDirty.set(CC, FC)
       }
-      recordPure(UU) {
+      recordPure(CC) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, UU])
+        (this.collPureOps ??= []).push([this.collDirty.size, CC])
       }
-      operationAt(UU) {
+      operationAt(CC) {
         if (this._isSchema) {
-          const pU = this._opAt(UU);
-          return 0 === pU ? void 0 : pU
+          const FC = this._opAt(CC);
+          return 0 === FC ? void 0 : FC
         }
-        return this.collDirty.get(UU)
+        return this.collDirty.get(CC)
       }
-      setOperationAt(UU, pU) {
-        if (this._isSchema) this._opPut(UU, pU);
+      setOperationAt(CC, FC) {
+        if (this._isSchema) this._opPut(CC, FC);
         else {
-          const aU = this.collDirty;
-          aU.has(UU) && aU.set(UU, pU)
+          const zC = this.collDirty;
+          zC.has(CC) && zC.set(CC, FC)
         }
       }
-      forEach(UU) {
-        this.forEachWithCtx(UU, ia)
+      forEach(CC) {
+        this.forEachWithCtx(CC, Tz)
       }
-      forEachWithCtx(UU, pU) {
+      forEachWithCtx(CC, FC) {
         if (this._isSchema) {
-          let aU = this.dirtyLow,
-            EU = this.dirtyHigh;
-          const cU = this.ops;
-          if (void 0 !== cU) {
-            for (; 0 !== aU;) {
-              const EU = aU & -aU,
-                XU = 31 - Math.clz32(EU);
-              aU ^= EU, pU(UU, XU, cU[XU])
+          let zC = this.dirtyLow,
+            IC = this.dirtyHigh;
+          const wC = this.ops;
+          if (void 0 !== wC) {
+            for (; 0 !== zC;) {
+              const IC = zC & -zC,
+                cC = 31 - Math.clz32(IC);
+              zC ^= IC, FC(CC, cC, wC[cC])
             }
-            for (; 0 !== EU;) {
-              const aU = EU & -EU,
-                XU = 31 - Math.clz32(aU) + 32;
-              EU ^= aU, pU(UU, XU, cU[XU])
+            for (; 0 !== IC;) {
+              const zC = IC & -IC,
+                cC = 31 - Math.clz32(zC) + 32;
+              IC ^= zC, FC(CC, cC, wC[cC])
             }
           } else {
-            const EU = this.opsLow,
-              cU = this.opsHigh;
-            for (; 0 !== aU;) {
-              const XU = aU & -aU,
-                dU = 31 - Math.clz32(XU);
-              aU ^= XU, pU(UU, dU, Sa(EU, cU, dU))
+            const IC = this.opsLow,
+              wC = this.opsHigh;
+            for (; 0 !== zC;) {
+              const cC = zC & -zC,
+                gC = 31 - Math.clz32(cC);
+              zC ^= cC, FC(CC, gC, hz(IC, wC, gC))
             }
           }
           return
         }
-        const aU = this.collDirty,
-          EU = this.collPureOps;
-        if (void 0 !== EU && EU.length > 0) {
-          let cU = 0,
-            XU = 0;
-          for (const [dU, HU] of aU) {
-            for (; cU < EU.length && EU[cU][0] <= XU;) {
-              const aU = EU[cU++][1];
-              pU(UU, -aU, aU)
+        const zC = this.collDirty,
+          IC = this.collPureOps;
+        if (void 0 !== IC && IC.length > 0) {
+          let wC = 0,
+            cC = 0;
+          for (const [gC, yC] of zC) {
+            for (; wC < IC.length && IC[wC][0] <= cC;) {
+              const zC = IC[wC++][1];
+              FC(CC, -zC, zC)
             }
-            pU(UU, dU, HU), XU++
+            FC(CC, gC, yC), cC++
           }
-          for (; cU < EU.length;) {
-            const aU = EU[cU++][1];
-            pU(UU, -aU, aU)
+          for (; wC < IC.length;) {
+            const zC = IC[wC++][1];
+            FC(CC, -zC, zC)
           }
         } else
-          for (const [cU, XU] of aU) pU(UU, cU, XU)
+          for (const [wC, cC] of zC) FC(CC, wC, cC)
       }
       size() {
-        return this._isSchema ? Ea(this.dirtyLow) + Ea(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? zz(this.dirtyLow) + zz(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3614,77 +3614,77 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(UU, pU) {
+      insertAt(CC, FC) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const aU = this.collDirty,
-          EU = new Map,
-          XU = !this.paused && !this.isFullStateOnly;
-        if (UU > 0)
-          for (const [cU, dU] of aU) cU < UU && EU.set(cU, dU);
-        if (XU)
-          for (let dU = 0; dU < pU; dU++) EU.set(UU + dU, cU.ADD);
-        for (const [cU, dU] of aU) cU >= UU && EU.set(cU + pU, dU);
-        this.collDirty = EU, XU && this.root?.enqueueChangeTree(this)
+        const zC = this.collDirty,
+          IC = new Map,
+          cC = !this.paused && !this.isFullStateOnly;
+        if (CC > 0)
+          for (const [wC, gC] of zC) wC < CC && IC.set(wC, gC);
+        if (cC)
+          for (let gC = 0; gC < FC; gC++) IC.set(CC + gC, wC.ADD);
+        for (const [wC, gC] of zC) wC >= CC && IC.set(wC + FC, gC);
+        this.collDirty = IC, cC && this.root?.enqueueChangeTree(this)
       }
-      removeAt(UU, pU) {
+      removeAt(CC, FC) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const aU = this.collDirty,
-          EU = UU + pU;
-        let cU = !1;
-        for (const dU of aU.keys())
-          if (dU >= EU) {
-            cU = !0;
+        const zC = this.collDirty,
+          IC = CC + FC;
+        let wC = !1;
+        for (const gC of zC.keys())
+          if (gC >= IC) {
+            wC = !0;
             break
-          } if (!cU) {
-          for (let pU = UU; pU < EU; pU++) aU.delete(pU);
+          } if (!wC) {
+          for (let FC = CC; FC < IC; FC++) zC.delete(FC);
           return
         }
-        const XU = new Map;
-        for (const [dU, HU] of aU) dU < UU ? XU.set(dU, HU) : dU >= EU && XU.set(dU - pU, HU);
-        this.collDirty = XU
+        const cC = new Map;
+        for (const [gC, yC] of zC) gC < CC ? cC.set(gC, yC) : gC >= IC && cC.set(gC - FC, yC);
+        this.collDirty = cC
       }
-      unshift(UU) {
-        this.insertAt(0, UU)
+      unshift(CC) {
+        this.insertAt(0, CC)
       }
-      setRoot(UU) {
-        xa(this, UU)
+      setRoot(CC) {
+        xz(this, CC)
       }
-      setParent(UU, pU, aU) {
-        za(this, UU, pU, aU)
+      setParent(CC, FC, zC) {
+        Zz(this, CC, FC, zC)
       }
-      forEachChild(UU) {
-        ua(this, UU, Ba)
+      forEachChild(CC) {
+        Qz(this, CC, Ez)
       }
-      forEachChildWithCtx(UU, pU) {
-        ua(this, UU, pU)
+      forEachChildWithCtx(CC, FC) {
+        Qz(this, CC, FC)
       }
-      forEachLive(UU) {
-        ba(this, UU, Va)
+      forEachLive(CC) {
+        tz(this, CC, iz)
       }
-      forEachLiveWithCtx(UU, pU) {
-        ba(this, UU, pU)
+      forEachLiveWithCtx(CC, FC) {
+        tz(this, CC, FC)
       }
-      operation(UU) {
-        this.paused || this.isFullStateOnly || (this.recordPure(UU), this.root?.enqueueChangeTree(this))
+      operation(CC) {
+        this.paused || this.isFullStateOnly || (this.recordPure(CC), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(UU, pU, aU) {
-        if (!this.paused && !this.isFieldFullStateOnly(UU)) {
-          if (this.isFieldUnreliable(UU) && !this.isNew) {
-            const EU = this.ensureUnreliableRecorder();
-            return aU ? EU.recordRaw(UU, pU) : EU.record(UU, pU), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(CC, FC, zC) {
+        if (!this.paused && !this.isFieldFullStateOnly(CC)) {
+          if (this.isFieldUnreliable(CC) && !this.isNew) {
+            const IC = this.ensureUnreliableRecorder();
+            return zC ? IC.recordRaw(CC, FC) : IC.record(CC, FC), void this.root?.enqueueUnreliable(this)
           }
-          aU ? this.recordRaw(UU, pU) : this.record(UU, pU), this.root?.enqueueChangeTree(this)
+          zC ? this.recordRaw(CC, FC) : this.record(CC, FC), this.root?.enqueueChangeTree(this)
         }
       }
-      change(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cU.ADD;
-        this._routeAndRecord(UU, pU, !1)
+      change(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wC.ADD;
+        this._routeAndRecord(CC, FC, !1)
       }
-      indexedOperation(UU, pU) {
-        this._routeAndRecord(UU, pU, !0)
+      indexedOperation(CC, FC) {
+        this._routeAndRecord(CC, FC, !0)
       }
-      getChange(UU) {
-        return this.operationAt(UU)
+      getChange(CC) {
+        return this.operationAt(CC)
       }
       pause() {
         this.paused = !0
@@ -3692,60 +3692,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(UU) {
-        const pU = this.paused;
+      untracked(CC) {
+        const FC = this.paused;
         this.paused = !0;
         try {
-          return UU()
+          return CC()
         } finally {
-          this.paused = pU
+          this.paused = FC
         }
       }
-      markDirty(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cU.ADD;
-        const aU = this.paused;
+      markDirty(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wC.ADD;
+        const zC = this.paused;
         this.paused = !1;
         try {
-          this.change(UU, pU)
+          this.change(CC, FC)
         } finally {
-          this.paused = aU
+          this.paused = zC
         }
       }
-      getValue(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[AU](UU, pU)
+      getValue(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[nC](CC, FC)
       }
-      delete(UU, pU) {
-        if (void 0 === UU) {
+      delete(CC, FC) {
+        if (void 0 === CC) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${UU}'`)
-          } catch (Zc) {
-            console.warn(Zc)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${CC}'`)
+          } catch (xw) {
+            console.warn(xw)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(UU)) return this.getValue(UU);
-        const aU = this.isFieldUnreliable(UU) && !this.isNew;
-        aU ? this.ensureUnreliableRecorder().recordDelete(UU, pU ?? cU.DELETE) : this.recordDelete(UU, pU ?? cU.DELETE);
-        const EU = this.getValue(UU);
-        return EU && EU[KU] && this.root?.remove(EU[KU]), aU ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), EU
+        if (this.paused || this.isFieldFullStateOnly(CC)) return this.getValue(CC);
+        const zC = this.isFieldUnreliable(CC) && !this.isNew;
+        zC ? this.ensureUnreliableRecorder().recordDelete(CC, FC ?? wC.DELETE) : this.recordDelete(CC, FC ?? wC.DELETE);
+        const IC = this.getValue(CC);
+        return IC && IC[iC] && this.root?.remove(IC[iC]), zC ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), IC
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[CU]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[fC]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[CU]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[fC]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[CU]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[fC]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const UU = UU => {
-          if (UU < 0) return;
-          const pU = this.getValue(UU);
-          pU && pU[KU] && pU[KU].discardAll()
+        const CC = CC => {
+          if (CC < 0) return;
+          const FC = this.getValue(CC);
+          FC && FC[iC] && FC[iC].discardAll()
         };
-        this.forEach(UU), this.unreliableRecorder?.forEach(UU), this.discard()
+        this.forEach(CC), this.unreliableRecorder?.forEach(CC), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3756,37 +3756,37 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(UU, pU) {
-        Ha(this, UU, pU)
+      addParent(CC, FC) {
+        gz(this, CC, FC)
       }
-      setParentIndex(UU, pU) {
-        sa(this, UU, pU)
+      setParentIndex(CC, FC) {
+        yz(this, CC, FC)
       }
       removeParent() {
-        return ha(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
+        return kz(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(UU) {
-        return Da(this, UU)
+      findParent(CC) {
+        return Gz(this, CC)
       }
-      hasParent(UU) {
-        return va(this, UU)
+      hasParent(CC) {
+        return vz(this, CC)
       }
-      indexInParent(UU) {
-        return Aa(this, UU)
+      indexInParent(CC) {
+        return pz(this, CC)
       }
       getAllParents() {
-        return na(this)
+        return nz(this)
       }
     }
-    class ka {
+    class sz {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(UU) {
-        this.ref = UU
+      constructor(CC) {
+        this.ref = CC
       }
       change() {}
       delete() {}
@@ -3805,610 +3805,610 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(UU) {
-        return UU()
+      untracked(CC) {
+        return CC()
       }
       markDirty() {}
-      forEachChild(UU) {
-        const pU = this.ref;
-        if (pU[VU]) {
-          if ("string" !== typeof pU[VU])
-            for (const [aU, EU] of pU.entries()) EU && UU(EU[KU], pU._collectionIndexes?.[aU] ?? aU);
+      forEachChild(CC) {
+        const FC = this.ref;
+        if (FC[tC]) {
+          if ("string" !== typeof FC[tC])
+            for (const [zC, IC] of FC.entries()) IC && CC(IC[iC], FC._collectionIndexes?.[zC] ?? zC);
           return
         }
-        const aU = pU.constructor,
-          EU = aU?.[Symbol.metadata];
-        if (!EU) return;
-        const cU = EU[PU] ?? [];
-        for (let XU = 0; XU < cU.length; XU++) {
-          const aU = cU[XU],
-            dU = pU[EU[aU].name];
-          dU && UU(dU[KU], aU)
+        const zC = FC.constructor,
+          IC = zC?.[Symbol.metadata];
+        if (!IC) return;
+        const wC = IC[OC] ?? [];
+        for (let cC = 0; cC < wC.length; cC++) {
+          const zC = wC[cC],
+            gC = FC[IC[zC].name];
+          gC && CC(gC[iC], zC)
         }
       }
-      forEachChildWithCtx(UU, pU) {
-        this.forEachChild(((aU, EU) => pU(UU, aU, EU)))
+      forEachChildWithCtx(CC, FC) {
+        this.forEachChild(((zC, IC) => FC(CC, zC, IC)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function oa(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU;
-      var aU;
-      Object.defineProperty(UU, KU, {
-        value: (aU = pU, new ka(aU)),
+    function jz(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
+      var zC;
+      Object.defineProperty(CC, iC, {
+        value: (zC = FC, new sz(zC)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function ga(UU, pU, aU, EU, XU, dU, sU) {
-      void 0 !== sU ? sU(pU, EU, dU) : "string" === typeof aU ? pp[aU]?.(pU, EU, dU) : null != aU[Symbol.metadata] ? (pp.number(pU, EU[HU], dU), (XU & cU.ADD) === cU.ADD && UU.tryEncodeTypeId(pU, aU, EU.constructor, dU)) : pp.number(pU, EU[HU], dU)
+    function Kz(CC, FC, zC, IC, cC, gC, kC) {
+      void 0 !== kC ? kC(FC, IC, gC) : "string" === typeof zC ? FF[zC]?.(FC, IC, gC) : null != zC[Symbol.metadata] ? (FF.number(FC, IC[yC], gC), (cC & wC.ADD) === wC.ADD && CC.tryEncodeTypeId(FC, zC, IC.constructor, gC)) : FF.number(FC, IC[yC], gC)
     }
-    const ma = function(UU, pU, aU, EU, XU, dU, HU, sU) {
-        if (pU[dU.offset++] = 255 & (EU | XU), XU === cU.DELETE) return;
-        const hU = aU.encDescriptor,
-          DU = aU.ref,
-          vU = DU[fU][EU] ?? DU[hU.names[EU]];
-        ga(UU, pU, hU.types[EU], vU, XU, dU, hU.encoders[EU])
+    const Yz = function(CC, FC, zC, IC, cC, gC, yC, kC) {
+        if (FC[gC.offset++] = 255 & (IC | cC), cC === wC.DELETE) return;
+        const GC = zC.encDescriptor,
+          vC = zC.ref,
+          pC = vC[PC][IC] ?? vC[GC.names[IC]];
+        Kz(CC, FC, GC.types[IC], pC, cC, gC, GC.encoders[IC])
       },
-      wa = function(UU, pU, aU, EU, XU, dU) {
-        if (pU[dU.offset++] = 255 & XU, pp.number(pU, EU, dU), XU === cU.DELETE) return;
-        const HU = aU.ref;
-        if ((XU & cU.ADD) === cU.ADD) {
-          const UU = HU.$indexes.get(EU);
-          pp.string(pU, UU, dU)
+      rz = function(CC, FC, zC, IC, cC, gC) {
+        if (FC[gC.offset++] = 255 & cC, FF.number(FC, IC, gC), cC === wC.DELETE) return;
+        const yC = zC.ref;
+        if ((cC & wC.ADD) === wC.ADD) {
+          const CC = yC.$indexes.get(IC);
+          FF.string(FC, CC, gC)
         }
-        ga(UU, pU, HU[VU], HU[AU](EU), XU, dU)
+        Kz(CC, FC, yC[tC], yC[nC](IC), cC, gC)
       },
-      Oa = function(UU, pU, aU, EU, XU, dU) {
-        if (pU[dU.offset++] = 255 & XU, pp.number(pU, EU, dU), XU === cU.DELETE) return;
-        const HU = aU.ref;
-        ga(UU, pU, HU[VU], HU[AU](EU), XU, dU)
+      Az = function(CC, FC, zC, IC, cC, gC) {
+        if (FC[gC.offset++] = 255 & cC, FF.number(FC, IC, gC), cC === wC.DELETE) return;
+        const yC = zC.ref;
+        Kz(CC, FC, yC[tC], yC[nC](IC), cC, gC)
       },
-      UE = function(UU, pU, aU, EU, XU, dU) {
-        const HU = aU.ref;
-        (XU & cU.ADD) === cU.ADD && "function" === typeof HU.set ? wa(UU, pU, aU, EU, XU, dU) : Oa(UU, pU, aU, EU, XU, dU)
+      oz = function(CC, FC, zC, IC, cC, gC) {
+        const yC = zC.ref;
+        (cC & wC.ADD) === wC.ADD && "function" === typeof yC.set ? rz(CC, FC, zC, IC, cC, gC) : Az(CC, FC, zC, IC, cC, gC)
       },
-      pE = function(UU, pU, aU, EU, XU, dU, sU, hU) {
-        const DU = aU.refTarget,
-          vU = DU[VU],
-          nU = "string" !== typeof vU;
-        let MU;
-        if (hU && aU.isFiltered && nU) {
-          const UU = DU.tmpItems[EU];
-          if (!UU) return;
-          if (MU = UU[HU], XU === cU.DELETE) XU = cU.DELETE_BY_REFID;
-          else if ((XU & cU.ADD) === cU.ADD) XU = cU.ADD_BY_REFID;
-          else if ((XU & cU.MOVE) === cU.MOVE) return
-        } else if (XU === cU.DELETE && nU) {
-          const UU = DU.tmpItems[EU];
-          if (!UU) return;
-          MU = UU[HU], XU = cU.DELETE_BY_REFID
-        } else MU = EU;
-        if (pU[dU.offset++] = 255 & XU, pp.number(pU, MU, dU), XU === cU.DELETE || XU === cU.DELETE_BY_REFID) return;
-        ga(UU, pU, vU, DU[AU](EU, sU), XU, dU)
+      CI = function(CC, FC, zC, IC, cC, gC, kC, GC) {
+        const vC = zC.refTarget,
+          pC = vC[tC],
+          MC = "string" !== typeof pC;
+        let NC;
+        if (GC && zC.isFiltered && MC) {
+          const CC = vC.tmpItems[IC];
+          if (!CC) return;
+          if (NC = CC[yC], cC === wC.DELETE) cC = wC.DELETE_BY_REFID;
+          else if ((cC & wC.ADD) === wC.ADD) cC = wC.ADD_BY_REFID;
+          else if ((cC & wC.MOVE) === wC.MOVE) return
+        } else if (cC === wC.DELETE && MC) {
+          const CC = vC.tmpItems[IC];
+          if (!CC) return;
+          NC = CC[yC], cC = wC.DELETE_BY_REFID
+        } else NC = IC;
+        if (FC[gC.offset++] = 255 & cC, FF.number(FC, NC, gC), cC === wC.DELETE || cC === wC.DELETE_BY_REFID) return;
+        Kz(CC, FC, pC, vC[nC](IC, kC), cC, gC)
       };
 
-    function aE(UU, pU, aU, EU, XU, dU, sU) {
-      const hU = UU.resyncVisited;
-      let DU = hU.get(UU.currentRefId);
-      if (void 0 === DU && hU.set(UU.currentRefId, DU = new Set), DU.add(EU), void 0 !== XU && aU === cU.ADD && XU !== dU) {
-        const aU = XU[HU];
-        void 0 !== aU && (UU.root.removeRef(aU), sU?.push({
-          ref: pU,
-          refId: UU.currentRefId,
-          op: cU.DELETE,
-          dynamicIndex: EU,
+    function FI(CC, FC, zC, IC, cC, gC, kC) {
+      const GC = CC.resyncVisited;
+      let vC = GC.get(CC.currentRefId);
+      if (void 0 === vC && GC.set(CC.currentRefId, vC = new Set), vC.add(IC), void 0 !== cC && zC === wC.ADD && cC !== gC) {
+        const zC = cC[yC];
+        void 0 !== zC && (CC.root.removeRef(zC), kC?.push({
+          ref: FC,
+          refId: CC.currentRefId,
+          op: wC.DELETE,
+          dynamicIndex: IC,
           value: void 0,
-          previousValue: XU
+          previousValue: cC
         }))
       }
     }
 
-    function EE(UU, pU) {
-      const aU = UU.resyncVisited;
-      aU.has(pU) || aU.set(pU, new Set)
+    function zI(CC, FC) {
+      const zC = CC.resyncVisited;
+      zC.has(FC) || zC.set(FC, new Set)
     }
 
-    function cE(UU, pU) {
-      UU.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : XE(UU, UU.state, new Set, pU)
+    function II(CC, FC) {
+      CC.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : wI(CC, CC.state, new Set, FC)
     }
 
-    function XE(UU, pU, aU, EU) {
-      const cU = pU[HU];
-      if (void 0 === cU || aU.has(cU)) return;
-      aU.add(cU);
-      const XU = pU.constructor[Symbol.metadata],
-        dU = XU?.[PU];
-      if (void 0 === dU) return;
-      const sU = XU[zU];
-      for (let HU = 0; HU < dU.length; HU++) {
-        const cU = dU[HU];
-        if (void 0 !== sU && sU.includes(cU)) continue;
-        const hU = XU[cU],
-          DU = pU[hU.name];
-        DU && (Uc.is(hU.type) ? XE(UU, DU, aU, EU) : dE(UU, DU, aU, EU))
+    function wI(CC, FC, zC, IC) {
+      const wC = FC[yC];
+      if (void 0 === wC || zC.has(wC)) return;
+      zC.add(wC);
+      const cC = FC.constructor[Symbol.metadata],
+        gC = cC?.[OC];
+      if (void 0 === gC) return;
+      const kC = cC[EC];
+      for (let yC = 0; yC < gC.length; yC++) {
+        const wC = gC[yC];
+        if (void 0 !== kC && kC.includes(wC)) continue;
+        const GC = cC[wC],
+          vC = FC[GC.name];
+        vC && (oI.is(GC.type) ? wI(CC, vC, zC, IC) : cI(CC, vC, zC, IC))
       }
     }
 
-    function dE(UU, pU, aU, EU) {
-      const XU = pU[bU] ?? pU,
-        dU = XU[HU];
-      if (void 0 === dU || aU.has(dU)) return;
-      aU.add(dU);
-      const sU = UU.resyncVisited.get(dU);
-      if (void 0 === sU) return;
-      const hU = UU.root;
-      XU[MU](sU, ((UU, aU) => {
-        EU?.push({
-          ref: pU,
-          refId: dU,
-          op: cU.DELETE,
-          dynamicIndex: aU,
+    function cI(CC, FC, zC, IC) {
+      const cC = FC[JC] ?? FC,
+        gC = cC[yC];
+      if (void 0 === gC || zC.has(gC)) return;
+      zC.add(gC);
+      const kC = CC.resyncVisited.get(gC);
+      if (void 0 === kC) return;
+      const GC = CC.root;
+      cC[NC](kC, ((CC, zC) => {
+        IC?.push({
+          ref: FC,
+          refId: gC,
+          op: wC.DELETE,
+          dynamicIndex: zC,
           value: void 0,
-          previousValue: UU
+          previousValue: CC
         });
-        const XU = UU?.[HU];
-        void 0 !== XU && hU.removeRef(XU)
-      }), (pU => {
-        Uc.isSchema(pU) && XE(UU, pU, aU, EU)
+        const cC = CC?.[yC];
+        void 0 !== cC && GC.removeRef(cC)
+      }), (FC => {
+        oI.isSchema(FC) && wI(CC, FC, zC, IC)
       }))
     }
-    const HE = 1,
-      sE = 2,
-      hE = 3,
-      DE = 4,
-      vE = 5;
+    const gI = 1,
+      yI = 2,
+      kI = 3,
+      GI = 4,
+      vI = 5;
 
-    function AE(UU, pU, aU, EU, XU, dU, sU, hU, DU) {
-      const vU = UU.root;
-      let AU;
-      if ((pU & cU.DELETE) === cU.DELETE) {
-        const UU = XU?.[HU];
-        void 0 !== UU && vU.removeRef(UU), pU !== cU.DELETE_AND_ADD && aU[nU](EU), AU = void 0
+    function pI(CC, FC, zC, IC, cC, gC, kC, GC, vC) {
+      const pC = CC.root;
+      let nC;
+      if ((FC & wC.DELETE) === wC.DELETE) {
+        const CC = cC?.[yC];
+        void 0 !== CC && pC.removeRef(CC), FC !== wC.DELETE_AND_ADD && zC[MC](IC), nC = void 0
       }
-      if (pU === cU.DELETE);
-      else if ("string" === typeof dU) AU = rp[dU](sU, hU);
-      else if (Sp(dU)) AU = Qp(dU.quantized, sU, hU);
-      else if (Uc.is(dU)) {
-        const aU = rp.number(sU, hU);
-        if (AU = vU.refs.get(aU), (pU & cU.ADD) === cU.ADD) {
-          const EU = UU.getInstanceType(sU, hU, dU);
-          AU || (AU = UU.createInstanceOfType(EU)), vU.addRef(aU, AU, AU !== XU || pU === cU.DELETE_AND_ADD && AU === XU)
+      if (FC === wC.DELETE);
+      else if ("string" === typeof gC) nC = UF[gC](kC, GC);
+      else if (hF(gC)) nC = mF(gC.quantized, kC, GC);
+      else if (oI.is(gC)) {
+        const zC = UF.number(kC, GC);
+        if (nC = pC.refs.get(zC), (FC & wC.ADD) === wC.ADD) {
+          const IC = CC.getInstanceType(kC, GC, gC);
+          nC || (nC = CC.createInstanceOfType(IC)), pC.addRef(zC, nC, nC !== cC || FC === wC.DELETE_AND_ADD && nC === cC)
         }
       } else {
-        const aU = (MU = Object.keys(dU)[0], Tp[MU]),
-          EU = rp.number(sU, hU);
-        null !== UU.resyncVisited && EE(UU, EU);
-        const nU = vU.refs.has(EU) ? XU || vU.refs.get(EU) : aU.constructor.initializeForDecoder();
-        if (AU = nU.clone(!0), AU[VU] = Object.values(dU)[0], XU) {
-          let UU = XU[HU];
-          if (void 0 !== UU && EU !== UU) {
-            (pU & cU.DELETE) !== cU.DELETE && vU.removeRef(UU);
-            const aU = XU.entries();
-            let EU;
+        const zC = (NC = Object.keys(gC)[0], SF[NC]),
+          IC = UF.number(kC, GC);
+        null !== CC.resyncVisited && zI(CC, IC);
+        const MC = pC.refs.has(IC) ? cC || pC.refs.get(IC) : zC.constructor.initializeForDecoder();
+        if (nC = MC.clone(!0), nC[tC] = Object.values(gC)[0], cC) {
+          let CC = cC[yC];
+          if (void 0 !== CC && IC !== CC) {
+            (FC & wC.DELETE) !== wC.DELETE && pC.removeRef(CC);
+            const zC = cC.entries();
+            let IC;
             for (;
-              (EU = aU.next()) && !EU.done;) {
-              const [pU, aU] = EU.value;
-              "object" === typeof aU && (UU = aU[HU]), DU?.push({
-                ref: XU,
-                refId: UU,
-                op: cU.DELETE,
-                field: pU,
+              (IC = zC.next()) && !IC.done;) {
+              const [FC, zC] = IC.value;
+              "object" === typeof zC && (CC = zC[yC]), vC?.push({
+                ref: cC,
+                refId: CC,
+                op: wC.DELETE,
+                field: FC,
                 value: void 0,
-                previousValue: aU
+                previousValue: zC
               })
             }
           }
         }
-        vU.addRef(EU, AU, nU !== XU || pU === cU.DELETE_AND_ADD && nU === XU)
+        pC.addRef(IC, nC, MC !== cC || FC === wC.DELETE_AND_ADD && MC === cC)
       }
-      var MU;
-      return AU
+      var NC;
+      return nC
     }
-    const nE = function(UU, pU, aU, EU, cU) {
-        const XU = pU[aU.offset++],
-          dU = EU.constructor[Symbol.metadata],
-          HU = XU >> 6 << 6,
-          sU = XU % (HU || 255),
-          hU = dU[sU];
-        if (void 0 === hU) return console.warn("@colyseus/schema: field not defined at", {
-          index: sU,
-          ref: EU.constructor.name,
-          metadata: dU
+    const nI = function(CC, FC, zC, IC, wC) {
+        const cC = FC[zC.offset++],
+          gC = IC.constructor[Symbol.metadata],
+          yC = cC >> 6 << 6,
+          kC = cC % (yC || 255),
+          GC = gC[kC];
+        if (void 0 === GC) return console.warn("@colyseus/schema: field not defined at", {
+          index: kC,
+          ref: IC.constructor.name,
+          metadata: gC
         }), -1;
-        const DU = !0 === hU.deprecated,
-          vU = DU ? void 0 : EU[AU](sU),
-          nU = AE(UU, HU, EU, sU, vU, hU.type, pU, aU, cU);
-        DU || (null !== nU && void 0 !== nU && (EU[hU.name] = nU), vU !== nU && cU?.push({
-          ref: EU,
-          refId: UU.currentRefId,
-          op: HU,
-          field: hU.name,
-          value: nU,
-          previousValue: vU
+        const vC = !0 === GC.deprecated,
+          pC = vC ? void 0 : IC[nC](kC),
+          MC = pI(CC, yC, IC, kC, pC, GC.type, FC, zC, wC);
+        vC || (null !== MC && void 0 !== MC && (IC[GC.name] = MC), pC !== MC && wC?.push({
+          ref: IC,
+          refId: CC.currentRefId,
+          op: yC,
+          field: GC.name,
+          value: MC,
+          previousValue: pC
         }))
       },
-      ME = function(UU, pU, aU, EU, XU) {
-        const dU = EU[bU] ?? EU,
-          HU = pU[aU.offset++];
-        if (HU === cU.CLEAR) return UU.removeChildRefs(dU, XU), void dU.clear();
-        const sU = rp.number(pU, aU),
-          hU = dU[VU],
-          DU = dU.constructor.COLLECTION_KIND;
-        let vU;
-        (HU & cU.ADD) === cU.ADD ? DU === HE ? (vU = rp.string(pU, aU), dU.setIndex(sU, vU)) : vU = sU : vU = dU.getIndex(sU);
-        const nU = dU[AU](sU),
-          MU = AE(UU, HU, EU, sU, nU, hU, pU, aU, XU);
-        if (null !== UU.resyncVisited && aE(UU, EU, HU, vU, nU, MU, XU), null !== MU && void 0 !== MU) switch (DU) {
-          case HE:
-            dU.$items.set(vU, MU);
+      MI = function(CC, FC, zC, IC, cC) {
+        const gC = IC[JC] ?? IC,
+          yC = FC[zC.offset++];
+        if (yC === wC.CLEAR) return CC.removeChildRefs(gC, cC), void gC.clear();
+        const kC = UF.number(FC, zC),
+          GC = gC[tC],
+          vC = gC.constructor.COLLECTION_KIND;
+        let pC;
+        (yC & wC.ADD) === wC.ADD ? vC === gI ? (pC = UF.string(FC, zC), gC.setIndex(kC, pC)) : pC = kC : pC = gC.getIndex(kC);
+        const MC = gC[nC](kC),
+          NC = pI(CC, yC, IC, kC, MC, GC, FC, zC, cC);
+        if (null !== CC.resyncVisited && FI(CC, IC, yC, pC, MC, NC, cC), null !== NC && void 0 !== NC) switch (vC) {
+          case gI:
+            gC.$items.set(pC, NC);
             break;
-          case sE:
-            dU.$setAt(sU, MU, null !== UU.resyncVisited && HU === cU.ADD ? cU.REPLACE : HU);
+          case yI:
+            gC.$setAt(kC, NC, null !== CC.resyncVisited && yC === wC.ADD ? wC.REPLACE : yC);
             break;
-          case hE:
-          case DE:
-          case vE:
-            dU.$items.has(sU) || (dU.$items.set(sU, MU), "number" === typeof dU.$refId && sU >= dU.$refId && (dU.$refId = sU + 1));
+          case kI:
+          case GI:
+          case vI:
+            gC.$items.has(kC) || (gC.$items.set(kC, NC), "number" === typeof gC.$refId && kC >= gC.$refId && (gC.$refId = kC + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${dU.constructor?.name} \u2014 item at index ${sU} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${gC.constructor?.name} \u2014 item at index ${kC} was not stored.`)
         }
-        nU !== MU && XU?.push({
-          ref: EU,
-          refId: UU.currentRefId,
-          op: HU,
-          dynamicIndex: vU,
-          value: MU,
-          previousValue: nU
+        MC !== NC && cC?.push({
+          ref: IC,
+          refId: CC.currentRefId,
+          op: yC,
+          dynamicIndex: pC,
+          value: NC,
+          previousValue: MC
         })
       },
-      KE = function(UU, pU, aU, EU, XU) {
-        const dU = EU[bU] ?? EU;
-        let HU, sU = pU[aU.offset++];
-        if (sU === cU.CLEAR) return UU.removeChildRefs(dU, XU), void dU.clear();
-        if (sU === cU.REVERSE) return void dU.items.reverse();
-        if (sU === cU.DELETE_BY_REFID) {
-          const sU = rp.number(pU, aU),
-            hU = UU.root.refs.get(sU);
-          if (void 0 === hU) return;
-          if (UU.root.removeRef(sU), HU = dU.findIndex((UU => UU === hU)), -1 === HU) return;
-          return dU[nU](HU), void XU?.push({
-            ref: EU,
-            refId: UU.currentRefId,
-            op: cU.DELETE,
-            dynamicIndex: HU,
+      NI = function(CC, FC, zC, IC, cC) {
+        const gC = IC[JC] ?? IC;
+        let yC, kC = FC[zC.offset++];
+        if (kC === wC.CLEAR) return CC.removeChildRefs(gC, cC), void gC.clear();
+        if (kC === wC.REVERSE) return void gC.items.reverse();
+        if (kC === wC.DELETE_BY_REFID) {
+          const kC = UF.number(FC, zC),
+            GC = CC.root.refs.get(kC);
+          if (void 0 === GC) return;
+          if (CC.root.removeRef(kC), yC = gC.findIndex((CC => CC === GC)), -1 === yC) return;
+          return gC[MC](yC), void cC?.push({
+            ref: IC,
+            refId: CC.currentRefId,
+            op: wC.DELETE,
+            dynamicIndex: yC,
             value: void 0,
-            previousValue: hU
+            previousValue: GC
           })
         }
-        if (sU === cU.ADD_BY_REFID) {
-          const EU = rp.number(pU, aU),
-            cU = UU.root.refs.get(EU);
-          cU && (HU = dU.findIndex((UU => UU === cU))), -1 !== HU && void 0 !== HU || (HU = dU.length)
-        } else HU = rp.number(pU, aU);
-        const hU = dU[VU];
-        let DU = HU;
-        const vU = dU.items[HU],
-          AU = AE(UU, sU, EU, HU, vU, hU, pU, aU, XU);
-        null !== UU.resyncVisited && aE(UU, EU, sU, HU, vU, AU, XU), null !== AU && void 0 !== AU && AU !== vU && dU.$setAt(HU, AU, null !== UU.resyncVisited && sU === cU.ADD ? cU.REPLACE : sU), vU !== AU && XU?.push({
-          ref: EU,
-          refId: UU.currentRefId,
-          op: sU,
-          dynamicIndex: DU,
-          value: AU,
-          previousValue: vU
+        if (kC === wC.ADD_BY_REFID) {
+          const IC = UF.number(FC, zC),
+            wC = CC.root.refs.get(IC);
+          wC && (yC = gC.findIndex((CC => CC === wC))), -1 !== yC && void 0 !== yC || (yC = gC.length)
+        } else yC = UF.number(FC, zC);
+        const GC = gC[tC];
+        let vC = yC;
+        const pC = gC.items[yC],
+          nC = pI(CC, kC, IC, yC, pC, GC, FC, zC, cC);
+        null !== CC.resyncVisited && FI(CC, IC, kC, yC, pC, nC, cC), null !== nC && void 0 !== nC && nC !== pC && gC.$setAt(yC, nC, null !== CC.resyncVisited && kC === wC.ADD ? wC.REPLACE : kC), pC !== nC && cC?.push({
+          ref: IC,
+          refId: CC.currentRefId,
+          op: kC,
+          dynamicIndex: vC,
+          value: nC,
+          previousValue: pC
         })
       };
-    class VE extends Error {}
+    class iI extends Error {}
 
-    function bE(UU, pU, aU, EU) {
-      if (!(UU instanceof pU)) throw new VE(`a '${pU.name}' was expected, but '${UU&&UU.constructor.name}' was provided in ${aU.constructor.name}#${EU}`)
+    function tI(CC, FC, zC, IC) {
+      if (!(CC instanceof FC)) throw new iI(`a '${FC.name}' was expected, but '${CC&&CC.constructor.name}' was provided in ${zC.constructor.name}#${IC}`)
     }
-    const CE = (UU, pU) => {
-        const aU = UU.toString(),
-          EU = pU.toString();
-        return aU < EU ? -1 : aU > EU ? 1 : 0
+    const JI = (CC, FC) => {
+        const zC = CC.toString(),
+          IC = FC.toString();
+        return zC < IC ? -1 : zC > IC ? 1 : 0
       },
-      rE = {
-        get: (UU, pU) => "symbol" === typeof pU || isNaN(pU) ? Reflect.get(UU, pU) : UU.items[pU],
-        set: (UU, pU, aU) => {
-          if ("symbol" !== typeof pU && !isNaN(pU)) {
-            if (void 0 === aU || null === aU) UU.$deleteAt(pU);
+      fI = {
+        get: (CC, FC) => "symbol" === typeof FC || isNaN(FC) ? Reflect.get(CC, FC) : CC.items[FC],
+        set: (CC, FC, zC) => {
+          if ("symbol" !== typeof FC && !isNaN(FC)) {
+            if (void 0 === zC || null === zC) CC.$deleteAt(FC);
             else {
-              let EU;
-              if (aU[KU]) {
-                bE(aU, UU[VU], UU, pU);
-                const XU = UU.items[pU];
-                UU.isMovingItems ? (EU = UU.$wireIndex(Number(pU)), void 0 !== XU ? aU[KU].isNew ? UU[KU].indexedOperation(EU, cU.MOVE_AND_ADD) : (UU[KU].getChange(EU) & cU.DELETE) === cU.DELETE ? UU[KU].indexedOperation(EU, cU.DELETE_AND_MOVE) : UU[KU].indexedOperation(EU, cU.MOVE) : aU[KU].isNew && UU[KU].indexedOperation(EU, cU.ADD), aU[KU].setParent(UU, UU[KU].root, EU)) : EU = UU.$changeAt(Number(pU), aU), void 0 !== XU && XU[KU].root?.remove(XU[KU])
-              } else EU = UU.$changeAt(Number(pU), aU);
-              UU.items[pU] = aU, void 0 !== EU && (UU.tmpItems[EU] = aU)
+              let IC;
+              if (zC[iC]) {
+                tI(zC, CC[tC], CC, FC);
+                const cC = CC.items[FC];
+                CC.isMovingItems ? (IC = CC.$wireIndex(Number(FC)), void 0 !== cC ? zC[iC].isNew ? CC[iC].indexedOperation(IC, wC.MOVE_AND_ADD) : (CC[iC].getChange(IC) & wC.DELETE) === wC.DELETE ? CC[iC].indexedOperation(IC, wC.DELETE_AND_MOVE) : CC[iC].indexedOperation(IC, wC.MOVE) : zC[iC].isNew && CC[iC].indexedOperation(IC, wC.ADD), zC[iC].setParent(CC, CC[iC].root, IC)) : IC = CC.$changeAt(Number(FC), zC), void 0 !== cC && cC[iC].root?.remove(cC[iC])
+              } else IC = CC.$changeAt(Number(FC), zC);
+              CC.items[FC] = zC, void 0 !== IC && (CC.tmpItems[IC] = zC)
             }
             return !0
           }
-          return Reflect.set(UU, pU, aU)
+          return Reflect.set(CC, FC, zC)
         },
-        deleteProperty: (UU, pU) => ("number" === typeof pU ? UU.$deleteAt(pU) : delete UU[pU], !0),
-        has: (UU, pU) => "symbol" === typeof pU || isNaN(Number(pU)) ? Reflect.has(UU, pU) : Reflect.has(UU.items, pU)
+        deleteProperty: (CC, FC) => ("number" === typeof FC ? CC.$deleteAt(FC) : delete CC[FC], !0),
+        has: (CC, FC) => "symbol" === typeof FC || isNaN(Number(FC)) ? Reflect.has(CC, FC) : Reflect.has(CC.items, FC)
       };
-    class TE {
-      [KU];
-      [HU];
-      [bU];
-      [VU];
+    class UI {
+      [iC];
+      [yC];
+      [JC];
+      [tC];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[hU] = pE;
-      static[DU] = KE;
-      static COLLECTION_KIND = sE;
-      static[vU](UU, pU, aU) {
-        if (!aU) return !0;
-        const EU = UU[bU] ?? UU;
-        return "string" === typeof EU[VU] || aU.isChangeTreeVisible(EU.tmpItems[pU]?.[KU])
+      static[GC] = CI;
+      static[vC] = NI;
+      static COLLECTION_KIND = yI;
+      static[pC](CC, FC, zC) {
+        if (!zC) return !0;
+        const IC = CC[JC] ?? CC;
+        return "string" === typeof IC[tC] || zC.isChangeTreeVisible(IC.tmpItems[FC]?.[iC])
       }
-      static is(UU) {
-        return Array.isArray(UU) || void 0 !== UU.array
+      static is(CC) {
+        return Array.isArray(CC) || void 0 !== CC.array
       }
-      static from(UU) {
-        return new TE(...Array.from(UU))
+      static from(CC) {
+        return new UI(...Array.from(CC))
       }
       constructor() {
-        this[VU] = void 0, this[bU] = this;
-        const UU = new Proxy(this, rE);
-        return Object.defineProperty(this, KU, {
-          value: new ya(UU, this),
+        this[tC] = void 0, this[JC] = this;
+        const CC = new Proxy(this, fI);
+        return Object.defineProperty(this, iC, {
+          value: new ez(CC, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), UU
+        }), arguments.length > 0 && this.push(...arguments), CC
       }
       static initializeForDecoder() {
-        const UU = Object.create(TE.prototype);
-        UU.items = [], UU.isMovingItems = !1, UU._needsCompaction = !1, UU[VU] = void 0, UU[bU] = UU;
-        const pU = new Proxy(UU, rE);
-        return oa(UU, pU), pU
+        const CC = Object.create(UI.prototype);
+        CC.items = [], CC.isMovingItems = !1, CC._needsCompaction = !1, CC[tC] = void 0, CC[JC] = CC;
+        const FC = new Proxy(CC, fI);
+        return jz(CC, FC), FC
       }
-      set length(UU) {
-        0 === UU ? this.clear() : UU < this.items.length ? this.splice(UU, this.length - UU) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(CC) {
+        0 === CC ? this.clear() : CC < this.items.length ? this.splice(CC, this.length - CC) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[KU].pause()
+        this[iC].pause()
       }
       resumeTracking() {
-        this[KU].resume()
+        this[iC].resume()
       }
-      untracked(UU) {
-        return this[KU].untracked(UU)
+      untracked(CC) {
+        return this[iC].untracked(CC)
       }
       get isTrackingPaused() {
-        return this[KU].paused
+        return this[iC].paused
       }
       push() {
-        const UU = this[bU],
-          pU = UU.items,
-          aU = UU.tmpItems,
-          EU = UU[KU],
-          XU = UU[VU];
-        let dU = aU.length;
-        for (let HU = 0, sU = arguments.length; HU < sU; HU++, dU++) {
-          const sU = HU < 0 || arguments.length <= HU ? void 0 : arguments[HU];
-          if (void 0 === sU || null === sU) return;
-          "object" === typeof sU && XU && bE(sU, XU, UU, HU), EU.indexedOperation(dU, cU.ADD), pU.push(sU), aU.push(sU), sU[KU]?.setParent(this, EU.root, dU)
+        const CC = this[JC],
+          FC = CC.items,
+          zC = CC.tmpItems,
+          IC = CC[iC],
+          cC = CC[tC];
+        let gC = zC.length;
+        for (let yC = 0, kC = arguments.length; yC < kC; yC++, gC++) {
+          const kC = yC < 0 || arguments.length <= yC ? void 0 : arguments[yC];
+          if (void 0 === kC || null === kC) return;
+          "object" === typeof kC && cC && tI(kC, cC, CC, yC), IC.indexedOperation(gC, wC.ADD), FC.push(kC), zC.push(kC), kC[iC]?.setParent(this, IC.root, gC)
         }
-        return dU
+        return gC
       }
       pop() {
-        const UU = this[bU],
-          pU = UU.tmpItems,
-          aU = UU.deletedIndexes;
-        let EU = -1;
-        for (let XU = pU.length - 1; XU >= 0; XU--)
-          if (!0 !== aU[XU]) {
-            EU = XU;
+        const CC = this[JC],
+          FC = CC.tmpItems,
+          zC = CC.deletedIndexes;
+        let IC = -1;
+        for (let cC = FC.length - 1; cC >= 0; cC--)
+          if (!0 !== zC[cC]) {
+            IC = cC;
             break
-          } if (EU < 0) return;
-        const cU = UU.$isUnsentAdd(EU);
-        return UU[KU].delete(EU), cU ? UU.$cancelAdd(EU) : aU[EU] = !0, UU.items.pop()
+          } if (IC < 0) return;
+        const wC = CC.$isUnsentAdd(IC);
+        return CC[iC].delete(IC), wC ? CC.$cancelAdd(IC) : zC[IC] = !0, CC.items.pop()
       }
-      at(UU) {
-        return UU < 0 && (UU += this.length), this.items[UU]
+      at(CC) {
+        return CC < 0 && (CC += this.length), this.items[CC]
       }
-      $wireIndex(UU) {
-        const pU = this.deletedIndexes;
-        if (0 === pU.length) return UU;
-        const aU = this.tmpItems;
-        let EU = 0;
-        for (let cU = 0; cU < aU.length; cU++)
-          if (!0 !== pU[cU]) {
-            if (EU === UU) return cU;
-            EU++
-          } return aU.length + (UU - EU)
+      $wireIndex(CC) {
+        const FC = this.deletedIndexes;
+        if (0 === FC.length) return CC;
+        const zC = this.tmpItems;
+        let IC = 0;
+        for (let wC = 0; wC < zC.length; wC++)
+          if (!0 !== FC[wC]) {
+            if (IC === CC) return wC;
+            IC++
+          } return zC.length + (CC - IC)
       }
-      $isUnsentAdd(UU) {
-        const pU = this[KU];
-        return 0 === (576 & pU.flags) && !pU.paused && "string" !== typeof this[VU] && pU.operationAt(UU) === cU.ADD
+      $isUnsentAdd(CC) {
+        const FC = this[iC];
+        return 0 === (576 & FC.flags) && !FC.paused && "string" !== typeof this[tC] && FC.operationAt(CC) === wC.ADD
       }
-      $cancelAdd(UU) {
-        let pU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const aU = this[KU],
-          EU = this.tmpItems[UU];
-        this.tmpItems.splice(UU, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(UU, 1), aU.removeAt(UU, 1);
-        const cU = EU?.[KU];
-        void 0 !== cU && void 0 === cU.root && cU.removeParent(this), pU && this.$reindexChildren(UU)
+      $cancelAdd(CC) {
+        let FC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const zC = this[iC],
+          IC = this.tmpItems[CC];
+        this.tmpItems.splice(CC, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(CC, 1), zC.removeAt(CC, 1);
+        const wC = IC?.[iC];
+        void 0 !== wC && void 0 === wC.root && wC.removeParent(this), FC && this.$reindexChildren(CC)
       }
-      $reindexChildren(UU, pU) {
-        if (!this[KU].hasFilteredFields) return;
-        if ("string" === typeof this[VU]) return;
-        const aU = this.tmpItems,
-          EU = aU.length;
-        if (void 0 !== pU)
-          for (; UU < EU && aU[UU] === pU[UU];) UU++;
-        for (let cU = UU; cU < EU; cU++) aU[cU]?.[KU]?.setParentIndex(this, cU)
+      $reindexChildren(CC, FC) {
+        if (!this[iC].hasFilteredFields) return;
+        if ("string" === typeof this[tC]) return;
+        const zC = this.tmpItems,
+          IC = zC.length;
+        if (void 0 !== FC)
+          for (; CC < IC && zC[CC] === FC[CC];) CC++;
+        for (let wC = CC; wC < IC; wC++) zC[wC]?.[iC]?.setParentIndex(this, wC)
       }
-      $changeAt(UU, pU) {
-        if (void 0 === pU || null === pU) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[UU] === pU) return;
-        const aU = void 0 !== this.items[UU] ? "object" === typeof pU ? cU.DELETE_AND_ADD : cU.REPLACE : cU.ADD,
-          EU = this.$wireIndex(UU),
-          XU = this[KU];
-        return XU.change(EU, aU), pU[KU]?.setParent(this, XU.root, EU), EU
+      $changeAt(CC, FC) {
+        if (void 0 === FC || null === FC) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[CC] === FC) return;
+        const zC = void 0 !== this.items[CC] ? "object" === typeof FC ? wC.DELETE_AND_ADD : wC.REPLACE : wC.ADD,
+          IC = this.$wireIndex(CC),
+          cC = this[iC];
+        return cC.change(IC, zC), FC[iC]?.setParent(this, cC.root, IC), IC
       }
-      $deleteAt(UU, pU) {
-        this[KU].delete(this.$wireIndex(UU), pU)
+      $deleteAt(CC, FC) {
+        this[iC].delete(this.$wireIndex(CC), FC)
       }
-      $setAt(UU, pU, aU) {
-        aU === cU.ADD && void 0 !== this.items[UU] ? this.items.splice(UU, 0, pU) : aU === cU.DELETE_AND_MOVE ? (this.items.splice(UU, 1), this.items[UU] = pU) : (UU > this.items.length && (this._needsCompaction = !0), this.items[UU] = pU)
+      $setAt(CC, FC, zC) {
+        zC === wC.ADD && void 0 !== this.items[CC] ? this.items.splice(CC, 0, FC) : zC === wC.DELETE_AND_MOVE ? (this.items.splice(CC, 1), this.items[CC] = FC) : (CC > this.items.length && (this._needsCompaction = !0), this.items[CC] = FC)
       }
       clear() {
-        const UU = this[bU];
-        if (0 === UU.items.length) return;
-        const pU = UU[KU];
-        pU.forEachChild(((UU, aU) => {
-          pU.root?.remove(UU)
-        })), pU.discard(), pU.operation(cU.CLEAR), UU.items.length = 0, UU.tmpItems.length = 0
-      } [rU]() {
-        const UU = this[bU] ?? this,
-          pU = UU[KU];
-        if (pU.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const aU = UU.items;
-        for (let EU = 0; EU < aU.length; EU++) aU[EU]?.[rU]?.();
-        UU.items.length = 0, UU.tmpItems.length = 0, UU.deletedIndexes.length = 0, pU.recycle(), UU[HU] = void 0
+        const CC = this[JC];
+        if (0 === CC.items.length) return;
+        const FC = CC[iC];
+        FC.forEachChild(((CC, zC) => {
+          FC.root?.remove(CC)
+        })), FC.discard(), FC.operation(wC.CLEAR), CC.items.length = 0, CC.tmpItems.length = 0
+      } [UC]() {
+        const CC = this[JC] ?? this,
+          FC = CC[iC];
+        if (FC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const zC = CC.items;
+        for (let IC = 0; IC < zC.length; IC++) zC[IC]?.[UC]?.();
+        CC.items.length = 0, CC.tmpItems.length = 0, CC.deletedIndexes.length = 0, FC.recycle(), CC[yC] = void 0
       }
       concat() {
-        return new TE(...this.items.concat(...arguments))
+        return new UI(...this.items.concat(...arguments))
       }
-      join(UU) {
-        return this.items.join(UU)
+      join(CC) {
+        return this.items.join(CC)
       }
       reverse() {
-        const UU = this[bU],
-          pU = UU[KU];
-        if (pU.has() || UU.deletedIndexes.length > 0) {
-          const pU = UU.items.slice().reverse();
-          return this.clear(), this.push(...pU), this
+        const CC = this[JC],
+          FC = CC[iC];
+        if (FC.has() || CC.deletedIndexes.length > 0) {
+          const FC = CC.items.slice().reverse();
+          return this.clear(), this.push(...FC), this
         }
-        return pU.operation(cU.REVERSE), UU.items.reverse(), UU.tmpItems.reverse(), UU.$reindexChildren(0), this
+        return FC.operation(wC.REVERSE), CC.items.reverse(), CC.tmpItems.reverse(), CC.$reindexChildren(0), this
       }
       shift() {
-        const UU = this[bU],
-          pU = UU.items;
-        if (0 === pU.length) return;
-        const aU = UU[KU],
-          EU = UU.deletedIndexes;
-        let XU = 0;
-        for (; !0 === EU[XU];) XU++;
-        const dU = UU.$isUnsentAdd(XU);
-        return aU.delete(XU, cU.DELETE), dU ? UU.$cancelAdd(XU) : EU[XU] = !0, pU.shift()
+        const CC = this[JC],
+          FC = CC.items;
+        if (0 === FC.length) return;
+        const zC = CC[iC],
+          IC = CC.deletedIndexes;
+        let cC = 0;
+        for (; !0 === IC[cC];) cC++;
+        const gC = CC.$isUnsentAdd(cC);
+        return zC.delete(cC, wC.DELETE), gC ? CC.$cancelAdd(cC) : IC[cC] = !0, FC.shift()
       }
-      slice(UU, pU) {
-        const aU = new TE;
-        return aU.push(...this.items.slice(UU, pU)), aU
+      slice(CC, FC) {
+        const zC = new UI;
+        return zC.push(...this.items.slice(CC, FC)), zC
       }
       sort() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : CE;
-        const pU = this[bU];
-        pU.isMovingItems = !0;
-        const aU = pU[KU];
-        return pU.items.sort(UU).forEach(((UU, pU) => aU.change(pU, cU.REPLACE))), pU.tmpItems.sort(UU), pU.$reindexChildren(0), pU.isMovingItems = !1, this
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : JI;
+        const FC = this[JC];
+        FC.isMovingItems = !0;
+        const zC = FC[iC];
+        return FC.items.sort(CC).forEach(((CC, FC) => zC.change(FC, wC.REPLACE))), FC.tmpItems.sort(CC), FC.$reindexChildren(0), FC.isMovingItems = !1, this
       }
-      splice(UU, pU) {
-        const aU = this[bU],
-          EU = aU[KU],
-          XU = aU.items,
-          dU = aU.tmpItems,
-          HU = aU.deletedIndexes,
-          sU = XU.length,
-          hU = dU.length;
-        for (var DU = arguments.length, vU = new Array(DU > 2 ? DU - 2 : 0), AU = 2; AU < DU; AU++) vU[AU - 2] = arguments[AU];
-        const nU = vU.length,
-          MU = [];
-        for (let cU = 0; cU < hU; cU++) !0 !== HU[cU] && MU.push(cU);
-        let VU;
-        if (sU > UU) {
-          void 0 === pU && (pU = sU - UU);
-          for (let XU = UU; XU < UU + pU; XU++) {
-            const UU = MU[XU],
-              pU = aU.$isUnsentAdd(UU);
-            EU.delete(UU, cU.DELETE), pU ? (VU ??= []).push(UU) : HU[UU] = !0
+      splice(CC, FC) {
+        const zC = this[JC],
+          IC = zC[iC],
+          cC = zC.items,
+          gC = zC.tmpItems,
+          yC = zC.deletedIndexes,
+          kC = cC.length,
+          GC = gC.length;
+        for (var vC = arguments.length, pC = new Array(vC > 2 ? vC - 2 : 0), nC = 2; nC < vC; nC++) pC[nC - 2] = arguments[nC];
+        const MC = pC.length,
+          NC = [];
+        for (let wC = 0; wC < GC; wC++) !0 !== yC[wC] && NC.push(wC);
+        let tC;
+        if (kC > CC) {
+          void 0 === FC && (FC = kC - CC);
+          for (let cC = CC; cC < CC + FC; cC++) {
+            const CC = NC[cC],
+              FC = zC.$isUnsentAdd(CC);
+            IC.delete(CC, wC.DELETE), FC ? (tC ??= []).push(CC) : yC[CC] = !0
           }
-        } else pU = 0;
-        if (nU > 0) {
-          const XU = MU[UU] ?? sU,
-            hU = Math.min(nU, pU);
-          for (let UU = 0; UU < hU; UU++) {
-            const pU = XU + UU;
-            let aU;
-            const sU = void 0 !== VU ? VU.indexOf(pU) : -1; - 1 !== sU ? (VU.splice(sU, 1), aU = cU.ADD) : aU = HU[pU] ? cU.DELETE_AND_ADD : cU.ADD, EU.indexedOperation(pU, aU), dU[pU] = vU[UU], HU[pU] = !1, vU[UU][KU]?.setParent(this, EU.root, pU)
+        } else FC = 0;
+        if (MC > 0) {
+          const cC = NC[CC] ?? kC,
+            GC = Math.min(MC, FC);
+          for (let CC = 0; CC < GC; CC++) {
+            const FC = cC + CC;
+            let zC;
+            const kC = void 0 !== tC ? tC.indexOf(FC) : -1; - 1 !== kC ? (tC.splice(kC, 1), zC = wC.ADD) : zC = yC[FC] ? wC.DELETE_AND_ADD : wC.ADD, IC.indexedOperation(FC, zC), gC[FC] = pC[CC], yC[FC] = !1, pC[CC][iC]?.setParent(this, IC.root, FC)
           }
-          const DU = nU - hU;
-          if (DU > 0) {
-            const UU = XU + hU;
-            EU.insertAt(UU, DU);
-            for (let pU = 0; pU < DU; pU++) vU[hU + pU][KU]?.setParent(this, EU.root, UU + pU);
-            HU.length > 0 && HU.splice(UU, 0, ...new Array(DU).fill(!1)), dU.splice(UU, 0, ...vU.slice(hU)), aU.$reindexChildren(UU + DU)
+          const vC = MC - GC;
+          if (vC > 0) {
+            const CC = cC + GC;
+            IC.insertAt(CC, vC);
+            for (let FC = 0; FC < vC; FC++) pC[GC + FC][iC]?.setParent(this, IC.root, CC + FC);
+            yC.length > 0 && yC.splice(CC, 0, ...new Array(vC).fill(!1)), gC.splice(CC, 0, ...pC.slice(GC)), zC.$reindexChildren(CC + vC)
           }
         }
-        if (void 0 !== VU && VU.length > 0) {
-          for (let UU = VU.length - 1; UU >= 0; UU--) aU.$cancelAdd(VU[UU], !1);
-          aU.$reindexChildren(VU[0])
+        if (void 0 !== tC && tC.length > 0) {
+          for (let CC = tC.length - 1; CC >= 0; CC--) zC.$cancelAdd(tC[CC], !1);
+          zC.$reindexChildren(tC[0])
         }
-        return EU.root?.enqueueChangeTree(EU), XU.splice(UU, pU, ...vU)
+        return IC.root?.enqueueChangeTree(IC), cC.splice(CC, FC, ...pC)
       }
       unshift() {
-        const UU = this[bU],
-          pU = UU[KU];
-        pU.unshift(arguments.length);
-        for (let EU = 0; EU < arguments.length; EU++)(EU < 0 || arguments.length <= EU ? void 0 : arguments[EU])?.[KU]?.setParent(this, pU.root, EU);
-        const aU = UU.deletedIndexes;
-        return aU.length > 0 && aU.unshift(...new Array(arguments.length).fill(!1)), UU.tmpItems.unshift(...arguments), UU.$reindexChildren(arguments.length), UU.items.unshift(...arguments)
+        const CC = this[JC],
+          FC = CC[iC];
+        FC.unshift(arguments.length);
+        for (let IC = 0; IC < arguments.length; IC++)(IC < 0 || arguments.length <= IC ? void 0 : arguments[IC])?.[iC]?.setParent(this, FC.root, IC);
+        const zC = CC.deletedIndexes;
+        return zC.length > 0 && zC.unshift(...new Array(arguments.length).fill(!1)), CC.tmpItems.unshift(...arguments), CC.$reindexChildren(arguments.length), CC.items.unshift(...arguments)
       }
-      indexOf(UU, pU) {
-        return this.items.indexOf(UU, pU)
+      indexOf(CC, FC) {
+        return this.items.indexOf(CC, FC)
       }
-      lastIndexOf(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(UU, pU)
+      lastIndexOf(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(CC, FC)
       }
-      every(UU, pU) {
-        return this.items.every(UU, pU)
+      every(CC, FC) {
+        return this.items.every(CC, FC)
       }
-      some(UU, pU) {
-        return this.items.some(UU, pU)
+      some(CC, FC) {
+        return this.items.some(CC, FC)
       }
-      forEach(UU, pU) {
-        return this.items.forEach(UU, pU)
+      forEach(CC, FC) {
+        return this.items.forEach(CC, FC)
       }
-      map(UU, pU) {
-        return this.items.map(UU, pU)
+      map(CC, FC) {
+        return this.items.map(CC, FC)
       }
-      filter(UU, pU) {
-        return this.items.filter(UU, pU)
+      filter(CC, FC) {
+        return this.items.filter(CC, FC)
       }
-      reduce(UU, pU) {
+      reduce(CC, FC) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(UU, pU) {
+      reduceRight(CC, FC) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(UU, pU) {
-        return this.items.find(UU, pU)
+      find(CC, FC) {
+        return this.items.find(CC, FC)
       }
-      findIndex(UU, pU) {
-        return this.items.findIndex(UU, pU)
+      findIndex(CC, FC) {
+        return this.items.findIndex(CC, FC)
       }
-      fill(UU, pU, aU) {
+      fill(CC, FC, zC) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(UU, pU, aU) {
+      copyWithin(CC, FC, zC) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4420,7 +4420,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return TE
+        return UI
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4431,118 +4431,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(UU, pU) {
-        return this.items.includes(UU, pU)
+      includes(CC, FC) {
+        return this.items.includes(CC, FC)
       }
-      flatMap(UU, pU) {
+      flatMap(CC, FC) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(UU) {
+      flat(CC) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
+        for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(UU, pU) {
-        const aU = this.items.slice();
-        return UU < 0 && (UU += this.length), aU[UU] = pU, new TE(...aU)
+      with(CC, FC) {
+        const zC = this.items.slice();
+        return CC < 0 && (CC += this.length), zC[CC] = FC, new UI(...zC)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(UU) {
-        return this.items.slice().sort(UU)
+      toSorted(CC) {
+        return this.items.slice().sort(CC)
       }
-      toSpliced(UU, pU) {
-        for (var aU = arguments.length, EU = new Array(aU > 2 ? aU - 2 : 0), cU = 2; cU < aU; cU++) EU[cU - 2] = arguments[cU];
-        const XU = this.items.slice();
-        return XU.splice.apply(XU, arguments), XU
+      toSpliced(CC, FC) {
+        for (var zC = arguments.length, IC = new Array(zC > 2 ? zC - 2 : 0), wC = 2; wC < zC; wC++) IC[wC - 2] = arguments[wC];
+        const cC = this.items.slice();
+        return cC.splice.apply(cC, arguments), cC
       }
       shuffle() {
-        return this.move((UU => {
-          let pU = this.items.length;
-          for (; 0 != pU;) {
-            let UU = Math.floor(Math.random() * pU);
-            pU--, [this[pU], this[UU]] = [this[UU], this[pU]]
+        return this.move((CC => {
+          let FC = this.items.length;
+          for (; 0 != FC;) {
+            let CC = Math.floor(Math.random() * FC);
+            FC--, [this[FC], this[CC]] = [this[CC], this[FC]]
           }
         }))
       }
-      move(UU) {
-        return this.isMovingItems = !0, UU(this), this.isMovingItems = !1, this
-      } [AU](UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const aU = this[bU] ?? this;
-        return pU || aU.deletedIndexes[UU] ? aU.items[UU] : aU.tmpItems[UU] || aU.items[UU]
-      } [nU](UU) {
-        const pU = this[bU] ?? this;
-        pU.items[UU] = void 0, pU._needsCompaction = !0
-      } [CU]() {
-        const UU = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, UU), this.deletedIndexes.length = 0)
-      } [TU]() {
-        const UU = this[bU] ?? this;
-        UU._needsCompaction && (UU._needsCompaction = !1, UU.items = UU.items.filter((UU => void 0 !== UU)))
-      } [MU](UU, pU, aU) {
-        const EU = this[bU] ?? this,
-          cU = EU.items;
-        let XU = !1;
-        for (let dU = 0; dU < cU.length; dU++) {
-          const HU = cU[dU];
-          UU.has(dU) ? aU(HU) : (XU = !0, pU(HU, dU), EU[nU](dU))
+      move(CC) {
+        return this.isMovingItems = !0, CC(this), this.isMovingItems = !1, this
+      } [nC](CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const zC = this[JC] ?? this;
+        return FC || zC.deletedIndexes[CC] ? zC.items[CC] : zC.tmpItems[CC] || zC.items[CC]
+      } [MC](CC) {
+        const FC = this[JC] ?? this;
+        FC.items[CC] = void 0, FC._needsCompaction = !0
+      } [fC]() {
+        const CC = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, CC), this.deletedIndexes.length = 0)
+      } [SC]() {
+        const CC = this[JC] ?? this;
+        CC._needsCompaction && (CC._needsCompaction = !1, CC.items = CC.items.filter((CC => void 0 !== CC)))
+      } [NC](CC, FC, zC) {
+        const IC = this[JC] ?? this,
+          wC = IC.items;
+        let cC = !1;
+        for (let gC = 0; gC < wC.length; gC++) {
+          const yC = wC[gC];
+          CC.has(gC) ? zC(yC) : (cC = !0, FC(yC, gC), IC[MC](gC))
         }
-        XU && EU[TU]()
+        cC && IC[SC]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((UU => "function" === typeof UU.toJSON ? UU.toJSON() : UU))
+        return this.toArray().map((CC => "function" === typeof CC.toJSON ? CC.toJSON() : CC))
       }
-      clone(UU) {
-        let pU;
-        return UU ? (pU = new TE, pU.push(...this.items)) : pU = new TE(...this.map((UU => UU[KU] ? UU.clone() : UU))), pU
+      clone(CC) {
+        let FC;
+        return CC ? (FC = new UI, FC.push(...this.items)) : FC = new UI(...this.map((CC => CC[iC] ? CC.clone() : CC))), FC
       }
     }
-    Wp("array", {
-      constructor: TE
+    WF("array", {
+      constructor: UI
     });
-    class fE {
+    class SI {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(UU) {
-        const pU = this.indexByKey[UU];
-        return void 0 === pU ? void 0 : pU
+      indexOf(CC) {
+        const FC = this.indexByKey[CC];
+        return void 0 === FC ? void 0 : FC
       }
-      assign(UU) {
-        const pU = this.nextIndex++;
-        return this.indexByKey[UU] = pU, this.keyByIndex.set(pU, UU), pU
+      assign(CC) {
+        const FC = this.nextIndex++;
+        return this.indexByKey[CC] = FC, this.keyByIndex.set(FC, CC), FC
       }
-      snapshot(UU, pU) {
-        (this.snapshots ??= new Map).set(UU, pU)
+      snapshot(CC, FC) {
+        (this.snapshots ??= new Map).set(CC, FC)
       }
-      forgetSnapshot(UU) {
-        this.snapshots?.delete(UU)
+      forgetSnapshot(CC) {
+        this.snapshots?.delete(CC)
       }
-      snapshotAt(UU) {
-        return this.snapshots?.get(UU)
+      snapshotAt(CC) {
+        return this.snapshots?.get(CC)
       }
-      setIndex(UU, pU) {
-        this.keyByIndex.set(UU, pU), this.indexByKey[pU] = UU
+      setIndex(CC, FC) {
+        this.keyByIndex.set(CC, FC), this.indexByKey[FC] = CC
       }
-      keyOf(UU) {
-        return this.keyByIndex.get(UU)
+      keyOf(CC) {
+        return this.keyByIndex.get(CC)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [UU] of this.snapshots) {
-            const pU = this.keyByIndex.get(UU);
-            void 0 !== pU && (delete this.indexByKey[pU], this.keyByIndex.delete(UU))
+          for (const [CC] of this.snapshots) {
+            const FC = this.keyByIndex.get(CC);
+            void 0 !== FC && (delete this.indexByKey[FC], this.keyByIndex.delete(CC))
           }
           this.snapshots.clear()
         }
@@ -4551,25 +4551,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class WE {
-      [KU];
-      [HU];
+    class PI {
+      [iC];
+      [yC];
       childType;
-      [VU];
+      [tC];
       $items = new Map;
-      journal = new fE;
+      journal = new SI;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(UU) {
-        (this._stream ??= Rp()).maxPerTick = UU
+      set maxPerTick(CC) {
+        (this._stream ??= HF()).maxPerTick = CC
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(UU) {
-        (this._stream ??= Rp()).priority = UU
+      set priority(CC) {
+        (this._stream ??= HF()).priority = CC
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4577,30 +4577,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[hU] = wa;
-      static[DU] = ME;
-      static COLLECTION_KIND = HE;
-      static[vU](UU, pU, aU) {
-        if (!aU || "string" === typeof UU[VU]) return !0;
-        const EU = UU[AU](pU) ?? UU.journal.snapshotAt(pU);
-        return aU.isChangeTreeVisible(EU[KU])
+      static[GC] = rz;
+      static[vC] = MI;
+      static COLLECTION_KIND = gI;
+      static[pC](CC, FC, zC) {
+        if (!zC || "string" === typeof CC[tC]) return !0;
+        const IC = CC[nC](FC) ?? CC.journal.snapshotAt(FC);
+        return zC.isChangeTreeVisible(IC[iC])
       }
-      static is(UU) {
-        return void 0 !== UU.map
+      static is(CC) {
+        return void 0 !== CC.map
       }
-      constructor(UU) {
-        if (Object.defineProperty(this, KU, {
-            value: new ya(this),
+      constructor(CC) {
+        if (Object.defineProperty(this, iC, {
+            value: new ez(this),
             enumerable: !1,
             writable: !0
-          }), this[VU] = void 0, UU)
-          if (UU instanceof Map || UU instanceof WE) UU.forEach(((UU, pU) => this.set(pU, UU)));
+          }), this[tC] = void 0, CC)
+          if (CC instanceof Map || CC instanceof PI) CC.forEach(((CC, FC) => this.set(FC, CC)));
           else
-            for (const pU in UU) this.set(pU, UU[pU])
+            for (const FC in CC) this.set(FC, CC[FC])
       }
       static initializeForDecoder() {
-        const UU = Object.create(WE.prototype);
-        return UU.$items = new Map, UU.journal = new fE, UU[VU] = void 0, oa(UU), UU
+        const CC = Object.create(PI.prototype);
+        return CC.$items = new Map, CC.journal = new SI, CC[tC] = void 0, jz(CC), CC
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4608,61 +4608,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return WE
+        return PI
       }
-      set(UU, pU) {
-        if (void 0 === pU || null === pU) throw new Error(`MapSchema#set('${UU}', ${pU}): trying to set ${pU} value on '${UU}'.`);
-        "object" === typeof pU && this[VU] && bE(pU, this[VU], this, UU), UU = UU.toString();
-        const aU = this[KU],
-          EU = void 0 !== pU[KU],
-          XU = this.journal;
-        let dU, HU = XU.indexOf(UU);
-        if (void 0 !== HU) {
-          dU = cU.REPLACE;
-          const aU = this.$items.get(UU);
-          if (aU === pU) return;
-          EU && (dU = cU.DELETE_AND_ADD, void 0 !== aU && aU[KU].root?.remove(aU[KU])), void 0 !== XU.snapshotAt(HU) && XU.forgetSnapshot(HU)
-        } else HU = XU.assign(UU), dU = cU.ADD;
-        return this.$items.set(UU, pU), dU === cU.ADD && aU.isStreamCollection ? void 0 !== aU.root && Pp(this, aU.root, HU) : aU.change(HU, dU), EU && pU[KU].setParent(this, aU.root, HU), this
+      set(CC, FC) {
+        if (void 0 === FC || null === FC) throw new Error(`MapSchema#set('${CC}', ${FC}): trying to set ${FC} value on '${CC}'.`);
+        "object" === typeof FC && this[tC] && tI(FC, this[tC], this, CC), CC = CC.toString();
+        const zC = this[iC],
+          IC = void 0 !== FC[iC],
+          cC = this.journal;
+        let gC, yC = cC.indexOf(CC);
+        if (void 0 !== yC) {
+          gC = wC.REPLACE;
+          const zC = this.$items.get(CC);
+          if (zC === FC) return;
+          IC && (gC = wC.DELETE_AND_ADD, void 0 !== zC && zC[iC].root?.remove(zC[iC])), void 0 !== cC.snapshotAt(yC) && cC.forgetSnapshot(yC)
+        } else yC = cC.assign(CC), gC = wC.ADD;
+        return this.$items.set(CC, FC), gC === wC.ADD && zC.isStreamCollection ? void 0 !== zC.root && OF(this, zC.root, yC) : zC.change(yC, gC), IC && FC[iC].setParent(this, zC.root, yC), this
       }
-      get(UU) {
-        return this.$items.get(UU)
+      get(CC) {
+        return this.$items.get(CC)
       }
-      getOrInsert(UU, pU) {
-        return this.$items.has(UU) ? this.$items.get(UU) : (this.set(UU, pU), pU)
+      getOrInsert(CC, FC) {
+        return this.$items.has(CC) ? this.$items.get(CC) : (this.set(CC, FC), FC)
       }
-      getOrInsertComputed(UU, pU) {
-        if (this.$items.has(UU)) return this.$items.get(UU);
-        const aU = pU(UU);
-        return this.set(UU, aU), aU
+      getOrInsertComputed(CC, FC) {
+        if (this.$items.has(CC)) return this.$items.get(CC);
+        const zC = FC(CC);
+        return this.set(CC, zC), zC
       }
-      delete(UU) {
-        if (!this.$items.has(UU)) return !1;
-        const pU = this.journal.indexOf(UU),
-          aU = this.$items.get(UU),
-          EU = this[KU];
-        if (EU.isStreamCollection) {
-          const cU = EU.root;
-          let XU = !1;
-          return void 0 !== cU && (XU = Ip(this, cU, this[HU], pU)), void 0 !== aU?.[KU] && cU?.remove(aU[KU]), this.$items.delete(UU), XU || this.journal.snapshot(pU, aU), !0
+      delete(CC) {
+        if (!this.$items.has(CC)) return !1;
+        const FC = this.journal.indexOf(CC),
+          zC = this.$items.get(CC),
+          IC = this[iC];
+        if (IC.isStreamCollection) {
+          const wC = IC.root;
+          let cC = !1;
+          return void 0 !== wC && (cC = bF(this, wC, this[yC], FC)), void 0 !== zC?.[iC] && wC?.remove(zC[iC]), this.$items.delete(CC), cC || this.journal.snapshot(FC, zC), !0
         }
-        return this.journal.snapshot(pU, aU), EU.delete(pU), this.$items.delete(UU)
+        return this.journal.snapshot(FC, zC), IC.delete(FC), this.$items.delete(CC)
       }
       clear() {
-        const UU = this[KU];
-        UU.discard(), UU.forEachChild(((pU, aU) => {
-          UU.root?.remove(pU)
-        })), this.journal.reset(), this.$items.clear(), UU.operation(cU.CLEAR)
-      } [rU]() {
-        const UU = this[KU];
-        if (UU.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((UU => UU?.[rU]?.())), this.$items.clear(), this.journal.reset(), UU.recycle(), this[HU] = void 0
+        const CC = this[iC];
+        CC.discard(), CC.forEachChild(((FC, zC) => {
+          CC.root?.remove(FC)
+        })), this.journal.reset(), this.$items.clear(), CC.operation(wC.CLEAR)
+      } [UC]() {
+        const CC = this[iC];
+        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((CC => CC?.[UC]?.())), this.$items.clear(), this.journal.reset(), CC.recycle(), this[yC] = void 0
       }
-      has(UU) {
-        return this.$items.has(UU)
+      has(CC) {
+        return this.$items.has(CC)
       }
-      forEach(UU) {
-        this.$items.forEach(UU)
+      forEach(CC) {
+        this.$items.forEach(CC)
       }
       entries() {
         return this.$items.entries()
@@ -4677,69 +4677,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[KU].pause()
+        this[iC].pause()
       }
       resumeTracking() {
-        this[KU].resume()
+        this[iC].resume()
       }
-      untracked(UU) {
-        return this[KU].untracked(UU)
+      untracked(CC) {
+        return this[iC].untracked(CC)
       }
       get isTrackingPaused() {
-        return this[KU].paused
+        return this[iC].paused
       }
-      setIndex(UU, pU) {
-        this.journal.setIndex(UU, pU)
+      setIndex(CC, FC) {
+        this.journal.setIndex(CC, FC)
       }
-      getIndex(UU) {
-        return this.journal.keyOf(UU)
-      } [AU](UU) {
-        const pU = this.journal.keyOf(UU);
-        return void 0 !== pU ? this.$items.get(pU) : void 0
-      } [nU](UU) {
-        const pU = this.journal.keyOf(UU);
-        void 0 !== pU && (this.$items.delete(pU), this.journal.keyByIndex.delete(UU))
-      } [MU](UU, pU, aU) {
-        let EU = null;
-        if (this.$items.forEach(((cU, XU) => {
-            UU.has(XU) ? aU(cU) : ((EU ??= new Set).add(XU), pU(cU, XU))
-          })), null !== EU) {
-          EU.forEach((UU => {
-            this.$items.delete(UU), delete this.journal.indexByKey[UU]
+      getIndex(CC) {
+        return this.journal.keyOf(CC)
+      } [nC](CC) {
+        const FC = this.journal.keyOf(CC);
+        return void 0 !== FC ? this.$items.get(FC) : void 0
+      } [MC](CC) {
+        const FC = this.journal.keyOf(CC);
+        void 0 !== FC && (this.$items.delete(FC), this.journal.keyByIndex.delete(CC))
+      } [NC](CC, FC, zC) {
+        let IC = null;
+        if (this.$items.forEach(((wC, cC) => {
+            CC.has(cC) ? zC(wC) : ((IC ??= new Set).add(cC), FC(wC, cC))
+          })), null !== IC) {
+          IC.forEach((CC => {
+            this.$items.delete(CC), delete this.journal.indexByKey[CC]
           }));
-          const UU = [];
-          this.journal.keyByIndex.forEach(((pU, aU) => {
-            EU.has(pU) && UU.push(aU)
+          const CC = [];
+          this.journal.keyByIndex.forEach(((FC, zC) => {
+            IC.has(FC) && CC.push(zC)
           }));
-          for (let pU = 0; pU < UU.length; pU++) this.journal.keyByIndex.delete(UU[pU])
+          for (let FC = 0; FC < CC.length; FC++) this.journal.keyByIndex.delete(CC[FC])
         }
-      } [CU]() {
+      } [fC]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(UU) {
-        Np(this, UU)
+      _dropView(CC) {
+        uF(this, CC)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (UU => {
-          let [pU, aU] = UU;
-          return [pU, "function" === typeof aU.toJSON ? aU.toJSON() : aU]
+        return Object.fromEntries(Array.from(this, (CC => {
+          let [FC, zC] = CC;
+          return [FC, "function" === typeof zC.toJSON ? zC.toJSON() : zC]
         })))
       }
-      clone(UU) {
-        let pU;
-        return UU ? pU = Object.assign(new WE, this) : (pU = new WE, this.forEach(((UU, aU) => {
-          UU[KU] ? pU.set(aU, UU.clone()) : pU.set(aU, UU)
-        }))), pU
+      clone(CC) {
+        let FC;
+        return CC ? FC = Object.assign(new PI, this) : (FC = new PI, this.forEach(((CC, zC) => {
+          CC[iC] ? FC.set(zC, CC.clone()) : FC.set(zC, CC)
+        }))), FC
       }
     }
-    Wp("map", {
-      constructor: WE
+    WF("map", {
+      constructor: PI
     });
-    class qE {
-      [KU];
-      [HU];
-      [VU];
+    class WI {
+      [iC];
+      [yC];
+      [tC];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4747,79 +4747,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(UU) {
-        (this._stream ??= Rp()).maxPerTick = UU
+      set maxPerTick(CC) {
+        (this._stream ??= HF()).maxPerTick = CC
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(UU) {
-        (this._stream ??= Rp()).priority = UU
+      set priority(CC) {
+        (this._stream ??= HF()).priority = CC
       }
-      static[hU] = Oa;
-      static[DU] = ME;
-      static COLLECTION_KIND = DE;
-      static[vU](UU, pU, aU) {
-        return !aU || "string" === typeof UU[VU] || aU.isChangeTreeVisible((UU[AU](pU) ?? UU.deletedItems[pU])[KU])
+      static[GC] = Az;
+      static[vC] = MI;
+      static COLLECTION_KIND = GI;
+      static[pC](CC, FC, zC) {
+        return !zC || "string" === typeof CC[tC] || zC.isChangeTreeVisible((CC[nC](FC) ?? CC.deletedItems[FC])[iC])
       }
-      static is(UU) {
-        return void 0 !== UU.collection
+      static is(CC) {
+        return void 0 !== CC.collection
       }
-      constructor(UU) {
-        Object.defineProperty(this, KU, {
-          value: new ya(this),
+      constructor(CC) {
+        Object.defineProperty(this, iC, {
+          value: new ez(this),
           enumerable: !1,
           writable: !0
-        }), this[VU] = void 0, UU && UU.forEach((UU => this.add(UU)))
+        }), this[tC] = void 0, CC && CC.forEach((CC => this.add(CC)))
       }
       static initializeForDecoder() {
-        const UU = Object.create(qE.prototype);
-        return UU.$items = new Map, UU.deletedItems = {}, UU.$refId = 0, UU[VU] = void 0, oa(UU), UU
+        const CC = Object.create(WI.prototype);
+        return CC.$items = new Map, CC.deletedItems = {}, CC.$refId = 0, CC[tC] = void 0, jz(CC), CC
       }
-      add(UU) {
-        const pU = this.$refId++,
-          aU = this[KU];
-        return this.$items.set(pU, UU), aU.isStreamCollection ? void 0 !== aU.root && Pp(this, aU.root, pU) : aU.change(pU), void 0 !== UU[KU] && UU[KU].setParent(this, aU.root, pU), pU
+      add(CC) {
+        const FC = this.$refId++,
+          zC = this[iC];
+        return this.$items.set(FC, CC), zC.isStreamCollection ? void 0 !== zC.root && OF(this, zC.root, FC) : zC.change(FC), void 0 !== CC[iC] && CC[iC].setParent(this, zC.root, FC), FC
       }
-      at(UU) {
-        const pU = Array.from(this.$items.keys())[UU];
-        return this.$items.get(pU)
+      at(CC) {
+        const FC = Array.from(this.$items.keys())[CC];
+        return this.$items.get(FC)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(UU) {
-        const pU = this.$items.entries();
-        let aU, EU;
+      delete(CC) {
+        const FC = this.$items.entries();
+        let zC, IC;
         for (;
-          (EU = pU.next()) && !EU.done;)
-          if (UU === EU.value[1]) {
-            aU = EU.value[0];
+          (IC = FC.next()) && !IC.done;)
+          if (CC === IC.value[1]) {
+            zC = IC.value[0];
             break
-          } if (void 0 === aU) return !1;
-        const cU = this[KU];
-        if (cU.isStreamCollection) {
-          const UU = cU.root,
-            pU = this.$items.get(aU);
-          return void 0 !== UU && Ip(this, UU, this[HU], aU), void 0 !== pU?.[KU] && UU?.remove(pU[KU]), this.deletedItems[aU] = pU, this.$items.delete(aU)
+          } if (void 0 === zC) return !1;
+        const wC = this[iC];
+        if (wC.isStreamCollection) {
+          const CC = wC.root,
+            FC = this.$items.get(zC);
+          return void 0 !== CC && bF(this, CC, this[yC], zC), void 0 !== FC?.[iC] && CC?.remove(FC[iC]), this.deletedItems[zC] = FC, this.$items.delete(zC)
         }
-        return this.deletedItems[aU] = cU.delete(aU), this.$items.delete(aU)
+        return this.deletedItems[zC] = wC.delete(zC), this.$items.delete(zC)
       }
       clear() {
-        const UU = this[KU];
-        UU.discard(), UU.forEachChild(((pU, aU) => {
-          UU.root?.remove(pU)
-        })), this.$items.clear(), UU.operation(cU.CLEAR)
-      } [rU]() {
-        const UU = this[KU];
-        if (UU.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((UU => UU?.[rU]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, UU.recycle(), this[HU] = void 0
+        const CC = this[iC];
+        CC.discard(), CC.forEachChild(((FC, zC) => {
+          CC.root?.remove(FC)
+        })), this.$items.clear(), CC.operation(wC.CLEAR)
+      } [UC]() {
+        const CC = this[iC];
+        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((CC => CC?.[UC]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, CC.recycle(), this[yC] = void 0
       }
-      has(UU) {
-        return Array.from(this.$items.values()).some((pU => pU === UU))
+      has(CC) {
+        return Array.from(this.$items.values()).some((FC => FC === CC))
       }
-      forEach(UU) {
-        this.$items.forEach(((pU, aU, EU) => UU(pU, aU, this)))
+      forEach(CC) {
+        this.$items.forEach(((FC, zC, IC) => CC(FC, zC, this)))
       }
       values() {
         return this.$items.values()
@@ -4828,62 +4828,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[KU].pause()
+        this[iC].pause()
       }
       resumeTracking() {
-        this[KU].resume()
+        this[iC].resume()
       }
-      untracked(UU) {
-        return this[KU].untracked(UU)
+      untracked(CC) {
+        return this[iC].untracked(CC)
       }
       get isTrackingPaused() {
-        return this[KU].paused
+        return this[iC].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(UU, pU) {}
-      getIndex(UU) {
-        return UU
-      } [AU](UU) {
-        return this.$items.get(UU)
-      } [nU](UU) {
-        this.$items.delete(UU)
-      } [MU](UU, pU, aU) {
-        let EU = null;
-        if (this.$items.forEach(((cU, XU) => {
-            UU.has(XU) ? aU(cU) : ((EU ??= []).push(XU), pU(cU, XU))
-          })), null !== EU)
-          for (let cU = 0; cU < EU.length; cU++) this[nU](EU[cU])
-      } [CU]() {
-        for (const UU in this.deletedItems) delete this.deletedItems[UU]
+      setIndex(CC, FC) {}
+      getIndex(CC) {
+        return CC
+      } [nC](CC) {
+        return this.$items.get(CC)
+      } [MC](CC) {
+        this.$items.delete(CC)
+      } [NC](CC, FC, zC) {
+        let IC = null;
+        if (this.$items.forEach(((wC, cC) => {
+            CC.has(cC) ? zC(wC) : ((IC ??= []).push(cC), FC(wC, cC))
+          })), null !== IC)
+          for (let wC = 0; wC < IC.length; wC++) this[MC](IC[wC])
+      } [fC]() {
+        for (const CC in this.deletedItems) delete this.deletedItems[CC]
       }
-      _dropView(UU) {
-        Np(this, UU)
+      _dropView(CC) {
+        uF(this, CC)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const UU = [];
-        return this.forEach(((pU, aU) => {
-          UU.push("function" === typeof pU.toJSON ? pU.toJSON() : pU)
-        })), UU
+        const CC = [];
+        return this.forEach(((FC, zC) => {
+          CC.push("function" === typeof FC.toJSON ? FC.toJSON() : FC)
+        })), CC
       }
-      clone(UU) {
-        let pU;
-        return UU ? pU = Object.assign(new qE, this) : (pU = new qE, this.forEach((UU => {
-          UU[KU] ? pU.add(UU.clone()) : pU.add(UU)
-        }))), pU
+      clone(CC) {
+        let FC;
+        return CC ? FC = Object.assign(new WI, this) : (FC = new WI, this.forEach((CC => {
+          CC[iC] ? FC.add(CC.clone()) : FC.add(CC)
+        }))), FC
       }
     }
-    Wp("collection", {
-      constructor: qE
+    WF("collection", {
+      constructor: WI
     });
-    class lE {
-      [KU];
-      [HU];
-      [VU];
+    class VI {
+      [iC];
+      [yC];
+      [tC];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4891,81 +4891,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(UU) {
-        (this._stream ??= Rp()).maxPerTick = UU
+      set maxPerTick(CC) {
+        (this._stream ??= HF()).maxPerTick = CC
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(UU) {
-        (this._stream ??= Rp()).priority = UU
+      set priority(CC) {
+        (this._stream ??= HF()).priority = CC
       }
-      static[hU] = Oa;
-      static[DU] = ME;
-      static COLLECTION_KIND = hE;
-      static[vU](UU, pU, aU) {
-        return !aU || "string" === typeof UU[VU] || aU.isVisible((UU[AU](pU) ?? UU.deletedItems[pU])[KU])
+      static[GC] = Az;
+      static[vC] = MI;
+      static COLLECTION_KIND = kI;
+      static[pC](CC, FC, zC) {
+        return !zC || "string" === typeof CC[tC] || zC.isVisible((CC[nC](FC) ?? CC.deletedItems[FC])[iC])
       }
-      static is(UU) {
-        return void 0 !== UU.set
+      static is(CC) {
+        return void 0 !== CC.set
       }
-      constructor(UU) {
-        Object.defineProperty(this, KU, {
-          value: new ya(this),
+      constructor(CC) {
+        Object.defineProperty(this, iC, {
+          value: new ez(this),
           enumerable: !1,
           writable: !0
-        }), this[VU] = void 0, UU && UU.forEach((UU => this.add(UU)))
+        }), this[tC] = void 0, CC && CC.forEach((CC => this.add(CC)))
       }
       static initializeForDecoder() {
-        const UU = Object.create(lE.prototype);
-        return UU.$items = new Map, UU.deletedItems = {}, UU.$refId = 0, UU[VU] = void 0, oa(UU), UU
+        const CC = Object.create(VI.prototype);
+        return CC.$items = new Map, CC.deletedItems = {}, CC.$refId = 0, CC[tC] = void 0, jz(CC), CC
       }
-      add(UU) {
-        if (this.has(UU)) return !1;
-        const pU = this.$refId++,
-          aU = this[KU];
-        return this.$items.set(pU, UU), aU.isStreamCollection ? void 0 !== aU.root && Pp(this, aU.root, pU) : aU.change(pU, cU.ADD), void 0 !== UU[KU] && UU[KU].setParent(this, aU.root, pU), pU
+      add(CC) {
+        if (this.has(CC)) return !1;
+        const FC = this.$refId++,
+          zC = this[iC];
+        return this.$items.set(FC, CC), zC.isStreamCollection ? void 0 !== zC.root && OF(this, zC.root, FC) : zC.change(FC, wC.ADD), void 0 !== CC[iC] && CC[iC].setParent(this, zC.root, FC), FC
       }
       entries() {
         return this.$items.entries()
       }
-      delete(UU) {
-        const pU = this.$items.entries();
-        let aU, EU;
+      delete(CC) {
+        const FC = this.$items.entries();
+        let zC, IC;
         for (;
-          (EU = pU.next()) && !EU.done;)
-          if (UU === EU.value[1]) {
-            aU = EU.value[0];
+          (IC = FC.next()) && !IC.done;)
+          if (CC === IC.value[1]) {
+            zC = IC.value[0];
             break
-          } if (void 0 === aU) return !1;
-        const cU = this[KU];
-        if (cU.isStreamCollection) {
-          const UU = cU.root,
-            pU = this.$items.get(aU);
-          return void 0 !== UU && Ip(this, UU, this[HU], aU), void 0 !== pU?.[KU] && UU?.remove(pU[KU]), this.deletedItems[aU] = pU, this.$items.delete(aU)
+          } if (void 0 === zC) return !1;
+        const wC = this[iC];
+        if (wC.isStreamCollection) {
+          const CC = wC.root,
+            FC = this.$items.get(zC);
+          return void 0 !== CC && bF(this, CC, this[yC], zC), void 0 !== FC?.[iC] && CC?.remove(FC[iC]), this.deletedItems[zC] = FC, this.$items.delete(zC)
         }
-        return this.deletedItems[aU] = cU.delete(aU), this.$items.delete(aU)
+        return this.deletedItems[zC] = wC.delete(zC), this.$items.delete(zC)
       }
       clear() {
-        const UU = this[KU];
-        UU.discard(), this.$items.clear(), UU.operation(cU.CLEAR)
-      } [rU]() {
-        const UU = this[KU];
-        if (UU.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((UU => UU?.[rU]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, UU.recycle(), this[HU] = void 0
+        const CC = this[iC];
+        CC.discard(), this.$items.clear(), CC.operation(wC.CLEAR)
+      } [UC]() {
+        const CC = this[iC];
+        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((CC => CC?.[UC]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, CC.recycle(), this[yC] = void 0
       }
-      has(UU) {
-        const pU = this.$items.values();
-        let aU, EU = !1;
+      has(CC) {
+        const FC = this.$items.values();
+        let zC, IC = !1;
         for (;
-          (aU = pU.next()) && !aU.done;)
-          if (UU === aU.value) {
-            EU = !0;
+          (zC = FC.next()) && !zC.done;)
+          if (CC === zC.value) {
+            IC = !0;
             break
-          } return EU
+          } return IC
       }
-      forEach(UU) {
-        this.$items.forEach(((pU, aU, EU) => UU(pU, aU, this)))
+      forEach(CC) {
+        this.$items.forEach(((FC, zC, IC) => CC(FC, zC, this)))
       }
       values() {
         return this.$items.values()
@@ -4974,62 +4974,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[KU].pause()
+        this[iC].pause()
       }
       resumeTracking() {
-        this[KU].resume()
+        this[iC].resume()
       }
-      untracked(UU) {
-        return this[KU].untracked(UU)
+      untracked(CC) {
+        return this[iC].untracked(CC)
       }
       get isTrackingPaused() {
-        return this[KU].paused
+        return this[iC].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(UU, pU) {}
-      getIndex(UU) {
-        return UU
-      } [AU](UU) {
-        return this.$items.get(UU)
-      } [nU](UU) {
-        this.$items.delete(UU)
-      } [MU](UU, pU, aU) {
-        let EU = null;
-        if (this.$items.forEach(((cU, XU) => {
-            UU.has(XU) ? aU(cU) : ((EU ??= []).push(XU), pU(cU, XU))
-          })), null !== EU)
-          for (let cU = 0; cU < EU.length; cU++) this[nU](EU[cU])
-      } [CU]() {
-        for (const UU in this.deletedItems) delete this.deletedItems[UU]
+      setIndex(CC, FC) {}
+      getIndex(CC) {
+        return CC
+      } [nC](CC) {
+        return this.$items.get(CC)
+      } [MC](CC) {
+        this.$items.delete(CC)
+      } [NC](CC, FC, zC) {
+        let IC = null;
+        if (this.$items.forEach(((wC, cC) => {
+            CC.has(cC) ? zC(wC) : ((IC ??= []).push(cC), FC(wC, cC))
+          })), null !== IC)
+          for (let wC = 0; wC < IC.length; wC++) this[MC](IC[wC])
+      } [fC]() {
+        for (const CC in this.deletedItems) delete this.deletedItems[CC]
       }
-      _dropView(UU) {
-        Np(this, UU)
+      _dropView(CC) {
+        uF(this, CC)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const UU = [];
-        return this.forEach(((pU, aU) => {
-          UU.push("function" === typeof pU.toJSON ? pU.toJSON() : pU)
-        })), UU
+        const CC = [];
+        return this.forEach(((FC, zC) => {
+          CC.push("function" === typeof FC.toJSON ? FC.toJSON() : FC)
+        })), CC
       }
-      clone(UU) {
-        let pU;
-        return UU ? pU = Object.assign(new lE, this) : (pU = new lE, this.forEach((UU => {
-          UU[KU] ? pU.add(UU.clone()) : pU.add(UU)
-        }))), pU
+      clone(CC) {
+        let FC;
+        return CC ? FC = Object.assign(new VI, this) : (FC = new VI, this.forEach((CC => {
+          CC[iC] ? FC.add(CC.clone()) : FC.add(CC)
+        }))), FC
       }
     }
-    Wp("set", {
-      constructor: lE
+    WF("set", {
+      constructor: VI
     });
-    class RE {
-      [KU];
-      [HU];
-      [VU];
+    class aI {
+      [iC];
+      [yC];
+      [tC];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -5037,65 +5037,65 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(UU) {
-        (this._stream ??= Rp()).maxPerTick = UU
+      set maxPerTick(CC) {
+        (this._stream ??= HF()).maxPerTick = CC
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(UU) {
-        (this._stream ??= Rp()).priority = UU
+      set priority(CC) {
+        (this._stream ??= HF()).priority = CC
       }
       static $isStream = !0;
-      static[hU] = Oa;
-      static[DU] = ME;
-      static COLLECTION_KIND = vE;
-      static[vU](UU, pU, aU) {
-        if (!aU) return !0;
-        const EU = UU[AU](pU);
-        return void 0 !== EU && aU.isVisible(EU[KU])
+      static[GC] = Az;
+      static[vC] = MI;
+      static COLLECTION_KIND = vI;
+      static[pC](CC, FC, zC) {
+        if (!zC) return !0;
+        const IC = CC[nC](FC);
+        return void 0 !== IC && zC.isVisible(IC[iC])
       }
-      static is(UU) {
-        return UU && void 0 !== UU.stream
+      static is(CC) {
+        return CC && void 0 !== CC.stream
       }
       constructor() {
-        Object.defineProperty(this, KU, {
-          value: new ya(this),
+        Object.defineProperty(this, iC, {
+          value: new ez(this),
           enumerable: !1,
           writable: !0
-        }), this[VU] = void 0
+        }), this[tC] = void 0
       }
       static initializeForDecoder() {
-        const UU = Object.create(RE.prototype);
-        return UU.$items = new Map, UU.$nextPosition = 0, UU._itemIndex = new Map, UU[VU] = void 0, oa(UU), UU
+        const CC = Object.create(aI.prototype);
+        return CC.$items = new Map, CC.$nextPosition = 0, CC._itemIndex = new Map, CC[tC] = void 0, jz(CC), CC
       }
-      add(UU) {
-        if (this._itemIndex.has(UU)) return -1;
-        const pU = this.$nextPosition++;
-        this.$items.set(pU, UU), this._itemIndex.set(UU, pU);
-        const aU = this[KU].root;
-        return void 0 !== UU[KU] && UU[KU].setParent(this, aU, pU), void 0 !== aU && Pp(this, aU, pU), pU
+      add(CC) {
+        if (this._itemIndex.has(CC)) return -1;
+        const FC = this.$nextPosition++;
+        this.$items.set(FC, CC), this._itemIndex.set(CC, FC);
+        const zC = this[iC].root;
+        return void 0 !== CC[iC] && CC[iC].setParent(this, zC, FC), void 0 !== zC && OF(this, zC, FC), FC
       }
-      remove(UU) {
-        const pU = this._itemIndex.get(UU);
-        if (void 0 === pU) return !1;
-        this._itemIndex.delete(UU), this.$items.delete(pU);
-        const aU = this[KU].root;
-        return void 0 !== aU && (Ip(this, aU, this[HU], pU), void 0 !== UU[KU] && aU.remove(UU[KU])), !0
+      remove(CC) {
+        const FC = this._itemIndex.get(CC);
+        if (void 0 === FC) return !1;
+        this._itemIndex.delete(CC), this.$items.delete(FC);
+        const zC = this[iC].root;
+        return void 0 !== zC && (bF(this, zC, this[yC], FC), void 0 !== CC[iC] && zC.remove(CC[iC])), !0
       }
-      has(UU) {
-        return this._itemIndex.has(UU)
+      has(CC) {
+        return this._itemIndex.has(CC)
       }
       clear() {
-        const UU = this[KU].root;
-        if (void 0 !== UU) {
-          Zp(this, UU, this[HU]);
-          for (const pU of this.$items.values()) void 0 !== pU[KU] && UU.remove(pU[KU])
+        const CC = this[iC].root;
+        if (void 0 !== CC) {
+          xF(this, CC, this[yC]);
+          for (const FC of this.$items.values()) void 0 !== FC[iC] && CC.remove(FC[iC])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(UU) {
-        for (const [pU, aU] of this.$items) UU(aU, pU, this)
+      forEach(CC) {
+        for (const [FC, zC] of this.$items) CC(zC, FC, this)
       }
       values() {
         return this.$items.values()
@@ -5111,43 +5111,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(UU, pU) {}
-      getIndex(UU) {
-        return UU
-      } [AU](UU) {
-        return this.$items.get(UU)
-      } [nU](UU) {
-        const pU = this.$items.get(UU);
-        void 0 !== pU && (this._itemIndex.delete(pU), this.$items.delete(UU))
-      } [MU]() {} [CU]() {}
+      setIndex(CC, FC) {}
+      getIndex(CC) {
+        return CC
+      } [nC](CC) {
+        return this.$items.get(CC)
+      } [MC](CC) {
+        const FC = this.$items.get(CC);
+        void 0 !== FC && (this._itemIndex.delete(FC), this.$items.delete(CC))
+      } [NC]() {} [fC]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const UU = [];
-        return this.forEach((pU => {
-          UU.push("function" === typeof pU?.toJSON ? pU.toJSON() : pU)
-        })), UU
+        const CC = [];
+        return this.forEach((FC => {
+          CC.push("function" === typeof FC?.toJSON ? FC.toJSON() : FC)
+        })), CC
       }
-      clone(UU) {
-        if (UU) {
-          return Object.assign(new RE, this)
+      clone(CC) {
+        if (CC) {
+          return Object.assign(new aI, this)
         }
-        const pU = new RE;
-        return pU.maxPerTick = this.maxPerTick, this.forEach((UU => {
-          pU.add("function" === typeof UU?.clone ? UU.clone() : UU)
-        })), pU
+        const FC = new aI;
+        return FC.maxPerTick = this.maxPerTick, this.forEach((CC => {
+          FC.add("function" === typeof CC?.clone ? CC.clone() : CC)
+        })), FC
       }
-      _dropView(UU) {
-        Np(this, UU)
+      _dropView(CC) {
+        uF(this, CC)
       }
       _unregister() {}
     }
-    Wp("stream", {
-      constructor: RE
+    WF("stream", {
+      constructor: aI
     });
-    class FE {
-      [WU] = !0;
+    class HI {
+      [WC] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5161,14 +5161,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(UU) {
-        this._type = UU
+      constructor(CC) {
+        this._type = CC
       }
-      default (UU) {
-        return this._default = UU, this._hasDefault = !0, this
+      default (CC) {
+        return this._default = CC, this._hasDefault = !0, this
       }
-      view(UU) {
-        return this._view = UU ?? -1, this
+      view(CC) {
+        return this._view = CC ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5183,16 +5183,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const UU = this._type;
-        if (UU && "object" === typeof UU && void 0 !== UU.array) throw new Error(lp);
+        const CC = this._type;
+        if (CC && "object" === typeof CC && void 0 !== CC.array) throw new Error(aF);
         return this._stream = !0, this
       }
-      priority(UU) {
-        return this._streamPriority = UU, this
+      priority(CC) {
+        return this._streamPriority = CC, this
       }
       deprecated() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = UU, this
+        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = CC, this
       }
       optional() {
         return this._optional = !0, this
@@ -5216,135 +5216,135 @@ export const modules = {
       }
     }
 
-    function PE(UU) {
-      return null != UU && !0 === UU[WU]
+    function RI(CC) {
+      return null != CC && !0 === CC[WC]
     }
 
-    function IE(UU) {
-      return () => new FE(UU)
+    function OI(CC) {
+      return () => new HI(CC)
     }
 
-    function ZE(UU) {
-      if (PE(UU)) {
-        const pU = UU._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof pU?`use the type name instead: t.array("${pU}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function bI(CC) {
+      if (RI(CC)) {
+        const FC = CC._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof FC?`use the type name instead: t.array("${FC}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return UU
+      return CC
     }
 
-    function xE(UU) {
-      return new FE({
-        quantized: Gp(UU)
+    function xI(CC) {
+      return new HI({
+        quantized: dF(CC)
       })
     }
-    const zE = Object.freeze({
-        string: IE("string"),
-        number: IE("number"),
-        boolean: IE("boolean"),
-        int8: IE("int8"),
-        uint8: IE("uint8"),
-        int16: IE("int16"),
-        uint16: IE("uint16"),
-        int32: IE("int32"),
-        uint32: IE("uint32"),
-        int64: IE("int64"),
-        uint64: IE("uint64"),
-        float32: IE("float32"),
-        float64: IE("float64"),
-        bigint64: IE("bigint64"),
-        biguint64: IE("biguint64"),
-        ref: UU => new FE(UU),
-        array: UU => new FE({
-          array: ZE(UU)
+    const ZI = Object.freeze({
+        string: OI("string"),
+        number: OI("number"),
+        boolean: OI("boolean"),
+        int8: OI("int8"),
+        uint8: OI("uint8"),
+        int16: OI("int16"),
+        uint16: OI("uint16"),
+        int32: OI("int32"),
+        uint32: OI("uint32"),
+        int64: OI("int64"),
+        uint64: OI("uint64"),
+        float32: OI("float32"),
+        float64: OI("float64"),
+        bigint64: OI("bigint64"),
+        biguint64: OI("biguint64"),
+        ref: CC => new HI(CC),
+        array: CC => new HI({
+          array: bI(CC)
         }),
-        map: UU => new FE({
-          map: ZE(UU)
+        map: CC => new HI({
+          map: bI(CC)
         }),
-        set: UU => new FE({
-          set: ZE(UU)
+        set: CC => new HI({
+          set: bI(CC)
         }),
-        collection: UU => new FE({
-          collection: ZE(UU)
+        collection: CC => new HI({
+          collection: bI(CC)
         }),
-        stream: UU => {
-          const pU = new FE({
-            stream: ZE(UU)
+        stream: CC => {
+          const FC = new HI({
+            stream: bI(CC)
           });
-          return pU._stream = !0, pU
+          return FC._stream = !0, FC
         },
-        quantized: xE,
-        angle: UU => xE({
+        quantized: xI,
+        angle: CC => xI({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: UU?.bits ?? 16
+          bits: CC?.bits ?? 16
         })
       }),
-      BE = -1;
+      EI = -1;
 
-    function uE(UU) {
-      return tp.register(UU), UU
+    function QI(CC) {
+      return LF.register(CC), CC
     }
 
-    function YE() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : BE;
-      return function(pU, aU) {
-        const EU = Op.initialize(pU.constructor);
-        Op.setTag(EU, aU, UU)
+    function DI() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI;
+      return function(FC, zC) {
+        const IC = AF.initialize(FC.constructor);
+        AF.setTag(IC, zC, CC)
       }
     }
 
-    function NE(UU, pU) {
-      const aU = Op.initialize(UU.constructor);
-      Op.setUnreliable(aU, pU)
+    function uI(CC, FC) {
+      const zC = AF.initialize(CC.constructor);
+      AF.setUnreliable(zC, FC)
     }
 
-    function LE(UU, pU) {
-      const aU = Op.initialize(UU.constructor);
-      Op.setPatchOnly(aU, pU)
+    function qI(CC, FC) {
+      const zC = AF.initialize(CC.constructor);
+      AF.setPatchOnly(zC, FC)
     }
 
-    function GE(UU, pU) {
-      const aU = Op.initialize(UU.constructor);
-      Op.setFullStateOnly(aU, pU)
+    function dI(CC, FC) {
+      const zC = AF.initialize(CC.constructor);
+      AF.setFullStateOnly(zC, FC)
     }
 
-    function SE(UU, pU) {
-      return function(aU, EU) {
-        const cU = aU.constructor;
-        if (!UU) throw new Error(`${cU.name}: @type() reference provided for "${EU}" is undefined. Make sure you don't have any circular dependencies.`);
-        UU = yp(UU, `${cU.name}.${EU}`), tp.register(cU);
-        const XU = Object.getPrototypeOf(cU)[Symbol.metadata],
-          dU = Op.initialize(cU);
-        let HU = dU[EU];
-        if (void 0 !== dU[HU]) {
-          if (dU[HU].deprecated) return;
-          if (void 0 !== dU[HU].type) {
-            const UU = new Error(`@colyseus/schema: Duplicate '${EU}' definition on '${cU.name}'.\nCheck @type() annotation`);
-            throw new Error(`${UU.message} ${UU.stack.split("\n")[4].trim()}`)
+    function hI(CC, FC) {
+      return function(zC, IC) {
+        const wC = zC.constructor;
+        if (!CC) throw new Error(`${wC.name}: @type() reference provided for "${IC}" is undefined. Make sure you don't have any circular dependencies.`);
+        CC = eF(CC, `${wC.name}.${IC}`), LF.register(wC);
+        const cC = Object.getPrototypeOf(wC)[Symbol.metadata],
+          gC = AF.initialize(wC);
+        let yC = gC[IC];
+        if (void 0 !== gC[yC]) {
+          if (gC[yC].deprecated) return;
+          if (void 0 !== gC[yC].type) {
+            const CC = new Error(`@colyseus/schema: Duplicate '${IC}' definition on '${wC.name}'.\nCheck @type() annotation`);
+            throw new Error(`${CC.message} ${CC.stack.split("\n")[4].trim()}`)
           }
-        } else HU = dU[FU] ?? (XU && XU[FU]) ?? -1, HU++;
-        if (pU && pU.manual) Op.addField(dU, HU, EU, UU, {
+        } else yC = gC[RC] ?? (cC && cC[RC]) ?? -1, yC++;
+        if (FC && FC.manual) AF.addField(gC, yC, IC, CC, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: pU,
-            childType: aU
-          } = Jp(UU);
-          Op.addField(dU, HU, EU, UU, JE(EU, HU, aU, pU))
+            complexTypeKlass: FC,
+            childType: zC
+          } = lF(CC);
+          AF.addField(gC, yC, IC, CC, lI(IC, yC, zC, FC))
         }
-        dU[qU][EU] && Object.defineProperty(aU, EU, dU[qU][EU]), ("string" === typeof UU || Sp(UU)) && (dU[RU] || Object.defineProperty(dU, RU, {
+        gC[VC][IC] && Object.defineProperty(zC, IC, gC[VC][IC]), ("string" === typeof CC || hF(CC)) && (gC[HC] || Object.defineProperty(gC, HC, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), dU[RU][HU] = "string" === typeof UU ? pp[UU] : ep(UU.quantized))
+        }), gC[HC][yC] = "string" === typeof CC ? FF[CC] : XF(CC.quantized))
       }
     }
-    const iE = {
+    const TI = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5362,448 +5362,448 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function jE(UU, pU, aU) {
-      const EU = iE[aU],
-        XU = "string" === aU,
-        dU = "boolean" === aU;
-      return function(aU) {
-        const HU = this[fU],
-          hU = HU[pU];
-        if (aU !== hU) {
-          if (void 0 !== aU && null !== aU) {
-            if (!dU && void 0 !== EU && typeof aU !== EU && (!XU || null !== aU)) {
-              const pU = aU && aU.constructor ? ` (${aU.constructor.name})` : "";
-              throw new VE(`a '${EU}' was expected, but '${JSON.stringify(aU)}'${pU} was provided in ${this.constructor.name}#${UU}`)
+    function BI(CC, FC, zC) {
+      const IC = TI[zC],
+        cC = "string" === zC,
+        gC = "boolean" === zC;
+      return function(zC) {
+        const yC = this[PC],
+          GC = yC[FC];
+        if (zC !== GC) {
+          if (void 0 !== zC && null !== zC) {
+            if (!gC && void 0 !== IC && typeof zC !== IC && (!cC || null !== zC)) {
+              const FC = zC && zC.constructor ? ` (${zC.constructor.name})` : "";
+              throw new iI(`a '${IC}' was expected, but '${JSON.stringify(zC)}'${FC} was provided in ${this.constructor.name}#${CC}`)
             }
-            this.constructor[sU](this[KU], pU, cU.ADD)
-          } else void 0 !== hU && null !== hU && this[KU].delete(pU);
-          HU[pU] = aU
+            this.constructor[kC](this[iC], FC, wC.ADD)
+          } else void 0 !== GC && null !== GC && this[iC].delete(FC);
+          yC[FC] = zC
         }
       }
     }
 
-    function eE(UU, pU, aU) {
-      return function(EU) {
-        const XU = this[fU],
-          dU = XU[pU];
-        if (EU !== dU) {
-          if (void 0 !== EU && null !== EU) {
-            bE(EU, aU, this, UU);
-            const XU = this[KU],
-              HU = this.constructor;
-            void 0 !== dU && null !== dU && dU[KU] ? (XU.root?.remove(dU[KU]), HU[sU](XU, pU, cU.DELETE_AND_ADD)) : HU[sU](XU, pU, cU.ADD), EU[KU]?.setParent(this, XU.root, pU)
-          } else void 0 !== dU && null !== dU && this[KU].delete(pU);
-          XU[pU] = EU
+    function XI(CC, FC, zC) {
+      return function(IC) {
+        const cC = this[PC],
+          gC = cC[FC];
+        if (IC !== gC) {
+          if (void 0 !== IC && null !== IC) {
+            tI(IC, zC, this, CC);
+            const cC = this[iC],
+              yC = this.constructor;
+            void 0 !== gC && null !== gC && gC[iC] ? (cC.root?.remove(gC[iC]), yC[kC](cC, FC, wC.DELETE_AND_ADD)) : yC[kC](cC, FC, wC.ADD), IC[iC]?.setParent(this, cC.root, FC)
+          } else void 0 !== gC && null !== gC && this[iC].delete(FC);
+          cC[FC] = IC
         }
       }
     }
 
-    function QE(UU, pU, aU, EU) {
-      const XU = EU.constructor === TE,
-        dU = EU.constructor === WE;
-      return function(UU) {
-        const EU = this[fU],
-          HU = EU[pU];
-        if (UU !== HU) {
-          if (void 0 !== UU && null !== UU) {
-            if (!XU || UU instanceof TE)
-              if (!dU || UU instanceof WE) UU[VU] = aU;
+    function mI(CC, FC, zC, IC) {
+      const cC = IC.constructor === UI,
+        gC = IC.constructor === PI;
+      return function(CC) {
+        const IC = this[PC],
+          yC = IC[FC];
+        if (CC !== yC) {
+          if (void 0 !== CC && null !== CC) {
+            if (!cC || CC instanceof UI)
+              if (!gC || CC instanceof PI) CC[tC] = zC;
               else {
-                const pU = new WE;
-                if (pU[VU] = aU, UU instanceof Map) UU.forEach(((UU, aU) => pU.set(aU, UU)));
+                const FC = new PI;
+                if (FC[tC] = zC, CC instanceof Map) CC.forEach(((CC, zC) => FC.set(zC, CC)));
                 else
-                  for (const aU in UU) pU.set(aU, UU[aU]);
-                UU = pU
+                  for (const zC in CC) FC.set(zC, CC[zC]);
+                CC = FC
               }
             else {
-              const pU = new TE;
-              pU[VU] = aU, pU.push(...UU), UU = pU
+              const FC = new UI;
+              FC[tC] = zC, FC.push(...CC), CC = FC
             }
-            const EU = this[KU],
-              hU = this.constructor;
-            void 0 !== HU && null !== HU && HU[KU] ? (EU.root?.remove(HU[KU]), hU[sU](EU, pU, cU.DELETE_AND_ADD)) : hU[sU](EU, pU, cU.ADD), UU[KU]?.setParent(this, EU.root, pU)
-          } else void 0 !== HU && null !== HU && this[KU].delete(pU);
-          EU[pU] = UU
+            const IC = this[iC],
+              GC = this.constructor;
+            void 0 !== yC && null !== yC && yC[iC] ? (IC.root?.remove(yC[iC]), GC[kC](IC, FC, wC.DELETE_AND_ADD)) : GC[kC](IC, FC, wC.ADD), CC[iC]?.setParent(this, IC.root, FC)
+          } else void 0 !== yC && null !== yC && this[iC].delete(FC);
+          IC[FC] = CC
         }
       }
     }
 
-    function tE(UU, pU, aU) {
-      return function(EU) {
-        const XU = this[fU],
-          dU = XU[pU];
-        if (void 0 !== EU && null !== EU) {
-          if ("number" !== typeof EU) throw new VE(`a 'number' was expected, but '${JSON.stringify(EU)}' was provided in ${this.constructor.name}#${UU}`);
-          if ((EU = jp(aU, ip(aU, EU))) === dU) return;
-          this.constructor[sU](this[KU], pU, cU.ADD)
+    function LI(CC, FC, zC) {
+      return function(IC) {
+        const cC = this[PC],
+          gC = cC[FC];
+        if (void 0 !== IC && null !== IC) {
+          if ("number" !== typeof IC) throw new iI(`a 'number' was expected, but '${JSON.stringify(IC)}' was provided in ${this.constructor.name}#${CC}`);
+          if ((IC = BF(zC, TF(zC, IC))) === gC) return;
+          this.constructor[kC](this[iC], FC, wC.ADD)
         } else {
-          if (EU === dU) return;
-          void 0 !== dU && null !== dU && this[KU].delete(pU)
+          if (IC === gC) return;
+          void 0 !== gC && null !== gC && this[iC].delete(FC)
         }
-        XU[pU] = EU
+        cC[FC] = IC
       }
     }
 
-    function JE(UU, pU, aU, EU) {
-      let cU;
-      return cU = EU ? QE(0, pU, aU, EU) : "string" === typeof aU ? jE(UU, pU, aU) : Sp(aU) ? tE(UU, pU, aU.quantized) : eE(UU, pU, aU), {
+    function lI(CC, FC, zC, IC) {
+      let wC;
+      return wC = IC ? mI(0, FC, zC, IC) : "string" === typeof zC ? BI(CC, FC, zC) : hF(zC) ? LI(CC, FC, zC.quantized) : XI(CC, FC, zC), {
         get: function() {
-          return this[fU][pU]
+          return this[PC][FC]
         },
-        set: cU,
+        set: wC,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function yE() {
-      let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(pU, aU) {
-        const EU = Op.initialize(pU.constructor);
-        Op.setDeprecated(EU, aU), UU && (EU[qU] ??= {}, EU[qU][aU] = {
+    function eI() {
+      let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(FC, zC) {
+        const IC = AF.initialize(FC.constructor);
+        AF.setDeprecated(IC, zC), CC && (IC[VC] ??= {}, IC[VC][zC] = {
           get: function() {
-            throw new Error(`${aU} is deprecated.`)
+            throw new Error(`${zC} is deprecated.`)
           },
-          set: function(UU) {},
+          set: function(CC) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(pU, aU, EU[qU][aU]))
+        }, Object.defineProperty(FC, zC, IC[VC][zC]))
       }
     }
-    let kE = !1;
+    let sI = !1;
 
-    function oE(UU, pU, aU) {
-      kE || (kE = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let EU in pU) SE(pU[EU], aU)(UU.prototype, EU);
-      return UU
+    function jI(CC, FC, zC) {
+      sI || (sI = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let IC in FC) hI(FC[IC], zC)(CC.prototype, IC);
+      return CC
     }
 
-    function gE(UU) {
-      if (UU && "object" === typeof UU) {
-        if (void 0 !== UU.array) return () => new TE;
-        if (void 0 !== UU.map) return () => new WE;
-        if (void 0 !== UU.set) return () => new lE;
-        if (void 0 !== UU.collection) return () => new qE;
-        if (void 0 !== UU.stream) return () => new RE
-      } else if ("function" === typeof UU && Uc.is(UU) && (!UU.prototype.initialize || 0 === UU.prototype.initialize.length)) return () => new UU
+    function KI(CC) {
+      if (CC && "object" === typeof CC) {
+        if (void 0 !== CC.array) return () => new UI;
+        if (void 0 !== CC.map) return () => new PI;
+        if (void 0 !== CC.set) return () => new VI;
+        if (void 0 !== CC.collection) return () => new WI;
+        if (void 0 !== CC.stream) return () => new aI
+      } else if ("function" === typeof CC && oI.is(CC) && (!CC.prototype.initialize || 0 === CC.prototype.initialize.length)) return () => new CC
     }
 
-    function mE(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Uc;
-      if (null == UU || "object" !== typeof UU) throw new Error(`schema(): first argument must be a fields object (got ${typeof UU}).`);
-      const EU = {},
-        cU = {},
-        XU = {},
-        dU = {},
-        HU = (UU, pU) => {
-          "function" === typeof pU ? dU[UU] = pU : pU && "function" === typeof pU.clone ? dU[UU] = () => pU.clone() : XU[UU] = pU
+    function YI(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oI;
+      if (null == CC || "object" !== typeof CC) throw new Error(`schema(): first argument must be a fields object (got ${typeof CC}).`);
+      const IC = {},
+        wC = {},
+        cC = {},
+        gC = {},
+        yC = (CC, FC) => {
+          "function" === typeof FC ? gC[CC] = FC : FC && "function" === typeof FC.clone ? gC[CC] = () => FC.clone() : cC[CC] = FC
         },
-        sU = (UU, pU) => {
-          if (pU.hasDefault) HU(UU, pU.default);
-          else if (!pU.optional) {
-            const aU = gE(pU.type);
-            aU && (dU[UU] = aU)
+        kC = (CC, FC) => {
+          if (FC.hasDefault) yC(CC, FC.default);
+          else if (!FC.optional) {
+            const zC = KI(FC.type);
+            zC && (gC[CC] = zC)
           }
         },
-        hU = {},
-        DU = [],
-        vU = [],
-        AU = {},
-        nU = [],
-        MU = [],
-        KU = {},
-        VU = [];
-      for (const qU in UU) {
-        const aU = UU[qU],
-          XU = `schema(${pU?`'${pU}'`:""}): field '${qU}'`;
-        if (PE(aU)) {
-          const UU = aU.toDefinition();
-          if (UU.noSync) {
-            if (void 0 !== UU.view || UU.unreliable || UU.patchOnly || UU.fullStateOnly || UU.stream) throw new Error(`${XU} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            sU(qU, UU);
+        GC = {},
+        vC = [],
+        pC = [],
+        nC = {},
+        MC = [],
+        NC = [],
+        iC = {},
+        tC = [];
+      for (const VC in CC) {
+        const zC = CC[VC],
+          cC = `schema(${FC?`'${FC}'`:""}): field '${VC}'`;
+        if (RI(zC)) {
+          const CC = zC.toDefinition();
+          if (CC.noSync) {
+            if (void 0 !== CC.view || CC.unreliable || CC.patchOnly || CC.fullStateOnly || CC.stream) throw new Error(`${cC} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            kC(VC, CC);
             continue
           }
-          if (UU.patchOnly && UU.fullStateOnly) throw new Error(`${XU} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const pU = yp(UU.type, XU);
-          if ("function" === typeof pU && !Uc.is(pU)) throw new Error(`${XU} is a synced ref to non-Schema class '${pU.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          EU[qU] = pU, void 0 !== UU.view && (hU[qU] = UU.view), UU.unreliable && DU.push(qU), UU.patchOnly && vU.push(qU), UU.deprecated && (AU[qU] = UU.deprecatedThrows), UU.fullStateOnly && nU.push(qU), UU.stream && MU.push(qU), void 0 !== UU.streamPriority && (KU[qU] = UU.streamPriority), UU.optional && VU.push(qU), sU(qU, UU)
+          if (CC.patchOnly && CC.fullStateOnly) throw new Error(`${cC} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const FC = eF(CC.type, cC);
+          if ("function" === typeof FC && !oI.is(FC)) throw new Error(`${cC} is a synced ref to non-Schema class '${FC.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          IC[VC] = FC, void 0 !== CC.view && (GC[VC] = CC.view), CC.unreliable && vC.push(VC), CC.patchOnly && pC.push(VC), CC.deprecated && (nC[VC] = CC.deprecatedThrows), CC.fullStateOnly && MC.push(VC), CC.stream && NC.push(VC), void 0 !== CC.streamPriority && (iC[VC] = CC.streamPriority), CC.optional && tC.push(VC), kC(VC, CC)
         } else {
-          if ("function" !== typeof aU) throw new Error(`${XU} must be a t.* builder, Schema subclass, or method (got ${typeof aU}).`);
-          Uc.is(aU) ? (EU[qU] = aU, aU.prototype.initialize && 0 !== aU.prototype.initialize.length || (dU[qU] = () => new aU)) : cU[qU] = aU
+          if ("function" !== typeof zC) throw new Error(`${cC} must be a t.* builder, Schema subclass, or method (got ${typeof zC}).`);
+          oI.is(zC) ? (IC[VC] = zC, zC.prototype.initialize && 0 !== zC.prototype.initialize.length || (gC[VC] = () => new zC)) : wC[VC] = zC
         }
       }
-      const bU = UU => {
-          for (const pU in XU) UU[pU] = XU[pU];
-          for (const pU in dU) UU[pU] = dU[pU]()
+      const JC = CC => {
+          for (const FC in cC) CC[FC] = cC[FC];
+          for (const FC in gC) CC[FC] = gC[FC]()
         },
-        CU = () => {
-          const UU = {};
-          return bU(UU), UU
+        fC = () => {
+          const CC = {};
+          return JC(CC), CC
         },
-        rU = UU => {
-          const pU = Object.keys(EU),
-            aU = {};
-          for (const EU in UU) pU.includes(EU) || (aU[EU] = UU[EU]);
-          return aU
+        UC = CC => {
+          const FC = Object.keys(IC),
+            zC = {};
+          for (const IC in CC) FC.includes(IC) || (zC[IC] = CC[IC]);
+          return zC
         },
-        TU = "function" === typeof cU.initialize,
-        fU = cU.initialize ?? aU._initialize,
-        WU = class extends aU {
+        SC = "function" === typeof wC.initialize,
+        PC = wC.initialize ?? zC._initialize,
+        WC = class extends zC {
           constructor() {
-            for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-            const EU = pU[0];
-            void 0 === EU ? (super(), bU(this)) : super(Object.assign(CU(), TU ? rU(EU) : EU)), fU && new.target === WU && fU.apply(this, pU)
+            for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+            const IC = FC[0];
+            void 0 === IC ? (super(), JC(this)) : super(Object.assign(fC(), SC ? UC(IC) : IC)), PC && new.target === WC && PC.apply(this, FC)
           }
         };
-      pU && Object.defineProperty(WU, "name", {
-        value: pU
-      }), Op.setFields(WU, EU), WU._getDefaultValues = CU, WU._initialize = fU, Object.assign(WU.prototype, cU);
-      for (const qU in hU) YE(hU[qU])(WU.prototype, qU);
-      for (const qU of DU) NE(WU.prototype, qU);
-      for (const qU of vU) LE(WU.prototype, qU);
-      for (const qU in AU) yE(AU[qU])(WU.prototype, qU);
-      if (nU.length > 0 || MU.length > 0) {
-        const UU = WU[Symbol.metadata];
-        for (const pU of nU) Op.setFullStateOnly(UU, pU);
-        for (const pU of MU) Op.setStream(UU, pU);
-        for (const pU in KU) Op.setStreamPriority(UU, pU, KU[pU])
+      FC && Object.defineProperty(WC, "name", {
+        value: FC
+      }), AF.setFields(WC, IC), WC._getDefaultValues = fC, WC._initialize = PC, Object.assign(WC.prototype, wC);
+      for (const VC in GC) DI(GC[VC])(WC.prototype, VC);
+      for (const VC of vC) uI(WC.prototype, VC);
+      for (const VC of pC) qI(WC.prototype, VC);
+      for (const VC in nC) eI(nC[VC])(WC.prototype, VC);
+      if (MC.length > 0 || NC.length > 0) {
+        const CC = WC[Symbol.metadata];
+        for (const FC of MC) AF.setFullStateOnly(CC, FC);
+        for (const FC of NC) AF.setStream(CC, FC);
+        for (const FC in iC) AF.setStreamPriority(CC, FC, iC[FC])
       }
-      if (VU.length > 0) {
-        const UU = WU[Symbol.metadata];
-        for (const pU of VU) UU[UU[pU]].optional = !0
+      if (tC.length > 0) {
+        const CC = WC[Symbol.metadata];
+        for (const FC of tC) CC[CC[FC]].optional = !0
       }
-      return WU.extend = (UU, pU) => mE(UU, pU, WU), WU
+      return WC.extend = (CC, FC) => YI(CC, FC, WC), WC
     }
 
-    function wE(UU) {
-      return new Array(UU).fill(0).map(((pU, aU) => aU === UU - 1 ? "\u2514\u2500 " : "   ")).join("")
+    function rI(CC) {
+      return new Array(CC).fill(0).map(((FC, zC) => zC === CC - 1 ? "\u2514\u2500 " : "   ")).join("")
     }
 
-    function OE(UU) {
-      const pU = UU[KU].root,
-        aU = {
+    function AI(CC) {
+      const FC = CC[iC].root,
+        zC = {
           ops: {},
           refs: []
         };
-      let EU = pU.changes.next;
-      for (; EU;) {
-        const UU = EU.changeTree;
-        void 0 !== UU ? (aU.refs.push(`refId#${UU.ref[HU]}`), UU.forEach(((UU, pU) => {
-          if (UU < 0 || !pU) return;
-          const EU = cU[pU];
-          aU.ops[EU] || (aU.ops[EU] = 0), aU.ops[EU]++
-        })), EU = EU.next) : EU = EU.next
+      let IC = FC.changes.next;
+      for (; IC;) {
+        const CC = IC.changeTree;
+        void 0 !== CC ? (zC.refs.push(`refId#${CC.ref[yC]}`), CC.forEach(((CC, FC) => {
+          if (CC < 0 || !FC) return;
+          const IC = wC[FC];
+          zC.ops[IC] || (zC.ops[IC] = 0), zC.ops[IC]++
+        })), IC = IC.next) : IC = IC.next
       }
-      return aU
+      return zC
     }
-    class Uc {
-      static[hU] = ma;
-      static[DU] = nE;
-      [HU];
-      [fU];
-      static initialize(UU) {
-        Object.defineProperty(UU, KU, {
-          value: new ya(UU),
+    class oI {
+      static[GC] = Yz;
+      static[vC] = nI;
+      [yC];
+      [PC];
+      static initialize(CC) {
+        Object.defineProperty(CC, iC, {
+          value: new ez(CC),
           enumerable: !1,
           writable: !0
-        }), UU[fU] = []
+        }), CC[PC] = []
       }
       static initializeForDecoder() {
-        const UU = Object.create(this.prototype);
-        return oa(UU), UU[fU] = [], UU
+        const CC = Object.create(this.prototype);
+        return jz(CC), CC[PC] = [], CC
       }
-      static reset(UU) {
-        const pU = UU?.[KU];
-        if (void 0 === pU || "function" !== typeof pU.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== pU.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${UU.constructor.name}) with multiple parents.`);
-        UU[rU]()
-      } [rU]() {
-        const UU = this.constructor[Symbol.metadata],
-          pU = UU?.[PU] ?? [],
-          aU = this[fU];
-        for (let EU = 0; EU < pU.length; EU++) {
-          const UU = aU[pU[EU]];
-          UU?.[rU]?.()
+      static reset(CC) {
+        const FC = CC?.[iC];
+        if (void 0 === FC || "function" !== typeof FC.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== FC.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${CC.constructor.name}) with multiple parents.`);
+        CC[UC]()
+      } [UC]() {
+        const CC = this.constructor[Symbol.metadata],
+          FC = CC?.[OC] ?? [],
+          zC = this[PC];
+        for (let IC = 0; IC < FC.length; IC++) {
+          const CC = zC[FC[IC]];
+          CC?.[UC]?.()
         }
-        this[KU].recycle(), this[HU] = void 0
+        this[iC].recycle(), this[yC] = void 0
       }
-      static is(UU) {
-        const pU = UU[Symbol.metadata];
-        return "object" === typeof pU && null !== pU
+      static is(CC) {
+        const FC = CC[Symbol.metadata];
+        return "object" === typeof FC && null !== FC
       }
-      static isSchema(UU) {
-        return "function" === typeof UU?.assign
+      static isSchema(CC) {
+        return "function" === typeof CC?.assign
       }
-      static[sU](UU, pU) {
-        let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cU.ADD;
-        UU.change(pU, aU)
+      static[kC](CC, FC) {
+        let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wC.ADD;
+        CC.change(FC, zC)
       }
-      static[vU](UU, pU, aU) {
-        const EU = UU.constructor[Symbol.metadata],
-          cU = EU[pU]?.tag;
-        return void 0 === aU ? void 0 === cU : void 0 === cU || (cU === BE ? aU.isChangeTreeVisible(UU[KU]) : aU.hasTagOnTree(UU[KU], cU))
+      static[pC](CC, FC, zC) {
+        const IC = CC.constructor[Symbol.metadata],
+          wC = IC[FC]?.tag;
+        return void 0 === zC ? void 0 === wC : void 0 === wC || (wC === EI ? zC.isChangeTreeVisible(CC[iC]) : zC.hasTagOnTree(CC[iC], wC))
       }
-      constructor(UU) {
-        Uc.initialize(this), UU && Uc.assignProps(this, UU)
+      constructor(CC) {
+        oI.initialize(this), CC && oI.assignProps(this, CC)
       }
-      assign(UU) {
-        return Uc.assignProps(this, UU), this
+      assign(CC) {
+        return oI.assignProps(this, CC), this
       }
-      static assignProps(UU, pU) {
-        const aU = UU.constructor[Symbol.metadata];
-        if (aU && void 0 !== aU[FU])
-          for (let cU = 0; cU <= aU[FU]; cU++) {
-            const EU = aU[cU];
-            if (!EU) continue;
-            const XU = pU[EU.name];
-            void 0 !== XU && (UU[EU.name] = XU)
+      static assignProps(CC, FC) {
+        const zC = CC.constructor[Symbol.metadata];
+        if (zC && void 0 !== zC[RC])
+          for (let wC = 0; wC <= zC[RC]; wC++) {
+            const IC = zC[wC];
+            if (!IC) continue;
+            const cC = FC[IC.name];
+            void 0 !== cC && (CC[IC.name] = cC)
           }
-        const EU = Object.keys(pU);
-        for (let cU = 0; cU < EU.length; cU++) {
-          const XU = EU[cU];
-          aU && void 0 !== aU[XU] || (UU[XU] = pU[XU])
+        const IC = Object.keys(FC);
+        for (let wC = 0; wC < IC.length; wC++) {
+          const cC = IC[wC];
+          zC && void 0 !== zC[cC] || (CC[cC] = FC[cC])
         }
       }
-      restore(UU) {
-        const pU = this.constructor[Symbol.metadata];
-        for (const aU in pU) {
-          const EU = pU[aU],
-            cU = EU.name,
-            XU = EU.type,
-            dU = UU[cU];
-          if (void 0 !== dU && null !== dU)
-            if ("string" === typeof XU) this[cU] = dU;
-            else if (Uc.is(XU)) {
-            const UU = new XU;
-            UU.restore(dU), this[cU] = UU
-          } else if ("object" === typeof XU) {
-            const UU = Object.keys(XU)[0],
-              pU = XU[UU];
-            if ("map" === UU) {
-              const UU = this[cU];
-              for (const aU in dU)
-                if (Uc.is(pU)) {
-                  const EU = new pU;
-                  EU.restore(dU[aU]), UU.set(aU, EU)
-                } else UU.set(aU, dU[aU])
-            } else if ("array" === UU) {
-              const UU = this[cU];
-              for (let aU = 0; aU < dU.length; aU++)
-                if (Uc.is(pU)) {
-                  const EU = new pU;
-                  EU.restore(dU[aU]), UU.push(EU)
-                } else UU.push(dU[aU])
+      restore(CC) {
+        const FC = this.constructor[Symbol.metadata];
+        for (const zC in FC) {
+          const IC = FC[zC],
+            wC = IC.name,
+            cC = IC.type,
+            gC = CC[wC];
+          if (void 0 !== gC && null !== gC)
+            if ("string" === typeof cC) this[wC] = gC;
+            else if (oI.is(cC)) {
+            const CC = new cC;
+            CC.restore(gC), this[wC] = CC
+          } else if ("object" === typeof cC) {
+            const CC = Object.keys(cC)[0],
+              FC = cC[CC];
+            if ("map" === CC) {
+              const CC = this[wC];
+              for (const zC in gC)
+                if (oI.is(FC)) {
+                  const IC = new FC;
+                  IC.restore(gC[zC]), CC.set(zC, IC)
+                } else CC.set(zC, gC[zC])
+            } else if ("array" === CC) {
+              const CC = this[wC];
+              for (let zC = 0; zC < gC.length; zC++)
+                if (oI.is(FC)) {
+                  const IC = new FC;
+                  IC.restore(gC[zC]), CC.push(IC)
+                } else CC.push(gC[zC])
             }
           }
         }
         return this
       }
-      setDirty(UU, pU) {
-        const aU = this.constructor[Symbol.metadata];
-        this[KU].change(aU[aU[UU]].index, pU)
+      setDirty(CC, FC) {
+        const zC = this.constructor[Symbol.metadata];
+        this[iC].change(zC[zC[CC]].index, FC)
       }
       pauseTracking() {
-        this[KU].pause()
+        this[iC].pause()
       }
       resumeTracking() {
-        this[KU].resume()
+        this[iC].resume()
       }
-      untracked(UU) {
-        return this[KU].untracked(UU)
+      untracked(CC) {
+        return this[iC].untracked(CC)
       }
       get isTrackingPaused() {
-        return this[KU].paused
+        return this[iC].paused
       }
       clone() {
-        const UU = Object.create(this.constructor.prototype);
-        Uc.initialize(UU);
-        const pU = this.constructor[Symbol.metadata];
-        for (const aU in pU) {
-          const EU = pU[aU].name;
-          "object" === typeof this[EU] && "function" === typeof this[EU]?.clone ? UU[EU] = this[EU].clone() : UU[EU] = this[EU]
+        const CC = Object.create(this.constructor.prototype);
+        oI.initialize(CC);
+        const FC = this.constructor[Symbol.metadata];
+        for (const zC in FC) {
+          const IC = FC[zC].name;
+          "object" === typeof this[IC] && "function" === typeof this[IC]?.clone ? CC[IC] = this[IC].clone() : CC[IC] = this[IC]
         }
-        return UU
+        return CC
       }
       toJSON() {
-        const UU = {},
-          pU = this.constructor[Symbol.metadata];
-        for (const aU in pU) {
-          const EU = pU[aU],
-            cU = EU.name;
-          EU.deprecated || null === this[cU] || "undefined" === typeof this[cU] || (UU[cU] = "function" === typeof this[cU].toJSON ? this[cU].toJSON() : this[cU])
+        const CC = {},
+          FC = this.constructor[Symbol.metadata];
+        for (const zC in FC) {
+          const IC = FC[zC],
+            wC = IC.name;
+          IC.deprecated || null === this[wC] || "undefined" === typeof this[wC] || (CC[wC] = "function" === typeof this[wC].toJSON ? this[wC].toJSON() : this[wC])
         }
-        return UU
+        return CC
       }
       discardAllChanges() {
-        this[KU].discardAll()
-      } [AU](UU) {
-        return this[this.constructor[Symbol.metadata][UU].name]
-      } [nU](UU) {
-        this[this.constructor[Symbol.metadata][UU].name] = void 0
+        this[iC].discardAll()
+      } [nC](CC) {
+        return this[this.constructor[Symbol.metadata][CC].name]
+      } [MC](CC) {
+        this[this.constructor[Symbol.metadata][CC].name] = void 0
       }
-      static debugRefIds(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          EU = arguments.length > 3 ? arguments[3] : void 0,
-          cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const XU = pU ? ` - ${JSON.stringify(UU.toJSON())}` : "",
-          dU = UU[KU],
-          sU = UU[HU],
-          hU = EU ? EU.root.refCount[sU] : dU.refCount,
-          DU = hU > 1 ? ` [\xd7${hU}]` : "";
-        let vU = `${wE(aU)}${cU}${UU.constructor.name} (refId: ${sU})${DU}${XU}\n`;
-        return dU.forEachChild(((cU, XU) => {
-          let dU = XU;
-          "number" === typeof XU && UU.$indexes && (dU = UU.$indexes.get(XU) ?? XU);
-          const HU = void 0 !== UU.forEach && void 0 !== dU ? `["${dU}"]: ` : "";
-          vU += this.debugRefIds(cU.ref, pU, aU + 1, EU, HU)
-        })), vU
+      static debugRefIds(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          IC = arguments.length > 3 ? arguments[3] : void 0,
+          wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const cC = FC ? ` - ${JSON.stringify(CC.toJSON())}` : "",
+          gC = CC[iC],
+          kC = CC[yC],
+          GC = IC ? IC.root.refCount[kC] : gC.refCount,
+          vC = GC > 1 ? ` [\xd7${GC}]` : "";
+        let pC = `${rI(zC)}${wC}${CC.constructor.name} (refId: ${kC})${vC}${cC}\n`;
+        return gC.forEachChild(((wC, cC) => {
+          let gC = cC;
+          "number" === typeof cC && CC.$indexes && (gC = CC.$indexes.get(cC) ?? cC);
+          const yC = void 0 !== CC.forEach && void 0 !== gC ? `["${gC}"]: ` : "";
+          pC += this.debugRefIds(wC.ref, FC, zC + 1, IC, yC)
+        })), pC
       }
-      static debugRefIdEncodingOrder(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const aU = [],
-          EU = UU[KU];
-        if ("changes" === pU) {
-          let UU = EU.root.changes?.next;
-          for (; UU;) UU.changeTree && aU.push(UU.changeTree.ref[HU]), UU = UU.next;
-          return aU
+      static debugRefIdEncodingOrder(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const zC = [],
+          IC = CC[iC];
+        if ("changes" === FC) {
+          let CC = IC.root.changes?.next;
+          for (; CC;) CC.changeTree && zC.push(CC.changeTree.ref[yC]), CC = CC.next;
+          return zC
         }
-        const cU = "allFilteredChanges" === pU,
-          XU = new Set,
-          dU = UU => {
-            XU.has(UU) || (XU.add(UU), UU.isFiltered === cU && aU.push(UU.ref[HU]), UU.forEachChild(((UU, pU) => dU(UU))))
+        const wC = "allFilteredChanges" === FC,
+          cC = new Set,
+          gC = CC => {
+            cC.has(CC) || (cC.add(CC), CC.isFiltered === wC && zC.push(CC.ref[yC]), CC.forEachChild(((CC, FC) => gC(CC))))
           };
-        return dU(EU), aU
+        return gC(IC), zC
       }
-      static debugRefIdsFromDecoder(UU) {
-        return this.debugRefIds(UU.state, !1, 0, UU)
+      static debugRefIdsFromDecoder(CC) {
+        return this.debugRefIds(CC.state, !1, 0, CC)
       }
-      static debugChanges(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const aU = UU[KU],
-          EU = pU ? "allChanges" : "changes";
-        let XU = `${UU.constructor.name} (${UU[HU]}) -> .${EU}:\n`;
-        return pU ? aU.forEachLive((UU => {
-          XU += `- [${UU}]: ADD (${JSON.stringify(aU.getValue(Number(UU),!0))})\n`
-        })) : aU.forEach(((UU, pU) => {
-          UU < 0 || !pU || (XU += `- [${UU}]: ${cU[pU]} (${JSON.stringify(aU.getValue(Number(UU),!1))})\n`)
-        })), XU
+      static debugChanges(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const zC = CC[iC],
+          IC = FC ? "allChanges" : "changes";
+        let cC = `${CC.constructor.name} (${CC[yC]}) -> .${IC}:\n`;
+        return FC ? zC.forEachLive((CC => {
+          cC += `- [${CC}]: ADD (${JSON.stringify(zC.getValue(Number(CC),!0))})\n`
+        })) : zC.forEach(((CC, FC) => {
+          CC < 0 || !FC || (cC += `- [${CC}]: ${wC[FC]} (${JSON.stringify(zC.getValue(Number(CC),!1))})\n`)
+        })), cC
       }
     }
-    XU(Uc);
-    const pc = {
+    cC(oI);
+    const Cw = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class ac {
+    class Fw {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const UU = {};
-        for (const pU in this.changeTrees) UU[pU] = this.changeTrees[pU].refCount;
-        return UU
+        const CC = {};
+        for (const FC in this.changeTrees) CC[FC] = this.changeTrees[FC].refCount;
+        return CC
       }
       changes = {
         next: void 0,
@@ -5816,8 +5816,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(UU) {
-        this.types.hasFilters && (UU.flags & ta || (UU.flags |= ta, this.pendingFilterRefresh.push(UU)))
+      enqueueFilterRefresh(CC) {
+        this.types.hasFilters && (CC.flags & Lz || (CC.flags |= Lz, this.pendingFilterRefresh.push(CC)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5825,144 +5825,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(UU) {
-        this._freeViewIds.push(UU)
+      releaseViewId(CC) {
+        this._freeViewIds.push(CC)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(UU) {
-        this.activeViews.set(UU.id, new WeakRef(UU))
+      registerView(CC) {
+        this.activeViews.set(CC.id, new WeakRef(CC))
       }
-      unregisterView(UU) {
-        this.activeViews.delete(UU.id);
-        const pU = UU.id;
-        for (const aU of this.streamTrees) aU._dropView(pU)
+      unregisterView(CC) {
+        this.activeViews.delete(CC.id);
+        const FC = CC.id;
+        for (const zC of this.streamTrees) zC._dropView(FC)
       }
-      forEachActiveView(UU) {
-        for (const [pU, aU] of this.activeViews) {
-          const EU = aU.deref();
-          if (void 0 !== EU) UU(EU);
+      forEachActiveView(CC) {
+        for (const [FC, zC] of this.activeViews) {
+          const IC = zC.deref();
+          if (void 0 !== IC) CC(IC);
           else {
-            this.activeViews.delete(pU);
-            for (const UU of this.streamTrees) UU._dropView(pU)
+            this.activeViews.delete(FC);
+            for (const CC of this.streamTrees) CC._dropView(FC)
           }
         }
       }
-      registerStream(UU) {
-        this.streamTrees.add(UU)
+      registerStream(CC) {
+        this.streamTrees.add(CC)
       }
-      unregisterStream(UU) {
-        this.streamTrees.delete(UU)
+      unregisterStream(CC) {
+        this.streamTrees.delete(CC)
       }
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = UU, this.nextUniqueId = pU
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = CC, this.nextUniqueId = FC
       }
-      add(UU) {
-        const pU = UU.ref;
-        void 0 === pU[HU] && (pc.value = this.nextUniqueId++, Object.defineProperty(pU, HU, pc));
-        const aU = pU[HU],
-          EU = void 0 === this.changeTrees[aU];
-        EU && (this.changeTrees[aU] = UU), UU.needsRestage && (UU.needsRestage = !1, UU.forEachLiveWithCtx(UU, Ka));
-        const cU = EU ? 0 : UU.refCount;
-        return UU.refCount = cU + 1, cU > 0 && this.enqueueFilterRefresh(UU), EU
+      add(CC) {
+        const FC = CC.ref;
+        void 0 === FC[yC] && (Cw.value = this.nextUniqueId++, Object.defineProperty(FC, yC, Cw));
+        const zC = FC[yC],
+          IC = void 0 === this.changeTrees[zC];
+        IC && (this.changeTrees[zC] = CC), CC.needsRestage && (CC.needsRestage = !1, CC.forEachLiveWithCtx(CC, Nz));
+        const wC = IC ? 0 : CC.refCount;
+        return CC.refCount = wC + 1, wC > 0 && this.enqueueFilterRefresh(CC), IC
       }
-      remove(UU) {
-        const pU = UU.refCount - 1;
-        if (pU <= 0) {
-          if (UU.root = void 0, delete this.changeTrees[UU.ref[HU]], UU.isStreamCollection) {
-            const pU = UU.ref;
-            pU._unregister?.(), this.unregisterStream(pU)
+      remove(CC) {
+        const FC = CC.refCount - 1;
+        if (FC <= 0) {
+          if (CC.root = void 0, delete this.changeTrees[CC.ref[yC]], CC.isStreamCollection) {
+            const FC = CC.ref;
+            FC._unregister?.(), this.unregisterStream(FC)
           }
-          this.removeFromQueue(UU), this.removeFromUnreliableQueue(UU), UU.refCount = 0, UU.needsRestage = !0, UU.forEachChild(((pU, aU) => {
-            pU.removeParent(UU.ref) && (void 0 === pU.parentRef || pU.refCount > 0 ? this.remove(pU) : this.moveNextToParent(pU))
+          this.removeFromQueue(CC), this.removeFromUnreliableQueue(CC), CC.refCount = 0, CC.needsRestage = !0, CC.forEachChild(((FC, zC) => {
+            FC.removeParent(CC.ref) && (void 0 === FC.parentRef || FC.refCount > 0 ? this.remove(FC) : this.moveNextToParent(FC))
           }))
-        } else UU.refCount = pU, this.enqueueFilterRefresh(UU), this.recursivelyMoveNextToParent(UU);
-        return pU
+        } else CC.refCount = FC, this.enqueueFilterRefresh(CC), this.recursivelyMoveNextToParent(CC);
+        return FC
       }
-      recursivelyMoveNextToParent(UU) {
-        this.moveNextToParent(UU), UU.forEachChild(((UU, pU) => this.recursivelyMoveNextToParent(UU)))
+      recursivelyMoveNextToParent(CC) {
+        this.moveNextToParent(CC), CC.forEachChild(((CC, FC) => this.recursivelyMoveNextToParent(CC)))
       }
-      moveNextToParent(UU) {
-        UU.changesNode && this._moveNextToParentInList(this.changes, UU, UU.changesNode, "changesNode"), UU.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, UU, UU.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(CC) {
+        CC.changesNode && this._moveNextToParentInList(this.changes, CC, CC.changesNode, "changesNode"), CC.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, CC, CC.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(UU, pU, aU, EU) {
-        const cU = pU.parent;
-        if (!cU || !cU[KU]) return;
-        const XU = cU[KU][EU];
-        XU && XU !== aU && (aU.position > XU.position || (aU.prev ? aU.prev.next = aU.next : UU.next = aU.next, aU.next ? aU.next.prev = aU.prev : UU.tail = aU.prev, aU.prev = UU.tail, aU.next = void 0, UU.tail.next = aU, UU.tail = aU, aU.position = UU.nextPosition++))
+      _moveNextToParentInList(CC, FC, zC, IC) {
+        const wC = FC.parent;
+        if (!wC || !wC[iC]) return;
+        const cC = wC[iC][IC];
+        cC && cC !== zC && (zC.position > cC.position || (zC.prev ? zC.prev.next = zC.next : CC.next = zC.next, zC.next ? zC.next.prev = zC.prev : CC.tail = zC.prev, zC.prev = CC.tail, zC.next = void 0, CC.tail.next = zC, CC.tail = zC, zC.position = CC.nextPosition++))
       }
-      enqueueChangeTree(UU) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU.changesNode) || (UU.changesNode = this._appendToList(this.changes, UU))
+      enqueueChangeTree(CC) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC.changesNode) || (CC.changesNode = this._appendToList(this.changes, CC))
       }
-      enqueueUnreliable(UU) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UU.unreliableChangesNode) || (UU.unreliableChangesNode = this._appendToList(this.unreliableChanges, UU))
+      enqueueUnreliable(CC) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC.unreliableChangesNode) || (CC.unreliableChangesNode = this._appendToList(this.unreliableChanges, CC))
       }
-      _appendToList(UU, pU) {
-        const aU = this._nodePool;
-        let EU;
-        return aU.length > 0 ? (EU = aU.pop(), EU.changeTree = pU, EU.next = void 0, EU.prev = void 0) : EU = {
-          changeTree: pU,
+      _appendToList(CC, FC) {
+        const zC = this._nodePool;
+        let IC;
+        return zC.length > 0 ? (IC = zC.pop(), IC.changeTree = FC, IC.next = void 0, IC.prev = void 0) : IC = {
+          changeTree: FC,
           next: void 0,
           prev: void 0,
           position: 0
-        }, UU.next ? (EU.prev = UU.tail, UU.tail.next = EU, UU.tail = EU) : (UU.nextPosition = 0, UU.next = EU, UU.tail = EU), EU.position = UU.nextPosition++, EU
+        }, CC.next ? (IC.prev = CC.tail, CC.tail.next = IC, CC.tail = IC) : (CC.nextPosition = 0, CC.next = IC, CC.tail = IC), IC.position = CC.nextPosition++, IC
       }
-      releaseNode(UU) {
-        UU.changeTree = void 0, UU.prev = void 0, UU.next = void 0, this._nodePool.push(UU)
+      releaseNode(CC) {
+        CC.changeTree = void 0, CC.prev = void 0, CC.next = void 0, this._nodePool.push(CC)
       }
-      removeFromQueue(UU) {
-        return this._removeNode(this.changes, UU, UU.changesNode, "changesNode")
+      removeFromQueue(CC) {
+        return this._removeNode(this.changes, CC, CC.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(UU) {
-        return this._removeNode(this.unreliableChanges, UU, UU.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(CC) {
+        return this._removeNode(this.unreliableChanges, CC, CC.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(UU, pU, aU, EU) {
-        return !(!aU || aU.changeTree !== pU) && (aU.prev ? aU.prev.next = aU.next : UU.next = aU.next, aU.next ? aU.next.prev = aU.prev : UU.tail = aU.prev, pU[EU] = void 0, this.releaseNode(aU), !0)
+      _removeNode(CC, FC, zC, IC) {
+        return !(!zC || zC.changeTree !== FC) && (zC.prev ? zC.prev.next = zC.next : CC.next = zC.next, zC.next ? zC.next.prev = zC.prev : CC.tail = zC.prev, FC[IC] = void 0, this.releaseNode(zC), !0)
       }
     }
 
-    function Ec(UU, pU) {
-      if (-1 === pU || pU >= UU.length) return !1;
-      const aU = UU.length - 1;
-      for (let EU = pU; EU < aU; EU++) UU[EU] = UU[EU + 1];
-      return UU.length = aU, !0
+    function zw(CC, FC) {
+      if (-1 === FC || FC >= CC.length) return !1;
+      const zC = CC.length - 1;
+      for (let IC = FC; IC < zC; IC++) CC[IC] = CC[IC + 1];
+      return CC.length = zC, !0
     }
 
-    function cc(UU, pU, aU) {
-      const EU = ~aU,
-        cU = UU.changeTrees;
-      for (const XU in cU) {
-        const UU = cU[XU],
-          aU = UU.visibleViews;
-        void 0 !== aU && pU < aU.length && (aU[pU] &= EU);
-        const dU = UU.subscribedViews;
-        void 0 !== dU && pU < dU.length && (dU[pU] &= EU);
-        const HU = UU.tagViews;
-        void 0 !== HU && HU.forEach((UU => {
-          pU < UU.length && (UU[pU] &= EU)
+    function Iw(CC, FC, zC) {
+      const IC = ~zC,
+        wC = CC.changeTrees;
+      for (const cC in wC) {
+        const CC = wC[cC],
+          zC = CC.visibleViews;
+        void 0 !== zC && FC < zC.length && (zC[FC] &= IC);
+        const gC = CC.subscribedViews;
+        void 0 !== gC && FC < gC.length && (gC[FC] &= IC);
+        const yC = CC.tagViews;
+        void 0 !== yC && yC.forEach((CC => {
+          FC < CC.length && (CC[FC] &= IC)
         }))
       }
     }
-    const Xc = new FinalizationRegistry((UU => {
+    const ww = new FinalizationRegistry((CC => {
       let {
-        root: pU,
-        id: aU,
-        slot: EU,
-        bit: cU
-      } = UU;
-      cc(pU, EU, cU), pU.activeViews.delete(aU);
-      for (const XU of pU.streamTrees) XU._dropView(aU);
-      pU.releaseViewId(aU)
+        root: FC,
+        id: zC,
+        slot: IC,
+        bit: wC
+      } = CC;
+      Iw(FC, IC, wC), FC.activeViews.delete(zC);
+      for (const cC of FC.streamTrees) cC._dropView(zC);
+      FC.releaseViewId(zC)
     }));
 
-    function dc(UU) {
-      if (void 0 === UU) return "undefined";
-      if (null === UU) return "null";
-      const pU = typeof UU;
-      return "string" === pU ? JSON.stringify(UU.length > 30 ? `${UU.slice(0,30)}\u2026` : UU) : "object" !== pU && "function" !== pU ? `${pU} ${String(UU)}` : Array.isArray(UU) ? `Array(${UU.length})` : UU.constructor?.name ?? "Object"
+    function gw(CC) {
+      if (void 0 === CC) return "undefined";
+      if (null === CC) return "null";
+      const FC = typeof CC;
+      return "string" === FC ? JSON.stringify(CC.length > 30 ? `${CC.slice(0,30)}\u2026` : CC) : "object" !== FC && "function" !== FC ? `${FC} ${String(CC)}` : Array.isArray(CC) ? `Array(${CC.length})` : CC.constructor?.name ?? "Object"
     }
-    class Hc {
+    class yw {
       iterable;
       items;
       id = -1;
@@ -5971,373 +5971,373 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = UU, UU && (this.items = [])
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = CC, CC && (this.items = [])
       }
-      _bindRoot(UU) {
-        void 0 === this._root && (this._root = UU, this.id = UU.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), UU.registerView(this), Xc.register(this, {
-          root: UU,
+      _bindRoot(CC) {
+        void 0 === this._root && (this._root = CC, this.id = CC.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), CC.registerView(this), ww.register(this, {
+          root: CC,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), cc(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), Xc.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), Iw(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), ww.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(UU) {
-        const pU = UU.visibleViews,
-          aU = this._slot;
-        return void 0 !== pU && aU < pU.length && 0 !== (pU[aU] & this._bit)
+      isVisible(CC) {
+        const FC = CC.visibleViews,
+          zC = this._slot;
+        return void 0 !== FC && zC < FC.length && 0 !== (FC[zC] & this._bit)
       }
-      markVisible(UU) {
-        const pU = this._slot;
-        let aU = UU.visibleViews;
-        for (void 0 === aU && (aU = UU.visibleViews = []); aU.length <= pU;) aU.push(0);
-        aU[pU] |= this._bit
+      markVisible(CC) {
+        const FC = this._slot;
+        let zC = CC.visibleViews;
+        for (void 0 === zC && (zC = CC.visibleViews = []); zC.length <= FC;) zC.push(0);
+        zC[FC] |= this._bit
       }
-      unmarkVisible(UU) {
-        const pU = UU.visibleViews;
-        if (void 0 === pU) return;
-        const aU = this._slot;
-        aU < pU.length && (pU[aU] &= ~this._bit)
+      unmarkVisible(CC) {
+        const FC = CC.visibleViews;
+        if (void 0 === FC) return;
+        const zC = this._slot;
+        zC < FC.length && (FC[zC] &= ~this._bit)
       }
-      isSubscribed(UU) {
-        const pU = UU.subscribedViews,
-          aU = this._slot;
-        return void 0 !== pU && aU < pU.length && 0 !== (pU[aU] & this._bit)
+      isSubscribed(CC) {
+        const FC = CC.subscribedViews,
+          zC = this._slot;
+        return void 0 !== FC && zC < FC.length && 0 !== (FC[zC] & this._bit)
       }
-      _setSubscribed(UU) {
-        const pU = this._slot;
-        let aU = UU.subscribedViews;
-        for (void 0 === aU && (aU = UU.subscribedViews = []); aU.length <= pU;) aU.push(0);
-        aU[pU] |= this._bit
+      _setSubscribed(CC) {
+        const FC = this._slot;
+        let zC = CC.subscribedViews;
+        for (void 0 === zC && (zC = CC.subscribedViews = []); zC.length <= FC;) zC.push(0);
+        zC[FC] |= this._bit
       }
-      _clearSubscribed(UU) {
-        const pU = UU.subscribedViews;
-        if (void 0 === pU) return;
-        const aU = this._slot;
-        aU < pU.length && (pU[aU] &= ~this._bit)
+      _clearSubscribed(CC) {
+        const FC = CC.subscribedViews;
+        if (void 0 === FC) return;
+        const zC = this._slot;
+        zC < FC.length && (FC[zC] &= ~this._bit)
       }
-      hasTagOnTree(UU, pU) {
-        const aU = UU.tagViews;
-        if (void 0 === aU) return !1;
-        const EU = this._slot,
-          cU = this._bit;
-        for (let XU = pU; 0 !== XU; XU &= XU - 1) {
-          const UU = aU.get(XU & -XU);
-          if (void 0 !== UU && EU < UU.length && 0 !== (UU[EU] & cU)) return !0
+      hasTagOnTree(CC, FC) {
+        const zC = CC.tagViews;
+        if (void 0 === zC) return !1;
+        const IC = this._slot,
+          wC = this._bit;
+        for (let cC = FC; 0 !== cC; cC &= cC - 1) {
+          const CC = zC.get(cC & -cC);
+          if (void 0 !== CC && IC < CC.length && 0 !== (CC[IC] & wC)) return !0
         }
         return !1
       }
-      addTag(UU, pU) {
-        if (pU === BE) return;
-        let aU = UU.tagViews;
-        void 0 === aU && (aU = UU.tagViews = new Map);
-        const EU = this._slot,
-          cU = this._bit;
-        for (let XU = pU; XU > 0; XU &= XU - 1) {
-          const UU = XU & -XU;
-          let pU = aU.get(UU);
-          for (void 0 === pU && (pU = [], aU.set(UU, pU)); pU.length <= EU;) pU.push(0);
-          pU[EU] |= cU
+      addTag(CC, FC) {
+        if (FC === EI) return;
+        let zC = CC.tagViews;
+        void 0 === zC && (zC = CC.tagViews = new Map);
+        const IC = this._slot,
+          wC = this._bit;
+        for (let cC = FC; cC > 0; cC &= cC - 1) {
+          const CC = cC & -cC;
+          let FC = zC.get(CC);
+          for (void 0 === FC && (FC = [], zC.set(CC, FC)); FC.length <= IC;) FC.push(0);
+          FC[IC] |= wC
         }
       }
-      removeTag(UU, pU) {
-        if (pU === BE) return;
-        const aU = UU.tagViews;
-        if (void 0 === aU) return;
-        const EU = this._slot,
-          cU = ~this._bit;
-        for (let XU = pU; XU > 0; XU &= XU - 1) {
-          const UU = aU.get(XU & -XU);
-          void 0 !== UU && EU < UU.length && (UU[EU] &= cU)
+      removeTag(CC, FC) {
+        if (FC === EI) return;
+        const zC = CC.tagViews;
+        if (void 0 === zC) return;
+        const IC = this._slot,
+          wC = ~this._bit;
+        for (let cC = FC; cC > 0; cC &= cC - 1) {
+          const CC = zC.get(cC & -cC);
+          void 0 !== CC && IC < CC.length && (CC[IC] &= wC)
         }
       }
-      removeAllTagsOnTree(UU) {
-        const pU = UU.tagViews;
-        if (void 0 === pU) return;
-        const aU = this._slot,
-          EU = ~this._bit;
-        pU.forEach((UU => {
-          aU < UU.length && (UU[aU] &= EU)
+      removeAllTagsOnTree(CC) {
+        const FC = CC.tagViews;
+        if (void 0 === FC) return;
+        const zC = this._slot,
+          IC = ~this._bit;
+        FC.forEach((CC => {
+          zC < CC.length && (CC[zC] &= IC)
         }))
       }
-      add(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BE,
-          aU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(UU, pU, aU, !1)
+      add(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI,
+          zC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(CC, FC, zC, !1)
       }
-      _addImmediate(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BE;
-        this._add(UU, pU, !0, !0)
+      _addImmediate(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI;
+        this._add(CC, FC, !0, !0)
       }
-      _add(UU, pU, aU, EU) {
-        const XU = UU?.[KU];
-        if (!XU) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${dc(UU)}`), !1;
-        const dU = XU.parent;
-        if (!dU && 0 !== UU[HU]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${XU.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== XU.root && this._bindRoot(XU.root);
-        const sU = dU?.[KU];
-        if (!EU && sU?.isStreamCollection) return Bp(dU, this.id, XU.parentIndex), !0;
-        const hU = UU.constructor[Symbol.metadata],
-          DU = this.isVisible(XU);
-        if (!this.iterable || !aU || DU && -1 !== this.items.indexOf(UU) || this.items.push(UU), this.markVisible(XU), aU && dU && this.addParentOf(XU, pU), !EU && XU.isStreamCollection) return !0;
-        if (pU === BE && XU.isNew) return this._markSubtreeVisible(XU, pU), !1;
-        let vU = this.changes.get(UU[HU]);
-        void 0 === vU && (vU = new Map, this.changes.set(UU[HU], vU));
-        let AU = !1;
-        const nU = XU.encDescriptor.tags;
-        if (XU.forEachChild(((UU, aU) => {
-            const EU = nU[aU];
-            if (void 0 !== EU) {
-              if (!(EU === BE || pU !== BE && 0 !== (EU & pU))) return
+      _add(CC, FC, zC, IC) {
+        const cC = CC?.[iC];
+        if (!cC) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${gw(CC)}`), !1;
+        const gC = cC.parent;
+        if (!gC && 0 !== CC[yC]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${cC.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== cC.root && this._bindRoot(cC.root);
+        const kC = gC?.[iC];
+        if (!IC && kC?.isStreamCollection) return QF(gC, this.id, cC.parentIndex), !0;
+        const GC = CC.constructor[Symbol.metadata],
+          vC = this.isVisible(cC);
+        if (!this.iterable || !zC || vC && -1 !== this.items.indexOf(CC) || this.items.push(CC), this.markVisible(cC), zC && gC && this.addParentOf(cC, FC), !IC && cC.isStreamCollection) return !0;
+        if (FC === EI && cC.isNew) return this._markSubtreeVisible(cC, FC), !1;
+        let pC = this.changes.get(CC[yC]);
+        void 0 === pC && (pC = new Map, this.changes.set(CC[yC], pC));
+        let nC = !1;
+        const MC = cC.encDescriptor.tags;
+        if (cC.forEachChild(((CC, zC) => {
+            const IC = MC[zC];
+            if (void 0 !== IC) {
+              if (!(IC === EI || FC !== EI && 0 !== (IC & FC))) return
             }
-            this.add(UU.ref, pU, !1) && (AU = !0)
-          })), pU !== BE) {
-          this.addTag(XU, pU);
-          const UU = hU?.[ZU];
-          if (void 0 !== UU)
-            for (let aU = pU; aU > 0; aU &= aU - 1) UU[aU & -aU]?.forEach((UU => {
-              XU.getChange(UU) !== cU.DELETE && vU.set(UU, cU.ADD)
+            this.add(CC.ref, FC, !1) && (nC = !0)
+          })), FC !== EI) {
+          this.addTag(cC, FC);
+          const CC = GC?.[xC];
+          if (void 0 !== CC)
+            for (let zC = FC; zC > 0; zC &= zC - 1) CC[zC & -zC]?.forEach((CC => {
+              cC.getChange(CC) !== wC.DELETE && pC.set(CC, wC.ADD)
             }))
         }
-        if ((pU === BE || !DU) && (!XU.isNew || AU))
-          if (XU.isArray && "string" !== typeof XU.refTarget[VU]) XU.refTarget.items.length > 0 && (vU.set(-1, cU.ADD), AU = !0);
+        if ((FC === EI || !vC) && (!cC.isNew || nC))
+          if (cC.isArray && "string" !== typeof cC.refTarget[tC]) cC.refTarget.items.length > 0 && (pC.set(-1, wC.ADD), nC = !0);
           else {
-            const UU = XU.encDescriptor.tags;
-            XU.forEachLive((aU => {
-              const EU = UU[aU];
-              (void 0 === EU || EU === BE || pU !== BE && 0 !== (EU & pU)) && (vU.set(aU, cU.ADD), AU = !0)
+            const CC = cC.encDescriptor.tags;
+            cC.forEachLive((zC => {
+              const IC = CC[zC];
+              (void 0 === IC || IC === EI || FC !== EI && 0 !== (IC & FC)) && (pC.set(zC, wC.ADD), nC = !0)
             }))
-          } return AU
+          } return nC
       }
-      _markSubtreeVisible(UU, pU) {
-        const aU = UU.encDescriptor.tags;
-        UU.forEachChild(((UU, EU) => {
-          const cU = aU[EU];
-          if (void 0 !== cU) {
-            if (!(cU === BE || pU !== BE && 0 !== (cU & pU))) return
+      _markSubtreeVisible(CC, FC) {
+        const zC = CC.encDescriptor.tags;
+        CC.forEachChild(((CC, IC) => {
+          const wC = zC[IC];
+          if (void 0 !== wC) {
+            if (!(wC === EI || FC !== EI && 0 !== (wC & FC))) return
           }
-          UU.isNew ? (this.markVisible(UU), this._markSubtreeVisible(UU, pU)) : this._add(UU.ref, pU, !1, !1)
+          CC.isNew ? (this.markVisible(CC), this._markSubtreeVisible(CC, FC)) : this._add(CC.ref, FC, !1, !1)
         }))
       }
-      addParentOf(UU, pU) {
-        const aU = UU.parent[KU],
-          EU = UU.parentIndex;
-        this.isVisible(aU) || this.markVisible(aU);
-        const XU = aU.parent?.[KU];
-        if (XU && this.addParentOf(aU, pU), aU.hasFilteredFields && aU.getChange(EU) !== cU.DELETE) {
-          let XU = this.changes.get(aU.ref[HU]);
-          void 0 === XU && (XU = new Map, this.changes.set(aU.ref[HU], XU));
-          const dU = aU.encDescriptor.tags[EU];
-          void 0 !== dU && dU !== BE && 0 !== (dU & pU) && this.addTag(aU, pU), XU.set(aU.isArray ? UU : EU, cU.ADD)
+      addParentOf(CC, FC) {
+        const zC = CC.parent[iC],
+          IC = CC.parentIndex;
+        this.isVisible(zC) || this.markVisible(zC);
+        const cC = zC.parent?.[iC];
+        if (cC && this.addParentOf(zC, FC), zC.hasFilteredFields && zC.getChange(IC) !== wC.DELETE) {
+          let cC = this.changes.get(zC.ref[yC]);
+          void 0 === cC && (cC = new Map, this.changes.set(zC.ref[yC], cC));
+          const gC = zC.encDescriptor.tags[IC];
+          void 0 !== gC && gC !== EI && 0 !== (gC & FC) && this.addTag(zC, FC), cC.set(zC.isArray ? CC : IC, wC.ADD)
         }
       }
-      _touchAncestorsOf(UU) {
-        let pU = UU.parent?.[KU];
-        if (void 0 === pU) return;
-        const aU = [];
-        for (; void 0 !== pU;) {
-          if (pU.hasFilteredFields) {
-            const UU = pU.ref[HU];
-            if (this.changes.has(UU)) break;
-            aU.push(pU)
+      _touchAncestorsOf(CC) {
+        let FC = CC.parent?.[iC];
+        if (void 0 === FC) return;
+        const zC = [];
+        for (; void 0 !== FC;) {
+          if (FC.hasFilteredFields) {
+            const CC = FC.ref[yC];
+            if (this.changes.has(CC)) break;
+            zC.push(FC)
           }
-          pU = pU.parent?.[KU]
+          FC = FC.parent?.[iC]
         }
-        for (let EU = aU.length - 1; EU >= 0; EU--) this.changes.set(aU[EU].ref[HU], new Map)
+        for (let IC = zC.length - 1; IC >= 0; IC--) this.changes.set(zC[IC].ref[yC], new Map)
       }
-      remove(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BE,
-          aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const EU = UU?.[KU];
-        if (!EU) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${dc(UU)}`), this;
-        const XU = EU.parent?.[KU];
-        if (XU?.isStreamCollection) return this.unmarkVisible(EU), this.iterable && !aU && Ec(this.items, this.items.indexOf(UU)), Yp(EU.parent, this.id, EU.parent[HU], EU.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(EU), this;
-        if (EU.isStreamCollection) {
-          this.unmarkVisible(EU), this.iterable && !aU && Ec(this.items, this.items.indexOf(UU));
-          const pU = EU.ref,
-            XU = pU._stream;
-          if (void 0 !== XU) {
-            XU.pendingByView.get(this.id)?.clear();
-            const UU = XU.sentByView.get(this.id);
-            if (void 0 !== UU && UU.size > 0) {
-              const aU = pU[HU];
-              let EU = this.changes.get(aU);
-              void 0 === EU && (EU = new Map, this.changes.set(aU, EU));
-              for (const pU of UU) EU.set(pU, cU.DELETE);
-              UU.clear()
+      remove(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI,
+          zC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const IC = CC?.[iC];
+        if (!IC) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${gw(CC)}`), this;
+        const cC = IC.parent?.[iC];
+        if (cC?.isStreamCollection) return this.unmarkVisible(IC), this.iterable && !zC && zw(this.items, this.items.indexOf(CC)), DF(IC.parent, this.id, IC.parent[yC], IC.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(IC), this;
+        if (IC.isStreamCollection) {
+          this.unmarkVisible(IC), this.iterable && !zC && zw(this.items, this.items.indexOf(CC));
+          const FC = IC.ref,
+            cC = FC._stream;
+          if (void 0 !== cC) {
+            cC.pendingByView.get(this.id)?.clear();
+            const CC = cC.sentByView.get(this.id);
+            if (void 0 !== CC && CC.size > 0) {
+              const zC = FC[yC];
+              let IC = this.changes.get(zC);
+              void 0 === IC && (IC = new Map, this.changes.set(zC, IC));
+              for (const FC of CC) IC.set(FC, wC.DELETE);
+              CC.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(EU), this.iterable && !aU && Ec(this.items, this.items.indexOf(UU));
-        const dU = EU.ref,
-          sU = dU.constructor[Symbol.metadata],
-          hU = dU[HU];
-        this._touchAncestorsOf(EU);
-        let DU = this.changes.get(hU);
-        if (void 0 === DU && (DU = new Map, this.changes.set(hU, DU)), pU === BE) {
-          const UU = EU.parent;
-          if (UU && !Op.isValidInstance(UU) && EU.isFiltered) {
-            const pU = XU.isArray ? EU : EU.parentIndex,
-              aU = UU[HU];
-            let dU = this.changes.get(aU);
-            void 0 === dU ? (dU = new Map, this.changes.set(aU, dU)) : dU.get(pU) === cU.ADD && this._dropPendingEntries(EU), dU.set(pU, cU.DELETE), this._recursiveDeleteVisibleChangeTree(EU)
-          } else sU?.[IU]?.forEach((UU => this._removeViewField(EU, DU, UU)))
+        this.unmarkVisible(IC), this.iterable && !zC && zw(this.items, this.items.indexOf(CC));
+        const gC = IC.ref,
+          kC = gC.constructor[Symbol.metadata],
+          GC = gC[yC];
+        this._touchAncestorsOf(IC);
+        let vC = this.changes.get(GC);
+        if (void 0 === vC && (vC = new Map, this.changes.set(GC, vC)), FC === EI) {
+          const CC = IC.parent;
+          if (CC && !AF.isValidInstance(CC) && IC.isFiltered) {
+            const FC = cC.isArray ? IC : IC.parentIndex,
+              zC = CC[yC];
+            let gC = this.changes.get(zC);
+            void 0 === gC ? (gC = new Map, this.changes.set(zC, gC)) : gC.get(FC) === wC.ADD && this._dropPendingEntries(IC), gC.set(FC, wC.DELETE), this._recursiveDeleteVisibleChangeTree(IC)
+          } else kC?.[bC]?.forEach((CC => this._removeViewField(IC, vC, CC)))
         } else {
-          const UU = sU?.[ZU];
-          if (void 0 !== UU)
-            for (let aU = pU; aU > 0; aU &= aU - 1) UU[aU & -aU]?.forEach((UU => this._removeViewField(EU, DU, UU)))
+          const CC = kC?.[xC];
+          if (void 0 !== CC)
+            for (let zC = FC; zC > 0; zC &= zC - 1) CC[zC & -zC]?.forEach((CC => this._removeViewField(IC, vC, CC)))
         }
-        return void 0 === pU ? this.removeAllTagsOnTree(EU) : this.removeTag(EU, pU), this
+        return void 0 === FC ? this.removeAllTagsOnTree(IC) : this.removeTag(IC, FC), this
       }
-      has(UU) {
-        return this.isVisible(UU[KU])
+      has(CC) {
+        return this.isVisible(CC[iC])
       }
-      hasTag(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BE;
-        return this.hasTagOnTree(UU[KU], pU)
+      hasTag(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI;
+        return this.hasTagOnTree(CC[iC], FC)
       }
-      subscribe(UU, pU) {
-        const aU = UU?.[KU];
-        if (!aU) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${dc(UU)}`), this;
-        if (void 0 === this._root && void 0 !== aU.root && this._bindRoot(aU.root), void 0 !== pU)
-          if (aU.isStreamCollection) {
-            const aU = Fp(UU);
-            null === pU ? aU.priorityByView?.delete(this.id) : (aU.priorityByView ??= new Map).set(this.id, pU)
+      subscribe(CC, FC) {
+        const zC = CC?.[iC];
+        if (!zC) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${gw(CC)}`), this;
+        if (void 0 === this._root && void 0 !== zC.root && this._bindRoot(zC.root), void 0 !== FC)
+          if (zC.isStreamCollection) {
+            const zC = RF(CC);
+            null === FC ? zC.priorityByView?.delete(this.id) : (zC.priorityByView ??= new Map).set(this.id, FC)
           } else {
-            const pU = UU?.constructor?.name ?? "collection",
-              EU = aU.parent;
-            if (void 0 === EU) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${pU} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const FC = CC?.constructor?.name ?? "collection",
+              IC = zC.parent;
+            if (void 0 === IC) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${FC} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const UU = EU?.constructor?.[Symbol.metadata]?.[aU.parentIndex]?.name,
-                cU = UU ? `${EU.constructor.name}#${UU}` : pU;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${cU} is a ${pU}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const CC = IC?.constructor?.[Symbol.metadata]?.[zC.parentIndex]?.name,
+                wC = CC ? `${IC.constructor.name}#${CC}` : FC;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${wC} is a ${FC}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(aU)) return this;
-        const EU = void 0 !== aU.parent && !this.isVisible(aU);
-        if (EU ? (this.addParentOf(aU, BE), this._add(UU, BE, !1, !1)) : this.markVisible(aU), this._setSubscribed(aU), aU.isStreamCollection) {
-          const pU = UU;
-          aU.forEachChild(((UU, aU) => {
-            Bp(pU, this.id, aU)
+          } if (this.isSubscribed(zC)) return this;
+        const IC = void 0 !== zC.parent && !this.isVisible(zC);
+        if (IC ? (this.addParentOf(zC, EI), this._add(CC, EI, !1, !1)) : this.markVisible(zC), this._setSubscribed(zC), zC.isStreamCollection) {
+          const FC = CC;
+          zC.forEachChild(((CC, zC) => {
+            QF(FC, this.id, zC)
           }))
-        } else EU || aU.forEachChild((UU => {
-          this.markVisible(UU)
+        } else IC || zC.forEachChild((CC => {
+          this.markVisible(CC)
         }));
         return this
       }
-      unsubscribe(UU) {
-        const pU = UU?.[KU];
-        if (!pU) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${dc(UU)}`), this;
-        if (!this.isSubscribed(pU)) return this;
-        this._clearSubscribed(pU);
-        const aU = pU.ref[HU];
-        if (pU.isStreamCollection) {
-          const pU = UU._stream;
-          if (void 0 !== pU) {
-            pU.pendingByView.get(this.id)?.clear();
-            const UU = pU.sentByView.get(this.id);
-            if (void 0 !== UU && UU.size > 0) {
-              let pU = this.changes.get(aU);
-              void 0 === pU && (pU = new Map, this.changes.set(aU, pU));
-              for (const aU of UU) pU.set(aU, cU.DELETE);
-              UU.clear()
+      unsubscribe(CC) {
+        const FC = CC?.[iC];
+        if (!FC) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${gw(CC)}`), this;
+        if (!this.isSubscribed(FC)) return this;
+        this._clearSubscribed(FC);
+        const zC = FC.ref[yC];
+        if (FC.isStreamCollection) {
+          const FC = CC._stream;
+          if (void 0 !== FC) {
+            FC.pendingByView.get(this.id)?.clear();
+            const CC = FC.sentByView.get(this.id);
+            if (void 0 !== CC && CC.size > 0) {
+              let FC = this.changes.get(zC);
+              void 0 === FC && (FC = new Map, this.changes.set(zC, FC));
+              for (const zC of CC) FC.set(zC, wC.DELETE);
+              CC.clear()
             }
           }
         } else {
-          const UU = pU.isArray;
-          let EU = this.changes.get(aU);
-          pU.forEachChild(((pU, XU) => {
-            void 0 === EU && (EU = new Map, this.changes.set(aU, EU)), EU.set(UU ? pU : XU, cU.DELETE), this.unmarkVisible(pU)
+          const CC = FC.isArray;
+          let IC = this.changes.get(zC);
+          FC.forEachChild(((FC, cC) => {
+            void 0 === IC && (IC = new Map, this.changes.set(zC, IC)), IC.set(CC ? FC : cC, wC.DELETE), this.unmarkVisible(FC)
           }))
         }
-        return this.unmarkVisible(pU), this
+        return this.unmarkVisible(FC), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let UU = 0, pU = this.items.length; UU < pU; UU++) this.remove(this.items[UU], BE, !0);
+        for (let CC = 0, FC = this.items.length; CC < FC; CC++) this.remove(this.items[CC], EI, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(UU) {
-        let pU = this.isVisible(UU);
-        if (!pU && UU.isVisibilitySharedWithParent)
-          if (this.isVisible(UU.parent[KU])) this.markVisible(UU), pU = !0;
+      isChangeTreeVisible(CC) {
+        let FC = this.isVisible(CC);
+        if (!FC && CC.isVisibilitySharedWithParent)
+          if (this.isVisible(CC.parent[iC])) this.markVisible(CC), FC = !0;
           else
-            for (let aU = UU.extraParents; void 0 !== aU; aU = aU.next) {
-              const EU = aU.ref[KU];
-              if (EU.isFiltered && this.isVisible(EU)) {
-                this.markVisible(UU), pU = !0;
+            for (let zC = CC.extraParents; void 0 !== zC; zC = zC.next) {
+              const IC = zC.ref[iC];
+              if (IC.isFiltered && this.isVisible(IC)) {
+                this.markVisible(CC), FC = !0;
                 break
               }
             }
-        return pU
+        return FC
       }
-      _recursiveDeleteVisibleChangeTree(UU) {
-        UU.forEachChild((UU => {
-          this.unmarkVisible(UU), this._recursiveDeleteVisibleChangeTree(UU)
+      _recursiveDeleteVisibleChangeTree(CC) {
+        CC.forEachChild((CC => {
+          this.unmarkVisible(CC), this._recursiveDeleteVisibleChangeTree(CC)
         }))
       }
-      _dropPendingEntries(UU) {
-        this.changes.delete(UU.ref[HU]), UU.forEachChild((UU => this._dropPendingEntries(UU)))
+      _dropPendingEntries(CC) {
+        this.changes.delete(CC.ref[yC]), CC.forEachChild((CC => this._dropPendingEntries(CC)))
       }
-      _removeViewField(UU, pU, aU) {
-        const EU = pU.get(aU) === cU.ADD;
-        pU.set(aU, cU.DELETE);
-        const XU = UU.ref[UU.encDescriptor.names[aU]],
-          dU = XU?.[KU];
-        dU && (this.unmarkVisible(dU), this._recursiveDeleteVisibleChangeTree(dU), EU && this._dropPendingEntries(dU))
+      _removeViewField(CC, FC, zC) {
+        const IC = FC.get(zC) === wC.ADD;
+        FC.set(zC, wC.DELETE);
+        const cC = CC.ref[CC.encDescriptor.names[zC]],
+          gC = cC?.[iC];
+        gC && (this.unmarkVisible(gC), this._recursiveDeleteVisibleChangeTree(gC), IC && this._dropPendingEntries(gC))
       }
     }
 
-    function sc(UU) {
-      UU.structSwitchEmitted || (UU.shouldEmitSwitch && (UU.buffer[UU.it.offset++] = 255, pp.number(UU.buffer, UU.ref[HU], UU.it)), UU.structSwitchEmitted = !0)
+    function kw(CC) {
+      CC.structSwitchEmitted || (CC.shouldEmitSwitch && (CC.buffer[CC.it.offset++] = 255, FF.number(CC.buffer, CC.ref[yC], CC.it)), CC.structSwitchEmitted = !0)
     }
 
-    function hc(UU, pU) {
-      Ac(UU, pU, cU.ADD)
+    function Gw(CC, FC) {
+      nw(CC, FC, wC.ADD)
     }
 
-    function Dc(UU, pU) {
-      if (pU._fullSyncGen === UU.gen) return;
-      pU._fullSyncGen = UU.gen;
-      if (!UU.hasView || UU.view.isChangeTreeVisible(pU)) {
-        const aU = pU.encDescriptor;
-        UU.changeTree = pU, UU.ref = pU.ref, UU.encoder = aU.encoder, UU.filter = aU.filter, UU.metadata = aU.metadata, UU.treeIsFiltered = pU.isFiltered, UU.isSchema = aU.isSchema, UU.filterBitmask = aU.filterBitmask, UU.tags = aU.tags, UU.structSwitchEmitted = !1, UU.shouldEmitSwitch = UU.hasView || UU.it.offset > UU.initialOffset || pU !== UU.rootChangeTree, pU.isArray && pU.collDirty.size > 0 && (pU.flags |= 512), ba(pU, UU, hc)
+    function vw(CC, FC) {
+      if (FC._fullSyncGen === CC.gen) return;
+      FC._fullSyncGen = CC.gen;
+      if (!CC.hasView || CC.view.isChangeTreeVisible(FC)) {
+        const zC = FC.encDescriptor;
+        CC.changeTree = FC, CC.ref = FC.ref, CC.encoder = zC.encoder, CC.filter = zC.filter, CC.metadata = zC.metadata, CC.treeIsFiltered = FC.isFiltered, CC.isSchema = zC.isSchema, CC.filterBitmask = zC.filterBitmask, CC.tags = zC.tags, CC.structSwitchEmitted = !1, CC.shouldEmitSwitch = CC.hasView || CC.it.offset > CC.initialOffset || FC !== CC.rootChangeTree, FC.isArray && FC.collDirty.size > 0 && (FC.flags |= 512), tz(FC, CC, Gw)
       }
-      ua(pU, UU, vc)
+      Qz(FC, CC, pw)
     }
 
-    function vc(UU, pU, aU) {
-      Dc(UU, pU)
+    function pw(CC, FC, zC) {
+      vw(CC, FC)
     }
 
-    function Ac(UU, pU, aU) {
-      if (pU < 0) {
-        if (UU.treeIsFiltered !== UU.emitFiltered) return;
-        return sc(UU), void(UU.buffer[UU.it.offset++] = 255 & Math.abs(pU))
+    function nw(CC, FC, zC) {
+      if (FC < 0) {
+        if (CC.treeIsFiltered !== CC.emitFiltered) return;
+        return kw(CC), void(CC.buffer[CC.it.offset++] = 255 & Math.abs(FC))
       }
-      if ((UU.isSchema ? UU.treeIsFiltered || (pU < 32 ? 0 !== (UU.filterBitmask & 1 << pU) : void 0 !== UU.tags[pU]) : UU.treeIsFiltered) !== UU.emitFiltered) return;
-      const EU = UU.isEncodeAll ? cU.ADD : aU;
-      void 0 !== EU && (void 0 === UU.filter || UU.filter(UU.ref, pU, UU.view)) && (sc(UU), UU.encoder(UU.self, UU.buffer, UU.changeTree, pU, EU, UU.it, UU.isEncodeAll, UU.hasView, UU.metadata))
+      if ((CC.isSchema ? CC.treeIsFiltered || (FC < 32 ? 0 !== (CC.filterBitmask & 1 << FC) : void 0 !== CC.tags[FC]) : CC.treeIsFiltered) !== CC.emitFiltered) return;
+      const IC = CC.isEncodeAll ? wC.ADD : zC;
+      void 0 !== IC && (void 0 === CC.filter || CC.filter(CC.ref, FC, CC.view)) && (kw(CC), CC.encoder(CC.self, CC.buffer, CC.changeTree, FC, IC, CC.it, CC.isEncodeAll, CC.hasView, CC.metadata))
     }
 
-    function nc(UU, pU) {
-      const aU = new Uint8Array(UU.length + pU.length);
-      return aU.set(UU, 0), aU.set(pU, UU.length), aU
+    function Mw(CC, FC) {
+      const zC = new Uint8Array(CC.length + FC.length);
+      return zC.set(CC, 0), zC.set(FC, CC.length), zC
     }
-    class Mc {
+    class Nw {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(Mc.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(Nw.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(UU, pU) {
-        this.context = tp.cache(UU.constructor), this.root = pU ?? new ac(this.context), this.setState(UU)
+      constructor(CC, FC) {
+        this.context = LF.cache(CC.constructor), this.root = FC ?? new Fw(this.context), this.setState(CC)
       }
-      setState(UU) {
-        this.state = UU, this.state[KU].setRoot(this.root)
+      setState(CC) {
+        this.state = CC, this.state[iC].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6365,271 +6365,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          pU = arguments.length > 1 ? arguments[1] : void 0,
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.offset;
-        return this._encodeChannel(UU, pU, aU, EU, !1)
+          FC = arguments.length > 1 ? arguments[1] : void 0,
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC.offset;
+        return this._encodeChannel(CC, FC, zC, IC, !1)
       }
       encodeUnreliable() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          pU = arguments.length > 1 ? arguments[1] : void 0,
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU.offset;
-        return this._encodeChannel(UU, pU, aU, EU, !0)
+          FC = arguments.length > 1 ? arguments[1] : void 0,
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC.offset;
+        return this._encodeChannel(CC, FC, zC, IC, !0)
       }
-      _encodeChannel(UU, pU, aU, EU, cU) {
-        this.root.pendingFilterRefresh.length > 0 && Ta(this.root);
-        const XU = void 0 !== pU,
-          dU = this.state[KU],
-          HU = this._encodeCtx;
-        HU.self = this, HU.buffer = aU, HU.it = UU, HU.view = pU, HU.isEncodeAll = !1, HU.hasView = XU, HU.emitFiltered = XU;
-        let sU = cU ? this.root.unreliableChanges : this.root.changes;
-        for (; sU = sU.next;) {
-          const aU = sU.changeTree;
-          if (XU && !pU.isChangeTreeVisible(aU)) continue;
-          const hU = cU ? aU.unreliableRecorder : aU;
-          if (!hU || !hU.has()) continue;
-          const DU = aU.encDescriptor;
-          HU.changeTree = aU, HU.ref = aU.ref, HU.encoder = DU.encoder, HU.filter = DU.filter, HU.metadata = DU.metadata, HU.treeIsFiltered = aU.isFiltered, HU.isSchema = DU.isSchema, HU.filterBitmask = DU.filterBitmask, HU.tags = DU.tags, HU.structSwitchEmitted = !1, HU.isRootTree = aU === dU, HU.shouldEmitSwitch = XU || UU.offset > EU || !HU.isRootTree, hU.forEachWithCtx(HU, Ac)
+      _encodeChannel(CC, FC, zC, IC, wC) {
+        this.root.pendingFilterRefresh.length > 0 && Uz(this.root);
+        const cC = void 0 !== FC,
+          gC = this.state[iC],
+          yC = this._encodeCtx;
+        yC.self = this, yC.buffer = zC, yC.it = CC, yC.view = FC, yC.isEncodeAll = !1, yC.hasView = cC, yC.emitFiltered = cC;
+        let kC = wC ? this.root.unreliableChanges : this.root.changes;
+        for (; kC = kC.next;) {
+          const zC = kC.changeTree;
+          if (cC && !FC.isChangeTreeVisible(zC)) continue;
+          const GC = wC ? zC.unreliableRecorder : zC;
+          if (!GC || !GC.has()) continue;
+          const vC = zC.encDescriptor;
+          yC.changeTree = zC, yC.ref = zC.ref, yC.encoder = vC.encoder, yC.filter = vC.filter, yC.metadata = vC.metadata, yC.treeIsFiltered = zC.isFiltered, yC.isSchema = vC.isSchema, yC.filterBitmask = vC.filterBitmask, yC.tags = vC.tags, yC.structSwitchEmitted = !1, yC.isRootTree = zC === gC, yC.shouldEmitSwitch = cC || CC.offset > IC || !yC.isRootTree, GC.forEachWithCtx(yC, nw)
         }
-        return cU || XU || !this._isStreamBroadcastMode || this._emitStreamBroadcast(aU, UU), UU.offset > aU.byteLength ? (aU = this._resizeBuffer(aU, UU.offset), UU.offset = EU, this._encodeChannel(UU, pU, aU, EU, cU)) : aU.subarray(0, UU.offset)
+        return wC || cC || !this._isStreamBroadcastMode || this._emitStreamBroadcast(zC, CC), CC.offset > zC.byteLength ? (zC = this._resizeBuffer(zC, CC.offset), CC.offset = IC, this._encodeChannel(CC, FC, zC, IC, wC)) : zC.subarray(0, CC.offset)
       }
-      encodeFullSync(UU, pU, aU, EU) {
-        let cU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : UU.offset;
-        this.root.pendingFilterRefresh.length > 0 && Ta(this.root);
-        const XU = void 0 !== EU,
-          dU = this.state[KU],
-          HU = this._encodeCtx;
-        return HU.self = this, HU.buffer = pU, HU.it = UU, HU.view = EU, HU.isEncodeAll = !0, HU.hasView = XU, HU.emitFiltered = aU, HU.gen = ++this._fullSyncGen, HU.initialOffset = cU, HU.rootChangeTree = dU, Dc(HU, dU), UU.offset > pU.byteLength ? (pU = this._resizeBuffer(pU, UU.offset), UU.offset = cU, this.encodeFullSync(UU, pU, aU, EU, cU)) : pU.subarray(0, UU.offset)
+      encodeFullSync(CC, FC, zC, IC) {
+        let wC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CC.offset;
+        this.root.pendingFilterRefresh.length > 0 && Uz(this.root);
+        const cC = void 0 !== IC,
+          gC = this.state[iC],
+          yC = this._encodeCtx;
+        return yC.self = this, yC.buffer = FC, yC.it = CC, yC.view = IC, yC.isEncodeAll = !0, yC.hasView = cC, yC.emitFiltered = zC, yC.gen = ++this._fullSyncGen, yC.initialOffset = wC, yC.rootChangeTree = gC, vw(yC, gC), CC.offset > FC.byteLength ? (FC = this._resizeBuffer(FC, CC.offset), CC.offset = wC, this.encodeFullSync(CC, FC, zC, IC, wC)) : FC.subarray(0, CC.offset)
       }
-      _resizeBuffer(UU, pU) {
-        const aU = Math.ceil(pU / Mc.BUFFER_SIZE) * Mc.BUFFER_SIZE,
-          EU = new Uint8Array(aU);
-        return EU.set(UU), UU === this.sharedBuffer && (this.sharedBuffer = EU), EU
+      _resizeBuffer(CC, FC) {
+        const zC = Math.ceil(FC / Nw.BUFFER_SIZE) * Nw.BUFFER_SIZE,
+          IC = new Uint8Array(zC);
+        return IC.set(CC), CC === this.sharedBuffer && (this.sharedBuffer = IC), IC
       }
       encodeAll() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(UU, pU, !1)
+          FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(CC, FC, !1)
       }
-      encodeAllView(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const cU = aU.offset;
-        return EU = this.encodeFullSync(aU, EU, !0, UU, cU), nc(EU.subarray(0, pU), EU.subarray(cU, aU.offset))
+      encodeAllView(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const wC = zC.offset;
+        return IC = this.encodeFullSync(zC, IC, !0, CC, wC), Mw(IC.subarray(0, FC), IC.subarray(wC, zC.offset))
       }
-      ensureCapacity(UU, pU) {
-        if (pU + Mc.BUFFER_SIZE <= UU.byteLength) return UU;
-        const aU = Math.ceil((pU + Mc.BUFFER_SIZE) / Mc.BUFFER_SIZE) * Mc.BUFFER_SIZE,
-          EU = new Uint8Array(aU);
-        return EU.set(UU.subarray(0, pU)), UU === this.sharedBuffer && (this.sharedBuffer = EU), EU
+      ensureCapacity(CC, FC) {
+        if (FC + Nw.BUFFER_SIZE <= CC.byteLength) return CC;
+        const zC = Math.ceil((FC + Nw.BUFFER_SIZE) / Nw.BUFFER_SIZE) * Nw.BUFFER_SIZE,
+          IC = new Uint8Array(zC);
+        return IC.set(CC.subarray(0, FC)), CC === this.sharedBuffer && (this.sharedBuffer = IC), IC
       }
-      encodeView(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          XU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const dU = aU.offset;
-        this._emitStreamPriority(UU);
-        for (const sU of UU.changes.keys()) {
-          const pU = UU.changes.get(sU),
-            XU = this.root.changeTrees[sU];
-          if (void 0 === XU) {
-            UU.changes.delete(sU);
+      encodeView(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          cC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const gC = zC.offset;
+        this._emitStreamPriority(CC);
+        for (const kC of CC.changes.keys()) {
+          const FC = CC.changes.get(kC),
+            cC = this.root.changeTrees[kC];
+          if (void 0 === cC) {
+            CC.changes.delete(kC);
             continue
           }
-          if (0 === pU.size) continue;
-          const dU = XU.encDescriptor,
-            hU = dU.encoder,
-            DU = dU.metadata,
-            vU = XU.ref,
-            nU = XU.refTarget;
-          EU = this.ensureCapacity(EU, aU.offset), EU[aU.offset++] = 255, pp.number(EU, vU[HU], aU);
-          for (const [sU, MU] of pU) {
-            let pU;
-            if (-1 === sU) {
-              const UU = nU.tmpItems,
-                pU = nU.deletedIndexes;
-              for (let dU = 0; dU < UU.length; dU++) void 0 !== UU[dU] && !0 !== pU[dU] && hU(this, EU, XU, dU, cU.ADD, aU, !1, !0, DU);
+          if (0 === FC.size) continue;
+          const gC = cC.encDescriptor,
+            GC = gC.encoder,
+            vC = gC.metadata,
+            pC = cC.ref,
+            MC = cC.refTarget;
+          IC = this.ensureCapacity(IC, zC.offset), IC[zC.offset++] = 255, FF.number(IC, pC[yC], zC);
+          for (const [kC, NC] of FC) {
+            let FC;
+            if (-1 === kC) {
+              const CC = MC.tmpItems,
+                FC = MC.deletedIndexes;
+              for (let gC = 0; gC < CC.length; gC++) void 0 !== CC[gC] && !0 !== FC[gC] && GC(this, IC, cC, gC, wC.ADD, zC, !1, !0, vC);
               continue
             }
-            if ("number" === typeof sU) pU = sU;
+            if ("number" === typeof kC) FC = kC;
             else {
-              const aU = sU.indexInParent(vU);
-              if (void 0 === aU) continue;
-              if (pU = aU, MU === cU.ADD && XU.getChange(pU) === cU.DELETE) {
-                UU.changes.delete(sU.ref[HU]);
+              const zC = kC.indexInParent(pC);
+              if (void 0 === zC) continue;
+              if (FC = zC, NC === wC.ADD && cC.getChange(FC) === wC.DELETE) {
+                CC.changes.delete(kC.ref[yC]);
                 continue
               }
             }
-            hU(this, EU, XU, pU, void 0 !== nU[AU](pU) && MU || cU.DELETE, aU, !1, !0, DU)
+            GC(this, IC, cC, FC, void 0 !== MC[nC](FC) && NC || wC.DELETE, zC, !1, !0, vC)
           }
         }
-        return UU.changes.clear(), EU = this.encode(aU, UU, EU), XU ? nc(EU.subarray(0, pU), EU.subarray(dU, aU.offset)) : EU.subarray(dU, aU.offset)
+        return CC.changes.clear(), IC = this.encode(zC, CC, IC), cC ? Mw(IC.subarray(0, FC), IC.subarray(gC, zC.offset)) : IC.subarray(gC, zC.offset)
       }
-      encodeUnreliableView(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const cU = aU.offset;
-        return EU = this.encodeUnreliable(aU, UU, EU, cU), nc(EU.subarray(0, pU), EU.subarray(cU, aU.offset))
+      encodeUnreliableView(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const wC = zC.offset;
+        return IC = this.encodeUnreliable(zC, CC, IC, wC), Mw(IC.subarray(0, FC), IC.subarray(wC, zC.offset))
       }
-      _emitStreamBroadcast(UU, pU) {
-        const aU = this.root.streamTrees;
-        for (const EU of aU) {
-          const aU = EU,
-            XU = aU[KU],
-            dU = aU[HU];
-          if (void 0 === dU) continue;
-          const sU = aU._stream,
-            hU = sU.broadcastDeletes,
-            DU = sU.broadcastPending,
-            vU = sU.sentBroadcast,
-            nU = hU.size > 0,
-            MU = DU.size > 0,
-            VU = XU.encDescriptor,
-            bU = VU.encoder,
-            CU = VU.metadata;
-          if (nU || MU) {
-            if (UU[pU.offset++] = 255, pp.number(UU, dU, pU), nU) {
-              for (const aU of hU) bU(this, UU, XU, aU, cU.DELETE, pU, !1, !1, CU);
-              hU.clear()
+      _emitStreamBroadcast(CC, FC) {
+        const zC = this.root.streamTrees;
+        for (const IC of zC) {
+          const zC = IC,
+            cC = zC[iC],
+            gC = zC[yC];
+          if (void 0 === gC) continue;
+          const kC = zC._stream,
+            GC = kC.broadcastDeletes,
+            vC = kC.broadcastPending,
+            pC = kC.sentBroadcast,
+            MC = GC.size > 0,
+            NC = vC.size > 0,
+            tC = cC.encDescriptor,
+            JC = tC.encoder,
+            fC = tC.metadata;
+          if (MC || NC) {
+            if (CC[FC.offset++] = 255, FF.number(CC, gC, FC), MC) {
+              for (const zC of GC) JC(this, CC, cC, zC, wC.DELETE, FC, !1, !1, fC);
+              GC.clear()
             }
-            const EU = sU.maxPerTick,
-              MU = [];
-            let VU = 0;
-            const rU = [];
-            for (const dU of DU) {
-              if (VU >= EU) break;
-              const HU = aU[AU](dU);
-              void 0 !== HU ? (bU(this, UU, XU, dU, cU.ADD, pU, !1, !1, CU), vU.add(dU), MU.push(HU), rU.push(dU), VU++) : rU.push(dU)
+            const IC = kC.maxPerTick,
+              NC = [];
+            let tC = 0;
+            const UC = [];
+            for (const gC of vC) {
+              if (tC >= IC) break;
+              const yC = zC[nC](gC);
+              void 0 !== yC ? (JC(this, CC, cC, gC, wC.ADD, FC, !1, !1, fC), pC.add(gC), NC.push(yC), UC.push(gC), tC++) : UC.push(gC)
             }
-            for (const UU of rU) DU.delete(UU);
-            for (const aU of MU) {
-              const EU = aU[KU];
-              if (void 0 === EU) continue;
-              const XU = aU[HU];
-              if (void 0 === XU) continue;
-              UU[pU.offset++] = 255, pp.number(UU, XU, pU);
-              const dU = EU.encDescriptor,
-                sU = dU.encoder,
-                hU = dU.metadata;
-              EU.forEachLive((aU => {
-                Op.hasUnreliableAtIndex(hU, aU) || sU(this, UU, EU, aU, cU.ADD, pU, !1, !1, hU)
+            for (const CC of UC) vC.delete(CC);
+            for (const zC of NC) {
+              const IC = zC[iC];
+              if (void 0 === IC) continue;
+              const cC = zC[yC];
+              if (void 0 === cC) continue;
+              CC[FC.offset++] = 255, FF.number(CC, cC, FC);
+              const gC = IC.encDescriptor,
+                kC = gC.encoder,
+                GC = gC.metadata;
+              IC.forEachLive((zC => {
+                AF.hasUnreliableAtIndex(GC, zC) || kC(this, CC, IC, zC, wC.ADD, FC, !1, !1, GC)
               }))
             }
           }
-          for (const EU of vU) {
-            const cU = aU[AU](EU);
-            if (void 0 === cU) continue;
-            const XU = cU[KU];
-            if (void 0 === XU || !XU.has()) continue;
-            const dU = cU[HU];
-            if (void 0 === dU) continue;
-            UU[pU.offset++] = 255, pp.number(UU, dU, pU);
-            const sU = XU.encDescriptor,
-              hU = sU.encoder,
-              DU = sU.metadata;
-            XU.forEach(((aU, EU) => {
-              aU < 0 || Op.hasUnreliableAtIndex(DU, aU) || hU(this, UU, XU, aU, EU, pU, !1, !1, DU)
+          for (const IC of pC) {
+            const wC = zC[nC](IC);
+            if (void 0 === wC) continue;
+            const cC = wC[iC];
+            if (void 0 === cC || !cC.has()) continue;
+            const gC = wC[yC];
+            if (void 0 === gC) continue;
+            CC[FC.offset++] = 255, FF.number(CC, gC, FC);
+            const kC = cC.encDescriptor,
+              GC = kC.encoder,
+              vC = kC.metadata;
+            cC.forEach(((zC, IC) => {
+              zC < 0 || AF.hasUnreliableAtIndex(vC, zC) || GC(this, CC, cC, zC, IC, FC, !1, !1, vC)
             }))
           }
         }
       }
-      _emitStreamPriority(UU) {
-        const pU = this.root.streamTrees;
-        if (0 === pU.size) return;
-        const aU = UU.id;
-        for (const EU of pU) {
-          const pU = EU,
-            XU = pU._stream,
-            dU = XU.pendingByView.get(aU);
-          if (void 0 === dU || 0 === dU.size) continue;
-          const sU = XU.priorityByView?.get(aU),
-            hU = void 0 !== sU,
-            DU = XU.priority,
-            vU = XU.maxPerTick,
-            nU = [],
-            MU = [];
-          if (hU || void 0 !== DU) {
-            const aU = [],
-              EU = [];
-            let cU = 0;
-            for (const XU of dU) {
-              const dU = pU[AU](XU);
-              if (void 0 === dU) {
-                MU.push(XU);
+      _emitStreamPriority(CC) {
+        const FC = this.root.streamTrees;
+        if (0 === FC.size) return;
+        const zC = CC.id;
+        for (const IC of FC) {
+          const FC = IC,
+            cC = FC._stream,
+            gC = cC.pendingByView.get(zC);
+          if (void 0 === gC || 0 === gC.size) continue;
+          const kC = cC.priorityByView?.get(zC),
+            GC = void 0 !== kC,
+            vC = cC.priority,
+            pC = cC.maxPerTick,
+            MC = [],
+            NC = [];
+          if (GC || void 0 !== vC) {
+            const zC = [],
+              IC = [];
+            let wC = 0;
+            for (const cC of gC) {
+              const gC = FC[nC](cC);
+              if (void 0 === gC) {
+                NC.push(cC);
                 continue
               }
-              const HU = hU ? sU(dU) : DU(UU, dU);
-              if (cU < vU) {
-                let UU = cU++;
-                for (; UU > 0 && EU[UU - 1] < HU;) EU[UU] = EU[UU - 1], aU[UU] = aU[UU - 1], UU--;
-                EU[UU] = HU, aU[UU] = XU
-              } else if (HU > EU[vU - 1]) {
-                let UU = vU - 1;
-                for (; UU > 0 && EU[UU - 1] < HU;) EU[UU] = EU[UU - 1], aU[UU] = aU[UU - 1], UU--;
-                EU[UU] = HU, aU[UU] = XU
+              const yC = GC ? kC(gC) : vC(CC, gC);
+              if (wC < pC) {
+                let CC = wC++;
+                for (; CC > 0 && IC[CC - 1] < yC;) IC[CC] = IC[CC - 1], zC[CC] = zC[CC - 1], CC--;
+                IC[CC] = yC, zC[CC] = cC
+              } else if (yC > IC[pC - 1]) {
+                let CC = pC - 1;
+                for (; CC > 0 && IC[CC - 1] < yC;) IC[CC] = IC[CC - 1], zC[CC] = zC[CC - 1], CC--;
+                IC[CC] = yC, zC[CC] = cC
               }
             }
-            for (let UU = 0; UU < cU; UU++) nU.push(aU[UU])
+            for (let CC = 0; CC < wC; CC++) MC.push(zC[CC])
           } else
-            for (const UU of dU) {
-              if (nU.length >= vU) break;
-              nU.push(UU)
+            for (const CC of gC) {
+              if (MC.length >= pC) break;
+              MC.push(CC)
             }
-          for (const UU of MU) dU.delete(UU);
-          const VU = nU.length;
-          let bU = XU.sentByView.get(aU);
-          void 0 === bU && (bU = new Set, XU.sentByView.set(aU, bU));
-          for (let aU = 0; aU < VU; aU++) {
-            const EU = nU[aU],
-              XU = pU[AU](EU);
-            if (void 0 === XU) {
-              dU.delete(EU);
+          for (const CC of NC) gC.delete(CC);
+          const tC = MC.length;
+          let JC = cC.sentByView.get(zC);
+          void 0 === JC && (JC = new Set, cC.sentByView.set(zC, JC));
+          for (let zC = 0; zC < tC; zC++) {
+            const IC = MC[zC],
+              cC = FC[nC](IC);
+            if (void 0 === cC) {
+              gC.delete(IC);
               continue
             }
-            UU._addImmediate(XU);
-            const sU = XU[KU];
-            if (void 0 !== sU) {
-              const pU = XU[HU];
-              let aU = UU.changes.get(pU);
-              void 0 === aU && (aU = new Map, UU.changes.set(pU, aU));
-              const EU = sU.metadata;
-              sU.forEachLive((UU => {
-                Op.hasUnreliableAtIndex(EU, UU) || aU.set(UU, cU.ADD)
+            CC._addImmediate(cC);
+            const kC = cC[iC];
+            if (void 0 !== kC) {
+              const FC = cC[yC];
+              let zC = CC.changes.get(FC);
+              void 0 === zC && (zC = new Map, CC.changes.set(FC, zC));
+              const IC = kC.metadata;
+              kC.forEachLive((CC => {
+                AF.hasUnreliableAtIndex(IC, CC) || zC.set(CC, wC.ADD)
               }))
             }
-            dU.delete(EU), bU.add(EU)
+            gC.delete(IC), JC.add(IC)
           }
         }
       }
       discardChanges() {
-        const UU = this.root.changes;
-        let pU = UU.next;
-        const aU = this.root;
-        for (; pU;) {
-          const UU = pU.next;
-          pU.changeTree.endEncode(), aU.releaseNode(pU), pU = UU
+        const CC = this.root.changes;
+        let FC = CC.next;
+        const zC = this.root;
+        for (; FC;) {
+          const CC = FC.next;
+          FC.changeTree.endEncode(), zC.releaseNode(FC), FC = CC
         }
-        UU.next = void 0, UU.tail = void 0
+        CC.next = void 0, CC.tail = void 0
       }
       discardUnreliableChanges() {
-        const UU = this.root.unreliableChanges;
-        let pU = UU.next;
-        const aU = this.root;
-        for (; pU;) {
-          const UU = pU.next;
-          pU.changeTree.endEncodeUnreliable(), aU.releaseNode(pU), pU = UU
+        const CC = this.root.unreliableChanges;
+        let FC = CC.next;
+        const zC = this.root;
+        for (; FC;) {
+          const CC = FC.next;
+          FC.changeTree.endEncodeUnreliable(), zC.releaseNode(FC), FC = CC
         }
-        UU.next = void 0, UU.tail = void 0
+        CC.next = void 0, CC.tail = void 0
       }
-      tryEncodeTypeId(UU, pU, aU, EU) {
-        const cU = this.context.getTypeId(pU),
-          XU = this.context.getTypeId(aU);
-        void 0 !== XU ? cU !== XU && (UU[EU.offset++] = 213, pp.number(UU, XU, EU)) : console.warn(`@colyseus/schema WARNING: Class "${aU.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(CC, FC, zC, IC) {
+        const wC = this.context.getTypeId(FC),
+          cC = this.context.getTypeId(zC);
+        void 0 !== cC ? wC !== cC && (CC[IC.offset++] = 213, FF.number(CC, cC, IC)) : console.warn(`@colyseus/schema WARNING: Class "${zC.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6638,28 +6638,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const UU = this.root;
-        if (0 === UU.streamTrees.size) return !1;
-        const pU = 0 === UU.activeViews.size;
-        for (const aU of UU.streamTrees)
-          if (pU ? zp(aU) : xp(aU, UU)) return !0;
+        const CC = this.root;
+        if (0 === CC.streamTrees.size) return !1;
+        const FC = 0 === CC.activeViews.size;
+        for (const zC of CC.streamTrees)
+          if (FC ? EF(zC) : ZF(zC, CC)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class Kc extends Error {
-      constructor(UU) {
-        super(UU), this.name = "DecodingWarning"
+    class iw extends Error {
+      constructor(CC) {
+        super(CC), this.name = "DecodingWarning"
       }
     }
-    const Vc = {
+    const tw = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class bc {
+    class Jw {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6668,1184 +6668,1184 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(UU, pU) {
-        let aU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(UU, pU), void 0 === pU[HU] ? (Vc.value = UU, Object.defineProperty(pU, HU, Vc)) : pU[HU] !== UU && (pU[HU] = UU), aU && (this.refCount[UU] = (this.refCount[UU] || 0) + 1), this.deletedRefs.has(UU) && this.deletedRefs.delete(UU)
+      addRef(CC, FC) {
+        let zC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(CC, FC), void 0 === FC[yC] ? (tw.value = CC, Object.defineProperty(FC, yC, tw)) : FC[yC] !== CC && (FC[yC] = CC), zC && (this.refCount[CC] = (this.refCount[CC] || 0) + 1), this.deletedRefs.has(CC) && this.deletedRefs.delete(CC)
       }
-      removeRef(UU) {
-        const pU = this.refCount[UU];
-        if (void 0 !== pU)
-          if (0 !== pU)(this.refCount[UU] = pU - 1) <= 0 && this.deletedRefs.add(UU);
+      removeRef(CC) {
+        const FC = this.refCount[CC];
+        if (void 0 !== FC)
+          if (0 !== FC)(this.refCount[CC] = FC - 1) <= 0 && this.deletedRefs.add(CC);
           else try {
-            const pU = this.refs.get(UU);
-            throw new Kc(`trying to remove refId '${UU}' with 0 refCount (${pU.constructor.name}: ${JSON.stringify(pU)})`)
-          } catch (Zc) {
-            console.warn(Zc)
+            const FC = this.refs.get(CC);
+            throw new iw(`trying to remove refId '${CC}' with 0 refCount (${FC.constructor.name}: ${JSON.stringify(FC)})`)
+          } catch (xw) {
+            console.warn(xw)
           } else try {
-            throw new Kc("trying to remove refId that doesn't exist: " + UU)
-          } catch (Zc) {
-            console.warn(Zc)
+            throw new iw("trying to remove refId that doesn't exist: " + CC)
+          } catch (xw) {
+            console.warn(xw)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((UU => {
-          if (this.refCount[UU] > 0) return;
-          const pU = this.refs.get(UU),
-            aU = pU.constructor[Symbol.metadata];
-          if (null != aU)
-            for (const EU in aU) {
-              const UU = pU[aU[EU].name];
-              if ("object" === typeof UU && UU) {
-                const pU = UU[HU];
-                void 0 === pU || this.deletedRefs.has(pU) || this.removeRef(pU)
+        this.deletedRefs.forEach((CC => {
+          if (this.refCount[CC] > 0) return;
+          const FC = this.refs.get(CC),
+            zC = FC.constructor[Symbol.metadata];
+          if (null != zC)
+            for (const IC in zC) {
+              const CC = FC[zC[IC].name];
+              if ("object" === typeof CC && CC) {
+                const FC = CC[yC];
+                void 0 === FC || this.deletedRefs.has(FC) || this.removeRef(FC)
               }
-            } else "function" === typeof pU[VU] && Array.from(pU.values()).forEach((UU => {
-              const pU = UU[HU];
-              void 0 === pU || this.deletedRefs.has(pU) || this.removeRef(pU)
+            } else "function" === typeof FC[tC] && Array.from(FC.values()).forEach((CC => {
+              const FC = CC[yC];
+              void 0 === FC || this.deletedRefs.has(FC) || this.removeRef(FC)
             }));
-          this.refs.delete(UU), delete this.refCount[UU], delete this.callbacks[UU]
+          this.refs.delete(CC), delete this.refCount[CC], delete this.callbacks[CC]
         })), this.deletedRefs.clear()
       }
-      addCallback(UU, pU, aU) {
-        if (void 0 === UU) {
-          const UU = "number" === typeof pU ? cU[pU] : pU;
-          throw new Error(`Can't addCallback on '${UU}' (refId is undefined)`)
+      addCallback(CC, FC, zC) {
+        if (void 0 === CC) {
+          const CC = "number" === typeof FC ? wC[FC] : FC;
+          throw new Error(`Can't addCallback on '${CC}' (refId is undefined)`)
         }
-        return this.callbacks[UU] || (this.callbacks[UU] = {}), this.callbacks[UU][pU] || (this.callbacks[UU][pU] = []), this.callbacks[UU][pU].push(aU), () => this.removeCallback(UU, pU, aU)
+        return this.callbacks[CC] || (this.callbacks[CC] = {}), this.callbacks[CC][FC] || (this.callbacks[CC][FC] = []), this.callbacks[CC][FC].push(zC), () => this.removeCallback(CC, FC, zC)
       }
-      removeCallback(UU, pU, aU) {
-        const EU = this.callbacks?.[UU]?.[pU]?.indexOf(aU);
-        void 0 !== EU && -1 !== EU && Ec(this.callbacks[UU][pU], EU)
+      removeCallback(CC, FC, zC) {
+        const IC = this.callbacks?.[CC]?.[FC]?.indexOf(zC);
+        void 0 !== IC && -1 !== IC && zw(this.callbacks[CC][FC], IC)
       }
     }
-    class Cc {
+    class fw {
       context;
       state;
       root;
       currentRefId = 0;
-      wZ;
+      FQ;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(UU, pU) {
-        this.setState(UU), this.context = pU || new tp(UU.constructor)
+      constructor(CC, FC) {
+        this.setState(CC), this.context = FC || new LF(CC.constructor)
       }
-      setState(UU) {
-        this.state = UU, this.root = new bc, this.root.addRef(0, UU)
+      setState(CC) {
+        this.state = CC, this.root = new Jw, this.root.addRef(0, CC)
       }
-      decode(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const cU = void 0 !== this.wZ ? [] : null,
-          XU = this.root,
-          dU = UU.byteLength;
-        let HU = aU.constructor[DU];
-        for (this.currentRefId = 0; pU.offset < dU;) {
-          if (UU[pU.offset] == EU) {
-            pU.offset++, aU[TU]?.();
-            const EU = rp.number(UU, pU),
-              cU = XU.refs.get(EU);
-            cU ? (aU = cU, HU = aU.constructor[DU], this.currentRefId = EU) : (console.error(`"refId" not found: ${EU}`, {
-              previousRef: aU,
+          zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const wC = void 0 !== this.FQ ? [] : null,
+          cC = this.root,
+          gC = CC.byteLength;
+        let yC = zC.constructor[vC];
+        for (this.currentRefId = 0; FC.offset < gC;) {
+          if (CC[FC.offset] == IC) {
+            FC.offset++, zC[SC]?.();
+            const IC = UF.number(CC, FC),
+              wC = cC.refs.get(IC);
+            wC ? (zC = wC, yC = zC.constructor[vC], this.currentRefId = IC) : (console.error(`"refId" not found: ${IC}`, {
+              previousRef: zC,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(UU, pU, dU));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(CC, FC, gC));
             continue
-          } - 1 !== HU(this, UU, pU, aU, cU) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(UU, pU, dU))
+          } - 1 !== yC(this, CC, FC, zC, wC) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(CC, FC, gC))
         }
-        return aU[TU]?.(), null !== this.resyncVisited && cE(this, cU), null !== cU && this.wZ?.(cU), XU.garbageCollectDeletedRefs(), cU
+        return zC[SC]?.(), null !== this.resyncVisited && II(this, wC), null !== wC && this.FQ?.(wC), cC.garbageCollectDeletedRefs(), wC
       }
-      decodeResync(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(UU, pU)
+          return this.decode(CC, FC)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(UU, pU, aU) {
+      skipCurrentStructure(CC, FC, zC) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const cU = {
-          offset: pU.offset
+        const wC = {
+          offset: FC.offset
         };
-        for (; pU.offset < aU && (UU[pU.offset] !== EU || (cU.offset = pU.offset + 1, !this.root.refs.has(rp.number(UU, cU))));) pU.offset++
+        for (; FC.offset < zC && (CC[FC.offset] !== IC || (wC.offset = FC.offset + 1, !this.root.refs.has(UF.number(CC, wC))));) FC.offset++
       }
-      getInstanceType(UU, pU, aU) {
-        let EU;
-        if (213 === UU[pU.offset]) {
-          pU.offset++;
-          const aU = rp.number(UU, pU);
-          EU = this.context.get(aU)
+      getInstanceType(CC, FC, zC) {
+        let IC;
+        if (213 === CC[FC.offset]) {
+          FC.offset++;
+          const zC = UF.number(CC, FC);
+          IC = this.context.get(zC)
         }
-        return EU || aU
+        return IC || zC
       }
-      createInstanceOfType(UU) {
-        return UU.initializeForDecoder()
+      createInstanceOfType(CC) {
+        return CC.initializeForDecoder()
       }
-      removeChildRefs(UU, pU) {
-        const aU = "string" !== typeof UU[VU],
-          EU = UU[HU];
-        UU.forEach(((XU, dU) => {
-          pU?.push({
-            ref: UU,
-            refId: EU,
-            op: cU.DELETE,
-            field: dU,
+      removeChildRefs(CC, FC) {
+        const zC = "string" !== typeof CC[tC],
+          IC = CC[yC];
+        CC.forEach(((cC, gC) => {
+          FC?.push({
+            ref: CC,
+            refId: IC,
+            op: wC.DELETE,
+            field: gC,
             value: void 0,
-            previousValue: XU
-          }), aU && this.root.removeRef(XU[HU])
+            previousValue: cC
+          }), zC && this.root.removeRef(cC[yC])
         }))
       }
     }
-    const rc = mE({
-        min: zE.float64(),
-        max: zE.float64(),
-        bits: zE.uint8(),
-        mode: zE.uint8()
+    const Uw = YI({
+        min: ZI.float64(),
+        max: ZI.float64(),
+        bits: ZI.uint8(),
+        mode: ZI.uint8()
       }, "QuantizedDescriptor"),
-      Tc = mE({
-        name: zE.string(),
-        type: zE.string(),
-        referencedType: zE.number(),
-        childPrimitive: zE.string(),
-        quantized: zE.ref(rc).optional()
+      Sw = YI({
+        name: ZI.string(),
+        type: ZI.string(),
+        referencedType: ZI.number(),
+        childPrimitive: ZI.string(),
+        quantized: ZI.ref(Uw).optional()
       }, "ReflectionField"),
-      fc = mE({
-        id: zE.number(),
-        extendsId: zE.number(),
-        fields: zE.array(Tc)
+      Pw = YI({
+        id: ZI.number(),
+        extendsId: ZI.number(),
+        fields: ZI.array(Sw)
       }, "ReflectionType"),
-      Wc = mE({
-        types: zE.array(fc),
-        rootType: zE.number()
+      Ww = YI({
+        types: ZI.array(Pw),
+        rootType: ZI.number()
       }, "Reflection");
 
-    function qc(UU) {
-      const pU = UU.root,
-        aU = pU.callbacks,
-        EU = new WeakMap;
-      let XU;
+    function Vw(CC) {
+      const FC = CC.root,
+        zC = FC.callbacks,
+        IC = new WeakMap;
+      let cC;
 
-      function dU(UU, aU) {
-        let hU = aU.instance?.constructor[Symbol.metadata] || UU,
-          DU = aU.instance && "function" === typeof aU.instance.forEach || UU && !Uc.is(UU);
-        if (hU && !DU) {
-          const UU = function(UU, cU, dU, sU) {
-            return sU && void 0 !== aU.instance[cU] && !EU.has(XU) && dU(aU.instance[cU], void 0), pU.addCallback(UU[HU], cU, dU)
+      function gC(CC, zC) {
+        let GC = zC.instance?.constructor[Symbol.metadata] || CC,
+          vC = zC.instance && "function" === typeof zC.instance.forEach || CC && !oI.is(CC);
+        if (GC && !vC) {
+          const CC = function(CC, wC, gC, kC) {
+            return kC && void 0 !== zC.instance[wC] && !IC.has(cC) && gC(zC.instance[wC], void 0), FC.addCallback(CC[yC], wC, gC)
           };
           return new Proxy({
-            listen: function(pU, cU) {
-              let dU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (aU.instance) return UU(aU.instance, pU, cU, dU);
+            listen: function(FC, wC) {
+              let gC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (zC.instance) return CC(zC.instance, FC, wC, gC);
               {
-                let HU = () => {};
-                return aU.onInstanceAvailable(((aU, sU) => {
-                  HU = UU(aU, pU, cU, dU && sU && !EU.has(XU))
-                })), () => HU()
+                let yC = () => {};
+                return zC.onInstanceAvailable(((zC, kC) => {
+                  yC = CC(zC, FC, wC, gC && kC && !IC.has(cC))
+                })), () => yC()
               }
             },
-            onChange: function(UU) {
-              return pU.addCallback(aU.instance[HU], cU.REPLACE, UU)
+            onChange: function(CC) {
+              return FC.addCallback(zC.instance[yC], wC.REPLACE, CC)
             },
-            bindTo: function(UU, EU) {
-              return EU || (EU = Object.keys(hU).map((UU => hU[UU].name))), pU.addCallback(aU.instance[HU], cU.REPLACE, (() => {
-                EU.forEach((pU => UU[pU] = aU.instance[pU]))
+            bindTo: function(CC, IC) {
+              return IC || (IC = Object.keys(GC).map((CC => GC[CC].name))), FC.addCallback(zC.instance[yC], wC.REPLACE, (() => {
+                IC.forEach((FC => CC[FC] = zC.instance[FC]))
               }))
             }
           }, {
-            get(UU, pU) {
-              const EU = hU[hU[pU]];
-              if (EU) {
-                const UU = aU.instance?.[pU],
-                  cU = EU => {
-                    const cU = sU(aU.instance).listen(pU, ((UU, pU) => {
-                      EU(UU, !1), cU?.()
+            get(CC, FC) {
+              const IC = GC[GC[FC]];
+              if (IC) {
+                const CC = zC.instance?.[FC],
+                  wC = IC => {
+                    const wC = kC(zC.instance).listen(FC, ((CC, FC) => {
+                      IC(CC, !1), wC?.()
                     }), !1);
-                    void 0 !== UU?.[HU] && EU(UU, !0)
+                    void 0 !== CC?.[yC] && IC(CC, !0)
                   };
-                return dU(EU.type, {
-                  instance: void 0 !== UU?.[HU] && UU,
-                  parentInstance: aU.instance,
-                  onInstanceAvailable: cU
+                return gC(IC.type, {
+                  instance: void 0 !== CC?.[yC] && CC,
+                  parentInstance: zC.instance,
+                  onInstanceAvailable: wC
                 })
               }
-              return UU[pU]
+              return CC[FC]
             },
-            has: (UU, pU) => void 0 !== hU[pU],
-            set(UU, pU, aU) {
+            has: (CC, FC) => void 0 !== GC[FC],
+            set(CC, FC, zC) {
               throw new Error("not allowed")
             },
-            deleteProperty(UU, pU) {
+            deleteProperty(CC, FC) {
               throw new Error("not allowed")
             }
           })
         } {
-          const UU = function(UU, aU, dU) {
-              return dU && UU.forEach(((UU, pU) => aU(UU, pU))), pU.addCallback(UU[HU], cU.ADD, ((UU, pU) => {
-                EU.set(aU, !0), XU = aU, aU(UU, pU), EU.delete(aU), XU = void 0
+          const CC = function(CC, zC, gC) {
+              return gC && CC.forEach(((CC, FC) => zC(CC, FC))), FC.addCallback(CC[yC], wC.ADD, ((CC, FC) => {
+                IC.set(zC, !0), cC = zC, zC(CC, FC), IC.delete(zC), cC = void 0
               }))
             },
-            dU = function(UU, aU) {
-              return pU.addCallback(UU[HU], cU.DELETE, aU)
+            gC = function(CC, zC) {
+              return FC.addCallback(CC[yC], wC.DELETE, zC)
             },
-            sU = function(UU, aU) {
-              return pU.addCallback(UU[HU], cU.REPLACE, aU)
+            kC = function(CC, zC) {
+              return FC.addCallback(CC[yC], wC.REPLACE, zC)
             };
           return new Proxy({
-            uF: function(pU) {
-              let cU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (aU.instance) return UU(aU.instance, pU, cU && !EU.has(XU));
-              if (aU.onInstanceAvailable) {
-                let dU = () => {};
-                return aU.onInstanceAvailable(((aU, HU) => {
-                  dU = UU(aU, pU, cU && HU && !EU.has(XU))
-                })), () => dU()
+            Kx: function(FC) {
+              let wC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (zC.instance) return CC(zC.instance, FC, wC && !IC.has(cC));
+              if (zC.onInstanceAvailable) {
+                let gC = () => {};
+                return zC.onInstanceAvailable(((zC, yC) => {
+                  gC = CC(zC, FC, wC && yC && !IC.has(cC))
+                })), () => gC()
               }
             },
-            zI: function(UU) {
-              if (aU.instance) return dU(aU.instance, UU);
-              if (aU.onInstanceAvailable) {
-                let pU = () => {};
-                return aU.onInstanceAvailable((aU => {
-                  pU = dU(aU, UU)
-                })), () => pU()
+            kE: function(CC) {
+              if (zC.instance) return gC(zC.instance, CC);
+              if (zC.onInstanceAvailable) {
+                let FC = () => {};
+                return zC.onInstanceAvailable((zC => {
+                  FC = gC(zC, CC)
+                })), () => FC()
               }
             },
-            onChange: function(UU) {
-              if (aU.instance) return sU(aU.instance, UU);
-              if (aU.onInstanceAvailable) {
-                let pU = () => {};
-                return aU.onInstanceAvailable((aU => {
-                  pU = sU(aU, UU)
-                })), () => pU()
+            onChange: function(CC) {
+              if (zC.instance) return kC(zC.instance, CC);
+              if (zC.onInstanceAvailable) {
+                let FC = () => {};
+                return zC.onInstanceAvailable((zC => {
+                  FC = kC(zC, CC)
+                })), () => FC()
               }
             }
           }, {
-            get(UU, pU) {
-              if (!UU[pU]) throw new Error(`Can't access '${pU}' through callback proxy. access the instance directly.`);
-              return UU[pU]
+            get(CC, FC) {
+              if (!CC[FC]) throw new Error(`Can't access '${FC}' through callback proxy. access the instance directly.`);
+              return CC[FC]
             },
-            has: (UU, pU) => void 0 !== UU[pU],
-            set(UU, pU, aU) {
+            has: (CC, FC) => void 0 !== CC[FC],
+            set(CC, FC, zC) {
               throw new Error("not allowed")
             },
-            deleteProperty(UU, pU) {
+            deleteProperty(CC, FC) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function sU(UU) {
-        return dU(void 0, {
-          instance: UU
+      function kC(CC) {
+        return gC(void 0, {
+          instance: CC
         })
       }
-      return UU.wZ = function(UU) {
-        const pU = new Set;
-        for (let EU = 0, XU = UU.length; EU < XU; EU++) {
-          const XU = UU[EU],
-            dU = XU.refId,
-            sU = XU.ref,
-            hU = aU[dU];
-          if (hU) {
-            if ((XU.op & cU.DELETE) === cU.DELETE && Uc.isSchema(XU.previousValue)) {
-              const UU = aU[XU.previousValue[HU]]?.[cU.DELETE];
-              for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU]()
+      return CC.FQ = function(CC) {
+        const FC = new Set;
+        for (let IC = 0, cC = CC.length; IC < cC; IC++) {
+          const cC = CC[IC],
+            gC = cC.refId,
+            kC = cC.ref,
+            GC = zC[gC];
+          if (GC) {
+            if ((cC.op & wC.DELETE) === wC.DELETE && oI.isSchema(cC.previousValue)) {
+              const CC = zC[cC.previousValue[yC]]?.[wC.DELETE];
+              for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC]()
             }
-            if (Uc.isSchema(sU)) {
-              if (!pU.has(dU)) {
-                const UU = hU?.[cU.REPLACE];
-                for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU]()
+            if (oI.isSchema(kC)) {
+              if (!FC.has(gC)) {
+                const CC = GC?.[wC.REPLACE];
+                for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC]()
               }
-              if (hU.hasOwnProperty(XU.field)) {
-                const UU = hU[XU.field];
-                for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU](XU.value, XU.previousValue)
+              if (GC.hasOwnProperty(cC.field)) {
+                const CC = GC[cC.field];
+                for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC](cC.value, cC.previousValue)
               }
             } else {
-              if ((XU.op & cU.DELETE) === cU.DELETE) {
-                if (void 0 !== XU.previousValue) {
-                  const UU = hU[cU.DELETE];
-                  for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU](XU.previousValue, XU.dynamicIndex ?? XU.field)
+              if ((cC.op & wC.DELETE) === wC.DELETE) {
+                if (void 0 !== cC.previousValue) {
+                  const CC = GC[wC.DELETE];
+                  for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC](cC.previousValue, cC.dynamicIndex ?? cC.field)
                 }
-                if ((XU.op & cU.ADD) === cU.ADD) {
-                  const UU = hU[cU.ADD];
-                  for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU](XU.value, XU.dynamicIndex ?? XU.field)
+                if ((cC.op & wC.ADD) === wC.ADD) {
+                  const CC = GC[wC.ADD];
+                  for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC](cC.value, cC.dynamicIndex ?? cC.field)
                 }
-              } else if ((XU.op & cU.ADD) === cU.ADD && XU.previousValue !== XU.value) {
-                const UU = hU[cU.ADD];
-                for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU](XU.value, XU.dynamicIndex ?? XU.field)
+              } else if ((cC.op & wC.ADD) === wC.ADD && cC.previousValue !== cC.value) {
+                const CC = GC[wC.ADD];
+                for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC](cC.value, cC.dynamicIndex ?? cC.field)
               }
-              if (XU.value !== XU.previousValue && (void 0 !== XU.value || void 0 !== XU.previousValue)) {
-                const UU = hU[cU.REPLACE];
-                for (let pU = UU?.length - 1; pU >= 0; pU--) UU[pU](XU.value, XU.dynamicIndex ?? XU.field)
+              if (cC.value !== cC.previousValue && (void 0 !== cC.value || void 0 !== cC.previousValue)) {
+                const CC = GC[wC.REPLACE];
+                for (let FC = CC?.length - 1; FC >= 0; FC--) CC[FC](cC.value, cC.dynamicIndex ?? cC.field)
               }
             }
-            pU.add(dU)
+            FC.add(gC)
           }
         }
-      }, sU
+      }, kC
     }
 
-    function lc(UU, pU) {
-      UU.wZ = pU
+    function aw(CC, FC) {
+      CC.FQ = FC
     }
-    Wc.encode = function(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    Ww.encode = function(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const aU = UU.context,
-        EU = new Wc,
-        cU = new Mc(EU),
-        XU = aU.schemas.get(UU.state.constructor);
-      XU > 0 && (EU.rootType = XU);
-      const dU = new Set,
-        HU = {},
-        sU = UU => {
-          if (void 0 === UU.extendsId || dU.has(UU.extendsId)) {
-            dU.add(UU.id), EU.types.push(UU);
-            const pU = HU[UU.id];
-            void 0 !== pU && (delete HU[UU.id], pU.forEach((UU => sU(UU))))
-          } else void 0 === HU[UU.extendsId] && (HU[UU.extendsId] = []), HU[UU.extendsId].push(UU)
+      const zC = CC.context,
+        IC = new Ww,
+        wC = new Nw(IC),
+        cC = zC.schemas.get(CC.state.constructor);
+      cC > 0 && (IC.rootType = cC);
+      const gC = new Set,
+        yC = {},
+        kC = CC => {
+          if (void 0 === CC.extendsId || gC.has(CC.extendsId)) {
+            gC.add(CC.id), IC.types.push(CC);
+            const FC = yC[CC.id];
+            void 0 !== FC && (delete yC[CC.id], FC.forEach((CC => kC(CC))))
+          } else void 0 === yC[CC.extendsId] && (yC[CC.extendsId] = []), yC[CC.extendsId].push(CC)
         };
-      aU.schemas.forEach(((UU, pU) => {
-        const EU = new fc;
-        EU.id = Number(UU);
-        const cU = Object.getPrototypeOf(pU);
-        cU !== Uc && (EU.extendsId = aU.schemas.get(cU));
-        const XU = pU[Symbol.metadata];
-        if (XU !== cU[Symbol.metadata]) {
-          const UU = XU[FU] ?? -1;
-          for (let pU = 0; pU <= UU; pU++) {
-            const UU = XU[pU];
-            if (void 0 === UU) continue;
-            const cU = UU.name;
-            if (!Object.prototype.hasOwnProperty.call(XU, cU)) continue;
-            const dU = new Tc;
-            let HU;
-            if (dU.name = cU, "string" === typeof UU.type) HU = UU.type;
-            else if (Sp(UU.type)) {
-              const pU = UU.type.quantized;
-              HU = "quantized";
-              const aU = new rc;
-              aU.min = pU.min, aU.max = pU.max, aU.bits = pU.bits, aU.mode = pU.wrap ? 1 : 0, dU.quantized = aU
+      zC.schemas.forEach(((CC, FC) => {
+        const IC = new Pw;
+        IC.id = Number(CC);
+        const wC = Object.getPrototypeOf(FC);
+        wC !== oI && (IC.extendsId = zC.schemas.get(wC));
+        const cC = FC[Symbol.metadata];
+        if (cC !== wC[Symbol.metadata]) {
+          const CC = cC[RC] ?? -1;
+          for (let FC = 0; FC <= CC; FC++) {
+            const CC = cC[FC];
+            if (void 0 === CC) continue;
+            const wC = CC.name;
+            if (!Object.prototype.hasOwnProperty.call(cC, wC)) continue;
+            const gC = new Sw;
+            let yC;
+            if (gC.name = wC, "string" === typeof CC.type) yC = CC.type;
+            else if (hF(CC.type)) {
+              const FC = CC.type.quantized;
+              yC = "quantized";
+              const zC = new Uw;
+              zC.min = FC.min, zC.max = FC.max, zC.bits = FC.bits, zC.mode = FC.wrap ? 1 : 0, gC.quantized = zC
             } else {
-              let pU;
-              Uc.is(UU.type) ? (HU = "ref", pU = UU.type) : (HU = Object.keys(UU.type)[0], "string" === typeof UU.type[HU] ? dU.childPrimitive = UU.type[HU] : pU = UU.type[HU]), dU.referencedType = pU ? aU.getTypeId(pU) : -1
+              let FC;
+              oI.is(CC.type) ? (yC = "ref", FC = CC.type) : (yC = Object.keys(CC.type)[0], "string" === typeof CC.type[yC] ? gC.childPrimitive = CC.type[yC] : FC = CC.type[yC]), gC.referencedType = FC ? zC.getTypeId(FC) : -1
             }
-            dU.type = HU, EU.fields.push(dU)
+            gC.type = yC, IC.fields.push(gC)
           }
         }
-        sU(EU)
+        kC(IC)
       }));
-      for (const hU in HU) HU[hU].forEach((UU => EU.types.push(UU)));
-      return cU.encodeAll(pU).slice(0, pU.offset)
-    }, Wc.decode = function(UU, pU) {
-      const aU = new Wc;
-      new Cc(aU).decode(UU, pU);
-      const EU = new tp;
-      aU.types.forEach((UU => {
-        const pU = EU.get(UU.extendsId) ?? Uc,
-          aU = class extends pU {};
-        tp.register(aU), EU.add(aU, UU.id)
+      for (const GC in yC) yC[GC].forEach((CC => IC.types.push(CC)));
+      return wC.encodeAll(FC).slice(0, FC.offset)
+    }, Ww.decode = function(CC, FC) {
+      const zC = new Ww;
+      new fw(zC).decode(CC, FC);
+      const IC = new LF;
+      zC.types.forEach((CC => {
+        const FC = IC.get(CC.extendsId) ?? oI,
+          zC = class extends FC {};
+        LF.register(zC), IC.add(zC, CC.id)
       }), {});
-      const cU = (UU, pU, aU) => {
-        pU.fields.forEach(((pU, cU) => {
-          const XU = aU + cU;
-          if (void 0 !== pU.quantized) {
-            const aU = pU.quantized;
-            Op.addField(UU, XU, pU.name, {
-              quantized: Gp({
-                min: aU.min,
-                max: aU.max,
-                bits: aU.bits,
-                mode: 1 === aU.mode ? "wrap" : "clamp"
+      const wC = (CC, FC, zC) => {
+        FC.fields.forEach(((FC, wC) => {
+          const cC = zC + wC;
+          if (void 0 !== FC.quantized) {
+            const zC = FC.quantized;
+            AF.addField(CC, cC, FC.name, {
+              quantized: dF({
+                min: zC.min,
+                max: zC.max,
+                bits: zC.bits,
+                mode: 1 === zC.mode ? "wrap" : "clamp"
               })
             })
-          } else if (void 0 !== pU.referencedType) {
-            const aU = pU.type,
-              cU = EU.get(pU.referencedType) ?? pU.childPrimitive;
-            "ref" === aU ? Op.addField(UU, XU, pU.name, cU) : Op.addField(UU, XU, pU.name, {
-              [aU]: cU
+          } else if (void 0 !== FC.referencedType) {
+            const zC = FC.type,
+              wC = IC.get(FC.referencedType) ?? FC.childPrimitive;
+            "ref" === zC ? AF.addField(CC, cC, FC.name, wC) : AF.addField(CC, cC, FC.name, {
+              [zC]: wC
             })
-          } else Op.addField(UU, XU, pU.name, pU.type)
+          } else AF.addField(CC, cC, FC.name, FC.type)
         }))
       };
-      aU.types.forEach((UU => {
-        const pU = EU.get(UU.id),
-          XU = Op.initialize(pU),
-          dU = [];
-        let HU = UU;
+      zC.types.forEach((CC => {
+        const FC = IC.get(CC.id),
+          cC = AF.initialize(FC),
+          gC = [];
+        let yC = CC;
         do {
-          dU.push(HU), HU = aU.types.find((UU => UU.id === HU.extendsId))
-        } while (HU);
-        let sU = 0;
-        dU.reverse().forEach((UU => {
-          cU(XU, UU, sU), sU += UU.fields.length
+          gC.push(yC), yC = zC.types.find((CC => CC.id === yC.extendsId))
+        } while (yC);
+        let kC = 0;
+        gC.reverse().forEach((CC => {
+          wC(cC, CC, kC), kC += CC.fields.length
         }))
       }));
-      const XU = new(EU.get(aU.rootType || 0));
-      return new Cc(XU, EU)
-    }, Wc.makeEncodable = function(UU) {
-      const pU = UU[Symbol.metadata];
-      if (!pU) return UU;
-      const aU = pU[FU];
-      if (void 0 === aU) return UU;
-      for (let EU = 0; EU <= aU; EU++) {
-        const aU = pU[EU];
-        aU && Op.defineField(UU, pU, EU, aU.name, aU.type)
+      const cC = new(IC.get(zC.rootType || 0));
+      return new fw(cC, IC)
+    }, Ww.makeEncodable = function(CC) {
+      const FC = CC[Symbol.metadata];
+      if (!FC) return CC;
+      const zC = FC[RC];
+      if (void 0 === zC) return CC;
+      for (let IC = 0; IC <= zC; IC++) {
+        const zC = FC[IC];
+        zC && AF.defineField(CC, FC, IC, zC.name, zC.type)
       }
-      return Object.prototype.hasOwnProperty.call(UU, lU) && delete UU[lU], UU
+      return Object.prototype.hasOwnProperty.call(CC, aC) && delete CC[aC], CC
     };
-    class Rc {
-      XA;
+    class Hw {
+      Cn;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(UU) {
-        this.XA = UU, this.XA.wZ = this.wZ.bind(this)
+      constructor(CC) {
+        this.Cn = CC, this.Cn.FQ = this.FQ.bind(this)
       }
       get callbacks() {
-        return this.XA.root.callbacks
+        return this.Cn.root.callbacks
       }
       get state() {
-        return this.XA.state
+        return this.Cn.state
       }
-      addCallback(UU, pU, aU) {
-        return this.XA.root.addCallback(UU, pU, aU)
+      addCallback(CC, FC, zC) {
+        return this.Cn.root.addCallback(CC, FC, zC)
       }
-      addCallbackOrWaitCollectionAvailable(UU, pU, aU, EU) {
-        let XU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          dU = () => {};
-        const sU = () => dU(),
-          hU = UU[pU];
-        if (hU && void 0 !== hU[HU]) return XU = XU && !1 === this.isTriggering, aU === cU.ADD && XU && hU.forEach(((UU, pU) => {
-          EU(UU, pU)
-        })), this.addCallback(hU[HU], aU, EU);
+      addCallbackOrWaitCollectionAvailable(CC, FC, zC, IC) {
+        let cC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          gC = () => {};
+        const kC = () => gC(),
+          GC = CC[FC];
+        if (GC && void 0 !== GC[yC]) return cC = cC && !1 === this.isTriggering, zC === wC.ADD && cC && GC.forEach(((CC, FC) => {
+          IC(CC, FC)
+        })), this.addCallback(GC[yC], zC, IC);
         {
-          let cU;
-          return cU = this.addCallback(UU[HU], pU, ((UU, pU) => {
-            null !== UU && void 0 !== UU && (cU(), dU = this.addCallback(UU[HU], aU, EU))
-          })), dU = cU, sU
+          let wC;
+          return wC = this.addCallback(CC[yC], FC, ((CC, FC) => {
+            null !== CC && void 0 !== CC && (wC(), gC = this.addCallback(CC[yC], zC, IC))
+          })), gC = wC, kC
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(UU, pU, aU) {
-        let EU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        EU = EU && !1 === this.isTriggering;
-        const cU = UU[pU];
-        return EU && null !== cU && void 0 !== cU && aU(cU, void 0), this.addCallback(UU[HU], pU, aU)
+      listenInstance(CC, FC, zC) {
+        let IC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        IC = IC && !1 === this.isTriggering;
+        const wC = CC[FC];
+        return IC && null !== wC && void 0 !== wC && zC(wC, void 0), this.addCallback(CC[yC], FC, zC)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const UU = arguments.length <= 0 ? void 0 : arguments[0],
-            pU = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(UU[HU], cU.REPLACE, pU)
+          const CC = arguments.length <= 0 ? void 0 : arguments[0],
+            FC = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(CC[yC], wC.REPLACE, FC)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], cU.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], cU.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], wC.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], wC.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      uF() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], cU.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], cU.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      Kx() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], wC.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], wC.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      zI() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], cU.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], cU.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      kE() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], wC.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], wC.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(UU, pU, aU) {
-        let EU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const XU = UU.constructor[Symbol.metadata];
-        aU || (aU = Object.keys(XU).filter((UU => !isNaN(Number(UU)))).map((UU => XU[UU].name)));
-        const dU = () => {
-          for (const EU of aU) {
-            const aU = UU[EU];
-            void 0 !== aU && (pU[EU] = aU)
+      bindTo(CC, FC, zC) {
+        let IC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const cC = CC.constructor[Symbol.metadata];
+        zC || (zC = Object.keys(cC).filter((CC => !isNaN(Number(CC)))).map((CC => cC[CC].name)));
+        const gC = () => {
+          for (const IC of zC) {
+            const zC = CC[IC];
+            void 0 !== zC && (FC[IC] = zC)
           }
         };
-        return EU && dU(), this.addCallback(UU[HU], cU.REPLACE, dU)
+        return IC && gC(), this.addCallback(CC[yC], wC.REPLACE, gC)
       }
-      wZ(UU) {
+      FQ(CC) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let pU = 0, aU = UU.length; pU < aU; pU++) {
-          const aU = UU[pU],
-            EU = aU.refId,
-            XU = aU.ref,
-            dU = this.callbacks[EU];
-          if (dU) {
-            if ((aU.op & cU.DELETE) === cU.DELETE && Uc.isSchema(aU.previousValue)) {
-              const UU = aU.previousValue[HU],
-                pU = this.callbacks[UU]?.[cU.DELETE];
-              if (pU)
-                for (let aU = pU.length - 1; aU >= 0; aU--) try {
-                  pU[aU]()
-                } catch (Zc) {
-                  console.error(Zc)
+        for (let FC = 0, zC = CC.length; FC < zC; FC++) {
+          const zC = CC[FC],
+            IC = zC.refId,
+            cC = zC.ref,
+            gC = this.callbacks[IC];
+          if (gC) {
+            if ((zC.op & wC.DELETE) === wC.DELETE && oI.isSchema(zC.previousValue)) {
+              const CC = zC.previousValue[yC],
+                FC = this.callbacks[CC]?.[wC.DELETE];
+              if (FC)
+                for (let zC = FC.length - 1; zC >= 0; zC--) try {
+                  FC[zC]()
+                } catch (xw) {
+                  console.error(xw)
                 }
             }
-            if (Uc.isSchema(XU)) {
-              if (!this.uniqueRefIds.has(EU)) {
-                const UU = dU[cU.REPLACE];
-                if (UU)
-                  for (let pU = UU.length - 1; pU >= 0; pU--) try {
-                    UU[pU]()
-                  } catch (Zc) {
-                    console.error(Zc)
+            if (oI.isSchema(cC)) {
+              if (!this.uniqueRefIds.has(IC)) {
+                const CC = gC[wC.REPLACE];
+                if (CC)
+                  for (let FC = CC.length - 1; FC >= 0; FC--) try {
+                    CC[FC]()
+                  } catch (xw) {
+                    console.error(xw)
                   }
               }
-              const UU = dU[aU.field];
-              if (UU)
-                for (let pU = UU.length - 1; pU >= 0; pU--) try {
-                  UU[pU](aU.value, aU.previousValue)
-                } catch (Zc) {
-                  console.error(Zc)
+              const CC = gC[zC.field];
+              if (CC)
+                for (let FC = CC.length - 1; FC >= 0; FC--) try {
+                  CC[FC](zC.value, zC.previousValue)
+                } catch (xw) {
+                  console.error(xw)
                 }
             } else {
-              const UU = aU.dynamicIndex ?? aU.field;
-              if ((aU.op & cU.DELETE) === cU.DELETE) {
-                if (void 0 !== aU.previousValue) {
-                  const pU = dU[cU.DELETE];
-                  if (pU)
-                    for (let EU = pU.length - 1; EU >= 0; EU--) try {
-                      pU[EU](aU.previousValue, UU)
-                    } catch (Zc) {
-                      console.error(Zc)
+              const CC = zC.dynamicIndex ?? zC.field;
+              if ((zC.op & wC.DELETE) === wC.DELETE) {
+                if (void 0 !== zC.previousValue) {
+                  const FC = gC[wC.DELETE];
+                  if (FC)
+                    for (let IC = FC.length - 1; IC >= 0; IC--) try {
+                      FC[IC](zC.previousValue, CC)
+                    } catch (xw) {
+                      console.error(xw)
                     }
                 }
-                if ((aU.op & cU.ADD) === cU.ADD) {
-                  const pU = dU[cU.ADD];
-                  if (pU)
-                    for (let EU = pU.length - 1; EU >= 0; EU--) try {
-                      pU[EU](aU.value, UU)
-                    } catch (Zc) {
-                      console.error(Zc)
+                if ((zC.op & wC.ADD) === wC.ADD) {
+                  const FC = gC[wC.ADD];
+                  if (FC)
+                    for (let IC = FC.length - 1; IC >= 0; IC--) try {
+                      FC[IC](zC.value, CC)
+                    } catch (xw) {
+                      console.error(xw)
                     }
                 }
-              } else if ((aU.op & cU.ADD) === cU.ADD && aU.previousValue !== aU.value) {
-                const pU = dU[cU.ADD];
-                if (pU)
-                  for (let EU = pU.length - 1; EU >= 0; EU--) try {
-                    pU[EU](aU.value, UU)
-                  } catch (Zc) {
-                    console.error(Zc)
+              } else if ((zC.op & wC.ADD) === wC.ADD && zC.previousValue !== zC.value) {
+                const FC = gC[wC.ADD];
+                if (FC)
+                  for (let IC = FC.length - 1; IC >= 0; IC--) try {
+                    FC[IC](zC.value, CC)
+                  } catch (xw) {
+                    console.error(xw)
                   }
               }
-              if (aU.value !== aU.previousValue) {
-                const pU = dU[cU.REPLACE];
-                if (pU)
-                  for (let EU = pU.length - 1; EU >= 0; EU--) try {
-                    pU[EU](UU, aU.value)
-                  } catch (Zc) {
-                    console.error(Zc)
+              if (zC.value !== zC.previousValue) {
+                const FC = gC[wC.REPLACE];
+                if (FC)
+                  for (let IC = FC.length - 1; IC >= 0; IC--) try {
+                    FC[IC](CC, zC.value)
+                  } catch (xw) {
+                    console.error(xw)
                   }
               }
             }
-            this.uniqueRefIds.add(EU)
+            this.uniqueRefIds.add(IC)
           }
         }
         this.isTriggering = !1
       }
     }
-    const Fc = {
-      get(UU) {
-        if (UU instanceof Cc) return new Rc(UU);
-        if ("XA" in UU.jK) return new Rc(UU.jK.XA);
+    const Rw = {
+      get(CC) {
+        if (CC instanceof fw) return new Hw(CC);
+        if ("Cn" in CC.LJ) return new Hw(CC.LJ.Cn);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(UU) {
-        if (UU instanceof Cc) return qc(UU);
-        if ("XA" in UU.jK) return qc(UU.jK.XA);
+      getLegacy(CC) {
+        if (CC instanceof fw) return Vw(CC);
+        if ("Cn" in CC.LJ) return Vw(CC.LJ.Cn);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (UU, pU) => lc(UU, pU)
+      getRawChanges: (CC, FC) => aw(CC, FC)
     };
-    class Pc {
+    class Ow {
       _free = [];
       _factory;
       _maxSize;
-      constructor(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = UU, this._maxSize = pU.maxSize ?? 1 / 0;
-        const aU = pU.preallocate ?? 0;
-        for (let EU = 0; EU < aU; EU++) this._free.push(UU())
+      constructor(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = CC, this._maxSize = FC.maxSize ?? 1 / 0;
+        const zC = FC.preallocate ?? 0;
+        for (let IC = 0; IC < zC; IC++) this._free.push(CC())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(UU) {
-        Uc.reset(UU), this._free.length < this._maxSize && this._free.push(UU)
+      release(CC) {
+        oI.reset(CC), this._free.length < this._maxSize && this._free.push(CC)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function Ic(UU) {
-      return new Pc((() => new UU), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function bw(CC) {
+      return new Ow((() => new CC), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    Wp("map", {
-      constructor: WE
-    }), Wp("array", {
-      constructor: TE
-    }), Wp("set", {
-      constructor: lE
-    }), Wp("collection", {
-      constructor: qE
+    WF("map", {
+      constructor: PI
+    }), WF("array", {
+      constructor: UI
+    }), WF("set", {
+      constructor: VI
+    }), WF("collection", {
+      constructor: WI
     })
   },
-  14258: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      __addDisposableResource: () => NU,
-      __assign: () => XU,
-      __asyncDelegator: () => RU,
-      __asyncGenerator: () => lU,
-      __asyncValues: () => FU,
-      __await: () => qU,
-      __awaiter: () => MU,
-      __classPrivateFieldGet: () => BU,
-      __classPrivateFieldIn: () => YU,
-      __classPrivateFieldSet: () => uU,
-      __createBinding: () => VU,
-      __decorate: () => HU,
-      __disposeResources: () => GU,
-      __esDecorate: () => hU,
-      __exportStar: () => bU,
-      __extends: () => cU,
-      __generator: () => KU,
-      __importDefault: () => zU,
-      __importStar: () => xU,
-      __makeTemplateObject: () => PU,
-      __metadata: () => nU,
-      __param: () => sU,
-      __propKey: () => vU,
-      __read: () => rU,
-      __rest: () => dU,
-      __rewriteRelativeImportExtension: () => SU,
-      __runInitializers: () => DU,
-      __setFunctionName: () => AU,
-      __spread: () => TU,
-      __spreadArray: () => WU,
-      __spreadArrays: () => fU,
-      __values: () => CU,
-      default: () => iU
+  14325: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      __addDisposableResource: () => qC,
+      __assign: () => cC,
+      __asyncDelegator: () => HC,
+      __asyncGenerator: () => aC,
+      __asyncValues: () => RC,
+      __await: () => VC,
+      __awaiter: () => NC,
+      __classPrivateFieldGet: () => QC,
+      __classPrivateFieldIn: () => uC,
+      __classPrivateFieldSet: () => DC,
+      __createBinding: () => tC,
+      __decorate: () => yC,
+      __disposeResources: () => hC,
+      __esDecorate: () => GC,
+      __exportStar: () => JC,
+      __extends: () => wC,
+      __generator: () => iC,
+      __importDefault: () => EC,
+      __importStar: () => ZC,
+      __makeTemplateObject: () => OC,
+      __metadata: () => MC,
+      __param: () => kC,
+      __propKey: () => pC,
+      __read: () => UC,
+      __rest: () => gC,
+      __rewriteRelativeImportExtension: () => TC,
+      __runInitializers: () => vC,
+      __setFunctionName: () => nC,
+      __spread: () => SC,
+      __spreadArray: () => WC,
+      __spreadArrays: () => PC,
+      __values: () => fC,
+      default: () => BC
     });
-    var EU = function(UU, pU) {
-      return EU = Object.setPrototypeOf || {
+    var IC = function(CC, FC) {
+      return IC = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(UU, pU) {
-        UU.__proto__ = pU
-      } || function(UU, pU) {
-        for (var aU in pU) Object.prototype.hasOwnProperty.call(pU, aU) && (UU[aU] = pU[aU])
-      }, EU(UU, pU)
+      instanceof Array && function(CC, FC) {
+        CC.__proto__ = FC
+      } || function(CC, FC) {
+        for (var zC in FC) Object.prototype.hasOwnProperty.call(FC, zC) && (CC[zC] = FC[zC])
+      }, IC(CC, FC)
     };
 
-    function cU(UU, pU) {
-      if ("function" !== typeof pU && null !== pU) throw new TypeError("Class extends value " + String(pU) + " is not a constructor or null");
+    function wC(CC, FC) {
+      if ("function" !== typeof FC && null !== FC) throw new TypeError("Class extends value " + String(FC) + " is not a constructor or null");
 
-      function aU() {
-        this.constructor = UU
+      function zC() {
+        this.constructor = CC
       }
-      EU(UU, pU), UU.prototype = null === pU ? Object.create(pU) : (aU.prototype = pU.prototype, new aU)
+      IC(CC, FC), CC.prototype = null === FC ? Object.create(FC) : (zC.prototype = FC.prototype, new zC)
     }
-    var XU = function() {
-      return XU = Object.assign || function(UU) {
-        for (var pU, aU = 1, EU = arguments.length; aU < EU; aU++)
-          for (var cU in pU = arguments[aU]) Object.prototype.hasOwnProperty.call(pU, cU) && (UU[cU] = pU[cU]);
-        return UU
-      }, XU.apply(this, arguments)
+    var cC = function() {
+      return cC = Object.assign || function(CC) {
+        for (var FC, zC = 1, IC = arguments.length; zC < IC; zC++)
+          for (var wC in FC = arguments[zC]) Object.prototype.hasOwnProperty.call(FC, wC) && (CC[wC] = FC[wC]);
+        return CC
+      }, cC.apply(this, arguments)
     };
 
-    function dU(UU, pU) {
-      var aU = {};
-      for (var EU in UU) Object.prototype.hasOwnProperty.call(UU, EU) && pU.indexOf(EU) < 0 && (aU[EU] = UU[EU]);
-      if (null != UU && "function" === typeof Object.getOwnPropertySymbols) {
-        var cU = 0;
-        for (EU = Object.getOwnPropertySymbols(UU); cU < EU.length; cU++) pU.indexOf(EU[cU]) < 0 && Object.prototype.propertyIsEnumerable.call(UU, EU[cU]) && (aU[EU[cU]] = UU[EU[cU]])
+    function gC(CC, FC) {
+      var zC = {};
+      for (var IC in CC) Object.prototype.hasOwnProperty.call(CC, IC) && FC.indexOf(IC) < 0 && (zC[IC] = CC[IC]);
+      if (null != CC && "function" === typeof Object.getOwnPropertySymbols) {
+        var wC = 0;
+        for (IC = Object.getOwnPropertySymbols(CC); wC < IC.length; wC++) FC.indexOf(IC[wC]) < 0 && Object.prototype.propertyIsEnumerable.call(CC, IC[wC]) && (zC[IC[wC]] = CC[IC[wC]])
       }
-      return aU
+      return zC
     }
 
-    function HU(UU, pU, aU, EU) {
-      var cU, XU = arguments.length,
-        dU = XU < 3 ? pU : null === EU ? EU = Object.getOwnPropertyDescriptor(pU, aU) : EU;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) dU = Reflect.decorate(UU, pU, aU, EU);
+    function yC(CC, FC, zC, IC) {
+      var wC, cC = arguments.length,
+        gC = cC < 3 ? FC : null === IC ? IC = Object.getOwnPropertyDescriptor(FC, zC) : IC;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) gC = Reflect.decorate(CC, FC, zC, IC);
       else
-        for (var HU = UU.length - 1; HU >= 0; HU--)(cU = UU[HU]) && (dU = (XU < 3 ? cU(dU) : XU > 3 ? cU(pU, aU, dU) : cU(pU, aU)) || dU);
-      return XU > 3 && dU && Object.defineProperty(pU, aU, dU), dU
+        for (var yC = CC.length - 1; yC >= 0; yC--)(wC = CC[yC]) && (gC = (cC < 3 ? wC(gC) : cC > 3 ? wC(FC, zC, gC) : wC(FC, zC)) || gC);
+      return cC > 3 && gC && Object.defineProperty(FC, zC, gC), gC
     }
 
-    function sU(UU, pU) {
-      return function(aU, EU) {
-        pU(aU, EU, UU)
+    function kC(CC, FC) {
+      return function(zC, IC) {
+        FC(zC, IC, CC)
       }
     }
 
-    function hU(UU, pU, aU, EU, cU, XU) {
-      function dU(UU) {
-        if (void 0 !== UU && "function" !== typeof UU) throw new TypeError("Function expected");
-        return UU
+    function GC(CC, FC, zC, IC, wC, cC) {
+      function gC(CC) {
+        if (void 0 !== CC && "function" !== typeof CC) throw new TypeError("Function expected");
+        return CC
       }
-      for (var HU, sU = EU.kind, hU = "getter" === sU ? "get" : "setter" === sU ? "set" : "value", DU = !pU && UU ? EU.static ? UU : UU.prototype : null, vU = pU || (DU ? Object.getOwnPropertyDescriptor(DU, EU.name) : {}), AU = !1, nU = aU.length - 1; nU >= 0; nU--) {
-        var MU = {};
-        for (var KU in EU) MU[KU] = "access" === KU ? {} : EU[KU];
-        for (var KU in EU.access) MU.access[KU] = EU.access[KU];
-        MU.addInitializer = function(UU) {
-          if (AU) throw new TypeError("Cannot add initializers after decoration has completed");
-          XU.push(dU(UU || null))
+      for (var yC, kC = IC.kind, GC = "getter" === kC ? "get" : "setter" === kC ? "set" : "value", vC = !FC && CC ? IC.static ? CC : CC.prototype : null, pC = FC || (vC ? Object.getOwnPropertyDescriptor(vC, IC.name) : {}), nC = !1, MC = zC.length - 1; MC >= 0; MC--) {
+        var NC = {};
+        for (var iC in IC) NC[iC] = "access" === iC ? {} : IC[iC];
+        for (var iC in IC.access) NC.access[iC] = IC.access[iC];
+        NC.addInitializer = function(CC) {
+          if (nC) throw new TypeError("Cannot add initializers after decoration has completed");
+          cC.push(gC(CC || null))
         };
-        var VU = (0, aU[nU])("accessor" === sU ? {
-          get: vU.get,
-          set: vU.set
-        } : vU[hU], MU);
-        if ("accessor" === sU) {
-          if (void 0 === VU) continue;
-          if (null === VU || "object" !== typeof VU) throw new TypeError("Object expected");
-          (HU = dU(VU.get)) && (vU.get = HU), (HU = dU(VU.set)) && (vU.set = HU), (HU = dU(VU.init)) && cU.unshift(HU)
-        } else(HU = dU(VU)) && ("field" === sU ? cU.unshift(HU) : vU[hU] = HU)
+        var tC = (0, zC[MC])("accessor" === kC ? {
+          get: pC.get,
+          set: pC.set
+        } : pC[GC], NC);
+        if ("accessor" === kC) {
+          if (void 0 === tC) continue;
+          if (null === tC || "object" !== typeof tC) throw new TypeError("Object expected");
+          (yC = gC(tC.get)) && (pC.get = yC), (yC = gC(tC.set)) && (pC.set = yC), (yC = gC(tC.init)) && wC.unshift(yC)
+        } else(yC = gC(tC)) && ("field" === kC ? wC.unshift(yC) : pC[GC] = yC)
       }
-      DU && Object.defineProperty(DU, EU.name, vU), AU = !0
+      vC && Object.defineProperty(vC, IC.name, pC), nC = !0
     }
 
-    function DU(UU, pU, aU) {
-      for (var EU = arguments.length > 2, cU = 0; cU < pU.length; cU++) aU = EU ? pU[cU].call(UU, aU) : pU[cU].call(UU);
-      return EU ? aU : void 0
+    function vC(CC, FC, zC) {
+      for (var IC = arguments.length > 2, wC = 0; wC < FC.length; wC++) zC = IC ? FC[wC].call(CC, zC) : FC[wC].call(CC);
+      return IC ? zC : void 0
     }
 
-    function vU(UU) {
-      return "symbol" === typeof UU ? UU : "".concat(UU)
+    function pC(CC) {
+      return "symbol" === typeof CC ? CC : "".concat(CC)
     }
 
-    function AU(UU, pU, aU) {
-      return "symbol" === typeof pU && (pU = pU.description ? "[".concat(pU.description, "]") : ""), Object.defineProperty(UU, "name", {
+    function nC(CC, FC, zC) {
+      return "symbol" === typeof FC && (FC = FC.description ? "[".concat(FC.description, "]") : ""), Object.defineProperty(CC, "name", {
         configurable: !0,
-        value: aU ? "".concat(aU, " ", pU) : pU
+        value: zC ? "".concat(zC, " ", FC) : FC
       })
     }
 
-    function nU(UU, pU) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(UU, pU)
+    function MC(CC, FC) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(CC, FC)
     }
 
-    function MU(UU, pU, aU, EU) {
-      return new(aU || (aU = Promise))((function(cU, XU) {
-        function dU(UU) {
+    function NC(CC, FC, zC, IC) {
+      return new(zC || (zC = Promise))((function(wC, cC) {
+        function gC(CC) {
           try {
-            sU(EU.next(UU))
-          } catch (pU) {
-            XU(pU)
+            kC(IC.next(CC))
+          } catch (FC) {
+            cC(FC)
           }
         }
 
-        function HU(UU) {
+        function yC(CC) {
           try {
-            sU(EU.throw(UU))
-          } catch (pU) {
-            XU(pU)
+            kC(IC.throw(CC))
+          } catch (FC) {
+            cC(FC)
           }
         }
 
-        function sU(UU) {
-          var pU;
-          UU.done ? cU(UU.value) : (pU = UU.value, pU instanceof aU ? pU : new aU((function(UU) {
-            UU(pU)
-          }))).then(dU, HU)
+        function kC(CC) {
+          var FC;
+          CC.done ? wC(CC.value) : (FC = CC.value, FC instanceof zC ? FC : new zC((function(CC) {
+            CC(FC)
+          }))).then(gC, yC)
         }
-        sU((EU = EU.apply(UU, pU || [])).next())
+        kC((IC = IC.apply(CC, FC || [])).next())
       }))
     }
 
-    function KU(UU, pU) {
-      var aU, EU, cU, XU = {
+    function iC(CC, FC) {
+      var zC, IC, wC, cC = {
           label: 0,
           sent: function() {
-            if (1 & cU[0]) throw cU[1];
-            return cU[1]
+            if (1 & wC[0]) throw wC[1];
+            return wC[1]
           },
           trys: [],
           ops: []
         },
-        dU = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return dU.next = HU(0), dU.throw = HU(1), dU.return = HU(2), "function" === typeof Symbol && (dU[Symbol.iterator] = function() {
+        gC = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return gC.next = yC(0), gC.throw = yC(1), gC.return = yC(2), "function" === typeof Symbol && (gC[Symbol.iterator] = function() {
         return this
-      }), dU;
+      }), gC;
 
-      function HU(UU) {
-        return function(pU) {
-          return sU([UU, pU])
+      function yC(CC) {
+        return function(FC) {
+          return kC([CC, FC])
         }
       }
 
-      function sU(HU) {
-        if (aU) throw new TypeError("Generator is already executing.");
-        for (; dU && (dU = 0, HU[0] && (XU = 0)), XU;) try {
-          if (aU = 1, EU && (cU = 2 & HU[0] ? EU.return : HU[0] ? EU.throw || ((cU = EU.return) && cU.call(EU), 0) : EU.next) && !(cU = cU.call(EU, HU[1])).done) return cU;
-          switch (EU = 0, cU && (HU = [2 & HU[0], cU.value]), HU[0]) {
+      function kC(yC) {
+        if (zC) throw new TypeError("Generator is already executing.");
+        for (; gC && (gC = 0, yC[0] && (cC = 0)), cC;) try {
+          if (zC = 1, IC && (wC = 2 & yC[0] ? IC.return : yC[0] ? IC.throw || ((wC = IC.return) && wC.call(IC), 0) : IC.next) && !(wC = wC.call(IC, yC[1])).done) return wC;
+          switch (IC = 0, wC && (yC = [2 & yC[0], wC.value]), yC[0]) {
             case 0:
             case 1:
-              cU = HU;
+              wC = yC;
               break;
             case 4:
-              return XU.label++, {
-                value: HU[1],
+              return cC.label++, {
+                value: yC[1],
                 done: !1
               };
             case 5:
-              XU.label++, EU = HU[1], HU = [0];
+              cC.label++, IC = yC[1], yC = [0];
               continue;
             case 7:
-              HU = XU.ops.pop(), XU.trys.pop();
+              yC = cC.ops.pop(), cC.trys.pop();
               continue;
             default:
-              if (!(cU = (cU = XU.trys).length > 0 && cU[cU.length - 1]) && (6 === HU[0] || 2 === HU[0])) {
-                XU = 0;
+              if (!(wC = (wC = cC.trys).length > 0 && wC[wC.length - 1]) && (6 === yC[0] || 2 === yC[0])) {
+                cC = 0;
                 continue
               }
-              if (3 === HU[0] && (!cU || HU[1] > cU[0] && HU[1] < cU[3])) {
-                XU.label = HU[1];
+              if (3 === yC[0] && (!wC || yC[1] > wC[0] && yC[1] < wC[3])) {
+                cC.label = yC[1];
                 break
               }
-              if (6 === HU[0] && XU.label < cU[1]) {
-                XU.label = cU[1], cU = HU;
+              if (6 === yC[0] && cC.label < wC[1]) {
+                cC.label = wC[1], wC = yC;
                 break
               }
-              if (cU && XU.label < cU[2]) {
-                XU.label = cU[2], XU.ops.push(HU);
+              if (wC && cC.label < wC[2]) {
+                cC.label = wC[2], cC.ops.push(yC);
                 break
               }
-              cU[2] && XU.ops.pop(), XU.trys.pop();
+              wC[2] && cC.ops.pop(), cC.trys.pop();
               continue
           }
-          HU = pU.call(UU, XU)
-        } catch (sU) {
-          HU = [6, sU], EU = 0
+          yC = FC.call(CC, cC)
+        } catch (kC) {
+          yC = [6, kC], IC = 0
         } finally {
-          aU = cU = 0
+          zC = wC = 0
         }
-        if (5 & HU[0]) throw HU[1];
+        if (5 & yC[0]) throw yC[1];
         return {
-          value: HU[0] ? HU[1] : void 0,
+          value: yC[0] ? yC[1] : void 0,
           done: !0
         }
       }
     }
-    var VU = Object.create ? function(UU, pU, aU, EU) {
-      void 0 === EU && (EU = aU);
-      var cU = Object.getOwnPropertyDescriptor(pU, aU);
-      cU && !("get" in cU ? !pU.__esModule : cU.writable || cU.configurable) || (cU = {
+    var tC = Object.create ? function(CC, FC, zC, IC) {
+      void 0 === IC && (IC = zC);
+      var wC = Object.getOwnPropertyDescriptor(FC, zC);
+      wC && !("get" in wC ? !FC.__esModule : wC.writable || wC.configurable) || (wC = {
         enumerable: !0,
         get: function() {
-          return pU[aU]
+          return FC[zC]
         }
-      }), Object.defineProperty(UU, EU, cU)
-    } : function(UU, pU, aU, EU) {
-      void 0 === EU && (EU = aU), UU[EU] = pU[aU]
+      }), Object.defineProperty(CC, IC, wC)
+    } : function(CC, FC, zC, IC) {
+      void 0 === IC && (IC = zC), CC[IC] = FC[zC]
     };
 
-    function bU(UU, pU) {
-      for (var aU in UU) "default" === aU || Object.prototype.hasOwnProperty.call(pU, aU) || VU(pU, UU, aU)
+    function JC(CC, FC) {
+      for (var zC in CC) "default" === zC || Object.prototype.hasOwnProperty.call(FC, zC) || tC(FC, CC, zC)
     }
 
-    function CU(UU) {
-      var pU = "function" === typeof Symbol && Symbol.iterator,
-        aU = pU && UU[pU],
-        EU = 0;
-      if (aU) return aU.call(UU);
-      if (UU && "number" === typeof UU.length) return {
+    function fC(CC) {
+      var FC = "function" === typeof Symbol && Symbol.iterator,
+        zC = FC && CC[FC],
+        IC = 0;
+      if (zC) return zC.call(CC);
+      if (CC && "number" === typeof CC.length) return {
         next: function() {
-          return UU && EU >= UU.length && (UU = void 0), {
-            value: UU && UU[EU++],
-            done: !UU
+          return CC && IC >= CC.length && (CC = void 0), {
+            value: CC && CC[IC++],
+            done: !CC
           }
         }
       };
-      throw new TypeError(pU ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(FC ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function rU(UU, pU) {
-      var aU = "function" === typeof Symbol && UU[Symbol.iterator];
-      if (!aU) return UU;
-      var EU, cU, XU = aU.call(UU),
-        dU = [];
+    function UC(CC, FC) {
+      var zC = "function" === typeof Symbol && CC[Symbol.iterator];
+      if (!zC) return CC;
+      var IC, wC, cC = zC.call(CC),
+        gC = [];
       try {
         for (;
-          (void 0 === pU || pU-- > 0) && !(EU = XU.next()).done;) dU.push(EU.value)
-      } catch (HU) {
-        cU = {
-          error: HU
+          (void 0 === FC || FC-- > 0) && !(IC = cC.next()).done;) gC.push(IC.value)
+      } catch (yC) {
+        wC = {
+          error: yC
         }
       } finally {
         try {
-          EU && !EU.done && (aU = XU.return) && aU.call(XU)
+          IC && !IC.done && (zC = cC.return) && zC.call(cC)
         } finally {
-          if (cU) throw cU.error
+          if (wC) throw wC.error
         }
       }
-      return dU
+      return gC
     }
 
-    function TU() {
-      for (var UU = [], pU = 0; pU < arguments.length; pU++) UU = UU.concat(rU(arguments[pU]));
-      return UU
+    function SC() {
+      for (var CC = [], FC = 0; FC < arguments.length; FC++) CC = CC.concat(UC(arguments[FC]));
+      return CC
     }
 
-    function fU() {
-      for (var UU = 0, pU = 0, aU = arguments.length; pU < aU; pU++) UU += arguments[pU].length;
-      var EU = Array(UU),
-        cU = 0;
-      for (pU = 0; pU < aU; pU++)
-        for (var XU = arguments[pU], dU = 0, HU = XU.length; dU < HU; dU++, cU++) EU[cU] = XU[dU];
-      return EU
+    function PC() {
+      for (var CC = 0, FC = 0, zC = arguments.length; FC < zC; FC++) CC += arguments[FC].length;
+      var IC = Array(CC),
+        wC = 0;
+      for (FC = 0; FC < zC; FC++)
+        for (var cC = arguments[FC], gC = 0, yC = cC.length; gC < yC; gC++, wC++) IC[wC] = cC[gC];
+      return IC
     }
 
-    function WU(UU, pU, aU) {
-      if (aU || 2 === arguments.length)
-        for (var EU, cU = 0, XU = pU.length; cU < XU; cU++) !EU && cU in pU || (EU || (EU = Array.prototype.slice.call(pU, 0, cU)), EU[cU] = pU[cU]);
-      return UU.concat(EU || Array.prototype.slice.call(pU))
+    function WC(CC, FC, zC) {
+      if (zC || 2 === arguments.length)
+        for (var IC, wC = 0, cC = FC.length; wC < cC; wC++) !IC && wC in FC || (IC || (IC = Array.prototype.slice.call(FC, 0, wC)), IC[wC] = FC[wC]);
+      return CC.concat(IC || Array.prototype.slice.call(FC))
     }
 
-    function qU(UU) {
-      return this instanceof qU ? (this.v = UU, this) : new qU(UU)
+    function VC(CC) {
+      return this instanceof VC ? (this.v = CC, this) : new VC(CC)
     }
 
-    function lU(UU, pU, aU) {
+    function aC(CC, FC, zC) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var EU, cU = aU.apply(UU, pU || []),
-        XU = [];
-      return EU = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), dU("next"), dU("throw"), dU("return", (function(UU) {
-        return function(pU) {
-          return Promise.resolve(pU).then(UU, hU)
+      var IC, wC = zC.apply(CC, FC || []),
+        cC = [];
+      return IC = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), gC("next"), gC("throw"), gC("return", (function(CC) {
+        return function(FC) {
+          return Promise.resolve(FC).then(CC, GC)
         }
-      })), EU[Symbol.asyncIterator] = function() {
+      })), IC[Symbol.asyncIterator] = function() {
         return this
-      }, EU;
+      }, IC;
 
-      function dU(UU, pU) {
-        cU[UU] && (EU[UU] = function(pU) {
-          return new Promise((function(aU, EU) {
-            XU.push([UU, pU, aU, EU]) > 1 || HU(UU, pU)
+      function gC(CC, FC) {
+        wC[CC] && (IC[CC] = function(FC) {
+          return new Promise((function(zC, IC) {
+            cC.push([CC, FC, zC, IC]) > 1 || yC(CC, FC)
           }))
-        }, pU && (EU[UU] = pU(EU[UU])))
+        }, FC && (IC[CC] = FC(IC[CC])))
       }
 
-      function HU(UU, pU) {
+      function yC(CC, FC) {
         try {
-          (aU = cU[UU](pU)).value instanceof qU ? Promise.resolve(aU.value.v).then(sU, hU) : DU(XU[0][2], aU)
-        } catch (EU) {
-          DU(XU[0][3], EU)
+          (zC = wC[CC](FC)).value instanceof VC ? Promise.resolve(zC.value.v).then(kC, GC) : vC(cC[0][2], zC)
+        } catch (IC) {
+          vC(cC[0][3], IC)
         }
-        var aU
+        var zC
       }
 
-      function sU(UU) {
-        HU("next", UU)
+      function kC(CC) {
+        yC("next", CC)
       }
 
-      function hU(UU) {
-        HU("throw", UU)
+      function GC(CC) {
+        yC("throw", CC)
       }
 
-      function DU(UU, pU) {
-        UU(pU), XU.shift(), XU.length && HU(XU[0][0], XU[0][1])
+      function vC(CC, FC) {
+        CC(FC), cC.shift(), cC.length && yC(cC[0][0], cC[0][1])
       }
     }
 
-    function RU(UU) {
-      var pU, aU;
-      return pU = {}, EU("next"), EU("throw", (function(UU) {
-        throw UU
-      })), EU("return"), pU[Symbol.iterator] = function() {
+    function HC(CC) {
+      var FC, zC;
+      return FC = {}, IC("next"), IC("throw", (function(CC) {
+        throw CC
+      })), IC("return"), FC[Symbol.iterator] = function() {
         return this
-      }, pU;
+      }, FC;
 
-      function EU(EU, cU) {
-        pU[EU] = UU[EU] ? function(pU) {
-          return (aU = !aU) ? {
-            value: qU(UU[EU](pU)),
+      function IC(IC, wC) {
+        FC[IC] = CC[IC] ? function(FC) {
+          return (zC = !zC) ? {
+            value: VC(CC[IC](FC)),
             done: !1
-          } : cU ? cU(pU) : pU
-        } : cU
+          } : wC ? wC(FC) : FC
+        } : wC
       }
     }
 
-    function FU(UU) {
+    function RC(CC) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var pU, aU = UU[Symbol.asyncIterator];
-      return aU ? aU.call(UU) : (UU = CU(UU), pU = {}, EU("next"), EU("throw"), EU("return"), pU[Symbol.asyncIterator] = function() {
+      var FC, zC = CC[Symbol.asyncIterator];
+      return zC ? zC.call(CC) : (CC = fC(CC), FC = {}, IC("next"), IC("throw"), IC("return"), FC[Symbol.asyncIterator] = function() {
         return this
-      }, pU);
+      }, FC);
 
-      function EU(aU) {
-        pU[aU] = UU[aU] && function(pU) {
-          return new Promise((function(EU, XU) {
-            cU(EU, XU, (pU = UU[aU](pU)).done, pU.value)
+      function IC(zC) {
+        FC[zC] = CC[zC] && function(FC) {
+          return new Promise((function(IC, cC) {
+            wC(IC, cC, (FC = CC[zC](FC)).done, FC.value)
           }))
         }
       }
 
-      function cU(UU, pU, aU, EU) {
-        Promise.resolve(EU).then((function(pU) {
-          UU({
-            value: pU,
-            done: aU
+      function wC(CC, FC, zC, IC) {
+        Promise.resolve(IC).then((function(FC) {
+          CC({
+            value: FC,
+            done: zC
           })
-        }), pU)
+        }), FC)
       }
     }
 
-    function PU(UU, pU) {
-      return Object.defineProperty ? Object.defineProperty(UU, "raw", {
-        value: pU
-      }) : UU.raw = pU, UU
+    function OC(CC, FC) {
+      return Object.defineProperty ? Object.defineProperty(CC, "raw", {
+        value: FC
+      }) : CC.raw = FC, CC
     }
-    var IU = Object.create ? function(UU, pU) {
-        Object.defineProperty(UU, "default", {
+    var bC = Object.create ? function(CC, FC) {
+        Object.defineProperty(CC, "default", {
           enumerable: !0,
-          value: pU
+          value: FC
         })
-      } : function(UU, pU) {
-        UU.default = pU
+      } : function(CC, FC) {
+        CC.default = FC
       },
-      ZU = function(UU) {
-        return ZU = Object.getOwnPropertyNames || function(UU) {
-          var pU = [];
-          for (var aU in UU) Object.prototype.hasOwnProperty.call(UU, aU) && (pU[pU.length] = aU);
-          return pU
-        }, ZU(UU)
+      xC = function(CC) {
+        return xC = Object.getOwnPropertyNames || function(CC) {
+          var FC = [];
+          for (var zC in CC) Object.prototype.hasOwnProperty.call(CC, zC) && (FC[FC.length] = zC);
+          return FC
+        }, xC(CC)
       };
 
-    function xU(UU) {
-      if (UU && UU.__esModule) return UU;
-      var pU = {};
-      if (null != UU)
-        for (var aU = ZU(UU), EU = 0; EU < aU.length; EU++) "default" !== aU[EU] && VU(pU, UU, aU[EU]);
-      return IU(pU, UU), pU
+    function ZC(CC) {
+      if (CC && CC.__esModule) return CC;
+      var FC = {};
+      if (null != CC)
+        for (var zC = xC(CC), IC = 0; IC < zC.length; IC++) "default" !== zC[IC] && tC(FC, CC, zC[IC]);
+      return bC(FC, CC), FC
     }
 
-    function zU(UU) {
-      return UU && UU.__esModule ? UU : {
-        default: UU
+    function EC(CC) {
+      return CC && CC.__esModule ? CC : {
+        default: CC
       }
     }
 
-    function BU(UU, pU, aU, EU) {
-      if ("a" === aU && !EU) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof pU ? UU !== pU || !EU : !pU.has(UU)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === aU ? EU : "a" === aU ? EU.call(UU) : EU ? EU.value : pU.get(UU)
+    function QC(CC, FC, zC, IC) {
+      if ("a" === zC && !IC) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof FC ? CC !== FC || !IC : !FC.has(CC)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === zC ? IC : "a" === zC ? IC.call(CC) : IC ? IC.value : FC.get(CC)
     }
 
-    function uU(UU, pU, aU, EU, cU) {
-      if ("m" === EU) throw new TypeError("Private method is not writable");
-      if ("a" === EU && !cU) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof pU ? UU !== pU || !cU : !pU.has(UU)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === EU ? cU.call(UU, aU) : cU ? cU.value = aU : pU.set(UU, aU), aU
+    function DC(CC, FC, zC, IC, wC) {
+      if ("m" === IC) throw new TypeError("Private method is not writable");
+      if ("a" === IC && !wC) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof FC ? CC !== FC || !wC : !FC.has(CC)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === IC ? wC.call(CC, zC) : wC ? wC.value = zC : FC.set(CC, zC), zC
     }
 
-    function YU(UU, pU) {
-      if (null === pU || "object" !== typeof pU && "function" !== typeof pU) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof UU ? pU === UU : UU.has(pU)
+    function uC(CC, FC) {
+      if (null === FC || "object" !== typeof FC && "function" !== typeof FC) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof CC ? FC === CC : CC.has(FC)
     }
 
-    function NU(UU, pU, aU) {
-      if (null !== pU && void 0 !== pU) {
-        if ("object" !== typeof pU && "function" !== typeof pU) throw new TypeError("Object expected.");
-        var EU, cU;
-        if (aU) {
+    function qC(CC, FC, zC) {
+      if (null !== FC && void 0 !== FC) {
+        if ("object" !== typeof FC && "function" !== typeof FC) throw new TypeError("Object expected.");
+        var IC, wC;
+        if (zC) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          EU = pU[Symbol.asyncDispose]
+          IC = FC[Symbol.asyncDispose]
         }
-        if (void 0 === EU) {
+        if (void 0 === IC) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          EU = pU[Symbol.dispose], aU && (cU = EU)
+          IC = FC[Symbol.dispose], zC && (wC = IC)
         }
-        if ("function" !== typeof EU) throw new TypeError("Object not disposable.");
-        cU && (EU = function() {
+        if ("function" !== typeof IC) throw new TypeError("Object not disposable.");
+        wC && (IC = function() {
           try {
-            cU.call(this)
-          } catch (UU) {
-            return Promise.reject(UU)
+            wC.call(this)
+          } catch (CC) {
+            return Promise.reject(CC)
           }
-        }), UU.stack.push({
-          value: pU,
-          dispose: EU,
-          async: aU
+        }), CC.stack.push({
+          value: FC,
+          dispose: IC,
+          async: zC
         })
-      } else aU && UU.stack.push({
+      } else zC && CC.stack.push({
         async: !0
       });
-      return pU
+      return FC
     }
-    var LU = "function" === typeof SuppressedError ? SuppressedError : function(UU, pU, aU) {
-      var EU = new Error(aU);
-      return EU.name = "SuppressedError", EU.error = UU, EU.suppressed = pU, EU
+    var dC = "function" === typeof SuppressedError ? SuppressedError : function(CC, FC, zC) {
+      var IC = new Error(zC);
+      return IC.name = "SuppressedError", IC.error = CC, IC.suppressed = FC, IC
     };
 
-    function GU(UU) {
-      function pU(pU) {
-        UU.error = UU.hasError ? new LU(pU, UU.error, "An error was suppressed during disposal.") : pU, UU.hasError = !0
+    function hC(CC) {
+      function FC(FC) {
+        CC.error = CC.hasError ? new dC(FC, CC.error, "An error was suppressed during disposal.") : FC, CC.hasError = !0
       }
-      var aU, EU = 0;
-      return function cU() {
-        for (; aU = UU.stack.pop();) try {
-          if (!aU.async && 1 === EU) return EU = 0, UU.stack.push(aU), Promise.resolve().then(cU);
-          if (aU.dispose) {
-            var XU = aU.dispose.call(aU.value);
-            if (aU.async) return EU |= 2, Promise.resolve(XU).then(cU, (function(UU) {
-              return pU(UU), cU()
+      var zC, IC = 0;
+      return function wC() {
+        for (; zC = CC.stack.pop();) try {
+          if (!zC.async && 1 === IC) return IC = 0, CC.stack.push(zC), Promise.resolve().then(wC);
+          if (zC.dispose) {
+            var cC = zC.dispose.call(zC.value);
+            if (zC.async) return IC |= 2, Promise.resolve(cC).then(wC, (function(CC) {
+              return FC(CC), wC()
             }))
-          } else EU |= 1
-        } catch (dU) {
-          pU(dU)
+          } else IC |= 1
+        } catch (gC) {
+          FC(gC)
         }
-        if (1 === EU) return UU.hasError ? Promise.reject(UU.error) : Promise.resolve();
-        if (UU.hasError) throw UU.error
+        if (1 === IC) return CC.hasError ? Promise.reject(CC.error) : Promise.resolve();
+        if (CC.hasError) throw CC.error
       }()
     }
 
-    function SU(UU, pU) {
-      return "string" === typeof UU && /^\.\.?\//.test(UU) ? UU.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(UU, aU, EU, cU, XU) {
-        return aU ? pU ? ".jsx" : ".js" : !EU || cU && XU ? EU + cU + "." + XU.toLowerCase() + "js" : UU
-      })) : UU
+    function TC(CC, FC) {
+      return "string" === typeof CC && /^\.\.?\//.test(CC) ? CC.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(CC, zC, IC, wC, cC) {
+        return zC ? FC ? ".jsx" : ".js" : !IC || wC && cC ? IC + wC + "." + cC.toLowerCase() + "js" : CC
+      })) : CC
     }
-    const iU = {
-      __extends: cU,
-      __assign: XU,
-      __rest: dU,
-      __decorate: HU,
-      __param: sU,
-      __esDecorate: hU,
-      __runInitializers: DU,
-      __propKey: vU,
-      __setFunctionName: AU,
-      __metadata: nU,
-      __awaiter: MU,
-      __generator: KU,
-      __createBinding: VU,
-      __exportStar: bU,
-      __values: CU,
-      __read: rU,
-      __spread: TU,
-      __spreadArrays: fU,
-      __spreadArray: WU,
-      __await: qU,
-      __asyncGenerator: lU,
-      __asyncDelegator: RU,
-      __asyncValues: FU,
-      __makeTemplateObject: PU,
-      __importStar: xU,
-      __importDefault: zU,
-      __classPrivateFieldGet: BU,
-      __classPrivateFieldSet: uU,
-      __classPrivateFieldIn: YU,
-      __addDisposableResource: NU,
-      __disposeResources: GU,
-      __rewriteRelativeImportExtension: SU
+    const BC = {
+      __extends: wC,
+      __assign: cC,
+      __rest: gC,
+      __decorate: yC,
+      __param: kC,
+      __esDecorate: GC,
+      __runInitializers: vC,
+      __propKey: pC,
+      __setFunctionName: nC,
+      __metadata: MC,
+      __awaiter: NC,
+      __generator: iC,
+      __createBinding: tC,
+      __exportStar: JC,
+      __values: fC,
+      __read: UC,
+      __spread: SC,
+      __spreadArrays: PC,
+      __spreadArray: WC,
+      __await: VC,
+      __asyncGenerator: aC,
+      __asyncDelegator: HC,
+      __asyncValues: RC,
+      __makeTemplateObject: OC,
+      __importStar: ZC,
+      __importDefault: EC,
+      __classPrivateFieldGet: QC,
+      __classPrivateFieldSet: DC,
+      __classPrivateFieldIn: uC,
+      __addDisposableResource: qC,
+      __disposeResources: hC,
+      __rewriteRelativeImportExtension: TC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

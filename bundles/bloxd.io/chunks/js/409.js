@@ -1,19 +1,19 @@
 export const id = 409;
 export const ids = [409];
 export const modules = {
-  67672: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      lodPixelShaderWGSL: () => dU
+  66945: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      lodPixelShaderWGSL: () => gC
     });
-    var EU = aU(44324);
-    const cU = "lodPixelShader",
-      XU = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    EU.e.ShadersStoreWGSL[cU] || (EU.e.ShadersStoreWGSL[cU] = XU);
-    const dU = {
-      name: cU,
-      shader: XU
+    var IC = zC(44092);
+    const wC = "lodPixelShader",
+      cC = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
+    IC.b.ShadersStoreWGSL[wC] || (IC.b.ShadersStoreWGSL[wC] = cC);
+    const gC = {
+      name: wC,
+      shader: cC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

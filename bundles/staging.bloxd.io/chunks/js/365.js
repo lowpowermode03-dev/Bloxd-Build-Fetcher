@@ -1,72 +1,72 @@
 export const id = 365;
 export const ids = [365];
 export const modules = {
-  55657: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      fetchAndDecode: () => HU,
-      gunzipped: () => dU,
-      moduleBuild: () => XU,
-      reportDataLoadFailureLater: () => sU
+  55298: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      fetchAndDecode: () => yC,
+      gunzipped: () => gC,
+      moduleBuild: () => cC,
+      reportDataLoadFailureLater: () => kC
     });
-    var EU = aU(463);
-    const cU = "[bloxd-wasm-client]";
+    var IC = zC(474);
+    const wC = "[bloxd-wasm-client]";
 
-    function XU(UU) {
-      const pU = {
+    function cC(CC) {
+      const FC = {
         wasm: "unknown",
-        client: String(EU.b)
+        client: String(IC.e)
       };
       try {
-        var aU;
-        pU.wasm = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.cn()) && void 0 !== aU ? aU : pU.wasm
+        var zC;
+        FC.wasm = null !== (zC = null === CC || void 0 === CC ? void 0 : CC.pM()) && void 0 !== zC ? zC : FC.wasm
       } catch {}
-      return pU
+      return FC
     }
-    async function dU(UU) {
-      if (UU.length < 2 || 31 !== UU[0] || 139 !== UU[1]) return UU;
+    async function gC(CC) {
+      if (CC.length < 2 || 31 !== CC[0] || 139 !== CC[1]) return CC;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: pU
-        } = await aU.e(336).then((() => aU(43656)));
-        return pU(UU)
+          ungzip: FC
+        } = await zC.e(336).then((() => zC(43410)));
+        return FC(CC)
       }
-      const pU = new Blob([UU]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(pU).arrayBuffer())
+      const FC = new Blob([CC]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(FC).arrayBuffer())
     }
-    async function HU(UU, pU) {
-      let aU;
+    async function yC(CC, FC) {
+      let zC;
       try {
-        aU = await UU()
-      } catch (EU) {
+        zC = await CC()
+      } catch (IC) {
         return {
           stage: "fetch",
-          error: EU
+          error: IC
         }
       }
       try {
-        return pU(aU) ? null : {
+        return FC(zC) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (EU) {
+      } catch (IC) {
         return {
           stage: "decode",
-          error: EU
+          error: IC
         }
       }
     }
 
-    function sU(UU, pU, EU, XU) {
-      Promise.all([aU.e(107), aU.e(311), aU.e(153), aU.e(173)]).then((() => aU(42826))).then((aU => {
+    function kC(CC, FC, IC, cC) {
+      Promise.all([zC.e(107), zC.e(311), zC.e(153), zC.e(173)]).then((() => zC(42568))).then((zC => {
         let {
-          reportDataLoadFailure: cU
-        } = aU;
-        cU(UU, pU, EU, XU)
-      }), (pU => {
-        console.warn(`${cU} ${UU} didn't load, and the report couldn't be sent`, EU.error, pU)
+          reportDataLoadFailure: wC
+        } = zC;
+        wC(CC, FC, IC, cC)
+      }), (FC => {
+        console.warn(`${wC} ${CC} didn't load, and the report couldn't be sent`, IC.error, FC)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

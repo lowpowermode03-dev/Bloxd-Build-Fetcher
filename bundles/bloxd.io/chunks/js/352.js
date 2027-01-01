@@ -1,121 +1,121 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  44945: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => sU,
-      f: () => HU,
-      h: () => dU
+  44704: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => kC,
+      g: () => yC,
+      k: () => gC
     });
-    var EU = aU(44951),
-      cU = aU(8668),
-      XU = aU(44958);
+    var IC = zC(44712),
+      wC = zC(8707),
+      cC = zC(44718);
 
-    function dU(UU) {
-      return UU.payloadKind === cU.Fc.Msgpack ? (0, EU.e)(UU.payload) : void 0
+    function gC(CC) {
+      return CC.payloadKind === wC.Ec.Msgpack ? (0, IC.b)(CC.payload) : void 0
     }
 
-    function HU(UU, pU) {
-      if (pU.payloadKind === cU.Fc.Bytes || pU.payloadKind === cU.Fc.MsgpackBin) return (0, XU.b)(UU, pU.payload)
+    function yC(CC, FC) {
+      if (FC.payloadKind === wC.Ec.Bytes || FC.payloadKind === wC.Ec.MsgpackBin) return (0, cC.e)(CC, FC.payload)
     }
 
-    function sU(UU) {
-      return null !== UU && "object" === typeof UU
+    function kC(CC) {
+      return null !== CC && "object" === typeof CC
     }
   },
-  44963: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => vU,
-      i: () => AU,
-      l: () => nU,
-      p: () => DU,
-      r: () => VU
+  44725: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => pC,
+      e: () => nC,
+      g: () => MC,
+      j: () => vC,
+      m: () => tC
     });
-    var EU = aU(8668),
-      cU = aU(42873);
-    const XU = new Map,
-      dU = new Set,
-      HU = new Set;
-    let sU = 0,
-      hU = 0;
+    var IC = zC(8707),
+      wC = zC(42602);
+    const cC = new Map,
+      gC = new Set,
+      yC = new Set;
+    let kC = 0,
+      GC = 0;
 
-    function DU(UU, pU) {
-      let aU = XU.get(UU);
-      return aU || (aU = new Set, XU.set(UU, aU)), aU.add(pU), () => {
-        aU.delete(pU)
+    function vC(CC, FC) {
+      let zC = cC.get(CC);
+      return zC || (zC = new Set, cC.set(CC, zC)), zC.add(FC), () => {
+        zC.delete(FC)
       }
     }
 
-    function vU() {
-      return 0 !== sU
+    function pC() {
+      return 0 !== kC
     }
 
-    function AU(UU) {
-      return dU.add(UU), () => {
-        dU.delete(UU)
+    function nC(CC) {
+      return gC.add(CC), () => {
+        gC.delete(CC)
       }
     }
 
-    function nU(UU) {
-      return HU.add(UU), () => {
-        HU.delete(UU)
+    function MC(CC) {
+      return yC.add(CC), () => {
+        yC.delete(CC)
       }
     }
-    const MU = "A raw message listener threw";
+    const NC = "A raw message listener threw";
 
-    function KU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU;
-      for (const EU of pU) try {
-        EU()
-      } catch (aU) {
-        UU ? (0, cU.m)(aU, MU) : console.error(MU, aU)
+    function iC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gC;
+      for (const IC of FC) try {
+        IC()
+      } catch (zC) {
+        CC ? (0, wC.m)(zC, NC) : console.error(NC, zC)
       }
     }
-    const VU = {
-      fire: function(UU) {
-        if ("connection" === UU.type) {
-          const pU = UU.phase === EU.X.Activated && UU.conn !== sU && UU.conn > hU,
-            aU = (UU.phase === EU.X.Left || UU.phase === EU.X.Closed) && UU.conn === sU;
-          return void(pU || aU ? (sU = pU ? UU.conn : 0, KU(!0)) : UU.phase === EU.X.Resumed && 0 !== sU && UU.conn > hU && (sU = UU.conn, KU(!0, HU)))
+    const tC = {
+      fire: function(CC) {
+        if ("connection" === CC.type) {
+          const FC = CC.phase === IC.S.Activated && CC.conn !== kC && CC.conn > GC,
+            zC = (CC.phase === IC.S.Left || CC.phase === IC.S.Closed) && CC.conn === kC;
+          return void(FC || zC ? (kC = FC ? CC.conn : 0, iC(!0)) : CC.phase === IC.S.Resumed && 0 !== kC && CC.conn > GC && (kC = CC.conn, iC(!0, yC)))
         }
-        const pU = XU.get(UU.KH);
-        if (pU && UU.conn === sU && 0 !== sU)
-          for (const EU of pU) try {
-            EU(UU)
-          } catch (aU) {
-            (0, cU.m)(aU, MU)
+        const FC = cC.get(CC.ty);
+        if (FC && CC.conn === kC && 0 !== kC)
+          for (const IC of FC) try {
+            IC(CC)
+          } catch (zC) {
+            (0, wC.m)(zC, NC)
           }
       },
-      close: function(UU) {
-        hU = Math.max(hU, UU, sU), 0 !== sU && (sU = 0, KU(!1))
+      close: function(CC) {
+        GC = Math.max(GC, CC, kC), 0 !== kC && (kC = 0, iC(!1))
       }
     }
   },
-  44951: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      g: () => DU
+  44712: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => wC,
+      c: () => vC
     });
-    const EU = new TextDecoder;
+    const IC = new TextDecoder;
 
-    function cU(UU) {
-      const pU = new XU(UU),
-        aU = pU.value();
-      if (pU.at !== UU.length) throw new Error(`msgpack: ${UU.length-pU.at} bytes after the value`);
-      return aU
+    function wC(CC) {
+      const FC = new cC(CC),
+        zC = FC.value();
+      if (FC.at !== CC.length) throw new Error(`msgpack: ${CC.length-FC.at} bytes after the value`);
+      return zC
     }
-    class XU {
-      constructor(UU) {
-        this.bytes = UU, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(UU.buffer, UU.byteOffset, UU.byteLength)
+    class cC {
+      constructor(CC) {
+        this.bytes = CC, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(CC.buffer, CC.byteOffset, CC.byteLength)
       }
       value() {
-        const UU = this.u8();
-        if (UU <= 127) return UU;
-        if (UU >= 224) return UU - 256;
-        if (UU >= 128 && UU <= 143) return this.map(15 & UU);
-        if (UU >= 144 && UU <= 159) return this.array(15 & UU);
-        if (UU >= 160 && UU <= 191) return this.str(31 & UU);
-        switch (UU) {
+        const CC = this.u8();
+        if (CC <= 127) return CC;
+        if (CC >= 224) return CC - 256;
+        if (CC >= 128 && CC <= 143) return this.map(15 & CC);
+        if (CC >= 144 && CC <= 159) return this.array(15 & CC);
+        if (CC >= 160 && CC <= 191) return this.str(31 & CC);
+        switch (CC) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${UU.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${CC.toString(16)} at ${this.at-1}`)
         }
       }
-      take(UU) {
-        const pU = this.at;
-        if (pU + UU > this.bytes.length) throw new Error(`msgpack: ${UU} bytes past the end at ${pU}`);
-        return this.at = pU + UU, pU
+      take(CC) {
+        const FC = this.at;
+        if (FC + CC > this.bytes.length) throw new Error(`msgpack: ${CC} bytes past the end at ${FC}`);
+        return this.at = FC + CC, FC
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,1016 +196,1016 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(UU) {
-        const pU = this.take(8);
-        return UU ? this.view.getBigInt64(pU, !1) : this.view.getBigUint64(pU, !1)
+      int64(CC) {
+        const FC = this.take(8);
+        return CC ? this.view.getBigInt64(FC, !1) : this.view.getBigUint64(FC, !1)
       }
-      str(UU) {
-        const pU = this.take(UU),
-          aU = this.bytes;
-        if (UU < 16) {
-          let cU = "";
-          for (let XU = pU; XU < pU + UU; XU++) {
-            const dU = aU[XU];
-            if (dU >= 128) return EU.decode(aU.subarray(pU, pU + UU));
-            cU += String.fromCharCode(dU)
+      str(CC) {
+        const FC = this.take(CC),
+          zC = this.bytes;
+        if (CC < 16) {
+          let wC = "";
+          for (let cC = FC; cC < FC + CC; cC++) {
+            const gC = zC[cC];
+            if (gC >= 128) return IC.decode(zC.subarray(FC, FC + CC));
+            wC += String.fromCharCode(gC)
           }
-          return cU
+          return wC
         }
-        return EU.decode(aU.subarray(pU, pU + UU))
+        return IC.decode(zC.subarray(FC, FC + CC))
       }
-      bin(UU) {
-        const pU = this.take(UU);
-        return this.bytes.subarray(pU, pU + UU)
+      bin(CC) {
+        const FC = this.take(CC);
+        return this.bytes.subarray(FC, FC + CC)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(UU) {
+      array(CC) {
         this.enter();
-        const pU = [];
-        for (let aU = 0; aU < UU; aU++) pU.push(this.value());
-        return this.depth--, pU
+        const FC = [];
+        for (let zC = 0; zC < CC; zC++) FC.push(this.value());
+        return this.depth--, FC
       }
-      map(UU) {
+      map(CC) {
         this.enter();
-        const pU = {};
-        for (let aU = 0; aU < UU; aU++) {
-          const UU = this.value(),
-            aU = this.value();
-          pU["__proto__" === UU ? "__proto_" : String(UU)] = aU
+        const FC = {};
+        for (let zC = 0; zC < CC; zC++) {
+          const CC = this.value(),
+            zC = this.value();
+          FC["__proto__" === CC ? "__proto_" : String(CC)] = zC
         }
-        return this.depth--, pU
+        return this.depth--, FC
       }
-      ext(UU) {
-        const pU = this.view.getInt8(this.take(1)),
-          aU = this.take(UU);
-        if (0 !== pU) {
-          if (-1 === pU) {
-            if (1 === UU) return new Date(NaN);
-            if (4 === UU) return new Date(1e3 * this.view.getUint32(aU, !1));
-            if (8 === UU) {
-              const UU = this.view.getUint32(aU, !1),
-                pU = UU >>> 2,
-                EU = 4294967296 * (3 & UU) + this.view.getUint32(aU + 4, !1);
-              return new Date(1e3 * EU + pU / 1e6)
+      ext(CC) {
+        const FC = this.view.getInt8(this.take(1)),
+          zC = this.take(CC);
+        if (0 !== FC) {
+          if (-1 === FC) {
+            if (1 === CC) return new Date(NaN);
+            if (4 === CC) return new Date(1e3 * this.view.getUint32(zC, !1));
+            if (8 === CC) {
+              const CC = this.view.getUint32(zC, !1),
+                FC = CC >>> 2,
+                IC = 4294967296 * (3 & CC) + this.view.getUint32(zC + 4, !1);
+              return new Date(1e3 * IC + FC / 1e6)
             }
-            if (12 === UU) {
-              const UU = this.view.getUint32(aU, !1),
-                pU = 4294967296 * this.view.getInt32(aU + 4, !1) + this.view.getUint32(aU + 8, !1);
-              return new Date(1e3 * pU + UU / 1e6)
+            if (12 === CC) {
+              const CC = this.view.getUint32(zC, !1),
+                FC = 4294967296 * this.view.getInt32(zC + 4, !1) + this.view.getUint32(zC + 8, !1);
+              return new Date(1e3 * FC + CC / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${pU} of ${UU} bytes`)
+          throw new Error(`msgpack: ext type ${FC} of ${CC} bytes`)
         }
       }
     }
-    const dU = new TextEncoder,
-      HU = -(2n ** 63n),
-      sU = 2n ** 63n - 1n,
-      hU = 2n ** 64n - 1n;
+    const gC = new TextEncoder,
+      yC = -(2n ** 63n),
+      kC = 2n ** 63n - 1n,
+      GC = 2n ** 64n - 1n;
 
-    function DU(UU) {
-      const pU = new vU;
-      return pU.value(UU, 0), pU.bytes()
+    function vC(CC) {
+      const FC = new pC;
+      return FC.value(CC, 0), FC.bytes()
     }
-    class vU {
+    class pC {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(UU, pU) {
-        if (pU > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof UU) {
+      value(CC, FC) {
+        if (FC > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof CC) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(UU ? 195 : 194);
+            return void this.u8(CC ? 195 : 194);
           case "number":
-            return void this.number(UU);
+            return void this.number(CC);
           case "bigint":
-            return void this.bigint(UU);
+            return void this.bigint(CC);
           case "string":
-            return void this.string(UU);
+            return void this.string(CC);
           case "object":
-            if (null === UU) this.u8(192);
-            else if (UU instanceof Uint8Array) this.head(UU.length, 196, -1, 197, 198), this.room(UU.length), this.buf.set(UU, this.at), this.at += UU.length;
-            else if (Array.isArray(UU)) {
-              this.head(UU.length, 220, 144, 220, 221);
-              for (const aU of UU) this.value(aU, pU + 1)
+            if (null === CC) this.u8(192);
+            else if (CC instanceof Uint8Array) this.head(CC.length, 196, -1, 197, 198), this.room(CC.length), this.buf.set(CC, this.at), this.at += CC.length;
+            else if (Array.isArray(CC)) {
+              this.head(CC.length, 220, 144, 220, 221);
+              for (const zC of CC) this.value(zC, FC + 1)
             } else {
-              var aU, EU;
-              if (Object.getPrototypeOf(UU) !== Object.prototype && null !== Object.getPrototypeOf(UU)) throw new Error(`msgpack: can't encode a ${null!==(aU=null===(EU=UU.constructor)||void 0===EU?void 0:EU.name)&&void 0!==aU?aU:"object"}`);
+              var zC, IC;
+              if (Object.getPrototypeOf(CC) !== Object.prototype && null !== Object.getPrototypeOf(CC)) throw new Error(`msgpack: can't encode a ${null!==(zC=null===(IC=CC.constructor)||void 0===IC?void 0:IC.name)&&void 0!==zC?zC:"object"}`);
               {
-                const aU = Object.keys(UU);
-                this.head(aU.length, 222, 128, 222, 223);
-                for (const EU of aU) this.string(EU), this.value(UU[EU], pU + 1)
+                const zC = Object.keys(CC);
+                this.head(zC.length, 222, 128, 222, 223);
+                for (const IC of zC) this.string(IC), this.value(CC[IC], FC + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof UU)
+            throw new Error("msgpack: can't encode a " + typeof CC)
         }
       }
-      number(UU) {
-        Number.isInteger(UU) && UU >= -2147483648 && UU <= 4294967295 ? UU >= 0 ? UU < 128 ? this.u8(UU) : UU < 256 ? (this.u8(204), this.u8(UU)) : UU < 65536 ? (this.u8(205), this.u16(UU)) : (this.u8(206), this.u32(UU)) : UU >= -32 ? this.u8(UU + 256) : UU >= -128 ? (this.u8(208), this.u8(UU + 256)) : UU >= -32768 ? (this.u8(209), this.u16(UU + 65536)) : (this.u8(210), this.u32(UU >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, UU, !1), this.at += 8)
+      number(CC) {
+        Number.isInteger(CC) && CC >= -2147483648 && CC <= 4294967295 ? CC >= 0 ? CC < 128 ? this.u8(CC) : CC < 256 ? (this.u8(204), this.u8(CC)) : CC < 65536 ? (this.u8(205), this.u16(CC)) : (this.u8(206), this.u32(CC)) : CC >= -32 ? this.u8(CC + 256) : CC >= -128 ? (this.u8(208), this.u8(CC + 256)) : CC >= -32768 ? (this.u8(209), this.u16(CC + 65536)) : (this.u8(210), this.u32(CC >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, CC, !1), this.at += 8)
       }
-      bigint(UU) {
-        const pU = UU >= HU && UU <= sU;
-        if (!pU && (UU < 0n || UU > hU)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(pU ? 211 : 207), this.room(8), pU ? this.view.setBigInt64(this.at, UU, !1) : this.view.setBigUint64(this.at, UU, !1), this.at += 8
+      bigint(CC) {
+        const FC = CC >= yC && CC <= kC;
+        if (!FC && (CC < 0n || CC > GC)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(FC ? 211 : 207), this.room(8), FC ? this.view.setBigInt64(this.at, CC, !1) : this.view.setBigUint64(this.at, CC, !1), this.at += 8
       }
-      string(UU) {
-        const pU = dU.encode(UU);
-        this.head(pU.length, 217, 160, 218, 219), this.room(pU.length), this.buf.set(pU, this.at), this.at += pU.length
+      string(CC) {
+        const FC = gC.encode(CC);
+        this.head(FC.length, 217, 160, 218, 219), this.room(FC.length), this.buf.set(FC, this.at), this.at += FC.length
       }
-      head(UU, pU, aU, EU, cU) {
-        aU >= 0 && UU < (160 === aU ? 32 : 16) ? this.u8(aU | UU) : pU !== EU && UU < 256 ? (this.u8(pU), this.u8(UU)) : UU < 65536 ? (this.u8(EU), this.u16(UU)) : (this.u8(cU), this.u32(UU))
+      head(CC, FC, zC, IC, wC) {
+        zC >= 0 && CC < (160 === zC ? 32 : 16) ? this.u8(zC | CC) : FC !== IC && CC < 256 ? (this.u8(FC), this.u8(CC)) : CC < 65536 ? (this.u8(IC), this.u16(CC)) : (this.u8(wC), this.u32(CC))
       }
-      room(UU) {
-        if (this.at + UU <= this.buf.length) return;
-        let pU = 2 * this.buf.length;
-        for (; pU < this.at + UU;) pU *= 2;
-        const aU = new Uint8Array(pU);
-        aU.set(this.buf.subarray(0, this.at)), this.buf = aU, this.view = new DataView(aU.buffer)
+      room(CC) {
+        if (this.at + CC <= this.buf.length) return;
+        let FC = 2 * this.buf.length;
+        for (; FC < this.at + CC;) FC *= 2;
+        const zC = new Uint8Array(FC);
+        zC.set(this.buf.subarray(0, this.at)), this.buf = zC, this.view = new DataView(zC.buffer)
       }
-      u8(UU) {
-        this.room(1), this.buf[this.at++] = UU
+      u8(CC) {
+        this.room(1), this.buf[this.at++] = CC
       }
-      u16(UU) {
-        this.room(2), this.view.setUint16(this.at, UU, !1), this.at += 2
+      u16(CC) {
+        this.room(2), this.view.setUint16(this.at, CC, !1), this.at += 2
       }
-      u32(UU) {
-        this.room(4), this.view.setUint32(this.at, UU, !1), this.at += 4
+      u32(CC) {
+        this.room(4), this.view.setUint32(this.at, CC, !1), this.at += 4
       }
     }
   },
-  44958: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU
+  44718: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => gC
     });
-    var EU = aU(44940);
-    const cU = new TextDecoder("utf-8", {
+    var IC = zC(44700);
+    const wC = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class XU {
-      constructor(UU) {
-        this.buf = UU, this.at = 0, this.view = null
+    class cC {
+      constructor(CC) {
+        this.buf = CC, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let UU = this.u8(),
-          pU = 127 & UU,
-          aU = 128;
-        for (; 128 & UU;) {
-          if (aU > 2 ** 63) throw new RangeError("avro: varint too long");
-          UU = this.u8(), pU += (127 & UU) * aU, aU *= 128
+        let CC = this.u8(),
+          FC = 127 & CC,
+          zC = 128;
+        for (; 128 & CC;) {
+          if (zC > 2 ** 63) throw new RangeError("avro: varint too long");
+          CC = this.u8(), FC += (127 & CC) * zC, zC *= 128
         }
-        return pU % 2 === 1 ? -(pU + 1) / 2 : pU / 2
+        return FC % 2 === 1 ? -(FC + 1) / 2 : FC / 2
       }
       float() {
-        const UU = this.take(4);
-        return this.floats().getFloat32(UU, !0)
+        const CC = this.take(4);
+        return this.floats().getFloat32(CC, !0)
       }
       double() {
-        const UU = this.take(8);
-        return this.floats().getFloat64(UU, !0)
+        const CC = this.take(8);
+        return this.floats().getFloat64(CC, !0)
       }
       str() {
-        const UU = this.size(),
-          pU = this.take(UU),
-          aU = pU + UU;
-        if (UU <= 32) {
-          let UU = "";
-          for (let EU = pU; EU < aU; EU++) {
-            const XU = this.buf[EU];
-            if (XU >= 128) return cU.decode(this.buf.subarray(pU, aU));
-            UU += String.fromCharCode(XU)
+        const CC = this.size(),
+          FC = this.take(CC),
+          zC = FC + CC;
+        if (CC <= 32) {
+          let CC = "";
+          for (let IC = FC; IC < zC; IC++) {
+            const cC = this.buf[IC];
+            if (cC >= 128) return wC.decode(this.buf.subarray(FC, zC));
+            CC += String.fromCharCode(cC)
           }
-          return UU
+          return CC
         }
-        return cU.decode(this.buf.subarray(pU, aU))
+        return wC.decode(this.buf.subarray(FC, zC))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(UU) {
-        const pU = this.take(UU);
-        return this.buf.slice(pU, pU + UU)
+      fixed(CC) {
+        const FC = this.take(CC);
+        return this.buf.slice(FC, FC + CC)
       }
-      index(UU) {
-        const pU = this.long();
-        if (!(pU >= 0 && pU < UU)) throw new RangeError(`avro: index ${pU} of ${UU}`);
-        return pU
+      index(CC) {
+        const FC = this.long();
+        if (!(FC >= 0 && FC < CC)) throw new RangeError(`avro: index ${FC} of ${CC}`);
+        return FC
       }
-      cA(UU) {
-        const pU = [];
-        for (let aU = this.long(); 0 !== aU; aU = this.long()) {
-          aU = this.block(aU);
-          for (let EU = 0; EU < aU; EU++) pU.push(UU(this))
+      Ap(CC) {
+        const FC = [];
+        for (let zC = this.long(); 0 !== zC; zC = this.long()) {
+          zC = this.block(zC);
+          for (let IC = 0; IC < zC; IC++) FC.push(CC(this))
         }
-        return pU
+        return FC
       }
-      map(UU) {
-        const pU = {};
-        for (let aU = this.long(); 0 !== aU; aU = this.long()) {
-          aU = this.block(aU);
-          for (let EU = 0; EU < aU; EU++) {
-            pU[this.str()] = UU(this)
+      map(CC) {
+        const FC = {};
+        for (let zC = this.long(); 0 !== zC; zC = this.long()) {
+          zC = this.block(zC);
+          for (let IC = 0; IC < zC; IC++) {
+            FC[this.str()] = CC(this)
           }
         }
-        return pU
+        return FC
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(UU) {
-        let pU = UU;
-        if (pU < 0 && (pU = -pU, this.long()), pU > this.buf.length - this.at) throw new RangeError(`avro: block of ${pU} items in ${this.buf.length-this.at} bytes`);
-        return pU
+      block(CC) {
+        let FC = CC;
+        if (FC < 0 && (FC = -FC, this.long()), FC > this.buf.length - this.at) throw new RangeError(`avro: block of ${FC} items in ${this.buf.length-this.at} bytes`);
+        return FC
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const UU = this.long();
-        if (UU < 0) throw new RangeError(`avro: length ${UU}`);
-        return UU
+        const CC = this.long();
+        if (CC < 0) throw new RangeError(`avro: length ${CC}`);
+        return CC
       }
       u8() {
-        const UU = this.buf[this.at];
-        if (void 0 === UU) throw new RangeError("avro: truncated");
-        return this.at++, UU
+        const CC = this.buf[this.at];
+        if (void 0 === CC) throw new RangeError("avro: truncated");
+        return this.at++, CC
       }
-      take(UU) {
-        const pU = this.at;
-        if (UU > this.buf.length - pU) throw new RangeError("avro: truncated");
-        return this.at = pU + UU, pU
+      take(CC) {
+        const FC = this.at;
+        if (CC > this.buf.length - FC) throw new RangeError("avro: truncated");
+        return this.at = FC + CC, FC
       }
     }
 
-    function dU(UU, pU) {
-      const aU = new XU(pU),
-        cU = (0, EU.ob)(UU, aU);
-      return aU.end(), cU
+    function gC(CC, FC) {
+      const zC = new cC(FC),
+        wC = (0, IC.pb)(CC, zC);
+      return zC.end(), wC
     }
   },
-  44940: (UU, pU, aU) => {
-    aU.d(pU, {
-      C: () => dU,
-      F: () => PU,
-      I: () => cU,
-      L: () => HU,
-      P: () => nU,
-      S: () => RU,
-      W: () => lU,
-      Z: () => WU,
-      b: () => fU,
-      bb: () => DU,
-      c: () => VU,
-      db: () => vU,
-      eb: () => FU,
-      f: () => bU,
-      fb: () => MU,
-      gb: () => rU,
-      i: () => CU,
-      k: () => qU,
-      kb: () => KU,
-      lb: () => sU,
-      n: () => EU,
-      ob: () => IU,
-      r: () => XU,
-      u: () => TU,
-      v: () => AU,
-      z: () => hU
+  44700: (CC, FC, zC) => {
+    zC.d(FC, {
+      B: () => GC,
+      C: () => gC,
+      G: () => OC,
+      K: () => wC,
+      L: () => yC,
+      N: () => MC,
+      R: () => HC,
+      U: () => aC,
+      X: () => WC,
+      Z: () => vC,
+      ab: () => pC,
+      cb: () => RC,
+      e: () => PC,
+      eb: () => NC,
+      hb: () => UC,
+      i: () => tC,
+      ib: () => iC,
+      m: () => JC,
+      mb: () => kC,
+      o: () => fC,
+      pb: () => bC,
+      r: () => VC,
+      u: () => IC,
+      v: () => cC,
+      w: () => SC,
+      z: () => nC
     });
-    const EU = 2,
-      cU = 12,
-      XU = 27,
-      dU = 40,
-      HU = 52,
-      sU = 59,
-      hU = 63,
-      DU = 83,
-      vU = 84,
-      AU = 89,
-      nU = 91,
-      MU = 93,
-      KU = 94,
-      VU = 95,
-      bU = 97,
-      CU = 101,
-      rU = 102,
-      TU = 73,
-      fU = 16,
-      WU = 86,
-      qU = 60,
-      lU = 17,
-      RU = 56,
-      FU = 100,
-      PU = 81;
+    const IC = 2,
+      wC = 12,
+      cC = 27,
+      gC = 40,
+      yC = 52,
+      kC = 59,
+      GC = 63,
+      vC = 83,
+      pC = 84,
+      nC = 89,
+      MC = 91,
+      NC = 93,
+      iC = 94,
+      tC = 95,
+      JC = 97,
+      fC = 101,
+      UC = 102,
+      SC = 73,
+      PC = 16,
+      WC = 86,
+      VC = 60,
+      aC = 17,
+      HC = 56,
+      RC = 100,
+      OC = 81;
 
-    function IU(UU, pU) {
-      switch (UU) {
-        case EU:
-          return OU(pU);
-        case cU:
-          return Up(pU);
-        case XU:
-          return pp(pU);
-        case dU:
-          return pU.str();
-        case HU:
-          return Cp(pU);
-        case sU:
-          return Wp(pU);
-        case hU:
-          return pU.str();
-        case DU:
-        case vU:
-          return pU.long();
-        case AU:
-          return qp(pU);
-        case nU:
-          return pU.long();
-        case MU:
-          return Pp(pU);
-        case KU:
-          return Zp(pU);
-        case VU:
-          return xp(pU);
-        case bU:
-          return zp(pU);
-        case CU:
-          return pU.str();
-        case rU:
-          return pU.long();
-        case TU:
-          return Bp(pU);
-        case fU:
-          return ip(pU);
-        case WU:
-          return jp(pU);
-        case qU:
-          return Qp(pU);
-        case lU:
-          return tp(pU);
-        case RU:
-          return yp(pU);
-        case FU:
-          return gp(pU);
-        case PU:
-          return Wa(pU);
+    function bC(CC, FC) {
+      switch (CC) {
+        case IC:
+          return oC(FC);
+        case wC:
+          return CF(FC);
+        case cC:
+          return FF(FC);
+        case gC:
+          return FC.str();
+        case yC:
+          return fF(FC);
+        case kC:
+          return WF(FC);
+        case GC:
+          return FC.str();
+        case vC:
+        case pC:
+          return FC.long();
+        case nC:
+          return VF(FC);
+        case MC:
+          return FC.long();
+        case NC:
+          return OF(FC);
+        case iC:
+          return xF(FC);
+        case tC:
+          return ZF(FC);
+        case JC:
+          return EF(FC);
+        case fC:
+          return FC.str();
+        case UC:
+          return FC.long();
+        case SC:
+          return QF(FC);
+        case PC:
+          return TF(FC);
+        case WC:
+          return BF(FC);
+        case VC:
+          return mF(FC);
+        case aC:
+          return LF(FC);
+        case HC:
+          return eF(FC);
+        case RC:
+          return KF(FC);
+        case OC:
+          return Pz(FC);
         default:
-          throw new Error(`no reader for to-client message ${UU}`)
+          throw new Error(`no reader for to-client message ${CC}`)
       }
     }
 
-    function ZU(UU) {
+    function xC(CC) {
       return {
-        entityName: UU.str()
+        entityName: CC.str()
       }
     }
 
-    function xU(UU) {
-      const pU = UU.index(4);
-      return 0 === pU ? UU.str() : 1 === pU ? UU.long() : 2 === pU ? UU.bool() : ZU(UU)
+    function ZC(CC) {
+      const FC = CC.index(4);
+      return 0 === FC ? CC.str() : 1 === FC ? CC.long() : 2 === FC ? CC.bool() : xC(CC)
     }
 
-    function zU(UU) {
-      return UU.map(xU)
+    function EC(CC) {
+      return CC.map(ZC)
     }
 
-    function BU(UU) {
-      return 0 === UU.index(2) ? null : zU(UU)
+    function QC(CC) {
+      return 0 === CC.index(2) ? null : EC(CC)
     }
 
-    function uU(UU) {
+    function DC(CC) {
       return {
-        translationKey: UU.str(),
-        params: BU(UU)
+        translationKey: CC.str(),
+        params: QC(CC)
       }
     }
 
-    function YU(UU) {
-      return 0 === UU.index(2) ? null : UU.str()
+    function uC(CC) {
+      return 0 === CC.index(2) ? null : CC.str()
     }
 
-    function NU(UU) {
+    function qC(CC) {
       return {
-        color: YU(UU),
-        colour: YU(UU),
-        fontSize: YU(UU)
+        color: uC(CC),
+        colour: uC(CC),
+        fontSize: uC(CC)
       }
     }
 
-    function LU(UU) {
-      return 0 === UU.index(2) ? null : NU(UU)
+    function dC(CC) {
+      return 0 === CC.index(2) ? null : qC(CC)
     }
 
-    function GU(UU) {
+    function hC(CC) {
       return {
-        icon: UU.str(),
-        style: LU(UU)
+        icon: CC.str(),
+        style: dC(CC)
       }
     }
 
-    function SU(UU) {
-      const pU = UU.index(3);
-      return 0 === pU ? {
-        string: UU.str()
-      } : 1 === pU ? {
-        styledEntityName: ZU(UU)
+    function TC(CC) {
+      const FC = CC.index(3);
+      return 0 === FC ? {
+        string: CC.str()
+      } : 1 === FC ? {
+        styledEntityName: xC(CC)
       } : {
-        styledTranslatedText: uU(UU)
+        styledTranslatedText: DC(CC)
       }
     }
 
-    function iU(UU) {
-      const pU = UU.index(3);
-      return 0 === pU ? null : 1 === pU ? UU.str() : UU.long()
+    function BC(CC) {
+      const FC = CC.index(3);
+      return 0 === FC ? null : 1 === FC ? CC.str() : CC.long()
     }
 
-    function jU(UU) {
-      return 0 === UU.index(2) ? null : UU.float()
+    function XC(CC) {
+      return 0 === CC.index(2) ? null : CC.float()
     }
 
-    function eU(UU) {
+    function mC(CC) {
       return {
-        color: YU(UU),
-        colour: YU(UU),
-        fontWeight: iU(UU),
-        fontStyle: YU(UU),
-        fontSize: YU(UU),
-        opacity: jU(UU)
+        color: uC(CC),
+        colour: uC(CC),
+        fontWeight: BC(CC),
+        fontStyle: uC(CC),
+        fontSize: uC(CC),
+        opacity: XC(CC)
       }
     }
 
-    function QU(UU) {
-      return 0 === UU.index(2) ? null : eU(UU)
+    function LC(CC) {
+      return 0 === CC.index(2) ? null : mC(CC)
     }
 
-    function tU(UU) {
+    function lC(CC) {
       return {
-        str: SU(UU),
-        style: QU(UU),
-        clickableUrl: YU(UU)
+        str: TC(CC),
+        style: LC(CC),
+        clickableUrl: uC(CC)
       }
     }
 
-    function JU(UU) {
-      return UU.str()
+    function eC(CC) {
+      return CC.str()
     }
 
-    function yU(UU) {
-      return UU.cA(JU)
+    function sC(CC) {
+      return CC.Ap(eC)
     }
 
-    function kU(UU) {
-      return 0 === UU.index(2) ? null : yU(UU)
+    function jC(CC) {
+      return 0 === CC.index(2) ? null : sC(CC)
     }
 
-    function oU(UU) {
+    function KC(CC) {
       return {
-        type: UU.str(),
-        progress: UU.float(),
-        width: YU(UU),
-        height: YU(UU),
-        colours: kU(UU),
-        backgroundColour: YU(UU)
+        type: CC.str(),
+        progress: CC.float(),
+        width: uC(CC),
+        height: uC(CC),
+        colours: jC(CC),
+        backgroundColour: uC(CC)
       }
     }
 
-    function gU(UU) {
+    function YC(CC) {
       return {
-        type: UU.str(),
-        action: UU.str(),
-        style: QU(UU)
+        type: CC.str(),
+        action: CC.str(),
+        style: LC(CC)
       }
     }
 
-    function mU(UU) {
-      const pU = UU.index(7);
-      return 0 === pU ? {
-        string: UU.str()
-      } : 1 === pU ? {
-        entityName: ZU(UU)
-      } : 2 === pU ? {
-        translatedText: uU(UU)
-      } : 3 === pU ? {
-        styledIcon: GU(UU)
-      } : 4 === pU ? {
-        Ep: tU(UU)
-      } : 5 === pU ? {
-        styledProgressBar: oU(UU)
+    function rC(CC) {
+      const FC = CC.index(7);
+      return 0 === FC ? {
+        string: CC.str()
+      } : 1 === FC ? {
+        entityName: xC(CC)
+      } : 2 === FC ? {
+        translatedText: DC(CC)
+      } : 3 === FC ? {
+        styledIcon: hC(CC)
+      } : 4 === FC ? {
+        yF: lC(CC)
+      } : 5 === FC ? {
+        styledProgressBar: KC(CC)
       } : {
-        styledKeyBinding: gU(UU)
+        styledKeyBinding: YC(CC)
       }
     }
 
-    function wU(UU) {
-      return UU.cA(mU)
+    function AC(CC) {
+      return CC.Ap(rC)
     }
 
-    function OU(UU) {
+    function oC(CC) {
       return {
-        ap: wU(UU),
-        Xp: UU.float(),
-        dp: UU.long()
+        gF: AC(CC),
+        GF: CC.float(),
+        vF: CC.long()
       }
     }
 
-    function Up(UU) {
+    function CF(CC) {
       return {
-        VE: YU(UU),
-        bE: YU(UU)
+        JI: uC(CC),
+        fI: uC(CC)
       }
     }
 
-    function pp(UU) {
+    function FF(CC) {
       return {
-        Mp: UU.bool(),
-        Kp: YU(UU)
+        fF: CC.bool(),
+        UF: uC(CC)
       }
     }
-    const ap = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const zF = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function Ep(UU) {
-      return ap[UU.index(5)]
+    function IF(CC) {
+      return zF[CC.index(5)]
     }
 
-    function cp(UU) {
-      return 0 === UU.index(2) ? null : UU.double()
+    function wF(CC) {
+      return 0 === CC.index(2) ? null : CC.double()
     }
 
-    function Xp(UU) {
+    function cF(CC) {
       return {
-        RX: cp(UU),
-        FX: UU.double(),
-        PX: UU.double(),
-        IX: UU.bool(),
-        description: wU(UU),
-        ZX: UU.str(),
-        scale: cp(UU),
-        rotation: cp(UU)
-      }
-    }
-
-    function dp(UU) {
-      return 0 === UU.index(2) ? null : Xp(UU)
-    }
-
-    function Hp(UU) {
-      return 0 === UU.index(2) ? null : UU.bool()
-    }
-
-    function sp(UU) {
-      return {
-        zX: UU.double(),
-        icon: UU.str(),
-        label: wU(UU),
-        BX: UU.bool(),
-        scale: cp(UU),
-        rotation: cp(UU),
-        uX: Hp(UU)
+        bc: wF(CC),
+        xc: CC.double(),
+        Zc: CC.double(),
+        Ec: CC.bool(),
+        description: AC(CC),
+        Qc: CC.str(),
+        scale: wF(CC),
+        rotation: wF(CC)
       }
     }
 
-    function hp(UU) {
-      return 0 === UU.index(2) ? null : sp(UU)
+    function gF(CC) {
+      return 0 === CC.index(2) ? null : cF(CC)
     }
 
-    function Dp(UU) {
+    function yF(CC) {
+      return 0 === CC.index(2) ? null : CC.bool()
+    }
+
+    function kF(CC) {
       return {
-        RX: cp(UU),
-        NX: UU.double(),
-        LX: UU.double(),
-        GX: UU.double(),
-        gravity: UU.double(),
-        SX: UU.double(),
-        iX: UU.double(),
-        jX: UU.double(),
-        IX: UU.bool(),
-        description: wU(UU),
-        icon: YU(UU)
+        uc: CC.double(),
+        icon: CC.str(),
+        label: AC(CC),
+        qc: CC.bool(),
+        scale: wF(CC),
+        rotation: wF(CC),
+        dc: yF(CC)
       }
     }
 
-    function vp(UU) {
-      return 0 === UU.index(2) ? null : Dp(UU)
+    function GF(CC) {
+      return 0 === CC.index(2) ? null : kF(CC)
     }
 
-    function Ap(UU) {
+    function vF(CC) {
       return {
-        speed: UU.double(),
-        QX: UU.double(),
-        label: wU(UU),
-        icon: YU(UU),
-        scale: cp(UU),
-        rotation: cp(UU)
+        bc: wF(CC),
+        Tc: CC.double(),
+        Bc: CC.double(),
+        Xc: CC.double(),
+        gravity: CC.double(),
+        mc: CC.double(),
+        Lc: CC.double(),
+        lc: CC.double(),
+        Ec: CC.bool(),
+        description: AC(CC),
+        icon: uC(CC)
       }
     }
 
-    function np(UU) {
-      return 0 === UU.index(2) ? null : Ap(UU)
+    function pF(CC) {
+      return 0 === CC.index(2) ? null : vF(CC)
     }
 
-    function Mp(UU) {
-      return 0 === UU.index(2) ? null : UU.long()
-    }
-
-    function Kp(UU) {
+    function nF(CC) {
       return {
-        JX: UU.long(),
-        yX: UU.double(),
-        kX: UU.double(),
-        oX: Mp(UU),
-        label: wU(UU),
-        icon: YU(UU)
+        speed: CC.double(),
+        jc: CC.double(),
+        label: AC(CC),
+        icon: uC(CC),
+        scale: wF(CC),
+        rotation: wF(CC)
       }
     }
 
-    function Vp(UU) {
-      return 0 === UU.index(2) ? null : Kp(UU)
+    function MF(CC) {
+      return 0 === CC.index(2) ? null : nF(CC)
     }
 
-    function bp(UU) {
+    function NF(CC) {
+      return 0 === CC.index(2) ? null : CC.long()
+    }
+
+    function iF(CC) {
       return {
-        type: Ep(UU),
-        progressBar: dp(UU),
-        timedClick: hp(UU),
-        gravityBar: vp(UU),
-        precisionBar: np(UU),
-        rhythmClick: Vp(UU)
+        Yc: CC.long(),
+        rc: CC.double(),
+        Ac: CC.double(),
+        oc: NF(CC),
+        label: AC(CC),
+        icon: uC(CC)
       }
     }
 
-    function Cp(UU) {
+    function tF(CC) {
+      return 0 === CC.index(2) ? null : iF(CC)
+    }
+
+    function JF(CC) {
       return {
-        id: UU.long(),
-        fX: bp(UU)
-      }
-    }
-    const rp = ["playerGone", "rateLimited"];
-
-    function Tp(UU) {
-      return rp[UU.index(2)]
-    }
-
-    function fp(UU) {
-      return 0 === UU.index(2) ? null : Tp(UU)
-    }
-
-    function Wp(UU) {
-      return {
-        Vp: YU(UU),
-        bp: fp(UU)
+        type: IF(CC),
+        progressBar: gF(CC),
+        timedClick: GF(CC),
+        gravityBar: pF(CC),
+        precisionBar: MF(CC),
+        rhythmClick: tF(CC)
       }
     }
 
-    function qp(UU) {
+    function fF(CC) {
       return {
-        ja: UU.long(),
-        ea: UU.bool(),
-        Qa: UU.float()
+        id: CC.long(),
+        Vc: JF(CC)
+      }
+    }
+    const UF = ["playerGone", "rateLimited"];
+
+    function SF(CC) {
+      return UF[CC.index(2)]
+    }
+
+    function PF(CC) {
+      return 0 === CC.index(2) ? null : SF(CC)
+    }
+
+    function WF(CC) {
+      return {
+        SF: uC(CC),
+        PF: PF(CC)
       }
     }
 
-    function lp(UU) {
-      return UU.float()
-    }
-
-    function Rp(UU) {
-      return UU.cA(lp)
-    }
-
-    function Fp(UU) {
-      return 0 === UU.index(2) ? null : Rp(UU)
-    }
-
-    function Pp(UU) {
+    function VF(CC) {
       return {
-        dU: UU.bool(),
-        HU: Fp(UU)
+        Lz: CC.long(),
+        lz: CC.bool(),
+        ez: CC.float()
       }
     }
 
-    function Ip(UU) {
-      return 0 === UU.index(2) ? null : wU(UU)
+    function aF(CC) {
+      return CC.float()
     }
 
-    function Zp(UU) {
+    function HF(CC) {
+      return CC.Ap(aF)
+    }
+
+    function RF(CC) {
+      return 0 === CC.index(2) ? null : HF(CC)
+    }
+
+    function OF(CC) {
       return {
-        id: UU.str(),
-        position: Rp(UU),
-        ta: Ip(UU),
-        style: QU(UU),
-        ya: UU.bool()
+        gC: CC.bool(),
+        yC: RF(CC)
       }
     }
 
-    function xp(UU) {
+    function bF(CC) {
+      return 0 === CC.index(2) ? null : AC(CC)
+    }
+
+    function xF(CC) {
       return {
-        id: YU(UU)
+        id: CC.str(),
+        position: HF(CC),
+        sz: bF(CC),
+        style: LC(CC),
+        Kz: CC.bool()
       }
     }
 
-    function zp(UU) {
+    function ZF(CC) {
       return {
-        Pp: UU.long(),
-        Ip: UU.str(),
-        Zp: Mp(UU),
-        xp: Mp(UU),
-        zp: YU(UU),
-        Bp: YU(UU),
-        Yp: YU(UU),
-        Np: YU(UU),
-        Lp: YU(UU),
-        Gp: Mp(UU),
-        Sp: Mp(UU),
-        jp: YU(UU),
-        ep: YU(UU),
-        Qp: YU(UU)
+        id: uC(CC)
       }
     }
 
-    function Bp(UU) {
+    function EF(CC) {
       return {
-        XE: UU.long(),
-        dE: UU.str(),
-        sE: UU.float()
+        QF: CC.long(),
+        DF: CC.str(),
+        uF: NF(CC),
+        qF: NF(CC),
+        dF: uC(CC),
+        hF: uC(CC),
+        TF: uC(CC),
+        BF: uC(CC),
+        XF: uC(CC),
+        mF: NF(CC),
+        LF: NF(CC),
+        lF: uC(CC),
+        eF: uC(CC),
+        sF: uC(CC)
       }
     }
 
-    function Yp(UU) {
-      return UU.long()
-    }
-
-    function Np(UU) {
-      return UU.cA(Yp)
-    }
-
-    function Lp(UU) {
-      return 0 === UU.index(2) ? null : Np(UU)
-    }
-
-    function Gp(UU) {
+    function QF(CC) {
       return {
-        ma: UU.str(),
-        EE: UU.long()
+        yI: CC.long(),
+        kI: CC.str(),
+        GI: CC.float()
       }
     }
 
-    function Sp(UU) {
-      return 0 === UU.index(2) ? null : Gp(UU)
+    function DF(CC) {
+      return CC.long()
     }
 
-    function ip(UU) {
+    function uF(CC) {
+      return CC.Ap(DF)
+    }
+
+    function qF(CC) {
+      return 0 === CC.index(2) ? null : uF(CC)
+    }
+
+    function dF(CC) {
       return {
-        vd: UU.bool(),
-        Ad: YU(UU),
-        nd: UU.str(),
-        Md: Lp(UU),
-        Kd: Lp(UU),
-        Vd: UU.bool(),
-        bd: UU.long(),
-        Cd: Sp(UU)
+        oz: CC.str(),
+        cI: CC.long()
       }
     }
 
-    function jp(UU) {
+    function hF(CC) {
+      return 0 === CC.index(2) ? null : dF(CC)
+    }
+
+    function TF(CC) {
       return {
-        WE: YU(UU)
+        Ng: CC.bool(),
+        ig: uC(CC),
+        tg: CC.str(),
+        Jg: qF(CC),
+        fg: qF(CC),
+        Ug: CC.bool(),
+        Sg: CC.long(),
+        Pg: hF(CC)
       }
     }
 
-    function ep(UU) {
-      const pU = UU.index(3);
-      return 0 === pU ? null : 1 === pU ? UU.str() : uU(UU)
-    }
-
-    function Qp(UU) {
+    function BF(CC) {
       return {
-        za: UU.str(),
-        Ba: UU.str(),
-        ua: ep(UU),
-        Ya: UU.str(),
-        Na: cp(UU),
-        La: UU.float()
+        aI: uC(CC)
       }
     }
 
-    function tp(UU) {
+    function XF(CC) {
+      const FC = CC.index(3);
+      return 0 === FC ? null : 1 === FC ? CC.str() : DC(CC)
+    }
+
+    function mF(CC) {
       return {
-        za: UU.str(),
-        Ba: UU.str(),
-        ua: ep(UU)
+        Dz: CC.str(),
+        uz: CC.str(),
+        qz: XF(CC),
+        dz: CC.str(),
+        hz: wF(CC),
+        Tz: CC.float()
       }
     }
 
-    function Jp(UU) {
+    function LF(CC) {
       return {
-        CX: UU.str(),
-        rX: UU.str(),
-        TX: UU.str()
+        Dz: CC.str(),
+        uz: CC.str(),
+        qz: XF(CC)
       }
     }
 
-    function yp(UU) {
-      return UU.cA(Jp)
-    }
-
-    function kp(UU) {
+    function lF(CC) {
       return {
-        dd: UU.str(),
-        Hd: YU(UU),
-        sd: YU(UU),
-        hd: yU(UU)
+        Sc: CC.str(),
+        Pc: CC.str(),
+        Wc: CC.str()
       }
     }
 
-    function op(UU) {
-      return UU.cA(kp)
+    function eF(CC) {
+      return CC.Ap(lF)
     }
 
-    function gp(UU) {
+    function sF(CC) {
       return {
-        Xd: op(UU),
-        Dd: yU(UU)
+        Gg: CC.str(),
+        vg: uC(CC),
+        pg: uC(CC),
+        ng: sC(CC)
       }
     }
 
-    function mp(UU) {
+    function jF(CC) {
+      return CC.Ap(sF)
+    }
+
+    function KF(CC) {
       return {
-        Fc: UU.str(),
-        x: UU.long(),
-        y: UU.long(),
-        z: UU.long()
+        kg: jF(CC),
+        Mg: sC(CC)
       }
     }
 
-    function wp(UU) {
-      return UU.cA(mp)
-    }
-
-    function Op(UU) {
+    function YF(CC) {
       return {
-        mc: UU.float(),
-        wc: UU.long(),
-        Oc: UU.long()
+        Rw: CC.str(),
+        x: CC.long(),
+        y: CC.long(),
+        z: CC.long()
       }
     }
 
-    function Ua(UU) {
-      return 0 === UU.index(2) ? null : Op(UU)
+    function rF(CC) {
+      return CC.Ap(YF)
     }
 
-    function pa(UU) {
+    function AF(CC) {
       return {
-        blockName: UU.str(),
-        jc: UU.bool(),
-        Qc: UU.bool(),
-        tc: UU.bool(),
-        Jc: UU.float(),
-        yc: UU.float(),
-        kc: UU.long(),
-        oc: Ua(UU)
+        Yw: CC.float(),
+        rw: CC.long(),
+        Aw: CC.long()
       }
     }
 
-    function aa(UU) {
-      return UU.cA(pa)
+    function oF(CC) {
+      return 0 === CC.index(2) ? null : AF(CC)
     }
 
-    function Ea(UU) {
-      return 0 === UU.index(2) ? null : aa(UU)
-    }
-
-    function ca(UU) {
+    function Cz(CC) {
       return {
-        Lc: UU.str(),
-        Gc: Ea(UU)
+        blockName: CC.str(),
+        Bw: CC.bool(),
+        Xw: CC.bool(),
+        mw: CC.bool(),
+        Lw: CC.float(),
+        lw: CC.float(),
+        ew: CC.long(),
+        jw: oF(CC)
       }
     }
 
-    function Xa(UU) {
+    function Fz(CC) {
+      return CC.Ap(Cz)
+    }
+
+    function zz(CC) {
+      return 0 === CC.index(2) ? null : Fz(CC)
+    }
+
+    function Iz(CC) {
       return {
-        blockName: UU.str(),
-        frequency: UU.float()
+        dw: CC.str(),
+        hw: zz(CC)
       }
     }
 
-    function da(UU) {
-      return UU.cA(Xa)
-    }
-
-    function Ha(UU) {
+    function wz(CC) {
       return {
-        aX: UU.str(),
-        EX: UU.str(),
-        frequency: UU.float(),
-        cX: da(UU)
+        blockName: CC.str(),
+        frequency: CC.float()
       }
     }
 
-    function sa(UU) {
-      return UU.cA(Ha)
+    function cz(CC) {
+      return CC.Ap(wz)
     }
 
-    function ha(UU) {
+    function gz(CC) {
       return {
-        blockName: UU.str(),
-        radius: UU.long(),
-        sX: UU.long(),
-        xc: UU.long(),
-        zc: UU.long(),
-        hX: UU.float()
+        Fc: CC.str(),
+        zc: CC.str(),
+        frequency: CC.float(),
+        Ic: cz(CC)
       }
     }
 
-    function Da(UU) {
-      return UU.cA(ha)
+    function yz(CC) {
+      return CC.Ap(gz)
     }
 
-    function va(UU) {
+    function kz(CC) {
       return {
-        xc: UU.long(),
-        zc: UU.long(),
-        Bc: UU.long(),
-        uc: UU.bool(),
-        Yc: ca(UU),
-        UX: sa(UU),
-        dX: Da(UU)
+        blockName: CC.str(),
+        radius: CC.long(),
+        kc: CC.long(),
+        Zw: CC.long(),
+        Ew: CC.long(),
+        Gc: CC.float()
       }
     }
 
-    function Aa(UU) {
-      return UU.cA(va)
+    function Gz(CC) {
+      return CC.Ap(kz)
     }
 
-    function na(UU) {
+    function vz(CC) {
       return {
-        name: UU.str(),
-        nX: YU(UU)
+        Zw: CC.long(),
+        Ew: CC.long(),
+        Qw: CC.long(),
+        Dw: CC.bool(),
+        uw: Iz(CC),
+        ow: yz(CC),
+        gc: Gz(CC)
       }
     }
 
-    function Ma(UU) {
-      return 0 === UU.index(2) ? null : na(UU)
+    function pz(CC) {
+      return CC.Ap(vz)
     }
 
-    function Ka(UU) {
+    function nz(CC) {
       return {
-        terrain: Ma(UU),
-        MX: Da(UU)
+        name: CC.str(),
+        Nc: uC(CC)
       }
     }
 
-    function Va(UU) {
-      return 0 === UU.index(2) ? null : Ka(UU)
+    function Mz(CC) {
+      return 0 === CC.index(2) ? null : nz(CC)
     }
 
-    function ba(UU) {
+    function Nz(CC) {
       return {
-        x: UU.long(),
-        z: UU.long()
+        terrain: Mz(CC),
+        tc: Gz(CC)
       }
     }
 
-    function Ca(UU) {
-      return UU.cA(ba)
+    function iz(CC) {
+      return 0 === CC.index(2) ? null : Nz(CC)
     }
 
-    function ra(UU) {
-      return 0 === UU.index(2) ? null : Ca(UU)
-    }
-
-    function Ta(UU) {
+    function tz(CC) {
       return {
-        layers: Aa(UU),
-        DX: Va(UU),
-        KX: ra(UU)
+        x: CC.long(),
+        z: CC.long()
       }
     }
 
-    function fa(UU) {
-      return 0 === UU.index(2) ? null : Ta(UU)
+    function Jz(CC) {
+      return CC.Ap(tz)
     }
 
-    function Wa(UU) {
+    function fz(CC) {
+      return 0 === CC.index(2) ? null : Jz(CC)
+    }
+
+    function Uz(CC) {
       return {
-        qc: UU.bool(),
-        lc: YU(UU),
-        Rc: wp(UU),
-        Pc: fa(UU),
-        bX: UU.bool()
+        layers: pz(CC),
+        vc: iz(CC),
+        Jc: fz(CC)
+      }
+    }
+
+    function Sz(CC) {
+      return 0 === CC.index(2) ? null : Uz(CC)
+    }
+
+    function Pz(CC) {
+      return {
+        Vw: CC.bool(),
+        aw: uC(CC),
+        Hw: rF(CC),
+        Ow: Sz(CC),
+        Uc: CC.bool()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

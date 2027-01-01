@@ -1,257 +1,257 @@
 export const id = 161;
 export const ids = [161, 162];
 export const modules = {
-  8878: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU,
-      f: () => XU
+  8921: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => gC,
+      i: () => cC
     });
-    var EU = aU(1577),
-      cU = aU(2056);
-    async function XU(UU, pU) {
+    var IC = zC(1558),
+      wC = zC(2052);
+    async function cC(CC, FC) {
       try {
-        return await cU.e.getGame(UU, pU, !0)
-      } catch (aU) {
-        if ((0, cU.i)(aU)) throw aU;
-        return console.error("Failed to get game, asking again", aU), await cU.e.getGame(UU, pU, !0)
+        return await wC.d.getGame(CC, FC, !0)
+      } catch (zC) {
+        if ((0, wC.e)(zC)) throw zC;
+        return console.error("Failed to get game, asking again", zC), await wC.d.getGame(CC, FC, !0)
       }
     }
-    async function dU(UU) {
-      const pU = await fetch(`${EU.clientSideServerUrls.s3Url}/${UU}`, {
+    async function gC(CC) {
+      const FC = await fetch(`${IC.clientSideServerUrls.s3Url}/${CC}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === pU.status || 403 === pU.status) return null;
-      if (!pU.ok) throw new Error(`Failed to download the texture pack (${pU.status})`);
-      return await pU.json()
+      if (404 === FC.status || 403 === FC.status) return null;
+      if (!FC.ok) throw new Error(`Failed to download the texture pack (${FC.status})`);
+      return await FC.json()
     }
   },
-  14051: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => nU,
-      c: () => hU,
-      e: () => DU,
-      f: () => AU,
-      i: () => KU
+  14063: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => MC,
+      e: () => GC,
+      h: () => vC,
+      k: () => nC,
+      m: () => iC
     });
-    var EU = aU(434),
-      cU = aU(1584),
-      XU = aU(2517);
-    const dU = 5e3;
+    var IC = zC(453),
+      wC = zC(1574),
+      cC = zC(2506);
+    const gC = 5e3;
 
-    function HU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const EU = Math.min(Math.max(UU * 2 ** pU, 2e3), 15e3);
-      return Math.round(EU * (.75 + .5 * aU()))
+    function yC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const IC = Math.min(Math.max(CC * 2 ** FC, 2e3), 15e3);
+      return Math.round(IC * (.75 + .5 * zC()))
     }
 
-    function sU(UU) {
-      return UU.code !== EU.l.REQUEST_TO_MATCHMAKING || !0 === UU.debugResult.Fp ? null : void 0 !== UU.debugResult.error ? (0, XU.d)(UU.debugResult.error) ? "unreachable" : null : UU.message === EU.p || UU.message === EU.k ? "noServer" : null
+    function kC(CC) {
+      return CC.code !== IC.l.REQUEST_TO_MATCHMAKING || !0 === CC.debugResult.EF ? null : void 0 !== CC.debugResult.error ? (0, cC.g)(CC.debugResult.error) ? "unreachable" : null : CC.message === IC.o || CC.message === IC.j ? "noServer" : null
     }
 
-    function hU(UU, pU) {
-      return cU.c.errorWithCode(UU, EU.l.REQUEST_TO_MATCHMAKING, {
+    function GC(CC, FC) {
+      return wC.b.errorWithCode(CC, IC.l.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== pU && Number.isFinite(pU) ? {
-          retryAfterMs: pU
+        ...void 0 !== FC && Number.isFinite(FC) ? {
+          retryAfterMs: FC
         } : {}
       })
     }
 
-    function DU(UU) {
-      return cU.c.errorWithCode(String(UU), EU.l.REQUEST_TO_MATCHMAKING, {
-        error: UU,
+    function vC(CC) {
+      return wC.b.errorWithCode(String(CC), IC.l.REQUEST_TO_MATCHMAKING, {
+        error: CC,
         severity: "medium"
       })
     }
-    const vU = new WeakSet;
+    const pC = new WeakSet;
 
-    function AU(UU) {
-      vU.add(UU)
+    function nC(CC) {
+      pC.add(CC)
     }
-    class nU {
-      constructor(UU, pU) {
-        this.joinSignal = UU, this.onWaiting = pU, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, vU.has(UU) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class MC {
+      constructor(CC, FC) {
+        this.joinSignal = CC, this.onWaiting = FC, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, pC.has(CC) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const aU = HU(UU, null === pU ? this.restartWaits : this.transientWaits),
-          EU = performance.now();
-        let cU;
-        return null === pU ? (this.deadline ??= EU + 18e4, cU = this.deadline) : (this.transientDeadline ??= pU + 6e4, cU = this.transientDeadline), EU + aU > cU ? "over" : (null === pU ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await MU(aU, this.joinSignal) ? "again" : "left")
+        const zC = yC(CC, null === FC ? this.restartWaits : this.transientWaits),
+          IC = performance.now();
+        let wC;
+        return null === FC ? (this.deadline ??= IC + 18e4, wC = this.deadline) : (this.transientDeadline ??= FC + 6e4, wC = this.transientDeadline), IC + zC > wC ? "over" : (null === FC ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await NC(zC, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
 
-    function MU(UU, pU) {
-      return pU.aborted ? Promise.resolve(!1) : new Promise((aU => {
-        const EU = () => {
-            clearTimeout(cU), aU(!1)
+    function NC(CC, FC) {
+      return FC.aborted ? Promise.resolve(!1) : new Promise((zC => {
+        const IC = () => {
+            clearTimeout(wC), zC(!1)
           },
-          cU = setTimeout((() => {
-            pU.removeEventListener("abort", EU), aU(!0)
-          }), UU);
-        pU.addEventListener("abort", EU, {
+          wC = setTimeout((() => {
+            FC.removeEventListener("abort", IC), zC(!0)
+          }), CC);
+        FC.addEventListener("abort", IC, {
           once: !0
         })
       }))
     }
-    async function KU(UU, pU, aU) {
-      let EU = UU,
-        XU = !1;
+    async function iC(CC, FC, zC) {
+      let IC = CC,
+        cC = !1;
       for (;;) {
-        var HU;
-        if (!EU.result.isError()) return aU.placed(), EU;
-        const UU = EU.result.asError(),
+        var yC;
+        if (!IC.result.isError()) return zC.placed(), IC;
+        const CC = IC.result.asError(),
           {
-            retryAfterMs: hU,
-            ...DU
-          } = UU.debugResult,
-          vU = void 0 === hU ? sU(UU) : null;
-        if (void 0 === hU && null === vU) return EU;
-        const AU = await aU.waitToAskAgain(null !== hU && void 0 !== hU ? hU : dU, null === vU ? null : null !== (HU = EU.askedAt) && void 0 !== HU ? HU : EU.at);
-        if ("left" === AU) return null;
-        if ("over" === AU) {
-          if (null !== vU && !XU) return EU;
+            retryAfterMs: GC,
+            ...vC
+          } = CC.debugResult,
+          pC = void 0 === GC ? kC(CC) : null;
+        if (void 0 === GC && null === pC) return IC;
+        const nC = await zC.waitToAskAgain(null !== GC && void 0 !== GC ? GC : gC, null === pC ? null : null !== (yC = IC.askedAt) && void 0 !== yC ? yC : IC.at);
+        if ("left" === nC) return null;
+        if ("over" === nC) {
+          if (null !== pC && !cC) return IC;
           return {
-            result: cU.c.errorWithCode(UU.message, UU.code, {
-              ...DU,
+            result: wC.b.errorWithCode(CC.message, CC.code, {
+              ...vC,
               serverWaitEnded: !0
             }),
-            at: EU.at,
-            askedAt: EU.askedAt
+            at: IC.at,
+            askedAt: IC.askedAt
           }
         }
-        XU ||= null !== vU, EU = await pU("unreachable" === vU)
+        cC ||= null !== pC, IC = await FC("unreachable" === pC)
       }
     }
   },
-  45390: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      gamePackSource: () => cU
+  45152: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      gamePackSource: () => wC
     });
-    var EU = aU(8878);
+    var IC = zC(8921);
 
-    function cU(UU) {
+    function wC(CC) {
       return {
-        packKey: async pU => (await (0, EU.f)(UU, pU)).customTexturePackKey,
-        fetchPack: EU.b
+        packKey: async FC => (await (0, IC.i)(CC, FC)).customTexturePackKey,
+        fetchPack: IC.e
       }
     }
   },
-  56587: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      fetchGuestContext: () => MU,
-      guestJoinTarget: () => fU,
-      guestJoinWithPack: () => VU,
-      guestPackForGame: () => KU,
-      invalidateGuestTrafficCode: () => TU
+  56114: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      fetchGuestContext: () => NC,
+      guestJoinTarget: () => PC,
+      guestJoinWithPack: () => tC,
+      guestPackForGame: () => iC,
+      invalidateGuestTrafficCode: () => SC
     });
-    var EU = aU(1584),
-      cU = aU(1577),
-      XU = aU(2056),
-      dU = aU(106),
-      HU = aU(43224),
-      sU = aU(14051),
-      hU = aU(1484),
-      DU = aU(42826),
-      vU = aU(45390),
-      AU = aU(45099);
+    var IC = zC(1574),
+      wC = zC(1558),
+      cC = zC(2052),
+      gC = zC(119),
+      yC = zC(42962),
+      kC = zC(14063),
+      GC = zC(1479),
+      vC = zC(42568),
+      pC = zC(45152),
+      nC = zC(44848);
 
-    function nU() {
-      if (dU.featureFlags.useTurnstile) throw new DU.TurnstilePageError
+    function MC() {
+      if (gC.featureFlags.useTurnstile) throw new vC.TurnstilePageError
     }
 
-    function MU() {
-      return (0, hU.fetchAnonymousUserContext)(!0, {
+    function NC() {
+      return (0, GC.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
-      }).catch((UU => (console.warn("the guest context didn't load", UU), null)))
+      }).catch((CC => (console.warn("the guest context didn't load", CC), null)))
     }
-    async function KU(UU, pU, aU, EU) {
+    async function iC(CC, FC, zC, IC) {
       try {
-        const cU = await aU;
-        if (null === cU) return void console.warn(`the texture pack step for ${UU} has no guest context: the pack in play stays`);
-        await pU.packForGame(UU, (0, vU.gamePackSource)(cU), EU)
-      } catch (cU) {
-        console.warn(`the texture pack step for ${UU} failed: the pack in play stays`, cU)
+        const wC = await zC;
+        if (null === wC) return void console.warn(`the texture pack step for ${CC} has no guest context: the pack in play stays`);
+        await FC.packForGame(CC, (0, pC.gamePackSource)(wC), IC)
+      } catch (wC) {
+        console.warn(`the texture pack step for ${CC} failed: the pack in play stays`, wC)
       }
     }
-    async function VU(UU, pU, aU, EU) {
-      nU();
-      const cU = MU();
-      return await aU(((pU, aU) => KU(UU, pU, cU, aU))), fU(UU, pU, EU(), await cU)
+    async function tC(CC, FC, zC, IC) {
+      MC();
+      const wC = NC();
+      return await zC(((FC, zC) => iC(CC, FC, wC, zC))), PC(CC, FC, IC(), await wC)
     }
-    let bU = null,
-      CU = null;
-    async function rU() {
-      if ((null === bU || bU.hasExpired()) && (CU ??= (0, hU.fetchAnonymousUserContext)(!0, {
+    let JC = null,
+      fC = null;
+    async function UC() {
+      if ((null === JC || JC.hasExpired()) && (fC ??= (0, GC.fetchAnonymousUserContext)(!0, {
           canPrompt: !1
-        }).then((UU => {
-          bU = UU
+        }).then((CC => {
+          JC = CC
         })).finally((() => {
-          CU = null
-        })), await CU), null === bU) throw new Error("no guest context to post as");
-      return bU.getMetricsCookies()
+          fC = null
+        })), await fC), null === JC) throw new Error("no guest context to post as");
+      return JC.getMetricsCookies()
     }
-    async function TU() {
-      var UU;
-      await (null === (UU = bU) || void 0 === UU ? void 0 : UU.invalidateTrafficCode())
+    async function SC() {
+      var CC;
+      await (null === (CC = JC) || void 0 === CC ? void 0 : CC.invalidateTrafficCode())
     }
-    async function fU(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      nU();
-      const XU = null !== EU && void 0 !== EU ? EU : await (0, hU.fetchAnonymousUserContext)(!0, {
+    async function PC(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      MC();
+      const cC = null !== IC && void 0 !== IC ? IC : await (0, GC.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
       });
-      if (bU = XU, XU.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const dU = await WU(XU, pU, UU),
-        HU = performance.now(),
-        sU = cU.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(dU.gameServerHost);
-      if (sU.isError()) throw new Error(`no socket URL for ${dU.gameServerHost}: ${sU.asError().message}`);
-      const DU = {
-        endpoint: sU.getValue(),
-        gameNameWithVariation: dU.gameNameWithVariation,
-        lobbyName: dU.lobbyName
+      if (JC = cC, cC.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const gC = await WC(cC, FC, CC),
+        yC = performance.now(),
+        kC = wC.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(gC.gameServerHost);
+      if (kC.isError()) throw new Error(`no socket URL for ${gC.gameServerHost}: ${kC.asError().message}`);
+      const vC = {
+        endpoint: kC.getValue(),
+        gameNameWithVariation: gC.gameNameWithVariation,
+        lobbyName: gC.lobbyName
       };
       return {
         target: {
-          ...await (0, AU.h)(XU, DU, aU, !1),
-          postCookies: rU
+          ...await (0, nC.c)(cC, vC, zC, !1),
+          postCookies: UC
         },
-        matchedAt: HU,
-        freshMs: AU.e
+        matchedAt: yC,
+        freshMs: nC.b
       }
     }
-    async function WU(UU, pU, aU) {
-      const cU = async cU => {
-        const dU = performance.now();
-        let hU;
+    async function WC(CC, FC, zC) {
+      const wC = async wC => {
+        const gC = performance.now();
+        let GC;
         try {
-          const dU = await XU.e.matchmakePlayer(UU, pU, aU, (0, HU.c)(), cU);
-          hU = "gameServerHost" in dU ? EU.c.value(dU) : (0, sU.c)(dU.failReason)
-        } catch (vU) {
-          hU = (0, sU.e)(vU)
+          const gC = await cC.d.matchmakePlayer(CC, FC, zC, (0, yC.d)(), wC);
+          GC = "gameServerHost" in gC ? IC.b.value(gC) : (0, kC.e)(gC.failReason)
+        } catch (pC) {
+          GC = (0, kC.h)(pC)
         }
         return {
-          result: hU,
+          result: GC,
           at: performance.now(),
-          askedAt: dU
+          askedAt: gC
         }
-      }, dU = new sU.b((new AbortController).signal, (() => {})), hU = await (0, sU.i)(await cU(!1), cU, dU);
-      if (!hU.result.isError()) return hU.result.getValue();
-      const DU = hU.result.asError(),
+      }, gC = new kC.c((new AbortController).signal, (() => {})), GC = await (0, kC.m)(await wC(!1), wC, gC);
+      if (!GC.result.isError()) return GC.result.getValue();
+      const vC = GC.result.asError(),
         {
-          error: vU
-        } = DU.debugResult;
-      if (vU instanceof Error) throw vU;
-      if (void 0 !== vU) throw new Error(DU.message);
-      throw new Error(`matchmaking refused: ${DU.message}`)
+          error: pC
+        } = vC.debugResult;
+      if (pC instanceof Error) throw pC;
+      if (void 0 !== pC) throw new Error(vC.message);
+      throw new Error(`matchmaking refused: ${vC.message}`)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

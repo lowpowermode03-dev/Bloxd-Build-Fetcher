@@ -1,433 +1,433 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  39996: (UU, pU, aU) => {
-    aU.d(pU, {
-      encode: () => LU
+  39677: (CC, FC, zC) => {
+    zC.d(FC, {
+      encode: () => dC
     });
-    var EU = (UU => (UU[UU.Border = -1] = "Border", UU[UU.Data = 0] = "Data", UU[UU.Function = 1] = "Function", UU[UU.Position = 2] = "Position", UU[UU.Timing = 3] = "Timing", UU[UU.Alignment = 4] = "Alignment", UU))(EU || {});
-    const cU = [1, 0],
-      XU = [2, 3],
-      dU = [3, 2],
-      HU = {
+    var IC = (CC => (CC[CC.Border = -1] = "Border", CC[CC.Data = 0] = "Data", CC[CC.Function = 1] = "Function", CC[CC.Position = 2] = "Position", CC[CC.Timing = 3] = "Timing", CC[CC.Alignment = 4] = "Alignment", CC))(IC || {});
+    const wC = [1, 0],
+      cC = [2, 3],
+      gC = [3, 2],
+      yC = {
         L: [0, 1],
-        M: cU,
-        Q: XU,
-        H: dU
+        M: wC,
+        Q: cC,
+        H: gC
       },
-      sU = /^\d*$/,
-      hU = /^[A-Z0-9 $%*+./:-]*$/,
-      DU = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      vU = 1,
-      AU = 40,
-      nU = [
+      kC = /^\d*$/,
+      GC = /^[A-Z0-9 $%*+./:-]*$/,
+      vC = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      pC = 1,
+      nC = 40,
+      MC = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      MU = [
+      NC = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class KU {
-      constructor(UU, pU, aU, EU) {
-        if (this.version = UU, this.ecc = pU, UU < vU || UU > AU) throw new RangeError("Version value out of range");
-        if (EU < -1 || EU > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * UU + 17;
-        const cU = Array.from({
+    class iC {
+      constructor(CC, FC, zC, IC) {
+        if (this.version = CC, this.ecc = FC, CC < pC || CC > nC) throw new RangeError("Version value out of range");
+        if (IC < -1 || IC > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * CC + 17;
+        const wC = Array.from({
           length: this.size
         }).fill(!1);
-        for (let dU = 0; dU < this.size; dU++) this.modules.push(cU.slice()), this.types.push(cU.map((() => 0)));
+        for (let gC = 0; gC < this.size; gC++) this.modules.push(wC.slice()), this.types.push(wC.map((() => 0)));
         this.drawFunctionPatterns();
-        const XU = this.addEccAndInterleave(aU);
-        if (this.drawCodewords(XU), -1 === EU) {
-          let UU = 1e9;
-          for (let pU = 0; pU < 8; pU++) {
-            this.applyMask(pU), this.drawFormatBits(pU);
-            const aU = this.getPenaltyScore();
-            aU < UU && (EU = pU, UU = aU), this.applyMask(pU)
+        const cC = this.addEccAndInterleave(zC);
+        if (this.drawCodewords(cC), -1 === IC) {
+          let CC = 1e9;
+          for (let FC = 0; FC < 8; FC++) {
+            this.applyMask(FC), this.drawFormatBits(FC);
+            const zC = this.getPenaltyScore();
+            zC < CC && (IC = FC, CC = zC), this.applyMask(FC)
           }
         }
-        this.mask = EU, this.applyMask(EU), this.drawFormatBits(EU)
+        this.mask = IC, this.applyMask(IC), this.drawFormatBits(IC)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(UU, pU) {
-        return UU >= 0 && UU < this.size && pU >= 0 && pU < this.size && this.modules[pU][UU]
+      getModule(CC, FC) {
+        return CC >= 0 && CC < this.size && FC >= 0 && FC < this.size && this.modules[FC][CC]
       }
       drawFunctionPatterns() {
-        for (let aU = 0; aU < this.size; aU++) this.setFunctionModule(6, aU, aU % 2 === 0, EU.Timing), this.setFunctionModule(aU, 6, aU % 2 === 0, EU.Timing);
+        for (let zC = 0; zC < this.size; zC++) this.setFunctionModule(6, zC, zC % 2 === 0, IC.Timing), this.setFunctionModule(zC, 6, zC % 2 === 0, IC.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const UU = this.getAlignmentPatternPositions(),
-          pU = UU.length;
-        for (let aU = 0; aU < pU; aU++)
-          for (let EU = 0; EU < pU; EU++) 0 === aU && 0 === EU || 0 === aU && EU === pU - 1 || aU === pU - 1 && 0 === EU || this.drawAlignmentPattern(UU[aU], UU[EU]);
+        const CC = this.getAlignmentPatternPositions(),
+          FC = CC.length;
+        for (let zC = 0; zC < FC; zC++)
+          for (let IC = 0; IC < FC; IC++) 0 === zC && 0 === IC || 0 === zC && IC === FC - 1 || zC === FC - 1 && 0 === IC || this.drawAlignmentPattern(CC[zC], CC[IC]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(UU) {
-        const pU = this.ecc[1] << 3 | UU;
-        let aU = pU;
-        for (let cU = 0; cU < 10; cU++) aU = aU << 1 ^ 1335 * (aU >>> 9);
-        const EU = 21522 ^ (pU << 10 | aU);
-        for (let cU = 0; cU <= 5; cU++) this.setFunctionModule(8, cU, bU(EU, cU));
-        this.setFunctionModule(8, 7, bU(EU, 6)), this.setFunctionModule(8, 8, bU(EU, 7)), this.setFunctionModule(7, 8, bU(EU, 8));
-        for (let cU = 9; cU < 15; cU++) this.setFunctionModule(14 - cU, 8, bU(EU, cU));
-        for (let cU = 0; cU < 8; cU++) this.setFunctionModule(this.size - 1 - cU, 8, bU(EU, cU));
-        for (let cU = 8; cU < 15; cU++) this.setFunctionModule(8, this.size - 15 + cU, bU(EU, cU));
+      drawFormatBits(CC) {
+        const FC = this.ecc[1] << 3 | CC;
+        let zC = FC;
+        for (let wC = 0; wC < 10; wC++) zC = zC << 1 ^ 1335 * (zC >>> 9);
+        const IC = 21522 ^ (FC << 10 | zC);
+        for (let wC = 0; wC <= 5; wC++) this.setFunctionModule(8, wC, JC(IC, wC));
+        this.setFunctionModule(8, 7, JC(IC, 6)), this.setFunctionModule(8, 8, JC(IC, 7)), this.setFunctionModule(7, 8, JC(IC, 8));
+        for (let wC = 9; wC < 15; wC++) this.setFunctionModule(14 - wC, 8, JC(IC, wC));
+        for (let wC = 0; wC < 8; wC++) this.setFunctionModule(this.size - 1 - wC, 8, JC(IC, wC));
+        for (let wC = 8; wC < 15; wC++) this.setFunctionModule(8, this.size - 15 + wC, JC(IC, wC));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let UU = this.version;
-        for (let aU = 0; aU < 12; aU++) UU = UU << 1 ^ 7973 * (UU >>> 11);
-        const pU = this.version << 12 | UU;
-        for (let aU = 0; aU < 18; aU++) {
-          const UU = bU(pU, aU),
-            EU = this.size - 11 + aU % 3,
-            cU = Math.floor(aU / 3);
-          this.setFunctionModule(EU, cU, UU), this.setFunctionModule(cU, EU, UU)
+        let CC = this.version;
+        for (let zC = 0; zC < 12; zC++) CC = CC << 1 ^ 7973 * (CC >>> 11);
+        const FC = this.version << 12 | CC;
+        for (let zC = 0; zC < 18; zC++) {
+          const CC = JC(FC, zC),
+            IC = this.size - 11 + zC % 3,
+            wC = Math.floor(zC / 3);
+          this.setFunctionModule(IC, wC, CC), this.setFunctionModule(wC, IC, CC)
         }
       }
-      drawFinderPattern(UU, pU) {
-        for (let aU = -4; aU <= 4; aU++)
-          for (let cU = -4; cU <= 4; cU++) {
-            const XU = Math.max(Math.abs(cU), Math.abs(aU)),
-              dU = UU + cU,
-              HU = pU + aU;
-            dU >= 0 && dU < this.size && HU >= 0 && HU < this.size && this.setFunctionModule(dU, HU, 2 !== XU && 4 !== XU, EU.Position)
+      drawFinderPattern(CC, FC) {
+        for (let zC = -4; zC <= 4; zC++)
+          for (let wC = -4; wC <= 4; wC++) {
+            const cC = Math.max(Math.abs(wC), Math.abs(zC)),
+              gC = CC + wC,
+              yC = FC + zC;
+            gC >= 0 && gC < this.size && yC >= 0 && yC < this.size && this.setFunctionModule(gC, yC, 2 !== cC && 4 !== cC, IC.Position)
           }
       }
-      drawAlignmentPattern(UU, pU) {
-        for (let aU = -2; aU <= 2; aU++)
-          for (let cU = -2; cU <= 2; cU++) this.setFunctionModule(UU + cU, pU + aU, 1 !== Math.max(Math.abs(cU), Math.abs(aU)), EU.Alignment)
+      drawAlignmentPattern(CC, FC) {
+        for (let zC = -2; zC <= 2; zC++)
+          for (let wC = -2; wC <= 2; wC++) this.setFunctionModule(CC + wC, FC + zC, 1 !== Math.max(Math.abs(wC), Math.abs(zC)), IC.Alignment)
       }
-      setFunctionModule(UU, pU, aU) {
-        let cU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : EU.Function;
-        this.modules[pU][UU] = aU, this.types[pU][UU] = cU
+      setFunctionModule(CC, FC, zC) {
+        let wC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : IC.Function;
+        this.modules[FC][CC] = zC, this.types[FC][CC] = wC
       }
-      addEccAndInterleave(UU) {
-        const pU = this.version,
-          aU = this.ecc;
-        if (UU.length !== zU(pU, aU)) throw new RangeError("Invalid argument");
-        const EU = MU[aU[0]][pU],
-          cU = nU[aU[0]][pU],
-          XU = Math.floor(xU(pU) / 8),
-          dU = EU - XU % EU,
-          HU = Math.floor(XU / EU),
-          sU = [],
-          hU = BU(cU);
-        for (let vU = 0, AU = 0; vU < EU; vU++) {
-          const pU = UU.slice(AU, AU + HU - cU + (vU < dU ? 0 : 1));
-          AU += pU.length;
-          const aU = uU(pU, hU);
-          vU < dU && pU.push(0), sU.push(pU.concat(aU))
+      addEccAndInterleave(CC) {
+        const FC = this.version,
+          zC = this.ecc;
+        if (CC.length !== EC(FC, zC)) throw new RangeError("Invalid argument");
+        const IC = NC[zC[0]][FC],
+          wC = MC[zC[0]][FC],
+          cC = Math.floor(ZC(FC) / 8),
+          gC = IC - cC % IC,
+          yC = Math.floor(cC / IC),
+          kC = [],
+          GC = QC(wC);
+        for (let pC = 0, nC = 0; pC < IC; pC++) {
+          const FC = CC.slice(nC, nC + yC - wC + (pC < gC ? 0 : 1));
+          nC += FC.length;
+          const zC = DC(FC, GC);
+          pC < gC && FC.push(0), kC.push(FC.concat(zC))
         }
-        const DU = [];
-        for (let vU = 0; vU < sU[0].length; vU++) sU.forEach(((UU, pU) => {
-          (vU !== HU - cU || pU >= dU) && DU.push(UU[vU])
+        const vC = [];
+        for (let pC = 0; pC < kC[0].length; pC++) kC.forEach(((CC, FC) => {
+          (pC !== yC - wC || FC >= gC) && vC.push(CC[pC])
         }));
-        return DU
+        return vC
       }
-      drawCodewords(UU) {
-        if (UU.length !== Math.floor(xU(this.version) / 8)) throw new RangeError("Invalid argument");
-        let pU = 0;
-        for (let aU = this.size - 1; aU >= 1; aU -= 2) {
-          6 === aU && (aU = 5);
-          for (let EU = 0; EU < this.size; EU++)
-            for (let cU = 0; cU < 2; cU++) {
-              const XU = aU - cU,
-                dU = 0 === (aU + 1 & 2) ? this.size - 1 - EU : EU;
-              !this.types[dU][XU] && pU < 8 * UU.length && (this.modules[dU][XU] = bU(UU[pU >>> 3], 7 - (7 & pU)), pU++)
+      drawCodewords(CC) {
+        if (CC.length !== Math.floor(ZC(this.version) / 8)) throw new RangeError("Invalid argument");
+        let FC = 0;
+        for (let zC = this.size - 1; zC >= 1; zC -= 2) {
+          6 === zC && (zC = 5);
+          for (let IC = 0; IC < this.size; IC++)
+            for (let wC = 0; wC < 2; wC++) {
+              const cC = zC - wC,
+                gC = 0 === (zC + 1 & 2) ? this.size - 1 - IC : IC;
+              !this.types[gC][cC] && FC < 8 * CC.length && (this.modules[gC][cC] = JC(CC[FC >>> 3], 7 - (7 & FC)), FC++)
             }
         }
       }
-      applyMask(UU) {
-        if (UU < 0 || UU > 7) throw new RangeError("Mask value out of range");
-        for (let pU = 0; pU < this.size; pU++)
-          for (let aU = 0; aU < this.size; aU++) {
-            let EU;
-            switch (UU) {
+      applyMask(CC) {
+        if (CC < 0 || CC > 7) throw new RangeError("Mask value out of range");
+        for (let FC = 0; FC < this.size; FC++)
+          for (let zC = 0; zC < this.size; zC++) {
+            let IC;
+            switch (CC) {
               case 0:
-                EU = (aU + pU) % 2 === 0;
+                IC = (zC + FC) % 2 === 0;
                 break;
               case 1:
-                EU = pU % 2 === 0;
+                IC = FC % 2 === 0;
                 break;
               case 2:
-                EU = aU % 3 === 0;
+                IC = zC % 3 === 0;
                 break;
               case 3:
-                EU = (aU + pU) % 3 === 0;
+                IC = (zC + FC) % 3 === 0;
                 break;
               case 4:
-                EU = (Math.floor(aU / 3) + Math.floor(pU / 2)) % 2 === 0;
+                IC = (Math.floor(zC / 3) + Math.floor(FC / 2)) % 2 === 0;
                 break;
               case 5:
-                EU = aU * pU % 2 + aU * pU % 3 === 0;
+                IC = zC * FC % 2 + zC * FC % 3 === 0;
                 break;
               case 6:
-                EU = (aU * pU % 2 + aU * pU % 3) % 2 === 0;
+                IC = (zC * FC % 2 + zC * FC % 3) % 2 === 0;
                 break;
               case 7:
-                EU = ((aU + pU) % 2 + aU * pU % 3) % 2 === 0;
+                IC = ((zC + FC) % 2 + zC * FC % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[pU][aU] && EU && (this.modules[pU][aU] = !this.modules[pU][aU])
+            }!this.types[FC][zC] && IC && (this.modules[FC][zC] = !this.modules[FC][zC])
           }
       }
       getPenaltyScore() {
-        let UU = 0;
-        for (let EU = 0; EU < this.size; EU++) {
-          let pU = !1,
-            aU = 0;
-          const cU = [0, 0, 0, 0, 0, 0, 0];
-          for (let XU = 0; XU < this.size; XU++) this.modules[EU][XU] === pU ? (aU++, 5 === aU ? UU += 3 : aU > 5 && UU++) : (this.finderPenaltyAddHistory(aU, cU), pU || (UU += 40 * this.finderPenaltyCountPatterns(cU)), pU = this.modules[EU][XU], aU = 1);
-          UU += 40 * this.finderPenaltyTerminateAndCount(pU, aU, cU)
+        let CC = 0;
+        for (let IC = 0; IC < this.size; IC++) {
+          let FC = !1,
+            zC = 0;
+          const wC = [0, 0, 0, 0, 0, 0, 0];
+          for (let cC = 0; cC < this.size; cC++) this.modules[IC][cC] === FC ? (zC++, 5 === zC ? CC += 3 : zC > 5 && CC++) : (this.finderPenaltyAddHistory(zC, wC), FC || (CC += 40 * this.finderPenaltyCountPatterns(wC)), FC = this.modules[IC][cC], zC = 1);
+          CC += 40 * this.finderPenaltyTerminateAndCount(FC, zC, wC)
         }
-        for (let EU = 0; EU < this.size; EU++) {
-          let pU = !1,
-            aU = 0;
-          const cU = [0, 0, 0, 0, 0, 0, 0];
-          for (let XU = 0; XU < this.size; XU++) this.modules[XU][EU] === pU ? (aU++, 5 === aU ? UU += 3 : aU > 5 && UU++) : (this.finderPenaltyAddHistory(aU, cU), pU || (UU += 40 * this.finderPenaltyCountPatterns(cU)), pU = this.modules[XU][EU], aU = 1);
-          UU += 40 * this.finderPenaltyTerminateAndCount(pU, aU, cU)
+        for (let IC = 0; IC < this.size; IC++) {
+          let FC = !1,
+            zC = 0;
+          const wC = [0, 0, 0, 0, 0, 0, 0];
+          for (let cC = 0; cC < this.size; cC++) this.modules[cC][IC] === FC ? (zC++, 5 === zC ? CC += 3 : zC > 5 && CC++) : (this.finderPenaltyAddHistory(zC, wC), FC || (CC += 40 * this.finderPenaltyCountPatterns(wC)), FC = this.modules[cC][IC], zC = 1);
+          CC += 40 * this.finderPenaltyTerminateAndCount(FC, zC, wC)
         }
-        for (let EU = 0; EU < this.size - 1; EU++)
-          for (let pU = 0; pU < this.size - 1; pU++) {
-            const aU = this.modules[EU][pU];
-            aU === this.modules[EU][pU + 1] && aU === this.modules[EU + 1][pU] && aU === this.modules[EU + 1][pU + 1] && (UU += 3)
+        for (let IC = 0; IC < this.size - 1; IC++)
+          for (let FC = 0; FC < this.size - 1; FC++) {
+            const zC = this.modules[IC][FC];
+            zC === this.modules[IC][FC + 1] && zC === this.modules[IC + 1][FC] && zC === this.modules[IC + 1][FC + 1] && (CC += 3)
           }
-        let pU = 0;
-        for (const EU of this.modules) pU = EU.reduce(((UU, pU) => UU + (pU ? 1 : 0)), pU);
-        const aU = this.size * this.size;
-        return UU += 10 * (Math.ceil(Math.abs(20 * pU - 10 * aU) / aU) - 1), UU
+        let FC = 0;
+        for (const IC of this.modules) FC = IC.reduce(((CC, FC) => CC + (FC ? 1 : 0)), FC);
+        const zC = this.size * this.size;
+        return CC += 10 * (Math.ceil(Math.abs(20 * FC - 10 * zC) / zC) - 1), CC
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const UU = Math.floor(this.version / 7) + 2,
-            pU = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * UU - 2)),
-            aU = [6];
-          for (let EU = this.size - 7; aU.length < UU; EU -= pU) aU.splice(1, 0, EU);
-          return aU
+          const CC = Math.floor(this.version / 7) + 2,
+            FC = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * CC - 2)),
+            zC = [6];
+          for (let IC = this.size - 7; zC.length < CC; IC -= FC) zC.splice(1, 0, IC);
+          return zC
         }
       }
-      finderPenaltyCountPatterns(UU) {
-        const pU = UU[1],
-          aU = pU > 0 && UU[2] === pU && UU[3] === 3 * pU && UU[4] === pU && UU[5] === pU;
-        return (aU && UU[0] >= 4 * pU && UU[6] >= pU ? 1 : 0) + (aU && UU[6] >= 4 * pU && UU[0] >= pU ? 1 : 0)
+      finderPenaltyCountPatterns(CC) {
+        const FC = CC[1],
+          zC = FC > 0 && CC[2] === FC && CC[3] === 3 * FC && CC[4] === FC && CC[5] === FC;
+        return (zC && CC[0] >= 4 * FC && CC[6] >= FC ? 1 : 0) + (zC && CC[6] >= 4 * FC && CC[0] >= FC ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(UU, pU, aU) {
-        return UU && (this.finderPenaltyAddHistory(pU, aU), pU = 0), pU += this.size, this.finderPenaltyAddHistory(pU, aU), this.finderPenaltyCountPatterns(aU)
+      finderPenaltyTerminateAndCount(CC, FC, zC) {
+        return CC && (this.finderPenaltyAddHistory(FC, zC), FC = 0), FC += this.size, this.finderPenaltyAddHistory(FC, zC), this.finderPenaltyCountPatterns(zC)
       }
-      finderPenaltyAddHistory(UU, pU) {
-        0 === pU[0] && (UU += this.size), pU.pop(), pU.unshift(UU)
+      finderPenaltyAddHistory(CC, FC) {
+        0 === FC[0] && (CC += this.size), FC.pop(), FC.unshift(CC)
       }
     }
 
-    function VU(UU, pU, aU) {
-      if (pU < 0 || pU > 31 || UU >>> pU !== 0) throw new RangeError("Value out of range");
-      for (let EU = pU - 1; EU >= 0; EU--) aU.push(UU >>> EU & 1)
+    function tC(CC, FC, zC) {
+      if (FC < 0 || FC > 31 || CC >>> FC !== 0) throw new RangeError("Value out of range");
+      for (let IC = FC - 1; IC >= 0; IC--) zC.push(CC >>> IC & 1)
     }
 
-    function bU(UU, pU) {
-      return 0 !== (UU >>> pU & 1)
+    function JC(CC, FC) {
+      return 0 !== (CC >>> FC & 1)
     }
-    class CU {
-      constructor(UU, pU, aU) {
-        if (this.mode = UU, this.numChars = pU, this.bitData = aU, pU < 0) throw new RangeError("Invalid argument");
-        this.bitData = aU.slice()
+    class fC {
+      constructor(CC, FC, zC) {
+        if (this.mode = CC, this.numChars = FC, this.bitData = zC, FC < 0) throw new RangeError("Invalid argument");
+        this.bitData = zC.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const rU = [1, 10, 12, 14],
-      TU = [2, 9, 11, 13],
-      fU = [4, 8, 16, 16];
+    const UC = [1, 10, 12, 14],
+      SC = [2, 9, 11, 13],
+      PC = [4, 8, 16, 16];
 
-    function WU(UU, pU) {
-      return UU[Math.floor((pU + 7) / 17) + 1]
+    function WC(CC, FC) {
+      return CC[Math.floor((FC + 7) / 17) + 1]
     }
 
-    function qU(UU) {
-      const pU = [];
-      for (const aU of UU) VU(aU, 8, pU);
-      return new CU(fU, UU.length, pU)
+    function VC(CC) {
+      const FC = [];
+      for (const zC of CC) tC(zC, 8, FC);
+      return new fC(PC, CC.length, FC)
     }
 
-    function lU(UU) {
-      if (!FU(UU)) throw new RangeError("String contains non-numeric characters");
-      const pU = [];
-      for (let aU = 0; aU < UU.length;) {
-        const EU = Math.min(UU.length - aU, 3);
-        VU(Number.parseInt(UU.substring(aU, aU + EU), 10), 3 * EU + 1, pU), aU += EU
+    function aC(CC) {
+      if (!RC(CC)) throw new RangeError("String contains non-numeric characters");
+      const FC = [];
+      for (let zC = 0; zC < CC.length;) {
+        const IC = Math.min(CC.length - zC, 3);
+        tC(Number.parseInt(CC.substring(zC, zC + IC), 10), 3 * IC + 1, FC), zC += IC
       }
-      return new CU(rU, UU.length, pU)
+      return new fC(UC, CC.length, FC)
     }
 
-    function RU(UU) {
-      if (!PU(UU)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const pU = [];
-      let aU;
-      for (aU = 0; aU + 2 <= UU.length; aU += 2) {
-        let EU = 45 * DU.indexOf(UU.charAt(aU));
-        EU += DU.indexOf(UU.charAt(aU + 1)), VU(EU, 11, pU)
+    function HC(CC) {
+      if (!OC(CC)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const FC = [];
+      let zC;
+      for (zC = 0; zC + 2 <= CC.length; zC += 2) {
+        let IC = 45 * vC.indexOf(CC.charAt(zC));
+        IC += vC.indexOf(CC.charAt(zC + 1)), tC(IC, 11, FC)
       }
-      return aU < UU.length && VU(DU.indexOf(UU.charAt(aU)), 6, pU), new CU(TU, UU.length, pU)
+      return zC < CC.length && tC(vC.indexOf(CC.charAt(zC)), 6, FC), new fC(SC, CC.length, FC)
     }
 
-    function FU(UU) {
-      return sU.test(UU)
+    function RC(CC) {
+      return kC.test(CC)
     }
 
-    function PU(UU) {
-      return hU.test(UU)
+    function OC(CC) {
+      return GC.test(CC)
     }
 
-    function IU(UU, pU) {
-      let aU = 0;
-      for (const EU of UU) {
-        const UU = WU(EU.mode, pU);
-        if (EU.numChars >= 1 << UU) return Number.POSITIVE_INFINITY;
-        aU += 4 + UU + EU.bitData.length
+    function bC(CC, FC) {
+      let zC = 0;
+      for (const IC of CC) {
+        const CC = WC(IC.mode, FC);
+        if (IC.numChars >= 1 << CC) return Number.POSITIVE_INFINITY;
+        zC += 4 + CC + IC.bitData.length
       }
-      return aU
+      return zC
     }
 
-    function ZU(UU) {
-      UU = encodeURI(UU);
-      const pU = [];
-      for (let aU = 0; aU < UU.length; aU++) "%" !== UU.charAt(aU) ? pU.push(UU.charCodeAt(aU)) : (pU.push(Number.parseInt(UU.substring(aU + 1, aU + 3), 16)), aU += 2);
-      return pU
+    function xC(CC) {
+      CC = encodeURI(CC);
+      const FC = [];
+      for (let zC = 0; zC < CC.length; zC++) "%" !== CC.charAt(zC) ? FC.push(CC.charCodeAt(zC)) : (FC.push(Number.parseInt(CC.substring(zC + 1, zC + 3), 16)), zC += 2);
+      return FC
     }
 
-    function xU(UU) {
-      if (UU < vU || UU > AU) throw new RangeError("Version number out of range");
-      let pU = (16 * UU + 128) * UU + 64;
-      if (UU >= 2) {
-        const aU = Math.floor(UU / 7) + 2;
-        pU -= (25 * aU - 10) * aU - 55, UU >= 7 && (pU -= 36)
+    function ZC(CC) {
+      if (CC < pC || CC > nC) throw new RangeError("Version number out of range");
+      let FC = (16 * CC + 128) * CC + 64;
+      if (CC >= 2) {
+        const zC = Math.floor(CC / 7) + 2;
+        FC -= (25 * zC - 10) * zC - 55, CC >= 7 && (FC -= 36)
       }
-      return pU
+      return FC
     }
 
-    function zU(UU, pU) {
-      return Math.floor(xU(UU) / 8) - nU[pU[0]][UU] * MU[pU[0]][UU]
+    function EC(CC, FC) {
+      return Math.floor(ZC(CC) / 8) - MC[FC[0]][CC] * NC[FC[0]][CC]
     }
 
-    function BU(UU) {
-      if (UU < 1 || UU > 255) throw new RangeError("Degree out of range");
-      const pU = [];
-      for (let EU = 0; EU < UU - 1; EU++) pU.push(0);
-      pU.push(1);
-      let aU = 1;
-      for (let EU = 0; EU < UU; EU++) {
-        for (let UU = 0; UU < pU.length; UU++) pU[UU] = YU(pU[UU], aU), UU + 1 < pU.length && (pU[UU] ^= pU[UU + 1]);
-        aU = YU(aU, 2)
+    function QC(CC) {
+      if (CC < 1 || CC > 255) throw new RangeError("Degree out of range");
+      const FC = [];
+      for (let IC = 0; IC < CC - 1; IC++) FC.push(0);
+      FC.push(1);
+      let zC = 1;
+      for (let IC = 0; IC < CC; IC++) {
+        for (let CC = 0; CC < FC.length; CC++) FC[CC] = uC(FC[CC], zC), CC + 1 < FC.length && (FC[CC] ^= FC[CC + 1]);
+        zC = uC(zC, 2)
       }
-      return pU
+      return FC
     }
 
-    function uU(UU, pU) {
-      const aU = pU.map((UU => 0));
-      for (const EU of UU) {
-        const UU = EU ^ aU.shift();
-        aU.push(0), pU.forEach(((pU, EU) => aU[EU] ^= YU(pU, UU)))
+    function DC(CC, FC) {
+      const zC = FC.map((CC => 0));
+      for (const IC of CC) {
+        const CC = IC ^ zC.shift();
+        zC.push(0), FC.forEach(((FC, IC) => zC[IC] ^= uC(FC, CC)))
       }
-      return aU
+      return zC
     }
 
-    function YU(UU, pU) {
-      if (UU >>> 8 !== 0 || pU >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let aU = 0;
-      for (let EU = 7; EU >= 0; EU--) aU = aU << 1 ^ 285 * (aU >>> 7), aU ^= (pU >>> EU & 1) * UU;
-      return aU
+    function uC(CC, FC) {
+      if (CC >>> 8 !== 0 || FC >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let zC = 0;
+      for (let IC = 7; IC >= 0; IC--) zC = zC << 1 ^ 285 * (zC >>> 7), zC ^= (FC >>> IC & 1) * CC;
+      return zC
     }
 
-    function NU(UU, pU) {
-      let aU, EU, HU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-        sU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-        hU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-        DU = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-      if (!(vU <= HU && HU <= sU && sU <= AU) || hU < -1 || hU > 7) throw new RangeError("Invalid value");
-      for (aU = HU;; aU++) {
-        const cU = 8 * zU(aU, pU),
-          XU = IU(UU, aU);
-        if (XU <= cU) {
-          EU = XU;
+    function qC(CC, FC) {
+      let zC, IC, yC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+        kC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+        GC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+        vC = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+      if (!(pC <= yC && yC <= kC && kC <= nC) || GC < -1 || GC > 7) throw new RangeError("Invalid value");
+      for (zC = yC;; zC++) {
+        const wC = 8 * EC(zC, FC),
+          cC = bC(CC, zC);
+        if (cC <= wC) {
+          IC = cC;
           break
         }
-        if (aU >= sU) throw new RangeError("Data too long")
+        if (zC >= kC) throw new RangeError("Data too long")
       }
-      for (const vU of [cU, XU, dU]) DU && EU <= 8 * zU(aU, vU) && (pU = vU);
-      const nU = [];
-      for (const cU of UU) {
-        VU(cU.mode[0], 4, nU), VU(cU.numChars, WU(cU.mode, aU), nU);
-        for (const UU of cU.getData()) nU.push(UU)
+      for (const pC of [wC, cC, gC]) vC && IC <= 8 * EC(zC, pC) && (FC = pC);
+      const MC = [];
+      for (const wC of CC) {
+        tC(wC.mode[0], 4, MC), tC(wC.numChars, WC(wC.mode, zC), MC);
+        for (const CC of wC.getData()) MC.push(CC)
       }
-      const MU = 8 * zU(aU, pU);
-      VU(0, Math.min(4, MU - nU.length), nU), VU(0, (8 - nU.length % 8) % 8, nU);
-      for (let cU = 236; nU.length < MU; cU ^= 253) VU(cU, 8, nU);
-      const bU = Array.from({
-        length: Math.ceil(nU.length / 8)
+      const NC = 8 * EC(zC, FC);
+      tC(0, Math.min(4, NC - MC.length), MC), tC(0, (8 - MC.length % 8) % 8, MC);
+      for (let wC = 236; MC.length < NC; wC ^= 253) tC(wC, 8, MC);
+      const JC = Array.from({
+        length: Math.ceil(MC.length / 8)
       }, (() => 0));
-      return nU.forEach(((UU, pU) => bU[pU >>> 3] |= UU << 7 - (7 & pU))), new KU(aU, pU, bU, hU)
+      return MC.forEach(((CC, FC) => JC[FC >>> 3] |= CC << 7 - (7 & FC))), new iC(zC, FC, JC, GC)
     }
 
-    function LU(UU, pU) {
+    function dC(CC, FC) {
       const {
-        ecc: aU = "L",
-        boostEcc: EU = !1,
-        minVersion: cU = 1,
-        maxVersion: XU = 40,
-        maskPattern: dU = -1,
-        border: sU = 1
-      } = pU || {}, hU = "string" === typeof UU ? "" === (DU = UU) ? [] : FU(DU) ? [lU(DU)] : PU(DU) ? [RU(DU)] : [qU(ZU(DU))] : Array.isArray(UU) ? [qU(UU)] : void 0;
-      var DU;
-      if (!hU) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof UU);
-      const vU = NU(hU, HU[aU], cU, XU, dU, EU),
-        AU = GU({
-          version: vU.version,
-          maskPattern: vU.mask,
-          size: vU.size,
-          data: vU.modules,
-          types: vU.types
-        }, sU);
-      return pU?.invert && (AU.data = AU.data.map((UU => UU.map((UU => !UU))))), pU?.onEncoded?.(AU), AU
+        ecc: zC = "L",
+        boostEcc: IC = !1,
+        minVersion: wC = 1,
+        maxVersion: cC = 40,
+        maskPattern: gC = -1,
+        border: kC = 1
+      } = FC || {}, GC = "string" === typeof CC ? "" === (vC = CC) ? [] : RC(vC) ? [aC(vC)] : OC(vC) ? [HC(vC)] : [VC(xC(vC))] : Array.isArray(CC) ? [VC(CC)] : void 0;
+      var vC;
+      if (!GC) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof CC);
+      const pC = qC(GC, yC[zC], wC, cC, gC, IC),
+        nC = hC({
+          version: pC.version,
+          maskPattern: pC.mask,
+          size: pC.size,
+          data: pC.modules,
+          types: pC.types
+        }, kC);
+      return FC?.invert && (nC.data = nC.data.map((CC => CC.map((CC => !CC))))), FC?.onEncoded?.(nC), nC
     }
 
-    function GU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      if (!pU) return UU;
+    function hC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      if (!FC) return CC;
       const {
-        size: aU
-      } = UU, cU = aU + 2 * pU;
-      UU.size = cU, UU.data.forEach((UU => {
-        for (let aU = 0; aU < pU; aU++) UU.unshift(!1), UU.push(!1)
+        size: zC
+      } = CC, wC = zC + 2 * FC;
+      CC.size = wC, CC.data.forEach((CC => {
+        for (let zC = 0; zC < FC; zC++) CC.unshift(!1), CC.push(!1)
       }));
-      for (let EU = 0; EU < pU; EU++) UU.data.unshift(Array.from({
-        length: cU
-      }, (UU => !1))), UU.data.push(Array.from({
-        length: cU
-      }, (UU => !1)));
-      const XU = EU.Border;
-      UU.types.forEach((UU => {
-        for (let aU = 0; aU < pU; aU++) UU.unshift(XU), UU.push(XU)
+      for (let IC = 0; IC < FC; IC++) CC.data.unshift(Array.from({
+        length: wC
+      }, (CC => !1))), CC.data.push(Array.from({
+        length: wC
+      }, (CC => !1)));
+      const cC = IC.Border;
+      CC.types.forEach((CC => {
+        for (let zC = 0; zC < FC; zC++) CC.unshift(cC), CC.push(cC)
       }));
-      for (let EU = 0; EU < pU; EU++) UU.types.unshift(Array.from({
-        length: cU
-      }, (UU => XU))), UU.types.push(Array.from({
-        length: cU
-      }, (UU => XU)));
-      return UU
+      for (let IC = 0; IC < FC; IC++) CC.types.unshift(Array.from({
+        length: wC
+      }, (CC => cC))), CC.types.push(Array.from({
+        length: wC
+      }, (CC => cC)));
+      return CC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

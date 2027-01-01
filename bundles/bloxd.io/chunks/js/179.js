@@ -1,24 +1,24 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  44849: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      FORMER_BLOCK_IMAGE_NAMES: () => EU,
-      textureAnimationData: () => cU.s,
-      textureNameToIndex: () => cU.v
+  44631: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      FORMER_BLOCK_IMAGE_NAMES: () => IC,
+      textureAnimationData: () => wC.m,
+      textureNameToIndex: () => wC.n
     });
-    const EU = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((UU => [UU, `${UU}_block`])));
-    var cU = aU(10610)
+    const IC = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((CC => [CC, `${CC}_block`])));
+    var wC = zC(10683)
   },
-  10752: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => cU,
-      d: () => XU
+  10830: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      f: () => cC
     });
-    var EU = aU(10663);
-    const cU = "Air",
-      XU = new EU.d(cU, 0, "", (0, EU.o)(""))
+    var IC = zC(10723);
+    const wC = "Air",
+      cC = new IC.f(wC, 0, "", (0, IC.s)(""))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

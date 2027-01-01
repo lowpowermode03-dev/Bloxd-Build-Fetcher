@@ -1,276 +1,276 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  43280: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      g: () => XU
+  43016: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      f: () => cC
     });
-    let EU = [];
+    let IC = [];
 
-    function cU(UU) {
-      EU.push(UU)
+    function wC(CC) {
+      IC.push(CC)
     }
 
-    function XU() {
-      for (let pU = 0; pU < EU.length; pU++) try {
-        EU[pU]()
-      } catch (UU) {
-        console.error("Error in a game reset callback:", UU)
+    function cC() {
+      for (let FC = 0; FC < IC.length; FC++) try {
+        IC[FC]()
+      } catch (CC) {
+        console.error("Error in a game reset callback:", CC)
       }
-      EU = []
+      IC = []
     }
   },
-  43503: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => TU,
-      d: () => rU,
-      e: () => bU,
-      i: () => CU
+  43231: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => SC,
+      f: () => UC,
+      i: () => JC,
+      l: () => fC
     });
-    var EU = aU(43507),
-      cU = aU(43509);
-    const XU = "Plugin|SeasonPass|RewardsCredited",
-      dU = 40;
+    var IC = zC(43239),
+      wC = zC(43246);
+    const cC = "Plugin|SeasonPass|RewardsCredited",
+      gC = 40;
 
-    function HU(UU) {
-      if (!Array.isArray(UU)) return null;
-      const pU = UU.filter((UU => "string" === typeof(null === UU || void 0 === UU ? void 0 : UU.name) && "number" === typeof(null === UU || void 0 === UU ? void 0 : UU.amount))).slice(0, dU).map((UU => {
+    function yC(CC) {
+      if (!Array.isArray(CC)) return null;
+      const FC = CC.filter((CC => "string" === typeof(null === CC || void 0 === CC ? void 0 : CC.name) && "number" === typeof(null === CC || void 0 === CC ? void 0 : CC.amount))).slice(0, gC).map((CC => {
         let {
-          name: pU,
-          amount: aU
-        } = UU;
+          name: FC,
+          amount: zC
+        } = CC;
         return {
-          name: pU,
-          amount: aU
+          name: FC,
+          amount: zC
         }
       }));
-      return pU.length > 0 ? pU : null
+      return FC.length > 0 ? FC : null
     }
-    const sU = "Plugin|CreatorPurchases";
-    var hU = aU(14436),
-      DU = aU(43518),
-      vU = aU(5328),
-      AU = aU(2760),
-      nU = aU(1846),
-      MU = aU(43280),
-      KU = aU(31);
-    let VU = null;
+    const kC = "Plugin|CreatorPurchases";
+    var GC = zC(14520),
+      vC = zC(43250),
+      pC = zC(5311),
+      nC = zC(2744),
+      MC = zC(1817),
+      NC = zC(43016),
+      iC = zC(37);
+    let tC = null;
 
-    function bU(UU) {
-      VU = UU
-    }
-
-    function CU() {
-      const UU = VU;
-      return VU = null, UU
+    function JC(CC) {
+      tC = CC
     }
 
-    function rU(UU) {
-      return "refetchCode" === UU || UU === EU.g || UU === EU.e || "devDownloadJson" === UU || UU.startsWith("Plugin")
+    function fC() {
+      const CC = tC;
+      return tC = null, CC
     }
 
-    function TU(UU, pU) {
-      if ("refetchCode" !== UU)
-        if (UU !== EU.g)
-          if (UU !== EU.e)
-            if ("Plugin|WorldBuilder|WorldLinked" !== UU)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== UU)
-                if (UU !== cU.g && UU !== cU.h && UU !== cU.d)
-                  if (UU !== DU.e)
-                    if (UU !== XU) {
-                      if (UU === sU) {
-                        if (null === (0, nU.b)().websocketUrl) return;
-                        let EU = !1;
-                        return (0, MU.e)((() => {
-                          EU = !0
-                        })), void Promise.all([aU.e(105), aU.e(104), aU.e(106), aU.e(101), aU.e(177)]).then((() => aU(56141))).then((UU => {
+    function UC(CC) {
+      return "refetchCode" === CC || CC === IC.f || CC === IC.b || "devDownloadJson" === CC || CC.startsWith("Plugin")
+    }
+
+    function SC(CC, FC) {
+      if ("refetchCode" !== CC)
+        if (CC !== IC.f)
+          if (CC !== IC.b)
+            if ("Plugin|WorldBuilder|WorldLinked" !== CC)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== CC)
+                if (CC !== wC.c && CC !== wC.e && CC !== wC.b)
+                  if (CC !== vC.d)
+                    if (CC !== cC) {
+                      if (CC === kC) {
+                        if (null === (0, MC.b)().websocketUrl) return;
+                        let IC = !1;
+                        return (0, NC.c)((() => {
+                          IC = !0
+                        })), void Promise.all([zC.e(105), zC.e(104), zC.e(106), zC.e(101), zC.e(177)]).then((() => zC(55722))).then((CC => {
                           let {
-                            onCreatorPurchaseGameMessage: aU
-                          } = UU;
-                          EU || aU(pU)
-                        })).catch((aU => {
-                          console.error(`Game message ${UU} failed`, aU);
-                          const cU = pU;
-                          EU || "prompt" !== cU.cpMsg || AU.gameBridge.send("answerCreatorPurchase", {
-                            YH: cU.cpPromptId,
+                            onCreatorPurchaseGameMessage: zC
+                          } = CC;
+                          IC || zC(FC)
+                        })).catch((zC => {
+                          console.error(`Game message ${CC} failed`, zC);
+                          const wC = FC;
+                          IC || "prompt" !== wC.cpMsg || nC.gameBridge.send("answerCreatorPurchase", {
+                            By: wC.cpPromptId,
                             accepted: !1,
-                            NH: 0
+                            Xy: 0
                           })
                         }))
                       }
-                      if (UU !== hU.j) Promise.all([aU.e(156), aU.e(149), aU.e(147)]).then((() => aU(56150))).then((aU => {
+                      if (CC !== GC.i) Promise.all([zC.e(156), zC.e(149), zC.e(147)]).then((() => zC(55730))).then((zC => {
                         let {
-                          runClientGameMessage: EU
-                        } = aU;
-                        EU(UU, pU)
-                      })).catch((pU => {
-                        console.error(`Game message ${UU} failed`, pU)
+                          runClientGameMessage: IC
+                        } = zC;
+                        IC(CC, FC)
+                      })).catch((FC => {
+                        console.error(`Game message ${CC} failed`, FC)
                       }));
                       else {
-                        const EU = (0, hU.b)(pU);
-                        if (null === EU) return;
-                        aU.e(270).then((() => aU(14424))).then((UU => {
+                        const IC = (0, GC.d)(FC);
+                        if (null === IC) return;
+                        zC.e(270).then((() => zC(14509))).then((CC => {
                           let {
-                            openRankBenefitPopup: pU
-                          } = UU;
-                          pU(EU)
-                        })).catch((pU => {
-                          console.error(`Game message ${UU} failed`, pU)
+                            openRankBenefitPopup: FC
+                          } = CC;
+                          FC(IC)
+                        })).catch((FC => {
+                          console.error(`Game message ${CC} failed`, FC)
                         }))
                       }
                     } else {
-                      const EU = HU(pU);
-                      if (null === EU) return;
-                      aU.e(375).then((() => aU(56134))).then((UU => {
+                      const IC = yC(FC);
+                      if (null === IC) return;
+                      zC.e(375).then((() => zC(55717))).then((CC => {
                         let {
-                          openSeasonPassRewardsCreditedPopup: pU
-                        } = UU;
-                        pU(EU)
-                      })).catch((pU => {
-                        console.error(`Game message ${UU} failed`, pU)
+                          openSeasonPassRewardsCreditedPopup: FC
+                        } = CC;
+                        FC(IC)
+                      })).catch((FC => {
+                        console.error(`Game message ${CC} failed`, FC)
                       }))
                     }
-      else(0, vU.c)() && Promise.all([aU.e(322), aU.e(317), aU.e(299)]).then((() => aU(45428))).then((UU => {
+      else(0, pC.e)() && Promise.all([zC.e(322), zC.e(317), zC.e(299)]).then((() => zC(45192))).then((CC => {
         let {
-          achievementClientState: aU
-        } = UU;
-        aU.applyServerMessage(pU)
-      })).catch((UU => {
-        console.error("Achievements message failed", UU)
+          achievementClientState: zC
+        } = CC;
+        zC.applyServerMessage(FC)
+      })).catch((CC => {
+        console.error("Achievements message failed", CC)
       }));
-      else aU.e(374).then((() => aU(56127))).then((aU => {
+      else zC.e(374).then((() => zC(55710))).then((zC => {
         let {
-          handleLobbyPromoMessage: EU
-        } = aU;
-        EU(UU, pU)
-      })).catch((pU => {
-        console.error(`Game message ${UU} failed`, pU)
+          handleLobbyPromoMessage: IC
+        } = zC;
+        IC(CC, FC)
+      })).catch((FC => {
+        console.error(`Game message ${CC} failed`, FC)
       }));
-      else KU.n.Ov("showPetUi", pU);
-      else KU.n.Ov("WorldLinkedSchematic", pU);
-      else KU.n.Ov("codeBlockRun", pU);
-      else KU.n.Ov("worldCodeCallbackActivity", pU);
-      else KU.n.Ov("refetchCode")
+      else iC.k.sp("showPetUi", FC);
+      else iC.k.sp("WorldLinkedSchematic", FC);
+      else iC.k.sp("codeBlockRun", FC);
+      else iC.k.sp("worldCodeCallbackActivity", FC);
+      else iC.k.sp("refetchCode")
     }
   },
-  43509: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => dU,
-      g: () => cU,
-      h: () => XU,
-      i: () => HU,
-      m: () => sU
+  43246: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC,
+      c: () => wC,
+      e: () => cC,
+      i: () => yC,
+      j: () => kC
     });
-    var EU = aU(789);
-    const cU = "Plugin|LobbyPromo|Offer",
-      XU = "Plugin|LobbyPromo|Open",
-      dU = "Plugin|LobbyPromo|Close",
-      HU = "lobbyPromoShown";
+    var IC = zC(830);
+    const wC = "Plugin|LobbyPromo|Offer",
+      cC = "Plugin|LobbyPromo|Open",
+      gC = "Plugin|LobbyPromo|Close",
+      yC = "lobbyPromoShown";
 
-    function sU(UU) {
-      if (null === UU || "object" !== typeof UU) return null;
-      const pU = UU.pack;
-      return (0, EU.w)(pU) ? {
-        pack: pU
+    function kC(CC) {
+      if (null === CC || "object" !== typeof CC) return null;
+      const FC = CC.pack;
+      return (0, IC.x)(FC) ? {
+        pack: FC
       } : null
     }
   },
-  43518: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => cU,
-      e: () => EU,
-      g: () => HU
+  43250: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      d: () => IC,
+      e: () => yC
     });
-    const EU = "Plugin|Achievements",
-      cU = 8,
-      XU = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const IC = "Plugin|Achievements",
+      wC = 8,
+      cC = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function dU(UU) {
-      return "object" === typeof UU && null !== UU && !Array.isArray(UU)
+    function gC(CC) {
+      return "object" === typeof CC && null !== CC && !Array.isArray(CC)
     }
 
-    function HU(UU) {
-      return dU(UU) && XU.includes(UU.achKind) ? UU : (console.warn("Ignored a malformed achievements message"), null)
+    function yC(CC) {
+      return gC(CC) && cC.includes(CC.achKind) ? CC : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  14436: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => sU,
-      f: () => dU,
-      j: () => EU
+  14520: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => kC,
+      g: () => gC,
+      i: () => IC
     });
-    const EU = "Plugin|RankBenefits|Popup",
-      cU = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      XU = 32,
-      dU = 4e3,
-      HU = 200;
+    const IC = "Plugin|RankBenefits|Popup",
+      wC = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      cC = 32,
+      gC = 4e3,
+      yC = 200;
 
-    function sU(UU) {
-      if ("object" !== typeof UU || null === UU) return null;
+    function kC(CC) {
+      if ("object" !== typeof CC || null === CC) return null;
       const {
-        benefit: pU,
-        titleKey: aU,
-        textKey: EU,
-        params: dU,
-        lapsed: sU,
-        textKeyNoPurchase: hU,
-        details: DU,
-        noteKey: vU,
-        onlyWhereSold: AU,
-        limitLine: nU
-      } = UU;
-      if (MU = pU, !cU.includes(MU) || "string" !== typeof aU || "string" !== typeof EU || "boolean" !== typeof sU) return null;
-      var MU;
-      const KU = {};
-      if ("object" === typeof dU && null !== dU)
-        for (const [cU, XU] of Object.entries(dU)) "string" !== typeof XU && "number" !== typeof XU || (KU[cU] = XU);
-      const VU = Array.isArray(DU) ? DU.filter((UU => "string" === typeof UU)).slice(0, XU) : [];
+        benefit: FC,
+        titleKey: zC,
+        textKey: IC,
+        params: gC,
+        lapsed: kC,
+        textKeyNoPurchase: GC,
+        details: vC,
+        noteKey: pC,
+        onlyWhereSold: nC,
+        limitLine: MC
+      } = CC;
+      if (NC = FC, !wC.includes(NC) || "string" !== typeof zC || "string" !== typeof IC || "boolean" !== typeof kC) return null;
+      var NC;
+      const iC = {};
+      if ("object" === typeof gC && null !== gC)
+        for (const [wC, cC] of Object.entries(gC)) "string" !== typeof cC && "number" !== typeof cC || (iC[wC] = cC);
+      const tC = Array.isArray(vC) ? vC.filter((CC => "string" === typeof CC)).slice(0, cC) : [];
       return {
-        benefit: pU,
-        titleKey: aU,
-        textKey: EU,
-        params: KU,
-        lapsed: sU,
-        ..."string" === typeof hU ? {
-          textKeyNoPurchase: hU
+        benefit: FC,
+        titleKey: zC,
+        textKey: IC,
+        params: iC,
+        lapsed: kC,
+        ..."string" === typeof GC ? {
+          textKeyNoPurchase: GC
         } : {},
-        ...VU.length > 0 ? {
-          details: VU
+        ...tC.length > 0 ? {
+          details: tC
         } : {},
-        ..."string" === typeof vU ? {
-          noteKey: vU
+        ..."string" === typeof pC ? {
+          noteKey: pC
         } : {},
-        ...!0 === AU ? {
-          onlyWhereSold: AU
+        ...!0 === nC ? {
+          onlyWhereSold: nC
         } : {},
-        ..."string" === typeof nU && "" !== nU ? {
-          limitLine: nU.slice(0, HU)
+        ..."string" === typeof MC && "" !== MC ? {
+          limitLine: MC.slice(0, yC)
         } : {}
       }
     }
   },
-  43507: (UU, pU, aU) => {
-    function EU(UU) {
-      return "error" === UU || "notStarted" === UU
+  43239: (CC, FC, zC) => {
+    function IC(CC) {
+      return "error" === CC || "notStarted" === CC
     }
-    aU.d(pU, {
-      e: () => sU,
-      g: () => HU,
-      j: () => XU,
-      n: () => dU,
-      q: () => EU,
-      u: () => cU
+    zC.d(FC, {
+      b: () => kC,
+      f: () => yC,
+      h: () => cC,
+      k: () => gC,
+      l: () => IC,
+      o: () => wC
     });
-    const cU = {
+    const wC = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      XU = "init";
-    const dU = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      HU = "worldCodeCallbackActivity",
-      sU = "codeBlockRun"
+      cC = "init";
+    const gC = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      yC = "worldCodeCallbackActivity",
+      kC = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,414 +1,414 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  11418: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      AdinPlaySdkAdaptor: () => NU
+  11532: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      AdinPlaySdkAdaptor: () => qC
     });
-    var EU = aU(1840),
-      cU = aU(130),
-      XU = aU(1531),
-      dU = aU(956),
-      HU = aU(6545),
-      sU = aU(6547);
+    var IC = zC(1814),
+      wC = zC(150),
+      cC = zC(1519),
+      gC = zC(994),
+      yC = zC(6526),
+      kC = zC(6533);
 
-    function hU(UU) {
-      const pU = "useractioncomplete" === UU.eventStatus || "tcloaded" === UU.eventStatus && !!UU.tcString;
-      return UU.gdprApplies && pU ? sU.b.every((pU => !0 === UU.purpose.consents[pU])) : null
+    function GC(CC) {
+      const FC = "useractioncomplete" === CC.eventStatus || "tcloaded" === CC.eventStatus && !!CC.tcString;
+      return CC.gdprApplies && FC ? kC.c.every((FC => !0 === CC.purpose.consents[FC])) : null
     }
 
-    function DU(UU) {
-      let pU = 0;
-      UU("addEventListener", 2, ((UU, aU) => {
-        if (!aU) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === UU.gdprApplies && (0, HU.noteNoGdprChoiceComing)();
-        const EU = hU(UU);
-        if (null === EU) return;
-        const cU = ++pU;
-        if (!EU) return void(0, HU.updateAnalyticsConsent)(!1);
-        const XU = window.__tcfapi;
-        XU ? XU("getNonIABVendorConsents", 2, ((UU, aU) => {
-          var EU;
-          cU === pU && (0, HU.updateAnalyticsConsent)(aU && !0 === (null === (EU = UU.nonIabVendorConsents) || void 0 === EU ? void 0 : EU[5]))
+    function vC(CC) {
+      let FC = 0;
+      CC("addEventListener", 2, ((CC, zC) => {
+        if (!zC) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === CC.gdprApplies && (0, yC.noteNoGdprChoiceComing)();
+        const IC = GC(CC);
+        if (null === IC) return;
+        const wC = ++FC;
+        if (!IC) return void(0, yC.updateAnalyticsConsent)(!1);
+        const cC = window.__tcfapi;
+        cC ? cC("getNonIABVendorConsents", 2, ((CC, zC) => {
+          var IC;
+          wC === FC && (0, yC.updateAnalyticsConsent)(zC && !0 === (null === (IC = CC.nonIabVendorConsents) || void 0 === IC ? void 0 : IC[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
 
-    function vU() {
-      if (window.__tcfapi) return void DU(window.__tcfapi);
-      let UU = 0;
-      const pU = window.setInterval((() => {
-        UU++;
-        const aU = window.__tcfapi;
-        aU ? (window.clearInterval(pU), DU(aU)) : UU >= 150 && window.clearInterval(pU)
+    function pC() {
+      if (window.__tcfapi) return void vC(window.__tcfapi);
+      let CC = 0;
+      const FC = window.setInterval((() => {
+        CC++;
+        const zC = window.__tcfapi;
+        zC ? (window.clearInterval(FC), vC(zC)) : CC >= 150 && window.clearInterval(FC)
       }), 200)
     }
-    var AU = aU(945),
-      nU = aU(6863),
-      MU = aU(2052);
+    var nC = zC(984),
+      MC = zC(6860),
+      NC = zC(2044);
 
-    function KU(UU) {
-      const pU = Array.isArray(UU) ? UU.flat(2)[0] : void 0;
-      if ("string" !== typeof pU) return "";
-      const aU = pU.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
-      return AU.t.test(aU) ? aU : ""
+    function iC(CC) {
+      const FC = Array.isArray(CC) ? CC.flat(2)[0] : void 0;
+      if ("string" !== typeof FC) return "";
+      const zC = FC.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
+      return nC.r.test(zC) ? zC : ""
     }
 
-    function VU(UU) {
-      return "number" === typeof UU && Number.isSafeInteger(UU) && UU >= 0 ? UU : 0
+    function tC(CC) {
+      return "number" === typeof CC && Number.isSafeInteger(CC) && CC >= 0 ? CC : 0
     }
 
-    function bU(UU) {
-      var pU, aU, EU;
-      const cU = "string" === typeof UU ? UU : "",
-        XU = "" === cU ? null : null !== (pU = null === (aU = document.getElementById(cU)) || void 0 === aU ? void 0 : aU.closest(`[${nU.h}]`)) && void 0 !== pU ? pU : null,
-        dU = null !== (EU = null === XU || void 0 === XU ? void 0 : XU.getAttribute(nU.h)) && void 0 !== EU ? EU : "";
+    function JC(CC) {
+      var FC, zC, IC;
+      const wC = "string" === typeof CC ? CC : "",
+        cC = "" === wC ? null : null !== (FC = null === (zC = document.getElementById(wC)) || void 0 === zC ? void 0 : zC.closest(`[${MC.f}]`)) && void 0 !== FC ? FC : null,
+        gC = null !== (IC = null === cC || void 0 === cC ? void 0 : cC.getAttribute(MC.f)) && void 0 !== IC ? IC : "";
       return {
-        placement: AU.x.test(dU) ? dU : "",
-        adUnit: ((null === XU || void 0 === XU ? void 0 : XU.id) || cU).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, AU.rb)
+        placement: nC.t.test(gC) ? gC : "",
+        adUnit: ((null === cC || void 0 === cC ? void 0 : cC.id) || wC).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, nC.ob)
       }
     }
-    class CU {
+    class fC {
       constructor() {
         this.counts = new Map
       }
-      add(UU) {
-        const pU = JSON.stringify(UU),
-          aU = this.counts.get(pU);
-        void 0 === aU ? (this.counts.set(pU, {
-          count: UU,
+      add(CC) {
+        const FC = JSON.stringify(CC),
+          zC = this.counts.get(FC);
+        void 0 === zC ? (this.counts.set(FC, {
+          count: CC,
           ads: 1
-        }), this.counts.size >= 20 && this.send()) : aU.ads = Math.min(aU.ads + 1, AU.qb)
+        }), this.counts.size >= 20 && this.send()) : zC.ads = Math.min(zC.ads + 1, nC.nb)
       }
       send() {
         for (const {
-            count: UU,
-            ads: pU
+            count: CC,
+            ads: FC
           }
-          of this.counts.values())(0, MU.reportClientAnalyticsEvent)({
+          of this.counts.values())(0, NC.reportClientAnalyticsEvent)({
           type: "adAdvertiser",
-          ...UU,
-          count: pU
+          ...CC,
+          count: FC
         });
         this.counts.clear()
       }
     }
-    class rU {
+    class UC {
       constructor() {
         this.domains = new WeakMap
       }
-      requested(UU) {
-        const pU = null === UU || void 0 === UU ? void 0 : UU.slot;
-        var aU;
-        "object" === typeof pU && null !== pU && this.domains.set(pU, KU(null === (aU = pU.getTargeting) || void 0 === aU ? void 0 : aU.call(pU, "hb_adomain")))
+      requested(CC) {
+        const FC = null === CC || void 0 === CC ? void 0 : CC.slot;
+        var zC;
+        "object" === typeof FC && null !== FC && this.domains.set(FC, iC(null === (zC = FC.getTargeting) || void 0 === zC ? void 0 : zC.call(FC, "hb_adomain")))
       }
-      rendered(UU) {
-        var pU;
-        if ("object" !== typeof UU || null === UU) return "";
-        const aU = this.domains.get(UU);
-        return this.domains.delete(UU), null !== aU && void 0 !== aU ? aU : KU(null === (pU = UU.getTargeting) || void 0 === pU ? void 0 : pU.call(UU, "hb_adomain"))
+      rendered(CC) {
+        var FC;
+        if ("object" !== typeof CC || null === CC) return "";
+        const zC = this.domains.get(CC);
+        return this.domains.delete(CC), null !== zC && void 0 !== zC ? zC : iC(null === (FC = CC.getTargeting) || void 0 === FC ? void 0 : FC.call(CC, "hb_adomain"))
       }
     }
 
-    function TU(UU, pU, aU) {
-      var EU, cU;
-      !1 === (null === aU || void 0 === aU ? void 0 : aU.isEmpty) && UU.add({
-        ...bU(null === (EU = aU.slot) || void 0 === EU || null === (cU = EU.getSlotElementId) || void 0 === cU ? void 0 : cU.call(EU)),
+    function SC(CC, FC, zC) {
+      var IC, wC;
+      !1 === (null === zC || void 0 === zC ? void 0 : zC.isEmpty) && CC.add({
+        ...JC(null === (IC = zC.slot) || void 0 === IC || null === (wC = IC.getSlotElementId) || void 0 === wC ? void 0 : wC.call(IC)),
         source: "gpt",
-        advertiserDomain: pU.rendered(aU.slot),
-        gptAdvertiserId: VU(aU.advertiserId),
-        gptOrderId: VU(aU.campaignId)
+        advertiserDomain: FC.rendered(zC.slot),
+        gptAdvertiserId: tC(zC.advertiserId),
+        gptOrderId: tC(zC.campaignId)
       })
     }
 
-    function fU(UU, pU) {
-      return aU => {
+    function PC(CC, FC) {
+      return zC => {
         try {
-          pU(aU)
-        } catch (EU) {
-          console.error(`AD: couldn't count ${UU}`, EU)
+          FC(zC)
+        } catch (IC) {
+          console.error(`AD: couldn't count ${CC}`, IC)
         }
       }
     }
 
-    function WU(UU, pU, aU) {
-      let EU = 0,
-        cU = null;
-      const XU = () => {
-        cU = null;
-        const dU = pU();
-        "function" === typeof(null === dU || void 0 === dU ? void 0 : dU.push) ? dU.push(aU): ++EU < 120 ? cU = setTimeout(XU, 1e3) : console.warn(`AD: no ${UU} to count ads from`)
+    function WC(CC, FC, zC) {
+      let IC = 0,
+        wC = null;
+      const cC = () => {
+        wC = null;
+        const gC = FC();
+        "function" === typeof(null === gC || void 0 === gC ? void 0 : gC.push) ? gC.push(zC): ++IC < 120 ? wC = setTimeout(cC, 1e3) : console.warn(`AD: no ${CC} to count ads from`)
       };
-      return XU(), () => {
-        null !== cU && clearTimeout(cU)
+      return cC(), () => {
+        null !== wC && clearTimeout(wC)
       }
     }
 
-    function qU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const pU = new CU,
-        aU = new rU;
-      let EU = !1;
-      const cU = fU("a GPT request", (UU => {
-          aU.requested(UU)
+    function VC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const FC = new fC,
+        zC = new UC;
+      let IC = !1;
+      const wC = PC("a GPT request", (CC => {
+          zC.requested(CC)
         })),
-        XU = fU("a GPT render", (UU => {
-          EU || TU(pU, aU, UU)
+        cC = PC("a GPT render", (CC => {
+          IC || SC(FC, zC, CC)
         })),
-        dU = WU("googletag.cmd", (() => {
-          var pU;
-          return null === (pU = UU.googletag) || void 0 === pU ? void 0 : pU.cmd
-        }), fU("GPT's events: no listeners", (() => {
-          var pU, aU, EU, dU;
-          const HU = null === (pU = UU.googletag) || void 0 === pU || null === (aU = pU.pubads) || void 0 === aU ? void 0 : aU.call(pU);
-          null === HU || void 0 === HU || null === (EU = HU.addEventListener) || void 0 === EU || EU.call(HU, "slotRequested", cU), null === HU || void 0 === HU || null === (dU = HU.addEventListener) || void 0 === dU || dU.call(HU, "slotRenderEnded", XU)
+        gC = WC("googletag.cmd", (() => {
+          var FC;
+          return null === (FC = CC.googletag) || void 0 === FC ? void 0 : FC.cmd
+        }), PC("GPT's events: no listeners", (() => {
+          var FC, zC, IC, gC;
+          const yC = null === (FC = CC.googletag) || void 0 === FC || null === (zC = FC.pubads) || void 0 === zC ? void 0 : zC.call(FC);
+          null === yC || void 0 === yC || null === (IC = yC.addEventListener) || void 0 === IC || IC.call(yC, "slotRequested", wC), null === yC || void 0 === yC || null === (gC = yC.addEventListener) || void 0 === gC || gC.call(yC, "slotRenderEnded", cC)
         }))),
-        HU = setInterval((() => {
-          pU.send()
+        yC = setInterval((() => {
+          FC.send()
         }), 3e5),
-        sU = (0, MU.onFlushingClientAnalyticsEvents)((() => {
-          pU.send()
+        kC = (0, NC.onFlushingClientAnalyticsEvents)((() => {
+          FC.send()
         }));
       return () => {
-        EU || (EU = !0, dU(), clearInterval(HU), sU(), pU.send())
+        IC || (IC = !0, gC(), clearInterval(yC), kC(), FC.send())
       }
     }
-    var lU = aU(8453),
-      RU = aU(8458),
-      FU = aU(2439);
-    const PU = "data-preroll-unseen";
+    var aC = zC(8483),
+      HC = zC(8485),
+      RC = zC(2425);
+    const OC = "data-preroll-unseen";
 
-    function IU(UU) {
-      const pU = UU.ownerDocument.defaultView;
-      if (null === pU) return;
-      const aU = (UU, EU) => {
-        const cU = EU * (0, RU.f)(UU, pU),
-          XU = cU < RU.g;
-        XU !== UU.hasAttribute(PU) && (XU ? UU.setAttribute(PU, "") : UU.removeAttribute(PU));
-        for (const pU of UU.children) aU(pU, cU)
+    function bC(CC) {
+      const FC = CC.ownerDocument.defaultView;
+      if (null === FC) return;
+      const zC = (CC, IC) => {
+        const wC = IC * (0, HC.e)(CC, FC),
+          cC = wC < HC.i;
+        cC !== CC.hasAttribute(OC) && (cC ? CC.setAttribute(OC, "") : CC.removeAttribute(OC));
+        for (const FC of CC.children) zC(FC, wC)
       };
-      aU(UU, 1)
+      zC(CC, 1)
     }
 
-    function ZU() {
-      if ((0, FU.e)()) return !0;
-      const UU = (0, FU.d)();
-      return null !== UU && performance.now() - UU.endedAt < 5e3
+    function xC() {
+      if ((0, RC.d)()) return !0;
+      const CC = (0, RC.b)();
+      return null !== CC && performance.now() - CC.endedAt < 5e3
     }
 
-    function xU() {
-      const UU = document.getElementById(lU.j);
-      if (null === UU) return () => {};
-      let pU = !1,
-        aU = null;
-      const EU = () => {
-          if (pU) return;
-          IU(UU);
-          const cU = null !== UU.firstElementChild && ZU();
-          cU && null === aU ? aU = setInterval(EU, 250) : cU || null === aU || (clearInterval(aU), aU = null)
+    function ZC() {
+      const CC = document.getElementById(aC.h);
+      if (null === CC) return () => {};
+      let FC = !1,
+        zC = null;
+      const IC = () => {
+          if (FC) return;
+          bC(CC);
+          const wC = null !== CC.firstElementChild && xC();
+          wC && null === zC ? zC = setInterval(IC, 250) : wC || null === zC || (clearInterval(zC), zC = null)
         },
-        cU = new MutationObserver(EU);
-      return cU.observe(UU, {
+        wC = new MutationObserver(IC);
+      return wC.observe(CC, {
         subtree: !0,
         childList: !0,
         attributeFilter: ["style", "class"]
-      }), (0, FU.m)(EU), EU(), () => {
-        pU = !0, cU.disconnect(), null !== aU && clearInterval(aU)
+      }), (0, RC.k)(IC), IC(), () => {
+        FC = !0, wC.disconnect(), null !== zC && clearInterval(zC)
       }
     }
-    var zU = aU(871),
-      BU = aU(116);
-    const uU = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
-      YU = lU.r;
-    class NU extends EU.e {
+    var EC = zC(921),
+      QC = zC(125);
+    const DC = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      uC = aC.r;
+    class qC extends IC.b {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = uU, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = DC, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
       }
       static async setup() {
-        return (0, dU.canonicaliseZonesWhenIdle)(uU), (0, HU.setUpGtag)({
+        return (0, gC.canonicaliseZonesWhenIdle)(DC), (0, yC.setUpGtag)({
           tcfCmp: !0
-        }), xU(), await (0, XU.d)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"), vU(), qU(), "bloxd" === zU.siteUsed && (0, cU.e)() && "1" === BU.currentUrl.getSearchParam("hash") && aU.e(350).then((() => aU(44908))).then((UU => {
+        }), ZC(), await (0, cC.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"), pC(), VC(), "bloxd" === EC.siteUsed && (0, wC.f)() && "1" === QC.currentUrl.getSearchParam("hash") && zC.e(350).then((() => zC(44665))).then((CC => {
           let {
-            startVenatusHashedEmailId: pU
-          } = UU;
-          pU()
-        })).catch((UU => {
-          console.error("AD: Failed to load the hashed email ID:", UU)
-        })), new NU
+            startVenatusHashedEmailId: FC
+          } = CC;
+          FC()
+        })).catch((CC => {
+          console.error("AD: Failed to load the hashed email ID:", CC)
+        })), new qC
       }
-      playRewarded(UU, pU) {
+      playRewarded(CC, FC) {
         if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const aU = "video_reward";
+          const zC = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: aU
+              alias: zC
             })
-          })), window.adStartSoPause(UU, {
-            onFailCb: pU
+          })), window.adStartSoPause(CC, {
+            onFailCb: FC
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), pU()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), FC()
       }
-      playVideoAd(UU, pU) {
-        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (pU ? ` (alias: ${pU})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(CC, FC) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (FC ? ` (alias: ${FC})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: pU
+            alias: FC
           })
-        })), window.adStartSoPause(UU)) : (UU(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(CC)) : (CC(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(UU) {
-        return (0, lU.c)(UU)
+      whenVideoAdShows(CC) {
+        return (0, aC.d)(CC)
       }
       isVideoAdLayerShowing() {
-        const UU = document.getElementById(lU.j);
-        return null !== UU && UU.childElementCount > 0 && "none" !== getComputedStyle(UU).display
+        const CC = document.getElementById(aC.h);
+        return null !== CC && CC.childElementCount > 0 && "none" !== getComputedStyle(CC).display
       }
       clearUnseenVideoAd() {
-        const UU = document.getElementById(lU.j);
-        if (null === UU) return;
-        const pU = () => {
-          null !== UU.firstChild && UU.replaceChildren(), "none" !== UU.style.display && (UU.style.display = "none")
+        const CC = document.getElementById(aC.h);
+        if (null === CC) return;
+        const FC = () => {
+          null !== CC.firstChild && CC.replaceChildren(), "none" !== CC.style.display && (CC.style.display = "none")
         };
-        pU(), this.stopKeepingCleared();
-        const aU = new MutationObserver(pU);
-        aU.observe(UU, {
+        FC(), this.stopKeepingCleared();
+        const zC = new MutationObserver(FC);
+        zC.observe(CC, {
           childList: !0,
           attributeFilter: ["style"]
         });
-        const EU = setTimeout((() => {
+        const IC = setTimeout((() => {
           this.stopKeepingCleared()
-        }), YU);
+        }), uC);
         this.stopKeepingCleared = () => {
-          aU.disconnect(), clearTimeout(EU), this.stopKeepingCleared = () => {}
+          zC.disconnect(), clearTimeout(IC), this.stopKeepingCleared = () => {}
         }
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(UU) {
+      renderBanner(CC) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: pU,
-          alias: aU
-        } = UU;
+          divId: FC,
+          alias: zC
+        } = CC;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: pU,
-            alias: aU
+            adUnitName: FC,
+            alias: zC
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(UU.divId), aU ? `(alias: ${aU})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(CC.divId), zC ? `(alias: ${zC})` : "")
       }
-      clearBanner(UU) {
+      clearBanner(CC) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(UU.divId)
-        })), console.log(`AD: Clearing aip banner ad ${UU.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(CC.divId)
+        })), console.log(`AD: Clearing aip banner ad ${CC.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(UU, pU) {
+      setBannerAutoRefreshEnabled(CC, FC) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(UU.divId, pU)
+          window.aipDisplayTag.setAutoRefresh(CC.divId, FC)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(UU, pU) {
-            pU.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(CC, FC) {
+            FC.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  8453: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => rU,
-      f: () => vU,
-      j: () => cU,
-      k: () => AU,
-      o: () => XU,
-      r: () => VU
+  8483: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => UC,
+      f: () => pC,
+      h: () => wC,
+      j: () => nC,
+      n: () => cC,
+      r: () => tC
     });
-    var EU = aU(8458);
-    const cU = "preroll",
-      XU = "data-preroll-waiting",
-      dU = 1e4,
-      HU = /click the play icon/i,
-      sU = 200;
-    let hU = 0,
-      DU = null;
+    var IC = zC(8485);
+    const wC = "preroll",
+      cC = "data-preroll-waiting",
+      gC = 1e4,
+      yC = /click the play icon/i,
+      kC = 200;
+    let GC = 0,
+      vC = null;
 
-    function vU() {
+    function pC() {
       return {
-        waiting: hU > 0,
-        newest: DU
+        waiting: GC > 0,
+        newest: vC
       }
     }
 
-    function AU() {
-      const UU = document.getElementById(cU);
-      return null === UU ? null : nU(UU).filter(MU).map((UU => ({
-        width: UU.clientWidth,
-        height: UU.clientHeight,
-        state: UU.ended ? "ended" : KU(UU) ? "playing" : "paused",
-        playedS: UU.currentTime
+    function nC() {
+      const CC = document.getElementById(wC);
+      return null === CC ? null : MC(CC).filter(NC).map((CC => ({
+        width: CC.clientWidth,
+        height: CC.clientHeight,
+        state: CC.ended ? "ended" : iC(CC) ? "playing" : "paused",
+        playedS: CC.currentTime
       })))
     }
 
-    function nU(UU) {
-      const pU = [...UU.querySelectorAll("video")];
-      for (const aU of UU.querySelectorAll("iframe")) {
-        let UU = null;
+    function MC(CC) {
+      const FC = [...CC.querySelectorAll("video")];
+      for (const zC of CC.querySelectorAll("iframe")) {
+        let CC = null;
         try {
-          UU = aU.contentDocument
+          CC = zC.contentDocument
         } catch {}
-        null !== UU && pU.push(...nU(UU))
+        null !== CC && FC.push(...MC(CC))
       }
-      return pU
+      return FC
     }
 
-    function MU(UU) {
-      return UU.clientWidth > 1 && UU.clientHeight > 1
+    function NC(CC) {
+      return CC.clientWidth > 1 && CC.clientHeight > 1
     }
 
-    function KU(UU) {
-      return !UU.paused && UU.currentTime > 0
+    function iC(CC) {
+      return !CC.paused && CC.currentTime > 0
     }
-    const VU = 6e4,
-      bU = 1e3,
-      CU = 5e3;
+    const tC = 6e4,
+      JC = 1e3,
+      fC = 5e3;
 
-    function rU(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dU,
-        aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : VU;
-      const vU = document.getElementById(cU);
-      if (null === vU) return UU(!0), () => {};
-      const AU = {
+    function UC(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gC,
+        zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tC;
+      const pC = document.getElementById(wC);
+      if (null === pC) return CC(!0), () => {};
+      const nC = {
         opened: null,
         shown: null
       };
-      DU = AU;
-      let rU = !1;
-      const TU = UU => {
-        rU || (rU = !0, AU.opened = {
-          why: UU,
+      vC = nC;
+      let UC = !1;
+      const SC = CC => {
+        UC || (UC = !0, nC.opened = {
+          why: CC,
           at: performance.now()
-        }, clearTimeout(iU), hU--, 0 === hU && vU.removeAttribute(XU))
+        }, clearTimeout(BC), GC--, 0 === GC && pC.removeAttribute(cC))
       };
-      let fU = !1;
-      const WU = pU => {
-          if (fU) return;
-          fU = !0, clearInterval(BU), clearTimeout(jU), zU.disconnect(), RU.clear();
-          for (const UU of NU) UU.removeEventListener("resize", YU);
-          window.removeEventListener("orientationchange", YU), IU.abort();
-          const aU = rU;
-          TU(pU), "ended" !== pU && (aU && (AU.shown = {
-            why: pU,
+      let PC = !1;
+      const WC = FC => {
+          if (PC) return;
+          PC = !0, clearInterval(QC), clearTimeout(XC), EC.disconnect(), HC.clear();
+          for (const CC of qC) CC.removeEventListener("resize", uC);
+          window.removeEventListener("orientationchange", uC), bC.abort();
+          const zC = UC;
+          SC(FC), "ended" !== FC && (zC && (nC.shown = {
+            why: FC,
             at: performance.now()
-          }), UU(!0))
+          }), CC(!0))
         },
-        qU = new WeakSet,
-        lU = new WeakSet,
-        RU = new Set,
-        FU = UU => {
-          zU.observe(UU, {
+        VC = new WeakSet,
+        aC = new WeakSet,
+        HC = new Set,
+        RC = CC => {
+          EC.observe(CC, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -416,107 +416,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        PU = new WeakSet,
-        IU = new AbortController,
-        ZU = UU => {
-          if (fU) return;
-          PU.has(UU) || (PU.add(UU), UU.addEventListener("load", (() => {
-            ZU(UU)
+        OC = new WeakSet,
+        bC = new AbortController,
+        xC = CC => {
+          if (PC) return;
+          OC.has(CC) || (OC.add(CC), CC.addEventListener("load", (() => {
+            xC(CC)
           }), {
-            signal: IU.signal
+            signal: bC.signal
           }));
-          let pU = null;
+          let FC = null;
           try {
-            pU = UU.contentDocument
+            FC = CC.contentDocument
           } catch {}
-          if (null !== pU && !RU.has(pU)) {
-            RU.add(pU), FU(pU);
-            for (const UU of pU.querySelectorAll("iframe")) ZU(UU)
+          if (null !== FC && !HC.has(FC)) {
+            HC.add(FC), RC(FC);
+            for (const CC of FC.querySelectorAll("iframe")) xC(CC)
           }
         },
-        xU = UU => {
-          let pU = !1;
-          for (const cU of UU) {
-            var aU;
-            "characterData" === cU.type && HU.test(null !== (aU = cU.target.textContent) && void 0 !== aU ? aU : "") && (pU = !0), "attributes" === cU.type && (null === cU.oldValue || cU.target.hasAttribute("autoplay") || qU.add(cU.target));
-            for (const UU of cU.addedNodes) {
-              var EU;
-              if (HU.test(null !== (EU = UU.textContent) && void 0 !== EU ? EU : "") && (pU = !0), "IFRAME" === UU.nodeName) ZU(UU);
-              else if (UU.nodeType === Node.ELEMENT_NODE)
-                for (const pU of UU.querySelectorAll("iframe")) ZU(pU)
+        ZC = CC => {
+          let FC = !1;
+          for (const wC of CC) {
+            var zC;
+            "characterData" === wC.type && yC.test(null !== (zC = wC.target.textContent) && void 0 !== zC ? zC : "") && (FC = !0), "attributes" === wC.type && (null === wC.oldValue || wC.target.hasAttribute("autoplay") || VC.add(wC.target));
+            for (const CC of wC.addedNodes) {
+              var IC;
+              if (yC.test(null !== (IC = CC.textContent) && void 0 !== IC ? IC : "") && (FC = !0), "IFRAME" === CC.nodeName) xC(CC);
+              else if (CC.nodeType === Node.ELEMENT_NODE)
+                for (const FC of CC.querySelectorAll("iframe")) xC(FC)
             }
           }
-          pU && WU("clickToPlay")
+          FC && WC("clickToPlay")
         },
-        zU = new MutationObserver(xU);
-      FU(vU);
-      for (const EU of vU.querySelectorAll("iframe")) ZU(EU);
-      hU++, vU.setAttribute(XU, "");
-      const BU = setInterval((() => {
-        if (xU(zU.takeRecords()), !fU) {
-          for (const UU of vU.querySelectorAll("iframe")) ZU(UU);
-          if ((0, EU.b)(vU)) WU("frame");
+        EC = new MutationObserver(ZC);
+      RC(pC);
+      for (const IC of pC.querySelectorAll("iframe")) xC(IC);
+      GC++, pC.setAttribute(cC, "");
+      const QC = setInterval((() => {
+        if (ZC(EC.takeRecords()), !PC) {
+          for (const CC of pC.querySelectorAll("iframe")) xC(CC);
+          if ((0, IC.b)(pC)) WC("frame");
           else
-            for (const UU of nU(vU))
-              if (UU.autoplay ? lU.add(UU) : lU.has(UU) && qU.add(UU), MU(UU) && (KU(UU) || qU.has(UU) && !UU.autoplay)) return void WU("video")
+            for (const CC of MC(pC))
+              if (CC.autoplay ? aC.add(CC) : aC.has(CC) && VC.add(CC), NC(CC) && (iC(CC) || VC.has(CC) && !CC.autoplay)) return void WC("video")
         }
-      }), sU);
-      let uU = -1 / 0;
-      const YU = () => {
-          uU = Date.now()
+      }), kC);
+      let DC = -1 / 0;
+      const uC = () => {
+          DC = Date.now()
         },
-        NU = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const EU of NU) EU.addEventListener("resize", YU);
-      window.addEventListener("orientationchange", YU);
-      const LU = Date.now(),
-        GU = LU + pU + CU,
-        SU = () => {
-          const pU = uU + bU - Date.now();
-          pU > 0 && Date.now() < GU ? iU = setTimeout(SU, Math.min(pU, GU - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-LU)/1e3}s, letting it take clicks`), TU("bound"), UU(!1))
+        qC = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const IC of qC) IC.addEventListener("resize", uC);
+      window.addEventListener("orientationchange", uC);
+      const dC = Date.now(),
+        hC = dC + FC + fC,
+        TC = () => {
+          const FC = DC + JC - Date.now();
+          FC > 0 && Date.now() < hC ? BC = setTimeout(TC, Math.min(FC, hC - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-dC)/1e3}s, letting it take clicks`), SC("bound"), CC(!1))
         };
-      let iU = setTimeout(SU, pU);
-      const jU = setTimeout((() => {
-        WU("ended")
-      }), Math.max(pU, aU));
+      let BC = setTimeout(TC, FC);
+      const XC = setTimeout((() => {
+        WC("ended")
+      }), Math.max(FC, zC));
       return () => {
-        WU("ended")
+        WC("ended")
       }
     }
   },
-  8458: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => HU,
-      f: () => XU,
-      g: () => EU
+  8485: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yC,
+      e: () => cC,
+      i: () => IC
     });
-    const EU = .05,
-      cU = .25;
+    const IC = .05,
+      wC = .25;
 
-    function XU(UU, pU) {
-      const aU = Number.parseFloat(pU.getComputedStyle(UU).opacity);
-      return Number.isNaN(aU) ? 1 : aU
+    function cC(CC, FC) {
+      const zC = Number.parseFloat(FC.getComputedStyle(CC).opacity);
+      return Number.isNaN(zC) ? 1 : zC
     }
 
-    function dU(UU, pU, aU) {
-      let EU = 1,
-        cU = UU;
-      for (; null !== cU;) EU *= XU(cU, aU), cU = cU === pU ? null : cU.parentElement;
-      return EU
+    function gC(CC, FC, zC) {
+      let IC = 1,
+        wC = CC;
+      for (; null !== wC;) IC *= cC(wC, zC), wC = wC === FC ? null : wC.parentElement;
+      return IC
     }
 
-    function HU(UU) {
-      const pU = UU.ownerDocument.defaultView;
-      if (null === pU) return !1;
-      const aU = pU.innerWidth * pU.innerHeight * cU;
-      for (const cU of UU.querySelectorAll("iframe")) {
-        var XU;
-        if (!(cU.clientWidth * cU.clientHeight < aU || !1 === (null === (XU = cU.checkVisibility) || void 0 === XU ? void 0 : XU.call(cU, {
+    function yC(CC) {
+      const FC = CC.ownerDocument.defaultView;
+      if (null === FC) return !1;
+      const zC = FC.innerWidth * FC.innerHeight * wC;
+      for (const wC of CC.querySelectorAll("iframe")) {
+        var cC;
+        if (!(wC.clientWidth * wC.clientHeight < zC || !1 === (null === (cC = wC.checkVisibility) || void 0 === cC ? void 0 : cC.call(wC, {
             visibilityProperty: !0
-          }))) && dU(cU, UU, pU) >= EU) return !0
+          }))) && gC(wC, CC, FC) >= IC) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

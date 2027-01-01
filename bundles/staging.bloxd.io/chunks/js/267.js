@@ -1,40 +1,40 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  14398: (UU, pU, aU) => {
-    function EU(UU, pU) {
+  14467: (CC, FC, zC) => {
+    function IC(CC, FC) {
       let {
-        afterJoin: aU,
-        joining: EU,
-        idle: cU,
-        fetchFile: XU,
-        Fp: dU = () => !1
-      } = pU;
-      const HU = pU => {
-        pU >= UU.length || dU() || aU((() => {
-          cU((() => {
-            dU() || (EU() ? HU(pU) : XU(UU[pU]).catch((() => {})).finally((() => {
-              HU(pU + 1)
+        afterJoin: zC,
+        joining: IC,
+        idle: wC,
+        fetchFile: cC,
+        EF: gC = () => !1
+      } = FC;
+      const yC = FC => {
+        FC >= CC.length || gC() || zC((() => {
+          wC((() => {
+            gC() || (IC() ? yC(FC) : cC(CC[FC]).catch((() => {})).finally((() => {
+              yC(FC + 1)
             })))
           }))
         }))
       };
-      HU(0)
+      yC(0)
     }
-    aU.d(pU, {
-      c: () => EU
+    zC.d(FC, {
+      b: () => IC
     })
   },
-  14403: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => HU,
-      d: () => dU,
-      g: () => XU,
-      k: () => cU
+  14480: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => yC,
+      e: () => gC,
+      f: () => cC,
+      h: () => wC
     });
-    class EU {
-      constructor(UU) {
-        this.maxMs = UU, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
+    class IC {
+      constructor(CC) {
+        this.maxMs = CC, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
       }
       get settled() {
         return "settled" === this.phase
@@ -51,185 +51,185 @@ export const modules = {
       left() {
         return this.phase = "out", clearTimeout(this.timer), this.timer = void 0, this.waiters.splice(0)
       }
-      whenSettled(UU) {
-        this.entered(), "settled" === this.phase ? UU() : this.waiters.push(UU)
+      whenSettled(CC) {
+        this.entered(), "settled" === this.phase ? CC() : this.waiters.push(CC)
       }
       start() {
         clearTimeout(this.timer), this.phase = "settling", this.enteredAt = performance.now(), this.lastChunkAt = this.enteredAt, this.arm()
       }
       arm() {
-        const UU = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
-        if (UU > 0) this.timer = setTimeout((() => {
+        const CC = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
+        if (CC > 0) this.timer = setTimeout((() => {
           this.timer = void 0, this.arm()
-        }), UU);
+        }), CC);
         else {
           this.phase = "settled";
-          for (const UU of this.waiters.splice(0)) try {
-            UU()
-          } catch (pU) {
-            console.error("A wait for the join's chunks failed", pU)
+          for (const CC of this.waiters.splice(0)) try {
+            CC()
+          } catch (FC) {
+            console.error("A wait for the join's chunks failed", FC)
           }
         }
       }
     }
-    const cU = new EU(8e3),
-      XU = new EU(6e4);
+    const wC = new IC(8e3),
+      cC = new IC(6e4);
 
-    function dU() {
-      cU.chunkArrived(), XU.chunkArrived()
+    function gC() {
+      wC.chunkArrived(), cC.chunkArrived()
     }
 
-    function HU() {
-      cU.worldReset(), XU.worldReset()
+    function yC() {
+      wC.worldReset(), cC.worldReset()
     }
   },
-  14401: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => AU,
-      f: () => nU,
-      h: () => MU
+  14475: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => nC,
+      g: () => MC,
+      k: () => NC
     });
-    var EU = aU(28),
-      cU = aU(1320),
-      XU = aU(14403),
-      dU = aU(31),
-      HU = aU(979);
+    var IC = zC(29),
+      wC = zC(1345),
+      cC = zC(14480),
+      gC = zC(37),
+      yC = zC(1021);
 
-    function sU(UU, pU, aU) {
-      const EU = aU => {
-          (0, cU.d)(pU(), (() => {
-            "inGame" === pU() ? UU.whenSettled(aU) : aU()
+    function kC(CC, FC, zC) {
+      const IC = zC => {
+          (0, wC.c)(FC(), (() => {
+            "inGame" === FC() ? CC.whenSettled(zC) : zC()
           }))
         },
-        XU = dU.n.subscribe("appManagerUpdated|gameState", (pU => {
-          if ("inGame" !== pU)
-            for (const aU of UU.left()) EU(aU);
-          else UU.entered()
+        cC = gC.k.subscribe("appManagerUpdated|gameState", (FC => {
+          if ("inGame" !== FC)
+            for (const zC of CC.left()) IC(zC);
+          else CC.entered()
         }));
       return {
         wait: {
-          afterJoin: EU,
+          afterJoin: IC,
           joining: () => {
-            const aU = pU();
-            return (0, cU.e)(aU) || "inGame" === aU && !UU.settled
+            const zC = FC();
+            return (0, wC.e)(zC) || "inGame" === zC && !CC.settled
           },
-          idle: aU
+          idle: zC
         },
-        settledIdle: (UU, pU) => {
-          let cU = null,
-            XU = !1;
-          return EU((() => {
-            XU || (cU = aU(UU, pU))
+        settledIdle: (CC, FC) => {
+          let wC = null,
+            cC = !1;
+          return IC((() => {
+            cC || (wC = zC(CC, FC))
           })), () => {
-            var UU;
-            XU = !0, null === (UU = cU) || void 0 === UU || UU()
+            var CC;
+            cC = !0, null === (CC = wC) || void 0 === CC || CC()
           }
         },
         stop: () => {
-          dU.n.unsubscribe(XU)
+          gC.k.unsubscribe(cC)
         }
       }
     }
-    const hU = () => EU.e.get("gameState"),
-      DU = sU(XU.g, hU, HU.i),
-      vU = sU(XU.k, hU, HU.i),
-      AU = DU.wait,
-      nU = vU.wait,
-      MU = vU.settledIdle
+    const GC = () => IC.b.get("gameState"),
+      vC = kC(cC.f, GC, yC.g),
+      pC = kC(cC.h, GC, yC.g),
+      nC = vC.wait,
+      MC = pC.wait,
+      NC = pC.settledIdle
   },
-  14385: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => sU,
-      h: () => hU
+  14455: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => kC,
+      h: () => GC
     });
-    var EU = aU(14390),
-      cU = aU(8734),
-      XU = aU(14398),
-      dU = aU(14401),
-      HU = aU(1618);
+    var IC = zC(14459),
+      wC = zC(8789),
+      cC = zC(14467),
+      gC = zC(14475),
+      yC = zC(1612);
 
-    function sU(UU, pU) {
-      return UU.find((UU => {
-        var aU;
-        const EU = null === (aU = /\.([^.]+)$/.exec(UU.split("?", 1)[0])) || void 0 === aU ? void 0 : aU[1];
-        return void 0 !== EU && pU(EU.toLowerCase())
+    function kC(CC, FC) {
+      return CC.find((CC => {
+        var zC;
+        const IC = null === (zC = /\.([^.]+)$/.exec(CC.split("?", 1)[0])) || void 0 === zC ? void 0 : zC[1];
+        return void 0 !== IC && FC(IC.toLowerCase())
       }))
     }
-    const hU = function(UU) {
-      const pU = new Set,
-        aU = new Set,
-        cU = pU => pU.flatMap((pU => {
-          const aU = sU((0, EU.u)(pU).src, UU.canPlay);
-          return void 0 === aU ? [] : [aU]
+    const GC = function(CC) {
+      const FC = new Set,
+        zC = new Set,
+        wC = FC => FC.flatMap((FC => {
+          const zC = kC((0, IC.l)(FC).src, CC.canPlay);
+          return void 0 === zC ? [] : [zC]
         }));
-      return dU => {
-        var HU;
-        const sU = (0, EU.h)(dU),
-          hU = [];
-        pU.has(sU) || (pU.add(sU), hU.push(...cU((0, EU.l)(sU).filter((UU => UU !== dU)))));
-        const [DU, vU] = null !== (HU = [...EU.d].find((UU => {
-          let [, pU] = UU;
-          return pU.includes(sU)
-        }))) && void 0 !== HU ? HU : [void 0, []];
-        if (void 0 !== DU && !aU.has(DU)) {
-          aU.add(DU);
-          for (const UU of vU) pU.has(UU) || (pU.add(UU), hU.push(...cU((0, EU.l)(UU))))
+      return gC => {
+        var yC;
+        const kC = (0, IC.d)(gC),
+          GC = [];
+        FC.has(kC) || (FC.add(kC), GC.push(...wC((0, IC.f)(kC).filter((CC => CC !== gC)))));
+        const [vC, pC] = null !== (yC = [...IC.b].find((CC => {
+          let [, FC] = CC;
+          return FC.includes(kC)
+        }))) && void 0 !== yC ? yC : [void 0, []];
+        if (void 0 !== vC && !zC.has(vC)) {
+          zC.add(vC);
+          for (const CC of pC) FC.has(CC) || (FC.add(CC), GC.push(...wC((0, IC.f)(CC))))
         }
-        hU.length > 0 && (0, XU.c)(hU, UU)
+        GC.length > 0 && (0, cC.b)(GC, CC)
       }
     }({
-      ...dU.b,
-      fetchFile: HU.e,
-      canPlay: UU => !!cU.Howler.codecs(UU)
+      ...gC.d,
+      fetchFile: yC.e,
+      canPlay: CC => !!wC.Howler.codecs(CC)
     })
   },
-  14377: (UU, pU, aU) => {
-    aU.r(pU);
-    var EU = aU(1203),
-      cU = aU(8734),
-      XU = aU(14382),
-      dU = aU(979),
-      HU = aU(14385),
-      sU = aU(1618),
-      hU = aU(8009),
-      DU = aU(14390),
-      vU = aU(2358);
-    let AU = null,
-      nU = null,
-      MU = null,
-      KU = 0;
+  14443: (CC, FC, zC) => {
+    zC.r(FC);
+    var IC = zC(1252),
+      wC = zC(8789),
+      cC = zC(14448),
+      gC = zC(1021),
+      yC = zC(14455),
+      kC = zC(1612),
+      GC = zC(8014),
+      vC = zC(14459),
+      pC = zC(2333);
+    let nC = null,
+      MC = null,
+      NC = null,
+      iC = 0;
 
-    function VU() {
-      const UU = new cU.Howl({
-        src: [...(0, DU.u)("uiClick").src]
+    function tC() {
+      const CC = new wC.Howl({
+        src: [...(0, vC.l)("uiClick").src]
       });
-      return UU.once("load", (() => {
-        nU && bU(UU, nU.volume, nU.inputAt)
-      })), UU
+      return CC.once("load", (() => {
+        MC && JC(CC, MC.volume, MC.inputAt)
+      })), CC
     }
 
-    function bU(UU, pU, aU) {
-      if ("loaded" !== UU.state()) return void(nU = {
-        volume: pU,
-        inputAt: aU
+    function JC(CC, FC, zC) {
+      if ("loaded" !== CC.state()) return void(MC = {
+        volume: FC,
+        inputAt: zC
       });
-      if (nU = null, (0, vU.e)(aU)) return;
-      if (KU = aU, null !== MU && UU._playLock) return void(0, XU.c)(UU, .5 * pU, MU);
-      const EU = (0, XU.b)(UU, .5 * pU);
-      MU = UU._playLock ? EU : null, null !== MU && UU.once("resume", (() => {
-        (0, vU.e)(KU) && (0, XU.c)(UU, 0, EU)
+      if (MC = null, (0, pC.e)(zC)) return;
+      if (iC = zC, null !== NC && CC._playLock) return void(0, cC.g)(CC, .5 * FC, NC);
+      const IC = (0, cC.e)(CC, .5 * FC);
+      NC = CC._playLock ? IC : null, null !== NC && CC.once("resume", (() => {
+        (0, pC.e)(iC) && (0, cC.g)(CC, 0, IC)
       }))
-    }(0, vU.r)(((UU, pU) => {
-      var aU;
-      const XU = AU ??= VU();
-      (0, hU.m)() && "running" !== (null === (aU = cU.howlerOutput.ctx) || void 0 === aU ? void 0 : aU.state) ? (0, EU.b)(performance.now(), (() => {
-        bU(XU, UU, pU)
-      })) : bU(XU, UU, pU)
-    })), (0, dU.i)((() => {
-      const UU = (0, HU.d)((0, DU.u)("uiClick").src, (UU => !!cU.Howler.codecs(UU)));
-      void 0 === UU || AU || (0, sU.e)(UU).catch((() => {}))
+    }(0, pC.u)(((CC, FC) => {
+      var zC;
+      const cC = nC ??= tC();
+      (0, GC.m)() && "running" !== (null === (zC = wC.howlerOutput.ctx) || void 0 === zC ? void 0 : zC.state) ? (0, IC.c)(performance.now(), (() => {
+        JC(cC, CC, FC)
+      })) : JC(cC, CC, FC)
+    })), (0, gC.g)((() => {
+      const CC = (0, yC.e)((0, vC.l)("uiClick").src, (CC => !!wC.Howler.codecs(CC)));
+      void 0 === CC || nC || (0, kC.e)(CC).catch((() => {}))
     }))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

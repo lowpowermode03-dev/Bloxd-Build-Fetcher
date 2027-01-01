@@ -1,401 +1,401 @@
 export const id = 204;
 export const ids = [204, 212];
 export const modules = {
-  11259: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      SHADER_PACK_PRESETS: () => sU,
-      isShaderPackPreset: () => hU,
-      loadShaderPackPreset: () => vU,
-      shippedPresetOf: () => DU,
-      toStoredPreset: () => AU,
-      turnOffFailedPreset: () => MU,
-      withCurrentPreset: () => nU
+  11384: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      SHADER_PACK_PRESETS: () => kC,
+      isShaderPackPreset: () => GC,
+      loadShaderPackPreset: () => pC,
+      shippedPresetOf: () => vC,
+      toStoredPreset: () => nC,
+      turnOffFailedPreset: () => NC,
+      withCurrentPreset: () => MC
     });
-    var EU = aU(11212),
-      cU = aU(11263),
-      XU = aU(11270),
-      dU = aU(1297),
-      HU = aU(6620);
-    const sU = ["low", "high", "ultra"];
+    var IC = zC(11338),
+      wC = zC(11392),
+      cC = zC(11401),
+      gC = zC(1324),
+      yC = zC(6623);
+    const kC = ["low", "high", "ultra"];
 
-    function hU(UU) {
-      return sU.includes(UU)
+    function GC(CC) {
+      return kC.includes(CC)
     }
 
-    function DU(UU) {
-      return hU(UU.preset) ? UU.preset : void 0
+    function vC(CC) {
+      return GC(CC.preset) ? CC.preset : void 0
     }
-    async function vU(UU) {
+    async function pC(CC) {
       const {
-        PRESET_SOURCES: pU
-      } = await aU.e(345).then((() => aU(44853)));
-      return (0, EU.g)(pU[UU])
+        PRESET_SOURCES: FC
+      } = await zC.e(345).then((() => zC(44633)));
+      return (0, IC.e)(FC[CC])
     }
 
-    function AU(UU, pU, aU) {
+    function nC(CC, FC, zC) {
       return {
-        ...(0, cU.toStoredShaderPack)(UU, pU),
-        preset: aU
+        ...(0, wC.toStoredShaderPack)(CC, FC),
+        preset: zC
       }
     }
-    async function nU(UU, pU) {
-      if (!hU(UU.preset)) return UU;
-      const aU = await KU(UU.preset);
-      return null === aU || VU(UU, aU) && !(0, HU.r)(UU.validation) ? UU : await (0, cU.replaceShaderPack)(UU, aU, pU) ? aU : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), UU)
+    async function MC(CC, FC) {
+      if (!GC(CC.preset)) return CC;
+      const zC = await iC(CC.preset);
+      return null === zC || tC(CC, zC) && !(0, yC.t)(CC.validation) ? CC : await (0, wC.replaceShaderPack)(CC, zC, FC) ? zC : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), CC)
     }
-    async function MU(UU) {
-      var pU, aU;
-      if (!hU(UU.preset)) return;
-      const EU = null !== (0, HU.o)(UU),
-        sU = EU ? await KU(UU.preset) : null,
-        DU = await (0, XU.e)(!0);
-      if ((null === DU || void 0 === DU ? void 0 : DU.preset) !== UU.preset) return;
-      if (!EU && (!0 !== (null === (pU = DU.validation) || void 0 === pU ? void 0 : pU.ok) || !VU(DU, UU))) return;
-      const vU = null !== sU && void 0 !== sU ? sU : DU,
-        AU = {
-          clientBuild: (0, dU.d)()
+    async function NC(CC) {
+      var FC, zC;
+      if (!GC(CC.preset)) return;
+      const IC = null !== (0, yC.o)(CC),
+        kC = IC ? await iC(CC.preset) : null,
+        vC = await (0, cC.e)(!0);
+      if ((null === vC || void 0 === vC ? void 0 : vC.preset) !== CC.preset) return;
+      if (!IC && (!0 !== (null === (FC = vC.validation) || void 0 === FC ? void 0 : FC.ok) || !tC(vC, CC))) return;
+      const pC = null !== kC && void 0 !== kC ? kC : vC,
+        nC = {
+          clientBuild: (0, gC.e)()
         };
-      await (0, cU.replaceShaderPack)(DU, {
-        ...vU,
+      await (0, wC.replaceShaderPack)(vC, {
+        ...pC,
         validation: {
-          ...null !== (aU = DU.validation) && void 0 !== aU ? aU : HU.b,
+          ...null !== (zC = vC.validation) && void 0 !== zC ? zC : yC.d,
           ok: !1,
-          failedInGame: AU
+          failedInGame: nC
         }
       }, null)
     }
-    async function KU(UU) {
+    async function iC(CC) {
       try {
-        return AU(await vU(UU), null, UU)
-      } catch (pU) {
-        return console.error(`Failed to load shader pack preset ${UU}`, pU), null
+        return nC(await pC(CC), null, CC)
+      } catch (FC) {
+        return console.error(`Failed to load shader pack preset ${CC}`, FC), null
       }
     }
 
-    function VU(UU, pU) {
-      const aU = Object.keys(UU.files);
-      return JSON.stringify(UU.manifest) === JSON.stringify(pU.manifest) && aU.length === Object.keys(pU.files).length && aU.every((aU => Object.hasOwn(pU.files, aU) && UU.files[aU] === pU.files[aU]))
+    function tC(CC, FC) {
+      const zC = Object.keys(CC.files);
+      return JSON.stringify(CC.manifest) === JSON.stringify(FC.manifest) && zC.length === Object.keys(FC.files).length && zC.every((zC => Object.hasOwn(FC.files, zC) && CC.files[zC] === FC.files[zC]))
     }
   },
-  11212: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => hU,
-      g: () => vU
+  11338: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => GC,
+      e: () => pC
     });
-    var EU = aU(8907),
-      cU = aU(8898),
-      XU = aU(6957);
-    const dU = 33554432,
-      HU = 1024,
-      sU = 65536;
-    async function hU(UU) {
-      const pU = (0, XU.p)(UU);
-      if (pU) {
-        if (pU.size > dU) throw new XU.e("shaderPack:loadZipTooBig", {
-          megabytes: String(dU / 1048576)
+    var IC = zC(8952),
+      wC = zC(8946),
+      cC = zC(6969);
+    const gC = 33554432,
+      yC = 1024,
+      kC = 65536;
+    async function GC(CC) {
+      const FC = (0, cC.u)(CC);
+      if (FC) {
+        if (FC.size > gC) throw new cC.b("shaderPack:loadZipTooBig", {
+          megabytes: String(gC / 1048576)
         });
-        return DU(new Uint8Array(await pU.arrayBuffer()))
+        return vC(new Uint8Array(await FC.arrayBuffer()))
       }
-      return AU(UU.map((UU => ({
-        path: (0, XU.l)(UU),
-        read: pU => MU(UU, pU)
+      return nC(CC.map((CC => ({
+        path: (0, cC.n)(CC),
+        read: FC => NC(CC, FC)
       }))))
     }
-    async function DU(UU) {
-      return AU((0, XU.h)(UU, HU).map((pU => ({
-        path: pU.path,
-        read: aU => (0, XU.n)(UU, pU, aU)
+    async function vC(CC) {
+      return nC((0, cC.j)(CC, yC).map((FC => ({
+        path: FC.path,
+        read: zC => (0, cC.r)(CC, FC, zC)
       }))))
     }
-    async function vU(UU) {
-      return AU(Object.keys(UU).map((pU => {
-        const aU = (new TextEncoder).encode(UU[pU]);
+    async function pC(CC) {
+      return nC(Object.keys(CC).map((FC => {
+        const zC = (new TextEncoder).encode(CC[FC]);
         return {
-          path: pU,
-          read: async UU => aU.byteLength > UU ? null : aU
+          path: FC,
+          read: async CC => zC.byteLength > CC ? null : zC
         }
       })))
     }
-    async function AU(UU) {
-      const pU = nU(UU.filter((UU => !(0, XU.g)(UU.path)))),
-        aU = pU.filter((UU => "pack.json" === UU.path.toLowerCase()));
-      if (0 === aU.length) throw new XU.e("shaderPack:loadNoManifest");
-      if (aU.length > 1) throw new XU.e("shaderPack:loadDuplicateManifest");
-      const cU = aU[0],
-        dU = await cU.read(sU);
-      if (null === dU) throw new XU.e("shaderPack:loadManifestTooBig", {
-        kilobytes: String(sU / 1024)
+    async function nC(CC) {
+      const FC = MC(CC.filter((CC => !(0, cC.f)(CC.path)))),
+        zC = FC.filter((CC => "pack.json" === CC.path.toLowerCase()));
+      if (0 === zC.length) throw new cC.b("shaderPack:loadNoManifest");
+      if (zC.length > 1) throw new cC.b("shaderPack:loadDuplicateManifest");
+      const wC = zC[0],
+        gC = await wC.read(kC);
+      if (null === gC) throw new cC.b("shaderPack:loadManifestTooBig", {
+        kilobytes: String(kC / 1024)
       });
-      const HU = VU(KU(dU, cU.path)),
-        hU = pU.filter((UU => UU.path.toLowerCase().endsWith(".wgsl"))).sort(((UU, pU) => (0, EU.l)(UU.path, pU.path)));
-      if (0 === hU.length) throw new XU.e("shaderPack:loadNoWgsl");
-      if (hU.length > EU.d) throw new XU.e("shaderPack:loadTooManyWgsl", {
-        count: String(EU.d)
+      const yC = tC(iC(gC, wC.path)),
+        GC = FC.filter((CC => CC.path.toLowerCase().endsWith(".wgsl"))).sort(((CC, FC) => (0, IC.n)(CC.path, FC.path)));
+      if (0 === GC.length) throw new cC.b("shaderPack:loadNoWgsl");
+      if (GC.length > IC.d) throw new cC.b("shaderPack:loadTooManyWgsl", {
+        count: String(IC.d)
       });
-      const DU = hU.find(((UU, pU) => pU > 0 && UU.path === hU[pU - 1].path));
-      if (DU) throw new XU.e("shaderPack:loadDuplicatePath", {
-        path: DU.path
+      const vC = GC.find(((CC, FC) => FC > 0 && CC.path === GC[FC - 1].path));
+      if (vC) throw new cC.b("shaderPack:loadDuplicatePath", {
+        path: vC.path
       });
-      const vU = [];
-      let AU = EU.e;
-      for (const sU of hU) {
-        const UU = await sU.read(AU);
-        if (null === UU) throw new XU.e("shaderPack:loadSourceTooBig", {
-          kilobytes: String(EU.e / 1024)
+      const pC = [];
+      let nC = IC.g;
+      for (const kC of GC) {
+        const CC = await kC.read(nC);
+        if (null === CC) throw new cC.b("shaderPack:loadSourceTooBig", {
+          kilobytes: String(IC.g / 1024)
         });
-        AU -= UU.byteLength, vU.push({
-          path: sU.path,
-          source: KU(UU, sU.path)
+        nC -= CC.byteLength, pC.push({
+          path: kC.path,
+          source: iC(CC, kC.path)
         })
       }
       return {
-        manifest: HU,
-        files: vU
+        manifest: yC,
+        files: pC
       }
     }
 
-    function nU(UU) {
-      const pU = UU.length > 0 ? UU[0].path.indexOf("/") : -1;
-      if (-1 === pU) return UU;
-      const aU = UU[0].path.slice(0, pU + 1);
-      return UU.every((UU => UU.path.startsWith(aU))) ? UU.map((UU => ({
-        ...UU,
-        path: UU.path.slice(aU.length)
-      }))) : UU
+    function MC(CC) {
+      const FC = CC.length > 0 ? CC[0].path.indexOf("/") : -1;
+      if (-1 === FC) return CC;
+      const zC = CC[0].path.slice(0, FC + 1);
+      return CC.every((CC => CC.path.startsWith(zC))) ? CC.map((CC => ({
+        ...CC,
+        path: CC.path.slice(zC.length)
+      }))) : CC
     }
-    async function MU(UU, pU) {
-      return UU.size > pU ? null : new Uint8Array(await UU.arrayBuffer())
+    async function NC(CC, FC) {
+      return CC.size > FC ? null : new Uint8Array(await CC.arrayBuffer())
     }
 
-    function KU(UU, pU) {
+    function iC(CC, FC) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(UU)
-      } catch (aU) {
-        throw new XU.e("shaderPack:loadNotUtf8", {
-          path: pU
+        }).decode(CC)
+      } catch (zC) {
+        throw new cC.b("shaderPack:loadNotUtf8", {
+          path: FC
         }, {
-          cause: aU
+          cause: zC
         })
       }
     }
 
-    function VU(UU) {
-      let pU;
+    function tC(CC) {
+      let FC;
       try {
-        pU = JSON.parse(UU)
-      } catch (hU) {
-        throw new XU.e("shaderPack:loadManifestNotJson", {
-          error: hU.message
+        FC = JSON.parse(CC)
+      } catch (GC) {
+        throw new cC.b("shaderPack:loadManifestNotJson", {
+          error: GC.message
         }, {
-          cause: hU
+          cause: GC
         })
       }
-      if ("object" !== typeof pU || null === pU || Array.isArray(pU)) throw new XU.e("shaderPack:loadManifestNotObject");
+      if ("object" !== typeof FC || null === FC || Array.isArray(FC)) throw new cC.b("shaderPack:loadManifestNotObject");
       const {
-        apiVersion: aU,
-        name: EU,
-        author: dU,
-        description: HU,
-        keepCircleShadows: sU
-      } = pU;
-      if (void 0 === aU) throw new XU.e("shaderPack:loadNoApiVersion", {
-        version: String(cU.c)
+        apiVersion: zC,
+        name: IC,
+        author: gC,
+        description: yC,
+        keepCircleShadows: kC
+      } = FC;
+      if (void 0 === zC) throw new cC.b("shaderPack:loadNoApiVersion", {
+        version: String(wC.d)
       });
-      if (!(0, cU.j)(aU)) throw new XU.e("shaderPack:loadWrongApiVersion", {
-        packVersion: JSON.stringify(aU),
-        version: String(cU.c)
+      if (!(0, wC.k)(zC)) throw new cC.b("shaderPack:loadWrongApiVersion", {
+        packVersion: JSON.stringify(zC),
+        version: String(wC.d)
       });
-      if ("string" !== typeof EU || "" === EU.trim()) throw new XU.e("shaderPack:loadNoName");
-      if (void 0 !== dU && null !== dU && "string" !== typeof dU) throw new XU.e("shaderPack:loadAuthorNotString");
-      if (void 0 !== HU && null !== HU && "string" !== typeof HU) throw new XU.e("shaderPack:loadDescriptionNotString");
-      if (void 0 !== sU && "boolean" !== typeof sU) throw new XU.e("shaderPack:loadKeepCircleShadowsNotBoolean");
+      if ("string" !== typeof IC || "" === IC.trim()) throw new cC.b("shaderPack:loadNoName");
+      if (void 0 !== gC && null !== gC && "string" !== typeof gC) throw new cC.b("shaderPack:loadAuthorNotString");
+      if (void 0 !== yC && null !== yC && "string" !== typeof yC) throw new cC.b("shaderPack:loadDescriptionNotString");
+      if (void 0 !== kC && "boolean" !== typeof kC) throw new cC.b("shaderPack:loadKeepCircleShadowsNotBoolean");
       return {
-        apiVersion: aU,
-        name: EU,
-        author: "string" === typeof dU ? dU : null,
-        description: "string" === typeof HU && "" !== HU.trim() ? HU : null,
-        keepCircleShadows: !0 === sU
+        apiVersion: zC,
+        name: IC,
+        author: "string" === typeof gC ? gC : null,
+        description: "string" === typeof yC && "" !== yC.trim() ? yC : null,
+        keepCircleShadows: !0 === kC
       }
     }
   },
-  11263: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      forgetOwnShaderPack: () => fU,
-      forgetShaderPackActiveHint: () => uU,
-      isOtherApiVersion: () => ZU,
-      isShaderPackActive: () => PU,
-      loadOwnShaderPack: () => TU,
-      pageShaderPackValidationVersion: () => xU,
-      reconcileStoredShaderPackHint: () => BU,
-      removeShaderPack: () => RU,
-      removeShaderPackIf: () => FU,
-      replaceShaderPack: () => WU,
-      restoreOwnShaderPack: () => rU,
-      saveShaderPack: () => bU,
-      shaderPackNeedsCheck: () => zU,
-      storedPackOutcome: () => IU,
-      storedShaderPackFiles: () => MU,
-      switchShaderPack: () => CU,
-      toStoredShaderPack: () => nU
+  11392: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      forgetOwnShaderPack: () => PC,
+      forgetShaderPackActiveHint: () => DC,
+      isOtherApiVersion: () => xC,
+      isShaderPackActive: () => OC,
+      loadOwnShaderPack: () => SC,
+      pageShaderPackValidationVersion: () => ZC,
+      reconcileStoredShaderPackHint: () => QC,
+      removeShaderPack: () => HC,
+      removeShaderPackIf: () => RC,
+      replaceShaderPack: () => WC,
+      restoreOwnShaderPack: () => UC,
+      saveShaderPack: () => JC,
+      shaderPackNeedsCheck: () => EC,
+      storedPackOutcome: () => bC,
+      storedShaderPackFiles: () => NC,
+      switchShaderPack: () => fC,
+      toStoredShaderPack: () => MC
     });
-    var EU = aU(8907),
-      cU = aU(8898),
-      XU = aU(43),
-      dU = aU(6620),
-      HU = aU(1135),
-      sU = aU(6586),
-      hU = aU(11270),
-      DU = aU(11237);
-    const vU = "shaderPackOwn";
-    let AU = null;
+    var IC = zC(8952),
+      wC = zC(8946),
+      cC = zC(53),
+      gC = zC(6623),
+      yC = zC(1173),
+      kC = zC(6584),
+      GC = zC(11401),
+      vC = zC(11363);
+    const pC = "shaderPackOwn";
+    let nC = null;
 
-    function nU(UU, pU, aU) {
+    function MC(CC, FC, zC) {
       return {
-        manifest: UU.manifest,
-        files: (0, EU.x)(UU.files),
-        validation: pU,
-        ...aU && {
-          listing: aU
+        manifest: CC.manifest,
+        files: (0, IC.w)(CC.files),
+        validation: FC,
+        ...zC && {
+          listing: zC
         }
       }
     }
 
-    function MU(UU) {
-      return Object.keys(UU.files).map((pU => ({
-        path: pU,
-        source: UU.files[pU]
+    function NC(CC) {
+      return Object.keys(CC.files).map((FC => ({
+        path: FC,
+        source: CC.files[FC]
       })))
     }
-    let KU = Promise.resolve();
+    let iC = Promise.resolve();
 
-    function VU(UU) {
-      const pU = KU.then(UU);
-      return KU = pU.catch((() => {})), pU
+    function tC(CC) {
+      const FC = iC.then(CC);
+      return iC = FC.catch((() => {})), FC
     }
 
-    function bU(UU, pU) {
-      return VU((async () => {
-        const aU = await qU(UU, pU);
-        return aU && void 0 === UU.preset && await XU.f.removeItem(vU), aU
+    function JC(CC, FC) {
+      return tC((async () => {
+        const zC = await VC(CC, FC);
+        return zC && void 0 === CC.preset && await cC.h.removeItem(pC), zC
       }))
     }
 
-    function CU(UU, pU) {
-      return VU((async () => {
-        const aU = await (0, hU.e)(!0);
-        return !(null !== aU && void 0 === aU.preset && !await XU.f.setItem(vU, aU)) && (null === UU ? (await lU(), !0) : qU(UU, pU))
+    function fC(CC, FC) {
+      return tC((async () => {
+        const zC = await (0, GC.e)(!0);
+        return !(null !== zC && void 0 === zC.preset && !await cC.h.setItem(pC, zC)) && (null === CC ? (await aC(), !0) : VC(CC, FC))
       }))
     }
 
-    function rU(UU) {
-      return VU((async () => {
-        var pU;
-        const aU = null !== (pU = await XU.f.getItem(vU)) && void 0 !== pU ? pU : null;
-        return null !== aU && await qU(aU, UU) ? (await XU.f.removeItem(vU), aU) : null
+    function UC(CC) {
+      return tC((async () => {
+        var FC;
+        const zC = null !== (FC = await cC.h.getItem(pC)) && void 0 !== FC ? FC : null;
+        return null !== zC && await VC(zC, CC) ? (await cC.h.removeItem(pC), zC) : null
       }))
     }
-    async function TU() {
-      var UU;
-      return null !== (UU = await XU.f.getItem(vU)) && void 0 !== UU ? UU : null
+    async function SC() {
+      var CC;
+      return null !== (CC = await cC.h.getItem(pC)) && void 0 !== CC ? CC : null
     }
 
-    function fU() {
-      return VU((async () => {
-        await XU.f.removeItem(vU)
-      }))
-    }
-
-    function WU(UU, pU, aU) {
-      return VU((async () => JSON.stringify(await (0, hU.e)()) === JSON.stringify(UU) && (null === pU ? (await lU(), !0) : qU(pU, aU))))
-    }
-    async function qU(UU, pU) {
-      const aU = await XU.f.setItem(hU.c, UU);
-      return aU && YU(UU, pU), aU
-    }
-    async function lU() {
-      await XU.f.removeItem(hU.c), (0, HU.f)(null)
-    }
-
-    function RU() {
-      return VU(lU)
-    }
-
-    function FU(UU) {
-      return VU((async () => {
-        const pU = await (0, hU.e)(!0);
-        return !(null === pU || !UU(pU)) && (await lU(), !0)
+    function PC() {
+      return tC((async () => {
+        await cC.h.removeItem(pC)
       }))
     }
 
-    function PU(UU, pU) {
-      return "active" === IU(UU, pU).kind
+    function WC(CC, FC, zC) {
+      return tC((async () => JSON.stringify(await (0, GC.e)()) === JSON.stringify(CC) && (null === FC ? (await aC(), !0) : VC(FC, zC))))
+    }
+    async function VC(CC, FC) {
+      const zC = await cC.h.setItem(GC.c, CC);
+      return zC && uC(CC, FC), zC
+    }
+    async function aC() {
+      await cC.h.removeItem(GC.c), (0, yC.i)(null)
     }
 
-    function IU(UU, pU) {
-      var aU;
-      if (null === UU) return {
+    function HC() {
+      return tC(aC)
+    }
+
+    function RC(CC) {
+      return tC((async () => {
+        const FC = await (0, GC.e)(!0);
+        return !(null === FC || !CC(FC)) && (await aC(), !0)
+      }))
+    }
+
+    function OC(CC, FC) {
+      return "active" === bC(CC, FC).kind
+    }
+
+    function bC(CC, FC) {
+      var zC;
+      if (null === CC) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, dU.k)(UU)) return {
+      if ((0, gC.k)(CC)) return {
         kind: "active"
       };
-      if (ZU(UU)) return {
+      if (xC(CC)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (aU = UU.validation) || void 0 === aU ? void 0 : aU.ok) && (UU.validation.failedInGame || !UU.validation.fromRecheck)) return {
+      if (!1 === (null === (zC = CC.validation) || void 0 === zC ? void 0 : zC.ok) && (CC.validation.failedInGame || !CC.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === pU) return {
+      if (null === FC) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const EU = zU(UU, pU);
-      return !EU && UU.validation.ok ? {
+      const IC = EC(CC, FC);
+      return !IC && CC.validation.ok ? {
         kind: "active"
-      } : void 0 !== UU.preset ? {
+      } : void 0 !== CC.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: EU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: IC ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function ZU(UU) {
-      return !(0, cU.j)(UU.manifest.apiVersion)
+    function xC(CC) {
+      return !(0, wC.k)(CC.manifest.apiVersion)
     }
 
-    function xU(UU) {
-      return AU ??= UU.vx((0, DU.shaderPackTextures)()), AU
+    function ZC(CC) {
+      return nC ??= CC.JQ((0, vC.shaderPackTextures)()), nC
     }
 
-    function zU(UU, pU) {
-      var aU;
-      return (null === (aU = UU.validation) || void 0 === aU ? void 0 : aU.headerVersion) !== xU(pU)
+    function EC(CC, FC) {
+      var zC;
+      return (null === (zC = CC.validation) || void 0 === zC ? void 0 : zC.headerVersion) !== ZC(FC)
     }
 
-    function BU(UU) {
-      return VU((async () => {
-        const pU = await (0, hU.e)(!0);
-        (null !== UU || null !== pU && null !== (0, dU.o)(pU)) && YU(pU, UU)
+    function QC(CC) {
+      return tC((async () => {
+        const FC = await (0, GC.e)(!0);
+        (null !== CC || null !== FC && null !== (0, gC.o)(FC)) && uC(FC, CC)
       }))
     }
 
-    function uU() {
-      return VU((async () => {
-        (0, HU.f)(null)
+    function DC() {
+      return tC((async () => {
+        (0, yC.i)(null)
       }))
     }
 
-    function YU(UU, pU) {
-      null !== UU && PU(UU, pU) && !(0, sU.shaderPackPresetTestStopsForcing)(UU) ? (0, HU.f)(null !== (0, dU.o)(UU) ? "builtIn" : "active") : (0, HU.f)(null)
+    function uC(CC, FC) {
+      null !== CC && OC(CC, FC) && !(0, kC.shaderPackPresetTestStopsForcing)(CC) ? (0, yC.i)(null !== (0, gC.o)(CC) ? "builtIn" : "active") : (0, yC.i)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

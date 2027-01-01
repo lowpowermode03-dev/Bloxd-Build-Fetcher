@@ -1,94 +1,94 @@
 export const id = 158;
 export const ids = [158, 718];
 export const modules = {
-  8855: (UU, pU, aU) => {
-    var EU = aU(8862);
+  8909: (CC, FC, zC) => {
+    var IC = zC(8913);
 
-    function cU() {}
+    function wC() {}
 
-    function XU() {}
-    XU.resetWarningCache = cU, UU.exports = function() {
-      function UU(UU, pU, aU, cU, XU, dU) {
-        if (dU !== EU) {
-          var HU = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw HU.name = "Invariant Violation", HU
+    function cC() {}
+    cC.resetWarningCache = wC, CC.exports = function() {
+      function CC(CC, FC, zC, wC, cC, gC) {
+        if (gC !== IC) {
+          var yC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw yC.name = "Invariant Violation", yC
         }
       }
 
-      function pU() {
-        return UU
+      function FC() {
+        return CC
       }
-      UU.isRequired = UU;
-      var aU = {
-        array: UU,
-        bigint: UU,
-        bool: UU,
-        func: UU,
-        number: UU,
-        object: UU,
-        string: UU,
-        symbol: UU,
-        any: UU,
-        arrayOf: pU,
-        element: UU,
-        elementType: UU,
-        instanceOf: pU,
-        node: UU,
-        objectOf: pU,
-        oneOf: pU,
-        oneOfType: pU,
-        shape: pU,
-        exact: pU,
-        checkPropTypes: XU,
-        resetWarningCache: cU
+      CC.isRequired = CC;
+      var zC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: FC,
+        element: CC,
+        elementType: CC,
+        instanceOf: FC,
+        node: CC,
+        objectOf: FC,
+        oneOf: FC,
+        oneOfType: FC,
+        shape: FC,
+        exact: FC,
+        checkPropTypes: cC,
+        resetWarningCache: wC
       };
-      return aU.PropTypes = aU, aU
+      return zC.PropTypes = zC, zC
     }
   },
-  8846: (UU, pU, aU) => {
-    UU.exports = aU(8855)()
+  8902: (CC, FC, zC) => {
+    CC.exports = zC(8909)()
   },
-  8862: UU => {
-    UU.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8913: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  11183: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => nU
+  11308: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => MC
     });
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(8060),
-      dU = aU(2071),
-      HU = aU(2018),
-      sU = aU(1609),
-      hU = aU(11191),
-      DU = aU(8115),
-      vU = aU(11149),
-      AU = aU(1455);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(8065),
+      gC = zC(2068),
+      yC = zC(1992),
+      kC = zC(1598),
+      GC = zC(11314),
+      vC = zC(8124),
+      pC = zC(11277),
+      nC = zC(1449);
 
-    function nU() {
+    function MC() {
       const {
-        t: UU
-      } = (0, sU.J)(), pU = (0, dU.useNavigatePreserveSearch)(), {
-        label: aU,
-        goBack: EU
-      } = (0, DU.i)();
-      return (0, AU.jsxs)("div", {
-        className: cU()("ShaderPackPublishPage AnimFadeIn", (0, XU.k)()),
-        children: [(0, AU.jsx)("div", {
+        t: CC
+      } = (0, kC.D)(), FC = (0, gC.useNavigatePreserveSearch)(), {
+        label: zC,
+        goBack: IC
+      } = (0, vC.i)();
+      return (0, nC.jsxs)("div", {
+        className: wC()("ShaderPackPublishPage AnimFadeIn", (0, cC.l)()),
+        children: [(0, nC.jsx)("div", {
           className: "ShaderPackPublishBack",
-          children: (0, AU.jsx)(HU.b, {
+          children: (0, nC.jsx)(yC.d, {
             padBack: !0,
-            onClick: EU,
-            children: aU
+            onClick: IC,
+            children: zC
           })
-        }), (0, AU.jsx)("h1", {
+        }), (0, nC.jsx)("h1", {
           className: "ShaderPackPublishTitle",
-          children: UU("shaderPackListing:publishTitle")
-        }), (0, AU.jsx)(hU.ShaderPackPublishForm, {
+          children: CC("shaderPackListing:publishTitle")
+        }), (0, nC.jsx)(GC.ShaderPackPublishForm, {
           existing: null,
-          onPublished: UU => {
-            pU((0, vU.T)(UU.packId), {
+          onPublished: CC => {
+            FC((0, pC.L)(CC.packId), {
               replace: !0
             })
           }
@@ -96,47 +96,47 @@ export const modules = {
       })
     }
   },
-  11149: (UU, pU, aU) => {
-    aU.d(pU, {
-      $: () => VU,
-      A: () => MU,
-      B: () => lU,
-      E: () => FU,
-      F: () => AU,
-      I: () => YU,
-      L: () => BU,
-      P: () => uU,
-      T: () => hU,
-      V: () => HU,
-      W: () => xU,
-      Z: () => zU,
-      cb: () => RU,
-      e: () => sU,
-      i: () => KU,
-      l: () => WU,
-      o: () => nU,
-      r: () => PU,
-      t: () => DU,
-      x: () => IU,
-      y: () => NU,
-      z: () => vU
+  11277: (CC, FC, zC) => {
+    zC.d(FC, {
+      C: () => uC,
+      E: () => QC,
+      H: () => DC,
+      L: () => GC,
+      M: () => yC,
+      O: () => ZC,
+      S: () => EC,
+      T: () => tC,
+      X: () => HC,
+      c: () => kC,
+      d: () => iC,
+      e: () => WC,
+      f: () => MC,
+      i: () => OC,
+      j: () => vC,
+      l: () => bC,
+      p: () => qC,
+      q: () => pC,
+      s: () => NC,
+      v: () => aC,
+      w: () => RC,
+      z: () => nC
     });
-    var EU = aU(11153),
-      cU = aU(434),
-      XU = aU(7848),
-      dU = aU(8115);
-    const HU = `${dU.e}/publish`,
-      sU = "/docs/shaders";
+    var IC = zC(11280),
+      wC = zC(453),
+      cC = zC(7874),
+      gC = zC(8124);
+    const yC = `${gC.h}/publish`,
+      kC = "/docs/shaders";
 
-    function hU(UU) {
-      return `${dU.e}/${encodeURIComponent(UU)}`
+    function GC(CC) {
+      return `${gC.h}/${encodeURIComponent(CC)}`
     }
 
-    function DU(UU) {
-      return UU.playerHasRank("developer") || UU.playerHasRank("admin")
+    function vC(CC) {
+      return CC.playerHasRank("developer") || CC.playerHasRank("admin")
     }
-    const vU = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      AU = {
+    const pC = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      nC = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -145,89 +145,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function nU(UU, pU) {
-      return UU.withFeatures.includes(pU) ? "with" : UU.withoutFeatures.includes(pU) ? "without" : null
+    function MC(CC, FC) {
+      return CC.withFeatures.includes(FC) ? "with" : CC.withoutFeatures.includes(FC) ? "without" : null
     }
 
-    function MU(UU) {
-      return null === UU ? "with" : "with" === UU ? "without" : null
+    function NC(CC) {
+      return null === CC ? "with" : "with" === CC ? "without" : null
     }
 
-    function KU(UU) {
-      return "with" === UU ? "only" : null === UU ? "include" : void 0
+    function iC(CC) {
+      return "with" === CC ? "only" : null === CC ? "include" : void 0
     }
 
-    function VU(UU, pU) {
-      const aU = nU(UU, pU),
-        EU = UU => UU.filter((UU => UU !== pU));
+    function tC(CC, FC) {
+      const zC = MC(CC, FC),
+        IC = CC => CC.filter((CC => CC !== FC));
       return {
-        withFeatures: null === aU ? [...UU.withFeatures, pU] : EU(UU.withFeatures),
-        withoutFeatures: "with" === aU ? [...UU.withoutFeatures, pU] : EU(UU.withoutFeatures)
+        withFeatures: null === zC ? [...CC.withFeatures, FC] : IC(CC.withFeatures),
+        withoutFeatures: "with" === zC ? [...CC.withoutFeatures, FC] : IC(CC.withoutFeatures)
       }
     }
-    const bU = "section",
-      CU = "sort",
-      rU = "filters",
-      TU = "q",
-      fU = "banned",
-      WU = "popular",
-      qU = "strict";
+    const JC = "section",
+      fC = "sort",
+      UC = "filters",
+      SC = "q",
+      PC = "banned",
+      WC = "popular",
+      VC = "strict";
 
-    function lU(UU) {
-      var pU, aU, cU;
-      const dU = UU.get(bU),
-        HU = (null !== (pU = UU.get(rU)) && void 0 !== pU ? pU : qU).split(","),
-        sU = UU.get(fU);
+    function aC(CC) {
+      var FC, zC, wC;
+      const gC = CC.get(JC),
+        yC = (null !== (FC = CC.get(UC)) && void 0 !== FC ? FC : VC).split(","),
+        kC = CC.get(PC);
       return {
-        section: "favourites" === dU || "mine" === dU ? dU : "explore",
-        sort: null !== (aU = EU.E.find((pU => pU === UU.get(CU)))) && void 0 !== aU ? aU : WU,
-        withFeatures: vU.filter((UU => HU.includes(UU) && !HU.includes(`-${UU}`))),
-        withoutFeatures: vU.filter((UU => HU.includes(`-${UU}`))),
-        searchQuery: (null === (cU = UU.get(TU)) || void 0 === cU ? void 0 : cU.slice(0, EU.P)) || null,
-        pageNumber: (0, XU.f)(UU.get(XU.e)),
-        banned: "only" === sU ? "with" : "include" === sU ? null : "without"
+        section: "favourites" === gC || "mine" === gC ? gC : "explore",
+        sort: null !== (zC = IC.B.find((FC => FC === CC.get(fC)))) && void 0 !== zC ? zC : WC,
+        withFeatures: pC.filter((CC => yC.includes(CC) && !yC.includes(`-${CC}`))),
+        withoutFeatures: pC.filter((CC => yC.includes(`-${CC}`))),
+        searchQuery: (null === (wC = CC.get(SC)) || void 0 === wC ? void 0 : wC.slice(0, IC.O)) || null,
+        pageNumber: (0, cC.c)(CC.get(cC.b)),
+        banned: "only" === kC ? "with" : "include" === kC ? null : "without"
       }
     }
 
-    function RU(UU, pU) {
-      var aU;
-      const EU = ZU(pU);
-      (0, XU.h)(UU, bU, "explore" === pU.section ? null : pU.section), (0, XU.h)(UU, CU, pU.sort === WU ? null : pU.sort), (0, XU.h)(UU, rU, EU === qU ? null : EU), (0, XU.h)(UU, TU, pU.searchQuery), (0, XU.h)(UU, fU, null !== (aU = KU(pU.banned)) && void 0 !== aU ? aU : null), (0, XU.i)(UU, pU.pageNumber)
+    function HC(CC, FC) {
+      var zC;
+      const IC = xC(FC);
+      (0, cC.f)(CC, JC, "explore" === FC.section ? null : FC.section), (0, cC.f)(CC, fC, FC.sort === WC ? null : FC.sort), (0, cC.f)(CC, UC, IC === VC ? null : IC), (0, cC.f)(CC, SC, FC.searchQuery), (0, cC.f)(CC, PC, null !== (zC = iC(FC.banned)) && void 0 !== zC ? zC : null), (0, cC.i)(CC, FC.pageNumber)
     }
 
-    function FU(UU) {
-      const pU = new URLSearchParams;
-      return RU(pU, {
+    function RC(CC) {
+      const FC = new URLSearchParams;
+      return HC(FC, {
         section: "explore",
-        sort: WU,
-        withFeatures: "strict" === UU ? [UU] : [UU, "strict"],
+        sort: WC,
+        withFeatures: "strict" === CC ? [CC] : [CC, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${dU.e}?${pU.toString()}`
+      }), `${gC.h}?${FC.toString()}`
     }
 
-    function PU(UU) {
-      return ZU(UU) === qU
+    function OC(CC) {
+      return xC(CC) === VC
     }
 
-    function IU(UU) {
-      return null !== UU.searchQuery || "with" === UU.banned || ZU(UU) !== qU
+    function bC(CC) {
+      return null !== CC.searchQuery || "with" === CC.banned || xC(CC) !== VC
     }
 
-    function ZU(UU) {
-      return vU.flatMap((pU => {
-        const aU = nU(UU, pU);
-        return "with" === aU ? [pU] : "without" === aU ? [`-${pU}`] : []
+    function xC(CC) {
+      return pC.flatMap((FC => {
+        const zC = MC(CC, FC);
+        return "with" === zC ? [FC] : "without" === zC ? [`-${FC}`] : []
       })).join(",")
     }
-    const xU = {
+    const ZC = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      zU = {
+      EC = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -235,93 +235,93 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function BU(UU) {
-      return Math.round(100 * Math.max(0, 1 - 1 / UU))
+    function QC(CC) {
+      return Math.round(100 * Math.max(0, 1 - 1 / CC))
     }
 
-    function uU(UU, pU, aU, cU) {
-      const XU = [];
-      UU.isBanned && XU.push({
+    function DC(CC, FC, zC, wC) {
+      const cC = [];
+      CC.isBanned && cC.push({
         tone: "warning",
-        text: cU("shaderPackListing:ownerBanned"),
+        text: wC("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: dU
-      } = UU;
-      if (null === UU.brokenError || dU && !dU.error || XU.push({
+        pending: gC
+      } = CC;
+      if (null === CC.brokenError || gC && !gC.error || cC.push({
           tone: "warning",
-          text: cU("shaderPackListing:ownerBroken"),
-          detail: UU.brokenError
-        }), null !== dU && void 0 !== dU && dU.error) XU.push({
+          text: wC("shaderPackListing:ownerBroken"),
+          detail: CC.brokenError
+        }), null !== gC && void 0 !== gC && gC.error) cC.push({
         tone: "warning",
-        text: cU(pU ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, EU.p)(dU.error) ? null : dU.error
+        text: wC(FC ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, IC.n)(gC.error) ? null : gC.error
       });
-      else if (dU) {
-        const UU = null === dU.renderNotBefore ? 0 : dU.renderNotBefore - aU,
-          EU = String(Math.ceil(UU / 6e4)),
-          HU = cU(pU ? UU > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : UU > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: EU
+      else if (gC) {
+        const CC = null === gC.renderNotBefore ? 0 : gC.renderNotBefore - zC,
+          IC = String(Math.ceil(CC / 6e4)),
+          yC = wC(FC ? CC > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : CC > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: IC
           });
-        XU.push({
+        cC.push({
           tone: "info",
-          text: HU,
+          text: yC,
           detail: null
         })
       }
-      return UU.listed || XU.push({
+      return CC.listed || cC.push({
         tone: "info",
-        text: cU("shaderPackListing:ownerUnlisted"),
+        text: wC("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), XU
+      }), cC
     }
 
-    function YU(UU) {
-      return Math.max(1, Math.round(UU / 1024))
+    function uC(CC) {
+      return Math.max(1, Math.round(CC / 1024))
     }
 
-    function NU(UU, pU, aU) {
-      return UU instanceof cU.c && UU.errorMessageForUser ? UU.errorMessageForUser : pU(aU)
+    function qC(CC, FC, zC) {
+      return CC instanceof wC.b && CC.errorMessageForUser ? CC.errorMessageForUser : FC(zC)
     }
   },
-  11270: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => cU,
-      e: () => XU
+  11401: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => wC,
+      e: () => cC
     });
-    var EU = aU(43);
-    const cU = "shaderPack";
-    async function XU() {
-      var UU;
-      let pU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (UU = await EU.f.getItem(cU, pU)) && void 0 !== UU ? UU : null
+    var IC = zC(53);
+    const wC = "shaderPack";
+    async function cC() {
+      var CC;
+      let FC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (CC = await IC.h.getItem(wC, FC)) && void 0 !== CC ? CC : null
     }
   },
-  11153: (UU, pU, aU) => {
-    aU.d(pU, {
-      A: () => cU,
-      C: () => lU,
-      E: () => XU,
-      H: () => HU,
-      J: () => dU,
-      K: () => EU,
-      O: () => AU,
-      P: () => DU,
-      Q: () => fU,
-      U: () => vU,
-      W: () => hU,
-      e: () => KU,
-      h: () => bU,
-      l: () => VU,
-      n: () => nU,
-      p: () => TU,
-      t: () => MU,
-      u: () => RU,
-      y: () => sU
+  11280: (CC, FC, zC) => {
+    zC.d(FC, {
+      A: () => aC,
+      B: () => cC,
+      C: () => yC,
+      F: () => gC,
+      I: () => IC,
+      M: () => nC,
+      O: () => vC,
+      Q: () => PC,
+      S: () => pC,
+      T: () => GC,
+      d: () => iC,
+      g: () => JC,
+      h: () => tC,
+      j: () => MC,
+      n: () => SC,
+      p: () => NC,
+      s: () => HC,
+      w: () => kC,
+      y: () => wC
     });
-    const EU = ["forest", "desert", "water", "night", "cave"];
-    const cU = {
+    const IC = ["forest", "desert", "water", "night", "cave"];
+    const wC = {
         full: {
           width: 3840,
           height: 2160
@@ -335,67 +335,67 @@ export const modules = {
           height: 360
         }
       },
-      XU = ["popular", "updated", "newest"],
-      dU = 3,
-      HU = 32,
-      sU = 300;
+      cC = ["popular", "updated", "newest"],
+      gC = 3,
+      yC = 32,
+      kC = 300;
 
-    function hU(UU, pU) {
-      return UU.slice(0, pU).replace(/[\uD800-\uDBFF]$/, "")
+    function GC(CC, FC) {
+      return CC.slice(0, FC).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const DU = 64,
-      vU = 512,
-      AU = 18e5;
+    const vC = 64,
+      pC = 512,
+      nC = 18e5;
 
-    function nU(UU) {
-      const pU = UU,
-        aU = null === pU || void 0 === pU ? void 0 : pU.files;
-      return "number" === typeof(null === pU || void 0 === pU ? void 0 : pU.apiVersion) && "string" === typeof pU.name && (null === pU.author || "string" === typeof pU.author) && (void 0 === pU.keepCircleShadows || "boolean" === typeof pU.keepCircleShadows) && "object" === typeof aU && null !== aU && Object.values(aU).every((UU => "string" === typeof UU))
+    function MC(CC) {
+      const FC = CC,
+        zC = null === FC || void 0 === FC ? void 0 : FC.files;
+      return "number" === typeof(null === FC || void 0 === FC ? void 0 : FC.apiVersion) && "string" === typeof FC.name && (null === FC.author || "string" === typeof FC.author) && (void 0 === FC.keepCircleShadows || "boolean" === typeof FC.keepCircleShadows) && "object" === typeof zC && null !== zC && Object.values(zC).every((CC => "string" === typeof CC))
     }
 
-    function MU(UU, pU) {
+    function NC(CC, FC) {
       return {
-        apiVersion: pU.apiVersion,
-        name: UU.name,
-        author: UU.ownerName,
-        description: UU.description || null,
-        keepCircleShadows: !0 === pU.keepCircleShadows
+        apiVersion: FC.apiVersion,
+        name: CC.name,
+        author: CC.ownerName,
+        description: CC.description || null,
+        keepCircleShadows: !0 === FC.keepCircleShadows
       }
     }
-    const KU = "Bloxdhub",
-      VU = "https://bloxdhub.com/shaders";
+    const iC = "Bloxdhub",
+      tC = "https://bloxdhub.com/shaders";
 
-    function bU(UU) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    function JC(CC) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(CC)}`
     }
-    const CU = "Screenshot generation failed.",
-      rU = "Its screenshots couldn't be generated:";
+    const fC = "Screenshot generation failed.",
+      UC = "Its screenshots couldn't be generated:";
 
-    function TU(UU) {
-      var pU;
-      return UU === CU || null !== (pU = null === UU || void 0 === UU ? void 0 : UU.startsWith(rU)) && void 0 !== pU && pU
-    }
-
-    function fU(UU, pU) {
-      return `shaderPacks/${UU}/${pU}.json`
+    function SC(CC) {
+      var FC;
+      return CC === fC || null !== (FC = null === CC || void 0 === CC ? void 0 : CC.startsWith(UC)) && void 0 !== FC && FC
     }
 
-    function WU(UU, pU, aU, EU) {
-      return `shaderPacks/${UU}/${pU}/${aU}-${EU}.webp`
+    function PC(CC, FC) {
+      return `shaderPacks/${CC}/${FC}.json`
     }
 
-    function qU(UU, pU, aU) {
-      return `shaderPacks/baseline/${UU}/${pU}-${aU}.webp`
+    function WC(CC, FC, zC, IC) {
+      return `shaderPacks/${CC}/${FC}/${zC}-${IC}.webp`
     }
 
-    function lU(UU, pU, aU, EU) {
-      return null === pU.renderId ? RU(UU, pU.baselineVersion, aU, EU) : `${UU}/${WU(pU.packId,pU.renderId,aU,EU)}`
+    function VC(CC, FC, zC) {
+      return `shaderPacks/baseline/${CC}/${FC}-${zC}.webp`
     }
 
-    function RU(UU, pU, aU, EU) {
-      return `${UU}/${qU(pU,aU,EU)}`
+    function aC(CC, FC, zC, IC) {
+      return null === FC.renderId ? HC(CC, FC.baselineVersion, zC, IC) : `${CC}/${WC(FC.packId,FC.renderId,zC,IC)}`
+    }
+
+    function HC(CC, FC, zC, IC) {
+      return `${CC}/${VC(FC,zC,IC)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

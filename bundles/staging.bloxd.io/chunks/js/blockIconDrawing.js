@@ -1,34 +1,34 @@
 export const id = 1;
 export const ids = [1];
 export const modules = {
-  45477: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      drawBlockIcon: () => FU,
-      drawBlockIconUrl: () => PU,
-      getDrawnBlockIcon: () => RU,
-      resetBlockIconDrawingForTests: () => WU
+  45243: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      drawBlockIcon: () => RC,
+      drawBlockIconUrl: () => OC,
+      getDrawnBlockIcon: () => HC,
+      resetBlockIconDrawingForTests: () => WC
     });
-    var EU = aU(45483);
-    const cU = {
+    var IC = zC(45251);
+    const wC = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      XU = {
+      cC = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      dU = {
+      gC = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       },
-      HU = {
+      yC = {
         boxes: [
           [0, 0, 7 / 16, 1, 1, 9 / 16]
         ],
@@ -37,388 +37,388 @@ export const modules = {
           corner: 1 / 8
         }
       },
-      sU = {
-        ...HU,
+      kC = {
+        ...yC,
         frameEdges: {
           corner: 0
         }
       },
-      hU = 1 / 32;
+      GC = 1 / 32;
 
-    function DU(UU) {
-      switch (UU) {
+    function vC(CC) {
+      switch (CC) {
         case "CubeBlock":
-          return cU;
+          return wC;
         case "SlabBlock":
-          return XU;
+          return cC;
         case "StairsBlock":
-          return dU;
+          return gC;
         case "PaneBlock":
-          return HU;
+          return yC;
         case "PatternedPaneBlock":
-          return sU
+          return kC
       }
     }
 
-    function vU(UU, pU, aU, cU) {
-      var XU, dU;
-      const HU = (0, EU.j)(aU, cU),
-        sU = HU * EU.e.across,
-        DU = HU * EU.e.down,
-        vU = HU * EU.e.up,
-        AU = Math.max(...pU.boxes.map((UU => UU[4]))),
-        nU = aU / 2,
-        KU = DU + (aU - DU - DU - AU * vU) / 2,
-        VU = (UU, pU, aU) => ({
-          x: nU + (UU - aU) * sU,
-          y: KU - DU + (UU + aU) * DU + (AU - pU) * vU
+    function pC(CC, FC, zC, wC) {
+      var cC, gC;
+      const yC = (0, IC.g)(zC, wC),
+        kC = yC * IC.c.across,
+        vC = yC * IC.c.down,
+        pC = yC * IC.c.up,
+        nC = Math.max(...FC.boxes.map((CC => CC[4]))),
+        MC = zC / 2,
+        iC = vC + (zC - vC - vC - nC * pC) / 2,
+        tC = (CC, FC, zC) => ({
+          x: MC + (CC - zC) * kC,
+          y: iC - vC + (CC + zC) * vC + (nC - FC) * pC
         }),
-        bU = function(UU, aU, EU, cU, XU, dU) {
-          let HU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
+        JC = function(CC, zC, IC, wC, cC, gC) {
+          let yC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : {
             u: 0,
             v: 0
           };
           return {
-            origin: UU,
+            origin: CC,
             across: {
-              x: aU.x - UU.x,
-              y: aU.y - UU.y
+              x: zC.x - CC.x,
+              y: zC.y - CC.y
             },
             down: {
-              x: EU.x - UU.x,
-              y: EU.y - UU.y
+              x: IC.x - CC.x,
+              y: IC.y - CC.y
             },
-            texture: cU,
-            rect: pU.cropFaces ? XU : [0, 0, 1, 1],
-            shade: dU,
-            corners: HU
+            texture: wC,
+            rect: FC.cropFaces ? cC : [0, 0, 1, 1],
+            shade: gC,
+            corners: yC
           }
         },
-        CU = new Uint8ClampedArray(aU * aU * 4),
-        rU = new Uint8Array(aU * aU),
-        TU = EU.g,
-        fU = null !== (XU = null === (dU = pU.frameEdges) || void 0 === dU ? void 0 : dU.corner) && void 0 !== XU ? XU : 0;
-      for (const [EU, WU, qU, lU, RU, FU] of pU.boxes) {
-        const cU = bU(VU(lU, RU, FU), VU(lU, RU, qU), VU(lU, WU, FU), UU.right, pU.frameEdges ? [0, 1 - RU, hU, 1 - WU] : [1 - FU, 1 - RU, 1 - qU, 1 - WU], TU.right, {
+        fC = new Uint8ClampedArray(zC * zC * 4),
+        UC = new Uint8Array(zC * zC),
+        SC = IC.f,
+        PC = null !== (cC = null === (gC = FC.frameEdges) || void 0 === gC ? void 0 : gC.corner) && void 0 !== cC ? cC : 0;
+      for (const [IC, WC, VC, aC, HC, RC] of FC.boxes) {
+        const wC = JC(tC(aC, HC, RC), tC(aC, HC, VC), tC(aC, WC, RC), CC.right, FC.frameEdges ? [0, 1 - HC, GC, 1 - WC] : [1 - RC, 1 - HC, 1 - VC, 1 - WC], SC.right, {
             u: 0,
-            v: fU
+            v: PC
           }),
-          XU = bU(VU(EU, RU, FU), VU(lU, RU, FU), VU(EU, WU, FU), UU.left, [EU, 1 - RU, lU, 1 - WU], TU.left),
-          dU = bU(VU(EU, RU, qU), VU(lU, RU, qU), VU(EU, RU, FU), UU.top, pU.frameEdges ? [EU, 1 - hU, lU, 1] : [EU, qU, lU, FU], TU.top, {
-            u: fU,
+          cC = JC(tC(IC, HC, RC), tC(aC, HC, RC), tC(IC, WC, RC), CC.left, [IC, 1 - HC, aC, 1 - WC], SC.left),
+          gC = JC(tC(IC, HC, VC), tC(aC, HC, VC), tC(IC, HC, RC), CC.top, FC.frameEdges ? [IC, 1 - GC, aC, 1] : [IC, VC, aC, RC], SC.top, {
+            u: PC,
             v: 0
           });
-        for (const UU of [cU, XU, dU]) MU(CU, rU, aU, UU)
+        for (const CC of [wC, cC, gC]) NC(fC, UC, zC, CC)
       }
-      return (0, EU.m)(CU, aU, cU, (UU => 1 === rU[UU])), CU
+      return (0, IC.k)(fC, zC, wC, (CC => 1 === UC[CC])), fC
     }
-    const AU = 1e-6;
+    const nC = 1e-6;
 
-    function nU(UU, pU, aU) {
-      const EU = (Math.min(pU - 1, Math.floor(UU * pU)) + .5) / pU;
-      return Math.floor((EU < aU ? EU + aU : EU > 1 - aU ? EU - aU : EU) * pU)
+    function MC(CC, FC, zC) {
+      const IC = (Math.min(FC - 1, Math.floor(CC * FC)) + .5) / FC;
+      return Math.floor((IC < zC ? IC + zC : IC > 1 - zC ? IC - zC : IC) * FC)
     }
 
-    function MU(UU, pU, aU, EU) {
+    function NC(CC, FC, zC, IC) {
       let {
-        origin: cU,
-        across: XU,
-        down: dU,
-        texture: HU,
-        rect: [sU, hU, DU, vU],
-        shade: MU,
-        corners: KU
-      } = EU;
-      const VU = XU.x * dU.y - XU.y * dU.x;
-      if (Math.abs(VU) < 1e-9) return;
-      const bU = [cU.x, cU.x + XU.x, cU.x + dU.x, cU.x + XU.x + dU.x],
-        CU = [cU.y, cU.y + XU.y, cU.y + dU.y, cU.y + XU.y + dU.y],
-        rU = Math.max(0, Math.floor(Math.min(...bU))),
-        TU = Math.min(aU - 1, Math.ceil(Math.max(...bU))),
-        fU = Math.max(0, Math.floor(Math.min(...CU))),
-        WU = Math.min(aU - 1, Math.ceil(Math.max(...CU)));
-      for (let qU = fU; qU <= WU; qU++)
-        for (let EU = rU; EU <= TU; EU++) {
-          const bU = EU + .5 - cU.x,
-            CU = qU + .5 - cU.y,
-            rU = (bU * dU.y - CU * dU.x) / VU,
-            TU = (XU.x * CU - XU.y * bU) / VU;
-          if (rU < -AU || rU > 1 + AU || TU < -AU || TU > 1 + AU) continue;
-          const fU = qU * aU + EU;
-          pU[fU] = 1;
-          const WU = sU + Math.min(Math.max(rU, 0), 1) * (DU - sU),
-            lU = hU + Math.min(Math.max(TU, 0), 1) * (vU - hU),
-            RU = nU(WU, HU.width, KU.u),
-            FU = 4 * (nU(lU, HU.height, KU.v) * HU.width + RU),
-            PU = HU.pixels[FU + 3] / 255;
-          if (0 === PU) continue;
-          const IU = 4 * fU,
-            ZU = UU[IU + 3] / 255 * (1 - PU),
-            xU = PU + ZU;
-          for (let pU = 0; pU < 3; pU++) UU[IU + pU] = (HU.pixels[FU + pU] * MU * PU + UU[IU + pU] * ZU) / xU;
-          UU[IU + 3] = 255 * xU
+        origin: wC,
+        across: cC,
+        down: gC,
+        texture: yC,
+        rect: [kC, GC, vC, pC],
+        shade: NC,
+        corners: iC
+      } = IC;
+      const tC = cC.x * gC.y - cC.y * gC.x;
+      if (Math.abs(tC) < 1e-9) return;
+      const JC = [wC.x, wC.x + cC.x, wC.x + gC.x, wC.x + cC.x + gC.x],
+        fC = [wC.y, wC.y + cC.y, wC.y + gC.y, wC.y + cC.y + gC.y],
+        UC = Math.max(0, Math.floor(Math.min(...JC))),
+        SC = Math.min(zC - 1, Math.ceil(Math.max(...JC))),
+        PC = Math.max(0, Math.floor(Math.min(...fC))),
+        WC = Math.min(zC - 1, Math.ceil(Math.max(...fC)));
+      for (let VC = PC; VC <= WC; VC++)
+        for (let IC = UC; IC <= SC; IC++) {
+          const JC = IC + .5 - wC.x,
+            fC = VC + .5 - wC.y,
+            UC = (JC * gC.y - fC * gC.x) / tC,
+            SC = (cC.x * fC - cC.y * JC) / tC;
+          if (UC < -nC || UC > 1 + nC || SC < -nC || SC > 1 + nC) continue;
+          const PC = VC * zC + IC;
+          FC[PC] = 1;
+          const WC = kC + Math.min(Math.max(UC, 0), 1) * (vC - kC),
+            aC = GC + Math.min(Math.max(SC, 0), 1) * (pC - GC),
+            HC = MC(WC, yC.width, iC.u),
+            RC = 4 * (MC(aC, yC.height, iC.v) * yC.width + HC),
+            OC = yC.pixels[RC + 3] / 255;
+          if (0 === OC) continue;
+          const bC = 4 * PC,
+            xC = CC[bC + 3] / 255 * (1 - OC),
+            ZC = OC + xC;
+          for (let FC = 0; FC < 3; FC++) CC[bC + FC] = (yC.pixels[RC + FC] * NC * OC + CC[bC + FC] * xC) / ZC;
+          CC[bC + 3] = 255 * ZC
         }
     }
-    var KU = aU(45237),
-      VU = aU(45215),
-      bU = aU(45239);
-    const CU = new Map,
-      rU = new Map,
-      TU = new Map,
-      fU = new Map;
+    var iC = zC(44986),
+      tC = zC(44978),
+      JC = zC(44992);
+    const fC = new Map,
+      UC = new Map,
+      SC = new Map,
+      PC = new Map;
 
-    function WU() {
-      CU.clear(), rU.clear(), TU.clear(), fU.clear()
+    function WC() {
+      fC.clear(), UC.clear(), SC.clear(), PC.clear()
     }
 
-    function qU(UU, pU, aU) {
-      return `${pU}|${aU}|${UU}`
+    function VC(CC, FC, zC) {
+      return `${FC}|${zC}|${CC}`
     }
 
-    function lU(UU, pU, aU) {
-      let EU = UU.get(pU);
-      return void 0 === EU && (EU = aU().catch((aU => {
-        throw UU.delete(pU), aU
-      })), UU.set(pU, EU)), EU
+    function aC(CC, FC, zC) {
+      let IC = CC.get(FC);
+      return void 0 === IC && (IC = zC().catch((zC => {
+        throw CC.delete(FC), zC
+      })), CC.set(FC, IC)), IC
     }
 
-    function RU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return rU.get(qU(UU, pU, aU))
+    function HC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return UC.get(VC(CC, FC, zC))
     }
 
-    function FU(UU, pU, aU, EU) {
-      const cU = qU(UU, pU, aU);
-      return lU(CU, cU, (async () => {
-        const XU = await IU(EU(UU), pU, aU);
-        return rU.set(cU, XU), XU
+    function RC(CC, FC, zC, IC) {
+      const wC = VC(CC, FC, zC);
+      return aC(fC, wC, (async () => {
+        const cC = await bC(IC(CC), FC, zC);
+        return UC.set(wC, cC), cC
       }))
     }
 
-    function PU(UU, pU, aU, EU) {
-      return lU(TU, qU(UU, pU, aU), (async () => {
-        const cU = EU(UU),
-          XU = await (0, VU.b)(cU, pU, aU);
-        if (null !== XU) return XU;
-        const dU = await IU(cU, pU, aU);
-        return (0, bU.q)("encodeMs", (() => dU.toDataURL()))
+    function OC(CC, FC, zC, IC) {
+      return aC(SC, VC(CC, FC, zC), (async () => {
+        const wC = IC(CC),
+          cC = await (0, tC.d)(wC, FC, zC);
+        if (null !== cC) return cC;
+        const gC = await bC(wC, FC, zC);
+        return (0, JC.r)("encodeMs", (() => gC.toDataURL()))
       }))
     }
-    async function IU(UU, pU, aU) {
+    async function bC(CC, FC, zC) {
       let {
-        top: EU,
-        left: cU,
-        right: XU,
-        itemType: dU
-      } = UU;
-      const [HU, sU, hU] = await Promise.all([ZU(EU), ZU(cU), ZU(XU)]);
-      return (0, bU.m)(!1), (0, bU.q)("rasterMs", (() => {
-        const UU = vU({
-            top: HU,
-            left: sU,
-            right: hU
-          }, DU(dU), pU, aU),
-          EU = document.createElement("canvas");
-        EU.width = pU, EU.height = pU;
-        const cU = EU.getContext("2d", {
+        top: IC,
+        left: wC,
+        right: cC,
+        itemType: gC
+      } = CC;
+      const [yC, kC, GC] = await Promise.all([xC(IC), xC(wC), xC(cC)]);
+      return (0, JC.m)(!1), (0, JC.r)("rasterMs", (() => {
+        const CC = pC({
+            top: yC,
+            left: kC,
+            right: GC
+          }, vC(gC), FC, zC),
+          IC = document.createElement("canvas");
+        IC.width = FC, IC.height = FC;
+        const wC = IC.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!cU) throw new Error("Failed to get 2D context");
-        return cU.putImageData(new ImageData(UU, pU, pU), 0, 0), EU
+        if (!wC) throw new Error("Failed to get 2D context");
+        return wC.putImageData(new ImageData(CC, FC, FC), 0, 0), IC
       }))
     }
 
-    function ZU(UU) {
-      return lU(fU, (0, KU.e)(UU), (async () => {
-        if ("string" === typeof UU) return xU(UU);
+    function xC(CC) {
+      return aC(PC, (0, iC.c)(CC), (async () => {
+        if ("string" === typeof CC) return ZC(CC);
         const {
-          sheetUrl: pU,
-          top: aU,
-          size: EU,
-          fileUrl: cU
-        } = UU;
+          sheetUrl: FC,
+          top: zC,
+          size: IC,
+          fileUrl: wC
+        } = CC;
         try {
-          return zU(await (0, VU.s)(pU), aU, EU, EU)
+          return EC(await (0, tC.r)(FC), zC, IC, IC)
         } catch {
-          return xU(cU)
+          return ZC(wC)
         }
       }))
     }
-    async function xU(UU) {
-      const pU = await (0, VU.q)(UU);
-      return zU(pU, 0, pU.width, pU.height)
+    async function ZC(CC) {
+      const FC = await (0, tC.q)(CC);
+      return EC(FC, 0, FC.width, FC.height)
     }
 
-    function zU(UU, pU, aU, EU) {
-      return (0, bU.q)("textureMs", (() => {
-        const cU = document.createElement("canvas");
-        cU.width = aU, cU.height = EU;
-        const XU = cU.getContext("2d", {
+    function EC(CC, FC, zC, IC) {
+      return (0, JC.r)("textureMs", (() => {
+        const wC = document.createElement("canvas");
+        wC.width = zC, wC.height = IC;
+        const cC = wC.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!XU) throw new Error("Failed to get 2D context");
-        return XU.drawImage(UU, 0, pU, aU, EU, 0, 0, aU, EU), {
-          width: aU,
-          height: EU,
-          pixels: XU.getImageData(0, 0, aU, EU).data
+        if (!cC) throw new Error("Failed to get 2D context");
+        return cC.drawImage(CC, 0, FC, zC, IC, 0, 0, zC, IC), {
+          width: zC,
+          height: IC,
+          pixels: cC.getImageData(0, 0, zC, IC).data
         }
       }))
     }
   },
-  45237: (UU, pU, aU) => {
-    function EU(UU) {
-      return "string" === typeof UU ? UU : UU.key
+  44986: (CC, FC, zC) => {
+    function IC(CC) {
+      return "string" === typeof CC ? CC : CC.key
     }
-    aU.d(pU, {
-      d: () => cU,
-      e: () => EU
+    zC.d(FC, {
+      b: () => wC,
+      c: () => IC
     });
-    class cU {
-      constructor(UU, pU) {
-        this.layout = pU, this.layers = new Map;
-        const aU = UU.split("\n"),
-          EU = pU.imagesPerAtlas.reduce(((UU, pU) => UU + pU), 0);
-        aU.length === EU && pU.blockAtlasUrls.length === pU.imagesPerAtlas.length ? aU.forEach(((UU, pU) => {
-          this.layers.set(UU, pU)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${aU.length} texture names for the built atlas's ${EU} layers`)
+    class wC {
+      constructor(CC, FC) {
+        this.layout = FC, this.layers = new Map;
+        const zC = CC.split("\n"),
+          IC = FC.imagesPerAtlas.reduce(((CC, FC) => CC + FC), 0);
+        zC.length === IC && FC.blockAtlasUrls.length === FC.imagesPerAtlas.length ? zC.forEach(((CC, FC) => {
+          this.layers.set(CC, FC)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${zC.length} texture names for the built atlas's ${IC} layers`)
       }
-      cell(UU, pU) {
-        const aU = this.layers.get(UU);
-        if (void 0 === aU) return null;
+      cell(CC, FC) {
+        const zC = this.layers.get(CC);
+        if (void 0 === zC) return null;
         const {
-          blockAtlasUrls: EU,
-          imagesPerAtlas: cU,
-          blockAtlasWidth: XU
+          blockAtlasUrls: IC,
+          imagesPerAtlas: wC,
+          blockAtlasWidth: cC
         } = this.layout;
-        let dU = 0,
-          HU = aU;
-        for (; HU >= cU[dU];) HU -= cU[dU], dU++;
+        let gC = 0,
+          yC = zC;
+        for (; yC >= wC[gC];) yC -= wC[gC], gC++;
         return {
-          key: `atlas:${aU}`,
-          sheetUrl: EU[dU],
-          top: HU * XU,
-          size: XU,
-          fileUrl: pU
+          key: `atlas:${zC}`,
+          sheetUrl: IC[gC],
+          top: yC * cC,
+          size: cC,
+          fileUrl: FC
         }
       }
     }
   },
-  45483: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => EU,
-      g: () => hU,
-      j: () => dU,
-      m: () => MU,
-      o: () => DU
+  45251: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => IC,
+      f: () => GC,
+      g: () => gC,
+      k: () => NC,
+      n: () => vC
     });
-    const EU = {
+    const IC = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      cU = .6,
-      XU = {
-        width: 2 * EU.across,
-        height: 2 * EU.down + EU.up
+      wC = .6,
+      cC = {
+        width: 2 * IC.across,
+        height: 2 * IC.down + IC.up
       };
 
-    function dU(UU, pU) {
-      const aU = pU > 0 ? pU + 1 : 0,
-        dU = UU * cU - pU / EU.across;
-      return Math.max(0, Math.min(dU, (UU - 2 * aU) / XU.height))
+    function gC(CC, FC) {
+      const zC = FC > 0 ? FC + 1 : 0,
+        gC = CC * wC - FC / IC.across;
+      return Math.max(0, Math.min(gC, (CC - 2 * zC) / cC.height))
     }
 
-    function HU(UU, pU) {
-      const aU = dU(UU, pU),
-        EU = XU.width * aU,
-        cU = XU.height * aU;
+    function yC(CC, FC) {
+      const zC = gC(CC, FC),
+        IC = cC.width * zC,
+        wC = cC.height * zC;
       return {
-        left: (UU - EU) / 2,
-        top: (UU - cU) / 2,
-        width: EU,
-        height: cU
+        left: (CC - IC) / 2,
+        top: (CC - wC) / 2,
+        width: IC,
+        height: wC
       }
     }
-    const sU = [15, 15, 15],
-      hU = {
+    const kC = [15, 15, 15],
+      GC = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function DU(UU, pU, aU, EU) {
+    function vC(CC, FC, zC, IC) {
       const {
-        vertices: cU,
-        uvs: XU,
-        indices: dU,
-        shades: sU
-      } = UU, hU = HU(aU, EU), DU = new Float32Array(cU.length);
-      for (let HU = 0; HU < cU.length; HU += 3) DU[HU] = hU.left + cU[HU] * hU.width, DU[HU + 1] = hU.top + cU[HU + 1] * hU.height, DU[HU + 2] = cU[HU + 2];
-      const vU = new Float32Array(aU * aU).fill(-1 / 0),
-        AU = new Uint8ClampedArray(aU * aU * 4),
-        nU = 255 * UU.alphaCutoff;
-      for (let HU = 0; HU < dU.length; HU += 3) {
-        const [UU, EU, cU] = [dU[HU], dU[HU + 1], dU[HU + 2]], [hU, MU, KU] = [3 * UU, 3 * EU, 3 * cU], [VU, bU, CU, rU, TU, fU] = [DU[hU], DU[hU + 1], DU[MU], DU[MU + 1], DU[KU], DU[KU + 1]], WU = (CU - VU) * (fU - bU) - (TU - VU) * (rU - bU);
-        if (Math.abs(WU) < 1e-9) continue;
-        const qU = sU[HU / 3],
-          [lU, RU, FU, PU, IU, ZU] = [XU[2 * UU], XU[2 * UU + 1], XU[2 * EU], XU[2 * EU + 1], XU[2 * cU], XU[2 * cU + 1]],
-          xU = Math.max(0, Math.floor(Math.min(VU, CU, TU))),
-          zU = Math.min(aU - 1, Math.ceil(Math.max(VU, CU, TU))),
-          BU = Math.max(0, Math.floor(Math.min(bU, rU, fU))),
-          uU = Math.min(aU - 1, Math.ceil(Math.max(bU, rU, fU)));
-        for (let XU = BU; XU <= uU; XU++)
-          for (let UU = xU; UU <= zU; UU++) {
-            const [EU, cU] = [UU + .5, XU + .5], dU = ((EU - VU) * (fU - bU) - (TU - VU) * (cU - bU)) / WU, HU = ((CU - VU) * (cU - bU) - (EU - VU) * (rU - bU)) / WU, sU = 1 - dU - HU;
-            if (sU < 0 || dU < 0 || HU < 0) continue;
-            const xU = sU * DU[hU + 2] + dU * DU[MU + 2] + HU * DU[KU + 2],
-              zU = XU * aU + UU;
-            if (xU <= vU[zU]) continue;
-            const BU = Math.max(0, Math.min(pU.width - 1, Math.floor((sU * lU + dU * FU + HU * IU) * pU.width))),
-              uU = 4 * (Math.max(0, Math.min(pU.height - 1, Math.floor((sU * RU + dU * PU + HU * ZU) * pU.height))) * pU.width + BU);
-            pU.pixels[uU + 3] < nU || (vU[zU] = xU, AU[4 * zU] = pU.pixels[uU] * qU, AU[4 * zU + 1] = pU.pixels[uU + 1] * qU, AU[4 * zU + 2] = pU.pixels[uU + 2] * qU, AU[4 * zU + 3] = 255)
+        vertices: wC,
+        uvs: cC,
+        indices: gC,
+        shades: kC
+      } = CC, GC = yC(zC, IC), vC = new Float32Array(wC.length);
+      for (let yC = 0; yC < wC.length; yC += 3) vC[yC] = GC.left + wC[yC] * GC.width, vC[yC + 1] = GC.top + wC[yC + 1] * GC.height, vC[yC + 2] = wC[yC + 2];
+      const pC = new Float32Array(zC * zC).fill(-1 / 0),
+        nC = new Uint8ClampedArray(zC * zC * 4),
+        MC = 255 * CC.alphaCutoff;
+      for (let yC = 0; yC < gC.length; yC += 3) {
+        const [CC, IC, wC] = [gC[yC], gC[yC + 1], gC[yC + 2]], [GC, NC, iC] = [3 * CC, 3 * IC, 3 * wC], [tC, JC, fC, UC, SC, PC] = [vC[GC], vC[GC + 1], vC[NC], vC[NC + 1], vC[iC], vC[iC + 1]], WC = (fC - tC) * (PC - JC) - (SC - tC) * (UC - JC);
+        if (Math.abs(WC) < 1e-9) continue;
+        const VC = kC[yC / 3],
+          [aC, HC, RC, OC, bC, xC] = [cC[2 * CC], cC[2 * CC + 1], cC[2 * IC], cC[2 * IC + 1], cC[2 * wC], cC[2 * wC + 1]],
+          ZC = Math.max(0, Math.floor(Math.min(tC, fC, SC))),
+          EC = Math.min(zC - 1, Math.ceil(Math.max(tC, fC, SC))),
+          QC = Math.max(0, Math.floor(Math.min(JC, UC, PC))),
+          DC = Math.min(zC - 1, Math.ceil(Math.max(JC, UC, PC)));
+        for (let cC = QC; cC <= DC; cC++)
+          for (let CC = ZC; CC <= EC; CC++) {
+            const [IC, wC] = [CC + .5, cC + .5], gC = ((IC - tC) * (PC - JC) - (SC - tC) * (wC - JC)) / WC, yC = ((fC - tC) * (wC - JC) - (IC - tC) * (UC - JC)) / WC, kC = 1 - gC - yC;
+            if (kC < 0 || gC < 0 || yC < 0) continue;
+            const ZC = kC * vC[GC + 2] + gC * vC[NC + 2] + yC * vC[iC + 2],
+              EC = cC * zC + CC;
+            if (ZC <= pC[EC]) continue;
+            const QC = Math.max(0, Math.min(FC.width - 1, Math.floor((kC * aC + gC * RC + yC * bC) * FC.width))),
+              DC = 4 * (Math.max(0, Math.min(FC.height - 1, Math.floor((kC * HC + gC * OC + yC * xC) * FC.height))) * FC.width + QC);
+            FC.pixels[DC + 3] < MC || (pC[EC] = ZC, nC[4 * EC] = FC.pixels[DC] * VC, nC[4 * EC + 1] = FC.pixels[DC + 1] * VC, nC[4 * EC + 2] = FC.pixels[DC + 2] * VC, nC[4 * EC + 3] = 255)
           }
       }
-      return MU(AU, aU, EU), AU
+      return NC(nC, zC, IC), nC
     }
-    let vU = NaN,
-      AU = new Int32Array(0);
+    let pC = NaN,
+      nC = new Int32Array(0);
 
-    function nU(UU) {
-      if (UU !== vU) {
-        const pU = Math.ceil(UU + 1),
-          aU = [];
-        for (let EU = -pU; EU <= pU; EU++)
-          for (let cU = -pU; cU <= pU; cU++) {
-            const pU = cU * cU + EU * EU;
-            pU > 0 && pU < (UU + 1) ** 2 && aU.push(cU, EU, pU)
+    function MC(CC) {
+      if (CC !== pC) {
+        const FC = Math.ceil(CC + 1),
+          zC = [];
+        for (let IC = -FC; IC <= FC; IC++)
+          for (let wC = -FC; wC <= FC; wC++) {
+            const FC = wC * wC + IC * IC;
+            FC > 0 && FC < (CC + 1) ** 2 && zC.push(wC, IC, FC)
           }
-        vU = UU, AU = Int32Array.from(aU)
+        pC = CC, nC = Int32Array.from(zC)
       }
-      return AU
+      return nC
     }
 
-    function MU(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pU => 0 !== UU[4 * pU + 3];
-      const cU = new Uint8Array(pU * pU);
-      for (let sU = 0; sU < pU * pU; sU++) cU[sU] = EU(sU) ? 1 : 0;
-      const XU = (UU, aU) => UU >= 0 && aU >= 0 && UU < pU && aU < pU && 0 === cU[aU * pU + UU],
-        dU = new Float32Array(pU * pU).fill(1 / 0),
-        HU = nU(aU);
-      for (let sU = 0; sU < pU; sU++)
-        for (let UU = 0; UU < pU; UU++) {
-          if (1 === cU[sU * pU + UU] && (XU(UU - 1, sU) || XU(UU + 1, sU) || XU(UU, sU - 1) || XU(UU, sU + 1)))
-            for (let aU = 0; aU < HU.length; aU += 3) {
-              const EU = UU + HU[aU],
-                cU = sU + HU[aU + 1];
-              if (EU >= 0 && cU >= 0 && EU < pU && cU < pU) {
-                const UU = cU * pU + EU;
-                dU[UU] = Math.min(dU[UU], HU[aU + 2])
+    function NC(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FC => 0 !== CC[4 * FC + 3];
+      const wC = new Uint8Array(FC * FC);
+      for (let kC = 0; kC < FC * FC; kC++) wC[kC] = IC(kC) ? 1 : 0;
+      const cC = (CC, zC) => CC >= 0 && zC >= 0 && CC < FC && zC < FC && 0 === wC[zC * FC + CC],
+        gC = new Float32Array(FC * FC).fill(1 / 0),
+        yC = MC(zC);
+      for (let kC = 0; kC < FC; kC++)
+        for (let CC = 0; CC < FC; CC++) {
+          if (1 === wC[kC * FC + CC] && (cC(CC - 1, kC) || cC(CC + 1, kC) || cC(CC, kC - 1) || cC(CC, kC + 1)))
+            for (let zC = 0; zC < yC.length; zC += 3) {
+              const IC = CC + yC[zC],
+                wC = kC + yC[zC + 1];
+              if (IC >= 0 && wC >= 0 && IC < FC && wC < FC) {
+                const CC = wC * FC + IC;
+                gC[CC] = Math.min(gC[CC], yC[zC + 2])
               }
             }
         }
-      for (let hU = 0; hU < pU * pU; hU++) 1 !== cU[hU] && dU[hU] !== 1 / 0 && (UU.set(sU, 4 * hU), UU[4 * hU + 3] = Math.round(255 * Math.min(1, aU + 1 - Math.sqrt(dU[hU]))))
+      for (let GC = 0; GC < FC * FC; GC++) 1 !== wC[GC] && gC[GC] !== 1 / 0 && (CC.set(kC, 4 * GC), CC[4 * GC + 3] = Math.round(255 * Math.min(1, zC + 1 - Math.sqrt(gC[GC]))))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

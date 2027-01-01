@@ -1,309 +1,309 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  8462: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      startTouchAudit: () => PU
+  8488: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      startTouchAudit: () => OC
     });
-    var EU = aU(28),
-      cU = aU(1705),
-      XU = aU(8467);
+    var IC = zC(29),
+      wC = zC(1694),
+      cC = zC(8490);
 
-    function dU(UU, pU) {
+    function gC(CC, FC) {
       return {
-        x: Math.round(.3 * UU),
-        y: Math.round(.2 * pU),
-        w: Math.round(.4 * UU),
-        h: Math.round(.55 * pU)
+        x: Math.round(.3 * CC),
+        y: Math.round(.2 * FC),
+        w: Math.round(.4 * CC),
+        h: Math.round(.55 * FC)
       }
     }
 
-    function HU(UU, pU) {
-      const aU = Math.max(UU.x - (pU.x + pU.w), pU.x - (UU.x + UU.w), 0),
-        EU = Math.max(UU.y - (pU.y + pU.h), pU.y - (UU.y + UU.h), 0);
-      return Math.hypot(aU, EU)
+    function yC(CC, FC) {
+      const zC = Math.max(CC.x - (FC.x + FC.w), FC.x - (CC.x + CC.w), 0),
+        IC = Math.max(CC.y - (FC.y + FC.h), FC.y - (CC.y + CC.h), 0);
+      return Math.hypot(zC, IC)
     }
 
-    function sU(UU, pU) {
-      const aU = Math.min(UU.x + UU.w, pU.x + pU.w) - Math.max(UU.x, pU.x),
-        EU = Math.min(UU.y + UU.h, pU.y + pU.h) - Math.max(UU.y, pU.y);
-      return aU > 0 && EU > 0 ? aU * EU : 0
+    function kC(CC, FC) {
+      const zC = Math.min(CC.x + CC.w, FC.x + FC.w) - Math.max(CC.x, FC.x),
+        IC = Math.min(CC.y + CC.h, FC.y + FC.h) - Math.max(CC.y, FC.y);
+      return zC > 0 && IC > 0 ? zC * IC : 0
     }
 
-    function hU(UU, pU) {
+    function GC(CC, FC) {
       let {
-        vw: aU,
-        vh: EU,
-        targets: cU,
-        texts: hU
-      } = UU;
-      const DU = [],
-        vU = (UU, pU, aU, EU) => {
-          DU.push({
-            rule: UU,
-            severity: pU,
-            label: aU.label,
-            id: aU.id,
-            detail: EU
+        vw: zC,
+        vh: IC,
+        targets: wC,
+        texts: GC
+      } = CC;
+      const vC = [],
+        pC = (CC, FC, zC, IC) => {
+          vC.push({
+            rule: CC,
+            severity: FC,
+            label: zC.label,
+            id: zC.id,
+            detail: IC
           })
         },
-        AU = dU(aU, EU);
-      for (const dU of cU) {
-        const UU = Math.min(dU.w, dU.h);
-        if ((dU.x < -1 || dU.y < -1 || dU.x + dU.w > aU + 1 || dU.y + dU.h > EU + 1) && vU("off-screen", "error", dU, `${dU.w}\xd7${dU.h} at ${dU.x},${dU.y} runs off the ${aU}\xd7${EU} screen`), null !== dU.coveredBy && vU("covered", "error", dU, `a tap on its centre lands on ${dU.coveredBy}`), UU < XU.c.minTarget ? vU("too-small", dU.ancestors.length > 0 ? "warn" : "error", dU, `${dU.w}\xd7${dU.h}, under ${XU.c.minTarget} px`) : dU.frequent && UU < XU.c.minFrequent && vU("small-frequent", "warn", dU, `pressed constantly but ${dU.w}\xd7${dU.h}, under ${XU.c.minFrequent} px`), pU && dU.frequent) {
-          const UU = dU.x + dU.w / 2,
-            pU = dU.y + dU.h / 2,
-            cU = Math.min(Math.hypot(UU, EU - pU), Math.hypot(aU - UU, EU - pU));
-          cU > XU.c.reachPx && vU("out-of-reach", "warn", dU, `centre ${Math.round(cU)} px from the nearer thumb, beyond ${XU.c.reachPx} px`)
+        nC = gC(zC, IC);
+      for (const gC of wC) {
+        const CC = Math.min(gC.w, gC.h);
+        if ((gC.x < -1 || gC.y < -1 || gC.x + gC.w > zC + 1 || gC.y + gC.h > IC + 1) && pC("off-screen", "error", gC, `${gC.w}\xd7${gC.h} at ${gC.x},${gC.y} runs off the ${zC}\xd7${IC} screen`), null !== gC.coveredBy && pC("covered", "error", gC, `a tap on its centre lands on ${gC.coveredBy}`), CC < cC.d.minTarget ? pC("too-small", gC.ancestors.length > 0 ? "warn" : "error", gC, `${gC.w}\xd7${gC.h}, under ${cC.d.minTarget} px`) : gC.frequent && CC < cC.d.minFrequent && pC("small-frequent", "warn", gC, `pressed constantly but ${gC.w}\xd7${gC.h}, under ${cC.d.minFrequent} px`), FC && gC.frequent) {
+          const CC = gC.x + gC.w / 2,
+            FC = gC.y + gC.h / 2,
+            wC = Math.min(Math.hypot(CC, IC - FC), Math.hypot(zC - CC, IC - FC));
+          wC > cC.d.reachPx && pC("out-of-reach", "warn", gC, `centre ${Math.round(wC)} px from the nearer thumb, beyond ${cC.d.reachPx} px`)
         }
-        pU && sU(dU, AU) > 0 && vU("in-play-area", "warn", dU, "in the middle of the screen, where players look and tap to play")
+        FC && kC(gC, nC) > 0 && pC("in-play-area", "warn", gC, "in the middle of the screen, where players look and tap to play")
       }
-      for (let dU = 0; dU < cU.length; dU++)
-        for (let UU = dU + 1; UU < cU.length; UU++) {
-          const pU = cU[dU],
-            aU = cU[UU];
-          if (pU.ancestors.includes(aU.id) || aU.ancestors.includes(pU.id)) continue;
-          const EU = Math.round(HU(pU, aU)),
-            hU = pU.parent === aU.parent && (0 === EU || pU.w === aU.w && pU.h === aU.h);
-          sU(pU, aU) > 1 ? (vU("overlap", "error", pU, `overlaps ${aU.label}: a tap there is ambiguous`), vU("overlap", "error", aU, `overlaps ${pU.label}: a tap there is ambiguous`)) : !hU && EU < XU.c.minGap && (vU("crowded", "warn", pU, `${EU} px from ${aU.label}, under ${XU.c.minGap} px`), vU("crowded", "warn", aU, `${EU} px from ${pU.label}, under ${XU.c.minGap} px`))
+      for (let gC = 0; gC < wC.length; gC++)
+        for (let CC = gC + 1; CC < wC.length; CC++) {
+          const FC = wC[gC],
+            zC = wC[CC];
+          if (FC.ancestors.includes(zC.id) || zC.ancestors.includes(FC.id)) continue;
+          const IC = Math.round(yC(FC, zC)),
+            GC = FC.parent === zC.parent && (0 === IC || FC.w === zC.w && FC.h === zC.h);
+          kC(FC, zC) > 1 ? (pC("overlap", "error", FC, `overlaps ${zC.label}: a tap there is ambiguous`), pC("overlap", "error", zC, `overlaps ${FC.label}: a tap there is ambiguous`)) : !GC && IC < cC.d.minGap && (pC("crowded", "warn", FC, `${IC} px from ${zC.label}, under ${cC.d.minGap} px`), pC("crowded", "warn", zC, `${IC} px from ${FC.label}, under ${cC.d.minGap} px`))
         }
-      for (const dU of hU) {
-        dU.size < XU.c.minText && DU.push({
+      for (const gC of GC) {
+        gC.size < cC.d.minText && vC.push({
           rule: "small-text",
           severity: "warn",
-          label: dU.label,
+          label: gC.label,
           id: null,
-          detail: `${dU.size} px text, under ${XU.c.minText} px`
+          detail: `${gC.size} px text, under ${cC.d.minText} px`
         });
-        for (const UU of cU) {
-          const pU = dU.lines.some((pU => sU(pU, UU) > 1));
-          !dU.within.includes(UU.id) && pU && vU("text-over-target", "warn", UU, `${dU.label} lies over it: a tap there may miss, and the text hides the control`)
+        for (const CC of wC) {
+          const FC = gC.lines.some((FC => kC(FC, CC) > 1));
+          !gC.within.includes(CC.id) && FC && pC("text-over-target", "warn", CC, `${gC.label} lies over it: a tap there may miss, and the text hides the control`)
         }
       }
-      return DU
+      return vC
     }
 
-    function DU(UU, pU) {
-      let aU = "ok";
-      for (const EU of pU)
-        if (EU.id === UU) {
-          if ("error" === EU.severity) return "error";
-          aU = "warn"
-        } return aU
+    function vC(CC, FC) {
+      let zC = "ok";
+      for (const IC of FC)
+        if (IC.id === CC) {
+          if ("error" === IC.severity) return "error";
+          zC = "warn"
+        } return zC
     }
-    var vU = aU(2938);
-    const AU = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      nU = ".TouchKeyHit.CanvasZone",
-      MU = ".JumpKey, .CrouchKey, .TouchActionKey",
-      KU = "touchAuditLayer",
-      VU = `#${KU}, .HudPreviewInGameUi`;
+    var pC = zC(2946);
+    const nC = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      MC = ".TouchKeyHit.CanvasZone",
+      NC = ".JumpKey, .CrouchKey, .TouchActionKey",
+      iC = "touchAuditLayer",
+      tC = `#${iC}, .HudPreviewInGameUi`;
 
-    function bU(UU) {
-      var pU, aU;
-      const EU = [...UU.classList].slice(0, 2).map((UU => `.${UU}`)).join(""),
-        cU = (null !== (pU = null !== (aU = UU.getAttribute("aria-label")) && void 0 !== aU ? aU : UU.textContent) && void 0 !== pU ? pU : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${UU.tagName.toLowerCase()}${EU}${cU?` "${cU}"`:""}`
+    function JC(CC) {
+      var FC, zC;
+      const IC = [...CC.classList].slice(0, 2).map((CC => `.${CC}`)).join(""),
+        wC = (null !== (FC = null !== (zC = CC.getAttribute("aria-label")) && void 0 !== zC ? zC : CC.textContent) && void 0 !== FC ? FC : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${CC.tagName.toLowerCase()}${IC}${wC?` "${wC}"`:""}`
     }
 
-    function CU(UU) {
-      const pU = Math.round(UU.left),
-        aU = Math.round(UU.top);
+    function fC(CC) {
+      const FC = Math.round(CC.left),
+        zC = Math.round(CC.top);
       return {
-        x: pU,
-        y: aU,
-        w: Math.round(UU.right) - pU,
-        h: Math.round(UU.bottom) - aU
+        x: FC,
+        y: zC,
+        w: Math.round(CC.right) - FC,
+        h: Math.round(CC.bottom) - zC
       }
     }
 
-    function rU(UU, pU) {
-      const aU = {
-        left: pU.left,
-        top: pU.top,
-        right: pU.right,
-        bottom: pU.bottom
+    function UC(CC, FC) {
+      const zC = {
+        left: FC.left,
+        top: FC.top,
+        right: FC.right,
+        bottom: FC.bottom
       };
-      for (let EU = UU.parentElement; EU && EU !== document.body; EU = EU.parentElement) {
-        const UU = getComputedStyle(EU);
-        if ("visible" === UU.overflowX && "visible" === UU.overflowY) continue;
-        const cU = EU.getBoundingClientRect();
-        if ("auto" !== UU.overflowX && "scroll" !== UU.overflowX && "auto" !== UU.overflowY && "scroll" !== UU.overflowY) {
-          if (aU.left = Math.max(aU.left, cU.left), aU.top = Math.max(aU.top, cU.top), aU.right = Math.min(aU.right, cU.right), aU.bottom = Math.min(aU.bottom, cU.bottom), aU.right - aU.left < 1 || aU.bottom - aU.top < 1) return null
-        } else if (pU.left < cU.left - 1 || pU.top < cU.top - 1 || pU.right > cU.right + 1 || pU.bottom > cU.bottom + 1) return null
+      for (let IC = CC.parentElement; IC && IC !== document.body; IC = IC.parentElement) {
+        const CC = getComputedStyle(IC);
+        if ("visible" === CC.overflowX && "visible" === CC.overflowY) continue;
+        const wC = IC.getBoundingClientRect();
+        if ("auto" !== CC.overflowX && "scroll" !== CC.overflowX && "auto" !== CC.overflowY && "scroll" !== CC.overflowY) {
+          if (zC.left = Math.max(zC.left, wC.left), zC.top = Math.max(zC.top, wC.top), zC.right = Math.min(zC.right, wC.right), zC.bottom = Math.min(zC.bottom, wC.bottom), zC.right - zC.left < 1 || zC.bottom - zC.top < 1) return null
+        } else if (FC.left < wC.left - 1 || FC.top < wC.top - 1 || FC.right > wC.right + 1 || FC.bottom > wC.bottom + 1) return null
       }
-      return aU
+      return zC
     }
 
-    function TU(UU, pU, aU) {
-      if (!(0, vU.b)(UU)) return null;
-      const EU = UU.getBoundingClientRect(),
-        cU = EU.right <= 0 || EU.bottom <= 0 || EU.left >= pU || EU.top >= aU;
-      return EU.width < 1 || EU.height < 1 || cU ? null : rU(UU, EU)
+    function SC(CC, FC, zC) {
+      if (!(0, pC.d)(CC)) return null;
+      const IC = CC.getBoundingClientRect(),
+        wC = IC.right <= 0 || IC.bottom <= 0 || IC.left >= FC || IC.top >= zC;
+      return IC.width < 1 || IC.height < 1 || wC ? null : UC(CC, IC)
     }
 
-    function fU(UU, pU, aU) {
-      return document.elementFromPoint(Math.min(pU - 1, Math.max(0, UU.x + UU.w / 2)), Math.min(aU - 1, Math.max(0, UU.y + UU.h / 2)))
+    function PC(CC, FC, zC) {
+      return document.elementFromPoint(Math.min(FC - 1, Math.max(0, CC.x + CC.w / 2)), Math.min(zC - 1, Math.max(0, CC.y + CC.h / 2)))
     }
 
-    function WU(UU, pU, aU, EU) {
-      for (let cU = UU; cU && !cU.contains(pU); cU = cU.parentElement) {
-        if ("none" === getComputedStyle(cU).pointerEvents) continue;
-        const UU = cU.getBoundingClientRect();
-        if (UU.width * UU.height > aU * EU * .5) return !0
+    function WC(CC, FC, zC, IC) {
+      for (let wC = CC; wC && !wC.contains(FC); wC = wC.parentElement) {
+        if ("none" === getComputedStyle(wC).pointerEvents) continue;
+        const CC = wC.getBoundingClientRect();
+        if (CC.width * CC.height > zC * IC * .5) return !0
       }
       return !1
     }
 
-    function qU(UU) {
-      const pU = document.createRange(),
-        aU = [];
-      for (const cU of UU.childNodes) {
-        var EU;
-        if (cU.nodeType === Node.TEXT_NODE && null !== (EU = cU.textContent) && void 0 !== EU && EU.trim()) {
-          pU.selectNodeContents(cU);
-          for (const UU of pU.getClientRects()) UU.width >= 1 && UU.height >= 1 && aU.push(CU(UU))
+    function VC(CC) {
+      const FC = document.createRange(),
+        zC = [];
+      for (const wC of CC.childNodes) {
+        var IC;
+        if (wC.nodeType === Node.TEXT_NODE && null !== (IC = wC.textContent) && void 0 !== IC && IC.trim()) {
+          FC.selectNodeContents(wC);
+          for (const CC of FC.getClientRects()) CC.width >= 1 && CC.height >= 1 && zC.push(fC(CC))
         }
       }
-      return aU
+      return zC
     }
 
-    function lU(UU) {
-      const pU = window.innerWidth,
-        aU = window.innerHeight,
-        EU = new Set(document.querySelectorAll(AU)),
-        cU = [],
-        XU = [];
-      for (const vU of document.body.querySelectorAll("*")) {
-        if (vU.closest(VU)) continue;
-        if ([...vU.childNodes].some((UU => {
-            var pU;
-            return UU.nodeType === Node.TEXT_NODE && (null === (pU = UU.textContent) || void 0 === pU ? void 0 : pU.trim())
-          })) && !vU.closest("input, textarea, select") && XU.push(vU), vU.matches(nU)) {
-          cU.push(vU);
+    function aC(CC) {
+      const FC = window.innerWidth,
+        zC = window.innerHeight,
+        IC = new Set(document.querySelectorAll(nC)),
+        wC = [],
+        cC = [];
+      for (const pC of document.body.querySelectorAll("*")) {
+        if (pC.closest(tC)) continue;
+        if ([...pC.childNodes].some((CC => {
+            var FC;
+            return CC.nodeType === Node.TEXT_NODE && (null === (FC = CC.textContent) || void 0 === FC ? void 0 : FC.trim())
+          })) && !pC.closest("input, textarea, select") && cC.push(pC), pC.matches(MC)) {
+          wC.push(pC);
           continue
         }
-        const UU = getComputedStyle(vU);
-        if ("none" === UU.pointerEvents) continue;
-        const pU = "pointer" === UU.cursor && (null === vU.parentElement || "pointer" !== getComputedStyle(vU.parentElement).cursor);
-        (EU.has(vU) || pU) && cU.push(vU)
+        const CC = getComputedStyle(pC);
+        if ("none" === CC.pointerEvents) continue;
+        const FC = "pointer" === CC.cursor && (null === pC.parentElement || "pointer" !== getComputedStyle(pC.parentElement).cursor);
+        (IC.has(pC) || FC) && wC.push(pC)
       }
-      const dU = [],
-        HU = [],
-        sU = new Map,
-        hU = new Map;
-      for (const vU of cU) {
-        const EU = TU(vU, pU, aU);
-        if (!EU) continue;
-        const XU = CU(EU),
-          DU = fU(XU, pU, aU);
-        let AU = null;
-        const KU = vU.matches(nU) && DU instanceof HTMLCanvasElement;
-        if (DU && !vU.contains(DU) && !KU) {
-          const EU = cU.find((UU => UU !== vU && UU.contains(DU) && !UU.contains(vU)));
-          if (UU && !EU || WU(DU, vU, pU, aU)) {
-            HU.push(`${bU(vU)} under ${bU(DU)}`);
+      const gC = [],
+        yC = [],
+        kC = new Map,
+        GC = new Map;
+      for (const pC of wC) {
+        const IC = SC(pC, FC, zC);
+        if (!IC) continue;
+        const cC = fC(IC),
+          vC = PC(cC, FC, zC);
+        let nC = null;
+        const iC = pC.matches(MC) && vC instanceof HTMLCanvasElement;
+        if (vC && !pC.contains(vC) && !iC) {
+          const IC = wC.find((CC => CC !== pC && CC.contains(vC) && !CC.contains(pC)));
+          if (CC && !IC || WC(vC, pC, FC, zC)) {
+            yC.push(`${JC(pC)} under ${JC(vC)}`);
             continue
           }
-          AU = bU(null !== EU && void 0 !== EU ? EU : DU)
+          nC = JC(null !== IC && void 0 !== IC ? IC : vC)
         }
-        let VU = hU.get(vU.parentElement);
-        void 0 === VU && (VU = hU.size, hU.set(vU.parentElement, VU)), sU.set(vU, dU.length), dU.push({
-          id: dU.length,
-          label: bU(vU),
-          ...XU,
-          frequent: vU.matches(MU),
-          parent: VU,
+        let tC = GC.get(pC.parentElement);
+        void 0 === tC && (tC = GC.size, GC.set(pC.parentElement, tC)), kC.set(pC, gC.length), gC.push({
+          id: gC.length,
+          label: JC(pC),
+          ...cC,
+          frequent: pC.matches(NC),
+          parent: tC,
           ancestors: [],
-          coveredBy: AU
+          coveredBy: nC
         })
       }
-      for (const [vU, AU] of sU)
-        for (let UU = vU.parentElement; UU; UU = UU.parentElement) {
-          const pU = sU.get(UU);
-          void 0 !== pU && dU[AU].ancestors.push(pU)
+      for (const [pC, nC] of kC)
+        for (let CC = pC.parentElement; CC; CC = CC.parentElement) {
+          const FC = kC.get(CC);
+          void 0 !== FC && gC[nC].ancestors.push(FC)
         }
-      const DU = [];
-      for (const vU of XU) {
-        if (!TU(vU, pU, aU)) continue;
-        const UU = qU(vU);
-        if (0 === UU.length) continue;
-        const EU = fU(UU[0], pU, aU);
-        if (EU && !vU.contains(EU) && !(EU instanceof HTMLCanvasElement) && WU(EU, vU, pU, aU)) continue;
-        const cU = [];
-        for (let pU = vU; pU; pU = pU.parentElement) {
-          const UU = sU.get(pU);
-          void 0 !== UU && cU.push(UU)
+      const vC = [];
+      for (const pC of cC) {
+        if (!SC(pC, FC, zC)) continue;
+        const CC = VC(pC);
+        if (0 === CC.length) continue;
+        const IC = PC(CC[0], FC, zC);
+        if (IC && !pC.contains(IC) && !(IC instanceof HTMLCanvasElement) && WC(IC, pC, FC, zC)) continue;
+        const wC = [];
+        for (let FC = pC; FC; FC = FC.parentElement) {
+          const CC = kC.get(FC);
+          void 0 !== CC && wC.push(CC)
         }
-        const XU = "currentCSSZoom" in vU ? vU.currentCSSZoom : 1,
-          dU = Math.round(parseFloat(getComputedStyle(vU).fontSize) * XU * 10) / 10;
-        DU.push({
-          label: bU(vU),
-          size: dU,
-          lines: UU,
-          within: cU
+        const cC = "currentCSSZoom" in pC ? pC.currentCSSZoom : 1,
+          gC = Math.round(parseFloat(getComputedStyle(pC).fontSize) * cC * 10) / 10;
+        vC.push({
+          label: JC(pC),
+          size: gC,
+          lines: CC,
+          within: wC
         })
       }
       return {
-        vw: pU,
-        vh: aU,
-        targets: dU,
-        texts: DU,
-        underOverlay: HU
+        vw: FC,
+        vh: zC,
+        targets: gC,
+        texts: vC,
+        underOverlay: yC
       }
     }
-    var RU = aU(2387);
-    const FU = {
+    var HC = zC(2370);
+    const RC = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function PU() {
-      const UU = document.createElement("div");
-      UU.id = KU, UU.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const pU = document.createElement("div"),
-        aU = document.createElement("pre");
-      aU.id = "touchAuditReport", aU.style.cssText = "position:fixed;left:-10000px;top:0", UU.append(pU, aU), document.body.append(UU);
-      let HU = "";
-      (0, RU.g)("touch", (() => aU.textContent));
-      const sU = () => {
-        const UU = !(0, cU.C)(),
-          sU = lU(UU),
+    function OC() {
+      const CC = document.createElement("div");
+      CC.id = iC, CC.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const FC = document.createElement("div"),
+        zC = document.createElement("pre");
+      zC.id = "touchAuditReport", zC.style.cssText = "position:fixed;left:-10000px;top:0", CC.append(FC, zC), document.body.append(CC);
+      let yC = "";
+      (0, HC.j)("touch", (() => zC.textContent));
+      const kC = () => {
+        const CC = !(0, wC.y)(),
+          kC = aC(CC),
           {
-            vw: vU,
-            vh: AU,
-            targets: nU
-          } = sU,
-          MU = "inGame" === EU.e.get("gameState") && !UU && vU > AU,
-          KU = hU(sU, MU);
-        let VU = `<svg width="${vU}" height="${AU}" style="position:absolute;inset:0">`;
-        if (MU) {
-          for (const pU of [0, vU]) VU += `<circle cx="${pU}" cy="${AU}" r="${XU.c.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const UU = dU(vU, AU);
-          VU += `<rect x="${UU.x}" y="${UU.y}" width="${UU.w}" height="${UU.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            vw: pC,
+            vh: nC,
+            targets: MC
+          } = kC,
+          NC = "inGame" === IC.b.get("gameState") && !CC && pC > nC,
+          iC = GC(kC, NC);
+        let tC = `<svg width="${pC}" height="${nC}" style="position:absolute;inset:0">`;
+        if (NC) {
+          for (const FC of [0, pC]) tC += `<circle cx="${FC}" cy="${nC}" r="${cC.d.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const CC = gC(pC, nC);
+          tC += `<rect x="${CC.x}" y="${CC.y}" width="${CC.w}" height="${CC.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        pU.innerHTML = `${VU}</svg>`;
-        for (const aU of nU) {
-          const UU = FU[DU(aU.id, KU)],
-            EU = document.createElement("div");
-          EU.style.cssText = `position:absolute;left:${aU.x}px;top:${aU.y}px;width:${aU.w}px;height:${aU.h}px;box-sizing:border-box;border:2px solid ${UU}`;
-          const cU = document.createElement("span");
-          cU.textContent = `${aU.w}\xd7${aU.h}`, cU.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${UU};color:#000`, EU.append(cU), pU.append(EU)
+        FC.innerHTML = `${tC}</svg>`;
+        for (const zC of MC) {
+          const CC = RC[vC(zC.id, iC)],
+            IC = document.createElement("div");
+          IC.style.cssText = `position:absolute;left:${zC.x}px;top:${zC.y}px;width:${zC.w}px;height:${zC.h}px;box-sizing:border-box;border:2px solid ${CC}`;
+          const wC = document.createElement("span");
+          wC.textContent = `${zC.w}\xd7${zC.h}`, wC.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${CC};color:#000`, IC.append(wC), FC.append(IC)
         }
-        const bU = KU.filter((UU => "error" === UU.severity)),
-          CU = KU.filter((UU => "warn" === UU.severity)),
-          rU = nU.map((UU => Math.min(UU.w, UU.h))),
-          TU = `touch audit ${vU}\xd7${AU}${MU?", game HUD":""}: ${nU.length} targets${rU.length>0?`, smallest ${Math.min(...rU)} px`:""}, ${bU.length} errors, ${CU.length} warnings`;
-        aU.textContent = [TU, ...[...bU, ...CU].map((UU => `${UU.severity} ${UU.rule}: ${UU.label}: ${UU.detail}`)), ...sU.underOverlay.map((UU => `left out: ${UU}`)), "targets:", ...nU.map((UU => `${UU.label} ${UU.w}\xd7${UU.h} at ${UU.x},${UU.y}${UU.frequent?" (frequent)":""}`))].join("\n"), TU !== HU && (HU = TU, (0, RU.h)("touch", TU))
+        const JC = iC.filter((CC => "error" === CC.severity)),
+          fC = iC.filter((CC => "warn" === CC.severity)),
+          UC = MC.map((CC => Math.min(CC.w, CC.h))),
+          SC = `touch audit ${pC}\xd7${nC}${NC?", game HUD":""}: ${MC.length} targets${UC.length>0?`, smallest ${Math.min(...UC)} px`:""}, ${JC.length} errors, ${fC.length} warnings`;
+        zC.textContent = [SC, ...[...JC, ...fC].map((CC => `${CC.severity} ${CC.rule}: ${CC.label}: ${CC.detail}`)), ...kC.underOverlay.map((CC => `left out: ${CC}`)), "targets:", ...MC.map((CC => `${CC.label} ${CC.w}\xd7${CC.h} at ${CC.x},${CC.y}${CC.frequent?" (frequent)":""}`))].join("\n"), SC !== yC && (yC = SC, (0, HC.l)("touch", SC))
       };
-      sU(), setInterval(sU, 2e3)
+      kC(), setInterval(kC, 2e3)
     }
   },
-  8467: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU
+  8490: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => IC
     });
-    const EU = {
+    const IC = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -313,4 +313,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

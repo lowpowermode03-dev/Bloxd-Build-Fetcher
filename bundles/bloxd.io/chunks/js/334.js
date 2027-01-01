@@ -1,52 +1,52 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  44285: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      default: () => oU
+  44055: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      default: () => KC
     });
-    aU(10354);
-    var EU = aU(76),
-      cU = aU(44287),
-      XU = aU(44561),
-      dU = aU(44670),
-      HU = aU(44697),
-      sU = aU(44703),
-      hU = aU(44769),
-      DU = aU(44772),
-      vU = aU(44777),
-      AU = aU(44810),
-      nU = (aU(44812), aU(768)),
-      MU = aU(951),
-      KU = aU(1609),
-      VU = aU(28),
-      bU = aU(6508),
-      CU = aU(2018),
-      rU = aU(1932),
-      TU = aU(10348),
-      fU = aU(10363),
-      WU = aU(44814),
-      qU = aU(43407),
-      lU = aU(1455);
-    const RU = 1.2,
-      FU = .2,
-      PU = new Set(["Escape", "KeyG"]),
-      IU = {
+    zC(10404);
+    var IC = zC(81),
+      wC = zC(44057),
+      cC = zC(44336),
+      gC = zC(44460),
+      yC = zC(44487),
+      kC = zC(44491),
+      GC = zC(44544),
+      vC = zC(44549),
+      pC = zC(44557),
+      nC = zC(44593),
+      MC = (zC(44598), zC(810)),
+      NC = zC(990),
+      iC = zC(1598),
+      tC = zC(29),
+      JC = zC(6490),
+      fC = zC(1992),
+      UC = zC(1918),
+      SC = zC(10396),
+      PC = zC(10407),
+      WC = zC(44606),
+      VC = zC(43134),
+      aC = zC(1449);
+    const HC = 1.2,
+      RC = .2,
+      OC = new Set(["Escape", "KeyG"]),
+      bC = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      ZU = "ArrowUp",
-      xU = new Set([...Object.keys(IU), ZU, "ArrowDown"]),
-      zU = 32,
-      BU = 1,
-      uU = 10,
-      YU = "F4",
-      NU = "Period",
-      LU = Math.PI / 2 - .001,
-      GU = Math.PI / 6,
-      SU = Math.PI / 6,
-      iU = 1.08,
-      jU = [{
+      xC = "ArrowUp",
+      ZC = new Set([...Object.keys(bC), xC, "ArrowDown"]),
+      EC = 32,
+      QC = 1,
+      DC = 10,
+      uC = "F4",
+      qC = "Period",
+      dC = Math.PI / 2 - .001,
+      hC = Math.PI / 6,
+      TC = Math.PI / 6,
+      BC = 1.08,
+      XC = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,224 +59,224 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      eU = 24,
-      QU = 7,
-      tU = 4,
-      JU = .01,
-      yU = 4;
+      mC = 24,
+      LC = 7,
+      lC = 4,
+      eC = .01,
+      sC = 4;
 
-    function kU(UU) {
-      return [UU.max[0] - UU.min[0] + 1, UU.max[1] - UU.min[1] + 1, UU.max[2] - UU.min[2] + 1]
+    function jC(CC) {
+      return [CC.max[0] - CC.min[0] + 1, CC.max[1] - CC.min[1] + 1, CC.max[2] - CC.min[2] + 1]
     }
 
-    function oU(UU) {
+    function KC(CC) {
       let {
-        heatmap: pU,
-        scale: aU,
-        fullyOpaqueFrom: cU,
-        bounds: XU,
-        fitBounds: dU,
-        schematic: HU,
-        controls: sU,
-        onStepTime: hU,
-        onShowAllTime: DU,
-        onTogglePlaying: vU,
-        getReadout: AU = null
-      } = UU;
+        heatmap: FC,
+        scale: zC,
+        fullyOpaqueFrom: wC,
+        bounds: cC,
+        fitBounds: gC,
+        schematic: yC,
+        controls: kC,
+        onStepTime: GC,
+        onShowAllTime: vC,
+        onTogglePlaying: pC,
+        getReadout: nC = null
+      } = CC;
       const {
-        t: MU
-      } = (0, KU.J)(), {
-        clientEscMenuOptions: zU
-      } = (0, VU.o)(["clientEscMenuOptions"]), BU = (0, EU.useRef)(null), uU = (0, EU.useRef)(null), GU = (0, EU.useRef)(null), SU = (0, bU.e)(BU), [iU, jU] = (0, EU.useState)(!1), [eU, QU] = (0, EU.useState)(!1), [tU, JU] = (0, EU.useState)(!0), yU = (0, EU.useRef)(!1), [oU, Up] = (0, EU.useState)(!1), pp = eU || !tU && oU, [ap, Xp] = (0, EU.useState)(!1), [Hp, hp] = (0, EU.useState)(!0), [Kp, bp] = (0, EU.useState)(null), Wp = XU.min, [qp, lp] = (0, EU.useState)(Wp);
-      qp[0] === Wp[0] && qp[1] === Wp[1] && qp[2] === Wp[2] || (lp(Wp), null !== Kp && bp({
-        ...Kp,
-        position: Tp(Kp.position, Tp(qp, fp(Wp, -1)))
+        t: NC
+      } = (0, iC.D)(), {
+        clientEscMenuOptions: EC
+      } = (0, tC.q)(["clientEscMenuOptions"]), QC = (0, IC.useRef)(null), DC = (0, IC.useRef)(null), hC = (0, IC.useRef)(null), TC = (0, JC.e)(QC), [BC, XC] = (0, IC.useState)(!1), [mC, LC] = (0, IC.useState)(!1), [lC, eC] = (0, IC.useState)(!0), sC = (0, IC.useRef)(!1), [KC, CF] = (0, IC.useState)(!1), FF = mC || !lC && KC, [zF, cF] = (0, IC.useState)(!1), [yF, GF] = (0, IC.useState)(!0), [iF, JF] = (0, IC.useState)(null), WF = cC.min, [VF, aF] = (0, IC.useState)(WF);
+      VF[0] === WF[0] && VF[1] === WF[1] && VF[2] === WF[2] || (aF(WF), null !== iF && JF({
+        ...iF,
+        position: SF(iF.position, SF(VF, PF(WF, -1)))
       }));
-      const Rp = (0, EU.useMemo)((() => kU(XU)), [XU]),
-        Fp = (0, EU.useMemo)((() => mU(pU, Wp)), [pU, Wp]),
-        Pp = RU * zU.cameraFOV / 100,
-        Ip = SU.height > 0 ? SU.width / SU.height : 1,
-        Zp = (0, EU.useMemo)((() => Dp(dU, Wp)), [dU, Wp]),
-        xp = vp(Zp, Ip, Pp),
-        zp = null !== Kp && void 0 !== Kp ? Kp : xp,
-        Bp = (0, EU.useRef)({
-          fittedView: xp,
-          fieldOfView: Pp,
-          mouseSensitivity: zU.mouseSensitivity,
-          canLock: tU
+      const HF = (0, IC.useMemo)((() => jC(cC)), [cC]),
+        RF = (0, IC.useMemo)((() => rC(FC, WF)), [FC, WF]),
+        OF = HC * EC.cameraFOV / 100,
+        bF = TC.height > 0 ? TC.width / TC.height : 1,
+        xF = (0, IC.useMemo)((() => vF(gC, WF)), [gC, WF]),
+        ZF = pF(xF, bF, OF),
+        EF = null !== iF && void 0 !== iF ? iF : ZF,
+        QF = (0, IC.useRef)({
+          fittedView: ZF,
+          fieldOfView: OF,
+          mouseSensitivity: EC.mouseSensitivity,
+          canLock: lC
         });
-      Bp.current = {
-        fittedView: xp,
-        fieldOfView: Pp,
-        mouseSensitivity: zU.mouseSensitivity,
-        canLock: tU
+      QF.current = {
+        fittedView: ZF,
+        fieldOfView: OF,
+        mouseSensitivity: EC.mouseSensitivity,
+        canLock: lC
       };
-      const Yp = (0, EU.useMemo)((() => {
-          if (!pp) return null;
-          const UU = (UU, aU, EU) => {
-              var cU, XU, dU;
-              return null !== (cU = null === (XU = pU.frequencies[UU + Wp[0]]) || void 0 === XU || null === (dU = XU[aU + Wp[1]]) || void 0 === dU ? void 0 : dU[EU + Wp[2]]) && void 0 !== cU ? cU : 0
+      const DF = (0, IC.useMemo)((() => {
+          if (!FF) return null;
+          const CC = (CC, zC, IC) => {
+              var wC, cC, gC;
+              return null !== (wC = null === (cC = FC.frequencies[CC + WF[0]]) || void 0 === cC || null === (gC = cC[zC + WF[1]]) || void 0 === gC ? void 0 : gC[IC + WF[2]]) && void 0 !== wC ? wC : 0
             },
-            EU = rp(zp.position, sp(zp), Rp, ((pU, EU, XU) => (0, TU.t)(UU(pU, EU, XU), aU, cU)));
-          return null === EU ? null : {
-            x: EU[0] + Wp[0],
-            y: EU[1] + Wp[1],
-            z: EU[2] + Wp[2],
-            value: UU(EU[0], EU[1], EU[2])
+            IC = UF(EF.position, kF(EF), HF, ((FC, IC, cC) => (0, SC.z)(CC(FC, IC, cC), zC, wC)));
+          return null === IC ? null : {
+            x: IC[0] + WF[0],
+            y: IC[1] + WF[1],
+            z: IC[2] + WF[2],
+            value: CC(IC[0], IC[1], IC[2])
           }
-        }), [pp, pU, Wp, zp, Rp, aU, cU]),
+        }), [FF, FC, WF, EF, HF, zC, wC]),
         {
-          keyHandlers: Np
-        } = (0, fU.d)({
-          isEnabled: pp,
-          claimedKeyCodes: xU,
-          gI: UU => {
-            bp((pU => Cp(null !== pU && void 0 !== pU ? pU : Bp.current.fittedView, UU)))
+          keyHandlers: uF
+        } = (0, PC.h)({
+          isEnabled: FF,
+          claimedKeyCodes: ZC,
+          pE: CC => {
+            JF((FC => fF(null !== FC && void 0 !== FC ? FC : QF.current.fittedView, CC)))
           },
-          onZoomChange: Xp
+          onZoomChange: cF
         });
-      (0, EU.useEffect)((() => {
-        const UU = uU.current;
-        if (!UU) return;
-        let pU;
+      (0, IC.useEffect)((() => {
+        const CC = DC.current;
+        if (!CC) return;
+        let FC;
         try {
-          pU = wU(UU, Bp.current.fieldOfView)
-        } catch (aU) {
-          return console.error("Failed to start the 3D heatmap", aU), void jU(!0)
+          FC = AC(CC, QF.current.fieldOfView)
+        } catch (zC) {
+          return console.error("Failed to start the 3D heatmap", zC), void XC(!0)
         }
-        return GU.current = pU, pU.engine.runRenderLoop((() => {
-          const UU = pU.camera;
-          UU.fov !== pU.targetFieldOfView && (UU.fov += (pU.targetFieldOfView - UU.fov) * (UU.fov > pU.targetFieldOfView ? .3 : .2), Math.abs(pU.targetFieldOfView - UU.fov) < 5e-4 && (UU.fov = pU.targetFieldOfView), pU.needsRender = !0), pU.needsRender && (pU.ip.render(), pU.needsRender = !pU.ip.isReady() || !pU.engine.areAllEffectsReady())
+        return hC.current = FC, FC.engine.runRenderLoop((() => {
+          const CC = FC.camera;
+          CC.fov !== FC.targetFieldOfView && (CC.fov += (FC.targetFieldOfView - CC.fov) * (CC.fov > FC.targetFieldOfView ? .3 : .2), Math.abs(FC.targetFieldOfView - CC.fov) < 5e-4 && (CC.fov = FC.targetFieldOfView), FC.needsRender = !0), FC.needsRender && (FC.OF.render(), FC.needsRender = !FC.OF.isReady() || !FC.engine.areAllEffectsReady())
         })), () => {
-          GU.current = null, pU.engine.dispose()
+          hC.current = null, FC.engine.dispose()
         }
-      }), []), (0, EU.useEffect)((() => {
-        const UU = uU.current;
-        if (!UU) return;
-        const pU = () => {
-            yU.current = !1, QU(document.pointerLockElement === UU)
+      }), []), (0, IC.useEffect)((() => {
+        const CC = DC.current;
+        if (!CC) return;
+        const FC = () => {
+            sC.current = !1, LC(document.pointerLockElement === CC)
           },
-          aU = () => {
-            yU.current && (yU.current = !1, JU(!1))
+          zC = () => {
+            sC.current && (sC.current = !1, eC(!1))
           },
-          EU = pU => {
-            const aU = !Bp.current.canLock && document.activeElement === UU && 0 !== (1 & pU.buttons);
-            if (document.pointerLockElement !== UU && !aU) return;
-            const EU = Bp.current.mouseSensitivity * qU.e;
-            bp((UU => Ap(null !== UU && void 0 !== UU ? UU : Bp.current.fittedView, pU.movementX * EU, pU.movementY * EU)))
+          IC = FC => {
+            const zC = !QF.current.canLock && document.activeElement === CC && 0 !== (1 & FC.buttons);
+            if (document.pointerLockElement !== CC && !zC) return;
+            const IC = QF.current.mouseSensitivity * VC.i;
+            JF((CC => nF(null !== CC && void 0 !== CC ? CC : QF.current.fittedView, FC.movementX * IC, FC.movementY * IC)))
           };
-        return document.addEventListener("pointerlockchange", pU), document.addEventListener("pointerlockerror", aU), document.addEventListener("pointermove", EU), () => {
-          document.removeEventListener("pointerlockchange", pU), document.removeEventListener("pointerlockerror", aU), document.removeEventListener("pointermove", EU), document.pointerLockElement === UU && (0, WU.b)()
+        return document.addEventListener("pointerlockchange", FC), document.addEventListener("pointerlockerror", zC), document.addEventListener("pointermove", IC), () => {
+          document.removeEventListener("pointerlockchange", FC), document.removeEventListener("pointerlockerror", zC), document.removeEventListener("pointermove", IC), document.pointerLockElement === CC && (0, WC.b)()
         }
-      }), []), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && 0 !== SU.width && 0 !== SU.height && (UU.engine.resize(), UU.needsRender = !0)
-      }), [SU.width, SU.height]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && (UU.targetFieldOfView = Pp * (ap ? FU : 1))
-      }), [Pp, ap]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && Ep(UU, Fp, aU, cU)
-      }), [Fp, aU, cU]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && OU(UU, XU.min)
-      }), [XU]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && cp(UU, HU, XU)
-      }), [HU, XU]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && null !== UU.chunkGrid && (UU.chunkGrid.isVisible = Hp, UU.needsRender = !0)
-      }), [Hp, XU]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && dp(UU, zp, Rp)
-      }), [zp, Rp]), (0, EU.useEffect)((() => {
-        const UU = GU.current;
-        null !== UU && (UU.targetOutline.isVisible = null !== Yp, null !== Yp && UU.targetOutline.position.set(Yp.x - Wp[0] + .5, Yp.y - Wp[1] + .5, Yp.z - Wp[2] + .5), UU.needsRender = !0)
-      }), [Yp, Wp]);
-      const Lp = () => {
-        const UU = uU.current;
-        null !== UU && document.pointerLockElement === UU ? (0, WU.b)() : null === UU || void 0 === UU || UU.blur()
+      }), []), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && 0 !== TC.width && 0 !== TC.height && (CC.engine.resize(), CC.needsRender = !0)
+      }), [TC.width, TC.height]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && (CC.targetFieldOfView = OF * (zF ? RC : 1))
+      }), [OF, zF]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && IF(CC, RF, zC, wC)
+      }), [RF, zC, wC]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && oC(CC, cC.min)
+      }), [cC]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && wF(CC, yC, cC)
+      }), [yC, cC]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && null !== CC.chunkGrid && (CC.chunkGrid.isVisible = yF, CC.needsRender = !0)
+      }), [yF, cC]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && gF(CC, EF, HF)
+      }), [EF, HF]), (0, IC.useEffect)((() => {
+        const CC = hC.current;
+        null !== CC && (CC.targetOutline.isVisible = null !== DF, null !== DF && CC.targetOutline.position.set(DF.x - WF[0] + .5, DF.y - WF[1] + .5, DF.z - WF[2] + .5), CC.needsRender = !0)
+      }), [DF, WF]);
+      const qF = () => {
+        const CC = DC.current;
+        null !== CC && document.pointerLockElement === CC ? (0, WC.b)() : null === CC || void 0 === CC || CC.blur()
       };
-      return (0, lU.jsxs)("div", {
+      return (0, aC.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: BU,
-        children: [(0, lU.jsx)("canvas", {
+        ref: QC,
+        children: [(0, aC.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
           "data-click-sound": "off",
-          ref: uU,
+          ref: DC,
           style: {
-            width: `${SU.width}px`,
-            height: `${SU.height}px`
+            width: `${TC.width}px`,
+            height: `${TC.height}px`
           },
           tabIndex: 0,
-          "aria-label": MU("3D heatmap"),
+          "aria-label": NC("3D heatmap"),
           onClick: () => {
-            const UU = uU.current;
-            if (null === UU) return;
-            if (UU.focus({
+            const CC = DC.current;
+            if (null === CC) return;
+            if (CC.focus({
                 preventScroll: !0
-              }), eU || !tU) return;
-            const pU = UU.requestPointerLock();
-            pU instanceof Promise ? pU.catch((UU => {
-              UU instanceof DOMException && ("WrongDocumentError" === UU.name || "NotSupportedError" === UU.name) && JU(!1)
-            })) : yU.current = !0
+              }), mC || !lC) return;
+            const FC = CC.requestPointerLock();
+            FC instanceof Promise ? FC.catch((CC => {
+              CC instanceof DOMException && ("WrongDocumentError" === CC.name || "NotSupportedError" === CC.name) && eC(!1)
+            })) : sC.current = !0
           },
-          ...Np,
-          onKeyDown: UU => {
-            if (pp && PU.has(UU.code)) return UU.preventDefault(), void Lp();
-            const pU = IU[UU.code];
-            return pp && void 0 !== pU ? (UU.preventDefault(), void hU(pU)) : pp && (0, fU.c)("replayPlayPause", UU.code) && !(0, fU.c)("Zoom", UU.code) ? (UU.preventDefault(), void(UU.repeat || vU())) : pp && UU.code === ZU ? (UU.preventDefault(), void DU()) : pp && UU.code === NU ? (UU.preventDefault(), void bp(null)) : pp && UU.code === YU ? (UU.preventDefault(), void hp((UU => !UU))) : void Np.onKeyDown(UU)
+          ...uF,
+          onKeyDown: CC => {
+            if (FF && OC.has(CC.code)) return CC.preventDefault(), void qF();
+            const FC = bC[CC.code];
+            return FF && void 0 !== FC ? (CC.preventDefault(), void GC(FC)) : FF && (0, PC.d)("replayPlayPause", CC.code) && !(0, PC.d)("Zoom", CC.code) ? (CC.preventDefault(), void(CC.repeat || pC())) : FF && CC.code === xC ? (CC.preventDefault(), void vC()) : FF && CC.code === qC ? (CC.preventDefault(), void JF(null)) : FF && CC.code === uC ? (CC.preventDefault(), void GF((CC => !CC))) : void uF.onKeyDown(CC)
           },
           onFocus: () => {
-            Up(!0)
+            CF(!0)
           },
           onBlur: () => {
-            Up(!1), Np.onBlur()
+            CF(!1), uF.onBlur()
           }
-        }), iU && (0, lU.jsx)("div", {
+        }), BC && (0, aC.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: MU("3D view isn't available in this browser.")
-        }), pp && (0, lU.jsx)("div", {
+          children: NC("3D view isn't available in this browser.")
+        }), FF && (0, aC.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, lU.jsx)("div", {
+        }), (0, aC.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: zp.position.map(((UU, pU) => (UU + Wp[pU]).toFixed(2))).join(" ")
-        }), Hp && (0, lU.jsx)(gU, {
-          heading: zp.heading,
-          pitch: zp.pitch,
-          onViewFrom: UU => {
-            const pU = fp(UU, -1),
-              aU = 0 === pU[1] ? {
-                heading: Math.atan2(pU[0], pU[2]),
+          children: EF.position.map(((CC, FC) => (CC + WF[FC]).toFixed(2))).join(" ")
+        }), yF && (0, aC.jsx)(YC, {
+          heading: EF.heading,
+          pitch: EF.pitch,
+          onViewFrom: CC => {
+            const FC = PF(CC, -1),
+              zC = 0 === FC[1] ? {
+                heading: Math.atan2(FC[0], FC[2]),
                 pitch: 0
               } : {
-                heading: zp.heading,
-                pitch: pU[1] < 0 ? LU : -LU
+                heading: EF.heading,
+                pitch: FC[1] < 0 ? dC : -dC
               };
-            bp(vp(Zp, Ip, Pp, aU))
+            JF(pF(xF, bF, OF, zC))
           },
-          onTurn: (UU, pU) => {
-            bp((aU => np(null !== aU && void 0 !== aU ? aU : Bp.current.fittedView, Vp(Zp), UU, pU)))
+          onTurn: (CC, FC) => {
+            JF((zC => MF(null !== zC && void 0 !== zC ? zC : QF.current.fittedView, tF(xF), CC, FC)))
           },
           onFlip: () => {
-            bp((UU => Mp(null !== UU && void 0 !== UU ? UU : Bp.current.fittedView, Vp(Zp))))
+            JF((CC => NF(null !== CC && void 0 !== CC ? CC : QF.current.fittedView, tF(xF))))
           }
-        }), null !== Yp && (0, lU.jsx)("div", {
+        }), null !== DF && (0, aC.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === AU ? MU("studio:heatmapBlockReadout", {
-            x: Yp.x,
-            y: Yp.y,
-            z: Yp.z,
-            count: (0, nU.H)(Yp.value)
-          }) : AU(Yp.x, Yp.y, Yp.z, Yp.value)
-        }), (0, lU.jsxs)("div", {
+          children: null === nC ? NC("studio:heatmapBlockReadout", {
+            x: DF.x,
+            y: DF.y,
+            z: DF.z,
+            count: (0, MC.J)(DF.value)
+          }) : nC(DF.x, DF.y, DF.z, DF.value)
+        }), (0, aC.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [sU, (0, lU.jsx)(CU.V, {
-            active: null === Kp,
+          children: [kC, (0, aC.jsx)(fC.bb, {
+            active: null === iF,
             onClick: () => {
-              bp(null)
+              JF(null)
             },
-            children: (0, lU.jsx)(rU.d, {
+            children: (0, aC.jsx)(UC.d, {
               name: "eye"
             })
           })]
@@ -284,522 +284,522 @@ export const modules = {
       })
     }
 
-    function gU(UU) {
+    function YC(CC) {
       let {
-        heading: pU,
-        pitch: aU,
-        onViewFrom: cU,
-        onTurn: XU,
-        onFlip: dU
-      } = UU;
+        heading: FC,
+        pitch: zC,
+        onViewFrom: wC,
+        onTurn: cC,
+        onFlip: gC
+      } = CC;
       const {
-        t: HU
-      } = (0, KU.J)(), sU = (0, EU.useRef)(null), hU = sp({
-        heading: pU,
-        pitch: aU
-      }), DU = hp(pU), vU = qp(hU, DU), AU = eU + QU + 2, nU = jU.flatMap((UU => [1, -1].map((pU => {
-        const aU = fp(UU.direction, pU);
+        t: yC
+      } = (0, iC.D)(), kC = (0, IC.useRef)(null), GC = kF({
+        heading: FC,
+        pitch: zC
+      }), vC = GF(FC), pC = VF(GC, vC), nC = mC + LC + 2, MC = XC.flatMap((CC => [1, -1].map((FC => {
+        const zC = PF(CC.direction, FC);
         return {
-          ...UU,
-          sign: pU,
-          direction: aU,
-          endX: AU + Wp(aU, DU) * eU,
-          endY: AU - Wp(aU, vU) * eU,
-          depth: Wp(aU, hU)
+          ...CC,
+          sign: FC,
+          direction: zC,
+          endX: nC + WF(zC, vC) * mC,
+          endY: nC - WF(zC, pC) * mC,
+          depth: WF(zC, GC)
         }
-      })))).sort(((UU, pU) => pU.depth - UU.depth));
-      return (0, lU.jsxs)("svg", {
+      })))).sort(((CC, FC) => FC.depth - CC.depth));
+      return (0, aC.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * AU,
-        height: 2 * AU,
+        width: 2 * nC,
+        height: 2 * nC,
         "aria-hidden": !0,
-        onPointerDown: UU => {
-          var pU, aU;
-          UU.currentTarget.setPointerCapture(UU.pointerId);
-          const EU = UU.target,
-            cU = EU.getAttribute("data-end");
-          sU.current = {
-            pointerId: UU.pointerId,
-            x: UU.clientX,
-            y: UU.clientY,
+        onPointerDown: CC => {
+          var FC, zC;
+          CC.currentTarget.setPointerCapture(CC.pointerId);
+          const IC = CC.target,
+            wC = IC.getAttribute("data-end");
+          kC.current = {
+            pointerId: CC.pointerId,
+            x: CC.clientX,
+            y: CC.clientY,
             travel: 0,
-            side: null === cU ? null : null !== (pU = null === (aU = nU[Number(cU)]) || void 0 === aU ? void 0 : aU.direction) && void 0 !== pU ? pU : null,
-            isOnMiddle: EU.hasAttribute("data-middle")
+            side: null === wC ? null : null !== (FC = null === (zC = MC[Number(wC)]) || void 0 === zC ? void 0 : zC.direction) && void 0 !== FC ? FC : null,
+            isOnMiddle: IC.hasAttribute("data-middle")
           }
         },
-        onPointerMove: UU => {
-          const pU = sU.current;
-          if (null === pU || pU.pointerId !== UU.pointerId) return;
-          const aU = UU.clientX - pU.x,
-            EU = UU.clientY - pU.y;
-          pU.x = UU.clientX, pU.y = UU.clientY, pU.travel += Math.abs(aU) + Math.abs(EU), pU.travel >= yU && XU(aU, EU)
+        onPointerMove: CC => {
+          const FC = kC.current;
+          if (null === FC || FC.pointerId !== CC.pointerId) return;
+          const zC = CC.clientX - FC.x,
+            IC = CC.clientY - FC.y;
+          FC.x = CC.clientX, FC.y = CC.clientY, FC.travel += Math.abs(zC) + Math.abs(IC), FC.travel >= sC && cC(zC, IC)
         },
-        onPointerUp: UU => {
-          const pU = sU.current;
-          sU.current = null, null === pU || pU.pointerId !== UU.pointerId || pU.travel >= yU || (null !== pU.side ? cU(pU.side) : pU.isOnMiddle && dU())
+        onPointerUp: CC => {
+          const FC = kC.current;
+          kC.current = null, null === FC || FC.pointerId !== CC.pointerId || FC.travel >= sC || (null !== FC.side ? wC(FC.side) : FC.isOnMiddle && gC())
         },
         onPointerCancel: () => {
-          sU.current = null
+          kC.current = null
         },
-        children: [nU.map(((UU, pU) => {
-          const aU = UU.sign > 0;
-          return (0, lU.jsxs)("g", {
-            children: [(0, lU.jsx)("line", {
-              x1: AU,
-              y1: AU,
-              x2: UU.endX,
-              y2: UU.endY,
-              stroke: UU.colour,
-              strokeOpacity: aU ? 1 : .5,
+        children: [MC.map(((CC, FC) => {
+          const zC = CC.sign > 0;
+          return (0, aC.jsxs)("g", {
+            children: [(0, aC.jsx)("line", {
+              x1: nC,
+              y1: nC,
+              x2: CC.endX,
+              y2: CC.endY,
+              stroke: CC.colour,
+              strokeOpacity: zC ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, lU.jsx)("circle", {
+            }), (0, aC.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": pU,
-              cx: UU.endX,
-              cy: UU.endY,
-              r: aU ? QU : QU - 1,
-              fill: UU.colour,
-              fillOpacity: aU ? 1 : .3,
-              stroke: UU.colour,
-              strokeWidth: aU ? 0 : 1.5,
-              children: (0, lU.jsx)("title", {
-                children: `${HU("View from")} ${aU?"+":"\u2212"}${UU.name}`
+              "data-end": FC,
+              cx: CC.endX,
+              cy: CC.endY,
+              r: zC ? LC : LC - 1,
+              fill: CC.colour,
+              fillOpacity: zC ? 1 : .3,
+              stroke: CC.colour,
+              strokeWidth: zC ? 0 : 1.5,
+              children: (0, aC.jsx)("title", {
+                children: `${yC("View from")} ${zC?"+":"\u2212"}${CC.name}`
               })
-            }), aU && (0, lU.jsx)("text", {
+            }), zC && (0, aC.jsx)("text", {
               pointerEvents: "none",
-              x: UU.endX,
-              y: UU.endY,
+              x: CC.endX,
+              y: CC.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: UU.name
+              children: CC.name
             })]
-          }, `${aU?"+":"-"}${UU.name}`)
-        })), (0, lU.jsx)("circle", {
+          }, `${zC?"+":"-"}${CC.name}`)
+        })), (0, aC.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: AU,
-          cy: AU,
-          r: tU,
+          cx: nC,
+          cy: nC,
+          r: lC,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, lU.jsx)("title", {
-            children: HU("View from the opposite side")
+          children: (0, aC.jsx)("title", {
+            children: yC("View from the opposite side")
           })
         })]
       })
     }
 
-    function mU(UU, pU) {
-      const aU = [],
-        EU = [];
-      for (const [cU, XU] of Object.entries(UU.frequencies)) {
-        const UU = Number(cU);
-        for (const [cU, dU] of Object.entries(XU)) {
-          const XU = Number(cU);
-          for (const [cU, HU] of Object.entries(dU)) HU <= 0 || (aU.push(UU - pU[0], XU - pU[1], Number(cU) - pU[2]), EU.push(HU))
+    function rC(CC, FC) {
+      const zC = [],
+        IC = [];
+      for (const [wC, cC] of Object.entries(CC.frequencies)) {
+        const CC = Number(wC);
+        for (const [wC, gC] of Object.entries(cC)) {
+          const cC = Number(wC);
+          for (const [wC, yC] of Object.entries(gC)) yC <= 0 || (zC.push(CC - FC[0], cC - FC[1], Number(wC) - FC[2]), IC.push(yC))
         }
       }
       return {
-        positions: Int32Array.from(aU),
-        values: Float64Array.from(EU),
-        count: EU.length
+        positions: Int32Array.from(zC),
+        values: Float64Array.from(IC),
+        count: IC.length
       }
     }
 
-    function wU(UU, pU) {
-      const aU = new cU.c(UU, !0, {
+    function AC(CC, FC) {
+      const zC = new wC.d(CC, !0, {
           stencil: !1
         }, !0),
-        EU = new XU.c(aU),
-        [nU, MU, KU] = TU.G;
-      EU.clearColor = new hU.f(nU / 255, MU / 255, KU / 255, 1);
-      const VU = new dU.e("Heatmap3DCamera", DU.c.Zero(), EU);
-      VU.fov = pU, VU.minZ = .05;
-      const bU = new HU.d("Heatmap3DLight", new DU.c(.4, 1, -.6), EU);
-      bU.diffuse = hU.e.White(), bU.groundColor = hU.e.Black(), bU.specular = hU.e.Black();
-      const CU = new sU.e("Heatmap3DCellMaterial", EU);
-      CU.diffuseColor = new hU.e(.4, .4, .4), CU.emissiveColor = new hU.e(.62, .62, .62), CU.specularColor = hU.e.Black();
-      const rU = (0, vU.c)("Heatmap3DCells", {
+        IC = new cC.b(zC),
+        [MC, NC, iC] = SC.O;
+      IC.clearColor = new GC.h(MC / 255, NC / 255, iC / 255, 1);
+      const tC = new gC.d("Heatmap3DCamera", vC.b.Zero(), IC);
+      tC.fov = FC, tC.minZ = .05;
+      const JC = new yC.d("Heatmap3DLight", new vC.b(.4, 1, -.6), IC);
+      JC.diffuse = GC.e.White(), JC.groundColor = GC.e.Black(), JC.specular = GC.e.Black();
+      const fC = new kC.b("Heatmap3DCellMaterial", IC);
+      fC.diffuseColor = new GC.e(.4, .4, .4), fC.emissiveColor = new GC.e(.62, .62, .62), fC.specularColor = GC.e.Black();
+      const UC = (0, pC.e)("Heatmap3DCells", {
         size: 1
-      }, EU);
-      rU.material = CU, rU.jB = !1, rU.pY = !0, rU.isVisible = !1;
-      const fU = (0, vU.c)("Heatmap3DTranslucentCells", {
+      }, IC);
+      UC.material = fC, UC.lD = !1, UC.eD = !0, UC.isVisible = !1;
+      const PC = (0, pC.e)("Heatmap3DTranslucentCells", {
         size: 1
-      }, EU);
-      fU.material = CU, fU.hasVertexAlpha = !0, fU.jB = !1, fU.pY = !0, fU.isVisible = !1;
-      const WU = new sU.e("Heatmap3DSchematicMaterial", EU);
-      WU.diffuseColor = new hU.e(.6, .6, .6), WU.emissiveColor = new hU.e(.4, .4, .4), WU.specularColor = hU.e.Black();
-      const qU = (0, vU.c)("Heatmap3DSchematicBlocks", {
+      }, IC);
+      PC.material = fC, PC.hasVertexAlpha = !0, PC.lD = !1, PC.eD = !0, PC.isVisible = !1;
+      const WC = new kC.b("Heatmap3DSchematicMaterial", IC);
+      WC.diffuseColor = new GC.e(.6, .6, .6), WC.emissiveColor = new GC.e(.4, .4, .4), WC.specularColor = GC.e.Black();
+      const VC = (0, pC.e)("Heatmap3DSchematicBlocks", {
         size: 1
-      }, EU);
-      qU.material = WU, qU.jB = !1, qU.pY = !0, qU.isVisible = !1;
-      const lU = (0, AU.b)("Heatmap3DTarget", {
-        lines: Hp([-.52, -.52, -.52], [.52, .52, .52])
-      }, EU);
-      return lU.color = new hU.e(.06, .14, .23), lU.renderingGroupId = 1, lU.jB = !1, lU.isVisible = !1, {
-        engine: aU,
-        ip: EU,
-        camera: VU,
-        cells: rU,
-        translucentCells: fU,
+      }, IC);
+      VC.material = WC, VC.lD = !1, VC.eD = !0, VC.isVisible = !1;
+      const aC = (0, nC.e)("Heatmap3DTarget", {
+        lines: yF([-.52, -.52, -.52], [.52, .52, .52])
+      }, IC);
+      return aC.color = new GC.e(.06, .14, .23), aC.renderingGroupId = 1, aC.lD = !1, aC.isVisible = !1, {
+        engine: zC,
+        OF: IC,
+        camera: tC,
+        cells: UC,
+        translucentCells: PC,
         translucent: {
-          YF: new Float32Array(0),
+          wZ: new Float32Array(0),
           colours: new Float32Array(0),
           count: 0
         },
         translucentSortedFrom: null,
-        schematicBlocks: qU,
-        targetOutline: lU,
+        schematicBlocks: VC,
+        targetOutline: aC,
         chunkGrid: null,
         chunkGridCentre: null,
         chunkGridOrigin: null,
-        targetFieldOfView: pU,
+        targetFieldOfView: FC,
         needsRender: !0
       }
     }
 
-    function OU(UU, pU) {
-      UU.chunkGridOrigin = pU, UU.chunkGridCentre = null, Up(UU)
+    function oC(CC, FC) {
+      CC.chunkGridOrigin = FC, CC.chunkGridCentre = null, CF(CC)
     }
 
-    function Up(UU) {
-      var pU, aU, EU;
+    function CF(CC) {
+      var FC, zC, IC;
       const {
-        chunkGridOrigin: cU,
-        camera: XU
-      } = UU;
-      if (null === cU) return;
-      const dU = [XU.position.x, XU.position.y, XU.position.z],
-        HU = [0, 2].map((UU => Math.floor((dU[UU] + cU[UU]) / MU.f.vA))),
-        sU = UU.chunkGridCentre;
-      if (null !== sU && sU.every(((UU, pU) => UU === HU[pU]))) return;
-      const vU = null === (pU = null === (aU = UU.chunkGrid) || void 0 === aU ? void 0 : aU.isVisible) || void 0 === pU || pU;
-      null === (EU = UU.chunkGrid) || void 0 === EU || EU.dispose();
-      const [nU, KU] = [0, 2].map(((UU, pU) => {
-        const aU = [];
-        for (let EU = HU[pU] - uU; EU <= HU[pU] + uU + 1; EU++) aU.push(EU * MU.f.vA - cU[UU]);
-        return aU
-      })), VU = -cU[1], bU = [];
-      for (const hU of KU) bU.push([new DU.c(nU[0], VU, hU), new DU.c(nU[nU.length - 1], VU, hU)]);
-      for (const hU of nU) bU.push([new DU.c(hU, VU, KU[0]), new DU.c(hU, VU, KU[KU.length - 1])]);
-      const CU = (0, AU.b)("Heatmap3DChunkGrid", {
-        lines: bU
-      }, UU.ip);
-      CU.color = new hU.e(.45, .6, .78), CU.jB = !1, CU.isVisible = vU, UU.chunkGrid = CU, UU.chunkGridCentre = HU, UU.needsRender = !0
+        chunkGridOrigin: wC,
+        camera: cC
+      } = CC;
+      if (null === wC) return;
+      const gC = [cC.position.x, cC.position.y, cC.position.z],
+        yC = [0, 2].map((CC => Math.floor((gC[CC] + wC[CC]) / NC.j.yn))),
+        kC = CC.chunkGridCentre;
+      if (null !== kC && kC.every(((CC, FC) => CC === yC[FC]))) return;
+      const pC = null === (FC = null === (zC = CC.chunkGrid) || void 0 === zC ? void 0 : zC.isVisible) || void 0 === FC || FC;
+      null === (IC = CC.chunkGrid) || void 0 === IC || IC.dispose();
+      const [MC, iC] = [0, 2].map(((CC, FC) => {
+        const zC = [];
+        for (let IC = yC[FC] - DC; IC <= yC[FC] + DC + 1; IC++) zC.push(IC * NC.j.yn - wC[CC]);
+        return zC
+      })), tC = -wC[1], JC = [];
+      for (const GC of iC) JC.push([new vC.b(MC[0], tC, GC), new vC.b(MC[MC.length - 1], tC, GC)]);
+      for (const GC of MC) JC.push([new vC.b(GC, tC, iC[0]), new vC.b(GC, tC, iC[iC.length - 1])]);
+      const fC = (0, nC.e)("Heatmap3DChunkGrid", {
+        lines: JC
+      }, CC.OF);
+      fC.color = new GC.e(.45, .6, .78), fC.lD = !1, fC.isVisible = pC, CC.chunkGrid = fC, CC.chunkGridCentre = yC, CC.needsRender = !0
     }
 
-    function pp(UU, pU) {
-      const aU = new Float32Array(16 * pU);
-      for (let EU = 0; EU < pU; EU++) {
-        const pU = 16 * EU;
-        aU[pU] = 1, aU[pU + 5] = 1, aU[pU + 10] = 1, aU[pU + 12] = UU[3 * EU], aU[pU + 13] = UU[3 * EU + 1], aU[pU + 14] = UU[3 * EU + 2], aU[pU + 15] = 1
+    function FF(CC, FC) {
+      const zC = new Float32Array(16 * FC);
+      for (let IC = 0; IC < FC; IC++) {
+        const FC = 16 * IC;
+        zC[FC] = 1, zC[FC + 5] = 1, zC[FC + 10] = 1, zC[FC + 12] = CC[3 * IC], zC[FC + 13] = CC[3 * IC + 1], zC[FC + 14] = CC[3 * IC + 2], zC[FC + 15] = 1
       }
-      return aU
+      return zC
     }
 
-    function ap(UU, pU, aU, EU) {
-      UU.aY("matrix", pp(pU, EU), 16, !0), UU.aY("color", aU, 4, !0), UU.isVisible = EU > 0
+    function zF(CC, FC, zC, IC) {
+      CC.rD("matrix", FF(FC, IC), 16, !0), CC.rD("color", zC, 4, !0), CC.isVisible = IC > 0
     }
 
-    function Ep(UU, pU, aU, EU) {
-      const cU = [],
-        XU = [],
-        dU = [],
-        HU = [];
-      for (let sU = 0; sU < pU.count; sU++) {
-        const UU = pU.values[sU],
-          hU = (0, TU.t)(UU, aU, EU);
-        if (hU <= 0) continue;
-        const [DU, vU, AU] = (0, TU.m)((0, TU.A)(UU, aU)), nU = hU >= 1;
-        (nU ? cU : dU).push(pU.positions[3 * sU] + .5, pU.positions[3 * sU + 1] + .5, pU.positions[3 * sU + 2] + .5), (nU ? XU : HU).push(DU / 255, vU / 255, AU / 255, hU)
+    function IF(CC, FC, zC, IC) {
+      const wC = [],
+        cC = [],
+        gC = [],
+        yC = [];
+      for (let kC = 0; kC < FC.count; kC++) {
+        const CC = FC.values[kC],
+          GC = (0, SC.z)(CC, zC, IC);
+        if (GC <= 0) continue;
+        const [vC, pC, nC] = (0, SC.s)((0, SC.H)(CC, zC)), MC = GC >= 1;
+        (MC ? wC : gC).push(FC.positions[3 * kC] + .5, FC.positions[3 * kC + 1] + .5, FC.positions[3 * kC + 2] + .5), (MC ? cC : yC).push(vC / 255, pC / 255, nC / 255, GC)
       }
-      ap(UU.cells, Float32Array.from(cU), Float32Array.from(XU), XU.length / 4), UU.translucent = {
-        YF: Float32Array.from(dU),
-        colours: Float32Array.from(HU),
-        count: HU.length / 4
-      }, UU.translucentSortedFrom = null, Xp(UU), UU.needsRender = !0
+      zF(CC.cells, Float32Array.from(wC), Float32Array.from(cC), cC.length / 4), CC.translucent = {
+        wZ: Float32Array.from(gC),
+        colours: Float32Array.from(yC),
+        count: yC.length / 4
+      }, CC.translucentSortedFrom = null, cF(CC), CC.needsRender = !0
     }
 
-    function cp(UU, pU, aU) {
-      const EU = [],
-        cU = [];
-      if (null !== pU) {
+    function wF(CC, FC, zC) {
+      const IC = [],
+        wC = [];
+      if (null !== FC) {
         const {
-          positions: UU,
-          colours: XU,
-          count: dU
-        } = pU.surface;
-        for (let pU = 0; pU < dU; pU++) {
-          const dU = [UU[3 * pU], UU[3 * pU + 1], UU[3 * pU + 2]];
-          [0, 1, 2].every((UU => dU[UU] >= aU.min[UU] - zU && dU[UU] <= aU.max[UU] + zU)) && (EU.push(dU[0] - aU.min[0] + .5, dU[1] - aU.min[1] + .5, dU[2] - aU.min[2] + .5), cU.push(XU[3 * pU] / 255, XU[3 * pU + 1] / 255, XU[3 * pU + 2] / 255, 1))
+          positions: CC,
+          colours: cC,
+          count: gC
+        } = FC.surface;
+        for (let FC = 0; FC < gC; FC++) {
+          const gC = [CC[3 * FC], CC[3 * FC + 1], CC[3 * FC + 2]];
+          [0, 1, 2].every((CC => gC[CC] >= zC.min[CC] - EC && gC[CC] <= zC.max[CC] + EC)) && (IC.push(gC[0] - zC.min[0] + .5, gC[1] - zC.min[1] + .5, gC[2] - zC.min[2] + .5), wC.push(cC[3 * FC] / 255, cC[3 * FC + 1] / 255, cC[3 * FC + 2] / 255, 1))
         }
       }
-      ap(UU.schematicBlocks, Float32Array.from(EU), Float32Array.from(cU), cU.length / 4), UU.needsRender = !0
+      zF(CC.schematicBlocks, Float32Array.from(IC), Float32Array.from(wC), wC.length / 4), CC.needsRender = !0
     }
 
-    function Xp(UU) {
+    function cF(CC) {
       const {
-        camera: pU,
-        translucent: aU
-      } = UU, EU = [pU.position.x, pU.position.y, pU.position.z], cU = UU.translucentSortedFrom;
-      if (null !== cU && Math.hypot(EU[0] - cU[0], EU[1] - cU[1], EU[2] - cU[2]) < BU) return;
-      UU.translucentSortedFrom = EU;
-      const XU = new Float64Array(aU.count),
-        dU = new Uint32Array(aU.count);
-      for (let hU = 0; hU < aU.count; hU++) {
-        const UU = aU.YF[3 * hU] - EU[0],
-          pU = aU.YF[3 * hU + 1] - EU[1],
-          cU = aU.YF[3 * hU + 2] - EU[2];
-        XU[hU] = UU * UU + pU * pU + cU * cU, dU[hU] = hU
+        camera: FC,
+        translucent: zC
+      } = CC, IC = [FC.position.x, FC.position.y, FC.position.z], wC = CC.translucentSortedFrom;
+      if (null !== wC && Math.hypot(IC[0] - wC[0], IC[1] - wC[1], IC[2] - wC[2]) < QC) return;
+      CC.translucentSortedFrom = IC;
+      const cC = new Float64Array(zC.count),
+        gC = new Uint32Array(zC.count);
+      for (let GC = 0; GC < zC.count; GC++) {
+        const CC = zC.wZ[3 * GC] - IC[0],
+          FC = zC.wZ[3 * GC + 1] - IC[1],
+          wC = zC.wZ[3 * GC + 2] - IC[2];
+        cC[GC] = CC * CC + FC * FC + wC * wC, gC[GC] = GC
       }
-      dU.sort(((UU, pU) => XU[pU] - XU[UU]));
-      const HU = new Float32Array(3 * aU.count),
-        sU = new Float32Array(4 * aU.count);
-      dU.forEach(((UU, pU) => {
-        HU.set(aU.YF.subarray(3 * UU, 3 * UU + 3), 3 * pU), sU.set(aU.colours.subarray(4 * UU, 4 * UU + 4), 4 * pU)
-      })), ap(UU.translucentCells, HU, sU, aU.count), UU.needsRender = !0
+      gC.sort(((CC, FC) => cC[FC] - cC[CC]));
+      const yC = new Float32Array(3 * zC.count),
+        kC = new Float32Array(4 * zC.count);
+      gC.forEach(((CC, FC) => {
+        yC.set(zC.wZ.subarray(3 * CC, 3 * CC + 3), 3 * FC), kC.set(zC.colours.subarray(4 * CC, 4 * CC + 4), 4 * FC)
+      })), zF(CC.translucentCells, yC, kC, zC.count), CC.needsRender = !0
     }
 
-    function dp(UU, pU, aU) {
+    function gF(CC, FC, zC) {
       const {
-        camera: EU
-      } = UU;
-      EU.position.set(pU.position[0], pU.position[1], pU.position[2]), EU.rotation.set(pU.pitch, pU.heading, 0);
-      const cU = (uU + 1) * MU.f.vA * Math.sqrt(3);
-      EU.maxZ = Math.max(cU, Math.hypot(...Tp(pU.position, fp(Vp({
+        camera: IC
+      } = CC;
+      IC.position.set(FC.position[0], FC.position[1], FC.position[2]), IC.rotation.set(FC.pitch, FC.heading, 0);
+      const wC = (DC + 1) * NC.j.yn * Math.sqrt(3);
+      IC.maxZ = Math.max(wC, Math.hypot(...SF(FC.position, PF(tF({
         min: [0, 0, 0],
-        max: aU
-      }), -1))) + 2 * Math.hypot(...aU)), Up(UU), Xp(UU), UU.needsRender = !0
+        max: zC
+      }), -1))) + 2 * Math.hypot(...zC)), CF(CC), cF(CC), CC.needsRender = !0
     }
 
-    function Hp(UU, pU) {
-      const aU = (aU, EU, cU) => new DU.c(0 === aU ? UU[0] : pU[0], 0 === EU ? UU[1] : pU[1], 0 === cU ? UU[2] : pU[2]),
-        EU = [];
-      for (const cU of [0, 1])
-        for (const UU of [0, 1]) EU.push([aU(0, cU, UU), aU(1, cU, UU)], [aU(cU, 0, UU), aU(cU, 1, UU)], [aU(cU, UU, 0), aU(cU, UU, 1)]);
-      return EU
+    function yF(CC, FC) {
+      const zC = (zC, IC, wC) => new vC.b(0 === zC ? CC[0] : FC[0], 0 === IC ? CC[1] : FC[1], 0 === wC ? CC[2] : FC[2]),
+        IC = [];
+      for (const wC of [0, 1])
+        for (const CC of [0, 1]) IC.push([zC(0, wC, CC), zC(1, wC, CC)], [zC(wC, 0, CC), zC(wC, 1, CC)], [zC(wC, CC, 0), zC(wC, CC, 1)]);
+      return IC
     }
 
-    function sp(UU) {
-      return [Math.sin(UU.heading) * Math.cos(UU.pitch), -Math.sin(UU.pitch), Math.cos(UU.heading) * Math.cos(UU.pitch)]
+    function kF(CC) {
+      return [Math.sin(CC.heading) * Math.cos(CC.pitch), -Math.sin(CC.pitch), Math.cos(CC.heading) * Math.cos(CC.pitch)]
     }
 
-    function hp(UU) {
-      return [Math.cos(UU), 0, -Math.sin(UU)]
+    function GF(CC) {
+      return [Math.cos(CC), 0, -Math.sin(CC)]
     }
 
-    function Dp(UU, pU) {
+    function vF(CC, FC) {
       return {
-        min: [UU.min[0] - pU[0], UU.min[1] - pU[1], UU.min[2] - pU[2]],
-        max: [UU.max[0] - pU[0] + 1, UU.max[1] - pU[1] + 1, UU.max[2] - pU[2] + 1]
+        min: [CC.min[0] - FC[0], CC.min[1] - FC[1], CC.min[2] - FC[2]],
+        max: [CC.max[0] - FC[0] + 1, CC.max[1] - FC[1] + 1, CC.max[2] - FC[2] + 1]
       }
     }
 
-    function vp(UU, pU, aU) {
-      let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: GU,
-        pitch: SU
+    function pF(CC, FC, zC) {
+      let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: hC,
+        pitch: TC
       };
-      const cU = [UU.max[0] - UU.min[0], UU.max[1] - UU.min[1], UU.max[2] - UU.min[2]],
-        XU = sp(EU),
-        dU = hp(EU.heading),
-        HU = qp(XU, dU),
-        sU = Math.tan(aU / 2),
-        hU = sU * pU;
-      let DU = 1;
-      for (const vU of [-cU[0] / 2, cU[0] / 2])
-        for (const UU of [-cU[1] / 2, cU[1] / 2])
-          for (const pU of [-cU[2] / 2, cU[2] / 2]) {
-            const aU = [vU, UU, pU],
-              EU = Wp(aU, XU);
-            DU = Math.max(DU, Math.abs(Wp(aU, dU)) / hU - EU, Math.abs(Wp(aU, HU)) / sU - EU)
+      const wC = [CC.max[0] - CC.min[0], CC.max[1] - CC.min[1], CC.max[2] - CC.min[2]],
+        cC = kF(IC),
+        gC = GF(IC.heading),
+        yC = VF(cC, gC),
+        kC = Math.tan(zC / 2),
+        GC = kC * FC;
+      let vC = 1;
+      for (const pC of [-wC[0] / 2, wC[0] / 2])
+        for (const CC of [-wC[1] / 2, wC[1] / 2])
+          for (const FC of [-wC[2] / 2, wC[2] / 2]) {
+            const zC = [pC, CC, FC],
+              IC = WF(zC, cC);
+            vC = Math.max(vC, Math.abs(WF(zC, gC)) / GC - IC, Math.abs(WF(zC, yC)) / kC - IC)
           }
       return {
-        position: Tp([UU.min[0] + cU[0] / 2, UU.min[1] + cU[1] / 2, UU.min[2] + cU[2] / 2], fp(XU, -DU * iU)),
-        heading: EU.heading,
-        pitch: EU.pitch
+        position: SF([CC.min[0] + wC[0] / 2, CC.min[1] + wC[1] / 2, CC.min[2] + wC[2] / 2], PF(cC, -vC * BC)),
+        heading: IC.heading,
+        pitch: IC.pitch
       }
     }
 
-    function Ap(UU, pU, aU) {
-      const EU = 2 * Math.PI;
+    function nF(CC, FC, zC) {
+      const IC = 2 * Math.PI;
       return {
-        ...UU,
-        heading: ((UU.heading + pU) % EU + EU) % EU,
-        pitch: Math.max(-LU, Math.min(LU, UU.pitch + aU))
+        ...CC,
+        heading: ((CC.heading + FC) % IC + IC) % IC,
+        pitch: Math.max(-dC, Math.min(dC, CC.pitch + zC))
       }
     }
 
-    function np(UU, pU, aU, EU) {
-      return Kp(UU, pU, {
-        heading: UU.heading + aU * JU,
-        pitch: Math.max(-LU, Math.min(LU, UU.pitch + EU * JU))
+    function MF(CC, FC, zC, IC) {
+      return iF(CC, FC, {
+        heading: CC.heading + zC * eC,
+        pitch: Math.max(-dC, Math.min(dC, CC.pitch + IC * eC))
       })
     }
 
-    function Mp(UU, pU) {
-      return Kp(UU, pU, {
-        heading: UU.heading + Math.PI,
-        pitch: -UU.pitch
+    function NF(CC, FC) {
+      return iF(CC, FC, {
+        heading: CC.heading + Math.PI,
+        pitch: -CC.pitch
       })
     }
 
-    function Kp(UU, pU, aU) {
-      const EU = bp(UU),
-        cU = bp(aU),
-        XU = Tp(UU.position, fp(pU, -1)),
-        dU = [0, 1, 2].reduce(((UU, pU) => Tp(UU, fp(cU[pU], Wp(XU, EU[pU])))), [0, 0, 0]);
+    function iF(CC, FC, zC) {
+      const IC = JF(CC),
+        wC = JF(zC),
+        cC = SF(CC.position, PF(FC, -1)),
+        gC = [0, 1, 2].reduce(((CC, FC) => SF(CC, PF(wC[FC], WF(cC, IC[FC])))), [0, 0, 0]);
       return {
-        position: Tp(pU, dU),
-        heading: aU.heading,
-        pitch: aU.pitch
+        position: SF(FC, gC),
+        heading: zC.heading,
+        pitch: zC.pitch
       }
     }
 
-    function Vp(UU) {
-      return fp(Tp(UU.min, UU.max), .5)
+    function tF(CC) {
+      return PF(SF(CC.min, CC.max), .5)
     }
 
-    function bp(UU) {
-      const pU = sp(UU),
-        aU = hp(UU.heading);
-      return [pU, aU, qp(pU, aU)]
+    function JF(CC) {
+      const FC = kF(CC),
+        zC = GF(CC.heading);
+      return [FC, zC, VF(FC, zC)]
     }
 
-    function Cp(UU, pU) {
-      const aU = Tp(Tp(fp([Math.sin(UU.heading), 0, Math.cos(UU.heading)], pU.forward), fp(hp(UU.heading), pU.right)), [0, pU.up, 0]);
+    function fF(CC, FC) {
+      const zC = SF(SF(PF([Math.sin(CC.heading), 0, Math.cos(CC.heading)], FC.forward), PF(GF(CC.heading), FC.right)), [0, FC.up, 0]);
       return {
-        ...UU,
-        position: Tp(UU.position, aU)
+        ...CC,
+        position: SF(CC.position, zC)
       }
     }
 
-    function rp(UU, pU, aU, EU) {
-      let cU = 0,
-        XU = 1 / 0;
-      for (const vU of [0, 1, 2]) {
-        if (0 === pU[vU]) {
-          if (UU[vU] < 0 || UU[vU] > aU[vU]) return null;
+    function UF(CC, FC, zC, IC) {
+      let wC = 0,
+        cC = 1 / 0;
+      for (const pC of [0, 1, 2]) {
+        if (0 === FC[pC]) {
+          if (CC[pC] < 0 || CC[pC] > zC[pC]) return null;
           continue
         }
-        const EU = (0 - UU[vU]) / pU[vU],
-          dU = (aU[vU] - UU[vU]) / pU[vU];
-        cU = Math.max(cU, Math.min(EU, dU)), XU = Math.min(XU, Math.max(EU, dU))
+        const IC = (0 - CC[pC]) / FC[pC],
+          gC = (zC[pC] - CC[pC]) / FC[pC];
+        wC = Math.max(wC, Math.min(IC, gC)), cC = Math.min(cC, Math.max(IC, gC))
       }
-      if (cU > XU) return null;
-      const dU = [0, 1, 2].map((EU => Math.min(aU[EU] - 1, Math.max(0, Math.floor(UU[EU] + pU[EU] * cU))))),
-        HU = [0, 1, 2].map((UU => Math.sign(pU[UU]))),
-        sU = [0, 1, 2].map((aU => {
-          if (0 === HU[aU]) return 1 / 0;
-          return ((HU[aU] > 0 ? dU[aU] + 1 : dU[aU]) - UU[aU]) / pU[aU]
+      if (wC > cC) return null;
+      const gC = [0, 1, 2].map((IC => Math.min(zC[IC] - 1, Math.max(0, Math.floor(CC[IC] + FC[IC] * wC))))),
+        yC = [0, 1, 2].map((CC => Math.sign(FC[CC]))),
+        kC = [0, 1, 2].map((zC => {
+          if (0 === yC[zC]) return 1 / 0;
+          return ((yC[zC] > 0 ? gC[zC] + 1 : gC[zC]) - CC[zC]) / FC[zC]
         })),
-        hU = [0, 1, 2].map((UU => 0 === HU[UU] ? 1 / 0 : Math.abs(1 / pU[UU])));
-      let DU = null;
+        GC = [0, 1, 2].map((CC => 0 === yC[CC] ? 1 / 0 : Math.abs(1 / FC[CC])));
+      let vC = null;
       for (;;) {
-        const UU = EU(dU[0], dU[1], dU[2]);
-        if (UU >= 1) return dU;
-        UU > 0 && (DU = [dU[0], dU[1], dU[2]]);
-        const pU = sU[0] < sU[1] ? sU[0] < sU[2] ? 0 : 2 : sU[1] < sU[2] ? 1 : 2;
-        if (sU[pU] > XU) return DU;
-        if (dU[pU] += HU[pU], sU[pU] += hU[pU], dU[pU] < 0 || dU[pU] >= aU[pU]) return DU
+        const CC = IC(gC[0], gC[1], gC[2]);
+        if (CC >= 1) return gC;
+        CC > 0 && (vC = [gC[0], gC[1], gC[2]]);
+        const FC = kC[0] < kC[1] ? kC[0] < kC[2] ? 0 : 2 : kC[1] < kC[2] ? 1 : 2;
+        if (kC[FC] > cC) return vC;
+        if (gC[FC] += yC[FC], kC[FC] += GC[FC], gC[FC] < 0 || gC[FC] >= zC[FC]) return vC
       }
     }
 
-    function Tp(UU, pU) {
-      return [UU[0] + pU[0], UU[1] + pU[1], UU[2] + pU[2]]
+    function SF(CC, FC) {
+      return [CC[0] + FC[0], CC[1] + FC[1], CC[2] + FC[2]]
     }
 
-    function fp(UU, pU) {
-      return [UU[0] * pU, UU[1] * pU, UU[2] * pU]
+    function PF(CC, FC) {
+      return [CC[0] * FC, CC[1] * FC, CC[2] * FC]
     }
 
-    function Wp(UU, pU) {
-      return UU[0] * pU[0] + UU[1] * pU[1] + UU[2] * pU[2]
+    function WF(CC, FC) {
+      return CC[0] * FC[0] + CC[1] * FC[1] + CC[2] * FC[2]
     }
 
-    function qp(UU, pU) {
-      return [UU[1] * pU[2] - UU[2] * pU[1], UU[2] * pU[0] - UU[0] * pU[2], UU[0] * pU[1] - UU[1] * pU[0]]
-    }
-  },
-  43407: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => EU,
-      e: () => cU,
-      f: () => AU,
-      j: () => vU,
-      l: () => HU,
-      p: () => MU,
-      r: () => KU,
-      s: () => hU,
-      u: () => sU,
-      w: () => DU
-    });
-    const EU = Math.PI / 2 - .001,
-      cU = .0066 * Math.PI / 180,
-      XU = 2 * Math.PI,
-      dU = 1e-9;
-
-    function HU(UU, pU) {
-      pU.heading = UU.heading, pU.pitch = UU.pitch
-    }
-
-    function sU(UU, pU) {
-      const aU = pU - UU;
-      return aU - XU * Math.floor((aU + Math.PI) / XU)
-    }
-
-    function hU(UU) {
-      if (!Number.isFinite(UU)) return UU;
-      const pU = UU - XU * Math.floor(UU / XU);
-      return pU < XU ? pU : 0
-    }
-
-    function DU(UU, pU) {
-      return UU + sU(UU, pU)
-    }
-
-    function vU(UU) {
-      return Math.max(-EU, Math.min(EU, UU))
-    }
-
-    function AU(UU, pU, aU) {
-      const EU = Math.cos(pU);
-      return aU[0] = EU * Math.sin(UU), aU[1] = -Math.sin(pU), aU[2] = EU * Math.cos(UU), aU
-    }
-
-    function nU(UU, pU, aU, EU) {
-      const cU = Math.sqrt(UU * UU + aU * aU);
-      return cU < dU && Math.abs(pU) < dU || (cU >= dU && (EU.heading = Math.atan2(UU, aU)), EU.pitch = vU(Math.atan2(-pU, cU) + 0)), EU
-    }
-
-    function MU(UU, pU) {
-      return nU(UU[0], UU[1], UU[2], pU)
-    }
-
-    function KU(UU, pU, aU) {
-      return nU(pU[0] - UU[0], pU[1] - UU[1], pU[2] - UU[2], aU)
+    function VF(CC, FC) {
+      return [CC[1] * FC[2] - CC[2] * FC[1], CC[2] * FC[0] - CC[0] * FC[2], CC[0] * FC[1] - CC[1] * FC[0]]
     }
   },
-  44814: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => dU
+  43134: (CC, FC, zC) => {
+    zC.d(FC, {
+      C: () => GC,
+      D: () => kC,
+      H: () => vC,
+      e: () => IC,
+      i: () => wC,
+      m: () => nC,
+      n: () => pC,
+      r: () => yC,
+      u: () => NC,
+      y: () => iC
     });
-    var EU = aU(5061),
-      cU = aU(5065);
+    const IC = Math.PI / 2 - .001,
+      wC = .0066 * Math.PI / 180,
+      cC = 2 * Math.PI,
+      gC = 1e-9;
 
-    function XU() {
+    function yC(CC, FC) {
+      FC.heading = CC.heading, FC.pitch = CC.pitch
+    }
+
+    function kC(CC, FC) {
+      const zC = FC - CC;
+      return zC - cC * Math.floor((zC + Math.PI) / cC)
+    }
+
+    function GC(CC) {
+      if (!Number.isFinite(CC)) return CC;
+      const FC = CC - cC * Math.floor(CC / cC);
+      return FC < cC ? FC : 0
+    }
+
+    function vC(CC, FC) {
+      return CC + kC(CC, FC)
+    }
+
+    function pC(CC) {
+      return Math.max(-IC, Math.min(IC, CC))
+    }
+
+    function nC(CC, FC, zC) {
+      const IC = Math.cos(FC);
+      return zC[0] = IC * Math.sin(CC), zC[1] = -Math.sin(FC), zC[2] = IC * Math.cos(CC), zC
+    }
+
+    function MC(CC, FC, zC, IC) {
+      const wC = Math.sqrt(CC * CC + zC * zC);
+      return wC < gC && Math.abs(FC) < gC || (wC >= gC && (IC.heading = Math.atan2(CC, zC)), IC.pitch = pC(Math.atan2(-FC, wC) + 0)), IC
+    }
+
+    function NC(CC, FC) {
+      return MC(CC[0], CC[1], CC[2], FC)
+    }
+
+    function iC(CC, FC, zC) {
+      return MC(FC[0] - CC[0], FC[1] - CC[1], FC[2] - CC[2], zC)
+    }
+  },
+  44606: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => gC
+    });
+    var IC = zC(5071),
+      wC = zC(5074);
+
+    function cC() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function dU() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XU;
-      (0, cU.v)(EU.f.PointerLock, EU.g.Releasing, 0, 0, 0), UU()
+    function gC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cC;
+      (0, wC.t)(IC.m.PointerLock, IC.n.Releasing, 0, 0, 0), CC()
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

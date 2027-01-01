@@ -1,38 +1,38 @@
 export const id = 219;
 export const ids = [219];
 export const modules = {
-  11373: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => HU,
-      f: () => sU
+  11491: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => yC,
+      d: () => kC
     });
-    var EU = aU(1865),
-      cU = aU(106);
-    const XU = "AW-16469618203",
-      dU = !(0, cU.isMobileApp)() && !EU.c;
+    var IC = zC(1836),
+      wC = zC(119);
+    const cC = "AW-16469618203",
+      gC = !(0, wC.isMobileApp)() && !IC.c;
 
-    function HU() {
-      dU && window.gtag("config", XU)
+    function yC() {
+      gC && window.gtag("config", cC)
     }
 
-    function sU() {
-      dU && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${XU}/ipUBCJKWoJUZEJvcqa09`
+    function kC() {
+      gC && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${cC}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  11367: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      BloxdFirebaseSdk: () => BU
+  11484: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      BloxdFirebaseSdk: () => QC
     });
-    var EU = aU(1243),
-      cU = aU(6545),
-      XU = aU(11373),
-      dU = aU(116),
-      HU = aU(106),
-      sU = aU(2395),
-      hU = aU(3013);
-    const DU = {
+    var IC = zC(1289),
+      wC = zC(6526),
+      cC = zC(11491),
+      gC = zC(125),
+      yC = zC(119),
+      kC = zC(2376),
+      GC = zC(3017);
+    const vC = {
       apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
       authDomain: "bloxd-ee1aa.firebaseapp.com",
       projectId: "bloxd-ee1aa",
@@ -40,311 +40,311 @@ export const modules = {
       messagingSenderId: "758847442742",
       appId: "1:758847442742:web:7bb74eb261641e30f02d97"
     };
-    var vU = aU(1690),
-      AU = aU(945),
-      nU = aU(2700),
-      MU = aU(2042),
-      KU = aU(2052),
-      VU = aU(2044),
-      bU = aU(1821);
+    var pC = zC(1684),
+      nC = zC(984),
+      MC = zC(2705),
+      NC = zC(2033),
+      iC = zC(2044),
+      tC = zC(2040),
+      JC = zC(1798);
 
-    function CU(UU, pU) {
+    function fC(CC, FC) {
       setTimeout((() => {
-        (UU.endsWith("_1in100") ? Math.random() < .01 : bU.e || !UU.endsWith("_1in10")) && (0, KU.reportClientAnalyticsEvent)({
+        (CC.endsWith("_1in100") ? Math.random() < .01 : JC.d || !CC.endsWith("_1in10")) && (0, iC.reportClientAnalyticsEvent)({
           type: "milestone",
           milestone: "login_at_start",
-          durationMs: (0, VU.d)(pU, AU.Bb),
-          elementValue: UU,
-          ...(0, MU.d)()
+          durationMs: (0, tC.e)(FC, nC.vb),
+          elementValue: CC,
+          ...(0, NC.c)()
         })
       }), 0)
     }
 
-    function rU(UU, pU, aU) {
+    function UC(CC, FC, zC) {
       setTimeout((() => {
-        const EU = (0, nU.e)(UU);
-        CU(null !== EU ? `start_gone_${EU}` : aU() ? "start_gone_came_back" : "start_gone_no_sign_out", pU)
+        const IC = (0, MC.d)(CC);
+        fC(null !== IC ? `start_gone_${IC}` : zC() ? "start_gone_came_back" : "start_gone_no_sign_out", FC)
       }), 5e3)
     }
-    var TU = aU(1566);
+    var SC = zC(1546);
 
-    function fU(UU) {
-      const pU = UU,
+    function PC(CC) {
+      const FC = CC,
         {
-          reloadAndSetCurrentUserOrClear: aU,
-          directlySetCurrentUser: EU,
-          _onStorageEvent: cU
-        } = pU;
-      if ([aU, EU, cU].some((UU => "function" !== typeof UU))) return void CU("start_names_missing_1in100", 0);
-      const XU = Date.now(),
-        dU = performance.now();
-      let HU = null,
-        sU = !1,
-        hU = !1,
-        DU = null;
-      (0, TU.s)(vU.Y);
-      const AU = () => (DU ??= (0, TU.f)(vU.Y), DU);
-      async function nU(aU) {
-        const hU = performance.now() - dU;
-        let DU;
+          reloadAndSetCurrentUserOrClear: zC,
+          directlySetCurrentUser: IC,
+          _onStorageEvent: wC
+        } = FC;
+      if ([zC, IC, wC].some((CC => "function" !== typeof CC))) return void fC("start_names_missing_1in100", 0);
+      const cC = Date.now(),
+        gC = performance.now();
+      let yC = null,
+        kC = !1,
+        GC = !1,
+        vC = null;
+      (0, SC.m)(pC.$);
+      const nC = () => (vC ??= (0, SC.f)(pC.$), vC);
+      async function MC(zC) {
+        const GC = performance.now() - gC;
+        let vC;
         try {
-          DU = await pU.persistenceManager.getCurrentUser()
-        } catch (vU) {
-          return console.error("Failed to read the stored login again:", vU), null !== HU && CU("start_read_failed", hU), sU && cU.call(UU).catch((UU => {
-            console.error("Failed to take on a login stored by another page:", UU)
-          })), void await EU.call(UU, aU)
+          vC = await FC.persistenceManager.getCurrentUser()
+        } catch (pC) {
+          return console.error("Failed to read the stored login again:", pC), null !== yC && fC("start_read_failed", GC), kC && wC.call(CC).catch((CC => {
+            console.error("Failed to take on a login stored by another page:", CC)
+          })), void await IC.call(CC, zC)
         }
-        if (WU(DU) !== HU) return null !== DU ? CU(null === aU ? "start_kept_login" : DU.uid === aU.uid ? "start_renewed_1in10" : "start_other_player", hU) : null !== aU ? rU(XU, hU, (() => null !== UU.currentUser)) : CU("start_refused_1in10", hU), void await MU(DU, DU);
-        null !== HU && CU(null === aU ? "start_refused_1in10" : "start_unchanged_1in100", hU), await MU(aU, DU)
+        if (WC(vC) !== yC) return null !== vC ? fC(null === zC ? "start_kept_login" : vC.uid === zC.uid ? "start_renewed_1in10" : "start_other_player", GC) : null !== zC ? UC(cC, GC, (() => null !== CC.currentUser)) : fC("start_refused_1in10", GC), void await NC(vC, vC);
+        null !== yC && fC(null === zC ? "start_refused_1in10" : "start_unchanged_1in100", GC), await NC(zC, vC)
       }
-      async function MU(aU, cU) {
-        const XU = pU.persistenceManager;
-        if (WU(aU) === WU(cU)) {
-          XU.setCurrentUser = async () => {}, XU.removeCurrentUser = async () => {};
+      async function NC(zC, wC) {
+        const cC = FC.persistenceManager;
+        if (WC(zC) === WC(wC)) {
+          cC.setCurrentUser = async () => {}, cC.removeCurrentUser = async () => {};
           try {
-            await EU.call(UU, aU)
+            await IC.call(CC, zC)
           } finally {
-            delete XU.setCurrentUser, delete XU.removeCurrentUser
+            delete cC.setCurrentUser, delete cC.removeCurrentUser
           }
-        } else await EU.call(UU, aU)
+        } else await IC.call(CC, zC)
       }
-      pU.reloadAndSetCurrentUserOrClear = async pU => {
-        HU = WU(pU), await aU.call(UU, pU)
-      }, pU._onStorageEvent = async () => {
-        hU || AU() ? await cU.call(UU) : sU = !0
-      }, pU.directlySetCurrentUser = async aU => {
-        pU.directlySetCurrentUser = EU, hU = !0, await (AU() ? EU.call(UU, aU) : nU(aU))
+      FC.reloadAndSetCurrentUserOrClear = async FC => {
+        yC = WC(FC), await zC.call(CC, FC)
+      }, FC._onStorageEvent = async () => {
+        GC || nC() ? await wC.call(CC) : kC = !0
+      }, FC.directlySetCurrentUser = async zC => {
+        FC.directlySetCurrentUser = IC, GC = !0, await (nC() ? IC.call(CC, zC) : MC(zC))
       }
     }
 
-    function WU(UU) {
-      return null === UU ? null : JSON.stringify(UU.toJSON())
+    function WC(CC) {
+      return null === CC ? null : JSON.stringify(CC.toJSON())
     }
-    var qU = aU(2526),
-      lU = aU(2426);
+    var VC = zC(2511),
+      aC = zC(2410);
 
-    function RU(UU, pU, aU) {
-      const EU = "helper_loaded" === UU && pU <= 1e3;
-      EU && !bU.e || (0, KU.reportClientAnalyticsEvent)({
+    function HC(CC, FC, zC) {
+      const IC = "helper_loaded" === CC && FC <= 1e3;
+      IC && !JC.d || (0, iC.reportClientAnalyticsEvent)({
         type: "milestone",
         milestone: "sign_in_helper_wait",
-        durationMs: (0, VU.d)(pU, AU.Bb),
-        elementValue: `${EU?"helper_loaded_1in10":UU}:${aU}`,
-        ...(0, MU.d)()
+        durationMs: (0, tC.e)(FC, nC.vb),
+        elementValue: `${IC?"helper_loaded_1in10":CC}:${zC}`,
+        ...(0, NC.c)()
       })
     }
-    var FU = aU(1572),
-      PU = aU(1182),
-      IU = aU(2467);
-    class ZU {
-      constructor(UU, pU) {
+    var RC = zC(1555),
+      OC = zC(1229),
+      bC = zC(2465);
+    class xC {
+      constructor(CC, FC) {
         this.resolver = void 0, this.instance = null, this.loaded = !1, this.startedWithout = !1;
-        const aU = UU,
-          EU = this;
-        this.resolver = class extends aU {
+        const zC = CC,
+          IC = this;
+        this.resolver = class extends zC {
           constructor() {
-            super(), this.isStart = this._shouldInitProactively, EU.instance = this
+            super(), this.isStart = this._shouldInitProactively, IC.instance = this
           }
-          async _initialize(UU) {
-            const aU = super._initialize(UU).then((UU => (EU.loaded = !0, UU)));
-            return this.isStart ? (this.isStart = !1, void(EU.startedWithout = await xU(aU, UU, pU))) : await aU
+          async _initialize(CC) {
+            const zC = super._initialize(CC).then((CC => (IC.loaded = !0, CC)));
+            return this.isStart ? (this.isStart = !1, void(IC.startedWithout = await ZC(zC, CC, FC))) : await zC
           }
         }
       }
-      async ready(UU) {
+      async ready(CC) {
         if (this.loaded) return;
-        const pU = this.instance._initialize(UU);
-        if (this.startedWithout && (0, HU.isWebKit)()) throw pU.catch((() => {})), new IU.b(new Error("Not loaded at the tap"));
+        const FC = this.instance._initialize(CC);
+        if (this.startedWithout && (0, yC.isWebKit)()) throw FC.catch((() => {})), new bC.d(new Error("Not loaded at the tap"));
         try {
-          await (0, PU.l)(pU, 4500, "Timed out")
-        } catch (aU) {
-          throw new IU.b(aU)
+          await (0, OC.p)(FC, 4500, "Timed out")
+        } catch (zC) {
+          throw new bC.d(zC)
         }
       }
     }
-    async function xU(UU, pU, aU) {
-      const EU = performance.now(),
-        cU = UU.then((() => "helper_loaded"), (() => "helper_failed")),
-        XU = (0, TU.c)(vU.vb, {
+    async function ZC(CC, FC, zC) {
+      const IC = performance.now(),
+        wC = CC.then((() => "helper_loaded"), (() => "helper_failed")),
+        cC = (0, SC.b)(pC.zb, {
           timeoutMs: 2500
         }),
-        dU = await (0, FU.t)(cU, 2500),
-        HU = performance.now() - EU,
-        sU = zU(pU, aU);
-      if (null !== dU) return sU.then((UU => {
-        RU(dU, HU, UU)
+        gC = await (0, RC.l)(wC, 2500),
+        yC = performance.now() - IC,
+        kC = EC(FC, zC);
+      if (null !== gC) return kC.then((CC => {
+        HC(gC, yC, CC)
       })), !1;
-      const hU = cU.then((() => !1)),
-        DU = Promise.all([sU, XU]).then((UU => {
-          let [pU, aU] = UU;
-          const EU = "login_none" === pU && !aU;
-          return RU(EU ? "helper_limit" : "helper_late", HU, pU), EU || hU
+      const GC = wC.then((() => !1)),
+        vC = Promise.all([kC, cC]).then((CC => {
+          let [FC, zC] = CC;
+          const IC = "login_none" === FC && !zC;
+          return HC(IC ? "helper_limit" : "helper_late", yC, FC), IC || GC
         }));
-      return await Promise.race([hU, DU])
+      return await Promise.race([GC, vC])
     }
-    async function zU(UU, pU) {
+    async function EC(CC, FC) {
       let {
-        persistenceManager: aU
-      } = UU;
+        persistenceManager: zC
+      } = CC;
       try {
-        return "undefined" === typeof indexedDB || aU.persistence instanceof pU ? null === await aU.getCurrentUser() ? "login_none" : "login_saved" : "login_unread"
-      } catch (EU) {
-        return console.warn("Couldn't read the saved login:", EU), "login_unread"
+        return "undefined" === typeof indexedDB || zC.persistence instanceof FC ? null === await zC.getCurrentUser() ? "login_none" : "login_saved" : "login_unread"
+      } catch (IC) {
+        return console.warn("Couldn't read the saved login:", IC), "login_unread"
       }
     }
-    class BU {
+    class QC {
       constructor() {}
       static async setup() {
         try {
-          return await BU.setupInternal()
-        } catch (UU) {
-          return console.error("Failed to setup Firebase SDK:", UU), null
+          return await QC.setupInternal()
+        } catch (CC) {
+          return console.error("Failed to setup Firebase SDK:", CC), null
         }
       }
       static async setupInternal() {
-        const UU = await Promise.all([aU.e(347), aU.e(346)]).then((() => aU(44862))),
-          pU = await Promise.all([aU.e(347), aU.e(348)]).then((() => aU(44892))),
-          vU = await Promise.all([aU.e(347), aU.e(349)]).then((() => aU(44900))),
-          AU = UU.initializeApp({
-            ...DU,
-            measurementId: cU.bloxdGa4MeasurementId
+        const CC = await Promise.all([zC.e(347), zC.e(346)]).then((() => zC(44639))),
+          FC = await Promise.all([zC.e(347), zC.e(348)]).then((() => zC(44657))),
+          pC = await Promise.all([zC.e(347), zC.e(349)]).then((() => zC(44663))),
+          nC = CC.initializeApp({
+            ...vC,
+            measurementId: wC.bloxdGa4MeasurementId
           });
-        (0, cU.setUpGtag)(), window.gtag("config", cU.bloxdGa4MeasurementId), (0, cU.markBloxdGa4Configured)(), (0, XU.d)();
-        const nU = pU.getAnalytics(AU),
-          MU = {
-            portal: dU.currentUrl.getSearchParam("portal") || "root",
+        (0, wC.setUpGtag)(), window.gtag("config", wC.bloxdGa4MeasurementId), (0, wC.markBloxdGa4Configured)(), (0, cC.c)();
+        const MC = FC.getAnalytics(nC),
+          NC = {
+            portal: gC.currentUrl.getSearchParam("portal") || "root",
             loggedIn: !1
           };
-        pU.setUserProperties(nU, MU);
-        const KU = (0, HU.isMobileApp)() ? null : new ZU(vU.browserPopupRedirectResolver, vU.indexedDBLocalPersistence),
-          VU = vU.initializeAuth(AU, {
-            persistence: [vU.indexedDBLocalPersistence, vU.browserLocalPersistence, vU.browserSessionPersistence],
-            popupRedirectResolver: null === KU || void 0 === KU ? void 0 : KU.resolver
+        FC.setUserProperties(MC, NC);
+        const iC = (0, yC.isMobileApp)() ? null : new xC(pC.browserPopupRedirectResolver, pC.indexedDBLocalPersistence),
+          tC = pC.initializeAuth(nC, {
+            persistence: [pC.indexedDBLocalPersistence, pC.browserLocalPersistence, pC.browserSessionPersistence],
+            popupRedirectResolver: null === iC || void 0 === iC ? void 0 : iC.resolver
           });
-        vU.useDeviceLanguage(VU), fU(VU);
-        const bU = new vU.GoogleAuthProvider;
-        bU.setCustomParameters({
+        pC.useDeviceLanguage(tC), PC(tC);
+        const JC = new pC.GoogleAuthProvider;
+        JC.setCustomParameters({
           prompt: "select_account"
         });
-        const CU = new vU.OAuthProvider(EU.l[EU.c.APPLE]),
-          rU = new vU.OAuthProvider(EU.l[EU.c.MICROSOFT]);
-        rU.setCustomParameters({
+        const fC = new pC.OAuthProvider(IC.o[IC.e.APPLE]),
+          UC = new pC.OAuthProvider(IC.o[IC.e.MICROSOFT]);
+        UC.setCustomParameters({
           prompt: "select_account",
           tenant: "consumers"
         });
-        const TU = {
-          [EU.c.GOOGLE]: bU,
-          [EU.c.APPLE]: CU,
-          [EU.c.MICROSOFT]: rU
+        const SC = {
+          [IC.e.GOOGLE]: JC,
+          [IC.e.APPLE]: fC,
+          [IC.e.MICROSOFT]: UC
         };
         window.gtag("set", {
           cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((UU => {
-          const pU = vU.onIdTokenChanged(VU, (aU => {
-            pU(), UU()
+        }), await new Promise((CC => {
+          const FC = pC.onIdTokenChanged(tC, (zC => {
+            FC(), CC()
           }))
         }));
-        const WU = async UU => {
-          const pU = VU.currentUser;
-          return null !== pU && (await pU.getIdTokenResult(!1)).signInProvider === EU.l[UU] ? pU : null
-        }, RU = async UU => {
-          var pU;
-          const aU = await WU(UU);
-          if (null === aU) return null;
-          const cU = aU.providerData.find((pU => pU.providerId === EU.l[UU]));
-          return null !== (pU = null === cU || void 0 === cU ? void 0 : cU.email) && void 0 !== pU ? pU : aU.email
-        }, FU = () => {
-          const UU = VU.currentUser;
+        const WC = async CC => {
+          const FC = tC.currentUser;
+          return null !== FC && (await FC.getIdTokenResult(!1)).signInProvider === IC.o[CC] ? FC : null
+        }, HC = async CC => {
+          var FC;
+          const zC = await WC(CC);
+          if (null === zC) return null;
+          const wC = zC.providerData.find((FC => FC.providerId === IC.o[CC]));
+          return null !== (FC = null === wC || void 0 === wC ? void 0 : wC.email) && void 0 !== FC ? FC : zC.email
+        }, RC = () => {
+          const CC = tC.currentUser;
           return async () => {
-            var pU;
-            (null === (pU = VU.currentUser) || void 0 === pU ? void 0 : pU.uid) !== (null === UU || void 0 === UU ? void 0 : UU.uid) && (await vU.signOut(VU), null !== UU && await vU.updateCurrentUser(VU, UU))
+            var FC;
+            (null === (FC = tC.currentUser) || void 0 === FC ? void 0 : FC.uid) !== (null === CC || void 0 === CC ? void 0 : CC.uid) && (await pC.signOut(tC), null !== CC && await pC.updateCurrentUser(tC, CC))
           }
         };
-        class PU extends BU {
-          setUserProperties(UU) {
-            pU.setUserProperties(nU, UU)
+        class OC extends QC {
+          setUserProperties(CC) {
+            FC.setUserProperties(MC, CC)
           }
-          onIdTokenChanged(UU) {
-            vU.onIdTokenChanged(VU, UU)
+          onIdTokenChanged(CC) {
+            pC.onIdTokenChanged(tC, CC)
           }
           canSignIn() {
             return !0
           }
-          async signInWithPopup(UU) {
-            var pU;
-            await KU.ready(VU);
-            const aU = await vU.signInWithPopup(VU, TU[UU]);
-            return null !== (pU = null === aU || void 0 === aU ? void 0 : aU.user) && void 0 !== pU ? pU : null
+          async signInWithPopup(CC) {
+            var FC;
+            await iC.ready(tC);
+            const zC = await pC.signInWithPopup(tC, SC[CC]);
+            return null !== (FC = null === zC || void 0 === zC ? void 0 : zC.user) && void 0 !== FC ? FC : null
           }
-          async getCurrentUser(UU) {
-            return await WU(UU)
+          async getCurrentUser(CC) {
+            return await WC(CC)
           }
           rememberCurrentUser() {
-            return FU()
+            return RC()
           }
-          async getCurrentUserEmail(UU) {
-            return await RU(UU)
+          async getCurrentUserEmail(CC) {
+            return await HC(CC)
           }
-          async signOut(UU) {
-            null !== await this.getCurrentUser(UU) && await vU.signOut(VU)
+          async signOut(CC) {
+            null !== await this.getCurrentUser(CC) && await pC.signOut(tC)
           }
         }
-        async function IU(UU, pU) {
-          const aU = await sU.appBridge.request(`${UU}.${pU}`, {});
-          if (null === aU) return null;
-          const EU = "google" === UU ? vU.GoogleAuthProvider.credential(aU.idToken) : CU.credential({
-            idToken: aU.idToken
+        async function bC(CC, FC) {
+          const zC = await kC.appBridge.request(`${CC}.${FC}`, {});
+          if (null === zC) return null;
+          const IC = "google" === CC ? pC.GoogleAuthProvider.credential(zC.idToken) : fC.credential({
+            idToken: zC.idToken
           });
-          return (await vU.signInWithCredential(VU, EU)).user
+          return (await pC.signInWithCredential(tC, IC)).user
         }
-        class xU extends BU {
-          setUserProperties(UU) {
-            pU.setUserProperties(nU, UU)
+        class ZC extends QC {
+          setUserProperties(CC) {
+            FC.setUserProperties(MC, CC)
           }
-          onIdTokenChanged(UU) {
-            vU.onIdTokenChanged(VU, UU)
+          onIdTokenChanged(CC) {
+            pC.onIdTokenChanged(tC, CC)
           }
-          canSignIn(UU) {
-            return null !== (0, hU.d)(UU)
+          canSignIn(CC) {
+            return null !== (0, GC.e)(CC)
           }
-          async signInWithPopup(UU) {
-            const pU = (0, hU.d)(UU);
-            if (null === pU) return console.warn(`The app can't sign in with ${UU}; check canSignIn first`), null;
+          async signInWithPopup(CC) {
+            const FC = (0, GC.e)(CC);
+            if (null === FC) return console.warn(`The app can't sign in with ${CC}; check canSignIn first`), null;
             try {
-              return await IU(pU, "signIn")
-            } catch (aU) {
-              if (aU instanceof lU.e && "timeout" === aU.code) return null;
-              throw (0, qU.reportClientError)("login_failed", aU, `app_${pU}`), aU
+              return await bC(FC, "signIn")
+            } catch (zC) {
+              if (zC instanceof aC.d && "timeout" === zC.code) return null;
+              throw (0, VC.reportClientError)("login_failed", zC, `app_${FC}`), zC
             }
           }
-          async getCurrentUser(UU) {
-            const pU = await WU(UU);
-            if (null !== pU) return pU;
-            const aU = (0, hU.d)(UU);
-            if (null === aU) return null;
+          async getCurrentUser(CC) {
+            const FC = await WC(CC);
+            if (null !== FC) return FC;
+            const zC = (0, GC.e)(CC);
+            if (null === zC) return null;
             try {
-              return await IU(aU, "getCurrentUser")
-            } catch (EU) {
-              return console.error(`Failed to get the current ${UU} user from the app:`, EU), null
+              return await bC(zC, "getCurrentUser")
+            } catch (IC) {
+              return console.error(`Failed to get the current ${CC} user from the app:`, IC), null
             }
           }
           rememberCurrentUser() {
-            return FU()
+            return RC()
           }
-          async getCurrentUserEmail(UU) {
-            return await RU(UU)
+          async getCurrentUserEmail(CC) {
+            return await HC(CC)
           }
-          async signOut(UU) {
-            const pU = (0, hU.d)(UU);
-            null !== pU && sU.appBridge.request(`${pU}.signOut`, {}).catch((pU => {
-              console.error(`Failed to sign out of ${UU} in the app:`, pU)
-            })), null !== await WU(UU) && await vU.signOut(VU)
+          async signOut(CC) {
+            const FC = (0, GC.e)(CC);
+            null !== FC && kC.appBridge.request(`${FC}.signOut`, {}).catch((FC => {
+              console.error(`Failed to sign out of ${CC} in the app:`, FC)
+            })), null !== await WC(CC) && await pC.signOut(tC)
           }
         }
-        return (0, HU.isMobileApp)() ? (await sU.appBridge.ready, new xU) : new PU
+        return (0, yC.isMobileApp)() ? (await kC.appBridge.ready, new ZC) : new OC
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

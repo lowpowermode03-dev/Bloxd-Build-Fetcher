@@ -1,155 +1,155 @@
 export const id = 329;
 export const ids = [329];
 export const modules = {
-  55699: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      PostMatchWinners: () => nU
+  55324: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      PostMatchWinners: () => MC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(40427),
-      HU = aU(43181),
-      sU = aU(43197),
-      hU = aU(2820),
-      DU = aU(11003),
-      vU = aU(10997),
-      AU = aU(1455);
-    const nU = (0, EU.memo)((function(UU) {
-      var pU, aU;
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(40123),
+      yC = zC(42914),
+      kC = zC(42931),
+      GC = zC(2808),
+      vC = zC(11098),
+      pC = zC(11091),
+      nC = zC(1449);
+    const MC = (0, IC.memo)((function(CC) {
+      var FC, zC;
       let {
-        view: cU
-      } = UU;
-      const nU = (0, hU.l)("players"),
-        MU = (0, EU.useRef)(null),
-        KU = cU.winners.slice(0, (0, DU.v)(cU)),
-        VU = cU.winners.length - KU.length,
-        bU = (0, EU.useMemo)((() => KU.map((UU => ({
-          cosmetics: (0, DU.g)(UU, nU.byId),
+        view: wC
+      } = CC;
+      const MC = (0, GC.k)("players"),
+        NC = (0, IC.useRef)(null),
+        iC = wC.winners.slice(0, (0, vC.x)(wC)),
+        tC = wC.winners.length - iC.length,
+        JC = (0, IC.useMemo)((() => iC.map((CC => ({
+          cosmetics: (0, vC.k)(CC, MC.byId),
           size: 1.15,
-          oR: null,
-          animation: HU.i
-        })))), [cU.report]),
-        CU = (0, EU.useMemo)((() => ({
-          figures: bU,
-          shown: bU.map((() => !0))
-        })), [bU]);
-      return (0, sU.d)(MU, dU.f, CU), (0, AU.jsxs)("div", {
+          rR: null,
+          animation: yC.j
+        })))), [wC.report]),
+        fC = (0, IC.useMemo)((() => ({
+          figures: JC,
+          shown: JC.map((() => !0))
+        })), [JC]);
+      return (0, kC.e)(NC, gC.f, fC), (0, nC.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": KU.length,
-          "--teamColour": null !== (pU = null === (aU = KU[0]) || void 0 === aU ? void 0 : aU.colour) && void 0 !== pU ? pU : void 0
+          "--figures": iC.length,
+          "--teamColour": null !== (FC = null === (zC = iC[0]) || void 0 === zC ? void 0 : zC.colour) && void 0 !== FC ? FC : void 0
         },
-        children: [(0, AU.jsx)("div", {
+        children: [(0, nC.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, AU.jsx)("div", {
+          children: (0, nC.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: MU
+            ref: NC
           })
-        }), (0, AU.jsx)("div", {
+        }), (0, nC.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: KU.map((UU => (0, AU.jsxs)("div", {
-            className: XU()("PostMatchWinnersName", {
-              IsLocal: UU.isLocal
+          children: iC.map((CC => (0, nC.jsxs)("div", {
+            className: cC()("PostMatchWinnersName", {
+              IsLocal: CC.isLocal
             }),
-            children: [(0, AU.jsx)("span", {
+            children: [(0, nC.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: UU.name
-            }), (0, AU.jsx)(vU.c, {
-              row: UU
+              children: CC.name
+            }), (0, nC.jsx)(pC.e, {
+              row: CC
             })]
-          }, UU.index)))
-        }), VU > 0 && (0, AU.jsxs)("div", {
+          }, CC.index)))
+        }), tC > 0 && (0, nC.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", VU]
+          children: ["+", tC]
         })]
       })
     }))
   },
-  43197: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => XU
+  42931: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => cC
     });
-    var EU = aU(76),
-      cU = aU(6508);
+    var IC = zC(81),
+      wC = zC(6490);
 
-    function XU(UU, pU, aU) {
-      const XU = (0, EU.useRef)(null),
+    function cC(CC, FC, zC) {
+      const cC = (0, IC.useRef)(null),
         {
-          width: dU,
-          height: HU
-        } = (0, cU.e)(UU);
-      (0, EU.useEffect)((() => {
-        const aU = pU(UU.current);
-        return XU.current = aU, () => {
-          aU.close(), XU.current = null
+          width: gC,
+          height: yC
+        } = (0, wC.e)(CC);
+      (0, IC.useEffect)((() => {
+        const zC = FC(CC.current);
+        return cC.current = zC, () => {
+          zC.close(), cC.current = null
         }
-      }), [UU, pU]), (0, EU.useEffect)((() => {
-        dU <= 0 || HU <= 0 || XU.current.resize(dU, HU)
-      }), [dU, HU]), (0, EU.useEffect)((() => {
-        XU.current.show(aU)
-      }), [aU])
+      }), [CC, FC]), (0, IC.useEffect)((() => {
+        gC <= 0 || yC <= 0 || cC.current.resize(gC, yC)
+      }), [gC, yC]), (0, IC.useEffect)((() => {
+        cC.current.show(zC)
+      }), [zC])
     }
   },
-  43181: (UU, pU, aU) => {
-    aU.d(pU, {
-      c: () => AU,
-      g: () => vU,
-      i: () => sU
+  42914: (CC, FC, zC) => {
+    zC.d(FC, {
+      d: () => nC,
+      g: () => pC,
+      j: () => kC
     });
-    var EU = aU(43191),
-      cU = aU(43185);
+    var IC = zC(42926),
+      wC = zC(42922);
 
-    function XU(UU, pU) {
-      let [aU, EU, cU] = UU;
-      return [0, .5, 1].map((UU => ({
-        timeFraction: UU,
+    function cC(CC, FC) {
+      let [zC, IC, wC] = CC;
+      return [0, .5, 1].map((CC => ({
+        timeFraction: CC,
         rotation: {
-          Kc: "catmull-rom-spline",
-          point: [aU, EU, cU + (.5 === UU ? pU : 0)]
+          iw: "catmull-rom-spline",
+          point: [zC, IC, wC + (.5 === CC ? FC : 0)]
         }
       })))
     }
 
-    function dU(UU, pU, aU) {
+    function gC(CC, FC, zC) {
       return {
-        Dc: 3200,
+        Gw: 3200,
         loop: !0,
-        Ac: {
+        nw: {
           Root: {
-            timeline: [0, .5, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .5, 1].map((CC => ({
+              timeFraction: CC,
               position: {
-                Kc: "catmull-rom-spline",
-                point: [0, .5 === UU ? .18 : 0, 0]
+                iw: "catmull-rom-spline",
+                point: [0, .5 === CC ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((UU => ({
-              timeFraction: UU,
+            timeline: [0, .25, .75, 1].map((CC => ({
+              timeFraction: CC,
               rotation: {
-                Kc: "catmull-rom-spline",
-                point: [0, .25 === UU ? .12 : .75 === UU ? -.12 : 0, 0]
+                iw: "catmull-rom-spline",
+                point: [0, .25 === CC ? .12 : .75 === CC ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: XU(UU, aU)
+            timeline: cC(CC, zC)
           },
           ArmRightMesh: {
-            timeline: XU(pU, -aU)
+            timeline: cC(FC, -zC)
           }
         }
       }
     }
-    const HU = dU([0, 0, 0], [0, 0, 0], .07),
-      sU = (0, cU.e)((0, EU.d)(HU), "mobIdle"),
-      hU = dU([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      DU = dU([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      vU = (0, cU.e)((0, EU.d)(hU), "gunReady"),
-      AU = (0, cU.e)((0, EU.d)(DU), "gunAimed")
+    const yC = gC([0, 0, 0], [0, 0, 0], .07),
+      kC = (0, wC.e)((0, IC.b)(yC), "mobIdle"),
+      GC = gC([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      vC = gC([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      pC = (0, wC.e)((0, IC.b)(GC), "gunReady"),
+      nC = (0, wC.e)((0, IC.b)(vC), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,796 +1,796 @@
 export const id = 287;
 export const ids = [285, 287];
 export const modules = {
-  43167: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      openTeamRace: () => Bp,
-      showTeamRaceResult: () => Np
+  42901: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      openTeamRace: () => QF,
+      showTeamRaceResult: () => uF
     });
-    aU(5602), aU(40528), aU(40532);
-    var EU = aU(1423),
-      cU = aU.n(EU),
-      XU = aU(76),
-      dU = aU(1609),
-      HU = aU(1897),
-      sU = aU(6076),
-      hU = aU(40041),
-      DU = aU(40021),
-      vU = aU(5483),
-      AU = aU(4954),
-      nU = aU(1932),
-      MU = aU(4122),
-      KU = aU(2018),
-      VU = aU(1702),
-      bU = aU(1482),
-      CU = aU(5405),
-      rU = aU(5414),
-      TU = aU(5548),
-      fU = aU(1455);
+    zC(5583), zC(40216), zC(40219);
+    var IC = zC(1420),
+      wC = zC.n(IC),
+      cC = zC(81),
+      gC = zC(1598),
+      yC = zC(1874),
+      kC = zC(6063),
+      GC = zC(39734),
+      vC = zC(39703),
+      pC = zC(5466),
+      nC = zC(4956),
+      MC = zC(1918),
+      NC = zC(4113),
+      iC = zC(1992),
+      tC = zC(1692),
+      JC = zC(1473),
+      fC = zC(5401),
+      UC = zC(5406),
+      SC = zC(5531),
+      PC = zC(1449);
 
-    function WU(UU) {
-      return (0, CU.A)() >= UU.endsAtMs
+    function WC(CC) {
+      return (0, fC.y)() >= CC.endsAtMs
     }
 
-    function qU(UU) {
+    function VC(CC) {
       let {
-        race: pU
-      } = UU;
+        race: FC
+      } = CC;
       const {
-        t: aU,
-        selectedLanguage: EU
-      } = (0, dU.J)();
-      if ((0, rU.e)(!0), WU(pU)) {
-        const UU = (0, dU.g)(EU.code, "teamRace:raceOver", pU.fixAtMs, {
+        t: zC,
+        selectedLanguage: IC
+      } = (0, gC.D)();
+      if ((0, UC.f)(!0), WC(FC)) {
+        const CC = (0, gC.i)(IC.code, "teamRace:raceOver", FC.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, fU.jsx)("span", {
+        return (0, PC.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: aU("teamRace:raceOver", {
-            date: UU
+          children: zC("teamRace:raceOver", {
+            date: CC
           })
         })
       }
-      return (0, fU.jsxs)("span", {
+      return (0, PC.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, fU.jsx)(nU.d, {
+        children: [(0, PC.jsx)(MC.d, {
           name: "hourglass"
-        }), (0, fU.jsx)(TU.f, {
-          toTime: pU.endsAtMs,
+        }), (0, PC.jsx)(SC.g, {
+          toTime: FC.endsAtMs,
           short: !0,
-          now: CU.A
+          now: fC.y
         })]
       })
     }
-    aU(6129);
-    var lU = aU(2865),
-      RU = aU(4876),
-      FU = aU(5854),
-      PU = aU(3166),
-      IU = aU(2125),
-      ZU = aU(5059),
-      xU = aU(5915),
-      zU = aU(5038),
-      BU = aU(4937),
-      uU = aU(40500),
-      YU = aU(4129),
-      NU = aU(2032),
-      LU = aU(7941);
+    zC(6134);
+    var aC = zC(2846),
+      HC = zC(4891),
+      RC = zC(5828),
+      OC = zC(3168),
+      bC = zC(2124),
+      xC = zC(5065),
+      ZC = zC(5884),
+      EC = zC(5043),
+      QC = zC(4947),
+      DC = zC(40193),
+      uC = zC(4117),
+      qC = zC(2014),
+      dC = zC(7961);
 
-    function GU(UU, pU) {
-      return UU(`teamRace:team_${pU}`)
+    function hC(CC, FC) {
+      return CC(`teamRace:team_${FC}`)
     }
 
-    function SU(UU) {
-      return `TeamRaceTeam-${UU}`
+    function TC(CC) {
+      return `TeamRaceTeam-${CC}`
     }
 
-    function iU(UU) {
+    function BC(CC) {
       let {
-        team: pU
-      } = UU;
+        team: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, dU.J)();
-      return (0, fU.jsxs)("span", {
-        className: cU()("TeamRaceTeamName", SU(pU)),
-        children: [(0, fU.jsx)(LU.e, {
-          team: pU
-        }), " ", GU(aU, pU)]
+        t: zC
+      } = (0, gC.D)();
+      return (0, PC.jsxs)("span", {
+        className: wC()("TeamRaceTeamName", TC(FC)),
+        children: [(0, PC.jsx)(dC.e, {
+          team: FC
+        }), " ", hC(zC, FC)]
       })
     }
 
-    function jU(UU) {
-      const [pU, aU] = UU.teams, EU = pU.superGems + aU.superGems;
-      if (EU <= 0 || pU.superGems === aU.superGems) return [50, 50];
-      const cU = pU.superGems > aU.superGems,
-        [XU, dU] = cU ? [pU.superGems, aU.superGems] : [aU.superGems, pU.superGems],
-        HU = dU > 0 ? Math.min(Math.ceil(100 * XU / EU), 99) : 100;
-      return cU ? [HU, 100 - HU] : [100 - HU, HU]
+    function XC(CC) {
+      const [FC, zC] = CC.teams, IC = FC.superGems + zC.superGems;
+      if (IC <= 0 || FC.superGems === zC.superGems) return [50, 50];
+      const wC = FC.superGems > zC.superGems,
+        [cC, gC] = wC ? [FC.superGems, zC.superGems] : [zC.superGems, FC.superGems],
+        yC = gC > 0 ? Math.min(Math.ceil(100 * cC / IC), 99) : 100;
+      return wC ? [yC, 100 - yC] : [100 - yC, yC]
     }
 
-    function eU(UU) {
+    function mC(CC) {
       let {
-        race: pU
-      } = UU;
+        race: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, dU.J)(), [EU, HU] = pU.teams, sU = jU(pU), hU = sU[0], [DU, vU] = (0, XU.useState)(50);
-      return (0, XU.useEffect)((() => {
-        const UU = requestAnimationFrame((() => {
-          vU(hU)
+        t: zC
+      } = (0, gC.D)(), [IC, yC] = FC.teams, kC = XC(FC), GC = kC[0], [vC, pC] = (0, cC.useState)(50);
+      return (0, cC.useEffect)((() => {
+        const CC = requestAnimationFrame((() => {
+          pC(GC)
         }));
         return () => {
-          cancelAnimationFrame(UU)
+          cancelAnimationFrame(CC)
         }
-      }), [hU]), (0, fU.jsxs)("div", {
+      }), [GC]), (0, PC.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, fU.jsx)("div", {
+        children: [(0, PC.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: pU.teams.map(((UU, EU) => {
+          children: FC.teams.map(((CC, IC) => {
             let {
-              team: dU
-            } = UU;
-            return (0, fU.jsxs)(XU.Fragment, {
-              children: [1 === EU && (0, fU.jsx)("div", {
+              team: gC
+            } = CC;
+            return (0, PC.jsxs)(cC.Fragment, {
+              children: [1 === IC && (0, PC.jsx)("div", {
                 className: "TeamRaceVs",
-                children: aU("teamRace:vs")
-              }), (0, fU.jsxs)("div", {
-                className: cU()("TeamRaceCrest", SU(dU), {
-                  TeamRaceCrestOwn: dU === pU.own.team
+                children: zC("teamRace:vs")
+              }), (0, PC.jsxs)("div", {
+                className: wC()("TeamRaceCrest", TC(gC), {
+                  TeamRaceCrestOwn: gC === FC.own.team
                 }),
-                children: [(0, fU.jsx)("div", {
+                children: [(0, PC.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, fU.jsx)(LU.e, {
-                    team: dU,
+                  children: (0, PC.jsx)(dC.e, {
+                    team: gC,
                     large: !0
                   })
-                }), (0, fU.jsxs)("div", {
+                }), (0, PC.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, fU.jsx)("span", {
+                  children: [(0, PC.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: GU(aU, dU)
-                  }), (0, fU.jsx)("span", {
+                    children: hC(zC, gC)
+                  }), (0, PC.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: aU("teamRace:share", {
-                      share: sU[EU]
+                    children: zC("teamRace:share", {
+                      share: kC[IC]
                     })
                   })]
                 })]
               })]
-            }, dU)
+            }, gC)
           }))
-        }), (0, fU.jsxs)("div", {
-          className: cU()("TeamRaceTugBar", SU(HU.team)),
+        }), (0, PC.jsxs)("div", {
+          className: wC()("TeamRaceTugBar", TC(yC.team)),
           role: "img",
-          "aria-label": aU("teamRace:sharesA11y", {
-            first: GU(aU, EU.team),
-            firstShare: sU[0],
-            second: GU(aU, HU.team),
-            secondShare: sU[1]
+          "aria-label": zC("teamRace:sharesA11y", {
+            first: hC(zC, IC.team),
+            firstShare: kC[0],
+            second: hC(zC, yC.team),
+            secondShare: kC[1]
           }),
-          children: [(0, fU.jsx)("div", {
-            className: cU()("TeamRaceTugFill", SU(EU.team)),
+          children: [(0, PC.jsx)("div", {
+            className: wC()("TeamRaceTugFill", TC(IC.team)),
             style: {
-              transform: `scaleX(${DU/100})`
+              transform: `scaleX(${vC/100})`
             }
-          }), (0, fU.jsx)("div", {
+          }), (0, PC.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${DU}%)`
+              transform: `translateX(${vC}%)`
             }
           })]
         })]
       })
     }
-    const QU = "nova",
-      tU = "hands_0";
+    const LC = "nova",
+      lC = "hands_0";
 
-    function JU(UU) {
-      var pU;
-      return null !== (pU = UU.hyperPack) && void 0 !== pU ? pU : null
+    function eC(CC) {
+      var FC;
+      return null !== (FC = CC.hyperPack) && void 0 !== FC ? FC : null
     }
 
-    function yU(UU, pU) {
-      return "gloves" === pU ? {
-        pack: JU(UU),
+    function sC(CC, FC) {
+      return "gloves" === FC ? {
+        pack: eC(CC),
         cut: !1
-      } : "boots" === pU && null !== UU.restPack ? {
-        pack: UU.restPack,
+      } : "boots" === FC && null !== CC.restPack ? {
+        pack: CC.restPack,
         cut: !1
       } : {
-        pack: UU.topPack,
-        cut: "boots" === pU
+        pack: CC.topPack,
+        cut: "boots" === FC
       }
     }
 
-    function kU(UU, pU) {
-      return null === yU(UU, pU).pack
+    function jC(CC, FC) {
+      return null === sC(CC, FC).pack
     }
 
-    function oU(UU, pU) {
-      var aU, EU;
-      if ("gloves" === pU) {
-        var cU, XU;
-        const pU = JU(UU);
-        return null !== (cU = null === pU ? null : null === (XU = (0, sU.l)(pU)) || void 0 === XU ? void 0 : XU.cosmetics) && void 0 !== cU ? cU : {
-          hands: tU
+    function KC(CC, FC) {
+      var zC, IC;
+      if ("gloves" === FC) {
+        var wC, cC;
+        const FC = eC(CC);
+        return null !== (wC = null === FC ? null : null === (cC = (0, kC.o)(FC)) || void 0 === cC ? void 0 : cC.cosmetics) && void 0 !== wC ? wC : {
+          hands: lC
         }
       }
       const {
-        pack: dU,
-        cut: HU
-      } = yU(UU, pU), hU = null !== (aU = null === dU ? null : null === (EU = (0, sU.l)(dU)) || void 0 === EU ? void 0 : EU.cosmetics) && void 0 !== aU ? aU : IU.c[QU].cosmetics;
-      return HU ? {
-        shoes: hU.shoes
-      } : hU
+        pack: gC,
+        cut: yC
+      } = sC(CC, FC), GC = null !== (zC = null === gC ? null : null === (IC = (0, kC.o)(gC)) || void 0 === IC ? void 0 : IC.cosmetics) && void 0 !== zC ? zC : bC.c[LC].cosmetics;
+      return yC ? {
+        shoes: GC.shoes
+      } : GC
     }
 
-    function gU(UU) {
-      var pU, aU;
-      const EU = JU(UU);
-      return null !== (pU = null !== (aU = null === EU ? null : (0, xU.e)(EU)) && void 0 !== aU ? aU : (0, xU.i)("hands", tU)) && void 0 !== pU ? pU : (0, YU.g)(QU)
+    function YC(CC) {
+      var FC, zC;
+      const IC = eC(CC);
+      return null !== (FC = null !== (zC = null === IC ? null : (0, ZC.e)(IC)) && void 0 !== zC ? zC : (0, ZC.g)("hands", lC)) && void 0 !== FC ? FC : (0, uC.i)(LC)
     }
 
-    function mU(UU) {
-      var pU;
+    function rC(CC) {
+      var FC;
       let {
-        prizes: aU,
-        piece: EU,
-        className: XU,
-        onOpen: HU
-      } = UU;
+        prizes: zC,
+        piece: IC,
+        className: cC,
+        onOpen: yC
+      } = CC;
       const {
-        t: sU
-      } = (0, dU.J)(), {
-        pack: hU,
-        cut: DU
-      } = yU(aU, EU), vU = "gloves" === EU ? gU(aU) : null !== (pU = null === hU ? null : (0, xU.e)(hU)) && void 0 !== pU ? pU : (0, YU.g)(QU), AU = cU()("TeamRaceArt", XU, {
-        TeamRaceArtFeet: DU
-      }), MU = (0, fU.jsx)("img", {
-        src: vU,
+        t: kC
+      } = (0, gC.D)(), {
+        pack: GC,
+        cut: vC
+      } = sC(zC, IC), pC = "gloves" === IC ? YC(zC) : null !== (FC = null === GC ? null : (0, ZC.e)(GC)) && void 0 !== FC ? FC : (0, uC.i)(LC), nC = wC()("TeamRaceArt", cC, {
+        TeamRaceArtFeet: vC
+      }), NC = (0, PC.jsx)("img", {
+        src: pC,
         alt: "",
         draggable: !1
       });
-      return void 0 === HU ? (0, fU.jsx)("div", {
-        className: AU,
-        children: MU
-      }) : (0, fU.jsxs)("button", {
+      return void 0 === yC ? (0, PC.jsx)("div", {
+        className: nC,
+        children: NC
+      }) : (0, PC.jsxs)("button", {
         type: "button",
-        className: cU()(AU, "TeamRaceArtButton"),
-        "aria-label": sU("teamRace:seePrize"),
-        onClick: HU,
-        children: [MU, (0, fU.jsx)(nU.d, {
+        className: wC()(nC, "TeamRaceArtButton"),
+        "aria-label": kC("teamRace:seePrize"),
+        onClick: yC,
+        children: [NC, (0, PC.jsx)(MC.d, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function wU(UU, pU) {
+    function AC(CC, FC) {
       const {
-        topPack: aU,
-        restPack: EU
-      } = UU, cU = JU(UU);
-      return (0, XU.useMemo)((() => ({
-        cosmetics: oU({
-          topPack: aU,
-          restPack: EU,
-          hyperPack: cU
-        }, pU),
+        topPack: zC,
+        restPack: IC
+      } = CC, wC = eC(CC);
+      return (0, cC.useMemo)((() => ({
+        cosmetics: KC({
+          topPack: zC,
+          restPack: IC,
+          hyperPack: wC
+        }, FC),
         emote: null
-      })), [aU, EU, cU, pU])
+      })), [zC, IC, wC, FC])
     }
 
-    function OU(UU) {
+    function oC(CC) {
       let {
-        prizes: pU,
-        piece: aU,
-        name: EU
-      } = UU;
-      const cU = wU(pU, aU);
-      return (0, fU.jsx)("div", {
+        prizes: FC,
+        piece: zC,
+        name: IC
+      } = CC;
+      const wC = AC(FC, zC);
+      return (0, PC.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": EU,
-        children: (0, fU.jsx)(uU.b, {
-          outfit: cU,
-          fallback: (0, fU.jsx)(mU, {
-            prizes: pU,
-            piece: aU,
+        "aria-label": IC,
+        children: (0, PC.jsx)(DC.d, {
+          outfit: wC,
+          fallback: (0, PC.jsx)(rC, {
+            prizes: FC,
+            piece: zC,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function Up(UU, pU) {
-      return "gloves" === pU || "boots" === pU && (null !== UU.restPack || null === UU.topPack)
+    function CF(CC, FC) {
+      return "gloves" === FC || "boots" === FC && (null !== CC.restPack || null === CC.topPack)
     }
 
-    function pp(UU) {
+    function FF(CC) {
       let {
-        prizes: pU,
-        piece: aU,
-        reveal: EU = !1,
-        onOpen: HU,
-        name: sU = "",
-        children: hU
-      } = UU;
+        prizes: FC,
+        piece: zC,
+        reveal: IC = !1,
+        onOpen: yC,
+        name: kC = "",
+        children: GC
+      } = CC;
       const {
-        t: DU
-      } = (0, dU.J)(), vU = (0, XU.useRef)(null);
-      return (0, NU.c)(vU), (0, fU.jsxs)("div", {
-        className: cU()("TeamRaceHero", {
-          TeamRaceHeroReveal: EU
+        t: vC
+      } = (0, gC.D)(), pC = (0, cC.useRef)(null);
+      return (0, qC.e)(pC), (0, PC.jsxs)("div", {
+        className: wC()("TeamRaceHero", {
+          TeamRaceHeroReveal: IC
         }),
-        children: [(0, fU.jsx)("div", {
-          ref: vU,
+        children: [(0, PC.jsx)("div", {
+          ref: pC,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), EU && (0, fU.jsx)(ap, {}), EU && Up(pU, aU) ? (0, fU.jsx)(OU, {
-          prizes: pU,
-          piece: aU,
-          name: sU
-        }) : (0, fU.jsx)(mU, {
-          prizes: pU,
-          piece: aU,
+        }), IC && (0, PC.jsx)(zF, {}), IC && CF(FC, zC) ? (0, PC.jsx)(oC, {
+          prizes: FC,
+          piece: zC,
+          name: kC
+        }) : (0, PC.jsx)(rC, {
+          prizes: FC,
+          piece: zC,
           className: "TeamRaceHeroArt",
-          onOpen: HU
-        }), kU(pU, aU) && (0, fU.jsx)("div", {
+          onOpen: yC
+        }), jC(FC, zC) && (0, PC.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: DU("teamRace:artComingSoon")
-        }), void 0 !== hU && (0, fU.jsx)("div", {
+          children: vC("teamRace:artComingSoon")
+        }), void 0 !== GC && (0, PC.jsx)("div", {
           className: "TeamRaceHeroText",
-          children: hU
+          children: GC
         })]
       })
     }
 
-    function ap() {
-      return (0, fU.jsx)("div", {
+    function zF() {
+      return (0, PC.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((UU, pU) => (0, fU.jsx)("span", {
+        }, ((CC, FC) => (0, PC.jsx)("span", {
           style: {
-            transform: `rotate(${45*pU}deg)`
+            transform: `rotate(${45*FC}deg)`
           }
-        }, pU)))
+        }, FC)))
       })
     }
 
-    function Ep(UU) {
+    function IF(CC) {
       let {
-        team: pU
-      } = UU;
+        team: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, dU.J)();
-      return (0, fU.jsxs)("span", {
-        className: cU()("TeamRaceBadge", SU(pU)),
-        children: [(0, fU.jsx)(nU.d, {
+        t: zC
+      } = (0, gC.D)();
+      return (0, PC.jsxs)("span", {
+        className: wC()("TeamRaceBadge", TC(FC)),
+        children: [(0, PC.jsx)(MC.d, {
           name: "award"
-        }), aU("teamRace:profileBadge")]
+        }), zC("teamRace:profileBadge")]
       })
     }
 
-    function cp(UU, pU) {
-      return null === pU ? UU("teamRace:fullSkin") : (0, BU.h)(pU)
+    function wF(CC, FC) {
+      return null === FC ? CC("teamRace:fullSkin") : (0, QC.j)(FC)
     }
 
-    function Xp(UU, pU) {
-      return null === pU ? UU("teamRace:skinBoots") : (0, BU.h)(pU)
+    function cF(CC, FC) {
+      return null === FC ? CC("teamRace:skinBoots") : (0, QC.j)(FC)
     }
 
-    function dp(UU, pU) {
-      return null === pU ? UU("teamRace:skinGloves") : (0, BU.h)(pU)
+    function gF(CC, FC) {
+      return null === FC ? CC("teamRace:skinGloves") : (0, QC.j)(FC)
     }
 
-    function Hp(UU, pU) {
-      return "rest" !== UU && (0, ZU.i)(pU) ? "skin" : "boots"
+    function yF(CC, FC) {
+      return "rest" !== CC && (0, xC.j)(FC) ? "skin" : "boots"
     }
 
-    function sp(UU, pU, aU) {
-      return "gloves" === aU ? dp(UU, JU(pU)) : "boots" === aU ? Xp(UU, pU.restPack) : cp(UU, pU.topPack)
+    function kF(CC, FC, zC) {
+      return "gloves" === zC ? gF(CC, eC(FC)) : "boots" === zC ? cF(CC, FC.restPack) : wF(CC, FC.topPack)
     }
-    const hp = "\0";
+    const GF = "\0";
 
-    function Dp(UU) {
+    function vF(CC) {
       let {
-        labelKey: pU,
-        gems: aU,
-        options: EU
-      } = UU;
+        labelKey: FC,
+        gems: zC,
+        options: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, dU.J)(), [XU, HU = ""] = cU(pU, {
-        ...EU,
-        gems: hp
-      }).split(hp).map((UU => UU.replace(/^ | $/g, "\xa0")));
-      return (0, fU.jsxs)(fU.Fragment, {
-        children: [XU, void 0 === aU ? (0, fU.jsx)(zU.n, {}) : (0, fU.jsx)(zU.j, {
-          amount: aU
-        }), HU]
+        t: wC
+      } = (0, gC.D)(), [cC, yC = ""] = wC(FC, {
+        ...IC,
+        gems: GF
+      }).split(GF).map((CC => CC.replace(/^ | $/g, "\xa0")));
+      return (0, PC.jsxs)(PC.Fragment, {
+        children: [cC, void 0 === zC ? (0, PC.jsx)(EC.h, {}) : (0, PC.jsx)(EC.g, {
+          amount: zC
+        }), yC]
       })
     }
 
-    function vp(UU, pU) {
-      return null !== pU && pU <= UU.topPlaces ? "top" : null !== pU && pU <= UU.prizePlaces ? "skin" : "rest"
+    function pF(CC, FC) {
+      return null !== FC && FC <= CC.topPlaces ? "top" : null !== FC && FC <= CC.prizePlaces ? "skin" : "rest"
     }
 
-    function Ap(UU) {
-      var pU, aU;
+    function nF(CC) {
+      var FC, zC;
       let {
-        race: EU,
-        team: cU,
-        openPrize: XU
-      } = UU;
+        race: IC,
+        team: wC,
+        openPrize: cC
+      } = CC;
       const {
-        t: HU
-      } = (0, dU.J)(), sU = EU.prizes[cU], hU = GU(HU, cU), DU = null === EU.result && EU.own.team === cU && EU.own.superGems > 0 ? Hp(vp(EU, EU.own.place), sU) : null, vU = (0, ZU.i)(sU), AU = vU ? [{
+        t: yC
+      } = (0, gC.D)(), kC = IC.prizes[wC], GC = hC(yC, wC), vC = null === IC.result && IC.own.team === wC && IC.own.superGems > 0 ? yF(pF(IC, IC.own.place), kC) : null, pC = (0, xC.j)(kC), nC = pC ? [{
         piece: "skin",
-        title: HU("teamRace:topPlayers", {
-          places: EU.prizePlaces
+        title: yC("teamRace:topPlayers", {
+          places: IC.prizePlaces
         })
       }, {
         piece: "boots",
-        title: HU("teamRace:everyoneElse", {
-          places: EU.prizePlaces
+        title: yC("teamRace:everyoneElse", {
+          places: IC.prizePlaces
         })
       }] : [{
         piece: "boots",
-        title: HU("teamRace:everyoneOnTeam", {
-          places: EU.prizePlaces
+        title: yC("teamRace:everyoneOnTeam", {
+          places: IC.prizePlaces
         })
       }];
-      return null !== (null !== (pU = EU.hyperBonus) && void 0 !== pU ? pU : null) && null !== (null !== (aU = sU.hyperPack) && void 0 !== aU ? aU : null) && AU.push({
+      return null !== (null !== (FC = IC.hyperBonus) && void 0 !== FC ? FC : null) && null !== (null !== (zC = kC.hyperPack) && void 0 !== zC ? zC : null) && nC.push({
         piece: "gloves",
-        title: vU ? HU("teamRace:hyperRest") : HU("teamRace:hyperRestNoSkin", {
-          places: EU.prizePlaces
+        title: pC ? yC("teamRace:hyperRest") : yC("teamRace:hyperRestNoSkin", {
+          places: IC.prizePlaces
         })
-      }), (0, fU.jsxs)("div", {
+      }), (0, PC.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, fU.jsx)(pp, {
-          prizes: sU,
-          piece: vU ? "skin" : "boots",
+        children: [(0, PC.jsx)(FF, {
+          prizes: kC,
+          piece: pC ? "skin" : "boots",
           onOpen: () => {
-            XU(vU ? "skin" : "boots")
+            cC(pC ? "skin" : "boots")
           },
-          children: (0, fU.jsxs)("div", {
+          children: (0, PC.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, fU.jsx)(LU.e, {
-              team: cU
-            }), " ", HU("teamRace:ifTeamWins", {
-              team: hU
+            children: [(0, PC.jsx)(dC.e, {
+              team: wC
+            }), " ", yC("teamRace:ifTeamWins", {
+              team: GC
             })]
           })
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)("div", {
           className: "TeamRaceTiers",
-          children: AU.map((UU => {
+          children: nC.map((CC => {
             let {
-              piece: pU,
-              title: aU
-            } = UU;
-            return (0, fU.jsx)(np, {
-              prizes: sU,
-              piece: pU,
-              title: aU,
-              own: DU === pU,
-              onOpen: XU
-            }, pU)
+              piece: FC,
+              title: zC
+            } = CC;
+            return (0, PC.jsx)(MF, {
+              prizes: kC,
+              piece: FC,
+              title: zC,
+              own: vC === FC,
+              onOpen: cC
+            }, FC)
           }))
         })]
       })
     }
 
-    function np(UU) {
+    function MF(CC) {
       let {
-        prizes: pU,
-        piece: aU,
-        title: EU,
-        own: XU = !1,
-        className: HU,
-        onOpen: sU
-      } = UU;
+        prizes: FC,
+        piece: zC,
+        title: IC,
+        own: cC = !1,
+        className: yC,
+        onOpen: kC
+      } = CC;
       const {
-        t: hU
-      } = (0, dU.J)(), DU = sp(hU, pU, aU);
-      return (0, fU.jsxs)("button", {
+        t: GC
+      } = (0, gC.D)(), vC = kF(GC, FC, zC);
+      return (0, PC.jsxs)("button", {
         type: "button",
-        className: cU()("TeamRaceTier", `TeamRaceTier-${aU}`, HU, {
-          TeamRaceTierOwn: XU
+        className: wC()("TeamRaceTier", `TeamRaceTier-${zC}`, yC, {
+          TeamRaceTierOwn: cC
         }),
-        "aria-label": `${EU}: ${DU}. ${hU("teamRace:seePrize")}`,
+        "aria-label": `${IC}: ${vC}. ${GC("teamRace:seePrize")}`,
         onClick: () => {
-          sU(aU)
+          kC(zC)
         },
-        children: [(0, fU.jsx)(mU, {
-          prizes: pU,
-          piece: aU
-        }), (0, fU.jsxs)("div", {
+        children: [(0, PC.jsx)(rC, {
+          prizes: FC,
+          piece: zC
+        }), (0, PC.jsxs)("div", {
           className: "TeamRaceTierText",
-          children: [(0, fU.jsx)("span", {
+          children: [(0, PC.jsx)("span", {
             className: "TeamRaceTierRank SmallTextBold",
-            children: EU
-          }), (0, fU.jsx)("span", {
+            children: IC
+          }), (0, PC.jsx)("span", {
             className: "TeamRaceTierPrize",
-            children: DU
+            children: vC
           })]
-        }), (0, fU.jsx)(nU.d, {
+        }), (0, PC.jsx)(MC.d, {
           className: "TeamRaceTierZoom",
           name: "magnifying-glass-plus"
-        }), XU && (0, fU.jsx)("span", {
+        }), cC && (0, PC.jsx)("span", {
           className: "TeamRaceTierYou SmallTextBold",
-          children: hU("teamRace:you")
+          children: GC("teamRace:you")
         })]
       })
     }
 
-    function Mp(UU) {
-      var pU;
+    function NF(CC) {
+      var FC;
       let {
-        race: aU,
-        close: EU
-      } = UU;
-      (0, lU.usePurchasesAllowed)(), (0, FU.g)();
-      const cU = null !== (pU = aU.hyperBonus) && void 0 !== pU ? pU : null;
-      return null === cU || WU(aU) ? null : cU.subscribed ? (0, fU.jsx)("div", {
+        race: zC,
+        close: IC
+      } = CC;
+      (0, aC.usePurchasesAllowed)(), (0, RC.j)();
+      const wC = null !== (FC = zC.hyperBonus) && void 0 !== FC ? FC : null;
+      return null === wC || WC(zC) ? null : wC.subscribed ? (0, PC.jsx)("div", {
         className: "TeamRaceHyperLine",
-        children: (0, fU.jsx)(Dp, {
+        children: (0, PC.jsx)(vF, {
           labelKey: "teamRace:hyperYours",
-          gems: cU.dailySuperGems
+          gems: wC.dailySuperGems
         })
-      }) : (0, RU.g)() && (0, lU.subscriptionsSold)() ? (0, fU.jsx)(PU.d, {
+      }) : (0, HC.l)() && (0, aC.subscriptionsSold)() ? (0, PC.jsx)(OC.b, {
         className: "HyperRankOneOff TeamRaceHyperLine",
         analyticsClick: {
           id: "team_race.hyper_rank_subscribe"
         },
         onClick: () => {
-          EU(), (0, RU.o)(void 0, "teamRaceHyperRank")
+          IC(), (0, HC.u)(void 0, "teamRaceHyperRank")
         },
-        children: (0, fU.jsx)(Dp, {
+        children: (0, PC.jsx)(vF, {
           labelKey: "teamRace:hyperAdds",
-          gems: cU.dailySuperGems
+          gems: wC.dailySuperGems
         })
       }) : null
     }
 
-    function Kp(UU) {
+    function iF(CC) {
       let {
-        prizes: pU,
-        openPrize: aU
-      } = UU;
+        prizes: FC,
+        openPrize: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, dU.J)();
-      return (0, fU.jsx)(np, {
-        prizes: pU,
+        t: IC
+      } = (0, gC.D)();
+      return (0, PC.jsx)(MF, {
+        prizes: FC,
         piece: "gloves",
-        title: EU("teamRace:hyperPiece"),
+        title: IC("teamRace:hyperPiece"),
         className: "TeamRaceHyperPiece",
-        onOpen: aU
+        onOpen: zC
       })
     }
-    var Vp = aU(2027),
-      bp = aU(3450),
-      Cp = aU(5980);
+    var tF = zC(2009),
+      JF = zC(3487),
+      fF = zC(5950);
 
-    function rp(UU) {
+    function UF(CC) {
       let {
-        race: pU,
-        team: aU,
-        piece: EU,
-        back: XU
-      } = UU;
+        race: FC,
+        team: zC,
+        piece: IC,
+        back: cC
+      } = CC;
       const {
-        t: HU
-      } = (0, dU.J)(), sU = pU.prizes[aU], hU = GU(HU, aU), DU = wU(sU, EU), vU = (0, ZU.i)(sU), AU = EU === (vU ? "skin" : "boots");
-      return (0, fU.jsxs)("div", {
+        t: yC
+      } = (0, gC.D)(), kC = FC.prizes[zC], GC = hC(yC, zC), vC = AC(kC, IC), pC = (0, xC.j)(kC), nC = IC === (pC ? "skin" : "boots");
+      return (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, fU.jsx)(VU.c, {
-          children: sp(HU, sU, EU)
-        }), (0, fU.jsxs)("div", {
+        children: [(0, PC.jsx)(tC.c, {
+          children: kF(yC, kC, IC)
+        }), (0, PC.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, fU.jsx)(uU.b, {
-            outfit: DU
-          }), kU(sU, EU) && (0, fU.jsx)("div", {
+          children: [(0, PC.jsx)(DC.d, {
+            outfit: vC
+          }), jC(kC, IC) && (0, PC.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: HU("teamRace:artComingSoon")
+            children: yC("teamRace:artComingSoon")
           })]
-        }), null === pU.result && (0, fU.jsxs)("div", {
+        }), null === FC.result && (0, PC.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === EU && HU(vU ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
-            team: hU
-          }), "boots" === EU && (0, fU.jsx)("span", {
-            children: HU("teamRace:bootsLosingTop", {
-              team: hU,
-              places: pU.prizePlaces
+          children: ["boots" === IC && yC(pC ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
+            team: GC
+          }), "boots" === IC && (0, PC.jsx)("span", {
+            children: yC("teamRace:bootsLosingTop", {
+              team: GC,
+              places: FC.prizePlaces
             })
-          }), "skin" === EU && HU("teamRace:skinGoesTo", {
-            team: hU,
-            places: pU.prizePlaces
-          }), "gloves" === EU && HU("teamRace:glovesGoTo", {
-            team: hU,
-            places: pU.prizePlaces
-          }), AU && (0, fU.jsxs)("span", {
-            className: cU()("TeamRacePrizeDetailBadge", SU(aU)),
-            children: [(0, fU.jsx)(nU.d, {
+          }), "skin" === IC && yC("teamRace:skinGoesTo", {
+            team: GC,
+            places: FC.prizePlaces
+          }), "gloves" === IC && yC("teamRace:glovesGoTo", {
+            team: GC,
+            places: FC.prizePlaces
+          }), nC && (0, PC.jsxs)("span", {
+            className: wC()("TeamRacePrizeDetailBadge", TC(zC)),
+            children: [(0, PC.jsx)(MC.d, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, fU.jsxs)("span", {
+            }), (0, PC.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, fU.jsx)("span", {
+              children: [(0, PC.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: HU("teamRace:profileBadge")
-              }), HU("teamRace:badgeGoesTo", {
-                team: hU,
-                places: pU.topPlaces
+                children: yC("teamRace:profileBadge")
+              }), yC("teamRace:badgeGoesTo", {
+                team: GC,
+                places: FC.topPlaces
               })]
             })]
           })]
-        }), (0, fU.jsx)(KU.V, {
+        }), (0, PC.jsx)(iC.bb, {
           className: "TeamRaceAction",
-          onClick: XU,
-          children: HU("teamRace:back")
+          onClick: cC,
+          children: yC("teamRace:back")
         })]
       })
     }
 
-    function Tp(UU, pU) {
-      const [aU, EU] = (0, XU.useState)(null);
-      return [null === aU ? null : (0, fU.jsx)(rp, {
-        race: UU,
-        team: aU.team,
-        piece: aU.piece,
+    function SF(CC, FC) {
+      const [zC, IC] = (0, cC.useState)(null);
+      return [null === zC ? null : (0, PC.jsx)(UF, {
+        race: CC,
+        team: zC.team,
+        piece: zC.piece,
         back: () => {
-          EU(null)
+          IC(null)
         }
-      }), function(UU) {
-        EU({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pU,
-          piece: UU
+      }), function(CC) {
+        IC({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FC,
+          piece: CC
         })
       }]
     }
 
-    function fp(UU) {
+    function PF(CC) {
       let {
-        race: pU
-      } = UU;
+        race: FC
+      } = CC;
       const {
-        t: aU
-      } = (0, dU.J)(), {
-        team: EU,
-        place: cU,
-        prizeCutoff: XU,
-        superGems: HU
-      } = pU.own, sU = GU(aU, EU);
-      if (null !== pU.result) return null;
-      if (HU > 0 && "rest" !== vp(pU, cU) || null === XU) return null;
-      const hU = Math.max(XU - HU + 1, 1);
-      return (0, fU.jsx)("span", {
+        t: zC
+      } = (0, gC.D)(), {
+        team: IC,
+        place: wC,
+        prizeCutoff: cC,
+        superGems: yC
+      } = FC.own, kC = hC(zC, IC);
+      if (null !== FC.result) return null;
+      if (yC > 0 && "rest" !== pF(FC, wC) || null === cC) return null;
+      const GC = Math.max(cC - yC + 1, 1);
+      return (0, PC.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, fU.jsx)(Dp, {
+        children: (0, PC.jsx)(vF, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: hU,
+          gems: GC,
           options: {
-            team: sU,
-            places: pU.prizePlaces
+            team: kC,
+            places: FC.prizePlaces
           }
         })
       })
     }
-    const Wp = -1,
-      qp = ["gold", "silver", "bronze"];
+    const WF = -1,
+      VF = ["gold", "silver", "bronze"];
 
-    function lp(UU) {
+    function aF(CC) {
       let {
-        race: pU,
-        team: aU,
-        row: EU,
-        rowKey: XU,
-        open: HU,
-        toggle: sU,
-        openPrize: hU,
-        rowRef: DU
-      } = UU;
+        race: FC,
+        team: zC,
+        row: IC,
+        rowKey: cC,
+        open: yC,
+        toggle: kC,
+        openPrize: GC,
+        rowRef: vC
+      } = CC;
       const {
-        t: vU
-      } = (0, dU.J)(), {
-        place: AU,
-        superGems: MU,
-        isOwn: KU,
-        player: VU
-      } = EU, bU = vp(pU, AU), CU = null !== AU && AU <= qp.length ? qp[AU - 1] : null, rU = null === pU.result, TU = pU.prizes[aU], WU = Hp(bU, TU), qU = GU(vU, aU), lU = cU()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: KU,
-        SeasonGiftingOwnRow: null === VU
-      }), RU = (0, fU.jsxs)(fU.Fragment, {
-        children: [(0, fU.jsx)("span", {
-          className: cU()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== CU
-          }, null !== CU && `TeamRaceMedal-${CU}`),
-          children: null === AU ? "-" : AU.toLocaleString()
-        }), null === VU ? (0, fU.jsx)("span", {
+        t: pC
+      } = (0, gC.D)(), {
+        place: nC,
+        superGems: NC,
+        isOwn: iC,
+        player: tC
+      } = IC, JC = pF(FC, nC), fC = null !== nC && nC <= VF.length ? VF[nC - 1] : null, UC = null === FC.result, SC = FC.prizes[zC], WC = yF(JC, SC), VC = hC(pC, zC), aC = wC()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: iC,
+        SeasonGiftingOwnRow: null === tC
+      }), HC = (0, PC.jsxs)(PC.Fragment, {
+        children: [(0, PC.jsx)("span", {
+          className: wC()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== fC
+          }, null !== fC && `TeamRaceMedal-${fC}`),
+          children: null === nC ? "-" : nC.toLocaleString()
+        }), null === tC ? (0, PC.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: vU("teamRace:you")
-        }) : (0, fU.jsx)("div", {
+          children: pC("teamRace:you")
+        }) : (0, PC.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, fU.jsx)(bp.g, {
+          children: (0, PC.jsx)(JF.g, {
             playerSocialPreview: {
-              ...VU,
+              ...tC,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !rU
+            opensProfileCard: !UC
           })
-        }), (0, fU.jsx)(zU.j, {
+        }), (0, PC.jsx)(EC.g, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: MU
+          amount: NC
         })]
       });
-      return (0, fU.jsxs)("li", {
-        ref: DU,
-        className: cU()("TeamRaceRow", {
-          TeamRaceRowOpen: HU,
-          TeamRaceRowBadgePlace: "top" === bU,
-          TeamRaceRowLastBadgePlace: AU === pU.topPlaces
+      return (0, PC.jsxs)("li", {
+        ref: vC,
+        className: wC()("TeamRaceRow", {
+          TeamRaceRowOpen: yC,
+          TeamRaceRowBadgePlace: "top" === JC,
+          TeamRaceRowLastBadgePlace: nC === FC.topPlaces
         }),
-        children: [rU ? (0, fU.jsx)("button", {
+        children: [UC ? (0, PC.jsx)("button", {
           type: "button",
-          className: cU()(lU, "TeamRaceRowButton"),
-          "aria-expanded": HU,
+          className: wC()(aC, "TeamRaceRowButton"),
+          "aria-expanded": yC,
           onClick: () => {
-            sU(XU)
+            kC(cC)
           },
-          children: RU
-        }) : (0, fU.jsx)("div", {
-          className: lU,
-          children: RU
-        }), rU && HU && (0, fU.jsxs)("div", {
+          children: HC
+        }) : (0, PC.jsx)("div", {
+          className: aC,
+          children: HC
+        }), UC && yC && (0, PC.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, fU.jsx)(mU, {
-            prizes: TU,
-            piece: WU,
+          children: [(0, PC.jsx)(rC, {
+            prizes: SC,
+            piece: WC,
             onOpen: () => {
-              hU(WU, aU)
+              GC(WC, zC)
             }
-          }), (0, fU.jsxs)("div", {
+          }), (0, PC.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, fU.jsx)("span", {
+            children: [(0, PC.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: sp(vU, TU, WU)
-            }), "top" === bU && (0, fU.jsxs)("span", {
+              children: kF(pC, SC, WC)
+            }), "top" === JC && (0, PC.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, fU.jsx)(nU.d, {
+              children: [(0, PC.jsx)(MC.d, {
                 name: "award"
-              }), " ", vU("teamRace:profileBadge")]
-            }), (0, fU.jsxs)("span", {
+              }), " ", pC("teamRace:profileBadge")]
+            }), (0, PC.jsxs)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: ["rest" === bU && vU("teamRace:bootsGoTo", {
-                team: qU
-              }), "rest" !== bU && "skin" === WU && vU("teamRace:skinGoesTo", {
-                team: qU,
-                places: pU.prizePlaces
-              }), "rest" !== bU && "boots" === WU && vU("teamRace:bootsEitherWay", {
-                team: qU,
-                places: pU.prizePlaces
+              children: ["rest" === JC && pC("teamRace:bootsGoTo", {
+                team: VC
+              }), "rest" !== JC && "skin" === WC && pC("teamRace:skinGoesTo", {
+                team: VC,
+                places: FC.prizePlaces
+              }), "rest" !== JC && "boots" === WC && pC("teamRace:bootsEitherWay", {
+                team: VC,
+                places: FC.prizePlaces
               })]
-            }), "rest" !== bU && "skin" === WU && (0, fU.jsx)("span", {
+            }), "rest" !== JC && "skin" === WC && (0, PC.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: vU("teamRace:bootsInsteadIfLoses", {
-                team: qU,
-                places: pU.prizePlaces,
-                prize: sp(vU, TU, "boots")
+              children: pC("teamRace:bootsInsteadIfLoses", {
+                team: VC,
+                places: FC.prizePlaces,
+                prize: kF(pC, SC, "boots")
               })
-            }), "top" === bU && (0, fU.jsx)("span", {
+            }), "top" === JC && (0, PC.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: vU("teamRace:badgeEitherWay", {
-                team: qU,
-                places: pU.topPlaces
+              children: pC("teamRace:badgeEitherWay", {
+                team: VC,
+                places: FC.topPlaces
               })
             })]
           })]
@@ -798,620 +798,620 @@ export const modules = {
       })
     }
 
-    function Rp(UU) {
+    function HF(CC) {
       let {
-        race: pU,
-        teamState: aU,
-        share: EU,
-        lists: HU,
-        shown: sU,
-        openPrize: hU,
-        openKey: DU,
-        setOpenKey: vU,
-        scrollMemory: AU
-      } = UU;
+        race: FC,
+        teamState: zC,
+        share: IC,
+        lists: yC,
+        shown: kC,
+        openPrize: GC,
+        openKey: vC,
+        setOpenKey: pC,
+        scrollMemory: nC
+      } = CC;
       const {
-        t: nU
-      } = (0, dU.J)(), {
-        team: MU,
-        top: KU
-      } = aU, VU = UU => {
-        vU(MU, DU === UU ? null : UU)
-      }, bU = "loaded" === HU, CU = bU && KU.some((UU => UU.isOwn)), rU = bU && pU.own.team === MU && !CU && pU.own.superGems > 0, TU = (0, XU.useRef)(null), WU = (0, XU.useRef)(null), qU = (0, XU.useRef)(!1);
-      return (0, XU.useEffect)((() => {
-        const UU = TU.current,
-          pU = WU.current;
-        if (qU.current || null === UU || 0 === UU.clientHeight) return;
-        const aU = AU[MU];
-        null !== aU ? (UU.scrollTop = aU, qU.current = !0) : null !== pU && (UU.scrollTop = pU.offsetTop - UU.offsetTop - UU.clientHeight / 2, qU.current = !0)
-      }), [CU, sU, bU, AU, MU]), (0, fU.jsxs)("section", {
-        className: cU()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", SU(MU)),
-        children: [(0, fU.jsxs)("h2", {
+        t: MC
+      } = (0, gC.D)(), {
+        team: NC,
+        top: iC
+      } = zC, tC = CC => {
+        pC(NC, vC === CC ? null : CC)
+      }, JC = "loaded" === yC, fC = JC && iC.some((CC => CC.isOwn)), UC = JC && FC.own.team === NC && !fC && FC.own.superGems > 0, SC = (0, cC.useRef)(null), WC = (0, cC.useRef)(null), VC = (0, cC.useRef)(!1);
+      return (0, cC.useEffect)((() => {
+        const CC = SC.current,
+          FC = WC.current;
+        if (VC.current || null === CC || 0 === CC.clientHeight) return;
+        const zC = nC[NC];
+        null !== zC ? (CC.scrollTop = zC, VC.current = !0) : null !== FC && (CC.scrollTop = FC.offsetTop - CC.offsetTop - CC.clientHeight / 2, VC.current = !0)
+      }), [fC, kC, JC, nC, NC]), (0, PC.jsxs)("section", {
+        className: wC()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", TC(NC)),
+        children: [(0, PC.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, fU.jsx)(iU, {
-            team: MU
-          }), (0, fU.jsx)("span", {
+          children: [(0, PC.jsx)(BC, {
+            team: NC
+          }), (0, PC.jsx)("span", {
             className: "TeamRaceListShare",
-            children: nU("teamRace:share", {
-              share: EU
+            children: MC("teamRace:share", {
+              share: IC
             })
           })]
-        }), !bU && (0, fU.jsx)("div", {
+        }), !JC && (0, PC.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === HU ? nU("teamRace:leaderboardError") : (0, fU.jsx)(Vp.c, {})
-        }), bU && 0 === KU.length && !rU && (0, fU.jsx)("p", {
+          children: "error" === yC ? MC("teamRace:leaderboardError") : (0, PC.jsx)(tF.b, {})
+        }), JC && 0 === iC.length && !UC && (0, PC.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: nU("teamRace:noScoreYet")
-        }), bU && KU.length > 0 && (0, fU.jsx)("ol", {
-          ref: TU,
+          children: MC("teamRace:noScoreYet")
+        }), JC && iC.length > 0 && (0, PC.jsx)("ol", {
+          ref: SC,
           className: "SeasonGiftingRows",
-          onScroll: UU => {
-            AU[MU] = UU.currentTarget.scrollTop
+          onScroll: CC => {
+            nC[NC] = CC.currentTarget.scrollTop
           },
-          children: KU.map((UU => (0, fU.jsx)(lp, {
-            race: pU,
-            team: MU,
+          children: iC.map((CC => (0, PC.jsx)(aF, {
+            race: FC,
+            team: NC,
             row: {
-              place: UU.place,
-              superGems: UU.superGems,
-              isOwn: UU.isOwn,
-              player: UU.player
+              place: CC.place,
+              superGems: CC.superGems,
+              isOwn: CC.isOwn,
+              player: CC.player
             },
-            rowKey: UU.place,
-            open: DU === UU.place,
-            toggle: VU,
-            openPrize: hU,
-            rowRef: UU.isOwn ? WU : void 0
-          }, UU.place)))
-        }), rU && (0, fU.jsxs)("div", {
+            rowKey: CC.place,
+            open: vC === CC.place,
+            toggle: tC,
+            openPrize: GC,
+            rowRef: CC.isOwn ? WC : void 0
+          }, CC.place)))
+        }), UC && (0, PC.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, fU.jsx)("ol", {
+          children: [(0, PC.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, fU.jsx)(lp, {
-              race: pU,
-              team: MU,
+            children: (0, PC.jsx)(aF, {
+              race: FC,
+              team: NC,
               row: {
-                place: pU.own.place,
-                superGems: pU.own.superGems,
+                place: FC.own.place,
+                superGems: FC.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: Wp,
-              open: DU === Wp,
-              toggle: VU,
-              openPrize: hU
+              rowKey: WF,
+              open: vC === WF,
+              toggle: tC,
+              openPrize: GC
             })
-          }), (0, fU.jsx)(fp, {
-            race: pU
+          }), (0, PC.jsx)(PF, {
+            race: FC
           })]
         })]
       })
     }
 
-    function Fp(UU) {
+    function RF(CC) {
       let {
-        race: pU,
-        lists: aU
-      } = UU;
+        race: FC,
+        lists: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, dU.J)(), [HU, sU] = (0, XU.useState)(pU.own.team), [hU, DU] = Tp(pU, pU.own.team), [vU, AU] = (0, XU.useState)({
+        t: IC
+      } = (0, gC.D)(), [yC, kC] = (0, cC.useState)(FC.own.team), [GC, vC] = SF(FC, FC.own.team), [pC, nC] = (0, cC.useState)({
         sun: null,
         moon: null
-      }), nU = (UU, pU) => {
-        AU((aU => ({
-          ...aU,
-          [UU]: pU
+      }), MC = (CC, FC) => {
+        nC((zC => ({
+          ...zC,
+          [CC]: FC
         })))
-      }, MU = (0, XU.useRef)({
+      }, NC = (0, cC.useRef)({
         sun: null,
         moon: null
-      }), KU = jU(pU);
-      return null !== hU ? hU : (0, fU.jsxs)("div", {
+      }), iC = XC(FC);
+      return null !== GC ? GC : (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, fU.jsxs)(VU.c, {
+        children: [(0, PC.jsxs)(tC.c, {
           className: "TeamRaceHead",
-          children: [(0, fU.jsx)("span", {
-            children: EU("teamRace:leaderboard")
-          }), null === pU.result && (0, fU.jsx)(qU, {
-            race: pU
+          children: [(0, PC.jsx)("span", {
+            children: IC("teamRace:leaderboard")
+          }), null === FC.result && (0, PC.jsx)(VC, {
+            race: FC
           })]
-        }), (0, fU.jsx)(Cp.e, {
+        }), (0, PC.jsx)(fF.d, {
           className: "TeamRaceTabs",
-          ariaLabel: EU("teamRace:teamTabs"),
-          value: HU,
-          onChange: sU,
-          options: pU.teams.map(((UU, pU) => {
+          ariaLabel: IC("teamRace:teamTabs"),
+          value: yC,
+          onChange: kC,
+          options: FC.teams.map(((CC, FC) => {
             let {
-              team: aU
-            } = UU;
+              team: zC
+            } = CC;
             return {
-              value: aU,
-              label: (0, fU.jsxs)(fU.Fragment, {
-                children: [(0, fU.jsx)(iU, {
-                  team: aU
-                }), " ", EU("teamRace:share", {
-                  share: KU[pU]
+              value: zC,
+              label: (0, PC.jsxs)(PC.Fragment, {
+                children: [(0, PC.jsx)(BC, {
+                  team: zC
+                }), " ", IC("teamRace:share", {
+                  share: iC[FC]
                 })]
               })
             }
           }))
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: pU.teams.map(((UU, EU) => (0, fU.jsx)("div", {
-            className: cU()("TeamRaceListSlot", {
-              TeamRaceListShown: UU.team === HU
+          children: FC.teams.map(((CC, IC) => (0, PC.jsx)("div", {
+            className: wC()("TeamRaceListSlot", {
+              TeamRaceListShown: CC.team === yC
             }),
-            children: (0, fU.jsx)(Rp, {
-              race: pU,
-              teamState: UU,
-              share: KU[EU],
-              lists: aU,
-              shown: UU.team === HU,
-              openPrize: DU,
-              openKey: vU[UU.team],
-              setOpenKey: nU,
-              scrollMemory: MU.current
+            children: (0, PC.jsx)(HF, {
+              race: FC,
+              teamState: CC,
+              share: iC[IC],
+              lists: zC,
+              shown: CC.team === yC,
+              openPrize: vC,
+              openKey: pC[CC.team],
+              setOpenKey: MC,
+              scrollMemory: NC.current
             })
-          }, UU.team)))
+          }, CC.team)))
         })]
       })
     }
-    var Pp = aU(7947),
-      Ip = aU(7956);
+    var OF = zC(7965),
+      bF = zC(7967);
 
-    function Zp(UU) {
-      const pU = (0, Ip.b)(!0);
-      return "loaded" === pU.status && pU.race.raceId === UU.raceId ? pU.race : UU
+    function xF(CC) {
+      const FC = (0, bF.c)(!0);
+      return "loaded" === FC.status && FC.race.raceId === CC.raceId ? FC.race : CC
     }
 
-    function xp(UU) {
-      (0, XU.useEffect)((() => {
-        UU && hU.soundManager.play("exp_levelup", .6)
-      }), [UU])
+    function ZF(CC) {
+      (0, cC.useEffect)((() => {
+        CC && GC.soundManager.play("exp_levelup", .6)
+      }), [CC])
     }
 
-    function zp(UU) {
-      let pU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      HU.NotificationProvider.showCustomPopup({
-        body: UU,
-        middleScreenPopupClassName: cU()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: pU
+    function EF(CC) {
+      let FC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      yC.NotificationProvider.showCustomPopup({
+        body: CC,
+        middleScreenPopupClassName: wC()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: FC
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function Bp(UU, pU) {
-      null !== UU.result ? ((0, Pp.c)("result", UU.raceId, pU), Np(UU, UU.result, !0)) : (0, Pp.b)("intro", UU.raceId, pU) ? Lp(UU) : ((0, Pp.c)("intro", UU.raceId, pU), zp((pU => (0, fU.jsx)(ip, {
-        race: UU,
-        close: pU
+    function QF(CC, FC) {
+      null !== CC.result ? ((0, OF.e)("result", CC.raceId, FC), uF(CC, CC.result, !0)) : (0, OF.b)("intro", CC.raceId, FC) ? qF(CC) : ((0, OF.e)("intro", CC.raceId, FC), EF((FC => (0, PC.jsx)(TF, {
+        race: CC,
+        close: FC
       }))))
     }
 
-    function Yp(UU, pU) {
-      for (const XU of pU) null !== XU && UU.addOwnedCosmeticPack(XU);
-      const aU = UU.getOwnedCosmeticPacks(),
-        EU = Object.assign({}, ...pU.map((UU => {
-          var pU, aU;
-          return null !== (pU = null === UU ? null : null === (aU = (0, sU.l)(UU)) || void 0 === aU ? void 0 : aU.cosmetics) && void 0 !== pU ? pU : {}
+    function DF(CC, FC) {
+      for (const cC of FC) null !== cC && CC.addOwnedCosmeticPack(cC);
+      const zC = CC.getOwnedCosmeticPacks(),
+        IC = Object.assign({}, ...FC.map((CC => {
+          var FC, zC;
+          return null !== (FC = null === CC ? null : null === (zC = (0, kC.o)(CC)) || void 0 === zC ? void 0 : zC.cosmetics) && void 0 !== FC ? FC : {}
         }))),
-        cU = (0, vU.r)(UU, EU, aU);
-      cU.length > 0 && (0, DU.b)(UU, cU)
+        wC = (0, pC.u)(CC, IC, zC);
+      wC.length > 0 && (0, vC.b)(CC, wC)
     }
 
-    function Np(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      zp((EU => (0, fU.jsx)(Jp, {
-        race: UU,
-        result: pU,
-        close: EU,
-        sting: aU
+    function uF(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      EF((IC => (0, PC.jsx)(lF, {
+        race: CC,
+        result: FC,
+        close: IC,
+        sting: zC
       })))
     }
 
-    function Lp(UU) {
-      zp((pU => (0, fU.jsx)(Qp, {
-        opened: UU,
-        close: pU
+    function qF(CC) {
+      EF((FC => (0, PC.jsx)(mF, {
+        opened: CC,
+        close: FC
       })))
     }
 
-    function Gp(UU) {
-      zp((() => (0, fU.jsx)(Sp, {
-        opened: UU
+    function dF(CC) {
+      EF((() => (0, PC.jsx)(hF, {
+        opened: CC
       })), !0)
     }
 
-    function Sp(UU) {
+    function hF(CC) {
       let {
-        opened: pU
-      } = UU;
-      const aU = (0, Ip.b)(!0, !0),
-        EU = "loaded" === aU.status && aU.race.raceId === pU.raceId;
-      return (0, fU.jsx)(Fp, {
-        race: EU ? aU.race : pU,
-        lists: EU ? "loaded" : "loading" === aU.status ? "loading" : "error"
+        opened: FC
+      } = CC;
+      const zC = (0, bF.c)(!0, !0),
+        IC = "loaded" === zC.status && zC.race.raceId === FC.raceId;
+      return (0, PC.jsx)(RF, {
+        race: IC ? zC.race : FC,
+        lists: IC ? "loaded" : "loading" === zC.status ? "loading" : "error"
       })
     }
 
-    function ip(UU) {
+    function TF(CC) {
       let {
-        race: pU,
-        close: aU
-      } = UU;
+        race: FC,
+        close: zC
+      } = CC;
       const {
-        t: EU,
-        selectedLanguage: XU
-      } = (0, dU.J)(), HU = pU.own.team, sU = GU(EU, HU), [hU, DU] = Tp(pU, HU);
-      if (xp(!0), null !== hU) return hU;
-      const vU = UU => (0, dU.g)(XU.code, "teamRace:dates", UU, {
+        t: IC,
+        selectedLanguage: cC
+      } = (0, gC.D)(), yC = FC.own.team, kC = hC(IC, yC), [GC, vC] = SF(FC, yC);
+      if (ZF(!0), null !== GC) return GC;
+      const pC = CC => (0, gC.i)(cC.code, "teamRace:dates", CC, {
         day: "numeric",
         month: "short"
       });
-      return (0, fU.jsxs)("div", {
+      return (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, fU.jsxs)(VU.c, {
-          children: [(0, fU.jsx)("div", {
+        children: [(0, PC.jsxs)(tC.c, {
+          children: [(0, PC.jsx)("div", {
             className: "TeamRaceKicker",
-            children: EU("teamRace:dates", {
-              from: vU(pU.startsAtMs),
-              to: vU(pU.endsAtMs)
+            children: IC("teamRace:dates", {
+              from: pC(FC.startsAtMs),
+              to: pC(FC.endsAtMs)
             })
-          }), (0, fU.jsxs)("div", {
-            className: cU()("TeamRaceReveal", SU(HU)),
-            children: [(0, fU.jsxs)("div", {
+          }), (0, PC.jsxs)("div", {
+            className: wC()("TeamRaceReveal", TC(yC)),
+            children: [(0, PC.jsxs)("div", {
               className: "TeamRaceRevealEmblem",
-              children: [(0, fU.jsx)(ap, {}), (0, fU.jsx)(LU.e, {
-                team: HU,
+              children: [(0, PC.jsx)(zF, {}), (0, PC.jsx)(dC.e, {
+                team: yC,
                 large: !0
               })]
-            }), (0, fU.jsx)("div", {
+            }), (0, PC.jsx)("div", {
               className: "TeamRaceRevealTitle TeamRaceOwnTeam",
-              children: EU("teamRace:yourTeam", {
-                team: sU
+              children: IC("teamRace:yourTeam", {
+                team: kC
               })
             })]
           })]
-        }), (0, fU.jsx)(eU, {
-          race: pU
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)(mC, {
+          race: FC
+        }), (0, PC.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, fU.jsx)(Dp, {
+          children: (0, PC.jsx)(vF, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)("div", {
           className: "TeamRaceLine",
-          children: EU("teamRace:howItScores", {
-            team: sU
+          children: IC("teamRace:howItScores", {
+            team: kC
           })
-        }), (0, fU.jsx)(Ap, {
-          race: pU,
-          team: HU,
-          openPrize: DU
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)(nF, {
+          race: FC,
+          team: yC,
+          openPrize: vC
+        }), (0, PC.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, fU.jsx)(KU.j, {
+          children: (0, PC.jsx)(iC.q, {
             className: "TeamRaceAction",
             onClick: () => {
-              aU(), Lp(pU)
+              zC(), qF(FC)
             },
-            children: EU("teamRace:letsGo")
+            children: IC("teamRace:letsGo")
           })
         })]
       })
     }
 
-    function jp(UU) {
+    function BF(CC) {
       let {
-        race: pU,
-        close: aU,
-        from: EU
-      } = UU;
+        race: FC,
+        close: zC,
+        from: IC
+      } = CC;
       const {
-        t: cU
-      } = (0, dU.J)();
-      return (0, fU.jsxs)(KU.V, {
+        t: wC
+      } = (0, gC.D)();
+      return (0, PC.jsxs)(iC.bb, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: EU
+          value: IC
         },
         onClick: () => {
-          aU(), Gp(pU)
+          zC(), dF(FC)
         },
-        children: [(0, fU.jsx)(nU.d, {
+        children: [(0, PC.jsx)(MC.d, {
           name: "ranking-star"
-        }), " ", cU("teamRace:leaderboard")]
+        }), " ", wC("teamRace:leaderboard")]
       })
     }
 
-    function ep(UU) {
+    function XF(CC) {
       let {
-        race: pU,
-        close: aU
-      } = UU;
+        race: FC,
+        close: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, dU.J)(), {
-        team: XU,
-        superGems: HU,
-        place: sU
-      } = pU.own, hU = GU(EU, XU);
-      return (0, fU.jsxs)("div", {
-        className: cU()("TeamRaceYou SmallTextBold", SU(XU)),
-        children: [(0, fU.jsxs)("span", {
+        t: IC
+      } = (0, gC.D)(), {
+        team: cC,
+        superGems: yC,
+        place: kC
+      } = FC.own, GC = hC(IC, cC);
+      return (0, PC.jsxs)("div", {
+        className: wC()("TeamRaceYou SmallTextBold", TC(cC)),
+        children: [(0, PC.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, fU.jsx)(LU.e, {
-            team: XU
-          }), 0 === HU && EU("teamRace:yourTeam", {
-            team: hU
-          }), HU > 0 && (0, fU.jsxs)(fU.Fragment, {
-            children: [(0, fU.jsx)(Dp, {
+          children: [(0, PC.jsx)(dC.e, {
+            team: cC
+          }), 0 === yC && IC("teamRace:yourTeam", {
+            team: GC
+          }), yC > 0 && (0, PC.jsxs)(PC.Fragment, {
+            children: [(0, PC.jsx)(vF, {
               labelKey: "teamRace:yourScore",
-              gems: HU
-            }), null !== sU && (0, fU.jsx)("span", {
+              gems: yC
+            }), null !== kC && (0, PC.jsx)("span", {
               className: "TeamRacePlace",
-              children: EU("teamRace:placeOnTeam", {
-                place: sU.toLocaleString(),
-                team: hU
+              children: IC("teamRace:placeOnTeam", {
+                place: kC.toLocaleString(),
+                team: GC
               })
             })]
           })]
-        }), (0, fU.jsx)(jp, {
-          race: pU,
-          close: aU,
+        }), (0, PC.jsx)(BF, {
+          race: FC,
+          close: zC,
           from: "panel"
-        }), (0, fU.jsx)(fp, {
-          race: pU
+        }), (0, PC.jsx)(PF, {
+          race: FC
         })]
       })
     }
 
-    function Qp(UU) {
+    function mF(CC) {
       let {
-        opened: pU,
-        close: aU
-      } = UU;
+        opened: FC,
+        close: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, dU.J)(), cU = Zp(pU), [XU, HU] = Tp(cU, cU.own.team);
-      return null !== XU ? XU : (0, fU.jsxs)("div", {
+        t: IC
+      } = (0, gC.D)(), wC = xF(FC), [cC, yC] = SF(wC, wC.own.team);
+      return null !== cC ? cC : (0, PC.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, fU.jsxs)(VU.c, {
+        children: [(0, PC.jsxs)(tC.c, {
           className: "TeamRaceHead",
-          children: [(0, fU.jsx)("span", {
-            children: EU("teamRace:title")
-          }), (0, fU.jsx)(qU, {
-            race: cU
+          children: [(0, PC.jsx)("span", {
+            children: IC("teamRace:title")
+          }), (0, PC.jsx)(VC, {
+            race: wC
           })]
-        }), (0, fU.jsx)(eU, {
-          race: cU
-        }), (0, fU.jsx)("div", {
+        }), (0, PC.jsx)(mC, {
+          race: wC
+        }), (0, PC.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, fU.jsx)(Dp, {
+          children: (0, PC.jsx)(vF, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, fU.jsx)(ep, {
-          race: cU,
-          close: aU
-        }), (0, fU.jsx)(Ap, {
-          race: cU,
-          team: cU.own.team,
-          openPrize: HU
-        }), !WU(cU) && (0, fU.jsx)("div", {
+        }), (0, PC.jsx)(XF, {
+          race: wC,
+          close: zC
+        }), (0, PC.jsx)(nF, {
+          race: wC,
+          team: wC.own.team,
+          openPrize: yC
+        }), !WC(wC) && (0, PC.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, fU.jsx)(KU.j, {
+          children: (0, PC.jsx)(iC.q, {
             className: "TeamRaceAction",
             analyticsClick: {
               id: "team_race.open_store"
             },
             onClick: () => {
-              aU(), (0, MU.v)({
+              zC(), (0, NC.o)({
                 mode: "self",
                 source: "teamRace"
               })
             },
-            children: EU("teamRace:openStore")
+            children: IC("teamRace:openStore")
           })
-        }), (0, fU.jsx)(Mp, {
-          race: cU,
-          close: aU
+        }), (0, PC.jsx)(NF, {
+          race: wC,
+          close: zC
         })]
       })
     }
 
-    function tp(UU) {
+    function LF(CC) {
       let {
-        race: pU,
-        result: aU,
-        className: EU
-      } = UU;
+        race: FC,
+        result: zC,
+        className: IC
+      } = CC;
       const {
-        t: XU
-      } = (0, dU.J)(), {
-        team: HU,
-        superGems: sU,
-        place: hU
-      } = pU.own, DU = !(aU.winningTeam === HU ? "top" === aU.ownPrize || "skin" === aU.ownPrize : "rest" === aU.ownPrize) && null !== hU && hU <= pU.prizePlaces, vU = null !== hU && !DU;
-      return (0, fU.jsxs)("span", {
-        className: cU()("TeamRaceFinalScore", EU, SU(HU)),
-        children: [(0, fU.jsx)(Dp, {
+        t: cC
+      } = (0, gC.D)(), {
+        team: yC,
+        superGems: kC,
+        place: GC
+      } = FC.own, vC = !(zC.winningTeam === yC ? "top" === zC.ownPrize || "skin" === zC.ownPrize : "rest" === zC.ownPrize) && null !== GC && GC <= FC.prizePlaces, pC = null !== GC && !vC;
+      return (0, PC.jsxs)("span", {
+        className: wC()("TeamRaceFinalScore", IC, TC(yC)),
+        children: [(0, PC.jsx)(vF, {
           labelKey: "teamRace:yourScore",
-          gems: sU
-        }), vU && (0, fU.jsx)("span", {
+          gems: kC
+        }), pC && (0, PC.jsx)("span", {
           className: "TeamRacePlace",
-          children: XU("teamRace:placeOnTeam", {
-            place: hU.toLocaleString(),
-            team: GU(XU, HU)
+          children: cC("teamRace:placeOnTeam", {
+            place: GC.toLocaleString(),
+            team: hC(cC, yC)
           })
         })]
       })
     }
 
-    function Jp(UU) {
+    function lF(CC) {
       let {
-        race: pU,
-        result: aU,
-        close: EU,
-        sting: XU
-      } = UU;
+        race: FC,
+        result: zC,
+        close: IC,
+        sting: cC
+      } = CC;
       const {
-        t: HU
-      } = (0, dU.J)(), {
-        winningTeam: sU,
-        ownPrize: hU,
-        restPrizeTo: DU
-      } = aU, {
-        team: vU,
-        superGems: MU
-      } = pU.own, CU = sU === vU, rU = pU.prizes[vU], TU = GU(HU, vU), WU = Hp(null !== hU && void 0 !== hU ? hU : "skin", rU), qU = sp(HU, rU, WU), lU = null === hU ? null : "boots" === WU ? rU.restPack : rU.topPack, RU = CU && "rest" === hU && !0 === aU.ownHyperPiece, {
-        userContext: FU
-      } = (0, bU.d)(), [PU, IU] = Tp(pU, vU);
-      return xp(XU && null !== hU), null !== PU ? PU : (0, fU.jsxs)("div", {
-        className: cU()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !CU
+        t: yC
+      } = (0, gC.D)(), {
+        winningTeam: kC,
+        ownPrize: GC,
+        restPrizeTo: vC
+      } = zC, {
+        team: pC,
+        superGems: NC
+      } = FC.own, fC = kC === pC, UC = FC.prizes[pC], SC = hC(yC, pC), WC = yF(null !== GC && void 0 !== GC ? GC : "skin", UC), VC = kF(yC, UC, WC), aC = null === GC ? null : "boots" === WC ? UC.restPack : UC.topPack, HC = fC && "rest" === GC && !0 === zC.ownHyperPiece, {
+        userContext: RC
+      } = (0, JC.d)(), [OC, bC] = SF(FC, pC);
+      return ZF(cC && null !== GC), null !== OC ? OC : (0, PC.jsxs)("div", {
+        className: wC()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !fC
         }),
-        children: [(0, fU.jsx)(VU.c, {
-          children: (0, fU.jsxs)("div", {
-            className: cU()("TeamRaceOwnTeam TeamRaceResultTitle", SU(sU)),
-            children: [CU && (0, fU.jsxs)(fU.Fragment, {
-              children: [(0, fU.jsx)(nU.d, {
+        children: [(0, PC.jsx)(tC.c, {
+          children: (0, PC.jsxs)("div", {
+            className: wC()("TeamRaceOwnTeam TeamRaceResultTitle", TC(kC)),
+            children: [fC && (0, PC.jsxs)(PC.Fragment, {
+              children: [(0, PC.jsx)(MC.d, {
                 name: "trophy"
-              }), " ", HU("teamRace:won", {
-                team: TU
+              }), " ", yC("teamRace:won", {
+                team: SC
               })]
-            }), !CU && (0, fU.jsxs)(fU.Fragment, {
-              children: [(0, fU.jsx)(LU.e, {
-                team: sU
-              }), " ", HU("teamRace:otherTeamWon", {
-                team: GU(HU, sU)
+            }), !fC && (0, PC.jsxs)(PC.Fragment, {
+              children: [(0, PC.jsx)(dC.e, {
+                team: kC
+              }), " ", yC("teamRace:otherTeamWon", {
+                team: hC(yC, kC)
               })]
             })]
           })
-        }), null !== hU && (0, fU.jsxs)(pp, {
-          prizes: rU,
-          piece: WU,
+        }), null !== GC && (0, PC.jsxs)(FF, {
+          prizes: UC,
+          piece: WC,
           reveal: !0,
-          name: qU,
+          name: VC,
           onOpen: () => {
-            IU(WU)
+            bC(WC)
           },
-          children: [(0, fU.jsx)("div", {
+          children: [(0, PC.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: HU("teamRace:youGot")
-          }), (0, fU.jsx)("div", {
+            children: yC("teamRace:youGot")
+          }), (0, PC.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: qU
-          }), "top" === hU && (0, fU.jsx)(Ep, {
-            team: vU
-          }), MU > 0 && (0, fU.jsx)(tp, {
+            children: VC
+          }), "top" === GC && (0, PC.jsx)(IF, {
+            team: pC
+          }), NC > 0 && (0, PC.jsx)(LF, {
             className: "TeamRaceHeroScore",
-            race: pU,
-            result: aU
+            race: FC,
+            result: zC
           })]
-        }), RU && (0, fU.jsx)(Kp, {
-          prizes: rU,
-          openPrize: IU
-        }), (0, fU.jsx)(eU, {
-          race: pU
-        }), CU && null === hU && (0, fU.jsx)("div", {
+        }), HC && (0, PC.jsx)(iF, {
+          prizes: UC,
+          openPrize: bC
+        }), (0, PC.jsx)(mC, {
+          race: FC
+        }), fC && null === GC && (0, PC.jsx)("div", {
           className: "TeamRaceLine",
-          children: HU("spentDuringRace" === DU ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: TU
+          children: yC("spentDuringRace" === vC ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: SC
           })
-        }), !CU && (0, fU.jsx)("div", {
+        }), !fC && (0, PC.jsx)("div", {
           className: "TeamRaceLine",
-          children: HU("teamRace:lostThanks", {
-            team: TU
+          children: yC("teamRace:lostThanks", {
+            team: SC
           })
-        }), !CU && null === hU && MU > 0 && (0, fU.jsx)(tp, {
+        }), !fC && null === GC && NC > 0 && (0, PC.jsx)(LF, {
           className: "TeamRaceLine",
-          race: pU,
-          result: aU
-        }), !CU && null === hU && (0, fU.jsx)("div", {
+          race: FC,
+          result: zC
+        }), !fC && null === GC && (0, PC.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: HU("teamRace:lostNoPrize")
-        }), !CU && aU.ownBadge && (0, fU.jsxs)("div", {
+          children: yC("teamRace:lostNoPrize")
+        }), !fC && zC.ownBadge && (0, PC.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, fU.jsx)(Ep, {
-            team: vU
-          }), HU("teamRace:lostBadge", {
-            team: TU,
-            places: pU.topPlaces
+          children: [(0, PC.jsx)(IF, {
+            team: pC
+          }), yC("teamRace:lostBadge", {
+            team: SC,
+            places: FC.topPlaces
           })]
-        }), (0, fU.jsxs)("div", {
+        }), (0, PC.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, fU.jsx)(jp, {
-            race: pU,
-            close: EU,
+          children: [(0, PC.jsx)(BF, {
+            race: FC,
+            close: IC,
             from: "result"
-          }), (0, fU.jsx)(KU.j, {
+          }), (0, PC.jsx)(iC.q, {
             className: "TeamRaceAction",
-            analyticsClick: null !== lU ? {
+            analyticsClick: null !== aC ? {
               id: "team_race.wear_it",
-              value: null !== hU && void 0 !== hU ? hU : void 0
+              value: null !== GC && void 0 !== GC ? GC : void 0
             } : void 0,
             onClick: () => {
-              var UU;
-              (EU(), null !== lU) && (Yp(FU, [lU, RU && null !== (UU = rU.hyperPack) && void 0 !== UU ? UU : null]), (0, AU.e)("packGranted"))
+              var CC;
+              (IC(), null !== aC) && (DF(RC, [aC, HC && null !== (CC = UC.hyperPack) && void 0 !== CC ? CC : null]), (0, nC.c)("packGranted"))
             },
-            children: HU(null !== lU ? "teamRace:wearIt" : "general:ok")
+            children: yC(null !== aC ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  40041: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      soundManager: () => bU,
-      soundVolumes: () => KU
+  39734: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      soundManager: () => JC,
+      soundVolumes: () => iC
     });
-    var EU = aU(14390),
-      cU = aU(8734),
-      XU = aU(14382),
-      dU = aU(40043),
-      HU = aU(40056),
-      sU = aU(31),
-      hU = aU(28),
-      DU = aU(40048),
-      vU = aU(14398),
-      AU = aU(14401),
-      nU = aU(14385),
-      MU = aU(40052);
-    const KU = {
+    var IC = zC(14459),
+      wC = zC(8789),
+      cC = zC(14448),
+      gC = zC(39736),
+      yC = zC(39748),
+      kC = zC(37),
+      GC = zC(29),
+      vC = zC(39738),
+      pC = zC(14467),
+      nC = zC(14475),
+      MC = zC(14455),
+      NC = zC(39740);
+    const iC = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class VU {
-      constructor(UU, pU) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new HU.i, this._volumeMultiplier.setMultiplierType("globalVolume", pU), this._howl = (0, dU.countDecodesAs)(new cU.Howl({
-          src: [...(0, EU.u)(UU).src],
+    class tC {
+      constructor(CC, FC) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new yC.h, this._volumeMultiplier.setMultiplierType("globalVolume", FC), this._howl = (0, gC.countDecodesAs)(new wC.Howl({
+          src: [...(0, IC.l)(CC).src],
           pool: 15
         }), "sound")
       }
-      play(UU) {
-        if (UU > 1) throw new Error("Volume should be <= 1");
-        const pU = hU.e.get("soundOnFromAd") ? UU : 0,
-          aU = (0, XU.b)(this._howl, Math.min(1, pU * this._volumeMultiplier.getTotalMultipliedVal())),
-          EU = {
+      play(CC) {
+        if (CC > 1) throw new Error("Volume should be <= 1");
+        const FC = GC.b.get("soundOnFromAd") ? CC : 0,
+          zC = (0, cC.e)(this._howl, Math.min(1, FC * this._volumeMultiplier.getTotalMultipliedVal())),
+          IC = {
             stop: () => {
-              var UU;
-              return null === (UU = this.liveHowl()) || void 0 === UU || UU.stop(aU), EU
+              var CC;
+              return null === (CC = this.liveHowl()) || void 0 === CC || CC.stop(zC), IC
             },
-            fade: (UU, pU, cU) => {
-              var XU;
-              return null === (XU = this.liveHowl()) || void 0 === XU || XU.fade(UU, pU, cU, aU), EU
+            fade: (CC, FC, wC) => {
+              var cC;
+              return null === (cC = this.liveHowl()) || void 0 === cC || cC.fade(CC, FC, wC, zC), IC
             },
-            rate: UU => {
-              var pU;
-              return null === (pU = this.liveHowl()) || void 0 === pU || pU.rate(UU, aU), EU
+            rate: CC => {
+              var FC;
+              return null === (FC = this.liveHowl()) || void 0 === FC || FC.rate(CC, zC), IC
             }
           };
-        return EU
+        return IC
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1420,69 +1420,69 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, XU.f)(this._howl, (() => {
+        (0, cC.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(UU) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", UU), this._howl.volume(UU)
+      setGlobalVolume(CC) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", CC), this._howl.volume(CC)
       }
     }
-    const bU = new class {
+    const JC = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, sU.n.subscribe("appManagerUpdated|soundVolume", (UU => {
-          for (const pU of Object.values(this.stereoSounds)) pU.setGlobalVolume(UU)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, kC.k.subscribe("appManagerUpdated|soundVolume", (CC => {
+          for (const FC of Object.values(this.stereoSounds)) FC.setGlobalVolume(CC)
         }))
       }
-      play(UU, pU) {
-        return this.loadSound(this.stereoSounds, UU).play(pU)
+      play(CC, FC) {
+        return this.loadSound(this.stereoSounds, CC).play(FC)
       }
-      preload(UU) {
-        const pU = (0, EU.p)(UU) ? [UU] : (0, EU.x)(UU);
-        if (0 === pU.length) throw new Error(`Invalid sound name ${UU} (no sound has it or starts with it)`);
-        for (const aU of pU) this.loadSound(this.stereoSounds, aU)
+      preload(CC) {
+        const FC = (0, IC.i)(CC) ? [CC] : (0, IC.p)(CC);
+        if (0 === FC.length) throw new Error(`Invalid sound name ${CC} (no sound has it or starts with it)`);
+        for (const zC of FC) this.loadSound(this.stereoSounds, zC)
       }
-      preloadAtIdle(UU) {
-        let pU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AU.f;
-        const aU = UU.filter((UU => !this.idlePreloads.has(UU)));
-        for (const cU of aU) this.idlePreloads.add(cU);
-        const EU = this.idlePreloadGeneration;
-        (0, vU.c)(aU, {
-          ...pU,
-          Fp: () => EU !== this.idlePreloadGeneration,
-          fetchFile: UU => {
-            this.idlePreloads.delete(UU);
+      preloadAtIdle(CC) {
+        let FC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nC.g;
+        const zC = CC.filter((CC => !this.idlePreloads.has(CC)));
+        for (const wC of zC) this.idlePreloads.add(wC);
+        const IC = this.idlePreloadGeneration;
+        (0, pC.b)(zC, {
+          ...FC,
+          EF: () => IC !== this.idlePreloadGeneration,
+          fetchFile: CC => {
+            this.idlePreloads.delete(CC);
             try {
-              return this.preload(UU), Promise.resolve()
-            } catch (pU) {
-              return Promise.reject(pU)
+              return this.preload(CC), Promise.resolve()
+            } catch (FC) {
+              return Promise.reject(FC)
             }
           }
         })
       }
-      loadSound(UU, pU) {
-        const aU = UU[pU];
-        if (aU) return aU;
-        const cU = this.makeSound(UU, pU);
-        for (const dU of null !== (XU = (0, EU.r)(pU)) && void 0 !== XU ? XU : []) {
-          var XU;
-          UU[dU] || this.makeSound(UU, dU)
+      loadSound(CC, FC) {
+        const zC = CC[FC];
+        if (zC) return zC;
+        const wC = this.makeSound(CC, FC);
+        for (const gC of null !== (cC = (0, IC.j)(FC)) && void 0 !== cC ? cC : []) {
+          var cC;
+          CC[gC] || this.makeSound(CC, gC)
         }
-        return cU
+        return wC
       }
-      makeSound(UU, pU) {
-        (0, nU.h)(pU);
-        const aU = new VU(pU, hU.e.get("soundVolume"));
-        return UU[pU] = aU, aU
+      makeSound(CC, FC) {
+        (0, MC.h)(FC);
+        const zC = new tC(FC, GC.b.get("soundVolume"));
+        return CC[FC] = zC, zC
       }
       freeSoundsAfterGame() {
-        (0, MU.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, NC.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [UU, pU] of Object.entries(this.stereoSounds)) !DU.d.has((0, EU.h)(UU)) && pU.loaded() && (pU.unloadOnceIdle(), delete this.stereoSounds[UU])
+        for (const [CC, FC] of Object.entries(this.stereoSounds)) !vC.e.has((0, IC.d)(CC)) && FC.loaded() && (FC.unloadOnceIdle(), delete this.stereoSounds[CC])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

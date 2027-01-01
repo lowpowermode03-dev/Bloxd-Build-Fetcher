@@ -1,271 +1,271 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  43113: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      isMoreOptionsInFooter: () => eU,
-      isOnboardingShort: () => QU,
-      showOnboardingPopup: () => JU
+  42857: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      isMoreOptionsInFooter: () => mC,
+      isOnboardingShort: () => LC,
+      showOnboardingPopup: () => eC
     });
-    var EU = aU(76),
-      cU = aU(1423),
-      XU = aU.n(cU),
-      dU = aU(1609),
-      HU = aU(1675),
-      sU = aU(1897),
-      hU = aU(2018),
-      DU = aU(1702),
-      vU = aU(1199),
-      AU = aU(7525),
-      nU = aU(2125),
-      MU = aU(153),
-      KU = aU(2116),
-      VU = aU(3791),
-      bU = aU(1484),
-      CU = aU(40021),
-      rU = aU(3787),
-      TU = aU(3212),
-      fU = aU(1482),
-      WU = aU(1932),
-      qU = aU(1455);
-    const lU = "OnboardingMorePanel";
+    var IC = zC(81),
+      wC = zC(1420),
+      cC = zC.n(wC),
+      gC = zC(1598),
+      yC = zC(1663),
+      kC = zC(1874),
+      GC = zC(1992),
+      vC = zC(1692),
+      pC = zC(1245),
+      nC = zC(7540),
+      MC = zC(2124),
+      NC = zC(169),
+      iC = zC(2121),
+      tC = zC(3822),
+      JC = zC(1479),
+      fC = zC(39703),
+      UC = zC(3819),
+      SC = zC(3209),
+      PC = zC(1473),
+      WC = zC(1918),
+      VC = zC(1449);
+    const aC = "OnboardingMorePanel";
 
-    function RU(UU) {
+    function HC(CC) {
       let {
-        open: pU,
-        onToggle: aU
-      } = UU;
+        open: FC,
+        onToggle: zC
+      } = CC;
       const {
-        t: EU
-      } = (0, dU.J)();
-      return (0, qU.jsxs)("button", {
+        t: IC
+      } = (0, gC.D)();
+      return (0, VC.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": pU,
-        "aria-controls": pU ? lU : void 0,
+        "aria-expanded": FC,
+        "aria-controls": FC ? aC : void 0,
         onClick: () => {
-          pU || (0, AU.j)("more"), aU()
+          FC || (0, nC.j)("more"), zC()
         },
-        children: [EU("homePage:onboardingMoreOptions"), (0, qU.jsx)(WU.d, {
-          name: pU ? "caret-up" : "caret-down"
+        children: [IC("homePage:onboardingMoreOptions"), (0, VC.jsx)(WC.d, {
+          name: FC ? "caret-up" : "caret-down"
         })]
       })
     }
-    const FU = Object.entries(nU.c).filter((UU => {
-      let [, pU] = UU;
-      return "default" === pU.cosmeticPack
+    const RC = Object.entries(MC.c).filter((CC => {
+      let [, FC] = CC;
+      return "default" === FC.cosmeticPack
     }));
 
-    function PU(UU) {
-      return KU.b.default.colourGroups[UU].colours.map(((UU, pU) => {
+    function OC(CC) {
+      return iC.b.default.colourGroups[CC].colours.map(((CC, FC) => {
         let {
-          rbg: aU,
-          order: EU
-        } = UU;
+          rbg: zC,
+          order: IC
+        } = CC;
         return {
-          rbg: aU,
-          order: EU,
-          index: pU
+          rbg: zC,
+          order: IC,
+          index: FC
         }
-      })).sort(((UU, pU) => UU.order - pU.order))
+      })).sort(((CC, FC) => CC.order - FC.order))
     }
-    const IU = PU("eyes"),
-      ZU = PU("skin");
+    const bC = OC("eyes"),
+      xC = OC("skin");
 
-    function xU(UU, pU) {
-      var aU;
-      if (void 0 === pU || "default" !== (null === (aU = (0, VU.k)(UU, pU)) || void 0 === aU ? void 0 : aU.cosmeticPack)) return null;
-      const EU = (0, VU.g)(pU);
-      return EU && [EU[0], Number(EU[1])]
-    }
-
-    function zU(UU, pU, aU) {
-      return `${UU}_${pU}_${aU}`
+    function ZC(CC, FC) {
+      var zC;
+      if (void 0 === FC || "default" !== (null === (zC = (0, tC.j)(CC, FC)) || void 0 === zC ? void 0 : zC.cosmeticPack)) return null;
+      const IC = (0, tC.g)(FC);
+      return IC && [IC[0], Number(IC[1])]
     }
 
-    function BU(UU, pU) {
-      return Object.entries(pU).every((pU => {
-        let [aU, EU] = pU;
-        return "skin" === aU || ("eyes" === aU ? (null === (cU = xU("eyes", UU.eyes)) || void 0 === cU ? void 0 : cU[0]) === (null === (XU = xU("eyes", EU)) || void 0 === XU ? void 0 : XU[0]) : UU[aU] === EU);
-        var cU, XU
+    function EC(CC, FC, zC) {
+      return `${CC}_${FC}_${zC}`
+    }
+
+    function QC(CC, FC) {
+      return Object.entries(FC).every((FC => {
+        let [zC, IC] = FC;
+        return "skin" === zC || ("eyes" === zC ? (null === (wC = ZC("eyes", CC.eyes)) || void 0 === wC ? void 0 : wC[0]) === (null === (cC = ZC("eyes", IC)) || void 0 === cC ? void 0 : cC[0]) : CC[zC] === IC);
+        var wC, cC
       }))
     }
 
-    function uU(UU) {
+    function DC(CC) {
       let {
-        label: pU,
-        colours: aU,
-        picked: EU,
-        onPick: cU
-      } = UU;
+        label: FC,
+        colours: zC,
+        picked: IC,
+        onPick: wC
+      } = CC;
       const {
-        t: HU
-      } = (0, dU.J)();
-      return (0, qU.jsxs)("div", {
+        t: yC
+      } = (0, gC.D)();
+      return (0, VC.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, qU.jsx)("div", {
+        children: [(0, VC.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: pU
-        }), (0, qU.jsx)("div", {
+          children: FC
+        }), (0, VC.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": pU,
-          children: aU.map(((UU, pU) => {
+          "aria-label": FC,
+          children: zC.map(((CC, FC) => {
             let {
-              rbg: aU,
-              index: dU
-            } = UU;
-            return (0, qU.jsx)("button", {
+              rbg: zC,
+              index: gC
+            } = CC;
+            return (0, VC.jsx)("button", {
               type: "button",
-              className: XU()("OnboardingSwatch", {
-                OnboardingSwatchSelected: dU === EU
+              className: cC()("OnboardingSwatch", {
+                OnboardingSwatchSelected: gC === IC
               }),
               style: {
-                backgroundColor: `rgb(${aU.join(",")})`
+                backgroundColor: `rgb(${zC.join(",")})`
               },
               role: "radio",
-              "aria-checked": dU === EU,
-              "aria-label": HU("homePage:onboardingColour", {
-                number: pU + 1
+              "aria-checked": gC === IC,
+              "aria-label": yC("homePage:onboardingColour", {
+                number: FC + 1
               }),
               onClick: () => {
-                cU(dU)
+                wC(gC)
               }
-            }, dU)
+            }, gC)
           }))
         })]
       })
     }
 
-    function YU(UU) {
+    function uC(CC) {
       let {
-        moreOptions: pU,
-        onToggleMoreOptions: aU,
-        moreOptionsBelowPresets: cU
-      } = UU;
+        moreOptions: FC,
+        onToggleMoreOptions: zC,
+        moreOptionsBelowPresets: wC
+      } = CC;
       const {
-        t: HU
-      } = (0, dU.J)(), {
-        userContext: sU,
-        isUserContextUpdating: hU
-      } = (0, fU.d)(), [, DU] = (0, EU.useReducer)((UU => UU + 1), 0), vU = (0, EU.useRef)({}), nU = (0, EU.useRef)(null), KU = (0, EU.useRef)({}), VU = (0, TU.b)(), WU = {
-        ...sU.getPlayerCosmetics(),
-        ...nU.current
-      }, PU = (0, EU.useRef)(null);
-      (0, EU.useEffect)((() => {
-        var UU;
-        pU && (null === (UU = PU.current) || void 0 === UU || UU.scrollIntoView({
+        t: yC
+      } = (0, gC.D)(), {
+        userContext: kC,
+        isUserContextUpdating: GC
+      } = (0, PC.d)(), [, vC] = (0, IC.useReducer)((CC => CC + 1), 0), pC = (0, IC.useRef)({}), MC = (0, IC.useRef)(null), iC = (0, IC.useRef)({}), tC = (0, SC.c)(), WC = {
+        ...kC.getPlayerCosmetics(),
+        ...MC.current
+      }, OC = (0, IC.useRef)(null);
+      (0, IC.useEffect)((() => {
+        var CC;
+        FC && (null === (CC = OC.current) || void 0 === CC || CC.scrollIntoView({
           block: "nearest"
         }))
-      }), [pU]);
-      const YU = (UU, pU) => {
-          (0, CU.b)(UU, Object.entries(pU)), VU.current ? DU() : UU.publishUpdateIfCurrent()
+      }), [FC]);
+      const uC = (CC, FC) => {
+          (0, fC.b)(CC, Object.entries(FC)), tC.current ? vC() : CC.publishUpdateIfCurrent()
         },
-        NU = function(UU) {
+        qC = function(CC) {
           let {
-            isDefault: pU = !1
+            isDefault: FC = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const aU = {
-            ...!hU && sU.isLoggedIn() ? KU.current : nU.current,
-            ...UU
+          const zC = {
+            ...!GC && kC.isLoggedIn() ? iC.current : MC.current,
+            ...CC
           };
-          if (!hU) return nU.current = null, KU.current = {}, void YU(sU, aU);
-          nU.current = aU, pU || (KU.current = {
-            ...KU.current,
-            ...UU
-          }), DU(), bU.userContextManager.getCurrentUserContext().then((UU => {
-            if (nU.current !== aU) return;
-            nU.current = null;
-            const pU = KU.current;
-            KU.current = {};
-            const EU = UU.isLoggedIn() ? pU : aU;
-            0 !== Object.keys(EU).length ? YU(UU, EU) : VU.current && DU()
-          })).catch((UU => {
-            console.warn("Couldn't put on the onboarding look held for the account", UU), nU.current === aU && (nU.current = null, KU.current = {}, VU.current && DU())
+          if (!GC) return MC.current = null, iC.current = {}, void uC(kC, zC);
+          MC.current = zC, FC || (iC.current = {
+            ...iC.current,
+            ...CC
+          }), vC(), JC.userContextManager.getCurrentUserContext().then((CC => {
+            if (MC.current !== zC) return;
+            MC.current = null;
+            const FC = iC.current;
+            iC.current = {};
+            const IC = CC.isLoggedIn() ? FC : zC;
+            0 !== Object.keys(IC).length ? uC(CC, IC) : tC.current && vC()
+          })).catch((CC => {
+            console.warn("Couldn't put on the onboarding look held for the account", CC), MC.current === zC && (MC.current = null, iC.current = {}, tC.current && vC())
           }))
         },
-        LU = (0, EU.useRef)(!1);
-      (0, EU.useEffect)((() => {
-        LU.current || (LU.current = !0, !hU && sU.isLoggedIn() || NU((0, MU.ec)(FU)[1].cosmetics, {
+        dC = (0, IC.useRef)(!1);
+      (0, IC.useEffect)((() => {
+        dC.current || (dC.current = !0, !GC && kC.isLoggedIn() || qC((0, NC.Nb)(RC)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, EU.useEffect)((() => () => {
-        sU.publishUpdateIfCurrent()
-      }), [sU]);
-      const GU = xU("eyes", WU.eyes),
-        SU = xU("skin", WU.skin);
-      return (0, qU.jsxs)(qU.Fragment, {
-        children: [(0, qU.jsx)("div", {
+      }), []), (0, IC.useEffect)((() => () => {
+        kC.publishUpdateIfCurrent()
+      }), [kC]);
+      const hC = ZC("eyes", WC.eyes),
+        TC = ZC("skin", WC.skin);
+      return (0, VC.jsxs)(VC.Fragment, {
+        children: [(0, VC.jsx)("div", {
           className: "OnboardingPresets",
-          children: FU.map(((UU, pU) => {
-            let [aU, {
-              cosmetics: EU
-            }] = UU;
-            const cU = BU(WU, EU);
-            return (0, qU.jsx)("button", {
+          children: RC.map(((CC, FC) => {
+            let [zC, {
+              cosmetics: IC
+            }] = CC;
+            const wC = QC(WC, IC);
+            return (0, VC.jsx)("button", {
               type: "button",
-              className: XU()("OnboardingPreset", {
-                OnboardingPresetSelected: cU
+              className: cC()("OnboardingPreset", {
+                OnboardingPresetSelected: wC
               }),
-              "aria-label": HU("homePage:onboardingPreset", {
-                number: pU + 1
+              "aria-label": yC("homePage:onboardingPreset", {
+                number: FC + 1
               }),
-              "aria-pressed": cU,
+              "aria-pressed": wC,
               onClick: () => {
-                (0, AU.j)(`preset.${aU}`);
+                (0, nC.j)(`preset.${zC}`);
                 const {
-                  eyes: UU,
-                  skin: pU
-                } = vU.current;
-                NU({
-                  ...EU,
-                  ...void 0 !== UU && {
-                    eyes: zU("eyes", xU("eyes", EU.eyes)[0], UU)
+                  eyes: CC,
+                  skin: FC
+                } = pC.current;
+                qC({
+                  ...IC,
+                  ...void 0 !== CC && {
+                    eyes: EC("eyes", ZC("eyes", IC.eyes)[0], CC)
                   },
-                  ...void 0 !== pU && {
-                    skin: zU("skin", "0", pU)
+                  ...void 0 !== FC && {
+                    skin: EC("skin", "0", FC)
                   }
                 })
               },
-              children: (0, qU.jsx)("div", {
+              children: (0, VC.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${aU}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${zC}_preview.png)`
                 }
               })
-            }, aU)
+            }, zC)
           }))
-        }), cU && (0, qU.jsx)(RU, {
-          open: pU,
-          onToggle: aU
-        }), pU && (0, qU.jsxs)("div", {
-          ref: PU,
-          id: lU,
+        }), wC && (0, VC.jsx)(HC, {
+          open: FC,
+          onToggle: zC
+        }), FC && (0, VC.jsxs)("div", {
+          ref: OC,
+          id: aC,
           className: "OnboardingMore",
-          children: [(0, qU.jsx)("div", {
+          children: [(0, VC.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, qU.jsx)(rU.e, {
-              cosmetics: WU
+            children: (0, VC.jsx)(UC.c, {
+              cosmetics: WC
             })
-          }), (0, qU.jsxs)("div", {
+          }), (0, VC.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, qU.jsx)(uU, {
-              label: HU("homePage:onboardingEyeColour"),
-              colours: IU,
-              picked: null === GU || void 0 === GU ? void 0 : GU[1],
-              onPick: UU => {
-                var pU;
-                (0, AU.j)("eyes"), vU.current.eyes = UU, NU({
-                  eyes: zU("eyes", null !== (pU = null === GU || void 0 === GU ? void 0 : GU[0]) && void 0 !== pU ? pU : "0", UU)
+            children: [(0, VC.jsx)(DC, {
+              label: yC("homePage:onboardingEyeColour"),
+              colours: bC,
+              picked: null === hC || void 0 === hC ? void 0 : hC[1],
+              onPick: CC => {
+                var FC;
+                (0, nC.j)("eyes"), pC.current.eyes = CC, qC({
+                  eyes: EC("eyes", null !== (FC = null === hC || void 0 === hC ? void 0 : hC[0]) && void 0 !== FC ? FC : "0", CC)
                 })
               }
-            }), (0, qU.jsx)(uU, {
-              label: HU("homePage:onboardingSkinColour"),
-              colours: ZU,
-              picked: null === SU || void 0 === SU ? void 0 : SU[1],
-              onPick: UU => {
-                (0, AU.j)("skin"), vU.current.skin = UU, NU({
-                  skin: zU("skin", "0", UU)
+            }), (0, VC.jsx)(DC, {
+              label: yC("homePage:onboardingSkinColour"),
+              colours: xC,
+              picked: null === TC || void 0 === TC ? void 0 : TC[1],
+              onPick: CC => {
+                (0, nC.j)("skin"), pC.current.skin = CC, qC({
+                  skin: EC("skin", "0", CC)
                 })
               }
             })]
@@ -273,441 +273,441 @@ export const modules = {
         })]
       })
     }
-    var NU = aU(1641),
-      LU = aU(28),
-      GU = aU(40018),
-      SU = aU(2027),
-      iU = aU(2370);
+    var qC = zC(1631),
+      dC = zC(29),
+      hC = zC(39701),
+      TC = zC(2009),
+      BC = zC(2346);
 
-    function jU(UU) {
+    function XC(CC) {
       const {
-        t: pU
-      } = (0, dU.J)(), {
-        userContext: aU,
-        isUserContextUpdating: cU
-      } = (0, fU.d)(), XU = cU ? null : aU.getPlayerName(), HU = (0, EU.useRef)(null), [sU, DU] = (0, EU.useState)((() => null === XU ? (0, NU.d)() : null)), [vU, nU] = (0, EU.useState)(null), [MU, KU] = (0, EU.useState)(!1), [VU, bU] = (0, EU.useState)(!1), CU = (0, EU.useRef)("pA"), rU = (0, TU.b)(), lU = (0, EU.useRef)(null !== sU), RU = (0, EU.useRef)(!1), FU = (0, EU.useRef)(null), PU = null !== sU && void 0 !== sU ? sU : XU, IU = (0, EU.useRef)(null), ZU = UU => {
-        HU.current && (HU.current.value = UU), DU(UU)
-      }, xU = (0, EU.useRef)(!1);
-      (0, EU.useEffect)((() => {
-        var UU, pU;
-        !VU && xU.current && (xU.current = !1, null === (UU = HU.current) || void 0 === UU || UU.focus(), null === (pU = HU.current) || void 0 === pU || pU.select())
-      }), [VU]);
-      const zU = (0, EU.useRef)(null);
-      (0, EU.useEffect)((() => {
-        var UU;
-        null !== vU && (null === (UU = zU.current) || void 0 === UU || UU.scrollIntoView({
+        t: FC
+      } = (0, gC.D)(), {
+        userContext: zC,
+        isUserContextUpdating: wC
+      } = (0, PC.d)(), cC = wC ? null : zC.getPlayerName(), yC = (0, IC.useRef)(null), [kC, vC] = (0, IC.useState)((() => null === cC ? (0, qC.e)() : null)), [pC, MC] = (0, IC.useState)(null), [NC, iC] = (0, IC.useState)(!1), [tC, JC] = (0, IC.useState)(!1), fC = (0, IC.useRef)("Kp"), UC = (0, SC.c)(), aC = (0, IC.useRef)(null !== kC), HC = (0, IC.useRef)(!1), RC = (0, IC.useRef)(null), OC = null !== kC && void 0 !== kC ? kC : cC, bC = (0, IC.useRef)(null), xC = CC => {
+        yC.current && (yC.current.value = CC), vC(CC)
+      }, ZC = (0, IC.useRef)(!1);
+      (0, IC.useEffect)((() => {
+        var CC, FC;
+        !tC && ZC.current && (ZC.current = !1, null === (CC = yC.current) || void 0 === CC || CC.focus(), null === (FC = yC.current) || void 0 === FC || FC.select())
+      }), [tC]);
+      const EC = (0, IC.useRef)(null);
+      (0, IC.useEffect)((() => {
+        var CC;
+        null !== pC && (null === (CC = EC.current) || void 0 === CC || CC.scrollIntoView({
           block: "nearest"
         }))
-      }), [vU]);
-      const BU = (UU, pU) => {
-          const aU = document.activeElement === HU.current || xU.current;
-          bU(!0), nU(null), UU.then((UU => {
-            rU.current && (bU(!1), xU.current = aU, pU(UU))
+      }), [pC]);
+      const QC = (CC, FC) => {
+          const zC = document.activeElement === yC.current || ZC.current;
+          JC(!0), MC(null), CC.then((CC => {
+            UC.current && (JC(!1), ZC.current = zC, FC(CC))
           }))
         },
-        uU = () => {
-          if (nU(null), null === XU || aU.isLoggedIn()) return ZU((0, NU.d)()), void(CU.current = "rolled");
-          BU((0, GU.i)(aU), (UU => {
-            var pU, EU;
-            if ("refused" === UU.outcome || "failed" === UU.outcome) return ZU(aU.getPlayerName()), CU.current = null !== (pU = null === (EU = IU.current) || void 0 === EU ? void 0 : EU.outcome) && void 0 !== pU ? pU : "pA", void nU({
+        DC = () => {
+          if (MC(null), null === cC || zC.isLoggedIn()) return xC((0, qC.e)()), void(fC.current = "rolled");
+          QC((0, hC.k)(zC), (CC => {
+            var FC, IC;
+            if ("refused" === CC.outcome || "failed" === CC.outcome) return xC(zC.getPlayerName()), fC.current = null !== (FC = null === (IC = bC.current) || void 0 === IC ? void 0 : IC.outcome) && void 0 !== FC ? FC : "Kp", void MC({
               kind: "error",
-              message: eU(UU)
+              message: mC(CC)
             });
-            CU.current = "rolled", IU.current = {
-              name: UU.name,
+            fC.current = "rolled", bC.current = {
+              name: CC.name,
               outcome: "rolled"
-            }, ZU(UU.name)
+            }, xC(CC.name)
           }))
         };
-      (0, EU.useEffect)((() => {
-        var UU, pU;
-        LU.e.get("isTouchScreen") || (null === (UU = HU.current) || void 0 === UU || UU.focus(), null === (pU = HU.current) || void 0 === pU || pU.select())
+      (0, IC.useEffect)((() => {
+        var CC, FC;
+        dC.b.get("isTouchScreen") || (null === (CC = yC.current) || void 0 === CC || CC.focus(), null === (FC = yC.current) || void 0 === FC || FC.select())
       }), []);
-      const YU = () => {
-          (0, AU.k)(CU.current), UU()
+      const uC = () => {
+          (0, nC.n)(fC.current), CC()
         },
-        jU = (UU, pU) => {
-          var aU, EU;
-          if (FU.current === UU) return CU.current = null !== (aU = null === (EU = IU.current) || void 0 === EU ? void 0 : EU.outcome) && void 0 !== aU ? aU : "pA", void YU();
-          FU.current = UU, nU(pU)
+        XC = (CC, FC) => {
+          var zC, IC;
+          if (RC.current === CC) return fC.current = null !== (zC = null === (IC = bC.current) || void 0 === IC ? void 0 : IC.outcome) && void 0 !== zC ? zC : "Kp", void uC();
+          RC.current = CC, MC(FC)
         },
-        eU = UU => "refused" === UU.outcome ? UU.message : pU((0, GU.d)(UU.failure)),
-        QU = UU => !(UU.length >= NU.j) && (nU({
+        mC = CC => "refused" === CC.outcome ? CC.message : FC((0, hC.e)(CC.failure)),
+        LC = CC => !(CC.length >= qC.h) && (MC({
           kind: "error",
-          message: pU("homePage:changeNameMinLengthError", {
-            length: NU.j
+          message: FC("homePage:changeNameMinLengthError", {
+            length: qC.h
           })
         }), !0),
-        tU = UU => {
-          var EU, cU, dU;
-          UU.toLowerCase() !== (null === (EU = null !== (cU = null === (dU = IU.current) || void 0 === dU ? void 0 : dU.name) && void 0 !== cU ? cU : XU) || void 0 === EU ? void 0 : EU.toLowerCase()) ? QU(UU) || BU((0, GU.b)(aU, UU), (aU => {
-            "taken" !== aU.outcome ? "refused" !== aU.outcome && "failed" !== aU.outcome ? aU.name !== UU ? (CU.current = "suffixed", IU.current = {
-              name: aU.name,
-              outcome: CU.current
-            }, ZU(aU.name), nU({
+        lC = CC => {
+          var IC, wC, gC;
+          CC.toLowerCase() !== (null === (IC = null !== (wC = null === (gC = bC.current) || void 0 === gC ? void 0 : gC.name) && void 0 !== wC ? wC : cC) || void 0 === IC ? void 0 : IC.toLowerCase()) ? LC(CC) || QC((0, hC.b)(zC, CC), (zC => {
+            "taken" !== zC.outcome ? "refused" !== zC.outcome && "failed" !== zC.outcome ? zC.name !== CC ? (fC.current = "suffixed", bC.current = {
+              name: zC.name,
+              outcome: fC.current
+            }, xC(zC.name), MC({
               kind: "suffixed",
-              taken: UU,
-              name: aU.name
-            })) : YU() : jU(UU, {
+              taken: CC,
+              name: zC.name
+            })) : uC() : XC(CC, {
               kind: "error",
-              message: eU(aU)
-            }) : jU(UU, {
+              message: mC(zC)
+            }) : XC(CC, {
               kind: "error",
-              message: pU("homePage:onboardingNameAllTaken")
+              message: FC("homePage:onboardingNameAllTaken")
             })
-          })) : YU()
+          })) : uC()
         };
-      (0, EU.useEffect)((() => {
-        if (!VU || null !== XU || !RU.current) return;
-        const UU = setTimeout((() => {
-          RU.current = !1, bU(!1), jU(PU, {
+      (0, IC.useEffect)((() => {
+        if (!tC || null !== cC || !HC.current) return;
+        const CC = setTimeout((() => {
+          HC.current = !1, JC(!1), XC(OC, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(UU)
+          clearTimeout(CC)
         }
-      }), [VU, XU]), (0, EU.useEffect)((() => {
-        if (null === XU) return;
-        const UU = lU.current && "pA" === CU.current && aU.isLoggedIn();
-        lU.current = !1, FU.current = null, "noAccount" === (null === vU || void 0 === vU ? void 0 : vU.kind) && nU(null), UU && ZU(XU), RU.current && (RU.current = !1, bU(!1), tU(UU ? XU : PU))
-      }), [XU]);
-      const JU = "error" === (null === vU || void 0 === vU ? void 0 : vU.kind) ? vU.message : "noAccount" === (null === vU || void 0 === vU ? void 0 : vU.kind) ? pU("homePage:onboardingNameNoAccount") : null;
+      }), [tC, cC]), (0, IC.useEffect)((() => {
+        if (null === cC) return;
+        const CC = aC.current && "Kp" === fC.current && zC.isLoggedIn();
+        aC.current = !1, RC.current = null, "noAccount" === (null === pC || void 0 === pC ? void 0 : pC.kind) && MC(null), CC && xC(cC), HC.current && (HC.current = !1, JC(!1), lC(CC ? cC : OC))
+      }), [cC]);
+      const eC = "error" === (null === pC || void 0 === pC ? void 0 : pC.kind) ? pC.message : "noAccount" === (null === pC || void 0 === pC ? void 0 : pC.kind) ? FC("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, qU.jsxs)("div", {
+        field: (0, VC.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: zU,
-          onFocus: UU => {
-            UU.target === HU.current && KU(!0)
+          ref: EC,
+          onFocus: CC => {
+            CC.target === yC.current && iC(!0)
           },
-          children: [(0, qU.jsx)("div", {
+          children: [(0, VC.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: pU("general:name")
-          }), null === PU && (0, qU.jsx)(SU.c, {}), null !== PU && (0, qU.jsxs)("div", {
+            children: FC("general:name")
+          }), null === OC && (0, VC.jsx)(TC.b, {}), null !== OC && (0, VC.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, qU.jsx)(iU.e, {
+            children: [(0, VC.jsx)(BC.e, {
               className: "OnboardingNameInput",
-              ariaLabel: pU("general:name"),
-              maxLength: NU.g,
-              defaultValue: PU,
-              domRef: HU,
-              forcedText: VU ? PU : null,
+              ariaLabel: FC("general:name"),
+              maxLength: qC.g,
+              defaultValue: OC,
+              domRef: yC,
+              forcedText: tC ? OC : null,
               onEnter: () => {
-                var UU;
-                null === (UU = HU.current) || void 0 === UU || UU.blur()
+                var CC;
+                null === (CC = yC.current) || void 0 === CC || CC.blur()
               },
-              onValueChange: UU => {
-                const aU = (0, NU.m)(UU);
-                aU !== UU && HU.current && (HU.current.value = aU), nU(aU !== UU ? {
+              onValueChange: CC => {
+                const zC = (0, qC.l)(CC);
+                zC !== CC && yC.current && (yC.current.value = zC), MC(zC !== CC ? {
                   kind: "error",
-                  message: pU("homePage:nameCharacters")
-                } : null), aU !== PU && (CU.current = "changed"), DU(aU)
+                  message: FC("homePage:nameCharacters")
+                } : null), zC !== OC && (fC.current = "changed"), vC(zC)
               }
-            }), (0, qU.jsx)(hU.c, {
+            }), (0, VC.jsx)(GC.h, {
               className: "OnboardingRandomName",
-              ariaLabel: pU("homePage:onboardingRandomName"),
-              disabled: VU,
+              ariaLabel: FC("homePage:onboardingRandomName"),
+              disabled: tC,
               onClick: () => {
-                uU()
+                DC()
               },
-              children: (0, qU.jsx)(WU.d, {
+              children: (0, VC.jsx)(WC.d, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === vU || void 0 === vU ? void 0 : vU.kind) && (0, qU.jsx)("div", {
+          }), "suffixed" === (null === pC || void 0 === pC ? void 0 : pC.kind) && (0, VC.jsx)("div", {
             className: "OnboardingNameNote",
-            children: pU("homePage:onboardingNameSuffixed", {
-              taken: vU.taken,
-              name: vU.name
+            children: FC("homePage:onboardingNameSuffixed", {
+              taken: pC.taken,
+              name: pC.name
             })
-          }), null !== JU && (0, qU.jsx)("div", {
+          }), null !== eC && (0, VC.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: JU
+            children: eC
           })]
         }),
         submit: () => {
-          if (!VU && null !== PU) {
-            if (null === XU) {
-              if (QU(PU)) return;
-              return xU.current = document.activeElement === HU.current, RU.current = !0, bU(!0), void nU(null)
+          if (!tC && null !== OC) {
+            if (null === cC) {
+              if (LC(OC)) return;
+              return ZC.current = document.activeElement === yC.current, HC.current = !0, JC(!0), void MC(null)
             }
-            tU(PU)
+            lC(OC)
           }
         },
-        busy: VU,
-        ready: null !== PU,
-        hadFocus: MU
+        busy: tC,
+        ready: null !== OC,
+        hadFocus: NC
       }
     }
 
-    function eU(UU) {
-      return UU < 500
+    function mC(CC) {
+      return CC < 500
     }
 
-    function QU(UU) {
-      return UU < 320
+    function LC(CC) {
+      return CC < 320
     }
 
-    function tU(UU) {
-      const [pU, aU] = (0, EU.useState)(!1);
-      return (0, EU.useLayoutEffect)((() => {
-        if (UU) return (0, HU.b)((UU => {
+    function lC(CC) {
+      const [FC, zC] = (0, IC.useState)(!1);
+      return (0, IC.useLayoutEffect)((() => {
+        if (CC) return (0, yC.c)((CC => {
           let {
-            height: pU
-          } = UU;
-          aU(QU(pU))
+            height: FC
+          } = CC;
+          zC(LC(FC))
         }))
-      }), [UU]), UU && pU
+      }), [CC]), CC && FC
     }
 
-    function JU() {
-      const UU = {
+    function eC() {
+      const CC = {
           finished: !1
         },
-        pU = {
+        FC = {
           press: null
         };
-      return sU.NotificationProvider.showCustomPopup({
-        body: aU => (0, qU.jsx)(yU, {
+      return kC.NotificationProvider.showCustomPopup({
+        body: zC => (0, VC.jsx)(sC, {
           onFinish: () => {
-            UU.finished || ((0, AU.h)(), UU.finished = !0, aU())
+            CC.finished || ((0, nC.f)(), CC.finished = !0, zC())
           },
-          doneRef: pU
+          doneRef: FC
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var UU;
-          null === (UU = pU.press) || void 0 === UU || UU.call(pU)
+          var CC;
+          null === (CC = FC.press) || void 0 === CC || CC.call(FC)
         },
         onClose: () => {
-          UU.finished || (0, AU.e)()
+          CC.finished || (0, nC.b)()
         }
       })
     }
 
-    function yU(UU) {
+    function sC(CC) {
       let {
-        onFinish: pU,
-        doneRef: aU
-      } = UU;
+        onFinish: FC,
+        doneRef: zC
+      } = CC;
       const {
-        t: cU
-      } = (0, dU.J)(), HU = jU(pU), sU = HU.ready && !HU.busy ? HU.submit : null;
-      (0, EU.useEffect)((() => (aU.press = sU, () => {
-        aU.press = null
+        t: wC
+      } = (0, gC.D)(), yC = XC(FC), kC = yC.ready && !yC.busy ? yC.submit : null;
+      (0, IC.useEffect)((() => (zC.press = kC, () => {
+        zC.press = null
       })));
-      const [nU, MU] = (0, EU.useState)(!1), KU = tU(HU.hadFocus), VU = (0, EU.useRef)(null);
-      (0, EU.useLayoutEffect)((() => {
-        KU && VU.current && (VU.current.scrollTop = 0)
-      }), [KU]);
-      const bU = (0, vU.m)(((UU, pU) => eU(pU))) || KU,
-        CU = () => {
-          MU(!nU)
+      const [MC, NC] = (0, IC.useState)(!1), iC = lC(yC.hadFocus), tC = (0, IC.useRef)(null);
+      (0, IC.useLayoutEffect)((() => {
+        iC && tC.current && (tC.current.scrollTop = 0)
+      }), [iC]);
+      const JC = (0, pC.q)(((CC, FC) => mC(FC))) || iC,
+        fC = () => {
+          NC(!MC)
         };
-      return (0, EU.useEffect)((() => {
-        (0, AU.m)()
-      }), []), (0, qU.jsxs)("div", {
-        className: XU()("Onboarding", {
-          OnboardingShort: KU
+      return (0, IC.useEffect)((() => {
+        (0, nC.r)()
+      }), []), (0, VC.jsxs)("div", {
+        className: cC()("Onboarding", {
+          OnboardingShort: iC
         }),
-        children: [(0, qU.jsx)(DU.c, {
-          children: cU("homePage:onboardingTitle")
-        }), (0, qU.jsxs)("div", {
+        children: [(0, VC.jsx)(vC.c, {
+          children: wC("homePage:onboardingTitle")
+        }), (0, VC.jsxs)("div", {
           className: "OnboardingBody",
-          ref: VU,
-          children: [HU.field, (0, qU.jsx)(YU, {
-            moreOptions: nU,
-            onToggleMoreOptions: CU,
-            moreOptionsBelowPresets: !bU
+          ref: tC,
+          children: [yC.field, (0, VC.jsx)(uC, {
+            moreOptions: MC,
+            onToggleMoreOptions: fC,
+            moreOptionsBelowPresets: !JC
           })]
-        }), (0, qU.jsxs)("div", {
+        }), (0, VC.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [bU && (0, qU.jsx)(RU, {
-            open: nU,
-            onToggle: CU
-          }), (0, qU.jsx)(hU.j, {
+          children: [JC && (0, VC.jsx)(HC, {
+            open: MC,
+            onToggle: fC
+          }), (0, VC.jsx)(GC.q, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            loading: HU.busy,
-            disabled: !HU.ready,
-            onClick: HU.submit,
-            children: cU("homePage:onboardingDone")
+            loading: yC.busy,
+            disabled: !yC.ready,
+            onClick: yC.submit,
+            children: wC("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  40021: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => HU,
-      c: () => dU
+  39703: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yC,
+      f: () => gC
     });
-    var EU = aU(2760),
-      cU = aU(2056);
-    const XU = new class {
+    var IC = zC(2744),
+      wC = zC(2052);
+    const cC = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(UU, pU) {
-        UU !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = UU;
-        for (const [EU, cU] of pU) this.pending.set(EU, cU);
+      save(CC, FC) {
+        CC !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = CC;
+        for (const [IC, wC] of FC) this.pending.set(IC, wC);
         if (null !== this.timer) return;
-        const aU = this.lastSentAt + 1100 - Date.now();
-        aU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
+        const zC = this.lastSentAt + 1100 - Date.now();
+        zC <= 0 ? this.send(CC) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), aU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), zC), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(UU) {
-        const pU = Array.from(this.pending, (UU => {
-          let [pU, aU] = UU;
+      send(CC) {
+        const FC = Array.from(this.pending, (CC => {
+          let [FC, zC] = CC;
           return {
-            rX: pU,
-            TX: aU
+            Pc: FC,
+            Wc: zC
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const aU = ++this.sends;
+        const zC = ++this.sends;
         for (const {
-            rX: cU
+            Pc: wC
           }
-          of pU) this.latestSend.set(cU, aU);
-        const EU = UU => {
+          of FC) this.latestSend.set(wC, zC);
+        const IC = CC => {
             for (const {
-                rX: EU
+                Pc: IC
               }
-              of pU) this.latestSend.get(EU) === aU && (UU ? this.unsaved.delete(EU) : this.unsaved.set(EU, aU))
+              of FC) this.latestSend.get(IC) === zC && (CC ? this.unsaved.delete(IC) : this.unsaved.set(IC, zC))
           },
-          XU = this.heldWaiters;
+          cC = this.heldWaiters;
         this.heldWaiters = [];
-        const dU = cU.e.updateCosmetics(UU, pU).then((() => (EU(!0), !0)), (UU => (console.error("Failed to update cosmetics", UU), EU(!1), !1))),
-          HU = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([HU, dU]).then((UU => {
-          let [pU, aU] = UU;
-          return this.sendsInFlight--, pU && aU
-        })), this.inFlight.then((UU => {
-          for (const pU of XU) pU(UU)
+        const gC = wC.d.updateCosmetics(CC, FC).then((() => (IC(!0), !0)), (CC => (console.error("Failed to update cosmetics", CC), IC(!1), !1))),
+          yC = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([yC, gC]).then((CC => {
+          let [FC, zC] = CC;
+          return this.sendsInFlight--, FC && zC
+        })), this.inFlight.then((CC => {
+          for (const FC of cC) FC(CC)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(UU) {
-        return [...this.unsaved.values()].some((pU => pU > UU))
+      failedSince(CC) {
+        return [...this.unsaved.values()].some((FC => FC > CC))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((UU => {
-          this.heldWaiters.push(UU)
+        return null === this.timer ? this.inFlight : new Promise((CC => {
+          this.heldWaiters.push(CC)
         }))
       }
     };
 
-    function dU() {
-      const UU = XU.sendCount;
+    function gC() {
+      const CC = cC.sendCount;
       return {
         whenSaved: async () => {
-          const pU = await XU.whenSaved();
-          return XU.failedSince(UU) ? "failed" : pU ? "saved" : "unsaved"
+          const FC = await cC.whenSaved();
+          return cC.failedSince(CC) ? "failed" : FC ? "saved" : "unsaved"
         }
       }
     }
 
-    function HU(UU, pU) {
-      for (const [aU, EU] of pU) UU.setPlayerCosmetics(aU, EU);
-      if (null === EU.gameBridge.latest("connectedGame").websocketUrl) XU.save(UU, pU);
+    function yC(CC, FC) {
+      for (const [zC, IC] of FC) CC.setPlayerCosmetics(zC, IC);
+      if (null === IC.gameBridge.latest("connectedGame").websocketUrl) cC.save(CC, FC);
       else
-        for (const [aU, cU] of pU) EU.gameBridge.send("updateMyCosmetic", {
-          rX: aU,
-          TX: cU
+        for (const [zC, wC] of FC) IC.gameBridge.send("updateMyCosmetic", {
+          Pc: zC,
+          Wc: wC
         })
     }
   },
-  40018: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => CU,
-      d: () => hU,
-      f: () => KU,
-      i: () => MU
+  39701: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => fC,
+      e: () => GC,
+      i: () => iC,
+      k: () => NC
     });
-    var EU = aU(434),
-      cU = aU(1641),
-      XU = aU(1577),
-      dU = aU(1484),
-      HU = aU(2476);
-    const sU = {
+    var IC = zC(453),
+      wC = zC(1631),
+      cC = zC(1558),
+      gC = zC(1479),
+      yC = zC(2467);
+    const kC = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function hU(UU) {
-      return sU[UU]
+    function GC(CC) {
+      return kC[CC]
     }
 
-    function DU(UU) {
-      return (0, HU.b)(UU) ? "outdated" : UU instanceof EU.c ? 429 === UU.httpCode ? "busy" : "server" : "offline"
+    function vC(CC) {
+      return (0, yC.b)(CC) ? "outdated" : CC instanceof IC.b ? 429 === CC.httpCode ? "busy" : "server" : "offline"
     }
 
-    function vU(UU, pU, aU) {
-      return (0, dU.postJsonWithMetricsCookiesAndJsonResponse)(`${XU.clientSideServerUrls.indexUrl}${pU}`, aU, {
+    function pC(CC, FC, zC) {
+      return (0, gC.postJsonWithMetricsCookiesAndJsonResponse)(`${cC.clientSideServerUrls.indexUrl}${FC}`, zC, {
         retries: 3
-      }, UU.getMetricsCookies()).catch((UU => (console.error("Bad response from the server when trying to change name:", pU, UU), {
+      }, CC.getMetricsCookies()).catch((CC => (console.error("Bad response from the server when trying to change name:", FC, CC), {
         outcome: "failed",
-        failure: DU(UU)
+        failure: vC(CC)
       })))
     }
 
-    function AU(UU) {
-      return "outcome" in UU && "failed" === UU.outcome
+    function nC(CC) {
+      return "outcome" in CC && "failed" === CC.outcome
     }
 
-    function nU(UU) {
-      return console.error("Error when trying to get with new name from DB", UU), {
+    function MC(CC) {
+      return console.error("Error when trying to get with new name from DB", CC), {
         outcome: "refused",
-        message: UU
+        message: CC
       }
     }
-    async function MU(UU) {
-      const pU = await vU(UU, "/index/name/random", {});
-      return AU(pU) ? pU : "err" in pU ? nU(pU.err) : (UU.setPlayerName(pU.name), {
+    async function NC(CC) {
+      const FC = await pC(CC, "/index/name/random", {});
+      return nC(FC) ? FC : "err" in FC ? MC(FC.err) : (CC.setPlayerName(FC.name), {
         outcome: "changed",
-        name: pU.name
+        name: FC.name
       })
     }
-    async function KU(UU, pU) {
-      const aU = await vU(UU, "/index/name/update", {
-        name: pU
+    async function iC(CC, FC) {
+      const zC = await pC(CC, "/index/name/update", {
+        name: FC
       });
-      return AU(aU) ? aU : "err" in aU ? nU(aU.err) : aU.nameExists ? {
+      return nC(zC) ? zC : "err" in zC ? MC(zC.err) : zC.nameExists ? {
         outcome: "taken"
-      } : (UU.setPlayerName(pU), {
+      } : (CC.setPlayerName(FC), {
         outcome: "changed",
-        name: pU
+        name: FC
       })
     }
 
-    function VU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const EU = 1 === pU ? 1 : 10 ** (pU - 1),
-        XU = String(EU + Math.floor(aU() * (10 ** pU - EU)));
-      return `${UU.slice(0,cU.g-pU)}${XU}`
+    function tC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const IC = 1 === FC ? 1 : 10 ** (FC - 1),
+        cC = String(IC + Math.floor(zC() * (10 ** FC - IC)));
+      return `${CC.slice(0,wC.g-FC)}${cC}`
     }
-    const bU = [1, 2, 3, 4];
-    async function CU(UU, pU) {
-      const aU = await KU(UU, pU);
-      if ("taken" !== aU.outcome) return aU;
-      for (const EU of bU) {
-        const aU = VU(pU, EU),
-          cU = await KU(UU, aU);
-        if ("taken" !== cU.outcome) return cU
+    const JC = [1, 2, 3, 4];
+    async function fC(CC, FC) {
+      const zC = await iC(CC, FC);
+      if ("taken" !== zC.outcome) return zC;
+      for (const IC of JC) {
+        const zC = tC(FC, IC),
+          wC = await iC(CC, zC);
+        if ("taken" !== wC.outcome) return wC
       }
       return {
         outcome: "taken"
@@ -716,4 +716,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

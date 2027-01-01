@@ -1,85 +1,85 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  8608: UU => {
-    function pU(UU) {
-      return UU instanceof Map ? UU.clear = UU.delete = UU.set = function() {
+  8626: CC => {
+    function FC(CC) {
+      return CC instanceof Map ? CC.clear = CC.delete = CC.set = function() {
         throw new Error("map is read-only")
-      } : UU instanceof Set && (UU.add = UU.clear = UU.delete = function() {
+      } : CC instanceof Set && (CC.add = CC.clear = CC.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(UU), Object.getOwnPropertyNames(UU).forEach((aU => {
-        const EU = UU[aU],
-          cU = typeof EU;
-        "object" !== cU && "function" !== cU || Object.isFrozen(EU) || pU(EU)
-      })), UU
+      }), Object.freeze(CC), Object.getOwnPropertyNames(CC).forEach((zC => {
+        const IC = CC[zC],
+          wC = typeof IC;
+        "object" !== wC && "function" !== wC || Object.isFrozen(IC) || FC(IC)
+      })), CC
     }
-    class aU {
-      constructor(UU) {
-        void 0 === UU.data && (UU.data = {}), this.data = UU.data, this.isMatchIgnored = !1
+    class zC {
+      constructor(CC) {
+        void 0 === CC.data && (CC.data = {}), this.data = CC.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function EU(UU) {
-      return UU.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function IC(CC) {
+      return CC.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function cU(UU) {
-      const pU = Object.create(null);
-      for (const XU in UU) pU[XU] = UU[XU];
-      for (var aU = arguments.length, EU = new Array(aU > 1 ? aU - 1 : 0), cU = 1; cU < aU; cU++) EU[cU - 1] = arguments[cU];
-      return EU.forEach((function(UU) {
-        for (const aU in UU) pU[aU] = UU[aU]
-      })), pU
+    function wC(CC) {
+      const FC = Object.create(null);
+      for (const cC in CC) FC[cC] = CC[cC];
+      for (var zC = arguments.length, IC = new Array(zC > 1 ? zC - 1 : 0), wC = 1; wC < zC; wC++) IC[wC - 1] = arguments[wC];
+      return IC.forEach((function(CC) {
+        for (const zC in CC) FC[zC] = CC[zC]
+      })), FC
     }
-    const XU = UU => !!UU.scope,
-      dU = (UU, pU) => {
+    const cC = CC => !!CC.scope,
+      gC = (CC, FC) => {
         let {
-          prefix: aU
-        } = pU;
-        if (UU.startsWith("language:")) return UU.replace("language:", "language-");
-        if (UU.includes(".")) {
-          const pU = UU.split(".");
-          return [`${aU}${pU.shift()}`, ...pU.map(((UU, pU) => `${UU}${"_".repeat(pU+1)}`))].join(" ")
+          prefix: zC
+        } = FC;
+        if (CC.startsWith("language:")) return CC.replace("language:", "language-");
+        if (CC.includes(".")) {
+          const FC = CC.split(".");
+          return [`${zC}${FC.shift()}`, ...FC.map(((CC, FC) => `${CC}${"_".repeat(FC+1)}`))].join(" ")
         }
-        return `${aU}${UU}`
+        return `${zC}${CC}`
       };
-    class HU {
-      constructor(UU, pU) {
-        this.buffer = "", this.classPrefix = pU.classPrefix, UU.walk(this)
+    class yC {
+      constructor(CC, FC) {
+        this.buffer = "", this.classPrefix = FC.classPrefix, CC.walk(this)
       }
-      addText(UU) {
-        this.buffer += EU(UU)
+      addText(CC) {
+        this.buffer += IC(CC)
       }
-      openNode(UU) {
-        if (!XU(UU)) return;
-        const pU = dU(UU.scope, {
+      openNode(CC) {
+        if (!cC(CC)) return;
+        const FC = gC(CC.scope, {
           prefix: this.classPrefix
         });
-        this.span(pU)
+        this.span(FC)
       }
-      closeNode(UU) {
-        XU(UU) && (this.buffer += "</span>")
+      closeNode(CC) {
+        cC(CC) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(UU) {
-        this.buffer += `<span class="${UU}">`
+      span(CC) {
+        this.buffer += `<span class="${CC}">`
       }
     }
-    const sU = function() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const pU = {
+    const kC = function() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const FC = {
         children: []
       };
-      return Object.assign(pU, UU), pU
+      return Object.assign(FC, CC), FC
     };
-    class hU {
+    class GC {
       constructor() {
-        this.rootNode = sU(), this.stack = [this.rootNode]
+        this.rootNode = kC(), this.stack = [this.rootNode]
       }
       get top() {
         return this.stack[this.stack.length - 1]
@@ -87,14 +87,14 @@ export const modules = {
       get root() {
         return this.rootNode
       }
-      add(UU) {
-        this.top.children.push(UU)
+      add(CC) {
+        this.top.children.push(CC)
       }
-      openNode(UU) {
-        const pU = sU({
-          scope: UU
+      openNode(CC) {
+        const FC = kC({
+          scope: CC
         });
-        this.add(pU), this.stack.push(pU)
+        this.add(FC), this.stack.push(FC)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -105,401 +105,401 @@ export const modules = {
       toJSON() {
         return JSON.stringify(this.rootNode, null, 4)
       }
-      walk(UU) {
-        return this.constructor._walk(UU, this.rootNode)
+      walk(CC) {
+        return this.constructor._walk(CC, this.rootNode)
       }
-      static _walk(UU, pU) {
-        return "string" === typeof pU ? UU.addText(pU) : pU.children && (UU.openNode(pU), pU.children.forEach((pU => this._walk(UU, pU))), UU.closeNode(pU)), UU
+      static _walk(CC, FC) {
+        return "string" === typeof FC ? CC.addText(FC) : FC.children && (CC.openNode(FC), FC.children.forEach((FC => this._walk(CC, FC))), CC.closeNode(FC)), CC
       }
-      static _collapse(UU) {
-        "string" !== typeof UU && UU.children && (UU.children.every((UU => "string" === typeof UU)) ? UU.children = [UU.children.join("")] : UU.children.forEach((UU => {
-          hU._collapse(UU)
+      static _collapse(CC) {
+        "string" !== typeof CC && CC.children && (CC.children.every((CC => "string" === typeof CC)) ? CC.children = [CC.children.join("")] : CC.children.forEach((CC => {
+          GC._collapse(CC)
         })))
       }
     }
-    class DU extends hU {
-      constructor(UU) {
-        super(), this.options = UU
+    class vC extends GC {
+      constructor(CC) {
+        super(), this.options = CC
       }
-      addText(UU) {
-        "" !== UU && this.add(UU)
+      addText(CC) {
+        "" !== CC && this.add(CC)
       }
-      startScope(UU) {
-        this.openNode(UU)
+      startScope(CC) {
+        this.openNode(CC)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(UU, pU) {
-        const aU = UU.root;
-        pU && (aU.scope = `language:${pU}`), this.add(aU)
+      __addSublanguage(CC, FC) {
+        const zC = CC.root;
+        FC && (zC.scope = `language:${FC}`), this.add(zC)
       }
       toHTML() {
-        return new HU(this, this.options).value()
+        return new yC(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function vU(UU) {
-      return UU ? "string" === typeof UU ? UU : UU.source : null
+    function pC(CC) {
+      return CC ? "string" === typeof CC ? CC : CC.source : null
     }
 
-    function AU(UU) {
-      return KU("(?=", UU, ")")
+    function nC(CC) {
+      return iC("(?=", CC, ")")
     }
 
-    function nU(UU) {
-      return KU("(?:", UU, ")*")
+    function MC(CC) {
+      return iC("(?:", CC, ")*")
     }
 
-    function MU(UU) {
-      return KU("(?:", UU, ")?")
+    function NC(CC) {
+      return iC("(?:", CC, ")?")
     }
 
-    function KU() {
-      for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-      return pU.map((UU => vU(UU))).join("")
+    function iC() {
+      for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+      return FC.map((CC => pC(CC))).join("")
     }
 
-    function VU(UU) {
-      const pU = UU[UU.length - 1];
-      return "object" === typeof pU && pU.constructor === Object ? (UU.splice(UU.length - 1, 1), pU) : {}
+    function tC(CC) {
+      const FC = CC[CC.length - 1];
+      return "object" === typeof FC && FC.constructor === Object ? (CC.splice(CC.length - 1, 1), FC) : {}
     }
 
-    function bU() {
-      for (var UU = arguments.length, pU = new Array(UU), aU = 0; aU < UU; aU++) pU[aU] = arguments[aU];
-      return "(" + (VU(pU).capture ? "" : "?:") + pU.map((UU => vU(UU))).join("|") + ")"
+    function JC() {
+      for (var CC = arguments.length, FC = new Array(CC), zC = 0; zC < CC; zC++) FC[zC] = arguments[zC];
+      return "(" + (tC(FC).capture ? "" : "?:") + FC.map((CC => pC(CC))).join("|") + ")"
     }
 
-    function CU(UU) {
-      return new RegExp(UU.toString() + "|").exec("").length - 1
+    function fC(CC) {
+      return new RegExp(CC.toString() + "|").exec("").length - 1
     }
 
-    function rU(UU, pU) {
-      const aU = UU && UU.exec(pU);
-      return aU && 0 === aU.index
+    function UC(CC, FC) {
+      const zC = CC && CC.exec(FC);
+      return zC && 0 === zC.index
     }
-    const TU = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const SC = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function fU(UU, pU) {
+    function PC(CC, FC) {
       let {
-        joinWith: aU
-      } = pU, EU = 0;
-      return UU.map((UU => {
-        EU += 1;
-        const pU = EU;
-        let aU = vU(UU),
-          cU = "";
-        for (; aU.length > 0;) {
-          const UU = TU.exec(aU);
-          if (!UU) {
-            cU += aU;
+        joinWith: zC
+      } = FC, IC = 0;
+      return CC.map((CC => {
+        IC += 1;
+        const FC = IC;
+        let zC = pC(CC),
+          wC = "";
+        for (; zC.length > 0;) {
+          const CC = SC.exec(zC);
+          if (!CC) {
+            wC += zC;
             break
           }
-          cU += aU.substring(0, UU.index), aU = aU.substring(UU.index + UU[0].length), "\\" === UU[0][0] && UU[1] ? cU += "\\" + String(Number(UU[1]) + pU) : (cU += UU[0], "(" === UU[0] && EU++)
+          wC += zC.substring(0, CC.index), zC = zC.substring(CC.index + CC[0].length), "\\" === CC[0][0] && CC[1] ? wC += "\\" + String(Number(CC[1]) + FC) : (wC += CC[0], "(" === CC[0] && IC++)
         }
-        return cU
-      })).map((UU => `(${UU})`)).join(aU)
+        return wC
+      })).map((CC => `(${CC})`)).join(zC)
     }
-    const WU = "[a-zA-Z]\\w*",
-      qU = "[a-zA-Z_]\\w*",
-      lU = "\\b\\d+(\\.\\d+)?",
-      RU = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      FU = "\\b(0b[01]+)",
-      PU = {
-        nA: "\\\\[\\s\\S]",
+    const WC = "[a-zA-Z]\\w*",
+      VC = "[a-zA-Z_]\\w*",
+      aC = "\\b\\d+(\\.\\d+)?",
+      HC = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      RC = "\\b(0b[01]+)",
+      OC = {
+        Gn: "\\\\[\\s\\S]",
         relevance: 0
       },
-      IU = {
+      bC = {
         scope: "string",
-        nA: "'",
+        Gn: "'",
         end: "'",
         illegal: "\\n",
-        contains: [PU]
+        contains: [OC]
       },
-      ZU = {
+      xC = {
         scope: "string",
-        nA: '"',
+        Gn: '"',
         end: '"',
         illegal: "\\n",
-        contains: [PU]
+        contains: [OC]
       },
-      xU = function(UU, pU) {
-        const aU = cU({
+      ZC = function(CC, FC) {
+        const zC = wC({
           scope: "comment",
-          nA: UU,
-          end: pU,
+          Gn: CC,
+          end: FC,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        aU.contains.push({
+        zC.contains.push({
           scope: "doctag",
-          nA: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          Gn: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const EU = bU("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return aU.contains.push({
-          nA: KU(/[ ]+/, "(", EU, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), aU
+        const IC = JC("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return zC.contains.push({
+          Gn: iC(/[ ]+/, "(", IC, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), zC
       },
-      zU = xU("//", "$"),
-      BU = xU("/\\*", "\\*/"),
-      uU = xU("#", "$"),
-      YU = {
+      EC = ZC("//", "$"),
+      QC = ZC("/\\*", "\\*/"),
+      DC = ZC("#", "$"),
+      uC = {
         scope: "number",
-        nA: lU,
+        Gn: aC,
         relevance: 0
       },
-      NU = {
+      qC = {
         scope: "number",
-        nA: RU,
+        Gn: HC,
         relevance: 0
       },
-      LU = {
+      dC = {
         scope: "number",
-        nA: FU,
+        Gn: RC,
         relevance: 0
       },
-      GU = {
+      hC = {
         scope: "regexp",
-        nA: /\/(?=[^/\n]*\/)/,
+        Gn: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [PU, {
-          nA: /\[/,
+        contains: [OC, {
+          Gn: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [PU]
+          contains: [OC]
         }]
       },
-      SU = {
+      TC = {
         scope: "title",
-        nA: WU,
+        Gn: WC,
         relevance: 0
       },
-      iU = {
+      BC = {
         scope: "title",
-        nA: qU,
+        Gn: VC,
         relevance: 0
       },
-      jU = {
-        nA: "\\.\\s*" + qU,
+      XC = {
+        Gn: "\\.\\s*" + VC,
         relevance: 0
       };
-    var eU = Object.freeze({
+    var mC = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: IU,
-      BACKSLASH_ESCAPE: PU,
-      BINARY_NUMBER_MODE: LU,
-      BINARY_NUMBER_RE: FU,
-      COMMENT: xU,
-      C_BLOCK_COMMENT_MODE: BU,
-      C_LINE_COMMENT_MODE: zU,
-      C_NUMBER_MODE: NU,
-      C_NUMBER_RE: RU,
-      END_SAME_AS_BEGIN: function(UU) {
-        return Object.assign(UU, {
-          "on:begin": (UU, pU) => {
-            pU.data._beginMatch = UU[1]
+      APOS_STRING_MODE: bC,
+      BACKSLASH_ESCAPE: OC,
+      BINARY_NUMBER_MODE: dC,
+      BINARY_NUMBER_RE: RC,
+      COMMENT: ZC,
+      C_BLOCK_COMMENT_MODE: QC,
+      C_LINE_COMMENT_MODE: EC,
+      C_NUMBER_MODE: qC,
+      C_NUMBER_RE: HC,
+      END_SAME_AS_BEGIN: function(CC) {
+        return Object.assign(CC, {
+          "on:begin": (CC, FC) => {
+            FC.data._beginMatch = CC[1]
           },
-          "on:end": (UU, pU) => {
-            pU.data._beginMatch !== UU[1] && pU.ignoreMatch()
+          "on:end": (CC, FC) => {
+            FC.data._beginMatch !== CC[1] && FC.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: uU,
-      IDENT_RE: WU,
+      HASH_COMMENT_MODE: DC,
+      IDENT_RE: WC,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: jU,
-      NUMBER_MODE: YU,
-      NUMBER_RE: lU,
+      METHOD_GUARD: XC,
+      NUMBER_MODE: uC,
+      NUMBER_RE: aC,
       PHRASAL_WORDS_MODE: {
-        nA: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        Gn: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: ZU,
-      REGEXP_MODE: GU,
+      QUOTE_STRING_MODE: xC,
+      REGEXP_MODE: hC,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const pU = /^#![ ]*\//;
-        return UU.binary && (UU.nA = KU(pU, /.*\b/, UU.binary, /\b.*/)), cU({
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const FC = /^#![ ]*\//;
+        return CC.binary && (CC.Gn = iC(FC, /.*\b/, CC.binary, /\b.*/)), wC({
           scope: "meta",
-          nA: pU,
+          Gn: FC,
           end: /$/,
           relevance: 0,
-          "on:begin": (UU, pU) => {
-            0 !== UU.index && pU.ignoreMatch()
+          "on:begin": (CC, FC) => {
+            0 !== CC.index && FC.ignoreMatch()
           }
-        }, UU)
+        }, CC)
       },
-      TITLE_MODE: SU,
-      UNDERSCORE_IDENT_RE: qU,
-      UNDERSCORE_TITLE_MODE: iU
+      TITLE_MODE: TC,
+      UNDERSCORE_IDENT_RE: VC,
+      UNDERSCORE_TITLE_MODE: BC
     });
 
-    function QU(UU, pU) {
-      "." === UU.input[UU.index - 1] && pU.ignoreMatch()
+    function LC(CC, FC) {
+      "." === CC.input[CC.index - 1] && FC.ignoreMatch()
     }
 
-    function tU(UU, pU) {
-      void 0 !== UU.className && (UU.scope = UU.className, delete UU.className)
+    function lC(CC, FC) {
+      void 0 !== CC.className && (CC.scope = CC.className, delete CC.className)
     }
 
-    function JU(UU, pU) {
-      pU && UU.beginKeywords && (UU.nA = "\\b(" + UU.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", UU.__beforeBegin = QU, UU.keywords = UU.keywords || UU.beginKeywords, delete UU.beginKeywords, void 0 === UU.relevance && (UU.relevance = 0))
+    function eC(CC, FC) {
+      FC && CC.beginKeywords && (CC.Gn = "\\b(" + CC.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", CC.__beforeBegin = LC, CC.keywords = CC.keywords || CC.beginKeywords, delete CC.beginKeywords, void 0 === CC.relevance && (CC.relevance = 0))
     }
 
-    function yU(UU, pU) {
-      Array.isArray(UU.illegal) && (UU.illegal = bU(...UU.illegal))
+    function sC(CC, FC) {
+      Array.isArray(CC.illegal) && (CC.illegal = JC(...CC.illegal))
     }
 
-    function kU(UU, pU) {
-      if (UU.match) {
-        if (UU.nA || UU.end) throw new Error("begin & end are not supported with match");
-        UU.nA = UU.match, delete UU.match
+    function jC(CC, FC) {
+      if (CC.match) {
+        if (CC.Gn || CC.end) throw new Error("begin & end are not supported with match");
+        CC.Gn = CC.match, delete CC.match
       }
     }
 
-    function oU(UU, pU) {
-      void 0 === UU.relevance && (UU.relevance = 1)
+    function KC(CC, FC) {
+      void 0 === CC.relevance && (CC.relevance = 1)
     }
-    const gU = (UU, pU) => {
-        if (!UU.beforeMatch) return;
-        if (UU.starts) throw new Error("beforeMatch cannot be used with starts");
-        const aU = Object.assign({}, UU);
-        Object.keys(UU).forEach((pU => {
-          delete UU[pU]
-        })), UU.keywords = aU.keywords, UU.nA = KU(aU.beforeMatch, AU(aU.nA)), UU.starts = {
+    const YC = (CC, FC) => {
+        if (!CC.beforeMatch) return;
+        if (CC.starts) throw new Error("beforeMatch cannot be used with starts");
+        const zC = Object.assign({}, CC);
+        Object.keys(CC).forEach((FC => {
+          delete CC[FC]
+        })), CC.keywords = zC.keywords, CC.Gn = iC(zC.beforeMatch, nC(zC.Gn)), CC.starts = {
           relevance: 0,
-          contains: [Object.assign(aU, {
+          contains: [Object.assign(zC, {
             endsParent: !0
           })]
-        }, UU.relevance = 0, delete aU.beforeMatch
+        }, CC.relevance = 0, delete zC.beforeMatch
       },
-      mU = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      rC = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function wU(UU, pU) {
-      let aU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const EU = Object.create(null);
-      return "string" === typeof UU ? cU(aU, UU.split(" ")) : Array.isArray(UU) ? cU(aU, UU) : Object.keys(UU).forEach((function(aU) {
-        Object.assign(EU, wU(UU[aU], pU, aU))
-      })), EU;
+    function AC(CC, FC) {
+      let zC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const IC = Object.create(null);
+      return "string" === typeof CC ? wC(zC, CC.split(" ")) : Array.isArray(CC) ? wC(zC, CC) : Object.keys(CC).forEach((function(zC) {
+        Object.assign(IC, AC(CC[zC], FC, zC))
+      })), IC;
 
-      function cU(UU, aU) {
-        pU && (aU = aU.map((UU => UU.toLowerCase()))), aU.forEach((function(pU) {
-          const aU = pU.split("|");
-          EU[aU[0]] = [UU, OU(aU[0], aU[1])]
+      function wC(CC, zC) {
+        FC && (zC = zC.map((CC => CC.toLowerCase()))), zC.forEach((function(FC) {
+          const zC = FC.split("|");
+          IC[zC[0]] = [CC, oC(zC[0], zC[1])]
         }))
       }
     }
 
-    function OU(UU, pU) {
-      return pU ? Number(pU) : Up(UU) ? 0 : 1
+    function oC(CC, FC) {
+      return FC ? Number(FC) : CF(CC) ? 0 : 1
     }
 
-    function Up(UU) {
-      return mU.includes(UU.toLowerCase())
+    function CF(CC) {
+      return rC.includes(CC.toLowerCase())
     }
-    const pp = {},
-      ap = UU => {
-        console.error(UU)
+    const FF = {},
+      zF = CC => {
+        console.error(CC)
       },
-      Ep = function(UU) {
-        for (var pU = arguments.length, aU = new Array(pU > 1 ? pU - 1 : 0), EU = 1; EU < pU; EU++) aU[EU - 1] = arguments[EU];
-        console.log(`WARN: ${UU}`, ...aU)
+      IF = function(CC) {
+        for (var FC = arguments.length, zC = new Array(FC > 1 ? FC - 1 : 0), IC = 1; IC < FC; IC++) zC[IC - 1] = arguments[IC];
+        console.log(`WARN: ${CC}`, ...zC)
       },
-      cp = (UU, pU) => {
-        pp[`${UU}/${pU}`] || (console.log(`Deprecated as of ${UU}. ${pU}`), pp[`${UU}/${pU}`] = !0)
+      wF = (CC, FC) => {
+        FF[`${CC}/${FC}`] || (console.log(`Deprecated as of ${CC}. ${FC}`), FF[`${CC}/${FC}`] = !0)
       },
-      Xp = new Error;
+      cF = new Error;
 
-    function dp(UU, pU, aU) {
+    function gF(CC, FC, zC) {
       let {
-        key: EU
-      } = aU, cU = 0;
-      const XU = UU[EU],
-        dU = {},
-        HU = {};
-      for (let sU = 1; sU <= pU.length; sU++) HU[sU + cU] = XU[sU], dU[sU + cU] = !0, cU += CU(pU[sU - 1]);
-      UU[EU] = HU, UU[EU]._emit = dU, UU[EU]._multi = !0
+        key: IC
+      } = zC, wC = 0;
+      const cC = CC[IC],
+        gC = {},
+        yC = {};
+      for (let kC = 1; kC <= FC.length; kC++) yC[kC + wC] = cC[kC], gC[kC + wC] = !0, wC += fC(FC[kC - 1]);
+      CC[IC] = yC, CC[IC]._emit = gC, CC[IC]._multi = !0
     }
 
-    function Hp(UU) {
-      if (Array.isArray(UU.nA)) {
-        if (UU.skip || UU.excludeBegin || UU.returnBegin) throw ap("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), Xp;
-        if ("object" !== typeof UU.beginScope || null === UU.beginScope) throw ap("beginScope must be object"), Xp;
-        dp(UU, UU.nA, {
+    function yF(CC) {
+      if (Array.isArray(CC.Gn)) {
+        if (CC.skip || CC.excludeBegin || CC.returnBegin) throw zF("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), cF;
+        if ("object" !== typeof CC.beginScope || null === CC.beginScope) throw zF("beginScope must be object"), cF;
+        gF(CC, CC.Gn, {
           key: "beginScope"
-        }), UU.nA = fU(UU.nA, {
+        }), CC.Gn = PC(CC.Gn, {
           joinWith: ""
         })
       }
     }
 
-    function sp(UU) {
-      if (Array.isArray(UU.end)) {
-        if (UU.skip || UU.excludeEnd || UU.returnEnd) throw ap("skip, excludeEnd, returnEnd not compatible with endScope: {}"), Xp;
-        if ("object" !== typeof UU.endScope || null === UU.endScope) throw ap("endScope must be object"), Xp;
-        dp(UU, UU.end, {
+    function kF(CC) {
+      if (Array.isArray(CC.end)) {
+        if (CC.skip || CC.excludeEnd || CC.returnEnd) throw zF("skip, excludeEnd, returnEnd not compatible with endScope: {}"), cF;
+        if ("object" !== typeof CC.endScope || null === CC.endScope) throw zF("endScope must be object"), cF;
+        gF(CC, CC.end, {
           key: "endScope"
-        }), UU.end = fU(UU.end, {
+        }), CC.end = PC(CC.end, {
           joinWith: ""
         })
       }
     }
 
-    function hp(UU) {
-      UU.scope && "object" === typeof UU.scope && null !== UU.scope && (UU.beginScope = UU.scope, delete UU.scope)
+    function GF(CC) {
+      CC.scope && "object" === typeof CC.scope && null !== CC.scope && (CC.beginScope = CC.scope, delete CC.scope)
     }
 
-    function Dp(UU) {
-      hp(UU), "string" === typeof UU.beginScope && (UU.beginScope = {
-        _wrap: UU.beginScope
-      }), "string" === typeof UU.endScope && (UU.endScope = {
-        _wrap: UU.endScope
-      }), Hp(UU), sp(UU)
+    function vF(CC) {
+      GF(CC), "string" === typeof CC.beginScope && (CC.beginScope = {
+        _wrap: CC.beginScope
+      }), "string" === typeof CC.endScope && (CC.endScope = {
+        _wrap: CC.endScope
+      }), yF(CC), kF(CC)
     }
 
-    function vp(UU) {
-      function pU(pU, aU) {
-        return new RegExp(vU(pU), "m" + (UU.case_insensitive ? "i" : "") + (UU.unicodeRegex ? "u" : "") + (aU ? "g" : ""))
+    function pF(CC) {
+      function FC(FC, zC) {
+        return new RegExp(pC(FC), "m" + (CC.case_insensitive ? "i" : "") + (CC.unicodeRegex ? "u" : "") + (zC ? "g" : ""))
       }
-      class aU {
+      class zC {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(UU, pU) {
-          pU.position = this.position++, this.matchIndexes[this.matchAt] = pU, this.regexes.push([pU, UU]), this.matchAt += CU(UU) + 1
+        addRule(CC, FC) {
+          FC.position = this.position++, this.matchIndexes[this.matchAt] = FC, this.regexes.push([FC, CC]), this.matchAt += fC(CC) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const UU = this.regexes.map((UU => UU[1]));
-          this.matcherRe = pU(fU(UU, {
+          const CC = this.regexes.map((CC => CC[1]));
+          this.matcherRe = FC(PC(CC, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(UU) {
+        exec(CC) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const pU = this.matcherRe.exec(UU);
-          if (!pU) return null;
-          const aU = pU.findIndex(((UU, pU) => pU > 0 && void 0 !== UU)),
-            EU = this.matchIndexes[aU];
-          return pU.splice(0, aU), Object.assign(pU, EU)
+          const FC = this.matcherRe.exec(CC);
+          if (!FC) return null;
+          const zC = FC.findIndex(((CC, FC) => FC > 0 && void 0 !== CC)),
+            IC = this.matchIndexes[zC];
+          return FC.splice(0, zC), Object.assign(FC, IC)
         }
       }
-      class EU {
+      class IC {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(UU) {
-          if (this.multiRegexes[UU]) return this.multiRegexes[UU];
-          const pU = new aU;
-          return this.rules.slice(UU).forEach((UU => {
-            let [aU, EU] = UU;
-            return pU.addRule(aU, EU)
-          })), pU.compile(), this.multiRegexes[UU] = pU, pU
+        getMatcher(CC) {
+          if (this.multiRegexes[CC]) return this.multiRegexes[CC];
+          const FC = new zC;
+          return this.rules.slice(CC).forEach((CC => {
+            let [zC, IC] = CC;
+            return FC.addRule(zC, IC)
+          })), FC.compile(), this.multiRegexes[CC] = FC, FC
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -507,81 +507,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(UU, pU) {
-          this.rules.push([UU, pU]), "nA" === pU.type && this.count++
+        addRule(CC, FC) {
+          this.rules.push([CC, FC]), "Gn" === FC.type && this.count++
         }
-        exec(UU) {
-          const pU = this.getMatcher(this.regexIndex);
-          pU.lastIndex = this.lastIndex;
-          let aU = pU.exec(UU);
+        exec(CC) {
+          const FC = this.getMatcher(this.regexIndex);
+          FC.lastIndex = this.lastIndex;
+          let zC = FC.exec(CC);
           if (this.resumingScanAtSamePosition())
-            if (aU && aU.index === this.lastIndex);
+            if (zC && zC.index === this.lastIndex);
             else {
-              const pU = this.getMatcher(0);
-              pU.lastIndex = this.lastIndex + 1, aU = pU.exec(UU)
-            } return aU && (this.regexIndex += aU.position + 1, this.regexIndex === this.count && this.considerAll()), aU
+              const FC = this.getMatcher(0);
+              FC.lastIndex = this.lastIndex + 1, zC = FC.exec(CC)
+            } return zC && (this.regexIndex += zC.position + 1, this.regexIndex === this.count && this.considerAll()), zC
         }
       }
 
-      function XU(UU) {
-        const pU = new EU;
-        return UU.contains.forEach((UU => pU.addRule(UU.nA, {
-          rule: UU,
-          type: "nA"
-        }))), UU.terminatorEnd && pU.addRule(UU.terminatorEnd, {
+      function cC(CC) {
+        const FC = new IC;
+        return CC.contains.forEach((CC => FC.addRule(CC.Gn, {
+          rule: CC,
+          type: "Gn"
+        }))), CC.terminatorEnd && FC.addRule(CC.terminatorEnd, {
           type: "end"
-        }), UU.illegal && pU.addRule(UU.illegal, {
+        }), CC.illegal && FC.addRule(CC.illegal, {
           type: "illegal"
-        }), pU
+        }), FC
       }
-      if (UU.compilerExtensions || (UU.compilerExtensions = []), UU.contains && UU.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return UU.classNameAliases = cU(UU.classNameAliases || {}),
-        function aU(EU, cU) {
-          const dU = EU;
-          if (EU.isCompiled) return dU;
-          [tU, kU, Dp, gU].forEach((UU => UU(EU, cU))), UU.compilerExtensions.forEach((UU => UU(EU, cU))), EU.__beforeBegin = null, [JU, yU, oU].forEach((UU => UU(EU, cU))), EU.isCompiled = !0;
-          let HU = null;
-          return "object" === typeof EU.keywords && EU.keywords.$pattern && (EU.keywords = Object.assign({}, EU.keywords), HU = EU.keywords.$pattern, delete EU.keywords.$pattern), HU = HU || /\w+/, EU.keywords && (EU.keywords = wU(EU.keywords, UU.case_insensitive)), dU.keywordPatternRe = pU(HU, !0), cU && (EU.nA || (EU.nA = /\B|\b/), dU.beginRe = pU(dU.nA), EU.end || EU.endsWithParent || (EU.end = /\B|\b/), EU.end && (dU.endRe = pU(dU.end)), dU.terminatorEnd = vU(dU.end) || "", EU.endsWithParent && cU.terminatorEnd && (dU.terminatorEnd += (EU.end ? "|" : "") + cU.terminatorEnd)), EU.illegal && (dU.illegalRe = pU(EU.illegal)), EU.contains || (EU.contains = []), EU.contains = [].concat(...EU.contains.map((function(UU) {
-            return np("self" === UU ? EU : UU)
-          }))), EU.contains.forEach((function(UU) {
-            aU(UU, dU)
-          })), EU.starts && aU(EU.starts, cU), dU.matcher = XU(dU), dU
-        }(UU)
+      if (CC.compilerExtensions || (CC.compilerExtensions = []), CC.contains && CC.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return CC.classNameAliases = wC(CC.classNameAliases || {}),
+        function zC(IC, wC) {
+          const gC = IC;
+          if (IC.isCompiled) return gC;
+          [lC, jC, vF, YC].forEach((CC => CC(IC, wC))), CC.compilerExtensions.forEach((CC => CC(IC, wC))), IC.__beforeBegin = null, [eC, sC, KC].forEach((CC => CC(IC, wC))), IC.isCompiled = !0;
+          let yC = null;
+          return "object" === typeof IC.keywords && IC.keywords.$pattern && (IC.keywords = Object.assign({}, IC.keywords), yC = IC.keywords.$pattern, delete IC.keywords.$pattern), yC = yC || /\w+/, IC.keywords && (IC.keywords = AC(IC.keywords, CC.case_insensitive)), gC.keywordPatternRe = FC(yC, !0), wC && (IC.Gn || (IC.Gn = /\B|\b/), gC.beginRe = FC(gC.Gn), IC.end || IC.endsWithParent || (IC.end = /\B|\b/), IC.end && (gC.endRe = FC(gC.end)), gC.terminatorEnd = pC(gC.end) || "", IC.endsWithParent && wC.terminatorEnd && (gC.terminatorEnd += (IC.end ? "|" : "") + wC.terminatorEnd)), IC.illegal && (gC.illegalRe = FC(IC.illegal)), IC.contains || (IC.contains = []), IC.contains = [].concat(...IC.contains.map((function(CC) {
+            return MF("self" === CC ? IC : CC)
+          }))), IC.contains.forEach((function(CC) {
+            zC(CC, gC)
+          })), IC.starts && zC(IC.starts, wC), gC.matcher = cC(gC), gC
+        }(CC)
     }
 
-    function Ap(UU) {
-      return !!UU && (UU.endsWithParent || Ap(UU.starts))
+    function nF(CC) {
+      return !!CC && (CC.endsWithParent || nF(CC.starts))
     }
 
-    function np(UU) {
-      return UU.variants && !UU.cachedVariants && (UU.cachedVariants = UU.variants.map((function(pU) {
-        return cU(UU, {
+    function MF(CC) {
+      return CC.variants && !CC.cachedVariants && (CC.cachedVariants = CC.variants.map((function(FC) {
+        return wC(CC, {
           variants: null
-        }, pU)
-      }))), UU.cachedVariants ? UU.cachedVariants : Ap(UU) ? cU(UU, {
-        starts: UU.starts ? cU(UU.starts) : null
-      }) : Object.isFrozen(UU) ? cU(UU) : UU
+        }, FC)
+      }))), CC.cachedVariants ? CC.cachedVariants : nF(CC) ? wC(CC, {
+        starts: CC.starts ? wC(CC.starts) : null
+      }) : Object.isFrozen(CC) ? wC(CC) : CC
     }
-    class Mp extends Error {
-      constructor(UU, pU) {
-        super(UU), this.name = "HTMLInjectionError", this.html = pU
+    class NF extends Error {
+      constructor(CC, FC) {
+        super(CC), this.name = "HTMLInjectionError", this.html = FC
       }
     }
-    const Kp = EU,
-      Vp = cU,
-      bp = Symbol("nomatch"),
-      Cp = function(UU) {
-        const EU = Object.create(null),
-          cU = Object.create(null),
-          XU = [];
-        let dU = !0;
-        const HU = "Could not find the language '{}', did you forget to load/include a language module?",
-          sU = {
+    const iF = IC,
+      tF = wC,
+      JF = Symbol("nomatch"),
+      fF = function(CC) {
+        const IC = Object.create(null),
+          wC = Object.create(null),
+          cC = [];
+        let gC = !0;
+        const yC = "Could not find the language '{}', did you forget to load/include a language module?",
+          kC = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let hU = {
+        let GC = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -589,584 +589,584 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: DU
+          __emitter: vC
         };
 
-        function vU(UU) {
-          return hU.noHighlightRe.test(UU)
+        function pC(CC) {
+          return GC.noHighlightRe.test(CC)
         }
 
-        function VU(UU) {
-          let pU = UU.className + " ";
-          pU += UU.parentNode ? UU.parentNode.className : "";
-          const aU = hU.languageDetectRe.exec(pU);
-          if (aU) {
-            const pU = PU(aU[1]);
-            return pU || (Ep(HU.replace("{}", aU[1])), Ep("Falling back to no-highlight mode for this block.", UU)), pU ? aU[1] : "no-highlight"
+        function tC(CC) {
+          let FC = CC.className + " ";
+          FC += CC.parentNode ? CC.parentNode.className : "";
+          const zC = GC.languageDetectRe.exec(FC);
+          if (zC) {
+            const FC = OC(zC[1]);
+            return FC || (IF(yC.replace("{}", zC[1])), IF("Falling back to no-highlight mode for this block.", CC)), FC ? zC[1] : "no-highlight"
           }
-          return pU.split(/\s+/).find((UU => vU(UU) || PU(UU)))
+          return FC.split(/\s+/).find((CC => pC(CC) || OC(CC)))
         }
 
-        function CU(UU, pU, aU) {
-          let EU = "",
-            cU = "";
-          "object" === typeof pU ? (EU = UU, aU = pU.ignoreIllegals, cU = pU.language) : (cp("10.7.0", "highlight(lang, code, ...args) has been deprecated."), cp("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), cU = UU, EU = pU), void 0 === aU && (aU = !0);
-          const XU = {
-            code: EU,
-            language: cU
+        function fC(CC, FC, zC) {
+          let IC = "",
+            wC = "";
+          "object" === typeof FC ? (IC = CC, zC = FC.ignoreIllegals, wC = FC.language) : (wF("10.7.0", "highlight(lang, code, ...args) has been deprecated."), wF("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), wC = CC, IC = FC), void 0 === zC && (zC = !0);
+          const cC = {
+            code: IC,
+            language: wC
           };
-          zU("before:highlight", XU);
-          const dU = XU.result ? XU.result : TU(XU.language, XU.code, aU);
-          return dU.code = XU.code, zU("after:highlight", dU), dU
+          EC("before:highlight", cC);
+          const gC = cC.result ? cC.result : SC(cC.language, cC.code, zC);
+          return gC.code = cC.code, EC("after:highlight", gC), gC
         }
 
-        function TU(UU, pU, cU, XU) {
-          const sU = Object.create(null);
+        function SC(CC, FC, wC, cC) {
+          const kC = Object.create(null);
 
-          function DU() {
-            if (!ZU.keywords) return void zU.addText(BU);
-            let UU = 0;
-            ZU.keywordPatternRe.lastIndex = 0;
-            let pU = ZU.keywordPatternRe.exec(BU),
-              aU = "";
-            for (; pU;) {
-              aU += BU.substring(UU, pU.index);
-              const cU = RU.case_insensitive ? pU[0].toLowerCase() : pU[0],
-                XU = (EU = cU, ZU.keywords[EU]);
-              if (XU) {
-                const [UU, EU] = XU;
-                if (zU.addText(aU), aU = "", sU[cU] = (sU[cU] || 0) + 1, sU[cU] <= 7 && (uU += EU), UU.startsWith("_")) aU += pU[0];
+          function vC() {
+            if (!xC.keywords) return void EC.addText(QC);
+            let CC = 0;
+            xC.keywordPatternRe.lastIndex = 0;
+            let FC = xC.keywordPatternRe.exec(QC),
+              zC = "";
+            for (; FC;) {
+              zC += QC.substring(CC, FC.index);
+              const wC = HC.case_insensitive ? FC[0].toLowerCase() : FC[0],
+                cC = (IC = wC, xC.keywords[IC]);
+              if (cC) {
+                const [CC, IC] = cC;
+                if (EC.addText(zC), zC = "", kC[wC] = (kC[wC] || 0) + 1, kC[wC] <= 7 && (DC += IC), CC.startsWith("_")) zC += FC[0];
                 else {
-                  const aU = RU.classNameAliases[UU] || UU;
-                  nU(pU[0], aU)
+                  const zC = HC.classNameAliases[CC] || CC;
+                  MC(FC[0], zC)
                 }
-              } else aU += pU[0];
-              UU = ZU.keywordPatternRe.lastIndex, pU = ZU.keywordPatternRe.exec(BU)
+              } else zC += FC[0];
+              CC = xC.keywordPatternRe.lastIndex, FC = xC.keywordPatternRe.exec(QC)
             }
-            var EU;
-            aU += BU.substring(UU), zU.addText(aU)
+            var IC;
+            zC += QC.substring(CC), EC.addText(zC)
           }
 
-          function vU() {
-            if ("" === BU) return;
-            let UU = null;
-            if ("string" === typeof ZU.subLanguage) {
-              if (!EU[ZU.subLanguage]) return void zU.addText(BU);
-              UU = TU(ZU.subLanguage, BU, !0, xU[ZU.subLanguage]), xU[ZU.subLanguage] = UU._top
-            } else UU = WU(BU, ZU.subLanguage.length ? ZU.subLanguage : null);
-            ZU.relevance > 0 && (uU += UU.relevance), zU.__addSublanguage(UU._emitter, UU.language)
+          function pC() {
+            if ("" === QC) return;
+            let CC = null;
+            if ("string" === typeof xC.subLanguage) {
+              if (!IC[xC.subLanguage]) return void EC.addText(QC);
+              CC = SC(xC.subLanguage, QC, !0, ZC[xC.subLanguage]), ZC[xC.subLanguage] = CC._top
+            } else CC = WC(QC, xC.subLanguage.length ? xC.subLanguage : null);
+            xC.relevance > 0 && (DC += CC.relevance), EC.__addSublanguage(CC._emitter, CC.language)
           }
 
-          function AU() {
-            null != ZU.subLanguage ? vU() : DU(), BU = ""
+          function nC() {
+            null != xC.subLanguage ? pC() : vC(), QC = ""
           }
 
-          function nU(UU, pU) {
-            "" !== UU && (zU.startScope(pU), zU.addText(UU), zU.endScope())
+          function MC(CC, FC) {
+            "" !== CC && (EC.startScope(FC), EC.addText(CC), EC.endScope())
           }
 
-          function MU(UU, pU) {
-            let aU = 1;
-            const EU = pU.length - 1;
-            for (; aU <= EU;) {
-              if (!UU._emit[aU]) {
-                aU++;
+          function NC(CC, FC) {
+            let zC = 1;
+            const IC = FC.length - 1;
+            for (; zC <= IC;) {
+              if (!CC._emit[zC]) {
+                zC++;
                 continue
               }
-              const EU = RU.classNameAliases[UU[aU]] || UU[aU],
-                cU = pU[aU];
-              EU ? nU(cU, EU) : (BU = cU, DU(), BU = ""), aU++
+              const IC = HC.classNameAliases[CC[zC]] || CC[zC],
+                wC = FC[zC];
+              IC ? MC(wC, IC) : (QC = wC, vC(), QC = ""), zC++
             }
           }
 
-          function KU(UU, pU) {
-            return UU.scope && "string" === typeof UU.scope && zU.openNode(RU.classNameAliases[UU.scope] || UU.scope), UU.beginScope && (UU.beginScope._wrap ? (nU(BU, RU.classNameAliases[UU.beginScope._wrap] || UU.beginScope._wrap), BU = "") : UU.beginScope._multi && (MU(UU.beginScope, pU), BU = "")), ZU = Object.create(UU, {
+          function iC(CC, FC) {
+            return CC.scope && "string" === typeof CC.scope && EC.openNode(HC.classNameAliases[CC.scope] || CC.scope), CC.beginScope && (CC.beginScope._wrap ? (MC(QC, HC.classNameAliases[CC.beginScope._wrap] || CC.beginScope._wrap), QC = "") : CC.beginScope._multi && (NC(CC.beginScope, FC), QC = "")), xC = Object.create(CC, {
               parent: {
-                value: ZU
+                value: xC
               }
-            }), ZU
+            }), xC
           }
 
-          function VU(UU, pU, EU) {
-            let cU = rU(UU.endRe, EU);
-            if (cU) {
-              if (UU["on:end"]) {
-                const EU = new aU(UU);
-                UU["on:end"](pU, EU), EU.isMatchIgnored && (cU = !1)
+          function tC(CC, FC, IC) {
+            let wC = UC(CC.endRe, IC);
+            if (wC) {
+              if (CC["on:end"]) {
+                const IC = new zC(CC);
+                CC["on:end"](FC, IC), IC.isMatchIgnored && (wC = !1)
               }
-              if (cU) {
-                for (; UU.endsParent && UU.parent;) UU = UU.parent;
-                return UU
+              if (wC) {
+                for (; CC.endsParent && CC.parent;) CC = CC.parent;
+                return CC
               }
             }
-            if (UU.endsWithParent) return VU(UU.parent, pU, EU)
+            if (CC.endsWithParent) return tC(CC.parent, FC, IC)
           }
 
-          function bU(UU) {
-            return 0 === ZU.matcher.regexIndex ? (BU += UU[0], 1) : (LU = !0, 0)
+          function JC(CC) {
+            return 0 === xC.matcher.regexIndex ? (QC += CC[0], 1) : (dC = !0, 0)
           }
 
-          function CU(UU) {
-            const pU = UU[0],
-              EU = UU.rule,
-              cU = new aU(EU),
-              XU = [EU.__beforeBegin, EU["on:begin"]];
-            for (const aU of XU)
-              if (aU && (aU(UU, cU), cU.isMatchIgnored)) return bU(pU);
-            return EU.skip ? BU += pU : (EU.excludeBegin && (BU += pU), AU(), EU.returnBegin || EU.excludeBegin || (BU = pU)), KU(EU, UU), EU.returnBegin ? 0 : pU.length
+          function fC(CC) {
+            const FC = CC[0],
+              IC = CC.rule,
+              wC = new zC(IC),
+              cC = [IC.__beforeBegin, IC["on:begin"]];
+            for (const zC of cC)
+              if (zC && (zC(CC, wC), wC.isMatchIgnored)) return JC(FC);
+            return IC.skip ? QC += FC : (IC.excludeBegin && (QC += FC), nC(), IC.returnBegin || IC.excludeBegin || (QC = FC)), iC(IC, CC), IC.returnBegin ? 0 : FC.length
           }
 
-          function fU(UU) {
-            const aU = UU[0],
-              EU = pU.substring(UU.index),
-              cU = VU(ZU, UU, EU);
-            if (!cU) return bp;
-            const XU = ZU;
-            ZU.endScope && ZU.endScope._wrap ? (AU(), nU(aU, ZU.endScope._wrap)) : ZU.endScope && ZU.endScope._multi ? (AU(), MU(ZU.endScope, UU)) : XU.skip ? BU += aU : (XU.returnEnd || XU.excludeEnd || (BU += aU), AU(), XU.excludeEnd && (BU = aU));
+          function PC(CC) {
+            const zC = CC[0],
+              IC = FC.substring(CC.index),
+              wC = tC(xC, CC, IC);
+            if (!wC) return JF;
+            const cC = xC;
+            xC.endScope && xC.endScope._wrap ? (nC(), MC(zC, xC.endScope._wrap)) : xC.endScope && xC.endScope._multi ? (nC(), NC(xC.endScope, CC)) : cC.skip ? QC += zC : (cC.returnEnd || cC.excludeEnd || (QC += zC), nC(), cC.excludeEnd && (QC = zC));
             do {
-              ZU.scope && zU.closeNode(), ZU.skip || ZU.subLanguage || (uU += ZU.relevance), ZU = ZU.parent
-            } while (ZU !== cU.parent);
-            return cU.starts && KU(cU.starts, UU), XU.returnEnd ? 0 : aU.length
+              xC.scope && EC.closeNode(), xC.skip || xC.subLanguage || (DC += xC.relevance), xC = xC.parent
+            } while (xC !== wC.parent);
+            return wC.starts && iC(wC.starts, CC), cC.returnEnd ? 0 : zC.length
           }
-          let qU = {};
+          let VC = {};
 
-          function lU(aU, EU) {
-            const XU = EU && EU[0];
-            if (BU += aU, null == XU) return AU(), 0;
-            if ("nA" === qU.type && "end" === EU.type && qU.index === EU.index && "" === XU) {
-              if (BU += pU.slice(EU.index, EU.index + 1), !dU) {
-                const pU = new Error(`0 width match regex (${UU})`);
-                throw pU.languageName = UU, pU.badRule = qU.rule, pU
+          function aC(zC, IC) {
+            const cC = IC && IC[0];
+            if (QC += zC, null == cC) return nC(), 0;
+            if ("Gn" === VC.type && "end" === IC.type && VC.index === IC.index && "" === cC) {
+              if (QC += FC.slice(IC.index, IC.index + 1), !gC) {
+                const FC = new Error(`0 width match regex (${CC})`);
+                throw FC.languageName = CC, FC.badRule = VC.rule, FC
               }
               return 1
             }
-            if (qU = EU, "nA" === EU.type) return CU(EU);
-            if ("illegal" === EU.type && !cU) {
-              const UU = new Error('Illegal lexeme "' + XU + '" for mode "' + (ZU.scope || "<unnamed>") + '"');
-              throw UU.mode = ZU, UU
+            if (VC = IC, "Gn" === IC.type) return fC(IC);
+            if ("illegal" === IC.type && !wC) {
+              const CC = new Error('Illegal lexeme "' + cC + '" for mode "' + (xC.scope || "<unnamed>") + '"');
+              throw CC.mode = xC, CC
             }
-            if ("end" === EU.type) {
-              const UU = fU(EU);
-              if (UU !== bp) return UU
+            if ("end" === IC.type) {
+              const CC = PC(IC);
+              if (CC !== JF) return CC
             }
-            if ("illegal" === EU.type && "" === XU) return BU += "\n", 1;
-            if (NU > 1e5 && NU > 3 * EU.index) {
+            if ("illegal" === IC.type && "" === cC) return QC += "\n", 1;
+            if (qC > 1e5 && qC > 3 * IC.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return BU += XU, XU.length
+            return QC += cC, cC.length
           }
-          const RU = PU(UU);
-          if (!RU) throw ap(HU.replace("{}", UU)), new Error('Unknown language: "' + UU + '"');
-          const FU = vp(RU);
-          let IU = "",
-            ZU = XU || FU;
-          const xU = {},
-            zU = new hU.__emitter(hU);
+          const HC = OC(CC);
+          if (!HC) throw zF(yC.replace("{}", CC)), new Error('Unknown language: "' + CC + '"');
+          const RC = pF(HC);
+          let bC = "",
+            xC = cC || RC;
+          const ZC = {},
+            EC = new GC.__emitter(GC);
           ! function() {
-            const UU = [];
-            for (let pU = ZU; pU !== RU; pU = pU.parent) pU.scope && UU.unshift(pU.scope);
-            UU.forEach((UU => zU.openNode(UU)))
+            const CC = [];
+            for (let FC = xC; FC !== HC; FC = FC.parent) FC.scope && CC.unshift(FC.scope);
+            CC.forEach((CC => EC.openNode(CC)))
           }();
-          let BU = "",
-            uU = 0,
-            YU = 0,
-            NU = 0,
-            LU = !1;
+          let QC = "",
+            DC = 0,
+            uC = 0,
+            qC = 0,
+            dC = !1;
           try {
-            if (RU.__emitTokens) RU.__emitTokens(pU, zU);
+            if (HC.__emitTokens) HC.__emitTokens(FC, EC);
             else {
-              for (ZU.matcher.considerAll();;) {
-                NU++, LU ? LU = !1 : ZU.matcher.considerAll(), ZU.matcher.lastIndex = YU;
-                const UU = ZU.matcher.exec(pU);
-                if (!UU) break;
-                const aU = lU(pU.substring(YU, UU.index), UU);
-                YU = UU.index + aU
+              for (xC.matcher.considerAll();;) {
+                qC++, dC ? dC = !1 : xC.matcher.considerAll(), xC.matcher.lastIndex = uC;
+                const CC = xC.matcher.exec(FC);
+                if (!CC) break;
+                const zC = aC(FC.substring(uC, CC.index), CC);
+                uC = CC.index + zC
               }
-              lU(pU.substring(YU))
+              aC(FC.substring(uC))
             }
-            return zU.finalize(), IU = zU.toHTML(), {
-              language: UU,
-              value: IU,
-              relevance: uU,
+            return EC.finalize(), bC = EC.toHTML(), {
+              language: CC,
+              value: bC,
+              relevance: DC,
               illegal: !1,
-              _emitter: zU,
-              _top: ZU
+              _emitter: EC,
+              _top: xC
             }
-          } catch (GU) {
-            if (GU.message && GU.message.includes("Illegal")) return {
-              language: UU,
-              value: Kp(pU),
+          } catch (hC) {
+            if (hC.message && hC.message.includes("Illegal")) return {
+              language: CC,
+              value: iF(FC),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: GU.message,
-                index: YU,
-                context: pU.slice(YU - 100, YU + 100),
-                mode: GU.mode,
-                resultSoFar: IU
+                message: hC.message,
+                index: uC,
+                context: FC.slice(uC - 100, uC + 100),
+                mode: hC.mode,
+                resultSoFar: bC
               },
-              _emitter: zU
+              _emitter: EC
             };
-            if (dU) return {
-              language: UU,
-              value: Kp(pU),
+            if (gC) return {
+              language: CC,
+              value: iF(FC),
               illegal: !1,
               relevance: 0,
-              errorRaised: GU,
-              _emitter: zU,
-              _top: ZU
+              errorRaised: hC,
+              _emitter: EC,
+              _top: xC
             };
-            throw GU
+            throw hC
           }
         }
 
-        function fU(UU) {
-          const pU = {
-            value: Kp(UU),
+        function PC(CC) {
+          const FC = {
+            value: iF(CC),
             illegal: !1,
             relevance: 0,
-            _top: sU,
-            _emitter: new hU.__emitter(hU)
+            _top: kC,
+            _emitter: new GC.__emitter(GC)
           };
-          return pU._emitter.addText(UU), pU
+          return FC._emitter.addText(CC), FC
         }
 
-        function WU(UU, pU) {
-          pU = pU || hU.languages || Object.keys(EU);
-          const aU = fU(UU),
-            cU = pU.filter(PU).filter(ZU).map((pU => TU(pU, UU, !1)));
-          cU.unshift(aU);
-          const XU = cU.sort(((UU, pU) => {
-              if (UU.relevance !== pU.relevance) return pU.relevance - UU.relevance;
-              if (UU.language && pU.language) {
-                if (PU(UU.language).supersetOf === pU.language) return 1;
-                if (PU(pU.language).supersetOf === UU.language) return -1
+        function WC(CC, FC) {
+          FC = FC || GC.languages || Object.keys(IC);
+          const zC = PC(CC),
+            wC = FC.filter(OC).filter(xC).map((FC => SC(FC, CC, !1)));
+          wC.unshift(zC);
+          const cC = wC.sort(((CC, FC) => {
+              if (CC.relevance !== FC.relevance) return FC.relevance - CC.relevance;
+              if (CC.language && FC.language) {
+                if (OC(CC.language).supersetOf === FC.language) return 1;
+                if (OC(FC.language).supersetOf === CC.language) return -1
               }
               return 0
             })),
-            [dU, HU] = XU,
-            sU = dU;
-          return sU.secondBest = HU, sU
+            [gC, yC] = cC,
+            kC = gC;
+          return kC.secondBest = yC, kC
         }
 
-        function qU(UU, pU, aU) {
-          const EU = pU && cU[pU] || aU;
-          UU.classList.add("hljs"), UU.classList.add(`language-${EU}`)
+        function VC(CC, FC, zC) {
+          const IC = FC && wC[FC] || zC;
+          CC.classList.add("hljs"), CC.classList.add(`language-${IC}`)
         }
 
-        function lU(UU) {
-          let pU = null;
-          const aU = VU(UU);
-          if (vU(aU)) return;
-          if (zU("before:highlightElement", {
-              el: UU,
-              language: aU
-            }), UU.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", UU);
-          if (UU.children.length > 0 && (hU.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(UU)), hU.throwUnescapedHTML)) {
-            throw new Mp("One of your code blocks includes unescaped HTML.", UU.innerHTML)
+        function aC(CC) {
+          let FC = null;
+          const zC = tC(CC);
+          if (pC(zC)) return;
+          if (EC("before:highlightElement", {
+              el: CC,
+              language: zC
+            }), CC.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", CC);
+          if (CC.children.length > 0 && (GC.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(CC)), GC.throwUnescapedHTML)) {
+            throw new NF("One of your code blocks includes unescaped HTML.", CC.innerHTML)
           }
-          pU = UU;
-          const EU = pU.textContent,
-            cU = aU ? CU(EU, {
-              language: aU,
+          FC = CC;
+          const IC = FC.textContent,
+            wC = zC ? fC(IC, {
+              language: zC,
               ignoreIllegals: !0
-            }) : WU(EU);
-          UU.innerHTML = cU.value, UU.dataset.highlighted = "yes", qU(UU, aU, cU.language), UU.result = {
-            language: cU.language,
-            re: cU.relevance,
-            relevance: cU.relevance
-          }, cU.secondBest && (UU.secondBest = {
-            language: cU.secondBest.language,
-            relevance: cU.secondBest.relevance
-          }), zU("after:highlightElement", {
-            el: UU,
-            result: cU,
-            text: EU
+            }) : WC(IC);
+          CC.innerHTML = wC.value, CC.dataset.highlighted = "yes", VC(CC, zC, wC.language), CC.result = {
+            language: wC.language,
+            re: wC.relevance,
+            relevance: wC.relevance
+          }, wC.secondBest && (CC.secondBest = {
+            language: wC.secondBest.language,
+            relevance: wC.secondBest.relevance
+          }), EC("after:highlightElement", {
+            el: CC,
+            result: wC,
+            text: IC
           })
         }
-        let RU = !1;
+        let HC = !1;
 
-        function FU() {
-          if ("loading" === document.readyState) return RU || window.addEventListener("DOMContentLoaded", (function() {
-            FU()
-          }), !1), void(RU = !0);
-          document.querySelectorAll(hU.cssSelector).forEach(lU)
+        function RC() {
+          if ("loading" === document.readyState) return HC || window.addEventListener("DOMContentLoaded", (function() {
+            RC()
+          }), !1), void(HC = !0);
+          document.querySelectorAll(GC.cssSelector).forEach(aC)
         }
 
-        function PU(UU) {
-          return UU = (UU || "").toLowerCase(), EU[UU] || EU[cU[UU]]
+        function OC(CC) {
+          return CC = (CC || "").toLowerCase(), IC[CC] || IC[wC[CC]]
         }
 
-        function IU(UU, pU) {
+        function bC(CC, FC) {
           let {
-            languageName: aU
-          } = pU;
-          "string" === typeof UU && (UU = [UU]), UU.forEach((UU => {
-            cU[UU.toLowerCase()] = aU
+            languageName: zC
+          } = FC;
+          "string" === typeof CC && (CC = [CC]), CC.forEach((CC => {
+            wC[CC.toLowerCase()] = zC
           }))
         }
 
-        function ZU(UU) {
-          const pU = PU(UU);
-          return pU && !pU.disableAutodetect
+        function xC(CC) {
+          const FC = OC(CC);
+          return FC && !FC.disableAutodetect
         }
 
-        function xU(UU) {
-          UU["before:highlightBlock"] && !UU["before:highlightElement"] && (UU["before:highlightElement"] = pU => {
-            UU["before:highlightBlock"](Object.assign({
-              block: pU.el
-            }, pU))
-          }), UU["after:highlightBlock"] && !UU["after:highlightElement"] && (UU["after:highlightElement"] = pU => {
-            UU["after:highlightBlock"](Object.assign({
-              block: pU.el
-            }, pU))
+        function ZC(CC) {
+          CC["before:highlightBlock"] && !CC["before:highlightElement"] && (CC["before:highlightElement"] = FC => {
+            CC["before:highlightBlock"](Object.assign({
+              block: FC.el
+            }, FC))
+          }), CC["after:highlightBlock"] && !CC["after:highlightElement"] && (CC["after:highlightElement"] = FC => {
+            CC["after:highlightBlock"](Object.assign({
+              block: FC.el
+            }, FC))
           })
         }
 
-        function zU(UU, pU) {
-          const aU = UU;
-          XU.forEach((function(UU) {
-            UU[aU] && UU[aU](pU)
+        function EC(CC, FC) {
+          const zC = CC;
+          cC.forEach((function(CC) {
+            CC[zC] && CC[zC](FC)
           }))
         }
-        Object.assign(UU, {
-          highlight: CU,
-          highlightAuto: WU,
-          highlightAll: FU,
-          highlightElement: lU,
-          highlightBlock: function(UU) {
-            return cp("10.7.0", "highlightBlock will be removed entirely in v12.0"), cp("10.7.0", "Please use highlightElement now."), lU(UU)
+        Object.assign(CC, {
+          highlight: fC,
+          highlightAuto: WC,
+          highlightAll: RC,
+          highlightElement: aC,
+          highlightBlock: function(CC) {
+            return wF("10.7.0", "highlightBlock will be removed entirely in v12.0"), wF("10.7.0", "Please use highlightElement now."), aC(CC)
           },
-          configure: function(UU) {
-            hU = Vp(hU, UU)
+          configure: function(CC) {
+            GC = tF(GC, CC)
           },
           initHighlighting: () => {
-            FU(), cp("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            RC(), wF("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            FU(), cp("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            RC(), wF("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(pU, aU) {
-            let cU = null;
+          registerLanguage: function(FC, zC) {
+            let wC = null;
             try {
-              cU = aU(UU)
-            } catch (XU) {
-              if (ap("Language definition for '{}' could not be registered.".replace("{}", pU)), !dU) throw XU;
-              ap(XU), cU = sU
+              wC = zC(CC)
+            } catch (cC) {
+              if (zF("Language definition for '{}' could not be registered.".replace("{}", FC)), !gC) throw cC;
+              zF(cC), wC = kC
             }
-            cU.name || (cU.name = pU), EU[pU] = cU, cU.rawDefinition = aU.bind(null, UU), cU.aliases && IU(cU.aliases, {
-              languageName: pU
+            wC.name || (wC.name = FC), IC[FC] = wC, wC.rawDefinition = zC.bind(null, CC), wC.aliases && bC(wC.aliases, {
+              languageName: FC
             })
           },
-          unregisterLanguage: function(UU) {
-            delete EU[UU];
-            for (const pU of Object.keys(cU)) cU[pU] === UU && delete cU[pU]
+          unregisterLanguage: function(CC) {
+            delete IC[CC];
+            for (const FC of Object.keys(wC)) wC[FC] === CC && delete wC[FC]
           },
           listLanguages: function() {
-            return Object.keys(EU)
+            return Object.keys(IC)
           },
-          getLanguage: PU,
-          registerAliases: IU,
-          autoDetection: ZU,
-          inherit: Vp,
-          addPlugin: function(UU) {
-            xU(UU), XU.push(UU)
+          getLanguage: OC,
+          registerAliases: bC,
+          autoDetection: xC,
+          inherit: tF,
+          addPlugin: function(CC) {
+            ZC(CC), cC.push(CC)
           },
-          removePlugin: function(UU) {
-            const pU = XU.indexOf(UU); - 1 !== pU && XU.splice(pU, 1)
+          removePlugin: function(CC) {
+            const FC = cC.indexOf(CC); - 1 !== FC && cC.splice(FC, 1)
           }
-        }), UU.debugMode = function() {
-          dU = !1
-        }, UU.safeMode = function() {
-          dU = !0
-        }, UU.versionString = "11.11.1", UU.regex = {
-          concat: KU,
-          lookahead: AU,
-          either: bU,
-          optional: MU,
-          anyNumberOfTimes: nU
+        }), CC.debugMode = function() {
+          gC = !1
+        }, CC.safeMode = function() {
+          gC = !0
+        }, CC.versionString = "11.11.1", CC.regex = {
+          concat: iC,
+          lookahead: nC,
+          either: JC,
+          optional: NC,
+          anyNumberOfTimes: MC
         };
-        for (const aU in eU) "object" === typeof eU[aU] && pU(eU[aU]);
-        return Object.assign(UU, eU), UU
+        for (const zC in mC) "object" === typeof mC[zC] && FC(mC[zC]);
+        return Object.assign(CC, mC), CC
       },
-      rp = Cp({});
-    rp.newInstance = () => Cp({}), UU.exports = rp, rp.HighlightJS = rp, rp.default = rp
+      UF = fF({});
+    UF.newInstance = () => fF({}), CC.exports = UF, UF.HighlightJS = UF, UF.default = UF
   },
-  8601: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => EU
+  8617: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => IC
     });
-    const EU = aU(8608)
+    const IC = zC(8626)
   },
-  8612: (UU, pU, aU) => {
-    aU.d(pU, {
-      b: () => vU
+  8629: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => pC
     });
-    const EU = "[A-Za-z$_][0-9A-Za-z$_]*",
-      cU = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      XU = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      dU = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      HU = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      sU = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      hU = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      DU = [].concat(sU, dU, HU);
+    const IC = "[A-Za-z$_][0-9A-Za-z$_]*",
+      wC = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      cC = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      gC = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      yC = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      kC = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      GC = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      vC = [].concat(kC, gC, yC);
 
-    function vU(UU) {
-      const pU = UU.regex,
-        aU = (UU, pU) => {
+    function pC(CC) {
+      const FC = CC.regex,
+        zC = (CC, FC) => {
           let {
-            after: aU
-          } = pU;
-          const EU = "</" + UU[0].slice(1);
-          return -1 !== UU.input.indexOf(EU, aU)
+            after: zC
+          } = FC;
+          const IC = "</" + CC[0].slice(1);
+          return -1 !== CC.input.indexOf(IC, zC)
         },
-        vU = EU,
-        AU = "<>",
-        nU = "</>",
-        MU = {
-          nA: /<[A-Za-z0-9\\._:-]+/,
+        pC = IC,
+        nC = "<>",
+        MC = "</>",
+        NC = {
+          Gn: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (UU, pU) => {
-            const EU = UU[0].length + UU.index,
-              cU = UU.input[EU];
-            if ("<" === cU || "," === cU) return void pU.ignoreMatch();
-            let XU;
-            ">" === cU && (aU(UU, {
-              after: EU
-            }) || pU.ignoreMatch());
-            const dU = UU.input.substring(EU);
-            ((XU = dU.match(/^\s*=/)) || (XU = dU.match(/^\s+extends\s+/)) && 0 === XU.index) && pU.ignoreMatch()
+          isTrulyOpeningTag: (CC, FC) => {
+            const IC = CC[0].length + CC.index,
+              wC = CC.input[IC];
+            if ("<" === wC || "," === wC) return void FC.ignoreMatch();
+            let cC;
+            ">" === wC && (zC(CC, {
+              after: IC
+            }) || FC.ignoreMatch());
+            const gC = CC.input.substring(IC);
+            ((cC = gC.match(/^\s*=/)) || (cC = gC.match(/^\s+extends\s+/)) && 0 === cC.index) && FC.ignoreMatch()
           }
         },
-        KU = {
-          $pattern: EU,
-          keyword: cU,
-          literal: XU,
-          built_in: DU,
-          "variable.language": hU
+        iC = {
+          $pattern: IC,
+          keyword: wC,
+          literal: cC,
+          built_in: vC,
+          "variable.language": GC
         },
-        VU = "[0-9](_?[0-9])*",
-        bU = `\\.(${VU})`,
-        CU = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rU = {
+        tC = "[0-9](_?[0-9])*",
+        JC = `\\.(${tC})`,
+        fC = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        UC = {
           className: "number",
           variants: [{
-            nA: `(\\b(${CU})((${bU})|\\.)?|(${bU}))[eE][+-]?(${VU})\\b`
+            Gn: `(\\b(${fC})((${JC})|\\.)?|(${JC}))[eE][+-]?(${tC})\\b`
           }, {
-            nA: `\\b(${CU})\\b((${bU})\\b|\\.)?|(${bU})\\b`
+            Gn: `\\b(${fC})\\b((${JC})\\b|\\.)?|(${JC})\\b`
           }, {
-            nA: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Gn: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            nA: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Gn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            nA: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Gn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            nA: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Gn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            nA: "\\b0[0-7]+n?\\b"
+            Gn: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        TU = {
+        SC = {
           className: "subst",
-          nA: "\\$\\{",
+          Gn: "\\$\\{",
           end: "\\}",
-          keywords: KU,
+          keywords: iC,
           contains: []
         },
-        fU = {
-          nA: ".?html`",
+        PC = {
+          Gn: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "xml"
           }
         },
-        WU = {
-          nA: ".?css`",
+        WC = {
+          Gn: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "css"
           }
         },
-        qU = {
-          nA: ".?gql`",
+        VC = {
+          Gn: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "graphql"
           }
         },
-        lU = {
+        aC = {
           className: "string",
-          nA: "`",
+          Gn: "`",
           end: "`",
-          contains: [UU.BACKSLASH_ESCAPE, TU]
+          contains: [CC.BACKSLASH_ESCAPE, SC]
         },
-        RU = {
+        HC = {
           className: "comment",
-          variants: [UU.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [CC.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              nA: "(?=@[A-Za-z]+)",
+              Gn: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                nA: "@[A-Za-z]+"
+                Gn: "@[A-Za-z]+"
               }, {
                 className: "type",
-                nA: "\\{",
+                Gn: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                nA: vU + "(?=\\s*(-)|$)",
+                Gn: pC + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                nA: /(?=[^\n])\s/,
+                Gn: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), UU.C_BLOCK_COMMENT_MODE, UU.C_LINE_COMMENT_MODE]
+          }), CC.C_BLOCK_COMMENT_MODE, CC.C_LINE_COMMENT_MODE]
         },
-        FU = [UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, fU, WU, qU, lU, {
+        RC = [CC.APOS_STRING_MODE, CC.QUOTE_STRING_MODE, PC, WC, VC, aC, {
           match: /\$\d+/
-        }, rU];
-      TU.contains = FU.concat({
-        nA: /\{/,
+        }, UC];
+      SC.contains = RC.concat({
+        Gn: /\{/,
         end: /\}/,
-        keywords: KU,
-        contains: ["self"].concat(FU)
+        keywords: iC,
+        contains: ["self"].concat(RC)
       });
-      const PU = [].concat(RU, TU.contains),
-        IU = PU.concat([{
-          nA: /(\s*)\(/,
+      const OC = [].concat(HC, SC.contains),
+        bC = OC.concat([{
+          Gn: /(\s*)\(/,
           end: /\)/,
-          keywords: KU,
-          contains: ["self"].concat(PU)
+          keywords: iC,
+          contains: ["self"].concat(OC)
         }]),
-        ZU = {
+        xC = {
           className: "params",
-          nA: /(\s*)\(/,
+          Gn: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: KU,
-          contains: IU
+          keywords: iC,
+          contains: bC
         },
-        xU = {
+        ZC = {
           variants: [{
-            match: [/class/, /\s+/, vU, /\s+/, /extends/, /\s+/, pU.concat(vU, "(", pU.concat(/\./, vU), ")*")],
+            match: [/class/, /\s+/, pC, /\s+/, /extends/, /\s+/, FC.concat(pC, "(", FC.concat(/\./, pC), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1174,24 +1174,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, vU],
+            match: [/class/, /\s+/, pC],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        zU = {
+        EC = {
           relevance: 0,
-          match: pU.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: FC.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...dU, ...HU]
+            _: [...gC, ...yC]
           }
         },
-        BU = {
+        QC = {
           variants: [{
-            match: [/function/, /\s+/, vU, /(?=\s*\()/]
+            match: [/function/, /\s+/, pC, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1200,53 +1200,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [ZU],
+          contains: [xC],
           illegal: /%/
         };
-      const uU = {
-        match: pU.concat(/\b/, (YU = [...sU, "super", "import"].map((UU => `${UU}\\s*\\(`)), pU.concat("(?!", YU.join("|"), ")")), vU, pU.lookahead(/\s*\(/)),
+      const DC = {
+        match: FC.concat(/\b/, (uC = [...kC, "super", "import"].map((CC => `${CC}\\s*\\(`)), FC.concat("(?!", uC.join("|"), ")")), pC, FC.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var YU;
-      const NU = {
-          nA: pU.concat(/\./, pU.lookahead(pU.concat(vU, /(?![0-9A-Za-z$_(])/))),
-          end: vU,
+      var uC;
+      const qC = {
+          Gn: FC.concat(/\./, FC.lookahead(FC.concat(pC, /(?![0-9A-Za-z$_(])/))),
+          end: pC,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        LU = {
-          match: [/get|set/, /\s+/, vU, /(?=\()/],
+        dC = {
+          match: [/get|set/, /\s+/, pC, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            nA: /\(\)/
-          }, ZU]
+            Gn: /\(\)/
+          }, xC]
         },
-        GU = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + UU.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        SU = {
-          match: [/const|var|let/, /\s+/, vU, /\s*/, /=\s*/, /(async\s*)?/, pU.lookahead(GU)],
+        hC = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + CC.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        TC = {
+          match: [/const|var|let/, /\s+/, pC, /\s*/, /=\s*/, /(async\s*)?/, FC.lookahead(hC)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [ZU]
+          contains: [xC]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: KU,
+        keywords: iC,
         exports: {
-          PARAMS_CONTAINS: IU,
-          CLASS_REFERENCE: zU
+          PARAMS_CONTAINS: bC,
+          CLASS_REFERENCE: EC
         },
         illegal: /#(?![$_A-z])/,
-        contains: [UU.SHEBANG({
+        contains: [CC.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1254,266 +1254,266 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          nA: /^\s*['"]use (strict|asm)['"]/
-        }, UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, fU, WU, qU, lU, RU, {
+          Gn: /^\s*['"]use (strict|asm)['"]/
+        }, CC.APOS_STRING_MODE, CC.QUOTE_STRING_MODE, PC, WC, VC, aC, HC, {
           match: /\$\d+/
-        }, rU, zU, {
+        }, UC, EC, {
           scope: "attr",
-          match: vU + pU.lookahead(":"),
+          match: pC + FC.lookahead(":"),
           relevance: 0
-        }, SU, {
-          nA: "(" + UU.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, TC, {
+          Gn: "(" + CC.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [RU, UU.REGEXP_MODE, {
+          contains: [HC, CC.REGEXP_MODE, {
             className: "function",
-            nA: GU,
+            Gn: hC,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                nA: UU.UNDERSCORE_IDENT_RE,
+                Gn: CC.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                nA: /\(\s*\)/,
+                Gn: /\(\s*\)/,
                 skip: !0
               }, {
-                nA: /(\s*)\(/,
+                Gn: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: KU,
-                contains: IU
+                keywords: iC,
+                contains: bC
               }]
             }]
           }, {
-            nA: /,/,
+            Gn: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              nA: AU,
-              end: nU
+              Gn: nC,
+              end: MC
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              nA: MU.nA,
-              "on:begin": MU.isTrulyOpeningTag,
-              end: MU.end
+              Gn: NC.Gn,
+              "on:begin": NC.isTrulyOpeningTag,
+              end: NC.end
             }],
             subLanguage: "xml",
             contains: [{
-              nA: MU.nA,
-              end: MU.end,
+              Gn: NC.Gn,
+              end: NC.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, BU, {
+        }, QC, {
           beginKeywords: "while if switch catch for"
         }, {
-          nA: "\\b(?!function)" + UU.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Gn: "\\b(?!function)" + CC.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [ZU, UU.inherit(UU.TITLE_MODE, {
-            nA: vU,
+          contains: [xC, CC.inherit(CC.TITLE_MODE, {
+            Gn: pC,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NU, {
-          match: "\\$" + vU,
+        }, qC, {
+          match: "\\$" + pC,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [ZU]
-        }, uU, {
+          contains: [xC]
+        }, DC, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, xU, LU, {
+        }, ZC, dC, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  8620: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => AU
+  8632: (CC, FC, zC) => {
+    zC.d(FC, {
+      c: () => nC
     });
-    const EU = "[A-Za-z$_][0-9A-Za-z$_]*",
-      cU = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      XU = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      dU = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      HU = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      sU = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      hU = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      DU = [].concat(sU, dU, HU);
+    const IC = "[A-Za-z$_][0-9A-Za-z$_]*",
+      wC = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      cC = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      gC = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      yC = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      kC = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      GC = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      vC = [].concat(kC, gC, yC);
 
-    function vU(UU) {
-      const pU = UU.regex,
-        aU = (UU, pU) => {
+    function pC(CC) {
+      const FC = CC.regex,
+        zC = (CC, FC) => {
           let {
-            after: aU
-          } = pU;
-          const EU = "</" + UU[0].slice(1);
-          return -1 !== UU.input.indexOf(EU, aU)
+            after: zC
+          } = FC;
+          const IC = "</" + CC[0].slice(1);
+          return -1 !== CC.input.indexOf(IC, zC)
         },
-        vU = EU,
-        AU = "<>",
-        nU = "</>",
-        MU = {
-          nA: /<[A-Za-z0-9\\._:-]+/,
+        pC = IC,
+        nC = "<>",
+        MC = "</>",
+        NC = {
+          Gn: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (UU, pU) => {
-            const EU = UU[0].length + UU.index,
-              cU = UU.input[EU];
-            if ("<" === cU || "," === cU) return void pU.ignoreMatch();
-            let XU;
-            ">" === cU && (aU(UU, {
-              after: EU
-            }) || pU.ignoreMatch());
-            const dU = UU.input.substring(EU);
-            ((XU = dU.match(/^\s*=/)) || (XU = dU.match(/^\s+extends\s+/)) && 0 === XU.index) && pU.ignoreMatch()
+          isTrulyOpeningTag: (CC, FC) => {
+            const IC = CC[0].length + CC.index,
+              wC = CC.input[IC];
+            if ("<" === wC || "," === wC) return void FC.ignoreMatch();
+            let cC;
+            ">" === wC && (zC(CC, {
+              after: IC
+            }) || FC.ignoreMatch());
+            const gC = CC.input.substring(IC);
+            ((cC = gC.match(/^\s*=/)) || (cC = gC.match(/^\s+extends\s+/)) && 0 === cC.index) && FC.ignoreMatch()
           }
         },
-        KU = {
-          $pattern: EU,
-          keyword: cU,
-          literal: XU,
-          built_in: DU,
-          "variable.language": hU
+        iC = {
+          $pattern: IC,
+          keyword: wC,
+          literal: cC,
+          built_in: vC,
+          "variable.language": GC
         },
-        VU = "[0-9](_?[0-9])*",
-        bU = `\\.(${VU})`,
-        CU = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rU = {
+        tC = "[0-9](_?[0-9])*",
+        JC = `\\.(${tC})`,
+        fC = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        UC = {
           className: "number",
           variants: [{
-            nA: `(\\b(${CU})((${bU})|\\.)?|(${bU}))[eE][+-]?(${VU})\\b`
+            Gn: `(\\b(${fC})((${JC})|\\.)?|(${JC}))[eE][+-]?(${tC})\\b`
           }, {
-            nA: `\\b(${CU})\\b((${bU})\\b|\\.)?|(${bU})\\b`
+            Gn: `\\b(${fC})\\b((${JC})\\b|\\.)?|(${JC})\\b`
           }, {
-            nA: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Gn: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            nA: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Gn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            nA: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Gn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            nA: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Gn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            nA: "\\b0[0-7]+n?\\b"
+            Gn: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        TU = {
+        SC = {
           className: "subst",
-          nA: "\\$\\{",
+          Gn: "\\$\\{",
           end: "\\}",
-          keywords: KU,
+          keywords: iC,
           contains: []
         },
-        fU = {
-          nA: ".?html`",
+        PC = {
+          Gn: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "xml"
           }
         },
-        WU = {
-          nA: ".?css`",
+        WC = {
+          Gn: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "css"
           }
         },
-        qU = {
-          nA: ".?gql`",
+        VC = {
+          Gn: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [UU.BACKSLASH_ESCAPE, TU],
+            contains: [CC.BACKSLASH_ESCAPE, SC],
             subLanguage: "graphql"
           }
         },
-        lU = {
+        aC = {
           className: "string",
-          nA: "`",
+          Gn: "`",
           end: "`",
-          contains: [UU.BACKSLASH_ESCAPE, TU]
+          contains: [CC.BACKSLASH_ESCAPE, SC]
         },
-        RU = {
+        HC = {
           className: "comment",
-          variants: [UU.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [CC.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              nA: "(?=@[A-Za-z]+)",
+              Gn: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                nA: "@[A-Za-z]+"
+                Gn: "@[A-Za-z]+"
               }, {
                 className: "type",
-                nA: "\\{",
+                Gn: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                nA: vU + "(?=\\s*(-)|$)",
+                Gn: pC + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                nA: /(?=[^\n])\s/,
+                Gn: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), UU.C_BLOCK_COMMENT_MODE, UU.C_LINE_COMMENT_MODE]
+          }), CC.C_BLOCK_COMMENT_MODE, CC.C_LINE_COMMENT_MODE]
         },
-        FU = [UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, fU, WU, qU, lU, {
+        RC = [CC.APOS_STRING_MODE, CC.QUOTE_STRING_MODE, PC, WC, VC, aC, {
           match: /\$\d+/
-        }, rU];
-      TU.contains = FU.concat({
-        nA: /\{/,
+        }, UC];
+      SC.contains = RC.concat({
+        Gn: /\{/,
         end: /\}/,
-        keywords: KU,
-        contains: ["self"].concat(FU)
+        keywords: iC,
+        contains: ["self"].concat(RC)
       });
-      const PU = [].concat(RU, TU.contains),
-        IU = PU.concat([{
-          nA: /(\s*)\(/,
+      const OC = [].concat(HC, SC.contains),
+        bC = OC.concat([{
+          Gn: /(\s*)\(/,
           end: /\)/,
-          keywords: KU,
-          contains: ["self"].concat(PU)
+          keywords: iC,
+          contains: ["self"].concat(OC)
         }]),
-        ZU = {
+        xC = {
           className: "params",
-          nA: /(\s*)\(/,
+          Gn: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: KU,
-          contains: IU
+          keywords: iC,
+          contains: bC
         },
-        xU = {
+        ZC = {
           variants: [{
-            match: [/class/, /\s+/, vU, /\s+/, /extends/, /\s+/, pU.concat(vU, "(", pU.concat(/\./, vU), ")*")],
+            match: [/class/, /\s+/, pC, /\s+/, /extends/, /\s+/, FC.concat(pC, "(", FC.concat(/\./, pC), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1521,24 +1521,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, vU],
+            match: [/class/, /\s+/, pC],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        zU = {
+        EC = {
           relevance: 0,
-          match: pU.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: FC.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...dU, ...HU]
+            _: [...gC, ...yC]
           }
         },
-        BU = {
+        QC = {
           variants: [{
-            match: [/function/, /\s+/, vU, /(?=\s*\()/]
+            match: [/function/, /\s+/, pC, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1547,53 +1547,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [ZU],
+          contains: [xC],
           illegal: /%/
         };
-      const uU = {
-        match: pU.concat(/\b/, (YU = [...sU, "super", "import"].map((UU => `${UU}\\s*\\(`)), pU.concat("(?!", YU.join("|"), ")")), vU, pU.lookahead(/\s*\(/)),
+      const DC = {
+        match: FC.concat(/\b/, (uC = [...kC, "super", "import"].map((CC => `${CC}\\s*\\(`)), FC.concat("(?!", uC.join("|"), ")")), pC, FC.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var YU;
-      const NU = {
-          nA: pU.concat(/\./, pU.lookahead(pU.concat(vU, /(?![0-9A-Za-z$_(])/))),
-          end: vU,
+      var uC;
+      const qC = {
+          Gn: FC.concat(/\./, FC.lookahead(FC.concat(pC, /(?![0-9A-Za-z$_(])/))),
+          end: pC,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        LU = {
-          match: [/get|set/, /\s+/, vU, /(?=\()/],
+        dC = {
+          match: [/get|set/, /\s+/, pC, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            nA: /\(\)/
-          }, ZU]
+            Gn: /\(\)/
+          }, xC]
         },
-        GU = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + UU.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        SU = {
-          match: [/const|var|let/, /\s+/, vU, /\s*/, /=\s*/, /(async\s*)?/, pU.lookahead(GU)],
+        hC = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + CC.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        TC = {
+          match: [/const|var|let/, /\s+/, pC, /\s*/, /=\s*/, /(async\s*)?/, FC.lookahead(hC)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [ZU]
+          contains: [xC]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: KU,
+        keywords: iC,
         exports: {
-          PARAMS_CONTAINS: IU,
-          CLASS_REFERENCE: zU
+          PARAMS_CONTAINS: bC,
+          CLASS_REFERENCE: EC
         },
         illegal: /#(?![$_A-z])/,
-        contains: [UU.SHEBANG({
+        contains: [CC.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1601,151 +1601,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          nA: /^\s*['"]use (strict|asm)['"]/
-        }, UU.APOS_STRING_MODE, UU.QUOTE_STRING_MODE, fU, WU, qU, lU, RU, {
+          Gn: /^\s*['"]use (strict|asm)['"]/
+        }, CC.APOS_STRING_MODE, CC.QUOTE_STRING_MODE, PC, WC, VC, aC, HC, {
           match: /\$\d+/
-        }, rU, zU, {
+        }, UC, EC, {
           scope: "attr",
-          match: vU + pU.lookahead(":"),
+          match: pC + FC.lookahead(":"),
           relevance: 0
-        }, SU, {
-          nA: "(" + UU.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, TC, {
+          Gn: "(" + CC.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [RU, UU.REGEXP_MODE, {
+          contains: [HC, CC.REGEXP_MODE, {
             className: "function",
-            nA: GU,
+            Gn: hC,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                nA: UU.UNDERSCORE_IDENT_RE,
+                Gn: CC.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                nA: /\(\s*\)/,
+                Gn: /\(\s*\)/,
                 skip: !0
               }, {
-                nA: /(\s*)\(/,
+                Gn: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: KU,
-                contains: IU
+                keywords: iC,
+                contains: bC
               }]
             }]
           }, {
-            nA: /,/,
+            Gn: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              nA: AU,
-              end: nU
+              Gn: nC,
+              end: MC
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              nA: MU.nA,
-              "on:begin": MU.isTrulyOpeningTag,
-              end: MU.end
+              Gn: NC.Gn,
+              "on:begin": NC.isTrulyOpeningTag,
+              end: NC.end
             }],
             subLanguage: "xml",
             contains: [{
-              nA: MU.nA,
-              end: MU.end,
+              Gn: NC.Gn,
+              end: NC.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, BU, {
+        }, QC, {
           beginKeywords: "while if switch catch for"
         }, {
-          nA: "\\b(?!function)" + UU.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Gn: "\\b(?!function)" + CC.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [ZU, UU.inherit(UU.TITLE_MODE, {
-            nA: vU,
+          contains: [xC, CC.inherit(CC.TITLE_MODE, {
+            Gn: pC,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, NU, {
-          match: "\\$" + vU,
+        }, qC, {
+          match: "\\$" + pC,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [ZU]
-        }, uU, {
+          contains: [xC]
+        }, DC, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, xU, LU, {
+        }, ZC, dC, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function AU(UU) {
-      const pU = UU.regex,
-        aU = vU(UU),
-        dU = EU,
-        HU = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        sU = {
-          nA: [/namespace/, /\s+/, UU.IDENT_RE],
+    function nC(CC) {
+      const FC = CC.regex,
+        zC = pC(CC),
+        gC = IC,
+        yC = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        kC = {
+          Gn: [/namespace/, /\s+/, CC.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        AU = {
+        nC = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: HU
+            built_in: yC
           },
-          contains: [aU.exports.CLASS_REFERENCE]
+          contains: [zC.exports.CLASS_REFERENCE]
         },
-        nU = {
-          $pattern: EU,
-          keyword: cU.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: XU,
-          built_in: DU.concat(HU),
-          "variable.language": hU
+        MC = {
+          $pattern: IC,
+          keyword: wC.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: cC,
+          built_in: vC.concat(yC),
+          "variable.language": GC
         },
-        MU = {
+        NC = {
           className: "meta",
-          nA: "@" + dU
+          Gn: "@" + gC
         },
-        KU = (UU, pU, aU) => {
-          const EU = UU.contains.findIndex((UU => UU.label === pU));
-          if (-1 === EU) throw new Error("can not find mode to replace");
-          UU.contains.splice(EU, 1, aU)
+        iC = (CC, FC, zC) => {
+          const IC = CC.contains.findIndex((CC => CC.label === FC));
+          if (-1 === IC) throw new Error("can not find mode to replace");
+          CC.contains.splice(IC, 1, zC)
         };
-      Object.assign(aU.keywords, nU), aU.exports.PARAMS_CONTAINS.push(MU);
-      const VU = aU.contains.find((UU => "attr" === UU.scope)),
-        bU = Object.assign({}, VU, {
-          match: pU.concat(dU, pU.lookahead(/\s*\?:/))
+      Object.assign(zC.keywords, MC), zC.exports.PARAMS_CONTAINS.push(NC);
+      const tC = zC.contains.find((CC => "attr" === CC.scope)),
+        JC = Object.assign({}, tC, {
+          match: FC.concat(gC, FC.lookahead(/\s*\?:/))
         });
-      aU.exports.PARAMS_CONTAINS.push([aU.exports.CLASS_REFERENCE, VU, bU]), aU.contains = aU.contains.concat([MU, sU, AU, bU]), KU(aU, "shebang", UU.SHEBANG()), KU(aU, "use_strict", {
+      zC.exports.PARAMS_CONTAINS.push([zC.exports.CLASS_REFERENCE, tC, JC]), zC.contains = zC.contains.concat([NC, kC, nC, JC]), iC(zC, "shebang", CC.SHEBANG()), iC(zC, "use_strict", {
         className: "meta",
         relevance: 10,
-        nA: /^\s*['"]use strict['"]/
+        Gn: /^\s*['"]use strict['"]/
       });
-      return aU.contains.find((UU => "func.def" === UU.label)).relevance = 0, Object.assign(aU, {
+      return zC.contains.find((CC => "func.def" === CC.label)).relevance = 0, Object.assign(zC, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), aU
+      }), zC
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,322 +1,322 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  43185: (UU, pU, aU) => {
-    aU.d(pU, {
-      e: () => cU,
-      f: () => XU
+  42922: (CC, FC, zC) => {
+    zC.d(FC, {
+      e: () => wC,
+      g: () => cC
     });
-    const EU = new WeakMap;
+    const IC = new WeakMap;
 
-    function cU(UU, pU) {
-      return EU.set(UU, pU), UU
+    function wC(CC, FC) {
+      return IC.set(CC, FC), CC
     }
 
-    function XU(UU) {
-      var pU;
-      return null !== (pU = EU.get(UU)) && void 0 !== pU ? pU : null
+    function cC(CC) {
+      var FC;
+      return null !== (FC = IC.get(CC)) && void 0 !== FC ? FC : null
     }
   },
-  43191: (UU, pU, aU) => {
-    aU.d(pU, {
-      d: () => HU
+  42926: (CC, FC, zC) => {
+    zC.d(FC, {
+      b: () => yC
     });
-    let EU = function(UU) {
-        return UU[UU.Linear = 0] = "Linear", UU[UU.CatmullRomSpline = 1] = "CatmullRomSpline", UU
+    let IC = function(CC) {
+        return CC[CC.Linear = 0] = "Linear", CC[CC.CatmullRomSpline = 1] = "CatmullRomSpline", CC
       }({}),
-      cU = function(UU) {
-        return UU[UU.NoLoop = 0] = "NoLoop", UU[UU.LoopOnLastFrame = 1] = "LoopOnLastFrame", UU[UU.HoldOnLastFrame = 2] = "HoldOnLastFrame", UU
+      wC = function(CC) {
+        return CC[CC.NoLoop = 0] = "NoLoop", CC[CC.LoopOnLastFrame = 1] = "LoopOnLastFrame", CC[CC.HoldOnLastFrame = 2] = "HoldOnLastFrame", CC
       }({});
-    var XU = aU(153),
-      dU = aU(2708);
+    var cC = zC(169),
+      gC = zC(2707);
 
-    function HU(UU) {
-      if ("Dc" in UU) return RU.createAnimationScript(UU);
-      return new hU(UU).createAnimationScript()
+    function yC(CC) {
+      if ("Gw" in CC) return HC.createAnimationScript(CC);
+      return new GC(CC).createAnimationScript()
     }
-    class sU {
-      createAnimationScript(UU) {
+    class kC {
+      createAnimationScript(CC) {
         const {
-          Dc: pU,
-          loop: aU,
-          Ac: EU
-        } = UU;
+          Gw: FC,
+          loop: zC,
+          nw: IC
+        } = CC;
         return {
-          Dc: Math.round(pU),
-          vc: this.createLoopMode(null !== aU && void 0 !== aU && aU),
-          Ac: this.createNodeSkeletonAnimationScript(null !== EU && void 0 !== EU ? EU : null)
+          Gw: Math.round(FC),
+          pw: this.createLoopMode(null !== zC && void 0 !== zC && zC),
+          nw: this.createNodeSkeletonAnimationScript(null !== IC && void 0 !== IC ? IC : null)
         }
       }
-      createLoopMode(UU) {
-        switch (UU) {
+      createLoopMode(CC) {
+        switch (CC) {
           case !1:
-            return cU.NoLoop;
+            return wC.NoLoop;
           case !0:
-            return cU.LoopOnLastFrame;
+            return wC.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return cU.HoldOnLastFrame
+            return wC.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${UU}`)
+        throw new Error(`Invalid loop mode schema: ${CC}`)
       }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const pU = {};
-        for (const aU in UU) {
-          const EU = UU[aU];
-          pU[aU] = this.createNodeAnimationScript(EU)
+      createNodeSkeletonAnimationScript(CC) {
+        if (null === CC) return null;
+        const FC = {};
+        for (const zC in CC) {
+          const IC = CC[zC];
+          FC[zC] = this.createNodeAnimationScript(IC)
         }
-        return pU
+        return FC
       }
-      createNodeAnimationScript(UU) {
+      createNodeAnimationScript(CC) {
         const {
-          timeline: pU
-        } = UU, aU = pU.filter((UU => Number.isFinite(UU.timeFraction)));
-        return aU.sort(((UU, pU) => UU.timeFraction - pU.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(aU, "rotation", AU),
-          position: this.createTimelineFromKeyframes(aU, "position", MU),
-          scale: this.createTimelineFromKeyframes(aU, "scale", MU, VU)
+          timeline: FC
+        } = CC, zC = FC.filter((CC => Number.isFinite(CC.timeFraction)));
+        return zC.sort(((CC, FC) => CC.timeFraction - FC.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(zC, "rotation", nC),
+          position: this.createTimelineFromKeyframes(zC, "position", NC),
+          scale: this.createTimelineFromKeyframes(zC, "scale", NC, tC)
         }
       }
-      createTimelineFromKeyframes(UU, pU, aU) {
-        let EU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UU => UU;
-        const cU = [];
-        for (const hU of UU) {
-          const UU = hU[pU];
-          if (UU) {
-            const pU = this.createAnimationFrameWithoutPrecomputes(hU.timeFraction, UU, EU);
-            DU(pU) && cU.push(pU)
+      createTimelineFromKeyframes(CC, FC, zC) {
+        let IC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC => CC;
+        const wC = [];
+        for (const GC of CC) {
+          const CC = GC[FC];
+          if (CC) {
+            const FC = this.createAnimationFrameWithoutPrecomputes(GC.timeFraction, CC, IC);
+            vC(FC) && wC.push(FC)
           }
         }
-        const XU = [];
-        for (let hU = 0; hU < cU.length; hU++) {
-          var dU, HU, sU;
-          const UU = cU[hU],
-            pU = null !== (dU = cU[hU - 1]) && void 0 !== dU ? dU : UU,
-            EU = null !== (HU = cU[hU + 1]) && void 0 !== HU ? HU : UU,
-            DU = null !== (sU = cU[hU + 2]) && void 0 !== sU ? sU : EU;
-          XU.push({
-            ...UU,
-            ...aU(pU.post, pU.timeFraction, UU.post, UU.timeFraction, EU.pre, EU.timeFraction, DU.pre, DU.timeFraction)
+        const cC = [];
+        for (let GC = 0; GC < wC.length; GC++) {
+          var gC, yC, kC;
+          const CC = wC[GC],
+            FC = null !== (gC = wC[GC - 1]) && void 0 !== gC ? gC : CC,
+            IC = null !== (yC = wC[GC + 1]) && void 0 !== yC ? yC : CC,
+            vC = null !== (kC = wC[GC + 2]) && void 0 !== kC ? kC : IC;
+          cC.push({
+            ...CC,
+            ...zC(FC.post, FC.timeFraction, CC.post, CC.timeFraction, IC.pre, IC.timeFraction, vC.pre, vC.timeFraction)
           })
         }
-        return XU
+        return cC
       }
-      createAnimationFrameWithoutPrecomputes(UU, pU, aU) {
-        let EU, cU, XU = null;
-        var dU;
-        if ("object" === typeof pU && "point" in pU) XU = null !== (dU = pU.Kc) && void 0 !== dU ? dU : null, EU = pU.point, cU = pU.point;
-        else if ("object" === typeof pU && "pre" in pU) {
-          var HU;
-          XU = null !== (HU = pU.Kc) && void 0 !== HU ? HU : null, EU = pU.pre, cU = pU.post
-        } else EU = pU, cU = pU;
+      createAnimationFrameWithoutPrecomputes(CC, FC, zC) {
+        let IC, wC, cC = null;
+        var gC;
+        if ("object" === typeof FC && "point" in FC) cC = null !== (gC = FC.iw) && void 0 !== gC ? gC : null, IC = FC.point, wC = FC.point;
+        else if ("object" === typeof FC && "pre" in FC) {
+          var yC;
+          cC = null !== (yC = FC.iw) && void 0 !== yC ? yC : null, IC = FC.pre, wC = FC.post
+        } else IC = FC, wC = FC;
         return {
-          timeFraction: UU,
-          Kc: this.createLerpMode(XU),
-          pre: aU(EU),
-          post: aU(cU)
+          timeFraction: CC,
+          iw: this.createLerpMode(cC),
+          pre: zC(IC),
+          post: zC(wC)
         }
       }
-      createLerpMode(UU) {
-        return null === UU ? EU.Linear : sU.LERP_MODE_SCHEMA_MAPPING[UU]
+      createLerpMode(CC) {
+        return null === CC ? IC.Linear : kC.LERP_MODE_SCHEMA_MAPPING[CC]
       }
     }
-    sU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: EU.Linear,
-      "catmull-rom-spline": EU.CatmullRomSpline
+    kC.LERP_MODE_SCHEMA_MAPPING = {
+      linear: IC.Linear,
+      "catmull-rom-spline": IC.CatmullRomSpline
     };
-    class hU {
-      constructor(UU) {
-        this.animationSchema = UU
+    class GC {
+      constructor(CC) {
+        this.animationSchema = CC
       }
       createAnimationScript() {
         const {
-          animation_length: UU,
-          loop: pU,
-          bones: aU
+          animation_length: CC,
+          loop: FC,
+          bones: zC
         } = this.animationSchema;
         return {
-          Dc: Math.round(1e3 * UU),
-          vc: this.createLoopMode(null !== pU && void 0 !== pU && pU),
-          Ac: this.createNodeSkeletonAnimationScript(null !== aU && void 0 !== aU ? aU : null)
+          Gw: Math.round(1e3 * CC),
+          pw: this.createLoopMode(null !== FC && void 0 !== FC && FC),
+          nw: this.createNodeSkeletonAnimationScript(null !== zC && void 0 !== zC ? zC : null)
         }
       }
-      createLoopMode(UU) {
-        switch (UU) {
+      createLoopMode(CC) {
+        switch (CC) {
           case !1:
-            return cU.NoLoop;
+            return wC.NoLoop;
           case !0:
-            return cU.LoopOnLastFrame;
+            return wC.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return cU.HoldOnLastFrame
+            return wC.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${UU}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${CC}`)
       }
-      createNodeSkeletonAnimationScript(UU) {
-        if (null === UU) return null;
-        const pU = {};
-        for (const aU in UU) {
-          const EU = UU[aU];
-          pU[aU] = this.createNodeAnimationScript(EU)
+      createNodeSkeletonAnimationScript(CC) {
+        if (null === CC) return null;
+        const FC = {};
+        for (const zC in CC) {
+          const IC = CC[zC];
+          FC[zC] = this.createNodeAnimationScript(IC)
         }
-        return pU
+        return FC
       }
-      createNodeAnimationScript(UU) {
+      createNodeAnimationScript(CC) {
         const {
-          rotation: pU,
-          position: aU,
-          scale: EU
-        } = UU;
+          rotation: FC,
+          position: zC,
+          scale: IC
+        } = CC;
         return {
-          rotation: this.createAnimationTimeline(null !== pU && void 0 !== pU ? pU : null, CU, AU, !0),
-          position: this.createAnimationTimeline(null !== aU && void 0 !== aU ? aU : null, TU, MU, !1),
-          scale: this.createAnimationTimeline(null !== EU && void 0 !== EU ? EU : null, KU, MU, !1)
+          rotation: this.createAnimationTimeline(null !== FC && void 0 !== FC ? FC : null, fC, nC, !0),
+          position: this.createAnimationTimeline(null !== zC && void 0 !== zC ? zC : null, SC, NC, !1),
+          scale: this.createAnimationTimeline(null !== IC && void 0 !== IC ? IC : null, iC, NC, !1)
         }
       }
-      createAnimationTimeline(UU, pU, aU, EU) {
-        if (null === UU) return [];
-        (Array.isArray(UU) || "number" === typeof UU) && (UU = {
-          "0.0": UU
+      createAnimationTimeline(CC, FC, zC, IC) {
+        if (null === CC) return [];
+        (Array.isArray(CC) || "number" === typeof CC) && (CC = {
+          "0.0": CC
         });
-        const cU = Object.entries(UU).map((UU => {
-          let [aU, EU] = UU;
-          const cU = Number(aU) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(cU, EU, pU)
-        })).filter(DU);
-        cU.sort(((UU, pU) => UU.timeFraction - pU.timeFraction)), EU && fU(cU);
-        const XU = [];
-        for (let hU = 0; hU < cU.length; hU++) {
-          var dU, HU, sU;
-          const UU = cU[hU],
-            pU = null !== (dU = cU[hU - 1]) && void 0 !== dU ? dU : UU,
-            EU = null !== (HU = cU[hU + 1]) && void 0 !== HU ? HU : UU,
-            DU = null !== (sU = cU[hU + 2]) && void 0 !== sU ? sU : EU;
-          XU.push({
-            ...UU,
-            ...aU(pU.post, pU.timeFraction, UU.post, UU.timeFraction, EU.pre, EU.timeFraction, DU.pre, DU.timeFraction)
+        const wC = Object.entries(CC).map((CC => {
+          let [zC, IC] = CC;
+          const wC = Number(zC) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(wC, IC, FC)
+        })).filter(vC);
+        wC.sort(((CC, FC) => CC.timeFraction - FC.timeFraction)), IC && PC(wC);
+        const cC = [];
+        for (let GC = 0; GC < wC.length; GC++) {
+          var gC, yC, kC;
+          const CC = wC[GC],
+            FC = null !== (gC = wC[GC - 1]) && void 0 !== gC ? gC : CC,
+            IC = null !== (yC = wC[GC + 1]) && void 0 !== yC ? yC : CC,
+            vC = null !== (kC = wC[GC + 2]) && void 0 !== kC ? kC : IC;
+          cC.push({
+            ...CC,
+            ...zC(FC.post, FC.timeFraction, CC.post, CC.timeFraction, IC.pre, IC.timeFraction, vC.pre, vC.timeFraction)
           })
         }
-        return XU
+        return cC
       }
-      createAnimationFrameWithoutPrecomputes(UU, pU, aU) {
-        let EU, cU, XU = null;
-        if ("object" === typeof pU && "post" in pU) {
-          var dU;
-          XU = null !== (dU = pU.lerp_mode) && void 0 !== dU ? dU : null, cU = aU(pU.post), EU = void 0 !== pU.pre ? aU(pU.pre) : cU
+      createAnimationFrameWithoutPrecomputes(CC, FC, zC) {
+        let IC, wC, cC = null;
+        if ("object" === typeof FC && "post" in FC) {
+          var gC;
+          cC = null !== (gC = FC.lerp_mode) && void 0 !== gC ? gC : null, wC = zC(FC.post), IC = void 0 !== FC.pre ? zC(FC.pre) : wC
         } else {
-          const UU = aU(pU);
-          cU = UU, EU = UU
+          const CC = zC(FC);
+          wC = CC, IC = CC
         }
         return {
-          timeFraction: UU,
-          Kc: this.createLerpMode(XU),
-          pre: EU,
-          post: cU
+          timeFraction: CC,
+          iw: this.createLerpMode(cC),
+          pre: IC,
+          post: wC
         }
       }
-      createLerpMode(UU) {
-        return null === UU ? EU.Linear : hU.LERP_MODE_SCHEMA_MAPPING[UU]
+      createLerpMode(CC) {
+        return null === CC ? IC.Linear : GC.LERP_MODE_SCHEMA_MAPPING[CC]
       }
     }
 
-    function DU(UU) {
-      return Number.isFinite(UU.timeFraction) && vU(UU.pre) && vU(UU.post)
+    function vC(CC) {
+      return Number.isFinite(CC.timeFraction) && pC(CC.pre) && pC(CC.post)
     }
 
-    function vU(UU) {
-      return Number.isFinite(UU[0]) && Number.isFinite(UU[1]) && Number.isFinite(UU[2])
+    function pC(CC) {
+      return Number.isFinite(CC[0]) && Number.isFinite(CC[1]) && Number.isFinite(CC[2])
     }
 
-    function AU(UU, pU, aU, EU, cU, XU, dU, HU) {
-      const sU = XU - pU,
-        hU = XU - EU,
-        DU = HU - EU,
-        vU = [null, null, null];
-      for (let AU = 0; AU < vU.length; AU++) vU[AU] = nU(UU[AU], aU[AU], cU[AU], dU[AU], sU, DU);
+    function nC(CC, FC, zC, IC, wC, cC, gC, yC) {
+      const kC = cC - FC,
+        GC = cC - IC,
+        vC = yC - IC,
+        pC = [null, null, null];
+      for (let nC = 0; nC < pC.length; nC++) pC[nC] = MC(CC[nC], zC[nC], wC[nC], gC[nC], kC, vC);
       return {
-        Vc: hU,
-        bc: vU
+        tw: GC,
+        Jw: pC
       }
     }
 
-    function nU(UU, pU, aU, EU, cU, dU) {
+    function MC(CC, FC, zC, IC, wC, gC) {
       return {
-        rc: XU.e.computeShortestRotation(UU, aU) / cU,
-        Tc: XU.e.computeShortestRotation(pU, EU) / dU,
-        delta: XU.e.computeShortestRotation(pU, aU)
+        Uw: cC.e.computeShortestRotation(CC, zC) / wC,
+        Sw: cC.e.computeShortestRotation(FC, IC) / gC,
+        delta: cC.e.computeShortestRotation(FC, zC)
       }
     }
 
-    function MU(UU, pU, aU, EU, cU, XU, dU, HU) {
-      const sU = XU - pU,
-        hU = XU - EU,
-        DU = HU - EU,
-        vU = [null, null, null];
-      for (let AU = 0; AU < vU.length; AU++) vU[AU] = {
-        rc: (cU[AU] - UU[AU]) / sU,
-        Tc: (dU[AU] - aU[AU]) / DU,
-        delta: cU[AU] - aU[AU]
+    function NC(CC, FC, zC, IC, wC, cC, gC, yC) {
+      const kC = cC - FC,
+        GC = cC - IC,
+        vC = yC - IC,
+        pC = [null, null, null];
+      for (let nC = 0; nC < pC.length; nC++) pC[nC] = {
+        Uw: (wC[nC] - CC[nC]) / kC,
+        Sw: (gC[nC] - zC[nC]) / vC,
+        delta: wC[nC] - zC[nC]
       };
       return {
-        Vc: hU,
-        bc: vU
+        tw: GC,
+        Jw: pC
       }
     }
 
-    function KU(UU) {
-      return VU("number" === typeof UU ? [UU, UU, UU] : UU)
+    function iC(CC) {
+      return tC("number" === typeof CC ? [CC, CC, CC] : CC)
     }
 
-    function VU(UU) {
-      return [bU(UU[0]), bU(UU[1]), bU(UU[2])]
+    function tC(CC) {
+      return [JC(CC[0]), JC(CC[1]), JC(CC[2])]
     }
 
-    function bU(UU) {
-      return Number.isFinite(UU) ? Math.min(16, Math.max(-16, UU)) : UU
+    function JC(CC) {
+      return Number.isFinite(CC) ? Math.min(16, Math.max(-16, CC)) : CC
     }
 
-    function CU(UU) {
-      const [pU, aU, EU] = UU, cU = -(0, dU.m)(pU), HU = -(0, dU.m)(aU), sU = (0, dU.m)(EU), hU = XU.e.quaternionFromEulerZYX(cU, HU, sU);
-      return XU.e.eulerYXZFromQuaternion(hU)
+    function fC(CC) {
+      const [FC, zC, IC] = CC, wC = -(0, gC.g)(FC), yC = -(0, gC.g)(zC), kC = (0, gC.g)(IC), GC = cC.e.quaternionFromEulerZYX(wC, yC, kC);
+      return cC.e.eulerYXZFromQuaternion(GC)
     }
-    hU.LERP_MODE_SCHEMA_MAPPING = {
-      linear: EU.Linear,
-      catmullrom: EU.CatmullRomSpline
+    GC.LERP_MODE_SCHEMA_MAPPING = {
+      linear: IC.Linear,
+      catmullrom: IC.CatmullRomSpline
     };
-    const rU = 1 / 16;
+    const UC = 1 / 16;
 
-    function TU(UU) {
-      return [-UU[0] * rU, UU[1] * rU, UU[2] * rU]
+    function SC(CC) {
+      return [-CC[0] * UC, CC[1] * UC, CC[2] * UC]
     }
 
-    function fU(UU) {
-      for (let pU = 1; pU < UU.length; pU++) {
-        const aU = UU[pU - 1].post,
-          EU = UU[pU],
-          cU = WU(EU.pre),
-          XU = WU(EU.post),
-          dU = lU(aU, EU.pre);
-        lU(aU, cU) < dU && (UU[pU] = {
-          ...EU,
-          pre: cU,
-          post: XU
+    function PC(CC) {
+      for (let FC = 1; FC < CC.length; FC++) {
+        const zC = CC[FC - 1].post,
+          IC = CC[FC],
+          wC = WC(IC.pre),
+          cC = WC(IC.post),
+          gC = aC(zC, IC.pre);
+        aC(zC, wC) < gC && (CC[FC] = {
+          ...IC,
+          pre: wC,
+          post: cC
         })
       }
     }
 
-    function WU(UU) {
-      const [pU, aU, EU] = UU;
-      return [pU >= 0 ? Math.PI - pU : -Math.PI - pU, qU(aU + Math.PI), qU(EU + Math.PI)]
+    function WC(CC) {
+      const [FC, zC, IC] = CC;
+      return [FC >= 0 ? Math.PI - FC : -Math.PI - FC, VC(zC + Math.PI), VC(IC + Math.PI)]
     }
 
-    function qU(UU) {
-      return XU.e.mod(UU + Math.PI, 2 * Math.PI) - Math.PI
+    function VC(CC) {
+      return cC.e.mod(CC + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function lU(UU, pU) {
-      return Math.abs(XU.e.computeShortestRotation(UU[0], pU[0])) + Math.abs(XU.e.computeShortestRotation(UU[1], pU[1])) + Math.abs(XU.e.computeShortestRotation(UU[2], pU[2]))
+    function aC(CC, FC) {
+      return Math.abs(cC.e.computeShortestRotation(CC[0], FC[0])) + Math.abs(cC.e.computeShortestRotation(CC[1], FC[1])) + Math.abs(cC.e.computeShortestRotation(CC[2], FC[2]))
     }
-    const RU = new sU
+    const HC = new kC
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,54 +1,54 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  42580: (UU, pU, aU) => {
-    aU.r(pU), aU.d(pU, {
-      rasterNametag: () => dU
+  42341: (CC, FC, zC) => {
+    zC.r(FC), zC.d(FC, {
+      rasterNametag: () => gC
     });
-    var EU = aU(42582),
-      cU = aU(42588),
-      XU = aU(42668);
-    async function dU(UU) {
-      var pU;
-      await XU.i.load();
-      const aU = {
-          name: UU.name,
+    var IC = zC(42348),
+      wC = zC(42356),
+      cC = zC(42428);
+    async function gC(CC) {
+      var FC;
+      await cC.h.load();
+      const zC = {
+          name: CC.name,
           info: null,
-          colour: null !== (pU = UU.nameColour) && void 0 !== pU ? pU : "default",
-          ranks: UU.ranks,
+          colour: null !== (FC = CC.nameColour) && void 0 !== FC ? FC : "default",
+          ranks: CC.ranks,
           effects: [],
           health: null,
-          bs: null,
+          Sk: null,
           hideNameSeed: null,
-          player: !UU.isYou && void 0 === UU.relation
+          player: !CC.isYou && void 0 === CC.relation
         },
-        dU = document.createElement("canvas");
-      dU.getContext("2d", {
+        gC = document.createElement("canvas");
+      gC.getContext("2d", {
         willReadFrequently: !0
       });
-      const [HU, sU] = (0, cU.e)((0, cU.f)(EU.d.Nametag, aU), dU, !0);
-      return 0 === HU || 0 === sU ? null : {
-        src: dU.toDataURL("image/png"),
-        width: HU,
-        height: sU
+      const [yC, kC] = (0, wC.c)((0, wC.g)(IC.b.Nametag, zC), gC, !0);
+      return 0 === yC || 0 === kC ? null : {
+        src: gC.toDataURL("image/png"),
+        width: yC,
+        height: kC
       }
     }
   },
-  42591: (UU, pU, aU) => {
-    function EU(UU, pU, aU) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(UU, pU).getContext("2d", aU);
-      const EU = document.createElement("canvas");
-      return EU.width = UU, EU.height = pU, EU.getContext("2d", aU)
+  42361: (CC, FC, zC) => {
+    function IC(CC, FC, zC) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(CC, FC).getContext("2d", zC);
+      const IC = document.createElement("canvas");
+      return IC.width = CC, IC.height = FC, IC.getContext("2d", zC)
     }
 
-    function cU(UU, pU) {
-      return UU.getContext("2d", pU)
+    function wC(CC, FC) {
+      return CC.getContext("2d", FC)
     }
-    aU.d(pU, {
-      b: () => cU,
-      f: () => EU
+    zC.d(FC, {
+      d: () => wC,
+      h: () => IC
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);

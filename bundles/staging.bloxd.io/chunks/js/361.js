@@ -1,73 +1,73 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  46337: (UU, pU, aU) => {
-    aU.d(pU, {
-      reportOffGameLoss: () => VU
+  46006: (CC, FC, zC) => {
+    zC.d(FC, {
+      reportOffGameLoss: () => tC
     });
-    var EU = aU(2551),
-      cU = aU(7683),
-      XU = aU(7674),
-      dU = aU(6692),
-      HU = aU(43),
-      sU = aU(1274),
-      hU = aU(7081),
-      DU = aU(2526),
-      vU = aU(996);
-    const AU = 5,
-      nU = "offGameLosses";
+    var IC = zC(2541),
+      wC = zC(7732),
+      cC = zC(7725),
+      gC = zC(6691),
+      yC = zC(53),
+      kC = zC(1312),
+      GC = zC(7085),
+      vC = zC(2511),
+      pC = zC(1031);
+    const nC = 5,
+      MC = "offGameLosses";
 
-    function MU() {
-      const UU = HU.j.getItem(nU);
-      return "string" === typeof(null === UU || void 0 === UU ? void 0 : UU.visit) && "number" === typeof UU.losses ? {
-        visit: UU.visit,
-        losses: UU.losses
+    function NC() {
+      const CC = yC.m.getItem(MC);
+      return "string" === typeof(null === CC || void 0 === CC ? void 0 : CC.visit) && "number" === typeof CC.losses ? {
+        visit: CC.visit,
+        losses: CC.losses
       } : null
     }
-    const KU = {
+    const iC = {
       rust_webgpu: "WebGPU",
       rust_webgl2: "WebGL",
       rust_webgl1: "older WebGL"
     };
 
-    function VU(UU) {
-      var pU;
-      const aU = (0, sU.x)(),
-        XU = MU(),
-        dU = "lost" === UU.what,
-        hU = dU ? aU : null !== (pU = null === XU || void 0 === XU ? void 0 : XU.visit) && void 0 !== pU ? pU : null;
-      if (null === hU) return;
-      const KU = ((null === XU || void 0 === XU ? void 0 : XU.visit) === hU ? XU.losses : 0) + (dU ? 1 : 0);
-      if (dU && HU.j.setItem(nU, {
-          visit: hU,
-          losses: KU
-        }), KU > AU) return;
-      const VU = hU === aU ? null : hU,
-        rU = pU => {
-          var aU;
-          const EU = {
-            gpuFamily: null !== (aU = (0, vU.i)()) && void 0 !== aU ? aU : "",
-            lossCause: CU(UU)
+    function tC(CC) {
+      var FC;
+      const zC = (0, kC.t)(),
+        cC = NC(),
+        gC = "lost" === CC.what,
+        GC = gC ? zC : null !== (FC = null === cC || void 0 === cC ? void 0 : cC.visit) && void 0 !== FC ? FC : null;
+      if (null === GC) return;
+      const iC = ((null === cC || void 0 === cC ? void 0 : cC.visit) === GC ? cC.losses : 0) + (gC ? 1 : 0);
+      if (gC && yC.m.setItem(MC, {
+          visit: GC,
+          losses: iC
+        }), iC > nC) return;
+      const tC = GC === zC ? null : GC,
+        UC = FC => {
+          var zC;
+          const IC = {
+            gpuFamily: null !== (zC = (0, pC.e)()) && void 0 !== zC ? zC : "",
+            lossCause: fC(CC)
           };
-          (0, DU.reportClientError)("render_lost", bU(UU), `offgame_${UU.place}_${pU}_n${KU}`, !1, 1 / 0, {
-            context: EU
-          }, VU)
+          (0, vC.reportClientError)("render_lost", JC(CC), `offgame_${CC.place}_${FC}_n${iC}`, !1, 1 / 0, {
+            context: IC
+          }, tC)
         };
-      dU ? rU("lost") : (0, EU.d)((() => {
-        rU(`restored_${(0,cU.k)(UU.afterMs)}`)
+      gC ? UC("lost") : (0, IC.c)((() => {
+        UC(`restored_${(0,wC.k)(CC.afterMs)}`)
       }))
     }
 
-    function bU(UU) {
-      const pU = null === UU.backend ? "3D graphics" : KU[UU.backend],
-        aU = "lost" === UU.what && "hidden" === UU.page ? ", page hidden" : "";
-      return `${pU} ${UU.what} ${"home"===UU.place?"at home":"on the loading screen"}${aU}${!0===UU.idle?", tab idle":""}${(0,hU.b)()}${(0,hU.m)()}${(0,dU.k)()}`
+    function JC(CC) {
+      const FC = null === CC.backend ? "3D graphics" : iC[CC.backend],
+        zC = "lost" === CC.what && "hidden" === CC.page ? ", page hidden" : "";
+      return `${FC} ${CC.what} ${"home"===CC.place?"at home":"on the loading screen"}${zC}${!0===CC.idle?", tab idle":""}${(0,GC.c)()}${(0,GC.q)()}${(0,gC.f)()}`
     }
 
-    function CU(UU) {
-      return "lost" === UU.what && void 0 !== UU.browserMessage ? (0, XU.k)(!1, UU.browserMessage, "destroyed" === UU.reason) : ""
+    function fC(CC) {
+      return "lost" === CC.what && void 0 !== CC.browserMessage ? (0, cC.o)(!1, CC.browserMessage, "destroyed" === CC.reason) : ""
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const CC in modules) Object.freeze(modules[CC]);
